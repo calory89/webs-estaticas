@@ -18,7 +18,8 @@ async function pixFile(u) {
   if (!/^\/(?:finds|t)\/[^?#]+\.(?:webp|jpe?g|png|gif|avif|txt)$/i.test(u.pathname)) return null;
   try {
     const txt = /\.txt$/i.test(u.pathname);
-    const t = await fetch(PIX + u.pathname, { cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': txt ? 60 : 86400, '400-499': 30, '500-599': 0 } } });
+    /* the list of copies (/t/index.txt) under a new address every minute: the edge kept a copy of it for a day (28 Nov 2026) */
+    const t = txt ? await fetch(PIX + u.pathname + '?v=' + Math.floor(Date.now() / 60000)) : await fetch(PIX + u.pathname, { cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 86400, '400-499': 30, '500-599': 0 } } });
     if (t.status !== 200 || /text\/html/i.test(t.headers.get('content-type') || '')) return null;
     const h = new Headers(t.headers);
     h.set('cache-control', txt ? 'public, max-age=60' : 'public, max-age=86400, stale-while-revalidate=604800');
@@ -204,6 +205,7 @@ export default {
   async fetch(req, env) {
     const u = new URL(req.url);
     const host = u.hostname.replace(/^www\./, '');
+    if (u.pathname === '/t/index.txt') { const px = await pixFile(u); if (px) return px; } /* rh-img-host: always the current list, never a kept copy of an older deploy */
     const isFull = host === 'realhunt.co' || host === 'go.realhunt.co' || req.headers.get('x-rh-full') === '1' || /(?:^|;\s*)rhfull=1/.test(req.headers.get('cookie') || '');
     if (isFull) {
       const r = await full(req, env, u, host);

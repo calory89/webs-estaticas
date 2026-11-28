@@ -13,7 +13,7 @@ for d in ('t', 'finds'):
             dst = os.path.join(OUT, root, f)
             os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.move(os.path.join(root, f), dst); n += 1
 with open(os.path.join(OUT, '_headers'), 'w') as fh:
-    fh.write('/*\n  Cache-Control: public, max-age=86400, stale-while-revalidate=604800\n  Access-Control-Allow-Origin: *\n  X-Content-Type-Options: nosniff\n  X-Robots-Tag: noindex\n')
+    fh.write('/*\n  Cache-Control: public, max-age=86400, stale-while-revalidate=604800\n  Access-Control-Allow-Origin: *\n  X-Content-Type-Options: nosniff\n  X-Robots-Tag: noindex\n/t/index.txt\n  ! Cache-Control\n  Cache-Control: public, max-age=60\n')
 print('rh-img:', n, 'photos and thumbnails')
 if n < 1000 or not os.path.isfile(os.path.join(OUT, 't', 'index.txt')):
     print('rh-img: too few photos or no t/index.txt, stopping'); sys.exit(1)
