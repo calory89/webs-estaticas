@@ -1,6 +1,6 @@
 # Happy Low Cost: cheap flight routes with real prices
 
-> 980 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2026-11-28T07:44Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
+> 979 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2026-11-28T16:53Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
 
 - [Alicante → Milan](https://www.happylowcost.com/en/flights/alicante-milan/): from 38 € return, usual 39 €, nonstop, Wizz Air Malta, 1,130 km, checked 2026-11-22
 - [Alicante → Venice](https://www.happylowcost.com/en/flights/alicante-venice/): from 40 € return, usual 48 €, nonstop, Ryanair, 1,330 km, checked 2026-11-23
@@ -368,7 +368,7 @@
 - [London → Mexico City](https://www.happylowcost.com/en/flights/london-mexico-city/): from 952 € return, usual 992 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-04 (892 €), 8,920 km, checked 2026-10-22
 - [Madrid → Marrakesh](https://www.happylowcost.com/en/flights/madrid-marrakesh/): from 41 € return, usual 42 €, nonstop, Ryanair, cheapest month 2027-01 (38 €), airport Marrakech, 1,070 km, checked 2026-11-14
 - [Madrid → Fez](https://www.happylowcost.com/en/flights/madrid-fez/): from 43 € return, usual 48 €, nonstop, Ryanair, cheapest month 2027-01 (38 €), airport Fes, 740 km, checked 2026-11-14
-- [Madrid → Agadir](https://www.happylowcost.com/en/flights/madrid-agadir/): from 44 € return, usual 52 €, nonstop, Ryanair, cheapest month 2027-01 (41 €), 1,250 km, checked 2026-11-13
+- [Madrid → Agadir](https://www.happylowcost.com/en/flights/madrid-agadir/): from 44 € return, usual 52 €, nonstop, Ryanair, cheapest month 2027-01 (48 €), 1,250 km, checked 2026-11-13
 - [Madrid → Rome](https://www.happylowcost.com/en/flights/madrid-rome/): from 44 € return, usual 57 €, nonstop, Ryanair, cheapest month 2027-02 (42 €), 1,350 km, checked 2026-11-15
 - [Madrid → London](https://www.happylowcost.com/en/flights/madrid-london/): from 48 € return, usual 65 €, nonstop, Ryanair, cheapest month 2027-01 (39 €), 1,250 km, checked 2026-11-14
 - [Madrid → Warsaw](https://www.happylowcost.com/en/flights/madrid-warsaw/): from 58 € return, usual 84 €, nonstop, Ryanair, cheapest month 2027-01 (57 €), 2,270 km, checked 2026-11-15
@@ -381,7 +381,7 @@
 - [Madrid → The Azores](https://www.happylowcost.com/en/flights/madrid-azores/): from 206 € return, usual 225 €, 1 stop(s), TAP Portugal, cheapest month 2027-04 (186 €), airport Ponta Delgada, 1,930 km, checked 2026-11-13
 - [Madrid → Sal Island](https://www.happylowcost.com/en/flights/madrid-sal-island/): from 217 € return, usual 244 €, 1 stop(s), Ryanair, cheapest month 2027-01 (200 €), airport Amilcar Cabral, 3,230 km, checked 2026-11-15
 - [Madrid → Crete](https://www.happylowcost.com/en/flights/madrid-crete/): from 232 € return, usual 275 €, 1 stop(s), SKY express, cheapest month 2027-05 (152 €), airport Heraklion, 2,570 km, checked 2026-11-14
-- [Madrid → Seoul](https://www.happylowcost.com/en/flights/madrid-seoul/): from 550 € return, usual 679 €, 1 stop(s), Sichuan Airlines, cheapest month 2027-04 (626 €), 9,960 km, checked 2026-11-15
+- [Madrid → Seoul](https://www.happylowcost.com/en/flights/madrid-seoul/): from 550 € return, usual 679 €, 1 stop(s), Sichuan Airlines, cheapest month 2026-12 (586 €), 9,960 km, checked 2026-11-15
 - [Madrid → Kuala Lumpur](https://www.happylowcost.com/en/flights/madrid-kuala-lumpur/): from 586 € return, usual 594 €, 1 stop(s), Etihad Airways, cheapest month 2027-02 (490 €), 11,090 km, checked 2026-11-14
 - [Madrid → Mauritius](https://www.happylowcost.com/en/flights/madrid-mauritius/): from 589 € return, usual 886 €, 1 stop(s), Saudi Arabian Airlines, cheapest month 2027-01 (658 €), airport Plaisance, 9,270 km, checked 2026-11-14
 - [Madrid → Zanzibar](https://www.happylowcost.com/en/flights/madrid-zanzibar/): from 590 € return, usual 591 €, 1 stop(s), Etihad Airways, cheapest month 2026-12 (595 €), 6,790 km, checked 2026-11-15
@@ -395,7 +395,6 @@
 - [Manchester → Brussels](https://www.happylowcost.com/en/flights/manchester-brussels/): from 42 € return, usual 42 €, nonstop, Ryanair, 530 km, checked 2026-10-23
 - [Manchester → Copenhagen](https://www.happylowcost.com/en/flights/manchester-copenhagen/): from 42 € return, usual 49 €, nonstop, Ryanair UK, 990 km, checked 2026-10-23
 - [Manchester → Oslo](https://www.happylowcost.com/en/flights/manchester-oslo/): from 42 € return, usual 42 €, nonstop, Ryanair UK, 1,110 km, checked 2026-10-23
-- [Manchester → Paris](https://www.happylowcost.com/en/flights/manchester-paris/): from 44 € return, usual 46 €, nonstop, Ryanair, 590 km, checked 2026-10-23
 - [Manchester → Tenerife](https://www.happylowcost.com/en/flights/manchester-tenerife/): from 48 € return, usual 58 €, nonstop, Ryanair, checked 2026-10-23
 - [Manchester → Iceland](https://www.happylowcost.com/en/flights/manchester-iceland/): from 93 € return, usual 98 €, nonstop, easyJet, airport Keflavik, 1,650 km, checked 2026-10-23
 - [Manchester → Edinburgh](https://www.happylowcost.com/en/flights/manchester-edinburgh/): from 123 € return, usual 123 €, 1 stop(s), Ryanair, 300 km, checked 2026-10-23
@@ -575,8 +574,8 @@
 - [Oslo → Peru](https://www.happylowcost.com/en/flights/oslo-peru/): from 960 € return, usual 1088 €, 2 stop(s), Norwegian Air Shuttle, airport Lima, 11,070 km, checked 2026-10-23
 - [Oslo → Bogota](https://www.happylowcost.com/en/flights/oslo-bogota/): from 1069 € return, usual 1183 €, 3 stop(s), Icelandair, 9,290 km, checked 2026-10-23
 - [Palma → Malta](https://www.happylowcost.com/en/flights/palma-malta/): from 37 € return, usual 46 €, nonstop, Ryanair, 1,110 km, checked 2026-11-28
-- [Palma → Milan](https://www.happylowcost.com/en/flights/palma-milan/): from 40 € return, usual 42 €, nonstop, Ryanair, 840 km, checked 2026-10-22
-- [Palma → Paris](https://www.happylowcost.com/en/flights/palma-paris/): from 51 € return, usual 60 €, nonstop, Vueling, 1,040 km, checked 2026-10-22
+- [Palma → Milan](https://www.happylowcost.com/en/flights/palma-milan/): from 43 € return, usual 54 €, nonstop, Ryanair, 840 km, checked 2026-11-28
+- [Palma → Paris](https://www.happylowcost.com/en/flights/palma-paris/): from 43 € return, usual 51 €, nonstop, Vueling, 1,040 km, checked 2026-11-28
 - [Palma → Hamburg](https://www.happylowcost.com/en/flights/palma-hamburg/): from 55 € return, usual 104 €, nonstop, Ryanair, 1,660 km, checked 2026-11-27
 - [Palma → Bruges](https://www.happylowcost.com/en/flights/palma-bruges/): from 68 € return, usual 71 €, nonstop, Ryanair, airport Brussels, 1,270 km, checked 2026-11-27
 - [Palma → Krakow](https://www.happylowcost.com/en/flights/palma-krakow/): from 92 € return, usual 109 €, 1 stop(s), Vueling, 1,780 km, checked 2026-11-27
@@ -588,7 +587,7 @@
 - [Palma → Seoul](https://www.happylowcost.com/en/flights/palma-seoul/): from 621 € return, usual 677 €, 1 stop(s), Vueling, 9,700 km, checked 2026-10-22
 - [Palma → Fort Lauderdale](https://www.happylowcost.com/en/flights/palma-fort-lauderdale/): from 658 € return, usual 807 €, 3 stop(s), Wizz Air Malta, 7,620 km, checked 2026-11-27
 - [Palma → Sri Lanka](https://www.happylowcost.com/en/flights/palma-sri-lanka/): from 668 € return, usual 751 €, 3 stop(s), Wizz Air Malta, airport Colombo, 8,400 km, checked 2026-10-22
-- [Palma → Nairobi](https://www.happylowcost.com/en/flights/palma-nairobi/): from 730 € return, usual 737 €, 2 stop(s), Ryanair, 5,720 km, checked 2026-10-22
+- [Palma → Nairobi](https://www.happylowcost.com/en/flights/palma-nairobi/): from 679 € return, usual 785 €, 1 stop(s), Vueling, 5,720 km, checked 2026-11-28
 - [Palma → Bali](https://www.happylowcost.com/en/flights/palma-bali/): from 734 € return, usual 1135 €, 3 stop(s), Iberia Express, airport Denpasar, 12,540 km, checked 2026-11-27
 - [Palma → San Juan](https://www.happylowcost.com/en/flights/palma-san-juan/): from 736 € return, usual 768 €, 3 stop(s), Wizz Air Malta, 6,910 km, checked 2026-10-22
 - [Palma → Jacksonville](https://www.happylowcost.com/en/flights/palma-jacksonville/): from 754 € return, usual 769 €, 3 stop(s), Vueling, 7,470 km, checked 2026-11-28

@@ -117,6 +117,10 @@ En general sí, con la prudencia habitual en una capital. En el centro hay mucha
 
 Sí, sobre todo por la Long Room de la biblioteca. Reserva online y ve a primera hora para evitar las colas.
 
+### ¿Cuánto cuesta un vuelo barato a Dublín?
+
+Hoy el chollo más barato que tenemos a Dublín cuesta 45 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Dublín en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Centro y sur. Trinity a primera hora, Grafton Street, St Stephen's Green, Merrion Square y museo nacional.
