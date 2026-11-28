@@ -22,7 +22,7 @@ async function pixFile(u) {
     if (t.status !== 200 || /text\/html/i.test(t.headers.get('content-type') || '')) return null;
     const h = new Headers(t.headers);
     h.set('cache-control', txt ? 'public, max-age=60' : 'public, max-age=86400, stale-while-revalidate=604800');
-    h.set('access-control-allow-origin', '*'); h.delete('age');
+    h.set('access-control-allow-origin', '*'); h.delete('age'); h.delete('x-robots-tag'); /* realhunt-img itself says noindex; the photo under this address may be indexed */
     return new Response(t.body, { status: 200, headers: h });
   } catch (e) { return null; }
 }
