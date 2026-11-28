@@ -19078,6 +19078,7 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Sea-view house five minutes from the beach | Italy | €35,000 | size n/a | 87 | https://realhunt.co/deal/Dc32k2tDKLf
 - Corner three-bed condo with three balconies in Downtown Hollywood | United States | €259,800 | 141 m² | 87 | https://realhunt.co/deal/us-hollywood-140-501-290k
 - Apartment with sea view in Falconara Albanese, Cosenza | Italy | €41,000 | 86 m² | 87 | https://realhunt.co/deal/falconara-albanese-41000
+- Renovated two-flat house with a vineyard and vaulted wine cellar near Gornja Radgona | Slovenia | €229,000 | 204 m² | 87 | https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k
 - Character 1888 house with harbour views and a koi pond garden in Pictou, Nova Scotia | Canada | €159,000 | 171 m² | 87 | https://realhunt.co/deal/ca-pictou-ns-1888-house-harbour-views-koi-pond-250k
 - 1927 brick house with a three-season room and pergola garden in Manitowoc, Wisconsin | United States | €227,700 | 146 m² | 87 | https://realhunt.co/deal/us-manitowoc-wi-1927-brick-house-pergola-garden-250k
 - Move-in ready 3-bedroom house with fireplace and garage in Almendra, Guarda | Portugal | €189,900 | 400 m² | 87 | https://realhunt.co/deal/pt-almendra-house-fireplace-garage-balcony-190k
@@ -19110,7 +19111,6 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Renovated detached house with garden and solar panels in Carpignano Salentino, Apulia | Italy | €150,000 | 225 m² | 87 | https://realhunt.co/deal/it-carpignano-salentino-renovated-house-solar-panels-garden-150k
 - Furnished traditional detached house with garden and views in Drosopigi, Laconia | Greece | €90,000 | 63 m² | 87 | https://realhunt.co/deal/gr-drosopigi-furnished-traditional-house-garden-90k
 - Modern 3-bedroom villa with panoramic terraces and garden in Civitaquana, Abruzzo | Italy | €155,000 | 198 m² | 87 | https://realhunt.co/deal/it-civitaquana-modern-villa-panoramic-views-garden-155k
-- Renovated two-flat house with a vineyard and vaulted wine cellar near Gornja Radgona | Slovenia | €229,000 | 204 m² | 87 | https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k
 - Terraced 2-bedroom family house with covered yard in Bishop Auckland, County Durham | United Kingdom | €95,509 | 90 m² | 86 | https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k
 - 2-bedroom terraced house in good condition with rear yard in Hunwick, County Durham | United Kingdom | €95,509 | 80 m² | 86 | https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 - In good condition 3-bedroom house with garden views in Archaio Limani, Corinthia, Peloponnese | Greece | €197,000 | 160 m² | 86 | https://realhunt.co/deal/gr-archaio-limani-good-condition-house-garden-views-197k
@@ -19153,19 +19153,19 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - 4-bedroom house with terrace in Cehegín | Spain | €79,900 | 200 m² | 86 | https://realhunt.co/deal/es-cehegin-79k-37859
 - Hillside kominka with sea views over the Kyoto coast | Japan | €54,280 | size n/a | 86 | https://realhunt.co/deal/Da7vZIFDIuo
 - Single-storey house with a huge lawn on the Seto Inland Sea | Japan | €43,240 | size n/a | 86 | https://realhunt.co/deal/DdWPFmBkdhr
-- 3-bed stone house in the heart of a village | France | €46,000 | size n/a | 86 | https://realhunt.co/deal/Dc-ogTBIKeI
 - Move-in ready 2-bedroom house with river views and terrace in Brigueil-le-Chantre, Vienne | France | €75,000 | 78 m² | 86 | https://realhunt.co/deal/fr-brigueil-le-chantre-renovated-house-river-views-terrace-75k
+- 3-bed stone house in the heart of a village | France | €46,000 | size n/a | 86 | https://realhunt.co/deal/Dc-ogTBIKeI
 - Renovated hilltop house with panoramic sea views | Japan | €57,040 | size n/a | 86 | https://realhunt.co/deal/Dc07Tz9DoUf
 - Freshly renovated five-bedroom house with an ocean view | Japan | €56,120 | 120 m² | 86 | https://realhunt.co/deal/DcTSbXtj9qu
 - Traditional house with ocean views on the Kyoto coast | Japan | €49,680 | size n/a | 86 | https://realhunt.co/deal/DcjKIfMDIaB
+- Move-in ready 3-bedroom townhouse with attic and parking in Lisle, Dordogne | France | €97,000 | 122 m² | 86 | https://realhunt.co/deal/fr-lisle-move-in-ready-townhouse-attic-97k
 - 100-year-old farmhouse with farmland and a storehouse | Japan | €18,400 | size n/a | 86 | https://realhunt.co/deal/DZzpJ7UDSZB
 - White log cabin with a big deck in a lake community | Japan | €54,280 | size n/a | 86 | https://realhunt.co/deal/Dbk8HHgCAHX
-- Move-in ready 3-bedroom townhouse with attic and parking in Lisle, Dordogne | France | €97,000 | 122 m² | 86 | https://realhunt.co/deal/fr-lisle-move-in-ready-townhouse-attic-97k
-- Renovated island house with one of Japan's best sea views | Japan | €57,040 | size n/a | 86 | https://realhunt.co/deal/Db59YYrjN5h
 - Renovated 3-bedroom character house with garden and fireplace in Étais-la-Sauvin, Burgundy | France | €120,000 | 182 m² | 86 | https://realhunt.co/deal/fr-etais-la-sauvin-renovated-character-house-fireplace-garden-120k
+- Renovated island house with one of Japan's best sea views | Japan | €57,040 | size n/a | 86 | https://realhunt.co/deal/Db59YYrjN5h
+- 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne | France | €82,000 | 83 m² | 86 | https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 - 2-bed apartment in Mazatlán, Sinaloa | Mexico | €98,621 | 89 m² | 86 | https://realhunt.co/deal/mazatlan-98621
 - Renovated 2-bed house in Astle, New Brunswick | Canada | €93,111 | 94 m² | 86 | https://realhunt.co/deal/astle-93111
-- 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne | France | €82,000 | 83 m² | 86 | https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 - 2-bed apartment in Mazatlán, Sinaloa | Mexico | €83,298 | 60 m² | 86 | https://realhunt.co/deal/mazatlan-83298
 - Period 3-bedroom village house with terraces and rooftop views in Caunes-Minervois, Languedoc | France | €85,000 | 101 m² | 86 | https://realhunt.co/deal/fr-caunes-minervois-period-house-rooftop-terrace-views-85k
 - Stone cottage in good condition with garden and fireplace in Limenaria, Thasos | Greece | €140,000 | 100 m² | 86 | https://realhunt.co/deal/gr-limenaria-stone-cottage-garden-fireplace-140k
@@ -19222,8 +19222,8 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Brick chalet with three bedrooms one block from the beach in La Aguada, La Paloma | Uruguay | €150,300 | 100 m² | 85 | https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k
 - Sea-view four-bed flat on the 16th floor one block from Marbella beach, Cartagena | Colombia | €203,500 | 132 m² | 85 | https://realhunt.co/deal/co-cartagena-marbella-sea-view-flat-four-bed-750m
 - Three-bedroom house in a gated estate with pool and tennis in El Marqués, Querétaro | Mexico | €152,100 | 146 m² | 85 | https://realhunt.co/deal/mx-queretaro-el-marques-three-bed-house-pool-tennis-3-1m
-- Move-in ready three-bedroom house a short walk from downtown Bedford, Virginia | United States | €227,700 | 109 m² | 85 | https://realhunt.co/deal/us-bedford-va-move-in-ready-house-walk-to-downtown-250k
 - Well maintained 4-bedroom house with garden and lake access in Callac, Brittany | France | €129,000 | 115 m² | 85 | https://realhunt.co/deal/fr-callac-well-maintained-family-house-lake-129k
+- Move-in ready three-bedroom house a short walk from downtown Bedford, Virginia | United States | €227,700 | 109 m² | 85 | https://realhunt.co/deal/us-bedford-va-move-in-ready-house-walk-to-downtown-250k
 - Updated character house with a wood stove and workshop in Liverpool, Nova Scotia | Canada | €140,000 | 155 m² | 85 | https://realhunt.co/deal/ca-liverpool-ns-updated-character-house-workshop-220k
 - Detached house with a 350 m2 garden and garage in San Lorenzo in Campo, Marche | Italy | €120,000 | 130 m² | 85 | https://realhunt.co/deal/it-marche-san-lorenzo-in-campo-house-garden-garage-120k
 - Fully renovated 150 m² semi-detached house with garden in Neudau, Styrian spa country | Austria | €149,000 | 150 m² | 85 | https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k
@@ -19237,8 +19237,8 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - 3-bedroom house with terrace in Puerto Serrano | Spain | €75,000 | 110 m² | 85 | https://realhunt.co/deal/es-puerto-serrano-75k-12088
 - 2-bedroom semi-detached house with fireplace in Polaciones | Spain | €80,000 | 86 m² | 85 | https://realhunt.co/deal/es-polaciones-80k-72000
 - 1-bedroom top-floor flat with pool in Albuñol | Spain | €91,000 | 75 m² | 85 | https://realhunt.co/deal/es-albunol-91k-41469
-- 2-bedroom flat with patio in Cartagena | Spain | €88,000 | 60 m² | 85 | https://realhunt.co/deal/es-cartagena-88k-38250
 - 2-bedroom house with garden, fireplace and garages in Saint-Éloy-les-Mines, Auvergne | France | €88,000 | 90 m² | 85 | https://realhunt.co/deal/fr-saint-eloy-les-mines-house-garden-fireplace-cellar-88k
+- 2-bedroom flat with patio in Cartagena | Spain | €88,000 | 60 m² | 85 | https://realhunt.co/deal/es-cartagena-88k-38250
 - 2-bedroom house with terrace in Cieza | Spain | €60,000 | 96 m² | 85 | https://realhunt.co/deal/es-cieza-60k-59837
 - 1-bedroom flat with pool in Sant Jaume d'Enveja | Spain | €91,000 | 68 m² | 85 | https://realhunt.co/deal/es-sant-jaume-d-enveja-91k-15282
 - 2-bedroom flat in El Ejido | Spain | €98,000 | 79 m² | 85 | https://realhunt.co/deal/es-el-ejido-98k-28806
@@ -19314,6 +19314,7 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Sea-view studio five minutes from the beach | Italy | €45,000 | size n/a | 84 | https://realhunt.co/deal/DcyzSIdjOz6
 - Renovated country house with garden and vineyard views near Acqui Terme | Italy | €180,000 | 200 m² | 84 | https://realhunt.co/deal/it-piedmont-acqui-terme-country-house-garden-180k
 - Three-bedroom seaside house with a paved courtyard in Torremezzo di Falconara, Calabria | Italy | €85,000 | 101 m² | 84 | https://realhunt.co/deal/it-calabria-torremezzo-three-bed-courtyard-85k
+- Renovated single-storey house with a 50 m² terrace and big garden in Častohostice | Czech Republic | €159,600 | 109 m² | 84 | https://realhunt.co/deal/cz-castohostice-renovated-four-room-house-big-garden-160k
 - Traditional 3-bedroom house with garden and two annexes in São Miguel do Pinheiro, Alentejo | Portugal | €125,000 | 100 m² | 84 | https://realhunt.co/deal/pt-sao-miguel-do-pinheiro-traditional-house-annexes-fireplaces-125k
 - 3-bedroom country house with mountain views, garden and fireplace in Barinas, Murcia | Spain | €133,500 | 116 m² | 84 | https://realhunt.co/deal/es-barinas-country-house-mountain-views-fireplace-134k
 - Single-storey 138 m² home with garden below the mountains in Zupci, near Bar | Montenegro | €175,000 | 138 m² | 84 | https://realhunt.co/deal/me-zupci-single-storey-home-mountain-view-175k
@@ -19338,14 +19339,14 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - 2-bedroom apartment with garden in Murcia | Spain | €97,000 | 60 m² | 84 | https://realhunt.co/deal/es-murcia-97k-60666
 - 3-bedroom stone house with garden, terrace and plot in Joussé, Vienne, Poitou-Charentes | France | €95,000 | 83 m² | 84 | https://realhunt.co/deal/fr-jousse-stone-house-courtyard-garden-95k
 - 3-bedroom house with fireplace in Quirós | Spain | €93,000 | 240 m² | 84 | https://realhunt.co/deal/es-quiros-93k-41930
-- House on 7,600 m² with a new guest cabin | Sweden | €53,000 | size n/a | 84 | https://realhunt.co/deal/DbC0D4RoLzc
 - Move-in ready 2-bedroom house with garden and terrace in Saint-Pierre-Bellevue, Creuse | France | €99,000 | 81 m² | 84 | https://realhunt.co/deal/fr-saint-pierre-bellevue-ready-house-garden-fireplace-99k
-- Wooden house with a private beachfront | Japan | €56,120 | size n/a | 84 | https://realhunt.co/deal/DcEQh3AjBbN
+- House on 7,600 m² with a new guest cabin | Sweden | €53,000 | size n/a | 84 | https://realhunt.co/deal/DbC0D4RoLzc
 - Fully renovated 3-bedroom village house with fireplace in Lacombe, Languedoc | France | €99,000 | 85 m² | 84 | https://realhunt.co/deal/fr-lacombe-renovated-stone-village-house-beams-99k
+- Wooden house with a private beachfront | Japan | €56,120 | size n/a | 84 | https://realhunt.co/deal/DcEQh3AjBbN
 - Simple lakeside holiday cottage with extra sleeping cabins | Sweden | €64,000 | 50 m² | 84 | https://realhunt.co/deal/DczrZZlCl9L
 - Renovated 2-bedroom village house with fireplace and cellar in La Bastide-de-Besplas, Ariège | France | €99,510 | 102 m² | 84 | https://realhunt.co/deal/fr-la-bastide-de-besplas-renovated-village-house-fireplace-100k
-- 2-bed apartment in Mazatlán, Sinaloa | Mexico | €83,448 | 60 m² | 84 | https://realhunt.co/deal/mazatlan-83448
 - Renovated 3-bedroom townhouse with cellar and clear views in Lacaune, Tarn | France | €85,000 | 84 m² | 84 | https://realhunt.co/deal/fr-lacaune-renovated-townhouse-cellar-views-85k
+- 2-bed apartment in Mazatlán, Sinaloa | Mexico | €83,448 | 60 m² | 84 | https://realhunt.co/deal/mazatlan-83448
 - Renovated stone house with garden and countryside views in La Salvetat-Peyralès, Aveyron | France | €115,000 | 116 m² | 84 | https://realhunt.co/deal/fr-la-salvetat-peyrales-renovated-stone-house-garden-views-115k
 - Bright 3-bedroom house in good condition with garage in Limoux, Aude, Languedoc | France | €119,840 | 125 m² | 84 | https://realhunt.co/deal/fr-limoux-bright-house-garage-workshop-120k
 - 3-bedroom village house with river views and outbuilding in Pressac, Vienne | France | €99,950 | 103 m² | 84 | https://realhunt.co/deal/fr-pressac-village-house-river-views-outbuilding-100k
@@ -19375,7 +19376,6 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Ground-floor 2-bedroom house with views and stove heating in Milies, Pelion, Magnesia | Greece | €125,000 | 61 m² | 84 | https://realhunt.co/deal/gr-milies-ground-floor-detached-house-views-125k
 - Renovated 2-bedroom house with balcony and wood-burning stove in Candal, Viseu, Beira Alta | Portugal | €160,000 | 131 m² | 84 | https://realhunt.co/deal/pt-candal-renovated-storey-house-wood-stove-160k
 - Renovated 1920s villa with a glazed veranda and double garage in Lenhovda, Småland | Sweden | €178,900 | 138 m² | 84 | https://realhunt.co/deal/se-lenhovda-renovated-1920s-villa-glazed-veranda-179k
-- Renovated single-storey house with a 50 m² terrace and big garden in Častohostice | Czech Republic | €159,600 | 109 m² | 84 | https://realhunt.co/deal/cz-castohostice-renovated-four-room-house-big-garden-160k
 - 2-bedroom flat with a Lake Como view terrace | Italy | €85,000 | 69 m² | 83 | https://realhunt.co/deal/lake-como-peglio-85000
 - Fully modernised 1920 house with a new roof near Randers | Denmark | €93,600 | 88 m² | 83 | https://realhunt.co/deal/dk-jennum-93k-8c1463
 - Year-round wooden chalet with garden and pool access near Lake Zurich | Switzerland | €80,700 | 50 m² | 83 | https://realhunt.co/deal/ch-gommiswald-75k-93656
@@ -19401,12 +19401,13 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Vaulted house near the Puglia coast | Italy | €49,000 | size n/a | 83 | https://realhunt.co/deal/DceAZ_xjMzt
 - Stone house with a terrace and mountain views | Italy | €59,000 | 119 m² | 83 | https://realhunt.co/deal/Dc_kLRrDKqS
 - Duplex in Acquedolci, Messina | Italy | €49,000 | 81 m² | 83 | https://realhunt.co/deal/acquedolci-49000
+- Renovated stone house with a fireplace in the Monte Amiata woods at Selva, Santa Fiora | Italy | €99,000 | 120 m² | 83 | https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
 - Renovated village house with an A3 energy rating near Killala harbour, Mayo | Ireland | €170,000 | 95 m² | 83 | https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k
 - Well-kept three-bed semi-detached house with solar panels in Enniskillen, Fermanagh | United Kingdom | €161,000 | 107 m² | 83 | https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k
 - Fully renovated 3-bedroom house with terrace and views in Algueña, Alicante | Spain | €125,000 | 101 m² | 83 | https://realhunt.co/deal/es-alguena-renovated-house-terrace-mountain-views-125k
 - Refurbished period townhouse with a double garage in Lack village, County Fermanagh | United Kingdom | €198,400 | 107 m² | 83 | https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k
-- Two-storey stone house facing the Libyan Sea in Koutsounari, south Crete | Greece | €195,000 | 88 m² | 83 | https://realhunt.co/deal/gr-crete-koutsounari-stone-house-libyan-sea-view-195k
 - Move-in ready 3-bedroom house with garden and views in Sousel, Portalegre, Alentejo | Portugal | €95,000 | 70 m² | 83 | https://realhunt.co/deal/pt-sousel-stream-views-fireplace-garden-house-95k
+- Two-storey stone house facing the Libyan Sea in Koutsounari, south Crete | Greece | €195,000 | 88 m² | 83 | https://realhunt.co/deal/gr-crete-koutsounari-stone-house-libyan-sea-view-195k
 - Furnished two-bedroom house with Moray Firth sea views in the harbour town of Macduff | United Kingdom | €126,500 | 70 m² | 83 | https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k
 - Four-bedroom village house with a guest flat and covered terrace in Secinaro, Abruzzo | Italy | €95,000 | 171 m² | 83 | https://realhunt.co/deal/it-abruzzo-secinaro-four-bed-guest-flat-95k
 - Three-bedroom townhouse with two terraces in La Marina, Costa Blanca | Spain | €160,000 | 116 m² | 83 | https://realhunt.co/deal/es-costa-blanca-la-marina-townhouse-160k
@@ -19417,13 +19418,13 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - High-floor two-bedroom with city views at Commodore Plaza, Aventura | United States | €232,100 | 100 m² | 83 | https://realhunt.co/deal/us-aventura-2750-2404-259k
 - Renovated high-floor two-bedroom with skyline and sunset views in Aventura | United States | €313,600 | 149 m² | 83 | https://realhunt.co/deal/us-aventura-18011-1904-350k
 - Sunset-view two-bedroom at waterfront Commodore Plaza, Aventura | United States | €264,300 | 118 m² | 83 | https://realhunt.co/deal/us-aventura-2750-2208-295k
-- 2-bedroom house with terrace in San Pedro del Pinatar | Spain | €99,950 | 57 m² | 83 | https://realhunt.co/deal/es-san-pedro-del-pinatar-99k-91782
 - Village house with 3 bedrooms, office and attic in Quillan, Aude, Languedoc | France | €69,000 | 70 m² | 83 | https://realhunt.co/deal/fr-quillan-village-house-character-attic-69k
+- 2-bedroom house with terrace in San Pedro del Pinatar | Spain | €99,950 | 57 m² | 83 | https://realhunt.co/deal/es-san-pedro-del-pinatar-99k-91782
 - 2-bedroom apartment with terrace in Amposta | Spain | €97,900 | 62 m² | 83 | https://realhunt.co/deal/es-amposta-97k-10966
 - 1-bedroom country house in Polaciones | Spain | €76,000 | 70 m² | 83 | https://realhunt.co/deal/es-polaciones-76k-71631
+- 3-bedroom village house with garden and terrace in Montfranc, Aveyron | France | €75,000 | 70 m² | 83 | https://realhunt.co/deal/fr-montfranc-village-house-garden-terrace-75k
 - 1-bedroom apartment with pool in Torrevieja | Spain | €99,900 | 47 m² | 83 | https://realhunt.co/deal/es-torrevieja-99k-86111
 - 1-bedroom apartment with pool in Catral | Spain | €99,000 | 57 m² | 83 | https://realhunt.co/deal/es-catral-99k-61991
-- 3-bedroom village house with garden and terrace in Montfranc, Aveyron | France | €75,000 | 70 m² | 83 | https://realhunt.co/deal/fr-montfranc-village-house-garden-terrace-75k
 - Two-bedroom village house with large garden and double garage in Jouac, Limousin | France | €80,000 | 77 m² | 83 | https://realhunt.co/deal/fr-jouac-village-house-garden-garage-80k
 - 1927 country home with glazed sunroom and geothermal heating on 2,880 m² | Sweden | €68,000 | 100 m² | 83 | https://realhunt.co/deal/DdFnbsHiEFB
 - Sea-view cabin with swimming access and boat mooring | Sweden | €64,000 | 36 m² | 83 | https://realhunt.co/deal/DdP0Csyilzz
@@ -19431,8 +19432,8 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Renovated 2-bedroom village house with garden and terrace in Treignac, Corrèze | France | €114,450 | 101 m² | 83 | https://realhunt.co/deal/fr-treignac-renovated-village-house-courtyard-terrace-114k
 - Fully renovated 3-bedroom stone village house with cellar in Beaumontois-en-Périgord, Dordogne | France | €124,800 | 116 m² | 83 | https://realhunt.co/deal/fr-beaumontois-en-perigord-renovated-stone-village-house-cellar-125k
 - Renovated 3-bedroom village house with garden and views in Davejean, Aude | France | €99,000 | 80 m² | 83 | https://realhunt.co/deal/fr-davejean-renovated-village-house-garden-views-99k
-- Two-bedroom apartment with two balconies in a historic village | Italy | €16,000 | 40 m² | 83 | https://realhunt.co/deal/Dcsm9sZoDMp
 - Move-in ready 3-bedroom house with garden and terrace in Saint-Sulpice-Laurière, Limousin | France | €98,000 | 83 m² | 83 | https://realhunt.co/deal/fr-saint-sulpice-lauriere-ready-detached-house-garden-terrace-98k
+- Two-bedroom apartment with two balconies in a historic village | Italy | €16,000 | 40 m² | 83 | https://realhunt.co/deal/Dcsm9sZoDMp
 - Renovated 1-bed house in Perryville, Arkansas | United States | €91,599 | 75 m² | 83 | https://realhunt.co/deal/perryville-91599
 - Move-in ready 3-bedroom stone house with garden and terrace in Chalvraines, Haute-Marne | France | €81,700 | 82 m² | 83 | https://realhunt.co/deal/fr-chalvraines-stone-house-garden-terrace-cellar-82k
 - Renovated 3-bedroom house with garden and garage in Les Gours, Charente | France | €127,000 | 126 m² | 83 | https://realhunt.co/deal/fr-les-gours-renovated-house-enclosed-garden-127k
@@ -19467,7 +19468,6 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Renovated 2-bedroom period house with beams and balcony in Labastide-d'Armagnac, Landes | France | €114,000 | 101 m² | 83 | https://realhunt.co/deal/fr-labastide-d-armagnac-renovated-period-stone-house-114k
 - Renovated 3-bedroom house with garden and hill views in Monte Castello di Vibio, Umbria | Italy | €179,000 | 150 m² | 83 | https://realhunt.co/deal/it-monte-castello-di-vibio-renovated-house-hill-views-garden-179k
 - Historic 3-bedroom townhouse with fireplace and views in Lari, Tuscany | Italy | €169,000 | 135 m² | 83 | https://realhunt.co/deal/it-lari-historic-townhouse-fireplace-views-169k
-- Renovated stone house with a fireplace in the Monte Amiata woods at Selva, Santa Fiora | Italy | €99,000 | 120 m² | 83 | https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
 - Renovated beachfront bungalow with a corner terrace and fireplace | Spain | €249,000 | 80 m² | 82 | https://realhunt.co/deal/es-denia-249k-235125
 - 2-bed flat between Jávea and Moraira with lagoon pools, 700 m from the cove | Spain | €190,000 | 85 m² | 82 | https://realhunt.co/deal/es-cumbre-del-sol-190k-503985
 - Renovated, furnished studio in Golf del Sur with pool and gardens | Spain | €158,000 | 55 m² | 82 | https://realhunt.co/deal/es-golf-del-sur-158k-368775
@@ -19487,22 +19487,24 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Easy-living garden townhouse in quiet Herborg | Denmark | €89,100 | 79 m² | 82 | https://realhunt.co/deal/dk-herborg-89k-d18595
 - Old railway house in the forest on a 2,080 m² plot | Denmark | €80,300 | 70 m² | 82 | https://realhunt.co/deal/dk-tylstrup-80k-3cfe80
 - Two-bedroom apartment with terrace in a historic Tuscan village | Italy | €16,000 | 51 m² | 82 | https://realhunt.co/deal/DdSm-JkiJem
+- Restored Prekmurje farmhouse with antique furniture in Ivanjševci, Goričko | Slovenia | €105,000 | 78 m² | 82 | https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
+- Semi-detached 3-bedroom house with garden, orchard and barn in Cercoux, Charente-Maritime | France | €148,000 | 144 m² | 82 | https://realhunt.co/deal/fr-cercoux-semi-detached-house-orchard-barn-148k
+- Village cottage with a private garden and a hill-view balcony in Loazzolo, Piedmont | Italy | €68,000 | 87 m² | 82 | https://realhunt.co/deal/it-loazzolo-village-cottage-garden-hill-view-68k
 - Recently built three-bed house three blocks from the beach in La Paloma, Rocha | Uruguay | €150,300 | 90 m² | 82 | https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k
 - Renovated 1790 townhouse with garden and hill views in Ruota, near Lucca | Italy | €130,000 | 95 m² | 82 | https://realhunt.co/deal/it-tuscany-capannori-ruota-townhouse-garden-130k
-- Semi-detached 3-bedroom house with garden, orchard and barn in Cercoux, Charente-Maritime | France | €148,000 | 144 m² | 82 | https://realhunt.co/deal/fr-cercoux-semi-detached-house-orchard-barn-148k
 - Four-bed heritage house with tin ceilings and flower gardens in downtown Summerside | Canada | €190,700 | 156 m² | 82 | https://realhunt.co/deal/ca-summerside-pe-heritage-house-tin-ceilings-300k
-- Renovated stone house inside the walls of Gaglietole Castle, Umbria | Italy | €125,000 | 125 m² | 82 | https://realhunt.co/deal/it-umbria-collazzone-castle-stone-house-125k
 - 4-bedroom stone house with courtyard garden and wood stove in Yvignac-la-Tour, Côtes-d'Armor | France | €128,400 | 124 m² | 82 | https://realhunt.co/deal/fr-yvignac-la-tour-stone-house-courtyard-garden-fireplace-128k
+- Renovated stone house inside the walls of Gaglietole Castle, Umbria | Italy | €125,000 | 125 m² | 82 | https://realhunt.co/deal/it-umbria-collazzone-castle-stone-house-125k
 - Restored stone courtyard house with a sea-view roof terrace in Gytheio | Greece | €195,000 | 85 m² | 82 | https://realhunt.co/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
 - Renovated period flat with vaulted ceilings in central Acqui Terme, Piedmont | Italy | €140,000 | 120 m² | 82 | https://realhunt.co/deal/it-piedmont-acqui-terme-vaulted-period-flat-140k
 - Fully renovated two-bedroom townhouse with title deeds in Paralimni, Famagusta | Cyprus | €187,000 | 74 m² | 82 | https://realhunt.co/deal/cy-paralimni-renovated-townhouse-title-deeds-187k
 - Renovated two-bedroom end terrace with garage in historic Greyabbey, Northern Ireland | United Kingdom | €195,400 | 80 m² | 82 | https://realhunt.co/deal/uk-greyabbey-renovated-end-terrace-garage-170k
 - Renovated 4-bedroom village house with terrace and views in Bélarga, Hérault | France | €150,000 | 120 m² | 82 | https://realhunt.co/deal/fr-belarga-renovated-village-house-terrace-views-150k
 - Well maintained 4-bedroom townhouse with garden and terrace in Richelieu, Indre-et-Loire | France | €148,400 | 131 m² | 82 | https://realhunt.co/deal/fr-richelieu-well-maintained-townhouse-walled-garden-148k
+- Move-in ready 4-bedroom village house with garden and land in Aspet, Haute-Garonne | France | €140,000 | 132 m² | 82 | https://realhunt.co/deal/fr-aspet-move-in-ready-house-garden-140k
 - Three-bedroom house with a barbecue patio near the rambla in Colonia del Sacramento | Uruguay | €186,300 | 113 m² | 82 | https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k
 - Four-bedroom house on about five acres in Saint Andrews, New Brunswick | Canada | €190,700 | 150 m² | 82 | https://realhunt.co/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k
 - Three-bedroom house in a gated complex with a pool in Puerto Vallarta, Jalisco | Mexico | €160,200 | 94 m² | 82 | https://realhunt.co/deal/mx-puerto-vallarta-three-bed-house-pool-condo-3-25m
-- Move-in ready 4-bedroom village house with garden and land in Aspet, Haute-Garonne | France | €140,000 | 132 m² | 82 | https://realhunt.co/deal/fr-aspet-move-in-ready-house-garden-140k
 - Misawa-built family house with a partial sea view on Awaji Island, Hyogo | Japan | €54,300 | 91 m² | 82 | https://realhunt.co/deal/jp-awaji-misawa-house-54k-788413
 - Move-in ready villa with modern kitchen, big terrace and open field views near Høng | Denmark | €160,000 | 101 m² | 82 | https://realhunt.co/deal/dk-hoeng-saeby-move-in-ready-villa-1195k-dkk
 - Two-bed condo with a split plan over the gardens of Las Vistas, Doral | United States | €255,400 | 96 m² | 82 | https://realhunt.co/deal/us-doral-8290-236-285k
@@ -19510,15 +19512,15 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Golf course and skyline views from a two-bedroom at Coronado, Aventura | United States | €237,400 | 106 m² | 82 | https://realhunt.co/deal/us-aventura-20335-2302-265k
 - Waterfront two-bedroom plus den with two balconies at El Prado, Aventura | United States | €233,000 | 145 m² | 82 | https://realhunt.co/deal/us-aventura-18041-1201-260k
 - Renovated chalet with garden in a green campsite in the Neuchâtel hills | Switzerland | €70,100 | 30 m² | 82 | https://realhunt.co/deal/ch-lignieres-65k-24005
-- 2-bedroom ground-floor flat with garden and mountain views in Anna | Spain | €96,000 | 61 m² | 82 | https://realhunt.co/deal/es-anna-96k-34774
 - 4-bedroom townhouse with garden, fireplace and land in Nogent-le-Roi, Eure-et-Loir | France | €133,000 | 125 m² | 82 | https://realhunt.co/deal/fr-nogent-le-roi-traditional-townhouse-garden-fireplace-133k
+- 2-bedroom ground-floor flat with garden and mountain views in Anna | Spain | €96,000 | 61 m² | 82 | https://realhunt.co/deal/es-anna-96k-34774
 - Move-in ready 2-bedroom house with garden and cellar in Verteuil-sur-Charente, Charente | France | €105,000 | 87 m² | 82 | https://realhunt.co/deal/fr-verteuil-sur-charente-charming-village-house-garden-105k
 - Flat with sea views in Roses | Spain | €97,000 | 47 m² | 82 | https://realhunt.co/deal/es-roses-97k-57061
 - Renovated 3-bedroom house with garden and outbuildings in La Trimouille, Poitou-Charentes | France | €100,000 | 75 m² | 82 | https://realhunt.co/deal/fr-la-trimouille-renovated-house-garden-outbuildings-100k
 - 2-bedroom apartment with mountain views in Garrucha | Spain | €98,000 | 59 m² | 82 | https://realhunt.co/deal/es-garrucha-98k-95417
 - 1-bedroom apartment in Murcia | Spain | €85,000 | 46 m² | 82 | https://realhunt.co/deal/es-murcia-85k-23435
-- Well-kept family home on a big plot | Sweden | €83,000 | size n/a | 82 | https://realhunt.co/deal/Db91qMLIG7D
 - Move-in ready 2-bedroom village house with terrace in Labruguière, Tarn, Midi-Pyrénées | France | €115,000 | 97 m² | 82 | https://realhunt.co/deal/fr-labruguiere-ready-village-house-terrace-cellar-115k
+- Well-kept family home on a big plot | Sweden | €83,000 | size n/a | 82 | https://realhunt.co/deal/Db91qMLIG7D
 - Restored 2-bedroom house with barn and garden in Chef-Boutonne, Deux-Sèvres, Poitou-Charentes | France | €101,750 | 90 m² | 82 | https://realhunt.co/deal/fr-chef-boutonne-restored-house-barn-garden-102k
 - Mountain country house with big outdoor space | Spain | €60,000 | size n/a | 82 | https://realhunt.co/deal/Dc26I9MkYDj
 - Well maintained 3-bedroom house with garden and garage in L'Absie, Deux-Sèvres | France | €114,400 | 102 m² | 82 | https://realhunt.co/deal/fr-l-absie-well-maintained-house-garden-garage-114k
@@ -19551,8 +19553,6 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Stone house with canal views, garden and fireplace in Rohan, Morbihan, Brittany | France | €156,600 | 130 m² | 82 | https://realhunt.co/deal/fr-rohan-canal-views-stone-house-garden-156k
 - Move-in-ready 3-bedroom apartment with garden and panoramic views in Cascio, Tuscany | Italy | €210,000 | 145 m² | 82 | https://realhunt.co/deal/it-cascio-medieval-walls-garden-panoramic-views-210k
 - Renovated house with private courtyard and fireplace in Collebaldo, Umbria | Italy | €82,000 | 76 m² | 82 | https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k
-- Restored Prekmurje farmhouse with antique furniture in Ivanjševci, Goričko | Slovenia | €105,000 | 78 m² | 82 | https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
-- Village cottage with a private garden and a hill-view balcony in Loazzolo, Piedmont | Italy | €68,000 | 87 m² | 82 | https://realhunt.co/deal/it-loazzolo-village-cottage-garden-hill-view-68k
 - 'La Casa Felice': a 2-bed home in an Umbrian hill village for €48k | Italy | €43,500 | 77 m² | 81 | https://realhunt.co/deal/it-san-venanzo-48k-knitz9
 - Charming renovated flat by Parque Taoro with its own street entrance | Spain | €173,000 | 66 m² | 81 | https://realhunt.co/deal/es-puerto-de-la-cruz-173k-078511
 - Bright 2-bed flat with open views and a palm-fringed pool in Cumbre del Sol | Spain | €190,000 | 85 m² | 81 | https://realhunt.co/deal/es-cumbre-del-sol-190k-901839
@@ -19580,42 +19580,42 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Renovated townhouse with new kitchen and air conditioning in Masseube, Gers | France | €69,500 | 70 m² | 81 | https://realhunt.co/deal/fr-masseube-gers-renovated-townhouse-70k
 - Renovated 3-bedroom house with garden and terrace in Montluçon, Allier | France | €139,000 | 115 m² | 81 | https://realhunt.co/deal/fr-montlucon-renovated-house-garden-terrace-139k
 - 3-bedroom house in good condition with garden and views in Dommartin, Burgundy | France | €140,000 | 120 m² | 81 | https://realhunt.co/deal/fr-dommartin-good-condition-house-garden-views-140k
-- Renovated country house with panoramic porch and olive grove near Arpino, Lazio | Italy | €180,000 | 147 m² | 81 | https://realhunt.co/deal/it-lazio-arpino-renovated-country-house-olive-grove-180k
 - Renovated 4-bedroom house with terrace in Celorico da Beira, Beira Interior | Portugal | €160,000 | 108 m² | 81 | https://realhunt.co/deal/pt-celorico-da-beira-renovated-house-terrace-historic-centre-160k
 - Renovated 3-bedroom stone house with garden and land in Le Gué-de-Velluire, Vendée | France | €143,750 | 125 m² | 81 | https://realhunt.co/deal/fr-le-gue-de-velluire-renovated-stone-house-garden-144k
+- Renovated country house with panoramic porch and olive grove near Arpino, Lazio | Italy | €180,000 | 147 m² | 81 | https://realhunt.co/deal/it-lazio-arpino-renovated-country-house-olive-grove-180k
 - Restored 3-bedroom house with garden and terrace in Saint-Antonin-Noble-Val, Tarn-et-Garonne | France | €139,000 | 110 m² | 81 | https://realhunt.co/deal/fr-saint-antonin-noble-val-restored-period-house-garden-139k
 - Three-bedroom house in a gated community with a pool in Mazatlán, Sinaloa | Mexico | €143,000 | 75 m² | 81 | https://realhunt.co/deal/mx-mazatlan-three-bed-house-gated-pool-2-9m
 - Renovated town house with a central patio in the centre of La Charité-sur-Loire, Burgundy | France | €119,500 | 156 m² | 81 | https://realhunt.co/deal/fr-la-charite-sur-loire-town-house-patio-119k
 - Beamed stone duplex with a lake-view garden and garage above Lake Iseo, Parzanica | Italy | €100,000 | 80 m² | 81 | https://realhunt.co/deal/it-lake-iseo-parzanica-beamed-duplex-100k
-- Traditional two-bedroom cottage with wood burner and large garden in Whithorn, Galloway | United Kingdom | €121,000 | 67 m² | 81 | https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k
 - Move-in ready 4-bedroom bungalow with garden and terrace in Adriers, Vienne | France | €130,800 | 100 m² | 81 | https://realhunt.co/deal/fr-adriers-move-in-ready-bungalow-garden-131k
+- Traditional two-bedroom cottage with wood burner and large garden in Whithorn, Galloway | United Kingdom | €121,000 | 67 m² | 81 | https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k
 - 3-bedroom house with garden, fireplace and land in Berrien, Finistère | France | €126,600 | 107 m² | 81 | https://realhunt.co/deal/fr-berrien-village-house-garden-fireplace-cellar-127k
-- Bright three-floor house with terraces facing Lake Omodeo in Soddì, Sardinia | Italy | €150,000 | 150 m² | 81 | https://realhunt.co/deal/it-sardinia-soddi-lake-omodeo-view-house-150k
 - 2-bedroom house with garden, parking and views in Lézignan-Corbières, Aude | France | €127,000 | 109 m² | 81 | https://realhunt.co/deal/fr-lezignan-corbieres-house-garden-views-parking-127k
+- Bright three-floor house with terraces facing Lake Omodeo in Soddì, Sardinia | Italy | €150,000 | 150 m² | 81 | https://realhunt.co/deal/it-sardinia-soddi-lake-omodeo-view-house-150k
 - 2-bedroom house with garden, land and mezzanine office in Confolens, Charente | France | €99,000 | 85 m² | 81 | https://realhunt.co/deal/fr-confolens-mezzanine-office-house-garden-99k
 - Stone 3-bedroom townhouse with shared garden in Saint-Séverin, Charente | France | €89,250 | 79 m² | 81 | https://realhunt.co/deal/fr-saint-severin-stone-townhouse-shared-garden-character-89k
+- Restored 2-bedroom townhouse with garden and fireplace in Bourbonne-les-Bains, Haute-Marne | France | €138,000 | 118 m² | 81 | https://realhunt.co/deal/fr-bourbonne-les-bains-restored-stone-townhouse-garden-terrace-138k
 - Two-bedroom with a screened balcony over the fairways at Coronado Tower II | United States | €267,900 | 122 m² | 81 | https://realhunt.co/deal/us-aventura-20301-523-299k
 - Winter-proof wooden chalet by a stream in the Valais Alps | Switzerland | €74,900 | 48 m² | 81 | https://realhunt.co/deal/ch-raron-70k-61979
-- Restored 2-bedroom townhouse with garden and fireplace in Bourbonne-les-Bains, Haute-Marne | France | €138,000 | 118 m² | 81 | https://realhunt.co/deal/fr-bourbonne-les-bains-restored-stone-townhouse-garden-terrace-138k
 - 1-bedroom house with patio in Calañas | Spain | €69,000 | 65 m² | 81 | https://realhunt.co/deal/es-calanas-69k-50943
 - 3-bedroom house with terrace, cellar and garage in Le Donjon, Allier | France | €105,000 | 90 m² | 81 | https://realhunt.co/deal/fr-le-donjon-village-house-terrace-cellar-garage-105k
 - 1-bedroom house with terrace in Torrevieja | Spain | €99,900 | 48 m² | 81 | https://realhunt.co/deal/es-torrevieja-99k-92433
 - Well maintained 3-bedroom detached house with garage and terrace in Champagne-Mouton, Charente | France | €125,000 | 90 m² | 81 | https://realhunt.co/deal/fr-champagne-mouton-detached-house-garage-terrace-views-125k
-- 2-bedroom flat with patio in Manresa | Spain | €61,990 | 55 m² | 81 | https://realhunt.co/deal/es-manresa-61k-18808
 - Well-insulated 2-bedroom house with terrace and land in Caunes-Minervois, Aude, Languedoc | France | €98,000 | 84 m² | 81 | https://realhunt.co/deal/fr-caunes-minervois-insulated-house-terrace-village-98k
+- 2-bedroom flat with patio in Manresa | Spain | €61,990 | 55 m² | 81 | https://realhunt.co/deal/es-manresa-61k-18808
 - 3-bedroom flat with mountain views in Reinosa | Spain | €85,000 | 80 m² | 81 | https://realhunt.co/deal/es-reinosa-85k-84223
 - Cottage with garden and valley views in Nanteuil-en-Vallée, Charente | France | €71,500 | 67 m² | 81 | https://realhunt.co/deal/fr-nanteuil-en-vallee-cottage-garden-valley-views-72k
 - Move-in ready 1-bedroom house with barn and land in Saint-Sébastien, Creuse | France | €85,000 | 69 m² | 81 | https://realhunt.co/deal/fr-saint-sebastien-ready-house-barn-terrace-85k
 - 2-bedroom flat with terrace in Bejís | Spain | €65,000 | 69 m² | 81 | https://realhunt.co/deal/es-bejis-65k-97644
-- 2-bedroom house in Benamargosa | Spain | €95,995 | 56 m² | 81 | https://realhunt.co/deal/es-benamargosa-95k-50868
 - 2-bedroom village house with garden and barn in Combiers, Charente | France | €88,000 | 79 m² | 81 | https://realhunt.co/deal/fr-combiers-village-house-garden-barn-88k
+- 2-bedroom house in Benamargosa | Spain | €95,995 | 56 m² | 81 | https://realhunt.co/deal/es-benamargosa-95k-50868
 - Three-level village house with attic bedroom in Espéraza, Aude, Languedoc | France | €75,000 | 75 m² | 81 | https://realhunt.co/deal/fr-esperaza-village-house-quiet-multilevel-attic-75k
 - Japanese-style home with an engawa and garden in a hot spring town | Japan | €91,080 | size n/a | 81 | https://realhunt.co/deal/DbA4_hKEThx
 - House renovated since 2017, with big garages | Sweden | €82,000 | size n/a | 81 | https://realhunt.co/deal/Dbt-d51AaH3
 - Nine-room 1960s farmhouse with an earthen kura near Lake Biwa | Japan | €62,560 | size n/a | 81 | https://realhunt.co/deal/Dc56aI-icMP
+- Renovated 2-bedroom village house with private garden and barn in Barro, Charente | France | €120,000 | 105 m² | 81 | https://realhunt.co/deal/fr-barro-renovated-house-private-garden-barn-120k
 - Hand-hewn 1941 log house in the heart of Telemark | Norway | €65,431 | size n/a | 81 | https://realhunt.co/deal/DaYkWXMiFX4
 - Rustic stone house with courtyard, balcony and several outbuildings | Italy | €64,000 | size n/a | 81 | https://realhunt.co/deal/Dc26pZMj0VD
-- Renovated 2-bedroom village house with private garden and barn in Barro, Charente | France | €120,000 | 105 m² | 81 | https://realhunt.co/deal/fr-barro-renovated-house-private-garden-barn-120k
 - Renovated 2-bed house in Beeville, Texas | United States | €95,089 | 74 m² | 81 | https://realhunt.co/deal/beeville-95089
 - Renovated condo in Little River, South Carolina | United States | €88,800 | 63 m² | 81 | https://realhunt.co/deal/little-river-92471
 - Updated 2-bed house in Hughes Brook, Newfoundland | Canada | €92,552 | 62 m² | 81 | https://realhunt.co/deal/hughes-brook-92552
@@ -19666,24 +19666,24 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Three-bedroom village house with terrace and Serra da Lousã views near Penacova | Portugal | €189,000 | 95 m² | 80 | https://realhunt.co/deal/pt-centro-penacova-paradela-village-house-views-189k
 - Two-bedroom corner duplex with mountain-view terrace in Alcalá de la Selva | Spain | €177,000 | 112 m² | 80 | https://realhunt.co/deal/es-teruel-alcala-de-la-selva-duplex-mountain-terrace-177k
 - Renovated stone house with terrace in medieval Arcidosso, Monte Amiata | Italy | €115,000 | 100 m² | 80 | https://realhunt.co/deal/it-tuscany-arcidosso-stone-house-terrace-115k
-- Sea-view two-bed end-of-terrace house above the Atlantic in Kilkieran, Connemara | Ireland | €230,000 | 102 m² | 80 | https://realhunt.co/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k
 - Stone house with 1454 m² garden in Faux-en-Périgord, Dordogne | France | €138,450 | 117 m² | 80 | https://realhunt.co/deal/fr-faux-en-perigord-stone-house-garden-village-138k
+- Sea-view two-bed end-of-terrace house above the Atlantic in Kilkieran, Connemara | Ireland | €230,000 | 102 m² | 80 | https://realhunt.co/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k
 - Three-bedroom villa with attic and land in Aldeia Nova de São Bento, Beja, Alentejo | Portugal | €165,000 | 156 m² | 80 | https://realhunt.co/deal/pt-aldeia-nova-de-sao-bento-central-villa-double-glazed-attic-165k
 - Traditional 3-bedroom house with double garage and large plot in Bonnat, Creuse | France | €149,000 | 130 m² | 80 | https://realhunt.co/deal/fr-bonnat-traditional-country-house-garden-149k
-- Furnished two-bedroom flat with sea views in Nea Fokea, Kassandra, Halkidiki | Greece | €170,000 | 60 m² | 80 | https://realhunt.co/deal/gr-halkidiki-nea-fokea-two-bed-flat-sea-view-170k
-- Top-floor two-bedroom flat with private roof terrace in Cabo Blanco, Tenerife | Spain | €196,000 | 82 m² | 80 | https://realhunt.co/deal/es-tenerife-cabo-blanco-top-floor-flat-roof-terrace-196k
 - Fully renovated 3-bedroom house with land and fireplace in Ladignac-le-Long, Haute-Vienne | France | €130,000 | 106 m² | 80 | https://realhunt.co/deal/fr-ladignac-le-long-renovated-house-wood-stove-land-130k
 - Fully renovated 3-bedroom house with terrace and views in Fenouillet-du-Razès, Aude, Languedoc | France | €149,000 | 112 m² | 80 | https://realhunt.co/deal/fr-fenouillet-du-razes-renovated-house-terrace-fireplace-149k
+- Furnished two-bedroom flat with sea views in Nea Fokea, Kassandra, Halkidiki | Greece | €170,000 | 60 m² | 80 | https://realhunt.co/deal/gr-halkidiki-nea-fokea-two-bed-flat-sea-view-170k
+- Top-floor two-bedroom flat with private roof terrace in Cabo Blanco, Tenerife | Spain | €196,000 | 82 m² | 80 | https://realhunt.co/deal/es-tenerife-cabo-blanco-top-floor-flat-roof-terrace-196k
 - Three-bed marina-view apartment with roof terrace and boat berth in Leitrim Village | Ireland | €230,000 | 121 m² | 80 | https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k
 - Fully renovated adjoining houses with garden and land in Simorre, Gers | France | €150,000 | 131 m² | 80 | https://realhunt.co/deal/fr-simorre-fully-renovated-adjoining-houses-garden-150k
+- Fully renovated 3-bedroom character house with garden in Sainte-Foy-la-Grande, Gironde | France | €133,000 | 104 m² | 80 | https://realhunt.co/deal/fr-sainte-foy-la-grande-renovated-character-house-courtyard-133k
 - Renovated detached house with open hill views in the eastern Algarve, near Alcoutim | Portugal | €130,000 | 77 m² | 80 | https://realhunt.co/deal/pt-algarve-alcoutim-renovated-hill-house-130k
 - Fully renovated three-bedroom granite house in a quiet village near Tábua | Portugal | €169,000 | 125 m² | 80 | https://realhunt.co/deal/pt-central-tabua-renovated-granite-house-169k
-- Fully renovated 3-bedroom character house with garden in Sainte-Foy-la-Grande, Gironde | France | €133,000 | 104 m² | 80 | https://realhunt.co/deal/fr-sainte-foy-la-grande-renovated-character-house-courtyard-133k
 - Four-level town house ready to live in at Collesano, in the Madonie hills near Cefalù | Italy | €115,000 | 200 m² | 80 | https://realhunt.co/deal/it-sicily-collesano-madonie-four-bed-house-115k
 - Renovated one-bedroom country house on 4,000 m² of land near Francavilla Fontana, Puglia | Italy | €139,000 | 85 m² | 80 | https://realhunt.co/deal/it-puglia-francavilla-fontana-country-home-139k
 - 19th-century stone village house with wisteria courtyard and terrace in Frayssinet, Lot | France | €125,000 | 113 m² | 80 | https://realhunt.co/deal/fr-frayssinet-lot-stone-village-house-125k
-- Ground-floor flat with garden, terrace and garage in Szklarska Poręba, Karkonosze | Poland | €90,600 | 71 m² | 80 | https://realhunt.co/deal/pl-szklarska-poreba-garden-flat-91k-543867
 - Move-in ready house with garden, barn and wood stove in Saint-Jeanvrin, Cher | France | €139,000 | 125 m² | 80 | https://realhunt.co/deal/fr-saint-jeanvrin-ready-house-garden-barn-woodland-139k
+- Ground-floor flat with garden, terrace and garage in Szklarska Poręba, Karkonosze | Poland | €90,600 | 71 m² | 80 | https://realhunt.co/deal/pl-szklarska-poreba-garden-flat-91k-543867
 - 2-bedroom village house with mountain views and land in Castanet-le-Haut, Hérault | France | €119,000 | 93 m² | 80 | https://realhunt.co/deal/fr-castanet-le-haut-mountain-views-village-house-fireplace-119k
 - House in good condition with terrace, fireplace and cellar in Langeac, Haute-Loire | France | €127,000 | 100 m² | 80 | https://realhunt.co/deal/fr-langeac-good-condition-house-terrace-fireplace-127k
 - Stone house with fireplace, balcony and cellar in Tournon-d'Agenais, Lot-et-Garonne | France | €119,000 | 100 m² | 80 | https://realhunt.co/deal/fr-tournon-d-agenais-fireplace-stone-house-balcony-119k
@@ -19723,6 +19723,7 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - 5-bedroom house with cellar, enclosed plot and hangar in Huelgoat, Brittany | France | €147,700 | 121 m² | 79 | https://realhunt.co/deal/fr-huelgoat-house-cellar-enclosed-plot-hangar-148k
 - Move-in ready 5-bedroom family house with garden and garage in Ligueil, Indre-et-Loire | France | €149,500 | 110 m² | 79 | https://realhunt.co/deal/fr-ligueil-move-in-ready-house-garden-150k
 - Fully renovated character house with 13th-century vaulted ceiling in Fabrezan, Aude, Languedoc | France | €150,000 | 110 m² | 79 | https://realhunt.co/deal/fr-fabrezan-renovated-character-house-vaulted-150k
+- Fully renovated three-room house with a wide view in Altruppersdorf, Weinviertel | Austria | €197,000 | 81 m² | 79 | https://realhunt.co/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k
 - 3-bedroom townhouse with terrace and garden in Chémeré-le-Roi, Mayenne | France | €137,000 | 118 m² | 79 | https://realhunt.co/deal/fr-chemere-le-roi-character-townhouse-terrace-garden-137k
 - Two-bedroom house with fenced garden and river views near Marvão, Alentejo | Portugal | €140,000 | 70 m² | 79 | https://realhunt.co/deal/pt-alentejo-marvao-ponte-velha-house-river-view-140k
 - Renovated stone house on the Canal du Nivernais in Champvert, Burgundy | France | €188,000 | 160 m² | 79 | https://realhunt.co/deal/fr-burgundy-champvert-canal-stone-house-188k
@@ -19745,7 +19746,6 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Furnished 2-bedroom sea view apartment with fireplace in Perdika, Aegina | Greece | €210,000 | 75 m² | 79 | https://realhunt.co/deal/gr-perdika-sea-view-apartment-fireplace-210k
 - Stone country house with a garden and three bathrooms near Chiusi della Verna, Tuscany | Italy | €165,000 | 145 m² | 79 | https://realhunt.co/deal/it-chiusi-della-verna-stone-country-house-garden-165k
 - Restored 14th-century stone house with two terraces in Rocchetta di Fazio, Tuscany | Italy | €160,000 | 118 m² | 79 | https://realhunt.co/deal/it-rocchetta-di-fazio-restored-14th-century-stone-house-160k
-- Fully renovated three-room house with a wide view in Altruppersdorf, Weinviertel | Austria | €197,000 | 81 m² | 79 | https://realhunt.co/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k
 - Renovated studio with a big balcony and lift in Krefeld | Germany | €50,000 | 30 m² | 78 | https://realhunt.co/deal/de-krefeld-50k-993543
 - Single-storey 3-bedroom stone house with terrace and garage in Bergerac, Dordogne | France | €148,000 | 110 m² | 78 | https://realhunt.co/deal/fr-bergerac-stone-house-terrace-garage-148k
 - Furnished flat in a listed 1890 landmark on the Kaßberg, Chemnitz | Germany | €50,000 | 41 m² | 78 | https://realhunt.co/deal/de-chemnitz-50k-826803
@@ -19762,8 +19762,8 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Breton stone house with a conservatory near the Térénez beaches in Plouezoc'h | France | €178,500 | 88 m² | 78 | https://realhunt.co/deal/fr-plouezoch-stone-house-conservatory-near-terenez-178k
 - Renovated village house with energy rating B in the centre of Riez, Verdon | France | €159,000 | 91 m² | 78 | https://realhunt.co/deal/fr-provence-riez-renovated-village-house-dpe-b-159k
 - Renovated furnished cottage on 860 m2 of land in Lajes do Pico, Azores | Portugal | €179,000 | 84 m² | 78 | https://realhunt.co/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-179k
-- Restored brick house with courtyard in the old centre of Amandola, Le Marche | Italy | €109,000 | 85 m² | 78 | https://realhunt.co/deal/it-marche-amandola-restored-brick-house-109k
 - Move-in ready 4-bedroom townhouse with garden and basement in Rostrenen, Brittany | France | €139,000 | 110 m² | 78 | https://realhunt.co/deal/fr-rostrenen-well-maintained-townhouse-garden-basement-139k
+- Restored brick house with courtyard in the old centre of Amandola, Le Marche | Italy | €109,000 | 85 m² | 78 | https://realhunt.co/deal/it-marche-amandola-restored-brick-house-109k
 - Detached stone house with garden and valley views near Cascia, Umbria | Italy | €130,000 | 84 m² | 78 | https://realhunt.co/deal/it-umbria-cascia-stone-house-valley-view-130k
 - Wooden tiny house with two lofts and a wood stove, ready to move | Switzerland | €59,300 | 25 m² | 78 | https://realhunt.co/deal/ch-brig-55k-63831
 - 1-bedroom country house in Biar | Spain | €85,000 | 63 m² | 78 | https://realhunt.co/deal/es-biar-85k-66151
@@ -19783,18 +19783,19 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - 4-bedroom stone house with garden, garage and fireplace in Champagne-Mouton, Charente | France | €149,950 | 118 m² | 77 | https://realhunt.co/deal/fr-champagne-mouton-stone-house-garden-fireplace-150k
 - 3-bedroom stone house with land in Outarville, Essonne, Île-de-France | France | €129,990 | 110 m² | 77 | https://realhunt.co/deal/fr-outarville-stone-house-land-open-plan-130k
 - Three-floor village home with a panoramic balcony over the rooftops | Italy | €45,000 | size n/a | 77 | https://realhunt.co/deal/Dc-oopNDU4y
+- Bright flat with two long balconies and a view over the old town of Litoměřice | Czech Republic | €179,700 | 61 m² | 77 | https://realhunt.co/deal/cz-litomerice-two-balcony-flat-old-town-view-180k
 - Modern three-bedroom house from 2015 with a double-height living room in Yakumo, Matsue | Japan | €125,400 | 96 m² | 77 | https://realhunt.co/deal/jp-matsue-yakumo-modern-2015-house-garden-125k
 - Ground-floor two-bed flat with an en suite, a walk from Tramore beach, Waterford | Ireland | €220,000 | 76 m² | 77 | https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k
 - Garden-level flat with a south terrace steps from the beach on the Flensburg Fjord | Germany | €199,000 | 60 m² | 77 | https://realhunt.co/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k
-- Renovated top-floor flat facing the ocean and Teide in Mesa del Mar, Tenerife | Spain | €185,980 | 51 m² | 77 | https://realhunt.co/deal/es-tenerife-mesa-del-mar-penthouse-ocean-teide-view-186k
 - Fully renovated 2-bedroom house with garden, terrace and views in Nolay, Nièvre, Burgundy | France | €129,000 | 96 m² | 77 | https://realhunt.co/deal/fr-nolay-renovated-house-garden-views-129k
+- Renovated top-floor flat facing the ocean and Teide in Mesa del Mar, Tenerife | Spain | €185,980 | 51 m² | 77 | https://realhunt.co/deal/es-tenerife-mesa-del-mar-penthouse-ocean-teide-view-186k
 - Newly renovated two-bed flat with sea-view terrace in Castellaro, Liguria | Italy | €197,000 | 76 m² | 77 | https://realhunt.co/deal/it-liguria-castellaro-renovated-sea-view-flat-no-fees-197k
-- Sea-view flat with two balconies near the Aregai marina in Cipressa, Liguria | Italy | €170,000 | 73 m² | 77 | https://realhunt.co/deal/it-liguria-cipressa-sea-view-flat-aregai-170k
 - Stone 3-bedroom house with fireplace and outbuilding in Quistinic, Morbihan, Brittany | France | €95,000 | 78 m² | 77 | https://realhunt.co/deal/fr-quistinic-stone-house-fireplace-outbuilding-95k
+- Sea-view flat with two balconies near the Aregai marina in Cipressa, Liguria | Italy | €170,000 | 73 m² | 77 | https://realhunt.co/deal/it-liguria-cipressa-sea-view-flat-aregai-170k
 - Renovated village home with sea views below the castle in Rosignano Marittimo, Tuscany | Italy | €125,000 | 58 m² | 77 | https://realhunt.co/deal/it-rosignano-marittimo-sea-view-village-flat-125k
+- 2-bedroom townhouse with walled garden and garage in Cognac, Charente | France | €97,000 | 75 m² | 77 | https://realhunt.co/deal/fr-cognac-walled-garden-townhouse-garage-rental-97k
 - Renovated two-bedroom whitewashed cottage in Alcaria Ruiva, near Mértola, Alentejo | Portugal | €95,000 | 46 m² | 77 | https://realhunt.co/deal/pt-alentejo-alcaria-ruiva-renovated-cottage-95k
 - One-bedroom flat with a sunny terrace, shared pool and sea views in Almuñécar | Spain | €149,000 | 45 m² | 77 | https://realhunt.co/deal/es-almunecar-los-pinos-sea-view-pool-flat-149k
-- 2-bedroom townhouse with walled garden and garage in Cognac, Charente | France | €97,000 | 75 m² | 77 | https://realhunt.co/deal/fr-cognac-walled-garden-townhouse-garage-rental-97k
 - Two-bedroom village house with garden and outbuildings in Charchigné, Mayenne | France | €110,900 | 85 m² | 77 | https://realhunt.co/deal/fr-charchigne-village-house-garden-outbuildings-111k
 - Two-bedroom barn conversion house with cellar in Montfort-sur-Boulzane, Aude, Languedoc | France | €117,000 | 90 m² | 77 | https://realhunt.co/deal/fr-montfort-sur-boulzane-barn-conversion-village-house-117k
 - Red 1870 stuga with a garden near Torsebro | Sweden | €93,823 | size n/a | 77 | https://realhunt.co/deal/DZ-9LczExWp
@@ -19808,7 +19809,6 @@ These listings come from infocasas.com.uy (3). RealHunt is not an estate agent a
 - Traditional single-story house with private patio and land in Baleizão, Alentejo | Portugal | €179,000 | 83 m² | 77 | https://realhunt.co/deal/pt-baleizao-traditional-alentejo-patio-house-179k
 - Renovated single-storey house with garden and garage in Liffol-le-Grand, Vosges | France | €175,000 | 87 m² | 77 | https://realhunt.co/deal/fr-liffol-le-grand-renovated-single-storey-enclosed-garden-175k
 - Renovated village flat with a large sea-view terrace in Pairola, Liguria | Italy | €175,000 | 80 m² | 77 | https://realhunt.co/deal/it-pairola-renovated-flat-sea-view-terrace-175k
-- Bright flat with two long balconies and a view over the old town of Litoměřice | Czech Republic | €179,700 | 61 m² | 77 | https://realhunt.co/deal/cz-litomerice-two-balcony-flat-old-town-view-180k
 - One-bedroom flat four minutes' walk from Grenoble station | France | €59,000 | 33 m² | 76 | https://realhunt.co/deal/fr-grenoble-59k-973013
 - 4-bedroom village house with garden and garage in Cercy-la-Tour, Burgundy | France | €139,500 | 110 m² | 76 | https://realhunt.co/deal/fr-cercy-la-tour-village-house-garden-garage-140k
 - Two-room flat with a balcony and underground parking in Chemnitz | Germany | €60,000 | 57 m² | 76 | https://realhunt.co/deal/de-chemnitz-60k-885916

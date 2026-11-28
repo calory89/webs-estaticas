@@ -1395,7 +1395,7 @@
     "country": {
      "path": "/homes/spain",
      "html_kb": 23.9,
-     "html_raw_kb": 116.4,
+     "html_raw_kb": 115.6,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
@@ -1466,27 +1466,27 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2100,
-     "over": 315,
+     "over": 262,
      "biggest": [
-      {
-       "path": "/es/homes/greece",
-       "kb": 133
-      },
       {
        "path": "/es/homes/united-states",
        "kb": 131.7
       },
       {
-       "path": "/es/homes/france",
-       "kb": 130.8
+       "path": "/homes/united-states",
+       "kb": 125.1
       },
       {
-       "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 130.1
+       "path": "/es/cheap-houses/under-100000-pounds-in-italy",
+       "kb": 123.8
+      },
+      {
+       "path": "/es/homes/greece",
+       "kb": 123.8
       },
       {
        "path": "/es/cheap-houses/new-this-month-in-italy",
-       "kb": 129.8
+       "kb": 123.3
       }
      ]
     },
