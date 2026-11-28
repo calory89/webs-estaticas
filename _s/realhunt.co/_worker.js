@@ -10,6 +10,22 @@
 //    source repo's public/ folder (Pages project realhunt-top). The web-lovable worker reads pages this way.
 const TOP = 'https://realhunt-top.pages.dev';
 const WL = 'https://web-lovable.pages.dev';
+/* rh-img-host (28 Nov 2026): home photos (/finds) and their thumbnails (/t) are published by the Pages project
+   realhunt-img from this same folder (build step _rhbuild/img.py). This project stopped uploading them because
+   Cloudflare Pages takes 20,000 files per deploy, so a photo that is not here is asked there, same address. */
+const PIX = 'https://realhunt-img.pages.dev';
+async function pixFile(u) {
+  if (!/^\/(?:finds|t)\/[^?#]+\.(?:webp|jpe?g|png|gif|avif|txt)$/i.test(u.pathname)) return null;
+  try {
+    const txt = /\.txt$/i.test(u.pathname);
+    const t = await fetch(PIX + u.pathname, { cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': txt ? 60 : 86400, '400-499': 30, '500-599': 0 } } });
+    if (t.status !== 200 || /text\/html/i.test(t.headers.get('content-type') || '')) return null;
+    const h = new Headers(t.headers);
+    h.set('cache-control', txt ? 'public, max-age=60' : 'public, max-age=86400, stale-while-revalidate=604800');
+    h.set('access-control-allow-origin', '*'); h.delete('age');
+    return new Response(t.body, { status: 200, headers: h });
+  } catch (e) { return null; }
+}
 const IMG = /\.(?:webp|jpe?g|png|gif|avif)$/i;
 const isImg = (r) => r.status === 200 && /^image\//i.test(r.headers.get('content-type') || '');
 function img200(r) {
@@ -172,7 +188,14 @@ async function full(req, env, u, host) {
   if (/^\/(?:(?:finds|top|og|images)\/.+|og-[\w-]+|icon-[\w-]+)\.(?:webp|jpe?g|png)$/i.test(u.pathname)) {
     const m = await asset(env, req, u.pathname);
     if (isImg(m)) { const h = new Headers(m.headers); h.set('cache-control', u.pathname.startsWith('/finds/') ? 'public, max-age=2592000' : 'public, max-age=86400'); return new Response(m.body, { status: 200, headers: h }); }
+    const px = await pixFile(u); if (px) return px;
     const t = await topImage(u); if (t) return t;
+  }
+  if (u.pathname.startsWith('/t/')) { /* rh-img-host: thumbnails, here first (older deploys), then realhunt-img */
+    const a0 = await asset(env, req, u.pathname);
+    if (a0.status === 304 || (a0.status === 200 && !/text\/html/i.test(a0.headers.get('content-type') || ''))) return a0;
+    const px = await pixFile(u); if (px) return px;
+    return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain' } });
   }
   return pages(req, env, u);
 }
@@ -191,6 +214,7 @@ export default {
     const r = await env.ASSETS.fetch(req);
     if (r.status === 404 && RH_PK_RE.test(u.pathname)) { const pk = await packPage(env, req, u.pathname); if (pk) return pk; }
     /* rh-img-304 (21 Nov 2026): a 304 for a photo the browser already has is the answer, not a miss (it fell through to realhunt-top and became a 404) */
+    if (r.status !== 200 && r.status !== 304) { const px = await pixFile(u); if (px) return px; }
     if (!IMG.test(u.pathname) || isImg(r) || r.status === 304) return r;
     const t = await topImage(u); if (t) return t;
     return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain' } });

@@ -25,3 +25,19 @@ if not any(n.startswith('index-') and n.endswith('.js') for n in need):
 os.makedirs(OUT, exist_ok=True)
 for n in need: shutil.copy2(os.path.join(SRC, n), os.path.join(OUT, n))
 print('rh-assets: copied', len(need), 'files; referenced but not in assets/:', len(missing), sorted(missing)[:10])
+# 28-nov-2026: home photos (finds/) and their thumbnails (t/) are published by the Pages project realhunt-img from
+# this same folder (_rhbuild/img.py). This project stops uploading them, because Cloudflare Pages takes 20,000 files
+# per deploy, and the worker (_worker.js, rh-img-host) asks realhunt-img for them under the same address.
+# Only when that project answers: if it is not there, the photos stay in this deploy as before.
+import urllib.request
+try:
+    ok = urllib.request.urlopen(urllib.request.Request('https://realhunt-img.pages.dev/t/index.txt', headers={'User-Agent': 'rh-build/1.0'}), timeout=20).status == 200
+except Exception as e:
+    ok = False; print('rh-assets: realhunt-img does not answer, photos stay in this deploy:', e)
+if ok:
+    gone = 0
+    for d in ('t', 'finds'):
+        for root, dirs, files in os.walk(d):
+            for f in files:
+                if f.lower().endswith(('.webp', '.jpg', '.jpeg', '.png', '.gif', '.avif', '.txt')): os.remove(os.path.join(root, f)); gone += 1
+    print('rh-assets: left', gone, 'photos and thumbnails to realhunt-img')
