@@ -1,8 +1,8 @@
 {
  "summary": {
-  "pages": 5849,
-  "indexable": 5277,
-  "noindex": 572,
+  "pages": 5857,
+  "indexable": 5281,
+  "noindex": 576,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
   "title_over_60": 14,
@@ -17,11 +17,11 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 5256,
+  "pages_with_hreflang": 5260,
   "thin_under_150_words": 29,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 5233,
+  "with_lastmod": 5237,
   "redirects": 2646,
   "moved_stubs": 330
  },
@@ -244,9 +244,9 @@
    "inlinks_under_3": 0
   },
   "/embed/*/*": {
-   "pages": 40,
+   "pages": 42,
    "indexable": 0,
-   "noindex": 40,
+   "noindex": 42,
    "median_words": 0,
    "title_over_60": 0,
    "desc_out_of_range": 0,
@@ -442,9 +442,9 @@
    "inlinks_under_3": 0
   },
   "/es/embed/*/*": {
-   "pages": 40,
+   "pages": 42,
    "indexable": 0,
-   "noindex": 40,
+   "noindex": 42,
    "median_words": 0,
    "title_over_60": 0,
    "desc_out_of_range": 0,
@@ -643,16 +643,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 614,
+   "median_words": 683,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/tools/*": {
-   "pages": 12,
-   "indexable": 12,
+   "pages": 14,
+   "indexable": 14,
    "noindex": 0,
-   "median_words": 948,
+   "median_words": 904,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -994,16 +994,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 567,
+   "median_words": 631,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/tools/*": {
-   "pages": 12,
-   "indexable": 12,
+   "pages": 14,
+   "indexable": 14,
    "noindex": 0,
-   "median_words": 853,
+   "median_words": 807,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1097,7 +1097,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 5275,
+   "pages with JSON-LD changed": 5279,
    "RealEstateListing: availability left out (advert not confirmed)": 268,
    "Article: author, date, headline or image missing": 52
   },
@@ -1183,11 +1183,11 @@
     "spanish_pct": 86.42
    },
    "content": {
-    "pages": 591,
-    "twins": 589,
+    "pages": 593,
+    "twins": 591,
     "words": 462772,
     "english": 33,
-    "by_hand": 42,
+    "by_hand": 44,
     "spanish_pct": 99.99
    },
    "top": {
@@ -1201,10 +1201,10 @@
  },
  "tech": {
   "summary": {
-   "checked": 5849,
-   "indexable": 5277,
+   "checked": 5857,
+   "indexable": 5281,
    "max_depth": 3,
-   "titles_changed_since_last_build": 348,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 335,
    "no_text_without_javascript": 8,
    "click_handler_instead_of_link": 1723,
@@ -1212,7 +1212,6 @@
    "keyword_stuffing": 14,
    "year_in_title": 2,
    "near_identical_pages": 556,
-   "title_changed_twice_in_28_days": 300,
    "fixed_here": 8,
    "links_pointed_past_a_redirect": 8
   },
@@ -1338,60 +1337,17 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "... 516 more"
-   ],
-   "title_changed_twice_in_28_days": [
-    "/cheap-houses/by-the-sea: Houses by the sea (185, from €19,320) · RealHunt",
-    "/cheap-houses/cabins-and-cottages: Cheap cabins and cottages (63, from €7,400) · RealHunt",
-    "/cheap-houses/houses-under-100000-in-france: Cheap houses for sale in France under €100,000 (80)",
-    "/cheap-houses/houses-under-100000-in-italy: Cheap houses for sale in Italy under €100,000 (37)",
-    "/cheap-houses/in-the-mountains: Houses in the mountains (61, from €7,400) · RealHunt",
-    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (282, from €10,240)",
-    "/cheap-houses/near-an-airport-in-united-states: Homes within 30 km of an airport in the United States (38)",
-    "/cheap-houses/near-florence: Homes for sale within 100 km of Florence (23, from €16,000)",
-    "/cheap-houses/new-this-month: Houses added in the last 30 days (642, from €7,400)",
-    "/cheap-houses/new-this-month-in-canada: Houses added in the last 30 days in Canada (9, from €54,029)",
-    "/cheap-houses/new-this-month-in-greece: Houses added in the last 30 days in Greece (53) · RealHunt",
-    "/cheap-houses/new-this-month-in-italy: Homes added in the last 30 days in Italy (61, from €22,000)",
-    "/cheap-houses/new-this-month-in-united-states: Homes added in the last 30 days in the United States (41)",
-    "/cheap-houses/new-this-week: Houses added in the last 7 days (468, from €48,000)",
-    "/cheap-houses/new-this-week-in-france: Houses added in the last 7 days in France (270) · RealHunt",
-    "/cheap-houses/new-this-week-in-greece: Houses added in the last 7 days in Greece (43, from €80,000)",
-    "/cheap-houses/new-this-week-in-italy: Houses added in the last 7 days in Italy (31, from €55,000)",
-    "/cheap-houses/new-this-week-in-portugal: Houses added in the last 7 days in Portugal (21) · RealHunt",
-    "/cheap-houses/over-100-sqm-under-50000: Cheap houses over 100 m² under €50,000 (10, from €15,930)",
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (335, from €39,950) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-canada: Houses over 120 m² in Canada (10, from €54,029) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-greece: Houses over 120 m² in Greece (14, from €80,000) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-italy: Houses over 120 m² in Italy (23, from €85,000) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-portugal: Houses over 120 m² in Portugal (11, from €76,500) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-united-states: Homes over 120 m² in the United States (34, from €68,751)",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (704, from €7,400) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-canada: Houses over 80 m² in Canada (14, from €54,029) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-greece: Houses over 80 m² in Greece (41, from €80,000) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-italy: Houses over 80 m² in Italy (54, from €22,000) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-portugal: Houses over 80 m² in Portugal (23, from €48,000) · RealHunt",
-    "/cheap-houses/score-90-plus: Cheap homes scoring 90 or more (156, from €7,400) · RealHunt",
-    "/cheap-houses/score-90-plus-in-united-states: Houses scoring 90 or more in the United States (12)",
-    "/cheap-houses/single-storey: Single-storey houses (52, from €10,240) · RealHunt",
-    "/cheap-houses/turnkey: Move-in ready homes (326, from €15,930) · RealHunt",
-    "/cheap-houses/turnkey-in-united-states: Move-in ready homes in the United States (14, from €82,875)",
-    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (473, from €7,400)",
-    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (360, from €7,400)",
-    "/cheap-houses/under-100000-dollars-in-france: Cheap homes for sale in France under $100,000 (60)",
-    "/cheap-houses/under-100000-dollars-in-italy: Cheap homes for sale in Italy under $100,000 (52) · RealHunt",
-    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (549, from €7,400)",
-    "... 260 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 166,
-   "2": 4116,
+   "2": 4120,
    "3": 993
   },
   "noindex": {
    "app screen": 5,
-   "set by its template": 122,
+   "set by its template": 126,
    "form, contract or demo": 4,
    "home finder, city copy": 12,
    "legal page": 4,
@@ -1410,12 +1366,12 @@
    "pages": {
     "home": {
      "path": "/",
-     "html_kb": 9.8,
+     "html_kb": 9.7,
      "html_raw_kb": 37.6,
      "jsonld_kb": 5.6,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 378.4,
+     "route_js_kb": 378.6,
      "requests_in_html": 15,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1429,7 +1385,7 @@
      "jsonld_kb": 4.5,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 378.4,
+     "route_js_kb": 378.6,
      "requests_in_html": 14,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1443,7 +1399,7 @@
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 378.4,
+     "route_js_kb": 378.6,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1457,7 +1413,7 @@
      "jsonld_kb": 4,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 378.4,
+     "route_js_kb": 378.6,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1471,7 +1427,7 @@
      "jsonld_kb": 1.4,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 428,
+     "route_js_kb": 428.2,
      "requests_in_html": 16,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1482,7 +1438,7 @@
    "sizes": {
     "other": {
      "limit_kb": 100,
-     "pages": 1964,
+     "pages": 1972,
      "over": 3,
      "biggest": [
       {
@@ -1667,7 +1623,7 @@
   "sitemap-homes-united-states.xml": 64,
   "sitemap-homes-uruguay.xml": 6,
   "sitemap-new-builds.xml": 8,
-  "sitemap-more.xml": 96,
+  "sitemap-more.xml": 98,
   "sitemap-es-main.xml": 20,
   "sitemap-es-countries.xml": 394,
   "sitemap-es-prices.xml": 71,
@@ -1724,7 +1680,7 @@
   "sitemap-es-homes-united-kingdom.xml": 8,
   "sitemap-es-homes-united-states.xml": 64,
   "sitemap-es-homes-uruguay.xml": 6,
-  "sitemap-es-more.xml": 90
+  "sitemap-es-more.xml": 92
  },
  "pack": {
   "bundles": 256,

@@ -1,8 +1,8 @@
 {
  "noindex_copies": 20,
  "written_by_hand": {
-  "pages": 1170,
-  "words": 1977296,
+  "pages": 1172,
+  "words": 1979297,
   "english": 104,
   "failed": [
    {
@@ -453,11 +453,11 @@
    "spanish_pct": 86.42
   },
   "content": {
-   "pages": 591,
-   "twins": 589,
+   "pages": 593,
+   "twins": 591,
    "words": 462772,
    "english": 33,
-   "by_hand": 42,
+   "by_hand": 44,
    "spanish_pct": 99.99
   },
   "top": {

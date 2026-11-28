@@ -1,6 +1,6 @@
 {
  "built": "2026-11-28",
- "indexable": 6866,
+ "indexable": 6870,
  "pages_given_a_date": 6577,
  "video_pages": 0,
  "listing_markdown": 56,
@@ -29,19 +29,19 @@
  "robots_lines_added": 1,
  "indexnow": {
   "compared": true,
-  "added": 206,
-  "changed": 2128,
-  "removed": 4
+  "added": 4,
+  "changed": 12,
+  "removed": 0
  },
- "changed_today": 2334,
+ "changed_today": 16,
  "press_pdf": [
   "press/realhunt-in-figures.pdf",
   "press/realhunt-in-figures-2026-11.pdf"
  ],
  "data_readme": 20,
  "llms_check": {
-  "urls": 281,
-  "pages": 98,
+  "urls": 283,
+  "pages": 100,
   "files": 178,
   "missing": [],
   "families": {
@@ -52,7 +52,7 @@
    "costs": 7,
    "guide": 6,
    "can-i-buy": 1,
-   "tools": 14,
+   "tools": 16,
    "compare": 1,
    "new-builds": 1,
    "blog": 1,
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 55,
+ "releases": 56,
  "data_files": {
   "data/homes.jsonl": 844638,
   "data/homes.csv": 289025,
@@ -112,7 +112,7 @@
   "data/glossary.json": 37489,
   "data/realhunt-homes.geojson": 326253,
   "data/realhunt-best-homes.kml": 66900,
-  "data/changed-today.txt": 124276,
+  "data/changed-today.txt": 610,
   "research/homes.csv": 120630,
   "research/removed-homes.json": 40527,
   "research/removed-by-month.json": 447,
@@ -121,7 +121,7 @@
   "feeds/price-drops.json": 4124,
   "feeds/removed.json": 43596,
   "press/realhunt-in-figures.pdf": 3977,
-  "llms.txt": 24054,
+  "llms.txt": 24138,
   "llms-full.txt": 1799875
  },
  "files": [
