@@ -3,13 +3,189 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'business',
+ 'slug': 'belgian-ambassador-sumba-hospitality-foundation-10th-graduation-tambolaka-2026',
+ 'date': '2026-11-29',
+ 'time': '06:00',
+ 'dateline': 'TAMBOLAKA',
+ 'kind': 'brief',
+ 'top': True,
+ 'slugs': {'es': 'embajador-belga-fundacion-sumba-hospitality-decimo-aniversario-tambolaka-2026',
+           'id': 'dubes-belgia-sumba-hospitality-foundation-hut-ke-10-wisuda-tambolaka-2026'},
+ 'keywords': {'en': ['Sumba Hospitality Foundation',
+                     'Southwest Sumba tourism',
+                     'Tambolaka',
+                     'Belgian ambassador Sumba',
+                     'hospitality training Sumba',
+                     'Southwest Sumba investment'],
+              'es': ['Sumba Hospitality Foundation',
+                     'turismo Sumba Occidental Daya',
+                     'Tambolaka',
+                     'embajador de Bélgica Sumba',
+                     'formación en hostelería Sumba',
+                     'inversión Sumba Occidental Daya'],
+              'id': ['Sumba Hospitality Foundation',
+                     'pariwisata Sumba Barat Daya',
+                     'Tambolaka',
+                     'Dubes Belgia Sumba',
+                     'pelatihan perhotelan Sumba',
+                     'investasi Sumba Barat Daya']},
+ 'en': {'title': "Belgian ambassador at Sumba hospitality school's 10th graduation",
+        'dek': "Southwest Sumba's regent called the Sumba Hospitality Foundation a strategic partner and offered open doors to private and "
+               'international partners.',
+        'answer': 'Belgian ambassador David Jordens attended the 10th graduation and 10th anniversary of the Sumba Hospitality Foundation in '
+                  'Tambolaka on Friday 27 November 2026, and Southwest Sumba Regent Ratu Ngadu Bonnu Wulla offered open doors to private and '
+                  'international partners, VIVA NTT reported.',
+        'keys': ['The Sumba Hospitality Foundation, a hospitality training school, marked its 10th graduation and 10th anniversary on Friday 27 '
+                 'November 2026, with Belgian ambassador David Jordens present.',
+                 'The report says the foundation has graduated more than 600 alumni, some of whom improved family income, housing and schooling for '
+                 'their children.',
+                 'Regent Ratu Ngadu Bonnu Wulla pledged open doors and a transparent, mutually beneficial climate for private and international '
+                 'partners.',
+                 'The report names no agreement, funding or investment figure, and carries no statement from the ambassador.'],
+        'visitors': 'Hospitality training may make service staff easier to find in Southwest Sumba, but the report says nothing about service '
+                    'quality at any venue.',
+        'faq': [["Who attended the Sumba Hospitality Foundation's 10th graduation?",
+                 'VIVA NTT reports that Belgian ambassador David Jordens, Regent Ratu Ngadu Bonnu Wulla, foundation head Matthieu Mallard and Inge '
+                 "de Lathouwer, described as from the founder's family, were present on 27 November 2026."],
+                ['How many people has the Sumba Hospitality Foundation trained?',
+                 'The report says more than 600 alumni, a cumulative figure; it does not give the size of the 10th class.']],
+        'body': "<p>Belgium's ambassador to Indonesia, Timor-Leste and ASEAN, David Jordens, travelled to Tambolaka in Southwest Sumba for the 10th "
+                'graduation and the 10th anniversary of the Sumba Hospitality Foundation (SHF), a hospitality training school, on Friday 27 November '
+                '2026, VIVA NTT reported on Saturday 28 November 2026. The foundation has so far graduated more than 600 alumni, according to the '
+                'report.</p><h2>What the regent said about the school</h2><p>Regent Ratu Ngadu Bonnu Wulla welcomed the ambassador and called his '
+                'presence an honour for the regency. She described SHF as more than a hospitality school: a strategic partner and a driving force '
+                'for the quality of tourism workers in Southwest Sumba. VIVA NTT quotes her saying that the local government "strongly feels the '
+                'positive impact" of the hospitality education and training programme the foundation runs.</p><p>She said hospitality and tourism '
+                'training should meet international service standards and foreign language skills, and should also adapt to digital technology. In '
+                "the report's account, she told graduates to treat the ceremony as the start of a new chapter and not to forget their home region. "
+                "Some alumni, according to the article, have improved their family income, found decent housing and paid for their children's "
+                'schooling.</p><h2>An open door for partners</h2><p>The regent pledged the regency\'s support, facilitation and "open doors" for '
+                'cooperation with private companies, businesses and international partners. She said the regency would work to create an investment '
+                'and partnership climate that is conducive, transparent and mutually beneficial, and that partnerships with international partners, '
+                'including support from the Belgian Embassy, should grow. SHF head Matthieu Mallard and Inge de Lathouwer, described as a member of '
+                "the founder's family, are named among those present.</p><p>The article reports no statement from the ambassador, no agreement or "
+                'memorandum, and no funding or investment figure. It also does not say where the ceremony was held, how many people graduated in the '
+                '10th class, or who funds the foundation. This report rests on a single outlet, and we found no other coverage at the time of '
+                "writing. For the regency's wider tourism plans, see our report on the <a "
+                'href="/en/business/waikelo-port-tambolaka-airport-upgrade-push-2026/">push for a bigger Waikelo port and Tambolaka '
+                'airport</a>.</p><h2>What it means for visitors, residents and investors</h2><p>Visitors: hospitality training is one reason service '
+                'staff in Southwest Sumba may become easier to find, but the report gives no figures on where alumni work, so it says nothing about '
+                'service quality at any venue. Residents: the article ties the school to jobs and household income for alumni, which is the claim to '
+                "watch. Investors: the regent's offer of an open door for private and international partners is a statement of intent; no project, "
+                'amount or timetable was announced, so any partnership terms need to be confirmed with the regency directly.</p>'},
+ 'es': {'title': 'Embajador belga en la décima graduación de una escuela de Sumba',
+        'dek': 'La regente de Sumba Occidental Daya calificó a la Sumba Hospitality Foundation de socio estratégico y ofreció puertas abiertas a '
+               'socios privados e internacionales.',
+        'answer': 'El embajador belga David Jordens asistió a la décima graduación y al décimo aniversario de la Sumba Hospitality Foundation en '
+                  'Tambolaka el viernes 27 de noviembre de 2026, y la regente de Sumba Occidental Daya, Ratu Ngadu Bonnu Wulla, ofreció puertas '
+                  'abiertas a socios privados e internacionales, informó VIVA NTT.',
+        'keys': ['La Sumba Hospitality Foundation, una escuela de formación en hostelería, celebró su décima graduación y su décimo aniversario el '
+                 'viernes 27 de noviembre de 2026, con el embajador belga David Jordens presente.',
+                 'Según el reportaje, la fundación ha graduado a más de 600 alumnos, algunos de los cuales mejoraron los ingresos familiares, la '
+                 'vivienda y la escolarización de sus hijos.',
+                 'La regente Ratu Ngadu Bonnu Wulla prometió puertas abiertas y un clima transparente y beneficioso para todas las partes con socios '
+                 'privados e internacionales.',
+                 'El reportaje no menciona ningún acuerdo, financiación ni cifra de inversión, y no recoge declaraciones del embajador.'],
+        'visitors': 'La formación en hostelería podría facilitar encontrar personal de servicio en Sumba Occidental Daya, pero el reportaje no dice '
+                    'nada sobre la calidad del servicio en ningún establecimiento.',
+        'faq': [['¿Quién asistió a la décima graduación de la Sumba Hospitality Foundation?',
+                 'VIVA NTT informa de la presencia del embajador belga David Jordens, la regente Ratu Ngadu Bonnu Wulla, el director de la fundación '
+                 'Matthieu Mallard e Inge de Lathouwer, descrita como de la familia del fundador, el 27 de noviembre de 2026.'],
+                ['¿A cuántas personas ha formado la Sumba Hospitality Foundation?',
+                 'El reportaje habla de más de 600 alumnos, una cifra acumulada; no indica el tamaño de la décima promoción.']],
+        'body': '<p>El embajador de Bélgica para Indonesia, Timor Oriental y la ASEAN, David Jordens, viajó a Tambolaka, en Sumba Occidental Daya, '
+                'para asistir a la décima graduación y al décimo aniversario de la Sumba Hospitality Foundation (SHF), una escuela de formación en '
+                'hostelería, el viernes 27 de noviembre de 2026, informó VIVA NTT el sábado 28 de noviembre de 2026. Según el reportaje, la '
+                'fundación ha graduado hasta ahora a más de 600 alumnos.</p><h2>Lo que dijo la regente sobre la escuela</h2><p>La regente Ratu Ngadu '
+                'Bonnu Wulla dio la bienvenida al embajador y calificó su presencia de honor para la regencia. Describió a SHF como algo más que una '
+                'escuela de hostelería: un socio estratégico y un motor para mejorar la calidad de los trabajadores del turismo en Sumba Occidental '
+                'Daya. VIVA NTT recoge que el Gobierno local "siente con fuerza el impacto positivo" del programa de educación y formación en '
+                'hostelería que dirige la fundación.</p><p>Dijo que la formación en hostelería y turismo debe cumplir estándares internacionales de '
+                'servicio y ofrecer idiomas extranjeros, y que además debe adaptarse a la tecnología digital. Según el relato del reportaje, pidió a '
+                'los graduados que vean la ceremonia como el comienzo de una nueva etapa y que no olviden su tierra. Algunos alumnos, según el '
+                'artículo, han mejorado los ingresos de su familia, han conseguido una vivienda digna y han pagado los estudios de sus '
+                'hijos.</p><h2>Una puerta abierta a socios</h2><p>La regente prometió el apoyo y la facilitación de la regencia y "puertas abiertas" '
+                'a la cooperación con empresas privadas, negocios y socios internacionales. Afirmó que la regencia trabajará para crear un clima de '
+                'inversión y colaboración favorable, transparente y beneficioso para todas las partes, y que deben crecer las alianzas con socios '
+                'internacionales, incluido el apoyo de la Embajada de Bélgica. Entre los presentes se nombra a Matthieu Mallard, director de SHF, y '
+                'a Inge de Lathouwer, descrita como miembro de la familia del fundador.</p><p>El artículo no recoge ninguna declaración del '
+                'embajador, ningún acuerdo ni memorando, ni cifras de financiación o inversión. Tampoco dice dónde se celebró la ceremonia, cuántas '
+                'personas se graduaron en la décima promoción ni quién financia la fundación. Este reportaje se apoya en un solo medio y no '
+                'encontramos otra cobertura al redactarlo. Sobre los planes turísticos de la regencia, véase nuestro reportaje sobre el <a '
+                'href="/es/business/mejorar-puerto-waikelo-aeropuerto-tambolaka-gobernador-ntt-2026/">impulso a un puerto de Waikelo y un aeropuerto '
+                'de Tambolaka más grandes</a>.</p><h2>Qué significa para visitantes, residentes e inversores</h2><p>Visitantes: la formación en '
+                'hostelería es una razón por la que el personal de servicio en Sumba Occidental Daya podría ser más fácil de encontrar, pero el '
+                'reportaje no da cifras sobre dónde trabajan los exalumnos, así que no dice nada de la calidad del servicio en ningún '
+                'establecimiento. Residentes: el artículo vincula la escuela con empleo e ingresos familiares de sus alumnos, que es la afirmación '
+                'que conviene seguir. Inversores: el ofrecimiento de puertas abiertas a socios privados e internacionales es una declaración de '
+                'intenciones; no se anunció ningún proyecto, importe ni calendario, de modo que las condiciones de cualquier alianza deben '
+                'confirmarse directamente con la regencia.</p>'},
+ 'id': {'title': 'Dubes Belgia hadiri wisuda ke-10 sekolah perhotelan Sumba',
+        'dek': 'Bupati Sumba Barat Daya menyebut Sumba Hospitality Foundation mitra strategis dan membuka pintu bagi mitra swasta dan internasional.',
+        'answer': 'Duta Besar Belgia David Jordens menghadiri Wisuda Angkatan ke-10 dan HUT ke-10 Sumba Hospitality Foundation di Tambolaka pada '
+                  'Jumat 27 November 2026, dan Bupati Sumba Barat Daya Ratu Ngadu Bonnu Wulla membuka pintu kerja sama bagi mitra swasta dan '
+                  'internasional, lapor VIVA NTT.',
+        'keys': ['Sumba Hospitality Foundation, sekolah pelatihan perhotelan, merayakan wisuda ke-10 dan HUT ke-10 pada Jumat 27 November 2026, '
+                 'dihadiri Duta Besar Belgia David Jordens.',
+                 'Menurut laporan, yayasan telah meluluskan lebih dari 600 alumni, sebagian memperbaiki pendapatan keluarga, tempat tinggal, dan '
+                 'pendidikan anak.',
+                 'Bupati Ratu Ngadu Bonnu Wulla menjanjikan pintu terbuka serta iklim yang transparan dan saling menguntungkan bagi mitra swasta dan '
+                 'internasional.',
+                 'Laporan tidak menyebut perjanjian, pendanaan, atau angka investasi, dan tidak memuat pernyataan sang duta besar.'],
+        'visitors': 'Pelatihan perhotelan dapat membuat tenaga layanan lebih mudah ditemukan di Sumba Barat Daya, tetapi laporan tidak menyatakan '
+                    'apa pun soal mutu layanan di satu lokasi mana pun.',
+        'faq': [['Siapa saja yang hadir di wisuda ke-10 Sumba Hospitality Foundation?',
+                 'VIVA NTT melaporkan kehadiran Duta Besar Belgia David Jordens, Bupati Ratu Ngadu Bonnu Wulla, pimpinan yayasan Matthieu Mallard, '
+                 'dan Inge de Lathouwer yang disebut berasal dari keluarga pendiri, pada 27 November 2026.'],
+                ['Berapa orang yang sudah dilatih Sumba Hospitality Foundation?',
+                 'Laporan menyebut lebih dari 600 alumni, angka kumulatif; ukuran angkatan ke-10 tidak disebut.']],
+        'body': '<p>Duta Besar Belgia untuk Indonesia, Timor Leste, dan ASEAN, David Jordens, datang ke Tambolaka, Sumba Barat Daya, untuk '
+                'menghadiri Wisuda Angkatan ke-10 sekaligus HUT ke-10 Sumba Hospitality Foundation (SHF), sekolah pelatihan perhotelan, pada Jumat '
+                '27 November 2026, lapor VIVA NTT pada Sabtu 28 November 2026. Menurut laporan itu, yayasan tersebut sejauh ini telah meluluskan '
+                'lebih dari 600 alumni.</p><h2>Pernyataan bupati tentang sekolah ini</h2><p>Bupati Ratu Ngadu Bonnu Wulla menyambut sang duta besar '
+                'dan menyebut kehadirannya sebagai kehormatan bagi kabupaten. Ia menggambarkan SHF bukan sekadar sekolah perhotelan, melainkan mitra '
+                'strategis dan penggerak peningkatan kualitas sumber daya manusia pariwisata di Sumba Barat Daya. VIVA NTT mengutip pernyataannya '
+                'bahwa pemerintah daerah "sangat merasakan dampak positif" dari program pendidikan dan pelatihan perhotelan yang dijalankan yayasan '
+                'itu.</p><p>Ia mengatakan pendidikan perhotelan dan pariwisata perlu memenuhi standar pelayanan internasional dan kemampuan bahasa '
+                'asing, serta menyesuaikan diri dengan teknologi digital. Dalam laporan itu, ia meminta para wisudawan memaknai acara ini sebagai '
+                'awal babak baru dan tidak melupakan tanah kelahiran. Menurut artikel, sebagian alumni telah memperbaiki ekonomi keluarga, memiliki '
+                'tempat tinggal yang layak, dan membiayai sekolah anak.</p><h2>Pintu terbuka bagi mitra</h2><p>Bupati menjanjikan dukungan penuh, '
+                'fasilitasi, dan keterbukaan kabupaten untuk kerja sama dengan pihak swasta, pelaku usaha, dan mitra internasional. Ia mengatakan '
+                'pemerintah akan menciptakan iklim investasi dan kemitraan yang kondusif, transparan, dan saling menguntungkan, serta meminta '
+                'kemitraan dengan mitra internasional, termasuk dukungan Kedutaan Besar Belgia, terus ditingkatkan. Pimpinan SHF Matthieu Mallard '
+                'dan Inge de Lathouwer, yang disebut berasal dari keluarga pendiri, termasuk yang hadir.</p><p>Artikel tidak memuat pernyataan sang '
+                'duta besar, perjanjian atau nota kesepahaman, maupun angka pendanaan atau investasi. Artikel juga tidak menyebut tempat acara, '
+                'jumlah lulusan angkatan ke-10, ataupun siapa yang mendanai yayasan. Laporan ini bertumpu pada satu media, dan saat artikel ditulis '
+                'kami tidak menemukan pemberitaan lain. Untuk rencana pariwisata kabupaten, lihat laporan kami tentang <a '
+                'href="/id/business/gubernur-ntt-percepatan-pelabuhan-waikelo-bandara-tambolaka-2026/">dorongan memperbesar Pelabuhan Waikelo dan '
+                'Bandara Tambolaka</a>.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Pengunjung: pelatihan perhotelan menjadi '
+                'salah satu alasan tenaga layanan di Sumba Barat Daya bisa lebih mudah ditemukan, tetapi laporan tidak memberi angka tentang tempat '
+                'kerja para alumni, sehingga tidak menyatakan apa pun soal mutu layanan di satu lokasi mana pun. Warga: artikel mengaitkan sekolah '
+                'ini dengan pekerjaan dan pendapatan keluarga alumni, klaim yang perlu terus dipantau. Investor: tawaran pintu terbuka bagi mitra '
+                'swasta dan internasional adalah pernyataan niat; tidak ada proyek, nilai, atau jadwal yang diumumkan, sehingga syarat kemitraan '
+                'perlu dipastikan langsung dengan pemerintah kabupaten.</p>'},
+ 'image': {'ai': False,
+           'credit': 'Zahrasrtn',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Danau_Weekuri,_Sumba_Barat_Daya.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: Weekuri lagoon, a saltwater lake in Kodi, Southwest Sumba, 2017. It does not show the graduation or the '
+                             'foundation. Photo: Zahrasrtn, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: la laguna de Weekuri, un lago de agua salada en Kodi, Sumba Occidental Daya, 2017. No muestra la '
+                             'graduación ni la fundación. Foto: Zahrasrtn, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: laguna Weekuri, danau air asin di Kodi, Sumba Barat Daya, 2017. Foto ini tidak menunjukkan wisuda maupun '
+                             'yayasan. Foto: Zahrasrtn, CC BY-SA 4.0.'}},
+ 'sources': [['VIVA NTT: Luar Biasa! Duta Besar Belgia Datang ke SBD, Bupati Ratu Wulla Puji 10 Tahun SHF Cetak 600 Alumni (28 Nov 2026)',
+              'https://ntt.viva.co.id/news/4261-luar-biasa-duta-besar-belgia-datang-ke-sbd-bupati-ratu-wulla-puji-10-tahun-shf-cetak-600-alumni']]},
 {'section': 'news',
  'slug': 'east-sumba-food-security-index-bapanas-award-2026',
  'date': '2026-11-28',
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'slugs': {'es': 'sumba-oriental-indice-seguridad-alimentaria-premio-bapanas-2026',
            'id': 'indeks-ketahanan-pangan-sumba-timur-penghargaan-bapanas-2026'},
  'keywords': {'en': ['East Sumba food security',
