@@ -342,3 +342,10 @@ nombre en OSM es el operador (ayuntamiento, empresa, tienda: JCDecaux, City of T
 el JSON-LD conserva el nombre de OSM. `stage.sh` ahora: persist → patch_live → `parse_live` sobre el stage (`SN_ROOT`) →
 blog → enlaces → patch_live → persist → patch_live (0) → finish_sw. 404 con enlace a las guías (`PAGE_404` en
 `patch_live.py`). Índice del blog con buscador (`blog/filtro.js`, sin acentos, oculta secciones vacías).
+
+**R31:** Lighthouse en local (stage + cfserve): /c/, guía, ficha y página de necesidad 100/100/100/100; portada 79/100/96/100
+(trabajo de la app en el hilo principal, ~610 ms de TBT; se deja para una ronda propia). Sitemaps: 8.839 URL, todas existen,
+sin .html, sin noindex ni redirecciones, canónica igual. 0 enlaces internos rotos en 11.596 páginas. Search Console: la portada
+y /c/dublin indexadas; /blog/ y /c/madrid «desconocidas» y varias guías «descubiertas, sin indexar» (Google aún indexa las
+URL viejas con .html). Para que Google llegue al blog sin depender del sitemap: enlace «Guías · Guides» en el pie de la
+bienvenida de la portada (`persist.py` + `index.template.html`, sw.js nuevo) y en `/c/`.

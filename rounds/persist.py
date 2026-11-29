@@ -49,4 +49,20 @@ for sub, fn in (('c', fix_list), ('t', fix_list), ('s', lambda s: fix_list(fix_p
         if not f.endswith('.html'): continue
         p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read(); s2 = fn(s)
         if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r30 ficheros')
+# R31: la portada y el indice de ciudades enlazan a las guias (Google solo conocia el blog por el sitemap)
+A = '<a href="c/" data-i18n="menu.cities">Cities</a><a href="cambios"'
+B = '<a href="c/" data-i18n="menu.cities">Cities</a><a href="blog/" lang="es">Guías · Guides</a><a href="cambios"'
+for f in ('index.html', 'index.full.html'):
+    p = os.path.join(D, f)
+    if os.path.exists(p):
+        s = io.open(p, encoding='utf-8', newline='').read()
+        if B not in s and s.count(A) == 1:
+            io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(A, B)); bump('r31 portada guias')
+p = os.path.join(D, 'c', 'index.html')
+if os.path.exists(p):
+    s = io.open(p, encoding='utf-8', newline='').read()
+    m = re.search(r'(<p class="lede">[^<]*</p>)', s)
+    L = '<p class="note"><a href="../blog/">Guides</a>: free showers, food banks, free medical care · <a href="../blog/" lang="es">Guías</a>: duchas, comedores, médico gratis</p>'
+    if m and L not in s:
+        io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(m.group(1), m.group(1) + L, 1)); bump('r31 ciudades guias')
 print('persist', cnt)
