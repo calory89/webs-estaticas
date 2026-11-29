@@ -753,9 +753,21 @@ h1{{font-size:32px;line-height:1.15;margin:0 0 14px}}
 <p class="l">{e('wel.p')}</p>
 <a class="go" href="{go}">{e('cta.open')}</a>
 <p class="t">{e('wel.trust')}</p>
-<p class="s"><a href="{go}&amp;sos=1">{e('cta.emergency')}</a><a href="../c/">{e('menu.cities')}</a></p>
+<p class="s"><a href="{go}&amp;sos=1">{e('cta.emergency')}</a><a href="../c/">{e('menu.cities')}</a>{guides_link(code)}</p>
 </main></body>
 </html>'''
+
+
+# R33: las paginas de idioma enlazan a las guias del blog (solo en los idiomas con guias)
+GUIDES_LINK = {'es': ('Guías prácticas', '../blog/#es'), 'en': ('Practical guides', '../blog/#en'), 'fr': ('Guides pratiques', '../blog/douches-gratuites'),
+               'pt': ('Guias', '../blog/onde-comer-e-tomar-banho-gratis'), 'uk': ('Поради для біженців', '../blog/dovidnyk-dlia-bizhentsiv'),
+               'ru': ('Советы для беженцев', '../blog/spravochnik-dlya-bezhentsev'), 'ar': ('دليل للقادمين الجدد', '../blog/dalil-lil-wafidin'),
+               'ur': ('نئے آنے والوں کے لیے رہنمائی', '../blog/naye-aane-walon-ke-liye')}
+
+
+def guides_link(code):
+    g = GUIDES_LINK.get(code)
+    return '<a href="%s">%s</a>' % (g[1], H.escape(g[0])) if g else ''
 
 
 def build_lang_pages(out):

@@ -126,4 +126,27 @@ for sub in ('c', 's', 't'):
             return m.group(1) + t + m.group(3) if t and t != m.group(2) else m.group(0)
         s2 = re.sub(r'(<a href="tel:[^"]*">)([^<]*https?://[^<]*)(</a>)', _tel, s2)
         if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r32 url larga')
+# R33: paginas de pais enlazan a las guias de su idioma y pais
+CG = {'espana': ('es', ['como-funciona-la-ayuda-social-en-espana', 'primeras-24-horas-en-la-calle', 'informe-ayuda-gratuita-espana-2026', 'telefonos-de-emergencia-por-pais']),
+      'united-kingdom': ('en', ['free-help-uk-ireland', 'homeless-help-london', 'cold-weather-shelters-uk-ireland', 'free-showers-near-me']),
+      'ireland': ('en', ['homeless-help-dublin', 'free-help-uk-ireland', 'cold-weather-shelters-uk-ireland']),
+      'united-states': ('en', ['food-banks-open-today', 'free-medical-care', 'free-showers-near-me']),
+      'canada': ('en', ['food-banks-open-today', 'free-medical-care', 'free-showers-near-me']),
+      'australia': ('en', ['food-banks-open-today', 'free-medical-care', 'free-showers-near-me']),
+      'new-zealand': ('en', ['food-banks-open-today', 'free-medical-care']),
+      'france': ('fr', ['douches-gratuites', 'ou-manger-gratuitement']), 'belgium': ('fr', ['douches-gratuites', 'ou-manger-gratuitement']),
+      'portugal': ('pt', ['onde-comer-e-tomar-banho-gratis']), 'brazil': ('pt', ['onde-comer-e-tomar-banho-gratis']),
+      'mexico': ('es', ['albergues-y-comedores-latinoamerica']), 'argentina': ('es', ['albergues-y-comedores-latinoamerica']),
+      'colombia': ('es', ['albergues-y-comedores-latinoamerica'])}
+CL = {'es': 'Guías', 'en': 'Guides', 'fr': 'Guides', 'pt': 'Guias'}
+for sl, (lg, gs) in CG.items():
+    p = os.path.join(D, 'country', sl + '.html')
+    if not os.path.exists(p): continue
+    s = io.open(p, encoding='utf-8', newline='').read()
+    if 'class="note guia"' in s: continue
+    ml = re.search(r'<html lang="([a-z]+)"', s); m = re.search(r'(<p class="lede">.*?</p>)', s)
+    gs = [g for g in gs if g in _T]
+    if not (ml and m and gs) or ml.group(1) != lg: continue
+    line = '<p class="note guia">%s: %s</p>' % (CL[lg], ' · '.join('<a href="../blog/%s">%s</a>' % (g, H.escape(_T[g])) for g in gs))
+    io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(m.group(1), m.group(1) + '\n' + line, 1)); bump('r33 pais guia')
 print('persist', cnt)

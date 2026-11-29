@@ -354,3 +354,8 @@ bienvenida de la portada (`persist.py` + `index.template.html`, sw.js nuevo) y e
 «cómo añadir o corregir»), en `persist.py` con la marca `class="note guia"`. Teléfonos de OSM que traían una URL dentro
 («https://…; +20 882…») se quedan solo con el número; enlaces cuyo texto es una URL larga se parten (desbordaban en móvil,
 p. ej. /c/asyut-health en árabe). Blog: la plantilla de derivación empezaba por h3 (orden de títulos).
+
+**R33:** páginas de idioma (`/es/`, `/en/`, `/fr/`, `/pt/`, `/uk/`, `/ru/`, `/ar/`, `/ur/`) con enlace a sus guías
+(`GUIDES_LINK`/`guides_link` en `patch_live.py`, que es quien las genera). Páginas de país (España, Reino Unido, Irlanda,
+EE. UU., Canadá, Australia, Nueva Zelanda, Francia, Bélgica, Portugal, Brasil, México, Argentina, Colombia) con línea
+«Guías:» tras el lede (`persist.py`, solo si el idioma de la página coincide).

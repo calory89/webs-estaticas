@@ -6,7 +6,7 @@ random.seed(int(sys.argv[4]) if len(sys.argv) > 4 else 1)
 blog = ['/blog/' + os.path.basename(f)[:-5] for f in glob.glob(ROOT + '/blog/*.html') if not f.endswith('index.html')]
 cs = sorted(os.path.basename(f)[:-5] for f in glob.glob(ROOT + '/c/*.html') if '.cartel' not in f)
 ss = sorted(os.path.basename(f)[:-5] for f in glob.glob(ROOT + '/s/*.html'))
-pages = ['/', '/blog/', '/c/', '/about', '/instalar', '/incrustar', '/prensa', '/huecos', '/impacto', '/cambios', '/datos/', '/country/espana', '/country/united-kingdom', '/t/madrid', '/c/madrid.cartel', '/no-existe-xyz'] + \
+pages = ['/', '/es/', '/uk/', '/ar/', '/country/france', '/blog/', '/c/', '/about', '/instalar', '/incrustar', '/prensa', '/huecos', '/impacto', '/cambios', '/datos/', '/country/espana', '/country/united-kingdom', '/t/madrid', '/c/madrid.cartel', '/no-existe-xyz'] + \
         random.sample(blog, min(25, len(blog))) + ['/c/' + x for x in random.sample(cs, 25)] + ['/s/' + x for x in random.sample(ss, 10)]
 def exists(u):
     p = u.split('#')[0].split('?')[0]
