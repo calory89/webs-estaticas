@@ -111,42 +111,30 @@ if os.path.isdir(SD) and _T:
         if not g or lang not in LBL: continue
         line = '<p class="note guia">%s: %s</p>\n' % (LBL[lang], ' · '.join('<a href="../blog/%s">%s</a>' % (x, H.escape(_T[x])) for x in g))
         io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(mo.group(1), mo.group(1) + line, 1)); bump('r32 ficha guia')
-# R32: enlaces cuyo texto es una URL larga desbordaban la pantalla en movil (sobre todo en paginas RTL)
-LONGA = re.compile(r'<a (href="[^"]+"(?: rel="[^"]*")?(?: target="[^"]*")?)>(https?://[^<\s]{36,})</a>')
-for sub in ('c', 's', 't'):
+# R32/R34: textos sin espacios muy largos (URLs, nombres compuestos, listas de telefonos) desbordaban en movil
+LONGTOK = re.compile(r'[^\s<>]{34,}')
+EL = re.compile(r'<(a|h1|dd|span class="ad")((?: [^>]*)?)>([^<]*)</(a|h1|dd|span)>')
+def _el(m):
+    tag, attrs, text, close = m.group(1), m.group(2) or '', m.group(3), m.group(4)
+    t2 = text
+    if 'href="tel:' in attrs:
+        t2 = re.sub(r'(?<=\d);(?=\+?\d)', '; ', t2)
+        if len(re.sub(r'\D', '', t2)) >= 14: t2 = re.sub(r'(?<=\d)/(?=\+?\d{5})', ' / ', t2)
+    if not LONGTOK.search(H.unescape(t2)) or 'overflow-wrap' in attrs:
+        return m.group(0) if t2 == text else '<%s%s>%s</%s>' % (tag, attrs, t2, close)
+    return '<%s%s style="overflow-wrap:anywhere">%s</%s>' % (tag, attrs, t2, close)
+for sub in ('c', 's', 't', 'country'):
     dd = os.path.join(D, sub)
     if not os.path.isdir(dd): continue
     for f in os.listdir(dd):
         if not f.endswith('.html'): continue
         p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read()
-        if 'https://' not in s: continue
-        s2 = LONGA.sub(lambda m: '<a %s style="overflow-wrap:anywhere">%s</a>' % (m.group(1), m.group(2)), s)
+        i = s.find('<body')
+        if i < 0: continue
+        b = EL.sub(_el, s[i:])
         def _tel(m):
             t = re.sub(r'https?://\S+', '', m.group(2)); t = re.sub(r'^[\s;,/|]+|[\s;,/|]+$', '', re.sub(r'\s*[;,]\s*[;,]\s*', '; ', t))
             return m.group(1) + t + m.group(3) if t and t != m.group(2) else m.group(0)
-        s2 = re.sub(r'(<a href="tel:[^"]*">)([^<]*https?://[^<]*)(</a>)', _tel, s2)
-        if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r32 url larga')
-# R33: paginas de pais enlazan a las guias de su idioma y pais
-CG = {'espana': ('es', ['como-funciona-la-ayuda-social-en-espana', 'primeras-24-horas-en-la-calle', 'informe-ayuda-gratuita-espana-2026', 'telefonos-de-emergencia-por-pais']),
-      'united-kingdom': ('en', ['free-help-uk-ireland', 'homeless-help-london', 'cold-weather-shelters-uk-ireland', 'free-showers-near-me']),
-      'ireland': ('en', ['homeless-help-dublin', 'free-help-uk-ireland', 'cold-weather-shelters-uk-ireland']),
-      'united-states': ('en', ['food-banks-open-today', 'free-medical-care', 'free-showers-near-me']),
-      'canada': ('en', ['food-banks-open-today', 'free-medical-care', 'free-showers-near-me']),
-      'australia': ('en', ['food-banks-open-today', 'free-medical-care', 'free-showers-near-me']),
-      'new-zealand': ('en', ['food-banks-open-today', 'free-medical-care']),
-      'france': ('fr', ['douches-gratuites', 'ou-manger-gratuitement']), 'belgium': ('fr', ['douches-gratuites', 'ou-manger-gratuitement']),
-      'portugal': ('pt', ['onde-comer-e-tomar-banho-gratis']), 'brazil': ('pt', ['onde-comer-e-tomar-banho-gratis']),
-      'mexico': ('es', ['albergues-y-comedores-latinoamerica']), 'argentina': ('es', ['albergues-y-comedores-latinoamerica']),
-      'colombia': ('es', ['albergues-y-comedores-latinoamerica'])}
-CL = {'es': 'Guías', 'en': 'Guides', 'fr': 'Guides', 'pt': 'Guias'}
-for sl, (lg, gs) in CG.items():
-    p = os.path.join(D, 'country', sl + '.html')
-    if not os.path.exists(p): continue
-    s = io.open(p, encoding='utf-8', newline='').read()
-    if 'class="note guia"' in s: continue
-    ml = re.search(r'<html lang="([a-z]+)"', s); m = re.search(r'(<p class="lede">.*?</p>)', s)
-    gs = [g for g in gs if g in _T]
-    if not (ml and m and gs) or ml.group(1) != lg: continue
-    line = '<p class="note guia">%s: %s</p>' % (CL[lg], ' · '.join('<a href="../blog/%s">%s</a>' % (g, H.escape(_T[g])) for g in gs))
-    io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(m.group(1), m.group(1) + '\n' + line, 1)); bump('r33 pais guia')
+        b = re.sub(r'(<a href="tel:[^"]*">)([^<]*https?://[^<]*)(</a>)', _tel, b)
+        if b != s[i:]: io.open(p, 'w', encoding='utf-8', newline='').write(s[:i] + b); bump('r34 textos largos')
 print('persist', cnt)

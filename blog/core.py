@@ -110,7 +110,7 @@ DATA = {}  # nombre -> funcion(args) -> html
 
 def md(text, ctx=None):
     """Mini-markdown: ## h2, ### h3, - lista, 1. lista, > aviso, ! respuesta, {{fn:args}} datos, linea en blanco = parrafo."""
-    lines = text.strip('\n').split('\n'); out = []; buf = []; lst = None; toc = []
+    lines = text.strip('\n').split('\n'); out = []; buf = []; lst = None; toc = []; raw = None; raw_tag = ''
     def flush():
         nonlocal buf
         if buf: out.append('<p>%s</p>' % inline(' '.join(x.strip() for x in buf))); buf = []
@@ -119,8 +119,13 @@ def md(text, ctx=None):
         if lst: out.append('<%s>%s</%s>' % (lst[0], ''.join('<li>%s</li>' % inline(x) for x in lst[1]), lst[0])); lst = None
     for ln in lines + ['']:
         s = ln.rstrip()
+        if raw is not None and not s.strip(): raw.append(''); continue
+        if raw is not None:
+            raw.append(s)
+            if re.search(r'</%s>\s*$' % raw_tag, s): out.append('\n'.join(raw)); raw = None
+            continue
         if not s.strip(): flush(); close(); continue
-        if s.startswith('## ') or s.startswith('### '):
+        if raw is None and (s.startswith('## ') or s.startswith('### ')):
             flush(); close(); lvl = 2 if s.startswith('## ') else 3; t = s[lvl + 1:].strip()
             hid = re.sub(r'[^a-z0-9]+', '-', H.unescape(t).lower().translate(str.maketrans('áéíóúüñçàèòï', 'aeiouuncaeoi'))).strip('-')[:60]
             if lvl == 2: toc.append((hid, t))
@@ -140,7 +145,11 @@ def md(text, ctx=None):
         if s.startswith('! '):
             flush(); close(); out.append('<div class="ans"><p>%s</p></div>' % inline(s[2:])); continue
         if s.startswith('<'):
-            flush(); close(); out.append(s); continue
+            flush(); close()
+            mt = re.match(r'<(pre|div|form|table|ul|ol|figure|details)\b', s)
+            if mt and not re.search(r'</%s>\s*$' % mt.group(1), s):
+                raw = [s]; raw_tag = mt.group(1); continue
+            out.append(s); continue
         close(); buf.append(s)
     return '\n'.join(out), toc
 

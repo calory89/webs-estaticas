@@ -359,3 +359,9 @@ p. ej. /c/asyut-health en árabe). Blog: la plantilla de derivación empezaba po
 (`GUIDES_LINK`/`guides_link` en `patch_live.py`, que es quien las genera). Páginas de país (España, Reino Unido, Irlanda,
 EE. UU., Canadá, Australia, Nueva Zelanda, Francia, Bélgica, Portugal, Brasil, México, Argentina, Colombia) con línea
 «Guías:» tras el lede (`persist.py`, solo si el idioma de la página coincide).
+
+**R34:** portada evaluada (83 KB de CSS en línea y la app explican el TBT): no se toca para no arriesgar la app.
+Textos sin espacios de 34+ caracteres (nombres compuestos, URLs, listas de teléfonos) en enlaces, h1, dd y direcciones
+reciben `overflow-wrap:anywhere`; las listas de teléfonos «…;+…» llevan espacio tras «;» (385 páginas; regla en
+`persist.py`, sustituye a la de R32). Mini-markdown del blog: los bloques HTML de varias líneas (pre, div, form, table…) se
+copian enteros (la causa del fallo de R29). Contraste del gris `--ink-3`: 4,52 en claro y 6,09 en oscuro, pasa AA.

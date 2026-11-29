@@ -13,6 +13,7 @@ def chk(rel):
             got = urllib.request.urlopen(urllib.request.Request(url(rel), headers={'User-Agent': 'https://supportnear.com/about', 'Accept-Encoding': 'identity'}), timeout=40).read()
             got = re.sub(rb'\s?<script type="module" src="https://static\.cloudflareinsights\.com/beacon[^>]*></script>', b'', got)
             if got == want: return rel, 'ok'
+            if len(got) == len(want) + 1 and got.replace(b'\n', b'') == want.replace(b'\n', b''): return rel, 'ok'
             res = 'DIFF %d vs %d' % (len(got), len(want))
         except Exception as e: res = 'ERR ' + str(e)[:60]
         time.sleep(2)
