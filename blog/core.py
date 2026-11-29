@@ -4,7 +4,7 @@ Las paginas salen con el mismo CSS, cabecera de medicion y CSP que las paginas d
 import re, json, html as H, io, os, csv, math, collections, datetime
 
 LIVE = '/home/claude/sn/pub/_s/supportnear.com'
-OUT = '/home/claude/sn/stage_blog/_s/supportnear.com'
+OUT = os.environ.get('SN_OUT', '/home/claude/sn/stage_blog/_s/supportnear.com')
 TODAY = '2026-11-27'
 SITE = 'https://supportnear.com'
 CITIES = json.load(open('/home/claude/sn/blog/cities_live.json', encoding='utf-8'))

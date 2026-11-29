@@ -61,6 +61,12 @@ def render(a):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": re.sub(r'\*\*|`', '', q),
              "acceptedAnswer": {"@type": "Answer", "text": re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', re.sub(r'\*\*|`', '', x))}} for q, x in a['faq']]})
+    tl = {'es': 'Tabla', 'en': 'Table', 'fr': 'Tableau', 'pt': 'Tabela', 'de': 'Tabelle', 'uk': 'Таблиця', 'ru': 'Таблица', 'ar': 'جدول', 'ur': 'جدول'}.get(lang, 'Table')
+    _n = [0]
+    def _tw(m):
+        _n[0] += 1
+        return '<div class="tw" tabindex="0" role="region" aria-label="%s %d">' % (tl, _n[0])
+    html_body = re.sub(r'<div class="tw">', _tw, html_body).replace('<pre>', '<pre tabindex="0">')
     alts = {l: 'blog/' + s for l, s in a['alts'].items()}
     if alts: alts[lang] = 'blog/' + a['slug']
     crumbs = [('SupportNear', '../'), (t['blog'], './'), (a['title'], None)]

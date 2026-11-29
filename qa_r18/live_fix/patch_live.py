@@ -997,6 +997,32 @@ except Exception:
 CC_COUNTRY = {}
 
 
+# R28 (29-nov-2026): la frase «sin cookies» ya no es cierta (hay medicion con aviso desde R20/R21).
+# Se cambia por «sin anuncios», que si lo es. Y el filtro de /c/ tenia letra negra en modo oscuro.
+NOCOOKIE = [('No account, no cookies, no cost.', 'No account, no ads, no cost.'),
+            ('Sin cuenta, sin cookies, sin coste.', 'Sin cuenta, sin anuncios, sin coste.'),
+            ('Sans compte, sans cookies, sans frais.', 'Sans compte, sans publicité, sans frais.'),
+            ('Sem conta, sem cookies, sem custos.', 'Sem conta, sem anúncios, sem custos.'),
+            ('Fără cont, fără cookie-uri, fără costuri.', 'Fără cont, fără reclame, fără costuri.'),
+            ('Без аккаунта, без cookies, без оплаты.', 'Без аккаунта, без рекламы, без оплаты.'),
+            ('Без акаунта, без cookies, без оплати.', 'Без акаунта, без реклами, без оплати.'),
+            ('Bez konta, bez ciasteczek, bez opłat.', 'Bez konta, bez reklam, bez opłat.'),
+            ('بلا حساب، وبلا كوكيز، وبلا تكلفة.', 'بلا حساب، وبلا إعلانات، وبلا تكلفة.'),
+            ('بدون حساب کاربری، بدون کوکی، بدون هزینه.', 'بدون حساب کاربری، بدون تبلیغات، بدون هزینه.'),
+            ('نہ اکاؤنٹ، نہ کوکیز، نہ کوئی خرچ۔', 'نہ اکاؤنٹ، نہ اشتہارات، نہ کوئی خرچ۔')]
+FILTER_OLD = 'border:1px solid var(--line);border-radius:12px;background:var(--paper-2)">'
+FILTER_NEW = 'border:1px solid var(--line);border-radius:12px;background:var(--paper-2);color:var(--ink)">'
+
+
+def fix_r28(s):
+    for o, n in NOCOOKIE:
+        if o in s:
+            s = s.replace(o, n); bump('r28 sin cookies')
+    if FILTER_OLD in s:
+        s = s.replace(FILTER_OLD, FILTER_NEW); bump('r28 filtro oscuro')
+    return s
+
+
 def main():
     out = {}            # rel path -> new content
     changed_vis = set()
@@ -1005,7 +1031,7 @@ def main():
     for f in CFILES:
         rel = 'c/' + f
         s = rd(rel)
-        n = s if f == 'index.html' else fix_city_file(f, s)
+        n = fix_r28(s if f == 'index.html' else fix_city_file(f, s))
         if f != 'index.html':
             sl = sl_of(f)
             if sl and not f.endswith('.cartel.html'):
@@ -1013,7 +1039,7 @@ def main():
         out[rel] = n
     for f in TFILES:
         rel = 't/' + f
-        out[rel] = fix_t_file(f, rd(rel))
+        out[rel] = fix_r28(fix_t_file(f, rd(rel)))
     for rel in ('huecos.html',):
         if exists(rel):
             out[rel] = fix_huecos(rd(rel))

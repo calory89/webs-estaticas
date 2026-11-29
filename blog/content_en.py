@@ -44,7 +44,7 @@ The help often exists but nobody has put it on the open map. Ask at a day centre
     rel=['free-medical-care', 'food-banks-open-today', 'homeless-help-london'], cat='need', alts={'es': 'duchas-gratis', 'fr': 'douches-gratuites'},
     cta=('../?need=hygiene', 'Show showers on the map'))
 
-art('free-medical-care', 'en', 'Free medical care near me: hospitals, free clinics and who can use them',
+art('free-medical-care', 'en', 'Free medical care near me: hospitals, clinics and who can use them',
     'Where to get free medical care in the UK, Ireland, the US, Canada, Australia and Singapore, and how many hospitals and clinics the map shows in each city.',
     """
 ! **Emergency departments treat anyone who needs urgent care.** For non-urgent care, look for free clinics, walk-in centres and charity health services; the map shows hospitals, public health centres and charity clinics near you.

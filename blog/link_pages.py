@@ -2,7 +2,8 @@
 """#93: enlaza las paginas de ciudad (/c/) con las guias del blog. Escribe copias modificadas en el stage."""
 import os, re, io, json, html as H, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from core import LIVE, OUT, CITIES
+from core import OUT, CITIES
+LIVE = os.environ.get('SN_SRC', '/home/claude/sn/pub/_s/supportnear.com')
 import articles as A
 import content_es1, content_es2, content_es3, content_en, content_other
 TITLE = {a['slug']: a['title'] for a in A.ARTS}
@@ -30,7 +31,9 @@ for sl, c in CITIES.items():
             if not os.path.exists(fn): continue
             h = io.open(fn, encoding='utf-8').read()
             m = re.search(r'<html lang="([a-z]+)"', h)
-            if not m or 'http-equiv="refresh"' in h[:4000] or '../blog/' in h: continue
+            if not m or 'http-equiv="refresh"' in h[:4000]: continue
+            h0 = h
+            h = re.sub(r'<p class="note">(?:Guías|Guides): .*?</p>\n', '', h)
             lang = m.group(1)
             slugs = []
             if lang == 'es' and cc == 'ES': slugs = list(ES.get(need, []))
@@ -41,7 +44,11 @@ for sl, c in CITIES.items():
             if need == '' and sl in HUB and ((lang == 'es') == (cc == 'ES')): slugs = [HUB[sl]] + slugs
             if (sl, need) in HUB_NEED and lang == 'es': slugs = [HUB_NEED[(sl, need)]] + slugs
             slugs = [s for i, s in enumerate(slugs) if s in TITLE and s not in slugs[:i]]
-            if not slugs: continue
+            if not slugs:
+                if h != h0:
+                    out = os.path.join(OUT, os.path.relpath(fn, LIVE)); os.makedirs(os.path.dirname(out), exist_ok=True)
+                    io.open(out, 'w', encoding='utf-8').write(h); changed += 1
+                continue
             line = '<p class="note">%s: %s</p>\n' % (LAB[lang], ' · '.join('<a href="../blog/%s">%s</a>' % (s, H.escape(TITLE[s])) for s in slugs))
             anchor = ANCH.get(lang)
             if need == 'volunteer':
@@ -52,6 +59,7 @@ for sl, c in CITIES.items():
                 h2 = h.replace(anchor, line + anchor, 1)
             else:
                 skipped += 1; continue
+            if h2 == h0: continue
             out = os.path.join(OUT, os.path.relpath(fn, LIVE))
             os.makedirs(os.path.dirname(out), exist_ok=True)
             io.open(out, 'w', encoding='utf-8').write(h2); changed += 1

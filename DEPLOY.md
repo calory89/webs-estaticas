@@ -312,3 +312,21 @@ Pedido de Carlos: «implementa todas» (las 100 ideas del doc «SupportNear: 100
 
 **Publicado:** `pub/_wp` bd49023 (582 ficheros, 78 nuevos), byte a byte 582/582. 14.988 ficheros en la rama.
 IndexNow 575 URL; `sitemap-blog.xml` enviado a Search Console.
+
+## Rondas 28-47 (29-nov-2026): «corrige fallos, mejora la web en 20 rondas, cada 30 minutos»
+
+Flujo de cada ronda N (scripts en `rounds/`):
+1. `git -C /home/claude/sn/pub fetch --depth 1 origin pub/_wp && git reset --hard FETCH_HEAD` (clon disperso de `_s/supportnear.com`).
+2. `rounds/stage.sh N`: copia lo publicado, rehace el blog (`SN_OUT`), refresca las líneas «Guías:» (`SN_SRC`), aplica
+   `rounds/rN.py` si existe y pasa `patch_live.py` dos veces (la segunda debe cambiar 0).
+3. `rounds/audit.py URL RAIZ salida.json SEMILLA` contra `cfserve.py` del stage: axe (escritorio claro y móvil oscuro),
+   errores de consola con la CSP real, enlaces internos rotos, scroll horizontal.
+4. `rounds/mk.py N` (manifiesto contra el árbol git de lo publicado), `up.sh N`, patch-pub dry_run y real,
+   `rm.sh N`, cerrar bucket, `verify.py N`, IndexNow.
+5. Código: `srcpkg.sh N` + patch-pub sobre `src/supportnear`.
+
+**R28:** «sin cookies» → «sin anuncios» en el texto «Cómo funciona» de 6.015 páginas (11 idiomas; regla `fix_r28` en
+`patch_live.py` para que no vuelva). Filtro de `/c/` con letra legible en oscuro. Blog: tablas y bloques de código
+desplazables con foco y nombre único; título «Free medical care…» sin «free clinics» (la regla m1 de `patch_live`
+lo reescribía dentro del enlace). `link_pages.py` ahora sustituye la línea «Guías:» si ya existe.
+Publicado `pub/_wp` 9b89834 (6.056 ficheros), 6.056/6.056 en vivo (c/index difiere en 1 byte por el beacon).

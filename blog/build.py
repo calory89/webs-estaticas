@@ -8,7 +8,8 @@ import data_fns
 import articles as A
 import content_es1, content_es2, content_es3, content_en, content_other
 
-if os.path.exists(OUT): shutil.rmtree(os.path.dirname(os.path.dirname(OUT)))
+if 'SN_OUT' not in os.environ and os.path.exists(OUT): shutil.rmtree(os.path.dirname(os.path.dirname(OUT)))
+if os.path.isdir(OUT + '/blog'): shutil.rmtree(OUT + '/blog')
 os.makedirs(OUT + '/blog', exist_ok=True)
 
 # alternates como grupos: union de los alts declarados
