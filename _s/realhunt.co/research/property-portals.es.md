@@ -142,7 +142,7 @@ RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 33 casas revisadas, https://realhunt.co/es/homes/poland
+RealHunt: 35 casas revisadas, https://realhunt.co/es/homes/poland
 
 ## Chequia
 
@@ -170,7 +170,7 @@ RealHunt: 7 casas revisadas, https://realhunt.co/es/homes/romania
 2. [Homes.bg](https://www.homes.bg/)
 3. [Imoti.net](https://www.imoti.net/)
 
-RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/bulgaria
+RealHunt: 11 casas revisadas, https://realhunt.co/es/homes/bulgaria
 
 ## Grecia
 

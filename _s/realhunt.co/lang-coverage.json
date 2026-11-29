@@ -35,8 +35,8 @@
     "czech-republic": 2,
     "all countries": 17,
     "spain": 45,
-    "italy": 43,
-    "poland": 5,
+    "italy": 42,
+    "poland": 6,
     "united-states": 19,
     "greece": 2,
     "france": 7,
@@ -47,9 +47,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1066,
+   "homes": 1070,
    "homes_with_title": 587,
-   "not_published": 493,
+   "not_published": 505,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -64,6 +64,14 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-garden-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -73,6 +81,10 @@
     },
     {
      "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -96,7 +108,19 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-period-features-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/over-80-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -266,30 +290,6 @@
     {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-300000",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -333,9 +333,9 @@
     "greece": 1,
     "united-kingdom": 1
    },
-   "homes": 1066,
+   "homes": 1070,
    "homes_with_title": 587,
-   "not_published": 253,
+   "not_published": 259,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -347,6 +347,14 @@
     },
     {
      "path": "/homes/poland/under-60000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/houses",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -522,6 +530,22 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/bulgaria/under-60000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/bulgaria/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/bulgaria/vidin",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/bulgaria/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/bulgaria/2-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -551,30 +575,6 @@
     },
     {
      "path": "/homes/spain/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/alicante",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/granada",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/murcia",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/almeria",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/malaga",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -613,8 +613,8 @@
     "czech-republic": 2,
     "all countries": 17,
     "spain": 45,
-    "italy": 43,
-    "poland": 5,
+    "italy": 42,
+    "poland": 6,
     "united-states": 19,
     "greece": 2,
     "france": 7,
@@ -625,9 +625,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1066,
+   "homes": 1070,
    "homes_with_title": 587,
-   "not_published": 493,
+   "not_published": 505,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -642,6 +642,14 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-garden-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -651,6 +659,10 @@
     },
     {
      "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -674,7 +686,19 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-period-features-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/over-80-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -843,30 +867,6 @@
     },
     {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-300000",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -905,8 +905,8 @@
     "czech-republic": 2,
     "all countries": 17,
     "spain": 45,
-    "italy": 43,
-    "poland": 5,
+    "italy": 42,
+    "poland": 6,
     "united-states": 19,
     "greece": 2,
     "france": 7,
@@ -917,9 +917,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1066,
+   "homes": 1070,
    "homes_with_title": 587,
-   "not_published": 493,
+   "not_published": 505,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -934,6 +934,14 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-garden-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -943,6 +951,10 @@
     },
     {
      "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -966,7 +978,19 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-period-features-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/over-80-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1135,30 +1159,6 @@
     },
     {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-300000",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -1197,8 +1197,8 @@
     "czech-republic": 2,
     "all countries": 17,
     "spain": 45,
-    "italy": 43,
-    "poland": 5,
+    "italy": 42,
+    "poland": 6,
     "united-states": 19,
     "greece": 2,
     "france": 7,
@@ -1209,9 +1209,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1066,
+   "homes": 1070,
    "homes_with_title": 587,
-   "not_published": 493,
+   "not_published": 505,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -1226,6 +1226,14 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-garden-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1235,6 +1243,10 @@
     },
     {
      "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1258,7 +1270,19 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-period-features-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/over-80-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1427,30 +1451,6 @@
     },
     {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-300000",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],

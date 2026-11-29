@@ -1,6 +1,6 @@
 # Cheap homes in Bulgaria: key facts and every home on RealHunt
 
-On 29 November 2026, RealHunt lists 9 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 9 homes is €69,000 (€707 per m², from the 9 homes with a known size); the cheapest costs €58,900 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026). With 9 homes this is a small sample, so the median for Bulgaria is a rough guide.
+On 29 November 2026, RealHunt lists 11 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 11 homes is €66,000 (€690 per m², from the 11 homes with a known size); the cheapest costs €45,000 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €69,000 |
-| Median price per m² | €707 (9 homes with a known size) |
+| Homes on RealHunt | 11 |
+| Median asking price | €66,000 |
+| Median price per m² | €690 (11 homes with a known size) |
 | Median size | 99 m² |
-| Cheapest and most expensive | €58,900 · €160,000 |
-| Median RealHunt score (70 to 98) | 92 |
+| Cheapest and most expensive | €45,000 · €160,000 |
+| Median RealHunt score (70 to 98) | 91 |
 | Taxes and fees to buy | 3.2–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route. |
 | Yearly property tax | 0.01-0.45% of the property's tax value plus a municipal garbage fee. |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/bulgaria
 
-## The 9 homes, best score first
+## The 11 homes, best score first
 
 ### Furnished two-bedroom flat with a sea view in a gated complex in Kavarna
 
@@ -94,6 +94,14 @@ The fully renovated and insulated house offers 122 sq m over two floors of 61 sq
 
 https://realhunt.co/deal/bg-kula-renovated-house-terrace-59k
 
+### Well-maintained 2-bedroom house with garden and cellar in Novo Selo, Vidin
+
+€45,000 · Novo Selo, Vidin · 94 m² · 2 bedrooms · RealHunt score 90 · added 2026-11-29
+
+This single-storey house offers 94 m² of functional living space with an entrance hall, a kitchen, a spacious living room, two bedrooms and a bathroom with a toilet. It is fully furnished and equipped, so you can move in immediately, and the interior is well maintained. The home has PVC windows, terracotta tile and laminate flooring, and latex-painted walls, which make it easy to look after. A 25 m² basement provides extra storage or household space. The well-maintained 734 m² garden suits a garden, recreation area or barbecue area, and the village beach is nearby. The house is about 24 km from Vidin, close to the Danube, and the village has grocery shops, a post office, a school, a kindergarten and regular bus services to Vidin. Asking €45,000, about €479/m².
+
+https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k
+
 ### Move-in ready 3-bedroom house with terrace and garden in Stokite, Gabrovo Province
 
 €85,000 · Stokite, Gabrovo Province · 128 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-28
@@ -101,6 +109,14 @@ https://realhunt.co/deal/bg-kula-renovated-house-terrace-59k
 Move-in ready two-storey house in solid brick construction, built between 1984 and 1991. The ground floor has a living room, a kitchen with dining area and a bathroom, and the first floor has three bedrooms. Outdoor features include a covered terrace, a garden with fruit trees and a greenhouse, a balcony, views of green mountain slopes, a garage and outbuildings. Heating is by electricity and firewood with wood-burning stoves and an air conditioner. The house is about 25 km from Sevlievo and 18 km from Apriltsi. Asking €85,000, about €664/m².
 
 https://realhunt.co/deal/bg-stokite-solid-mountain-house-terrace-garden-85k
+
+### Renovated 2-bedroom house with garden and outbuildings in Novo Selo, Vidin
+
+€52,000 · Novo Selo, Vidin · 99 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-29
+
+This fully renovated single-storey house offers 99 m² of floor area and is furnished and equipped with modern furniture and electrical appliances, so it is ready to move into. The layout includes an entrance hall, kitchen, dining room, living room, two bedrooms, a bathroom and a toilet. The garden covers 762 m² and has space for landscaping, gardening and outdoor dining, and it includes a summer kitchen that extends the living area in warmer months. Two outbuildings suitable for storage, a workshop or other uses are included. The house sits on an asphalt road for year-round access, and the Danube riverside recreational area is about a three-minute walk away. Novo Selo has a school and shops and lies about 25 km from Vidin. Asking €52,000, about €525/m².
+
+https://realhunt.co/deal/bg-novo-selo-renovated-house-garden-52k
 
 ### Renovated 5-bedroom house with terrace, fireplace and land in Tryavna, Gabrovo
 

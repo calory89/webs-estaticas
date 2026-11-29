@@ -1,7 +1,7 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,288,130000,1278,272,86,,
-band,30 to 60 km,30,60,421,110000,1104,399,84,,
-band,60 to 100 km,60,100,307,110000,1053,296,83,,
+band,under 30 km,0,30,289,130000,1268,273,86,,
+band,30 to 60 km,30,60,422,112000,1104,400,84,,
+band,60 to 100 km,60,100,309,110000,1050,298,83,,
 band,100 km or more,100,,57,120000,970,54,83,,
 country,Netherlands,,,18,,,,,14,100
 country,United States,,,66,,,,,19,82
@@ -15,12 +15,12 @@ country,Spain,,,172,,,,,38,76
 country,Denmark,,,46,,,,,43,70
 country,Japan,,,29,,,,,44,83
 country,Italy,,,103,,,,,45,69
-country,Bulgaria,,,9,,,,,47,67
+country,Bulgaria,,,11,,,,,47,55
 country,Sweden,,,33,,,,,48,73
 country,United Kingdom,,,8,,,,,55,63
 country,France,,,307,,,,,58,52
 country,Canada,,,19,,,,,61,37
-country,Poland,,,33,,,,,62,45
+country,Poland,,,35,,,,,61,49
 country,Portugal,,,37,,,,,64,43
 country,Germany,,,18,,,,,66,28
 country,Switzerland,,,10,,,,,71,30

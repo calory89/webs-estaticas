@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 29 November 2026, RealHunt lists 33 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 33 homes is €75,170 (€1,123 per m², from the 33 homes with a known size); the cheapest costs €49,707 and the most expensive €147,509. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 29 November 2026, RealHunt lists 35 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 35 homes is €75,398 (€1,122 per m², from the 35 homes with a known size); the cheapest costs €49,707 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 33 |
-| Median asking price | €75,170 |
-| Median price per m² | €1,123 (33 homes with a known size) |
-| Median size | 63 m² |
-| Cheapest and most expensive | €49,707 · €147,509 |
+| Homes on RealHunt | 35 |
+| Median asking price | €75,398 |
+| Median price per m² | €1,122 (35 homes with a known size) |
+| Median size | 65 m² |
+| Cheapest and most expensive | €49,707 · €226,337 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 33 homes, best score first
+## The 35 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -95,6 +95,14 @@ https://realhunt.co/deal/pl-bytom-68k-687710
 
 https://realhunt.co/deal/pl-zabrze-68k-033339
 
+### Renovated 5-bedroom house with fireplace and garden views in Radom
+
+€226,337 · Radom · 300 m² · 5 bedrooms · RealHunt score 91 · added 2026-11-29
+
+The house was built in 1993, covers about 300 m2 and was renovated in 2026. It stands on a 1,600 m2 plot with mature trees and plenty of room to arrange a garden. Wooden beams, high ceilings and large glazed areas bring in plenty of natural light. The spacious living room has a fireplace and views of the garden. It has gas heating, a mains water and sewerage connection, and a garage within the house. It sits in a quiet neighbourhood of detached homes a short distance from the centre of Radom. Asking €226,337, about €754/m².
+
+https://realhunt.co/deal/pl-radom-renovated-house-garden-226k
+
 ### Restored two-level loft with brick walls and beams in Ostróda
 
 €68,316 · Ostróda, Warmia-Masuria · 60 m² · 3 bedrooms · RealHunt score 90 · added 2026-10-13
@@ -110,6 +118,14 @@ https://realhunt.co/deal/pl-ostroda-68k-805099
 89 m² on the top floor of a renovated, gated townhouse in Stary Zdrój: four rooms, a bright kitchen, bathroom, walk-in wardrobe, two cellars and a shared attic. Smooth walls, wooden floors, PVC windows and new installations. Heating is a coal boiler in the flat. Asking 319,000 zł (about €72,885). At about €818/m² it is roughly 31% below the median asking price for flats in Wałbrzych (5,207 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-walbrzych-73k-831228
+
+### Well Maintained 4-bedroom house with terrace in Majdan Borowski, Opole Lubelskie County
+
+€226,337 · Majdan Borowski, Opole Lubelskie County · 240 m² · 4 bedrooms · RealHunt score 89 · added 2026-11-29
+
+The living area is well maintained and ready to move into, and the first floor rooms are presented in good condition. The house has about 240 m² of building area, with four rooms, a kitchen, a bathroom, a hall, and an additional kitchen and bathroom on the ground floor. A large covered terrace adjoins the living area. A separate section with its own entrance has three rooms and a bathroom and can be used as an office, a service outlet or adapted for residential use. There are two garage and workshop rooms, one with an inspection pit, a paved yard with a separate entrance, and a 9 kW photovoltaic system supplying the whole property. The plot is approximately 4,700 m², and about 6.9 hectares of adjacent land can be bought separately. Asking €226,337, about €943/m².
+
+https://realhunt.co/deal/pl-majdan-borowski-home-business-workshop-226k
 
 ### Four-room flat with a balcony and cellar in Bielsk Podlaski
 

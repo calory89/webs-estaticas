@@ -1,8 +1,8 @@
 # Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)
 
-Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 1.278 €/m² (272 casas); entre 30 y 60 km es de 1.104 €/m² (399 casas), un 14 % menos, y entre 60 y 100 km, de 1.053 €/m² (296 casas). El precio mediano de la casa entera pasa de 130.000 € a 110.000 € y 110.000 €.
+Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 1.268 €/m² (273 casas); entre 30 y 60 km es de 1.104 €/m² (400 casas), un 13 % menos, y entre 60 y 100 km, de 1.050 €/m² (298 casas). El precio mediano de la casa entera pasa de 130.000 € a 112.000 € y 110.000 €.
 
-1.073 casas con distancia conocida, a 29 de noviembre de 2026. Distancia en línea recta al aeropuerto con vuelos de pasajeros más cercano. Los tramos mezclan países, así que parte de la diferencia se debe a que las casas lejos de un aeropuerto están en países y regiones más baratos.
+1.077 casas con distancia conocida, a 29 de noviembre de 2026. Distancia en línea recta al aeropuerto con vuelos de pasajeros más cercano. Los tramos mezclan países, así que parte de la diferencia se debe a que las casas lejos de un aeropuerto están en países y regiones más baratos.
 
 Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.es.csv
 
@@ -10,9 +10,9 @@ Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Distancia al aeropuerto | Casas | Precio mediano | Mediana €/m² | Casas con superficie | Nota mediana |
 | --- | --- | --- | --- | --- | --- |
-| menos de 30 km | 288 | 130.000 € | 1.278 € | 272 | 86 |
-| de 30 a 60 km | 421 | 110.000 € | 1.104 € | 399 | 84 |
-| de 60 a 100 km | 307 | 110.000 € | 1.053 € | 296 | 83 |
+| menos de 30 km | 289 | 130.000 € | 1.268 € | 273 | 86 |
+| de 30 a 60 km | 422 | 112.000 € | 1.104 € | 400 | 84 |
+| de 60 a 100 km | 309 | 110.000 € | 1.050 € | 298 | 83 |
 | 100 km o más | 57 | 120.000 € | 970 € | 54 | 83 |
 
 | País | Distancia mediana al aeropuerto | A menos de 60 km | Casas |
@@ -29,12 +29,12 @@ Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Dinamarca | 43 km | 70% | 46 |
 | Japón | 44 km | 83% | 29 |
 | Italia | 45 km | 69% | 103 |
-| Bulgaria | 47 km | 67% | 9 |
+| Bulgaria | 47 km | 55% | 11 |
 | Suecia | 48 km | 73% | 33 |
 | Reino Unido | 55 km | 63% | 8 |
 | Francia | 58 km | 52% | 307 |
 | Canadá | 61 km | 37% | 19 |
-| Polonia | 62 km | 45% | 33 |
+| Polonia | 61 km | 49% | 35 |
 | Portugal | 64 km | 43% | 37 |
 | Alemania | 66 km | 28% | 18 |
 | Suiza | 71 km | 30% | 10 |
@@ -46,7 +46,7 @@ Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - Es una descripción de las casas publicadas, no una prueba de que la distancia cause el precio: el país, la región, el tamaño y el estado cambian a la vez.
 - La distancia se mide en línea recta, en kilómetros, hasta el aeropuerto con vuelos de pasajeros más cercano; el tiempo en coche es mayor y depende de las carreteras. Cada tramo incluye su límite inferior.
 - El precio por m² solo usa las casas que indican su superficie y se muestra a partir de 5 casas. Los tramos o países con menos de 10 casas van marcados como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.083 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.087 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 

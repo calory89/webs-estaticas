@@ -36,7 +36,7 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [€49,707 · Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · score 93 · 100 m²
 - [€68,316 · Five-room flat in a 1904 building next to the medical university in Zabrze](https://realhunt.co/deal/pl-zabrze-68k-033339) · Centrum, Zabrze · score 92 · 77 m² · 4 bed
 
-[All 33 homes in Poland](https://realhunt.co/homes/poland)
+[All 35 homes in Poland](https://realhunt.co/homes/poland)
 
 [Costs, taxes and sources for Poland](https://realhunt.co/costs/poland) · [Buying-cost calculator for Poland](https://realhunt.co/buying-costs/poland) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 - [66.000 € · Piso de dos dormitorios listo para entrar con terraza con vistas al mar en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89682) · Kavarna Paradise, Kavarna (mar Negro) · nota 92 · 87 m² · 2 dorm.
 - [59.000 € · Casa totalmente renovada de 2 dormitorios con terraza y jardín en Kula, Vidin](https://realhunt.co/es/deal/bg-kula-renovated-house-terrace-59k) · Kula, Vidin · nota 91 · 122 m² · 2 dorm.
 
-[Las 9 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
+[Las 11 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
 
 [Gastos, impuestos y fuentes de Bulgaria](https://realhunt.co/es/costs/bulgaria) · [Calculadora de gastos de compra para Bulgaria](https://realhunt.co/es/buying-costs/bulgaria) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

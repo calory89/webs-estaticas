@@ -1,8 +1,8 @@
 {
  "noindex_copies": 18,
  "written_by_hand": {
-  "pages": 1197,
-  "words": 2021524,
+  "pages": 1201,
+  "words": 2028154,
   "english": 104,
   "failed": [
    {
@@ -81,6 +81,14 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/DbbD15oDKLz",
+    "english": 1,
+    "words": 1634,
+    "hits": [
+     "map"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/fr-saint-clementin-character-village-house-walled-garden-131k",
     "english": 4,
     "words": 1860,
@@ -89,14 +97,6 @@
      "France",
      "France",
      "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/DbbD15oDKLz",
-    "english": 1,
-    "words": 1634,
-    "hits": [
-     "map"
     ]
    },
    {
@@ -169,6 +169,14 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/jp-shima-2018-house-large-plot-85k-596606",
+    "english": 1,
+    "words": 1874,
+    "hits": [
+     "map"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/fr-ladignac-le-long-renovated-house-wood-stove-land-130k",
     "english": 6,
     "words": 1927,
@@ -179,14 +187,6 @@
      "France",
      "France",
      "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/jp-shima-2018-house-large-plot-85k-596606",
-    "english": 1,
-    "words": 1874,
-    "hits": [
-     "map"
     ]
    },
    {
@@ -427,35 +427,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1461,
+ "twins": 1472,
  "groups": {
   "homes": {
-   "pages": 1083,
-   "twins": 1083,
+   "pages": 1087,
+   "twins": 1087,
    "words": 0,
    "english": 0,
-   "by_hand": 1083,
+   "by_hand": 1087,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 910,
-   "twins": 908,
-   "words": 2156146,
+   "pages": 921,
+   "twins": 919,
+   "words": 2176275,
    "english": 6,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3070,
+   "words": 3059,
    "english": 418,
    "by_hand": 2,
-   "spanish_pct": 86.38
+   "spanish_pct": 86.34
   },
   "content": {
    "pages": 593,
    "twins": 591,
-   "words": 462845,
+   "words": 462844,
    "english": 33,
    "by_hand": 44,
    "spanish_pct": 99.99

@@ -142,7 +142,7 @@ RealHunt: 9 checked homes, https://realhunt.co/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 33 checked homes, https://realhunt.co/homes/poland
+RealHunt: 35 checked homes, https://realhunt.co/homes/poland
 
 ## Czechia
 
@@ -170,7 +170,7 @@ RealHunt: 7 checked homes, https://realhunt.co/homes/romania
 2. [Homes.bg](https://www.homes.bg/)
 3. [Imoti.net](https://www.imoti.net/)
 
-RealHunt: 9 checked homes, https://realhunt.co/homes/bulgaria
+RealHunt: 11 checked homes, https://realhunt.co/homes/bulgaria
 
 ## Greece
 

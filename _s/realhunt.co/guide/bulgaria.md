@@ -36,7 +36,7 @@ Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly
 - [€66,000 · Ready-to-move-in two-bedroom flat with a sea-view terrace in Kavarna](https://realhunt.co/deal/bg-kavarna-66k-89682) · Kavarna Paradise, Kavarna (Black Sea) · score 92 · 87 m² · 2 bed
 - [€59,000 · Fully renovated 2-bedroom house with terrace and garden in Kula, Vidin](https://realhunt.co/deal/bg-kula-renovated-house-terrace-59k) · Kula, Vidin · score 91 · 122 m² · 2 bed
 
-[All 9 homes in Bulgaria](https://realhunt.co/homes/bulgaria)
+[All 11 homes in Bulgaria](https://realhunt.co/homes/bulgaria)
 
 [Costs, taxes and sources for Bulgaria](https://realhunt.co/costs/bulgaria) · [Buying-cost calculator for Bulgaria](https://realhunt.co/buying-costs/bulgaria) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

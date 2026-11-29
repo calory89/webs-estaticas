@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 29 de noviembre de 2026, RealHunt publica 33 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 33 casas es de 75.170 € (1.123 € por m², calculado con las 33 casas de superficie conocida); la más barata cuesta 49.707 € y la más cara, 147.509 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 29 de noviembre de 2026, RealHunt publica 35 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 35 casas es de 75.398 € (1.122 € por m², calculado con las 35 casas de superficie conocida); la más barata cuesta 49.707 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 33 |
-| Precio de salida mediano | 75.170 € |
-| Precio mediano por m² | 1.123 € (33 casas de superficie conocida) |
-| Superficie mediana | 63 m² |
-| La más barata y la más cara | 49.707 € · 147.509 € |
+| Casas en RealHunt | 35 |
+| Precio de salida mediano | 75.398 € |
+| Precio mediano por m² | 1.122 € (35 casas de superficie conocida) |
+| Superficie mediana | 65 m² |
+| La más barata y la más cara | 49.707 € · 226.337 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 33 casas, de mejor a peor nota
+## Las 35 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -95,6 +95,14 @@ https://realhunt.co/es/deal/pl-bytom-68k-687710
 
 https://realhunt.co/es/deal/pl-zabrze-68k-033339
 
+### Casa de 5 dormitorios renovada con chimenea y vistas al jardín en Radom
+
+226.337 € · Radom · 300 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-11-29
+
+La casa, construida en 1993, tiene unos 300 m2 y fue renovada en 2026. Se encuentra en una parcela de 1.600 m2 con árboles maduros y amplio espacio para organizar el jardín. Las vigas de madera, los techos altos y las grandes superficies acristaladas aportan mucha luz natural. El amplio salón tiene chimenea y vistas al jardín. Dispone de calefacción de gas, conexión a la red de agua y alcantarillado, y garaje dentro de la casa. Está en una zona tranquila de viviendas unifamiliares, a poca distancia del centro de Radom. Precio €226.337, unos €754/m².
+
+https://realhunt.co/es/deal/pl-radom-renovated-house-garden-226k
+
 ### Dúplex restaurado con ladrillo visto y vigas en Ostróda
 
 68.316 € · Ostróda, Warmia-Masuria · 60 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-10-13
@@ -110,6 +118,14 @@ https://realhunt.co/es/deal/pl-ostroda-68k-805099
 89 m² en la última planta de un edificio rehabilitado y vallado en Stary Zdrój: cuatro estancias, cocina luminosa, baño, vestidor, dos trasteros y desván común. Paredes lisas, suelos de madera, ventanas de PVC e instalaciones nuevas. La calefacción es una caldera de carbón dentro del piso. Precio 319.000 zł (unos 72.885 €). A unos 818 €/m² está aproximadamente un 31% por debajo de la mediana de pisos en venta en Wałbrzych (5.207 zł/m², muestra de Morizon, octubre de 2026).
 
 https://realhunt.co/es/deal/pl-walbrzych-73k-831228
+
+### Casa de 4 dormitorios bien mantenida con terraza en Majdan Borowski, Opole Lubelskie County
+
+226.337 € · Majdan Borowski, Opole Lubelskie County · 240 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
+
+La zona de vivienda está bien mantenida y lista para entrar a vivir, y las habitaciones de la primera planta se encuentran en buen estado. La casa tiene una superficie construida de unos 240 m², con cuatro habitaciones, una cocina, un baño, un amplio vestíbulo y una cocina y un baño adicionales en la planta baja. Una gran terraza cubierta da acceso a la zona de vivienda. Una sección independiente con entrada propia cuenta con tres habitaciones y un baño, y puede usarse como oficina, punto de servicio o adaptarse para uso residencial. Hay dos naves de garaje y taller, una de ellas con foso de inspección, un patio pavimentado con entrada separada y un sistema fotovoltaico de 9 kW que abastece toda la propiedad. La parcela mide unos 4.700 m², y unas 6,9 hectáreas de terreno contiguo pueden adquirirse por separado. Precio €226.337, unos €943/m².
+
+https://realhunt.co/es/deal/pl-majdan-borowski-home-business-workshop-226k
 
 ### Piso de cuatro estancias con balcón y trastero en Bielsk Podlaski
 

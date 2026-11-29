@@ -1,8 +1,8 @@
 # Median asking price of a cheap home, by country (2026)
 
-Among the 15 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in Japan (€340/m²), Denmark (€790/m²), Sweden (€800/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Japan (€49,680) and Germany (€55,000).
+Among the 16 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in Japan (€340/m²), Bulgaria (€690/m²), Denmark (€790/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Japan (€49,680) and Germany (€55,000).
 
-Medians of 1,083 listings in 30 countries, each checked by a person, on 29 November 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 1,087 listings in 30 countries, each checked by a person, on 29 November 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
 Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
@@ -15,7 +15,7 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | Panama (small sample) | 3 | €143,859 | €504 | 3 | 265 m² | €90,139 | €145,680 | 3 | 91 |
 | Finland (small sample) | 9 | €59,000 | €516 | 9 | 120 m² | €44,900 | €134,000 | 7 | 91 |
 | Romania (small sample) | 7 | €89,000 | €539 | 7 | 165 m² | €48,000 | €164,900 | 5 | 93 |
-| Bulgaria (small sample) | 9 | €69,000 | €707 | 9 | 99 m² | €58,900 | €160,000 | 6 | 92 |
+| Bulgaria | 11 | €66,000 | €690 | 11 | 99 m² | €45,000 | €160,000 | 6 | 91 |
 | Denmark | 46 | €93,200 | €790 | 44 | 115 m² | €35,400 | €160,000 | 21 | 88 |
 | Sweden | 37 | €72,000 | €800 | 21 | 108 m² | €22,000 | €178,900 | 23 | 84 |
 | Turkey (small sample) | 4 | €179,000 | €881 | 4 | 210 m² | €160,000 | €185,000 | 1 | 90 |
@@ -23,7 +23,7 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | Slovenia (small sample) | 5 | €140,000 | €1,048 | 5 | 143 m² | €105,000 | €229,000 | 5 | 89 |
 | France | 307 | €123,735 | €1,050 | 304 | 115 m² | €39,000 | €214,000 | 69 | 82 |
 | Germany | 18 | €55,000 | €1,078 | 18 | 54 m² | €40,000 | €199,000 | 7 | 80 |
-| Poland | 33 | €75,170 | €1,123 | 33 | 63 m² | €49,707 | €147,509 | 19 | 86 |
+| Poland | 35 | €75,398 | €1,122 | 35 | 65 m² | €49,707 | €226,337 | 21 | 86 |
 | Italy | 108 | €97,000 | €1,138 | 90 | 86 m² | €12,000 | €215,000 | 27 | 82 |
 | Spain | 172 | €125,000 | €1,231 | 169 | 96 m² | €39,000 | €348,000 | 44 | 84 |
 | Thailand (small sample) | 4 | €76,700 | €1,237 | 4 | 140 m² | €60,392 | €139,500 | 3 | 92 |
@@ -43,7 +43,7 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/prices 
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,083 chosen listings (45% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,087 chosen listings (45% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

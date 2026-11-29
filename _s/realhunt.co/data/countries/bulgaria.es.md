@@ -1,6 +1,6 @@
 # Casas baratas en Bulgaria: datos clave y todas las casas de RealHunt
 
-A 29 de noviembre de 2026, RealHunt publica 9 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 9 casas es de 69.000 € (707 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 58.900 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de Bulgaria es solo orientativa.
+A 29 de noviembre de 2026, RealHunt publica 11 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 11 casas es de 66.000 € (690 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 45.000 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bulgaria · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 9 (muestra pequeña) |
-| Precio de salida mediano | 69.000 € |
-| Precio mediano por m² | 707 € (9 casas de superficie conocida) |
+| Casas en RealHunt | 11 |
+| Precio de salida mediano | 66.000 € |
+| Precio mediano por m² | 690 € (11 casas de superficie conocida) |
 | Superficie mediana | 99 m² |
-| La más barata y la más cara | 58.900 € · 160.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| La más barata y la más cara | 45.000 € · 160.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 91 |
 | Impuestos y gastos de compra | 3,2–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, edificios y apartamentos, con derechos similares a los locales; según GPG, los extranjeros no pueden ser propietarios de tierra directamente, por lo que una empresa búlgara es la ruta habitual. |
 | Impuesto anual sobre la vivienda | 0,01-0,45% del valor fiscal del inmueble más una tasa municipal de basuras. |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/bulgaria
 
-## Las 9 casas, de mejor a peor nota
+## Las 11 casas, de mejor a peor nota
 
 ### Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna
 
@@ -94,6 +94,14 @@ La casa totalmente renovada y aislada ofrece 122 m2 construidos en dos plantas d
 
 https://realhunt.co/es/deal/bg-kula-renovated-house-terrace-59k
 
+### Casa de 2 dormitorios bien mantenida con jardín y sótano en Novo Selo, Vidin
+
+45.000 € · Novo Selo, Vidin · 94 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-11-29
+
+Esta casa de una sola planta ofrece 94 m² de espacio habitable funcional, con recibidor, cocina, un amplio salón, dos dormitorios y un baño con inodoro. Está totalmente amueblada y equipada, por lo que se puede entrar a vivir de inmediato, y el interior está bien mantenido. La vivienda tiene ventanas de PVC, suelo de baldosas de terracota y laminado, y paredes pintadas con pintura de látex, lo que facilita su mantenimiento. Un sótano de 25 m² ofrece espacio adicional para almacenamiento o necesidades del hogar. El jardín de 734 m², bien cuidado, es ideal para crear un jardín, una zona de recreo o una zona de barbacoa, y la playa del pueblo está cerca. La casa se encuentra a unos 24 km de Vidin, cerca del Danubio, y el pueblo cuenta con tiendas de alimentación, oficina de correos, escuela, guardería y servicios regulares de autobús a Vidin. Precio €45.000, unos €479/m².
+
+https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k
+
 ### Casa de 3 dormitorios lista para entrar a vivir con terraza y jardín en Stokite, provincia de Gabrovo
 
 85.000 € · Stokite, Gabrovo Province · 128 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-28
@@ -101,6 +109,14 @@ https://realhunt.co/es/deal/bg-kula-renovated-house-terrace-59k
 Casa de dos plantas lista para entrar a vivir, de construcción sólida con muros de ladrillo, levantada entre 1984 y 1991. La planta baja tiene salón, cocina con zona de comedor y baño, y la planta superior tiene tres dormitorios. Entre las zonas exteriores hay una terraza cubierta, un jardín con frutales e invernadero, un balcón, vistas a las laderas verdes de la montaña, un garaje y anexos. La calefacción es eléctrica y de leña, con estufas de leña y aire acondicionado. La casa está a unos 25 km de Sevlievo y a 18 km de Apriltsi. Precio 85.000 €, unos 664 €/m².
 
 https://realhunt.co/es/deal/bg-stokite-solid-mountain-house-terrace-garden-85k
+
+### Casa renovada de 2 dormitorios con jardín y anexos en Novo Selo, Vidin
+
+52.000 € · Novo Selo, Vidin · 99 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-29
+
+Esta casa de una sola planta, totalmente renovada, tiene 99 m² de superficie y está amueblada y equipada con muebles y electrodomésticos modernos, por lo que está lista para entrar a vivir. La distribución incluye recibidor, cocina, comedor, salón, dos dormitorios, un baño y un aseo. El jardín tiene 762 m² y espacio para paisajismo, jardinería y comidas al aire libre, además de una cocina de verano que amplía la zona de estar en los meses cálidos. Incluye dos anexos adecuados para almacenaje, un taller u otros usos. La casa está junto a una carretera asfaltada que permite el acceso durante todo el año, y la zona recreativa junto al Danubio está a unos tres minutos a pie. Novo Selo cuenta con colegio y tiendas y se encuentra a unos 25 km de Vidin. Precio €52.000, unos €525/m².
+
+https://realhunt.co/es/deal/bg-novo-selo-renovated-house-garden-52k
 
 ### Casa renovada de 5 dormitorios con terraza, chimenea y terreno en Tryavna, Gabrovo
 
