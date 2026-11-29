@@ -117,10 +117,6 @@ By Croatian standards, yes. It costs more than Split or inland Croatia, particul
 
 Not for the city. Buses, boats and your feet are enough. Rent one only if you plan to explore Pelješac, Konavle or beyond.
 
-### How much is a cheap flight to Dubrovnik?
-
-Today the cheapest deal we have to Dubrovnik is €62 return from Barcelona. Fares change by the hour: check the live price on the deal page.
-
 ### What to see in Dubrovnik in one day?
 
 If you only have one day, follow day 1 of this itinerary: Walls at opening time, then Stradun, the fountain and the Franciscan Monastery.

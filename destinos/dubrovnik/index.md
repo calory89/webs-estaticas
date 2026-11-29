@@ -121,10 +121,6 @@ En verano conviene reservar alojamiento con varias semanas de margen y, si puede
 
 Sí. Banje está junto a la ciudad vieja, y en Lapad hay calas y paseo marítimo. Son playas de piedra o guijarros, así que llévate escarpines.
 
-### ¿Cuánto cuesta un vuelo barato a Dubrovnik?
-
-Hoy el chollo más barato que tenemos a Dubrovnik cuesta 62 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Qué ver en Dubrovnik en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Murallas a primera hora, Stradun, palacios y catedral.

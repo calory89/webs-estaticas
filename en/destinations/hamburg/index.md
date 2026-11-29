@@ -153,6 +153,10 @@ Ferry line 62 from Landungsbrücken. It uses your normal transport ticket and gi
 
 3 days are enough to see the essentials of Hamburg without rushing. The route in this guide is organised day by day.
 
+### How much is a cheap flight to Hamburg?
+
+Today the cheapest deal we have to Hamburg is €101 return from Gran Canaria. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Hamburg in one day?
 
 If you only have one day, follow day 1 of this itinerary: Rathaus, Jungfernstieg, Kontorhaus District and Chilehaus, then Speicherstadt and Elbphilharmonie at sunset.

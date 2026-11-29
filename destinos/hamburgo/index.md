@@ -135,6 +135,10 @@ En general sí. Usa el sentido común en la zona de la Reeperbahn de noche y en 
 
 No. En hoteles, restaurantes y transporte se maneja bien el inglés, aunque un «danke» y un «moin», el saludo típico del norte, siempre cae bien.
 
+### ¿Cuánto cuesta un vuelo barato a Hamburgo?
+
+Hoy el chollo más barato que tenemos a Hamburgo cuesta 101 € ida y vuelta desde Gran Canaria. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Hamburgo?
 
 Para quien escribió esta guía, sí: Hamburgo no es la ciudad alemana que sale en las postales, y por eso me gusta. Con 3 días ves lo esencial. Presupuesto: Como referencia, una cama en un hostal suele costar entre 25 y 45 euros, y una habitación doble en un hotel sencillo entre 80 y 130, con variaciones fuertes según la fecha.

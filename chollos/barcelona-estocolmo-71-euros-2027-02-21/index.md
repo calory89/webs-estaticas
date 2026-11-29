@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 130 €
 - **Ahorro:** 45 %
-- **Comprobado:** 2026-11-28
+- **Comprobado:** 2026-11-29
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Barcelona a Estocolmo?
 
-71 € ida y vuelta con Vueling, saliendo el 21 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 28 nov 2026.
+71 € ida y vuelta con Vueling, saliendo el 21 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 29 nov 2026.
 
 ### ¿Cuánto se ahorra?
 
