@@ -116,10 +116,6 @@ Only if you plan to visit many paid attractions in a short time. With free museu
 
 4 days are enough to see the essentials of London without rushing. The route in this guide is organised day by day.
 
-### How much is a cheap flight to London?
-
-Today the cheapest deal we have to London is €47 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
-
 ### Is London worth visiting?
 
 For the traveller who wrote this guide, yes: London is expensive, grey more often than anyone admits, and the Tube can be unpleasant at 8:30 on a weekday. 4 days are enough for the essentials.

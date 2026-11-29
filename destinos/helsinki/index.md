@@ -115,6 +115,10 @@ Un billete sencillo urbano ronda los 3 €, y el trayecto desde el aeropuerto cu
 
 Con 3 días ves lo esencial de Helsinki sin prisas. La ruta de esta guía está organizada día a día.
 
+### ¿Cuánto cuesta un vuelo barato a Helsinki?
+
+Hoy el chollo más barato que tenemos a Helsinki cuesta 143 € ida y vuelta desde Bilbao. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Helsinki en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Estación central, Oodi, Kiasma, Plaza del Senado y Catedral, paseo por Esplanadi y cena en el mercado o en Kallio.

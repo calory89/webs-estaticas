@@ -1850,8 +1850,8 @@ Palma,PMI,Hamburgo,HAM,Alemania,55,104,0,Ryanair,2026-11-27,https://www.happylow
 Palma,PMI,Helsinki,HEL,Finlandia,149,198,1,Ryanair,2026-11-28,https://www.happylowcost.com/vuelos/palma-helsinki/,https://www.happylowcost.com/en/flights/palma-helsinki/
 Palma,PMI,Hong Kong,HKG,China,776,1087,2,Iberia Express,2026-11-28,https://www.happylowcost.com/vuelos/palma-hong-kong/,https://www.happylowcost.com/en/flights/palma-hong-kong/
 Palma,PMI,Isla Mauricio,MRU,Mauricio,914,954,1,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-mauricio/,https://www.happylowcost.com/en/flights/palma-mauritius/
-Palma,PMI,Isla de Sal,SID,Cabo Verde,232,265,2,Wizz Air Malta,2026-10-22,https://www.happylowcost.com/vuelos/palma-sal/,https://www.happylowcost.com/en/flights/palma-sal-island/
-Palma,PMI,Islandia,KEF,Islandia,179,199,1,easyJet,2026-10-22,https://www.happylowcost.com/vuelos/palma-reikiavik/,https://www.happylowcost.com/en/flights/palma-iceland/
+Palma,PMI,Isla de Sal,SID,Cabo Verde,254,314,2,Wizz Air Malta,2026-11-28,https://www.happylowcost.com/vuelos/palma-sal/,https://www.happylowcost.com/en/flights/palma-sal-island/
+Palma,PMI,Islandia,KEF,Islandia,184,201,1,Ryanair,2026-11-28,https://www.happylowcost.com/vuelos/palma-reikiavik/,https://www.happylowcost.com/en/flights/palma-iceland/
 Palma,PMI,Jacksonville,JAX,Estados Unidos,754,769,3,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-jacksonville/,https://www.happylowcost.com/en/flights/palma-jacksonville/
 Palma,PMI,Kioto,OSA,Japón,1245,1591,1,Transavia,2026-11-28,https://www.happylowcost.com/vuelos/palma-kioto/,https://www.happylowcost.com/en/flights/palma-kyoto/
 Palma,PMI,Kuala Lumpur,KUL,Malasia,689,839,2,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-kuala-lumpur/,https://www.happylowcost.com/en/flights/palma-kuala-lumpur/
@@ -1883,22 +1883,20 @@ Palma,PMI,Phu Quoc,PQC,Vietnam,741,793,3,Iberia Express,2026-11-28,https://www.h
 Palma,PMI,Phuket,HKT,Tailandia,770,972,3,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-phuket/,https://www.happylowcost.com/en/flights/palma-phuket/
 Palma,PMI,Portland,PDX,EE. UU.,714,819,3,Iberia Express,2026-11-28,https://www.happylowcost.com/vuelos/palma-portland/,https://www.happylowcost.com/en/flights/palma-portland/
 Palma,PMI,Praga,PRG,Chequia,134,152,0,Smartwings,2026-11-28,https://www.happylowcost.com/vuelos/palma-praga/,https://www.happylowcost.com/en/flights/palma-prague/
-Palma,PMI,Punta Cana,PUJ,Rep. Dominicana,664,757,1,Wizz Air Malta,2026-10-22,https://www.happylowcost.com/vuelos/palma-punta-cana/,https://www.happylowcost.com/en/flights/palma-punta-cana/
-Palma,PMI,Riga,RIX,Letonia,154,160,2,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-riga/,https://www.happylowcost.com/en/flights/palma-riga/
-Palma,PMI,Roma,ROM,Italia,100,106,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/palma-roma/,https://www.happylowcost.com/en/flights/palma-rome/
-Palma,PMI,Río de Janeiro,RIO,Brasil,786,805,3,Iberia Airlines,2026-10-22,https://www.happylowcost.com/vuelos/palma-rio-de-janeiro/,https://www.happylowcost.com/en/flights/palma-rio-de-janeiro/
-Palma,PMI,Salzburgo,SZG,Austria,159,170,1,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-salzburgo/,https://www.happylowcost.com/en/flights/palma-salzburg/
-Palma,PMI,San Francisco,SFO,EE. UU.,738,754,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/palma-san-francisco/,https://www.happylowcost.com/en/flights/palma-san-francisco/
-Palma,PMI,San Juan,SJU,Puerto Rico,736,768,3,Wizz Air Malta,2026-10-22,https://www.happylowcost.com/vuelos/palma-san-juan/,https://www.happylowcost.com/en/flights/palma-san-juan/
-Palma,PMI,Santorini,JTR,Grecia,225,233,2,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-santorini/,https://www.happylowcost.com/en/flights/palma-santorini/
-Palma,PMI,Seúl,ICN,Corea del Sur,621,677,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/palma-seul/,https://www.happylowcost.com/en/flights/palma-seoul/
-Palma,PMI,Singapur,SIN,Singapur,656,679,1,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-singapur/,https://www.happylowcost.com/en/flights/palma-singapore/
-Palma,PMI,Sofía,SOF,Bulgaria,113,147,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/palma-sofia/,https://www.happylowcost.com/en/flights/palma-sofia/
-Palma,PMI,Sri Lanka,CMB,Sri Lanka,668,751,3,Wizz Air Malta,2026-10-22,https://www.happylowcost.com/vuelos/palma-sri-lanka/,https://www.happylowcost.com/en/flights/palma-sri-lanka/
-Palma,PMI,Tallin,TLL,Estonia,144,163,1,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-tallin/,https://www.happylowcost.com/en/flights/palma-tallinn/
-Palma,PMI,Tokio,TYO,Japón,905,906,1,Swiss International Air Lines,2026-10-22,https://www.happylowcost.com/vuelos/palma-tokio/,https://www.happylowcost.com/en/flights/palma-tokyo/
-Palma,PMI,Varsovia,WAW,Polonia,82,93,0,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-varsovia/,https://www.happylowcost.com/en/flights/palma-warsaw/
-Palma,PMI,Venecia,VCE,Italia,55,58,0,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-venecia/,https://www.happylowcost.com/en/flights/palma-venice/
+Palma,PMI,Punta Cana,PUJ,Rep. Dominicana,766,782,1,Wizz Air Malta,2026-11-28,https://www.happylowcost.com/vuelos/palma-punta-cana/,https://www.happylowcost.com/en/flights/palma-punta-cana/
+Palma,PMI,Roma,ROM,Italia,86,88,1,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-roma/,https://www.happylowcost.com/en/flights/palma-rome/
+Palma,PMI,Salzburgo,SZG,Austria,141,145,1,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-salzburgo/,https://www.happylowcost.com/en/flights/palma-salzburg/
+Palma,PMI,San Francisco,SFO,EE. UU.,673,905,1,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-san-francisco/,https://www.happylowcost.com/en/flights/palma-san-francisco/
+Palma,PMI,San Juan,SJU,Puerto Rico,719,801,2,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-san-juan/,https://www.happylowcost.com/en/flights/palma-san-juan/
+Palma,PMI,Santorini,JTR,Grecia,359,359,2,Ryanair,2026-11-28,https://www.happylowcost.com/vuelos/palma-santorini/,https://www.happylowcost.com/en/flights/palma-santorini/
+Palma,PMI,Seúl,ICN,Corea del Sur,666,677,1,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-seul/,https://www.happylowcost.com/en/flights/palma-seoul/
+Palma,PMI,Singapur,SIN,Singapur,698,895,1,Ryanair,2026-11-28,https://www.happylowcost.com/vuelos/palma-singapur/,https://www.happylowcost.com/en/flights/palma-singapore/
+Palma,PMI,Sofía,SOF,Bulgaria,112,114,1,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-sofia/,https://www.happylowcost.com/en/flights/palma-sofia/
+Palma,PMI,Sri Lanka,CMB,Sri Lanka,826,887,1,Vueling,2026-11-28,https://www.happylowcost.com/vuelos/palma-sri-lanka/,https://www.happylowcost.com/en/flights/palma-sri-lanka/
+Palma,PMI,Tallin,TLL,Estonia,161,169,1,Vueling,2026-11-29,https://www.happylowcost.com/vuelos/palma-tallin/,https://www.happylowcost.com/en/flights/palma-tallinn/
+Palma,PMI,Tokio,TYO,Japón,807,922,2,KLM Royal Dutch Airlines,2026-11-29,https://www.happylowcost.com/vuelos/palma-tokio/,https://www.happylowcost.com/en/flights/palma-tokyo/
+Palma,PMI,Varsovia,WAW,Polonia,78,80,0,Ryanair,2026-11-29,https://www.happylowcost.com/vuelos/palma-varsovia/,https://www.happylowcost.com/en/flights/palma-warsaw/
+Palma,PMI,Venecia,VCE,Italia,42,74,0,Ryanair,2026-11-29,https://www.happylowcost.com/vuelos/palma-venecia/,https://www.happylowcost.com/en/flights/palma-venice/
 Palma,PMI,Viena,VIE,Austria,87,98,0,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-viena/,https://www.happylowcost.com/en/flights/palma-vienna/
 Palma,PMI,Vietnam,HAN,Vietnam,627,736,2,easyJet,2026-11-27,https://www.happylowcost.com/vuelos/palma-hanoi/,https://www.happylowcost.com/en/flights/palma-vietnam/
 Palma,PMI,Vilna,VNO,Lituania,180,189,1,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/palma-vilna/,https://www.happylowcost.com/en/flights/palma-vilnius/

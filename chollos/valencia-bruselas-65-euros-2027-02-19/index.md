@@ -15,7 +15,7 @@
 
 ### ¿Cuánto cuesta el vuelo de Valencia a Bruselas?
 
-65 € ida y vuelta con Vueling, saliendo el 19 feb 2027 y volviendo el 21 feb 2027. Precio comprobado por última vez el 28 nov 2026.
+65 € ida y vuelta con Vueling, saliendo el 19 feb 2027 y volviendo el 21 feb 2027. Precio comprobado por última vez el 29 nov 2026.
 
 ### ¿Cuánto se ahorra?
 

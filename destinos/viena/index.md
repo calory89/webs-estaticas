@@ -123,10 +123,6 @@ Solo si vas a visitar muchos monumentos de pago y usar transporte a menudo. Haz 
 
 Con 3 días ves lo esencial de Viena sin prisas. La ruta de esta guía está organizada día a día.
 
-### ¿Cuánto cuesta un vuelo barato a Viena?
-
-Hoy el chollo más barato que tenemos a Viena cuesta 67 € ida y vuelta desde Palma de Mallorca. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Qué ver en Viena en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Centro histórico. Stephansdom por la mañana, paseo por Graben y Kohlmarkt, Hofburg y tarde de café.
