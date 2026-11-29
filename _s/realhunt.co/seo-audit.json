@@ -1368,7 +1368,7 @@
      "jsonld_kb": 5.7,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 380,
+     "route_js_kb": 380.2,
      "requests_in_html": 15,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1382,7 +1382,7 @@
      "jsonld_kb": 4.5,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 380,
+     "route_js_kb": 380.2,
      "requests_in_html": 14,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1392,11 +1392,11 @@
     "country": {
      "path": "/homes/spain",
      "html_kb": 24.5,
-     "html_raw_kb": 118,
+     "html_raw_kb": 118.4,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 380,
+     "route_js_kb": 380.2,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1406,11 +1406,11 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 14.5,
-     "html_raw_kb": 56.9,
+     "html_raw_kb": 57.3,
      "jsonld_kb": 4.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 380,
+     "route_js_kb": 380.2,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1424,7 +1424,7 @@
      "jsonld_kb": 1.4,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 429.6,
+     "route_js_kb": 429.8,
      "requests_in_html": 16,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1463,27 +1463,27 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2188,
-     "over": 357,
+     "over": 359,
      "biggest": [
       {
        "path": "/es/homes/greece",
-       "kb": 135.2
+       "kb": 135.5
       },
       {
        "path": "/es/homes/united-states",
-       "kb": 135.1
+       "kb": 135.5
       },
       {
        "path": "/es/homes/france",
-       "kb": 132.8
+       "kb": 133.2
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 132.4
+       "kb": 132.8
       },
       {
        "path": "/es/cheap-houses/new-this-month-in-italy",
-       "kb": 132.2
+       "kb": 132.6
       }
      ]
     },
@@ -1494,23 +1494,23 @@
      "biggest": [
       {
        "path": "/ru/homes/denmark",
-       "kb": 108.7
+       "kb": 109.1
       },
       {
        "path": "/ru/homes/spain/apartments",
-       "kb": 103.2
+       "kb": 103.6
       },
       {
        "path": "/ru/homes/sweden",
-       "kb": 102.6
+       "kb": 103
       },
       {
        "path": "/ru/homes/denmark/under-100000",
-       "kb": 102.2
+       "kb": 102.6
       },
       {
        "path": "/ru/homes/japan",
-       "kb": 99.2
+       "kb": 99.6
       }
      ]
     },
