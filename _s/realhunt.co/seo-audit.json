@@ -1363,11 +1363,11 @@
     "home": {
      "path": "/",
      "html_kb": 9.8,
-     "html_raw_kb": 37.9,
+     "html_raw_kb": 38,
      "jsonld_kb": 5.7,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 382.5,
+     "route_js_kb": 384.5,
      "requests_in_html": 15,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1377,11 +1377,11 @@
     "deal": {
      "path": "/deal/DZ-9LczExWp",
      "html_kb": 13.7,
-     "html_raw_kb": 43.7,
+     "html_raw_kb": 43.8,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 382.5,
+     "route_js_kb": 384.5,
      "requests_in_html": 14,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1390,12 +1390,12 @@
     },
     "country": {
      "path": "/homes/spain",
-     "html_kb": 24.5,
-     "html_raw_kb": 118.4,
+     "html_kb": 24.6,
+     "html_raw_kb": 118.5,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 382.5,
+     "route_js_kb": 384.5,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1404,12 +1404,12 @@
     },
     "band": {
      "path": "/homes/bulgaria/under-80000",
-     "html_kb": 15,
+     "html_kb": 15.1,
      "html_raw_kb": 62.3,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 382.5,
+     "route_js_kb": 384.5,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1419,11 +1419,11 @@
     "map": {
      "path": "/map",
      "html_kb": 6.5,
-     "html_raw_kb": 19.3,
+     "html_raw_kb": 19.4,
      "jsonld_kb": 1.4,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
-     "route_js_kb": 432.1,
+     "route_js_kb": 434.1,
      "requests_in_html": 16,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1443,46 +1443,46 @@
       },
       {
        "path": "/sitemap/homes",
-       "kb": 177.5
+       "kb": 177.6
       },
       {
        "path": "/es/research/country-facts",
-       "kb": 105.4
+       "kb": 105.5
       },
       {
        "path": "/research/country-facts",
-       "kb": 98.5
+       "kb": 98.6
       },
       {
        "path": "/es/research/where-foreigners-can-buy",
-       "kb": 95.5
+       "kb": 95.6
       }
      ]
     },
     "listing": {
      "limit_kb": 100,
      "pages": 2212,
-     "over": 359,
+     "over": 361,
      "biggest": [
       {
        "path": "/es/homes/greece",
-       "kb": 135.5
+       "kb": 135.6
       },
       {
        "path": "/es/homes/united-states",
-       "kb": 135.5
+       "kb": 135.6
       },
       {
        "path": "/es/homes/france",
-       "kb": 133.2
+       "kb": 133.3
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 132.8
+       "kb": 132.9
       },
       {
        "path": "/es/cheap-houses/new-this-month-in-italy",
-       "kb": 132.6
+       "kb": 132.7
       }
      ]
     },
@@ -1524,19 +1524,19 @@
       },
       {
        "path": "/es/deal/us-aventura-18041-1201-260k",
-       "kb": 54
+       "kb": 54.1
       },
       {
        "path": "/es/deal/us-aventura-18011-1904-350k",
-       "kb": 53.9
+       "kb": 54
       },
       {
        "path": "/es/deal/us-aventura-20301-523-299k",
-       "kb": 53.7
+       "kb": 53.8
       },
       {
        "path": "/es/deal/us-aventura-20335-2302-265k",
-       "kb": 53.7
+       "kb": 53.8
       }
      ]
     }
