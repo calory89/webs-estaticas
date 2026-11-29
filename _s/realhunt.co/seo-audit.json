@@ -157,7 +157,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 480,
+   "median_words": 465,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -373,7 +373,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 589,
+   "median_words": 567,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1450,7 +1450,7 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 13.9,
-     "html_raw_kb": 54.7,
+     "html_raw_kb": 55.5,
      "jsonld_kb": 4.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.1,
@@ -1507,27 +1507,27 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2188,
-     "over": 338,
+     "over": 343,
      "biggest": [
       {
-       "path": "/es/homes/united-states",
-       "kb": 132.6
+       "path": "/es/homes/greece",
+       "kb": 133.5
       },
       {
-       "path": "/es/homes/greece",
-       "kb": 131.9
+       "path": "/es/homes/united-states",
+       "kb": 133.4
       },
       {
        "path": "/es/homes/france",
+       "kb": 131.1
+      },
+      {
+       "path": "/es/cheap-houses/under-100000-dollars-in-france",
        "kb": 130.7
       },
       {
        "path": "/es/cheap-houses/new-this-month-in-italy",
        "kb": 130.5
-      },
-      {
-       "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 130.3
       }
      ]
     },
