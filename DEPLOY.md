@@ -349,3 +349,8 @@ sin .html, sin noindex ni redirecciones, canónica igual. 0 enlaces internos rot
 y /c/dublin indexadas; /blog/ y /c/madrid «desconocidas» y varias guías «descubiertas, sin indexar» (Google aún indexa las
 URL viejas con .html). Para que Google llegue al blog sin depender del sitemap: enlace «Guías · Guides» en el pie de la
 bienvenida de la portada (`persist.py` + `index.template.html`, sw.js nuevo) y en `/c/`.
+
+**R32:** fichas `/s/`: línea «Guías:» con la guía de su necesidad según idioma y país (2.074 fichas; es/en también enlazan
+«cómo añadir o corregir»), en `persist.py` con la marca `class="note guia"`. Teléfonos de OSM que traían una URL dentro
+(«https://…; +20 882…») se quedan solo con el número; enlaces cuyo texto es una URL larga se parten (desbordaban en móvil,
+p. ej. /c/asyut-health en árabe). Blog: la plantilla de derivación empezaba por h3 (orden de títulos).

@@ -65,4 +65,65 @@ if os.path.exists(p):
     L = '<p class="note"><a href="../blog/">Guides</a>: free showers, food banks, free medical care · <a href="../blog/" lang="es">Guías</a>: duchas, comedores, médico gratis</p>'
     if m and L not in s:
         io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(m.group(1), m.group(1) + L, 1)); bump('r31 ciudades guias')
+# R32: cada ficha /s/ enlaza a la guia de su necesidad (y a «como corregir un sitio»)
+import json as _json
+try:
+    _CIT = _json.load(open('/home/claude/sn/blog/cities_live.json', encoding='utf-8'))
+except Exception:
+    _CIT = {}
+_T = {}
+for _f in os.listdir(os.path.join(D, 'blog')) if os.path.isdir(os.path.join(D, 'blog')) else []:
+    if _f.endswith('.html'):
+        _m = re.search(r'<h1>([^<]+)</h1>', io.open(os.path.join(D, 'blog', _f), encoding='utf-8').read())
+        if _m: _T[_f[:-5]] = H.unescape(_m.group(1))
+LATAM = set('AR BO CL CO CR CU DO EC GT HN MX NI PA PE PR PY SV UY VE'.split())
+ENC = set('GB IE US CA AU NZ SG'.split())
+def guides_for(lang, cc, need):
+    g = []
+    if lang == 'es' and cc == 'ES':
+        g = {'food': ['comedores-sociales-abiertos-hoy'], 'shelter': ['donde-dormir-esta-noche-albergues'], 'hygiene': ['duchas-gratis'],
+             'health': ['medico-gratis-sin-papeles'], 'social': ['como-funciona-la-ayuda-social-en-espana'], 'warm': ['cargar-el-movil-y-wifi-gratis'],
+             'clothes': ['roperos-y-tiendas-solidarias']}.get(need, [])
+    elif lang == 'es' and cc in LATAM and need in ('food', 'shelter', 'social'):
+        g = ['albergues-y-comedores-latinoamerica']
+    elif lang == 'en' and cc in ENC:
+        g = {'food': ['food-banks-open-today'], 'hygiene': ['free-showers-near-me'], 'health': ['free-medical-care']}.get(need, [])
+        if cc in ('GB', 'IE') and need == 'shelter': g = ['cold-weather-shelters-uk-ireland']
+        if cc in ('GB', 'IE') and need == 'social': g = ['free-help-uk-ireland']
+    elif lang == 'fr' and cc in ('FR', 'BE', 'CH', 'LU'):
+        g = {'food': ['ou-manger-gratuitement'], 'hygiene': ['douches-gratuites']}.get(need, [])
+    elif lang == 'pt' and cc in ('PT', 'BR') and need in ('food', 'hygiene'):
+        g = ['onde-comer-e-tomar-banho-gratis']
+    if lang == 'es': g = g + ['anadir-o-corregir-tu-entidad']
+    if lang == 'en': g = g + ['add-your-organisation']
+    return [x for x in g if x in _T]
+SD = os.path.join(D, 's')
+if os.path.isdir(SD) and _T:
+    LBL = {'es': 'Guías', 'en': 'Guides', 'fr': 'Guides', 'pt': 'Guias'}
+    for f in os.listdir(SD):
+        if not f.endswith('.html'): continue
+        p = os.path.join(SD, f); s = io.open(p, encoding='utf-8', newline='').read()
+        if 'class="note guia"' in s: continue
+        ml = re.search(r'<html lang="([a-z]+)"', s); mh = re.search(r'<header class="top">.*?<a href="\.\./c/([a-z0-9-]+?)-(food|shelter|hygiene|health|social|warm|clothes)">', s)
+        mo = re.search(r'(<p class="note"><a href="https://www\.openstreetmap\.org/[^"]+"[^>]*>[^<]*</a></p>\n)', s)
+        if not (ml and mh and mo): continue
+        lang = ml.group(1); city = _CIT.get(mh.group(1), {}); g = guides_for(lang, city.get('cc', ''), mh.group(2))
+        if not g or lang not in LBL: continue
+        line = '<p class="note guia">%s: %s</p>\n' % (LBL[lang], ' · '.join('<a href="../blog/%s">%s</a>' % (x, H.escape(_T[x])) for x in g))
+        io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(mo.group(1), mo.group(1) + line, 1)); bump('r32 ficha guia')
+# R32: enlaces cuyo texto es una URL larga desbordaban la pantalla en movil (sobre todo en paginas RTL)
+LONGA = re.compile(r'<a (href="[^"]+"(?: rel="[^"]*")?(?: target="[^"]*")?)>(https?://[^<\s]{36,})</a>')
+for sub in ('c', 's', 't'):
+    dd = os.path.join(D, sub)
+    if not os.path.isdir(dd): continue
+    for f in os.listdir(dd):
+        if not f.endswith('.html'): continue
+        p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read()
+        if 'https://' not in s: continue
+        s2 = LONGA.sub(lambda m: '<a %s style="overflow-wrap:anywhere">%s</a>' % (m.group(1), m.group(2)), s)
+        def _tel(m):
+            t = re.sub(r'https?://\S+', '', m.group(2)); t = re.sub(r'^[\s;,/|]+|[\s;,/|]+$', '', re.sub(r'\s*[;,]\s*[;,]\s*', '; ', t))
+            return m.group(1) + t + m.group(3) if t and t != m.group(2) else m.group(0)
+        s2 = re.sub(r'(<a href="tel:[^"]*">)([^<]*https?://[^<]*)(</a>)', _tel, s2)
+        if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r32 url larga')
 print('persist', cnt)

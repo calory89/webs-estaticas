@@ -323,7 +323,7 @@ art('plantilla-de-derivacion', 'es', 'Plantilla de derivación imprimible',
     """
 ! Rellena esta hoja a mano o en pantalla e imprímela (Ctrl+P). Lleva el enlace del mapa para que la persona pueda llegar andando.
 
-<div class="print-sheet"><h3>Te recomendamos ir a</h3><p>Sitio: ______________________________________</p><p>Dirección: ___________________________________</p><p>Día y hora: __________________________________</p><p>Teléfono: ____________________________________</p><p>Qué llevar: __________________________________</p><p>Preguntar por: _______________________________</p><p><strong>Mapa con todos los sitios cercanos:</strong> supportnear.com</p><p><strong>Emergencias:</strong> 112 (gratis)</p></div>
+<div class="print-sheet"><h2>Te recomendamos ir a</h2><p>Sitio: ______________________________________</p><p>Dirección: ___________________________________</p><p>Día y hora: __________________________________</p><p>Teléfono: ____________________________________</p><p>Qué llevar: __________________________________</p><p>Preguntar por: _______________________________</p><p><strong>Mapa con todos los sitios cercanos:</strong> supportnear.com</p><p><strong>Emergencias:</strong> 112 (gratis)</p></div>
 
 ## Consejos
 
