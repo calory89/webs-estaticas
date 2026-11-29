@@ -1,6 +1,6 @@
 # Happy Low Cost: rutas de vuelos baratos con precios reales
 
-> 885 rutas. Precios de ida y vuelta en turista para 1 adulto, consultados en Kiwi.com; "lo habitual" es la mediana de los precios que vimos. Generado 2026-11-29T13:20Z. Licencia CC BY 4.0: cita "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/vuelos/feed.json
+> 885 rutas. Precios de ida y vuelta en turista para 1 adulto, consultados en Kiwi.com; "lo habitual" es la mediana de los precios que vimos. Generado 2026-11-29T22:42Z. Licencia CC BY 4.0: cita "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/vuelos/feed.json
 
 - [Alicante → Milán](https://www.happylowcost.com/vuelos/alicante-milan/): desde 38 € ida y vuelta, lo habitual 39 €, directo, Wizz Air Malta. 1.130 km, consultado el 2026-11-22
 - [Alicante → Venecia](https://www.happylowcost.com/vuelos/alicante-venecia/): desde 40 € ida y vuelta, lo habitual 48 €, directo, Ryanair, aeropuerto de Venice. 1.330 km, consultado el 2026-11-23
@@ -272,15 +272,15 @@
 - [Gran Canaria → Manila](https://www.happylowcost.com/vuelos/gran-canaria-manila/): desde 1271 € ida y vuelta, lo habitual 1885 €, 2 escala(s), Etihad Airways. 13.360 km, consultado el 2026-11-26
 - [Ibiza → Milán](https://www.happylowcost.com/vuelos/ibiza-milan/): desde 69 € ida y vuelta, lo habitual 93 €, 1 escala(s), Vueling. 970 km, consultado el 2026-10-22
 - [Ibiza → París](https://www.happylowcost.com/vuelos/ibiza-paris/): desde 74 € ida y vuelta, lo habitual 77 €, directo, Vueling. 1.110 km, consultado el 2026-10-22
-- [Ibiza → Fez](https://www.happylowcost.com/vuelos/ibiza-fez/): desde 104 € ida y vuelta, lo habitual 120 €, 1 escala(s), Vueling, aeropuerto de Fes. 790 km, consultado el 2026-10-22
 - [Ibiza → Budapest](https://www.happylowcost.com/vuelos/ibiza-budapest/): desde 117 € ida y vuelta, lo habitual 131 €, 1 escala(s), Iberia Express. 1.730 km, consultado el 2026-11-29
 - [Ibiza → Oporto](https://www.happylowcost.com/vuelos/ibiza-oporto/): desde 117 € ida y vuelta, lo habitual 121 €, 1 escala(s), Vueling. 890 km, consultado el 2026-10-22
 - [Ibiza → Bolonia](https://www.happylowcost.com/vuelos/ibiza-bolonia/): desde 120 € ida y vuelta, lo habitual 137 €, 1 escala(s), Vueling, aeropuerto de Bologna. 1.040 km, consultado el 2026-11-29
+- [Ibiza → Fez](https://www.happylowcost.com/vuelos/ibiza-fez/): desde 121 € ida y vuelta, lo habitual 124 €, 1 escala(s), Vueling, aeropuerto de Fes. 790 km, consultado el 2026-11-29
 - [Ibiza → Sofía](https://www.happylowcost.com/vuelos/ibiza-sofia/): desde 128 € ida y vuelta, lo habitual 159 €, 1 escala(s), Vueling. 1.900 km, consultado el 2026-10-22
 - [Ibiza → Atenas](https://www.happylowcost.com/vuelos/ibiza-atenas/): desde 129 € ida y vuelta, lo habitual 136 €, 1 escala(s), Vueling, aeropuerto de Athens. 1.960 km, consultado el 2026-11-29
+- [Ibiza → Florencia](https://www.happylowcost.com/vuelos/ibiza-florencia/): desde 129 € ida y vuelta, lo habitual 137 €, 1 escala(s), Vueling, aeropuerto de Florence. 990 km, consultado el 2026-11-29
 - [Ibiza → Varsovia](https://www.happylowcost.com/vuelos/ibiza-varsovia/): desde 130 € ida y vuelta, lo habitual 134 €, 1 escala(s), Vueling, aeropuerto de Warsaw. 2.110 km, consultado el 2026-10-22
 - [Ibiza → Brujas](https://www.happylowcost.com/vuelos/ibiza-brujas/): desde 137 € ida y vuelta, lo habitual 149 €, 1 escala(s), Vueling, aeropuerto de Brussels. 1.360 km, consultado el 2026-11-29
-- [Ibiza → Florencia](https://www.happylowcost.com/vuelos/ibiza-florencia/): desde 137 € ida y vuelta, lo habitual 145 €, 1 escala(s), Vueling, aeropuerto de Florence. 990 km, consultado el 2026-10-22
 - [Ibiza → Viena](https://www.happylowcost.com/vuelos/ibiza-viena/): desde 151 € ida y vuelta, lo habitual 155 €, 1 escala(s), Vueling, aeropuerto de Vienna. 1.590 km, consultado el 2026-10-22
 - [Ibiza → Oslo](https://www.happylowcost.com/vuelos/ibiza-oslo/): desde 173 € ida y vuelta, lo habitual 177 €, 2 escala(s), Vueling. 2.470 km, consultado el 2026-10-22
 - [Ibiza → Tallin](https://www.happylowcost.com/vuelos/ibiza-tallin/): desde 173 € ida y vuelta, lo habitual 193 €, 2 escala(s), Vueling. 2.820 km, consultado el 2026-10-22
@@ -288,14 +288,12 @@
 - [Ibiza → Salzburgo](https://www.happylowcost.com/vuelos/ibiza-salzburgo/): desde 184 € ida y vuelta, lo habitual 202 €, 2 escala(s), Vueling. 1.360 km, consultado el 2026-10-22
 - [Ibiza → Vilna](https://www.happylowcost.com/vuelos/ibiza-vilna/): desde 184 € ida y vuelta, lo habitual 193 €, 2 escala(s), Vueling, aeropuerto de Vilnius. 2.500 km, consultado el 2026-10-22
 - [Ibiza → Madeira](https://www.happylowcost.com/vuelos/ibiza-madeira/): desde 189 € ida y vuelta, lo habitual 202 €, 2 escala(s), Vueling, aeropuerto de Funchal. 1.770 km, consultado el 2026-10-22
+- [Ibiza → Creta](https://www.happylowcost.com/vuelos/ibiza-creta/): desde 190 € ida y vuelta, lo habitual 227 €, 2 escala(s), Vueling, aeropuerto de Heraklion. 2.140 km, consultado el 2026-11-29
+- [Ibiza → Helsinki](https://www.happylowcost.com/vuelos/ibiza-helsinki/): desde 192 € ida y vuelta, lo habitual 269 €, 2 escala(s), Vueling. 2.900 km, consultado el 2026-11-29
 - [Ibiza → Azores](https://www.happylowcost.com/vuelos/ibiza-azores/): desde 239 € ida y vuelta, lo habitual 415 €, 2 escala(s), Vueling, aeropuerto de Ponta Delgada. 2.360 km, consultado el 2026-11-29
 - [Ibiza → Mykonos](https://www.happylowcost.com/vuelos/ibiza-mykonos/): desde 244 € ida y vuelta, lo habitual 281 €, 2 escala(s), Vueling. 2.100 km, consultado el 2026-10-22
-- [Ibiza → Creta](https://www.happylowcost.com/vuelos/ibiza-creta/): desde 264 € ida y vuelta, lo habitual 269 €, 2 escala(s), Vueling, aeropuerto de Heraklion. 2.140 km, consultado el 2026-10-22
-- [Ibiza → Helsinki](https://www.happylowcost.com/vuelos/ibiza-helsinki/): desde 266 € ida y vuelta, lo habitual 293 €, 1 escala(s), Vueling. 2.900 km, consultado el 2026-10-22
-- [Ibiza → El Cairo](https://www.happylowcost.com/vuelos/ibiza-el-cairo/): desde 272 € ida y vuelta, lo habitual 288 €, 1 escala(s), Vueling. 2.900 km, consultado el 2026-10-22
-- [Ibiza → Dubái](https://www.happylowcost.com/vuelos/ibiza-dubai/): desde 408 € ida y vuelta, lo habitual 428 €, 2 escala(s), Vueling. 5.230 km, consultado el 2026-10-22
+- [Ibiza → El Cairo](https://www.happylowcost.com/vuelos/ibiza-el-cairo/): desde 262 € ida y vuelta, lo habitual 311 €, 1 escala(s), Vueling. 2.900 km, consultado el 2026-11-29
 - [Ibiza → Nairobi](https://www.happylowcost.com/vuelos/ibiza-nairobi/): desde 570 € ida y vuelta, lo habitual 759 €, 2 escala(s), Air Europa. 5.760 km, consultado el 2026-10-22
-- [Ibiza → Hong Kong](https://www.happylowcost.com/vuelos/ibiza-hong-kong/): desde 609 € ida y vuelta, lo habitual 653 €, 3 escala(s), Vueling. 10.250 km, consultado el 2026-10-22
 - [Ibiza → Miami](https://www.happylowcost.com/vuelos/ibiza-miami/): desde 620 € ida y vuelta, lo habitual 698 €, 1 escala(s), Vueling. 7.560 km, consultado el 2026-10-22
 - [Ibiza → Manila](https://www.happylowcost.com/vuelos/ibiza-manila/): desde 668 € ida y vuelta, lo habitual 746 €, 2 escala(s), Vueling. 11.390 km, consultado el 2026-10-22
 - [Ibiza → Phu Quoc](https://www.happylowcost.com/vuelos/ibiza-phu-quoc/): desde 668 € ida y vuelta, lo habitual 694 €, 2 escala(s), Transavia. 10.360 km, consultado el 2026-10-22
@@ -308,7 +306,9 @@
 - [Ibiza → Bali](https://www.happylowcost.com/vuelos/ibiza-bali/): desde 801 € ida y vuelta, lo habitual 983 €, 3 escala(s), Vueling, aeropuerto de Denpasar. 12.670 km, consultado el 2026-11-29
 - [Ibiza → Maldivas](https://www.happylowcost.com/vuelos/ibiza-maldivas/): desde 824 € ida y vuelta, lo habitual 921 €, 2 escala(s), Iberia Express, aeropuerto de Male. 8.170 km, consultado el 2026-10-22
 - [Ibiza → Nassau](https://www.happylowcost.com/vuelos/ibiza-nassau/): desde 902 € ida y vuelta, lo habitual 911 €, 3 escala(s), Iberia Express. 7.370 km, consultado el 2026-10-22
+- [Ibiza → Dubái](https://www.happylowcost.com/vuelos/ibiza-dubai/): desde 922 € ida y vuelta, lo habitual 1154 €, 1 escala(s), Vueling. 5.230 km, consultado el 2026-11-29
 - [Ibiza → Perú](https://www.happylowcost.com/vuelos/ibiza-lima/): desde 942 € ida y vuelta, lo habitual 1067 €, 1 escala(s), Iberia Express, aeropuerto de Lima. 9.870 km, consultado el 2026-10-22
+- [Ibiza → Hong Kong](https://www.happylowcost.com/vuelos/ibiza-hong-kong/): desde 977 € ida y vuelta, lo habitual 1094 €, 2 escala(s), Vueling. 10.250 km, consultado el 2026-11-29
 - [Lisboa → Marrakech](https://www.happylowcost.com/vuelos/lisboa-marrakech/): desde 44 € ida y vuelta, lo habitual 53 €, directo, Ryanair. 800 km, consultado el 2026-10-22
 - [Lisboa → Madeira](https://www.happylowcost.com/vuelos/lisboa-madeira/): desde 45 € ida y vuelta, lo habitual 52 €, directo, Ryanair, aeropuerto de Funchal. 960 km, consultado el 2026-10-22
 - [Lisboa → Malta](https://www.happylowcost.com/vuelos/lisboa-malta/): desde 48 € ida y vuelta, lo habitual 55 €, directo, Ryanair. 2.110 km, consultado el 2026-10-22
@@ -355,7 +355,7 @@
 - [Londres → Viena](https://www.happylowcost.com/vuelos/londres-viena/): desde 72 € ida y vuelta, lo habitual 77 €, directo, Ryanair, mes más barato 2027-01 (62 €), aeropuerto de Vienna. 1.250 km, consultado el 2026-10-22
 - [Londres → Bucarest](https://www.happylowcost.com/vuelos/londres-bucarest/): desde 83 € ida y vuelta, lo habitual 83 €, directo, Ryanair, mes más barato 2027-03 (65 €), aeropuerto de Bucharest. 2.080 km, consultado el 2026-10-22
 - [Londres → Múnich](https://www.happylowcost.com/vuelos/londres-munich/): desde 94 € ida y vuelta, lo habitual 150 €, directo, easyJet, mes más barato 2027-03 (131 €). 920 km, consultado el 2026-10-22
-- [Londres → Islandia](https://www.happylowcost.com/vuelos/londres-reikiavik/): desde 104 € ida y vuelta, lo habitual 107 €, directo, easyJet, mes más barato 2027-03 (94 €), aeropuerto de Keflavik. 1.900 km, consultado el 2026-10-22
+- [Londres → Islandia](https://www.happylowcost.com/vuelos/londres-reikiavik/): desde 104 € ida y vuelta, lo habitual 107 €, directo, easyJet, mes más barato 2027-03 (91 €), aeropuerto de Keflavik. 1.900 km, consultado el 2026-10-22
 - [Londres → Brujas](https://www.happylowcost.com/vuelos/londres-brujas/): desde 134 € ida y vuelta, lo habitual 153 €, directo, Brussels Airlines, mes más barato 2027-01 (143 €), aeropuerto de Brussels. 330 km, consultado el 2026-10-22
 - [Londres → Azores](https://www.happylowcost.com/vuelos/londres-azores/): desde 216 € ida y vuelta, lo habitual 234 €, 1 escala(s), Ryanair, mes más barato 2027-01 (206 €), aeropuerto de Ponta Delgada. 2.520 km, consultado el 2026-10-22
 - [Londres → Vietnam](https://www.happylowcost.com/vuelos/londres-hanoi/): desde 469 € ida y vuelta, lo habitual 470 €, 1 escala(s), Air China, mes más barato 2027-02 (529 €), aeropuerto de Hanoi. 9.220 km, consultado el 2026-10-22

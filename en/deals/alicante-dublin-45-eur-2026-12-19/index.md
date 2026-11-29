@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €100
 - **Saving:** 55 %
-- **Checked:** 2026-11-28
+- **Checked:** 2026-11-29
 
 ## FAQ
 
 ### How much is the flight from Alicante to Dublin?
 
-€45 return with Ryanair, leaving 19 Dec 2026 and coming back 31 Dec 2026. Price last checked on 28 Nov 2026.
+€45 return with Ryanair, leaving 19 Dec 2026 and coming back 31 Dec 2026. Price last checked on 29 Nov 2026.
 
 ### How much do I save?
 

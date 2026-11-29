@@ -153,6 +153,10 @@ No. English is widely spoken in hotels, restaurants and museums. A simple Grüß
 
 Yes. Round up or add around 10 percent in restaurants and cafés, and tell the waiter the total when you pay rather than leaving cash on the table.
 
+### How much is a cheap flight to Vienna?
+
+Today the cheapest deal we have to Vienna is €51 return from Palma de Mallorca. Fares change by the hour: check the live price on the deal page.
+
 ### Is Vienna worth visiting?
 
 For the traveller who wrote this guide, yes: Vienna is a city that still works the way it did a century ago, only with better trams. 3 days are enough for the essentials. Budget: Budget: around 60 to 80 euros per person (hostel, street food, public transport, one paid sight).

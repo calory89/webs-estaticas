@@ -126,6 +126,10 @@ No siempre. Aunque ha mejorado, muchos bares, puestos y tiendas pequeñas solo a
 
 Para primera visita, Mitte o Friedrichshain. Si buscas ambiente alternativo, Kreuzberg; si prefieres tranquilidad, Prenzlauer Berg.
 
+### ¿Cuánto cuesta un vuelo barato a Berlín?
+
+Hoy el chollo más barato que tenemos a Berlín cuesta 60 € ida y vuelta desde Palma de Mallorca. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Berlín?
 
 Para quien escribió esta guía, sí: Berlín no es una ciudad bonita en el sentido de Praga o Viena, y conviene saberlo antes de aterrizar. Con 4 días ves lo esencial. Presupuesto: Mochilero: unos 50-65 euros (dormitorio compartido, comida callejera, museos gratuitos o uno de pago al día).

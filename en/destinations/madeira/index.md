@@ -155,10 +155,6 @@ Four or five days is a good balance. Add a couple more if you want to hike a lot
 
 5 days are enough to see the essentials of Madeira without rushing. The route in this guide is organised day by day.
 
-### How much is a cheap flight to Madeira?
-
-Today the cheapest deal we have to Madeira is €111 return from Gran Canaria. Fares change by the hour: check the live price on the deal page.
-
 ### Is Madeira worth visiting?
 
 For the traveller who wrote this guide, yes: Madeira is a steep volcanic island in the Atlantic, closer to Morocco than to Lisbon, and it feels like nowhere else in Portugal. 5 days are enough for the essentials. Budget: Budget: €60-90 per person, with a guesthouse, bakery breakfasts, simple lunches and buses.

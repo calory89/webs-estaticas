@@ -136,6 +136,10 @@ Not always. Germany is still more cash-friendly than many countries, and some sm
 
 ## FAQs
 
+### How much is a cheap flight to Berlin?
+
+Today the cheapest deal we have to Berlin is €60 return from Palma de Mallorca. Fares change by the hour: check the live price on the deal page.
+
 ### Is Berlin worth visiting?
 
 For the traveller who wrote this guide, yes: Berlin is big, flat, a bit scruffy and endlessly interesting. 4 days are enough for the essentials. Budget: Shoestring: about 55 to 75 euros, with a hostel dorm, street food, and free sights.
