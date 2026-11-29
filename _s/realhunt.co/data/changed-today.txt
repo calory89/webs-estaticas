@@ -493,7 +493,6 @@ https://realhunt.co/cheap-houses/with-garden-under-100000-in-germany
 https://realhunt.co/cheap-houses/with-garden-under-100000-in-greece
 https://realhunt.co/cheap-houses/with-garden-under-100000-in-italy
 https://realhunt.co/cheap-houses/with-garden-under-100000-in-japan
-https://realhunt.co/cheap-houses/with-garden-under-100000-in-poland
 https://realhunt.co/cheap-houses/with-garden-under-100000-in-romania
 https://realhunt.co/cheap-houses/with-garden-under-100000-in-spain
 https://realhunt.co/cheap-houses/with-garden-under-100000-in-united-states
@@ -1194,7 +1193,6 @@ https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-germany
 https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-greece
 https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-italy
 https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-japan
-https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-poland
 https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-romania
 https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-spain
 https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-united-states
@@ -1866,7 +1864,6 @@ https://realhunt.co/es/homes/switzerland/valais/under-80000
 https://realhunt.co/es/homes/thailand
 https://realhunt.co/es/homes/thailand/under-150000
 https://realhunt.co/es/homes/turkey
-https://realhunt.co/es/homes/turkey/by-the-sea
 https://realhunt.co/es/homes/turkey/under-200000
 https://realhunt.co/es/homes/united-kingdom
 https://realhunt.co/es/homes/united-kingdom/2-bedroom
@@ -1955,11 +1952,9 @@ https://realhunt.co/es/sitemap/italy
 https://realhunt.co/es/sitemap/japan
 https://realhunt.co/es/sitemap/mexico
 https://realhunt.co/es/sitemap/netherlands
-https://realhunt.co/es/sitemap/panama
 https://realhunt.co/es/sitemap/poland
 https://realhunt.co/es/sitemap/portugal
 https://realhunt.co/es/sitemap/prices
-https://realhunt.co/es/sitemap/romania
 https://realhunt.co/es/sitemap/slovenia
 https://realhunt.co/es/sitemap/spain
 https://realhunt.co/es/sitemap/sweden
@@ -2458,7 +2453,6 @@ https://realhunt.co/homes/switzerland/valais/under-80000
 https://realhunt.co/homes/thailand
 https://realhunt.co/homes/thailand/under-150000
 https://realhunt.co/homes/turkey
-https://realhunt.co/homes/turkey/by-the-sea
 https://realhunt.co/homes/turkey/under-200000
 https://realhunt.co/homes/united-kingdom
 https://realhunt.co/homes/united-kingdom/2-bedroom
@@ -2547,11 +2541,9 @@ https://realhunt.co/sitemap/italy
 https://realhunt.co/sitemap/japan
 https://realhunt.co/sitemap/mexico
 https://realhunt.co/sitemap/netherlands
-https://realhunt.co/sitemap/panama
 https://realhunt.co/sitemap/poland
 https://realhunt.co/sitemap/portugal
 https://realhunt.co/sitemap/prices
-https://realhunt.co/sitemap/romania
 https://realhunt.co/sitemap/slovenia
 https://realhunt.co/sitemap/spain
 https://realhunt.co/sitemap/sweden
