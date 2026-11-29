@@ -1,24 +1,24 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 171 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 171 casas es de 125.000 € (1.232 € por m², calculado con las 168 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 29 de noviembre de 2026, RealHunt publica 172 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 172 casas es de 125.000 € (1.231 € por m², calculado con las 169 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 171 |
+| Casas en RealHunt | 172 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.232 € (168 casas de superficie conocida) |
+| Precio mediano por m² | 1.231 € (169 casas de superficie conocida) |
 | Superficie mediana | 96 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 7,5–14% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, sin restricciones en la actualidad; el gobierno ha propuesto un impuesto del 100% sobre (o prohibición de) compradores no residentes no comunitarios, no promulgado. |
 | Impuesto anual sobre la vivienda | IBI 0,4-1,1% del valor catastral (municipal), más imputación de rentas en el IRPF/IRNR si no está alquilada. |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 171 casas, de mejor a peor nota
+## Las 172 casas, de mejor a peor nota
 
 ### Casa de pueblo con terraza panorámica al mar y a la montaña en Rossell, Castellón
 
@@ -463,6 +463,14 @@ https://realhunt.co/es/deal/es-cehegin-79k-37859
 Esta casa totalmente reformada combina la arquitectura tradicional local con acabados modernos. Tiene cuatro dormitorios, un baño, zonas de estar luminosas y una cocina independiente totalmente equipada. Entre sus extras destacan un balcón privado, 958 sq ft de terreno, aire acondicionado, control climático individual e internet por fibra óptica. La casa se encuentra en un pueblo tranquilo con restaurantes, colegio, farmacia y supermercados, a pocos minutos de Guadix y a menos de una hora de Granada. Precio 115.000 €, unos 646 €/m².
 
 https://realhunt.co/es/deal/es-villanueva-de-las-torres-renovated-house-balcony-air-conditioning-115k
+
+### Casa renovada de 3 dormitorios con patio y garaje en Ayoó de Vidriales, Zamora
+
+120.000 € · Ayoó de Vidriales, Zamora · 169 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-29
+
+La casa ha sido reformada por completo, con nuevas paredes, suelos, ventanas y puertas. Está amueblada, cuenta con una cocina totalmente equipada y está lista para entrar a vivir. La vivienda de 169 metros cuadrados construidos tiene tres dormitorios, un despacho, dos baños (uno con ducha y otro con bañera), dos despensas y un cuarto de calderas. La calefacción es de gasoil. Un amplio patio privado trasero ofrece espacio para comer, descansar y hacer barbacoas, y se incluye un garaje. La casa se encuentra en una calle residencial tranquila con todos los servicios cerca, en Ayoó de Vidriales, Zamora. Precio €120.000, unos €710/m².
+
+https://realhunt.co/es/deal/es-ayoo-de-vidriales-renovated-village-house-120k
 
 ### Casa reformada de piedra con patio y garaje en Congosta de Vidriales, Zamora
 

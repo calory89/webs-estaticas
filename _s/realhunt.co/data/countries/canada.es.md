@@ -1,24 +1,24 @@
 # Casas baratas en Canadá: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 18 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 18 casas es de 99.500 € (930 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 190.700 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
+A 29 de noviembre de 2026, RealHunt publica 19 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 19 casas es de 99.323 € (930 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 190.700 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 18 |
-| Precio de salida mediano | 99.500 € |
-| Precio mediano por m² | 930 € (18 casas de superficie conocida) |
-| Superficie mediana | 132 m² |
+| Casas en RealHunt | 19 |
+| Precio de salida mediano | 99.323 € |
+| Precio mediano por m² | 930 € (19 casas de superficie conocida) |
+| Superficie mediana | 124 m² |
 | La más barata y la más cara | 54.029 € · 190.700 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Mayormente no por ahora: una prohibición federal impide que no canadienses compren viviendas en ciudades y pueblos grandes hasta el 1 de enero de 2027, con excepciones como titulares de permiso de trabajo y cónyuges de ciudadanos o residentes permanentes. La prohibición no cubre áreas rurales y pueblos pequeños, y el gobierno ha dicho que no tiene previsto simplemente extenderla, pero se está estudiando un sustituto. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad lo fija cada ciudad como un porcentaje del valor tasado, desde alrededor del 0,3% en Vancouver hasta el 2,12% en Saint John en 2026. |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/canada
 
-## Las 18 casas, de mejor a peor nota
+## Las 19 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia
 
@@ -92,6 +92,14 @@ https://realhunt.co/es/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-1
 62 m² (672 pies cuadrados), 2 dormitorios, 1 baño, construida en 1957. Precio: 89.900 C$. El anuncio menciona: ventanas actualizadas, cocina renovada, suelo laminado, sótano parcialmente acabado.
 
 https://realhunt.co/es/deal/bulyea-55842
+
+### Casa de 3 dormitorios junto al mar con tejado nuevo y cobertizo grande en Rivière-au-Tonnerre, Quebec
+
+62.901 € · Rivière-au-Tonnerre, Minganie-Basse-Côte-Nord · 85 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-29
+
+Esta casa de 85 m2 tiene 3 dormitorios y 2 baños, con la posibilidad de crear hasta 5 dormitorios. El techo se rehizo recientemente. La propiedad cuenta con un cobertizo grande, y dos cobertizos de almacenamiento exteriores están incluidos en la venta. Las tierras de la Corona se encuentran entre la propiedad y la orilla, lo que aporta privacidad y conservación del paisaje. La casa está ubicada en Sheldrake, cerca de Rivière-au-Tonnerre, en la Costa Norte. Incluye los accesorios de iluminación, cortinas, persianas, campana extractora, estufa, refrigerador, lavadora y secadora. Precio €62.901, unos €740/m².
+
+https://realhunt.co/es/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k
 
 ### Casa de 2 dormitorios actualizada en Avonlea, Saskatchewan
 

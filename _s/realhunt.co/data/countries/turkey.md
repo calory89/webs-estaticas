@@ -1,23 +1,31 @@
 # Cheap homes in Turkey: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 3 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 3 homes is €179,000 (€881 per m², from the 3 homes with a known size); the cheapest costs €161,533 and the most expensive €185,000. With 3 homes this is a small sample, so the median for Turkey is a rough guide.
+On 29 November 2026, RealHunt lists 4 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 4 homes is €179,000 (€881 per m², from the 4 homes with a known size); the cheapest costs €160,000 and the most expensive €185,000. With 4 homes this is a small sample, so the median for Turkey is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/turkey · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/turkey · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://realhunt.co/data/countries/turkey.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
+| Homes on RealHunt | 4 (small sample) |
 | Median asking price | €179,000 |
-| Median price per m² | €881 (3 homes with a known size) |
+| Median price per m² | €881 (4 homes with a known size) |
 | Median size | 210 m² |
-| Cheapest and most expensive | €161,533 · €185,000 |
-| Median RealHunt score (70 to 98) | 89 |
-| Date of these figures | 28 November 2026 |
+| Cheapest and most expensive | €160,000 · €185,000 |
+| Median RealHunt score (70 to 98) | 90 |
+| Date of these figures | 29 November 2026 |
 
-## The 3 homes, best score first
+## The 4 homes, best score first
+
+### Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya
+
+€160,000 · Kadriye, Antalya · 195 m² · 4 bedrooms · RealHunt score 90 · added 2026-11-29
+
+The fully furnished home is ready to move in and offers 4 bedrooms and 3 bathrooms across 160 m² of usable area on a 295 m² plot. It has a private large garden, a terrace, a large balcony, a living room, an open-plan kitchen and 2 storage rooms. Features include steel doors, PVC double-glazed windows, air conditioners, a built-in kitchen, solar heating, a central satellite system and internet access. The villa sits in a complex with a pool and has an open parking lot. It is within walking distance of social facilities, 2 km from the golf course, 2.6 km from The Land of Legends and 3.6 km from Kadriye Public Beach. It is also 28.5 km from Antalya Airport and 34 km from Antalya city center. Asking €160,000, about €821/m².
+
+https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k
 
 ### Furnished villa with private pool and garden in Alanya, Antalya
 

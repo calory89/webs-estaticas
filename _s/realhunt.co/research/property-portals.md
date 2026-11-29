@@ -2,7 +2,7 @@
 
 This is a directory of 179 property portals in 54 countries: the national portals, the large classified sites and the portals made for foreign buyers, each with its web address. They are in the order RealHunt checks them when it looks for homes in that country. Being listed here is not a recommendation or a rating.
 
-Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
+Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
 
 ## Spain
 
@@ -15,7 +15,7 @@ Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/propert
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 171 checked homes, https://realhunt.co/homes/spain
+RealHunt: 172 checked homes, https://realhunt.co/homes/spain
 
 ## Portugal
 
@@ -50,7 +50,7 @@ RealHunt: 108 checked homes, https://realhunt.co/homes/italy
 6. [Green-Acres](https://www.green-acres.fr/)
 7. [Superimmo](https://www.superimmo.com/)
 
-RealHunt: 306 checked homes, https://realhunt.co/homes/france
+RealHunt: 307 checked homes, https://realhunt.co/homes/france
 
 ## Germany
 
@@ -133,7 +133,7 @@ RealHunt: 37 checked homes, https://realhunt.co/homes/sweden
 1. [Etuovi](https://www.etuovi.com/)
 2. [Oikotie](https://asunnot.oikotie.fi/)
 
-RealHunt: 3 checked homes, https://realhunt.co/homes/finland
+RealHunt: 9 checked homes, https://realhunt.co/homes/finland
 
 ## Poland
 
@@ -142,7 +142,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 32 checked homes, https://realhunt.co/homes/poland
+RealHunt: 33 checked homes, https://realhunt.co/homes/poland
 
 ## Czechia
 
@@ -162,13 +162,15 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/czech-republic
 2. [Storia](https://www.storia.ro/)
 3. [OLX RO](https://www.olx.ro/)
 
+RealHunt: 7 checked homes, https://realhunt.co/homes/romania
+
 ## Bulgaria
 
 1. [Imot.bg](https://www.imot.bg/)
 2. [Homes.bg](https://www.homes.bg/)
 3. [Imoti.net](https://www.imoti.net/)
 
-RealHunt: 8 checked homes, https://realhunt.co/homes/bulgaria
+RealHunt: 9 checked homes, https://realhunt.co/homes/bulgaria
 
 ## Greece
 
@@ -176,7 +178,7 @@ RealHunt: 8 checked homes, https://realhunt.co/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 66 checked homes, https://realhunt.co/homes/greece
+RealHunt: 69 checked homes, https://realhunt.co/homes/greece
 
 ## Croatia
 
@@ -189,7 +191,7 @@ RealHunt: 66 checked homes, https://realhunt.co/homes/greece
 1. [Nepremičnine.net](https://www.nepremicnine.net/)
 2. [Bolha](https://www.bolha.com/)
 
-RealHunt: 3 checked homes, https://realhunt.co/homes/slovenia
+RealHunt: 5 checked homes, https://realhunt.co/homes/slovenia
 
 ## Cyprus
 
@@ -210,7 +212,7 @@ RealHunt: 5 checked homes, https://realhunt.co/homes/cyprus
 2. [Hepsiemlak](https://www.hepsiemlak.com/)
 3. [Emlakjet](https://www.emlakjet.com/)
 
-RealHunt: 3 checked homes, https://realhunt.co/homes/turkey
+RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 
 ## United States
 
@@ -223,7 +225,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 64 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 66 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 
@@ -232,7 +234,7 @@ RealHunt: 64 checked homes, https://realhunt.co/homes/united-states
 3. [RE/MAX CA](https://www.remax.ca/)
 4. [Point2](https://www.point2homes.com/)
 
-RealHunt: 18 checked homes, https://realhunt.co/homes/canada
+RealHunt: 19 checked homes, https://realhunt.co/homes/canada
 
 ## Mexico
 
@@ -302,6 +304,8 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/brazil
 
 1. [Encuentra24](https://www.encuentra24.com/)
 2. [Compreoalquile](https://www.compreoalquile.com/)
+
+RealHunt: 3 checked homes, https://realhunt.co/homes/panama
 
 ## Dominican Republic
 

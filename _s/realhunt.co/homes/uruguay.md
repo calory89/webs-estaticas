@@ -1,6 +1,6 @@
 Title: Houses for sale in Uruguay (6, from €93,425) · RealHunt
 URL: https://realhunt.co/homes/uruguay
-Updated: 2026-11-28
+Updated: 2026-11-29
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Uruguay
@@ -9,11 +9,11 @@ List last changed 28 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · Added today](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [CheapestNew€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 8 days on RealHunt](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
-- [Most space for the moneyNew€164,607House in good condition with wood stove and beach nearby in Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · Added today](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
+- [Best scoreNew€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 1 day on RealHunt](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [CheapestNew€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 9 days on RealHunt](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
+- [Most space for the moneyNew€164,607House in good condition with wood stove and beach nearby in Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 1 day on RealHunt](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
 
-RealHunt lists 6 houses for sale in Uruguay today, priced from €93,425 to €186,300. The cheapest costs €93,425: [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), in Piedras de Afilar (173 m², 2 bedrooms). The median price is €164,607 (€1,568/m²), against €115,000 (€1,113/m²) for the 1058 homes on RealHunt in 28 countries.
+RealHunt lists 6 houses for sale in Uruguay today, priced from €93,425 to €186,300. The cheapest costs €93,425: [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), in Piedras de Afilar (173 m², 2 bedrooms). The median price is €164,607 (€1,568/m²), against €115,000 (€1,104/m²) for the 1083 homes on RealHunt in 30 countries.
 
 Homes
 6
@@ -37,18 +37,18 @@ Buying costs
 5–8%
 
 Data of
-28 Nov 2026
+29 Nov 2026
 
 ### The 6 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Uruguay)
 
-- [Score 92New€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · Added todayThis property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones.](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [Score 88New€164,607House in good condition with wood stove and beach nearby in Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · Added todayThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
-- [Score 85New€180,300Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa GrandePlaya Grande, Maldonado115 m² · 2 bed · €1,568/m² · 8 days on RealHuntAsking US$198,000 (about €180,300).](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
-- [Score 85New€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 8 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
-- [Score 82New€150,300Recently built three-bed house three blocks from the beach in La Paloma, RochaLa Paloma, Rocha90 m² · 3 bed · €1,670/m² · 8 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
-- [Score 82New€186,300Three-bedroom house with a barbecue patio near the rambla in Colonia del SacramentoColonia del Sacramento, Colonia113 m² · 3 bed · €1,649/m² · 10 days on RealHuntAsking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese…](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
+- [Score 92New€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 1 day on RealHuntThis property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones.](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [Score 88New€164,607House in good condition with wood stove and beach nearby in Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 1 day on RealHuntThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
+- [Score 85New€180,300Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa GrandePlaya Grande, Maldonado115 m² · 2 bed · €1,568/m² · 9 days on RealHuntAsking US$198,000 (about €180,300).](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
+- [Score 85New€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 9 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
+- [Score 82New€150,300Recently built three-bed house three blocks from the beach in La Paloma, RochaLa Paloma, Rocha90 m² · 3 bed · €1,670/m² · 9 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
+- [Score 82New€186,300Three-bedroom house with a barbecue patio near the rambla in Colonia del SacramentoColonia del Sacramento, Colonia113 m² · 3 bed · €1,649/m² · 11 days on RealHuntAsking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese…](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
 
 ### Compare the 6 homes, cheapest first
 
@@ -125,13 +125,13 @@ By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-uru
 
 Neighbouring countries [Brazil 3](https://realhunt.co/homes/brazil)
 
-By country [France 306](https://realhunt.co/homes/france) [Spain 171](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 66](https://realhunt.co/homes/greece) [United States 64](https://realhunt.co/homes/united-states) [Denmark 46](https://realhunt.co/homes/denmark) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 32](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 28](https://realhunt.co/homes/portugal) [Netherlands 18](https://realhunt.co/homes/netherlands) [Canada 18](https://realhunt.co/homes/canada) [Germany 18](https://realhunt.co/homes/germany) [Switzerland 10](https://realhunt.co/homes/switzerland) [Bulgaria 8](https://realhunt.co/homes/bulgaria) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Cyprus 5](https://realhunt.co/homes/cyprus) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Finland 3](https://realhunt.co/homes/finland) [Slovenia 3](https://realhunt.co/homes/slovenia) [Turkey 3](https://realhunt.co/homes/turkey) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 307](https://realhunt.co/homes/france) [Spain 170](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [United States 66](https://realhunt.co/homes/united-states) [Denmark 46](https://realhunt.co/homes/denmark) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 33](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 28](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Switzerland 10](https://realhunt.co/homes/switzerland) [Bulgaria 9](https://realhunt.co/homes/bulgaria) [Finland 9](https://realhunt.co/homes/finland) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 4 of these 6 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 6 of these 6 homes were checked against the original listing in the last 30 days.
 
 These listings come from infocasas.com.uy (4), green-acres.fr (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Uruguay](https://realhunt.co/alerts?country=Uruguay) · [Filter and sort these homes](https://realhunt.co/?country=Uruguay#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Uruguay](https://realhunt.co/sitemap/uruguay)
 
 ---
-Source: https://realhunt.co/homes/uruguay (RealHunt, 2026-11-28). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/uruguay (RealHunt, 2026-11-29). Licence CC BY 4.0: quote it with a link to the page.

@@ -1,23 +1,31 @@
 # Casas baratas en Turquía: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 3 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 3 casas es de 179.000 € (881 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 161.533 € y la más cara, 185.000 €. Con 3 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
+A 29 de noviembre de 2026, RealHunt publica 4 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 4 casas es de 179.000 € (881 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 160.000 € y la más cara, 185.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/turkey · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/turkey · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://realhunt.co/data/countries/turkey.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
+| Casas en RealHunt | 4 (muestra pequeña) |
 | Precio de salida mediano | 179.000 € |
-| Precio mediano por m² | 881 € (3 casas de superficie conocida) |
+| Precio mediano por m² | 881 € (4 casas de superficie conocida) |
 | Superficie mediana | 210 m² |
-| La más barata y la más cara | 161.533 € · 185.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 89 |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| La más barata y la más cara | 160.000 € · 185.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
-## Las 3 casas, de mejor a peor nota
+## Las 4 casas, de mejor a peor nota
+
+### Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya
+
+160.000 € · Kadriye, Antalya · 195 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-11-29
+
+La casa amueblada por completo está lista para entrar a vivir y ofrece 4 dormitorios y 3 baños en 160 m² de superficie útil sobre una parcela de 295 m². Tiene un amplio jardín privado, una terraza, un balcón grande, una sala de estar, una cocina abierta y 2 trasteros. Entre sus equipamientos figuran puertas de acero, ventanas de PVC con doble acristalamiento, aire acondicionado, cocina integrada, calefacción solar, sistema central de satélite y acceso a internet. La villa se encuentra en un complejo con piscina y dispone de aparcamiento al aire libre. Está a poca distancia a pie de servicios sociales, a 2 km del campo de golf, a 2,6 km de The Land of Legends y a 3,6 km de la playa pública de Kadriye. Además, está a 28,5 km del aeropuerto de Antalya y a 34 km del centro de la ciudad de Antalya. Precio €160.000, unos €821/m².
+
+https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k
 
 ### Villa amueblada con piscina privada y jardín en Alanya, Antalya
 

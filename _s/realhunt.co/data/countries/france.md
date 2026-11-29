@@ -1,24 +1,24 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 306 homes for sale in France, each one checked by a person. In France, the median asking price of those 306 homes is €124,800 (€1,050 per m², from the 303 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 29 November 2026, RealHunt lists 307 homes for sale in France, each one checked by a person. In France, the median asking price of those 307 homes is €123,735 (€1,050 per m², from the 304 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/france · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/france · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 306 |
-| Median asking price | €124,800 |
-| Median price per m² | €1,050 (303 homes with a known size) |
+| Homes on RealHunt | 307 |
+| Median asking price | €123,735 |
+| Median price per m² | €1,050 (304 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €214,000 |
 | Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 7–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer. |
 | Yearly property tax | Owners pay an annual property tax (taxe foncière) set by the local authorities, and owners of a furnished second home also pay housing tax (taxe d'habitation), which some communes raise by a surcharge of 5% to 60%. |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 306 homes, best score first
+## The 307 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -208,6 +208,14 @@ https://realhunt.co/deal/fr-le-neufour-restored-timber-house-garden-terrace-95k
 Detached house with 132 m2 of living space, 2 bedrooms and a roof in good condition. The ground floor has a living room, kitchen with dining area, bedroom, bathroom and separate toilet, and the first floor has a mezzanine bedroom. Outside, a 1930 m2 garden sits behind the house with a laid terrace and two barns of about 80 m2 each plus two smaller barns. Wood heating and a fireplace are listed, and St Sulpice-Les-Feuilles is a 5-minute drive away. Asking €98,975, about €750/m².
 
 https://realhunt.co/deal/fr-les-grands-chezeaux-detached-house-barns-garden-98k
+
+### Renovated 2-bedroom house with cellar and balcony in Marcillat-en-Combraille, Allier
+
+€50,500 · Marcillat-en-Combraille, Allier · 90 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-29
+
+The interior of this house was recently renovated, with work on the electricity, water supply and drainage, bathroom, kitchen and finishes. The property has three floors of about 30 m2 on a 36 m2 plot, with 2 bedrooms, 1 bathroom and an attic that can be converted into a third bedroom. The living room with open kitchen opens through French doors onto a French balcony, and the bathroom has a toilet, bidet and walk-in shower. The ground floor has a space currently used as a brocante shop and a toilet, and there is also a cellar under the house. Heating is provided by a wood stove and electric heating, and the house is connected to the sewerage system. It stands in a lively village with all daily necessities nearby and an active club life, about 25 km from Montluçon, about 150 km from Limoges and about 360 km from Paris. Asking €50,500, about €561/m².
+
+https://realhunt.co/deal/fr-marcillat-en-combraille-renovated-village-house-50k
 
 ### Move-in ready stone townhouse with fireplace and terrace in Montsecret-Clairefougère, Normandy
 

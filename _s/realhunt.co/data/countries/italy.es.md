@@ -1,8 +1,8 @@
 # Casas baratas en Italia: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 108 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 108 casas es de 97.000 € (1.138 € por m², calculado con las 90 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 215.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
+A 29 de noviembre de 2026, RealHunt publica 108 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 108 casas es de 97.000 € (1.138 € por m², calculado con las 90 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 215.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/italy · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/italy · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://
 | Impuestos y gastos de compra | 4–15% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para ciudadanos de la UE; los compradores no comunitarios necesitan reciprocidad (EE.UU., Reino Unido, Canadá, Australia califican). |
 | Impuesto anual sobre la vivienda | IMU 0,4-1,06% en segundas viviendas (sobre el valor catastral). |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -463,7 +463,7 @@ https://realhunt.co/es/deal/it-collebaldo-renovated-house-private-courtyard-fire
 
 ### Casa de piedra renovada dentro de los muros del Castillo de Gaglietole, Umbría
 
-125.000 € · Gaglietole, Collazzone, Umbria · 125 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
+118.000 € · Gaglietole, Collazzone, Umbria · 125 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
 
 Una casa de piedra dentro de los muros del pequeño castillo medieval de Gaglietole, cerca de Collazzone en las colinas entre Perugia y Todi, recientemente renovada y descrita como en excelente estado. Aproximadamente 125 m²: una gran sala de estar, una cocina comedor con estufa de leña, un dormitorio doble y uno individual, un área de estudio y dos cuartos de baño, más un desván al que se accede por una escalera plegable. Las ventanas del dormitorio dan vista a colinas abiertas. Se incluye un único garaje cercano. Aproximadamente 1.000 euros por m² para una casa lista para habitar en un entorno histórico de Umbría, a pocos minutos de tiendas y servicios.
 

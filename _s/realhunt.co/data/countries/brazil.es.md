@@ -1,8 +1,8 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 3 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 3 casas es de 100.733 € (392 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 62.683 € y la más cara, 120.858 €. Con 3 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
+A 29 de noviembre de 2026, RealHunt publica 3 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 3 casas es de 100.733 € (392 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 62.683 € y la más cara, 120.858 €. Con 3 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 | Superficie mediana | 280 m² |
 | La más barata y la más cara | 62.683 € · 120.858 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 

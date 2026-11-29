@@ -36,7 +36,7 @@ Tax on rental income: Non-residents: EU/EEA 19% on net income; non-EU 24% on gro
 - [€91,000 · 4-bedroom house with terrace in Alozaina](https://realhunt.co/deal/es-alozaina-91k-40320) · Alozaina, Málaga, Spain · score 92 · 175 m² · 4 bed
 - [€150,000 · Village house with a plant-filled terrace facing Castalla castle, with garage](https://realhunt.co/deal/es-castalla-150k-388079) · Castalla, Alicante · score 91 · 165 m² · 3 bed
 
-[All 171 homes in Spain](https://realhunt.co/homes/spain)
+[All 172 homes in Spain](https://realhunt.co/homes/spain)
 
 [Costs, taxes and sources for Spain](https://realhunt.co/costs/spain) · [Buying-cost calculator for Spain](https://realhunt.co/buying-costs/spain) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -62,4 +62,4 @@ Tax on rental income: Non-residents: EU/EEA 19% on net income; non-EU 24% on gro
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/spain (RealHunt, 2026-11-28)
+Source: https://realhunt.co/guide/spain (RealHunt, 2026-11-29)

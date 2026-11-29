@@ -1,10 +1,10 @@
 # Homes by the sea under €100,000: where they are, country by country (2026)
 
-RealHunt lists 85 homes by the sea at or under €100,000, in 13 countries. Most are in Denmark (16), Spain (16), Japan (14). The cheapest is Japanese home with a sakura garden in Usuki, Oita, Japan, at €19,320.
+RealHunt lists 86 homes by the sea at or under €100,000, in 13 countries. Most are in Denmark (16), Spain (16), Japan (14). The cheapest is Japanese home with a sakura garden in Usuki, Oita, Japan, at €19,320.
 
-Homes checked by a person, at their asking price on 28 November 2026. Countries with fewer than 3 such homes are counted but not charted.
+Homes checked by a person, at their asking price on 29 November 2026. Countries with fewer than 3 such homes are counted but not charted.
 
-Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.csv
+Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.csv
 
 ## The table
 
@@ -16,7 +16,7 @@ Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/sea-hom
 | Italy | 8 | €28,000 | €39,000 | 55 m² | Calabria (4), Sicily (2), Imperia (1), Sardinia (1) |
 | Greece | 7 | €68,000 | €80,000 | 80 m² | Crete (2), Samos (Greece) (2), Crete (Greece) (1), North Evia (Greece) (1) |
 | Bulgaria | 6 | €58,900 | €69,000 | 90 m² | Kavarna (Black Sea) (4), Burgas (1), Varna (1) |
-| Canada | 5 | €86,962 | €92,552 | 107 m² | Newfoundland (2), Nova Scotia (2), New Brunswick (1) |
+| Canada | 6 | €62,901 | €92,552 | 107 m² | Newfoundland (2), Nova Scotia (2), Minganie-Basse-Côte-Nord (1), New Brunswick (1) |
 | Sweden | 4 | €59,000 | €64,000 | 50 m² | Medelpad (1), Norrbotten (1), Västerbotten (1), Västernorrland (1) |
 | Mexico | 4 | €83,298 | €97,100 | 65 m² | Sinaloa (4) |
 | United States | 2 | €88,800 | €95,089 | n/a | South Carolina (1), Texas (1) |
@@ -26,7 +26,7 @@ Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/sea-hom
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,058 chosen listings (45% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,083 chosen listings (45% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - By the sea: within 5 km of the coast when the distance is known, otherwise homes filed by a person under beach and coast.
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.

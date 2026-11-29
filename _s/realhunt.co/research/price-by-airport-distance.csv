@@ -1,25 +1,28 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,276,130000,1324,260,86,,
-band,30 to 60 km,30,60,417,110000,1106,395,84,,
-band,60 to 100 km,60,100,298,110900,1058,287,83,,
+band,under 30 km,0,30,288,130000,1278,272,86,,
+band,30 to 60 km,30,60,421,110000,1104,399,84,,
+band,60 to 100 km,60,100,307,110000,1053,296,83,,
 band,100 km or more,100,,57,120000,970,54,83,,
 country,Netherlands,,,18,,,,,14,100
-country,United States,,,64,,,,,19,81
+country,United States,,,66,,,,,19,82
 country,Mexico,,,12,,,,,20,100
+country,Romania,,,7,,,,,23,86
 country,Dominican Republic,,,5,,,,,25,100
-country,Greece,,,66,,,,,33,92
+country,Slovenia,,,5,,,,,26,100
+country,Greece,,,69,,,,,33,91
 country,Cyprus,,,5,,,,,36,100
-country,Spain,,,171,,,,,38,76
+country,Spain,,,172,,,,,38,76
 country,Denmark,,,46,,,,,43,70
 country,Japan,,,29,,,,,44,83
 country,Italy,,,103,,,,,45,69
-country,Bulgaria,,,8,,,,,47,75
+country,Bulgaria,,,9,,,,,47,67
 country,Sweden,,,33,,,,,48,73
 country,United Kingdom,,,8,,,,,55,63
-country,France,,,306,,,,,58,52
-country,Canada,,,18,,,,,63,39
+country,France,,,307,,,,,58,52
+country,Canada,,,19,,,,,61,37
+country,Poland,,,33,,,,,62,45
 country,Portugal,,,37,,,,,64,43
 country,Germany,,,18,,,,,66,28
-country,Poland,,,32,,,,,68,47
 country,Switzerland,,,10,,,,,71,30
+country,Finland,,,9,,,,,75,33
 country,Uruguay,,,6,,,,,81,50

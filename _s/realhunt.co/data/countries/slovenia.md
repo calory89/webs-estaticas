@@ -1,23 +1,23 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 3 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 3 homes is €140,000 (€1,123 per m², from the 3 homes with a known size); the cheapest costs €105,000 and the most expensive €229,000. With 3 homes this is a small sample, so the median for Slovenia is a rough guide.
+On 29 November 2026, RealHunt lists 5 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 5 homes is €140,000 (€1,048 per m², from the 5 homes with a known size); the cheapest costs €105,000 and the most expensive €229,000. With 5 homes this is a small sample, so the median for Slovenia is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
+| Homes on RealHunt | 5 (small sample) |
 | Median asking price | €140,000 |
-| Median price per m² | €1,123 (3 homes with a known size) |
-| Median size | 178 m² |
+| Median price per m² | €1,048 (5 homes with a known size) |
+| Median size | 143 m² |
 | Cheapest and most expensive | €105,000 · €229,000 |
-| Median RealHunt score (70 to 98) | 87 |
+| Median RealHunt score (70 to 98) | 89 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 3 homes, best score first
+## The 5 homes, best score first
 
 ### Well maintained detached house with garden and fireplace in Spodnji Ivanjci, Pomurje
 
@@ -41,6 +41,22 @@ Sources:
 This well maintained detached house, built in 1989, stands on a 1,015 m² plot in a quiet hilly setting. It offers 2 bedrooms, 2 bathrooms, a living room opening onto a glazed winter garden, and a basement cellar. Extras include a garden, a balcony, a wood-burning fireplace, a garage with carport and a cellar. It is heated by central radiators with a pellet boiler and lies about 12 km from Gornja Radgona and 8 km from the Pomurje motorway. Asking €140,000, about €787/m².
 
 https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k
+
+### Well maintained 1-bedroom house with garage and views in Podturn, Slovenia
+
+€118,000 · Podturn, Slovenia · 129 m² · 1 bedrooms · RealHunt score 90 · added 2026-11-29
+
+This detached house, built in 1974, sits on a 2,111 m² plot beneath Boč with open views and privacy. The house has 128.6 m² over three levels: the ground floor has a living room, a kitchen with dining area and a bathroom, while the attic provides sleeping space with access to two balconies. The basement holds a 17.3 m² garage, a 17.7 m² cellar and additional rooms, and there is also an outbuilding, a summer kitchen and several parking spaces. The roof was replaced in 2001, the property is well maintained and ready to move into, and it has electricity, mains water and oil-fired heating. A school and shop are 1.5 km away, Rogaška Slatina and Šmarje pri Jelšah are each 7 km away, and public transport is close by. Asking €118,000, about €915/m².
+
+https://realhunt.co/deal/si-podturn-well-maintained-house-views-118k
+
+### Renovated 3-bedroom house with garden and views in Lenart, Slovenske gorice
+
+€149,900 · Lenart, Slovenske gorice · 143 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-29
+
+This detached house, built in 1980, had its façade, roof, PVC double-glazed windows and interior installations renovated in 2010. It covers approximately 142.70 m² over three levels, with 3 bedrooms and 2 bathrooms, plus a basement with entrance area, boiler room and a larger room, and an attic bedroom with living room, bathroom and a larger terrace. The house stands on a 1,071 m² plot with a parking area at the front and a garden with fruit trees behind. The terrace has views of the surrounding area and the Slovenske gorice hills, and a wood-burning fireplace adds warmth. Heating is central, using oil and solid fuels, and electricity, water, internet and a septic tank are connected, with a building permit in place. The house is about 4 km from Lenart and 17 km from Maribor, with access directly from an asphalt road. Asking €149,900, about €1,048/m².
+
+https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k
 
 ### Renovated two-flat house with a vineyard and vaulted wine cellar near Gornja Radgona
 

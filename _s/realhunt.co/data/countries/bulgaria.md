@@ -1,24 +1,24 @@
 # Cheap homes in Bulgaria: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 8 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 8 homes is €70,000 (€733 per m², from the 8 homes with a known size); the cheapest costs €58,900 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026). With 8 homes this is a small sample, so the median for Bulgaria is a rough guide.
+On 29 November 2026, RealHunt lists 9 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 9 homes is €69,000 (€707 per m², from the 9 homes with a known size); the cheapest costs €58,900 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026). With 9 homes this is a small sample, so the median for Bulgaria is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 8 (small sample) |
-| Median asking price | €70,000 |
-| Median price per m² | €733 (8 homes with a known size) |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €69,000 |
+| Median price per m² | €707 (9 homes with a known size) |
 | Median size | 99 m² |
 | Cheapest and most expensive | €58,900 · €160,000 |
 | Median RealHunt score (70 to 98) | 92 |
 | Taxes and fees to buy | 3.2–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route. |
 | Yearly property tax | 0.01-0.45% of the property's tax value plus a municipal garbage fee. |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/bulgaria
 
-## The 8 homes, best score first
+## The 9 homes, best score first
 
 ### Furnished two-bedroom flat with a sea view in a gated complex in Kavarna
 
@@ -85,6 +85,14 @@ https://realhunt.co/deal/bg-byala-58k-fbw62u
 An 86.5 m² flat on the ground floor of a well-maintained 2007 complex, a 3-minute walk from the beach: an entrance hall, a living room with a fully fitted kitchen and dining area, two furnished bedrooms, a bathroom and a terrace with sea views. South-west exposure brings light all day. Sold fully furnished and equipped, in very good condition with no renovation needed; suits holidays or year-round living. Asking €66,000, about €759/m².
 
 https://realhunt.co/deal/bg-kavarna-66k-89682
+
+### Fully renovated 2-bedroom house with terrace and garden in Kula, Vidin
+
+€59,000 · Kula, Vidin · 122 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-29
+
+The fully renovated and insulated house offers 122 sq m over two floors of 61 sq m each, connected by an internal staircase. The ground floor has a kitchenette, a living room, a bathroom with toilet and a utility room, while the first floor has two bedrooms and a large terrace. New plumbing and electrical installations, PVC windows, and air-conditioning units for heating and cooling make it move-in ready, and it is sold fully furnished and equipped. The 648 sq m garden is planted with ryegrass and enclosed by a solid fence, and there are two parking spaces beside the house plus street parking. The town of Kula is about 32 km from Vidin and 12 km from the Bulgarian-Serbian border. Asking €59,000, about €484/m².
+
+https://realhunt.co/deal/bg-kula-renovated-house-terrace-59k
 
 ### Move-in ready 3-bedroom house with terrace and garden in Stokite, Gabrovo Province
 

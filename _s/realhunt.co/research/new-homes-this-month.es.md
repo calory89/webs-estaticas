@@ -1,44 +1,44 @@
 # Casas nuevas en RealHunt en noviembre de 2026, por país
 
-En noviembre de 2026, hasta el 28 de noviembre de 2026, se añadieron 652 casas a RealHunt, en 44 países. La mayoría están en Francia (287), España (68) e Italia (60). La más barata es Chalet de montaña con estufa de leña y altillo en el bosque de Hida, en Shokawa, Takayama, Gifu (7.400 €), y la de mejor nota es Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia, en Sperchogeia, Messenia, Peloponnese (nota 96).
+En noviembre de 2026, hasta el 29 de noviembre de 2026, se añadieron 677 casas a RealHunt, en 44 países. La mayoría están en Francia (288), España (69) e Italia (60). La más barata es Chalet de montaña con estufa de leña y altillo en el bosque de Hida, en Shokawa, Takayama, Gifu (7.400 €), y la de mejor nota es Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia, en Sperchogeia, Messenia, Peloponnese (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
-Actualizado el 28 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
+Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
 
 ## La tabla
 
 | País | Casas añadidas | Desde | Precio mediano |
 | --- | --- | --- | --- |
-| Francia | 287 | 56.000 € | 126.600 € |
-| España | 68 | 63.000 € | 150.000 € |
+| Francia | 288 | 50.500 € | 126.600 € |
+| España | 69 | 63.000 € | 149.000 € |
 | Italia | 60 | 22.000 € | 130.000 € |
-| Grecia | 53 | 80.000 € | 145.000 € |
-| Estados Unidos | 41 | 68.751 € | 233.000 € |
+| Grecia | 56 | 80.000 € | 140.000 € |
+| Estados Unidos | 43 | 68.751 € | 232.400 € |
 | Portugal | 35 | 68.500 € | 145.000 € |
 | Japón | 13 | 7.400 € | 22.750 € |
-| Canadá | 9 | 54.029 € | 127.654 € |
+| Canadá | 10 | 54.029 € | 127.654 € |
+| Finlandia | 9 | 44.900 € | 59.000 € |
 | Reino Unido | 8 | 95.449 € | 126.500 € |
+| Rumanía | 7 | 48.000 € | 89.000 € |
 | Uruguay | 6 | 93.425 € | 164.607 € |
 | México | 5 | 143.000 € | 160.200 € |
+| Eslovenia | 5 | 105.000 € | 140.000 € |
+| Bulgaria | 4 | 59.000 € | 89.000 € |
 | Irlanda | 4 | 170.000 € | 230.000 € |
 | Suecia | 4 | 68.000 € | 77.000 € |
 | Tailandia | 4 | 60.392 € | 76.700 € |
+| Turquía | 4 | 160.000 € | 179.000 € |
 | Brasil | 3 | 62.683 € | 100.733 € |
-| Bulgaria | 3 | 85.000 € | 89.000 € |
 | Colombia | 3 | 165.200 € | 176.300 € |
 | Chipre | 3 | 130.000 € | 130.000 € |
 | República Checa | 3 | 130.900 € | 159.600 € |
-| Finlandia | 3 | 48.000 € | 49.000 € |
-| Eslovenia | 3 | 105.000 € | 140.000 € |
-| Turquía | 3 | 161.533 € | 179.000 € |
+| Panamá | 3 | 90.139 € | 143.859 € |
+| Polonia | 3 | 49.707 € | 90.600 € |
 | Austria | 2 | 149.000 € | 197.000 € |
 | Egypt | 2 | 151.254 € | 200.000 € |
 | Guatemala | 2 | 84.781 € | 116.016 € |
 | Mauritius | 2 | 94.000 € | 235.000 € |
-| Panamá | 2 | 90.139 € | 143.859 € |
-| Polonia | 2 | 49.707 € | 90.600 € |
-| Rumanía | 2 | 72.000 € | 89.000 € |
 | Senegal | 2 | 199.500 € | 205.200 € |
 | Tunisia | 2 | 176.874 € | 205.486 € |
 | Argentina | 1 | 106.798 € | 106.798 € |
@@ -57,13 +57,13 @@ Actualizado el 28 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| noviembre de 2026 | 652 | 44 | 134.400 € |
+| noviembre de 2026 | 677 | 44 | 133.000 € |
 | octubre de 2026 | 296 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.058 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.083 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

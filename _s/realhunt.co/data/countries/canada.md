@@ -1,24 +1,24 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 18 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 18 homes is €99,500 (€930 per m², from the 18 homes with a known size); the cheapest costs €54,029 and the most expensive €190,700. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 29 November 2026, RealHunt lists 19 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 19 homes is €99,323 (€930 per m², from the 19 homes with a known size); the cheapest costs €54,029 and the most expensive €190,700. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/canada · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/canada · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 18 |
-| Median asking price | €99,500 |
-| Median price per m² | €930 (18 homes with a known size) |
-| Median size | 132 m² |
+| Homes on RealHunt | 19 |
+| Median asking price | €99,323 |
+| Median price per m² | €930 (19 homes with a known size) |
+| Median size | 124 m² |
 | Cheapest and most expensive | €54,029 · €190,700 |
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied. |
 | Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026. |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 18 homes, best score first
+## The 19 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -92,6 +92,14 @@ https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k
 62 m² (672 sq ft), 2 bed, 1 bath, built 1957. Asking C$89,900. The listing mentions: updated windows, refreshed kitchen, laminate flooring, partially finished basement.
 
 https://realhunt.co/deal/bulyea-55842
+
+### Seaside 3-bedroom house with new roof and large shed in Rivière-au-Tonnerre, Quebec
+
+€62,901 · Rivière-au-Tonnerre, Minganie-Basse-Côte-Nord · 85 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-29
+
+This 85 m2 house has 3 bedrooms and 2 bathrooms, with the option to create up to 5 bedrooms. The roof was recently redone. The property has a large shed, and two outdoor storage sheds are included in the sale. Crown lands lie between the property and the shoreline, giving privacy and preservation of the landscape. The house is located in Sheldrake, near Rivière-au-Tonnerre, on the North Shore. Light fixtures, curtains, blinds, range hood, stove, refrigerator, washer and dryer are included. Asking €62,901, about €740/m².
+
+https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k
 
 ### Updated 2-bed house in Avonlea, Saskatchewan
 

@@ -34,9 +34,9 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 - [70.000 € · Piso amueblado de dos dormitorios con terraza con vistas al mar a 300 m de la playa en Kavarna](https://realhunt.co/es/deal/bg-kavarna-70k-1672825) · Kavarna (mar Negro) · nota 93 · 99 m² · 2 dorm.
 - [58.900 € · Apartamento con vistas al mar y piscina en la costa del mar Negro (Bulgaria)](https://realhunt.co/es/deal/bg-byala-58k-fbw62u) · Byala, Varna · nota 92 · 53 m² · 1 dorm.
 - [66.000 € · Piso de dos dormitorios listo para entrar con terraza con vistas al mar en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89682) · Kavarna Paradise, Kavarna (mar Negro) · nota 92 · 87 m² · 2 dorm.
-- [85.000 € · Casa de 3 dormitorios lista para entrar a vivir con terraza y jardín en Stokite, provincia de Gabrovo](https://realhunt.co/es/deal/bg-stokite-solid-mountain-house-terrace-garden-85k) · Stokite, Gabrovo Province · nota 90 · 128 m² · 3 dorm.
+- [59.000 € · Casa totalmente renovada de 2 dormitorios con terraza y jardín en Kula, Vidin](https://realhunt.co/es/deal/bg-kula-renovated-house-terrace-59k) · Kula, Vidin · nota 91 · 122 m² · 2 dorm.
 
-[Las 8 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
+[Las 9 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
 
 [Gastos, impuestos y fuentes de Bulgaria](https://realhunt.co/es/costs/bulgaria) · [Calculadora de gastos de compra para Bulgaria](https://realhunt.co/es/buying-costs/bulgaria) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -60,4 +60,4 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/bulgaria (RealHunt, 2026-11-28)
+Fuente: https://realhunt.co/es/guide/bulgaria (RealHunt, 2026-11-29)

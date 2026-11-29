@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 - [123.000 € · Longère del siglo XIX totalmente renovada en una planta con garaje en Lencloître, Vienne](https://realhunt.co/es/deal/fr-lencloitre-123k-157528) · Lencloître, Vienne · nota 91 · 102 m² · 2 dorm.
 - [139.000 € · Antigua casa de guardabarrera renovada en 2023 con 1.824 m² en Bergerac, Dordogne](https://realhunt.co/es/deal/fr-bergerac-139k-175736) · Bergerac, Dordogne · nota 91 · 77 m² · 2 dorm.
 
-[Las 306 casas en Francia](https://realhunt.co/es/homes/france)
+[Las 307 casas en Francia](https://realhunt.co/es/homes/france)
 
 [Gastos, impuestos y fuentes de Francia](https://realhunt.co/es/costs/france) · [Calculadora de gastos de compra para Francia](https://realhunt.co/es/buying-costs/france) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -63,4 +63,4 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/france (RealHunt, 2026-11-28)
+Fuente: https://realhunt.co/es/guide/france (RealHunt, 2026-11-29)

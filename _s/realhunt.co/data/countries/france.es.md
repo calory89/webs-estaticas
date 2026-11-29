@@ -1,24 +1,24 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 306 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 306 casas es de 124.800 € (1.050 € por m², calculado con las 303 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 29 de noviembre de 2026, RealHunt publica 307 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 307 casas es de 123.735 € (1.050 € por m², calculado con las 304 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 306 |
-| Precio de salida mediano | 124.800 € |
-| Precio mediano por m² | 1.050 € (303 casas de superficie conocida) |
+| Casas en RealHunt | 307 |
+| Precio de salida mediano | 123.735 € |
+| Precio mediano por m² | 1.050 € (304 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 39.000 € · 214.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto anual sobre bienes inmuebles (taxe foncière) que fijan las administraciones locales, y los propietarios de una segunda vivienda amueblada pagan además el impuesto de habitación (taxe d'habitation), que algunos municipios incrementan con un recargo del 5% al 60%. |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 306 casas, de mejor a peor nota
+## Las 307 casas, de mejor a peor nota
 
 ### Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine
 
@@ -208,6 +208,14 @@ https://realhunt.co/es/deal/fr-le-neufour-restored-timber-house-garden-terrace-9
 Casa independiente de 132 m2 habitables, 2 dormitorios y tejado en buen estado. La planta baja tiene salón, cocina con zona de comedor, dormitorio, baño y aseo independiente, y la planta superior tiene un dormitorio con altillo. Fuera, un jardín de 1930 m2 se extiende detrás de la casa, con una terraza ya instalada y dos graneros de unos 80 m2 cada uno, además de dos más pequeños. Se indican calefacción de leña, chimenea y aire acondicionado, y St Sulpice-Les-Feuilles está a 5 minutos en coche. Precio 98.975 €, unos 750 €/m².
 
 https://realhunt.co/es/deal/fr-les-grands-chezeaux-detached-house-barns-garden-98k
+
+### Casa renovada de 2 dormitorios con sótano y balcón en Marcillat-en-Combraille, Allier
+
+50.500 € · Marcillat-en-Combraille, Allier · 90 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-29
+
+El interior de esta casa fue renovado recientemente, con trabajos en la electricidad, el suministro de agua y el desagüe, el baño, la cocina y los acabados. La propiedad tiene tres plantas de unos 30 m2 sobre una parcela de 36 m2, con 2 dormitorios, 1 baño y un altillo que puede convertirse en un tercer dormitorio. El salón con cocina abierta se comunica mediante puertas francesas con un balcón francés, y el baño dispone de inodoro, bidé y ducha a ras de suelo. La planta baja cuenta con un espacio que actualmente se utiliza como tienda de brocante y con un aseo, y además hay un sótano bajo la casa. La calefacción es de estufa de leña y eléctrica, y la vivienda está conectada a la red de alcantarillado. Se encuentra en un pueblo animado con todos los servicios diarios cerca y una intensa vida asociativa, a unos 25 km de Montluçon, unos 150 km de Limoges y unos 360 km de París. Precio €50.500, unos €561/m².
+
+https://realhunt.co/es/deal/fr-marcillat-en-combraille-renovated-village-house-50k
 
 ### Casa adosada de piedra lista para entrar a vivir con chimenea en Montsecret-Clairefougère, Normandía
 

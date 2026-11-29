@@ -1,24 +1,24 @@
 {
- "total": 1589,
+ "total": 1557,
  "max_total": 3200,
  "langs": {
   "de": {
-   "pages": 349,
+   "pages": 342,
    "by_kind": {
     "country": 11,
     "gfeature": 7,
-    "feature": 110,
-    "ccyBand": 7,
+    "feature": 109,
     "ptype": 7,
-    "band": 31,
-    "setting": 14,
-    "beds": 16,
+    "band": 30,
+    "setting": 13,
+    "ccyBand": 6,
     "area": 15,
     "gband": 2,
-    "combo": 32,
+    "combo": 30,
     "region": 41,
     "near": 7,
     "regionBand": 44,
+    "beds": 15,
     "town": 4
    },
    "by_country": {
@@ -33,23 +33,23 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 18,
+    "all countries": 17,
     "spain": 45,
-    "italy": 44,
-    "poland": 6,
-    "united-states": 20,
+    "italy": 43,
+    "poland": 5,
+    "united-states": 19,
     "greece": 2,
     "france": 7,
-    "canada": 18,
+    "canada": 16,
     "portugal": 1,
-    "bulgaria": 5,
+    "bulgaria": 4,
     "united-kingdom": 2,
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1043,
-   "homes_with_title": 588,
-   "not_published": 444,
+   "homes": 1066,
+   "homes_with_title": 587,
+   "not_published": 493,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -72,6 +72,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-fireplace-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -85,6 +89,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -252,6 +260,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/under-100000-pounds-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -278,35 +290,23 @@
     {
      "path": "/homes/united-states/under-300000",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/pennsylvania",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-de.xml"
   },
   "ru": {
-   "pages": 193,
+   "pages": 189,
    "by_kind": {
     "country": 11,
-    "ccyBand": 7,
     "ptype": 7,
-    "band": 31,
-    "setting": 14,
-    "beds": 16,
+    "band": 30,
+    "setting": 13,
+    "ccyBand": 6,
     "area": 15,
     "gband": 2,
     "region": 41,
     "regionBand": 44,
+    "beds": 15,
     "town": 4
    },
    "by_country": {
@@ -321,21 +321,21 @@
     "ireland": 3,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 3,
     "spain": 34,
     "italy": 26,
     "poland": 4,
-    "united-states": 11,
-    "canada": 11,
+    "all countries": 2,
+    "united-states": 10,
+    "canada": 10,
     "france": 3,
-    "bulgaria": 3,
+    "bulgaria": 2,
     "cyprus": 1,
     "greece": 1,
     "united-kingdom": 1
    },
-   "homes": 1043,
-   "homes_with_title": 588,
-   "not_published": 237,
+   "homes": 1066,
+   "homes_with_title": 587,
+   "not_published": 253,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -422,6 +422,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/under-100000-pounds-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -470,6 +474,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/united-states/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/united-states/3-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -494,11 +502,27 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/panama",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/panama/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/bulgaria",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/bulgaria/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/bulgaria/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/bulgaria/2-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -552,51 +576,27 @@
     {
      "path": "/homes/spain/malaga",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/castellon",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/1-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-ru.xml"
   },
   "fr": {
-   "pages": 349,
+   "pages": 342,
    "by_kind": {
     "country": 11,
     "gfeature": 7,
-    "feature": 110,
-    "ccyBand": 7,
+    "feature": 109,
     "ptype": 7,
-    "band": 31,
-    "setting": 14,
-    "beds": 16,
+    "band": 30,
+    "setting": 13,
+    "ccyBand": 6,
     "area": 15,
     "gband": 2,
-    "combo": 32,
+    "combo": 30,
     "region": 41,
     "near": 7,
     "regionBand": 44,
+    "beds": 15,
     "town": 4
    },
    "by_country": {
@@ -611,23 +611,23 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 18,
+    "all countries": 17,
     "spain": 45,
-    "italy": 44,
-    "poland": 6,
-    "united-states": 20,
+    "italy": 43,
+    "poland": 5,
+    "united-states": 19,
     "greece": 2,
     "france": 7,
-    "canada": 18,
+    "canada": 16,
     "portugal": 1,
-    "bulgaria": 5,
+    "bulgaria": 4,
     "united-kingdom": 2,
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1043,
-   "homes_with_title": 588,
-   "not_published": 444,
+   "homes": 1066,
+   "homes_with_title": 587,
+   "not_published": 493,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -650,6 +650,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-fireplace-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -663,6 +667,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -830,6 +838,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/under-100000-pounds-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -855,40 +867,28 @@
     },
     {
      "path": "/homes/united-states/under-300000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/pennsylvania",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-fr.xml"
   },
   "nl": {
-   "pages": 349,
+   "pages": 342,
    "by_kind": {
     "country": 11,
     "gfeature": 7,
-    "feature": 110,
-    "ccyBand": 7,
+    "feature": 109,
     "ptype": 7,
-    "band": 31,
-    "setting": 14,
-    "beds": 16,
+    "band": 30,
+    "setting": 13,
+    "ccyBand": 6,
     "area": 15,
     "gband": 2,
-    "combo": 32,
+    "combo": 30,
     "region": 41,
     "near": 7,
     "regionBand": 44,
+    "beds": 15,
     "town": 4
    },
    "by_country": {
@@ -903,23 +903,23 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 18,
+    "all countries": 17,
     "spain": 45,
-    "italy": 44,
-    "poland": 6,
-    "united-states": 20,
+    "italy": 43,
+    "poland": 5,
+    "united-states": 19,
     "greece": 2,
     "france": 7,
-    "canada": 18,
+    "canada": 16,
     "portugal": 1,
-    "bulgaria": 5,
+    "bulgaria": 4,
     "united-kingdom": 2,
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1043,
-   "homes_with_title": 588,
-   "not_published": 444,
+   "homes": 1066,
+   "homes_with_title": 587,
+   "not_published": 493,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -942,6 +942,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-fireplace-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -955,6 +959,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1122,6 +1130,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/under-100000-pounds-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1147,40 +1159,28 @@
     },
     {
      "path": "/homes/united-states/under-300000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/pennsylvania",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-nl.xml"
   },
   "pl": {
-   "pages": 349,
+   "pages": 342,
    "by_kind": {
     "country": 11,
     "gfeature": 7,
-    "feature": 110,
-    "ccyBand": 7,
+    "feature": 109,
     "ptype": 7,
-    "band": 31,
-    "setting": 14,
-    "beds": 16,
+    "band": 30,
+    "setting": 13,
+    "ccyBand": 6,
     "area": 15,
     "gband": 2,
-    "combo": 32,
+    "combo": 30,
     "region": 41,
     "near": 7,
     "regionBand": 44,
+    "beds": 15,
     "town": 4
    },
    "by_country": {
@@ -1195,23 +1195,23 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 18,
+    "all countries": 17,
     "spain": 45,
-    "italy": 44,
-    "poland": 6,
-    "united-states": 20,
+    "italy": 43,
+    "poland": 5,
+    "united-states": 19,
     "greece": 2,
     "france": 7,
-    "canada": 18,
+    "canada": 16,
     "portugal": 1,
-    "bulgaria": 5,
+    "bulgaria": 4,
     "united-kingdom": 2,
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1043,
-   "homes_with_title": 588,
-   "not_published": 444,
+   "homes": 1066,
+   "homes_with_title": 587,
+   "not_published": 493,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -1234,6 +1234,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-fireplace-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1247,6 +1251,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1414,6 +1422,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/under-100000-pounds-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/under-100000-dollars-in-greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1439,18 +1451,6 @@
     },
     {
      "path": "/homes/united-states/under-300000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/pennsylvania",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -1458,8 +1458,8 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 349,
-  "spanish_pages_linked": 349
+  "english_pages_linked": 342,
+  "spanish_pages_linked": 342
  },
  "home_pages_linked": 362,
  "failures": []

@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [68.751 € · Casa con gran jardín, vidrieras y taller en Conneautville, Pensilvania](https://realhunt.co/es/deal/us-conneautville-stained-glass-woodwork-yard-house-69k) · Conneautville, Pensilvania · nota 93 · 140 m² · 3 dorm.
 - [223.300 € · Casa victoriana de 1889 renovada con porche delantero profundo en Lynchburg, Virginia](https://realhunt.co/es/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k) · Lynchburg, Virginia · nota 93 · 289 m² · 3 dorm.
 
-[Las 64 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
+[Las 66 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 
 [Gastos, impuestos y fuentes de Estados Unidos](https://realhunt.co/es/costs/united-states) · [Calculadora de gastos de compra para Estados Unidos](https://realhunt.co/es/buying-costs/united-states) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -64,4 +64,4 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/united-states (RealHunt, 2026-11-28)
+Fuente: https://realhunt.co/es/guide/united-states (RealHunt, 2026-11-29)

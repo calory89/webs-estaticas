@@ -33,10 +33,10 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 - [€54,029 · Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, Quebec](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k) · Belleterre, Témiscamingue, Quebec · score 93 · 174 m² · 4 bed
 - [€90,400 · Big family house with sea views over the Strait of Canso](https://realhunt.co/deal/ca-mulgrave-90k-623450) · Mulgrave, Nova Scotia · score 92 · 215 m² · 3 bed
 - [€123,400 · Updated five-bedroom house with a bathroom for every bedroom in Twillingate, Newfoundland](https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k) · Twillingate, Newfoundland · score 90 · 203 m² · 5 bed
+- [€62,901 · Seaside 3-bedroom house with new roof and large shed in Rivière-au-Tonnerre, Quebec](https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k) · Rivière-au-Tonnerre, Minganie-Basse-Côte-Nord · score 88 · 85 m² · 3 bed
 - [€124,000 · Freshly painted three-bedroom house with ocean views in Hillsburn, Nova Scotia](https://realhunt.co/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k) · Hillsburn, Nova Scotia · score 88 · 106 m² · 3 bed
-- [€55,842 · Updated 2-bed house in Bulyea, Saskatchewan](https://realhunt.co/deal/bulyea-55842) · Bulyea, Saskatchewan · score 88 · 62 m² · 2 bed
 
-[All 18 homes in Canada](https://realhunt.co/homes/canada)
+[All 19 homes in Canada](https://realhunt.co/homes/canada)
 
 [Costs, taxes and sources for Canada](https://realhunt.co/costs/canada) · [Buying-cost calculator for Canada](https://realhunt.co/buying-costs/canada) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -67,4 +67,4 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/canada (RealHunt, 2026-11-28)
+Source: https://realhunt.co/guide/canada (RealHunt, 2026-11-29)

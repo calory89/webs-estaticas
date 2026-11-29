@@ -1,8 +1,8 @@
 # Cheap homes in Italy: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 108 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 108 homes is €97,000 (€1,138 per m², from the 90 homes with a known size); the cheapest costs €12,000 and the most expensive €215,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 29 November 2026, RealHunt lists 108 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 108 homes is €97,000 (€1,138 per m², from the 90 homes with a known size); the cheapest costs €12,000 and the most expensive €215,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/italy · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/italy · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://real
 | Taxes and fees to buy | 4–15% of the price (as of 2026) |
 | Can foreigners buy? | Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify). |
 | Yearly property tax | IMU 0.4-1.06% on second homes (on cadastral value). |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -463,7 +463,7 @@ https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-firepla
 
 ### Renovated stone house inside the walls of Gaglietole Castle, Umbria
 
-€125,000 · Gaglietole, Collazzone, Umbria · 125 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
+€118,000 · Gaglietole, Collazzone, Umbria · 125 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
 
 A stone house within the walls of the small medieval castle of Gaglietole, near Collazzone in the hills between Perugia and Todi, recently renovated and described as in excellent condition. About 125 m2: a large living area, an eat-in kitchen with a wood-burning stove, a double and a single bedroom, a study area and two bathrooms, plus an attic reached by a pull-down stair. The bedroom windows look over open hills. A single garage nearby is included. Roughly 1,000 euros per m2 for a move-in home in a historic Umbrian setting, a few minutes from shops and services.
 

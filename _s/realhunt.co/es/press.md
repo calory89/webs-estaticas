@@ -4,17 +4,17 @@ Prensa
 
 RealHunt (realhunt.co) es una web donde los extranjeros encuentran, comprueban y compran vivienda: reúne casas baratas en venta en todo el mundo, cada una revisada por una persona y puntuada de 70 a 98 frente a todas las demás de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original y los compradores no pagan nada. También publica, con permiso para citarlos, las normas de compra, los impuestos y los gastos de 20 países y datos sobre lo que cuestan las casas baratas.
 
-Cifras actualizadas el 28 de noviembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
+Cifras actualizadas el 29 de noviembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt en cifras
 
-- 1.058casas en venta en la web
-- 28países con al menos 3 casas
+- 1.083casas en venta en la web
+- 30países con al menos 3 casas
 - 115.000 €precio de salida mediano
 - 7.400 €la casa más barata hoy
 - 45%de las casas cuesta 100.000 € o menos
 - 70–98rango de notas hoy (escala de 70 a 98)
-- 657casas añadidas en los últimos 30 días
+- 682casas añadidas en los últimos 30 días
 - 62portales y agencias de los que salen las casas
 - 280respuestas a «¿puedo comprar allí?» (14 nacionalidades, 20 países)
 
@@ -27,14 +27,14 @@ Calculadas con las casas de la web cada vez que se actualiza. Precios de salida 
 - [Gastos de compra de una vivienda por país: impuestos y gastos además del precio (2026)](https://realhunt.co/es/research/buying-costs-by-country). Del 0,6–1,1% en Georgia al 12–22% en el norte de Chipre.
 - [Dónde puede y dónde no puede comprar casa un extranjero: las normas de 20 países (2026)](https://realhunt.co/es/research/where-foreigners-can-buy). Libre para cualquier nacionalidad en 12 de 20 países; restringido en Canadá, Dinamarca y Suiza.
 - [Las regiones con mejor nota para comprar una casa barata (2026)](https://realhunt.co/es/research/best-scored-regions). Nota mediana más alta: Jutlandia Occidental, Dinamarca (91).
-- [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 72 casas de 50.000 € o menos; la mayoría en Italia (32).
+- [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 75 casas de 50.000 € o menos; la mayoría en Italia (32).
 - [Cuántos años de sueldo neto medio cuesta una casa barata, país por país (2026)](https://realhunt.co/es/research/years-of-salary). 1,5 años de sueldo neto en Alemania, 8 en los Países Bajos.
 - [Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026)](https://realhunt.co/es/research/flood-indicator). El 9 % de 585 casas está marcado como medio o alto; 13, como alto.
-- [Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)](https://realhunt.co/es/research/price-by-airport-distance). 1.324 €/m² a menos de 30 km de un aeropuerto, 1.106 €/m² entre 30 y 60 km.
+- [Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)](https://realhunt.co/es/research/price-by-airport-distance). 1.278 €/m² a menos de 30 km de un aeropuerto, 1.104 €/m² entre 30 y 60 km.
 - [Precio por m² de la obra nueva en Bali, Phuket, Koh Samui, Tulum y Batumi (2026)](https://realhunt.co/es/research/new-build-prices). De 1.366 €/m² en Batumi a 3.661 €/m² en Phuket.
-- [Las casas más baratas por metro cuadrado de Europa (2026)](https://realhunt.co/es/research/cheapest-per-sqm-europe). La más baja de Europa: 146 €/m² en Bjurholm, Västerbotten, Suecia; mediana más baja: Finlandia, 400 €/m².
-- [Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026)](https://realhunt.co/es/research/sea-homes-under-100000). 85 casas junto al mar de 100.000 € o menos; la mayoría en Dinamarca (16).
-- [Casas nuevas en RealHunt en noviembre de 2026, por país](https://realhunt.co/es/research/new-homes-this-month). 652 casas añadidas en noviembre de 2026; la mayoría en Francia (287).
+- [Las casas más baratas por metro cuadrado de Europa (2026)](https://realhunt.co/es/research/cheapest-per-sqm-europe). La más baja de Europa: 146 €/m² en Bjurholm, Västerbotten, Suecia; mediana más baja: Finlandia, 516 €/m².
+- [Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026)](https://realhunt.co/es/research/sea-homes-under-100000). 86 casas junto al mar de 100.000 € o menos; la mayoría en Dinamarca (16).
+- [Casas nuevas en RealHunt en noviembre de 2026, por país](https://realhunt.co/es/research/new-homes-this-month). 677 casas añadidas en noviembre de 2026; la mayoría en Francia (288).
 
 Cada página tiene su gráfico, tabla, CSV, método y una cita lista para copiar. ¿Necesitas otro corte (un país, un tramo de precio, un mes)? Pídelo en carlos@equinoxinvestmentgroup.com.
 
@@ -69,4 +69,4 @@ Prensa, peticiones de datos y entrevistas: carlos@equinoxinvestmentgroup.com. Re
 Escribir al contacto de prensa[Todos los datos](https://realhunt.co/es/research)[Insignias y widgets](https://realhunt.co/es/embed)
 
 ---
-Fuente: https://realhunt.co/es/press (RealHunt, 2026-11-28)
+Fuente: https://realhunt.co/es/press (RealHunt, 2026-11-29)

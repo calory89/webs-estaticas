@@ -4,7 +4,7 @@ How RealHunt works
 
 RealHunt never invents urgency, reviews, returns or numbers, never sells a place in a list, never charges buyers and never publishes a phone number. The build of the site checks every page for false urgency, promised returns, phone numbers and review markup, and reports what it finds.
 
-Updated 28 November 2026
+Updated 29 November 2026
 
 ### No false urgency
 
@@ -40,7 +40,7 @@ Prices and counts come from the homes on the site; rules, taxes and costs from t
 
 ### No inflated numbers
 
-We say how many homes there are: 1,058 today. Not "thousands".
+We say how many homes there are: 1,083 today. Not "thousands".
 
 ### No photos passed off as ours
 
@@ -59,4 +59,4 @@ Seen one of these on RealHunt? Tell us at carlos@equinoxinvestmentgroup.com and 
 - [Editorial policy](https://realhunt.co/editorial-policy)
 
 ---
-Source: https://realhunt.co/what-we-never-do (RealHunt, 2026-11-28)
+Source: https://realhunt.co/what-we-never-do (RealHunt, 2026-11-29)

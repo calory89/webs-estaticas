@@ -1,24 +1,24 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 171 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 171 homes is €125,000 (€1,232 per m², from the 168 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 29 November 2026, RealHunt lists 172 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 172 homes is €125,000 (€1,231 per m², from the 169 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/spain · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/spain · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 171 |
+| Homes on RealHunt | 172 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,232 (168 homes with a known size) |
+| Median price per m² | €1,231 (169 homes with a known size) |
 | Median size | 96 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 7.5–14% of the price (as of 2026) |
 | Can foreigners buy? | Yes, no restrictions at present; the government has proposed a 100% tax on (or ban for) non-EU non-resident buyers, not enacted. |
 | Yearly property tax | IBI 0.4-1.1% of cadastral value (municipal), plus imputed income tax on unlet homes. |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 171 homes, best score first
+## The 172 homes, best score first
 
 ### Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón
 
@@ -463,6 +463,14 @@ https://realhunt.co/deal/es-cehegin-79k-37859
 This fully renovated house combines traditional local architecture with modern finishes. It has four bedrooms, one bathroom, bright living areas and a fully equipped independent kitchen. Outdoor and extra features include a private balcony, 958 sq ft of land, air conditioning, individual climate control and fiber-optic internet. The home is in a quiet village with restaurants, a school, a pharmacy and supermarkets, minutes from Guadix and less than an hour from Granada. Asking €115,000, about €646/m².
 
 https://realhunt.co/deal/es-villanueva-de-las-torres-renovated-house-balcony-air-conditioning-115k
+
+### Renovated 3-bedroom house with patio and garage in Ayoó de Vidriales, Zamora
+
+€120,000 · Ayoó de Vidriales, Zamora · 169 m² · 3 bedrooms · RealHunt score 86 · added 2026-11-29
+
+The house has been completely renovated, with new walls, floors, windows and doors. It is furnished, includes a fully equipped kitchen, and is ready to move in. The 169 square metre home has three bedrooms, an office, two bathrooms (one with a shower and one with a bathtub), two pantries and a boiler room. Heating is by oil. A large private rear patio offers space for dining, relaxing and barbecues, and a garage is included. The house sits on a quiet residential street with all services nearby, in Ayoó de Vidriales, Zamora. Asking €120,000, about €710/m².
+
+https://realhunt.co/deal/es-ayoo-de-vidriales-renovated-village-house-120k
 
 ### Renovated stone house with patio and garage in Congosta de Vidriales, Zamora
 

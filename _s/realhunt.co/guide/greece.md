@@ -32,11 +32,11 @@ Tax on rental income: Non-residents pay Greek tax on Greek rental income at 15% 
 - [€85,000 · House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia](https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k) · Sperchogeia, Messenia, Peloponnese · score 96 · 200 m² · 3 bed
 - [€109,000 · Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Messinia · score 93 · 116 m² · 3 bed
 - [€85,000 · Renovated 3-bedroom house with mountain views and roof terrace in Katsidoni, Crete](https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Crete · score 93 · 96 m² · 3 bed
+- [€85,000 · Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi](https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k) · Katsidoni, Lasithi · score 92 · 96 m² · 3 bed
+- [€80,000 · Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k) · Mikropoli, Drama · score 92 · 148 m² · 3 bed
 - [€92,000 · 2-bedroom house with sea views and terrace in Agios Stefanos, Crete](https://realhunt.co/deal/gr-agios-stefanos-sea-view-terrace-fireplace-house-92k) · Agios Stefanos, Crete · score 92 · 130 m² · 2 bed
-- [€80,000 · Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k) · Mikropoli, Drama · score 92 · 148 m² · 3 bed
-- [€130,000 · In good condition 3-bedroom maisonette with mountain views and fireplace in Archanes, Crete](https://realhunt.co/deal/gr-archanes-mountain-views-maisonette-fireplace-130k) · Archanes, Crete · score 92 · 190 m² · 3 bed
 
-[All 66 homes in Greece](https://realhunt.co/homes/greece)
+[All 69 homes in Greece](https://realhunt.co/homes/greece)
 
 [Costs, taxes and sources for Greece](https://realhunt.co/costs/greece) · [Buying-cost calculator for Greece](https://realhunt.co/buying-costs/greece) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -62,4 +62,4 @@ Tax on rental income: Non-residents pay Greek tax on Greek rental income at 15% 
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/greece (RealHunt, 2026-11-28)
+Source: https://realhunt.co/guide/greece (RealHunt, 2026-11-29)

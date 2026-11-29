@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: No residentes: UE/EEE 19% sobre el ren
 - [91.000 € · Casa de 4 dormitorios con terraza en Alozaina](https://realhunt.co/es/deal/es-alozaina-91k-40320) · Alozaina, Málaga, España · nota 92 · 175 m² · 4 dorm.
 - [150.000 € · Casa de pueblo con terraza llena de plantas frente al castillo de Castalla, con garaje](https://realhunt.co/es/deal/es-castalla-150k-388079) · Castalla, Alicante · nota 91 · 165 m² · 3 dorm.
 
-[Las 171 casas en España](https://realhunt.co/es/homes/spain)
+[Las 172 casas en España](https://realhunt.co/es/homes/spain)
 
 [Gastos, impuestos y fuentes de España](https://realhunt.co/es/costs/spain) · [Calculadora de gastos de compra para España](https://realhunt.co/es/buying-costs/spain) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -62,4 +62,4 @@ Impuesto sobre los ingresos por alquiler: No residentes: UE/EEE 19% sobre el ren
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/spain (RealHunt, 2026-11-28)
+Fuente: https://realhunt.co/es/guide/spain (RealHunt, 2026-11-29)

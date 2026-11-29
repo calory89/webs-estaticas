@@ -2,9 +2,9 @@
 
 Entre las 53 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en West Jutland, Dinamarca (91, precio mediano de 89.100 €); Funen, Dinamarca (90, precio mediano de 79.800 €); Valencia, España (89, precio mediano de 145.000 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 28 de noviembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 29 de noviembre de 2026.
 
-Actualizado el 28 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -39,8 +39,8 @@ Actualizado el 28 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Sinaloa | México | 5 | 84 | 86 | 97.100 € | 1.391 € |
 | Alicante | España | 33 | 83 | 91 | 149.000 € | 1.865 € |
 | Deux-Sèvres | Francia | 10 | 83 | 88 | 130.800 € | 988 € |
+| Allier | Francia | 9 | 83 | 88 | 119.000 € | 1.019 € |
 | Alentejo | Portugal | 8 | 83 | 84 | 155.000 € | 1.274 € |
-| Allier | Francia | 8 | 83 | 88 | 129.000 € | 1.048 € |
 | Fuerteventura | España | 6 | 83 | 85 | 185.000 € | 3.051 € |
 | Limousin | Francia | 6 | 83 | 91 | 99.000 € | 1.125 € |
 | Charente | Francia | 31 | 82 | 91 | 123.735 € | 1.050 € |
@@ -55,7 +55,7 @@ Actualizado el 28 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Tuscany | Italia | 23 | 81 | 89 | 140.000 € | 1.252 € |
 | Brittany | Francia | 14 | 81 | 88 | 129.000 € | 1.200 € |
 | Chemnitz | Alemania | 12 | 81 | 87 | 55.000 € | 976 € |
-| Umbria | Italia | 11 | 81 | 89 | 125.000 € | 1.193 € |
+| Umbria | Italia | 11 | 81 | 89 | 118.000 € | 1.193 € |
 | Tenerife | España | 9 | 81 | 84 | 196.000 € | 2.873 € |
 | Sardinia | Italia | 8 | 81 | 84 | 155.000 € | 1.490 € |
 | Lazio | Italia | 7 | 81 | 89 | 20.000 € | 520 € |
@@ -69,7 +69,7 @@ Actualizado el 28 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.058 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.083 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

@@ -2,9 +2,9 @@
 
 Among the 53 regions with at least 5 homes on RealHunt, the highest median score is in West Jutland, Denmark (91, median price €89,100); Funen, Denmark (90, median price €79,800); Valencia, Spain (89, median price €145,000).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 28 November 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 29 November 2026.
 
-Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -39,8 +39,8 @@ Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Sinaloa | Mexico | 5 | 84 | 86 | €97,100 | €1,391 |
 | Alicante | Spain | 33 | 83 | 91 | €149,000 | €1,865 |
 | Deux-Sèvres | France | 10 | 83 | 88 | €130,800 | €988 |
+| Allier | France | 9 | 83 | 88 | €119,000 | €1,019 |
 | Alentejo | Portugal | 8 | 83 | 84 | €155,000 | €1,274 |
-| Allier | France | 8 | 83 | 88 | €129,000 | €1,048 |
 | Fuerteventura | Spain | 6 | 83 | 85 | €185,000 | €3,051 |
 | Limousin | France | 6 | 83 | 91 | €99,000 | €1,125 |
 | Charente | France | 31 | 82 | 91 | €123,735 | €1,050 |
@@ -55,7 +55,7 @@ Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Tuscany | Italy | 23 | 81 | 89 | €140,000 | €1,252 |
 | Brittany | France | 14 | 81 | 88 | €129,000 | €1,200 |
 | Chemnitz | Germany | 12 | 81 | 87 | €55,000 | €976 |
-| Umbria | Italy | 11 | 81 | 89 | €125,000 | €1,193 |
+| Umbria | Italy | 11 | 81 | 89 | €118,000 | €1,193 |
 | Tenerife | Spain | 9 | 81 | 84 | €196,000 | €2,873 |
 | Sardinia | Italy | 8 | 81 | 84 | €155,000 | €1,490 |
 | Lazio | Italy | 7 | 81 | 89 | €20,000 | €520 |
@@ -69,7 +69,7 @@ Updated 28 November 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,058 chosen listings (45% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,083 chosen listings (45% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

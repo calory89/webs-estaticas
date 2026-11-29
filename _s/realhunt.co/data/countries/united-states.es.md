@@ -1,24 +1,24 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 64 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 64 casas es de 214.100 € (1.556 € por m², calculado con las 64 casas de superficie conocida); la más barata cuesta 65.428 € y la más cara, 447.600 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 29 de noviembre de 2026, RealHunt publica 66 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 66 casas es de 213.600 € (1.546 € por m², calculado con las 66 casas de superficie conocida); la más barata cuesta 65.428 € y la más cara, 447.600 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 64 |
-| Precio de salida mediano | 214.100 € |
-| Precio mediano por m² | 1.556 € (64 casas de superficie conocida) |
+| Casas en RealHunt | 66 |
+| Precio de salida mediano | 213.600 € |
+| Precio mediano por m² | 1.546 € (66 casas de superficie conocida) |
 | Superficie mediana | 122 m² |
 | La más barata y la más cara | 65.428 € · 447.600 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay una prohibición federal sobre que extranjeros compren viviendas, pero unos 30 estados han añadido algunos límites, y Texas y Florida restringen a compradores de ciertos países como China. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad se fija localmente y en 2024 fue de media alrededor del 1,22% del valor en la mayor ciudad de cada estado, desde el 0,30% en Honolulu hasta el 3,02% en Detroit. |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 64 casas, de mejor a peor nota
+## Las 66 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -122,6 +122,14 @@ Entra en el encanto de la histórica Savage House, una casa victoriana preciosa 
 
 https://realhunt.co/es/deal/us-north-carolina-victorian-170k
 
+### Casa de 2 dormitorios lista para entrar con suelos de madera y garaje en Evansville, Indiana
+
+144.635 € · Evansville, Indiana · 108 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-11-29
+
+Esta casa lista para entrar a vivir se encuentra en una calle sin salida tranquila, con 2 dormitorios y 1 baño en 108 m2. Grandes ventanas iluminan las áreas de estar de concepto abierto, y los suelos de madera continúan en los dormitorios. El dormitorio principal, en el nivel principal, tiene dos armarios, y la sala cuenta con un área de escritorio integrada, apta para un espacio de trabajo o una estación de juegos. La cocina incluye electrodomésticos de acero inoxidable y un aparador con cajones, y la casa tiene un sótano completo, un garaje adjunto, un cobertizo y un camino de entrada ampliado. El lote sobredimensionado incluye un patio trasero amplio, y un porche delantero cubierto da a la calle. Precio €144.635, unos €1.339/m².
+
+https://realhunt.co/es/deal/us-evansville-quiet-cul-de-sac-house-145k
+
 ### Casa de 1886 actualizada con jardín vallado y garaje de gran tamaño en La Crosse, Wisconsin
 
 195.800 € · La Crosse, Wisconsin · 142 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-20
@@ -161,6 +169,14 @@ https://realhunt.co/es/deal/us-freeport-83k-605154
 116 m² (1.248 pies cuadrados), 3 dormitorios, 2 baños, construida en 1938. Precio: 98.500 $. El anuncio menciona: terraza de madera grande, cocina amplia actualizada, armarios de sobra, baño completo compartido.
 
 https://realhunt.co/es/deal/clairton-85929
+
+### Casa de 3 dormitorios actualizada con garaje y terraza en Oelwein, Iowa
+
+137.503 € · Oelwein, Iowa · 109 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
+
+La vivienda ha sido actualizada y se encuentra en un vecindario tranquilo. Ofrece 3 dormitorios y 2 baños en 109 m2 con una distribución de planta dividida. La casa tiene suelos de madera noble, y la amplia cocina de comedor incluye electrodomésticos. El nivel inferior puede utilizarse como un cuarto dormitorio adicional o como sala familiar extra. Una gran terraza trasera da al patio trasero, y la propiedad incluye un garaje adjunto para 1 coche y un techo más reciente. Precio €137.503, unos €1.261/m².
+
+https://realhunt.co/es/deal/us-oelwein-updated-split-level-house-138k
 
 ### Cabaña completamente restaurada de los años 40 con porche frontal profundo en esquina en Hot Springs
 

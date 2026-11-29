@@ -1,24 +1,24 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 32 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 32 homes is €75,170 (€1,139 per m², from the 32 homes with a known size); the cheapest costs €49,707 and the most expensive €90,600. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 29 November 2026, RealHunt lists 33 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 33 homes is €75,170 (€1,123 per m², from the 33 homes with a known size); the cheapest costs €49,707 and the most expensive €147,509. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/poland · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/poland · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 32 |
+| Homes on RealHunt | 33 |
 | Median asking price | €75,170 |
-| Median price per m² | €1,139 (32 homes with a known size) |
+| Median price per m² | €1,123 (33 homes with a known size) |
 | Median size | 63 m² |
-| Cheapest and most expensive | €49,707 · €90,600 |
+| Cheapest and most expensive | €49,707 · €147,509 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
 | Yearly property tax | Owners pay a local property tax (podatek od nieruchomości) set by the commune, capped in 2026 at PLN 1.25 per m² of usable floor space for flats and houses. |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 32 homes, best score first
+## The 33 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -118,6 +118,14 @@ https://realhunt.co/deal/pl-walbrzych-73k-831228
 60.6 m² on the 4th floor of an insulated block on Ogrodowa street: a living room with a balcony, three rooms, a separate kitchen, a bathroom with a bath, a separate WC and a 5 m² cellar. Dual-aspect and bright; the finishes are older but in working order. Asking 245,000 zł (about €55,978). At about €924/m² it is roughly 27% below the median asking price for flats in Bielsk Podlaski (5,521 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-bielsk-podlaski-56k-483418
+
+### Renovated 4-bedroom house with garden and fireplace in Stary Sącz, Nowy Sącz County
+
+€147,509 · Stary Sącz, Nowy Sącz County · 148 m² · 4 bedrooms · RealHunt score 88 · added 2026-11-29
+
+This detached two-storey house was built in 1975 and extensively renovated in 1997-2000, with PVC windows, new exterior doors, a replaced roof and renovated bathrooms. It offers 148 m² of usable floor area with four fully furnished bedrooms on the first floor, one with a walk-in wardrobe, and two bathrooms. The ground floor includes a living room with a stylish fireplace, a fitted kitchen with appliances, and a dining room with access to the veranda. The full basement holds a garage, a summer kitchen, utility rooms and a boiler room, and the house is connected to mains gas central heating, water, sewerage, electricity and fibre-optic internet. The fenced 1,564 m² plot has a landscaped garden, a paved driveway and two cadastral plots. The property is about 3.5 km from Nowy Sącz, 40 km from Szczawnica and roughly 100 metres from the river and green spaces. Asking €147,509, about €997/m².
+
+https://realhunt.co/deal/pl-stary-sacz-renovated-house-garden-148k
 
 ### Four-room flat with a balcony in an insulated block in Bielsk Podlaski
 

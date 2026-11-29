@@ -1,24 +1,24 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 28 November 2026, RealHunt lists 66 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 66 homes is €135,000 (€1,400 per m², from the 65 homes with a known size); the cheapest costs €68,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 29 November 2026, RealHunt lists 69 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 69 homes is €130,000 (€1,397 per m², from the 68 homes with a known size); the cheapest costs €68,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/greece · Updated 28 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/greece · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 66 |
-| Median asking price | €135,000 |
-| Median price per m² | €1,400 (65 homes with a known size) |
-| Median size | 90 m² |
+| Homes on RealHunt | 69 |
+| Median asking price | €130,000 |
+| Median price per m² | €1,397 (68 homes with a known size) |
+| Median size | 93 m² |
 | Cheapest and most expensive | €68,000 · €210,000 |
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 5.5–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Buyers from outside the EU and EFTA need a permit to buy in designated border areas (parts of northern Greece and eastern Aegean islands such as the Dodecanese and Rhodes). The government has announced a 15% transfer tax for non-EU buyers of homes from 1 January 2027, not yet final in September 2026. |
 | Yearly property tax | Owners on 1 January pay the unified property tax (ENFIA), calculated per property from its location, size, age and official zone value, with an extra charge if total Greek property exceeds €500,000. |
-| Date of these figures | 28 November 2026 |
+| Date of these figures | 29 November 2026 |
 
 ## Costs and taxes
 
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/greece
 
-## The 66 homes, best score first
+## The 69 homes, best score first
 
 ### House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia
 
@@ -72,6 +72,14 @@ A 116 m² two-storey house in Vasilitsi, at the southern tip of the Messinian pe
 
 https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k
 
+### Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama
+
+€80,000 · Mikropoli, Drama · 148 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-29
+
+This detached house was built before 1955, fully renovated in 1986, and has been painted. It is arranged over two levels joined by an internal staircase and offers 148 sq.m of space. Inside there are three bedrooms with wardrobes, two living rooms, a kitchen equipped with electrical appliances, one bathroom and a storage room. The bright, dual-aspect property has a fireplace, wooden window frames, wood and tile floors and independent oil-fired heating. It sits on an 830 sq.m plot with a large garden, is fully equipped, and is available immediately. Asking €80,000, about €541/m².
+
+https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k
+
 ### Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama
 
 €80,000 · Mikropoli, Drama · 148 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-28
@@ -79,6 +87,14 @@ https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k
 This fully renovated detached house dates from before 1955 and is arranged over two levels connected by an internal staircase. It has three bedrooms with wardrobes, two living rooms, a fitted kitchen with electrical appliances, and one bathroom. Outdoor and extra features include a large garden, a fireplace, a storage room, and an 830 sq.m. plot. The property has independent oil-fired heating. It is available immediately. Asking €80,000, about €541/m².
 
 https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
+
+### Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi
+
+€85,000 · Katsidoni, Lasithi · 96 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-29
+
+This traditional house has been renovated and is fully furnished, with 96 m2 of living space over two levels. It has 3 bedrooms and 1 bathroom. The ground floor has an open plan living area with a kitchen, a bathroom and a bedroom, and an internal wooden staircase leads to the second floor, which has a living area and two bedrooms with mountain views. A courtyard of about 15 m2 has metal steps up to a roof terrace with mountain views, and the plot measures 70 m2. The property has solar panels and a TV antenna, and it is 12 km from the sea, with mountain and village views. Asking €85,000, about €885/m².
+
+https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k
 
 ### 2-bedroom house with sea views and terrace in Agios Stefanos, Crete
 
@@ -151,6 +167,14 @@ https://realhunt.co/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k
 This is a traditional stone house in Achladia, with a living area of about 95 m2. It has three bedrooms, one of which has a separate entrance, and one bathroom. The living area has a fireplace, and a courtyard leads to a roof terrace with views of the sea and mountains. The house stands on a plot of 114 m2. Solar panels and central heating are fitted, the sea is 8 km away, and all services are connected. Asking €86,000, about €905/m².
 
 https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
+
+### Renovated 3-bedroom house with sea views and roof terrace in Vasilitsi, Messenia
+
+€109,000 · Vasilitsi, Messenia · 116 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-29
+
+This two-storey house has 116 sq.m. of living space on a 77 sq.m. plot. It was built in 1980 and renovated in 2005, and it has 3 bedrooms, 2 kitchens, 2 living rooms and 2 bathrooms. A 12 sq.m. covered veranda sits on the upper floor, and a roof terrace offers views of the sea and the mountains. The interior has tiled and wooden flooring, air conditioning, double-glazed windows and electrical appliances. The property is reached by an asphalt road and lies 2.8 km from Memi Beach and 3.2 km from Ammoudi Beach. Asking €109,000, about €940/m².
+
+https://realhunt.co/deal/gr-vasilitsi-renovated-house-sea-views-109k
 
 ### Traditional 3-bedroom two-storey house with sea views in Tourloti, Crete
 

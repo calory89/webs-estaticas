@@ -4,13 +4,14 @@ Trust
 
 When we find that something we published was wrong or out of date, we change the page and its date, and we write the change here. This page lists the price changes of homes, the changes to the method and the corrections reported to us.
 
-Updated 28 November 2026
+Updated 29 November 2026
 
 ### Prices changed to match the advert
 
-The asking price on RealHunt changed for these homes: the nightly check read a new price in the original advert on two different days, or a person corrected it. Newest first (13).
+The asking price on RealHunt changed for these homes: the nightly check read a new price in the original advert on two different days, or a person corrected it. Newest first (14).
 
 Date | Home | Before | After
+29 November 2026 | [Renovated stone house inside the walls of Gaglietole Castle, Umbria](https://realhunt.co/deal/it-umbria-collazzone-castle-stone-house-125k) | €125,000 | €118,000
 19 November 2026 | [The historic Savage House: a white Victorian with a gingerbread porch](https://realhunt.co/deal/us-north-carolina-victorian-170k) | €151,000 | €153,900
 19 November 2026 | [Well-kept A-frame on 2.5 acres in Michigan's Upper Peninsula](https://realhunt.co/deal/us-michigan-a-frame-2-5-acres-160k) | €142,200 | €173,100
 19 November 2026 | [Riverfront house on French Island with views of the Penobscot](https://realhunt.co/deal/us-maine-old-town-riverfront-185k) | €164,400 | €159,400
@@ -52,4 +53,4 @@ Write to carlos@equinoxinvestmentgroup.com with the page and what is wrong. For 
 - [Editorial policy](https://realhunt.co/editorial-policy)
 
 ---
-Source: https://realhunt.co/corrections (RealHunt, 2026-11-28)
+Source: https://realhunt.co/corrections (RealHunt, 2026-11-29)

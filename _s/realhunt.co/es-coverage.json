@@ -1,8 +1,8 @@
 {
- "noindex_copies": 20,
+ "noindex_copies": 18,
  "written_by_hand": {
-  "pages": 1172,
-  "words": 1979297,
+  "pages": 1197,
+  "words": 2021657,
   "english": 104,
   "failed": [
    {
@@ -72,7 +72,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-outarville-period-house-garden-cellar-150k",
     "english": 4,
-    "words": 1800,
+    "words": 1811,
     "hits": [
      "France",
      "France",
@@ -83,40 +83,8 @@
    {
     "url": "https://realhunt.co/es/deal/fr-saint-clementin-character-village-house-walled-garden-131k",
     "english": 4,
-    "words": 1849,
+    "words": 1860,
     "hits": [
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-champagne-mouton-country-house-barn-garden-terrace-130k",
-    "english": 6,
-    "words": 1988,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-outarville-stone-house-land-open-plan-130k",
-    "english": 13,
-    "words": 1801,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
      "France",
      "France",
      "France",
@@ -132,9 +100,17 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/fr-esperaza-three-storey-terrace-garden-views-130k",
+    "url": "https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k",
+    "english": 1,
+    "words": 1774,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/fr-champagne-mouton-country-house-barn-garden-terrace-130k",
     "english": 6,
-    "words": 1860,
+    "words": 1999,
     "hits": [
      "France",
      "France",
@@ -145,18 +121,16 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k",
-    "english": 1,
-    "words": 1774,
+    "url": "https://realhunt.co/es/deal/fr-outarville-stone-house-land-open-plan-130k",
+    "english": 13,
+    "words": 1812,
     "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-ladignac-le-long-renovated-house-wood-stove-land-130k",
-    "english": 6,
-    "words": 1916,
-    "hits": [
+     "France",
+     "France",
+     "France",
+     "France",
+     "France",
+     "France",
      "France",
      "France",
      "France",
@@ -179,6 +153,32 @@
     "words": 1893,
     "hits": [
      "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/fr-esperaza-three-storey-terrace-garden-views-130k",
+    "english": 6,
+    "words": 1871,
+    "hits": [
+     "France",
+     "France",
+     "France",
+     "France",
+     "France",
+     "France"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/fr-ladignac-le-long-renovated-house-wood-stove-land-130k",
+    "english": 6,
+    "words": 1927,
+    "hits": [
+     "France",
+     "France",
+     "France",
+     "France",
+     "France",
+     "France"
     ]
    },
    {
@@ -320,7 +320,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-merry-sec-renovated-house-terraces-garden-views-130k",
     "english": 6,
-    "words": 1927,
+    "words": 1938,
     "hits": [
      "France",
      "France",
@@ -333,7 +333,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-mezin-stone-house-courtyard-garden-130k",
     "english": 6,
-    "words": 1889,
+    "words": 1900,
     "hits": [
      "France",
      "France",
@@ -346,7 +346,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-coussey-ready-village-house-garden-129k",
     "english": 4,
-    "words": 1881,
+    "words": 1892,
     "hits": [
      "France",
      "France",
@@ -357,7 +357,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-porte-du-quercy-stone-character-house-terrace-garage-130k",
     "english": 2,
-    "words": 1778,
+    "words": 1789,
     "hits": [
      "France",
      "France"
@@ -366,7 +366,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-martinvelle-stone-house-garden-cellar-129k",
     "english": 4,
-    "words": 1902,
+    "words": 1913,
     "hits": [
      "France",
      "France",
@@ -377,7 +377,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-gannay-sur-loire-character-house-garden-garage-129k",
     "english": 4,
-    "words": 1866,
+    "words": 1881,
     "hits": [
      "France",
      "France",
@@ -388,7 +388,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-chalvraines-stone-house-hangar-garden-cellar-130k",
     "english": 2,
-    "words": 1877,
+    "words": 1888,
     "hits": [
      "France",
      "France"
@@ -427,35 +427,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1419,
+ "twins": 1461,
  "groups": {
   "homes": {
-   "pages": 1058,
-   "twins": 1058,
+   "pages": 1083,
+   "twins": 1083,
    "words": 0,
    "english": 0,
-   "by_hand": 1058,
+   "by_hand": 1083,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 868,
-   "twins": 866,
-   "words": 2090109,
+   "pages": 910,
+   "twins": 908,
+   "words": 2156146,
    "english": 6,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3078,
+   "words": 3070,
    "english": 418,
    "by_hand": 2,
-   "spanish_pct": 86.42
+   "spanish_pct": 86.38
   },
   "content": {
    "pages": 593,
    "twins": 591,
-   "words": 462772,
+   "words": 462845,
    "english": 33,
    "by_hand": 44,
    "spanish_pct": 99.99
@@ -473,7 +473,7 @@
   {
    "url": "https://realhunt.co/homes/france/page/10",
    "english": 4,
-   "words": 2215,
+   "words": 2235,
    "hits": [
     "France",
     "France",
@@ -484,7 +484,7 @@
   {
    "url": "https://realhunt.co/cheap-houses/stone-houses-in-france",
    "english": 2,
-   "words": 4813,
+   "words": 4832,
    "hits": [
     "France",
     "France"

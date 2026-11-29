@@ -1,23 +1,23 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 3 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 3 casas es de 140.000 € (1.123 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 105.000 € y la más cara, 229.000 €. Con 3 casas la muestra es pequeña, así que la mediana de Eslovenia es solo orientativa.
+A 29 de noviembre de 2026, RealHunt publica 5 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 5 casas es de 140.000 € (1.048 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 105.000 € y la más cara, 229.000 €. Con 5 casas la muestra es pequeña, así que la mediana de Eslovenia es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
+| Casas en RealHunt | 5 (muestra pequeña) |
 | Precio de salida mediano | 140.000 € |
-| Precio mediano por m² | 1.123 € (3 casas de superficie conocida) |
-| Superficie mediana | 178 m² |
+| Precio mediano por m² | 1.048 € (5 casas de superficie conocida) |
+| Superficie mediana | 143 m² |
 | La más barata y la más cara | 105.000 € · 229.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Nota RealHunt mediana (de 70 a 98) | 89 |
 | ¿Puede comprar un extranjero? | Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados Unidos, el Reino Unido y Canadá), que compran como los eslovenos. Los ciudadanos de los países candidatos a la UE (Macedonia del Norte, Serbia, Montenegro, Albania, Ucrania, Moldavia, Bosnia y Herzegovina y Georgia) necesitan antes una resolución que confirme la reciprocidad, y los de los demás países, como China y Rusia, no pueden comprar, solo heredar cuando hay reciprocidad. |
 | Impuesto anual sobre la vivienda | Quien usa directamente la vivienda, normalmente el propietario, paga una tasa anual por el uso del suelo urbano (nadomestilo za uporabo stavbnega zemljišča, NUSZ), que fija la ordenanza de cada municipio y que la administración tributaria (FURS) liquida una vez al año; los propietarios de casas de vacaciones pagan además el impuesto sobre el patrimonio (davek od premoženja). |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -32,7 +32,7 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 3 casas, de mejor a peor nota
+## Las 5 casas, de mejor a peor nota
 
 ### Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, Pomurje
 
@@ -41,6 +41,22 @@ Fuentes:
 Esta casa independiente bien mantenida, construida en 1989, se asienta en una parcela de 1.015 m² en un entorno tranquilo y montañoso. Ofrece 2 dormitorios, 2 baños, un salón que da a un jardín de invierno acristalado y un sótano con bodega. Entre sus extras hay jardín, balcón, chimenea de leña, garaje con cochera y bodega. Se calienta con radiadores centrales y una caldera de pellets, y se encuentra a unos 12 km de Gornja Radgona y a 8 km de la autovía de Pomurje. Precio 140.000 €, unos 787 €/m².
 
 https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k
+
+### Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, Eslovenia
+
+118.000 € · Podturn, Slovenia · 129 m² · 1 dormitorios · nota RealHunt 90 · añadida el 2026-11-29
+
+Esta casa independiente, construida en 1974, se encuentra en una parcela de 2.111 m² bajo el Boč, con vistas abiertas y privacidad. La vivienda tiene 128,6 m² distribuidos en tres niveles: la planta baja cuenta con salón, cocina con zona de comedor y baño, mientras que el ático ofrece espacio para dormir con acceso a dos balcones. El sótano alberga un garaje de 17,3 m², una bodega de 17,7 m² y habitaciones adicionales, y además hay un anexo, una cocina de verano y varias plazas de aparcamiento. El tejado se reemplazó en 2001, la propiedad está bien mantenida y lista para entrar a vivir, y dispone de electricidad, agua de red y calefacción de gasoil. Una escuela y una tienda están a 1,5 km, Rogaška Slatina y Šmarje pri Jelšah están a 7 km cada una, y el transporte público queda cerca. Precio €118.000, unos €915/m².
+
+https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k
+
+### Casa renovada de 3 dormitorios con jardín y vistas en Lenart, Slovenske gorice
+
+149.900 € · Lenart, Slovenske gorice · 143 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
+
+Esta casa independiente, construida en 1980, tiene la fachada, el tejado, las ventanas de PVC de doble acristalamiento y las instalaciones interiores renovadas en 2010. Tiene una superficie aproximada de 142,70 m² repartidos en tres niveles, con 3 dormitorios y 2 baños, además de un sótano con zona de entrada, sala de calderas y una estancia grande, y un dormitorio en el ático con salón, baño y una terraza grande. La casa se encuentra en una parcela de 1.071 m², con una zona de aparcamiento delante y un jardín con frutales detrás. La terraza ofrece vistas de los alrededores y de las colinas de Slovenske gorice, y una chimenea de leña aporta calor. La calefacción es central, con gasóleo y combustibles sólidos, y cuenta con electricidad, agua, internet y fosa séptica, además de licencia de obra. La casa está a unos 4 km de Lenart y a 17 km de Maribor, con acceso directo desde una carretera asfaltada. Precio €149.900, unos €1.048/m².
+
+https://realhunt.co/es/deal/si-lenart-renovated-detached-house-garden-150k
 
 ### Casa de dos pisos renovada con viña y bodega abovedada cerca de Gornja Radgona
 

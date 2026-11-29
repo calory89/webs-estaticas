@@ -1,24 +1,24 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 28 de noviembre de 2026, RealHunt publica 32 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 32 casas es de 75.170 € (1.139 € por m², calculado con las 32 casas de superficie conocida); la más barata cuesta 49.707 € y la más cara, 90.600 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 29 de noviembre de 2026, RealHunt publica 33 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 33 casas es de 75.170 € (1.123 € por m², calculado con las 33 casas de superficie conocida); la más barata cuesta 49.707 € y la más cara, 147.509 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 28 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 32 |
+| Casas en RealHunt | 33 |
 | Precio de salida mediano | 75.170 € |
-| Precio mediano por m² | 1.139 € (32 casas de superficie conocida) |
+| Precio mediano por m² | 1.123 € (33 casas de superficie conocida) |
 | Superficie mediana | 63 m² |
-| La más barata y la más cara | 49.707 € · 90.600 € |
+| La más barata y la más cara | 49.707 € · 147.509 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto local sobre bienes inmuebles (podatek od nieruchomości) que fija el municipio, con un máximo en 2026 de 1,25 PLN por m² de superficie útil en pisos y casas. |
-| Fecha de estas cifras | 28 de noviembre de 2026 |
+| Fecha de estas cifras | 29 de noviembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 32 casas, de mejor a peor nota
+## Las 33 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -118,6 +118,14 @@ https://realhunt.co/es/deal/pl-walbrzych-73k-831228
 60,6 m² en la 4ª planta de un bloque aislado en la calle Ogrodowa: salón con balcón, tres habitaciones, cocina independiente, baño con bañera, aseo aparte y trastero de 5 m². Doble orientación y luminoso; los acabados son antiguos pero funcionan. Precio 245.000 zł (unos 55.978 €). A unos 924 €/m² está aproximadamente un 27% por debajo de la mediana de pisos en venta en Bielsk Podlaski (5.521 zł/m², muestra de Morizon, octubre de 2026).
 
 https://realhunt.co/es/deal/pl-bielsk-podlaski-56k-483418
+
+### Casa renovada de 4 dormitorios con jardín y chimenea en Stary Sącz, Nowy Sącz County
+
+147.509 € · Stary Sącz, Nowy Sącz County · 148 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-11-29
+
+Esta casa independiente de dos plantas se construyó en 1975 y se renovó ampliamente en 1997-2000, con ventanas de PVC, puertas exteriores nuevas, tejado sustituido y baños renovados. Ofrece 148 m² de superficie útil con cuatro dormitorios totalmente amueblados en la planta superior, uno de ellos con vestidor, y dos baños. La planta baja incluye un salón con una elegante chimenea, una cocina equipada con electrodomésticos y un comedor con acceso a la galería. El sótano completo alberga un garaje, una cocina de verano, cuartos de servicio y una sala de calderas, y la vivienda cuenta con calefacción central de gas, agua, alcantarillado, electricidad e internet por fibra óptica. La parcela vallada de 1.564 m² tiene un jardín ajardinado, un acceso pavimentado y dos parcelas catastrales. La propiedad está a unos 3,5 km de Nowy Sącz, a 40 km de Szczawnica y a unos 100 metros del río y de zonas verdes. Precio €147.509, unos €997/m².
+
+https://realhunt.co/es/deal/pl-stary-sacz-renovated-house-garden-148k
 
 ### Piso de cuatro estancias con balcón en un bloque aislado de Bielsk Podlaski
 

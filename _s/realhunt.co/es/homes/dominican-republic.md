@@ -1,6 +1,6 @@
 Título: Pisos en venta en la República Dominicana (5) · RealHunt
 URL: https://realhunt.co/es/homes/dominican-republic
-Actualizado: 2026-11-28
+Actualizado: 2026-11-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en la República Dominicana
@@ -9,11 +9,11 @@ Lista cambiada por última vez el 18 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 47 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
-- [La más barataNueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 10 días en RealHuntComunidad 127 dólares al mes](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
-- [Más metros por el dinero223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 47 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
+- [Mejor nota223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 48 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
+- [La más barataNueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 11 días en RealHuntComunidad 127 dólares al mes](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
+- [Más metros por el dinero223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 48 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
 
-RealHunt tiene hoy 5 pisos en venta en la República Dominicana, con precios de 150.000 € a 223.600 €. La más barata cuesta 150.000 €: [Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), en Puerto Plata (103 m², 2 dormitorios). El precio mediano es de 201.200 € (2.282 €/m²), frente a 115.000 € (1.113 €/m²) de las 1058 viviendas de RealHunt en 28 países.
+RealHunt tiene hoy 5 pisos en venta en la República Dominicana, con precios de 150.000 € a 223.600 €. La más barata cuesta 150.000 €: [Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), en Puerto Plata (103 m², 2 dormitorios). El precio mediano es de 201.200 € (2.282 €/m²), frente a 115.000 € (1.104 €/m²) de las 1083 viviendas de RealHunt en 30 países.
 
 Viviendas
 5
@@ -40,17 +40,17 @@ Compradores extranjeros
 Compra libre
 
 Datos del
-28 nov 2026
+29 nov 2026
 
 ### Las 5 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Dominican+Republic)
 
-- [Nota 90223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 47 días en RealHuntCuota de comunidad no indicadaApartamento reformado frente al mar en Juan Dolio, en la costa caribeña al este de Santo Domingo, listo para entrar a vivir.](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
-- [Nota 89187.800 €Piso amueblado en primera línea en Juan Dolio con balcón con vistas al marJuan Dolio, San Pedro de Macorís82 m² · 2 dorm. · 2.290 €/m² · 47 días en RealHuntCuota de comunidad no indicadaApartamento de 2023 en primera línea de la playa de Juan Dolio con acceso directo a la playa, amueblado y listo para entrar.](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359)
-- [Nota 88223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 47 días en RealHuntCuota de comunidad no indicadaApartamento de segunda mano, listo para entrar, en primera línea de playa en Juan Dolio: 105 m², 2 dormitorios, 2 baños, salón-comedor, balcón…](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
-- [Nota 87201.200 €Piso amueblado frente al mar en Playa Las Ballenas, Las TerrenasLas Terrenas, Samaná2 dorm. · 47 días en RealHuntCuota de comunidad no indicadaApartamento de 2 dormitorios en Bonita Village con acceso directo a Playa Las Ballenas, una de las mejores playas de Las Terrenas, en la península…](https://realhunt.co/es/deal/dr-las-terrenas-201k-439030)
-- [Nota 84Nueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 10 días en RealHuntComunidad 127 dólares al mesSe pide 165.000 dólares estadounidenses (alrededor de 150.000 €) por un piso de segunda mano de 103 m² en Puerto Plata, en la costa norte, que el…](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
+- [Nota 90223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 48 días en RealHuntCuota de comunidad no indicadaApartamento reformado frente al mar en Juan Dolio, en la costa caribeña al este de Santo Domingo, listo para entrar a vivir.](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
+- [Nota 89187.800 €Piso amueblado en primera línea en Juan Dolio con balcón con vistas al marJuan Dolio, San Pedro de Macorís82 m² · 2 dorm. · 2.290 €/m² · 48 días en RealHuntCuota de comunidad no indicadaApartamento de 2023 en primera línea de la playa de Juan Dolio con acceso directo a la playa, amueblado y listo para entrar.](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359)
+- [Nota 88223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 48 días en RealHuntCuota de comunidad no indicadaApartamento de segunda mano, listo para entrar, en primera línea de playa en Juan Dolio: 105 m², 2 dormitorios, 2 baños, salón-comedor, balcón…](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
+- [Nota 87201.200 €Piso amueblado frente al mar en Playa Las Ballenas, Las TerrenasLas Terrenas, Samaná2 dorm. · 48 días en RealHuntCuota de comunidad no indicadaApartamento de 2 dormitorios en Bonita Village con acceso directo a Playa Las Ballenas, una de las mejores playas de Las Terrenas, en la península…](https://realhunt.co/es/deal/dr-las-terrenas-201k-439030)
+- [Nota 84Nueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 11 días en RealHuntComunidad 127 dólares al mesSe pide 165.000 dólares estadounidenses (alrededor de 150.000 €) por un piso de segunda mano de 103 m² en Puerto Plata, en la costa norte, que el…](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
 
 ### Compara las 5 viviendas, de más barata a más cara
 
@@ -130,7 +130,7 @@ Por región [San Pedro de Macorís 3](https://realhunt.co/es/homes/dominican-rep
 
 Por característica [Con terraza 4](https://realhunt.co/es/cheap-houses/with-a-terrace-in-dominican-republic) [Para entrar a vivir 4](https://realhunt.co/es/cheap-houses/turnkey-in-dominican-republic) [A 500 m del mar 4](https://realhunt.co/es/cheap-houses/near-the-beach-in-dominican-republic)
 
-Por país [Francia 306](https://realhunt.co/es/homes/france) [España 171](https://realhunt.co/es/homes/spain) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 66](https://realhunt.co/es/homes/greece) [Estados Unidos 64](https://realhunt.co/es/homes/united-states) [Dinamarca 46](https://realhunt.co/es/homes/denmark) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 32](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 28](https://realhunt.co/es/homes/portugal) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Canadá 18](https://realhunt.co/es/homes/canada) [Alemania 18](https://realhunt.co/es/homes/germany) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Bulgaria 8](https://realhunt.co/es/homes/bulgaria) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Uruguay 6](https://realhunt.co/es/homes/uruguay) [Chipre 5](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Brasil 3](https://realhunt.co/es/homes/brazil) [Finlandia 3](https://realhunt.co/es/homes/finland) [Eslovenia 3](https://realhunt.co/es/homes/slovenia) [Turquía 3](https://realhunt.co/es/homes/turkey) [Colombia 3](https://realhunt.co/es/homes/colombia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Francia 307](https://realhunt.co/es/homes/france) [España 170](https://realhunt.co/es/homes/spain) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 69](https://realhunt.co/es/homes/greece) [Estados Unidos 66](https://realhunt.co/es/homes/united-states) [Dinamarca 46](https://realhunt.co/es/homes/denmark) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 33](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 28](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Bulgaria 9](https://realhunt.co/es/homes/bulgaria) [Finlandia 9](https://realhunt.co/es/homes/finland) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Uruguay 6](https://realhunt.co/es/homes/uruguay) [Chipre 5](https://realhunt.co/es/homes/cyprus) [Eslovenia 5](https://realhunt.co/es/homes/slovenia) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Panamá 3](https://realhunt.co/es/homes/panama) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Brasil 3](https://realhunt.co/es/homes/brazil) [Colombia 3](https://realhunt.co/es/homes/colombia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 5 de estas 5 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -139,4 +139,4 @@ Estos anuncios proceden de supercasas.com (5). RealHunt no es una inmobiliaria y
 [Avísame por correo de viviendas nuevas en la República Dominicana](https://realhunt.co/es/alerts?country=Dominican%20Republic) · [Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Dominican+Republic#filters) · [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en la República Dominicana](https://realhunt.co/es/sitemap/dominican-republic)
 
 ---
-Fuente: https://realhunt.co/es/homes/dominican-republic (RealHunt, 2026-11-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/dominican-republic (RealHunt, 2026-11-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.
