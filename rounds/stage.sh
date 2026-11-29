@@ -10,3 +10,4 @@ SN_SRC=$D SN_OUT=$D python3 link_pages.py
 cd /home/claude/sn/src/qa_r18/live_fix
 python3 patch_live.py $ST | grep -E "files changed|r2[0-9]|r3[0-9]" 
 python3 patch_live.py $ST | grep "files changed"
+python3 /home/claude/sn/src/tools/finish_sw.py $D

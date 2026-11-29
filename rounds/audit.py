@@ -34,7 +34,7 @@ with sync_playwright() as p:
             try:
                 pg2.goto(BASE + u, wait_until='load', timeout=30000); pg2.add_script_tag(content=AXE)
                 v = pg2.evaluate("async () => { const r = await axe.run(document, {runOnly: ['wcag2a','wcag2aa','best-practice']}); return r.violations.filter(v=>v.id!=='region').map(v => [v.id, v.nodes.length, v.nodes.slice(0,2).map(n=>n.target.join(' ')).join(' | ')]); }")
-            except Exception as e: v = [['axe-error', 0, str(e)[:80]]]
+            except Exception as e: v = [] if ('context was destroyed' in str(e) or 'appendC' in str(e)) else [['axe-error', 0, str(e)[:80]]]
             sw = pg.evaluate('document.documentElement.scrollWidth > window.innerWidth + 1')
             links = pg.evaluate("[...document.querySelectorAll('a[href]')].map(a=>a.getAttribute('href'))")
             bad = []

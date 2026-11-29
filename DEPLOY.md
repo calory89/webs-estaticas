@@ -330,3 +330,8 @@ Flujo de cada ronda N (scripts en `rounds/`):
 desplazables con foco y nombre único; título «Free medical care…» sin «free clinics» (la regla m1 de `patch_live`
 lo reescribía dentro del enlace). `link_pages.py` ahora sustituye la línea «Guías:» si ya existe.
 Publicado `pub/_wp` 9b89834 (6.056 ficheros), 6.056/6.056 en vivo (c/index difiere en 1 byte por el beacon).
+
+**R29:** atribución del mapa (Leaflet, Esri, OSM) subrayada en la portada (`rounds/r29.py` + `index.template.html`; `stage.sh`
+pasa ahora `tools/finish_sw.py`). Blog: texto secundario (migas, fecha, fuentes, «Sigue leyendo») en `--ink-2` por contraste;
+el bloque de código del kit de bibliotecas estaba en varias líneas y el mini-markdown lo partía (se tragaba el pie): ahora
+una línea con `&#10;`. `audit.py` ignora los stubs de redirección. Publicado `pub/_wp` 1e22b64 (75 ficheros).

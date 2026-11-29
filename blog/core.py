@@ -15,9 +15,9 @@ HEAD_SNIP = re.search(r'(<meta http-equiv="Content-Security-Policy".*?</script>)
 CSS = re.search(r'<style>(.*?)</style>', _ref, re.S).group(1)
 SOCIAL_V = re.search(r'social-es\.jpg\?v=([0-9a-f]+)', _ref).group(1)
 EXTRA_CSS = """
-.crumbs{font-size:13.5px;color:var(--ink-3);margin:-14px 0 14px}
-.crumbs a{color:var(--ink-3)}
-.meta{font-size:13.5px;color:var(--ink-3);margin:0 0 26px}
+.crumbs{font-size:13.5px;color:var(--ink-2);margin:-14px 0 14px}
+.crumbs a{color:var(--ink-2)}
+.meta{font-size:13.5px;color:var(--ink-2);margin:0 0 26px}
 .ans{background:var(--brand-soft);border-radius:14px;padding:16px 20px;margin:0 0 26px;color:var(--ink)}
 .ans p{color:var(--ink);margin:0}
 .toc{font-size:15px;margin:0 0 26px}
@@ -25,12 +25,12 @@ EXTRA_CSS = """
 details.faq{border-bottom:1px solid var(--line);padding:12px 0}
 details.faq summary{cursor:pointer;font-weight:650;color:var(--ink)}
 details.faq p{margin:10px 0 0}
-.src{font-size:13.5px;color:var(--ink-3)}
+.src{font-size:13.5px;color:var(--ink-2)}
 .src li{max-width:none}
 .post{list-style:none;padding:0;margin:0 0 20px}
 .post li{padding:12px 0;border-bottom:1px solid var(--line)}
 .post a{font-weight:650;text-decoration:none;font-size:17px}
-.post span{display:block;color:var(--ink-3);font-size:14.5px}
+.post span{display:block;color:var(--ink-2);font-size:14.5px}
 .bar{display:flex;align-items:center;gap:10px;font-size:14px;margin:0 0 6px}
 .bar i{display:block;height:12px;background:var(--brand);border-radius:3px;min-width:2px}
 .bar span{min-width:9.5em;color:var(--ink-2)}

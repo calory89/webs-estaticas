@@ -306,9 +306,7 @@ Hay [un cartel por ciudad](carteles-imprimibles) con QR. Imprímelo en A4 y ponl
 
 ## 2. Pon este texto en vuestra web
 
-<pre><code>¿Necesitas comida, un sitio para dormir, una ducha o un médico gratis?
-SupportNear es un mapa gratuito, sin registro, en 20 idiomas, con los sitios
-de ayuda más cercanos: https://supportnear.com/</code></pre>
+<pre><code>¿Necesitas comida, un sitio para dormir, una ducha o un médico gratis?&#10;SupportNear es un mapa gratuito, sin registro, en 20 idiomas, con los sitios&#10;de ayuda más cercanos: https://supportnear.com/</code></pre>
 
 ## 3. Incrusta el mapa
 
