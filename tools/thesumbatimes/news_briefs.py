@@ -3,13 +3,192 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'culture',
+ 'slug': 'southwest-sumba-adat-communities-draft-bylaw-public-trial-2026',
+ 'date': '2026-11-30',
+ 'time': '06:00',
+ 'dateline': 'KUPANG',
+ 'kind': 'brief',
+ 'top': True,
+ 'slugs': {'es': 'sumba-occidental-daya-borrador-ordenanza-comunidades-adat-prueba-publica-2026',
+           'id': 'ranperda-masyarakat-hukum-adat-sumba-barat-daya-uji-publik-2026'},
+ 'keywords': {'en': ['Southwest Sumba customary communities',
+                     'adat law communities Sumba',
+                     'Kodi Wewewa Loura',
+                     'Sumba regional regulation adat',
+                     'Kemenkum NTT Sumba',
+                     'Sumba customary law recognition'],
+              'es': ['comunidades adat Sumba Occidental Daya',
+                     'derecho consuetudinario Sumba',
+                     'Kodi Wewewa Loura',
+                     'ordenanza regional adat Sumba',
+                     'Kemenkum NTT Sumba',
+                     'reconocimiento comunidades indígenas Sumba'],
+              'id': ['masyarakat hukum adat Sumba Barat Daya',
+                     'Ranperda adat Sumba',
+                     'Kodi Wewewa Loura',
+                     'uji publik Ranperda Sumba Barat Daya',
+                     'Kemenkum NTT Sumba',
+                     'pengakuan masyarakat adat Sumba']},
+ 'en': {'title': 'Southwest Sumba tests a draft bylaw on adat communities',
+        'dek': "The Law Ministry's regional office helped test a draft rule on recognising customary communities in Southwest Sumba, "
+               'including Kodi and Wewewa.',
+        'answer': "The Law Ministry's NTT office took part on Monday 23 November 2026 in a public trial of a Southwest Sumba draft "
+                  'regional regulation on village institutions and customary law communities, ANTARA Kupang reported; the draft has not '
+                  'been adopted.',
+        'keys': ['The draft is an initiative of the Southwest Sumba legislature (DPRD) on village community institutions, village '
+                 'customary institutions and customary law communities.',
+                 'Officials said recognising a customary community needs identification, review and a formal determination so that its '
+                 'existence and rights have legal certainty.',
+                 'Regent Ratu Ngadu Bonu Wulla named the Kodi, Wewewa and Loura areas as the focus of the recognition.',
+                 'The report mentions no land or investment provisions, no list of communities and no date for a vote.'],
+        'visitors': 'Nothing in the report changes access to villages or customs; it concerns how the regency will formally recognise '
+                    'customary communities.',
+        'faq': [['What was tested in Southwest Sumba on 23 November 2026?',
+                 'A public trial of a draft regional regulation (Ranperda) on village community institutions, village customary '
+                 'institutions and customary law communities, according to ANTARA Kupang.'],
+                ['Has the regulation been adopted?',
+                 'No. The report describes a public trial to gather input before further deliberation and gives no vote date.']],
+        'body': "<p>The Law Ministry's regional office in East Nusa Tenggara (NTT) took part on Monday 23 November 2026 in a public trial "
+                'of a draft regional regulation in Southwest Sumba on village community institutions, village customary institutions and '
+                'customary law communities (<em>masyarakat hukum adat</em>), ANTARA Kupang reported the same day. The draft is an '
+                "initiative of the regency legislature (DPRD), not of the regent's office, and it has not been adopted.</p><h2>What "
+                'officials said</h2><p>Silvester Sili Laba, head of the regional office (Kanwil Kemenkum NTT), described the trial as a '
+                'space for dialogue to gather views from stakeholders before the draft goes to further deliberation. He said the rule must '
+                'reflect local values and must not conflict with higher laws.</p><p>Yunus P. S. Bureni, a senior legislative drafter at '
+                'the office, said an assessment in the regency found three points that need clearer rules: how village community '
+                'institutions relate to the village government, whether customary institutions exist and in what form, and how customary '
+                'communities are identified and recognised. He said the provisions on community institutions should follow Home Affairs '
+                'Ministry Regulation No. 18 of 2018, and that recognising a customary community needs identification, review and a formal '
+                'determination so that its existence and rights have legal certainty. According to the report, the draft should also cover '
+                'customary structures, kinship ties, community associations and the rituals and traditions still practised.</p><p>Regent '
+                'Ratu Ngadu Bonu Wulla said the regulation is meant to give a legal basis for recognising, protecting and preserving '
+                'living customary communities, especially in the Kodi, Wewewa and Loura areas. She asked for careful deliberation that '
+                'weighs local social and cultural conditions.</p><h2>What the report does not say</h2><p>The ANTARA report mentions no '
+                'land or investment provisions, no list of communities and no date for a vote, and it does not publish the text of the '
+                'draft. This account rests on a single outlet, and we found no other coverage. For a land question elsewhere on the '
+                'island, see our report on <a href="/en/business/east-sumba-first-customary-land-certificate/">East Sumba\'s customary '
+                'land certificate applications</a>.</p><h2>What it means for visitors, residents and investors</h2><p>Visitors: nothing in '
+                'the report changes access to villages or customs; it concerns how the regency will formally recognise customary '
+                'communities. Residents: if the rule is adopted, village institutions and customary institutions would have a clearer '
+                'legal position, which matters for who speaks for a community. Investors: the report says nothing about land, so do not '
+                'read it as a rule on land tenure; watch the adopted text, and confirm any local land or permit question with the regency '
+                'and the land office directly.</p>'},
+ 'es': {'title': 'Sumba Occidental Daya prueba un borrador sobre comunidades adat',
+        'dek': 'La oficina regional del Ministerio de Derecho ayudó a probar un borrador sobre reconocer comunidades consuetudinarias en '
+               'Sumba Occidental Daya.',
+        'answer': 'La oficina del Ministerio de Derecho en NTT participó el lunes 23 de noviembre de 2026 en una prueba pública de un '
+                  'borrador de ordenanza regional de Sumba Occidental Daya sobre instituciones de aldea y comunidades de derecho '
+                  'consuetudinario, informó ANTARA Kupang; el borrador no está aprobado.',
+        'keys': ['El borrador es una iniciativa del legislativo de Sumba Occidental Daya (DPRD) sobre instituciones comunitarias de aldea, '
+                 'instituciones consuetudinarias y comunidades de derecho consuetudinario.',
+                 'Los responsables dijeron que reconocer una comunidad consuetudinaria exige identificación, revisión y una determinación '
+                 'formal para dar seguridad jurídica a su existencia y sus derechos.',
+                 'La regente Ratu Ngadu Bonu Wulla citó las zonas de Kodi, Wewewa y Loura como foco del reconocimiento.',
+                 'La noticia no menciona disposiciones sobre tierras o inversión, ni una lista de comunidades, ni fecha de votación.'],
+        'visitors': 'Nada en la noticia cambia el acceso a aldeas o costumbres; trata de cómo reconocerá la regencia a las comunidades '
+                    'consuetudinarias.',
+        'faq': [['¿Qué se probó en Sumba Occidental Daya el 23 de noviembre de 2026?',
+                 'Una prueba pública de un borrador de ordenanza regional (Ranperda) sobre instituciones comunitarias de aldea, '
+                 'instituciones consuetudinarias y comunidades de derecho consuetudinario, según ANTARA Kupang.'],
+                ['¿Está aprobada la ordenanza?',
+                 'No. La noticia describe una prueba pública para recoger opiniones antes de seguir deliberando y no da fecha de '
+                 'votación.']],
+        'body': '<p>La oficina regional del Ministerio de Derecho en Nusa Tenggara Oriental (NTT) participó el lunes 23 de noviembre de '
+                '2026 en una prueba pública de un borrador de ordenanza regional de Sumba Occidental Daya sobre instituciones comunitarias '
+                'de aldea, instituciones consuetudinarias de aldea y comunidades de derecho consuetudinario (<em>masyarakat hukum '
+                'adat</em>), informó ANTARA Kupang ese mismo día. El borrador es una iniciativa del legislativo de la regencia (DPRD), no '
+                'de la regente, y no está aprobado.</p><h2>Qué dijeron los responsables</h2><p>Silvester Sili Laba, jefe de la oficina '
+                'regional (Kanwil Kemenkum NTT), describió la prueba como un espacio de diálogo para recoger opiniones de los actores '
+                'antes de que el borrador siga su deliberación. Dijo que la norma debe reflejar los valores locales y no contradecir leyes '
+                'superiores.</p><p>Yunus P. S. Bureni, redactor legislativo sénior de la oficina, explicó que una evaluación en la '
+                'regencia detectó tres puntos que necesitan reglas más claras: cómo se relacionan las instituciones comunitarias de aldea '
+                'con el gobierno de la aldea, si existen instituciones consuetudinarias y de qué forma, y cómo se identifica y reconoce a '
+                'las comunidades consuetudinarias. Dijo que las disposiciones sobre instituciones comunitarias deben seguir el Reglamento '
+                'del Ministerio del Interior n.º 18 de 2018, y que reconocer una comunidad consuetudinaria requiere identificación, '
+                'revisión y una determinación formal para que su existencia y sus derechos tengan seguridad jurídica. Según la noticia, el '
+                'borrador también debería cubrir las estructuras consuetudinarias, los vínculos de parentesco, las asociaciones '
+                'comunitarias y los rituales y tradiciones que aún se practican.</p><p>La regente Ratu Ngadu Bonu Wulla dijo que la norma '
+                'pretende dar una base legal para reconocer, proteger y preservar a las comunidades consuetudinarias vivas, sobre todo en '
+                'las zonas de Kodi, Wewewa y Loura. Pidió una deliberación cuidadosa que tenga en cuenta las condiciones sociales y '
+                'culturales locales.</p><h2>Lo que la noticia no dice</h2><p>El reportaje de ANTARA no menciona disposiciones sobre '
+                'tierras ni inversión, ni una lista de comunidades, ni fecha de votación, y no publica el texto del borrador. Este relato '
+                'se apoya en un solo medio y no encontramos otra cobertura. Para una cuestión de tierras en otra parte de la isla, vea '
+                'nuestra noticia sobre las <a href="/es/business/east-sumba-first-customary-land-certificate/">solicitudes de certificado '
+                'de tierra consuetudinaria en Sumba Oriental</a>.</p><h2>Qué significa para visitantes, residentes e '
+                'inversores</h2><p>Visitantes: nada en la noticia cambia el acceso a aldeas o costumbres; trata de cómo reconocerá la '
+                'regencia a las comunidades consuetudinarias. Residentes: si se aprueba la norma, las instituciones de aldea y las '
+                'consuetudinarias tendrían una posición legal más clara, lo que importa para saber quién habla en nombre de una comunidad. '
+                'Inversores: la noticia no dice nada sobre tierras, así que no debe leerse como una norma sobre tenencia; conviene seguir '
+                'el texto aprobado y confirmar cualquier duda local sobre tierras o permisos directamente con la regencia y la oficina de '
+                'tierras.</p>'},
+ 'id': {'title': 'Sumba Barat Daya uji publik Ranperda masyarakat hukum adat',
+        'dek': 'Kanwil Kemenkum NTT mendampingi uji publik rancangan perda tentang pengakuan masyarakat hukum adat di Sumba Barat Daya, '
+               'termasuk Kodi dan Wewewa.',
+        'answer': 'Kanwil Kemenkum NTT mengikuti uji publik Ranperda inisiatif DPRD Sumba Barat Daya tentang lembaga kemasyarakatan desa, '
+                  'lembaga adat, dan masyarakat hukum adat pada Senin 23 November 2026, lapor ANTARA Kupang; rancangan itu belum disahkan.',
+        'keys': ['Rancangan ini adalah inisiatif DPRD Sumba Barat Daya tentang lembaga kemasyarakatan desa/kelurahan, lembaga adat '
+                 'desa/kelurahan, dan masyarakat hukum adat.',
+                 'Pejabat menyatakan pengakuan masyarakat hukum adat memerlukan identifikasi, penelaahan, dan penetapan agar keberadaan '
+                 'dan haknya memiliki kepastian hukum.',
+                 'Bupati Ratu Ngadu Bonu Wulla menyebut wilayah Kodi, Wewewa, dan Loura sebagai fokus pengakuan.',
+                 'Laporan tidak menyebut ketentuan tanah atau investasi, daftar komunitas, maupun jadwal pengesahan.'],
+        'visitors': 'Laporan tidak mengubah akses ke kampung atau adat; isinya tentang cara kabupaten mengakui masyarakat hukum adat '
+                    'secara resmi.',
+        'faq': [['Apa yang diuji di Sumba Barat Daya pada 23 November 2026?',
+                 'Uji publik Ranperda inisiatif DPRD tentang lembaga kemasyarakatan desa, lembaga adat desa, dan masyarakat hukum adat, '
+                 'menurut ANTARA Kupang.'],
+                ['Apakah perdanya sudah disahkan?',
+                 'Belum. Laporan menggambarkan uji publik untuk menjaring masukan sebelum pembahasan lanjut dan tidak menyebut jadwal '
+                 'pengesahan.']],
+        'body': '<p>Kantor Wilayah Kementerian Hukum Nusa Tenggara Timur (NTT) mengikuti uji publik rancangan peraturan daerah (Ranperda) '
+                'inisiatif DPRD Sumba Barat Daya tentang penataan dan pemberdayaan lembaga kemasyarakatan desa/kelurahan, lembaga adat '
+                'desa/kelurahan, dan masyarakat hukum adat pada Senin 23 November 2026, lapor ANTARA Kupang di hari yang sama. Rancangan '
+                'ini adalah inisiatif DPRD kabupaten, bukan inisiatif bupati, dan belum disahkan.</p><h2>Yang disampaikan para '
+                'pejabat</h2><p>Kepala Kanwil Kemenkum NTT Silvester Sili Laba menyebut uji publik sebagai ruang dialog untuk menjaring '
+                'masukan pemangku kepentingan sebelum rancangan dibahas lebih lanjut. Ia menyatakan aturan ini harus mengakomodasi '
+                'nilai-nilai lokal dan tidak boleh bertentangan dengan peraturan yang lebih tinggi.</p><p>Perancang Peraturan '
+                'Perundang-undangan Ahli Madya Kanwil Kemenkum NTT, Yunus P. S. Bureni, menyampaikan bahwa hasil pengkajian di kabupaten '
+                'menemukan tiga hal yang perlu diatur lebih jelas: hubungan lembaga kemasyarakatan desa dengan pemerintah desa, keberadaan '
+                'lembaga adat, serta identifikasi dan pengakuan masyarakat hukum adat. Ia mengatakan ketentuan tentang lembaga '
+                'kemasyarakatan harus mengikuti Permendagri Nomor 18 Tahun 2018, dan pengakuan masyarakat hukum adat memerlukan '
+                'identifikasi, penelaahan, dan penetapan agar keberadaan serta haknya memiliki kepastian hukum. Menurut laporan, rancangan '
+                'itu juga perlu mencakup struktur adat, hubungan kekerabatan, persekutuan masyarakat adat, serta ritual dan tradisi yang '
+                'masih dijalankan.</p><p>Bupati Sumba Barat Daya Ratu Ngadu Bonu Wulla mengatakan peraturan ini dimaksudkan memberi dasar '
+                'hukum bagi pengakuan, perlindungan, dan pelestarian masyarakat hukum adat yang masih hidup, terutama di wilayah Kodi, '
+                'Wewewa, dan Loura. Ia meminta pembahasan dilakukan cermat dengan memperhatikan kondisi sosial budaya '
+                'setempat.</p><h2>Yang tidak disebut laporan</h2><p>Laporan ANTARA tidak menyebut ketentuan tanah atau investasi, daftar '
+                'komunitas, maupun jadwal pengesahan, dan tidak memuat teks rancangan. Berita ini bersumber dari satu media dan kami tidak '
+                'menemukan pemberitaan lain. Untuk soal tanah di bagian lain pulau, baca laporan kami tentang <a '
+                'href="/id/business/east-sumba-first-customary-land-certificate/">permohonan sertifikat tanah ulayat di Sumba '
+                'Timur</a>.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Pengunjung: laporan ini tidak mengubah akses ke '
+                'kampung atau adat; isinya tentang cara kabupaten mengakui masyarakat hukum adat secara resmi. Warga: jika disahkan, '
+                'lembaga desa dan lembaga adat akan punya kedudukan hukum yang lebih jelas, yang penting untuk menentukan siapa yang '
+                'berbicara atas nama sebuah komunitas. Investor: laporan tidak menyinggung tanah, jadi jangan dibaca sebagai aturan '
+                'tentang penguasaan tanah; pantau teks yang disahkan dan konfirmasikan pertanyaan tanah atau perizinan langsung ke '
+                'pemerintah kabupaten dan kantor pertanahan.</p>'},
+ 'image': {'ai': False,
+           'credit': 'monica renata',
+           'license': 'CC BY 2.0',
+           'license_url': 'https://creativecommons.org/licenses/by/2.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Traditional_house_Ratenggaro_Sumba.jpg',
+           'w': 1200,
+           'h': 800,
+           'caption': {'en': 'File photo: a traditional thatched house in Ratenggaro, Kodi, Southwest Sumba, 2008. It does not show the '
+                             'public trial. Photo: monica renata, CC BY 2.0.',
+                       'es': 'Foto de archivo: una casa tradicional de paja en Ratenggaro, Kodi, Sumba Occidental Daya, 2008. No muestra '
+                             'la prueba pública. Foto: monica renata, CC BY 2.0.',
+                       'id': 'Foto arsip: rumah adat beratap ilalang di Ratenggaro, Kodi, Sumba Barat Daya, 2008. Foto ini tidak '
+                             'menunjukkan uji publik. Foto: monica renata, CC BY 2.0.'}},
+ 'sources': [['ANTARA Kupang: Kemenkum NTT memperkuat pengakuan lembaga dan masyarakat adat di Sumba (23 Nov 2026)',
+              'https://kupang.antaranews.com/berita/206607/kemenkum-ntt-memperkuat-pengakuan-lembaga-dan-masyarakat-adat-di-sumba']]},
 {'section': 'business',
  'slug': 'belgian-ambassador-sumba-hospitality-foundation-10th-graduation-tambolaka-2026',
  'date': '2026-11-29',
  'time': '06:00',
  'dateline': 'TAMBOLAKA',
  'kind': 'brief',
- 'top': True,
+ 
  'slugs': {'es': 'embajador-belga-fundacion-sumba-hospitality-decimo-aniversario-tambolaka-2026',
            'id': 'dubes-belgia-sumba-hospitality-foundation-hut-ke-10-wisuda-tambolaka-2026'},
  'keywords': {'en': ['Sumba Hospitality Foundation',
