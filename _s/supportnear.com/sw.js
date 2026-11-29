@@ -10,7 +10,7 @@ const TILES = V + '-tiles';
 // porque este fichero cambia con cada publicacion (BUILD es la huella de la
 // portada): el navegador instala el nuevo, guarda la portada nueva y la app ensena
 // «Hay una version nueva». V no cambia: asi no se borran las teselas guardadas.
-const BUILD = /*__BUILD__*/'4694533a5a';
+const BUILD = /*__BUILD__*/'8c6d7c3904';
 const SHELL = /*__SHELL__*/["./a/leaflet-1db10cdc26.js", "./a/app-b53722b636.js"];
 // Lo que el usuario ha guardado a proposito para usarlo sin internet.
 // Va en su propia cache y NUNCA se borra por hacer sitio: si alguien se
