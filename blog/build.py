@@ -52,6 +52,15 @@ var first=v.indexOf('dormir')>=0||v.indexOf('comer')>=0?'<p><strong>Empieza hoy 
 o.innerHTML=li.length?first+'<ol>'+li.join('')+'</ol>':'<p>Marca al menos una casilla.</p>';o.focus&&o.focus();});})();
 """)
 
+io.open(OUT + '/blog/filtro.js', 'w', encoding='utf-8').write(r"""(function(){var i=document.getElementById('bf'),n=document.getElementById('bf-n');if(!i)return;
+function norm(t){return (t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+var li=[].slice.call(document.querySelectorAll('ul.post li'));li.forEach(function(e){e.dataset.t=norm(e.textContent)});
+i.addEventListener('input',function(){var q=norm(i.value).trim().split(/\s+/).filter(Boolean),k=0;
+li.forEach(function(e){var ok=q.every(function(w){return e.dataset.t.indexOf(w)>=0});e.hidden=!ok;if(ok)k++});
+[].slice.call(document.querySelectorAll('main h3')).forEach(function(h){var u=h.nextElementSibling;if(u&&u.tagName=='UL')h.hidden=![].some.call(u.children,function(c){return !c.hidden})});
+n.textContent=q.length?(k+' guías · guides'):''});})();
+""")
+
 # sello para webs de entidades
 io.open(OUT + '/blog/sello.svg', 'w', encoding='utf-8').write("""<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" role="img" aria-label="Estamos en SupportNear: ayuda gratis cerca"><rect width="220" height="64" rx="12" fill="#0B7A63"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><path d="M12 7v6M9 10h6"/></g><text x="62" y="28" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" fill="#E4F2EE">Estamos en</text><text x="62" y="47" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="19" font-weight="700" fill="#fff">SupportNear</text></svg>
 """)

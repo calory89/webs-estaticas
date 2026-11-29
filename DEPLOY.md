@@ -335,3 +335,10 @@ Publicado `pub/_wp` 9b89834 (6.056 ficheros), 6.056/6.056 en vivo (c/index difie
 pasa ahora `tools/finish_sw.py`). Blog: texto secundario (migas, fecha, fuentes, «Sigue leyendo») en `--ink-2` por contraste;
 el bloque de código del kit de bibliotecas estaba en varias líneas y el mini-markdown lo partía (se tragaba el pie): ahora
 una línea con `&#10;`. `audit.py` ignora los stubs de redirección. Publicado `pub/_wp` 1e22b64 (75 ficheros).
+
+**R30:** `rounds/persist.py` (arreglos idempotentes que `stage.sh` pasa en cada ronda; incluye el de R29). Aseos y duchas cuyo
+nombre en OSM es el operador (ayuntamiento, empresa, tienda: JCDecaux, City of Toronto, McDonald's…) se ven como
+«tipo · operador» en las listas de `/c/`, `/t/`, `/s/` y en el título/h1 de su ficha (41 fichas, 497 entradas de lista);
+el JSON-LD conserva el nombre de OSM. `stage.sh` ahora: persist → patch_live → `parse_live` sobre el stage (`SN_ROOT`) →
+blog → enlaces → patch_live → persist → patch_live (0) → finish_sw. 404 con enlace a las guías (`PAGE_404` en
+`patch_live.py`). Índice del blog con buscador (`blog/filtro.js`, sin acentos, oculta secciones vacías).

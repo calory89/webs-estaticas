@@ -1,6 +1,6 @@
 # Lee las paginas vivas de ciudad (/c/) y saca: ciudades, pais, idioma, sitios por necesidad.
 import re, glob, json, html, os, sys
-ROOT = '/home/claude/sn/pub/_s/supportnear.com'
+ROOT = os.environ.get('SN_ROOT', '/home/claude/sn/pub/_s/supportnear.com')
 NEEDS = ['food', 'shelter', 'hygiene', 'health', 'social', 'warm', 'clothes', 'volunteer']
 idx = open(ROOT + '/c/index.html', encoding='utf-8').read()
 cities = {}

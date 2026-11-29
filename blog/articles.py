@@ -99,6 +99,7 @@ def index_page():
                     a['slug'], a['lang'], a['lang'], ' dir="rtl"' if a['lang'] in RTL else '', esc(a['title']), a['lang'], esc(a['desc'])) for a in arts))
     body = ('<p class="lede">%s</p><p class="note">%s</p>' % (esc(INTRO['es'][1]), esc(INTRO['en'][1])) +
             '<div class="btns"><a class="btn btn--p" href="../">Abrir el mapa</a><a class="btn" href="feed.xml">RSS</a><a class="btn" href="autor">Quién escribe</a></div>' +
+            '<p><label for="bf" class="note" style="display:block;margin:0 0 6px">Buscar una guía · Find a guide</label><input id="bf" type="search" placeholder="ducha, médico, Madrid, shower…" style="width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2);color:var(--ink)"></p><p class="note" id="bf-n" aria-live="polite"></p><script src="filtro.js" defer></script>' +
             ''.join(parts))
     ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "Guías de SupportNear", "url": SITE + "/blog/", "inLanguage": ["es", "en"],
            "publisher": PUB, "blogPost": [{"@type": "BlogPosting", "headline": a['title'][:110], "url": SITE + "/blog/" + a['slug'],
