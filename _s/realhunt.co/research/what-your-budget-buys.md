@@ -1,8 +1,8 @@
 # What €50,000, €100,000 and €200,000 buy, country by country (2026)
 
-Between €50,001 and €100,000, the homes on RealHunt are largest in Denmark (median 129 m²), Sweden (median 108 m²), Japan (median 106 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 5 countries, most of them in Italy (32), Japan (16), Germany (7).
+Between €50,001 and €100,000, the homes on RealHunt are largest in Denmark (median 132 m²), Sweden (median 108 m²), Japan (median 106 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 5 countries, most of them in Italy (32), Japan (16), Germany (7).
 
-From 1,231 listings checked by a person, 30 November 2026. A home counts in one price band only.
+From 1,267 listings checked by a person, 30 November 2026. A home counts in one price band only.
 
 Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
@@ -31,8 +31,8 @@ Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 
 | Country | Homes in band | Median size | Median €/m² | Bedrooms (median) | Best-scored home |
 | --- | --- | --- | --- | --- | --- |
+| Denmark | 113 | 132 m² | €623 | 3 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
 | France | 87 | 84 m² | €986 | 2 | [Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), €95,700, score 92 |
-| Denmark | 83 | 129 m² | €735 | 3 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
 | Spain | 75 | 81 m² | €981 | 2 | [Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380), €55,000, score 94 |
 | Sweden | 34 | 108 m² | €800 | 3 | [Three-bedroom brick townhouse with a garden near the south coast in Skivarp](https://realhunt.co/deal/se-skivarp-62k-1795989), €62,300, score 93 |
 | Poland | 31 | 62 m² | €1,139 | 3 | [127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977), €57,120, score 96 |
@@ -59,7 +59,7 @@ Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Country | Homes in band | Median size | Median €/m² | Bedrooms (median) | Best-scored home |
 | --- | --- | --- | --- | --- | --- |
 | France | 213 | 123 m² | €1,078 | 3 | [Brick house with a 2019 living-room extension, garden and garage in Ohain, Avesnois](https://realhunt.co/deal/fr-ohain-148k-150454), €148,400, score 91 |
-| Denmark | 106 | 151 m² | €807 | 4 | [Well-kept 6-bedroom house with garden and garage in Roslev, West Jutland](https://realhunt.co/deal/dk-roslev-brick-house-garden-114k), €113,900, score 93 |
+| Denmark | 112 | 152 m² | €800 | 4 | [Well-kept 6-bedroom house with garden and garage in Roslev, West Jutland](https://realhunt.co/deal/dk-roslev-brick-house-garden-114k), €113,900, score 93 |
 | Spain | 84 | 115 m² | €1,333 | 3 | [Village house with a plant-filled terrace facing Castalla castle, with garage](https://realhunt.co/deal/es-castalla-150k-388079), €150,000, score 91 |
 | Greece | 50 | 93 m² | €1,529 | 2 | [Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k), €109,000, score 93 |
 | Italy | 47 | 110 m² | €1,345 | 2 | [Furnished lake-view house in the old centre of San Siro, Lake Como](https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633), €115,000, score 91 |
@@ -89,7 +89,7 @@ Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,231 chosen listings (43% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,267 chosen listings (44% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

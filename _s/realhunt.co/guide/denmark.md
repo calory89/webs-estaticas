@@ -32,11 +32,11 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€79,800 · 198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd) · Ranum, North Jutland · score 98 · 198 m² · 5 bed
 - [€79,800 · 182 m² family villa between forest and water, 84 min from Copenhagen](https://realhunt.co/deal/dk-orehoved-80k-12ff7b) · Orehoved, Falster · score 97 · 182 m² · 5 bed
 - [€66,400 · Fjord-view villa with a big garden in Thy for €66k](https://realhunt.co/deal/dk-hurup-66k-a04f4a) · Hurup, Thy · score 96 · 115 m² · 4 bed
-- [€77,000 · Renovated 4-bedroom house with cellar in Vestervig, North Jutland](https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k) · Vestervig, North Jutland · score 94 · 262 m² · 4 bed
-- [€77,000 · Move-in ready 5-bedroom house with enclosed garden and garage in Trustrup, East Jutland](https://realhunt.co/deal/dk-trustrup-renovated-house-garden-77k) · Trustrup, East Jutland · score 94 · 132 m² · 5 bed
-- [€53,500 · Move-in ready 6-bedroom house with large plot in Kolshave, Funen](https://realhunt.co/deal/dk-kolshave-ready-countryside-villa-54k) · Kolshave, Funen · score 94 · 146 m² · 6 bed
+- [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
+- [€73,000 · Well-maintained 6-bedroom house with terrace and garden in Skibbild, West Jutland](https://realhunt.co/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, West Jutland · score 96 · 169 m² · 6 bed
+- [€79,700 · Renovated 4-bedroom house with garden and terrace in Ølgod, South Jutland](https://realhunt.co/deal/dk-olgod-renovated-townhouse-garden-80k) · Ølgod, South Jutland · score 95 · 165 m² · 4 bed
 
-[All 190 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 226 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

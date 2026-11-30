@@ -1,8 +1,8 @@
 {
  "noindex_copies": 18,
  "written_by_hand": {
-  "pages": 1345,
-  "words": 2317679,
+  "pages": 1381,
+  "words": 2392048,
   "english": 106,
   "failed": [
    {
@@ -72,7 +72,7 @@
    {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
-    "words": 1986,
+    "words": 1991,
     "hits": [
      "up",
      "up"
@@ -436,35 +436,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1499,
+ "twins": 1508,
  "groups": {
   "homes": {
-   "pages": 1231,
-   "twins": 1231,
+   "pages": 1267,
+   "twins": 1267,
    "words": 0,
    "english": 0,
-   "by_hand": 1231,
+   "by_hand": 1267,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 947,
-   "twins": 946,
-   "words": 829381,
+   "pages": 956,
+   "twins": 955,
+   "words": 840091,
    "english": 4,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3038,
+   "words": 3071,
    "english": 418,
    "by_hand": 2,
-   "spanish_pct": 86.24
+   "spanish_pct": 86.39
   },
   "content": {
    "pages": 593,
    "twins": 591,
-   "words": 464096,
+   "words": 464116,
    "english": 33,
    "by_hand": 44,
    "spanish_pct": 99.99
