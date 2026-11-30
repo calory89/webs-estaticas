@@ -371,3 +371,4 @@ copian enteros (la causa del fallo de R29). Contraste del gris `--ink-3`: 4,52 e
 `rounds/lastmod.py` (al final de `stage.sh`) mantiene `rounds/lastmod.json` (URL → fecha de su último cambio publicado,
 reconstruido con los manifiestos de R27-R34) y pone esas fechas en los `<lastmod>` de los sitemaps y del índice.
 JSON-LD revisado en todo el sitio: 10.124 bloques, 0 errores.
+**R36:** carteles A4 (/c/<ciudad>.cartel): 100 de 1.235 salían en 2 hojas al imprimir (lista de 5 sitios con nombres largos). persist.py añade al `@media print` márgenes más compactos (solo impresión; pantalla igual) y city_pages.py lleva el mismo cambio. Comprobado imprimiendo los 1.235 a PDF con Playwright: todos en 1 hoja. Capturas móviles (portada claro/oscuro, /es/, /c/madrid oscuro, blog) sin fallos; auditoría semilla 36: 0 axe, 0 enlaces rotos, 0 scroll horizontal.

@@ -137,4 +137,14 @@ for sub in ('c', 's', 't', 'country'):
             return m.group(1) + t + m.group(3) if t and t != m.group(2) else m.group(0)
         b = re.sub(r'(<a href="tel:[^"]*">)([^<]*https?://[^<]*)(</a>)', _tel, b)
         if b != s[i:]: io.open(p, 'w', encoding='utf-8', newline='').write(s[:i] + b); bump('r34 textos largos')
+# R36: 100 carteles (listas de 5 sitios con nombres largos) salian en 2 hojas al imprimir: se compacta solo la version impresa
+PR_OLD = '@media print{.page{padding:14mm 14mm 10mm}}'
+PR_NEW = '@media print{.page{padding:14mm 14mm 10mm}h1{margin:8mm 0 4mm}.sub{margin-bottom:5mm}.kinds{margin-bottom:6mm}.qrbox{margin:0 0 3mm}.five li{padding:1.6mm 0}.free{margin-top:5mm}.emg{margin-top:3mm}.foot{padding-top:4mm}}'
+CD = os.path.join(D, 'c')
+if os.path.isdir(CD):
+    for f in os.listdir(CD):
+        if not f.endswith('.cartel.html'): continue
+        p = os.path.join(CD, f); s = io.open(p, encoding='utf-8', newline='').read()
+        if PR_NEW in s or s.count(PR_OLD) != 1: continue
+        io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(PR_OLD, PR_NEW)); bump('r36 cartel impreso')
 print('persist', cnt)
