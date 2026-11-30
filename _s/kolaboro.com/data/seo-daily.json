@@ -1,0 +1,729 @@
+{
+ "version": "seo-daily-1",
+ "generated_at": "2026-11-28T17:51Z",
+ "base": "https://kolaboro.com",
+ "seed": "2026-11-28",
+ "summary": {
+  "pages": 48,
+  "pages_ok": 48,
+  "ld_pages": 48,
+  "ld_valid": 48,
+  "page_problems": 0,
+  "links_checked": 312,
+  "links_ok": 311,
+  "redirects": 0,
+  "broken": 1
+ },
+ "problems": [],
+ "broken": [
+  {
+   "url": "/ar/tools/visa-by-investment/?project=the-brightly-richmond",
+   "status": 404,
+   "found_on": "/ar/projects/the-brightly-richmond/"
+  }
+ ],
+ "redirects": [],
+ "pages": [
+  {
+   "url": "/vs/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/countries/thailand/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "FAQPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ar/developers/tridel/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/de/developers/dubai-properties/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/developers/kaluna-development/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/es/developers/legacie-developments/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/fr/developers/infra-park-sdn-bhd/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/developers/palma-holding/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ru/developers/nakheel/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/zh/developers/varilla-capital/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/countries/turkey/buyer-protection-law/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/m/ras-al-khaimah/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "FAQPage",
+    "Organization",
+    "Place"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ar/countries/france/delayed-handover/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/de/developers/benchmark/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/tools/yield-check/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "Organization"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/es/registers/australia-nsw-planning/how-to-read/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/fr/registers/spain-nota-simple/how-to-read/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/tools/payment-plan/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebApplication"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ru/countries/uae/delayed-handover/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/zh/countries/portugal/is-it-safe/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ar/projects/the-residences-intercontinental-phuket/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/de/projects/apartamenty-metro-wilanowska/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/projects/costa-celeste-playa-del-carmen/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/es/projects/fokus-gunesli/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/fr/projects/australy-aures/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/projects/liora-dubai/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ru/projects/yas-riva-reserve-aldar/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "Residence",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/zh/projects/17-wighton-street-margate/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/rankings/most-delayed/abu-dhabi/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/projects/luna-marina-pointe-bti-partners/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/m/oman/",
+   "kind": "page",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "FAQPage",
+    "Organization",
+    "Place"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ru/projects/sunset-bay-by-imtiaz/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/es/projects/aria-blue/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/zh/projects/natiivo-fort-lauderdale/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/projects/serra-residence-by-wujod/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/fr/projects/aquarous-jomtien-pattaya-assetwise/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "Residence",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/es/projects/the-oasis-palmiera-collective/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/fr/projects/ryze-by-aum/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/developers/avalon/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ru/projects/aguilar-point-argentina/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/fr/projects/scala-french-alps/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ru/projects/pendry-residences-nashville-someraroad/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/ar/projects/the-brightly-richmond/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/projects/lightwater-residences/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "ApartmentComplex",
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/projects/verdant-residence-maenam-verdant-developments/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "Residence",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/fr/developers/cps/",
+   "kind": "developer",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "ProfilePage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/projects/sky-suites-by-peace-homes/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "Residence",
+    "WebPage"
+   ],
+   "ok": true
+  },
+  {
+   "url": "/nl/projects/naomi-beach-playa-del-carmen/",
+   "kind": "project",
+   "status": 200,
+   "ld_types": [
+    "BreadcrumbList",
+    "Dataset",
+    "FAQPage",
+    "ImageObject",
+    "Organization",
+    "Residence",
+    "WebPage"
+   ],
+   "ok": true
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-11-12T20:13Z",
+   "pages": 48,
+   "pages_ok": 48,
+   "ld_pages": 48,
+   "ld_valid": 48,
+   "page_problems": 0,
+   "links_checked": 191,
+   "links_ok": 191,
+   "redirects": 0,
+   "broken": 0
+  },
+  {
+   "at": "2026-11-14T16:07Z",
+   "pages": 48,
+   "pages_ok": 48,
+   "ld_pages": 48,
+   "ld_valid": 48,
+   "page_problems": 0,
+   "links_checked": 285,
+   "links_ok": 284,
+   "redirects": 1,
+   "broken": 0
+  },
+  {
+   "at": "2026-11-16T19:54Z",
+   "pages": 48,
+   "pages_ok": 48,
+   "ld_pages": 48,
+   "ld_valid": 48,
+   "page_problems": 0,
+   "links_checked": 283,
+   "links_ok": 283,
+   "redirects": 0,
+   "broken": 0
+  },
+  {
+   "at": "2026-11-26T19:20Z",
+   "pages": 48,
+   "pages_ok": 48,
+   "ld_pages": 48,
+   "ld_valid": 48,
+   "page_problems": 0,
+   "links_checked": 305,
+   "links_ok": 304,
+   "redirects": 0,
+   "broken": 1
+  },
+  {
+   "at": "2026-11-28T17:51Z",
+   "pages": 48,
+   "pages_ok": 48,
+   "ld_pages": 48,
+   "ld_valid": 48,
+   "page_problems": 0,
+   "links_checked": 312,
+   "links_ok": 311,
+   "redirects": 0,
+   "broken": 1
+  }
+ ],
+ "method": "A different sample of sitemap URLs every day (at least one per sitemap; the rest from the project and developer sitemaps of all 8 languages). Each page: status 200, exactly one canonical equal to its URL, no noindex, every JSON-LD block parses with a schema.org context and @type on every node, required properties present, no Review / AggregateRating / ClaimReview, and the types its kind must carry. Then every internal link on those pages is requested once without following redirects (HEAD, then GET when HEAD is not answered), at most 4 requests a second. Form pages reached with a per-project query and API routes are left out."
+}

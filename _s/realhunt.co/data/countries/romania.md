@@ -1,0 +1,76 @@
+# Cheap homes in Romania: key facts and every home on RealHunt
+
+On 30 November 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. With 7 homes this is a small sample, so the median for Romania is a rough guide.
+
+Source: RealHunt, https://realhunt.co/homes/romania · Updated 30 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
+
+## Key facts
+
+| Fact | Value |
+| --- | --- |
+| Homes on RealHunt | 7 (small sample) |
+| Median asking price | €89,000 |
+| Median price per m² | €539 (7 homes with a known size) |
+| Median size | 165 m² |
+| Cheapest and most expensive | €48,000 · €164,900 |
+| Median RealHunt score (70 to 98) | 93 |
+| Date of these figures | 30 November 2026 |
+
+## The 7 homes, best score first
+
+### Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare County
+
+€48,000 · Căpleni, Satu Mare County · 112 m² · 2 bedrooms · RealHunt score 94 · added 2026-11-29
+
+This single-storey house has about 112 m² of usable area and was renovated inside in 2014. It offers 2 bedrooms, a living room, an office, a kitchen, a kitchenette, a bathroom with bathtub, an enclosed terrace, a utility room and a cellar. The home has double-glazed windows, terracotta stoves for heating, an electric water heater, strip parquet and tiled floors, and a PVC entrance door. It is connected to electricity, water and sewerage, and gas is available on the street. The 1,005 m² plot has 20 m of frontage on the main road and 47 m on the side street, and includes an outbuilding with storage areas in the yard. The property is on the main road in Căpleni, 4.5 km from the city of Carei, with paved streets and public lighting. It is being sold partially furnished and equipped. Asking €48,000, about €429/m².
+
+https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k
+
+### Fully renovated 5-bedroom house with garden and river access in Vașcău, Bihor County
+
+€72,000 · Vașcău, Bihor County · 150 m² · 5 bedrooms · RealHunt score 94 · added 2026-11-28
+
+Fully renovated house in Vașcău, with the interior renovated in 2018 and the exterior in 2024. It has five rooms, an equipped kitchen, a bathroom, a cellar, a garage and a storage shed. It has a terrace, a large garden and orchard with a gazebo, and views of the forest. The garden has direct access to the Crișul Negru River. Heating comes from a wood-fired boiler and a three-phase electric boiler, and the Vârtop ski slope and Moneasa resort are about 30 km away. Asking €72,000, about €480/m².
+
+https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k
+
+### Well-maintained 3-bedroom house with garden and cellar in Mașloc, Timiș
+
+€95,000 · Mașloc, Timiș · 200 m² · 3 bedrooms · RealHunt score 94 · added 2026-11-29
+
+This well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot. The fully furnished and equipped kitchen measures about 50 m², and there are four rooms with parquet flooring and tiled stoves, reached through a veranda-style hallway. Heating comes from a pellet-fired boiler with radiators, and a new sheet-metal roof and double-glazed PVC windows add to its condition. The paved courtyard of about 300 m² provides parking, and the property includes a garage, a summer kitchen with an attic, and a rustic cellar accessed from one of the rooms. A large garden with fruit trees and grapevines leaves room for vegetables, sheds or workshops, subject to regulations. Asking €95,000, about €475/m².
+
+https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
+
+### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
+
+€89,000 · Mășloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
+
+This well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space. Each room has parquet flooring and its own tiled stove, reached through a veranda-style hallway. Outside, you will find a large garden with fruit trees and grapevines, a paved courtyard, a garage, a summer kitchen with an attic and a terrace. A rustic cellar is accessed from one of the rooms. Heating is provided by a pellet boiler with radiators, and the windows are double glazed PVC. Asking €89,000, about €539/m².
+
+https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k
+
+### Move-in-ready 3-bedroom house with garage and lake in Lechința, Mureș County
+
+€73,500 · Lechința, Mureș County · 100 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-29
+
+This 1970 house has classic-style finishes and is ready to move into. It offers 100 m² of usable floor area with 3 bedrooms, 1 bathroom and 1 kitchen. The 5,800 m² plot has excellent potential for landscaping and includes outbuildings. A garage provides parking, and a lake is nearby. Water, sewage, electricity, gas and internet are all available, and the property is on Main Street in Lechința. Asking €73,500, about €735/m².
+
+https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k
+
+### Renovated 3-bedroom house with terrace and garage in Săbăreni, Giurgiu
+
+€137,000 · Săbăreni, Giurgiu · 175 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-29
+
+The house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and double-glazed windows. The ground floor has a living room, kitchen, bedroom, bathroom, dressing room and stairwell, while the upper floor has 2 bedrooms, an office, a bathroom and a balcony, giving 175 m2 of living space with large, bright rooms. The kitchen is furnished and/or equipped. Heating comes from radiators on a gas-fired central heating system, and the structure is reinforced concrete with AAC block walls, plastered, thermally insulated and roofed with tiles. Extras include a 24 m2 garage and a 13 m2 covered terrace. Access is easy via Chitila or Dragomirești using the A0 and/or A1. Asking €137,000, about €783/m².
+
+https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k
+
+### Spacious 5-bedroom house with terraces and garden in Pădureni, Timiș
+
+€164,900 · Pădureni, Timiș · 192 m² · 5 bedrooms · RealHunt score 88 · added 2026-11-29
+
+The house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows. Two generous terraces, an attic, a green private courtyard with a grape arbor and a parking space in the courtyard complete the property. Heating comes from a wood-fired boiler and a gas boiler supplied by cylinders, and there are 2 air-conditioning units. The layout suits a large family or someone who works from home and needs a separate office, a guest bedroom or extra relaxation areas. Pădureni is a quieter village with fresh air, easy access to Timișoara and public transport to the city. The village has a secondary school, kindergarten, medical office and sports facility, and a natural gas distribution project is planned for the locality. Asking €164,900, about €859/m².
+
+https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k

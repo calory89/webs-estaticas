@@ -1,0 +1,135 @@
+# Cheap homes in Bulgaria: key facts and every home on RealHunt
+
+On 30 November 2026, RealHunt lists 11 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 11 homes is €66,000 (€690 per m², from the 11 homes with a known size); the cheapest costs €45,000 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
+
+Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 30 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
+
+## Key facts
+
+| Fact | Value |
+| --- | --- |
+| Homes on RealHunt | 11 |
+| Median asking price | €66,000 |
+| Median price per m² | €690 (11 homes with a known size) |
+| Median size | 99 m² |
+| Cheapest and most expensive | €45,000 · €160,000 |
+| Median RealHunt score (70 to 98) | 91 |
+| Taxes and fees to buy | 3.2–8.5% of the price (as of 2026) |
+| Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route. |
+| Yearly property tax | 0.01-0.45% of the property's tax value plus a municipal garbage fee. |
+| Date of these figures | 30 November 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: Transfer tax 0.1-3% (municipal; Sofia 2.5%) + notary 0.1-1.5% + legal 0.5-1% + agent 2.5-3%.
+- Every year: Yearly costs are low: municipal property tax is 0.01% to 0.45% of the tax assessment value, with a 5% discount if paid in full by April 30, plus a municipal waste collection fee. Owning through a company adds about EUR 500 to 1,500 a year in running costs.
+- Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly, no deductions.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://www.globalpropertyguide.com/europe/bulgaria/buying-guide
+- https://assets.airbnb.com/help/Airbnb_TaxGuide2026_Bulgaria_ENGLISH.pdf
+- https://www.globalpropertyguide.com/europe/bulgaria/rental-yields
+
+## How to buy in Bulgaria, step by step
+
+1. **Check what you can own.** Non-EU citizens can buy apartments and buildings in their own name but not land. To buy a house with its plot, a non-EU buyer usually sets up a Bulgarian company.
+2. **Hire a lawyer and check the property.** A lawyer checks the title and debts, which usually takes 5 to 10 business days.
+3. **Sign a preliminary contract.** Pay a deposit, usually 10%. If you pull out you lose it, and if the seller pulls out they owe you double.
+4. **Get your documents ready.** You need your passport and a Bulgarian personal tax number from the National Revenue Agency. Payments of EUR 5,113 or more must go by bank transfer.
+5. **Sign the deed before a notary.** Sign the notarial deed before a notary in the property's district, with a sworn translator if you do not speak Bulgarian. The notary files it with the Registry Agency, usually in 1 to 3 business days.
+6. **Declare the property to the municipality.** File a tax declaration with the local municipality within 2 months of buying, and move the utility accounts into your name.
+
+Full guide: https://realhunt.co/guide/bulgaria
+
+## The 11 homes, best score first
+
+### Furnished two-bedroom flat with a sea view in a gated complex in Kavarna
+
+€66,000 · Kavarna Paradise, Kavarna (Black Sea) · 90 m² · 2 bedrooms · RealHunt score 94 · added 2026-10-14
+
+A spacious 89.5 m² flat on the third floor of a five-storey building in the well-kept gated complex Kavarna Paradise, a 3-minute walk from the beach: an entrance hall, a living room with a kitchenette, two bedrooms, a bathroom and two terraces. South-west facing, bright, with a pleasant sea view. Fully furnished and ready to use with no renovation needed; cable TV and internet. The complex has a pool. Asking €66,000, about €733/m².
+
+https://realhunt.co/deal/bg-kavarna-66k-89698
+
+### Two-bedroom flat with two sea-panorama terraces in Kavarna Hills
+
+€69,000 · Kavarna Hills, Kavarna (Black Sea) · 100 m² · 2 bedrooms · RealHunt score 93 · added 2026-10-14
+
+A furnished 99.6 m² flat on the fourth of six floors in a 2008 brick building in the Kavarna Hills complex, in the seaside part of town: an entrance hall, a big living-dining room with a kitchenette, two bedrooms, two bathrooms and two terraces with a lovely sea panorama over the pools and Cape Chirakman. Lift, parking space and two outdoor pools; the sea is three minutes away. Asking €69,000, about €690/m².
+
+https://realhunt.co/deal/bg-kavarna-hills-69k-1606144
+
+### Furnished two-bedroom flat with a sea-view terrace 300 m from the beach in Kavarna
+
+€70,000 · Kavarna (Black Sea) · 99 m² · 2 bedrooms · RealHunt score 93 · added 2026-10-14
+
+A 99 m² flat on the fifth of six floors, about 300 m from the beach: a hallway, a spacious living room with a kitchen, two fully equipped bathrooms, two bedrooms, a cellar and two terraces, one with a sea view. Sold with all furniture and appliances (air conditioning, oven, hob, washing machine, fridge), ready to move in. The complex has two outdoor pools, parking and a play area; maintenance fee €750 a year. Asking €70,000, about €707/m².
+
+https://realhunt.co/deal/bg-kavarna-70k-1672825
+
+### Sea-view apartment with pool on Bulgaria's Black Sea coast
+
+€58,900 · Byala, Varna · 53 m² · 1 bedrooms · RealHunt score 92 · added 2026-10-05
+
+A finished one-bedroom apartment of 53 m² in a gated complex in Byala, 50 km south of Varna on the Black Sea, with a panoramic terrace looking over the pool and the sea. Entrance hall, living room with kitchenette, bedroom and shower room; sold ready to move in.
+
+https://realhunt.co/deal/bg-byala-58k-fbw62u
+
+### Ready-to-move-in two-bedroom flat with a sea-view terrace in Kavarna
+
+€66,000 · Kavarna Paradise, Kavarna (Black Sea) · 87 m² · 2 bedrooms · RealHunt score 92 · added 2026-10-14
+
+An 86.5 m² flat on the ground floor of a well-maintained 2007 complex, a 3-minute walk from the beach: an entrance hall, a living room with a fully fitted kitchen and dining area, two furnished bedrooms, a bathroom and a terrace with sea views. South-west exposure brings light all day. Sold fully furnished and equipped, in very good condition with no renovation needed; suits holidays or year-round living. Asking €66,000, about €759/m².
+
+https://realhunt.co/deal/bg-kavarna-66k-89682
+
+### Fully renovated 2-bedroom house with terrace and garden in Kula, Vidin
+
+€59,000 · Kula, Vidin · 122 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-29
+
+The fully renovated and insulated house offers 122 sq m over two floors of 61 sq m each, connected by an internal staircase. The ground floor has a kitchenette, a living room, a bathroom with toilet and a utility room, while the first floor has two bedrooms and a large terrace. New plumbing and electrical installations, PVC windows, and air-conditioning units for heating and cooling make it move-in ready, and it is sold fully furnished and equipped. The 648 sq m garden is planted with ryegrass and enclosed by a solid fence, and there are two parking spaces beside the house plus street parking. The town of Kula is about 32 km from Vidin and 12 km from the Bulgarian-Serbian border. Asking €59,000, about €484/m².
+
+https://realhunt.co/deal/bg-kula-renovated-house-terrace-59k
+
+### Well-maintained 2-bedroom house with garden and cellar in Novo Selo, Vidin
+
+€45,000 · Novo Selo, Vidin · 94 m² · 2 bedrooms · RealHunt score 90 · added 2026-11-29
+
+This single-storey house offers 94 m² of functional living space with an entrance hall, a kitchen, a spacious living room, two bedrooms and a bathroom with a toilet. It is fully furnished and equipped, so you can move in immediately, and the interior is well maintained. The home has PVC windows, terracotta tile and laminate flooring, and latex-painted walls, which make it easy to look after. A 25 m² basement provides extra storage or household space. The well-maintained 734 m² garden suits a garden, recreation area or barbecue area, and the village beach is nearby. The house is about 24 km from Vidin, close to the Danube, and the village has grocery shops, a post office, a school, a kindergarten and regular bus services to Vidin. Asking €45,000, about €479/m².
+
+https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k
+
+### Move-in ready 3-bedroom house with terrace and garden in Stokite, Gabrovo Province
+
+€85,000 · Stokite, Gabrovo Province · 128 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-28
+
+Move-in ready two-storey house in solid brick construction, built between 1984 and 1991. The ground floor has a living room, a kitchen with dining area and a bathroom, and the first floor has three bedrooms. Outdoor features include a covered terrace, a garden with fruit trees and a greenhouse, a balcony, views of green mountain slopes, a garage and outbuildings. Heating is by electricity and firewood with wood-burning stoves and an air conditioner. The house is about 25 km from Sevlievo and 18 km from Apriltsi. Asking €85,000, about €664/m².
+
+https://realhunt.co/deal/bg-stokite-solid-mountain-house-terrace-garden-85k
+
+### Renovated 2-bedroom house with garden and outbuildings in Novo Selo, Vidin
+
+€52,000 · Novo Selo, Vidin · 99 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-29
+
+This fully renovated single-storey house offers 99 m² of floor area and is furnished and equipped with modern furniture and electrical appliances, so it is ready to move into. The layout includes an entrance hall, kitchen, dining room, living room, two bedrooms, a bathroom and a toilet. The garden covers 762 m² and has space for landscaping, gardening and outdoor dining, and it includes a summer kitchen that extends the living area in warmer months. Two outbuildings suitable for storage, a workshop or other uses are included. The house sits on an asphalt road for year-round access, and the Danube riverside recreational area is about a three-minute walk away. Novo Selo has a school and shops and lies about 25 km from Vidin. Asking €52,000, about €525/m².
+
+https://realhunt.co/deal/bg-novo-selo-renovated-house-garden-52k
+
+### Renovated 5-bedroom house with terrace, fireplace and land in Tryavna, Gabrovo
+
+€160,000 · Tryavna, Gabrovo · 273 m² · 5 bedrooms · RealHunt score 88 · added 2026-11-28
+
+This renovated house is move-in ready and offers 273 m2 of living space. It has 5 bedrooms, 2 bathrooms, a living room with a fireplace, a dining room and two cellars. The property includes a panoramic terrace, a plot of 1,088 sq m with a canopy and an outbuilding. The village is 35 km from Veliko Tarnovo and reached by an asphalt road open year-round. Electricity and water are available and a new septic tank has been installed. Asking €160,000, about €586/m².
+
+https://realhunt.co/deal/bg-tryavna-renovated-house-terrace-fireplace-160k
+
+### Sea-view one-bedroom flat with pool and no maintenance fee in Sveti Vlas
+
+€89,000 · Sveti Vlas, Burgas · 64 m² · 1 bedrooms · RealHunt score 84 · added 2026-11-18
+
+A furnished 64 m² flat (57 m² net) on the 2nd floor of a small three-storey building in Sveti Vlas, about 300 m from the beach. Living room, separate kitchen, one bedroom, bathroom and two balconies, south-facing with a sea view. Owners share an outdoor pool, green areas and a barbecue corner. The building has its Act 16 permit and, unusually for this coast, the advert states there is no maintenance fee. Inverter air conditioning, energy class A. Asking €89,000, about €1,390/m².
+
+https://realhunt.co/deal/bg-sveti-vlas-sea-view-89k-92034

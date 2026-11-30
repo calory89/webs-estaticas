@@ -1,0 +1,44 @@
+# Casas baratas en Panamá: datos clave y todas las casas de RealHunt
+
+A 30 de noviembre de 2026, RealHunt publica 3 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 3 casas es de 143.859 € (504 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 90.139 € y la más cara, 145.680 €. Con 3 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
+
+Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 30 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
+
+## Datos clave
+
+| Dato | Valor |
+| --- | --- |
+| Casas en RealHunt | 3 (muestra pequeña) |
+| Precio de salida mediano | 143.859 € |
+| Precio mediano por m² | 504 € (3 casas de superficie conocida) |
+| Superficie mediana | 265 m² |
+| La más barata y la más cara | 90.139 € · 145.680 € |
+| Nota RealHunt mediana (de 70 a 98) | 91 |
+| Fecha de estas cifras | 30 de noviembre de 2026 |
+
+## Las 3 casas, de mejor a peor nota
+
+### Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí
+
+90.139 € · David, Chiriquí · 179 m² · 3 dormitorios · nota RealHunt 95 · añadida el 2026-11-28
+
+Esta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio. La terraza cubierta recorre la parte trasera de la vivienda y da a un jardín ajardinado con césped. La parcela tiene 450 metros cuadrados, unos 0,11 acres, y está totalmente vallada. Un carport doble, aire acondicionado y ventiladores de techo completan la casa, que se encuentra en una calle residencial tranquila de David. Precio 90.139 €, unos 504 €/m².
+
+https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k
+
+### Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá Oeste
+
+143.859 € · Sorá, Panamá Oeste · 307 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-28
+
+Esta casa lista para entrar a vivir en Sorá está amueblada por completo. Tiene tres dormitorios y dos baños completos, con baño privado en el tercero, separado de la zona de estar. Incluye terraza cubierta trasera, zona de lavado y cocina abierta con isla. La parcela de 612 m² tiene aparcamiento cubierto para dos vehículos, cerca en tres lados y un bohío cubierto con el depósito de agua. Está a unos 470 metros sobre el nivel del mar, en un entorno rural. Precio 143.859 €, unos 469 €/m².
+
+https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k
+
+### Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, Panamá
+
+145.680 € · San Carlos, Panama · 265 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
+
+Esta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023. Ofrece 265 m2 de área habitable con 3 dormitorios y 3 baños, con duchas amplias, uno de ellos con bañera, y agua caliente en toda la casa, y está diseñada para facilitar el acceso, incluso para personas con movilidad reducida. Un apartamento independiente de unos 60 m2 cuenta con entrada privada, cocina y un área de jardín. Dos amplias terrazas cubiertas incluyen una con dos parrillas, y la casa se ofrece parcialmente amueblada. La parcela de 7.291 m2, totalmente cercada, tiene en una mitad un parque con árboles maduros y frutales, mientras que el resto se mantiene en estado natural con escalones y senderos, y un cobertizo independiente ofrece espacio para ampliar. Un tanque de agua de 750 litros y una estación de bombeo garantizan un suministro constante de agua, y la casa se encuentra en El Espino. Precio €145.680, unos €550/m².
+
+https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k
