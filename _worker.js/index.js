@@ -547,8 +547,26 @@ async function kbgBusy(u, env, why, e) {
   try { await kbStrings(env); if (!kn37u) kn37u = await import('./kbx_n37u.js'); const er = await kn37u.errPage(u); er.headers.set('x-kb-cache', why); if (e) er.headers.set('x-kb-err', String(e && e.message || e).slice(0, 120).replace(/[^\x20-\x7e]/g, '')); return er; } catch (e3) {}
   return new Response('<!doctype html><meta charset="utf-8"><title>Kolaboro</title><p>Please try again in a few seconds.</p>', { status: 503, headers: { 'content-type': 'text/html; charset=utf-8', 'retry-after': '5', 'cache-control': 'no-store', 'x-kb-fallback': '1', 'x-kb-cache': why } });
 }
+/* 30-nov-2026 (seguridad): cabeceras minimas en todas las webs si la web no las trae ya (Kolaboro y las que
+   ya las ponen no cambian). No limitan scripts, imagenes ni conexiones (GA, Clarity y pixel siguen igual).
+   /embed/* se puede seguir metiendo en iframes de otras webs. */
+const BASE_CSP = "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests";
+function harden(r, path) {
+  try {
+    if (!r || r.status === 101 || r.status === 204 || (r.status >= 300 && r.status < 400) || r.webSocket) return r;
+    const embed = /^\/embed(\/|$)/.test(path || '');
+    const h = new Headers(r.headers);
+    if (!embed && !h.has('x-frame-options')) h.set('X-Frame-Options', 'SAMEORIGIN');
+    if (!h.has('x-content-type-options')) h.set('X-Content-Type-Options', 'nosniff');
+    if (!h.has('referrer-policy')) h.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+    if (!h.has('strict-transport-security')) h.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+    if (!h.has('content-security-policy') && /text\/html/i.test(h.get('content-type') || '')) h.set('Content-Security-Policy', embed ? BASE_CSP.replace("frame-ancestors 'self'; ", '') : BASE_CSP);
+    return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h });
+  } catch { return r; }
+}
 export default {
-  async fetch(req, env, ctx) {
+  async fetch(req, env, ctx) { return harden(await this._fetch(req, env, ctx), new URL(req.url).pathname); },
+  async _fetch(req, env, ctx) {
     let u = null; try { u = new URL(req.url); } catch (e) {}
     if (!u || req.method !== 'GET' || !/^(www\.)?kolaboro\.com$/.test(u.hostname) || KBG_PG.test(u.pathname)) return this.fetch1(req, env, ctx);
     try { return await this.fetch1(req, env, ctx); } catch (e) { return kbgBusy(u, env, 'error', e); }
