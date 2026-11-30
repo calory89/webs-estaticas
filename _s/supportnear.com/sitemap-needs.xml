@@ -167,7 +167,7 @@
 <url><loc>https://supportnear.com/c/beirut-social</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/beirut-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/baghdad-hygiene</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/baghdad-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/baghdad-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/baghdad-social</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/baghdad-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/caracas-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -254,13 +254,13 @@
 <url><loc>https://supportnear.com/c/sofia-social</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/sofia-warm</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/tunis-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/tunis-social</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/tunis-social</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/tunis-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/alger-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/alger-social</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/alger-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/khartoum-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/khartoum-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/khartoum-warm</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/damascus-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/damascus-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/kabul-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -356,8 +356,8 @@
 <url><loc>https://supportnear.com/c/tbilisi-social</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/tbilisi-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/erbil-shelter</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/erbil-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/erbil-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/erbil-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/erbil-warm</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/hyderabad-hygiene</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/hyderabad-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/hyderabad-social</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
@@ -498,7 +498,7 @@
 <url><loc>https://supportnear.com/c/ibadan-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/ibadan-warm</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/mashhad-hygiene</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/mashhad-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/mashhad-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/mashhad-social</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/mashhad-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/brasilia-hygiene</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
@@ -525,7 +525,7 @@
 <url><loc>https://supportnear.com/c/cali-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/cali-social</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/cali-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/basra-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/basra-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/basra-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/aleppo-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/aleppo-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -557,7 +557,7 @@
 <url><loc>https://supportnear.com/c/cordoba-social</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/cordoba-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/rabat-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/rabat-social</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/rabat-social</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/rabat-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/astana-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/astana-warm</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
@@ -581,7 +581,7 @@
 <url><loc>https://supportnear.com/c/bishkek-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/bishkek-social</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/bishkek-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/doha-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/doha-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/doha-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/montevideo-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/montevideo-social</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -814,7 +814,7 @@
 <url><loc>https://supportnear.com/c/rosario-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/rosario-social</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/rosario-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/fez-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/fez-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/fez-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/shymkent-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/shymkent-warm</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
@@ -900,7 +900,7 @@
 <url><loc>https://supportnear.com/c/yekaterinburg-water</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/yekaterinburg-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/mecca-hygiene</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/mecca-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/mecca-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/mecca-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/a-nang-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/a-nang-social</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
@@ -916,7 +916,7 @@
 <url><loc>https://supportnear.com/c/port-harcourt-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/shiraz-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/shiraz-social</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/shiraz-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/shiraz-warm</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/salvador-hygiene</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/salvador-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/salvador-social</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -1084,7 +1084,7 @@
 <url><loc>https://supportnear.com/c/krasnoyarsk-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/al-ahsa-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/al-ahsa-water</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/al-ahsa-warm</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
+<url><loc>https://supportnear.com/c/al-ahsa-warm</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/multan-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/multan-warm</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/buea-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -1245,9 +1245,9 @@
 <url><loc>https://supportnear.com/c/ufa-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/ufa-social</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/ufa-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/quetta-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/quetta-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/quetta-warm</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/kermanshah-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/kermanshah-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/kermanshah-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/porto-alegre-shelter</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/porto-alegre-hygiene</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
@@ -2575,7 +2575,7 @@
 <url><loc>https://supportnear.com/c/samarinda-social</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/samarinda-water</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/samarinda-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/tikrit-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/tikrit-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/tikrit-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/long-xuyen-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/hamadan-hygiene</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
@@ -2698,7 +2698,7 @@
 <url><loc>https://supportnear.com/c/sorocaba-social</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/sorocaba-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/biskra-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/biskra-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/biskra-warm</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/poltava-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/poltava-warm</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/reynosa-shelter</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
@@ -2853,7 +2853,7 @@
 <url><loc>https://supportnear.com/c/mannheim-social</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/mannheim-water</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/mannheim-warm</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://supportnear.com/c/hafar-al-batin-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/hafar-al-batin-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/washington-food</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/washington-shelter</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/washington-hygiene</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -2964,7 +2964,7 @@
 <url><loc>https://supportnear.com/c/serang-health</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/serang-social</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/serang-warm</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
-<url><loc>https://supportnear.com/c/al-qurna-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://supportnear.com/c/al-qurna-health</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/al-qurna-warm</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://supportnear.com/c/ca-mau-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://supportnear.com/c/sanandaj-health</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
