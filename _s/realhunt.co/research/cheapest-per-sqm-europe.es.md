@@ -1,8 +1,8 @@
 # Las casas más baratas por metro cuadrado de Europa (2026)
 
-La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Casa con carácter de 1926 con spa completo, sauna y calefacción geotérmica, en Bjurholm, Västerbotten, Sweden: 99.000 € por 680 m², 146 €/m². Por países, el precio mediano por m² más bajo está en Finlandia (516 €/m²), Rumanía (539 €/m²) y Dinamarca (656 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
+La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Casa con carácter de 1926 con spa completo, sauna y calefacción geotérmica, en Bjurholm, Västerbotten, Sweden: 99.000 € por 680 m², 146 €/m². Por países, el precio mediano por m² más bajo está en Finlandia (516 €/m²), Rumanía (539 €/m²) y Bulgaria (690 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 931 casas de 19 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 30 de noviembre de 2026.
+A partir de 1.016 casas de 19 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 30 de noviembre de 2026.
 
 Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
@@ -40,8 +40,8 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | --- | --- | --- | --- |
 | Finlandia | 9 | 516 € | 343 € |
 | Rumanía | 7 | 539 € | 429 € |
-| Dinamarca | 103 | 656 € | 294 € |
 | Bulgaria | 11 | 690 € | 479 € |
+| Dinamarca | 188 | 768 € | 294 € |
 | Suecia | 21 | 800 € | 146 € |
 | Eslovenia | 5 | 1.048 € | 787 € |
 | Francia | 304 | 1.050 € | 234 € |
@@ -60,7 +60,7 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.146 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.231 anuncios escogidos (el 43% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - El precio por m² es el precio de salida dividido por la superficie que da el anuncio. Se dejan fuera las casas de menos de 20 m² y las que no indican superficie. Las superficies son las del anuncio y pueden medirse de forma distinta según el país.
 - Europa son aquí los países de Europa, Chipre incluido. Los países con menos de 3 casas con superficie no aparecen en la tabla por país.

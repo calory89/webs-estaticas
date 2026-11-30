@@ -1,6 +1,6 @@
 # Casas nuevas en RealHunt en noviembre de 2026, por país
 
-En noviembre de 2026, hasta el 30 de noviembre de 2026, se añadieron 740 casas a RealHunt, en 44 países. La mayoría están en Francia (288), España (69) y Dinamarca (60). La más barata es Chalet de montaña con estufa de leña y altillo en el bosque de Hida, en Shokawa, Takayama, Gifu (7.400 €), y la de mejor nota es Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia, en Sperchogeia, Messenia, Peloponnese (nota 96).
+En noviembre de 2026, hasta el 30 de noviembre de 2026, se añadieron 825 casas a RealHunt, en 44 países. La mayoría están en Francia (288), Dinamarca (145) y España (69). La más barata es Chalet de montaña con estufa de leña y altillo en el bosque de Hida, en Shokawa, Takayama, Gifu (7.400 €), y la de mejor nota es Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia, en Sperchogeia, Messenia, Peloponnese (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
@@ -11,8 +11,8 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Casas añadidas | Desde | Precio mediano |
 | --- | --- | --- | --- |
 | Francia | 288 | 50.500 € | 126.600 € |
+| Dinamarca | 145 | 53.500 € | 106.500 € |
 | España | 69 | 63.000 € | 149.000 € |
-| Dinamarca | 60 | 53.500 € | 106.500 € |
 | Italia | 60 | 22.000 € | 130.000 € |
 | Grecia | 56 | 80.000 € | 140.000 € |
 | Estados Unidos | 43 | 68.751 € | 232.400 € |
@@ -57,13 +57,13 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| noviembre de 2026 | 740 | 44 | 129.800 € |
+| noviembre de 2026 | 825 | 44 | 127.000 € |
 | octubre de 2026 | 296 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.146 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.231 anuncios escogidos (el 43% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [77.000 € · Casa de 5 dormitorios lista para entrar a vivir con jardín cerrado y garaje en Trustrup, Jutlandia Oriental](https://realhunt.co/es/deal/dk-trustrup-renovated-house-garden-77k) · Trustrup, Jutlandia Oriental · nota 94 · 132 m² · 5 dorm.
 - [53.500 € · Lista para entrar a vivir, casa de 6 dormitorios con parcela grande en Kolshave, Fionia](https://realhunt.co/es/deal/dk-kolshave-ready-countryside-villa-54k) · Kolshave, Fionia · nota 94 · 146 m² · 6 dorm.
 
-[Las 105 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
+[Las 190 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
 
 [Gastos, impuestos y fuentes de Dinamarca](https://realhunt.co/es/costs/denmark) · [Calculadora de gastos de compra para Dinamarca](https://realhunt.co/es/buying-costs/denmark) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

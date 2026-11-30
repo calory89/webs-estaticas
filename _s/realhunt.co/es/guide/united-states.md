@@ -43,9 +43,9 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 ### Compara Estados Unidos
 
 - [Estados Unidos vs Francia](https://realhunt.co/es/countries/france-vs-united-states)
+- [Estados Unidos vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-united-states)
 - [Estados Unidos vs España](https://realhunt.co/es/countries/spain-vs-united-states)
 - [Estados Unidos vs Italia](https://realhunt.co/es/countries/italy-vs-united-states)
-- [Estados Unidos vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-united-states)
 - [Estados Unidos vs Grecia](https://realhunt.co/es/countries/greece-vs-united-states)
 - [Estados Unidos vs Portugal](https://realhunt.co/es/countries/portugal-vs-united-states)
 - [Estados Unidos vs Suecia](https://realhunt.co/es/countries/sweden-vs-united-states)

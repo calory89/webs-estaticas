@@ -1,6 +1,6 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 30 de noviembre de 2026, RealHunt publica 105 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 105 casas es de 93.200 € (656 € por m², calculado con las 103 casas de superficie conocida); la más barata cuesta 35.400 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 30 de noviembre de 2026, RealHunt publica 190 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 190 casas es de 106.500 € (768 € por m², calculado con las 188 casas de superficie conocida); la más barata cuesta 35.400 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 30 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 105 |
-| Precio de salida mediano | 93.200 € |
-| Precio mediano por m² | 656 € (103 casas de superficie conocida) |
-| Superficie mediana | 147 m² |
+| Casas en RealHunt | 190 |
+| Precio de salida mediano | 106.500 € |
+| Precio mediano por m² | 768 € (188 casas de superficie conocida) |
+| Superficie mediana | 139 m² |
 | La más barata y la más cara | 35.400 € · 160.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 89 |
+| Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 1,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Departamento de Asuntos Civiles (Civilstyrelsen); los ciudadanos de la UE/EEE que viven y están registrados en Dinamarca pueden comprar una vivienda permanente sin permiso firmando una declaración ante el Tribunal de Registro de Tierras. Las casas de vacaciones (sommerhuse) necesitan permiso, que solo se concede a personas con vínculos particularmente fuertes con Dinamarca, como muchos años de vacaciones allí. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan el impuesto sobre el valor de la vivienda (ejendomsværdiskat) del 0,51% sobre el 80% de la valoración oficial (1,4% por encima de 9,2 millones de DKK) más el impuesto municipal sobre el suelo (grundskyld) al tipo que fija cada municipio, con un máximo del 30 por mil del valor del suelo. |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 105 casas, de mejor a peor nota
+## Las 190 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -141,6 +141,14 @@ Villa de 130 m² en el pueblecito de Døjringe, cerca de Sorø: salones luminoso
 
 https://realhunt.co/es/deal/dk-munke-bjergby-93k-1947
 
+### Casa renovada de 3 dormitorios con jardín y terraza en Herrup, Jutlandia Occidental
+
+93.100 € · Herrup, West Jutland · 122 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-11-30
+
+Construida en 1956, esta villa modernizada tuvo la cocina y el baño renovados en 2016, y las paredes de cámara y el desván han sido aislados. Las ventanas se sustituyeron parcialmente en 2016, y la vivienda cuenta con suelo laminado, techos de paneles y calefacción por suelo radiante en la planta baja. La distribución incluye un vestíbulo con zona de lavado, una cocina abierta y una zona de estar que conduce a un gran salón, un cuarto acristalado junto al salón, un baño con azulejos y ducha, un amplio dormitorio con armarios y dos dormitorios más. El sótano ofrece salas de almacenaje y un garaje al que se accede por una rampa hasta una puerta. La parcela de 1185 m2 tiene césped, una terraza de baldosas, árboles y plantaciones, y desde el terreno hay vistas. Herrup tiene una vida asociativa activa centrada en su casa de cultura, con instalaciones de fitness y salón de socios, y Holstebro, Viborg, Herning, Skive y Struer están a menos de 30 minutos en coche. Precio 695.000 DKK (unos €93.100), unos €763/m².
+
+https://realhunt.co/es/deal/dk-herrup-renovated-villa-garden-93k
+
 ### Villa de seis habitaciones de 1877 con bomba de calor en Hjerm
 
 93.200 € · Hjerm, West Jutland · 177 m² · 5 dormitorios · nota RealHunt 93 · añadida el 2026-10-05
@@ -204,6 +212,14 @@ https://realhunt.co/es/deal/dk-jegindo-fjord-view-villa-garden-86k
 Construida en 1978, esta villa de 175 m2 está bien conservada y cuenta con informes de estado muy buenos. Tiene 3 dormitorios y se encuentra en una parcela de 1055 m2, al final de una calle tranquila sin salida, con un bosque como vecino. La calificación energética es C. El colegio, la guardería, las instalaciones deportivas y las tiendas están a poca distancia. La naturaleza alrededor del río Uggerby Å y el antiguo molino de agua ofrece paseos, carreras y vida al aire libre durante todo el año. Precio 645.000 DKK (unos €86.400), unos €494/m².
 
 https://realhunt.co/es/deal/dk-bindslev-well-maintained-house-86k
+
+### Casa renovada de 3 dormitorios con jardín y terraza en Ulbjerg, Jutlandia Occidental
+
+87.100 € · Ulbjerg, West Jutland · 114 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-30
+
+Construida en 1953, esta villa familiar de tres plantas ha sido renovada y modernizada con el tiempo. La planta baja tiene entradas luminosas, una cocina con vistas al jardín que se abre parcialmente a la sala polivalente, y una acogedora sala de estar en conexión abierta con ella. La sala polivalente tiene una estufa de leña, y el baño tiene un plato de ducha. La primera planta tiene dos buenas habitaciones y un amplio rellano, y puede reorganizarse para obtener tres habitaciones. El sótano alberga una lavandería, varias estancias flexibles y una salida al jardín. El jardín, orientado al este, cercado y acondicionado, tiene una terraza y vistas abiertas a los campos, en una parcela de 463 m2. La casa está en el borde de Ulbjerg, cerca de una tienda, guardería, una escuela libre hasta 9.º curso y un autobús escolar a Skals, con Viborg, Skive y Hobro al alcance y el fiordo y la naturaleza cerca. Precio 650.000 DKK (unos €87.100), unos €764/m².
+
+https://realhunt.co/es/deal/dk-ulbjerg-renovated-villa-garden-87k
 
 ### Bien conservada casa de 3 dormitorios con jardín y garaje en Ingstrup, Jutlandia Septentrional
 
@@ -293,6 +309,14 @@ Construida en 1929 y renovada de forma continua durante los últimos 10 años, e
 
 https://realhunt.co/es/deal/dk-hover-renovated-house-garage-86k
 
+### Casa renovada de 3 dormitorios con terraza y vistas en Ejsing, Jutlandia Occidental
+
+90.400 € · Ejsing, West Jutland · 114 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-30
+
+Esta villa construida en 1953 ha sido renovada de forma continua y se presenta limpia y en buen estado. El cuarto de baño se instaló en 2021, y la casa cuenta con una zona de estar abierta y dos habitaciones más en el interior. La cocina está ordenada y ofrece buen espacio. La parcela mide 893 m2 e incluye una terraza elevada, un gran cobertizo, un carport y un garaje. La propiedad tiene una calificación energética C y disfruta de vistas a campos abiertos en el pueblo de Ejsing. Precio 675.000 DKK (unos €90.400), unos €793/m².
+
+https://realhunt.co/es/deal/dk-ejsing-renovated-house-views-90k
+
 ### Casa de 4 dormitorios bien conservada con chimenea y cobertizo en Nakskov, Selandia Occidental y Meridional
 
 93.100 € · Nakskov, West and South Zealand · 188 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-11-30
@@ -308,6 +332,14 @@ https://realhunt.co/es/deal/dk-nakskov-well-maintained-villa-carport-93k
 Construida en 1949, esta villa bien mantenida tiene un estilo clásico de ladrillo, tejado negro y ventanas atractivas. Es una villa funcional situada en el centro de Kollemorten, a poca distancia de la naturaleza. La parcela mide 905 m2 e incluye un gran jardín verde con espacio para jugar, un invernadero y zonas de terraza, protegido por un seto en 3 lados. La superficie habitable es de 139 m2 distribuida en 1,5 plantas, más un sótano de 5 m2. La planta baja tiene entrada, una cocina luminosa con buen espacio para comer y vistas al jardín, y un salón amplio. Precio 695.000 DKK (unos €93.100), unos €670/m².
 
 https://realhunt.co/es/deal/dk-kollemorten-well-maintained-villa-garden-93k
+
+### Bien mantenida casa de 8 dormitorios con garaje y jardín en Videbæk, Jutlandia Occidental
+
+99.800 € · Videbæk, West Jutland · 133 m² · 8 dormitorios · nota RealHunt 91 · añadida el 2026-11-30
+
+Esta villa bien mantenida fue construida en 1942 y tiene calificación energética C. Los paneles solares ayudan a cubrir el consumo eléctrico del hogar y a mantener bajos los gastos de energía. La planta baja cuenta con calefacción por suelo radiante en todo el piso y una distribución luminosa y acogedora. La cocina se abre a una sala familiar, y la vivienda incluye un garaje con taller. La parcela mide 656 m2 e incluye un encantador jardín. La superficie habitable es de 133 m2. Precio 745.000 DKK (unos €99.800), unos €750/m².
+
+https://realhunt.co/es/deal/dk-videbaek-solar-villa-garage-100k
 
 ### Renovada casa de 3 dormitorios con garaje y jardín en Bedsted Thy, Jutlandia Septentrional
 
@@ -348,6 +380,14 @@ https://realhunt.co/es/deal/dk-vindblaes-move-in-ready-villa-garage-106k
 Construida en 1971, esta casa de 249 m2 tiene calificación energética C y se ha ido actualizando por fuera de forma continua. La planta baja tiene entrada, un vestíbulo o despacho con escalera a la primera planta, un amplio salón con salida a una terraza, una cocina y zona de estar modernas de HTH, un luminoso pasillo trasero con mucho espacio de armarios, un baño recién renovado, un dormitorio y un invernadero acristalado. La primera planta tiene una sala multiusos con acceso a un balcón cubierto, tres habitaciones más y un baño moderno con bañera. Las mejoras incluyen aislamiento adicional, una bomba de calor aire-aire, ventanas de caoba y un tejado reparado. La propiedad incluye un garaje de 49 m2 con espacio para trabajos de bricolaje, un invernadero y una parcela de hierba de unos 4.241 m2. La casa está en el pueblo de Simmelkær, cerca de Sunds, una comunidad unida con muchas familias con niños. Precio 885.000 DKK (unos €118.600), unos €476/m².
 
 https://realhunt.co/es/deal/dk-simmelkaer-renovated-house-garage-119k
+
+### Casa de 3 dormitorios bien cuidada con jardín y terraza en Skive, Jutlandia Occidental
+
+119.900 € · Skive, West Jutland · 163 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-30
+
+Construida en 1953 y ampliada en 1978, la villa ha sido modernizada de forma continua y está bien equipada. La superficie habitable es de 163 m2, y el sótano añade 76 m2, de los cuales 59 m2 están aprobados como vivienda, e incluye un baño, una lavandería y dos habitaciones. El salón tiene suelos de madera y una estufa de leña, y da directamente a una galería acristalada, mientras que la cocina luminosa y el comedor forman un espacio abierto. Una habitación en la planta baja sirve como dormitorio infantil, despacho o sala de aficiones, y la propiedad cuenta con un aseo de invitados, un garaje y cobertizos prácticos. La parcela de 630 m2 tiene un jardín fácil de mantener y una terraza, y la casa se calienta con calefacción urbana con certificado energético C. Se encuentra cerca del bosque Krabbesholm y del puerto deportivo, con un camino seguro al colegio y a las tiendas y a poca distancia del centro de la ciudad. Precio 895.000 DKK (unos €119.900), unos €736/m².
+
+https://realhunt.co/es/deal/dk-skive-modernised-house-garden-120k
 
 ### Lista para entrar casa de 5 dormitorios con vistas al fiordo y jardín en Haverslev, Jutlandia Septentrional
 
@@ -405,6 +445,14 @@ Una villa de ladrillo rojo bien distribuida en Havnebyen, Sjællands Odde: 106 m
 
 https://realhunt.co/es/deal/dk-sjaellands-odde-87k-f42724
 
+### Casa de 3 dormitorios bien mantenida con jardín y dependencias en Sindal, Jutlandia Septentrional
+
+90.400 € · Sindal, North Jutland · 119 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-30
+
+Esta casa adosada en el centro bien mantenida fue construida en 1917 y tiene calificación energética C. Tiene 3 dormitorios y 119 m2 de superficie habitable en una parcela de 725 m2. Su ubicación central en Sindal permite llegar a pie a las tiendas, la estación de tren, la escuela y la naturaleza de los alrededores. La propiedad incluye un carport y dependencias adecuadas para un taller, además de un jardín trasero cerrado con rincones. La vivienda está en buen estado y deja espacio para que el nuevo propietario añada su toque personal. Precio 675.000 DKK (unos €90.400), unos €760/m².
+
+https://realhunt.co/es/deal/dk-sindal-well-maintained-town-house-90k
+
 ### Casa de 4 dormitorios actualizada con jardín y gran parcela en Ulsted, Jutlandia Septentrional
 
 93.100 € · Ulsted, North Jutland · 149 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-11-30
@@ -437,6 +485,22 @@ Construida en 1971 con calificación energética C, esta casa se encuentra en un
 
 https://realhunt.co/es/deal/dk-ydby-terrace-garden-views-house-97k
 
+### Casa de 3 dormitorios bien cuidada con terraza y garaje en Nordborg, Jutlandia Meridional
+
+103.800 € · Nordborg, South Jutland · 119 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-30
+
+Esta villa de una sola planta fue construida en 1965, tiene calificación energética C y está bien cuidada y actualizada con los años. La cocina es de 2013 y las ventanas y puertas se cambiaron en 2006 y 2007. La distribución ofrece dos habitaciones buenas y un dormitorio amplio, un cuarto de baño, una práctica lavandería con entrada propia y un salón grande y luminoso. El salón tiene grandes ventanales orientados al jardín y una terraza soleada, parcialmente cubierta y elevada, con vistas a las copas de los árboles. La parcela de 814 m2 incluye un garaje y un cobertizo para herramientas, y la casa está tranquilamente ubicada en una zona central de villas, a poca distancia a pie del centro de la ciudad, las tiendas, la escuela y los cafés, con la costa y el lago Nordborg cerca. Precio 775.000 DKK (unos €103.800), unos €872/m².
+
+https://realhunt.co/es/deal/dk-nordborg-single-storey-villa-terrace-104k
+
+### Casa renovada de 3 dormitorios con terreno y dependencias en Øland, Jutlandia Septentrional
+
+106.500 € · Øland, North Jutland · 144 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-30
+
+La villa se construyó en 1877 y se ha modernizado en 2024 y 2025, con instalación eléctrica y cuadro eléctrico nuevos, tejado nuevo de chapa de acero, aislamiento mejorado y ventanas y puertas nuevas. Hay suelo radiante en toda la casa, y la calefacción procede de una bomba de calor complementada con una estufa de leña. La vivienda de 144 m2 tiene una gran cocina y zona de día abierta al salón, dos habitaciones más y un dormitorio con vestidor. Cuenta con un baño con bañera y un aseo separado, además de suelos de madera claros en toda la casa. La parcela de 999 m2 ofrece espacio alrededor de la casa, con un carport y un cobertizo para almacenamiento. La propiedad está en un pueblo tranquilo a unos 35 minutos en coche de Aalborg, con tiendas en la cercana Brovst y el Øland Golfklub cerca. Precio 795.000 DKK (unos €106.500), unos €740/m².
+
+https://realhunt.co/es/deal/dk-oland-renovated-house-outbuildings-106k
+
 ### Casa de 5 dormitorios bien conservada con orilla de río y carport en Bindslev, Jutlandia Septentrional
 
 106.500 € · Bindslev, North Jutland · 199 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-11-30
@@ -452,6 +516,14 @@ https://realhunt.co/es/deal/dk-bindslev-riverside-house-carport-106k
 Esta casa bien mantenida, de estilo rural, ofrece 199 m2 de superficie habitable y fue construida en 1900, con calificación energética C. Está unida a un antiguo local comercial o almacén de 361 m2 en total, que puede volver a utilizarse como negocio o como salón de fiestas, sala de aficiones, taller u otros usos. La parcela tiene 1238 m2 e incluye una zona de terraza detrás de la casa con parterres de flores y una terraza cubierta. La vivienda está situada en el centro de la localidad, con distancias cortas a todo lo necesario. Precio 795.000 DKK (unos €106.500), unos €535/m².
 
 https://realhunt.co/es/deal/dk-osterild-well-kept-house-terrace-106k
+
+### Casa renovada de 3 dormitorios con jardín y terraza en Billum, Jutlandia Meridional
+
+113.600 € · Billum, South Jutland · 145 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-30
+
+Esta villa de 145 m2 de 1932 ha sido renovada y se presenta en buen estado, lista para entrar a vivir. La planta baja tiene una cocina abierta y una zona de estar conectada con la sala y el comedor, además de una habitación y un baño. Dos habitaciones más en la primera planta pueden usarse como dormitorios, cuartos infantiles o despacho en casa. La vivienda cuenta con una bomba de calor aire-agua, el tejado principal ha sido pintado y el fieltro del tejado plano ha sido reemplazado. La parcela de 1186 m2 tiene espacio para jardín, terraza, zona de juegos, huerto o césped, y Billum ofrece compras diarias y una escuela libre, a poca distancia de Varde y de la costa del Mar del Norte. Precio 848.000 DKK (unos €113.600), unos €783/m².
+
+https://realhunt.co/es/deal/dk-billum-renovated-house-garden-114k
 
 ### Casa de 7 dormitorios bien conservada con espacio comercial y carport en Rødding, Jutlandia Occidental
 
@@ -485,6 +557,14 @@ Casa de pueblo de cuento de 91 m² con entramado de madera, tejado de paja y ven
 
 https://realhunt.co/es/deal/dk-orslev-ringsted-86k-1643
 
+### Casa modernizada de 2 dormitorios con jardín en Farsø, Jutlandia Septentrional
+
+86.800 € · Farsø, North Jutland · 113 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta villa modernizada fue construida en 1913 y tiene calificación energética C. La vivienda tiene 113 m² habitables, dos habitaciones, un baño y un aseo separado. La cocina cuenta con un rincón para comer y se abre a la sala de estar, formando una zona de estar conectada. La parcela de 392 m² incluye un jardín privado con un espacio exterior tranquilo que requiere poco trabajo de jardinería. La escuela de Farsø está a unos 369 metros de la dirección, y hay guarderías, campos de fútbol y el Farsø Hallen cerca. El Farsø Centret, con tiendas y otros servicios de la localidad, está a poca distancia. Precio 648.000 DKK (unos €86.800), unos €768/m².
+
+https://realhunt.co/es/deal/dk-farso-modernised-house-garden-87k
+
 ### Casa de 4 dormitorios bien cuidada con paneles solares y garaje en Flemløse, Fionia
 
 93.100 € · Flemløse, Funen · 130 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
@@ -509,6 +589,70 @@ El idilio clásico de Fionia: casa de entramado con tejado de paja de 1847 cerca
 
 https://realhunt.co/es/deal/dk-ringe-93k-45e13c
 
+### Casa bien mantenida de 3 dormitorios con galería acristalada y gran parcela en Lem, Jutlandia Occidental
+
+99.800 € · Lem, West Jutland · 130 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta villa familiar bien mantenida de 1957 está lista para entrar a vivir. Tiene calificación energética C y una parcela de 803 m2, con mucho espacio tanto en el interior como en el exterior. La distribución abarca la planta baja, una primera planta y un sótano. La luminosa sala de estar se conecta de forma natural con la galería acristalada, donde los grandes ventanales dejan entrar la luz del día y prolongan la temporada al aire libre. La amplia cocina está situada en una posición central. Precio 745.000 DKK (unos €99.800), unos €768/m².
+
+https://realhunt.co/es/deal/dk-lem-family-house-sunroom-100k
+
+### Casa de 3 dormitorios actualizada con jardín en Assens, Jutlandia Septentrional
+
+99.800 € · Assens, North Jutland · 130 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta villa de una sola planta se construyó en 1973 y tiene una etiqueta energética C. La cocina se modernizó en 2016, y la vivienda incluye mejoras prácticas. Tiene tres dormitorios y una distribución funcional que se adapta a familias, parejas o a quien busque mucho espacio en el día a día. La casa se encuentra en una parcela de 708 m2 con un gran jardín. Está situada al final de una calle sin salida, en un entorno tranquilo en Assens. Precio 745.000 DKK (unos €99.800), unos €768/m².
+
+https://realhunt.co/es/deal/dk-assens-single-storey-house-garden-100k
+
+### Casa modernizada de 3 dormitorios con garaje en Asserballe, Jutlandia Meridional
+
+106.500 € · Asserballe, South Jutland · 133 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta villa fue construida en 1827 y ha sido modernizada, combinando su entorno de época con el confort moderno. La superficie habitable es de 133 m2, repartida en la planta baja y la primera planta. La calefacción por suelo radiante recorre toda la planta baja, excepto la lavandería. La vivienda tiene una división abierta entre plantas como elemento arquitectónico distintivo y un interior luminoso y acogedor. La parcela mide 427 m2 e incluye un garaje de 24 m2. La etiqueta energética es C. Precio 795.000 DKK (unos €106.500), unos €801/m².
+
+https://realhunt.co/es/deal/dk-asserballe-modernized-villa-garage-106k
+
+### Casa renovada de 3 dormitorios con vigas vistas en Hald, Jutlandia Oriental
+
+106.500 € · Hald, East Jutland · 146 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta casa de 1896 con 146 metros cuadrados habitables fue renovada a fondo en 2012, conservando su carácter original y su ambiente acogedor. La fachada clásica de entramado de madera y los techos con vigas vistas en la planta baja le dan un aire cálido y auténtico. La vivienda tiene 3 dormitorios y 1 baño. La parcela mide 562 metros cuadrados y la propiedad tiene una calificación energética C. Está situada en un entorno natural atractivo en Hald. Precio 795.000 DKK (unos €106.500), unos €729/m².
+
+https://realhunt.co/es/deal/dk-hald-renovated-historic-house-106k
+
+### Casa modernizada de 4 dormitorios con garaje y jardín en Halvrimmen, Jutlandia Septentrional
+
+106.500 € · Halvrimmen, North Jutland · 124 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+La villa fue construida en 1924 y ha sido totalmente modernizada y mantenida de forma continua, con la fachada renovada y aislada adicionalmente. Las ventanas son térmicas de PVC y la cubierta del tejado es de 1993 y no contiene amianto. La vivienda tiene 124 m2 habitables repartidos en dos plantas, con una cocina luminosa, un baño con una gran ducha a ras de suelo, una zona de lavado, dos salones, un dormitorio y, en la planta superior, dos habitaciones grandes y un descansillo. La propiedad se encuentra en una parcela de 1.430 m2 con un patio jardín recién acondicionado, un anexo y un garaje de 85 m2. Tiene certificado energético C, calefacción de distrito y está lista para entrar a vivir de inmediato. Guardería, tiendas y un polideportivo están en el centro del pueblo, Brovst está a unos 5 km y Aalborg a unos 30 minutos en coche. Precio 795.000 DKK (unos €106.500), unos €859/m².
+
+https://realhunt.co/es/deal/dk-halvrimmen-modernised-house-garage-106k
+
+### Casa renovada de 3 dormitorios con jardín y vistas en Horne, Fionia
+
+106.500 € · Horne, Funen · 124 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Construida en 1910, esta casa de ladrillo rojo conserva decoraciones originales en la fachada y una ampliación que combina con ella, y se ha renovado en muchos aspectos desde 2010. Las puertas y ventanas se cambiaron en 2016 y 2019, la ampliación incorporó un cuarto de baño en 2019, las tuberías y el alcantarillado se modernizaron y en 2021 se instaló una bomba de calor aire-agua. La planta baja cuenta con salón, una zona abierta y cocina, mientras que en la planta superior hay tres habitaciones con vistas al agua, una de ellas es un cuarto de paso que puede convertirse en tres habitaciones independientes. La parcela de 476 m2 tiene una zona cubierta para estar, césped, arbustos de mariposas, huerto y huerto frutal. Una guardería, una escuela infantil y un colegio hasta sexto curso están a medio kilómetro, un comercio de alimentación está a distancia andando y hay varias playas cercanas, con Faaborg a siete kilómetros. La vivienda también tiene autorización de uso flexible, por lo que puede utilizarse como segunda residencia. Precio 795.000 DKK (unos €106.500), unos €859/m².
+
+https://realhunt.co/es/deal/dk-horne-renovated-house-garden-106k
+
+### Casa de 3 dormitorios bien cuidada con jardín y garaje en Farsø, Jutlandia Septentrional
+
+106.500 € · Farsø, North Jutland · 130 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta villa bien cuidada se construyó en 1978 y tiene calificación energética C. Ofrece 130 m² de superficie habitable con una zona central abierta donde la cocina y el comedor están conectados, además de un salón amplio con grandes ventanales y acceso directo a la terraza y al jardín. La casa incluye un dormitorio grande, un despacho espacioso que puede convertirse en una habitación adicional con pocos cambios, un baño grande y un cuarto de servicio con entrada propia. La parcela mide 874 m² e incluye un garaje con espacio para un coche, taller y almacenamiento. La casa está en una zona tranquila de villas, adecuada para familias, con caminos que llevan a escuelas, guarderías, actividades de ocio y tiendas, y el centro de Farsø está a poca distancia. Precio 795.000 DKK (unos €106.500), unos €819/m².
+
+https://realhunt.co/es/deal/dk-farso-family-house-garage-106k
+
+### Casa de 3 dormitorios bien conservada con garaje y dependencias en Kærby, Jutlandia Oriental
+
+106.500 € · Kærby, East Jutland · 142 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta villa bien conservada de 1947 ofrece 142 m2 de superficie habitable con certificado energético C. La planta baja y la primera planta se renovaron por completo en 2010, creando una distribución funcional. La planta baja cuenta con suelo radiante y ventanas de triple acristalamiento instaladas en 2022. En 2025 se instaló una bomba de calor aire-agua para una calefacción confortable. La propiedad incluye un garaje amplio y un cobertizo/taller de 2002, todo ello en una parcela de 760 m2. Precio 795.000 DKK (unos €106.500), unos €750/m².
+
+https://realhunt.co/es/deal/dk-kaerby-renovated-villa-garage-106k
+
 ### Casa de 6 dormitorios bien conservada con chimenea y garaje en Nymindegab, Jutlandia Meridional
 
 106.500 € · Nymindegab, South Jutland · 155 m² · 6 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
@@ -524,6 +668,14 @@ https://realhunt.co/es/deal/dk-nymindegab-red-brick-villa-garden-106k
 Esta villa bien mantenida fue construida en 1976 y reformada en 1992. Ofrece 188 m2 de superficie habitable con 5 habitaciones y 2 baños, adecuada para una familia numerosa, un despacho en casa o un cuarto de invitados. La parcela tiene 987 m2, con espacio para jugar y disfrutar del exterior, y la casa cuenta con una terraza soleada. Está a 2 km del agua y a poca distancia en coche de Dronninglund y Asaa. La etiqueta energética es C. Precio 798.000 DKK (unos €106.900), unos €569/m².
 
 https://realhunt.co/es/deal/dk-geraa-family-villa-sunny-terrace-107k
+
+### Casa bien mantenida de 3 dormitorios con terraza y jardín en Ræhr, Jutlandia Septentrional
+
+113.200 € · Ræhr, North Jutland · 149 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Construida en 1976 y ampliada posteriormente, esta villa bien cuidada ofrece 149 m² de superficie habitable. La distribución aprovecha bien el espacio e incluye un dormitorio y dos habitaciones adicionales, además de una amplia sala de estar abierta. Los paños de cristal orientados al jardín dejan entrar mucha luz y abren el espacio. El techo abuhardillado de la ampliación llega hasta la cumbrera, lo que da una sensación aireada y mucho espacio para una familia. Una terraza cubierta y un carport completan la propiedad, que se encuentra en una parcela de 805 m² en Ræhr. Precio 845.000 DKK (unos €113.200), unos €760/m².
+
+https://realhunt.co/es/deal/dk-raehr-extended-villa-terrace-113k
 
 ### Casa de 4 dormitorios bien mantenida con garaje y vistas en Overlade, Jutlandia Septentrional
 
@@ -549,6 +701,62 @@ Esta villa bien conservada fue construida en 1917 y tiene calificación energét
 
 https://realhunt.co/es/deal/dk-rodkaersbro-well-maintained-family-villa-120k
 
+### Casa de 4 dormitorios bien mantenida con terrazas y jardín en Spjald, Jutlandia Occidental
+
+126.600 € · Spjald, West Jutland · 175 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta casa de 175 m2 fue construida en 1927 y tiene calificación energética C. Está bien mantenida, tiene un aspecto moderno y está lista para entrar a vivir. La parcela mide 540 m2 e incluye varias terrazas y un césped bien cuidado para disfrutar del exterior, tanto de forma activa como relajada. La casa está en el centro de Spjald, a corta distancia del centro de ocio, la escuela, la guardería, las tiendas y el transporte público. La planta baja tiene una lavandería con espacio para lavadora y secadora. La vivienda tiene 4 dormitorios. Precio 945.000 DKK (unos €126.600), unos €723/m².
+
+https://realhunt.co/es/deal/dk-spjald-yellow-house-terraces-127k
+
+### Casa bien mantenida de 5 dormitorios con jardín y ventanas PVC en Ny Skovsgård, Jutlandia Septentrional
+
+127.300 € · Ny Skovsgård, North Jutland · 177 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Esta villa bien mantenida fue construida en 1977 y tiene calificación energética C. Ofrece 5 dormitorios y 177 m2 de superficie habitable en una parcela de 1100 m2 con jardín. Ya se han realizado varias mejoras importantes, como ventanas de PVC y un tejado de 2025. Una entrada trasera más nueva y funcional ofrece espacio para abrigos, zapatos y lavandería. La casa se encuentra en un entorno tranquilo en Ny Skovsgård. Precio 950.000 DKK (unos €127.300), unos €719/m².
+
+https://realhunt.co/es/deal/dk-ny-skovsgaard-well-maintained-villa-garden-127k
+
+### Casa de 6 dormitorios bien conservada con jardín y vistas en Sundby, Jutlandia Septentrional
+
+132.000 € · Sundby, North Jutland · 165 m² · 6 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+La villa fue construida en 1888 y recibió una renovación importante en 1973, y se presenta luminosa y bien cuidada. La vivienda ofrece 165 m2 repartidos en dos plantas, con cocina con zona de comedor, una gran sala en esquina con acceso directo a una terraza y al jardín, una terraza cubierta, un cuarto de baño y un cuarto de servicio con entrada y salida propias. En la primera planta hay dos habitaciones más, una de ellas con acceso a una galería o balcón, además de una gran sala flexible que puede usarse como biblioteca, sala de hobbies o sala de estar adicional. La parcela de 2.289 m2 es en su mayor parte de césped, con rincones resguardados y soleados, un anexo de 32 m2 y un carport de 30 m2. Se puede bajar caminando directamente hasta Limfjorden, y el pueblo cuenta con una guardería, un puerto deportivo y zonas verdes comunes, con REMA 1000 en Vilsund a 2,5 km y Thisted a unos 10 km. Precio 985.000 DKK (unos €132.000), unos €800/m².
+
+https://realhunt.co/es/deal/dk-sundby-renovated-villa-garden-132k
+
+### Casa renovada de 4 dormitorios con vistas al fiordo en Løgstrup, Jutlandia Occidental
+
+133.300 € · Løgstrup, West Jutland · 182 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+La villa fue reconstruida por completo en 2008, por lo que apenas queda nada de la distribución original de 1836, y hoy ofrece confort moderno. La vivienda tiene 182 m2, 4 dormitorios y certificado energético C. La planta baja cuenta con suelo radiante, una práctica zona de lavandería, un aseo y una cocina-comedor que puede ser el punto de encuentro de la familia. En la planta superior, una amplia sala de estar tiene una gran ventana con vistas al fiordo. La parcela mide 1.062 m2. Precio 995.000 DKK (unos €133.300), unos €732/m².
+
+https://realhunt.co/es/deal/dk-logstrup-renovated-house-fjord-views-133k
+
+### Bien mantenida casa de 6 dormitorios con vistas al fiordo y jardín en Nørre Nissum, Jutlandia Occidental
+
+133.300 € · Nørre Nissum, West Jutland · 166 m² · 6 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
+
+Construida en 1963 y ampliada más tarde, esta casa de una sola planta tiene tejas vidriadas, canalones de cobre y ventanas de caoba en toda la casa. La superficie habitable es de 166 m2 en una sola planta, con una sala espaciosa con grandes ventanales y una cocina con zona de comedor. Varias habitaciones pueden usarse como dormitorios, despacho o sala de aficiones. El sótano alto de 60 m2 ofrece espacio para almacenaje, taller o aficiones, y además hay garaje y un edificio auxiliar. La parcela de 935 m2 cuenta con jardín, una casa de jardín y vistas al Limfjord y a Thyholm. Tiendas, una escuela y actividades de ocio están a poca distancia, y la etiqueta energética es C. Precio 995.000 DKK (unos €133.300), unos €803/m².
+
+https://realhunt.co/es/deal/dk-norre-nissum-single-storey-villa-views-133k
+
+### Lista para entrar, casa de 3 dormitorios con cocina renovada y jardín en Lomborg, Jutlandia Occidental
+
+86.400 € · Lomborg, West Jutland · 108 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+La casa está lista para entrar a vivir y se ha modernizado de forma continua desde su construcción en 1952. La cocina, luminosa y amplia, está renovada y es el punto de encuentro natural de la vivienda. La casa tiene 3 dormitorios, 1 baño y 108 m2 de superficie habitable. La parcela mide 807 m2 e incluye jardín. Tiene calificación energética C y se encuentra en un entorno tranquilo, cerca de Lemvig. Precio 645.000 DKK (unos €86.400), unos €800/m².
+
+https://realhunt.co/es/deal/dk-lomborg-renovated-house-garden-86k
+
+### Casa renovada de 3 dormitorios con jardín y garaje en Nakskov, Selandia Occidental y Meridional
+
+93.100 € · Nakskov, West and South Zealand · 111 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Construida en 1925, esta casa ha sido renovada con el tiempo y se presenta en un estado muy bien cuidado y listo para entrar a vivir. La cocina tiene un tragaluz y el salón en esquina tiene espacio tanto para una zona de comedor como para un conjunto de sofás, con suelo radiante en toda la planta baja. En la planta superior hay un dormitorio principal amplio con una buena pared de armarios y dos dormitorios adicionales para niños o invitados, y la planta baja también cuenta con un baño alicatado con inodoro, lavabo y ducha empotrada. La parcela de 469 m2 tiene un jardín delantero ajardinado y un jardín trasero con amplias zonas pavimentadas, por lo que el mantenimiento es mínimo. Incluye un garaje con puerta eléctrica, un pequeño cobertizo para herramientas de jardín y un anexo de ladrillo de 26 m2 con una gran lavandería, acceso a un taller y espacio de almacenaje. La casa se calienta con calefacción urbana, tiene calificación energética C y cuenta con fibra óptica instalada, y está en una calle residencial apta para niños con caminos hacia guarderías, colegios, tiendas y el centro de la ciudad, a 1,2 km de la zona verde de Teglværksskoven con lagos y a 3 km de la playa de Hestehovedet y su puerto. Precio 695.000 DKK (unos €93.100), unos €839/m².
+
+https://realhunt.co/es/deal/dk-nakskov-renovated-house-garden-93k
+
 ### Villa de maestro de obras con sótano completo y garaje de 100 m²
 
 93.200 € · Øster Jølby, Mors · 113 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-10-05
@@ -565,6 +773,62 @@ Una villa con carácter de 141 m² en Tystofte, cerca de Skælskør, con salón 
 
 https://realhunt.co/es/deal/dk-tystofte-94k-acb84b
 
+### Casa reformada de 2 dormitorios con jardín y garaje en Allested, Fionia
+
+99.800 € · Allested, Funen · 111 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa de maestro albañil, construida en 1946, ha sido reformada y está lista para entrar a vivir. Ofrece 111 m² de superficie habitable, certificado energético C y una parcela de 800 m². El amplio jardín, el garaje y las vistas a campos abiertos completan la propiedad. La casa está en las afueras de Allested, en un entorno tranquilo con la naturaleza como vecina más cercana. Odense está a unos 20 minutos y la red de autopistas a 10 minutos. Precio 745.000 DKK (unos €99.800), unos €899/m².
+
+https://realhunt.co/es/deal/dk-allested-renovated-house-garden-views-100k
+
+### Casa moderna y bien cuidada de 3 dormitorios con parcela en Bedsted, Jutlandia Septentrional
+
+99.800 € · Bedsted, North Jutland · 132 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa moderna y bien cuidada de una sola planta fue construida en 1976 y está lista para entrar a vivir. Ofrece más de 132 metros cuadrados de superficie habitable y es adecuada para una pareja o una familia pequeña. La entrada y el cuarto de lavado tienen suelo de baldosas y espacio para una lavadora y una secadora. La cocina y la zona de estar luminosas cuentan con muebles blancos. La vivienda se encuentra en una parcela de 710 metros cuadrados, en un barrio tranquilo de Bedsted. La propiedad tiene una calificación energética C. Precio 745.000 DKK (unos €99.800), unos €756/m².
+
+https://realhunt.co/es/deal/dk-bedsted-modern-house-plot-100k
+
+### Casa bien mantenida de 3 dormitorios con jardín en Kaas, Jutlandia Septentrional
+
+103.800 € · Kaas, North Jutland · 126 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta casa de 126 m2 fue construida en 1914 y tiene calificación energética C. Se sitúa en una parcela de 689 m2 en una ubicación céntrica de Kaas. El anuncio la describe como bien conservada, con renovaciones continuas y una buena distribución. Al llegar se encuentra un patio cerrado con jardín, con acceso directo a una galería acristalada que aporta un espacio extra para disfrutar del jardín. La casa tiene 3 dormitorios y 1 baño. Precio 775.000 DKK (unos €103.800), unos €824/m².
+
+https://realhunt.co/es/deal/dk-kaas-well-maintained-villa-courtyard-104k
+
+### Casa de 4 dormitorios bien conservada con garaje y terraza en Nørre Nissum, Jutlandia Occidental
+
+106.500 € · Nørre Nissum, West Jutland · 123 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa de una sola planta fue construida en 1996 y se describe como bien conservada, con calificación energética B. La vivienda de 123 m² tiene una distribución funcional, con entrada, un salón con grandes ventanales y estufa de leña, y una galería acristalada con vistas al jardín. La cocina central está cerca del salón y de la entrada, y varias habitaciones pueden usarse como dormitorios, cuarto infantil u oficina. Hay un cuarto de baño cerca de los dormitorios, además de una lavandería. La parcela de 648 m² tiene vegetación verde, terrazas para tomar el sol y un garaje de 28 m² para aparcar, guardar cosas o una afición. Las tiendas, la escuela, las actividades de ocio y la naturaleza están a poca distancia. Precio 795.000 DKK (unos €106.500), unos €866/m².
+
+https://realhunt.co/es/deal/dk-norre-nissum-single-storey-villa-garden-106k
+
+### Casa bien conservada de 3 dormitorios con jardín y garaje en Troldhede, Jutlandia Occidental
+
+106.500 € · Troldhede, West Jutland · 120 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa familiar fue construida en 1973 y tiene una superficie habitable de 120 m2 con certificado energético C. La sala de esquina se abre a la cocina, que es de 2006, y el luminoso baño de 2016 cuenta con calefacción por suelo radiante. La parcela de 700 m2 tiene un jardín sin vistas al vecindario, con varios frutales, buenas zonas de terraza y espacio para jugar y relajarse. Una galería de 22 m2 con tejado más reciente da acceso al jardín y a la terraza, y un garaje de ladrillo de 30 m2 incluye un cuarto para herramientas. El recibidor tiene una estufa de leña y suelo de klinker, y la casa también dispone de un aseo de invitados y una lavandería. Tiendas, una escuela, instalaciones de ocio, el tren entre Skjern y Herning y campos abiertos están a poca distancia. Precio 795.000 DKK (unos €106.500), unos €888/m².
+
+https://realhunt.co/es/deal/dk-troldhede-family-villa-garden-106k
+
+### Casa bien cuidada de 2 dormitorios con garaje y bodega en Mou, Jutlandia Septentrional
+
+110.600 € · Mou, North Jutland · 133 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa de ladrillo rojo fue construida en 1953 y se mantiene en buen estado con un mantenimiento mínimo. La planta baja tiene una entrada y lavadero con suelo de klinker, una cocina y zona de comedor, y un salón con estufa de leña. El baño tiene plato de ducha, y hay suelo radiante en toda la planta baja. En la planta superior hay un dormitorio con suelos de tablones y buenos armarios, además de una habitación extra. La propiedad incluye una bodega para víveres, y el garaje se usa actualmente como taller de aficiones, aunque puede utilizarse como garaje. La casa tiene ventanas y puertas de plástico, certificado energético C, una parcela de 1087 m2 y está cerca de una escuela. Precio 825.000 DKK (unos €110.600), unos €832/m².
+
+https://realhunt.co/es/deal/dk-mou-well-kept-brick-villa-111k
+
+### Casa de 3 dormitorios bien conservada con terreno en Simmelkær, Jutlandia Occidental
+
+119.900 € · Simmelkær, West Jutland · 151 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa de 151 metros cuadrados fue construida en 1973 y se describe como bien conservada. La cocina es más reciente, con una distribución luminosa, buenas zonas de trabajo y espacio útil en los armarios. La entrada da acceso a las estancias centrales de la casa, y la distribución ofrece varios usos para familias o parejas. La propiedad se asienta en una parcela de 817 metros cuadrados. La etiqueta energética es C. Precio 895.000 DKK (unos €119.900), unos €794/m².
+
+https://realhunt.co/es/deal/dk-simmelkaer-well-maintained-house-120k
+
 ### Casa reformada de 4 dormitorios con jardín y terraza en Hou, Jutlandia Septentrional
 
 119.900 € · Hou, North Jutland · 176 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
@@ -580,6 +844,38 @@ https://realhunt.co/es/deal/dk-hou-renovated-house-garden-120k
 La casa fue construida en 1900, reconstruida en 1998, y su fachada fue renovada con nuevo zócalo y revoque en 2014, mientras que el baño de la planta baja fue modernizado en 2017. Ofrece 168 m2 repartidos en dos plantas, con suelos de madera, vigas vistas y muchas ventanas. La planta baja tiene una cocina y comedor luminosos con estufa de leña, un salón con vistas al jardín y una habitación extra que puede usarse como despacho o dormitorio. La primera planta tiene un descansillo, tres dormitorios (uno con vestidor walk-in) y un segundo baño, y la cocina, el lavadero y el baño cuentan con suelo radiante. La parcela de 1305 m2 incluye un gran jardín con árboles antiguos, un buen césped y una terraza con vistas a campos, además de un carport y un anexo. La casa está en un entorno rural tranquilo, con parada de autobús junto a la puerta y a corta distancia de Skive, Viborg y Lundø. Precio 895.000 DKK (unos €119.900), unos €714/m².
 
 https://realhunt.co/es/deal/dk-halskov-solid-house-garden-120k
+
+### Casa modernizada de 5 dormitorios con jardín y garaje en Vestervig, Jutlandia Septentrional
+
+130.700 € · Vestervig, North Jutland · 160 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa de dos plantas de 1967 está muy bien cuidada y ha sido modernizada, con certificado energético C. La cocina de alto brillo de 2018 de KVIK tiene grifo Quooker y una isla abierta al comedor y a la sala de estar, que recibe buena luz natural. Hay un baño en cada planta, dos dormitorios en la planta baja y un sótano con tres habitaciones, una gran sala polivalente, una lavandería y un baño con ducha, y 38 m2 del sótano están aprobados como vivienda. La parcela de 1025 m2 tiene césped, una terraza cubierta y una terraza en la azotea orientada al suroeste, además de un invernadero de unos 6 m2 y un garaje doble de ladrillo de 30 m2. El pueblo está entre la ciudad de Hurup y el mar en Agger, cerca del fiordo y del mar del Norte, a poca distancia en coche de un campo de golf de 18 hoyos y del Parque Nacional de Thy. Vestervig cuenta con una escuela libre, una guardería, tiendas, un parque del antiguo monasterio, un centro de actividades con pistas de squash y gimnasio, y un restaurante. Precio 975.000 DKK (unos €130.700), unos €817/m².
+
+https://realhunt.co/es/deal/dk-vestervig-modernised-house-garden-131k
+
+### Casa de 5 dormitorios bien conservada con terraza y jardín en Egtved, Jutlandia Meridional
+
+133.300 € · Egtved, South Jutland · 162 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Construida en 1877, esta casa de dos plantas bien mantenida está lista para entrar a vivir y ofrece 162 m2 de superficie habitable. Las mejoras recientes incluyen un tejado nuevo de 2022, aislamiento en la cámara del muro de 2023 y una conexión de alcantarillado separada de 2024, y la calificación energética es C. La cocina abierta y la sala de estar tienen espacio para comedor y una estufa de leña, y hay dos habitaciones en la planta baja. En la planta superior hay una gran sala multiuso con techo inclinado y dos dormitorios espaciosos, además de un baño amplio con cabina de ducha. La parcela de 943 m2 incluye un carport con un cobertizo para herramientas y un jardín trasero de dos niveles con un fuego para asar y una terraza soleada. Está a poca distancia a pie de la escuela, la guardería, las tiendas y el transporte público, con fácil acceso a Vejle, Billund y Kolding. Precio 995.000 DKK (unos €133.300), unos €823/m².
+
+https://realhunt.co/es/deal/dk-egtved-well-maintained-house-terrace-133k
+
+### Casa modernizada de 4 dormitorios con jardín y chimenea en Mou, Jutlandia Septentrional
+
+133.300 € · Mou, North Jutland · 146 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa en esquina de 1943 ha sido modernizada de forma continua y tiene calificación energética C. La parcela mide 955 m2 e incluye un bonito jardín, un carport doble y un anexo. Una entrada cubierta orientada al sur con terraza ofrece vistas al jardín. La planta baja cuenta con suelo radiante en la entrada y zona de lavado, un comedor y salón abiertos con estufa de leña, una cocina ordenada y un baño con bañera de esquina, ducha, toallero y suelo radiante. En la planta superior hay un descansillo, un dormitorio grande y dos habitaciones más que pueden adaptarse a niños, oficina en casa o sala de aficiones, y la casa tiene vigas vistas en el techo, suelos de tablones cepillados y aspiradora central. Las tiendas, una escuela y instalaciones deportivas están a poca distancia, el puerto deportivo de Mou se encuentra junto al Limfjord y el centro de Aalborg está a unos 25 minutos en coche. Precio 995.000 DKK (unos €133.300), unos €913/m².
+
+https://realhunt.co/es/deal/dk-mou-modernised-corner-house-garden-133k
+
+### Casa bien conservada de 5 dormitorios con terraza y paneles solares en Horne, Jutlandia Meridional
+
+133.300 € · Horne, South Jutland · 164 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-11-30
+
+Esta villa de 1977 ofrece 164 m² de superficie habitable en una parcela de 906 m² en Horne, a unos 13 km al norte de Varde. La propiedad se ha mantenido y modernizado con los años, y la cocina se renovó en 2019 con un modelo HTH que da acceso a la terraza. En 2022 se añadió un amplio lavadero con conexiones para lavadora y secadora, y en 2011 los cantos y las cumbreras se sustituyeron por materiales sin mantenimiento. Las ventanas y puertas se han ido cambiando desde 1999, y la casa cuenta con un salón con estufa de leña, suelo radiante en la cocina y zona de día, y un baño con ducha a ras de suelo y suelo radiante eléctrico. Incluye carport, unos 3,5 kW de paneles solares, entre 300 y 400 mm de aislamiento en el desván y calificación energética C. El sendero Vikingestien y las zonas verdes están a pocos metros de la casa, junto con una cabaña para hacer fuego y refugios para disfrutar del exterior. Precio 995.000 DKK (unos €133.300), unos €813/m².
+
+https://realhunt.co/es/deal/dk-horne-villa-terrace-solar-panels-133k
 
 ### Villa bien cuidada con etiqueta energética C y cocina renovada
 
@@ -629,6 +925,14 @@ Casa de 1870 de 115 m² muy bien modernizada, en una parcela de 776 m² en Dover
 
 https://realhunt.co/es/deal/dk-doverodde-93k-9ed12a
 
+### Casa de 5 dormitorios bien conservada con terreno en Vejrum, Jutlandia Occidental
+
+99.800 € · Vejrum, West Jutland · 117 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta casa bien conservada y lista para entrar a vivir fue construida en 1932 y conserva su estilo arquitectónico clásico, combinado con mejoras modernas. Los 117 metros cuadrados se distribuyen en dos plantas, y la planta baja incluye una cocina luminosa. La propiedad tiene una calificación energética C y se encuentra en una parcela de 918 metros cuadrados. Está ubicada en la comunidad local de Vejrumstad. Precio 745.000 DKK (unos €99.800), unos €853/m².
+
+https://realhunt.co/es/deal/dk-vejrum-well-maintained-house-100k
+
 ### Villa de pueblo al final de una calle sin salida, ventanas nuevas de 2017
 
 99.900 € · Lundby, near Skælskør · 125 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-11
@@ -636,6 +940,14 @@ https://realhunt.co/es/deal/dk-doverodde-93k-9ed12a
 Una villa con encanto y bien cuidada de 125 m² en dos plantas, al final de una calle cerrada en el pueblo de Lundby, cerca de Skælskør, junto a una zona verde casi sin tráfico. Cocina-comedor, salón grande y luminoso, baño y un dormitorio abajo, más dormitorios arriba; ventanas cambiadas hacia 2017, cochera y caseta. 745.000 coronas, un 43% por debajo del precio por m² de la zona 4230. Copenhague está a 1 h 30.
 
 https://realhunt.co/es/deal/dk-lundby-100k-ad7c52
+
+### Casa reformada de 3 dormitorios con jardín y garaje en Tårs, Jutlandia Septentrional
+
+100.500 € · Tårs, North Jutland · 113 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta casa adosada en la ciudad fue construida en 1928 y ha sido reformada por completo respetando su estilo original. En la renovación se utilizaron materiales de calidad. El tejado es de tejas esmaltadas negras de 2008, y las ventanas son de caoba con travesaños. Se han instalado nuevas instalaciones de fontanería y electricidad, se ha realizado una conexión de alcantarillado separada y la fachada ha sido renovada. La vivienda ofrece 113 m2 de superficie habitable y 3 dormitorios en una parcela de 395 m2 con jardín cerrado y garaje. Precio 750.000 DKK (unos €100.500), unos €889/m².
+
+https://realhunt.co/es/deal/dk-taars-renovated-town-house-garden-100k
 
 ### Casa reformada de 5 dormitorios con jardín y carport en Fåborg, Jutlandia Meridional
 
@@ -652,6 +964,46 @@ https://realhunt.co/es/deal/dk-faaborg-renovated-house-garden-102k
 Esta casa unifamiliar de una planta fue construida en 1979 y tiene 147 m² habitables en un solo nivel. Se ha renovado con el tiempo, con tejado de 2013, ventanas de 1999, aleros que no requieren mantenimiento y una cocina sustituida con buen almacenaje y superficie de trabajo. La casa tiene cuatro habitaciones que pueden usarse como dormitorios infantiles, despacho o sala de hobbies, además de dos cuartos de baño, uno de ellos renovado. El salón luminoso tiene espacio para zona de sofás y mesa de comedor y da acceso a la terraza, y la distribución conecta bien las zonas comunes con las privadas. La parcela de esquina de 848 m² tiene un jardín manejable, buenas zonas de terraza, un carport y un pequeño cobertizo, con vistas a campos abiertos. Lemvig, con comercios, cultura y actividades de ocio, está a poca distancia, y la escuela libre Alt-I-Et Friskolen se encuentra en el pueblo. Precio 765.000 DKK (unos €102.500), unos €697/m².
 
 https://realhunt.co/es/deal/dk-klinkby-renovated-house-corner-plot-102k
+
+### Casa reformada de 4 dormitorios con sótano y terreno en Bækmarksbro, Jutlandia Occidental
+
+106.500 € · Bækmarksbro, West Jutland · 124 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa de dos plantas fue construida en 1947 y tiene calificación energética C. La casa ha sido renovada y modernizada con el tiempo y está lista para entrar a vivir, con ventanas y puertas cambiadas en 2022 en la planta baja y en el sótano. La vivienda tiene 124 metros cuadrados y un sótano práctico, seco y adecuado para almacenamiento, sala de hobbies, taller o gimnasio en casa. La propiedad se asienta sobre una parcela de 591 metros cuadrados. El anuncio describe la ubicación como apta para niños. Precio 795.000 DKK (unos €106.500), unos €859/m².
+
+https://realhunt.co/es/deal/dk-baekmarksbro-renovated-villa-cellar-106k
+
+### Casa de 4 dormitorios bien conservada con vistas y garaje en Tapsøre, Jutlandia Meridional
+
+106.500 € · Tapsøre, South Jutland · 123 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa bien conservada fue construida en 1923 y ofrece 123 m² de superficie habitable. La propiedad cuenta con una parcela grande de 929 m² y vistas a campos abiertos. Incluye paneles solares y un garaje grande. La casa está en una ubicación tranquila en Tapsøre, y su calificación energética es C. El anuncio indica que la propiedad se ha mantenido de forma continua, con algunas mejoras recientes. Precio 795.000 DKK (unos €106.500), unos €866/m².
+
+https://realhunt.co/es/deal/dk-tapsore-villa-views-solar-garage-106k
+
+### Luminosa casa de 3 dormitorios con terreno y dependencias en Nørreballe, Selandia Occidental y Meridional
+
+106.500 € · Nørreballe, West and South Zealand · 139 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa bien distribuida de 1936 tiene 139 m² de superficie habitable repartidos en dos plantas y una parcela de 876 m². El inmueble se describe como luminoso y bien cuidado, con una distribución funcional. La planta baja cuenta con una amplia sala de estar con grandes ventanales que aportan mucha luz, además de espacio para una zona de sofás y una zona de comedor. La cocina tiene elementos de madera y buen espacio de armarios. La propiedad incluye un cobertizo para coche y una dependencia exterior, y tiene una calificación energética C. Precio 795.000 DKK (unos €106.500), unos €766/m².
+
+https://realhunt.co/es/deal/dk-norreballe-bright-villa-carport-106k
+
+### Casa renovada de 4 dormitorios con suelo radiante y sala multiuso en Ramme, Jutlandia Occidental
+
+106.500 € · Ramme, West Jutland · 132 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa de una sola planta fue totalmente renovada en el interior en 2012 y ofrece 132 m2 de superficie habitable. Tiene suelo radiante en toda la vivienda y cuenta con un sistema de ventilación con recuperación de calor. Un amplio cuarto de servicio tiene espacio para lavadora y secadora, y también hay una gran sala multiuso. La parcela mide 802 m2, la casa se construyó en 1961 y tiene certificado energético C. Está situada en el centro de la localidad, con el supermercado cerca y la escuela a poca distancia a pie. Precio 795.000 DKK (unos €106.500), unos €807/m².
+
+https://realhunt.co/es/deal/dk-ramme-renovated-villa-underfloor-heating-106k
+
+### Casa de 4 dormitorios bien mantenida con garaje y jardín en Jerup, Jutlandia Septentrional
+
+106.500 € · Jerup, North Jutland · 125 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa bien mantenida fue construida en 1940 y renovada en 2008, combinando la comodidad moderna con un encanto clásico. La vivienda ofrece 125 metros cuadrados de superficie habitable distribuidos en cuatro habitaciones amplias que permiten distribuciones flexibles. Se encuentra en una parcela de 757 metros cuadrados con un garaje grande y un jardín precioso. La certificación energética es C. La propiedad está situada en Jerup, en la región de Jutlandia Septentrional, Dinamarca. Precio 795.000 DKK (unos €106.500), unos €852/m².
+
+https://realhunt.co/es/deal/dk-jerup-renovated-villa-garden-106k
 
 ### Casa familiar bien cuidada de 5 dormitorios con jardín y vistas en Hørdum, Jutlandia Septentrional
 
@@ -677,6 +1029,22 @@ Esta encantadora casa de ciudad de 1914 combina un carácter clásico con un agr
 
 https://realhunt.co/es/deal/dk-skelund-renovated-townhouse-garden-113k
 
+### Casa renovada de 4 dormitorios con terraza y garaje en Broballe, Jutlandia Meridional
+
+113.900 € · Broballe, South Jutland · 120 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Construida en 1962, esta casa ha sido renovada con el tiempo y está lista para entrar a vivir. En 2024 se instaló una cocina con buena capacidad de almacenamiento, una bomba de calor aire-agua eficiente y se mejoraron las instalaciones eléctricas, con certificado energético C. El tejado se cambió hace unos 15 años y sigue en buen estado. La vivienda tiene 120 m2 de superficie habitable, un sótano de 80 m2, 4 dormitorios y una parcela de 800 m2. Fuera hay una terraza grande de madera, relativamente nueva, y un garaje con puerta eléctrica y taller. La casa se encuentra entre Mjels Sø y Bundsø, rodeada de campos abiertos, y cerca de Nordborg. Precio 850.000 DKK (unos €113.900), unos €949/m².
+
+https://realhunt.co/es/deal/dk-broballe-renovated-house-terrace-114k
+
+### Casa renovada de 3 dormitorios con terreno en Tim, Jutlandia Occidental
+
+117.200 € · Tim, West Jutland · 152 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+La villa fue construida en 1907 y combina el carácter clásico de una villa con la comodidad moderna. La cocina y el baño se renovaron recientemente, y la vivienda cuenta con otras mejoras modernas. La casa tiene 152 metros cuadrados, tres dormitorios y salones luminosos con buena entrada de luz. La parcela mide 2.123 metros cuadrados e incluye zonas exteriores. La etiqueta energética es C. La vivienda está situada en Tim, Jutlandia Occidental, Dinamarca. Precio 875.000 DKK (unos €117.200), unos €771/m².
+
+https://realhunt.co/es/deal/dk-tim-renovated-villa-plot-117k
+
 ### Casa de 4 dormitorios bien cuidada con jardín y chimenea en Breum, Jutlandia Occidental
 
 117.200 € · Breum, West Jutland · 176 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
@@ -685,6 +1053,54 @@ Esta casa de una planta construida en 1973 tiene calificación energética C y 1
 
 https://realhunt.co/es/deal/dk-breum-single-storey-house-garden-117k
 
+### Casa de 3 dormitorios lista para entrar a vivir con jardín y garaje en Als, Jutlandia Septentrional
+
+117.900 € · Als, North Jutland · 132 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa de una sola planta de 132 m2 fue construida en 1971 y está bien conservada y lista para entrar a vivir. Tiene una calificación energética C y se encuentra en una parcela de 800 m2. El jardín ofrece varias zonas de terraza y hay un garaje. La casa se abre desde un recibidor con espacio para la ropa de abrigo hacia una sala de estar en esquina que recibe luz desde varios lados. Está ubicada en el centro de Als, cerca de los servicios cotidianos. Precio 880.000 DKK (unos €117.900), unos €893/m².
+
+https://realhunt.co/es/deal/dk-als-single-storey-villa-garden-118k
+
+### Casa de 2 dormitorios bien conservada con encanto histórico en Bur, Jutlandia Occidental
+
+119.900 € · Bur, West Jutland · 152 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa de ladrillo rojo fue construida en 1930 y está bien conservada. Antiguamente fue la villa del jefe de estación de Bur, lo que le da una historia particular. La casa se ha modernizado de forma continua con el tiempo. La entrada ha sido renovada con techos de yeso y focos empotrados. La vivienda ofrece 152 m2 habitables en una parcela de 1125 m2, con una calificación energética C. Precio 895.000 DKK (unos €119.900), unos €789/m².
+
+https://realhunt.co/es/deal/dk-bur-historic-brick-villa-120k
+
+### Casa de 3 dormitorios bien conservada con jardín y terraza en Skive, Jutlandia Occidental
+
+119.900 € · Skive, West Jutland · 114 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Construida en 1937 como villa de maestro constructor, la casa se ve bien cuidada y conserva detalles originales, y el tejado de hormigón se instaló en 2007. Los 114 m² habitables se reparten en dos plantas, con una cocina abierta a una amplia sala de estar con grandes ventanales, dos salones acogedores y una terraza. En la planta superior hay una gran habitación luminosa con vistas a la zona, otra habitación y un baño, y el sótano añade 70 m² con lavadero, taller, baño y un dormitorio de invitados. La parcela de 695 m² tiene un jardín privado orientado al sur con frutales y arbustos de bayas, una terraza protegida del viento y un carport junto a la casa. La vivienda está a poca distancia de los servicios cotidianos de Skive. Precio 895.000 DKK (unos €119.900), unos €1.052/m².
+
+https://realhunt.co/es/deal/dk-skive-classic-villa-garden-120k
+
+### Casa de 3 dormitorios bien conservada con terraza y garaje en Glyngøre, Jutlandia Occidental
+
+119.900 € · Glyngøre, West Jutland · 138 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta casa bien conservada fue construida en 1952 y está lista para entrar a vivir, con calificación energética C. La cocina abierta y la zona de estar tienen acceso directo a las terrazas, que reciben sol desde la mañana hasta la noche, y el salón con desnivel aporta carácter. Los grandes ventanales dejan entrar mucha luz y conectan el interior con el entorno verde. La vivienda tiene tres dormitorios, un baño, un cuarto de lavado y un sótano con espacios aprovechables para aficiones, almacenaje o un despacho en casa. La parcela de 1348 m2 está rodeada de vegetación, tiene césped y una gran terraza, y se incluye un garaje. Precio 895.000 DKK (unos €119.900), unos €869/m².
+
+https://realhunt.co/es/deal/dk-glyngore-well-kept-villa-terrace-120k
+
+### Casa de 3 dormitorios bien mantenida con jardín y terreno en Hanstholm, Jutlandia Septentrional
+
+119.900 € · Hanstholm, North Jutland · 156 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta casa bien mantenida fue construida en 1966 y ampliada en 1987. Ofrece 156 m2 de superficie habitable en una parcela de 806 m2 y tiene calificación energética C. La distribución incluye una cocina con zona de comedor junto a los dormitorios. El jardín orientado al suroeste da directamente al sistema de senderos y a una zona verde. La propiedad está al final de la calle, en una posición muy privada en la parte baja de Floravænget. Una red de senderos conecta la localidad con la escuela, las instalaciones deportivas de Hanstholm Hallerne, las tiendas y el centro comercial. Precio 895.000 DKK (unos €119.900), unos €769/m².
+
+https://realhunt.co/es/deal/dk-hanstholm-well-maintained-house-garden-120k
+
+### Casa reformada de 4 dormitorios con proximidad al puerto en Nykøbing M, Jutlandia Septentrional
+
+119.900 € · Nykøbing M, North Jutland · 140 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta casa adosada reformada de 1840 se encuentra en la parte antigua de Nykøbing, cerca del centro y del puerto. Se ha renovado recientemente y a fondo en ambas plantas, por lo que todo está sin estrenar y usted sería el primero en utilizarla. La vivienda ofrece 140 m2 habitables, 4 dormitorios y 1 baño en una parcela de 567 m2. A pocos cientos de metros encontrará la zona de Fiskerbyen, áreas verdes, el puerto y la calle peatonal. Un paseo junto al fiordo lleva hacia la playa Østre strand. La calificación energética es C. Precio 895.000 DKK (unos €119.900), unos €856/m².
+
+https://realhunt.co/es/deal/dk-nykobing-m-renovated-town-house-harbour-120k
+
 ### Casa modernizada de 5 dormitorios con terraza cubierta en Grenaa, Jutlandia Oriental
 
 119.900 € · Grenaa, East Jutland · 189 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
@@ -692,6 +1108,54 @@ https://realhunt.co/es/deal/dk-breum-single-storey-house-garden-117k
 Esta casa adosada modernizada está lista para entrar a vivir y fue construida en 1845, con certificado energético C. Tiene 5 dormitorios y 189 m2 de superficie habitable sobre una parcela de 151 m2. Una terraza cubierta ofrece un espacio exterior para disfrutar durante todo el año. La vivienda se ubica en el centro de Grenaa, en una zona popular en el corazón de la ciudad. Tiendas, comercios especializados, cafeterías y otros servicios del centro están a poca distancia a pie o en bicicleta. Precio 895.000 DKK (unos €119.900), unos €634/m².
 
 https://realhunt.co/es/deal/dk-grenaa-modernised-townhouse-covered-terrace-120k
+
+### Casa renovada de 4 dormitorios con terraza y jardín en Ørsted, Jutlandia Oriental
+
+126.600 € · Ørsted, East Jutland · 135 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta luminosa villa de una sola planta, construida en 1961, fue renovada y modernizada, con nuevas ventanas, puertas y tejado instalados en 2011, y tiene calificación energética C. La casa de 135 m2 cuenta con cuatro dormitorios, incluido uno grande de unos 15 m2, y un cuarto de baño con ducha de nicho. La cocina-comedor abierta se conecta con el salón, separados solo por un muro con un paso en arco. El salón da a una terraza protegida por un muro, que crea un patio soleado. La parcela de 810 m2, en el extremo sur de la localidad, tiene arriates de piedra natural, una zona pavimentada que lleva a un anexo o taller de 19 m2 y un cobertizo para coche de ladrillo de unos 20 m2. Precio 945.000 DKK (unos €126.600), unos €938/m².
+
+https://realhunt.co/es/deal/dk-orsted-renovated-villa-courtyard-127k
+
+### Lista para entrar a vivir, casa de 6 dormitorios con jardín en Lem, Jutlandia Occidental
+
+128.600 € · Lem, West Jutland · 158 m² · 6 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta casa modernizada fue construida en 1909 y está lista para entrar a vivir. La distribución está bien pensada, con estancias luminosas y funcionales que se adaptan a parejas y familias con hijos. La vivienda ofrece 158 m2 habitables, 6 dormitorios y una parcela de 807 m2 con jardín. La planta baja tiene una entrada, un cuarto de baño y una práctica zona de lavandería con entrada propia. Está situada en el centro de Lem, cerca de los servicios cotidianos. La calificación energética es C. Precio 960.000 DKK (unos €128.600), unos €814/m².
+
+https://realhunt.co/es/deal/dk-lem-modernized-villa-garden-129k
+
+### Casa de 3 dormitorios bien conservada con balcón orientado al este en Fjellerup, Fionia
+
+133.300 € · Fjellerup, Funen · 174 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa de dos plantas, bien conservada, fue construida en 1914 y tiene calificación energética C. Ofrece 174 m² de superficie habitable en una parcela de 570 m². La planta baja tiene una cocina central conectada al lavadero, al cuarto de baño y al salón, que tiene espacio para un conjunto de sofás y una zona de comedor. En la planta superior, tres habitaciones se distribuyen alrededor de un descansillo, y una de ellas tiene salida directa a un pequeño balcón orientado al este para disfrutar del sol de la mañana. Precio 995.000 DKK (unos €133.300), unos €766/m².
+
+https://realhunt.co/es/deal/dk-fjellerup-two-storey-villa-133k
+
+### Casa de 4 dormitorios bien conservada con jardín y vistas en Flemming, Jutlandia Oriental
+
+133.300 € · Flemming, East Jutland · 148 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa bien conservada fue construida en 1932 y renovada en 2005, y conserva su clásico aspecto de ladrillo rojo junto con un confort moderno. La superficie habitable es de 148 m² distribuidos en 4 habitaciones. Un sótano aprovechable de 90 m² ofrece espacio extra para un taller de afición, almacenamiento o un taller. La parcela de 687 m² tiene un jardín trasero que linda con campos abiertos, con vistas despejadas y un entorno rural tranquilo. La etiqueta energética es C. Precio 995.000 DKK (unos €133.300), unos €901/m².
+
+https://realhunt.co/es/deal/dk-flemming-well-kept-villa-views-133k
+
+### Casa de 3 dormitorios bien mantenida con garaje y taller en Vrå, Jutlandia Septentrional
+
+133.300 € · Vrå, North Jutland · 165 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa de 1½ plantas de 1906 está bien mantenida y parcialmente renovada. Entre 1998 y 2010 se realizó una gran renovación, que incluyó un tejado nuevo desde 2000. La casa ofrece 165 metros cuadrados con una distribución bien pensada. Hay tres dormitorios amplios en la misma planta, además de un taller y un garaje. La parcela de 605 metros cuadrados tiene zonas exteriores diseñadas por su sencillez y funcionalidad. La calificación energética es C. Precio 995.000 DKK (unos €133.300), unos €808/m².
+
+https://realhunt.co/es/deal/dk-vraa-partly-renovated-house-workshop-133k
+
+### Casa de 5 dormitorios bien conservada con jardín y garaje en Nybølle, Fionia
+
+133.300 € · Nybølle, Funen · 156 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-11-30
+
+Esta villa fue construida en 1900 y tiene una calificación energética C, con una parcela de 767 m2. El baño se renovó en 2020 e incluye un plato de ducha empotrado, la caldera de gas se cambió en julio de 2026 y los tejados de la casa y del garaje se sustituyeron en 2015 y 2016, sin tejado de amianto. La casa fue pintada por fuera en 2026, y el salón tiene grandes ventanales hacia el jardín y una estufa de leña. El jardín privado recibe sol casi todo el día e incluye árboles frutales y varios rincones acogedores. La propiedad cuenta con un garaje de 45 m2 con taller y un cobertizo para coche de 22 m2. Está a 10 minutos en coche de Ringe, 15 minutos de Faaborg y 20 minutos de la autopista cerca de Odense. Precio 995.000 DKK (unos €133.300), unos €854/m².
+
+https://realhunt.co/es/deal/dk-nybolle-well-maintained-villa-garden-133k
 
 ### Casa renovada de 4 dormitorios con garaje en Gjerlev, Jutlandia Oriental
 
@@ -709,6 +1173,14 @@ Una casita con tejado de paja en Strynø, una isla diminuta del archipiélago de
 
 https://realhunt.co/es/deal/dk-stryno-93k-eb6b42
 
+### Casa de 4 dormitorios bien mantenida con jardín y terreno en Hover, Jutlandia Occidental
+
+97.200 € · Hover, West Jutland · 110 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Esta villa bien mantenida fue construida en 1939 y tiene certificado energético C. La distribución es funcional y el espacio está bien aprovechado, con agradables zonas exteriores. La parcela mide 1631 m2. Hover es una comunidad local tranquila rodeada de paisajes naturales, con guardería y la escuela libre Torsted cerca. Tiendas, colegio y guarderías están a poca distancia en Spjald. La vivienda tiene 4 dormitorios y 110 m2 de superficie. Precio 725.000 DKK (unos €97.200), unos €884/m².
+
+https://realhunt.co/es/deal/dk-hover-well-maintained-villa-garden-97k
+
 ### Casa de campo de ladrillo rojo con cuatro dormitorios y jardín cerrado
 
 99.900 € · Øster Kippinge, Falster · 132 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-10-11
@@ -725,6 +1197,14 @@ Esta villa de una sola planta construida en 1967 ha sido renovada por completo y
 
 https://realhunt.co/es/deal/dk-dalbyover-updated-villa-heat-pump-100k
 
+### Casa renovada de 3 dormitorios con gran parcela en Hurup Thy, Jutlandia Septentrional
+
+103.800 € · Hurup Thy, North Jutland · 127 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Esta villa fue construida en 1938 y tiene un interior completamente renovado que ofrece confort moderno. La vivienda tiene 127 metros cuadrados de superficie habitable y una distribución bien planificada. La planta baja incluye una entrada amplia. La parcela cubre 1.135 metros cuadrados, lo que deja espacio para la privacidad y las actividades al aire libre. La casa da a un recinto ferial para animales y a una zona verde. Está situada en el centro, cerca de los servicios de la localidad, y tiene calificación energética C. Precio 775.000 DKK (unos €103.800), unos €817/m².
+
+https://realhunt.co/es/deal/dk-hurup-thy-renovated-house-large-plot-104k
+
 ### Casa de 5 dormitorios bien conservada con vistas en Sønder Felding, Jutlandia Occidental
 
 105.200 € · Sønder Felding, West Jutland · 152 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
@@ -732,6 +1212,22 @@ https://realhunt.co/es/deal/dk-dalbyover-updated-villa-heat-pump-100k
 Construida en 1964, esta villa se encuentra en una parcela de 1.683 m2 en las afueras de Sønder Felding, justo dentro del cartel de la localidad. Desde la zona de estar hay vistas a campos abiertos y entornos verdes. La propiedad se describe como bonita y bien cuidada, con una distribución que funciona bien en el día a día. El amplio salón tiene grandes ventanales que enmarcan el paisaje. La vivienda tiene 5 dormitorios y 152 m2, con un baño. Cuenta con certificado energético C. Precio 785.000 DKK (unos €105.200), unos €692/m².
 
 https://realhunt.co/es/deal/dk-sonder-felding-villa-field-views-105k
+
+### Casa renovada de 4 dormitorios con planta abierta en Rom, Jutlandia Occidental
+
+106.500 € · Rom, West Jutland · 127 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+La villa está totalmente renovada y fue construida en 1969. Tiene 127 metros cuadrados y cuatro habitaciones, incluido un salón luminoso y amplio. Una distribución abierta conecta la cocina moderna con el salón, y los grandes ventanales dejan entrar mucha luz. La cocina está equipada con materiales con estilo y tiene mucho espacio para cocinar y reunirse. La certificación energética es B y la parcela mide 988 metros cuadrados. La casa está a pocos kilómetros de Lemvig. Precio 795.000 DKK (unos €106.500), unos €839/m².
+
+https://realhunt.co/es/deal/dk-rom-renovated-house-open-plan-106k
+
+### Casa de 3 dormitorios modernizada con jardín y sótano en Strandby, Jutlandia Septentrional
+
+106.500 € · Strandby, North Jutland · 108 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Construida en 1950, esta casa de dos plantas revocada fue ampliada en 2012, se ha modernizado de forma continua y acaba de ser pintada. La superficie habitable es de 108 m2 más un sótano de 56 m2, con un salón luminoso, una cocina blanca, un baño con ducha empotrada y suelo radiante. La vivienda tiene armarios empotrados en los dormitorios y un cuarto infantil con salida propia al jardín. La parcela tiene 454 m2 y se encuentra en un jardín cerrado con una gran terraza. Las construcciones auxiliares incluyen un carport de 34 m2 y un cobertizo de 16 m2, y la calificación energética es C. Precio 795.000 DKK (unos €106.500), unos €986/m².
+
+https://realhunt.co/es/deal/dk-strandby-modernized-house-terrace-106k
 
 ### Casa modernizada de 3 dormitorios con vistas y terreno en Tisted, Jutlandia Septentrional
 
@@ -757,6 +1253,22 @@ Esta villa bien mantenida fue construida en 1914 y tiene calificación energéti
 
 https://realhunt.co/es/deal/dk-norager-bright-villa-garden-106k
 
+### Casa de 3 dormitorios bien mantenida con garaje y terreno en Agerskov, Jutlandia Meridional
+
+110.600 € · Agerskov, South Jutland · 124 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Esta villa bien mantenida se encuentra en la tranquila zona residencial de Åbakken, en Agerskov. La superficie habitable es de 124 m², con una galería acristalada integrada de 23 m². La parcela mide 947 m² e incluye un amplio garaje de 32 m² y un anexo de 10 m². La casa tiene una cubierta de tipo built-up con poca pendiente y se calienta con gas natural y una bomba de calor, con etiqueta energética C. En el interior hay una entrada con recibidor, una sala de estar, un aseo de invitados, dos habitaciones infantiles, un dormitorio con armarios empotrados y un baño con spa y ducha empotrada. Precio 825.000 DKK (unos €110.600), unos €892/m².
+
+https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k
+
+### Casa modernizada de 4 dormitorios con jardín y anexos en Åhøjrup, Fionia
+
+119.900 € · Åhøjrup, Funen · 130 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+La villa fue construida en 1874 y tiene calificación energética C. El propietario actual la ha modernizado de forma continua, incluido el cambio de tejado en 2009, y el próximo propietario podrá seguir dándole su propio sello. La planta baja cuenta con un lavadero con buen espacio de armarios, una cocina abierta a una amplia sala de estar con despensa, y un salón con estufa de leña. Un baño de invitados y un dormitorio con vestidor de paso y baño propio completan la planta baja. La primera planta está totalmente aprovechada, con un amplio rellano que da acceso a dos habitaciones más. El jardín de 1.399 m2 es sobre todo césped con algunos árboles y parterres, se incluyen un buen taller y un anexo exterior, y las tiendas, la escuela y la guardería están a pocos minutos. Precio 895.000 DKK (unos €119.900), unos €922/m².
+
+https://realhunt.co/es/deal/dk-aahojrup-modernised-house-garden-120k
+
 ### Casa modernizada de 3 dormitorios con gran jardín en Tim, Jutlandia Occidental
 
 119.900 € · Tim, West Jutland · 180 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
@@ -765,6 +1277,14 @@ Esta villa lista para entrar a vivir se construyó en 1954, tiene calificación 
 
 https://realhunt.co/es/deal/dk-tim-modernized-house-garden-120k
 
+### Casa modernizada de 5 dormitorios con jardín y garaje en Ravnkilde, Jutlandia Septentrional
+
+120.300 € · Ravnkilde, North Jutland · 137 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Esta casa de 137 m2, construida en 1973, tiene calificación energética C y se asienta sobre una parcela de 706 m2. La cocina se modernizó en 2017 con muebles de AUBO y hornos dobles, y el cuarto de lavado y el baño tienen calefacción por suelo radiante. El garaje se renovó por completo en 2022 con tejado nuevo, puerta eléctrica nueva y una puerta nueva. La amplia sala de estar está dividida en una sala de TV y un comedor, y la casa ofrece cuatro buenas habitaciones y un gran dormitorio. Ravnkilde es una aldea con una escuela libre hasta 6.º curso, con naturaleza y bosque cerca y comercios de alimentación a pocos minutos. Precio 898.000 DKK (unos €120.300), unos €878/m².
+
+https://realhunt.co/es/deal/dk-ravnkilde-modernized-house-garden-120k
+
 ### Casa bien mantenida de 6 dormitorios con vistas en Davding, Jutlandia Oriental
 
 120.500 € · Davding, East Jutland · 180 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
@@ -772,6 +1292,46 @@ https://realhunt.co/es/deal/dk-tim-modernized-house-garden-120k
 Construida en 1922, esta villa familiar se amplió y renovó en 1998 y se ha mantenido y actualizado con regularidad a lo largo del tiempo. La superficie habitable es de 180 m² con un sótano de 106 m², lo que ofrece amplio espacio para toda la familia. La cocina, más reciente, es elegante y funcional. La propiedad se encuentra en una parcela de 542 m² con vistas a campos abiertos, en un entorno tranquilo y natural. La calificación energética es C. Precio 899.000 DKK (unos €120.500), unos €669/m².
 
 https://realhunt.co/es/deal/dk-davding-maintained-villa-views-120k
+
+### Casa de una planta renovada de 3 dormitorios con terraza en Assens, Jutlandia Septentrional
+
+124.000 € · Assens, North Jutland · 149 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Esta villa de una sola planta fue construida en 1962 y renovada en 2019, y está lista para entrar a vivir. La vivienda tiene 149 m2 de superficie habitable, 3 dormitorios y 1 baño, además de una amplia terraza. La propiedad tiene calificación energética B y se encuentra en una parcela de 1085 m2. Está ubicada en una zona residencial tranquila y consolidada de Assens, cerca de escuelas, guarderías, tiendas y un supermercado. Se accede fácilmente a un pabellón deportivo, clubes deportivos, caminos seguros y entornos verdes. Precio 925.000 DKK (unos €124.000), unos €832/m².
+
+https://realhunt.co/es/deal/dk-assens-renovated-house-terrace-124k
+
+### Casa renovada de 3 dormitorios con jardín y terreno en Ørum, Jutlandia Oriental
+
+129.300 € · Ørum, East Jutland · 148 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+La villa se construyó en 1957 y pasó por una gran renovación en 2019, que incluyó una cocina y un baño nuevos. Tiene calificación energética C y se encuentra en una parcela de 1397 m2 en una calle tranquila y cerrada de Ørum. La distribución se reparte en dos plantas, con la cocina conectada al salón para que cocinar y comer se combinen con el tiempo compartido. Unas puertas dobles abren el salón hacia el jardín. La primera planta tiene tres dormitorios, un baño adicional y un rellano, y uno de los dormitorios tiene salida a un balcón. Precio 965.000 DKK (unos €129.300), unos €874/m².
+
+https://realhunt.co/es/deal/dk-orum-renovated-house-garden-129k
+
+### Casa modernizada de 5 dormitorios con jardín y dependencias en Brovst, Jutlandia Septentrional
+
+130.000 € · Brovst, North Jutland · 130 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Esta villa de una planta fue construida en 1976, ha sido modernizada y mantenida a lo largo del tiempo, y cuenta con una cubierta de tejado más reciente. Ofrece una superficie habitable de 130 metros cuadrados, una cocina con zona de comedor y un salón que dan ambos a una terraza, y un baño con ducha y suelo radiante. La parcela cerrada de 960 metros cuadrados incluye un amplio césped, un jardín fácil de mantener y varias terrazas. Dispone de un garaje integrado con cuarto de herramientas y de un anexo independiente de 26 metros cuadrados con dos estancias adecuadas para taller, sala de hobbies o almacenaje, además de espacio para un remolque. La vivienda está en una zona tranquila y apta para niños, cerca de espacios verdes comunes, un parque infantil y un campo de juego, con acceso a pie al centro de la ciudad, tiendas, biblioteca, colegio, guardería y un centro deportivo y cultural. Hay posibilidad de fibra de Norlys y antena comunitaria, y la propiedad está lista para entrar a vivir. Precio 970.000 DKK (unos €130.000), unos €1.000/m².
+
+https://realhunt.co/es/deal/dk-brovst-modernised-house-garden-130k
+
+### Casa de 4 dormitorios bien conservada con jardín en Dalbyover, Jutlandia Oriental
+
+133.300 € · Dalbyover, East Jutland · 159 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Esta villa de ladrillo de 1935 está bien conservada y lista para entrar a vivir, y combina el encanto clásico con la comodidad moderna. Tiene 159 m2 de superficie habitable, 4 dormitorios y 1 baño. Las fachadas con carácter, una bonita escalera y los grandes ventanales dejan entrar la luz natural en el corazón de la casa. La parcela tiene 995 m2 con espacios exteriores singulares, y la casa cuenta con paneles solares y calificación energética C. La distribución y las soluciones energéticas están pensadas para la vida familiar moderna. Precio 995.000 DKK (unos €133.300), unos €838/m².
+
+https://realhunt.co/es/deal/dk-dalbyover-brick-villa-solar-panels-133k
+
+### Casa bien cuidada de 5 dormitorios con terraza y jardín en Skive, Jutlandia Occidental
+
+133.300 € · Skive, West Jutland · 121 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-11-30
+
+Construida en 1964 y ampliada en 2020, esta villa de ladrillo rojo ha sido bien mantenida, con tejado y ventanas más recientes y paneles solares. La vivienda ofrece 121 m² de superficie habitable más un sótano de 18 m² adecuado para aficiones, almacenaje o un taller, y la parcela mide 622 m². En el interior, una cocina moderna y funcional se abre al comedor y a la sala de estar, y los grandes ventanales aportan mucha luz. La sala de estar comunica directamente con una terraza parcialmente cubierta, y la casa tiene cinco dormitorios, uno de ellos principal, junto con cuatro habitaciones adicionales que pueden usarse para niños, un despacho o una afición. El jardín trasero cerrado tiene seto en los linderos, un gran césped y un trampolín empotrado, y un camino de entrada pavimentado conduce a un carport y un taller en una tranquila calle residencial en el sur de Skive, cerca de la escuela Brårup, tiendas, instalaciones deportivas, KCL Limfjord y buenos senderos. Precio 995.000 DKK (unos €133.300), unos €1.102/m².
+
+https://realhunt.co/es/deal/dk-skive-family-villa-garden-133k
 
 ### Casa familiar con gran jardín, terraza soleada, garaje y espacio para hobbies
 
@@ -829,6 +1389,102 @@ https://realhunt.co/es/deal/dk-fjerritslev-99k-69e4a9
 
 https://realhunt.co/es/deal/dk-dybvad-99k-f51461
 
+### Casa de 2 dormitorios cuidada y actualizada con bomba de calor en Stouby, Jutlandia Oriental
+
+106.500 € · Stouby, East Jutland · 115 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa de ladrillo rojo de 1947, bien conservada, se encuentra en una zona tranquila de Stouby. La casa tiene dos plantas, una buena distribución y 115 metros cuadrados bien aprovechados. Ha sido modernizada de forma continua con varias mejoras que la hacen funcional y actual. Una bomba de calor aire-agua más reciente favorece una vida cotidiana eficiente en energía y con bajos costes de funcionamiento, y la vivienda cuenta con certificado energético B. La parcela mide 595 metros cuadrados y la casa tiene 2 dormitorios y 1 baño. Precio 795.000 DKK (unos €106.500), unos €926/m².
+
+https://realhunt.co/es/deal/dk-stouby-updated-brick-villa-106k
+
+### Casa de 4 dormitorios bien mantenida con galería y terreno en Melholt, Jutlandia Septentrional
+
+107.100 € · Melholt, North Jutland · 108 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa energéticamente eficiente se construyó en 1977 y tiene certificado energético A2010. Está bien mantenida y ofrece 108 metros cuadrados de superficie habitable. Una amplia galería acristalada aporta espacio extra para disfrutar del entorno. La parcela mide 1.883 metros cuadrados. Melholt es un pueblo tranquilo, a poca distancia en coche de Asaa, con tiendas de alimentación e instituciones de guardería. Las zonas de bosque y las playas del Kattegat están a poca distancia. Precio 799.000 DKK (unos €107.100), unos €992/m².
+
+https://realhunt.co/es/deal/dk-melholt-energy-efficient-villa-107k
+
+### Casa de 4 dormitorios bien mantenida con jardín y vistas en Grænge, Selandia Occidental y Meridional
+
+113.200 € · Grænge, West and South Zealand · 128 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa bien mantenida fue construida en 1900 y tiene una calificación energética C. Ofrece 4 dormitorios y 128 m2 de superficie habitable. La sala luminosa tiene espacio para una zona de sofás y una zona de comedor. La cocina tiene muebles blancos y una buena superficie de trabajo. La propiedad se encuentra en una parcela de 593 m2 con jardín y vistas a campos abiertos. Precio 845.000 DKK (unos €113.200), unos €884/m².
+
+https://realhunt.co/es/deal/dk-graenge-maintained-villa-garden-views-113k
+
+### Casa moderna de 4 dormitorios con jardín en Nørre Nissum, Jutlandia Occidental
+
+115.900 € · Nørre Nissum, West Jutland · 130 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa lista para entrar a vivir se encuentra en Elleparken 6, en Nørre Nissum, y fue construida en 1979 con certificado energético C. La cocina se instaló en 2023 y las ventanas se reemplazaron en 2013. La distribución, pensada para familias, incluye un amplio recibidor y un invernadero. La vivienda cuenta con 4 dormitorios y 130 m2 de superficie habitable en una parcela de 900 m2 con jardín verde. Precio 865.000 DKK (unos €115.900), unos €892/m².
+
+https://realhunt.co/es/deal/dk-norre-nissum-modern-house-garden-116k
+
+### Casa modernizada de 3 dormitorios con terreno en Højslev, Jutlandia Occidental
+
+119.900 € · Højslev, West Jutland · 131 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa fue construida en 1952 y se ha ido modernizando con el tiempo, incluida la cocina y algunas paredes que se han derribado para abrir espacios. La casa se presenta bien cuidada, con un acabado gris y tejas rojas. Ofrece 131 m2 de superficie habitable repartidos en 3 dormitorios, se asienta sobre una parcela de 1.198 m2 y tiene una calificación energética C. Está en Skolevej, una tranquila calle residencial con un corto paseo o trayecto en bicicleta hasta la escuela. Dagli' Brugsen, una carnicería, una pizzería y el Højslev Kro están a distancia andando, y los niños pueden ir en bicicleta hasta el Arena. Precio 895.000 DKK (unos €119.900), unos €915/m².
+
+https://realhunt.co/es/deal/dk-hojslev-modernised-villa-quiet-street-120k
+
+### Casa de 3 dormitorios bien mantenida con gran parcela en Rude, Selandia Occidental y Meridional
+
+119.900 € · Rude, West and South Zealand · 143 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa bien mantenida fue construida en 1914 y se encuentra en un entorno tranquilo y rural en Rude. La vivienda tiene una distribución funcional con una buena planta superior y espacio para la familia, las aficiones y el almacenamiento. Se asienta sobre una gran parcela de 1.343 metros cuadrados, con espacio tanto en el interior como en el exterior. La etiqueta energética es C. Los compradores tienen buenas oportunidades para dar su propio sello a la casa. Precio 895.000 DKK (unos €119.900), unos €838/m².
+
+https://realhunt.co/es/deal/dk-rude-well-maintained-villa-120k
+
+### Casa de 2 dormitorios bien cuidada con jardín y taller en Glyngøre, Jutlandia Occidental
+
+119.900 € · Glyngøre, West Jutland · 118 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta casa de ladrillo amarillo, bien cuidada, fue construida en 1972 y se renueva de forma continua. Ofrece 118 m² de superficie habitable con una distribución buena y funcional, con 2 dormitorios y 1 baño. La parcela mide 896 m² e incluye un jardín privado y un taller. La etiqueta energética es C. La vivienda se encuentra en la atractiva localidad de Glyngøre, cerca de la naturaleza, el bosque, la playa y el fiordo. Es ideal para familias, personas mayores y parejas que buscan un entorno tranquilo cerca de la naturaleza. Precio 895.000 DKK (unos €119.900), unos €1.016/m².
+
+https://realhunt.co/es/deal/dk-glyngore-renovated-villa-garden-120k
+
+### Casa renovada de 4 dormitorios con vistas y parcela en Tryggelev, Fionia
+
+126.600 € · Tryggelev, Funen · 144 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa fue construida en 1980 y ha sido renovada, con una cocina más moderna de 2018, conexión a la red de calefacción urbana en 2023 y puertas y ventanas sustituidas en 2024. La superficie habitable es de 144 metros cuadrados repartidos en dos plantas, con cinco habitaciones en total y cuatro dormitorios. Se encuentra en una calle sin salida muy tranquila. La parcela tiene 988 metros cuadrados y ofrece vistas a campos abiertos y bosque. No existe obligación de residencia, por lo que también puede usarse como casa de vacaciones. Precio 945.000 DKK (unos €126.600), unos €879/m².
+
+https://realhunt.co/es/deal/dk-tryggelev-renovated-house-views-127k
+
+### Casa renovada de 2 dormitorios con jardín y vistas en Hønkys, Jutlandia Meridional
+
+126.600 € · Hønkys, South Jutland · 120 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Construida en 1912 y con certificado energético A2010, esta casa fue excavada en 2014 y 2015, cuando se vertió una nueva cimentación y se instalaron suelos nuevos con calefacción por suelo radiante en toda la vivienda, excepto en la sala de calderas. Todas las ventanas y puertas se sustituyeron en 2014 por ventanas de triple acristalamiento, y la cocina y el baño nuevos se instalaron entre 2014 y 2015. La vivienda cuenta con una cocina abierta conectada al salón, dos dormitorios, un baño con ducha empotrada, una zona de lavado y caldera, espacio para un despacho en casa y un gran anexo polivalente. La parcela mide 3683 m2 e incluye una terraza soleada, un amplio césped, abetos antiguos y altos tuyas, además de vistas a los campos circundantes. Hellevad, con colegio, guardería y club deportivo, está a cinco minutos en coche, y hay una parada de autobús a pocos minutos a pie de la casa. Los supermercados de Rødekro están a cinco minutos en coche. Precio 945.000 DKK (unos €126.600), unos €1.055/m².
+
+https://realhunt.co/es/deal/dk-honkys-renovated-house-garden-127k
+
+### Bien cuidada casa de 5 dormitorios con parcela grande en Købelev, Selandia Occidental y Meridional
+
+127.200 € · Købelev, West and South Zealand · 156 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta casa de entramado de madera se construyó en 1900 y está bien cuidada, con un encanto tradicional. El tejado es de 2018 y la vivienda se calienta con calefacción geotérmica de alta eficiencia, con calificación energética B. Ofrece 5 dormitorios, 1 baño y 156 m2 de superficie habitable. La parcela mide 2.217 m2 e incluye un amplio patio con espacio para aparcar, jugar y disfrutar del exterior. La propiedad está cerca de bosques y de la naturaleza, en un entorno rural tranquilo. Precio 949.000 DKK (unos €127.200), unos €815/m².
+
+https://realhunt.co/es/deal/dk-kobelev-half-timbered-house-forest-127k
+
+### Casa de 2 dormitorios lista para entrar con terreno en Østervrå, Jutlandia Septentrional
+
+130.700 € · Østervrå, North Jutland · 150 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa de 150 m² construida en 1945 se encuentra en el centro de Østervrå y está lista para entrar a vivir. Se ha renovado de forma continua y se conserva muy bien tanto por dentro como por fuera. El tejado de eternit negro fue renovado recientemente y podría recibir una cubierta de tejas de hormigón si se desea. La mayoría de las ventanas son de PVC, y algunas son de caoba. La parcela mide 403 m² y la casa tiene calificación energética C. La zona de lavadero también funciona como entrada, con muebles blancos, encimera gris oscura con fregadero, baldosas de clínker negras y suelo radiante. Precio 975.000 DKK (unos €130.700), unos €871/m².
+
+https://realhunt.co/es/deal/dk-ostervraa-renovated-villa-plot-131k
+
+### Casa de 5 dormitorios bien conservada con terraza y vistas en Skørringe, Selandia Occidental y Meridional
+
+132.000 € · Skørringe, West and South Zealand · 163 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa de una planta, bien mantenida, fue construida en 1964 y ofrece 163 metros cuadrados de superficie habitable. Está construida en ladrillo rojo con tejas de hormigón y tiene una calificación energética C. La parcela mide 800 metros cuadrados y la casa tiene vistas a la naturaleza abierta. En el interior hay dos habitaciones infantiles y un dormitorio con armarios empotrados, además de un cuarto de baño con ducha, inodoro, lavabo y suelo de baldosas calefactado. El salón orientado al sur tiene una estufa de leña y da a una terraza también orientada al sur con toldo, mientras que la cocina abierta cuenta con un mobiliario de cocina de 2012, electrodomésticos más recientes, una placa de cocina y espacio para cuatro personas en la zona de comedor. Precio 985.000 DKK (unos €132.000), unos €810/m².
+
+https://realhunt.co/es/deal/dk-skorringe-villa-nature-views-132k
+
 ### Casa de 4 dormitorios bien conservada con parcela de 795 m2 en Asp, Jutlandia Occidental
 
 132.000 € · Asp, West Jutland · 199 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
@@ -837,6 +1493,22 @@ Esta villa bien conservada se construyó en 1977 y tiene calificación energéti
 
 https://realhunt.co/es/deal/dk-asp-well-maintained-villa-132k
 
+### Casa renovada de 4 dormitorios con detalles rústicos y gran parcela en Lyngby, Jutlandia Oriental
+
+133.300 € · Lyngby, East Jutland · 152 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta casa familiar de 152 m2 fue construida en 1924 y ha sido renovada por completo. Tiene una calificación energética C. La planta baja cuenta con un recibidor, una cocina de 2014 con focos y un amplio comedor. La casa se encuentra en una parcela de 1.020 m2 en la localidad de Lyngby, cerca de Trustrup. El anuncio describe el entorno como tranquilo y apto para niños. Precio 995.000 DKK (unos €133.300), unos €877/m².
+
+https://realhunt.co/es/deal/dk-lyngby-renovated-house-large-plot-133k
+
+### Casa renovada de 3 dormitorios con terreno en Harboøre, Jutlandia Occidental
+
+133.300 € · Harboøre, West Jutland · 168 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta casa familiar en Skolegade 4, en Harboøre, fue construida en 1959 y está lista para entrar a vivir. La planta baja se renovó en 2022 y la planta superior en 2023. La vivienda ofrece 168 metros cuadrados habitables con habitaciones luminosas y materiales acabados. Se encuentra en una parcela de 763 metros cuadrados y tiene una calificación energética C. La casa combina un carácter clásico con un interior moderno y bien cuidado. Precio 995.000 DKK (unos €133.300), unos €793/m².
+
+https://realhunt.co/es/deal/dk-harboore-renovated-family-villa-133k
+
 ### Casa renovada de 5 dormitorios con jardín en Errindlev, Selandia Occidental y Meridional
 
 133.300 € · Errindlev, West and South Zealand · 223 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
@@ -844,6 +1516,14 @@ https://realhunt.co/es/deal/dk-asp-well-maintained-villa-132k
 Esta villa de 1900 totalmente renovada está lista para entrar a vivir. Ofrece 223 m² de superficie habitable repartidos en una planta y media, con mucho espacio para una familia numerosa. La parcela de 1.069 m² se encuentra en el encantador pueblo de Errindlev. La propiedad está situada en una ubicación idílica junto al estanque del pueblo. La planta baja tiene una entrada, un amplio y práctico cuarto de lavado con acceso directo al jardín interior y una cocina luminosa. La calificación energética es C. Precio 995.000 DKK (unos €133.300), unos €598/m².
 
 https://realhunt.co/es/deal/dk-errindlev-renovated-house-garden-133k
+
+### Casa de 3 dormitorios muy bien mantenida con garaje y chimenea en Mellerup, Jutlandia Oriental
+
+133.700 € · Mellerup, East Jutland · 120 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-11-30
+
+Esta villa muy bien mantenida fue construida en 1973 y tiene certificado energético C, con ventanas de 2005 y calefacción urbana instalada. Se encuentra en una zona tranquila a poca distancia del fiordo de Randers. La parcela de 873 m2 tiene una amplia zona embaldosada con espacio para una caravana, un remolque y varios coches, además de césped y una terraza cubierta. En el interior hay tres habitaciones, incluido un dormitorio, un baño con ducha, bañera y calefacción por suelo radiante, y una cocina con zona de comedor. La sala de estar en ángulo tiene suelos de parqué de haya, una estufa de leña y acceso a la terraza cubierta. Un garaje de ladrillo y un cobertizo para herramientas completan la propiedad, y la tienda y las escuelas están a unos 6,7 km. Precio 998.000 DKK (unos €133.700), unos €1.114/m².
+
+https://realhunt.co/es/deal/dk-mellerup-well-maintained-house-fjord-134k
 
 ### Casa modernizada que da a campos verdes en Stoholm
 

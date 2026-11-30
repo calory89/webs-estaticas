@@ -1,6 +1,6 @@
 # Las regiones con mejor nota para comprar una casa barata (2026)
 
-Entre las 54 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en North Jutland, Dinamarca (90, precio mediano de 97.200 €); Funen, Dinamarca (90, precio mediano de 93.100 €); West Jutland, Dinamarca (89, precio mediano de 105.200 €).
+Entre las 56 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en North Jutland, Dinamarca (89, precio mediano de 103.800 €); Funen, Dinamarca (89, precio mediano de 93.200 €); Valencia, España (89, precio mediano de 145.000 €).
 
 La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 30 de noviembre de 2026.
 
@@ -10,23 +10,25 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Región | País | Casas | Nota mediana | Mejor nota | Precio mediano | Mediana €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
-| North Jutland | Dinamarca | 40 | 90 | 98 | 97.200 € | 623 € |
-| Funen | Dinamarca | 8 | 90 | 94 | 93.100 € | 717 € |
-| West Jutland | Dinamarca | 19 | 89 | 93 | 105.200 € | 663 € |
+| North Jutland | Dinamarca | 67 | 89 | 98 | 103.800 € | 740 € |
+| Funen | Dinamarca | 14 | 89 | 94 | 93.200 € | 790 € |
 | Valencia | España | 6 | 89 | 91 | 145.000 € | 1.225 € |
+| West Jutland | Dinamarca | 47 | 88 | 93 | 113.900 € | 771 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
 | Almería | España | 14 | 88 | 92 | 89.000 € | 1.144 € |
+| South Jutland | Dinamarca | 13 | 88 | 91 | 106.500 € | 813 € |
 | Calabria | Italia | 7 | 88 | 91 | 30.000 € | 700 € |
 | Pennsylvania | Estados Unidos | 7 | 88 | 93 | 85.929 € | 872 € |
 | Nova Scotia | Canadá | 6 | 88 | 94 | 127.100 € | 930 € |
 | Crete | Grecia | 25 | 87 | 93 | 135.000 € | 1.381 € |
 | Granada | España | 20 | 87 | 94 | 95.000 € | 914 € |
-| East Jutland | Dinamarca | 9 | 87 | 94 | 106.900 € | 634 € |
+| East Jutland | Dinamarca | 18 | 87 | 94 | 120.500 € | 750 € |
 | Haute-Vienne | Francia | 7 | 87 | 92 | 98.975 € | 750 € |
 | Guarda | Portugal | 5 | 87 | 93 | 135.000 € | 841 € |
 | Podlaskie | Polonia | 5 | 87 | 88 | 71.971 € | 1.087 € |
 | Wakayama | Japón | 5 | 87 | 91 | 34.960 € | s. d. |
 | Vienne | Francia | 14 | 86 | 92 | 122.000 € | 988 € |
+| West and South Zealand | Dinamarca | 8 | 85 | 91 | 119.900 € | 815 € |
 | Lorraine | Francia | 7 | 85 | 89 | 110.000 € | 735 € |
 | Abruzzo | Italia | 5 | 85 | 87 | 59.000 € | 556 € |
 | Andalusia | España | 5 | 85 | 88 | 130.000 € | 639 € |
@@ -70,7 +72,7 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.146 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.231 anuncios escogidos (el 43% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

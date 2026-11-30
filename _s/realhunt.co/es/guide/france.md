@@ -42,9 +42,9 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 
 ### Compara Francia
 
+- [Francia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-france)
 - [Francia vs España](https://realhunt.co/es/countries/france-vs-spain)
 - [Francia vs Italia](https://realhunt.co/es/countries/france-vs-italy)
-- [Francia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-france)
 - [Francia vs Grecia](https://realhunt.co/es/countries/france-vs-greece)
 - [Francia vs Estados Unidos](https://realhunt.co/es/countries/france-vs-united-states)
 - [Francia vs Portugal](https://realhunt.co/es/countries/france-vs-portugal)

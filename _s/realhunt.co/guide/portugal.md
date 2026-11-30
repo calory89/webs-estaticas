@@ -42,9 +42,9 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 ### Compare Portugal
 
 - [Portugal vs France](https://realhunt.co/countries/france-vs-portugal)
+- [Portugal vs Denmark](https://realhunt.co/countries/denmark-vs-portugal)
 - [Portugal vs Spain](https://realhunt.co/countries/portugal-vs-spain)
 - [Portugal vs Italy](https://realhunt.co/countries/italy-vs-portugal)
-- [Portugal vs Denmark](https://realhunt.co/countries/denmark-vs-portugal)
 - [Portugal vs Greece](https://realhunt.co/countries/greece-vs-portugal)
 - [Portugal vs United States](https://realhunt.co/countries/portugal-vs-united-states)
 - [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)

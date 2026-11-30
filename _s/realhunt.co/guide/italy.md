@@ -42,8 +42,8 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 ### Compare Italy
 
 - [Italy vs France](https://realhunt.co/countries/france-vs-italy)
-- [Italy vs Spain](https://realhunt.co/countries/italy-vs-spain)
 - [Italy vs Denmark](https://realhunt.co/countries/denmark-vs-italy)
+- [Italy vs Spain](https://realhunt.co/countries/italy-vs-spain)
 - [Italy vs Greece](https://realhunt.co/countries/greece-vs-italy)
 - [Italy vs United States](https://realhunt.co/countries/italy-vs-united-states)
 - [Italy vs Portugal](https://realhunt.co/countries/italy-vs-portugal)

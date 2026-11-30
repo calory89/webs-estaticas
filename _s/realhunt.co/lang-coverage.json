@@ -1,13 +1,13 @@
 {
- "total": 1424,
+ "total": 1416,
  "max_total": 3200,
  "langs": {
   "de": {
-   "pages": 312,
+   "pages": 310,
    "by_kind": {
     "country": 10,
     "gfeature": 7,
-    "feature": 94,
+    "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
@@ -15,7 +15,7 @@
     "gband": 2,
     "combo": 29,
     "region": 38,
-    "near": 6,
+    "near": 5,
     "regionBand": 42,
     "area": 14,
     "beds": 12,
@@ -32,10 +32,10 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 16,
+    "all countries": 15,
     "spain": 45,
     "italy": 41,
-    "denmark": 6,
+    "denmark": 5,
     "poland": 6,
     "united-states": 19,
     "greece": 2,
@@ -47,9 +47,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1129,
+   "homes": 1214,
    "homes_with_title": 587,
-   "not_published": 546,
+   "not_published": 556,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -76,6 +76,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/north-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -96,6 +100,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/2-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -112,7 +120,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/cabins-and-cottages-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/brovst",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -121,6 +137,14 @@
     },
     {
      "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/norre-nissum",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/skive",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -133,6 +157,10 @@
     },
     {
      "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -168,6 +196,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -189,6 +221,10 @@
     },
     {
      "path": "/cheap-houses/with-period-features-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fibre-internet-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -254,42 +290,6 @@
     {
      "path": "/cheap-houses/near-an-airport-in-poland",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-period-features-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -333,9 +333,9 @@
     "greece": 1,
     "united-kingdom": 1
    },
-   "homes": 1129,
+   "homes": 1214,
    "homes_with_title": 587,
-   "not_published": 283,
+   "not_published": 289,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -362,6 +362,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/north-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -382,6 +386,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/2-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -394,11 +402,23 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/north-jutland/brovst",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/north-jutland/under-80000",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/norre-nissum",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/skive",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -411,6 +431,10 @@
     },
     {
      "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -552,40 +576,16 @@
     {
      "path": "/homes/united-states/under-200000",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-300000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/pennsylvania",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/ohio",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-ru.xml"
   },
   "fr": {
-   "pages": 312,
+   "pages": 310,
    "by_kind": {
     "country": 10,
     "gfeature": 7,
-    "feature": 94,
+    "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
@@ -593,7 +593,7 @@
     "gband": 2,
     "combo": 29,
     "region": 38,
-    "near": 6,
+    "near": 5,
     "regionBand": 42,
     "area": 14,
     "beds": 12,
@@ -610,10 +610,10 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 16,
+    "all countries": 15,
     "spain": 45,
     "italy": 41,
-    "denmark": 6,
+    "denmark": 5,
     "poland": 6,
     "united-states": 19,
     "greece": 2,
@@ -625,9 +625,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1129,
+   "homes": 1214,
    "homes_with_title": 587,
-   "not_published": 546,
+   "not_published": 556,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -654,6 +654,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/north-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -674,6 +678,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/2-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -690,7 +698,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/cabins-and-cottages-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/brovst",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -699,6 +715,14 @@
     },
     {
      "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/norre-nissum",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/skive",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -711,6 +735,10 @@
     },
     {
      "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -746,6 +774,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -767,6 +799,10 @@
     },
     {
      "path": "/cheap-houses/with-period-features-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fibre-internet-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -831,53 +867,17 @@
     },
     {
      "path": "/cheap-houses/near-an-airport-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-period-features-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-fr.xml"
   },
   "nl": {
-   "pages": 312,
+   "pages": 310,
    "by_kind": {
     "country": 10,
     "gfeature": 7,
-    "feature": 94,
+    "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
@@ -885,7 +885,7 @@
     "gband": 2,
     "combo": 29,
     "region": 38,
-    "near": 6,
+    "near": 5,
     "regionBand": 42,
     "area": 14,
     "beds": 12,
@@ -902,10 +902,10 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 16,
+    "all countries": 15,
     "spain": 45,
     "italy": 41,
-    "denmark": 6,
+    "denmark": 5,
     "poland": 6,
     "united-states": 19,
     "greece": 2,
@@ -917,9 +917,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1129,
+   "homes": 1214,
    "homes_with_title": 587,
-   "not_published": 546,
+   "not_published": 556,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -946,6 +946,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/north-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -966,6 +970,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/2-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -982,7 +990,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/cabins-and-cottages-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/brovst",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -991,6 +1007,14 @@
     },
     {
      "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/norre-nissum",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/skive",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1003,6 +1027,10 @@
     },
     {
      "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1038,6 +1066,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1059,6 +1091,10 @@
     },
     {
      "path": "/cheap-houses/with-period-features-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fibre-internet-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1123,53 +1159,17 @@
     },
     {
      "path": "/cheap-houses/near-an-airport-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-period-features-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-nl.xml"
   },
   "pl": {
-   "pages": 312,
+   "pages": 310,
    "by_kind": {
     "country": 10,
     "gfeature": 7,
-    "feature": 94,
+    "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
@@ -1177,7 +1177,7 @@
     "gband": 2,
     "combo": 29,
     "region": 38,
-    "near": 6,
+    "near": 5,
     "regionBand": 42,
     "area": 14,
     "beds": 12,
@@ -1194,10 +1194,10 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 16,
+    "all countries": 15,
     "spain": 45,
     "italy": 41,
-    "denmark": 6,
+    "denmark": 5,
     "poland": 6,
     "united-states": 19,
     "greece": 2,
@@ -1209,9 +1209,9 @@
     "uruguay": 3,
     "cyprus": 2
    },
-   "homes": 1129,
+   "homes": 1214,
    "homes_with_title": 587,
-   "not_published": 546,
+   "not_published": 556,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -1238,6 +1238,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/north-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1258,6 +1262,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/2-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1274,7 +1282,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/cabins-and-cottages-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/brovst",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1283,6 +1299,14 @@
     },
     {
      "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/norre-nissum",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/west-jutland/skive",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1295,6 +1319,10 @@
     },
     {
      "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1330,6 +1358,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1351,6 +1383,10 @@
     },
     {
      "path": "/cheap-houses/with-period-features-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fibre-internet-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1415,42 +1451,6 @@
     },
     {
      "path": "/cheap-houses/near-an-airport-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-period-features-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -1458,8 +1458,8 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 312,
-  "spanish_pages_linked": 312
+  "english_pages_linked": 310,
+  "spanish_pages_linked": 310
  },
  "home_pages_linked": 270,
  "failures": []

@@ -36,7 +36,7 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€77,000 · Move-in ready 5-bedroom house with enclosed garden and garage in Trustrup, East Jutland](https://realhunt.co/deal/dk-trustrup-renovated-house-garden-77k) · Trustrup, East Jutland · score 94 · 132 m² · 5 bed
 - [€53,500 · Move-in ready 6-bedroom house with large plot in Kolshave, Funen](https://realhunt.co/deal/dk-kolshave-ready-countryside-villa-54k) · Kolshave, Funen · score 94 · 146 m² · 6 bed
 
-[All 105 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 190 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
