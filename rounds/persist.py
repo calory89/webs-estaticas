@@ -208,7 +208,7 @@ for sub in ('c', 't'):
 # R38: en las páginas de necesidad con menos de 5 sitios con nombre, un consejo de dónde más buscar (7 idiomas, 5 necesidades)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tips_r38 as _TP
-_NEED = re.compile(r'^(.+)-(hygiene|shelter|food|health|social)(\.en)?\.html$')
+_NEED = re.compile(r'^(.+)-(hygiene|shelter|food|health|social|warm|water)(\.en)?\.html$')
 _OTHER = re.compile(r'<h2>[^<]*</h2><p class="needs">')
 CD = os.path.join(D, 'c')
 if os.path.isdir(CD):

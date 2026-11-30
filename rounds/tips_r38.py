@@ -46,3 +46,54 @@ T = {
  'health': 'في حالة الطوارئ اذهب إلى قسم الطوارئ في المستشفى: في معظم البلدان عليهم أن يعالجوك، بأوراق أو بدونها، بتأمين أو بدونه. ولغير ذلك اسأل في أقرب مركز صحي عام أو صيدلية؛ وفي مدن كثيرة عيادات مجانية تديرها جمعيات خيرية.',
  'social': 'إذا لم يكن هناك مكتب قريب، فالبلدية تخبرك أيّ مكتب للخدمات الاجتماعية مسؤول عن عنوانك. وتساعد المراكز النهارية والجمعيات الخيرية أيضًا في الأوراق والمساعدات.'},
 }
+# R39: polaco, rumano, persa y urdu
+H.update({'pl': 'Jeśli nic z tego nie jest blisko', 'ro': 'Dacă niciunul nu e aproape', 'fa': 'اگر هیچ‌کدام نزدیکت نیست', 'ur': 'اگر ان میں سے کوئی بھی قریب نہیں'})
+T['pl'] = {
+ 'hygiene': 'Darmowe prysznice często są w ośrodkach dziennego pobytu dla osób w kryzysie bezdomności i w niektórych noclegowniach, nawet jeśli mapa ich nie pokazuje. Na miejskich basenach i w ośrodkach sportowych zwykle można się umyć za niewielką opłatą. Ośrodek pomocy społecznej powie ci, dokąd iść.',
+ 'shelter': 'Miejsca szybko się kończą, więc zadzwoń, zanim pójdziesz. W większości krajów miejsce w schronisku przydziela ośrodek pomocy społecznej albo telefon interwencyjny, a zimą wiele miast przy dużym mrozie otwiera dodatkowe miejsca. Jeśli tej nocy grozi ci niebezpieczeństwo, zadzwoń pod numer alarmowy podany wyżej.',
+ 'food': 'Banki żywności często wymagają skierowania z ośrodka pomocy społecznej, ale jadłodajnie, ośrodki dziennego pobytu i parafie zwykle wydają ciepły posiłek bez dokumentów. Zapytaj w ośrodku pomocy społecznej albo w ośrodku dziennym, gdzie zjeść dzisiaj.',
+ 'health': 'W nagłym przypadku idź na szpitalny oddział ratunkowy (SOR): w większości krajów muszą ci pomóc, z dokumentami lub bez, z ubezpieczeniem lub bez. W innych sprawach zapytaj w najbliższej publicznej przychodni albo w aptece; w wielu miastach działają też bezpłatne gabinety organizacji charytatywnych.',
+ 'social': 'Jeśli w pobliżu nie ma ośrodka, w urzędzie miasta lub gminy powiedzą ci, który ośrodek pomocy społecznej odpowiada za twój adres. Ośrodki dzienne i organizacje charytatywne też pomagają w sprawach dokumentów i świadczeń.'}
+T['ro'] = {
+ 'hygiene': 'Multe dușuri gratuite sunt în centrele de zi pentru persoane fără adăpost și în unele adăposturi, chiar dacă harta nu le arată. Bazinele și sălile de sport ale orașului au de obicei dușuri pentru o sumă mică. Serviciile sociale îți pot spune unde să mergi.',
+ 'shelter': 'Locurile se ocupă repede, așa că sună înainte să mergi. În majoritatea țărilor, locul într-un adăpost îl dau serviciile sociale sau o linie de urgență socială, iar iarna multe orașe deschid locuri în plus când e foarte frig. Dacă ești în pericol în noaptea asta, sună la numărul de urgență de mai sus.',
+ 'food': 'Băncile de alimente cer adesea o trimitere de la serviciile sociale, dar cantinele sociale, centrele de zi și bisericile dau de obicei o masă caldă fără acte. Întreabă la serviciile sociale sau la un centru de zi unde poți mânca azi.',
+ 'health': 'În caz de urgență, mergi la urgențele unui spital: în majoritatea țărilor trebuie să te trateze, cu sau fără acte ori asigurare. Pentru restul, întreabă la cel mai apropiat centru de sănătate public sau la o farmacie; în multe orașe sunt și cabinete gratuite ale organizațiilor caritabile.',
+ 'social': 'Dacă nu e niciun birou aproape, la primărie îți spun ce serviciu de asistență socială se ocupă de adresa ta. Centrele de zi și organizațiile caritabile te ajută și cu acte și ajutoare.'}
+T['fa'] = {
+ 'hygiene': 'بسیاری از دوش‌های رایگان داخل مراکز روزانهٔ افراد بی‌خانمان و بعضی گرمخانه‌ها هستند، حتی اگر روی نقشه دیده نشوند. استخرها و مجموعه‌های ورزشی شهرداری معمولاً با هزینهٔ کم دوش دارند. مددکاری اجتماعی می‌تواند بگوید کجا بروی.',
+ 'shelter': 'جاها زود پر می‌شوند، پس قبل از رفتن تماس بگیر. در بیشتر کشورها جای خواب در گرمخانه یا سرپناه را خدمات اجتماعی یا خط فوریت‌های اجتماعی می‌دهد، و در زمستان بسیاری از شهرها در سرمای شدید جاهای بیشتری باز می‌کنند. اگر امشب در خطر هستی، با شمارهٔ اضطراری بالا تماس بگیر.',
+ 'food': 'بانک‌های غذا اغلب معرفی‌نامه از خدمات اجتماعی می‌خواهند، اما آشپزخانه‌های خیریه، مراکز روزانه و مساجد معمولاً بدون مدرک غذای گرم می‌دهند. از خدمات اجتماعی یا یک مرکز روزانه بپرس امروز کجا غذا بخوری.',
+ 'health': 'در شرایط اضطراری به بخش اورژانس بیمارستان برو: در بیشتر کشورها باید درمانت کنند، با مدرک یا بدون مدرک، با بیمه یا بدون بیمه. برای بقیهٔ موارد از نزدیک‌ترین مرکز بهداشت دولتی یا داروخانه بپرس؛ در بسیاری از شهرها درمانگاه‌های رایگان خیریه هم هست.',
+ 'social': 'اگر دفتری نزدیکت نیست، شهرداری می‌تواند بگوید کدام دفتر خدمات اجتماعی مسئول نشانی توست. مراکز روزانه و مؤسسات خیریه هم در کار مدارک و کمک‌هزینه‌ها کمک می‌کنند.'}
+T['ur'] = {
+ 'hygiene': 'مفت نہانے کی جگہ اکثر بے گھر افراد کے لیے دن کے مراکز اور کچھ پناہ گاہوں میں ہوتی ہے، چاہے نقشے پر نظر نہ آئے۔ کچھ عوامی حمام کم پیسوں میں کھلے ہوتے ہیں۔ سماجی بہبود کا دفتر بتا سکتا ہے کہ کہاں جائیں۔',
+ 'shelter': 'جگہیں جلدی بھر جاتی ہیں، اس لیے جانے سے پہلے فون کریں۔ زیادہ تر ممالک میں پناہ گاہ میں جگہ سماجی بہبود کا محکمہ یا سماجی ہیلپ لائن دیتی ہے، اور سردیوں میں بہت سے شہر شدید سردی میں اضافی جگہیں کھولتے ہیں۔ اگر آج رات آپ خطرے میں ہیں تو اوپر دیا گیا ایمرجنسی نمبر ملائیں۔',
+ 'food': 'مفت کھانا اکثر لنگر، دسترخوان، مساجد، گوردواروں اور فلاحی اداروں میں ملتا ہے، کسی کاغذ کے بغیر۔ قریبی مسجد یا فلاحی ادارے سے پوچھیں کہ آج کہاں کھانا ملے گا۔',
+ 'health': 'ایمرجنسی میں ہسپتال کے ایمرجنسی وارڈ جائیں: زیادہ تر ممالک میں وہ آپ کا علاج کرنے کے پابند ہیں، کاغذات یا انشورنس ہو یا نہ ہو۔ باقی کاموں کے لیے قریبی سرکاری مرکزِ صحت یا فارمیسی سے پوچھیں؛ بہت سے شہروں میں فلاحی اداروں کے مفت کلینک بھی ہیں۔',
+ 'social': 'اگر قریب کوئی دفتر نہیں تو بلدیہ یا میونسپل کمیٹی بتا سکتی ہے کہ آپ کے پتے کے لیے کون سا سماجی بہبود کا دفتر ذمہ دار ہے۔ فلاحی ادارے بھی کاغذات اور امداد میں مدد کرتے ہیں۔'}
+# R39: sitios donde estar (warm) y agua (water)
+_W = {
+'en': ('Public libraries, day centres, shopping centres and many places of worship let you sit inside for free during opening hours. In winter, many cities open warm spaces or extra places when it is very cold; social services or the town hall can tell you where.',
+       'Cafés, restaurants and public buildings will often give you drinking water or refill a bottle if you ask. Libraries, stations, hospitals and parks often have a tap or fountain, even when the map does not show it.'),
+'es': ('Las bibliotecas públicas, los centros de día, los centros comerciales y muchas parroquias y lugares de culto te dejan estar dentro gratis en su horario. En invierno, muchas ciudades abren espacios de calor o más plazas cuando hace mucho frío; en servicios sociales o en el ayuntamiento te dicen dónde.',
+       'En bares, restaurantes y edificios públicos suelen darte agua potable o llenarte una botella si lo pides. Bibliotecas, estaciones, hospitales y parques suelen tener grifo o fuente, aunque el mapa no lo muestre.'),
+'fr': ('Les bibliothèques, les accueils de jour, les centres commerciaux et beaucoup de lieux de culte te laissent t’asseoir au chaud gratuitement pendant leurs horaires. En hiver, beaucoup de villes ouvrent des espaces chauffés ou des places en plus quand il fait très froid ; les services sociaux ou la mairie peuvent te dire où.',
+       'Les cafés, restaurants et bâtiments publics te donnent souvent de l’eau potable ou remplissent une bouteille si tu demandes. Bibliothèques, gares, hôpitaux et parcs ont souvent un robinet ou une fontaine, même si la carte ne les montre pas.'),
+'pt': ('Bibliotecas públicas, centros de dia, centros comerciais e muitas igrejas e locais de culto deixam qualquer pessoa ficar lá dentro de graça no horário de abertura. No inverno, muitas cidades abrem espaços aquecidos ou mais vagas quando faz muito frio; a assistência social ou a câmara municipal sabem onde.',
+       'Cafés, restaurantes e edifícios públicos costumam dar água potável ou encher uma garrafa se pedir. Bibliotecas, estações, hospitais e parques costumam ter torneira ou bebedouro, mesmo que o mapa não os mostre.'),
+'ru': ('В библиотеках, дневных центрах, торговых центрах и многих храмах можно бесплатно посидеть в тепле в часы работы. Зимой в сильные морозы многие города открывают пункты обогрева; где они, подскажут в соцслужбе или администрации города.',
+       'В кафе, ресторанах и государственных учреждениях часто дадут питьевой воды, если попросить. В библиотеках, на вокзалах, в больницах и парках часто есть кран или питьевой фонтанчик, даже если на карте его нет.'),
+'uk': ('У бібліотеках, денних центрах, торговельних центрах і багатьох храмах можна безкоштовно посидіти в теплі в години роботи. Взимку в сильні морози багато міст відкривають пункти обігріву; де вони, підкажуть у соціальній службі чи міській раді.',
+       'У кафе, ресторанах і державних установах часто дадуть питної води, якщо попросити. У бібліотеках, на вокзалах, у лікарнях і парках часто є кран або питний фонтанчик, навіть якщо на мапі його немає.'),
+'ar': ('تسمح المكتبات العامة والمراكز النهارية ومراكز التسوّق وكثير من دور العبادة بالجلوس في الداخل مجانًا خلال ساعات العمل. وفي الشتاء تفتح مدن كثيرة أماكن دافئة إضافية عند البرد الشديد؛ يمكن للخدمات الاجتماعية أو البلدية أن تخبرك أين.',
+       'كثيرًا ما تعطيك المقاهي والمطاعم والمباني العامة ماءً صالحًا للشرب إذا طلبت. وغالبًا ما يوجد صنبور أو نافورة شرب في المكتبات والمحطات والمستشفيات والحدائق والمساجد، حتى لو لم تظهر على الخريطة.'),
+'pl': ('W bibliotekach, ośrodkach dziennego pobytu, centrach handlowych i wielu kościołach można za darmo posiedzieć w cieple w godzinach otwarcia. Zimą przy dużym mrozie wiele miast otwiera dodatkowe ogrzewalnie; ośrodek pomocy społecznej albo urząd miasta powie ci, gdzie.',
+       'W kawiarniach, restauracjach i urzędach często dostaniesz wodę pitną, jeśli poprosisz. W bibliotekach, na dworcach, w szpitalach i parkach często jest kran lub poidełko, nawet jeśli mapa ich nie pokazuje.'),
+'fa': ('کتابخانه‌های عمومی، مراکز روزانه، مراکز خرید و بسیاری از مساجد اجازه می‌دهند در ساعات کاری رایگان داخل بنشینی. در زمستان و سرمای شدید بسیاری از شهرها گرمخانه‌های بیشتری باز می‌کنند؛ خدمات اجتماعی یا شهرداری می‌تواند بگوید کجا.',
+       'کافه‌ها، رستوران‌ها و ساختمان‌های دولتی اغلب اگر بخواهی آب آشامیدنی می‌دهند. در کتابخانه‌ها، ایستگاه‌ها، بیمارستان‌ها، پارک‌ها و مساجد اغلب شیر آب یا آبخوری هست، حتی اگر روی نقشه نباشد.'),
+'ur': ('عوامی لائبریریاں، دن کے مراکز، شاپنگ مال اور بہت سی مساجد کھلنے کے اوقات میں اندر مفت بیٹھنے دیتی ہیں۔ سردیوں میں شدید سردی کے وقت بہت سے شہر اضافی گرم جگہیں کھولتے ہیں؛ سماجی بہبود کا دفتر یا بلدیہ بتا سکتی ہے کہ کہاں۔',
+       'ہوٹل، ریستوران اور سرکاری عمارتیں اکثر مانگنے پر پینے کا پانی دے دیتی ہیں۔ مساجد، اسٹیشنوں، ہسپتالوں اور پارکوں میں اکثر نلکا یا پانی کی سبیل ہوتی ہے، چاہے نقشے پر نظر نہ آئے۔'),
+}
+for _l, (_w, _a) in _W.items():
+    T[_l]['warm'] = _w; T[_l]['water'] = _a
