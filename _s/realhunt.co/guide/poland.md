@@ -45,9 +45,9 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [Poland vs France](https://realhunt.co/countries/france-vs-poland)
 - [Poland vs Spain](https://realhunt.co/countries/poland-vs-spain)
 - [Poland vs Italy](https://realhunt.co/countries/italy-vs-poland)
+- [Poland vs Denmark](https://realhunt.co/countries/denmark-vs-poland)
 - [Poland vs Greece](https://realhunt.co/countries/greece-vs-poland)
 - [Poland vs United States](https://realhunt.co/countries/poland-vs-united-states)
-- [Poland vs Denmark](https://realhunt.co/countries/denmark-vs-poland)
 - [Poland vs Portugal](https://realhunt.co/countries/poland-vs-portugal)
 - [Poland vs Sweden](https://realhunt.co/countries/poland-vs-sweden)
 
@@ -61,4 +61,4 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/poland (RealHunt, 2026-11-29)
+Source: https://realhunt.co/guide/poland (RealHunt, 2026-11-30)

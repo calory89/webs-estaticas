@@ -1,10 +1,10 @@
 # What €50,000, €100,000 and €200,000 buy, country by country (2026)
 
-Between €50,001 and €100,000, the homes on RealHunt are largest in Denmark (median 115 m²), Sweden (median 108 m²), Japan (median 106 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 5 countries, most of them in Italy (32), Japan (16), Germany (7).
+Between €50,001 and €100,000, the homes on RealHunt are largest in Denmark (median 130 m²), Sweden (median 108 m²), Japan (median 106 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 5 countries, most of them in Italy (32), Japan (16), Germany (7).
 
-From 1,087 listings checked by a person, 29 November 2026. A home counts in one price band only.
+From 1,146 listings checked by a person, 30 November 2026. A home counts in one price band only.
 
-Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
+Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
 ## The table
 
@@ -23,9 +23,9 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Sweden | 2 | n/a | n/a | n/a | [Cosy villa with sauna, 100 m from the river](https://realhunt.co/deal/DdPBLT2CLlb), €25,960, score 93 |
 | Denmark | 1 | n/a | n/a | n/a | [Thatched cottage from 1800 in open countryside](https://realhunt.co/deal/Dc4LcqwjPZX), €35,400, score 91 |
 | Bulgaria | 1 | n/a | n/a | 2 | [Well-maintained 2-bedroom house with garden and cellar in Novo Selo, Vidin](https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k), €45,000, score 90 |
+| Portugal | 1 | n/a | n/a | 3 | [Freshly painted three-bedroom village house near the Sabor lakes](https://realhunt.co/deal/pt-mogadouro-48k-19109522), €48,000, score 84 |
 | Poland | 1 | n/a | n/a | n/a | [Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k), €49,707, score 93 |
 | Romania | 1 | n/a | n/a | 2 | [Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare County](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k), €48,000, score 94 |
-| Portugal | 1 | n/a | n/a | 3 | [Freshly painted three-bedroom village house near the Sabor lakes](https://realhunt.co/deal/pt-mogadouro-48k-19109522), €48,000, score 84 |
 
 ### What €50,001 to €100,000 buys, by country
 
@@ -33,7 +33,7 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | --- | --- | --- | --- | --- | --- |
 | France | 87 | 84 m² | €986 | 2 | [Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), €95,700, score 92 |
 | Spain | 75 | 81 m² | €981 | 2 | [Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380), €55,000, score 94 |
-| Denmark | 44 | 115 m² | €787 | 3 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
+| Denmark | 69 | 130 m² | €670 | 3 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
 | Sweden | 34 | 108 m² | €800 | 3 | [Three-bedroom brick townhouse with a garden near the south coast in Skivarp](https://realhunt.co/deal/se-skivarp-62k-1795989), €62,300, score 93 |
 | Poland | 31 | 62 m² | €1,139 | 3 | [127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977), €57,120, score 96 |
 | Italy | 26 | 97 m² | €842 | 2 | [Renovated stone house with a lake-view balcony above Lake Como](https://realhunt.co/deal/it-san-siro-95k-057133), €95,000, score 91 |
@@ -62,6 +62,7 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Spain | 84 | 115 m² | €1,333 | 3 | [Village house with a plant-filled terrace facing Castalla castle, with garage](https://realhunt.co/deal/es-castalla-150k-388079), €150,000, score 91 |
 | Greece | 50 | 93 m² | €1,529 | 2 | [Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k), €109,000, score 93 |
 | Italy | 47 | 110 m² | €1,345 | 2 | [Furnished lake-view house in the old centre of San Siro, Lake Como](https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633), €115,000, score 91 |
+| Denmark | 35 | 188 m² | €634 | 5 | [Well-kept 6-bedroom house with garden and garage in Roslev, West Jutland](https://realhunt.co/deal/dk-roslev-brick-house-garden-114k), €113,900, score 93 |
 | Portugal | 30 | 120 m² | €1,286 | 3 | [In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k), €112,500, score 93 |
 | United States | 16 | 117 m² | €1,362 | 3 | [Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), €150,535, score 95 |
 | Canada | 8 | 156 m² | €963 | 3 | [Updated five-bedroom house with a bathroom for every bedroom in Twillingate, Newfoundland](https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k), €123,400, score 90 |
@@ -72,24 +73,23 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Mexico | 4 | 146 m² | €1,704 | 3 | [Five-bed stone and brick house with a Lake Chapala view terrace in El Tepehuaje](https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m), €195,300, score 88 |
 | Cyprus | 3 | 74 m² | €1,857 | 2 | [Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, Limassol](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), €130,000, score 90 |
 | Czech Republic | 3 | 109 m² | €1,464 | 1 | [Maintained brick house with a heat pump and garden in Lomnička near Plesná, Cheb](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), €130,900, score 85 |
-| Romania | 2 | n/a | n/a | 5 | [Renovated 3-bedroom house with terrace and garage in Săbăreni, Giurgiu](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k), €137,000, score 89 |
 | Japan | 2 | n/a | n/a | 3 | [Modern three-bedroom house from 2015 with a double-height living room in Yakumo, Matsue](https://realhunt.co/deal/jp-matsue-yakumo-modern-2015-house-garden-125k), €125,400, score 77 |
+| Dominican Republic | 2 | n/a | n/a | 2 | [Furnished front-line flat in Juan Dolio with a sea-view balcony](https://realhunt.co/deal/dr-juan-dolio-188k-425359), €187,800, score 89 |
+| Romania | 2 | n/a | n/a | 5 | [Renovated 3-bedroom house with terrace and garage in Săbăreni, Giurgiu](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k), €137,000, score 89 |
 | Finland | 2 | n/a | n/a | 5 | [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k), €128,000, score 93 |
 | Panama | 2 | n/a | n/a | 3 | [Move-in ready furnished 3-bedroom house with terrace and land in Sorá, Panamá Oeste](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k), €143,859, score 91 |
-| Dominican Republic | 2 | n/a | n/a | 2 | [Furnished front-line flat in Juan Dolio with a sea-view balcony](https://realhunt.co/deal/dr-juan-dolio-188k-425359), €187,800, score 89 |
-| Brazil | 2 | n/a | n/a | 2 | [Country house with panoramic views and pool in Itatiba, São Paulo State](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k), €100,733, score 94 |
 | Colombia | 2 | n/a | n/a | 3 | [Two-storey house with a mountain-view balcony and estate pool in Santa Fe de Antioquia](https://realhunt.co/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m), €176,300, score 86 |
-| Denmark | 1 | n/a | n/a | 3 | [Move-in ready villa with modern kitchen, big terrace and open field views near Høng](https://realhunt.co/deal/dk-hoeng-saeby-move-in-ready-villa-1195k-dkk), €160,000, score 82 |
+| Brazil | 2 | n/a | n/a | 2 | [Country house with panoramic views and pool in Itatiba, São Paulo State](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k), €100,733, score 94 |
 | Bulgaria | 1 | n/a | n/a | 5 | [Renovated 5-bedroom house with terrace, fireplace and land in Tryavna, Gabrovo](https://realhunt.co/deal/bg-tryavna-renovated-house-terrace-fireplace-160k), €160,000, score 88 |
 | Poland | 1 | n/a | n/a | 4 | [Renovated 4-bedroom house with garden and fireplace in Stary Sącz, Nowy Sącz County](https://realhunt.co/deal/pl-stary-sacz-renovated-house-garden-148k), €147,509, score 88 |
 | Sweden | 1 | n/a | n/a | 4 | [Renovated 1920s villa with a glazed veranda and double garage in Lenhovda, Småland](https://realhunt.co/deal/se-lenhovda-renovated-1920s-villa-glazed-veranda-179k), €178,900, score 84 |
-| Thailand | 1 | n/a | n/a | 2 | [Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua Hin](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k), €139,500, score 84 |
 | Germany | 1 | n/a | n/a | 2 | [Garden-level flat with a south terrace steps from the beach on the Flensburg Fjord](https://realhunt.co/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k), €199,000, score 77 |
 | Ireland | 1 | n/a | n/a | 1 | [Renovated village house with an A3 energy rating near Killala harbour, Mayo](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k), €170,000, score 83 |
+| Thailand | 1 | n/a | n/a | 2 | [Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua Hin](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k), €139,500, score 84 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,087 chosen listings (45% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,146 chosen listings (45% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

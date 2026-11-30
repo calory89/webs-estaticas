@@ -45,9 +45,9 @@ Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly
 - [Bulgaria vs France](https://realhunt.co/countries/bulgaria-vs-france)
 - [Bulgaria vs Spain](https://realhunt.co/countries/bulgaria-vs-spain)
 - [Bulgaria vs Italy](https://realhunt.co/countries/bulgaria-vs-italy)
+- [Bulgaria vs Denmark](https://realhunt.co/countries/bulgaria-vs-denmark)
 - [Bulgaria vs Greece](https://realhunt.co/countries/bulgaria-vs-greece)
 - [Bulgaria vs United States](https://realhunt.co/countries/bulgaria-vs-united-states)
-- [Bulgaria vs Denmark](https://realhunt.co/countries/bulgaria-vs-denmark)
 - [Bulgaria vs Portugal](https://realhunt.co/countries/bulgaria-vs-portugal)
 - [Bulgaria vs Sweden](https://realhunt.co/countries/bulgaria-vs-sweden)
 
@@ -60,4 +60,4 @@ Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/bulgaria (RealHunt, 2026-11-29)
+Source: https://realhunt.co/guide/bulgaria (RealHunt, 2026-11-30)

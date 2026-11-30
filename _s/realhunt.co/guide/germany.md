@@ -45,9 +45,9 @@ Tax on rental income: Non-resident owners are taxed in Germany on net rental inc
 - [Germany vs France](https://realhunt.co/countries/france-vs-germany)
 - [Germany vs Spain](https://realhunt.co/countries/germany-vs-spain)
 - [Germany vs Italy](https://realhunt.co/countries/germany-vs-italy)
+- [Germany vs Denmark](https://realhunt.co/countries/denmark-vs-germany)
 - [Germany vs Greece](https://realhunt.co/countries/germany-vs-greece)
 - [Germany vs United States](https://realhunt.co/countries/germany-vs-united-states)
-- [Germany vs Denmark](https://realhunt.co/countries/denmark-vs-germany)
 - [Germany vs Portugal](https://realhunt.co/countries/germany-vs-portugal)
 - [Germany vs Sweden](https://realhunt.co/countries/germany-vs-sweden)
 
@@ -63,4 +63,4 @@ Tax on rental income: Non-resident owners are taxed in Germany on net rental inc
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/germany (RealHunt, 2026-11-29)
+Source: https://realhunt.co/guide/germany (RealHunt, 2026-11-30)

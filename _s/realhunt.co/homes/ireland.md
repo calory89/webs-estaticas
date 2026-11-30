@@ -1,6 +1,6 @@
 Title: Homes for sale in Ireland (4, from €170,000) · RealHunt
 URL: https://realhunt.co/homes/ireland
-Updated: 2026-11-29
+Updated: 2026-11-30
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Homes for sale in Ireland
@@ -9,11 +9,11 @@ List last changed 20 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 9 days on RealHunt](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [CheapestNew€220,000Ground-floor two-bed flat with an en suite, a walk from Tramore beach, WaterfordTramore, County Waterford76 m² · 2 bed · €2,895/m² · 9 days on RealHuntCommunity fee €85 a month](https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
-- [Most space for the moneyNew€230,000Three-bed marina-view apartment with roof terrace and boat berth in Leitrim VillageLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 9 days on RealHuntCommunity fee €169 a month](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Best scoreNew€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 10 days on RealHunt](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [CheapestNew€220,000Ground-floor two-bed flat with an en suite, a walk from Tramore beach, WaterfordTramore, County Waterford76 m² · 2 bed · €2,895/m² · 10 days on RealHuntCommunity fee €85 a month](https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
+- [Most space for the moneyNew€230,000Three-bed marina-view apartment with roof terrace and boat berth in Leitrim VillageLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 10 days on RealHuntCommunity fee €169 a month](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
 
-RealHunt lists 4 homes for sale in Ireland today, priced from €170,000 to €230,000. The cheapest costs €170,000: [Renovated village house with an A3 energy rating near Killala harbour, Mayo](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k), in Killala (95 m², 1 bedroom). The median price is €230,000 (€2,255/m²), against €115,000 (€1,098/m²) for the 1087 homes on RealHunt in 30 countries.
+RealHunt lists 4 homes for sale in Ireland today, priced from €170,000 to €230,000. The cheapest costs €170,000: [Renovated village house with an A3 energy rating near Killala harbour, Mayo](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k), in Killala (95 m², 1 bedroom). The median price is €230,000 (€2,255/m²), against €113,400 (€1,063/m²) for the 1146 homes on RealHunt in 30 countries.
 
 Homes
 4
@@ -37,16 +37,16 @@ Buying costs
 2.5–3.5%
 
 Data of
-29 Nov 2026
+30 Nov 2026
 
 ### The 4 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/ireland/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Ireland)
 
-- [Score 83New€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 9 days on RealHuntA recently renovated two-storey house on Gore Street in the centre of Killala, a short stroll from the harbour on Killala Bay.](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [Score 80New€230,000Sea-view two-bed end-of-terrace house above the Atlantic in Kilkieran, ConnemaraKilkieran, County Galway102 m² · 2 bed · €2,255/m² · 9 days on RealHuntAn end-of-terrace house in a small, tidy development on a raised site above the Atlantic near Kilkieran village in Connemara, with wide sea views.](https://realhunt.co/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
-- [Score 80New€230,000Three-bed marina-view apartment with roof terrace and boat berth in Leitrim VillageLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 9 days on RealHuntCommunity fee €169 a monthA 121 m² three-bedroom apartment for €230,000, sold fully furnished, with a private marina berth included.](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
-- [Score 77New€220,000Ground-floor two-bed flat with an en suite, a walk from Tramore beach, WaterfordTramore, County Waterford76 m² · 2 bed · €2,895/m² · 9 days on RealHuntCommunity fee €85 a monthA ground-floor flat in the Pebble Beach development in Tramore, within walking distance of the beach and promenade, set among lawns with views of…](https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
+- [Score 83New€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 10 days on RealHuntA recently renovated two-storey house on Gore Street in the centre of Killala, a short stroll from the harbour on Killala Bay.](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [Score 80New€230,000Sea-view two-bed end-of-terrace house above the Atlantic in Kilkieran, ConnemaraKilkieran, County Galway102 m² · 2 bed · €2,255/m² · 10 days on RealHuntAn end-of-terrace house in a small, tidy development on a raised site above the Atlantic near Kilkieran village in Connemara, with wide sea views.](https://realhunt.co/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
+- [Score 80New€230,000Three-bed marina-view apartment with roof terrace and boat berth in Leitrim VillageLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 10 days on RealHuntCommunity fee €169 a monthA 121 m² three-bedroom apartment for €230,000, sold fully furnished, with a private marina berth included.](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Score 77New€220,000Ground-floor two-bed flat with an en suite, a walk from Tramore beach, WaterfordTramore, County Waterford76 m² · 2 bed · €2,895/m² · 10 days on RealHuntCommunity fee €85 a monthA ground-floor flat in the Pebble Beach development in Tramore, within walking distance of the beach and promenade, set among lawns with views of…](https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
 
 ### Compare the 4 homes, cheapest first
 
@@ -124,7 +124,7 @@ By feature [With a terrace 3](https://realhunt.co/cheap-houses/with-a-terrace-in
 
 Neighbouring countries [United Kingdom 8](https://realhunt.co/homes/united-kingdom)
 
-By country [France 307](https://realhunt.co/homes/france) [Spain 170](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [United States 66](https://realhunt.co/homes/united-states) [Denmark 46](https://realhunt.co/homes/denmark) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 28](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 307](https://realhunt.co/homes/france) [Spain 170](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Denmark 105](https://realhunt.co/homes/denmark) [Greece 69](https://realhunt.co/homes/greece) [United States 66](https://realhunt.co/homes/united-states) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 28](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 4 of these 4 homes were checked against the original listing in the last 30 days.
 
@@ -133,4 +133,4 @@ These listings come from myhome.ie (4). RealHunt is not an estate agent and does
 [Email me new homes in Ireland](https://realhunt.co/alerts?country=Ireland) · [Filter and sort these homes](https://realhunt.co/?country=Ireland#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Ireland](https://realhunt.co/sitemap/ireland)
 
 ---
-Source: https://realhunt.co/homes/ireland (RealHunt, 2026-11-29). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/ireland (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

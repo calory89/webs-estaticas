@@ -1,8 +1,8 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 29 de noviembre de 2026, RealHunt publica 7 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 7 casas es de 89.000 € (539 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 164.900 €. Con 7 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
+A 30 de noviembre de 2026, RealHunt publica 7 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 7 casas es de 89.000 € (539 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 164.900 €. Con 7 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 30 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 | Superficie mediana | 165 m² |
 | La más barata y la más cara | 48.000 € · 164.900 € |
 | Nota RealHunt mediana (de 70 a 98) | 93 |
-| Fecha de estas cifras | 29 de noviembre de 2026 |
+| Fecha de estas cifras | 30 de noviembre de 2026 |
 
 ## Las 7 casas, de mejor a peor nota
 

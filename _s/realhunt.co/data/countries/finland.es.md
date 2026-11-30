@@ -1,8 +1,8 @@
 # Casas baratas en Finlandia: datos clave y todas las casas de RealHunt
 
-A 29 de noviembre de 2026, RealHunt publica 9 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 9 casas es de 59.000 € (516 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 44.900 € y la más cara, 134.000 €. Con 9 casas la muestra es pequeña, así que la mediana de Finlandia es solo orientativa.
+A 30 de noviembre de 2026, RealHunt publica 9 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 9 casas es de 59.000 € (516 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 44.900 € y la más cara, 134.000 €. Con 9 casas la muestra es pequeña, así que la mediana de Finlandia es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 29 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 30 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https:
 | Superficie mediana | 120 m² |
 | La más barata y la más cara | 44.900 € · 134.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
-| Fecha de estas cifras | 29 de noviembre de 2026 |
+| Fecha de estas cifras | 30 de noviembre de 2026 |
 
 ## Las 9 casas, de mejor a peor nota
 

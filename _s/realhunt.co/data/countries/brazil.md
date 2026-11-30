@@ -1,8 +1,8 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 29 November 2026, RealHunt lists 3 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 3 homes is €100,733 (€392 per m², from the 3 homes with a known size); the cheapest costs €62,683 and the most expensive €120,858. With 3 homes this is a small sample, so the median for Brazil is a rough guide.
+On 30 November 2026, RealHunt lists 3 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 3 homes is €100,733 (€392 per m², from the 3 homes with a known size); the cheapest costs €62,683 and the most expensive €120,858. With 3 homes this is a small sample, so the median for Brazil is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/brazil · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/brazil · Updated 30 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 | Median size | 280 m² |
 | Cheapest and most expensive | €62,683 · €120,858 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 29 November 2026 |
+| Date of these figures | 30 November 2026 |
 
 ## The 3 homes, best score first
 

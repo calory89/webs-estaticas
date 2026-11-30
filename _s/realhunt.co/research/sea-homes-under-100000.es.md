@@ -2,9 +2,9 @@
 
 RealHunt publica 86 casas junto al mar de 100.000 € o menos, en 13 países. La mayoría están en Dinamarca (16), España (16) y Japón (14). La más barata es Casa japonesa con jardín de sakura, en Usuki, Oita, Japan, por 19.320 €.
 
-Casas revisadas por una persona, a su precio de salida a 29 de noviembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
+Casas revisadas por una persona, a su precio de salida a 30 de noviembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
 
-Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
+Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
 
 ## La tabla
 
@@ -26,7 +26,7 @@ Actualizado el 29 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.087 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.146 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Junto al mar: a 5 km o menos de la costa cuando se conoce la distancia; si no, casas que una persona clasificó como playa y costa.
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

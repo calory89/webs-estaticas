@@ -32,11 +32,11 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€79,800 · 198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd) · Ranum, North Jutland · score 98 · 198 m² · 5 bed
 - [€79,800 · 182 m² family villa between forest and water, 84 min from Copenhagen](https://realhunt.co/deal/dk-orehoved-80k-12ff7b) · Orehoved, Falster · score 97 · 182 m² · 5 bed
 - [€66,400 · Fjord-view villa with a big garden in Thy for €66k](https://realhunt.co/deal/dk-hurup-66k-a04f4a) · Hurup, Thy · score 96 · 115 m² · 4 bed
-- [€90,500 · Villa with fjord views and solar panels on 1,700 m² in Hygum](https://realhunt.co/deal/dk-hygum-90k-715977) · Hygum, West Jutland · score 93 · 157 m² · 3 bed
-- [€93,200 · Six-room country villa from 1877 with a heat pump in Hjerm](https://realhunt.co/deal/dk-hjerm-93k-04870b) · Hjerm, West Jutland · score 93 · 177 m² · 5 bed
-- [€93,000 · Bright 130 m² villa with a big garden in Døjringe, Mid-Zealand](https://realhunt.co/deal/dk-munke-bjergby-93k-1947) · Døjringe, Munke Bjergby (about 60 min from Copenhagen) · score 93 · 130 m² · 3 bed
+- [€77,000 · Renovated 4-bedroom house with cellar in Vestervig, North Jutland](https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k) · Vestervig, North Jutland · score 94 · 262 m² · 4 bed
+- [€77,000 · Move-in ready 5-bedroom house with enclosed garden and garage in Trustrup, East Jutland](https://realhunt.co/deal/dk-trustrup-renovated-house-garden-77k) · Trustrup, East Jutland · score 94 · 132 m² · 5 bed
+- [€53,500 · Move-in ready 6-bedroom house with large plot in Kolshave, Funen](https://realhunt.co/deal/dk-kolshave-ready-countryside-villa-54k) · Kolshave, Funen · score 94 · 146 m² · 6 bed
 
-[All 46 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 105 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -67,4 +67,4 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/denmark (RealHunt, 2026-11-29)
+Source: https://realhunt.co/guide/denmark (RealHunt, 2026-11-30)

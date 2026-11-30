@@ -45,9 +45,9 @@ Tax on rental income: Rent paid to a non-resident is subject to 20.42% withholdi
 - [Japan vs France](https://realhunt.co/countries/france-vs-japan)
 - [Japan vs Spain](https://realhunt.co/countries/japan-vs-spain)
 - [Japan vs Italy](https://realhunt.co/countries/italy-vs-japan)
+- [Japan vs Denmark](https://realhunt.co/countries/denmark-vs-japan)
 - [Japan vs Greece](https://realhunt.co/countries/greece-vs-japan)
 - [Japan vs United States](https://realhunt.co/countries/japan-vs-united-states)
-- [Japan vs Denmark](https://realhunt.co/countries/denmark-vs-japan)
 - [Japan vs Portugal](https://realhunt.co/countries/japan-vs-portugal)
 - [Japan vs Sweden](https://realhunt.co/countries/japan-vs-sweden)
 
@@ -65,4 +65,4 @@ Tax on rental income: Rent paid to a non-resident is subject to 20.42% withholdi
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/japan (RealHunt, 2026-11-29)
+Source: https://realhunt.co/guide/japan (RealHunt, 2026-11-30)

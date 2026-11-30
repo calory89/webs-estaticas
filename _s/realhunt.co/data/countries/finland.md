@@ -1,8 +1,8 @@
 # Cheap homes in Finland: key facts and every home on RealHunt
 
-On 29 November 2026, RealHunt lists 9 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 9 homes is €59,000 (€516 per m², from the 9 homes with a known size); the cheapest costs €44,900 and the most expensive €134,000. With 9 homes this is a small sample, so the median for Finland is a rough guide.
+On 30 November 2026, RealHunt lists 9 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 9 homes is €59,000 (€516 per m², from the 9 homes with a known size); the cheapest costs €44,900 and the most expensive €134,000. With 9 homes this is a small sample, so the median for Finland is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/finland · Updated 29 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/finland · Updated 30 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/finland.json · PDF: https://re
 | Median size | 120 m² |
 | Cheapest and most expensive | €44,900 · €134,000 |
 | Median RealHunt score (70 to 98) | 91 |
-| Date of these figures | 29 November 2026 |
+| Date of these figures | 30 November 2026 |
 
 ## The 9 homes, best score first
 

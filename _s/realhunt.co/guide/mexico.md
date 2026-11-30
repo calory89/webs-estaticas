@@ -45,9 +45,9 @@ Tax on rental income: Non-residents: 25% ISR withholding on gross rent; plus 16%
 - [Mexico vs France](https://realhunt.co/countries/france-vs-mexico)
 - [Mexico vs Spain](https://realhunt.co/countries/mexico-vs-spain)
 - [Mexico vs Italy](https://realhunt.co/countries/italy-vs-mexico)
+- [Mexico vs Denmark](https://realhunt.co/countries/denmark-vs-mexico)
 - [Mexico vs Greece](https://realhunt.co/countries/greece-vs-mexico)
 - [Mexico vs United States](https://realhunt.co/countries/mexico-vs-united-states)
-- [Mexico vs Denmark](https://realhunt.co/countries/denmark-vs-mexico)
 - [Mexico vs Portugal](https://realhunt.co/countries/mexico-vs-portugal)
 - [Mexico vs Sweden](https://realhunt.co/countries/mexico-vs-sweden)
 
@@ -64,4 +64,4 @@ Tax on rental income: Non-residents: 25% ISR withholding on gross rent; plus 16%
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/mexico (RealHunt, 2026-11-29)
+Source: https://realhunt.co/guide/mexico (RealHunt, 2026-11-30)

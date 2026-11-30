@@ -1,10 +1,10 @@
 # New homes on RealHunt in November 2026, by country
 
-681 homes were added to RealHunt in November 2026 up to 29 November 2026, in 44 countries. Most are in France (288), Spain (69), Italy (60). The cheapest is Mountain chalet with a wood stove and a loft in the Hida forest in Shokawa, Takayama, Gifu (€7,400) and the best scored is House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia in Sperchogeia, Messenia, Peloponnese (score 96).
+740 homes were added to RealHunt in November 2026 up to 30 November 2026, in 44 countries. Most are in France (288), Spain (69), Denmark (60). The cheapest is Mountain chalet with a wood stove and a loft in the Hida forest in Shokawa, Takayama, Gifu (€7,400) and the best scored is House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia in Sperchogeia, Messenia, Peloponnese (score 96).
 
 Counted on the day each home went up on RealHunt. Homes that have already left the site are not counted. The page is rebuilt with every update.
 
-Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
+Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
 
 ## The table
 
@@ -12,6 +12,7 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 | --- | --- | --- | --- |
 | France | 288 | €50,500 | €126,600 |
 | Spain | 69 | €63,000 | €149,000 |
+| Denmark | 60 | €53,500 | €106,500 |
 | Italy | 60 | €22,000 | €130,000 |
 | Greece | 56 | €80,000 | €140,000 |
 | United States | 43 | €68,751 | €232,400 |
@@ -45,7 +46,6 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 | Belgium | 1 | €249,900 | €249,900 |
 | Chile | 1 | €105,455 | €105,455 |
 | Croatia | 1 | €95,000 | €95,000 |
-| Denmark | 1 | €160,000 | €160,000 |
 | Dominican Republic | 1 | €150,000 | €150,000 |
 | Ecuador | 1 | €132,023 | €132,023 |
 | Germany | 1 | €199,000 | €199,000 |
@@ -57,13 +57,13 @@ Updated 29 November 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 
 | Month | Homes added | Countries | Median price |
 | --- | --- | --- | --- |
-| November 2026 | 681 | 44 | €133,000 |
+| November 2026 | 740 | 44 | €129,800 |
 | October 2026 | 296 | 17 | €87,100 |
 | September 2026 | 110 | 10 | €59,000 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,087 chosen listings (45% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,146 chosen listings (45% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A home counts in the month it went up on RealHunt. A home that has since left the site is not counted, so the months before can only go down when homes leave.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).

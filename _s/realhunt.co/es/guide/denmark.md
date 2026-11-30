@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [79.800 € · Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd) · Ranum, Jutlandia Septentrional · nota 98 · 198 m² · 5 dorm.
 - [79.800 € · Villa familiar de 182 m² entre bosque y mar, a 84 min de Copenhague](https://realhunt.co/es/deal/dk-orehoved-80k-12ff7b) · Orehoved, Falster · nota 97 · 182 m² · 5 dorm.
 - [66.400 € · Villa con vistas al fiordo y gran jardín en Thy por 66.000 €](https://realhunt.co/es/deal/dk-hurup-66k-a04f4a) · Hurup, Thy · nota 96 · 115 m² · 4 dorm.
-- [90.500 € · Villa con vistas al fiordo y placas solares en 1.700 m² en Hygum](https://realhunt.co/es/deal/dk-hygum-90k-715977) · Hygum, Jutlandia Occidental · nota 93 · 157 m² · 3 dorm.
-- [93.200 € · Villa de seis habitaciones de 1877 con bomba de calor en Hjerm](https://realhunt.co/es/deal/dk-hjerm-93k-04870b) · Hjerm, Jutlandia Occidental · nota 93 · 177 m² · 5 dorm.
-- [93.000 € · Villa luminosa de 130 m² con jardín grande en Døjringe, centro de Selandia](https://realhunt.co/es/deal/dk-munke-bjergby-93k-1947) · Døjringe, Munke Bjergby (a unos 60 min de Copenhague) · nota 93 · 130 m² · 3 dorm.
+- [77.000 € · Casa renovada de 4 dormitorios con sótano en Vestervig, Jutlandia Septentrional](https://realhunt.co/es/deal/dk-vestervig-renovated-villa-centre-77k) · Vestervig, Jutlandia Septentrional · nota 94 · 262 m² · 4 dorm.
+- [77.000 € · Casa de 5 dormitorios lista para entrar a vivir con jardín cerrado y garaje en Trustrup, Jutlandia Oriental](https://realhunt.co/es/deal/dk-trustrup-renovated-house-garden-77k) · Trustrup, Jutlandia Oriental · nota 94 · 132 m² · 5 dorm.
+- [53.500 € · Lista para entrar a vivir, casa de 6 dormitorios con parcela grande en Kolshave, Fionia](https://realhunt.co/es/deal/dk-kolshave-ready-countryside-villa-54k) · Kolshave, Fionia · nota 94 · 146 m² · 6 dorm.
 
-[Las 46 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
+[Las 105 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
 
 [Gastos, impuestos y fuentes de Dinamarca](https://realhunt.co/es/costs/denmark) · [Calculadora de gastos de compra para Dinamarca](https://realhunt.co/es/buying-costs/denmark) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -67,4 +67,4 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/denmark (RealHunt, 2026-11-29)
+Fuente: https://realhunt.co/es/guide/denmark (RealHunt, 2026-11-30)

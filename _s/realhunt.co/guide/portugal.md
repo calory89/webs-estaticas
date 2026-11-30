@@ -44,9 +44,9 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 - [Portugal vs France](https://realhunt.co/countries/france-vs-portugal)
 - [Portugal vs Spain](https://realhunt.co/countries/portugal-vs-spain)
 - [Portugal vs Italy](https://realhunt.co/countries/italy-vs-portugal)
+- [Portugal vs Denmark](https://realhunt.co/countries/denmark-vs-portugal)
 - [Portugal vs Greece](https://realhunt.co/countries/greece-vs-portugal)
 - [Portugal vs United States](https://realhunt.co/countries/portugal-vs-united-states)
-- [Portugal vs Denmark](https://realhunt.co/countries/denmark-vs-portugal)
 - [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)
 - [Portugal vs Poland](https://realhunt.co/countries/poland-vs-portugal)
 
@@ -60,4 +60,4 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/portugal (RealHunt, 2026-11-29)
+Source: https://realhunt.co/guide/portugal (RealHunt, 2026-11-30)
