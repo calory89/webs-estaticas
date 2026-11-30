@@ -121,10 +121,6 @@ Yes. It is easy to reach, takes about half a day and adds a different landscape.
 
 3 days are enough to see the essentials of Vilnius without rushing. The route in this guide is organised day by day.
 
-### How much is a cheap flight to Vilnius?
-
-Today the cheapest deal we have to Vilnius is €110 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
-
 ### What to see in Vilnius in one day?
 
 If you only have one day, follow day 1 of this itinerary: Old Town. Gate of Dawn, St. Anne's, the university, Pilies street, Cathedral Square and Gediminas Hill at sunset.

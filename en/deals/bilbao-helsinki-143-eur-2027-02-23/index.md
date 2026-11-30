@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €240
 - **Saving:** 40 %
-- **Checked:** 2026-11-29
+- **Checked:** 2026-11-30
 
 ## FAQ
 
 ### How much is the flight from Bilbao to Helsinki?
 
-€143 return with Vueling, leaving 23 Feb 2027 and coming back 26 Feb 2027. Price last checked on 29 Nov 2026.
+€143 return with Vueling, leaving 23 Feb 2027 and coming back 26 Feb 2027. Price last checked on 30 Nov 2026.
 
 ### How much do I save?
 

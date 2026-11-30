@@ -115,10 +115,6 @@ Una caña o pinta en un bar corriente cuesta entre 3 y 5 €, algo más en las t
 
 Con 3 días ves lo esencial de Vilna sin prisas. La ruta de esta guía está organizada día a día.
 
-### ¿Cuánto cuesta un vuelo barato a Vilna?
-
-Hoy el chollo más barato que tenemos a Vilna cuesta 110 € ida y vuelta desde Zaragoza. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Qué ver en Vilna en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Puerta del Alba, calle Pilies, universidad, Santa Ana y plaza de la Catedral.

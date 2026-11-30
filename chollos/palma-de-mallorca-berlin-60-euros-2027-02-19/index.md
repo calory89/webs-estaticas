@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 120 €
 - **Ahorro:** 50 %
-- **Comprobado:** 2026-11-29
+- **Comprobado:** 2026-11-30
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Palma de Mallorca a Berlín?
 
-60 € ida y vuelta con Ryanair, saliendo el 19 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 29 nov 2026.
+60 € ida y vuelta con Ryanair, saliendo el 19 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 30 nov 2026.
 
 ### ¿Cuánto se ahorra?
 

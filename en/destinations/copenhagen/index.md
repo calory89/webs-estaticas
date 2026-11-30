@@ -137,6 +137,10 @@ By bike and on foot. Most major sights sit within a short ride of each other, an
 
 3 days are enough to see the essentials of Copenhagen without rushing. The route in this guide is organised day by day.
 
+### How much is a cheap flight to Copenhagen?
+
+Today the cheapest deal we have to Copenhagen is €64 return from Barcelona. Fares change by the hour: check the live price on the deal page.
+
 ### Is Copenhagen worth visiting?
 
 For the traveller who wrote this guide, yes: Copenhagen is a capital you can actually relax in. 3 days are enough for the essentials. Budget: Budget: about 90 to 120 euros, with a hostel, bakery breakfasts, hot dogs and market lunches.

@@ -935,7 +935,7 @@ Ibiza,IBZ,Hamburgo,HAM,Alemania,135,142,1,Vueling,2026-11-29,https://www.happylo
 Ibiza,IBZ,Helsinki,HEL,Finlandia,192,269,2,Vueling,2026-11-29,https://www.happylowcost.com/vuelos/ibiza-helsinki/,https://www.happylowcost.com/en/flights/ibiza-helsinki/
 Ibiza,IBZ,Hong Kong,HKG,China,977,1094,2,Vueling,2026-11-29,https://www.happylowcost.com/vuelos/ibiza-hong-kong/,https://www.happylowcost.com/en/flights/ibiza-hong-kong/
 Ibiza,IBZ,Isla Mauricio,MRU,Mauricio,990,1080,3,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-mauricio/,https://www.happylowcost.com/en/flights/ibiza-mauritius/
-Ibiza,IBZ,Islandia,KEF,Islandia,193,197,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-reikiavik/,https://www.happylowcost.com/en/flights/ibiza-iceland/
+Ibiza,IBZ,Islandia,KEF,Islandia,206,214,2,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-reikiavik/,https://www.happylowcost.com/en/flights/ibiza-iceland/
 Ibiza,IBZ,Jacksonville,JAX,Estados Unidos,730,866,3,Vueling,2026-11-29,https://www.happylowcost.com/vuelos/ibiza-jacksonville/,https://www.happylowcost.com/en/flights/ibiza-jacksonville/
 Ibiza,IBZ,Kioto,OSA,Japón,916,2248,2,Vueling,2026-11-29,https://www.happylowcost.com/vuelos/ibiza-kioto/,https://www.happylowcost.com/en/flights/ibiza-kyoto/
 Ibiza,IBZ,Kuala Lumpur,KUL,Malasia,696,912,2,Iberia Express,2026-11-29,https://www.happylowcost.com/vuelos/ibiza-kuala-lumpur/,https://www.happylowcost.com/en/flights/ibiza-kuala-lumpur/
@@ -954,33 +954,32 @@ Ibiza,IBZ,Milán,MIL,Italia,76,81,1,Vueling,2026-11-30,https://www.happylowcost.
 Ibiza,IBZ,Mykonos,JMK,Grecia,201,210,2,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-mykonos/,https://www.happylowcost.com/en/flights/ibiza-mykonos/
 Ibiza,IBZ,Múnich,MUC,Alemania,143,186,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-munich/,https://www.happylowcost.com/en/flights/ibiza-munich/
 Ibiza,IBZ,Nairobi,NBO,Kenia,668,766,2,Air Europa,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-nairobi/,https://www.happylowcost.com/en/flights/ibiza-nairobi/
-Ibiza,IBZ,Nassau,NAS,Bahamas,902,911,3,Iberia Express,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-nassau/,https://www.happylowcost.com/en/flights/ibiza-nassau/
-Ibiza,IBZ,Nueva York,NYC,EE. UU.,489,598,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-nueva-york/,https://www.happylowcost.com/en/flights/ibiza-new-york/
+Ibiza,IBZ,Nassau,NAS,Bahamas,774,1011,3,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-nassau/,https://www.happylowcost.com/en/flights/ibiza-nassau/
+Ibiza,IBZ,Nueva York,NYC,EE. UU.,438,442,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-nueva-york/,https://www.happylowcost.com/en/flights/ibiza-new-york/
 Ibiza,IBZ,Nápoles,NAP,Italia,74,89,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-napoles/,https://www.happylowcost.com/en/flights/ibiza-naples/
-Ibiza,IBZ,Oporto,OPO,Portugal,117,121,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-oporto/,https://www.happylowcost.com/en/flights/ibiza-porto/
-Ibiza,IBZ,Orlando,MCO,Estados Unidos,660,731,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-orlando/,https://www.happylowcost.com/en/flights/ibiza-orlando/
-Ibiza,IBZ,Oslo,OSL,Noruega,173,177,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-oslo/,https://www.happylowcost.com/en/flights/ibiza-oslo/
-Ibiza,IBZ,Palermo,PMO,Sicilia,77,78,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-palermo/,https://www.happylowcost.com/en/flights/ibiza-palermo/
-Ibiza,IBZ,París,PAR,Francia,74,77,0,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-paris/,https://www.happylowcost.com/en/flights/ibiza-paris/
+Ibiza,IBZ,Oporto,OPO,Portugal,96,103,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-oporto/,https://www.happylowcost.com/en/flights/ibiza-porto/
+Ibiza,IBZ,Orlando,MCO,Estados Unidos,557,590,2,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-orlando/,https://www.happylowcost.com/en/flights/ibiza-orlando/
+Ibiza,IBZ,Oslo,OSL,Noruega,160,199,2,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-oslo/,https://www.happylowcost.com/en/flights/ibiza-oslo/
+Ibiza,IBZ,Palermo,PMO,Sicilia,88,92,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-palermo/,https://www.happylowcost.com/en/flights/ibiza-palermo/
+Ibiza,IBZ,París,PAR,Francia,48,59,0,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-paris/,https://www.happylowcost.com/en/flights/ibiza-paris/
 Ibiza,IBZ,Perú,LIM,Perú,784,1009,2,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-lima/,https://www.happylowcost.com/en/flights/ibiza-peru/
-Ibiza,IBZ,Phu Quoc,PQC,Vietnam,668,694,2,Transavia,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-phu-quoc/,https://www.happylowcost.com/en/flights/ibiza-phu-quoc/
-Ibiza,IBZ,Phuket,HKT,Tailandia,642,724,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-phuket/,https://www.happylowcost.com/en/flights/ibiza-phuket/
-Ibiza,IBZ,Portland,PDX,EE. UU.,813,879,3,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-portland/,https://www.happylowcost.com/en/flights/ibiza-portland/
-Ibiza,IBZ,Praga,PRG,Chequia,120,151,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-praga/,https://www.happylowcost.com/en/flights/ibiza-prague/
-Ibiza,IBZ,Punta Cana,PUJ,Rep. Dominicana,693,811,1,Iberia Express,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-punta-cana/,https://www.happylowcost.com/en/flights/ibiza-punta-cana/
-Ibiza,IBZ,Riga,RIX,Letonia,141,177,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-riga/,https://www.happylowcost.com/en/flights/ibiza-riga/
-Ibiza,IBZ,Río de Janeiro,RIO,Brasil,821,852,3,Iberia Express,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-rio-de-janeiro/,https://www.happylowcost.com/en/flights/ibiza-rio-de-janeiro/
-Ibiza,IBZ,Salzburgo,SZG,Austria,184,202,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-salzburgo/,https://www.happylowcost.com/en/flights/ibiza-salzburg/
-Ibiza,IBZ,San Francisco,SFO,EE. UU.,758,769,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-san-francisco/,https://www.happylowcost.com/en/flights/ibiza-san-francisco/
-Ibiza,IBZ,San Juan,SJU,Puerto Rico,782,796,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-san-juan/,https://www.happylowcost.com/en/flights/ibiza-san-juan/
-Ibiza,IBZ,Santorini,JTR,Grecia,249,271,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-santorini/,https://www.happylowcost.com/en/flights/ibiza-santorini/
-Ibiza,IBZ,Seúl,ICN,Corea del Sur,644,671,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-seul/,https://www.happylowcost.com/en/flights/ibiza-seoul/
-Ibiza,IBZ,Singapur,SIN,Singapur,653,727,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-singapur/,https://www.happylowcost.com/en/flights/ibiza-singapore/
-Ibiza,IBZ,Sofía,SOF,Bulgaria,128,159,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-sofia/,https://www.happylowcost.com/en/flights/ibiza-sofia/
-Ibiza,IBZ,Sri Lanka,CMB,Sri Lanka,732,798,3,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-sri-lanka/,https://www.happylowcost.com/en/flights/ibiza-sri-lanka/
-Ibiza,IBZ,Tallin,TLL,Estonia,173,193,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-tallin/,https://www.happylowcost.com/en/flights/ibiza-tallinn/
-Ibiza,IBZ,Tokio,TYO,Japón,915,920,2,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-tokio/,https://www.happylowcost.com/en/flights/ibiza-tokyo/
-Ibiza,IBZ,Varsovia,WAW,Polonia,130,134,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-varsovia/,https://www.happylowcost.com/en/flights/ibiza-warsaw/
+Ibiza,IBZ,Phuket,HKT,Tailandia,1494,1543,2,Transavia,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-phuket/,https://www.happylowcost.com/en/flights/ibiza-phuket/
+Ibiza,IBZ,Portland,PDX,EE. UU.,915,1078,2,Level,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-portland/,https://www.happylowcost.com/en/flights/ibiza-portland/
+Ibiza,IBZ,Praga,PRG,Chequia,107,150,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-praga/,https://www.happylowcost.com/en/flights/ibiza-prague/
+Ibiza,IBZ,Punta Cana,PUJ,Rep. Dominicana,772,798,1,Iberia Express,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-punta-cana/,https://www.happylowcost.com/en/flights/ibiza-punta-cana/
+Ibiza,IBZ,Riga,RIX,Letonia,136,138,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-riga/,https://www.happylowcost.com/en/flights/ibiza-riga/
+Ibiza,IBZ,Río de Janeiro,RIO,Brasil,1387,1512,3,Air Europa,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-rio-de-janeiro/,https://www.happylowcost.com/en/flights/ibiza-rio-de-janeiro/
+Ibiza,IBZ,Salzburgo,SZG,Austria,195,234,2,Iberia Express,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-salzburgo/,https://www.happylowcost.com/en/flights/ibiza-salzburg/
+Ibiza,IBZ,San Francisco,SFO,EE. UU.,587,619,2,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-san-francisco/,https://www.happylowcost.com/en/flights/ibiza-san-francisco/
+Ibiza,IBZ,San Juan,SJU,Puerto Rico,716,733,1,Iberia Express,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-san-juan/,https://www.happylowcost.com/en/flights/ibiza-san-juan/
+Ibiza,IBZ,Santorini,JTR,Grecia,216,379,2,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-santorini/,https://www.happylowcost.com/en/flights/ibiza-santorini/
+Ibiza,IBZ,Seúl,ICN,Corea del Sur,691,707,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-seul/,https://www.happylowcost.com/en/flights/ibiza-seoul/
+Ibiza,IBZ,Singapur,SIN,Singapur,886,946,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-singapur/,https://www.happylowcost.com/en/flights/ibiza-singapore/
+Ibiza,IBZ,Sofía,SOF,Bulgaria,109,120,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-sofia/,https://www.happylowcost.com/en/flights/ibiza-sofia/
+Ibiza,IBZ,Sri Lanka,CMB,Sri Lanka,815,1219,3,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-sri-lanka/,https://www.happylowcost.com/en/flights/ibiza-sri-lanka/
+Ibiza,IBZ,Tallin,TLL,Estonia,156,157,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-tallin/,https://www.happylowcost.com/en/flights/ibiza-tallinn/
+Ibiza,IBZ,Tokio,TYO,Japón,1023,1138,1,Air Europa,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-tokio/,https://www.happylowcost.com/en/flights/ibiza-tokyo/
+Ibiza,IBZ,Varsovia,WAW,Polonia,111,115,1,Vueling,2026-11-30,https://www.happylowcost.com/vuelos/ibiza-varsovia/,https://www.happylowcost.com/en/flights/ibiza-warsaw/
 Ibiza,IBZ,Venecia,VCE,Italia,86,90,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-venecia/,https://www.happylowcost.com/en/flights/ibiza-venice/
 Ibiza,IBZ,Viena,VIE,Austria,151,155,1,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/ibiza-viena/,https://www.happylowcost.com/en/flights/ibiza-vienna/
 Ibiza,IBZ,Vietnam,HAN,Vietnam,634,690,2,Vueling,2026-11-29,https://www.happylowcost.com/vuelos/ibiza-hanoi/,https://www.happylowcost.com/en/flights/ibiza-vietnam/

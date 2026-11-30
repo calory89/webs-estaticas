@@ -121,6 +121,10 @@ De mayo a septiembre, por el clima y las horas de luz. Si buscas precios más ba
 
 Con 3 días ves lo esencial de Copenhague sin prisas. La ruta de esta guía está organizada día a día.
 
+### ¿Cuánto cuesta un vuelo barato a Copenhague?
+
+Hoy el chollo más barato que tenemos a Copenhague cuesta 64 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Copenhague?
 
 Para quien escribió esta guía, sí: Copenhague es una ciudad pequeña que funciona como un reloj. Con 3 días ves lo esencial. Presupuesto: En albergues, una cama en dormitorio compartido ronda los 35-55 euros por noche, y una habitación doble sencilla, entre 100 y 160 en temporada alta.

@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €80
 - **Saving:** 46 %
-- **Checked:** 2026-11-29
+- **Checked:** 2026-11-30
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Cagliari?
 
-€43 return with Vueling, leaving 21 Jan 2027 and coming back 30 Jan 2027. Price last checked on 29 Nov 2026.
+€43 return with Vueling, leaving 21 Jan 2027 and coming back 30 Jan 2027. Price last checked on 30 Nov 2026.
 
 ### How much do I save?
 

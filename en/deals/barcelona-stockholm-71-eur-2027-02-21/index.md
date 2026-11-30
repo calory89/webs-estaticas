@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €130
 - **Saving:** 45 %
-- **Checked:** 2026-11-29
+- **Checked:** 2026-11-30
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Stockholm?
 
-€71 return with Vueling, leaving 21 Feb 2027 and coming back 22 Feb 2027. Price last checked on 29 Nov 2026.
+€71 return with Vueling, leaving 21 Feb 2027 and coming back 22 Feb 2027. Price last checked on 30 Nov 2026.
 
 ### How much do I save?
 

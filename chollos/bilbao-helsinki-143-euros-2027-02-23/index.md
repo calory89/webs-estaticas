@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 240 €
 - **Ahorro:** 40 %
-- **Comprobado:** 2026-11-29
+- **Comprobado:** 2026-11-30
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Bilbao a Helsinki?
 
-143 € ida y vuelta con Vueling, saliendo el 23 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 29 nov 2026.
+143 € ida y vuelta con Vueling, saliendo el 23 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 30 nov 2026.
 
 ### ¿Cuánto se ahorra?
 

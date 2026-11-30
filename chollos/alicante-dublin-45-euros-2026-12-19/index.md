@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 100 €
 - **Ahorro:** 55 %
-- **Comprobado:** 2026-11-29
+- **Comprobado:** 2026-11-30
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Alicante a Dublín?
 
-45 € ida y vuelta con Ryanair, saliendo el 19 dic 2026 y volviendo el 31 dic 2026. Precio comprobado por última vez el 29 nov 2026.
+45 € ida y vuelta con Ryanair, saliendo el 19 dic 2026 y volviendo el 31 dic 2026. Precio comprobado por última vez el 30 nov 2026.
 
 ### ¿Cuánto se ahorra?
 

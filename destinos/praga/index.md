@@ -125,10 +125,6 @@ Abril a junio y septiembre a octubre. Hace buen tiempo y hay menos gente que en 
 
 Depende de cuánto quieras ver por dentro. Si solo te interesa la catedral y los patios, la entrada básica basta. Para el circuito completo, el combinado compensa.
 
-### ¿Cuánto cuesta un vuelo barato a Praga?
-
-Hoy el chollo más barato que tenemos a Praga cuesta 106 € ida y vuelta desde Zaragoza. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Qué ver en Praga en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Ciudad Vieja, Orloj, Josefov y Puente de Carlos al caer la tarde.
