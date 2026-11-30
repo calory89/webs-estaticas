@@ -1382,11 +1382,11 @@
     "home": {
      "path": "/",
      "html_kb": 9.6,
-     "html_raw_kb": 38.2,
+     "html_raw_kb": 38.3,
      "jsonld_kb": 5.8,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.2,
-     "route_js_kb": 388.1,
+     "route_js_kb": 388.9,
      "requests_in_html": 15,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1395,12 +1395,12 @@
     },
     "deal": {
      "path": "/deal/DZ-9LczExWp",
-     "html_kb": 13.7,
-     "html_raw_kb": 43.8,
+     "html_kb": 13.8,
+     "html_raw_kb": 43.9,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.2,
-     "route_js_kb": 388.1,
+     "route_js_kb": 388.9,
      "requests_in_html": 14,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1414,7 +1414,7 @@
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.2,
-     "route_js_kb": 388.1,
+     "route_js_kb": 388.9,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1428,7 +1428,7 @@
      "jsonld_kb": 4.6,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.2,
-     "route_js_kb": 388.1,
+     "route_js_kb": 388.9,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1438,11 +1438,11 @@
     "map": {
      "path": "/map",
      "html_kb": 6.5,
-     "html_raw_kb": 19.4,
+     "html_raw_kb": 19.5,
      "jsonld_kb": 1.4,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.2,
-     "route_js_kb": 437.7,
+     "route_js_kb": 442.1,
      "requests_in_html": 16,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1458,19 +1458,19 @@
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 222
+       "kb": 222.1
       },
       {
        "path": "/sitemap/homes",
-       "kb": 205.5
+       "kb": 205.6
       },
       {
        "path": "/es/research/country-facts",
-       "kb": 105.5
+       "kb": 105.6
       },
       {
        "path": "/research/country-facts",
-       "kb": 98.6
+       "kb": 98.7
       },
       {
        "path": "/es/research/where-foreigners-can-buy",
@@ -1485,15 +1485,15 @@
      "biggest": [
       {
        "path": "/es/homes/france/4-bedroom/under-150000",
-       "kb": 149.5
+       "kb": 149.6
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 149.2
+       "kb": 149.3
       },
       {
        "path": "/es/homes/france/under-100000",
-       "kb": 148.8
+       "kb": 148.9
       },
       {
        "path": "/es/cheap-houses/new-this-month-in-italy",
@@ -1501,7 +1501,7 @@
       },
       {
        "path": "/es/homes/united-states",
-       "kb": 147.8
+       "kb": 147.9
       }
      ]
     },
@@ -1539,7 +1539,7 @@
      "biggest": [
       {
        "path": "/es/deal/us-aventura-2750-2404-259k",
-       "kb": 54.3
+       "kb": 54.4
       },
       {
        "path": "/es/deal/us-aventura-18041-1201-260k",
@@ -1550,11 +1550,11 @@
        "kb": 54
       },
       {
-       "path": "/es/deal/us-aventura-20301-523-299k",
+       "path": "/es/deal/us-aventura-18011-705-275k",
        "kb": 53.8
       },
       {
-       "path": "/es/deal/us-aventura-20335-2302-265k",
+       "path": "/es/deal/us-aventura-20301-523-299k",
        "kb": 53.8
       }
      ]
