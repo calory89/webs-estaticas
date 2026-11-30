@@ -12,8 +12,27 @@ async function viaTop3(req, env, ctx) {
   if (cacheable && r.status === 200) { const c = r.clone(); const h = new Headers(c.headers); h.set('cache-control', 'public, max-age=3600'); ctx.waitUntil(cache.put(req, new Response(c.body, { status: 200, headers: h }))); }
   return r;
 }
+/* 30-nov-2026 (seguridad): cabeceras minimas en todas las webs de este worker si la web no las trae.
+   No limitan scripts, imagenes ni conexiones (GA, Clarity y pixel siguen igual): solo anti-iframe ajeno,
+   anti-sniffing, HTTPS forzado y sin plugins/base-uri inyectados. */
+const BASE_CSP = "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests";
+function harden(r, path) {
+  /* /embed/* (JuriMatch, RealHunt) se pone dentro de iframes en webs de terceros: ahi no se limita el iframe. */
+  const embed = /^\/embed(\/|$)/.test(path || '');
+  if (!r || r.status === 101 || r.status === 204 || (r.status >= 300 && r.status < 400)) return r;
+  const h = new Headers(r.headers);
+  if (!embed && !h.has('x-frame-options')) h.set('X-Frame-Options', 'SAMEORIGIN');
+  if (!h.has('x-content-type-options')) h.set('X-Content-Type-Options', 'nosniff');
+  if (!h.has('referrer-policy')) h.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  if (!h.has('strict-transport-security')) h.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+  if (!h.has('content-security-policy') && /text\/html/i.test(h.get('content-type') || '')) h.set('Content-Security-Policy', embed ? BASE_CSP.replace("frame-ancestors 'self'; ", '') : BASE_CSP);
+  return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h });
+}
 export default {
-  async fetch(req, env, ctx) {
+  async fetch(req, env, ctx) { return harden(await handle(req, env, ctx), new URL(req.url).pathname); }
+};
+async function handle(req, env, ctx) {
+  {
     const u = new URL(req.url);
     const host = u.hostname.replace(/^www\./, '');
     if (host === 'top3hotels.com') return viaTop3(req, env, ctx);
@@ -37,4 +56,4 @@ export default {
     }
     return r;
   }
-};
+}
