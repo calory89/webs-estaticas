@@ -10,6 +10,8 @@ Source: https://realhunt.co/homes/sweden
 
 List last changed 21 November 2026. Jump to the homes
 
+37 homes from €22,000 median €72,000
+
 ### Three picks from this list
 
 - [Best score€82,000Swedish villa with a glazed porch and big garden in GnarpGnarp, Gävleborg117 m² · 4 bed · €701/m² · 31 days on RealHunt](https://realhunt.co/deal/se-gnarp-villa-glazed-porch-82k)
@@ -22,7 +24,7 @@ Homes
 37
 
 From
-€22,000
+[€22,000](https://realhunt.co/deal/Dc6j54PF6hV)
 
 Median price
 €72,000
@@ -42,8 +44,9 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 30 best of 37, by score
 
@@ -166,6 +169,12 @@ Kronoberg | 2 | €178,900
 
 ### Buying costs and rules for foreigners in Sweden
 
+Buying costs
+1.5–3.5%
+
+Foreign buyers
+Can buy freely
+
 Can foreigners buy? Yes. There are no citizenship or residence rules for buying a home in Sweden, but you need a Swedish personal identity number or coordination number (samordningsnummer) to register ownership.
 
 Taxes and fees add about 1.5 to 3.5% to the price: Stamp duty on the title (lagfart) of 1.5% of the price or tax value, whichever is higher, plus a SEK 825 fee; if you borrow and need new mortgage deeds (pantbrev), 2% of their amount plus a SEK 375 fee; optional legal advice; the seller normally pays the agent, and a cooperative flat (bostadsrätt) has no lagfart. On the median home on this page (€72,000) that is €1,080 to €2,520, so €73,080 to €74,520 in all.
@@ -250,7 +259,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from hemnet.se (20), instagram.com (8), svenskfast.se (4), booli.se (1), fastighetsbyran.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Sweden](https://realhunt.co/alerts?country=Sweden) · [Filter and sort these homes](https://realhunt.co/?country=Sweden#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Sweden](https://realhunt.co/sitemap/sweden)
+[Email me new homes in Sweden](https://realhunt.co/alerts?country=Sweden)[Filter and sort these homes](https://realhunt.co/?country=Sweden#filters)[See these homes on the map](https://realhunt.co/map?country=Sweden)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Sweden](https://realhunt.co/sitemap/sweden)
 
 
 ---

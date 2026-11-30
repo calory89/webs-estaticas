@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 20 November 2026. Jump to the homes
 
+18 homes from €40,000 median €55,000
+
 ### Three picks from this list
 
 - [Best score€40,000Sunny attic flat with a balcony for €40,000 in ChemnitzEbersdorf, Chemnitz54 m² · 1 bed · €741/m² · 48 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/de-chemnitz-40k-931045)
@@ -19,7 +21,7 @@ Homes
 18
 
 From
-€40,000
+[€40,000](https://realhunt.co/deal/de-chemnitz-40k-587336)
 
 Median price
 €55,000
@@ -39,8 +41,9 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 18 homes, best score first
 
@@ -117,6 +120,12 @@ Schleswig-Holstein | 1 | €199,000
 
 ### Buying costs and rules for foreigners in Germany
 
+Buying costs
+5–8.5%
+
+Foreign buyers
+Can buy freely
+
 Can foreigners buy? Yes. There are no restrictions on foreigners buying property in Germany, though non-EU buyers usually need a bigger down payment to get a loan.
 
 Taxes and fees add about 5 to 8.5% to the price: Real estate transfer tax (Grunderwerbsteuer) of 3.5% to 6.5% depending on the state (3.5% in Bavaria, 6.5% in Brandenburg, North Rhine-Westphalia, Saarland and Schleswig-Holstein), plus notary and land registry fees (Notar- und Grundbuchkosten) of about 1.5-2%; if the seller hired the agent, the buyer pays half the commission by law, which is extra. On the median home on this page (€55,000) that is €2,750 to €4,675, so €57,750 to €59,675 in all.
@@ -177,7 +186,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from kleinanzeigen.de (17), green-acres.fr (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Germany](https://realhunt.co/alerts?country=Germany) · [Filter and sort these homes](https://realhunt.co/?country=Germany#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Germany](https://realhunt.co/sitemap/germany)
+[Email me new homes in Germany](https://realhunt.co/alerts?country=Germany)[Filter and sort these homes](https://realhunt.co/?country=Germany#filters)[See these homes on the map](https://realhunt.co/map?country=Germany)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Germany](https://realhunt.co/sitemap/germany)
 
 ---
 Source: https://realhunt.co/homes/germany (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

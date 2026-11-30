@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 29 November 2026. Jump to the homes
 
+69 homes from €68,000 median €130,000
+
 ### Three picks from this list
 
 - [Best scoreNew€85,000House in good condition with terrace, garden and parquet floors in Sperchogeia, MesseniaSperchogeia, Peloponnese200 m² · 3 bed · €425/m² · 2 days on RealHunt](https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k)
@@ -23,7 +25,7 @@ Homes
 69
 
 From
-€68,000
+[€68,000](https://realhunt.co/deal/gr-samos-agia-triada-68k-20601330)
 
 Median price
 €130,000
@@ -43,8 +45,9 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 30 best of 69, by score
 
@@ -198,6 +201,12 @@ Aegina | 1 | €210,000
 
 ### Buying costs and rules for foreigners in Greece
 
+Buying costs
+5.5–7%
+
+Foreign buyers
+Some limits
+
 Taxes and fees add about 5.5 to 7% to the price: Transfer tax 3.09% of the price or the taxable value, whichever is higher; notary about 0.8-1% plus VAT; land registry fees about 0.5-0.7%; lawyer 1-2% plus VAT; if an agent is used, the buyer usually pays a commission of 1-3% plus VAT on top. On the median home on this page (€130,000) that is €7,150 to €9,100, so €137,150 to €139,100 in all.
 
 At the same percentages: on €40,000, €2,200 to €2,800; on €80,000, €4,400 to €5,600; on €150,000, €8,250 to €10,500.
@@ -276,7 +285,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.gr (61), green-acres.fr (4), spitogatos.gr (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Greece](https://realhunt.co/alerts?country=Greece) · [Filter and sort these homes](https://realhunt.co/?country=Greece#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Greece](https://realhunt.co/sitemap/greece)
+[Email me new homes in Greece](https://realhunt.co/alerts?country=Greece)[Filter and sort these homes](https://realhunt.co/?country=Greece#filters)[See these homes on the map](https://realhunt.co/map?country=Greece)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Greece](https://realhunt.co/sitemap/greece)
 
 ---
 Source: https://realhunt.co/homes/greece (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

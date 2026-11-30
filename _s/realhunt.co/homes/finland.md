@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 29 November 2026. Jump to the homes
 
+9 homes from €44,900 median €59,000
+
 ### Three picks from this list
 
 - [Best scoreNew€128,000Renovated 5-bedroom house with terrace and garage in KeminmaaKeminmaa215 m² · 5 bed · €595/m² · 1 day on RealHunt](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
@@ -19,7 +21,7 @@ Homes
 9
 
 From
-€44,900
+[€44,900](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k)
 
 Median price
 €59,000
@@ -33,8 +35,9 @@ Median size
 Top score
 93
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 9 homes, best score first
 
@@ -121,7 +124,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.fr (9). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Finland](https://realhunt.co/alerts?country=Finland) · [Filter and sort these homes](https://realhunt.co/?country=Finland#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Finland](https://realhunt.co/sitemap/finland)
+[Email me new homes in Finland](https://realhunt.co/alerts?country=Finland)[Filter and sort these homes](https://realhunt.co/?country=Finland#filters)[See these homes on the map](https://realhunt.co/map?country=Finland)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Finland](https://realhunt.co/sitemap/finland)
 
 ---
 Source: https://realhunt.co/homes/finland (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

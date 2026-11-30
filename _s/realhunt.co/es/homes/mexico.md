@@ -7,13 +7,15 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 5 de octubre de 2026. Ir a las viviendas
 
+7 viviendas desde 50.575 € mediana 83.298 €
+
 ### Tres de esta lista
 
-- [Mejor nota50.575 €Piso de 2 dormitorios en San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 68 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
-- [La más barata68.984 €Piso de 3 dormitorios en Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 68 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/cuautlancingo-68984)
-- [Más metros por el dinero70.805 €Casa de 2 dormitorios en Tonalá, JaliscoTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 68 días en RealHunt](https://realhunt.co/es/deal/tonala-70805)
+- [Mejor nota50.575 €Piso de 2 dormitorios en San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 68 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
+- [La más barata68.984 €Piso de 3 dormitorios en Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 68 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/cuautlancingo-68984)
+- [Más metros por el dinero70.805 €Casa de 2 dormitorios en Tonalá, JaliscoTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 68 días en RealHunt](https://realhunt.co/es/deal/tonala-70805)
 
-RealHunt tiene hoy 7 pisos en venta en México, con precios de 50.575 € a 98.621 €. La más barata cuesta 50.575 €: [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), en San Pedro Tlaquepaque (49 m², 2 dormitorios). El precio mediano es de 83.298 € (1.108 €/m²), frente a 113.400 € (1.063 €/m²) de las 1146 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 7 pisos en venta en México, con precios de 50.575 € a 98.621 €. La más barata cuesta 50.575 €: [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), en San Pedro Tlaquepaque (49 m², 2 dormitorios). El precio mediano es de 83.298 € (1.108 €/m²), frente a 113.400 € (1.063 €/m²) de las 1146 viviendas de RealHunt en 30 países.
 ¿Puedes comprar aquí? Lee esto primero
 Sí, pero en la Zona Restringida (dentro de 50 km de la costa o 100 km de fronteras, que cubre Tulum y Playa del Carmen) solo mediante un fideicomiso bancario o una empresa mexicana; propiedad directa en otros lugares.
 
@@ -23,13 +25,13 @@ Viviendas
 7
 
 Desde
-50.575 €
+[50.575 €](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
 
 Precio mediano
-83.298 €
+83.298 €
 
 Mediana por m²
-1.108 €/m²
+1.108 €/m²
 
 Tamaño mediano
 65 m²
@@ -38,38 +40,39 @@ Mejor nota
 93
 
 Gastos de compra
-3,5–8%
+3.5–8%
 
 Compradores extranjeros
 Con límites
 
-Datos del
-30 nov 2026
+Datos del 30 nov 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+
+### Por presupuesto
 
 ### Las 7 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/mexico/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Mexico)
 
-- [Nota 9350.575 €Piso de 2 dormitorios en San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 68 días en RealHuntCuota de comunidad no indicada49 m², 2 dormitorios.](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
-- [Nota 8970.805 €Casa de 2 dormitorios en Tonalá, JaliscoTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 68 días en RealHunt65 m², 2 dormitorios.](https://realhunt.co/es/deal/tonala-70805)
-- [Nota 8768.984 €Piso de 3 dormitorios en Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 68 días en RealHuntCuota de comunidad no indicada78 m², 3 dormitorios, 2 baños.](https://realhunt.co/es/deal/cuautlancingo-68984)
-- [Nota 8698.621 €Piso de 2 dormitorios en Mazatlán, SinaloaMazatlán, Sinaloa89 m² · 2 dorm. · 1.108 €/m² · 68 días en RealHuntCuota de comunidad no indicadaApartamento de 89 m² con dos dormitorios y dos baños en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-98621)
-- [Nota 8683.298 €Piso de 2 dormitorios en Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 68 días en RealHuntCuota de comunidad no indicada60 m², 2 dormitorios.](https://realhunt.co/es/deal/mazatlan-83298)
-- [Nota 8497.100 €Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de MazatlánMazatlán, Sinaloa65 m² · 2 dorm. · 1.494 €/m² · 56 días en RealHuntCuota de comunidad no indicadaPiso de 65 m² en Adora Residencial, urbanización privada y cerrada en Mazatlán: dos dormitorios, dos baños y aparcamiento cubierto, con piscina…](https://realhunt.co/es/deal/mx-mazatlan-97k-889034)
-- [Nota 8483.448 €Piso de 2 dormitorios en Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 dorm. · 1.391 €/m² · 68 días en RealHuntCuota de comunidad no indicadaApartamento de 60 m² con dos dormitorios en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-83448)
+- [Nota 9350.575 €Piso de 2 dormitorios en San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 68 días en RealHuntCuota de comunidad no indicada49 m², 2 dormitorios.](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
+- [Nota 8970.805 €Casa de 2 dormitorios en Tonalá, JaliscoTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 68 días en RealHunt65 m², 2 dormitorios.](https://realhunt.co/es/deal/tonala-70805)
+- [Nota 8768.984 €Piso de 3 dormitorios en Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 68 días en RealHuntCuota de comunidad no indicada78 m², 3 dormitorios, 2 baños.](https://realhunt.co/es/deal/cuautlancingo-68984)
+- [Nota 8698.621 €Piso de 2 dormitorios en Mazatlán, SinaloaMazatlán, Sinaloa89 m² · 2 dorm. · 1.108 €/m² · 68 días en RealHuntCuota de comunidad no indicadaApartamento de 89 m² con dos dormitorios y dos baños en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-98621)
+- [Nota 8683.298 €Piso de 2 dormitorios en Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 68 días en RealHuntCuota de comunidad no indicada60 m², 2 dormitorios.](https://realhunt.co/es/deal/mazatlan-83298)
+- [Nota 8497.100 €Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de MazatlánMazatlán, Sinaloa65 m² · 2 dorm. · 1.494 €/m² · 56 días en RealHuntCuota de comunidad no indicadaPiso de 65 m² en Adora Residencial, urbanización privada y cerrada en Mazatlán: dos dormitorios, dos baños y aparcamiento cubierto, con piscina…](https://realhunt.co/es/deal/mx-mazatlan-97k-889034)
+- [Nota 8483.448 €Piso de 2 dormitorios en Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 dorm. · 1.391 €/m² · 68 días en RealHuntCuota de comunidad no indicadaApartamento de 60 m² con dos dormitorios en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-83448)
 
 ### Compara las 7 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 1.108 €/m².
+Precio mediano por m² de esta lista: 1.108 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
-[Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575) | San Pedro Tlaquepaque, Jalisco | 50.575 € | 49 m² | 1.032 €/m² | 2 | 93 | 23 sept 2026
-[Piso de 3 dormitorios en Cuautlancingo, Puebla](https://realhunt.co/es/deal/cuautlancingo-68984) | Cuautlancingo, Puebla | 68.984 € | 78 m² | 884 €/m² | 3 | 87 | 23 sept 2026
-[Casa de 2 dormitorios en Tonalá, Jalisco](https://realhunt.co/es/deal/tonala-70805) | Tonalá, Jalisco | 70.805 € | 65 m² | 1.089 €/m² | 2 | 89 | 23 sept 2026
-[Piso de 2 dormitorios en Mazatlán, Sinaloa](https://realhunt.co/es/deal/mazatlan-83298) | Mazatlán, Sinaloa | 83.298 € | 60 m² | 1.388 €/m² | 2 | 86 | 23 sept 2026
-[Piso de 2 dormitorios en Mazatlán, Sinaloa](https://realhunt.co/es/deal/mazatlan-83448) | Mazatlán, Sinaloa | 83.448 € | 60 m² | 1.391 €/m² | 2 | 84 | 23 sept 2026
-[Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de Mazatlán](https://realhunt.co/es/deal/mx-mazatlan-97k-889034) | Mazatlán, Sinaloa | 97.100 € | 65 m² | 1.494 €/m² | 2 | 84 | 5 oct 2026
-[Piso de 2 dormitorios en Mazatlán, Sinaloa](https://realhunt.co/es/deal/mazatlan-98621) | Mazatlán, Sinaloa | 98.621 € | 89 m² | 1.108 €/m² | 2 | 86 | 23 sept 2026
+[Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575) | San Pedro Tlaquepaque, Jalisco | 50.575 € | 49 m² | 1.032 €/m² | 2 | 93 | 23 sept 2026
+[Piso de 3 dormitorios en Cuautlancingo, Puebla](https://realhunt.co/es/deal/cuautlancingo-68984) | Cuautlancingo, Puebla | 68.984 € | 78 m² | 884 €/m² | 3 | 87 | 23 sept 2026
+[Casa de 2 dormitorios en Tonalá, Jalisco](https://realhunt.co/es/deal/tonala-70805) | Tonalá, Jalisco | 70.805 € | 65 m² | 1.089 €/m² | 2 | 89 | 23 sept 2026
+[Piso de 2 dormitorios en Mazatlán, Sinaloa](https://realhunt.co/es/deal/mazatlan-83298) | Mazatlán, Sinaloa | 83.298 € | 60 m² | 1.388 €/m² | 2 | 86 | 23 sept 2026
+[Piso de 2 dormitorios en Mazatlán, Sinaloa](https://realhunt.co/es/deal/mazatlan-83448) | Mazatlán, Sinaloa | 83.448 € | 60 m² | 1.391 €/m² | 2 | 84 | 23 sept 2026
+[Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de Mazatlán](https://realhunt.co/es/deal/mx-mazatlan-97k-889034) | Mazatlán, Sinaloa | 97.100 € | 65 m² | 1.494 €/m² | 2 | 84 | 5 oct 2026
+[Piso de 2 dormitorios en Mazatlán, Sinaloa](https://realhunt.co/es/deal/mazatlan-98621) | Mazatlán, Sinaloa | 98.621 € | 89 m² | 1.108 €/m² | 2 | 86 | 23 sept 2026
 
 ### Las 7 viviendas en cifras
 
@@ -85,15 +88,21 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 ### Precio mediano por región en México
 
 Región | Viviendas | Precio mediano
-Puebla | 1 | 68.984 €
-Jalisco | 2 | 70.805 €
-Sinaloa | 4 | 97.100 €
+Puebla | 1 | 68.984 €
+Jalisco | 2 | 70.805 €
+Sinaloa | 4 | 97.100 €
 
 ### Gastos de compra y normas para extranjeros en México
 
-Los impuestos y gastos añaden alrededor de un 3,5 a 8 % al precio: Impuesto sobre adquisición de inmuebles 2-5% + notario 0,5-1% + abogado 1-1,5% (GPG 3,5-7,5%), más 0,5-1,5% para constituir el fideicomiso o el permiso; TheLatinvestor calcula un 5-8%. En la vivienda mediana de esta página (83.298 €) son de 2.915 € a 6.664 €, es decir, de 86.213 € a 89.962 € en total.
+Gastos de compra
+3.5–8%
 
-Con los mismos porcentajes: sobre 40.000 €, de 1.400 € a 3.200 €; sobre 80.000 €, de 2.800 € a 6.400 €; sobre 150.000 €, de 5.250 € a 12.000 €.
+Compradores extranjeros
+Con límites
+
+Los impuestos y gastos añaden alrededor de un 3,5 a 8 % al precio: Impuesto sobre adquisición de inmuebles 2-5% + notario 0,5-1% + abogado 1-1,5% (GPG 3,5-7,5%), más 0,5-1,5% para constituir el fideicomiso o el permiso; TheLatinvestor calcula un 5-8%. En la vivienda mediana de esta página (83.298 €) son de 2.915 € a 6.664 €, es decir, de 86.213 € a 89.962 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 1.400 € a 3.200 €; sobre 80.000 €, de 2.800 € a 6.400 €; sobre 150.000 €, de 5.250 € a 12.000 €.
 
 Impuesto anual sobre la propiedad: Predial municipal, fijado localmente sobre el valor catastral; suele ser bajo, a menudo menos que las cuotas de comunidad (HOA).
 
@@ -113,11 +122,11 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 #### ¿Cuánto cuesta un piso en venta en México?
 
-Los precios de venta van de 50.575 € a 98.621 € entre 7 viviendas. La mediana es de 83.298 € (1.108 €/m²).
+Los precios de venta van de 50.575 € a 98.621 € entre 7 viviendas. La mediana es de 83.298 € (1.108 €/m²).
 
 #### ¿Cuál es el piso más barato en venta en México?
 
-Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco, en San Pedro Tlaquepaque, anunciada por 50.575 €, con 49 m² y 2 dormitorios. Su nota en RealHunt es 93.
+Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco, en San Pedro Tlaquepaque, anunciada por 50.575 €, con 49 m² y 2 dormitorios. Su nota en RealHunt es 93.
 
 #### ¿Pueden los extranjeros comprar una casa en México?
 
@@ -125,11 +134,11 @@ Sí, pero en la Zona Restringida (dentro de 50 km de la costa o 100 km de fronte
 
 #### ¿Cuáles son los gastos de compra en México?
 
-Alrededor de un 3,5 a 8 % además del precio: Impuesto sobre adquisición de inmuebles 2-5% + notario 0,5-1% + abogado 1-1,5% (GPG 3,5-7,5%), más 0,5-1,5% para constituir el fideicomiso o el permiso; TheLatinvestor calcula un 5-8%. En la vivienda mediana de esta página (83.298 €) son de 2.915 € a 6.664 €. Información general, no asesoramiento fiscal.
+Alrededor de un 3,5 a 8 % además del precio: Impuesto sobre adquisición de inmuebles 2-5% + notario 0,5-1% + abogado 1-1,5% (GPG 3,5-7,5%), más 0,5-1,5% para constituir el fideicomiso o el permiso; TheLatinvestor calcula un 5-8%. En la vivienda mediana de esta página (83.298 €) son de 2.915 € a 6.664 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en México
 
-Por presupuesto [Menos de 80.000 € 3](https://realhunt.co/es/homes/mexico/under-80000) [Menos de 100.000 € 7](https://realhunt.co/es/homes/mexico/under-100000)
+Por presupuesto [Menos de 80.000 € 3](https://realhunt.co/es/homes/mexico/under-80000) [Menos de 100.000 € 7](https://realhunt.co/es/homes/mexico/under-100000)
 
 Por entorno [Junto al mar 4](https://realhunt.co/es/homes/mexico/by-the-sea)
 
@@ -139,7 +148,7 @@ Por dormitorios [2 dormitorios 6](https://realhunt.co/es/homes/mexico/2-bedroom)
 
 Por característica [Con garaje 5](https://realhunt.co/es/cheap-houses/with-garage-in-mexico)
 
-Por característica y presupuesto [Con piscina, menos de 100.000 € 3](https://realhunt.co/es/cheap-houses/with-pool-under-100000-in-mexico)
+Por característica y presupuesto [Con piscina, menos de 100.000 € 3](https://realhunt.co/es/cheap-houses/with-pool-under-100000-in-mexico)
 
 En libras y en dólares [Menos de 100.000 dólares 5](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-mexico)
 
@@ -151,7 +160,9 @@ Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio,
 
 Estos anuncios proceden de casasyterrenos.com (7). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
-[Avísame por correo de viviendas nuevas en México](https://realhunt.co/es/alerts?country=Mexico) · [Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Mexico#filters) · [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en México](https://realhunt.co/es/sitemap/mexico)
+[Avísame por correo de viviendas nuevas en México](https://realhunt.co/es/alerts?country=Mexico)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Mexico#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Mexico)
+
+[Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en México](https://realhunt.co/es/sitemap/mexico)
 
 ---
 Fuente: https://realhunt.co/es/homes/mexico (RealHunt, 2026-11-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.

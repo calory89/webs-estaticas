@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 13 October 2026. Jump to the homes
 
+18 homes from €299,000 median €325,000
+
 ### Three picks from this list
 
 - [Best score€299,000Remodelled corner flat with a south balcony over the canal, ReigersbosReigersbos, Amsterdam73 m² · 2 bed · €4,096/m² · 48 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/nl-amsterdam-299k-563619)
@@ -19,7 +21,7 @@ Homes
 18
 
 From
-€299,000
+[€299,000](https://realhunt.co/deal/nl-amsterdam-299k-563619)
 
 Median price
 €325,000
@@ -39,8 +41,7 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 18 homes, best score first
 
@@ -105,6 +106,12 @@ Split into three groups of the same size by asking price: from €299,000 to €
 
 ### Buying costs and rules for foreigners in the Netherlands
 
+Buying costs
+2–9%
+
+Foreign buyers
+Can buy freely
+
 Can foreigners buy? Yes. There are no nationality or residence rules and no surcharge for foreign buyers. Some cities, such as The Hague, restrict renting out cheaper homes after purchase without a permit (opkoopbescherming).
 
 Taxes and fees add about 2 to 9% to the price: Transfer tax (overdrachtsbelasting) of 8% if you will not live in the home, such as a buy-to-let or holiday home, or 2% if it becomes your main home; a notary fee for the transfer deed of around EUR 500; Kadaster registration fees; and mortgage costs if you borrow; the seller pays its own agent. On the median home on this page (€325,000) that is €6,500 to €29,250, so €331,500 to €354,250 in all.
@@ -160,7 +167,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from funda.nl (18). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in the Netherlands](https://realhunt.co/alerts?country=Netherlands) · [Filter and sort these homes](https://realhunt.co/?country=Netherlands#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in the Netherlands](https://realhunt.co/sitemap/netherlands)
+[Email me new homes in the Netherlands](https://realhunt.co/alerts?country=Netherlands)[Filter and sort these homes](https://realhunt.co/?country=Netherlands#filters)[See these homes on the map](https://realhunt.co/map?country=Netherlands)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in the Netherlands](https://realhunt.co/sitemap/netherlands)
 
 ---
 Source: https://realhunt.co/homes/netherlands (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

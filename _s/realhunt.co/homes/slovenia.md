@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 29 November 2026. Jump to the homes
 
+5 homes from €105,000 median €140,000
+
 ### Three picks from this list
 
 - [Best scoreNew€140,000Well maintained detached house with garden and fireplace in Spodnji Ivanjci, PomurjeSpodnji Ivanjci, Pomurje178 m² · 2 bed · €787/m² · 2 days on RealHunt](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
@@ -19,7 +21,7 @@ Homes
 5
 
 From
-€105,000
+[€105,000](https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
 
 Median price
 €140,000
@@ -33,8 +35,7 @@ Median size
 Top score
 91
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 5 homes, best score first
 
@@ -117,7 +118,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.fr (3), bolha.com (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Slovenia](https://realhunt.co/alerts?country=Slovenia) · [Filter and sort these homes](https://realhunt.co/?country=Slovenia#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Slovenia](https://realhunt.co/sitemap/slovenia)
+[Email me new homes in Slovenia](https://realhunt.co/alerts?country=Slovenia)[Filter and sort these homes](https://realhunt.co/?country=Slovenia#filters)[See these homes on the map](https://realhunt.co/map?country=Slovenia)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Slovenia](https://realhunt.co/sitemap/slovenia)
 
 ---
 Source: https://realhunt.co/homes/slovenia (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

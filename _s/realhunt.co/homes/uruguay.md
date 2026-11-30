@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 28 November 2026. Jump to the homes
 
+6 homes from €93,425 median €164,607
+
 ### Three picks from this list
 
 - [Best scoreNew€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 2 days on RealHunt](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
@@ -19,7 +21,7 @@ Homes
 6
 
 From
-€93,425
+[€93,425](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
 
 Median price
 €164,607
@@ -36,8 +38,7 @@ Top score
 Buying costs
 5–8%
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 6 homes, best score first
 
@@ -82,6 +83,9 @@ Maldonado | 1 | €180,300
 Colonia | 1 | €186,300
 
 ### Buying costs and rules for foreigners in Uruguay
+
+Buying costs
+5–8%
 
 Can foreigners buy? Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens.
 
@@ -131,7 +135,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from infocasas.com.uy (4), green-acres.fr (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Uruguay](https://realhunt.co/alerts?country=Uruguay) · [Filter and sort these homes](https://realhunt.co/?country=Uruguay#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Uruguay](https://realhunt.co/sitemap/uruguay)
+[Email me new homes in Uruguay](https://realhunt.co/alerts?country=Uruguay)[Filter and sort these homes](https://realhunt.co/?country=Uruguay#filters)[See these homes on the map](https://realhunt.co/map?country=Uruguay)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Uruguay](https://realhunt.co/sitemap/uruguay)
 
 ---
 Source: https://realhunt.co/homes/uruguay (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

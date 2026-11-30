@@ -499,7 +499,7 @@
    "pages": 47,
    "indexable": 30,
    "noindex": 17,
-   "median_words": 2278,
+   "median_words": 2340,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -778,7 +778,7 @@
    "pages": 47,
    "indexable": 30,
    "noindex": 17,
-   "median_words": 2000,
+   "median_words": 2055,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1169,7 +1169,7 @@
    "places": {
     "pages": 935,
     "twins": 933,
-    "words": 2244176,
+    "words": 2176884,
     "english": 6,
     "spanish_pct": 100
    },
@@ -1203,7 +1203,7 @@
    "checked": 6171,
    "indexable": 5595,
    "max_depth": 3,
-   "titles_changed_since_last_build": 110,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 335,
    "no_text_without_javascript": 8,
    "click_handler_instead_of_link": 1847,
@@ -1211,7 +1211,6 @@
    "keyword_stuffing": 19,
    "year_in_title": 2,
    "near_identical_pages": 556,
-   "title_changed_twice_in_28_days": 72,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1342,49 +1341,6 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
     "... 516 more"
-   ],
-   "title_changed_twice_in_28_days": [
-    "/cheap-houses/near-aarhus: Houses for sale within 100 km of Aarhus (39, from €53,500)",
-    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (311, from €10,240)",
-    "/cheap-houses/new-this-month: Houses added in the last 30 days (723, from €7,400)",
-    "/cheap-houses/new-this-month-in-italy: Homes added in the last 30 days in Italy (60, from €22,000)",
-    "/cheap-houses/new-this-month-in-spain: Houses added in the last 30 days in Spain (67, from €63,000)",
-    "/cheap-houses/new-this-month-in-sweden: Cheap houses added in the last 30 days in Sweden (4)",
-    "/cheap-houses/new-this-week: Houses added in the last 7 days (542, from €44,900)",
-    "/cheap-houses/on-an-island: Homes on an island (88, from €30,000) · RealHunt",
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (408, from €39,950) · RealHunt",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (790, from €7,400) · RealHunt",
-    "/cheap-houses/score-90-plus: Cheap homes scoring 90 or more (205, from €7,400) · RealHunt",
-    "/cheap-houses/single-storey: Single-storey houses (61, from €10,240) · RealHunt",
-    "/cheap-houses/stone-houses: Stone houses (142, from €12,000) · RealHunt",
-    "/cheap-houses/turnkey: Move-in ready homes (366, from €15,930) · RealHunt",
-    "/cheap-houses/turnkey-in-denmark: Cheap move-in ready houses in Denmark (41, from €53,500)",
-    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (513, from €7,400)",
-    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (389, from €7,400)",
-    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (614, from €7,400)",
-    "/cheap-houses/under-500-per-sqm: Cheap houses under €500 per m² (83, from €7,400) · RealHunt",
-    "/cheap-houses/under-50000-pounds: Cheap homes for sale under £50,000 (136, from €7,400)",
-    "/cheap-houses/under-75000: Cheap houses for sale under €75,000 (235, from €7,400)",
-    "/cheap-houses/village-houses: Village houses (694, from €7,400) · RealHunt",
-    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (610, from €10,240)",
-    "/cheap-houses/with-a-terrace-in-denmark: Cheap houses with a terrace or balcony in Denmark (35)",
-    "/cheap-houses/with-fibre-internet: Houses with fibre internet (18, from €68,000) · RealHunt",
-    "/cheap-houses/with-fireplace: Houses with a fireplace (311, from €7,400) · RealHunt",
-    "/cheap-houses/with-garage: Houses with a garage (416, from €18,770) · RealHunt",
-    "/cheap-houses/with-garage-in-denmark: Houses with a garage in Denmark (35, from €59,700)",
-    "/cheap-houses/with-garden: Houses with a garden (546, from €19,320) · RealHunt",
-    "/cheap-houses/with-garden-in-denmark: Cheap houses with a garden in Denmark (53, from €59,700)",
-    "/cheap-houses/with-land: Houses with 1,000 m² of land or more (105, from €18,400)",
-    "/cheap-houses/with-period-features: Houses with period features (111, from €16,000) · RealHunt",
-    "/cheap-houses/with-pool: Houses with a pool (116, from €19,910) · RealHunt",
-    "/cheap-houses/with-pool-under-100000: Cheap homes with a pool under €100,000 (25, from €19,910)",
-    "/cheap-houses/with-sauna: Cheap houses with a sauna (14, from €25,960) · RealHunt",
-    "/es/cheap-houses/near-an-airport: Viviendas a menos de 30 km de un aeropuerto en venta (311)",
-    "/es/cheap-houses/near-an-airport-in-denmark: Casas a menos de 30 km de un aeropuerto en Dinamarca (31)",
-    "/es/cheap-houses/new-this-month: Casas añadidas en los últimos 30 días en venta (723)",
-    "/es/cheap-houses/new-this-month-in-sweden: Casas baratas añadidas en los últimos 30 días en Suecia (4)",
-    "/es/cheap-houses/new-this-week: Casas añadidas en los últimos 7 días en venta (542)",
-    "... 32 more"
    ]
   },
   "depth": {
@@ -1418,8 +1374,8 @@
      "html_raw_kb": 38.2,
      "jsonld_kb": 5.8,
      "blocking_css_kb": 23.3,
-     "entry_js_kb": 81.1,
-     "route_js_kb": 387.5,
+     "entry_js_kb": 81.2,
+     "route_js_kb": 387.7,
      "requests_in_html": 15,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1432,8 +1388,8 @@
      "html_raw_kb": 43.8,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 23.3,
-     "entry_js_kb": 81.1,
-     "route_js_kb": 387.5,
+     "entry_js_kb": 81.2,
+     "route_js_kb": 387.7,
      "requests_in_html": 14,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1442,12 +1398,12 @@
     },
     "country": {
      "path": "/homes/spain",
-     "html_kb": 24.6,
-     "html_raw_kb": 118.5,
+     "html_kb": 27.3,
+     "html_raw_kb": 132,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.3,
-     "entry_js_kb": 81.1,
-     "route_js_kb": 387.5,
+     "entry_js_kb": 81.2,
+     "route_js_kb": 387.7,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1456,12 +1412,12 @@
     },
     "band": {
      "path": "/homes/bulgaria/under-80000",
-     "html_kb": 15.1,
-     "html_raw_kb": 62.4,
+     "html_kb": 15.4,
+     "html_raw_kb": 64.3,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 23.3,
-     "entry_js_kb": 81.1,
-     "route_js_kb": 387.5,
+     "entry_js_kb": 81.2,
+     "route_js_kb": 387.7,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1474,8 +1430,8 @@
      "html_raw_kb": 19.4,
      "jsonld_kb": 1.4,
      "blocking_css_kb": 23.3,
-     "entry_js_kb": 81.1,
-     "route_js_kb": 437.1,
+     "entry_js_kb": 81.2,
+     "route_js_kb": 437.3,
      "requests_in_html": 16,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1514,54 +1470,54 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2258,
-     "over": 384,
+     "over": 405,
      "biggest": [
       {
        "path": "/es/homes/united-states",
-       "kb": 135.6
+       "kb": 147.4
       },
       {
        "path": "/es/homes/greece",
-       "kb": 134.9
+       "kb": 146.9
       },
       {
        "path": "/es/homes/france",
-       "kb": 133.3
+       "kb": 146.7
       },
       {
-       "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 133.1
+       "path": "/homes/greece",
+       "kb": 142.4
       },
       {
-       "path": "/es/cheap-houses/new-this-month-in-italy",
-       "kb": 132.9
+       "path": "/homes/united-states",
+       "kb": 141.8
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 1424,
-     "over": 2,
+     "over": 3,
      "biggest": [
       {
        "path": "/ru/homes/spain/apartments",
-       "kb": 103.6
+       "kb": 105.4
       },
       {
        "path": "/ru/homes/sweden",
-       "kb": 102.8
+       "kb": 104.7
       },
       {
        "path": "/ru/homes/japan",
-       "kb": 99.5
+       "kb": 101.3
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-sweden",
-       "kb": 98.1
+       "kb": 100
       },
       {
        "path": "/fr/cheap-houses/quiet-location",
-       "kb": 98
+       "kb": 99.8
       }
      ]
     },

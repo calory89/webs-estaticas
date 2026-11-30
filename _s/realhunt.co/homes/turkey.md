@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 29 November 2026. Jump to the homes
 
+4 homes from €160,000 median €179,000
+
 ### Three picks from this list
 
 - [Best scoreNew€160,000Furnished 4-bedroom house with garden and terrace in Kadriye, AntalyaKadriye, Antalya195 m² · 4 bed · €821/m² · 1 day on RealHunt](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
@@ -19,7 +21,7 @@ Homes
 4
 
 From
-€160,000
+[€160,000](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
 
 Median price
 €179,000
@@ -33,8 +35,7 @@ Median size
 Top score
 90
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
 
@@ -93,7 +94,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.fr (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Turkey](https://realhunt.co/alerts?country=Turkey) · [Filter and sort these homes](https://realhunt.co/?country=Turkey#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Turkey](https://realhunt.co/sitemap/turkey)
+[Email me new homes in Turkey](https://realhunt.co/alerts?country=Turkey)[Filter and sort these homes](https://realhunt.co/?country=Turkey#filters)[See these homes on the map](https://realhunt.co/map?country=Turkey)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Turkey](https://realhunt.co/sitemap/turkey)
 
 ---
 Source: https://realhunt.co/homes/turkey (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

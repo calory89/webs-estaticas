@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 20 November 2026. Jump to the homes
 
+4 homes from €170,000 median €230,000
+
 ### Three picks from this list
 
 - [Best scoreNew€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 10 days on RealHunt](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
@@ -19,7 +21,7 @@ Homes
 4
 
 From
-€170,000
+[€170,000](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
 
 Median price
 €230,000
@@ -36,8 +38,7 @@ Top score
 Buying costs
 2.5–3.5%
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
 
@@ -78,6 +79,9 @@ County Galway | 1 | €230,000
 County Leitrim | 1 | €230,000
 
 ### Buying costs and rules for foreigners in Ireland
+
+Buying costs
+2.5–3.5%
 
 Can foreigners buy? Yes. There are no restrictions on foreigners buying homes in Ireland, and owning a home does not give a right to live there.
 
@@ -130,7 +134,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from myhome.ie (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Ireland](https://realhunt.co/alerts?country=Ireland) · [Filter and sort these homes](https://realhunt.co/?country=Ireland#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Ireland](https://realhunt.co/sitemap/ireland)
+[Email me new homes in Ireland](https://realhunt.co/alerts?country=Ireland)[Filter and sort these homes](https://realhunt.co/?country=Ireland#filters)[See these homes on the map](https://realhunt.co/map?country=Ireland)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Ireland](https://realhunt.co/sitemap/ireland)
 
 ---
 Source: https://realhunt.co/homes/ireland (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 29 November 2026. Jump to the homes
 
+19 homes from €54,029 median €99,323
+
 ### Three picks from this list
 
 - [Best scoreNew€54,029Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, QuebecBelleterre, Quebec174 m² · 4 bed · €311/m² · 2 days on RealHunt](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k)
@@ -23,7 +25,7 @@ Homes
 19
 
 From
-€54,029
+[€54,029](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k)
 
 Median price
 €99,323
@@ -43,8 +45,9 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 19 homes, best score first
 
@@ -124,6 +127,12 @@ Prince Edward Island | 1 | €190,700
 
 ### Buying costs and rules for foreigners in Canada
 
+Buying costs
+1.5–4%
+
+Foreign buyers
+Some limits
+
 Taxes and fees add about 1.5 to 4% to the price: Buyers usually pay provincial land transfer tax on a sliding scale (Ontario: 0.5% up to $55,000 and 1% from $55,000 to $250,000), legal fees of about $500 to $1,500, title insurance of about $250 and an inspection of $300 to $1,000, while the seller usually pays the agents; foreign buyers also pay Ontario's 25% non-resident speculation tax anywhere in Ontario and British Columbia's 20% additional tax in Metro Vancouver and four other regions. On the median home on this page (€99,323) that is €1,490 to €3,973, so €100,813 to €103,296 in all.
 
 At the same percentages: on €40,000, €600 to €1,600; on €80,000, €1,200 to €3,200; on €150,000, €2,250 to €6,000.
@@ -190,7 +199,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from redfin.ca (9), remax.ca (7), green-acres.fr (3). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Canada](https://realhunt.co/alerts?country=Canada) · [Filter and sort these homes](https://realhunt.co/?country=Canada#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Canada](https://realhunt.co/sitemap/canada)
+[Email me new homes in Canada](https://realhunt.co/alerts?country=Canada)[Filter and sort these homes](https://realhunt.co/?country=Canada#filters)[See these homes on the map](https://realhunt.co/map?country=Canada)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Canada](https://realhunt.co/sitemap/canada)
 
 ---
 Source: https://realhunt.co/homes/canada (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

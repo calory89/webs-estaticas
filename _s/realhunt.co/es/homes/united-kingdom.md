@@ -7,25 +7,27 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
+8 viviendas desde 95.449 € mediana 126.500 €
+
 ### Tres de esta lista
 
-- [Mejor notaNueva95.509 €Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
-- [La más barataNueva95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
-- [Más metros por el dineroNueva95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
+- [Mejor notaNueva95.509 €Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [La más barataNueva95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+- [Más metros por el dineroNueva95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 
-RealHunt tiene hoy 8 casas en venta en el Reino Unido, con precios de 95.449 € a 198.400 €. La más barata cuesta 95.449 €: [Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k), en Wingate (91 m², 2 dormitorios). El precio mediano es de 126.500 € (1.806 €/m²), frente a 113.400 € (1.063 €/m²) de las 1146 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 8 casas en venta en el Reino Unido, con precios de 95.449 € a 198.400 €. La más barata cuesta 95.449 €: [Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k), en Wingate (91 m², 2 dormitorios). El precio mediano es de 126.500 € (1.806 €/m²), frente a 113.400 € (1.063 €/m²) de las 1146 viviendas de RealHunt en 30 países.
 
 Viviendas
 8
 
 Desde
-95.449 €
+[95.449 €](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
 
 Precio mediano
-126.500 €
+126.500 €
 
 Mediana por m²
-1.806 €/m²
+1.806 €/m²
 
 Tamaño mediano
 90 m²
@@ -39,35 +41,36 @@ Gastos de compra
 Compradores extranjeros
 Compra libre
 
-Datos del
-30 nov 2026
+Datos del 30 nov 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+
+### Por presupuesto
 
 ### Las 8 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=United+Kingdom)
 
-- [Nota 86Nueva95.509 €Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 2 días en RealHuntEsta casa familiar adosada en Bishop Auckland se pone a la venta sin cadena de venta posterior.](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
-- [Nota 86Nueva95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 2 días en RealHuntEsta casa adosada moderna está en buen estado y se ofrece sin cadena de compra.](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
-- [Nota 86Nueva95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 2 días en RealHuntSe trata de una casa adosada de dos dormitorios en Wingate, Condado de Durham.](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
-- [Nota 83Nueva161.000 €Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, FermanaghEnniskillen, Irlanda del Norte107 m² · 3 dorm. · 1.505 €/m² · 10 días en RealHuntSe pide £140.000 (unos 161 €).](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)
-- [Nota 83Nueva198.400 €Casa adosada de época renovada con garaje doble en el pueblo de Lack, condado de FermanaghLack, Irlanda del Norte107 m² · 3 dorm. · 1.854 €/m² · 10 días en RealHuntSe piden £172.500 (aproximadamente 198.400 €) por una casa adosada de época de 107 m² que ha sido completamente y cuidadosamente renovada…](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k)
-- [Nota 83Nueva126.500 €Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de MacduffMacduff, Aberdeenshire70 m² · 2 dorm. · 1.807 €/m² · 12 días en RealHuntUna casa adosada bien presentada en el centro de Macduff, una ciudad costera en el fiordo de Moray en el nordeste de Escocia, vendida…](https://realhunt.co/es/deal/uk-macduff-furnished-house-sea-views-110k)
-- [Nota 82Nueva195.400 €Casa adosada de dos dormitorios renovada con garaje en el histórico Greyabbey, Irlanda del NorteGreyabbey, Irlanda del Norte80 m² · 2 dorm. · 2.443 €/m² · 10 días en RealHuntSe pide £169.950 (aproximadamente 195.400 €) por una casa adosada de 80 m² en el corazón del histórico Greyabbey, completamente renovada en los…](https://realhunt.co/es/deal/uk-greyabbey-renovated-end-terrace-garage-170k)
-- [Nota 81Nueva121.000 €Cottage tradicional de dos dormitorios con estufa de leña y jardín grande en Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 dorm. · 1.806 €/m² · 12 días en RealHuntUna cottage terraced tradicional en el centro de Whithorn, en el extremo más al suroeste de Escocia.](https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k)
+- [Nota 86Nueva95.509 €Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 2 días en RealHuntEsta casa familiar adosada en Bishop Auckland se pone a la venta sin cadena de venta posterior.](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [Nota 86Nueva95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 2 días en RealHuntEsta casa adosada moderna está en buen estado y se ofrece sin cadena de compra.](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
+- [Nota 86Nueva95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 2 días en RealHuntSe trata de una casa adosada de dos dormitorios en Wingate, Condado de Durham.](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+- [Nota 83Nueva161.000 €Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, FermanaghEnniskillen, Irlanda del Norte107 m² · 3 dorm. · 1.505 €/m² · 10 días en RealHuntSe pide £140.000 (unos €161.000).](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)
+- [Nota 83Nueva198.400 €Casa adosada de época renovada con garaje doble en el pueblo de Lack, County FermanaghLack, Irlanda del Norte107 m² · 3 dorm. · 1.854 €/m² · 10 días en RealHuntSe piden £172,500 (aproximadamente €198,400) por una casa adosada de época de 107 m² que ha sido completamente y cuidadosamente renovada…](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k)
+- [Nota 83Nueva126.500 €Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de MacduffMacduff, Aberdeenshire70 m² · 2 dorm. · 1.807 €/m² · 12 días en RealHuntUna casa adosada bien presentada en el centro de Macduff, una ciudad costera en el fiordo de Moray en el nordeste de Escocia, vendida…](https://realhunt.co/es/deal/uk-macduff-furnished-house-sea-views-110k)
+- [Nota 82Nueva195.400 €Casa adosada de dos dormitorios renovada con garaje en el histórico Greyabbey, Irlanda del NorteGreyabbey, Irlanda del Norte80 m² · 2 dorm. · 2.443 €/m² · 10 días en RealHuntSe pide £169,950 (aproximadamente €195,400) por una casa adosada de 80 m² en el corazón del histórico Greyabbey, completamente renovada en los…](https://realhunt.co/es/deal/uk-greyabbey-renovated-end-terrace-garage-170k)
+- [Nota 81Nueva121.000 €Cottage tradicional de dos dormitorios con estufa de leña y jardín grande en Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 dorm. · 1.806 €/m² · 12 días en RealHuntUna cottage terraced tradicional en el centro de Whithorn, en el extremo más al suroeste de Escocia.](https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k)
 
 ### Compara las 8 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 1.806 €/m².
+Precio mediano por m² de esta lista: 1.806 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
-[Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k) | Wingate, County Durham | 95.449 € | 91 m² | 1.049 €/m² | 2 | 86 | 28 nov 2026
-[Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k) | Bishop Auckland, County Durham | 95.509 € | 90 m² | 1.061 €/m² | 2 | 86 | 28 nov 2026
-[Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County Durham](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k) | Hunwick, North East England | 95.509 € | 80 m² | 1.194 €/m² | 2 | 86 | 28 nov 2026
-[Cottage tradicional de dos dormitorios con estufa de leña y jardín grande en Whithorn, Galloway](https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k) | Whithorn, Dumfries and Galloway | 121.000 € | 67 m² | 1.806 €/m² | 2 | 81 | 18 nov 2026
-[Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de Macduff](https://realhunt.co/es/deal/uk-macduff-furnished-house-sea-views-110k) | Macduff, Aberdeenshire | 126.500 € | 70 m² | 1.807 €/m² | 2 | 83 | 18 nov 2026
-[Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, Fermanagh](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k) | Enniskillen, Irlanda del Norte | 161.000 € | 107 m² | 1.505 €/m² | 3 | 83 | 20 nov 2026
-[Casa adosada de dos dormitorios renovada con garaje en el histórico Greyabbey, Irlanda del Norte](https://realhunt.co/es/deal/uk-greyabbey-renovated-end-terrace-garage-170k) | Greyabbey, Irlanda del Norte | 195.400 € | 80 m² | 2.443 €/m² | 2 | 82 | 20 nov 2026
-[Casa adosada de época renovada con garaje doble en el pueblo de Lack, condado de Fermanagh](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k) | Lack, Irlanda del Norte | 198.400 € | 107 m² | 1.854 €/m² | 3 | 83 | 20 nov 2026
+[Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k) | Wingate, County Durham | 95.449 € | 91 m² | 1.049 €/m² | 2 | 86 | 28 nov 2026
+[Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k) | Bishop Auckland, County Durham | 95.509 € | 90 m² | 1.061 €/m² | 2 | 86 | 28 nov 2026
+[Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County Durham](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k) | Hunwick, North East England | 95.509 € | 80 m² | 1.194 €/m² | 2 | 86 | 28 nov 2026
+[Cottage tradicional de dos dormitorios con estufa de leña y jardín grande en Whithorn, Galloway](https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k) | Whithorn, Dumfries and Galloway | 121.000 € | 67 m² | 1.806 €/m² | 2 | 81 | 18 nov 2026
+[Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de Macduff](https://realhunt.co/es/deal/uk-macduff-furnished-house-sea-views-110k) | Macduff, Aberdeenshire | 126.500 € | 70 m² | 1.807 €/m² | 2 | 83 | 18 nov 2026
+[Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, Fermanagh](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k) | Enniskillen, Irlanda del Norte | 161.000 € | 107 m² | 1.505 €/m² | 3 | 83 | 20 nov 2026
+[Casa adosada de dos dormitorios renovada con garaje en el histórico Greyabbey, Irlanda del Norte](https://realhunt.co/es/deal/uk-greyabbey-renovated-end-terrace-garage-170k) | Greyabbey, Irlanda del Norte | 195.400 € | 80 m² | 2.443 €/m² | 2 | 82 | 20 nov 2026
+[Casa adosada de época renovada con garaje doble en el pueblo de Lack, County Fermanagh](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k) | Lack, Irlanda del Norte | 198.400 € | 107 m² | 1.854 €/m² | 3 | 83 | 20 nov 2026
 
 ### Las 8 viviendas en cifras
 
@@ -83,19 +86,25 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 ### Precio mediano por región en el Reino Unido
 
 Región | Viviendas | Precio mediano
-County Durham | 2 | 95.509 €
-North East England | 1 | 95.509 €
-Dumfries and Galloway | 1 | 121.000 €
-Aberdeenshire | 1 | 126.500 €
-[Irlanda del Norte](https://realhunt.co/es/homes/united-kingdom/northern-ireland) | 3 | 195.400 €
+County Durham | 2 | 95.509 €
+North East England | 1 | 95.509 €
+Dumfries and Galloway | 1 | 121.000 €
+Aberdeenshire | 1 | 126.500 €
+[Irlanda del Norte](https://realhunt.co/es/homes/united-kingdom/northern-ireland) | 3 | 195.400 €
 
 ### Gastos de compra y normas para extranjeros en el Reino Unido
 
+Gastos de compra
+3–9%
+
+Compradores extranjeros
+Compra libre
+
 ¿Pueden comprar los extranjeros? Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna parte del Reino Unido ni se necesita visado, pero la compra no da derecho a vivir allí.
 
-Los impuestos y gastos añaden alrededor de un 3 a 9 % al precio: En Inglaterra e Irlanda del Norte, el Stamp Duty Land Tax (SDLT) es del 0% hasta 125.000 £ y del 2% de 125.001 £ a 250.000 £, más un recargo del 2% para no residentes en el Reino Unido y otro 5% si ya tienes una vivienda en cualquier país, así que un no residente con otra vivienda paga el 7% hasta 125.000 £ y el 9% hasta 250.000 £; abogado (conveyancer) alrededor del 0,6-1%, con un mínimo habitual de unas 2.100 £ con IVA; tasa del Land Registry de 20 £ a 230 £; las búsquedas registrales van aparte; el vendedor paga al agente inmobiliario. En la vivienda mediana de esta página (126.500 €) son de 3.795 € a 11.385 €, es decir, de 130.295 € a 137.885 € en total.
+Los impuestos y gastos añaden alrededor de un 3 a 9 % al precio: En Inglaterra e Irlanda del Norte, el Stamp Duty Land Tax (SDLT) es del 0% hasta 125.000 £ y del 2% de 125.001 £ a 250.000 £, más un recargo del 2% para no residentes en el Reino Unido y otro 5% si ya tienes una vivienda en cualquier país, así que un no residente con otra vivienda paga el 7% hasta 125.000 £ y el 9% hasta 250.000 £; abogado (conveyancer) alrededor del 0,6-1%, con un mínimo habitual de unas 2.100 £ con IVA; tasa del Land Registry de 20 £ a 230 £; las búsquedas registrales van aparte; el vendedor paga al agente inmobiliario. En la vivienda mediana de esta página (126.500 €) son de 3.795 € a 11.385 €, es decir, de 130.295 € a 137.885 € en total.
 
-Con los mismos porcentajes: sobre 40.000 €, de 1.200 € a 3.600 €; sobre 80.000 €, de 2.400 € a 7.200 €; sobre 150.000 €, de 4.500 € a 13.500 €.
+Con los mismos porcentajes: sobre 40.000 €, de 1.200 € a 3.600 €; sobre 80.000 €, de 2.400 € a 7.200 €; sobre 150.000 €, de 4.500 € a 13.500 €.
 
 Impuesto anual sobre la propiedad: Los propietarios u ocupantes pagan el council tax al ayuntamiento, y muchos ayuntamientos de Inglaterra cobran a las segundas viviendas un recargo de hasta el 100% desde abril de 2025.
 
@@ -117,11 +126,11 @@ Fuente: [GOV.UK, tipos del Stamp Duty Land Tax para no residentes en el Reino Un
 
 #### ¿Cuánto cuesta una casa en venta en el Reino Unido?
 
-Los precios de venta van de 95.449 € a 198.400 € entre 8 viviendas. La mediana es de 126.500 € (1.806 €/m²).
+Los precios de venta van de 95.449 € a 198.400 € entre 8 viviendas. La mediana es de 126.500 € (1.806 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en el Reino Unido?
 
-Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham, en Wingate, anunciada por 95.449 €, con 91 m² y 2 dormitorios. Su nota en RealHunt es 86.
+Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham, en Wingate, anunciada por 95.449 €, con 91 m² y 2 dormitorios. Su nota en RealHunt es 86.
 
 #### ¿Pueden los extranjeros comprar una casa en el Reino Unido?
 
@@ -129,11 +138,11 @@ Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna part
 
 #### ¿Cuáles son los gastos de compra en el Reino Unido?
 
-Alrededor de un 3 a 9 % además del precio: En Inglaterra e Irlanda del Norte, el Stamp Duty Land Tax (SDLT) es del 0% hasta 125.000 £ y del 2% de 125.001 £ a 250.000 £, más un recargo del 2% para no residentes en el Reino Unido y otro 5% si ya tienes una vivienda en cualquier país, así que un no residente con otra vivienda paga el 7% hasta 125.000 £ y el 9% hasta 250.000 £; abogado (conveyancer) alrededor del 0,6-1%, con un mínimo habitual de unas 2.100 £ con IVA; tasa del Land Registry de 20 £ a 230 £; las búsquedas registrales van aparte; el vendedor paga al agente inmobiliario. En la vivienda mediana de esta página (126.500 €) son de 3.795 € a 11.385 €. Información general, no asesoramiento fiscal.
+Alrededor de un 3 a 9 % además del precio: En Inglaterra e Irlanda del Norte, el Stamp Duty Land Tax (SDLT) es del 0% hasta 125.000 £ y del 2% de 125.001 £ a 250.000 £, más un recargo del 2% para no residentes en el Reino Unido y otro 5% si ya tienes una vivienda en cualquier país, así que un no residente con otra vivienda paga el 7% hasta 125.000 £ y el 9% hasta 250.000 £; abogado (conveyancer) alrededor del 0,6-1%, con un mínimo habitual de unas 2.100 £ con IVA; tasa del Land Registry de 20 £ a 230 £; las búsquedas registrales van aparte; el vendedor paga al agente inmobiliario. En la vivienda mediana de esta página (126.500 €) son de 3.795 € a 11.385 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en el Reino Unido
 
-Por presupuesto [Menos de 100.000 € 3](https://realhunt.co/es/homes/united-kingdom/under-100000) [Menos de 150.000 € 5](https://realhunt.co/es/homes/united-kingdom/under-150000) [Menos de 200.000 € 8](https://realhunt.co/es/homes/united-kingdom/under-200000)
+Por presupuesto [Menos de 100.000 € 3](https://realhunt.co/es/homes/united-kingdom/under-100000) [Menos de 150.000 € 5](https://realhunt.co/es/homes/united-kingdom/under-150000) [Menos de 200.000 € 8](https://realhunt.co/es/homes/united-kingdom/under-200000)
 
 Por entorno [Casas de pueblo 5](https://realhunt.co/es/homes/united-kingdom/village-houses)
 
@@ -151,7 +160,9 @@ Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio,
 
 Estos anuncios proceden de green-acres.fr (3), propertypal.com (3), onthemarket.com (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
-[Avísame por correo de viviendas nuevas en el Reino Unido](https://realhunt.co/es/alerts?country=United%20Kingdom) · [Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=United+Kingdom#filters) · [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en el Reino Unido](https://realhunt.co/es/sitemap/united-kingdom)
+[Avísame por correo de viviendas nuevas en el Reino Unido](https://realhunt.co/es/alerts?country=United%20Kingdom)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=United+Kingdom#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=United+Kingdom)
+
+[Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en el Reino Unido](https://realhunt.co/es/sitemap/united-kingdom)
 
 ---
 Fuente: https://realhunt.co/es/homes/united-kingdom (RealHunt, 2026-11-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.

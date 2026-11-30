@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 29 November 2026. Jump to the homes
 
+307 homes from €39,000 median €123,735
+
 ### Three picks from this list
 
 - [Best score€39,950171 m² house with a former shop in the centre of Bussière-PoitevineBussière-Poitevine, Haute-Vienne171 m² · 3 bed · €234/m² · 47 days on RealHunt](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775)
@@ -19,7 +21,7 @@ Homes
 307
 
 From
-€39,000
+[€39,000](https://realhunt.co/deal/fr-saint-etienne-39k-705662)
 
 Median price
 €123,735
@@ -39,8 +41,9 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 30 best of 307, by score
 
@@ -206,6 +209,12 @@ Loir-et-Cher | 1 | €199,000
 
 ### Buying costs and rules for foreigners in France
 
+Buying costs
+7–8.5%
+
+Foreign buyers
+Can buy freely
+
 Can foreigners buy? Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer.
 
 Taxes and fees add about 7 to 8.5% to the price: Transfer taxes (droits de mutation) of about 5.8%, or about 6.3% in departments that raised their rate for 2025 to March 2028; notary fee (émoluments) on a sliding scale from 3.87% down to 0.799% plus 20% VAT, about 1.3% on a €150,000 home; land security contribution (contribution de sécurité immobilière) 0.10%; disbursements (débours) of about €800 to €1,200; the agent fee is usually built into the advertised price (FAI) and paid by the seller, sometimes shared. On the median home on this page (€123,735) that is €8,661 to €10,517, so €132,396 to €134,252 in all.
@@ -281,7 +290,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.fr (279), bienici.com (25), french-property.com (1), instagram.com (1), rightmove.co.uk (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in France](https://realhunt.co/alerts?country=France) · [Filter and sort these homes](https://realhunt.co/?country=France#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in France](https://realhunt.co/sitemap/france)
+[Email me new homes in France](https://realhunt.co/alerts?country=France)[Filter and sort these homes](https://realhunt.co/?country=France#filters)[See these homes on the map](https://realhunt.co/map?country=France)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in France](https://realhunt.co/sitemap/france)
 
 ---
 Source: https://realhunt.co/homes/france (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

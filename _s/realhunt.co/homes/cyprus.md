@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 28 November 2026. Jump to the homes
 
+5 homes from €130,000 median €187,000
+
 ### Three picks from this list
 
 - [Best score€341,000Ready 2-bed flat steps from the beach in Coral Bay, with pool and sea viewsCoral Bay, Paphos84 m² · 2 bed · €4,060/m² · 49 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cy-coral-bay-341k-080655)
@@ -23,7 +25,7 @@ Homes
 5
 
 From
-€130,000
+[€130,000](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
 
 Median price
 €187,000
@@ -43,8 +45,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 5 homes, best score first
 
@@ -87,6 +88,12 @@ Paphos | 1 | €341,000
 Famagusta | 2 | €470,000
 
 ### Buying costs and rules for foreigners in Cyprus
+
+Buying costs
+2.5–3.5%
+
+Foreign buyers
+Some limits
 
 Taxes and fees add about 2.5 to 3.5% to the price: Land Registry transfer fees of 3% up to €85,000, 5% to €170,000 and 8% above, halved for resales without VAT (1.5%, 2.5% and 4%); stamp duty abolished from 1 January 2026; lawyer about 1% plus VAT; small Land Registry charges. On the median home on this page (€187,000) that is €4,675 to €6,545, so €191,675 to €193,545 in all.
 
@@ -145,7 +152,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from rightmove.co.uk (3), cy.green-acres.com (1), green-acres.fr (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Cyprus](https://realhunt.co/alerts?country=Cyprus) · [Filter and sort these homes](https://realhunt.co/?country=Cyprus#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Cyprus](https://realhunt.co/sitemap/cyprus)
+[Email me new homes in Cyprus](https://realhunt.co/alerts?country=Cyprus)[Filter and sort these homes](https://realhunt.co/?country=Cyprus#filters)[See these homes on the map](https://realhunt.co/map?country=Cyprus)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Cyprus](https://realhunt.co/sitemap/cyprus)
 
 ---
 Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

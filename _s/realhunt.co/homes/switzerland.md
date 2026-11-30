@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 4 October 2026. Jump to the homes
 
+10 homes from €32,300 median €70,100
+
 ### Three picks from this list
 
 - [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 57 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
@@ -23,7 +25,7 @@ Homes
 10
 
 From
-€32,300
+[€32,300](https://realhunt.co/deal/ch-lengnau-30k-26130)
 
 Median price
 €70,100
@@ -43,8 +45,9 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 10 homes, best score first
 
@@ -102,6 +105,12 @@ St. Gallen | 1 | €80,700
 
 ### Buying costs and rules for foreigners in Switzerland
 
+Buying costs
+1–5%
+
+Foreign buyers
+Some limits
+
 Taxes and fees add about 1 to 5% to the price: Transfer tax (Handänderungssteuer, droits de mutation) 0% to about 3.3% depending on the canton; notary about 0.1-0.5%; land register fee, a small fixed amount or percentage; optional lawyer 1-2%; the agent fee (2-3%) is paid by the seller. On the median home on this page (€70,100) that is €701 to €3,505, so €70,801 to €73,605 in all.
 
 At the same percentages: on €40,000, €400 to €2,000; on €80,000, €800 to €4,000; on €150,000, €1,500 to €7,500.
@@ -155,7 +164,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from immoscout24.ch (10). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Switzerland](https://realhunt.co/alerts?country=Switzerland) · [Filter and sort these homes](https://realhunt.co/?country=Switzerland#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Switzerland](https://realhunt.co/sitemap/switzerland)
+[Email me new homes in Switzerland](https://realhunt.co/alerts?country=Switzerland)[Filter and sort these homes](https://realhunt.co/?country=Switzerland#filters)[See these homes on the map](https://realhunt.co/map?country=Switzerland)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Switzerland](https://realhunt.co/sitemap/switzerland)
 
 ---
 Source: https://realhunt.co/homes/switzerland (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

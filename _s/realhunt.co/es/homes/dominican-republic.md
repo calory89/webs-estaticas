@@ -7,25 +7,27 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 18 de noviembre de 2026. Ir a las viviendas
 
+5 viviendas desde 150.000 € mediana 201.200 €
+
 ### Tres de esta lista
 
-- [Mejor nota223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 49 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
-- [La más barataNueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 12 días en RealHuntComunidad 127 dólares al mes](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
-- [Más metros por el dinero223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 49 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
+- [Mejor nota223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 49 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
+- [La más barataNueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 12 días en RealHuntComunidad 127 dólares al mes](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
+- [Más metros por el dinero223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 49 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
 
-RealHunt tiene hoy 5 pisos en venta en la República Dominicana, con precios de 150.000 € a 223.600 €. La más barata cuesta 150.000 €: [Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), en Puerto Plata (103 m², 2 dormitorios). El precio mediano es de 201.200 € (2.282 €/m²), frente a 113.400 € (1.063 €/m²) de las 1146 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 5 pisos en venta en la República Dominicana, con precios de 150.000 € a 223.600 €. La más barata cuesta 150.000 €: [Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), en Puerto Plata (103 m², 2 dormitorios). El precio mediano es de 201.200 € (2.282 €/m²), frente a 113.400 € (1.063 €/m²) de las 1146 viviendas de RealHunt en 30 países.
 
 Viviendas
 5
 
 Desde
-150.000 €
+[150.000 €](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
 
 Precio mediano
-201.200 €
+201.200 €
 
 Mediana por m²
-2.282 €/m²
+2.282 €/m²
 
 Tamaño mediano
 103 m²
@@ -34,34 +36,33 @@ Mejor nota
 90
 
 Gastos de compra
-4,25–7%
+4.25–7%
 
 Compradores extranjeros
 Compra libre
 
-Datos del
-30 nov 2026
+Datos del 30 nov 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 5 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Dominican+Republic)
 
-- [Nota 90223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 49 días en RealHuntCuota de comunidad no indicadaApartamento reformado frente al mar en Juan Dolio, en la costa caribeña al este de Santo Domingo, listo para entrar a vivir.](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
-- [Nota 89187.800 €Piso amueblado en primera línea en Juan Dolio con balcón con vistas al marJuan Dolio, San Pedro de Macorís82 m² · 2 dorm. · 2.290 €/m² · 49 días en RealHuntCuota de comunidad no indicadaApartamento de 2023 en primera línea de la playa de Juan Dolio con acceso directo a la playa, amueblado y listo para entrar.](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359)
-- [Nota 88223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 49 días en RealHuntCuota de comunidad no indicadaApartamento de segunda mano, listo para entrar, en primera línea de playa en Juan Dolio: 105 m², 2 dormitorios, 2 baños, salón-comedor, balcón…](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
-- [Nota 87201.200 €Piso amueblado frente al mar en Playa Las Ballenas, Las TerrenasLas Terrenas, Samaná2 dorm. · 49 días en RealHuntCuota de comunidad no indicadaApartamento de 2 dormitorios en Bonita Village con acceso directo a Playa Las Ballenas, una de las mejores playas de Las Terrenas, en la península…](https://realhunt.co/es/deal/dr-las-terrenas-201k-439030)
-- [Nota 84Nueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 12 días en RealHuntComunidad 127 dólares al mesSe pide 165.000 dólares estadounidenses (alrededor de 150.000 €) por un piso de segunda mano de 103 m² en Puerto Plata, en la costa norte, que el…](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
+- [Nota 90223.600 €Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al CaribeJuan Dolio, San Pedro de Macorís98 m² · 3 dorm. · 2.282 €/m² · 49 días en RealHuntCuota de comunidad no indicadaApartamento reformado frente al mar en Juan Dolio, en la costa caribeña al este de Santo Domingo, listo para entrar a vivir.](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923)
+- [Nota 89187.800 €Piso amueblado en primera línea en Juan Dolio con balcón con vistas al marJuan Dolio, San Pedro de Macorís82 m² · 2 dorm. · 2.290 €/m² · 49 días en RealHuntCuota de comunidad no indicadaApartamento de 2023 en primera línea de la playa de Juan Dolio con acceso directo a la playa, amueblado y listo para entrar.](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359)
+- [Nota 88223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 49 días en RealHuntCuota de comunidad no indicadaApartamento de segunda mano, listo para entrar, en primera línea de playa en Juan Dolio: 105 m², 2 dormitorios, 2 baños, salón-comedor, balcón…](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
+- [Nota 87201.200 €Piso amueblado frente al mar en Playa Las Ballenas, Las TerrenasLas Terrenas, Samaná2 dorm. · 49 días en RealHuntCuota de comunidad no indicadaApartamento de 2 dormitorios en Bonita Village con acceso directo a Playa Las Ballenas, una de las mejores playas de Las Terrenas, en la península…](https://realhunt.co/es/deal/dr-las-terrenas-201k-439030)
+- [Nota 84Nueva150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 12 días en RealHuntComunidad 127 dólares al mesSe pide 165.000 dólares estadounidenses (alrededor de 150.000 €) por un piso de segunda mano de 103 m² en Puerto Plata, en la costa norte, que el…](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
 
 ### Compara las 5 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 2.282 €/m².
+Precio mediano por m² de esta lista: 2.282 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
-[Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k) | Puerto Plata | 150.000 € | 103 m² | 1.456 €/m² | 2 | 84 | 18 nov 2026
-[Piso amueblado en primera línea en Juan Dolio con balcón con vistas al mar](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359) | Juan Dolio, San Pedro de Macorís | 187.800 € | 82 m² | 2.290 €/m² | 2 | 89 | 12 oct 2026
-[Piso amueblado frente al mar en Playa Las Ballenas, Las Terrenas](https://realhunt.co/es/deal/dr-las-terrenas-201k-439030) | Las Terrenas, Samaná | 201.200 € | · | · | 2 | 87 | 12 oct 2026
-[Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al Caribe](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923) | Juan Dolio, San Pedro de Macorís | 223.600 € | 98 m² | 2.282 €/m² | 3 | 90 | 12 oct 2026
-[Piso en primera línea de playa en Juan Dolio con piscina y jacuzzi](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078) | Juan Dolio, San Pedro de Macorís | 223.600 € | 105 m² | 2.130 €/m² | 2 | 88 | 12 oct 2026
+[Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k) | Puerto Plata | 150.000 € | 103 m² | 1.456 €/m² | 2 | 84 | 18 nov 2026
+[Piso amueblado en primera línea en Juan Dolio con balcón con vistas al mar](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359) | Juan Dolio, San Pedro de Macorís | 187.800 € | 82 m² | 2.290 €/m² | 2 | 89 | 12 oct 2026
+[Piso amueblado frente al mar en Playa Las Ballenas, Las Terrenas](https://realhunt.co/es/deal/dr-las-terrenas-201k-439030) | Las Terrenas, Samaná | 201.200 € | · | · | 2 | 87 | 12 oct 2026
+[Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al Caribe](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923) | Juan Dolio, San Pedro de Macorís | 223.600 € | 98 m² | 2.282 €/m² | 3 | 90 | 12 oct 2026
+[Piso en primera línea de playa en Juan Dolio con piscina y jacuzzi](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078) | Juan Dolio, San Pedro de Macorís | 223.600 € | 105 m² | 2.130 €/m² | 2 | 88 | 12 oct 2026
 
 ### Las 5 viviendas en cifras
 
@@ -77,17 +78,23 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 ### Precio mediano por región en la República Dominicana
 
 Región | Viviendas | Precio mediano
-Puerto Plata | 1 | 150.000 €
-Samaná | 1 | 201.200 €
-[San Pedro de Macorís](https://realhunt.co/es/homes/dominican-republic/san-pedro-de-macoris) | 3 | 223.600 €
+Puerto Plata | 1 | 150.000 €
+Samaná | 1 | 201.200 €
+[San Pedro de Macorís](https://realhunt.co/es/homes/dominican-republic/san-pedro-de-macoris) | 3 | 223.600 €
 
 ### Gastos de compra y normas para extranjeros en la República Dominicana
 
+Gastos de compra
+4.25–7%
+
+Compradores extranjeros
+Compra libre
+
 ¿Pueden comprar los extranjeros? Sí. Los extranjeros tienen los mismos derechos que los ciudadanos dominicanos para comprar tierra y viviendas, sin restricciones.
 
-Los impuestos y gastos añaden alrededor de un 4,25 a 7 % al precio: El comprador paga un impuesto de transmisión del 3% (0% en las primeras compras que cumplan los incentivos turísticos de CONFOTUR), honorarios legales de alrededor del 1-2% y de notario de alrededor del 0,25-1%, más los gastos de registro, mientras que el vendedor paga la comisión del agente del 2-3%. En la vivienda mediana de esta página (201.200 €) son de 8.551 € a 14.084 €, es decir, de 209.751 € a 215.284 € en total.
+Los impuestos y gastos añaden alrededor de un 4,25 a 7 % al precio: El comprador paga un impuesto de transmisión del 3% (0% en las primeras compras que cumplan los incentivos turísticos de CONFOTUR), honorarios legales de alrededor del 1-2% y de notario de alrededor del 0,25-1%, más los gastos de registro, mientras que el vendedor paga la comisión del agente del 2-3%. En la vivienda mediana de esta página (201.200 €) son de 8.551 € a 14.084 €, es decir, de 209.751 € a 215.284 € en total.
 
-Con los mismos porcentajes: sobre 40.000 €, de 1.700 € a 2.800 €; sobre 80.000 €, de 3.400 € a 5.600 €; sobre 150.000 €, de 6.375 € a 10.500 €.
+Con los mismos porcentajes: sobre 40.000 €, de 1.700 € a 2.800 €; sobre 80.000 €, de 3.400 € a 5.600 €; sobre 150.000 €, de 6.375 € a 10.500 €.
 
 Impuesto anual sobre la propiedad: El impuesto anual IPI es del 1% de la parte del valor total de los inmuebles de una persona en la República Dominicana, según la tasación de la DGII (la administración tributaria), que supere 10.695.494 RD$ en 2026, así que una sola vivienda barata a menudo queda por debajo del umbral.
 
@@ -108,11 +115,11 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 #### ¿Cuánto cuesta un piso en venta en la República Dominicana?
 
-Los precios de venta van de 150.000 € a 223.600 € entre 5 viviendas. La mediana es de 201.200 € (2.282 €/m²).
+Los precios de venta van de 150.000 € a 223.600 € entre 5 viviendas. La mediana es de 201.200 € (2.282 €/m²).
 
 #### ¿Cuál es el piso más barato en venta en la República Dominicana?
 
-Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata, en Puerto Plata, anunciada por 150.000 €, con 103 m² y 2 dormitorios. Su nota en RealHunt es 84.
+Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata, en Puerto Plata, anunciada por 150.000 €, con 103 m² y 2 dormitorios. Su nota en RealHunt es 84.
 
 #### ¿Pueden los extranjeros comprar una casa en la República Dominicana?
 
@@ -120,11 +127,11 @@ Sí. Los extranjeros tienen los mismos derechos que los ciudadanos dominicanos p
 
 #### ¿Cuáles son los gastos de compra en la República Dominicana?
 
-Alrededor de un 4,25 a 7 % además del precio: El comprador paga un impuesto de transmisión del 3% (0% en las primeras compras que cumplan los incentivos turísticos de CONFOTUR), honorarios legales de alrededor del 1-2% y de notario de alrededor del 0,25-1%, más los gastos de registro, mientras que el vendedor paga la comisión del agente del 2-3%. En la vivienda mediana de esta página (201.200 €) son de 8.551 € a 14.084 €. Información general, no asesoramiento fiscal.
+Alrededor de un 4,25 a 7 % además del precio: El comprador paga un impuesto de transmisión del 3% (0% en las primeras compras que cumplan los incentivos turísticos de CONFOTUR), honorarios legales de alrededor del 1-2% y de notario de alrededor del 0,25-1%, más los gastos de registro, mientras que el vendedor paga la comisión del agente del 2-3%. En la vivienda mediana de esta página (201.200 €) son de 8.551 € a 14.084 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en la República Dominicana
 
-Por presupuesto [Menos de 300.000 € 5](https://realhunt.co/es/homes/dominican-republic/under-300000)
+Por presupuesto [Menos de 300.000 € 5](https://realhunt.co/es/homes/dominican-republic/under-300000)
 
 Por región [San Pedro de Macorís 3](https://realhunt.co/es/homes/dominican-republic/san-pedro-de-macoris)
 
@@ -136,7 +143,9 @@ Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio,
 
 Estos anuncios proceden de supercasas.com (5). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
-[Avísame por correo de viviendas nuevas en la República Dominicana](https://realhunt.co/es/alerts?country=Dominican%20Republic) · [Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Dominican+Republic#filters) · [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en la República Dominicana](https://realhunt.co/es/sitemap/dominican-republic)
+[Avísame por correo de viviendas nuevas en la República Dominicana](https://realhunt.co/es/alerts?country=Dominican%20Republic)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Dominican+Republic#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Dominican+Republic)
+
+[Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en la República Dominicana](https://realhunt.co/es/sitemap/dominican-republic)
 
 ---
 Fuente: https://realhunt.co/es/homes/dominican-republic (RealHunt, 2026-11-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -7,13 +7,15 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 28 November 2026. Jump to the homes
 
+3 homes from €60,392 median €65,664
+
 RealHunt lists 3 houses for sale in Thailand today, priced from €60,392 to €139,500. The cheapest costs €60,392: [Furnished corner townhouse with pool and air conditioning in Min Buri, Bangkok](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k), in Min Buri (140 m², 3 bedrooms). The median price is €65,664 (€469/m²), against €113,400 (€1,063/m²) for the 1146 homes on RealHunt in 30 countries.
 
 Homes
 3
 
 From
-€60,392
+[€60,392](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
 
 Median price
 €65,664
@@ -30,8 +32,7 @@ Top score
 Foreign buyers
 Some limits
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
@@ -94,7 +95,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.fr (2), th.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Thailand](https://realhunt.co/alerts?country=Thailand) · [Filter and sort these homes](https://realhunt.co/?country=Thailand#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Thailand](https://realhunt.co/sitemap/thailand)
+[Email me new homes in Thailand](https://realhunt.co/alerts?country=Thailand)[Filter and sort these homes](https://realhunt.co/?country=Thailand#filters)[See these homes on the map](https://realhunt.co/map?country=Thailand)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Thailand](https://realhunt.co/sitemap/thailand)
 
 ---
 Source: https://realhunt.co/homes/thailand (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

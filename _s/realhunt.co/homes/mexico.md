@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 5 October 2026. Jump to the homes
 
+7 homes from €50,575 median €83,298
+
 ### Three picks from this list
 
 - [Best score€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 68 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
@@ -23,7 +25,7 @@ Homes
 7
 
 From
-€50,575
+[€50,575](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
 
 Median price
 €83,298
@@ -43,8 +45,9 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 7 homes, best score first
 
@@ -90,6 +93,12 @@ Jalisco | 2 | €70,805
 Sinaloa | 4 | €97,100
 
 ### Buying costs and rules for foreigners in Mexico
+
+Buying costs
+3.5–8%
+
+Foreign buyers
+Some limits
 
 Taxes and fees add about 3.5 to 8% to the price: Acquisition tax 2-5% + notary 0.5-1% + legal 1-1.5% (GPG 3.5-7.5%), plus 0.5-1.5% for fideicomiso/permit setup; TheLatinvestor budgets 5-8%. On the median home on this page (€83,298) that is €2,915 to €6,664, so €86,213 to €89,962 in all.
 
@@ -151,7 +160,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from casasyterrenos.com (7). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Mexico](https://realhunt.co/alerts?country=Mexico) · [Filter and sort these homes](https://realhunt.co/?country=Mexico#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Mexico](https://realhunt.co/sitemap/mexico)
+[Email me new homes in Mexico](https://realhunt.co/alerts?country=Mexico)[Filter and sort these homes](https://realhunt.co/?country=Mexico#filters)[See these homes on the map](https://realhunt.co/map?country=Mexico)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Mexico](https://realhunt.co/sitemap/mexico)
 
 ---
 Source: https://realhunt.co/homes/mexico (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 20 November 2026. Jump to the homes
 
+30 homes from €7,400 median €49,680
+
 ### Three picks from this list
 
 - [Best score€11,380Furnished log cabin on stilts with a deck in the Hida forestShokawa, Gifu53 m² · 1 bed · €215/m² · 28 days on RealHunt](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
@@ -19,7 +21,7 @@ Homes
 30
 
 From
-€7,400
+[€7,400](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056)
 
 Median price
 €49,680
@@ -39,8 +41,9 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 30 homes, best score first
 
@@ -153,6 +156,12 @@ Shimane | 1 | €125,400
 
 ### Buying costs and rules for foreigners in Japan
 
+Buying costs
+6–9%
+
+Foreign buyers
+Can buy freely
+
 Can foreigners buy? Yes. Foreigners can buy freehold land and homes on the same terms as Japanese citizens, even on a tourist visa, though buying does not give a visa or residency.
 
 Taxes and fees add about 6 to 9% to the price: The buyer pays an agent fee capped at 3% plus ¥60,000 plus 10% consumption tax (with a special cap of up to ¥330,000 including tax for cheap vacant homes up to ¥8 million), registration tax of 1.5% on land (until March 2029) and 2% standard on the building, real estate acquisition tax of 3% of assessed value, stamp duty, and a judicial scrivener fee of about ¥100,000 to ¥200,000. On the median home on this page (€49,680) that is €2,981 to €4,471, so €52,661 to €54,151 in all.
@@ -224,7 +233,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from instagram.com (10), athome.co.jp (8), suumo.jp (4), homes.co.jp (3), ark-next.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Japan](https://realhunt.co/alerts?country=Japan) · [Filter and sort these homes](https://realhunt.co/?country=Japan#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Japan](https://realhunt.co/sitemap/japan)
+[Email me new homes in Japan](https://realhunt.co/alerts?country=Japan)[Filter and sort these homes](https://realhunt.co/?country=Japan#filters)[See these homes on the map](https://realhunt.co/map?country=Japan)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Japan](https://realhunt.co/sitemap/japan)
 
 ---
 Source: https://realhunt.co/homes/japan (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

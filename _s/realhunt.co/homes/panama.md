@@ -7,13 +7,15 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 29 November 2026. Jump to the homes
 
+3 homes from €90,139 median €143,859
+
 RealHunt lists 3 houses for sale in Panama today, priced from €90,139 to €145,680. The cheapest costs €90,139: [Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k), in David (179 m², 3 bedrooms). The median price is €143,859 (€504/m²), against €113,400 (€1,063/m²) for the 1146 homes on RealHunt in 30 countries.
 
 Homes
 3
 
 From
-€90,139
+[€90,139](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
 
 Median price
 €143,859
@@ -27,8 +29,7 @@ Median size
 Top score
 95
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
@@ -89,7 +90,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.fr (3). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Panama](https://realhunt.co/alerts?country=Panama) · [Filter and sort these homes](https://realhunt.co/?country=Panama#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Panama](https://realhunt.co/sitemap/panama)
+[Email me new homes in Panama](https://realhunt.co/alerts?country=Panama)[Filter and sort these homes](https://realhunt.co/?country=Panama#filters)[See these homes on the map](https://realhunt.co/map?country=Panama)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Panama](https://realhunt.co/sitemap/panama)
 
 ---
 Source: https://realhunt.co/homes/panama (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

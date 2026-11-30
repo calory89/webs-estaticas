@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 28 November 2026. Jump to the homes
 
+28 homes from €48,000 median €142,900
+
 ### Three picks from this list
 
 - [Best scoreNew€112,500In good condition 4-bedroom house with garden, garages and open views in Freineda, GuardaFreineda, Guarda418 m² · 4 bed · €269/m² · 2 days on RealHunt](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k)
@@ -19,7 +21,7 @@ Homes
 28
 
 From
-€48,000
+[€48,000](https://realhunt.co/deal/pt-mogadouro-48k-19109522)
 
 Median price
 €142,900
@@ -39,8 +41,9 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 28 homes, best score first
 
@@ -145,6 +148,12 @@ Algarve | 1 | €199,900
 
 ### Buying costs and rules for foreigners in Portugal
 
+Buying costs
+3–12%
+
+Foreign buyers
+Can buy freely
+
 Can foreigners buy? Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025).
 
 Taxes and fees add about 3 to 12% to the price: IMT transfer tax 0-8% (progressive) + stamp duty 0.8% + notary/registry 0.9-1.2% + legal 1.25-2%. On the median home on this page (€142,900) that is €4,287 to €17,148, so €147,187 to €160,048 in all.
@@ -208,7 +217,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from green-acres.pt (26), green-acres.fr (1), imovirtual.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Portugal](https://realhunt.co/alerts?country=Portugal) · [Filter and sort these homes](https://realhunt.co/?country=Portugal#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Portugal](https://realhunt.co/sitemap/portugal)
+[Email me new homes in Portugal](https://realhunt.co/alerts?country=Portugal)[Filter and sort these homes](https://realhunt.co/?country=Portugal#filters)[See these homes on the map](https://realhunt.co/map?country=Portugal)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Portugal](https://realhunt.co/sitemap/portugal)
 
 ---
 Source: https://realhunt.co/homes/portugal (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.

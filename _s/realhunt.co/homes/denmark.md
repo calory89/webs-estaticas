@@ -7,6 +7,8 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 30 November 2026. Jump to the homes
 
+105 homes from €35,400 median €93,200
+
 ### Three picks from this list
 
 - [Best score€79,800198 m² family villa near the Limfjord for under €80kRanum, North Jutland198 m² · 5 bed · €403/m² · 56 days on RealHunt](https://realhunt.co/deal/dk-ranum-79k-6d9fbd)
@@ -23,7 +25,7 @@ Homes
 105
 
 From
-€35,400
+[€35,400](https://realhunt.co/deal/Dc4LcqwjPZX)
 
 Median price
 €93,200
@@ -43,8 +45,9 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of
-30 Nov 2026
+Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+
+### By budget
 
 ### The 30 best of 105, by score
 
@@ -164,6 +167,12 @@ the Høng area | 1 | €160,000
 
 ### Buying costs and rules for foreigners in Denmark
 
+Buying costs
+1.5–3%
+
+Foreign buyers
+Some limits
+
 Taxes and fees add about 1.5 to 3% to the price: Registration fee on the deed (tinglysningsafgift) of DKK 1,850 plus 0.6% of the price, about 1% for a buyer's lawyer, and, if you borrow, a mortgage registration fee of DKK 1,825 plus 1.25% of the loan; the seller normally pays the agent. On the median home on this page (€93,200) that is €1,398 to €2,796, so €94,598 to €95,996 in all.
 
 At the same percentages: on €40,000, €600 to €1,200; on €80,000, €1,200 to €2,400; on €150,000, €2,250 to €4,500.
@@ -235,7 +244,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from boligsiden.dk (102), boliga.dk (2), estate.dk (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Denmark](https://realhunt.co/alerts?country=Denmark) · [Filter and sort these homes](https://realhunt.co/?country=Denmark#filters) · [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Denmark](https://realhunt.co/sitemap/denmark)
+[Email me new homes in Denmark](https://realhunt.co/alerts?country=Denmark)[Filter and sort these homes](https://realhunt.co/?country=Denmark#filters)[See these homes on the map](https://realhunt.co/map?country=Denmark)
+
+[All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Denmark](https://realhunt.co/sitemap/denmark)
 
 ---
 Source: https://realhunt.co/homes/denmark (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.
