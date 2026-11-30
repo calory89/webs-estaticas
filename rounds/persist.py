@@ -224,4 +224,30 @@ if os.path.isdir(CD):
         if not mo: continue
         blk = '<h2 id="si-no">%s</h2>\n<p>%s</p>\n' % (_TP.H[lang], H.escape(_TP.T[lang][m.group(2)], quote=False))
         io.open(p, 'w', encoding='utf-8', newline='').write(s[:mo.start()] + blk + s[mo.start():]); bump('r38 consejo si no hay cerca')
+# R40: (1) en francés la web tutea; tres frases quedaban de usted. (2) horarios: «Tue,Fri» → «Tue, Fri» y «PH» → festivos en el idioma de la página
+FR_TU = [('Corrigez-le sur OpenStreetMap', 'Corrige-le sur OpenStreetMap'), ('un téléphone ; vérifiez avant d’y aller', 'un téléphone ; vérifie avant d’y aller'),
+         ('Appelez ou écrivez avant d’y aller', 'Appelle ou écris avant d’y aller')]
+_DAYS = ('Mon|Tue|Wed|Thu|Fri|Sat|Sun|lun|mar|mer|jeu|ven|sam|dim|mié|jue|vie|sáb|dom|seg|ter|qua|qui|sex|pon|wt|śr|czw|pt|sob|niedz|'
+         'mie|joi|vin|sâm|dum|пн|вт|ср|чт|пт|сб|вс|нд|PH')
+_DT = r'(?:%s)(?:–(?:%s))?' % (_DAYS, _DAYS)
+_DLIST = re.compile(r'(?<![\w])(%s(?:,%s)+)(?= \d| closed| cerrado| fermé| fechado| zamknięte| закрыто| зачинено|["<]| ·)' % (_DT, _DT))
+_PH = {'en': 'holidays', 'es': 'festivos', 'fr': 'jours fériés', 'pt': 'feriados', 'pl': 'święta', 'ru': 'праздники', 'uk': 'свята', 'ro': 'sărbători'}
+_SCR = re.compile(r'(<script\b.*?</script>)', re.S)
+for sub in ('c', 's', 't', 'country'):
+    dd = os.path.join(D, sub)
+    if not os.path.isdir(dd): continue
+    for f in os.listdir(dd):
+        if not f.endswith('.html'): continue
+        p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read(); s0 = s
+        ml = re.search(r'<html lang="([a-z]+)"', s); lang = ml.group(1) if ml else ''
+        if lang == 'fr':
+            for a, b in FR_TU: s = s.replace(a, b)
+        ph = _PH.get(lang)
+        def _fix(m):
+            toks = m.group(1).split(',')
+            if ph: toks = [ph if t == 'PH' else t for t in toks]
+            return ', '.join(toks)
+        parts = _SCR.split(s)
+        s = ''.join(x if x.startswith('<script') else _DLIST.sub(_fix, x) for x in parts)
+        if s != s0: io.open(p, 'w', encoding='utf-8', newline='').write(s); bump('r40 frances/horarios')
 print('persist', cnt)
