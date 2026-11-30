@@ -3,14 +3,191 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'news',
+ 'slug': 'boiling-water-test-west-sumba-39-blistered-police-2026',
+ 'date': '2026-12-01',
+ 'time': '06:00',
+ 'dateline': 'WAIKABUBAK',
+ 'kind': 'brief',
+ 'top': True,
+ 'slugs': {'es': 'prueba-agua-hirviendo-sumba-occidental-39-vecinos-ampollas-policia-2026',
+           'id': 'uji-air-mendidih-sumba-barat-39-warga-melepuh-polisi-2026'},
+ 'keywords': {'en': ['West Sumba news',
+                     'Sumba police',
+                     'boiling water test Sumba',
+                     'Sumba Barat Loli',
+                     'is Sumba safe',
+                     'Sumba customary practices'],
+              'es': ['noticias Sumba Occidental',
+                     'policía Sumba',
+                     'prueba agua hirviendo Sumba',
+                     'Sumba Barat Loli',
+                     'es seguro viajar a Sumba'],
+              'id': ['uji air mendidih Sumba Barat',
+                     'Polres Sumba Barat',
+                     'Desa Ubu Raya Loli',
+                     'berita Sumba Barat',
+                     'warga melepuh uji nyali']},
+ 'en': {'title': 'Police confirm boiling-water test blistered 39 in West Sumba',
+        'dek': 'A video of a village "boiling water test" is genuine, West Sumba police said; 39 residents reportedly '
+               'have blistered hands.',
+        'answer': 'West Sumba police confirmed on Sunday 29 November 2026 that a viral video of a boiling-water test '
+                  'to find who lost Rp3.8 million is real, Waingapu.Com reported on 30 November. Police say 39 people '
+                  'were injured with blisters on the hands and are recording participants and witnesses.',
+        'keys': ['The test was reportedly held in Ubu Raya village, Loli district, West Sumba, to find who was behind '
+                 'the loss of Rp3.8 million.',
+                 'Police say 39 people dipped their hands in boiling water and suffered blisters; the circulating '
+                 'account says children and adults took part.',
+                 'Police have not said whether anyone will be charged, and the report gives no date for the test or '
+                 'details of medical care.',
+                 'Nothing in the report points to any risk for visitors.'],
+        'visitors': 'The report describes one village incident and gives no warning for travellers; nothing in it '
+                    'affects flights, roads or tourist areas of West Sumba.',
+        'faq': [['What did police confirm in West Sumba?',
+                 'That a video of a boiling-water test, in which residents dipped their hands to find who lost Rp3.8 '
+                 'million, is genuine, and that 39 people were injured with blisters, according to Waingapu.Com.'],
+                ['Where did it happen?',
+                 'Reportedly in Ubu Raya village, Loli district, West Sumba. The outlet describes the location as '
+                 'reported, not independently confirmed.']],
+        'body': '<p>West Sumba police have confirmed that a video circulating on social media of a boiling-water test '
+                '(<em>uji air mendidih</em>) is genuine, and say 39 residents suffered blistered hands, Waingapu.Com '
+                'reported on Monday 30 November 2026.</p><h2>What police said</h2><p>According to the report, the test '
+                'was held to find who was behind the loss of Rp3.8 million (3,800,000 rupiah). It is reportedly set in '
+                'Ubu Raya village, Loli district, West Sumba; the outlet writes that the location is as it was told to '
+                'it, not independently confirmed. The account circulating online says the money belonged to an elderly '
+                'woman and that children and adults took part.</p><p>Police chief AKBP Johanis Nisa Pewali, through '
+                'the public affairs officer Ipda Ruslan M. Amin, confirmed the video on the evening of Sunday 29 '
+                'November 2026, saying that it happened as described in the narration. Police, working through the '
+                'village community police officer (<em>Babinkamtibmas</em>), are recording how many residents took '
+                'part and who witnessed it. Preliminary police data count 39 people injured with blisters on the '
+                'hands.</p><h2>What the report does not say</h2><p>The report does not give the date of the test, the '
+                'name of the woman or of any suspect, whether anyone has been arrested or charged, which law police '
+                'may apply, how serious the injuries are or whether anyone received medical care. It also does not say '
+                'whether 39 is the full number of people involved. This account rests on one outlet, Waingapu.Com, and '
+                'we found no other coverage.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p>Visitors: the report describes one village incident and gives no warning for '
+                'travellers; nothing in it affects flights, roads or tourist areas of West Sumba. Residents: if you '
+                'employ or house people in villages, the report is a reminder that a theft or loss dispute can '
+                'escalate locally; police confirmation shows the matter is now with the authorities, who say they are '
+                'recording the facts. Investors: nothing here concerns land, permits or business rules; watch for what '
+                'police and the regency announce next and confirm any question directly with them.</p>'},
+ 'es': {'title': 'Prueba del agua hirviendo deja 39 vecinos con ampollas en Sumba',
+        'dek': 'La policía de Sumba Occidental confirma que el vídeo viral de una prueba con agua hirviendo es real; '
+               '39 vecinos tienen ampollas en las manos.',
+        'answer': 'La policía de Sumba Occidental confirmó el domingo 29 de noviembre de 2026 que es real el vídeo '
+                  'viral de una prueba con agua hirviendo para averiguar quién perdió 3,8 millones de rupias, informó '
+                  'Waingapu.Com el 30 de noviembre. Según la policía, 39 personas sufrieron ampollas en las manos y se '
+                  'está registrando a participantes y testigos.',
+        'keys': ['La prueba se habría celebrado en la aldea de Ubu Raya, distrito de Loli, en Sumba Occidental, para '
+                 'averiguar quién estaba detrás de la pérdida de 3,8 millones de rupias.',
+                 'Según la policía, 39 personas metieron las manos en agua hirviendo y sufrieron ampollas; el relato '
+                 'que circula dice que participaron niños y adultos.',
+                 'La policía no ha dicho si habrá cargos, y la información no da la fecha de la prueba ni detalles de '
+                 'la atención médica.',
+                 'Nada en la información apunta a un riesgo para los visitantes.'],
+        'visitors': 'La información describe un incidente en una aldea y no contiene ninguna advertencia para '
+                    'viajeros; nada de lo publicado afecta a vuelos, carreteras ni zonas turísticas de Sumba '
+                    'Occidental.',
+        'faq': [['¿Qué confirmó la policía en Sumba Occidental?',
+                 'Que es real un vídeo de una prueba con agua hirviendo, en la que los vecinos metieron las manos para '
+                 'saber quién perdió 3,8 millones de rupias, y que 39 personas resultaron con ampollas, según '
+                 'Waingapu.Com.'],
+                ['¿Dónde ocurrió?',
+                 'Según lo publicado, en la aldea de Ubu Raya, distrito de Loli, en Sumba Occidental. El medio '
+                 'presenta el lugar como dato recogido, no confirmado de forma independiente.']],
+        'body': '<p>La policía de Sumba Occidental ha confirmado que es real un vídeo que circula por las redes '
+                'sociales de una prueba con agua hirviendo (<em>uji air mendidih</em>) y afirma que 39 vecinos '
+                'sufrieron ampollas en las manos, informó Waingapu.Com el lunes 30 de noviembre de 2026.</p><h2>Qué '
+                'dijo la policía</h2><p>Según la información, la prueba se hizo para averiguar quién estaba detrás de '
+                'la pérdida de 3,8 millones de rupias (3.800.000). Se situaría en la aldea de Ubu Raya, distrito de '
+                'Loli, en Sumba Occidental; el medio aclara que el lugar es el que le contaron y que no está '
+                'confirmado de forma independiente. El relato que circula en internet dice que el dinero era de una '
+                'mujer mayor y que participaron niños y adultos.</p><p>El jefe de policía, AKBP Johanis Nisa Pewali, a '
+                'través del responsable de prensa, Ipda Ruslan M. Amin, confirmó el vídeo la noche del domingo 29 de '
+                'noviembre de 2026 y dijo que ocurrió tal como se cuenta en la narración. La policía, con el agente '
+                'comunitario de la aldea (<em>Babinkamtibmas</em>), está contando cuántos vecinos participaron y '
+                'quiénes presenciaron la prueba. Los datos preliminares de la policía cifran en 39 las personas con '
+                'ampollas en las manos.</p><h2>Lo que la información no dice</h2><p>No indica la fecha de la prueba, '
+                'el nombre de la mujer ni de ningún sospechoso, si hay detenidos o imputados, qué ley podría aplicar '
+                'la policía, la gravedad de las lesiones ni si alguien recibió atención médica. Tampoco aclara si 39 '
+                'es el total de personas implicadas. Esta crónica se apoya en un solo medio, Waingapu.Com, y no hemos '
+                'encontrado otra cobertura.</p><h2>Qué significa para visitantes, residentes e '
+                'inversores</h2><p>Visitantes: la información describe un incidente en una aldea y no contiene ninguna '
+                'advertencia para viajeros; nada de lo publicado afecta a vuelos, carreteras ni zonas turísticas de '
+                'Sumba Occidental. Residentes: si emplea o aloja a personas en aldeas, el caso recuerda que una '
+                'disputa por un robo o una pérdida puede agravarse en el ámbito local; que la policía lo haya '
+                'confirmado indica que el asunto ya está en manos de las autoridades, que dicen estar recopilando los '
+                'hechos. Inversores: nada de esto afecta a tierras, permisos ni normas empresariales; conviene seguir '
+                'lo que anuncien la policía y la regencia y consultarles directamente cualquier duda.</p>'},
+ 'id': {'title': 'Uji air mendidih di Sumba Barat: 39 warga melepuh, polisi mendata',
+        'dek': 'Polres Sumba Barat membenarkan video viral uji air mendidih; 39 warga disebut mengalami luka melepuh '
+               'di tangan.',
+        'answer': 'Polres Sumba Barat membenarkan pada Minggu malam 29 November 2026 bahwa video viral uji air '
+                  'mendidih untuk mencari pelaku hilangnya uang Rp3,8 juta memang terjadi, lapor Waingapu.Com pada 30 '
+                  'November. Menurut polisi, 39 orang mengalami luka melepuh di tangan, dan jumlah peserta serta saksi '
+                  'sedang didata.',
+        'keys': ['Uji itu disebut terjadi di Desa Ubu Raya, Kecamatan Loli, Sumba Barat, untuk mencari pelaku '
+                 'hilangnya uang Rp3,8 juta.',
+                 'Menurut polisi, 39 orang mencelupkan tangan ke air mendidih dan melepuh; kabar yang beredar menyebut '
+                 'anak-anak dan orang dewasa ikut.',
+                 'Polisi belum menyebut apakah ada yang akan diproses hukum, dan laporan tidak memuat tanggal uji '
+                 'maupun penanganan medis.',
+                 'Tidak ada hal dalam laporan yang menunjukkan risiko bagi wisatawan.'],
+        'visitors': 'Laporan ini menyangkut satu kejadian di sebuah desa dan tidak memuat peringatan bagi wisatawan; '
+                    'tidak ada yang memengaruhi penerbangan, jalan, maupun kawasan wisata di Sumba Barat.',
+        'faq': [['Apa yang dibenarkan Polres Sumba Barat?',
+                 'Bahwa video uji air mendidih, saat warga mencelupkan tangan untuk mencari tahu siapa yang '
+                 'menghilangkan uang Rp3,8 juta, memang terjadi, dan 39 orang melepuh di tangan, menurut '
+                 'Waingapu.Com.'],
+                ['Di mana kejadiannya?',
+                 'Disebut di Desa Ubu Raya, Kecamatan Loli, Sumba Barat. Media tersebut menulis lokasi itu sebagai '
+                 'informasi yang diterima, belum dipastikan secara independen.']],
+        'body': '<p>Polres Sumba Barat membenarkan bahwa video uji air mendidih yang beredar di media sosial memang '
+                'terjadi, dan menyebut 39 warga mengalami luka melepuh di tangan, lapor Waingapu.Com pada Senin 30 '
+                'November 2026.</p><h2>Keterangan polisi</h2><p>Menurut laporan itu, uji tersebut dilakukan untuk '
+                'mencari pelaku hilangnya uang Rp3,8 juta. Lokasinya disebut di Desa Ubu Raya, Kecamatan Loli, '
+                'Kabupaten Sumba Barat; media itu menulis lokasi tersebut sebagaimana yang disampaikan kepadanya dan '
+                'belum dipastikan secara independen. Kabar yang beredar di internet menyebut uang itu milik seorang '
+                'ibu lanjut usia dan bahwa anak-anak serta orang dewasa ikut serta.</p><p>Kapolres Sumba Barat AKBP '
+                'Johanis Nisa Pewali, melalui Kasi Humas Ipda Ruslan M. Amin, membenarkan video itu pada Minggu malam '
+                '29 November 2026 dan menyatakan bahwa kejadiannya sesuai narasi yang tercantum. Polisi, melalui '
+                'Bhabinkamtibmas setempat, sedang mendata jumlah warga yang ikut dan para saksi. Data awal polisi '
+                'menyebut 39 orang mengalami luka melepuh di tangan.</p><h2>Yang tidak disebut laporan</h2><p>Laporan '
+                'tidak menyebut tanggal pelaksanaan uji, nama ibu tersebut maupun terduga pelaku, apakah ada yang '
+                'ditangkap atau ditetapkan tersangka, pasal apa yang mungkin dipakai polisi, seberapa parah luka, atau '
+                'apakah ada yang mendapat perawatan medis. Laporan juga tidak menyebut apakah 39 orang itu seluruh '
+                'pihak yang terlibat. Berita ini bersumber dari satu media, Waingapu.Com, dan kami tidak menemukan '
+                'pemberitaan lain.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Pengunjung: laporan '
+                'ini menyangkut satu kejadian di sebuah desa dan tidak memuat peringatan bagi wisatawan; tidak ada '
+                'yang memengaruhi penerbangan, jalan, maupun kawasan wisata di Sumba Barat. Warga: bagi yang '
+                'mempekerjakan atau menampung orang di desa, kasus ini mengingatkan bahwa sengketa kehilangan dapat '
+                'membesar di tingkat lokal; pembenaran dari polisi menunjukkan perkara kini ada di tangan aparat yang '
+                'menyatakan sedang mendata fakta. Investor: tidak ada kaitan dengan tanah, perizinan, atau aturan '
+                'usaha; pantau pernyataan polisi dan pemerintah kabupaten berikutnya dan konfirmasikan pertanyaan '
+                'langsung kepada mereka.</p>'},
+ 'image': {'ai': False,
+           'credit': 'Wybe',
+           'license': 'CC BY-SA 3.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/3.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:WaikabubakSumba.JPG',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: rice fields and hills with the town of Waikabubak, West Sumba, July 2007. It '
+                             'does not show the incident or the village. Photo: Wybe, CC BY-SA 3.0.',
+                       'es': 'Foto de archivo: arrozales y colinas con la ciudad de Waikabubak, Sumba Occidental, '
+                             'julio de 2007. No muestra el incidente ni la aldea. Foto: Wybe, CC BY-SA 3.0.',
+                       'id': 'Foto arsip: sawah dan perbukitan dengan kota Waikabubak, Sumba Barat, Juli 2007. Foto '
+                             'ini tidak menunjukkan kejadian maupun desa tersebut. Foto: Wybe, CC BY-SA 3.0.'}},
+ 'sources': [['Waingapu.Com: Viral Ritual Uji Air Mendidih di Sumba Barat, 39 Warga Jadi Korban, Polisi Mulai Lakukan '
+              'Pendataan (30 Nov 2026)',
+              'https://www.waingapu.com/viral-ritual-uji-air-mendidih-di-sumba-barat-39-warga-jadi-korban-polisi-mulai-lakukan-pendataan/']]},
 {'section': 'culture',
  'slug': 'southwest-sumba-adat-communities-draft-bylaw-public-trial-2026',
  'date': '2026-11-30',
  'time': '06:00',
  'dateline': 'KUPANG',
  'kind': 'brief',
- 'top': True,
- 'slugs': {'es': 'sumba-occidental-daya-borrador-ordenanza-comunidades-adat-prueba-publica-2026',
+  'slugs': {'es': 'sumba-occidental-daya-borrador-ordenanza-comunidades-adat-prueba-publica-2026',
            'id': 'ranperda-masyarakat-hukum-adat-sumba-barat-daya-uji-publik-2026'},
  'keywords': {'en': ['Southwest Sumba customary communities',
                      'adat law communities Sumba',
