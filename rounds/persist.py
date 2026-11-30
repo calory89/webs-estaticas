@@ -250,4 +250,17 @@ for sub in ('c', 's', 't', 'country'):
         parts = _SCR.split(s)
         s = ''.join(x if x.startswith('<script') else _DLIST.sub(_fix, x) for x in parts)
         if s != s0: io.open(p, 'w', encoding='utf-8', newline='').write(s); bump('r40 frances/horarios')
+# R41: concordancia con 1 (y 0 en francés) en la frase de horarios/teléfonos; «00:00+» (abierto desde las 00:00 sin fin) → «00:00–24:00»
+SING = [(re.compile(r'(>)1 of the (\d+) places with a name list '), r'\g<1>1 of the \2 places with a name lists '), (re.compile(r', 1 tienen horario'), ', 1 tiene horario'),
+        (re.compile(r', ([01]) indiquent des horaires'), r', \1 indique des horaires'), (re.compile(r', 1 têm horário'), ', 1 tem horário'), (re.compile(r', 1 au program'), ', 1 are program')]
+for sub in ('c', 's', 't'):
+    dd = os.path.join(D, sub)
+    if not os.path.isdir(dd): continue
+    for f in os.listdir(dd):
+        if not f.endswith('.html'): continue
+        p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read(); s0 = s
+        for a, b in SING: s = a.sub(b, s)
+        if '00:00+' in s:
+            parts = _SCR.split(s); s = ''.join(x if x.startswith('<script') else x.replace(' 00:00+', ' 00:00–24:00') for x in parts)
+        if s != s0: io.open(p, 'w', encoding='utf-8', newline='').write(s); bump('r41 concordancia/00:00+')
 print('persist', cnt)

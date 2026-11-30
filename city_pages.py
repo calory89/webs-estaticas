@@ -27,6 +27,13 @@ try: SV = '?v=' + _hl.sha1(open('social.jpg','rb').read()).hexdigest()[:8]
 except Exception: SV = '?v=' + PAGES_V
 
 
+# R41: concordancia cuando el numero es 1 (y 0 en frances)
+SING = [(r'(>|^)1 of the (\d+) places with a name list ', r'\g<1>1 of the \2 places with a name lists '), (r', 1 tienen horario', ', 1 tiene horario'),
+        (r', [01] indiquent', lambda m: m.group(0).replace('indiquent', 'indique')), (r', 1 têm horário', ', 1 tem horário'), (r', 1 au program', ', 1 are program')]
+def sing_fix(t):
+    for a, b in SING: t = re.sub(a, b, t)
+    return t
+
 def social_img(lang):
     """La tarjeta para compartir en el idioma de la pagina (social/make_social.py).
     Si no hay version de ese idioma, la inglesa."""
@@ -553,6 +560,7 @@ def page(city, country, lat, lon, cc, local='', raw_q='', lang='en', near=None, 
     dir_attr = ' dir="rtl"' if lang in RTL else ''
     alln = [p for _, p in near if p['name']]
     hours_line = TT_R(lang, 'hours_n', n=len(alln), h=sum(1 for p in alln if p.get('oh')), p=sum(1 for p in alln if p.get('phone'))) if len(alln) >= 5 else ''
+    hours_line = sing_fix(hours_line)  # R41: «1 indiquent» → «1 indique», etc.
     faq = []
     for fc in ('food', 'shelter', 'hygiene'):
         fl = [(d, p) for d, p in near if p['cat'] == fc and p['name']]
