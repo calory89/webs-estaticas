@@ -205,4 +205,23 @@ for sub in ('c', 't'):
                         b['itemListElement'] = L; ch = True
             if ch: s2 = s2.replace(m.group(0), m.group(1) + _json.dumps(d, ensure_ascii=False) + m.group(3), 1)
         io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r37 duplicados en listas'); cnt['r37 entradas quitadas'] = cnt.get('r37 entradas quitadas', 0) + len(gone)
+# R38: en las páginas de necesidad con menos de 5 sitios con nombre, un consejo de dónde más buscar (7 idiomas, 5 necesidades)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tips_r38 as _TP
+_NEED = re.compile(r'^(.+)-(hygiene|shelter|food|health|social)(\.en)?\.html$')
+_OTHER = re.compile(r'<h2>[^<]*</h2><p class="needs">')
+CD = os.path.join(D, 'c')
+if os.path.isdir(CD):
+    for f in os.listdir(CD):
+        m = _NEED.match(f)
+        if not m: continue
+        p = os.path.join(CD, f); s = io.open(p, encoding='utf-8', newline='').read()
+        if 'id="si-no"' in s or 'http-equiv="refresh"' in s[:4000] or 'noindex' in s[:6000]: continue
+        if s.count('<div class="pl-h">') >= 5: continue
+        ml = re.search(r'<html lang="([a-z]+)"', s); lang = ml.group(1) if ml else ''
+        if lang not in _TP.T or m.group(2) not in _TP.T[lang]: continue
+        mo = _OTHER.search(s)
+        if not mo: continue
+        blk = '<h2 id="si-no">%s</h2>\n<p>%s</p>\n' % (_TP.H[lang], H.escape(_TP.T[lang][m.group(2)], quote=False))
+        io.open(p, 'w', encoding='utf-8', newline='').write(s[:mo.start()] + blk + s[mo.start():]); bump('r38 consejo si no hay cerca')
 print('persist', cnt)

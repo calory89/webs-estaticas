@@ -1,0 +1,48 @@
+# -*- coding: utf-8 -*-
+# R38: consejo «si ninguno te queda cerca» en las páginas de necesidad con menos de 5 sitios con nombre
+H = {'en': 'If none of these is near you', 'es': 'Si ninguno te queda cerca', 'fr': 'Si aucun n’est près de toi',
+     'pt': 'Se nenhum estiver perto', 'ru': 'Если рядом ничего нет', 'uk': 'Якщо поруч нічого немає', 'ar': 'إذا لم يكن أيٌّ منها قريبًا منك'}
+T = {
+'en': {
+ 'hygiene': 'Free showers are often inside day centres for homeless people and some night shelters, even when the map does not show them. Public swimming pools and sports centres usually have showers for a small fee, and some beaches have free ones. Social services can tell you where to go.',
+ 'shelter': 'Beds fill up early, so call before you walk there. In most countries a place in a shelter is given by social services or an emergency social helpline, and in winter many cities open extra places when it is very cold. If you are in danger tonight, call the emergency number above.',
+ 'food': 'Food banks often ask for a referral from social services, but soup kitchens, day centres and places of worship usually serve a hot meal with no papers. Ask social services or a day centre where to eat today.',
+ 'health': 'In an emergency, go to a hospital emergency department: in most countries they must treat you, with or without papers or insurance. For everything else, ask at the nearest public health centre or a pharmacy; many cities also have free clinics run by charities.',
+ 'social': 'If there is no office near you, the town hall or council can tell you which social services office covers your address. Day centres and charities can also help with papers and benefits.'},
+'es': {
+ 'hygiene': 'Muchas duchas gratis están dentro de centros de día para personas sin hogar y de algunos albergues, aunque el mapa no las muestre. Las piscinas y polideportivos municipales suelen tener ducha por poco dinero, y algunas playas tienen duchas gratis. En servicios sociales te dicen adónde ir.',
+ 'shelter': 'Las plazas se llenan pronto: llama antes de ir. En casi todos los países la plaza en un albergue la dan los servicios sociales o el teléfono de emergencia social, y en invierno muchas ciudades abren plazas extra cuando hace mucho frío. Si esta noche estás en peligro, llama al número de emergencias de arriba.',
+ 'food': 'Los bancos de alimentos suelen pedir derivación de servicios sociales, pero los comedores sociales, los centros de día y las parroquias suelen dar comida caliente sin papeles. Pregunta en servicios sociales o en un centro de día dónde comer hoy.',
+ 'health': 'En una urgencia, ve a las urgencias de un hospital: en la mayoría de los países tienen que atenderte, con o sin papeles o seguro. Para lo demás, pregunta en el centro de salud público más cercano o en una farmacia; en muchas ciudades hay además consultas gratuitas de ONG.',
+ 'social': 'Si no hay una oficina cerca, en el ayuntamiento te dicen qué centro de servicios sociales te corresponde según donde vivas o duermas. Los centros de día y las ONG también ayudan con papeles y ayudas.'},
+'fr': {
+ 'hygiene': 'Beaucoup de douches gratuites se trouvent dans les accueils de jour pour personnes sans abri et dans certains centres d’hébergement, même si la carte ne les montre pas. Les piscines et gymnases municipaux ont souvent des douches pour un petit prix, et certaines plages ont des douches gratuites. Les services sociaux peuvent te dire où aller.',
+ 'shelter': 'Les places partent vite : appelle avant d’y aller. Dans la plupart des pays, une place en hébergement est donnée par les services sociaux ou un numéro d’urgence sociale (le 115 en France), et en hiver beaucoup de villes ouvrent des places en plus quand il fait très froid. Si tu es en danger cette nuit, appelle le numéro d’urgence ci-dessus.',
+ 'food': 'Les banques alimentaires demandent souvent une orientation des services sociaux, mais les restos solidaires, les accueils de jour et les lieux de culte servent souvent un repas chaud sans papiers. Demande aux services sociaux ou à un accueil de jour où manger aujourd’hui.',
+ 'health': 'En cas d’urgence, va aux urgences d’un hôpital : dans la plupart des pays, elles doivent te soigner, avec ou sans papiers ni assurance. Pour le reste, demande au centre de santé public le plus proche ou dans une pharmacie ; beaucoup de villes ont aussi des consultations gratuites d’associations.',
+ 'social': 'S’il n’y a pas de bureau près de toi, la mairie peut te dire quel service social s’occupe de ton adresse. Les accueils de jour et les associations aident aussi pour les papiers et les aides.'},
+'pt': {
+ 'hygiene': 'Muitos banhos gratuitos ficam em centros de dia para pessoas em situação de rua e em alguns abrigos, mesmo que o mapa não os mostre. Piscinas e centros desportivos municipais costumam ter chuveiro por pouco dinheiro, e algumas praias têm chuveiros grátis. A assistência social pode indicar onde ir.',
+ 'shelter': 'As vagas acabam cedo: ligue antes de ir. Na maioria dos países, a vaga num abrigo é dada pela assistência social ou por uma linha de emergência social, e no inverno muitas cidades abrem vagas extra quando faz muito frio. Se estiver em perigo esta noite, ligue para o número de emergência acima.',
+ 'food': 'Os bancos alimentares costumam pedir encaminhamento da assistência social, mas restaurantes populares, centros de dia e igrejas costumam dar uma refeição quente sem documentos. Pergunte na assistência social ou num centro de dia onde comer hoje.',
+ 'health': 'Numa emergência, vá às urgências de um hospital: na maioria dos países têm de o atender, com ou sem documentos ou seguro. Para o resto, pergunte no centro de saúde público mais próximo ou numa farmácia; muitas cidades têm também consultas gratuitas de ONG.',
+ 'social': 'Se não houver um posto perto, a câmara municipal ou a prefeitura diz qual o serviço de assistência social da sua zona. Centros de dia e ONG também ajudam com documentos e apoios.'},
+'ru': {
+ 'hygiene': 'Бесплатный душ часто есть в дневных центрах для бездомных и в некоторых ночлежках, даже если на карте его не видно. В городских бассейнах и спортивных центрах обычно можно помыться за небольшую плату. Соцслужба подскажет, куда пойти.',
+ 'shelter': 'Места быстро заканчиваются — позвоните заранее. Почти везде место в приюте даёт соцслужба или социальная горячая линия, а зимой многие города в сильные морозы открывают дополнительные места. Если вам сегодня ночью угрожает опасность, звоните по номеру экстренной помощи выше.',
+ 'food': 'Продуктовые банки часто просят направление от соцслужбы, но благотворительные столовые, дневные центры и храмы обычно кормят горячей едой без документов. Спросите в соцслужбе или дневном центре, где поесть сегодня.',
+ 'health': 'В экстренном случае идите в приёмное отделение больницы: в большинстве стран там обязаны помочь, с документами или без, со страховкой или без. В остальных случаях спросите в ближайшей государственной поликлинике или аптеке; во многих городах есть бесплатные приёмы благотворительных организаций.',
+ 'social': 'Если рядом нет отделения, в администрации города подскажут, какая соцслужба отвечает за ваш адрес. Дневные центры и благотворительные организации тоже помогают с документами и пособиями.'},
+'uk': {
+ 'hygiene': 'Безкоштовний душ часто є в денних центрах для безхатніх людей і в деяких нічліжках, навіть якщо на мапі його не видно. У міських басейнах і спортивних центрах зазвичай можна помитися за невелику плату. Соціальна служба підкаже, куди піти.',
+ 'shelter': 'Місця швидко закінчуються — зателефонуйте заздалегідь. Майже скрізь місце в притулку дає соціальна служба або соціальна гаряча лінія, а взимку багато міст у сильні морози відкривають додаткові місця. Якщо вам сьогодні вночі загрожує небезпека, телефонуйте на номер екстреної допомоги вище.',
+ 'food': 'Продуктові банки часто просять направлення від соціальної служби, але благодійні їдальні, денні центри та храми зазвичай дають гарячу їжу без документів. Запитайте в соціальній службі чи денному центрі, де поїсти сьогодні.',
+ 'health': 'У невідкладному випадку йдіть до приймального відділення лікарні: у більшості країн там зобов’язані допомогти, з документами чи без, зі страховкою чи без. В інших випадках запитайте в найближчій державній поліклініці чи аптеці; у багатьох містах є безкоштовні прийоми благодійних організацій.',
+ 'social': 'Якщо поруч немає відділення, у міській раді підкажуть, яка соціальна служба відповідає за вашу адресу. Денні центри й благодійні організації теж допомагають із документами та виплатами.'},
+'ar': {
+ 'hygiene': 'كثير من الدشّات المجانية موجودة داخل المراكز النهارية للأشخاص بلا مأوى وفي بعض دور الإيواء، حتى لو لم تظهر على الخريطة. وفي المسابح والمراكز الرياضية البلدية غالبًا دشّات مقابل مبلغ بسيط. يمكن للخدمات الاجتماعية أن تدلّك إلى أين تذهب.',
+ 'shelter': 'تمتلئ الأماكن بسرعة، فاتصل قبل أن تذهب. في معظم البلدان تتولّى الخدمات الاجتماعية أو خط الطوارئ الاجتماعية توفير مكان في دار إيواء، وفي الشتاء تفتح مدن كثيرة أماكن إضافية عند البرد الشديد. إذا كنت في خطر الليلة، فاتصل برقم الطوارئ أعلاه.',
+ 'food': 'غالبًا ما تطلب بنوك الطعام إحالة من الخدمات الاجتماعية، لكن المطاعم الخيرية والمراكز النهارية ودور العبادة تقدّم عادةً وجبة ساخنة دون أوراق. اسأل الخدمات الاجتماعية أو مركزًا نهاريًا أين تأكل اليوم.',
+ 'health': 'في حالة الطوارئ اذهب إلى قسم الطوارئ في المستشفى: في معظم البلدان عليهم أن يعالجوك، بأوراق أو بدونها، بتأمين أو بدونه. ولغير ذلك اسأل في أقرب مركز صحي عام أو صيدلية؛ وفي مدن كثيرة عيادات مجانية تديرها جمعيات خيرية.',
+ 'social': 'إذا لم يكن هناك مكتب قريب، فالبلدية تخبرك أيّ مكتب للخدمات الاجتماعية مسؤول عن عنوانك. وتساعد المراكز النهارية والجمعيات الخيرية أيضًا في الأوراق والمساعدات.'},
+}
