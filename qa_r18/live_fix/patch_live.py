@@ -647,7 +647,11 @@ def fix_t_file(f, s):
             s2 = re.sub(r'(<title>)([^<]*)(</title>)', lambda m: m.group(1) + (m.group(2) if '(' in m.group(2) else wsub(disp, '%s (%s)' % (disp, H.escape(country)), m.group(2))) + m.group(3), s, count=1)
             if s2 != s:
                 bump('m2 titles with country'); s = s2
-        if 'hreflang' not in s:
+        # R44: la version de texto tiene canonical a /c/<ciudad>; un hreflang hacia la propia /t/ (no canonica) contradice al canonical: fuera
+        s2 = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="https://supportnear\.com/t/[^"]*">', '', s)
+        if s2 != s:
+            bump('m10b t/ sin hreflang'); s = s2
+        if '"Text version"' not in s:
             url = SITE + '/t/' + sl
             title = H.unescape(re.search(r'<title>([^<]*)</title>', s).group(1))
             desc = H.unescape((re.search(r'<meta name="description" content="([^"]*)"', s) or re.search('()', '')).group(1))
@@ -658,10 +662,9 @@ def fix_t_file(f, s):
                       {"@type": "ListItem", "position": 1, "name": "SupportNear", "item": SITE + "/"},
                       {"@type": "ListItem", "position": 2, "name": "Text version", "item": SITE + "/t/"},
                       {"@type": "ListItem", "position": 3, "name": disp, "item": url}]}]
-            extra = ('<link rel="alternate" hreflang="%s" href="%s"><link rel="alternate" hreflang="x-default" href="%s">'
-                     '<script type="application/ld+json">%s</script>') % (lang, url, url, json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))
+            extra = '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')
             s = s.replace('<meta name="description"', extra + '<meta name="description"', 1)
-            bump('m10 t/ hreflang + JSON-LD')
+            bump('m10 t/ JSON-LD')
         s = add_cc(s, e['cc'])
     s = fix_counts(s, lang, f)
     s = drop_blocked(s)
