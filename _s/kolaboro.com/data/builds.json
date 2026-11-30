@@ -11,8 +11,19 @@
   "The worker source repository is private, so only people with access can rebuild and compare this bundle. The verifiers, scoring rules and transparency index are public at https://github.com/calory89/kolaboro-open (MIT).",
   "Cloudflare Pages bundles the worker itself when it deploys, with its own tool versions. This hash is of our pinned bundle of the same source, not of the bytes running at the edge, which Cloudflare does not let anyone download."
  ],
- "updated": "2026-11-23T14:55:56Z",
+ "updated": "2026-11-30T15:44:00Z",
  "builds": [
+  {
+   "worker_tree": "177a35e711a94efcb7b6c55aa143018347ba5661",
+   "first_commit": "f7468cfd6396bb0f408569e69b79c47c6b3c6622",
+   "commit_time": "2026-11-27T13:35:38Z",
+   "built_at": "2026-11-30T15:44:00Z",
+   "sha256": "d291fcc15abd20fe7839d0e257d0c781587d0c5f6662d9011be036feb080e655",
+   "bytes": 27291808,
+   "reproduced": true,
+   "node": "v22.23.5",
+   "run_id": "46453642368"
+  },
   {
    "worker_tree": "efc0454cf7bfa04ad66ab8a26e78f4c1159b6703",
    "first_commit": "b0f9ba32c0c747f35f2b9b4a6dc9c1c98dc94107",
