@@ -305,4 +305,40 @@ for sub in ('c', 's', 't', 'country', 'fa'):
             out.append(x)
         s2 = ''.join(out)
         if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r45 persa formal')
+# R46: títulos repetidos. (1) Fichas /s/ con el mismo nombre, tipo y ciudad (dos sitios distintos): se añade la calle al título.
+# (2) Páginas de país con el mismo título que su capital (Djibouti, Panamá, Argel/Argelia, Túnez): «— todo el país».
+SD = os.path.join(D, 's')
+if os.path.isdir(SD):
+    _TT = {}
+    for f in os.listdir(SD):
+        if not f.endswith('.html'): continue
+        s = io.open(os.path.join(SD, f), encoding='utf-8', newline='').read()
+        m = re.search(r'<title>([^<]*) · SupportNear</title>', s)
+        if m: _TT.setdefault(m.group(1), []).append((f, s))
+    for t, grp in _TT.items():
+        if len(grp) < 2: continue
+        new = {}
+        for f, s in grp:
+            ad = re.search(r'<dt>[^<]*</dt><dd>([^<]*)</dd>', s)
+            a = H.unescape(ad.group(1)).split(',')[0].strip() if ad else ''
+            if not a or not re.search(r'\d', a) or len(a) > 48: new = None; break
+            new[f] = a
+        if not new or len(set(new.values())) != len(new): continue
+        for f, s in grp:
+            nm, rest = t.split(' — ', 1) if ' — ' in t else (t, '')
+            if not rest: continue
+            t2 = '%s (%s) — %s' % (nm, H.escape(new[f], quote=False), rest)
+            s2 = s.replace('<title>%s · SupportNear</title>' % t, '<title>%s · SupportNear</title>' % t2, 1)
+            s2 = s2.replace('<meta property="og:title" content="%s">' % t, '<meta property="og:title" content="%s">' % H.escape(H.unescape(t2)), 1)
+            if s2 != s: io.open(os.path.join(SD, f), 'w', encoding='utf-8', newline='').write(s2); bump('r46 titulo ficha repetido')
+_CTRY = {'djibouti': ('Aide gratuite à Djibouti', 'Aide gratuite à Djibouti — tout le pays'),
+         'panama': ('Ayuda gratis en Panamá', 'Ayuda gratis en Panamá — todo el país'),
+         'algeria': ('مساعدة مجانية في الجزائر', 'مساعدة مجانية في الجزائر — كل البلد'),
+         'tunisia': ('مساعدة مجانية في تونس', 'مساعدة مجانية في تونس — كل البلد')}
+for k, (a, b) in _CTRY.items():
+    p = os.path.join(D, 'country', k + '.html')
+    if not os.path.exists(p): continue
+    s = io.open(p, encoding='utf-8', newline='').read()
+    s2 = s.replace('<title>%s · SupportNear</title>' % a, '<title>%s · SupportNear</title>' % b).replace('<meta property="og:title" content="%s">' % a, '<meta property="og:title" content="%s">' % b)
+    if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r46 titulo pais = capital')
 print('persist', cnt)
