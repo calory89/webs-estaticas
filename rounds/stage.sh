@@ -13,3 +13,4 @@ cd /home/claude/sn/src/qa_r18/live_fix && python3 patch_live.py $ST | grep "file
 python3 /home/claude/sn/rounds/persist.py $D
 python3 patch_live.py $ST | grep "files changed"
 python3 /home/claude/sn/src/tools/finish_sw.py $D
+python3 /home/claude/sn/rounds/lastmod.py $D

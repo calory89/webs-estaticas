@@ -365,3 +365,9 @@ Textos sin espacios de 34+ caracteres (nombres compuestos, URLs, listas de telé
 reciben `overflow-wrap:anywhere`; las listas de teléfonos «…;+…» llevan espacio tras «;» (385 páginas; regla en
 `persist.py`, sustituye a la de R32). Mini-markdown del blog: los bloques HTML de varias líneas (pre, div, form, table…) se
 copian enteros (la causa del fallo de R29). Contraste del gris `--ink-3`: 4,52 en claro y 6,09 en oscuro, pasa AA.
+
+**R35:** Search Console (30-nov): los 6 sitemaps descargados sin errores (8.839 URL); guías «descubiertas, sin indexar»;
+/c/madrid aún «desconocida»; las URL viejas `.html` dan 308 a la limpia (bien). Para que Google sepa qué ha cambiado:
+`rounds/lastmod.py` (al final de `stage.sh`) mantiene `rounds/lastmod.json` (URL → fecha de su último cambio publicado,
+reconstruido con los manifiestos de R27-R34) y pone esas fechas en los `<lastmod>` de los sitemaps y del índice.
+JSON-LD revisado en todo el sitio: 10.124 bloques, 0 errores.

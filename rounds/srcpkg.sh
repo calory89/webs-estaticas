@@ -1,7 +1,7 @@
 #!/bin/bash
 # uso: srcpkg.sh N "nota DEPLOY" -> rounds/srcN/{src_rN.tgz, apply_src_rN.py}
 N=$1; T=/tmp/claude-0/srcpush_r$N; rm -rf $T; mkdir -p $T/blog $T/rounds $T/qa_r18/live_fix
-cp /home/claude/sn/blog/*.py $T/blog/; cp /home/claude/sn/rounds/*.py /home/claude/sn/rounds/*.sh $T/rounds/
+cp /home/claude/sn/blog/*.py $T/blog/; cp /home/claude/sn/rounds/*.py /home/claude/sn/rounds/*.sh /home/claude/sn/rounds/lastmod.json $T/rounds/
 cp /home/claude/sn/src/qa_r18/live_fix/patch_live.py $T/qa_r18/live_fix/; cp /home/claude/sn/src/DEPLOY.md /home/claude/sn/src/index.template.html $T/
 O=/home/claude/sn/rounds/src$N; rm -rf $O; mkdir -p $O; (cd $T && tar czf $O/src_r$N.tgz .)
 SHA=$(sha256sum $O/src_r$N.tgz | cut -d' ' -f1)
