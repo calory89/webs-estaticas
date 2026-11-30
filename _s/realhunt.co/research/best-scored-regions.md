@@ -11,7 +11,7 @@ Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Region | Country | Homes | Median score | Best score | Median price | Median €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
 | South Jutland | Denmark | 19 | 90 | 95 | €106,500 | €697 |
-| North Jutland | Denmark | 79 | 89 | 98 | €100,400 | €692 |
+| North Jutland | Denmark | 80 | 89 | 98 | €100,400 | €692 |
 | West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
 | Funen | Denmark | 15 | 89 | 94 | €93,200 | €766 |
 | Valencia | Spain | 6 | 89 | 91 | €145,000 | €1,225 |
@@ -72,7 +72,7 @@ Updated 30 November 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,267 chosen listings (44% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,268 chosen listings (44% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

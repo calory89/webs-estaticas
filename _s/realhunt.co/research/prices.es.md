@@ -1,8 +1,8 @@
 # Precio de salida mediano de una casa barata, por país (2026)
 
-Entre los 16 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Japón (340 €/m²), Bulgaria (690 €/m²) y Dinamarca (723 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Japón (49.680 €) y Alemania (55.000 €).
+Entre los 16 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Japón (340 €/m²), Bulgaria (690 €/m²) y Dinamarca (719 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Japón (49.680 €) y Alemania (55.000 €).
 
-Medianas de 1.267 anuncios en 30 países, revisados uno a uno por una persona, a 30 de noviembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 1.268 anuncios en 30 países, revisados uno a uno por una persona, a 30 de noviembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
 Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
@@ -16,7 +16,7 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Finlandia (muestra pequeña) | 9 | 59.000 € | 516 € | 9 | 120 m² | 44.900 € | 134.000 € | 7 | 91 |
 | Rumanía (muestra pequeña) | 7 | 89.000 € | 539 € | 7 | 165 m² | 48.000 € | 164.900 € | 5 | 93 |
 | Bulgaria | 11 | 66.000 € | 690 € | 11 | 99 m² | 45.000 € | 160.000 € | 6 | 91 |
-| Dinamarca | 226 | 99.900 € | 723 € | 224 | 144 m² | 35.400 € | 160.000 € | 23 | 89 |
+| Dinamarca | 227 | 99.900 € | 719 € | 225 | 143 m² | 26.700 € | 160.000 € | 23 | 89 |
 | Suecia | 37 | 72.000 € | 800 € | 21 | 108 m² | 22.000 € | 178.900 € | 23 | 84 |
 | Turquía (muestra pequeña) | 4 | 179.000 € | 881 € | 4 | 210 m² | 160.000 € | 185.000 € | 1 | 90 |
 | Canadá | 19 | 99.323 € | 930 € | 19 | 124 m² | 54.029 € | 190.700 € | 7 | 87 |
@@ -43,7 +43,7 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.267 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.268 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 - Los países con menos de 10 casas aparecen marcados como muestra pequeña; con menos de 3 no se publican.

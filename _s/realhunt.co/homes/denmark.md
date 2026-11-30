@@ -1,4 +1,4 @@
-Title: Houses for sale in Denmark (226, from €35,400) · RealHunt
+Title: Houses for sale in Denmark (227, from €26,700) · RealHunt
 URL: https://realhunt.co/homes/denmark
 Updated: 2026-11-30
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,34 +7,34 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 30 November 2026. Jump to the homes
 
-226 homes from €35,400 median €99,900
+227 homes from €26,700 median €99,900
 
 ### Three picks from this list
 
 - [Best score€79,800198 m² family villa near the Limfjord for under €80kRanum, North Jutland198 m² · 5 bed · €403/m² · 56 days on RealHunt](https://realhunt.co/deal/dk-ranum-79k-6d9fbd)
-- [Cheapest€35,400Thatched cottage from 1800 in open countrysideBønderby, Sønderjylland68 days on RealHunt](https://realhunt.co/deal/Dc4LcqwjPZX)
+- [CheapestNew€26,7004-bedroom country house to renovate with outbuildings near Thorup Strand, North JutlandVester Thorup, North Jutland123 m² · 4 bed · €217/m² · Added today](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k)
 - [Most space for the moneyNew€77,000Renovated 4-bedroom house with cellar in Vestervig, North JutlandVestervig, North Jutland262 m² · 4 bed · €294/m² · Added today](https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k)
 
-RealHunt lists 226 houses for sale in Denmark today, priced from €35,400 to €160,000. The cheapest costs €35,400: [Thatched cottage from 1800 in open countryside](https://realhunt.co/deal/Dc4LcqwjPZX), in Bønderby. The median price is €99,900 (€723/m²), against €110,000 (€1,000/m²) for the 1267 homes on RealHunt in 30 countries.
+RealHunt lists 227 houses for sale in Denmark today, priced from €26,700 to €160,000. The cheapest costs €26,700: [4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k), in Vester Thorup (123 m², 4 bedrooms). The median price is €99,900 (€719/m²), against €110,000 (€1,000/m²) for the 1268 homes on RealHunt in 30 countries.
 Can you buy here? Read this first
 Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there.
 
 [Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Denmark
 
 Homes
-226
+227
 
 From
-[€35,400](https://realhunt.co/deal/Dc4LcqwjPZX)
+[€26,700](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k)
 
 Median price
 €99,900
 
 Median per m²
-€723/m²
+€719/m²
 
 Median size
-144 m²
+143 m²
 
 Top score
 98
@@ -49,16 +49,16 @@ Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 226, by score
+### The 30 best of 227, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/denmark/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Denmark)
 
 - [Score 98€79,800198 m² family villa near the Limfjord for under €80kRanum, North Jutland198 m² · 5 bed · €403/m² · 56 days on RealHuntA well-kept 1973 villa with 198 m² and five bedrooms on a quiet street in Ranum, near the Limfjord and Vilsted Lake.](https://realhunt.co/deal/dk-ranum-79k-6d9fbd)
 - [Score 96New€66,300Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West JutlandHåsum, West Jutland155 m² · 3 bed · €428/m² · Added todayBuilt in 1900 and modernised over time, this house on the edge of the village of Håsum has underfloor heating on the ground floor from around…](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k)
 - [Score 96New€73,000Well-maintained 6-bedroom house with terrace and garden in Skibbild, West JutlandSkibbild, West Jutland169 m² · 6 bed · €432/m² · Added todayBuilt in 1949, this well-maintained villa has 169 square metres of living space on an 801 square metre plot.](https://realhunt.co/deal/dk-skibbild-south-terrace-villa-73k)
+- [Score 95New€52,900Well-maintained 3-bedroom house with terrace and garage in Jestrup, West JutlandJestrup, West Jutland124 m² · 3 bed · €427/m² · Added todayThis well-maintained villa from 1902 has a garden laid out like a park and a large south-facing tiled terrace.](https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k)
 - [Score 95New€79,700Renovated 4-bedroom house with garden and terrace in Ølgod, South JutlandØlgod, South Jutland165 m² · 4 bed · €483/m² · Added todayThe house has been renovated on an ongoing basis and is presented as move-in ready, built in 1928 with energy label D.](https://realhunt.co/deal/dk-olgod-renovated-townhouse-garden-80k)
 - [Score 95New€66,300Well-maintained 5-bedroom house with views and garage in Nørre Nissum, West JutlandNørre Nissum, West Jutland185 m² · 5 bed · €358/m² · Added todayThis well-maintained villa from 1974 has a classic red brick facade and a large roof.](https://realhunt.co/deal/dk-norre-nissum-villa-views-garage-66k)
-- [Score 95New€52,900Well-maintained 3-bedroom house with terrace and garage in Jestrup, West JutlandJestrup, West Jutland124 m² · 3 bed · €427/m² · Added todayThis well-maintained villa from 1902 has a garden laid out like a park and a large south-facing tiled terrace.](https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k)
 - [Score 94New€57,000Move-in ready 3-bedroom house with views and garage in Oksbøl, South JutlandOksbøl, South Jutland118 m² · 3 bed · €483/m² · Added todayThis 1957 villa is move-in ready and has been improved over time, with most windows and doors replaced between 2009 and 2012.](https://realhunt.co/deal/dk-oksbol-move-in-villa-field-views-57k)
 - [Score 94New€66,300Modernised 4-bedroom house with garden and outbuildings in Lem, West JutlandLem, West Jutland132 m² · 4 bed · €502/m² · Added todayBuilt in 1870 and modernised in 2000, when the loft was raised and the first floor was made usable, this well-kept home is presented as move-in ready.](https://realhunt.co/deal/dk-lem-modernised-villa-garden-66k)
 - [Score 94New€87,100Move-in ready 3-bedroom house with garden and cellar in Kvissel, North JutlandKvissel, North Jutland230 m² · 3 bed · €379/m² · Added todayThis spacious brick villa was built in 1932 and offers 230 m2 of living space on a 555 m2 plot.](https://realhunt.co/deal/dk-kvissel-ready-villa-garden-cellar-87k)
@@ -84,13 +84,14 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 93New€79,700Well-maintained 3-bedroom house with outbuildings in Bedsted Thy, North JutlandBedsted Thy, North Jutland190 m² · 3 bed · €419/m² · Added todayThis villa was built in 1973 and has an energy label C.](https://realhunt.co/deal/dk-bedsted-thy-family-villa-outbuildings-80k)
 - [Score 93New€100,400Modernised 4-bedroom house with terrace and garden in Vrensted, North JutlandVrensted, North Jutland210 m² · 4 bed · €478/m² · Added todaySingle-storey villa built in 1959 and modernised over the years.](https://realhunt.co/deal/dk-vrensted-modernised-house-garden-100k)
 
-Showing the 30 best-scored of 226 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 227 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 226
+### Compare the 30 cheapest of 227
 
-Median price per m² of this list: €723/m².
+Median price per m² of this list: €719/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
+[4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k) | Vester Thorup, North Jutland | €26,700 | 123 m² | €217/m² | 4 | 91 | 30 Nov 2026
 [Thatched cottage from 1800 in open countryside](https://realhunt.co/deal/Dc4LcqwjPZX) | Bønderby, Sønderjylland | €35,400 | · | · | · | 91 | 23 Sep 2026
 [Well-maintained 3-bedroom house with terrace and garage in Jestrup, West Jutland](https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k) | Jestrup, West Jutland | €52,900 | 124 m² | €427/m² | 3 | 95 | 30 Nov 2026
 [Well-maintained 2-bedroom house with garden and garage in Ramsing, West Jutland](https://realhunt.co/deal/dk-ramsing-renovated-house-garden-garage-53k) | Ramsing, West Jutland | €52,900 | 105 m² | €504/m² | 2 | 93 | 30 Nov 2026
@@ -120,23 +121,22 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Well-kept 3-bedroom house with garage and views in Redsted, North Jutland](https://realhunt.co/deal/dk-redsted-single-storey-villa-garage-80k) | Redsted, North Jutland | €79,700 | 160 m² | €498/m² | 3 | 93 | 30 Nov 2026
 [Move-in ready 5-bedroom house with garden in Skjellerup, North Jutland](https://realhunt.co/deal/dk-skjellerup-move-in-ready-house-garden-80k) | Skjellerup, North Jutland | €79,700 | 143 m² | €557/m² | 5 | 92 | 30 Nov 2026
 [Renovated 2-bedroom house with new windows and insulated loft in Tuen, North Jutland](https://realhunt.co/deal/dk-tuen-renovated-villa-nature-80k) | Tuen, North Jutland | €79,700 | 128 m² | €623/m² | 2 | 89 | 30 Nov 2026
-[Red cottage with underfloor heating and a heat pump on Funen](https://realhunt.co/deal/dk-brenderup-79k-f64a6f) | Brenderup, Funen | €79,800 | 101 m² | €790/m² | 2 | 90 | 5 Oct 2026
 
-### The 226 homes in numbers
+### The 227 homes in numbers
 
-- Size: half of them have 144 m² or more. The largest has 308 m²: [Renovated 6-bedroom house with fjord views and garage in Heltborg, North Jutland](https://realhunt.co/deal/dk-heltborg-renovated-house-garage-116k).
-- Bedrooms: 3 with 1 bedroom, 25 with 2, 81 with 3, 115 with 4 or more; 2 listings do not say.
-- Type: 225 houses.
-- Setting: 16 by the sea, 184 in villages, 6 in towns.
-- Where: North Jutland (79), West Jutland (61), East Jutland (19), South Jutland (19), Funen (15), West and South Zealand (10).
+- Size: half of them have 143 m² or more. The largest has 308 m²: [Renovated 6-bedroom house with fjord views and garage in Heltborg, North Jutland](https://realhunt.co/deal/dk-heltborg-renovated-house-garage-116k).
+- Bedrooms: 3 with 1 bedroom, 25 with 2, 81 with 3, 116 with 4 or more; 2 listings do not say.
+- Type: 226 houses.
+- Setting: 16 by the sea, 185 in villages, 6 in towns.
+- Where: North Jutland (80), West Jutland (61), East Jutland (19), South Jutland (19), Funen (15), West and South Zealand (10).
 - Lowest median price: Falster, €83,800 across 3 homes. Highest: East Jutland, €119,900 across 19.
 - Extras named in the listings: 122 with a garden, 80 with a terrace, 91 with a garage, 2 with a pool, 11 with a fireplace, 2 with a sauna.
 - Scores: 82 to 98 out of 98. The best rated: [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd).
-- Newest, added 30 November 2026: [Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k). 181 of these homes were added in the last 30 days.
+- Newest, added 30 November 2026: [Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k). 182 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €35,400 to €93,100, 75 homes with a median of 132 m², most often 3 bedrooms; from €93,100 to €106,500, 76 homes with a median of 132 m², most often 3 bedrooms; from €106,500 to €160,000, 75 homes with a median of 159 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €26,700 to €93,100, 76 homes with a median of 132 m², most often 3 bedrooms; from €93,100 to €106,500, 75 homes with a median of 132 m², most often 3 bedrooms; from €106,500 to €160,000, 76 homes with a median of 159 m², most often 3 bedrooms.
 
 ### Median price by region in Denmark
 
@@ -158,7 +158,7 @@ Stevns | 1 | €93,200
 Thy | 2 | €93,600
 the Skælskør area | 2 | €99,900
 the Slagelse area | 1 | €99,900
-[North Jutland](https://realhunt.co/homes/denmark/north-jutland) | 79 | €100,400
+[North Jutland](https://realhunt.co/homes/denmark/north-jutland) | 80 | €100,400
 [West Jutland](https://realhunt.co/homes/denmark/west-jutland) | 61 | €105,200
 [South Jutland](https://realhunt.co/homes/denmark/south-jutland) | 19 | €106,500
 [West and South Zealand](https://realhunt.co/homes/denmark/west-and-south-zealand) | 10 | €113,200
@@ -185,22 +185,22 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 2 of the 226 listings give no floor area, so their price per m² cannot be compared.
-- 2 of 226 sit where our rough flood check reads medium or high. Each home page links the official flood map.
-- 3 of 226 are close to a motorway, a railway or an airport (high on our noise check).
-- 2 of 226 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- 1 of 226 shows an approximate map position: the listing names the town, not the street.
+- 2 of the 227 listings give no floor area, so their price per m² cannot be compared.
+- 2 of 227 sit where our rough flood check reads medium or high. Each home page links the official flood map.
+- 3 of 227 are close to a motorway, a railway or an airport (high on our noise check).
+- 2 of 227 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 1 of 227 shows an approximate map position: the listing names the town, not the street.
 - As a group these homes score lowest on price (51/100 on average) and highest on buying costs (92/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Denmark cost?
 
-Asking prices run from €35,400 to €160,000 across 226 homes. The median is €99,900, or €723/m².
+Asking prices run from €26,700 to €160,000 across 227 homes. The median is €99,900, or €719/m².
 
 #### What is the cheapest house for sale in Denmark?
 
-Thatched cottage from 1800 in open countryside in Bønderby, listed at €35,400. Its RealHunt score is 91.
+4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland in Vester Thorup, listed at €26,700, 123 m², 4 bedrooms. Its RealHunt score is 91.
 
 #### Can foreigners buy a house in Denmark?
 
@@ -216,33 +216,33 @@ Among regions with at least 3 homes on RealHunt, Falster has the lowest median p
 
 ### More searches in Denmark
 
-By budget [Under €60,000 9](https://realhunt.co/homes/denmark/under-60000) [Under €80,000 33](https://realhunt.co/homes/denmark/under-80000) [Under €100,000 114](https://realhunt.co/homes/denmark/under-100000) [Under €150,000 225](https://realhunt.co/homes/denmark/under-150000)
+By budget [Under €60,000 10](https://realhunt.co/homes/denmark/under-60000) [Under €80,000 34](https://realhunt.co/homes/denmark/under-80000) [Under €100,000 115](https://realhunt.co/homes/denmark/under-100000) [Under €150,000 226](https://realhunt.co/homes/denmark/under-150000)
 
-By setting [By the sea 16](https://realhunt.co/homes/denmark/by-the-sea) [Village houses 184](https://realhunt.co/homes/denmark/village-houses) [In town 6](https://realhunt.co/homes/denmark/in-town)
+By setting [By the sea 16](https://realhunt.co/homes/denmark/by-the-sea) [Village houses 185](https://realhunt.co/homes/denmark/village-houses) [In town 6](https://realhunt.co/homes/denmark/in-town)
 
-By bedrooms [2 bedrooms 25](https://realhunt.co/homes/denmark/2-bedroom) [3 bedrooms 81](https://realhunt.co/homes/denmark/3-bedroom) [4+ bedrooms 115](https://realhunt.co/homes/denmark/4-bedroom)
+By bedrooms [2 bedrooms 25](https://realhunt.co/homes/denmark/2-bedroom) [3 bedrooms 81](https://realhunt.co/homes/denmark/3-bedroom) [4+ bedrooms 116](https://realhunt.co/homes/denmark/4-bedroom)
 
-By region [North Jutland 79](https://realhunt.co/homes/denmark/north-jutland) [West Jutland 61](https://realhunt.co/homes/denmark/west-jutland) [East Jutland 19](https://realhunt.co/homes/denmark/east-jutland) [South Jutland 19](https://realhunt.co/homes/denmark/south-jutland) [Funen 15](https://realhunt.co/homes/denmark/funen) [West and South Zealand 10](https://realhunt.co/homes/denmark/west-and-south-zealand) [Falster 3](https://realhunt.co/homes/denmark/falster) [Mors 3](https://realhunt.co/homes/denmark/mors)
+By region [North Jutland 80](https://realhunt.co/homes/denmark/north-jutland) [West Jutland 61](https://realhunt.co/homes/denmark/west-jutland) [East Jutland 19](https://realhunt.co/homes/denmark/east-jutland) [South Jutland 19](https://realhunt.co/homes/denmark/south-jutland) [Funen 15](https://realhunt.co/homes/denmark/funen) [West and South Zealand 10](https://realhunt.co/homes/denmark/west-and-south-zealand) [Falster 3](https://realhunt.co/homes/denmark/falster) [Mors 3](https://realhunt.co/homes/denmark/mors)
 
-By area [Jutland 187](https://realhunt.co/homes/denmark/jutland) [Lolland and Falster 4](https://realhunt.co/homes/denmark/lolland-falster)
+By area [Jutland 188](https://realhunt.co/homes/denmark/jutland) [Lolland and Falster 4](https://realhunt.co/homes/denmark/lolland-falster)
 
-By feature [With a garden 122](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 80](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 89](https://realhunt.co/cheap-houses/turnkey-in-denmark) [With land 42](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 11](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 91](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 24](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 62](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 28](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 93](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this month 181](https://realhunt.co/cheap-houses/new-this-month-in-denmark) [Single-storey 23](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 27](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 31](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Fibre internet 4](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 172](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark)
+By feature [With a garden 122](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 80](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 89](https://realhunt.co/cheap-houses/turnkey-in-denmark) [With land 42](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 11](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 91](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 24](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 62](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 29](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 94](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this month 182](https://realhunt.co/cheap-houses/new-this-month-in-denmark) [Single-storey 23](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 27](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 31](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Fibre internet 4](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 173](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-denmark) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-denmark) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-denmark)
 
 By feature and budget [With a garden under €100,000 60](https://realhunt.co/cheap-houses/with-garden-under-100000-in-denmark) [Move-in ready under €100,000 49](https://realhunt.co/cheap-houses/turnkey-under-100000-in-denmark)
 
-In pounds and dollars [Under £100,000 173](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark) [Under $100,000 62](https://realhunt.co/cheap-houses/under-100000-dollars-in-denmark)
+In pounds and dollars [Under £100,000 174](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark) [Under $100,000 63](https://realhunt.co/cheap-houses/under-100000-dollars-in-denmark)
 
 Near a city [Near Copenhagen 19](https://realhunt.co/cheap-houses/near-copenhagen) [Near Aarhus 85](https://realhunt.co/cheap-houses/near-aarhus) [Near Gothenburg 5](https://realhunt.co/cheap-houses/near-gothenburg)
 
 Neighbouring countries [Germany 18](https://realhunt.co/homes/germany) [Sweden 37](https://realhunt.co/homes/sweden)
 
-By country [France 307](https://realhunt.co/homes/france) [Spain 170](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [United States 66](https://realhunt.co/homes/united-states) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 28](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 307](https://realhunt.co/homes/france) [Spain 170](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [United States 66](https://realhunt.co/homes/united-states) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 23 of these 226 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 23 of these 227 homes were checked against the original listing in the last 30 days.
 
-These listings come from boligsiden.dk (223), boliga.dk (2), estate.dk (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from boligsiden.dk (224), boliga.dk (2), estate.dk (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Denmark](https://realhunt.co/alerts?country=Denmark)[Filter and sort these homes](https://realhunt.co/?country=Denmark#filters)[See these homes on the map](https://realhunt.co/map?country=Denmark)
 

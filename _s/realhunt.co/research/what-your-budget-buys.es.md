@@ -2,7 +2,7 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Dinamarca (mediana de 132 m²), Suecia (mediana de 108 m²) y Japón (mediana de 106 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 5 países, sobre todo en Italia (32), Japón (16) y Alemania (7).
 
-A partir de 1.267 anuncios revisados por una persona, a 30 de noviembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 1.268 anuncios revisados por una persona, a 30 de noviembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
 Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
@@ -18,10 +18,10 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Alemania | 7 | 41 m² | 976 € | 2 | [Ático soleado con balcón por 40.000 € en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-40k-931045), 40.000 €, nota 87 |
 | Francia | 5 | 120 m² | 431 € | 3 | [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775), 39.950 €, nota 92 |
 | Finlandia | 4 | 120 m² | 516 € | 3 | [Amplia casa independiente de 4 dormitorios con parcela, sauna y garaje en Aavasaksa, Laponia](https://realhunt.co/es/deal/fi-aavasaksa-detached-house-sauna-garage-49k), 49.000 €, nota 92 |
+| Dinamarca | 2 | s. d. | s. d. | 4 | [Casa de campo de 4 dormitorios para reformar con anexos cerca de Thorup Strand, Jutlandia Septentrional](https://realhunt.co/es/deal/dk-vester-thorup-country-house-outbuildings-27k), 26.700 €, nota 91 |
 | España | 2 | s. d. | s. d. | 3 | [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), 39.000 €, nota 92 |
 | Suiza | 2 | s. d. | s. d. | 2 | [Casa modular de 70 m² con bomba de calor, para llevar a tu propio terreno](https://realhunt.co/es/deal/ch-lengnau-30k-26130), 32.300 €, nota 92 |
 | Suecia | 2 | s. d. | s. d. | s. d. | [Villa acogedora con sauna, a 100 m del río](https://realhunt.co/es/deal/DdPBLT2CLlb), 25.960 €, nota 93 |
-| Dinamarca | 1 | s. d. | s. d. | s. d. | [Casita con tejado de paja de 1800 en pleno campo abierto](https://realhunt.co/es/deal/Dc4LcqwjPZX), 35.400 €, nota 91 |
 | Bulgaria | 1 | s. d. | s. d. | 2 | [Casa de 2 dormitorios bien mantenida con jardín y sótano en Novo Selo, Vidin](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k), 45.000 €, nota 90 |
 | Portugal | 1 | s. d. | s. d. | 3 | [Casa de pueblo recién pintada de tres dormitorios junto a los lagos del Sabor](https://realhunt.co/es/deal/pt-mogadouro-48k-19109522), 48.000 €, nota 84 |
 | Polonia | 1 | s. d. | s. d. | s. d. | [Casa adosada bien mantenida con jardín y chimenea en Rumia, Pomerania](https://realhunt.co/es/deal/pl-rumia-well-maintained-house-garden-fireplace-50k), 49.707 €, nota 93 |
@@ -89,7 +89,7 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.267 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.268 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

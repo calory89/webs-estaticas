@@ -1,23 +1,23 @@
 {
- "total": 1416,
+ "total": 1403,
  "max_total": 3200,
  "langs": {
   "de": {
-   "pages": 310,
+   "pages": 307,
    "by_kind": {
     "country": 10,
-    "gfeature": 7,
+    "gfeature": 5,
     "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
-    "gband": 2,
     "combo": 29,
     "region": 38,
     "near": 5,
     "regionBand": 42,
     "area": 14,
+    "gband": 1,
     "beds": 12,
     "town": 4
    },
@@ -32,7 +32,7 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 15,
+    "all countries": 12,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
@@ -49,7 +49,7 @@
    },
    "homes": 1250,
    "homes_with_title": 587,
-   "not_published": 564,
+   "not_published": 567,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -295,17 +295,17 @@
    "sitemap": "sitemap-de.xml"
   },
   "ru": {
-   "pages": 176,
+   "pages": 175,
    "by_kind": {
     "country": 10,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
-    "gband": 2,
     "region": 38,
     "regionBand": 42,
     "area": 14,
+    "gband": 1,
     "beds": 12,
     "town": 4
    },
@@ -323,9 +323,9 @@
     "spain": 34,
     "italy": 26,
     "poland": 4,
-    "all countries": 2,
     "united-states": 10,
     "denmark": 4,
+    "all countries": 1,
     "canada": 10,
     "france": 3,
     "bulgaria": 2,
@@ -335,7 +335,7 @@
    },
    "homes": 1250,
    "homes_with_title": 587,
-   "not_published": 295,
+   "not_published": 296,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -581,21 +581,21 @@
    "sitemap": "sitemap-ru.xml"
   },
   "fr": {
-   "pages": 310,
+   "pages": 307,
    "by_kind": {
     "country": 10,
-    "gfeature": 7,
+    "gfeature": 5,
     "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
-    "gband": 2,
     "combo": 29,
     "region": 38,
     "near": 5,
     "regionBand": 42,
     "area": 14,
+    "gband": 1,
     "beds": 12,
     "town": 4
    },
@@ -610,7 +610,7 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 15,
+    "all countries": 12,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
@@ -627,7 +627,7 @@
    },
    "homes": 1250,
    "homes_with_title": 587,
-   "not_published": 564,
+   "not_published": 567,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -873,21 +873,21 @@
    "sitemap": "sitemap-fr.xml"
   },
   "nl": {
-   "pages": 310,
+   "pages": 307,
    "by_kind": {
     "country": 10,
-    "gfeature": 7,
+    "gfeature": 5,
     "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
-    "gband": 2,
     "combo": 29,
     "region": 38,
     "near": 5,
     "regionBand": 42,
     "area": 14,
+    "gband": 1,
     "beds": 12,
     "town": 4
    },
@@ -902,7 +902,7 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 15,
+    "all countries": 12,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
@@ -919,7 +919,7 @@
    },
    "homes": 1250,
    "homes_with_title": 587,
-   "not_published": 564,
+   "not_published": 567,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -1165,21 +1165,21 @@
    "sitemap": "sitemap-nl.xml"
   },
   "pl": {
-   "pages": 310,
+   "pages": 307,
    "by_kind": {
     "country": 10,
-    "gfeature": 7,
+    "gfeature": 5,
     "feature": 93,
     "ptype": 7,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
-    "gband": 2,
     "combo": 29,
     "region": 38,
     "near": 5,
     "regionBand": 42,
     "area": 14,
+    "gband": 1,
     "beds": 12,
     "town": 4
    },
@@ -1194,7 +1194,7 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 15,
+    "all countries": 12,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
@@ -1211,7 +1211,7 @@
    },
    "homes": 1250,
    "homes_with_title": 587,
-   "not_published": 564,
+   "not_published": 567,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -1458,8 +1458,8 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 310,
-  "spanish_pages_linked": 310
+  "english_pages_linked": 307,
+  "spanish_pages_linked": 307
  },
  "home_pages_linked": 270,
  "failures": []

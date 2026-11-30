@@ -1,6 +1,6 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 30 de noviembre de 2026, RealHunt publica 226 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 226 casas es de 99.900 € (723 € por m², calculado con las 224 casas de superficie conocida); la más barata cuesta 35.400 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 30 de noviembre de 2026, RealHunt publica 227 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 227 casas es de 99.900 € (719 € por m², calculado con las 225 casas de superficie conocida); la más barata cuesta 26.700 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 30 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 226 |
+| Casas en RealHunt | 227 |
 | Precio de salida mediano | 99.900 € |
-| Precio mediano por m² | 723 € (224 casas de superficie conocida) |
-| Superficie mediana | 144 m² |
-| La más barata y la más cara | 35.400 € · 160.000 € |
+| Precio mediano por m² | 719 € (225 casas de superficie conocida) |
+| Superficie mediana | 143 m² |
+| La más barata y la más cara | 26.700 € · 160.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 89 |
 | Impuestos y gastos de compra | 1,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Departamento de Asuntos Civiles (Civilstyrelsen); los ciudadanos de la UE/EEE que viven y están registrados en Dinamarca pueden comprar una vivienda permanente sin permiso firmando una declaración ante el Tribunal de Registro de Tierras. Las casas de vacaciones (sommerhuse) necesitan permiso, que solo se concede a personas con vínculos particularmente fuertes con Dinamarca, como muchos años de vacaciones allí. |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 226 casas, de mejor a peor nota
+## Las 227 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -444,6 +444,14 @@ https://realhunt.co/es/deal/dk-froslev-villa-garden-terrace-100k
 La casa, construida en 1925, ha sido renovada de forma continua y está muy bien cuidada, y cuenta con calefacción de distrito y certificado energético B. Está situada en una zona elevada con vistas al fiordo hacia el este y tiene una parcela de 1791 m2 con césped, senderos de jardín y varias terrazas, algunas cubiertas y todas resguardadas del viento. La vivienda tiene seis dormitorios, dos baños, un amplio comedor, una acogedora sala de estar, una cocina renovada, además de una antigua tienda que hoy es sala de estar, un taller y un sótano. El baño del primer piso tiene bañera de hidromasaje y sauna, y un amplio garaje triple incluye una sala de aficiones. Hay una parada de autobús justo en la puerta, y Hurup Thy, a unos 2 km, cuenta con tiendas, estación de tren, piscina con zona de bienestar, restaurantes y campo de golf. Precio 865.000 DKK (unos €115.900), unos €376/m².
 
 https://realhunt.co/es/deal/dk-heltborg-renovated-house-garage-116k
+
+### Casa de campo de 4 dormitorios para reformar con anexos cerca de Thorup Strand, Jutlandia Septentrional
+
+26.700 € · Vester Thorup, North Jutland · 123 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-11-30
+
+Casa de campo amarilla de 1932 en Thorup Strandvej, en Vester Thorup, justo tierra adentro del pueblo pesquero de Thorup Strand, en el mar del Norte. Tiene 123 m2 habitables con 5 habitaciones, 1 baño y una cocina grande, más un sótano de 6 m2. La parcela es de 5.000 m2, media hectárea, con varios anexos, un granero y un invernadero. La etiqueta energética es G y el anuncio la vende como una casa para darle tu propio toque, así que hay que contar con reforma. Sirve como vivienda de todo el año o como base cerca de la costa. Fjerritslev, la ciudad más cercana, está en el municipio de Jammerbugt. Precio 199.000 DKK (unos €26.700), unos €217/m².
+
+https://realhunt.co/es/deal/dk-vester-thorup-country-house-outbuildings-27k
 
 ### Casita con tejado de paja de 1800 en pleno campo abierto
 

@@ -34,9 +34,9 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [66.400 € · Villa con vistas al fiordo y gran jardín en Thy por 66.000 €](https://realhunt.co/es/deal/dk-hurup-66k-a04f4a) · Hurup, Thy · nota 96 · 115 m² · 4 dorm.
 - [66.300 € · Casa de 3 dormitorios bien conservada con terraza y chimenea en Håsum, Jutlandia Occidental](https://realhunt.co/es/deal/dk-haasum-modernised-house-garden-66k) · Håsum, Jutlandia Occidental · nota 96 · 155 m² · 3 dorm.
 - [73.000 € · Casa de 6 dormitorios bien conservada con terraza y jardín en Skibbild, Jutlandia Occidental](https://realhunt.co/es/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, Jutlandia Occidental · nota 96 · 169 m² · 6 dorm.
-- [79.700 € · Casa renovada de 4 dormitorios con jardín y terraza en Ølgod, Jutlandia Meridional](https://realhunt.co/es/deal/dk-olgod-renovated-townhouse-garden-80k) · Ølgod, South Jutland · nota 95 · 165 m² · 4 dorm.
+- [52.900 € · Casa de 3 dormitorios bien conservada con terraza y garaje en Jestrup, Jutlandia Occidental](https://realhunt.co/es/deal/dk-jestrup-renovated-villa-garden-53k) · Jestrup, Jutlandia Occidental · nota 95 · 124 m² · 3 dorm.
 
-[Las 226 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
+[Las 227 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
 
 [Gastos, impuestos y fuentes de Dinamarca](https://realhunt.co/es/costs/denmark) · [Calculadora de gastos de compra para Dinamarca](https://realhunt.co/es/buying-costs/denmark) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

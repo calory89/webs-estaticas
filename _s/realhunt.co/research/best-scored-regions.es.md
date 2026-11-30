@@ -11,7 +11,7 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Región | País | Casas | Nota mediana | Mejor nota | Precio mediano | Mediana €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
 | South Jutland | Dinamarca | 19 | 90 | 95 | 106.500 € | 697 € |
-| North Jutland | Dinamarca | 79 | 89 | 98 | 100.400 € | 692 € |
+| North Jutland | Dinamarca | 80 | 89 | 98 | 100.400 € | 692 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Funen | Dinamarca | 15 | 89 | 94 | 93.200 € | 766 € |
 | Valencia | España | 6 | 89 | 91 | 145.000 € | 1.225 € |
@@ -72,7 +72,7 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.267 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.268 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

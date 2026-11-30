@@ -1,6 +1,6 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 30 November 2026, RealHunt lists 226 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 226 homes is €99,900 (€723 per m², from the 224 homes with a known size); the cheapest costs €35,400 and the most expensive €160,000. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 30 November 2026, RealHunt lists 227 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 227 homes is €99,900 (€719 per m², from the 225 homes with a known size); the cheapest costs €26,700 and the most expensive €160,000. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/denmark · Updated 30 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 226 |
+| Homes on RealHunt | 227 |
 | Median asking price | €99,900 |
-| Median price per m² | €723 (224 homes with a known size) |
-| Median size | 144 m² |
-| Cheapest and most expensive | €35,400 · €160,000 |
+| Median price per m² | €719 (225 homes with a known size) |
+| Median size | 143 m² |
+| Cheapest and most expensive | €26,700 · €160,000 |
 | Median RealHunt score (70 to 98) | 89 |
 | Taxes and fees to buy | 1.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there. |
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 226 homes, best score first
+## The 227 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -444,6 +444,14 @@ https://realhunt.co/deal/dk-froslev-villa-garden-terrace-100k
 The house, built in 1925, has been continuously renovated and is very well maintained, and it has district heating and energy label B. It sits high up with a view over the fjord to the east and has a plot of 1791 m2 with a lawn, garden paths and several terraces, some covered and all sheltered from the wind. The home has six bedrooms, two bathrooms, a large dining room, a cosy living room and a renovated kitchen, plus a former shop now used as a living room, a workshop and a cellar. The upstairs bathroom has a spa bath and sauna, and a large triple garage includes a hobby room. A bus stops right outside, and Hurup Thy, about 2 km away, has shops, a railway station, a swimming pool with wellness, restaurants and a golf course. Asking DKK 865,000 (about €115,900), about €376/m².
 
 https://realhunt.co/deal/dk-heltborg-renovated-house-garage-116k
+
+### 4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland
+
+€26,700 · Vester Thorup, North Jutland · 123 m² · 4 bedrooms · RealHunt score 91 · added 2026-11-30
+
+Yellow country house from 1932 on Thorup Strandvej in Vester Thorup, just inland from the fishing village of Thorup Strand on the North Sea. It has 123 m2 of living space with 5 rooms, 1 bathroom and a large kitchen, plus a 6 m2 cellar. The plot is 5,000 m2, half a hectare, with several outbuildings, a barn and a greenhouse. The energy label is G and the advert sells it as a house to put your own mark on, so count on renovation work. It can be a year-round home or a base near the coast. Fjerritslev, the nearest town, is in Jammerbugt municipality. Asking DKK 199,000 (about €26,700), about €217/m².
+
+https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k
 
 ### Thatched cottage from 1800 in open countryside
 
