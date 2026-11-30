@@ -137,7 +137,7 @@ Yes. Direct trains take about an hour, and it is better on a weekday morning, wh
 
 ### How much is a cheap flight to Brussels?
 
-Today the cheapest deal we have to Brussels is €65 return from Valencia. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Brussels is €53 return from Valencia. Fares change by the hour: check the live price on the deal page.
 
 ### What to see in Brussels in one day?
 

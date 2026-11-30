@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €150
 - **Saving:** 46 %
-- **Checked:** 2026-11-29
+- **Checked:** 2026-11-30
 
 ## FAQ
 
 ### How much is the flight from Madrid to Brussels?
 
-€81 return with Ryanair, leaving 16 Feb 2027 and coming back 18 Feb 2027. Price last checked on 29 Nov 2026.
+€81 return with Ryanair, leaving 16 Feb 2027 and coming back 18 Feb 2027. Price last checked on 30 Nov 2026.
 
 ### How much do I save?
 

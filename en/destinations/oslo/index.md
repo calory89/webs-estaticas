@@ -125,6 +125,10 @@ Take the regional train from Gardermoen to Oslo Central. It's about 25 to 30 min
 
 3 days are enough to see the essentials of Oslo without rushing. The route in this guide is organised day by day.
 
+### How much is a cheap flight to Oslo?
+
+Today the cheapest deal we have to Oslo is €58 return from Málaga. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Oslo in one day?
 
 If you only have one day, follow day 1 of this itinerary: City centre. Start at the Opera House, walk to MUNCH, then cross to Akershus Fortress.

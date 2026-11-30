@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 200 €
 - **Ahorro:** 50 %
-- **Comprobado:** 2026-11-29
+- **Comprobado:** 2026-11-30
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Gran Canaria a Hamburgo?
 
-101 € ida y vuelta con Condor, saliendo el 25 dic 2026 y volviendo el 1 ene 2027. Precio comprobado por última vez el 29 nov 2026.
+101 € ida y vuelta con Condor, saliendo el 25 dic 2026 y volviendo el 1 ene 2027. Precio comprobado por última vez el 30 nov 2026.
 
 ### ¿Cuánto se ahorra?
 

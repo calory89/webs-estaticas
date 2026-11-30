@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €190
 - **Saving:** 42 %
-- **Checked:** 2026-11-29
+- **Checked:** 2026-11-30
 
 ## FAQ
 
 ### How much is the flight from Zaragoza to Belgrade?
 
-€111 return with Wizz Air Malta, leaving 18 Feb 2027 and coming back 24 Feb 2027. Price last checked on 29 Nov 2026.
+€111 return with Wizz Air Malta, leaving 18 Feb 2027 and coming back 24 Feb 2027. Price last checked on 30 Nov 2026.
 
 ### How much do I save?
 

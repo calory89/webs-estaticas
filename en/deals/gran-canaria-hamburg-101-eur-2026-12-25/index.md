@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €200
 - **Saving:** 50 %
-- **Checked:** 2026-11-29
+- **Checked:** 2026-11-30
 
 ## FAQ
 
 ### How much is the flight from Gran Canaria to Hamburg?
 
-€101 return with Condor, leaving 25 Dec 2026 and coming back 1 Jan 2027. Price last checked on 29 Nov 2026.
+€101 return with Condor, leaving 25 Dec 2026 and coming back 1 Jan 2027. Price last checked on 30 Nov 2026.
 
 ### How much do I save?
 

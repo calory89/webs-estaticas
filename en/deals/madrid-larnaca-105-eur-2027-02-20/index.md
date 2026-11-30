@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €180
 - **Saving:** 42 %
-- **Checked:** 2026-11-29
+- **Checked:** 2026-11-30
 
 ## FAQ
 
 ### How much is the flight from Madrid to Larnaca?
 
-€105 return with Wizz Air, leaving 20 Feb 2027 and coming back 23 Feb 2027. Price last checked on 29 Nov 2026.
+€105 return with Wizz Air, leaving 20 Feb 2027 and coming back 23 Feb 2027. Price last checked on 30 Nov 2026.
 
 ### How much do I save?
 
