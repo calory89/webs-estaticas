@@ -288,4 +288,21 @@ for sub in ('c', 's', 't', 'country'):
         if not re.search(r'<html lang="(ar|fa|ur)"', s[:3000]): continue
         parts = _SCR.split(s); s2 = ''.join(x if x.startswith('<script') else _RC.sub(r'\1، ', x) for x in parts)
         if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r43 coma arabe')
+# R45: persa: registro formal en toda la web (la mayoría de frases ya iban con «کنید»; unas pocas plantillas tuteaban)
+_FA = [(re.compile(r'(باز|استفاده|تایپ|اسکن|اصلاحش|چاپش) کن(?=[\s\.،:<]|$)'), r'\1 کنید'), (re.compile(r'دنبال یک چیز بگرد(?=<)'), 'دنبال یک چیز بگردید'),
+       (re.compile(r'تا همه را ببینی و راه پیاده را بدانی\.'), 'تا همه را ببینید و راه پیاده را بدانید.'), (re.compile(r'تا ببینی کجا هستند\.'), 'تا ببینید کجا هستند.')]
+for sub in ('c', 's', 't', 'country', 'fa'):
+    dd = os.path.join(D, sub)
+    if not os.path.isdir(dd): continue
+    for f in os.listdir(dd):
+        if not f.endswith('.html'): continue
+        p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read()
+        if '<html lang="fa"' not in s[:3000]: continue
+        parts = _SCR.split(s); out = []
+        for x in parts:
+            if not x.startswith('<script'):
+                for a, b in _FA: x = a.sub(b, x)
+            out.append(x)
+        s2 = ''.join(out)
+        if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r45 persa formal')
 print('persist', cnt)
