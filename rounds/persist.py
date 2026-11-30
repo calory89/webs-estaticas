@@ -263,4 +263,14 @@ for sub in ('c', 's', 't'):
         if '00:00+' in s:
             parts = _SCR.split(s); s = ''.join(x if x.startswith('<script') else x.replace(' 00:00+', ' 00:00–24:00') for x in parts)
         if s != s0: io.open(p, 'w', encoding='utf-8', newline='').write(s); bump('r41 concordancia/00:00+')
+# R42: paginas de pais con la preposicion de ciudad en el titulo/h1/JSON-LD
+import cc_h1_r42 as _CH
+CCD = os.path.join(D, 'country')
+if os.path.isdir(CCD):
+    for f in os.listdir(CCD):
+        if not f.endswith('.html'): continue
+        p = os.path.join(CCD, f); s = io.open(p, encoding='utf-8', newline='').read(); s0 = s
+        for a, b in _CH.FIX.items():
+            if a in s: s = s.replace(a + ' ·', b + ' ·').replace(a + '<', b + '<').replace(a + '"', b + '"')
+        if s != s0: io.open(p, 'w', encoding='utf-8', newline='').write(s); bump('r42 titulo de pais')
 print('persist', cnt)

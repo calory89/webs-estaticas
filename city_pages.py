@@ -1249,6 +1249,7 @@ for p, k in PLACES_P:
 os.makedirs('datos', exist_ok=True)
 for f in os.listdir('datos'):
     if f.endswith('.csv') or f.endswith('.html'): os.remove(os.path.join('datos', f))
+from cc_h1_r42 import FIX as CC_H1_FIX
 os.makedirs('country', exist_ok=True)
 for f in os.listdir('country'):
     if f.endswith('.html'): os.remove(os.path.join('country', f))
@@ -1269,6 +1270,7 @@ for cc, cis in sorted(_bycc.items()):
         rows_c.append('<tr><td><a href="../c/%s">%s</a></td>%s</tr>' % (ci['sl'], H.escape(nm),
                       ''.join(('<td><a href="../c/%s-%s">%d</a></td>' % (ci['sl'], c, cnt[c])) if c in ci.get('needs', {}) else '<td>%d</td>' % cnt[c] for c in _TCATS)))
     h1 = TT(lang, 'cp.h1', city=country)
+    h1 = CC_H1_FIX.get(h1, h1)  # R42: preposicion de pais, no de ciudad
     lede = R(lang, 'cc_lede', country=country, n=len(cis))
     emg = EMG_N.get(cc); emgnum = emg[0] if emg else ''
     dir_attr = ' dir="rtl"' if lang in RTL else ''
