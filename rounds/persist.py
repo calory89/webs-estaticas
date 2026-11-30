@@ -216,13 +216,17 @@ if os.path.isdir(CD):
         m = _NEED.match(f)
         if not m: continue
         p = os.path.join(CD, f); s = io.open(p, encoding='utf-8', newline='').read()
-        if 'id="si-no"' in s or 'http-equiv="refresh"' in s[:4000] or 'noindex' in s[:6000]: continue
+        if 'http-equiv="refresh"' in s[:4000] or 'noindex' in s[:6000]: continue
         if s.count('<div class="pl-h">') >= 5: continue
         ml = re.search(r'<html lang="([a-z]+)"', s); lang = ml.group(1) if ml else ''
         if lang not in _TP.T or m.group(2) not in _TP.T[lang]: continue
+        blk = '<h2 id="si-no">%s</h2>\n<p>%s</p>\n' % (_TP.H[lang], H.escape(_TP.T[lang][m.group(2)], quote=False))
+        if 'id="si-no"' in s:  # R43: si el texto ha cambiado, se actualiza
+            s2 = re.sub(r'<h2 id="si-no">[^<]*</h2>\n<p>[^<]*</p>\n', lambda _m: blk, s, count=1)
+            if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r43 consejo actualizado')
+            continue
         mo = _OTHER.search(s)
         if not mo: continue
-        blk = '<h2 id="si-no">%s</h2>\n<p>%s</p>\n' % (_TP.H[lang], H.escape(_TP.T[lang][m.group(2)], quote=False))
         io.open(p, 'w', encoding='utf-8', newline='').write(s[:mo.start()] + blk + s[mo.start():]); bump('r38 consejo si no hay cerca')
 # R40: (1) en francés la web tutea; tres frases quedaban de usted. (2) horarios: «Tue,Fri» → «Tue, Fri» y «PH» → festivos en el idioma de la página
 FR_TU = [('Corrigez-le sur OpenStreetMap', 'Corrige-le sur OpenStreetMap'), ('un téléphone ; vérifiez avant d’y aller', 'un téléphone ; vérifie avant d’y aller'),
@@ -273,4 +277,15 @@ if os.path.isdir(CCD):
         for a, b in _CH.FIX.items():
             if a in s: s = s.replace(a + ' ·', b + ' ·').replace(a + '<', b + '<').replace(a + '"', b + '"')
         if s != s0: io.open(p, 'w', encoding='utf-8', newline='').write(s); bump('r42 titulo de pais')
+# R43: coma latina «, » entre cifras en textos árabes, persas y urdu → coma árabe «، » (lede, título, descripciones)
+_RC = re.compile(r'([؀-ۿ]), (?=\d)')
+for sub in ('c', 's', 't', 'country'):
+    dd = os.path.join(D, sub)
+    if not os.path.isdir(dd): continue
+    for f in os.listdir(dd):
+        if not f.endswith('.html'): continue
+        p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read()
+        if not re.search(r'<html lang="(ar|fa|ur)"', s[:3000]): continue
+        parts = _SCR.split(s); s2 = ''.join(x if x.startswith('<script') else _RC.sub(r'\1، ', x) for x in parts)
+        if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r43 coma arabe')
 print('persist', cnt)
