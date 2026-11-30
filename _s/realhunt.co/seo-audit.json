@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 6171,
-  "indexable": 5595,
+  "pages": 6172,
+  "indexable": 5596,
   "noindex": 576,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,12 +17,12 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 5574,
+  "pages_with_hreflang": 5576,
   "thin_under_150_words": 24,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 5557,
-  "redirects": 2750,
+  "with_lastmod": 5558,
+  "redirects": 2749,
   "moved_stubs": 358
  },
  "failures": [],
@@ -130,7 +130,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 2664,
+   "median_words": 2888,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -139,7 +139,7 @@
    "pages": 438,
    "indexable": 438,
    "noindex": 0,
-   "median_words": 1883,
+   "median_words": 1904,
    "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -346,16 +346,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 3271,
+   "median_words": 3500,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 437,
-   "indexable": 437,
+   "pages": 438,
+   "indexable": 438,
    "noindex": 0,
-   "median_words": 2164,
+   "median_words": 2205,
    "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -508,7 +508,7 @@
    "pages": 463,
    "indexable": 463,
    "noindex": 0,
-   "median_words": 1847,
+   "median_words": 1881,
    "title_over_60": 4,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -787,7 +787,7 @@
    "pages": 464,
    "indexable": 464,
    "noindex": 0,
-   "median_words": 1616,
+   "median_words": 1629,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1097,7 +1097,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 5593,
+   "pages with JSON-LD changed": 5594,
    "RealEstateListing: availability left out (advert not confirmed)": 270,
    "Article: author, date, headline or image missing": 52
   },
@@ -1156,7 +1156,7 @@
   ]
  },
  "spanish": {
-  "twins": 1486,
+  "twins": 1487,
   "groups": {
    "homes": {
     "pages": 1146,
@@ -1168,9 +1168,9 @@
    },
    "places": {
     "pages": 935,
-    "twins": 933,
-    "words": 2176884,
-    "english": 6,
+    "twins": 934,
+    "words": 809370,
+    "english": 4,
     "spanish_pct": 100
    },
    "pages": {
@@ -1200,13 +1200,13 @@
  },
  "tech": {
   "summary": {
-   "checked": 6171,
-   "indexable": 5595,
+   "checked": 6172,
+   "indexable": 5596,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 335,
    "no_text_without_javascript": 8,
-   "click_handler_instead_of_link": 1847,
+   "click_handler_instead_of_link": 1850,
    "legal_page_without_disclaimer": 3,
    "keyword_stuffing": 19,
    "year_in_title": 2,
@@ -1243,16 +1243,16 @@
     "/cheap-houses/best-rated-in-spain: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-spain.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare ",
     "/cheap-houses/best-rated-in-sweden: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-sweden.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
     "/cheap-houses/best-rated-in-united-states: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-united-states.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#",
-    "/cheap-houses/by-the-sea: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare ~ .ls-tw ",
+    "/cheap-houses/by-the-sea: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/by-the-sea-under-100000-in-canada: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-100000-in-canada.csv\" onclick=\"var t=this.closest('[data-ls]').querySelec",
     "/cheap-houses/by-the-sea-under-100000-in-greece: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-100000-in-greece.csv\" onclick=\"var t=this.closest('[data-ls]').querySelec",
     "/cheap-houses/by-the-sea-under-100000-in-italy: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-100000-in-italy.csv\" onclick=\"var t=this.closest('[data-ls]').querySelect",
-    "/cheap-houses/by-the-sea-under-100000-in-spain: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-100000-in-spain.csv\" onclick=\"var t=this.closest('[data-ls]').querySelect",
+    "/cheap-houses/by-the-sea-under-100000-in-spain: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/by-the-sea-under-50000-in-italy: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-50000-in-italy.csv\" onclick=\"var t=this.closest('[data-ls]').querySelecto",
     "/cheap-houses/by-the-sea-under-50000-in-japan: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-50000-in-japan.csv\" onclick=\"var t=this.closest('[data-ls]').querySelecto",
     "/cheap-houses/cabins-and-cottages: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 14 by the sea\" onclick=\"var m=this.closest('[data-ls]');",
     "/cheap-houses/cabins-and-cottages-in-denmark: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-denmark.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector",
-    "/cheap-houses/cabins-and-cottages-in-france: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-france.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector(",
+    "/cheap-houses/cabins-and-cottages-in-france: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/cabins-and-cottages-in-greece: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-greece.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector(",
     "/cheap-houses/cabins-and-cottages-in-italy: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-italy.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('",
     "/cheap-houses/cabins-and-cottages-in-japan: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-japan.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('",
@@ -1262,12 +1262,12 @@
     "/cheap-houses/cabins-and-cottages-in-united-states: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-united-states.csv\" onclick=\"var t=this.closest('[data-ls]').querySe",
     "/cheap-houses/cabins-and-cottages-in-uruguay: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-uruguay.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector",
     "/cheap-houses/cave-houses-in-spain: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cave-houses-in-spain.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
-    "/cheap-houses/cheapest: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cheapest.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare ~ .ls-tw ta",
-    "/cheap-houses/cheapest-in-france: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cheapest-in-france.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare ~",
+    "/cheap-houses/cheapest: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
+    "/cheap-houses/cheapest-in-france: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/cheapest-in-greece: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 7 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/cheapest-in-japan: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 9 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
-    "/cheap-houses/cheapest-in-poland: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cheapest-in-poland.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare ~",
-    "... 1807 more"
+    "/cheap-houses/cheapest-in-poland: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
+    "... 1810 more"
    ],
    "legal_page_without_disclaimer": [
     "/es/guide/buying",
@@ -1346,7 +1346,7 @@
   "depth": {
    "0": 2,
    "1": 170,
-   "2": 4345,
+   "2": 4346,
    "3": 1078
   },
   "noindex": {
@@ -1398,8 +1398,8 @@
     },
     "country": {
      "path": "/homes/spain",
-     "html_kb": 27.3,
-     "html_raw_kb": 132,
+     "html_kb": 27.4,
+     "html_raw_kb": 132.5,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.2,
@@ -1412,8 +1412,8 @@
     },
     "band": {
      "path": "/homes/bulgaria/under-80000",
-     "html_kb": 15.4,
-     "html_raw_kb": 64.3,
+     "html_kb": 18.3,
+     "html_raw_kb": 79,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 23.3,
      "entry_js_kb": 81.2,
@@ -1469,55 +1469,55 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 2258,
-     "over": 405,
+     "pages": 2259,
+     "over": 532,
      "biggest": [
       {
+       "path": "/es/homes/france/4-bedroom/under-150000",
+       "kb": 149.5
+      },
+      {
+       "path": "/es/cheap-houses/under-100000-dollars-in-france",
+       "kb": 149.2
+      },
+      {
+       "path": "/es/homes/france/under-100000",
+       "kb": 148.8
+      },
+      {
+       "path": "/es/cheap-houses/new-this-month-in-italy",
+       "kb": 148.6
+      },
+      {
        "path": "/es/homes/united-states",
-       "kb": 147.4
-      },
-      {
-       "path": "/es/homes/greece",
-       "kb": 146.9
-      },
-      {
-       "path": "/es/homes/france",
-       "kb": 146.7
-      },
-      {
-       "path": "/homes/greece",
-       "kb": 142.4
-      },
-      {
-       "path": "/homes/united-states",
-       "kb": 141.8
+       "kb": 147.8
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 1424,
-     "over": 3,
+     "over": 6,
      "biggest": [
       {
        "path": "/ru/homes/spain/apartments",
-       "kb": 105.4
+       "kb": 105.8
       },
       {
        "path": "/ru/homes/sweden",
-       "kb": 104.7
+       "kb": 105.1
       },
       {
        "path": "/ru/homes/japan",
-       "kb": 101.3
+       "kb": 101.8
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-sweden",
-       "kb": 100
+       "kb": 100.4
       },
       {
        "path": "/fr/cheap-houses/quiet-location",
-       "kb": 99.8
+       "kb": 100.2
       }
      ]
     },
@@ -1639,7 +1639,7 @@
   "sitemap-es-main.xml": 20,
   "sitemap-es-countries.xml": 415,
   "sitemap-es-prices.xml": 79,
-  "sitemap-es-cheap-houses.xml": 438,
+  "sitemap-es-cheap-houses.xml": 439,
   "sitemap-es-guides.xml": 61,
   "sitemap-es-costs.xml": 56,
   "sitemap-es-blog.xml": 37,

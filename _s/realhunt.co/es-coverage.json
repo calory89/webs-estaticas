@@ -427,7 +427,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1486,
+ "twins": 1487,
  "groups": {
   "homes": {
    "pages": 1146,
@@ -439,9 +439,9 @@
   },
   "places": {
    "pages": 935,
-   "twins": 933,
-   "words": 2176884,
-   "english": 6,
+   "twins": 934,
+   "words": 809370,
+   "english": 4,
    "spanish_pct": 100
   },
   "pages": {
@@ -468,7 +468,7 @@
    "spanish_pct": 88.46
   }
  },
- "not_published": 471,
+ "not_published": 470,
  "not_published_sample": [
   {
    "url": "https://realhunt.co/homes/france/page/10",
@@ -477,15 +477,6 @@
    "hits": [
     "France",
     "France",
-    "France",
-    "France"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/cheap-houses/stone-houses-in-france",
-   "english": 2,
-   "words": 4832,
-   "hits": [
     "France",
     "France"
    ]
@@ -6715,6 +6706,25 @@
     "buyers",
     "See",
     "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/top/batumi/dest-asatiani-batumi-batumi",
+   "english": 13,
+   "words": 79,
+   "hits": [
+    "Apartments",
+    "in",
+    "Ranked",
+    "in",
+    "the",
+    "new",
+    "builds",
+    "by",
+    "buyers",
+    "Apartments",
+    "in",
+    "See"
    ]
   }
  ]
