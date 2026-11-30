@@ -147,4 +147,62 @@ if os.path.isdir(CD):
         p = os.path.join(CD, f); s = io.open(p, encoding='utf-8', newline='').read()
         if PR_NEW in s or s.count(PR_OLD) != 1: continue
         io.open(p, 'w', encoding='utf-8', newline='').write(s.replace(PR_OLD, PR_NEW)); bump('r36 cartel impreso')
+# R37: el mismo sitio dos veces en una lista (dos objetos de OSM a menos de 150 m con el mismo nombre y tipo: edificio y entrada,
+# o duplicado) -> se queda la primera. No se aplica a fuentes de agua ni aseos (suele haber varios juntos de verdad).
+import json as _json, math as _math
+_LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
+_UL = re.compile(r'<ul class="pl">(.*?)</ul>', re.S)
+_LI = re.compile(r'<li><div class="pl-h"><a href="([^"]+)">([^<]+)</a><span class="ct">([^<]+)</span>.*?</li>', re.S)
+_SKIP = re.compile(r'(?i)water|eau\b|agua|água|wasser|woda|вод|ماء|پانی|آب|toilet|aseo|baño|туалет|toalet|wc\b|سرویس|دورات|بیت الخلاء|sanit|banheiro|casas de banho|lavabo|toiletten|shower|douche|ducha|душ|prysznic|دوش|دشّ|banho|puits|pozo|well\b')
+def _km(a, b):
+    la1, lo1, la2, lo2 = map(_math.radians, (a[0], a[1], b[0], b[1]))
+    h = _math.sin((la2 - la1) / 2) ** 2 + _math.cos(la1) * _math.cos(la2) * _math.sin((lo2 - lo1) / 2) ** 2
+    return 6371 * 2 * _math.asin(_math.sqrt(h))
+def _url(h): return 'https://supportnear.com/' + re.sub(r'^(\.\./)+', '', h)
+for sub in ('c', 't'):
+    dd = os.path.join(D, sub)
+    if not os.path.isdir(dd): continue
+    for f in os.listdir(dd):
+        if not f.endswith('.html') or f.endswith('.cartel.html'): continue
+        p = os.path.join(dd, f); s = io.open(p, encoding='utf-8', newline='').read()
+        if '<ul class="pl">' not in s: continue
+        geo = {}; lds = []
+        for m in _LD.finditer(s):
+            try: d = _json.loads(m.group(2))
+            except Exception: continue
+            lds.append((m, d))
+            for b in (d if isinstance(d, list) else [d]):
+                if isinstance(b, dict) and b.get('@type') == 'ItemList':
+                    for it in b.get('itemListElement', []):
+                        x = it.get('item', {}); g = x.get('geo') or {}
+                        if x.get('url') and 'latitude' in g: geo[x['url']] = (g['latitude'], g['longitude'])
+        def G(h):
+            m = re.search(r'@(-?[\d.]+),(-?[\d.]+)$', h)
+            return (float(m.group(1)), float(m.group(2))) if m else geo.get(_url(h))
+        gone = set()
+        def _ul(m):
+            items = list(_LI.finditer(m.group(1)))
+            if len(''.join(x.group(0) for x in items)) != len(m.group(1)): return m.group(0)
+            seen = []; out = []
+            fr = {}
+            for li in _LI.finditer(s): fr[li.group(2)] = fr.get(li.group(2), 0) + 1
+            for li in items:
+                h, nm, ct = li.group(1), li.group(2), li.group(3); g = G(h)
+                if g and fr.get(nm, 0) < 3 and not _SKIP.search(H.unescape(nm + ' ' + ct)) and any(nm == n2 and ct == c2 and _km(g, g2) <= 0.15 for (n2, c2, g2) in seen):
+                    gone.add(_url(h)); continue
+                if g: seen.append((nm, ct, g))
+                out.append(li.group(0))
+            return '<ul class="pl">' + ''.join(out) + '</ul>'
+        s2 = _UL.sub(_ul, s)
+        if s2 == s: continue
+        for m, d in lds:
+            ch = False
+            for b in (d if isinstance(d, list) else [d]):
+                if isinstance(b, dict) and b.get('@type') == 'ItemList':
+                    L = [it for it in b.get('itemListElement', []) if it.get('item', {}).get('url') not in gone]
+                    if len(L) != len(b.get('itemListElement', [])):
+                        for k, it in enumerate(L): it['position'] = k + 1
+                        b['itemListElement'] = L; ch = True
+            if ch: s2 = s2.replace(m.group(0), m.group(1) + _json.dumps(d, ensure_ascii=False) + m.group(3), 1)
+        io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r37 duplicados en listas'); cnt['r37 entradas quitadas'] = cnt.get('r37 entradas quitadas', 0) + len(gone)
 print('persist', cnt)
