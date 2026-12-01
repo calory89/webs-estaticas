@@ -414,10 +414,13 @@ except Exception as _ex:
 # o ficha de hotel, nunca dos enlaces de afiliado en el mismo párrafo de texto, y nada de Skyscanner/Civitatis/Amazon.
 try:
     _AFF_A = re.compile(r'<a\s[^>]*href="(https://www\.(?:kqzyfj|anrdoezrs|jdoqocy|tkqlhce|dpbolvw)\.com/click-[^"]+)"[^>]*>', re.I)
-    _OLD = re.compile(r'href="https?://(?:[\w.-]*\.)?(?:skyscanner\.[\w.]+|skyscanner\.pxf\.io|civitatis\.com|amzn\.to|amazon\.[\w.]+)/', re.I)
+    _OLD = re.compile(r'href="https?://(?:[\w.-]*\.)?(?:skyscanner\.[\w.]+|skyscanner\.pxf\.io|civitatis\.com|amzn\.to|amazon\.[\w.]+|hellotickets\.[\w.]+)/', re.I)
     _norel, _nodest, _two, _old = [], [], [], []
-    for _d in ('destinos', 'en/destinations', 'vuelos', 'chollos', 'en/flights', 'en/deals'):
-        for _f in _glob.glob(f'{_d}/*/index.html'):
+    # ronda 2: también posts antiguos (raíz), ideas y los listados /chollos/ y /en/deals/; hellotickets fuera
+    _files = [_f for _d in ('destinos', 'en/destinations', 'vuelos', 'chollos', 'en/flights', 'en/deals') for _f in _glob.glob(f'{_d}/*/index.html')]
+    _files += _glob.glob('*/index.html') + _glob.glob('chollos/ideas/*/index.html') + _glob.glob('en/deals/ideas/*/index.html') + ['chollos/index.html', 'en/deals/index.html']
+    for _f in dict.fromkeys(_files):
+        if os.path.isfile(_f):
             _t = open(_f, encoding='utf-8', errors='ignore').read()
             for _m in _AFF_A.finditer(_t):
                 if 'sponsored' not in _m.group(0) or 'nofollow' not in _m.group(0):
@@ -427,7 +430,7 @@ try:
                 if 'searchresults' in _u and 'dest_id' not in _u:
                     _nodest.append(_f); break
             for _m in re.finditer(r'<p[\s>].*?</p>', _t, re.S):
-                if _m.group(0).count('data-m="1"') > 1:
+                if len(re.findall(r'<a\s[^>]*data-m="1"', _m.group(0))) > 1:
                     _two.append(_f); break
             if _OLD.search(_t):
                 _old.append(_f)

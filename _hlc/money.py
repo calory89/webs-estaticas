@@ -103,6 +103,29 @@ PAGE = {
     ('en', 'panama-city'): [(r'Panama Canal|Miraflores Locks', 'gyg', 'Panama Canal'), (r'San Blas|Guna Yala', 'gyg', 'San Blas Panama')],
     ('es', 'tallin'): [(r'Helsinki', 'gyg', 'Helsinki desde Tallin')],
     ('en', 'tallinn'): [(r'Helsinki', 'gyg', 'Helsinki from Tallinn')],
+    # ronda 2 (puestos 16-30 de clics en GSC 3-30 nov): solo donde la guía dice que conviene reservar o habla de precio
+    ('es', 'varsovia'): [(r'Reserva la entrada', 'gyg', 'Museo del Levantamiento de Varsovia'),
+                         (r'recital de piano en el jardín', 'gyg', 'Żelazowa Wola Chopin'),
+                         (r'una habitación doble en hotel sencillo entre 50 y 90', 'hotel', None)],
+    ('en', 'warsaw'): [(r'Warsaw Rising Museum', 'gyg', 'Warsaw Rising Museum'),
+                       (r'take the fast train to Kraków', 'gyg', 'Krakow day trip from Warsaw')],
+    ('es', 'salzburgo'): [(r'Fortaleza de Hohensalzburg', 'gyg', 'Fortaleza Hohensalzburg'),
+                          (r'Un concierto de música de cámara', 'gyg', 'concierto Mozart Salzburgo'),
+                          (r'Eisriesenwelt \(Werfen\)', 'gyg', 'Eisriesenwelt Werfen'),
+                          (r'Hallstatt', 'gyg', 'Hallstatt desde Salzburgo'),
+                          (r'una doble sencilla entre 90 y 140 €', 'hotel', None)],
+    ('en', 'salzburg'): [(r'Hohensalzburg Fortress', 'gyg', 'Hohensalzburg Fortress'),
+                         (r'Book a concert in a historic room', 'gyg', 'Salzburg Mozart concert'),
+                         (r'Werfen ice caves \(Eisriesenwelt\)', 'gyg', 'Eisriesenwelt Werfen'),
+                         (r'A good mid-range option', 'hotel', None)],
+    ('es', 'azores'): [(r'Sete Cidades \(São Miguel\)', 'gyg', 'Sete Cidades'),
+                       (r'Furnas', 'gyg', 'Furnas Azores'),
+                       (r'avistamiento de cetáceos', 'gyg', 'avistamiento de ballenas Azores'),
+                       (r'barranquismo, buceo y surf', 'gyg', 'barranquismo Azores'),
+                       (r'hostels y guesthouses por poco dinero', 'hotel', None)],
+    ('en', 'azores'): [(r'Terra Nostra Park', 'gyg', 'Furnas Azores'),
+                       (r'Whale and dolphin watching', 'gyg', 'whale watching Azores'),
+                       (r'Canyoning, diving and surfing', 'gyg', 'canyoning Azores')],
 }
 
 
@@ -166,6 +189,29 @@ def box(name, lang='es', key=None, sid='hlc-guia-caja'):
     return (f'<aside class="hlc-mbox" {MARK} style="margin:24px 0;padding:16px 18px;border:1px solid #f0d9cf;'
             f'border-radius:14px;background:#fff8f4"><p style="margin:0 0 12px">{txt}</p>'
             f'<div style="display:flex;flex-wrap:wrap;gap:10px">{links}</div></aside>')
+
+
+def extra(page, name, lang='es', key=None, slug=None):
+    """Aplica las entradas de PAGE a una guía que ya pasó por guide() (ronda 2). Salta las que ya están enlazadas."""
+    a, b, secs = _sections(page)
+    if not secs:
+        return page, 0
+    todo = [(rx, kind, q) for rx, kind, q in PAGE.get((lang, slug), [])
+            if not re.search(r'<a [^>]*data-m="1"[^>]*>[^<]*' + rx, page[a:b])]
+    new, n, first = [], 0, True
+    for s in secs:
+        t = _h2(s)
+        if not t or first or re.search(SKIP_SEC, t):
+            first = first and not t
+            new.append(s)
+            continue
+        for e in list(todo):
+            s2, k = _add_in_section(s, e[1], lang, name, key, e[2], e[0])
+            if k:
+                s, n = s2, n + k
+                todo.remove(e)
+        new.append(s)
+    return page[:a] + ''.join(new) + page[b:], n
 
 
 def guide(page, name, lang='es', key=None, slug=None):

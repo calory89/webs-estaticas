@@ -18,6 +18,7 @@ API = G.API
 from en_names import NAMES  # noqa: E402
 import en_names  # noqa: E402
 import money as MONEY  # noqa: E402
+import money_ideas as MIDEAS  # noqa: E402  monetización r2
 COUNTRIES = {'ES': 'Spain', 'PT': 'Portugal', 'GB': 'United Kingdom', 'IE': 'Ireland', 'FR': 'France', 'IT': 'Italy', 'DE': 'Germany', 'NL': 'Netherlands', 'BE': 'Belgium', 'CH': 'Switzerland',
              'AT': 'Austria', 'DK': 'Denmark', 'SE': 'Sweden', 'NO': 'Norway', 'FI': 'Finland', 'PL': 'Poland', 'CZ': 'Czechia', 'HU': 'Hungary', 'GR': 'Greece', 'RO': 'Romania', 'BG': 'Bulgaria',
              'HR': 'Croatia', 'RS': 'Serbia', 'TR': 'Turkey', 'IS': 'Iceland', 'MT': 'Malta', 'CY': 'Cyprus', 'EE': 'Estonia', 'LV': 'Latvia', 'LT': 'Lithuania', 'US': 'United States',
@@ -357,7 +358,7 @@ def main():
 {ch}
 <div class="sec-h"><div><div class="kicker">Freshly hunted · verified</div><h1 class="x-h1">Today's flight deals</h1><p>{e(intro)}</p></div></div>
 {filters(deals)}
-<div class="dc-grid" data-explorer-grid>{grid}</div>{empty}
+<div class="dc-grid" data-explorer-grid>{grid}</div>{empty}{MIDEAS.block(deals, 'en', 'deals')}
 </div></main><script src="/hlc/explorer.js?v=6" defer></script>{FOOTER}</body></html>'''
     write('en/deals', page)
 
@@ -493,7 +494,7 @@ def main():
 {ch_}
 <div class="sec-h"><div><div class="kicker">Ideas for cheap travel</div><h1 class="x-h1">{e(h1_)}</h1><p>{e(intro_)}</p></div></div>
 <div class="dc-grid">{''.join(card(x) for x in sub) or '<div class="dc-empty"><b>No deals here right now.</b><span>Check all of today’s deals.</span><a class="hlc-btn" href="/en/deals/">Today’s deals</a></div>'}</div>
-{G.ideas_faq(sub, h1_, True, {'under-50': 50, 'under-100': 100}.get(k_))}
+{MIDEAS.block(sub, 'en', k_)}{G.ideas_faq(sub, h1_, True, {'under-50': 50, 'under-100': 100}.get(k_))}
 </div></main>{FOOTER}</body></html>'''
         write(f'en/deals/ideas/{k_}', pg)
         ideas_en.append((k_, h1_, len(sub)))

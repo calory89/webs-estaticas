@@ -15,6 +15,7 @@ import top3 as T3
 import en_names
 import bk as BK
 import money as MONEY
+import money_ideas as MIDEAS  # monetización r2: hoteles con las fechas del chollo en listados e ideas
 API = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/hlc-deals?action=feed'
 SITE = 'https://www.happylowcost.com'
 UA = {'User-Agent': 'HappyLowCost/1.0 (carlos@equinoxinvestmentgroup.com)'}
@@ -1962,7 +1963,7 @@ def main():
              f"Cada precio se comprueba en Kiwi.com antes de publicarlo y otra vez cada día; si sube más de un 10 %, lo retiramos.")
     _d = datetime.date.today()
     list_page('chollos', f'Chollos de vuelos de hoy, {_d.day} de {["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][_d.month - 1]}: verificados · Happy Low Cost', 'Chollos de vuelos de hoy', 'Recién cazados · verificados', intro, deals,
-              f'{SITE}/chollos/', [('Inicio', '/'), ('Chollos', None)], extra_links=hub, explorer=True)
+              f'{SITE}/chollos/', [('Inicio', '/'), ('Chollos', None)], extra_links=MIDEAS.block(deals, 'es', 'chollos') + hub, explorer=True)
 
     # ---------- para asistentes de IA y agentes: feed JSON y texto plano con los chollos vivos ----------
     def _row(x):
@@ -2097,7 +2098,7 @@ def main():
         intro = (f"{desc_} {len(sub)} chollos ahora mismo" + (f", desde {cheapest} €." if cheapest else ".") + " Precios comprobados cada día.") if sub else f"{desc_} Ahora mismo no hay ninguno: crea una alerta y te avisamos."
         list_page(f'chollos/ideas/{k_}', ('Vuelos baratos para Navidad 2026 y fin de año: chollos' if k_ == 'navidad-2026' else idea_title_es(k_, h1_)), ('Vuelos baratos para Navidad 2026' if k_ == 'navidad-2026' else h1_), 'Ideas para viajar barato', intro, sub, f'{SITE}/chollos/ideas/{k_}/',
                   [('Inicio', '/'), ('Chollos', '/chollos/'), (h1_, None)], extra_links=hub, noindex=not sub,
-                  seo_html=ideas_faq(sub, h1_, False, {'menos-de-50-euros': 50, 'menos-de-100-euros': 100}.get(k_)))
+                  seo_html=MIDEAS.block(sub, 'es', k_) + ideas_faq(sub, h1_, False, {'menos-de-50-euros': 50, 'menos-de-100-euros': 100}.get(k_)))
         gen.add(f'ideas/{k_}')
         ideas_links.append((k_, h1_, len(sub)))
     json.dump(ideas_links, open('chollos/ideas.json', 'w', encoding='utf-8'), ensure_ascii=False)
