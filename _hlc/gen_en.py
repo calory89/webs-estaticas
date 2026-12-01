@@ -17,6 +17,7 @@ API = G.API
 
 from en_names import NAMES  # noqa: E402
 import en_names  # noqa: E402
+import money as MONEY  # noqa: E402
 COUNTRIES = {'ES': 'Spain', 'PT': 'Portugal', 'GB': 'United Kingdom', 'IE': 'Ireland', 'FR': 'France', 'IT': 'Italy', 'DE': 'Germany', 'NL': 'Netherlands', 'BE': 'Belgium', 'CH': 'Switzerland',
              'AT': 'Austria', 'DK': 'Denmark', 'SE': 'Sweden', 'NO': 'Norway', 'FI': 'Finland', 'PL': 'Poland', 'CZ': 'Czechia', 'HU': 'Hungary', 'GR': 'Greece', 'RO': 'Romania', 'BG': 'Bulgaria',
              'HR': 'Croatia', 'RS': 'Serbia', 'TR': 'Turkey', 'IS': 'Iceland', 'MT': 'Malta', 'CY': 'Cyprus', 'EE': 'Estonia', 'LV': 'Latvia', 'LT': 'Lithuania', 'US': 'United States',
@@ -686,6 +687,7 @@ def main():
 <section class="sec vw" data-hlc-videos data-dest="{p["s"]}" data-hide-empty hidden><div class="sec-h"><div><div class="kicker">Traveller videos</div><h2>{e(n)} on video</h2></div><a class="hlc-btn o" href="/en/videos/">Share yours</a></div><div class="vw-grid"></div></section>
 {near_html}<section class="sec" style="padding-top:10px"><div class="sec-h"><div><div class="kicker">More inspiration</div><h2>Other destinations</h2></div></div><div class="hub-g">{''.join(f'<a class="hub-l" href="/en/destinations/{G.en_dest_slug(q["s"])}/">{e((NAMES.get(q["s"], q["n"]) + " in " + str(G._DIAS[q["s"]]) + " days") if G._DIAS.get(q["s"]) else NAMES.get(q["s"], q["n"]))}</a>' for q in G.DLIB if q['s'] in dmap and q['s'] != p['s'] and q['r'] == p['r'])}{(lambda rs: f'<a class="hub-l" href="/en/destinations/region/{rs}/"><b>All guides in this region</b></a>' if rs and os.path.isdir(f"en/destinations/region/{rs}") else '')(REGION_EN.get(p['r']))}</div></section>
 </div></main>{FOOTER}</body></html>'''
+        page = MONEY.guide(page, n, 'en', p['n'], G.en_dest_slug(p['s']))  # monetización r1
         write(f"en/destinations/{G.en_dest_slug(p['s'])}", page)
         open(f"en/destinations/{G.en_dest_slug(p['s'])}/index.md", 'w', encoding='utf-8').write(G.guide_md(g.get('seo_title_en') or f'What to see in {n}', url, gh, n, nd_, upd_en, 'en',
              f"## Flights and deals\n\n- Flight deals to {n}: {url}#deals\n" + (f"- Flight prices to {n} from several cities: {SITE}{hub_en}\n" if hub_en else '') + f"- Free deal alert: {SITE}/en/alerts/\n"))

@@ -410,6 +410,37 @@ try:
         errors.append(f'{len(_bad_en)} ruta(s) EN con la ciudad en español en el título: ' + ', '.join(_bad_en[:5]))
 except Exception as _ex:
     warns.append(f'no se pudo revisar nombres EN: {_ex}')
+# monetización r1 (1-dic-2026): enlaces de afiliado. Todo por CJ con rel="sponsored nofollow", Booking con dest_id
+# o ficha de hotel, nunca dos enlaces de afiliado en el mismo párrafo de texto, y nada de Skyscanner/Civitatis/Amazon.
+try:
+    _AFF_A = re.compile(r'<a\s[^>]*href="(https://www\.(?:kqzyfj|anrdoezrs|jdoqocy|tkqlhce|dpbolvw)\.com/click-[^"]+)"[^>]*>', re.I)
+    _OLD = re.compile(r'href="https?://(?:[\w.-]*\.)?(?:skyscanner\.[\w.]+|skyscanner\.pxf\.io|civitatis\.com|amzn\.to|amazon\.[\w.]+)/', re.I)
+    _norel, _nodest, _two, _old = [], [], [], []
+    for _d in ('destinos', 'en/destinations', 'vuelos', 'chollos', 'en/flights', 'en/deals'):
+        for _f in _glob.glob(f'{_d}/*/index.html'):
+            _t = open(_f, encoding='utf-8', errors='ignore').read()
+            for _m in _AFF_A.finditer(_t):
+                if 'sponsored' not in _m.group(0) or 'nofollow' not in _m.group(0):
+                    _norel.append(_f); break
+            for _m in re.finditer(r'click-101900924-17288959\?[^"]*url=([^"&]+)', _t):
+                _u = unquote(_m.group(1))
+                if 'searchresults' in _u and 'dest_id' not in _u:
+                    _nodest.append(_f); break
+            for _m in re.finditer(r'<p[\s>].*?</p>', _t, re.S):
+                if _m.group(0).count('data-m="1"') > 1:
+                    _two.append(_f); break
+            if _OLD.search(_t):
+                _old.append(_f)
+    if _norel:
+        errors.append(f'{len(_norel)} página(s) con enlace de CJ sin rel="sponsored nofollow": ' + ', '.join(_norel[:5]))
+    if _nodest:
+        warns.append(f'{len(_nodest)} página(s) con búsqueda de Booking sin dest_id (falla a muchos usuarios): ' + ', '.join(_nodest[:5]))
+    if _two:
+        errors.append(f'{len(_two)} página(s) con dos enlaces de afiliado en el mismo párrafo (money.py): ' + ', '.join(_two[:5]))
+    if _old:
+        errors.append(f'{len(_old)} página(s) con afiliados fuera de CJ (Skyscanner, Civitatis, Amazon): ' + ', '.join(_old[:5]))
+except Exception as _ex:
+    warns.append(f'no se pudo revisar enlaces de afiliado: {_ex}')
 print(json.dumps({'paginas': len(set(scope)), 'ficheros': nfiles, 'reglas': nrules, 'errores': len(errors), 'avisos': len(warns), 'profundidad': DEPTH_STATS}, ensure_ascii=False))
 for w in warns:
     print('AVISO', w)

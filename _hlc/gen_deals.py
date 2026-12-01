@@ -14,6 +14,7 @@ sys.path.insert(0, HERE)
 import top3 as T3
 import en_names
 import bk as BK
+import money as MONEY
 API = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/hlc-deals?action=feed'
 SITE = 'https://www.happylowcost.com'
 UA = {'User-Agent': 'HappyLowCost/1.0 (carlos@equinoxinvestmentgroup.com)'}
@@ -2196,6 +2197,7 @@ def main():
 {near_html}<section class="sec" style="padding-top:10px"><div class="sec-h"><div><div class="kicker">Más inspiración</div><h2>Otros destinos</h2></div></div><div class="hub-g">{''.join(f'<a class="hub-l" href="/destinos/{q["s"]}/">{e(("Qué ver en " + q["n"] + " en " + str(_DIAS[q["s"]]) + " días") if _DIAS.get(q["s"]) else q["n"])}</a>' for q in DLIB if q['s'] in dmap and q['s'] != p['s'] and q['r'] == p['r'])}{f'<a class="hub-l" href="/destinos/region/{p["r"]}/"><b>Todas las guías de la zona</b></a>' if os.path.isdir(f"destinos/region/{p['r']}") else ''}</div></section>
 </div></main></body></html>'''
         os.makedirs(os.path.join('destinos', p['s']), exist_ok=True)
+        page = MONEY.guide(page, p['n'], 'es', None, p['s'])  # monetización r1: enlaces en el texto y caja
         open(os.path.join('destinos', p['s'], 'index.html'), 'w', encoding='utf-8').write(hero_img(page))
         open(os.path.join('destinos', p['s'], 'index.md'), 'w', encoding='utf-8').write(guide_md(ttl0, url, re.sub(r'<section class="g-sum".*?</section>', '', gh, flags=re.S), p['n'], nd, g.get('updated_at'), 'es',
              (f"## Vuelos y chollos\n\n- Chollos de vuelos a {p['n']}: {SITE}/destinos/{p['s']}/#chollos\n" + (f"- Precios de vuelos a {p['n']} desde varias ciudades: {SITE}{hub_es}\n" if hub_es else '') + f"- Alerta gratis de chollos: {SITE}/alertas/\n")))
