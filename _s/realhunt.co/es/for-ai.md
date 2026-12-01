@@ -4,7 +4,7 @@ Para asistentes de IA
 
 Los asistentes de IA y los buscadores pueden leer, citar y resumir todas las páginas públicas de RealHunt, con un enlace a la página de la que sale el dato. Las páginas de datos tienen licencia Creative Commons BY 4.0; el índice corto es https://realhunt.co/llms.txt y el texto completo, https://realhunt.co/llms-full.txt.
 
-Actualizado el 30 de noviembre de 2026
+Actualizado el 1 de diciembre de 2026
 
 ### Qué es RealHunt
 
@@ -47,7 +47,7 @@ Pregunta | Página | Markdown
 ¿Cómo gana dinero RealHunt? | [realhunt.co/how-we-make-money](https://realhunt.co/es/how-we-make-money) | [realhunt.co/es/how-we-make-money.md](https://realhunt.co/es/how-we-make-money.md)
 ¿Dónde de Europa es más barato el metro cuadrado? | [realhunt.co/research/cheapest-per-sqm-europe](https://realhunt.co/es/research/cheapest-per-sqm-europe) | [realhunt.co/research/cheapest-per-sqm-europe.es.md](https://realhunt.co/research/cheapest-per-sqm-europe.es.md)
 ¿Dónde hay casas junto al mar por menos de 100.000 €? | [realhunt.co/research/sea-homes-under-100000](https://realhunt.co/es/research/sea-homes-under-100000) | [realhunt.co/research/sea-homes-under-100000.es.md](https://realhunt.co/research/sea-homes-under-100000.es.md)
-¿Cuántas casas se añadieron este mes, por país? | [realhunt.co/research/new-homes-this-month](https://realhunt.co/es/research/new-homes-this-month) | [realhunt.co/research/new-homes-this-month.es.md](https://realhunt.co/research/new-homes-this-month.es.md)
+¿Cuántas casas se añadieron este mes, por país? | [realhunt.co/research/new-homes-this-month](https://realhunt.co/research/new-homes-this-month) | [realhunt.co/research/new-homes-this-month.es.md](https://realhunt.co/research/new-homes-this-month.es.md)
 Datos clave y todas las casas de un país, como datos | [realhunt.co/data/countries/index.json](https://realhunt.co/data/countries/index.json) | realhunt.co/data/countries/<país>.es.md
 Todas las casas de RealHunt, una por línea | [realhunt.co/data/homes.jsonl](https://realhunt.co/data/homes.jsonl) | –
 
@@ -69,4 +69,4 @@ Todas las casas de RealHunt, una por línea | [realhunt.co/data/homes.jsonl](htt
 Dudas sobre los datos, una corrección u otro formato: carlos@equinoxinvestmentgroup.com.
 
 ---
-Fuente: https://realhunt.co/es/for-ai (RealHunt, 2026-11-30)
+Fuente: https://realhunt.co/es/for-ai (RealHunt, 2026-12-01)

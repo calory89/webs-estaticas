@@ -1,6 +1,6 @@
 # RealHunt: Thailand
 
-> Homes for sale in Thailand on RealHunt, with the buying guide and the costs of buying there. Updated 2026-11-30. 4 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Thailand on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-01. 4 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -35,15 +35,15 @@ Top score
 Foreign buyers
 Some limits
 
-Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Thailand)
 
-- [Score 94New€65,664Move-in ready furnished 3-bedroom house with garden and parking in Saraphi, Chiang MaiSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 2 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
-- [Score 92New€60,392Furnished corner townhouse with pool and air conditioning in Min Buri, BangkokMin Buri, Bangkok140 m² · 3 bed · €431/m² · 2 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
-- [Score 84New€139,500Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 bed · €1,641/m² · 10 days on RealHuntCommunity fee not statedAn 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab…](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
+- [Score 94New€65,664Move-in ready furnished 3-bedroom house with garden and parking in Saraphi, Chiang MaiSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 3 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [Score 92New€60,392Furnished corner townhouse with pool and air conditioning in Min Buri, BangkokMin Buri, Bangkok140 m² · 3 bed · €431/m² · 3 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Score 84New€139,500Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 bed · €1,641/m² · 11 days on RealHuntCommunity fee not statedAn 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab…](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -108,9 +108,9 @@ Source: https://realhunt.co/data/countries/thailand.md
 
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 30 November 2026, RealHunt lists 4 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 4 homes is €76,700 (€1,237 per m², from the 4 homes with a known size); the cheapest costs €60,392 and the most expensive €139,500. With 4 homes this is a small sample, so the median for Thailand is a rough guide.
+On 1 December 2026, RealHunt lists 4 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 4 homes is €76,700 (€1,237 per m², from the 4 homes with a known size); the cheapest costs €60,392 and the most expensive €139,500. With 4 homes this is a small sample, so the median for Thailand is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/thailand · Updated 30 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/thailand · Updated 1 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
 
 ## Key facts
@@ -123,7 +123,7 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 | Median size | 140 m² |
 | Cheapest and most expensive | €60,392 · €139,500 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 30 November 2026 |
+| Date of these figures | 1 December 2026 |
 
 ## The 4 homes, best score first
 

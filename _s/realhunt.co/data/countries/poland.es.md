@@ -1,8 +1,8 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 30 de noviembre de 2026, RealHunt publica 35 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 35 casas es de 75.398 € (1.122 € por m², calculado con las 35 casas de superficie conocida); la más barata cuesta 49.707 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 1 de diciembre de 2026, RealHunt publica 35 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 35 casas es de 75.398 € (1.122 € por m², calculado con las 35 casas de superficie conocida); la más barata cuesta 49.707 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 30 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 1 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto local sobre bienes inmuebles (podatek od nieruchomości) que fija el municipio, con un máximo en 2026 de 1,25 PLN por m² de superficie útil en pisos y casas. |
-| Fecha de estas cifras | 30 de noviembre de 2026 |
+| Fecha de estas cifras | 1 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

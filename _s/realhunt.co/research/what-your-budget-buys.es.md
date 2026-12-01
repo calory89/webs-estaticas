@@ -2,9 +2,9 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Dinamarca (mediana de 132 m²), Suecia (mediana de 108 m²) y Japón (mediana de 106 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 5 países, sobre todo en Italia (32), Japón (16) y Alemania (7).
 
-A partir de 1.268 anuncios revisados por una persona, a 30 de noviembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 1.268 anuncios revisados por una persona, a 1 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 1 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 
@@ -68,9 +68,9 @@ Actualizado el 30 de noviembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Canadá | 8 | 156 m² | 963 € | 3 | [Casa actualizada de cinco dormitorios con cuarto de baño para cada dormitorio en Twillingate, Terranova](https://realhunt.co/es/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k), 123.400 €, nota 90 |
 | Uruguay | 5 | 113 m² | 1.568 € | 3 | [Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k), 164.607 €, nota 88 |
 | Reino Unido | 5 | 80 m² | 1.807 € | 2 | [Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, Fermanagh](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k), 161.000 €, nota 83 |
+| Turquía | 4 | 210 m² | 881 € | 3 | [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), 160.000 €, nota 90 |
 | México | 4 | 146 m² | 1.704 € | 3 | [Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago Chapala en El Tepehuaje](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m), 195.300 €, nota 88 |
 | Eslovenia | 4 | 143 m² | 1.048 € | 2 | [Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, Pomurje](https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k), 140.000 €, nota 91 |
-| Turquía | 4 | 210 m² | 881 € | 3 | [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), 160.000 €, nota 90 |
 | Chipre | 3 | 74 m² | 1.857 € | 2 | [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), 130.000 €, nota 90 |
 | República Checa | 3 | 109 m² | 1.464 € | 1 | [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), 130.900 €, nota 85 |
 | Japón | 2 | s. d. | s. d. | 3 | [Casa moderna de tres dormitorios de 2015 con sala de doble altura en Yakumo, Matsue](https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k), 125.400 €, nota 77 |

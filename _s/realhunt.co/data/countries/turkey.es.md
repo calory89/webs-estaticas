@@ -1,8 +1,8 @@
 # Casas baratas en Turquía: datos clave y todas las casas de RealHunt
 
-A 30 de noviembre de 2026, RealHunt publica 4 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 4 casas es de 179.000 € (881 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 160.000 € y la más cara, 185.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
+A 1 de diciembre de 2026, RealHunt publica 4 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 4 casas es de 179.000 € (881 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 160.000 € y la más cara, 185.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/turkey · Actualizado el 30 de noviembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/turkey · Actualizado el 1 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://realhunt.co/data/countries/turkey.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/turkey.json · PDF: https:/
 | Superficie mediana | 210 m² |
 | La más barata y la más cara | 160.000 € · 185.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
-| Fecha de estas cifras | 30 de noviembre de 2026 |
+| Fecha de estas cifras | 1 de diciembre de 2026 |
 
 ## Las 4 casas, de mejor a peor nota
 

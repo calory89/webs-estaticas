@@ -1,6 +1,6 @@
 Title: Houses for sale in the United Kingdom (8, from €95,449)
 URL: https://realhunt.co/homes/united-kingdom
-Updated: 2026-11-30
+Updated: 2026-12-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in the United Kingdom
@@ -11,9 +11,9 @@ List last changed 28 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€95,509Terraced 2-bedroom family house with covered yard in Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 2 days on RealHunt](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
-- [CheapestNew€95,449Two-bedroom house with garden and off-street parking in Wingate, County DurhamWingate, County Durham91 m² · 2 bed · €1,049/m² · 2 days on RealHunt](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
-- [Most space for the moneyNew€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 2 days on RealHunt](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
+- [Best scoreNew€95,509Terraced 2-bedroom family house with covered yard in Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 3 days on RealHunt](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [CheapestNew€95,449Two-bedroom house with garden and off-street parking in Wingate, County DurhamWingate, County Durham91 m² · 2 bed · €1,049/m² · 3 days on RealHunt](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+- [Most space for the moneyNew€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 3 days on RealHunt](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 
 RealHunt lists 8 houses for sale in the United Kingdom today, priced from €95,449 to €198,400. The cheapest costs €95,449: [Two-bedroom house with garden and off-street parking in Wingate, County Durham](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k), in Wingate (91 m², 2 bedrooms). The median price is €126,500 (€1,806/m²), against €110,000 (€1,000/m²) for the 1268 homes on RealHunt in 30 countries.
 
@@ -41,7 +41,7 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -49,14 +49,14 @@ Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=United+Kingdom)
 
-- [Score 86New€95,509Terraced 2-bedroom family house with covered yard in Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 2 days on RealHuntThis terraced family home in Bishop Auckland is offered for sale with no onward chain.](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
-- [Score 86New€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 2 days on RealHuntThis modern terraced house is in good condition and offered with no onward chain.](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
-- [Score 86New€95,449Two-bedroom house with garden and off-street parking in Wingate, County DurhamWingate, County Durham91 m² · 2 bed · €1,049/m² · 2 days on RealHuntThis is a two-bedroom mid terrace house in Wingate, County Durham.](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
-- [Score 83New€161,000Well-kept three-bed semi-detached house with solar panels in Enniskillen, FermanaghEnniskillen, Northern Ireland107 m² · 3 bed · €1,505/m² · 10 days on RealHuntAsking £140,000 (about €161,000).](https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)
-- [Score 83New€198,400Refurbished period townhouse with a double garage in Lack village, County FermanaghLack, Northern Ireland107 m² · 3 bed · €1,854/m² · 10 days on RealHuntAsking £172,500 (about €198,400) for a 107 m² traditional end-terrace townhouse that has been fully and carefully refurbished, keeping its…](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k)
-- [Score 83New€126,500Furnished two-bedroom house with Moray Firth sea views in the harbour town of MacduffMacduff, Aberdeenshire70 m² · 2 bed · €1,807/m² · 12 days on RealHuntA well-presented semi-detached house in the centre of Macduff, a coastal town on the Moray Firth in north-east Scotland, sold fully furnished and…](https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k)
-- [Score 82New€195,400Renovated two-bedroom end terrace with garage in historic Greyabbey, Northern IrelandGreyabbey, Northern Ireland80 m² · 2 bed · €2,443/m² · 10 days on RealHuntAsking £169,950 (about €195,400) for an 80 m² end-terrace house in the heart of historic Greyabbey, comprehensively renovated within the last five…](https://realhunt.co/deal/uk-greyabbey-renovated-end-terrace-garage-170k)
-- [Score 81New€121,000Traditional two-bedroom cottage with wood burner and large garden in Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 bed · €1,806/m² · 12 days on RealHuntA traditional terraced cottage in the centre of Whithorn, in the far south-west of Scotland.](https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k)
+- [Score 86New€95,509Terraced 2-bedroom family house with covered yard in Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 3 days on RealHuntThis terraced family home in Bishop Auckland is offered for sale with no onward chain.](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [Score 86New€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 3 days on RealHuntThis modern terraced house is in good condition and offered with no onward chain.](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
+- [Score 86New€95,449Two-bedroom house with garden and off-street parking in Wingate, County DurhamWingate, County Durham91 m² · 2 bed · €1,049/m² · 3 days on RealHuntThis is a two-bedroom mid terrace house in Wingate, County Durham.](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+- [Score 83New€161,000Well-kept three-bed semi-detached house with solar panels in Enniskillen, FermanaghEnniskillen, Northern Ireland107 m² · 3 bed · €1,505/m² · 11 days on RealHuntAsking £140,000 (about €161,000).](https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)
+- [Score 83New€198,400Refurbished period townhouse with a double garage in Lack village, County FermanaghLack, Northern Ireland107 m² · 3 bed · €1,854/m² · 11 days on RealHuntAsking £172,500 (about €198,400) for a 107 m² traditional end-terrace townhouse that has been fully and carefully refurbished, keeping its…](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k)
+- [Score 83New€126,500Furnished two-bedroom house with Moray Firth sea views in the harbour town of MacduffMacduff, Aberdeenshire70 m² · 2 bed · €1,807/m² · 13 days on RealHuntA well-presented semi-detached house in the centre of Macduff, a coastal town on the Moray Firth in north-east Scotland, sold fully furnished and…](https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k)
+- [Score 82New€195,400Renovated two-bedroom end terrace with garage in historic Greyabbey, Northern IrelandGreyabbey, Northern Ireland80 m² · 2 bed · €2,443/m² · 11 days on RealHuntAsking £169,950 (about €195,400) for an 80 m² end-terrace house in the heart of historic Greyabbey, comprehensively renovated within the last five…](https://realhunt.co/deal/uk-greyabbey-renovated-end-terrace-garage-170k)
+- [Score 81New€121,000Traditional two-bedroom cottage with wood burner and large garden in Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 bed · €1,806/m² · 13 days on RealHuntA traditional terraced cottage in the centre of Whithorn, in the far south-west of Scotland.](https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k)
 
 ### Compare the 8 homes, cheapest first
 
@@ -165,4 +165,4 @@ These listings come from green-acres.fr (3), propertypal.com (3), onthemarket.co
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in the United Kingdom](https://realhunt.co/sitemap/united-kingdom)
 
 ---
-Source: https://realhunt.co/homes/united-kingdom (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/united-kingdom (RealHunt, 2026-12-01). Licence CC BY 4.0: quote it with a link to the page.

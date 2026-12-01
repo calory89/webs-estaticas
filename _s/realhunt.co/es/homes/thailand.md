@@ -1,6 +1,6 @@
 Título: Casas en venta en Tailandia (3, desde 60.392 €) · RealHunt
 URL: https://realhunt.co/es/homes/thailand
-Actualizado: 2026-11-30
+Actualizado: 2026-12-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Tailandia
@@ -32,15 +32,15 @@ Mejor nota
 Compradores extranjeros
 Con límites
 
-Datos del 30 nov 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Thailand)
 
-- [Nota 94Nueva65.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamiento en Saraphi, Chiang MaiSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 2 días en RealHuntEsta casa de una sola planta lista para entrar a vivir está amueblada, así que se puede habitar desde ya.](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
-- [Nota 92Nueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionado en Min Buri, BangkokMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 2 días en RealHuntEsta casa adosada de 2 plantas en esquina se encuentra en Min Buri, Bangkok, con una superficie útil de 140 metros cuadrados.](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
-- [Nota 84Nueva139.500 €Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 dorm. · 1.641 €/m² · 10 días en RealHuntCuota de comunidad no indicadaUn condominio de 85,3 m² con dos dormitorios y dos cuartos de baño en la 6ª planta de The Seacraze, un edificio bajo de 2012 a corta distancia de…](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
+- [Nota 94Nueva65.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamiento en Saraphi, Chiang MaiSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 3 días en RealHuntEsta casa de una sola planta lista para entrar a vivir está amueblada, así que se puede habitar desde ya.](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [Nota 92Nueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionado en Min Buri, BangkokMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 3 días en RealHuntEsta casa adosada de 2 plantas en esquina se encuentra en Min Buri, Bangkok, con una superficie útil de 140 metros cuadrados.](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Nota 84Nueva139.500 €Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 dorm. · 1.641 €/m² · 11 días en RealHuntCuota de comunidad no indicadaUn condominio de 85,3 m² con dos dormitorios y dos cuartos de baño en la 6ª planta de The Seacraze, un edificio bajo de 2012 a corta distancia de…](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -100,4 +100,4 @@ Estos anuncios proceden de green-acres.fr (2), th.green-acres.com (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Tailandia](https://realhunt.co/es/sitemap/thailand)
 
 ---
-Fuente: https://realhunt.co/es/homes/thailand (RealHunt, 2026-11-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/thailand (RealHunt, 2026-12-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

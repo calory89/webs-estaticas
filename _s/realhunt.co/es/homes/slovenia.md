@@ -1,6 +1,6 @@
 Título: Casas en venta en Eslovenia (5, desde 105.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/slovenia
-Actualizado: 2026-11-30
+Actualizado: 2026-12-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Eslovenia
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva140.000 €Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, PomurjeSpodnji Ivanjci, Pomurje178 m² · 2 dorm. · 787 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
-- [La más barataNueva105.000 €Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 dorm. · 1.346 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
-- [Más metros por el dineroNueva118.000 €Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, EsloveniaPodturn129 m² · 1 dorm. · 915 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k)
+- [Mejor notaNueva140.000 €Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, PomurjeSpodnji Ivanjci, Pomurje178 m² · 2 dorm. · 787 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
+- [La más barataNueva105.000 €Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 dorm. · 1.346 €/m² · 10 días en RealHunt](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
+- [Más metros por el dineroNueva118.000 €Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, EsloveniaPodturn129 m² · 1 dorm. · 915 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k)
 
 RealHunt tiene hoy 5 casas en venta en Eslovenia, con precios de 105.000 € a 229.000 €. La más barata cuesta 105.000 €: [Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, Goričko](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k), en Ivanjševci (78 m², 1 dormitorio). El precio mediano es de 140.000 € (1.048 €/m²), frente a 110.000 € (1.000 €/m²) de las 1268 viviendas de RealHunt en 30 países.
 
@@ -35,17 +35,17 @@ Tamaño mediano
 Mejor nota
 91
 
-Datos del 30 nov 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 5 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Slovenia)
 
-- [Nota 91Nueva140.000 €Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, PomurjeSpodnji Ivanjci, Pomurje178 m² · 2 dorm. · 787 €/m² · 2 días en RealHuntEsta casa independiente bien mantenida, construida en 1989, se asienta en una parcela de 1.015 m² en un entorno tranquilo y montañoso.](https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
-- [Nota 90Nueva118.000 €Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, EsloveniaPodturn129 m² · 1 dorm. · 915 €/m² · 1 día en RealHuntEsta casa independiente, construida en 1974, se encuentra en una parcela de 2.111 m² bajo el Boč, con vistas abiertas y privacidad.](https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k)
-- [Nota 89Nueva149.900 €Casa renovada de 3 dormitorios con jardín y vistas en Lenart, Slovenske goriceLenart, Slovenske gorice143 m² · 3 dorm. · 1.048 €/m² · 1 día en RealHuntEsta casa independiente, construida en 1980, tiene la fachada, el tejado, las ventanas de PVC de doble acristalamiento y las instalaciones…](https://realhunt.co/es/deal/si-lenart-renovated-detached-house-garden-150k)
-- [Nota 87Nueva229.000 €Casa de dos pisos renovada con viña y bodega abovedada cerca de Gornja RadgonaGornja Radgona, Pomurska204 m² · 6 dorm. · 1.123 €/m² · 9 días en RealHuntUna casa de 204 m² en 6.117 m² de terreno, a cinco minutos en coche del centro de Gornja Radgona, dividida en dos pisos separados de cuatro…](https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
-- [Nota 82Nueva105.000 €Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 dorm. · 1.346 €/m² · 9 días en RealHuntUna casa tradicional de Prekmurje de alrededor de 1900 en el pueblo tranquilo de Ivanjševci en las colinas de Goričko, cerca de la frontera con…](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
+- [Nota 91Nueva140.000 €Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, PomurjeSpodnji Ivanjci, Pomurje178 m² · 2 dorm. · 787 €/m² · 3 días en RealHuntEsta casa independiente bien mantenida, construida en 1989, se asienta en una parcela de 1.015 m² en un entorno tranquilo y montañoso.](https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
+- [Nota 90Nueva118.000 €Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, EsloveniaPodturn129 m² · 1 dorm. · 915 €/m² · 2 días en RealHuntEsta casa independiente, construida en 1974, se encuentra en una parcela de 2.111 m² bajo el Boč, con vistas abiertas y privacidad.](https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k)
+- [Nota 89Nueva149.900 €Casa renovada de 3 dormitorios con jardín y vistas en Lenart, Slovenske goriceLenart, Slovenske gorice143 m² · 3 dorm. · 1.048 €/m² · 2 días en RealHuntEsta casa independiente, construida en 1980, tiene la fachada, el tejado, las ventanas de PVC de doble acristalamiento y las instalaciones…](https://realhunt.co/es/deal/si-lenart-renovated-detached-house-garden-150k)
+- [Nota 87Nueva229.000 €Casa de dos pisos renovada con viña y bodega abovedada cerca de Gornja RadgonaGornja Radgona, Pomurska204 m² · 6 dorm. · 1.123 €/m² · 10 días en RealHuntUna casa de 204 m² en 6.117 m² de terreno, a cinco minutos en coche del centro de Gornja Radgona, dividida en dos pisos separados de cuatro…](https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
+- [Nota 82Nueva105.000 €Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 dorm. · 1.346 €/m² · 10 días en RealHuntUna casa tradicional de Prekmurje de alrededor de 1900 en el pueblo tranquilo de Ivanjševci en las colinas de Goričko, cerca de la frontera con…](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
 
 ### Compara las 5 viviendas, de más barata a más cara
 
@@ -123,4 +123,4 @@ Estos anuncios proceden de green-acres.fr (3), bolha.com (2). RealHunt no es una
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Eslovenia](https://realhunt.co/es/sitemap/slovenia)
 
 ---
-Fuente: https://realhunt.co/es/homes/slovenia (RealHunt, 2026-11-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/slovenia (RealHunt, 2026-12-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -1,6 +1,6 @@
 # RealHunt: Brazil
 
-> Homes for sale in Brazil on RealHunt, with the buying guide and the costs of buying there. Updated 2026-11-30. 3 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Brazil on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-01. 3 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -32,15 +32,15 @@ Median size
 Top score
 94
 
-Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Brazil)
 
-- [Score 94New€100,733Country house with panoramic views and pool in Itatiba, São Paulo StateItatiba, São Paulo State290 m² · 2 bed · €347/m² · 2 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
-- [Score 92New€120,858Rural 2-bedroom house with pool and garden in Atibaia, São PauloAtibaia, São Paulo280 m² · 2 bed · €432/m² · 2 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
-- [Score 88New€62,6834-bedroom house with garage and front balcony in Cabo Frio, Rio de JaneiroCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 2 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
+- [Score 94New€100,733Country house with panoramic views and pool in Itatiba, São Paulo StateItatiba, São Paulo State290 m² · 2 bed · €347/m² · 3 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
+- [Score 92New€120,858Rural 2-bedroom house with pool and garden in Atibaia, São PauloAtibaia, São Paulo280 m² · 2 bed · €432/m² · 3 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
+- [Score 88New€62,6834-bedroom house with garage and front balcony in Cabo Frio, Rio de JaneiroCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 3 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -103,9 +103,9 @@ Source: https://realhunt.co/data/countries/brazil.md
 
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 30 November 2026, RealHunt lists 3 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 3 homes is €100,733 (€392 per m², from the 3 homes with a known size); the cheapest costs €62,683 and the most expensive €120,858. With 3 homes this is a small sample, so the median for Brazil is a rough guide.
+On 1 December 2026, RealHunt lists 3 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 3 homes is €100,733 (€392 per m², from the 3 homes with a known size); the cheapest costs €62,683 and the most expensive €120,858. With 3 homes this is a small sample, so the median for Brazil is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/brazil · Updated 30 November 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/brazil · Updated 1 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
 
 ## Key facts
@@ -118,7 +118,7 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 | Median size | 280 m² |
 | Cheapest and most expensive | €62,683 · €120,858 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 30 November 2026 |
+| Date of these figures | 1 December 2026 |
 
 ## The 3 homes, best score first
 

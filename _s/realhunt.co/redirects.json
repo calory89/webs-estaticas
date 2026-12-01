@@ -2742,6 +2742,7 @@
  "/es/deal/us-maryland-cape-cod-autumn-175k": "/es/homes/united-states",
  "/es/deal/us-michigan-big-wolf-lake-195k": "/es/homes/united-states",
  "/es/deal/zapopan-64230": "410",
+ "/es/research/new-homes-this-month": "/es/research",
  "/es/sources/homes-bg": "/es/sources",
  "/find": "/research/find-homes",
  "/finds": "/",
@@ -2749,5 +2750,6 @@
  "/open-data": "/research/open-data",
  "/portals": "/research/property-portals",
  "/property-portals": "/research/property-portals",
+ "/research/new-homes-this-month": "/research",
  "/sources/homes-bg": "/sources"
 }

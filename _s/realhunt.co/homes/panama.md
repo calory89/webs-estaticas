@@ -1,6 +1,6 @@
 Title: Houses for sale in Panama (3, from €90,139) · RealHunt
 URL: https://realhunt.co/homes/panama
-Updated: 2026-11-30
+Updated: 2026-12-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Panama
@@ -29,15 +29,15 @@ Median size
 Top score
 95
 
-Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Panama)
 
-- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and garden in David, ChiriquíDavid, Chiriquí179 m² · 3 bed · €504/m² · 2 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and land in Sorá, Panamá OesteSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 2 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
-- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 1 day on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
+- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and garden in David, ChiriquíDavid, Chiriquí179 m² · 3 bed · €504/m² · 3 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and land in Sorá, Panamá OesteSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 3 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
+- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 2 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -95,4 +95,4 @@ These listings come from green-acres.fr (3). RealHunt is not an estate agent and
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Panama](https://realhunt.co/sitemap/panama)
 
 ---
-Source: https://realhunt.co/homes/panama (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/panama (RealHunt, 2026-12-01). Licence CC BY 4.0: quote it with a link to the page.

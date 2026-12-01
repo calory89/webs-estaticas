@@ -1,6 +1,6 @@
 Title: Apartments for sale in Cyprus (5, from €130,000) · RealHunt
 URL: https://realhunt.co/homes/cyprus
-Updated: 2026-11-30
+Updated: 2026-12-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Apartments for sale in Cyprus
@@ -11,9 +11,9 @@ List last changed 28 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€341,000Ready 2-bed flat steps from the beach in Coral Bay, with pool and sea viewsCoral Bay, Paphos84 m² · 2 bed · €4,060/m² · 49 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cy-coral-bay-341k-080655)
-- [CheapestNew€130,000Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, LimassolKaminária, Limassol163 m² · 3 bed · €798/m² · 2 days on RealHunt](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Most space for the moneyNew€130,000Furnished two-bedroom flat with title deeds and a shared pool in Mazotos, LarnacaMazotos, Larnaca70 m² · 2 bed · €1,857/m² · 12 days on RealHuntCommunity fee €108 a month](https://realhunt.co/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Best score€341,000Ready 2-bed flat steps from the beach in Coral Bay, with pool and sea viewsCoral Bay, Paphos84 m² · 2 bed · €4,060/m² · 50 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cy-coral-bay-341k-080655)
+- [CheapestNew€130,000Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, LimassolKaminária, Limassol163 m² · 3 bed · €798/m² · 3 days on RealHunt](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Most space for the moneyNew€130,000Furnished two-bedroom flat with title deeds and a shared pool in Mazotos, LarnacaMazotos, Larnaca70 m² · 2 bed · €1,857/m² · 13 days on RealHuntCommunity fee €108 a month](https://realhunt.co/deal/cy-mazotos-2-bed-pool-130k-477874)
 
 RealHunt lists 5 apartments for sale in Cyprus today, priced from €130,000 to €470,000. The cheapest costs €130,000: [Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, Limassol](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), in Kaminária (163 m², 3 bedrooms). The median price is €187,000 (€2,527/m²), against €110,000 (€1,000/m²) for the 1268 homes on RealHunt in 30 countries.
 Can you buy here? Read this first
@@ -45,17 +45,17 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 5 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/cyprus/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Cyprus)
 
-- [Score 93€341,000Ready 2-bed flat steps from the beach in Coral Bay, with pool and sea viewsCoral Bay, Paphos84 m² · 2 bed · €4,060/m² · 49 days on RealHuntCommunity fee not statedA ready-to-move-in 2-bedroom, 2-bathroom apartment a few steps from the Blue Flag beaches of Coral Bay, west of Paphos.](https://realhunt.co/deal/cy-coral-bay-341k-080655)
-- [Score 90New€130,000Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, LimassolKaminária, Limassol163 m² · 3 bed · €798/m² · 2 days on RealHuntThis move-in ready two-storey detached house is fully furnished and ready to live in as a permanent residence, holiday home or investment.](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Score 84€470,000Sea-front ground-floor flat with a 50 m² terrace and overflow pool in ProtarasProtaras, Famagusta85 m² · 2 bed · €5,529/m² · 49 days on RealHuntCommunity fee not statedA 2020 sea-front ground-floor apartment in Protaras, a stone's throw from Green Bay and Cavo Maris beach and about 5 minutes from Fig Tree Bay.](https://realhunt.co/deal/cy-protaras-470k-585375)
-- [Score 83New€130,000Furnished two-bedroom flat with title deeds and a shared pool in Mazotos, LarnacaMazotos, Larnaca70 m² · 2 bed · €1,857/m² · 12 days on RealHuntCommunity fee €108 a monthA resale two-bedroom apartment with title deeds in a well-kept complex in Mazotos, a coastal village south-west of Larnaca.](https://realhunt.co/deal/cy-mazotos-2-bed-pool-130k-477874)
-- [Score 82New€187,000Fully renovated two-bedroom townhouse with title deeds in Paralimni, FamagustaParalimni, Famagusta74 m² · 2 bed · €2,527/m² · 10 days on RealHuntA two-bedroom townhouse in a quiet residential area of Paralimni, sold with title deeds and fully renovated.](https://realhunt.co/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Score 93€341,000Ready 2-bed flat steps from the beach in Coral Bay, with pool and sea viewsCoral Bay, Paphos84 m² · 2 bed · €4,060/m² · 50 days on RealHuntCommunity fee not statedA ready-to-move-in 2-bedroom, 2-bathroom apartment a few steps from the Blue Flag beaches of Coral Bay, west of Paphos.](https://realhunt.co/deal/cy-coral-bay-341k-080655)
+- [Score 90New€130,000Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, LimassolKaminária, Limassol163 m² · 3 bed · €798/m² · 3 days on RealHuntThis move-in ready two-storey detached house is fully furnished and ready to live in as a permanent residence, holiday home or investment.](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Score 84€470,000Sea-front ground-floor flat with a 50 m² terrace and overflow pool in ProtarasProtaras, Famagusta85 m² · 2 bed · €5,529/m² · 50 days on RealHuntCommunity fee not statedA 2020 sea-front ground-floor apartment in Protaras, a stone's throw from Green Bay and Cavo Maris beach and about 5 minutes from Fig Tree Bay.](https://realhunt.co/deal/cy-protaras-470k-585375)
+- [Score 83New€130,000Furnished two-bedroom flat with title deeds and a shared pool in Mazotos, LarnacaMazotos, Larnaca70 m² · 2 bed · €1,857/m² · 13 days on RealHuntCommunity fee €108 a monthA resale two-bedroom apartment with title deeds in a well-kept complex in Mazotos, a coastal village south-west of Larnaca.](https://realhunt.co/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Score 82New€187,000Fully renovated two-bedroom townhouse with title deeds in Paralimni, FamagustaParalimni, Famagusta74 m² · 2 bed · €2,527/m² · 11 days on RealHuntA two-bedroom townhouse in a quiet residential area of Paralimni, sold with title deeds and fully renovated.](https://realhunt.co/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
 
 ### Compare the 5 homes, cheapest first
 
@@ -157,4 +157,4 @@ These listings come from rightmove.co.uk (3), cy.green-acres.com (1), green-acre
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Cyprus](https://realhunt.co/sitemap/cyprus)
 
 ---
-Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-01). Licence CC BY 4.0: quote it with a link to the page.

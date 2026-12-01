@@ -1,6 +1,6 @@
 Title: Houses for sale in Romania (7, from €48,000) · RealHunt
 URL: https://realhunt.co/homes/romania
-Updated: 2026-11-30
+Updated: 2026-12-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Romania
@@ -11,9 +11,9 @@ List last changed 29 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€95,000Well-maintained 3-bedroom house with garden and cellar in Mașloc, TimișMașloc, Timiș200 m² · 3 bed · €475/m² · 1 day on RealHunt](https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k)
-- [CheapestNew€48,000Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare CountyCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 1 day on RealHunt](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
-- [Most space for the moneyNew€72,000Fully renovated 5-bedroom house with garden and river access in Vașcău, Bihor CountyVașcău, Bihor County150 m² · 5 bed · €480/m² · 2 days on RealHunt](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k)
+- [Best scoreNew€95,000Well-maintained 3-bedroom house with garden and cellar in Mașloc, TimișMașloc, Timiș200 m² · 3 bed · €475/m² · 2 days on RealHunt](https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k)
+- [CheapestNew€48,000Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare CountyCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 2 days on RealHunt](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
+- [Most space for the moneyNew€72,000Fully renovated 5-bedroom house with garden and river access in Vașcău, Bihor CountyVașcău, Bihor County150 m² · 5 bed · €480/m² · 3 days on RealHunt](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k)
 
 RealHunt lists 7 houses for sale in Romania today, priced from €48,000 to €164,900. The cheapest costs €48,000: [Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare County](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k), in Căpleni (112 m², 2 bedrooms). The median price is €89,000 (€539/m²), against €110,000 (€1,000/m²) for the 1268 homes on RealHunt in 30 countries.
 
@@ -35,7 +35,7 @@ Median size
 Top score
 94
 
-Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,13 +43,13 @@ Data of 30 Nov 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Romania)
 
-- [Score 94New€95,000Well-maintained 3-bedroom house with garden and cellar in Mașloc, TimișMașloc, Timiș200 m² · 3 bed · €475/m² · 1 day on RealHuntThis well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot.](https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k)
-- [Score 94New€48,000Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare CountyCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 1 day on RealHuntThis single-storey house has about 112 m² of usable area and was renovated inside in 2014.](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
-- [Score 94New€72,000Fully renovated 5-bedroom house with garden and river access in Vașcău, Bihor CountyVașcău, Bihor County150 m² · 5 bed · €480/m² · 2 days on RealHuntFully renovated house in Vașcău, with the interior renovated in 2018 and the exterior in 2024.](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k)
-- [Score 93New€89,000Well maintained 3-bedroom house with garden and cellar in Mășloc, TimișMășloc, Timiș165 m² · 3 bed · €539/m² · 2 days on RealHuntThis well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space.](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k)
-- [Score 90New€73,500Move-in-ready 3-bedroom house with garage and lake in Lechința, Mureș CountyLechința, Mureș County100 m² · 3 bed · €735/m² · 1 day on RealHuntThis 1970 house has classic-style finishes and is ready to move into.](https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k)
-- [Score 89New€137,000Renovated 3-bedroom house with terrace and garage in Săbăreni, GiurgiuSăbăreni, Giurgiu175 m² · 3 bed · €783/m² · 1 day on RealHuntThe house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and…](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k)
-- [Score 88New€164,900Spacious 5-bedroom house with terraces and garden in Pădureni, TimișPădureni, Timiș192 m² · 5 bed · €859/m² · 1 day on RealHuntThe house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows.](https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k)
+- [Score 94New€95,000Well-maintained 3-bedroom house with garden and cellar in Mașloc, TimișMașloc, Timiș200 m² · 3 bed · €475/m² · 2 days on RealHuntThis well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot.](https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k)
+- [Score 94New€48,000Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare CountyCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 2 days on RealHuntThis single-storey house has about 112 m² of usable area and was renovated inside in 2014.](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
+- [Score 94New€72,000Fully renovated 5-bedroom house with garden and river access in Vașcău, Bihor CountyVașcău, Bihor County150 m² · 5 bed · €480/m² · 3 days on RealHuntFully renovated house in Vașcău, with the interior renovated in 2018 and the exterior in 2024.](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k)
+- [Score 93New€89,000Well maintained 3-bedroom house with garden and cellar in Mășloc, TimișMășloc, Timiș165 m² · 3 bed · €539/m² · 3 days on RealHuntThis well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space.](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k)
+- [Score 90New€73,500Move-in-ready 3-bedroom house with garage and lake in Lechința, Mureș CountyLechința, Mureș County100 m² · 3 bed · €735/m² · 2 days on RealHuntThis 1970 house has classic-style finishes and is ready to move into.](https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k)
+- [Score 89New€137,000Renovated 3-bedroom house with terrace and garage in Săbăreni, GiurgiuSăbăreni, Giurgiu175 m² · 3 bed · €783/m² · 2 days on RealHuntThe house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and…](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k)
+- [Score 88New€164,900Spacious 5-bedroom house with terraces and garden in Pădureni, TimișPădureni, Timiș192 m² · 5 bed · €859/m² · 2 days on RealHuntThe house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows.](https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k)
 
 ### Compare the 7 homes, cheapest first
 
@@ -121,4 +121,4 @@ These listings come from green-acres.fr (7). RealHunt is not an estate agent and
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Romania](https://realhunt.co/sitemap/romania)
 
 ---
-Source: https://realhunt.co/homes/romania (RealHunt, 2026-11-30). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/romania (RealHunt, 2026-12-01). Licence CC BY 4.0: quote it with a link to the page.

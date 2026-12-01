@@ -1,8 +1,8 @@
 {
  "noindex_copies": 18,
  "written_by_hand": {
-  "pages": 1382,
-  "words": 2393970,
+  "pages": 1381,
+  "words": 2392282,
   "english": 106,
   "failed": [
    {
@@ -78,20 +78,20 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k",
+    "english": 1,
+    "words": 1774,
+    "hits": [
+     "map"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
     "words": 1991,
     "hits": [
      "up",
      "up"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k",
-    "english": 1,
-    "words": 1774,
-    "hits": [
-     "map"
     ]
    },
    {
@@ -449,22 +449,22 @@
   "places": {
    "pages": 956,
    "twins": 955,
-   "words": 840445,
+   "words": 841346,
    "english": 4,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3076,
+   "words": 3074,
    "english": 418,
    "by_hand": 2,
-   "spanish_pct": 86.41
+   "spanish_pct": 86.4
   },
   "content": {
    "pages": 593,
    "twins": 591,
-   "words": 464141,
+   "words": 464173,
    "english": 33,
    "by_hand": 44,
    "spanish_pct": 99.99

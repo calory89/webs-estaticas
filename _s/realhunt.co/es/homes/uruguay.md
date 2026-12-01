@@ -1,6 +1,6 @@
 Título: Casas en venta en Uruguay (6, desde 93.425 €) · RealHunt
 URL: https://realhunt.co/es/homes/uruguay
-Actualizado: 2026-11-30
+Actualizado: 2026-12-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Uruguay
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva93.425 €Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 dorm. · 540 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [La más barataNueva150.300 €Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 dorm. · 1.503 €/m² · 10 días en RealHunt](https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
-- [Más metros por el dineroNueva164.607 €Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 dorm. · 547 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
+- [Mejor notaNueva93.425 €Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 dorm. · 540 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [La más barataNueva150.300 €Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 dorm. · 1.503 €/m² · 11 días en RealHunt](https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
+- [Más metros por el dineroNueva164.607 €Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 dorm. · 547 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
 
 RealHunt tiene hoy 6 casas en venta en Uruguay, con precios de 93.425 € a 186.300 €. La más barata cuesta 93.425 €: [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), en Piedras de Afilar (173 m², 2 dormitorios). El precio mediano es de 164.607 € (1.568 €/m²), frente a 110.000 € (1.000 €/m²) de las 1268 viviendas de RealHunt en 30 países.
 
@@ -38,18 +38,18 @@ Mejor nota
 Gastos de compra
 5–8%
 
-Datos del 30 nov 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 6 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Uruguay)
 
-- [Nota 92Nueva93.425 €Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 dorm. · 540 €/m² · 2 días en RealHuntEsta propiedad es una cabaña y un estudio en una parcela de 495 m² en Piedras de Afilar, Canelones.](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [Nota 88Nueva164.607 €Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 dorm. · 547 €/m² · 2 días en RealHuntLa propiedad está en buen estado y comprende dos casas y una cabaña en una parcela de 510 m².](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
-- [Nota 85Nueva180.300 €Casa de techo de madera con chimenea y barbacoa a menos de 100 m del mar, Playa GrandePlaya Grande, Maldonado115 m² · 2 dorm. · 1.568 €/m² · 10 días en RealHuntSe pide US$198.000 (unos €180.300).](https://realhunt.co/es/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
-- [Nota 85Nueva150.300 €Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 dorm. · 1.503 €/m² · 10 días en RealHuntSe pide US$165.000 (unos €150.300).](https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
-- [Nota 82Nueva150.300 €Casa de tres dormitorios recién construida a tres manzanas de la playa en La Paloma, RochaLa Paloma, Rocha90 m² · 3 dorm. · 1.670 €/m² · 10 días en RealHuntSe pide US$165.000 (aproximadamente €150.300).](https://realhunt.co/es/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
-- [Nota 82Nueva186.300 €Casa de tres dormitorios con patio de barbacoa cerca de la rambla en Colonia del SacramentoColonia del Sacramento, Colonia113 m² · 3 dorm. · 1.649 €/m² · 12 días en RealHuntSe pide 205.000 dólares estadounidenses (alrededor de 186.300 €) por una casa de ladrillo de una planta de 113 m² en una parcela de 475 m² en…](https://realhunt.co/es/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
+- [Nota 92Nueva93.425 €Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 dorm. · 540 €/m² · 3 días en RealHuntEsta propiedad es una cabaña y un estudio en una parcela de 495 m² en Piedras de Afilar, Canelones.](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [Nota 88Nueva164.607 €Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 dorm. · 547 €/m² · 3 días en RealHuntLa propiedad está en buen estado y comprende dos casas y una cabaña en una parcela de 510 m².](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
+- [Nota 85Nueva180.300 €Casa de techo de madera con chimenea y barbacoa a menos de 100 m del mar, Playa GrandePlaya Grande, Maldonado115 m² · 2 dorm. · 1.568 €/m² · 11 días en RealHuntSe pide US$198.000 (unos €180.300).](https://realhunt.co/es/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
+- [Nota 85Nueva150.300 €Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 dorm. · 1.503 €/m² · 11 días en RealHuntSe pide US$165.000 (unos €150.300).](https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
+- [Nota 82Nueva150.300 €Casa de tres dormitorios recién construida a tres manzanas de la playa en La Paloma, RochaLa Paloma, Rocha90 m² · 3 dorm. · 1.670 €/m² · 11 días en RealHuntSe pide US$165.000 (aproximadamente €150.300).](https://realhunt.co/es/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
+- [Nota 82Nueva186.300 €Casa de tres dormitorios con patio de barbacoa cerca de la rambla en Colonia del SacramentoColonia del Sacramento, Colonia113 m² · 3 dorm. · 1.649 €/m² · 13 días en RealHuntSe pide 205.000 dólares estadounidenses (alrededor de 186.300 €) por una casa de ladrillo de una planta de 113 m² en una parcela de 475 m² en…](https://realhunt.co/es/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
 
 ### Compara las 6 viviendas, de más barata a más cara
 
@@ -140,4 +140,4 @@ Estos anuncios proceden de infocasas.com.uy (4), green-acres.fr (2). RealHunt no
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Uruguay](https://realhunt.co/es/sitemap/uruguay)
 
 ---
-Fuente: https://realhunt.co/es/homes/uruguay (RealHunt, 2026-11-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/uruguay (RealHunt, 2026-12-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

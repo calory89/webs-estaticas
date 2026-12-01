@@ -32,9 +32,9 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 - [85.000 € · Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia](https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k) · Sperchogeia, Messenia, Peloponnese · nota 96 · 200 m² · 3 dorm.
 - [109.000 € · Casa de pueblo de tres dormitorios con terraza de parra y vistas al mar en Mesenia](https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Mesenia · nota 93 · 116 m² · 3 dorm.
 - [85.000 € · Casa reformada de 3 dormitorios con vistas a la montaña y azotea en Katsidoni, Creta](https://realhunt.co/es/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Creta · nota 93 · 96 m² · 3 dorm.
+- [130.000 € · Dúplex de 3 dormitorios en buen estado con vistas a la montaña y chimenea en Archanes, Creta](https://realhunt.co/es/deal/gr-archanes-mountain-views-maisonette-fireplace-130k) · Archanes, Creta · nota 92 · 190 m² · 3 dorm.
 - [85.000 € · Casa reformada de 3 dormitorios con terraza y vistas a la montaña en Katsidoni, Lasithi](https://realhunt.co/es/deal/gr-katsidoni-renovated-house-mountain-views-85k) · Katsidoni, Lasithi · nota 92 · 96 m² · 3 dorm.
 - [80.000 € · Casa renovada de 3 dormitorios con jardín y chimenea en Mikropoli, Drama](https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k) · Mikropoli, Drama · nota 92 · 148 m² · 3 dorm.
-- [92.000 € · Casa de 2 dormitorios con vistas al mar y terraza en Agios Stefanos, Creta](https://realhunt.co/es/deal/gr-agios-stefanos-sea-view-terrace-fireplace-house-92k) · Agios Stefanos, Creta · nota 92 · 130 m² · 2 dorm.
 
 [Las 69 casas en Grecia](https://realhunt.co/es/homes/greece)
 
@@ -62,4 +62,4 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/greece (RealHunt, 2026-11-30)
+Fuente: https://realhunt.co/es/guide/greece (RealHunt, 2026-12-01)

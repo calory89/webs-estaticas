@@ -1,6 +1,6 @@
 Título: Casas en venta en Panamá (3, desde 90.139 €) · RealHunt
 URL: https://realhunt.co/es/homes/panama
-Actualizado: 2026-11-30
+Actualizado: 2026-12-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Panamá
@@ -29,15 +29,15 @@ Tamaño mediano
 Mejor nota
 95
 
-Datos del 30 nov 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Panama)
 
-- [Nota 95Nueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, ChiriquíDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 2 días en RealHuntEsta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio.](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [Nota 91Nueva143.859 €Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá OesteSorá, Panamá Oeste307 m² · 3 dorm. · 469 €/m² · 2 días en RealHuntEsta casa lista para entrar a vivir en Sorá está amueblada por completo.](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k)
-- [Nota 89Nueva145.680 €Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, PanamáSan Carlos265 m² · 3 dorm. · 550 €/m² · 1 día en RealHuntEsta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023.](https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
+- [Nota 95Nueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, ChiriquíDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 3 días en RealHuntEsta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio.](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [Nota 91Nueva143.859 €Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá OesteSorá, Panamá Oeste307 m² · 3 dorm. · 469 €/m² · 3 días en RealHuntEsta casa lista para entrar a vivir en Sorá está amueblada por completo.](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k)
+- [Nota 89Nueva145.680 €Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, PanamáSan Carlos265 m² · 3 dorm. · 550 €/m² · 2 días en RealHuntEsta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023.](https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -95,4 +95,4 @@ Estos anuncios proceden de green-acres.fr (3). RealHunt no es una inmobiliaria y
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Panamá](https://realhunt.co/es/sitemap/panama)
 
 ---
-Fuente: https://realhunt.co/es/homes/panama (RealHunt, 2026-11-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/panama (RealHunt, 2026-12-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.
