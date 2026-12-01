@@ -36,6 +36,12 @@
         $('.dv-total').textContent = nf(P.length);
         var c = $('#dv-country'); var cs = {}; P.forEach(function (p) { cs[p.country] = (cs[p.country] || 0) + 1; });
         Object.keys(cs).sort(function (a, b) { return cs[b] - cs[a]; }).forEach(function (k) { var o = el('option', null, k + ' (' + cs[k] + ')'); o.value = k; c.appendChild(o); });
+        var mc = {}; P.forEach(function (p) { mc[p.market] = (mc[p.market] || 0) + 1; });
+        var hot = $('.dv-hot'); ['Bali', 'Dubai', 'Phuket', 'Riviera Maya', 'Costa del Sol', 'Lombok', 'Istanbul', 'Algarve', 'Miami', 'Zanzibar', 'Tokyo', 'Northern Cyprus'].forEach(function (m) {
+          if (!mc[m] || !MK[m]) return; var b = el('button', 'dv-chip dv-mk', m + ' ' + mc[m]); b.type = 'button';
+          b.onclick = function () { ev('discover_market', { market: m }); var pts = P.filter(function (p) { return p.market === m; }).map(function (p) { return [p.y, p.x]; });
+            map.flyToBounds(L.latLngBounds(pts).pad(.25), { maxZoom: 12, duration: .8 }); expand(); };
+          hot.appendChild(b); });
         init();
       }).catch(function () { $('.dv-list').innerHTML = '<p class="dv-empty">The map could not load. Refresh the page to try again.</p>'; });
   }
@@ -74,6 +80,17 @@
       var pt = map.project(ll, z), key = Math.floor(pt.x / cell) + ':' + Math.floor(pt.y / cell);
       (g[key] = g[key] || []).push(p);
     });
+    // merge neighbouring cells so bubbles never overlap
+    var cells = Object.keys(g).map(function (k) { var a = g[k], sx = 0, sy = 0; a.forEach(function (p) { var q = map.project(L.latLng(p.y, p.x), z); sx += q.x; sy += q.y; }); return { a: a, x: sx / a.length, y: sy / a.length }; });
+    cells.sort(function (m, n) { return n.a.length - m.a.length; });
+    var out = [];
+    cells.forEach(function (c) {
+      var r = function (n) { return n === 1 ? 17 : Math.min(33, 16 + Math.sqrt(n) * 1.2); };
+      for (var i = 0; i < out.length; i++) { var o = out[i], dx = o.x - c.x, dy = o.y - c.y;
+        if (Math.sqrt(dx * dx + dy * dy) < r(o.a.length) + r(c.a.length) + 4 && !(z >= 15 && o.a.length === 1 && c.a.length === 1)) { o.a = o.a.concat(c.a); return; } }
+      out.push(c);
+    });
+    g = {}; out.forEach(function (c, i) { g[i] = c.a; });
     Object.keys(g).forEach(function (k) {
       var a = g[k];
       if (a.length === 1 && (a[0].exact || z >= 9)) return pin(a[0]);
@@ -112,7 +129,8 @@
     if (!p.exact) th.appendChild(el('i', null, 'Area'));
     var mid = el('div'); mid.appendChild(el('p', 'dv-nm', p.name));
     mid.appendChild(el('div', 'dv-mt', p.market + (p.market !== p.country ? ', ' + p.country : '')));
-    mid.appendChild(el('div', 'dv-mt', (p.ho ? 'Handover ' + p.ho : 'No handover date') + (p.delay > 0 ? ' · ' + p.delay + ' mo late' : '')));
+    var cc = (COMMENTS[p.slug] || []).length;
+    mid.appendChild(el('div', 'dv-mt', (p.ho ? 'Handover ' + p.ho : 'No handover date') + (p.delay > 0 ? ' · ' + p.delay + ' mo late' : '') + (cc ? ' · ' + cc + ' Q&A' : '')));
     var sc = el('div', 'dv-sc ' + tier(p.score), p.score == null ? '?' : p.score); sc.title = 'Transparency score';
     b.appendChild(th); b.appendChild(mid); b.appendChild(sc);
     b.onclick = function () { open(p); };
@@ -143,16 +161,23 @@
       '</div>' +
       '<div class="dv-cta"><a class="dv-p" href="/projects/' + p.slug + '/" data-ev="discover_open_record">See the full record</a>' +
       '<div class="dv-2"><button class="dv-s" type="button" data-k="question">Ask a question</button><button class="dv-s" type="button" data-k="comment">Comment</button></div></div>' +
+      '<button class="dv-share-b" type="button">Share this project</button>' +
       '<h3 class="dv-h2">Questions and comments (' + cms.length + ')</h3>' +
       (cms.length ? cms.map(function (c) { return '<div class="dv-cm"><header><span class="' + (c.dev ? 'dev' : '') + '">' + esc(c.name) + (c.dev ? ' · Verified developer' : '') + '</span><span>' + esc(c.date) + '</span></header>' + esc(c.text) + '</div>'; }).join('')
         : '<p class="dv-mt">No questions yet. Ask the first one: if the developer is verified on Kolaboro, they can answer here.</p>') +
       '<p class="dv-note">Score: Kolaboro transparency score, 0 to 100, from what is published and what official registers confirm. Facts, not a verdict. Comments are written by users and reviewed before they appear. Developers can verify themselves and ask us to remove anything false, with proof.</p>';
+    var sb = D.querySelector('.dv-share-b'); sb.onclick = function () {
+      var url = location.origin + '/discover/#p=' + p.slug, t = p.name + ' on Kolaboro: score ' + (p.score == null ? 'n/a' : p.score + '/100');
+      ev('discover_share', { slug: p.slug });
+      if (navigator.share) { navigator.share({ title: t, url: url }).catch(function () {}); return; }
+      try { navigator.clipboard.writeText(url).then(function () { sb.textContent = 'Link copied'; setTimeout(function () { sb.textContent = 'Share this project'; }, 1800); }); } catch (e) { prompt('Copy this link', url); }
+    };
     D.querySelectorAll('[data-k]').forEach(function (b) { b.onclick = function () { modal(p, b.getAttribute('data-k')); }; });
-    D.classList.add('open'); D.setAttribute('aria-hidden', 'false');
+    D.classList.add('open'); D.setAttribute('aria-hidden', 'false'); root.scrollTop = 0; $('.dv-body', D).scrollTop = 0;
     history.replaceState(null, '', '#p=' + p.slug);
     ev('discover_open_project', { slug: p.slug, market: p.market });
     if (fly || map.getZoom() < 9) map.flyTo([p.y, p.x], p.exact ? 15 : 10, { duration: .7 }); else draw();
-    setTimeout(function () { var x = $('.dv-x', D); x && x.focus(); }, 260);
+    setTimeout(function () { var x = $('.dv-x', D); if (x) x.focus({ preventScroll: true }); root.scrollTop = 0; }, 260);
   }
   function close() { var D = $('.dv-det'); D.classList.remove('open'); D.setAttribute('aria-hidden', 'true'); cur = null; history.replaceState(null, '', location.pathname + location.search); draw(); }
 

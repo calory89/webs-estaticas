@@ -1,7 +1,7 @@
 /* kolaboro.com /discover/ — Discovery Map (v1, 1 Dec 2026) */
 .dv,.dv-mod{--dv-ink:#17212B;--dv-sea:#155C75;--dv-hi:#FF5B14;--dv-line:#DDE3E3;--dv-muted:#56636F;--dv-bg:#F4F6F5;--dv-g:#1F8A5B;--dv-a:#C98A00;--dv-r:#C2410C;
 }
-.dv{position:relative;height:calc(100svh - 64px);min-height:520px;display:grid;grid-template-columns:400px 1fr;background:var(--dv-bg);color:var(--dv-ink);overflow:hidden}
+.dv{position:relative;height:calc(100svh - 64px);min-height:520px;display:grid;grid-template-columns:400px 1fr;background:var(--dv-bg);color:var(--dv-ink);overflow:hidden;overflow:clip}
 .dv *{box-sizing:border-box}
 .dv-side{display:flex;flex-direction:column;min-height:0;background:#fff;border-right:1px solid var(--dv-line);z-index:500}
 .dv-top{padding:16px 16px 10px;border-bottom:1px solid var(--dv-line)}
@@ -47,7 +47,7 @@
 .dv-cl em{display:block;font-style:normal;font-size:.62rem;font-weight:600;opacity:.9;line-height:1;margin-top:-2px;max-width:90%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .leaflet-div-icon.dv-ic{background:none;border:0}
 /* detail sheet */
-.dv-det{position:absolute;top:0;left:0;bottom:0;width:400px;background:#fff;z-index:700;display:flex;flex-direction:column;transform:translateX(-102%);transition:transform .25s ease;box-shadow:4px 0 20px rgba(23,33,43,.12)}
+.dv-det{position:absolute;top:0;left:0;bottom:0;width:400px;background:#fff;z-index:1100;display:flex;flex-direction:column;transform:translateX(-102%);transition:transform .25s ease;box-shadow:4px 0 20px rgba(23,33,43,.12)}
 .dv-det.open{transform:none}
 .dv-hero{position:relative;height:210px;flex:none;background:#cfd8d8 center/cover no-repeat}
 .dv-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0,transparent 35%,transparent 55%,rgba(0,0,0,.6) 100%)}
@@ -107,10 +107,11 @@
   .dv-sheet-h{display:block;width:100%;min-height:28px;border:0;background:none;cursor:pointer;padding:8px 0 0}
   .dv-sheet-h::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:#C5CDCD;margin:0 auto}
   .dv-top{padding:4px 14px 8px}
-  .dv-h1{font-size:1.1rem}.dv-sub{display:none}
-  .dv-det{width:100%;top:auto;height:88%;border-radius:18px 18px 0 0;transform:translateY(105%)}
+  .dv-h1{font-size:1.1rem}.dv-sub{display:none}.dv-hot-l{display:none}
+  .dv-side{z-index:1050}
+  .dv-det{position:fixed;inset:0;width:100%;height:auto;border-radius:0;transform:translateY(105%);z-index:3000}
   .dv-det.open{transform:none}
-  .dv-hero{height:180px;border-radius:18px 18px 0 0}
+  .dv-hero{height:190px}
   .dv-legend{display:none}
   .dv-tools{top:10px;right:10px}
 }
@@ -122,3 +123,10 @@
 .dv-hero{overflow:hidden}
 .dv-x,.dv-cap,.dv-share{z-index:3}
 .dv-hero::after{z-index:2}
+
+.dv-share-b{display:block;width:100%;min-height:44px;border:0;background:none;color:var(--dv-sea);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.dv-hot{display:flex;gap:6px;overflow-x:auto;padding:8px 0 0;scrollbar-width:none}
+.dv-hot::-webkit-scrollbar{display:none}
+.dv-hot:empty{display:none}
+.dv-mk{min-height:32px;font-size:.8rem;background:#E2EEF2;border-color:#E2EEF2;color:#155C75}
+.dv-hot-l{font-size:.75rem;color:var(--dv-muted);margin:8px 0 0;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
