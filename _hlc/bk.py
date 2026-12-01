@@ -45,6 +45,10 @@ def with_dates(u, checkin, checkout=None, adults=2):
     ci = (checkin or '')[:10]
     if not re.match(r'\d{4}-\d{2}-\d{2}$', ci) or not u or 'booking.com' not in unquote(u):
         return u
+    # Monetización ronda 4 (1-dic-2026): con fechas ya pasadas Booking da error o vacía la búsqueda (80 páginas de
+    # hubs y rutas tenían el botón de hoteles con un checkin de noviembre). Sin fechas, Booking las pide y el enlace sirve.
+    if ci <= datetime.date.today().isoformat():
+        return u
     co = (checkout or '')[:10]
     if not re.match(r'\d{4}-\d{2}-\d{2}$', co) or co <= ci:
         co = (datetime.date.fromisoformat(ci) + datetime.timedelta(days=3)).isoformat()

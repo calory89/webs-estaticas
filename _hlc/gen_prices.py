@@ -241,6 +241,24 @@ def src_box(url, checked, en):
     return f'<p class="pm-src" style="font-size:14px;color:#555;overflow-wrap:anywhere">Fuente: datos propios de Happy Low Cost (precios consultados en Kiwi.com, última consulta del {fd(checked)}). Para citar esta página: <a href="{url}">{url}</a></p>'
 
 
+# ---------- monetización ronda 4 (1/2-dic-2026): "Dónde dormir en X" en hubs a/to y frase de hotel en hubs desde/from ----------
+def _m4_dest(name, r0, f0, en):
+    try:
+        import money_r4
+        ll = G.dest_ll({"destino": r0['dest'], "destino_iata": r0.get('dest_iata')})
+        return money_r4.dest_block(name, r0['dest'], en, ll, f0.get('ejemplo_ida'), f0.get('ejemplo_vuelta'))
+    except Exception:
+        return ''
+
+
+def _m4_orig(lst, en, dname):
+    try:
+        import money_r4
+        return money_r4.orig_line([(dname(r), r['dest'], r['price_from'], (r.get('facts') or {}).get('ejemplo_ida'), (r.get('facts') or {}).get('ejemplo_vuelta')) for r in lst], en)
+    except Exception:
+        return ''
+
+
 # ---------- destino ----------
 def dest_page(d, lst, meses, en, en_slug, guide):
     lst = sorted(lst, key=lambda r: r['price_from'])
@@ -420,6 +438,7 @@ def dest_page(d, lst, meses, en, en_slug, guide):
             + table(lst, en, T('Salida', 'Departure'), oname, link)
             + f'<p class="pm-note">{e(T(f"Precios de ida y vuelta en clase turista para 1 adulto, consultados en Kiwi.com (última consulta: {fd(checked)}). Habitual es la mediana de los precios que vimos. Los precios cambian cada día.", f"Return prices in economy for 1 adult, checked on Kiwi.com (last search: {fd(checked, True)}). Usual is the median of the prices we saw. Prices change every day."))}</p>'
             + src_box(url, checked, en)
+            + _m4_dest(name, r0, f0, en)
             + (f'<h2>{T("Cuándo es más barato volar a " + name, "When it is cheapest to fly to " + name)}</h2>{mt}' if mt else '')
             + ('' if en else f'<section class="hlc-rel"><h2 data-rel-h>Chollos de hoy a {e(name)}</h2><div class="dc-grid" data-hlc-deals data-max="4" data-dest="{e(d)}"></div><div class="hlc-row"><a class="hlc-btn o" href="/chollos/">Todos los chollos de hoy</a></div></section>')
             + f'<h2>{T("Preguntas frecuentes", "FAQ")}</h2><div class="txt guide">' + ''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in qas) + '</div>'
@@ -540,6 +559,7 @@ def orig_page(o, lst, en, en_slug):
             + QA_BOX(T, qa_ + alias_txt(oname, en)) +
             f'<p style="font-size:18px;max-width:820px">{e(lead)}</p>'
             f'<div class="pm-stats"><div><b>{lst[0]["price_from"]} €</b><span>{T("el destino más barato", "cheapest destination")}</span></div><div><b>{len(under)}</b><span>{T("destinos por menos de 100 €", "destinations under 100 €")}</span></div><div><b>{len(direct)}</b><span>{T("con vuelo directo", "with direct flights")}</span></div><div><b>{len(lst)}</b><span>{T("destinos", "destinations")}</span></div></div>'
+            + _m4_orig(lst, en, dname) +
             f'<div class="hlc-row" style="margin:18px 0 6px"><a class="hlc-btn o" href="{T("/chollos/?aero=" + os_, "/en/deals/")}">{T("Chollos de hoy desde " + oname, "Today’s deals")}</a>' + ('' if en else '<a class="hlc-btn o" href="/alertas/">Crear alerta gratis</a>') + '</div>'
             + budget_blocks(lst, en, dname, link)
             + f'<h2>{T("Precio a cada destino", "Price to each destination")}</h2><input type="search" class="pm-q" placeholder="{T("Filtra por destino", "Filter by destination")}" aria-label="{T("Filtrar", "Filter")}">'

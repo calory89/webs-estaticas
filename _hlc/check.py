@@ -442,6 +442,19 @@ try:
         errors.append(f'{len(_two)} página(s) con dos enlaces de afiliado en el mismo párrafo (money.py): ' + ', '.join(_two[:5]))
     if _old:
         errors.append(f'{len(_old)} página(s) con afiliados fuera de CJ (Skyscanner, Civitatis, Amazon): ' + ', '.join(_old[:5]))
+    # ronda 4 (1-dic-2026): Booking o GetYourGuide con fechas ya pasadas (Booking da error). En hubs, que se regeneran
+    # siempre, es error (bk.with_dates ya no las pone); en el resto, aviso: tools/strip_past_dates.py las quita.
+    _today = __import__('datetime').date.today().isoformat()
+    _past_hub, _past = [], []
+    for _f in dict.fromkeys(_files):
+        if os.path.isfile(_f):
+            _t = open(_f, encoding='utf-8', errors='ignore').read()
+            if any(_d <= _today for _d in re.findall(r'(?:checkin|date_from)%3D(\d{4}-\d{2}-\d{2})', _t)):
+                (_past_hub if re.match(r'(vuelos/(a|desde)|en/flights/(to|from))/', _f) else _past).append(_f)
+    if _past_hub:
+        errors.append(f'{len(_past_hub)} hub(s) con enlace de hotel o actividad con fechas pasadas: ' + ', '.join(_past_hub[:5]))
+    if _past:
+        warns.append(f'{len(_past)} página(s) con enlace de hotel o actividad con fechas pasadas (python3 _hlc/tools/strip_past_dates.py): ' + ', '.join(_past[:5]))
 except Exception as _ex:
     warns.append(f'no se pudo revisar enlaces de afiliado: {_ex}')
 print(json.dumps({'paginas': len(set(scope)), 'ficheros': nfiles, 'reglas': nrules, 'errores': len(errors), 'avisos': len(warns), 'profundidad': DEPTH_STATS}, ensure_ascii=False))
