@@ -13,6 +13,20 @@
  ],
  "items": [
   {
+   "id": "https://kolaboro.com/shipping/#d-2026-11-30",
+   "url": "https://kolaboro.com/changelog/2026-11-30/",
+   "title": "30 November 2026: 2 changes shipped",
+   "content_text": "- Restore _lovable to b24aaf4 (undo wrong publish from main)\n- Publicar _lovable\n\nSummary taken from the day's commit subjects.",
+   "content_html": "<ul><li>Restore _lovable to b24aaf4 (undo wrong publish from main)</li><li>Publicar _lovable</li></ul><p>Summary taken from the day&#x27;s commit subjects.</p>",
+   "date_published": "2026-11-30T00:00:00Z",
+   "date_modified": "2026-11-30T23:13:10Z",
+   "_kolaboro": {
+    "ships": 2,
+    "data_updates": 11,
+    "method": "deterministic"
+   }
+  },
+  {
    "id": "https://kolaboro.com/shipping/#d-2026-11-27",
    "url": "https://kolaboro.com/changelog/2026-11-27/",
    "title": "27 November 2026: 96 changes shipped",
