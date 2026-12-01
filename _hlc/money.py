@@ -186,9 +186,10 @@ def box(name, lang='es', key=None, sid='hlc-guia-caja'):
                                    f'rel="sponsored nofollow noopener" data-hlc="m_caja_{kind}"'
                                    + (f' data-tvcity="{_h.escape(name)}"' if kind == 'hotel' else '') + f'>{t}</a>')
     links = (btn(h, bh, '', 'hotel') if h else '') + btn(g, bg, ' g', 'gyg')
-    return (f'<aside class="hlc-mbox" {MARK} style="margin:24px 0;padding:16px 18px;border:1px solid #f0d9cf;'
+    # <div role="note"> y no <aside>: un <aside> dentro de <article> da landmark-complementary-is-top-level en axe (ronda 3)
+    return (f'<div role="note" class="hlc-mbox" {MARK} style="margin:24px 0;padding:16px 18px;border:1px solid #f0d9cf;'
             f'border-radius:14px;background:#fff8f4"><p style="margin:0 0 12px">{txt}</p>'
-            f'<div style="display:flex;flex-wrap:wrap;gap:10px">{links}</div></aside>')
+            f'<div style="display:flex;flex-wrap:wrap;gap:10px">{links}</div></div>')
 
 
 def extra(page, name, lang='es', key=None, slug=None):
@@ -256,3 +257,16 @@ def guide(page, name, lang='es', key=None, slug=None):
     if m and len(re.sub(r'<[^>]+>', ' ', body[:m.start()]).split()) >= 350:
         body = body[:m.start()] + bx + body[m.start():]
     return page[:a] + body + page[b:]
+
+
+# Monetización ronda 3: entradas de _hlc/money_r3.py (guías de los puestos 31-45 de GSC). PAGE se suma a la de arriba;
+# WRAP y ADD se aplican al final de guide() para que sobrevivan al regenerar las guías (gen_deals / gen_en).
+try:
+    import money_r3 as _R3
+    PAGE.update(_R3.PAGE)
+    _guide_r12 = guide
+
+    def guide(page, name, lang='es', key=None, slug=None):  # noqa: F811
+        return _R3.apply(_guide_r12(page, name, lang, key, slug), lang, slug)[0]
+except ImportError:
+    pass
