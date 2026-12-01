@@ -13,6 +13,13 @@
   var OSM = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
   var P = [], MK = {}, COMMENTS = {}, map, layer, satOn = false, tiles = {}, cur = null, filt = { score: 0, yr: '', q: '' }, shown = 30, visible = [];
 
+  // Projects shown on the map that are not in the scored dataset yet. Eco Beach City: Kolaboro's founder is behind it,
+  // so it is listed with the same facts-only rules and an explicit disclosure, never with a score Kolaboro gave itself.
+  var EXTRA = [{ slug: 'eco-beach-city', name: 'Eco Beach City', market: 'Sumba', country: 'Indonesia', lat: null, lng: null, area: [-9.3844, 119.5402],
+    ho: null, permit: null, score: null, delay: null, reg: null,
+    ext: { url: 'https://ecobeachcity.com/', label: "Developer's website" },
+    rating: { label: 'Booking.com guest rating, operating villas', value: '9.4', url: 'https://www.booking.com/hotel/id/pool-villa-in-beachfront-residence.html' },
+    disclose: 'Disclosure: Kolaboro\u2019s founder is also the developer of Eco Beach City. It is listed with the same rules as every other project, and Kolaboro does not score it.' }];
   var tier = function (s) { return s == null ? 'n' : s >= 70 ? 'g' : s >= 45 ? 'a' : 'r'; };
   var tileXY = function (lat, lng, z) {
     var n = Math.pow(2, z), x = Math.floor((lng + 180) / 360 * n), r = lat * Math.PI / 180;
@@ -33,6 +40,7 @@
           return { slug: r[0], name: r[1], market: r[2], country: r[3], lat: r[4], lng: r[5], ho: r[6], permit: r[7], score: r[8], delay: r[9], reg: r[10],
             exact: ex, y: ex ? r[4] : m[0], x: ex ? r[5] : m[1], k: (r[1] + ' ' + r[2] + ' ' + r[3]).toLowerCase() };
         }).filter(function (p) { return p.y != null; });
+        EXTRA.forEach(function (e) { e.exact = false; e.y = e.area[0]; e.x = e.area[1]; e.extra = true; e.k = (e.name + ' ' + e.market + ' ' + e.country).toLowerCase(); P.push(e); });
         $('.dv-total').textContent = nf(P.length);
         var c = $('#dv-country'); var cs = {}; P.forEach(function (p) { cs[p.country] = (cs[p.country] || 0) + 1; });
         Object.keys(cs).sort(function (a, b) { return cs[b] - cs[a]; }).forEach(function (k) { var o = el('option', null, k + ' (' + cs[k] + ')'); o.value = k; c.appendChild(o); });
@@ -154,18 +162,20 @@
     $('.dv-body', D).innerHTML =
       '<div class="dv-row">' + ring(p.score) + '<div><h2 class="dv-title">' + esc(p.name) + '</h2><p class="dv-loc">' + esc(p.market) + (p.market !== p.country ? ', ' + esc(p.country) : '') + '</p></div></div>' +
       '<div class="dv-facts">' +
-        '<div class="dv-f"><span>Handover</span><b>' + (p.ho || 'Not published') + '</b></div>' +
-        '<div class="dv-f"><span>Delay on record</span><b class="' + (p.delay > 0 ? 'r' : '') + '">' + (p.delay > 0 ? p.delay + ' months' : 'None recorded') + '</b></div>' +
-        '<div class="dv-f"><span>Permit number</span><b class="' + (p.permit ? 'g' : 'r') + '">' + (p.permit ? 'Published' : 'Not published') + '</b></div>' +
-        '<div class="dv-f"><span>Official register</span><b>' + (p.reg ? p.reg + ' fact' + (p.reg > 1 ? 's' : '') : 'No match yet') + '</b></div>' +
+        '<div class="dv-f"><span>Handover</span><b>' + (p.ho || (p.extra ? 'Not checked yet' : 'Not published')) + '</b></div>' +
+        '<div class="dv-f"><span>Delay on record</span><b class="' + (p.delay > 0 ? 'r' : '') + '">' + (p.delay > 0 ? p.delay + ' months' : (p.extra ? 'Not checked yet' : 'None recorded')) + '</b></div>' +
+        '<div class="dv-f"><span>Permit number</span><b class="' + (p.permit == null ? '' : p.permit ? 'g' : 'r') + '">' + (p.permit == null ? 'Not checked yet' : p.permit ? 'Published' : 'Not published') + '</b></div>' +
+        '<div class="dv-f"><span>Official register</span><b>' + (p.reg ? p.reg + ' fact' + (p.reg > 1 ? 's' : '') : (p.extra ? 'Not checked yet' : 'No match yet')) + '</b></div>' +
       '</div>' +
-      '<div class="dv-cta"><a class="dv-p" href="/projects/' + p.slug + '/" data-ev="discover_open_record">See the full record</a>' +
+      (p.rating ? '<a class="dv-rate" href="' + p.rating.url + '" target="_blank" rel="noopener"><b>' + esc(p.rating.value) + '</b><span>' + esc(p.rating.label) + '</span></a>' : '') +
+      (p.disclose ? '<p class="dv-disc">' + esc(p.disclose) + '</p>' : '') +
+      '<div class="dv-cta">' + (p.ext ? '<a class="dv-p" href="' + p.ext.url + '" target="_blank" rel="noopener" data-ev="discover_open_dev">' + esc(p.ext.label) + '</a>' : '<a class="dv-p" href="/projects/' + p.slug + '/" data-ev="discover_open_record">See the full record</a>') +
       '<div class="dv-2"><button class="dv-s" type="button" data-k="question">Ask a question</button><button class="dv-s" type="button" data-k="comment">Comment</button></div></div>' +
       '<button class="dv-share-b" type="button">Share this project</button>' +
       '<h3 class="dv-h2">Questions and comments (' + cms.length + ')</h3>' +
       (cms.length ? cms.map(function (c) { return '<div class="dv-cm"><header><span class="' + (c.dev ? 'dev' : '') + '">' + esc(c.name) + (c.dev ? ' · Verified developer' : '') + '</span><span>' + esc(c.date) + '</span></header>' + esc(c.text) + '</div>'; }).join('')
         : '<p class="dv-mt">No questions yet. Ask the first one: if the developer is verified on Kolaboro, they can answer here.</p>') +
-      '<p class="dv-note">Score: Kolaboro transparency score, 0 to 100, from what is published and what official registers confirm. Facts, not a verdict. Comments are written by users and reviewed before they appear. Developers can verify themselves and ask us to remove anything false, with proof.</p>';
+      (p.extra ? '<p class="dv-note">Not in the scored dataset yet. ' : '<p class="dv-note">') + 'Score: Kolaboro transparency score, 0 to 100, from what is published and what official registers confirm. Facts, not a verdict. Comments are written by users and reviewed before they appear. Developers can verify themselves and ask us to remove anything false, with proof.</p>';
     var sb = D.querySelector('.dv-share-b'); sb.onclick = function () {
       var url = location.origin + '/discover/#p=' + p.slug, t = p.name + ' on Kolaboro: score ' + (p.score == null ? 'n/a' : p.score + '/100');
       ev('discover_share', { slug: p.slug });
@@ -254,6 +264,10 @@
     satOn = !satOn; this.setAttribute('aria-pressed', satOn);
     if (satOn) { map.removeLayer(tiles.osm); tiles.sat.addTo(map); } else { map.removeLayer(tiles.sat); tiles.osm.addTo(map); }
     ev('discover_satellite', { on: satOn });
+  };
+  $('[data-rnd]').onclick = function () {
+    var pool = P.filter(function (p) { return p.score >= 70 && p.exact; }); if (!pool.length) return;
+    var p = pool[Math.floor(Math.random() * pool.length)]; ev('discover_surprise', { slug: p.slug }); open(p, true);
   };
   $('[data-loc]').onclick = function () {
     if (!navigator.geolocation) return;

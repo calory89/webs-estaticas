@@ -130,3 +130,9 @@
 .dv-hot:empty{display:none}
 .dv-mk{min-height:32px;font-size:.8rem;background:#E2EEF2;border-color:#E2EEF2;color:#155C75}
 .dv-hot-l{font-size:.75rem;color:var(--dv-muted);margin:8px 0 0;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+
+.dv-rate{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:0 0 10px;border-radius:12px;background:#EEF3FF;color:#17212B;text-decoration:none}
+.dv-rate b{display:grid;place-items:center;min-width:44px;height:36px;border-radius:8px 8px 8px 0;background:#003B95;color:#fff;font-size:1rem}
+.dv-rate span{font-size:.86rem;font-weight:600}
+.dv-disc{font-size:.84rem;line-height:1.45;padding:10px 12px;border-left:3px solid #C98A00;background:#FFF8E6;border-radius:0 10px 10px 0;margin:0 0 10px}
+@media (max-width:860px){.dv-rl{display:none}}
