@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://realhunt.co/agents</loc></url>
+  <url><loc>https://realhunt.co/agents</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://realhunt.co/ecobeachcity</loc></url>
   <url><loc>https://realhunt.co/extension</loc></url>
   <url><loc>https://realhunt.co/network</loc></url>
-  <url><loc>https://realhunt.co/network/reservation-contract</loc></url>
+  <url><loc>https://realhunt.co/network/reservation-contract</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://realhunt.co/sitemap</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap"/></url>
   <url><loc>https://realhunt.co/sitemap/blog</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/blog"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/blog"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/blog"/></url>
   <url><loc>https://realhunt.co/sitemap/brazil</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/brazil"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/brazil"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/brazil"/></url>
@@ -30,7 +30,7 @@
   <url><loc>https://realhunt.co/sitemap/italy</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/italy"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/italy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/italy"/></url>
   <url><loc>https://realhunt.co/sitemap/japan</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/japan"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/japan"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/japan"/></url>
   <url><loc>https://realhunt.co/sitemap/mexico</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/mexico"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/mexico"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/mexico"/></url>
-  <url><loc>https://realhunt.co/sitemap/more</loc><lastmod>2026-11-28</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/more"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/more"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/more"/></url>
+  <url><loc>https://realhunt.co/sitemap/more</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/more"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/more"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/more"/></url>
   <url><loc>https://realhunt.co/sitemap/netherlands</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/netherlands"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/netherlands"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/netherlands"/></url>
   <url><loc>https://realhunt.co/sitemap/new-builds</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://realhunt.co/sitemap/panama</loc><xhtml:link rel="alternate" hreflang="en" href="https://realhunt.co/sitemap/panama"/><xhtml:link rel="alternate" hreflang="es" href="https://realhunt.co/es/sitemap/panama"/><xhtml:link rel="alternate" hreflang="x-default" href="https://realhunt.co/sitemap/panama"/></url>

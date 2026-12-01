@@ -2084,6 +2084,20 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 
 
 ---
+Source: https://realhunt.co/research/new-builds
+
+## State of cheap new builds
+
+A monthly report on the new-build homes under €100,000 that RealHunt tracks: how many there are, the cheapest countries and the median starting prices. Free to quote with a link to this page.
+
+### Where the figures come from
+
+Starting prices published by each developer and checked by RealHunt. They are asking prices, not sale prices, and they can change.
+
+See also [the Top 100 new builds by destination](https://realhunt.co/top), [prices by country](https://realhunt.co/research/prices) and [all our research](https://realhunt.co/research).
+
+
+---
 Source: https://realhunt.co/research/open-data (updated 2026-12-01)
 
 Open data
@@ -2273,69 +2287,59 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 
 
 ---
-Source: https://realhunt.co/research/sea-homes-under-100000 (updated 2026-12-01)
+Source: https://realhunt.co/research/years-of-salary (updated 2026-12-01)
 
 RealHunt data
 
-## Homes by the sea under €100,000: where they are, country by country (2026)
+## How many years of average net pay a cheap home costs, by country (2026)
 
-RealHunt lists 86 homes by the sea at or under €100,000, in 13 countries. Most are in Denmark (16), Spain (16), Japan (14). The cheapest is Japanese home with a sakura garden in Usuki, Oita, Japan, at €19,320.
+The median home on RealHunt costs 1.5 years of average net pay in Germany and 8 in the Netherlands, among the 11 countries with at least 10 homes and Eurostat earnings data. In Germany that is a median asking price of €55,000 against net earnings of €36,535 a year.
 
-Homes checked by a person, at their asking price on 1 December 2026. Countries with fewer than 3 such homes are counted but not charted.
+Prices: 1,044 homes on RealHunt, 1 December 2026. Pay: Eurostat, annual net earnings of a single person without children on the average wage, 2025. These are cheap homes chosen by a person, not each country's average home.
 
-Updated 1 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/sea-homes-under-100000.csv) · [Markdown version](https://realhunt.co/research/sea-homes-under-100000.md) · How to cite
-Homes by the sea at or under €100,000, by countryNumber of homes on RealHunt, 1 December 2026. In brackets, the median price.
+Updated 1 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/years-of-salary.csv) · [Markdown version](https://realhunt.co/research/years-of-salary.md) · How to cite
+Years of average net pay that the median home on RealHunt costsMedian asking price divided by yearly net earnings (Eurostat 2025), fewest years first. 1 December 2026.
 
-- Denmark median €93,200 16
-- Spain median €97,000 16
-- Japan median €54,300 14
-- Italy median €39,000 8
-- Greece median €80,000 7
-- Bulgaria median €69,000 6
-- Canada median €92,552 6
-- Sweden median €64,000 4
-- Mexico median €97,100 4
+- Germany 18 homes 1.5
+- Sweden 37 homes 1.8
+- Denmark 227 homes 2.2
+- Italy 108 homes 3.5
+- France 307 homes 3.8
+- Poland 35 homes 4
+- Bulgaria 11 homes 4.6
+- Spain 172 homes 4.6
+- Greece 69 homes 6
+- Cyprus small sample: 5 homes 6.6
+- Portugal 37 homes 6.7
+- Netherlands 18 homes 8
 
-Hatched bar: fewer than 5 homes.
+Hatched bar: fewer than 10 homes, read with care.
 
-### Homes by the sea at or under €100,000: where they are
+### Years of pay to buy the median home, by country: the table
 
-Country | Homes | From | Median price | Median size | Where they are | Best-scored home
-[Denmark](https://realhunt.co/homes/denmark) | 16 | €35,400 | €93,200 | 115 m² | Falster (3), North Jutland (3), near Skælskør (2), Thy (2) | [182 m² family villa between forest and water, 84 min from Copenhagen](https://realhunt.co/deal/dk-orehoved-80k-12ff7b)
-€79,800 · score 97
-[Spain](https://realhunt.co/homes/spain) | 16 | €49,000 | €97,000 | 59 m² | Alicante (5), Murcia (3), Almería (2), Alpujarra (Granada) (1) | [Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380)
-€55,000 · score 94
-[Japan](https://realhunt.co/homes/japan) | 14 | €19,320 | €54,300 | 91 m² | Wakayama (3), Hyogo (2), Kanagawa (2), Kyoto (2) | [Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430)
-€19,910 · score 91
-[Italy](https://realhunt.co/homes/italy) | 8 | €28,000 | €39,000 | 55 m² | Calabria (4), Sicily (2), Imperia (1), Sardinia (1) | [Holiday flat with a big sea-view terrace and garden in Calabria](https://realhunt.co/deal/it-falconara-torremezzo-sea-terrace-29k-942544)
-€29,000 · score 91
-[Greece](https://realhunt.co/homes/greece) | 7 | €68,000 | €80,000 | 80 m² | Crete (2), Samos (Greece) (2), Crete (Greece) (1), North Evia (Greece) (1) | [House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia](https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k)
-€85,000 · score 96
-[Bulgaria](https://realhunt.co/homes/bulgaria) | 6 | €58,900 | €69,000 | 90 m² | Kavarna (Black Sea) (4), Burgas (1), Varna (1) | [Furnished two-bedroom flat with a sea view in a gated complex in Kavarna](https://realhunt.co/deal/bg-kavarna-66k-89698)
-€66,000 · score 94
-[Canada](https://realhunt.co/homes/canada) | 6 | €62,901 | €92,552 | 107 m² | Newfoundland (2), Nova Scotia (2), Minganie-Basse-Côte-Nord (1), New Brunswick (1) | [Updated 2-bed house in Glace Bay, Nova Scotia](https://realhunt.co/deal/glace-bay-86962)
-€86,962 · score 94
-[Sweden](https://realhunt.co/homes/sweden) | 4 | €59,000 | €64,000 | 50 m² | Medelpad (1), Norrbotten (1), Västerbotten (1), Västernorrland (1) | [Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv)
-€59,000 · score 92
-[Mexico](https://realhunt.co/homes/mexico) | 4 | €83,298 | €97,100 | 65 m² | Sinaloa (4) | [2-bed apartment in Mazatlán, Sinaloa](https://realhunt.co/deal/mazatlan-98621)
-€98,621 · score 86
-[United States](https://realhunt.co/homes/united-states) | 2 | €88,800 | €95,089 | n/a | South Carolina (1), Texas (1) | [Renovated 2-bed house in Beeville, Texas](https://realhunt.co/deal/beeville-95089)
-€95,089 · score 81
-[Guatemala](https://realhunt.co/homes/guatemala) | 1 | €84,781 | €84,781 | n/a | Escuintla (1) | [5-bedroom Caribbean-style beach house with private pool and garden in Iztapa, Escuintla](https://realhunt.co/deal/gt-iztapa-caribbean-beach-house-pool-85k)
-€84,781 · score 93
-[South Africa](https://realhunt.co/homes/south-africa) | 1 | €85,423 | €85,423 | n/a | Western Cape (1) | [Move-in ready 2-bedroom cottage with garage and beach access in Gansbaai, Western Cape](https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k)
-€85,423 · score 86
-[Uruguay](https://realhunt.co/homes/uruguay) | 1 | €93,425 | €93,425 | n/a | Canelones (1) | [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-€93,425 · score 92
+Country | Years of net pay | Median asking price | Net earnings a year (2025) | Homes
+[Germany](https://realhunt.co/homes/germany) | 1.5 | €55,000 | €36,535 | 18
+[Sweden](https://realhunt.co/homes/sweden) | 1.8 | €72,000 | €38,950 | 37
+[Denmark](https://realhunt.co/homes/denmark) | 2.2 | €99,900 | €45,430 | 227
+[Italy](https://realhunt.co/homes/italy) | 3.5 | €97,000 | €27,788 | 108
+[France](https://realhunt.co/homes/france) | 3.8 | €123,735 | €32,346 | 307
+[Poland](https://realhunt.co/homes/poland) | 4 | €75,398 | €19,086 | 35
+[Bulgaria](https://realhunt.co/homes/bulgaria) | 4.6 | €66,000 | €14,450 | 11
+[Spain](https://realhunt.co/homes/spain) | 4.6 | €125,000 | €27,041 | 172
+[Greece](https://realhunt.co/homes/greece) | 6 | €130,000 | €21,498 | 69
+[Cyprus](https://realhunt.co/homes/cyprus) (small sample) | 6.6 | €187,000 | €28,340 | 5
+[Portugal](https://realhunt.co/homes/portugal) | 6.7 | €142,900 | €21,449 | 37
+[Netherlands](https://realhunt.co/homes/netherlands) | 8 | €325,000 | €40,793 | 18
 
-Every home by the sea, at any price, is in the lists by country, for example [cheap houses by what you are looking for](https://realhunt.co/cheap-houses).
+Earnings source: [Eurostat, annual net earnings (earn_nt_net)](https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table?lang=en), single person without children earning 100% of the average wage, 2025; table updated by Eurostat on 10 November 2026, read on 14 November 2026.
 
 ### Method and limits
 
 - RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,268 chosen listings (44% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
-- By the sea: within 5 km of the coast when the distance is known, otherwise homes filed by a person under beach and coast.
-- The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.
+- Years = median asking price ÷ annual net earnings. It ignores taxes and fees of the purchase, interest and living costs: it is a yardstick to compare countries, not the time needed to save for a home.
+- Earnings are national averages for 2025; homes are where RealHunt has found them, often in cheaper regions than the national average. Countries Eurostat does not publish for that year (Norway, Switzerland, the United Kingdom, the United States, Japan and others) are left out.
+- Countries with fewer than 5 homes are left out; with fewer than 10 they are marked as a small sample.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 [Raw data: the 1,268 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
@@ -2354,11 +2358,11 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 - [Where foreigners can and cannot buy a home: the rules in 20 countries (2026)](https://realhunt.co/research/where-foreigners-can-buy)
 - [Best-scored regions for a cheap home, ranked (2026)](https://realhunt.co/research/best-scored-regions)
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000)
-- [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary)
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator)
 - [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance)
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices)
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe)
+- [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000)
 - [All datasets](https://realhunt.co/research)
 
 
@@ -3711,6 +3715,8 @@ Buying guide
 ## Buying a home abroad, subject by subject
 
 The country guides tell you the steps to buy in one place. These guides go across countries, one subject at a time, and say where each rule comes from. Where we could not find an official source, the page says so instead of guessing.
+
+General information with sources, not legal or tax advice. Confirm the rules that apply to you with a local lawyer before you pay a deposit.
 
 ### Papers, checks and who signs
 
@@ -18307,109 +18313,123 @@ These listings come from idealista.it (6), instagram.com (3). RealHunt is not an
 
 
 ---
-Source: https://realhunt.co/cheap-houses/cabins-and-cottages-in-uruguay (updated 2026-11-28)
+Source: https://realhunt.co/cheap-houses/cabins-and-cottages-in-switzerland (updated 2026-10-04)
 
-## Cabins and cottages in Uruguay
+## Cheap cabins and cottages in Switzerland
 
-List last changed 28 November 2026. Jump to the homes
+List last changed 4 October 2026. Jump to the homes
 
-3 homes from €93,425 median €150,300
+4 homes from €52,800 median €74,900
 
-RealHunt lists 3 cabins and cottages in Uruguay today, priced from €93,425 to €164,607. The cheapest costs €93,425: [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), in Piedras de Afilar (173 m², 2 bedrooms). The median price is €150,300 (€547/m²), against €164,607 (€1,568/m²) for the 6 homes we list in Uruguay.
+### Three picks from this list
+
+- [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 58 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Cheapest€52,800Holiday cottage with winter garden by a bathing lake in SalgeschSalgesch, Valais40 m² · 1 bed · €1,320/m² · 58 days on RealHunt](https://realhunt.co/deal/ch-salgesch-49k-76547)
+- [Most space for the money€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 58 days on RealHunt](https://realhunt.co/deal/ch-raron-70k-61979)
+
+RealHunt lists 4 cabins and cottages in Switzerland today, priced from €52,800 to €80,700. The cheapest costs €52,800: [Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547), in Salgesch (40 m², 1 bedroom). The median price is €74,900 (€1,614/m²), against €70,100 (€2,337/m²) for the 10 homes we list in Switzerland.
 
 Homes
-3
+4
 
 From
-[€93,425](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+[€52,800](https://realhunt.co/deal/ch-salgesch-49k-76547)
 
 Median price
-€150,300
+€74,900
 
 Median per m²
-€547/m²
+€1,614/m²
 
 Median size
-173 m²
+48 m²
 
 Top score
-92
+85
 
-### The 3 homes, best score first
+### By budget
 
-Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Uruguay)
+### The 4 homes, best score first
 
-- [Score 92New€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 3 days on RealHuntThis property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones.](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [Score 88New€164,607House in good condition with wood stove and beach nearby in Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 3 days on RealHuntThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
-- [Score 85New€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 11 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
+Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Switzerland)
 
-### Compare the 3 homes, cheapest first
+- [Score 82€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 58 days on RealHuntA renovated 1.5-room chalet of about 30 m² on a plot of around 150 m², with large sliding windows, a new kitchen and a shower room.](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Score 85€52,800Holiday cottage with winter garden by a bathing lake in SalgeschSalgesch, Valais40 m² · 1 bed · €1,320/m² · 58 days on RealHuntAbout 40 m² on a plot of around 180 m² at Camping Swissplage, with a winter garden, an outdoor seating area for barbecues and a garden shed.](https://realhunt.co/deal/ch-salgesch-49k-76547)
+- [Score 83€80,700Year-round wooden chalet with garden and pool access near Lake ZurichGommiswald, St. Gallen50 m² · 2 bed · €1,614/m² · 58 days on RealHuntTwo bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich.](https://realhunt.co/deal/ch-gommiswald-75k-93656)
+- [Score 81€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 58 days on RealHuntA 2.5-room chalet of about 48 m² in a quiet corner of the 4-star Camping Santa Monica in Raron, right on the stream, usable all year.](https://realhunt.co/deal/ch-raron-70k-61979)
 
-Median price per m² of this list: €547/m².
+### Compare the 4 homes, cheapest first
+
+Median price per m² of this list: €1,614/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k) | Piedras de Afilar, Canelones | €93,425 | 173 m² | €540/m² | 2 | 92 | 28 Nov 2026
-[Brick chalet with three bedrooms one block from the beach in La Aguada, La Paloma](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k) | La Aguada, Rocha | €150,300 | 100 m² | €1,503/m² | 3 | 85 | 20 Nov 2026
-[House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k) | Cerros de los Rochas, Rocha | €164,607 | 301 m² | €547/m² | 8 | 88 | 28 Nov 2026
+[Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547) | Salgesch, Valais | €52,800 | 40 m² | €1,320/m² | 1 | 85 | 4 Oct 2026
+[Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005) | Lignières, Neuchâtel | €70,100 | 30 m² | €2,337/m² | 1 | 82 | 4 Oct 2026
+[Winter-proof wooden chalet by a stream in the Valais Alps](https://realhunt.co/deal/ch-raron-70k-61979) | [Raron, Valais](https://realhunt.co/homes/switzerland/valais/raron) | €74,900 | 48 m² | €1,560/m² | 1 | 81 | 4 Oct 2026
+[Year-round wooden chalet with garden and pool access near Lake Zurich](https://realhunt.co/deal/ch-gommiswald-75k-93656) | Gommiswald, St. Gallen | €80,700 | 50 m² | €1,614/m² | 2 | 83 | 4 Oct 2026
 
-### The 3 homes in numbers
+### The 4 homes in numbers
 
-- Size: half of them have 173 m² or more. The largest has 301 m²: [House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k).
-- Bedrooms: 1 with 2 bedrooms, 1 with 3, 1 with 4 or more.
-- Type: 3 houses.
-- Setting: 3 by the sea.
-- Where: Rocha (2), Canelones (1).
-- Extras named in the listings: 2 with a garden, 2 with a terrace, 1 with a garage, 1 with a fireplace.
-- Scores: 85 to 92 out of 98. The best rated: [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k).
-- Newest, added 28 November 2026: [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k). 3 of these homes were added in the last 30 days.
+- Size: half of them have 48 m² or more. The largest has 50 m²: [Year-round wooden chalet with garden and pool access near Lake Zurich](https://realhunt.co/deal/ch-gommiswald-75k-93656).
+- Bedrooms: 3 with 1 bedroom, 1 with 2.
+- Type: 4 houses.
+- Setting: 4 in villages.
+- Where: Valais (2), Neuchâtel (1), St. Gallen (1).
+- Extras named in the listings: 3 with a garden, 1 with a terrace, 3 with a garage, 3 with a pool, 1 with a fireplace.
+- Scores: 81 to 85 out of 98. The best rated: [Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005).
+- Newest, added 4 October 2026: [Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005).
 
-### Buying costs and rules for foreigners in Uruguay
+### Buying costs and rules for foreigners in Switzerland
 
-Can foreigners buy? Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens.
+Can foreigners buy? Under the Lex Koller law, EU/EFTA citizens living in Switzerland and holders of a C permit buy like Swiss citizens, and non-EU holders of a B permit can buy a home they live in. People living abroad need a cantonal permit and can usually only buy one holiday home in a tourist area, within national quotas; a proposed tightening was under consultation in 2026.
 
-Taxes and fees add about 5 to 8% to the price: Transfer tax (ITP) of 2% for the buyer and 2% for the seller, on the cadastral value (valor real) set by the Dirección Nacional de Catastro; notary fees of about 3%; and an agent's fee of about 3%. On the median home on this page (€150,300) that is €7,515 to €12,024, so €157,815 to €162,324 in all.
+Taxes and fees add about 1 to 5% to the price: Transfer tax (Handänderungssteuer, droits de mutation) 0% to about 3.3% depending on the canton; notary about 0.1-0.5%; land register fee, a small fixed amount or percentage; optional lawyer 1-2%; the agent fee (2-3%) is paid by the seller. On the median home on this page (€74,900) that is €749 to €3,745, so €75,649 to €78,645 in all.
 
-[Rules by nationality](https://realhunt.co/can-i-buy) [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+[Buying-cost calculator for a home in Switzerland](https://realhunt.co/buying-costs/switzerland) [All costs and taxes](https://realhunt.co/costs/switzerland) [How to buy, step by step](https://realhunt.co/guide/switzerland) [Rules by nationality](https://realhunt.co/can-i-buy) [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
 
 General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- As a group these homes score lowest on price (37/100 on average) and highest on space (83/100).
+- As a group these homes score lowest on space (8/100 on average) and highest on distance to an airport (81/100).
 
 ### Questions buyers ask
 
-#### How much does a cabin or cottage in Uruguay cost?
+#### How much does a cabin or cottage in Switzerland cost?
 
-Asking prices run from €93,425 to €164,607 across 3 homes. The median is €150,300, or €547/m².
+Asking prices run from €52,800 to €80,700 across 4 homes. The median is €74,900, or €1,614/m².
 
-#### What is the cheapest cabin or cottage in Uruguay?
+#### What is the cheapest cabin or cottage in Switzerland?
 
-2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones in Piedras de Afilar, listed at €93,425, 173 m², 2 bedrooms. Its RealHunt score is 92.
+Holiday cottage with winter garden by a bathing lake in Salgesch in Salgesch, listed at €52,800, 40 m², 1 bedroom. Its RealHunt score is 85.
 
-#### Where are the cabins and cottages in Uruguay?
+#### Where are the cabins and cottages in Switzerland?
 
-Mostly in Rocha (2), Canelones (1).
+Mostly in Valais (2), Neuchâtel (1), St. Gallen (1).
 
-#### How big are the cabins and cottages in Uruguay?
+#### How big are the cabins and cottages in Switzerland?
 
-The median is 173 m², and 2 bedrooms is the most common layout. The largest has 301 m², in Cerros de los Rochas.
+The median is 48 m², and 1 bedroom is the most common layout. The largest has 50 m², in Gommiswald.
 
-### More searches in Uruguay
+### More searches in Switzerland
 
-By budget [Under €200,000 6](https://realhunt.co/homes/uruguay/under-200000)
+By budget [Under €60,000 5](https://realhunt.co/homes/switzerland/under-60000) [Under €80,000 7](https://realhunt.co/homes/switzerland/under-80000) [Under €100,000 10](https://realhunt.co/homes/switzerland/under-100000)
 
-By region [Rocha 3](https://realhunt.co/homes/uruguay/rocha)
+By bedrooms [1 bedroom 7](https://realhunt.co/homes/switzerland/1-bedroom)
 
-By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-uruguay) [With a terrace 4](https://realhunt.co/cheap-houses/with-a-terrace-in-uruguay) [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-uruguay) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-uruguay) [Quiet location 3](https://realhunt.co/cheap-houses/quiet-location-in-uruguay)
+By region [Valais 7](https://realhunt.co/homes/switzerland/valais)
 
-Cabins and cottages in other countries [France 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [Sweden 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [United States 8](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [Japan 6](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [Denmark 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [Italy 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [Switzerland 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-switzerland) [Greece 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-greece) [Spain 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain)
+By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-switzerland) [With a fireplace 3](https://realhunt.co/cheap-houses/with-fireplace-in-switzerland) [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-switzerland)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
+By feature and budget [With a pool under €100,000 4](https://realhunt.co/cheap-houses/with-pool-under-100000-in-switzerland)
 
-These listings come from green-acres.fr (2), infocasas.com.uy (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+Cabins and cottages in other countries [France 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [Sweden 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [United States 8](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [Japan 6](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [Denmark 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [Italy 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [Greece 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-greece) [Spain 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain) [Uruguay 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-uruguay)
 
-[Email me new homes in Uruguay](https://realhunt.co/alerts?country=Uruguay)[Filter and sort these homes](https://realhunt.co/?country=Uruguay#filters)[All 6 homes in Uruguay](https://realhunt.co/homes/uruguay)[See these homes on the map](https://realhunt.co/map?country=Uruguay)
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 1 of these 4 homes were checked against the original listing in the last 30 days.
+
+These listings come from immoscout24.ch (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+
+[Email me new homes in Switzerland](https://realhunt.co/alerts?country=Switzerland)[Filter and sort these homes](https://realhunt.co/?country=Switzerland#filters)[All 10 homes in Switzerland](https://realhunt.co/homes/switzerland)[See these homes on the map](https://realhunt.co/map?country=Switzerland)
 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method)
 

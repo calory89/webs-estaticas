@@ -2,7 +2,7 @@
  "noindex_copies": 18,
  "written_by_hand": {
   "pages": 1381,
-  "words": 2392282,
+  "words": 2392294,
   "english": 106,
   "failed": [
    {
@@ -88,7 +88,7 @@
    {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
-    "words": 1991,
+    "words": 1989,
     "hits": [
      "up",
      "up"
@@ -456,25 +456,25 @@
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3074,
-   "english": 418,
+   "words": 3406,
+   "english": 537,
    "by_hand": 2,
-   "spanish_pct": 86.4
+   "spanish_pct": 84.23
   },
   "content": {
    "pages": 593,
    "twins": 591,
-   "words": 464173,
-   "english": 33,
+   "words": 464253,
+   "english": 88,
    "by_hand": 44,
-   "spanish_pct": 99.99
+   "spanish_pct": 99.98
   },
   "top": {
    "pages": 434,
    "twins": 0,
-   "words": 40090,
-   "english": 4625,
-   "spanish_pct": 88.46
+   "words": 40201,
+   "english": 4680,
+   "spanish_pct": 88.36
   }
  },
  "not_published": 470,
@@ -508,10 +508,21 @@
   },
   {
    "url": "https://realhunt.co/find-my-home",
-   "english": 16,
-   "words": 37,
+   "english": 64,
+   "words": 158,
    "hits": [
-    "(no static body)"
+    "Free",
+    "home",
+    "where",
+    "and",
+    "how",
+    "much",
+    "and",
+    "we",
+    "you",
+    "the",
+    "best",
+    "homes"
    ]
   },
   {

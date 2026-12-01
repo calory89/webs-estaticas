@@ -101,7 +101,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios actualizada con jardín y garaje en Harboøre, Jutlandia Occidental](https://realhunt.co/es/deal/dk-harboore-classic-house-garden-garage-57k) | Harboøre, Jutlandia Occidental | 57.000 € | 119 m² | 479 €/m² | 3 | 92 | 30 nov 2026
 [Casa de 3 dormitorios lista para entrar a vivir con vistas y garaje en Oksbøl, Jutlandia Meridional](https://realhunt.co/es/deal/dk-oksbol-move-in-villa-field-views-57k) | Oksbøl, Jutlandia Meridional | 57.000 € | 118 m² | 483 €/m² | 3 | 94 | 30 nov 2026
 [Casa amarilla de pueblo con patio-jardín en Fionia por 60.000 €](https://realhunt.co/es/deal/dk-flemlose-59k-076735) | Flemløse, Fionia | 59.700 € | 81 m² | 737 €/m² | 2 | 91 | 5 oct 2026
-[Casa bien mantenida de 2 dormitorios con terreno y agua en Harpelunde, Selandia Occidental y Meridional](https://realhunt.co/es/deal/dk-harpelunde-maritime-house-harbour-60k) | Harpelunde, West and South Zealand | 60.200 € | 107 m² | 563 €/m² | 2 | 89 | 30 nov 2026
+[Casa bien mantenida de 2 dormitorios con terreno y agua en Harpelunde, Selandia Occidental y Meridional](https://realhunt.co/es/deal/dk-harpelunde-maritime-house-harbour-60k) | Harpelunde, Selandia Occidental y Sur | 60.200 € | 107 m² | 563 €/m² | 2 | 89 | 30 nov 2026
 [Casa lista para entrar en Vinderup por 65.000 €](https://realhunt.co/es/deal/dk-vinderup-65k-156f10) | Vinderup, Jutlandia Occidental | 65.000 € | 84 m² | 774 €/m² | 2 | 91 | 5 oct 2026
 [Casa de 4 dormitorios bien mantenida con anexo y jardín en Dalbyover, Jutlandia Oriental](https://realhunt.co/es/deal/dk-dalbyover-family-villa-outbuilding-66k) | [Dalbyover, Jutlandia Oriental](https://realhunt.co/es/homes/denmark/east-jutland/dalbyover) | 66.300 € | 125 m² | 530 €/m² | 4 | 93 | 30 nov 2026
 [Casa de 3 dormitorios bien conservada con terraza y chimenea en Håsum, Jutlandia Occidental](https://realhunt.co/es/deal/dk-haasum-modernised-house-garden-66k) | Håsum, Jutlandia Occidental | 66.300 € | 155 m² | 428 €/m² | 3 | 96 | 30 nov 2026
@@ -128,7 +128,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Dormitorios: 3 con 1 dormitorio, 25 con 2, 81 con 3, 116 con 4 o más; 2 anuncios no lo indican.
 - Tipo: 226 casas.
 - Entorno: 16 junto al mar, 185 en pueblos, 6 en ciudad.
-- Dónde: Jutlandia Septentrional (80), Jutlandia Occidental (61), Jutlandia Oriental (19), Jutlandia Meridional (19), Fionia (15), West and South Zealand (10).
+- Dónde: Jutlandia Septentrional (80), Jutlandia Occidental (61), Jutlandia Oriental (19), Jutlandia Meridional (19), Fionia (15), Selandia Occidental y Sur (10).
 - Precio mediano más bajo: Falster, 83.800 € entre 3 viviendas. El más alto: Jutlandia Oriental, 119.900 € entre 19.
 - Extras que mencionan los anuncios: 122 con jardín, 80 con terraza, 91 con garaje, 2 con piscina, 11 con chimenea, 2 con sauna.
 - Notas: de 82 a 98 sobre 98. La de mejor nota: [Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd).
@@ -161,7 +161,7 @@ la zona de Slagelse | 1 | 99.900 €
 [Jutlandia Septentrional](https://realhunt.co/es/homes/denmark/north-jutland) | 80 | 100.400 €
 [Jutlandia Occidental](https://realhunt.co/es/homes/denmark/west-jutland) | 61 | 105.200 €
 [Jutlandia Meridional](https://realhunt.co/es/homes/denmark/south-jutland) | 19 | 106.500 €
-[West and South Zealand](https://realhunt.co/es/homes/denmark/west-and-south-zealand) | 10 | 113.200 €
+[Selandia Occidental y Sur](https://realhunt.co/es/homes/denmark/west-and-south-zealand) | 10 | 113.200 €
 [Jutlandia Oriental](https://realhunt.co/es/homes/denmark/east-jutland) | 19 | 119.900 €
 la zona de Høng | 1 | 160.000 €
 
@@ -222,7 +222,7 @@ Por entorno [Junto al mar 16](https://realhunt.co/es/homes/denmark/by-the-sea) [
 
 Por dormitorios [2 dormitorios 25](https://realhunt.co/es/homes/denmark/2-bedroom) [3 dormitorios 81](https://realhunt.co/es/homes/denmark/3-bedroom) [4 o más dormitorios 116](https://realhunt.co/es/homes/denmark/4-bedroom)
 
-Por región [Jutlandia Septentrional 80](https://realhunt.co/es/homes/denmark/north-jutland) [Jutlandia Occidental 61](https://realhunt.co/es/homes/denmark/west-jutland) [Jutlandia Oriental 19](https://realhunt.co/es/homes/denmark/east-jutland) [Jutlandia Meridional 19](https://realhunt.co/es/homes/denmark/south-jutland) [Fionia 15](https://realhunt.co/es/homes/denmark/funen) [West and South Zealand 10](https://realhunt.co/es/homes/denmark/west-and-south-zealand) [Falster 3](https://realhunt.co/es/homes/denmark/falster) [Mors 3](https://realhunt.co/es/homes/denmark/mors)
+Por región [Jutlandia Septentrional 80](https://realhunt.co/es/homes/denmark/north-jutland) [Jutlandia Occidental 61](https://realhunt.co/es/homes/denmark/west-jutland) [Jutlandia Oriental 19](https://realhunt.co/es/homes/denmark/east-jutland) [Jutlandia Meridional 19](https://realhunt.co/es/homes/denmark/south-jutland) [Fionia 15](https://realhunt.co/es/homes/denmark/funen) [Selandia Occidental y Sur 10](https://realhunt.co/es/homes/denmark/west-and-south-zealand) [Falster 3](https://realhunt.co/es/homes/denmark/falster) [Mors 3](https://realhunt.co/es/homes/denmark/mors)
 
 Por zona [Jutlandia 188](https://realhunt.co/es/homes/denmark/jutland) [Lolland y Falster 4](https://realhunt.co/es/homes/denmark/lolland-falster)
 
