@@ -1,8 +1,8 @@
 {
  "summary": {
-  "pages": 6626,
+  "pages": 6728,
   "indexable": 5880,
-  "noindex": 746,
+  "noindex": 848,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
   "title_over_60": 22,
@@ -595,18 +595,18 @@
    "inlinks_under_3": 0
   },
   "/es/rentals/*": {
-   "pages": 1,
+   "pages": 2,
    "indexable": 0,
-   "noindex": 1,
+   "noindex": 2,
    "median_words": 0,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/rentals/*/*": {
-   "pages": 83,
+   "pages": 133,
    "indexable": 0,
-   "noindex": 83,
+   "noindex": 133,
    "median_words": 0,
    "title_over_60": 0,
    "desc_out_of_range": 0,
@@ -964,18 +964,18 @@
    "inlinks_under_3": 0
   },
   "/rentals/*": {
-   "pages": 1,
+   "pages": 2,
    "indexable": 0,
-   "noindex": 1,
+   "noindex": 2,
    "median_words": 0,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/rentals/*/*": {
-   "pages": 83,
+   "pages": 133,
    "indexable": 0,
-   "noindex": 83,
+   "noindex": 133,
    "median_words": 0,
    "title_over_60": 0,
    "desc_out_of_range": 0,
@@ -1258,7 +1258,7 @@
  },
  "tech": {
   "summary": {
-   "checked": 6626,
+   "checked": 6728,
    "indexable": 5880,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
@@ -1415,7 +1415,7 @@
   },
   "noindex": {
    "app screen": 5,
-   "set by its template": 296,
+   "set by its template": 398,
    "form, contract or demo": 4,
    "home finder, city copy": 12,
    "legal page": 4,
@@ -1506,7 +1506,7 @@
    "sizes": {
     "other": {
      "limit_kb": 100,
-     "pages": 2148,
+     "pages": 2250,
      "over": 3,
      "biggest": [
       {
