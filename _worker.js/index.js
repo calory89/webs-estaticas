@@ -39,7 +39,7 @@ let kb = null, kbx = null, ksat = null, klk = null;
 // n32w (19 Nov 2026): kolaboro.com string tables live in /_s/kolaboro.com/data/i18n/*.json (worker size limit); every kolaboro.com
 // request waits for them once per isolate (kbx_strings.js) before any module that reads them runs
 let kStr = null;
-let kcbr = null; const KB_CSSBR_ON = 2;
+let kcbr = null; const KB_CSSBR_ON = 0;   // 1 Dec 2026: OFF. Cloudflare's cache re-compressed the cached br11 copies (br inside br), so site.css and ds-site.css reached browsers as binary and pages lost their styles. CSS versions below bumped to skip the poisoned cache entries.
 async function kbStrings(env) { try { if (!kStr) kStr = await import('./kbx_strings.js'); if (!kStr.isReady()) await kStr.ready(env); if (!kStr.isReady()) await kStr.ready(env); } catch (e) {} try { if (!kn33a) kn33a = await import('./kbx_n33a.js'); } catch (e) {} }   // n33a: byline and hub feeds read by kbHeaders (sync)
 async function kScript(env, k) { await kbStrings(env); const o = kStr && kStr.TB && kStr.TB.index_K; return (o && o[k]) || ''; }   // n40 k5: /__k/ script texts from /data/i18n/index.json
 const KXR_V = 'n40k40a'; let kxr = null; const KXR = /^\/api\/kb\/xray(?:\/stats)?\/?$|^\/api\/v1\/xray(?:\/openapi\.json)?\/?$|^\/x\/[0-9a-f]{64}(?:\/|\.json|\/vc)?$/;   // b11 x11a: Project X-ray (keep equal to PATHS in kbx_xray.js)
@@ -261,14 +261,14 @@ const KB_U1 = { en: { months: 'month', days: 'day', weeks: 'week', years: 'year'
   de: { Monaten: 'Monat', Monate: 'Monat', Tagen: 'Tag', Tage: 'Tag', Wochen: 'Woche', Jahren: 'Jahr', Jahre: 'Jahr' }, nl: { maanden: 'maand', dagen: 'dag', weken: 'week', jaren: 'jaar' } };
 const KB_U1_RE = {}; for (const [l, m] of Object.entries(KB_U1)) KB_U1_RE[l] = new RegExp('(^|[\\s(>:;\u00a0])1([ \u00a0])(' + Object.keys(m).join('|') + ')(?![\\p{L}])', 'gu');
 function kbOne(html, m) { const re = KB_U1_RE[Object.keys(KB_U1).find(l => KB_U1[l] === m)]; return html.replace(re, (x, a, g, n) => a + '1' + g + m[n]); }
-const KB_SITE_CSS_V = '60e1f60ff2', KB_PROV_V = 'fc21e0e8ce';   // n21e: bump when /k/site.css or /k/prov.js change (sha1 of the file, 10 chars); pages keep their old ?v= in the HTML
-const KB_SITEP_V = '96c3e9cb72', KB_SITEP_FROM = '60e1f60ff2', KB_SITEP_RX = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:projects|developers)\/(?!compare\/)(?![a-z0-9-]*-vs-)[a-z0-9-]+\/$/;   // n40 d8: /k/site-p.css on project and developer pages (see its first lines)
+const KB_SITE_CSS_V = '60e1f60fb1', KB_PROV_V = 'fc21e0e8ce';   // n21e: bump when /k/site.css or /k/prov.js change (sha1 of the file, 10 chars); pages keep their old ?v= in the HTML
+const KB_SITEP_V = '96c3e9cbb1', KB_SITEP_FROM = '60e1f60fb1', KB_SITEP_RX = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:projects|developers)\/(?!compare\/)(?![a-z0-9-]*-vs-)[a-z0-9-]+\/$/;   // n40 d8: /k/site-p.css on project and developer pages (see its first lines)
 let KB_CSP_SCRIPTS = true;   // n21e: strict script policy enforced site-wide; false = report-only again (as before 11 Nov 2026)
 const KB_GA = 'G-FJKJE77K4V';
 const KB_GA_JS = '(window.kbLate||function(f){addEventListener("load",function(){setTimeout(f,1500)})})(function(){var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id=' + KB_GA + '";document.head.appendChild(s)});' +
   "window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','" + KB_GA + "');";
-const KB_DS_V = '3f7c1c4682';   // bump with ds.css (scratchpad d12a/dsv.sh does it)
-const KB_DSS_V = '3f7c1c4682';   // the ds.css version /k/ds-site.css was generated from; when it differs from KB_DS_V every page gets plain ds.css
+const KB_DS_V = '3f7c1c46b1';   // bump with ds.css (scratchpad d12a/dsv.sh does it)
+const KB_DSS_V = '3f7c1c46b1';   // the ds.css version /k/ds-site.css was generated from; when it differs from KB_DS_V every page gets plain ds.css
 // kolaboro.com mobile speed (b9c, 6 Nov 2026): third-party tags wait for the first interaction (tap, key, scroll, mouse move)
 // or 8 s after load, whichever comes first. window.kbLate(fn) queues work for that moment (the static pages load gtag through it);
 // Cloudflare Zaraz (Clarity) is held the same way by deferring its zaraz.init call. Events queued before that are kept.
