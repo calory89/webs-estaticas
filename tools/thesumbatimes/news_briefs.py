@@ -3,13 +3,210 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'business',
+ 'slug': 'central-sumba-2027-budget-rp545-billion-regent-limu-2026',
+ 'date': '2026-12-02',
+ 'time': '06:00',
+ 'dateline': 'WAIBAKUL',
+ 'kind': 'brief',
+ 'top': True,
+ 'slugs': {'es': 'presupuesto-2027-sumba-central-545000-millones-rupias-regente-limu-2026',
+           'id': 'apbd-sumba-tengah-2027-rp545-miliar-bupati-limu-2026'},
+ 'keywords': {'en': ['Central Sumba budget 2027',
+                     'Sumba Tengah APBD',
+                     'Central Sumba regent Paulus Limu',
+                     'Sumba regional budget',
+                     'investing in Sumba',
+                     'Waibakul news'],
+              'es': ['presupuesto Sumba Central 2027',
+                     'APBD Sumba Tengah',
+                     'regente Paulus Limu',
+                     'presupuesto regional Sumba',
+                     'invertir en Sumba'],
+              'id': ['APBD Sumba Tengah 2027',
+                     'Bupati Paulus Limu',
+                     'paripurna DPRD Sumba Tengah',
+                     'anggaran Sumba Tengah',
+                     'Waibakul']},
+ 'en': {'title': 'Central Sumba sets its 2027 budget at Rp545 billion',
+        'dek': 'Regent Paulus Limu told officials the 2027 budget must bring real benefits to residents; the '
+               'legislature set the ceiling at about Rp545 billion.',
+        'answer': "Central Sumba's legislature adopted the 2027 regional budget with a ceiling of "
+                  'Rp545,008,971,982 on Monday 30 November 2026, Siaran Indonesia reported. Regent Paulus '
+                  'Limu gave officials five instructions, including early procurement and more transparency. '
+                  'The report gives no breakdown by sector.',
+        'keys': ['The 2027 budget ceiling is Rp545,008,971,982, set at a plenary session on Monday 30 '
+                 'November 2026.',
+                 'Regent Paulus S. K. Limu told regional offices to spend for direct public benefit, avoid '
+                 'waste and start procurement early in the year.',
+                 'The report gives no split by income, spending or sector and names no project.',
+                 'It rests on one outlet, Siaran Indonesia.'],
+        'visitors': "Nothing in the report changes travel to Central Sumba; it concerns the regency's budget "
+                    'and gives no warning or service change for travellers.',
+        'faq': [["How big is Central Sumba's 2027 budget?",
+                 'The ceiling is Rp545,008,971,982, about Rp545 billion, according to Siaran Indonesia.'],
+                ['Does the report say what the money will be spent on?',
+                 'No. It gives only the total and five general instructions from the regent; there is no '
+                 'breakdown by sector or project.']],
+        'body': "<p>Central Sumba's regional legislature has adopted the 2027 regional budget (APBD) with a "
+                'ceiling of Rp545,008,971,982, about Rp545 billion, Siaran Indonesia reported on Tuesday 1 '
+                'December 2026.</p><h2>What was decided</h2><p>According to the report, the draft regional '
+                'regulation (<em>Ranperda</em>) on the 2027 APBD was formally set as a regional regulation '
+                '(<em>Perda</em>) at the 14th plenary session of the third sitting period of the Central '
+                'Sumba regional legislature (DPRD) on Monday 30 November 2026, held in the DPRD main hearing '
+                'room (the report is datelined Waibakul). DPRD chair Arpud U. R. Mangalema opened the '
+                "session and Regent Paulus S. K. Limu gave the government's speech. Once enacted and "
+                'promulgated, the regulation will be sent to the Governor of East Nusa Tenggara (NTT), the '
+                "report says.</p><h2>The regent's five instructions</h2><p>Limu told heads of regional "
+                'offices to carry out the 2027 budget along five lines, as the report lists them: follow the '
+                'plans, laws and performance targets; raise the quality of spending, favour direct benefit '
+                'to residents and avoid waste; start procurement and physical building early in the year so '
+                'work does not pile up at year end; strengthen transparency, accountability and oversight; '
+                'and coordinate better between offices. He added that success should not be measured only by '
+                'how much money is spent, but by real changes in public welfare.</p><h2>What the report does '
+                'not say</h2><p>It gives only the total ceiling. It does not break it down by income, '
+                'spending or sector, so it does not say how much goes to roads, water, health, schools or '
+                'tourism, and it makes no comparison with the 2026 budget. It names no specific project. '
+                'This account rests on one outlet, Siaran Indonesia, and we found no other coverage. For a '
+                "neighbouring regency's 2027 funding requests, see our <a "
+                'href="/en/business/east-sumba-seeks-2027-funds-melolo-lewa-transmigration-areas/">report on '
+                'East Sumba</a>.</p><h2>What it means for visitors, residents and investors</h2><p>Visitors: '
+                'nothing in the report changes travel to Central Sumba. Residents: the call to start '
+                'procurement and construction early is the part to watch; it suggests works may be tendered '
+                'early in the year, but the report names no project, so ask the regency offices what is '
+                'planned in your area. Investors: the total is a spending ceiling for the regency, not a '
+                'list of projects or an investment offer; for project plans or partnership terms, confirm '
+                'directly with the regency government once the line items are published.</p>'},
+ 'es': {'title': 'Sumba Central aprueba su presupuesto de 2027: Rp545.000 millones',
+        'dek': 'El regente Paulus Limu pidió que el presupuesto de 2027 deje beneficios reales a los '
+               'vecinos; el parlamento fijó el techo en unos 545.000 millones de rupias.',
+        'answer': 'El parlamento de Sumba Central aprobó el presupuesto regional de 2027 con un techo de '
+                  '545.008.971.982 rupias el lunes 30 de noviembre de 2026, según Siaran Indonesia. El '
+                  'regente Paulus Limu dio cinco instrucciones a los funcionarios, entre ellas iniciar '
+                  'las licitaciones a comienzos del año y reforzar la transparencia. El informe no desglosa por sectores.',
+        'keys': ['El techo del presupuesto de 2027 es de 545.008.971.982 rupias, fijado en un pleno el lunes '
+                 '30 de noviembre de 2026.',
+                 'El regente Paulus S. K. Limu pidió a las oficinas regionales gastar para el beneficio '
+                 'directo de la población, evitar el despilfarro e iniciar las licitaciones a comienzos del año.',
+                 'El informe no desglosa ingresos, gastos ni sectores y no nombra ningún proyecto.',
+                 'Se apoya en un solo medio, Siaran Indonesia.'],
+        'visitors': 'Nada en el informe cambia los viajes a Sumba Central; trata del presupuesto de la '
+                    'regencia y no avisa de cambios para los viajeros.',
+        'faq': [['¿De cuánto es el presupuesto de 2027 de Sumba Central?',
+                 'El techo es de 545.008.971.982 rupias, unos 545.000 millones, según Siaran Indonesia.'],
+                ['¿Dice el informe en qué se gastará el dinero?',
+                 'No. Da solo el total y cinco instrucciones generales del regente; no hay desglose por '
+                 'sectores ni proyectos.']],
+        'body': '<p>El parlamento regional de Sumba Central aprobó el presupuesto regional (APBD) de 2027 '
+                'con un techo de 545.008.971.982 rupias, unos 545.000 millones, informó Siaran Indonesia el '
+                'martes 1 de diciembre de 2026.</p><h2>Qué se decidió</h2><p>Según el informe, el proyecto '
+                'de reglamento regional (<em>Ranperda</em>) sobre el APBD de 2027 quedó fijado como '
+                'reglamento regional (<em>Perda</em>) en la 14.ª sesión plenaria del tercer periodo de '
+                'sesiones del parlamento regional (DPRD) de Sumba Central, el lunes 30 de noviembre de 2026, '
+                'en la sala principal del DPRD (la crónica lleva dateline de Waibakul). El presidente del '
+                'DPRD, Arpud U. R. Mangalema, abrió la sesión y el regente Paulus S. K. Limu pronunció el '
+                'discurso del gobierno. Una vez aprobado y promulgado, el reglamento se enviará al '
+                'gobernador de Nusa Tenggara Oriental (NTT), señala el informe.</p><h2>Las cinco '
+                'instrucciones del regente</h2><p>Limu pidió a los jefes de las oficinas regionales ejecutar '
+                'el presupuesto de 2027 en cinco líneas, tal como las enumera el informe: ceñirse a los '
+                'planes, las leyes y los objetivos de rendimiento; mejorar la calidad del gasto, dar '
+                'prioridad al beneficio directo para los vecinos y evitar el despilfarro; iniciar a comienzos del '
+                'año las licitaciones y las obras para que no se acumulen a final de ejercicio; reforzar '
+                'la transparencia, la rendición de cuentas y el control; y coordinarse mejor entre oficinas. '
+                'Añadió que el éxito no debe medirse solo por cuánto dinero se gasta, sino por cambios '
+                'reales en el bienestar de la población.</p><h2>Lo que el informe no dice</h2><p>Solo da el '
+                'techo total. No desglosa ingresos, gastos ni sectores, así que no se sabe cuánto va a '
+                'carreteras, agua, sanidad, colegios o turismo, y no compara con el presupuesto de 2026. '
+                'Tampoco nombra ningún proyecto concreto. El relato se apoya en un solo medio, Siaran '
+                'Indonesia, y no hemos encontrado otra cobertura. Sobre las peticiones de fondos de 2027 de '
+                'una regencia vecina, vea nuestra <a '
+                'href="/es/business/sumba-oriental-pide-fondos-2027-zonas-transmigracion-melolo-lewa/">noticia '
+                'sobre Sumba Oriental</a>.</p><h2>Qué significa para visitantes, residentes e '
+                'inversores</h2><p>Visitantes: nada en el informe cambia los viajes a Sumba Central. '
+                'Residentes: lo que conviene seguir es la petición de iniciar licitaciones y obras a comienzos del año; '
+                'sugiere que los trabajos podrían licitarse a principios de año, pero el informe no cita '
+                'ningún proyecto, así que pregunte en las oficinas de la regencia qué se prevé en su zona. '
+                'Inversores: la cifra es un techo de gasto de la regencia, no una lista de proyectos ni una '
+                'oferta de inversión; para planes de proyectos o condiciones de colaboración, confirme '
+                'directamente con el gobierno de la regencia cuando se publiquen las partidas.</p>'},
+ 'id': {'title': 'APBD Sumba Tengah 2027 ditetapkan Rp545 miliar',
+        'dek': 'Bupati Paulus Limu meminta APBD 2027 berdampak nyata bagi warga; paripurna DPRD menetapkan '
+               'pagu anggaran sekitar Rp545 miliar.',
+        'answer': 'DPRD Sumba Tengah menetapkan APBD 2027 dengan pagu Rp545.008.971.982 pada Senin 30 '
+                  'November 2026, lapor Siaran Indonesia. Bupati Paulus Limu memberi lima arahan kepada '
+                  'perangkat daerah, termasuk pengadaan lebih awal dan transparansi. Laporan tidak merinci '
+                  'pembagian per sektor.',
+        'keys': ['Pagu APBD 2027 sebesar Rp545.008.971.982 ditetapkan dalam rapat paripurna pada Senin 30 '
+                 'November 2026.',
+                 'Bupati Paulus S. K. Limu meminta perangkat daerah membelanjakan untuk manfaat langsung '
+                 'masyarakat, menghindari pemborosan, dan memulai pengadaan sejak awal tahun.',
+                 'Laporan tidak merinci pendapatan, belanja, atau sektor dan tidak menyebut proyek tertentu.',
+                 'Berita ini bertumpu pada satu media, Siaran Indonesia.'],
+        'visitors': 'Tidak ada hal dalam laporan yang mengubah perjalanan ke Sumba Tengah; isinya tentang '
+                    'anggaran kabupaten dan tidak memuat peringatan atau perubahan layanan bagi wisatawan.',
+        'faq': [['Berapa APBD Sumba Tengah 2027?',
+                 'Pagunya Rp545.008.971.982, sekitar Rp545 miliar, menurut Siaran Indonesia.'],
+                ['Apakah laporan menyebut untuk apa dana itu dipakai?',
+                 'Tidak. Laporan hanya menyebut total dan lima arahan umum bupati; tidak ada rincian per '
+                 'sektor atau proyek.']],
+        'body': '<p>DPRD Kabupaten Sumba Tengah menetapkan Anggaran Pendapatan dan Belanja Daerah (APBD) '
+                '2027 dengan pagu Rp545.008.971.982, atau sekitar Rp545 miliar, lapor Siaran Indonesia pada '
+                'Selasa 1 Desember 2026.</p><h2>Isi keputusan</h2><p>Menurut laporan itu, Rancangan '
+                'Peraturan Daerah (Ranperda) tentang APBD 2027 ditetapkan menjadi Peraturan Daerah (Perda) '
+                'dalam Rapat Paripurna ke-XIV Masa Persidangan III DPRD Sumba Tengah pada Senin 30 November '
+                '2026, di Ruang Sidang Utama DPRD (laporan itu berdateline Waibakul). Ketua DPRD Arpud U. R. '
+                'Mangalema membuka rapat, dan Bupati Paulus S. K. Limu menyampaikan pidato pemerintah. '
+                'Setelah ditetapkan dan diundangkan, Perda tersebut akan dikirim kepada Gubernur Nusa '
+                'Tenggara Timur (NTT), kata laporan itu.</p><h2>Lima arahan bupati</h2><p>Limu meminta '
+                'kepala perangkat daerah melaksanakan APBD 2027 dengan lima arahan, sebagaimana didaftar '
+                'laporan: mengikuti perencanaan, aturan, dan target kinerja; meningkatkan kualitas belanja, '
+                'mengutamakan manfaat langsung bagi masyarakat dan menghindari pemborosan; memulai pengadaan '
+                'dan pembangunan fisik sejak awal tahun agar pekerjaan tidak menumpuk di akhir tahun; '
+                'memperkuat transparansi, akuntabilitas, dan pengawasan; serta memperkuat koordinasi '
+                'antarperangkat daerah. Ia menambahkan bahwa keberhasilan tidak hanya diukur dari besarnya '
+                'anggaran yang terserap, tetapi dari perubahan nyata bagi kesejahteraan '
+                'masyarakat.</p><h2>Yang tidak disebut laporan</h2><p>Laporan hanya menyebut total pagu. '
+                'Rincian pendapatan, belanja, atau sektor tidak disebut, sehingga tidak diketahui berapa '
+                'untuk jalan, air, kesehatan, sekolah, atau pariwisata, dan tidak ada perbandingan dengan '
+                'APBD 2026. Proyek tertentu juga tidak disebut. Berita ini bertumpu pada satu media, Siaran '
+                'Indonesia, dan kami tidak menemukan pemberitaan lain. Untuk permintaan dana 2027 kabupaten '
+                'tetangga, baca <a '
+                'href="/id/business/sumba-timur-ajukan-anggaran-2027-kawasan-transmigrasi-melolo-lewa/">berita '
+                'kami tentang Sumba Timur</a>.</p><h2>Apa artinya bagi pengunjung, warga, dan '
+                'investor</h2><p>Pengunjung: tidak ada hal dalam laporan yang mengubah perjalanan ke Sumba '
+                'Tengah. Warga: yang layak dipantau adalah arahan memulai pengadaan dan pembangunan lebih '
+                'awal; ini menandakan pekerjaan bisa dilelang di awal tahun, tetapi laporan tidak menyebut '
+                'proyek apa pun, jadi tanyakan ke dinas terkait apa yang direncanakan di wilayah Anda. '
+                'Investor: angka tersebut adalah pagu belanja kabupaten, bukan daftar proyek atau tawaran '
+                'investasi; untuk rencana proyek atau syarat kerja sama, konfirmasikan langsung ke '
+                'pemerintah kabupaten setelah rincian anggaran dipublikasikan.</p>'},
+ 'image': {'ai': False,
+           'credit': 'Allwyn Wawyn',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Arsitektur_Rumah_Sumba._Ada_tiga_tingkatan_dalam_rumah_sumba,_bagian_bawah_tempat_ternak_peliharaan,_bagian_tengah_tempat_manusia_dan_bagian_atas_tempat_para_Marapu.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: carved posts and thatched roof timbers inside a traditional Sumba '
+                             'house, location not stated. It does not show the Central Sumba legislature or '
+                             'the budget session. Photo: Allwyn Wawyn, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: postes tallados y vigas de techo de paja en el interior de '
+                             'una casa tradicional de Sumba, sin lugar indicado. No muestra el parlamento de '
+                             'Sumba Central ni la sesión del presupuesto. Foto: Allwyn Wawyn, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: tiang berukir dan kayu atap ilalang di dalam rumah adat Sumba, '
+                             'lokasi tidak disebutkan. Foto ini tidak menunjukkan DPRD Sumba Tengah maupun '
+                             'sidang anggaran. Foto: Allwyn Wawyn, CC BY-SA 4.0.'}},
+ 'sources': [['Siaran Indonesia: Bupati Paulus Limu: APBD Sumba Tengah 2027 Rp545 Miliar Harus Berdampak '
+              'Nyata bagi Kesejahteraan Masyarakat (1 Dec 2026)',
+              'https://www.siaranindonesia.com/baca/20261201/bupati-paulus-limu-apbd-sumba-tengah-2027-rp545-miliar-harus-berdampak-nyata-bagi-kesejahteraan-masyarakat.html'],
+             ['The Sumba Times: East Sumba asks for 2027 funds for Melolo and Lewa farm areas',
+              'https://thesumbatimes.com/en/business/east-sumba-seeks-2027-funds-melolo-lewa-transmigration-areas/']]},
 {'section': 'news',
  'slug': 'boiling-water-test-west-sumba-39-blistered-police-2026',
  'date': '2026-12-01',
  'time': '06:00',
  'dateline': 'WAIKABUBAK',
  'kind': 'brief',
- 'top': True,
  'slugs': {'es': 'prueba-agua-hirviendo-sumba-occidental-39-vecinos-ampollas-policia-2026',
            'id': 'uji-air-mendidih-sumba-barat-39-warga-melepuh-polisi-2026'},
  'keywords': {'en': ['West Sumba news',
