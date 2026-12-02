@@ -14,6 +14,7 @@ const ANON = 'sb_publishable_WWMM9pbZfP4hJosLJlTobg_lWFGoJ3X';
 const CURATED = 'curated_2026_10';
 const RESEARCH = 'research_2026_11';
 const WIKIDATA = 'wikidata_2026_12';
+const OSM = 'osm_2026_12';
 // F2 (2-dic): public bodies and associations that the automatic research picked up are not firms: their
 // pages stay out of search results and the sitemap.
 const NON_FIRM = /\b(court|courts|poder judicial|tribunal|ministry|ministerio|government|gobierno|university|universidad|ombudsman|bar association|lawyers'? association|colegio de abogados|law society|association|federation|council)\b/i;
@@ -208,6 +209,7 @@ async function dynamicPage(path, m, ctx) {
     // Firms researched in Nov 2026: their own site says they charge only on a win (quote and page kept).
     const researched = !hand && f.source === RESEARCH;
     const wiki = !hand && f.source === WIKIDATA;
+    const osm = !hand && f.source === OSM;
     // F2 (2-dic): reviews from verified clients only (the firm_rating_summary RPC); never written or copied by us.
     const rating = f.id ? await sb('rpc/firm_rating_summary?p_lawyer_id=' + encodeURIComponent(f.id), ctx) : null;
     const nRev = rating && Number(rating.count) > 0 ? Number(rating.count) : 0;
@@ -220,6 +222,7 @@ async function dynamicPage(path, m, ctx) {
     const d = hand ? (clean(f.description) || (f.firm_name + (where ? ', ' + where : '') + '.'))
       : researched && clean(f.description) ? clean(f.description).replace(/^Based in [^.]+\.\s*/, '') + (quote ? ' Its website says: "' + quote + '"' : '')
       : wiki && clean(f.description) ? clean(f.description).replace(/^Law firm/, f.firm_name + ' is a law firm') + ' ' + INDEXED_NOTE
+      : osm && clean(f.description) ? clean(f.description).replace(/^Law office/, f.firm_name + ' is a law office') + ' ' + INDEXED_NOTE
       : (f.firm_name + (where ? ' (' + where + ')' : '') + '. ' + INDEXED_NOTE);
     // F2: "No-Win-No-Fee" only where the fee terms were checked; "Reviews" only where there are reviews.
     const kind = f.category === 'funder' ? 'Litigation Funder Profile' : f.category === 'asset_tracer' ? 'Asset Tracing Firm Profile' : 'Law Firm Profile';
@@ -233,7 +236,8 @@ async function dynamicPage(path, m, ctx) {
       lead: d,
       ...(ogImg ? { image: ogImg } : {}),
       facts: [
-        ['Status', hand ? 'Hand-verified by JuriMatch' + (f.last_verified_at ? ' on ' + String(f.last_verified_at).slice(0, 10) : '') : researched ? 'Fee terms read on its own website in November 2026, not yet confirmed with the firm' : wiki ? 'Listed from Wikidata (open data); website checked by JuriMatch in December 2026; fee terms not confirmed' : 'Indexed from public research, not verified by our team'],
+        ['Status', hand ? 'Hand-verified by JuriMatch' + (f.last_verified_at ? ' on ' + String(f.last_verified_at).slice(0, 10) : '') : researched ? 'Fee terms read on its own website in November 2026, not yet confirmed with the firm' : wiki ? 'Listed from Wikidata (open data); website checked by JuriMatch in December 2026; fee terms not confirmed'
+          : osm ? 'Listed from OpenStreetMap (© OpenStreetMap contributors, ODbL: openstreetmap.org/copyright); website checked by JuriMatch in December 2026; fee terms not confirmed' : 'Indexed from public research, not verified by our team'],
         ['Client reviews', nRev ? (avg != null ? avg + ' out of 5 from ' : '') + nRev + ' verified client' + (nRev === 1 ? '' : 's') : 'No reviews from verified clients yet'],
         ['What its website says about fees', quote ? '"' + quote + '"' : ''],
         ['Fee terms read on', (hand || researched) && f.verification_source_url ? f.verification_source_url : ''],
