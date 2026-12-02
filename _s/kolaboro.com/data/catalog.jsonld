@@ -26,7 +26,7 @@
   "@id": "http://publications.europa.eu/resource/authority/language/ENG"
  },
  "dct:modified": {
-  "@value": "2026-12-02T18:37:14Z",
+  "@value": "2026-12-02T20:06:55Z",
   "@type": "xsd:dateTime"
  },
  "dct:license": {
@@ -89,7 +89,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "9300696",
+      "@value": "12530336",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -103,7 +103,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7faffc726b864670209d761f61534b5b4fc24b314c08a1e35dc41a7c366f8d1b"
+      "spdx:checksumValue": "33e59478b676fce6afe5c6feb2ee01eaedb91df3ae8d253559f5bc32054112ee"
      },
      "dct:conformsTo": {
       "@id": "https://kolaboro.com/api/x/data/schema/bali-cases.json"
@@ -154,7 +154,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "513008",
+      "@value": "513098",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -168,7 +168,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8ea5d2c2f85302f8e30fff95fa44d3b8a6150adf5c233f3941981f338eb9ba4a"
+      "spdx:checksumValue": "18eac913c3ac49c08bd9d0e5e5f9768ece1de27d8bab9975695b72e83715a394"
      },
      "dct:conformsTo": {
       "@id": "https://kolaboro.com/api/x/data/schema/world-claims.json"
@@ -284,7 +284,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "133092",
+      "@value": "157530",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -298,7 +298,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6f282136cab871422737c31f5d553032e5d87e86eac1332dad3904151f3c7a27"
+      "spdx:checksumValue": "e29c6a1f9f6275b93ca1230e03cb5a1cfdad346f684528e25a91c6be1c4aa8c3"
      }
     }
    ],
@@ -343,7 +343,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8514",
+      "@value": "8516",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -357,7 +357,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "cc6f3258e4fadbf168f4b1a921316372d257525f74f516ded99b35599e30ba39"
+      "spdx:checksumValue": "3dbcbabda8b156908a508bd76d249f6b7ad7410d94d4200921113e73517e29cf"
      }
     }
    ],
@@ -415,7 +415,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "814c8120a3985427f2e2fbd80ba1fcb7d08e2a351dcafaecd6eeedd23ebfd898"
+      "spdx:checksumValue": "4d5bb2c5611eb99aaae4b5816821d757565b4818a32bdd6279128132042489d6"
      },
      "dct:conformsTo": {
       "@id": "https://kolaboro.com/api/x/data/schema/kolaboro-parquet-manifest.json"
@@ -426,7 +426,7 @@
     "@id": "http://publications.europa.eu/resource/authority/frequency/WEEKLY"
    },
    "dct:modified": {
-    "@value": "2026-12-02T18:37:07Z",
+    "@value": "2026-12-02T20:06:52Z",
     "@type": "xsd:dateTime"
    },
    "dct:conformsTo": {
@@ -3386,7 +3386,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "103063",
+      "@value": "141014",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -3400,7 +3400,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fd207af6fe73baa10d1e9d43b2b505feeb61b0aee4e88845575954d1d935c10f"
+      "spdx:checksumValue": "c33350568cb101605a6021dbdd886d7287ef305985e61487f1205ddb43733e76"
      }
     }
    ],
@@ -6191,7 +6191,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "7495555",
+      "@value": "8632985",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -6205,7 +6205,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1431f5ef291fa72660b1dbebe643e02f19b8d8bbd55c36f781d31c952ac71a8c"
+      "spdx:checksumValue": "dcc4499a617cdefe7c4335f879e8a6414b1cb2b200bbcf137ccdecb4a5ee9afa"
      }
     }
    ],
@@ -7346,7 +7346,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "570993",
+      "@value": "667163",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7360,7 +7360,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "265657691dcd2896c1abf70df218bb7681268ab5b0844df07f2a3d24d9c8788e"
+      "spdx:checksumValue": "c8b6318927c2209f1701aa08a32ad92d3de7b70d4cdc6d53e11994d84d049dad"
      }
     }
    ],
@@ -7401,7 +7401,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "720483",
+      "@value": "885073",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7415,7 +7415,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "35b52cd3e0d1d17ab8b7a571434dec7fc8f8e29b5d8665a97828cd6ee1c2faf8"
+      "spdx:checksumValue": "cae6828debca366e08b389d38f965c2d6518b1a2d9b7636a9706d4b2e0a7a505"
      }
     }
    ],
@@ -7456,7 +7456,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "381524",
+      "@value": "550527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7470,7 +7470,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8147905f832aa8ed4ff9b964bc84f9e8ff194b38966d4fc2bb1be242bd9120e6"
+      "spdx:checksumValue": "77d2b62c06c35ef6dda45a308b7099b3141ad03fb01abdf3b07be3b7ca798c59"
      }
     }
    ],
@@ -7511,7 +7511,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "411684",
+      "@value": "519643",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7525,7 +7525,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "94d623e5cdd5bcf42d7a76f2f502110c969261a1eea4ceba0f5e422e6bc424c7"
+      "spdx:checksumValue": "ae724385683c533db2f43081b3b2052f61139053bc5fc8122af71be77e3e15a1"
      }
     }
    ],
@@ -7566,7 +7566,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "589719",
+      "@value": "724956",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7580,7 +7580,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "544d1234ca8bd25307dd011aa340f86906a7ecc55d7478a5e3406093840d753d"
+      "spdx:checksumValue": "4ff5d18098d1f6d8907514edf4896d41ef3e2c54580f043d2cc79b5c6dea1791"
      }
     }
    ],
@@ -7621,7 +7621,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "366154",
+      "@value": "446641",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7635,7 +7635,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c03d149f70e432c138bf41b876274be1e2b67035697a5095d72b59aef1169d6c"
+      "spdx:checksumValue": "80a87a0f8f7e67aa3f9d013c288fc415417e7eb5a9fd3fae6d3fbad358fa0b8e"
      }
     }
    ],
@@ -7676,7 +7676,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "626135",
+      "@value": "707165",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7690,7 +7690,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "461b85cfa69f1e3258c83cc402f84e9c194d9099b152bb1a9cedd8cd4b6bf6df"
+      "spdx:checksumValue": "0610e2ca84e82a3fe789fb7ddaf51a653b88eaa4a649de26a816363f6216bc2f"
      }
     }
    ],
@@ -7731,7 +7731,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "368197",
+      "@value": "497462",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7745,7 +7745,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6ad4c0d9dbb7ce2f1d202bbffc4206fa7487428ad5ba38754b1566782cca44c4"
+      "spdx:checksumValue": "63adf37d2b944da80ef58b556829f177f2dea4da3d560733e39ae47218024cb1"
      }
     }
    ],
@@ -7786,7 +7786,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "712326",
+      "@value": "843657",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7800,7 +7800,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "35cd3a7a560fd2ea337ced50c060f16e72e4a279583f660b6afffe16aeb2f755"
+      "spdx:checksumValue": "1c6e9b98021c1c1a734e39af6a355626338d64591561f1c5566be9f51be6431f"
      }
     }
    ],
@@ -7841,7 +7841,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "351443",
+      "@value": "458800",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7855,7 +7855,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "31e99f00a59264fbd6423f5a716b3224e295de4d98b93740c84f6dfbe7d5b745"
+      "spdx:checksumValue": "e13b8ff9c0262cd43a54c3bf3e94e2f0c143fd6bd4a02ac424c1dd7cd642921b"
      }
     }
    ],
@@ -7896,7 +7896,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "273765",
+      "@value": "356786",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7910,7 +7910,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3ae4a9075ca5bdf05945a90260c4b22add22ea236a77606d490fc1077c808a01"
+      "spdx:checksumValue": "640b1d0ba40694e7190c42a6fbf5077c2724b8b2c1bcc8d23b32ff8374fc9f13"
      }
     }
    ],
@@ -7951,7 +7951,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "267438",
+      "@value": "379867",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7965,7 +7965,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2388844b6a8fdb5f8a20dac577d7fd26f78d2857af6e95dedc8d650876696814"
+      "spdx:checksumValue": "68b6c20ca1d024c94099f070f9cfb85faeeceafa3989356c460567466e7ca6af"
      }
     }
    ],
@@ -8006,7 +8006,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "554403",
+      "@value": "692704",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8020,7 +8020,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "eada5ccfc2aca71c03b34fd66abb7934067d0c50b2769f38ae6012487087e1db"
+      "spdx:checksumValue": "f475851192e1dbc2e5ede99897da93e4e7400316e2e247a28889a72e681d4807"
      }
     }
    ],
@@ -8061,7 +8061,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "352000",
+      "@value": "437366",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8075,7 +8075,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ed8c5754f44f54ad7959eed4fef295ae5f02273e5ece11ea8fd9c1fa20f3ffc2"
+      "spdx:checksumValue": "f4d2cae3f379da8248cbf4349bbbacd18c00525f7380306ad063d388072218d9"
      }
     }
    ],
@@ -8116,7 +8116,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "452603",
+      "@value": "691562",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8130,7 +8130,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1453a1257a4c7eebdcfdcb8a70e78ffd009534730309adbeb55955eed648f6f7"
+      "spdx:checksumValue": "be1d55650c892cd45b3bfd294bede89f81f5a60f3d413037fa96f063b5a1a8b4"
      }
     }
    ],
@@ -8171,7 +8171,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "446792",
+      "@value": "567375",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8185,7 +8185,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7e7d3a36d9196ac8da1e5732471cdeaa677fdffbea2d5d232aa44cb9b4335443"
+      "spdx:checksumValue": "adc62fa62c1dd36cc7e6469969bed0f4e4bef669a1a120e1cfbc76258b886ee8"
      }
     }
    ],
@@ -8226,7 +8226,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "480793",
+      "@value": "593359",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8240,7 +8240,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c1b5b793314ab84ae8f21728df775e6eea0727fc6ab1790762a0e31f6daab6b6"
+      "spdx:checksumValue": "e9877d85cb62837148a6d077a2b726e40d9bea494e380748fc1249075af8dfd3"
      }
     }
    ],
@@ -8281,7 +8281,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "314865",
+      "@value": "412759",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8295,7 +8295,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4a1bc5aa825c282297ed4a193fa2fb304c611b9cefa2edba4a6d6028a1c24090"
+      "spdx:checksumValue": "b1443faeb71c29e4f3b1c45c7f41c4a9deca5e17259b80bd2523d834fd7b85d8"
      }
     }
    ],
@@ -8336,7 +8336,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "617891",
+      "@value": "716833",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8350,7 +8350,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "83742243d926aa5730409e48a3cd4deeaffe65af53f98ec4992b2586371a9bca"
+      "spdx:checksumValue": "8ec1b90da50c645fd4457a2ddcf65f90ad56984fcde69a7db0899766ffb1e9a1"
      }
     }
    ],
@@ -8391,7 +8391,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "636357",
+      "@value": "759352",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8405,7 +8405,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6d0182702c67480d8a6393d247454f03940eb0ca800d02192e11e63e33acf4cb"
+      "spdx:checksumValue": "f53c3eb05dee72a6a13fa3d0efb476945f8080e0cb78c79fa4ae94e8d56ba1e0"
      }
     }
    ],
@@ -8446,7 +8446,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "451582",
+      "@value": "593554",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8460,7 +8460,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1b99108b6386e4b8efa5364f5139eb3c612fec3657de708d57eeda772a1992a2"
+      "spdx:checksumValue": "449814b07e25accab2602d829dd23638ddc74d6f496110d4e4e8eb9e7e9170db"
      }
     }
    ],
@@ -8501,7 +8501,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "595489",
+      "@value": "717007",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8515,7 +8515,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fe2d63e80d17d388d04e475895fcb26a91f30feec65bb03bb1401eb09f599a38"
+      "spdx:checksumValue": "5ef4b3839f1e5f1e74544effa8b6234323afa39bffa55a7ad42d01a65ee19aeb"
      }
     }
    ],
@@ -8556,7 +8556,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "302014",
+      "@value": "416690",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8570,7 +8570,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e83cd01d09d44c2c5b6e6a2f4f755277c1cfd2efb6bb4e68ea624e8a1d60afac"
+      "spdx:checksumValue": "3d2589701ea6db7a07e9593f47d97dfbc43e8e08f4cde3c338f85644590ed62e"
      }
     }
    ],
@@ -8611,7 +8611,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "258002",
+      "@value": "338131",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8625,7 +8625,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3ea8080ab3d61e5512bacaf8c07c66aadcfa1ea09ee2347317b068eec818e376"
+      "spdx:checksumValue": "986bf4382e89b0a750cfdb7d7fdebdb1da15ccbdb5b471beaa59e86a9bc6b7f4"
      }
     }
    ],
@@ -8666,7 +8666,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "488618",
+      "@value": "700846",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8680,7 +8680,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6ffd394161d156ba33d426c791415f26ef569212926318a583e770db842509cc"
+      "spdx:checksumValue": "9941c02950d6b65ed86495fdd15fcbca9f26a88b886e7bf31e74973a63fa0c87"
      }
     }
    ],
@@ -8721,7 +8721,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "333333",
+      "@value": "451178",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8735,7 +8735,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "44ca0cb571b22a176e155a822f18e27370d1c038b527e2d87cae3cbd4e6e4560"
+      "spdx:checksumValue": "dc19c1075bf36e9552ece3fb7d6353fa9a2af3c50ac6ee1466a0bece3b3e02ed"
      }
     }
    ],
@@ -8776,7 +8776,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "420425",
+      "@value": "546876",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8790,7 +8790,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "26fe245fa1dbb759ea9f4277b1369c491b23565cf96e67ceb52c2a0107e36417"
+      "spdx:checksumValue": "1113c4ad4088c8cddbc123c1d3cd1b3cf2f75db54576fe8b2da52c47d625c87f"
      }
     }
    ],
@@ -8831,7 +8831,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "301862",
+      "@value": "401378",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8845,7 +8845,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d4a7cdf8a9ef62aaa877820120654b9d2f8a4f94ba9b25d79ffdce93beb46130"
+      "spdx:checksumValue": "18ddfde63f650fe2bc6d84a930527c06abe241346dc3edf9416fdf1d0440f128"
      }
     }
    ],
@@ -8886,7 +8886,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "580340",
+      "@value": "665248",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8900,7 +8900,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8fc2ff76aecbdb34683f5b65ea53016fbd63f8498bc8e81bc5a61cb69961c66a"
+      "spdx:checksumValue": "259a4d1149332e4476890efd92c63e981bd5bc795df475f9b30ce2983b45f79c"
      }
     }
    ],
@@ -8941,7 +8941,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "356107",
+      "@value": "445414",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8955,7 +8955,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "190c5d6ef7ca638048a17804183ee441fb16c3f0722a7773208bd3ec7deadd77"
+      "spdx:checksumValue": "9b62e5ce6025bccf213271a54f4993065bb5f5066704b8d7243def91540a56b9"
      }
     }
    ],
@@ -8996,7 +8996,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "324926",
+      "@value": "397212",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9010,7 +9010,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "69ef1b058a366aad5e7ee75a213371c19bbd0cade7c2c7b16491c48d0358e2c7"
+      "spdx:checksumValue": "a74e006a471ccfd701ad731229b61eef4090ebd82138c8ac30591c194cefea60"
      }
     }
    ],
@@ -9051,7 +9051,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "231441",
+      "@value": "354548",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9065,7 +9065,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "725012d3e789b9a848b6ac68d7dfe867f34c4aee6bcdd32ddd7e5952776319a7"
+      "spdx:checksumValue": "e65ac58fdb6830acb893d000c4ded6599bd0c18187141605ce3d1a5000dd63e0"
      }
     }
    ],
@@ -9106,7 +9106,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "458928",
+      "@value": "602077",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9120,7 +9120,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6136dafbd3397d8b9215442f33b1d87d2cb04459d6b491c407061bb52f210677"
+      "spdx:checksumValue": "b856da7d61d5730237b765eac8d7d620eb500bb55da394b5cd1c5dd474e499d5"
      }
     }
    ],
@@ -9161,7 +9161,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "376397",
+      "@value": "490114",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9175,7 +9175,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ae3f7616f59f744358f726712b675cacfc2862f2ce50f37b9bb66c94e4b16157"
+      "spdx:checksumValue": "d2bf95de64057d9505bacf812c74009984466adaa4c15da7baf23d9ac465f110"
      }
     }
    ],
@@ -9216,7 +9216,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "400225",
+      "@value": "546593",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9230,7 +9230,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "218f65b7e5be317dc444f9435013831f782eb7fbc8689b5ac18ecd8ff0e01c69"
+      "spdx:checksumValue": "04d8df4b947aa1fe0117e6d02a40160d5cf0744f11be061605badc969196bcfa"
      }
     }
    ],
@@ -9271,7 +9271,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "809570",
+      "@value": "948787",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9285,7 +9285,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "20ce43332e1acb386ecc528072aee9601b7f614a7d3df6357b6315290f1a679a"
+      "spdx:checksumValue": "fe41d30908d42505017d31462efe7e4d88d182b815e34011123e29992021288c"
      }
     }
    ],
@@ -9326,7 +9326,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "281215",
+      "@value": "342716",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9340,7 +9340,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ded139d8b19ea9bc95119c8bc3cb4d07d710b558cf339f0e5fae5676cf177519"
+      "spdx:checksumValue": "a7b0b9e82320da693229d79c3164f01e34e707268e414b5816a0045af7111b90"
      }
     }
    ],
@@ -9381,7 +9381,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "306821",
+      "@value": "394773",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9395,7 +9395,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7cc65ad96909aec870b506ac1c1ac273ce60b745b814612d9d4453af1f068667"
+      "spdx:checksumValue": "74b781758817e2d8c60eb686dfa193700681a31efb035e6114938af840adb923"
      }
     }
    ],
@@ -9436,7 +9436,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "345343",
+      "@value": "412452",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9450,7 +9450,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5ba1a747cb18852998bbe67f310a0d7c72296c74734ff0f39bd46d74194ef7f2"
+      "spdx:checksumValue": "53fd37ed3fe83ec6923e97c342852ce32c008852166d6e59ccafd81ce9103bd9"
      }
     }
    ],
@@ -9491,7 +9491,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "334001",
+      "@value": "441798",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9505,7 +9505,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "39c12156a42ca7f60e8a7f3a08b40fc5510f1bac2996816f6e4a234b1873a766"
+      "spdx:checksumValue": "07b5e1bc80fea1b980953dff66283ac85a4dbc45f304558443b6e73180edf488"
      }
     }
    ],
@@ -9546,7 +9546,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "417501",
+      "@value": "539557",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9560,7 +9560,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3bb15cd245c530610844f8475028ee0a76eda79a253ababf86a3553da4e28295"
+      "spdx:checksumValue": "756494b170847e4e1561f7f980acc2110b61bd0db94066ed89b310b0b177898f"
      }
     }
    ],
@@ -9601,7 +9601,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "351002",
+      "@value": "475612",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9615,7 +9615,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0fe8701dce5292974144e5cb85cd8bc8ffb29dda7b82009b50c64d6bb3cbc027"
+      "spdx:checksumValue": "a59245ed38001b11b053d65379ec0101088a9ebcd9edda7e4bc32feafa31a917"
      }
     }
    ],
@@ -9656,7 +9656,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "433001",
+      "@value": "504033",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9670,7 +9670,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "003b464f58d8f0703ef7d5f1325c259faed4bf2d352b92c0204791995cad3e20"
+      "spdx:checksumValue": "826980dca04028d21e12569376e8147b8c68274b0485340ddc11a80b55333c7e"
      }
     }
    ],
@@ -9711,7 +9711,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "291998",
+      "@value": "402201",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9725,7 +9725,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "67d3b2e9c6bdd6c255f44f29cafbe6190514eeeea3e8b707ca7ff3fe47b205aa"
+      "spdx:checksumValue": "f6fe16c34b7e0cef9cb077b966b77550febb38f2b751c5b21b1898454b458da6"
      }
     }
    ],
@@ -9766,7 +9766,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "444978",
+      "@value": "527478",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9780,7 +9780,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "18a411c01c9dbda230219dc90cba6717132ba65c390c2050ccbc75850e9c7d8e"
+      "spdx:checksumValue": "d76e2fa87b9b1c0cff779202a47c8222b3cf5d231c31bb68e6420391a33c7fd0"
      }
     }
    ],
@@ -9821,7 +9821,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "743214",
+      "@value": "877537",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9835,7 +9835,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b31a4fae2622cf7cae2295b38ab47919acb438e0a5487a91f3a8829fdd2a2010"
+      "spdx:checksumValue": "e8c8c03bd19dfda57b90ad3c5dbf3eb3f7490a661cfc2a51fc5270ed934b88d8"
      }
     }
    ],
@@ -9876,7 +9876,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "312180",
+      "@value": "430319",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9890,7 +9890,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6ca038b25f43939f554fa73f4ddc0697ac8184ffe2f5f6ddbdd7f74cdb1d9ba1"
+      "spdx:checksumValue": "cfbe3115d135d5661503c2179d3a9ffcde51c778723fee02d2eded67c3ee9f51"
      }
     }
    ],
@@ -9931,7 +9931,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "786675",
+      "@value": "889332",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9945,7 +9945,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1f18cedaf9d096a4b693839a21ced4d3004e51e089fe876ab31a19f45b932b6e"
+      "spdx:checksumValue": "3900410b48c0cb9e611118d6394aca884dbb1015e28d133007132b44b27c6288"
      }
     }
    ],
@@ -9986,7 +9986,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "383806",
+      "@value": "488499",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10000,7 +10000,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ecf9f2601aec9e6c73f04fa1ad3a5aca20961065f0bccee146fffcf75a008765"
+      "spdx:checksumValue": "5fd61599be3663b69f38b54ac783af857d3e0c4832a97e26542b00cce79c8a46"
      }
     }
    ],
@@ -10041,7 +10041,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "367588",
+      "@value": "448659",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10055,7 +10055,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "466cf1b3d786873b5e99f972e7f41c3705823a58dfe758fe87da8731ace78ddd"
+      "spdx:checksumValue": "38e92391ea6910255c3a3da129a2e82c34268cc987f6088a6883ebc7495e7e24"
      }
     }
    ],
@@ -10096,7 +10096,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "479388",
+      "@value": "555445",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10110,7 +10110,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "92a3300eccdc3976b6359108d9f2a784dfb8e0ec3e9f49486729a43ee8fe526a"
+      "spdx:checksumValue": "8794b77d0e7fdc9d1e081dd8a87aa10c4609eb37f6aa4cf9b1ee4f307be2e580"
      }
     }
    ],
@@ -10151,7 +10151,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "353103",
+      "@value": "455497",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10165,7 +10165,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "723ce40a101bfd48e799a3e56f01fb0f29df35995f816e80424c4e5f18c26e33"
+      "spdx:checksumValue": "e2b2638269299fc5af6f8c0e1946a7b6bb9c0fa9967977b78639bf197c65c70b"
      }
     }
    ],
@@ -10206,7 +10206,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "284381",
+      "@value": "416432",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10220,7 +10220,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5d07286385e320cbd4d5197287b42e71c72026c2133b6cef96f7acd37fdfae92"
+      "spdx:checksumValue": "f5932194e3ccae90c4a0f51074fa98102bcca4d71f8967202b51408e996b456b"
      }
     }
    ],
@@ -10261,7 +10261,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "280491",
+      "@value": "396458",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10275,7 +10275,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5d3e84ae52640efa45bbe8b092d499b43c36aeb48ea3dfdfcba8888d47405888"
+      "spdx:checksumValue": "db13abbbdb77841f0d4a56c990d134646484c0713df7e7eafb897e4341938294"
      }
     }
    ],
@@ -10316,7 +10316,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "408184",
+      "@value": "512373",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10330,7 +10330,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9999faa5e8bb0c841baef17a2202baf77685361a376d727b2c68bd0475754af8"
+      "spdx:checksumValue": "173fbd5421d7d6692bb3308909897a89375ec4d37078746d647fd2b2d18eeb6b"
      }
     }
    ],
@@ -10371,7 +10371,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "423055",
+      "@value": "530933",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10385,7 +10385,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3d309bc4b37d6dd024040e094aff122cbb84db8d20905e8cd960d8e91c98bbc5"
+      "spdx:checksumValue": "f7754a253e91a7d22b322e07bc2b731ab386a5c7f23874f4ab4895943c787a0f"
      }
     }
    ],
@@ -10426,7 +10426,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "417826",
+      "@value": "523603",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10440,7 +10440,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bf6f1c9b8e1e5ab64350327ae4cea23a966379fd5f7f24538abcc2faf91ad5d4"
+      "spdx:checksumValue": "d60d57312111071b7ae9d1432c53f1aab7ab144c89ac7001b4dc0cd410bdb54a"
      }
     }
    ],
@@ -10481,7 +10481,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1142329",
+      "@value": "1259999",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10495,7 +10495,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c9303f0bbc9c987cb754ddbedf3627803daad77d8bdeaba25843d46dbfc74f27"
+      "spdx:checksumValue": "846c037ea2303aa593272cb6b8585ac98fa8d2a475cd2077add3ed320f8571cf"
      }
     }
    ],
@@ -10536,7 +10536,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "458851",
+      "@value": "625616",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10550,7 +10550,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c9afea74af93991ec158f8bb0c6acbcad5d8c6331626bafc5c8dbea93dbe7e2e"
+      "spdx:checksumValue": "bdbcac6298d2f89ba8fc2875b1bbb6626892d41ef81ed7806a45a986d841a6b2"
      }
     }
    ],
@@ -10591,7 +10591,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "252199",
+      "@value": "354457",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10605,7 +10605,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7b447677c1709e610bc77373ab8dca73772565b8eea2d60a4b3e1397d4c07918"
+      "spdx:checksumValue": "0b4d5c5de8483c9d21aa8dbded3f2e47a31386b271f1eeab76e87ed13deff1fb"
      }
     }
    ],
@@ -10646,7 +10646,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "439323",
+      "@value": "546086",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10660,7 +10660,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1ed2b7fe2467173fb1ac52aa6348e4ac31454311131654767990646fda625050"
+      "spdx:checksumValue": "23f5df78679abd042e3986afa606a2ddbd6f03a61a3f959723ae26c8ed29af2a"
      }
     }
    ],
@@ -10701,7 +10701,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "390744",
+      "@value": "494477",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10715,7 +10715,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a751516d14d4f716dc59e6e572fbfbc028a2034264dc892dcbe5cf3b209b5635"
+      "spdx:checksumValue": "d13681f16579873dcd18f221c92b692825152543d229a603db6fbff9e49e4057"
      }
     }
    ],
@@ -10756,7 +10756,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "302792",
+      "@value": "425925",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10770,7 +10770,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "34bb862a836bbd4ec8c22efcecc53c12b720396a454eaabf2cfa4674a28e2b2c"
+      "spdx:checksumValue": "e818b84e3f31e7ba26ae89ecf8731503be85573df45b2bd199ff8632e8e3b333"
      }
     }
    ],
@@ -10811,7 +10811,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "329068",
+      "@value": "441352",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10825,7 +10825,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c099e8a49b0b00cf2fe3c61a7a4f2189e99b3eb8738af4bc626e9ef8405db5ae"
+      "spdx:checksumValue": "fd23413244d1fda663773d0f3c9c706a688a53f300fd5a1a16da933c30666833"
      }
     }
    ],
@@ -10880,7 +10880,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6be489b788567bc0a53dcd5c2d9cd2dc811b506faf12202272f28335c71de18d"
+      "spdx:checksumValue": "f2fa68c23f4f6f3f8f6bd307cd0519f0e3089500effc09d6d954ad199cea70c2"
      }
     }
    ],
@@ -11031,7 +11031,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1161882",
+      "@value": "1631366",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -11045,7 +11045,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "df78af95398a5b1a42eda2f16aff0094d9ebe41a95b71b573dd255f1b8179e99"
+      "spdx:checksumValue": "f4af7ee40ff26e8249550c181e6813da16f44fc2ac8a49bf645406905f4d87bf"
      }
     }
    ],
@@ -15101,7 +15101,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "5294",
+      "@value": "5295",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15115,7 +15115,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d14fd6c6e592072b530d2569b33a4d168b1bea1ffa00d29e5311c4cd72eb8805"
+      "spdx:checksumValue": "e299a57c500134f477388fa2495f2a8401610717ef014cce7879212e04ab9ac1"
      }
     }
    ],
@@ -15156,7 +15156,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "906",
+      "@value": "907",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15170,7 +15170,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f086d4ddf3e3c5c81a90ae9b243e062b326fa2d0206e1953acc5f240ead466ea"
+      "spdx:checksumValue": "e293cd89dbb4cc9b48903daa33a4babed64e81d7488c17d53623da94d023cfc3"
      }
     }
    ],
@@ -15211,7 +15211,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "914",
+      "@value": "915",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15225,7 +15225,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "329d8bb30d154a4595e5f4fbfa664558600149647d4da4fbda52ba62f2eefe4d"
+      "spdx:checksumValue": "831143d875923b3f46c0f8c33dcdb30b5ea7446703f72e5a5cf166ab00aa4c40"
      }
     }
    ],
@@ -15266,7 +15266,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "818",
+      "@value": "819",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15280,7 +15280,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "538cc053c3c0c6f6617c0091249ad05d57e6efd923ea0189eb49a91520117b18"
+      "spdx:checksumValue": "ebd373379ebc31b24d75d5f5e0b2904a59db2f3ea865d28fcb10b444186fa734"
      }
     }
    ],
@@ -15321,7 +15321,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1101",
+      "@value": "1102",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15335,7 +15335,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bd4409b2c156149c7127e3a56f41c45924999c7e92fd038cdb153337f6d6821a"
+      "spdx:checksumValue": "9c27012817c090371a9ad8a26409e145c2a727335652dd0ed7872431871302d5"
      }
     }
    ],
@@ -15376,7 +15376,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "761",
+      "@value": "762",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15390,7 +15390,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9da6e998c8f043ad279438f084f6f75f7f9c3677bb96852ad0c8168697e60a55"
+      "spdx:checksumValue": "51db13e51b21e1a163d23670ffc2c45b5a72763da14bb53d892769a4e80dc31c"
      }
     }
    ],
@@ -15431,7 +15431,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1568",
+      "@value": "1569",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15445,7 +15445,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "74690d5e66409d26a3f8b7a2cbb37a74b37c98c1150b8d16cbc271067e312837"
+      "spdx:checksumValue": "1cdb10295a05157761edcc2575a943f3679865aa23360df1f0af5333d89186d5"
      }
     }
    ],
@@ -15486,7 +15486,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "297",
+      "@value": "298",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15500,7 +15500,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ecad812db977c5ff43948ec831d2a583af2926568eca61a1d168e98f4dccfd9d"
+      "spdx:checksumValue": "55c98b532b1f835f412630b3397059235adc2b3aef2ae119c5807280e6165b1a"
      }
     }
    ],
@@ -15541,7 +15541,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "384",
+      "@value": "385",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15555,7 +15555,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e636abc9c976422ff21e42240d2cd7c38133cfbd0cfd5d69d8c39383c49d3423"
+      "spdx:checksumValue": "20e3addb6383e5af19bbd870bfe39148e850d63b0118bb7d2aac76ed28391978"
      }
     }
    ],
@@ -15596,7 +15596,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2151",
+      "@value": "2152",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15610,7 +15610,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f37a50d4a143e45ef46536ce951fcbcc1fdf47815862b0a804744a6cfed193ea"
+      "spdx:checksumValue": "09eea06a4b9fac712ec15967ad33af334492d1e0c191bac0c8655ca1ff64baf4"
      }
     }
    ],
@@ -15651,7 +15651,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "525",
+      "@value": "526",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15665,7 +15665,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a3663dd0a367cfed94f3ff286d950bdd7a6d48e886f5cf76438d4137907ff153"
+      "spdx:checksumValue": "1a293fb401c4402e5e3e5afee74be3298595ab83f3e9d95f0c2d3e25fb8b3d54"
      }
     }
    ],
@@ -15706,7 +15706,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "521",
+      "@value": "522",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15720,7 +15720,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "88432a79dc766c85f3848eb86dc7cfee878e4534d226055083515d57e01542df"
+      "spdx:checksumValue": "e817b3c64bd586c741ddbb2f29ca303a23fa86ab48f9b6a88ef2e12702b9bda8"
      }
     }
    ],
@@ -15761,7 +15761,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "289",
+      "@value": "290",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15775,7 +15775,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "38a66c0c60c22910cb1eaf782b69e9ca1b6105d7aee4d3c1d1a0815150801ff9"
+      "spdx:checksumValue": "3bcb8b4c7ed4564aab8d1a255fe4e434acea98a9f8607fb47c92db1418c3cb6c"
      }
     }
    ],
@@ -15816,7 +15816,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "856",
+      "@value": "857",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15830,7 +15830,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8c5dd7d3b92a6a2be4f31f6007fd97bcde02df3fde700c25cdd4fb1273659829"
+      "spdx:checksumValue": "9b981e4a4f3af6f6c9e35857f8945c7ccc95d69d4103a4cdc136d4448aa847d9"
      }
     }
    ],
@@ -15871,7 +15871,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "467",
+      "@value": "468",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15885,7 +15885,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bc9df22da16edf95f19216ef2046a6cd3e29a558ba073bdf612c95ab8ffe49ba"
+      "spdx:checksumValue": "e112e08744658181e6dd54cf5bf01034ec48b209b7126800effb54a3b698a31c"
      }
     }
    ],
@@ -15926,7 +15926,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "895",
+      "@value": "896",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15940,7 +15940,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "023c395548f05f009140c8174108293c6892ab7b8614142f1dcfa96f6f9034d9"
+      "spdx:checksumValue": "af3cc301a2f93fb27f1b504223a850e85e67ae8a4a51cb876fb42b6337e0622f"
      }
     }
    ],
@@ -15981,7 +15981,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "867",
+      "@value": "868",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -15995,7 +15995,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8343eb9111192cea0fb2221feb839b902cbbfa8e29c2a19de7e2c69d67e0b4a9"
+      "spdx:checksumValue": "645a1bf4cf99e206ce4c5735d1fbd64a8e17db683fc61e07a96b249b6f89bec2"
      }
     }
    ],
@@ -16036,7 +16036,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "550",
+      "@value": "551",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16050,7 +16050,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f9597692e24e45be363ba4b356ff09b7c36a4bde11508a015e054e61ca61271c"
+      "spdx:checksumValue": "5bb68a5839fb24592eace7548d7e495f98b69b16dcea327c3e75d1989a5d51bc"
      }
     }
    ],
@@ -16091,7 +16091,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1378",
+      "@value": "1379",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16105,7 +16105,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "706d9e5f0c14e7cf7e6b1cadf276fff11eea629776e9c83034f516f385879a5e"
+      "spdx:checksumValue": "56016a0b393a51997ea8fdcfd4edf9d0a3f34ed04689aa721894ad6e81a229a5"
      }
     }
    ],
@@ -16146,7 +16146,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "12130",
+      "@value": "12131",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16160,7 +16160,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d1d72e67daca0291f53211a0b6e2da858fd74c7e8f70b281a1a7b3df5289b259"
+      "spdx:checksumValue": "036eec80938bf849a4cb2c7814c472b65ba7cd21b6456f38795a056049b090b2"
      }
     }
    ],
@@ -16201,7 +16201,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "4547",
+      "@value": "4548",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16215,7 +16215,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "52132c0210aab62abdc6fa9404dbdd1fb03a8e9bdc74cdbcd179d6ba05a67549"
+      "spdx:checksumValue": "bfbee90b2500df70c7e85865f36ef717f1cc5d0f255f43b27240eda02df81295"
      }
     }
    ],
@@ -16256,7 +16256,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "603",
+      "@value": "604",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16270,7 +16270,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b466e118522c34130f6d68fb9f0453481b94bba9722b369e32912582b4c3c749"
+      "spdx:checksumValue": "2408216b36b8b6bae943422b8da692154f768fd1017eeab6399cd9c62d61b069"
      }
     }
    ],
@@ -16311,7 +16311,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "622",
+      "@value": "623",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16325,7 +16325,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d410137438729def7f8bedd715682e0e703cd7c3a2ca5c16788c2f6ffa69cb73"
+      "spdx:checksumValue": "8bdb3803367b045f3cace192aaaa3c5de27c648366d393685dce9e560de2c7ed"
      }
     }
    ],
@@ -16366,7 +16366,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "652",
+      "@value": "653",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16380,7 +16380,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a701bc877ae286f20ab6f39f540552a76644b2c92d559979e02bd074794b6209"
+      "spdx:checksumValue": "67fc92942687860fa8b7dbf79a255794de106d3395deecd133fcaca6a7f3b8f6"
      }
     }
    ],
@@ -16421,7 +16421,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "760",
+      "@value": "761",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16435,7 +16435,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0eb3ad3dda935085444ac55c232d2e5c48fda286c5434cd7c3205514023db713"
+      "spdx:checksumValue": "4b4fe4ff3216fb510ef7d0fb75a3ca59a1d78abaf042634583d5f67e1a77d25d"
      }
     }
    ],
@@ -16476,7 +16476,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "656",
+      "@value": "657",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16490,7 +16490,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "05bd472bf07b6d265460479726511f59bdfaa5648c028c18d58a779b283ca5d6"
+      "spdx:checksumValue": "0197e0c12737f3cc72d8d96e2e0341261af333a35524f181653792d43df9031b"
      }
     }
    ],
@@ -16531,7 +16531,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "843",
+      "@value": "844",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16545,7 +16545,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bf2a9a3f7f8158cf43bd3c6ce9527802fdc41a78330c7c21c3d757d697d44ffb"
+      "spdx:checksumValue": "ec00d54a9ecd231ca258592d32e7e2fe39c630ea7aeb4a4b3aa555586add4a5b"
      }
     }
    ],
@@ -16586,7 +16586,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2211",
+      "@value": "2212",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16600,7 +16600,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a87c52de4fdc0ac4466f0bd0953d68e321a1763aee0871e0b9804ff8c18403f6"
+      "spdx:checksumValue": "b9eda14fcd0e4b98599dd2074e718f2bfdefc8e6958d5d2906894e31641e7ba1"
      }
     }
    ],
@@ -16641,7 +16641,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "5640",
+      "@value": "5641",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16655,7 +16655,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "eaee5c448990f546a08e85d5bf9a83f5b6a7b0119caf1ed01003a4910a29b90d"
+      "spdx:checksumValue": "f0cf1e7816585b415bc214af48be18ffe7c9378344b56958a6db5ac0fb1b2422"
      }
     }
    ],
@@ -16696,7 +16696,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "522",
+      "@value": "523",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16710,7 +16710,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "70d946a732b7d0ee12d7dc09a2457555294d37beb214227ada4f0797635379d6"
+      "spdx:checksumValue": "be0f8bc640260d4d5b1321071c78a85273fc71daaf96fa935331321c4f96ff49"
      }
     }
    ],
@@ -16751,7 +16751,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "604",
+      "@value": "605",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16765,7 +16765,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "48e0c488506bd40ddca999fb9da9a1f2855ce71aa27e8c5f52adba817701220f"
+      "spdx:checksumValue": "f2241891c9da7b30dd4ce0f5e867bdc67428b5b617d3c41d4ce031342a5d3c7e"
      }
     }
    ],
@@ -16806,7 +16806,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "533",
+      "@value": "534",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16820,7 +16820,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e8d29e90b0de65c9e5676bd8ab19ccef5ff43171f67710be6f86b2849f9e5572"
+      "spdx:checksumValue": "5545f45e43e0757d428e023f8c3cb52024a8386b6a1afd67bd961246c4152e4a"
      }
     }
    ],
@@ -16861,7 +16861,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "772",
+      "@value": "773",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16875,7 +16875,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "de0cc26243fa536aff2c52ef916ac17add773fde793f7c0e9252327915c97103"
+      "spdx:checksumValue": "793835f2a4a8a6955cd6d78fd01d70203edddce9f6a9de2b93f6f3f83a006cbe"
      }
     }
    ],
@@ -16916,7 +16916,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "516",
+      "@value": "517",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16930,7 +16930,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6a932ba319bbd5a71aaa9948043b38a349ea4366fac46476c2cfde283a471593"
+      "spdx:checksumValue": "06d7c1bdb428d51118ed88ce5c274ea7c762fa624bd642835403f015870ff971"
      }
     }
    ],
@@ -16971,7 +16971,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2571",
+      "@value": "2572",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -16985,7 +16985,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3b6ede69bdb1312cded2c9bfc5855b45ab2aaf489894ae2b45bd7cdf27f2fb02"
+      "spdx:checksumValue": "90f60430278b7eadeceb6a5753d559c36807f4f89bf795e45d99882788fbc9e1"
      }
     }
    ],
@@ -17026,7 +17026,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1624",
+      "@value": "1625",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17040,7 +17040,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b0b0e81aaa5ada9c1b97f1af768631b878276fc7422e55689562d3aef7b41076"
+      "spdx:checksumValue": "d0dcf30f48fe11da031e642ab7023fc0772ef93d4137ac8c0c55494fcc7d8351"
      }
     }
    ],
@@ -17081,7 +17081,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1013",
+      "@value": "1014",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17095,7 +17095,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2798593814a1e638cb0d5b68efd30598fd4db47a1e3d2e35f87c129baa993c8d"
+      "spdx:checksumValue": "1d0509ca055a77adcdab41f102bd4bc47753f7e5d0c8bbb788c82da7350a24d7"
      }
     }
    ],
@@ -17136,7 +17136,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "896",
+      "@value": "897",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17150,7 +17150,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0b50de77932eec0fa18d34b7654164c612148a0a3d28958e853f0e70835d2c38"
+      "spdx:checksumValue": "4b6cb3659d21a59bb7051ca7bbe958308b5a9cccbc39e3e55749c10422e9521a"
      }
     }
    ],
@@ -17191,7 +17191,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "878",
+      "@value": "879",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17205,7 +17205,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ea984fba266052b72ecb10cec851126c36079712d47fbfee4f4e22c756dc6565"
+      "spdx:checksumValue": "87c08d4c408189c96de021fda2f539c0663949945f765623ba32473545b8d9e8"
      }
     }
    ],
@@ -17246,7 +17246,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "407",
+      "@value": "408",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17260,7 +17260,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "012e982ac8c1bc0c74d08f27fc57750ddc85b3b3828f22ede47c2e38160e6571"
+      "spdx:checksumValue": "cc771dc8ce1461aaf349d4f0d0961f1994118e7a02ebdf6eb047108b1bcbfb45"
      }
     }
    ],
@@ -17301,7 +17301,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "313",
+      "@value": "314",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17315,7 +17315,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fb7fa31c12e1cdda73f87de76f8f7fdb56af6f56163b49f0ee9bb15a306cc734"
+      "spdx:checksumValue": "a117452cf72153bc47554016e9d9492833c2fc308ace586c7c87e84df10facf4"
      }
     }
    ],
@@ -17356,7 +17356,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "781",
+      "@value": "782",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17370,7 +17370,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6fa910c9fdb60d9a070c4e9b53d560c4f6ccae24ec0bd6bc8763bcb0853d1264"
+      "spdx:checksumValue": "c05153765f5a4df72b60e2dac776c83d9afa4b3ba37f4ffe693320c663623e25"
      }
     }
    ],
@@ -17411,7 +17411,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17425,7 +17425,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9eb4c6e612eec2ae2f0218c417ae0fe23269cae515d9ec09825e7d32a2d1a421"
+      "spdx:checksumValue": "4d19f4f49cf33f4d07c531fba444bb507660bc47b1b468003e36ccfab1405822"
      }
     }
    ],
@@ -17466,7 +17466,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "685",
+      "@value": "686",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17480,7 +17480,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c07d397b01a5a5092a01f32357de207fe77784ad1b19825efc62b5edd78d7931"
+      "spdx:checksumValue": "87837897f9678e7035fab47dd8e60b2a8929ea699eeb99f9dc861efe885a7d61"
      }
     }
    ],
@@ -17521,7 +17521,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "376",
+      "@value": "377",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17535,7 +17535,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "af9b32ae6527e53a25402b40fd1b5b9520a233508b414b5f1fee8ef9f1addb65"
+      "spdx:checksumValue": "eace5dbdfb930b6247e7386d14e0fd5ecd296829e75b975d77a7abe5c6a94951"
      }
     }
    ],
@@ -17576,7 +17576,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "513",
+      "@value": "514",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17590,7 +17590,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "be277b7b67c72b13052b200637a1c7f9c785b90bf6f2aed303a0dccf68516199"
+      "spdx:checksumValue": "4107f6f738f8b8f91028479399ed9f118137e8d790c9aa13148062a298edbede"
      }
     }
    ],
@@ -17631,7 +17631,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2087",
+      "@value": "2088",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17645,7 +17645,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "423b3d9c9019e335add446ac2de08ddaca0557ee73d47681b0b973c8595359a8"
+      "spdx:checksumValue": "4eb0759e105b636d5fdc282813dcc23dc79f0129d247338f49463ea765fa3f94"
      }
     }
    ],
@@ -17686,7 +17686,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "5634",
+      "@value": "5635",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17700,7 +17700,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "109c34dad18fa73d5bfe899c9c193d167ac741fa3221a962ee0957e9d97f351b"
+      "spdx:checksumValue": "11de15d1a1374d441e31df3b8e488dd57a0f43b6786048e7a930258fdcacc1f6"
      }
     }
    ],
@@ -17741,7 +17741,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1407",
+      "@value": "1408",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17755,7 +17755,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c01e68d620b29b29ab53fc19a19d75ec330eb970712300d3e9a647eaf7773d50"
+      "spdx:checksumValue": "d63ade8ca3bc2868a481dcf9a57269de509744aacdcc2c4f73c239b5800dde8f"
      }
     }
    ],
@@ -17796,7 +17796,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "922",
+      "@value": "923",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17810,7 +17810,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "48846f65a87dc999fb725faf991d2f8ec7d2994f10547db45bfbf486b76366c0"
+      "spdx:checksumValue": "3a7678bf39e6a1a28a97a27f31866e82b74c090e15b2bfd5b3b98b05120cf4ca"
      }
     }
    ],
@@ -17851,7 +17851,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "281",
+      "@value": "282",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17865,7 +17865,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "86c5cc37da8a79691f946568f9d5e35312f659baf4e6a0173b2e6cf178e991ae"
+      "spdx:checksumValue": "1f03e0b1bb614da6a435a0c5c0b51493609abcf13078f5c4d0383c47591903da"
      }
     }
    ],
@@ -17906,7 +17906,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2902",
+      "@value": "2903",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17920,7 +17920,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "02cea2872f320011436f59ecf23db2b013c7fd9317413ea30c71458e70b7e580"
+      "spdx:checksumValue": "9510a84c308ec84bc7307ed8fd19116e1c9fc9f718b4f47fafb33c7e46b13939"
      }
     }
    ],
@@ -17961,7 +17961,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "885",
+      "@value": "886",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -17975,7 +17975,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "051200b69460a0d08bc123338961f23e83b6e9ce7e00530b487d5534bbaab875"
+      "spdx:checksumValue": "29010f0f7bc3ba8c13ba8892dd237cab1e4b168a77f85870f8bc389d01f800ad"
      }
     }
    ],
@@ -18016,7 +18016,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18030,7 +18030,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bd1ecf310a61189e4d37f249ae2641eaf5be211554ef67650e06b113a22fa18c"
+      "spdx:checksumValue": "e66aec1948a657ecbcb7b1bacdd3c5cc4e5ffd058b87b542fc8f9d9c3030a963"
      }
     }
    ],
@@ -18071,7 +18071,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "303",
+      "@value": "304",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18085,7 +18085,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "898e5cc59fd033bb0ee32ab868ec6817e49339be537d8d08c6a29769a14eef9a"
+      "spdx:checksumValue": "5afe31f0ea546ac5ec0d7a7e06b680aef3375bb8aebc1367661128f82e3db38c"
      }
     }
    ],
@@ -18126,7 +18126,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "731",
+      "@value": "732",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18140,7 +18140,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0632d766ce0aa1f2b8b604d28acd7d37a82e09433b4c7092f3f7b3a503d0054f"
+      "spdx:checksumValue": "d3cf5c759ee9d80b78380b7c5d5fc58e9a3fb4236dedb8be0bbf67488b56c9cf"
      }
     }
    ],
@@ -18181,7 +18181,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "108827",
+      "@value": "108828",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18195,7 +18195,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9e99a153a6f0a4c3e1b396d71fc242ba09b0156f0455606ccd26966604c64484"
+      "spdx:checksumValue": "3b021058f26bc1677d9fd4a0792821027aa332dd86abbf32eb9640d0cf3312ae"
      }
     }
    ],
@@ -18236,7 +18236,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "586",
+      "@value": "587",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18250,7 +18250,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "525e8dd233f8be4f4f2bc98dc482a15ebff8f304bb50a48d4dfca28197d1cd52"
+      "spdx:checksumValue": "ed7ccc36da3c9d6d6405f6b42cf7618ec5066411e32ff7e0ce1a84e90eb39cd8"
      }
     }
    ],
@@ -18291,7 +18291,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "602",
+      "@value": "603",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18305,7 +18305,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a7d2708bf4e982bfee201baac1b0e24a255fe5d40fc54cf7b341c4a5058fb212"
+      "spdx:checksumValue": "9ddda389d02203e0f0ff0dd52c1fcec7d3622c445701ab98995630de3b9306cc"
      }
     }
    ],
@@ -18346,7 +18346,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "379",
+      "@value": "380",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18360,7 +18360,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "55b6447eec1768fe91c6b68896149fa87d0862a5f4f06bb043848566f42b67bb"
+      "spdx:checksumValue": "3792f514888de5da27e7bf187c103c544d9e0dbd102f595f824e9d5e939bd1c9"
      }
     }
    ],
@@ -18401,7 +18401,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2037",
+      "@value": "2038",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18415,7 +18415,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4f8476a92bb5d42c2f14903443cc0d7a47146f9fc22663c13e50ca2d062da7a8"
+      "spdx:checksumValue": "a2c29d91ddeb7466c667e57412f4e6f20c895cd1b8d8937ce3ce3039b277b917"
      }
     }
    ],
@@ -18456,7 +18456,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "291",
+      "@value": "292",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18470,7 +18470,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "598a363218c9a3fb83e0e27f1a2b19931e5a5128fb9b2f8a8088ec1fc0d44658"
+      "spdx:checksumValue": "8c50b72a9dfd24bac525acba97e487c046c8343a540fa467c9aba6de24ea3ef2"
      }
     }
    ],
@@ -18511,7 +18511,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "578",
+      "@value": "579",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18525,7 +18525,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "199c72e3591dbabd92ce7e6f1b35233b5413ef3065760cd4e5c7a4300ce7bbac"
+      "spdx:checksumValue": "c2a72f567595d7a3dea79e5cac5cbc3fa805514431e54aa323b8b7920b07a96d"
      }
     }
    ],
@@ -18566,7 +18566,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18580,7 +18580,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1970cd9d520ec9b2aec88dcc5c84902fe905d5e80128a87cae3ff03929d733ce"
+      "spdx:checksumValue": "d891519eacb7eac9bf7aeb371e0d6ca798ff845adb39884e5fd8c88d5eedc1c0"
      }
     }
    ],
@@ -18621,7 +18621,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3678",
+      "@value": "3679",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18635,7 +18635,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "67a93e268d5826888664ce1ecc6b5ea3dff35ba2bb992d051960285ffdf9e2c5"
+      "spdx:checksumValue": "d591d09e1b52a74743489f7d8dbb10e733ff037422ee3fcc680e765e2107b9a2"
      }
     }
    ],
@@ -18676,7 +18676,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2767",
+      "@value": "2768",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18690,7 +18690,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7d983beb9abbc2c860a4199dcfd6ed45880a4cc929ee9c1b55c5a6ae7a4353d2"
+      "spdx:checksumValue": "f9608ba865f508d542c5b74cbfa0eee688d369c159badaae3e1d1a1d18e14502"
      }
     }
    ],
@@ -18731,7 +18731,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1513",
+      "@value": "1514",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18745,7 +18745,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d629865e9d1f987889ec3b13d23bed2ad33729235333a8cc3cfb00b317e47f8f"
+      "spdx:checksumValue": "14b7934d1aedf26531b1eb8b914206bda61cd5e2e1c03e9e7adbecace555acaa"
      }
     }
    ],
@@ -18786,7 +18786,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1512",
+      "@value": "1513",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18800,7 +18800,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b52f596b461b269068106cdc0d138ab611d0aaeb256a007245545663cab6d9c6"
+      "spdx:checksumValue": "623ebdb1941efe2407748c8f05229cf9060927a6f79449c93d6616a085d084db"
      }
     }
    ],
@@ -18841,7 +18841,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1779",
+      "@value": "1780",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18855,7 +18855,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7b6024ead42d4882e1b9a2242390513022b1004b4033739006a7c300b8bf307b"
+      "spdx:checksumValue": "7805ebc1755ae97034f4d906a23eee7be43848b8c7d1e8eed9950f670d3465df"
      }
     }
    ],
@@ -18896,7 +18896,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "576",
+      "@value": "577",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18910,7 +18910,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f74cb0ca912f151be06f275e37612d91c85c4e8d1f58eaa98745eaa560dae142"
+      "spdx:checksumValue": "2cfbbb4c72ce67773c1815cd82ee409a4a235c1bda24f51e8d1657af4e3b91e1"
      }
     }
    ],
@@ -18951,7 +18951,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "360",
+      "@value": "361",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -18965,7 +18965,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4b49bdc37a952e5cd38f42bd1ab723e5c2cbcb5e1ac0ac90b0a7b8712e6cbbfa"
+      "spdx:checksumValue": "0e309bbc97ebc1e24237f7ba1ec2fd770e0753aa5b97cc339d0fa28f0d83c484"
      }
     }
    ],
@@ -19006,7 +19006,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "371",
+      "@value": "372",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19020,7 +19020,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "380c56b77113c2da5051ba2e487c58b39a96282fc91994f9b3aef7bfd53f7483"
+      "spdx:checksumValue": "1ae67c92ba25aaa770a4039552bb66b6c96aa6dae107d3a4256226d9fe39f704"
      }
     }
    ],
@@ -19061,7 +19061,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1010",
+      "@value": "1011",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19075,7 +19075,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ff567b966016e4ad5fc139acbb5acdbe42db17464ea53d096cb447ebd694707d"
+      "spdx:checksumValue": "e97aabe10c0041e6e2fe6a2594554da532d1a9a79d51421a3b680912d2f8bea4"
      }
     }
    ],
@@ -19116,7 +19116,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "4774",
+      "@value": "4775",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19130,7 +19130,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4855a097571dcc815b9b83a6abf5a8960606e73012c709894f5365d051b8c6cc"
+      "spdx:checksumValue": "55326da988cf482379dfcd2cde9987d939112ffcd863e3735d23b1caa5f2a264"
      }
     }
    ],
@@ -19171,7 +19171,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1986",
+      "@value": "1987",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19185,7 +19185,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a1299336991b9c2b11278f8b0c8553e562d2f933e3175675c038ba1ccc238527"
+      "spdx:checksumValue": "298177b4b88b06192fbca81767c51ff2eb58beb944547c465e6829e6469a009a"
      }
     }
    ],
@@ -19226,7 +19226,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "525",
+      "@value": "526",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19240,7 +19240,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "82c3ab9b116904281845acecb4e38c1b6a31e24de061db56a0384145cffb1934"
+      "spdx:checksumValue": "1aaee36493960242833bb8e4530b56a6630a9331c70ae09d7794d037751fe55c"
      }
     }
    ],
@@ -19281,7 +19281,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "353",
+      "@value": "354",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19295,7 +19295,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ba3894b5f8827551b249fd47d987240d200aa140b1e89c3ef26e1c2d203d1dfa"
+      "spdx:checksumValue": "ac5ce27da85a822aefa21d83d6ad555223451073e8d9c2a958f55fa0b5143bce"
      }
     }
    ],
@@ -19336,7 +19336,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "942",
+      "@value": "943",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19350,7 +19350,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e8549667adc503e0329c9c2efaca9aff50b597cb09f1c34bc2739d9c75635354"
+      "spdx:checksumValue": "f6d248ab4e6e2dfadd6cf9f522445d88e2eb79f064b5329e63f99e029d7540c8"
      }
     }
    ],
@@ -19391,7 +19391,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1716",
+      "@value": "1717",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19405,7 +19405,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "779c2fa2420d9c5a907aa5ab2bcb6840498d4f023d0dd1f3f8e04089e0e8b22f"
+      "spdx:checksumValue": "851aa9c0d48b32a5220b8e847081a3a33842b8c843387df5c68dd981727b36ee"
      }
     }
    ],
@@ -19446,7 +19446,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "516",
+      "@value": "517",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19460,7 +19460,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f6ec4d7b7c1920b71b2e1cb2eb4f60aee166e3e4edfde24a591c7d3d466f2e59"
+      "spdx:checksumValue": "0c3198c42a5a8646af913ca9569adc4fa32a9ebc05a3c3d59c9ab16f817256b0"
      }
     }
    ],
@@ -19501,7 +19501,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "520",
+      "@value": "521",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19515,7 +19515,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c3dea575b19945d433c4c10eb9cce8e3b0846e7ae97b893daa4de8f3757460b6"
+      "spdx:checksumValue": "6a6f9f74de32b16f3bff359cd83b974cd17e9a0219791a3e5ffc7e80460aa88a"
      }
     }
    ],
@@ -19556,7 +19556,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1281",
+      "@value": "1282",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19570,7 +19570,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "448b2b41c8d8220742ac8dad9c8d6a9afbb676792d0ca85cd8af82dabd4ac689"
+      "spdx:checksumValue": "f52046668a1c21d995a2f3c3b0cc2da3833304fe0e276c298bcb71c008d9abf8"
      }
     }
    ],
@@ -19611,7 +19611,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "516",
+      "@value": "517",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19625,7 +19625,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "875c8bafdc94db16d785460b43b497257d3bb9b7fdb9388a612aa4fafc617ef4"
+      "spdx:checksumValue": "df30473c362cbcc06594891b1792ebd60935325f3e4a118797db12699e22b3b2"
      }
     }
    ],
@@ -19680,7 +19680,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a385398c877493ba6ebed4e4aee1d96a8f78ae744fad0321dceea123f2d0dcce"
+      "spdx:checksumValue": "59a25395abbd73f3094207dcf84f8af11fa94cf2d430533fd1d3e92743d2781b"
      }
     }
    ],
@@ -19721,7 +19721,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "20039",
+      "@value": "20040",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19735,7 +19735,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8628f2ad447fdf3d3e07b611988bb795bae13b175138677cec0bc556874e518c"
+      "spdx:checksumValue": "0f6544430a47d64ba7d90e92325bc247cc861c991ca505ded4c19a48f726092e"
      }
     }
    ],
@@ -19776,7 +19776,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "875",
+      "@value": "876",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19790,7 +19790,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a47767d69efaf1bbb64af4247c1aa0e8109a5997a22c58ce4522fa3024fba703"
+      "spdx:checksumValue": "84d16331f8c2dd51437b922f9cc8ad91d37434c4bd2c991f578124637fa217e9"
      }
     }
    ],
@@ -19831,7 +19831,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1610",
+      "@value": "1611",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19845,7 +19845,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1a34b770ffa7d81e9b5769a787cc591b3c5d65560653a3410f6676e1eaa94e3f"
+      "spdx:checksumValue": "4beceb272432c96f0f4da4c68e40bc2c3780c79b7d1a3ce8694e5a4dabb148bc"
      }
     }
    ],
@@ -19886,7 +19886,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19900,7 +19900,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f2163d6aeebbb395825536c2cd155e53c3f2d79b251a3ad3684cd81f413b4d47"
+      "spdx:checksumValue": "ed75373db9f1bb962df0138c503f1c48c223c556cdcce9543e39c24613a9a0da"
      }
     }
    ],
@@ -19941,7 +19941,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "584",
+      "@value": "585",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19955,7 +19955,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b258675d63eeced22578312249f956c764bd2dd8b33725ae0c9d445e3e96892b"
+      "spdx:checksumValue": "903d0b775835cf535cc8bde50c5aa0f951182fe8cc8fd4cf45f1f156f99ea514"
      }
     }
    ],
@@ -19996,7 +19996,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "502",
+      "@value": "503",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20010,7 +20010,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3415c87cd10103647e808cb50e926f643f1d5fe482cb6b04c2ebe0e9b501f181"
+      "spdx:checksumValue": "ec2de6ab6aa3a344eca2a6f85c22b9f6dae7c04ae87c86ad866aa68f432fff38"
      }
     }
    ],
@@ -20051,7 +20051,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3617",
+      "@value": "3618",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20065,7 +20065,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fac7e62e29da5b4a58befa2f896e43f58c9f40d69c04038fd346bbe1a8b28274"
+      "spdx:checksumValue": "dd62aa041a7514fabde677679b46f73cd0f925f37140c32454d87c206fc02e50"
      }
     }
    ],
@@ -20106,7 +20106,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20120,7 +20120,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3ce3daaa606c52f9d80b9e168a277423b37a0821b7238f45fe98aa2892051d3d"
+      "spdx:checksumValue": "09f761a2741340847fdde11b9736843ab114cc29111e99767cafb7f41668c278"
      }
     }
    ],
@@ -20161,7 +20161,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "698",
+      "@value": "699",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20175,7 +20175,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f6e2458c889a7c078a2c64254035b7f1b9fd85fa7f06abc2e952dd660761fa0d"
+      "spdx:checksumValue": "7be5ebe46edcd28e53461b20dbcbbdca642c580be3d14eb71783f7c6e033def2"
      }
     }
    ],
@@ -20216,7 +20216,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "378",
+      "@value": "379",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20230,7 +20230,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "410f5e0cd9611b789ca6e5319449afc58f6ddc7105dc73973b3ac776a8810b72"
+      "spdx:checksumValue": "4e150e7742c41a8306f509f4dd48c842afb02d0073a33461dc30394dc0ad4f25"
      }
     }
    ],
@@ -20271,7 +20271,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1702",
+      "@value": "1703",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20285,7 +20285,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "65df19a3dad9b0df1b83ea29b4ec73146a1bd36f88291a0f0fb1aeb62b61ff94"
+      "spdx:checksumValue": "9697f797aac5cccbd4fd763ee3f64838102a7156ecb3f115a38b21aa5030972b"
      }
     }
    ],
@@ -20326,7 +20326,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "655",
+      "@value": "656",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20340,7 +20340,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "94a20032b30ff10561d00376b43c95ef1452c86b355a70dff864df549d5fb452"
+      "spdx:checksumValue": "9e5a93320d95e33ee547ea41f54b962b747b00e94309119a31a9520181f8df25"
      }
     }
    ],
@@ -20381,7 +20381,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "13851",
+      "@value": "21263",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20395,7 +20395,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "579eb72b0ccbda7c7c1ed37886ddc2532207d7ac40ec19f0c51ad050e940a1b3"
+      "spdx:checksumValue": "ff3e7cc413b5b49befc7c41f649a501c36da33efdbb5f3b5c1aee3cbe99a46d2"
      }
     }
    ],
@@ -20436,7 +20436,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "814",
+      "@value": "815",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20450,7 +20450,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "dcd11c747510d14aa91937213d99e9c4f7cc3f71054a0769868acaf474259884"
+      "spdx:checksumValue": "f268b4f7317a8d56b04cdd21422ba3759a5fb4b59b8546250444d000f8536965"
      }
     }
    ],
@@ -20491,7 +20491,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "660",
+      "@value": "661",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20505,7 +20505,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "32cfc8fcc38942b74018d2c7e4bc868144548bbd3bfedcddbbdc9a04d60eaa73"
+      "spdx:checksumValue": "ae5b71e3367843de9159212233f8ea0fd69dea73650572171d8da1e905f4780e"
      }
     }
    ],
@@ -20546,7 +20546,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "800",
+      "@value": "801",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20560,7 +20560,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "086e0b50c03e99432c4e3b424617fdb2253882c83c5ee00622b40919ea83c94f"
+      "spdx:checksumValue": "1c505501e97179fc46c1e410bb2fe6912abc0c918c140c60ba456a94e0b99c61"
      }
     }
    ],
@@ -20601,7 +20601,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "377",
+      "@value": "378",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20615,7 +20615,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f2a4c5162979cfbe5d84b71071e68642c6869518d005959de00d5fdc688ef70a"
+      "spdx:checksumValue": "65b133fe273ed8e3bf8bde092b52c09c1c4d35aa43d50e6348873e1c32d77da9"
      }
     }
    ],
@@ -20656,7 +20656,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "621",
+      "@value": "622",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20670,7 +20670,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "79b89bf469ddfb2f2cd8cd2ef9516cd4f6434c634023305d65daee6a4fea96fe"
+      "spdx:checksumValue": "e1a0abbce7b3f43dcc21482414e77ea4928fa4404721ccc114b1d2e4263094dd"
      }
     }
    ],
@@ -20711,7 +20711,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "462",
+      "@value": "463",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20725,7 +20725,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7479f9360e6c0748511a09d54d362a5676a1b255adb8a5b30b457fa148daf26d"
+      "spdx:checksumValue": "179c42c0b723e18d386491affb6732e8ef02fd5b0ceb8318c0653d4287b91a23"
      }
     }
    ],
@@ -20766,7 +20766,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1275",
+      "@value": "1276",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20780,7 +20780,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "78bb3ed2cd33966c04a6bf609e89d363b2447fafa08c19b097f12da0a2ef9390"
+      "spdx:checksumValue": "f880278e254579cbdd7cd7284d7a81fa261ea4d1dcef28d46d5aded26c0bc32e"
      }
     }
    ],
@@ -20821,7 +20821,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "754",
+      "@value": "755",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20835,7 +20835,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "52dac537015faa1d84a969289ea88c440b32a9b4c53de2895c332c56421161ae"
+      "spdx:checksumValue": "a35a08f0a4cf1b7b2120f2bc1f63548089f2812edc3f1034a4cd7e9c6e64229b"
      }
     }
    ],
@@ -20876,7 +20876,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2410",
+      "@value": "2411",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20890,7 +20890,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3a2d27dfedc32d1fe1cdd588d4d4c7f7d83a297caab4f7a346ff537702670cf0"
+      "spdx:checksumValue": "c527f5bccd3efe399435f617e6fb4df82b6c58dfe5bf2f4e6d107e33b9e2a832"
      }
     }
    ],
@@ -20931,7 +20931,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1299",
+      "@value": "1300",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -20945,7 +20945,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4ec96085b5407259f2b4b9409b8b22b42e67dfdf452a85dbe4f9dd8774f7427d"
+      "spdx:checksumValue": "80cbf7ab2d2e366d7f80db6d5b56b35a13bbdb929c95ce5e7d09e51e555de5c7"
      }
     }
    ],
@@ -20986,7 +20986,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1749",
+      "@value": "1750",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21000,7 +21000,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5d4a725f9ee5cb3697c76be4661b143115948beec2cf3b31f960ad88b4117cb0"
+      "spdx:checksumValue": "8927c980f05a6896052986bb0aa9ed4756fe22000597ebd5df72ae887be79313"
      }
     }
    ],
@@ -21041,7 +21041,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "959",
+      "@value": "960",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21055,7 +21055,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "19d01e88062abf869c6a704517aaf7d4584426f4dff300fa7a9688871db8f511"
+      "spdx:checksumValue": "305140c990d82531f589c0435d0e792aedfa361cd2c64a9006f4c88cd982899e"
      }
     }
    ],
@@ -21096,7 +21096,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "48106",
+      "@value": "240021",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21110,7 +21110,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "13111658dc6f19d5ad79943c1713d429a51038a13206bcf553127a1521bf5533"
+      "spdx:checksumValue": "88dd541aa560a03844a9d28b4a46d428d29a32896931025b82fc8773712f7032"
      }
     }
    ],
@@ -21151,7 +21151,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "781",
+      "@value": "782",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21165,7 +21165,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1397dfef15ee820912c2c6e9b8112ca8787d6b71d3bdcc9e59ddc71cadc517d2"
+      "spdx:checksumValue": "4de0b3447ed529cddbf4d8530d2f1f48cee47a15c753c7c4b881ef1a7d92f6e3"
      }
     }
    ],
@@ -21206,7 +21206,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1111",
+      "@value": "1112",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21220,7 +21220,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4a2e5c51971cd6257d2ba4c1a07190a7a2674aced375f7fc7503ca1b2b439618"
+      "spdx:checksumValue": "40cb8f00702eee9d5e6e08e635acdf7198b5f2fd0e13a391222b1444fc35e00a"
      }
     }
    ],
@@ -21261,7 +21261,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "950",
+      "@value": "951",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21275,7 +21275,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3dbd6772e86cc6cdacbe0c1fcbc11dce217773e92f6174b940ae8de65d179e8d"
+      "spdx:checksumValue": "fa48bc6b189833f28dd9e0e81c7855a603684c471bf11c5f0d1143c9d119975f"
      }
     }
    ],
@@ -21316,7 +21316,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "999",
+      "@value": "1000",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21330,7 +21330,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1fa6defd18a18d0e784471ca5a7f7e979c507e843c0c0b5e80aaaf25a976fbb7"
+      "spdx:checksumValue": "0757702f02f842404ea104e224cc0fe37bf42bf53f19ec10669555b1c7518755"
      }
     }
    ],
@@ -21371,7 +21371,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1298",
+      "@value": "1299",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21385,7 +21385,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9b118836964a81442df4d7004491217e9972a8d33bf7a690745fc686de33aae6"
+      "spdx:checksumValue": "990d4f04add4906c85d6edfca6fe18bdd1b20f4c73127fec7150644e22a1cd4f"
      }
     }
    ],
@@ -21426,7 +21426,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "795",
+      "@value": "796",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21440,7 +21440,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "94711e115cad070e0169d537b9d2f29fd47c38c8caeabf3dff530bd0209c87ca"
+      "spdx:checksumValue": "f79a9acea4094d55597ebbdd6207badec9aa6b25538635db6a9379054bd7abc5"
      }
     }
    ],
@@ -21481,7 +21481,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "6982",
+      "@value": "6983",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21495,7 +21495,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a4b3d7e79f45767a2592236058d4e257f50ffcea9afca9bf1d86f5606bce0f3b"
+      "spdx:checksumValue": "da08459ecb2e9e7f46d8cf9e4227fcdbf0348143872bbb722ccd81309e95f503"
      }
     }
    ],
@@ -21536,7 +21536,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1087",
+      "@value": "1088",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21550,7 +21550,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7fff88d8fff19224c8e320d62b072df8a2ea00fe481e2eafc5d5de0f60c71e73"
+      "spdx:checksumValue": "a2869366bb7f2bd3aa3c428056f61eb8f02e8bb445ee91684b2cd25f86d6b2c3"
      }
     }
    ],
@@ -21591,7 +21591,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1118",
+      "@value": "1119",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21605,7 +21605,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a4ceff1342d2bababaa379a1cb71c695c9ae0d56963bfd6de749a5f0bf0cd15a"
+      "spdx:checksumValue": "89d97c6f4515277643f6f1032e7f0d1cb964bc1a189d4d7c0701a2ebc3c077d9"
      }
     }
    ],
@@ -21646,7 +21646,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "12029",
+      "@value": "12030",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21660,7 +21660,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f99414cd303991fc5176006d4d21863ac8b3f25bf52fcadfe9b7ded8282508f5"
+      "spdx:checksumValue": "4138679b8306e4662c254eeabce05b8ed94600949b0d972b4aba415ddf287516"
      }
     }
    ],
@@ -21701,7 +21701,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1608",
+      "@value": "1609",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21715,7 +21715,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "dad41bfcf140fd410544b7ecce070458af5199709ad2dfbb6c64a2bf6c08b559"
+      "spdx:checksumValue": "b30e26e3890f61c593e8c552428e9b030acdccdaac1b7e0c947281729fe33124"
      }
     }
    ],
@@ -21756,7 +21756,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "524",
+      "@value": "525",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21770,7 +21770,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3c57e2094a23169305665487b7778c5647df68c277698e5b11439351649016c2"
+      "spdx:checksumValue": "a886d03bade218925984eb3760ad8512a1ee2a3daa96c97a2abc01c4ddb7ce15"
      }
     }
    ],
@@ -21811,7 +21811,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2872",
+      "@value": "2873",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21825,7 +21825,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e51e7f73a33c9fe8def56838efdb871c575ed697c27979be595a50d5ee970156"
+      "spdx:checksumValue": "969c742fc304f2916524018080965a1cd29627745fbe8d7143b740a283c6014f"
      }
     }
    ],
@@ -21866,7 +21866,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1208",
+      "@value": "1209",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21880,7 +21880,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "86c6107e9677c0ccfb3af2f7c693fd11a9e27c5ceae04909d827c3ac09a75870"
+      "spdx:checksumValue": "71d845fc7ff7fcb4d703a88115d624b2a712d6b57477d1dc4aef4f0356171552"
      }
     }
    ],
@@ -21921,7 +21921,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "746",
+      "@value": "747",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21935,7 +21935,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6f7c3ed19821ffca9f4cf0ac6d0baee2231d68fb3f269e28668f0e9c30afbe30"
+      "spdx:checksumValue": "25a5ece8fa6050e4bbaa478510deab2e3633c4bac97a8b12f473d121e5eff44c"
      }
     }
    ],
@@ -21976,7 +21976,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "613",
+      "@value": "614",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21990,7 +21990,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "63289dd2f8cb7e8bc52e32832a0b95f16a62d8f0a5d4c1ae2b1e8fde8a61962b"
+      "spdx:checksumValue": "b754d31806f6c9fc26f2df2dcf8cf3e7181d55544d890557fd77cff28691eda3"
      }
     }
    ],
@@ -22031,7 +22031,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "613",
+      "@value": "614",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22045,7 +22045,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "676b0b23174b868bfba8335a51461be427f9d2cdd705f766012c6bb069035760"
+      "spdx:checksumValue": "d649b6c9f526c373e9cf1a90d76d5f6eb9bad1b6d1869a83a303cb72ec1338de"
      }
     }
    ],
@@ -22086,7 +22086,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "941",
+      "@value": "942",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22100,7 +22100,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "068b56e388f30148e21529e8622c906b95714989abdbfd02ee33de48ae5cc446"
+      "spdx:checksumValue": "19983f3cb4c01a30819f6d2a400e1fc5cf7580543c7ddeda91256989381635ca"
      }
     }
    ],
@@ -22141,7 +22141,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "814",
+      "@value": "815",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22155,7 +22155,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5e27815d20b70d440348f304ae6d3691ddb3681d65e93514ffda0c09ea4566ed"
+      "spdx:checksumValue": "6e34247b7652821eee28009d400f9264e2ee848ce17d8b1ab72eabf2e8dc754f"
      }
     }
    ],
@@ -22196,7 +22196,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "928",
+      "@value": "929",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22210,7 +22210,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a3789e96f145dc3530dd05e91ff9546e3d018be239b46362a09298c4b83ec03f"
+      "spdx:checksumValue": "b48283c858ece315d4703927a9cdb7c8241db81a1e598296b37b8c6d8f098ece"
      }
     }
    ],
@@ -22251,7 +22251,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "295",
+      "@value": "296",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22265,7 +22265,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8d9048cafff2c4fda37e61ac59b542ecf4ac621d0d5e2cff846d6f88affdd880"
+      "spdx:checksumValue": "adfb054df1ce13b6a5ff63eb95d9d5d70fa10f5f4ad128076d4125fef68abbb5"
      }
     }
    ],
@@ -22306,7 +22306,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "665",
+      "@value": "666",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22320,7 +22320,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a0dde37dd3a8e64d21482639befc405f9d3c32f1b0fc2e5eb2739a788c47e6dc"
+      "spdx:checksumValue": "abf238c94840de2e0dc44bb862b3216e46a5988f728197a55bc18033bd9d85a3"
      }
     }
    ],
@@ -22361,7 +22361,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22375,7 +22375,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7086947d95139e4e06cde7f638a1a1ebb7a2bb3b07c919ab2abb67d41f1ca7cd"
+      "spdx:checksumValue": "b34b6da2131767dc1c52bf5d83bc89b89ac36202bd51a37c3b3018fd8dd91647"
      }
     }
    ],
@@ -22416,7 +22416,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "4918",
+      "@value": "4919",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22430,7 +22430,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0ae64a46b465af4f870e95005a498679fc0f6d6b1b152ac943cd4c0388d4ffd4"
+      "spdx:checksumValue": "b7abfd8714c443b54dcc03de097c6c5a8f9002d70bcb8bb0bef4b885570b683f"
      }
     }
    ],
@@ -22471,7 +22471,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "568",
+      "@value": "569",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22485,7 +22485,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e093f2cffdd7206a3e930d83b25b6d7889de1e738b0a50b7c571ba2038d18f0a"
+      "spdx:checksumValue": "3a8943c8b6a06ffc7981797b4ae7ec9217861c54816dbd653dfb7e94588c889b"
      }
     }
    ],
@@ -22526,7 +22526,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2309",
+      "@value": "2310",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22540,7 +22540,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ab8b4f0b47fbdcb4fbdfef98306f192570089f7c8958e123c65f0e16e379f2ae"
+      "spdx:checksumValue": "b01f3f5d5bc732df5b8f55bb10283c42e28a8f221620cd6b7f2182f0573b5338"
      }
     }
    ],
@@ -22581,7 +22581,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "816",
+      "@value": "817",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22595,7 +22595,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4b845ca3714ac1f3dfa4ba39c008d7548122e5412eb15b061b4534de9e753d7d"
+      "spdx:checksumValue": "327e55209aa15a82ffc71086f280aec7a1707f382d1a06d774e7d0b89911ec28"
      }
     }
    ],
@@ -22636,7 +22636,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2101",
+      "@value": "2102",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22650,7 +22650,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1df7a16f56e4fabf63c8d2bc78c1700602d543838ae1cbcdb42a1bbe9a88642c"
+      "spdx:checksumValue": "0287aa58c6174e3dafa3cd99d0abc9e35c7108c07d9e2de4f439e759f1965d66"
      }
     }
    ],
@@ -22691,7 +22691,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1439",
+      "@value": "1440",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22705,7 +22705,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c15466a04b2ca14f7efbcdcf55f137c7d0c3cf8a4609d89c9875567bd4efba63"
+      "spdx:checksumValue": "6049bd6081d0e5f7cf9b96b59ed5e653ec1dbdaa3c16ce19ae9bb5a2b49ade9e"
      }
     }
    ],
@@ -22746,7 +22746,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1209",
+      "@value": "1210",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22760,7 +22760,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b6bfb488210540e6c411fb6790d622c6239a0d013ae905b75f3d646f39e1be36"
+      "spdx:checksumValue": "cc38018fa90b554be3aae394fb7ca25dd2688650403e7b9507784b4444133045"
      }
     }
    ],
@@ -22801,7 +22801,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "387",
+      "@value": "388",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22815,7 +22815,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "849e720591edb427155b1df3579e4c62d358c3a65684ac2d3f93fb610151ab9d"
+      "spdx:checksumValue": "4ade3133b30aee45c38a861276a992dee5d66cfef1a4b046307a1f882a213b93"
      }
     }
    ],
@@ -22856,7 +22856,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "650",
+      "@value": "651",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22870,7 +22870,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "becb5326b3a83e7d88b1b662a597d8356050f15088d0235e5fbdbc96cc05a3eb"
+      "spdx:checksumValue": "70d13525a229944a58f69765e0bfba670b865ff517a3507cc48169c6ead21b63"
      }
     }
    ],
@@ -22911,7 +22911,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2101",
+      "@value": "2102",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22925,7 +22925,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "529c7a43f2cd57539478fd36e0ce0694c496304311c23320af876f54692e6cdf"
+      "spdx:checksumValue": "22c37946cc378dc94a787fdd64ab5a70b927f8c2f91ab44b546faa5ef17aac26"
      }
     }
    ],
@@ -22966,7 +22966,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2268",
+      "@value": "2269",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -22980,7 +22980,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f8ea1912c5b73f5b91f322fa65239775951a1a9d7475e3d71742df6cc3819ab7"
+      "spdx:checksumValue": "ba61adbe1901004631f586fe9bcfefb5309a6f15b6036108e990ed8f8e8bc624"
      }
     }
    ],
@@ -23021,7 +23021,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "493",
+      "@value": "494",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23035,7 +23035,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "da1cadb8f0c2fd59bddbc9630431b294cda102daa6d8951a2002b08f7770c21f"
+      "spdx:checksumValue": "0f0e578d3d906fc9a83a4894bdf5f6d562416541b18a3ce70f8b4861211cfd57"
      }
     }
    ],
@@ -23076,7 +23076,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3494",
+      "@value": "3495",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23090,7 +23090,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bb5d11d670c306dbefaaa6862af58b9c59a905714b80ab177efb832bab7c4c7a"
+      "spdx:checksumValue": "d3fdb7316d5ac167be03c9108c3577c64d6a0989031efe8e4b504f5dad306855"
      }
     }
    ],
@@ -23131,7 +23131,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "7171",
+      "@value": "7172",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23145,7 +23145,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "04c543ddb8f3a590dea9db1aca8961c251ec4d5cfd93d76ea6236ec251ab3c09"
+      "spdx:checksumValue": "0abb3cf5643f22f396b0b3a011869458c624aa096ce5e2f06ea8fa884d457015"
      }
     }
    ],
@@ -23186,7 +23186,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1198",
+      "@value": "1199",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23200,7 +23200,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "47ef3a4813789029d2aad635a98cc0a6546fb583ede22c3be49c9a8e1da3097a"
+      "spdx:checksumValue": "98a800e2c45bcb569fda048c408de69970e7cdcc5a5eca07590630dd63b5b132"
      }
     }
    ],
@@ -23241,7 +23241,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "597",
+      "@value": "598",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23255,7 +23255,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3ee28a08463d9e8d3e965008deb8147039be77bb2830d6ce4cb99012dc7d5c8e"
+      "spdx:checksumValue": "6297390d8160f6515564224a64e66f651ccd51081d5b9b01f2ded620dde5daa7"
      }
     }
    ],
@@ -23296,7 +23296,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "517",
+      "@value": "518",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23310,7 +23310,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e1330630cc59c2b87d609725820a64250646ca956e4c0ca5e76289e938424cd1"
+      "spdx:checksumValue": "61f7adcee6342922d39b2fac83a64d40567d441d77d5c996cf62ff3e32a22b0d"
      }
     }
    ],
@@ -23351,7 +23351,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1244",
+      "@value": "1245",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23365,7 +23365,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2112b903cc1113e4c9c4a73bc27a7eaa88b15c1bcf021bc2055f6a30291cd859"
+      "spdx:checksumValue": "c6963292b43a77e95c5ad63ad6adc6f43096600182cb28501b7f4934415aab1f"
      }
     }
    ],
@@ -23406,7 +23406,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "516",
+      "@value": "517",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23420,7 +23420,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5f597a6d5d058b25fd879bed162614feb3bdc6863d0dbf346648d141e9eede3b"
+      "spdx:checksumValue": "60f536d7913749870b8ac33ebb166c41de1b2949e28fe477b0189e1a0d3931b7"
      }
     }
    ],
@@ -23461,7 +23461,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "514",
+      "@value": "515",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23475,7 +23475,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "19f5d984221ccbce3a4cc2a1284ced0154dbc4af1a4b345abf3d7f857c81d508"
+      "spdx:checksumValue": "6dfc5a1b8671922116680c1034880c8fc3e926db9fb035cf50502277336e6197"
      }
     }
    ],
@@ -23516,7 +23516,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1542",
+      "@value": "1543",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23530,7 +23530,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b6f207f4a669c3b7ff1a42a0b51e95f1307e38ef25d4bb764e9139b9c467544d"
+      "spdx:checksumValue": "ddf337aa12e8715d54d7522c706c063dcdbd5bf219deff2d828c75d6b1c4cb02"
      }
     }
    ],
@@ -23571,7 +23571,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1425",
+      "@value": "1426",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23585,7 +23585,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6aaf47e7b3bde178db8bcc80b6d44ca68dd3eaa83d7d0068c0dab4619c6952dc"
+      "spdx:checksumValue": "868bd740eaec6adf07e5a48a859e9dcd2e90106a67171c64bf0a5b1f32601424"
      }
     }
    ],
@@ -23626,7 +23626,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "842",
+      "@value": "843",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23640,7 +23640,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f1c54c26816f33d67e8599d4872d91b4e45c3ed4439f2ecc18e69e303208479c"
+      "spdx:checksumValue": "e06eff9ddf6b3f68234e992eb0f5d62c524ba935433eb6537743a65ba640e1ff"
      }
     }
    ],
@@ -23681,7 +23681,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3650",
+      "@value": "3651",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23695,7 +23695,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1f24ba3bc6dcd901e65f97084246072fa221cd9c806356169397b6621f2cbf6c"
+      "spdx:checksumValue": "71d0285d3fd06d30296de2713d34ec8569f8d834f7a34b428a81853eeda1adb2"
      }
     }
    ],
@@ -23736,7 +23736,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "575",
+      "@value": "576",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23750,7 +23750,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "282cd79628bd3565363f79bcee149f03db9af300801f24487a5e90750a321b4d"
+      "spdx:checksumValue": "de56cdc1d0318c96fdf20c4d186457bb5a93b0c06d831c869e2d10847b22dfdb"
      }
     }
    ],
@@ -23791,7 +23791,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "14526",
+      "@value": "14527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23805,7 +23805,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0ecc48d68cfd340112f91f4d83d191a445c5e7f01caecbe7a76888753a73f9cf"
+      "spdx:checksumValue": "ac82e2ac87c1e9730804902b2125a09b689387e74edeaecfce4c02aff3ed83e9"
      }
     }
    ],
@@ -23846,7 +23846,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "596",
+      "@value": "597",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23860,7 +23860,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9be7b5d4c7ce8ef1c04fa69e9524b345f6476ae6e1f67215743b74d02f1aeec8"
+      "spdx:checksumValue": "58e605423cad5fbfa31278bb5bc1ec553e1a345834bf152058643ecd91bab313"
      }
     }
    ],
@@ -23901,7 +23901,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "392",
+      "@value": "393",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23915,7 +23915,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4150ff7d04138f7c8ba5c1284809de23be0bdf546001bfde383610e8e900bc45"
+      "spdx:checksumValue": "e3ffcf580ec7c957849e7a88a5cf2879984d9ac00ef9efc4614d001ac2823e0c"
      }
     }
    ],
@@ -23956,7 +23956,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "522",
+      "@value": "523",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -23970,7 +23970,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ed5a1e208631e498a220ce1fb95641ff91f8635910392d2e91eb23927aeb602a"
+      "spdx:checksumValue": "57c322974aa4787866e1cea576d0934ce637ec8399fbd5d8acc9d683c1e94b3b"
      }
     }
    ],
@@ -24011,7 +24011,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1971",
+      "@value": "1972",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24025,7 +24025,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "93b5fa4d75237e4ec3fa7b5a6b735d1111b2bb7f30693d6552de3cadcb12c3c9"
+      "spdx:checksumValue": "1fa74f39edd6140d42d2397142653cd7c16a884276bd24249eb541db9e586539"
      }
     }
    ],
@@ -24066,7 +24066,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "295",
+      "@value": "296",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24080,7 +24080,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f70f1e2fadb2d47b0c9b695df652700866e02d79fb629e6ec35f3dcdd39f2e76"
+      "spdx:checksumValue": "9d359c42e303ead70808fe90b4bbad42bb6a01e71a730270f8585e160975533d"
      }
     }
    ],
@@ -24121,7 +24121,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "576",
+      "@value": "577",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24135,7 +24135,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7579a957f3bf7382fd8cd4a1beb46ef4b21e84d6ff9dd77d9fd9871273be851b"
+      "spdx:checksumValue": "4db3180240d5d612871fd22560431cc371e88b47ffd1a941497261d7cccb94b2"
      }
     }
    ],
@@ -24176,7 +24176,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "295",
+      "@value": "296",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24190,7 +24190,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "283d8eb2099d1b74037d24218a6b8d6c2fdea6bf30ce3853e1d7fe4f5e265d6e"
+      "spdx:checksumValue": "2783f29963cc07da2315256ec2f923a31f6e029e1e20204f4be7cbb296223855"
      }
     }
    ],
@@ -24231,7 +24231,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "517",
+      "@value": "518",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24245,7 +24245,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "829d23de9e40d035bfa7c34e7c1b9191a4f969bd68be4c009c84ed2cd943f537"
+      "spdx:checksumValue": "a24aa859549dd2cabd55b3c58dd31afd4c30936e67c7a13e3ac24f98da1aa512"
      }
     }
    ],
@@ -24286,7 +24286,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2265",
+      "@value": "2266",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24300,7 +24300,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7aa9c7153aea483acd6afcc59d84433aa609bdd82d70f046f163aa6bf52e3afd"
+      "spdx:checksumValue": "15ddfbd598da9a4257128416ac9a76ec3d3fd373976106a0e9c01d9181c23b20"
      }
     }
    ],
@@ -24341,7 +24341,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "617",
+      "@value": "618",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24355,7 +24355,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a7d5b59756b32afedbf36072b4488ff43cefe6c911412b99f1d37917414f9583"
+      "spdx:checksumValue": "a466365087a55e2f35a0707a5da46f7fe7710b7f0f8005b5c19667c6ff8b7911"
      }
     }
    ],
@@ -24396,7 +24396,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "374",
+      "@value": "375",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24410,7 +24410,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4b39ef976372fa09ab2763f7c1f1d4e490c77633c384b620147472dcd08caded"
+      "spdx:checksumValue": "7d3d97b91073f6b0c2cb646963c64d6748020af4a8b6d9f333f9f0c68b9949e9"
      }
     }
    ],
@@ -24451,7 +24451,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "9936",
+      "@value": "9937",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24465,7 +24465,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "80d9236ee910aeb15a337cb9998dd1e63ec1935d6e24dbb5f30702960b38fd35"
+      "spdx:checksumValue": "545916d72904294048d523a379a552bd921b219d1ede71fc3baba533f92de9d8"
      }
     }
    ],
@@ -24506,7 +24506,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2049",
+      "@value": "2050",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24520,7 +24520,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6986cdf357426aa513d0e7b113dc5e5b4da32034a05b0f7b80058f7d7996cdb3"
+      "spdx:checksumValue": "836d8fe6943cf1c8c4570fc1b04df3df7498be081ebc4de6ca118a84adc906bf"
      }
     }
    ],
@@ -24561,7 +24561,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "384",
+      "@value": "385",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24575,7 +24575,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4193fd158d2225dee8bc235b404739096f3464f4331ed2c2aa788918ab073540"
+      "spdx:checksumValue": "9bc852daaa986c0dc5a8613afdd9eef9cf75a159ce245bd0272f390bca343ad8"
      }
     }
    ],
@@ -24616,7 +24616,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "726",
+      "@value": "727",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24630,7 +24630,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7582a2629fadaa4bdf0f08c159a81627a39e13d7db0d5e2b981135dcd00e278d"
+      "spdx:checksumValue": "d543041cc7743ef8f06d9a7c8b0ec99af6b40d271508622ab48be4344c75b2b4"
      }
     }
    ],
@@ -24671,7 +24671,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1013",
+      "@value": "1014",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24685,7 +24685,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f489e2668a397891549362e82f43dd77ceeaac40969014f0b70854d1b35b5ef0"
+      "spdx:checksumValue": "5b065d32724c7340a8cc1e695e959ad6df3c36ccfef5208a4f133426fbc97860"
      }
     }
    ],
@@ -24726,7 +24726,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8715",
+      "@value": "8716",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24740,7 +24740,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "aea638e48b3e3b8c63da30a2b51a5f1470e4d360e202b38ccdac268c167f9351"
+      "spdx:checksumValue": "64ce358a85f8a1dfa1767fec4e19fe830bf3d65f5d5778a72d601deaee6adf85"
      }
     }
    ],
@@ -24781,7 +24781,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "293",
+      "@value": "294",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24795,7 +24795,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "02a857262775e90968bdc159c258400b75bdfd9a9b6d05068074dea63052401f"
+      "spdx:checksumValue": "cc5e55a8e34c8eb6ced59a136c69a9dcad481c25ca795f90242288d05656848b"
      }
     }
    ],
@@ -24836,7 +24836,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "626",
+      "@value": "627",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24850,7 +24850,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9789a07ec57c7ee4bca5315340c7777eec9daec900d1c223ea45dbd17ec255c0"
+      "spdx:checksumValue": "d228b7d6f377562a89428c3235b68096135c267a8e72a1e8d0e782f63efba2ac"
      }
     }
    ],
@@ -24891,7 +24891,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "737",
+      "@value": "738",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24905,7 +24905,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "de41115242c31f287d16361858f5ad5ae69d3eb5a9c12fd0d199f9d63f860ffe"
+      "spdx:checksumValue": "d11984289cd66e6b6506adeaaba9c8ff22eb76ed91c5f092c39f8a29216df122"
      }
     }
    ],
@@ -24946,7 +24946,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "541",
+      "@value": "542",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -24960,7 +24960,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1b7519373fced8b985d95639d6c018dd29344cf3da06fccd8c6bfa6fac39ce6c"
+      "spdx:checksumValue": "574bad506719b14e1387dc4a33850ccd9d96f01cb44db670b9227b4c7ef3b759"
      }
     }
    ],
@@ -25001,7 +25001,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25015,7 +25015,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f8785f3f8030a389467076755f574f457f949f06f97047e4c6ba6eb3fe6cf54d"
+      "spdx:checksumValue": "d50bb7ca2dca27908cd46f1bbc240a59c1bfc0a8df9c450bf8a32287a38bc7db"
      }
     }
    ],
@@ -25056,7 +25056,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3527",
+      "@value": "3528",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25070,7 +25070,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "953f50702dde3ce2f785ae1f0664db21555627e13ba1b4bc5f55bc265a165467"
+      "spdx:checksumValue": "a3abbcf46d3c772f83d77092c7d9e98e48c1762ed0bbc39f9223133376556204"
      }
     }
    ],
@@ -25111,7 +25111,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "900",
+      "@value": "901",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25125,7 +25125,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "584ec8cca903b1faac9be5d91c829ecc80918cbe24f4f7839e680c8ec7e43a26"
+      "spdx:checksumValue": "5229acce1357d15e61f8fcbf874fb358589dcd5b337d34d34d0b058daaee9628"
      }
     }
    ],
@@ -25166,7 +25166,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "10517",
+      "@value": "10518",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25180,7 +25180,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f99f1897e686265ecc387150dca1eefeded026d4cee34a96753ae7d0fc28df63"
+      "spdx:checksumValue": "6b015ab4514d4317458284d21210183b25c4a7dd5dc79fbdd676eab3db088c00"
      }
     }
    ],
@@ -25221,7 +25221,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "392",
+      "@value": "393",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25235,7 +25235,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a2b213126a65eb078eb24dc05cdd7e6fcb49af0082fb756eeb01227d58df1651"
+      "spdx:checksumValue": "434b56a51405616242619b4bf6f259e032710c1261b623b05771d12e836c6a73"
      }
     }
    ],
@@ -25276,7 +25276,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "660",
+      "@value": "661",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25290,7 +25290,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "87025b2b9e911239af740670ffb0299f03ecc12e13c6fa954b888f801eaf151d"
+      "spdx:checksumValue": "0fe44a67444567b566bdc01ff3c6dfae57a835bf9ce35438e1cbb1a0761fe766"
      }
     }
    ],
@@ -25331,7 +25331,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "516",
+      "@value": "517",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25345,7 +25345,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0bc6101181db68c8882de43d7774409c43db542c74a92c855ca42832ce20dc4f"
+      "spdx:checksumValue": "b4028e314ca8ee4f5bf4b9162a3dfd8b16f02a4b3bbc0a5f03d8388e105f12e1"
      }
     }
    ],
@@ -25386,7 +25386,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "496",
+      "@value": "497",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25400,7 +25400,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e2b686aa4a1bdc2fe6275ce89ffa4959103e2f220fdcb1e9ad312fa52323fed2"
+      "spdx:checksumValue": "a6a49e4f263a49ddfca95dfd00295c585dcc375bed45a6b7fb484c0ea69b13ad"
      }
     }
    ],
@@ -25441,7 +25441,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1070",
+      "@value": "1071",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25455,7 +25455,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f1aa21e40be18a4f583d62e4d842f336dd7274cb32a1e4bf56867e93e6af3b04"
+      "spdx:checksumValue": "01836e9121b76bc37662f2a7e135e05e24f601f69c67aa4bc8da9e228616f0b5"
      }
     }
    ],
@@ -25496,7 +25496,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "290",
+      "@value": "291",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25510,7 +25510,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "157db3a587daf5e20787b25f4e7d9005449734368f4ac587d8b83513b1d02405"
+      "spdx:checksumValue": "1c84c5582ef0baa07911084ce9dafd1f21ffdeb52c70bdcb9a0ad685055101c5"
      }
     }
    ],
@@ -25551,7 +25551,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3944",
+      "@value": "3945",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25565,7 +25565,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e1e0fb7832138a453a918f312d2c333fb23a69ccba94b23dbd6290a229566f02"
+      "spdx:checksumValue": "472473e92c63783b36048ad8f8309f1ebed37b05306540ee0dff7b174d85437a"
      }
     }
    ],
@@ -25606,7 +25606,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1643",
+      "@value": "1644",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25620,7 +25620,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bf7ad9f8239eb0ff7da952a4e0b096579b0e788d224eb27436b3027052ff6d85"
+      "spdx:checksumValue": "6845f30981d82ceca06ea8d7bb58e8f648219f438378fd70bf13d5d51c0ba8c5"
      }
     }
    ],
@@ -25661,7 +25661,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "526",
+      "@value": "527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25675,7 +25675,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0e66894427f6ae91a28e1455a7db7c725fb7c5005dfe804ac6c5de99f1cdc2de"
+      "spdx:checksumValue": "37b5528cd00807ec62d2f1e3657d0be74f1b3cbe40ea9caef00b480df6ab9ddd"
      }
     }
    ],
@@ -25716,7 +25716,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "589",
+      "@value": "590",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25730,7 +25730,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a33e2c60dac9ab86ca3d903c5c70c028281ad63eacdaf1a59e6f80ebf9fa1e21"
+      "spdx:checksumValue": "f3bda5f7177ace0ae778adff85a1e8caf3176f82c3b0a4b2d89ffa1263595ac7"
      }
     }
    ],
@@ -25771,7 +25771,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1523",
+      "@value": "1524",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -25785,7 +25785,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "237c4704e4681c1ed23bc7cd4de56adf695d1a643822c36507327d588325c9dc"
+      "spdx:checksumValue": "25f29f40aa557938ed027b93c3fb59c898fe67cd0d49a827bb50ee985242b8b4"
      }
     }
    ],
@@ -51587,7 +51587,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "93293",
+      "@value": "93311",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51601,7 +51601,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ea76edc54e7c156722972ded21316cb4a0294de0b0dae1e00fbad184978086fc"
+      "spdx:checksumValue": "b7e2e7e2cf87bb2f5beb15cde3a53a6eda271f7713ad6b6d2d42bd10ea26ca65"
      }
     }
    ],
@@ -51689,7 +51689,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1144389",
+      "@value": "1536566",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51703,7 +51703,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f02d5b8e234d1421f7d854e3039e375f77587644c783b458082743dd33cf746a"
+      "spdx:checksumValue": "2ca37046937dc52d60bcfd94af3d1c4d36d559642ae7f33ea5c5bf8a281031fd"
      }
     }
    ],
@@ -51842,7 +51842,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "220987",
+      "@value": "293432",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51856,7 +51856,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8e7a9dd2d0b3d8039ece0d462ce2a54ac8135efe2d48a1555fd76f67b4e0a3e0"
+      "spdx:checksumValue": "42be78eaf7cf96d22ba1f54d323fc11e45aeda73df8204f48a44c40c7726875f"
      }
     }
    ],
@@ -51893,7 +51893,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "78819",
+      "@value": "80773",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51907,7 +51907,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3ec843d88a29b374450ede471a5d4ce97d14b6de866c5c941076fb038d9d672c"
+      "spdx:checksumValue": "3ef35b57d7241fb456f70ac7bc6abb307dda9c571c12bc54619c4653e8911b4c"
      }
     }
    ],
@@ -51944,7 +51944,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "33303",
+      "@value": "44632",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51958,7 +51958,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "dc6e568db08114b19e2ff42e5283f5858747095b2937b6c6e97f24b27abc71fc"
+      "spdx:checksumValue": "76f2668ca75950009f75dcbae77694f3f85f628ca819addd7202273138793757"
      }
     }
    ],
@@ -52060,7 +52060,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4932b5d00c0daed31edb0179e54e1f56e0088e5218b77e1ed178ef209dfb7cbd"
+      "spdx:checksumValue": "d90c06d9ccfb0169d76f9595e907117f3434e52bb61684e4a0cf9e76665f111a"
      }
     }
    ],
@@ -52111,7 +52111,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "237ab0618fcb48be7d596fd6bd1c4313f37a482417f0a57f7e6eeea2ddea444d"
+      "spdx:checksumValue": "e2de8383a7280fa664da9c01b6181d54cd6d7a895fecc630c1c77dc14987e31a"
      }
     }
    ],
@@ -52148,7 +52148,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "17178",
+      "@value": "17181",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52162,7 +52162,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9e083f16cc574cc73756611c34343e0fcc8837ea7f61448e4236d2574a5a293f"
+      "spdx:checksumValue": "e885b06b9631a49bb6a5ca1342db076ac3e8251782074d0e54437b4f58d47944"
      }
     }
    ],
@@ -52352,7 +52352,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "154586",
+      "@value": "154618",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52366,7 +52366,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f6445e1ff0be2df1970976276004626d32a10d4a80d93a465d79d285e207ac44"
+      "spdx:checksumValue": "a18bfb6341da44f6f76a6374467f27e11ccfebecce54356d7990cdc15f25672e"
      }
     }
    ],
@@ -52403,7 +52403,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "439379",
+      "@value": "439411",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52417,7 +52417,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "43e122a9283e55dce0102661a9034b4ce17ca5e8b28c36b8bc3731b08d6f2361"
+      "spdx:checksumValue": "28911128c326f5a7825b6dfad86b871e410f45bc0068a8631133018751bea746"
      }
     }
    ],
@@ -52519,7 +52519,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4df368a189664364af22131b7d67d9332c360fe87cb15fed3f7282f56ced8ed9"
+      "spdx:checksumValue": "c46a3413c994ba2a4d172b424df46f0b77a7a75f08936b83a5ea62f8927549dc"
      }
     }
    ],
@@ -52658,7 +52658,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "4624936",
+      "@value": "5897619",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52672,7 +52672,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "dd65fc5e2aff3621d6d84d0cb6b0866d2e9ef8d086a72b4edae49c1ba9816f39"
+      "spdx:checksumValue": "98e3613844eec1f9db4ffdd6b0c3acd7b03cb165f15350beaba468c12fdb8b31"
      }
     }
    ],
@@ -52815,7 +52815,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "20433580",
+      "@value": "24923220",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52829,7 +52829,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "84886502f599a7ddb1b36a8ff948144ca5e2cd18d7acceb047d5cb18d299f20b"
+      "spdx:checksumValue": "ba4dbddaa74da0db3aee8b28840b44c3cd22bc492f302c385bc0274e28e731e5"
      }
     }
    ],
@@ -55198,7 +55198,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8986681",
+      "@value": "10216972",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55212,7 +55212,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "90d91053b56b37645ec21ae8cd2f5a61d4f4bd021706e779e6a8477158bd7f74"
+      "spdx:checksumValue": "ed3cb13cce5bd6093a04011e75c7315ad80fefc4ffbd019b41c577075756515d"
      }
     }
    ],
@@ -55249,7 +55249,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1107595",
+      "@value": "1224999",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55263,7 +55263,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "667527d9a51c20f2380b114705030082c841010501017fd2ac8e8bf0a7d748e0"
+      "spdx:checksumValue": "2a46095699a16ef053b34b73bae38f887608fac9556989ad8c475f750ce09998"
      }
     }
    ],
@@ -55300,7 +55300,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "11011",
+      "@value": "11013",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55314,7 +55314,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3f8409ceadfd0c326d584b7a3787badb2276f2181608385ae3eedc7f1782978d"
+      "spdx:checksumValue": "b33246abbe2f9bbcf7ffd4c8bc6fca174e50c4a4c6db7fc9c2c72918c78860b4"
      }
     }
    ],
@@ -55351,7 +55351,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8894",
+      "@value": "8898",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55365,7 +55365,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ee15e9b1186a639af63398a2975cc271ae0d5b21d478a0ad02fc728c8cae1344"
+      "spdx:checksumValue": "93c59f9af2142f21cc579e8b97aea353863bf93eb8308953e4f6dbf32205df0d"
      }
     }
    ],
@@ -55402,7 +55402,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8710",
+      "@value": "8729",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55416,7 +55416,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4fe1d022314bfbc100d04ee753870cfe6b0838013d8009dd36c4a74d32064e9e"
+      "spdx:checksumValue": "d91f491424f479f46172c6bdf1de8a90185da81b900437db6acfb3743156ae9c"
      }
     }
    ],
@@ -55453,7 +55453,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3578901",
+      "@value": "4652028",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55467,7 +55467,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "63c6cdc6e061fa01f2986dfa4ed404f2178adb9bfa8ae9260339da4faa6a7346"
+      "spdx:checksumValue": "a23fe9ac153332a154b6d8fae9dd735c103bcec84cd34008516930c6a2d3e6ec"
      }
     }
    ],
@@ -55504,7 +55504,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "925848",
+      "@value": "1142267",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55518,7 +55518,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d826fa89379b29fca47a586ae871c197e8909cae0aa890d636eaeb9c644da2db"
+      "spdx:checksumValue": "b6b6361e2bf92659da4225161ddb806bbc9eeb787ca06b1c41aff4a92ab50c68"
      }
     }
    ],
@@ -55610,7 +55610,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "271113",
+      "@value": "273155",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55624,7 +55624,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c60dbd9d0f1b0abb6ea780547348d505dd2e8fd325d8b6e6e51cc51b00b78c5e"
+      "spdx:checksumValue": "f76563f0974f046804dbb83ead335ba8f20b81b59f23f9db1dd6750860ab8680"
      }
     }
    ],

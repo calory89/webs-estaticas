@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02",
- "projects": 6476,
+ "projects": 8701,
  "markets": {
   "Abu Dhabi": {
    "updated": "2026-12-02",
@@ -14023,7 +14023,7 @@
    "updated": "2026-12-02",
    "market": "Kuala Lumpur",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 142,
+   "projects": 225,
    "title": {
     "leasehold": 0,
     "known": 13
@@ -14045,14 +14045,14 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 108,
-   "permit_numbers_published": 108,
-   "plans_published": 2,
+   "permit_claims": 191,
+   "permit_numbers_published": 191,
+   "plans_published": 53,
    "price_usd": {
-    "known": 141,
-    "median": 134000.0,
-    "min": 21000.0,
-    "max": 2200000.0
+    "known": 222,
+    "median": 155000.0,
+    "min": 14000.0,
+    "max": 7120000.0
    },
    "yield": {
     "known": 0,
@@ -14060,14 +14060,17 @@
     "max": null
    },
    "completion": {
-    "2026": 7,
-    "2027": 24,
-    "2028": 37,
-    "2029": 30,
-    "2030": 18,
-    "2031": 5,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2026": 8,
+    "2027": 35,
+    "2028": 47,
+    "2029": 41,
+    "2030": 27,
+    "2031": 8,
     "2032": 1,
-    "unknown": 20
+    "unknown": 54
    },
    "runs": [
     {
@@ -16006,7 +16009,7 @@
    "updated": "2026-12-02",
    "market": "Malaysia",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 549,
+   "projects": 2691,
    "title": {
     "leasehold": 3,
     "known": 31
@@ -16028,14 +16031,14 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 506,
-   "permit_numbers_published": 506,
-   "plans_published": 6,
+   "permit_claims": 2648,
+   "permit_numbers_published": 2648,
+   "plans_published": 1676,
    "price_usd": {
-    "known": 538,
-    "median": 99000.0,
-    "min": 14000.0,
-    "max": 1095000.0
+    "known": 2575,
+    "median": 94000.0,
+    "min": 10000.0,
+    "max": 1612000.0
    },
    "yield": {
     "known": 0,
@@ -16043,18 +16046,20 @@
     "max": null
    },
    "completion": {
-    "2022": 1,
-    "2023": 1,
-    "2024": 2,
-    "2025": 1,
-    "2026": 17,
-    "2027": 90,
-    "2028": 103,
-    "2029": 116,
-    "2030": 65,
-    "2031": 11,
+    "2020": 8,
+    "2021": 6,
+    "2022": 15,
+    "2023": 17,
+    "2024": 10,
+    "2025": 25,
+    "2026": 130,
+    "2027": 553,
+    "2028": 611,
+    "2029": 176,
+    "2030": 73,
+    "2031": 14,
     "2032": 1,
-    "unknown": 141
+    "unknown": 1052
    },
    "runs": [
     {
