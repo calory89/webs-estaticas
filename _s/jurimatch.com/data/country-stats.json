@@ -1,23 +1,22 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-11-27T14:09:28.376Z",
- "listingCountsAt": "2026-11-27T14:09:27.652Z",
+ "firmIndexAt": "2026-12-02T12:45:38.685Z",
+ "listingCountsAt": "2026-12-02T12:45:38.020Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {
    "slug": "united-states",
    "name": "United States",
    "region": "North America",
-   "handVerifiedFirms": 241,
-   "handVerifiedOnNoWinNoFeeListings": 143,
+   "handVerifiedFirms": 240,
+   "handVerifiedOnNoWinNoFeeListings": 142,
    "citiesWithPages": [
     "New York",
     "Albuquerque",
     "Atlanta",
     "Boise",
     "Charleston",
-    "Honolulu",
     "Jackson",
     "Las Vegas",
     "Omaha",
@@ -26,24 +25,24 @@
    ],
    "feeModels": {
     "contingency-fee": 135,
-    "no-win-no-fee": 23,
+    "no-win-no-fee": 22,
     "litigation-funding": 0
    },
    "listedFirms": {
     "contract-dispute": 109,
-    "fraud": 72,
+    "fraud": 71,
     "investment-fraud": 108,
-    "crypto-fraud": 49,
+    "crypto-fraud": 48,
     "unpaid-invoice": 45,
-    "partnership-dispute": 71,
+    "partnership-dispute": 70,
     "employment": 79,
     "real-estate": 40,
-    "personal-injury": 187,
+    "personal-injury": 186,
     "medical-negligence": 45,
     "consumer": 35,
     "intellectual-property": 43,
     "professional-negligence": 7,
-    "insurance-claims": 38,
+    "insurance-claims": 37,
     "class-actions": 43,
     "social-security": 12
    },
@@ -92,17 +91,19 @@
    "name": "Spain",
    "region": "Europe",
    "handVerifiedFirms": 78,
-   "handVerifiedOnNoWinNoFeeListings": 31,
-   "citiesWithPages": [],
+   "handVerifiedOnNoWinNoFeeListings": 32,
+   "citiesWithPages": [
+    "Madrid"
+   ],
    "feeModels": {
     "contingency-fee": 18,
     "no-win-no-fee": 15,
-    "litigation-funding": 4
+    "litigation-funding": 5
    },
    "listedFirms": {
     "contract-dispute": 22,
     "fraud": 7,
-    "investment-fraud": 21,
+    "investment-fraud": 20,
     "crypto-fraud": 3,
     "unpaid-invoice": 9,
     "partnership-dispute": 4,
@@ -193,9 +194,9 @@
    "listedFirms": {
     "contract-dispute": 21,
     "fraud": 7,
-    "investment-fraud": 20,
+    "investment-fraud": 19,
     "crypto-fraud": 5,
-    "unpaid-invoice": 16,
+    "unpaid-invoice": 15,
     "partnership-dispute": 4,
     "employment": 10,
     "real-estate": 4,
@@ -656,13 +657,13 @@
     "fraud": 6,
     "investment-fraud": 9,
     "crypto-fraud": 6,
-    "unpaid-invoice": 15,
+    "unpaid-invoice": 14,
     "partnership-dispute": 6,
-    "employment": 5,
-    "real-estate": 13,
+    "employment": 4,
+    "real-estate": 12,
     "personal-injury": 2,
     "medical-negligence": 3,
-    "consumer": 4,
+    "consumer": 3,
     "intellectual-property": 11,
     "insurance-claims": 9
    },
@@ -719,7 +720,7 @@
    "listedFirms": {
     "contract-dispute": 18,
     "fraud": 13,
-    "investment-fraud": 7,
+    "investment-fraud": 6,
     "crypto-fraud": 11,
     "unpaid-invoice": 7,
     "partnership-dispute": 4,
@@ -752,14 +753,14 @@
     "fraud": 3,
     "investment-fraud": 8,
     "crypto-fraud": 3,
-    "unpaid-invoice": 6,
+    "unpaid-invoice": 5,
     "partnership-dispute": 4,
     "employment": 16,
     "real-estate": 1,
     "personal-injury": 3,
     "consumer": 6,
     "intellectual-property": 6,
-    "insurance-claims": 6,
+    "insurance-claims": 5,
     "class-actions": 2,
     "social-security": 7
    },
@@ -976,8 +977,8 @@
    "slug": "australia",
    "name": "Australia",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 70,
-   "handVerifiedOnNoWinNoFeeListings": 69,
+   "handVerifiedFirms": 69,
+   "handVerifiedOnNoWinNoFeeListings": 68,
    "citiesWithPages": [
     "Melbourne",
     "Sydney",
@@ -989,13 +990,13 @@
    ],
    "feeModels": {
     "contingency-fee": 3,
-    "no-win-no-fee": 64,
+    "no-win-no-fee": 63,
     "litigation-funding": 8
    },
    "listedFirms": {
     "contract-dispute": 39,
     "fraud": 12,
-    "investment-fraud": 17,
+    "investment-fraud": 16,
     "crypto-fraud": 12,
     "unpaid-invoice": 12,
     "partnership-dispute": 19,
@@ -1003,10 +1004,10 @@
     "real-estate": 5,
     "personal-injury": 61,
     "medical-negligence": 20,
-    "consumer": 6,
+    "consumer": 5,
     "intellectual-property": 6,
     "insurance-claims": 33,
-    "class-actions": 20
+    "class-actions": 19
    },
    "contractLimitation": "3–6 years"
   },
@@ -1032,7 +1033,7 @@
     "employment": 6,
     "real-estate": 6,
     "personal-injury": 1,
-    "consumer": 4,
+    "consumer": 3,
     "intellectual-property": 3,
     "insurance-claims": 7,
     "class-actions": 10
@@ -1062,7 +1063,7 @@
     "real-estate": 3,
     "personal-injury": 1,
     "medical-negligence": 1,
-    "consumer": 4,
+    "consumer": 3,
     "professional-negligence": 1,
     "insurance-claims": 4,
     "class-actions": 2
@@ -1090,7 +1091,7 @@
     "partnership-dispute": 2,
     "employment": 4,
     "real-estate": 5,
-    "consumer": 4,
+    "consumer": 3,
     "intellectual-property": 1,
     "insurance-claims": 3,
     "class-actions": 1

@@ -2,8 +2,8 @@
  "license": "CC BY 4.0",
  "attribution": "JuriMatch, jurimatch.com",
  "source": "https://jurimatch.com/open-data",
- "generatedAt": "2026-11-27T14:09:54.436Z",
- "count": 927,
+ "generatedAt": "2026-12-02T12:46:03.599Z",
+ "count": 925,
  "firms": [
   {
    "name": "5 Rivers Capital",
@@ -1925,9 +1925,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
-   "website": "https://claimbnb.com",
-   "lastChecked": "2026-11-01"
+   "feeModel": "Non-recourse funding, file viable claims at no cost",
+   "website": "https://claimbnb.es/",
+   "lastChecked": "2026-10-06"
   },
   {
    "name": "Claimbnb",
@@ -1936,9 +1936,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Non-recourse funding, file viable claims at no cost",
-   "website": "https://claimbnb.es/",
-   "lastChecked": "2026-10-06"
+   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
+   "website": "https://claimbnb.com",
+   "lastChecked": "2026-11-01"
   },
   {
    "name": "Claims Funding Europe",
@@ -5383,17 +5383,6 @@
    "lastChecked": "2026-11-01"
   },
   {
-   "name": "Law Offices of William H. Lawson",
-   "category": "boutique",
-   "homeCountry": "united states",
-   "countriesServed": [
-    "United States"
-   ],
-   "feeModel": "No recovery, no fee; contingency-based representation",
-   "website": "https://www.injurylawyerhawaii.com",
-   "lastChecked": "2026-11-01"
-  },
-  {
    "name": "Lawsuit Ventures",
    "category": "funder",
    "homeCountry": "india",
@@ -6001,17 +5990,6 @@
    "feeModel": "Personal injury claims on a no win, no fee basis",
    "website": "https://www.mackrellandthomas.com",
    "lastChecked": "2026-11-01"
-  },
-  {
-   "name": "Maddens Lawyers",
-   "category": "full_service",
-   "homeCountry": "australia",
-   "countriesServed": [
-    "Australia"
-   ],
-   "feeModel": "Class actions run on a no win, no fee basis",
-   "website": "https://www.maddenslawyers.com.au",
-   "lastChecked": "2026-10-06"
   },
   {
    "name": "Magara Law",

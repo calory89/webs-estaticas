@@ -13,6 +13,11 @@ const SB = 'https://oykcsmextclpdnugixqz.supabase.co/rest/v1/';
 const ANON = 'sb_publishable_WWMM9pbZfP4hJosLJlTobg_lWFGoJ3X';
 const CURATED = 'curated_2026_10';
 const RESEARCH = 'research_2026_11';
+const WIKIDATA = 'wikidata_2026_12';
+// F2 (2-dic): public bodies and associations that the automatic research picked up are not firms: their
+// pages stay out of search results and the sitemap.
+const NON_FIRM = /\b(court|courts|poder judicial|tribunal|ministry|ministerio|government|gobierno|university|universidad|ombudsman|bar association|lawyers'? association|colegio de abogados|law society|association|federation|council)\b/i;
+const isNonFirm = (n) => NON_FIRM.test(n) && !/\b(chambers|partners|funding|llp)\b/i.test(n);
 const OG_IMAGE = ORIGIN + '/og-image.png';
 const MANIFEST_TTL = 10 * 60 * 1000;
 let manifest = null;
@@ -159,7 +164,7 @@ async function dynamicPage(path, m, ctx) {
   if ((mm = path.match(/^\/firms\/([a-z0-9-]+)$/))) {
     const slug = mm[1];
     const words = slug.split('-').filter(Boolean);
-    const look = (re) => sb('lawyers?select=' + PROFILE_COLS + '&status=eq.active&or=(verified.is.true,source.eq.' + RESEARCH + ')&firm_name=ilike.' + encodeURIComponent('*' + words.map((w) => w.replace(re, '_')).join('*') + '*') + '&limit=200', ctx);
+    const look = (re) => sb('lawyers?select=' + PROFILE_COLS + '&status=eq.active&domain_resolves=is.true&quarantine_reason=is.null&firm_name=ilike.' + encodeURIComponent('*' + words.map((w) => w.replace(re, '_')).join('*') + '*') + '&limit=200', ctx);
     let rows = await look(/[aeiou]/g);
     if (rows && !rows.some((r) => slugify(r.firm_name) === slug)) rows = await look(/[aeiouync]/g);
     // Polish, Czech, Turkish... letters with accents on consonants (ś, ź, ż, ł, ř, ş, ğ).
@@ -172,6 +177,11 @@ async function dynamicPage(path, m, ctx) {
     const hand = isHand(f);
     // Firms researched in Nov 2026: their own site says they charge only on a win (quote and page kept).
     const researched = !hand && f.source === RESEARCH;
+    const wiki = !hand && f.source === WIKIDATA;
+    // F2 (2-dic): reviews from verified clients only (the firm_rating_summary RPC); never written or copied by us.
+    const rating = f.id ? await sb('rpc/firm_rating_summary?p_lawyer_id=' + encodeURIComponent(f.id), ctx) : null;
+    const nRev = rating && Number(rating.count) > 0 ? Number(rating.count) : 0;
+    const avg = nRev && rating.average != null ? Math.round(Number(rating.average) * 10) / 10 : null;
     const quote = researched ? clean(f.typical_model) : '';
     // Item 056: per-firm link preview image, only where the build made one.
     const ogImg = hand && Array.isArray(m && m.ogFirms) && m.ogFirms.includes(slug) ? ORIGIN + '/og/firms/' + slug + '.png' : null;
@@ -179,15 +189,22 @@ async function dynamicPage(path, m, ctx) {
     // Only descriptions our team checked are shown; indexed firms get a factual note.
     const d = hand ? (clean(f.description) || (f.firm_name + (where ? ', ' + where : '') + '.'))
       : researched && clean(f.description) ? clean(f.description).replace(/^Based in [^.]+\.\s*/, '') + (quote ? ' Its website says: "' + quote + '"' : '')
+      : wiki && clean(f.description) ? clean(f.description).replace(/^Law firm/, f.firm_name + ' is a law firm') + ' ' + INDEXED_NOTE
       : (f.firm_name + (where ? ' (' + where + ')' : '') + '. ' + INDEXED_NOTE);
+    // F2: "No-Win-No-Fee" only where the fee terms were checked; "Reviews" only where there are reviews.
+    const kind = f.category === 'funder' ? 'Litigation Funder Profile' : f.category === 'asset_tracer' ? 'Asset Tracing Firm Profile' : 'Law Firm Profile';
+    const nonFirm = !hand && !researched && isNonFirm(f.firm_name);
+    const label = nRev ? 'Client Reviews and Profile' : (hand || (researched && quote)) ? 'No-Win-No-Fee Firm Profile' : nonFirm ? 'Profile' : kind;
     return {
-      t: (() => { const t = f.firm_name + ': No-Win-No-Fee Firm Profile'; return (t + ' | JuriMatch').length <= 62 ? t + ' | JuriMatch' : t.length <= 62 ? t : f.firm_name + ' | JuriMatch'; })(),
+      t: (() => { const t = f.firm_name + ': ' + label; return (t + ' | JuriMatch').length <= 62 ? t + ' | JuriMatch' : t.length <= 62 ? t : f.firm_name + ' | JuriMatch'; })(),
       d: d.length > 300 ? d.slice(0, 297) + '...' : d,
+      ...(nonFirm ? { noindex: true } : {}),
       h1: f.firm_name,
       lead: d,
       ...(ogImg ? { image: ogImg } : {}),
       facts: [
-        ['Status', hand ? 'Hand-verified by JuriMatch' + (f.last_verified_at ? ' on ' + String(f.last_verified_at).slice(0, 10) : '') : researched ? 'Fee terms read on its own website in November 2026, not yet confirmed with the firm' : 'Indexed from public research, not verified by our team'],
+        ['Status', hand ? 'Hand-verified by JuriMatch' + (f.last_verified_at ? ' on ' + String(f.last_verified_at).slice(0, 10) : '') : researched ? 'Fee terms read on its own website in November 2026, not yet confirmed with the firm' : wiki ? 'Listed from Wikidata (open data); website checked by JuriMatch in December 2026; fee terms not confirmed' : 'Indexed from public research, not verified by our team'],
+        ['Client reviews', nRev ? (avg != null ? avg + ' out of 5 from ' : '') + nRev + ' verified client' + (nRev === 1 ? '' : 's') : 'No reviews from verified clients yet'],
         ['What its website says about fees', quote ? '"' + quote + '"' : ''],
         ['Fee terms read on', (hand || researched) && f.verification_source_url ? f.verification_source_url : ''],
         ['Countries', where],
@@ -197,7 +214,7 @@ async function dynamicPage(path, m, ctx) {
       links: firmLinks(f, m),
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
-      extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: d.slice(0, 300) }],
+      extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
     };
   }
   if ((mm = path.match(/^\/blog\/([a-z0-9-]+)$/))) {
@@ -228,16 +245,18 @@ export async function route(req, u, env, ctx) {
   if (!m) return null;
   const day = (m.generatedAt || new Date().toISOString()).slice(0, 10);
   const urls = Object.entries(m.pages).filter(([, p]) => !p.noindex).map(([path, p]) => [ORIGIN + path, String(p.modified || day).slice(0, 10)]);
-  const [firms, posts, rfirms] = await Promise.all([
+  const [firms, posts, rfirms, ofirms] = await Promise.all([
     // The API returns at most 1,000 rows per request: read the hand-verified firms in pages.
     Promise.all([0, 1000, 2000, 3000, 4000].map((o) => sb('lawyers?select=firm_name,last_verified_at&status=eq.active&verified=is.true&source=eq.' + CURATED + '&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=firm_name&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
     sb('blog_posts?select=slug,published_at,created_at&order=published_at.desc&limit=2000', ctx),
     // Researched firms with a quote and source page: real profiles, listed too.
     sb('lawyers?select=firm_name,domain_checked_at&status=eq.active&source=eq.' + RESEARCH + '&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=firm_name&limit=1000', ctx),
+    // F2 (2-dic): every other public firm whose website works has a profile too.
+    Promise.all([0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000].map((o) => sb('lawyers?select=firm_name,domain_checked_at&status=eq.active&verified=not.is.true&source=neq.' + RESEARCH + '&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=firm_name&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
   ]);
   const seen = new Set();
   for (const f of firms || []) { const s = slugify(f.firm_name); if (s && !seen.has(s)) { seen.add(s); urls.push([ORIGIN + '/firms/' + s, String(f.last_verified_at || day).slice(0, 10)]); } }
-  for (const f of rfirms || []) { const s = slugify(f.firm_name); if (s && !seen.has(s)) { seen.add(s); urls.push([ORIGIN + '/firms/' + s, String(f.domain_checked_at || day).slice(0, 10)]); } }
+  for (const f of [...(rfirms || []), ...(ofirms || []).filter((x) => !isNonFirm(x.firm_name))]) { const s = slugify(f.firm_name); if (s && !seen.has(s)) { seen.add(s); urls.push([ORIGIN + '/firms/' + s, String(f.domain_checked_at || day).slice(0, 10)]); } }
   const dupes = m.blogRedirects || {}; const offTopic = new Set(m.blogNoindex || []);
   for (const p of posts || []) if (p.slug && !dupes[p.slug] && !offTopic.has(p.slug)) urls.push([ORIGIN + '/blog/' + p.slug, String(p.published_at || p.created_at || day).slice(0, 10)]);
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
