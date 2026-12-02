@@ -159,21 +159,45 @@ function articleHtml(text) {
   return html;
 }
 
+// F3 (2-dic): firms that share a name each get their own page. In each group of public firms with the same
+// name slug, the one with the lowest id keeps the plain slug; the others add their website (adl-law-adl-fr).
+// Same rule in the app (src/lib/firmSlug.ts).
+const domSlug = (u) => slugify(String(u || '').replace(/^https?:\/\//i, '').replace(/^www\./i, '').split('/')[0]);
+export function firmSlugs(rows) {
+  const g = new Map();
+  for (const r of rows) { const b = slugify(r.firm_name); if (!b) continue; if (!g.has(b)) g.set(b, []); g.get(b).push(r); }
+  const out = new Map();
+  for (const [b, list] of g) { list.sort((x, y) => String(x.id).localeCompare(String(y.id))); list.forEach((r, i) => out.set(r, i === 0 ? b : b + '-' + domSlug(r.website))); }
+  return out;
+}
+const badName = (n) => !/^[\p{L}\p{N}]/u.test(String(n || '').trim());
+
 async function dynamicPage(path, m, ctx) {
   let mm;
   if ((mm = path.match(/^\/firms\/([a-z0-9-]+)$/))) {
     const slug = mm[1];
-    const words = slug.split('-').filter(Boolean);
-    const look = (re) => sb('lawyers?select=' + PROFILE_COLS + '&status=eq.active&domain_resolves=is.true&quarantine_reason=is.null&firm_name=ilike.' + encodeURIComponent('*' + words.map((w) => w.replace(re, '_')).join('*') + '*') + '&limit=200', ctx);
-    let rows = await look(/[aeiou]/g);
-    if (rows && !rows.some((r) => slugify(r.firm_name) === slug)) rows = await look(/[aeiouync]/g);
-    // Polish, Czech, Turkish... letters with accents on consonants (ś, ź, ż, ł, ř, ş, ğ).
-    if (rows && !rows.some((r) => slugify(r.firm_name) === slug)) rows = await look(/[aeiouyncszlrtdgk]/g);
-    // The wide pattern can match more than 200 names: fall back to the hand-verified firms with the same initial.
-    if (rows && !rows.some((r) => slugify(r.firm_name) === slug)) rows = await sb('lawyers?select=' + PROFILE_COLS + '&status=eq.active&verified=is.true&source=eq.' + CURATED + '&firm_name=ilike.' + encodeURIComponent(words[0][0] + '*') + '&limit=1000', ctx);
+    const all = slug.split('-').filter(Boolean);
+    const findRows = async (words) => {
+      const look = (re) => sb('lawyers?select=' + PROFILE_COLS + '&status=eq.active&domain_resolves=is.true&quarantine_reason=is.null&firm_name=ilike.' + encodeURIComponent('*' + words.map((w) => w.replace(re, '_')).join('*') + '*') + '&order=id&limit=1000', ctx);
+      const base = words.join('-');
+      // Narrow pattern (only vowels may be accented) and wide one (Polish, Czech, Turkish... ś, ł, ř, č, ş):
+      // both, so every firm of a same-name group is found (Gecic Law and Gečić Law).
+      const [n1, n2] = await Promise.all([look(/[aeiou]/g), look(/[aeiouyncszlrtdgk]/g)]);
+      let rows = n1 && n2 ? [...new Map([...n1, ...n2].map((r) => [r.id, r])).values()] : (n1 || n2);
+      // The wide pattern can match more than 200 names: fall back to the hand-verified firms with the same initial.
+      if (rows && !rows.some((r) => slugify(r.firm_name) === base)) rows = await sb('lawyers?select=' + PROFILE_COLS + '&status=eq.active&verified=is.true&source=eq.' + CURATED + '&firm_name=ilike.' + encodeURIComponent(words[0][0] + '*') + '&limit=1000', ctx);
+      return rows;
+    };
+    const pick = (rows) => { if (!rows) return null; const map = firmSlugs(rows); for (const [r, s] of map) if (s === slug) return { f: r, map }; return null; };
+    let rows = await findRows(all);
     if (!rows) return null; // database unreachable: serve the page unchanged
-    const f = rows.find((r) => slugify(r.firm_name) === slug);
-    if (!f) return { t: 'Firm not found | JuriMatch', d: 'This firm profile is not available.', noindex: true, status: 404 };
+    let hit = pick(rows);
+    // A page of a firm that shares its name: the slug ends with its website (two to five words).
+    for (let k = 2; !hit && k <= 5 && all.length - k >= 1; k++) hit = pick(await findRows(all.slice(0, all.length - k)));
+    if (!hit || badName(hit.f.firm_name)) return { t: 'Firm not found | JuriMatch', d: 'This firm profile is not available.', noindex: true, status: 404 };
+    const f = hit.f;
+    // Other firms with the same name, linked from each other's page.
+    const twins = [...hit.map].filter(([r, s]) => r !== f && slugify(r.firm_name) === slugify(f.firm_name)).map(([r, s]) => ({ href: '/firms/' + s, text: r.firm_name + ' (' + domSlug(r.website).replace(/-/g, '.') + ')' }));
     const hand = isHand(f);
     // Firms researched in Nov 2026: their own site says they charge only on a win (quote and page kept).
     const researched = !hand && f.source === RESEARCH;
@@ -211,7 +235,7 @@ async function dynamicPage(path, m, ctx) {
         ['Fee model', hand && f.typical_model ? feeLabel(f.typical_model) : ''],
         ['Case types', (f.case_types || []).slice(0, 6).map((x) => { const t = titleCaseLabel(x).toLowerCase(); return t.charAt(0).toUpperCase() + t.slice(1); }).join(', ').replace(/\bchf\b/gi, 'CHF')],
       ].filter((x) => x[1]),
-      links: firmLinks(f, m),
+      links: [...firmLinks(f, m), ...twins],
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
       extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
@@ -245,18 +269,16 @@ export async function route(req, u, env, ctx) {
   if (!m) return null;
   const day = (m.generatedAt || new Date().toISOString()).slice(0, 10);
   const urls = Object.entries(m.pages).filter(([, p]) => !p.noindex).map(([path, p]) => [ORIGIN + path, String(p.modified || day).slice(0, 10)]);
-  const [firms, posts, rfirms, ofirms] = await Promise.all([
-    // The API returns at most 1,000 rows per request: read the hand-verified firms in pages.
-    Promise.all([0, 1000, 2000, 3000, 4000].map((o) => sb('lawyers?select=firm_name,last_verified_at&status=eq.active&verified=is.true&source=eq.' + CURATED + '&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=firm_name&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
+  const [firms, posts] = await Promise.all([
+    // F3 (2-dic): every public firm with a working website, each under its own slug (see firmSlugs).
+    Promise.all([0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000].map((o) => sb('lawyers?select=id,firm_name,website,source,verified,last_verified_at,domain_checked_at&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
     sb('blog_posts?select=slug,published_at,created_at&order=published_at.desc&limit=2000', ctx),
-    // Researched firms with a quote and source page: real profiles, listed too.
-    sb('lawyers?select=firm_name,domain_checked_at&status=eq.active&source=eq.' + RESEARCH + '&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=firm_name&limit=1000', ctx),
-    // F2 (2-dic): every other public firm whose website works has a profile too.
-    Promise.all([0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000].map((o) => sb('lawyers?select=firm_name,domain_checked_at&status=eq.active&verified=not.is.true&source=neq.' + RESEARCH + '&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=firm_name&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
   ]);
-  const seen = new Set();
-  for (const f of firms || []) { const s = slugify(f.firm_name); if (s && !seen.has(s)) { seen.add(s); urls.push([ORIGIN + '/firms/' + s, String(f.last_verified_at || day).slice(0, 10)]); } }
-  for (const f of [...(rfirms || []), ...(ofirms || []).filter((x) => !isNonFirm(x.firm_name))]) { const s = slugify(f.firm_name); if (s && !seen.has(s)) { seen.add(s); urls.push([ORIGIN + '/firms/' + s, String(f.domain_checked_at || day).slice(0, 10)]); } }
+  for (const [f, s] of firmSlugs(firms || [])) {
+    const checked = isHand(f) || f.source === RESEARCH;
+    if (badName(f.firm_name) || (!checked && isNonFirm(f.firm_name))) continue;
+    urls.push([ORIGIN + '/firms/' + s, String(f.last_verified_at || f.domain_checked_at || day).slice(0, 10)]);
+  }
   const dupes = m.blogRedirects || {}; const offTopic = new Set(m.blogNoindex || []);
   for (const p of posts || []) if (p.slug && !dupes[p.slug] && !offTopic.has(p.slug)) urls.push([ORIGIN + '/blog/' + p.slug, String(p.published_at || p.created_at || day).slice(0, 10)]);
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
