@@ -448,7 +448,10 @@ export async function render(req, res, u, env, ctx) {
   if (cssM) pre.push('<' + cssM[1] + '>; rel=preload; as=style; crossorigin');
   // T5 (27-nov): prerendered pages are readable before the app runs, so the app's code starts after the page
   // has loaded (below) and is not preloaded here.
-  if (pre.length && !h.has('link') && !preHtml) h.set('link', pre.join(', '));
+  // F4 (2-dic): firm profiles too: the edge summary already shows the firm (name, status, reviews, countries,
+  // case types), so the app starts on the first interaction or 6 s after load, as on prerendered pages.
+  const deferApp = !!preHtml || /^\/firms\/[a-z0-9-]+$/.test(path);
+  if (pre.length && !h.has('link') && !deferApp) h.set('link', pre.join(', '));
   if (page.noindex) h.set('x-robots-tag', 'noindex'); else h.delete('x-robots-tag');
   h.set('content-language', lang);
   // Security headers for every HTML page (no camera/mic/location use on the site; no framing by other sites).
@@ -493,10 +496,10 @@ export async function render(req, res, u, env, ctx) {
     .on('div#root', { element(e) { e.setInnerContent(preHtml || body, { html: true }); } })
     // T5: on prerendered pages, start the app after the load event instead of during parsing: the page is
     // already drawn, and the code no longer competes with the first paint on slow phones.
-    .on('script[data-jm-route-preload]', { element(e) { if (preHtml) e.remove(); } })
-    .on('link[rel="modulepreload"]', { element(e) { if (preHtml) e.remove(); } })
+    .on('script[data-jm-route-preload]', { element(e) { if (deferApp) e.remove(); } })
+    .on('link[rel="modulepreload"]', { element(e) { if (deferApp) e.remove(); } })
     .on('script[type="module"][src]', { element(e) {
-      if (!preHtml) return;
+      if (!deferApp) return;
       const src = e.getAttribute('src') || '';
       if (!/^\/assets\/index-[A-Za-z0-9_-]+\.js$/.test(src)) return;
       // T5b: the app starts on the visitor's first interaction (touch, click, key, scroll) or 6 s after load,
