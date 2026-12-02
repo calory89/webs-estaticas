@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02",
- "projects": 4881,
+ "projects": 5079,
  "markets": {
   "Abu Dhabi": {
    "updated": "2026-12-02",
@@ -10309,10 +10309,10 @@
    "updated": "2026-12-02",
    "market": "Gurugram",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 103,
+   "projects": 301,
    "title": {
     "leasehold": 0,
-    "known": 103
+    "known": 301
    },
    "lease": {
     "known": 0,
@@ -10331,8 +10331,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 103,
-   "permit_numbers_published": 103,
+   "permit_claims": 301,
+   "permit_numbers_published": 301,
    "plans_published": 0,
    "price_usd": {
     "known": 0,
@@ -10346,14 +10346,15 @@
     "max": null
    },
    "completion": {
-    "2027": 2,
-    "2028": 9,
-    "2029": 13,
-    "2030": 15,
-    "2031": 13,
-    "2032": 25,
-    "2033": 23,
-    "2034": 3
+    "2026": 5,
+    "2027": 21,
+    "2028": 60,
+    "2029": 54,
+    "2030": 41,
+    "2031": 49,
+    "2032": 43,
+    "2033": 24,
+    "2034": 4
    },
    "runs": [
     {

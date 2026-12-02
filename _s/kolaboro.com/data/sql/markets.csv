@@ -1,6 +1,7 @@
 market,country,projects,with_permit_number,with_handover_date,overdue,claims,claims_contradicted,reviewed,median_price_per_m2_min,price_per_m2_sample
 Dubai,UAE,1195,1136,1163,55,9596,118,1133,19697.0,915
 Malaysia,Malaysia,538,521,426,14,3569,11,494,9692.3,35
+Gurugram,India,301,301,301,0,1069,0,0,,0
 Istanbul,Turkey,220,6,206,0,1130,22,3,3581.8,141
 Riviera Maya,Mexico,170,0,156,0,379,38,7,3621.1,162
 Kuala Lumpur,Malaysia,153,134,139,2,1209,17,104,11724.1,45
@@ -8,7 +9,6 @@ Bali,Indonesia,136,1,122,25,1074,168,24,3494.2,122
 Miami,USA,135,50,122,0,384,22,5,15841.5,32
 Turkey,Turkey,119,0,118,0,227,0,0,2451.5,21
 Spain,Spain,109,2,11,0,477,6,2,3141.1,68
-Gurugram,India,103,103,103,0,376,0,0,,0
 Sydney,Australia,91,5,16,0,293,8,0,11462.8,14
 Phuket,Thailand,78,19,71,7,535,23,6,110000.0,69
 Melbourne,Australia,73,2,6,0,202,4,0,9641.8,28
