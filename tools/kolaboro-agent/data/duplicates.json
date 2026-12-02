@@ -5280,6 +5280,14 @@
   ]
  },
  {
+  "a": "flora-avenue-33-phase-ii-gurugram",
+  "b": "avenue-81-phase-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "jms-group-the-majestic-floors-gurugram",
   "b": "jms-group-the-majestic-abode-gurugram",
   "market": "Gurugram",
@@ -5376,6 +5384,14 @@
   ]
  },
  {
+  "a": "central-park-flower-valley-phase-iv-gurugram",
+  "b": "central-park-flower-valley-phase-iii-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "bptp-green-oaks-boulevard-gurugram",
   "b": "bptp-green-oaks-boulevard-ii-gurugram",
   "market": "Gurugram",
@@ -5386,6 +5402,30 @@
  {
   "a": "m3m-soulitude-central-gurugram",
   "b": "m3m-soulitude-3-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "m3m-soulitude-central-gurugram",
+  "b": "m3m-soulitude-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "aster-avenue-36-phase-2-gurugram",
+  "b": "avenue-81-phase-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "meffier-golden-park-gurugram",
+  "b": "golden-park-gurugram",
   "market": "Gurugram",
   "why": [
    "similar name"
@@ -5448,6 +5488,14 @@
   ]
  },
  {
+  "a": "three-sixty-north-tower-a-gurugram",
+  "b": "the-sixty-three-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "three-sixty-north-tower-b-gurugram",
   "b": "three-sixty-north-tower-c-gurugram",
   "market": "Gurugram",
@@ -5480,6 +5528,14 @@
   ]
  },
  {
+  "a": "three-sixty-north-tower-b-gurugram",
+  "b": "the-sixty-three-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "three-sixty-north-tower-c-gurugram",
   "b": "three-sixty-north-tower-e-gurugram",
   "market": "Gurugram",
@@ -5504,6 +5560,14 @@
   ]
  },
  {
+  "a": "three-sixty-north-tower-c-gurugram",
+  "b": "the-sixty-three-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "three-sixty-north-tower-e-gurugram",
   "b": "three-sixty-north-tower-f-gurugram",
   "market": "Gurugram",
@@ -5520,8 +5584,32 @@
   ]
  },
  {
+  "a": "three-sixty-north-tower-e-gurugram",
+  "b": "the-sixty-three-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "three-sixty-north-tower-f-gurugram",
   "b": "three-sixty-north-tower-g-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "three-sixty-north-tower-f-gurugram",
+  "b": "the-sixty-three-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "three-sixty-north-tower-g-gurugram",
+  "b": "the-sixty-three-gurugram",
   "market": "Gurugram",
   "why": [
    "similar name"
@@ -5546,6 +5634,22 @@
  {
   "a": "sanctuary-105-gurugram",
   "b": "sanctuary-105-phase-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "smartworld-one-dxp-phase-2-gurugram",
+  "b": "smartworld-one-dxp-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "smartworld-one-dxp-phase-2-gurugram",
+  "b": "smartworld-one-dxp-street-gurugram",
   "market": "Gurugram",
   "why": [
    "similar name"
@@ -5664,6 +5768,22 @@
   ]
  },
  {
+  "a": "ashiana-amarah-phase-5-gurugram",
+  "b": "ashiana-amarah-phase-i-ia-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-5-gurugram",
+  "b": "ashiana-amarah-phase-ii-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "urban-oasis-phase-4-gurugram",
   "b": "urban-oasis-phase-1-2-gurugram",
   "market": "Gurugram",
@@ -5674,6 +5794,22 @@
  {
   "a": "signature-global-city-37d-extn-gurugram",
   "b": "signature-global-city-37d-1a-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-37d-extn-gurugram",
+  "b": "signature-global-city-92-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-37d-extn-gurugram",
+  "b": "signature-global-city-93-gurugram",
   "market": "Gurugram",
   "why": [
    "similar name"
@@ -5696,6 +5832,46 @@
   ]
  },
  {
+  "a": "mrg-crown-gurugram",
+  "b": "mrg-crown-106-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-37d-1a-gurugram",
+  "b": "signature-global-city-79b-1-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-37d-1a-gurugram",
+  "b": "signature-global-city-92-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-37d-1a-gurugram",
+  "b": "signature-global-city-93-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "birla-navya-avik-phase-2-gurugram",
+  "b": "birla-navya-avik-phase-1-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "m3m-mansion-ph-2-gurugram",
   "b": "m3m-mansion-gurugram",
   "market": "Gurugram",
@@ -5712,6 +5888,22 @@
   ]
  },
  {
+  "a": "m3m-soulitude-3-gurugram",
+  "b": "m3m-soulitude-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "smartworld-gems-3-gurugram",
+  "b": "smartworld-gems-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "ashiana-amarah-phase-6-gurugram",
   "b": "ashiana-amarah-phase-3-3a-gurugram",
   "market": "Gurugram",
@@ -5722,6 +5914,22 @@
  {
   "a": "ashiana-amarah-phase-6-gurugram",
   "b": "ashiana-amarah-phase-4-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-6-gurugram",
+  "b": "ashiana-amarah-phase-i-ia-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-6-gurugram",
+  "b": "ashiana-amarah-phase-ii-gurugram",
   "market": "Gurugram",
   "why": [
    "similar name"
@@ -5760,6 +5968,14 @@
   ]
  },
  {
+  "a": "rof-insignia-park-88-gurugram",
+  "b": "rof-insignia-park-ii-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "sapphire-residences-gurugram",
   "b": "sapphire-84-gurugram",
   "market": "Gurugram",
@@ -5768,8 +5984,40 @@
   ]
  },
  {
+  "a": "tathastu-35-gurugram",
+  "b": "tathastu-i-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tathastu-35-gurugram",
+  "b": "tathastu-ii-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "ashiana-amarah-phase-3-3a-gurugram",
   "b": "ashiana-amarah-phase-4-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-3-3a-gurugram",
+  "b": "ashiana-amarah-phase-i-ia-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-3-3a-gurugram",
+  "b": "ashiana-amarah-phase-ii-gurugram",
   "market": "Gurugram",
   "why": [
    "similar name"
@@ -5792,8 +6040,48 @@
   ]
  },
  {
+  "a": "waterfall-suites-ii-gurugram",
+  "b": "waterfall-suites-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "m3m-capital-phase-3-gurugram",
+  "b": "m3m-capital-phase-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-4-gurugram",
+  "b": "ashiana-amarah-phase-i-ia-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-4-gurugram",
+  "b": "ashiana-amarah-phase-ii-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "met-city-pocket-e-jhajjar",
   "b": "met-city-pocket-sector-2a-jhajjar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "met-city-pocket-e-jhajjar",
+  "b": "met-city-pocket-c-d-jhajjar",
   "market": "Haryana",
   "why": [
    "similar name"
@@ -5880,9 +6168,25 @@
   ]
  },
  {
+  "a": "highway-green-city-jind",
+  "b": "highway-green-s-jind",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "amolik-concordia-living-faridabad",
   "b": "amolik-concordia-living-i-faridabad",
   "market": "Faridabad",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "narwana-greens-2-jind",
+  "b": "narwana-greens-jind",
+  "market": "Haryana",
   "why": [
    "similar name"
   ]
@@ -5930,6 +6234,22 @@
  {
   "a": "dd-city-kaithal",
   "b": "nv-city-jhajjar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "dd-city-kaithal",
+  "b": "us-city-karnal",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "dd-city-kaithal",
+  "b": "m-r-city-jhajjar",
   "market": "Haryana",
   "why": [
    "similar name"
@@ -6008,6 +6328,22 @@
   ]
  },
  {
+  "a": "nv-city-jhajjar",
+  "b": "us-city-karnal",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "nv-city-jhajjar",
+  "b": "m-r-city-jhajjar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "kohinoor-city-phase-ii-kurukshetra",
   "b": "kohinoor-city-karnal",
   "market": "Haryana",
@@ -6018,6 +6354,14 @@
  {
   "a": "asha-bahadurgarh-phase-4-extension-jhajjar",
   "b": "asha-bahadurgarh-phase-2-extension-jhajjar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "asha-bahadurgarh-phase-4-extension-jhajjar",
+  "b": "asha-bahadurgarh-phase-4-jhajjar",
   "market": "Haryana",
   "why": [
    "similar name"
@@ -6104,6 +6448,14 @@
   ]
  },
  {
+  "a": "met-city-pocket-sector-2a-jhajjar",
+  "b": "met-city-pocket-c-d-jhajjar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "mm-devasthanam-phase-iii-yamunanagar",
   "b": "mm-devasthanam-phase-ii-yamunanagar",
   "market": "Haryana",
@@ -6176,6 +6528,14 @@
   ]
  },
  {
+  "a": "swarnbhoomi-sirsa-2-sirsa",
+  "b": "swarnbhoomi-sirsa-sirsa",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "green-city-phase-ii-hisar",
   "b": "the-green-city-hisar",
   "market": "Haryana",
@@ -6192,8 +6552,168 @@
   ]
  },
  {
+  "a": "swarnbhoomi-sirsa-3-sirsa",
+  "b": "swarnbhoomi-sirsa-sirsa",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "green-homes-prime-kurukshetra",
   "b": "green-homes-kaithal",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "dream-city-kurukshetra",
+  "b": "dd-city-the-dream-destination-kurukshetra",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "asha-bahadurgarh-phase-2-extension-jhajjar",
+  "b": "asha-bahadurgarh-phase-4-jhajjar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sai-residency-sector-29-karnal",
+  "b": "sai-residency-ii-karnal",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "adore-legend-iii-faridabad",
+  "b": "adore-legend-faridabad",
+  "market": "Faridabad",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ss-linden-gurugram",
+  "b": "ss-linden-iv-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ashiana-amarah-phase-i-ia-gurugram",
+  "b": "ashiana-amarah-phase-ii-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "independent-floors-at-dlf-gardencity-enclave-gurugram",
+  "b": "independent-floors-at-dlf-gardencity-enclave-phase-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bonheur-avenue-gurugram",
+  "b": "bonheur-avenue-grow-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-79b-1-gurugram",
+  "b": "signature-global-city-92-2-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-79b-1-gurugram",
+  "b": "signature-global-city-93-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "smartworld-one-dxp-gurugram",
+  "b": "smartworld-one-dxp-street-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "signature-global-city-92-2-gurugram",
+  "b": "signature-global-city-93-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tathastu-i-gurugram",
+  "b": "tathastu-ii-gurugram",
+  "market": "Gurugram",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "adore-smart-city-faridabad",
+  "b": "adore-smart-city-2-faridabad",
+  "market": "Faridabad",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "forteasia-flower-valley-jind",
+  "b": "flower-valley-yamunanagar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bird-estate-jhajjar",
+  "b": "bird-estate-2-jhajjar",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tulip-city-sonipat-phase-ii-sonipat",
+  "b": "tulip-city-phase-iii-sonipat",
+  "market": "Sonipat",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "forteasia-silicon-valley-extension-i-rohtak",
+  "b": "forteasia-silicon-valley-extension-ii-rohtak",
+  "market": "Haryana",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "us-city-karnal",
+  "b": "m-r-city-jhajjar",
   "market": "Haryana",
   "why": [
    "similar name"
