@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02",
- "projects": 6453,
+ "projects": 6476,
  "markets": {
   "Abu Dhabi": {
    "updated": "2026-12-02",
@@ -3432,10 +3432,10 @@
    "updated": "2026-12-02",
    "market": "Bengaluru",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 16,
+   "projects": 33,
    "title": {
     "leasehold": 0,
-    "known": 16
+    "known": 33
    },
    "lease": {
     "known": 0,
@@ -3454,8 +3454,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 16,
-   "permit_numbers_published": 16,
+   "permit_claims": 33,
+   "permit_numbers_published": 33,
    "plans_published": 10,
    "price_usd": {
     "known": 0,
@@ -3473,7 +3473,8 @@
     "2028": 3,
     "2029": 1,
     "2030": 6,
-    "2031": 1
+    "2031": 1,
+    "unknown": 17
    },
    "runs": [
     {
@@ -6078,10 +6079,10 @@
    "updated": "2026-12-02",
    "market": "Chennai",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 3,
+   "projects": 5,
    "title": {
     "leasehold": 0,
-    "known": 3
+    "known": 5
    },
    "lease": {
     "known": 0,
@@ -6100,8 +6101,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 3,
-   "permit_numbers_published": 3,
+   "permit_claims": 5,
+   "permit_numbers_published": 5,
    "plans_published": 1,
    "price_usd": {
     "known": 0,
@@ -6116,7 +6117,8 @@
    },
    "completion": {
     "2026": 1,
-    "2030": 2
+    "2030": 2,
+    "unknown": 2
    },
    "runs": [
     {
@@ -12040,10 +12042,10 @@
    "updated": "2026-12-02",
    "market": "Hyderabad",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 2,
+   "projects": 5,
    "title": {
     "leasehold": 0,
-    "known": 2
+    "known": 5
    },
    "lease": {
     "known": 0,
@@ -12062,8 +12064,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 2,
-   "permit_numbers_published": 2,
+   "permit_claims": 5,
+   "permit_numbers_published": 5,
    "plans_published": 2,
    "price_usd": {
     "known": 0,
@@ -12078,7 +12080,8 @@
    },
    "completion": {
     "2029": 1,
-    "2030": 1
+    "2030": 1,
+    "unknown": 3
    },
    "runs": [
     {
@@ -12171,10 +12174,10 @@
    "updated": "2026-12-02",
    "market": "India",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 4,
+   "projects": 5,
    "title": {
     "leasehold": 0,
-    "known": 4
+    "known": 5
    },
    "lease": {
     "known": 0,
@@ -12193,8 +12196,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 4,
-   "permit_numbers_published": 4,
+   "permit_claims": 5,
+   "permit_numbers_published": 5,
    "plans_published": 3,
    "price_usd": {
     "known": 0,
@@ -12210,7 +12213,8 @@
    "completion": {
     "2027": 2,
     "2028": 1,
-    "2030": 1
+    "2030": 1,
+    "unknown": 1
    },
    "runs": [
     {
