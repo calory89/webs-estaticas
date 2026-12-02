@@ -35,9 +35,9 @@ Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Brazil)
 
-- [Score 94New€100,733Country house with panoramic views and pool in Itatiba, São Paulo StateItatiba, São Paulo State290 m² · 2 bed · €347/m² · 3 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
-- [Score 92New€120,858Rural 2-bedroom house with pool and garden in Atibaia, São PauloAtibaia, São Paulo280 m² · 2 bed · €432/m² · 3 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
-- [Score 88New€62,6834-bedroom house with garage and front balcony in Cabo Frio, Rio de JaneiroCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 3 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
+- [Score 94New€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 3 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
+- [Score 92New€120,858Rural 2-bedroom house with pool and gardenAtibaia, São Paulo280 m² · 2 bed · €432/m² · 3 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
+- [Score 88New€62,6834-bedroom house with garage and front balconyCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 3 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
 
 ### Compare the 3 homes, cheapest first
 

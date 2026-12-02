@@ -11,7 +11,7 @@ List last changed 29 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€140,000Well maintained detached house with garden and fireplace in Spodnji Ivanjci, PomurjeSpodnji Ivanjci, Pomurje178 m² · 2 bed · €787/m² · 3 days on RealHunt](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
+- [Best scoreNew€140,000Well maintained detached house with garden and fireplaceSpodnji Ivanjci, Pomurje178 m² · 2 bed · €787/m² · 3 days on RealHunt](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
 - [CheapestNew€105,000Restored Prekmurje farmhouse with antique furniture in Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 bed · €1,346/m² · 10 days on RealHunt](https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
 - [Most space for the moneyNew€118,000Well maintained 1-bedroom house with garage and views in Podturn, SloveniaPodturn129 m² · 1 bed · €915/m² · 2 days on RealHunt](https://realhunt.co/deal/si-podturn-well-maintained-house-views-118k)
 
@@ -41,10 +41,10 @@ Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Slovenia)
 
-- [Score 91New€140,000Well maintained detached house with garden and fireplace in Spodnji Ivanjci, PomurjeSpodnji Ivanjci, Pomurje178 m² · 2 bed · €787/m² · 3 days on RealHuntThis well maintained detached house, built in 1989, stands on a 1,015 m² plot in a quiet hilly setting.](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
+- [Score 91New€140,000Well maintained detached house with garden and fireplaceSpodnji Ivanjci, Pomurje178 m² · 2 bed · €787/m² · 3 days on RealHuntThis well maintained detached house, built in 1989, stands on a 1,015 m² plot in a quiet hilly setting.](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
 - [Score 90New€118,000Well maintained 1-bedroom house with garage and views in Podturn, SloveniaPodturn129 m² · 1 bed · €915/m² · 2 days on RealHuntThis detached house, built in 1974, sits on a 2,111 m² plot beneath Boč with open views and privacy.](https://realhunt.co/deal/si-podturn-well-maintained-house-views-118k)
-- [Score 89New€149,900Renovated 3-bedroom house with garden and views in Lenart, Slovenske goriceLenart, Slovenske gorice143 m² · 3 bed · €1,048/m² · 2 days on RealHuntThis detached house, built in 1980, had its façade, roof, PVC double-glazed windows and interior installations renovated in 2010.](https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k)
-- [Score 87New€229,000Renovated two-flat house with a vineyard and vaulted wine cellar near Gornja RadgonaGornja Radgona, Pomurska204 m² · 6 bed · €1,123/m² · 10 days on RealHuntA house of 204 m² on 6,117 m² of land, a five-minute drive from the centre of Gornja Radgona, split into two separate four-room flats with their…](https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
+- [Score 89New€149,900Renovated 3-bedroom house with garden and viewsLenart, Slovenske gorice143 m² · 3 bed · €1,048/m² · 2 days on RealHuntThis detached house, built in 1980, had its façade, roof, PVC double-glazed windows and interior installations renovated in 2010.](https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k)
+- [Score 87New€229,000Renovated two-flat house with a vineyard and vaulted wine cellarGornja Radgona, Pomurska204 m² · 6 bed · €1,123/m² · 10 days on RealHuntA house of 204 m² on 6,117 m² of land, a five-minute drive from the centre of Gornja Radgona, split into two separate four-room flats with their…](https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
 - [Score 82New€105,000Restored Prekmurje farmhouse with antique furniture in Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 bed · €1,346/m² · 10 days on RealHuntA traditional Prekmurje house from about 1900 in the quiet village of Ivanjševci in the Goričko hills, close to the Hungarian border, carefully…](https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
 
 ### Compare the 5 homes, cheapest first

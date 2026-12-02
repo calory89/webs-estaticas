@@ -3861,7 +3861,7 @@ Source: [Your Europe (European Union)](https://europa.eu/youreurope/citizens/con
 - The Netherlands: you need an account that can pay the notary on time.
 - Denmark: Danish banks usually lend up to 80% of the value, so plan for at least a 20% down payment.
 
-Sources: [RealHunt country file: Spain](https://realhunt.co/costs/spain) · [RealHunt country file: Sweden](https://realhunt.co/costs/sweden) · [RealHunt country file: Netherlands](https://realhunt.co/costs/netherlands) · [RealHunt country file: Denmark](https://realhunt.co/costs/denmark)
+Sources: RealHunt country files: [Spain](https://realhunt.co/costs/spain), [Sweden](https://realhunt.co/costs/sweden), [Netherlands](https://realhunt.co/costs/netherlands), [Denmark](https://realhunt.co/costs/denmark)
 
 ### How the price is paid
 
@@ -3872,7 +3872,7 @@ Sources: [RealHunt country file: Spain](https://realhunt.co/costs/spain) · [Rea
 
 Inside the EU, a bank must charge the same for a payment in euros to another EU country as for a domestic one. That rule is about fees in euros; it says nothing about the exchange rate when your money is in pounds, dollars or kronor. We have no sourced comparison of banks and currency brokers, so we make none: ask for the total you will receive in the seller's currency, in writing, from each.
 
-Sources: [RealHunt country file: France](https://realhunt.co/costs/france) · [RealHunt country file: Netherlands](https://realhunt.co/costs/netherlands) · [RealHunt country file: Bulgaria](https://realhunt.co/costs/bulgaria) · [RealHunt country file: Japan](https://realhunt.co/costs/japan) · [Your Europe (European Union)](https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/payments-transfers-cheques/index_en.htm)
+Sources: [Your Europe (European Union)](https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/payments-transfers-cheques/index_en.htm) · RealHunt country files: [France](https://realhunt.co/costs/france), [Netherlands](https://realhunt.co/costs/netherlands), [Bulgaria](https://realhunt.co/costs/bulgaria), [Japan](https://realhunt.co/costs/japan)
 
 ### Read next
 
@@ -3930,7 +3930,7 @@ Since Brexit, British buyers count as non-EU buyers, so the non-EU rules and rat
 
 At home, a UK resident normally pays UK tax on foreign income, and the government's list of such income includes rental income on overseas property. If the same income is taxed in both countries, you can usually claim relief.
 
-Sources: [RealHunt rules by nationality](https://realhunt.co/can-i-buy) · [RealHunt country file: Spain](https://realhunt.co/costs/spain) · [RealHunt country file: France](https://realhunt.co/costs/france) · [GOV.UK](https://www.gov.uk/tax-foreign-income) · [GOV.UK](https://www.gov.uk/tax-foreign-income/taxed-twice)
+Sources: [RealHunt rules by nationality](https://realhunt.co/can-i-buy) · [GOV.UK](https://www.gov.uk/tax-foreign-income) · [GOV.UK](https://www.gov.uk/tax-foreign-income/taxed-twice) · RealHunt country files: [Spain](https://realhunt.co/costs/spain), [France](https://realhunt.co/costs/france)
 
 ### Pets
 
@@ -4145,7 +4145,7 @@ Country | Yearly property tax | Also every year
 - The Netherlands: non-residents pay box 3 income tax based on the value of the property.
 - France: a furnished second home also pays housing tax, which some communes raise by 5% to 60%.
 
-Sources: [RealHunt country file: Japan](https://realhunt.co/costs/japan) · [RealHunt country file: Mexico](https://realhunt.co/costs/mexico) · [RealHunt country file: Bulgaria](https://realhunt.co/costs/bulgaria) · [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles.html) · [RealHunt country file: Netherlands](https://realhunt.co/costs/netherlands) · [RealHunt country file: France](https://realhunt.co/costs/france)
+Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles.html) · RealHunt country files: [Japan](https://realhunt.co/costs/japan), [Mexico](https://realhunt.co/costs/mexico), [Bulgaria](https://realhunt.co/costs/bulgaria), [Netherlands](https://realhunt.co/costs/netherlands), [France](https://realhunt.co/costs/france)
 
 ### The first twelve months
 
@@ -4153,7 +4153,7 @@ Some jobs come once, in the first weeks: in Bulgaria you file a tax declaration 
 
 We have no sourced figures for furniture, travel, insurance for a house that stands empty or a neighbour who keeps the keys, so we print none. On each home we list we show the community fees and the yearly tax whenever the listing states them.
 
-Sources: [RealHunt country file: Bulgaria](https://realhunt.co/costs/bulgaria) · [RealHunt country file: Japan](https://realhunt.co/costs/japan) · [RealHunt country file: Spain](https://realhunt.co/costs/spain)
+Sources: RealHunt country files: [Bulgaria](https://realhunt.co/costs/bulgaria), [Japan](https://realhunt.co/costs/japan), [Spain](https://realhunt.co/costs/spain)
 
 ### Read next
 
@@ -4207,7 +4207,7 @@ Source: [Service-Public.gouv.fr](https://www.service-public.gouv.fr/particuliers
 - Germany: the notary is neutral and does not act for you, so our guide suggests your own lawyer and a survey.
 - United States: the consumer bureau describes the home inspection as often part of the buying process; our guide pairs it with a title search before closing.
 
-Sources: [Rijksoverheid](https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/huis-kopen/met-welke-kosten-krijg-ik-te-maken-als-ik-een-huis-koop) · [RealHunt country file: Sweden](https://realhunt.co/costs/sweden) · [RealHunt country file: Germany](https://realhunt.co/costs/germany) · [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/) · [RealHunt country file: United States](https://realhunt.co/costs/united-states)
+Sources: [Rijksoverheid](https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/huis-kopen/met-welke-kosten-krijg-ik-te-maken-als-ik-een-huis-koop) · [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/) · RealHunt country files: [Sweden](https://realhunt.co/costs/sweden), [Germany](https://realhunt.co/costs/germany), [United States](https://realhunt.co/costs/united-states)
 
 ### Denmark, Italy and Spain: papers to read rather than a survey to order
 
@@ -4217,7 +4217,7 @@ Sources: [Rijksoverheid](https://www.rijksoverheid.nl/documenten/vraag-en-antwoo
 
 We have no sourced figure for what an inspection costs in each country, so we give none. Ask two local inspectors for a written quote before the viewing trip. Our [viewing checklist](https://realhunt.co/blog/viewing-checklist-cheap-house) lists what to look at yourself.
 
-Sources: [RealHunt country file: Denmark](https://realhunt.co/costs/denmark) · [RealHunt country file: Italy](https://realhunt.co/costs/italy) · [RealHunt country file: Spain](https://realhunt.co/costs/spain)
+Sources: RealHunt country files: [Denmark](https://realhunt.co/costs/denmark), [Italy](https://realhunt.co/costs/italy), [Spain](https://realhunt.co/costs/spain)
 
 ### Read next
 
@@ -4367,7 +4367,7 @@ Reviewed on 14 November 2026 · Rules and figures as of November 2026 · General
 - Germany: both sides sign in front of the notary, and you can sign through a certified power of attorney from abroad.
 - Greece: a lawyer can act for you under a power of attorney, from the title check to the deed.
 
-Sources: [RealHunt country file: Italy](https://realhunt.co/costs/italy) · [RealHunt country file: France](https://realhunt.co/costs/france) · [RealHunt country file: Germany](https://realhunt.co/costs/germany) · [RealHunt country file: Greece](https://realhunt.co/costs/greece)
+Sources: RealHunt country files: [Italy](https://realhunt.co/costs/italy), [France](https://realhunt.co/costs/france), [Germany](https://realhunt.co/costs/germany), [Greece](https://realhunt.co/costs/greece)
 
 ### Making a document from home valid abroad: the apostille
 
@@ -4385,7 +4385,7 @@ Source: [Hague Conference on Private International Law](https://www.hcch.net/en/
 
 What nobody can do for you from a distance is see the house. If you cannot go, have someone you pay, and who does not earn from the sale, visit it. We have no sourced figures for what a power of attorney costs in each country, so we give none.
 
-Sources: [RealHunt country file: Spain](https://realhunt.co/costs/spain) · [RealHunt country file: Italy](https://realhunt.co/costs/italy) · [RealHunt country file: Portugal](https://realhunt.co/costs/portugal) · [RealHunt country file: Japan](https://realhunt.co/costs/japan) · [RealHunt country file: Mexico](https://realhunt.co/costs/mexico)
+Sources: RealHunt country files: [Spain](https://realhunt.co/costs/spain), [Italy](https://realhunt.co/costs/italy), [Portugal](https://realhunt.co/costs/portugal), [Japan](https://realhunt.co/costs/japan), [Mexico](https://realhunt.co/costs/mexico)
 
 ### Read next
 
@@ -4473,7 +4473,7 @@ Source: [GOV.UK](https://www.gov.uk/search-property-information-land-registry)
 - Japan: before the contract, a licensed specialist must explain the legal status of the property to the buyer, and this can be done by video call.
 - United States: a title search shows that the title is clean, and the deed is recorded with the county after closing.
 
-Sources: [RealHunt country file: France](https://realhunt.co/costs/france) · [Service-Public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F10798) · [RealHunt country file: Netherlands](https://realhunt.co/costs/netherlands) · [RealHunt country file: Greece](https://realhunt.co/costs/greece) · [RealHunt country file: Japan](https://realhunt.co/costs/japan) · [RealHunt country file: United States](https://realhunt.co/costs/united-states)
+Sources: [Service-Public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F10798) · RealHunt country files: [France](https://realhunt.co/costs/france), [Netherlands](https://realhunt.co/costs/netherlands), [Greece](https://realhunt.co/costs/greece), [Japan](https://realhunt.co/costs/japan), [United States](https://realhunt.co/costs/united-states)
 
 ### Read next
 
@@ -4534,7 +4534,7 @@ Reviewed on 14 November 2026 · Rules and figures as of November 2026 · General
 - Portugal: registration as local lodging (Alojamento Local) is mandatory. Since November 2024 municipalities can freeze new licences in containment zones, which Lisbon and Porto use, and the owners of a building can object with more than half of the votes.
 - Greece: our file has the tax scale for rent received by non-residents, but no sourced summary of the short-let rules, so we do not describe them.
 
-Sources: [RealHunt country file: Spain](https://realhunt.co/costs/spain) · [RealHunt country file: Italy](https://realhunt.co/costs/italy) · [RealHunt country file: Portugal](https://realhunt.co/costs/portugal) · [RealHunt country file: Greece](https://realhunt.co/costs/greece)
+Sources: RealHunt country files: [Spain](https://realhunt.co/costs/spain), [Italy](https://realhunt.co/costs/italy), [Portugal](https://realhunt.co/costs/portugal), [Greece](https://realhunt.co/costs/greece)
 
 ### Tax on rent and holiday-let rules in 27 countries
 
@@ -4573,7 +4573,7 @@ Country | Tax on rent for an owner from abroad | Holiday-let rules
 
 Rent also brings paperwork in the country of the house. In the United States a foreign owner chooses between 30% tax on the gross rent and a net-income election that needs a yearly tax return. In Germany a non-resident landlord deals with a German tax office. In Japan a non-resident owner needs a tax representative with a Japanese address. We have no sourced figures for what a manager or a key holder charges, so we give none: ask for the fee as a share of rent and for what it does not include.
 
-Sources: [RealHunt country file: United States](https://realhunt.co/costs/united-states) · [RealHunt country file: Germany](https://realhunt.co/costs/germany) · [RealHunt country file: Japan](https://realhunt.co/costs/japan)
+Sources: RealHunt country files: [United States](https://realhunt.co/costs/united-states), [Germany](https://realhunt.co/costs/germany), [Japan](https://realhunt.co/costs/japan)
 
 ### Read next
 
@@ -4698,7 +4698,7 @@ Source: [Bundesministerium der Justiz](https://www.gesetze-im-internet.de/ao_197
 
 A home abroad brings tax in the country where it stands even if you never become resident there. In Spain a non-resident owner declares imputed income on a home kept for their own use or left empty, rental income if it is let and the gain when it is sold. In the Netherlands non-residents pay box 3 income tax on the value of the property. In Japan a non-resident owner must name a tax representative. More in [Do I pay tax in my own country too?](https://realhunt.co/guide/questions/do-i-pay-tax-at-home-too).
 
-Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles.html) · [RealHunt country file: Netherlands](https://realhunt.co/costs/netherlands) · [RealHunt country file: Japan](https://realhunt.co/costs/japan)
+Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles.html) · RealHunt country files: [Netherlands](https://realhunt.co/costs/netherlands), [Japan](https://realhunt.co/costs/japan)
 
 ### Read next
 
@@ -7716,7 +7716,7 @@ Sources: [Boletín Oficial del Estado](https://www.boe.es/buscar/act.php?id=BOE-
 - Japan: many cheap homes are advertised only in Japanese, so an agent who translates helps. The legal explanation that must come before the contract can be given by video call.
 - Greece: a lawyer can act for you under a power of attorney, which moves the language problem from the signing table to one person you chose.
 
-Sources: [RealHunt country file: Bulgaria](https://realhunt.co/costs/bulgaria) · [RealHunt country file: Japan](https://realhunt.co/costs/japan) · [RealHunt country file: Greece](https://realhunt.co/costs/greece)
+Sources: RealHunt country files: [Bulgaria](https://realhunt.co/costs/bulgaria), [Japan](https://realhunt.co/costs/japan), [Greece](https://realhunt.co/costs/greece)
 
 ### The contracts before the deed
 
@@ -7748,87 +7748,68 @@ Written and checked against its sources by the RealHunt team. Laws change and ev
 
 
 ---
-Source: https://realhunt.co/guide/questions/myths-about-buying-abroad (updated 2026-11-14)
+Source: https://realhunt.co/guide/questions/do-i-pay-tax-at-home-too (updated 2026-11-14)
 
 Question
 
-## Seven myths about buying a home abroad, each with its figure
+## Do I pay tax in my own country too on a home abroad?
 
-Most of what people believe about buying abroad is half true at best. Foreigners can buy in almost every country we cover, a cheap house gives residency in none of them, and the price in the listing is never what you pay. Each myth below comes with the figure that corrects it.
+Often yes, but usually not twice in full. The country where the house stands taxes it whoever you are. If your own country taxes residents on worldwide income, as the United Kingdom and the United States do, the rent and the gain go in your return there too, with relief for the tax already paid abroad. The relief is not automatic: you have to claim it.
 
 Reviewed on 14 November 2026 · Rules and figures as of November 2026 · General information, not legal or tax advice
 
-### 1. "Foreigners cannot buy property there"
+### First, the country of the house
 
-Usually they can. The exceptions are specific: Denmark asks most buyers from abroad for a permit, Mexico requires a bank trust near the coast and the borders, Bulgaria keeps land for EU buyers.
+Spain shows the pattern. The tax agency lists three kinds of income for a non-resident owner: imputed income on an urban home kept for their own use or left empty, rental income if it is let, and the capital gain when it is sold. So a house you never rent still produces a small yearly return in Spain.
 
-The figure:
+Rates differ by where you live: in Spain, 19% on net rental income for residents of the EU and EEA and 24% on the gross rent for everyone else. France charges non-residents at least 20% on French rent plus social charges, and Greece uses a scale from 15% to 45%. The [table for 27 countries](https://realhunt.co/guide/buying/renting-out-your-home) has the rest.
 
-- Americans: yes in 11 of 19 countries, with conditions in 5, restricted in 3.
-- British buyers: yes in 11 of 19 countries, with conditions in 5, restricted in 3.
-- Germans: yes in 15 of 19 countries, with conditions in 2, restricted in 2.
+Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles.html) · RealHunt country files: [Spain](https://realhunt.co/costs/spain), [France](https://realhunt.co/costs/france), [Greece](https://realhunt.co/costs/greece)
 
-[Who can buy where, by nationality](https://realhunt.co/can-i-buy)
+### Then, your own country
 
-Source: [RealHunt rules by nationality](https://realhunt.co/can-i-buy)
+- United Kingdom: if you are UK resident you normally pay UK tax on your foreign income, and the government's examples include rental income on overseas property. You usually report it in a Self Assessment return. If it has been taxed abroad as well, you can usually claim Foreign Tax Credit Relief; how much depends on the double-taxation agreement with that country, and you usually still get relief where there is no agreement.
+- United States: citizens and resident aliens are taxed on worldwide income from all sources, in the country or abroad. The foreign tax credit is one of the benefits available, and the tax agency notes that it only applies if you file a return and claim it.
+- Spain, as your home country: a person who spends more than 183 days a year in Spain, or has the centre of their economic interests there, is resident and taxed there. See [the 183-day rule](https://realhunt.co/guide/buying/tax-residency-183-days).
 
-### 2. "If I buy a house they give me residency"
+Sources: [GOV.UK](https://www.gov.uk/tax-foreign-income) · [GOV.UK](https://www.gov.uk/tax-foreign-income/taxed-twice) · [Internal Revenue Service](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) · [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html)
 
-Not with a cheap one, anywhere in our files. Spain closed its golden visa for property buyers on 3 April 2025. In Portugal a home stopped qualifying in October 2023. Greece still has one, but the minimum is €400,000, or €800,000 in Attica, Thessaloniki, Mykonos, Santorini and the larger islands. Japan lets anyone buy, even on a tourist visa, and gives no visa for it. See [visas and residency](https://realhunt.co/guide/buying/visas-and-residency).
+### When you sell
 
-Source: [RealHunt rules by nationality](https://realhunt.co/can-i-buy)
+Selling is where a foreign owner meets a rule locals never see: the buyer keeps part of the price for the tax office.
 
-### 3. "The price in the listing is what I pay"
+- Spain: the buyer of a property owned by a non-resident must withhold 3% of the agreed price and pay it to the tax agency, as a payment on account of the seller's tax on the gain. The seller then settles the difference. The town hall's tax on the rise in land value (plusvalía municipal) also comes due at the transfer.
+- United States: under FIRPTA the buyer generally withholds 15% of the sale price when a foreign owner sells.
 
-Taxes and fees come on top, and they vary more between countries than house prices do.
+We have no sourced figure for how long a cheap home takes to resell, in any country, so we give none. Assume it can take long, and do not buy with money you may need back quickly.
 
-The figure: in the 20 countries of our buying-cost calculator, the costs on top of the price run from about 1% in Switzerland to as much as 15% in Italy. On a €60,000 house that is the difference between €600 and €9,000.
-
-[Buying-cost calculator by country](https://realhunt.co/buying-costs)
-
-### 4. "A cheap house abroad is always a ruin"
-
-Ruins exist, and so do ordinary houses in places where few people are buying. We only list homes that a person has checked and found ready to live in.
-
-The figure: of the 1,268 homes on RealHunt today, in 47 countries, 560 cost €100,000 or less and 77 cost €50,000 or less. Each one was checked by a person before it was listed.
-
-[How homes are chosen and scored](https://realhunt.co/method) · [How we choose homes](https://realhunt.co/blog/how-we-choose-homes)
-
-### 5. "The notary looks after the buyer"
-
-The notary looks after the validity of the sale. In Germany, where no purchase is valid without one, the notary is neutral and does not act for the buyer. The person who looks after you is the one you hire: see [do I need a lawyer?](https://realhunt.co/guide/questions/do-i-need-a-lawyer).
-
-Sources: [RealHunt country file: Germany](https://realhunt.co/costs/germany) · [Bundesministerium der Justiz](https://www.gesetze-im-internet.de/bgb/__311b.html)
-
-### 6. "We agreed the price, so the house is mine"
-
-In Sweden bids are not binding and the bidding stays open until the contract is signed, so a seller can still take a higher bid. In the Netherlands only the signed written agreement binds a private buyer, who then has three more days to cancel. See [what if I change my mind?](https://realhunt.co/guide/questions/what-if-i-change-my-mind).
-
-Sources: [Fastighetsmäklarinspektionen](https://fmi.se/vad-galler-vid-formedling/budgivning/) · [RealHunt country file: Netherlands](https://realhunt.co/costs/netherlands) · [Rijksoverheid](https://www.rijksoverheid.nl/onderwerpen/huis-kopen/vraag-en-antwoord/hoeveel-bedenktijd-heb-ik-na-het-kopen-van-een-woning)
-
-### 7. "Once it is bought, it costs nothing to keep"
-
-Yearly property tax runs from 0.01% to 0.45% of the tax value in Bulgaria to an average of about 1.22% of the value in the largest city of each US state in 2024, with Detroit at 3.02%. In Japan the 1.4% is charged on an assessed value that is usually well below the market value. The full list is in [what a home abroad costs every year](https://realhunt.co/guide/buying/first-year-costs).
-
-Sources: [RealHunt country file: United States](https://realhunt.co/costs/united-states) · [RealHunt country file: Bulgaria](https://realhunt.co/costs/bulgaria) · [RealHunt country file: Japan](https://realhunt.co/costs/japan)
+Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/retenciones-irnr-sin-establecimiento-permanente/retencion-adquirente-inmueble.html) · [Boletín Oficial del Estado](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214) · [RealHunt country file: United States](https://realhunt.co/costs/united-states)
 
 ### Read next
 
-- [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
-- [Buying-cost calculator by country](https://realhunt.co/buying-costs)
-- [How homes are chosen and scored](https://realhunt.co/method)
+- [Tax residency and the 183-day rule: how four countries really count](https://realhunt.co/guide/buying/tax-residency-183-days)
+- [For Americans: what to report to the IRS when you own a home or an account abroad](https://realhunt.co/guide/buying/americans-buying-abroad)
+- [Renting out your home when you are not there: licence and tax, country by country](https://realhunt.co/guide/buying/renting-out-your-home)
+
+### Country by country
+
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- United Kingdom: [how to buy, step by step](https://realhunt.co/guide/united-kingdom) · [costs, taxes and sources](https://realhunt.co/costs/united-kingdom) · [cost calculator](https://realhunt.co/buying-costs/united-kingdom) · [8 homes](https://realhunt.co/homes/united-kingdom)
+- United States: [how to buy, step by step](https://realhunt.co/guide/united-states) · [costs, taxes and sources](https://realhunt.co/costs/united-states) · [cost calculator](https://realhunt.co/buying-costs/united-states) · [66 homes](https://realhunt.co/homes/united-states)
 
 ### Sources
 
-- Bundesministerium der Justiz: Civil Code (BGB), section 311b[https://www.gesetze-im-internet.de/bgb/__311b.html](https://www.gesetze-im-internet.de/bgb/__311b.html) · read on 14 November 2026
-- Fastighetsmäklarinspektionen: Bidding (budgivning)[https://fmi.se/vad-galler-vid-formedling/budgivning/](https://fmi.se/vad-galler-vid-formedling/budgivning/) · read on 14 November 2026
-- Rijksoverheid: How long can I reconsider after buying a home?[https://www.rijksoverheid.nl/onderwerpen/huis-kopen/vraag-en-antwoord/hoeveel-bedenktijd-heb-ik-na-het-kopen-van-een-woning](https://www.rijksoverheid.nl/onderwerpen/huis-kopen/vraag-en-antwoord/hoeveel-bedenktijd-heb-ik-na-het-kopen-van-een-woning) · read on 14 November 2026
-- RealHunt: [who can buy where, by nationality](https://realhunt.co/can-i-buy)Our own file, compiled from public government sources.
-- RealHunt: country file for Germany[Costs, taxes and the sources behind them](https://realhunt.co/costs/germany)
-- RealHunt: country file for Netherlands[Costs, taxes and the sources behind them](https://realhunt.co/costs/netherlands)
+- Agencia Tributaria: Non-residents: kinds of income from property[https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles.html](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles.html) · read on 14 November 2026
+- GOV.UK: Tax on foreign income[https://www.gov.uk/tax-foreign-income](https://www.gov.uk/tax-foreign-income) · read on 14 November 2026
+- GOV.UK: Tax on foreign income: if you are taxed twice[https://www.gov.uk/tax-foreign-income/taxed-twice](https://www.gov.uk/tax-foreign-income/taxed-twice) · read on 14 November 2026
+- Internal Revenue Service: U.S. citizens and resident aliens abroad[https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) · read on 14 November 2026
+- Agencia Tributaria: When a person is tax resident in Spain[https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html](https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html) · read on 14 November 2026
+- Agencia Tributaria: Non-residents: withholding by the buyer of a property[https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/retenciones-irnr-sin-establecimiento-permanente/retencion-adquirente-inmueble.html](https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/retenciones-irnr-sin-establecimiento-permanente/retencion-adquirente-inmueble.html) · read on 14 November 2026
+- Boletín Oficial del Estado: Local Treasuries Act, consolidated text (articles 72 and 104)[https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214) · read on 14 November 2026
+- RealHunt: country file for Spain[Costs, taxes and the sources behind them](https://realhunt.co/costs/spain)
+- RealHunt: country file for France[Costs, taxes and the sources behind them](https://realhunt.co/costs/france)
+- RealHunt: country file for Greece[Costs, taxes and the sources behind them](https://realhunt.co/costs/greece)
 - RealHunt: country file for United States[Costs, taxes and the sources behind them](https://realhunt.co/costs/united-states)
-- RealHunt: country file for Bulgaria[Costs, taxes and the sources behind them](https://realhunt.co/costs/bulgaria)
-- RealHunt: country file for Japan[Costs, taxes and the sources behind them](https://realhunt.co/costs/japan)
 
 Written and checked against its sources by the RealHunt team. Laws change and every purchase is different: before you sign or pay, ask a lawyer or a notary in the country. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · Found a mistake? carlos@equinoxinvestmentgroup.com
 
@@ -17846,8 +17827,8 @@ List last changed 30 October 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€65,000Sunny three-bedroom flat with sea and mountain views in CariñoCariño, A Coruña92 m² · 3 bed · €707/m² · 48 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-carino-65k-186545953)
-- [Cheapest€61,9902-bedroom flat with patio in ManresaManresa, Barcelona55 m² · 2 bed · €1,127/m² · 61 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-manresa-61k-18808)
+- [Best score€65,000Sunny three-bedroom flat with sea and mountain viewsCariño, A Coruña92 m² · 3 bed · €707/m² · 48 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-carino-65k-186545953)
+- [Cheapest€61,9902-bedroom flat with patioManresa, Barcelona55 m² · 2 bed · €1,127/m² · 61 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-manresa-61k-18808)
 - [Most space for the money€88,0002-bedroom flat in MazaricosMazaricos, A Coruña109 m² · 2 bed · €807/m² · 61 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-mazaricos-88k-64288)
 
 RealHunt lists 25 apartments for sale in Spain under €100,000 today, priced from €61,990 to €99,900. The cheapest costs €61,990: [2-bedroom flat with patio in Manresa](https://realhunt.co/deal/es-manresa-61k-18808), in Manresa (55 m², 2 bedrooms). The median price is €91,000 (€1,574/m²), against €125,000 (€1,225/m²) for the 170 homes we list in Spain.
@@ -17876,31 +17857,31 @@ Top score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/spain/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Spain&price=100000)
 
-- [Score 91€65,000Sunny three-bedroom flat with sea and mountain views in CariñoCariño, A Coruña92 m² · 3 bed · €707/m² · 48 days on RealHuntCommunity fee not statedA roomy 92 m² furnished flat in the middle of Cariño, about 180 m from the beach and promenade: a hallway with a built-in wardrobe, a large…](https://realhunt.co/deal/es-carino-65k-186545953)
+- [Score 91€65,000Sunny three-bedroom flat with sea and mountain viewsCariño, A Coruña92 m² · 3 bed · €707/m² · 48 days on RealHuntCommunity fee not statedA roomy 92 m² furnished flat in the middle of Cariño, about 180 m from the beach and promenade: a hallway with a built-in wardrobe, a large…](https://realhunt.co/deal/es-carino-65k-186545953)
 - [Score 90€68,500Bright top-floor flat with a sea-view balcony in Corme Porto, Costa da MorteCorme Porto, A Coruña80 m² · 3 bed · €856/m² · 48 days on RealHuntCommunity fee not statedA well-kept three-bedroom flat in the centre of Corme, one of the prettiest fishing villages on the Costa da Morte: a separate kitchen, a pantry…](https://realhunt.co/deal/es-ponteceso-corme-68k-189908571)
 - [Score 87€88,0002-bedroom flat in MazaricosMazaricos, A Coruña109 m² · 2 bed · €807/m² · 61 days on RealHuntCommunity fee not stated€88,000 for 109 m² and 2 bedrooms in Mazaricos (A Coruña), about €807/m².](https://realhunt.co/deal/es-mazaricos-88k-64288)
-- [Score 87€79,9002-bedroom apartment with sea views in CartagenaCartagena, Murcia56 m² · 2 bed · €1,427/m² · 61 days on RealHuntCommunity fee not stated€79,900 for 56 m² and 2 bedrooms in Cartagena (Murcia), about €1,427/m².](https://realhunt.co/deal/es-cartagena-79k-19964)
-- [Score 85€91,0001-bedroom top-floor flat with pool in AlbuñolAlbuñol, Granada75 m² · 1 bed · €1,213/m² · 61 days on RealHuntCommunity fee not stated€91,000 for 75 m² and 1 bedroom in Albuñol (Granada), about €1,213/m².](https://realhunt.co/deal/es-albunol-91k-41469)
-- [Score 85€88,0002-bedroom flat with patio in CartagenaCartagena, Murcia60 m² · 2 bed · €1,467/m² · 61 days on RealHuntCommunity fee not stated€88,000 for 60 m² and 2 bedrooms in Cartagena (Murcia), about €1,467/m².](https://realhunt.co/deal/es-cartagena-88k-38250)
-- [Score 85€91,0001-bedroom flat with pool in Sant Jaume d'EnvejaSant Jaume d'Enveja, Tarragona68 m² · 1 bed · €1,338/m² · 61 days on RealHuntCommunity fee not stated€91,000 for 68 m² and 1 bedroom in Sant Jaume d'Enveja (Tarragona), about €1,338/m².](https://realhunt.co/deal/es-sant-jaume-d-enveja-91k-15282)
+- [Score 87€79,9002-bedroom apartment with sea viewsCartagena, Murcia56 m² · 2 bed · €1,427/m² · 61 days on RealHuntCommunity fee not stated€79,900 for 56 m² and 2 bedrooms in Cartagena (Murcia), about €1,427/m².](https://realhunt.co/deal/es-cartagena-79k-19964)
+- [Score 85€91,0001-bedroom top-floor flat with poolAlbuñol, Granada75 m² · 1 bed · €1,213/m² · 61 days on RealHuntCommunity fee not stated€91,000 for 75 m² and 1 bedroom in Albuñol (Granada), about €1,213/m².](https://realhunt.co/deal/es-albunol-91k-41469)
+- [Score 85€88,0002-bedroom flat with patioCartagena, Murcia60 m² · 2 bed · €1,467/m² · 61 days on RealHuntCommunity fee not stated€88,000 for 60 m² and 2 bedrooms in Cartagena (Murcia), about €1,467/m².](https://realhunt.co/deal/es-cartagena-88k-38250)
+- [Score 85€91,0001-bedroom flat with poolSant Jaume d'Enveja, Tarragona68 m² · 1 bed · €1,338/m² · 61 days on RealHuntCommunity fee not stated€91,000 for 68 m² and 1 bedroom in Sant Jaume d'Enveja (Tarragona), about €1,338/m².](https://realhunt.co/deal/es-sant-jaume-d-enveja-91k-15282)
 - [Score 85€98,0002-bedroom flat in El EjidoEl Ejido, Almería79 m² · 2 bed · €1,241/m² · 61 days on RealHuntCommunity fee not stated€98,000 for 79 m² and 2 bedrooms in El Ejido (Almería), about €1,241/m².](https://realhunt.co/deal/es-el-ejido-98k-28806)
-- [Score 84€94,9001-bedroom apartment with pool in TorreviejaTorrevieja, Alicante45 m² · 1 bed · €2,109/m² · 61 days on RealHuntCommunity fee not stated€94,900 for 45 m² and 1 bedroom in Torrevieja (Alicante), about €2,109/m².](https://realhunt.co/deal/es-torrevieja-94k-95673)
-- [Score 84€97,0001-bedroom flat with terrace in TorreviejaTorrevieja, Alicante52 m² · 1 bed · €1,865/m² · 61 days on RealHuntCommunity fee not stated€97,000 for 52 m² and 1 bedroom in Torrevieja (Alicante), about €1,865/m².](https://realhunt.co/deal/es-torrevieja-97k-10226)
-- [Score 84€82,9001-bedroom apartment with sea views in VícarVícar, Almería47 m² · 1 bed · €1,764/m² · 61 days on RealHuntCommunity fee not stated€82,900 for 47 m² and 1 bedroom in Vícar (Almería), about €1,764/m².](https://realhunt.co/deal/es-vicar-82k-27426)
-- [Score 84€99,9002-bedroom flat with garden in MurciaMurcia64 m² · 2 bed · €1,561/m² · 61 days on RealHuntCommunity fee not stated€99,900 for 64 m² and 2 bedrooms in Murcia (Murcia), about €1,561/m².](https://realhunt.co/deal/es-murcia-99k-61734)
-- [Score 84€80,0001-bedroom flat with patio in MurciaMurcia45 m² · 1 bed · €1,778/m² · 61 days on RealHuntCommunity fee not stated€80,000 for 45 m² and 1 bedroom in Murcia (Murcia), about €1,778/m².](https://realhunt.co/deal/es-murcia-80k-47450)
-- [Score 84€97,0002-bedroom apartment with garden in MurciaMurcia60 m² · 2 bed · €1,617/m² · 61 days on RealHuntCommunity fee not stated€97,000 for 60 m² and 2 bedrooms in Murcia (Murcia), about €1,617/m².](https://realhunt.co/deal/es-murcia-97k-60666)
-- [Score 83€97,9002-bedroom apartment with terrace in AmpostaAmposta, Tarragona62 m² · 2 bed · €1,579/m² · 61 days on RealHuntCommunity fee not stated€97,900 for 62 m² and 2 bedrooms in Amposta (Tarragona), about €1,579/m².](https://realhunt.co/deal/es-amposta-97k-10966)
-- [Score 83€99,9001-bedroom apartment with pool in TorreviejaTorrevieja, Alicante47 m² · 1 bed · €2,126/m² · 61 days on RealHuntCommunity fee not stated€99,900 for 47 m² and 1 bedroom in Torrevieja (Alicante), about €2,126/m².](https://realhunt.co/deal/es-torrevieja-99k-86111)
-- [Score 83€99,0001-bedroom apartment with pool in CatralCatral, Alicante57 m² · 1 bed · €1,737/m² · 61 days on RealHuntCommunity fee not stated€99,000 for 57 m² and 1 bedroom in Catral (Alicante), about €1,737/m².](https://realhunt.co/deal/es-catral-99k-61991)
-- [Score 82€96,0002-bedroom ground-floor flat with garden and mountain views in AnnaAnna, Valencia61 m² · 2 bed · €1,574/m² · 61 days on RealHuntCommunity fee not stated€96,000 for 61 m² and 2 bedrooms in Anna (Valencia), about €1,574/m².](https://realhunt.co/deal/es-anna-96k-34774)
-- [Score 82€97,000Flat with sea views in RosesRoses, Girona47 m² · €2,064/m² · 61 days on RealHuntCommunity fee not stated€97,000 for 47 m² in Roses (Girona), about €2,064/m².](https://realhunt.co/deal/es-roses-97k-57061)
-- [Score 82€98,0002-bedroom apartment with mountain views in GarruchaGarrucha, Almería59 m² · 2 bed · €1,661/m² · 61 days on RealHuntCommunity fee not stated€98,000 for 59 m² and 2 bedrooms in Garrucha (Almería), about €1,661/m².](https://realhunt.co/deal/es-garrucha-98k-95417)
-- [Score 82€85,0001-bedroom apartment in MurciaMurcia46 m² · 1 bed · €1,848/m² · 61 days on RealHuntCommunity fee not stated€85,000 for 46 m² and 1 bedroom in Murcia (Murcia), about €1,848/m².](https://realhunt.co/deal/es-murcia-85k-23435)
+- [Score 84€94,9001-bedroom apartment with poolTorrevieja, Alicante45 m² · 1 bed · €2,109/m² · 61 days on RealHuntCommunity fee not stated€94,900 for 45 m² and 1 bedroom in Torrevieja (Alicante), about €2,109/m².](https://realhunt.co/deal/es-torrevieja-94k-95673)
+- [Score 84€97,0001-bedroom flat with terraceTorrevieja, Alicante52 m² · 1 bed · €1,865/m² · 61 days on RealHuntCommunity fee not stated€97,000 for 52 m² and 1 bedroom in Torrevieja (Alicante), about €1,865/m².](https://realhunt.co/deal/es-torrevieja-97k-10226)
+- [Score 84€82,9001-bedroom apartment with sea viewsVícar, Almería47 m² · 1 bed · €1,764/m² · 61 days on RealHuntCommunity fee not stated€82,900 for 47 m² and 1 bedroom in Vícar (Almería), about €1,764/m².](https://realhunt.co/deal/es-vicar-82k-27426)
+- [Score 84€99,9002-bedroom flat with gardenMurcia64 m² · 2 bed · €1,561/m² · 61 days on RealHuntCommunity fee not stated€99,900 for 64 m² and 2 bedrooms in Murcia (Murcia), about €1,561/m².](https://realhunt.co/deal/es-murcia-99k-61734)
+- [Score 84€80,0001-bedroom flat with patioMurcia45 m² · 1 bed · €1,778/m² · 61 days on RealHuntCommunity fee not stated€80,000 for 45 m² and 1 bedroom in Murcia (Murcia), about €1,778/m².](https://realhunt.co/deal/es-murcia-80k-47450)
+- [Score 84€97,0002-bedroom apartment with gardenMurcia60 m² · 2 bed · €1,617/m² · 61 days on RealHuntCommunity fee not stated€97,000 for 60 m² and 2 bedrooms in Murcia (Murcia), about €1,617/m².](https://realhunt.co/deal/es-murcia-97k-60666)
+- [Score 83€97,9002-bedroom apartment with terraceAmposta, Tarragona62 m² · 2 bed · €1,579/m² · 61 days on RealHuntCommunity fee not stated€97,900 for 62 m² and 2 bedrooms in Amposta (Tarragona), about €1,579/m².](https://realhunt.co/deal/es-amposta-97k-10966)
+- [Score 83€99,9001-bedroom apartment with poolTorrevieja, Alicante47 m² · 1 bed · €2,126/m² · 61 days on RealHuntCommunity fee not stated€99,900 for 47 m² and 1 bedroom in Torrevieja (Alicante), about €2,126/m².](https://realhunt.co/deal/es-torrevieja-99k-86111)
+- [Score 83€99,0001-bedroom apartment with poolCatral, Alicante57 m² · 1 bed · €1,737/m² · 61 days on RealHuntCommunity fee not stated€99,000 for 57 m² and 1 bedroom in Catral (Alicante), about €1,737/m².](https://realhunt.co/deal/es-catral-99k-61991)
+- [Score 82€96,0002-bedroom ground-floor flat with garden and mountain viewsAnna, Valencia61 m² · 2 bed · €1,574/m² · 61 days on RealHuntCommunity fee not stated€96,000 for 61 m² and 2 bedrooms in Anna (Valencia), about €1,574/m².](https://realhunt.co/deal/es-anna-96k-34774)
+- [Score 82€97,000Flat with sea viewsRoses, Girona47 m² · €2,064/m² · 61 days on RealHuntCommunity fee not stated€97,000 for 47 m² in Roses (Girona), about €2,064/m².](https://realhunt.co/deal/es-roses-97k-57061)
+- [Score 82€98,0002-bedroom apartment with mountain viewsGarrucha, Almería59 m² · 2 bed · €1,661/m² · 61 days on RealHuntCommunity fee not stated€98,000 for 59 m² and 2 bedrooms in Garrucha (Almería), about €1,661/m².](https://realhunt.co/deal/es-garrucha-98k-95417)
+- [Score 82€85,0001-bedroom apartmentMurcia46 m² · 1 bed · €1,848/m² · 61 days on RealHuntCommunity fee not stated€85,000 for 46 m² and 1 bedroom in Murcia (Murcia), about €1,848/m².](https://realhunt.co/deal/es-murcia-85k-23435)
 - [Score 81€99,000Studio with communal pool 950 m from La Mata beach, TorreviejaTorreblanca, Alicante29 m² · €3,414/m² · 32 days on RealHuntCommunity fee not statedA bright 29 m² studio in the Torresol 2 gated complex, with an enclosed balcony, fitted kitchen and appliances, communal pool and gardens.](https://realhunt.co/deal/es-torrevieja-torresol-studio-pool-99k)
-- [Score 81€61,9902-bedroom flat with patio in ManresaManresa, Barcelona55 m² · 2 bed · €1,127/m² · 61 days on RealHuntCommunity fee not stated€61,990 for 55 m² and 2 bedrooms in Manresa (Barcelona), about €1,127/m².](https://realhunt.co/deal/es-manresa-61k-18808)
-- [Score 81€85,0003-bedroom flat with mountain views in ReinosaReinosa, Cantabria80 m² · 3 bed · €1,063/m² · 61 days on RealHuntCommunity fee not stated€85,000 for 80 m² and 3 bedrooms in Reinosa (Cantabria), about €1,062/m².](https://realhunt.co/deal/es-reinosa-85k-84223)
-- [Score 81€65,0002-bedroom flat with terrace in BejísBejís, Castellón69 m² · 2 bed · €942/m² · 61 days on RealHuntCommunity fee not stated€65,000 for 69 m² and 2 bedrooms in Bejís (Castellón), about €942/m².](https://realhunt.co/deal/es-bejis-65k-97644)
+- [Score 81€61,9902-bedroom flat with patioManresa, Barcelona55 m² · 2 bed · €1,127/m² · 61 days on RealHuntCommunity fee not stated€61,990 for 55 m² and 2 bedrooms in Manresa (Barcelona), about €1,127/m².](https://realhunt.co/deal/es-manresa-61k-18808)
+- [Score 81€85,0003-bedroom flat with mountain viewsReinosa, Cantabria80 m² · 3 bed · €1,063/m² · 61 days on RealHuntCommunity fee not stated€85,000 for 80 m² and 3 bedrooms in Reinosa (Cantabria), about €1,062/m².](https://realhunt.co/deal/es-reinosa-85k-84223)
+- [Score 81€65,0002-bedroom flat with terraceBejís, Castellón69 m² · 2 bed · €942/m² · 61 days on RealHuntCommunity fee not stated€65,000 for 69 m² and 2 bedrooms in Bejís (Castellón), about €942/m².](https://realhunt.co/deal/es-bejis-65k-97644)
 
 ### Compare the 25 homes, cheapest first
 
@@ -18065,7 +18046,7 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 92€59,000Two-apartment house with river swimming spots and geothermal heatTegsnäset, Västerbotten156 m² · 4 bed · €378/m² · 69 days on RealHuntCommunity fee not statedA flexible 156 m² house that can be one generous home or keep its current setup of two separate 3-room living areas, one per floor.](https://realhunt.co/deal/Dc-RMNwIPpv)
 - [Score 90€67,200Through-flat with three bedrooms and a sunny balcony in MalmöApelgården, Malmö84 m² · 3 bed · €800/m² · 48 days on RealHuntCommunity fee not statedAn 84 m² through-flat on the 6th floor with a lift and open views over the area: a spacious living and dining room, three good bedrooms, a fresh…](https://realhunt.co/deal/se-malmo-rosengard-67k-1678590)
 - [Score 86€98,100Bright 1929 flat with three bedrooms near the centre of LandskronaLandskrona, Skåne110 m² · 3 bed · €892/m² · 48 days on RealHuntCommunity fee not statedA 110 m² second-floor flat from 1929 a stone's throw from the centre of Landskrona: a large hall, three proper bedrooms, a big living room with a…](https://realhunt.co/deal/se-landskrona-98k-1673127)
-- [Score 85€98,100Stylish three-bedroom flat with a 2023 kitchen in central EslövCentral Eslöv, Skåne90 m² · 3 bed · €1,090/m² · 48 days on RealHuntCommunity fee not statedA 90.5 m² ground-floor through-flat in the middle of Eslöv: a bright hall, a large living room, three bedrooms (one opening onto a balcony over a…](https://realhunt.co/deal/se-eslov-98k-1701202)
+- [Score 85€98,100Stylish three-bedroom flat with a 2023 kitchenCentral Eslöv, Skåne90 m² · 3 bed · €1,090/m² · 48 days on RealHuntCommunity fee not statedA 90.5 m² ground-floor through-flat in the middle of Eslöv: a bright hall, a large living room, three bedrooms (one opening onto a balcony over a…](https://realhunt.co/deal/se-eslov-98k-1701202)
 
 ### Compare the 4 homes, cheapest first
 

@@ -11,7 +11,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva95.509 €Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [Mejor notaNueva95.509 €Casa adosada de 2 dormitorios con patio cubiertoBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
 - [La más barataNueva95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
 - [Más metros por el dineroNueva95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 
@@ -49,7 +49,7 @@ Datos del 1 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=United+Kingdom)
 
-- [Nota 86Nueva95.509 €Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County DurhamBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 3 días en RealHuntEsta casa familiar adosada en Bishop Auckland se pone a la venta sin cadena de venta posterior.](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [Nota 86Nueva95.509 €Casa adosada de 2 dormitorios con patio cubiertoBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 3 días en RealHuntEsta casa familiar adosada en Bishop Auckland se pone a la venta sin cadena de venta posterior.](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
 - [Nota 86Nueva95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 3 días en RealHuntEsta casa adosada moderna está en buen estado y se ofrece sin cadena de compra.](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 - [Nota 86Nueva95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 3 días en RealHuntSe trata de una casa adosada de dos dormitorios en Wingate, Condado de Durham.](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
 - [Nota 83Nueva161.000 €Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, FermanaghEnniskillen, Irlanda del Norte107 m² · 3 dorm. · 1.505 €/m² · 11 días en RealHuntSe pide £140.000 (unos €161.000).](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)

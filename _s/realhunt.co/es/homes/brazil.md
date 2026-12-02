@@ -36,7 +36,7 @@ Datos del 1 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Brazil)
 
 - [Nota 94Nueva100.733 €Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São PauloItatiba, São Paulo State290 m² · 2 dorm. · 347 €/m² · 3 días en RealHuntCasa de campo de una sola planta en Itatiba, estado de São Paulo.](https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k)
-- [Nota 92Nueva120.858 €Casa rural de 2 dormitorios con piscina y jardín en Atibaia, São PauloAtibaia, São Paulo280 m² · 2 dorm. · 432 €/m² · 3 días en RealHuntEsta casa rural de una sola planta ofrece 280 m² construidos en una parcela de 981 m².](https://realhunt.co/es/deal/br-atibaia-rural-house-pool-garden-121k)
+- [Nota 92Nueva120.858 €Casa rural de 2 dormitorios con piscina y jardínAtibaia, São Paulo280 m² · 2 dorm. · 432 €/m² · 3 días en RealHuntEsta casa rural de una sola planta ofrece 280 m² construidos en una parcela de 981 m².](https://realhunt.co/es/deal/br-atibaia-rural-house-pool-garden-121k)
 - [Nota 88Nueva62.683 €Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de JaneiroCabo Frio, Rio de Janeiro160 m² · 4 dorm. · 392 €/m² · 3 días en RealHuntEsta casa en Cabo Frio, Río de Janeiro ofrece 160 m2 de superficie habitable sobre 1.722 sq ft de terreno.](https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
 
 ### Compara las 3 viviendas, de más barata a más cara

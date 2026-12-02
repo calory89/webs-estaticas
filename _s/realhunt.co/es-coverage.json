@@ -2,7 +2,7 @@
  "noindex_copies": 18,
  "written_by_hand": {
   "pages": 1381,
-  "words": 2392294,
+  "words": 2392059,
   "english": 106,
   "failed": [
    {
@@ -449,17 +449,17 @@
   "places": {
    "pages": 956,
    "twins": 955,
-   "words": 841346,
+   "words": 834043,
    "english": 4,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3409,
+   "words": 3432,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 84.34
+   "spanish_pct": 84.44
   },
   "content": {
    "pages": 593,
@@ -472,9 +472,9 @@
   "top": {
    "pages": 434,
    "twins": 0,
-   "words": 40881,
-   "english": 4626,
-   "spanish_pct": 88.68
+   "words": 40940,
+   "english": 4650,
+   "spanish_pct": 88.64
   }
  },
  "not_published": 470,
@@ -482,7 +482,7 @@
   {
    "url": "https://realhunt.co/homes/france/page/10",
    "english": 4,
-   "words": 2235,
+   "words": 2175,
    "hits": [
     "France",
     "France",
@@ -720,8 +720,8 @@
   },
   {
    "url": "https://realhunt.co/top",
-   "english": 138,
-   "words": 905,
+   "english": 151,
+   "words": 941,
    "hits": [
     "New",
     "ranked",
@@ -739,8 +739,8 @@
   },
   {
    "url": "https://realhunt.co/top/how-we-rank",
-   "english": 37,
-   "words": 136,
+   "english": 48,
+   "words": 159,
    "hits": [
     "Every",
     "scores",

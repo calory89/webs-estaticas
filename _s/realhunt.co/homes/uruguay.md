@@ -11,9 +11,9 @@ List last changed 28 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 3 days on RealHunt](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [Best scoreNew€93,4252-bedroom cabin and studio with garden near the beachPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 3 days on RealHunt](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
 - [CheapestNew€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 11 days on RealHunt](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
-- [Most space for the moneyNew€164,607House in good condition with wood stove and beach nearby in Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 3 days on RealHunt](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
+- [Most space for the moneyNew€164,607House in good condition with wood stove and beach nearbyCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 3 days on RealHunt](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
 
 RealHunt lists 6 houses for sale in Uruguay today, priced from €93,425 to €186,300. The cheapest costs €93,425: [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), in Piedras de Afilar (173 m², 2 bedrooms). The median price is €164,607 (€1,568/m²), against €110,000 (€1,000/m²) for the 1268 homes on RealHunt in 30 countries.
 
@@ -44,12 +44,12 @@ Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Uruguay)
 
-- [Score 92New€93,4252-bedroom cabin and studio with garden near the beach in Piedras de Afilar, CanelonesPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 3 days on RealHuntThis property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones.](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [Score 88New€164,607House in good condition with wood stove and beach nearby in Cerros de los Rochas, RochaCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 3 days on RealHuntThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
+- [Score 92New€93,4252-bedroom cabin and studio with garden near the beachPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 3 days on RealHuntThis property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones.](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [Score 88New€164,607House in good condition with wood stove and beach nearbyCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 3 days on RealHuntThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
 - [Score 85New€180,300Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa GrandePlaya Grande, Maldonado115 m² · 2 bed · €1,568/m² · 11 days on RealHuntAsking US$198,000 (about €180,300).](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
 - [Score 85New€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 11 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
-- [Score 82New€150,300Recently built three-bed house three blocks from the beach in La Paloma, RochaLa Paloma, Rocha90 m² · 3 bed · €1,670/m² · 11 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
-- [Score 82New€186,300Three-bedroom house with a barbecue patio near the rambla in Colonia del SacramentoColonia del Sacramento, Colonia113 m² · 3 bed · €1,649/m² · 13 days on RealHuntAsking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese…](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
+- [Score 82New€150,300Recently built three-bed house three blocks from the beachLa Paloma, Rocha90 m² · 3 bed · €1,670/m² · 11 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
+- [Score 82New€186,300Three-bedroom house with a barbecue patio near the ramblaColonia del Sacramento, Colonia113 m² · 3 bed · €1,649/m² · 13 days on RealHuntAsking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese…](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
 
 ### Compare the 6 homes, cheapest first
 

@@ -21,7 +21,7 @@
   "thin_under_150_words": 24,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 5847,
+  "with_lastmod": 5848,
   "redirects": 2753,
   "moved_stubs": 356
  },
@@ -139,7 +139,7 @@
    "pages": 442,
    "indexable": 442,
    "noindex": 0,
-   "median_words": 1926,
+   "median_words": 1916,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -148,7 +148,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 42,
+   "median_words": 67,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -364,7 +364,7 @@
    "pages": 442,
    "indexable": 442,
    "noindex": 0,
-   "median_words": 2239,
+   "median_words": 2209,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -373,7 +373,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 29,
+   "median_words": 52,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -508,7 +508,7 @@
    "pages": 47,
    "indexable": 30,
    "noindex": 17,
-   "median_words": 2340,
+   "median_words": 2334,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -517,7 +517,7 @@
    "pages": 480,
    "indexable": 480,
    "noindex": 0,
-   "median_words": 1892,
+   "median_words": 1873,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -787,7 +787,7 @@
    "pages": 38,
    "indexable": 37,
    "noindex": 1,
-   "median_words": 849,
+   "median_words": 843,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -814,7 +814,7 @@
    "pages": 47,
    "indexable": 30,
    "noindex": 17,
-   "median_words": 2055,
+   "median_words": 2049,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -823,7 +823,7 @@
    "pages": 481,
    "indexable": 481,
    "noindex": 0,
-   "median_words": 1634,
+   "median_words": 1619,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1211,17 +1211,17 @@
    "places": {
     "pages": 956,
     "twins": 955,
-    "words": 841346,
+    "words": 834043,
     "english": 4,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3409,
+    "words": 3432,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 84.34
+    "spanish_pct": 84.44
    },
    "content": {
     "pages": 593,
@@ -1234,9 +1234,9 @@
    "top": {
     "pages": 434,
     "twins": 0,
-    "words": 40881,
-    "english": 4626,
-    "spanish_pct": 88.68
+    "words": 40940,
+    "english": 4650,
+    "spanish_pct": 88.64
    }
   }
  },
@@ -1248,10 +1248,10 @@
    "titles_changed_since_last_build": 1,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 1884,
-   "no_text_without_javascript": 2,
-   "keyword_stuffing": 25,
+   "no_text_without_javascript": 1,
+   "keyword_stuffing": 17,
    "year_in_title": 2,
-   "near_identical_pages": 556,
+   "near_identical_pages": 554,
    "fixed_here": 12,
    "links_pointed_past_a_redirect": 12
   },
@@ -1301,35 +1301,26 @@
     "... 1844 more"
    ],
    "no_text_without_javascript": [
-    "/ecobeachcity (39 words)",
-    "/es/contact (29 words)"
+    "/ecobeachcity (39 words)"
    ],
    "keyword_stuffing": [
-    "/es/guide/questions: \"pasos para comprar\" 20 times, 17% of the words",
-    "/es/homes/denmark/page/3: \"jutlandia septentrional casa\" 13 times, 8% of the words",
-    "/es/homes/denmark/page/4: \"jutlandia septentrional casa\" 11 times, 7% of the words",
-    "/es/homes/denmark/page/5: \"jutlandia occidental casa\" 10 times, 6% of the words",
     "/es/homes/france/page/3: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/7: \"dormitorios con jardín\" 13 times, 9% of the words",
     "/es/homes/france/page/8: \"dormitorios con jardín\" 10 times, 7% of the words",
-    "/es/research/property-portals: \"anuncios originales están\" 30 times, 7% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 19 times, 9% of the words",
-    "/guide/questions/do-i-need-a-lawyer: \"realhunt country file\" 12 times, 13% of the words",
-    "/guide/questions: \"costs and sources\" 20 times, 17% of the words",
-    "/homes/denmark/page/2: \"bedroom house\" 25 times, 12% of the words",
-    "/homes/denmark/page/3: \"bedroom house\" 26 times, 13% of the words",
-    "/homes/denmark/page/4: \"bedroom house\" 28 times, 14% of the words",
-    "/homes/denmark/page/5: \"bedroom house\" 27 times, 13% of the words",
-    "/homes/denmark/page/6: \"bedroom house\" 29 times, 15% of the words",
-    "/homes/denmark/page/7: \"bedroom house\" 18 times, 9% of the words",
+    "/homes/denmark/page/2: \"bedroom house\" 25 times, 13% of the words",
+    "/homes/denmark/page/3: \"bedroom house\" 26 times, 14% of the words",
+    "/homes/denmark/page/4: \"bedroom house\" 28 times, 15% of the words",
+    "/homes/denmark/page/5: \"bedroom house\" 27 times, 14% of the words",
+    "/homes/denmark/page/6: \"bedroom house\" 29 times, 17% of the words",
+    "/homes/denmark/page/7: \"bedroom house\" 18 times, 10% of the words",
     "/homes/france/page/10: \"house with garden\" 10 times, 8% of the words",
-    "/homes/france/page/2: \"house with garden\" 11 times, 8% of the words",
-    "/homes/france/page/3: \"house with garden\" 13 times, 10% of the words",
+    "/homes/france/page/2: \"house with garden\" 11 times, 9% of the words",
+    "/homes/france/page/3: \"house with garden\" 13 times, 11% of the words",
     "/homes/france/page/7: \"house with garden\" 10 times, 8% of the words",
-    "/homes/france/page/8: \"house with garden\" 13 times, 10% of the words",
-    "/homes/france/page/9: \"house with garden\" 13 times, 10% of the words",
-    "/homes/spain/page/2: \"bedroom house\" 16 times, 9% of the words",
-    "/research/property-portals: \"median asking price\" 30 times, 8% of the words"
+    "/homes/france/page/8: \"house with garden\" 13 times, 11% of the words",
+    "/homes/france/page/9: \"house with garden\" 13 times, 11% of the words",
+    "/homes/spain/page/2: \"bedroom house\" 16 times, 9% of the words"
    ],
    "year_in_title": [
     "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
@@ -1376,7 +1367,7 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
-    "... 516 more"
+    "... 514 more"
    ]
   },
   "depth": {
@@ -1407,9 +1398,9 @@
     "home": {
      "path": "/",
      "html_kb": 10,
-     "html_raw_kb": 39.8,
+     "html_raw_kb": 40,
      "jsonld_kb": 5.8,
-     "blocking_css_kb": 24.2,
+     "blocking_css_kb": 24.6,
      "entry_js_kb": 81.6,
      "route_js_kb": 395.4,
      "requests_in_html": 16,
@@ -1421,9 +1412,9 @@
     "deal": {
      "path": "/deal/DZ-9LczExWp",
      "html_kb": 14.1,
-     "html_raw_kb": 45.4,
+     "html_raw_kb": 45.3,
      "jsonld_kb": 4.5,
-     "blocking_css_kb": 24.2,
+     "blocking_css_kb": 24.6,
      "entry_js_kb": 81.6,
      "route_js_kb": 395.4,
      "requests_in_html": 15,
@@ -1435,9 +1426,9 @@
     "country": {
      "path": "/homes/spain",
      "html_kb": 27.8,
-     "html_raw_kb": 134,
+     "html_raw_kb": 133.8,
      "jsonld_kb": 8.2,
-     "blocking_css_kb": 24.2,
+     "blocking_css_kb": 24.6,
      "entry_js_kb": 81.6,
      "route_js_kb": 395.4,
      "requests_in_html": 17,
@@ -1449,9 +1440,9 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 18.7,
-     "html_raw_kb": 80.5,
+     "html_raw_kb": 80.4,
      "jsonld_kb": 4.6,
-     "blocking_css_kb": 24.2,
+     "blocking_css_kb": 24.6,
      "entry_js_kb": 81.6,
      "route_js_kb": 395.4,
      "requests_in_html": 17,
@@ -1463,9 +1454,9 @@
     "map": {
      "path": "/map",
      "html_kb": 6.9,
-     "html_raw_kb": 21,
+     "html_raw_kb": 21.2,
      "jsonld_kb": 1.4,
-     "blocking_css_kb": 24.2,
+     "blocking_css_kb": 24.6,
      "entry_js_kb": 81.6,
      "route_js_kb": 448.9,
      "requests_in_html": 17,
@@ -1483,50 +1474,50 @@
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 223.8
+       "kb": 223.9
       },
       {
        "path": "/sitemap/homes",
-       "kb": 207.3
+       "kb": 207.4
       },
       {
        "path": "/es/rentals/copenhagen",
-       "kb": 128.4
+       "kb": 129.1
       },
       {
        "path": "/rentals/copenhagen",
-       "kb": 127.5
+       "kb": 128.2
       },
       {
        "path": "/es/research/country-facts",
-       "kb": 107
+       "kb": 107.2
       }
      ]
     },
     "listing": {
      "limit_kb": 100,
      "pages": 2299,
-     "over": 585,
+     "over": 583,
      "biggest": [
       {
        "path": "/es/homes/france/4-bedroom/under-150000",
-       "kb": 151.1
-      },
-      {
-       "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 150.8
-      },
-      {
-       "path": "/es/homes/france/under-100000",
        "kb": 150.4
       },
       {
+       "path": "/es/cheap-houses/under-100000-dollars-in-france",
+       "kb": 150.3
+      },
+      {
+       "path": "/es/homes/france/under-100000",
+       "kb": 149.8
+      },
+      {
        "path": "/es/cheap-houses/new-this-month-in-italy",
-       "kb": 150.1
+       "kb": 149.7
       },
       {
        "path": "/es/homes/united-states",
-       "kb": 149.4
+       "kb": 149.1
       }
      ]
     },
@@ -1575,11 +1566,11 @@
        "kb": 55.5
       },
       {
-       "path": "/es/deal/us-aventura-18011-705-275k",
-       "kb": 55.3
+       "path": "/es/deal/us-aventura-20335-2302-265k",
+       "kb": 55.4
       },
       {
-       "path": "/es/deal/us-aventura-20301-523-299k",
+       "path": "/es/deal/us-aventura-18011-705-275k",
        "kb": 55.3
       }
      ]
