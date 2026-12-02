@@ -927298,6 +927298,1212 @@
    "verified_score": 0,
    "stage": "under construction",
    "found_by": "p50-godrej-site"
+  },
+  {
+   "slug": "purva-blubelle-bengaluru",
+   "name": "Purva Blubelle",
+   "developer": "Puravankara",
+   "area": "Rajajinagar, Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.puravankara.com/residential/bengaluru/purva-blubelle",
+   "docs_url": "https://www.puravankara.com/residential/bengaluru/purva-blubelle",
+   "permit_number": "PRM/KA/RERA/1251/310/PR/290323/005829",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations",
+    "starting price"
+   ],
+   "note": "Purva Blubelle by Puravankara in Rajajinagar, Bengaluru: 3 BHK apartments, prices from INR 2.30 Cr; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/310/PR/290323/005829 and possession by 30 Jun 2028 (ongoing, 3.85 acres) (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": 23000000,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2028-Q2",
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/310/PR/290323/005829",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/310/PR/290323/005829",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Puravankara Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.puravankara.com/residential/bengaluru/purva-blubelle"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/310/PR/290323/005829 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.puravankara.com/residential/bengaluru/purva-blubelle"
+    },
+    {
+     "claim": "Possession 2028-06-30 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.puravankara.com/residential/bengaluru/purva-blubelle"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Puravankara Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2028-06-30",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "3 BHK apartments"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": 23000000,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "purva-meraki-bengaluru",
+   "name": "Purva Meraki",
+   "developer": "Puravankara",
+   "area": "HSR Layout, Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.puravankara.com/residential/bengaluru/purva-meraki",
+   "docs_url": "https://www.puravankara.com/residential/bengaluru/purva-meraki",
+   "permit_number": "PRM/KA/RERA/1251/310/PR/071022/005307",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations",
+    "starting price"
+   ],
+   "note": "Purva Meraki by Puravankara in HSR Layout, Bengaluru: 3 & 4 BHK apartments, prices from INR 3.90 Cr; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/310/PR/071022/005307 and possession by 31 Oct 2027 (ongoing, 1 acre) (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": 39000000,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2027-Q4",
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/310/PR/071022/005307",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/310/PR/071022/005307",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Puravankara Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.puravankara.com/residential/bengaluru/purva-meraki"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/310/PR/071022/005307 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.puravankara.com/residential/bengaluru/purva-meraki"
+    },
+    {
+     "claim": "Possession 2027-10-31 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.puravankara.com/residential/bengaluru/purva-meraki"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Puravankara Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2027-10-31",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "3 & 4 BHK apartments"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": 39000000,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "purva-orient-grand-bengaluru",
+   "name": "Purva Orient Grand",
+   "developer": "Puravankara",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.puravankara.com/residential/bengaluru/purva-orient-grand",
+   "docs_url": "https://www.puravankara.com/residential/bengaluru/purva-orient-grand",
+   "permit_number": "PRM/KA/RERA/1251/310/PR/210907/004299",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations",
+    "starting price"
+   ],
+   "note": "Purva Orient Grand by Puravankara in Bengaluru: 3 & 4 BHK apartments, prices from INR 9 Cr; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/310/PR/210907/004299 and possession by 30 Jun 2027 (ongoing, 1.15 acres) (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": 90000000,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2027-Q2",
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/310/PR/210907/004299",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/310/PR/210907/004299",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Puravankara Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.puravankara.com/residential/bengaluru/purva-orient-grand"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/310/PR/210907/004299 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.puravankara.com/residential/bengaluru/purva-orient-grand"
+    },
+    {
+     "claim": "Possession 2027-06-30 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.puravankara.com/residential/bengaluru/purva-orient-grand"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Puravankara Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2027-06-30",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "3 & 4 BHK apartments"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": 90000000,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "purva-windermere-chennai",
+   "name": "Purva Windermere",
+   "developer": "Puravankara",
+   "area": "Medavakkam, Chennai",
+   "country": "India",
+   "market": "Chennai",
+   "url": "https://www.puravankara.com/residential/chennai/purva-windermere",
+   "docs_url": "https://www.puravankara.com/residential/chennai/purva-windermere",
+   "permit_number": "TN/29/Building/0008/2023; TN/29/Building/0009/2023; TN/29/Building/0010/2023",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations",
+    "starting price"
+   ],
+   "note": "Purva Windermere by Puravankara in Medavakkam, Chennai: 1, 2 & 3 BHK apartments, prices from INR 51.49 Lakh; the developer's page states Tamil Nadu RERA registration TN/29/Building/0008/2023; TN/29/Building/0009/2023; TN/29/Building/0010/2023 and possession by 31 Dec 2026 (ongoing, 55 acres) (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": 5149000,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2026-Q4",
+    "permit_claim": true,
+    "permit_number": "TN/29/Building/0008/2023; TN/29/Building/0009/2023; TN/29/Building/0010/2023",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: TN/29/Building/0008/2023; TN/29/Building/0009/2023; TN/29/Building/0010/2023",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Puravankara Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.puravankara.com/residential/chennai/purva-windermere"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Tamil Nadu RERA registration: TN/29/Building/0008/2023; TN/29/Building/0009/2023; TN/29/Building/0010/2023 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.puravankara.com/residential/chennai/purva-windermere"
+    },
+    {
+     "claim": "Possession 2026-12-31 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.puravankara.com/residential/chennai/purva-windermere"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Puravankara Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2026-12-31",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "1, 2 & 3 BHK apartments"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": 5149000,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Tamil Nadu RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "purva-clermont-mumbai",
+   "name": "Purva Clermont",
+   "developer": "Puravankara",
+   "area": "Chembur, Mumbai",
+   "country": "India",
+   "market": "Mumbai",
+   "url": "https://www.puravankara.com/residential/mumbai/purva-clermont",
+   "docs_url": "https://www.puravankara.com/residential/mumbai/purva-clermont",
+   "permit_number": "P51800028571; P51800028427; P51800028428; P51800028494; P51800028492",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations",
+    "starting price"
+   ],
+   "note": "Purva Clermont by Puravankara in Chembur, Mumbai: 3 BHK apartments, prices from INR 4.55 Cr; the developer's page states Maharashtra Real Estate Regulatory Authority (MahaRERA) registration P51800028571; P51800028427; P51800028428; P51800028494; P51800028492 and possession by 30 Jun 2027 (ongoing, 2.25 acres) (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": 45500000,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2027-Q2",
+    "permit_claim": true,
+    "permit_number": "P51800028571; P51800028427; P51800028428; P51800028494; P51800028492",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: P51800028571; P51800028427; P51800028428; P51800028494; P51800028492",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Puravankara Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.puravankara.com/residential/mumbai/purva-clermont"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Maharashtra Real Estate Regulatory Authority (MahaRERA) registration: P51800028571; P51800028427; P51800028428; P51800028494; P51800028492 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.puravankara.com/residential/mumbai/purva-clermont"
+    },
+    {
+     "claim": "Possession 2027-06-30 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.puravankara.com/residential/mumbai/purva-clermont"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Puravankara Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2027-06-30",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "3 BHK apartments"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": 45500000,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Maharashtra Real Estate Regulatory Authority (MahaRERA)",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "purva-panorama-thane",
+   "name": "Purva Panorama",
+   "developer": "Puravankara",
+   "area": "Thane, Mumbai",
+   "country": "India",
+   "market": "Mumbai",
+   "url": "https://www.puravankara.com/residential/mumbai/purva-panorama",
+   "docs_url": "https://www.puravankara.com/residential/mumbai/purva-panorama",
+   "permit_number": "P51700079811",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations",
+    "starting price"
+   ],
+   "note": "Purva Panorama by Puravankara in Thane, Mumbai: 2 & 3 BHK apartments, prices from INR 1.64 Cr; the developer's page states Maharashtra Real Estate Regulatory Authority (MahaRERA) registration P51700079811 and possession by 31 Mar 2031 (new launch, 12.75 acres) (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": 16399999,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2031-Q1",
+    "permit_claim": true,
+    "permit_number": "P51700079811",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: P51700079811",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Puravankara Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.puravankara.com/residential/mumbai/purva-panorama"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Maharashtra Real Estate Regulatory Authority (MahaRERA) registration: P51700079811 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.puravankara.com/residential/mumbai/purva-panorama"
+    },
+    {
+     "claim": "Possession 2031-03-31 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.puravankara.com/residential/mumbai/purva-panorama"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Puravankara Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2031-03-31",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "2 & 3 BHK apartments"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": 16399999,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Maharashtra Real Estate Regulatory Authority (MahaRERA)",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "off-plan",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "mahindra-vista-mumbai",
+   "name": "Mahindra Vista",
+   "developer": "Mahindra Lifespaces",
+   "area": "Kandivali East, Mumbai",
+   "country": "India",
+   "market": "Mumbai",
+   "url": "https://www.mahindralifespaces.com/residential/mumbai-properties/mahindra-vista/",
+   "docs_url": "https://www.mahindralifespaces.com/residential/mumbai-properties/mahindra-vista/",
+   "permit_number": "P51800054671; P51800079147",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations"
+   ],
+   "note": "Mahindra Vista by Mahindra Lifespaces in Kandivali East, Mumbai: 2, 3 & 4 BHK (653 to 1,476 sq ft); the developer's page states Maharashtra Real Estate Regulatory Authority (MahaRERA) registration P51800054671; P51800079147 and Phase 1 due December 2029 and Phase 2 December 2030 per the developer (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2030-Q4",
+    "permit_claim": true,
+    "permit_number": "P51800054671; P51800079147",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: P51800054671; P51800079147",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Mahindra Lifespace Developers Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.mahindralifespaces.com/residential/mumbai-properties/mahindra-vista/"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Maharashtra Real Estate Regulatory Authority (MahaRERA) registration: P51800054671; P51800079147 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.mahindralifespaces.com/residential/mumbai-properties/mahindra-vista/"
+    },
+    {
+     "claim": "Possession 2030-12-31 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.mahindralifespaces.com/residential/mumbai-properties/mahindra-vista/"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Mahindra Lifespace Developers Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2030-12-31",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "2, 3 & 4 BHK (653 to 1,476 sq ft)"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Maharashtra Real Estate Regulatory Authority (MahaRERA)",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "mahindra-newhaven-bengaluru",
+   "name": "Mahindra NewHaven",
+   "developer": "Mahindra Lifespaces",
+   "area": "Hosur Road, Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-newhaven/",
+   "docs_url": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-newhaven/",
+   "permit_number": "PRM/KA/RERA/1251/310/PR/160425/007668",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations"
+   ],
+   "note": "Mahindra NewHaven by Mahindra Lifespaces in Hosur Road, Bengaluru: 3, 3.5 & 4 BHK (1,353 to 1,687 sq ft); the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/310/PR/160425/007668 and delivery December 2029 per the developer (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2029-Q4",
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/310/PR/160425/007668",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/310/PR/160425/007668",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Mahindra Lifespace Developers Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-newhaven/"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/310/PR/160425/007668 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-newhaven/"
+    },
+    {
+     "claim": "Possession 2029-12-31 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-newhaven/"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Mahindra Lifespace Developers Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2029-12-31",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "3, 3.5 & 4 BHK (1,353 to 1,687 sq ft)"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "mahindra-rivenza-pune",
+   "name": "Mahindra Rivenza",
+   "developer": "Mahindra Lifespaces",
+   "area": "Baner Annex, Pune",
+   "country": "India",
+   "market": "Pune",
+   "url": "https://www.mahindralifespaces.com/residential/pune-properties/mahindra-rivenza/",
+   "docs_url": "https://www.mahindralifespaces.com/residential/pune-properties/mahindra-rivenza/",
+   "permit_number": "PR1261012602102; PM1261012602103",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations"
+   ],
+   "note": "Mahindra Rivenza by Mahindra Lifespaces in Baner Annex, Pune: 2, 3 & 4 BHK homes; the developer's page states Maharashtra Real Estate Regulatory Authority (MahaRERA) registration PR1261012602102; PM1261012602103 and Phases 1 and 2 due 30 Dec 2031 per the developer (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2031-Q4",
+    "permit_claim": true,
+    "permit_number": "PR1261012602102; PM1261012602103",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PR1261012602102; PM1261012602103",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Mahindra Lifespace Developers Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.mahindralifespaces.com/residential/pune-properties/mahindra-rivenza/"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Maharashtra Real Estate Regulatory Authority (MahaRERA) registration: PR1261012602102; PM1261012602103 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.mahindralifespaces.com/residential/pune-properties/mahindra-rivenza/"
+    },
+    {
+     "claim": "Possession 2031-12-30 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.mahindralifespaces.com/residential/pune-properties/mahindra-rivenza/"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Mahindra Lifespace Developers Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2031-12-30",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "2, 3 & 4 BHK homes"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Maharashtra Real Estate Regulatory Authority (MahaRERA)",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "mahindra-blossom-bengaluru",
+   "name": "Mahindra Blossom",
+   "developer": "Mahindra Lifespaces",
+   "area": "Whitefield, Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-blossom/",
+   "docs_url": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-blossom/",
+   "permit_number": "PRM/KA/RERA/1251/446/PR/260615/008348",
+   "docs_listed": [
+    "RERA registration number",
+    "possession date",
+    "unit configurations"
+   ],
+   "note": "Mahindra Blossom by Mahindra Lifespaces in Whitefield, Bengaluru: 3.5 & 4 BHK (1,515 to 1,689 sq ft); the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/446/PR/260615/008348 and possession 31 Oct 2030 per the developer (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": "2030-Q4",
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/446/PR/260615/008348",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": null
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/446/PR/260615/008348",
+    "escrow": "Not stated on the page",
+    "progress": "No dated progress figure on the page",
+    "plans": "No plans read",
+    "record": "Mahindra Lifespace Developers Limited is listed on Indian stock exchanges (NSE, BSE)",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-blossom/"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/446/PR/260615/008348 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-blossom/"
+    },
+    {
+     "claim": "Possession 2030-10-31 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "none",
+     "source": "https://www.mahindralifespaces.com/residential/bangalore-properties/mahindra-blossom/"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": null,
+    "developer_company": "Mahindra Lifespace Developers Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": "2030-10-31",
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [
+     "3.5 & 4 BHK (1,515 to 1,689 sq ft)"
+    ],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": null,
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
   }
  ]
 }
