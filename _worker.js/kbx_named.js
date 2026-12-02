@@ -43,7 +43,7 @@ import { dldKf, wbLine, wayback as wbData, setLive as aliasLive } from './kbx_n3
 import { TB } from './kbx_strings.js';
 const ORIGIN = 'https://kolaboro.com';
 const RESERVED = new Set(['benchmark', 'reply', 'self-check', 'templates', 'index', 'index.html']);
-const CACHE_V = 'named-v161';   // v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
+const CACHE_V = 'named-v162';   // v162: review titles (p50); v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
 export const OPINION_RX = /\b(scam\w*|fraud\w*|ponzi|swindl\w*|rip-?off|avoid\w*|beware|dodgy|shady|crook\w*|estafa\w*|fraude\w*|timo|timador\w*|betrug\w*|betrüg\w*|abzocke\w*|arnaque\w*|escroquer\w*|escroc\w*|oplichting|oplichter\w*|bedrog\w*)\b|мошен|обман|афер|骗局|诈骗|欺诈|احتيال|نصب/i;
 const SHARED = (globalThis.__kbJson = globalThis.__kbJson || {});
 function loadJson(env, name, ttl) {   // n40 d14: the shared copy (kbx_jget.js), not a private one
@@ -599,7 +599,7 @@ const mks = [...new Set(L.map(x => x.mk))], lm = L.map(x => lastmod(ix, x)).sort
 const pn = L.filter(x => x.pn).length, P = L.flatMap(x => ix.prom[x.id] || []);
 const cnt = st => P.filter(p => p.st === st).length, moved = P.filter(p => p.mv).length;
 const yD = new Date().getUTCFullYear(), tdy = k => qa(lang, k, { dev: name, y: yD });
-const title = dTitle33(lang, { dev: name, y: yD, k: L.length, nf: v => num(v, lang), b: n => qa(lang, 'b_y', { n, y: yD }) }) || [tdy('td_y') + ' | Kolaboro', tdy('td_y'), tdy('td_y2') + ' | Kolaboro', tdy('td_y2'), qa(lang, 'b_y', { n: name, y: yD }) + ' | Kolaboro', tr(lang, 'title_d', { dev: name }), tr(lang, 'title_d2', { dev: name }) + ' | Kolaboro', tr(lang, 'title_d2', { dev: name }), qa(lang, 'b', { n: name }) + ' | Kolaboro', qa(lang, 'b', { n: name })].find(t => [...t].length <= 60) || ((b, a) => a.length <= 60 ? b : a.slice(0, 60).join('').replace(/\s+\S*$/, ''))(qa(lang, 'b', { n: name }), [...qa(lang, 'b', { n: name })]);
+const title = dTitle33(lang, { dev: name, y: yD, k: L.length, nf: v => num(v, lang), b: n => qa(lang, 'bd_y', { n, y: yD }) }) || [tdy('td_y') + ' | Kolaboro', tdy('td_y'), tdy('td_y2') + ' | Kolaboro', tdy('td_y2'), qa(lang, 'bd_y', { n: name, y: yD }) + ' | Kolaboro', tr(lang, 'title_d', { dev: name }), tr(lang, 'title_d2', { dev: name }) + ' | Kolaboro', tr(lang, 'title_d2', { dev: name }), qa(lang, 'bd', { n: name }) + ' | Kolaboro', qa(lang, 'bd', { n: name })].find(t => [...t].length <= 60) || ((b, a) => a.length <= 60 ? b : a.slice(0, 60).join('').replace(/\s+\S*$/, ''))(qa(lang, 'bd', { n: name }), [...qa(lang, 'bd', { n: name })]);
 const dscB = n => dot(tr(lang, 'desc_d2', { dev: name, k: L.length, mks: mks.slice(0, n).map(m => mkName(m, lang)).join(', ') + (mks.length > n ? ' +' + (mks.length - n) : ''), pn, p: P.length, mv: moved, d: fd(checked, lang) }));
 const cc33 = (extra.cc && extra.cc.get(dv.s)) || [], ov33 = L.filter(x => overdueOf(ix, x)).length;
 const hd33 = dHead33(lang, { cc: cc33, ov: ov33, mv: moved, k: L.length, pn, nf: v => num(v, lang), fd });
