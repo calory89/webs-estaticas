@@ -1075,7 +1075,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 475,
+   "median_words": 720,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1084,7 +1084,7 @@
    "pages": 6,
    "indexable": 6,
    "noindex": 0,
-   "median_words": 953,
+   "median_words": 990,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1234,9 +1234,9 @@
    "top": {
     "pages": 434,
     "twins": 0,
-    "words": 40226,
-    "english": 4595,
-    "spanish_pct": 88.58
+    "words": 40887,
+    "english": 4626,
+    "spanish_pct": 88.69
    }
   }
  },
@@ -1494,12 +1494,12 @@
        "kb": 106.2
       },
       {
-       "path": "/research/country-facts",
-       "kb": 99.3
+       "path": "/es/rentals/copenhagen",
+       "kb": 99.4
       },
       {
-       "path": "/es/research/where-foreigners-can-buy",
-       "kb": 96.2
+       "path": "/research/country-facts",
+       "kb": 99.3
       }
      ]
     },
