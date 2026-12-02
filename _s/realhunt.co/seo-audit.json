@@ -1245,7 +1245,7 @@
    "checked": 6729,
    "indexable": 5880,
    "max_depth": 3,
-   "titles_changed_since_last_build": 1,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 1884,
    "no_text_without_javascript": 1,
@@ -1401,8 +1401,8 @@
      "html_raw_kb": 40,
      "jsonld_kb": 5.8,
      "blocking_css_kb": 24.6,
-     "entry_js_kb": 81.6,
-     "route_js_kb": 395.4,
+     "entry_js_kb": 81.9,
+     "route_js_kb": 394.3,
      "requests_in_html": 16,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1415,8 +1415,8 @@
      "html_raw_kb": 45.3,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 24.6,
-     "entry_js_kb": 81.6,
-     "route_js_kb": 395.4,
+     "entry_js_kb": 81.9,
+     "route_js_kb": 394.3,
      "requests_in_html": 15,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1429,8 +1429,8 @@
      "html_raw_kb": 133.8,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 24.6,
-     "entry_js_kb": 81.6,
-     "route_js_kb": 395.4,
+     "entry_js_kb": 81.9,
+     "route_js_kb": 394.3,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1443,8 +1443,8 @@
      "html_raw_kb": 80.4,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 24.6,
-     "entry_js_kb": 81.6,
-     "route_js_kb": 395.4,
+     "entry_js_kb": 81.9,
+     "route_js_kb": 394.3,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1457,8 +1457,8 @@
      "html_raw_kb": 21.2,
      "jsonld_kb": 1.4,
      "blocking_css_kb": 24.6,
-     "entry_js_kb": 81.6,
-     "route_js_kb": 448.9,
+     "entry_js_kb": 81.9,
+     "route_js_kb": 447.7,
      "requests_in_html": 17,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1490,7 +1490,7 @@
       },
       {
        "path": "/es/research/country-facts",
-       "kb": 107.2
+       "kb": 107.1
       }
      ]
     },
@@ -1508,16 +1508,16 @@
        "kb": 150.3
       },
       {
-       "path": "/es/homes/france/under-100000",
-       "kb": 149.8
-      },
-      {
        "path": "/es/cheap-houses/new-this-month-in-italy",
        "kb": 149.7
       },
       {
+       "path": "/es/homes/france/under-100000",
+       "kb": 149.7
+      },
+      {
        "path": "/es/homes/united-states",
-       "kb": 149.1
+       "kb": 149
       }
      ]
     },
@@ -1566,11 +1566,11 @@
        "kb": 55.5
       },
       {
-       "path": "/es/deal/us-aventura-20335-2302-265k",
-       "kb": 55.4
+       "path": "/es/deal/us-aventura-20301-523-299k",
+       "kb": 55.3
       },
       {
-       "path": "/es/deal/us-aventura-18011-705-275k",
+       "path": "/es/deal/us-aventura-20335-2302-265k",
        "kb": 55.3
       }
      ]
