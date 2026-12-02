@@ -178,7 +178,13 @@ async function dynamicPage(path, m, ctx) {
     const slug = mm[1];
     const all = slug.split('-').filter(Boolean);
     const findRows = async (words) => {
-      const look = (re) => sb('lawyers?select=' + PROFILE_COLS + '&status=eq.active&domain_resolves=is.true&quarantine_reason=is.null&firm_name=ilike.' + encodeURIComponent('*' + words.map((w) => w.replace(re, '_')).join('*') + '*') + '&order=id&limit=1000', ctx);
+      // Up to 5,000 matches, read 1,000 at a time (a short name with the wide pattern can match thousands).
+      const look = async (re) => {
+        const q = 'lawyers?select=' + PROFILE_COLS + '&status=eq.active&domain_resolves=is.true&quarantine_reason=is.null&firm_name=ilike.' + encodeURIComponent('*' + words.map((w) => w.replace(re, '_')).join('*') + '*') + '&order=id&limit=1000';
+        let out = [];
+        for (let o = 0; o < 5000; o += 1000) { const page = await sb(q + '&offset=' + o, ctx); if (!page) return o ? out : null; out = out.concat(page); if (page.length < 1000) break; }
+        return out;
+      };
       const base = words.join('-');
       // Narrow pattern (only vowels may be accented) and wide one (Polish, Czech, Turkish... ś, ł, ř, č, ş):
       // both, so every firm of a same-name group is found (Gecic Law and Gečić Law).

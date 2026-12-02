@@ -1,8 +1,8 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-12-02T13:29:19.932Z",
- "listingCountsAt": "2026-12-02T13:29:19.226Z",
+ "firmIndexAt": "2026-12-02T14:20:36.210Z",
+ "listingCountsAt": "2026-12-02T14:20:35.521Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {
@@ -392,25 +392,25 @@
    "slug": "luxembourg",
    "name": "Luxembourg",
    "region": "Europe",
-   "handVerifiedFirms": 2,
-   "handVerifiedOnNoWinNoFeeListings": 2,
+   "handVerifiedFirms": 7,
+   "handVerifiedOnNoWinNoFeeListings": 7,
    "citiesWithPages": [],
    "feeModels": {
-    "contingency-fee": 1,
+    "contingency-fee": 6,
     "no-win-no-fee": 1,
-    "litigation-funding": 1
+    "litigation-funding": 4
    },
    "listedFirms": {
-    "contract-dispute": 13,
-    "fraud": 2,
+    "contract-dispute": 17,
+    "fraud": 1,
     "investment-fraud": 7,
-    "crypto-fraud": 2,
+    "crypto-fraud": 1,
     "unpaid-invoice": 2,
     "partnership-dispute": 11,
-    "employment": 3,
+    "employment": 4,
     "real-estate": 1,
     "consumer": 1,
-    "intellectual-property": 3,
+    "intellectual-property": 2,
     "class-actions": 1
    },
    "contractLimitation": "10–30 years"
@@ -447,26 +447,28 @@
    "slug": "sweden",
    "name": "Sweden",
    "region": "Europe",
-   "handVerifiedFirms": 1,
-   "handVerifiedOnNoWinNoFeeListings": 0,
-   "citiesWithPages": [],
+   "handVerifiedFirms": 4,
+   "handVerifiedOnNoWinNoFeeListings": 3,
+   "citiesWithPages": [
+    "Stockholm"
+   ],
    "feeModels": {
-    "contingency-fee": 0,
+    "contingency-fee": 3,
     "no-win-no-fee": 0,
-    "litigation-funding": 0
+    "litigation-funding": 1
    },
    "listedFirms": {
-    "contract-dispute": 21,
-    "fraud": 4,
-    "investment-fraud": 10,
-    "crypto-fraud": 4,
+    "contract-dispute": 22,
+    "fraud": 3,
+    "investment-fraud": 9,
+    "crypto-fraud": 3,
     "unpaid-invoice": 3,
     "partnership-dispute": 6,
-    "employment": 7,
+    "employment": 6,
     "real-estate": 5,
     "consumer": 9,
     "intellectual-property": 4,
-    "insurance-claims": 6,
+    "insurance-claims": 7,
     "class-actions": 1
    },
    "contractLimitation": "10 years"
@@ -475,26 +477,28 @@
    "slug": "norway",
    "name": "Norway",
    "region": "Europe",
-   "handVerifiedFirms": 1,
-   "handVerifiedOnNoWinNoFeeListings": 0,
-   "citiesWithPages": [],
+   "handVerifiedFirms": 5,
+   "handVerifiedOnNoWinNoFeeListings": 4,
+   "citiesWithPages": [
+    "Oslo"
+   ],
    "feeModels": {
-    "contingency-fee": 0,
+    "contingency-fee": 4,
     "no-win-no-fee": 0,
-    "litigation-funding": 0
+    "litigation-funding": 2
    },
    "listedFirms": {
-    "contract-dispute": 10,
+    "contract-dispute": 14,
     "fraud": 2,
     "investment-fraud": 2,
     "crypto-fraud": 2,
     "unpaid-invoice": 7,
     "partnership-dispute": 3,
     "employment": 2,
-    "real-estate": 5,
+    "real-estate": 4,
     "personal-injury": 1,
     "consumer": 4,
-    "intellectual-property": 4,
+    "intellectual-property": 3,
     "insurance-claims": 3
    },
    "contractLimitation": "3 years"
@@ -503,21 +507,21 @@
    "slug": "finland",
    "name": "Finland",
    "region": "Europe",
-   "handVerifiedFirms": 4,
-   "handVerifiedOnNoWinNoFeeListings": 2,
+   "handVerifiedFirms": 6,
+   "handVerifiedOnNoWinNoFeeListings": 4,
    "citiesWithPages": [],
    "feeModels": {
-    "contingency-fee": 2,
+    "contingency-fee": 4,
     "no-win-no-fee": 0,
-    "litigation-funding": 0
+    "litigation-funding": 1
    },
    "listedFirms": {
-    "contract-dispute": 12,
+    "contract-dispute": 13,
     "fraud": 5,
-    "investment-fraud": 7,
+    "investment-fraud": 6,
     "crypto-fraud": 5,
     "unpaid-invoice": 6,
-    "partnership-dispute": 4,
+    "partnership-dispute": 5,
     "employment": 4,
     "real-estate": 1,
     "personal-injury": 1,
@@ -587,27 +591,27 @@
    "slug": "cyprus",
    "name": "Cyprus",
    "region": "Europe",
-   "handVerifiedFirms": 3,
-   "handVerifiedOnNoWinNoFeeListings": 3,
+   "handVerifiedFirms": 6,
+   "handVerifiedOnNoWinNoFeeListings": 5,
    "citiesWithPages": [],
    "feeModels": {
-    "contingency-fee": 0,
+    "contingency-fee": 2,
     "no-win-no-fee": 3,
-    "litigation-funding": 0
+    "litigation-funding": 2
    },
    "listedFirms": {
-    "contract-dispute": 15,
+    "contract-dispute": 17,
     "fraud": 1,
     "investment-fraud": 14,
     "crypto-fraud": 1,
     "unpaid-invoice": 5,
-    "partnership-dispute": 11,
+    "partnership-dispute": 13,
     "employment": 4,
     "real-estate": 4,
     "personal-injury": 3,
     "medical-negligence": 3,
     "consumer": 3,
-    "intellectual-property": 3,
+    "intellectual-property": 2,
     "insurance-claims": 2
    },
    "contractLimitation": "6 years"
@@ -616,24 +620,24 @@
    "slug": "malta",
    "name": "Malta",
    "region": "Europe",
-   "handVerifiedFirms": 1,
-   "handVerifiedOnNoWinNoFeeListings": 0,
+   "handVerifiedFirms": 3,
+   "handVerifiedOnNoWinNoFeeListings": 2,
    "citiesWithPages": [],
    "feeModels": {
-    "contingency-fee": 0,
+    "contingency-fee": 2,
     "no-win-no-fee": 0,
     "litigation-funding": 0
    },
    "listedFirms": {
-    "contract-dispute": 9,
+    "contract-dispute": 11,
     "fraud": 8,
     "investment-fraud": 12,
     "crypto-fraud": 8,
     "unpaid-invoice": 3,
     "partnership-dispute": 3,
-    "employment": 4,
+    "employment": 3,
     "real-estate": 2,
-    "consumer": 2,
+    "consumer": 1,
     "intellectual-property": 3
    },
    "contractLimitation": null
@@ -864,22 +868,24 @@
    "slug": "panama",
    "name": "Panama",
    "region": "Latin America",
-   "handVerifiedFirms": 2,
-   "handVerifiedOnNoWinNoFeeListings": 2,
-   "citiesWithPages": [],
+   "handVerifiedFirms": 5,
+   "handVerifiedOnNoWinNoFeeListings": 5,
+   "citiesWithPages": [
+    "Panama City"
+   ],
    "feeModels": {
-    "contingency-fee": 2,
-    "no-win-no-fee": 0,
-    "litigation-funding": 0
+    "contingency-fee": 5,
+    "no-win-no-fee": 1,
+    "litigation-funding": 1
    },
    "listedFirms": {
-    "contract-dispute": 8,
-    "fraud": 5,
+    "contract-dispute": 11,
+    "fraud": 4,
     "investment-fraud": 4,
-    "crypto-fraud": 4,
+    "crypto-fraud": 3,
     "unpaid-invoice": 7,
     "partnership-dispute": 4,
-    "employment": 5,
+    "employment": 6,
     "real-estate": 1,
     "personal-injury": 1,
     "consumer": 4,

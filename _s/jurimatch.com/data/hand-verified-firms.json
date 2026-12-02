@@ -2,8 +2,8 @@
  "license": "CC BY 4.0",
  "attribution": "JuriMatch, jurimatch.com",
  "source": "https://jurimatch.com/open-data",
- "generatedAt": "2026-12-02T13:29:44.619Z",
- "count": 925,
+ "generatedAt": "2026-12-02T14:21:02.093Z",
+ "count": 966,
  "firms": [
   {
    "name": "5 Rivers Capital",
@@ -281,6 +281,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "ACCRALAW (Angara Abello Concepcion Regala & Cruz)",
+   "category": "full_service",
+   "homeCountry": "philippines",
+   "countriesServed": [
+    "Philippines"
+   ],
+   "feeModel": null,
+   "website": "https://accralaw.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Acropiece Law Office",
    "category": "boutique",
    "homeCountry": "japan",
@@ -335,6 +346,28 @@
    "feeModel": "Covers all litigation cost risk; share of proceeds only on success; group and individual claims",
    "website": "https://www.advofin.at/",
    "lastChecked": "2026-10-06"
+  },
+  {
+   "name": "Advokatfirmaet Thommessen",
+   "category": "full_service",
+   "homeCountry": "norway",
+   "countriesServed": [
+    "Norway"
+   ],
+   "feeModel": null,
+   "website": "https://www.thommessen.no/",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Advokatfirmaet Wiersholm",
+   "category": "full_service",
+   "homeCountry": "norway",
+   "countriesServed": [
+    "Norway"
+   ],
+   "feeModel": null,
+   "website": "https://wiersholm.no/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "AEQUIFIN",
@@ -457,6 +490,17 @@
    "feeModel": "Sólo cobramos si usted cobra; honorarios a éxito",
    "website": "https://alamoyasociados.com/",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Alemán, Cordero, Galindo & Lee (ALCOGAL)",
+   "category": "full_service",
+   "homeCountry": "panama",
+   "countriesServed": [
+    "Panama"
+   ],
+   "feeModel": null,
+   "website": "https://alcogal.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Aletta Abogados",
@@ -624,6 +668,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Andreas Neocleous & Co LLC",
+   "category": "full_service",
+   "homeCountry": "cyprus",
+   "countriesServed": [
+    "Cyprus"
+   ],
+   "feeModel": null,
+   "website": "https://www.neocleous.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Anidjar & Levine",
    "category": "litigation_firm",
    "homeCountry": "united states",
@@ -745,6 +800,28 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Arendt & Medernach",
+   "category": "full_service",
+   "homeCountry": "luxembourg",
+   "countriesServed": [
+    "Luxembourg"
+   ],
+   "feeModel": null,
+   "website": "https://www.arendt.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Arias, Fábrega & Fábrega (ARIFA)",
+   "category": "full_service",
+   "homeCountry": "panama",
+   "countriesServed": [
+    "Panama"
+   ],
+   "feeModel": null,
+   "website": "https://www.arifa.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Ariel Freiberg Law Office",
    "category": "boutique",
    "homeCountry": "israel",
@@ -754,6 +831,17 @@
    "feeModel": "Success-linked fee in tort cases, paid from compensation; terms set by agreement",
    "website": "https://www.freiberg-law.co.il/",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Arntzen Grette (formerly Arntzen de Besche)",
+   "category": "full_service",
+   "homeCountry": "norway",
+   "countriesServed": [
+    "Norway"
+   ],
+   "feeModel": null,
+   "website": "https://www.arntzen.no/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Arriaga Asociados",
@@ -983,6 +1071,17 @@
    "feeModel": "No upfront or hourly fees; you only pay when we win",
    "website": "https://www.coloradolaw.net",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Bae, Kim & Lee (BKL)",
+   "category": "full_service",
+   "homeCountry": "south korea",
+   "countriesServed": [
+    "South Korea"
+   ],
+   "feeModel": null,
+   "website": "https://www.bkl.co.kr/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Baer Law Office",
@@ -1299,6 +1398,28 @@
    "lastChecked": "2026-10-06"
   },
   {
+   "name": "Bonn Steichen & Partners (BSP)",
+   "category": "full_service",
+   "homeCountry": "luxembourg",
+   "countriesServed": [
+    "Luxembourg"
+   ],
+   "feeModel": null,
+   "website": "https://www.bsp.lu/",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Boyanov & Co",
+   "category": "full_service",
+   "homeCountry": "bulgaria",
+   "countriesServed": [
+    "Bulgaria"
+   ],
+   "feeModel": null,
+   "website": "https://www.boyanov.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Brachers",
    "category": "full_service",
    "homeCountry": "united kingdom",
@@ -1609,6 +1730,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Camilleri Preziosi",
+   "category": "full_service",
+   "homeCountry": "malta",
+   "countriesServed": [
+    "Malta"
+   ],
+   "feeModel": null,
+   "website": "https://camilleripreziosi.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Campbell Attorneys",
    "category": "litigation_firm",
    "homeCountry": "south africa",
@@ -1851,6 +1983,17 @@
    "feeModel": "No win no fee personal injury claims",
    "website": "https://www.chriskallis.co.uk",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Chrysses Demetriades & Co LLC",
+   "category": "full_service",
+   "homeCountry": "cyprus",
+   "countriesServed": [
+    "Cyprus"
+   ],
+   "feeModel": null,
+   "website": "https://demetriades.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Cicero Law Firm",
@@ -2508,6 +2651,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Delphi",
+   "category": "full_service",
+   "homeCountry": "sweden",
+   "countriesServed": [
+    "Sweden"
+   ],
+   "feeModel": null,
+   "website": "https://www.delphi.se/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Delta Capital Management",
    "category": "funder",
    "homeCountry": "united states",
@@ -2631,6 +2785,17 @@
    "feeModel": "No Win No Fee: paid only if case succeeds, nothing owed otherwise (up to 20%)",
    "website": "https://dklawyers.gr/",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Djingov, Gouginski, Kyutchukov & Velichkov (DGKV)",
+   "category": "full_service",
+   "homeCountry": "bulgaria",
+   "countriesServed": [
+    "Bulgaria"
+   ],
+   "feeModel": null,
+   "website": "https://www.dgkv.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "DMD Asesores",
@@ -2898,6 +3063,17 @@
    "lastChecked": "2026-10-06"
   },
   {
+   "name": "Elias Neocleous & Co LLC",
+   "category": "full_service",
+   "homeCountry": "cyprus",
+   "countriesServed": [
+    "Cyprus"
+   ],
+   "feeModel": null,
+   "website": "https://neo.law/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Élite Abogados",
    "category": "full_service",
    "homeCountry": "spain",
@@ -2918,6 +3094,30 @@
    "feeModel": "No fees unless you win",
    "website": "https://www.elkandelk.com",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Ellex",
+   "category": "full_service",
+   "homeCountry": "latvia",
+   "countriesServed": [
+    "Latvia",
+    "Lithuania",
+    "Estonia"
+   ],
+   "feeModel": null,
+   "website": "https://ellex.legal/",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Elvinger Hoss Prussen",
+   "category": "full_service",
+   "homeCountry": "luxembourg",
+   "countriesServed": [
+    "Luxembourg"
+   ],
+   "feeModel": null,
+   "website": "https://elvingerhoss.lu/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Enable Law",
@@ -3497,6 +3697,29 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Galindo, Arias & López",
+   "category": "full_service",
+   "homeCountry": "panama",
+   "countriesServed": [
+    "Panama"
+   ],
+   "feeModel": null,
+   "website": "https://gala.com.pa/",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Ganado Advocates",
+   "category": "full_service",
+   "homeCountry": "malta",
+   "countriesServed": [
+    "Malta",
+    "Luxembourg"
+   ],
+   "feeModel": null,
+   "website": "https://ganado.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Gansel Rechtsanwälte",
    "category": "litigation_firm",
    "homeCountry": "germany",
@@ -3863,6 +4086,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Guyer & Regules",
+   "category": "full_service",
+   "homeCountry": "uruguay",
+   "countriesServed": [
+    "Uruguay"
+   ],
+   "feeModel": null,
+   "website": "https://www.guyer.com.uy/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Habush Habush & Rottier",
    "category": "litigation_firm",
    "homeCountry": "united states",
@@ -3938,6 +4172,17 @@
    "feeModel": "No Win No Fee service for injury at work and road traffic accidents",
    "website": "https://www.hannandco.com",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Hannes Snellman",
+   "category": "full_service",
+   "homeCountry": "finland",
+   "countriesServed": [
+    "Finland"
+   ],
+   "feeModel": null,
+   "website": "https://www.hannessnellman.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Hardison & Cochran",
@@ -4789,6 +5034,17 @@
    "lastChecked": "2026-10-06"
   },
   {
+   "name": "Kambourov & Partners",
+   "category": "full_service",
+   "homeCountry": "bulgaria",
+   "countriesServed": [
+    "Bulgaria"
+   ],
+   "feeModel": null,
+   "website": "https://www.kambourov.biz/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Kancelaria Adwokacka Igor Achrymowicz",
    "category": "boutique",
    "homeCountry": "poland",
@@ -5174,6 +5430,17 @@
    "lastChecked": "2026-10-06"
   },
   {
+   "name": "Krogerus",
+   "category": "full_service",
+   "homeCountry": "finland",
+   "countriesServed": [
+    "Finland"
+   ],
+   "feeModel": null,
+   "website": "https://www.krogerus.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "KS Inkasso AG",
    "category": "collection_agency",
    "homeCountry": "switzerland",
@@ -5205,6 +5472,17 @@
    "feeModel": "No win no fee arrangements may be provided depending on the case",
    "website": "https://www.kurucuk.com.tr/",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Kvale Advokatfirma",
+   "category": "full_service",
+   "homeCountry": "norway",
+   "countriesServed": [
+    "Norway"
+   ],
+   "feeModel": null,
+   "website": "https://www.kvale.no/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Kvaliteetinkasso",
@@ -5420,6 +5698,17 @@
    "feeModel": "Medical negligence claims on a No Win No Fee basis",
    "website": "https://www.lblaw.co.uk",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "LCS & Partners",
+   "category": "full_service",
+   "homeCountry": "taiwan",
+   "countriesServed": [
+    "Taiwan"
+   ],
+   "feeModel": null,
+   "website": "https://www.lcs.com.tw/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Leesfield Scolaro",
@@ -6025,6 +6314,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Mannheimer Swartling",
+   "category": "full_service",
+   "homeCountry": "sweden",
+   "countriesServed": [
+    "Sweden"
+   ],
+   "feeModel": null,
+   "website": "https://www.mannheimerswartling.se/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Manor Row Solicitors",
    "category": "boutique",
    "homeCountry": "united kingdom",
@@ -6166,6 +6466,17 @@
    "feeModel": "Percentage of compensation only after payment; no compensation, no fee",
    "website": "https://ms-adv.co.il/",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Mayora & Mayora",
+   "category": "full_service",
+   "homeCountry": "guatemala",
+   "countriesServed": [
+    "Guatemala"
+   ],
+   "feeModel": null,
+   "website": "https://mayora-mayora.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Mazaira Abogados",
@@ -6509,6 +6820,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "MOLITOR Avocats à la Cour",
+   "category": "litigation_firm",
+   "homeCountry": "luxembourg",
+   "countriesServed": [
+    "Luxembourg"
+   ],
+   "feeModel": null,
+   "website": "https://molitorlegal.lu/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Monaco Solicitors",
    "category": "boutique",
    "homeCountry": "australia",
@@ -6606,6 +6928,17 @@
    "feeModel": "Success fee: % of recovery charged only if money is recovered (Scotland)",
    "website": "https://www.mfmac.com",
    "lastChecked": "2026-10-06"
+  },
+  {
+   "name": "MOTIEKA",
+   "category": "litigation_firm",
+   "homeCountry": "lithuania",
+   "countriesServed": [
+    "Lithuania"
+   ],
+   "feeModel": null,
+   "website": "https://motieka.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "MSMC Injury Lawyers",
@@ -7039,6 +7372,17 @@
    "lastChecked": "2026-10-06"
   },
   {
+   "name": "Oraro & Company Advocates",
+   "category": "full_service",
+   "homeCountry": "kenya",
+   "countriesServed": [
+    "Kenya"
+   ],
+   "feeModel": null,
+   "website": "https://www.oraro.co.ke/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Orendorff & Associates",
    "category": "boutique",
    "homeCountry": "canada",
@@ -7192,6 +7536,17 @@
    "feeModel": "No win no fee available for professional negligence claims",
    "website": "https://pdalaw.co.uk",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Penkov, Markov & Partners",
+   "category": "full_service",
+   "homeCountry": "bulgaria",
+   "countriesServed": [
+    "Bulgaria"
+   ],
+   "feeModel": null,
+   "website": "https://penkov-markov.eu/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Penningtons Manches Cooper",
@@ -7934,6 +8289,28 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Rodrigo, Elías & Medrano",
+   "category": "full_service",
+   "homeCountry": "peru",
+   "countriesServed": [
+    "Peru"
+   ],
+   "feeModel": null,
+   "website": "https://www.estudiorodrigo.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Romulo Mabanta Buenaventura Sayoc & de los Angeles",
+   "category": "full_service",
+   "homeCountry": "philippines",
+   "countriesServed": [
+    "Philippines"
+   ],
+   "feeModel": null,
+   "website": "https://www.romulo.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Ron-Festinger Law Office",
    "category": "boutique",
    "homeCountry": "israel",
@@ -8275,6 +8652,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Setterwalls",
+   "category": "full_service",
+   "homeCountry": "sweden",
+   "countriesServed": [
+    "Sweden"
+   ],
+   "feeModel": null,
+   "website": "https://setterwalls.se/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Sezgen Law Office",
    "category": "full_service",
    "homeCountry": "turkey",
@@ -8317,6 +8705,17 @@
    "feeModel": "No win, no fee; all litigation costs advanced",
    "website": "https://www.hsinjurylaw.com",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Sharkawy & Sarhan",
+   "category": "full_service",
+   "homeCountry": "egypt",
+   "countriesServed": [
+    "Egypt"
+   ],
+   "feeModel": null,
+   "website": "https://sharkawylaw.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Shaw & Bunner Legal",
@@ -9431,6 +9830,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Travieso Evans Arria Rengel & Paz",
+   "category": "full_service",
+   "homeCountry": "venezuela",
+   "countriesServed": [
+    "Venezuela"
+   ],
+   "feeModel": null,
+   "website": "https://www.traviesoevans.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Travis Schultz & Partners",
    "category": "boutique",
    "homeCountry": "australia",
@@ -9707,6 +10117,17 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "Villaraza & Angangco (V&A Law)",
+   "category": "full_service",
+   "homeCountry": "philippines",
+   "countriesServed": [
+    "Philippines"
+   ],
+   "feeModel": null,
+   "website": "https://thefirmva.com/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Vindicat.pl",
    "category": "boutique",
    "homeCountry": "poland",
@@ -9837,6 +10258,19 @@
    "feeModel": "Contingency fee basis; no attorney's fees unless the firm recovers compensation",
    "website": "https://wallacegraham.com",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "WALLESS",
+   "category": "full_service",
+   "homeCountry": "lithuania",
+   "countriesServed": [
+    "Lithuania",
+    "Latvia",
+    "Estonia"
+   ],
+   "feeModel": null,
+   "website": "https://walless.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Ward & Rider",
@@ -10004,6 +10438,19 @@
    "lastChecked": "2026-11-01"
   },
   {
+   "name": "WIDEN (formerly Lextal)",
+   "category": "full_service",
+   "homeCountry": "estonia",
+   "countriesServed": [
+    "Estonia",
+    "Latvia",
+    "Lithuania"
+   ],
+   "feeModel": null,
+   "website": "https://widen.legal/",
+   "lastChecked": "2026-12-02"
+  },
+  {
    "name": "Wildwood Legal",
    "category": "boutique",
    "homeCountry": "united kingdom",
@@ -10145,6 +10592,17 @@
    "feeModel": "Free express collection model: no cost to the creditor as long as collection succeeds",
    "website": "https://www.ykkosperinta.fi/",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Yoon & Yang",
+   "category": "full_service",
+   "homeCountry": "south korea",
+   "countriesServed": [
+    "South Korea"
+   ],
+   "feeModel": null,
+   "website": "https://www.yoonyang.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "youleegal",
