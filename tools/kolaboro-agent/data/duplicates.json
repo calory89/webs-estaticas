@@ -8390,5 +8390,38 @@
   "why": [
    "similar name"
   ]
+ },
+ {
+  "a": "godrej-urban-retreat-pune",
+  "b": "godrej-river-crest-pune",
+  "market": "Pune",
+  "why": [
+   "121 m apart"
+  ]
+ },
+ {
+  "a": "the-gale-at-godrej-park-world-pune",
+  "b": "the-greenfront-at-godrej-park-world-pune",
+  "market": "Pune",
+  "why": [
+   "similar name",
+   "27 m apart"
+  ]
+ },
+ {
+  "a": "the-gale-at-godrej-park-world-pune",
+  "b": "godrej-eden-estate-phase-3-pune",
+  "market": "Pune",
+  "why": [
+   "11 m apart"
+  ]
+ },
+ {
+  "a": "the-greenfront-at-godrej-park-world-pune",
+  "b": "godrej-eden-estate-phase-3-pune",
+  "market": "Pune",
+  "why": [
+   "36 m apart"
+  ]
  }
 ]
