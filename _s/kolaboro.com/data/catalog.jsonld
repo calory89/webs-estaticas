@@ -26,7 +26,7 @@
   "@id": "http://publications.europa.eu/resource/authority/language/ENG"
  },
  "dct:modified": {
-  "@value": "2026-12-02T15:46:24Z",
+  "@value": "2026-12-02T16:35:57Z",
   "@type": "xsd:dateTime"
  },
  "dct:license": {
@@ -89,7 +89,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8040814",
+      "@value": "9170216",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -103,7 +103,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fbbd9a766a169cf74de7d048a45ff3f8aa0f37d889baaa26de126654d617b4aa"
+      "spdx:checksumValue": "a389e495e66a3b5eac497bb37dd49b11c2c1fb6f37db52ce79e2cde57fc4a229"
      },
      "dct:conformsTo": {
       "@id": "https://kolaboro.com/api/x/data/schema/bali-cases.json"
@@ -154,7 +154,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "488562",
+      "@value": "498411",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -168,7 +168,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "98477a97e48331b515dae6e13374a29078859fe29ff6a1e73bbd3396d175d317"
+      "spdx:checksumValue": "fe5f1b5387201744c1f18de56d5791c95d79def20e6f6e1b104fe30e0aafd123"
      },
      "dct:conformsTo": {
       "@id": "https://kolaboro.com/api/x/data/schema/world-claims.json"
@@ -284,7 +284,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "126530",
+      "@value": "131927",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -298,7 +298,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ae40c0675c6271b5ab1710ee0383d18983505f47561f5a4f3179ade017dda683"
+      "spdx:checksumValue": "6b7ad8ca7a987cbf144a2219a2168d10b612ee212651fe4ee673ecc9a82e948b"
      }
     }
    ],
@@ -343,7 +343,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8358",
+      "@value": "8428",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -357,7 +357,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "04c0ec997661db3814adaf0ca3f33df2210c2e67c885120c35b54525cad81a69"
+      "spdx:checksumValue": "529706ce837158a0484a610e0af5f50fe34e975a45e931147a031d425f13f8b2"
      }
     }
    ],
@@ -415,7 +415,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d95efc8f80c165f071a182b65ddd1eb90ab5d5195faa4c7e18155e20d9739da9"
+      "spdx:checksumValue": "16df843f405bc12f01512a7ff7deb70d5f02166b3d23af09ba8d821010d53d02"
      },
      "dct:conformsTo": {
       "@id": "https://kolaboro.com/api/x/data/schema/kolaboro-parquet-manifest.json"
@@ -426,7 +426,7 @@
     "@id": "http://publications.europa.eu/resource/authority/frequency/WEEKLY"
    },
    "dct:modified": {
-    "@value": "2026-12-02T15:46:19Z",
+    "@value": "2026-12-02T16:35:52Z",
     "@type": "xsd:dateTime"
    },
    "dct:conformsTo": {
@@ -3400,7 +3400,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6cbd9b3e887453417c3a8c182758bda5049acfe6b1a6fe288e6b207222df6121"
+      "spdx:checksumValue": "f65fbb25e23215e7fad211c7511a013929e155cda75441c5233e1b035cefb3ac"
      }
     }
    ],
@@ -6191,7 +6191,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "6901451",
+      "@value": "7450571",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -6205,7 +6205,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2c1fbfa14032a560c77722649b84f18d18b74224b3ebe0161b1adbab3d72fe7f"
+      "spdx:checksumValue": "dcea82a2b611f9f5fb2ce80cd642d3db22ef5f5fb57dffd041eba432285994b2"
      }
     }
    ],
@@ -7346,7 +7346,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "523378",
+      "@value": "570745",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7360,7 +7360,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "000fea85a1e6cc66425482d822c611e41ca6f07e74b330b3bd0f66934a362fad"
+      "spdx:checksumValue": "6b0a81d38265abc5845f97d6c4784447ac4de530accece53f2e3b02088ec1cc7"
      }
     }
    ],
@@ -7401,7 +7401,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "654219",
+      "@value": "720235",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7415,7 +7415,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f524f3a22264bb18642d50c50342942861634f366bedf30195744eb3c27d7fa5"
+      "spdx:checksumValue": "671eba0327b1dbcdbb2cd17fccf5f59f9cd56e74e0b2ddf08c18065f437a40cc"
      }
     }
    ],
@@ -7456,7 +7456,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "341688",
+      "@value": "381276",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7470,7 +7470,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ba8323059dd2045b32ef1acf200e61864f850973c279ab0b25cf44593adb8efd"
+      "spdx:checksumValue": "abd542de47dc98e270976f0a22f74c2288289bee007141689248af5362f8fe49"
      }
     }
    ],
@@ -7511,7 +7511,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "372634",
+      "@value": "411436",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7525,7 +7525,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9c6fdb6adb17f3e72ddeebd773556173edb34f493c441c739ae4bb8f33111f8a"
+      "spdx:checksumValue": "277481a5126479de52934014dbce046dcd01189f55097480c7a456cfc4bd9892"
      }
     }
    ],
@@ -7566,7 +7566,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "550649",
+      "@value": "589471",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7580,7 +7580,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "511cc2664cb5e224b2f8ac02defe77268ee8c134afe0826df905ce8d38e7d5e0"
+      "spdx:checksumValue": "9307ac33f622a7423400a88612f4f6bb484cf4d6e7d52580e043309d9d7d09cd"
      }
     }
    ],
@@ -7621,7 +7621,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "322300",
+      "@value": "365906",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7635,7 +7635,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "411fc3924925115403c4e8c3b13a025c8a1d212069d1d3f34120452d0767604f"
+      "spdx:checksumValue": "677ee5bbc2503df900ebf794f5ae8374e67622bd02f19ed00be6e3b61602e9c9"
      }
     }
    ],
@@ -7676,7 +7676,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "574642",
+      "@value": "625887",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7690,7 +7690,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3b20b22e8b6668b994a101772cc6b8b9aaa5d09378cc72caaa0c51516331fdaf"
+      "spdx:checksumValue": "f7af62b5f015c414138ea70954237e0ad12408e8c8f9e30c8fa90e54b1be156a"
      }
     }
    ],
@@ -7731,7 +7731,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "348724",
+      "@value": "367949",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7745,7 +7745,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "09082fdb77f4526fa17982283fd6253cf009806e51940802933925f28608a109"
+      "spdx:checksumValue": "52f70751fc2fdb2ba9e139f3010867df5cfcf398cea3b12b3a52a65cc35d717d"
      }
     }
    ],
@@ -7786,7 +7786,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "584738",
+      "@value": "712078",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7800,7 +7800,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f67faa1720a3a143ddfe99c7bbf143e14460968934037a4a327687886a9f3cac"
+      "spdx:checksumValue": "bcf0fcb47fb9a4803c37db2bc86fa7513dff8f2083974b47adb0eb86677daac0"
      }
     }
    ],
@@ -7841,7 +7841,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "308186",
+      "@value": "351195",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7855,7 +7855,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "26a6bcd0488a39c0877c22d02b2de33f011e39cc055d7a8f449664ca4e703474"
+      "spdx:checksumValue": "27199467368b454e053368574a47f10ca9f98a279c44eb9b9d80815814e79597"
      }
     }
    ],
@@ -7896,7 +7896,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "242424",
+      "@value": "273517",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7910,7 +7910,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "32ebe424db22a999254f4e78599753219098b9ab0c81d23b380a44208acbdbc0"
+      "spdx:checksumValue": "cf2b5cce1d194c6bd53470bcb4719de3cd5cf7968dfb26b2362276f3a10c1a09"
      }
     }
    ],
@@ -7951,7 +7951,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "232345",
+      "@value": "267190",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -7965,7 +7965,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "37a8bde5c4a08ab1f334646cac9ae66d158fffdb9b9317e0489a9448366fa41f"
+      "spdx:checksumValue": "fba47b1265927163f329670358a2652f41c0b1c6ec1df7cfef04d1ad69be55ae"
      }
     }
    ],
@@ -8006,7 +8006,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "491775",
+      "@value": "554155",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8020,7 +8020,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4ad52c442e4ce8c99561c9ad6f49cc8455f822855c720d3c4b3132c0e83b71cc"
+      "spdx:checksumValue": "dc662a935708e0b162e75c31ee63bb547af2e9d648ca81665cc40ad23c6dfcae"
      }
     }
    ],
@@ -8061,7 +8061,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "332440",
+      "@value": "351752",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8075,7 +8075,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "babf3b7125844ea5f19fbce078a263d8ba073ecec917727f86a8c25c35f7c9e9"
+      "spdx:checksumValue": "7daf50f9760ea38c15c7c04e39a4cbe1f58299bf7b43e4a3f6e5472593540a3b"
      }
     }
    ],
@@ -8116,7 +8116,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "400401",
+      "@value": "452355",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8130,7 +8130,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f4c5b8b0599c2f5a71b6e738668bd3246546251c16d760e48b1145fe4f6f77aa"
+      "spdx:checksumValue": "b90d347303996eedc6840c1f601201251893657da09d7262c685630183fdb754"
      }
     }
    ],
@@ -8171,7 +8171,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "353182",
+      "@value": "446544",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8185,7 +8185,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "997e6c8d0cf617917ee1ba7be123acbae4656c96d9bb2f9db545bbe23508f480"
+      "spdx:checksumValue": "be440f33ad530800ced4905d8b3fb0d62cee5d768d4b755335aca7330b89c683"
      }
     }
    ],
@@ -8226,7 +8226,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "429962",
+      "@value": "480545",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8240,7 +8240,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "088361dc4488d3c4c91a4a67fb39724a78d08944b22dd2990853774846ba6aae"
+      "spdx:checksumValue": "eeed9f145307e419819031c53f78efed25e2f88d96ed1266ebd51504e7ab8a75"
      }
     }
    ],
@@ -8281,7 +8281,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "271445",
+      "@value": "314617",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8295,7 +8295,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9cf71fcf21701665596ab75e02db6c19267362d704ab28daefd284bfc635422f"
+      "spdx:checksumValue": "16adbdd58183ed0fc58428791a2d4d43ed3cf5f2f568bbe4a74116ffff4107ce"
      }
     }
    ],
@@ -8336,7 +8336,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "574856",
+      "@value": "617643",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8350,7 +8350,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "16099fdd15e2012296137accaa94cc3ffe797e14ddfeb63f9e00a2f9ea1e2164"
+      "spdx:checksumValue": "a58a1dc456c2b5b302c5d8c027970ea0d46034606db8883a62af4d3a814d104d"
      }
     }
    ],
@@ -8391,7 +8391,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "581047",
+      "@value": "636109",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8405,7 +8405,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "76881742f6c3c589fd4ea0275f0d7618e2c7adff8612e995da031af84379d33e"
+      "spdx:checksumValue": "6511536e73b1441a8f9d1d1625cde2b99f63caa32bebb551c2d976695aca5535"
      }
     }
    ],
@@ -8446,7 +8446,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "394345",
+      "@value": "451334",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8460,7 +8460,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "77d5f4ec6595de4ff1732477506716221a80c53ec0f944d1c72b5ce226cac6e9"
+      "spdx:checksumValue": "f5f44efc2826a1def0755bb439f97fa14738bf136f9770312b85ef0c82d7de59"
      }
     }
    ],
@@ -8501,7 +8501,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "556935",
+      "@value": "595241",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8515,7 +8515,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "856184effee22202e37ec9e48d14da98ed2fc53ea38ac05e869afb2ba5f5279a"
+      "spdx:checksumValue": "de8ca723451ff3a61e0b6a4f0eb4bd8f7956d698f68060ba3ec1176a2badaf90"
      }
     }
    ],
@@ -8556,7 +8556,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "270751",
+      "@value": "301766",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8570,7 +8570,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "34b8b50f5b159b47f3815e60598a360d67b7840f2b7e3ee8333e81bd690080cc"
+      "spdx:checksumValue": "411689a40aef342b278fda2faeabb52ed090fdd89eb77113fabac6796d5c7cdf"
      }
     }
    ],
@@ -8611,7 +8611,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "219690",
+      "@value": "257754",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8625,7 +8625,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0f107955743fe86e3ec2db9611d7dff1252bca3712f73c3a2d7a4a2335275b41"
+      "spdx:checksumValue": "7c2b0500729adfe131cf813f4d2995901ecaf402d86c5b87275fece5158130a4"
      }
     }
    ],
@@ -8666,7 +8666,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "290133",
+      "@value": "313027",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8680,7 +8680,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "86ec849ad291375623edfec0d0bb15a0045c9438390a83114361cb72d66acf40"
+      "spdx:checksumValue": "f3e224df72aa6b986bc46e43f74379e538d05919f6b9396d03d0d6645c7cf827"
      }
     }
    ],
@@ -8721,7 +8721,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "313840",
+      "@value": "333085",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8735,7 +8735,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "664f12f69158641385cd7778c25aba8d7bd07fe8fdf5849e3394107f2c1c58a5"
+      "spdx:checksumValue": "1b3bd9ad5083ccf265aff0aa56d5f3c86b737297a63ab38f0203f2bea4b31f7d"
      }
     }
    ],
@@ -8776,7 +8776,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "352132",
+      "@value": "420177",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8790,7 +8790,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "001b85c1934bfa45ed945b3fd5a43daf81e5cbe57f3fedc703c3d864fe93b67f"
+      "spdx:checksumValue": "d90c733af58eb4e43fcdae10147131f24726c269d330f01821a610d98a3aadb1"
      }
     }
    ],
@@ -8831,7 +8831,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "270768",
+      "@value": "301614",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8845,7 +8845,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "960c04193481e5b43105aafa2419a6ea1c74b600c9d6c10c69ae32c36f1ee9b6"
+      "spdx:checksumValue": "7c3eebbb41221e0dd8f0eaeb84d92ef720eda759d0380cf02faf1e937bca9f61"
      }
     }
    ],
@@ -8886,7 +8886,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "544181",
+      "@value": "580092",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8900,7 +8900,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6b4462b9ec91141a4d4698ec8b32b03c40782a2f435ac307189fed5e5c08fd45"
+      "spdx:checksumValue": "f2f63071879fcfaa75f0e97ade92d674627ed57296a9f70175b2db2cbc7be2e5"
      }
     }
    ],
@@ -8941,7 +8941,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "312808",
+      "@value": "355859",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -8955,7 +8955,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "73f7f48b7f5f977dcf93314fbe27a643bcfb92ba13d5f8656e0449f8fb10c70b"
+      "spdx:checksumValue": "1f3f32ce5cdfdf4fe560db13b8ec09177b7a666ad23ed5dc0c86c378a44353cc"
      }
     }
    ],
@@ -8996,7 +8996,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "285455",
+      "@value": "324678",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9010,7 +9010,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2c9b77c2392082ed0675e3f1510a06309b746af7f515f202520a71aa48ccd052"
+      "spdx:checksumValue": "dbd44d24a9567e14c9a418c8cfa0e33f93e82ff78c51fa56a6a53a48800e89aa"
      }
     }
    ],
@@ -9051,7 +9051,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "206877",
+      "@value": "231193",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9065,7 +9065,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "aa531433057b937f46981ae80cfd252dacba70bb913a4c735ec5b59866411416"
+      "spdx:checksumValue": "3387745d55206f0d872c41e83459f837f49d8c0fceb2e727b06d65938466d58e"
      }
     }
    ],
@@ -9106,7 +9106,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "431305",
+      "@value": "458680",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9120,7 +9120,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "626e7ce94adde7a2f87f7ee0d2b704b069cac99628a0d8ce39222982257f99ba"
+      "spdx:checksumValue": "15e0a828ebdb42882090021e68aa05fc2a639c3e4c548b78cc70db273746a770"
      }
     }
    ],
@@ -9161,7 +9161,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "322066",
+      "@value": "376149",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9175,7 +9175,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a3b9d6e808811d279f21b2d07dd1a74322170ff0207f3c089035689e1d99c049"
+      "spdx:checksumValue": "839ea171c3c409b5439206b5d2e5655ae9914e14983c28c6ba00d9a20839cc79"
      }
     }
    ],
@@ -9216,7 +9216,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "349792",
+      "@value": "399977",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9230,7 +9230,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "49a604ca07e85d738b1b8f8a85b7f35ef943f0ebef8d7d3a6950d5d9e1598024"
+      "spdx:checksumValue": "deabd3c3029c8650f93daf87fd88ac955e4c0075b0d350520c36c14151ba7d1f"
      }
     }
    ],
@@ -9271,7 +9271,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "782385",
+      "@value": "809322",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9285,7 +9285,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "464debfe0ddec7cc95e1596eefe589d0a016695aab9f1166036416af5042ca6f"
+      "spdx:checksumValue": "e44447654c29847ac75cb9ea2bf00fea4dc2fe8daf5882326a8399f65e4cc508"
      }
     }
    ],
@@ -9326,7 +9326,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "241294",
+      "@value": "280967",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9340,7 +9340,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c20836fb240fc525a4ac8f6fb63de1a4e05a7c9146ade83869f6f2d02075a335"
+      "spdx:checksumValue": "e7c84b62602279563e795e87cb5b1defcf905a5b9671102539f8851251d5d14a"
      }
     }
    ],
@@ -9381,7 +9381,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "283201",
+      "@value": "290916",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9395,7 +9395,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "75e35076c1298176af9d5624ce68220bc1a5e26e2982037f2da2bba1c8d3359f"
+      "spdx:checksumValue": "488bbbcbeb4a5ed8e6ae4f28a0b828514a30b42adbd0b778c7be3086fc764bee"
      }
     }
    ],
@@ -9436,7 +9436,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "305831",
+      "@value": "345076",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9450,7 +9450,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2e0624402418f90217b8e5ff90bc0c060fb11d4213f51d592f5215f72472cf7a"
+      "spdx:checksumValue": "577f3380a9d0eafb82e999481c98e71b48d1d5add2b3ecf226d53cdd53ec4b83"
      }
     }
    ],
@@ -9491,7 +9491,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "291771",
+      "@value": "322941",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9505,7 +9505,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2160b979a1ff824e08ec9a6201a12c3885d4efd46802eb2ab15bf5eaa229dd9a"
+      "spdx:checksumValue": "3d5f5fdc4a6494b98b5dffa980086ccaa15b1903980cbe88e75f38fd37cf97f6"
      }
     }
    ],
@@ -9546,7 +9546,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "257062",
+      "@value": "417253",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9560,7 +9560,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9d525026082a264c0b2773842eeb3db771005d89f55e4d2d1bc234de32a24192"
+      "spdx:checksumValue": "d2922977af194abd92d9534962894821559bcfef391a8ff5a131d85d1687aa3d"
      }
     }
    ],
@@ -9601,7 +9601,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "323726",
+      "@value": "350754",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9615,7 +9615,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ab0746a4ef1d31a8d06f05b4c15cb27408239fc6a0ed6eb4e0aaa8c045213bc0"
+      "spdx:checksumValue": "1679d670b4d8f82adfe60479f0e1107fba604975c16017d49c3575929b70c868"
      }
     }
    ],
@@ -9656,7 +9656,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "385661",
+      "@value": "432753",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9670,7 +9670,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0cbc9751399201093f20ba9b376cfdb04e3814e9e3f249b34a9d44f245c83ce5"
+      "spdx:checksumValue": "506103f6a1d8da5a58c7b15b588ca0d048339e451c794332d8c837b7bfef28d1"
      }
     }
    ],
@@ -9711,7 +9711,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "226710",
+      "@value": "291730",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9725,7 +9725,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "35f82e6a5157b6dde7940b6bd5bebefdeea5360af4f5de0c1df5d7d1eeac53c5"
+      "spdx:checksumValue": "dcbfc707f01ebafbe9e6e8267a7da5447287fddc207ee790a682e48a7ea64b2a"
      }
     }
    ],
@@ -9766,7 +9766,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "351891",
+      "@value": "444730",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9780,7 +9780,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e45ac3db396a82edca370a50a3abf3024110807006205adba377950227f09a80"
+      "spdx:checksumValue": "c921054d03a68304d6481e067fba3f51f97f4e1dca61a560fdd53d9c145811c7"
      }
     }
    ],
@@ -9821,7 +9821,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "688867",
+      "@value": "742966",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9835,7 +9835,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "05d761bf0ebd99b45f9627aae59e574d3e80868331d435d8c3b5cdb1be546f53"
+      "spdx:checksumValue": "626cb1c952bf8aa48298f886c7054a35633a3f09362d1f31b7836ed8c0ca5386"
      }
     }
    ],
@@ -9876,7 +9876,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "246090",
+      "@value": "311932",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9890,7 +9890,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b05e709285ef4ab1441ac0b77edd41c82e2de00595ce4d55dcc0861bb0fbd0c0"
+      "spdx:checksumValue": "15de269ed4e7418501436ed570bd0da7b2102c38ca7b3b851b20e41e8ebfc044"
      }
     }
    ],
@@ -9931,7 +9931,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "731560",
+      "@value": "786427",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -9945,7 +9945,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b8fec0dde79334db237104bbcf711a56c1110cf8c89841f10118ef96077ddca4"
+      "spdx:checksumValue": "ebf7bf806a13f9cb4acafeab8318785cea1ff943b81de24a32d5b54a0c8cc4ab"
      }
     }
    ],
@@ -9986,7 +9986,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "347874",
+      "@value": "383558",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10000,7 +10000,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3a30487bcafbc2ce2f1cde44785e5522a7f8d0bcdf9c6a3e29563a6a8795a381"
+      "spdx:checksumValue": "65337052fda5828e0cb91e9fb29a8b5fc8a4f8290f0417742d3081004cb62dfa"
      }
     }
    ],
@@ -10041,7 +10041,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "271694",
+      "@value": "367340",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10055,7 +10055,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7724942bc39e0ae0d8a957d6d888daf1d2b09ec5db270b705ee9285a1e7a4037"
+      "spdx:checksumValue": "500a5673508adaa0d0bc04cdc1d025b6946db710f9f1c3929f89561e5f88a65e"
      }
     }
    ],
@@ -10096,7 +10096,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "313132",
+      "@value": "479140",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10110,7 +10110,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7b6dd3f217f27aa49a9dd8d856a30f97cfeed7fb64acceb1c360196ae3795911"
+      "spdx:checksumValue": "39ac27d33e32d761b0c465939bcaf134d32ed2a936b8aa7fb1a37988328d6d85"
      }
     }
    ],
@@ -10151,7 +10151,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "318020",
+      "@value": "352855",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10165,7 +10165,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "28b0b13d4e3cd7a7a0555e2c4f6e141e907237cb7ab57e0471a9c8d81cbe12d0"
+      "spdx:checksumValue": "3027f1523068e24fd0f4c4a7fa68759c928610952b132963be005e1678188d5f"
      }
     }
    ],
@@ -10206,7 +10206,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "260137",
+      "@value": "284133",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10220,7 +10220,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9f043c486e5d02002d6b2d31bf3ec6958b575a2bc0285be5a8deab974482b120"
+      "spdx:checksumValue": "0d87ba6508f73f847a494bbdf30de40022b758665b3a9154ec45158137e0afac"
      }
     }
    ],
@@ -10261,7 +10261,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "268578",
+      "@value": "280243",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10275,7 +10275,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "cccfa2a82484f0de425ae32a4eeb940b6e2e9b9243838eea4104d7ed60c9963d"
+      "spdx:checksumValue": "8c7268196f6f7970b03a4626eca358c11f136f5d43930d183e5587a580ade66b"
      }
     }
    ],
@@ -10316,7 +10316,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "364622",
+      "@value": "407936",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10330,7 +10330,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "feb376c32d73142728697dc6b3a8a72d21eca2ede996ff68b930008cd4d1254d"
+      "spdx:checksumValue": "4f9718f8f20c98ba0c301810d3be80eadf163bb7196d6351045976b6b2877fc2"
      }
     }
    ],
@@ -10371,7 +10371,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "344185",
+      "@value": "422807",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10385,7 +10385,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "142946d050cd02e76861bfa0c933adf7a76fc6eeb74ee49e05522b05219a677c"
+      "spdx:checksumValue": "482ca1f1279e7a1d38bcf292e8a91bafe88d9a77e17072c61ede6389c76b90ca"
      }
     }
    ],
@@ -10426,7 +10426,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "367083",
+      "@value": "417578",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10440,7 +10440,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1448a4c3d1b46bdfbbffaba0df4279afc9a6791ff5dc85337ba3207243e9e4b6"
+      "spdx:checksumValue": "d298949aea7c40ecbc9452136d787ec00280b6e5cab50861f6151a6ed945a14b"
      }
     }
    ],
@@ -10481,7 +10481,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1106045",
+      "@value": "1142081",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10495,7 +10495,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8f06d1ee9c46dc4dc17eb145968ee851a07f850bf9def603633d21eaea61c148"
+      "spdx:checksumValue": "594f56cbcb824d901ac04e3ed944e4a59818387577fa15bcbbdd9dbebeaf3ce4"
      }
     }
    ],
@@ -10536,7 +10536,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "416049",
+      "@value": "458603",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10550,7 +10550,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1288fcb9ed4625b226c6f826b70b23a106cb137249cc23942e90d5dbcefd6351"
+      "spdx:checksumValue": "3eaa983a2168f5a9c2b9ce7ace9c3c88776e4a95cac5d0af3d86dfa4b4b0d9a8"
      }
     }
    ],
@@ -10591,7 +10591,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "220855",
+      "@value": "251951",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10605,7 +10605,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fe33c6b4a567204824c46a8d1ddc10b3b198e37f52010dacc350f9de772cf3f9"
+      "spdx:checksumValue": "c1e5b3d03e036d5b5453e8ed15f23ca57809cca69dd8ffb698d32f23b7214bb4"
      }
     }
    ],
@@ -10646,7 +10646,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "408135",
+      "@value": "439075",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10660,7 +10660,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ded594b7f1d227e6aabce6dbde16d9614172abbacd10f3fbf7073902046a3f84"
+      "spdx:checksumValue": "5c7bf02e951e6fce492b70b2e3ed00a25e61c02c06e8a37c0be53db9f6425e89"
      }
     }
    ],
@@ -10701,7 +10701,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "262976",
+      "@value": "331958",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10715,7 +10715,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7206f7f3a57d0546030f13c8349c52179fd265f2dae853a50ec28159cb3a8623"
+      "spdx:checksumValue": "6ac093885627793181297bc8231948e4e500edb5ed07b61f96df25f56495c0cb"
      }
     }
    ],
@@ -10756,7 +10756,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "266823",
+      "@value": "302544",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10770,7 +10770,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b85d154f988f0da512eac864f08b5003a8e995da3da332acd62490ac4ac267c6"
+      "spdx:checksumValue": "13b00ff41873dc815964e7ad3c8a9b991e56327a8d502cc90247a6f38b1c0a81"
      }
     }
    ],
@@ -10811,7 +10811,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "289720",
+      "@value": "328820",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -10825,7 +10825,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "33ed04654414f0b76887185c5fcfc8ae062cd96cd8458491632d835a0db0a3f7"
+      "spdx:checksumValue": "7405c072da2fb6c496d59b104dcd9965850a0289744f3c5a07ae892b9d388876"
      }
     }
    ],
@@ -10880,7 +10880,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "744a8e30d92c51ef749c928c6e2669b19afaa191ab81e9da8953339fe5010ff8"
+      "spdx:checksumValue": "e7eac9bc8a039d8a8fde180da0a534aa0c5e551c1758a8176108d9aeaf27ccac"
      }
     }
    ],
@@ -11031,7 +11031,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "932630",
+      "@value": "1150527",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -11045,7 +11045,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "34acab2decedeb68433bfb6f77a801de5f3df41b19b09c6380c0045c4d569c12"
+      "spdx:checksumValue": "5f64242ff5aab2b5d6652c43f83d3c1c55fe790c0875db298fd766377c5e8fb4"
      }
     }
    ],
@@ -15115,7 +15115,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8360b28898b69b4be9f09919539c21306472a709b20079d6aa1033b7b7ecb1ee"
+      "spdx:checksumValue": "5b2a66d364a46f5f2f358ad9eae8db138dd5c2ccc7f224022a37b4940e68e65a"
      }
     }
    ],
@@ -15170,7 +15170,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "240e2d07a62f0be2d3a291c2528e3e851f5347d76d96428cb4470779bdf1bba0"
+      "spdx:checksumValue": "ff74f0d342a7b66a1c2f6d91ab53f1385bf21c93504d3b719971d5c4e9a87b19"
      }
     }
    ],
@@ -15225,7 +15225,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ef7d30f5674eab95a8737079775aec534355372be555dec3468f37aa33ebf37f"
+      "spdx:checksumValue": "a2f7bd04ac22404c871d465fe2b45a0f161fc8f3f06dd8eabfba023942e9568a"
      }
     }
    ],
@@ -15280,7 +15280,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8e5e12c62773b10328bb362b84fdefcbd4e3d5992e6597d89f1d5e706cdec2eb"
+      "spdx:checksumValue": "7a2542e4268b764a79812b77c83306117609f66150982bc0200d3e677d9750ab"
      }
     }
    ],
@@ -15335,7 +15335,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b1afdc3194dcd2a237993ecc1d602be54cdc2e587d8a3f8fda56d00f41a7c547"
+      "spdx:checksumValue": "9d1e56eaff85c473d4e7818d6be4924a1d62079f43ba0b91e23314bc741bbca3"
      }
     }
    ],
@@ -15390,7 +15390,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1f9ef96f8c0bff77c1043f4943fdf859024eedbc8cefed219b011027d08ebb4f"
+      "spdx:checksumValue": "b3bc0fb94eb6de93ff1ea66ed06a4920e282659452c40c91e4443ee6f048b94b"
      }
     }
    ],
@@ -15445,7 +15445,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "378a0f70a9351f572202495af59cbdd7934b7f5b46f6c678efa0ac1eb03eccfe"
+      "spdx:checksumValue": "3846f468f4209a2951b50e4228dd2e4ecdf4478d6fd8e280f3e52abf3c87ae25"
      }
     }
    ],
@@ -15500,7 +15500,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "58d63f43e220b20be916acd86435204ab86286704cdb404f0a40f680626f49d8"
+      "spdx:checksumValue": "d95e821eefd2993b63c4e2799e26b7032cc209722b0e3234d1240937dba69eef"
      }
     }
    ],
@@ -15555,7 +15555,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f4610da34255bf714fcec3ff37b56448d8e31f890d8919fd838f1327679bef2f"
+      "spdx:checksumValue": "813da13cc6f8393c10bec4091a1cfe14eeaba26979fed3fb2251a5d81444bb0f"
      }
     }
    ],
@@ -15610,7 +15610,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8011ae84b2af66822a1cfebf372aea4b366937e1971b3c6cf5d70674f6485f3e"
+      "spdx:checksumValue": "95852b179255fe3ef5bf65b344712b251083eab496d1934131f9dbd74d2bd64d"
      }
     }
    ],
@@ -15665,7 +15665,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d6cb955fb396a6b9e82e026cb15113bf12df50dfe294e5dac11d0b917aa52ab8"
+      "spdx:checksumValue": "b3d421597765c3893c8a2556b23431d283af9b38f4851722403bc7078754e020"
      }
     }
    ],
@@ -15720,7 +15720,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "45a0d37ec9d458ecfce594d51988c2f27f51d2a25f0c74fa448e5b3adee2f448"
+      "spdx:checksumValue": "30546300ddc2b7b8e449d637f906ab2466b9ef63cb846d8e03c3af1f1e163399"
      }
     }
    ],
@@ -15775,7 +15775,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "357b6723d2d1e61e22cdb3a4ff1279b99e44a9f520cf99029e4608b43acc6d20"
+      "spdx:checksumValue": "919eb95c092033838e66289886346e8e284b376d48d0a442152ab34a4b249250"
      }
     }
    ],
@@ -15830,7 +15830,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8495d2802d9de510c56c586a3fde93fd18d9f3d5ff9143f60c0f47a577b7378e"
+      "spdx:checksumValue": "55f330150f1d5470b79a7c08e4d91a87215be05fb27d4786d80abfb8bf17b437"
      }
     }
    ],
@@ -15885,7 +15885,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ba1262183fe990cf32521c7d57c12b78a5ac7118f9e2999b57b9a5c00cc64f8e"
+      "spdx:checksumValue": "1b9ad230066b26ff2d3acdb8992d43bf121cb1b5b217361933fd98b2c34d06fd"
      }
     }
    ],
@@ -15940,7 +15940,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "24e807fa1b95de1ea73e6b4572b75db367838758997685d3bbd5391b06026a34"
+      "spdx:checksumValue": "29904d52a578d8f9e8c41114d8134fb682b2f954c2069a3fb68bec6a77dc3e7c"
      }
     }
    ],
@@ -15995,7 +15995,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "96cb8b176f9a275d41a9cfa52e101d9956183ac4229659bfed9fbfd89a714f2d"
+      "spdx:checksumValue": "d6966d25639616bee1bc2c079623fa8977703c4e0b3ae06213758d0bbd0e63f6"
      }
     }
    ],
@@ -16050,7 +16050,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "88f489795598e36c8a59ec6bffd78f1d8feed3be9431927de52afca3f5c91e29"
+      "spdx:checksumValue": "1d17b25c18ac08da44928fca2e2d450147ad4120c6a0a518ea9b9eb20c424619"
      }
     }
    ],
@@ -16105,7 +16105,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2ff19fdd0870fbecc8e11cc74e9ec3b39196cccff58906a401db03367d0b24cf"
+      "spdx:checksumValue": "56fd12ffe22084119315e3f07b24eba03ff9e382e947be2c75f680893a8db21a"
      }
     }
    ],
@@ -16160,7 +16160,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "40feaf41591baaa4353247b08928505e1cdbe330b26a1d0e5449fe0956aa0e54"
+      "spdx:checksumValue": "86d5e68bc2a5f31a46efcff5d384fe17fbb311cab44c8e843afa9fdbe7358dd7"
      }
     }
    ],
@@ -16215,7 +16215,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "46b40cb9b5a0a5f5478a650d6a58b01831e80e6c6e626d324fc53d52a1671ecd"
+      "spdx:checksumValue": "f90afd83a0c07f0c06ccb18d15503b4fe57f58a07a69bee26d2b3cd6199ab592"
      }
     }
    ],
@@ -16270,7 +16270,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7d2a2e462c9a52a41af6e219ec24fe70eb109b258714769a88afd259a0d7281c"
+      "spdx:checksumValue": "315f16c2675da4fc4feaaa78a66ddcabb43b8182c6e40a1b9eb6aec83211b42d"
      }
     }
    ],
@@ -16325,7 +16325,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "86bfd4565153d6bb5827bc55bdb2749debe2274ede6674bd736210367ba522e9"
+      "spdx:checksumValue": "19fa89505b7dde6130d3f8ece421e523f97efa9bef9736264f7b91b554865312"
      }
     }
    ],
@@ -16380,7 +16380,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3fcf7466bfc1232d99626205611cd535478ee7b754df3e57f600177166c649d8"
+      "spdx:checksumValue": "75a54a8aecb21857e4498a5077a0d5a9da14827348eb60531e3d1204e58e800b"
      }
     }
    ],
@@ -16435,7 +16435,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "87404f05e5b4a183ec8a4df5a5ed92cae46d2c8640a338a05fa2809652357eb3"
+      "spdx:checksumValue": "e00d1519216b361faa2f65b8452a25ca364e8e5c309a9dd89fb1153ac1b82090"
      }
     }
    ],
@@ -16490,7 +16490,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3502fd331ef2f477d29dd19e02e3100ef8c7e621844ceb7475bbc7703e7bc067"
+      "spdx:checksumValue": "d7d66ac825e7acd9d93244e9bb9c9a12e6057cd67393cd4b7968a2d3a551e353"
      }
     }
    ],
@@ -16545,7 +16545,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fd5ad32d45ff51ca1521cec516ecf0bd05db5c0479546b5f8a83728b31c5482a"
+      "spdx:checksumValue": "7a1a2a3ab8ee0520e6a003e768435f3e30d7e28180ec3cc08836364e575c13b9"
      }
     }
    ],
@@ -16600,7 +16600,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2b94bd9a2e641a696627ced44c7b90bb5c67fe291f506b43943753349312031e"
+      "spdx:checksumValue": "b0cc5b96ced62826bf8921029e839c9702b27df7803b1081aed32b37b52e1290"
      }
     }
    ],
@@ -16655,7 +16655,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "dd93940e944bcdd2d02e88b29701805092beb010803113dcf09f51a6b33a0c71"
+      "spdx:checksumValue": "035585f5dba832f34e71d47fb1490da736d7776bd1a92423e403e2969c142667"
      }
     }
    ],
@@ -16710,7 +16710,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "289c3a7cf81059bcfadf0899e40157fd73161665b551dc6d844e8014a62a359a"
+      "spdx:checksumValue": "0cf029b159f6529a0f6ec5a0d5dfd92f0dbb7adc36f3e07bed66fa7d4039f87c"
      }
     }
    ],
@@ -16765,7 +16765,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "34fa4b392c7b1dd5313dc57e9f900a731360ebde557e6e9b3fae7cf928b89f93"
+      "spdx:checksumValue": "f862f094b0c908d8e3e0a36839d37718b75920bf045e47559b318308bc06c860"
      }
     }
    ],
@@ -16820,7 +16820,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f712678c54d277aa56c760c15b717a799040f9ff07b3eb5e04b75100b6e0fcc3"
+      "spdx:checksumValue": "162553576d6b2f08a769107e36cee59bb455fa4ab5b7a26e817093f7bb488b68"
      }
     }
    ],
@@ -16875,7 +16875,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b19d58831e393849e0b9d9f80ad4b28619f89be4914e38c2742d1b4b20bb58d6"
+      "spdx:checksumValue": "a614cb50e5ed7ff322ccab3684cc8f24d838479d7e2773271f12457925b66d9e"
      }
     }
    ],
@@ -16930,7 +16930,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bd0f4f10549957558d07d759703786abdcaa37ba016779272da341e154e7a2a6"
+      "spdx:checksumValue": "5df175e9b0ad7ec2439ca5a75a27f4894a6fb0f87f2ec47550cb016cae070676"
      }
     }
    ],
@@ -16985,7 +16985,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "04d1eac5187f8cbf17b72695d751615effaf0e6c1cc65cb8a52df93b319b455d"
+      "spdx:checksumValue": "c4d6155df373ca56be4dbed2b0ad6598357129ffc350e1b0696163935426a27c"
      }
     }
    ],
@@ -17040,7 +17040,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "acb2395633fdca70d3b8cbbd008a66b514fe3b65ac96e839c87e19e86c0fd97e"
+      "spdx:checksumValue": "763a0c1ebea529a9559a517a6466828c5c83b4c835f806ccc7ab1b6e1e962e65"
      }
     }
    ],
@@ -17095,7 +17095,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3f85ff2e9be707ed8bf5ec10b2d43925742b0cb7a164e68f259816429df1d344"
+      "spdx:checksumValue": "3b68587edc3577234a138ff569923498fff6ea9ed6276c0267cd70fcfee0b4ae"
      }
     }
    ],
@@ -17150,7 +17150,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ea018df898ca33768ca6dcbb4a80457e4fe45bd20138e5cf88c98be402a14f03"
+      "spdx:checksumValue": "c4d7831cd3ba33aa023242089e0b30713cb3193f2e6eaa540125ab7365406857"
      }
     }
    ],
@@ -17205,7 +17205,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "158b693a9430fe337d69705329574b6d31b7ba4dc7b3cf4282e3e0b31cba2163"
+      "spdx:checksumValue": "83e5a9b685494a528bc9a163c75ac932c77527da2a09a9990164ce70896be0da"
      }
     }
    ],
@@ -17260,7 +17260,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c41bb065f4c8b2dfbe104cf6ef4368d8d99fc4793a29cf10c81dea24f653f26f"
+      "spdx:checksumValue": "eb9f69a587194865dbe43d2ab6f72670f51ba844065c3f34a793314bbd193609"
      }
     }
    ],
@@ -17315,7 +17315,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "07f2058d9e2b080013cf99d4d08a69c340126c47aa10e1a4603d7433e2a9a4b1"
+      "spdx:checksumValue": "0a9fa56d1f298e1924e384005b90b48f8e17e4bf0bf6076dabaeb1ded241bebf"
      }
     }
    ],
@@ -17370,7 +17370,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "87f32bbfce2b177104a1d3d6bfdb71338798b194e785a480caab3b7ebeef78ba"
+      "spdx:checksumValue": "aaada386dbbcd02f256413fd9d8936ce5550a24199bf00c7af80d8ebce037ca3"
      }
     }
    ],
@@ -17425,7 +17425,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e1b9798b2f0dc29d52729c6d77427b0cc17f1ce0e7016ac48d7c03e0a0b4a53f"
+      "spdx:checksumValue": "c9a35efa0631f1f52ca5e9c14832f0247894a0e2ae56d7b417187b915762d86b"
      }
     }
    ],
@@ -17480,7 +17480,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a6210f5873957186e2bdd60a8464bf8e855647a0fc842ee69d29746b02e3c6b5"
+      "spdx:checksumValue": "1ba6a8589c2af0ce9831aa90494484b0964296ce5f24ab2c32f021b48056fce3"
      }
     }
    ],
@@ -17535,7 +17535,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e8738c702b0e40d3b86053b2044a7c3e809bef0a5ce4410803f90ef164f06505"
+      "spdx:checksumValue": "9f6285daf89a0aec27a467bb317e81b4e21b4686a95ca2e27877553224fa746d"
      }
     }
    ],
@@ -17590,7 +17590,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "97c927d86e6847eb69f777fd013b58b2bde9ffd8efa2bb2ddafd82b52b227d2a"
+      "spdx:checksumValue": "d654fe846ae79cc42fdfbde61a060e0d0473872f314d35c2b3a77f013ab629e4"
      }
     }
    ],
@@ -17645,7 +17645,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1f5edd79892ce65caae1fdde2a3882dd907f9f45e5f3195500feeb6c4f121fef"
+      "spdx:checksumValue": "4929a2ab1cad20841aca5d35262d616ce8cf3af20b43d8ec052040eddf9aaa57"
      }
     }
    ],
@@ -17700,7 +17700,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d74b24a19c95163dc508689528e8493779dfac1754c3eddb4de22ca5b4e65e7f"
+      "spdx:checksumValue": "70938f05c194507d2c35d5f1029e2a9b4f8d8f08e89bd73f07319382817ec68b"
      }
     }
    ],
@@ -17755,7 +17755,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "23c990b2080f94ae97ecde366d96236c70657f85d4f31674ee7b15ae98755953"
+      "spdx:checksumValue": "d9f8194781eb68d316dd50e9e1ebfddcde52bd03188076d09ceb0f00d880e434"
      }
     }
    ],
@@ -17810,7 +17810,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5e47694b0d21ec9cf9aee3c54e8eba35b6a82a99485ec84e42ea225cace794cd"
+      "spdx:checksumValue": "233a79b8b5941a5882c265da86039d56298b3fb77b42f21758389048b926f9ce"
      }
     }
    ],
@@ -17865,7 +17865,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b5092aaf0800c1ed2e80ab0b07454fea113a0db238b32f3a04e806ea1baab045"
+      "spdx:checksumValue": "09ddc773a509009dd44db1958bea8651556353dc888cfce8dd5358d9db948365"
      }
     }
    ],
@@ -17920,7 +17920,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0f794ae2b64b50a0c19ca115917f89adb343636f7795be4db1d68908071cf7d2"
+      "spdx:checksumValue": "006eca14274b21ce7ff47581525ddcebe4a54a242e21d88144d238e686e92984"
      }
     }
    ],
@@ -17975,7 +17975,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3ee010326ea05285d1878474ce7b9e9ba5b903570bd5f543b2de8c5dcd40891a"
+      "spdx:checksumValue": "0975a6249ce98355a60ed8dd15d07abd8c7c96748a92bf0e3f8c3114a03dad19"
      }
     }
    ],
@@ -18030,7 +18030,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "831326f61760b31319cb4c4b568cf9e5c4f8299dc24a43bd5fac86ef5d0940b8"
+      "spdx:checksumValue": "5a68dcd3bb4e2ba2ac5b11232c419e81e60b90222cc3555c977a140c5b9bfccf"
      }
     }
    ],
@@ -18085,7 +18085,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4e5cbc2923d1919a01cdad551f951c99e7de5f26bdf4a9ec1822c617ee7c929c"
+      "spdx:checksumValue": "674ed51bb339d5e9ed9dadd853029ddeeb737ffa52d88e878e439d5bfd1e7ed2"
      }
     }
    ],
@@ -18140,7 +18140,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "49e99e6bc9bde466cb1703f858b16475f6f185e2a793675c790ed6103931d368"
+      "spdx:checksumValue": "f3a3359638375647f9bc1209c93b640bb44ddc9e599e85117a01992890a06151"
      }
     }
    ],
@@ -18195,7 +18195,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f351914988008a78dcb62e311749846bc0417d4518666b5f146c8b32b50e3089"
+      "spdx:checksumValue": "7d9e7d41687171abc5381574ab4c5be9ab7a294eb0ef0455b150ffc61039f61e"
      }
     }
    ],
@@ -18250,7 +18250,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "24dc49bc82649c29edab898e4d38ac0e4397d0168b987d12b291a5b382cd0f9a"
+      "spdx:checksumValue": "8dfcb92fe3a5e74cfbd2637d268df9b8bf099f3b9d04c6e18c38f774b9a1fcdd"
      }
     }
    ],
@@ -18305,7 +18305,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fdfee1edf7bb7c67a4b012741fdce74a4d11c7802e666ca846c5ad2c266bbc59"
+      "spdx:checksumValue": "a19bab037b4a26ef90cc03fa89897f6b76f76e75e96754e490ed6fa97949f928"
      }
     }
    ],
@@ -18360,7 +18360,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0288b4d23c6e24961126ad328d4de609a5f5abaa414550d477f86517320ce87f"
+      "spdx:checksumValue": "76a80b52fe41bbe327082f9a02ef5eb4d31e69f80126b6a8e65a1f03521f2905"
      }
     }
    ],
@@ -18415,7 +18415,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f7b9801baf2872b1143120d3bb5a585014db1c0bd6e6f48031a1035a57231a4b"
+      "spdx:checksumValue": "cad57882eafc3a38f52b93912af9aa192a336f44b5a0b0269bfb878ff084700c"
      }
     }
    ],
@@ -18470,7 +18470,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7e2fc5abdf98ddaf035f8e7f8e5be6933d2cc16f4ed41cbbf620744aeed86946"
+      "spdx:checksumValue": "03bdfd8e20cf57ef682ff2559865f0452dffefcb2f7420b04a3bdc158d2bc5f8"
      }
     }
    ],
@@ -18525,7 +18525,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "50f2cb7abdf494f093e523ef93b9ba39a0877aa04914241ccd1e84b21753db27"
+      "spdx:checksumValue": "df75f286f6727f0a81c0a17aba671642fc0245ec62245f4322eac0673b1ddfdd"
      }
     }
    ],
@@ -18580,7 +18580,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "860da0086b317f109a64e09a0f944ced2b23ba4acb59209f1c2b07a1113bbb56"
+      "spdx:checksumValue": "c04f08ffa4a34e2cad8a63088851d8c8cb30960738c592e4e602c6c254f721b4"
      }
     }
    ],
@@ -18635,7 +18635,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "10070a3063252775f2def87ff9b59ab49025000beae8706042e6f72b1496e9ce"
+      "spdx:checksumValue": "ff6fbeeb96bd2952eef066361e7aeccd3f981f8250f41f0cfdd2bacf3e5cd755"
      }
     }
    ],
@@ -18690,7 +18690,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "273ab1efaa52a2ae34fb5ff8938d7a9331e9fd0f5439d351e7d38c0b327d3e56"
+      "spdx:checksumValue": "0e1de7fa50e042f2558a0925f0c8883bbcfe23d54d8462ed95c61fd2f1e284bc"
      }
     }
    ],
@@ -18745,7 +18745,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7022d372c34933651c05b3fdc99255fe8f4f0591e525920376b31c085e3d96fe"
+      "spdx:checksumValue": "da4cd8f73a9b8cf7452fd94b0337b16698c39936bfa4905615e82b0bc770604d"
      }
     }
    ],
@@ -18800,7 +18800,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5d4b20e7c91e46473e9f4b55a4a2cb81ad6d7989d721deed1898197cb0084e9d"
+      "spdx:checksumValue": "8c29a8e91d7d7e6d7245291d9ec7f82b8a833f30bf65ba129b90fab1ef9b262c"
      }
     }
    ],
@@ -18855,7 +18855,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d3e7a699771b5040e819a69f5cba2646cb8b0b0e3c4fa9d9f22e3b78f4e1a273"
+      "spdx:checksumValue": "3b8cfc76ad3c58c3c08e535d74a4358a985b2f8c694e6cad39457fa5dc2433bc"
      }
     }
    ],
@@ -18910,7 +18910,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c3390310a62ce0082e4376247c6208832331e6274f4732ef6d8fb7f8d8e8eddd"
+      "spdx:checksumValue": "acd0924e7131dffa7d3a61c4442061e39627db5670e2b317f338ead306f935e6"
      }
     }
    ],
@@ -18965,7 +18965,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f8cf7d24bb666b01da410f944c7b879d52bcda6598d4ec8d8a06f521dc5c793b"
+      "spdx:checksumValue": "4406eaa12d18fe6111ee4992560f1858ce082349ceb2f563e57397990cf6dc2a"
      }
     }
    ],
@@ -19020,7 +19020,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "95e05f2c9454197c009ae49bc740d11bccbe5ef2f87e3f5506318794724b43fb"
+      "spdx:checksumValue": "e34f7f541423dc89b4e99dd9c7d3e6e5a177ddec48e80e60dd85578a865cdd2f"
      }
     }
    ],
@@ -19061,7 +19061,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "875",
+      "@value": "936",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19075,7 +19075,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "514e9f53654e23ff0f312842950735c64c968e5c86d1c77593987f31b1042d30"
+      "spdx:checksumValue": "10363c09fad7244c1ba6f700df0b0589ff3b81ba2a732d33c288dec9d0c00532"
      }
     }
    ],
@@ -19130,7 +19130,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c79eb642961c95f04b6294e21f333d19946b9d07fda87da9d2b9b7e8bd62d3d8"
+      "spdx:checksumValue": "e7add161ed4e46a5a165bc1ccd0fa30b1b7da63b6ca01a63b793c4b437ca8ac7"
      }
     }
    ],
@@ -19185,7 +19185,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c1337cbc0acd4427cc986638134c683eb2f67a7d2ffb4e071e34ec49c88d6ea7"
+      "spdx:checksumValue": "8a667480087336c6bb97371cb8267d1ef27aa087e09b530c9c331be5fe4d301e"
      }
     }
    ],
@@ -19240,7 +19240,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f038076e2cbd18155f59ce3985ca2d2a6e3b73befbf92b5cc4abc40d5ca384b4"
+      "spdx:checksumValue": "fe1b3fe2d603db3a242e7ac2b68f4bd38a7a0650a307ce1498762af881d92ab2"
      }
     }
    ],
@@ -19295,7 +19295,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c6d1fedc7843ba89ae8b9e4e6de495013cd060e499f36223be257d953ebde07a"
+      "spdx:checksumValue": "0776ff166b8bb25c7650b2f719e65f0c09d81bd423f8ae99ad7e2e2a76167d58"
      }
     }
    ],
@@ -19350,7 +19350,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a605bcbefe173d04d31d1b568fa67b8a0a78a5bc5bd3a7727bb4c5f07e961a3f"
+      "spdx:checksumValue": "6c2c2992e43c6ca724c6c966b3f6730d093e398184a17e654ad50901812f297e"
      }
     }
    ],
@@ -19405,7 +19405,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4a13781e870b8cdc5dd8fbfa87048a248329b6c750d07b3286edba5e6e17fbfc"
+      "spdx:checksumValue": "a20388ea823af4aa4834623ec4b4e4c0cf3408db6126ebd45075b998afe1882a"
      }
     }
    ],
@@ -19460,7 +19460,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "53958ad2eb79f8fc3bc8b2a9a4307b093b46692e5506874ad7909720d9f0a441"
+      "spdx:checksumValue": "10cd949a4b20b890dcbb2132dc85fc0600e5c8fc28a54bd20d3afe2e0dbe6fac"
      }
     }
    ],
@@ -19515,7 +19515,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a99e9434efe04dadcfb96bdf849e5b4afc20594e78351e3307e301055c9dbaa4"
+      "spdx:checksumValue": "df2e021f02041c9cf295c2d87998cac34b8618810ff5222565cd936ca8f74491"
      }
     }
    ],
@@ -19556,7 +19556,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1280",
+      "@value": "1281",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19570,7 +19570,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3ac0a366761301df9e8e405995ee3b5b34961ab9f188624e535a71ffeecc940a"
+      "spdx:checksumValue": "9d431ff880a48ebd460fee4250b948bec28347c4f835953a35fd752fd323dfcb"
      }
     }
    ],
@@ -19625,7 +19625,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0b23b6b59563f3dd982590a1a240d49c2cf980132fe10146e45d80e8455903f4"
+      "spdx:checksumValue": "c9c26210675c45d9f35467d934ecb3f8bda30185e155ab864d1327a7998105fd"
      }
     }
    ],
@@ -19666,7 +19666,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2466",
+      "@value": "2512",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -19680,7 +19680,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "da6f44aaa19df19bbd1017d5b966ae757793cb5d925af124724167fc23b11e56"
+      "spdx:checksumValue": "8b565c30d6eeb7e2e7de988c944924e7ce1bf4e01b017f057a09d0e13c91dad5"
      }
     }
    ],
@@ -19735,7 +19735,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6e72327c42459c56cae72fae7e40ee92e84d5f5a6c49734e5b2773d235fef3e8"
+      "spdx:checksumValue": "44393b04c9a036a60a5a0be8faac6616fde630b2af08490aa6a8bd8588cf87b2"
      }
     }
    ],
@@ -19790,7 +19790,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6941c3c0fe211047151c379313f9a9d94d540c41001727e1a76362aeb509b848"
+      "spdx:checksumValue": "227243b61bf635596820922839e169cd0e49781c212db4b17f89766b32fd8533"
      }
     }
    ],
@@ -19845,7 +19845,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "049c7230d7ef0fe1b1edece98120241e8a55dbe196d145502ea1cbe7d4b958e3"
+      "spdx:checksumValue": "61320adfa871e4ed58b1c851c2ffe1a772fda814e5de2b39c4b437a69700f9c8"
      }
     }
    ],
@@ -19900,7 +19900,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e431b2caa17c7735753db70f9a2e69b6b29f32c0de26f5385450b995a253dcb9"
+      "spdx:checksumValue": "d5bb06d2ae3f96eaae409a268fd706b9192d0d396500d01731040cd49338d1f5"
      }
     }
    ],
@@ -19955,7 +19955,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2f49c3b29b132253fdf07332406b574981986734e3a1bec4db03404accdf5dcc"
+      "spdx:checksumValue": "c8f14ac5cde2e2a497a40a199392f7675564d05a7b8ffffcd4de4ecb3fbb9854"
      }
     }
    ],
@@ -20010,7 +20010,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a33feaba7a0ebac059c7c727a7b900354fd1d0c7bf915e663bb8a204d4e4e3cc"
+      "spdx:checksumValue": "ec4b3d89d61a87d992af455ea0a0b37aca197944be4e3472234f5afabad3360c"
      }
     }
    ],
@@ -20065,7 +20065,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6c84fe37f86e3d76a96ef5f1c5b0231cf7483f9c16307c8272fa9fe556a752ea"
+      "spdx:checksumValue": "6a8fc2c1266ec197d7dc6dd8514afff4f4dec4897b5b4a2f4da60a27ac2a5d1a"
      }
     }
    ],
@@ -20120,7 +20120,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d05823f953cccce572834b51ab396ff985db87a4973860dee225c5da3b914c49"
+      "spdx:checksumValue": "e62718ed59183e0620dbdeb5d1f932e9f102ea9f534843b13a056ad501ed56e5"
      }
     }
    ],
@@ -20175,7 +20175,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "2b89d55153a7af3546d30d6bc46523875eae1edf0aabf91568dc56fdfdd783f6"
+      "spdx:checksumValue": "83a2a095695c87182fc3c9a645f6a861b02cd4c1795cfabdde774939c38723d5"
      }
     }
    ],
@@ -20230,7 +20230,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "cef526a976b37cfd6619e51fe4a96605b68297cd35b753e04b80722a029a3c46"
+      "spdx:checksumValue": "5e4c3b211548f70c7965922fe4b003fa20b01bd9309706db47d96a6ad4a8de23"
      }
     }
    ],
@@ -20285,7 +20285,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bd9b74ab4a4c5f9f946081b0626971ddb344f312ad3fd3a47cfad081198d9476"
+      "spdx:checksumValue": "7e78927f97712d8595eb793ab7f43b8d20a0e2f40b99a8bc2d9e7543d3448dee"
      }
     }
    ],
@@ -20340,7 +20340,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "06d68cd8a859cdfb891d9f33fb678668797274f5dea18b8d4599a17774de4b43"
+      "spdx:checksumValue": "60659fc71b6a2d3e9eca9b0e9b47fe6ed33f6631286c7b9368d44998bd711271"
      }
     }
    ],
@@ -20395,7 +20395,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a623ad8a59cd1731da07ae07b25f581319fb58d3eb5e4e90cf6eedcefca78608"
+      "spdx:checksumValue": "0aa095a1021e6470443fc2ff615860f1844a79dd718627ba67e94d003dbb088a"
      }
     }
    ],
@@ -20450,7 +20450,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "95ba38271c88059abe4b9e86118a1800550620a2f79d25afa6220fcb8d0eabf9"
+      "spdx:checksumValue": "14a2af0c9f813d8ee6c18c7a2a1c94b7f833b0792a120306ab8f075c1b6460c0"
      }
     }
    ],
@@ -20505,7 +20505,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6fac49b64e79974a6a95f47d35602fe03689d583c6c3d772e7f06096a4bd679a"
+      "spdx:checksumValue": "c6414b9627b26bb26e229b5dd4c847db8fce084e4f6a164319a9055bf13110eb"
      }
     }
    ],
@@ -20560,7 +20560,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "52179fa00a49c12fcb9e06497f4a0a0369b883624ff55e2cb81f13e16790ffd9"
+      "spdx:checksumValue": "669bdb9c44707d101528edfc7dad2d8156f96869721853f93e9f7fb93b57ee71"
      }
     }
    ],
@@ -20615,7 +20615,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "cff4205c0e5ae115af0d7d27ad8942beea29e2f03c688285fc579475ddae37bc"
+      "spdx:checksumValue": "7173e199134de2534a8b803b38fe96bbd5f58d9863588064552f6ad954209c20"
      }
     }
    ],
@@ -20670,7 +20670,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c50378fa182fbbdbb6cd9ae9088328d38e8efb19e6eac53d0eee58ea3687da62"
+      "spdx:checksumValue": "66ad0ddc6be5ca2486d78544237397c095fac388569ec153ccaa3843ae6343fb"
      }
     }
    ],
@@ -20725,7 +20725,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9e41c4bacfde6a55b738ffa705a3f37e15f38a08b8f52344690b7debf5892e8d"
+      "spdx:checksumValue": "0791a29855f07bfcfb76b8e6646000ce24752c89d797c0d98592d9fc14d36715"
      }
     }
    ],
@@ -20780,7 +20780,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9540c53addd631242c96a8be123a5a407296d666dd07c79f9cf6315825d28b24"
+      "spdx:checksumValue": "5e5e4be35b1dc74ddd08d5de6803d16bfa8577dc77e647124b94f47c9157e241"
      }
     }
    ],
@@ -20835,7 +20835,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "111a6b8a557a073432ad3877318bbaa048050a711a2a0fd0499fc0b3bf8791b9"
+      "spdx:checksumValue": "96a3c8a40f13881381b0280285e572467332906c94dd8d263c26f37f17b9223e"
      }
     }
    ],
@@ -20890,7 +20890,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7ac41e365fc51ae12ee1d6dae56246f1404bb52b8a14e9fa1891b5a86a2d8f9b"
+      "spdx:checksumValue": "7754dd8763d79c50390d3697cf251bfcc35f7b4e716023f2ed436eb8c2ec3e0a"
      }
     }
    ],
@@ -20945,7 +20945,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ba94aaa4a7cd792bf9a6cf96941f22b907d02e65924b33fa6fc548adca7f2072"
+      "spdx:checksumValue": "2e824569685843a278ec3fa41820486b4adfcfab40139cb711a4f65943da8c85"
      }
     }
    ],
@@ -21000,7 +21000,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5470463006b885ed513d7c69c682876098ba252ffe63c095c27322f82c3d91d0"
+      "spdx:checksumValue": "f860d9b6477ca475da44acb9b1534fcd21d5fe9af456bee3d224ad347dd8d64e"
      }
     }
    ],
@@ -21055,7 +21055,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7aa9bebd91f8166805e423302bedf101dfc5f6509bfd8fcdb687f7c84a2a3c6c"
+      "spdx:checksumValue": "8c423da72b98c2969fb6d8f78aea85b5dcbf5f4c22b7b9ed1e0b7ba58140e705"
      }
     }
    ],
@@ -21110,7 +21110,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "53691df9416bd7d47b3eaa8001ddc1c18d669f63781cd59cf66d609ca218ad4e"
+      "spdx:checksumValue": "3687977743dcc850005c1fb723176f8ad44c299769017b54cf578a2e7576f853"
      }
     }
    ],
@@ -21165,7 +21165,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "cfa7364e6e64a235bbdbd3766ab1ee48e52d198d0cee4bedd18e496fca8a3075"
+      "spdx:checksumValue": "3e5876a90509fe43d0acc3432bd7e320d69fe9efc5876f45d9b4d8be35416188"
      }
     }
    ],
@@ -21220,7 +21220,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "599b446307394357bee6462fc8a1041b6d504c6c05e9f2d199b4ef3d308a4de4"
+      "spdx:checksumValue": "8c80811529272022ff4da01e576e13e6774b5be88408ee73c33b3b3079546611"
      }
     }
    ],
@@ -21275,7 +21275,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7572baf9fd0f0e263919e5032608f03d05a3ab861b2ad0e8a53d5f41f56effb1"
+      "spdx:checksumValue": "76a9c8b5f9927c04b8179c49ae1ac9b638ebd536b9945ebfe816921bc4589fbc"
      }
     }
    ],
@@ -21330,7 +21330,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8d956f2da26894a2b13d43e7dcb8ba146320e9dbe90e27f67fde1a990ac937ce"
+      "spdx:checksumValue": "dbec3815fb6aadfa2bd803e88796362183c74dd7c4f19a159b6955b3cfa5fe16"
      }
     }
    ],
@@ -21385,7 +21385,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "82cc74a1092e3bdbf91f5436d45cd4ea00b39c4063408b1338074a11f26ad85c"
+      "spdx:checksumValue": "d1a462a8dceea2bcfbeb801f40d1567313733d9336f265504ff62bae2277e847"
      }
     }
    ],
@@ -21440,7 +21440,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "10fd8466771122cca5bac6d1f295252a5c09f77afc06da59fdab8165b02a6826"
+      "spdx:checksumValue": "00008e4a2ab321107ad7b7b25933e164425c6ef4b5773ef1ad627649ea8d7a1c"
      }
     }
    ],
@@ -21495,7 +21495,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0d4ae5f85ecc4bd448ae5105f223401d8860dcdde724c9e8c215971d695d655a"
+      "spdx:checksumValue": "8f4b842fec5478f3d98ae4713d249a10b5b3c3140ed776bee7b021fe6d00d33e"
      }
     }
    ],
@@ -21550,7 +21550,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "88c4b37a4e4bd13aedfecdda5e2d946453e1dedff7497f83ef6ccc37ffab0bd9"
+      "spdx:checksumValue": "2820144d29bf886759ff9967a270f8cd2930139abc3b0146759ba740decd1928"
      }
     }
    ],
@@ -21605,7 +21605,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f6464b3e1baed4781a152749994d7164112885adb12de206f779ada9a15facf4"
+      "spdx:checksumValue": "357282c5efae7db6bf906628defeea1e612b4ed37d5c7d5eab68c7746fe0887d"
      }
     }
    ],
@@ -21660,7 +21660,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f4ec8222698dd6256f74ee69db1774e8bc56d2fd372c9e120b94d0f94b3bc0ad"
+      "spdx:checksumValue": "8818f61248218e2a2b0c74ee1a2aba0c98ca1cacc7f16ab137b7f6ba4d6cfd81"
      }
     }
    ],
@@ -21715,7 +21715,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a4b7ebaec80690493eed9f9bed1ea08440a547571d8adecdbcba3e2d8c74368c"
+      "spdx:checksumValue": "9751101e613e1f643ddd77ca90788a1d08f76f8d077ed837b221572c4a6a607e"
      }
     }
    ],
@@ -21770,7 +21770,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e62e4fd285b4f6d5f7a8050bf9595e97cfd2fddb7f7d317d12ec9657d205961e"
+      "spdx:checksumValue": "6325900fb6f3da38df18f15c8f7b513ced3d64d9335582405aebfa14d0261943"
      }
     }
    ],
@@ -21811,7 +21811,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "658",
+      "@value": "719",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -21825,7 +21825,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "44864bedeea95eaf4ab90f0ce2c9bae80737164c864126a4ce3a580d92affc0a"
+      "spdx:checksumValue": "0d682103e0a5ce0b5c96fccdff784f3d97873d9039f1300faa4285ca35ab31ba"
      }
     }
    ],
@@ -21880,7 +21880,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ecd5f94cd5c1236c39c0eb98adfe22c8cc7d445ceb7dbb523c7b833d5f125e78"
+      "spdx:checksumValue": "9aa41f90eb9b5b12784a7eebbf8a9b188eac461ec72c4c26c9f7a9412edeca2b"
      }
     }
    ],
@@ -21935,7 +21935,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "799dbce73d8d8985701094c9a8e545ced8c7f38baf24e7d704c0c0d0d29aa956"
+      "spdx:checksumValue": "2366dab2a72c63d44fa9b7b2e2f4aa9f72dba0a31a31316a3e4d456dcb7b44ee"
      }
     }
    ],
@@ -21990,7 +21990,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c72085226d5415a6f074f0a0840994fb0cd83937ae878ebfaab44063854177c7"
+      "spdx:checksumValue": "f985663245f49a457a34e11b05e9fc7098d4c8815110a0ba4d38a2e72b3e22b2"
      }
     }
    ],
@@ -22045,7 +22045,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1090998c0b8a400bc9107749d924236e386de42f1a033a9c8d8746c9387e013b"
+      "spdx:checksumValue": "f7e778dac19ace9295a436c09179e367b5036733b9a600288eb14aed34096c32"
      }
     }
    ],
@@ -22100,7 +22100,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "297b1f3068766558dce7dc21a6fde23093fb1f801b8d091b138804ffcc097613"
+      "spdx:checksumValue": "6eafa1e9d64672daced3beeb67d189fda2d1dfd02ffd689ca20e55a99c80b5e4"
      }
     }
    ],
@@ -22155,7 +22155,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "56bc1d9057f48c173f83bda2abbabd1ff57166e1d62b9e538bae7264a4b6d31a"
+      "spdx:checksumValue": "7a9581c52b8b7d2806fe08610afd6cfb759996dfa410643894cb572cd45684b4"
      }
     }
    ],
@@ -22210,7 +22210,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bb2f67e8007adb04a45311992a4eb1deeb2be364b2d25c2797a5cf472f0dc12a"
+      "spdx:checksumValue": "21b726da2f66285b3c504c1346332b4877fad202508aed70c0af18899ddf3e12"
      }
     }
    ],
@@ -22265,7 +22265,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "8541bde61eade6c1cb713b65040f4bd00f09161eb9a3957a552f822a5036b1c4"
+      "spdx:checksumValue": "407e9a57eb160d398fc5ce21c4f6fe76b02b7bda98b087ca0111b1dd2586b995"
      }
     }
    ],
@@ -22320,7 +22320,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1461ea3b5290d4c4f5305e7d6860ca9aedf695d19d0fcd8cc8a19fdc23849018"
+      "spdx:checksumValue": "815624b6abd50d93f3a91816d77353a09cc481e6d5b61a702a26c296f657869a"
      }
     }
    ],
@@ -22375,7 +22375,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6a55b0eecd037e66ff3b1a0081da0b40a9cd4ad137feec801fac43ce7af887ca"
+      "spdx:checksumValue": "5771889037bc5feec7675ec6df784ed31c09e1525daee79abb89939192b64eb3"
      }
     }
    ],
@@ -22430,7 +22430,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0721226ff5b06495e73ec0c684cf38816f6930894e68ae2e297e6d47f55a095a"
+      "spdx:checksumValue": "5d9ef06f5c847b5dcb6a3bb18980a1ab666e223730d10f4f4fb34c9d395191ec"
      }
     }
    ],
@@ -22485,7 +22485,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5bf8e96a59c8d0ba366a779bf9ae5a4cc6c58ba506243e545eda9d22ac8796e2"
+      "spdx:checksumValue": "e670b9c6a873b4570e72f9e75819b346a8d1d13f76eb0ef508ad10f63a169721"
      }
     }
    ],
@@ -22540,7 +22540,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "cd5d5791d94e9782a7491c61cd7908e3f7b817fc697843994278c69e92e26165"
+      "spdx:checksumValue": "4403859e6c1c2045c2b53b5579326f56104c5d72578fd3c84dd62fc68a29a24d"
      }
     }
    ],
@@ -22595,7 +22595,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "ec93d191b2225f4371f595a13c17bc3de936992c3fe240e988279c0766afcaca"
+      "spdx:checksumValue": "14ddd39c4fb10904356e184512182e5e0fd8602a04212abf682df7f1cdb3a08a"
      }
     }
    ],
@@ -22650,7 +22650,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bbe43b13158556fabda365cdbcd6342840a05ba0611c005ac49795ffadb148c3"
+      "spdx:checksumValue": "9ec199b8faab4a48a353b82675f9f04650b329c0ea041b44cf9038de36ec68fe"
      }
     }
    ],
@@ -22705,7 +22705,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fbd683c348d92358039372dcc716b1247693f4743251d39ab8a2a22ac55d74f1"
+      "spdx:checksumValue": "d8f68ded1d5f491f7c9a8c3a4762b4857830b950f9a1c81454c272d4e2910ba8"
      }
     }
    ],
@@ -22760,7 +22760,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "821f0c86a3cf8cf44ed4c357ac4f448831e6f3ac5c96ef3d31b4bfe3d820ec6d"
+      "spdx:checksumValue": "5bf2dd6c7225eed3f34fc02bfe08774db5c8a14051acf567a5f2fe08458e83ce"
      }
     }
    ],
@@ -22815,7 +22815,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f149e6b2203a4b934ce787ca2ac001f2ea54bd25a414dbf522b1314dfa8c6c37"
+      "spdx:checksumValue": "f142cc9e1fe19f9558ba9dc02fde97c4ac2c431ec99a278d69c6e57acc69340e"
      }
     }
    ],
@@ -22870,7 +22870,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "692f417df709491a1912cb2c75facd32832229e9c71e2add958566fd85fe5450"
+      "spdx:checksumValue": "14678793a57fd07c377430f5c001a0996e7861990f5f2369d69fe1dedde9e48c"
      }
     }
    ],
@@ -22925,7 +22925,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5a21560ae81c221fdcde153f4cc15845a0b1a8cc9b782480e986f4b72bae8d0f"
+      "spdx:checksumValue": "126a76f9d363e9e5ba8761c330c585b6ff8e88c365317bf5b71a60f7c5b146b3"
      }
     }
    ],
@@ -22980,7 +22980,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "04e1631167f658b753355072c41abd7ced52059e18c9724e8b32a5805b8afb6d"
+      "spdx:checksumValue": "14b87d9c2cb266f27b4addc53fe0ed01932ba8d5033265039184eb7ce101e6cf"
      }
     }
    ],
@@ -23035,7 +23035,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "db7ba1897526b8b126a58211a19672b8a620029cdf4cb222d97f8d6b2247b8d4"
+      "spdx:checksumValue": "0bb16d21b5152d43b3c7e9428cb5a5fa0bb058891bd5634066db45ecfb920ea1"
      }
     }
    ],
@@ -23090,7 +23090,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3bbc42307c9c41d7ea718175644792a7f044938dff978aa7433926d34fa7754d"
+      "spdx:checksumValue": "8501ceaf155fc048667376f6de919e0698737adfc27f238c8773d9ec5627af97"
      }
     }
    ],
@@ -23145,7 +23145,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "11b4a32f2f7a898ef33e1c8e07cca7db5c7e47155b38eeadce9df51e8a8bfaf2"
+      "spdx:checksumValue": "eed0269ca76c6855f08e891fd11a950162086b6826a62e7a7007432dea2b04ed"
      }
     }
    ],
@@ -23200,7 +23200,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b4190793f6c7ac3f11e5d0cb1043f4564f97ab983f93f595020ab8826819b198"
+      "spdx:checksumValue": "dfe55e309089a713e0851c145f61bfb9bf594c58b5371bf0210136b187e1e502"
      }
     }
    ],
@@ -23255,7 +23255,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a2869c46f3b2aa0d39f3fc5fda718c88e154c1f06614fec663e65c99acecd5c2"
+      "spdx:checksumValue": "c55122403ff5a460c36de354c249b83915feded352bd8d288369b5841841a812"
      }
     }
    ],
@@ -23310,7 +23310,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "776074f488f57aae57fbfb3c866028e38aec87f3a0d9fde3f15c5cfe770dc377"
+      "spdx:checksumValue": "7c210019bd4591d481909656a3646c53a3486887ddade912a70385bc3c5bd30a"
      }
     }
    ],
@@ -23365,7 +23365,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6b177ebc394a7e93248c7641a7268234b328c7cac6456f1bbe140360b6ce03bb"
+      "spdx:checksumValue": "ddbb99bea3b2de81373a63b74fb84ea5aad0477aebf108c7a6a07289c38c239a"
      }
     }
    ],
@@ -23420,7 +23420,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f3e1ef355c0e622bcef299de2fa6ec31fe04877955b5a4dec52f27a403240631"
+      "spdx:checksumValue": "1f10f4582ed9bc0a13089c40ea605dad0c79cd5d9ef06f7f679900c7e4dc47a9"
      }
     }
    ],
@@ -23475,7 +23475,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d6030096f7a7883f752b75825a2e93c09946a5f41c6131e6e98fa13978bfff54"
+      "spdx:checksumValue": "f8f0fc6f79d874eaa8812d30b15151bd37f598af1288f0e75518f2e263108f6b"
      }
     }
    ],
@@ -23530,7 +23530,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e4ef5b8cb2702182b8ede3cead69b8522692a5935f44503ffe2d6bcdc06100e8"
+      "spdx:checksumValue": "9b3abdaa5a0b9eec4e38ac567ea4a7189ddd4f171253da418dd2fb59463a8862"
      }
     }
    ],
@@ -23585,7 +23585,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c15c2f7fe63b72754cb957c4e96b901be095115031e3d48b673cfd044b8af4f4"
+      "spdx:checksumValue": "cf7348c204994cf7f3b39a2c28a0f3b668c6948a4757594b27783fbb84df1cb6"
      }
     }
    ],
@@ -23640,7 +23640,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3738e9046f041dba4907bb860e45bcd87cdc57f5e61c939b1ceade28a5dfe166"
+      "spdx:checksumValue": "3743ef806094568064b26046969fc9b5e96a56d2c1d9bd84743d3115c468f9d0"
      }
     }
    ],
@@ -23695,7 +23695,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1885f064e79cd424b70604290fcefe7c76f3d470cb2473a4fe074ae1bdf60eb9"
+      "spdx:checksumValue": "8680ae4242007b508b533fac80b3ccd1478dd037c8facffa68fd764ee94f91d7"
      }
     }
    ],
@@ -23750,7 +23750,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9ff2c354d374a9c8e43e5074ab633675c392fd349138f701b93e55bb53c9cd86"
+      "spdx:checksumValue": "94b99eeaf0188b11394ca6bbee98464355e8649b9ffd4af8388325714dbb500f"
      }
     }
    ],
@@ -23805,7 +23805,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "81632fbac7658588108dc543e41f908c3c732631a71635522f102fc69ae1f314"
+      "spdx:checksumValue": "30bc09407598590e0ff9e59115a1ccebe5449980285588de4fb2b832ab0268ec"
      }
     }
    ],
@@ -23860,7 +23860,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1d4df7e307530644c2c179cb961c17d56a388c4d97f5d3c95943ac2557851afb"
+      "spdx:checksumValue": "a0d1d5584fc008472272153ece506963eb73d0eda18c37fd273bb498e5729d12"
      }
     }
    ],
@@ -23915,7 +23915,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "b473aa878de6bcfc55fd49ccb62b4b14b53c25f4d7af995503494b9efa85224a"
+      "spdx:checksumValue": "aae36ed854a1e22f1c1214e9a0502b2c9828344d359de34d191e1fe4b004592b"
      }
     }
    ],
@@ -23970,7 +23970,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4fbc9cbd1d64d080a9c801f891213b340b3c56ca4a986b0a7c22519a855a6d96"
+      "spdx:checksumValue": "cb5cf178e0df54e5b09ee9c5e0c2acc2130681b5f02376edf77750f8f2805f59"
      }
     }
    ],
@@ -24025,7 +24025,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5422c555a2b95d20d03bc5a71da994e3a43a7bc8ddd5cc7fc4481e710e21c52b"
+      "spdx:checksumValue": "b269f09dbfa73b7854c9d80f8f6c070a9d36d35010d4947616204b8132a15cc1"
      }
     }
    ],
@@ -24080,7 +24080,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "06655f04c22e65a437b34b518051550468f066169d3bece12932c6b250c08518"
+      "spdx:checksumValue": "138e8ae1c5aa886fd58d89cc05393139dc46e08779a4c29e918eeea292a53e42"
      }
     }
    ],
@@ -24135,7 +24135,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "057e35eb727241792f4d20d9b0700e07bf12122a9b410e05beee8849edb49897"
+      "spdx:checksumValue": "0b0edc61f45a05fd59e85e0b2e6ba26c76bdb06c95479fa187949e12869748d2"
      }
     }
    ],
@@ -24190,7 +24190,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bd18d9b7c22087a9bf1cec2e4469f4b01a52250e5e77f7d162d8f2ac1ea7f650"
+      "spdx:checksumValue": "94d86ce17fe3a94f84bddd1bfba0f361c7cd818574248a8fbb0b73bb695757c4"
      }
     }
    ],
@@ -24245,7 +24245,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "98b9c78c72d8472d69f74c414cd804333d6b4d842e81d06d5a18f88086539018"
+      "spdx:checksumValue": "c7297ce9fdd870caa4ff4f35cad219fdcb3dd2e6b63988c83ef72dc8bc597195"
      }
     }
    ],
@@ -24300,7 +24300,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e9a9922aa85c600140d0524e1c6c78167f0e6210412c5aa800a9332041b47a1d"
+      "spdx:checksumValue": "a3e9481b0ae0da103622615b407bf4db1c5a3880a7bf75dd20a5b838c8af8d89"
      }
     }
    ],
@@ -24355,7 +24355,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c00bd8d98fb4b28b2b0bfc7f13150d6cea644ce864c6257ec8b9c1e657d5d708"
+      "spdx:checksumValue": "acc24dfe2e70760a3430c3d48d5ed11a2b65e9c77a2f6d04e189653e299024de"
      }
     }
    ],
@@ -24410,7 +24410,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3f36788d5ad6d110b0194a3184cb5bc1f4c9e1d6258a2788ea058d2de49a1619"
+      "spdx:checksumValue": "a6835e079095fee1ce96b2c93e5cd37c3dd6eca19e0c878507281921ec202e58"
      }
     }
    ],
@@ -24465,7 +24465,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "44019a713025d57c9b4992b76f300d37bb30122b3354a6bf10b9073d8a437cfb"
+      "spdx:checksumValue": "d41f13417ad4e89dbe247b302d05a76f0feb9a4963771b2bb9497cb1d6f20e3b"
      }
     }
    ],
@@ -24520,7 +24520,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "4aa307bbaeac1966daa58db592600d3d3796a10a6f9979002b5c0b88866e4280"
+      "spdx:checksumValue": "668dd4dea804473ca789ff6d25443bda10aabd1a466b71f5f1311b8a83256402"
      }
     }
    ],
@@ -24575,7 +24575,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a3efd81a9bcd2b119cf17aecb6c522cf3a3ffb468014547245c6efb8f6c42792"
+      "spdx:checksumValue": "a2bb24e2821981920a7d9453bd1806856cca9c42ef4cb4e1e64eacdd1de443f8"
      }
     }
    ],
@@ -24630,7 +24630,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "163486e06897048c5be0d6458c49942fc998f18b256db2201074f91ea5f7e5cb"
+      "spdx:checksumValue": "bed71ae55c158f16cb66dbbf287c233ac387067a57154336a4044b070843051f"
      }
     }
    ],
@@ -24685,7 +24685,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a78e51f2acfdff49ce03c097362605928d189f3fe3f5e8b71e237074087fc01f"
+      "spdx:checksumValue": "c88fb26784d9cf5fd6e1b9457df4a4a9785833f8e5002692ccf5456d1a57bec1"
      }
     }
    ],
@@ -24740,7 +24740,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "3d2f3325ff001e8f60748c275b739b96dc4a02e5128dbeeead1c006faaea40d5"
+      "spdx:checksumValue": "f86c1950507ac721523b7430275bb04489f7f45674f5b5e3a957b4c182d8068e"
      }
     }
    ],
@@ -24795,7 +24795,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "fe098de4233c6478888b50d54ee27925b3e22f34ca0457b6de2cd96dc84e584c"
+      "spdx:checksumValue": "b3054a9217e68f15b52c7bf9c65759fd80eee75fe6b77cec3b1293eb332c0fbf"
      }
     }
    ],
@@ -24850,7 +24850,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "7a3cf7f1da3b1c67cd24a8349ebc53fb780ab7ba79b802b0f3a58d5136672768"
+      "spdx:checksumValue": "7eab53dbb76661a34c0f9632380369dd00e1f542fe09722b49906506aad59122"
      }
     }
    ],
@@ -24905,7 +24905,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "c1ffe5216616f779850ead9f9689d3ebc2c5416ada0305587cc79301ab73021c"
+      "spdx:checksumValue": "f1cddd247ac9d1ccc7bf4080982b09d444d01f620f13ebf05eafc430558e2ce1"
      }
     }
    ],
@@ -24960,7 +24960,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5a922a0fe9b845cf80c4cf76851c8f039250b02539472b557ab56267f5d1c11b"
+      "spdx:checksumValue": "c8694e20d406363ac0e67ed62e1796f39c245870cc0b5821706c64f5a9ba857a"
      }
     }
    ],
@@ -25015,7 +25015,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9ca67d0d4068ab60f909446a6e7504c6901675bb8f929f725c01b3119c456fcb"
+      "spdx:checksumValue": "2bf193a47557f93a3ca8689c177a05675a8f161a0203dd4552a1bf9e29e309c8"
      }
     }
    ],
@@ -25070,7 +25070,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "0236b5e49b7e2d7989f83afba1d96e1d4b51ed95a89e528c803c0ea14cb29464"
+      "spdx:checksumValue": "7713ccf94997c185fd68eb868efc1af20b8baccf5e1d1c2568afdd94a99ad292"
      }
     }
    ],
@@ -25125,7 +25125,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "81441d399b295e24a9238a302eed272bb3ca2baf0c47593083eead17c9344ec7"
+      "spdx:checksumValue": "124fcf7f097f6ca16a9a22128735c14f8b0cec4a72200b96ba81855204c13212"
      }
     }
    ],
@@ -25180,7 +25180,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "434ea57ba7b346880e234b65f1b7ecdcda61c4c0acc8705d3c074400f4bde12e"
+      "spdx:checksumValue": "bcbe64737e3ce8c2f29480a86b813b4e73e83a78646e3992603067d06e5e4d5b"
      }
     }
    ],
@@ -25235,7 +25235,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a6b6028068581396cbaaee6b5933fbd7aa9f054c6d332fd07ca7068fd4002522"
+      "spdx:checksumValue": "13f31ea01763d82826fe459c4fa126ae90435a336a429b295bbfda956277ae7f"
      }
     }
    ],
@@ -25290,7 +25290,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "232a8ae2191f6c29c645a67cc2e46c0aa9cc5fa2cd38635fd30b5f44d7836697"
+      "spdx:checksumValue": "2d99d56b1fcc9557d5a00dd0576447b276c837a443902e7049044c0a8cb964d9"
      }
     }
    ],
@@ -25345,7 +25345,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "6ca84835dbfa12ab8122d6db4c791e6224096b0eeeb27330196649197677081b"
+      "spdx:checksumValue": "4cfac50ed1c27ba90f4107b879a618e4e1402e4e4853d2564a36e56bdba09c11"
      }
     }
    ],
@@ -25400,7 +25400,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "672ad124c693e4d09ec1eff9ef42facad0950158a9a7326768512687d0bd9f89"
+      "spdx:checksumValue": "ef5203de9d8808a3cec97e580e3cf940a7c6aeb167d4f38b8193a8bb39a0f04d"
      }
     }
    ],
@@ -25455,7 +25455,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e937cf188f3e611e5f45ffe8b533d7d8859ea9e18a9d4503bee9e7d61617109b"
+      "spdx:checksumValue": "959ab8e238dc243b9189a241011ac4da248adb2dc97dde493ca2302a0035fa38"
      }
     }
    ],
@@ -25510,7 +25510,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "eb36e9a8aa662a789bb4748ffde684097e959e2241aa5fd57385b8e66e3be006"
+      "spdx:checksumValue": "a054cd18626960eedbca01bfee869ec4ce1c94cb71d4b5a260c22a6b552b4f9e"
      }
     }
    ],
@@ -25565,7 +25565,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "63aba8d80044348f53d10c3e1a632dc544e9c1d529aad955ecf09fb4a6fc2c24"
+      "spdx:checksumValue": "73ba4ab7163833bb2d772897d12d122dfe464d67b9fea103d0ce39f1320d0b01"
      }
     }
    ],
@@ -25620,7 +25620,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d1f772c5b9754fc6b80af064b6bfa9519612ff9a9797ddf5cb1e224548d3c598"
+      "spdx:checksumValue": "d4f75399d23c1912f45740fabad63fb3a941db80085a45fbd09065299f2c0e17"
      }
     }
    ],
@@ -25675,7 +25675,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f94d77a53b3dd9a81a2a38216d3b27df833d8ae2d0f81f6a8cc3bccab7dcfb65"
+      "spdx:checksumValue": "224035f6ebcb96ad539a274524a9e062dad380ca2067f0d9807146435a7ecf49"
      }
     }
    ],
@@ -25730,7 +25730,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "15a0c1fbcb1de28732d257211f57469c24d6f4ee7a7b42b2245ad66c7e590ede"
+      "spdx:checksumValue": "68fe32d3e15f1262916c0932918741097f73eec19cfe84b777ec9f532bc02296"
      }
     }
    ],
@@ -25785,7 +25785,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f9b2492d7ef39f5b959e306f6935347baf0d8bff0a3931f88a86a8bbf4804ed0"
+      "spdx:checksumValue": "495b14994cf147e363fe98fc29b140a98df460783a89406004b6da5156a02351"
      }
     }
    ],
@@ -51587,7 +51587,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "91121",
+      "@value": "92011",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51601,7 +51601,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "d473948d74c8fd1d15f49971cf7aa2889a4421c456a64145aa74b5ec12082c79"
+      "spdx:checksumValue": "50a6059183ad1fd3d1961d49d358877aed71e7fd6fc7d7023428c8cc805bc890"
      }
     }
    ],
@@ -51689,7 +51689,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "929396",
+      "@value": "1127592",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51703,7 +51703,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "669a1380394c1248480e5496cb618a731dc9a7378abe582220057e170b89707d"
+      "spdx:checksumValue": "8e1e2d4f130d7624c531dd6e2d96625d83b0c85059ef8138d3acb3d65cdb1d87"
      }
     }
    ],
@@ -51842,7 +51842,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "157162",
+      "@value": "220740",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51856,7 +51856,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e6858589a8af8b039580195e11c7dc3c85fd5a5945cba28b253399ecc523ecdf"
+      "spdx:checksumValue": "20ca15fd9258ec41aea0dc9d85ab465cb17456f025e3cf490f84faebb4e73937"
      }
     }
    ],
@@ -51893,7 +51893,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "78092",
+      "@value": "78445",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51907,7 +51907,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e287681aa5e7c0fe50fa080631f6a2a43f44ac496558ce4ead369ba067131565"
+      "spdx:checksumValue": "6da7e0c4d1255ccfa1987f3d8d3c681681c621a4807a92d24502396adf7e621b"
      }
     }
    ],
@@ -51944,7 +51944,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "28511",
+      "@value": "33022",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -51958,7 +51958,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "11b8754c98a915638ddee8465d086541cdf7ddd0e289f7654a30d6ed76c8055e"
+      "spdx:checksumValue": "6c371091152e06c1c85f02569acda7971bd4909df540c0240013759815fc38d0"
      }
     }
    ],
@@ -52060,7 +52060,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "f4c32809d4a42e88e3d7c01424c91d9532798097d59f13fd9e874480fdd27879"
+      "spdx:checksumValue": "17246ad645083a5b44e6dcfe808064e30fc17ba727ad7b2d21d9d13167537eb9"
      }
     }
    ],
@@ -52111,7 +52111,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "cfdbf7b8a3406d1904f345b026b96d42d4c30493daef7a35178c2c41ae75b092"
+      "spdx:checksumValue": "b847d0c6944e3963b308b1f33dcf963a839c50f2bc457214d47989611233c9aa"
      }
     }
    ],
@@ -52148,7 +52148,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "16761",
+      "@value": "17178",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52162,7 +52162,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5091033e5b8800a3f64b2cd109142c9897acec227fd1ca762f5e87a220c47b69"
+      "spdx:checksumValue": "57bccc4cd215963dee5e85d101f1dec995c2935d81b3a369d4cd18d039b23a54"
      }
     }
    ],
@@ -52519,7 +52519,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "9dff00d5f0a3e5a0771d9ba289f83bdfa6da3372fc173bc7820ba99d6dbbffaf"
+      "spdx:checksumValue": "b3798ca1cf80c59738ba935d6d3e1b9e7bf8454adf924b470e6ebcfef595dc87"
      }
     }
    ],
@@ -52658,7 +52658,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "3835294",
+      "@value": "4570049",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52672,7 +52672,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "1dd1b382090d6769c54cae656029ee822dbf85f73a4f73569ac8cd926c91a6bc"
+      "spdx:checksumValue": "c2a8ed0ff8bdc8e6db0d0004c3ad9d54d77ad8a4b7d66238649632155014e37a"
      }
     }
    ],
@@ -52815,7 +52815,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "18115414",
+      "@value": "20274208",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -52829,7 +52829,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "20e0b6bf78eb48f714bd4f444cf39c9981708ed27a239f27479bf3afe614c306"
+      "spdx:checksumValue": "89f70ff1f93e888cfd2a51a40875f5566fbcc0aa1a2d7b76ee476fd0e6d64ee7"
      }
     }
    ],
@@ -55198,7 +55198,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8109666",
+      "@value": "8937079",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55212,7 +55212,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "bf1ed49c76b01c5a0a9b11dac86e5f499bcfad75b07195ddb0d267c80a5852ef"
+      "spdx:checksumValue": "168e2b16b77251ab28dc9719b8354122564b47115e8365aa31e306ad0429969e"
      }
     }
    ],
@@ -55249,7 +55249,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "1024219",
+      "@value": "1100913",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55263,7 +55263,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "e565e0888fa5a8fe44cff939f45186c4e3ff2be98e4f5219f78b9af76f3b4d93"
+      "spdx:checksumValue": "865a293bcc2fb3dac18fa075bf4d5832d392d5111f01114d769bf5d3064ecc6a"
      }
     }
    ],
@@ -55314,7 +55314,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "dacf0d1da988e5469014b77b4781f647d2367ec3890898c79fdde05a6f4f337f"
+      "spdx:checksumValue": "508bf579287dc9c13cd7a24544920b34fe15db69c7a3043532bbc2147ed65f2c"
      }
     }
    ],
@@ -55351,7 +55351,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8524",
+      "@value": "8688",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55365,7 +55365,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "dc99983826e8bf0a852326306cb65fc61dc6274d03f058a470b299cdfd3232cb"
+      "spdx:checksumValue": "20d7974d1b309b2e5cd41f8b3dafa314478126bb2d36a63deb059ff7dc4edaf5"
      }
     }
    ],
@@ -55402,7 +55402,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "8572",
+      "@value": "8638",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55416,7 +55416,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "de6a94be56d74633184ff332b4410cfbd2b0b6e572ee8eaf09ddfea48a61aeef"
+      "spdx:checksumValue": "ca8a9b25eb1262897d2f1a82cd4d787b918313414765d010a828b955c5365702"
      }
     }
    ],
@@ -55453,7 +55453,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "2979297",
+      "@value": "3533804",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55467,7 +55467,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "761ba5cecc73ebed826fd1124236d8e471a27d2c4a06924a96a66d9d92ae3775"
+      "spdx:checksumValue": "64ca986277f82f6c96a0f1366728a93288944b5873e828409c8ecf686ce0448a"
      }
     }
    ],
@@ -55504,7 +55504,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "774028",
+      "@value": "915312",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55518,7 +55518,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "a2fbf34fe583ac28a6efcfbd9968cba67d2a3623cc91a9075acbb350629e18b4"
+      "spdx:checksumValue": "2cc4fb79d136e8e345ee8c194d74116034eea78b89d6e758f10fe34f8e4cb502"
      }
     }
    ],
@@ -55610,7 +55610,7 @@
       "@id": "https://creativecommons.org/licenses/by/4.0/"
      },
      "dcat:byteSize": {
-      "@value": "263330",
+      "@value": "265206",
       "@type": "xsd:nonNegativeInteger"
      },
      "dcat:downloadURL": {
@@ -55624,7 +55624,7 @@
       "spdx:algorithm": {
        "@id": "spdx:checksumAlgorithm_sha256"
       },
-      "spdx:checksumValue": "5c845e5d8750de5525728cae6bf73d267e1888d35f6072f94981144f431845af"
+      "spdx:checksumValue": "e5199ec224672fbf889f6f5a92a9fdfb8202da6c94a017847ea28d3d8eb8b2da"
      }
     }
    ],

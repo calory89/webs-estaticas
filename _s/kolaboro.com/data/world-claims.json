@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02",
- "projects": 5585,
+ "projects": 6383,
  "markets": {
   "Abu Dhabi": {
    "updated": "2026-12-02",
@@ -9648,6 +9648,143 @@
     }
    ]
   },
+  "Ghaziabad": {
+   "updated": "2026-12-02",
+   "market": "Ghaziabad",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 82,
+   "title": {
+    "leasehold": 0,
+    "known": 82
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 82,
+   "permit_numbers_published": 82,
+   "plans_published": 0,
+   "price_usd": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2026": 1,
+    "2027": 15,
+    "2028": 11,
+    "2029": 25,
+    "2030": 8,
+    "2031": 19,
+    "2032": 2,
+    "2033": 1
+   },
+   "runs": [
+    {
+     "date": "2026-11-04",
+     "mode": "read",
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
   "Gili Islands": {
    "updated": "2026-12-02",
    "market": "Gili Islands",
@@ -14802,6 +14939,142 @@
     }
    ]
   },
+  "Lucknow": {
+   "updated": "2026-12-02",
+   "market": "Lucknow",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 184,
+   "title": {
+    "leasehold": 0,
+    "known": 184
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 184,
+   "permit_numbers_published": 184,
+   "plans_published": 0,
+   "price_usd": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2026": 8,
+    "2027": 30,
+    "2028": 38,
+    "2029": 45,
+    "2030": 37,
+    "2031": 25,
+    "2032": 1
+   },
+   "runs": [
+    {
+     "date": "2026-11-04",
+     "mode": "read",
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
   "Madeira": {
    "updated": "2026-12-02",
    "market": "Madeira",
@@ -18023,6 +18296,141 @@
     "2026": 1,
     "2029": 1,
     "2030": 1
+   },
+   "runs": [
+    {
+     "date": "2026-11-04",
+     "mode": "read",
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
+  "Noida": {
+   "updated": "2026-12-02",
+   "market": "Noida",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 121,
+   "title": {
+    "leasehold": 0,
+    "known": 121
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 121,
+   "permit_numbers_published": 121,
+   "plans_published": 0,
+   "price_usd": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2026": 7,
+    "2027": 16,
+    "2028": 29,
+    "2029": 30,
+    "2030": 28,
+    "2031": 11
    },
    "runs": [
     {
@@ -25817,6 +26225,141 @@
     "2020": 1,
     "2026": 1,
     "unknown": 1
+   },
+   "runs": [
+    {
+     "date": "2026-11-04",
+     "mode": "read",
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
+  "Uttar Pradesh": {
+   "updated": "2026-12-02",
+   "market": "Uttar Pradesh",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 411,
+   "title": {
+    "leasehold": 0,
+    "known": 411
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 411,
+   "permit_numbers_published": 411,
+   "plans_published": 0,
+   "price_usd": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2026": 16,
+    "2027": 89,
+    "2028": 89,
+    "2029": 90,
+    "2030": 82,
+    "2031": 45
    },
    "runs": [
     {
