@@ -1,67 +1,67 @@
 idioma,pagina,puesto,ciudad,moneda,p25_anual,p75_anual,ofertas_con_sueldo,fecha
 en,https://jobersity.com/jobs/machine-learning-engineer-in-boston,"Machine learning engineer","Boston",USD,177100,455000,5,2026-12-02
 en,https://jobersity.com/jobs/software-engineer-in-boston,"Software engineer","Boston",USD,177100,455000,5,2026-12-02
-en,https://jobersity.com/jobs/machine-learning-engineer,"Machine learning engineer","",USD,155000,350000,13,2026-12-02
-en,https://jobersity.com/jobs/machine-learning-engineer-in-remote,"Machine learning engineer","Remote",USD,155000,320000,14,2026-12-02
-es,https://jobersity.com/empleo/ingeniero,"Ingeniero","",USD,101200,279200,7,2026-12-02
-es,https://jobersity.com/empleo/ingeniero-en-remoto,"Ingeniero","Remoto",USD,101200,279200,9,2026-12-02
-en,https://jobersity.com/jobs/designer,"Designer","",USD,95000,246900,5,2026-12-02
-en,https://jobersity.com/jobs/designer-in-remote,"Designer","remote",USD,95000,246900,5,2026-12-02
-en,https://jobersity.com/jobs/data-scientist,"Data scientist","",USD,130000,225000,11,2026-12-02
-en,https://jobersity.com/jobs/data-scientist-in-remote,"Data scientist","Remote",USD,130000,225000,11,2026-12-02
-es,https://jobersity.com/empleo/desarrollador,"Desarrollador","",USD,100800,217000,12,2026-12-02
-es,https://jobersity.com/empleo/desarrollador-en-remoto,"Desarrollador","Remoto",USD,100800,217000,12,2026-12-02
-en,https://jobersity.com/jobs/frontend,"Frontend","",USD,115000,204700,9,2026-12-02
-en,https://jobersity.com/jobs/frontend-in-remote,"Frontend","remote",USD,115000,204700,9,2026-12-02
-es,https://jobersity.com/empleo/frontend,"Frontend","",USD,115000,204700,9,2026-12-02
-es,https://jobersity.com/empleo/frontend-en-remoto,"Frontend","Remoto",USD,115000,204700,9,2026-12-02
-en,https://jobersity.com/jobs/software-engineer,"Software engineer","",USD,101200,204400,8,2026-12-02
-en,https://jobersity.com/jobs/software-engineer-in-remote,"Software engineer","remote",USD,101200,204400,10,2026-12-02
-en,https://jobersity.com/jobs/backend,"Backend","",USD,101200,204400,7,2026-12-02
-en,https://jobersity.com/jobs/backend-in-remote,"Backend","remote",USD,101200,204400,8,2026-12-02
-es,https://jobersity.com/empleo/backend,"Backend","",USD,101200,204400,7,2026-12-02
-es,https://jobersity.com/empleo/backend-en-remoto,"Backend","Remoto",USD,101200,204400,8,2026-12-02
-en,https://jobersity.com/jobs/full-stack-developer,"Full stack developer","",USD,105000,201700,12,2026-12-02
-en,https://jobersity.com/jobs/full-stack-developer-in-remote,"Full stack developer","Remote",USD,105000,201700,12,2026-12-02
-en,https://jobersity.com/jobs/business-analyst,"Business analyst","",USD,85100,195100,9,2026-12-02
-en,https://jobersity.com/jobs/business-analyst-in-remote,"Business analyst","Remote",USD,85100,195100,9,2026-12-02
-en,https://jobersity.com/jobs/ux-designer,"UX designer","",USD,125000,195000,6,2026-12-02
-en,https://jobersity.com/jobs/ux-designer-in-remote,"UX designer","Remote",USD,125000,195000,6,2026-12-02
-en,https://jobersity.com/jobs/operations-manager,"Operations manager","",USD,109700,180000,6,2026-12-02
-en,https://jobersity.com/jobs/operations-manager-in-remote,"Operations manager","Remote",USD,109700,180000,6,2026-12-02
-es,https://jobersity.com/empleo/logistica-en-remoto,"Logística","Remoto",USD,93400,176800,5,2026-12-02
-en,https://jobersity.com/jobs/project-manager,"Project manager","",USD,110000,175000,8,2026-12-02
-en,https://jobersity.com/jobs/project-manager-in-remote,"Project manager","remote",USD,110000,175000,9,2026-12-02
-es,https://jobersity.com/empleo/project-manager,"Project manager","",USD,110000,175000,8,2026-12-02
-es,https://jobersity.com/empleo/project-manager-en-remoto,"Project manager","Remoto",USD,110000,175000,9,2026-12-02
-en,https://jobersity.com/jobs/devops,"Devops","",USD,115000,174700,19,2026-12-02
-en,https://jobersity.com/jobs/devops-in-remote,"Devops","remote",USD,115000,174700,19,2026-12-02
-es,https://jobersity.com/empleo/devops,"DevOps","",USD,115000,174700,19,2026-12-02
-es,https://jobersity.com/empleo/devops-en-remoto,"DevOps","Remoto",USD,115000,174700,19,2026-12-02
-es,https://jobersity.com/empleo/marketing,"Marketing","",USD,28800,170000,7,2026-12-02
-es,https://jobersity.com/empleo/marketing-en-remoto,"Marketing","Remoto",USD,55000,170000,11,2026-12-02
-en,https://jobersity.com/jobs/marketing-manager,"Marketing manager","",USD,28800,170000,7,2026-12-02
-en,https://jobersity.com/jobs/marketing-manager-in-remote,"Marketing manager","Remote",USD,55000,170000,11,2026-12-02
-es,https://jobersity.com/empleo/data,"Data","",USD,90000,165000,8,2026-12-02
-es,https://jobersity.com/empleo/data-en-remoto,"Data","Remoto",USD,100000,165000,9,2026-12-02
-en,https://jobersity.com/jobs/data-analyst,"Data analyst","",USD,108000,165000,9,2026-12-02
-en,https://jobersity.com/jobs/data-analyst-in-remote,"Data analyst","remote",USD,100000,165000,10,2026-12-02
-en,https://jobersity.com/jobs/account-manager,"Account manager","",USD,70000,156400,5,2026-12-02
-es,https://jobersity.com/empleo/product-manager,"Product manager","",USD,81800,150000,6,2026-12-02
-es,https://jobersity.com/empleo/product-manager-en-remoto,"Product manager","Remoto",USD,81800,150000,6,2026-12-02
-en,https://jobersity.com/jobs/financial-analyst,"Financial analyst","",USD,64500,149800,10,2026-12-02
-en,https://jobersity.com/jobs/financial-analyst-in-remote,"Financial analyst","Remote",USD,64500,149800,10,2026-12-02
-es,https://jobersity.com/empleo/comercial,"Comercial","",USD,85000,145000,10,2026-12-02
-es,https://jobersity.com/empleo/comercial-en-remoto,"Comercial","Remoto",USD,85000,145000,10,2026-12-02
+en,https://jobersity.com/jobs/software-engineer,"Software engineer","",USD,125000,413000,11,2026-12-02
+en,https://jobersity.com/jobs/software-engineer-in-remote,"Software engineer","remote",USD,125000,413000,11,2026-12-02
+en,https://jobersity.com/jobs/machine-learning-engineer,"Machine learning engineer","",USD,165000,372000,13,2026-12-02
+en,https://jobersity.com/jobs/machine-learning-engineer-in-remote,"Machine learning engineer","Remote",USD,165000,372000,13,2026-12-02
+en,https://jobersity.com/jobs/backend,"Backend","",USD,125000,308000,13,2026-12-02
+en,https://jobersity.com/jobs/backend-in-remote,"Backend","remote",USD,125000,308000,13,2026-12-02
+es,https://jobersity.com/empleo/backend,"Backend","",USD,125000,308000,13,2026-12-02
+es,https://jobersity.com/empleo/backend-en-remoto,"Backend","Remoto",USD,125000,308000,13,2026-12-02
+en,https://jobersity.com/jobs/devops,"Devops","",USD,116400,260000,9,2026-12-02
+en,https://jobersity.com/jobs/devops-in-remote,"Devops","remote",USD,116400,260000,9,2026-12-02
+es,https://jobersity.com/empleo/devops,"DevOps","",USD,116400,260000,9,2026-12-02
+es,https://jobersity.com/empleo/devops-en-remoto,"DevOps","Remoto",USD,116400,260000,9,2026-12-02
+en,https://jobersity.com/jobs/data-scientist-in-remote,"Data scientist","Remote",USD,128000,245000,16,2026-12-02
+en,https://jobersity.com/jobs/sales,"Sales","",USD,57600,243200,10,2026-12-02
+en,https://jobersity.com/jobs/sales-in-remote,"Sales","remote",USD,57600,243200,10,2026-12-02
+es,https://jobersity.com/empleo/desarrollador,"Desarrollador","",USD,112000,230000,8,2026-12-02
+es,https://jobersity.com/empleo/desarrollador-en-remoto,"Desarrollador","Remoto",USD,112000,230000,8,2026-12-02
+es,https://jobersity.com/empleo/desarrollador-en-mexico,"Desarrollador","México",USD,112000,230000,5,2026-12-02
+en,https://jobersity.com/jobs/data-scientist,"Data scientist","",USD,128000,225000,15,2026-12-02
+es,https://jobersity.com/empleo/product-manager-en-remoto,"Product manager","Remoto",USD,116000,216000,7,2026-12-02
+en,https://jobersity.com/jobs/full-stack-developer,"Full stack developer","",USD,125000,210000,11,2026-12-02
+en,https://jobersity.com/jobs/full-stack-developer-in-remote,"Full stack developer","Remote",USD,125000,210000,11,2026-12-02
+en,https://jobersity.com/jobs/frontend,"Frontend","",USD,105000,205000,7,2026-12-02
+en,https://jobersity.com/jobs/frontend-in-remote,"Frontend","remote",USD,105000,205000,7,2026-12-02
+es,https://jobersity.com/empleo/frontend,"Frontend","",USD,105000,205000,7,2026-12-02
+es,https://jobersity.com/empleo/frontend-en-remoto,"Frontend","Remoto",USD,105000,205000,7,2026-12-02
+es,https://jobersity.com/empleo/marketing-en-remoto,"Marketing","Remoto",USD,28800,200000,8,2026-12-02
+es,https://jobersity.com/empleo/product-manager,"Product manager","",USD,116000,200000,6,2026-12-02
+en,https://jobersity.com/jobs/marketing-manager-in-remote,"Marketing manager","Remote",USD,28800,200000,8,2026-12-02
+en,https://jobersity.com/jobs/ux-designer,"UX designer","",USD,125000,200000,6,2026-12-02
+en,https://jobersity.com/jobs/ux-designer-in-remote,"UX designer","Remote",USD,125000,200000,6,2026-12-02
+en,https://jobersity.com/jobs/customer-success,"Customer success","",USD,102000,190000,6,2026-12-02
+en,https://jobersity.com/jobs/customer-success-in-remote,"Customer success","Remote",USD,102000,190000,6,2026-12-02
+en,https://jobersity.com/jobs/operations-manager,"Operations manager","",USD,95000,185900,5,2026-12-02
+en,https://jobersity.com/jobs/operations-manager-in-remote,"Operations manager","Remote",USD,95000,185900,5,2026-12-02
+es,https://jobersity.com/empleo/marketing,"Marketing","",USD,28800,185000,7,2026-12-02
+en,https://jobersity.com/jobs/marketing-manager,"Marketing manager","",USD,28800,185000,7,2026-12-02
+es,https://jobersity.com/empleo/ingeniero,"Ingeniero","",USD,85000,180000,7,2026-12-02
+es,https://jobersity.com/empleo/ingeniero-en-remoto,"Ingeniero","Remoto",USD,85000,180000,7,2026-12-02
+es,https://jobersity.com/empleo/comercial,"Comercial","",USD,85000,180000,8,2026-12-02
+es,https://jobersity.com/empleo/comercial-en-remoto,"Comercial","Remoto",USD,85000,180000,8,2026-12-02
+en,https://jobersity.com/jobs/data-analyst,"Data analyst","",USD,87000,178500,9,2026-12-02
+en,https://jobersity.com/jobs/data-analyst-in-remote,"Data analyst","remote",USD,87000,178500,9,2026-12-02
+en,https://jobersity.com/jobs/nurse,"Nurse","",USD,90000,170000,5,2026-12-02
+en,https://jobersity.com/jobs/nurse-in-remote,"Nurse","Remote",USD,90000,170000,5,2026-12-02
+en,https://jobersity.com/jobs/account-manager,"Account manager","",USD,88300,169200,7,2026-12-02
+en,https://jobersity.com/jobs/account-manager-in-remote,"Account manager","Remote",USD,88300,169200,7,2026-12-02
+en,https://jobersity.com/jobs/designer,"Designer","",USD,83000,158000,7,2026-12-02
+en,https://jobersity.com/jobs/designer-in-remote,"Designer","remote",USD,83000,158000,7,2026-12-02
 en,https://jobersity.com/jobs/customer-success-in-munich,"Customer success","Munich",EUR,112000,140000,5,2026-12-02
 en,https://jobersity.com/jobs/customer-support-in-munich,"Customer support","Munich",EUR,112000,140000,5,2026-12-02
-en,https://jobersity.com/jobs/account-manager-in-remote,"Account manager","Remote",USD,70000,120000,6,2026-12-02
-en,https://jobersity.com/jobs/recruiter,"Recruiter","",USD,70000,110000,7,2026-12-02
-en,https://jobersity.com/jobs/recruiter-in-remote,"Recruiter","remote",USD,70000,110000,7,2026-12-02
-en,https://jobersity.com/jobs/accountant-in-remote,"Accountant","remote",USD,65000,110000,15,2026-12-02
-en,https://jobersity.com/jobs/accountant,"Accountant","",USD,65000,106000,14,2026-12-02
-es,https://jobersity.com/empleo/ventas,"Ventas","",USD,18000,100000,7,2026-12-02
-es,https://jobersity.com/empleo/ventas-en-remoto,"Ventas","Remoto",USD,18000,100000,8,2026-12-02
+en,https://jobersity.com/jobs/financial-analyst,"Financial analyst","",USD,65000,138000,11,2026-12-02
+en,https://jobersity.com/jobs/financial-analyst-in-remote,"Financial analyst","Remote",USD,65000,138000,11,2026-12-02
+en,https://jobersity.com/jobs/business-analyst,"Business analyst","",USD,62000,130000,9,2026-12-02
+en,https://jobersity.com/jobs/business-analyst-in-remote,"Business analyst","Remote",USD,62000,130000,9,2026-12-02
+es,https://jobersity.com/empleo/logistica-en-remoto,"Logística","Remoto",USD,67500,125000,7,2026-12-02
+es,https://jobersity.com/empleo/logistica,"Logística","",USD,67500,124500,5,2026-12-02
+es,https://jobersity.com/empleo/ventas,"Ventas","",USD,18000,100000,8,2026-12-02
+es,https://jobersity.com/empleo/ventas-en-remoto,"Ventas","Remoto",USD,24000,100000,9,2026-12-02
+en,https://jobersity.com/jobs/accountant,"Accountant","",USD,65000,100000,13,2026-12-02
+en,https://jobersity.com/jobs/accountant-in-remote,"Accountant","remote",USD,65000,100000,14,2026-12-02
 en,https://jobersity.com/jobs/data-scientist-in-manchester,"Data scientist","Manchester",GBP,60000,100000,25,2026-12-02
 en,https://jobersity.com/jobs/full-stack-developer-in-amsterdam,"Full stack developer","Amsterdam",EUR,50000,100000,7,2026-12-02
 en,https://jobersity.com/jobs/machine-learning-engineer-in-manchester,"Machine learning engineer","Manchester",GBP,50000,100000,21,2026-12-02
@@ -74,8 +74,6 @@ en,https://jobersity.com/jobs/ux-designer-in-manchester,"UX designer","Mancheste
 en,https://jobersity.com/jobs/frontend-in-london,"Frontend","London",GBP,40000,85000,5,2026-12-02
 es,https://jobersity.com/empleo/disenador-en-londres,"Diseñador","Londres",GBP,70000,85000,5,2026-12-02
 es,https://jobersity.com/empleo/frontend-en-londres,"Frontend","Londres",GBP,40000,85000,5,2026-12-02
-en,https://jobersity.com/jobs/customer-support,"Customer support","",USD,33500,81600,6,2026-12-02
-en,https://jobersity.com/jobs/customer-support-in-remote,"Customer support","remote",USD,33500,81600,6,2026-12-02
 en,https://jobersity.com/jobs/data-analyst-in-manchester,"Data analyst","Manchester",GBP,47000,80000,27,2026-12-02
 en,https://jobersity.com/jobs/data-scientist-in-amsterdam,"Data scientist","Amsterdam",EUR,50000,80000,6,2026-12-02
 en,https://jobersity.com/jobs/devops-in-manchester,"DevOps","Manchester",GBP,55000,80000,23,2026-12-02
@@ -89,6 +87,7 @@ en,https://jobersity.com/jobs/business-analyst-in-edinburgh,"Business analyst","
 en,https://jobersity.com/jobs/data-analyst-in-edinburgh,"Data analyst","Edinburgh",GBP,45000,70000,13,2026-12-02
 en,https://jobersity.com/jobs/financial-analyst-in-edinburgh,"Financial analyst","Edinburgh",GBP,45000,70000,11,2026-12-02
 en,https://jobersity.com/jobs/financial-analyst-in-manchester,"Financial analyst","Manchester",GBP,40000,70000,29,2026-12-02
+es,https://jobersity.com/empleo/comercial-en-mexico,"Comercial","México",USD,14400,64800,5,2026-12-02
 en,https://jobersity.com/jobs/business-analyst-in-manchester,"Business analyst","Manchester",GBP,40000,55000,29,2026-12-02
 en,https://jobersity.com/jobs/operations-manager-in-manchester,"Operations manager","Manchester",GBP,45000,53000,10,2026-12-02
 es,https://jobersity.com/empleo/atencion-al-cliente-en-mexico,"Atención al cliente","México",USD,24000,50000,6,2026-12-02
@@ -96,6 +95,5 @@ en,https://jobersity.com/jobs/data-analyst-in-london,"Data analyst","London",GBP
 en,https://jobersity.com/jobs/project-manager-in-london,"Project manager","London",GBP,38000,50000,6,2026-12-02
 en,https://jobersity.com/jobs/customer-support-in-manchester,"Customer support","Manchester",GBP,30000,50000,29,2026-12-02
 es,https://jobersity.com/empleo/project-manager-en-londres,"Project manager","Londres",GBP,38000,50000,6,2026-12-02
-es,https://jobersity.com/empleo/comercial-en-mexico,"Comercial","México",USD,14400,38000,6,2026-12-02
 en,https://jobersity.com/jobs/customer-support-in-edinburgh,"Customer support","Edinburgh",GBP,30000,35000,6,2026-12-02
 en,https://jobersity.com/jobs/sales-in-manchester,"Sales","Manchester",GBP,27000,35000,8,2026-12-02
