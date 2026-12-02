@@ -43,7 +43,7 @@ import { dldKf, wbLine, wayback as wbData, setLive as aliasLive } from './kbx_n3
 import { TB } from './kbx_strings.js';
 const ORIGIN = 'https://kolaboro.com';
 const RESERVED = new Set(['benchmark', 'reply', 'self-check', 'templates', 'index', 'index.html']);
-const CACHE_V = 'named-v169';   // v169: p50 B07 Godrej India; v168: p50 B06 Uttar Pradesh; v167: p50 B05 Haryana older; v166: p50 B04 Haryana; v165: p50 B03 Gurugram; v164: p50 B02 Gurugram; v163: p50 B01; v162: review titles (p50); v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
+const CACHE_V = 'named-v170';   // v170: p50 B08 Puravankara Mahindra; v169: p50 B07 Godrej India; v168: p50 B06 Uttar Pradesh; v167: p50 B05 Haryana older; v166: p50 B04 Haryana; v165: p50 B03 Gurugram; v164: p50 B02 Gurugram; v163: p50 B01; v162: review titles (p50); v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
 export const OPINION_RX = /\b(scam\w*|fraud\w*|ponzi|swindl\w*|rip-?off|avoid\w*|beware|dodgy|shady|crook\w*|estafa\w*|fraude\w*|timo|timador\w*|betrug\w*|betrüg\w*|abzocke\w*|arnaque\w*|escroquer\w*|escroc\w*|oplichting|oplichter\w*|bedrog\w*)\b|мошен|обман|афер|骗局|诈骗|欺诈|احتيال|نصب/i;
 const SHARED = (globalThis.__kbJson = globalThis.__kbJson || {});
 function loadJson(env, name, ttl) {   // n40 d14: the shared copy (kbx_jget.js), not a private one

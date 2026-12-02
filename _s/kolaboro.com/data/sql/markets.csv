@@ -34,11 +34,11 @@ Philippines,Philippines,37,14,21,1,246,21,0,250365.3,20
 Cyprus,Cyprus,31,0,14,0,190,13,5,5072.5,13
 France,France,28,0,23,0,168,0,0,,1
 Cambodia,Cambodia,27,0,27,1,175,21,0,1600.0,25
+Mumbai,India,26,26,25,0,77,1,0,,2
 Lombok,Indonesia,24,0,17,0,210,27,6,1821.4,15
 Oman,Oman,24,0,19,0,158,26,1,1370.2,14
 Panchkula,India,24,24,24,0,78,0,0,,0
 Sharjah,UAE,23,0,18,0,122,21,3,10368.1,11
-Mumbai,India,23,23,22,0,71,1,0,,2
 Brazil,Brazil,22,4,11,0,116,5,0,56787.5,4
 Antalya,Turkey,21,1,21,1,77,9,2,2571.4,7
 Egypt,Egypt,21,1,16,0,162,17,4,147157.5,16
@@ -49,13 +49,14 @@ Saudi Arabia,Saudi Arabia,20,2,11,0,111,9,0,7310.4,10
 Costa Blanca,Spain,20,1,9,2,126,8,3,4530.1,8
 Perth,Australia,20,0,6,0,83,3,0,12133.3,9
 Osaka,Japan,20,3,20,4,79,0,0,1310638.3,13
+Pune,India,18,18,18,0,51,0,0,,0
 Georgia,Georgia,17,0,12,0,142,24,3,2778.8,9
-Pune,India,17,17,17,0,49,0,0,,0
 Koh Samui,Thailand,16,4,11,0,122,17,1,45938.5,10
 Los Cabos,Mexico,16,0,9,1,112,18,3,5383.0,8
 Ho Chi Minh City,Vietnam,16,5,15,0,94,5,2,93750000.0,9
 Montenegro,Montenegro,16,1,11,0,115,15,1,4010.9,11
 Warsaw,Poland,16,0,14,0,72,0,0,,1
+Bengaluru,India,16,16,16,0,38,0,0,,0
 Algarve,Portugal,15,0,6,1,94,7,3,7630.8,6
 Zanzibar,Tanzania,15,0,13,0,95,8,1,,2
 Canary Islands,Spain,15,0,4,0,100,5,1,5021.3,6
@@ -75,7 +76,6 @@ Nairobi,Kenya,11,0,8,0,56,4,0,145289.6,4
 London,United Kingdom,11,5,9,1,110,16,2,13923.0,4
 Lisbon,Portugal,11,0,5,0,56,8,5,9861.3,6
 Poland,Poland,11,0,9,0,46,0,0,,0
-Bengaluru,India,11,11,11,0,28,0,0,,0
 Malta,Malta,10,2,6,1,66,5,1,,2
 Mérida,Mexico,9,0,6,0,67,11,1,44807.7,7
 Alanya,Turkey,9,0,9,0,54,7,0,3257.8,6
@@ -162,6 +162,7 @@ Prague,Czechia,3,0,1,0,8,0,0,,0
 Peru,Peru,3,0,1,0,7,0,0,9000.0,3
 Argentina,Argentina,3,0,3,0,9,4,0,,2
 Tangier,Morocco,3,0,1,0,9,0,0,,1
+Chennai,India,3,3,3,0,8,0,0,,0
 Cartagena,Colombia,2,0,2,0,12,2,0,,1
 Turks and Caicos,Turks and Caicos Islands,2,1,2,0,19,0,0,,2
 Puerto Rico,Puerto Rico,2,0,2,0,15,4,0,,1
@@ -180,7 +181,6 @@ Chile,Chile,2,0,0,0,7,2,0,,1
 Port Macquarie,Australia,2,0,0,0,4,0,0,,0
 Shell Cove,Australia,2,0,1,0,4,0,0,,1
 Hyderabad,India,2,2,2,0,6,0,0,,0
-Chennai,India,2,2,2,0,6,0,0,,0
 Hakuba,Japan,1,0,1,0,10,2,0,,1
 Senegal,Senegal,1,0,1,0,9,0,0,,0
 Houston,USA,1,0,1,0,10,0,0,,0
