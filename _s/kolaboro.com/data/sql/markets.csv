@@ -1,8 +1,8 @@
 market,country,projects,with_permit_number,with_handover_date,overdue,claims,claims_contradicted,reviewed,median_price_per_m2_min,price_per_m2_sample
 Dubai,UAE,1195,1136,1163,55,9596,118,1133,19697.0,915
 Malaysia,Malaysia,538,521,426,14,3569,11,494,9692.3,35
-Gurugram,India,301,301,301,0,1069,0,0,,0
-Haryana,India,235,235,235,0,660,0,0,,0
+Gurugram,India,363,363,363,0,1282,0,0,,0
+Haryana,India,273,273,273,0,768,0,0,,0
 Istanbul,Turkey,220,6,206,0,1130,22,3,3581.8,141
 Riviera Maya,Mexico,170,0,156,0,379,38,7,3621.1,162
 Kuala Lumpur,Malaysia,153,134,139,2,1209,17,104,11724.1,45
@@ -11,14 +11,14 @@ Miami,USA,135,50,122,0,384,22,5,15841.5,32
 Turkey,Turkey,119,0,118,0,227,0,0,2451.5,21
 Spain,Spain,109,2,11,0,477,6,2,3141.1,68
 Sydney,Australia,91,5,16,0,293,8,0,11462.8,14
+Sonipat,India,80,80,80,0,233,0,0,,0
 Phuket,Thailand,78,19,71,7,535,23,6,110000.0,69
 Melbourne,Australia,73,2,6,0,202,4,0,9641.8,28
-Sonipat,India,67,67,67,0,195,0,0,,0
+Faridabad,India,67,67,67,0,218,0,0,,0
 Costa del Sol,Spain,60,2,27,7,429,11,12,4005.3,29
 Abu Dhabi,UAE,58,19,38,3,319,33,17,26504.0,24
 Brisbane,Australia,57,0,8,0,178,2,0,13531.4,22
 Northern Cyprus,Northern Cyprus,53,0,50,2,190,19,2,3739.4,16
-Faridabad,India,50,50,50,0,171,0,0,,0
 Bangkok,Thailand,49,8,48,7,300,7,3,36001.4,40
 Gold Coast,Australia,48,1,15,0,222,9,0,16303.9,28
 Vietnam,Vietnam,42,7,38,3,238,16,0,4819602.8,30
@@ -32,9 +32,9 @@ France,France,28,0,23,0,168,0,0,,1
 Cambodia,Cambodia,27,0,27,1,175,21,0,1600.0,25
 Lombok,Indonesia,24,0,17,0,210,27,6,1821.4,15
 Oman,Oman,24,0,19,0,158,26,1,1370.2,14
+Panchkula,India,24,24,24,0,78,0,0,,0
 Sharjah,UAE,23,0,18,0,122,21,3,10368.1,11
 Brazil,Brazil,22,4,11,0,116,5,0,56787.5,4
-Panchkula,India,22,22,22,0,72,0,0,,0
 Antalya,Turkey,21,1,21,1,77,9,2,2571.4,7
 Egypt,Egypt,21,1,16,0,162,17,4,147157.5,16
 Pattaya,Thailand,20,11,19,0,163,16,5,130699.1,13

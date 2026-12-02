@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02",
- "projects": 5453,
+ "projects": 5585,
  "markets": {
   "Abu Dhabi": {
    "updated": "2026-12-02",
@@ -8453,10 +8453,10 @@
    "updated": "2026-12-02",
    "market": "Faridabad",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 50,
+   "projects": 67,
    "title": {
     "leasehold": 0,
-    "known": 50
+    "known": 67
    },
    "lease": {
     "known": 0,
@@ -8475,8 +8475,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 50,
-   "permit_numbers_published": 50,
+   "permit_claims": 67,
+   "permit_numbers_published": 67,
    "plans_published": 0,
    "price_usd": {
     "known": 0,
@@ -8490,10 +8490,10 @@
     "max": null
    },
    "completion": {
-    "2027": 2,
-    "2028": 9,
+    "2027": 16,
+    "2028": 11,
     "2029": 15,
-    "2030": 17,
+    "2030": 18,
     "2031": 2,
     "2032": 2,
     "2033": 1,
@@ -10447,10 +10447,10 @@
    "updated": "2026-12-02",
    "market": "Gurugram",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 301,
+   "projects": 363,
    "title": {
     "leasehold": 0,
-    "known": 301
+    "known": 363
    },
    "lease": {
     "known": 0,
@@ -10469,8 +10469,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 301,
-   "permit_numbers_published": 301,
+   "permit_claims": 363,
+   "permit_numbers_published": 363,
    "plans_published": 0,
    "price_usd": {
     "known": 0,
@@ -10484,11 +10484,11 @@
     "max": null
    },
    "completion": {
-    "2026": 5,
-    "2027": 21,
-    "2028": 60,
-    "2029": 54,
-    "2030": 41,
+    "2026": 19,
+    "2027": 57,
+    "2028": 69,
+    "2029": 55,
+    "2030": 43,
     "2031": 49,
     "2032": 43,
     "2033": 24,
@@ -10715,10 +10715,10 @@
    "updated": "2026-12-02",
    "market": "Haryana",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 235,
+   "projects": 273,
    "title": {
     "leasehold": 0,
-    "known": 235
+    "known": 273
    },
    "lease": {
     "known": 0,
@@ -10737,8 +10737,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 235,
-   "permit_numbers_published": 235,
+   "permit_claims": 273,
+   "permit_numbers_published": 273,
    "plans_published": 0,
    "price_usd": {
     "known": 0,
@@ -10752,9 +10752,9 @@
     "max": null
    },
    "completion": {
-    "2026": 5,
-    "2027": 20,
-    "2028": 62,
+    "2026": 9,
+    "2027": 51,
+    "2028": 65,
     "2029": 40,
     "2030": 80,
     "2031": 25,
@@ -19307,10 +19307,10 @@
    "updated": "2026-12-02",
    "market": "Panchkula",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 22,
+   "projects": 24,
    "title": {
     "leasehold": 0,
-    "known": 22
+    "known": 24
    },
    "lease": {
     "known": 0,
@@ -19329,8 +19329,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 22,
-   "permit_numbers_published": 22,
+   "permit_claims": 24,
+   "permit_numbers_published": 24,
    "plans_published": 0,
    "price_usd": {
     "known": 0,
@@ -19345,7 +19345,7 @@
    },
    "completion": {
     "2026": 1,
-    "2027": 2,
+    "2027": 4,
     "2028": 4,
     "2029": 8,
     "2030": 5,
@@ -23402,10 +23402,10 @@
    "updated": "2026-12-02",
    "market": "Sonipat",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 67,
+   "projects": 80,
    "title": {
     "leasehold": 0,
-    "known": 67
+    "known": 80
    },
    "lease": {
     "known": 0,
@@ -23424,8 +23424,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 67,
-   "permit_numbers_published": 67,
+   "permit_claims": 80,
+   "permit_numbers_published": 80,
    "plans_published": 0,
    "price_usd": {
     "known": 0,
@@ -23439,7 +23439,8 @@
     "max": null
    },
    "completion": {
-    "2027": 2,
+    "2026": 1,
+    "2027": 14,
     "2028": 21,
     "2029": 14,
     "2030": 25,
