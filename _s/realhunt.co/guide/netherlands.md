@@ -53,7 +53,7 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 
 ### Sources
 
-- [government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates](https://www.government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates)
+- [government.nl/topics/housing](https://www.government.nl/topics/housing)
 - [lawandmore.eu/transfer-tax-netherlands-buyers-costs/](https://lawandmore.eu/transfer-tax-netherlands-buyers-costs/)
 - [lawandmore.eu/buying-a-house-netherlands/](https://lawandmore.eu/buying-a-house-netherlands/)
 - [hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/](https://www.hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/)
@@ -61,7 +61,7 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 - [belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands](https://belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands)
 - [vng.nl/artikelen/onroerendezaakbelastingen](https://vng.nl/artikelen/onroerendezaakbelastingen)
 - [denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit](https://www.denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit)
-- [government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database](https://www.government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database)
+- [government.nl/topics/personal-data](https://www.government.nl/topics/personal-data)
 
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 

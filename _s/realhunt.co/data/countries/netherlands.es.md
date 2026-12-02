@@ -29,7 +29,7 @@ También en JSON: https://realhunt.co/data/countries/netherlands.json · PDF: ht
 Información general, no asesoramiento jurídico ni fiscal.
 
 Fuentes:
-- https://www.government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates
+- https://www.government.nl/topics/housing
 - https://lawandmore.eu/transfer-tax-netherlands-buyers-costs/
 - https://lawandmore.eu/buying-a-house-netherlands/
 - https://www.hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/
@@ -37,7 +37,7 @@ Fuentes:
 - https://belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands
 - https://vng.nl/artikelen/onroerendezaakbelastingen
 - https://www.denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit
-- https://www.government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database
+- https://www.government.nl/topics/personal-data
 
 ## Cómo se compra en los Países Bajos, paso a paso
 

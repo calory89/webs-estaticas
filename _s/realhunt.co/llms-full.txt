@@ -2821,7 +2821,7 @@ Non-resident owners are taxed in Germany on net rental income at the normal prog
 - [rosepartner.de/en/property-germany-legal-tax.html](https://www.rosepartner.de/en/property-germany-legal-tax.html)
 - [baufi24.de/grunderwerbsteuer/](https://www.baufi24.de/grunderwerbsteuer/)
 - [finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_](https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_)
-- [steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige](https://www.steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige)
+- [gesetze-im-internet.de/estg/__50.html](https://www.gesetze-im-internet.de/estg/__50.html)
 - [taxsummaries.pwc.com/germany/individual/income-determination](https://taxsummaries.pwc.com/germany/individual/income-determination)
 
 ### Homes in Germany
@@ -3135,7 +3135,7 @@ Non-residents declare Dutch property in box 3, where tax is 36% on a deemed retu
 
 ### Sources
 
-- [government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates](https://www.government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates)
+- [government.nl/topics/housing](https://www.government.nl/topics/housing)
 - [lawandmore.eu/transfer-tax-netherlands-buyers-costs/](https://lawandmore.eu/transfer-tax-netherlands-buyers-costs/)
 - [lawandmore.eu/buying-a-house-netherlands/](https://lawandmore.eu/buying-a-house-netherlands/)
 - [hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/](https://www.hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/)
@@ -3143,7 +3143,7 @@ Non-residents declare Dutch property in box 3, where tax is 36% on a deemed retu
 - [belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands](https://belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands)
 - [vng.nl/artikelen/onroerendezaakbelastingen](https://vng.nl/artikelen/onroerendezaakbelastingen)
 - [denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit](https://www.denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit)
-- [government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database](https://www.government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database)
+- [government.nl/topics/personal-data](https://www.government.nl/topics/personal-data)
 
 ### Homes in the Netherlands
 
@@ -5241,7 +5241,7 @@ Tax on rental income: Non-resident owners are taxed in Germany on net rental inc
 - [rosepartner.de/en/property-germany-legal-tax.html](https://www.rosepartner.de/en/property-germany-legal-tax.html)
 - [baufi24.de/grunderwerbsteuer/](https://www.baufi24.de/grunderwerbsteuer/)
 - [finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_](https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_)
-- [steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige](https://www.steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige)
+- [gesetze-im-internet.de/estg/__50.html](https://www.gesetze-im-internet.de/estg/__50.html)
 - [taxsummaries.pwc.com/germany/individual/income-determination](https://taxsummaries.pwc.com/germany/individual/income-determination)
 
 
@@ -7498,7 +7498,7 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 
 ### Sources
 
-- [government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates](https://www.government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates)
+- [government.nl/topics/housing](https://www.government.nl/topics/housing)
 - [lawandmore.eu/transfer-tax-netherlands-buyers-costs/](https://lawandmore.eu/transfer-tax-netherlands-buyers-costs/)
 - [lawandmore.eu/buying-a-house-netherlands/](https://lawandmore.eu/buying-a-house-netherlands/)
 - [hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/](https://www.hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/)
@@ -7506,7 +7506,7 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 - [belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands](https://belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands)
 - [vng.nl/artikelen/onroerendezaakbelastingen](https://vng.nl/artikelen/onroerendezaakbelastingen)
 - [denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit](https://www.denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit)
-- [government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database](https://www.government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database)
+- [government.nl/topics/personal-data](https://www.government.nl/topics/personal-data)
 
 
 ---
@@ -12439,7 +12439,7 @@ Tax on rental income: Non-resident owners are taxed in Germany on net rental inc
 - Source 2: [https://www.rosepartner.de/en/property-germany-legal-tax.html](https://www.rosepartner.de/en/property-germany-legal-tax.html)
 - Source 3: [https://www.baufi24.de/grunderwerbsteuer/](https://www.baufi24.de/grunderwerbsteuer/)
 - Source 4: [https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_](https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_)
-- Source 5: [https://www.steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige](https://www.steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige)
+- Source 5: [https://www.gesetze-im-internet.de/estg/__50.html](https://www.gesetze-im-internet.de/estg/__50.html)
 - Source 6: [https://taxsummaries.pwc.com/germany/individual/income-determination](https://taxsummaries.pwc.com/germany/individual/income-determination)
 
 Figures as of 2026. Rates and rules change: this is general information, not legal, tax or financial advice. Check with a local professional before you sign.
@@ -13034,7 +13034,7 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 ### Sources
 
 - Costs, taxes and sources for the Netherlands (RealHunt): [https://realhunt.co/costs/netherlands](https://realhunt.co/costs/netherlands)
-- Source 1: [https://www.government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates](https://www.government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates)
+- Source 1: [https://www.government.nl/topics/housing](https://www.government.nl/topics/housing)
 - Source 2: [https://lawandmore.eu/transfer-tax-netherlands-buyers-costs/](https://lawandmore.eu/transfer-tax-netherlands-buyers-costs/)
 - Source 3: [https://lawandmore.eu/buying-a-house-netherlands/](https://lawandmore.eu/buying-a-house-netherlands/)
 - Source 4: [https://www.hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/](https://www.hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/)
@@ -13042,7 +13042,7 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 - Source 6: [https://belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands](https://belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands)
 - Source 7: [https://vng.nl/artikelen/onroerendezaakbelastingen](https://vng.nl/artikelen/onroerendezaakbelastingen)
 - Source 8: [https://www.denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit](https://www.denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit)
-- Source 9: [https://www.government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database](https://www.government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database)
+- Source 9: [https://www.government.nl/topics/personal-data](https://www.government.nl/topics/personal-data)
 
 Figures as of 2026. Rates and rules change: this is general information, not legal, tax or financial advice. Check with a local professional before you sign.
 
@@ -18313,123 +18313,129 @@ These listings come from idealista.it (6), instagram.com (3). RealHunt is not an
 
 
 ---
-Source: https://realhunt.co/cheap-houses/cabins-and-cottages-in-switzerland (updated 2026-10-04)
+Source: https://realhunt.co/cheap-houses/by-the-sea-under-50000-in-japan (updated 2026-11-02)
 
-## Cheap cabins and cottages in Switzerland
+## Cheap homes by the sea in Japan under €50,000
 
-List last changed 4 October 2026. Jump to the homes
+List last changed 2 November 2026. Jump to the homes
 
-4 homes from €52,800 median €74,900
+5 homes from €19,320 median €34,960
 
 ### Three picks from this list
 
-- [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 58 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
-- [Cheapest€52,800Holiday cottage with winter garden by a bathing lake in SalgeschSalgesch, Valais40 m² · 1 bed · €1,320/m² · 58 days on RealHunt](https://realhunt.co/deal/ch-salgesch-49k-76547)
-- [Most space for the money€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 58 days on RealHunt](https://realhunt.co/deal/ch-raron-70k-61979)
+- [Best score€19,910Wood-lined holiday home in a seaside estate with a pool and tennis courts, WakayamaInami, Wakayama70 m² · 2 bed · €284/m² · 29 days on RealHunt](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430)
+- [Cheapest€19,320Japanese home with a sakura gardenUsuki, Oita69 days on RealHunt](https://realhunt.co/deal/DbbD15oDKLz)
 
-RealHunt lists 4 cabins and cottages in Switzerland today, priced from €52,800 to €80,700. The cheapest costs €52,800: [Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547), in Salgesch (40 m², 1 bedroom). The median price is €74,900 (€1,614/m²), against €70,100 (€2,337/m²) for the 10 homes we list in Switzerland.
+RealHunt lists 5 homes by the sea in Japan under €50,000 today, priced from €19,320 to €49,680. The cheapest costs €19,320: [Japanese home with a sakura garden](https://realhunt.co/deal/DbbD15oDKLz), in Usuki. The median price is €34,960, against €49,680 for the 30 homes we list in Japan.
 
 Homes
-4
+5
 
 From
-[€52,800](https://realhunt.co/deal/ch-salgesch-49k-76547)
+[€19,320](https://realhunt.co/deal/DbbD15oDKLz)
 
 Median price
-€74,900
-
-Median per m²
-€1,614/m²
-
-Median size
-48 m²
+€34,960
 
 Top score
-85
+91
 
 ### By budget
 
-### The 4 homes, best score first
+### The 5 homes, best score first
 
-Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Switzerland)
+Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Japan&price=50000)
 
-- [Score 82€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 58 days on RealHuntA renovated 1.5-room chalet of about 30 m² on a plot of around 150 m², with large sliding windows, a new kitchen and a shower room.](https://realhunt.co/deal/ch-lignieres-65k-24005)
-- [Score 85€52,800Holiday cottage with winter garden by a bathing lake in SalgeschSalgesch, Valais40 m² · 1 bed · €1,320/m² · 58 days on RealHuntAbout 40 m² on a plot of around 180 m² at Camping Swissplage, with a winter garden, an outdoor seating area for barbecues and a garden shed.](https://realhunt.co/deal/ch-salgesch-49k-76547)
-- [Score 83€80,700Year-round wooden chalet with garden and pool access near Lake ZurichGommiswald, St. Gallen50 m² · 2 bed · €1,614/m² · 58 days on RealHuntTwo bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich.](https://realhunt.co/deal/ch-gommiswald-75k-93656)
-- [Score 81€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 58 days on RealHuntA 2.5-room chalet of about 48 m² in a quiet corner of the 4-star Camping Santa Monica in Raron, right on the stream, usable all year.](https://realhunt.co/deal/ch-raron-70k-61979)
+- [Score 91€19,910Wood-lined holiday home in a seaside estate with a pool and tennis courts, WakayamaInami, Wakayama70 m² · 2 bed · €284/m² · 29 days on RealHuntA 1996 two-storey holiday home of 70 m² in the Kinosato estate in Inami, Wakayama, popular with sea anglers.](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430)
+- [Score 89€19,320Japanese home with a sakura gardenUsuki, Oita69 days on RealHuntBuilt in 1977, this charming single-storey wooden home features a spacious 6DK layout with five Japanese-style rooms and one Western bedroom…](https://realhunt.co/deal/DbbD15oDKLz)
+- [Score 87€34,960Single-storey Japanese house in a seaside townKainan, Wakayama69 days on RealHuntLocated in northern Wakayama Prefecture, Kainan is a charming seaside town, a 15-minute train ride from central Wakayama City.](https://realhunt.co/deal/DdJ6Zs_DcnX)
+- [Score 86€43,240Single-storey house with a huge lawn on the Seto Inland SeaMitoyo, Kagawa69 days on RealHunt$47,000 for a single-story old house in Kagawa with a lawn bigger than most people's entire lot.](https://realhunt.co/deal/DdWPFmBkdhr)
+- [Score 86€49,680Traditional house with ocean views on the Kyoto coastKyoto69 days on RealHuntAn Amazing and Cheap Traditional Japanese House in Kyoto for Sale, with Ocean Views for Just $54K USD!](https://realhunt.co/deal/DcjKIfMDIaB)
 
-### Compare the 4 homes, cheapest first
+### Compare the 5 homes, cheapest first
 
-Median price per m² of this list: €1,614/m².
+The bar under each price shows how much of €50,000 it takes.
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547) | Salgesch, Valais | €52,800 | 40 m² | €1,320/m² | 1 | 85 | 4 Oct 2026
-[Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005) | Lignières, Neuchâtel | €70,100 | 30 m² | €2,337/m² | 1 | 82 | 4 Oct 2026
-[Winter-proof wooden chalet by a stream in the Valais Alps](https://realhunt.co/deal/ch-raron-70k-61979) | [Raron, Valais](https://realhunt.co/homes/switzerland/valais/raron) | €74,900 | 48 m² | €1,560/m² | 1 | 81 | 4 Oct 2026
-[Year-round wooden chalet with garden and pool access near Lake Zurich](https://realhunt.co/deal/ch-gommiswald-75k-93656) | Gommiswald, St. Gallen | €80,700 | 50 m² | €1,614/m² | 2 | 83 | 4 Oct 2026
+[Japanese home with a sakura garden](https://realhunt.co/deal/DbbD15oDKLz) | Usuki, Oita | €19,320 | · | · | · | 89 | 23 Sep 2026
+[Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430) | Inami, Wakayama | €19,910 | 70 m² | €284/m² | 2 | 91 | 2 Nov 2026
+[Single-storey Japanese house in a seaside town](https://realhunt.co/deal/DdJ6Zs_DcnX) | Kainan, Wakayama | €34,960 | · | · | · | 87 | 23 Sep 2026
+[Single-storey house with a huge lawn on the Seto Inland Sea](https://realhunt.co/deal/DdWPFmBkdhr) | Mitoyo, Kagawa | €43,240 | · | · | · | 86 | 23 Sep 2026
+[Traditional house with ocean views on the Kyoto coast](https://realhunt.co/deal/DcjKIfMDIaB) | Kyoto | €49,680 | · | · | · | 86 | 23 Sep 2026
 
-### The 4 homes in numbers
+### The 5 homes in numbers
 
-- Size: half of them have 48 m² or more. The largest has 50 m²: [Year-round wooden chalet with garden and pool access near Lake Zurich](https://realhunt.co/deal/ch-gommiswald-75k-93656).
-- Bedrooms: 3 with 1 bedroom, 1 with 2.
-- Type: 4 houses.
-- Setting: 4 in villages.
-- Where: Valais (2), Neuchâtel (1), St. Gallen (1).
-- Extras named in the listings: 3 with a garden, 1 with a terrace, 3 with a garage, 3 with a pool, 1 with a fireplace.
-- Scores: 81 to 85 out of 98. The best rated: [Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005).
-- Newest, added 4 October 2026: [Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005).
+- Bedrooms: 1 with 2 bedrooms; 4 listings do not say.
+- Type: 3 houses.
+- Setting: 5 by the sea, 3 in villages.
+- Where: Wakayama (2), Kagawa (1), Kyoto (1), Oita (1).
+- Extras named in the listings: 2 with a garden, 1 with a garage, 1 with a pool.
+- Scores: 86 to 91 out of 98. The best rated: [Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430).
+- Newest, added 2 November 2026: [Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430). 1 of these homes was added in the last 30 days.
 
-### Buying costs and rules for foreigners in Switzerland
+### Buying costs and rules for foreigners in Japan
 
-Can foreigners buy? Under the Lex Koller law, EU/EFTA citizens living in Switzerland and holders of a C permit buy like Swiss citizens, and non-EU holders of a B permit can buy a home they live in. People living abroad need a cantonal permit and can usually only buy one holiday home in a tourist area, within national quotas; a proposed tightening was under consultation in 2026.
+Can foreigners buy? Yes. Foreigners can buy freehold land and homes on the same terms as Japanese citizens, even on a tourist visa, though buying does not give a visa or residency.
 
-Taxes and fees add about 1 to 5% to the price: Transfer tax (Handänderungssteuer, droits de mutation) 0% to about 3.3% depending on the canton; notary about 0.1-0.5%; land register fee, a small fixed amount or percentage; optional lawyer 1-2%; the agent fee (2-3%) is paid by the seller. On the median home on this page (€74,900) that is €749 to €3,745, so €75,649 to €78,645 in all.
+Taxes and fees add about 6 to 9% to the price: The buyer pays an agent fee capped at 3% plus ¥60,000 plus 10% consumption tax (with a special cap of up to ¥330,000 including tax for cheap vacant homes up to ¥8 million), registration tax of 1.5% on land (until March 2029) and 2% standard on the building, real estate acquisition tax of 3% of assessed value, stamp duty, and a judicial scrivener fee of about ¥100,000 to ¥200,000. On the median home on this page (€34,960) that is €2,098 to €3,146, so €37,058 to €38,106 in all.
 
-[Buying-cost calculator for a home in Switzerland](https://realhunt.co/buying-costs/switzerland) [All costs and taxes](https://realhunt.co/costs/switzerland) [How to buy, step by step](https://realhunt.co/guide/switzerland) [Rules by nationality](https://realhunt.co/can-i-buy) [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+To keep the whole purchase within €50,000, look at asking prices up to about €45,800: 4 of these 5 homes fit.
+
+[Buying-cost calculator for a home in Japan](https://realhunt.co/buying-costs/japan) [All costs and taxes](https://realhunt.co/costs/japan) [How to buy, step by step](https://realhunt.co/guide/japan) [Rules by nationality](https://realhunt.co/can-i-buy) [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
 
 General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- As a group these homes score lowest on space (8/100 on average) and highest on distance to an airport (81/100).
+- 4 of the 5 listings give no floor area, so their price per m² cannot be compared.
+- 1 of 5 sits where our rough flood check reads medium or high. Each home page links the official flood map.
+- 4 of 5 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 4 of 5 show an approximate map position: the listing names the town, not the street.
+- As a group these homes score lowest on buying costs (36/100 on average) and highest on distance to an airport (92/100).
 
 ### Questions buyers ask
 
-#### How much does a cabin or cottage in Switzerland cost?
+#### How much does a home by the sea in Japan under €50,000 cost?
 
-Asking prices run from €52,800 to €80,700 across 4 homes. The median is €74,900, or €1,614/m².
+Asking prices run from €19,320 to €49,680 across 5 homes. The median is €34,960.
 
-#### What is the cheapest cabin or cottage in Switzerland?
+#### What is the cheapest home by the sea in Japan under €50,000?
 
-Holiday cottage with winter garden by a bathing lake in Salgesch in Salgesch, listed at €52,800, 40 m², 1 bedroom. Its RealHunt score is 85.
+Japanese home with a sakura garden in Usuki, listed at €19,320. Its RealHunt score is 89.
 
-#### Where are the cabins and cottages in Switzerland?
+#### Where are the homes by the sea in Japan under €50,000?
 
-Mostly in Valais (2), Neuchâtel (1), St. Gallen (1).
+Mostly in Wakayama (2), Kagawa (1), Kyoto (1), Oita (1).
 
-#### How big are the cabins and cottages in Switzerland?
+### More searches in Japan
 
-The median is 48 m², and 1 bedroom is the most common layout. The largest has 50 m², in Gommiswald.
+By budget [Under €15,000 3](https://realhunt.co/homes/japan/under-15000) [Under €20,000 9](https://realhunt.co/homes/japan/under-20000) [Under €30,000 11](https://realhunt.co/homes/japan/under-30000) [Under €40,000 13](https://realhunt.co/homes/japan/under-40000) [Under €50,000 16](https://realhunt.co/homes/japan/under-50000) [Under €60,000 23](https://realhunt.co/homes/japan/under-60000) [Under €80,000 26](https://realhunt.co/homes/japan/under-80000)
 
-### More searches in Switzerland
+By setting [By the sea 14](https://realhunt.co/homes/japan/by-the-sea) [Village houses 18](https://realhunt.co/homes/japan/village-houses)
 
-By budget [Under €60,000 5](https://realhunt.co/homes/switzerland/under-60000) [Under €80,000 7](https://realhunt.co/homes/switzerland/under-80000) [Under €100,000 10](https://realhunt.co/homes/switzerland/under-100000)
+By type [Houses 26](https://realhunt.co/homes/japan/houses)
 
-By bedrooms [1 bedroom 7](https://realhunt.co/homes/switzerland/1-bedroom)
+By bedrooms [2 bedrooms 6](https://realhunt.co/homes/japan/2-bedroom) [3 bedrooms 6](https://realhunt.co/homes/japan/3-bedroom)
 
-By region [Valais 7](https://realhunt.co/homes/switzerland/valais)
+By region [Wakayama 5](https://realhunt.co/homes/japan/wakayama) [Gifu 3](https://realhunt.co/homes/japan/gifu)
 
-By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-switzerland) [With a fireplace 3](https://realhunt.co/cheap-houses/with-fireplace-in-switzerland) [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-switzerland)
+By area [Kanto 4](https://realhunt.co/homes/japan/kanto) [Chubu 9](https://realhunt.co/homes/japan/chubu) [Kansai 11](https://realhunt.co/homes/japan/kansai) [Chugoku 3](https://realhunt.co/homes/japan/chugoku)
 
-By feature and budget [With a pool under €100,000 4](https://realhunt.co/cheap-houses/with-pool-under-100000-in-switzerland)
+By feature [Near a lake 4](https://realhunt.co/cheap-houses/near-a-lake-in-japan) [With a garden 7](https://realhunt.co/cheap-houses/with-garden-in-japan) [Cabins and cottages 6](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [With a terrace 9](https://realhunt.co/cheap-houses/with-a-terrace-in-japan) [Move-in ready 4](https://realhunt.co/cheap-houses/turnkey-in-japan) [Sea view 7](https://realhunt.co/cheap-houses/with-sea-view-in-japan) [With a garage 8](https://realhunt.co/cheap-houses/with-garage-in-japan) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-japan) [Near an airport 10](https://realhunt.co/cheap-houses/near-an-airport-in-japan) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-japan) [Score 90+ 8](https://realhunt.co/cheap-houses/score-90-plus-in-japan) [New this month 13](https://realhunt.co/cheap-houses/new-this-month-in-japan) [Single-storey 7](https://realhunt.co/cheap-houses/single-storey-in-japan) [Quiet location 7](https://realhunt.co/cheap-houses/quiet-location-in-japan) [Over 80 m² 9](https://realhunt.co/cheap-houses/over-80-sqm-in-japan)
 
-Cabins and cottages in other countries [France 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [Sweden 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [United States 8](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [Japan 6](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [Denmark 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [Italy 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [Greece 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-greece) [Spain 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain) [Uruguay 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-uruguay)
+Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-japan) [Most space for the money 15](https://realhunt.co/cheap-houses/most-space-for-the-money-in-japan)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 1 of these 4 homes were checked against the original listing in the last 30 days.
+By feature and budget [Houses under €50,000 14](https://realhunt.co/cheap-houses/houses-under-50000-in-japan) [Village houses under €50,000 13](https://realhunt.co/cheap-houses/village-houses-under-50000-in-japan)
 
-These listings come from immoscout24.ch (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+Near a city [Near Osaka 9](https://realhunt.co/cheap-houses/near-osaka)
 
-[Email me new homes in Switzerland](https://realhunt.co/alerts?country=Switzerland)[Filter and sort these homes](https://realhunt.co/?country=Switzerland#filters)[All 10 homes in Switzerland](https://realhunt.co/homes/switzerland)[See these homes on the map](https://realhunt.co/map?country=Switzerland)
+By the sea under €50,000 in other countries [Italy 6](https://realhunt.co/cheap-houses/by-the-sea-under-50000-in-italy)
+
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 1 of these 5 homes were checked against the original listing in the last 30 days. 3 homes in Japan left RealHunt or were marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
+
+These listings come from instagram.com (3), athome.co.jp (1), usuki-c44206.akiya-athome.jp (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+
+[Email me new homes in Japan](https://realhunt.co/alerts?country=Japan&max=50000)[Filter and sort these homes](https://realhunt.co/?country=Japan&price=50000#filters)[All 30 homes in Japan](https://realhunt.co/homes/japan)[See these homes on the map](https://realhunt.co/map?country=Japan&price=50000)
 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method)
 

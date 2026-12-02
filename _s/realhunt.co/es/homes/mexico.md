@@ -1,6 +1,6 @@
 Título: Pisos en venta en México (7, desde 50.575 €) · RealHunt
 URL: https://realhunt.co/es/homes/mexico
-Actualizado: 2026-12-01
+Actualizado: 2026-12-02
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en México
@@ -165,4 +165,4 @@ Estos anuncios proceden de casasyterrenos.com (7). RealHunt no es una inmobiliar
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en México](https://realhunt.co/es/sitemap/mexico)
 
 ---
-Fuente: https://realhunt.co/es/homes/mexico (RealHunt, 2026-12-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/mexico (RealHunt, 2026-12-02). Licencia CC BY 4.0: se puede citar con un enlace a la página.

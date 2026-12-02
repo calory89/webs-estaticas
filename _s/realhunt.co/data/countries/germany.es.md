@@ -33,7 +33,7 @@ Fuentes:
 - https://www.rosepartner.de/en/property-germany-legal-tax.html
 - https://www.baufi24.de/grunderwerbsteuer/
 - https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_
-- https://www.steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige
+- https://www.gesetze-im-internet.de/estg/__50.html
 - https://taxsummaries.pwc.com/germany/individual/income-determination
 
 ## Cómo se compra en Alemania, paso a paso

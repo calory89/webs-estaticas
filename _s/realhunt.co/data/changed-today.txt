@@ -1,5 +1,11 @@
 https://realhunt.co/agents
+https://realhunt.co/buying-costs/germany
+https://realhunt.co/buying-costs/netherlands
 https://realhunt.co/contact
+https://realhunt.co/costs/germany
+https://realhunt.co/costs/netherlands
+https://realhunt.co/es/buying-costs/germany
+https://realhunt.co/es/buying-costs/netherlands
 https://realhunt.co/es/cheap-houses/best-rated-in-denmark
 https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-denmark
 https://realhunt.co/es/cheap-houses/cheapest-in-denmark
@@ -32,7 +38,11 @@ https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-denmark
 https://realhunt.co/es/cheap-houses/with-period-features-in-denmark
 https://realhunt.co/es/contact
 https://realhunt.co/es/costs/denmark
+https://realhunt.co/es/costs/germany
+https://realhunt.co/es/costs/netherlands
 https://realhunt.co/es/guide/buying
+https://realhunt.co/es/guide/germany
+https://realhunt.co/es/guide/netherlands
 https://realhunt.co/es/guide/questions
 https://realhunt.co/es/homes/denmark
 https://realhunt.co/es/homes/denmark/1-bedroom/under-100000
@@ -90,6 +100,8 @@ https://realhunt.co/es/sitemap/denmark
 https://realhunt.co/es/sources/boligsiden-dk
 https://realhunt.co/find-my-home
 https://realhunt.co/guide/buying
+https://realhunt.co/guide/germany
+https://realhunt.co/guide/netherlands
 https://realhunt.co/guide/questions
 https://realhunt.co/network/reservation-contract
 https://realhunt.co/new-builds

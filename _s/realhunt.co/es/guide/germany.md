@@ -57,7 +57,7 @@ Impuesto sobre los ingresos por alquiler: Los propietarios no residentes tributa
 - [rosepartner.de/en/property-germany-legal-tax.html](https://www.rosepartner.de/en/property-germany-legal-tax.html)
 - [baufi24.de/grunderwerbsteuer/](https://www.baufi24.de/grunderwerbsteuer/)
 - [finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_](https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_)
-- [steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige](https://www.steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige)
+- [gesetze-im-internet.de/estg/__50.html](https://www.gesetze-im-internet.de/estg/__50.html)
 - [taxsummaries.pwc.com/germany/individual/income-determination](https://taxsummaries.pwc.com/germany/individual/income-determination)
 
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)

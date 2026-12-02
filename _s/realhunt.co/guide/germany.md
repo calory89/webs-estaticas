@@ -57,7 +57,7 @@ Tax on rental income: Non-resident owners are taxed in Germany on net rental inc
 - [rosepartner.de/en/property-germany-legal-tax.html](https://www.rosepartner.de/en/property-germany-legal-tax.html)
 - [baufi24.de/grunderwerbsteuer/](https://www.baufi24.de/grunderwerbsteuer/)
 - [finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_](https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Wie+errechnet+sich+die+Grundsteuer_)
-- [steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige](https://www.steuertipps.de/gesetze/estg/50-sondervorschriften-fuer-beschraenkt-steuerpflichtige)
+- [gesetze-im-internet.de/estg/__50.html](https://www.gesetze-im-internet.de/estg/__50.html)
 - [taxsummaries.pwc.com/germany/individual/income-determination](https://taxsummaries.pwc.com/germany/individual/income-determination)
 
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)

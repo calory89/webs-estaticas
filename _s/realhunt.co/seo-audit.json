@@ -1234,9 +1234,9 @@
    "top": {
     "pages": 434,
     "twins": 0,
-    "words": 40201,
-    "english": 4680,
-    "spanish_pct": 88.36
+    "words": 40226,
+    "english": 4595,
+    "spanish_pct": 88.58
    }
   }
  },
@@ -1246,7 +1246,7 @@
    "indexable": 5880,
    "max_depth": 3,
    "titles_changed_since_last_build": 101,
-   "external_link_hosts": 335,
+   "external_link_hosts": 334,
    "click_handler_instead_of_link": 1884,
    "no_text_without_javascript": 2,
    "keyword_stuffing": 25,
@@ -1443,7 +1443,7 @@
     "realhunt.co"
    ],
    "frames": [],
-   "link_hosts": 335
+   "link_hosts": 334
   },
   "perf": {
    "goal": "The main photo (or the first text of a list) is on screen in under 2.5 seconds on a phone with a 4G connection, on home pages and on listing pages. Layout shift under 0.1. Measured with seo/tech/measure.cjs (Chrome, 1.6 Mbit/s, 150 ms latency, 4x slower processor).",
@@ -1454,8 +1454,8 @@
      "html_raw_kb": 38.9,
      "jsonld_kb": 5.8,
      "blocking_css_kb": 23.4,
-     "entry_js_kb": 81.2,
-     "route_js_kb": 388.9,
+     "entry_js_kb": 81.5,
+     "route_js_kb": 389.2,
      "requests_in_html": 15,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1468,8 +1468,8 @@
      "html_raw_kb": 44.5,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 23.4,
-     "entry_js_kb": 81.2,
-     "route_js_kb": 388.9,
+     "entry_js_kb": 81.5,
+     "route_js_kb": 389.2,
      "requests_in_html": 14,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1482,8 +1482,8 @@
      "html_raw_kb": 133.2,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.4,
-     "entry_js_kb": 81.2,
-     "route_js_kb": 388.9,
+     "entry_js_kb": 81.5,
+     "route_js_kb": 389.2,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1496,8 +1496,8 @@
      "html_raw_kb": 79.7,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 23.4,
-     "entry_js_kb": 81.2,
-     "route_js_kb": 388.9,
+     "entry_js_kb": 81.5,
+     "route_js_kb": 389.2,
      "requests_in_html": 16,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1506,12 +1506,12 @@
     },
     "map": {
      "path": "/map",
-     "html_kb": 6.6,
+     "html_kb": 6.7,
      "html_raw_kb": 20.1,
      "jsonld_kb": 1.4,
      "blocking_css_kb": 23.4,
-     "entry_js_kb": 81.2,
-     "route_js_kb": 442.1,
+     "entry_js_kb": 81.5,
+     "route_js_kb": 442.4,
      "requests_in_html": 16,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1535,7 +1535,7 @@
       },
       {
        "path": "/es/research/country-facts",
-       "kb": 106.1
+       "kb": 106.2
       },
       {
        "path": "/research/country-facts",
@@ -1543,14 +1543,14 @@
       },
       {
        "path": "/es/research/where-foreigners-can-buy",
-       "kb": 96.1
+       "kb": 96.2
       }
      ]
     },
     "listing": {
      "limit_kb": 100,
      "pages": 2299,
-     "over": 567,
+     "over": 568,
      "biggest": [
       {
        "path": "/es/homes/france/4-bedroom/under-150000",
@@ -1612,11 +1612,11 @@
       },
       {
        "path": "/es/deal/us-aventura-18041-1201-260k",
-       "kb": 54.7
+       "kb": 54.8
       },
       {
        "path": "/es/deal/us-aventura-18011-1904-350k",
-       "kb": 54.6
+       "kb": 54.7
       },
       {
        "path": "/es/deal/us-aventura-20301-523-299k",

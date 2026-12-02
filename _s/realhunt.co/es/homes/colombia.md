@@ -1,6 +1,6 @@
 Título: Casas en venta en Colombia (3, desde 165.200 €) · RealHunt
 URL: https://realhunt.co/es/homes/colombia
-Actualizado: 2026-12-01
+Actualizado: 2026-12-02
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Colombia
@@ -115,4 +115,4 @@ Estos anuncios proceden de fincaraiz.com.co (3). RealHunt no es una inmobiliaria
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Colombia](https://realhunt.co/es/sitemap/colombia)
 
 ---
-Fuente: https://realhunt.co/es/homes/colombia (RealHunt, 2026-12-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/colombia (RealHunt, 2026-12-02). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -472,9 +472,9 @@
   "top": {
    "pages": 434,
    "twins": 0,
-   "words": 40201,
-   "english": 4680,
-   "spanish_pct": 88.36
+   "words": 40226,
+   "english": 4595,
+   "spanish_pct": 88.58
   }
  },
  "not_published": 470,
@@ -758,11 +758,9 @@
   },
   {
    "url": "https://realhunt.co/top/bali",
-   "english": 148,
-   "words": 803,
+   "english": 131,
+   "words": 808,
    "hits": [
-    "new",
-    "in",
     "The",
     "best",
     "new",
@@ -772,7 +770,9 @@
     "from",
     "checked",
     "Ranked",
-    "by"
+    "by",
+    "price",
+    "and"
    ]
   },
   {
@@ -2380,11 +2380,9 @@
   },
   {
    "url": "https://realhunt.co/top/phuket",
-   "english": 128,
-   "words": 961,
+   "english": 111,
+   "words": 966,
    "hits": [
-    "new",
-    "in",
     "The",
     "best",
     "new",
@@ -2394,7 +2392,9 @@
     "from",
     "checked",
     "Ranked",
-    "by"
+    "by",
+    "price",
+    "and"
    ]
   },
   {
@@ -3999,11 +3999,9 @@
   },
   {
    "url": "https://realhunt.co/top/tulum",
-   "english": 142,
-   "words": 744,
+   "english": 125,
+   "words": 749,
    "hits": [
-    "new",
-    "in",
     "The",
     "best",
     "new",
@@ -4013,7 +4011,9 @@
     "from",
     "checked",
     "Ranked",
-    "by"
+    "by",
+    "price",
+    "and"
    ]
   },
   {
@@ -5624,11 +5624,9 @@
   },
   {
    "url": "https://realhunt.co/top/batumi",
-   "english": 98,
-   "words": 870,
+   "english": 81,
+   "words": 875,
    "hits": [
-    "new",
-    "in",
     "The",
     "best",
     "new",
@@ -5638,7 +5636,9 @@
     "from",
     "checked",
     "Ranked",
-    "by"
+    "by",
+    "price",
+    "and"
    ]
   },
   {

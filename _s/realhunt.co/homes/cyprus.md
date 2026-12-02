@@ -1,6 +1,6 @@
 Title: Apartments for sale in Cyprus (5, from €130,000) · RealHunt
 URL: https://realhunt.co/homes/cyprus
-Updated: 2026-12-01
+Updated: 2026-12-02
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Apartments for sale in Cyprus
@@ -157,4 +157,4 @@ These listings come from rightmove.co.uk (3), cy.green-acres.com (1), green-acre
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Cyprus](https://realhunt.co/sitemap/cyprus)
 
 ---
-Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-01). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-02). Licence CC BY 4.0: quote it with a link to the page.

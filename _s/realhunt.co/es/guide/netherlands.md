@@ -53,7 +53,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes declaran el inmueble
 
 ### Fuentes
 
-- [government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates](https://www.government.nl/topics/capital-transfer-tax/real-estate-transfer-tax-rates)
+- [government.nl/topics/housing](https://www.government.nl/topics/housing)
 - [lawandmore.eu/transfer-tax-netherlands-buyers-costs/](https://lawandmore.eu/transfer-tax-netherlands-buyers-costs/)
 - [lawandmore.eu/buying-a-house-netherlands/](https://lawandmore.eu/buying-a-house-netherlands/)
 - [hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/](https://www.hypotheker.nl/begrippenlijst/huis-kopen/akte-van-levering/)
@@ -61,7 +61,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes declaran el inmueble
 - [belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands](https://belastingdienst.nl/wps/wcm/connect/en/individuals/content/deductions-when-living-abroad-with-income-from-the-netherlands)
 - [vng.nl/artikelen/onroerendezaakbelastingen](https://vng.nl/artikelen/onroerendezaakbelastingen)
 - [denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit](https://www.denhaag.nl/en/permits-and-exemptions/purchase-protection-in-the-hague-apply-for-rental-permit)
-- [government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database](https://www.government.nl/documents/questions-and-answers/how-i-can-register-in-the-non-residents-records-database)
+- [government.nl/topics/personal-data](https://www.government.nl/topics/personal-data)
 
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
