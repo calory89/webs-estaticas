@@ -1,7 +1,7 @@
 {
  "built": "2026-12-02",
- "indexable": 8125,
- "pages_given_a_date": 7844,
+ "indexable": 8980,
+ "pages_given_a_date": 8699,
  "video_pages": 0,
  "listing_markdown": 60,
  "answers": {
@@ -33,7 +33,7 @@
   "changed": 0,
   "removed": 0
  },
- "changed_today": 3101,
+ "changed_today": 3256,
  "press_pdf": [
   "press/realhunt-in-figures.pdf",
   "press/realhunt-in-figures-2026-12.pdf"
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 98,
+ "releases": 99,
  "data_files": {
   "data/homes.jsonl": 1099237,
   "data/homes.csv": 377760,
@@ -112,7 +112,7 @@
   "data/glossary.json": 37489,
   "data/realhunt-homes.geojson": 424375,
   "data/realhunt-best-homes.kml": 73769,
-  "data/changed-today.txt": 165658,
+  "data/changed-today.txt": 174155,
   "research/homes.csv": 156691,
   "research/removed-homes.json": 40527,
   "research/removed-by-month.json": 447,

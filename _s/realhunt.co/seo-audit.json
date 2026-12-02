@@ -1430,8 +1430,8 @@
     },
     "country": {
      "path": "/homes/spain",
-     "html_kb": 27.7,
-     "html_raw_kb": 133.5,
+     "html_kb": 27.8,
+     "html_raw_kb": 134,
      "jsonld_kb": 8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82,
@@ -1444,8 +1444,8 @@
     },
     "band": {
      "path": "/homes/bulgaria/under-80000",
-     "html_kb": 18.8,
-     "html_raw_kb": 81,
+     "html_kb": 18.9,
+     "html_raw_kb": 81.5,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82,
@@ -1502,54 +1502,54 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2350,
-     "over": 596,
+     "over": 601,
      "biggest": [
+      {
+       "path": "/es/cheap-houses/under-100000-dollars-in-france",
+       "kb": 151
+      },
+      {
+       "path": "/es/homes/france/under-100000",
+       "kb": 150.9
+      },
+      {
+       "path": "/es/cheap-houses/new-this-month-in-italy",
+       "kb": 150.8
+      },
       {
        "path": "/es/homes/france/4-bedroom/under-150000",
        "kb": 150.7
       },
       {
-       "path": "/es/cheap-houses/new-this-month-in-italy",
-       "kb": 150.4
-      },
-      {
-       "path": "/es/homes/france/under-100000",
-       "kb": 150.4
-      },
-      {
-       "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 150.3
-      },
-      {
        "path": "/es/homes/france",
-       "kb": 149.5
+       "kb": 149.9
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
-     "pages": 2010,
-     "over": 251,
+     "pages": 2865,
+     "over": 607,
      "biggest": [
       {
-       "path": "/pl/homes/france",
-       "kb": 119.5
+       "path": "/ru/homes/france",
+       "kb": 133.1
       },
       {
-       "path": "/nl/homes/france",
-       "kb": 118.9
+       "path": "/ru/cheap-houses/under-100000-pounds-in-france",
+       "kb": 128.2
       },
       {
-       "path": "/pl/cheap-houses/under-100000-pounds-in-france",
-       "kb": 113.5
+       "path": "/ru/homes/united-states",
+       "kb": 127.6
       },
       {
-       "path": "/nl/cheap-houses/under-100000-pounds-in-france",
-       "kb": 112.7
+       "path": "/ru/homes/greece",
+       "kb": 126.7
       },
       {
-       "path": "/pl/cheap-houses/under-100000-dollars-in-france",
-       "kb": 112.6
+       "path": "/ru/cheap-houses/under-100000-dollars-in-france",
+       "kb": 126.2
       }
      ]
     },
@@ -1560,23 +1560,23 @@
      "biggest": [
       {
        "path": "/es/deal/us-aventura-2750-2404-259k",
-       "kb": 56.3
+       "kb": 56.5
       },
       {
        "path": "/es/deal/us-aventura-18041-1201-260k",
+       "kb": 56.2
+      },
+      {
+       "path": "/es/deal/us-aventura-18011-1904-350k",
        "kb": 56
       },
       {
        "path": "/es/deal/us-aventura-20335-2302-265k",
-       "kb": 55.8
-      },
-      {
-       "path": "/es/deal/us-aventura-18011-1904-350k",
-       "kb": 55.7
+       "kb": 56
       },
       {
        "path": "/es/deal/us-aventura-18011-705-275k",
-       "kb": 55.6
+       "kb": 55.9
       }
      ]
     }
