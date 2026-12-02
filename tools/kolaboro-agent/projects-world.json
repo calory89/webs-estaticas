@@ -928504,6 +928504,2681 @@
    "verified_score": 0,
    "stage": "under construction",
    "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "azalea-at-brigade-meadows-bengaluru",
+   "name": "Azalea at Brigade Meadows",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/azalea-brigade-meadows",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/azalea-brigade-meadows",
+   "permit_number": "PRM/KA/RERA/1251/310/PR/180826/008875",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Azalea at Brigade Meadows by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/310/PR/180826/008875, and the registration number carries the date 18 Aug 2026 (a recent registration). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/310/PR/180826/008875",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": false
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/310/PR/180826/008875",
+    "escrow": "Not stated on the page",
+    "progress": "No dated update on the page",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/azalea-brigade-meadows"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/310/PR/180826/008875 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/azalea-brigade-meadows"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-autograph-bengaluru",
+   "name": "Brigade Autograph",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-autograph",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-autograph",
+   "permit_number": "PRM/KA/RERA/1251/446/PR/071126/009091",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Autograph by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/446/PR/071126/009091, and the registration number carries the date 07 Nov 2026 (a recent registration). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/446/PR/071126/009091",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": false
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/446/PR/071126/009091",
+    "escrow": "Not stated on the page",
+    "progress": "No dated update on the page",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-autograph"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/446/PR/071126/009091 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-autograph"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-avalon-bengaluru",
+   "name": "Brigade Avalon",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-avalon",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-avalon",
+   "permit_number": "PRM/KA/RERA/1251/446/PR/300625/007888",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates",
+    "configurations and sizes",
+    "starting price"
+   ],
+   "note": "Brigade Avalon by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/446/PR/300625/007888, and the latest dated construction update on the page reads \"All Tower A 2nd to 3rd floor unit wall shuttering and Reinforcement work in progress - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": 46200000,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/446/PR/300625/007888",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": 206,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/446/PR/300625/007888",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-avalon"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/446/PR/300625/007888 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-avalon"
+    },
+    {
+     "claim": "Construction update: All Tower A 2nd to 3rd floor unit wall shuttering and Reinforcement work in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-avalon"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": 46200000,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-belvedere-bengaluru",
+   "name": "Brigade Belvedere",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-belvedere",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-belvedere",
+   "permit_number": "PRM/KA/RERA/1251/446/PR/240326/008549",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Belvedere by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/446/PR/240326/008549, and the registration number carries the date 24 Mar 2026 (a recent registration). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/446/PR/240326/008549",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": false
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/446/PR/240326/008549",
+    "escrow": "Not stated on the page",
+    "progress": "No dated update on the page",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-belvedere"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/446/PR/240326/008549 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-belvedere"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-cherry-blossom-bengaluru",
+   "name": "Brigade Cherry Blossom",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-cherry-blossom",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-cherry-blossom",
+   "permit_number": "PR010825007969",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Cherry Blossom by Brigade Group in Bengaluru; the developer's page states state RERA registration PR010825007969, and the latest dated construction update on the page reads \"Services works in progress. - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PR010825007969",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PR010825007969",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-cherry-blossom"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "state RERA registration: PR010825007969 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-cherry-blossom"
+    },
+    {
+     "claim": "Construction update: Services works in progress. - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-cherry-blossom"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "state RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-citrine-bengaluru",
+   "name": "Brigade Citrine",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-citrine",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-citrine",
+   "permit_number": "PRM/KA/RERA/1250/304/PR/131224/007287",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Citrine by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1250/304/PR/131224/007287, and the latest dated construction update on the page reads \"All Club house Formwork & Reinforcement in progress on 4th floor - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1250/304/PR/131224/007287",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1250/304/PR/131224/007287",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-citrine"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1250/304/PR/131224/007287 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-citrine"
+    },
+    {
+     "claim": "Construction update: All Club house Formwork & Reinforcement in progress on 4th floor - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-citrine"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-el-dorado-beryl-bengaluru",
+   "name": "Brigade El Dorado – Beryl",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-el-dorado",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-el-dorado",
+   "permit_number": "PRM/KA/RERA/1251/472/PR/190427/002540; PRM/KA/RERA/1251/472/PR/190913/002889; PRM/KA/RERA/1250/303/PR/200618/003458; PRM/KA/RERA/1251/309/PR/210216/003909; PRM/KA/RERA/1251/309/PR/210518/004158; PRM/KA/RERA/1251/309/PR/190722/005089",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade El Dorado – Beryl by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/472/PR/190427/002540; PRM/KA/RERA/1251/472/PR/190913/002889; PRM/KA/RERA/1250/303/PR/200618/003458; PRM/KA/RERA/1251/309/PR/210216/003909; PRM/KA/RERA/1251/309/PR/210518/004158; PRM/KA/RERA/1251/309/PR/190722/005089, and the latest dated construction update on the page reads \"Jasper Krypton Luminaire None All Staircase railing work completed - Entrance Glazing - Tiling works - AURUM - Corridor Painting work in pro\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/472/PR/190427/002540; PRM/KA/RERA/1251/472/PR/190913/002889; PRM/KA/RERA/1250/303/PR/200618/003458; PRM/KA/RERA/1251/309/PR/210216/003909; PRM/KA/RERA/1251/309/PR/210518/004158; PRM/KA/RERA/1251/309/PR/190722/005089",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/472/PR/190427/002540; PRM/KA/RERA/1251/472/PR/190913/002889; PRM/KA/RERA/1250/303/PR/200618/003458; PRM/KA/RERA/1251/309/PR/210216/003909; PRM/KA/RERA/1251/309/PR/210518/004158; PRM/KA/RERA/1251/309/PR/190722/005089",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-el-dorado"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/472/PR/190427/002540; PRM/KA/RERA/1251/472/PR/190913/002889; PRM/KA/RERA/1250/303/PR/200618/003458; PRM/KA/RERA/1251/309/PR/210216/003909; PRM/KA/RERA/1251/309/PR/210518/004158; PRM/KA/RERA/1251/309/PR/190722/005089 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-el-dorado"
+    },
+    {
+     "claim": "Construction update: Jasper Krypton Luminaire None All Staircase railing work completed - Entrance Glazing - Tiling works - AURUM - Corridor Painting work in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-el-dorado"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-eternia-bengaluru",
+   "name": "Brigade Eternia",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-eternia",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-eternia",
+   "permit_number": "PRM/KA/RERA/1251/309/PR/070325/007559",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Eternia by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/309/PR/070325/007559, and the latest dated construction update on the page reads \"Nov 2026 Tower A - Milestone Release -\"On Casting of 5th floor slab\" - Status as on 18th - Nov 2026 Tower-G Terrace floor slab Completed - N\" (Nov 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/309/PR/070325/007559",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/309/PR/070325/007559",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Nov 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-eternia"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/309/PR/070325/007559 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-eternia"
+    },
+    {
+     "claim": "Construction update: Nov 2026 Tower A - Milestone Release -\"On Casting of 5th floor slab\" - Status as on 18th - Nov 2026 Tower-G Terrace floor slab Completed - Nov 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-eternia"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-horizon-bengaluru",
+   "name": "Brigade Horizon",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-horizon",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-horizon",
+   "permit_number": "PRM/KA/RERA/1251/310/PR/190722/005086",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Horizon by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/310/PR/190722/005086, and the latest dated construction update on the page reads \"Oct 2026 Residential Tower – B – Structure : Seventh floor works in Progress - Oct 2026 Residential Tower – A - Structure – Third floor work\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/310/PR/190722/005086",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/310/PR/190722/005086",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-horizon"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/310/PR/190722/005086 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-horizon"
+    },
+    {
+     "claim": "Construction update: Oct 2026 Residential Tower – B – Structure : Seventh floor works in Progress - Oct 2026 Residential Tower – A - Structure – Third floor work in progress - Oct 2 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-horizon"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-lakecrest-bengaluru",
+   "name": "Brigade Lakecrest",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lakecrest",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lakecrest",
+   "permit_number": "PRM/KA/RERA/1251/446/PR/240625/007866",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Lakecrest by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/446/PR/240625/007866, and the latest dated construction update on the page reads \"Floor Slab in progress - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/446/PR/240625/007866",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/446/PR/240625/007866",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lakecrest"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/446/PR/240625/007866 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lakecrest"
+    },
+    {
+     "claim": "Construction update: Floor Slab in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lakecrest"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-lumina-bengaluru",
+   "name": "Brigade Lumina",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lumina",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lumina",
+   "permit_number": "PRM/KA/RERA/1251/309/PR/230326/008545",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Lumina by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/309/PR/230326/008545, and the latest dated construction update on the page reads \"Reinforcement and Shuttering work in progress. - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/309/PR/230326/008545",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/309/PR/230326/008545",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lumina"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/309/PR/230326/008545 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lumina"
+    },
+    {
+     "claim": "Construction update: Reinforcement and Shuttering work in progress. - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-lumina"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "ivory-phase-2-at-brigade-orchards-bengaluru",
+   "name": "Ivory Phase 2 at Brigade Orchards",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-orchards-ivory",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-orchards-ivory",
+   "permit_number": "PRM/KA/RERA/1250/303/PR/220104/004626; PRM/KA/RERA/1250/303/PR/151223/006485",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Ivory Phase 2 at Brigade Orchards by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1250/303/PR/220104/004626; PRM/KA/RERA/1250/303/PR/151223/006485, and the latest dated construction update on the page reads \"Flooring - Oct 2026 External Development work in progress - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1250/303/PR/220104/004626; PRM/KA/RERA/1250/303/PR/151223/006485",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1250/303/PR/220104/004626; PRM/KA/RERA/1250/303/PR/151223/006485",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-orchards-ivory"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1250/303/PR/220104/004626; PRM/KA/RERA/1250/303/PR/151223/006485 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-orchards-ivory"
+    },
+    {
+     "claim": "Construction update: Flooring - Oct 2026 External Development work in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-orchards-ivory"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-sanctuary-bengaluru",
+   "name": "Brigade Sanctuary",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-sanctuary",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-sanctuary",
+   "permit_number": "PRM/KA/RERA/1251/446/PR/041123/006372",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Sanctuary by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1251/446/PR/041123/006372, and the latest dated construction update on the page reads \"On commencement of painting 15th Floor to 21st floor\" - Status as on 02nd - Nov 2026 Club House external and internal finishing works in pro\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1251/446/PR/041123/006372",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1251/446/PR/041123/006372",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-sanctuary"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1251/446/PR/041123/006372 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-sanctuary"
+    },
+    {
+     "claim": "Construction update: On commencement of painting 15th Floor to 21st floor\" - Status as on 02nd - Nov 2026 Club House external and internal finishing works in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/brigade-sanctuary"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "ebony-at-brigade-orchards-bengaluru",
+   "name": "Ebony at Brigade Orchards",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/ebony-at-brigade-orchards",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/ebony-at-brigade-orchards",
+   "permit_number": "PRM/KA/RERA/1250/303/PR/280225/007530",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Ebony at Brigade Orchards by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1250/303/PR/280225/007530, and the registration number carries the date 28 Feb 2025 (a recent registration). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1250/303/PR/280225/007530",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": false
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1250/303/PR/280225/007530",
+    "escrow": "Not stated on the page",
+    "progress": "No dated update on the page",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/ebony-at-brigade-orchards"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1250/303/PR/280225/007530 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/ebony-at-brigade-orchards"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "fairmont-at-brigade-orchards-bengaluru",
+   "name": "Fairmont at Brigade Orchards",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/fairmont-at-brigade-orchards",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/fairmont-at-brigade-orchards",
+   "permit_number": "PRM/KA/RERA/1250/303/PR/231123/006424",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Fairmont at Brigade Orchards by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1250/303/PR/231123/006424, and the latest dated construction update on the page reads \"All Common area Certification is in progress - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1250/303/PR/231123/006424",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1250/303/PR/231123/006424",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/fairmont-at-brigade-orchards"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1250/303/PR/231123/006424 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/fairmont-at-brigade-orchards"
+    },
+    {
+     "claim": "Construction update: All Common area Certification is in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/fairmont-at-brigade-orchards"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "laurel-at-brigade-orchards-bengaluru",
+   "name": "Laurel at Brigade Orchards",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/laurel-at-brigade-orchards",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/laurel-at-brigade-orchards",
+   "permit_number": "PRM/KA/RERA/1250/303/PR/040326/008505",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Laurel at Brigade Orchards by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1250/303/PR/040326/008505, and the registration number carries the date 04 Mar 2026 (a recent registration). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1250/303/PR/040326/008505",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": false
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1250/303/PR/040326/008505",
+    "escrow": "Not stated on the page",
+    "progress": "No dated update on the page",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/laurel-at-brigade-orchards"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1250/303/PR/040326/008505 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/laurel-at-brigade-orchards"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "maple-at-brigade-orchards-bengaluru",
+   "name": "Maple at Brigade Orchards",
+   "developer": "Brigade Group",
+   "area": "Bengaluru",
+   "country": "India",
+   "market": "Bengaluru",
+   "url": "https://www.brigadegroup.com/residential/projects/bengaluru/maple-at-brigade-orchards",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/bengaluru/maple-at-brigade-orchards",
+   "permit_number": "PRM/KA/RERA/1250/303/PR/040326/008505",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Maple at Brigade Orchards by Brigade Group in Bengaluru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1250/303/PR/040326/008505, and the registration number carries the date 04 Mar 2026 (a recent registration). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1250/303/PR/040326/008505",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": false
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": false,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 3,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1250/303/PR/040326/008505",
+    "escrow": "Not stated on the page",
+    "progress": "No dated update on the page",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/bengaluru/maple-at-brigade-orchards"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "none",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1250/303/PR/040326/008505 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/bengaluru/maple-at-brigade-orchards"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-altius-chennai",
+   "name": "Brigade Altius",
+   "developer": "Brigade Group",
+   "area": "Chennai",
+   "country": "India",
+   "market": "Chennai",
+   "url": "https://www.brigadegroup.com/residential/projects/chennai/brigade-altius",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/chennai/brigade-altius",
+   "permit_number": "TN/29/Building/0020/2025",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Altius by Brigade Group in Chennai; the developer's page states Tamil Nadu RERA registration TN/29/Building/0020/2025, and the latest dated construction update on the page reads \"Floor Slab in progress - Sep 2026\" (Sep 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "TN/29/Building/0020/2025",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: TN/29/Building/0020/2025",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Sep 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/chennai/brigade-altius"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Tamil Nadu RERA registration: TN/29/Building/0020/2025 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/chennai/brigade-altius"
+    },
+    {
+     "claim": "Construction update: Floor Slab in progress - Sep 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/chennai/brigade-altius"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Tamil Nadu RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-stellaris-chennai",
+   "name": "Brigade Stellaris",
+   "developer": "Brigade Group",
+   "area": "Chennai",
+   "country": "India",
+   "market": "Chennai",
+   "url": "https://www.brigadegroup.com/residential/projects/chennai/brigade-stellaris",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/chennai/brigade-stellaris",
+   "permit_number": "TNRERA/29/BLG/0052/2026",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Stellaris by Brigade Group in Chennai; the developer's page states Tamil Nadu RERA registration TNRERA/29/BLG/0052/2026, and the latest dated construction update on the page reads \"Ground Floor Slab Shuttering in progress - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "TNRERA/29/BLG/0052/2026",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: TNRERA/29/BLG/0052/2026",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/chennai/brigade-stellaris"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Tamil Nadu RERA registration: TNRERA/29/BLG/0052/2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/chennai/brigade-stellaris"
+    },
+    {
+     "claim": "Construction update: Ground Floor Slab Shuttering in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/chennai/brigade-stellaris"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Tamil Nadu RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-enclave-hyderabad",
+   "name": "Brigade Enclave",
+   "developer": "Brigade Group",
+   "area": "Hyderabad",
+   "country": "India",
+   "market": "Hyderabad",
+   "url": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-enclave",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-enclave",
+   "permit_number": "P02200010409",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Enclave by Brigade Group in Hyderabad; the developer's page states state RERA registration P02200010409, and the latest dated construction update on the page reads \"All Tower C Ground floor slab work in progress - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "P02200010409",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: P02200010409",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-enclave"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "state RERA registration: P02200010409 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-enclave"
+    },
+    {
+     "claim": "Construction update: All Tower C Ground floor slab work in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-enclave"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "state RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-gateway-hyderabad",
+   "name": "Brigade Gateway",
+   "developer": "Brigade Group",
+   "area": "Hyderabad",
+   "country": "India",
+   "market": "Hyderabad",
+   "url": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-gateway",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-gateway",
+   "permit_number": "P02400009142",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Gateway by Brigade Group in Hyderabad; the developer's page states Telangana RERA registration P02400009142, and the latest dated construction update on the page reads \"On Casting of Third Floor Slab\" - Status as on 14th - Nov 2026 Tower A & B - Sep 2026 Residential Tower – A - Structure – second floor works\" (Sep 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "P02400009142",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: P02400009142",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Sep 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-gateway"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Telangana RERA registration: P02400009142 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-gateway"
+    },
+    {
+     "claim": "Construction update: On Casting of Third Floor Slab\" - Status as on 14th - Nov 2026 Tower A & B - Sep 2026 Residential Tower – A - Structure – second floor works in progress - Sep 2 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-gateway"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Telangana RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-manor-hyderabad",
+   "name": "Brigade Manor",
+   "developer": "Brigade Group",
+   "area": "Hyderabad",
+   "country": "India",
+   "market": "Hyderabad",
+   "url": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-manor",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-manor",
+   "permit_number": "P02200010602",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates"
+   ],
+   "note": "Brigade Manor by Brigade Group in Hyderabad; the developer's page states state RERA registration P02200010602, and the latest dated construction update on the page reads \"Ground floor Block work is in progress. - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "P02200010602",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": null,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: P02200010602",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-manor"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "state RERA registration: P02200010602 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-manor"
+    },
+    {
+     "claim": "Construction update: Ground floor Block work is in progress. - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/hyderabad/brigade-manor"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "state RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
+  },
+  {
+   "slug": "brigade-misty-greens-mysuru",
+   "name": "Brigade Misty Greens",
+   "developer": "Brigade Group",
+   "area": "Mysuru",
+   "country": "India",
+   "market": "India",
+   "url": "https://www.brigadegroup.com/residential/projects/mysuru/brigade-misty-greens",
+   "docs_url": "https://www.brigadegroup.com/residential/projects/mysuru/brigade-misty-greens",
+   "permit_number": "PRM/KA/RERA/1268/378/PR/100726/008806",
+   "docs_listed": [
+    "RERA registration number",
+    "dated construction updates",
+    "configurations and sizes"
+   ],
+   "note": "Brigade Misty Greens by Brigade Group in Mysuru; the developer's page states Karnataka RERA registration PRM/KA/RERA/1268/378/PR/100726/008806, and the latest dated construction update on the page reads \"Mass excavation in progress - Oct 2026\" (Oct 2026). The page gives no possession date (checked 2 Dec 2026).",
+   "added": "2026-12-02",
+   "seed": {
+    "price": null,
+    "currency": "INR",
+    "title": "freehold",
+    "lease_base": null,
+    "extension": null,
+    "guaranteed_language": false,
+    "yield_pct": null,
+    "completion": null,
+    "permit_claim": true,
+    "permit_number": "PRM/KA/RERA/1268/378/PR/100726/008806",
+    "plans_published": false,
+    "escrow": null,
+    "progress_pct": null,
+    "developer_delivered": null,
+    "units": 112,
+    "payment_plan": null,
+    "price_per_m2": null,
+    "progress_updates": true
+   },
+   "disclosure": {
+    "permit": true,
+    "escrow": false,
+    "progress": true,
+    "plans": false,
+    "record": true,
+    "no_guaranteed_returns": true,
+    "score": 4,
+    "all_six": false
+   },
+   "evidence": {
+    "permit": "Registration stated on the developer page: PRM/KA/RERA/1268/378/PR/100726/008806",
+    "escrow": "Not stated on the page",
+    "progress": "Dated construction update on the page: Oct 2026",
+    "plans": "No plans read",
+    "record": "Brigade Enterprises Limited is listed on NSE and BSE",
+    "returns": "No guaranteed return language on the page"
+   },
+   "positives": [
+    "RERA registration number published by the developer",
+    "Developer listed on NSE and BSE",
+    "Monthly dated construction updates published"
+   ],
+   "flags": [],
+   "sources": [
+    "https://www.brigadegroup.com/residential/projects/mysuru/brigade-misty-greens"
+   ],
+   "verification": {
+    "permit": "developer",
+    "escrow": "none",
+    "progress": "developer",
+    "plans": "none",
+    "record": "developer",
+    "returns": "developer"
+   },
+   "claims": [
+    {
+     "claim": "Karnataka RERA registration: PRM/KA/RERA/1268/378/PR/100726/008806 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/mysuru/brigade-misty-greens"
+    },
+    {
+     "claim": "Construction update: Mass excavation in progress - Oct 2026 (read 2 Dec 2026)",
+     "status": "unverified",
+     "by": "developer",
+     "source": "https://www.brigadegroup.com/residential/projects/mysuru/brigade-misty-greens"
+    }
+   ],
+   "facts": {
+    "developer_founded": null,
+    "developer_hq": "Bengaluru, India",
+    "developer_company": "Brigade Enterprises Limited",
+    "developer_projects_delivered": null,
+    "developer_units_delivered": null,
+    "listed_or_audited": "NSE, BSE",
+    "construction_start": null,
+    "handover_promised": null,
+    "original_handover": null,
+    "delay_months": null,
+    "unit_types": [],
+    "size_min_m2": null,
+    "size_max_m2": null,
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "deposit_pct": null,
+    "payment_plan": null,
+    "foreign_ownership": null,
+    "rental_programme": null,
+    "service_charge": null,
+    "brand": "Brigade",
+    "amenities": [],
+    "lat": null,
+    "lng": null,
+    "permit_authority": "Karnataka RERA",
+    "brochure_url": null
+   },
+   "verified_score": 0,
+   "stage": "under construction",
+   "found_by": "p50-dev-sites"
   }
  ]
 }
