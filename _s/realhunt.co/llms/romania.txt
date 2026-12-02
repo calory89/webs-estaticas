@@ -129,9 +129,9 @@ Source: https://realhunt.co/data/countries/romania.md
 
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 1 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. With 7 homes this is a small sample, so the median for Romania is a rough guide.
+On 2 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. With 7 homes this is a small sample, so the median for Romania is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/romania · Updated 1 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/romania · Updated 2 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
 
 ## Key facts
@@ -144,7 +144,7 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 | Median size | 165 m² |
 | Cheapest and most expensive | €48,000 · €164,900 |
 | Median RealHunt score (70 to 98) | 93 |
-| Date of these figures | 1 December 2026 |
+| Date of these figures | 2 December 2026 |
 
 ## The 7 homes, best score first
 

@@ -2,9 +2,9 @@
 
 Entre las 56 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en South Jutland, Dinamarca (90, precio mediano de 106.500 €); North Jutland, Dinamarca (89, precio mediano de 100.400 €); West Jutland, Dinamarca (89, precio mediano de 105.200 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 1 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 2 de diciembre de 2026.
 
-Actualizado el 1 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 

@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 1268 homes in 30 countries (a country counts from 3 homes). Updated 2026-12-02 00:00 UTC.
+Today: 1268 homes in 30 countries (a country counts from 3 homes). Updated 2026-12-02 00:33 UTC.
 
 ## Key pages
 
@@ -192,7 +192,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Czech Republic](https://realhunt.co/llms/czech-republic.txt): 3 homes
 - [Panama](https://realhunt.co/llms/panama.txt): 3 homes
 
-## Countries (figures of 2026-12-01)
+## Countries (figures of 2026-12-02)
 
 - [France](https://realhunt.co/homes/france): 307 homes from €39,000, median €123,735 (€1,050/m²); buying costs about 7 to 8.5% on top of the price. Text: https://realhunt.co/homes/france.md. Data: https://realhunt.co/data/countries/france.json, https://realhunt.co/data/countries/france.md
 - [Denmark](https://realhunt.co/homes/denmark): 227 homes from €26,700, median €99,900 (€719/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md

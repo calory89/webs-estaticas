@@ -108,9 +108,9 @@ Source: https://realhunt.co/data/countries/thailand.md
 
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 1 December 2026, RealHunt lists 4 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 4 homes is €76,700 (€1,237 per m², from the 4 homes with a known size); the cheapest costs €60,392 and the most expensive €139,500. With 4 homes this is a small sample, so the median for Thailand is a rough guide.
+On 2 December 2026, RealHunt lists 4 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 4 homes is €76,700 (€1,237 per m², from the 4 homes with a known size); the cheapest costs €60,392 and the most expensive €139,500. With 4 homes this is a small sample, so the median for Thailand is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/thailand · Updated 1 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/thailand · Updated 2 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
 
 ## Key facts
@@ -123,7 +123,7 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 | Median size | 140 m² |
 | Cheapest and most expensive | €60,392 · €139,500 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 1 December 2026 |
+| Date of these figures | 2 December 2026 |
 
 ## The 4 homes, best score first
 

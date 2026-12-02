@@ -1,8 +1,8 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 1 de diciembre de 2026, RealHunt publica 3 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 3 casas es de 143.859 € (504 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 90.139 € y la más cara, 145.680 €. Con 3 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
+A 2 de diciembre de 2026, RealHunt publica 3 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 3 casas es de 143.859 € (504 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 90.139 € y la más cara, 145.680 €. Con 3 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 1 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 2 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 | Superficie mediana | 265 m² |
 | La más barata y la más cara | 90.139 € · 145.680 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
-| Fecha de estas cifras | 1 de diciembre de 2026 |
+| Fecha de estas cifras | 2 de diciembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 

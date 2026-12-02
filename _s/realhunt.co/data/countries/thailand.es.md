@@ -1,8 +1,8 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 1 de diciembre de 2026, RealHunt publica 4 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 4 casas es de 76.700 € (1.237 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 60.392 € y la más cara, 139.500 €. Con 4 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
+A 2 de diciembre de 2026, RealHunt publica 4 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 4 casas es de 76.700 € (1.237 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 60.392 € y la más cara, 139.500 €. Con 4 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 1 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 2 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 60.392 € · 139.500 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
-| Fecha de estas cifras | 1 de diciembre de 2026 |
+| Fecha de estas cifras | 2 de diciembre de 2026 |
 
 ## Las 4 casas, de mejor a peor nota
 
