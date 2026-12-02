@@ -11,11 +11,11 @@ List last changed 29 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 2 days on RealHunt](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
-- [CheapestNew€44,900Renovated 2-bedroom house with gardenValkeakoski80 m² · 2 bed · €561/m² · 2 days on RealHunt](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k)
-- [Most space for the moneyNew€49,000Spacious 4-bedroom detached house with plot, sauna and garageAavasaksa, Lapland143 m² · 4 bed · €343/m² · 3 days on RealHunt](https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k)
+- [Best scoreNew€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 3 days on RealHunt](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
+- [CheapestNew€44,900Renovated 2-bedroom house with gardenValkeakoski80 m² · 2 bed · €561/m² · 3 days on RealHunt](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k)
+- [Most space for the moneyNew€49,000Spacious 4-bedroom detached house with plot, sauna and garageAavasaksa, Lapland143 m² · 4 bed · €343/m² · 4 days on RealHunt](https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k)
 
-RealHunt lists 9 houses for sale in Finland today, priced from €44,900 to €134,000. The cheapest costs €44,900: [Renovated 2-bedroom house with garden in Valkeakoski](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k), in Valkeakoski (80 m², 2 bedrooms). The median price is €59,000 (€516/m²), against €110,000 (€1,000/m²) for the 1268 homes on RealHunt in 30 countries.
+RealHunt lists 9 houses for sale in Finland today, priced from €44,900 to €134,000. The cheapest costs €44,900: [Renovated 2-bedroom house with garden in Valkeakoski](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k), in Valkeakoski (80 m², 2 bedrooms). The median price is €59,000 (€516/m²), against €117,200 (€1,055/m²) for the 1366 homes on RealHunt in 30 countries.
 
 Homes
 9
@@ -35,7 +35,7 @@ Median size
 Top score
 93
 
-Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,15 +43,15 @@ Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Finland)
 
-- [Score 93New€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 2 days on RealHuntThis detached house was built in 1969 and has been extensively renovated over the years, including geothermal heating installed in 2012 and a…](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
-- [Score 92New€49,000Spacious 4-bedroom detached house with plot, sauna and garageAavasaksa, Lapland143 m² · 4 bed · €343/m² · 3 days on RealHuntThis two-storey detached house in Aavasaksa sits on a 3,509 m² plot.](https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k)
-- [Score 91New€59,000Renovated 3-bedroom house with river views and saunaPello120 m² · 3 bed · €492/m² · 2 days on RealHuntThis spacious house offers 120 m2 of living space with 3 bedrooms and 1 bathroom.](https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k)
-- [Score 91New€59,000Well maintained 2-bedroom house with garage and garden in Kauliranta, FinlandKauliranta116 m² · 2 bed · €509/m² · 2 days on RealHuntThis well maintained single-family house has 2 bedrooms, 1 bathroom and 116 m2 of living space.](https://realhunt.co/deal/fi-kauliranta-well-maintained-house-garden-59k)
-- [Score 91New€48,0003-bedroom bungalow with garden, terrace and fireplaceJuoksenki, Lapland120 m² · 3 bed · €400/m² · 3 days on RealHuntThis one-story bungalow in Juoksenki, Lapland, has about 120 m2 of living space.](https://realhunt.co/deal/fi-juoksenki-bungalow-garden-terrace-river-48k)
-- [Score 90New€44,900Renovated 2-bedroom house with gardenValkeakoski80 m² · 2 bed · €561/m² · 2 days on RealHuntCompact post-war detached house in the Haka district, the oldest detached house district of Valkeakoski according to the National Board of…](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k)
-- [Score 90New€49,000Well-maintained 2-bedroom house with sauna and fireplacePello95 m² · 2 bed · €516/m² · 2 days on RealHuntThis well-maintained detached house has a functional floor plan and large windows that make it bright.](https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k)
-- [Score 90New€134,000Renovated 4-bedroom wooden house with terrace and gardenValkeakoski, Pirkanmaa150 m² · 4 bed · €893/m² · 3 days on RealHuntThis renovated wooden house, completed in 1948, sits in the Laiska residential area.](https://realhunt.co/deal/fi-valkeakoski-renovated-wooden-house-terrace-garden-134k)
-- [Score 89New€59,000Well-kept 3-bedroom house with barn and garage in Aavasaksa, FinlandAavasaksa86 m² · 3 bed · €686/m² · 2 days on RealHuntThis well-kept detached house was built in 1969 and offers 86 m² of living space with 3 bedrooms and 1 bathroom.](https://realhunt.co/deal/fi-aavasaksa-well-kept-house-barn-garage-59k)
+- [Score 93New€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 3 days on RealHuntThis detached house was built in 1969 and has been extensively renovated over the years, including geothermal heating installed in 2012 and a…](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
+- [Score 92New€49,000Spacious 4-bedroom detached house with plot, sauna and garageAavasaksa, Lapland143 m² · 4 bed · €343/m² · 4 days on RealHuntThis two-storey detached house in Aavasaksa sits on a 3,509 m² plot.](https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k)
+- [Score 91New€59,000Renovated 3-bedroom house with river views and saunaPello120 m² · 3 bed · €492/m² · 3 days on RealHuntThis spacious house offers 120 m2 of living space with 3 bedrooms and 1 bathroom.](https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k)
+- [Score 91New€59,000Well maintained 2-bedroom house with garage and garden in Kauliranta, FinlandKauliranta116 m² · 2 bed · €509/m² · 3 days on RealHuntThis well maintained single-family house has 2 bedrooms, 1 bathroom and 116 m2 of living space.](https://realhunt.co/deal/fi-kauliranta-well-maintained-house-garden-59k)
+- [Score 91New€48,0003-bedroom bungalow with garden, terrace and fireplaceJuoksenki, Lapland120 m² · 3 bed · €400/m² · 4 days on RealHuntThis one-story bungalow in Juoksenki, Lapland, has about 120 m2 of living space.](https://realhunt.co/deal/fi-juoksenki-bungalow-garden-terrace-river-48k)
+- [Score 90New€44,900Renovated 2-bedroom house with gardenValkeakoski80 m² · 2 bed · €561/m² · 3 days on RealHuntCompact post-war detached house in the Haka district, the oldest detached house district of Valkeakoski according to the National Board of…](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k)
+- [Score 90New€49,000Well-maintained 2-bedroom house with sauna and fireplacePello95 m² · 2 bed · €516/m² · 3 days on RealHuntThis well-maintained detached house has a functional floor plan and large windows that make it bright.](https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k)
+- [Score 90New€134,000Renovated 4-bedroom wooden house with terrace and gardenValkeakoski, Pirkanmaa150 m² · 4 bed · €893/m² · 4 days on RealHuntThis renovated wooden house, completed in 1948, sits in the Laiska residential area.](https://realhunt.co/deal/fi-valkeakoski-renovated-wooden-house-terrace-garden-134k)
+- [Score 89New€59,000Well-kept 3-bedroom house with barn and garage in Aavasaksa, FinlandAavasaksa86 m² · 3 bed · €686/m² · 3 days on RealHuntThis well-kept detached house was built in 1969 and offers 86 m² of living space with 3 bedrooms and 1 bathroom.](https://realhunt.co/deal/fi-aavasaksa-well-kept-house-barn-garage-59k)
 
 ### Compare the 9 homes, cheapest first
 
@@ -118,7 +118,7 @@ By feature [With a garden 8](https://realhunt.co/cheap-houses/with-garden-in-fin
 
 By feature and budget [With a garden under €100,000 6](https://realhunt.co/cheap-houses/with-garden-under-100000-in-finland)
 
-By country [France 307](https://realhunt.co/homes/france) [Denmark 227](https://realhunt.co/homes/denmark) [Spain 170](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [United States 66](https://realhunt.co/homes/united-states) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 301](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 169](https://realhunt.co/homes/spain) [United States 114](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 9 of these 9 homes were checked against the original listing in the last 30 days.
 

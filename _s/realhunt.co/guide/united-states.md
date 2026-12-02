@@ -36,7 +36,7 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [€68,751 · House with large yard, stained glass and workshop in Conneautville, Pennsylvania](https://realhunt.co/deal/us-conneautville-stained-glass-woodwork-yard-house-69k) · Conneautville, Pennsylvania · score 93 · 140 m² · 3 bed
 - [€223,300 · Renovated 1889 Victorian with a deep front porch in Lynchburg, Virginia](https://realhunt.co/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k) · Lynchburg, Virginia · score 93 · 289 m² · 3 bed
 
-[All 66 homes in the United States](https://realhunt.co/homes/united-states)
+[All 114 homes in the United States](https://realhunt.co/homes/united-states)
 
 [Costs, taxes and sources for United States](https://realhunt.co/costs/united-states) · [Buying-cost calculator for United States](https://realhunt.co/buying-costs/united-states) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

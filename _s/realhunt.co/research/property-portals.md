@@ -114,7 +114,7 @@ RealHunt: 10 checked homes, https://realhunt.co/homes/switzerland
 3. [home](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 227 checked homes, https://realhunt.co/homes/denmark
+RealHunt: 277 checked homes, https://realhunt.co/homes/denmark
 
 ## Sweden
 
@@ -225,7 +225,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 66 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 114 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 

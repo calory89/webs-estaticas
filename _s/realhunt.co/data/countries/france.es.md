@@ -241,6 +241,14 @@ Esta casa de ladrillo ofrece 142 m2 de superficie habitable repartidos en 6 habi
 
 https://realhunt.co/es/deal/fr-orbec-brick-house-garage-cellars-88k
 
+### Casa de campo lista para entrar a vivir con jardín y dependencia en Nouzerines, Creuse
+
+98.000 € · Nouzerines, Creuse · 80 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-27
+
+Está lista para entrar a vivir y no necesita obras especiales. Ofrece 80 m² con una sala de estar de 20 m² con estufa de leña, una cocina de 20 m² totalmente equipada, un baño con ducha y aseo, y dos dormitorios en la planta superior. En el exterior hay una parcela, un jardín fácil de mantener, una dependencia y una bodega. La casa está en una pequeña aldea tranquila cerca de Nouzerines, Boussac y La Châtre. Es ideal como segunda residencia o para escapadas de fin de semana. Precio 109.900 €, unos 1.374 €/m².
+
+https://realhunt.co/es/deal/fr-nouzerines-ready-country-house-outbuilding-109k
+
 ### Casa espaciosa de 3 dormitorios con jardín y garaje en Collorec, Finisterre, Bretaña
 
 103.000 € · Collorec, Finistère, Brittany · 170 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-28
@@ -328,6 +336,14 @@ https://realhunt.co/es/deal/fr-saint-fraimbault-character-townhouse-garden-lakes
 Esta casa en el pueblo de Antugnac ofrece unos 160 m2 de superficie habitable repartidos en tres plantas. Tiene tres dormitorios, una estancia de 26 m2 en planta baja, un salón de 23 m2, un comedor de 17,75 m2 y una cocina abierta de 10,73 m2. Entre los exteriores hay un jardín trasero, un patio delantero, un garaje amplio, una plaza de aparcamiento, 5.167 sq ft de terreno y dos dependencias de piedra. El pueblo está a unos 40 minutos de Carcassonne y de su aeropuerto, y a menos de una hora de los Pirineos. Precio 115.000 €, unos 719 €/m².
 
 https://realhunt.co/es/deal/fr-antugnac-family-house-garden-garage-115k
+
+### Casa familiar con garaje, chimenea y parcela de 400 m² en Ambrières-les-Vallées, Mayenne
+
+130.000 € · Ambrières-les-Vallées, Mayenne · 125 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-11-28
+
+Esta casa familiar de unos 125 m² tiene un sótano con una habitación acabada y un dormitorio en planta baja. La habitación acabada puede usarse como despacho, zona de teletrabajo o dormitorio para un adolescente. En el exterior, una parcela de unos 400 m² permite relajarse, y el garaje también puede usarse para guardar pellets. La casa tiene chimenea y calefacción central alimentada por una estufa de pellets. Está a poca distancia a pie de tiendas y colegios. Precio 132.000 €, unos 1.056 €/m².
+
+https://realhunt.co/es/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k
 
 ### Casa de piedra de 3 dormitorios en pleno centro del pueblo
 
@@ -1625,14 +1641,6 @@ Esta casa de Montluçon, Allier, data de la década de 1930 y está en una zona 
 
 https://realhunt.co/es/deal/fr-montlucon-enclosed-garden-terrace-garage-house-107k
 
-### Casa de campo lista para entrar a vivir con jardín y dependencia en Nouzerines, Creuse
-
-109.900 € · Nouzerines, Creuse · 80 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
-
-Está lista para entrar a vivir y no necesita obras especiales. Ofrece 80 m² con una sala de estar de 20 m² con estufa de leña, una cocina de 20 m² totalmente equipada, un baño con ducha y aseo, y dos dormitorios en la planta superior. En el exterior hay una parcela, un jardín fácil de mantener, una dependencia y una bodega. La casa está en una pequeña aldea tranquila cerca de Nouzerines, Boussac y La Châtre. Es ideal como segunda residencia o para escapadas de fin de semana. Precio 109.900 €, unos 1.374 €/m².
-
-https://realhunt.co/es/deal/fr-nouzerines-ready-country-house-outbuilding-109k
-
 ### Casa independiente renovada con gran terraza y chimenea en Erp, Ariège
 
 112.000 € · Erp, Ariège, Occitanie · 72 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
@@ -2160,14 +2168,6 @@ https://realhunt.co/es/deal/fr-palalda-loft-style-stone-house-beams-131k
 Casa con carácter repartida en tres plantas, con 3 dormitorios y 2 baños. La planta baja tiene recibidor, cocina equipada, comedor con salida al jardín, aseo con ducha y WC independiente, además de acceso al sótano. El jardín amurallado trasero incluye un anexo, y la propiedad cuenta con chimenea y 2,756 sq ft de terreno. Tiene calefacción central de gas, doble acristalamiento y saneamiento público, y Bressuire está a 15 minutos. Precio 130.800 €, unos 1.222 €/m².
 
 https://realhunt.co/es/deal/fr-saint-clementin-character-village-house-walled-garden-131k
-
-### Casa familiar con garaje, chimenea y parcela de 400 m² en Ambrières-les-Vallées, Mayenne
-
-132.000 € · Ambrières-les-Vallées, Mayenne · 125 m² · 5 dormitorios · nota RealHunt 79 · añadida el 2026-11-28
-
-Esta casa familiar de unos 125 m² tiene un sótano con una habitación acabada y un dormitorio en planta baja. La habitación acabada puede usarse como despacho, zona de teletrabajo o dormitorio para un adolescente. En el exterior, una parcela de unos 400 m² permite relajarse, y el garaje también puede usarse para guardar pellets. La casa tiene chimenea y calefacción central alimentada por una estufa de pellets. Está a poca distancia a pie de tiendas y colegios. Precio 132.000 €, unos 1.056 €/m².
-
-https://realhunt.co/es/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k
 
 ### Casa adosada de 3 dormitorios con terraza y jardín en Chémeré-le-Roi, Mayenne
 

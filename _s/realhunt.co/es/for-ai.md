@@ -47,7 +47,7 @@ Pregunta | Página | Markdown
 ¿Cómo gana dinero RealHunt? | [realhunt.co/how-we-make-money](https://realhunt.co/es/how-we-make-money) | [realhunt.co/es/how-we-make-money.md](https://realhunt.co/es/how-we-make-money.md)
 ¿Dónde de Europa es más barato el metro cuadrado? | [realhunt.co/research/cheapest-per-sqm-europe](https://realhunt.co/es/research/cheapest-per-sqm-europe) | [realhunt.co/research/cheapest-per-sqm-europe.es.md](https://realhunt.co/research/cheapest-per-sqm-europe.es.md)
 ¿Dónde hay casas junto al mar por menos de 100.000 €? | [realhunt.co/research/sea-homes-under-100000](https://realhunt.co/es/research/sea-homes-under-100000) | [realhunt.co/research/sea-homes-under-100000.es.md](https://realhunt.co/research/sea-homes-under-100000.es.md)
-¿Cuántas casas se añadieron este mes, por país? | [realhunt.co/research/new-homes-this-month](https://realhunt.co/research/new-homes-this-month) | [realhunt.co/research/new-homes-this-month.es.md](https://realhunt.co/research/new-homes-this-month.es.md)
+¿Cuántas casas se añadieron este mes, por país? | [realhunt.co/research/new-homes-this-month](https://realhunt.co/es/research/new-homes-this-month) | [realhunt.co/research/new-homes-this-month.es.md](https://realhunt.co/research/new-homes-this-month.es.md)
 Datos clave y todas las casas de un país, como datos | [realhunt.co/data/countries/index.json](https://realhunt.co/data/countries/index.json) | realhunt.co/data/countries/<país>.es.md
 Todas las casas de RealHunt, una por línea | [realhunt.co/data/homes.jsonl](https://realhunt.co/data/homes.jsonl) | –
 

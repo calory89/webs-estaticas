@@ -1,6 +1,6 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 56 regions with at least 5 homes on RealHunt, the highest median score is in South Jutland, Denmark (90, median price €106,500); North Jutland, Denmark (89, median price €100,400); West Jutland, Denmark (89, median price €105,200).
+Among the 58 regions with at least 5 homes on RealHunt, the highest median score is in South Jutland, Denmark (90, median price €106,500); North Jutland, Denmark (89, median price €100,400); West Jutland, Denmark (89, median price €105,200).
 
 The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 2 December 2026.
 
@@ -66,13 +66,15 @@ Updated 2 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Málaga | Spain | 5 | 81 | 92 | €95,995 | €1,491 |
 | Valais | Switzerland | 7 | 78 | 85 | €59,300 | €2,372 |
 | Liguria | Italy | 5 | 77 | 78 | €170,000 | €2,329 |
+| Copenhagen | Denmark | 50 | 70 | 70 | €788,766 | €8,977 |
+| Illinois | United States | 49 | 70 | 89 | €504,262 | €2,622 |
 
 ## Method and limits
 
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,268 chosen listings (44% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

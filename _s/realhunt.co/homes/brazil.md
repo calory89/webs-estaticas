@@ -9,7 +9,7 @@ List last changed 28 November 2026. Jump to the homes
 
 3 homes from €62,683 median €100,733
 
-RealHunt lists 3 houses for sale in Brazil today, priced from €62,683 to €120,858. The cheapest costs €62,683: [4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k), in Cabo Frio (160 m², 4 bedrooms). The median price is €100,733 (€392/m²), against €110,000 (€1,000/m²) for the 1268 homes on RealHunt in 30 countries.
+RealHunt lists 3 houses for sale in Brazil today, priced from €62,683 to €120,858. The cheapest costs €62,683: [4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k), in Cabo Frio (160 m², 4 bedrooms). The median price is €100,733 (€392/m²), against €117,200 (€1,055/m²) for the 1366 homes on RealHunt in 30 countries.
 
 Homes
 3
@@ -29,15 +29,15 @@ Median size
 Top score
 94
 
-Data of 1 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Brazil)
 
-- [Score 94New€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 3 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
-- [Score 92New€120,858Rural 2-bedroom house with pool and gardenAtibaia, São Paulo280 m² · 2 bed · €432/m² · 3 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
-- [Score 88New€62,6834-bedroom house with garage and front balconyCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 3 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
+- [Score 94New€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 4 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
+- [Score 92New€120,858Rural 2-bedroom house with pool and gardenAtibaia, São Paulo280 m² · 2 bed · €432/m² · 4 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
+- [Score 88New€62,6834-bedroom house with garage and front balconyCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 4 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -84,7 +84,7 @@ Asking prices run from €62,683 to €120,858 across 3 homes. The median is €
 
 By budget [Under €150,000 3](https://realhunt.co/homes/brazil/under-150000)
 
-By country [France 307](https://realhunt.co/homes/france) [Denmark 227](https://realhunt.co/homes/denmark) [Spain 170](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [United States 66](https://realhunt.co/homes/united-states) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 301](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 169](https://realhunt.co/homes/spain) [United States 114](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Panama 3](https://realhunt.co/homes/panama) [Thailand 3](https://realhunt.co/homes/thailand) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 

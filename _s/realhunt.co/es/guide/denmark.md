@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [73.000 € · Casa de 6 dormitorios bien conservada con terraza y jardín en Skibbild, Jutlandia Occidental](https://realhunt.co/es/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, Jutlandia Occidental · nota 96 · 169 m² · 6 dorm.
 - [52.900 € · Casa de 3 dormitorios bien conservada con terraza y garaje en Jestrup, Jutlandia Occidental](https://realhunt.co/es/deal/dk-jestrup-renovated-villa-garden-53k) · Jestrup, Jutlandia Occidental · nota 95 · 124 m² · 3 dorm.
 
-[Las 227 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
+[Las 277 casas en Dinamarca](https://realhunt.co/homes/denmark)
 
 [Gastos, impuestos y fuentes de Dinamarca](https://realhunt.co/es/costs/denmark) · [Calculadora de gastos de compra para Dinamarca](https://realhunt.co/es/buying-costs/denmark) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,9 +44,9 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 
 - [Dinamarca vs Francia](https://realhunt.co/es/countries/denmark-vs-france)
 - [Dinamarca vs España](https://realhunt.co/es/countries/denmark-vs-spain)
+- [Dinamarca vs Estados Unidos](https://realhunt.co/es/countries/denmark-vs-united-states)
 - [Dinamarca vs Italia](https://realhunt.co/es/countries/denmark-vs-italy)
 - [Dinamarca vs Grecia](https://realhunt.co/es/countries/denmark-vs-greece)
-- [Dinamarca vs Estados Unidos](https://realhunt.co/es/countries/denmark-vs-united-states)
 - [Dinamarca vs Portugal](https://realhunt.co/es/countries/denmark-vs-portugal)
 - [Dinamarca vs Suecia](https://realhunt.co/es/countries/denmark-vs-sweden)
 - [Dinamarca vs Polonia](https://realhunt.co/es/countries/denmark-vs-poland)

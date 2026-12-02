@@ -1,24 +1,24 @@
 {
- "total": 1403,
+ "total": 1368,
  "max_total": 3200,
  "langs": {
   "de": {
-   "pages": 307,
+   "pages": 299,
    "by_kind": {
     "country": 10,
-    "gfeature": 5,
-    "feature": 93,
-    "ptype": 7,
+    "gfeature": 4,
+    "feature": 89,
+    "ptype": 6,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
     "combo": 29,
-    "region": 38,
+    "region": 37,
     "near": 5,
     "regionBand": 42,
     "area": 14,
     "gband": 1,
-    "beds": 12,
+    "beds": 11,
     "town": 4
    },
    "by_country": {
@@ -32,24 +32,24 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 12,
+    "all countries": 11,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
     "poland": 6,
-    "united-states": 19,
+    "united-states": 13,
     "greece": 2,
     "france": 7,
     "canada": 16,
     "portugal": 1,
     "bulgaria": 4,
-    "united-kingdom": 2,
     "uruguay": 3,
-    "cyprus": 2
+    "cyprus": 2,
+    "united-kingdom": 1
    },
-   "homes": 1250,
-   "homes_with_title": 587,
-   "not_published": 567,
+   "homes": 1340,
+   "homes_with_title": 586,
+   "not_published": 589,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -88,6 +88,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/copenhagen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/east-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -101,6 +105,10 @@
     },
     {
      "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/1-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -157,6 +165,34 @@
     },
     {
      "path": "/homes/denmark/west-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/valby",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/amager",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/frederiksberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/charlottenlund",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/osterbro",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/sydhavn",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/vanlose",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -254,59 +290,23 @@
     {
      "path": "/cheap-houses/over-120-sqm-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-60000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-de.xml"
   },
   "ru": {
-   "pages": 175,
+   "pages": 172,
    "by_kind": {
     "country": 10,
-    "ptype": 7,
+    "ptype": 6,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
-    "region": 38,
+    "region": 37,
     "regionBand": 42,
     "area": 14,
     "gband": 1,
-    "beds": 12,
+    "beds": 11,
     "town": 4
    },
    "by_country": {
@@ -323,19 +323,18 @@
     "spain": 34,
     "italy": 26,
     "poland": 4,
-    "united-states": 10,
+    "united-states": 8,
     "denmark": 4,
     "all countries": 1,
     "canada": 10,
     "france": 3,
     "bulgaria": 2,
     "cyprus": 1,
-    "greece": 1,
-    "united-kingdom": 1
+    "greece": 1
    },
-   "homes": 1250,
-   "homes_with_title": 587,
-   "not_published": 296,
+   "homes": 1340,
+   "homes_with_title": 586,
+   "not_published": 314,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -374,6 +373,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/copenhagen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/east-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -387,6 +390,10 @@
     },
     {
      "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/1-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -431,6 +438,34 @@
     },
     {
      "path": "/homes/denmark/west-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/valby",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/amager",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/frederiksberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/charlottenlund",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/osterbro",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/sydhavn",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/vanlose",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -540,63 +575,27 @@
     {
      "path": "/homes/greece/laconia",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/apartments",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/1-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/crete/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/crete/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-ru.xml"
   },
   "fr": {
-   "pages": 307,
+   "pages": 299,
    "by_kind": {
     "country": 10,
-    "gfeature": 5,
-    "feature": 93,
-    "ptype": 7,
+    "gfeature": 4,
+    "feature": 89,
+    "ptype": 6,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
     "combo": 29,
-    "region": 38,
+    "region": 37,
     "near": 5,
     "regionBand": 42,
     "area": 14,
     "gband": 1,
-    "beds": 12,
+    "beds": 11,
     "town": 4
    },
    "by_country": {
@@ -610,24 +609,24 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 12,
+    "all countries": 11,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
     "poland": 6,
-    "united-states": 19,
+    "united-states": 13,
     "greece": 2,
     "france": 7,
     "canada": 16,
     "portugal": 1,
     "bulgaria": 4,
-    "united-kingdom": 2,
     "uruguay": 3,
-    "cyprus": 2
+    "cyprus": 2,
+    "united-kingdom": 1
    },
-   "homes": 1250,
-   "homes_with_title": 587,
-   "not_published": 567,
+   "homes": 1340,
+   "homes_with_title": 586,
+   "not_published": 589,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -666,6 +665,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/copenhagen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/east-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -679,6 +682,10 @@
     },
     {
      "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/1-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -735,6 +742,34 @@
     },
     {
      "path": "/homes/denmark/west-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/valby",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/amager",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/frederiksberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/charlottenlund",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/osterbro",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/sydhavn",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/vanlose",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -831,64 +866,28 @@
     },
     {
      "path": "/cheap-houses/over-120-sqm-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-60000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/houses",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-fr.xml"
   },
   "nl": {
-   "pages": 307,
+   "pages": 299,
    "by_kind": {
     "country": 10,
-    "gfeature": 5,
-    "feature": 93,
-    "ptype": 7,
+    "gfeature": 4,
+    "feature": 89,
+    "ptype": 6,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
     "combo": 29,
-    "region": 38,
+    "region": 37,
     "near": 5,
     "regionBand": 42,
     "area": 14,
     "gband": 1,
-    "beds": 12,
+    "beds": 11,
     "town": 4
    },
    "by_country": {
@@ -902,24 +901,24 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 12,
+    "all countries": 11,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
     "poland": 6,
-    "united-states": 19,
+    "united-states": 13,
     "greece": 2,
     "france": 7,
     "canada": 16,
     "portugal": 1,
     "bulgaria": 4,
-    "united-kingdom": 2,
     "uruguay": 3,
-    "cyprus": 2
+    "cyprus": 2,
+    "united-kingdom": 1
    },
-   "homes": 1250,
-   "homes_with_title": 587,
-   "not_published": 567,
+   "homes": 1340,
+   "homes_with_title": 586,
+   "not_published": 589,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -958,6 +957,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/copenhagen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/east-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -971,6 +974,10 @@
     },
     {
      "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/1-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1027,6 +1034,34 @@
     },
     {
      "path": "/homes/denmark/west-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/valby",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/amager",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/frederiksberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/charlottenlund",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/osterbro",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/sydhavn",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/vanlose",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1123,64 +1158,28 @@
     },
     {
      "path": "/cheap-houses/over-120-sqm-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-60000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/houses",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-nl.xml"
   },
   "pl": {
-   "pages": 307,
+   "pages": 299,
    "by_kind": {
     "country": 10,
-    "gfeature": 5,
-    "feature": 93,
-    "ptype": 7,
+    "gfeature": 4,
+    "feature": 89,
+    "ptype": 6,
     "band": 28,
     "ccyBand": 6,
     "setting": 12,
     "combo": 29,
-    "region": 38,
+    "region": 37,
     "near": 5,
     "regionBand": 42,
     "area": 14,
     "gband": 1,
-    "beds": 12,
+    "beds": 11,
     "town": 4
    },
    "by_country": {
@@ -1194,24 +1193,24 @@
     "ireland": 5,
     "colombia": 2,
     "czech-republic": 2,
-    "all countries": 12,
+    "all countries": 11,
     "spain": 45,
     "italy": 41,
     "denmark": 5,
     "poland": 6,
-    "united-states": 19,
+    "united-states": 13,
     "greece": 2,
     "france": 7,
     "canada": 16,
     "portugal": 1,
     "bulgaria": 4,
-    "united-kingdom": 2,
     "uruguay": 3,
-    "cyprus": 2
+    "cyprus": 2,
+    "united-kingdom": 1
    },
-   "homes": 1250,
-   "homes_with_title": 587,
-   "not_published": 567,
+   "homes": 1340,
+   "homes_with_title": 586,
+   "not_published": 589,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -1250,6 +1249,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/denmark/copenhagen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/denmark/east-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1263,6 +1266,10 @@
     },
     {
      "path": "/homes/denmark/west-and-south-zealand",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/1-bedroom",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1319,6 +1326,34 @@
     },
     {
      "path": "/homes/denmark/west-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/valby",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/amager",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/frederiksberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/charlottenlund",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/osterbro",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/sydhavn",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/vanlose",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1415,42 +1450,6 @@
     },
     {
      "path": "/cheap-houses/over-120-sqm-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/cheapest-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-denmark",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/under-60000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/poland/houses",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -1458,8 +1457,8 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 307,
-  "spanish_pages_linked": 307
+  "english_pages_linked": 299,
+  "spanish_pages_linked": 299
  },
  "home_pages_linked": 270,
  "failures": []

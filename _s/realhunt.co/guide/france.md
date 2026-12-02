@@ -44,9 +44,9 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 
 - [France vs Denmark](https://realhunt.co/countries/denmark-vs-france)
 - [France vs Spain](https://realhunt.co/countries/france-vs-spain)
+- [France vs United States](https://realhunt.co/countries/france-vs-united-states)
 - [France vs Italy](https://realhunt.co/countries/france-vs-italy)
 - [France vs Greece](https://realhunt.co/countries/france-vs-greece)
-- [France vs United States](https://realhunt.co/countries/france-vs-united-states)
 - [France vs Portugal](https://realhunt.co/countries/france-vs-portugal)
 - [France vs Sweden](https://realhunt.co/countries/france-vs-sweden)
 - [France vs Poland](https://realhunt.co/countries/france-vs-poland)

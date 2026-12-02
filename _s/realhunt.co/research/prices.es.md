@@ -1,8 +1,8 @@
 # Precio de salida mediano de una casa barata, por país (2026)
 
-Entre los 16 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Japón (340 €/m²), Bulgaria (690 €/m²) y Dinamarca (719 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Japón (49.680 €) y Alemania (55.000 €).
+Entre los 16 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Japón (340 €/m²), Bulgaria (690 €/m²) y Dinamarca (783 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Japón (49.680 €) y Alemania (55.000 €).
 
-Medianas de 1.268 anuncios en 30 países, revisados uno a uno por una persona, a 2 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 1.366 anuncios en 30 países, revisados uno a uno por una persona, a 2 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
 Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
@@ -16,7 +16,7 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Finlandia (muestra pequeña) | 9 | 59.000 € | 516 € | 9 | 120 m² | 44.900 € | 134.000 € | 7 | 91 |
 | Rumanía (muestra pequeña) | 7 | 89.000 € | 539 € | 7 | 165 m² | 48.000 € | 164.900 € | 5 | 93 |
 | Bulgaria | 11 | 66.000 € | 690 € | 11 | 99 m² | 45.000 € | 160.000 € | 6 | 91 |
-| Dinamarca | 227 | 99.900 € | 719 € | 225 | 143 m² | 26.700 € | 160.000 € | 23 | 89 |
+| Dinamarca | 277 | 106.500 € | 783 € | 275 | 135 m² | 26.700 € | 2.742.952 € | 24 | 88 |
 | Suecia | 37 | 72.000 € | 800 € | 21 | 108 m² | 22.000 € | 178.900 € | 23 | 84 |
 | Turquía (muestra pequeña) | 4 | 179.000 € | 881 € | 4 | 210 m² | 160.000 € | 185.000 € | 1 | 90 |
 | Canadá | 19 | 99.323 € | 930 € | 19 | 124 m² | 54.029 € | 190.700 € | 7 | 87 |
@@ -32,9 +32,9 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Colombia (muestra pequeña) | 3 | 176.300 € | 1.377 € | 3 | 132 m² | 165.200 € | 203.500 € | 3 | 86 |
 | Grecia | 69 | 130.000 € | 1.397 € | 68 | 93 m² | 68.000 € | 210.000 € | 29 | 87 |
 | República Checa (muestra pequeña) | 3 | 159.600 € | 1.464 € | 3 | 109 m² | 130.900 € | 179.700 € | 3 | 84 |
-| Estados Unidos | 66 | 213.600 € | 1.546 € | 66 | 122 m² | 65.428 € | 447.600 € | 21 | 87 |
 | Uruguay (muestra pequeña) | 6 | 164.607 € | 1.568 € | 6 | 115 m² | 93.425 € | 186.300 € | 4 | 85 |
 | Reino Unido (muestra pequeña) | 8 | 126.500 € | 1.806 € | 8 | 90 m² | 95.449 € | 198.400 € | 6 | 83 |
+| Estados Unidos | 114 | 255.400 € | 2.066 € | 114 | 137 m² | 65.428 € | 1.007.610 € | 21 | 82 |
 | Irlanda (muestra pequeña) | 4 | 230.000 € | 2.255 € | 4 | 102 m² | 170.000 € | 230.000 € | 4 | 80 |
 | Dominican Republic (muestra pequeña) | 5 | 201.200 € | 2.282 € | 4 | 103 m² | 150.000 € | 223.600 € | 3 | 88 |
 | Suiza | 10 | 70.100 € | 2.337 € | 10 | 40 m² | 32.300 € | 88.400 € | 4 | 82 |
@@ -43,7 +43,7 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.268 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.366 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 - Los países con menos de 10 casas aparecen marcados como muestra pequeña; con menos de 3 no se publican.

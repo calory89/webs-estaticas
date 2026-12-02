@@ -1,9 +1,9 @@
 {
- "noindex_copies": 18,
+ "noindex_copies": 17,
  "written_by_hand": {
-  "pages": 1381,
-  "words": 2392059,
-  "english": 106,
+  "pages": 1382,
+  "words": 2392441,
+  "english": 127,
   "failed": [
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
@@ -83,15 +83,6 @@
     "words": 1774,
     "hits": [
      "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
-    "english": 2,
-    "words": 1989,
-    "hits": [
-     "up",
-     "up"
     ]
    },
    {
@@ -247,6 +238,15 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
+    "english": 2,
+    "words": 1984,
+    "hits": [
+     "up",
+     "up"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/fr-outarville-period-house-garden-cellar-150k",
     "english": 4,
     "words": 1811,
@@ -271,7 +271,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-champagne-mouton-country-house-barn-garden-terrace-130k",
     "english": 6,
-    "words": 1999,
+    "words": 1998,
     "hits": [
      "France",
      "France",
@@ -284,7 +284,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-outarville-stone-house-land-open-plan-130k",
     "english": 13,
-    "words": 1812,
+    "words": 1811,
     "hits": [
      "France",
      "France",
@@ -303,7 +303,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-esperaza-three-storey-terrace-garden-views-130k",
     "english": 6,
-    "words": 1871,
+    "words": 1870,
     "hits": [
      "France",
      "France",
@@ -316,7 +316,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-ladignac-le-long-renovated-house-wood-stove-land-130k",
     "english": 6,
-    "words": 1927,
+    "words": 1926,
     "hits": [
      "France",
      "France",
@@ -327,9 +327,18 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k",
+    "english": 2,
+    "words": 1761,
+    "hits": [
+     "France",
+     "France"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/fr-merry-sec-renovated-house-terraces-garden-views-130k",
     "english": 6,
-    "words": 1938,
+    "words": 1942,
     "hits": [
      "France",
      "France",
@@ -342,7 +351,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-mezin-stone-house-courtyard-garden-130k",
     "english": 6,
-    "words": 1900,
+    "words": 1969,
     "hits": [
      "France",
      "France",
@@ -366,7 +375,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-porte-du-quercy-stone-character-house-terrace-garage-130k",
     "english": 2,
-    "words": 1789,
+    "words": 1788,
     "hits": [
      "France",
      "France"
@@ -406,7 +415,7 @@
    {
     "url": "https://realhunt.co/es/deal/fr-courbiac-stone-farmhouse-barn-views-129k",
     "english": 2,
-    "words": 1962,
+    "words": 1966,
     "hits": [
      "France",
      "France"
@@ -431,43 +440,73 @@
      "in",
      "in"
     ]
+   },
+   {
+    "url": "https://realhunt.co/es/research/new-homes-this-month",
+    "english": 15,
+    "words": 783,
+    "hits": [
+     "in",
+     "bed",
+     "with",
+     "new",
+     "bedroom",
+     "of",
+     "with",
+     "and",
+     "apartment",
+     "with",
+     "and",
+     "bedroom"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/research/data-changelog",
+    "english": 4,
+    "words": 2163,
+    "hits": [
+     "in",
+     "bed",
+     "with",
+     "new"
+    ]
    }
   ]
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1508,
+ "twins": 1447,
  "groups": {
   "homes": {
-   "pages": 1268,
+   "pages": 1366,
    "twins": 1268,
-   "words": 0,
-   "english": 0,
+   "words": 180414,
+   "english": 26565,
    "by_hand": 1268,
-   "spanish_pct": 0
+   "spanish_pct": 85.28
   },
   "places": {
-   "pages": 956,
-   "twins": 955,
-   "words": 834043,
+   "pages": 896,
+   "twins": 895,
+   "words": 757642,
    "english": 4,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
-   "twins": 8,
-   "words": 3432,
-   "english": 534,
+   "twins": 7,
+   "words": 3288,
+   "english": 659,
    "by_hand": 2,
-   "spanish_pct": 84.44
+   "spanish_pct": 79.96
   },
   "content": {
-   "pages": 593,
+   "pages": 595,
    "twins": 591,
-   "words": 464249,
-   "english": 88,
+   "words": 467021,
+   "english": 589,
    "by_hand": 44,
-   "spanish_pct": 99.98
+   "spanish_pct": 99.87
   },
   "top": {
    "pages": 434,
@@ -477,17 +516,1936 @@
    "spanish_pct": 88.64
   }
  },
- "not_published": 470,
+ "not_published": 571,
  "not_published_sample": [
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-ridge-6327-255k",
+   "english": 219,
+   "words": 1849,
+   "hits": [
+    "bedroom",
+    "of",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-roskildevej-148b-4850k",
+   "english": 281,
+   "words": 1830,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-irving-park-3024-750k",
+   "english": 230,
+   "words": 1787,
+   "hits": [
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every",
+    "country"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-amager-peder-lykkes-vej-50-4795k",
+   "english": 318,
+   "words": 1847,
+   "hits": [
+    "Renovated",
+    "apartment",
+    "with",
+    "and",
+    "bathroom",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-29-5895k",
+   "english": 308,
+   "words": 1885,
+   "hits": [
+    "apartment",
+    "with",
+    "over",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-old-irving-park-4243-260k",
+   "english": 218,
+   "words": 1904,
+   "hits": [
+    "bed",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-jefferson-park-5720-664k",
+   "english": 243,
+   "words": 1807,
+   "hits": [
+    "on",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-amager-amagerbrogade-66-6695k",
+   "english": 299,
+   "words": 1881,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-20-4995k",
+   "english": 301,
+   "words": 1889,
+   "hits": [
+    "apartment",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-norwood-park-6654-650k",
+   "english": 309,
+   "words": 2025,
+   "hits": [
+    "bedroom",
+    "house",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-33b-19995k",
+   "english": 235,
+   "words": 1766,
+   "hits": [
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every",
+    "country"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-edison-park-7349-875k",
+   "english": 275,
+   "words": 1772,
+   "hits": [
+    "and",
+    "bedroom",
+    "house",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-orestad-c-f-mollers-all-6-5195k",
+   "english": 264,
+   "words": 1718,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-langagervej-13c-2995k",
+   "english": 282,
+   "words": 1819,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "on",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-6995k",
+   "english": 290,
+   "words": 1877,
+   "hits": [
+    "apartment",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-charlottenlund-hyldegards-tvaervej-5-11495k",
+   "english": 267,
+   "words": 1818,
+   "hits": [
+    "apartment",
+    "in",
+    "home",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-river-north-747-470k",
+   "english": 242,
+   "words": 1901,
+   "hits": [
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-norwood-park-5900-595k",
+   "english": 313,
+   "words": 2106,
+   "hits": [
+    "bedroom",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-osterbro-willemoesgade-54-20500k",
+   "english": 250,
+   "words": 1736,
+   "hits": [
+    "apartment",
+    "with",
+    "on",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-wicker-park-2035-550k",
+   "english": 254,
+   "words": 1832,
+   "hits": [
+    "bed",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-osterbro-holsteinsgade-9-16995k",
+   "english": 249,
+   "words": 1769,
+   "hits": [
+    "apartment",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-hellerup-pa-hojden-7-12995k",
+   "english": 250,
+   "words": 1720,
+   "hits": [
+    "house",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-norrebro-husumgade-1-4745k",
+   "english": 267,
+   "words": 1732,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "over",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-indre-by-store-kongensgade-23-16495k",
+   "english": 257,
+   "words": 1795,
+   "hits": [
+    "apartment",
+    "with",
+    "over",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-frederiksberg-aboulevard-51-8245k",
+   "english": 285,
+   "words": 1875,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-sydhavn-stubmollevej-1-4295k",
+   "english": 305,
+   "words": 1760,
+   "hits": [
+    "apartment",
+    "near",
+    "the",
+    "new",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-6700k",
+   "english": 307,
+   "words": 1896,
+   "hits": [
+    "apartment",
+    "with",
+    "by",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-portage-park-5412-537k",
+   "english": 296,
+   "words": 1885,
+   "hits": [
+    "bedroom",
+    "house",
+    "on",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-peter-bangs-vej-274-4298k",
+   "english": 290,
+   "words": 1826,
+   "hits": [
+    "in",
+    "apartment",
+    "by",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-ukrainian-village-827-785k",
+   "english": 263,
+   "words": 1808,
+   "hits": [
+    "bed",
+    "with",
+    "to",
+    "by",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-avondale-3515-650k",
+   "english": 249,
+   "words": 1812,
+   "hits": [
+    "house",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-charlottenlund-clarasvej-2-6700k",
+   "english": 262,
+   "words": 1849,
+   "hits": [
+    "apartment",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-river-north-503-610k",
+   "english": 248,
+   "words": 1855,
+   "hits": [
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-norwood-park-5751-550k",
+   "english": 330,
+   "words": 1976,
+   "hits": [
+    "house",
+    "with",
+    "bedrooms",
+    "and",
+    "new",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-portage-park-4850-500k",
+   "english": 288,
+   "words": 1975,
+   "hits": [
+    "Updated",
+    "house",
+    "on",
+    "with",
+    "new",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-lakeview-3600-287k",
+   "english": 254,
+   "words": 1824,
+   "hits": [
+    "Renovated",
+    "with",
+    "of",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-town-1903-550k",
+   "english": 308,
+   "words": 2038,
+   "hits": [
+    "bed",
+    "with",
+    "and",
+    "in",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-south-loop-2001-624k",
+   "english": 262,
+   "words": 1856,
+   "hits": [
+    "of",
+    "about",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-charlottenlund-lovspringsvej-4a-2695k",
+   "english": 261,
+   "words": 1787,
+   "hits": [
+    "near",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-orestad-orestads-boulevard-57c-7095k",
+   "english": 280,
+   "words": 1765,
+   "hits": [
+    "apartment",
+    "in",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-bucktown-2239-575k",
+   "english": 260,
+   "words": 1854,
+   "hits": [
+    "bedroom",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-south-loop-1925-389k",
+   "english": 256,
+   "words": 1891,
+   "hits": [
+    "bed",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-norwood-park-6040-525k",
+   "english": 315,
+   "words": 2097,
+   "hits": [
+    "bed",
+    "house",
+    "on",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-vigerslevvej-252-2695k",
+   "english": 293,
+   "words": 1795,
+   "hits": [
+    "apartment",
+    "by",
+    "with",
+    "good",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-south-edgebrook-6155-625k",
+   "english": 262,
+   "words": 1801,
+   "hits": [
+    "house",
+    "with",
+    "new",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-amager-frankrigshusene-11-4695k",
+   "english": 309,
+   "words": 1890,
+   "hits": [
+    "apartment",
+    "on",
+    "in",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-amager-kvintus-all-12-4995k",
+   "english": 291,
+   "words": 1839,
+   "hits": [
+    "apartment",
+    "with",
+    "near",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-ukrainian-village-2432-960k",
+   "english": 276,
+   "words": 1826,
+   "hits": [
+    "bedroom",
+    "of",
+    "about",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-town-718-599k",
+   "english": 308,
+   "words": 2083,
+   "hits": [
+    "bedroom",
+    "with",
+    "and",
+    "near",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-town-1456-720k",
+   "english": 273,
+   "words": 1914,
+   "hits": [
+    "bedroom",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-town-2616-800k",
+   "english": 295,
+   "words": 1952,
+   "hits": [
+    "New",
+    "bed",
+    "in",
+    "home",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-sydhavn-schubertsvej-12-6395k",
+   "english": 304,
+   "words": 1819,
+   "hits": [
+    "apartment",
+    "in",
+    "near",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-lakeview-746-295k",
+   "english": 265,
+   "words": 1942,
+   "hits": [
+    "Updated",
+    "bed",
+    "near",
+    "and",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-toftegards-all-45-6475k",
+   "english": 288,
+   "words": 1855,
+   "hits": [
+    "apartment",
+    "in",
+    "near",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-loop-6-279k",
+   "english": 212,
+   "words": 1759,
+   "hits": [
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-forest-glen-5369-589k",
+   "english": 236,
+   "words": 1748,
+   "hits": [
+    "Renovated",
+    "on",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-north-park-3203-340k",
+   "english": 227,
+   "words": 1746,
+   "hits": [
+    "bed",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-vesterbro-malttorvet-20-3995k",
+   "english": 248,
+   "words": 1676,
+   "hits": [
+    "apartment",
+    "with",
+    "in",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-old-norwood-park-6022-230k",
+   "english": 226,
+   "words": 1876,
+   "hits": [
+    "in",
+    "bed",
+    "with",
+    "new",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-amager-lombardigade-5-5445k",
+   "english": 307,
+   "words": 1875,
+   "hits": [
+    "apartment",
+    "with",
+    "near",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-dunning-6137-535k",
+   "english": 320,
+   "words": 1847,
+   "hits": [
+    "Updated",
+    "house",
+    "with",
+    "bedrooms",
+    "near",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-33-4195k",
+   "english": 305,
+   "words": 1887,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-town-1403-560k",
+   "english": 286,
+   "words": 1956,
+   "hits": [
+    "bedroom",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-40-13800k",
+   "english": 256,
+   "words": 1822,
+   "hits": [
+    "apartment",
+    "in",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-gladstone-park-5707-499k",
+   "english": 231,
+   "words": 1755,
+   "hits": [
+    "on",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-indre-by-skindergade-8-7995k",
+   "english": 273,
+   "words": 1810,
+   "hits": [
+    "apartment",
+    "with",
+    "in",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-norwood-park-4945-575k",
+   "english": 348,
+   "words": 2021,
+   "hits": [
+    "Updated",
+    "house",
+    "of",
+    "about",
+    "with",
+    "bedrooms",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-lakeview-2912-300k",
+   "english": 275,
+   "words": 1792,
+   "hits": [
+    "Renovated",
+    "bedroom",
+    "with",
+    "near",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-logan-square-1951-300k",
+   "english": 241,
+   "words": 1879,
+   "hits": [
+    "bed",
+    "with",
+    "and",
+    "near",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-vigerslevvej-324-3095k",
+   "english": 284,
+   "words": 1796,
+   "hits": [
+    "apartment",
+    "with",
+    "by",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-14-5595k",
+   "english": 310,
+   "words": 1880,
+   "hits": [
+    "apartment",
+    "with",
+    "of",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-norrebro-tagensvej-47-5345k",
+   "english": 252,
+   "words": 1690,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-old-town-1512-550k",
+   "english": 260,
+   "words": 1861,
+   "hits": [
+    "bed",
+    "with",
+    "on",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-4495k",
+   "english": 290,
+   "words": 1850,
+   "hits": [
+    "apartment",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-vanlose-bogholder-all-15-4345k",
+   "english": 277,
+   "words": 1772,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-rogers-park-1930-258k",
+   "english": 204,
+   "words": 1899,
+   "hits": [
+    "bed",
+    "in",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-norwood-park-7645-815k",
+   "english": 308,
+   "words": 1891,
+   "hits": [
+    "Over",
+    "house",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-river-north-225-310k",
+   "english": 238,
+   "words": 1812,
+   "hits": [
+    "and",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-lincoln-park-2614-430k",
+   "english": 220,
+   "words": 1950,
+   "hits": [
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-44-16995k",
+   "english": 269,
+   "words": 1838,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-frederiksberg-vagtelvej-59-8495k",
+   "english": 299,
+   "words": 1911,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-lincoln-park-2625-480k",
+   "english": 245,
+   "words": 1820,
+   "hits": [
+    "Updated",
+    "bed",
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-43-10495k",
+   "english": 253,
+   "words": 1772,
+   "hits": [
+    "house",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-wildwood-6755-1099k",
+   "english": 214,
+   "words": 1639,
+   "hits": [
+    "with",
+    "on",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-osterbro-faksegade-3-9850k",
+   "english": 259,
+   "words": 1723,
+   "hits": [
+    "renovated",
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-amager-rode-mellemvej-104-7695k",
+   "english": 285,
+   "words": 1910,
+   "hits": [
+    "with",
+    "the",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-6-5850k",
+   "english": 314,
+   "words": 1916,
+   "hits": [
+    "apartment",
+    "the",
+    "of",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-irving-park-4337-230k",
+   "english": 216,
+   "words": 1913,
+   "hits": [
+    "bed",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-sydhavn-offenbachsvej-31-3150k",
+   "english": 263,
+   "words": 1698,
+   "hits": [
+    "apartment",
+    "near",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-vanlose-tybjergvej-65a-5395k",
+   "english": 294,
+   "words": 1821,
+   "hits": [
+    "house",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-vanlose-floras-all-8-6895k",
+   "english": 292,
+   "words": 1834,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "in",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-bridgeport-514-809k",
+   "english": 217,
+   "words": 1685,
+   "hits": [
+    "with",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every",
+    "country"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-streeterville-680-315k",
+   "english": 241,
+   "words": 1779,
+   "hits": [
+    "bed",
+    "at",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in",
+    "every"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-sydhavn-rossinisvej-10-4495k",
+   "english": 290,
+   "words": 1769,
+   "hits": [
+    "apartment",
+    "with",
+    "by",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-nordhavn-pakhusvej-10-6495k",
+   "english": 287,
+   "words": 1777,
+   "hits": [
+    "apartment",
+    "in",
+    "the",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-osterbro-strandvejen-95-8795k",
+   "english": 258,
+   "words": 1768,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/dk-copenhagen-hellerup-rebekkavej-8-5795k",
+   "english": 265,
+   "words": 1689,
+   "hits": [
+    "apartment",
+    "with",
+    "in",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/deal/us-chicago-west-town-1654-980k",
+   "english": 266,
+   "words": 1892,
+   "hits": [
+    "house",
+    "with",
+    "and",
+    "for",
+    "Scored",
+    "and",
+    "ranked",
+    "on",
+    "the",
+    "best",
+    "homes",
+    "in"
+   ]
+  },
   {
    "url": "https://realhunt.co/homes/france/page/10",
    "english": 4,
-   "words": 2175,
+   "words": 2179,
    "hits": [
     "France",
     "France",
     "France",
     "France"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/sources/coldwellbanker-com",
+   "english": 192,
+   "words": 2610,
+   "hits": [
+    "bedroom",
+    "of",
+    "with",
+    "and",
+    "with",
+    "bed",
+    "with",
+    "and",
+    "on",
+    "with",
+    "bedroom",
+    "house"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/sources/estate-dk",
+   "english": 309,
+   "words": 1561,
+   "hits": [
+    "apartment",
+    "with",
+    "and",
+    "Renovated",
+    "apartment",
+    "with",
+    "and",
+    "bathroom",
+    "apartment",
+    "with",
+    "over",
+    "apartment"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/new",
+   "english": 125,
+   "words": 774,
+   "hits": [
+    "apartment",
+    "with",
+    "in",
+    "apartment",
+    "with",
+    "apartment",
+    "with",
+    "of",
+    "the",
+    "apartment",
+    "with",
+    "near"
    ]
   },
   {
@@ -5108,1643 +7066,6 @@
     "buyers",
     "See",
     "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/kitam-tulum-tulum-centro-tulum",
-   "english": 9,
-   "words": 90,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/mistiq-gardens-ii-selvazama-tulum",
-   "english": 9,
-   "words": 86,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/grand-selva-selvazama-tulum",
-   "english": 9,
-   "words": 83,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/cocay-pi-selvazama-tulum",
-   "english": 9,
-   "words": 74,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/no-l-zam-ii-aldea-zama-tulum",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/cautiva-selvazama-tulum",
-   "english": 9,
-   "words": 80,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/karanda-la-veleta-tulum",
-   "english": 9,
-   "words": 81,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/itz-selva-ii-selvazama-tulum",
-   "english": 9,
-   "words": 89,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/irie-aldea-zama-tulum",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/zyanya-la-veleta-tulum",
-   "english": 9,
-   "words": 90,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/elenia-tulum-holistika-tulum",
-   "english": 9,
-   "words": 83,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/mistiq-premium-selvazama-tulum",
-   "english": 9,
-   "words": 83,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/costa-caribe-aldea-zama-tulum",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/aldea-tulum-plus-tulum",
-   "english": 9,
-   "words": 74,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/seremonia-selva-la-veleta-tulum",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/n-mas-la-veleta-tulum",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/nygma-aldea-tulum-tulum",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/casa-chichil-aldea-zama-tulum",
-   "english": 9,
-   "words": 90,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/mirval-tulum-beach-tulum",
-   "english": 9,
-   "words": 90,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/waye-aldea-zama-tulum",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/soul-living-tulum-la-veleta-tulum",
-   "english": 9,
-   "words": 93,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/senzik-tulum-tulum",
-   "english": 9,
-   "words": 80,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/gran-tulum-aldea-zama-tulum",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/zelen-akumal-tulum",
-   "english": 9,
-   "words": 71,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/baikal-residences-akumal-tulum",
-   "english": 9,
-   "words": 83,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/xatum-aldea-zama-tulum",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/green-view-tulum-tulum",
-   "english": 9,
-   "words": 86,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/d-j-vu-aldea-zama-tulum",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/babel-tulum-holistika-tulum",
-   "english": 9,
-   "words": 80,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/nhoa-aldea-zama-tulum",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/carey-tulum-aldea-zama-tulum",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/tulum/attha-holistika-la-veleta-tulum",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi",
-   "english": 89,
-   "words": 908,
-   "hits": [
-    "The",
-    "best",
-    "new",
-    "and",
-    "apartment",
-    "in",
-    "from",
-    "checked",
-    "Ranked",
-    "by",
-    "price",
-    "and"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/status-house-by-elt-building-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 93,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/lemongarden-residence-spa-airport-batumi",
-   "english": 9,
-   "words": 101,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/dar-tower-khimshiashvili-batumi",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/palm-residence-airport-batumi",
-   "english": 9,
-   "words": 101,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/real-palace-blue-airport-batumi",
-   "english": 9,
-   "words": 95,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/giorgi-antsukhelidze-st-81-airport-batumi",
-   "english": 9,
-   "words": 99,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/red-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 89,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/angisa-development-angisa-st-47-airport-batumi",
-   "english": 9,
-   "words": 98,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/sea-zone-makhinjauri-batumi",
-   "english": 9,
-   "words": 85,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/life-style-airport-batumi",
-   "english": 9,
-   "words": 88,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/gwg-batumi-airport-batumi",
-   "english": 9,
-   "words": 98,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/ande-metropolis-airport-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/queen-s-residence-airport-batumi",
-   "english": 9,
-   "words": 89,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/royal-residence-airport-batumi",
-   "english": 9,
-   "words": 98,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/aleksandre-sulaberidze-st-84-javakhishvili-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/prime-residence-airport-batumi",
-   "english": 9,
-   "words": 98,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/aqua-hotel-apartments-airport-batumi",
-   "english": 9,
-   "words": 97,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/oxy-residence-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/angisa-1st-lane-12a-20-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 104,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/ande-tower-2-airport-batumi",
-   "english": 9,
-   "words": 98,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/monogram-airport-batumi",
-   "english": 9,
-   "words": 86,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/next-magnolia-airport-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/bana-development-makhinjauri-batumi",
-   "english": 9,
-   "words": 85,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/sport-city-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/skylux-batumi-residence-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/white-house-airport-batumi",
-   "english": 9,
-   "words": 98,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/arcon-batumi-residence-khimshiashvili-batumi",
-   "english": 9,
-   "words": 91,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/bluesky-tower-khimshiashvili-batumi",
-   "english": 9,
-   "words": 91,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/stay-rent-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/geobuilding-gorgasali-rustaveli-batumi",
-   "english": 9,
-   "words": 82,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/aisi-batumi-airport-batumi",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/semira-tolia-airport-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/bagrationi-residence-batumi-javakhishvili-batumi",
-   "english": 9,
-   "words": 94,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/artex-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 89,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/guru-status-airport-batumi",
-   "english": 9,
-   "words": 98,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/a-sector-megobroba-makhinjauri-batumi",
-   "english": 9,
-   "words": 78,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/sunway-suites-airport-batumi",
-   "english": 9,
-   "words": 94,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/niko-pirosmani-st-15-khimshiashvili-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/tbel-abuseridze-st-24a-batumi-batumi",
-   "english": 13,
-   "words": 99,
-   "hits": [
-    "Apartments",
-    "in",
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "Apartments",
-    "in",
-    "See"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/grand-tower-airport-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/lux-golden-wave-airport-batumi",
-   "english": 9,
-   "words": 92,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/sea-hills-makhinjauri-batumi",
-   "english": 9,
-   "words": 83,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/horizon-grand-residence-airport-batumi",
-   "english": 9,
-   "words": 95,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/accent-javakhishvili-batumi",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/gate-by-artex-airport-batumi",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/ikon-batumi-boulevard-batumi",
-   "english": 9,
-   "words": 89,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/semira-time-agmashenebeli-batumi",
-   "english": 9,
-   "words": 77,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/origami-town-bagrationi-batumi",
-   "english": 9,
-   "words": 74,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/one-khimshiashvili-batumi",
-   "english": 9,
-   "words": 82,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/elysium-kakhaberi-batumi",
-   "english": 9,
-   "words": 79,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/vertikal-khimshiashvili-batumi",
-   "english": 9,
-   "words": 70,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/thalassa-group-makhinjauri-batumi",
-   "english": 9,
-   "words": 87,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/maisi-batumi-batumi",
-   "english": 13,
-   "words": 79,
-   "hits": [
-    "Apartments",
-    "in",
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "Apartments",
-    "in",
-    "See"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/kutkhe-batumi-batumi",
-   "english": 13,
-   "words": 82,
-   "hits": [
-    "Apartments",
-    "in",
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "Apartments",
-    "in",
-    "See"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/metro-city-residence-airport-batumi",
-   "english": 9,
-   "words": 100,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/avangard-seaside-area-airport-batumi",
-   "english": 9,
-   "words": 84,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/jm-tower-bagrationi-batumi",
-   "english": 9,
-   "words": 74,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/history-home-bagrationi-batumi",
-   "english": 9,
-   "words": 77,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/the-parallel-batumi-batumi",
-   "english": 13,
-   "words": 84,
-   "hits": [
-    "Apartments",
-    "in",
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "Apartments",
-    "in",
-    "See"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/uniq-residence-bagrationi-batumi",
-   "english": 9,
-   "words": 77,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/modern-ultra-bagrationi-batumi",
-   "english": 9,
-   "words": 77,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/next-address-khimshiashvili-batumi",
-   "english": 9,
-   "words": 85,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/serenade-airport-batumi",
-   "english": 9,
-   "words": 78,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/well-home-batumi-batumi",
-   "english": 13,
-   "words": 76,
-   "hits": [
-    "Apartments",
-    "in",
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "Apartments",
-    "in",
-    "See"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/nbg-duo-khimshiashvili-batumi",
-   "english": 9,
-   "words": 82,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/marina-club-airport-batumi",
-   "english": 9,
-   "words": 90,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/villa-makhinjauri-batumi",
-   "english": 9,
-   "words": 91,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/dest-asatiani-batumi-batumi",
-   "english": 13,
-   "words": 79,
-   "hits": [
-    "Apartments",
-    "in",
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "Apartments",
-    "in",
-    "See"
    ]
   }
  ]

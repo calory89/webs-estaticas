@@ -36,7 +36,7 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€73,000 · Well-maintained 6-bedroom house with terrace and garden in Skibbild, West Jutland](https://realhunt.co/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, West Jutland · score 96 · 169 m² · 6 bed
 - [€52,900 · Well-maintained 3-bedroom house with terrace and garage in Jestrup, West Jutland](https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k) · Jestrup, West Jutland · score 95 · 124 m² · 3 bed
 
-[All 227 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 277 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,9 +44,9 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 
 - [Denmark vs France](https://realhunt.co/countries/denmark-vs-france)
 - [Denmark vs Spain](https://realhunt.co/countries/denmark-vs-spain)
+- [Denmark vs United States](https://realhunt.co/countries/denmark-vs-united-states)
 - [Denmark vs Italy](https://realhunt.co/countries/denmark-vs-italy)
 - [Denmark vs Greece](https://realhunt.co/countries/denmark-vs-greece)
-- [Denmark vs United States](https://realhunt.co/countries/denmark-vs-united-states)
 - [Denmark vs Portugal](https://realhunt.co/countries/denmark-vs-portugal)
 - [Denmark vs Sweden](https://realhunt.co/countries/denmark-vs-sweden)
 - [Denmark vs Poland](https://realhunt.co/countries/denmark-vs-poland)

@@ -8,9 +8,11 @@ Updated 2 December 2026
 
 ### Prices changed to match the advert
 
-The asking price on RealHunt changed for these homes: the nightly check read a new price in the original advert on two different days, or a person corrected it. Newest first (13).
+The asking price on RealHunt changed for these homes: the nightly check read a new price in the original advert on two different days, or a person corrected it. Newest first (15).
 
 Date | Home | Before | After
+2 December 2026 | [Move-in-ready 2-bedroom country house with garden and outbuilding in Nouzerines, Creuse](https://realhunt.co/deal/fr-nouzerines-ready-country-house-outbuilding-109k) | €109,900 | €98,000
+2 December 2026 | [Family house with garage, fireplace and 400 m² plot in Ambrières-les-Vallées, Mayenne](https://realhunt.co/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k) | €132,000 | €130,000
 19 November 2026 | [The historic Savage House: a white Victorian with a gingerbread porch](https://realhunt.co/deal/us-north-carolina-victorian-170k) | €151,000 | €153,900
 19 November 2026 | [Well-kept A-frame on 2.5 acres in Michigan's Upper Peninsula](https://realhunt.co/deal/us-michigan-a-frame-2-5-acres-160k) | €142,200 | €173,100
 19 November 2026 | [Riverfront house on French Island with views of the Penobscot](https://realhunt.co/deal/us-maine-old-town-riverfront-185k) | €164,400 | €159,400

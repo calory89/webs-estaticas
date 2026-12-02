@@ -45,9 +45,9 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 - [Bulgaria vs Francia](https://realhunt.co/es/countries/bulgaria-vs-france)
 - [Bulgaria vs Dinamarca](https://realhunt.co/es/countries/bulgaria-vs-denmark)
 - [Bulgaria vs España](https://realhunt.co/es/countries/bulgaria-vs-spain)
+- [Bulgaria vs Estados Unidos](https://realhunt.co/es/countries/bulgaria-vs-united-states)
 - [Bulgaria vs Italia](https://realhunt.co/es/countries/bulgaria-vs-italy)
 - [Bulgaria vs Grecia](https://realhunt.co/es/countries/bulgaria-vs-greece)
-- [Bulgaria vs Estados Unidos](https://realhunt.co/es/countries/bulgaria-vs-united-states)
 - [Bulgaria vs Portugal](https://realhunt.co/es/countries/bulgaria-vs-portugal)
 - [Bulgaria vs Suecia](https://realhunt.co/es/countries/bulgaria-vs-sweden)
 

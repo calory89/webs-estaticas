@@ -44,9 +44,9 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto sobre
 - [Chipre vs Francia](https://realhunt.co/es/countries/cyprus-vs-france)
 - [Chipre vs Dinamarca](https://realhunt.co/es/countries/cyprus-vs-denmark)
 - [Chipre vs España](https://realhunt.co/es/countries/cyprus-vs-spain)
+- [Chipre vs Estados Unidos](https://realhunt.co/es/countries/cyprus-vs-united-states)
 - [Chipre vs Italia](https://realhunt.co/es/countries/cyprus-vs-italy)
 - [Chipre vs Grecia](https://realhunt.co/es/countries/cyprus-vs-greece)
-- [Chipre vs Estados Unidos](https://realhunt.co/es/countries/cyprus-vs-united-states)
 - [Chipre vs Portugal](https://realhunt.co/es/countries/cyprus-vs-portugal)
 - [Chipre vs Suecia](https://realhunt.co/es/countries/cyprus-vs-sweden)
 

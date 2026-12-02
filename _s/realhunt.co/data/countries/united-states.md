@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 2 December 2026, RealHunt lists 66 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 66 homes is €213,600 (€1,546 per m², from the 66 homes with a known size); the cheapest costs €65,428 and the most expensive €447,600. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 2 December 2026, RealHunt lists 114 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 114 homes is €255,400 (€2,066 per m², from the 114 homes with a known size); the cheapest costs €65,428 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 2 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 66 |
-| Median asking price | €213,600 |
-| Median price per m² | €1,546 (66 homes with a known size) |
-| Median size | 122 m² |
-| Cheapest and most expensive | €65,428 · €447,600 |
-| Median RealHunt score (70 to 98) | 87 |
+| Homes on RealHunt | 114 |
+| Median asking price | €255,400 |
+| Median price per m² | €2,066 (114 homes with a known size) |
+| Median size | 137 m² |
+| Cheapest and most expensive | €65,428 · €1,007,610 |
+| Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There is no federal ban on foreigners buying homes, but about 30 states have added some limits, and Texas and Florida restrict buyers from certain countries such as China. |
 | Yearly property tax | Property tax is set locally and in 2024 averaged about 1.22% of value across the largest city in each state, from 0.30% in Honolulu to 3.02% in Detroit. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 66 homes, best score first
+## The 114 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -577,3 +577,387 @@ https://realhunt.co/deal/marion-95874
 A 2-bed, 2-bath townhouse of 1,030 sq ft with two primary suites and remodeled bathrooms, an upgraded kitchen, vaulted wood ceilings, a skylight, a stone accent wall and a loft. In the heart of Plantation, minutes from Plantation Walk, with quick access to the Turnpike, I-595 and Fort Lauderdale airport. Asking US$297,500.
 
 https://realhunt.co/deal/us-plantation-485-36-298k
+
+### Move-in-ready 2-bed condo with new kitchen, Old Norwood Park, Chicago
+
+€210,782 · Old Norwood Park, Chicago, Illinois · 84 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A first-floor condo of about 900 sq ft in Old Norwood Park, newly updated: new kitchen cabinets, quartz and stainless appliances, new floors, an updated bathroom and two large bedrooms. HOA about $321 a month.
+
+https://realhunt.co/deal/us-chicago-old-norwood-park-6022-230k
+
+### Top-floor 2-bed condo with balcony, parking and storage, Irving Park, Chicago
+
+€210,782 · Irving Park, Chicago, Illinois · 102 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A top-floor condo with 2 bedrooms, hardwood floors, an enclosed dining room that can be an office or third bedroom, a sunny living room opening to a private balcony, an assigned parking space and storage. HOA about $365 a month.
+
+https://realhunt.co/deal/us-chicago-irving-park-4337-230k
+
+### Corner 3-bedroom condo of 1,600 sq ft with balcony and garage, West Ridge, Chicago
+
+€233,703 · West Ridge, Chicago, Illinois · 149 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A bright corner unit of over 1,600 sq ft with 3 bedrooms, a large living room with balcony, a formal dining room, hardwood floors, granite kitchen, washer and dryer in the unit and a 1-car garage. Parks, a bike path and buses nearby. HOA about $400 a month.
+
+https://realhunt.co/deal/us-chicago-west-ridge-6327-255k
+
+### Quiet 2-bed condo in a four-unit building with parking, Rogers Park, Chicago
+
+€237,004 · Rogers Park, Chicago, Illinois · 111 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A bright 2-bedroom condo in a quiet, well-kept four-unit building: one full and one half bath, a dedicated parking space and a private laundry room in the basement. Near transport, parks and the lake. HOA about $175 a month.
+
+https://realhunt.co/deal/us-chicago-rogers-park-1930-258k
+
+### Bright corner 2-bed condo with private patio and parking, Old Irving Park, Chicago
+
+€238,379 · Old Irving Park, Chicago, Illinois · 114 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A corner condo on a tree-lined street in Old Irving Park: hardwood floors, newer windows, two large bedrooms, a private patio over the courtyard and an assigned parking space. Heat and cooking gas are included in the monthly fee. HOA about $350 a month.
+
+https://realhunt.co/deal/us-chicago-old-irving-park-4243-260k
+
+### Concrete loft with den, balcony and garage parking, West Loop, Chicago
+
+€255,799 · West Loop, Chicago, Illinois · 85 m² · 1 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A west-facing 1-bedroom plus den in a concrete loft building with door staff: hardwood floors, gas fireplace, washer and dryer, a private balcony and garage parking included. Near Skinner school, Union Park, shops and trains. HOA about $634 a month.
+
+https://realhunt.co/deal/us-chicago-west-loop-6-279k
+
+### Renovated corner condo with open views of Lake Michigan, Lakeview, Chicago
+
+€263,042 · Lakeview, Chicago, Illinois · 88 m² · 1 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 12th-floor corner unit at 3600 N Lake Shore Drive with open views of Lake Michigan and Montrose Harbor: about 950 sq ft, 1 bedroom and 1.5 baths, an opened kitchen with shaker cabinets and quartz, new floors and newer A/C. The listing does not state the monthly HOA.
+
+https://realhunt.co/deal/us-chicago-lakeview-3600-287k
+
+### Updated 2-bed garden condo near Halsted and the lake, Lakeview, Chicago
+
+€270,469 · Lakeview, Chicago, Illinois · 98 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 2-bedroom garden unit in an all-brick building in East Lakeview, steps from Halsted, Broadway, transport, Wrigley Field and the lakefront: good light, built-in bench seating, wide-plank floors and a kitchen with granite and stainless appliances. HOA about $286 a month.
+
+https://realhunt.co/deal/us-chicago-lakeview-746-295k
+
+### Renovated vintage 1-bedroom condo with fireplace near the lake, Lakeview, Chicago
+
+€274,961 · Lakeview, Chicago, Illinois · 107 m² · 1 bedrooms · RealHunt score 70 · added 2026-12-02
+
+An updated 1-bedroom condo of about 1,147 sq ft in East Lakeview: new floors and paint, a renovated kitchen with new cabinets and quartz, a living room with a classic fireplace and a separate dining area, close to Lake Michigan and parks. HOA about $490 a month.
+
+https://realhunt.co/deal/us-chicago-lakeview-2912-300k
+
+### 2-bed condo with exposed brick and fireplace near The 606, Logan Square, Chicago
+
+€274,961 · Logan Square, Chicago, Illinois · 104 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 2-bedroom, 2-bathroom condo near The 606 trail and Mozart Park: lots of light, exposed brick, hardwood floors and a gas fireplace. New roof in 2026 and new water heaters in 2025; Metra and buses outside the door. HOA about $497 a month.
+
+https://realhunt.co/deal/us-chicago-logan-square-1951-300k
+
+### Timber and brick loft with 12 ft beamed ceilings, River North, Chicago
+
+€284,221 · River North, Chicago, Illinois · 93 m² · 1 bedrooms · RealHunt score 70 · added 2026-12-02
+
+One of the largest 1-bedroom plans in the Huron Street Lofts, a boutique elevator building: about 1,000 sq ft, 12-foot timber-beamed ceilings, exposed brick, hardwood floors, granite kitchen with breakfast bar and a storage cage. HOA about $589 a month.
+
+https://realhunt.co/deal/us-chicago-river-north-225-310k
+
+### High-ceilinged 1-bed condo at 680 N Lake Shore Drive, Streeterville, Chicago
+
+€288,805 · Streeterville, Chicago, Illinois · 86 m² · 1 bedrooms · RealHunt score 70 · added 2026-12-02
+
+About 931 sq ft at the landmark 680 N Lake Shore Drive: extra-high ceilings, hardwood floors, updated kitchen and bath, washer and dryer in the unit. The building has 24-hour door staff, a gym and an indoor lap pool. The listing does not state the monthly HOA.
+
+https://realhunt.co/deal/us-chicago-streeterville-680-315k
+
+### Bright 3-bed condo with heat and water included, North Park, Chicago
+
+€311,635 · North Park, Chicago, Illinois · 135 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 3-bedroom, 2-bathroom condo of about 1,450 sq ft: freshly painted, refinished kitchen with newer appliances and good cross-ventilation. Heat and water are included in the monthly fee; storage room in the basement. Near Peterson school and Swedish Hospital. HOA about $439 a month.
+
+https://realhunt.co/deal/us-chicago-north-park-3203-340k
+
+### 2-bed duplex with two fireplaces and three bathrooms, South Loop, Chicago
+
+€356,652 · South Loop, Chicago, Illinois · 137 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A duplex of about 1,480 sq ft in the South Loop: 2 bedrooms and 3 full bathrooms, hardwood floors, a dining area with fireplace, a second fireplace in the living room and a kitchen with granite and a breakfast bar. HOA about $405 a month.
+
+https://realhunt.co/deal/us-chicago-south-loop-1925-389k
+
+### Corner duplex loft with 16 ft ceilings and big outdoor space, Lincoln Park, Chicago
+
+€394,151 · Lincoln Park, Chicago, Illinois · 111 m² · 1 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A first-floor corner loft between Lincoln Park and Bucktown: 16-foot ceilings in the living, dining and kitchen, a gas fireplace, a lofted bedroom that fits a king bed, about 1,200 sq ft, large outdoor space and a gated parking space. HOA about $476 a month.
+
+https://realhunt.co/deal/us-chicago-lincoln-park-2614-430k
+
+### Three-level penthouse with private deck and wood-burning fireplace, River North, Chicago
+
+€430,916 · River North, Chicago, Illinois · 139 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A penthouse on three levels in River North: open kitchen, living and dining with vaulted ceilings and a stone wood-burning fireplace, walnut kitchen with granite, a loft-style primary floor and a private deck. 2 bedrooms, 2 bathrooms, about 1,500 sq ft. HOA about $292 a month.
+
+https://realhunt.co/deal/us-chicago-river-north-747-470k
+
+### Updated 2-bed condo with island kitchen, Lincoln Park, Chicago
+
+€439,993 · Lincoln Park, Chicago, Illinois · 115 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+An updated 2-bedroom, 2-bathroom condo in Lincoln Park: new flooring, recessed lighting, an open living area and a refreshed white kitchen with island and stainless appliances. HOA about $371 a month.
+
+https://realhunt.co/deal/us-chicago-lincoln-park-2625-480k
+
+### Classic brick bungalow on three levels with a big bonus room, Gladstone Park, Chicago
+
+€457,504 · Gladstone Park, Chicago, Illinois · 287 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 1926 Chicago brick bungalow with about 3,088 sq ft over three levels: hardwood floors, a living room opening to a separate dining room with large windows, two bedrooms and a full bath on the main floor, two more upstairs and a large bonus room with built-ins at the back. No HOA.
+
+https://realhunt.co/deal/us-chicago-gladstone-park-5707-499k
+
+### Updated house on a quiet street with new garage and roof, Portage Park, Chicago
+
+€458,330 · Portage Park, Chicago, Illinois · 279 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A single-family house on a 32-foot lot on a street of houses: hardwood floors throughout, a kitchen next to the dining area, one bedroom and bath on the main level and two more upstairs, a tall basement and a yard. Garage from 2020, roof from 2021 and heating and cooling from 2025. No HOA.
+
+https://realhunt.co/deal/us-chicago-portage-park-4850-500k
+
+### Well-kept 3-bed house on a corner lot with fenced garden, Norwood Park, Chicago
+
+€481,251 · Norwood Park, Chicago, Illinois · 177 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A long-owned, very clean house on a corner lot in Norwood Park: a large primary bedroom upstairs, two bedrooms and a full bath on the main level, a full bath in the finished lower level, a brick garage and a fenced garden, with room to add a fourth bedroom. No HOA.
+
+https://realhunt.co/deal/us-chicago-norwood-park-6040-525k
+
+### Updated two-storey house with 8 bedrooms near the Blue Line, Dunning, Chicago
+
+€490,511 · Dunning, Chicago, Illinois · 231 m² · 8 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 1913 house fully updated in 2025: 8 bedrooms (six on the two main floors, two in the finished basement), a home office and three new full bathrooms, one on each level. Close to the Blue Line and Metra. It is run today as a furnished short-term rental; the furniture is not included. No HOA.
+
+https://realhunt.co/deal/us-chicago-dunning-6137-535k
+
+### Five-bedroom house on three finished levels with a quartz island kitchen, Portage Park, Chicago
+
+€492,344 · Portage Park, Chicago, Illinois · 280 m² · 5 bedrooms · RealHunt score 70 · added 2026-12-02
+
+Five bedrooms and two full bathrooms on three finished levels: hardwood floors, an updated kitchen with a 72-inch island, quartz worktops and stainless appliances, and a finished attic with two more bedrooms. No HOA.
+
+https://realhunt.co/deal/us-chicago-portage-park-5412-537k
+
+### Extra-wide 2-bed condo with fireplace on a tree-lined street, Old Town, Chicago
+
+€504,172 · Old Town, Chicago, Illinois · 149 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A sunny 2-bedroom, 2-bathroom condo of about 1,600 sq ft on a tree-lined Old Town street: an extra-wide plan, hardwood floors, crown molding, a fireplace, a Juliet balcony and a large kitchen with granite and a breakfast bar. HOA about $124 a month.
+
+https://realhunt.co/deal/us-chicago-old-town-1512-550k
+
+### Extra-wide 2-bed condo with a 25 ft great room, Wicker Park, Chicago
+
+€504,262 · Wicker Park, Chicago, Illinois · 139 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A third-floor condo of over 1,500 sq ft in Wicker Park with a 25 by 17 foot great room lined with large windows, an opened kitchen with 42-inch cabinets and quartz, and 2 bedrooms and 2 bathrooms. HOA about $259 a month.
+
+https://realhunt.co/deal/us-chicago-wicker-park-2035-550k
+
+### Brick family house with 4 bedrooms, finished basement and new roof, Norwood Park, Chicago
+
+€504,263 · Norwood Park, Chicago, Illinois · 261 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+Sold by its long-time owners: a brick house with 4 bedrooms and 4 bathrooms, a primary bedroom with its own bath, a bonus room for an office or fifth bedroom, hardwood floors, hickory kitchen and a finished basement with a full bath. Roof about 5 years old, updated electrics and copper plumbing. No HOA.
+
+https://realhunt.co/deal/us-chicago-norwood-park-5751-550k
+
+### Spacious 2-bed condo with fireplace and balcony in a 3-unit building, West Town, Chicago
+
+€504,263 · West Town, Chicago, Illinois · 149 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+About 1,600 sq ft with 2 bedrooms and 2 bathrooms in a three-unit building: hardwood floors, crown molding, a living and dining area with fireplace and balcony, and a kitchen with granite and a breakfast bar. HOA about $158 a month.
+
+https://realhunt.co/deal/us-chicago-west-town-1903-550k
+
+### Sunny 4-bedroom duplex with 10 ft ceilings and heated marble floors, West Town, Chicago
+
+€513,432 · West Town, Chicago, Illinois · 209 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+About 2,250 sq ft over two levels: 10-foot ceilings, bamboo floors, a fireplace in the living room, separate dining area and a big eat-in kitchen. Both bathrooms have double vanities and heated marble floors. HOA about $250 a month.
+
+https://realhunt.co/deal/us-chicago-west-town-1403-560k
+
+### Top-floor 3-bedroom condo with fireplace and balcony, Bucktown, Chicago
+
+€527,184 · Bucktown, Chicago, Illinois · 149 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A move-in-ready top-floor condo with 3 bedrooms and 2 bathrooms: freshly painted, refinished hardwood floors, an open living and dining area with a gas fireplace, a kitchen with island and stainless appliances and a private rear balcony. HOA about $315 a month.
+
+https://realhunt.co/deal/us-chicago-bucktown-2239-575k
+
+### Updated three-storey brick house of about 4,050 sq ft with 5 bedrooms, Norwood Park, Chicago
+
+€527,184 · Norwood Park, Chicago, Illinois · 376 m² · 5 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A brick house that is much bigger than it looks from the street: about 4,048 sq ft on three storeys, 5 bedrooms and 5 bathrooms, a modern white kitchen with an island and an open living area with an open-tread staircase. Norwood Park is a quiet residential area on the far northwest side. No HOA.
+
+https://realhunt.co/deal/us-chicago-norwood-park-4945-575k
+
+### Renovated brick raised ranch on a corner lot, Forest Glen, Chicago
+
+€540,020 · Forest Glen, Chicago, Illinois · 234 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A fully renovated brick raised ranch with attached garage on an oversized corner lot in Forest Glen: new contemporary kitchen, new bathrooms, two fireplaces and a large basement for entertaining. No HOA.
+
+https://realhunt.co/deal/us-chicago-forest-glen-5369-589k
+
+### Three-bedroom townhouse with a whole-floor primary suite and two decks, Norwood Park, Chicago
+
+€545,521 · Norwood Park, Chicago, Illinois · 249 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A townhouse with 3 bedrooms, each with its own bathroom: the whole top floor is the primary suite with a marble bath, jacuzzi tub, two walk-in closets and a private deck. Open main level with a large kitchen and a back deck, and a finished lower level. HOA about $340 a month.
+
+https://realhunt.co/deal/us-chicago-norwood-park-5900-595k
+
+### Bright 3-bedroom condo with fireplace and private deck near River West, West Town, Chicago
+
+€549,189 · West Town, Chicago, Illinois · 223 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+About 2,400 sq ft with 3 bedrooms and 3 bathrooms on a quiet court in West Town: hardwood floors, a fireplace, a large kitchen with granite and stainless appliances that opens to a private deck, and a main-floor bedroom that works as an office. HOA about $235 a month.
+
+https://realhunt.co/deal/us-chicago-west-town-718-599k
+
+### Penthouse loft with 14 ft ceilings and skylights, River North, Chicago
+
+€559,274 · River North, Chicago, Illinois · 177 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A top-floor loft of about 1,900 sq ft in a small walk-up building: 14-foot ceilings, several skylights, exposed brick and dark hardwood floors, an open white kitchen with Bosch appliances and a primary suite with a walk-in closet. HOA about $445 a month.
+
+https://realhunt.co/deal/us-chicago-river-north-503-610k
+
+### Two-level loft of about 2,400 sq ft with city and lake views, South Loop, Chicago
+
+€572,110 · South Loop, Chicago, Illinois · 223 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-02
+
+About 2,400 sq ft on two levels with city and lake views: high ceilings, large windows, hardwood floors, a fireplace and a primary suite with a private balcony. HOA about $869 a month.
+
+https://realhunt.co/deal/us-chicago-south-loop-2001-624k
+
+### Brick house with a new 2026 kitchen and family room fireplace, South Edgebrook, Chicago
+
+€573,026 · South Edgebrook, Chicago, Illinois · 245 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A brick house in South Edgebrook with 4 bedrooms, hardwood floors and a detached 2-car garage. The kitchen was redone in 2026 with quartz worktops, a breakfast bar and a walk-in pantry, together with new main-floor flooring, lighting and a half bath; the family room has a wood-burning fireplace. No HOA.
+
+https://realhunt.co/deal/us-chicago-south-edgebrook-6155-625k
+
+### Six-bedroom brick house with primary suite addition and fenced yard, Norwood Park, Chicago
+
+€595,856 · Norwood Park, Chicago, Illinois · 236 m² · 6 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A big brick house with a second-floor addition: 6 bedrooms and 4 bathrooms, a primary suite with walk-in closet, hardwood floors, a finished basement with family room and summer kitchen, two separate heating and cooling systems, a fenced garden and a 2-car garage. No HOA.
+
+https://realhunt.co/deal/us-chicago-norwood-park-6654-650k
+
+### Large family house facing Avondale Park with a big deck, Avondale, Chicago
+
+€595,948 · Avondale, Chicago, Illinois · 221 m² · 7 bedrooms · RealHunt score 70 · added 2026-12-02
+
+Directly across from Avondale Park: a single-family house with 6 to 7 bedrooms and 3 full bathrooms, hardwood floors, a kitchen with granite and stainless appliances, a formal dining room and an open layout to a large deck. The listing offers a $10,000 buyer credit for improvements. No HOA.
+
+https://realhunt.co/deal/us-chicago-avondale-3515-650k
+
+### Historic bungalow on an oversized lot with original oak trim, Jefferson Park, Chicago
+
+€608,783 · Jefferson Park, Chicago, Illinois · 218 m² · 6 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A Chicago bungalow on an oversized lot on a tree-lined street: oak hardwood floors, original wood trim, a separate dining room, a full bathroom on the main floor, two bedrooms upstairs and a full finished basement with more bedrooms. No HOA.
+
+https://realhunt.co/deal/us-chicago-jefferson-park-5720-664k
+
+### 2022-built 4-bedroom duplex with garage parking, West Town, Chicago
+
+€660,035 · West Town, Chicago, Illinois · 228 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A duplex in a boutique building finished in 2022: 4 bedrooms, 3 full bathrooms, about 2,458 sq ft, oak floors, tall windows, a kitchen with quartz worktops and an island, and a garage parking space included. HOA about $226 a month.
+
+https://realhunt.co/deal/us-chicago-west-town-1456-720k
+
+### Newer duplex penthouse with private rooftop, Irving Park, Chicago
+
+€687,540 · Irving Park, Chicago, Illinois · 210 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 2020 duplex penthouse with 3 bedrooms and 2.5 baths: 10-foot ceilings, large windows, hardwood floors, an Italian-cabinet kitchen with a big island, a covered terrace off the dining room and a large private rooftop. HOA about $250 a month.
+
+https://realhunt.co/deal/us-chicago-irving-park-3024-750k
+
+### 3-bed duplex with floor-to-ceiling windows by Smith Park, Ukrainian Village, Chicago
+
+€719,721 · Ukrainian Village, Chicago, Illinois · 209 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 2015 duplex of about 2,250 sq ft steps from Smith Park: 3 bedrooms, 3 bathrooms, high ceilings, floor-to-ceiling windows, hardwood floors and a kitchen with Bosch appliances and quartz worktops. HOA about $264 a month.
+
+https://realhunt.co/deal/us-chicago-ukrainian-village-827-785k
+
+### New-build 4-bed duplex in a three-home boutique building, West Town, Chicago
+
+€733,473 · West Town, Chicago, Illinois · 206 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A new-construction duplex in a building of three homes: 4 bedrooms and 3.5 baths, an open plan, nine-foot ceilings, floor-to-ceiling front windows and high-end appliances. HOA about $275 a month.
+
+https://realhunt.co/deal/us-chicago-west-town-2616-800k
+
+### Large townhouse with roof deck skyline views, Bridgeport, Chicago
+
+€741,725 · Bridgeport, Chicago, Illinois · 308 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+About 3,317 sq ft that lives like a house: very high ceilings, a wall of south-facing windows, a huge kitchen next to a covered patio, Brazilian cherry floors, a primary suite with soaking tub and a roof deck with city views. In the Healy school area. HOA about $120 a month.
+
+https://realhunt.co/deal/us-chicago-bridgeport-514-809k
+
+### Over 4,000 sq ft brick house with heated 3.5-car garage and studio, Norwood Park, Chicago
+
+€747,227 · Norwood Park, Chicago, Illinois · 381 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 1995 brick tri-level with over 4,000 sq ft, 5 bedrooms and 4 full bathrooms, a big kitchen with island and pantry, a primary bedroom with fireplace and two walk-in closets, plus a heated 3.5-car garage with a studio or in-law space with its own bathroom. No HOA.
+
+https://realhunt.co/deal/us-chicago-norwood-park-7645-815k
+
+### Brick and stucco 5-bedroom house with cathedral ceilings, Edison Park, Chicago
+
+€802,237 · Edison Park, Chicago, Illinois · 306 m² · 5 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A large brick and stucco house on a tree-lined street in Edison Park: 5 bedrooms, 3 full bathrooms, cathedral ceilings and hardwood floors on the main level, with room to update to your own taste. No HOA.
+
+https://realhunt.co/deal/us-chicago-edison-park-7349-875k
+
+### 5-bedroom duplex of about 3,000 sq ft with covered terrace, Ukrainian Village, Chicago
+
+€880,077 · Ukrainian Village, Chicago, Illinois · 279 m² · 5 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A 2017 duplex that lives like a house: 5 bedrooms, 3 bathrooms, about 3,000 sq ft, hardwood floors and nine-foot ceilings, a large covered terrace plus a back deck, and a second living area on the lower level. HOA about $398 a month.
+
+https://realhunt.co/deal/us-chicago-ukrainian-village-2432-960k
+
+### Four-level brick house with private roof deck and skyline views, West Town, Chicago
+
+€898,506 · West Town, Chicago, Illinois · 253 m² · 3 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A red-brick and limestone house on four levels with a top-floor lounge, wet bar and private roof deck facing the downtown skyline. Hardwood floors with inlays, an open living, dining and kitchen around a corner fireplace and a front balcony. No HOA.
+
+https://realhunt.co/deal/us-chicago-west-town-1654-980k
+
+### 1941 brick colonial with working fireplace on a quiet street, Wildwood, Chicago
+
+€1,007,610 · Wildwood, Chicago, Illinois · 349 m² · 4 bedrooms · RealHunt score 70 · added 2026-12-02
+
+A stately 1941 brick Colonial on a tree-lined street in Wildwood: about 3,756 sq ft, 4 bedrooms, hardwood floors, oversized windows, a working fireplace and built-ins, and French doors to a family room. No HOA.
+
+https://realhunt.co/deal/us-chicago-wildwood-6755-1099k

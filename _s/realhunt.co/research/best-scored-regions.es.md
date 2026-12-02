@@ -1,6 +1,6 @@
 # Las regiones con mejor nota para comprar una casa barata (2026)
 
-Entre las 56 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en South Jutland, Dinamarca (90, precio mediano de 106.500 €); North Jutland, Dinamarca (89, precio mediano de 100.400 €); West Jutland, Dinamarca (89, precio mediano de 105.200 €).
+Entre las 58 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en South Jutland, Dinamarca (90, precio mediano de 106.500 €); North Jutland, Dinamarca (89, precio mediano de 100.400 €); West Jutland, Dinamarca (89, precio mediano de 105.200 €).
 
 La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 2 de diciembre de 2026.
 
@@ -66,13 +66,15 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Málaga | España | 5 | 81 | 92 | 95.995 € | 1.491 € |
 | Valais | Suiza | 7 | 78 | 85 | 59.300 € | 2.372 € |
 | Liguria | Italia | 5 | 77 | 78 | 170.000 € | 2.329 € |
+| Copenhagen | Dinamarca | 50 | 70 | 70 | 788.766 € | 8.977 € |
+| Illinois | Estados Unidos | 49 | 70 | 89 | 504.262 € | 2.622 € |
 
 ## Método y límites
 
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.268 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.366 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

@@ -114,7 +114,7 @@ RealHunt: 10 casas revisadas, https://realhunt.co/es/homes/switzerland
 3. [home.dk](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 227 casas revisadas, https://realhunt.co/es/homes/denmark
+RealHunt: 277 casas revisadas, https://realhunt.co/es/homes/denmark
 
 ## Suecia
 
@@ -225,7 +225,7 @@ RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 66 casas revisadas, https://realhunt.co/es/homes/united-states
+RealHunt: 114 casas revisadas, https://realhunt.co/es/homes/united-states
 
 ## Canadá
 

@@ -241,6 +241,14 @@ This brick house offers 142 m2 of living space across 6 rooms, with 4 bedrooms a
 
 https://realhunt.co/deal/fr-orbec-brick-house-garage-cellars-88k
 
+### Move-in-ready 2-bedroom country house with garden and outbuilding in Nouzerines, Creuse
+
+€98,000 · Nouzerines, Creuse · 80 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-27
+
+The house is ready to move into and needs no special work. It offers 80 m² with a 20 m² living room and wood-burning stove, a 20 m² fully equipped kitchen, a bathroom with shower and toilet, and two bedrooms upstairs. Outside there is a plot of land, an easy-to-maintain garden, an outbuilding and a cellar. The house sits in a small, peaceful hamlet near Nouzerines, Boussac and La Châtre. It suits a second home or weekends away. Asking €109,900, about €1,374/m².
+
+https://realhunt.co/deal/fr-nouzerines-ready-country-house-outbuilding-109k
+
 ### Spacious 3-bedroom house with garden and garage in Collorec, Finistère, Brittany
 
 €103,000 · Collorec, Finistère, Brittany · 170 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-28
@@ -328,6 +336,14 @@ https://realhunt.co/deal/fr-saint-fraimbault-character-townhouse-garden-lakeside
 This house in the village of Antugnac offers approximately 160 m2 of living space on three levels. It has three bedrooms, a 26 m2 ground floor room, a 23 m2 living room, a 17.75 m2 dining room and a 10.73 m2 open-plan kitchen. Outdoor features include a rear garden, a front courtyard, a large garage, one parking space, 5,167 sq ft of land and two stone outbuildings. The village is about 40 minutes from Carcassonne and its airport, and less than an hour from the Pyrenees. Asking €115,000, about €719/m².
 
 https://realhunt.co/deal/fr-antugnac-family-house-garden-garage-115k
+
+### Family house with garage, fireplace and 400 m² plot in Ambrières-les-Vallées, Mayenne
+
+€130,000 · Ambrières-les-Vallées, Mayenne · 125 m² · 5 bedrooms · RealHunt score 87 · added 2026-11-28
+
+This family house of about 125 m² has a finished basement room and a ground-floor bedroom. The finished room could serve as an office, a work-from-home area or a teenager's bedroom. Outside, a plot of about 400 m² offers space to relax, and a garage can also store pellets. The home has a fireplace and central heating powered by a pellet stove. It is a short walk from shops and schools. Asking €132,000, about €1,056/m².
+
+https://realhunt.co/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k
 
 ### 3-bed stone house in the heart of a village
 
@@ -1625,14 +1641,6 @@ This house in Montluçon, Allier, was built in the 1930s and sits in a quiet loc
 
 https://realhunt.co/deal/fr-montlucon-enclosed-garden-terrace-garage-house-107k
 
-### Move-in-ready 2-bedroom country house with garden and outbuilding in Nouzerines, Creuse
-
-€109,900 · Nouzerines, Creuse · 80 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-27
-
-The house is ready to move into and needs no special work. It offers 80 m² with a 20 m² living room and wood-burning stove, a 20 m² fully equipped kitchen, a bathroom with shower and toilet, and two bedrooms upstairs. Outside there is a plot of land, an easy-to-maintain garden, an outbuilding and a cellar. The house sits in a small, peaceful hamlet near Nouzerines, Boussac and La Châtre. It suits a second home or weekends away. Asking €109,900, about €1,374/m².
-
-https://realhunt.co/deal/fr-nouzerines-ready-country-house-outbuilding-109k
-
 ### Renovated detached house with large terrace and open fireplace in Erp, Ariège
 
 €112,000 · Erp, Ariège, Occitanie · 72 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-27
@@ -2160,14 +2168,6 @@ https://realhunt.co/deal/fr-palalda-loft-style-stone-house-beams-131k
 This character house is arranged over three levels with 3 bedrooms and 2 bathrooms. The ground floor has an entrance hall, an equipped kitchen, a dining room opening onto the garden, a shower room and a separate WC, with access to the cellar. The walled rear garden includes an outbuilding, and the property has a fireplace and 2,756 sq ft of land. It has gas-fired central heating, double glazing and mains drainage, and Bressuire is 15 minutes away. Asking €130,800, about €1,222/m².
 
 https://realhunt.co/deal/fr-saint-clementin-character-village-house-walled-garden-131k
-
-### Family house with garage, fireplace and 400 m² plot in Ambrières-les-Vallées, Mayenne
-
-€132,000 · Ambrières-les-Vallées, Mayenne · 125 m² · 5 bedrooms · RealHunt score 79 · added 2026-11-28
-
-This family house of about 125 m² has a finished basement room and a ground-floor bedroom. The finished room could serve as an office, a work-from-home area or a teenager's bedroom. Outside, a plot of about 400 m² offers space to relax, and a garage can also store pellets. The home has a fireplace and central heating powered by a pellet stove. It is a short walk from shops and schools. Asking €132,000, about €1,056/m².
-
-https://realhunt.co/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k
 
 ### 3-bedroom townhouse with terrace and garden in Chémeré-le-Roi, Mayenne
 
