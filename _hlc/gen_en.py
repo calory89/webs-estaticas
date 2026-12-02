@@ -35,6 +35,10 @@ try:
     import money_r9  # noqa: E402,F401  monetización r9: guías de los puestos 121-135 de GSC
 except ImportError:
     pass
+try:
+    import money_r10  # noqa: E402  monetización r10: guías de los puestos 136-150 de GSC y chollos caducados
+except ImportError:
+    money_r10 = None
 COUNTRIES = {'ES': 'Spain', 'PT': 'Portugal', 'GB': 'United Kingdom', 'IE': 'Ireland', 'FR': 'France', 'IT': 'Italy', 'DE': 'Germany', 'NL': 'Netherlands', 'BE': 'Belgium', 'CH': 'Switzerland',
              'AT': 'Austria', 'DK': 'Denmark', 'SE': 'Sweden', 'NO': 'Norway', 'FI': 'Finland', 'PL': 'Poland', 'CZ': 'Czechia', 'HU': 'Hungary', 'GR': 'Greece', 'RO': 'Romania', 'BG': 'Bulgaria',
              'HR': 'Croatia', 'RS': 'Serbia', 'TR': 'Turkey', 'IS': 'Iceland', 'MT': 'Malta', 'CY': 'Cyprus', 'EE': 'Estonia', 'LV': 'Latvia', 'LT': 'Lithuania', 'US': 'United States',
@@ -472,6 +476,11 @@ def main():
                     f'<a class="hlc-btn{" o" if rl_ else ""}" href="/en/deals/">Today\'s deals</a>'
                     f'<a class="hlc-btn o" href="/en/alerts/">Get an alert</a></div>'
                     f'</div></main>{FOOTER}</body></html>')
+            if money_r10:  # r10: hoteles y guía del destino en la página del chollo caducado
+                try:
+                    pg_ = money_r10.expired_page(pg_, 'en')[0]
+                except Exception:
+                    pass
             open(p_, 'w', encoding='utf-8').write(pg_)
             for fn_ in ('og.jpg', 'foto.jpg', 'credito.txt'):
                 q_ = os.path.join('en/deals', d_, fn_)

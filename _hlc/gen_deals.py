@@ -32,6 +32,10 @@ try:
     import money_r9  # noqa: E402,F401  monetización r9: guías de los puestos 121-135 de GSC
 except ImportError:
     pass
+try:
+    import money_r10  # noqa: E402  monetización r10: guías de los puestos 136-150 de GSC y chollos caducados
+except ImportError:
+    money_r10 = None
 API = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/hlc-deals?action=feed'
 SITE = 'https://www.happylowcost.com'
 UA = {'User-Agent': 'HappyLowCost/1.0 (carlos@equinoxinvestmentgroup.com)'}
@@ -1967,6 +1971,11 @@ def main():
         pg += (f'<main class="sec" data-expired style="padding-top:30px"><div class="wrap" style="max-width:760px"><div class="kicker">Chollo caducado</div><h1 class="x-h1">{t_}</h1>'
                f'<p style="font-size:18px">Este precio ya no está disponible: o ha pasado la fecha o, al volver a comprobarlo, había subido. Los chollos vuelan, pero salen otros cada día.</p>'
                f'<div style="display:flex;gap:10px;flex-wrap:wrap">{rlink}<a class="hlc-btn{" o" if rlink else ""}" href="/chollos/">Ver los chollos de hoy</a><a class="hlc-btn o" href="/alertas/">Crear alerta</a></div></div></main></body></html>')
+        if money_r10:  # r10: hoteles y guía del destino en la página del chollo caducado
+            try:
+                pg = money_r10.expired_page(pg, 'es')[0]
+            except Exception:
+                pass
         open(p_, 'w', encoding='utf-8').write(pg)
         for fn in ('og.jpg', 'foto.jpg', 'credito.txt'):
             if os.path.exists(os.path.join('chollos', d_, fn)):
