@@ -20,6 +20,10 @@ try:
     import money_r6  # noqa: E402,F401  monetización r6: suma sus WRAP/ADD a money_r3, que money.guide aplica al regenerar
 except ImportError:
     pass
+try:
+    import money_r7  # noqa: E402,F401  monetización r7: igual que r6, guías de los puestos 91-105 de GSC
+except ImportError:
+    pass
 API = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/hlc-deals?action=feed'
 SITE = 'https://www.happylowcost.com'
 UA = {'User-Agent': 'HappyLowCost/1.0 (carlos@equinoxinvestmentgroup.com)'}
