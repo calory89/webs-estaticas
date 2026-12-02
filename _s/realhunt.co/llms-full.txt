@@ -477,7 +477,7 @@ RealHunt data
 
 ## Buying costs by country: taxes and fees on top of the price (2026)
 
-Of 29 countries and destinations, the taxes and fees you pay on top of the price are lowest in Georgia (0.6–1.1%), Albania (1.3–1.9%), Denmark (1.5–3%) and highest in Northern Cyprus (12–22%), Lombok (6.5–18%), Bali (6.5–18%). On a €100,000 home that is from €600 to €22,000.
+Of 31 countries and destinations, the taxes and fees you pay on top of the price are lowest in Georgia (0.6–1.1%), Albania (1.3–1.9%), romania (1–3%) and highest in Northern Cyprus (12–22%), Lombok (6.5–18%), Bali (6.5–18%). On a €100,000 home that is from €600 to €22,000.
 
 Transfer tax or VAT, stamp duty, notary, land registry and lawyer, as a share of the price. Compiled from the sources linked for each country; general information, not tax advice.
 
@@ -486,10 +486,12 @@ Taxes and fees on top of the price, by countryRange in % of the purchase price, 
 
 - Georgia 0.6–1.1%
 - Albania 1.3–1.9%
+- romania 1–3%
 - Denmark 1.5–3%
 - Montenegro 1–4%
 - Sweden 1.5–3.5%
 - Canada 1.5–4%
+- finland 1.5–4%
 - Norway 2.5–3%
 - Vietnam 2.5–3.1%
 - Cyprus 2.5–3.5%
@@ -519,10 +521,12 @@ Taxes and fees on top of the price, by countryRange in % of the purchase price, 
 Country | On top of the price | On €100,000 | As of | Sources
 [Georgia](https://realhunt.co/buying-costs/georgia) | 0.6–1.1% | €600 – €1,100 | 2026 | [5 sources](https://realhunt.co/costs/georgia)
 [Albania](https://realhunt.co/buying-costs/albania) | 1.3–1.9% | €1,300 – €1,900 | 2026 | [6 sources](https://realhunt.co/costs/albania)
+[romania](https://realhunt.co/buying-costs/romania) | 1–3% | €1,000 – €3,000 | 2026 | [6 sources](https://realhunt.co/costs/romania)
 [Denmark](https://realhunt.co/buying-costs/denmark) | 1.5–3% | €1,500 – €3,000 | 2026 | [10 sources](https://realhunt.co/costs/denmark)
 [Montenegro](https://realhunt.co/buying-costs/montenegro) | 1–4% | €1,000 – €4,000 | 2026 | [3 sources](https://realhunt.co/costs/montenegro)
 [Sweden](https://realhunt.co/buying-costs/sweden) | 1.5–3.5% | €1,500 – €3,500 | 2026 | [6 sources](https://realhunt.co/costs/sweden)
 [Canada](https://realhunt.co/buying-costs/canada) | 1.5–4% | €1,500 – €4,000 | 2026 | [10 sources](https://realhunt.co/costs/canada)
+[finland](https://realhunt.co/buying-costs/finland) | 1.5–4% | €1,500 – €4,000 | 2026 | [6 sources](https://realhunt.co/costs/finland)
 [Norway](https://realhunt.co/buying-costs/norway) | 2.5–3% | €2,500 – €3,000 | 2026 | [9 sources](https://realhunt.co/costs/norway)
 [Vietnam](https://realhunt.co/buying-costs/vietnam) | 2.5–3.1% | €2,500 – €3,100 | 2026 | [7 sources](https://realhunt.co/costs/vietnam)
 [Cyprus](https://realhunt.co/buying-costs/cyprus) | 2.5–3.5% | €2,500 – €3,500 | 2026 | [8 sources](https://realhunt.co/costs/cyprus)
@@ -575,6 +579,16 @@ Tax on rental income: Flat 15% on rental income, including short-term, declared 
 
 -
 
+#### romania: 1–3%
+
+Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller.
+
+Yearly property tax: Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before.
+
+[Work it out for your price](https://realhunt.co/buying-costs/romania) · [Sources](https://realhunt.co/costs/romania)
+
+-
+
 #### Denmark: 1.5–3%
 
 Registration fee on the deed (tinglysningsafgift) of DKK 1,850 plus 0.6% of the price, about 1% for a buyer's lawyer, and, if you borrow, a mortgage registration fee of DKK 1,825 plus 1.25% of the loan; the seller normally pays the agent.
@@ -620,6 +634,18 @@ Yearly property tax: Property tax is set by each city as a share of assessed val
 Tax on rental income: Non-residents have 25% of gross rent withheld, but they can file a Section 216 return to pay tax on net rent instead, and Form NR6 lets the agent withhold on net rent.
 
 [Work it out for your price](https://realhunt.co/buying-costs/canada) · [Sources](https://realhunt.co/costs/canada)
+
+-
+
+#### finland: 1.5–4%
+
+Transfer tax (varainsiirtovero) paid by the buyer: 1.5% of the debt-free price for a flat in a housing company, or 3% for real estate (a house with its own land); a title registration fee for real estate; the Ministry of Defence permit fee for buyers who need one; legal help is optional, and the seller normally pays the agent.
+
+Yearly property tax: Real estate tax (kiinteistövero) set every year by the municipality: in 2026, 0.41% to 1.00% of the taxable value for buildings used as a permanent home, 0.93% to 2.00% for other residential buildings such as holiday homes, and 1.30% to 2.00% for the land.
+
+Tax on rental income: Rental income is taxed as capital income: 30% up to €30,000 a year and 34% above that, after the costs you can deduct.
+
+[Work it out for your price](https://realhunt.co/buying-costs/finland) · [Sources](https://realhunt.co/costs/finland)
 
 -
 
@@ -1122,16 +1148,16 @@ Rule: countries with at least 10 homes with a known size, sorted by median askin
 
 Rule: the middle of the range of taxes and fees on top of the price, lowest first. General information, not tax advice.
 
+- Romania: 1–3% (as of 2026)
 - Denmark: 1.5–3% (as of 2026)
 - Sweden: 1.5–3.5% (as of 2026)
 - Canada: 1.5–4% (as of 2026)
+- Finland: 1.5–4% (as of 2026)
 - Switzerland: 1–5% (as of 2026)
 - Cyprus: 2.5–3.5% (as of 2026)
 - Ireland: 2.5–3.5% (as of 2026)
 - Poland: 2.5–4% (as of 2026)
 - United States: 2–5% (as of 2026)
-- Netherlands: 2–9% (as of 2026)
-- Dominican Republic: 4.25–7% (as of 2026)
 Median asking price of a cheap home, by country. Euros. Countries with at least 10 homes on RealHunt, 2 December 2026. You can use this chart with a link to this page (CC BY 4.0). The full table is in [prices by country](https://realhunt.co/research/prices).
 
 ### France
@@ -1424,7 +1450,7 @@ Date of these figures | 2 December 2026
 
 ### Finland
 
-On 2 December 2026, RealHunt lists 9 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 9 homes is €59,000 (€516 per m², from the 9 homes with a known size); the cheapest costs €44,900 and the most expensive €134,000. With 9 homes this is a small sample, so the median for Finland is a rough guide.
+On 2 December 2026, RealHunt lists 9 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 9 homes is €59,000 (€516 per m², from the 9 homes with a known size); the cheapest costs €44,900 and the most expensive €134,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026). With 9 homes this is a small sample, so the median for Finland is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 9 (small sample)
@@ -1433,6 +1459,9 @@ Median price per m² | €516 (9 homes with a known size)
 Median size | 120 m²
 Cheapest and most expensive | €44,900 · €134,000
 Median RealHunt score (70 to 98) | 91
+Taxes and fees to buy | 1.5–4% of the price (as of 2026)
+Can foreigners buy? | Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA.
+Yearly property tax | Real estate tax (kiinteistövero) set every year by the municipality: in 2026, 0.41% to 1.00% of the taxable value for buildings used as a permanent home, 0.93% to 2.00% for other residential buildings such as holiday homes, and 1.30% to 2.00% for the land.
 Date of these figures | 2 December 2026
 
 [All 9 homes in Finland](https://realhunt.co/homes/finland) · [Fact sheet (PDF)](https://realhunt.co/data/countries/finland.pdf) · [JSON](https://realhunt.co/data/countries/finland.json) · [Markdown](https://realhunt.co/data/countries/finland.md)
@@ -1457,7 +1486,7 @@ Date of these figures | 2 December 2026
 
 ### Romania
 
-On 2 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. With 7 homes this is a small sample, so the median for Romania is a rough guide.
+On 2 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 7 homes this is a small sample, so the median for Romania is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 7 (small sample)
@@ -1466,6 +1495,9 @@ Median price per m² | €539 (7 homes with a known size)
 Median size | 165 m²
 Cheapest and most expensive | €48,000 · €164,900
 Median RealHunt score (70 to 98) | 93
+Taxes and fees to buy | 1–3% of the price (as of 2026)
+Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company.
+Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before.
 Date of these figures | 2 December 2026
 
 [All 7 homes in Romania](https://realhunt.co/homes/romania) · [Fact sheet (PDF)](https://realhunt.co/data/countries/romania.pdf) · [JSON](https://realhunt.co/data/countries/romania.json) · [Markdown](https://realhunt.co/data/countries/romania.md)
@@ -2276,94 +2308,6 @@ A wrong figure, a field you need or another format: carlos@equinoxinvestmentgrou
 - [Find homes by country and price, with a link you can share](https://realhunt.co/research/find-homes)
 - [All datasets and studies](https://realhunt.co/research)
 - [For AI assistants: what you can quote](https://realhunt.co/for-ai)
-
-
----
-Source: https://realhunt.co/research/price-by-airport-distance (updated 2026-12-02)
-
-RealHunt data
-
-## How the price of a cheap home changes with the distance to the airport (2026)
-
-Homes on RealHunt less than 30 km from an airport have a median asking price of €1,400/m² (415 homes); between 30 and 60 km it is €978/m² (503 homes), 30% less, and between 60 and 100 km €975/m² (331 homes). The median price of a whole home goes from €151,254 to €106,500 and €106,500.
-
-1,356 homes with a known distance, 2 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
-
-Updated 2 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/price-by-airport-distance.csv) · [Markdown version](https://realhunt.co/research/price-by-airport-distance.md) · How to cite
-Median asking price per m², by distance to the nearest airportEuros per square metre; homes on RealHunt with a known size and distance, 2 December 2026.
-
-- under 30 km 415 homes €1,400
-- 30 to 60 km 503 homes €978
-- 60 to 100 km 331 homes €975
-- 100 km or more 55 homes €939
-
-### Price by distance to the airport: the table
-
-Distance to the airport | Homes | Median price | Median €/m² | Homes with size | Median score
-under 30 km | 431 | €151,254 | €1,400 | 415 | 85
-30 to 60 km | 525 | €106,500 | €978 | 503 | 85
-60 to 100 km | 342 | €106,500 | €975 | 331 | 84
-100 km or more | 58 | €123,000 | €939 | 55 | 83
-
-### How far the homes are from an airport, by country
-
-Country | Median distance to the airport | Under 60 km | Homes
-[Netherlands](https://realhunt.co/homes/netherlands) | 14 km | 100% | 18
-[United States](https://realhunt.co/homes/united-states) | 15 km | 89% | 114
-[Mexico](https://realhunt.co/homes/mexico) | 20 km | 100% | 12
-[Romania](https://realhunt.co/homes/romania) (small sample) | 23 km | 86% | 7
-[Dominican Republic](https://realhunt.co/homes/dominican-republic) (small sample) | 25 km | 100% | 5
-[Slovenia](https://realhunt.co/homes/slovenia) (small sample) | 26 km | 100% | 5
-[Greece](https://realhunt.co/homes/greece) | 33 km | 91% | 69
-[Cyprus](https://realhunt.co/homes/cyprus) (small sample) | 36 km | 100% | 5
-[Denmark](https://realhunt.co/homes/denmark) | 36 km | 83% | 277
-[Spain](https://realhunt.co/homes/spain) | 38 km | 76% | 172
-[Japan](https://realhunt.co/homes/japan) | 44 km | 83% | 29
-[Italy](https://realhunt.co/homes/italy) | 45 km | 69% | 103
-[Bulgaria](https://realhunt.co/homes/bulgaria) | 47 km | 55% | 11
-[Sweden](https://realhunt.co/homes/sweden) | 48 km | 73% | 33
-[United Kingdom](https://realhunt.co/homes/united-kingdom) (small sample) | 55 km | 63% | 8
-[France](https://realhunt.co/homes/france) | 58 km | 52% | 307
-[Canada](https://realhunt.co/homes/canada) | 61 km | 37% | 19
-[Poland](https://realhunt.co/homes/poland) | 61 km | 49% | 35
-[Portugal](https://realhunt.co/homes/portugal) | 64 km | 43% | 37
-[Germany](https://realhunt.co/homes/germany) | 66 km | 28% | 18
-[Switzerland](https://realhunt.co/homes/switzerland) | 71 km | 30% | 10
-[Finland](https://realhunt.co/homes/finland) (small sample) | 75 km | 33% | 9
-[Uruguay](https://realhunt.co/homes/uruguay) (small sample) | 81 km | 50% | 6
-
-### Method and limits
-
-- This is a description of the homes listed, not proof that distance causes the price: country, region, size and condition change at the same time.
-- Distance is measured in a straight line, in kilometres, to the nearest airport with passenger flights; driving time is longer and depends on the roads. Bands include their lower bound.
-- Price per m² uses only homes that state their size and is shown from 5 homes. Bands or countries with fewer than 10 homes are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
-- Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
-- Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
-
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
-
-### How to cite this page
-
-You can quote these figures, the chart and the table, in full or in part, if you name RealHunt and link to this page (Creative Commons BY 4.0). No need to ask.
-
-Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press page](https://realhunt.co/press) and [how the score works](https://realhunt.co/method).
-
-### More data from RealHunt
-
-- [Median asking price of a cheap home, by country (2026)](https://realhunt.co/research/prices)
-- [What €50,000, €100,000 and €200,000 buy, country by country (2026)](https://realhunt.co/research/what-your-budget-buys)
-- [Buying costs by country: taxes and fees on top of the price (2026)](https://realhunt.co/research/buying-costs-by-country)
-- [Where foreigners can and cannot buy a home: the rules in 20 countries (2026)](https://realhunt.co/research/where-foreigners-can-buy)
-- [Best-scored regions for a cheap home, ranked (2026)](https://realhunt.co/research/best-scored-regions)
-- [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000)
-- [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary)
-- [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator)
-- [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices)
-- [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe)
-- [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000)
-- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month)
-- [All datasets](https://realhunt.co/research)
 
 
 ---
@@ -4548,6 +4492,7 @@ Country | Tax on rent for an owner from abroad | Holiday-let rules
 [Cyprus](https://realhunt.co/costs/cyprus) | Non-residents pay income tax on Cyprus rental income at 20% to 35% after deducting 20% of the gross rent and loan interest, plus a 2.65% health contribution (GHS); the special defence contribution does not apply to them. | No sourced summary
 [Denmark](https://realhunt.co/costs/denmark) | A non-resident who rents out a Danish home is taxed in Denmark on the profit under the ordinary Danish rules; staying in Denmark more than 3 months at a time or 180 days a year, or working there, makes you fully tax liable. | No sourced summary
 [Dominican Republic](https://realhunt.co/costs/dominican-republic) | Rent paid abroad to a non-resident is generally subject to 27% withholding. | No sourced summary
+[finland](https://realhunt.co/costs/finland) | Rental income is taxed as capital income: 30% up to €30,000 a year and 34% above that, after the costs you can deduct. | No sourced summary
 [France](https://realhunt.co/costs/france) | Non-residents pay French income tax on French rental income at a minimum rate of 20% (30% above about €27,500), plus social charges of 17.2%, or 7.5% for people covered by social security in another EU/EEA country or Switzerland. | No sourced summary
 [Georgia](https://realhunt.co/costs/georgia) | 5% of gross rent on residential property (long- or short-term), residents and non-residents alike. | No specific short-term rental licence found in sources; the 5% rental tax applies.
 [Germany](https://realhunt.co/costs/germany) | Non-resident owners are taxed in Germany on net rental income at the normal progressive income tax rates, but without the basic tax-free allowance (Grundfreibetrag). | No sourced summary
@@ -18141,97 +18086,123 @@ These listings come from hemnet.se (4). RealHunt is not an estate agent and does
 
 
 ---
-Source: https://realhunt.co/cheap-houses/near-an-airport-in-turkey (updated 2026-11-29)
+Source: https://realhunt.co/cheap-houses/cabins-and-cottages-in-switzerland (updated 2026-10-04)
 
-## Houses within 30 km of an airport in Turkey
+## Cheap cabins and cottages in Switzerland
 
-List last changed 29 November 2026. Jump to the homes
+List last changed 4 October 2026. Jump to the homes
 
-3 homes from €160,000 median €161,533
+4 homes from €52,800 median €74,900
 
-RealHunt lists 3 houses within 30 km of an airport in Turkey today, priced from €160,000 to €185,000. The cheapest costs €160,000: [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k), in Kadriye (195 m², 4 bedrooms). The median price is €161,533 (€821/m²), against €179,000 (€881/m²) for the 4 homes we list in Turkey.
+### Three picks from this list
 
-On this list: homes whose nearest airport is 30 km away or less in a straight line. The drive is longer than the line.
+- [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 59 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Cheapest€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 59 days on RealHunt](https://realhunt.co/deal/ch-salgesch-49k-76547)
+- [Most space for the money€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 59 days on RealHunt](https://realhunt.co/deal/ch-raron-70k-61979)
+
+RealHunt lists 4 cabins and cottages in Switzerland today, priced from €52,800 to €80,700. The cheapest costs €52,800: [Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547), in Salgesch (40 m², 1 bedroom). The median price is €74,900 (€1,614/m²), against €70,100 (€2,337/m²) for the 10 homes we list in Switzerland.
 
 Homes
-3
+4
 
 From
-[€160,000](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
+[€52,800](https://realhunt.co/deal/ch-salgesch-49k-76547)
 
 Median price
-€161,533
+€74,900
 
 Median per m²
-€821/m²
+€1,614/m²
 
 Median size
-210 m²
+48 m²
 
 Top score
-90
+85
 
-### The 3 homes, best score first
+### By budget
 
-Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Turkey)
+### The 4 homes, best score first
 
-- [Score 90New€160,000Furnished 4-bedroom house with garden and terraceKadriye, Antalya195 m² · 4 bed · €821/m² · 3 days on RealHuntThe fully furnished home is ready to move in and offers 4 bedrooms and 3 bathrooms across 160 m² of usable area on a 295 m² plot.](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [Score 90New€161,533Furnished villa with private pool and gardenAlanya, Antalya250 m² · 2 bed · €646/m² · 4 days on RealHuntThis fully furnished villa offers 250 m2 of living space with two bedrooms and two bathrooms.](https://realhunt.co/deal/tr-alanya-furnished-villa-private-pool-garden-162k)
-- [Score 89New€185,000Move-in ready furnished 3-bedroom villa with pool and plotBelek, Antalya210 m² · 3 bed · €881/m² · 4 days on RealHuntThis move-in ready semi-detached villa is fully furnished and ready to live in.](https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k)
+Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Switzerland)
 
-### Compare the 3 homes, cheapest first
+- [Score 82€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 59 days on RealHuntA renovated 1.5-room chalet of about 30 m² on a plot of around 150 m², with large sliding windows, a new kitchen and a shower room.](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Score 85€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 59 days on RealHuntAbout 40 m² on a plot of around 180 m² at Camping Swissplage, with a winter garden, an outdoor seating area for barbecues and a garden shed.](https://realhunt.co/deal/ch-salgesch-49k-76547)
+- [Score 83€80,700Year-round wooden chalet with garden and pool access near Lake ZurichGommiswald, St. Gallen50 m² · 2 bed · €1,614/m² · 59 days on RealHuntTwo bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich.](https://realhunt.co/deal/ch-gommiswald-75k-93656)
+- [Score 81€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 59 days on RealHuntA 2.5-room chalet of about 48 m² in a quiet corner of the 4-star Camping Santa Monica in Raron, right on the stream, usable all year.](https://realhunt.co/deal/ch-raron-70k-61979)
 
-Median price per m² of this list: €821/m².
+### Compare the 4 homes, cheapest first
+
+Median price per m² of this list: €1,614/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k) | Kadriye, Antalya | €160,000 | 195 m² | €821/m² | 4 | 90 | 29 Nov 2026
-[Furnished villa with private pool and garden in Alanya, Antalya](https://realhunt.co/deal/tr-alanya-furnished-villa-private-pool-garden-162k) | Alanya, Antalya | €161,533 | 250 m² | €646/m² | 2 | 90 | 28 Nov 2026
-[Move-in ready furnished 3-bedroom villa with pool and plot in Belek, Antalya](https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k) | Belek, Antalya | €185,000 | 210 m² | €881/m² | 3 | 89 | 28 Nov 2026
+[Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547) | Salgesch, Valais | €52,800 | 40 m² | €1,320/m² | 1 | 85 | 4 Oct 2026
+[Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005) | Lignières, Neuchâtel | €70,100 | 30 m² | €2,337/m² | 1 | 82 | 4 Oct 2026
+[Winter-proof wooden chalet by a stream in the Valais Alps](https://realhunt.co/deal/ch-raron-70k-61979) | [Raron, Valais](https://realhunt.co/homes/switzerland/valais/raron) | €74,900 | 48 m² | €1,560/m² | 1 | 81 | 4 Oct 2026
+[Year-round wooden chalet with garden and pool access near Lake Zurich](https://realhunt.co/deal/ch-gommiswald-75k-93656) | Gommiswald, St. Gallen | €80,700 | 50 m² | €1,614/m² | 2 | 83 | 4 Oct 2026
 
-### The 3 homes in numbers
+### The 4 homes in numbers
 
-- Airports: the median distance is 23 km. The closest home is [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k), 21 km from Antalya International Airport. Nearest airports: Antalya International Airport (2), Gazipaşa-Alanya Airport (1).
-- Size: half of them have 210 m² or more. The largest has 250 m²: [Furnished villa with private pool and garden in Alanya, Antalya](https://realhunt.co/deal/tr-alanya-furnished-villa-private-pool-garden-162k).
-- Bedrooms: 1 with 2 bedrooms, 1 with 3, 1 with 4 or more.
-- Type: 3 houses.
-- Setting: 2 by the sea.
-- Extras named in the listings: 2 with a garden, 3 with a terrace, 2 with a garage, 3 with a pool.
-- Scores: 89 to 90 out of 98. The best rated: [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k).
-- Newest, added 29 November 2026: [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k). 3 of these homes were added in the last 30 days.
+- Size: half of them have 48 m² or more. The largest has 50 m²: [Year-round wooden chalet with garden and pool access near Lake Zurich](https://realhunt.co/deal/ch-gommiswald-75k-93656).
+- Bedrooms: 3 with 1 bedroom, 1 with 2.
+- Type: 4 houses.
+- Setting: 4 in villages.
+- Where: Valais (2), Neuchâtel (1), St. Gallen (1).
+- Extras named in the listings: 3 with a garden, 1 with a terrace, 3 with a garage, 3 with a pool, 1 with a fireplace.
+- Scores: 81 to 85 out of 98. The best rated: [Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005).
+- Newest, added 4 October 2026: [Renovated chalet with garden in a green campsite in the Neuchâtel hills](https://realhunt.co/deal/ch-lignieres-65k-24005).
+
+### Buying costs and rules for foreigners in Switzerland
+
+Can foreigners buy? Under the Lex Koller law, EU/EFTA citizens living in Switzerland and holders of a C permit buy like Swiss citizens, and non-EU holders of a B permit can buy a home they live in. People living abroad need a cantonal permit and can usually only buy one holiday home in a tourist area, within national quotas; a proposed tightening was under consultation in 2026.
+
+Taxes and fees add about 1 to 5% to the price: Transfer tax (Handänderungssteuer, droits de mutation) 0% to about 3.3% depending on the canton; notary about 0.1-0.5%; land register fee, a small fixed amount or percentage; optional lawyer 1-2%; the agent fee (2-3%) is paid by the seller. On the median home on this page (€74,900) that is €749 to €3,745, so €75,649 to €78,645 in all.
+
+[Buying-cost calculator for a home in Switzerland](https://realhunt.co/buying-costs/switzerland) [All costs and taxes](https://realhunt.co/costs/switzerland) [How to buy, step by step](https://realhunt.co/guide/switzerland) [Rules by nationality](https://realhunt.co/can-i-buy) [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- As a group these homes score lowest on price (19/100 on average) and highest on distance to an airport (98/100).
+- As a group these homes score lowest on space (8/100 on average) and highest on distance to an airport (81/100).
 
 ### Questions buyers ask
 
-#### How much does a house within 30 km of an airport in Turkey cost?
+#### How much does a cabin or cottage in Switzerland cost?
 
-Asking prices run from €160,000 to €185,000 across 3 homes. The median is €161,533, or €821/m².
+Asking prices run from €52,800 to €80,700 across 4 homes. The median is €74,900, or €1,614/m².
 
-#### What is the cheapest house within 30 km of an airport in Turkey?
+#### What is the cheapest cabin or cottage in Switzerland?
 
-Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya in Kadriye, listed at €160,000, 195 m², 4 bedrooms. Its RealHunt score is 90.
+Holiday cottage with winter garden by a bathing lake in Salgesch in Salgesch, listed at €52,800, 40 m², 1 bedroom. Its RealHunt score is 85.
 
-#### How big are the houses within 30 km of an airport in Turkey?
+#### Where are the cabins and cottages in Switzerland?
 
-The median is 210 m², and 2 bedrooms is the most common layout. The largest has 250 m², in Alanya.
+Mostly in Valais (2), Neuchâtel (1), St. Gallen (1).
 
-### More searches in Turkey
+#### How big are the cabins and cottages in Switzerland?
 
-By budget [Under €200,000 4](https://realhunt.co/homes/turkey/under-200000)
+The median is 48 m², and 1 bedroom is the most common layout. The largest has 50 m², in Gommiswald.
 
-By setting [By the sea 3](https://realhunt.co/homes/turkey/by-the-sea)
+### More searches in Switzerland
 
-By feature [With a garden 3](https://realhunt.co/cheap-houses/with-garden-in-turkey) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-turkey)
+By budget [Under €60,000 5](https://realhunt.co/homes/switzerland/under-60000) [Under €80,000 7](https://realhunt.co/homes/switzerland/under-80000) [Under €100,000 10](https://realhunt.co/homes/switzerland/under-100000)
 
-Near an airport in other countries [Denmark 112](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [United States 87](https://realhunt.co/cheap-houses/near-an-airport-in-united-states) [Spain 46](https://realhunt.co/cheap-houses/near-an-airport-in-spain) [France 36](https://realhunt.co/cheap-houses/near-an-airport-in-france) [Greece 30](https://realhunt.co/cheap-houses/near-an-airport-in-greece) [Italy 26](https://realhunt.co/cheap-houses/near-an-airport-in-italy) [Japan 10](https://realhunt.co/cheap-houses/near-an-airport-in-japan) [Poland 8](https://realhunt.co/cheap-houses/near-an-airport-in-poland) [Romania 6](https://realhunt.co/cheap-houses/near-an-airport-in-romania) [Sweden 5](https://realhunt.co/cheap-houses/near-an-airport-in-sweden)
+By bedrooms [1 bedroom 7](https://realhunt.co/homes/switzerland/1-bedroom)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
+By region [Valais 7](https://realhunt.co/homes/switzerland/valais)
 
-These listings come from green-acres.fr (3). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-switzerland) [With a fireplace 3](https://realhunt.co/cheap-houses/with-fireplace-in-switzerland) [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-switzerland)
 
-[Email me new homes in Turkey](https://realhunt.co/alerts?country=Turkey)[Filter and sort these homes](https://realhunt.co/?country=Turkey#filters)[All 4 homes in Turkey](https://realhunt.co/homes/turkey)[See these homes on the map](https://realhunt.co/map?country=Turkey)
+By feature and budget [With a pool under €100,000 4](https://realhunt.co/cheap-houses/with-pool-under-100000-in-switzerland)
+
+Cabins and cottages in other countries [France 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [Sweden 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [United States 8](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [Japan 6](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [Denmark 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [Italy 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [Greece 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-greece) [Spain 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain) [Uruguay 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-uruguay)
+
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 1 of these 4 homes were checked against the original listing in the last 30 days.
+
+These listings come from immoscout24.ch (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+
+[Email me new homes in Switzerland](https://realhunt.co/alerts?country=Switzerland)[Filter and sort these homes](https://realhunt.co/?country=Switzerland#filters)[All 10 homes in Switzerland](https://realhunt.co/homes/switzerland)[See these homes on the map](https://realhunt.co/map?country=Switzerland)
 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method)
 

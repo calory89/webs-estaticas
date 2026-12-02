@@ -35,6 +35,9 @@ Median size
 Top score
 93
 
+Buying costs
+1.5–4%
+
 Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
@@ -94,6 +97,23 @@ Kauliranta | 1 | €59,000
 Keminmaa | 1 | €128,000
 Pirkanmaa | 1 | €134,000
 
+### Buying costs and rules for foreigners in Finland
+
+Buying costs
+1.5–4%
+
+Can foreigners buy? Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA.
+
+Taxes and fees add about 1.5 to 4% to the price: Transfer tax (varainsiirtovero) paid by the buyer: 1.5% of the debt-free price for a flat in a housing company, or 3% for real estate (a house with its own land); a title registration fee for real estate; the Ministry of Defence permit fee for buyers who need one; legal help is optional, and the seller normally pays the agent. On the median home on this page (€59,000) that is €885 to €2,360, so €59,885 to €61,360 in all.
+
+At the same percentages: on €40,000, €600 to €1,600; on €80,000, €1,200 to €3,200; on €150,000, €2,250 to €6,000.
+
+Yearly property tax: Real estate tax (kiinteistövero) set every year by the municipality: in 2026, 0.41% to 1.00% of the taxable value for buildings used as a permanent home, 0.93% to 2.00% for other residential buildings such as holiday homes, and 1.30% to 2.00% for the land.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on space (61/100 on average) and highest on price per m² (89/100).
@@ -107,6 +127,14 @@ Asking prices run from €44,900 to €134,000 across 9 homes. The median is €
 #### What is the cheapest house for sale in Finland?
 
 Renovated 2-bedroom house with garden in Valkeakoski in Valkeakoski, listed at €44,900, 80 m², 2 bedrooms. Its RealHunt score is 90.
+
+#### Can foreigners buy a house in Finland?
+
+Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA.
+
+#### What are the buying costs in Finland?
+
+About 1.5 to 4% on top of the price: Transfer tax (varainsiirtovero) paid by the buyer: 1.5% of the debt-free price for a flat in a housing company, or 3% for real estate (a house with its own land); a title registration fee for real estate; the Ministry of Defence permit fee for buyers who need one; legal help is optional, and the seller normally pays the agent. On the median home on this page (€59,000) that is €885 to €2,360. General information, not tax advice.
 
 ### More searches in Finland
 

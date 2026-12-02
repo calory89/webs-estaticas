@@ -35,6 +35,9 @@ Tamaño mediano
 Mejor nota
 93
 
+Gastos de compra
+1.5–4%
+
 Datos del 2 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
@@ -94,6 +97,23 @@ Kauliranta | 1 | 59.000 €
 Keminmaa | 1 | 128.000 €
 Pirkanmaa | 1 | 134.000 €
 
+### Gastos de compra y normas para extranjeros en Finlandia
+
+Gastos de compra
+1.5–4%
+
+¿Pueden comprar los extranjeros? Sí, pero algunos compradores necesitan un permiso. Los ciudadanos de la UE y del EEE compran como los finlandeses. Quien viene de fuera de la UE y del EEE suele necesitar un permiso del Ministerio de Defensa para comprar un inmueble (una casa con su propio terreno), y el ministerio ha denegado algunos por motivos de seguridad; no hace falta permiso para un piso en una sociedad de vivienda (acciones de vivienda) ni si compras junto con tu cónyuge de la UE o del EEE.
+
+Los impuestos y gastos añaden alrededor de un 1,5 a 4 % al precio: Impuesto de transmisión (varainsiirtovero) a cargo del comprador: el 1,5% del precio libre de deudas para un piso en una sociedad de vivienda, o el 3% para un inmueble (una casa con su propio terreno); una tasa de inscripción del título para los inmuebles; la tasa del permiso del Ministerio de Defensa para quien lo necesite; la ayuda legal es opcional, y la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (59.000 €) son de 885 € a 2.360 €, es decir, de 59.885 € a 61.360 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 600 € a 1.600 €; sobre 80.000 €, de 1.200 € a 3.200 €; sobre 150.000 €, de 2.250 € a 6.000 €.
+
+Impuesto anual sobre la propiedad: Impuesto sobre bienes inmuebles (kiinteistövero) que fija cada año el municipio: en 2026, del 0,41% al 1,00% del valor fiscal para edificios de vivienda habitual, del 0,93% al 2,00% para otras viviendas como las de vacaciones, y del 1,30% al 2,00% para el terreno.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - En conjunto, estas viviendas puntúan más bajo en espacio (61/100 de media) y más alto en precio por m² (89/100).
@@ -107,6 +127,14 @@ Los precios de venta van de 44.900 € a 134.000 € entre 9 viviendas. La med
 #### ¿Cuál es la casa más barata en venta en Finlandia?
 
 Casa renovada de 2 dormitorios con jardín en Valkeakoski, en Valkeakoski, anunciada por 44.900 €, con 80 m² y 2 dormitorios. Su nota en RealHunt es 90.
+
+#### ¿Pueden los extranjeros comprar una casa en Finlandia?
+
+Sí, pero algunos compradores necesitan un permiso. Los ciudadanos de la UE y del EEE compran como los finlandeses. Quien viene de fuera de la UE y del EEE suele necesitar un permiso del Ministerio de Defensa para comprar un inmueble (una casa con su propio terreno), y el ministerio ha denegado algunos por motivos de seguridad; no hace falta permiso para un piso en una sociedad de vivienda (acciones de vivienda) ni si compras junto con tu cónyuge de la UE o del EEE.
+
+#### ¿Cuáles son los gastos de compra en Finlandia?
+
+Alrededor de un 1,5 a 4 % además del precio: Impuesto de transmisión (varainsiirtovero) a cargo del comprador: el 1,5% del precio libre de deudas para un piso en una sociedad de vivienda, o el 3% para un inmueble (una casa con su propio terreno); una tasa de inscripción del título para los inmuebles; la tasa del permiso del Ministerio de Defensa para quien lo necesite; la ayuda legal es opcional, y la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (59.000 €) son de 885 € a 2.360 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Finlandia
 

@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 2 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. With 7 homes this is a small sample, so the median for Romania is a rough guide.
+On 2 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 7 homes this is a small sample, so the median for Romania is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 2 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -15,7 +15,24 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 | Median size | 165 m² |
 | Cheapest and most expensive | €48,000 · €164,900 |
 | Median RealHunt score (70 to 98) | 93 |
+| Taxes and fees to buy | 1–3% of the price (as of 2026) |
+| Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
+| Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before. |
 | Date of these figures | 2 December 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://multilaw.com/Multilaw/Multilaw/RealEstate/Real_Estate_Guide_Romania.aspx
+- https://www.globalpropertyguide.com/europe/romania/taxes-and-costs
+- https://www.expatfocus.com/romania/guide/romania-buying-property
+- https://www.pwc.ro/en/publications/Brochure-RealEstate-2024.pdf
+- https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
+- https://www.jarniascyril.com/?p=22124
 
 ## The 7 homes, best score first
 

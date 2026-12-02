@@ -35,6 +35,9 @@ Median size
 Top score
 94
 
+Buying costs
+1–3%
+
 Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
@@ -84,6 +87,23 @@ Mureș County | 1 | €73,500
 [Timiș](https://realhunt.co/homes/romania/timis) | 3 | €95,000
 Giurgiu | 1 | €137,000
 
+### Buying costs and rules for foreigners in Romania
+
+Buying costs
+1–3%
+
+Can foreigners buy? Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company.
+
+Taxes and fees add about 1 to 3% to the price: Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller. On the median home on this page (€89,000) that is €890 to €2,670, so €89,890 to €91,670 in all.
+
+At the same percentages: on €40,000, €400 to €1,200; on €80,000, €800 to €2,400; on €150,000, €1,500 to €4,500.
+
+Yearly property tax: Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on price (63/100 on average) and highest on distance to an airport (94/100).
@@ -97,6 +117,14 @@ Asking prices run from €48,000 to €164,900 across 7 homes. The median is €
 #### What is the cheapest house for sale in Romania?
 
 Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare County in Căpleni, listed at €48,000, 112 m², 2 bedrooms. Its RealHunt score is 94.
+
+#### Can foreigners buy a house in Romania?
+
+Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company.
+
+#### What are the buying costs in Romania?
+
+About 1 to 3% on top of the price: Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller. On the median home on this page (€89,000) that is €890 to €2,670. General information, not tax advice.
 
 ### More searches in Romania
 

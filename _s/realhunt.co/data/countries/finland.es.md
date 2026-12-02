@@ -1,6 +1,6 @@
 # Casas baratas en Finlandia: datos clave y todas las casas de RealHunt
 
-A 2 de diciembre de 2026, RealHunt publica 9 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 9 casas es de 59.000 € (516 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 44.900 € y la más cara, 134.000 €. Con 9 casas la muestra es pequeña, así que la mediana de Finlandia es solo orientativa.
+A 2 de diciembre de 2026, RealHunt publica 9 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 9 casas es de 59.000 € (516 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 44.900 € y la más cara, 134.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Finlandia (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de Finlandia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 2 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.es.pdf
@@ -15,7 +15,25 @@ También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https:
 | Superficie mediana | 120 m² |
 | La más barata y la más cara | 44.900 € · 134.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
+| Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
+| ¿Puede comprar un extranjero? | Sí, pero algunos compradores necesitan un permiso. Los ciudadanos de la UE y del EEE compran como los finlandeses. Quien viene de fuera de la UE y del EEE suele necesitar un permiso del Ministerio de Defensa para comprar un inmueble (una casa con su propio terreno), y el ministerio ha denegado algunos por motivos de seguridad; no hace falta permiso para un piso en una sociedad de vivienda (acciones de vivienda) ni si compras junto con tu cónyuge de la UE o del EEE. |
+| Impuesto anual sobre la vivienda | Impuesto sobre bienes inmuebles (kiinteistövero) que fija cada año el municipio: en 2026, del 0,41% al 1,00% del valor fiscal para edificios de vivienda habitual, del 0,93% al 2,00% para otras viviendas como las de vacaciones, y del 1,30% al 2,00% para el terreno. |
 | Fecha de estas cifras | 2 de diciembre de 2026 |
+
+## Gastos e impuestos
+
+- De qué se componen los gastos de compra: Impuesto de transmisión (varainsiirtovero) a cargo del comprador: el 1,5% del precio libre de deudas para un piso en una sociedad de vivienda, o el 3% para un inmueble (una casa con su propio terreno); una tasa de inscripción del título para los inmuebles; la tasa del permiso del Ministerio de Defensa para quien lo necesite; la ayuda legal es opcional, y la comisión del agente suele pagarla el vendedor.
+- Impuesto sobre los alquileres: El alquiler tributa como renta del capital: el 30% hasta 30.000 € al año y el 34% por encima, después de los gastos deducibles.
+
+Información general, no asesoramiento jurídico ni fiscal.
+
+Fuentes:
+- https://www.infofinland.fi/housing/buying-a-home
+- https://vero.fi/en/individuals/property/transfer-tax/buying_real_propert/
+- https://vero.fi/en/individuals/property/real-estate-tax/value-of-real-estate-and-real-estate-tax-rates/
+- https://www.globalpropertyguide.com/europe/finland/taxes-and-costs
+- https://www.globalpropertyguide.com/europe/finland/buying-guide
+- https://valtioneuvosto.fi/en/-/236553176/six-negative-decisions-on-real-estate-transactions-1
 
 ## Las 9 casas, de mejor a peor nota
 

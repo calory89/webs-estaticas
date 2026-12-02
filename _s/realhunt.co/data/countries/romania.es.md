@@ -1,6 +1,6 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 2 de diciembre de 2026, RealHunt publica 7 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 7 casas es de 89.000 € (539 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 164.900 €. Con 7 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
+A 2 de diciembre de 2026, RealHunt publica 7 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 7 casas es de 89.000 € (539 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 2 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
@@ -15,7 +15,24 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 | Superficie mediana | 165 m² |
 | La más barata y la más cara | 48.000 € · 164.900 € |
 | Nota RealHunt mediana (de 70 a 98) | 93 |
+| Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
+| ¿Puede comprar un extranjero? | Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana. |
+| Impuesto anual sobre la vivienda | Impuesto sobre edificios que fija el ayuntamiento, del 0,08% al 0,2% del valor fiscal para una vivienda, más un impuesto aparte sobre el terreno; desde 2026 el valor fiscal sale de una tabla nacional (Ley 239/2025), que da a la mayoría de las viviendas un valor fiscal más alto que antes. |
 | Fecha de estas cifras | 2 de diciembre de 2026 |
+
+## Gastos e impuestos
+
+- De qué se componen los gastos de compra: Honorarios del notario según una escala nacional, de un 0,44% a un 2,2% del precio (el notario es obligatorio); inscripción en el registro de la propiedad (Cartea Funciară) de un 0,15% para particulares; el comprador no paga impuesto de transmisión (el vendedor paga impuesto por la venta); la ayuda legal, de un 1%, es opcional, y al agente suele pagarle el vendedor.
+
+Información general, no asesoramiento jurídico ni fiscal.
+
+Fuentes:
+- https://multilaw.com/Multilaw/Multilaw/RealEstate/Real_Estate_Guide_Romania.aspx
+- https://www.globalpropertyguide.com/europe/romania/taxes-and-costs
+- https://www.expatfocus.com/romania/guide/romania-buying-property
+- https://www.pwc.ro/en/publications/Brochure-RealEstate-2024.pdf
+- https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
+- https://www.jarniascyril.com/?p=22124
 
 ## Las 7 casas, de mejor a peor nota
 

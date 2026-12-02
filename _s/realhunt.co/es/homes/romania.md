@@ -35,6 +35,9 @@ Tamaño mediano
 Mejor nota
 94
 
+Gastos de compra
+1–3%
+
 Datos del 2 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
@@ -84,6 +87,23 @@ Mureș County | 1 | 73.500 €
 [Timiș](https://realhunt.co/es/homes/romania/timis) | 3 | 95.000 €
 Giurgiu | 1 | 137.000 €
 
+### Gastos de compra y normas para extranjeros en Rumanía
+
+Gastos de compra
+1–3%
+
+¿Pueden comprar los extranjeros? Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana.
+
+Los impuestos y gastos añaden alrededor de un 1 a 3 % al precio: Honorarios del notario según una escala nacional, de un 0,44% a un 2,2% del precio (el notario es obligatorio); inscripción en el registro de la propiedad (Cartea Funciară) de un 0,15% para particulares; el comprador no paga impuesto de transmisión (el vendedor paga impuesto por la venta); la ayuda legal, de un 1%, es opcional, y al agente suele pagarle el vendedor. En la vivienda mediana de esta página (89.000 €) son de 890 € a 2.670 €, es decir, de 89.890 € a 91.670 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 400 € a 1.200 €; sobre 80.000 €, de 800 € a 2.400 €; sobre 150.000 €, de 1.500 € a 4.500 €.
+
+Impuesto anual sobre la propiedad: Impuesto sobre edificios que fija el ayuntamiento, del 0,08% al 0,2% del valor fiscal para una vivienda, más un impuesto aparte sobre el terreno; desde 2026 el valor fiscal sale de una tabla nacional (Ley 239/2025), que da a la mayoría de las viviendas un valor fiscal más alto que antes.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - En conjunto, estas viviendas puntúan más bajo en precio (63/100 de media) y más alto en cercanía a un aeropuerto (94/100).
@@ -97,6 +117,14 @@ Los precios de venta van de 48.000 € a 164.900 € entre 7 viviendas. La med
 #### ¿Cuál es la casa más barata en venta en Rumanía?
 
 Casa renovada de 2 dormitorios con terraza y anexo en Căpleni, condado de Satu Mare, en Căpleni, anunciada por 48.000 €, con 112 m² y 2 dormitorios. Su nota en RealHunt es 94.
+
+#### ¿Pueden los extranjeros comprar una casa en Rumanía?
+
+Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana.
+
+#### ¿Cuáles son los gastos de compra en Rumanía?
+
+Alrededor de un 1 a 3 % además del precio: Honorarios del notario según una escala nacional, de un 0,44% a un 2,2% del precio (el notario es obligatorio); inscripción en el registro de la propiedad (Cartea Funciară) de un 0,15% para particulares; el comprador no paga impuesto de transmisión (el vendedor paga impuesto por la venta); la ayuda legal, de un 1%, es opcional, y al agente suele pagarle el vendedor. En la vivienda mediana de esta página (89.000 €) son de 890 € a 2.670 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Rumanía
 
