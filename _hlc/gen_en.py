@@ -19,6 +19,10 @@ from en_names import NAMES  # noqa: E402
 import en_names  # noqa: E402
 import money as MONEY  # noqa: E402
 import money_ideas as MIDEAS  # noqa: E402  monetización r2
+try:
+    import money_r6  # noqa: E402,F401  monetización r6: suma sus WRAP/ADD a money_r3, que money.guide aplica al regenerar
+except ImportError:
+    pass
 COUNTRIES = {'ES': 'Spain', 'PT': 'Portugal', 'GB': 'United Kingdom', 'IE': 'Ireland', 'FR': 'France', 'IT': 'Italy', 'DE': 'Germany', 'NL': 'Netherlands', 'BE': 'Belgium', 'CH': 'Switzerland',
              'AT': 'Austria', 'DK': 'Denmark', 'SE': 'Sweden', 'NO': 'Norway', 'FI': 'Finland', 'PL': 'Poland', 'CZ': 'Czechia', 'HU': 'Hungary', 'GR': 'Greece', 'RO': 'Romania', 'BG': 'Bulgaria',
              'HR': 'Croatia', 'RS': 'Serbia', 'TR': 'Turkey', 'IS': 'Iceland', 'MT': 'Malta', 'CY': 'Cyprus', 'EE': 'Estonia', 'LV': 'Latvia', 'LT': 'Lithuania', 'US': 'United States',
@@ -381,6 +385,7 @@ def main():
 <div class="sec-h"><div><div class="kicker">{flag(cc)} Departures from {e(cn)}</div><h1 class="x-h1">Flight deals from {e(cn)}</h1><p>{e(intro_)}</p></div></div>
 <div class="dc-grid">{''.join(card(x) for x in sub)}</div>
 {f'<p style="margin-top:16px"><a class="hlc-btn o" href="/en/flights/from/{ck}/">Cheapest flights from {e(cn)}: every destination and fare</a></p>' if os.path.isfile(f'en/flights/from/{ck}/index.html') else ''}
+{MIDEAS.block(sub, 'en', 'from')}
 </div></main>{FOOTER}</body></html>'''
         write(f'en/deals/from/{ck}', pg)
         city_links.append((ck, cn, len(sub)))

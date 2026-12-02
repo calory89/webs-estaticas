@@ -16,6 +16,10 @@ import en_names
 import bk as BK
 import money as MONEY
 import money_ideas as MIDEAS  # monetización r2: hoteles con las fechas del chollo en listados e ideas
+try:
+    import money_r6  # noqa: E402,F401  monetización r6: suma sus WRAP/ADD a money_r3, que money.guide aplica al regenerar
+except ImportError:
+    pass
 API = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/hlc-deals?action=feed'
 SITE = 'https://www.happylowcost.com'
 UA = {'User-Agent': 'HappyLowCost/1.0 (carlos@equinoxinvestmentgroup.com)'}
@@ -2040,7 +2044,8 @@ def main():
         intro = (f"{len(sub)} chollos de vuelos desde {pais} verificados hoy" + (f", desde {cheapest} €" if cheapest else "") + (f": {tops[:160]}." if tops else ".") +
                  " Comprobamos cada precio antes de publicarlo y mostramos cuándo.") if sub else f"Ahora mismo no hay chollos con salida desde {pais}. Vuelve pronto o crea una alerta gratis y te avisamos."
         list_page(f'chollos/desde/{k}', f'Chollos de vuelos desde {pais} hoy · Happy Low Cost', f'Chollos de vuelos desde {pais}', f'{flag(cc)} Salidas desde {pais}', intro, sub,
-                  f'{SITE}/chollos/desde/{k}/', [('Inicio', '/'), ('Chollos', '/chollos/'), (f'Desde {pais}', None)], extra_links=hub, noindex=not sub)
+                  f'{SITE}/chollos/desde/{k}/', [('Inicio', '/'), ('Chollos', '/chollos/'), (f'Desde {pais}', None)], extra_links=hub, noindex=not sub,
+                  seo_html=MIDEAS.block(sub, 'es', 'desde'))  # monetización r6: hoteles con las fechas de los chollos
         gen.add('desde/' + k)
     # ---------- landings por continente ----------
     for cs, (cname_k, cname, cemoji) in CONT_BY_SLUG.items():
@@ -2072,7 +2077,8 @@ def main():
         list_page(f'chollos/desde/{pk}/{ck}', f'Vuelos baratos desde {city}: chollos de hoy · Happy Low Cost', f'Chollos de vuelos desde {city}', f'{flag(cc)} Salidas desde {city}', intro, sub,
                   f'{SITE}/chollos/desde/{pk}/{ck}/', [('Inicio', '/'), ('Chollos', '/chollos/'), (f'Desde {pais}', f'/chollos/desde/{pk}/'), (city, None)], extra_links=hub, noindex=not sub,
                   # ronda 9: "cheapest flights" en chollos desde Santiago de Chile (pos. 4,6): enlace a la página de todas las rutas desde la ciudad
-                  seo_html=(f'<section class="sec" style="padding-top:6px"><p><a class="hlc-btn o" href="/vuelos/desde/{ck}/">Vuelos más baratos desde {e(city)}: todos los destinos y precios</a></p></section>' if os.path.isfile(f'vuelos/desde/{ck}/index.html') else ''))
+                  # monetización r6 (2-dic-2026): "Dónde dormir con estos chollos" (Booking con las fechas de los 3 más baratos)
+                  seo_html=MIDEAS.block(sub, 'es', 'desde') + (f'<section class="sec" style="padding-top:6px"><p><a class="hlc-btn o" href="/vuelos/desde/{ck}/">Vuelos más baratos desde {e(city)}: todos los destinos y precios</a></p></section>' if os.path.isfile(f'vuelos/desde/{ck}/index.html') else ''))
         gen.add(f'desde/{pk}/{ck}')
 
     # ---------- ideas: temporadas, puentes y presupuestos (se actualizan solas) ----------
