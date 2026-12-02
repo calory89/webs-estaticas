@@ -563,6 +563,14 @@
   ]
  },
  {
+  "a": "amiba-bukit-bintang-amiba",
+  "b": "amiba-bukit-bintang-kuala-lumpur",
+  "market": "Kuala Lumpur",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "baccarat-residences-miami-related-group",
   "b": "619-brickell-by-nobu",
   "market": "Miami",
@@ -587,6 +595,14 @@
   ]
  },
  {
+  "a": "westin-residences-penang-macrovest",
+  "b": "westin-residences-penang-daerah-timor-laut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "nezihpark-bahcekent-aydur-insaat",
   "b": "bahcekent-tim",
   "market": "Istanbul",
@@ -606,6 +622,14 @@
   "a": "windsor-house-ellington-dubai-south",
   "b": "windsor-house-ii",
   "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "armani-hallson-klcc-armani-group",
+  "b": "residensi-armani-hallson-klcc-kuala-lumpur",
+  "market": "Kuala Lumpur",
   "why": [
    "similar name"
   ]
@@ -1251,6 +1275,30 @@
   ]
  },
  {
+  "a": "residensi-anggun-m-minori",
+  "b": "residensi-anggun-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sunway-cochrane-sunway-cochrane-residences",
+  "b": "residensi-sunway-cochrane-kuala-lumpur",
+  "market": "Kuala Lumpur",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sunway-wellesley",
+  "b": "taman-sunway-wellesley-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "affinity-broadbeach",
   "b": "maison-broadbeach",
   "market": "Gold Coast",
@@ -1430,6 +1478,14 @@
   "a": "time-square-7",
   "b": "time-square-gatsby-9",
   "market": "Cambodia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "jesselton-courtyard",
+  "b": "jesselton-courtyard-at-jesselton-selatan-daerah-timor-laut",
+  "market": "Malaysia",
   "why": [
    "similar name"
   ]
@@ -1623,6 +1679,14 @@
   "a": "time-square-10",
   "b": "time-square-gatsby-9",
   "market": "Cambodia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "park-green-pavilion-bukit-jalil",
+  "b": "pavilion-bukit-jalil-kuala-lumpur",
+  "market": "Kuala Lumpur",
   "why": [
    "similar name"
   ]
@@ -3652,6 +3716,22 @@
   ]
  },
  {
+  "a": "sanubari-bandar-dato-onn",
+  "b": "bandar-dato-onn-perjiranan-13-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sanubari-bandar-dato-onn",
+  "b": "bandar-dato-onn-perjiranan-8-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "yas-riva",
   "b": "yas-riva-reserve-aldar",
   "market": "Abu Dhabi",
@@ -4439,6 +4519,22 @@
   ]
  },
  {
+  "a": "residensi-bayu-kuarza",
+  "b": "residensi-bayu-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-bayu-kuarza",
+  "b": "residensi-bayu-3-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "residensi-lestari-1",
   "b": "residensi-lestari-2",
   "market": "Malaysia",
@@ -4511,6 +4607,14 @@
   ]
  },
  {
+  "a": "adiwarna-2",
+  "b": "adiwarna-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "residensi-warisan-salak-selatan",
   "b": "residensi-kirana-salak-selatan",
   "market": "Kuala Lumpur",
@@ -4519,8 +4623,56 @@
   ]
  },
  {
+  "a": "residensi-armani-putra",
+  "b": "residensi-armani",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "residensi-bestari",
   "b": "residensi-bestari-ria",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-armani-setia-alam-2",
+  "b": "residensi-armani-setia-alam-1-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-armani-setia-alam-2",
+  "b": "residensi-alam-armani-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-bayu-2",
+  "b": "residensi-bayu-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-bayu-2",
+  "b": "residensi-bayu-3-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-daya",
+  "b": "residensi-daya-1-johor-bahru",
   "market": "Malaysia",
   "why": [
    "similar name"
@@ -4559,6 +4711,14 @@
   ]
  },
  {
+  "a": "residensi-platinum-melati",
+  "b": "residensi-platinum-kuala-lumpur",
+  "market": "Kuala Lumpur",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "kyliez-suites-kl-city-centre",
   "b": "hugoz-suites-kl-city-centre",
   "market": "Kuala Lumpur",
@@ -4581,6 +4741,14 @@
   "market": "Kuala Lumpur",
   "why": [
    "113 m apart"
+  ]
+ },
+ {
+  "a": "residensi-mh-platinum-3",
+  "b": "residensi-platinum-kuala-lumpur",
+  "market": "Kuala Lumpur",
+  "why": [
+   "similar name"
   ]
  },
  {
@@ -4634,6 +4802,14 @@
  {
   "a": "residensi-permata-biru",
   "b": "residensi-permata",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-mutiara-selatan",
+  "b": "residensi-mutiara-johor-bahru",
   "market": "Malaysia",
   "why": [
    "similar name"
@@ -4789,6 +4965,14 @@
   ]
  },
  {
+  "a": "residensi-senibong-mutiara",
+  "b": "residensi-mutiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "laman-sunway-6",
   "b": "laman-sunway-1",
   "market": "Malaysia",
@@ -4805,6 +4989,14 @@
   ]
  },
  {
+  "a": "residensi-mutiara-austin",
+  "b": "residensi-mutiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "keeperz-suites",
   "b": "the-lighthauz",
   "market": "Malaysia",
@@ -4813,11 +5005,115 @@
   ]
  },
  {
+  "a": "taman-alma-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-alma-permai",
+  "b": "taman-alma-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "the-cube-daerah-timor-laut",
+  "b": "cube-16-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "foreshore-apartment",
   "b": "foreshore-residence",
   "market": "Malaysia",
   "why": [
    "46 m apart"
+  ]
+ },
+ {
+  "a": "taman-paya-rumput-gemilang",
+  "b": "taman-paya-rumput-mutiara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-paya-rumput-gemilang",
+  "b": "taman-paya-rumput-berlian-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "trifolia-2",
+  "b": "trifolia-port-dickson",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merlimau-mutiara",
+  "b": "taman-mutiara-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merlimau-mutiara",
+  "b": "taman-mutiara-ii-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merlimau-mutiara",
+  "b": "taman-merlimau-pasir-mutiara-jasin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-ringlet-jaya",
+  "b": "perumahan-makmur-pandan-10-jaya-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-ringlet-jaya",
+  "b": "perumahan-makmur-jengka-jaya-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-ringlet-jaya",
+  "b": "perumahan-makmur-tempoyang-jaya-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-ringlet-jaya",
+  "b": "perumahan-makmur-suria-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
   ]
  },
  {
@@ -4837,6 +5133,14 @@
   ]
  },
  {
+  "a": "residensi-impiana",
+  "b": "impiana-residensi-klebang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "residensi-suria-idaman",
   "b": "residensi-suria",
   "market": "Malaysia",
@@ -4850,6 +5154,14 @@
   "market": "Malaysia",
   "why": [
    "145 m apart"
+  ]
+ },
+ {
+  "a": "residensi-alam-impian",
+  "b": "alam-impian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
   ]
  },
  {
@@ -4877,6 +5189,22 @@
   ]
  },
  {
+  "a": "residensi-saujana",
+  "b": "residensi-rimbun-saujana-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-saujana",
+  "b": "residensi-puncak-saujana-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "pangsapuri-pulai-duta-6",
   "b": "pangsapuri-pulai-duta-2",
   "market": "Malaysia",
@@ -4887,6 +5215,30 @@
  {
   "a": "pangsapuri-pulai-duta-6",
   "b": "pangsapuri-pulai-duta-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rmmj-p18-taman-desa-tebrau",
+  "b": "taman-desa-tebrau-4a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rmmj-p18-taman-desa-tebrau",
+  "b": "taman-desa-tebrau-8e-2-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rmmj-p18-taman-desa-tebrau",
+  "b": "taman-desa-tebrau-8e-1-johor-bahru",
   "market": "Malaysia",
   "why": [
    "similar name"
@@ -4909,6 +5261,14 @@
   ]
  },
  {
+  "a": "residensi-alam-permai",
+  "b": "permai-residensi-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "skim-perumahan-mampu-milik-bestari-perdana-2",
   "b": "skim-perumahan-mampu-milik-taman-bestari-perdana-2",
   "market": "Malaysia",
@@ -4919,6 +5279,14 @@
  {
   "a": "pangsapuri-pulai-duta-2",
   "b": "pangsapuri-pulai-duta-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-idaman-nova",
+  "b": "residensi-nova-hulu-langat",
   "market": "Malaysia",
   "why": [
    "similar name"
@@ -4950,11 +5318,115 @@
   ]
  },
  {
+  "a": "taman-sutera-kasih",
+  "b": "taman-sutera-kuala-krai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-naluri-damai",
+  "b": "residensi-damai-gombak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-harmoni-indah",
+  "b": "residensi-harmoni-i-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-harmoni-indah",
+  "b": "harmoni-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-mesra",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-mesra",
+  "b": "taman-mesra-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-vista",
+  "b": "taman-harmoni-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-vista",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "harbour-view-residence",
   "b": "pangsapuri-suria",
   "market": "Malaysia",
   "why": [
    "74 m apart"
+  ]
+ },
+ {
+  "a": "taman-alai-perdana",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gapam-perdana",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nuri-lestari",
+  "b": "taman-lestari-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nuri-lestari",
+  "b": "taman-nuri-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-15",
+  "b": "v-residensi-3-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
   ]
  },
  {
@@ -4983,12 +5455,36 @@
   ]
  },
  {
+  "a": "residensi-armani-cameron",
+  "b": "residensi-armani",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "residensi-aurora-2-residensi-dwitara",
   "b": "residensi-dwitara",
   "market": "Malaysia",
   "why": [
    "similar name",
    "128 m apart"
+  ]
+ },
+ {
+  "a": "residensi-aurora-2-residensi-dwitara",
+  "b": "residensi-aurora",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sapphire-residence",
+  "b": "sapphire-9-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
   ]
  },
  {
@@ -5000,8 +5496,32 @@
   ]
  },
  {
+  "a": "residensi-flora-hijauan",
+  "b": "residensi-flora-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "serenia-amalia-6",
   "b": "serenia-amalia-5",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "serenia-amalia-6",
+  "b": "serenia-amalia-7-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-warisan-mewah",
+  "b": "taman-mewah-port-dickson",
   "market": "Malaysia",
   "why": [
    "similar name"
@@ -5013,6 +5533,30 @@
   "market": "Malaysia",
   "why": [
    "0 m apart"
+  ]
+ },
+ {
+  "a": "selayang-mutiara-residensi",
+  "b": "residensi-mutiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-tropika",
+  "b": "taman-tropika-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-tropika",
+  "b": "taman-setia-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
   ]
  },
  {
@@ -5032,11 +5576,147 @@
   ]
  },
  {
+  "a": "taman-jenderam-damai",
+  "b": "taman-damai-1-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jenderam-damai",
+  "b": "taman-damai-2-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jenderam-damai",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "residensi-kamelia",
   "b": "damansara-livista",
   "market": "Malaysia",
   "why": [
    "135 m apart"
+  ]
+ },
+ {
+  "a": "rumah-bandar-taman-bertam-heights",
+  "b": "taman-bertam-heights-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "pangsapuri-seri-anggerik",
+  "b": "pangsapuri-anggerik-kuala-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-tiara-vista",
+  "b": "vista-tiara-1-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-tiara-vista",
+  "b": "vista-tiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-cove-kota-syahbandar",
+  "b": "residensi-ametis-kota-syahbandar-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-cove-kota-syahbandar",
+  "b": "residensi-kota-syahbandar-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "serenia-amalia-5",
+  "b": "serenia-amalia-7-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-rimba-flora",
+  "b": "residensi-flora-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-renaisans-bukit-jalil",
+  "b": "residensi-mahkota-bukit-jalil-kuala-lumpur",
+  "market": "Kuala Lumpur",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tehel-indah",
+  "b": "taman-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tehel-indah",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tehel-indah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tuah-perdana",
+  "b": "taman-tuah-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tuah-perdana",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
   ]
  },
  {
@@ -8422,6 +9102,9494 @@
   "market": "Pune",
   "why": [
    "36 m apart"
+  ]
+ },
+ {
+  "a": "taman-sri-delima",
+  "b": "taman-delima",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bayu-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putera-harmoni-2-machang-kelantan",
+  "b": "taman-machang-harmoni-machang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "the-pine-pontian",
+  "b": "pine-62-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-damai-2-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-serai-damai-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-damai-mulia",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-tampoi-damai-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-ara-damai-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-ametis-damai-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-bintang-damai-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-berchang-damai-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-damai-lestari",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-suria-damai-rembau",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-cahaya-damai-daerah-barat-daya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-matang-damai-larut-matang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-panchor-damai-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-1-batu-pahat",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-paya-rumput-mutiara",
+  "b": "taman-paya-rumput-berlian-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-enggang-indah",
+  "b": "taman-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-enggang-indah",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-enggang-indah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-prima-teluk-intan",
+  "b": "bandar-pr1ma-teluk-intan-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-harun-5-klang",
+  "b": "taman-dato-harun-8-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-harun-5-klang",
+  "b": "taman-dato-harun-1-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-harun-5-klang",
+  "b": "taman-dato-harun-7",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-baling",
+  "b": "taman-chepor-sentosa",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-baling",
+  "b": "taman-kencana-sentosa-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-baling",
+  "b": "taman-sentosa-perdana-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-baling",
+  "b": "taman-lekir-sentosa-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-baling",
+  "b": "taman-sentosa-4-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-baling",
+  "b": "taman-bertam-sentosa-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-chepor-sentosa",
+  "b": "taman-sentosa-4-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-markisa-2-yan",
+  "b": "taman-markisa-mersing",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "pangsapuri-lestari-2-kulai",
+  "b": "pangsapuri-lestari-1-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-melaka-tengah",
+  "b": "taman-bukit-durian-permai-1-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-melaka-tengah",
+  "b": "taman-bukit-durian-permai-2-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-melaka-tengah",
+  "b": "taman-bukit-durian-sentosa-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-melaka-tengah",
+  "b": "taman-balik-bukit-permai-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-melaka-tengah",
+  "b": "taman-bukit-permai-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-puteri",
+  "b": "taman-puteri-pokok-sena-daerah-kecil",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merak-merbok-melaka-tengah",
+  "b": "taman-merbok-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merak-merbok-melaka-tengah",
+  "b": "taman-merak-sabak-bernam",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "anggerik-heights-2-bentong",
+  "b": "anggerik-heights-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "anggerik-heights-2-bentong",
+  "b": "taman-anggerik-heights-bentong",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-peragap-bestari",
+  "b": "taman-bestari-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-residensi-putra-ii-kulim",
+  "b": "taman-residensi-putra-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-residensi-putra-ii-kulim",
+  "b": "taman-putra-pasir-puteh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bunga-raya-indah-kuala-kangsar",
+  "b": "taman-bunga-raya-sabak-bernam",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bunga-raya-indah-kuala-kangsar",
+  "b": "taman-raya-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bunga-raya-indah-kuala-kangsar",
+  "b": "taman-bunga-raya-permai-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "k-garden-2-kapar-klang",
+  "b": "k-garden-kapar-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-indah-seberang-perai-utara",
+  "b": "taman-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-indah-seberang-perai-utara",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-indah-seberang-perai-utara",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "klemeru-5-kinta",
+  "b": "klemeru-4-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kamunting-putra-larut-matang",
+  "b": "taman-putra-pasir-puteh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-balik-bukit-ria-melaka-tengah",
+  "b": "taman-bukit-nibong-ria-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-balik-bukit-ria-melaka-tengah",
+  "b": "taman-balik-bukit-permai-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-indah-kerian",
+  "b": "taman-seroja-indah-taman-pelangi-2-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-indah-kerian",
+  "b": "taman-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-indah-kerian",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-indah-kerian",
+  "b": "taman-pelangi-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-indah-kerian",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-alamanda-besut",
+  "b": "taman-alamanda-sg-siput-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-alamanda-besut",
+  "b": "taman-alamanda-2-machang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bentara-kuala-langat",
+  "b": "taman-bentara-pt-13461",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bentara-kuala-langat",
+  "b": "taman-bentara-pt-13462-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bentara-kuala-langat",
+  "b": "taman-bentara-18-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "desa-salak-gemilang-sepang",
+  "b": "taman-desa-salak-gemilang-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-meru-aman-klang",
+  "b": "taman-meru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-alam-sena-pokok-sena-daerah-kecil",
+  "b": "taman-sena-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-intan-setia-kuala-muda",
+  "b": "taman-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-intan-setia-kuala-muda",
+  "b": "taman-setia-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bakti-yns",
+  "b": "taman-bakti-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-raia-perdana-kampar",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-universiti-bestari-kuala-muda",
+  "b": "taman-bestari-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-universiti-bestari-kuala-muda",
+  "b": "taman-universiti-muallim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-kemuning-alor-gajah",
+  "b": "taman-desa-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-kemuning-alor-gajah",
+  "b": "taman-kemuning-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-utama-jerantut",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-utama-jerantut",
+  "b": "taman-utama-2-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jeli-intan-jeli",
+  "b": "taman-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ht-sillion-construction-development-sdn-bhd-kuala-muda",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-murni-4-klang",
+  "b": "taman-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-murni-4-klang",
+  "b": "taman-pd-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-temiang-utama",
+  "b": "taman-utama-2-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-jaya-gading-5",
+  "b": "jaya-gading-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-jaya-gading-5",
+  "b": "jaya-gading-12-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-puncak-lestari-temerloh",
+  "b": "taman-lestari-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bayu-sutera-2-presint-5",
+  "b": "bayu-sutera-2-presint-4",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sena-seremban",
+  "b": "taman-bunga-sena-pokok-sena-daerah-kecil",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rahsam-holdings-sdn-bhd-seremban",
+  "b": "s-p-i-holdings-sdn-bhd-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-delima-bandar-baharu",
+  "b": "taman-delima",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "kobay-land-sdn-bhd-manjung",
+  "b": "br-land-sdn-bhd-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ekoflora-2-johor-bahru",
+  "b": "ekoflora-4-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendrawasih-indah-seremban",
+  "b": "taman-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendrawasih-indah-seremban",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendrawasih-indah-seremban",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-jaya-kulai",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-harmoni-kinta",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-harmoni-kinta",
+  "b": "taman-harmoni-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-harmoni-kinta",
+  "b": "taman-saujana-harmoni-2-kota-bharu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-harmoni-kinta",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "pr1ma-kubang-kerian-kota-bharu",
+  "b": "residensi-pr1ma-kubang-kerian-kota-bharu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-langat-utama-3-kuala-langat",
+  "b": "taman-utama-2-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-langat-utama-3-kuala-langat",
+  "b": "taman-langat-utama-2-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-langat-utama-3-kuala-langat",
+  "b": "k-jaya-taman-langat-utama-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-langat-utama-3-kuala-langat",
+  "b": "taman-langat-utama-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "msj-development-sdn-bhd-batu-pahat",
+  "b": "tk-housing-development-sdn-bhd-kota-bharu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "msj-development-sdn-bhd-batu-pahat",
+  "b": "emico-development-sdn-bhd-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "msj-development-sdn-bhd-batu-pahat",
+  "b": "eramont-development-sdn-bhd-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "msj-development-sdn-bhd-batu-pahat",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "msj-development-sdn-bhd-batu-pahat",
+  "b": "binwan-development-sdn-bhd-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "eco-horizon-seberang-perai-selatan",
+  "b": "eco-horizon-3-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "eco-horizon-seberang-perai-selatan",
+  "b": "eco-horizon-1-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-permatang-jaya",
+  "b": "taman-desa-jaya-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-permatang-jaya",
+  "b": "taman-desa-jaya-3-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-hijau-johor-bahru",
+  "b": "taman-mutiara-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-hijau-johor-bahru",
+  "b": "taman-mutiara-ii-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-darulaman-saujana-kubang-pasu",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-darulaman-saujana-kubang-pasu",
+  "b": "darulaman-saujana-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-perdana-kluang",
+  "b": "taman-bukit-rangin-perdana-183152-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-perdana-kluang",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sky-garden-batu-pahat",
+  "b": "sky-garden-residences-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "salak-heights-development-sdn-bhd-sepang",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kencana-sentosa-kinta",
+  "b": "taman-sentosa-4-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-changgang-2-kuala-langat",
+  "b": "taman-seri-changgang-1-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-changgang-2-kuala-langat",
+  "b": "taman-seri-changgang-3-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sejahtera",
+  "b": "taman-jerai-sejahtera-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sejahtera",
+  "b": "taman-bandar-sejahtera-pokok-sena-daerah-kecil",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sejahtera",
+  "b": "taman-dorani-sejahtera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sejahtera",
+  "b": "taman-sejahtera-permai-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sejahtera",
+  "b": "taman-mh-baluk-sejahtera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pandan-jaya-seksyen-1-melaka-tengah",
+  "b": "taman-pandan-jaya-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pinji-perdana-kinta",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-nilam-klang",
+  "b": "taman-desa-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-nilam-klang",
+  "b": "desa-nilam-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-nilam-klang",
+  "b": "taman-nilam",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bunga-raya-sabak-bernam",
+  "b": "taman-bunga-raya-permai-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-molek-residen",
+  "b": "taman-molek-2-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "arina-2-phase-2",
+  "b": "arina-2-phase-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "pam-global-development-sdn-bhd-kuala-selangor",
+  "b": "global-corporate-development-sdn-bhd-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "pam-global-development-sdn-bhd-kuala-selangor",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mawar-5-klang",
+  "b": "taman-sri-mawar-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mawar-5-klang",
+  "b": "taman-mawar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mawar-5-klang",
+  "b": "taman-mawar-7-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "saujana-permai-development-sdn-bhd-kuala-langat",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "greatcal-construction-sdn-bhd-port-dickson",
+  "b": "jindalee-construction-sdn-bhd-baling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "jaya-gading-kuantan",
+  "b": "jaya-gading-12-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "jaya-gading-kuantan",
+  "b": "t-dahlia-jaya-gading-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-semarang-intan-sepang",
+  "b": "taman-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-feri-indah-jerantut",
+  "b": "taman-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-feri-indah-jerantut",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-feri-indah-jerantut",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "cengkam-kota-sdn-bhd-seremban",
+  "b": "kota-jayaria-sdn-bhd-larut-matang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-impian-kuala-muda",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "9-d-templer-gombak",
+  "b": "d-templer-gombak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-kpmp-perak-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-duyong-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-kayaman",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-mesra",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-putera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-tambun-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-idaman-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-kaloi-hulu-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-permai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-pknns-rembau",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-murni-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-tropika-2-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-saujana-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-an-nur",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-limbongan-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-bukit-desa-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-kencana",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-tanjung-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-aman-kampar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-sinaran-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-teratai-baling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-jaya-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-merbok-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-bahagia-langkawi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-bertam-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-tebrau-4a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-tebrau-8e-2-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-bahagia-1-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-impian-marang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-majuperak-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-dahlia-baling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-penarikan-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-jaya-3-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-segamat",
+  "b": "taman-desa-tebrau-8e-1-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-emas-karang-kuala-selangor",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mas-kiara-kota-bharu",
+  "b": "taman-mas-2-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-jitra-indah-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-delima-indah-tumpat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-tapai-indah-marang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-keladi-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-banggol-indah-kemaman",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-saujana-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-chamar-indah-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-pulai-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-seruling-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-skudai-indah-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-skudai-indah-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-raya-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-embun-indah-jerantut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-cengal-indah-1v",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-langgun-indah-langkawi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-bukit-indah-langkawi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-tanjung-indah-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-bestari-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-kelemak-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-indah-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-rembia-indah-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-merbau-indah-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-sepakat-indah-kuala-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-gelong-indah-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-cahaya-indah-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-keramat-indah-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-liman-indah-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-putera-indah-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-kajang-indah-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-pekatra-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-trolak-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-berembang-indah-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-kirana-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-indah-puteri-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-puncak-indah-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-bertam-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-keladan-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-wangsa-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-persona-indah-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-harmoni-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-awana-indah-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-nuri-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-cherating-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-pertama-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-palma-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-tiara-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-tiara-indah-m-tiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-murni-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-cheng-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-pandan-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-kucai-indah-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-songket-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-kemayan-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-medan-indah-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-perepat-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-chenor-indah-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-tasik-indah-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-cengal-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-saga-indah-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-kedidi-indah-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-selesa-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-bistari-indah-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-rotan-indah-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-kenyalang-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-baiduri-indah-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-madah-indah-marang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-enyum-indah-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-jemerlang-indah-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-pendamar-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-setia-indah-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-permai-indah-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-serada-indah-2-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-klang",
+  "b": "taman-berkat-indah-3-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-tiram-2-kuantan",
+  "b": "perumahan-tiram-makmur-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "global-corporate-development-sdn-bhd-johor-bahru",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kampung-jawa-muar",
+  "b": "taman-jawa-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kampung-jawa-muar",
+  "b": "taman-alam-shah-kampung-jawa",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "wira-cheras-development-sdn-bhd-hulu-langat",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seruling-jaya-alor-gajah",
+  "b": "taman-seruling-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-permai-2-seberang-perai-tengah",
+  "b": "taman-kota-permai-ii-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-permai-2-seberang-perai-tengah",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-melati-tangkak",
+  "b": "taman-nusa-melati-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-melati-tangkak",
+  "b": "taman-melati-5-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-melati-tangkak",
+  "b": "taman-melati-3-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-puteri-pokok-sena-daerah-kecil",
+  "b": "taman-puteri-jaya-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-puteri-pokok-sena-daerah-kecil",
+  "b": "taman-indah-puteri-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-puteri-pokok-sena-daerah-kecil",
+  "b": "taman-bayu-puteri-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-puteri-pokok-sena-daerah-kecil",
+  "b": "taman-puteri-fasa-7",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jitra-indah-kubang-pasu",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jitra-indah-kubang-pasu",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-delima-indah-tumpat",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-delima-indah-tumpat",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-delima-indah-tumpat",
+  "b": "taman-delima",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kapar-bestari-fasa-1-klang",
+  "b": "taman-nusa-bestari-2-fasa-5-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kapar-bestari-fasa-1-klang",
+  "b": "taman-bestari-indah-1-fasa-4-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seladang-emas-kulim",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lintang-mas-kuala-kangsar",
+  "b": "taman-mas-2-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "puncak-jelapang-maju-kinta",
+  "b": "taman-puncak-jelapang-maju",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tas-residensi-3-kuantan",
+  "b": "tas-residensi-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-kuala-lanar-indah-jaya-fasa-2b-i-kuala-lipis",
+  "b": "perumahan-makmur-kuala-lanar-indah-jaya-fasa-2a-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bersatu-iii-kulim",
+  "b": "taman-bersatu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bakti-kluang",
+  "b": "taman-simpang-bakti-larut-matang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bakti-kluang",
+  "b": "taman-salak-bakti-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-ipil-permai-seberang-perai-selatan",
+  "b": "ipil-permai-5",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-ipil-permai-seberang-perai-selatan",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-permai-ii-seberang-perai-tengah",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tapai-indah-marang",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tapai-indah-marang",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "everwin-realty-development-sdn-bhd-pontian",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "lakeside-residences-semi-detached-keys-3-petaling",
+  "b": "lakeside-residences-semi-detached-keys-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-keladi-indah",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-keladi-indah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-banggol-indah-kemaman",
+  "b": "taman-indah-ii-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-banggol-indah-kemaman",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seraya-sungai-karang-kuantan",
+  "b": "taman-armani-sungai-karang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seraya-sungai-karang-kuantan",
+  "b": "taman-mh-sungai-karang-fasa-11-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seraya-sungai-karang-kuantan",
+  "b": "taman-mh-sungai-karang-fasa-10",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seraya-sungai-karang-kuantan",
+  "b": "taman-mh-sungai-karang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-saujana-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-chamar-indah-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-pulai-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-seruling-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-skudai-indah-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-skudai-indah-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-raya-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-embun-indah-jerantut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-cengal-indah-1v",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-langgun-indah-langkawi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-bukit-indah-langkawi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-tanjung-indah-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-bestari-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-kelemak-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-indah-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-rembia-indah-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-merbau-indah-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-sepakat-indah-kuala-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-gelong-indah-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-cahaya-indah-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-keramat-indah-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-liman-indah-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-putera-indah-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-kajang-indah-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-pekatra-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-trolak-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-berembang-indah-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-kirana-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-indah-puteri-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-puncak-indah-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-bertam-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-keladan-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-wangsa-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-persona-indah-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-harmoni-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-awana-indah-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-nuri-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-cherating-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-pertama-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-palma-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-tiara-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-tiara-indah-m-tiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-murni-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-cheng-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-pandan-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-kucai-indah-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-songket-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-kemayan-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-medan-indah-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-perepat-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-chenor-indah-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-tasik-indah-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-cengal-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-saga-indah-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-kedidi-indah-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-selesa-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-bistari-indah-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-rotan-indah-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-kenyalang-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-baiduri-indah-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-madah-indah-marang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-enyum-indah-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-jemerlang-indah-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-pendamar-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-setia-indah-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-permai-indah-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-serada-indah-2-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-ii-muar",
+  "b": "taman-berkat-indah-3-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kledang-permai-kinta",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bahagia-batu-pahat",
+  "b": "taman-ijok-bahagia-kuala-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bahagia-batu-pahat",
+  "b": "taman-seri-bahagia",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bahagia-batu-pahat",
+  "b": "taman-rambai-bahagia",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bahagia-batu-pahat",
+  "b": "taman-desa-bahagia-langkawi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bahagia-batu-pahat",
+  "b": "taman-desa-bahagia-1-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bahagia-batu-pahat",
+  "b": "taman-sri-bahagia-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-duta-2-johor-bahru",
+  "b": "taman-pulai-duta-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "desa-nilam-klang",
+  "b": "desa-bukit-nilam-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-serai-damai-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-damai-mulia",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-tampoi-damai-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-ara-damai-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-ametis-damai-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-bintang-damai-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-berchang-damai-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-damai-lestari",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-suria-damai-rembau",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-cahaya-damai-daerah-barat-daya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-matang-damai-larut-matang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-panchor-damai-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-2-batu-pahat",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-manggis-harmoni-kuala-langat",
+  "b": "taman-harmoni-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-manggis-harmoni-kuala-langat",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seruling-kuala-muda",
+  "b": "taman-seruling-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sungai-abong-mulia-2-muar",
+  "b": "taman-sungai-abong-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kristal-pontian",
+  "b": "taman-kristal-banting",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kristal-pontian",
+  "b": "taman-kristal-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kristal-pontian",
+  "b": "taman-gambir-kristal-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tk-housing-development-sdn-bhd-kota-bharu",
+  "b": "emico-development-sdn-bhd-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tk-housing-development-sdn-bhd-kota-bharu",
+  "b": "luxstar-housing-development-sdn-bhd-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tk-housing-development-sdn-bhd-kota-bharu",
+  "b": "eramont-development-sdn-bhd-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tk-housing-development-sdn-bhd-kota-bharu",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tk-housing-development-sdn-bhd-kota-bharu",
+  "b": "binwan-development-sdn-bhd-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sejati-kehijauan-klang",
+  "b": "taman-sejati-kehijauan-amverton-links-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-mawar-kluang",
+  "b": "taman-mawar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-mawar-kluang",
+  "b": "taman-mawar-7-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-empiang-perdana-perlis",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-indah-melaka-tengah",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-indah-melaka-tengah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tropika-segamat",
+  "b": "taman-desa-tropika-2-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tropika-segamat",
+  "b": "taman-silibin-tropika-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tropika-segamat",
+  "b": "taman-tropika-perdana-tumpat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-chengal-kubang-pasu",
+  "b": "taman-chengal-makmur-bera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-emas-kulai",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-chamar-indah-kuala-terengganu",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-indah-johor-bahru",
+  "b": "taman-pulai-indah-lot-1079",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-indah-johor-bahru",
+  "b": "taman-pulai-indah-lot-23184",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-indah-johor-bahru",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seruling-indah-kuala-muda",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-skudai-indah-2",
+  "b": "taman-skudai-indah-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-skudai-indah-2",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-skudai-indah-1",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-segar-jaya-hulu-langat",
+  "b": "taman-bukit-tingkat-jaya-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-garing-permai-gombak",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kamunting-perdana-larut-matang",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putera-indah-batu-pahat",
+  "b": "bandar-putera-indah-sapphire-garden-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-klebang-putra-2-kinta",
+  "b": "taman-putra-pasir-puteh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-klebang-putra-2-kinta",
+  "b": "taman-klebang-putra-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-universiti-parit-raja-batu-pahat",
+  "b": "taman-parit-raja-2-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-raya-indah-kulim",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serai-damai-kerian",
+  "b": "taman-serai-villa-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serai-damai-kerian",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jasa-intan-seberang-perai-tengah",
+  "b": "taman-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jasa-intan-seberang-perai-tengah",
+  "b": "taman-jasa-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-utama-johor-bahru",
+  "b": "taman-utama-2-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-jalil-development-sdn-bhd-petaling",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wawasan-jaya",
+  "b": "taman-wawasan-3-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wawasan-jaya",
+  "b": "taman-wawasan-ii-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wawasan-jaya",
+  "b": "taman-wawasan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2b-johor-bahru",
+  "b": "taman-impian-jaya-gemencheh-tampin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2b-johor-bahru",
+  "b": "taman-impian-jaya-zon-2a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2b-johor-bahru",
+  "b": "taman-impian-jaya-senai-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2b-johor-bahru",
+  "b": "taman-impian-jaya-zon-3a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2b-johor-bahru",
+  "b": "taman-impian-jaya-zon-1a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "leisure-farm-resort-link-25-johor-bahru",
+  "b": "leisure-farm-resort-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-impian-jenis-a-aster-kluang",
+  "b": "taman-seri-impian-2a-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-penaga-ii-seremban",
+  "b": "taman-penaga-port-dickson",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "emico-development-sdn-bhd-kuala-muda",
+  "b": "eramont-development-sdn-bhd-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "emico-development-sdn-bhd-kuala-muda",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "emico-development-sdn-bhd-kuala-muda",
+  "b": "binwan-development-sdn-bhd-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cemerlang-kulai",
+  "b": "taman-chemor-cemerlang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cemerlang-kulai",
+  "b": "taman-cemerlang-kuantan-2-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rania-2-seremban",
+  "b": "rania-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rania-2-seremban",
+  "b": "rania-3-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rania-seremban",
+  "b": "rania-3-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-scientex-jasin-presint-2-jasin",
+  "b": "bandar-scientex-jasin-presint-3-jasin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "abt-jaya-holdings-sdn-bhd-seberang-perai-selatan",
+  "b": "s-p-i-holdings-sdn-bhd-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-megah-2",
+  "b": "taman-megah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-megah-2",
+  "b": "taman-salak-megah-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seroja-kulim",
+  "b": "taman-bukit-seroja-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pasir-putih-johor-bahru",
+  "b": "taman-putih-residences-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-embun-indah-jerantut",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-koperasi-jerantut",
+  "b": "taman-bemban-koperasi-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bidara-permai-melaka-tengah",
+  "b": "taman-bidara-mersing",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bidara-permai-melaka-tengah",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putri-kulai-fasa-10c-kulai",
+  "b": "taman-putri-kulai-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cengal-indah-1v",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cengal-indah-1v",
+  "b": "taman-cengal-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-pd-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-cheng-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-pulai-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-desa-murni-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-cempaka-murni-bera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-seri-murni-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-jenderam-murni-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-murni-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-strata-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-temiang-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-murni",
+  "b": "taman-subang-murni-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-aulong-maju-1-larut-matang",
+  "b": "taman-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-permai-larut-matang",
+  "b": "taman-saujana-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-permai-larut-matang",
+  "b": "sp-saujana-permai-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-permai-larut-matang",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-permai-larut-matang",
+  "b": "taman-seri-saujana-permai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "seroja-gardens-2-seremban",
+  "b": "seroja-gardens-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dahlia",
+  "b": "taman-dahlia-7",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dahlia",
+  "b": "taman-desa-dahlia-baling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-jaya-ii-baling",
+  "b": "taman-sri-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serom-utama-v-muar",
+  "b": "taman-utama-2-segamat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serom-utama-v-muar",
+  "b": "taman-serom-7-utama",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-mutiara-ii-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-mutiara-maju",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-mutiara-naga-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-mutiara-bestari-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-mutiara-salak-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-sri-mutiara-tanah-merah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-pulai-mutiara-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-mutiara-gading",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-selandar-mutiara-jasin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-segamat",
+  "b": "taman-mutiara-zaitun-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saga-ampang-hulu-langat",
+  "b": "taman-ampang-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saga-ampang-hulu-langat",
+  "b": "taman-saga-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-mutiara-maju",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-mutiara-naga-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-mutiara-bestari-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-mutiara-salak-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-sri-mutiara-tanah-merah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-pulai-mutiara-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-mutiara-gading",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-selandar-mutiara-jasin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-ii-pontian",
+  "b": "taman-mutiara-zaitun-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saga-bentong-bentong",
+  "b": "taman-saga-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-bayu-batu-pahat",
+  "b": "taman-seri-bayu-2-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-bayu-batu-pahat",
+  "b": "taman-seri-bayu-3-bentong",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-langgun-indah-langkawi",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-indah-langkawi",
+  "b": "taman-bukit-treh-indah-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-indah-langkawi",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-indah-langkawi",
+  "b": "taman-seri-bukit-indah-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "seri-astana-parcel-b-kuala-muda",
+  "b": "seri-astana-parcel-a-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tanjung-indah-seberang-perai-utara",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-yayasan-segamat",
+  "b": "la-garden-taman-yayasan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-indah-johor-bahru",
+  "b": "taman-bestari-indah-1-fasa-4-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-indah-johor-bahru",
+  "b": "taman-bestari-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-indah-johor-bahru",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-maju-jaya-2-segamat",
+  "b": "taman-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bintang-2-segamat",
+  "b": "taman-bintang-damai-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bintang-2-segamat",
+  "b": "taman-seri-bintang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nusa-bestari-2-fasa-5-johor-bahru",
+  "b": "taman-bestari-indah-1-fasa-4-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-saujana-harmoni-2-kota-bharu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-desa-saujana-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-saujana-idaman-ii-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-keladan-saujana",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-nyalas-saujana-jasin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-seri-saujana-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-saujana-putra-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-segamat",
+  "b": "taman-saujana-bintong-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-emas-segamat",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-emas-segamat",
+  "b": "taman-impian-emas-iconia-garden-residence-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-emas-segamat",
+  "b": "taman-impian-emas-bukit-impian-residence-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-emas-segamat",
+  "b": "taman-impian-emas-honeydale-residence-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "woo-brothers-development-sdn-bhd-cameron-highlands",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gemilang-johor-bahru",
+  "b": "taman-gemilang-2-pendang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gemilang-johor-bahru",
+  "b": "taman-raia-gemilang-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "darulaman-perdana-kuala-muda",
+  "b": "darulaman-perdana-topaz-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-mesra",
+  "b": "taman-mesra-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-bayu-harmoni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-astana-harmoni-kota-bharu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-saujana-harmoni-2-kota-bharu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-bukit-harmoni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-harmoni-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-lang-harmoni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-permai-harmoni-tumpat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-kesang-harmoni-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-puncak-harmoni-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-segamat",
+  "b": "taman-machang-harmoni-machang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-clonlee-2-tampin",
+  "b": "taman-clonlee-tampin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-serom-7-utama",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-langat-utama-2-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-rashidah-utama-2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-rambai-utama-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-jintan-kb-utama",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-kinding-utama",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-utama-jaya-4-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-kg-kolam-utama-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-damak-utama-jerantut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-pengkalan-utama",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-gopeng-utama-kampar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-langat-utama-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-utama-2-segamat",
+  "b": "taman-kulim-utama-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-mewah-segamat",
+  "b": "taman-mewah-port-dickson",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-geliga-intan-2-kemaman",
+  "b": "taman-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mutiara-maju",
+  "b": "taman-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bandar-sejahtera-pokok-sena-daerah-kecil",
+  "b": "bandar-sejahtera-pokok-sena-daerah-kecil",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-intan",
+  "b": "taman-lekir-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-intan",
+  "b": "taman-desa-intan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-intan",
+  "b": "taman-intan-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-intan",
+  "b": "taman-sri-intan-4-bagan-datuk",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rimbun-damai-residensi",
+  "b": "residensi-damai-gombak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-damaisari-2",
+  "b": "residensi-damaisari-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-baru-kutan-perdana-tumpat",
+  "b": "bandar-baru-setiawan-perdana-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-megah",
+  "b": "taman-salak-megah-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kristal-banting",
+  "b": "taman-kristal-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nusari-perdana-seremban",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rambai-idaman",
+  "b": "taman-rambai-idaman-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kejora-2",
+  "b": "taman-kejora-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-senawang-perdana",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-klebang-emas-kinta",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-cheng-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-pulai-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-desa-murni-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-cempaka-murni-bera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-seri-murni-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-jenderam-murni-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-murni-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-strata-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-temiang-murni",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pd-murni",
+  "b": "taman-subang-murni-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gemilang-2-pendang",
+  "b": "taman-raia-gemilang-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-jenjarom-kuala-langat",
+  "b": "taman-bestari-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-andalas-jaya-klang",
+  "b": "taman-andalas-jaya-klang-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kelemak-indah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cempaka-karisma",
+  "b": "taman-cempaka",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sb-2-bachok",
+  "b": "taman-sb-1-tumpat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sb-2-bachok",
+  "b": "taman-yu-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sb-1-tumpat",
+  "b": "taman-yu-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-perdana",
+  "b": "taman-suria-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-perdana",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-fajar-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tok-muda-jaya",
+  "b": "taman-tok-muda-gemilang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tok-muda-jaya",
+  "b": "taman-tok-muda-mulia-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tok-muda-jaya",
+  "b": "taman-tok-muda-berjaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cheng-setia-melaka-tengah",
+  "b": "taman-setia-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-prima-emas-seberang-perai-tengah",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perdana-putera",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sungai-dua-utama-seberang-perai-utara",
+  "b": "taman-scientex-sungai-dua-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sinar-permata-bandar-baharu",
+  "b": "taman-sinar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-bukit-delima-klang",
+  "b": "taman-desa-bukit-permata-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-bukit-delima-klang",
+  "b": "taman-bukit-desa-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-bukit-delima-klang",
+  "b": "taman-desa-bukit-berlian-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bayu-harmoni",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "alam-impian",
+  "b": "setia-alam-impian-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wawasan-3-kuala-pilah",
+  "b": "taman-wawasan-ii-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wawasan-3-kuala-pilah",
+  "b": "taman-wawasan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-banting-mewah",
+  "b": "taman-mewah-port-dickson",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-permai-temerloh",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tok-muda-gemilang",
+  "b": "taman-tok-muda-mulia-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tok-muda-gemilang",
+  "b": "taman-tok-muda-berjaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-mulia",
+  "b": "taman-mulia-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-mulia",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-treh-indah-muar",
+  "b": "taman-seri-bukit-indah-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-temiang-emas",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-perdana-klang",
+  "b": "taman-sentosa-4-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-perdana-klang",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lestari-permai-sepang",
+  "b": "taman-lestari-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lestari-permai-sepang",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-idaman-cherating",
+  "b": "taman-mh-cherating",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gantang-permai-larut-matang",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-beserah-aman",
+  "b": "taman-beserah-mh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mas-2-manjung",
+  "b": "taman-bukit-mas-larut-matang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mas-2-manjung",
+  "b": "taman-merak-mas-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-bukit-permata-klang",
+  "b": "desa-bukit-permata-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-bukit-permata-klang",
+  "b": "taman-bukit-desa-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-bukit-permata-klang",
+  "b": "taman-desa-bukit-berlian-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-gen-sfera-johor-bahru",
+  "b": "residensi-gen-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-selandar-perdana-jasin",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tampoi-damai-melaka-tengah",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-hormat-2-klang",
+  "b": "taman-dato-hormat-7-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-hormat-2-klang",
+  "b": "taman-dato-hormat-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bertam-setia-melaka-tengah",
+  "b": "taman-setia-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bina-lestari-selama",
+  "b": "taman-lestari-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-indah-jaya",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mekar-emas-batu-pahat",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-changgang-1-kuala-langat",
+  "b": "taman-seri-changgang-3-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saga-jempol",
+  "b": "taman-saga-indah-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "desa-budiman",
+  "b": "desa-budiman-6d-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sutera-wangi",
+  "b": "taman-sutera-kuala-krai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentral-permai-bera",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rembia-indah-alor-gajah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rembia-indah-alor-gajah",
+  "b": "taman-rembia-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kampung-kolam-utama",
+  "b": "taman-kampung-kolam-permai-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kampung-kolam-utama",
+  "b": "taman-kg-kolam-utama-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merbok-melaka-tengah",
+  "b": "taman-desa-merbok-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-armani-setia-alam-1-petaling",
+  "b": "residensi-alam-armani-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "scientex-jenjarom-jasmine-kuala-langat",
+  "b": "scientex-jenjarom-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "scientex-jenjarom-l-ena-kuala-langat",
+  "b": "scientex-jenjarom-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-astana-harmoni-kota-bharu",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-saujana-harmoni-2-kota-bharu",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-simfoni-iskandar",
+  "b": "taman-simfoni-iskandar-prinsip-damai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-hormat-7-klang",
+  "b": "taman-dato-hormat-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "harmoni-indah-klang",
+  "b": "taman-harmoni-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merbau-indah-seberang-perai-utara",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nusa-impian-muar",
+  "b": "taman-nusa-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-baru-manjung",
+  "b": "taman-pelangi-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sepakat-indah-kuala-selangor",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "vista-tiara-1-johor-bahru",
+  "b": "vista-tiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gelong-indah-kubang-pasu",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sunway-velocity-three-kuala-lumpur",
+  "b": "sunway-velocity-3-kuala-lumpur",
+  "market": "Kuala Lumpur",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lekir-sutera-manjung",
+  "b": "taman-sutera-kuala-krai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cahaya-indah-batu-pahat",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-ara-damai-seberang-perai-utara",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-bayu-petaling",
+  "b": "residensi-bayu-3-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-ametis-damai-sepang",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-keramat-indah-temerloh",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-imam-yusof-4-klang",
+  "b": "taman-imam-yusof-5-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-puncak-tropicana-pontian",
+  "b": "fraser-heights-taman-puncak-tropicana-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pulai-indah-lot-1079",
+  "b": "taman-pulai-indah-lot-23184",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-bukit-setongkol-kuantan",
+  "b": "perumahan-bukit-setongkol-perdana",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-bukit-setongkol-kuantan",
+  "b": "perumahan-bukit-setongkol-6-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-sepang-sepang",
+  "b": "taman-suria-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nusa-melati-johor-bahru",
+  "b": "taman-nusa-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nusa-melati-johor-bahru",
+  "b": "taman-melati-5-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nusa-melati-johor-bahru",
+  "b": "taman-melati-3-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kirana-sepang",
+  "b": "taman-kirana-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-kubang-pasu",
+  "b": "taman-pelangi-merah-sabak-bernam",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pelangi-kubang-pasu",
+  "b": "taman-pelangi-permai-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "jaya-gading-12-kuantan",
+  "b": "t-dahlia-jaya-gading-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-liman-indah-kuala-kangsar",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-arowana-2-sabak-bernam",
+  "b": "taman-arowana-kuala-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-arowana-2-sabak-bernam",
+  "b": "taman-arowana-emas-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putera-indah-muar",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-baiduri-kuala-langat",
+  "b": "taman-seri-baiduri",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-baiduri-kuala-langat",
+  "b": "taman-lekir-baiduri-3-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-baiduri-kuala-langat",
+  "b": "taman-kiara-baiduri-manjung",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-baiduri-kuala-langat",
+  "b": "taman-baiduri-indah-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-batu-gajah-emas-jasin",
+  "b": "taman-lesung-batu-emas-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jasin-permai-jasin",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-kulim",
+  "b": "taman-setia-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gau-bestari-temerloh",
+  "b": "taman-bestari-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-emas-jerantut",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-damai-aman-kuantan",
+  "b": "taman-seri-aman-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-harun-8-klang",
+  "b": "taman-dato-harun-1-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-harun-8-klang",
+  "b": "taman-dato-harun-7",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-padi-emas-kuala-selangor",
+  "b": "taman-emas-raub",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-ceria-kuala-pilah",
+  "b": "taman-pinang-ceria-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-ceria-kuala-pilah",
+  "b": "taman-empiang-ceria-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-residensi-putra-kulim",
+  "b": "taman-putra-pasir-puteh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-harmoni",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-pandan-10-jaya-kuantan",
+  "b": "perumahan-makmur-jengka-jaya-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-pandan-10-jaya-kuantan",
+  "b": "perumahan-makmur-tempoyang-jaya-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-pandan-10-jaya-kuantan",
+  "b": "perumahan-makmur-suria-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-terendak-permai-melaka-tengah",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-megah-kiara-kuala-lumpur",
+  "b": "residensi-kiara-kuala-lumpur",
+  "market": "Kuala Lumpur",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-anggun-johor-bahru",
+  "b": "taman-anggun-residensi-gombak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-anggun-johor-bahru",
+  "b": "residensi-anggun-mewah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cempaka",
+  "b": "taman-cempaka-murni-bera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cempaka",
+  "b": "taman-cassia-cempaka",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-ametis-kota-syahbandar-melaka-tengah",
+  "b": "residensi-kota-syahbandar-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permatang-maju-3-manjung",
+  "b": "taman-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-jaya-2-manjung",
+  "b": "taman-jaya-gading-permai-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-jaya-2-manjung",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-langat-utama-2-kuala-langat",
+  "b": "k-jaya-taman-langat-utama-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-langat-utama-2-kuala-langat",
+  "b": "taman-langat-utama-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wawasan-ii-kota-setar",
+  "b": "taman-wawasan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "residensi-alam-armani-petaling",
+  "b": "residensi-armani",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "amare-3",
+  "b": "amare-2-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mawar",
+  "b": "taman-mawar-7-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "anggerik-heights-kulai",
+  "b": "taman-anggerik-heights-bentong",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perakku-bersatu-muallim",
+  "b": "taman-bersatu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pertama-sabak-bernam-sabak-bernam",
+  "b": "taman-bentara-sabak-bernam-sabak-bernam",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-baru-sri-klebang",
+  "b": "golden-fields-bandar-baru-sri-klebang-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gopeng-mewah-kampar",
+  "b": "taman-mewah-port-dickson",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "samudra-lagenda-suria-mersing",
+  "b": "lagenda-suria-mersing",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-ara-bayu-2",
+  "b": "taman-ara-bayu-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-hj-ariffin-3-mersing",
+  "b": "taman-haji-ariffin-4-mersing",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-kuala-langat",
+  "b": "taman-kampar-bestari",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-kuala-langat",
+  "b": "taman-mutiara-bestari-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-kuala-langat",
+  "b": "taman-pelangai-bestari-bentong",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bestari-kuala-langat",
+  "b": "taman-pulai-bestari-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-impian-fasa-7-kota-tinggi",
+  "b": "taman-kota-impian-kota-tinggi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kota-impian-fasa-7-kota-tinggi",
+  "b": "taman-impian-putra-fasa-5-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-alamanda-sg-siput-kuala-kangsar",
+  "b": "taman-alamanda-2-machang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-meru-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-meru-permai",
+  "b": "taman-meru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-rimba",
+  "b": "taman-setia-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bintang-damai-batu-pahat",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kajang-indah-batu-pahat",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendana-2-padang-terap",
+  "b": "taman-cendana-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendana-2-padang-terap",
+  "b": "taman-seri-cendana-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendana-2-padang-terap",
+  "b": "taman-ksn-cendana-tanah-merah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tok-muda-mulia-klang",
+  "b": "taman-tok-muda-berjaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-harun-1-klang",
+  "b": "taman-dato-harun-7",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jenderam-lestari-j3-residence",
+  "b": "taman-lestari-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mesra-impian-kampar-kampar",
+  "b": "taman-impian-mesra-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dato-ahmad-razali-2-klang",
+  "b": "taman-dato-ahmad-said-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-emas-raub",
+  "b": "taman-serai-emas-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-emas-raub",
+  "b": "taman-arowana-emas-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-emas-raub",
+  "b": "taman-emas-fasa-ii-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-teja-kubang-pasu",
+  "b": "taman-teja-perdana-kampar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-teja-kubang-pasu",
+  "b": "taman-teja-3-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-mesra-kuala-muda",
+  "b": "taman-mesra-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-tangkak",
+  "b": "taman-bukit-suria-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-tangkak",
+  "b": "taman-suria-warisan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-tangkak",
+  "b": "taman-salak-suria-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-tangkak",
+  "b": "taman-suria-damai-rembau",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-klebang-perdana-kinta",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jenjarom-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bentara-jalan-pipit-5-54",
+  "b": "taman-bentara-jalan-balam-4-46-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nusa-permata-johor-bahru",
+  "b": "taman-nusa-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "tiara-residences-2-petaling",
+  "b": "tiara-residences-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-botani-parkland-presint-3-jasin",
+  "b": "bandar-botani-parkland-presint-2-jasin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "avila-residence-johan-setia-klang",
+  "b": "johan-setia-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lang-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "k-jaya-taman-langat-utama-3",
+  "b": "taman-utama-jaya-4-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "k-jaya-taman-langat-utama-3",
+  "b": "taman-langat-utama-1",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pengkalan-jati-larut-matang",
+  "b": "taman-jati-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-akasia-kluang",
+  "b": "taman-kinding-akasia-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "mutiara-hills-hulu-langat",
+  "b": "mutiara-hills-semenyih-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-puncak-warisan-kota-tinggi",
+  "b": "puncak-warisan-kota-tinggi",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-keladan-impian-temerloh",
+  "b": "taman-keladan-impian-2-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pekatra-indah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pusing-delima-kinta",
+  "b": "taman-delima",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-trolak-indah",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-bayu-2-pontian",
+  "b": "sri-bayu-daerah-barat-daya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-bayu-2-pontian",
+  "b": "taman-sri-bayu-besut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tl-indera-mahkota",
+  "b": "taman-tl-indera-mahkota-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tl-indera-mahkota",
+  "b": "taman-alam-perdana-indera-mahkota-12",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tl-indera-mahkota-2",
+  "b": "taman-alam-perdana-indera-mahkota-12",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-teja-perdana-kampar",
+  "b": "taman-teja-3-kubang-pasu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-teja-perdana-kampar",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-arowana-kuala-selangor",
+  "b": "taman-arowana-emas-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-jengka-jaya-maran",
+  "b": "perumahan-makmur-tempoyang-jaya-kuala-lipis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-jengka-jaya-maran",
+  "b": "perumahan-makmur-suria-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "pangsapuri-cendera-3-johor-bahru",
+  "b": "pangsapuri-cendera-2-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-keriang-permai-kubang-pasu",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-berembang-indah-kuala-lipis",
+  "b": "taman-tp-indah-setiu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-berchang-damai-kuala-lipis",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-permai-kuala-krai",
+  "b": "taman-seri-vila-permai-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-permai-kuala-krai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-permai-kuala-krai",
+  "b": "taman-seri-saujana-permai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-persiaran-masjid-sultan-1-klang",
+  "b": "taman-persiaran-masjid-sultan-8-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-anggerik",
+  "b": "taman-anggerik-heights-bentong",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nuri-heights-alor-gajah",
+  "b": "taman-nuri-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-kirana-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-indah-puteri-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-puncak-indah-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-bertam-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-keladan-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-wangsa-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-persona-indah-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-harmoni-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-awana-indah-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-nuri-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-cherating-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-pertama-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-palma-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-tiara-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-tiara-indah-m-tiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-murni-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-cheng-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-pandan-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-kucai-indah-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-songket-indah-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-kemayan-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-medan-indah-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-perepat-indah-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-chenor-indah-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-tasik-indah-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-cengal-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-saga-indah-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-kedidi-indah-alor-gajah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-selesa-indah-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-bistari-indah-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-rotan-indah-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-kenyalang-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-baiduri-indah-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-madah-indah-marang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-enyum-indah-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-jemerlang-indah-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-pendamar-indah-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-setia-indah-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-permai-indah-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-serada-indah-2-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tp-indah-setiu",
+  "b": "taman-berkat-indah-3-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kiambang-kuala-langat",
+  "b": "taman-sri-kiambang-machang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rafflesia-7",
+  "b": "taman-rafflesia-6-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rafflesia-7",
+  "b": "taman-rafflesia-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-universiti-tapah-batang-padang",
+  "b": "taman-universiti-muallim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serai-villa-kerian",
+  "b": "taman-serai-emas-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serai-villa-kerian",
+  "b": "taman-serai-wangi-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serai-villa-kerian",
+  "b": "taman-serai-merbau-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serai-villa-kerian",
+  "b": "taman-serai-perdana-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "cumulus-3-bandar-layangkasa-johor-bahru",
+  "b": "bandar-layangkasa-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-temerloh",
+  "b": "taman-changkat-setia-larut-matang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-temerloh",
+  "b": "taman-setia-fasa-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-temerloh",
+  "b": "taman-sepakat-setia-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-temerloh",
+  "b": "taman-laman-setia",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-temerloh",
+  "b": "taman-gonchar-setia-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-temerloh",
+  "b": "taman-setia-indah-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setia-temerloh",
+  "b": "taman-warisan-setia-kuala-krai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perling-impian-alor-gajah",
+  "b": "taman-perling-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-1",
+  "b": "laman-sendayan-3-presint-3a-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-1",
+  "b": "laman-sendayan-3-presint-3a-2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-1",
+  "b": "laman-sendayan-3-presint-3c-5-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-1",
+  "b": "laman-sendayan-3-presint-3b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-3",
+  "b": "laman-sendayan-3-presint-3a-2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-3",
+  "b": "laman-sendayan-3-presint-3c-5-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-3",
+  "b": "laman-sendayan-3-presint-3b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-2-precinct-2a-fasa-2",
+  "b": "laman-sendayan-2-precinct-2d",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-2-precinct-2a-fasa-2",
+  "b": "laman-sendayan-2-precinct-2a-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-2-precinct-2a-fasa-2",
+  "b": "laman-sendayan-2-precinct-2b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-2-seremban",
+  "b": "laman-sendayan-3-presint-3c-5-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3a-2-seremban",
+  "b": "laman-sendayan-3-presint-3b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-2-precinct-2d",
+  "b": "laman-sendayan-2-precinct-2a-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-2-precinct-2d",
+  "b": "laman-sendayan-2-precinct-2b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-3-presint-3c-5-seremban",
+  "b": "laman-sendayan-3-presint-3b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "laman-sendayan-2-precinct-2a-seremban",
+  "b": "laman-sendayan-2-precinct-2b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permata-harmoni-machang-machang",
+  "b": "taman-machang-harmoni-machang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "lot-3714-taman-pertama-indah",
+  "b": "taman-pertama-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "eco-horizon-3-seberang-perai-selatan",
+  "b": "eco-horizon-1-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-delima",
+  "b": "taman-serom-delima-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rafflesia-6-klang",
+  "b": "taman-rafflesia-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rendang-maju",
+  "b": "taman-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "serai-3-kuala-selangor",
+  "b": "serai-2-kuala-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lestari-kuala-kangsar",
+  "b": "taman-mdd-lestari",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lestari-kuala-kangsar",
+  "b": "taman-kelubi-lestari-jasin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lestari-kuala-kangsar",
+  "b": "taman-lestari-aman-kuala-selangor",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lestari-kuala-kangsar",
+  "b": "taman-damai-lestari",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lestari-kuala-kangsar",
+  "b": "taman-amalina-lestari",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-tingkat-jaya-temerloh",
+  "b": "taman-bukit-tingkat-temerloh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "harmoni-permai-2-muar",
+  "b": "taman-permai-harmoni-tumpat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "meridin-east-parcel-1a",
+  "b": "meridin-east-parcel-4a6-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "meridin-east-parcel-1a",
+  "b": "meridin-east-parcel-4a5-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "meridin-east-parcel-1a",
+  "b": "meridin-east-parcel-4a4-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "meridin-east-parcel-4a6-johor-bahru",
+  "b": "meridin-east-parcel-4a5-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "meridin-east-parcel-4a6-johor-bahru",
+  "b": "meridin-east-parcel-4a4-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "meridin-east-parcel-4a5-johor-bahru",
+  "b": "meridin-east-parcel-4a4-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "allamanda-3-johor-bahru",
+  "b": "allamanda-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tembesu-perdana",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "felora-2-seremban",
+  "b": "felora-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-desa-seremban",
+  "b": "taman-desa-bukit-berlian-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-kemuning-temerloh",
+  "b": "taman-kemuning-jempol",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "saujana-klia-sepang",
+  "b": "saujana-klia-freesia-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "saujana-klia-sepang",
+  "b": "saujana-klia-dahlia-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "saujana-klia-sepang",
+  "b": "saujana-klia-torenia-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "saujana-klia-sepang",
+  "b": "saujana-klia-rosa-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kristal-3",
+  "b": "taman-gambir-kristal-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-indah",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-teratai-hulu-perak",
+  "b": "taman-desa-teratai-baling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jenderam-sutera-sepang",
+  "b": "taman-sutera-kuala-krai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-meru-impian",
+  "b": "taman-meru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jaya-9-temerloh-temerloh",
+  "b": "taman-temerloh-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-1-melaka-tengah",
+  "b": "taman-bukit-durian-permai-2-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-1-melaka-tengah",
+  "b": "taman-bukit-durian-sentosa-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-1-melaka-tengah",
+  "b": "taman-balik-bukit-permai-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-1-melaka-tengah",
+  "b": "taman-bukit-permai-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-2-melaka-tengah",
+  "b": "taman-bukit-durian-sentosa-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-2-melaka-tengah",
+  "b": "taman-balik-bukit-permai-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-durian-permai-2-melaka-tengah",
+  "b": "taman-bukit-permai-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rawai-perdana-marang",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-semerah-2-pontian",
+  "b": "taman-seri-semerah-3-pontian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lekir-sentosa-manjung",
+  "b": "taman-sentosa-4-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tawas-mewah-kinta",
+  "b": "taman-mewah-port-dickson",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "elmina-hijauan-8-2-fasa-b-petaling",
+  "b": "elmina-hijauan-8-2-fasa-a-petaling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sentosa-4-tangkak",
+  "b": "taman-bertam-sentosa-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "arina-ainsdale-1-fasa-2-seremban",
+  "b": "arina-ainsdale-1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nuri-alor-gajah",
+  "b": "taman-nuri-indah-kulim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nuri-alor-gajah",
+  "b": "taman-seri-nuri-tampin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-dahlia-7",
+  "b": "taman-desa-dahlia-baling",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-9-klang",
+  "b": "taman-wira-permai-11-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-9-klang",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-9-klang",
+  "b": "taman-wira-permai-10-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-9-klang",
+  "b": "taman-wira-permai-8-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-9-klang",
+  "b": "taman-wira-3-muallim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-pandan-perdana-3-kuantan",
+  "b": "perumahan-pandan-1-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-pandan-perdana-3-kuantan",
+  "b": "perumahan-pandan-3-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-gadong-perdana",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-larah-perdana-larut-matang",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-limbongan-permai-melaka-tengah",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "eastern-city-development-sdn-bhd-temerloh",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cherating-indah",
+  "b": "taman-mh-cherating",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-citra-impian",
+  "b": "taman-desa-impian-marang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sinar-putra",
+  "b": "taman-putra-pasir-puteh",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sinar-putra",
+  "b": "taman-sinar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-vila-permai-seberang-perai-tengah",
+  "b": "taman-seri-saujana-permai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-melati-5-klang",
+  "b": "taman-melati-3-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-teluk-nipah-klang",
+  "b": "taman-teluk-nipah-indahville-2-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-armani-sungai-karang",
+  "b": "taman-mh-sungai-karang-fasa-11-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-armani-sungai-karang",
+  "b": "taman-mh-sungai-karang-fasa-10",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-armani-sungai-karang",
+  "b": "taman-mh-sungai-karang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-armani-mentakab-indah",
+  "b": "taman-armani-padang-indah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-armani-balok-perdana-kuantan",
+  "b": "taman-armani-seberang-balok-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nada-embun-seremban",
+  "b": "nada-embun-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-pandan-1-kuantan",
+  "b": "perumahan-pandan-3-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "luxstar-housing-development-sdn-bhd-kinta",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "intrika-4-hulu-langat",
+  "b": "intrika-3-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-awah-permai-2-maran",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nilam",
+  "b": "taman-nilam-sari-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sejahtera-permai-kuala-kangsar",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "pandan-residensi-5-kuantan",
+  "b": "pandan-residensi-4-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-helang-permai-seberang-perai-selatan",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mampan-permai",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-berkembar-sd-p2",
+  "b": "bukit-suria-rumah-kluster-ch-p3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-berkembar-sd-p2",
+  "b": "bukit-suria-rumah-teres-lh-p4",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-berkembar-sd-p2",
+  "b": "bukit-suria-rumah-teres-lh-p3-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-berkembar-sd-p2",
+  "b": "bukit-suria-rumah-kluster-ch-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-berkembar-sd-p2",
+  "b": "bukit-suria-rumah-berkembar-sd-p1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-berkembar-sd-p2",
+  "b": "bukit-suria-rumah-teres-lh-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-kluster-ch-p3",
+  "b": "bukit-suria-rumah-teres-lh-p4",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-kluster-ch-p3",
+  "b": "bukit-suria-rumah-teres-lh-p3-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-kluster-ch-p3",
+  "b": "bukit-suria-rumah-kluster-ch-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-kluster-ch-p3",
+  "b": "bukit-suria-rumah-berkembar-sd-p1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-kluster-ch-p3",
+  "b": "bukit-suria-rumah-teres-lh-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-teres-lh-p4",
+  "b": "bukit-suria-rumah-teres-lh-p3-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-teres-lh-p4",
+  "b": "bukit-suria-rumah-kluster-ch-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-teres-lh-p4",
+  "b": "bukit-suria-rumah-berkembar-sd-p1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-teres-lh-p4",
+  "b": "bukit-suria-rumah-teres-lh-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-teres-lh-p3-seremban",
+  "b": "bukit-suria-rumah-kluster-ch-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-teres-lh-p3-seremban",
+  "b": "bukit-suria-rumah-berkembar-sd-p1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-teres-lh-p3-seremban",
+  "b": "bukit-suria-rumah-teres-lh-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-kluster-ch-p2-seremban",
+  "b": "bukit-suria-rumah-berkembar-sd-p1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-kluster-ch-p2-seremban",
+  "b": "bukit-suria-rumah-teres-lh-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-suria-rumah-berkembar-sd-p1-seremban",
+  "b": "bukit-suria-rumah-teres-lh-p2-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-laman-setia",
+  "b": "taman-laman-setia-carissa-1-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-laman-setia",
+  "b": "taman-laman-setia-eugenia-1-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-laman-setia-carissa-1-johor-bahru",
+  "b": "taman-laman-setia-eugenia-1-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendana-kubang-pasu",
+  "b": "taman-seri-cendana-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cendana-kubang-pasu",
+  "b": "taman-ksn-cendana-tanah-merah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-11-klang",
+  "b": "taman-permai-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-11-klang",
+  "b": "taman-wira-permai-10-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-11-klang",
+  "b": "taman-wira-permai-8-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-11-klang",
+  "b": "taman-wira-3-muallim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "malim-putra-batang-padang",
+  "b": "taman-malim-putra",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tiara-indah-johor-bahru",
+  "b": "taman-tiara-indah-m-tiara-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mewah-port-dickson",
+  "b": "taman-sri-mewah-3-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mewah-port-dickson",
+  "b": "taman-lumut-mewah-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mewah-port-dickson",
+  "b": "taman-kempadang-mewah-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jati-kubang-pasu",
+  "b": "taman-semanggol-jati-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-lembah-permai-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-wira-permai-10-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-rambai-permai-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-bandar-permai-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-permai-impian-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-ajil-permai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-permai-harmoni-tumpat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-aman-permai-seberang-perai-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-perak-permai-kampar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-permai-indah-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-rompin-permai-rompin",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-peramu-permai-pekan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-wira-permai-8-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-lati-permai-perlis",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-bukit-permai-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-putra-permai-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-rahmat-permai-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-pelangi-permai-batu-pahat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-kulai",
+  "b": "taman-bedong-permai-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-lagenda-putra-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-bandar-putra-kemaman",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-kerian-putra-kerian",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-saujana-putra-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-klebang-putra-3",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-malim-putra",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-putra-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-putra-pasir-puteh",
+  "b": "taman-putra-permai-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bentara-pt-13461",
+  "b": "taman-bentara-18-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bentara-pt-13462-kuala-langat",
+  "b": "taman-bentara-18-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "masmuran-properties-sdn-bhd-kuala-langat",
+  "b": "novel-properties-sdn-bhd-kuala-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lagenda-putra-rumah-mampu-biaya-johor-jenis-a-b-kulai",
+  "b": "taman-lagenda-putra-rumah-mampu-biaya-johor-jenis-a-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lagenda-putra-zon-3e02-kulai",
+  "b": "taman-lagenda-putra-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-bukit-setongkol-perdana",
+  "b": "perumahan-bukit-setongkol-6-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mh-sungai-karang-fasa-11-kuantan",
+  "b": "taman-mh-sungai-karang-fasa-10",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mh-sungai-karang-fasa-11-kuantan",
+  "b": "taman-mh-sungai-karang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mh-sungai-karang-fasa-10",
+  "b": "taman-mh-sungai-karang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pandan-indah-melaka-tengah",
+  "b": "taman-pandan-indah-471-melaka-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-pontian-perdana-pontian",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cassia-cempaka",
+  "b": "taman-cassia-kota-setar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-damai-lestari",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sutera-phase-2-s2-heights-aman-seremban",
+  "b": "batiq-s2-heights-aman-phase-1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-setongkol-maju",
+  "b": "taman-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mantin-perdana-seremban",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-bayu-2-kluang",
+  "b": "taman-seri-bayu-3-bentong",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "scientex-ipoh-daisy-kinta",
+  "b": "scientex-ipoh-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "scientex-ipoh-aspen-kinta",
+  "b": "scientex-ipoh-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-10-klang",
+  "b": "taman-wira-permai-8-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-10-klang",
+  "b": "taman-wira-3-muallim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "eramont-development-sdn-bhd-manjung",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "eramont-development-sdn-bhd-manjung",
+  "b": "binwan-development-sdn-bhd-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "puteri-ariana-2-gombak",
+  "b": "puteri-ariana-3-gombak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-tiram-3",
+  "b": "bandar-tiram-3-50-unit-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-tiram-3",
+  "b": "bandar-tiram-violet-3-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-tiram-3",
+  "b": "bandar-tiram-verbena-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-dato-onn-perjiranan-13-johor-bahru",
+  "b": "bandar-dato-onn-perjiranan-8-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-dato-onn-perjiranan-13-johor-bahru",
+  "b": "bandar-dato-onn-perjiranan-8-maple-2b-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-dato-onn-perjiranan-8-johor-bahru",
+  "b": "bandar-dato-onn-perjiranan-8-maple-2b-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-serai-perdana-kerian",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-meru-ria-klang",
+  "b": "taman-meru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-nabira-jaya-kota-setar",
+  "b": "taman-nabira",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-lang-harmoni",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-merak-mas-melaka-tengah",
+  "b": "taman-merak-sabak-bernam",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-jaya-temerloh",
+  "b": "taman-desa-jaya-3-maran",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-damai-rembau",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mulia-tangkak",
+  "b": "taman-salak-mulia-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bertam-perdana-melaka-tengah",
+  "b": "bertam-perdana-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bertam-perdana-melaka-tengah",
+  "b": "bertam-perdana-6-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bertam-perdana-melaka-tengah",
+  "b": "taman-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-saujana-permai",
+  "b": "taman-seri-saujana-seberang-perai-selatan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "rumah-bandar-taman-kerian-sentosa-blok-a",
+  "b": "rumah-bandar-taman-kerian-sentosa-blok-b",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-bahagia-langkawi",
+  "b": "taman-desa-bahagia-1-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permatang-pasir-ii",
+  "b": "taman-permatang-pasir-lot-685",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permatang-pasir-ii",
+  "b": "taman-permatang-pasir-lot-686",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-naib-kadir-jaya",
+  "b": "taman-naib-kadir-damai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-tanjung-puteri-resort-johor-bahru",
+  "b": "tanjung-puteri-resort-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mesra-rim-jasin",
+  "b": "taman-mesra-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-gemencheh-tampin",
+  "b": "taman-impian-jaya-zon-2a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-gemencheh-tampin",
+  "b": "taman-impian-jaya-senai-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-gemencheh-tampin",
+  "b": "taman-impian-jaya-zon-3a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-gemencheh-tampin",
+  "b": "taman-impian-jaya-zon-1a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-impian-mergong-kota-setar",
+  "b": "taman-seri-impian-2a-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "azalea-bandar-universiti-seri-iskandar-perak-tengah",
+  "b": "bandar-universiti-seri-iskandar-santolina-perak-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "azalea-bandar-universiti-seri-iskandar-perak-tengah",
+  "b": "bandar-seri-iskandar-perak-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permatang-pasir-lot-685",
+  "b": "taman-permatang-pasir-lot-686",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jasa-ria-seberang-perai-tengah",
+  "b": "taman-jasa-muar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-springhill-port-dickson",
+  "b": "bandar-springhill-fasa-e1-port-dickson",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-cahaya-damai-daerah-barat-daya",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-emas-bukit-impian-residence-johor-bahru",
+  "b": "taman-impian-emas-honeydale-residence-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2a-johor-bahru",
+  "b": "taman-impian-jaya-senai-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2a-johor-bahru",
+  "b": "taman-impian-jaya-zon-3a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-2a-johor-bahru",
+  "b": "taman-impian-jaya-zon-1a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-eka-precinct-2b-seremban",
+  "b": "bukit-eka-precinct-2a",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-eka-precinct-2b-seremban",
+  "b": "bukit-eka-precinct-9b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-eka-precinct-2b-seremban",
+  "b": "bukit-eka-precinct-9a-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-eka-precinct-2a",
+  "b": "bukit-eka-precinct-9b-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-eka-precinct-2a",
+  "b": "bukit-eka-precinct-9a-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "impiana-damai-2b-p2-kluang",
+  "b": "impiana-damai-2b-p1-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-eka-precinct-9b-seremban",
+  "b": "bukit-eka-precinct-9a-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putra-kulai-carillon-3a-kulai",
+  "b": "bandar-putra-kulai-carillon-3-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putra-kulai-carillon-3a-kulai",
+  "b": "bandar-putra-kulai-carillon-2-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putra-kulai-carillon-3a-kulai",
+  "b": "bandar-putra-kulai-carillon-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putra-kulai-3a01b-marvela-3a",
+  "b": "bandar-putra-kulai-3a01a-marvela-3a",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putra-kulai-carillon-3-kulai",
+  "b": "bandar-putra-kulai-carillon-2-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putra-kulai-carillon-3-kulai",
+  "b": "bandar-putra-kulai-carillon-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-putra-kulai-carillon-2-kulai",
+  "b": "bandar-putra-kulai-carillon-kulai",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "ayra-at-osk-yarra-park-kuala-muda",
+  "b": "sierra-at-osk-yarra-park-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-jintan-jaya-xi",
+  "b": "taman-jintan-jaya-x-bachok",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-rakyat",
+  "b": "taman-mesra-rakyat-kampar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "serenia-baleria-2-sepang",
+  "b": "serenia-baleria-1-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "emilia-lakeside-2-seremban",
+  "b": "emilia-lakeside-3-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "emilia-lakeside-2-seremban",
+  "b": "emilia-lakeside-1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "emilia-lakeside-3-seremban",
+  "b": "emilia-lakeside-1-seremban",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-aneka-jaya-98",
+  "b": "taman-aneka-jaya-94-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-aneka-jaya-98",
+  "b": "taman-aneka-jaya-96",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-aneka-jaya-94-kuantan",
+  "b": "taman-aneka-jaya-96",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-tebrau-4a-johor-bahru",
+  "b": "taman-desa-tebrau-8e-2-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-tebrau-4a-johor-bahru",
+  "b": "taman-desa-tebrau-8e-1-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-desa-tebrau-8e-2-johor-bahru",
+  "b": "taman-desa-tebrau-8e-1-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "prima-ibol-jaya-1c-jerantut",
+  "b": "prima-ibol-jaya-1b-jerantut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "prima-ibol-jaya-1c-jerantut",
+  "b": "prima-ibol-jaya-1a-jerantut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bertam-perdana-2",
+  "b": "bertam-perdana-6-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mesra-rakyat-kampar",
+  "b": "taman-mesra-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "perumahan-makmur-tempoyang-jaya-kuala-lipis",
+  "b": "perumahan-makmur-suria-jaya",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-seri-keranji-kampar",
+  "b": "taman-keranji-ii-yan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "the-straits-siri-1",
+  "b": "the-straits-siri-2",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perdana-sepang",
+  "b": "taman-tropika-perdana-tumpat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perdana-sepang",
+  "b": "taman-putra-perdana-sepang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perdana-sepang",
+  "b": "taman-pandan-perdana-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perdana-sepang",
+  "b": "taman-kinding-perdana-kinta",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perdana-sepang",
+  "b": "taman-kluang-perdana-kluang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-melor-muar",
+  "b": "taman-melor-jaya-tangkak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-melor-muar",
+  "b": "taman-melor-3-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-banyan-meera-grand-2-kuala-muda",
+  "b": "bukit-banyan-meera-grand-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bukit-banyan-aspera-3-kuala-muda",
+  "b": "bukit-banyan-aspera-elite-2-kuala-muda",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "desa-tanjung-indah-2-kuala-terengganu",
+  "b": "desa-tanjung-indah-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-mh-batu-hitam-fasa-12",
+  "b": "taman-mh-batu-hitam-fasa-13-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-melor-jaya-tangkak",
+  "b": "taman-melor-3-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-permai-harmoni-tumpat",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-bukit-kuang-idaman-kemaman",
+  "b": "taman-bukit-kuang-sejahtera-kemaman",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-kesang-harmoni-tangkak",
+  "b": "taman-harmoni-2-kuala-pilah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-senai-johor-bahru",
+  "b": "taman-impian-jaya-zon-3a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-senai-johor-bahru",
+  "b": "taman-impian-jaya-zon-1a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "one-east-development-sdn-bhd-petaling",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-maju-hilir-perak",
+  "b": "taman-intan-maju-hilir-perak",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-perumahan-sungai-serai-marang",
+  "b": "taman-perumahan-sungai-soi-1-kuantan",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "s-p-i-holdings-sdn-bhd-pontian",
+  "b": "pan-assets-holdings-sdn-bhd-bera",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-wira-permai-8-klang",
+  "b": "taman-wira-3-muallim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "sri-bayu-daerah-barat-daya",
+  "b": "taman-sri-bayu-besut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "azam-harris-development-sdn-bhd-hilir-perak",
+  "b": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "py-jr-development-sdn-bhd-kuala-terengganu",
+  "b": "binwan-development-sdn-bhd-seberang-perai-utara",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-balik-bukit-permai-melaka-tengah",
+  "b": "taman-bukit-permai-hulu-langat",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-2-kuala-pilah",
+  "b": "taman-puncak-harmoni-kuala-kangsar",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-harmoni-2-kuala-pilah",
+  "b": "taman-machang-harmoni-machang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-matang-damai-larut-matang",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sri-kelana-2-batang-padang",
+  "b": "taman-kelana",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-impian-jaya-zon-3a-johor-bahru",
+  "b": "taman-impian-jaya-zon-1a-johor-bahru",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "prima-ibol-jaya-1b-jerantut",
+  "b": "prima-ibol-jaya-1a-jerantut",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-panchor-damai-manjung",
+  "b": "taman-damai-klang",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-suria-ppam-muallim-2-muallim",
+  "b": "taman-suria-ppam-muallim-muallim",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "taman-sinar",
+  "b": "taman-sinar-jaya-tanah-merah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bandar-universiti-seri-iskandar-santolina-perak-tengah",
+  "b": "bandar-seri-iskandar-perak-tengah",
+  "market": "Malaysia",
+  "why": [
+   "similar name"
   ]
  }
 ]
