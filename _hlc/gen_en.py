@@ -27,6 +27,14 @@ try:
     import money_r7  # noqa: E402,F401  monetización r7: igual que r6, guías de los puestos 91-105 de GSC
 except ImportError:
     pass
+try:
+    import money_r8  # noqa: E402,F401  monetización r8: guías de los puestos 106-120 de GSC
+except ImportError:
+    pass
+try:
+    import money_r9  # noqa: E402,F401  monetización r9: guías de los puestos 121-135 de GSC
+except ImportError:
+    pass
 COUNTRIES = {'ES': 'Spain', 'PT': 'Portugal', 'GB': 'United Kingdom', 'IE': 'Ireland', 'FR': 'France', 'IT': 'Italy', 'DE': 'Germany', 'NL': 'Netherlands', 'BE': 'Belgium', 'CH': 'Switzerland',
              'AT': 'Austria', 'DK': 'Denmark', 'SE': 'Sweden', 'NO': 'Norway', 'FI': 'Finland', 'PL': 'Poland', 'CZ': 'Czechia', 'HU': 'Hungary', 'GR': 'Greece', 'RO': 'Romania', 'BG': 'Bulgaria',
              'HR': 'Croatia', 'RS': 'Serbia', 'TR': 'Turkey', 'IS': 'Iceland', 'MT': 'Malta', 'CY': 'Cyprus', 'EE': 'Estonia', 'LV': 'Latvia', 'LT': 'Lithuania', 'US': 'United States',
