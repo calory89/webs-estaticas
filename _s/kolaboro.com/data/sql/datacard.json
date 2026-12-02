@@ -5,7 +5,7 @@
  "licence": "CC BY 4.0 (credit: Kolaboro, kolaboro.com)",
  "source": {
   "file": "/data/named.json",
-  "sha256": "89f70ff1f93e888cfd2a51a40875f5566fbcc0aa1a2d7b76ee476fd0e6d64ee7",
+  "sha256": "5ee901d631536beaca1d6746e482d0555c5a3a0a2a59706d938b5f0a3bbe60c3",
   "published": "2026-12-02",
   "snapshots": "/data/snapshots/"
  },
@@ -17,16 +17,16 @@
   {
    "table": "projects",
    "description": "One row per tracked off-plan project",
-   "rows": 6378,
+   "rows": 6438,
    "parquet": {
     "path": "/data/sql/projects.parquet",
-    "bytes": 915312,
-    "sha256": "2cc4fb79d136e8e345ee8c194d74116034eea78b89d6e758f10fe34f8e4cb502"
+    "bytes": 922872,
+    "sha256": "7e2949605a2841a14e40867380f04d7da612eb0bab57fea4ab53cff8b223240e"
    },
    "csv": {
     "path": "/data/sql/projects.csv",
-    "bytes": 3533804,
-    "sha256": "64ca986277f82f6c96a0f1366728a93288944b5873e828409c8ecf686ce0448a"
+    "bytes": 3564937,
+    "sha256": "3d5f7229a14bed01bb2fa4d8a8721b74cb15e69c9f0cfb97b6abfe2fb84969b3"
    },
    "columns": [
     {
@@ -279,16 +279,16 @@
   {
    "table": "claims",
    "description": "One row per developer claim and how it was checked",
-   "rows": 34505,
+   "rows": 34676,
    "parquet": {
     "path": "/data/sql/claims.parquet",
-    "bytes": 1100913,
-    "sha256": "865a293bcc2fb3dac18fa075bf4d5832d392d5111f01114d769bf5d3064ecc6a"
+    "bytes": 1105051,
+    "sha256": "427a20b7df5c187cbfbf4b3fa8cef21b092b89e8a8530660b241c0e33b67afa7"
    },
    "csv": {
     "path": "/data/sql/claims.csv",
-    "bytes": 8937079,
-    "sha256": "168e2b16b77251ab28dc9719b8354122564b47115e8365aa31e306ad0429969e"
+    "bytes": 8972209,
+    "sha256": "62ad97647843ea677e93c1cc62c1d09a0978bd8cd0f8eca4b3de9878cb43b07b"
    },
    "columns": [
     {
@@ -336,16 +336,16 @@
   {
    "table": "markets",
    "description": "One row per market, computed from the projects table",
-   "rows": 207,
+   "rows": 213,
    "parquet": {
     "path": "/data/sql/markets.parquet",
-    "bytes": 8638,
-    "sha256": "ca8a9b25eb1262897d2f1a82cd4d787b918313414765d010a828b955c5365702"
+    "bytes": 8708,
+    "sha256": "40ec308a9ebb9229272955f100000053ef7eb6c96d2b91acc63913d4b6d81e98"
    },
    "csv": {
     "path": "/data/sql/markets.csv",
-    "bytes": 8688,
-    "sha256": "20d7974d1b309b2e5cd41f8b3dafa314478126bb2d36a63deb059ff7dc4edaf5"
+    "bytes": 8892,
+    "sha256": "3fb1fabdc1eefa0580ade8addc0e0ed5d5c9dc8471e0f516a55c6045059b9522"
    },
    "columns": [
     {
