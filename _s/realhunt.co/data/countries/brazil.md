@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 2 December 2026, RealHunt lists 3 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 3 homes is €100,733 (€392 per m², from the 3 homes with a known size); the cheapest costs €62,683 and the most expensive €120,858. With 3 homes this is a small sample, so the median for Brazil is a rough guide.
+On 2 December 2026, RealHunt lists 3 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 3 homes is €100,733 (€392 per m², from the 3 homes with a known size); the cheapest costs €62,683 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 3 homes this is a small sample, so the median for Brazil is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 2 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -15,7 +15,23 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 | Median size | 280 m² |
 | Cheapest and most expensive | €62,683 · €120,858 |
 | Median RealHunt score (70 to 98) | 92 |
+| Taxes and fees to buy | 4–7% of the price (as of 2026) |
+| Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
+| Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
 | Date of these figures | 2 December 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: Municipal transfer tax (ITBI) paid by the buyer, set by each city and usually 2% to 3% (Rio de Janeiro 2%, São Paulo 3%); notary deed (escritura) and land registry fees on state scales, together about 1% to 2%; legal review of about 1% to 2% is advisable; the seller normally pays the agent.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://www.globalpropertyguide.com/latin-america/brazil/taxes-and-costs
+- https://www.globalpropertyguide.com/latin-america/brazil/buying-guide
+- https://www.riotimesonline.com/buying-property-brazil-foreigner-2026-guide/
+- https://gpg-pdf.chambers.com/view/826355218/195
+- https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
 ## The 3 homes, best score first
 

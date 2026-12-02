@@ -1,6 +1,6 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 2 de diciembre de 2026, RealHunt publica 4 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 4 casas es de 76.700 € (1.237 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 60.392 € y la más cara, 139.500 €. Con 4 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
+A 2 de diciembre de 2026, RealHunt publica 4 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 4 casas es de 76.700 € (1.237 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 60.392 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026). Con 4 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 2 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
@@ -15,7 +15,23 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 60.392 € · 139.500 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
+| Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
+| ¿Puede comprar un extranjero? | Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito. |
+| Impuesto anual sobre la vivienda | Impuesto sobre terrenos y edificios sobre el valor oficial de tasación, con tipos según el uso: una vivienda que no es la residencia principal registrada del dueño paga desde el 0,02%, y el suelo comercial o sin uso paga más, hasta el 1,2%. |
 | Fecha de estas cifras | 2 de diciembre de 2026 |
+
+## Gastos e impuestos
+
+- De qué se componen los gastos de compra: Tasa de transmisión del 2% del valor oficial de tasación, a menudo repartida entre comprador y vendedor según el contrato; el vendedor paga un impuesto especial del 3,3% si vende antes de cinco años (si no, un 0,5% de timbre) y la retención; un arrendamiento de terreno se inscribe por el 1% de la renta total; la comisión del agente suele pagarla el vendedor.
+
+Información general, no asesoramiento jurídico ni fiscal.
+
+Fuentes:
+- https://thethaiger.com/legal/property/buying/
+- https://www.mondaq.com/real-estate/1652126/multilaw-real-estate-guide-2025-thailand
+- https://thailand.go.th/event-detail/010_014
+- https://sansiri.com/internationalbuyers/content02.html
+- https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
 ## Las 4 casas, de mejor a peor nota
 

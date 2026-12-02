@@ -1,6 +1,6 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 2 December 2026, RealHunt lists 4 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 4 homes is €76,700 (€1,237 per m², from the 4 homes with a known size); the cheapest costs €60,392 and the most expensive €139,500. With 4 homes this is a small sample, so the median for Thailand is a rough guide.
+On 2 December 2026, RealHunt lists 4 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 4 homes is €76,700 (€1,237 per m², from the 4 homes with a known size); the cheapest costs €60,392 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 4 homes this is a small sample, so the median for Thailand is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/thailand · Updated 2 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
@@ -15,7 +15,23 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 | Median size | 140 m² |
 | Cheapest and most expensive | €60,392 · €139,500 |
 | Median RealHunt score (70 to 98) | 92 |
+| Taxes and fees to buy | 1–3% of the price (as of 2026) |
+| Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right. |
+| Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%. |
 | Date of these figures | 2 December 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: Transfer fee of 2% of the official appraised value, often split between buyer and seller as the contract says; the seller pays specific business tax of 3.3% on a sale within five years (otherwise 0.5% stamp duty) and withholding tax; a lease of land is registered for 1% of the total rent; the seller normally pays the agent.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://thethaiger.com/legal/property/buying/
+- https://www.mondaq.com/real-estate/1652126/multilaw-real-estate-guide-2025-thailand
+- https://thailand.go.th/event-detail/010_014
+- https://sansiri.com/internationalbuyers/content02.html
+- https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
 ## The 4 homes, best score first
 

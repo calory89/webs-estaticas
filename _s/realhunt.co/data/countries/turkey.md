@@ -1,6 +1,6 @@
 # Cheap homes in Turkey: key facts and every home on RealHunt
 
-On 2 December 2026, RealHunt lists 4 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 4 homes is €179,000 (€881 per m², from the 4 homes with a known size); the cheapest costs €160,000 and the most expensive €185,000. With 4 homes this is a small sample, so the median for Turkey is a rough guide.
+On 2 December 2026, RealHunt lists 4 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 4 homes is €179,000 (€881 per m², from the 4 homes with a known size); the cheapest costs €160,000 and the most expensive €185,000. Taxes and fees add about 2–5% to the price of a home in Turkey (figures as of 2026). With 4 homes this is a small sample, so the median for Turkey is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/turkey · Updated 2 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://realhunt.co/data/countries/turkey.pdf
@@ -15,7 +15,23 @@ Also as JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://rea
 | Median size | 210 m² |
 | Cheapest and most expensive | €160,000 · €185,000 |
 | Median RealHunt score (70 to 98) | 90 |
+| Taxes and fees to buy | 2–5% of the price (as of 2026) |
+| Can foreigners buy? | Yes for citizens of most countries, under reciprocity. Foreigners cannot buy in military forbidden and security zones, so a military clearance is part of the process, and one person may own at most 30 hectares in the whole country. |
+| Yearly property tax | Property tax (emlak vergisi) paid to the municipality in two instalments: for homes, 0.1% of the tax value, or 0.2% inside a metropolitan municipality. The rates stay the same in 2026, but new valuations have raised the amounts a lot in big cities. |
 | Date of these figures | 2 December 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: Title deed fee (tapu harcı) of 4% of the price, by law 2% for the buyer and 2% for the seller, though the buyer often pays all of it; a revolving fund fee at the land registry; VAT on some new buildings; legal help is optional, and the agent's fee (usually 2% to 4%) is often paid by each side.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://www.gov.uk/how-to-buy-property-in-turkey
+- https://gib.gov.tr/en/references-and-resources/frequently-asked-questions
+- https://www.globalpropertyguide.com/middle-east/turkey/buying-guide
+- https://wise.com/gb/blog/buying-land-in-turkey
+- https://www.expatfocus.com/?p=25086
 
 ## The 4 homes, best score first
 

@@ -29,6 +29,9 @@ Tamaño mediano
 Mejor nota
 95
 
+Gastos de compra
+2–4%
+
 Datos del 2 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
@@ -66,6 +69,23 @@ Chiriquí | 1 | 90.139 €
 Panamá Oeste | 1 | 143.859 €
 San Carlos | 1 | 145.680 €
 
+### Gastos de compra y normas para extranjeros en Panamá
+
+Gastos de compra
+2–4%
+
+¿Pueden comprar los extranjeros? Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas.
+
+Los impuestos y gastos añaden alrededor de un 2 a 4 % al precio: Impuesto de transferencia (ITBI) del 2% sobre el mayor entre el precio y el valor catastral, que suele pagar el vendedor, quien además adelanta un 3% sobre la ganancia; el comprador paga de un 2% a un 4% entre abogado, escritura ante notario y Registro Público; las viviendas nuevas compradas al promotor tienen su propio impuesto de transferencia progresivo. En la vivienda mediana de esta página (143.859 €) son de 2.877 € a 5.754 €, es decir, de 146.736 € a 149.613 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 800 € a 1.600 €; sobre 80.000 €, de 1.600 € a 3.200 €; sobre 150.000 €, de 3.000 € a 6.000 €.
+
+Impuesto anual sobre la propiedad: Impuesto progresivo sobre el valor registrado. Una vivienda principal registrada no paga nada por los primeros 120.000 US$, un 0,5% desde ahí hasta 700.000 US$ y un 0,7% por encima; los demás inmuebles pagan tipos más altos, hasta un 1% aproximadamente.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - En conjunto, estas viviendas puntúan más bajo en precio (43/100 de media) y más alto en espacio (96/100).
@@ -79,6 +99,14 @@ Los precios de venta van de 90.139 € a 145.680 € entre 3 viviendas. La med
 #### ¿Cuál es la casa más barata en venta en Panamá?
 
 Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí, en David, anunciada por 90.139 €, con 179 m² y 3 dormitorios. Su nota en RealHunt es 95.
+
+#### ¿Pueden los extranjeros comprar una casa en Panamá?
+
+Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas.
+
+#### ¿Cuáles son los gastos de compra en Panamá?
+
+Alrededor de un 2 a 4 % además del precio: Impuesto de transferencia (ITBI) del 2% sobre el mayor entre el precio y el valor catastral, que suele pagar el vendedor, quien además adelanta un 3% sobre la ganancia; el comprador paga de un 2% a un 4% entre abogado, escritura ante notario y Registro Público; las viviendas nuevas compradas al promotor tienen su propio impuesto de transferencia progresivo. En la vivienda mediana de esta página (143.859 €) son de 2.877 € a 5.754 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Panamá
 

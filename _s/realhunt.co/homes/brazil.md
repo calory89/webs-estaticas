@@ -29,6 +29,9 @@ Median size
 Top score
 94
 
+Buying costs
+4–7%
+
 Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
@@ -66,6 +69,23 @@ Rio de Janeiro | 1 | €62,683
 São Paulo State | 1 | €100,733
 São Paulo | 1 | €120,858
 
+### Buying costs and rules for foreigners in Brazil
+
+Buying costs
+4–7%
+
+Can foreigners buy? Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval.
+
+Taxes and fees add about 4 to 7% to the price: Municipal transfer tax (ITBI) paid by the buyer, set by each city and usually 2% to 3% (Rio de Janeiro 2%, São Paulo 3%); notary deed (escritura) and land registry fees on state scales, together about 1% to 2%; legal review of about 1% to 2% is advisable; the seller normally pays the agent. On the median home on this page (€100,733) that is €4,029 to €7,051, so €104,762 to €107,784 in all.
+
+At the same percentages: on €40,000, €1,600 to €2,800; on €80,000, €3,200 to €5,600; on €150,000, €6,000 to €10,500.
+
+Yearly property tax: IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on price (63/100 on average) and highest on price per m² (97/100).
@@ -79,6 +99,14 @@ Asking prices run from €62,683 to €120,858 across 3 homes. The median is €
 #### What is the cheapest house for sale in Brazil?
 
 4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro in Cabo Frio, listed at €62,683, 160 m², 4 bedrooms. Its RealHunt score is 88.
+
+#### Can foreigners buy a house in Brazil?
+
+Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval.
+
+#### What are the buying costs in Brazil?
+
+About 4 to 7% on top of the price: Municipal transfer tax (ITBI) paid by the buyer, set by each city and usually 2% to 3% (Rio de Janeiro 2%, São Paulo 3%); notary deed (escritura) and land registry fees on state scales, together about 1% to 2%; legal review of about 1% to 2% is advisable; the seller normally pays the agent. On the median home on this page (€100,733) that is €4,029 to €7,051. General information, not tax advice.
 
 ### More searches in Brazil
 

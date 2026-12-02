@@ -10,6 +10,10 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 3 viviendas desde 60.392 € mediana 65.664 €
 
 RealHunt tiene hoy 3 casas en venta en Tailandia, con precios de 60.392 € a 139.500 €. La más barata cuesta 60.392 €: [Casa adosada esquinera amueblada con piscina y aire acondicionado en Min Buri, Bangkok](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k), en Min Buri (140 m², 3 dormitorios). El precio mediano es de 65.664 € (469 €/m²), frente a 117.200 € (1.055 €/m²) de las 1366 viviendas de RealHunt en 30 países.
+¿Puedes comprar aquí? Lee esto primero
+Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Tailandia
 
 Viviendas
 3
@@ -28,6 +32,9 @@ Tamaño mediano
 
 Mejor nota
 94
+
+Gastos de compra
+1–3%
 
 Compradores extranjeros
 Con límites
@@ -69,6 +76,24 @@ Bangkok | 1 | 60.392 €
 Chiang Mai | 1 | 65.664 €
 Prachuap Khiri Khan | 1 | 139.500 €
 
+### Gastos de compra y normas para extranjeros en Tailandia
+
+Gastos de compra
+1–3%
+
+Compradores extranjeros
+Con límites
+
+Los impuestos y gastos añaden alrededor de un 1 a 3 % al precio: Tasa de transmisión del 2% del valor oficial de tasación, a menudo repartida entre comprador y vendedor según el contrato; el vendedor paga un impuesto especial del 3,3% si vende antes de cinco años (si no, un 0,5% de timbre) y la retención; un arrendamiento de terreno se inscribe por el 1% de la renta total; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (65.664 €) son de 657 € a 1.970 €, es decir, de 66.321 € a 67.634 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 400 € a 1.200 €; sobre 80.000 €, de 800 € a 2.400 €; sobre 150.000 €, de 1.500 € a 4.500 €.
+
+Impuesto anual sobre la propiedad: Impuesto sobre terrenos y edificios sobre el valor oficial de tasación, con tipos según el uso: una vivienda que no es la residencia principal registrada del dueño paga desde el 0,02%, y el suelo comercial o sin uso paga más, hasta el 1,2%.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - 1 está en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
@@ -84,6 +109,14 @@ Los precios de venta van de 60.392 € a 139.500 € entre 3 viviendas. La med
 #### ¿Cuál es la casa más barata en venta en Tailandia?
 
 Casa adosada esquinera amueblada con piscina y aire acondicionado en Min Buri, Bangkok, en Min Buri, anunciada por 60.392 €, con 140 m² y 3 dormitorios. Su nota en RealHunt es 92.
+
+#### ¿Pueden los extranjeros comprar una casa en Tailandia?
+
+Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito.
+
+#### ¿Cuáles son los gastos de compra en Tailandia?
+
+Alrededor de un 1 a 3 % además del precio: Tasa de transmisión del 2% del valor oficial de tasación, a menudo repartida entre comprador y vendedor según el contrato; el vendedor paga un impuesto especial del 3,3% si vende antes de cinco años (si no, un 0,5% de timbre) y la retención; un arrendamiento de terreno se inscribe por el 1% de la renta total; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (65.664 €) son de 657 € a 1.970 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Tailandia
 

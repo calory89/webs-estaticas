@@ -29,6 +29,9 @@ Median size
 Top score
 95
 
+Buying costs
+2–4%
+
 Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
@@ -66,6 +69,23 @@ Chiriquí | 1 | €90,139
 Panamá Oeste | 1 | €143,859
 San Carlos | 1 | €145,680
 
+### Buying costs and rules for foreigners in Panama
+
+Buying costs
+2–4%
+
+Can foreigners buy? Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas.
+
+Taxes and fees add about 2 to 4% to the price: Transfer tax (ITBI) of 2% of the higher of the price and the cadastral value, usually paid by the seller, who also makes a 3% advance payment on the capital gain; the buyer pays about 2% to 4% in legal fees, notary deed and Public Registry fees; new homes bought from a developer have their own progressive transfer tax. On the median home on this page (€143,859) that is €2,877 to €5,754, so €146,736 to €149,613 in all.
+
+At the same percentages: on €40,000, €800 to €1,600; on €80,000, €1,600 to €3,200; on €150,000, €3,000 to €6,000.
+
+Yearly property tax: Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on price (43/100 on average) and highest on space (96/100).
@@ -79,6 +99,14 @@ Asking prices run from €90,139 to €145,680 across 3 homes. The median is €
 #### What is the cheapest house for sale in Panama?
 
 Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí in David, listed at €90,139, 179 m², 3 bedrooms. Its RealHunt score is 95.
+
+#### Can foreigners buy a house in Panama?
+
+Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas.
+
+#### What are the buying costs in Panama?
+
+About 2 to 4% on top of the price: Transfer tax (ITBI) of 2% of the higher of the price and the cadastral value, usually paid by the seller, who also makes a 3% advance payment on the capital gain; the buyer pays about 2% to 4% in legal fees, notary deed and Public Registry fees; new homes bought from a developer have their own progressive transfer tax. On the median home on this page (€143,859) that is €2,877 to €5,754. General information, not tax advice.
 
 ### More searches in Panama
 

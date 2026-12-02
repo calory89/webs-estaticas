@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 1366 homes in 30 countries (a country counts from 3 homes). Updated 2026-12-02 20:04 UTC.
+Today: 1366 homes in 30 countries (a country counts from 3 homes). Updated 2026-12-02 20:34 UTC.
 
 ## Key pages
 
@@ -219,9 +219,9 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Dominican Republic](https://realhunt.co/homes/dominican-republic): 5 homes from €150,000, median €201,200 (€2,282/m²); buying costs about 4.25 to 7% on top of the price (small sample). Text: https://realhunt.co/homes/dominican-republic.md. Data: https://realhunt.co/data/countries/dominican-republic.json, https://realhunt.co/data/countries/dominican-republic.md
 - [Slovenia](https://realhunt.co/homes/slovenia): 5 homes from €105,000, median €140,000 (€1,048/m²) (small sample). Text: https://realhunt.co/homes/slovenia.md. Data: https://realhunt.co/data/countries/slovenia.json, https://realhunt.co/data/countries/slovenia.md
 - [Ireland](https://realhunt.co/homes/ireland): 4 homes from €170,000, median €230,000 (€2,255/m²); buying costs about 2.5 to 3.5% on top of the price (small sample). Text: https://realhunt.co/homes/ireland.md. Data: https://realhunt.co/data/countries/ireland.json, https://realhunt.co/data/countries/ireland.md
-- [Thailand](https://realhunt.co/homes/thailand): 4 homes from €60,392, median €76,700 (€1,237/m²) (small sample). Text: https://realhunt.co/homes/thailand.md. Data: https://realhunt.co/data/countries/thailand.json, https://realhunt.co/data/countries/thailand.md
-- [Turkey](https://realhunt.co/homes/turkey): 4 homes from €160,000, median €179,000 (€881/m²) (small sample). Text: https://realhunt.co/homes/turkey.md. Data: https://realhunt.co/data/countries/turkey.json, https://realhunt.co/data/countries/turkey.md
-- [Brazil](https://realhunt.co/homes/brazil): 3 homes from €62,683, median €100,733 (€392/m²) (small sample). Text: https://realhunt.co/homes/brazil.md. Data: https://realhunt.co/data/countries/brazil.json, https://realhunt.co/data/countries/brazil.md
+- [Thailand](https://realhunt.co/homes/thailand): 4 homes from €60,392, median €76,700 (€1,237/m²); buying costs about 1 to 3% on top of the price (small sample). Text: https://realhunt.co/homes/thailand.md. Data: https://realhunt.co/data/countries/thailand.json, https://realhunt.co/data/countries/thailand.md
+- [Turkey](https://realhunt.co/homes/turkey): 4 homes from €160,000, median €179,000 (€881/m²); buying costs about 2 to 5% on top of the price (small sample). Text: https://realhunt.co/homes/turkey.md. Data: https://realhunt.co/data/countries/turkey.json, https://realhunt.co/data/countries/turkey.md
+- [Brazil](https://realhunt.co/homes/brazil): 3 homes from €62,683, median €100,733 (€392/m²); buying costs about 4 to 7% on top of the price (small sample). Text: https://realhunt.co/homes/brazil.md. Data: https://realhunt.co/data/countries/brazil.json, https://realhunt.co/data/countries/brazil.md
 - [Colombia](https://realhunt.co/homes/colombia): 3 homes from €165,200, median €176,300 (€1,377/m²) (small sample). Text: https://realhunt.co/homes/colombia.md. Data: https://realhunt.co/data/countries/colombia.json, https://realhunt.co/data/countries/colombia.md
 - [Czech Republic](https://realhunt.co/homes/czech-republic): 3 homes from €130,900, median €159,600 (€1,464/m²) (small sample). Text: https://realhunt.co/homes/czech-republic.md. Data: https://realhunt.co/data/countries/czech-republic.json, https://realhunt.co/data/countries/czech-republic.md
-- [Panama](https://realhunt.co/homes/panama): 3 homes from €90,139, median €143,859 (€504/m²) (small sample). Text: https://realhunt.co/homes/panama.md. Data: https://realhunt.co/data/countries/panama.json, https://realhunt.co/data/countries/panama.md
+- [Panama](https://realhunt.co/homes/panama): 3 homes from €90,139, median €143,859 (€504/m²); buying costs about 2 to 4% on top of the price (small sample). Text: https://realhunt.co/homes/panama.md. Data: https://realhunt.co/data/countries/panama.json, https://realhunt.co/data/countries/panama.md

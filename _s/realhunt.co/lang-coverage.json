@@ -5,7 +5,7 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 26,
+    "country": 30,
     "gfeature": 37,
     "ccyBand": 22,
     "gband": 5,
@@ -15,10 +15,10 @@
     "area": 16,
     "beds": 39,
     "ptype": 13,
-    "regionBand": 71,
+    "regionBand": 70,
     "near": 15,
     "combo": 49,
-    "region": 54,
+    "region": 51,
     "town": 9
    },
    "by_country": {
@@ -26,7 +26,7 @@
     "denmark": 53,
     "spain": 89,
     "united-states": 43,
-    "italy": 84,
+    "italy": 80,
     "greece": 43,
     "sweden": 26,
     "poland": 16,
@@ -46,8 +46,12 @@
     "dominican-republic": 2,
     "slovenia": 1,
     "ireland": 1,
+    "turkey": 1,
+    "brazil": 1,
     "colombia": 1,
     "czech-republic": 1,
+    "panama": 1,
+    "thailand": 1,
     "all countries": 64
    },
    "homes": 1340,
@@ -55,52 +59,20 @@
    "not_published": 248,
    "not_published_sample": [
     {
-     "path": "/homes/panama",
-     "why": "buying rules of panama not translated"
+     "path": "/homes/italy/abruzzo",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/homes/panama/under-150000",
-     "why": "buying rules of panama not translated"
+     "path": "/homes/italy/lake-como",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/homes/thailand",
-     "why": "buying rules of thailand not translated"
+     "path": "/homes/italy/lazio/under-50000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/homes/thailand/under-150000",
-     "why": "buying rules of thailand not translated"
-    },
-    {
-     "path": "/homes/brazil",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/brazil/under-150000",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/under-200000",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/by-the-sea",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-turkey",
-     "why": "buying rules of turkey not translated"
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (640)"
     },
     {
      "path": "/homes/italy/sicily/under-50000",
@@ -293,6 +265,38 @@
     {
      "path": "/cheap-houses/unusual-buildings-in-italy",
      "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/village-houses-under-50000-in-france",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-dominican-republic",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-finland",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-uruguay",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-fibre-internet-in-denmark",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-finland",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-sweden",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-bulgaria",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -300,16 +304,16 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 26,
+    "country": 30,
     "ccyBand": 22,
     "gband": 5,
-    "band": 58,
+    "band": 57,
     "setting": 23,
     "area": 16,
     "beds": 39,
     "ptype": 13,
-    "regionBand": 74,
-    "region": 55,
+    "regionBand": 72,
+    "region": 54,
     "town": 9
    },
    "by_country": {
@@ -317,11 +321,11 @@
     "denmark": 34,
     "spain": 55,
     "united-states": 24,
-    "italy": 51,
+    "italy": 49,
     "greece": 18,
     "sweden": 13,
     "poland": 3,
-    "japan": 16,
+    "japan": 14,
     "portugal": 9,
     "canada": 14,
     "germany": 8,
@@ -337,8 +341,12 @@
     "dominican-republic": 2,
     "slovenia": 1,
     "ireland": 1,
+    "turkey": 1,
+    "brazil": 1,
     "colombia": 1,
     "czech-republic": 1,
+    "panama": 1,
+    "thailand": 1,
     "all countries": 9
    },
    "homes": 1340,
@@ -346,40 +354,20 @@
    "not_published": 146,
    "not_published_sample": [
     {
-     "path": "/homes/panama",
-     "why": "buying rules of panama not translated"
+     "path": "/homes/italy/tuscany/under-80000",
+     "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/panama/under-150000",
-     "why": "buying rules of panama not translated"
+     "path": "/homes/italy/under-20000",
+     "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/thailand",
-     "why": "buying rules of thailand not translated"
+     "path": "/homes/japan/kansai/under-50000",
+     "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/thailand/under-150000",
-     "why": "buying rules of thailand not translated"
-    },
-    {
-     "path": "/homes/brazil",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/brazil/under-150000",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/under-200000",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/by-the-sea",
-     "why": "buying rules of turkey not translated"
+     "path": "/homes/japan/wakayama",
+     "why": "over the page budget of the language (340)"
     },
     {
      "path": "/homes/poland/houses",
@@ -584,6 +572,26 @@
     {
      "path": "/homes/italy/umbria/under-80000",
      "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/japan/kanto",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/japan/wakayama/under-50000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/mexico/by-the-sea",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/poland/under-60000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/portugal/guarda/under-150000",
+     "why": "over the page budget of the language (340)"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -591,7 +599,7 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 26,
+    "country": 30,
     "gfeature": 37,
     "ccyBand": 22,
     "gband": 5,
@@ -601,10 +609,10 @@
     "area": 16,
     "beds": 39,
     "ptype": 13,
-    "regionBand": 71,
+    "regionBand": 70,
     "near": 15,
     "combo": 49,
-    "region": 54,
+    "region": 51,
     "town": 9
    },
    "by_country": {
@@ -612,7 +620,7 @@
     "denmark": 53,
     "spain": 89,
     "united-states": 43,
-    "italy": 84,
+    "italy": 80,
     "greece": 43,
     "sweden": 26,
     "poland": 16,
@@ -632,8 +640,12 @@
     "dominican-republic": 2,
     "slovenia": 1,
     "ireland": 1,
+    "turkey": 1,
+    "brazil": 1,
     "colombia": 1,
     "czech-republic": 1,
+    "panama": 1,
+    "thailand": 1,
     "all countries": 64
    },
    "homes": 1340,
@@ -641,52 +653,20 @@
    "not_published": 248,
    "not_published_sample": [
     {
-     "path": "/homes/panama",
-     "why": "buying rules of panama not translated"
+     "path": "/homes/italy/abruzzo",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/homes/panama/under-150000",
-     "why": "buying rules of panama not translated"
+     "path": "/homes/italy/lake-como",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/homes/thailand",
-     "why": "buying rules of thailand not translated"
+     "path": "/homes/italy/lazio/under-50000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/homes/thailand/under-150000",
-     "why": "buying rules of thailand not translated"
-    },
-    {
-     "path": "/homes/brazil",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/brazil/under-150000",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/under-200000",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/by-the-sea",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-turkey",
-     "why": "buying rules of turkey not translated"
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (640)"
     },
     {
      "path": "/homes/italy/sicily/under-50000",
@@ -879,6 +859,38 @@
     {
      "path": "/cheap-houses/unusual-buildings-in-italy",
      "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/village-houses-under-50000-in-france",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-dominican-republic",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-finland",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-uruguay",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-fibre-internet-in-denmark",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-finland",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-sweden",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-bulgaria",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -886,12 +898,12 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 26,
+    "country": 30,
     "gfeature": 37,
     "ccyBand": 22,
     "gband": 5,
     "band": 55,
-    "feature": 203,
+    "feature": 199,
     "setting": 22,
     "area": 16,
     "beds": 36,
@@ -905,20 +917,20 @@
    "by_country": {
     "france": 70,
     "denmark": 52,
-    "spain": 89,
+    "spain": 88,
     "united-states": 43,
-    "italy": 80,
+    "italy": 79,
     "greece": 43,
     "sweden": 26,
     "poland": 16,
     "japan": 32,
-    "portugal": 21,
+    "portugal": 20,
     "canada": 18,
     "germany": 8,
     "netherlands": 6,
     "bulgaria": 11,
     "switzerland": 6,
-    "finland": 9,
+    "finland": 8,
     "mexico": 6,
     "romania": 8,
     "united-kingdom": 3,
@@ -927,8 +939,12 @@
     "dominican-republic": 1,
     "slovenia": 1,
     "ireland": 1,
+    "turkey": 1,
+    "brazil": 1,
     "colombia": 1,
     "czech-republic": 1,
+    "panama": 1,
+    "thailand": 1,
     "all countries": 64
    },
    "homes": 1340,
@@ -936,52 +952,20 @@
    "not_published": 268,
    "not_published_sample": [
     {
-     "path": "/homes/panama",
-     "why": "buying rules of panama not translated"
+     "path": "/cheap-houses/with-land-in-italy",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/panama/under-150000",
-     "why": "buying rules of panama not translated"
+     "path": "/cheap-houses/with-land-in-spain",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/thailand",
-     "why": "buying rules of thailand not translated"
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/thailand/under-150000",
-     "why": "buying rules of thailand not translated"
-    },
-    {
-     "path": "/homes/brazil",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/brazil/under-150000",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/under-200000",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/by-the-sea",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-turkey",
-     "why": "buying rules of turkey not translated"
+     "path": "/cheap-houses/with-sauna-in-finland",
+     "why": "over the page budget of the language (620)"
     },
     {
      "path": "/cheap-houses/with-sea-view-in-bulgaria",
@@ -1173,6 +1157,38 @@
     },
     {
      "path": "/cheap-houses/near-an-airport-in-portugal",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/near-the-beach-in-dominican-republic",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/near-the-beach-in-spain",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-sweden",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-canada",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-poland",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-netherlands",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-united-kingdom",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1181,12 +1197,12 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 26,
+    "country": 30,
     "gfeature": 37,
     "ccyBand": 22,
     "gband": 5,
     "band": 55,
-    "feature": 203,
+    "feature": 199,
     "setting": 22,
     "area": 16,
     "beds": 36,
@@ -1200,20 +1216,20 @@
    "by_country": {
     "france": 70,
     "denmark": 52,
-    "spain": 89,
+    "spain": 88,
     "united-states": 43,
-    "italy": 80,
+    "italy": 79,
     "greece": 43,
     "sweden": 26,
     "poland": 16,
     "japan": 32,
-    "portugal": 21,
+    "portugal": 20,
     "canada": 18,
     "germany": 8,
     "netherlands": 6,
     "bulgaria": 11,
     "switzerland": 6,
-    "finland": 9,
+    "finland": 8,
     "mexico": 6,
     "romania": 8,
     "united-kingdom": 3,
@@ -1222,8 +1238,12 @@
     "dominican-republic": 1,
     "slovenia": 1,
     "ireland": 1,
+    "turkey": 1,
+    "brazil": 1,
     "colombia": 1,
     "czech-republic": 1,
+    "panama": 1,
+    "thailand": 1,
     "all countries": 64
    },
    "homes": 1340,
@@ -1231,52 +1251,20 @@
    "not_published": 268,
    "not_published_sample": [
     {
-     "path": "/homes/panama",
-     "why": "buying rules of panama not translated"
+     "path": "/cheap-houses/with-land-in-italy",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/panama/under-150000",
-     "why": "buying rules of panama not translated"
+     "path": "/cheap-houses/with-land-in-spain",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/thailand",
-     "why": "buying rules of thailand not translated"
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/thailand/under-150000",
-     "why": "buying rules of thailand not translated"
-    },
-    {
-     "path": "/homes/brazil",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/brazil/under-150000",
-     "why": "buying rules of brazil not translated"
-    },
-    {
-     "path": "/homes/turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/under-200000",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/homes/turkey/by-the-sea",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-turkey",
-     "why": "buying rules of turkey not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-turkey",
-     "why": "buying rules of turkey not translated"
+     "path": "/cheap-houses/with-sauna-in-finland",
+     "why": "over the page budget of the language (620)"
     },
     {
      "path": "/cheap-houses/with-sea-view-in-bulgaria",
@@ -1468,6 +1456,38 @@
     },
     {
      "path": "/cheap-houses/near-an-airport-in-portugal",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/near-the-beach-in-dominican-republic",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/near-the-beach-in-spain",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-sweden",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-canada",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-poland",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-netherlands",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-united-kingdom",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1478,6 +1498,6 @@
   "english_pages_linked": 646,
   "spanish_pages_linked": 646
  },
- "home_pages_linked": 2608,
+ "home_pages_linked": 2634,
  "failures": []
 }

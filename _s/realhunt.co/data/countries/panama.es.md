@@ -1,6 +1,6 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 2 de diciembre de 2026, RealHunt publica 3 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 3 casas es de 143.859 € (504 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 90.139 € y la más cara, 145.680 €. Con 3 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
+A 2 de diciembre de 2026, RealHunt publica 3 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 3 casas es de 143.859 € (504 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 90.139 € y la más cara, 145.680 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026). Con 3 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 2 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
@@ -15,7 +15,23 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 | Superficie mediana | 265 m² |
 | La más barata y la más cara | 90.139 € · 145.680 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
+| Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
+| ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
+| Impuesto anual sobre la vivienda | Impuesto progresivo sobre el valor registrado. Una vivienda principal registrada no paga nada por los primeros 120.000 US$, un 0,5% desde ahí hasta 700.000 US$ y un 0,7% por encima; los demás inmuebles pagan tipos más altos, hasta un 1% aproximadamente. |
 | Fecha de estas cifras | 2 de diciembre de 2026 |
+
+## Gastos e impuestos
+
+- De qué se componen los gastos de compra: Impuesto de transferencia (ITBI) del 2% sobre el mayor entre el precio y el valor catastral, que suele pagar el vendedor, quien además adelanta un 3% sobre la ganancia; el comprador paga de un 2% a un 4% entre abogado, escritura ante notario y Registro Público; las viviendas nuevas compradas al promotor tienen su propio impuesto de transferencia progresivo.
+
+Información general, no asesoramiento jurídico ni fiscal.
+
+Fuentes:
+- https://www.globalpropertyguide.com/latin-america/panama/taxes-and-costs
+- https://www.globalpropertyguide.com/Latin-America/Panama/Buying-Guide
+- https://kraemerlaw.com/en/articles/panama-real-estate-taxes-guide/
+- https://www.avenidabalboa.com/en/buying-apartment-panama-guide
+- https://www.expatfocus.com/panama/guide/panama-selling-property
 
 ## Las 3 casas, de mejor a peor nota
 

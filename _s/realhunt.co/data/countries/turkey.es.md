@@ -1,6 +1,6 @@
 # Casas baratas en Turquía: datos clave y todas las casas de RealHunt
 
-A 2 de diciembre de 2026, RealHunt publica 4 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 4 casas es de 179.000 € (881 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 160.000 € y la más cara, 185.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
+A 2 de diciembre de 2026, RealHunt publica 4 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 4 casas es de 179.000 € (881 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 160.000 € y la más cara, 185.000 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Turquía (cifras de 2026). Con 4 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/turkey · Actualizado el 2 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://realhunt.co/data/countries/turkey.es.pdf
@@ -15,7 +15,23 @@ También en JSON: https://realhunt.co/data/countries/turkey.json · PDF: https:/
 | Superficie mediana | 210 m² |
 | La más barata y la más cara | 160.000 € · 185.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
+| Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
+| ¿Puede comprar un extranjero? | Sí para ciudadanos de la mayoría de los países, con reciprocidad. Los extranjeros no pueden comprar en zonas militares prohibidas ni de seguridad, por lo que una autorización militar forma parte del proceso, y una persona puede tener como máximo 30 hectáreas en todo el país. |
+| Impuesto anual sobre la vivienda | Impuesto sobre la propiedad (emlak vergisi) que se paga al ayuntamiento en dos plazos: para viviendas, el 0,1% del valor fiscal, o el 0,2% dentro de un municipio metropolitano. Los tipos no cambian en 2026, pero las nuevas valoraciones han subido mucho las cuotas en las grandes ciudades. |
 | Fecha de estas cifras | 2 de diciembre de 2026 |
+
+## Gastos e impuestos
+
+- De qué se componen los gastos de compra: Tasa de escritura (tapu harcı) del 4% del precio, por ley un 2% para el comprador y un 2% para el vendedor, aunque a menudo la paga entera el comprador; una tasa del fondo rotatorio en el registro; IVA en algunas obras nuevas; la ayuda legal es opcional, y la comisión del agente (normalmente del 2% al 4%) suele pagarla cada parte.
+
+Información general, no asesoramiento jurídico ni fiscal.
+
+Fuentes:
+- https://www.gov.uk/how-to-buy-property-in-turkey
+- https://gib.gov.tr/en/references-and-resources/frequently-asked-questions
+- https://www.globalpropertyguide.com/middle-east/turkey/buying-guide
+- https://wise.com/gb/blog/buying-land-in-turkey
+- https://www.expatfocus.com/?p=25086
 
 ## Las 4 casas, de mejor a peor nota
 

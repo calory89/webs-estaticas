@@ -35,6 +35,9 @@ Median size
 Top score
 90
 
+Buying costs
+2–5%
+
 Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
@@ -66,6 +69,23 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Scores: 87 to 90 out of 98. The best rated: [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k).
 - Newest, added 29 November 2026: [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k). 4 of these homes were added in the last 30 days.
 
+### Buying costs and rules for foreigners in Turkey
+
+Buying costs
+2–5%
+
+Can foreigners buy? Yes for citizens of most countries, under reciprocity. Foreigners cannot buy in military forbidden and security zones, so a military clearance is part of the process, and one person may own at most 30 hectares in the whole country.
+
+Taxes and fees add about 2 to 5% to the price: Title deed fee (tapu harcı) of 4% of the price, by law 2% for the buyer and 2% for the seller, though the buyer often pays all of it; a revolving fund fee at the land registry; VAT on some new buildings; legal help is optional, and the agent's fee (usually 2% to 4%) is often paid by each side. On the median home on this page (€179,000) that is €3,580 to €8,950, so €182,580 to €187,950 in all.
+
+At the same percentages: on €40,000, €800 to €2,000; on €80,000, €1,600 to €4,000; on €150,000, €3,000 to €7,500.
+
+Yearly property tax: Property tax (emlak vergisi) paid to the municipality in two instalments: for homes, 0.1% of the tax value, or 0.2% inside a metropolitan municipality. The rates stay the same in 2026, but new valuations have raised the amounts a lot in big cities.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on price (18/100 on average) and highest on extras (97/100).
@@ -79,6 +99,14 @@ Asking prices run from €160,000 to €185,000 across 4 homes. The median is �
 #### What is the cheapest house for sale in Turkey?
 
 Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya in Kadriye, listed at €160,000, 195 m², 4 bedrooms. Its RealHunt score is 90.
+
+#### Can foreigners buy a house in Turkey?
+
+Yes for citizens of most countries, under reciprocity. Foreigners cannot buy in military forbidden and security zones, so a military clearance is part of the process, and one person may own at most 30 hectares in the whole country.
+
+#### What are the buying costs in Turkey?
+
+About 2 to 5% on top of the price: Title deed fee (tapu harcı) of 4% of the price, by law 2% for the buyer and 2% for the seller, though the buyer often pays all of it; a revolving fund fee at the land registry; VAT on some new buildings; legal help is optional, and the agent's fee (usually 2% to 4%) is often paid by each side. On the median home on this page (€179,000) that is €3,580 to €8,950. General information, not tax advice.
 
 ### More searches in Turkey
 

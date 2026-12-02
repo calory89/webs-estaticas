@@ -10,6 +10,10 @@ List last changed 28 November 2026. Jump to the homes
 3 homes from €60,392 median €65,664
 
 RealHunt lists 3 houses for sale in Thailand today, priced from €60,392 to €139,500. The cheapest costs €60,392: [Furnished corner townhouse with pool and air conditioning in Min Buri, Bangkok](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k), in Min Buri (140 m², 3 bedrooms). The median price is €65,664 (€469/m²), against €117,200 (€1,055/m²) for the 1366 homes on RealHunt in 30 countries.
+Can you buy here? Read this first
+Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Thailand
 
 Homes
 3
@@ -28,6 +32,9 @@ Median size
 
 Top score
 94
+
+Buying costs
+1–3%
 
 Foreign buyers
 Some limits
@@ -69,6 +76,24 @@ Bangkok | 1 | €60,392
 Chiang Mai | 1 | €65,664
 Prachuap Khiri Khan | 1 | €139,500
 
+### Buying costs and rules for foreigners in Thailand
+
+Buying costs
+1–3%
+
+Foreign buyers
+Some limits
+
+Taxes and fees add about 1 to 3% to the price: Transfer fee of 2% of the official appraised value, often split between buyer and seller as the contract says; the seller pays specific business tax of 3.3% on a sale within five years (otherwise 0.5% stamp duty) and withholding tax; a lease of land is registered for 1% of the total rent; the seller normally pays the agent. On the median home on this page (€65,664) that is €657 to €1,970, so €66,321 to €67,634 in all.
+
+At the same percentages: on €40,000, €400 to €1,200; on €80,000, €800 to €2,400; on €150,000, €1,500 to €4,500.
+
+Yearly property tax: Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - 1 is in a shared building or complex but the listing does not state the community fee: ask for it in writing.
@@ -84,6 +109,14 @@ Asking prices run from €60,392 to €139,500 across 3 homes. The median is €
 #### What is the cheapest house for sale in Thailand?
 
 Furnished corner townhouse with pool and air conditioning in Min Buri, Bangkok in Min Buri, listed at €60,392, 140 m², 3 bedrooms. Its RealHunt score is 92.
+
+#### Can foreigners buy a house in Thailand?
+
+Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right.
+
+#### What are the buying costs in Thailand?
+
+About 1 to 3% on top of the price: Transfer fee of 2% of the official appraised value, often split between buyer and seller as the contract says; the seller pays specific business tax of 3.3% on a sale within five years (otherwise 0.5% stamp duty) and withholding tax; a lease of land is registered for 1% of the total rent; the seller normally pays the agent. On the median home on this page (€65,664) that is €657 to €1,970. General information, not tax advice.
 
 ### More searches in Thailand
 

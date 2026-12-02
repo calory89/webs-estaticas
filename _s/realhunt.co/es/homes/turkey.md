@@ -35,6 +35,9 @@ Tamaño mediano
 Mejor nota
 90
 
+Gastos de compra
+2–5%
+
 Datos del 2 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
@@ -66,6 +69,23 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Notas: de 87 a 90 sobre 98. La de mejor nota: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k).
 - La más reciente, añadida el 29 de noviembre de 2026: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k). 4 de estas viviendas se añadieron en los últimos 30 días.
 
+### Gastos de compra y normas para extranjeros en Turquía
+
+Gastos de compra
+2–5%
+
+¿Pueden comprar los extranjeros? Sí para ciudadanos de la mayoría de los países, con reciprocidad. Los extranjeros no pueden comprar en zonas militares prohibidas ni de seguridad, por lo que una autorización militar forma parte del proceso, y una persona puede tener como máximo 30 hectáreas en todo el país.
+
+Los impuestos y gastos añaden alrededor de un 2 a 5 % al precio: Tasa de escritura (tapu harcı) del 4% del precio, por ley un 2% para el comprador y un 2% para el vendedor, aunque a menudo la paga entera el comprador; una tasa del fondo rotatorio en el registro; IVA en algunas obras nuevas; la ayuda legal es opcional, y la comisión del agente (normalmente del 2% al 4%) suele pagarla cada parte. En la vivienda mediana de esta página (179.000 €) son de 3.580 € a 8.950 €, es decir, de 182.580 € a 187.950 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 800 € a 2.000 €; sobre 80.000 €, de 1.600 € a 4.000 €; sobre 150.000 €, de 3.000 € a 7.500 €.
+
+Impuesto anual sobre la propiedad: Impuesto sobre la propiedad (emlak vergisi) que se paga al ayuntamiento en dos plazos: para viviendas, el 0,1% del valor fiscal, o el 0,2% dentro de un municipio metropolitano. Los tipos no cambian en 2026, pero las nuevas valoraciones han subido mucho las cuotas en las grandes ciudades.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - En conjunto, estas viviendas puntúan más bajo en precio (18/100 de media) y más alto en extras (97/100).
@@ -79,6 +99,14 @@ Los precios de venta van de 160.000 € a 185.000 € entre 4 viviendas. La me
 #### ¿Cuál es la casa más barata en venta en Turquía?
 
 Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya, en Kadriye, anunciada por 160.000 €, con 195 m² y 4 dormitorios. Su nota en RealHunt es 90.
+
+#### ¿Pueden los extranjeros comprar una casa en Turquía?
+
+Sí para ciudadanos de la mayoría de los países, con reciprocidad. Los extranjeros no pueden comprar en zonas militares prohibidas ni de seguridad, por lo que una autorización militar forma parte del proceso, y una persona puede tener como máximo 30 hectáreas en todo el país.
+
+#### ¿Cuáles son los gastos de compra en Turquía?
+
+Alrededor de un 2 a 5 % además del precio: Tasa de escritura (tapu harcı) del 4% del precio, por ley un 2% para el comprador y un 2% para el vendedor, aunque a menudo la paga entera el comprador; una tasa del fondo rotatorio en el registro; IVA en algunas obras nuevas; la ayuda legal es opcional, y la comisión del agente (normalmente del 2% al 4%) suele pagarla cada parte. En la vivienda mediana de esta página (179.000 €) son de 3.580 € a 8.950 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Turquía
 

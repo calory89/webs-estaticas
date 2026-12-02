@@ -29,6 +29,9 @@ Tamaño mediano
 Mejor nota
 94
 
+Gastos de compra
+4–7%
+
 Datos del 2 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
@@ -66,6 +69,23 @@ Rio de Janeiro | 1 | 62.683 €
 São Paulo State | 1 | 100.733 €
 São Paulo | 1 | 120.858 €
 
+### Gastos de compra y normas para extranjeros en Brasil
+
+Gastos de compra
+4–7%
+
+¿Pueden comprar los extranjeros? Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional.
+
+Los impuestos y gastos añaden alrededor de un 4 a 7 % al precio: Impuesto municipal de transmisión (ITBI) a cargo del comprador, que fija cada ciudad, normalmente del 2% al 3% (Río de Janeiro 2%, São Paulo 3%); escritura ante notario y registro de la propiedad según tablas estatales, en total de un 1% a un 2%; conviene una revisión legal de un 1% a un 2%; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (100.733 €) son de 4.029 € a 7.051 €, es decir, de 104.762 € a 107.784 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 1.600 € a 2.800 €; sobre 80.000 €, de 3.200 € a 5.600 €; sobre 150.000 €, de 6.000 € a 10.500 €.
+
+Impuesto anual sobre la propiedad: IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - En conjunto, estas viviendas puntúan más bajo en precio (63/100 de media) y más alto en precio por m² (97/100).
@@ -79,6 +99,14 @@ Los precios de venta van de 62.683 € a 120.858 € entre 3 viviendas. La med
 #### ¿Cuál es la casa más barata en venta en Brasil?
 
 Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro, en Cabo Frio, anunciada por 62.683 €, con 160 m² y 4 dormitorios. Su nota en RealHunt es 88.
+
+#### ¿Pueden los extranjeros comprar una casa en Brasil?
+
+Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional.
+
+#### ¿Cuáles son los gastos de compra en Brasil?
+
+Alrededor de un 4 a 7 % además del precio: Impuesto municipal de transmisión (ITBI) a cargo del comprador, que fija cada ciudad, normalmente del 2% al 3% (Río de Janeiro 2%, São Paulo 3%); escritura ante notario y registro de la propiedad según tablas estatales, en total de un 1% a un 2%; conviene una revisión legal de un 1% a un 2%; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (100.733 €) son de 4.029 € a 7.051 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Brasil
 
