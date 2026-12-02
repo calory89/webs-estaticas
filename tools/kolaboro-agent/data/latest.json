@@ -18810,7 +18810,7 @@
    "quotes": []
   },
   "source": "seed",
-  "last_error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+  "last_error": "HTTP Error 404: Not Found"
  },
  "hoshinoya-hutte-niseko-tokyu-land": {
   "name": "HOSHINOYA Hutte Niseko (provisional name)",
@@ -21269,22 +21269,25 @@
   "url": "https://www.vastiva.nl/woningaanbod/koop/curacao/westpunt/koraal-tabak/appartement-baia-vista-appartement/",
   "market": "Curacao",
   "claims": {
-   "price_from": 405000,
-   "currency": "EUR",
-   "title_type": "freehold apartment right (appartementsrecht) on eigendom land",
+   "price_from": null,
+   "currency": null,
+   "title_type": null,
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
    "advertised_yield_pct": null,
-   "completion_year": 2027,
+   "completion_year": null,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": true,
+   "plans_published": false,
    "escrow_or_guarantee": null,
    "quotes": []
   },
-  "source": "seed",
-  "last_error": "HTTP Error 403: Forbidden"
+  "source": "ai",
+  "hash": "e46a031eef053819",
+  "sha256": "e46a031eef0538199d56a50c1ce0cf15c87584edf9717253c1c9ab7658ebbfd9",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "caribbean-town-palmaruba-group": {
   "name": "Caribbean Town Condos & Villas",
@@ -33439,7 +33442,7 @@
   },
   "source": "seed",
   "checked": "2026-11-12",
-  "last_error": "spend budget reached"
+  "last_error": "The read operation timed out"
  },
  "sunset-bay-grand-by-imtiaz": {
   "name": "Sunset Bay Grand by Imtiaz",
@@ -33461,7 +33464,8 @@
    "quotes": []
   },
   "source": "seed",
-  "checked": "2026-11-12"
+  "checked": "2026-11-12",
+  "last_error": "The read operation timed out"
  },
  "beach-walk-grand-2-by-imtiaz": {
   "name": "Beach Walk Grand 2 by Imtiaz",
@@ -33483,7 +33487,8 @@
    "quotes": []
   },
   "source": "seed",
-  "checked": "2026-11-12"
+  "checked": "2026-11-12",
+  "last_error": "The read operation timed out"
  },
  "beach-walk-grand-by-imtiaz": {
   "name": "Beach Walk Grand by Imtiaz",
@@ -33505,7 +33510,8 @@
    "quotes": []
   },
   "source": "seed",
-  "checked": "2026-11-12"
+  "checked": "2026-11-12",
+  "last_error": "The read operation timed out"
  },
  "sunset-bay-by-imtiaz": {
   "name": "Sunset Bay by Imtiaz",
@@ -33527,7 +33533,8 @@
    "quotes": []
   },
   "source": "seed",
-  "checked": "2026-11-12"
+  "checked": "2026-11-12",
+  "last_error": "The read operation timed out"
  },
  "samana-ivy-gardens-2": {
   "name": "SAMANA Ivy Gardens 2",
@@ -33546,10 +33553,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Prices at SAMANA Ivy Gardens 2 start from AED 694,000.",
+    "Handover is scheduled for Q4 2028.",
+    "Each unit features private pools, providing a luxurious retreat within your residence."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "3498d3e944214f49",
+  "sha256": "3498d3e944214f49c34a921bdb73c09e8e543b5390cfda7247bf4b83b2076ab3",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "samana-barari-heights": {
   "name": "SAMANA Barari Heights",
@@ -33566,12 +33580,19 @@
    "completion_year": 2028,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": null,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Apartments at SAMANA Barari Heights were offered from AED 943,333 *.",
+    "The project is now fully reserved.",
+    "SAMANA Barari Heights is expected to be handed over in Q4 2028."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "d401555405f303f8",
+  "sha256": "d401555405f303f8365f2dba498c894601dffa59b4c53d1e39eefd09fdbda623",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "samana-hills-south-3": {
   "name": "SAMANA Hills South 3",
@@ -33588,12 +33609,19 @@
    "completion_year": 2028,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Apartments at SAMANA Hills South 3 starting price was from AED 998,889*.",
+    "All units are sold out. Floor plans remain available for reference.",
+    "SAMANA Hills South 3 is expected to be handed over in Q4 2028."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "6b5d22a292441f22",
+  "sha256": "6b5d22a292441f22d06ce27671e9d4a825069c28983caefe1d7bdbd5fe963c92",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "samana-manhattan-2": {
   "name": "SAMANA Manhattan 2",
@@ -33612,10 +33640,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "SAMANA Manhattan PHASE 2 is sold out.",
+    "Anticipated handover is scheduled for Q4 2027.",
+    "carefully selected facilities... guaranteeing an unforgettable experience"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "0161c58fa4e155ad",
+  "sha256": "0161c58fa4e155ad9844850edbf880e564f298ec950096561a3efc2c67e27fae",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "samana-lake-views-2": {
   "name": "SAMANA Lake Views 2",
@@ -33634,10 +33669,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "All units at SAMANA Lake Views 2 are sold out.",
+    "SAMANA Lake Views 2 is expected to be handed over in Q3 2028.",
+    "Sizes starting from 398 sq ft"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "e7533b88ba245474",
+  "sha256": "e7533b88ba245474566afccd7fb8a084aa9dcd31485914dbcf434eb803215ecd",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "trump-international-hotel-tower-dubai": {
   "name": "Trump International Hotel & Tower Dubai",
@@ -33656,10 +33698,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "The project is under development with handover scheduled for December 2031.",
+    "Every unit is positioned to deliver a guaranteed view of either the Arabian Sea or the Burj Khalifa.",
+    "Buyers purchasing off-plan should contact the DarGlobal sales team directly for current payment plan terms and availability."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "30b131c9db6c6f8b",
+  "sha256": "30b131c9db6c6f8bcfd91396fcaeb0eaac3c27438d013cb90c6ecd4d768c345c",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "da-vinci-tower-interiors-by-pagani": {
   "name": "Da Vinci Tower, Interiors by Pagani",
@@ -33678,10 +33727,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Property Type Branded Residential Tower Status Completed",
+    "Buyers investing AED 2 million or more qualify for the UAE 10-year Golden Visa",
+    "Dubai applies 0% income tax and 0% property tax"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "13b28c2d6a686dd4",
+  "sha256": "13b28c2d6a686dd4aa716b344b69c5d52e1fec0247c48882a5171a4e7a643945",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "the-astera-interiors-by-aston-martin": {
   "name": "The Astera, Interiors by Aston Martin",
@@ -33694,16 +33750,23 @@
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
-   "advertised_yield_pct": null,
+   "advertised_yield_pct": 9,
    "completion_year": 2028,
    "permit_claim": false,
    "permit_number": null,
    "plans_published": false,
-   "escrow_or_guarantee": null,
-   "quotes": []
+   "escrow_or_guarantee": "RERA and escrow accounts",
+   "quotes": [
+    "Potential to generate yields beyond 9% due to saturation in Dubai beachfront locations",
+    "Ensures buyer protection and project completion through RERA and escrow accounts",
+    "The Astera is under development with handover scheduled for December 2028"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "b2292c043abb45e9",
+  "sha256": "b2292c043abb45e962f385e87fc5285e673a0fcf483c04f657385cd2e33e607d",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "marriott-residences-aida": {
   "name": "Marriott Residences Aida",
@@ -33712,7 +33775,7 @@
   "claims": {
    "price_from": null,
    "currency": null,
-   "title_type": null,
+   "title_type": "freehold",
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
@@ -33722,10 +33785,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "100% Freehold Ownership for all nationalities.",
+    "Oman offers 100% freehold ownership for all nationalities on qualifying Integrated Tourism Complex (ITC) properties.",
+    "Completion is expected in September 2029."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "276474e8d6150f40",
+  "sha256": "276474e8d6150f4075a39d73dffb70c5956ad0ae6e08e1a96e92961e8aec1b27",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "trump-golf-villas-aida": {
   "name": "Trump Golf Villas (AIDA)",
@@ -33734,7 +33804,7 @@
   "claims": {
    "price_from": null,
    "currency": null,
-   "title_type": null,
+   "title_type": "freehold",
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
@@ -33744,10 +33814,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "100% Freehold Ownership for all nationalities*",
+    "Completion is scheduled for December 2028. Construction is actively underway.",
+    "The golf villas offer freehold residential ownership of a full five-bedroom villa"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "5de0ae4d4d37871c",
+  "sha256": "5de0ae4d4d37871c722439035c91d29f253ff7734c311f6940c4833459fcaef6",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "trump-cliff-villas-aida": {
   "name": "Trump Cliff Villas (AIDA)",
@@ -33756,7 +33833,7 @@
   "claims": {
    "price_from": null,
    "currency": null,
-   "title_type": null,
+   "title_type": "freehold",
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
@@ -33766,10 +33843,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "100% Freehold Ownership for all nationalities*",
+    "Completion is scheduled for December 2028.",
+    "Owners receive a Trump International Golf Club Social Membership as part of the purchase"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "edb7fe39f9364a17",
+  "sha256": "edb7fe39f9364a17d425ef05413e195c5c48f51582f0c2103a38d5d5e482bd42",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "trump-villas-at-trump-international-golf-club-simaisma": {
   "name": "Trump Villas at Trump International Golf Club Simaisma",
@@ -33778,7 +33862,7 @@
   "claims": {
    "price_from": 5000000,
    "currency": "QAR",
-   "title_type": "freehold (as described by the developer)",
+   "title_type": "freehold",
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
@@ -33788,10 +33872,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "prices starting from QAR 5 million",
+    "offering international investors long-term stability and 100% freehold ownership",
+    "completion targeted for the end of 2030"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "b9e2041da85da1e9",
+  "sha256": "b9e2041da85da1e9398dbda2d4238ac4d2752475d9130b83f8e0ff82c191b0b9",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "tierra-viva": {
   "name": "Tierra Viva",
@@ -33810,10 +33901,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Tierra Viva is under development with completion scheduled for June 2028.",
+    "Highest ROI in Europe",
+    "Contact the sales team for current payment plan terms and unit availability."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "660baf31fcd43c21",
+  "sha256": "660baf31fcd43c21dedc65e073e46cfe1886fe3189273828ed34c5f6862381a4",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "marea-interiors-by-missoni": {
   "name": "Marea, Interiors by Missoni",
@@ -33832,10 +33930,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "The full development is scheduled for completion in December 2027.",
+    "Highest ROI in Europe",
+    "Contact the sales team for current unit availability, pricing, and payment plan terms."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "ae3659ae42d70a3b",
+  "sha256": "ae3659ae42d70a3b413ac920a056ae4e5837c804ab081d7691d87562a14355a1",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "mesena-82-spain": {
   "name": "Mesena 82",
@@ -33854,17 +33959,53 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Compra tu vivienda y disfrútala desde el primer día.",
+    "Con certificación energética A, Mesena 82 es un proyecto comprometido con la sostenibilidad y la eficiencia energética, garantizando un hogar confortable y respetuoso con el medio ambiente.",
+    "Estado del proyecto En venta Inicio de construcción Fin de construcción Entrega viviendas"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "66f728e0a4737dbe",
+  "sha256": "66f728e0a4737dbe99dd2775e595cbd6a7900689cbceb0d8fa59c78cae35e64b",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "plathea-spain": {
   "name": "Plathea",
   "url": "https://metrovacesa.com/en/developments/valencia/sagunto-sagunt/plathea",
   "market": "Spain",
   "claims": {
-   "price_from": 201600,
+   "price_from": 201700,
+   "currency": "EUR",
+   "title_type": null,
+   "lease_years_base": null,
+   "extension_promised": null,
+   "guaranteed_language": false,
+   "advertised_yield_pct": null,
+   "completion_year": null,
+   "permit_claim": true,
+   "permit_number": null,
+   "plans_published": true,
+   "escrow_or_guarantee": null,
+   "quotes": [
+    "Licencia de obra y calificación obtenidas.",
+    "¡Promoción en construcción!",
+    "Exclusiva promoción de 157 viviendas de 2 y 3 dormitorios de protección oficial!"
+   ]
+  },
+  "source": "ai",
+  "hash": "e86ec8f3c4a14eec",
+  "sha256": "e86ec8f3c4a14eece53ef577266cf9dd47755f7137cc13ebc7adb5c0d0ebbd46",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
+ },
+ "marella-puig": {
+  "name": "Marella Puig",
+  "url": "https://metrovacesa.com/en/developments/valencia/puig/marella-puig",
+  "market": "Spain",
+  "claims": {
+   "price_from": 470580,
    "currency": "EUR",
    "title_type": null,
    "lease_years_base": null,
@@ -33874,34 +34015,19 @@
    "completion_year": null,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "VAT must be added to these prices at the rate in force whenever it accrues.",
+    "Marella Puig consists of a total of 18 townhouses with 4 bedrooms and a detached house with 4 bedrooms.",
+    "Images, infographics and 3D renderings are for illustrative purposes."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
- },
- "marella-puig": {
-  "name": "Marella Puig",
-  "url": "https://metrovacesa.com/en/developments/valencia/puig/marella-puig",
-  "market": "Spain",
-  "claims": {
-   "price_from": 465580,
-   "currency": "EUR",
-   "title_type": null,
-   "lease_years_base": null,
-   "extension_promised": null,
-   "guaranteed_language": false,
-   "advertised_yield_pct": null,
-   "completion_year": 2027,
-   "permit_claim": false,
-   "permit_number": null,
-   "plans_published": false,
-   "escrow_or_guarantee": null,
-   "quotes": []
-  },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "7db6b6b47abfa322",
+  "sha256": "7db6b6b47abfa322859f8f02f16e15a96f831d21763e12d9219223a5d64bd8a9",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "celere-san-vicente-iii": {
   "name": "Célere San Vicente III",
@@ -33918,19 +34044,26 @@
    "completion_year": null,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Desde 359.600€",
+    "¡Obras iniciadas!",
+    "Célere San Vicente III es un conjunto residencial formado por 28 viviendas en altura, de 1, 2 y 3 dormitorios"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "20b8e40ddfe68b9a",
+  "sha256": "20b8e40ddfe68b9ac55ecef44f82044e52dff721be7114f9656b15366a178fca",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "habitat-italica": {
   "name": "Habitat Itálica",
   "url": "https://www.habitatinmobiliaria.com/en/new-home/seville-province/habitat-italica/",
   "market": "Spain",
   "claims": {
-   "price_from": 483500,
+   "price_from": 725000,
    "currency": "EUR",
    "title_type": null,
    "lease_years_base": null,
@@ -33940,12 +34073,19 @@
    "completion_year": 2027,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Last homes for sale. Delivery in spring 2027.",
+    "This stunning new-build flat project in Seville will feature 69 homes with 1, 2, 3 and 4 bedrooms",
+    "The price shown is without taxes."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "10b2d0e96cd48838",
+  "sha256": "10b2d0e96cd48838305590759353305cfc756dcfb3ef5618de981cd38aa5690f",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "habitat-nuevo-san-lucas": {
   "name": "Habitat Nuevo San Lucas",
@@ -33959,15 +34099,22 @@
    "extension_promised": null,
    "guaranteed_language": false,
    "advertised_yield_pct": null,
-   "completion_year": null,
+   "completion_year": 2027,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "From 285,000 € Delivery in 2027",
+    "garage spaces in La Princesa represent an especially attractive option for those seeking a secure investment",
+    "these spaces an asset with strong potential and high profitability"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "febbecd79af3ad12",
+  "sha256": "febbecd79af3ad12a0e0cc960f81ae8f5ffc8ee21c74ce2d515d31014de7ac49",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "habitat-jardines-de-lemos": {
   "name": "Habitat Jardines de Lemos",
@@ -33984,12 +34131,19 @@
    "completion_year": null,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "From 242,000 €",
+    "Construction started",
+    "The price shown is without taxes."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "735e35eb2de2d4c5",
+  "sha256": "735e35eb2de2d4c584b64949161c69a517c030fea9db5a04e5008c75eac8e8a1",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "lichtenrader-bogen": {
   "name": "Lichtenrader Bogen",
@@ -33998,7 +34152,7 @@
   "claims": {
    "price_from": 269900,
    "currency": "EUR",
-   "title_type": null,
+   "title_type": "freehold",
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
@@ -34008,10 +34162,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Kaufpreis: 269.900 - 599.900 €",
+    "Bezugsfertig: ab Oktober 2027",
+    "Unsere Stärke ist Ihre Sicherheit."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "483de6e0e67f8925",
+  "sha256": "483de6e0e67f8925fae08e23d8c6f606239eb9bd51b3b3298449995f94db1483",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "quartier-hugos": {
   "name": "Quartier HUGOS",
@@ -34030,17 +34191,24 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Kaufpreis: 599.900 - 899.900 €",
+    "Bezugsfertig: März 2027",
+    "Im Spätsommer 2027 wird das Quartier HUGOS vollständig fertiggestellt sein."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "3b673394243d5e89",
+  "sha256": "3b673394243d5e89c6691bdae1ad7cc1dc50a1f0f0f505c7d2781418f934f8dd",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "gartenstadt-karlshorst": {
   "name": "Gartenstadt Karlshorst",
   "url": "https://www.bonava.de/immobilien/berlin/karlshorst/gartenstadt-karlshorst",
   "market": "Berlin",
   "claims": {
-   "price_from": 199900,
+   "price_from": 229900,
    "currency": "EUR",
    "title_type": null,
    "lease_years_base": null,
@@ -34052,10 +34220,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Kaufpreis: 229.900 - 1.276.606 €",
+    "Bezugsfertig: März 2027",
+    "eignet sich aber auch hervorragend als Kapitalanlage"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "b6ce23674dae2708",
+  "sha256": "b6ce23674dae27084b3f6a8e189bec782e88b77837271cb14853010154180f38",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "parkstadt-portitz": {
   "name": "Parkstadt Portitz",
@@ -34074,10 +34249,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Kaufpreis: 339.000 - 379.000 €",
+    "Bezugsfertig: Dezember 2027",
+    "Die Bauausführung dieses Neubauprojekts wird durch eine baubegleitende Qualitätskontrolle des TÜV SÜD begleitet."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "c9017ed4ab1863ee",
+  "sha256": "c9017ed4ab1863ee7fd00b8b5f2a96ed831480221453aa2886ace7fa23e06470",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "ahrensfelder-obstwiesen": {
   "name": "Ahrensfelder Obstwiesen",
@@ -34096,10 +34278,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Kaufpreis: 244.900 - 499.900 €",
+    "Bezugsfertig: Juni 2027",
+    "Die Bauausführung dieses Neubauprojekts wird durch eine baubegleitende Qualitätskontrolle des TÜV SÜD begleitet."
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "20e60f5cb54654b7",
+  "sha256": "20e60f5cb54654b7aef687262217a3772491ceb6dfa8def13b568b942772777c",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "quartier-am-alten-schlosspark": {
   "name": "Quartier am alten Schlosspark",
@@ -34118,10 +34307,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Kaufpreis: 219.900 - 299.900 €",
+    "Bezugsfertig: Dezember 2026",
+    "Bezahlbares neues Wohneigentum vor den Toren Berlins"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "835d496a01eaae10",
+  "sha256": "835d496a01eaae10e5a6a1acab3d2200409e76e975d1dd6f712f0227084ad42c",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "sunset-groves-the-ellinikon-little-athens": {
   "name": "Sunset Groves (The Ellinikon, Little Athens)",
@@ -34135,15 +34331,22 @@
    "extension_promised": null,
    "guaranteed_language": false,
    "advertised_yield_pct": null,
-   "completion_year": 2029,
+   "completion_year": 2028,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "ESTIMATED COMPLETION DATE: H1 2028 / H1 2029",
+    "No, all purchases of residential properties in The Ellinikon are exempted from VAT until the 31/12/2026.",
+    "Contemporary living just moments from the beach and The Ellinikon Park"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "d07263724fb3d240",
+  "sha256": "d07263724fb3d240e8310c385699971b2f1ecfebf14b6fd5625aa49d25539d51",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "atrium-gardens-the-ellinikon-little-athens": {
   "name": "Atrium Gardens (The Ellinikon, Little Athens)",
@@ -34160,12 +34363,19 @@
    "completion_year": 2027,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "ESTIMATED COMPLETION DATE: H2 2027",
+    "AVAILABILITY: SOLD OUT",
+    "the minimum value of the property is €800,000"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "808f6cef59fb6f5f",
+  "sha256": "808f6cef59fb6f5f0f5087a5280042ec21337cbabb8c442a91e86da9e404c2d5",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "trinity-gardens-the-ellinikon-little-athens": {
   "name": "Trinity Gardens (The Ellinikon, Little Athens)",
@@ -34182,12 +34392,19 @@
    "completion_year": 2027,
    "permit_claim": false,
    "permit_number": null,
-   "plans_published": false,
+   "plans_published": true,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "ESTIMATED COMPLETION DATE: H2 2027",
+    "AVAILABILITY: SOLD OUT",
+    "VIEW THE BROCHURE FLOOR PLANS 360° APARTMENT TOUR"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "a397b689ec86b874",
+  "sha256": "a397b689ec86b8744f1b05689fcb795f9b659d145940c3e1536a8b46397650e4",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "m2-at-mirtskhulava": {
   "name": "m² at Mirtskhulava",
@@ -34206,10 +34423,17 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "COMPLETION DATE 2026",
+    "Buildings I–VIII — Completed • Buildings IX & X — 2026",
+    "Minimum downpayment - 10%"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "f3ec77583b947905",
+  "sha256": "f3ec77583b9479056081cb73f677544925af363ae1d567e66bb7ece3508cf1f9",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "archi-central-park": {
   "name": "Archi Central Park",
@@ -34228,32 +34452,46 @@
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Archi Central Park is a premium class project that creates a balance between urban and natural landscape.",
+    "The project includes a lobby and a European standard fitness center.",
+    "Apartment price ₾"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "df07ad518a826b75",
+  "sha256": "df07ad518a826b7545dc94ec8066c5d8c35e8e31f0ac45ad8ec32769d1168163",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "hazel-at-sodic-east": {
   "name": "Hazel at SODIC East",
   "url": "https://www.sodic.com/our-developments/sodic-east/hazel",
   "market": "Egypt",
   "claims": {
-   "price_from": 43457000,
+   "price_from": 32827000,
    "currency": "EGP",
    "title_type": null,
    "lease_years_base": null,
    "extension_promised": null,
    "guaranteed_language": false,
    "advertised_yield_pct": null,
-   "completion_year": 2028,
+   "completion_year": null,
    "permit_claim": false,
    "permit_number": null,
    "plans_published": false,
    "escrow_or_guarantee": null,
-   "quotes": []
+   "quotes": [
+    "Starting price From 32,827,000 EGP",
+    "Area Range 183 m² – 392 m²",
+    "The collection includes townhouses, stand-alone villas, and family houses, all reflecting modern designs"
+   ]
   },
-  "source": "seed",
-  "checked": "2026-11-12"
+  "source": "ai",
+  "hash": "b65231d50f0bcd70",
+  "sha256": "b65231d50f0bcd70403fb9feea209c2377649f1c67365733d7784dfc23858e2f",
+  "sealed": "2026-12-02",
+  "checked": "2026-12-02"
  },
  "oak-at-sodic-east": {
   "name": "Oak at SODIC East",
@@ -34275,7 +34513,8 @@
    "quotes": []
   },
   "source": "seed",
-  "checked": "2026-11-12"
+  "checked": "2026-11-12",
+  "last_error": "spend budget reached"
  },
  "the-estates": {
   "name": "The Estates",

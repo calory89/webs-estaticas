@@ -448,5 +448,14 @@
   "changes": 0,
   "model": "claude-haiku-5-5",
   "usd_estimate": 0.237
+ },
+ {
+  "date": "2026-12-02",
+  "mode": "ai",
+  "pages_ok": 34,
+  "pages_failed": 91,
+  "changes": 0,
+  "model": "claude-haiku-5-5",
+  "usd_estimate": 0.241
  }
 ]
