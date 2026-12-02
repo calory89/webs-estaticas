@@ -133,7 +133,50 @@ def longhaul(lang):
     return _wrap(h2, f'<p>{p}</p><ul>' + ''.join(f'<li><a href="{u}">{_h.escape(t)}</a></li>' for u, t in ls) + '</ul>')
 
 
+# Monetización ronda 5 (2-dic-2026): enlaces internos de las ideas de fin de semana y de presupuesto a las páginas de
+# datos propios con el mismo propósito (escapadas por ciudad, menos de 50). Salen haya o no chollos ese día.
+MORE = {
+    'fin-de-semana': ('Escapadas de fin de semana desde tu ciudad', 'Además de los chollos, estos son los destinos a menos de 2.000 km con el precio normal de hoy:',
+                      [('/vuelos/escapadas/desde-madrid/', 'Escapadas de fin de semana desde Madrid'),
+                       ('/vuelos/escapadas/desde-barcelona/', 'Escapadas de fin de semana desde Barcelona'),
+                       ('/vuelos/escapadas/desde-londres/', 'Escapadas de fin de semana desde Londres'),
+                       ('/vuelos/escapadas/desde-dublin/', 'Escapadas de fin de semana desde Dublín')]),
+    'weekend-getaways': ('Weekend breaks from your city', 'Beyond the deals, these are the destinations under 2,000 km with today\'s regular fares:',
+                         [('/en/flights/weekend-breaks/from-london/', 'Weekend breaks from London'),
+                          ('/en/flights/weekend-breaks/from-manchester/', 'Weekend breaks from Manchester'),
+                          ('/en/flights/weekend-breaks/from-dublin/', 'Weekend breaks from Dublin'),
+                          ('/en/flights/weekend-breaks/from-madrid/', 'Weekend breaks from Madrid'),
+                          ('/en/flights/weekend-breaks/from-barcelona/', 'Weekend breaks from Barcelona')]),
+    'menos-de-100-euros': ('Si quieres bajar de 50 €', 'Con menos presupuesto todavía, estas páginas recogen las rutas que hoy salen por menos de 50 € ida y vuelta:',
+                           [('/chollos/ideas/menos-de-50-euros/', 'Chollos por menos de 50 euros ida y vuelta'),
+                            ('/vuelos/menos-de-50/desde-madrid/', 'Vuelos por menos de 50 € desde Madrid'),
+                            ('/vuelos/menos-de-50/desde-londres/', 'Vuelos por menos de 50 € desde Londres'),
+                            ('/chollos/ideas/fin-de-semana/', 'Escapadas de fin de semana baratas')]),
+    'under-100': ('Going under €50', 'On an even tighter budget, these pages list the routes going for under €50 (or £50) return today:',
+                  [('/en/deals/ideas/under-50/', 'Deals under €50 return'),
+                   ('/en/flights/under-50/from-london/', 'Flights under £50 from London'),
+                   ('/en/flights/under-50/from-madrid/', 'Flights under €50 from Madrid'),
+                   ('/en/deals/ideas/weekend-getaways/', 'Cheap weekend getaways')]),
+}
+
+
+def more(key, lang='es'):
+    if key not in MORE:
+        return ''
+    h2, intro, ls = MORE[key]
+    ls = [(u, t) for u, t in ls if os.path.isfile(u.strip('/') + '/index.html')]
+    if not ls:
+        return ''
+    return (f'<section class="sec hlc-mideas-more" {M.MARK} style="padding-top:10px"><h2>{_h.escape(h2)}</h2>'
+            f'<div class="txt guide"><p>{_h.escape(intro)}</p><ul>'
+            + ''.join(f'<li><a href="{u}">{_h.escape(t)}</a></li>' for u, t in ls) + '</ul></div></section>')
+
+
 def block(deals, lang='es', key=''):
+    return _block_r2(deals, lang, key) + more(key, lang)
+
+
+def _block_r2(deals, lang='es', key=''):
     """deals: los chollos de la página. key: slug de la idea ('chollos' / 'deals' para los listados)."""
     if not deals:
         if key == 'puente-diciembre-2026':

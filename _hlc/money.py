@@ -270,3 +270,14 @@ try:
         return _R3.apply(_guide_r12(page, name, lang, key, slug), lang, slug)[0]
 except ImportError:
     pass
+
+
+# Monetización ronda 5 (2-dic-2026): entradas de _hlc/money_r5.py (guías de Riga, Creta, Estocolmo y de los destinos
+# de los hubs y rutas de los puestos 61-75 de GSC). Se suman a PAGE sin pisar las listas de rondas anteriores; sus ADD y
+# WRAP se suman a los de money_r3 al importar, así que el guide() de la ronda 3 ya los aplica al regenerar.
+try:
+    import money_r5 as _R5
+    for _k, _v in _R5.PAGE.items():
+        PAGE[_k] = PAGE.get(_k, []) + [e for e in _v if e not in PAGE.get(_k, [])]
+except ImportError:
+    pass
