@@ -1411,8 +1411,8 @@
      "jsonld_kb": 5.8,
      "blocking_css_kb": 23.7,
      "entry_js_kb": 81.5,
-     "route_js_kb": 389.2,
-     "requests_in_html": 15,
+     "route_js_kb": 394.3,
+     "requests_in_html": 16,
      "high_priority_images": 2,
      "eager_images": 2,
      "lazy_images": 22,
@@ -1425,8 +1425,8 @@
      "jsonld_kb": 4.5,
      "blocking_css_kb": 23.7,
      "entry_js_kb": 81.5,
-     "route_js_kb": 389.2,
-     "requests_in_html": 14,
+     "route_js_kb": 394.3,
+     "requests_in_html": 15,
      "high_priority_images": 1,
      "eager_images": 1,
      "lazy_images": 8,
@@ -1439,8 +1439,8 @@
      "jsonld_kb": 8.2,
      "blocking_css_kb": 23.7,
      "entry_js_kb": 81.5,
-     "route_js_kb": 389.2,
-     "requests_in_html": 16,
+     "route_js_kb": 394.3,
+     "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
      "lazy_images": 30,
@@ -1453,8 +1453,8 @@
      "jsonld_kb": 4.6,
      "blocking_css_kb": 23.7,
      "entry_js_kb": 81.5,
-     "route_js_kb": 389.2,
-     "requests_in_html": 16,
+     "route_js_kb": 394.3,
+     "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
      "lazy_images": 8,
@@ -1462,13 +1462,13 @@
     },
     "map": {
      "path": "/map",
-     "html_kb": 6.6,
+     "html_kb": 6.7,
      "html_raw_kb": 20.1,
      "jsonld_kb": 1.4,
      "blocking_css_kb": 23.7,
      "entry_js_kb": 81.5,
-     "route_js_kb": 442.4,
-     "requests_in_html": 16,
+     "route_js_kb": 447.5,
+     "requests_in_html": 17,
      "high_priority_images": 0,
      "eager_images": 0,
      "lazy_images": 0,
@@ -1506,7 +1506,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2299,
-     "over": 568,
+     "over": 569,
      "biggest": [
       {
        "path": "/es/homes/france/4-bedroom/under-150000",
@@ -1514,7 +1514,7 @@
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 149.9
+       "kb": 150
       },
       {
        "path": "/es/homes/france/under-100000",
@@ -1564,7 +1564,7 @@
      "biggest": [
       {
        "path": "/es/deal/us-aventura-2750-2404-259k",
-       "kb": 55
+       "kb": 55.1
       },
       {
        "path": "/es/deal/us-aventura-18041-1201-260k",
