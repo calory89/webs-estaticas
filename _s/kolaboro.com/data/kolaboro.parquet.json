@@ -1,22 +1,22 @@
 {
  "name": "Kolaboro open dataset, Parquet",
  "version": 1,
- "generated": "2026-11-25T10:40:09Z",
+ "generated": "2026-12-02T12:43:09Z",
  "license": "CC BY 4.0 (credit: Kolaboro, kolaboro.com)",
  "source": {
   "url": "https://kolaboro.com/data/bali-cases.json",
-  "sha256": "741f20311af818eff0dcb6ccb1a65aa29d5a56e5c53e9fef9ec9926dc5f4bbea",
-  "updated": "2026-11-25",
-  "projects": 4618
+  "sha256": "f2e3e16ea6579930eddbf241be5aac58cf6c5ccf9f25197db354be23a7f749dd",
+  "updated": "2026-12-02",
+  "projects": 4778
  },
  "files": [
   {
    "path": "/data/kolaboro.parquet",
    "table": "projects",
    "description": "one row per tracked project",
-   "rows": 4618,
-   "bytes": 116047,
-   "sha256": "7cd5f2c92022781d2eab2c6755b15f30a390413a4e4cf92236e051949dd466c5",
+   "rows": 4778,
+   "bytes": 119748,
+   "sha256": "d07f0bc09ccf4edc6de58e2d736302485493bf93986b3ea2993b237af3111901",
    "columns": [
     {
      "name": "id",
@@ -192,9 +192,9 @@
    "path": "/data/kolaboro-markets.parquet",
    "table": "markets",
    "description": "one row per market, same method as /api/open/markets",
-   "rows": 195,
-   "bytes": 8242,
-   "sha256": "d6e4336c0b74414c5c7aa695d5c225bcd2f806eab4aa2a429d40fd2d68893f5e",
+   "rows": 198,
+   "bytes": 8252,
+   "sha256": "4a2d085a6695e321ed25d6129b539a1f8f65424bda07943bd26ebe451c5c267c",
    "columns": [
     {
      "name": "market",

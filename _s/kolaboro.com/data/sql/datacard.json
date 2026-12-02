@@ -1,12 +1,12 @@
 {
  "name": "Kolaboro open dataset",
- "version": "2026-11-25.1",
- "built": "2026-11-25",
+ "version": "2026-12-02.1",
+ "built": "2026-12-02",
  "licence": "CC BY 4.0 (credit: Kolaboro, kolaboro.com)",
  "source": {
   "file": "/data/named.json",
-  "sha256": "71a0aca6897f6efea8d433b2c7d0a24746deee3b9ab96bc7863eb326c7b144b3",
-  "published": "2026-11-25",
+  "sha256": "db942dbc4974ad95f6f61af68a5ee88e04dfda0b4ded5af04ab7ffc504dbe48a",
+  "published": "2026-12-02",
   "snapshots": "/data/snapshots/"
  },
  "what_it_is": "What developers advertise about off-plan projects and what official registers and independent sources show, each claim with its source link. Advertised claims are not verified facts unless the claim status says so.",
@@ -17,16 +17,16 @@
   {
    "table": "projects",
    "description": "One row per tracked off-plan project",
-   "rows": 4613,
+   "rows": 4773,
    "parquet": {
     "path": "/data/sql/projects.parquet",
-    "bytes": 663470,
-    "sha256": "f3d01ca62c763d0b80b2720d8d4a5683605b291403603d5b09446f357a34173e"
+    "bytes": 688042,
+    "sha256": "114623ea13fc24898bd6b987d98ecadac0d392670da9f3ca2e7c80a213f39367"
    },
    "csv": {
     "path": "/data/sql/projects.csv",
-    "bytes": 2493662,
-    "sha256": "b5466e5bba5bface5c1ed91780c6f3bacc18b94a7a10a1aeba84152e5e5679cb"
+    "bytes": 2572812,
+    "sha256": "4fc9ac5bf17cb0a94bc5a8976f9d8b19a82f126f96d47be028038078e92c8759"
    },
    "columns": [
     {
@@ -279,16 +279,16 @@
   {
    "table": "claims",
    "description": "One row per developer claim and how it was checked",
-   "rows": 28548,
+   "rows": 29532,
    "parquet": {
     "path": "/data/sql/claims.parquet",
-    "bytes": 959928,
-    "sha256": "825e01e297b9a4b41905df1e34ef92196f9c377a19d2ce73ed17933c82d0204e"
+    "bytes": 982111,
+    "sha256": "8c4856e6fe885f5f37dbcda1007aa1854ab714e9e198003b29da1faab45288ef"
    },
    "csv": {
     "path": "/data/sql/claims.csv",
-    "bytes": 7380671,
-    "sha256": "695d1ee244ba25d15884ac0e29c328cfb95535e042fd2c2c66c8d8663f2f3f6c"
+    "bytes": 7568180,
+    "sha256": "68c9b7192a974f0acb1e2a025398ac4ec03e3b25ec1a544df579222fad84c437"
    },
    "columns": [
     {
@@ -336,16 +336,16 @@
   {
    "table": "markets",
    "description": "One row per market, computed from the projects table",
-   "rows": 195,
+   "rows": 198,
    "parquet": {
     "path": "/data/sql/markets.parquet",
-    "bytes": 8365,
-    "sha256": "ce6cb0ac940786ec4d130e799b6217daa10e8627ef22a70f12d41ac3105d412d"
+    "bytes": 8457,
+    "sha256": "23d875f37205d514b34e30137d7dc5f3ad3f1f2e59f3031de2ffa30b164d8c7e"
    },
    "csv": {
     "path": "/data/sql/markets.csv",
-    "bytes": 8190,
-    "sha256": "e798c2f57214fe56ecab368590ddf93573f0af615b98f33aa7f5e5767f70d614"
+    "bytes": 8328,
+    "sha256": "2798c20afd05e523b2a87b6cb75a194c72285f7091790bd6aeafc6ef72c096ea"
    },
    "columns": [
     {

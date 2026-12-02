@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-02",
- "projects": 4618,
+ "projects": 4778,
  "markets": {
   "Abu Dhabi": {
    "updated": "2026-12-02",
    "market": "Abu Dhabi",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 49,
+   "projects": 58,
    "title": {
     "leasehold": 0,
-    "known": 11
+    "known": 20
    },
    "lease": {
     "known": 0,
@@ -28,14 +28,14 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 0,
-   "permit_numbers_published": 3,
-   "plans_published": 4,
+   "permit_claims": 4,
+   "permit_numbers_published": 5,
+   "plans_published": 7,
    "price_usd": {
-    "known": 31,
-    "median": 681000.0,
+    "known": 37,
+    "median": 720000.0,
     "min": 99000.0,
-    "max": 2260000.0
+    "max": 10075000.0
    },
    "yield": {
     "known": 0,
@@ -44,21 +44,15 @@
    },
    "completion": {
     "2025": 1,
-    "2026": 2,
-    "2027": 5,
-    "2028": 9,
-    "2029": 5,
-    "2030": 4,
-    "unknown": 23
+    "2026": 3,
+    "2027": 6,
+    "2028": 10,
+    "2029": 6,
+    "2030": 5,
+    "2031": 2,
+    "unknown": 25
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -134,6 +128,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -186,13 +187,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -265,6 +259,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -318,13 +319,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -397,6 +391,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -449,13 +450,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -528,6 +522,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -580,13 +581,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -659,6 +653,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -712,13 +713,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -791,6 +785,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -844,13 +845,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -923,6 +917,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -974,13 +975,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -1053,6 +1047,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -1105,13 +1106,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -1184,6 +1178,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -1238,13 +1239,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -1317,6 +1311,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -1368,13 +1369,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -1447,6 +1441,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -1498,13 +1499,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -1577,6 +1571,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -1628,10 +1629,133 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
     },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
+  "Athens": {
+   "updated": "2026-12-02",
+   "market": "Athens",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 5,
+   "title": {
+    "leasehold": 0,
+    "known": 5
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 0,
+   "permit_numbers_published": 0,
+   "plans_published": 0,
+   "price_usd": {
+    "known": 2,
+    "median": 1202000.0,
+    "min": 256000.0,
+    "max": 2147000.0
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2027": 5
+   },
+   "runs": [
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -1707,6 +1831,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -1759,13 +1890,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -1838,6 +1962,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -1890,13 +2021,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -1969,6 +2093,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -2022,13 +2153,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -2101,6 +2225,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -2155,13 +2286,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -2234,6 +2358,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -2285,13 +2416,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -2364,6 +2488,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -2419,13 +2550,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -2498,6 +2622,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -2554,13 +2685,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -2634,6 +2758,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -2641,10 +2772,10 @@
    "updated": "2026-12-02",
    "market": "Bangkok",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 46,
+   "projects": 49,
    "title": {
     "leasehold": 0,
-    "known": 11
+    "known": 14
    },
    "lease": {
     "known": 0,
@@ -2663,12 +2794,12 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 5,
-   "permit_numbers_published": 0,
+   "permit_claims": 8,
+   "permit_numbers_published": 3,
    "plans_published": 4,
    "price_usd": {
-    "known": 42,
-    "median": 110000.0,
+    "known": 45,
+    "median": 106000.0,
     "min": 41000.0,
     "max": 9941000.0
    },
@@ -2679,20 +2810,13 @@
    },
    "completion": {
     "2026": 18,
-    "2027": 15,
-    "2028": 7,
+    "2027": 17,
+    "2028": 8,
     "2029": 2,
     "2030": 2,
     "unknown": 2
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -2768,6 +2892,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -2821,10 +2952,133 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
     },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
+  "Barcelona": {
+   "updated": "2026-12-02",
+   "market": "Barcelona",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 6,
+   "title": {
+    "leasehold": 0,
+    "known": 6
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 2,
+   "permit_numbers_published": 0,
+   "plans_published": 4,
+   "price_usd": {
+    "known": 6,
+    "median": 337000.0,
+    "min": 286000.0,
+    "max": 522000.0
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2027": 6
+   },
+   "runs": [
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -2900,6 +3154,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -2952,13 +3213,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3031,6 +3285,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -3084,13 +3345,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3163,6 +3417,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -3215,13 +3476,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3294,6 +3548,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -3346,13 +3607,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3425,6 +3679,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -3479,13 +3740,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3558,6 +3812,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -3616,13 +3877,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3695,6 +3949,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -3754,13 +4015,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3833,6 +4087,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -3884,13 +4145,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -3963,6 +4217,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -4015,13 +4276,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -4094,6 +4348,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -4147,13 +4408,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -4226,6 +4480,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -4280,13 +4541,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -4359,6 +4613,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -4410,13 +4671,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -4489,6 +4743,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -4545,13 +4806,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -4625,6 +4879,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -4632,10 +4893,10 @@
    "updated": "2026-12-02",
    "market": "Canary Islands",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 11,
+   "projects": 15,
    "title": {
     "leasehold": 0,
-    "known": 0
+    "known": 4
    },
    "lease": {
     "known": 0,
@@ -4658,9 +4919,9 @@
    "permit_numbers_published": 0,
    "plans_published": 1,
    "price_usd": {
-    "known": 3,
-    "median": 788000.0,
-    "min": 727000.0,
+    "known": 7,
+    "median": 727000.0,
+    "min": 212000.0,
     "max": 1291000.0
    },
    "yield": {
@@ -4669,16 +4930,10 @@
     "max": null
    },
    "completion": {
-    "unknown": 11
+    "2027": 3,
+    "unknown": 12
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -4754,6 +5009,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -4808,13 +5070,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -4887,6 +5142,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -4941,13 +5203,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5020,6 +5275,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5074,13 +5336,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5153,6 +5408,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5205,13 +5467,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5284,6 +5539,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5335,13 +5597,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5414,6 +5669,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5465,13 +5727,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5544,6 +5799,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5595,13 +5857,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5674,6 +5929,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5727,13 +5989,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5806,6 +6061,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5858,13 +6120,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -5937,6 +6192,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -5990,13 +6252,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -6069,6 +6324,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -6123,13 +6385,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -6203,6 +6458,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -6210,10 +6472,10 @@
    "updated": "2026-12-02",
    "market": "Costa Rica",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 11,
+   "projects": 13,
    "title": {
     "leasehold": 0,
-    "known": 2
+    "known": 3
    },
    "lease": {
     "known": 0,
@@ -6236,8 +6498,8 @@
    "permit_numbers_published": 0,
    "plans_published": 3,
    "price_usd": {
-    "known": 9,
-    "median": 313000.0,
+    "known": 10,
+    "median": 346000.0,
     "min": 179000.0,
     "max": 1170000.0
    },
@@ -6248,18 +6510,12 @@
    },
    "completion": {
     "2025": 1,
-    "2026": 2,
+    "2026": 3,
     "2027": 4,
+    "2029": 1,
     "unknown": 4
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -6335,6 +6591,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -6389,13 +6652,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -6468,6 +6724,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -6522,13 +6785,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -6601,6 +6857,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -6652,13 +6915,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -6732,6 +6988,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -6739,10 +7002,10 @@
    "updated": "2026-12-02",
    "market": "Cyprus",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 18,
+   "projects": 31,
    "title": {
     "leasehold": 0,
-    "known": 0
+    "known": 13
    },
    "lease": {
     "known": 0,
@@ -6761,13 +7024,13 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 1,
+   "permit_claims": 2,
    "permit_numbers_published": 0,
-   "plans_published": 7,
+   "plans_published": 10,
    "price_usd": {
-    "known": 14,
-    "median": 464000.0,
-    "min": 227000.0,
+    "known": 24,
+    "median": 329000.0,
+    "min": 108000.0,
     "max": 1361000.0
    },
    "yield": {
@@ -6776,18 +7039,11 @@
     "max": null
    },
    "completion": {
-    "2027": 2,
-    "2028": 2,
-    "unknown": 14
+    "2027": 3,
+    "2028": 7,
+    "unknown": 21
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -6864,6 +7120,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -6871,7 +7134,7 @@
    "updated": "2026-12-02",
    "market": "Da Nang",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 4,
+   "projects": 7,
    "title": {
     "leasehold": 0,
     "known": 0
@@ -6893,8 +7156,8 @@
     "known": 0
    },
    "guaranteed_language": 1,
-   "permit_claims": 0,
-   "permit_numbers_published": 0,
+   "permit_claims": 3,
+   "permit_numbers_published": 3,
    "plans_published": 0,
    "price_usd": {
     "known": 3,
@@ -6909,16 +7172,10 @@
    },
    "completion": {
     "2026": 3,
-    "2027": 1
+    "2027": 1,
+    "unknown": 3
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -6994,6 +7251,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -7045,13 +7309,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -7124,6 +7381,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -7175,13 +7439,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -7254,6 +7511,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -7308,13 +7572,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -7388,6 +7645,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -7395,7 +7659,7 @@
    "updated": "2026-12-02",
    "market": "Dubai",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 1154,
+   "projects": 1195,
    "title": {
     "leasehold": 0,
     "known": 27
@@ -7419,12 +7683,12 @@
    "guaranteed_language": 1,
    "permit_claims": 958,
    "permit_numbers_published": 962,
-   "plans_published": 44,
+   "plans_published": 84,
    "price_usd": {
-    "known": 781,
+    "known": 822,
     "median": 300000.0,
     "min": 50000.0,
-    "max": 15584000.0
+    "max": 17289000.0
    },
    "yield": {
     "known": 4,
@@ -7432,10 +7696,10 @@
     "max": 8
    },
    "completion": {
-    "2025": 4,
-    "2026": 109,
-    "2027": 412,
-    "2028": 334,
+    "2025": 7,
+    "2026": 133,
+    "2027": 422,
+    "2028": 338,
     "2029": 176,
     "2030": 69,
     "2031": 6,
@@ -7443,13 +7707,6 @@
     "unknown": 43
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -7525,6 +7782,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -7576,13 +7840,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -7655,6 +7912,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -7708,13 +7972,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -7787,6 +8044,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -7838,13 +8102,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -7917,6 +8174,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -7972,13 +8236,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8051,6 +8308,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -8102,13 +8366,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8181,6 +8438,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -8234,13 +8498,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8313,6 +8570,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -8364,13 +8628,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8443,6 +8700,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -8499,13 +8763,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8578,6 +8835,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -8633,13 +8897,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8712,6 +8969,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -8765,13 +9029,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8844,6 +9101,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -8898,13 +9162,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -8977,6 +9234,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9032,13 +9296,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -9111,6 +9368,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9163,13 +9427,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -9242,6 +9499,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9293,13 +9557,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -9372,6 +9629,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9423,13 +9687,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -9502,6 +9759,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9556,13 +9820,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -9635,6 +9892,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9692,13 +9956,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -9771,6 +10028,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9827,13 +10091,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -9906,6 +10163,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -9958,13 +10222,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -10037,6 +10294,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -10088,13 +10352,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -10167,6 +10424,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -10219,13 +10483,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -10299,6 +10556,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -10306,10 +10570,10 @@
    "updated": "2026-12-02",
    "market": "Ho Chi Minh City",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 13,
+   "projects": 16,
    "title": {
     "leasehold": 1,
-    "known": 1
+    "known": 2
    },
    "lease": {
     "known": 1,
@@ -10328,8 +10592,8 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 0,
-   "permit_numbers_published": 0,
+   "permit_claims": 3,
+   "permit_numbers_published": 3,
    "plans_published": 2,
    "price_usd": {
     "known": 7,
@@ -10344,18 +10608,11 @@
    },
    "completion": {
     "2026": 3,
-    "2027": 5,
-    "2028": 3,
+    "2027": 6,
+    "2028": 5,
     "unknown": 2
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -10431,6 +10688,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -10482,13 +10746,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -10561,6 +10818,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -10612,13 +10876,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -10692,6 +10949,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -10699,10 +10963,10 @@
    "updated": "2026-12-02",
    "market": "Hua Hin",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 7,
+   "projects": 11,
    "title": {
     "leasehold": 0,
-    "known": 1
+    "known": 2
    },
    "lease": {
     "known": 1,
@@ -10725,10 +10989,10 @@
    "permit_numbers_published": 0,
    "plans_published": 1,
    "price_usd": {
-    "known": 6,
-    "median": 288000.0,
+    "known": 10,
+    "median": 277000.0,
     "min": 106000.0,
-    "max": 435000.0
+    "max": 468000.0
    },
    "yield": {
     "known": 1,
@@ -10737,18 +11001,11 @@
    },
    "completion": {
     "2026": 2,
-    "2027": 3,
-    "2028": 1,
-    "unknown": 1
+    "2027": 4,
+    "2028": 3,
+    "unknown": 2
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -10824,6 +11081,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -10875,13 +11139,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -10954,6 +11211,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11011,13 +11275,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -11090,6 +11347,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11144,13 +11408,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -11223,6 +11480,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11276,13 +11540,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -11355,6 +11612,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11406,13 +11670,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -11485,6 +11742,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11537,13 +11801,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -11616,6 +11873,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11667,13 +11931,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -11746,6 +12003,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11800,13 +12064,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -11879,6 +12136,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -11930,13 +12194,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -12009,6 +12266,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -12063,13 +12327,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -12142,6 +12399,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -12193,13 +12457,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -12273,6 +12530,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -12280,10 +12544,10 @@
    "updated": "2026-12-02",
    "market": "Koh Samui",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 15,
+   "projects": 16,
    "title": {
     "leasehold": 6,
-    "known": 10
+    "known": 11
    },
    "lease": {
     "known": 7,
@@ -12302,12 +12566,12 @@
     "known": 5
    },
    "guaranteed_language": 4,
-   "permit_claims": 1,
-   "permit_numbers_published": 0,
+   "permit_claims": 2,
+   "permit_numbers_published": 1,
    "plans_published": 3,
    "price_usd": {
-    "known": 14,
-    "median": 230000.0,
+    "known": 15,
+    "median": 228000.0,
     "min": 88000.0,
     "max": 853000.0
    },
@@ -12319,17 +12583,10 @@
    "completion": {
     "2026": 1,
     "2027": 7,
-    "2028": 1,
+    "2028": 2,
     "unknown": 6
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -12405,6 +12662,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -12459,13 +12723,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -12538,6 +12795,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -12596,13 +12860,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -12675,6 +12932,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -12728,13 +12992,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -12807,6 +13064,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -12860,13 +13124,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -12939,6 +13196,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -12990,13 +13254,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13069,6 +13326,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -13120,13 +13384,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13199,6 +13456,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -13251,13 +13515,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13330,6 +13587,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -13382,13 +13646,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13461,6 +13718,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -13513,13 +13777,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13592,6 +13849,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -13644,13 +13908,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13723,6 +13980,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -13777,13 +14041,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13856,6 +14113,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -13911,13 +14175,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -13990,6 +14247,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -14043,13 +14307,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -14123,6 +14380,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -14130,10 +14394,10 @@
    "updated": "2026-12-02",
    "market": "Madeira",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 5,
+   "projects": 8,
    "title": {
     "leasehold": 0,
-    "known": 2
+    "known": 5
    },
    "lease": {
     "known": 0,
@@ -14156,10 +14420,10 @@
    "permit_numbers_published": 0,
    "plans_published": 0,
    "price_usd": {
-    "known": 2,
-    "median": 475000.0,
+    "known": 5,
+    "median": 702000.0,
     "min": 464000.0,
-    "max": 486000.0
+    "max": 1296000.0
    },
    "yield": {
     "known": 0,
@@ -14167,18 +14431,11 @@
     "max": null
    },
    "completion": {
-    "2027": 1,
+    "2027": 4,
     "2029": 1,
     "unknown": 3
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -14254,6 +14511,144 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
+  "Madrid": {
+   "updated": "2026-12-02",
+   "market": "Madrid",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 6,
+   "title": {
+    "leasehold": 0,
+    "known": 6
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 0,
+   "permit_numbers_published": 0,
+   "plans_published": 5,
+   "price_usd": {
+    "known": 5,
+    "median": 346000.0,
+    "min": 271000.0,
+    "max": 408000.0
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2028": 3,
+    "2029": 3
+   },
+   "runs": [
+    {
+     "date": "2026-11-04",
+     "mode": "read",
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -14316,13 +14711,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -14395,6 +14783,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -14448,13 +14843,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -14527,6 +14915,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -14581,13 +14976,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -14660,6 +15048,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -14712,13 +15107,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -14791,6 +15179,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -14844,13 +15239,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -14923,6 +15311,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -14976,13 +15371,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -15055,6 +15443,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -15108,13 +15503,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -15187,6 +15575,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -15245,13 +15640,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -15325,6 +15713,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -15332,7 +15727,7 @@
    "updated": "2026-12-02",
    "market": "Mexico City",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 8,
+   "projects": 9,
    "title": {
     "leasehold": 0,
     "known": 0
@@ -15371,16 +15766,9 @@
    "completion": {
     "2027": 3,
     "2028": 1,
-    "unknown": 4
+    "unknown": 5
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -15456,6 +15844,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -15513,13 +15908,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -15593,6 +15981,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -15600,10 +15995,10 @@
    "updated": "2026-12-02",
    "market": "Montenegro",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 11,
+   "projects": 16,
    "title": {
     "leasehold": 0,
-    "known": 1
+    "known": 6
    },
    "lease": {
     "known": 0,
@@ -15624,10 +16019,10 @@
    "guaranteed_language": 2,
    "permit_claims": 2,
    "permit_numbers_published": 1,
-   "plans_published": 4,
+   "plans_published": 5,
    "price_usd": {
-    "known": 9,
-    "median": 324000.0,
+    "known": 11,
+    "median": 204000.0,
     "min": 71000.0,
     "max": 928000.0
    },
@@ -15637,18 +16032,12 @@
     "max": 4.2
    },
    "completion": {
+    "2026": 2,
     "2027": 4,
-    "2028": 3,
-    "unknown": 4
+    "2028": 4,
+    "unknown": 6
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -15724,6 +16113,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -15775,13 +16171,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -15854,6 +16243,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -15907,13 +16303,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -15986,6 +16375,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16039,13 +16435,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -16118,6 +16507,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16170,13 +16566,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -16249,6 +16638,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16302,13 +16698,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -16381,6 +16770,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16432,13 +16828,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -16511,6 +16900,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16563,13 +16959,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -16642,6 +17031,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16694,13 +17090,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -16773,6 +17162,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16825,13 +17221,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -16904,6 +17293,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -16957,13 +17353,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -17036,6 +17425,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -17087,13 +17483,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -17166,6 +17555,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -17220,13 +17616,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -17299,6 +17688,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -17350,13 +17746,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -17429,6 +17818,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -17483,13 +17879,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -17562,6 +17951,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -17614,13 +18010,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -17694,6 +18083,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -17701,10 +18097,10 @@
    "updated": "2026-12-02",
    "market": "Oman",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 18,
+   "projects": 24,
    "title": {
     "leasehold": 0,
-    "known": 12
+    "known": 18
    },
    "lease": {
     "known": 0,
@@ -17723,13 +18119,13 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 0,
+   "permit_claims": 1,
    "permit_numbers_published": 0,
    "plans_published": 6,
    "price_usd": {
-    "known": 11,
+    "known": 13,
     "median": 247000.0,
-    "min": 146000.0,
+    "min": 145000.0,
     "max": 517000.0
    },
    "yield": {
@@ -17738,19 +18134,14 @@
     "max": 10.2
    },
    "completion": {
-    "2027": 5,
+    "2026": 1,
+    "2027": 6,
     "2028": 4,
-    "2029": 5,
-    "unknown": 4
+    "2029": 6,
+    "2030": 1,
+    "unknown": 6
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -17827,6 +18218,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -17834,10 +18232,10 @@
    "updated": "2026-12-02",
    "market": "Orlando",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 3,
+   "projects": 4,
    "title": {
     "leasehold": 0,
-    "known": 0
+    "known": 1
    },
    "lease": {
     "known": 0,
@@ -17872,16 +18270,9 @@
    },
    "completion": {
     "2028": 1,
-    "unknown": 2
+    "unknown": 3
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -17957,6 +18348,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -18011,13 +18409,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -18090,6 +18481,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -18145,13 +18543,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -18224,6 +18615,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -18277,13 +18675,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -18357,6 +18748,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -18364,10 +18762,10 @@
    "updated": "2026-12-02",
    "market": "Panama City",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 7,
+   "projects": 10,
    "title": {
     "leasehold": 0,
-    "known": 0
+    "known": 1
    },
    "lease": {
     "known": 0,
@@ -18390,8 +18788,8 @@
    "permit_numbers_published": 0,
    "plans_published": 1,
    "price_usd": {
-    "known": 5,
-    "median": 276000.0,
+    "known": 7,
+    "median": 350000.0,
     "min": 228000.0,
     "max": 564000.0
    },
@@ -18401,18 +18799,12 @@
     "max": null
    },
    "completion": {
+    "2028": 2,
     "2029": 3,
     "2030": 1,
-    "unknown": 3
+    "unknown": 4
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -18488,6 +18880,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -18540,13 +18939,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -18620,6 +19012,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -18627,10 +19026,10 @@
    "updated": "2026-12-02",
    "market": "Pattaya",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 19,
+   "projects": 20,
    "title": {
     "leasehold": 1,
-    "known": 10
+    "known": 11
    },
    "lease": {
     "known": 0,
@@ -18649,12 +19048,12 @@
     "known": 0
    },
    "guaranteed_language": 1,
-   "permit_claims": 2,
-   "permit_numbers_published": 0,
+   "permit_claims": 3,
+   "permit_numbers_published": 1,
    "plans_published": 8,
    "price_usd": {
-    "known": 9,
-    "median": 111000.0,
+    "known": 10,
+    "median": 113000.0,
     "min": 51000.0,
     "max": 325000.0
    },
@@ -18667,17 +19066,10 @@
     "2026": 2,
     "2027": 4,
     "2028": 3,
-    "2029": 6,
+    "2029": 7,
     "unknown": 4
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -18753,6 +19145,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -18809,13 +19208,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -18888,6 +19280,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -18939,13 +19338,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -19019,6 +19411,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -19026,10 +19425,10 @@
    "updated": "2026-12-02",
    "market": "Philippines",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 32,
+   "projects": 37,
    "title": {
     "leasehold": 0,
-    "known": 1
+    "known": 6
    },
    "lease": {
     "known": 0,
@@ -19048,12 +19447,12 @@
     "known": 0
    },
    "guaranteed_language": 0,
-   "permit_claims": 3,
-   "permit_numbers_published": 3,
+   "permit_claims": 6,
+   "permit_numbers_published": 6,
    "plans_published": 5,
    "price_usd": {
-    "known": 24,
-    "median": 118000.0,
+    "known": 28,
+    "median": 114000.0,
     "min": 46000.0,
     "max": 698000.0
    },
@@ -19064,21 +19463,15 @@
    },
    "completion": {
     "2026": 1,
-    "2027": 5,
+    "2027": 6,
     "2028": 3,
-    "2030": 2,
+    "2029": 2,
+    "2030": 3,
     "2031": 1,
     "2032": 1,
-    "unknown": 19
+    "unknown": 20
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -19155,6 +19548,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -19162,10 +19562,10 @@
    "updated": "2026-12-02",
    "market": "Phuket",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 76,
+   "projects": 78,
    "title": {
     "leasehold": 2,
-    "known": 13
+    "known": 14
    },
    "lease": {
     "known": 4,
@@ -19184,13 +19584,13 @@
     "known": 3
    },
    "guaranteed_language": 1,
-   "permit_claims": 5,
-   "permit_numbers_published": 0,
+   "permit_claims": 7,
+   "permit_numbers_published": 2,
    "plans_published": 9,
    "price_usd": {
-    "known": 69,
+    "known": 71,
     "median": 128000.0,
-    "min": 64000.0,
+    "min": 53000.0,
     "max": 4706000.0
    },
    "yield": {
@@ -19203,16 +19603,9 @@
     "2027": 28,
     "2028": 20,
     "2029": 2,
-    "unknown": 4
+    "unknown": 6
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -19288,6 +19681,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -19341,13 +19741,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -19420,6 +19813,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -19472,10 +19872,134 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
+     "pages_ok": 656,
+     "pages_failed": 78,
+     "changes": 14
     },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 543,
+     "pages_failed": 75,
+     "changes": 54
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 645,
+     "pages_failed": 84,
+     "changes": 48
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 72,
+     "pages_failed": 4,
+     "changes": 1
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 803,
+     "pages_failed": 113,
+     "changes": 38
+    },
+    {
+     "date": "2026-11-05",
+     "mode": "read",
+     "pages_ok": 8,
+     "pages_failed": 2,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-06",
+     "mode": "read",
+     "pages_ok": 160,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-07",
+     "mode": "read",
+     "pages_ok": 33,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-15",
+     "mode": "read",
+     "pages_ok": 36,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-11-20",
+     "mode": "read",
+     "pages_ok": 28,
+     "pages_failed": 87,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "read",
+     "pages_ok": 34,
+     "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
+    }
+   ]
+  },
+  "Porto": {
+   "updated": "2026-12-02",
+   "market": "Porto",
+   "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
+   "projects": 5,
+   "title": {
+    "leasehold": 0,
+    "known": 5
+   },
+   "lease": {
+    "known": 0,
+    "median": null,
+    "min": null,
+    "max": null,
+    "hist": {
+     "under 30": 0,
+     "30 to 34": 0,
+     "35 to 39": 0,
+     "40 or more": 0
+    }
+   },
+   "extension_promised": {
+    "yes": 0,
+    "known": 0
+   },
+   "guaranteed_language": 0,
+   "permit_claims": 2,
+   "permit_numbers_published": 0,
+   "plans_published": 2,
+   "price_usd": {
+    "known": 5,
+    "median": 335000.0,
+    "min": 297000.0,
+    "max": 1728000.0
+   },
+   "yield": {
+    "known": 0,
+    "median": null,
+    "max": null
+   },
+   "completion": {
+    "2027": 4,
+    "unknown": 1
+   },
+   "runs": [
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -19551,6 +20075,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -19603,13 +20134,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -19682,6 +20206,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -19736,13 +20267,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -19815,6 +20339,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -19867,13 +20398,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -19946,6 +20470,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -19997,13 +20528,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -20076,6 +20600,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -20129,13 +20660,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -20209,6 +20733,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -20216,7 +20747,7 @@
    "updated": "2026-12-02",
    "market": "Punta Cana",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 8,
+   "projects": 11,
    "title": {
     "leasehold": 0,
     "known": 1
@@ -20242,8 +20773,8 @@
    "permit_numbers_published": 0,
    "plans_published": 0,
    "price_usd": {
-    "known": 6,
-    "median": 167000.0,
+    "known": 7,
+    "median": 140000.0,
     "min": 101000.0,
     "max": 304000.0
    },
@@ -20255,16 +20786,9 @@
    "completion": {
     "2025": 1,
     "2028": 3,
-    "unknown": 4
+    "unknown": 7
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -20340,6 +20864,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -20394,13 +20925,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -20474,6 +20998,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -20481,10 +21012,10 @@
    "updated": "2026-12-02",
    "market": "Ras Al Khaimah",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 32,
+   "projects": 39,
    "title": {
     "leasehold": 0,
-    "known": 10
+    "known": 17
    },
    "lease": {
     "known": 0,
@@ -20505,12 +21036,12 @@
    "guaranteed_language": 1,
    "permit_claims": 0,
    "permit_numbers_published": 0,
-   "plans_published": 13,
+   "plans_published": 16,
    "price_usd": {
-    "known": 17,
-    "median": 654000.0,
-    "min": 204000.0,
-    "max": 2315000.0
+    "known": 24,
+    "median": 626000.0,
+    "min": 150000.0,
+    "max": 2587000.0
    },
    "yield": {
     "known": 1,
@@ -20519,20 +21050,13 @@
    },
    "completion": {
     "2026": 5,
-    "2027": 4,
-    "2028": 17,
-    "2029": 3,
+    "2027": 6,
+    "2028": 20,
+    "2029": 5,
     "2030": 1,
     "unknown": 2
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -20608,6 +21132,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -20660,13 +21191,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -20740,6 +21264,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -20747,10 +21278,10 @@
    "updated": "2026-12-02",
    "market": "Riviera Maya",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 169,
+   "projects": 170,
    "title": {
     "leasehold": 0,
-    "known": 1
+    "known": 2
    },
    "lease": {
     "known": 0,
@@ -20789,16 +21320,9 @@
     "2028": 21,
     "2029": 5,
     "2030": 1,
-    "unknown": 22
+    "unknown": 23
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -20874,6 +21398,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -20925,13 +21456,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -21004,6 +21528,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -21055,13 +21586,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -21134,6 +21658,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -21185,13 +21716,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -21265,6 +21789,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -21272,10 +21803,10 @@
    "updated": "2026-12-02",
    "market": "Saudi Arabia",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 11,
+   "projects": 20,
    "title": {
     "leasehold": 0,
-    "known": 5
+    "known": 14
    },
    "lease": {
     "known": 0,
@@ -21294,13 +21825,13 @@
     "known": 0
    },
    "guaranteed_language": 1,
-   "permit_claims": 1,
-   "permit_numbers_published": 1,
-   "plans_published": 4,
+   "permit_claims": 6,
+   "permit_numbers_published": 2,
+   "plans_published": 7,
    "price_usd": {
-    "known": 6,
-    "median": 449000.0,
-    "min": 100000.0,
+    "known": 12,
+    "median": 329000.0,
+    "min": 48000.0,
     "max": 1791000.0
    },
    "yield": {
@@ -21309,20 +21840,13 @@
     "max": null
    },
    "completion": {
-    "2026": 2,
-    "2027": 3,
+    "2026": 3,
+    "2027": 5,
     "2029": 1,
     "2030": 1,
-    "unknown": 4
+    "unknown": 10
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -21398,6 +21922,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -21449,13 +21980,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -21528,6 +22052,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -21579,13 +22110,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -21658,6 +22182,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -21709,13 +22240,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -21788,6 +22312,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -21840,13 +22371,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -21920,6 +22444,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -21927,10 +22458,10 @@
    "updated": "2026-12-02",
    "market": "Sharjah",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 16,
+   "projects": 23,
    "title": {
     "leasehold": 0,
-    "known": 8
+    "known": 15
    },
    "lease": {
     "known": 0,
@@ -21951,12 +22482,12 @@
    "guaranteed_language": 0,
    "permit_claims": 0,
    "permit_numbers_published": 0,
-   "plans_published": 2,
+   "plans_published": 6,
    "price_usd": {
-    "known": 10,
-    "median": 541000.0,
-    "min": 190000.0,
-    "max": 681000.0
+    "known": 17,
+    "median": 517000.0,
+    "min": 161000.0,
+    "max": 1116000.0
    },
    "yield": {
     "known": 0,
@@ -21965,18 +22496,13 @@
    },
    "completion": {
     "2026": 2,
-    "2028": 7,
-    "2029": 2,
+    "2027": 2,
+    "2028": 9,
+    "2029": 4,
+    "2030": 1,
     "unknown": 5
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -22052,6 +22578,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -22104,13 +22637,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -22183,6 +22709,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -22235,13 +22768,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -22314,6 +22840,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -22367,13 +22900,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -22446,6 +22972,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -22500,13 +23033,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -22579,6 +23105,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -22630,13 +23163,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -22709,6 +23235,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -22762,13 +23295,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -22841,6 +23367,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -22893,13 +23426,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -22972,6 +23498,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23029,13 +23562,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -23108,6 +23634,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23159,13 +23692,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -23238,6 +23764,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23291,13 +23824,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -23370,6 +23896,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23423,13 +23956,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -23502,6 +24028,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23554,13 +24087,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -23633,6 +24159,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23684,13 +24217,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -23763,6 +24289,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23817,13 +24350,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -23896,6 +24422,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -23949,13 +24482,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24028,6 +24554,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -24083,13 +24616,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24162,6 +24688,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -24214,13 +24747,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24293,6 +24819,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -24345,13 +24878,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24424,6 +24950,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -24475,13 +25008,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24554,6 +25080,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -24607,13 +25140,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24686,6 +25212,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -24738,13 +25271,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24817,6 +25343,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -24868,13 +25401,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -24948,6 +25474,13 @@
      "pages_ok": 34,
      "pages_failed": 91,
      "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
+     "changes": 0
     }
    ]
   },
@@ -24955,7 +25488,7 @@
    "updated": "2026-12-02",
    "market": "Vietnam",
    "source": "What developers advertise on their own pages and on new-build portals. Advertised claims, not verified facts.",
-   "projects": 41,
+   "projects": 42,
    "title": {
     "leasehold": 2,
     "known": 4
@@ -24977,8 +25510,8 @@
     "known": 0
    },
    "guaranteed_language": 2,
-   "permit_claims": 3,
-   "permit_numbers_published": 2,
+   "permit_claims": 4,
+   "permit_numbers_published": 3,
    "plans_published": 5,
    "price_usd": {
     "known": 31,
@@ -24994,19 +25527,12 @@
    "completion": {
     "2026": 11,
     "2027": 12,
-    "2028": 10,
+    "2028": 11,
     "2029": 2,
     "2030": 1,
     "unknown": 5
    },
    "runs": [
-    {
-     "date": "2026-11-04",
-     "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
     {
      "date": "2026-11-04",
      "mode": "read",
@@ -25082,6 +25608,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -25136,13 +25669,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -25215,6 +25741,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -25266,13 +25799,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -25345,6 +25871,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -25397,13 +25930,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -25476,6 +26002,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
@@ -25530,13 +26063,6 @@
     {
      "date": "2026-11-04",
      "mode": "read",
-     "pages_ok": 678,
-     "pages_failed": 81,
-     "changes": 39
-    },
-    {
-     "date": "2026-11-04",
-     "mode": "read",
      "pages_ok": 656,
      "pages_failed": 78,
      "changes": 14
@@ -25609,6 +26135,13 @@
      "mode": "read",
      "pages_ok": 34,
      "pages_failed": 91,
+     "changes": 0
+    },
+    {
+     "date": "2026-12-02",
+     "mode": "seed",
+     "pages_ok": 0,
+     "pages_failed": 0,
      "changes": 0
     }
    ]
