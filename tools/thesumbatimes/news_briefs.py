@@ -3,13 +3,199 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'date': '2026-12-03',
+ 'dateline': 'WAINGAPU',
+ 'en': {'answer': 'Officials met in Waingapu on Friday 31 July 2026 to speed up an immigration office for East Sumba, with a temporary '
+                  'building first and a permanent one later. A target of late August or early September 2026 was mentioned, pending budget '
+                  'approval. The reports we found do not say the office has opened.',
+        'body': '<p>Plans for an immigration office in East Sumba are moving through local government, but the reports we found do not say '
+                'that it has opened. Officials met in Waingapu on Friday 31 July 2026 to speed up its creation, and a member of the '
+                'national parliament mentioned a target of late August or early September 2026, pending budget approval.</p><h2>What '
+                'officials agreed on 31 July</h2><p>According to the NTT regional immigration office (Kanwil) and local media, the meeting '
+                "took place at the East Sumba regent's office. Those present included regional head Saroha Manullang, regent Umbu Lili "
+                'Pekuwali, Commission XIII member of the national parliament (DPR RI) Umbu Kabunang Rudi Yanto Hunga, regional secretary '
+                'Umbu Ngadu Ndamu and Waingapu prison head Gidion Pally.</p><p>The regency government will prepare a temporary operational '
+                'building as the first site for immigration services. The commitment is to be written into a memorandum of understanding '
+                '(MoU) and a cooperation agreement (<em>PKS</em>); neither is described as signed. The regency will also support '
+                'facilities and a land grant for a permanent building. Until the paperwork is finished, the Kupang immigration office '
+                '(Kanim Kupang) is to provide services periodically at the East Sumba Craft Centre building (<em>Gedung Sentra '
+                "Kerajinan</em>), according to the regional office's website and one regional outlet.</p><h2>Earlier steps</h2><p>On "
+                'Friday 1 May 2026, TVOne News reported that the regency government and its legislature had approved a grant of land and '
+                'buildings and the temporary loan of a building, with the approval still to be discussed in a plenary session. The '
+                'remaining steps lay with the national immigration directorate, the ministry and a legal-entity decision from the civil '
+                'service reform ministry.</p><h2>What the reports do not say</h2><p>None of the accounts gives a budget, an address, the '
+                'size of the land, a signing date for the MoU or a confirmed opening date. They do not say which services will be offered, '
+                'including whether visa and stay-permit matters for foreigners will be handled in Waingapu. The office is called the East '
+                'Sumba Immigration Office in some reports and the Waingapu Immigration Office in others. The newest account we found is '
+                'from early August 2026, and we found no report that the office has opened.</p><h2>What it means for visitors, residents '
+                'and investors</h2><p>Visitors: no change for tourists is announced. Residents: foreign residents who need immigration '
+                'services should ask the Kupang immigration office whether the periodic service in Waingapu is running and what it covers '
+                'before planning a trip around it. Investors: a local office would matter for permits for foreign staff, but with no '
+                'budget, site or confirmed date, treat it as a plan, not as a service you can rely on.</p>',
+        'dek': 'East Sumba and NTT officials agreed in July to prepare a temporary office; the reports we found do not say it has opened '
+               'yet.',
+        'faq': [['Is there an immigration office in East Sumba yet?',
+                 'The reports we found describe plans and a temporary arrangement, not an opening. None gives a confirmed opening date.'],
+                ['Where would services be offered first?',
+                 'In a temporary operational building to be prepared by the regency government and, periodically, by the Kupang '
+                 'immigration office at the East Sumba Craft Centre (Gedung Sentra Kerajinan), according to the regional office.']],
+        'keys': ["Meeting on Friday 31 July 2026 at the East Sumba regent's office: the regency will prepare a temporary operational "
+                 'building.',
+                 'An MoU and a cooperation agreement (PKS) are to be drawn up; neither is described as signed.',
+                 'Until then, the Kupang immigration office is to serve East Sumba periodically at the Craft Centre building, according to '
+                 'the regional office.',
+                 'The reports give no budget, address, land size or confirmed opening date, and the newest we found is from early August '
+                 '2026.'],
+        'title': 'Waingapu immigration office: what is confirmed, and what is not',
+        'visitors': 'No change for tourists is announced. Foreign residents who need immigration services should confirm with the Kupang '
+                    'immigration office whether and when the periodic service in Waingapu runs, because the reports do not say what it '
+                    'covers.'},
+ 'es': {'answer': 'Las autoridades se reunieron en Waingapu el viernes 31 de julio de 2026 para acelerar una oficina de inmigración en '
+                  'Sumba Oriental, primero en un edificio temporal y después en uno permanente. Se mencionó como meta finales de agosto o '
+                  'principios de septiembre de 2026, a la espera de aprobar el presupuesto. Los informes que hallamos no dicen que la '
+                  'oficina haya abierto.',
+        'body': '<p>Los planes para una oficina de inmigración en Sumba Oriental avanzan en la administración local, pero los informes que '
+                'hallamos no dicen que ya haya abierto. Las autoridades se reunieron en Waingapu el viernes 31 de julio de 2026 para '
+                'acelerar su creación, y un miembro del parlamento nacional mencionó como meta finales de agosto o principios de '
+                'septiembre de 2026, a la espera de aprobar el presupuesto.</p><h2>Qué acordaron las autoridades el 31 de '
+                'julio</h2><p>Según la oficina regional de inmigración de NTT (Kanwil) y medios locales, la reunión se celebró en el '
+                'despacho del regente de Sumba Oriental. Participaron, entre otros, el jefe regional Saroha Manullang, el regente Umbu '
+                'Lili Pekuwali, el miembro de la Comisión XIII del parlamento nacional (DPR RI) Umbu Kabunang Rudi Yanto Hunga, el '
+                'secretario regional Umbu Ngadu Ndamu y el director de la prisión de Waingapu, Gidion Pally.</p><p>El gobierno de la '
+                'regencia preparará un edificio operativo temporal como primera sede de los servicios de inmigración. El compromiso se '
+                'plasmará en un memorando de entendimiento y un acuerdo de cooperación (<em>PKS</em>); ninguno se describe como firmado. '
+                'La regencia también apoyará las instalaciones y la cesión de un terreno para un edificio permanente. Hasta que termine el '
+                'papeleo, la oficina de inmigración de Kupang (Kanim Kupang) prestará servicios de forma periódica en el edificio del '
+                'Centro de Artesanía de Sumba Oriental (<em>Gedung Sentra Kerajinan</em>), según la web de la oficina regional y un medio '
+                'regional.</p><h2>Pasos anteriores</h2><p>El viernes 1 de mayo de 2026, TVOne News informó de que el gobierno de la '
+                'regencia y su parlamento habían aprobado la cesión de terreno y edificios y el préstamo temporal de un edificio, con la '
+                'aprobación pendiente de debatirse en una sesión plenaria. Los pasos restantes dependían de la dirección nacional de '
+                'inmigración, del ministerio y de una decisión sobre la personalidad jurídica del ministerio de reforma de la función '
+                'pública.</p><h2>Lo que los informes no dicen</h2><p>Ninguna de las crónicas da un presupuesto, una dirección, la '
+                'superficie del terreno, una fecha de firma del memorando ni una fecha de apertura confirmada. Tampoco dicen qué servicios '
+                'se ofrecerán, ni si los trámites de visado y de permiso de estancia de extranjeros se harán en Waingapu. Algunos informes '
+                'la llaman Oficina de Inmigración de Sumba Oriental y otros, Oficina de Inmigración de Waingapu. La crónica más reciente '
+                'que hallamos es de principios de agosto de 2026 y no hallamos ningún informe de que la oficina haya abierto.</p><h2>Qué '
+                'significa para visitantes, residentes e inversores</h2><p>Visitantes: no se anuncia ningún cambio para turistas. '
+                'Residentes: los extranjeros que necesiten trámites de inmigración deben preguntar a la oficina de Kupang si el servicio '
+                'periódico en Waingapu funciona y qué cubre antes de organizar un viaje en torno a él. Inversores: una oficina local '
+                'importaría para los permisos del personal extranjero, pero sin presupuesto, sede ni fecha confirmada conviene tratarla '
+                'como un plan y no como un servicio con el que contar.</p>',
+        'dek': 'Autoridades de NTT y Sumba Oriental acordaron en julio preparar una sede temporal; los informes que hallamos no confirman '
+               'que ya haya abierto.',
+        'faq': [['¿Ya hay una oficina de inmigración en Sumba Oriental?',
+                 'Los informes que hallamos describen planes y una solución temporal, no una apertura. Ninguno da una fecha de apertura '
+                 'confirmada.'],
+                ['¿Dónde se prestarían los servicios al principio?',
+                 'En un edificio operativo temporal que preparará el gobierno de la regencia y, de forma periódica, por la oficina de '
+                 'inmigración de Kupang en el Centro de Artesanía de Sumba Oriental (Gedung Sentra Kerajinan), según la oficina '
+                 'regional.']],
+        'keys': ['Reunión el viernes 31 de julio de 2026 en el despacho del regente de Sumba Oriental: la regencia preparará un edificio '
+                 'operativo temporal.',
+                 'Se redactarán un memorando de entendimiento y un acuerdo de cooperación (PKS); ninguno se describe como firmado.',
+                 'Mientras tanto, la oficina de inmigración de Kupang atenderá a Sumba Oriental de forma periódica en el edificio del '
+                 'Centro de Artesanía, según la oficina regional.',
+                 'Los informes no dan presupuesto, dirección, superficie del terreno ni fecha de apertura confirmada; el más reciente que '
+                 'hallamos es de principios de agosto de 2026.'],
+        'title': 'Oficina de inmigración en Waingapu: lo confirmado y lo que falta',
+        'visitors': 'No se anuncia ningún cambio para turistas. Los residentes extranjeros que necesiten trámites de inmigración deben '
+                    'confirmar con la oficina de Kupang si el servicio periódico en Waingapu funciona y cuándo, porque los informes no '
+                    'precisan qué cubre.'},
+ 'id': {'answer': 'Pejabat bertemu di Waingapu pada Jumat 31 Juli 2026 untuk mempercepat pembentukan Kantor Imigrasi Sumba Timur, dimulai '
+                  'dari gedung sementara lalu gedung permanen. Target akhir Agustus atau awal September 2026 disebut, menunggu persetujuan '
+                  'anggaran. Laporan yang kami temukan tidak menyebut kantor sudah beroperasi.',
+        'body': '<p>Rencana pembentukan kantor imigrasi di Sumba Timur terus berjalan di tingkat pemerintah daerah, tetapi laporan yang '
+                'kami temukan tidak menyebut kantor itu sudah beroperasi. Pejabat bertemu di Waingapu pada Jumat 31 Juli 2026 untuk '
+                'mempercepat pembentukannya, dan seorang anggota DPR RI menyebut target akhir Agustus atau awal September 2026, menunggu '
+                'persetujuan anggaran.</p><h2>Apa yang disepakati pada 31 Juli</h2><p>Menurut Kantor Wilayah Direktorat Jenderal Imigrasi '
+                'NTT (Kanwil) dan media lokal, pertemuan berlangsung di kantor Bupati Sumba Timur. Hadir antara lain Kakanwil Saroha '
+                'Manullang, Bupati Umbu Lili Pekuwali, anggota Komisi XIII DPR RI Umbu Kabunang Rudi Yanto Hunga, Sekda Umbu Ngadu Ndamu, '
+                'dan Kalapas Waingapu Gidion Pally.</p><p>Pemkab akan menyiapkan gedung operasional sementara sebagai lokasi awal layanan '
+                'imigrasi. Komitmen itu akan dituangkan dalam nota kesepahaman dan perjanjian kerja sama (<em>PKS</em>); keduanya tidak '
+                'disebut sudah ditandatangani. Pemkab juga akan mendukung fasilitas dan hibah lahan untuk gedung permanen. Sampai '
+                'administrasi selesai, Kantor Imigrasi Kupang (Kanim Kupang) akan memberi layanan secara berkala di Gedung Sentra '
+                'Kerajinan Sumba Timur, menurut situs kanwil dan satu media daerah.</p><h2>Langkah sebelumnya</h2><p>Pada Jumat 1 Mei '
+                '2026, TVOne News melaporkan bahwa Pemda dan DPRD Sumba Timur telah menyetujui hibah lahan dan bangunan serta pinjam pakai '
+                'gedung sementara, dengan persetujuan itu masih akan dibahas dalam sidang paripurna. Langkah selanjutnya ada pada '
+                'Direktorat Jenderal Imigrasi, kementerian, dan keputusan badan hukum dari Kementerian PAN RB.</p><h2>Yang tidak disebut '
+                'dalam laporan</h2><p>Tidak satu pun laporan memuat anggaran, alamat, luas lahan, tanggal penandatanganan nota '
+                'kesepahaman, atau tanggal operasional yang pasti. Laporan juga tidak menyebut layanan apa yang akan tersedia, termasuk '
+                'apakah urusan visa dan izin tinggal warga asing akan dilayani di Waingapu. Sebagian laporan menyebutnya Kantor Imigrasi '
+                'Sumba Timur, sebagian lagi Kantor Imigrasi Waingapu. Laporan terbaru yang kami temukan berasal dari awal Agustus 2026, '
+                'dan kami tidak menemukan laporan bahwa kantor itu sudah beroperasi.</p><h2>Apa artinya bagi pengunjung, warga, dan '
+                'investor</h2><p>Pengunjung: tidak ada perubahan bagi wisatawan yang diumumkan. Warga: warga asing yang membutuhkan '
+                'layanan imigrasi sebaiknya bertanya ke Kantor Imigrasi Kupang apakah layanan berkala di Waingapu berjalan dan apa '
+                'cakupannya sebelum merencanakan perjalanan. Investor: kantor lokal akan berguna untuk izin tenaga kerja asing, tetapi '
+                'tanpa anggaran, lokasi, dan tanggal yang pasti, anggap ini sebagai rencana, bukan layanan yang bisa diandalkan.</p>',
+        'dek': 'Pemkab Sumba Timur dan Kanwil Imigrasi NTT sepakat menyiapkan kantor sementara pada Juli; laporan yang kami temukan belum '
+               'menyebut kantor sudah beroperasi.',
+        'faq': [['Apakah sudah ada kantor imigrasi di Sumba Timur?',
+                 'Laporan yang kami temukan menggambarkan rencana dan pengaturan sementara, bukan peresmian. Tidak ada yang menyebut '
+                 'tanggal operasional yang pasti.'],
+                ['Di mana layanan akan diberikan lebih dulu?',
+                 'Di gedung operasional sementara yang disiapkan pemkab, dan secara berkala oleh Kantor Imigrasi Kupang di Gedung Sentra '
+                 'Kerajinan Sumba Timur, menurut kanwil.']],
+        'keys': ['Pertemuan Jumat 31 Juli 2026 di kantor Bupati Sumba Timur: pemkab akan menyiapkan gedung operasional sementara.',
+                 'Nota kesepahaman dan perjanjian kerja sama (PKS) akan disusun; keduanya tidak disebut sudah ditandatangani.',
+                 'Sebelum itu, Kantor Imigrasi Kupang akan melayani Sumba Timur secara berkala di Gedung Sentra Kerajinan, menurut kanwil.',
+                 'Laporan tidak memuat anggaran, alamat, luas lahan, maupun tanggal operasional yang pasti; yang terbaru kami temukan '
+                 'berasal dari awal Agustus 2026.'],
+        'title': 'Kantor Imigrasi Sumba Timur: yang sudah pasti dan belum',
+        'visitors': 'Tidak ada perubahan bagi wisatawan yang diumumkan. Warga asing yang membutuhkan layanan imigrasi sebaiknya memastikan '
+                    'ke Kantor Imigrasi Kupang apakah layanan berkala di Waingapu berjalan dan kapan, karena laporan tidak menjelaskan '
+                    'cakupannya.'},
+ 'image': {'ai': False,
+           'caption': {'en': 'File photo: grassland and dark volcanic rock above the coast at Padadita Beach near Waingapu, East Sumba. It '
+                             'does not show the immigration office or any planned site. Photo: 06Ivonne, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: pastizal y roca volcánica oscura sobre la costa de la playa de Padadita, cerca de Waingapu, '
+                             'en Sumba Oriental. No muestra la oficina de inmigración ni ningún emplazamiento previsto. Foto: 06Ivonne, CC '
+                             'BY-SA 4.0.',
+                       'id': 'Foto arsip: padang rumput dan batuan vulkanik gelap di atas pantai Padadita dekat Waingapu, Sumba Timur. '
+                             'Foto ini tidak menunjukkan kantor imigrasi maupun lokasi yang direncanakan. Foto: 06Ivonne, CC BY-SA 4.0.'},
+           'credit': '06Ivonne',
+           'h': 853,
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Padadita_Beach,_Waingapu_01.jpg',
+           'w': 1280},
+ 'keywords': {'en': ['Sumba immigration office',
+                     'Waingapu immigration office',
+                     'Kantor Imigrasi Sumba Timur',
+                     'visa services Sumba',
+                     'foreign residents East Sumba',
+                     'Waingapu news'],
+              'es': ['oficina de inmigración Sumba',
+                     'oficina de inmigración Waingapu',
+                     'visado Sumba',
+                     'extranjeros en Sumba Oriental',
+                     'Sumba Oriental noticias'],
+              'id': ['Kantor Imigrasi Sumba Timur',
+                     'Kantor Imigrasi Waingapu',
+                     'layanan imigrasi Sumba',
+                     'Kanim Kupang Sumba Timur',
+                     'Waingapu']},
+ 'kind': 'brief',
+ 'section': 'living',
+ 'slug': 'waingapu-immigration-office-what-is-confirmed-status-2026',
+ 'slugs': {'es': 'oficina-inmigracion-waingapu-sumba-oriental-que-esta-confirmado-2026',
+           'id': 'kantor-imigrasi-sumba-timur-waingapu-status-yang-sudah-pasti-2026'},
+ 'sources': [['Kanwil Ditjen Imigrasi NTT: Kakanwil Imigrasi NTT Perkuat Sinergi Percepat Pembentukan Kantor Imigrasi Sumba Timur '
+              '(Waingapu, 31 Jul 2026)',
+              'https://kanwilntt.imigrasi.go.id/kakanwil-imigrasi-ntt-perkuat-sinergi-percepat-pembentukan-kantor-imigrasi-sumba-timur/'],
+             ['Swara Hati Rakyat: Kanwil Imigrasi NTT Percepat Operasional Kantor Imigrasi Sumba Timur (1 Aug 2026)',
+              'https://www.swarahatirakyat.com/2026/08/kanwil-imigrasi-ntt-percepat.html'],
+             ['BaliNews.id: Mendekatkan Negara, Kantor Imigrasi Sumba Timur Disiapkan (2 Aug 2026)', 'https://balinews.id/89912-2/'],
+             ['TVOne News: Kebut Pembentukan Kantor Imigrasi Waingapu, Kanwil Ditjen Imigrasi NTT Sambangi Pemda Sumba Timur (1 May 2026)',
+              'https://www.tvonenews.com/berita/nasional/436952-kebut-pembentukan-kantor-imigrasi-waingapu-kanwil-ditjen-imigrasi-ntt-sambangi-pemda-sumba-timur']],
+ 'time': '06:00',
+ 'top': True},
 {'section': 'business',
  'slug': 'central-sumba-2027-budget-rp545-billion-regent-limu-2026',
  'date': '2026-12-02',
  'time': '06:00',
  'dateline': 'WAIBAKUL',
  'kind': 'brief',
- 'top': True,
+ 
  'slugs': {'es': 'presupuesto-2027-sumba-central-545000-millones-rupias-regente-limu-2026',
            'id': 'apbd-sumba-tengah-2027-rp545-miliar-bupati-limu-2026'},
  'keywords': {'en': ['Central Sumba budget 2027',
