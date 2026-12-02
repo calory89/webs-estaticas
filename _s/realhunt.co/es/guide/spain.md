@@ -29,12 +29,12 @@ Impuesto sobre los ingresos por alquiler: No residentes: UE/EEE 19% sobre el ren
 
 ### Mejores casas en España
 
+- [69.000 € · Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718) · Líjar, Almería · nota 95 · 237 m² · 4 dorm.
 - [55.000 € · Casa de pueblo con terraza panorámica al mar y a la montaña en Rossell, Castellón](https://realhunt.co/es/deal/es-rossell-55k-187471380) · Rossell, Baix Maestrat (Castellón) · nota 94 · 120 m² · 5 dorm.
 - [59.000 € · Casa de 5 dormitorios con terraza en Sorvilán](https://realhunt.co/es/deal/es-sorvilan-59k-76765) · Sorvilán, Granada, España · nota 94 · 147 m² · 5 dorm.
+- [63.000 € · Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel](https://realhunt.co/es/deal/es-torre-los-negros-63k-028057) · Torre los Negros, Teruel · nota 93 · 256 m² · 4 dorm.
 - [63.500 € · Casa de campo de 2 dormitorios con terraza en Benizalón](https://realhunt.co/es/deal/es-benizalon-63k-44767) · Benizalón, Almería, España · nota 92 · 114 m² · 2 dorm.
 - [39.000 € · Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637) · Nacimiento, Almería, España · nota 92 · 100 m² · 3 dorm.
-- [91.000 € · Casa de 4 dormitorios con terraza en Alozaina](https://realhunt.co/es/deal/es-alozaina-91k-40320) · Alozaina, Málaga, España · nota 92 · 175 m² · 4 dorm.
-- [150.000 € · Casa de pueblo con terraza llena de plantas frente al castillo de Castalla, con garaje](https://realhunt.co/es/deal/es-castalla-150k-388079) · Castalla, Alicante · nota 91 · 165 m² · 3 dorm.
 
 [Las 172 casas en España](https://realhunt.co/es/homes/spain)
 

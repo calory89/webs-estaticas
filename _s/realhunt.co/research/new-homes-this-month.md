@@ -1,6 +1,6 @@
 # New homes on RealHunt in December 2026, by country
 
-98 homes were added to RealHunt in December 2026 up to 2 December 2026, in 2 countries. Most are in Denmark (50), the United States (48). The cheapest is Move-in-ready 2-bed condo with new kitchen, Old Norwood Park, Chicago in Old Norwood Park, Chicago, Illinois (€210,782) and the best scored is Corner 3-bedroom condo of 1,600 sq ft with balcony and garage, West Ridge, Chicago in West Ridge, Chicago, Illinois (score 70).
+98 homes were added to RealHunt in December 2026 up to 2 December 2026, in 2 countries. Most are in Denmark (50), the United States (48). The cheapest is Move-in-ready 2-bed condo with new kitchen, Old Norwood Park, Chicago in Old Norwood Park, Chicago, Illinois (€210,782) and the best scored is Updated house on a quiet street with new garage and roof, Portage Park, Chicago in Portage Park, Chicago, Illinois (score 89).
 
 Counted on the day each home went up on RealHunt. Homes that have already left the site are not counted. The page is rebuilt with every update.
 

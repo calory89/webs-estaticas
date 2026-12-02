@@ -14,39 +14,40 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | North Jutland | Dinamarca | 80 | 89 | 98 | 100.400 € | 692 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Funen | Dinamarca | 15 | 89 | 94 | 93.200 € | 766 € |
-| Valencia | España | 6 | 89 | 91 | 145.000 € | 1.225 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
-| Almería | España | 14 | 88 | 92 | 89.000 € | 1.144 € |
-| Calabria | Italia | 7 | 88 | 91 | 30.000 € | 700 € |
+| Almería | España | 14 | 88 | 95 | 89.000 € | 1.144 € |
 | Pennsylvania | Estados Unidos | 7 | 88 | 93 | 85.929 € | 872 € |
 | Nova Scotia | Canadá | 6 | 88 | 94 | 127.100 € | 930 € |
 | Crete | Grecia | 25 | 87 | 93 | 135.000 € | 1.381 € |
-| Granada | España | 20 | 87 | 94 | 95.000 € | 914 € |
 | East Jutland | Dinamarca | 19 | 87 | 94 | 119.900 € | 729 € |
 | West and South Zealand | Dinamarca | 10 | 87 | 91 | 113.200 € | 810 € |
+| Calabria | Italia | 7 | 87 | 93 | 30.000 € | 700 € |
 | Haute-Vienne | Francia | 7 | 87 | 92 | 98.975 € | 750 € |
+| Valencia | España | 6 | 87 | 90 | 145.000 € | 1.225 € |
 | Guarda | Portugal | 5 | 87 | 93 | 135.000 € | 841 € |
 | Podlaskie | Polonia | 5 | 87 | 88 | 71.971 € | 1.087 € |
-| Wakayama | Japón | 5 | 87 | 91 | 34.960 € | s. d. |
+| Wakayama | Japón | 5 | 87 | 89 | 34.960 € | s. d. |
+| Granada | España | 20 | 86 | 94 | 95.000 € | 914 € |
 | Vienne | Francia | 14 | 86 | 92 | 122.000 € | 988 € |
 | Lorraine | Francia | 7 | 85 | 89 | 110.000 € | 735 € |
 | Abruzzo | Italia | 5 | 85 | 87 | 59.000 € | 556 € |
 | Andalusia | España | 5 | 85 | 88 | 130.000 € | 639 € |
 | Florida | Estados Unidos | 25 | 84 | 88 | 255.400 € | 2.196 € |
 | Murcia | España | 18 | 84 | 88 | 99.900 € | 1.427 € |
-| Dordogne | Francia | 15 | 84 | 91 | 139.000 € | 1.006 € |
 | Poitou-Charentes | Francia | 10 | 84 | 86 | 123.050 € | 979 € |
-| Creuse | Francia | 7 | 84 | 91 | 110.000 € | 1.222 € |
+| Creuse | Francia | 7 | 84 | 89 | 110.000 € | 1.222 € |
 | Gers | Francia | 6 | 84 | 86 | 144.000 € | 993 € |
 | Piedmont | Italia | 6 | 84 | 88 | 140.000 € | 1.167 € |
 | Sinaloa | México | 5 | 84 | 86 | 97.100 € | 1.391 € |
+| Illinois | Estados Unidos | 49 | 83 | 89 | 504.262 € | 2.622 € |
 | Alicante | España | 33 | 83 | 91 | 149.000 € | 1.865 € |
+| Dordogne | Francia | 15 | 83 | 86 | 139.000 € | 1.006 € |
 | Deux-Sèvres | Francia | 10 | 83 | 88 | 130.800 € | 988 € |
 | Allier | Francia | 9 | 83 | 88 | 119.000 € | 1.019 € |
 | Alentejo | Portugal | 8 | 83 | 84 | 155.000 € | 1.274 € |
 | Fuerteventura | España | 6 | 83 | 85 | 185.000 € | 3.051 € |
 | Limousin | Francia | 6 | 83 | 91 | 99.000 € | 1.125 € |
-| Charente | Francia | 31 | 82 | 91 | 123.735 € | 1.050 € |
+| Charente | Francia | 31 | 82 | 89 | 123.735 € | 1.050 € |
 | Languedoc | Francia | 20 | 82 | 87 | 117.000 € | 1.083 € |
 | Lot-et-Garonne | Francia | 12 | 82 | 85 | 130.000 € | 1.047 € |
 | Madrid | España | 9 | 82 | 87 | 169.000 € | 1.432 € |
@@ -64,10 +65,9 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Lazio | Italia | 7 | 81 | 89 | 20.000 € | 520 € |
 | Corrèze | Francia | 6 | 81 | 83 | 135.000 € | 1.217 € |
 | Málaga | España | 5 | 81 | 92 | 95.995 € | 1.491 € |
+| Copenhagen | Dinamarca | 50 | 79 | 84 | 788.766 € | 8.977 € |
 | Valais | Suiza | 7 | 78 | 85 | 59.300 € | 2.372 € |
 | Liguria | Italia | 5 | 77 | 78 | 170.000 € | 2.329 € |
-| Copenhagen | Dinamarca | 50 | 70 | 70 | 788.766 € | 8.977 € |
-| Illinois | Estados Unidos | 49 | 70 | 89 | 504.262 € | 2.622 € |
 
 ## Método y límites
 

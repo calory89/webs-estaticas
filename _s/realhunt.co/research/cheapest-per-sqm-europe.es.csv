@@ -1,12 +1,12 @@
 ﻿puesto,url,titulo,pais,lugar,precio_eur,superficie_m2,eur_m2,nota
 1,https://realhunt.co/deal/DdAqg70oDDj,"Casa con carácter de 1926 con spa completo, sauna y calefacción geotérmica",Suecia,"Bjurholm, Västerbotten, Sweden",99000,680,146,85
-2,https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976,"Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria",Italia,"Sangineto, Cosenza, Calabria",22000,108,204,91
+2,https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976,"Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria",Italia,"Sangineto, Cosenza, Calabria",22000,108,204,93
 3,https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k,"Casa de campo de 4 dormitorios para reformar con anexos cerca de Thorup Strand, Jutlandia Septentrional",Dinamarca,"Vester Thorup, North Jutland",26700,123,217,91
 4,https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775,Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine,Francia,"Bussière-Poitevine, Haute-Vienne",39950,171,234,92
-5,https://realhunt.co/deal/es-torre-los-negros-63k-028057,"Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel",España,"Torre los Negros, Teruel",63000,256,246,91
+5,https://realhunt.co/deal/es-torre-los-negros-63k-028057,"Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel",España,"Torre los Negros, Teruel",63000,256,246,93
 6,https://realhunt.co/deal/es-parres-90k-15042,Casa de 5 dormitorios con vistas a la montaña en Parres,España,"Parres, Asturias, Spain",90000,355,254,90
 7,https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k,"Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda",Portugal,"Freineda, Guarda",112500,418,269,93
-8,https://realhunt.co/deal/es-lijar-69k-658718,"Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería",España,"Líjar, Almería",69000,237,291,91
+8,https://realhunt.co/deal/es-lijar-69k-658718,"Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería",España,"Líjar, Almería",69000,237,291,95
 9,https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k,"Casa renovada de 4 dormitorios con sótano en Vestervig, Jutlandia Septentrional",Dinamarca,"Vestervig, North Jutland",77000,262,294,94
 10,https://realhunt.co/deal/es-cehegin-59k-77832,Casa de 5 dormitorios con terraza en Cehegín,España,"Cehegín, Murcia, Spain",59900,200,300,88
 11,https://realhunt.co/deal/DdSm-JkiJem,Piso de dos dormitorios con terraza en un pueblo histórico toscano,Italia,"Montieri, Grosseto, Tuscany, Italy",16000,51,314,82
@@ -157,12 +157,12 @@
 156,https://realhunt.co/deal/fr-onlay-house-garden-terrace-cellar-garage-60k,"Casa de 3 dormitorios con jardín, terraza y garaje en Onlay, Nièvre",Francia,"Onlay, Nièvre",60000,102,588,85
 157,https://realhunt.co/deal/dk-hornum-renovated-house-plot-80k,"Casa renovada de 3 dormitorios con parcela en Hornum, Jutlandia Septentrional",Dinamarca,"Hornum, North Jutland",79700,135,590,91
 158,https://realhunt.co/deal/dk-skelund-80k-e23be1,Villa entre colinas cerca de la playa de Øster Hurup,Dinamarca,"Skelund, North Jutland",80300,136,590,90
-159,https://realhunt.co/deal/es-velez-blanco-89k-797484,Casa de pueblo renovada en 2024 con azotea y vistas a la sierra en Vélez-Blanco,España,"Vélez-Blanco, Almería",89000,150,593,91
+159,https://realhunt.co/deal/es-velez-blanco-89k-797484,Casa de pueblo renovada en 2024 con azotea y vistas a la sierra en Vélez-Blanco,España,"Vélez-Blanco, Almería",89000,150,593,90
 160,https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k,Casa renovada de 5 dormitorios con terraza y garaje en Keminmaa,Finlandia,Keminmaa,128000,215,595,93
 161,https://realhunt.co/deal/dk-gjerlev-renovated-house-workshop-133k,"Casa renovada de 4 dormitorios con garaje en Gjerlev, Jutlandia Oriental",Dinamarca,"Gjerlev, East Jutland",133300,224,595,87
-162,https://realhunt.co/deal/fr-la-courtine-149k-115059,"Casa de 1900 totalmente renovada de 250 m² con cinco dormitorios en La Courtine, Creuse",Francia,"La Courtine, Creuse",149000,250,596,91
+162,https://realhunt.co/deal/fr-la-courtine-149k-115059,"Casa de 1900 totalmente renovada de 250 m² con cinco dormitorios en La Courtine, Creuse",Francia,"La Courtine, Creuse",149000,250,596,89
 163,https://realhunt.co/deal/dk-errindlev-renovated-house-garden-133k,"Casa renovada de 5 dormitorios con jardín en Errindlev, Selandia Occidental y Meridional",Dinamarca,"Errindlev, West and South Zealand",133300,223,598,85
-164,https://realhunt.co/deal/it-pollina-cefalu-sea-view-30k-685163,"Casa de pueblo con balcón con vistas al mar en Pollina, a 30 minutos de Cefalù",Italia,"Pollina, Palermo, Sicily",30000,50,600,91
+164,https://realhunt.co/deal/it-pollina-cefalu-sea-view-30k-685163,"Casa de pueblo con balcón con vistas al mar en Pollina, a 30 minutos de Cefalù",Italia,"Pollina, Palermo, Sicily",30000,50,600,86
 165,https://realhunt.co/deal/dk-jegindo-fjord-view-villa-garden-86k,"Casa bien cuidada de 3 dormitorios con vistas al fiordo y jardín en Jegindø, Jutlandia Occidental",Dinamarca,"Jegindø, West Jutland",86400,144,600,92
 166,https://realhunt.co/deal/dk-hvidbjerg-family-villa-garden-120k,"Casa renovada de 5 dormitorios con terraza y jardín en Hvidbjerg, Jutlandia Occidental",Dinamarca,"Hvidbjerg, West Jutland",119900,200,600,89
 167,https://realhunt.co/deal/dk-nimtofte-modernized-house-garden-134k,"Casa de 5 dormitorios lista para entrar a vivir con jardín y terraza en Nimtofte, Jutlandia Oriental",Dinamarca,"Nimtofte, East Jutland",133700,222,602,90
@@ -239,7 +239,7 @@
 238,https://realhunt.co/deal/dk-faaborg-renovated-house-garden-102k,"Casa reformada de 5 dormitorios con jardín y carport en Fåborg, Jutlandia Meridional",Dinamarca,"Fåborg, South Jutland",102500,147,697,87
 239,https://realhunt.co/deal/dk-klinkby-renovated-house-corner-plot-102k,"Casa bien conservada de 4 dormitorios con terraza y vistas en Klinkby, Jutlandia Occidental",Dinamarca,"Klinkby, West Jutland",102500,147,697,87
 240,https://realhunt.co/deal/dk-norre-alslev-84k-6c843d,Casa renovada y recién pintada cerca del tren y la autopista,Dinamarca,"Nørre Alslev, Falster",83800,120,698,92
-241,https://realhunt.co/deal/it-falerna-beachfront-studio-28k-726771,Estudio amueblado frente a la playa a 50 m de una playa arenosa en Calabria,Italia,"Falerna Marina, Calabria",28000,40,700,91
+241,https://realhunt.co/deal/it-falerna-beachfront-studio-28k-726771,Estudio amueblado frente a la playa a 50 m de una playa arenosa en Calabria,Italia,"Falerna Marina, Calabria",28000,40,700,86
 242,https://realhunt.co/deal/se-gnarp-villa-glazed-porch-82k,Villa sueca con porche acristalado y gran jardín en Gnarp,Suecia,"Gnarp, Nordanstig, Gävleborg",82000,117,701,90
 243,https://realhunt.co/deal/dk-tisted-modernised-house-views-106k,"Casa modernizada de 3 dormitorios con vistas y terreno en Tisted, Jutlandia Septentrional",Dinamarca,"Tisted, North Jutland",106500,151,705,86
 244,https://realhunt.co/deal/es-carino-65k-186545953,Piso soleado de tres dormitorios con vistas al mar y a la montaña en Cariño,España,Cariño (A Coruña),65000,92,707,91
@@ -272,7 +272,7 @@
 271,https://realhunt.co/deal/dk-asaa-73k-6623fe,Casa de pueblo a pocos minutos a pie del puerto y la playa,Dinamarca,"Asaa, North Jutland",73500,100,735,93
 272,https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k,"Casa de 3 dormitorios lista para entrar con garaje y lago en Lechința, condado de Mureș",Rumanía,"Lechința, Mureș County",73500,100,735,90
 273,https://realhunt.co/deal/fr-buxieres-sous-les-cotes-house-garden-garage-fireplace-125k,"Casa de dos plantas de 4 dormitorios con jardín y garaje en Buxières-sous-les-Côtes, Meuse, Lorraine",Francia,"Buxières-sous-les-Côtes, Meuse, Lorraine",125000,170,735,88
-274,https://realhunt.co/deal/pt-brunhoso-125k-258088,"Casa independiente de cinco dormitorios con jardín, garaje y calefacción central en Brunhoso, Mogadouro",Portugal,"Brunhoso, Mogadouro, Bragança",125000,170,735,91
+274,https://realhunt.co/deal/pt-brunhoso-125k-258088,"Casa independiente de cinco dormitorios con jardín, garaje y calefacción central en Brunhoso, Mogadouro",Portugal,"Brunhoso, Mogadouro, Bragança",125000,170,735,90
 275,https://realhunt.co/deal/fr-caudies-de-fenouilledes-house-garage-open-plan-kitchen-150k,"Casa con garaje y cocina abierta en Caudiès-de-Fenouillèdes, Pyrénées-Orientales",Francia,"Caudiès-de-Fenouillèdes, Pyrénées-Orientales",149900,204,735,82
 276,https://realhunt.co/deal/dk-skive-modernised-house-garden-120k,"Casa de 3 dormitorios bien cuidada con jardín y terraza en Skive, Jutlandia Occidental",Dinamarca,"Skive, West Jutland",119900,163,736,91
 277,https://realhunt.co/deal/fr-nanteuil-en-vallee-spacious-family-house-terrace-garden-148k,"Casa de 4 dormitorios con jardín, terraza y garaje en Nanteuil-en-Vallée, Charente",Francia,"Nanteuil-en-Vallée, Charente",147970,201,736,85
@@ -286,7 +286,7 @@
 285,https://realhunt.co/deal/fr-ourjout-fireplace-terrace-house-village-108k,"Casa de 4 dormitorios con terraza y chimenea en Ourjout, Ariège",Francia,"Ourjout, Ariège",108000,145,745,85
 286,https://realhunt.co/deal/fr-licheres-sur-yonne-renovated-longere-garden-views-120k,"Casa renovada de 4 dormitorios con jardín y vistas en Lichères-sur-Yonne, Borgoña",Francia,"Lichères-sur-Yonne, Burgundy",120000,161,745,86
 287,https://realhunt.co/deal/fr-villars-two-dwelling-stone-house-barn-120k,"Casa de piedra con dos viviendas, granero y jardín en Villars, Dordoña",Francia,"Villars, Dordogne",119800,160,749,86
-288,https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356,"Apartamento junto al mar amueblado a pocos pasos de la playa en Acqualadrone, Mesina",Italia,"Acqualadrone, Messina, Sicily",30000,40,750,91
+288,https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356,"Apartamento junto al mar amueblado a pocos pasos de la playa en Acqualadrone, Mesina",Italia,"Acqualadrone, Messina, Sicily",30000,40,750,88
 289,https://realhunt.co/deal/es-el-valle-93k-84294,Casa pareada de 4 dormitorios con terraza en El Valle,España,"El Valle, Granada, Spain",93000,124,750,90
 290,https://realhunt.co/deal/fr-les-grands-chezeaux-detached-house-barns-garden-98k,"Casa independiente de 2 dormitorios con jardín y amplios graneros en Les Grands-Chézeaux, Haute-Vienne",Francia,"Les Grands-Chézeaux, Haute-Vienne",98975,132,750,89
 291,https://realhunt.co/deal/dk-videbaek-solar-villa-garage-100k,"Bien mantenida casa de 8 dormitorios con garaje y jardín en Videbæk, Jutlandia Occidental",Dinamarca,"Videbæk, West Jutland",99800,133,750,91
@@ -315,7 +315,7 @@
 314,https://realhunt.co/deal/fr-freville-character-house-south-terrace-garden-119k,"Casa con encanto de 2 dormitorios con terraza orientada al sur y jardín en Fréville, Vosges",Francia,"Fréville, Vosges",119000,155,768,85
 315,https://realhunt.co/deal/dk-hanstholm-well-maintained-house-garden-120k,"Casa de 3 dormitorios bien mantenida con jardín y terreno en Hanstholm, Jutlandia Septentrional",Dinamarca,"Hanstholm, North Jutland",119900,156,769,87
 316,https://realhunt.co/deal/dk-tim-renovated-villa-plot-117k,"Casa renovada de 3 dormitorios con terreno en Tim, Jutlandia Occidental",Dinamarca,"Tim, West Jutland",117200,152,771,87
-317,https://realhunt.co/deal/es-madrigueras-139k-939136,"Casa baja reformada hace cuatro años con piscina en un patio de 120 m² en Madrigueras, Albacete",España,"Madrigueras, Albacete",139000,180,772,91
+317,https://realhunt.co/deal/es-madrigueras-139k-939136,"Casa baja reformada hace cuatro años con piscina en un patio de 120 m² en Madrigueras, Albacete",España,"Madrigueras, Albacete",139000,180,772,88
 318,https://realhunt.co/deal/fr-eymet-stone-house-fireplace-double-glazing-128k,"Casa de piedra de 4 dormitorios con chimenea y tiendas a pie en Eymet, Dordogne",Francia,"Eymet, Dordogne",127500,165,773,84
 319,https://realhunt.co/deal/dk-vinderup-65k-156f10,Casa lista para entrar en Vinderup por 65.000 €,Dinamarca,"Vinderup, West Jutland",65000,84,774,91
 320,https://realhunt.co/deal/de-quierschied-55k-581809,"Piso de tres habitaciones y 71 m² con suelos nuevos, a 10 km de Saarbrücken",Alemania,"Fischbach, Quierschied",55000,71,775,84
@@ -362,7 +362,7 @@
 361,https://realhunt.co/deal/dk-kobelev-half-timbered-house-forest-127k,"Bien cuidada casa de 5 dormitorios con parcela grande en Købelev, Selandia Occidental y Meridional",Dinamarca,"Købelev, West and South Zealand",127200,156,815,85
 362,https://realhunt.co/deal/pt-vila-nova-de-paiva-117k-355340,"Casa de tres dormitorios amueblada y lista para entrar, a 5 km de Vila Nova de Paiva",Portugal,"Touro, Vila Nova de Paiva, Viseu",117500,144,816,91
 363,https://realhunt.co/deal/dk-hurup-thy-renovated-house-large-plot-104k,"Casa renovada de 3 dormitorios con gran parcela en Hurup Thy, Jutlandia Septentrional",Dinamarca,"Hurup Thy, North Jutland",103800,127,817,86
-364,https://realhunt.co/deal/fr-villefagnan-125k-152329,"Casa de piedra renovada con 60 m² de zona de día y altillo cerca de Villefagnan, Charente",Francia,"Villefagnan, Charente",125000,153,817,91
+364,https://realhunt.co/deal/fr-villefagnan-125k-152329,"Casa de piedra renovada con 60 m² de zona de día y altillo cerca de Villefagnan, Charente",Francia,"Villefagnan, Charente",125000,153,817,88
 365,https://realhunt.co/deal/dk-vestervig-modernised-house-garden-131k,"Casa modernizada de 5 dormitorios con jardín y garaje en Vestervig, Jutlandia Septentrional",Dinamarca,"Vestervig, North Jutland",130700,160,817,88
 366,https://realhunt.co/deal/pl-walbrzych-73k-831228,Amplio piso de 89 m² con suelos de madera en Wałbrzych,Polonia,"Stary Zdrój, Wałbrzych",72885,89,819,90
 367,https://realhunt.co/deal/dk-farso-family-house-garage-106k,"Casa de 3 dormitorios bien cuidada con jardín y garaje en Farsø, Jutlandia Septentrional",Dinamarca,"Farsø, North Jutland",106500,130,819,89
@@ -430,7 +430,7 @@
 429,https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k,"Casa reformada de 3 dormitorios con terraza y vistas a la montaña en Katsidoni, Lasithi",Grecia,"Katsidoni, Lasithi",85000,96,885,92
 430,https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k,"Casa reformada de 3 dormitorios con vistas a la montaña y azotea en Katsidoni, Creta",Grecia,"Katsidoni, Crete",85000,96,885,93
 431,https://realhunt.co/deal/fr-ploerdut-good-condition-house-conservatory-garden-91k,"Casa de 2 dormitorios en buen estado con jardín y veranda en Ploërdut, Morbihan, Bretaña",Francia,"Ploërdut, Morbihan, Brittany",91120,103,885,85
-432,https://realhunt.co/deal/pt-alter-do-chao-115k-285437,"Casa de pueblo alentejana totalmente reformada con techos de madera en Chança, Alter do Chão",Portugal,"Chança, Alter do Chão, Portalegre",115000,130,885,91
+432,https://realhunt.co/deal/pt-alter-do-chao-115k-285437,"Casa de pueblo alentejana totalmente reformada con techos de madera en Chança, Alter do Chão",Portugal,"Chança, Alter do Chão, Portalegre",115000,130,885,87
 433,https://realhunt.co/deal/pl-zabrze-68k-033339,Piso de cinco habitaciones en un edificio de 1904 junto a la universidad de medicina de Zabrze,Polonia,"Centrum, Zabrze",68316,77,887,92
 434,https://realhunt.co/deal/dk-troldhede-family-villa-garden-106k,"Casa bien conservada de 3 dormitorios con jardín y garaje en Troldhede, Jutlandia Occidental",Dinamarca,"Troldhede, West Jutland",106500,120,888,88
 435,https://realhunt.co/deal/dk-taars-renovated-town-house-garden-100k,"Casa reformada de 3 dormitorios con jardín y garaje en Tårs, Jutlandia Septentrional",Dinamarca,"Tårs, North Jutland",100500,113,889,87
@@ -451,10 +451,10 @@
 450,https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k,"Casa tradicional de piedra con vistas al mar y chimenea en Achladia, Creta",Grecia,"Achladia, Crete",86000,95,905,90
 451,https://realhunt.co/deal/fr-perigueux-good-condition-stone-house-centre-70k,"Casa de piedra en buen estado con 2 dormitorios en Périgueux, Dordogne",Francia,"Périgueux, Dordogne",70000,77,909,83
 452,https://realhunt.co/deal/it-montecatini-val-di-cecina-stone-townhouse-centre-100k,"Casa de pueblo de piedra con habitaciones con vigas en el centro antiguo de Montecatini Val di Cecina, Toscana",Italia,"Montecatini Val di Cecina, Pisa (Tuscany)",100000,110,909,80
-453,https://realhunt.co/deal/es-castalla-150k-388079,"Casa de pueblo con terraza llena de plantas frente al castillo de Castalla, con garaje",España,"Castalla, Alicante",150000,165,909,91
+453,https://realhunt.co/deal/es-castalla-150k-388079,"Casa de pueblo con terraza llena de plantas frente al castillo de Castalla, con garaje",España,"Castalla, Alicante",150000,165,909,88
 454,https://realhunt.co/deal/fr-villemain-spacious-stone-house-barn-179k,"Casa espaciosa de 4 dormitorios de piedra con granero y jardín en Villemain, Deux-Sèvres",Francia,"Villemain, Deux-Sèvres",179990,198,909,84
 455,https://realhunt.co/deal/fr-le-croisty-town-centre-house-garden-garage-123k,"Casa en el centro con jardín y garaje en Le Croisty, Bretaña",Francia,"Le Croisty, Brittany",123000,135,911,82
-456,https://realhunt.co/deal/pt-mertola-68k-313027,Casa alentejana de una planta rehabilitada con techos de caña cerca de Mértola,Portugal,"Penilhos, Mértola, Beja",68500,75,913,91
+456,https://realhunt.co/deal/pt-mertola-68k-313027,Casa alentejana de una planta rehabilitada con techos de caña cerca de Mértola,Portugal,"Penilhos, Mértola, Beja",68500,75,913,87
 457,https://realhunt.co/deal/es-castillejar-cave-house-fireplace-views-95k,"Casa cueva de 3 dormitorios con vistas y terreno en Castilléjar, Granada",España,"Castilléjar, Granada, Andalusia",95000,104,913,82
 458,https://realhunt.co/deal/dk-mou-modernised-corner-house-garden-133k,"Casa modernizada de 4 dormitorios con jardín y chimenea en Mou, Jutlandia Septentrional",Dinamarca,"Mou, North Jutland",133300,146,913,88
 459,https://realhunt.co/deal/es-gualchos-85k-92930,Casa de 1 dormitorio con terraza en Gualchos,España,"Gualchos, Granada, Spain",85000,93,914,89
@@ -483,7 +483,7 @@
 482,https://realhunt.co/deal/pl-majdan-borowski-home-business-workshop-226k,"Casa de 4 dormitorios bien mantenida con terraza en Majdan Borowski, Opole Lubelskie County",Polonia,"Majdan Borowski, Opole Lubelskie County",226337,240,943,89
 483,https://realhunt.co/deal/es-castalla-85k-41639,Casa de 3 dormitorios con terraza en Castalla,España,"Castalla, Alicante, Spain",85000,90,944,88
 484,https://realhunt.co/deal/it-umbria-collazzone-castle-stone-house-125k,"Casa de piedra renovada dentro de los muros del Castillo de Gaglietole, Umbría",Italia,"Gaglietole, Collazzone, Umbria",118000,125,944,82
-485,https://realhunt.co/deal/fr-nieuil-109k-mo5052,"Casa de campo de piedra de 1550 con altillo y 1.686 m² de terreno en Nieuil, Charente",Francia,"Nieuil, Charente",109760,116,946,91
+485,https://realhunt.co/deal/fr-nieuil-109k-mo5052,"Casa de campo de piedra de 1550 con altillo y 1.686 m² de terreno en Nieuil, Charente",Francia,"Nieuil, Charente",109760,116,946,87
 486,https://realhunt.co/deal/ch-raron-40k-76568,"Casa de camping vallada de 2,5 habitaciones con terraza soleada en Raron",Suiza,"Raron, Valais",42600,45,947,84
 487,https://realhunt.co/deal/pl-przasnysz-73k-780590,Piso de 77 m² con cuatro estancias y cocina moderna en Przasnysz,Polonia,"Przasnysz, Masovia",72885,77,947,86
 488,https://realhunt.co/deal/dk-orslev-ringsted-86k-1643,Casa de pueblo con tejado de paja y entramado de madera frente a la iglesia de Ørslev,Dinamarca,"Ørslev, near Ringsted (about 50 min from Copenhagen)",86300,91,948,89
@@ -709,7 +709,7 @@
 708,https://realhunt.co/deal/gr-sinarades-wooden-features-terrace-views-house-150k,"Casa de 2 dormitorios con terraza y vistas en Sinarades, Corfú",Grecia,"Sinarades, Corfu",150000,125,1200,91
 709,https://realhunt.co/deal/fr-prats-de-mollo-la-preste-farmhouse-garden-cellar-workshop-135k,"Masía de 3 dormitorios con jardín y bodega en Prats-de-Mollo-la-Preste, Pyrénées-Orientales",Francia,"Prats-de-Mollo-la-Preste, Pyrénées-Orientales",135000,112,1205,80
 710,https://realhunt.co/deal/fr-rohan-canal-views-stone-house-garden-156k,"Casa de piedra con vistas al canal, jardín y chimenea en Rohan, Morbihan, Bretaña",Francia,"Rohan, Morbihan, Brittany",156600,130,1205,82
-711,https://realhunt.co/deal/fr-lencloitre-123k-157528,"Longère del siglo XIX totalmente renovada en una planta con garaje en Lencloître, Vienne",Francia,"Lencloître, Vienne",123000,102,1206,91
+711,https://realhunt.co/deal/fr-lencloitre-123k-157528,"Longère del siglo XIX totalmente renovada en una planta con garaje en Lencloître, Vienne",Francia,"Lencloître, Vienne",123000,102,1206,87
 712,https://realhunt.co/deal/fr-verteuil-sur-charente-charming-village-house-garden-105k,"Casa de 2 dormitorios lista para entrar a vivir con jardín y sótano en Verteuil-sur-Charente, Charente",Francia,"Verteuil-sur-Charente, Charente",105000,87,1207,82
 713,https://realhunt.co/deal/fr-montlucon-renovated-house-garden-terrace-139k,"Casa reformada de 3 dormitorios con jardín y terraza en Montluçon, Allier",Francia,"Montluçon, Allier",139000,115,1209,81
 714,https://realhunt.co/deal/fr-chauny-detached-house-conservatory-enclosed-garden-150k,"Casa independiente con veranda acristalada, jardín vallado y garaje en Chauny, Aisne",Francia,"Chauny, Aisne, Picardy",149900,124,1209,78
@@ -814,7 +814,7 @@
 813,https://realhunt.co/deal/fr-saint-etienne-54k-729815,"Piso moderno de dos habitaciones con cocina abierta junto a las universidades, Saint-Étienne",Francia,"Tardy, Saint-Étienne",54000,40,1350,80
 814,https://realhunt.co/deal/pt-central-tabua-renovated-granite-house-169k,Casa de granito de tres dormitorios completamente renovada en un pueblo tranquilo cerca de Tábua,Portugal,"Espadanal, Tábua, Coimbra",169000,125,1352,80
 815,https://realhunt.co/deal/fr-saint-vincent-de-connezac-renovated-village-house-courtyard-garden-115k,"Casa reformada de 2 dormitorios con jardín y terraza en Saint-Vincent-de-Connezac, Dordoña",Francia,"Saint-Vincent-de-Connezac, Dordogne",115000,85,1353,80
-816,https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633,"Casa amueblada con vistas al lago en el casco antiguo de San Siro, lago de Como",Italia,"San Siro, Lake Como, Lombardy",115000,85,1353,91
+816,https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633,"Casa amueblada con vistas al lago en el casco antiguo de San Siro, lago de Como",Italia,"San Siro, Lake Como, Lombardy",115000,85,1353,85
 817,https://realhunt.co/deal/it-rocchetta-di-fazio-restored-14th-century-stone-house-160k,"Casa de piedra restaurada del siglo XIV con dos terrazas en Rocchetta di Fazio, Toscana",Italia,"Rocchetta di Fazio, Semproniano (Grosseto, Tuscany)",160000,118,1356,79
 818,https://realhunt.co/deal/pt-sousel-stream-views-fireplace-garden-house-95k,"Casa lista para entrar a vivir de 3 dormitorios con jardín y vistas en Sousel, Portalegre, Alentejo",Portugal,"Sousel, Portalegre, Alentejo",95000,70,1357,83
 819,https://realhunt.co/deal/gr-chios-volissos-1881-stone-house-175k,"Mansión de piedra de 1881 restaurada con vistas al castillo en Volissos, Quíos",Grecia,"Volissos, Chios",175000,129,1357,85
@@ -822,7 +822,7 @@
 821,https://realhunt.co/deal/fr-ligueil-move-in-ready-house-garden-150k,"Casa familiar de 5 dormitorios lista para entrar a vivir con jardín y garaje en Ligueil, Indre-et-Loire",Francia,"Ligueil, Indre-et-Loire",149500,110,1359,79
 822,https://realhunt.co/deal/fr-outarville-period-house-garden-cellar-150k,"Casa de época de 2 dormitorios con jardín, terreno y dependencia en Outarville, Loiret",Francia,"Outarville, Loiret, Centre-Val de Loire",149900,110,1363,77
 823,https://realhunt.co/deal/fr-fabrezan-renovated-character-house-vaulted-150k,"Casa con carácter totalmente reformada con bóveda del siglo XIII en Fabrezan, Aude, Languedoc",Francia,"Fabrezan, Aude, Languedoc",150000,110,1364,79
-824,https://realhunt.co/deal/pt-estremoz-150k-259126,Casa de dos dormitorios renovada con aire acondicionado en el casco histórico de Estremoz,Portugal,"Estremoz, Évora",150000,110,1364,91
+824,https://realhunt.co/deal/pt-estremoz-150k-259126,Casa de dos dormitorios renovada con aire acondicionado en el casco histórico de Estremoz,Portugal,"Estremoz, Évora",150000,110,1364,83
 825,https://realhunt.co/deal/fr-mortagne-sur-gironde-village-house-cellar-double-glazing-138k,"Casa de 3 dormitorios con sótano y doble acristalamiento en Mortagne-sur-Gironde, Charente-Maritime",Francia,"Mortagne-sur-Gironde, Charente-Maritime",138000,101,1366,77
 826,https://realhunt.co/deal/it-tuscany-capannori-ruota-townhouse-garden-130k,"Casa de pueblo de 1790 renovada con jardín y vistas a las colinas en Ruota, cerca de Lucca",Italia,"Ruota, Capannori, Tuscany",130000,95,1368,82
 827,https://realhunt.co/deal/pl-kolo-80k-024273,Piso amueblado de cuatro estancias con baño de 2020 en Koło,Polonia,"Koło, Greater Poland",79740,58,1375,81
@@ -831,13 +831,13 @@
 830,https://realhunt.co/deal/it-sardinia-luras-stazzo-97k,Stazzo de granito reformado con flores en las ventanas en un pueblo de Cerdeña,Italia,"Luras, Gallura, Sardinia",97000,70,1386,80
 831,https://realhunt.co/deal/it-liguria-savignone-garden-flat-mountain-views-104k,"Piso de planta baja con jardín orientado al sur de 225 m² en Savignone, Liguria",Italia,"Savignone, Genoa, Liguria",104000,75,1387,78
 832,https://realhunt.co/deal/fr-champagne-mouton-detached-house-garage-terrace-views-125k,"Casa independiente de 3 dormitorios bien mantenida con garaje y terraza en Champagne-Mouton, Charente",Francia,"Champagne-Mouton, Charente",125000,90,1389,81
-833,https://realhunt.co/deal/fr-saint-vaury-136k-559424,"Casa de piedra renovada con vistas abiertas al campo y bomba de calor cerca de Saint-Vaury, Creuse",Francia,"near Saint-Vaury, Creuse",136250,98,1390,91
+833,https://realhunt.co/deal/fr-saint-vaury-136k-559424,"Casa de piedra renovada con vistas abiertas al campo y bomba de calor cerca de Saint-Vaury, Creuse",Francia,"near Saint-Vaury, Creuse",136250,98,1390,83
 834,https://realhunt.co/deal/bg-sveti-vlas-sea-view-89k-92034,Piso con vista al mar de un dormitorio con piscina y sin cuota de mantenimiento en Sveti Vlas,Bulgaria,"Sveti Vlas, Burgas",89000,64,1391,84
 835,https://realhunt.co/deal/gr-pelion-fairytale-house-95k,Casa de cuento con cenador y barbacoa de piedra en el bosque de Pelion,Grecia,"Chania, Pelion (near Portaria)",95000,68,1397,88
 836,https://realhunt.co/deal/pl-walbrzych-80k-970297,Piso de cuatro estancias con cocina abierta y vistas en Wałbrzych,Polonia,"Wałbrzych, Lower Silesia",79740,57,1399,80
 837,https://realhunt.co/deal/gr-perivolakia-garden-house-fireplace-land-105k,"Casa de 2 dormitorios con jardín, chimenea y terreno en Perivolakia, Creta",Grecia,"Perivolakia, Crete",105000,75,1400,87
 838,https://realhunt.co/deal/gr-limenaria-stone-cottage-garden-fireplace-140k,"Casita de piedra en buen estado con jardín y chimenea en Limenaria, Thasos",Grecia,"Limenaria, Thasos",140000,100,1400,86
-839,https://realhunt.co/deal/fr-ohain-148k-150454,"Casa de ladrillo con ampliación del salón de 2019, jardín y garaje en Ohain, Avesnois",Francia,"Ohain, Nord",148400,106,1400,91
+839,https://realhunt.co/deal/fr-ohain-148k-150454,"Casa de ladrillo con ampliación del salón de 2019, jardín y garaje en Ohain, Avesnois",Francia,"Ohain, Nord",148400,106,1400,82
 840,https://realhunt.co/deal/fr-montoire-sur-le-loir-troglodyte-cellar-character-house-199k,"Casa con baños reformados y bodega troglodita en Montoire-sur-le-Loir, Loir-et-Cher",Francia,"Montoire-sur-le-Loir, Loir-et-Cher",199000,142,1401,81
 841,https://realhunt.co/deal/it-umbria-citta-della-pieve-orchard-160k,"Casa de campo reformada en Umbría con anexo, parra y huerto de frutales",Italia,"Città della Pieve, Umbria",160000,114,1404,81
 842,https://realhunt.co/deal/fr-lavault-sainte-anne-renovated-house-enclosed-garden-garage-192k,"Casa reformada de 3 dormitorios con jardín y garaje en Lavault-Sainte-Anne, Allier",Francia,"Lavault-Sainte-Anne, Allier, Auvergne",192000,135,1422,81
@@ -851,18 +851,18 @@
 850,https://realhunt.co/deal/de-chemnitz-55k-536019,"Estudio luminoso reformado en un edificio de época en el Kaßberg, Chemnitz",Alemania,"Kaßberg, Chemnitz",55000,38,1447,75
 851,https://realhunt.co/deal/it-cascio-medieval-walls-garden-panoramic-views-210k,"Piso de 3 dormitorios listo para entrar a vivir con jardín y vistas panorámicas en Cascio, Toscana",Italia,"Cascio, Tuscany",210000,145,1448,82
 852,https://realhunt.co/deal/fr-chamberet-detached-house-barn-garden-130k,"Casa independiente lista para entrar a vivir con jardín, granero y terraza en Chamberet, Corrèze",Francia,"Chamberet, Corrèze",130800,90,1453,81
-853,https://realhunt.co/deal/es-tocon-de-quentar-105k-063140,"Casa de montaña reformada de dos dormitorios con terraza bajo parra en Tocón de Quéntar, Granada",España,"Tocón de Quéntar, Granada",105000,72,1458,91
+853,https://realhunt.co/deal/es-tocon-de-quentar-105k-063140,"Casa de montaña reformada de dos dormitorios con terraza bajo parra en Tocón de Quéntar, Granada",España,"Tocón de Quéntar, Granada",105000,72,1458,84
 854,https://realhunt.co/deal/DcAr2EbIAqx,Antigua casa de guardavías con vistas a la montaña,Suecia,"Vallsta, Gävleborg, Sweden",73000,50,1460,77
 855,https://realhunt.co/deal/cz-castohostice-renovated-four-room-house-big-garden-160k,Casa unifamiliar renovada con terraza de 50 m² y gran jardín en Částohostice,República Checa,"Častohostice, Vysočina region",159600,109,1464,84
 856,https://realhunt.co/deal/gr-ano-volos-pelion-stone-house-gulf-view-167k,"Casa de piedra de tres dormitorios con vistas al golfo en Ano Volos, al pie del Pelion",Grecia,"Ano Volos, Magnesia",167000,114,1465,85
 857,https://realhunt.co/deal/es-cartagena-88k-38250,Piso de 2 dormitorios con patio en Cartagena,España,"Cartagena, Murcia, Spain",88000,60,1467,85
-858,https://realhunt.co/deal/es-piles-159k-831466,"Casa reformada de dos plantas con terraza en Piles, un pueblo valenciano tranquilo junto al mar",España,"Piles, Valencia",159900,109,1467,91
+858,https://realhunt.co/deal/es-piles-159k-831466,"Casa reformada de dos plantas con terraza en Piles, un pueblo valenciano tranquilo junto al mar",España,"Piles, Valencia",159900,109,1467,85
 859,https://realhunt.co/deal/pt-celorico-da-beira-renovated-house-terrace-historic-centre-160k,"Casa reformada de 4 dormitorios con terraza en Celorico da Beira, Beira Interior",Portugal,"Celorico da Beira, Beira Interior",160000,108,1481,81
 860,https://realhunt.co/deal/es-casas-del-senor-modern-townhouse-terrace-pellet-heating-149k,"Casa adosada de 3 dormitorios con terraza y estufa de pellets en Casas del Señor, Alicante",España,"Casas del Señor, Alicante",149000,100,1490,81
 861,https://realhunt.co/deal/it-sardinia-iglesias-three-ensuite-town-house-155k,"Casa adosada independiente con tres dormitorios en suite en la Iglesias antigua, Cerdeña",Italia,"Iglesias, Sardinia",155000,104,1490,79
 862,https://realhunt.co/deal/es-cortes-de-la-frontera-renovated-townhouse-fireplace-roof-terrace-170k,"Casa adosada reformada con chimenea y vistas a la montaña en Cortes de la Frontera, Málaga",España,"Cortes de la Frontera, Málaga",170000,114,1491,81
 863,https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k,"Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, Fermanagh",Reino Unido,"Enniskillen, County Fermanagh (Northern Ireland)",161000,107,1505,83
-864,https://realhunt.co/deal/pt-macao-145k-270445,"Casa de pueblo amueblada con terraza y vistas a la sierra, lista para entrar, en Mação",Portugal,"Castelo, Mação, Santarém",145000,96,1510,91
+864,https://realhunt.co/deal/pt-macao-145k-270445,"Casa de pueblo amueblada con terraza y vistas a la sierra, lista para entrar, en Mação",Portugal,"Castelo, Mação, Santarém",145000,96,1510,82
 865,https://realhunt.co/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k,"Casa en buen estado con chimenea y jardín en Foniskaria, Acaya, Grecia Occidental",Grecia,"Foniskaria, Achaea, Western Greece",125000,82,1524,84
 866,https://realhunt.co/deal/gr-ano-manna-stone-detached-house-sea-views-130k,"Casa de piedra con vistas al mar y patio privado en Ano Manna, Syros",Grecia,"Ano Manna, Syros",130000,85,1529,88
 867,https://realhunt.co/deal/de-magdeburg-60k-478460,"Estudio amueblado con reforma de diseño en Magdeburgo, sin comisión",Alemania,"Sudenburg, Magdeburg",60000,39,1538,72
@@ -900,12 +900,12 @@
 899,https://realhunt.co/deal/fr-chalon-sur-saone-renovated-house-courtyard-skylights-160k,"Casa reformada de 3 dormitorios con terraza y patio en Chalon-sur-Saône, Saône-et-Loire",Francia,"Chalon-sur-Saône, Saône-et-Loire",160000,96,1667,79
 900,https://realhunt.co/deal/it-canelli-vineyard-country-home-pergola-140k,"Casa de campo con jardín, terreno y viñedo en Canelli, Asti, Piamonte",Italia,"Canelli, Asti, Piedmont",140000,83,1687,76
 901,https://realhunt.co/deal/pt-algarve-alcoutim-renovated-hill-house-130k,"Casa aislada renovada con vistas abiertas a las colinas en el este del Algarve, cerca de Alcoutim",Portugal,"Alcoutim e Pereiro, Alcoutim, Faro",130000,77,1688,80
-902,https://realhunt.co/deal/fr-val-au-perche-137k-446720,"Casa antigua renovada con muros de piedra y suelos de barro en el Perche, a 3 minutos de Nogent-le-Rotrou",Francia,"Val-au-Perche, Orne",137900,81,1702,91
+902,https://realhunt.co/deal/fr-val-au-perche-137k-446720,"Casa antigua renovada con muros de piedra y suelos de barro en el Perche, a 3 minutos de Nogent-le-Rotrou",Francia,"Val-au-Perche, Orne",137900,81,1702,80
 903,https://realhunt.co/deal/es-benamargosa-95k-50868,Casa de 2 dormitorios en Benamargosa,España,"Benamargosa, Málaga, Spain",95995,56,1714,81
 904,https://realhunt.co/deal/es-la-manga-veneziola-sea-view-pool-180k,"Piso con vistas al mar entre dos mares en La Manga, con piscina y aparcamiento",España,"Veneziola, La Manga del Mar Menor, Murcia",179900,104,1730,86
 905,https://realhunt.co/deal/gr-afissos-renovated-furnished-two-storey-house-180k,"Casa de dos plantas reformada, amueblada, a 50 m del mar en Afissos, Magnesia",Grecia,"Afissos, Magnesia",180000,104,1731,86
 906,https://realhunt.co/deal/es-catral-99k-61991,Apartamento de 1 dormitorio con piscina en Catral,España,"Catral, Alicante, Spain",99000,57,1737,83
-907,https://realhunt.co/deal/pt-covilha-peso-150k-280003,"Casa de pueblo de tres plantas totalmente renovada en Peso, Covilhã, a los pies de la Serra da Estrela",Portugal,"Peso, Covilhã, Castelo Branco",150000,86,1744,91
+907,https://realhunt.co/deal/pt-covilha-peso-150k-280003,"Casa de pueblo de tres plantas totalmente renovada en Peso, Covilhã, a los pies de la Serra da Estrela",Portugal,"Peso, Covilhã, Castelo Branco",150000,86,1744,80
 908,https://realhunt.co/deal/fr-provence-riez-renovated-village-house-dpe-b-159k,"Casa de pueblo renovada con calificación energética B en el centro de Riez, Verdon",Francia,"Riez, Alpes-de-Haute-Provence, Provence",159000,91,1747,78
 909,https://realhunt.co/deal/es-san-pedro-del-pinatar-99k-91782,Casa de 2 dormitorios con terraza en San Pedro del Pinatar,España,"San Pedro del Pinatar, Murcia, Spain",99950,57,1754,83
 910,https://realhunt.co/deal/es-robledondo-169k-614624,"Dúplex moderno de 2009 en plena sierra oeste, para entrar a vivir",España,"Robledondo, Santa María de la Alameda, Madrid",169000,96,1760,80
@@ -916,7 +916,7 @@
 915,https://realhunt.co/deal/fr-grenoble-59k-973013,Piso de un dormitorio a cuatro minutos a pie de la estación de Grenoble,Francia,"Berriat, Grenoble",59000,33,1788,76
 916,https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k,"Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo",Irlanda,"Killala, County Mayo",170000,95,1789,83
 917,https://realhunt.co/deal/gr-voulismeni-renovated-stone-house-fireplace-135k,"Casa de piedra reformada con chimenea y terraza en Voulismeni, Creta",Grecia,"Voulismeni, Crete",135000,75,1800,86
-918,https://realhunt.co/deal/fr-bergerac-139k-175736,"Antigua casa de guardabarrera renovada en 2023 con 1.824 m² en Bergerac, Dordogne",Francia,"Bergerac, Dordogne",139000,77,1805,91
+918,https://realhunt.co/deal/fr-bergerac-139k-175736,"Antigua casa de guardabarrera renovada en 2023 con 1.824 m² en Bergerac, Dordogne",Francia,"Bergerac, Dordogne",139000,77,1805,81
 919,https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k,"Cottage tradicional de dos dormitorios con estufa de leña y jardín grande en Whithorn, Galloway",Reino Unido,"Whithorn, Dumfries and Galloway",121000,67,1806,81
 920,https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k,Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de Macduff,Reino Unido,"Macduff, Aberdeenshire",126500,70,1807,83
 921,https://realhunt.co/deal/gr-prina-renovated-beamed-house-terrace-views-110k,"Casa renovada de 1 dormitorio con terraza y vistas en Prina, Creta",Grecia,"Prina, Crete",110000,60,1833,86
@@ -979,7 +979,7 @@
 978,https://realhunt.co/deal/es-tenerife-cabo-blanco-top-floor-flat-roof-terrace-196k,"Piso de dos dormitorios en la última planta con terraza privada en la azotea en Cabo Blanco, Tenerife",España,"Cabo Blanco, Arona, Tenerife",196000,82,2390,80
 979,https://realhunt.co/deal/es-la-caleta-170k-006586,"Bajo con terraza frente a la piscina, plaza de garaje y trastero",España,"Parque Holandés, Fuerteventura",170000,71,2394,84
 980,https://realhunt.co/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k,"Casa de tres habitaciones completamente renovada con amplia vista en Altruppersdorf, Weinviertel",Austria,"Altruppersdorf, Mistelbach (Lower Austria)",197000,81,2432,79
-981,https://realhunt.co/deal/it-lake-como-gravedona-lake-view-195k,"Piso en el lago Como renovado con balcón con vistas al lago, a 100 m de la orilla",Italia,"Gravedona ed Uniti, Lake Como, Lombardy",195000,80,2438,91
+981,https://realhunt.co/deal/it-lake-como-gravedona-lake-view-195k,"Piso en el lago Como renovado con balcón con vistas al lago, a 100 m de la orilla",Italia,"Gravedona ed Uniti, Lake Como, Lombardy",195000,80,2438,82
 982,https://realhunt.co/deal/uk-greyabbey-renovated-end-terrace-garage-170k,"Casa adosada de dos dormitorios renovada con garaje en el histórico Greyabbey, Irlanda del Norte",Reino Unido,"Greyabbey, Northern Ireland",195400,80,2443,82
 983,https://realhunt.co/deal/it-sardinia-budoni-sea-view-158k,Casa en la colina con veranda y vistas al mar a 1 km de la playa de Porto Ottiolu,Italia,"Ludduì, Budoni, Sardinia",158000,64,2469,80
 984,https://realhunt.co/deal/es-tolox-rooftop-solarium-jacuzzi-courtyard-149k,"Casa adosada con solárium en la azotea, jacuzzi y patio en Tolox, Málaga",España,"Tolox, Málaga",149000,60,2483,76
@@ -1051,54 +1051,54 @@
 1050,https://realhunt.co/deal/nl-amsterdam-325k-565328,"Piso en la planta 12 con vistas panorámicas y balcón cubierto, Nieuw-West",Países Bajos,"Osdorp, Amsterdam",325000,72,4514,84
 1051,https://realhunt.co/deal/live-pisos-402uzp,Amplio duplex con ladrillo visto en el centro de Madrid,España,"Embajadores-Lavapiés, Madrid",348000,71,4901,72
 1052,https://realhunt.co/deal/cy-protaras-470k-585375,Bajo frente al mar con terraza de 50 m² y piscina desbordante en Protaras,Chipre,"Protaras, Famagusta",470000,85,5529,84
-1053,https://realhunt.co/deal/dk-copenhagen-valby-roskildevej-148b-4850k,"Top-floor 107 m² apartment with exposed beams and high ceilings, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",648942,107,6065,70
-1054,https://realhunt.co/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889,Ático en Puerto Naos con una terraza solar más grande que el apartamento,España,"Puerto Naos, Los Llanos de Aridane, La Palma",178000,29,6138,91
-1055,https://realhunt.co/deal/dk-copenhagen-orestad-orestads-boulevard-57c-7095k,"144 m² two-level apartment in the M-house, Ørestad, Copenhagen",Dinamarca,"Ørestad, Copenhagen",949329,144,6593,70
-1056,https://realhunt.co/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-29-5895k,"112 m² 4-room apartment with balcony over a green courtyard, Frederiksberg, Copenhagen",Dinamarca,"Frederiksberg, Copenhagen",788766,112,7043,70
-1057,https://realhunt.co/deal/dk-copenhagen-vanlose-tybjergvej-65a-5395k,"Single-storey semi-detached house with 2021 kitchen and covered terrace, Vanløse, Copenhagen",Dinamarca,"Vanløse, Copenhagen",721865,101,7147,70
-1058,https://realhunt.co/deal/dk-copenhagen-amager-rode-mellemvej-104-7695k,"Family villa with a large garden 4 km from the centre, Amager, Copenhagen",Dinamarca,"Amager, Copenhagen",1029611,143,7200,70
-1059,https://realhunt.co/deal/dk-copenhagen-valby-vigerslevvej-324-3095k,"Bright 56 m² apartment with balcony by green areas, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",414119,56,7395,70
-1060,https://realhunt.co/deal/dk-copenhagen-charlottenlund-hyldegards-tvaervej-5-11495k,"204 m² two-storey apartment in a five-home building, Charlottenlund, Copenhagen",Dinamarca,"Charlottenlund, Copenhagen",1538060,204,7540,70
-1061,https://realhunt.co/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-33-4195k,"Fifth-floor 74 m² apartment with glazed balcony and open views, Frederiksberg, Copenhagen",Dinamarca,"Frederiksberg, Copenhagen",561302,74,7585,70
-1062,https://realhunt.co/deal/dk-copenhagen-vanlose-bogholder-all-15-4345k,"75 m² apartment with southwest kitchen-dining room and west balcony, Vanløse, Copenhagen",Dinamarca,"Vanløse, Copenhagen",581372,75,7752,70
-1063,https://realhunt.co/deal/dk-copenhagen-amager-amagerbrogade-66-6695k,"115 m² apartment with original plank floors and a garden courtyard, Amager, Copenhagen",Dinamarca,"Amager, Copenhagen",895808,115,7790,70
-1064,https://realhunt.co/deal/dk-copenhagen-valby-vigerslevvej-252-2695k,"45 m² apartment by Vigerslevparken with good transport, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",360598,45,8013,70
-1065,https://realhunt.co/deal/dk-copenhagen-orestad-c-f-mollers-all-6-5195k,"86 m² apartment with open kitchen and green views, Ørestad, Copenhagen",Dinamarca,"Ørestad, Copenhagen",695104,86,8083,70
-1066,https://realhunt.co/deal/dk-copenhagen-amager-lombardigade-5-5445k,"89 m² apartment with kitchen-dining room near Amagerbro, Amager, Copenhagen",Dinamarca,"Amager, Copenhagen",728555,89,8186,70
-1067,https://realhunt.co/deal/dk-copenhagen-valby-langagervej-13c-2995k,"Bright 48 m² apartment with east and west light on a quiet street, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",400739,48,8349,70
-1068,https://realhunt.co/deal/dk-copenhagen-vanlose-floras-all-8-6895k,"110 m² apartment with private terrace and shared garden in a 1905 villa, Vanløse, Copenhagen",Dinamarca,"Vanløse, Copenhagen",922568,110,8387,70
-1069,https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-6-5850k,"93 m² apartment overlooking the green common of Valby Have, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",782745,93,8417,70
-1070,https://realhunt.co/deal/dk-copenhagen-valby-peter-bangs-vej-274-4298k,"Move-in-ready 68 m² apartment by Damhussøen and Grøndalsparken, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",575083,68,8457,70
-1071,https://realhunt.co/deal/dk-copenhagen-amager-frankrigshusene-11-4695k,"74 m² apartment on a raised ground floor in the Frankrigshusene, Amager, Copenhagen",Dinamarca,"Amager, Copenhagen",628203,74,8489,70
-1072,https://realhunt.co/deal/dk-copenhagen-charlottenlund-lovspringsvej-4a-2695k,"Quiet 42 m² studio flat near Bellevue beach and Dyrehaven, Charlottenlund, Copenhagen",Dinamarca,"Charlottenlund, Copenhagen",360598,42,8586,70
-1073,https://realhunt.co/deal/dk-copenhagen-hellerup-pa-hojden-7-12995k,"Semi-detached 202 m² house with lake views and a Handcrafted kitchen, Hellerup, Copenhagen",Dinamarca,"Hellerup, Copenhagen",1738764,202,8608,70
-1074,https://realhunt.co/deal/dk-copenhagen-sydhavn-schubertsvej-12-6395k,"99 m² 4-room apartment in old Sydhavn near cafés and shops, Sydhavn, Copenhagen",Dinamarca,"Sydhavn, Copenhagen",855667,99,8643,70
-1075,https://realhunt.co/deal/dk-copenhagen-nordhavn-pakhusvej-10-6495k,"100 m² apartment in the Lighthouse building with parking and roof terraces, Nordhavn, Copenhagen",Dinamarca,"Nordhavn, Copenhagen",869047,100,8690,70
-1076,https://realhunt.co/deal/dk-copenhagen-amager-peder-lykkes-vej-50-4795k,"Renovated 73 m² apartment with 2023 kitchen and bathroom, Amager, Copenhagen",Dinamarca,"Amager, Copenhagen",641583,73,8789,70
-1077,https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-6700k,"2020-built 101 m² apartment with balcony by the old Grønttorv, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",896477,101,8876,70
-1078,https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-20-4995k,"75 m² ground-floor apartment with private garden terrace, Valby Have, Copenhagen",Dinamarca,"Valby, Copenhagen",668344,75,8911,70
-1079,https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-4495k,"2020-built 67 m² apartment with private terrace, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",601442,67,8977,70
-1080,https://realhunt.co/deal/dk-copenhagen-sydhavn-rossinisvej-10-4495k,"66 m² apartment with balcony by Valbyparken, Sydhavn, Copenhagen",Dinamarca,"Sydhavn, Copenhagen",601442,66,9113,70
-1081,https://realhunt.co/deal/dk-copenhagen-sydhavn-stubmollevej-1-4295k,"63 m² apartment near the new metro and Valbyparken, Sydhavn, Copenhagen",Dinamarca,"Sydhavn, Copenhagen",574682,63,9122,70
-1082,https://realhunt.co/deal/dk-copenhagen-osterbro-strandvejen-95-8795k,"129 m² family apartment with large rooms and a south-facing balcony, Østerbro, Copenhagen",Dinamarca,"Østerbro, Copenhagen",1176793,129,9122,70
-1083,https://realhunt.co/deal/dk-copenhagen-indre-by-skindergade-8-7995k,"117 m² attic apartment with exposed beams in the Latin Quarter, Indre By, Copenhagen",Dinamarca,"Indre By, Copenhagen",1069751,117,9143,70
-1084,https://realhunt.co/deal/dk-copenhagen-sydhavn-offenbachsvej-31-3150k,"46 m² apartment near Valbyparken and two train stations, Sydhavn, Copenhagen",Dinamarca,"Sydhavn, Copenhagen",421478,46,9163,70
-1085,https://realhunt.co/deal/dk-copenhagen-valby-toftegards-all-45-6475k,"94 m² apartment in a 1932 red-brick building near Valby station, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",866371,94,9217,70
-1086,https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-6995k,"2020-built 101 m² fourth-floor apartment with balcony, Valby, Copenhagen",Dinamarca,"Valby, Copenhagen",935949,101,9267,70
-1087,https://realhunt.co/deal/dk-copenhagen-amager-kvintus-all-12-4995k,"72 m² apartment with large balcony near Øresund metro, Amager, Copenhagen",Dinamarca,"Amager, Copenhagen",668344,72,9283,70
-1088,https://realhunt.co/deal/dk-copenhagen-charlottenlund-clarasvej-2-6700k,"Modernised 96 m² raised ground floor apartment with high ceilings, Charlottenlund, Copenhagen",Dinamarca,"Charlottenlund, Copenhagen",896477,96,9338,70
-1089,https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-14-5595k,"80 m² apartment with views of the green common, Valby Have, Copenhagen",Dinamarca,"Valby, Copenhagen",748625,80,9358,70
-1090,https://realhunt.co/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-33b-19995k,"Classic 284 m² red-brick villa with original details, Charlottenlund, Copenhagen",Dinamarca,"Charlottenlund, Copenhagen",2675382,284,9420,70
-1091,https://realhunt.co/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-43-10495k,"Semi-detached house with garden and south-facing sunroom, Charlottenlund, Copenhagen",Dinamarca,"Charlottenlund, Copenhagen",1404258,146,9618,70
-1092,https://realhunt.co/deal/dk-copenhagen-frederiksberg-vagtelvej-59-8495k,"Top-floor two-level 115 m² apartment with balcony and views, Frederiksberg, Copenhagen",Dinamarca,"Frederiksberg, Copenhagen",1136653,115,9884,70
-1093,https://realhunt.co/deal/dk-copenhagen-norrebro-husumgade-1-4745k,"64 m² apartment with lift and views over Assistens Cemetery, Nørrebro, Copenhagen",Dinamarca,"Nørrebro, Copenhagen",634893,64,9920,70
-1094,https://realhunt.co/deal/dk-copenhagen-norrebro-tagensvej-47-5345k,"72 m² 4-room apartment with lift and southwest balcony, Nørrebro, Copenhagen",Dinamarca,"Nørrebro, Copenhagen",715175,72,9933,70
-1095,https://realhunt.co/deal/dk-copenhagen-hellerup-rebekkavej-8-5795k,"78 m² apartment with balcony in central Hellerup, Copenhagen",Dinamarca,"Hellerup, Copenhagen",775386,78,9941,70
-1096,https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-40-13800k,"181 m² mansion apartment in a 1906 corner building, Frederiksberg, Copenhagen",Dinamarca,"Frederiksberg, Copenhagen",1846475,181,10202,70
-1097,https://realhunt.co/deal/dk-copenhagen-indre-by-store-kongensgade-23-16495k,"216 m² mansion apartment with a private roof terrace over Kongens Nytorv, Indre By, Copenhagen",Dinamarca,"Indre By, Copenhagen",2207073,216,10218,70
-1098,https://realhunt.co/deal/dk-copenhagen-osterbro-holsteinsgade-9-16995k,"222 m² mansion apartment with courtyard garden, Østerbro, Copenhagen",Dinamarca,"Østerbro, Copenhagen",2273974,222,10243,70
-1099,https://realhunt.co/deal/dk-copenhagen-osterbro-willemoesgade-54-20500k,"267 m² apartment with roof terrace on a cobbled street, Østerbro, Copenhagen",Dinamarca,"Østerbro, Copenhagen",2742952,267,10273,70
-1100,https://realhunt.co/deal/dk-copenhagen-osterbro-faksegade-3-9850k,"123 m² renovated mansion apartment with stucco and pine floors, Østerbro, Copenhagen",Dinamarca,"Østerbro, Copenhagen",1317955,123,10715,70
-1101,https://realhunt.co/deal/dk-copenhagen-frederiksberg-aboulevard-51-8245k,"Top-floor 101 m² apartment with two balconies and city views, Frederiksberg, Copenhagen",Dinamarca,"Frederiksberg, Copenhagen",1103202,101,10923,70
-1102,https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-44-16995k,"207 m² mansion apartment with corner balcony and parking, Frederiksberg, Copenhagen",Dinamarca,"Frederiksberg, Copenhagen",2273974,207,10985,70
-1103,https://realhunt.co/deal/dk-copenhagen-vesterbro-malttorvet-20-3995k,"Modern 47 m² apartment with balcony in Carlsberg Byen, Vesterbro, Copenhagen",Dinamarca,"Vesterbro, Copenhagen",534541,47,11373,70
+1053,https://realhunt.co/deal/dk-copenhagen-valby-roskildevej-148b-4850k,"Apartamento de 107 m² en última planta con vigas vistas y techos altos, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",648942,107,6065,79
+1054,https://realhunt.co/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889,Ático en Puerto Naos con una terraza solar más grande que el apartamento,España,"Puerto Naos, Los Llanos de Aridane, La Palma",178000,29,6138,80
+1055,https://realhunt.co/deal/dk-copenhagen-orestad-orestads-boulevard-57c-7095k,"Apartamento de 144 m² en dos niveles en la casa M, Ørestad, Copenhague",Dinamarca,"Ørestad, Copenhagen",949329,144,6593,81
+1056,https://realhunt.co/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-29-5895k,"Apartamento de 112 m² de 4 habitaciones con balcón sobre un patio verde, Frederiksberg, Copenhague",Dinamarca,"Frederiksberg, Copenhagen",788766,112,7043,80
+1057,https://realhunt.co/deal/dk-copenhagen-vanlose-tybjergvej-65a-5395k,"Casa adosada de una sola planta con cocina de 2021 y terraza cubierta, Vanløse, Copenhague",Dinamarca,"Vanløse, Copenhagen",721865,101,7147,81
+1058,https://realhunt.co/deal/dk-copenhagen-amager-rode-mellemvej-104-7695k,"Villa familiar con gran jardín a 4 km del centro, Amager, Copenhague",Dinamarca,"Amager, Copenhagen",1029611,143,7200,82
+1059,https://realhunt.co/deal/dk-copenhagen-valby-vigerslevvej-324-3095k,"Apartamento luminoso de 56 m² con balcón junto a zonas verdes, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",414119,56,7395,77
+1060,https://realhunt.co/deal/dk-copenhagen-charlottenlund-hyldegards-tvaervej-5-11495k,"Apartamento de dos plantas de 204 m² en un edificio de cinco viviendas, Charlottenlund, Copenhague",Dinamarca,"Charlottenlund, Copenhagen",1538060,204,7540,83
+1061,https://realhunt.co/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-33-4195k,"Apartamento de 74 m² en quinto piso con balcón acristalado y vistas abiertas, Frederiksberg, Copenhague",Dinamarca,"Frederiksberg, Copenhagen",561302,74,7585,81
+1062,https://realhunt.co/deal/dk-copenhagen-vanlose-bogholder-all-15-4345k,"Apartamento de 75 m² con cocina-comedor orientada al suroeste y balcón orientado al oeste, Vanløse, Copenhague",Dinamarca,"Vanløse, Copenhagen",581372,75,7752,78
+1063,https://realhunt.co/deal/dk-copenhagen-amager-amagerbrogade-66-6695k,"Apartamento de 115 m² con suelos de madera originales y patio ajardinado, Amager, Copenhague",Dinamarca,"Amager, Copenhagen",895808,115,7790,79
+1064,https://realhunt.co/deal/dk-copenhagen-valby-vigerslevvej-252-2695k,"Apartamento de 45 m² junto a Vigerslevparken con buen transporte, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",360598,45,8013,77
+1065,https://realhunt.co/deal/dk-copenhagen-orestad-c-f-mollers-all-6-5195k,"Apartamento de 86 m² con cocina abierta y vistas al verdor, Ørestad, Copenhague",Dinamarca,"Ørestad, Copenhagen",695104,86,8083,79
+1066,https://realhunt.co/deal/dk-copenhagen-amager-lombardigade-5-5445k,"Apartamento de 89 m² con cocina-comedor cerca de Amagerbro, Amager, Copenhague",Dinamarca,"Amager, Copenhagen",728555,89,8186,80
+1067,https://realhunt.co/deal/dk-copenhagen-valby-langagervej-13c-2995k,"Apartamento luminoso de 48 m² con luz este y oeste en una calle tranquila, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",400739,48,8349,76
+1068,https://realhunt.co/deal/dk-copenhagen-vanlose-floras-all-8-6895k,"Apartamento de 110 m² con terraza privada y jardín compartido en una villa de 1905, Vanløse, Copenhague",Dinamarca,"Vanløse, Copenhagen",922568,110,8387,80
+1069,https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-6-5850k,"Apartamento de 93 m² con vistas al verde común de Valby Have, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",782745,93,8417,79
+1070,https://realhunt.co/deal/dk-copenhagen-valby-peter-bangs-vej-274-4298k,"Apartamento listo para entrar de 68 m² junto a Damhussøen y Grøndalsparken, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",575083,68,8457,81
+1071,https://realhunt.co/deal/dk-copenhagen-amager-frankrigshusene-11-4695k,"Apartamento de 74 m² en planta baja elevada en Frankrigshusene, Amager, Copenhague",Dinamarca,"Amager, Copenhagen",628203,74,8489,77
+1072,https://realhunt.co/deal/dk-copenhagen-charlottenlund-lovspringsvej-4a-2695k,"Estudio tranquilo de 42 m² cerca de la playa de Bellevue y Dyrehaven, Charlottenlund, Copenhague",Dinamarca,"Charlottenlund, Copenhagen",360598,42,8586,79
+1073,https://realhunt.co/deal/dk-copenhagen-hellerup-pa-hojden-7-12995k,"Casa adosada de 202 m² con vistas al lago y cocina artesanal, Hellerup, Copenhague",Dinamarca,"Hellerup, Copenhagen",1738764,202,8608,83
+1074,https://realhunt.co/deal/dk-copenhagen-sydhavn-schubertsvej-12-6395k,"Apartamento de 99 m² de 4 habitaciones en el antiguo Sydhavn cerca de cafés y tiendas, Sydhavn, Copenhague",Dinamarca,"Sydhavn, Copenhagen",855667,99,8643,78
+1075,https://realhunt.co/deal/dk-copenhagen-nordhavn-pakhusvej-10-6495k,"Apartamento de 100 m² en el edificio Lighthouse con parking y terrazas en la azotea, Nordhavn, Copenhague",Dinamarca,"Nordhavn, Copenhagen",869047,100,8690,79
+1076,https://realhunt.co/deal/dk-copenhagen-amager-peder-lykkes-vej-50-4795k,"Apartamento renovado de 73 m² con cocina y baño de 2023, Amager, Copenhague",Dinamarca,"Amager, Copenhagen",641583,73,8789,79
+1077,https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-6700k,"Apartamento de 101 m² construido en 2020 con balcón junto al antiguo Grønttorv, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",896477,101,8876,79
+1078,https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-20-4995k,"Apartamento de 75 m² en planta baja con terraza de jardín privada, Valby Have, Copenhague",Dinamarca,"Valby, Copenhagen",668344,75,8911,78
+1079,https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-4495k,"Apartamento de 67 m² construido en 2020 con terraza privada, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",601442,67,8977,78
+1080,https://realhunt.co/deal/dk-copenhagen-sydhavn-rossinisvej-10-4495k,"Apartamento de 66 m² con balcón junto a Valbyparken, Sydhavn, Copenhague",Dinamarca,"Sydhavn, Copenhagen",601442,66,9113,77
+1081,https://realhunt.co/deal/dk-copenhagen-sydhavn-stubmollevej-1-4295k,"Apartamento de 63 m² cerca del nuevo metro y Valbyparken, Sydhavn, Copenhague",Dinamarca,"Sydhavn, Copenhagen",574682,63,9122,78
+1082,https://realhunt.co/deal/dk-copenhagen-osterbro-strandvejen-95-8795k,"Apartamento familiar de 129 m² con habitaciones amplias y balcón orientado al sur, Østerbro, Copenhague",Dinamarca,"Østerbro, Copenhagen",1176793,129,9122,79
+1083,https://realhunt.co/deal/dk-copenhagen-indre-by-skindergade-8-7995k,"Apartamento ático de 117 m² con vigas vistas en el Barrio Latino, Indre By, Copenhague",Dinamarca,"Indre By, Copenhagen",1069751,117,9143,80
+1084,https://realhunt.co/deal/dk-copenhagen-sydhavn-offenbachsvej-31-3150k,"Apartamento de 46 m² cerca de Valbyparken y dos estaciones de tren, Sydhavn, Copenhague",Dinamarca,"Sydhavn, Copenhagen",421478,46,9163,76
+1085,https://realhunt.co/deal/dk-copenhagen-valby-toftegards-all-45-6475k,"Apartamento de 94 m² en un edificio de ladrillo rojo de 1932 cerca de la estación de Valby, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",866371,94,9217,77
+1086,https://realhunt.co/deal/dk-copenhagen-valby-ingrid-marievej-20-6995k,"Apartamento de 101 m² construido en 2020 en cuarta planta con balcón, Valby, Copenhague",Dinamarca,"Valby, Copenhagen",935949,101,9267,78
+1087,https://realhunt.co/deal/dk-copenhagen-amager-kvintus-all-12-4995k,"Apartamento de 72 m² con gran balcón cerca del metro de Øresund, Amager, Copenhague",Dinamarca,"Amager, Copenhagen",668344,72,9283,77
+1088,https://realhunt.co/deal/dk-copenhagen-charlottenlund-clarasvej-2-6700k,"Apartamento modernizado de 96 m² en planta baja elevada con techos altos, Charlottenlund, Copenhague",Dinamarca,"Charlottenlund, Copenhagen",896477,96,9338,78
+1089,https://realhunt.co/deal/dk-copenhagen-valby-clara-pontoppidans-vej-14-5595k,"Apartamento de 80 m² con vistas al verde común, Valby Have, Copenhague",Dinamarca,"Valby, Copenhagen",748625,80,9358,78
+1090,https://realhunt.co/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-33b-19995k,"Villa clásica de ladrillo rojo de 284 m² con detalles originales, Charlottenlund, Copenhague",Dinamarca,"Charlottenlund, Copenhagen",2675382,284,9420,83
+1091,https://realhunt.co/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-43-10495k,"Casa adosada con jardín y galería acristalada orientada al sur, Charlottenlund, Copenhague",Dinamarca,"Charlottenlund, Copenhagen",1404258,146,9618,82
+1092,https://realhunt.co/deal/dk-copenhagen-frederiksberg-vagtelvej-59-8495k,"Apartamento de dos niveles en última planta de 115 m² con balcón y vistas, Frederiksberg, Copenhague",Dinamarca,"Frederiksberg, Copenhagen",1136653,115,9884,81
+1093,https://realhunt.co/deal/dk-copenhagen-norrebro-husumgade-1-4745k,"Apartamento de 64 m² con ascensor y vistas al Cementerio de Assistens, Nørrebro, Copenhague",Dinamarca,"Nørrebro, Copenhagen",634893,64,9920,77
+1094,https://realhunt.co/deal/dk-copenhagen-norrebro-tagensvej-47-5345k,"Apartamento de 72 m² de 4 habitaciones con ascensor y balcón orientado al suroeste, Nørrebro, Copenhague",Dinamarca,"Nørrebro, Copenhagen",715175,72,9933,76
+1095,https://realhunt.co/deal/dk-copenhagen-hellerup-rebekkavej-8-5795k,"Apartamento de 78 m² con balcón en el centro de Hellerup, Copenhague",Dinamarca,"Hellerup, Copenhagen",775386,78,9941,77
+1096,https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-40-13800k,"Apartamento palaciega de 181 m² en un edificio esquinero de 1906, Frederiksberg, Copenhague",Dinamarca,"Frederiksberg, Copenhagen",1846475,181,10202,81
+1097,https://realhunt.co/deal/dk-copenhagen-indre-by-store-kongensgade-23-16495k,"Apartamento palaciega de 216 m² con terraza privada sobre Kongens Nytorv, Indre By, Copenhague",Dinamarca,"Indre By, Copenhagen",2207073,216,10218,81
+1098,https://realhunt.co/deal/dk-copenhagen-osterbro-holsteinsgade-9-16995k,"Apartamento palaciega de 222 m² con jardín de patio, Østerbro, Copenhague",Dinamarca,"Østerbro, Copenhagen",2273974,222,10243,81
+1099,https://realhunt.co/deal/dk-copenhagen-osterbro-willemoesgade-54-20500k,"Apartamento de 267 m² con terraza en la azotea en una calle de adoquines, Østerbro, Copenhague",Dinamarca,"Østerbro, Copenhagen",2742952,267,10273,84
+1100,https://realhunt.co/deal/dk-copenhagen-osterbro-faksegade-3-9850k,"Apartamento palaciega renovado de 123 m² con estuco y suelos de pino, Østerbro, Copenhague",Dinamarca,"Østerbro, Copenhagen",1317955,123,10715,80
+1101,https://realhunt.co/deal/dk-copenhagen-frederiksberg-aboulevard-51-8245k,"Apartamento de 101 m² en última planta con dos balcones y vistas de la ciudad, Frederiksberg, Copenhague",Dinamarca,"Frederiksberg, Copenhagen",1103202,101,10923,78
+1102,https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-44-16995k,"Apartamento palaciega de 207 m² con balcón esquinero y aparcamiento, Frederiksberg, Copenhague",Dinamarca,"Frederiksberg, Copenhagen",2273974,207,10985,82
+1103,https://realhunt.co/deal/dk-copenhagen-vesterbro-malttorvet-20-3995k,"Apartamento moderno de 47 m² con balcón en Carlsberg Byen, Vesterbro, Copenhague",Dinamarca,"Vesterbro, Copenhagen",534541,47,11373,77

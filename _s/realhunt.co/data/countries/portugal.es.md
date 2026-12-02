@@ -14,7 +14,7 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 | Precio mediano por m² | 1.264 € (37 casas de superficie conocida) |
 | Superficie mediana | 110 m² |
 | La más barata y la más cara | 48.000 € · 200.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 84 |
+| Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025). |
 | Impuesto anual sobre la vivienda | IMI 0,3-0,45% del valor fiscal (urbano), fijado por cada municipio. |
@@ -62,22 +62,6 @@ Esta casa de piedra totalmente reformada está lista para entrar a vivir, con un
 
 https://realhunt.co/es/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k
 
-### Casa alentejana de una planta rehabilitada con techos de caña cerca de Mértola
-
-68.500 € · Penilhos, Mértola, Beja · 75 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa alentejana típica de una planta en Penilhos, a unos 20 km de Mértola y 25 km de Castro Verde. Rehabilitada hace poco conservando los elementos originales: puertas interiores tradicionales de madera, techos de caña y cocina alentejana. Salón, cocina, dos dormitorios y dos baños, en buen estado. Acceso fácil y aparcamiento en la calle. Precio 68.500 €, unos 913 €/m².
-
-https://realhunt.co/es/deal/pt-mertola-68k-313027
-
-### Casa de pueblo alentejana totalmente reformada con techos de madera en Chança, Alter do Chão
-
-115.000 € · Chança, Alter do Chão, Portalegre · 130 m² · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa pareada totalmente reformada en Chança, un pueblo tranquilo del Alentejo en Alter do Chão. Estancias blancas bajo techos de madera pintada, cocina nueva equipada, aire acondicionado y una sala con altillo junto a un muro de piedra vista. Lista para entrar a vivir. Certificado energético D. Precio 115.000 €, unos 885 €/m².
-
-https://realhunt.co/es/deal/pt-alter-do-chao-115k-285437
-
 ### Casa de tres dormitorios amueblada y lista para entrar, a 5 km de Vila Nova de Paiva
 
 117.500 € · Touro, Vila Nova de Paiva, Viseu · 144 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
@@ -88,35 +72,11 @@ https://realhunt.co/es/deal/pt-vila-nova-de-paiva-117k-355340
 
 ### Casa independiente de cinco dormitorios con jardín, garaje y calefacción central en Brunhoso, Mogadouro
 
-125.000 € · Brunhoso, Mogadouro, Bragança · 170 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
+125.000 € · Brunhoso, Mogadouro, Bragança · 170 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-11-14
 
 Casa independiente con cuatro fachadas en la tranquila aldea de Brunhoso. En planta baja, un buen garaje, lavadero, baño con ducha y la caldera de la calefacción central, además de jardín con zona de barbacoa y pozo de sondeo. En la primera planta, cocina equipada con chimenea abierta y balcón, salón y comedor. Precio 125.000 €, unos 735 €/m².
 
 https://realhunt.co/es/deal/pt-brunhoso-125k-258088
-
-### Casa de pueblo amueblada con terraza y vistas a la sierra, lista para entrar, en Mação
-
-145.000 € · Castelo, Mação, Santarém · 96 m² · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa de dos plantas en la tranquila aldea de Castelo, en Mação, en excelente estado y vendida con muebles. Arriba, un salón amplio con estufa de leña y cocina abierta totalmente equipada, además de dormitorios con armarios empotrados que miran a la sierra verde. Abajo, una sala de estar y un baño, y una terraza. Precio 145.000 €, unos 1.510 €/m².
-
-https://realhunt.co/es/deal/pt-macao-145k-270445
-
-### Casa de dos dormitorios renovada con aire acondicionado en el casco histórico de Estremoz
-
-150.000 € · Estremoz, Évora · 110 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa de dos dormitorios en el casco histórico de Estremoz, renovada respetando su traza original. Obra reciente en el tejado y carpinterías nuevas, y aire acondicionado en cuatro estancias para el verano y el invierno alentejanos. Lista para entrar a vivir. Precio 150.000 €, unos 1.364 €/m².
-
-https://realhunt.co/es/deal/pt-estremoz-150k-259126
-
-### Casa de pueblo de tres plantas totalmente renovada en Peso, Covilhã, a los pies de la Serra da Estrela
-
-150.000 € · Peso, Covilhã, Castelo Branco · 86 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa adosada totalmente renovada en el centro de Peso, cerca de tiendas y servicios. En planta baja, cocina y salón en espacio abierto con aseo; en la primera, un dormitorio luminoso; y en la última, un segundo dormitorio con baño completo. Ventanas de PVC con doble vidrio en toda la casa. Precio 150.000 €, unos 1.744 €/m².
-
-https://realhunt.co/es/deal/pt-covilha-peso-150k-280003
 
 ### Casa de 2 dormitorios lista para entrar a vivir con chimenea y terreno en Aldeias, Guarda
 
@@ -125,6 +85,22 @@ https://realhunt.co/es/deal/pt-covilha-peso-150k-280003
 Esta casa lista para entrar a vivir en Aldeias puede habitarse ya mismo. En la planta baja hay una cocina con chimenea y un baño de servicio, y hay dos dormitorios y un salón principal. El baño principal tiene plato de ducha, y un pasillo cuenta con armario empotrado para guardar cosas. La parcela tiene 441 pies cuadrados de terreno, y un calentador de agua proporciona agua caliente. Está dentro del Parque Natural de la Serra da Estrela, con transporte público a la puerta hacia Gouveia y Seia. Precio 92.500 €, unos 841 €/m².
 
 https://realhunt.co/es/deal/pt-aldeias-move-in-ready-house-fireplace-92k
+
+### Casa alentejana de una planta rehabilitada con techos de caña cerca de Mértola
+
+68.500 € · Penilhos, Mértola, Beja · 75 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-11-14
+
+Casa alentejana típica de una planta en Penilhos, a unos 20 km de Mértola y 25 km de Castro Verde. Rehabilitada hace poco conservando los elementos originales: puertas interiores tradicionales de madera, techos de caña y cocina alentejana. Salón, cocina, dos dormitorios y dos baños, en buen estado. Acceso fácil y aparcamiento en la calle. Precio 68.500 €, unos 913 €/m².
+
+https://realhunt.co/es/deal/pt-mertola-68k-313027
+
+### Casa de pueblo alentejana totalmente reformada con techos de madera en Chança, Alter do Chão
+
+115.000 € · Chança, Alter do Chão, Portalegre · 130 m² · nota RealHunt 87 · añadida el 2026-11-14
+
+Casa pareada totalmente reformada en Chança, un pueblo tranquilo del Alentejo en Alter do Chão. Estancias blancas bajo techos de madera pintada, cocina nueva equipada, aire acondicionado y una sala con altillo junto a un muro de piedra vista. Lista para entrar a vivir. Certificado energético D. Precio 115.000 €, unos 885 €/m².
+
+https://realhunt.co/es/deal/pt-alter-do-chao-115k-285437
 
 ### Casa de 2 dormitorios en buen estado con jardín y vistas a la montaña en Aldeias, Guarda
 
@@ -214,6 +190,14 @@ Esta casa adosada de dos plantas se encuentra en el centro histórico de Estremo
 
 https://realhunt.co/es/deal/pt-estremoz-historic-centre-townhouse-land-115k
 
+### Casa de dos dormitorios renovada con aire acondicionado en el casco histórico de Estremoz
+
+150.000 € · Estremoz, Évora · 110 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-11-14
+
+Casa de dos dormitorios en el casco histórico de Estremoz, renovada respetando su traza original. Obra reciente en el tejado y carpinterías nuevas, y aire acondicionado en cuatro estancias para el verano y el invierno alentejanos. Lista para entrar a vivir. Precio 150.000 €, unos 1.364 €/m².
+
+https://realhunt.co/es/deal/pt-estremoz-150k-259126
+
 ### Casa de 3 dormitorios bien conservada con jardín y chimenea en Salvada, Alentejo
 
 154.000 € · Salvada, Alentejo · 141 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-11-28
@@ -221,6 +205,14 @@ https://realhunt.co/es/deal/pt-estremoz-historic-centre-townhouse-land-115k
 Esta casa bien conservada está en excelente estado, con tres dormitorios, un baño, un amplio salón, cocina y trastero. El salón tiene chimenea. La propiedad incluye un gran jardín y 2.185 sq ft de terreno, con acceso trasero por la parte posterior del jardín. Es posible construir un garaje. La casa está en Salvada, a pocos minutos de Beja. Precio 154.000 €, unos 1.092 €/m².
 
 https://realhunt.co/es/deal/pt-salvada-well-maintained-house-fireplace-garden-154k
+
+### Casa de pueblo amueblada con terraza y vistas a la sierra, lista para entrar, en Mação
+
+145.000 € · Castelo, Mação, Santarém · 96 m² · nota RealHunt 82 · añadida el 2026-11-14
+
+Casa de dos plantas en la tranquila aldea de Castelo, en Mação, en excelente estado y vendida con muebles. Arriba, un salón amplio con estufa de leña y cocina abierta totalmente equipada, además de dormitorios con armarios empotrados que miran a la sierra verde. Abajo, una sala de estar y un baño, y una terraza. Precio 145.000 €, unos 1.510 €/m².
+
+https://realhunt.co/es/deal/pt-macao-145k-270445
 
 ### Propiedad con dos casas, 3 dormitorios y terreno en Meixedo e Padornelos, Trás-os-Montes
 
@@ -245,6 +237,14 @@ https://realhunt.co/es/deal/pt-celorico-da-beira-renovated-house-terrace-histori
 Una casa aislada de una sola planta con un tejado de nuevas tejas y una chimenea del Algarve al borde de un pequeño pueblo de montaña, aproximadamente 15 km de Alcoutim. Recientemente renovada y lista para mudarse: 77 m² con una cocina abierta y sala de estar, armarios blancos con encimeras oscuras y electrodomésticos empotrados, un dormitorio más una segunda habitación, y un cuarto de ducha con ladrillos de vidrio. Vistas abiertas sobre las colinas del este del Algarve. El anuncio sitúa Mértola y Vila Real de Santo António a unos 30 km de distancia. Pidiendo 130.000 €, aproximadamente 1.690 €/m², bajo para una casa terminada en el Algarve.
 
 https://realhunt.co/es/deal/pt-algarve-alcoutim-renovated-hill-house-130k
+
+### Casa de pueblo de tres plantas totalmente renovada en Peso, Covilhã, a los pies de la Serra da Estrela
+
+150.000 € · Peso, Covilhã, Castelo Branco · 86 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-11-14
+
+Casa adosada totalmente renovada en el centro de Peso, cerca de tiendas y servicios. En planta baja, cocina y salón en espacio abierto con aseo; en la primera, un dormitorio luminoso; y en la última, un segundo dormitorio con baño completo. Ventanas de PVC con doble vidrio en toda la casa. Precio 150.000 €, unos 1.744 €/m².
+
+https://realhunt.co/es/deal/pt-covilha-peso-150k-280003
 
 ### Casa independiente con estudio para invitados y chimenea en Espírito Santo, Alentejo
 

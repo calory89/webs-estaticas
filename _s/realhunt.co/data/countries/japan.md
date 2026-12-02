@@ -51,9 +51,17 @@ Full guide: https://realhunt.co/guide/japan
 
 ## The 30 homes, best score first
 
+### Ready-to-live forest villa with two balconies near Lake Misasa, Nagano
+
+€15,930 · Misasa, Saku, Nagano · 106 m² · 3 bedrooms · RealHunt score 94 · added 2026-11-02
+
+A 1991 villa of 106 m² with 3 rooms on a 897 m² freehold plot in the Misasa holiday estate, 330 m from Lake Misasa and 25 minutes by car from Sakudaira bullet-train station. Bright living room opening onto a balcony in the larches, two floors that work as separate units. Ready to move in; estate fee ¥12,000 a year for residents. Asking ¥2.8 million, about €15,900.
+
+https://realhunt.co/deal/jp-saku-forest-villa-16k-837899
+
 ### Mountain chalet with a wood stove and a loft in the Hida forest
 
-€7,400 · Shokawa, Takayama, Gifu · 94 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-02
+€7,400 · Shokawa, Takayama, Gifu · 94 m² · 2 bedrooms · RealHunt score 93 · added 2026-11-02
 
 A 1992 two-storey chalet of 93 m² on a 558 m² freehold plot in a managed holiday-home estate in Shokawa, Takayama (Gifu). Double-height living room with a wood stove and an open loft, fitted kitchen, a tatami bedroom, and it is sold with what is inside. Estate fee about ¥11,000 a month. Asking ¥1.3 million, about €7,400.
 
@@ -67,53 +75,21 @@ A single-storey 1982 cabin of 66 m² on a 1,587 m² freehold plot at 880 m in th
 
 https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694
 
-### Furnished log cabin on stilts with a deck in the Hida forest
-
-€11,380 · Shokawa, Takayama, Gifu · 53 m² · 1 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 1999 log cabin of 53 m² on a 332 m² freehold plot in a managed forest estate in Shokawa, Takayama. Open living room under a loft, log-walled kitchen and bathroom, and a wooden deck in the trees. Sold furnished with appliances, water included in the estate fee of about ¥11,000 a month. Asking ¥2 million, about €11,400.
-
-https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929
-
-### Ready-to-live forest villa with two balconies near Lake Misasa, Nagano
-
-€15,930 · Misasa, Saku, Nagano · 106 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 1991 villa of 106 m² with 3 rooms on a 897 m² freehold plot in the Misasa holiday estate, 330 m from Lake Misasa and 25 minutes by car from Sakudaira bullet-train station. Bright living room opening onto a balcony in the larches, two floors that work as separate units. Ready to move in; estate fee ¥12,000 a year for residents. Asking ¥2.8 million, about €15,900.
-
-https://realhunt.co/deal/jp-saku-forest-villa-16k-837899
-
-### Fully renovated 3-bedroom house in Gifu with a brand-new kitchen
-
-€18,770 · Akutami, Gifu · 69 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 69 m² house with 3 bedrooms and a 20 m² living-dining room on a 127 m² freehold plot in Akutami, Gifu city. Fully renovated in 2024: new kitchen, toilet and vanity, new floors and walls, plus free parking. Ready to move in. Asking ¥3.3 million, about €18,800.
-
-https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953
-
-### Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama
-
-€19,910 · Inami, Wakayama · 70 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 1996 two-storey holiday home of 70 m² in the Kinosato estate in Inami, Wakayama, popular with sea anglers. Wood-lined living-kitchen with big windows over the hills, a tatami room, and parking. The estate pool and tennis courts are 70 m away and the coast is a short drive. Asking ¥3.5 million, about €19,900.
-
-https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430
-
 ### Cedar-lined forest cabin renovated in 2023, with a deck and a big loft room
 
-€22,750 · Shinkoji Village, Agano, Niigata · 75 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-02
+€22,750 · Shinkoji Village, Agano, Niigata · 75 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-02
 
 A 2004 cabin of 75 m² on a 165 m² freehold plot in a forest holiday village in Agano, Niigata. Cedar walls throughout, 3 rooms plus a 20-tatami loft room, a wooden deck and parking. Renovated in December 2023; hot spring water can be connected as an option. Asking ¥4 million, about €22,800.
 
 https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004
 
-### Renovated two-storey villa in the Mount Akagi woods, Gunma
+### Fully renovated 3-bedroom house in Gifu with a brand-new kitchen
 
-€27,870 · Kasukawa, Maebashi, Gunma · 70 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-02
+€18,770 · Akutami, Gifu · 69 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-02
 
-A 1996 villa of 70 m² on a 302 m² freehold plot on the lower slopes of Mount Akagi, Maebashi. Renovated: bright living-kitchen, tatami room and a bedroom upstairs, parking. Golf courses, a campsite and hot springs nearby. Estate fee about ¥48,000 a year including water. Asking ¥4.9 million, about €27,900.
+A 69 m² house with 3 bedrooms and a 20 m² living-dining room on a 127 m² freehold plot in Akutami, Gifu city. Fully renovated in 2024: new kitchen, toilet and vanity, new floors and walls, plus free parking. Ready to move in. Asking ¥3.3 million, about €18,800.
 
-https://realhunt.co/deal/jp-akagi-villa-28k-082879
+https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953
 
 ### Japanese home with a sakura garden
 
@@ -122,6 +98,22 @@ https://realhunt.co/deal/jp-akagi-villa-28k-082879
 Built in 1977, this charming single-storey wooden home features a spacious 6DK layout with five Japanese-style rooms and one Western bedroom, providing 141㎡ of living space on a generous 430㎡ lot.
 
 https://realhunt.co/deal/DbbD15oDKLz
+
+### Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama
+
+€19,910 · Inami, Wakayama · 70 m² · 2 bedrooms · RealHunt score 89 · added 2026-11-02
+
+A 1996 two-storey holiday home of 70 m² in the Kinosato estate in Inami, Wakayama, popular with sea anglers. Wood-lined living-kitchen with big windows over the hills, a tatami room, and parking. The estate pool and tennis courts are 70 m away and the coast is a short drive. Asking ¥3.5 million, about €19,900.
+
+https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430
+
+### Furnished log cabin on stilts with a deck in the Hida forest
+
+€11,380 · Shokawa, Takayama, Gifu · 53 m² · 1 bedrooms · RealHunt score 88 · added 2026-11-02
+
+A 1999 log cabin of 53 m² on a 332 m² freehold plot in a managed forest estate in Shokawa, Takayama. Open living room under a loft, log-walled kitchen and bathroom, and a wooden deck in the trees. Sold furnished with appliances, water included in the estate fee of about ¥11,000 a month. Asking ¥2 million, about €11,400.
+
+https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929
 
 ### Tiny hillside house above the sea, two minutes from the beach
 
@@ -226,6 +218,14 @@ https://realhunt.co/deal/DcbA4gjAVct
 This Cute Private House in Japan Comes with a Private Beachfront for Just $61K Along the peaceful coastline of Wakayama, this charming 5DK wooden home offers an affordable opportunity to embrace a slower, nature-filled lifestyle.
 
 https://realhunt.co/deal/DcEQh3AjBbN
+
+### Renovated two-storey villa in the Mount Akagi woods, Gunma
+
+€27,870 · Kasukawa, Maebashi, Gunma · 70 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-02
+
+A 1996 villa of 70 m² on a 302 m² freehold plot on the lower slopes of Mount Akagi, Maebashi. Renovated: bright living-kitchen, tatami room and a bedroom upstairs, parking. Golf courses, a campsite and hot springs nearby. Estate fee about ¥48,000 a year including water. Asking ¥4.9 million, about €27,900.
+
+https://realhunt.co/deal/jp-akagi-villa-28k-082879
 
 ### Misawa-built family house with a partial sea view on Awaji Island, Hyogo
 

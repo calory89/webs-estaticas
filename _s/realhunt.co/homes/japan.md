@@ -11,9 +11,9 @@ List last changed 20 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€11,380Furnished log cabin on stilts with a deck in the Hida forestShokawa, Gifu53 m² · 1 bed · €215/m² · 30 days on RealHunt](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
+- [Best score€15,930Ready-to-live forest villa with two balconies near Lake Misasa, NaganoMisasa, Nagano106 m² · 3 bed · €150/m² · 30 days on RealHunt](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899)
 - [Cheapest€7,400Mountain chalet with a wood stove and a loft in the Hida forestShokawa, Gifu94 m² · 2 bed · €79/m² · 30 days on RealHunt](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056)
-- [Most space for the money€15,930Ready-to-live forest villa with two balconies near Lake Misasa, NaganoMisasa, Nagano106 m² · 3 bed · €150/m² · 30 days on RealHunt](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899)
+- [Most space for the money€10,240Mountain cabin with hot-spring water on tap, a big deck and a far sea view in IzuAmagi Kogen, Shizuoka66 m² · 2 bed · €155/m² · 30 days on RealHunt](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694)
 
 RealHunt lists 30 houses for sale in Japan today, priced from €7,400 to €125,400. The cheapest costs €7,400: [Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056), in Shokawa (94 m², 2 bedrooms). The median price is €49,680 (€340/m²), against €117,200 (€1,055/m²) for the 1366 homes on RealHunt in 30 countries.
 
@@ -33,7 +33,7 @@ Median size
 91 m²
 
 Top score
-91
+94
 
 Buying costs
 6–9%
@@ -49,18 +49,18 @@ Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/japan/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Japan)
 
-- [Score 91€11,380Furnished log cabin on stilts with a deck in the Hida forestShokawa, Gifu53 m² · 1 bed · €215/m² · 30 days on RealHuntA 1999 log cabin of 53 m² on a 332 m² freehold plot in a managed forest estate in Shokawa, Takayama.](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
-- [Score 91€7,400Mountain chalet with a wood stove and a loft in the Hida forestShokawa, Gifu94 m² · 2 bed · €79/m² · 30 days on RealHuntA 1992 two-storey chalet of 93 m² on a 558 m² freehold plot in a managed holiday-home estate in Shokawa, Takayama (Gifu).](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056)
+- [Score 94€15,930Ready-to-live forest villa with two balconies near Lake Misasa, NaganoMisasa, Nagano106 m² · 3 bed · €150/m² · 30 days on RealHuntA 1991 villa of 106 m² with 3 rooms on a 897 m² freehold plot in the Misasa holiday estate, 330 m from Lake Misasa and 25 minutes by car from…](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899)
+- [Score 93€7,400Mountain chalet with a wood stove and a loft in the Hida forestShokawa, Gifu94 m² · 2 bed · €79/m² · 30 days on RealHuntA 1992 two-storey chalet of 93 m² on a 558 m² freehold plot in a managed holiday-home estate in Shokawa, Takayama (Gifu).](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056)
 - [Score 91€10,240Mountain cabin with hot-spring water on tap, a big deck and a far sea view in IzuAmagi Kogen, Shizuoka66 m² · 2 bed · €155/m² · 30 days on RealHuntA single-storey 1982 cabin of 66 m² on a 1,587 m² freehold plot at 880 m in the Amagi Kogen woods above Ito, on the Izu peninsula.](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694)
-- [Score 91€19,910Wood-lined holiday home in a seaside estate with a pool and tennis courts, WakayamaInami, Wakayama70 m² · 2 bed · €284/m² · 30 days on RealHuntA 1996 two-storey holiday home of 70 m² in the Kinosato estate in Inami, Wakayama, popular with sea anglers.](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430)
-- [Score 91€22,750Cedar-lined forest cabin renovated in 2023, with a deck and a big loft roomShinkoji Village, Niigata75 m² · 3 bed · €303/m² · 30 days on RealHuntA 2004 cabin of 75 m² on a 165 m² freehold plot in a forest holiday village in Agano, Niigata.](https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004)
-- [Score 91€15,930Ready-to-live forest villa with two balconies near Lake Misasa, NaganoMisasa, Nagano106 m² · 3 bed · €150/m² · 30 days on RealHuntA 1991 villa of 106 m² with 3 rooms on a 897 m² freehold plot in the Misasa holiday estate, 330 m from Lake Misasa and 25 minutes by car from…](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899)
-- [Score 91€27,870Renovated two-storey villa in the Mount Akagi woods, GunmaKasukawa, Gunma70 m² · 2 bed · €398/m² · 30 days on RealHuntA 1996 villa of 70 m² on a 302 m² freehold plot on the lower slopes of Mount Akagi, Maebashi.](https://realhunt.co/deal/jp-akagi-villa-28k-082879)
-- [Score 91€18,770Fully renovated 3-bedroom house in Gifu with a brand-new kitchenAkutami, Gifu69 m² · 3 bed · €272/m² · 30 days on RealHuntA 69 m² house with 3 bedrooms and a 20 m² living-dining room on a 127 m² freehold plot in Akutami, Gifu city.](https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953)
+- [Score 90€22,750Cedar-lined forest cabin renovated in 2023, with a deck and a big loft roomShinkoji Village, Niigata75 m² · 3 bed · €303/m² · 30 days on RealHuntA 2004 cabin of 75 m² on a 165 m² freehold plot in a forest holiday village in Agano, Niigata.](https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004)
+- [Score 89€19,910Wood-lined holiday home in a seaside estate with a pool and tennis courts, WakayamaInami, Wakayama70 m² · 2 bed · €284/m² · 30 days on RealHuntA 1996 two-storey holiday home of 70 m² in the Kinosato estate in Inami, Wakayama, popular with sea anglers.](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430)
+- [Score 89€18,770Fully renovated 3-bedroom house in Gifu with a brand-new kitchenAkutami, Gifu69 m² · 3 bed · €272/m² · 30 days on RealHuntA 69 m² house with 3 bedrooms and a 20 m² living-dining room on a 127 m² freehold plot in Akutami, Gifu city.](https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953)
+- [Score 88€11,380Furnished log cabin on stilts with a deck in the Hida forestShokawa, Gifu53 m² · 1 bed · €215/m² · 30 days on RealHuntA 1999 log cabin of 53 m² on a 332 m² freehold plot in a managed forest estate in Shokawa, Takayama.](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
 - [Score 86€57,040Renovated hilltop house with panoramic sea viewsBizen, Okayama70 days on RealHuntThis 2-story hilltop house with panoramic views of the sea can be found in Bizen, Okayama for $62,000 USD.](https://realhunt.co/deal/Dc07Tz9DoUf)
 - [Score 86€56,120Freshly renovated five-bedroom house with an ocean viewKashiwazaki, Niigata120 m² · 5 bed · €468/m² · 70 days on RealHuntAn ocean view, five bedrooms and a kitchen installed last month, all for $61,000 (¥9.8 million).](https://realhunt.co/deal/DcTSbXtj9qu)
 - [Score 86€57,040Renovated island house with one of Japan's best sea viewsKojima, Okayama2 bed · 70 days on RealHuntPerched on a hilltop on Kojima Island in Okayama, this beautifully renovated 2-bedroom retreat was built in 1993 and offers 91㎡ of bright living…](https://realhunt.co/deal/Db59YYrjN5h)
 - [Score 85€78,200Authentic 150-year-old Japanese house with garden, bamboo hill and kuraEchizen, Fukui230 m² · €340/m² · 70 days on RealHuntAn authentic 150-year-old Japanese house for just $85,000 in Echizen, Fukui, inland from the Sea of Japan.](https://realhunt.co/deal/DcbA4gjAVct)
+- [Score 83€27,870Renovated two-storey villa in the Mount Akagi woods, GunmaKasukawa, Gunma70 m² · 2 bed · €398/m² · 30 days on RealHuntA 1996 villa of 70 m² on a 302 m² freehold plot on the lower slopes of Mount Akagi, Maebashi.](https://realhunt.co/deal/jp-akagi-villa-28k-082879)
 - [Score 82New€54,300Misawa-built family house with a partial sea view on Awaji Island, HyogoFukakusa, Hyogo91 m² · 3 bed · €597/m² · 14 days on RealHuntBuilt in October 2000 by Misawa Homes and, according to the agent, carefully used inside.](https://realhunt.co/deal/jp-awaji-misawa-house-54k-788413)
 - [Score 81€91,080Japanese-style home with an engawa and garden in a hot spring townYugawara, Kanagawa70 days on RealHuntA pure Japanese-style single-story home with a wide engawa opening onto its own garden, in one of Japan's most famous hot spring towns, about 90…](https://realhunt.co/deal/DbA4_hKEThx)
 - [Score 79New€84,500House built in 2018 on a 1,181 m² plot near the sea in Shima, MieAgo-cho Tategami, Mie106 m² · 2 bed · €797/m² · 14 days on RealHuntA two-storey wooden house finished in January 2018, far newer than most homes at this price.](https://realhunt.co/deal/jp-shima-2018-house-large-plot-85k-596606)
@@ -85,17 +85,17 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 Median price per m² of this list: €340/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056) | Shokawa, Gifu | €7,400 | 94 m² | €79/m² | 2 | 91 | 2 Nov 2026
+[Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056) | Shokawa, Gifu | €7,400 | 94 m² | €79/m² | 2 | 93 | 2 Nov 2026
 [Mountain cabin with hot-spring water on tap, a big deck and a far sea view in Izu](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694) | Amagi Kogen, Shizuoka | €10,240 | 66 m² | €155/m² | 2 | 91 | 2 Nov 2026
-[Furnished log cabin on stilts with a deck in the Hida forest](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929) | Shokawa, Gifu | €11,380 | 53 m² | €215/m² | 1 | 91 | 2 Nov 2026
-[Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899) | Misasa, Nagano | €15,930 | 106 m² | €150/m² | 3 | 91 | 2 Nov 2026
+[Furnished log cabin on stilts with a deck in the Hida forest](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929) | Shokawa, Gifu | €11,380 | 53 m² | €215/m² | 1 | 88 | 2 Nov 2026
+[Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899) | Misasa, Nagano | €15,930 | 106 m² | €150/m² | 3 | 94 | 2 Nov 2026
 [Tiny hillside house above the sea, two minutes from the beach](https://realhunt.co/deal/Dc_EC5LDMeg) | Yura, Wakayama | €18,400 | · | · | · | 88 | 23 Sep 2026
 [100-year-old farmhouse with farmland and a storehouse](https://realhunt.co/deal/DZzpJ7UDSZB) | Japan | €18,400 | · | · | · | 86 | 23 Sep 2026
-[Fully renovated 3-bedroom house in Gifu with a brand-new kitchen](https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953) | Akutami, Gifu | €18,770 | 69 m² | €272/m² | 3 | 91 | 2 Nov 2026
+[Fully renovated 3-bedroom house in Gifu with a brand-new kitchen](https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953) | Akutami, Gifu | €18,770 | 69 m² | €272/m² | 3 | 89 | 2 Nov 2026
 [Japanese home with a sakura garden](https://realhunt.co/deal/DbbD15oDKLz) | Usuki, Oita | €19,320 | · | · | · | 89 | 23 Sep 2026
-[Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430) | Inami, Wakayama | €19,910 | 70 m² | €284/m² | 2 | 91 | 2 Nov 2026
-[Cedar-lined forest cabin renovated in 2023, with a deck and a big loft room](https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004) | Shinkoji Village, Niigata | €22,750 | 75 m² | €303/m² | 3 | 91 | 2 Nov 2026
-[Renovated two-storey villa in the Mount Akagi woods, Gunma](https://realhunt.co/deal/jp-akagi-villa-28k-082879) | Kasukawa, Gunma | €27,870 | 70 m² | €398/m² | 2 | 91 | 2 Nov 2026
+[Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430) | Inami, Wakayama | €19,910 | 70 m² | €284/m² | 2 | 89 | 2 Nov 2026
+[Cedar-lined forest cabin renovated in 2023, with a deck and a big loft room](https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004) | Shinkoji Village, Niigata | €22,750 | 75 m² | €303/m² | 3 | 90 | 2 Nov 2026
+[Renovated two-storey villa in the Mount Akagi woods, Gunma](https://realhunt.co/deal/jp-akagi-villa-28k-082879) | Kasukawa, Gunma | €27,870 | 70 m² | €398/m² | 2 | 83 | 2 Nov 2026
 [Single-storey Japanese house in a seaside town](https://realhunt.co/deal/DdJ6Zs_DcnX) | Kainan, Wakayama | €34,960 | · | · | · | 87 | 23 Sep 2026
 [Fully renovated single-storey house near the coast](https://realhunt.co/deal/DcjCuYlkrFY) | Arida, Wakayama | €39,560 | · | · | · | 85 | 23 Sep 2026
 [Single-storey house with a huge lawn on the Seto Inland Sea](https://realhunt.co/deal/DdWPFmBkdhr) | Mitoyo, Kagawa | €43,240 | · | · | · | 86 | 23 Sep 2026
@@ -125,7 +125,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Where: Wakayama (5), Gifu (3), Hyogo (2), Kanagawa (2), Kyoto (2), Niigata (2).
 - Lowest median price: Gifu, €11,380 across 3 homes. Highest: Wakayama, €34,960 across 5.
 - Extras named in the listings: 7 with a garden, 9 with a terrace, 8 with a garage, 1 with a pool, 1 with a fireplace, 1 with a sauna.
-- Scores: 75 to 91 out of 98. The best rated: [Furnished log cabin on stilts with a deck in the Hida forest](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929).
+- Scores: 75 to 94 out of 98. The best rated: [Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899).
 - Newest, added 20 November 2026: [Four-bedroom house from 2004 in Misaki on the Miura peninsula, Kanagawa](https://realhunt.co/deal/jp-miura-misaki-four-bed-house-2004-80k). 13 of these homes were added in the last 30 days.
 
 ### What your money buys here
@@ -191,7 +191,7 @@ Asking prices run from €7,400 to €125,400 across 30 homes. The median is €
 
 #### What is the cheapest house for sale in Japan?
 
-Mountain chalet with a wood stove and a loft in the Hida forest in Shokawa, listed at €7,400, 94 m², 2 bedrooms. Its RealHunt score is 91.
+Mountain chalet with a wood stove and a loft in the Hida forest in Shokawa, listed at €7,400, 94 m², 2 bedrooms. Its RealHunt score is 93.
 
 #### Can foreigners buy a house in Japan?
 
@@ -219,9 +219,9 @@ By region [Wakayama 5](https://realhunt.co/homes/japan/wakayama) [Gifu 3](https:
 
 By area [Kanto 4](https://realhunt.co/homes/japan/kanto) [Chubu 9](https://realhunt.co/homes/japan/chubu) [Kansai 11](https://realhunt.co/homes/japan/kansai) [Chugoku 3](https://realhunt.co/homes/japan/chugoku)
 
-By feature [Near a lake 4](https://realhunt.co/cheap-houses/near-a-lake-in-japan) [With a garden 7](https://realhunt.co/cheap-houses/with-garden-in-japan) [Cabins and cottages 6](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [With a terrace 9](https://realhunt.co/cheap-houses/with-a-terrace-in-japan) [Move-in ready 4](https://realhunt.co/cheap-houses/turnkey-in-japan) [Sea view 7](https://realhunt.co/cheap-houses/with-sea-view-in-japan) [With a garage 8](https://realhunt.co/cheap-houses/with-garage-in-japan) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-japan) [Near an airport 10](https://realhunt.co/cheap-houses/near-an-airport-in-japan) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-japan) [Score 90+ 8](https://realhunt.co/cheap-houses/score-90-plus-in-japan) [New this month 13](https://realhunt.co/cheap-houses/new-this-month-in-japan) [Single-storey 7](https://realhunt.co/cheap-houses/single-storey-in-japan) [Quiet location 7](https://realhunt.co/cheap-houses/quiet-location-in-japan) [Over 80 m² 9](https://realhunt.co/cheap-houses/over-80-sqm-in-japan)
+By feature [Near a lake 4](https://realhunt.co/cheap-houses/near-a-lake-in-japan) [With a garden 7](https://realhunt.co/cheap-houses/with-garden-in-japan) [Cabins and cottages 6](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [With a terrace 9](https://realhunt.co/cheap-houses/with-a-terrace-in-japan) [Move-in ready 4](https://realhunt.co/cheap-houses/turnkey-in-japan) [Sea view 7](https://realhunt.co/cheap-houses/with-sea-view-in-japan) [With a garage 8](https://realhunt.co/cheap-houses/with-garage-in-japan) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-japan) [Near an airport 10](https://realhunt.co/cheap-houses/near-an-airport-in-japan) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-japan) [Score 90+ 4](https://realhunt.co/cheap-houses/score-90-plus-in-japan) [New this month 13](https://realhunt.co/cheap-houses/new-this-month-in-japan) [Single-storey 7](https://realhunt.co/cheap-houses/single-storey-in-japan) [Quiet location 7](https://realhunt.co/cheap-houses/quiet-location-in-japan) [Over 80 m² 9](https://realhunt.co/cheap-houses/over-80-sqm-in-japan)
 
-Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-japan) [Most space for the money 15](https://realhunt.co/cheap-houses/most-space-for-the-money-in-japan)
+Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-japan) [Most space for the money 15](https://realhunt.co/cheap-houses/most-space-for-the-money-in-japan) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-japan)
 
 By feature and budget [Houses under €50,000 14](https://realhunt.co/cheap-houses/houses-under-50000-in-japan) [Village houses under €50,000 13](https://realhunt.co/cheap-houses/village-houses-under-50000-in-japan) [Village houses under €30,000 9](https://realhunt.co/cheap-houses/village-houses-under-30000-in-japan) [With a garden under €100,000 6](https://realhunt.co/cheap-houses/with-garden-under-100000-in-japan) [By the sea under €50,000 5](https://realhunt.co/cheap-houses/by-the-sea-under-50000-in-japan)
 

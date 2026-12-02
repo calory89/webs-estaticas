@@ -31,10 +31,10 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 
 - [€39,950 · 171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · score 92 · 171 m² · 3 bed
 - [€95,700 · Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · score 92 · 238 m² · 4 bed
-- [€148,400 · Brick house with a 2019 living-room extension, garden and garage in Ohain, Avesnois](https://realhunt.co/deal/fr-ohain-148k-150454) · Ohain, Nord · score 91 · 106 m² · 3 bed
-- [€137,900 · Renovated old house with stone walls and terracotta floors in the Perche, 3 minutes from Nogent-le-Rotrou](https://realhunt.co/deal/fr-val-au-perche-137k-446720) · Val-au-Perche, Orne · score 91 · 81 m² · 3 bed
-- [€123,000 · Fully renovated 19th-century longère on one level with garage in Lencloître, Vienne](https://realhunt.co/deal/fr-lencloitre-123k-157528) · Lencloître, Vienne · score 91 · 102 m² · 2 bed
-- [€139,000 · Former level-crossing keeper's house renovated in 2023 on 1,824 m² in Bergerac, Dordogne](https://realhunt.co/deal/fr-bergerac-139k-175736) · Bergerac, Dordogne · score 91 · 77 m² · 2 bed
+- [€100,000 · Fully renovated 4-bedroom family house with garden and garages in Magnac-Laval, Limousin](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · score 91 · 158 m² · 4 bed
+- [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
+- [€99,999 · Renovated 4-bedroom house with courtyard and barn in Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · score 91 · 180 m² · 4 bed
+- [€49,980 · Renovated three-level house with an energy rating C in Decazeville, Aveyron](https://realhunt.co/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · score 90 · 116 m² · 3 bed
 
 [All 307 homes in France](https://realhunt.co/homes/france)
 

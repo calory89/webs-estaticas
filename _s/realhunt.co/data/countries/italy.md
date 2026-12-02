@@ -47,19 +47,11 @@ Full guide: https://realhunt.co/guide/italy
 
 ### Four-level village house with sea and mountain views in Sangineto, Calabria
 
-€22,000 · Sangineto, Cosenza, Calabria · 108 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-02
+€22,000 · Sangineto, Cosenza, Calabria · 108 m² · 2 bedrooms · RealHunt score 93 · added 2026-11-02
 
 A 108 m² house over four levels in the old village of Sangineto, on the Riviera dei Cedri in Calabria, with views over the rooftops to the sea and the mountains. Living room with a modern kitchen, a wood-clad bedroom with period tiled floor and balcony, an attic with a second kitchen, two bathrooms and a storage room. Good condition. Asking €22,000.
 
 https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976
-
-### Furnished beachfront studio 50 m from a sandy beach in Calabria
-
-€28,000 · Falerna Marina, Calabria · 40 m² · 1 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 40 m² studio on the 6th floor (with lift) of a seafront building at Falerna Marina, Calabria, 50 m from a long sandy beach with beach clubs. Sea-facing, sleeps up to 4, sold with fridge-freezer and washing machine. About 15 minutes from Lamezia Terme international airport. Asking €28,000.
-
-https://realhunt.co/deal/it-falerna-beachfront-studio-28k-726771
 
 ### Holiday flat with a big sea-view terrace and garden in Calabria
 
@@ -69,22 +61,6 @@ A 47 m² ground-floor flat in the Residence Solemar at Torremezzo di Falconara A
 
 https://realhunt.co/deal/it-falconara-torremezzo-sea-terrace-29k-942544
 
-### Furnished seaside flat a few steps from the beach at Acqualadrone, Messina
-
-€30,000 · Acqualadrone, Messina, Sicily · 40 m² · 1 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 40 m² flat on the first floor of a 1985 building at Acqualadrone, on the northern tip of Sicily near Messina, with the sea right across the road. Living room with kitchenette, a bedroom, a bathroom and a terrace looking over the Tyrrhenian. Sold fully furnished and ready to move in. Asking €30,000.
-
-https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356
-
-### Village house with a sea-view balcony in Pollina, 30 minutes from Cefalù
-
-€30,000 · Pollina, Palermo, Sicily · 50 m² · 1 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 50 m² terraced village house with 2 rooms and 2 bathrooms in Pollina, one of the prettiest hill villages of northern Sicily, in the Madonie park. Balcony and rooftops with a sweeping view down to the sea and the coast towards Cefalù; the nearest beach is about 15 minutes away. Good condition, sold privately. Asking €30,000.
-
-https://realhunt.co/deal/it-pollina-cefalu-sea-view-30k-685163
-
 ### Renovated stone house with a lake-view balcony above Lake Como
 
 €95,000 · San Siro, Lake Como · 60 m² · 2 bedrooms · RealHunt score 91 · added 2026-10-12
@@ -92,22 +68,6 @@ https://realhunt.co/deal/it-pollina-cefalu-sea-view-30k-685163
 A semi-detached stone house in a quiet old village in San Siro, on the western shore of Lake Como near Menaggio, renovated a few years ago and sold fully furnished. Ground floor: living room with a fireplace and a separate kitchen. Upstairs: two bedrooms, one opening onto a small balcony with open views over the lake and the mountains, and a bathroom with a tub. Small private courtyard, public parking a short walk away, south-east facing, gas heating. The price was cut from €130,000 to €95,000 (-27%). The lake is about 5 minutes away; Lugano Airport about 40 minutes and Milan Malpensa about 1 h 10. At about €1,580/m² it is roughly 40% below the San Siro average for houses (€2,690/m², RealAdvisor, Oct 2026).
 
 https://realhunt.co/deal/it-san-siro-95k-057133
-
-### Furnished lake-view house in the old centre of San Siro, Lake Como
-
-€115,000 · San Siro, Lake Como, Lombardy · 85 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-09
-
-An 85 m² restored, habitable semi-detached house in the car-free historic centre of San Siro, on the west shore of Lake Como. Two floors plus a mezzanine: entrance hall, bedroom and shower room downstairs; a bright living room with fireplace and wooden beams and a separate kitchen upstairs; an attic bedroom with two Velux windows. Lake views from the living floor and the mezzanine. Sold fully furnished, with a separate cellar. Asking €115,000, about €1,353/m².
-
-https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633
-
-### Renovated Lake Como flat with a lake-view balcony, 100 m from the shore
-
-€195,000 · Gravedona ed Uniti, Lake Como, Lombardy · 80 m² · 1 bedrooms · RealHunt score 91 · added 2026-10-30
-
-An 80 m² top-floor flat in an old palazzo in Gravedona, 100 m from the Lake Como promenade. Fully renovated in 2022 (wiring, roof, boiler) and sold with made-to-measure furniture: open kitchen with island, living room with a balcony looking over the rooftops to the lake and the mountains, one large bedroom that sleeps up to 5, shower room. Asking €195,000, about €2,438/m².
-
-https://realhunt.co/deal/it-lake-como-gravedona-lake-view-195k
 
 ### Stone house in a hill town 55 min from Rome
 
@@ -140,6 +100,14 @@ https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k
 1 bedroom · 1 bathroom · 25 min to the beach · 37 min to Brindisi Airport.
 
 https://realhunt.co/deal/Dc1cyxRDM9Y
+
+### Furnished seaside flat a few steps from the beach at Acqualadrone, Messina
+
+€30,000 · Acqualadrone, Messina, Sicily · 40 m² · 1 bedrooms · RealHunt score 88 · added 2026-11-02
+
+A 40 m² flat on the first floor of a 1985 building at Acqualadrone, on the northern tip of Sicily near Messina, with the sea right across the road. Living room with kitchenette, a bedroom, a bathroom and a terrace looking over the Tyrrhenian. Sold fully furnished and ready to move in. Asking €30,000.
+
+https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356
 
 ### Sea-view house five minutes from the beach
 
@@ -213,6 +181,22 @@ The villa has a panoramic terrace, an attic for storage, 8 rooms, 3 bedrooms and
 
 https://realhunt.co/deal/it-civitaquana-modern-villa-panoramic-views-garden-155k
 
+### Furnished beachfront studio 50 m from a sandy beach in Calabria
+
+€28,000 · Falerna Marina, Calabria · 40 m² · 1 bedrooms · RealHunt score 86 · added 2026-11-02
+
+A 40 m² studio on the 6th floor (with lift) of a seafront building at Falerna Marina, Calabria, 50 m from a long sandy beach with beach clubs. Sea-facing, sleeps up to 4, sold with fridge-freezer and washing machine. About 15 minutes from Lamezia Terme international airport. Asking €28,000.
+
+https://realhunt.co/deal/it-falerna-beachfront-studio-28k-726771
+
+### Village house with a sea-view balcony in Pollina, 30 minutes from Cefalù
+
+€30,000 · Pollina, Palermo, Sicily · 50 m² · 1 bedrooms · RealHunt score 86 · added 2026-11-02
+
+A 50 m² terraced village house with 2 rooms and 2 bathrooms in Pollina, one of the prettiest hill villages of northern Sicily, in the Madonie park. Balcony and rooftops with a sweeping view down to the sea and the coast towards Cefalù; the nearest beach is about 15 minutes away. Good condition, sold privately. Asking €30,000.
+
+https://realhunt.co/deal/it-pollina-cefalu-sea-view-30k-685163
+
 ### 2-bed house 10 minutes from the lake
 
 €45,000 · Lombardy, Italy · 82 m² · 2 bedrooms · RealHunt score 86 · added 2026-09-23
@@ -276,6 +260,14 @@ https://realhunt.co/deal/DdOGB56ABXI
 Completely renovated and furnished, with all-new systems and finishes, ready to live in immediately. The house has 82 m2 of living space, one bedroom, one bathroom and bright, well-distributed rooms, with wood heating and a fireplace. It sits on about 1,500 m2 of land with a garden, vegetable garden, barbecue area and terrace, plus a jacuzzi. The quiet, green setting is 8 minutes from the sea, with a cellar included. Asking €89,000, about €1,085/m².
 
 https://realhunt.co/deal/it-carpasio-renovated-detached-house-large-garden-89k
+
+### Furnished lake-view house in the old centre of San Siro, Lake Como
+
+€115,000 · San Siro, Lake Como, Lombardy · 85 m² · 2 bedrooms · RealHunt score 85 · added 2026-11-09
+
+An 85 m² restored, habitable semi-detached house in the car-free historic centre of San Siro, on the west shore of Lake Como. Two floors plus a mezzanine: entrance hall, bedroom and shower room downstairs; a bright living room with fireplace and wooden beams and a separate kitchen upstairs; an attic bedroom with two Velux windows. Lake views from the living floor and the mezzanine. Sold fully furnished, with a separate cellar. Asking €115,000, about €1,353/m².
+
+https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633
 
 ### Three-level stone house with lake views and fireplace in Vicalvi, Frosinone, Lazio
 
@@ -492,6 +484,14 @@ https://realhunt.co/deal/it-piedmont-acqui-terme-vaulted-period-flat-140k
 A 127 m² terraced house free on three sides in the centre of Cutigliano, a few kilometres from the ski slopes of Doganaccia and Abetone: a large beamed living room with a fireplace and parquet, a kitchen with a wood-fired grill, a utility room, three bedrooms and a bathroom, plus a partly usable attic. In very good condition, with efficient systems, and sold furnished. Price negotiable. Asking €159,000, about €1,252/m².
 
 https://realhunt.co/deal/it-tuscany-cutigliano-ski-house-159k
+
+### Renovated Lake Como flat with a lake-view balcony, 100 m from the shore
+
+€195,000 · Gravedona ed Uniti, Lake Como, Lombardy · 80 m² · 1 bedrooms · RealHunt score 82 · added 2026-10-30
+
+An 80 m² top-floor flat in an old palazzo in Gravedona, 100 m from the Lake Como promenade. Fully renovated in 2022 (wiring, roof, boiler) and sold with made-to-measure furniture: open kitchen with island, living room with a balcony looking over the rooftops to the lake and the mountains, one large bedroom that sleeps up to 5, shower room. Asking €195,000, about €2,438/m².
+
+https://realhunt.co/deal/it-lake-como-gravedona-lake-view-195k
 
 ### Move-in-ready 3-bedroom apartment with garden and panoramic views in Cascio, Tuscany
 

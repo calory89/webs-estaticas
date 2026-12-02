@@ -29,12 +29,12 @@ Impuesto sobre los ingresos por alquiler: El alquiler pagado a un no residente t
 
 ### Mejores casas en Japón
 
-- [11.380 € · Cabaña de troncos amueblada sobre pilotes con terraza en el bosque de Hida](https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929) · Shokawa, Takayama, Gifu · nota 91 · 53 m² · 1 dorm.
-- [7.400 € · Chalet de montaña con estufa de leña y altillo en el bosque de Hida](https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056) · Shokawa, Takayama, Gifu · nota 91 · 94 m² · 2 dorm.
+- [15.930 € · Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano](https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899) · Misasa, Saku, Nagano · nota 94 · 106 m² · 3 dorm.
+- [7.400 € · Chalet de montaña con estufa de leña y altillo en el bosque de Hida](https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056) · Shokawa, Takayama, Gifu · nota 93 · 94 m² · 2 dorm.
 - [10.240 € · Cabaña de montaña con agua de aguas termales en el grifo, una gran plataforma y vistas lejanas al mar en Izu](https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694) · Amagi Kogen, Ito, Shizuoka · nota 91 · 66 m² · 2 dorm.
-- [19.910 € · Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama](https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · nota 91 · 70 m² · 2 dorm.
-- [22.750 € · Cabaña forestal revestida de cedro renovada en 2023, con una plataforma y una gran habitación de altillo](https://realhunt.co/es/deal/jp-agano-forest-cabin-23k-775004) · Shinkoji Village, Agano, Niigata · nota 91 · 75 m² · 3 dorm.
-- [15.930 € · Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano](https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899) · Misasa, Saku, Nagano · nota 91 · 106 m² · 3 dorm.
+- [22.750 € · Cabaña forestal revestida de cedro renovada en 2023, con una plataforma y una gran habitación de altillo](https://realhunt.co/es/deal/jp-agano-forest-cabin-23k-775004) · Shinkoji Village, Agano, Niigata · nota 90 · 75 m² · 3 dorm.
+- [19.910 € · Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama](https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · nota 89 · 70 m² · 2 dorm.
+- [18.770 € · Casa de 3 dormitorios completamente renovada en Gifu con cocina nueva de fábrica](https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953) · Akutami, Gifu · nota 89 · 69 m² · 3 dorm.
 
 [Las 30 casas en Japón](https://realhunt.co/es/homes/japan)
 

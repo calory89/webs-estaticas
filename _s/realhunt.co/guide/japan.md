@@ -29,12 +29,12 @@ Tax on rental income: Rent paid to a non-resident is subject to 20.42% withholdi
 
 ### Best homes in Japan
 
-- [€11,380 · Furnished log cabin on stilts with a deck in the Hida forest](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929) · Shokawa, Takayama, Gifu · score 91 · 53 m² · 1 bed
-- [€7,400 · Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056) · Shokawa, Takayama, Gifu · score 91 · 94 m² · 2 bed
+- [€15,930 · Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899) · Misasa, Saku, Nagano · score 94 · 106 m² · 3 bed
+- [€7,400 · Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056) · Shokawa, Takayama, Gifu · score 93 · 94 m² · 2 bed
 - [€10,240 · Mountain cabin with hot-spring water on tap, a big deck and a far sea view in Izu](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694) · Amagi Kogen, Ito, Shizuoka · score 91 · 66 m² · 2 bed
-- [€19,910 · Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · score 91 · 70 m² · 2 bed
-- [€22,750 · Cedar-lined forest cabin renovated in 2023, with a deck and a big loft room](https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004) · Shinkoji Village, Agano, Niigata · score 91 · 75 m² · 3 bed
-- [€15,930 · Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899) · Misasa, Saku, Nagano · score 91 · 106 m² · 3 bed
+- [€22,750 · Cedar-lined forest cabin renovated in 2023, with a deck and a big loft room](https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004) · Shinkoji Village, Agano, Niigata · score 90 · 75 m² · 3 bed
+- [€19,910 · Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · score 89 · 70 m² · 2 bed
+- [€18,770 · Fully renovated 3-bedroom house in Gifu with a brand-new kitchen](https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953) · Akutami, Gifu · score 89 · 69 m² · 3 bed
 
 [All 30 homes in Japan](https://realhunt.co/homes/japan)
 

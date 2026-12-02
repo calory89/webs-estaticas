@@ -48,6 +48,14 @@ Guía completa: https://realhunt.co/es/guide/spain
 
 ## Las 172 casas, de mejor a peor nota
 
+### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
+
+69.000 € · Líjar, Almería · 237 m² · 4 dormitorios · nota RealHunt 95 · añadida el 2026-11-14
+
+Casa de pueblo amplia, en excelente estado y lista para entrar a vivir. Cuatro dormitorios, un baño, varias zonas de estar y varias terrazas con vistas al pueblo y a la sierra. Líjar tiene un pequeño supermercado, médico, bares y restaurantes; Albox queda a 20 o 25 minutos en coche. Precio 69.000 €, unos 291 €/m².
+
+https://realhunt.co/es/deal/es-lijar-69k-658718
+
 ### Casa de pueblo con terraza panorámica al mar y a la montaña en Rossell, Castellón
 
 55.000 € · Rossell, Baix Maestrat (Castellón) · 120 m² · 5 dormitorios · nota RealHunt 94 · añadida el 2026-10-14
@@ -63,6 +71,14 @@ https://realhunt.co/es/deal/es-rossell-55k-187471380
 59.000 € por 147 m² y 5 dormitorios en Sorvilán (Granada), unos 401 €/m². A unos 8 km de la costa (en línea recta). Con terraza y vistas a la montaña. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-sorvilan-59k-76765
+
+### Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel
+
+63.000 € · Torre los Negros, Teruel · 256 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-11-14
+
+Casa luminosa y lista para entrar a vivir en Torre los Negros. El patio de entrada conserva el suelo de piedra de estilo aragonés; en planta calle hay un amplio salón comedor, cocina, cuarto de lavadora y baño completo. En la primera, dos dormitorios dobles con alcoba, y arriba dos estancias abuhardilladas con vigas antiguas. Espacio exterior para barbacoas y una zona cubierta. Precio 63.000 €, unos 246 €/m².
+
+https://realhunt.co/es/deal/es-torre-los-negros-63k-028057
 
 ### Casa de 3 dormitorios con terraza en Nacimiento
 
@@ -96,14 +112,6 @@ Casa de pueblo con encanto de 1900, totalmente reformada con tejado nuevo y resp
 
 https://realhunt.co/es/deal/es-murtas-49k-185398398
 
-### Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel
-
-63.000 € · Torre los Negros, Teruel · 256 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa luminosa y lista para entrar a vivir en Torre los Negros. El patio de entrada conserva el suelo de piedra de estilo aragonés; en planta calle hay un amplio salón comedor, cocina, cuarto de lavadora y baño completo. En la primera, dos dormitorios dobles con alcoba, y arriba dos estancias abuhardilladas con vigas antiguas. Espacio exterior para barbacoas y una zona cubierta. Precio 63.000 €, unos 246 €/m².
-
-https://realhunt.co/es/deal/es-torre-los-negros-63k-028057
-
 ### Piso soleado de tres dormitorios con vistas al mar y a la montaña en Cariño
 
 65.000 € · Cariño (A Coruña) · 92 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-10-14
@@ -111,14 +119,6 @@ https://realhunt.co/es/deal/es-torre-los-negros-63k-028057
 Piso amueblado y amplio de 92 m² en pleno centro de Cariño, a unos 180 m de la playa y el paseo: pasillo con armario empotrado, cocina grande, salón-comedor con chimenea y balcón con vistas al mar y a la montaña, tres dormitorios y dos baños con ducha. Todas las estancias son exteriores. Ventanas nuevas de PVC con doble acristalamiento, puertas de madera y suelos cerámicos. Tercera planta sin ascensor; todos los servicios a pie y en llano. Precio 65.000 €, unos 707 €/m².
 
 https://realhunt.co/es/deal/es-carino-65k-186545953
-
-### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
-
-69.000 € · Líjar, Almería · 237 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa de pueblo amplia, en excelente estado y lista para entrar a vivir. Cuatro dormitorios, un baño, varias zonas de estar y varias terrazas con vistas al pueblo y a la sierra. Líjar tiene un pequeño supermercado, médico, bares y restaurantes; Albox queda a 20 o 25 minutos en coche. Precio 69.000 €, unos 291 €/m².
-
-https://realhunt.co/es/deal/es-lijar-69k-658718
 
 ### Casa blanca de pueblo con azotea frente a la Sierra de Baza
 
@@ -128,14 +128,6 @@ Una azotea soleada mira al valle verde hacia la Sierra de Baza. Esta casa de dos
 
 https://realhunt.co/es/deal/caniles-rooftop-mountains-75000
 
-### Casa de pueblo renovada en 2024 con azotea y vistas a la sierra en Vélez-Blanco
-
-89.000 € · Vélez-Blanco, Almería · 150 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa de pueblo en Vélez-Blanco renovada en 2024 y lista para entrar a vivir, con acceso en coche casi hasta la puerta. Cuatro dormitorios dobles, uno en planta baja, cocina independiente, salón, baño y aseo. El tejado es totalmente nuevo y la azotea mira a la Sierra de la Muela. Precio 89.000 €, unos 593 €/m².
-
-https://realhunt.co/es/deal/es-velez-blanco-89k-797484
-
 ### Casa pareada de 2 dormitorios con terraza en L'Orxa / Lorcha
 
 90.000 € · L'Orxa / Lorcha, Alicante, Spain · 177 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-10-01
@@ -143,14 +135,6 @@ https://realhunt.co/es/deal/es-velez-blanco-89k-797484
 90.000 € por 177 m² y 2 dormitorios en L'Orxa / Lorcha (Alicante), unos 508 €/m². A unos 22 km de la costa (en línea recta). Con terraza, patio y garaje. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-l-orxa-lorcha-90k-79857
-
-### Casa de montaña reformada de dos dormitorios con terraza bajo parra en Tocón de Quéntar, Granada
-
-105.000 € · Tocón de Quéntar, Granada · 72 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa acogedora y reformada en Tocón de Quéntar, en la sierra al este de Granada. 72 m² construidos con dos dormitorios dobles, baño completo y salón con cocina integrada en torno a una chimenea central. La terraza privada tiene vistas despejadas a la montaña. Precio 105.000 €, unos 1.458 €/m².
-
-https://realhunt.co/es/deal/es-tocon-de-quentar-105k-063140
 
 ### Adosado reformado integralmente de tres dormitorios con garaje para dos coches en Colomera
 
@@ -160,14 +144,6 @@ Adosado de 228 m² en el Barrio Alto de Colomera, reformado de arriba abajo con 
 
 https://realhunt.co/es/deal/es-colomera-renovated-119k-190020127
 
-### Casa baja reformada hace cuatro años con piscina en un patio de 120 m² en Madrigueras, Albacete
-
-139.000 € · Madrigueras, Albacete · 180 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa baja en Madrigueras, a 20 minutos de Albacete, reformada hace unos cuatro años. El patio de 120 m² está totalmente acondicionado con piscina, depuradora casi nueva, barbacoa, pérgola de madera y comedor exterior. Dentro, cocina amueblada y equipada con salón, dos dormitorios y un baño. Precio 139.000 €, unos 772 €/m².
-
-https://realhunt.co/es/deal/es-madrigueras-139k-939136
-
 ### Casa alpujarreña reformada de cuatro dormitorios con porche soleado y vistas al mar y a la montaña en Nechite
 
 145.000 € · Nechite, Alpujarra, Granada · 210 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
@@ -176,30 +152,6 @@ Casa totalmente reformada en Nechite, un pueblo de la Alpujarra en el entorno de
 
 https://realhunt.co/es/deal/es-nechite-145k-256936
 
-### Casa de pueblo con terraza llena de plantas frente al castillo de Castalla, con garaje
-
-150.000 € · Castalla, Alicante · 165 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa de 165 m² en dos plantas en Castalla. Tres dormitorios, dos baños, cocina, comedor y dos salones. Tiene garaje privado y espacio de almacenaje, y la terraza de la planta alta tiene vistas despejadas al castillo de Castalla. Precio 150.000 €, unos 909 €/m².
-
-https://realhunt.co/es/deal/es-castalla-150k-388079
-
-### Casa reformada de dos plantas con terraza en Piles, un pueblo valenciano tranquilo junto al mar
-
-159.900 € · Piles, Valencia · 109 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-14
-
-Casa reformada en el centro de Piles, lista para entrar a vivir. La planta baja es un espacio abierto con salón y cocina roja moderna. Dos dormitorios y dos baños en dos plantas, con varios espacios exteriores, entre ellos una terraza. Un pueblo tranquilo con todos los servicios, cerca del mar. Precio 159.900 €, unos 1.467 €/m².
-
-https://realhunt.co/es/deal/es-piles-159k-831466
-
-### Ático en Puerto Naos con una terraza solar más grande que el apartamento
-
-178.000 € · Puerto Naos, Los Llanos de Aridane, La Palma · 29 m² · 1 dormitorios · nota RealHunt 91 · añadida el 2026-11-05
-
-Un apartamento moderno en la planta superior de 29 m² (27 m² útiles) en Puerto Naos, en la costa oeste soleada de La Palma (Islas Canarias), con una terraza solar privada de aproximadamente 29 m² con vistas sobre los tejados al Atlántico. Salón con cocina integrada, un dormitorio con armarios empotrados y un baño, todos abiertos a la terraza con tumbonas y mesa de comedor. En buen estado y amueblado; el paseo marítimo, la playa, restaurantes y tiendas están a poca distancia a pie y el aeropuerto de La Palma está a aproximadamente 45 minutos en coche. Tercera planta, sin ascensor. Precio de salida €178.000; el comprador paga una comisión de agencia del 3% más el 7% de IGIC.
-
-https://realhunt.co/es/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889
-
 ### Piso luminoso en última planta con balcón y vistas al mar en Corme Porto, Costa da Morte
 
 68.500 € · Corme Porto, Ponteceso (A Coruña) · 80 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-10-14
@@ -207,6 +159,14 @@ https://realhunt.co/es/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-66088
 Piso de tres dormitorios bien conservado en el centro de Corme, uno de los pueblos marineros más bonitos de la Costa da Morte: cocina independiente, despensa, zona de lavado, salón con salida a un balcón amplio con vistas al mar y baño reformado. Cuarta y última planta sin vecinos encima, muy tranquilo. El edificio de los años 80 tiene fachada y zonas comunes renovadas. Tiendas, farmacia y cafeterías a pie de calle y el paseo marítimo a pocos metros. Se vende amueblado. Precio 68.500 €, unos 856 €/m².
 
 https://realhunt.co/es/deal/es-ponteceso-corme-68k-189908571
+
+### Casa de pueblo renovada en 2024 con azotea y vistas a la sierra en Vélez-Blanco
+
+89.000 € · Vélez-Blanco, Almería · 150 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-11-14
+
+Casa de pueblo en Vélez-Blanco renovada en 2024 y lista para entrar a vivir, con acceso en coche casi hasta la puerta. Cuatro dormitorios dobles, uno en planta baja, cocina independiente, salón, baño y aseo. El tejado es totalmente nuevo y la azotea mira a la Sierra de la Muela. Precio 89.000 €, unos 593 €/m².
+
+https://realhunt.co/es/deal/es-velez-blanco-89k-797484
 
 ### Casa de 5 dormitorios con vistas a la montaña en Parres
 
@@ -336,6 +296,14 @@ Esta casa de campo reformada está en buen estado. Ofrece 232 m2 con 5 dormitori
 
 https://realhunt.co/es/deal/es-oria-renovated-country-house-roof-terrace-130k
 
+### Casa baja reformada hace cuatro años con piscina en un patio de 120 m² en Madrigueras, Albacete
+
+139.000 € · Madrigueras, Albacete · 180 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-14
+
+Casa baja en Madrigueras, a 20 minutos de Albacete, reformada hace unos cuatro años. El patio de 120 m² está totalmente acondicionado con piscina, depuradora casi nueva, barbacoa, pérgola de madera y comedor exterior. Dentro, cocina amueblada y equipada con salón, dos dormitorios y un baño. Precio 139.000 €, unos 772 €/m².
+
+https://realhunt.co/es/deal/es-madrigueras-139k-939136
+
 ### Casona reformada integralmente en 2025 con acabados premium en Jijona
 
 149.000 € · Jijona / Xixona, Alicante (about 25 min from Alicante) · 232 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-10-14
@@ -351,6 +319,14 @@ https://realhunt.co/es/deal/es-jijona-renovated-149k-189102956
 Casa de pueblo amplia de 180 m² en pleno centro de Hondón de los Frailes, a un paso de comercios, bares y servicios, en excelente estado para entrar a vivir: salón moderno con chimenea de leña, cocina equipada con zona de comedor, cinco dormitorios y dos baños. Calefacción central, aire acondicionado, placas solares y una azotea / solárium privada con vistas al pueblo y a la sierra, más un patio de unos 60 m². Ideal para una familia grande o para combinar uso propio con alquiler vacacional. Elche queda a unos 25 minutos en coche. Precio 149.950 €, unos 833 €/m².
 
 https://realhunt.co/es/deal/es-hondon-frailes-5bed-150k-188921317
+
+### Casa de pueblo con terraza llena de plantas frente al castillo de Castalla, con garaje
+
+150.000 € · Castalla, Alicante · 165 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-14
+
+Casa de 165 m² en dos plantas en Castalla. Tres dormitorios, dos baños, cocina, comedor y dos salones. Tiene garaje privado y espacio de almacenaje, y la terraza de la planta alta tiene vistas despejadas al castillo de Castalla. Precio 150.000 €, unos 909 €/m².
+
+https://realhunt.co/es/deal/es-castalla-150k-388079
 
 ### Casa de 2 dormitorios con terraza en Montefrío
 
@@ -624,6 +600,14 @@ Amplia casa de pueblo en Zurgena con 335 m² habitables repartidos en varias pla
 
 https://realhunt.co/es/deal/es-zurgena-spacious-village-house-garage-fireplace-139k
 
+### Casa reformada de dos plantas con terraza en Piles, un pueblo valenciano tranquilo junto al mar
+
+159.900 € · Piles, Valencia · 109 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-14
+
+Casa reformada en el centro de Piles, lista para entrar a vivir. La planta baja es un espacio abierto con salón y cocina roja moderna. Dos dormitorios y dos baños en dos plantas, con varios espacios exteriores, entre ellos una terraza. Un pueblo tranquilo con todos los servicios, cerca del mar. Precio 159.900 €, unos 1.467 €/m².
+
+https://realhunt.co/es/deal/es-piles-159k-831466
+
 ### Casa con anexo y piscina en parcela vallada en Albox, Almería
 
 174.995 € · Albox, Almería · 189 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-27
@@ -751,6 +735,14 @@ https://realhunt.co/es/deal/es-orce-cave-house-views-patio-99k
 99.900 € por 64 m² y 2 dormitorios en Murcia (Murcia), unos 1.561 €/m². A unos 20 km de la costa (en línea recta). Con jardín, terraza y garaje. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-murcia-99k-61734
+
+### Casa de montaña reformada de dos dormitorios con terraza bajo parra en Tocón de Quéntar, Granada
+
+105.000 € · Tocón de Quéntar, Granada · 72 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-14
+
+Casa acogedora y reformada en Tocón de Quéntar, en la sierra al este de Granada. 72 m² construidos con dos dormitorios dobles, baño completo y salón con cocina integrada en torno a una chimenea central. La terraza privada tiene vistas despejadas a la montaña. Precio 105.000 €, unos 1.458 €/m².
+
+https://realhunt.co/es/deal/es-tocon-de-quentar-105k-063140
 
 ### Casa renovada de 3 dormitorios con vistas al campo y terreno en Pinoso, Alicante
 
@@ -1247,6 +1239,14 @@ https://realhunt.co/es/deal/es-robledondo-169k-614624
 Un dúplex de esquina construido en 2009 en Alcalá de la Selva, una aldea de montaña en Teruel a unos 10 minutos de las pistas de esquí de Valdelinares y a una hora de Valencia. Tiene 112 m² construidos, 95 m² útiles, con dos dormitorios con armarios empotrados, un cuarto de baño con bañera, un aseo de visitas, una cocina equipada y una sala de estar con inserto de chimenea. La terraza orientada al este tiene amplias vistas de las colinas cubiertas de pinos. Se incluyen un ascensor, una plaza de aparcamiento cubierta y un trastero. Las fotos muestran un interior moderno y bien cuidado, listo para entrar a vivir. Las cuotas de comunidad no se indican en el anuncio.
 
 https://realhunt.co/es/deal/es-teruel-alcala-de-la-selva-duplex-mountain-terrace-177k
+
+### Ático en Puerto Naos con una terraza solar más grande que el apartamento
+
+178.000 € · Puerto Naos, Los Llanos de Aridane, La Palma · 29 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-11-05
+
+Un apartamento moderno en la planta superior de 29 m² (27 m² útiles) en Puerto Naos, en la costa oeste soleada de La Palma (Islas Canarias), con una terraza solar privada de aproximadamente 29 m² con vistas sobre los tejados al Atlántico. Salón con cocina integrada, un dormitorio con armarios empotrados y un baño, todos abiertos a la terraza con tumbonas y mesa de comedor. En buen estado y amueblado; el paseo marítimo, la playa, restaurantes y tiendas están a poca distancia a pie y el aeropuerto de La Palma está a aproximadamente 45 minutos en coche. Tercera planta, sin ascensor. Precio de salida €178.000; el comprador paga una comisión de agencia del 3% más el 7% de IGIC.
+
+https://realhunt.co/es/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889
 
 ### Casa adosada con terrazas y jardín en Elche, Costa Blanca, Alicante
 

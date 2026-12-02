@@ -130,9 +130,9 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Setting: 16 by the sea, 185 in villages, 56 in towns.
 - Where: North Jutland (80), West Jutland (61), Copenhagen (50), East Jutland (19), South Jutland (19), Funen (15).
 - Lowest median price: Falster, €83,800 across 3 homes. Highest: Copenhagen, €788,766 across 50.
-- Extras named in the listings: 122 with a garden, 80 with a terrace, 91 with a garage, 2 with a pool, 11 with a fireplace, 2 with a sauna.
-- Scores: 70 to 98 out of 98. The best rated: [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd).
-- Newest, added 2 December 2026: [Top-floor 107 m² apartment with exposed beams and high ceilings, Valby, Copenhagen](https://realhunt.co/deal/dk-copenhagen-valby-roskildevej-148b-4850k). 232 of these homes were added in the last 30 days.
+- Extras named in the listings: 140 with a garden, 107 with a terrace, 97 with a garage, 2 with a pool, 11 with a fireplace, 2 with a sauna.
+- Scores: 76 to 98 out of 98. The best rated: [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd).
+- Newest, added 2 December 2026: [267 m² apartment with roof terrace on a cobbled street, Østerbro, Copenhagen](https://realhunt.co/deal/dk-copenhagen-osterbro-willemoesgade-54-20500k). 232 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
@@ -192,7 +192,7 @@ General information, not tax or legal advice. Figures checked in 2026.
 - 3 of 277 are close to a motorway, a railway or an airport (high on our noise check).
 - 2 of 277 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
 - 1 of 277 shows an approximate map position: the listing names the town, not the street.
-- As a group these homes score lowest on price (51/100 on average) and highest on buying costs (92/100).
+- As a group these homes score lowest on price (44/100 on average) and highest on buying costs (92/100).
 
 ### Questions buyers ask
 
@@ -228,7 +228,7 @@ By region [North Jutland 80](https://realhunt.co/homes/denmark/north-jutland) [W
 
 By area [Jutland 188](https://realhunt.co/homes/denmark/jutland) [Lolland and Falster 4](https://realhunt.co/homes/denmark/lolland-falster)
 
-By feature [With a garden 128](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 100](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 95](https://realhunt.co/cheap-houses/turnkey-in-denmark) [With land 42](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 11](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 91](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 24](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 112](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 29](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 94](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this month 232](https://realhunt.co/cheap-houses/new-this-month-in-denmark) [Single-storey 24](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 30](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 31](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Fibre internet 4](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 186](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark)
+By feature [With a garden 140](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 107](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 95](https://realhunt.co/cheap-houses/turnkey-in-denmark) [With land 42](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 11](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 97](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 24](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 112](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 29](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 94](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this month 232](https://realhunt.co/cheap-houses/new-this-month-in-denmark) [Single-storey 24](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 30](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 31](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Fibre internet 4](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 186](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-denmark) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-denmark) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-denmark)
 

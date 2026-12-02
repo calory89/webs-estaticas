@@ -13,8 +13,8 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 | País | Casas en el tramo | Superficie mediana | Mediana €/m² | Dormitorios (mediana) | Casa con mejor nota |
 | --- | --- | --- | --- | --- | --- |
-| Italia | 32 | 51 m² | 565 € | 1 | [Apartamento vacacional con una gran terraza con vistas al mar y jardín en Calabria](https://realhunt.co/es/deal/it-falconara-torremezzo-sea-terrace-29k-942544), 29.000 €, nota 91 |
-| Japón | 16 | 70 m² | 272 € | 2 | [Cabaña de troncos amueblada sobre pilotes con terraza en el bosque de Hida](https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929), 11.380 €, nota 91 |
+| Italia | 32 | 51 m² | 565 € | 1 | [Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976), 22.000 €, nota 93 |
+| Japón | 16 | 70 m² | 272 € | 2 | [Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano](https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899), 15.930 €, nota 94 |
 | Alemania | 7 | 41 m² | 976 € | 2 | [Ático soleado con balcón por 40.000 € en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-40k-931045), 40.000 €, nota 87 |
 | Francia | 5 | 120 m² | 431 € | 3 | [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775), 39.950 €, nota 92 |
 | Finlandia | 4 | 120 m² | 516 € | 3 | [Amplia casa independiente de 4 dormitorios con parcela, sauna y garaje en Aavasaksa, Laponia](https://realhunt.co/es/deal/fi-aavasaksa-detached-house-sauna-garage-49k), 49.000 €, nota 92 |
@@ -33,7 +33,7 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | --- | --- | --- | --- | --- | --- |
 | Dinamarca | 113 | 132 m² | 623 € | 3 | [Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd), 79.800 €, nota 98 |
 | Francia | 88 | 84 m² | 988 € | 2 | [Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), 95.700 €, nota 92 |
-| España | 75 | 81 m² | 981 € | 2 | [Casa de pueblo con terraza panorámica al mar y a la montaña en Rossell, Castellón](https://realhunt.co/es/deal/es-rossell-55k-187471380), 55.000 €, nota 94 |
+| España | 75 | 81 m² | 981 € | 2 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718), 69.000 €, nota 95 |
 | Suecia | 34 | 108 m² | 800 € | 3 | [Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989), 62.300 €, nota 93 |
 | Polonia | 31 | 62 m² | 1.139 € | 3 | [Piso de 127 m² con cuatro estancias, logia y despensa en Bytom](https://realhunt.co/es/deal/pl-bytom-57k-186977), 57.120 €, nota 96 |
 | Italia | 26 | 97 m² | 842 € | 2 | [Casa de piedra reformada con balcón con vistas al lago de Como](https://realhunt.co/es/deal/it-san-siro-95k-057133), 95.000 €, nota 91 |
@@ -45,7 +45,7 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Bulgaria | 9 | 99 m² | 707 € | 2 | [Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89698), 66.000 €, nota 94 |
 | Suiza | 8 | 34 m² | 2.372 € | 1 | [Casita de vacaciones con jardín de invierno junto a un lago de baño en Salgesch](https://realhunt.co/es/deal/ch-salgesch-49k-76547), 52.800 €, nota 85 |
 | México | 7 | 65 m² | 1.108 € | 2 | [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), 50.575 €, nota 93 |
-| Portugal | 6 | 84 m² | 1.190 € | 2 | [Casa alentejana de una planta rehabilitada con techos de caña cerca de Mértola](https://realhunt.co/es/deal/pt-mertola-68k-313027), 68.500 €, nota 91 |
+| Portugal | 6 | 84 m² | 1.190 € | 2 | [Casa de 2 dormitorios lista para entrar a vivir con chimenea y terreno en Aldeias, Guarda](https://realhunt.co/es/deal/pt-aldeias-move-in-ready-house-fireplace-92k), 92.500 €, nota 88 |
 | Rumanía | 4 | 165 m² | 539 € | 3 | [Casa de 3 dormitorios bien mantenida con jardín y bodega en Mașloc, Timiș](https://realhunt.co/es/deal/ro-masloc-family-house-garden-cellar-95k), 95.000 €, nota 94 |
 | Reino Unido | 3 | 90 m² | 1.061 € | 2 | [Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k), 95.509 €, nota 86 |
 | Tailandia | 3 | 140 m² | 469 € | 3 | [Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamiento en Saraphi, Chiang Mai](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k), 65.664 €, nota 94 |
@@ -58,11 +58,11 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 | País | Casas en el tramo | Superficie mediana | Mediana €/m² | Dormitorios (mediana) | Casa con mejor nota |
 | --- | --- | --- | --- | --- | --- |
-| Francia | 212 | 124 m² | 1.078 € | 3 | [Casa de ladrillo con ampliación del salón de 2019, jardín y garaje en Ohain, Avesnois](https://realhunt.co/es/deal/fr-ohain-148k-150454), 148.400 €, nota 91 |
+| Francia | 212 | 124 m² | 1.078 € | 3 | [Casa de 1900 totalmente renovada de 250 m² con cinco dormitorios en La Courtine, Creuse](https://realhunt.co/es/deal/fr-la-courtine-149k-115059), 149.000 €, nota 89 |
 | Dinamarca | 112 | 152 m² | 800 € | 4 | [Casa de 6 dormitorios bien conservada con jardín y garaje en Roslev, Jutlandia Occidental](https://realhunt.co/es/deal/dk-roslev-brick-house-garden-114k), 113.900 €, nota 93 |
-| España | 84 | 115 m² | 1.333 € | 3 | [Casa de pueblo con terraza llena de plantas frente al castillo de Castalla, con garaje](https://realhunt.co/es/deal/es-castalla-150k-388079), 150.000 €, nota 91 |
+| España | 84 | 115 m² | 1.333 € | 3 | [Casa alpujarreña reformada de cuatro dormitorios con porche soleado y vistas al mar y a la montaña en Nechite](https://realhunt.co/es/deal/es-nechite-145k-256936), 145.000 €, nota 91 |
 | Grecia | 50 | 93 m² | 1.529 € | 2 | [Casa de pueblo de tres dormitorios con terraza de parra y vistas al mar en Mesenia](https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k), 109.000 €, nota 93 |
-| Italia | 47 | 110 m² | 1.345 € | 2 | [Casa amueblada con vistas al lago en el casco antiguo de San Siro, lago de Como](https://realhunt.co/es/deal/it-san-siro-como-lake-view-115k-805633), 115.000 €, nota 91 |
+| Italia | 47 | 110 m² | 1.345 € | 2 | [Casa de campo de 6 dormitorios en buen estado con jardín, terraza y chimenea en Piteglio, Toscana](https://realhunt.co/es/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k), 105.000 €, nota 89 |
 | Portugal | 30 | 120 m² | 1.286 € | 3 | [Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k), 112.500 €, nota 93 |
 | Estados Unidos | 16 | 117 m² | 1.362 € | 3 | [Casa lista para entrar a vivir reformada con chimenea y porche envolvente en Cleveland, Ohio](https://realhunt.co/es/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), 150.535 €, nota 95 |
 | Canadá | 8 | 156 m² | 963 € | 3 | [Casa actualizada de cinco dormitorios con cuarto de baño para cada dormitorio en Twillingate, Terranova](https://realhunt.co/es/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k), 123.400 €, nota 90 |

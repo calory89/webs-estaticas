@@ -15,32 +15,32 @@ Old is fine; neglected is not. RealHunt turns down about three listings for ever
 ### Step 2. The 11 sub-scores, from 0 to 100
 
 Sub-score | What it measures | Homes with it (of 1,366)
-Price | How cheap it is next to every other home here and in its country | 1,229
-Price per m² | How little you pay per square metre | 1,164
-Space | Size of the house | 1,168
-Move-in condition | Renovated or ready to live in scores more; homes that need work score less | 1,229
-Extras | Garden, terrace, pool, sauna, fireplace, views, land and more | 1,229
-Sea & lakes | How close it is to the sea or a lake | 455
+Price | How cheap it is next to every other home here and in its country | 1,366
+Price per m² | How little you pay per square metre | 1,301
+Space | Size of the house | 1,305
+Move-in condition | Renovated or ready to live in scores more; homes that need work score less | 1,366
+Extras | Garden, terrace, pool, sauna, fireplace, views, land and more | 1,366
+Sea & lakes | How close it is to the sea or a lake | 480
 Good weather | Good-weather days a year where the home is: a high of 18–33 °C, dry, light wind (climate normals) | 242
-Airport | Nearest airport with scheduled flights: 20 km or less scores 100, then it drops evenly to 0 at 200 km or more | 1,218
-Buying costs | Taxes and fees to buy in this country: lower scores more | 1,156
-Listing detail | Photos, size and rooms published, verified by us | 1,229
+Airport | Nearest airport with scheduled flights: 20 km or less scores 100, then it drops evenly to 0 at 200 km or more | 1,355
+Buying costs | Taxes and fees to buy in this country: lower scores more | 1,293
+Listing detail | Photos, size and rooms published, verified by us | 1,366
 Buyer interest | Views and saves from RealHunt buyers | 1,366
 
 A sub-score is left out, not guessed, when the listing lacks what it needs: a home with no published size has no price per m² and no space sub-score, and a home with no sea or lake recorded nearby has no water sub-score. Today 155 of 1,366 homes have all 11.
 
 ### Step 3. From sub-scores to the grade
 
-The grade is the plain average of the sub-scores a home has, each with the same weight, placed on the 70 to 98 scale: the home with the lowest average on the site gets 70, the one with the highest gets 98, and the rest fall in between in proportion. So a grade compares a home with the other homes listed, and it can move when homes are added or removed. No sub-score counts double and none can be bought. You can check it on any home page: in today's data the grade equals about 47 plus 0.61 times the average of the home's sub-scores, and 93% of the 1,222 homes with at least 8 sub-scores are within one point of that line (99% within two).
+The grade is the plain average of the sub-scores a home has, each with the same weight, placed on the 70 to 98 scale: the home with the lowest average on the site gets 70, the one with the highest gets 98, and the rest fall in between in proportion. So a grade compares a home with the other homes listed, and it can move when homes are added or removed. No sub-score counts double and none can be bought. You can check it on any home page: in today's data the grade equals about 47.2 plus 0.61 times the average of the home's sub-scores, and 93% of the 1,359 homes with at least 8 sub-scores are within one point of that line (99% within two).
 
 Home pages, country pages and the front page are ordered by this grade, best first. Votes and saves only move the buyer-interest sub-score; nobody pays to rank higher.
 
 ### How to read a grade
 
 Grade | What it means | Homes today
-90–98 | Top of the site. Usually cheap for its size, ready to live in and well placed. | 254
-80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 880
-70–79 | Good. It passed the hand check, but the sub-scores show what you give up. | 232
+90–98 | Top of the site. Usually cheap for its size, ready to live in and well placed. | 227
+80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 972
+70–79 | Good. It passed the hand check, but the sub-scores show what you give up. | 167
 
 ### What the score is not: limits
 

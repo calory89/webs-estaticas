@@ -1837,6 +1837,14 @@ Villa muy cuidada de 84 m² de 1962 en una parcela de 800 m² en una calle tranq
 
 https://realhunt.co/es/deal/dk-brovst-95k-636ed8
 
+### Apartamento de 267 m² con terraza en la azotea en una calle de adoquines, Østerbro, Copenhague
+
+2.742.952 € · Østerbro, Copenhagen · 267 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-02
+
+Un apartamento de 267 m² en la calle de adoquines Willemoesgade en el Østerbro interior con una gran cocina, una terraza en la azotea con vistas a la ciudad, un balcón y un patio verde, cerca de los Lagos y Kastellet.
+
+https://realhunt.co/es/deal/dk-copenhagen-osterbro-willemoesgade-54-20500k
+
 ### Casa de 1920 totalmente modernizada con tejado nuevo cerca de Randers
 
 93.600 € · Jennum, East Jutland · 88 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-10-05
@@ -1844,6 +1852,30 @@ https://realhunt.co/es/deal/dk-brovst-95k-636ed8
 Totalmente modernizada entre 2018 y 2020: tejado nuevo, ventanas de casa de campo y espacio abierto; 88 m² en Jennum, junto a Spentrup, entre Randers y Hobro. Jardín delantero, cochera y garaje de 26 m²; colegio y supermercado en el pueblo de al lado. Precio: 698.000 coronas danesas. Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; el resto necesita permiso del Ministerio de Justicia.
 
 https://realhunt.co/es/deal/dk-jennum-93k-8c1463
+
+### Apartamento de dos plantas de 204 m² en un edificio de cinco viviendas, Charlottenlund, Copenhague
+
+1.538.060 € · Charlottenlund, Copenhagen · 204 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-02
+
+Un apartamento de 204 m² en dos plantas en una comunidad de propietarios bien gestionada de solo cinco viviendas: muchas habitaciones buenas en ambas plantas, dos cuartos de baño y una distribución que separa el espacio familiar de las habitaciones privadas. Charlottenlund es un suburbio costero y verde al norte de la ciudad.
+
+https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-hyldegards-tvaervej-5-11495k
+
+### Casa adosada de 202 m² con vistas al lago y cocina artesanal, Hellerup, Copenhague
+
+1.738.764 € · Hellerup, Copenhagen · 202 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-02
+
+Una casa adosada de 1933 de 202 m² en Hellerup con vistas sobre un lago: una cocina-comedor con techos altos y una gran claraboya, altas puertas acristaladas a la vista, cinco dormitorios y materiales finos en todo.
+
+https://realhunt.co/es/deal/dk-copenhagen-hellerup-pa-hojden-7-12995k
+
+### Villa clásica de ladrillo rojo de 284 m² con detalles originales, Charlottenlund, Copenhague
+
+2.675.382 € · Charlottenlund, Copenhagen · 284 m² · 6 dormitorios · nota RealHunt 83 · añadida el 2026-12-02
+
+Una gran villa de ladrillo rojo bien conservada de 1929 de 284 m² de superficie útil (390 m² en total) con detalles originales, seis dormitorios y un jardín, en la buscada Charlottenlund.
+
+https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-33b-19995k
 
 ### Antigua casa del ferrocarril en el bosque, en una parcela de 2.080 m²
 
@@ -1869,402 +1901,370 @@ Una villa luminosa y bien cuidada en el pueblo de Sæby, a corta distancia en co
 
 https://realhunt.co/es/deal/dk-hoeng-saeby-move-in-ready-villa-1195k-dkk
 
-### Quiet 42 m² studio flat near Bellevue beach and Dyrehaven, Charlottenlund, Copenhagen
+### Villa familiar con gran jardín a 4 km del centro, Amager, Copenhague
 
-360.598 € · Charlottenlund, Copenhagen · 42 m² · nota RealHunt 70 · añadida el 2026-12-02
+1.029.611 € · Amager, Copenhagen · 143 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-02
 
-A move-in-ready 42 m² flat at the end of a quiet cul-de-sac with no neighbours above, great light and low monthly costs, within walking distance of Bellevue beach and the Dyrehaven deer park.
-
-https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-lovspringsvej-4a-2695k
-
-### 45 m² apartment by Vigerslevparken with good transport, Valby, Copenhagen
-
-360.598 € · Valby, Copenhagen · 45 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 45 m² apartment with a shared garden courtyard next to Vigerslevparken, shops within a short walk, buses outside the door and quick access to the main roads in and out of the city.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-vigerslevvej-252-2695k
-
-### Bright 48 m² apartment with east and west light on a quiet street, Valby, Copenhagen
-
-400.739 € · Valby, Copenhagen · 48 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A bright second-floor apartment of 48 m² with light from both east and west, a functional plan and good public transport, on a very quiet street.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-langagervej-13c-2995k
-
-### Bright 56 m² apartment with balcony by green areas, Valby, Copenhagen
-
-414.119 € · Valby, Copenhagen · 56 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A well-planned 56 m² apartment on the second floor with a living room for both dining and sofa, one bedroom and a balcony, with green areas right outside the door.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-vigerslevvej-324-3095k
-
-### 46 m² apartment near Valbyparken and two train stations, Sydhavn, Copenhagen
-
-421.478 € · Sydhavn, Copenhagen · 46 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 46 m² apartment in the developing Musikbyen area of Sydhavn, near shops, several bus lines, two S-train stations, Valbyparken and the harbour bath.
-
-https://realhunt.co/es/deal/dk-copenhagen-sydhavn-offenbachsvej-31-3150k
-
-### Modern 47 m² apartment with balcony in Carlsberg Byen, Vesterbro, Copenhagen
-
-534.541 € · Vesterbro, Copenhagen · 47 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A modern, move-in-ready 47 m² apartment from 2021 on Malttorvet in the popular Carlsberg Byen, with a well-used plan and city life around the corner.
-
-https://realhunt.co/es/deal/dk-copenhagen-vesterbro-malttorvet-20-3995k
-
-### Fifth-floor 74 m² apartment with glazed balcony and open views, Frederiksberg, Copenhagen
-
-561.302 € · Frederiksberg, Copenhagen · 74 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 74 m² apartment on the fifth floor with a lift almost to the door and a glazed balcony looking over KB's green sports fields and the roofs of Frederiksberg. One bedroom, a bathroom with a bath and room to modernise to your taste.
-
-https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-33-4195k
-
-### 63 m² apartment near the new metro and Valbyparken, Sydhavn, Copenhagen
-
-574.682 € · Sydhavn, Copenhagen · 63 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 63 m² apartment with two bedrooms in Sydhavn, now on the metro, with local shops and the large Valbypark with its 2021 beach park round the corner.
-
-https://realhunt.co/es/deal/dk-copenhagen-sydhavn-stubmollevej-1-4295k
-
-### Move-in-ready 68 m² apartment by Damhussøen and Grøndalsparken, Valby, Copenhagen
-
-575.083 € · Valby, Copenhagen · 68 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A completely move-in-ready 68 m² apartment in a well-run building with Grøndalsparken behind it and the Damhussøen lake opposite; shared courtyard and easy commuting.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-peter-bangs-vej-274-4298k
-
-### 75 m² apartment with southwest kitchen-dining room and west balcony, Vanløse, Copenhagen
-
-581.372 € · Vanløse, Copenhagen · 75 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 75 m² apartment with a large southwest-facing kitchen-dining room, a west-facing balcony, two regular bedrooms and an unusually large bathroom, with room to update it to your taste.
-
-https://realhunt.co/es/deal/dk-copenhagen-vanlose-bogholder-all-15-4345k
-
-### 2020-built 67 m² apartment with private terrace, Valby, Copenhagen
-
-601.442 € · Valby, Copenhagen · 67 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 67 m² ground-floor apartment from 2020 in the new Grønttorv quarter with its own terrace onto a green courtyard and a modern open kitchen.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-ingrid-marievej-20-4495k
-
-### 66 m² apartment with balcony by Valbyparken, Sydhavn, Copenhagen
-
-601.442 € · Sydhavn, Copenhagen · 66 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 66 m² apartment in a brick building right next to Valbyparken, in an owners' association with low common costs; roof, façade and windows renewed in 2000 and water pipes in 2018.
-
-https://realhunt.co/es/deal/dk-copenhagen-sydhavn-rossinisvej-10-4495k
-
-### 74 m² apartment on a raised ground floor in the Frankrigshusene, Amager, Copenhagen
-
-628.203 € · Amager, Copenhagen · 74 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 74 m² three-room apartment in the popular Frankrigshusene, on a raised ground floor that feels private: an entrance hall to every room and a bright living room with space for sofa and dining table.
-
-https://realhunt.co/es/deal/dk-copenhagen-amager-frankrigshusene-11-4695k
-
-### 64 m² apartment with lift and views over Assistens Cemetery, Nørrebro, Copenhagen
-
-634.893 € · Nørrebro, Copenhagen · 64 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A bright 64 m² apartment facing the green Assistens Cemetery, in a building with a lift, private parking, laundry and bike cellars and a large private storage room.
-
-https://realhunt.co/es/deal/dk-copenhagen-norrebro-husumgade-1-4745k
-
-### Renovated 73 m² apartment with 2023 kitchen and bathroom, Amager, Copenhagen
-
-641.583 € · Amager, Copenhagen · 73 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A spacious 3-room apartment of 73 m², renovated with a new kitchen and bathroom in 2023-24, ready to move into, with good proportions, a balcony and fine light.
-
-https://realhunt.co/es/deal/dk-copenhagen-amager-peder-lykkes-vej-50-4795k
-
-### Top-floor 107 m² apartment with exposed beams and high ceilings, Valby, Copenhagen
-
-648.942 € · Valby, Copenhagen · 107 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A second-floor apartment of 107 m² with three large rooms and an impressive ceiling height with exposed beams and lofts. The building sits on Roskildevej, a busy road, but the flat itself is a surprise of space and light.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-roskildevej-148b-4850k
-
-### 75 m² ground-floor apartment with private garden terrace, Valby Have, Copenhagen
-
-668.344 € · Valby, Copenhagen · 75 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 75 m² apartment from 2012 in Valby Have with a private hedged terrace onto the green common, two bedrooms, a lift in the building and the metro nearby.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-clara-pontoppidans-vej-20-4995k
-
-### 72 m² apartment with large balcony near Øresund metro, Amager, Copenhagen
-
-668.344 € · Amager, Copenhagen · 72 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A large 72 m² two-room apartment at the end of a quiet side street near the Italiensvej villa streets, about 750 m from Øresund metro station.
-
-https://realhunt.co/es/deal/dk-copenhagen-amager-kvintus-all-12-4995k
-
-### 86 m² apartment with open kitchen and green views, Ørestad, Copenhagen
-
-695.104 € · Ørestad, Copenhagen · 86 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-An 86 m² apartment in a modern building with an open kitchen and living room, big windows to the greenery outside and a large balcony. Built in 2007.
-
-https://realhunt.co/es/deal/dk-copenhagen-orestad-c-f-mollers-all-6-5195k
-
-### 72 m² 4-room apartment with lift and southwest balcony, Nørrebro, Copenhagen
-
-715.175 € · Nørrebro, Copenhagen · 72 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 72 m² apartment on the third floor of a well-run building with a lift: three regular bedrooms, a large bright kitchen-dining room and a southwest-facing balcony.
-
-https://realhunt.co/es/deal/dk-copenhagen-norrebro-tagensvej-47-5345k
-
-### Single-storey semi-detached house with 2021 kitchen and covered terrace, Vanløse, Copenhagen
-
-721.865 € · Vanløse, Copenhagen · 101 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A semi-detached house of 101 m² on one floor, light and ready to move into: the wall between kitchen and living room has been removed, the kitchen is from 2021, and there is a covered terrace and a garden.
-
-https://realhunt.co/es/deal/dk-copenhagen-vanlose-tybjergvej-65a-5395k
-
-### 89 m² apartment with kitchen-dining room near Amagerbro, Amager, Copenhagen
-
-728.555 € · Amager, Copenhagen · 89 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-An 89 m² apartment in a 1903 building, today a good 3-room home with a kitchen-dining room and a flexible plan; renovated about 20 years ago and in good usable condition, with a green courtyard.
-
-https://realhunt.co/es/deal/dk-copenhagen-amager-lombardigade-5-5445k
-
-### 80 m² apartment with views of the green common, Valby Have, Copenhagen
-
-748.625 € · Valby, Copenhagen · 80 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-An 80 m² apartment from 2012 in Valby Have with two bedrooms, a balcony and views over the large green common with playground.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-clara-pontoppidans-vej-14-5595k
-
-### 78 m² apartment with balcony in central Hellerup, Copenhagen
-
-775.386 € · Hellerup, Copenhagen · 78 m² · 1 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A bright 78 m² apartment with a balcony in Hellerup, a green suburb just north of Copenhagen, with good light and a living room with space for dining and sofa.
-
-https://realhunt.co/es/deal/dk-copenhagen-hellerup-rebekkavej-8-5795k
-
-### 93 m² apartment overlooking the green common of Valby Have, Valby, Copenhagen
-
-782.745 € · Valby, Copenhagen · 93 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 93 m² apartment in Valby Have, a popular family neighbourhood, with views over the large green common with playground on one side and a sunny courtyard on the other. Built in 2008, with a lift and the metro nearby.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-clara-pontoppidans-vej-6-5850k
-
-### 112 m² 4-room apartment with balcony over a green courtyard, Frederiksberg, Copenhagen
-
-788.766 € · Frederiksberg, Copenhagen · 112 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 112 m² apartment with three bedrooms, each with its own door, and a large living room with space for dining and sofas that opens to a balcony over the green courtyard. Built in 1953.
-
-https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-29-5895k
-
-### 99 m² 4-room apartment in old Sydhavn near cafés and shops, Sydhavn, Copenhagen
-
-855.667 € · Sydhavn, Copenhagen · 99 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 99 m² apartment with three bedrooms in the heart of old Sydhavn, with cafés round the corner, shops about 100 m away and the metro, the harbour and Valbyparken close by.
-
-https://realhunt.co/es/deal/dk-copenhagen-sydhavn-schubertsvej-12-6395k
-
-### 94 m² apartment in a 1932 red-brick building near Valby station, Valby, Copenhagen
-
-866.371 € · Valby, Copenhagen · 94 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 94 m² apartment with mansion details in a 1932 red-brick building in central Valby, near the station, Valby Langgade and Spinderiet; the kitchen is opened to the entrance hall.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-toftegards-all-45-6475k
-
-### 100 m² apartment in the Lighthouse building with parking and roof terraces, Nordhavn, Copenhagen
-
-869.047 € · Nordhavn, Copenhagen · 100 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-An apartment of 100 m² in the Tranberg & Lundgaard 'Lighthouse' at Amerika Plads, quiet and away from traffic, with two bedrooms, an open living area, a private space in the locked car park and access to several shared roof terraces.
-
-https://realhunt.co/es/deal/dk-copenhagen-nordhavn-pakhusvej-10-6495k
-
-### 115 m² apartment with original plank floors and a garden courtyard, Amager, Copenhagen
-
-895.808 € · Amager, Copenhagen · 115 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 115 m² fifth-floor apartment from 1912 on Amagerbrogade with original plank floors and good light; the plan can be changed to three bedrooms and a big kitchen-dining room. Shared green courtyard behind the building.
-
-https://realhunt.co/es/deal/dk-copenhagen-amager-amagerbrogade-66-6695k
-
-### 2020-built 101 m² apartment with balcony by the old Grønttorv, Valby, Copenhagen
-
-896.477 € · Valby, Copenhagen · 101 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 101 m² apartment from 2020 in the new quarter around Valby's old wholesale market, with three bedrooms, a balcony and green courtyards and roof terraces in the area.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-ingrid-marievej-20-6700k
-
-### Modernised 96 m² raised ground floor apartment with high ceilings, Charlottenlund, Copenhagen
-
-896.477 € · Charlottenlund, Copenhagen · 96 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A fully modernised 96 m² apartment on a raised ground floor in green Charlottenlund: classic details, impressive ceiling height, herringbone floors and a very well planned layout.
-
-https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-clarasvej-2-6700k
-
-### 110 m² apartment with private terrace and shared garden in a 1905 villa, Vanløse, Copenhagen
-
-922.568 € · Vanløse, Copenhagen · 110 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 110 m² home (146 m² with the basement) in a 1905 house with a small owners' association: original details, two bathrooms, a private terrace and a shared garden, with many of the benefits of a house.
-
-https://realhunt.co/es/deal/dk-copenhagen-vanlose-floras-all-8-6895k
-
-### 2020-built 101 m² fourth-floor apartment with balcony, Valby, Copenhagen
-
-935.949 € · Valby, Copenhagen · 101 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 101 m² apartment on the fourth floor of a 2020 building in the Grønttorv quarter, with three bedrooms, a balcony and bright rooms.
-
-https://realhunt.co/es/deal/dk-copenhagen-valby-ingrid-marievej-20-6995k
-
-### 144 m² two-level apartment in the M-house, Ørestad, Copenhagen
-
-949.329 € · Ørestad, Copenhagen · 144 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 144 m² apartment on two levels in Ørestad's well-known M-house, one of the largest in the building, with floor-to-ceiling glass in every room except the bathroom and open views over Amager.
-
-https://realhunt.co/es/deal/dk-copenhagen-orestad-orestads-boulevard-57c-7095k
-
-### Family villa with a large garden 4 km from the centre, Amager, Copenhagen
-
-1.029.611 € · Amager, Copenhagen · 143 m² · 5 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 1939 villa about a quarter of an hour by bike from the city centre: five bedrooms, two living rooms, three toilets, extra rooms in the basement, a brick garage and a big green garden.
+Una villa de 1939 aproximadamente a un cuarto de hora en bici del centro de la ciudad: cinco dormitorios, dos salones, tres aseos, habitaciones adicionales en el sótano, un garaje de ladrillo y un gran jardín verde.
 
 https://realhunt.co/es/deal/dk-copenhagen-amager-rode-mellemvej-104-7695k
 
-### 117 m² attic apartment with exposed beams in the Latin Quarter, Indre By, Copenhagen
+### Casa adosada con jardín y galería acristalada orientada al sur, Charlottenlund, Copenhague
 
-1.069.751 € · Indre By, Copenhagen · 117 m² · 5 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
+1.404.258 € · Charlottenlund, Copenhagen · 146 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-02
 
-A characterful 117 m² apartment in the old city centre with the ceiling open to the ridge, exposed beams and great light, a flexible plan and the possibility of parking in the building's courtyard.
-
-https://realhunt.co/es/deal/dk-copenhagen-indre-by-skindergade-8-7995k
-
-### Top-floor 101 m² apartment with two balconies and city views, Frederiksberg, Copenhagen
-
-1.103.202 € · Frederiksberg, Copenhagen · 101 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 101 m² apartment at the very top of a 1904 building with no neighbours above: a large south-facing balcony with open views over Frederiksberg, a second balcony to the north and quality materials.
-
-https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-aboulevard-51-8245k
-
-### Top-floor two-level 115 m² apartment with balcony and views, Frederiksberg, Copenhagen
-
-1.136.653 € · Frederiksberg, Copenhagen · 115 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A rare apartment on the 4th and 5th floors at the top of the building: a large kitchen-dining room and balcony with a calm view, move-in condition and good materials throughout.
-
-https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-vagtelvej-59-8495k
-
-### 129 m² family apartment with large rooms and a south-facing balcony, Østerbro, Copenhagen
-
-1.176.793 € · Østerbro, Copenhagen · 129 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 129 m² apartment on Strandvejen with three bedrooms, large regular rooms, good ceiling height and excellent light, a generous entrance hall and a large covered balcony.
-
-https://realhunt.co/es/deal/dk-copenhagen-osterbro-strandvejen-95-8795k
-
-### 123 m² renovated mansion apartment with stucco and pine floors, Østerbro, Copenhagen
-
-1.317.955 € · Østerbro, Copenhagen · 123 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A move-in-ready 123 m² mansion apartment from 1903: impressive ceiling height, beautiful stucco, pine floors and two connected living rooms with large windows.
-
-https://realhunt.co/es/deal/dk-copenhagen-osterbro-faksegade-3-9850k
-
-### Semi-detached house with garden and south-facing sunroom, Charlottenlund, Copenhagen
-
-1.404.258 € · Charlottenlund, Copenhagen · 146 m² · 2 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A charming 146 m² semi-detached house in one of Charlottenlund's most sought-after areas, with an idyllic garden, carport, south-facing sunroom, terrace and shed, a short walk from Ordrup and Charlottenlund stations.
+Una encantadora casa adosada de 146 m² en una de las zonas más buscadas de Charlottenlund, con un idílico jardín, cochera, galería acristalada orientada al sur, terraza y caseta, a corta distancia a pie de las estaciones de Ordrup y Charlottenlund.
 
 https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-43-10495k
 
-### 204 m² two-storey apartment in a five-home building, Charlottenlund, Copenhagen
+### Apartamento palaciega de 207 m² con balcón esquinero y aparcamiento, Frederiksberg, Copenhague
 
-1.538.060 € · Charlottenlund, Copenhagen · 204 m² · 5 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
+2.273.974 € · Frederiksberg, Copenhagen · 207 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-02
 
-A 204 m² apartment on two floors in a well-run owners' association of only five homes: many good rooms across both floors, two bathrooms and a plan that separates family space from private rooms. Charlottenlund is a green coastal suburb north of the city.
-
-https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-hyldegards-tvaervej-5-11495k
-
-### Semi-detached 202 m² house with lake views and a Handcrafted kitchen, Hellerup, Copenhagen
-
-1.738.764 € · Hellerup, Copenhagen · 202 m² · 5 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 1933 semi-detached house of 202 m² in Hellerup with views over a lake: a kitchen-dining room with high ceilings and a large skylight, tall glass doors to the view, five bedrooms and fine materials throughout.
-
-https://realhunt.co/es/deal/dk-copenhagen-hellerup-pa-hojden-7-12995k
-
-### 181 m² mansion apartment in a 1906 corner building, Frederiksberg, Copenhagen
-
-1.846.475 € · Frederiksberg, Copenhagen · 181 m² · 4 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 181 m² apartment in a 1906 National Romantic brick building on Bülowsvej, with large paned windows, French balconies, original details, high ceilings and herringbone floors.
-
-https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-b-lowsvej-40-13800k
-
-### 216 m² mansion apartment with a private roof terrace over Kongens Nytorv, Indre By, Copenhagen
-
-2.207.073 € · Indre By, Copenhagen · 216 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 216 m² mansion apartment in the heart of Copenhagen K with a private roof terrace looking over Kongens Nytorv and the Marble Church, high panels, panelled doors and original details.
-
-https://realhunt.co/es/deal/dk-copenhagen-indre-by-store-kongensgade-23-16495k
-
-### 222 m² mansion apartment with courtyard garden, Østerbro, Copenhagen
-
-2.273.974 € · Østerbro, Copenhagen · 222 m² · 5 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-A 222 m² mansion apartment from 1884 with a modern plan for a big family: two elegant connected living rooms, five bedrooms, large windows and a direct link to a planted courtyard garden.
-
-https://realhunt.co/es/deal/dk-copenhagen-osterbro-holsteinsgade-9-16995k
-
-### 207 m² mansion apartment with corner balcony and parking, Frederiksberg, Copenhagen
-
-2.273.974 € · Frederiksberg, Copenhagen · 207 m² · 3 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
-
-An 8-room mansion apartment of 207 m² with over 3 m ceiling height, stucco ceilings, a corner living room, a large sunny corner balcony and its own parking space in the courtyard.
+Un apartamento palaciega de 8 habitaciones de 207 m² con altura de techos de más de 3 m, techos con estuco, un salón esquinero, un gran balcón esquinero y soleado y su propio aparcamiento en el patio.
 
 https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-b-lowsvej-44-16995k
 
-### Classic 284 m² red-brick villa with original details, Charlottenlund, Copenhagen
+### Apartamento de 74 m² en quinto piso con balcón acristalado y vistas abiertas, Frederiksberg, Copenhague
 
-2.675.382 € · Charlottenlund, Copenhagen · 284 m² · 6 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
+561.302 € · Frederiksberg, Copenhagen · 74 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
 
-A large, well-kept 1929 red-brick villa of 284 m² living space (390 m² in total) with original details, six bedrooms and a garden, in sought-after Charlottenlund.
+Un apartamento de 74 m² en el quinto piso con ascensor casi hasta la puerta y un balcón acristalado con vistas a los campos deportivos verdes de KB y los tejados de Frederiksberg. Un dormitorio, un baño con bañera y espacio para modernizar según tu gusto.
 
-https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-gyldenlundsvej-33b-19995k
+https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-33-4195k
 
-### 267 m² apartment with roof terrace on a cobbled street, Østerbro, Copenhagen
+### Apartamento listo para entrar de 68 m² junto a Damhussøen y Grøndalsparken, Valby, Copenhague
 
-2.742.952 € · Østerbro, Copenhagen · 267 m² · 5 dormitorios · nota RealHunt 70 · añadida el 2026-12-02
+575.083 € · Valby, Copenhagen · 68 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
 
-A 267 m² apartment on cobbled Willemoesgade in inner Østerbro with a large kitchen, a roof terrace with views over the city, a balcony and a green courtyard, near the Lakes and Kastellet.
+Un apartamento completamente listo para entrar de 68 m² en un edificio bien gestionado con Grøndalsparken detrás y el lago Damhussøen enfrente; patio compartido y fácil desplazamiento.
 
-https://realhunt.co/es/deal/dk-copenhagen-osterbro-willemoesgade-54-20500k
+https://realhunt.co/es/deal/dk-copenhagen-valby-peter-bangs-vej-274-4298k
+
+### Casa adosada de una sola planta con cocina de 2021 y terraza cubierta, Vanløse, Copenhague
+
+721.865 € · Vanløse, Copenhagen · 101 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
+
+Una casa adosada de 101 m² en una sola planta, luminosa y lista para entrar: se ha derribado la pared entre cocina y sala de estar, la cocina es de 2021, y hay una terraza cubierta y un jardín.
+
+https://realhunt.co/es/deal/dk-copenhagen-vanlose-tybjergvej-65a-5395k
+
+### Apartamento de 144 m² en dos niveles en la casa M, Ørestad, Copenhague
+
+949.329 € · Ørestad, Copenhagen · 144 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
+
+Un apartamento de 144 m² en dos niveles en la famosa casa M de Ørestad, una de las más grandes del edificio, con vidrio de suelo a techo en todas las habitaciones excepto el baño y vistas abiertas sobre Amager.
+
+https://realhunt.co/es/deal/dk-copenhagen-orestad-orestads-boulevard-57c-7095k
+
+### Apartamento de dos niveles en última planta de 115 m² con balcón y vistas, Frederiksberg, Copenhague
+
+1.136.653 € · Frederiksberg, Copenhagen · 115 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
+
+Un apartamento poco común en el 4º y 5º piso en la azotea del edificio: una gran cocina-comedor y balcón con una vista tranquila, listo para entrar a vivir y con buenos materiales en todo.
+
+https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-vagtelvej-59-8495k
+
+### Apartamento palaciega de 181 m² en un edificio esquinero de 1906, Frederiksberg, Copenhague
+
+1.846.475 € · Frederiksberg, Copenhagen · 181 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
+
+Un apartamento de 181 m² en un edificio de ladrillo del Romanticismo Nacional de 1906 en Bülowsvej, con grandes ventanas emplomadas, balcones franceses, detalles originales, techos altos y suelos de espiga.
+
+https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-b-lowsvej-40-13800k
+
+### Apartamento palaciega de 216 m² con terraza privada sobre Kongens Nytorv, Indre By, Copenhague
+
+2.207.073 € · Indre By, Copenhagen · 216 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
+
+Un apartamento palaciega de 216 m² en el corazón de Copenhague K con una terraza privada con vistas a Kongens Nytorv y la Iglesia de Mármol, paneles altos, puertas paneladas y detalles originales.
+
+https://realhunt.co/es/deal/dk-copenhagen-indre-by-store-kongensgade-23-16495k
+
+### Apartamento palaciega de 222 m² con jardín de patio, Østerbro, Copenhague
+
+2.273.974 € · Østerbro, Copenhagen · 222 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
+
+Un apartamento palaciega de 222 m² de 1884 con una distribución moderna para una familia grande: dos elegantes salones conectados, cinco dormitorios, grandes ventanas y una conexión directa a un patio jardín.
+
+https://realhunt.co/es/deal/dk-copenhagen-osterbro-holsteinsgade-9-16995k
+
+### Apartamento de 89 m² con cocina-comedor cerca de Amagerbro, Amager, Copenhague
+
+728.555 € · Amager, Copenhagen · 89 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-02
+
+Un apartamento de 89 m² en un edificio de 1903, hoy un buen hogar de 3 habitaciones con cocina-comedor y una planta flexible; renovado hace aproximadamente 20 años y en buenas condiciones de uso, con un patio verde.
+
+https://realhunt.co/es/deal/dk-copenhagen-amager-lombardigade-5-5445k
+
+### Apartamento de 112 m² de 4 habitaciones con balcón sobre un patio verde, Frederiksberg, Copenhague
+
+788.766 € · Frederiksberg, Copenhagen · 112 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-02
+
+Un apartamento de 112 m² con tres dormitorios, cada uno con su propia puerta, y un gran salón con espacio para comedor y sofás que se abre a un balcón sobre el patio verde. Construido en 1953.
+
+https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-29-5895k
+
+### Apartamento de 110 m² con terraza privada y jardín compartido en una villa de 1905, Vanløse, Copenhague
+
+922.568 € · Vanløse, Copenhagen · 110 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-02
+
+Un hogar de 110 m² (146 m² con el sótano) en una casa de 1905 con una pequeña asociación de propietarios: detalles originales, dos baños, una terraza privada y un jardín compartido, con muchas de las ventajas de una casa.
+
+https://realhunt.co/es/deal/dk-copenhagen-vanlose-floras-all-8-6895k
+
+### Apartamento ático de 117 m² con vigas vistas en el Barrio Latino, Indre By, Copenhague
+
+1.069.751 € · Indre By, Copenhagen · 117 m² · 5 dormitorios · nota RealHunt 80 · añadida el 2026-12-02
+
+Un apartamento característico de 117 m² en el centro de la ciudad antigua con el techo abierto hasta la cumbrera, vigas vistas y mucha luz, una distribución flexible y la posibilidad de aparcar en el patio del edificio.
+
+https://realhunt.co/es/deal/dk-copenhagen-indre-by-skindergade-8-7995k
+
+### Apartamento palaciega renovado de 123 m² con estuco y suelos de pino, Østerbro, Copenhague
+
+1.317.955 € · Østerbro, Copenhagen · 123 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-02
+
+Un apartamento palaciega listo para entrar de 123 m² de 1903: altura de techos impresionante, hermoso estuco, suelos de pino y dos salones conectados con grandes ventanas.
+
+https://realhunt.co/es/deal/dk-copenhagen-osterbro-faksegade-3-9850k
+
+### Estudio tranquilo de 42 m² cerca de la playa de Bellevue y Dyrehaven, Charlottenlund, Copenhague
+
+360.598 € · Charlottenlund, Copenhagen · 42 m² · nota RealHunt 79 · añadida el 2026-12-02
+
+Un estudio de 42 m² listo para entrar a vivir al final de un callejón tranquilo sin vecinos arriba, excelente luz y gastos mensuales bajos, a poca distancia a pie de la playa de Bellevue y del parque de venados Dyrehaven.
+
+https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-lovspringsvej-4a-2695k
+
+### Apartamento renovado de 73 m² con cocina y baño de 2023, Amager, Copenhague
+
+641.583 € · Amager, Copenhagen · 73 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un espacioso apartamento de 3 habitaciones de 73 m², renovado con cocina y baño nuevos en 2023-24, listo para entrar a vivir, con buenas proporciones, balcón y excelente luminosidad.
+
+https://realhunt.co/es/deal/dk-copenhagen-amager-peder-lykkes-vej-50-4795k
+
+### Apartamento de 107 m² en última planta con vigas vistas y techos altos, Valby, Copenhague
+
+648.942 € · Valby, Copenhagen · 107 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un apartamento en segundo piso de 107 m² con tres habitaciones grandes y una altura de techo impresionante con vigas vistas y altillos. El edificio está en Roskildevej, una calle muy transitada, pero el piso en sí es una sorpresa de espacio y luz.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-roskildevej-148b-4850k
+
+### Apartamento de 86 m² con cocina abierta y vistas al verdor, Ørestad, Copenhague
+
+695.104 € · Ørestad, Copenhagen · 86 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un apartamento de 86 m² en un edificio moderno con cocina y sala de estar abiertas, grandes ventanas hacia el verdor exterior y un balcón grande. Construido en 2007.
+
+https://realhunt.co/es/deal/dk-copenhagen-orestad-c-f-mollers-all-6-5195k
+
+### Apartamento de 93 m² con vistas al verde común de Valby Have, Valby, Copenhague
+
+782.745 € · Valby, Copenhagen · 93 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un apartamento de 93 m² en Valby Have, un popular barrio familiar, con vistas al gran espacio verde común con parque infantil en un lado y un patio soleado en el otro. Construido en 2008, con ascensor y metro cerca.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-clara-pontoppidans-vej-6-5850k
+
+### Apartamento de 100 m² en el edificio Lighthouse con parking y terrazas en la azotea, Nordhavn, Copenhague
+
+869.047 € · Nordhavn, Copenhagen · 100 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un apartamento de 100 m² en el Lighthouse de Tranberg & Lundgaard en Amerika Plads, tranquilo y alejado del tráfico, con dos dormitorios, una zona de estar abierta, un espacio privado en el aparcamiento cerrado y acceso a varias terrazas compartidas en la azotea.
+
+https://realhunt.co/es/deal/dk-copenhagen-nordhavn-pakhusvej-10-6495k
+
+### Apartamento de 115 m² con suelos de madera originales y patio ajardinado, Amager, Copenhague
+
+895.808 € · Amager, Copenhagen · 115 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un apartamento de 115 m² en la quinta planta de 1912 en Amagerbrogade con suelos de madera originales y buena iluminación; el plano se puede cambiar a tres dormitorios y una gran sala de cocina-comedor. Patio verde compartido detrás del edificio.
+
+https://realhunt.co/es/deal/dk-copenhagen-amager-amagerbrogade-66-6695k
+
+### Apartamento de 101 m² construido en 2020 con balcón junto al antiguo Grønttorv, Valby, Copenhague
+
+896.477 € · Valby, Copenhagen · 101 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un apartamento de 101 m² de 2020 en el nuevo barrio alrededor del antiguo mercado mayorista de Valby, con tres dormitorios, un balcón y patios verdes y terrazas en la azotea en la zona.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-ingrid-marievej-20-6700k
+
+### Apartamento familiar de 129 m² con habitaciones amplias y balcón orientado al sur, Østerbro, Copenhague
+
+1.176.793 € · Østerbro, Copenhagen · 129 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-02
+
+Un apartamento de 129 m² en Strandvejen con tres dormitorios, habitaciones amplias y regulares, buena altura de techos y excelente luminosidad, un generoso recibidor y un gran balcón cubierto.
+
+https://realhunt.co/es/deal/dk-copenhagen-osterbro-strandvejen-95-8795k
+
+### Apartamento de 63 m² cerca del nuevo metro y Valbyparken, Sydhavn, Copenhague
+
+574.682 € · Sydhavn, Copenhagen · 63 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 63 m² con dos dormitorios en Sydhavn, ahora en la línea de metro, con tiendas locales y el gran Valbypark con su playa de 2021 a la vuelta de la esquina.
+
+https://realhunt.co/es/deal/dk-copenhagen-sydhavn-stubmollevej-1-4295k
+
+### Apartamento de 75 m² con cocina-comedor orientada al suroeste y balcón orientado al oeste, Vanløse, Copenhague
+
+581.372 € · Vanløse, Copenhagen · 75 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 75 m² con una amplia cocina-comedor orientada al suroeste, un balcón orientado al oeste, dos dormitorios normales y un baño inusualmente grande, con espacio para actualizarlo a tu gusto.
+
+https://realhunt.co/es/deal/dk-copenhagen-vanlose-bogholder-all-15-4345k
+
+### Apartamento de 67 m² construido en 2020 con terraza privada, Valby, Copenhague
+
+601.442 € · Valby, Copenhagen · 67 m² · 1 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 67 m² en planta baja de 2020 en el nuevo barrio de Grønttorv con su propia terraza en un patio verde y una cocina abierta moderna.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-ingrid-marievej-20-4495k
+
+### Apartamento de 75 m² en planta baja con terraza de jardín privada, Valby Have, Copenhague
+
+668.344 € · Valby, Copenhagen · 75 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 75 m² de 2012 en Valby Have con una terraza privada con seto en el común verde, dos dormitorios, un ascensor en el edificio y el metro cerca.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-clara-pontoppidans-vej-20-4995k
+
+### Apartamento de 80 m² con vistas al verde común, Valby Have, Copenhague
+
+748.625 € · Valby, Copenhagen · 80 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 80 m² de 2012 en Valby Have con dos dormitorios, un balcón y vistas al gran espacio verde común con parque infantil.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-clara-pontoppidans-vej-14-5595k
+
+### Apartamento de 99 m² de 4 habitaciones en el antiguo Sydhavn cerca de cafés y tiendas, Sydhavn, Copenhague
+
+855.667 € · Sydhavn, Copenhagen · 99 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 99 m² con tres dormitorios en el corazón del antiguo Sydhavn, con cafés a la vuelta de la esquina, tiendas a unos 100 m de distancia y el metro, el puerto y Valbyparken cerca.
+
+https://realhunt.co/es/deal/dk-copenhagen-sydhavn-schubertsvej-12-6395k
+
+### Apartamento modernizado de 96 m² en planta baja elevada con techos altos, Charlottenlund, Copenhague
+
+896.477 € · Charlottenlund, Copenhagen · 96 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento completamente modernizado de 96 m² en planta baja elevada en Charlottenlund verde: detalles clásicos, altura de techo impresionante, suelos de espiga y una distribución muy bien planificada.
+
+https://realhunt.co/es/deal/dk-copenhagen-charlottenlund-clarasvej-2-6700k
+
+### Apartamento de 101 m² construido en 2020 en cuarta planta con balcón, Valby, Copenhague
+
+935.949 € · Valby, Copenhagen · 101 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 101 m² en la cuarta planta de un edificio de 2020 en el barrio de Grønttorv, con tres dormitorios, un balcón y habitaciones luminosas.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-ingrid-marievej-20-6995k
+
+### Apartamento de 101 m² en última planta con dos balcones y vistas de la ciudad, Frederiksberg, Copenhague
+
+1.103.202 € · Frederiksberg, Copenhagen · 101 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-02
+
+Un apartamento de 101 m² en la misma azotea de un edificio de 1904 sin vecinos arriba: un gran balcón orientado al sur con vistas abiertas sobre Frederiksberg, un segundo balcón hacia el norte y materiales de calidad.
+
+https://realhunt.co/es/deal/dk-copenhagen-frederiksberg-aboulevard-51-8245k
+
+### Apartamento de 45 m² junto a Vigerslevparken con buen transporte, Valby, Copenhague
+
+360.598 € · Valby, Copenhagen · 45 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento de 45 m² con patio compartido junto a Vigerslevparken, tiendas a corta distancia, autobuses en la puerta y acceso rápido a las carreteras principales de entrada y salida de la ciudad.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-vigerslevvej-252-2695k
+
+### Apartamento luminoso de 56 m² con balcón junto a zonas verdes, Valby, Copenhague
+
+414.119 € · Valby, Copenhagen · 56 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento bien distribuido de 56 m² en el segundo piso con salón para comedor y sofá, un dormitorio y balcón, con zonas verdes justo en la puerta.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-vigerslevvej-324-3095k
+
+### Apartamento moderno de 47 m² con balcón en Carlsberg Byen, Vesterbro, Copenhague
+
+534.541 € · Vesterbro, Copenhagen · 47 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento moderno listo para entrar de 47 m² de 2021 en Malttorvet en el popular Carlsberg Byen, con una distribución muy aprovechada y vida urbana a la vuelta de la esquina.
+
+https://realhunt.co/es/deal/dk-copenhagen-vesterbro-malttorvet-20-3995k
+
+### Apartamento de 66 m² con balcón junto a Valbyparken, Sydhavn, Copenhague
+
+601.442 € · Sydhavn, Copenhagen · 66 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento de 66 m² en un edificio de ladrillo justo al lado de Valbyparken, en una asociación de propietarios con bajos gastos comunes; tejado, fachada y ventanas renovados en 2000 y tuberías de agua en 2018.
+
+https://realhunt.co/es/deal/dk-copenhagen-sydhavn-rossinisvej-10-4495k
+
+### Apartamento de 74 m² en planta baja elevada en Frankrigshusene, Amager, Copenhague
+
+628.203 € · Amager, Copenhagen · 74 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento de tres habitaciones de 74 m² en el popular Frankrigshusene, en planta baja elevada que se siente privada: una entrada a cada habitación y un salón luminoso con espacio para sofá y mesa de comedor.
+
+https://realhunt.co/es/deal/dk-copenhagen-amager-frankrigshusene-11-4695k
+
+### Apartamento de 64 m² con ascensor y vistas al Cementerio de Assistens, Nørrebro, Copenhague
+
+634.893 € · Nørrebro, Copenhagen · 64 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento luminoso de 64 m² orientado al verde Cementerio de Assistens, en un edificio con ascensor, aparcamiento privado, lavandería y trasteros para bicicletas y una gran sala de almacenamiento privada.
+
+https://realhunt.co/es/deal/dk-copenhagen-norrebro-husumgade-1-4745k
+
+### Apartamento de 72 m² con gran balcón cerca del metro de Øresund, Amager, Copenhague
+
+668.344 € · Amager, Copenhagen · 72 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un gran apartamento de 72 m² de dos habitaciones al final de una tranquila calle lateral cerca de las calles de villas de Italiensvej, aproximadamente a 750 m de la estación de metro de Øresund.
+
+https://realhunt.co/es/deal/dk-copenhagen-amager-kvintus-all-12-4995k
+
+### Apartamento de 78 m² con balcón en el centro de Hellerup, Copenhague
+
+775.386 € · Hellerup, Copenhagen · 78 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento luminoso de 78 m² con balcón en Hellerup, un barrio verde justo al norte de Copenhague, con excelente luz y un salón con espacio para comedor y sofá.
+
+https://realhunt.co/es/deal/dk-copenhagen-hellerup-rebekkavej-8-5795k
+
+### Apartamento de 94 m² en un edificio de ladrillo rojo de 1932 cerca de la estación de Valby, Valby, Copenhague
+
+866.371 € · Valby, Copenhagen · 94 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-02
+
+Un apartamento de 94 m² con detalles de mansión en un edificio de ladrillo rojo de 1932 en el centro de Valby, cerca de la estación, Valby Langgade y Spinderiet; la cocina está abierta al hall de entrada.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-toftegards-all-45-6475k
+
+### Apartamento luminoso de 48 m² con luz este y oeste en una calle tranquila, Valby, Copenhague
+
+400.739 € · Valby, Copenhagen · 48 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-02
+
+Un apartamento luminoso en segundo piso de 48 m² con luz de este y oeste, una distribución funcional y buen transporte público, en una calle muy tranquila.
+
+https://realhunt.co/es/deal/dk-copenhagen-valby-langagervej-13c-2995k
+
+### Apartamento de 46 m² cerca de Valbyparken y dos estaciones de tren, Sydhavn, Copenhague
+
+421.478 € · Sydhavn, Copenhagen · 46 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-02
+
+Un apartamento de 46 m² en la zona en desarrollo de Musikbyen en Sydhavn, cerca de tiendas, varias líneas de autobús, dos estaciones de S-tren, Valbyparken y la playa de baño del puerto.
+
+https://realhunt.co/es/deal/dk-copenhagen-sydhavn-offenbachsvej-31-3150k
+
+### Apartamento de 72 m² de 4 habitaciones con ascensor y balcón orientado al suroeste, Nørrebro, Copenhague
+
+715.175 € · Nørrebro, Copenhagen · 72 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-02
+
+Un apartamento de 72 m² en la tercera planta de un edificio bien gestionado con ascensor: tres dormitorios normales, una gran cocina-comedor luminosa y un balcón orientado al suroeste.
+
+https://realhunt.co/es/deal/dk-copenhagen-norrebro-tagensvej-47-5345k

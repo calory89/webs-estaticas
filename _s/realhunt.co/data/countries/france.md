@@ -89,70 +89,6 @@ This fully renovated house has been rewired, replumbed and fitted with full doub
 
 https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k
 
-### Stone country house from 1550 with a mezzanine and 1,686 m² of land in Nieuil, Charente
-
-€109,760 · Nieuil, Charente · 116 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A stone country house dating from 1550 in a quiet hamlet, 5 km from shops. It was renovated between 2005 and 2010: the old part keeps a living room with a big fireplace and a bedroom, the renovated part has an open fitted kitchen, a shower room and a mezzanine under the roof. Semi-detached, on 1,686 m² of land with trees. Asking €109,760, about €946/m².
-
-https://realhunt.co/deal/fr-nieuil-109k-mo5052
-
-### Fully renovated 19th-century longère on one level with garage in Lencloître, Vienne
-
-€123,000 · Lencloître, Vienne · 102 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A 19th-century longère, fully renovated and all on one level. East and west light fills a living room, lounge and dining room; the modern kitchen is separate. Two bedrooms, a laundry, a garage and a 620 m² garden with a terrace. Energy rating D. Asking €123,000, about €1,206/m².
-
-https://realhunt.co/deal/fr-lencloitre-123k-157528
-
-### Renovated stone house with a 60 m² living space and mezzanine near Villefagnan, Charente
-
-€125,000 · Villefagnan, Charente · 153 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A well renovated stone house in a hamlet 2 km from Villefagnan and 7 km from Ruffec. The 60 m² living space has a 12 kW wood stove and an open fitted kitchen with a 12.5 m² pantry. A bedroom, a walk-in shower room and a WC are on the ground floor; a 19.5 m² mezzanine and two more bedrooms upstairs. 153 m² on a 1,334 m² plot. Energy rating D. Asking €125,000, about €817/m².
-
-https://realhunt.co/deal/fr-villefagnan-125k-152329
-
-### Renovated stone house with open countryside views and a heat pump near Saint-Vaury, Creuse
-
-€136,250 · near Saint-Vaury, Creuse · 98 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A renovated stone house with a wide open view over the Creuse countryside. Dining room with fitted kitchen, a lounge and a shower room downstairs; a landing office, two bedrooms and a second shower room upstairs. Air-to-air heat pump on the ground floor, compliant drainage and energy rating C. 931 m² of land. Asking €136,250, about €1,390/m².
-
-https://realhunt.co/deal/fr-saint-vaury-136k-559424
-
-### Renovated old house with stone walls and terracotta floors in the Perche, 3 minutes from Nogent-le-Rotrou
-
-€137,900 · Val-au-Perche, Orne · 81 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A renovated old house in a hamlet of only three houses, with an open view, three minutes from Nogent-le-Rotrou. The living room keeps its terracotta tiles and stone walls, with a pellet stove and an open fitted kitchen. Three bedrooms and a shower room upstairs. A front courtyard and a small garden with trees on 386 m². Energy rating D. Asking €137,900, about €1,702/m².
-
-https://realhunt.co/deal/fr-val-au-perche-137k-446720
-
-### Former level-crossing keeper's house renovated in 2023 on 1,824 m² in Bergerac, Dordogne
-
-€139,000 · Bergerac, Dordogne · 77 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-An old level-crossing keeper's house, 2.5 km from the centre of Bergerac, fully renovated in 2023. Downstairs a fully equipped kitchen opens to the dining room, with a bedroom, a shower room and a laundry on the same level. Upstairs a landing room for an office and a large bedroom. The fenced 1,824 m² plot has a well and a vaulted cellar. Energy rating D. Asking €139,000, about €1,805/m².
-
-https://realhunt.co/deal/fr-bergerac-139k-175736
-
-### Brick house with a 2019 living-room extension, garden and garage in Ohain, Avesnois
-
-€148,400 · Ohain, Nord · 106 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A semi-detached brick house in the green Avesnois, next to the Belgian border. The living space with dining area, kitchen and lounge sits in an extension built in 2019, with a shower room on the same floor. Three bedrooms upstairs. PVC double glazing throughout, mains drainage and a redone electrical panel. Terrace, garden, a large garage and parking on 490 m². Energy rating D. Asking €148,400, about €1,400/m².
-
-https://realhunt.co/deal/fr-ohain-148k-150454
-
-### Fully renovated 250 m² house from 1900 with five bedrooms in La Courtine, Creuse
-
-€149,000 · La Courtine, Creuse · 250 m² · 5 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A traditional house from 1900, fully renovated, in a village with all services. A large bright living room, an open fitted kitchen, a bedroom and a shower room make a complete ground floor. Four bedrooms and a second shower room upstairs, and one more room on the top floor. Built over a cellar with a boiler room and workshop, with a tended garden of 876 m². Energy rating D. Asking €149,000, about €596/m².
-
-https://realhunt.co/deal/fr-la-courtine-149k-115059
-
 ### Renovated three-level house with an energy rating C in Decazeville, Aveyron
 
 €49,980 · Decazeville, Aveyron · 116 m² · 3 bedrooms · RealHunt score 90 · added 2026-10-14
@@ -208,6 +144,14 @@ https://realhunt.co/deal/fr-le-neufour-restored-timber-house-garden-terrace-95k
 Detached house with 132 m2 of living space, 2 bedrooms and a roof in good condition. The ground floor has a living room, kitchen with dining area, bedroom, bathroom and separate toilet, and the first floor has a mezzanine bedroom. Outside, a 1930 m2 garden sits behind the house with a laid terrace and two barns of about 80 m2 each plus two smaller barns. Wood heating and a fireplace are listed, and St Sulpice-Les-Feuilles is a 5-minute drive away. Asking €98,975, about €750/m².
 
 https://realhunt.co/deal/fr-les-grands-chezeaux-detached-house-barns-garden-98k
+
+### Fully renovated 250 m² house from 1900 with five bedrooms in La Courtine, Creuse
+
+€149,000 · La Courtine, Creuse · 250 m² · 5 bedrooms · RealHunt score 89 · added 2026-11-14
+
+A traditional house from 1900, fully renovated, in a village with all services. A large bright living room, an open fitted kitchen, a bedroom and a shower room make a complete ground floor. Four bedrooms and a second shower room upstairs, and one more room on the top floor. Built over a cellar with a boiler room and workshop, with a tended garden of 876 m². Energy rating D. Asking €149,000, about €596/m².
+
+https://realhunt.co/deal/fr-la-courtine-149k-115059
 
 ### Renovated 2-bedroom house with cellar and balcony in Marcillat-en-Combraille, Allier
 
@@ -273,6 +217,14 @@ This three-storey house is a maison bourgeoise with four bedrooms and 202 m2 of 
 
 https://realhunt.co/deal/fr-fenioux-three-storey-house-sauna-terrace-125k
 
+### Renovated stone house with a 60 m² living space and mezzanine near Villefagnan, Charente
+
+€125,000 · Villefagnan, Charente · 153 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-14
+
+A well renovated stone house in a hamlet 2 km from Villefagnan and 7 km from Ruffec. The 60 m² living space has a 12 kW wood stove and an open fitted kitchen with a 12.5 m² pantry. A bedroom, a walk-in shower room and a WC are on the ground floor; a 19.5 m² mezzanine and two more bedrooms upstairs. 153 m² on a 1,334 m² plot. Energy rating D. Asking €125,000, about €817/m².
+
+https://realhunt.co/deal/fr-villefagnan-125k-152329
+
 ### Two-level 4-bedroom house with garden and garage in Buxières-sous-les-Côtes, Meuse, Lorraine
 
 €125,000 · Buxières-sous-les-Côtes, Meuse, Lorraine · 170 m² · 4 bedrooms · RealHunt score 88 · added 2026-11-28
@@ -321,6 +273,14 @@ This renovated house on medieval foundations is suitable for all year living. It
 
 https://realhunt.co/deal/fr-sanxay-renovated-village-house-wine-cellar-86k
 
+### Stone country house from 1550 with a mezzanine and 1,686 m² of land in Nieuil, Charente
+
+€109,760 · Nieuil, Charente · 116 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-14
+
+A stone country house dating from 1550 in a quiet hamlet, 5 km from shops. It was renovated between 2005 and 2010: the old part keeps a living room with a big fireplace and a bedroom, the renovated part has an open fitted kitchen, a shower room and a mezzanine under the roof. Semi-detached, on 1,686 m² of land with trees. Asking €109,760, about €946/m².
+
+https://realhunt.co/deal/fr-nieuil-109k-mo5052
+
 ### Character 5-bedroom townhouse with enclosed garden in Saint-Fraimbault, Orne, Normandy
 
 €112,500 · Saint-Fraimbault, Orne, Normandy · 177 m² · 5 bedrooms · RealHunt score 87 · added 2026-11-28
@@ -336,6 +296,14 @@ https://realhunt.co/deal/fr-saint-fraimbault-character-townhouse-garden-lakeside
 This house in the village of Antugnac offers approximately 160 m2 of living space on three levels. It has three bedrooms, a 26 m2 ground floor room, a 23 m2 living room, a 17.75 m2 dining room and a 10.73 m2 open-plan kitchen. Outdoor features include a rear garden, a front courtyard, a large garage, one parking space, 5,167 sq ft of land and two stone outbuildings. The village is about 40 minutes from Carcassonne and its airport, and less than an hour from the Pyrenees. Asking €115,000, about €719/m².
 
 https://realhunt.co/deal/fr-antugnac-family-house-garden-garage-115k
+
+### Fully renovated 19th-century longère on one level with garage in Lencloître, Vienne
+
+€123,000 · Lencloître, Vienne · 102 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-14
+
+A 19th-century longère, fully renovated and all on one level. East and west light fills a living room, lounge and dining room; the modern kitchen is separate. Two bedrooms, a laundry, a garage and a 620 m² garden with a terrace. Energy rating D. Asking €123,000, about €1,206/m².
+
+https://realhunt.co/deal/fr-lencloitre-123k-157528
 
 ### Family house with garage, fireplace and 400 m² plot in Ambrières-les-Vallées, Mayenne
 
@@ -1145,6 +1113,14 @@ This character house in Gannay-sur-Loire offers 175 m2 of living space and three
 
 https://realhunt.co/deal/fr-gannay-sur-loire-character-house-garden-garage-129k
 
+### Renovated stone house with open countryside views and a heat pump near Saint-Vaury, Creuse
+
+€136,250 · near Saint-Vaury, Creuse · 98 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-14
+
+A renovated stone house with a wide open view over the Creuse countryside. Dining room with fitted kitchen, a lounge and a shower room downstairs; a landing office, two bedrooms and a second shower room upstairs. Air-to-air heat pump on the ground floor, compliant drainage and energy rating C. 931 m² of land. Asking €136,250, about €1,390/m².
+
+https://realhunt.co/deal/fr-saint-vaury-136k-559424
+
 ### Renovated 4-bedroom cottage with barn and garden in Darnac, Limousin
 
 €136,250 · Darnac, Limousin · 121 m² · 4 bedrooms · RealHunt score 83 · added 2026-11-28
@@ -1448,6 +1424,14 @@ https://realhunt.co/deal/fr-aspet-move-in-ready-house-garden-140k
 Semi-detached house on the edge of the village of Cercoux, suitable as a main or secondary residence. It has three double bedrooms, a living room and a dining room with wood-burning stoves, a kitchen and a family bathroom. Outdoors there is a partly fenced garden, a 3,400 m2 plot with an orchard, a 20 m2 south-facing veranda and a 60 m2 detached barn. Within walking distance of the village are a restaurant, bakery, supermarket, medical centre, school and garage. Asking €148,000, about €1,028/m².
 
 https://realhunt.co/deal/fr-cercoux-semi-detached-house-orchard-barn-148k
+
+### Brick house with a 2019 living-room extension, garden and garage in Ohain, Avesnois
+
+€148,400 · Ohain, Nord · 106 m² · 3 bedrooms · RealHunt score 82 · added 2026-11-14
+
+A semi-detached brick house in the green Avesnois, next to the Belgian border. The living space with dining area, kitchen and lounge sits in an extension built in 2019, with a shower room on the same floor. Three bedrooms upstairs. PVC double glazing throughout, mains drainage and a redone electrical panel. Terrace, garden, a large garage and parking on 490 m². Energy rating D. Asking €148,400, about €1,400/m².
+
+https://realhunt.co/deal/fr-ohain-148k-150454
 
 ### Well maintained 4-bedroom townhouse with garden and terrace in Richelieu, Indre-et-Loire
 
@@ -1769,6 +1753,14 @@ This village house in a quiet setting offers 118 m² of living space over two fl
 
 https://realhunt.co/deal/fr-saint-pierre-de-maille-village-house-fireplace-garden-138k
 
+### Former level-crossing keeper's house renovated in 2023 on 1,824 m² in Bergerac, Dordogne
+
+€139,000 · Bergerac, Dordogne · 77 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-14
+
+An old level-crossing keeper's house, 2.5 km from the centre of Bergerac, fully renovated in 2023. Downstairs a fully equipped kitchen opens to the dining room, with a bedroom, a shower room and a laundry on the same level. Upstairs a landing room for an office and a large bedroom. The fenced 1,824 m² plot has a well and a vaulted cellar. Energy rating D. Asking €139,000, about €1,805/m².
+
+https://realhunt.co/deal/fr-bergerac-139k-175736
+
 ### Renovated 3-bedroom house with garden and terrace in Montluçon, Allier
 
 €139,000 · Montluçon, Allier · 115 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-28
@@ -2032,6 +2024,14 @@ https://realhunt.co/deal/fr-prats-de-mollo-la-preste-farmhouse-garden-cellar-wor
 Charming stone house in the heart of the village of Saint-Martial-de-Gimel, close to amenities. The home has 110 m2 of living space, 3 bedrooms and 2 bathrooms, plus separate toilets, a kitchen opening onto a balcony and a bright living room with dining area. Outdoor and extra features include a terrace, land, a garage, a workshop, an outbuilding, a cellar and an attic. Heating is by wood stove, electric underfloor heating and reversible air conditioning, and the windows are double-glazed. Asking €135,000, about €1,227/m².
 
 https://realhunt.co/deal/fr-saint-martial-de-gimel-stone-village-house-workshop-135k
+
+### Renovated old house with stone walls and terracotta floors in the Perche, 3 minutes from Nogent-le-Rotrou
+
+€137,900 · Val-au-Perche, Orne · 81 m² · 3 bedrooms · RealHunt score 80 · added 2026-11-14
+
+A renovated old house in a hamlet of only three houses, with an open view, three minutes from Nogent-le-Rotrou. The living room keeps its terracotta tiles and stone walls, with a pellet stove and an open fitted kitchen. Three bedrooms and a shower room upstairs. A front courtyard and a small garden with trees on 386 m². Energy rating D. Asking €137,900, about €1,702/m².
+
+https://realhunt.co/deal/fr-val-au-perche-137k-446720
 
 ### 3-bedroom stone house with garden and garage in Langast, Brittany
 

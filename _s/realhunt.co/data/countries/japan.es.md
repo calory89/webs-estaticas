@@ -51,9 +51,17 @@ Guía completa: https://realhunt.co/es/guide/japan
 
 ## Las 30 casas, de mejor a peor nota
 
+### Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano
+
+15.930 € · Misasa, Saku, Nagano · 106 m² · 3 dormitorios · nota RealHunt 94 · añadida el 2026-11-02
+
+Una villa de 1991 de 106 m² con 3 habitaciones en una parcela de 897 m² en propiedad en la urbanización de vacaciones Misasa, a 330 m del lago Misasa y a 25 minutos en coche de la estación de tren bala de Sakudaira. Sala de estar luminosa que se abre a un balcón entre los alerce, dos plantas que funcionan como unidades separadas. Lista para mudarse; cuota de urbanización ¥12.000 anuales para residentes. Precio de venta ¥2,8 millones, aproximadamente €15.900.
+
+https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899
+
 ### Chalet de montaña con estufa de leña y altillo en el bosque de Hida
 
-7.400 € · Shokawa, Takayama, Gifu · 94 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
+7.400 € · Shokawa, Takayama, Gifu · 94 m² · 2 dormitorios · nota RealHunt 93 · añadida el 2026-11-02
 
 Un chalet de dos plantas de 1992 de 93 m² en una parcela de 558 m² en propiedad absoluta en una urbanización de casas de vacaciones gestionada en Shokawa, Takayama (Gifu). Salón de doble altura con una estufa de leña y un altillo abierto, cocina equipada, un dormitorio de tatami, y se vende con lo que hay dentro. Cuota de urbanización aproximadamente ¥11.000 al mes. Precio de salida ¥1.3 millones, aproximadamente €7.400.
 
@@ -67,53 +75,21 @@ Una cabaña de una sola planta de 1982 de 66 m² en una parcela de 1.587 m² en 
 
 https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694
 
-### Cabaña de troncos amueblada sobre pilotes con terraza en el bosque de Hida
-
-11.380 € · Shokawa, Takayama, Gifu · 53 m² · 1 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
-
-Una cabaña de troncos de 1999 de 53 m² en una parcela de 332 m² en propiedad en una urbanización de bosque gestionado en Shokawa, Takayama. Sala de estar abierta bajo un altillo, cocina y baño con paredes de troncos, y una terraza de madera entre los árboles. Se vende amueblada con electrodomésticos, agua incluida en la cuota de urbanización de aproximadamente ¥11.000 mensuales. Precio de venta ¥2 millones, aproximadamente €11.400.
-
-https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929
-
-### Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano
-
-15.930 € · Misasa, Saku, Nagano · 106 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
-
-Una villa de 1991 de 106 m² con 3 habitaciones en una parcela de 897 m² en propiedad en la urbanización de vacaciones Misasa, a 330 m del lago Misasa y a 25 minutos en coche de la estación de tren bala de Sakudaira. Sala de estar luminosa que se abre a un balcón entre los alerce, dos plantas que funcionan como unidades separadas. Lista para mudarse; cuota de urbanización ¥12.000 anuales para residentes. Precio de venta ¥2,8 millones, aproximadamente €15.900.
-
-https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899
-
-### Casa de 3 dormitorios completamente renovada en Gifu con cocina nueva de fábrica
-
-18.770 € · Akutami, Gifu · 69 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
-
-Una casa de 69 m² con 3 dormitorios y un salón-comedor de 20 m² en una parcela de 127 m² en propiedad absoluta en Akutami, ciudad de Gifu. Completamente renovada en 2024: cocina nueva, aseo y lavabo nuevos, pisos y paredes nuevos, además aparcamiento gratuito. Lista para entrar a vivir. Precio de salida ¥3.3 millones, aproximadamente €18.800.
-
-https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953
-
-### Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama
-
-19.910 € · Inami, Wakayama · 70 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
-
-Una casa de vacaciones de dos plantas de 1996 de 70 m² en la urbanización Kinosato en Inami, Wakayama, popular entre pescadores de mar. Sala-cocina forrada de madera con grandes ventanas sobre las colinas, una habitación de tatami y aparcamiento. La piscina de la urbanización y las pistas de tenis están a 70 m y la costa está a corta distancia en coche. Precio de venta ¥3,5 millones, aproximadamente €19.900.
-
-https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430
-
 ### Cabaña forestal revestida de cedro renovada en 2023, con una plataforma y una gran habitación de altillo
 
-22.750 € · Shinkoji Village, Agano, Niigata · 75 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
+22.750 € · Shinkoji Village, Agano, Niigata · 75 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-02
 
 Una cabaña de 2004 de 75 m² en una parcela de 165 m² en propiedad absoluta en un pueblo de vacaciones forestal en Agano, Niigata. Paredes de cedro en toda la propiedad, 3 habitaciones más una habitación de altillo de 20 tatamis, una plataforma de madera y aparcamiento. Renovada en diciembre de 2023; el agua de aguas termales puede conectarse como opción. Precio de salida ¥4 millones, aproximadamente €22.800.
 
 https://realhunt.co/es/deal/jp-agano-forest-cabin-23k-775004
 
-### Villa de dos plantas renovada en el bosque del Monte Akagi, Gunma
+### Casa de 3 dormitorios completamente renovada en Gifu con cocina nueva de fábrica
 
-27.870 € · Kasukawa, Maebashi, Gunma · 70 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
+18.770 € · Akutami, Gifu · 69 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-02
 
-Una villa de 1996 de 70 m² en una parcela de 302 m² en propiedad absoluta en las laderas bajas del Monte Akagi, Maebashi. Renovada: salón-cocina luminoso, habitación de tatami y un dormitorio en el piso superior, aparcamiento. Campos de golf, un camping y aguas termales cercanos. Cuota de urbanización aproximadamente ¥48.000 al año incluyendo agua. Precio de salida ¥4.9 millones, aproximadamente €27.900.
+Una casa de 69 m² con 3 dormitorios y un salón-comedor de 20 m² en una parcela de 127 m² en propiedad absoluta en Akutami, ciudad de Gifu. Completamente renovada en 2024: cocina nueva, aseo y lavabo nuevos, pisos y paredes nuevos, además aparcamiento gratuito. Lista para entrar a vivir. Precio de salida ¥3.3 millones, aproximadamente €18.800.
 
-https://realhunt.co/es/deal/jp-akagi-villa-28k-082879
+https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953
 
 ### Casa japonesa con jardín de sakura
 
@@ -122,6 +98,22 @@ https://realhunt.co/es/deal/jp-akagi-villa-28k-082879
 Construida en 1977, esta casa de madera de una planta con encanto tiene una amplia distribución 6DK con cinco habitaciones de estilo japonés y un dormitorio occidental, con 141㎡ de superficie habitable en una parcela generosa de 430㎡.
 
 https://realhunt.co/es/deal/DbbD15oDKLz
+
+### Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama
+
+19.910 € · Inami, Wakayama · 70 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-11-02
+
+Una casa de vacaciones de dos plantas de 1996 de 70 m² en la urbanización Kinosato en Inami, Wakayama, popular entre pescadores de mar. Sala-cocina forrada de madera con grandes ventanas sobre las colinas, una habitación de tatami y aparcamiento. La piscina de la urbanización y las pistas de tenis están a 70 m y la costa está a corta distancia en coche. Precio de venta ¥3,5 millones, aproximadamente €19.900.
+
+https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430
+
+### Cabaña de troncos amueblada sobre pilotes con terraza en el bosque de Hida
+
+11.380 € · Shokawa, Takayama, Gifu · 53 m² · 1 dormitorios · nota RealHunt 88 · añadida el 2026-11-02
+
+Una cabaña de troncos de 1999 de 53 m² en una parcela de 332 m² en propiedad en una urbanización de bosque gestionado en Shokawa, Takayama. Sala de estar abierta bajo un altillo, cocina y baño con paredes de troncos, y una terraza de madera entre los árboles. Se vende amueblada con electrodomésticos, agua incluida en la cuota de urbanización de aproximadamente ¥11.000 mensuales. Precio de venta ¥2 millones, aproximadamente €11.400.
+
+https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929
 
 ### Casita en la ladera sobre el mar, a dos minutos de la playa
 
@@ -226,6 +218,14 @@ https://realhunt.co/es/deal/DcbA4gjAVct
 Esta casa monísima en Japón viene con playa privada por solo 61.000 $. En la tranquila costa de Wakayama, esta casa de madera 5DK con encanto es una oportunidad asequible para abrazar un estilo de vida más pausado y rodeado de naturaleza.
 
 https://realhunt.co/es/deal/DcEQh3AjBbN
+
+### Villa de dos plantas renovada en el bosque del Monte Akagi, Gunma
+
+27.870 € · Kasukawa, Maebashi, Gunma · 70 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-11-02
+
+Una villa de 1996 de 70 m² en una parcela de 302 m² en propiedad absoluta en las laderas bajas del Monte Akagi, Maebashi. Renovada: salón-cocina luminoso, habitación de tatami y un dormitorio en el piso superior, aparcamiento. Campos de golf, un camping y aguas termales cercanos. Cuota de urbanización aproximadamente ¥48.000 al año incluyendo agua. Precio de salida ¥4.9 millones, aproximadamente €27.900.
+
+https://realhunt.co/es/deal/jp-akagi-villa-28k-082879
 
 ### Casa familiar construida por Misawa con vista parcial al mar en la isla de Awaji, Hyogo
 

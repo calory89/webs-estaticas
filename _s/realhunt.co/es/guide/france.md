@@ -31,10 +31,10 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 
 - [39.950 € · Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · nota 92 · 171 m² · 3 dorm.
 - [95.700 € · Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · nota 92 · 238 m² · 4 dorm.
-- [148.400 € · Casa de ladrillo con ampliación del salón de 2019, jardín y garaje en Ohain, Avesnois](https://realhunt.co/es/deal/fr-ohain-148k-150454) · Ohain, Nord · nota 91 · 106 m² · 3 dorm.
-- [137.900 € · Casa antigua renovada con muros de piedra y suelos de barro en el Perche, a 3 minutos de Nogent-le-Rotrou](https://realhunt.co/es/deal/fr-val-au-perche-137k-446720) · Val-au-Perche, Orne · nota 91 · 81 m² · 3 dorm.
-- [123.000 € · Longère del siglo XIX totalmente renovada en una planta con garaje en Lencloître, Vienne](https://realhunt.co/es/deal/fr-lencloitre-123k-157528) · Lencloître, Vienne · nota 91 · 102 m² · 2 dorm.
-- [139.000 € · Antigua casa de guardabarrera renovada en 2023 con 1.824 m² en Bergerac, Dordogne](https://realhunt.co/es/deal/fr-bergerac-139k-175736) · Bergerac, Dordogne · nota 91 · 77 m² · 2 dorm.
+- [100.000 € · Casa familiar de 4 dormitorios totalmente reformada con jardín y garajes en Magnac-Laval, Limusín](https://realhunt.co/es/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · nota 91 · 158 m² · 4 dorm.
+- [59.400 € · Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron](https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · nota 91 · 132 m² · 2 dorm.
+- [99.999 € · Casa renovada de 4 dormitorios con patio y granero en Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/es/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · nota 91 · 180 m² · 4 dorm.
+- [49.980 € · Casa reformada de tres plantas con certificado C en Decazeville, Aveyron](https://realhunt.co/es/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · nota 90 · 116 m² · 3 dorm.
 
 [Las 307 casas en Francia](https://realhunt.co/es/homes/france)
 

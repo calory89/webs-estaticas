@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [68.751 € · Casa con gran jardín, vidrieras y taller en Conneautville, Pensilvania](https://realhunt.co/es/deal/us-conneautville-stained-glass-woodwork-yard-house-69k) · Conneautville, Pensilvania · nota 93 · 140 m² · 3 dorm.
 - [223.300 € · Casa victoriana de 1889 renovada con porche delantero profundo en Lynchburg, Virginia](https://realhunt.co/es/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k) · Lynchburg, Virginia · nota 93 · 289 m² · 3 dorm.
 
-[Las 114 casas en Estados Unidos](https://realhunt.co/homes/united-states)
+[Las 114 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 
 [Gastos, impuestos y fuentes de Estados Unidos](https://realhunt.co/es/costs/united-states) · [Calculadora de gastos de compra para Estados Unidos](https://realhunt.co/es/buying-costs/united-states) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

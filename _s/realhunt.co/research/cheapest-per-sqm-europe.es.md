@@ -11,13 +11,13 @@ Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Puesto | Casa | Lugar | Precio | Superficie | €/m² | Nota |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Casa con carácter de 1926 con spa completo, sauna y calefacción geotérmica](https://realhunt.co/es/deal/DdAqg70oDDj) | Bjurholm, Västerbotten, Sweden | 99.000 € | 680 m² | 146 € | 85 |
-| 2 | [Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976) | Sangineto, Cosenza, Calabria | 22.000 € | 108 m² | 204 € | 91 |
+| 2 | [Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976) | Sangineto, Cosenza, Calabria | 22.000 € | 108 m² | 204 € | 93 |
 | 3 | [Casa de campo de 4 dormitorios para reformar con anexos cerca de Thorup Strand, Jutlandia Septentrional](https://realhunt.co/es/deal/dk-vester-thorup-country-house-outbuildings-27k) | Vester Thorup, North Jutland | 26.700 € | 123 m² | 217 € | 91 |
 | 4 | [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775) | Bussière-Poitevine, Haute-Vienne | 39.950 € | 171 m² | 234 € | 92 |
-| 5 | [Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel](https://realhunt.co/es/deal/es-torre-los-negros-63k-028057) | Torre los Negros, Teruel | 63.000 € | 256 m² | 246 € | 91 |
+| 5 | [Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel](https://realhunt.co/es/deal/es-torre-los-negros-63k-028057) | Torre los Negros, Teruel | 63.000 € | 256 m² | 246 € | 93 |
 | 6 | [Casa de 5 dormitorios con vistas a la montaña en Parres](https://realhunt.co/es/deal/es-parres-90k-15042) | Parres, Asturias, Spain | 90.000 € | 355 m² | 254 € | 90 |
 | 7 | [Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k) | Freineda, Guarda | 112.500 € | 418 m² | 269 € | 93 |
-| 8 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718) | Líjar, Almería | 69.000 € | 237 m² | 291 € | 91 |
+| 8 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718) | Líjar, Almería | 69.000 € | 237 m² | 291 € | 95 |
 | 9 | [Casa renovada de 4 dormitorios con sótano en Vestervig, Jutlandia Septentrional](https://realhunt.co/es/deal/dk-vestervig-renovated-villa-centre-77k) | Vestervig, North Jutland | 77.000 € | 262 m² | 294 € | 94 |
 | 10 | [Casa de 5 dormitorios con terraza en Cehegín](https://realhunt.co/es/deal/es-cehegin-59k-77832) | Cehegín, Murcia, Spain | 59.900 € | 200 m² | 300 € | 88 |
 | 11 | [Piso de dos dormitorios con terraza en un pueblo histórico toscano](https://realhunt.co/es/deal/DdSm-JkiJem) | Montieri, Grosseto, Tuscany, Italy | 16.000 € | 51 m² | 314 € | 82 |

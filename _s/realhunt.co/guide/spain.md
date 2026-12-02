@@ -29,12 +29,12 @@ Tax on rental income: Non-residents: EU/EEA 19% on net income; non-EU 24% on gro
 
 ### Best homes in Spain
 
+- [€69,000 · Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718) · Líjar, Almería · score 95 · 237 m² · 4 bed
 - [€55,000 · Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380) · Rossell, Baix Maestrat (Castellón) · score 94 · 120 m² · 5 bed
 - [€59,000 · 5-bedroom house with terrace in Sorvilán](https://realhunt.co/deal/es-sorvilan-59k-76765) · Sorvilán, Granada, Spain · score 94 · 147 m² · 5 bed
+- [€63,000 · Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel](https://realhunt.co/deal/es-torre-los-negros-63k-028057) · Torre los Negros, Teruel · score 93 · 256 m² · 4 bed
 - [€63,500 · 2-bedroom country house with terrace in Benizalón](https://realhunt.co/deal/es-benizalon-63k-44767) · Benizalón, Almería, Spain · score 92 · 114 m² · 2 bed
 - [€39,000 · 3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637) · Nacimiento, Almería, Spain · score 92 · 100 m² · 3 bed
-- [€91,000 · 4-bedroom house with terrace in Alozaina](https://realhunt.co/deal/es-alozaina-91k-40320) · Alozaina, Málaga, Spain · score 92 · 175 m² · 4 bed
-- [€150,000 · Village house with a plant-filled terrace facing Castalla castle, with garage](https://realhunt.co/deal/es-castalla-150k-388079) · Castalla, Alicante · score 91 · 165 m² · 3 bed
 
 [All 172 homes in Spain](https://realhunt.co/homes/spain)
 

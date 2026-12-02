@@ -8,11 +8,9 @@ Actualizado el 2 de diciembre de 2026
 
 ### Precios cambiados para coincidir con el anuncio
 
-El precio de salida en RealHunt cambió en estas casas: la revisión nocturna leyó un precio nuevo en el anuncio original dos días distintos, o una persona lo corrigió. De la más reciente a la más antigua (15).
+El precio de salida en RealHunt cambió en estas casas: la revisión nocturna leyó un precio nuevo en el anuncio original dos días distintos, o una persona lo corrigió. De la más reciente a la más antigua (13).
 
 Fecha | Casa | Antes | Después
-2 de diciembre de 2026 | [Casa de campo lista para entrar a vivir con jardín y dependencia en Nouzerines, Creuse](https://realhunt.co/es/deal/fr-nouzerines-ready-country-house-outbuilding-109k) | 109.900 € | 98.000 €
-2 de diciembre de 2026 | [Casa familiar con garaje, chimenea y parcela de 400 m² en Ambrières-les-Vallées, Mayenne](https://realhunt.co/es/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k) | 132.000 € | 130.000 €
 19 de noviembre de 2026 | [La histórica Savage House: casa victoriana blanca con porche de encaje](https://realhunt.co/es/deal/us-north-carolina-victorian-170k) | 151.000 € | 153.900 €
 19 de noviembre de 2026 | [A-frame bien cuidada en 1 hectárea en la península superior de Michigan](https://realhunt.co/es/deal/us-michigan-a-frame-2-5-acres-160k) | 142.200 € | 173.100 €
 19 de noviembre de 2026 | [Casa a la orilla del río en French Island con vistas al Penobscot](https://realhunt.co/es/deal/us-maine-old-town-riverfront-185k) | 164.400 € | 159.400 €

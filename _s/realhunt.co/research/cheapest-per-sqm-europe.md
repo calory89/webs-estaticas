@@ -11,13 +11,13 @@ Updated 2 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest
 | Rank | Home | Place | Price | Size | €/m² | Score |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [1926 character home with a full home spa, sauna and geothermal heating](https://realhunt.co/deal/DdAqg70oDDj) | Bjurholm, Västerbotten, Sweden | €99,000 | 680 m² | €146 | 85 |
-| 2 | [Four-level village house with sea and mountain views in Sangineto, Calabria](https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976) | Sangineto, Cosenza, Calabria | €22,000 | 108 m² | €204 | 91 |
+| 2 | [Four-level village house with sea and mountain views in Sangineto, Calabria](https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976) | Sangineto, Cosenza, Calabria | €22,000 | 108 m² | €204 | 93 |
 | 3 | [4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k) | Vester Thorup, North Jutland | €26,700 | 123 m² | €217 | 91 |
 | 4 | [171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775) | Bussière-Poitevine, Haute-Vienne | €39,950 | 171 m² | €234 | 92 |
-| 5 | [Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel](https://realhunt.co/deal/es-torre-los-negros-63k-028057) | Torre los Negros, Teruel | €63,000 | 256 m² | €246 | 91 |
+| 5 | [Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel](https://realhunt.co/deal/es-torre-los-negros-63k-028057) | Torre los Negros, Teruel | €63,000 | 256 m² | €246 | 93 |
 | 6 | [5-bedroom house with mountain views in Parres](https://realhunt.co/deal/es-parres-90k-15042) | Parres, Asturias, Spain | €90,000 | 355 m² | €254 | 90 |
 | 7 | [In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k) | Freineda, Guarda | €112,500 | 418 m² | €269 | 93 |
-| 8 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718) | Líjar, Almería | €69,000 | 237 m² | €291 | 91 |
+| 8 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718) | Líjar, Almería | €69,000 | 237 m² | €291 | 95 |
 | 9 | [Renovated 4-bedroom house with cellar in Vestervig, North Jutland](https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k) | Vestervig, North Jutland | €77,000 | 262 m² | €294 | 94 |
 | 10 | [5-bedroom house with terrace in Cehegín](https://realhunt.co/deal/es-cehegin-59k-77832) | Cehegín, Murcia, Spain | €59,900 | 200 m² | €300 | 88 |
 | 11 | [Two-bedroom apartment with terrace in a historic Tuscan village](https://realhunt.co/deal/DdSm-JkiJem) | Montieri, Grosseto, Tuscany, Italy | €16,000 | 51 m² | €314 | 82 |

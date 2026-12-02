@@ -48,6 +48,14 @@ Full guide: https://realhunt.co/guide/spain
 
 ## The 172 homes, best score first
 
+### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
+
+€69,000 · Líjar, Almería · 237 m² · 4 bedrooms · RealHunt score 95 · added 2026-11-14
+
+A roomy village house in excellent condition and ready to move into. Four bedrooms, a bathroom, several sitting areas and several terraces with views over the village and the hills. Líjar has a small supermarket, a doctor, bars and restaurants; Albox is 20 to 25 minutes by car. Asking €69,000, about €291/m².
+
+https://realhunt.co/deal/es-lijar-69k-658718
+
 ### Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón
 
 €55,000 · Rossell, Baix Maestrat (Castellón) · 120 m² · 5 bedrooms · RealHunt score 94 · added 2026-10-14
@@ -63,6 +71,14 @@ https://realhunt.co/deal/es-rossell-55k-187471380
 €59,000 for 147 m² and 5 bedrooms in Sorvilán (Granada), about €401/m². About 8 km from the coast (straight line). With terrace and mountain views. Ready to move in: listed as renovated, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-sorvilan-59k-76765
+
+### Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel
+
+€63,000 · Torre los Negros, Teruel · 256 m² · 4 bedrooms · RealHunt score 93 · added 2026-11-14
+
+A bright house ready to move into in Torre los Negros. The entrance patio keeps its Aragonese stone floor; the ground floor has a large living and dining room, a kitchen, a laundry room and a full bathroom. Two double bedrooms with alcoves on the first floor and two attic rooms under old beams above. Outside space for barbecues and a covered area. Asking €63,000, about €246/m².
+
+https://realhunt.co/deal/es-torre-los-negros-63k-028057
 
 ### 3-bedroom house with terrace in Nacimiento
 
@@ -96,14 +112,6 @@ A charming village house from 1900, fully renovated with a brand-new roof, keepi
 
 https://realhunt.co/deal/es-murtas-49k-185398398
 
-### Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel
-
-€63,000 · Torre los Negros, Teruel · 256 m² · 4 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A bright house ready to move into in Torre los Negros. The entrance patio keeps its Aragonese stone floor; the ground floor has a large living and dining room, a kitchen, a laundry room and a full bathroom. Two double bedrooms with alcoves on the first floor and two attic rooms under old beams above. Outside space for barbecues and a covered area. Asking €63,000, about €246/m².
-
-https://realhunt.co/deal/es-torre-los-negros-63k-028057
-
 ### Sunny three-bedroom flat with sea and mountain views in Cariño
 
 €65,000 · Cariño (A Coruña) · 92 m² · 3 bedrooms · RealHunt score 91 · added 2026-10-14
@@ -111,14 +119,6 @@ https://realhunt.co/deal/es-torre-los-negros-63k-028057
 A roomy 92 m² furnished flat in the middle of Cariño, about 180 m from the beach and promenade: a hallway with a built-in wardrobe, a large kitchen, a living-dining room with a fireplace and a balcony looking at the sea and the mountains, three bedrooms and two shower rooms. Every room is exterior. New PVC double-glazed windows, solid wooden doors and tiled floors. Third floor with no lift; everything you need is on the flat within walking distance. Asking €65,000, about €707/m².
 
 https://realhunt.co/deal/es-carino-65k-186545953
-
-### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
-
-€69,000 · Líjar, Almería · 237 m² · 4 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A roomy village house in excellent condition and ready to move into. Four bedrooms, a bathroom, several sitting areas and several terraces with views over the village and the hills. Líjar has a small supermarket, a doctor, bars and restaurants; Albox is 20 to 25 minutes by car. Asking €69,000, about €291/m².
-
-https://realhunt.co/deal/es-lijar-69k-658718
 
 ### A white village home with a Sierra de Baza roof terrace
 
@@ -128,14 +128,6 @@ A sunny roof terrace looks across the green valley towards the Sierra de Baza. T
 
 https://realhunt.co/deal/caniles-rooftop-mountains-75000
 
-### Village house renovated in 2024 with a roof terrace and sierra views in Vélez-Blanco
-
-€89,000 · Vélez-Blanco, Almería · 150 m² · 4 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A village house in Vélez-Blanco renovated in 2024 and ready to move into, with car access almost to the door. Four double bedrooms, one on the ground floor, a separate kitchen, a living room, a bathroom and a WC. The roof is completely new and the roof terrace looks at the Sierra de la Muela. Asking €89,000, about €593/m².
-
-https://realhunt.co/deal/es-velez-blanco-89k-797484
-
 ### 2-bedroom semi-detached house with terrace in L'Orxa / Lorcha
 
 €90,000 · L'Orxa / Lorcha, Alicante, Spain · 177 m² · 2 bedrooms · RealHunt score 91 · added 2026-10-01
@@ -143,14 +135,6 @@ https://realhunt.co/deal/es-velez-blanco-89k-797484
 €90,000 for 177 m² and 2 bedrooms in L'Orxa / Lorcha (Alicante), about €508/m². About 22 km from the coast (straight line). With terrace, patio and garage. Ready to move in: listed as renovated, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-l-orxa-lorcha-90k-79857
-
-### Renovated two-bedroom mountain house with a vine-covered terrace in Tocón de Quéntar, Granada
-
-€105,000 · Tocón de Quéntar, Granada · 72 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A cosy renovated house in Tocón de Quéntar, in the hills east of Granada. 72 m² built with two double bedrooms, a full bathroom and a living room with an open kitchen around a central wood stove. The private terrace has open mountain views. Asking €105,000, about €1,458/m².
-
-https://realhunt.co/deal/es-tocon-de-quentar-105k-063140
 
 ### Fully renovated three-bedroom townhouse with a two-car garage in Colomera
 
@@ -160,14 +144,6 @@ A 228 m² townhouse in the Barrio Alto of Colomera, renovated top to bottom with
 
 https://realhunt.co/deal/es-colomera-renovated-119k-190020127
 
-### Single-storey house renovated four years ago with a pool in a 120 m² patio in Madrigueras, Albacete
-
-€139,000 · Madrigueras, Albacete · 180 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A single-storey house in Madrigueras, 20 minutes from Albacete, renovated about four years ago. The 120 m² patio is fully fitted out with a pool, a nearly new filter, a barbecue, a wooden pergola and an outdoor dining area. Inside, a furnished and equipped kitchen with a living area, two bedrooms and a bathroom. Asking €139,000, about €772/m².
-
-https://realhunt.co/deal/es-madrigueras-139k-939136
-
 ### Renovated four-bedroom Alpujarra house with a sunny porch and sea and mountain views in Nechite
 
 €145,000 · Nechite, Alpujarra, Granada · 210 m² · 4 bedrooms · RealHunt score 91 · added 2026-11-14
@@ -176,30 +152,6 @@ A fully renovated house in Nechite, a village in the Alpujarra inside the Sierra
 
 https://realhunt.co/deal/es-nechite-145k-256936
 
-### Village house with a plant-filled terrace facing Castalla castle, with garage
-
-€150,000 · Castalla, Alicante · 165 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A 165 m² house on two floors in Castalla. Three bedrooms, two bathrooms, a kitchen, a dining room and two living rooms. It has a private garage and extra storage, and the upstairs terrace has an open view of Castalla castle. Asking €150,000, about €909/m².
-
-https://realhunt.co/deal/es-castalla-150k-388079
-
-### Renovated two-floor house with terrace in Piles, a quiet Valencian town by the sea
-
-€159,900 · Piles, Valencia · 109 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A renovated house in the centre of Piles, ready to move into. The ground floor is an open space with living room and a modern red kitchen. Two bedrooms and two bathrooms over two floors, with several outside spaces including a terrace. A quiet town with all services, near the sea. Asking €159,900, about €1,467/m².
-
-https://realhunt.co/deal/es-piles-159k-831466
-
-### Penthouse in Puerto Naos with a sun terrace bigger than the flat
-
-€178,000 · Puerto Naos, Los Llanos de Aridane, La Palma · 29 m² · 1 bedrooms · RealHunt score 91 · added 2026-11-05
-
-A modern top-floor flat of 29 m² (27 m² usable) in Puerto Naos, on the sunny west coast of La Palma (Canary Islands), with a private sun terrace of about 29 m² looking over the rooftops to the Atlantic. Living room with an integrated kitchen, one bedroom with fitted wardrobes and a bathroom, all opening onto the terrace with loungers and a dining table. In good condition and furnished; the promenade, beach, restaurants and shops are a short walk away and La Palma airport is about 45 minutes by car. Third floor, no lift. Asking €178,000; buyer pays a 3% agency fee plus 7% IGIC.
-
-https://realhunt.co/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889
-
 ### Bright top-floor flat with a sea-view balcony in Corme Porto, Costa da Morte
 
 €68,500 · Corme Porto, Ponteceso (A Coruña) · 80 m² · 3 bedrooms · RealHunt score 90 · added 2026-10-14
@@ -207,6 +159,14 @@ https://realhunt.co/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889
 A well-kept three-bedroom flat in the centre of Corme, one of the prettiest fishing villages on the Costa da Morte: a separate kitchen, a pantry, a laundry area, a living room opening onto a wide balcony with sea views and a renovated bathroom. Top (fourth) floor with no neighbours above, so it is quiet. The 1980s building has a renovated facade and common areas. Shops, a pharmacy and cafés are downstairs and the seafront promenade is a few metres away. Sold furnished. Asking €68,500, about €856/m².
 
 https://realhunt.co/deal/es-ponteceso-corme-68k-189908571
+
+### Village house renovated in 2024 with a roof terrace and sierra views in Vélez-Blanco
+
+€89,000 · Vélez-Blanco, Almería · 150 m² · 4 bedrooms · RealHunt score 90 · added 2026-11-14
+
+A village house in Vélez-Blanco renovated in 2024 and ready to move into, with car access almost to the door. Four double bedrooms, one on the ground floor, a separate kitchen, a living room, a bathroom and a WC. The roof is completely new and the roof terrace looks at the Sierra de la Muela. Asking €89,000, about €593/m².
+
+https://realhunt.co/deal/es-velez-blanco-89k-797484
 
 ### 5-bedroom house with mountain views in Parres
 
@@ -336,6 +296,14 @@ This renovated country house is in good condition. It offers 232 m2 with 5 bedro
 
 https://realhunt.co/deal/es-oria-renovated-country-house-roof-terrace-130k
 
+### Single-storey house renovated four years ago with a pool in a 120 m² patio in Madrigueras, Albacete
+
+€139,000 · Madrigueras, Albacete · 180 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-14
+
+A single-storey house in Madrigueras, 20 minutes from Albacete, renovated about four years ago. The 120 m² patio is fully fitted out with a pool, a nearly new filter, a barbecue, a wooden pergola and an outdoor dining area. Inside, a furnished and equipped kitchen with a living area, two bedrooms and a bathroom. Asking €139,000, about €772/m².
+
+https://realhunt.co/deal/es-madrigueras-139k-939136
+
 ### Premium townhouse fully renovated in 2025 in Jijona
 
 €149,000 · Jijona / Xixona, Alicante (about 25 min from Alicante) · 232 m² · 4 bedrooms · RealHunt score 88 · added 2026-10-14
@@ -351,6 +319,14 @@ https://realhunt.co/deal/es-jijona-renovated-149k-189102956
 A roomy 180 m² townhouse in the very heart of Hondón de los Frailes, steps from shops, bars and services, in excellent move-in condition: a modern living room with a wood-burning fireplace, a fitted kitchen with a dining area, five bedrooms and two bathrooms. Central heating, air conditioning, solar panels and a private roof terrace / solarium with village and mountain views, plus a patio of about 60 m². Ideal for a big family or to mix own use with holiday letting. Elche is about 25 minutes by car. Asking €149,950, about €833/m².
 
 https://realhunt.co/deal/es-hondon-frailes-5bed-150k-188921317
+
+### Village house with a plant-filled terrace facing Castalla castle, with garage
+
+€150,000 · Castalla, Alicante · 165 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-14
+
+A 165 m² house on two floors in Castalla. Three bedrooms, two bathrooms, a kitchen, a dining room and two living rooms. It has a private garage and extra storage, and the upstairs terrace has an open view of Castalla castle. Asking €150,000, about €909/m².
+
+https://realhunt.co/deal/es-castalla-150k-388079
 
 ### 2-bedroom house with terrace in Montefrío
 
@@ -624,6 +600,14 @@ Spacious village house in Zurgena with 335 m2 of living space spread over severa
 
 https://realhunt.co/deal/es-zurgena-spacious-village-house-garage-fireplace-139k
 
+### Renovated two-floor house with terrace in Piles, a quiet Valencian town by the sea
+
+€159,900 · Piles, Valencia · 109 m² · 2 bedrooms · RealHunt score 85 · added 2026-11-14
+
+A renovated house in the centre of Piles, ready to move into. The ground floor is an open space with living room and a modern red kitchen. Two bedrooms and two bathrooms over two floors, with several outside spaces including a terrace. A quiet town with all services, near the sea. Asking €159,900, about €1,467/m².
+
+https://realhunt.co/deal/es-piles-159k-831466
+
 ### House with annexe and pool on walled plot in Albox, Almería
 
 €174,995 · Albox, Almería · 189 m² · 4 bedrooms · RealHunt score 85 · added 2026-11-27
@@ -751,6 +735,14 @@ https://realhunt.co/deal/es-orce-cave-house-views-patio-99k
 €99,900 for 64 m² and 2 bedrooms in Murcia (Murcia), about €1,561/m². About 20 km from the coast (straight line). With garden, terrace and garage. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-murcia-99k-61734
+
+### Renovated two-bedroom mountain house with a vine-covered terrace in Tocón de Quéntar, Granada
+
+€105,000 · Tocón de Quéntar, Granada · 72 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-14
+
+A cosy renovated house in Tocón de Quéntar, in the hills east of Granada. 72 m² built with two double bedrooms, a full bathroom and a living room with an open kitchen around a central wood stove. The private terrace has open mountain views. Asking €105,000, about €1,458/m².
+
+https://realhunt.co/deal/es-tocon-de-quentar-105k-063140
 
 ### Renovated 3-bedroom house with countryside views and land in Pinoso, Alicante
 
@@ -1247,6 +1239,14 @@ https://realhunt.co/deal/es-robledondo-169k-614624
 A corner duplex built in 2009 in Alcalá de la Selva, a mountain village in Teruel about 10 minutes from the Valdelinares ski slopes and an hour from Valencia. It has 112 m2 built, 95 m2 usable, with two bedrooms with fitted wardrobes, a bathroom with bath, a guest toilet, a fitted kitchen and a living room with a fireplace insert. The east-facing terrace has wide views of the pine-covered hills. A lift, a covered parking space and a storage room are included. The photos show a modern, well-kept interior, ready to move into. Community fees are not stated in the advert.
 
 https://realhunt.co/deal/es-teruel-alcala-de-la-selva-duplex-mountain-terrace-177k
+
+### Penthouse in Puerto Naos with a sun terrace bigger than the flat
+
+€178,000 · Puerto Naos, Los Llanos de Aridane, La Palma · 29 m² · 1 bedrooms · RealHunt score 80 · added 2026-11-05
+
+A modern top-floor flat of 29 m² (27 m² usable) in Puerto Naos, on the sunny west coast of La Palma (Canary Islands), with a private sun terrace of about 29 m² looking over the rooftops to the Atlantic. Living room with an integrated kitchen, one bedroom with fitted wardrobes and a bathroom, all opening onto the terrace with loungers and a dining table. In good condition and furnished; the promenade, beach, restaurants and shops are a short walk away and La Palma airport is about 45 minutes by car. Third floor, no lift. Asking €178,000; buyer pays a 3% agency fee plus 7% IGIC.
+
+https://realhunt.co/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889
 
 ### Townhouse with terraces and garden in Elche, Costa Blanca, Alicante
 

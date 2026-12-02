@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [73.000 € · Casa de 6 dormitorios bien conservada con terraza y jardín en Skibbild, Jutlandia Occidental](https://realhunt.co/es/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, Jutlandia Occidental · nota 96 · 169 m² · 6 dorm.
 - [52.900 € · Casa de 3 dormitorios bien conservada con terraza y garaje en Jestrup, Jutlandia Occidental](https://realhunt.co/es/deal/dk-jestrup-renovated-villa-garden-53k) · Jestrup, Jutlandia Occidental · nota 95 · 124 m² · 3 dorm.
 
-[Las 277 casas en Dinamarca](https://realhunt.co/homes/denmark)
+[Las 277 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
 
 [Gastos, impuestos y fuentes de Dinamarca](https://realhunt.co/es/costs/denmark) · [Calculadora de gastos de compra para Dinamarca](https://realhunt.co/es/buying-costs/denmark) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

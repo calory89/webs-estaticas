@@ -14,7 +14,7 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 | Median price per m² | €1,264 (37 homes with a known size) |
 | Median size | 110 m² |
 | Cheapest and most expensive | €48,000 · €200,000 |
-| Median RealHunt score (70 to 98) | 84 |
+| Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
 | Yearly property tax | IMI 0.3-0.45% of taxable value (urban), set by municipality. |
@@ -62,22 +62,6 @@ This fully renovated stone house is ready to move into, with a stone façade tha
 
 https://realhunt.co/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k
 
-### Restored single-storey Alentejo house with reed ceilings near Mértola
-
-€68,500 · Penilhos, Mértola, Beja · 75 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A typical single-storey Alentejo house in Penilhos, about 20 km from Mértola and 25 km from Castro Verde. Recently rehabilitated keeping the original features: traditional wooden interior doors, reed ceilings and an Alentejo kitchen. Living room, kitchen, two bedrooms and two bathrooms, in good condition. Easy access and parking in the street. Asking €68,500, about €913/m².
-
-https://realhunt.co/deal/pt-mertola-68k-313027
-
-### Fully remodelled Alentejo village house with wooden ceilings in Chança, Alter do Chão
-
-€115,000 · Chança, Alter do Chão, Portalegre · 130 m² · RealHunt score 91 · added 2026-11-14
-
-A fully remodelled semi-detached house in Chança, a calm Alentejo village in Alter do Chão. White rooms under painted wooden ceilings, a new fitted kitchen, air conditioning and a mezzanine room against an exposed stone wall. Ready to move into. Energy certificate D. Asking €115,000, about €885/m².
-
-https://realhunt.co/deal/pt-alter-do-chao-115k-285437
-
 ### Furnished three-bedroom house ready to move into, 5 km from Vila Nova de Paiva
 
 €117,500 · Touro, Vila Nova de Paiva, Viseu · 144 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-14
@@ -88,35 +72,11 @@ https://realhunt.co/deal/pt-vila-nova-de-paiva-117k-355340
 
 ### Detached five-bedroom house with garden, garage and central heating in Brunhoso, Mogadouro
 
-€125,000 · Brunhoso, Mogadouro, Bragança · 170 m² · 5 bedrooms · RealHunt score 91 · added 2026-11-14
+€125,000 · Brunhoso, Mogadouro, Bragança · 170 m² · 5 bedrooms · RealHunt score 90 · added 2026-11-14
 
 A detached house open on all four sides in the quiet village of Brunhoso. The ground floor has a good garage, a laundry, a shower room and the boiler for the central heating, plus a garden with a barbecue area and a borehole. The first floor has a fitted kitchen with an open fireplace and a balcony, a living room and a dining room. Asking €125,000, about €735/m².
 
 https://realhunt.co/deal/pt-brunhoso-125k-258088
-
-### Furnished village house with terrace and hill views, ready to move into, in Mação
-
-€145,000 · Castelo, Mação, Santarém · 96 m² · RealHunt score 91 · added 2026-11-14
-
-A house on two floors in the quiet village of Castelo, in Mação, in excellent condition and sold furnished. Upstairs a large living room with a wood burner and an open, fully equipped kitchen, plus bedrooms with fitted wardrobes that look over the green hills. A sitting room and a bathroom downstairs, and a terrace. Asking €145,000, about €1,510/m².
-
-https://realhunt.co/deal/pt-macao-145k-270445
-
-### Renovated two-bedroom house with air conditioning in the historic quarter of Estremoz
-
-€150,000 · Estremoz, Évora · 110 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A two-bedroom house in the historic quarter of Estremoz, renovated with respect for its original lines. Recent work on the roof and new window frames, and air conditioning in four rooms for the Alentejo summer and winter. Ready to move into. Asking €150,000, about €1,364/m².
-
-https://realhunt.co/deal/pt-estremoz-150k-259126
-
-### Fully renovated three-storey village house in Peso, Covilhã, below Serra da Estrela
-
-€150,000 · Peso, Covilhã, Castelo Branco · 86 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-14
-
-A fully renovated townhouse in the centre of Peso, close to shops and services. Open-plan kitchen and living room with a guest WC on the ground floor, a bright bedroom on the first floor, and a second bedroom with a full bathroom on the top floor. PVC double-glazed windows throughout. Asking €150,000, about €1,744/m².
-
-https://realhunt.co/deal/pt-covilha-peso-150k-280003
 
 ### Move-in ready 2-bedroom house with fireplace and land in Aldeias, Guarda
 
@@ -125,6 +85,22 @@ https://realhunt.co/deal/pt-covilha-peso-150k-280003
 This move-in ready house in Aldeias is ready to live in now. Downstairs is a kitchen with a fireplace and a service bathroom, and there are two bedrooms and a main living room. The main bathroom has a shower base, and a hallway has built-in wardrobe storage. The plot covers 441 sq ft of land, and a water heater provides hot water. It sits within the Serra da Estrela Natural Park, with public transport at the door to Gouveia and Seia. Asking €92,500, about €841/m².
 
 https://realhunt.co/deal/pt-aldeias-move-in-ready-house-fireplace-92k
+
+### Restored single-storey Alentejo house with reed ceilings near Mértola
+
+€68,500 · Penilhos, Mértola, Beja · 75 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-14
+
+A typical single-storey Alentejo house in Penilhos, about 20 km from Mértola and 25 km from Castro Verde. Recently rehabilitated keeping the original features: traditional wooden interior doors, reed ceilings and an Alentejo kitchen. Living room, kitchen, two bedrooms and two bathrooms, in good condition. Easy access and parking in the street. Asking €68,500, about €913/m².
+
+https://realhunt.co/deal/pt-mertola-68k-313027
+
+### Fully remodelled Alentejo village house with wooden ceilings in Chança, Alter do Chão
+
+€115,000 · Chança, Alter do Chão, Portalegre · 130 m² · RealHunt score 87 · added 2026-11-14
+
+A fully remodelled semi-detached house in Chança, a calm Alentejo village in Alter do Chão. White rooms under painted wooden ceilings, a new fitted kitchen, air conditioning and a mezzanine room against an exposed stone wall. Ready to move into. Energy certificate D. Asking €115,000, about €885/m².
+
+https://realhunt.co/deal/pt-alter-do-chao-115k-285437
 
 ### In good condition 2-bedroom house with garden and mountain views in Aldeias, Guarda
 
@@ -214,6 +190,14 @@ This townhouse on two floors sits in the historic centre of Estremoz, two minute
 
 https://realhunt.co/deal/pt-estremoz-historic-centre-townhouse-land-115k
 
+### Renovated two-bedroom house with air conditioning in the historic quarter of Estremoz
+
+€150,000 · Estremoz, Évora · 110 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-14
+
+A two-bedroom house in the historic quarter of Estremoz, renovated with respect for its original lines. Recent work on the roof and new window frames, and air conditioning in four rooms for the Alentejo summer and winter. Ready to move into. Asking €150,000, about €1,364/m².
+
+https://realhunt.co/deal/pt-estremoz-150k-259126
+
 ### Well maintained 3-bedroom house with garden and fireplace in Salvada, Alentejo
 
 €154,000 · Salvada, Alentejo · 141 m² · 3 bedrooms · RealHunt score 83 · added 2026-11-28
@@ -221,6 +205,14 @@ https://realhunt.co/deal/pt-estremoz-historic-centre-townhouse-land-115k
 This well maintained house is in excellent condition, with three bedrooms, one bathroom, a large living room, a kitchen and a storage room. The living room has a fireplace. The property includes a large garden and 2,185 sq ft of land, with rear access through the back of the garden. Building a garage is possible. The house is located in Salvada, just minutes from Beja. Asking €154,000, about €1,092/m².
 
 https://realhunt.co/deal/pt-salvada-well-maintained-house-fireplace-garden-154k
+
+### Furnished village house with terrace and hill views, ready to move into, in Mação
+
+€145,000 · Castelo, Mação, Santarém · 96 m² · RealHunt score 82 · added 2026-11-14
+
+A house on two floors in the quiet village of Castelo, in Mação, in excellent condition and sold furnished. Upstairs a large living room with a wood burner and an open, fully equipped kitchen, plus bedrooms with fitted wardrobes that look over the green hills. A sitting room and a bathroom downstairs, and a terrace. Asking €145,000, about €1,510/m².
+
+https://realhunt.co/deal/pt-macao-145k-270445
 
 ### Two-house property with 3 bedrooms and land in Meixedo e Padornelos, Trás-os-Montes
 
@@ -245,6 +237,14 @@ https://realhunt.co/deal/pt-celorico-da-beira-renovated-house-terrace-historic-c
 A detached single-storey house with a new tiled roof and an Algarve chimney at the edge of a small hill village, about 15 km from Alcoutim. Recently renovated and ready to move into: 77 m² with an open kitchen and living room, white units with dark worktops and built-in appliances, a bedroom plus a second room, and a shower room with glass bricks. Open views over the hills of the eastern Algarve. The advert puts Mértola and Vila Real de Santo António around 30 km away. Asking €130,000, about €1,690/m², low for a finished house in the Algarve.
 
 https://realhunt.co/deal/pt-algarve-alcoutim-renovated-hill-house-130k
+
+### Fully renovated three-storey village house in Peso, Covilhã, below Serra da Estrela
+
+€150,000 · Peso, Covilhã, Castelo Branco · 86 m² · 2 bedrooms · RealHunt score 80 · added 2026-11-14
+
+A fully renovated townhouse in the centre of Peso, close to shops and services. Open-plan kitchen and living room with a guest WC on the ground floor, a bright bedroom on the first floor, and a second bedroom with a full bathroom on the top floor. PVC double-glazed windows throughout. Asking €150,000, about €1,744/m².
+
+https://realhunt.co/deal/pt-covilha-peso-150k-280003
 
 ### Detached house with guest studio and fireplace in Espírito Santo, Alentejo
 
