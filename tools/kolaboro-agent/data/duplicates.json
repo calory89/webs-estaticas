@@ -160,6 +160,14 @@
   ]
  },
  {
+  "a": "wyndham-residences-al-marjan",
+  "b": "dolce-residences-al-marjan-bnw",
+  "market": "Ras Al Khaimah",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "altintas-700-unit-project-aksu",
   "b": "park-ya-am-antalya-antalya",
   "market": "Antalya",
@@ -296,6 +304,14 @@
   ]
  },
  {
+  "a": "azizi-venice-14-dubai-south",
+  "b": "azizi-venice-7-azizi",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "avrupa-konutlari-gunesli-artas",
   "b": "avrupa-konutlar-sisli-2",
   "market": "Istanbul",
@@ -401,11 +417,27 @@
   ]
  },
  {
+  "a": "nad-al-sheba-gardens-phase-7-meraas",
+  "b": "nad-al-sheba-gardens-phase-5-meraas",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "forest-city-2-hz-development",
   "b": "forest-city-tower",
   "market": "Dubai",
   "why": [
    "similar name"
+  ]
+ },
+ {
+  "a": "forest-city-2-hz-development",
+  "b": "weybridge-gardens-3-leos",
+  "market": "Dubai",
+  "why": [
+   "111 m apart"
   ]
  },
  {
@@ -428,6 +460,14 @@
   "a": "arancia-yards-beyond",
   "b": "arancia-yards-2-by-beyond",
   "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "bab-al-qasr-garden-residence-66-burtville",
+  "b": "bab-al-qasr-residence-25-yas-burtville",
+  "market": "Abu Dhabi",
   "why": [
    "similar name"
   ]
@@ -1520,6 +1560,14 @@
   "market": "Dubai",
   "why": [
    "similar name"
+  ]
+ },
+ {
+  "a": "beach-walk-2-by-imtiaz",
+  "b": "hatimi-residences-fakhruddin",
+  "market": "Dubai",
+  "why": [
+   "107 m apart"
   ]
  },
  {
@@ -2620,6 +2668,14 @@
   ]
  },
  {
+  "a": "azizi-venice-15",
+  "b": "azizi-venice-7-azizi",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "azizi-venice-16",
   "b": "azizi-venice-11",
   "market": "Dubai",
@@ -2646,6 +2702,14 @@
  {
   "a": "azizi-venice-16",
   "b": "azizi-venice-6",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "azizi-venice-16",
+  "b": "azizi-venice-7-azizi",
   "market": "Dubai",
   "why": [
    "similar name"
@@ -2684,6 +2748,14 @@
   ]
  },
  {
+  "a": "azizi-venice-11",
+  "b": "azizi-venice-7-azizi",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "azizi-venice-13",
   "b": "azizi-venice-12",
   "market": "Dubai",
@@ -2700,8 +2772,32 @@
   ]
  },
  {
+  "a": "azizi-venice-13",
+  "b": "azizi-venice-7-azizi",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "azizi-venice-12",
   "b": "azizi-venice-6",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "azizi-venice-12",
+  "b": "azizi-venice-7-azizi",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "azizi-venice-6",
+  "b": "azizi-venice-7-azizi",
   "market": "Dubai",
   "why": [
    "similar name"
@@ -3524,6 +3620,14 @@
   ]
  },
  {
+  "a": "weybridge-gardens-5",
+  "b": "weybridge-gardens-3-leos",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "sol-terra-casa-i",
   "b": "sol-terra-casa-ii",
   "market": "Dubai",
@@ -3558,6 +3662,14 @@
  {
   "a": "999-residences-by-reef-luxury-development",
   "b": "997-residences-by-reef-luxury-development",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "living-legends-phase-4",
+  "b": "living-legends-phase-5-amer",
   "market": "Dubai",
   "why": [
    "similar name"
@@ -4167,6 +4279,14 @@
   ]
  },
  {
+  "a": "nad-al-sheba-gardens-phase-11",
+  "b": "nad-al-sheba-gardens-phase-5-meraas",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "nad-al-sheba-gardens-phase-8-9",
   "b": "nad-al-sheba-gardens-phase-10",
   "market": "Dubai",
@@ -4177,6 +4297,14 @@
  {
   "a": "nad-al-sheba-gardens-phase-8-9",
   "b": "nad-al-sheba-gardens-phase-12",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "nad-al-sheba-gardens-phase-8-9",
+  "b": "nad-al-sheba-gardens-phase-5-meraas",
   "market": "Dubai",
   "why": [
    "similar name"
@@ -4233,6 +4361,14 @@
  {
   "a": "nad-al-sheba-gardens-phase-10",
   "b": "nad-al-sheba-gardens-phase-12",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "nad-al-sheba-gardens-phase-10",
+  "b": "nad-al-sheba-gardens-phase-5-meraas",
   "market": "Dubai",
   "why": [
    "similar name"
@@ -4976,6 +5112,14 @@
   ]
  },
  {
+  "a": "nad-al-sheba-gardens-phase-12",
+  "b": "nad-al-sheba-gardens-phase-5-meraas",
+  "market": "Dubai",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
   "a": "expo-valley-views-2",
   "b": "expo-valley-views-1",
   "market": "Dubai",
@@ -5043,6 +5187,22 @@
   "a": "park-luxe-bunkyo-hongo",
   "b": "park-homes-bunkyo-hongo",
   "market": "Tokyo",
+  "why": [
+   "similar name"
+  ]
+ },
+ {
+  "a": "estrella-nexus",
+  "b": "wadi-645-jad",
+  "market": "Dubai",
+  "why": [
+   "100 m apart"
+  ]
+ },
+ {
+  "a": "bab-al-qasr-sea-view-residence-51-burtville",
+  "b": "bab-al-qasr-canal-view-residence-22-burtville",
+  "market": "Abu Dhabi",
   "why": [
    "similar name"
   ]
