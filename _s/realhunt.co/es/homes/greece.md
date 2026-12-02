@@ -69,7 +69,7 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 90Nueva86.000 €Casa tradicional de piedra con vistas al mar y chimeneaAchladia, Creta95 m² · 3 dorm. · 905 €/m² · 4 días en RealHuntSe trata de una casa tradicional de piedra en Achladia, con unos 95 m2 de superficie habitable.](https://realhunt.co/es/deal/gr-achladia-traditional-stone-house-sea-views-86k)
 - [Nota 90Nueva109.000 €Casa renovada de 3 dormitorios con vistas al mar y azotea en Vasilitsi, MeseniaVasilitsi, Messenia116 m² · 3 dorm. · 940 €/m² · 3 días en RealHuntEsta casa de dos plantas tiene 116 m2 habitables sobre una parcela de 77 m2.](https://realhunt.co/es/deal/gr-vasilitsi-renovated-house-sea-views-109k)
 - [Nota 90Nueva85.000 €Casa de 2 dormitorios con jardín y patioStavrochori, Creta100 m² · 2 dorm. · 850 €/m² · 4 días en RealHuntEsta casa en Stavrochori, en el sureste de Creta, tiene una zona de día abierta con cocina.](https://realhunt.co/es/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k)
-- [Nota 89Nueva120.000 €Casa amueblada lista para entrar a vivir con terraza y chimenea en Komnina, Phthiotis, Grecia CentralKomnina, Central Greece106 m² · 3 dorm. · 1.132 €/m² · 4 días en RealHuntCasa independiente lista para entrar a vivir, construida en 1987 y vendida totalmente amueblada con todos los electrodomésticos.](https://realhunt.co/es/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k)
+- [Nota 89Nueva120.000 €Casa amueblada lista para entrar a vivir con terraza y chimenea en Komnina, Phthiotis, Grecia CentralKomnina, Grecia Central106 m² · 3 dorm. · 1.132 €/m² · 4 días en RealHuntCasa independiente lista para entrar a vivir, construida en 1987 y vendida totalmente amueblada con todos los electrodomésticos.](https://realhunt.co/es/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k)
 - [Nota 89Nueva170.000 €Casa de pueblo de cuatro dormitorios con terraza con vistas al marOthos, Karpathos165 m² · 4 dorm. · 1.030 €/m² · 14 días en RealHuntUna casa de tres plantas de 165 m² en Othos, el pueblo más alto de Karpathos, renovada en 2014.](https://realhunt.co/es/deal/gr-karpathos-othos-four-bed-sea-view-170k)
 - [Nota 89Nueva87.000 €Casa tradicional de 3 dormitorios de dos plantas con vistas al marTourloti, Creta89 m² · 3 dorm. · 978 €/m² · 4 días en RealHuntEsta tradicional casa de dos plantas está a unos 3 km del mar, en Tourloti, en el este de Creta.](https://realhunt.co/es/deal/gr-tourloti-traditional-storey-house-sea-views-87k)
 - [Nota 89Nueva105.000 €Casa reformada de 2 dormitorios de dos plantas con jardín y entradas independientesAkoumia, Creta117 m² · 2 dorm. · 897 €/m² · 4 días en RealHuntEsta casa de dos plantas reformada en el pueblo de Akoumia tiene dos entradas independientes, con acceso propio para cada planta.](https://realhunt.co/es/deal/gr-akoumia-renovated-two-level-house-garden-105k)
@@ -117,11 +117,11 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa encalada en un pueblo de Creta con azotea y escalera de caracol](https://realhunt.co/es/deal/gr-crete-choumeriako-renovated-115k) | Choumeriako, Creta | 115.000 € | 93 m² | 1.237 €/m² | 2 | 91 | 16 oct 2026
 [Casa renovada de 2 dormitorios con jardín y vistas en Vrises, Creta](https://realhunt.co/es/deal/gr-vrises-renovated-mountain-house-views-garden-115k) | Vrises, Creta | 115.000 € | 90 m² | 1.278 €/m² | 2 | 88 | 28 nov 2026
 [Casa de campo en buen estado con jardín de olivos y chimenea en Dimitropoulo, Acaya](https://realhunt.co/es/deal/gr-dimitropoulo-country-house-olive-trees-terrace-120k) | Dimitropoulo, Achaea | 120.000 € | 97 m² | 1.237 €/m² | 1 | 87 | 28 nov 2026
-[Casa amueblada lista para entrar a vivir con terraza y chimenea en Komnina, Phthiotis, Grecia Central](https://realhunt.co/es/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k) | Komnina, Central Greece | 120.000 € | 106 m² | 1.132 €/m² | 3 | 89 | 28 nov 2026
+[Casa amueblada lista para entrar a vivir con terraza y chimenea en Komnina, Phthiotis, Grecia Central](https://realhunt.co/es/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k) | Komnina, Grecia Central | 120.000 € | 106 m² | 1.132 €/m² | 3 | 89 | 28 nov 2026
 [Casa de madera estilo isla con terraza y barbacoa sobre el golfo Pagasético](https://realhunt.co/es/deal/gr-trikeri-sea-terrace-120k) | Trikeri, Pelion | 120.000 € | 54 m² | 2.222 €/m² | 2 | 83 | 16 oct 2026
 [Casa de dos plantas de 3 dormitorios con vistas al mar cerca de la playa en Varnavas, Ática Oriental](https://realhunt.co/es/deal/gr-varnavas-sea-view-two-storey-house-120k) | Varnavas, East Attica | 120.000 € | 120 m² | 1.000 €/m² | 3 | 88 | 28 nov 2026
 [Apartamento de planta baja amueblado de un dormitorio con patio privado en Elounda, Creta](https://realhunt.co/es/deal/gr-crete-elounda-one-bed-private-yard-125k) | Elounda, Creta | 125.000 € | 35 m² | 3.571 €/m² | 1 | 79 | 18 nov 2026
-[Casa en buen estado con chimenea y jardín en Foniskaria, Acaya, Grecia Occidental](https://realhunt.co/es/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k) | Foniskaria, Western Greece | 125.000 € | 82 m² | 1.524 €/m² | 1 | 84 | 28 nov 2026
+[Casa en buen estado con chimenea y jardín en Foniskaria, Acaya, Grecia Occidental](https://realhunt.co/es/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k) | Foniskaria, Grecia Occidental | 125.000 € | 82 m² | 1.524 €/m² | 1 | 84 | 28 nov 2026
 [Casa de planta baja de 2 dormitorios con vistas y calefacción de leña en Milies, Pelion, Magnesia](https://realhunt.co/es/deal/gr-milies-ground-floor-detached-house-views-125k) | Milies, Magnesia | 125.000 € | 61 m² | 2.049 €/m² | 2 | 84 | 27 nov 2026
 [Casa de piedra totalmente renovada de 1 dormitorio con jardín y vistas a la montaña en Skripero, Corfú](https://realhunt.co/es/deal/gr-skripero-renovated-stone-house-mountain-views-129k) | Skripero, Corfú | 129.000 € | 80 m² | 1.613 €/m² | 1 | 85 | 28 nov 2026
 [Casa de piedra con vistas al mar y patio privado en Ano Manna, Syros](https://realhunt.co/es/deal/gr-ano-manna-stone-detached-house-sea-views-130k) | Ano Manna, Syros | 130.000 € | 85 m² | 1.529 €/m² | 2 | 88 | 27 nov 2026
@@ -179,9 +179,9 @@ Lasithi | 1 | 85.000 €
 [Laconia](https://realhunt.co/es/homes/greece/laconia) | 3 | 90.000 €
 Messenia | 1 | 109.000 €
 Pelion | 2 | 120.000 €
-Central Greece | 1 | 120.000 €
+Grecia Central | 1 | 120.000 €
 East Attica | 1 | 120.000 €
-Western Greece | 1 | 125.000 €
+Grecia Occidental | 1 | 125.000 €
 Phthiotis | 1 | 130.000 €
 Syros | 1 | 130.000 €
 [Creta](https://realhunt.co/es/homes/greece/crete) | 26 | 135.000 €

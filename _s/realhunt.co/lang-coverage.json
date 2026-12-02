@@ -9,10 +9,10 @@
     "gfeature": 37,
     "ccyBand": 22,
     "gband": 5,
-    "band": 58,
+    "band": 57,
     "feature": 194,
     "setting": 22,
-    "area": 17,
+    "area": 18,
     "beds": 39,
     "ptype": 14,
     "regionBand": 78,
@@ -24,8 +24,8 @@
    "by_country": {
     "france": 77,
     "denmark": 53,
-    "spain": 92,
-    "united-states": 44,
+    "spain": 95,
+    "united-states": 43,
     "italy": 87,
     "greece": 43,
     "sweden": 28,
@@ -36,9 +36,9 @@
     "germany": 10,
     "netherlands": 6,
     "bulgaria": 13,
-    "switzerland": 8,
+    "switzerland": 7,
     "mexico": 6,
-    "united-kingdom": 4,
+    "united-kingdom": 3,
     "uruguay": 3,
     "cyprus": 1,
     "dominican-republic": 2,
@@ -50,7 +50,7 @@
    },
    "homes": 1340,
    "homes_with_title": 1340,
-   "not_published": 247,
+   "not_published": 248,
    "not_published_sample": [
     {
      "path": "/homes/panama",
@@ -229,6 +229,18 @@
      "why": "buying rules of romania not translated"
     },
     {
+     "path": "/homes/switzerland/valais/under-80000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-kingdom/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-states/pennsylvania/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
      "path": "/cheap-houses/apartments-under-100000-in-sweden",
      "why": "over the page budget of the language (640)"
     },
@@ -279,18 +291,6 @@
     {
      "path": "/cheap-houses/over-120-sqm-in-poland",
      "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-netherlands",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-united-kingdom",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/price-drops",
-     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -303,10 +303,10 @@
     "gband": 5,
     "band": 56,
     "setting": 21,
-    "area": 17,
+    "area": 18,
     "beds": 39,
     "ptype": 14,
-    "regionBand": 76,
+    "regionBand": 75,
     "region": 57,
     "town": 9
    },
@@ -339,7 +339,7 @@
    },
    "homes": 1340,
    "homes_with_title": 1340,
-   "not_published": 145,
+   "not_published": 146,
    "not_published_sample": [
     {
      "path": "/homes/panama",
@@ -416,6 +416,18 @@
     {
      "path": "/homes/turkey/by-the-sea",
      "why": "buying rules of turkey not translated"
+    },
+    {
+     "path": "/homes/spain/fuerteventura/under-200000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/spain/green-spain/under-80000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/spain/valencia/under-150000",
+     "why": "over the page budget of the language (340)"
     },
     {
      "path": "/homes/sweden/in-town",
@@ -568,18 +580,6 @@
     {
      "path": "/homes/italy/lombardy",
      "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/sardinia/under-150000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/umbria/under-80000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/japan/kanto",
-     "why": "over the page budget of the language (340)"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -591,10 +591,10 @@
     "gfeature": 37,
     "ccyBand": 22,
     "gband": 5,
-    "band": 58,
+    "band": 57,
     "feature": 194,
     "setting": 22,
-    "area": 17,
+    "area": 18,
     "beds": 39,
     "ptype": 14,
     "regionBand": 78,
@@ -606,8 +606,8 @@
    "by_country": {
     "france": 77,
     "denmark": 53,
-    "spain": 92,
-    "united-states": 44,
+    "spain": 95,
+    "united-states": 43,
     "italy": 87,
     "greece": 43,
     "sweden": 28,
@@ -618,9 +618,9 @@
     "germany": 10,
     "netherlands": 6,
     "bulgaria": 13,
-    "switzerland": 8,
+    "switzerland": 7,
     "mexico": 6,
-    "united-kingdom": 4,
+    "united-kingdom": 3,
     "uruguay": 3,
     "cyprus": 1,
     "dominican-republic": 2,
@@ -632,7 +632,7 @@
    },
    "homes": 1340,
    "homes_with_title": 1340,
-   "not_published": 247,
+   "not_published": 248,
    "not_published_sample": [
     {
      "path": "/homes/panama",
@@ -809,6 +809,18 @@
     {
      "path": "/cheap-houses/with-garden-under-100000-in-romania",
      "why": "buying rules of romania not translated"
+    },
+    {
+     "path": "/homes/switzerland/valais/under-80000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-kingdom/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-states/pennsylvania/under-150000",
+     "why": "over the page budget of the language (640)"
     },
     {
      "path": "/cheap-houses/apartments-under-100000-in-sweden",
@@ -861,18 +873,6 @@
     {
      "path": "/cheap-houses/over-120-sqm-in-poland",
      "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-netherlands",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-united-kingdom",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/price-drops",
-     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -890,18 +890,18 @@
     "area": 16,
     "beds": 39,
     "ptype": 13,
-    "regionBand": 69,
+    "regionBand": 70,
     "near": 15,
     "combo": 48,
-    "region": 53,
+    "region": 52,
     "town": 9
    },
    "by_country": {
     "france": 77,
     "denmark": 53,
-    "spain": 86,
+    "spain": 89,
     "united-states": 43,
-    "italy": 84,
+    "italy": 81,
     "greece": 43,
     "sweden": 26,
     "poland": 16,
@@ -925,7 +925,7 @@
    },
    "homes": 1340,
    "homes_with_title": 1340,
-   "not_published": 267,
+   "not_published": 268,
    "not_published_sample": [
     {
      "path": "/homes/panama",
@@ -1104,6 +1104,18 @@
      "why": "buying rules of romania not translated"
     },
     {
+     "path": "/homes/italy/lake-como",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/lazio/under-50000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
      "path": "/homes/italy/sicily/under-50000",
      "why": "over the page budget of the language (620)"
     },
@@ -1136,6 +1148,10 @@
      "why": "over the page budget of the language (620)"
     },
     {
+     "path": "/homes/spain/castile-and-leon",
+     "why": "over the page budget of the language (620)"
+    },
+    {
      "path": "/homes/spain/costa-blanca/under-100000",
      "why": "over the page budget of the language (620)"
     },
@@ -1149,22 +1165,6 @@
     },
     {
      "path": "/homes/spain/green-spain/under-80000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/spain/malaga",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/spain/valencia/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/sweden/in-town",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/sweden/varmland",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1183,18 +1183,18 @@
     "area": 16,
     "beds": 39,
     "ptype": 13,
-    "regionBand": 69,
+    "regionBand": 70,
     "near": 15,
     "combo": 48,
-    "region": 53,
+    "region": 52,
     "town": 9
    },
    "by_country": {
     "france": 77,
     "denmark": 53,
-    "spain": 86,
+    "spain": 89,
     "united-states": 43,
-    "italy": 84,
+    "italy": 81,
     "greece": 43,
     "sweden": 26,
     "poland": 16,
@@ -1218,7 +1218,7 @@
    },
    "homes": 1340,
    "homes_with_title": 1340,
-   "not_published": 267,
+   "not_published": 268,
    "not_published_sample": [
     {
      "path": "/homes/panama",
@@ -1397,6 +1397,18 @@
      "why": "buying rules of romania not translated"
     },
     {
+     "path": "/homes/italy/lake-como",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/lazio/under-50000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
      "path": "/homes/italy/sicily/under-50000",
      "why": "over the page budget of the language (620)"
     },
@@ -1429,6 +1441,10 @@
      "why": "over the page budget of the language (620)"
     },
     {
+     "path": "/homes/spain/castile-and-leon",
+     "why": "over the page budget of the language (620)"
+    },
+    {
      "path": "/homes/spain/costa-blanca/under-100000",
      "why": "over the page budget of the language (620)"
     },
@@ -1443,22 +1459,6 @@
     {
      "path": "/homes/spain/green-spain/under-80000",
      "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/spain/malaga",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/spain/valencia/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/sweden/in-town",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/sweden/varmland",
-     "why": "over the page budget of the language (620)"
     }
    ],
    "sitemap": "sitemap-pl.xml"
@@ -1466,7 +1466,7 @@
  },
  "hreflang": {
   "english_pages_linked": 641,
-  "spanish_pages_linked": 639
+  "spanish_pages_linked": 641
  },
  "home_pages_linked": 2576,
  "failures": []

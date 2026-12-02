@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 6962,
-  "indexable": 6115,
+  "pages": 6968,
+  "indexable": 6121,
   "noindex": 847,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,12 +17,12 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 6092,
+  "pages_with_hreflang": 6102,
   "thin_under_150_words": 24,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 6083,
-  "redirects": 2760,
+  "with_lastmod": 6090,
+  "redirects": 2755,
   "moved_stubs": 374
  },
  "failures": [],
@@ -514,10 +514,10 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 495,
-   "indexable": 495,
+   "pages": 500,
+   "indexable": 500,
    "noindex": 0,
-   "median_words": 1871,
+   "median_words": 1875,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,8 +820,8 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 499,
-   "indexable": 499,
+   "pages": 500,
+   "indexable": 500,
    "noindex": 0,
    "median_words": 1624,
    "title_over_60": 0,
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 6113,
+   "pages with JSON-LD changed": 6119,
    "RealEstateListing: availability left out (advert not confirmed)": 270,
    "Article: image added from the share card": 52
   },
@@ -1202,7 +1202,7 @@
   ]
  },
  "spanish": {
-  "twins": 1525,
+  "twins": 1530,
   "groups": {
    "homes": {
     "pages": 1366,
@@ -1213,10 +1213,10 @@
     "spanish_pct": 0
    },
    "places": {
-    "pages": 974,
-    "twins": 970,
-    "words": 880264,
-    "english": 7,
+    "pages": 975,
+    "twins": 975,
+    "words": 881127,
+    "english": 0,
     "spanish_pct": 100
    },
    "pages": {
@@ -1230,7 +1230,7 @@
    "content": {
     "pages": 595,
     "twins": 593,
-    "words": 467522,
+    "words": 467521,
     "english": 88,
     "by_hand": 44,
     "spanish_pct": 99.98
@@ -1246,16 +1246,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 6962,
-   "indexable": 6115,
+   "checked": 6968,
+   "indexable": 6121,
    "max_depth": 3,
-   "titles_changed_since_last_build": 0,
+   "titles_changed_since_last_build": 22,
    "external_link_hosts": 334,
-   "click_handler_instead_of_link": 1912,
+   "click_handler_instead_of_link": 1916,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 18,
+   "keyword_stuffing": 19,
    "year_in_title": 2,
-   "near_identical_pages": 547,
+   "near_identical_pages": 548,
+   "title_changed_twice_in_28_days": 19,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1302,13 +1303,14 @@
     "/cheap-houses/cheapest-in-denmark: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 3 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/cheapest-in-france: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/cheapest-in-greece: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 7 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
-    "... 1872 more"
+    "... 1876 more"
    ],
    "no_text_without_javascript": [
     "/ecobeachcity (39 words)"
    ],
    "keyword_stuffing": [
     "/es/homes/denmark/page/8: \"copenhague apartamento\" 26 times, 10% of the words",
+    "/es/homes/france/page/10: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/7: \"dormitorios con jardín\" 14 times, 10% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 19 times, 9% of the words",
@@ -1372,13 +1374,34 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
-    "... 507 more"
+    "... 508 more"
+   ],
+   "title_changed_twice_in_28_days": [
+    "/es/homes/spain/alicante: Casas en venta en Alicante (España) (38, desde 85.000 €)",
+    "/es/homes/spain/almeria: Casas en venta en Almería (España) (16, desde 39.000 €)",
+    "/es/homes/spain/castile-and-leon: Casas en venta en Castilla y León (5, desde 80.000 €)",
+    "/es/homes/spain/granada: Casas en venta en Granada (España) (22, desde 49.000 €)",
+    "/es/homes/spain/granada/under-100000: Casas en Granada por menos de 100.000 € (15, desde 49.000 €)",
+    "/es/homes/spain/malaga: Casas en venta en Málaga (España) (7, desde 75.000 €)",
+    "/es/homes/spain/malaga/under-100000: Casas en Málaga por menos de 100.000 € (4, desde 75.000 €)",
+    "/es/homes/spain/valencian-community: Viviendas en venta en la Comunidad Valenciana (48)",
+    "/es/homes/spain/valencian-community/under-150000: Casas en la Comunidad Valenciana por menos de 150.000 € (29)",
+    "/es/homes/spain/valencian-community/under-200000: Casas en la Comunidad Valenciana por menos de 200.000 € (42)",
+    "/homes/spain/alicante: Houses for sale in Alicante, Spain (38, from €85,000)",
+    "/homes/spain/alicante/under-150000: Houses for sale in Alicante, Spain under €150,000 (22)",
+    "/homes/spain/alicante/under-200000: Houses for sale in Alicante, Spain under €200,000 (32)",
+    "/homes/spain/almeria: Houses for sale in Almería, Spain (16, from €39,000)",
+    "/homes/spain/castile-and-leon: Houses for sale in Castile and León (5, from €80,000)",
+    "/homes/spain/granada: Houses for sale in Granada, Spain (22, from €49,000)",
+    "/homes/spain/granada/under-100000: Cheap houses for sale in Granada, Spain under €100,000 (15)",
+    "/homes/spain/malaga: Houses for sale in Málaga, Spain (7, from €75,000)",
+    "/homes/spain/valencian-community: Homes for sale in the Valencian Community (48, from €55,000)"
    ]
   },
   "depth": {
    "0": 2,
    "1": 172,
-   "2": 4481,
+   "2": 4487,
    "3": 1460
   },
   "noindex": {
@@ -1431,7 +1454,7 @@
     "country": {
      "path": "/homes/spain",
      "html_kb": 27.8,
-     "html_raw_kb": 134,
+     "html_raw_kb": 133.6,
      "jsonld_kb": 8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82,
@@ -1501,8 +1524,8 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 2350,
-     "over": 601,
+     "pages": 2356,
+     "over": 605,
      "biggest": [
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
@@ -1529,7 +1552,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 607,
+     "over": 608,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1611,7 +1634,7 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 451,
+  "sitemap-countries.xml": 452,
   "sitemap-prices.xml": 79,
   "sitemap-cheap-houses.xml": 443,
   "sitemap-guides.xml": 61,
@@ -1669,7 +1692,7 @@
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 101,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 447,
+  "sitemap-es-countries.xml": 452,
   "sitemap-es-prices.xml": 79,
   "sitemap-es-cheap-houses.xml": 443,
   "sitemap-es-guides.xml": 61,

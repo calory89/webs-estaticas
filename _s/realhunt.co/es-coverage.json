@@ -2,8 +2,8 @@
  "noindex_copies": 17,
  "written_by_hand": {
   "pages": 1480,
-  "words": 2583132,
-  "english": 110,
+  "words": 2582870,
+  "english": 33,
   "failed": [
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
@@ -67,15 +67,6 @@
     "words": 1805,
     "hits": [
      "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/us-chicago-logan-square-1951-300k",
-    "english": 2,
-    "words": 1924,
-    "hits": [
-     "The",
-     "The"
     ]
    },
    {
@@ -256,192 +247,6 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/fr-outarville-period-house-garden-cellar-150k",
-    "english": 4,
-    "words": 1810,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-saint-clementin-character-village-house-walled-garden-131k",
-    "english": 4,
-    "words": 1860,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-champagne-mouton-country-house-barn-garden-terrace-130k",
-    "english": 6,
-    "words": 1998,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-outarville-stone-house-land-open-plan-130k",
-    "english": 13,
-    "words": 1810,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-esperaza-three-storey-terrace-garden-views-130k",
-    "english": 6,
-    "words": 1870,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-ladignac-le-long-renovated-house-wood-stove-land-130k",
-    "english": 6,
-    "words": 1926,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k",
-    "english": 2,
-    "words": 1761,
-    "hits": [
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-merry-sec-renovated-house-terraces-garden-views-130k",
-    "english": 6,
-    "words": 1942,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-mezin-stone-house-courtyard-garden-130k",
-    "english": 6,
-    "words": 1969,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-coussey-ready-village-house-garden-129k",
-    "english": 4,
-    "words": 1892,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-porte-du-quercy-stone-character-house-terrace-garage-130k",
-    "english": 2,
-    "words": 1787,
-    "hits": [
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-martinvelle-stone-house-garden-cellar-129k",
-    "english": 4,
-    "words": 1913,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-gannay-sur-loire-character-house-garden-garage-129k",
-    "english": 4,
-    "words": 1881,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-chalvraines-stone-house-hangar-garden-cellar-130k",
-    "english": 2,
-    "words": 1889,
-    "hits": [
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-courbiac-stone-farmhouse-barn-views-129k",
-    "english": 2,
-    "words": 1966,
-    "hits": [
-     "France",
-     "France"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/fr-chamberet-detached-house-barn-garden-130k",
-    "english": 4,
-    "words": 1894,
-    "hits": [
-     "France",
-     "France",
-     "France",
-     "France"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
     "english": 2,
     "words": 1937,
@@ -454,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1525,
+ "twins": 1530,
  "groups": {
   "homes": {
    "pages": 1366,
@@ -465,10 +270,10 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 974,
-   "twins": 970,
-   "words": 880264,
-   "english": 7,
+   "pages": 975,
+   "twins": 975,
+   "words": 881127,
+   "english": 0,
    "spanish_pct": 100
   },
   "pages": {
@@ -482,7 +287,7 @@
   "content": {
    "pages": 595,
    "twins": 593,
-   "words": 467522,
+   "words": 467521,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98
@@ -495,43 +300,8 @@
    "spanish_pct": 88.64
   }
  },
- "not_published": 473,
+ "not_published": 469,
  "not_published_sample": [
-  {
-   "url": "https://realhunt.co/homes/united-states/page/3",
-   "english": 1,
-   "words": 2459,
-   "hits": [
-    "The"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/homes/united-states/apartments",
-   "english": 1,
-   "words": 4586,
-   "hits": [
-    "The"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/homes/united-states/2-bedroom",
-   "english": 1,
-   "words": 4530,
-   "hits": [
-    "The"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/homes/france/page/10",
-   "english": 4,
-   "words": 2179,
-   "hits": [
-    "France",
-    "France",
-    "France",
-    "France"
-   ]
-  },
   {
    "url": "https://realhunt.co/extension",
    "english": 13,
@@ -6726,6 +6496,73 @@
    "url": "https://realhunt.co/top/batumi/nbg-duo-khimshiashvili-batumi",
    "english": 9,
    "words": 82,
+   "hits": [
+    "Ranked",
+    "in",
+    "the",
+    "new",
+    "builds",
+    "by",
+    "buyers",
+    "See",
+    "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/top/batumi/marina-club-airport-batumi",
+   "english": 9,
+   "words": 90,
+   "hits": [
+    "Ranked",
+    "in",
+    "the",
+    "new",
+    "builds",
+    "by",
+    "buyers",
+    "See",
+    "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/top/batumi/villa-makhinjauri-batumi",
+   "english": 9,
+   "words": 91,
+   "hits": [
+    "Ranked",
+    "in",
+    "the",
+    "new",
+    "builds",
+    "by",
+    "buyers",
+    "See",
+    "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/top/batumi/dest-asatiani-batumi-batumi",
+   "english": 13,
+   "words": 79,
+   "hits": [
+    "Apartments",
+    "in",
+    "Ranked",
+    "in",
+    "the",
+    "new",
+    "builds",
+    "by",
+    "buyers",
+    "Apartments",
+    "in",
+    "See"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/top/batumi/parkside-villas-airport-batumi",
+   "english": 9,
+   "words": 83,
    "hits": [
     "Ranked",
     "in",

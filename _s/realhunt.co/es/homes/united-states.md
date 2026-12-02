@@ -222,9 +222,9 @@ Por presupuesto [Menos de 80.000 € 7](https://realhunt.co/es/homes/united-sta
 
 Por entorno [Junto al mar 3](https://realhunt.co/es/homes/united-states/by-the-sea) [Casas de pueblo 21](https://realhunt.co/es/homes/united-states/village-houses) [En ciudad 90](https://realhunt.co/es/homes/united-states/in-town)
 
-Por tipo [Pisos 44](https://realhunt.co/homes/united-states/apartments) [Casas 66](https://realhunt.co/es/homes/united-states/houses)
+Por tipo [Pisos 44](https://realhunt.co/es/homes/united-states/apartments) [Casas 66](https://realhunt.co/es/homes/united-states/houses)
 
-Por dormitorios [1 dormitorio 7](https://realhunt.co/es/homes/united-states/1-bedroom) [2 dormitorios 43](https://realhunt.co/homes/united-states/2-bedroom) [3 dormitorios 41](https://realhunt.co/es/homes/united-states/3-bedroom) [4 o más dormitorios 22](https://realhunt.co/es/homes/united-states/4-bedroom)
+Por dormitorios [1 dormitorio 7](https://realhunt.co/es/homes/united-states/1-bedroom) [2 dormitorios 43](https://realhunt.co/es/homes/united-states/2-bedroom) [3 dormitorios 41](https://realhunt.co/es/homes/united-states/3-bedroom) [4 o más dormitorios 22](https://realhunt.co/es/homes/united-states/4-bedroom)
 
 Por región [Illinois 49](https://realhunt.co/es/homes/united-states/illinois) [Florida 25](https://realhunt.co/es/homes/united-states/florida) [Pensilvania 7](https://realhunt.co/es/homes/united-states/pennsylvania) [Ohio 4](https://realhunt.co/es/homes/united-states/ohio) [Wisconsin 4](https://realhunt.co/es/homes/united-states/wisconsin) [Arkansas 3](https://realhunt.co/es/homes/united-states/arkansas) [Maine 3](https://realhunt.co/es/homes/united-states/maine)
 
