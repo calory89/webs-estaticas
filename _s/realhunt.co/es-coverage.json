@@ -456,15 +456,15 @@
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3406,
-   "english": 537,
+   "words": 3409,
+   "english": 534,
    "by_hand": 2,
-   "spanish_pct": 84.23
+   "spanish_pct": 84.34
   },
   "content": {
    "pages": 593,
    "twins": 591,
-   "words": 464253,
+   "words": 464249,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98
@@ -472,9 +472,9 @@
   "top": {
    "pages": 434,
    "twins": 0,
-   "words": 40887,
+   "words": 40881,
    "english": 4626,
-   "spanish_pct": 88.69
+   "spanish_pct": 88.68
   }
  },
  "not_published": 470,
@@ -500,8 +500,8 @@
   },
   {
    "url": "https://realhunt.co/extension/privacy",
-   "english": 7,
-   "words": 16,
+   "english": 6,
+   "words": 17,
    "hits": [
     "(no static body)"
    ]
@@ -669,8 +669,8 @@
   },
   {
    "url": "https://realhunt.co/legal/privacy",
-   "english": 5,
-   "words": 16,
+   "english": 3,
+   "words": 18,
    "hits": [
     "(no static body)"
    ]
@@ -721,7 +721,7 @@
   {
    "url": "https://realhunt.co/top",
    "english": 138,
-   "words": 906,
+   "words": 905,
    "hits": [
     "New",
     "ranked",
@@ -2381,7 +2381,7 @@
   {
    "url": "https://realhunt.co/top/phuket",
    "english": 119,
-   "words": 999,
+   "words": 997,
    "hits": [
     "The",
     "best",
@@ -2416,7 +2416,7 @@
   {
    "url": "https://realhunt.co/top/phuket/the-one-nai-harn-phuket",
    "english": 9,
-   "words": 101,
+   "words": 98,
    "hits": [
     "Ranked",
     "in",
