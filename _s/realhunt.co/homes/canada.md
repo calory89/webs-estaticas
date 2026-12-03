@@ -1,6 +1,6 @@
 Title: Houses for sale in Canada (19, from €54,029) · RealHunt
 URL: https://realhunt.co/homes/canada
-Updated: 2026-12-02
+Updated: 2026-12-03
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Canada
@@ -204,4 +204,4 @@ These listings come from redfin.ca (9), remax.ca (7), green-acres.fr (3). RealHu
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Canada](https://realhunt.co/sitemap/canada)
 
 ---
-Source: https://realhunt.co/homes/canada (RealHunt, 2026-12-02). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/canada (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.

@@ -2,9 +2,9 @@
 
 Among the 58 regions with at least 5 homes on RealHunt, the highest median score is in South Jutland, Denmark (90, median price €106,500); North Jutland, Denmark (89, median price €100,400); West Jutland, Denmark (89, median price €105,200).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 2 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 3 December 2026.
 
-Updated 2 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 

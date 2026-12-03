@@ -4,7 +4,7 @@ Press
 
 RealHunt (realhunt.co) is a website where foreigners find, check and buy property: it lists cheap homes for sale around the world, each one checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing and buyers pay nothing. It also publishes, free to quote, the buying rules, taxes and costs of 20 countries and data on what cheap homes cost.
 
-Numbers updated 2 December 2026 · Press contact: carlos@equinoxinvestmentgroup.com
+Numbers updated 3 December 2026 · Press contact: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt in numbers
 
@@ -14,7 +14,7 @@ Numbers updated 2 December 2026 · Press contact: carlos@equinoxinvestmentgroup.
 - €7,400cheapest home today
 - 41%of homes cost €100,000 or less
 - 70–98range of scores today (scale 70 to 98)
-- 960homes added in the last 30 days
+- 947homes added in the last 30 days
 - 62portals and agencies the homes come from
 - 280answers to "can I buy there?" (14 nationalities, 20 countries)
 
@@ -69,4 +69,4 @@ Press, data requests and interviews: carlos@equinoxinvestmentgroup.com. We answe
 Write to the press contact[All the data](https://realhunt.co/research)[Badges and widgets](https://realhunt.co/embed)
 
 ---
-Source: https://realhunt.co/press (RealHunt, 2026-12-02)
+Source: https://realhunt.co/press (RealHunt, 2026-12-03)

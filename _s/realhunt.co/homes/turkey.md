@@ -1,6 +1,6 @@
 Title: Houses for sale in Turkey (4, from €160,000) · RealHunt
 URL: https://realhunt.co/homes/turkey
-Updated: 2026-12-02
+Updated: 2026-12-03
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Turkey
@@ -127,4 +127,4 @@ These listings come from green-acres.fr (4). RealHunt is not an estate agent and
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Turkey](https://realhunt.co/sitemap/turkey)
 
 ---
-Source: https://realhunt.co/homes/turkey (RealHunt, 2026-12-02). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/turkey (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.

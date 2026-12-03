@@ -1,6 +1,6 @@
 Title: Houses for sale in Denmark (277, from €26,700) · RealHunt
 URL: https://realhunt.co/homes/denmark
-Updated: 2026-12-02
+Updated: 2026-12-03
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Denmark
@@ -251,4 +251,4 @@ These listings come from boligsiden.dk (224), estate.dk (51), boliga.dk (2). Rea
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Denmark](https://realhunt.co/sitemap/denmark)
 
 ---
-Source: https://realhunt.co/homes/denmark (RealHunt, 2026-12-02). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/denmark (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.

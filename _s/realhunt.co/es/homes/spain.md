@@ -1,6 +1,6 @@
 Título: Casas en venta en España (169, desde 39.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/spain
-Actualizado: 2026-12-02
+Actualizado: 2026-12-03
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en España
@@ -263,4 +263,4 @@ Estos anuncios proceden de fotocasa.es (93), green-acres.es (55), pisos.com (10)
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en España](https://realhunt.co/es/sitemap/spain)
 
 ---
-Fuente: https://realhunt.co/es/homes/spain (RealHunt, 2026-12-02). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/spain (RealHunt, 2026-12-03). Licencia CC BY 4.0: se puede citar con un enlace a la página.

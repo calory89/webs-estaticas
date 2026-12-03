@@ -1,10 +1,10 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 2 de diciembre de 2026, se añadieron 98 casas a RealHunt, en 2 países. La mayoría están en Dinamarca (50) y Estados Unidos (48). La más barata es Condominio listo para entrar de 2 dormitorios con cocina nueva, Old Norwood Park, Chicago, en Old Norwood Park, Chicago, Illinois (210.782 €), y la de mejor nota es Casa actualizada en una calle tranquila con garaje y techo nuevos, Portage Park, Chicago, en Portage Park, Chicago, Illinois (nota 89).
+En diciembre de 2026, hasta el 3 de diciembre de 2026, se añadieron 98 casas a RealHunt, en 2 países. La mayoría están en Dinamarca (50) y Estados Unidos (48). La más barata es Condominio listo para entrar de 2 dormitorios con cocina nueva, Old Norwood Park, Chicago, en Old Norwood Park, Chicago, Illinois (210.782 €), y la de mejor nota es Casa actualizada en una calle tranquila con garaje y techo nuevos, Portage Park, Chicago, en Portage Park, Chicago, Illinois (nota 89).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
-Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
+Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
 
 ## La tabla
 

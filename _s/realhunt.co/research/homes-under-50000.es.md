@@ -2,9 +2,9 @@
 
 77 de las 1.366 casas de RealHunt cuestan 50.000 € o menos, y 27 cuestan 30.000 € o menos. La mayoría están en Italia (32), Japón (16) y Alemania (7). La región con más es Calabria, Italia, con 6.
 
-Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 2 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
+Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 3 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
 
-Actualizado el 2 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.es.csv
+Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.es.csv
 
 ## La tabla
 

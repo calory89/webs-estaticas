@@ -1,6 +1,6 @@
 Title: Houses for sale in Portugal (27, from €48,000) · RealHunt
 URL: https://realhunt.co/homes/portugal
-Updated: 2026-12-02
+Updated: 2026-12-03
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Portugal
@@ -219,4 +219,4 @@ These listings come from green-acres.pt (25), green-acres.fr (1), imovirtual.com
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Portugal](https://realhunt.co/sitemap/portugal)
 
 ---
-Source: https://realhunt.co/homes/portugal (RealHunt, 2026-12-02). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/portugal (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.

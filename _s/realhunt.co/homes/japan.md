@@ -1,6 +1,6 @@
 Title: Houses for sale in Japan (30, from €7,400) · RealHunt
 URL: https://realhunt.co/homes/japan
-Updated: 2026-12-02
+Updated: 2026-12-03
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Japan
@@ -238,4 +238,4 @@ These listings come from instagram.com (10), athome.co.jp (8), suumo.jp (4), hom
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Japan](https://realhunt.co/sitemap/japan)
 
 ---
-Source: https://realhunt.co/homes/japan (RealHunt, 2026-12-02). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/japan (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.
