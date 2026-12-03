@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>The Residence · Only 1 real estate agent per city · LeadPool Club</title>
-<meta name="description" content="The most focused real estate residence in the world, on Karimunjawa, Indonesia. 320 cabins, 320 cities, one member per city. Your beach cabin for 70 years, 365 nights a year, 1,000+ qualified leads every year, monthly talks and the best networking in real estate. $69,500.">
+<title>The Residence · 1 real estate agent per zone · AI leads + €1M ads · LeadPool Club</title>
+<meta name="description" content="Only one real estate agent per zone. Our AI finds, qualifies and routes buyers by zone, backed by €1M+ in Meta ads guaranteed by contract. Plus a beach cabin in Karimunjawa for 70 years. $69,500.">
 <link rel="canonical" href="https://leadpoolclub.com/theresidence/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leadpoolclub.com/theresidence/">
-<meta property="og:title" content="Only 1 per city. The Residence by LeadPool Club">
-<meta property="og:description" content="320 cabins. 320 cities. One member per city. 1,000+ qualified leads a year. Is your city still free?">
+<meta property="og:title" content="Selling is hard. Not anymore. The Residence by LeadPool Club">
+<meta property="og:description" content="1 agent per zone. AI-qualified buyers + €1M+ in ads by contract. Is your zone still free?">
 <meta property="og:image" content="https://leadpoolclub.com/theresidence/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b0c">
@@ -138,80 +138,193 @@ footer{padding:40px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
  .bar .btn{display:none}
 }
 </style>
+<style>
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split img{width:100%;border-radius:22px;display:block}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.vs .col{border-radius:22px;padding:28px}
+.vs .old{background:#ffffff06;border:1px solid var(--line)}
+.vs .new{background:linear-gradient(135deg,#d8b26a26,#ffffff05);border:1px solid #d8b26a66}
+.vs h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.vs .old h3{color:var(--muted)}.vs .new h3{color:var(--gold)}
+.vs li{list-style:none;padding:10px 0;border-bottom:1px solid var(--line);font-size:17px;color:#d9d5cc}
+.vs li:last-child{border-bottom:0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.fl{background:#ffffff07;border:1px solid var(--line);border-radius:20px;padding:24px;position:relative}
+.fl .n{font-size:44px;color:var(--gold);line-height:1}
+.fl h4{font-size:19px;margin:10px 0 6px}
+.fl p{color:#bdb9b0;font-size:15px}
+.fl:not(:last-child):after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:20px;z-index:2}
+.million{background:var(--paper);color:var(--ink)}
+.million .sub{color:#4a4740}
+.million .big{font-size:clamp(90px,16vw,200px);line-height:.85;color:#a8792a}
+.ticks{margin-top:26px;display:grid;gap:10px}
+.ticks div{display:flex;gap:12px;font-size:17px}
+.ticks div:before{content:"✓";color:#1a8f4c;font-weight:800}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:40px}
+.proof figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.proof figure.w{grid-column:span 2;aspect-ratio:auto}
+.proof figure.full{grid-column:1/-1;aspect-ratio:21/8;background:#f6f3ee}
+.proof figure.full img{object-fit:contain}
+.proof img{width:100%;height:100%;object-fit:cover;display:block}
+.proof figcaption{position:absolute;left:10px;bottom:10px;font-size:11.5px;font-weight:600;background:#0b0b0cc0;padding:5px 10px;border-radius:999px}
+.founder{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center;margin-top:20px}
+.quote{font-size:clamp(26px,3.2vw,38px);line-height:1.2}
+.quote em{color:var(--gold)}
+.sig{margin-top:18px;color:var(--muted);font-size:15px}
+.fomo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.fomo div{border:1px solid #d8b26a44;border-radius:20px;padding:24px;background:#d8b26a0d}
+.fomo b{display:block;font-size:20px;margin-bottom:8px}
+.fomo p{color:#cfcbc2;font-size:15.5px}
+@media (max-width:900px){
+ .split,.vs,.founder{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr 1fr}
+ .fl:after{display:none}
+ .proof{grid-template-columns:1fr 1fr}
+ .proof figure.full{aspect-ratio:4/3}
+ .fomo{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
+<div class="bar"><a class="logo" href="/">LeadPool <span>Club</span> · The Residence</a><a class="btn sm" href="#apply">Claim your zone</a></div>
 
-<header class="bar">
-  <a class="logo" href="/">LeadPool <span>Club</span> · The Residence</a>
-  <a class="btn sm" href="#apply">Claim your city</a>
+<header class="hero">
+  <picture><source media="(max-width:900px)" srcset="/theresidence/hero-m.webp"><img src="/theresidence/hero.webp" alt="Foundations for 320 cabins on our land in Karimunjawa, Indonesia" fetchpriority="high"></picture>
+  <div class="wrap">
+    <span class="chip"><span class="dot"></span>Applications open · 1 agent per zone · 320 zones worldwide</span>
+    <h1 class="serif">Selling is hard.<br><em>Not anymore.</em></h1>
+    <p class="lead">The Residence is the first real estate club where <b>only one agent per zone</b> gets in. Our AI finds buyers, qualifies them and sends them to the member of their zone. Backed by <b>€1M+ in Facebook &amp; Instagram ads, guaranteed by contract</b>. And you get a beach cabin on our island in Karimunjawa, Indonesia, for 70 years.</p>
+    <div class="ctas"><a class="btn" href="#apply">Is my zone still free? →</a><a class="btn ghost" href="#how">How it works</a></div>
+  </div>
+  <div class="cap">Our land in Karimunjawa · foundations for 320 cabins already built</div>
 </header>
 
-<section class="hero" style="padding:0">
-  <picture>
-    <source media="(max-width: 900px)" srcset="/theresidence/hero-m.webp">
-    <img src="/theresidence/hero.webp" alt="Foundation slabs and steel columns facing the sea, on our land in Karimunjawa" fetchpriority="high">
-  </picture>
+<div class="wrap"><div class="stats">
+  <div class="stat"><div class="n serif">1</div><div class="l">agent per zone. Never two.</div></div>
+  <div class="stat"><div class="n serif">€1M+</div><div class="l">in ads, guaranteed by contract</div></div>
+  <div class="stat"><div class="n serif">1,000+</div><div class="l">qualified leads per member / year</div></div>
+  <div class="stat"><div class="n serif">320</div><div class="l">zones. 320 cabins. That's all.</div></div>
+  <div class="stat"><div class="n serif">70</div><div class="l">years in your beach cabin</div></div>
+</div></div>
+
+<section>
   <div class="wrap">
-    <span class="chip"><span class="dot"></span>Foundations built · 320 cabins · 320 cities</span>
-    <h1 class="serif">Only <em>1</em><br>per city.</h1>
-    <p class="lead">The most focused <b>real estate residence</b> in the world. <b>320 cabins. 320 cities.</b> One beach cabin each on Karimunjawa, 1,000+ qualified leads a year, and the best networking in real estate.</p>
-    <div class="ctas">
-      <a class="btn" href="#apply">Is my city still free? →</a>
-      <a class="btn ghost" href="#cities">See the cities</a>
+    <div class="kicker">Why this exists</div>
+    <h2 class="serif">It makes total sense.<br><em>And nobody has done it.</em></h2>
+    <p class="sub">The hardest part of any real estate business is not finding property. It's finding buyers. Today, 50 agents in your city pay for the same ads, chase the same leads and undercut each other. We built the opposite.</p>
+    <div class="vs">
+      <div class="col old"><h3>How agents sell today</h3><ul>
+        <li>You compete with every agent in town for the same buyers</li>
+        <li>You pay for ads, portals and cold calls out of your own pocket</li>
+        <li>Most leads are fake, cold or not ready to buy</li>
+        <li>Buyers from abroad never reach you</li>
+        <li>You do it alone</li>
+      </ul></div>
+      <div class="col new"><h3>Inside The Residence</h3><ul>
+        <li>You are the only member in your zone. No competition inside the club</li>
+        <li>€1M+ in ads runs for all members, guaranteed by contract</li>
+        <li>AI qualifies every lead before it reaches you</li>
+        <li>319 members abroad send you their clients who want to buy in your zone</li>
+        <li>You're partners with us: shared knowledge, contacts and deals</li>
+      </ul></div>
     </div>
   </div>
-  <div class="cap">Real photo · our foundations in Karimunjawa, Indonesia</div>
 </section>
 
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><div class="n serif">1</div><div class="l">member per city. Ever.</div></div>
-    <div class="stat"><div class="n serif">320</div><div class="l">cities worldwide</div></div>
-    <div class="stat"><div class="n serif">1,000+</div><div class="l">qualified leads a year, minimum</div></div>
-    <div class="stat"><div class="n serif">70</div><div class="l">years in your own beach cabin</div></div>
-    <div class="stat"><div class="n serif">365</div><div class="l">nights a year, whenever you want</div></div>
-  </div>
-</div>
-
-<section class="one" id="cities">
+<section id="how" style="padding-top:0">
   <div class="wrap">
-    <div class="kicker">The rule</div>
-    <h2 class="serif">One agent in Miami.<br>One in Dubai. <em>One in yours.</em></h2>
-    <p class="sub">When a city is taken, it is gone. Nobody else from your city can join, so every lead we find there and every referral from the other 319 members is yours.</p>
+    <div class="kicker">LeadPool Club, in 30 seconds</div>
+    <h2 class="serif">Our AI finds the buyers.<br><em>You close them.</em></h2>
+    <p class="sub">LeadPool Club already gives agents qualified buyer leads for free, and only earns a commission when a deal closes. The Residence is its inner circle: the one agent per zone who gets first and exclusive access to every lead in their zone.</p>
+    <div class="flow">
+      <div class="fl"><div class="n serif">1</div><h4>Find</h4><p>Our ads and AI agents bring in people actively looking to buy, from every country, every day.</p></div>
+      <div class="fl"><div class="n serif">2</div><h4>Qualify</h4><p>AI checks budget, timing, financing and what they want, before anyone wastes a call.</p></div>
+      <div class="fl"><div class="n serif">3</div><h4>Route by zone</h4><p>Each buyer goes to the one member who owns that zone. Nobody else gets it.</p></div>
+      <div class="fl"><div class="n serif">4</div><h4>Close &amp; track</h4><p>Everything in a shared CRM. Total transparency: you see every lead, every euro of ads, every result.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="million">
+  <div class="wrap split">
+    <div>
+      <div class="kicker" style="color:#a8792a">Guaranteed by contract</div>
+      <div class="big serif">€1M+</div>
+      <h2 class="serif" style="margin-top:10px">in Facebook &amp; Instagram ads.<br><em>Working for every member.</em></h2>
+    </div>
+    <div>
+      <p class="sub">We commit, in your contract, to invest more than one million euros in Meta advertising to generate buyer leads for the members. Not a promise on a slide. A clause you sign.</p>
+      <div class="ticks">
+        <div>Legal leads only: every person fills in a form and gives consent to be contacted</div>
+        <div>Campaigns in many languages and countries, aimed at buyers for every member's zone</div>
+        <div>Minimum 1,000+ qualified leads per member per year</div>
+        <div>You see the spend and the results in the CRM, live</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <img src="/theresidence/k-rows.webp" alt="Cabin foundation rows on our land in Karimunjawa" loading="lazy">
+    <div>
+      <div class="kicker">The team behind it</div>
+      <h2 class="serif">A team of AI engineers<br><em>building your sales machine.</em></h2>
+      <p class="sub">We are not a portal. We are a team of engineers building AI tools whose only job is to make selling the easiest part of your business: agents that find buyers, qualify them, follow up and hand you warm conversations. Every new tool we build, every member gets.</p>
+      <p class="sub" style="margin-top:16px">Behind it: Equinox Investment Group and the lead engine already running across LeadPool Club and RealHunt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="one" id="zones">
+  <div class="wrap">
+    <div class="kicker" style="color:#a8792a">One agent per zone</div>
+    <h2 class="serif">We don't sell spots.<br><em>We choose partners.</em></h2>
+    <p class="sub">Each zone (a city, or a district in the biggest cities) gets one member. We review every application and pick the agent or developer who will add the most to the group, because you invest with us and become our partner: we exchange knowledge, contacts and leads. A buyer in Dubai who wants Miami goes to our Miami member. And the other way round.</p>
     <div class="board" id="board"></div>
-    <p class="more">+ 272 more cities. Don't see yours? Apply with it and we'll tell you in 48 hours.</p>
+    <p class="more">Don't see your zone? Apply anyway and tell us where you sell.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="kicker">What your membership gives you</div>
-    <h2 class="serif">A beach cabin. A lead machine.<br>A room full of <em>the best.</em></h2>
+    <div class="kicker">Your membership</div>
+    <h2 class="serif">Plus a home on the island.<br><em>For 70 years.</em></h2>
+    <p class="sub">Every member gets one of the 320 beach cabins on our land in Karimunjawa, Indonesia: a protected archipelago of white sand and clear water in the Java Sea.</p>
     <div class="grid">
-      <div class="card big"><div class="ic">🎯</div><h3>1,000+ qualified leads every year. Minimum.</h3><p>People who want to buy or rent in your city. Our AI finds them, qualifies them and filters them before they reach you. We already generate hundreds of leads a day across dozens of cities with RealHunt and our own AI agents.</p></div>
-      <div class="card"><div class="ic">🏡</div><h3>Your beach cabin for 70 years</h3><p>On Karimunjawa, a UNESCO biosphere reserve in Indonesia. Use it 365 nights a year, for up to 2 adults. Come whenever you want.</p></div>
-      <div class="card"><div class="ic">💸</div><h3>It works while you're away</h3><p>When you're not there, we rent it. 70% of what it earns goes straight into marketing that brings <b>you</b> more leads.</p></div>
-      <div class="card"><div class="ic">🎤</div><h3>Talks, offline and online</h3><p>Every month we bring top experts in real estate, sales and AI. Live at the residence, streamed and recorded for members everywhere.</p></div>
-      <div class="card"><div class="ic">🤝</div><h3>The best networking in real estate</h3><p>319 agents, each the only one in their city. A client moving from Miami to Madrid? You know exactly who to send them to, and they send theirs to you.</p></div>
-      <div class="card"><div class="ic">🤖</div><h3>Your AI agents, built for you</h3><p>We set up the AI agents that answer, qualify and follow up every lead, so none goes cold.</p></div>
-      <div class="card"><div class="ic">📊</div><h3>Total transparency</h3><p>Your own CRM: every lead, every night your cabin was rented, what it earned and what went into your marketing.</p></div>
-      <div class="card big"><div class="ic">🔁</div><h3>Sell your membership whenever you want</h3><p>Fixed resale price: <b>$69,500</b>, the same you paid. We keep a waitlist for every city, so the day you want out, someone from your city is already waiting to take your place.</p></div>
+      <div class="card"><div class="ic">🏝️</div><h3>70 years, 365 nights</h3><p>Access to your cabin under the company's leasehold. Stay whenever you want, all year.</p></div>
+      <div class="card"><div class="ic">📈</div><h3>Rent it while you're away</h3><p>70% of the rental income goes into marketing to get you even more leads.</p></div>
+      <div class="card"><div class="ic">🔁</div><h3>Sell it any time</h3><p>Resell your membership at a fixed $69,500. There will be a waitlist for every zone.</p></div>
+      <div class="card"><div class="ic">🎤</div><h3>Monthly talks</h3><p>Online and on the island, with experts in sales, AI and real estate marketing.</p></div>
+      <div class="card"><div class="ic">🤝</div><h3>The best network in real estate</h3><p>319 top agents and developers, one per zone, sending each other clients.</p></div>
+      <div class="card"><div class="ic">🛠️</div><h3>Only $95/month</h3><p>Maintenance, and it can be paid out of your rental income.</p></div>
     </div>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="kicker">Real photos · not renders</div>
-    <h2 class="serif">The foundations are <em>already built.</em></h2>
-    <p class="sub">Photos taken on our land in Karimunjawa, a UNESCO biosphere reserve in Indonesia. The slabs, columns and drainage for 320 cabins are in place. The factory-built cabins will be installed on these foundations.</p>
-    <div class="gal">
-      <figure><img src="/theresidence/found-1.webp" alt="Foundations with drainage pipes and steel reinforcement"><figcaption>Foundations and drainage</figcaption></figure>
-      <figure><img src="/theresidence/found-2.webp" alt="Foundation slabs and columns"><figcaption>Slabs and columns</figcaption></figure>
-      <figure><img src="/theresidence/found-3.webp" alt="Foundation slabs and steel columns facing the sea"><figcaption>Facing the sea</figcaption></figure>
+    <div class="kicker">This is real</div>
+    <h2 class="serif">We're already on the island.<br><em>Since 2021.</em></h2>
+    <p class="sub">Every photo below was taken on our land in Karimunjawa, with the date and GPS location stamped on it. Foundations, slabs and drainage for 320 cabins are in place. The new factory-built cabins will be installed on them.</p>
+    <div class="proof">
+      <figure class="w"><img src="/theresidence/k-island.webp" alt="Karimunjawa island from the air" loading="lazy"><figcaption>Karimunjawa, Java Sea</figcaption></figure>
+      <figure><img src="/theresidence/k-foundations.webp" alt="Zone A foundations" loading="lazy"><figcaption>Zone A foundations · Dec 2022</figcaption></figure>
+      <figure><img src="/theresidence/k-slabs.webp" alt="Cabin slabs" loading="lazy"><figcaption>Cabin slabs</figcaption></figure>
+      <figure><img src="/theresidence/k-domes.webp" alt="First cabins built" loading="lazy"><figcaption>First build phase · Dec 2022</figcaption></figure>
+      <figure><img src="/theresidence/k-build.webp" alt="Team on site" loading="lazy"><figcaption>Our team on site · Feb 2023</figcaption></figure>
+      <figure><img src="/theresidence/k-done.webp" alt="Cabins with sea view" loading="lazy"><figcaption>Sea view · Mar 2023</figcaption></figure>
+      <figure><img src="/theresidence/k-interior.webp" alt="Inside a cabin during the build" loading="lazy" style="object-position:70% 50%"><figcaption>Inside a cabin · Feb 2023</figcaption></figure>
+      <figure class="full"><img src="/theresidence/masterplan.webp" alt="Masterplan: 320 cabins on 4 terraces" loading="lazy"><figcaption>Masterplan · 320 cabins on 4 terraces + beach club</figcaption></figure>
     </div>
-    <figure style="margin-top:12px;border-radius:18px;overflow:hidden;background:#fff"><img src="/theresidence/masterplan.webp" alt="Masterplan: 320 cabins in 8 rows, beach club and sports" style="width:100%;display:block"></figure>
-    <p class="note" style="text-align:left;margin-top:8px">Masterplan · 320 cabins in 8 rows, beach club and sports. One cabin per member, one member per city.</p>
+    <div class="founder" style="margin-top:56px">
+      <img src="/theresidence/k-sunset.webp" alt="Sunset from our land in Karimunjawa" loading="lazy" style="width:100%;border-radius:22px">
+      <div>
+        <p class="quote serif">"I've spent 11 years generating leads online. The lesson: <em>whoever controls the buyers wins.</em> So we built a place where 320 agents share them instead of fighting for them."</p>
+        <p class="sig">Carlos de Ory · Founder, LeadPool Club · Equinox Investment Group</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -220,30 +333,28 @@ footer{padding:40px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
     <div>
       <div class="kicker">The numbers</div>
       <div class="price serif">$69,500</div>
-      <p class="sub" style="margin-top:14px">One payment, or two with no interest. 70 years. That's about <b style="color:#fff">$83 a month</b> for a beach cabin, 1,000+ leads a year, every talk and every event.</p>
+      <p class="sub" style="margin-top:12px">Or 2 payments of $34,750. No interest.</p>
     </div>
     <div class="rows">
-      <div class="row"><span>Membership</span><span>$69,500 · once</span></div>
-      <div class="row"><span>Or pay in 2, no interest</span><span>$34,750 + $34,750</span></div>
-      <div class="row"><span>Your beach cabin</span><span>70 years · Karimunjawa</span></div>
-      <div class="row"><span>Nights per year</span><span>365, whenever you want</span></div>
-      <div class="row"><span>Qualified leads</span><span>1,000+ a year, minimum</span></div>
-      <div class="row"><span>Rental income when you're away</span><span>70% → your marketing</span></div>
-      <div class="row"><span>Maintenance</span><span>$95/month, paid from rental</span></div>
-      <div class="row"><span>Resale</span><span>Anytime · $69,500 fixed</span></div>
+      <div class="row"><span>Your zone</span><span>Exclusive. 1 member</span></div>
+      <div class="row"><span>Qualified leads</span><span>1,000+ / year minimum</span></div>
+      <div class="row"><span>Ads for members</span><span>€1M+ by contract</span></div>
+      <div class="row"><span>Beach cabin</span><span>70 years · 365 nights</span></div>
+      <div class="row"><span>When you're away</span><span>70% of rent → your marketing</span></div>
+      <div class="row"><span>Maintenance</span><span>$95 / month</span></div>
+      <div class="row"><span>Resale</span><span>Any time · fixed $69,500</span></div>
     </div>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="kicker">How it works</div>
-    <h2 class="serif">Four steps. <em>Then it's yours.</em></h2>
-    <div class="steps">
-      <div class="step"><h4>Apply with your city</h4><p>Two minutes. Name, contact, your city and why you.</p></div>
-      <div class="step"><h4>15-minute call</h4><p>If your city is free, we call you within 48 hours.</p></div>
-      <div class="step"><h4>Your city is locked</h4><p>Sign the membership. Nobody else from your city can join.</p></div>
-      <div class="step"><h4>Leads start flowing</h4><p>Your AI agents and CRM go live, and your cabin is waiting.</p></div>
+    <div class="kicker">Before you scroll away</div>
+    <h2 class="serif">Once a zone is taken,<br><em>it's taken for 70 years.</em></h2>
+    <div class="fomo">
+      <div><b>Your competitor can apply today.</b><p>If another agent in your zone gets in first, every lead from our ads for that zone goes to them. Not to you.</p></div>
+      <div><b>The only way in after that is the waitlist.</b><p>A taken zone opens only if its member sells. Then the next person on that zone's waitlist buys at $69,500.</p></div>
+      <div><b>We review in order of arrival.</b><p>Applying takes one minute and commits you to nothing. We call you, explain everything and only then decide together.</p></div>
     </div>
   </div>
 </section>
@@ -251,52 +362,48 @@ footer{padding:40px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
 <section class="apply" id="apply">
   <div class="wrap">
     <div style="text-align:center">
-      <div class="kicker">Only 1 per city</div>
-      <h2 class="serif">Claim <em>your city</em><br>before someone else does.</h2>
-      <p class="sub" style="margin:0 auto">First come, first served. If your city is already taken, you go first on its waitlist.</p>
+      <div class="kicker">Apply</div>
+      <h2 class="serif">Claim your zone.</h2>
+      <p class="sub" style="margin:0 auto">One minute. No payment now. We'll call you within 48 hours.</p>
     </div>
     <div class="formbox">
       <form class="f" id="f" novalidate>
         <div class="two">
-          <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
-          <div><label for="city">Your city</label><input id="city" name="city" placeholder="e.g. Miami" required></div>
+          <div><label for="name">Full name</label><input id="name" autocomplete="name" required></div>
+          <div><label for="city">Your city or zone</label><input id="city" placeholder="e.g. Miami · Brickell" required></div>
         </div>
         <div class="two">
-          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-          <div><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 305 ..." required></div>
+          <div><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
+          <div><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" autocomplete="tel" required></div>
         </div>
-        <div><label for="why">Why you? (one line is enough)</label><textarea id="why" name="why" placeholder="e.g. Top 1% agent in Miami, 12 years, 40 deals a year"></textarea></div>
-        <input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn" type="submit" id="sb">Claim my city →</button>
-        <p class="note">No payment now. We call you within 48 hours if your city is free.</p>
-        <p class="note" id="err" style="color:#ff8a7a;display:none"></p>
+        <div><label for="why">Why should it be you? (agency, years, what you sell)</label><textarea id="why"></textarea></div>
+        <input class="hp" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" id="sb" type="submit">Claim my zone →</button>
+        <div id="err" style="display:none;color:#ff8a80;font-size:14px;text-align:center"></div>
+        <p class="note">By applying you agree that we contact you about The Residence. No spam, ever.</p>
       </form>
-      <div class="ok" id="ok">
-        <div class="serif">You're in line.</div>
-        <p class="sub" style="margin:10px auto 0">We've received your application for <b id="okcity" style="color:#fff"></b>. If your city is free, we'll call you within 48 hours.</p>
-      </div>
+      <div class="ok" id="ok"><div class="serif">Received.</div><p style="margin-top:10px;color:#cfcbc2">Your application for <b id="okcity"></b> is in. We'll call you within 48 hours.</p></div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:20px">
+<section style="padding-top:0">
   <div class="wrap">
     <div class="kicker">Questions</div>
-    <details><summary>Do I own the cabin?</summary><p>No. The cabins sit on our land in Karimunjawa, Indonesia, held under a long-term leasehold. Your membership gives you the right to use your cabin for 70 years, 365 nights a year, under the membership agreement. That's why you can resell it at any time without notaries or property taxes.</p></details>
-    <details><summary>Where is it and what is built?</summary><p>On Karimunjawa, a UNESCO biosphere reserve off Central Java, Indonesia, reachable by ferry or a short flight. The foundations, slabs, columns and drainage for the 320 cabins are already built; the factory-built cabins are installed on top of them.</p></details>
-    <details><summary>Where does the guarantee of 1,000+ leads come from?</summary><p>From our own lead engine. With RealHunt and our AI agents we already generate hundreds of leads a day in many cities. The AI finds people who want to buy or rent in your city, qualifies them and filters them. You get a minimum of 1,000 qualified leads a year, and you see every one of them in your CRM.</p></details>
-    <details><summary>What happens when I'm not using my cabin?</summary><p>We rent it. 70% of what it earns goes into marketing that brings you more leads, and the $95/month maintenance is paid from that rental. You see every night and every dollar in your CRM.</p></details>
-    <details><summary>How do I sell my membership?</summary><p>Tell us. We keep a waitlist for every city and offer your place to the next person in line. The resale price is fixed at $69,500.</p></details>
-    <details><summary>My city is already taken. What now?</summary><p>Apply anyway. You go on that city's waitlist, and the day the member sells, you're first.</p></details>
-    <details><summary>Who can apply?</summary><p>Real estate agents, brokers and team leaders who want to be the only one in their city. We review every application and choose one per city.</p></details>
+    <details><summary>What exactly am I buying?</summary><p>A membership of The Residence by LeadPool Club: exclusivity in your zone, qualified buyer leads every year from our AI and ads, the network of members, monthly talks, and 70 years of access to one of the 320 cabins on our land in Karimunjawa.</p></details>
+    <details><summary>Do I own the cabin?</summary><p>No. The land is held by our company under a leasehold. Your membership gives you the right to use your cabin for 70 years, 365 nights a year, to rent it out through us when you're away, and to sell the membership.</p></details>
+    <details><summary>How is the €1M+ in ads guaranteed?</summary><p>It's written into the membership contract: we commit to invest more than €1M in Meta (Facebook and Instagram) advertising to generate leads for the members, and you can follow the spend in the CRM.</p></details>
+    <details><summary>Are the leads legal?</summary><p>Yes. Every lead comes from someone who filled in a form and agreed to be contacted. We don't buy or scrape lists.</p></details>
+    <details><summary>What is a "zone"?</summary><p>A city, or in the largest markets a district (for example, Miami could be split into Brickell, Miami Beach, Coral Gables…). We define zones together during your call.</p></details>
+    <details><summary>What if my zone is taken?</summary><p>You join that zone's waitlist. If the member sells, the next person on the list can buy at the fixed price of $69,500.</p></details>
+    <details><summary>Where is the island and what is built?</summary><p>Karimunjawa is an archipelago in the Java Sea, Central Java, Indonesia. On our land the foundations, slabs and drainage for 320 cabins are in place. New factory-built cabins will be installed on them; environmental approval (AMDAL) is in progress.</p></details>
+    <details><summary>Who can apply?</summary><p>Licensed real estate agents, brokers and developers. We look for people who sell, who share and who will make the group better.</p></details>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">LeadPool Club · The Residence. Operated by Equinox Investment Group LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA. Lead volumes are a minimum yearly commitment under the membership agreement. · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></div>
-</footer>
+<footer><div class="wrap">The Residence is a programme of LeadPool Club, operated by Equinox Investment Group LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA. · <a href="/">leadpoolclub.com</a></div></footer>
 
-<div class="sticky" id="sticky"><div><b>Only 1 per city</b><div class="s2">320 cities · $69,500</div></div><a class="btn sm" href="#apply">Claim my city</a></div>
+<div class="sticky" id="sticky"><div><b>1 agent per zone</b><div class="s2">Is yours still free?</div></div><a class="btn sm" href="#apply">Claim it →</a></div>
 
 <script>
 (function(){
@@ -316,7 +423,7 @@ footer{padding:40px 0 110px;color:var(--muted);font-size:13px;border-top:1px sol
     var msg='[THE RESIDENCE] City: '+c+' | Name: '+n+' | Phone: '+p+' | Email: '+m+' | Why: '+(w||'-')+' | Ref: '+(document.referrer||'-')+' | '+location.search;
     fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/lp_feedback',{method:'POST',headers:{'apikey':'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({kind:'contact',message:msg.slice(0,4000),email:m,page:'/theresidence/',user_agent:navigator.userAgent.slice(0,300)})})
     .then(function(r){if(!r.ok)throw 0;f.style.display='none';document.getElementById('okcity').textContent=c;document.getElementById('ok').style.display='block';try{gtag('event','generate_lead',{form:'theresidence',city:c})}catch(x){}try{fbq('track','Lead')}catch(x){}})
-    .catch(function(){sb.disabled=false;sb.textContent='Claim my city →';err.textContent='Something went wrong. Please try again, or email partners@leadpoolclub.com';err.style.display='block'});
+    .catch(function(){sb.disabled=false;sb.textContent='Claim my zone →';err.textContent='Something went wrong. Please try again, or email partners@leadpoolclub.com';err.style.display='block'});
   });
 })();
 </script>
