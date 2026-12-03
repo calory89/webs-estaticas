@@ -92,13 +92,28 @@ h2 .serif{font-weight:400;font-style:italic;letter-spacing:-.02em}
 .cmp .b li:before{content:"✓";color:var(--teal);font-weight:800}
 /* how */
 .how{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
-.vid{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 100px -30px rgba(0,0,0,.8);background:#000;aspect-ratio:16/9}
+.vidx{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 100px -30px rgba(0,0,0,.8);background:#000;aspect-ratio:16/9}
 .vid video{width:100%;height:100%;object-fit:cover}
 .steps{display:grid;gap:12px;margin-top:30px}
 .st{display:flex;gap:18px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:var(--bg2);border:1px solid var(--line)}
 .st .i{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(226,189,115,.14);color:var(--gold);font-weight:800}
 .st b{display:block;font-size:17px;margin-bottom:2px}
 .st span{color:#aeaba3;font-size:15px}
+.dash{border-radius:28px;padding:24px;background:linear-gradient(160deg,#14171c,#0b0c0f);border:1px solid rgba(255,255,255,.12);box-shadow:0 50px 120px -40px rgba(0,0,0,.9),0 0 0 1px rgba(226,189,115,.08) inset;position:relative;overflow:hidden}
+.dash:before{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-200px;background:radial-gradient(circle,rgba(94,230,200,.18),transparent 65%)}
+.dh{display:flex;justify-content:space-between;align-items:center;position:relative}
+.dt{font-size:11px;letter-spacing:.14em;color:var(--mut);font-weight:700}
+.dz{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.ex{font-size:12px;font-weight:700;color:var(--teal);background:rgba(94,230,200,.1);border:1px solid rgba(94,230,200,.3);padding:6px 12px;border-radius:999px}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 18px}
+.kp div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px}
+.kp b{display:block;font-size:26px;font-weight:800;letter-spacing:-.03em}
+.kp span{font-size:12px;color:var(--mut)}
+.dl{font-size:11px;letter-spacing:.14em;color:var(--mut);font-weight:700;margin-bottom:8px}
+.dash .feed{margin:0;height:208px;border-radius:16px}
+.feed .row{animation:fin .5s ease}
+@keyframes fin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.dn{font-size:11px;color:#6f6d67;margin-top:12px;text-align:right}
 /* million */
 .mil{background:var(--paper);color:#101113}
 .mil .sub{color:#4c4a44}
@@ -201,7 +216,7 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
  .big1{font-size:110px}
  .trust{gap:14px}
 }
-@media (max-width:560px){.board{grid-template-columns:1fr 1fr;gap:8px}.city{font-size:13.5px;padding:11px 10px}.city small{font-size:9px;padding:2px 6px}.nav .logo{font-size:13px}.ai{grid-template-columns:1fr}.isl{grid-auto-rows:150px}.fbox{padding:22px}}
+@media (max-width:560px){.dash{padding:18px}.dash .feed{font-size:11.5px}.feed .row{padding:8px 12px;gap:10px}.kp b{font-size:21px}.board{grid-template-columns:1fr 1fr;gap:8px}.city{font-size:13.5px;padding:11px 10px}.city small{font-size:9px;padding:2px 6px}.nav .logo{font-size:13px}.ai{grid-template-columns:1fr}.isl{grid-auto-rows:150px}.fbox{padding:22px}}
 @media (prefers-reduced-motion:reduce){.marq .t{animation:none}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -223,7 +238,7 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <div class="ctas"><a class="btn" href="#apply">Is my zone still free? →</a><a class="btn ghost" href="#what">See how it works</a></div>
     <div class="trust"><span>1 agent per zone</span><span>1,000+ qualified leads / year minimum</span><span>€1M+ in ads by contract</span><span>Resell any time</span></div>
   </div>
-  <div class="vlabel">Karimunjawa, Indonesia · renders of the cabins + real island footage</div>
+  <div class="vlabel">Karimunjawa, Indonesia · renders of the planned cabins + photos of the island</div>
 </header>
 
 <div class="marq" aria-hidden="true"><div class="t" id="mq"></div></div>
@@ -267,7 +282,7 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <div class="rv">
       <div class="kick">How LeadPool Club works</div>
       <h2>Our AI finds the buyers. <span class="serif grad">You close them.</span></h2>
-      <p class="sub">LeadPool Club gives agents qualified buyer leads for free and only earns a commission when a deal closes. Many come from buyers who looked at similar projects nearby and didn't buy. The Residence is the inner circle: one agent per zone, first and exclusive access.</p>
+      <p class="sub">LeadPool Club collects buyers from ads, portals and projects that didn't close them, and our AI qualifies every one. On the open platform those leads are shared between many agents. <b style="color:#fff">In The Residence, every lead for your zone is yours alone.</b></p>
       <div class="steps">
         <div class="st"><div class="i">1</div><div><b>Find</b><span>Ads and AI agents bring in people actively looking to buy, in every country.</span></div></div>
         <div class="st"><div class="i">2</div><div><b>Qualify</b><span>AI checks budget, timing, financing and what they want.</span></div></div>
@@ -275,7 +290,13 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
         <div class="st"><div class="i">4</div><div><b>Close, with full transparency</b><span>Every lead, every euro of ads and every result in a shared CRM.</span></div></div>
       </div>
     </div>
-    <div class="vid rv"><video controls playsinline preload="none" poster="/theresidence/poster.jpg"><source src="/leadpoolclub-explainer-v2.mp4" type="video/mp4"></video></div>
+    <div class="dash rv" aria-hidden="true">
+      <div class="dh"><div><div class="dt">YOUR ZONE</div><div class="dz">Miami · Brickell</div></div><span class="ex">● Exclusive</span></div>
+      <div class="kp"><div><b id="k1">1,248</b><span>leads this year</span></div><div><b>87%</b><span>qualified by AI</span></div><div><b>0</b><span>other agents</span></div></div>
+      <div class="dl">INCOMING · QUALIFIED</div>
+      <div class="feed" id="feed"></div>
+      <div class="dn">Example dashboard · illustration</div>
+    </div>
   </div>
 </section>
 
@@ -309,8 +330,6 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
       <div class="ag rv"><div class="tag">AGENT_03 · ROUTER</div><h4>Sends by zone</h4><p>Matches each buyer to the one member who owns the zone they want.</p></div>
       <div class="ag rv"><div class="tag">AGENT_04 · CRM</div><h4>Shows you everything</h4><p>Every lead, conversation and euro spent, in one transparent dashboard.</p></div>
     </div>
-    <p style="margin-top:28px;font-size:12px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase">Illustration · how qualified leads are routed to each zone</p>
-    <div class="feed rv" aria-hidden="true" id="feed" style="margin-top:10px"></div>
   </div>
 </section>
 
@@ -365,7 +384,7 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
 <section id="price" style="padding-top:0">
   <div class="wrap">
     <div class="kick rv">Price</div>
-    <h2 class="rv">One payment. <span class="serif grad">Seventy years.</span></h2>
+    <h2 class="rv">One price. <span class="serif grad">Seventy years.</span></h2>
     <div class="price">
       <div class="pc rv"><div class="amt">$69,500</div><div class="or">or 2 payments of $34,750 · no interest</div><a class="btn" href="#apply">Claim your zone →</a></div>
       <div class="rows rv">
@@ -447,8 +466,8 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
   CITIES.forEach(function(c){var e=document.createElement('button');e.type='button';e.className='city';e.innerHTML='<span></span><small>AVAILABLE</small>';e.firstChild.textContent=c;e.onclick=function(){document.getElementById('city').value=c;document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(function(){document.getElementById('name').focus({preventScroll:true})},700);try{gtag('event','city_click',{city:c})}catch(x){}};b.appendChild(e)});
   var mq=document.getElementById('mq'),h='';CITIES.concat(CITIES).forEach(function(c){h+='<span>'+c+'<b>OPEN</b></span>'});mq.innerHTML=h;
   // live-style feed (illustrative)
-  var feed=document.getElementById('feed'),Z=["Miami · Brickell","Dubai Marina","London · Chelsea","Marbella","Lisbon","Austin","Barcelona","Scottsdale","Toronto","Gold Coast"],B=["$450k–600k","$1.2M+","€380k","$900k","€650k","$2M+","$300k cash"],T=["buying in 3 months","pre-approved","relocating","investor · 2 units","holiday home","cash buyer"],rows=[];
-  function add(){var r=document.createElement('div');r.className='row';var z=Z[Math.random()*Z.length|0];r.innerHTML='<span class="ok">● qualified</span><span>budget '+B[Math.random()*B.length|0]+'</span><span>'+T[Math.random()*T.length|0]+'</span><span class="z">→ '+z+' member</span>';feed.insertBefore(r,feed.firstChild);if(feed.children.length>8)feed.removeChild(feed.lastChild)}
+  var N=["From Toronto","From London","From Madrid","From Dubai","From New York","From São Paulo","From Berlin","From Mexico City"],k1=document.getElementById('k1'),kn=1248,feed=document.getElementById('feed'),Z=["Miami · Brickell","Dubai Marina","London · Chelsea","Marbella","Lisbon","Austin","Barcelona","Scottsdale","Toronto","Gold Coast"],B=["$450k–600k","$1.2M+","€380k","$900k","€650k","$2M+","$300k cash"],T=["buying in 3 months","pre-approved","relocating","investor · 2 units","holiday home","cash buyer"],rows=[];
+  function add(){var r=document.createElement('div');r.className='row';var z=Z[Math.random()*Z.length|0];r.innerHTML='<span class="ok">●</span><span>'+N[Math.random()*N.length|0]+'</span><span>'+B[Math.random()*B.length|0]+'</span><span class="z">'+T[Math.random()*T.length|0]+'</span>';feed.insertBefore(r,feed.firstChild);if(feed.children.length>8)feed.removeChild(feed.lastChild);kn++;if(k1)k1.textContent=kn.toLocaleString('en-US')}
   for(var i=0;i<6;i++)add();setInterval(add,2200);
   // reveal
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
