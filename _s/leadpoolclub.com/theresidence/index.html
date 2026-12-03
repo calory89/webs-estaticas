@@ -219,6 +219,35 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
 @media (max-width:560px){.dash{padding:18px}.dash .feed{font-size:11.5px}.feed .row{padding:8px 12px;gap:10px}.kp b{font-size:21px}.board{grid-template-columns:1fr 1fr;gap:8px}.city{font-size:13.5px;padding:11px 10px}.city small{font-size:9px;padding:2px 6px}.nav .logo{font-size:13px}.ai{grid-template-columns:1fr}.isl{grid-auto-rows:150px}.fbox{padding:22px}}
 @media (prefers-reduced-motion:reduce){.marq .t{animation:none}.rv{opacity:1;transform:none}}
 
+/* ===== v7 globe ===== */
+.globe{position:relative;width:100%;height:min(640px,78vw);min-height:360px;touch-action:none;cursor:grab;user-select:none}
+.globe:active{cursor:grabbing}
+.globe svg{width:100%;height:100%;display:block}
+.globe .sea{fill:#0d1a22;stroke:rgba(94,230,200,.25);stroke-width:1}
+.globe .land{fill:#27363b;stroke:#3d5059;stroke-width:.6}
+.globe .grat{fill:none;stroke:rgba(255,255,255,.05);stroke-width:.6}
+.globe .gp{fill:#5ee6c8;stroke:#07080a;stroke-width:1;cursor:pointer;transition:r .15s}
+.globe .gp:hover{fill:#e2bd73;r:6}
+.globe .gp.r{fill:#6b6a66;stroke:#e2bd73;stroke-width:1.2;cursor:default}
+.globe .gk{fill:#fff;filter:drop-shadow(0 0 8px rgba(226,189,115,.9))}
+.globe .gkt{fill:#fff;font:700 12px "Inter Tight",sans-serif;paint-order:stroke;stroke:#07080a;stroke-width:3px}
+.globe .tip{transform:translate(-50%,-150%)}
+.gctl{position:absolute;right:14px;top:14px;display:grid;gap:6px;z-index:4}
+.gctl button{width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:rgba(10,11,13,.8);color:#fff;font:700 18px/1 inherit;cursor:pointer}
+.gctl button:hover{border-color:var(--gold)}
+.ghint{position:absolute;left:14px;bottom:12px;font-size:12px;color:var(--mut);pointer-events:none}
+.zl{margin-top:22px}
+.zbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.zbar input{flex:1 1 260px;max-width:380px;padding:12px 16px;border-radius:999px}
+.ztabs{display:flex;gap:6px;flex-wrap:wrap}
+.ztabs button{border:1px solid var(--line);background:var(--bg2);color:#cfcbc2;font:600 13px/1 inherit;padding:9px 13px;border-radius:999px;cursor:pointer}
+.ztabs button.on{background:var(--gold);color:#141006;border-color:var(--gold)}
+.board .city em{font-style:normal;color:var(--mut);font-size:11px;font-weight:700;margin-right:2px}
+.board .city.res{opacity:.55;cursor:not-allowed}
+.board .city.res small{color:var(--gold);background:rgba(226,189,115,.12)}
+.board .city.res:hover{transform:none;border-color:var(--line);background:var(--bg2)}
+.zno{color:#cfcbc2;padding:14px 0}
+@media (max-width:560px){.globe{height:92vw}.ztabs{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.ztabs button{white-space:nowrap}}
 /* ===== v6 ===== */
 .eq{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px;margin:24px auto 0;max-width:820px}
 .eq span{font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px)}
@@ -385,7 +414,7 @@ input[type=range]:focus{box-shadow:none}
     <p class="lead">Your $69,500 isn't spent on leads. It goes into <b>a beach cabin on Karimunjawa, a UNESCO Biosphere Reserve</b> in Indonesia. Use it whenever you want, earn <b>70% of its rent</b>, get <b>unlimited exclusive leads in your zone</b>, and when you leave, <b>sell your zone at the same price you paid</b>.</p>
     <div class="eq"><span>Free holidays</span><i>+</i><span>70% of the rent</span><i>+</i><span>1,000+ leads a year</span><i>=</i><span class="hl">and your $69,500 back when you sell</span></div>
     <div class="ctas"><a class="btn" href="#apply" id="herocta">Is my zone still free? →</a><a class="btn ghost" href="#why">How is that possible?</a></div>
-    <div class="counter"><span class="dot"></span><span><b>320</b> of 320 zones open · USA · Europe · Middle East · Asia-Pacific</span></div>
+    <div class="counter"><span class="dot"></span><span><b>295</b> of 320 zones open · USA · Europe · Middle East · Asia-Pacific</span></div>
     <div class="heroprice">$69,500 · or 2 × $34,750 · only 320 memberships, ever</div>
   </div>
   <div class="vlabel">Karimunjawa, Indonesia · renders of the planned cabins + photos of the island</div>
@@ -394,7 +423,7 @@ input[type=range]:focus{box-shadow:none}
 <div class="marq" aria-hidden="true"><div class="t" id="mq"></div></div>
 <div class="band"><div class="wrap bandg">
   <div><b class="grad">1</b><span>agent per zone</span></div>
-  <div><b class="grad">∞</b><span>leads in your zone</span></div>
+  <div><b class="grad">50,000+</b><span>new leads a year, by contract</span></div>
   <div><b class="grad">€1M+</b><span>ads by contract</span></div>
   <div><b class="grad">70%</b><span>of your cabin's rent</span></div>
   <div><b class="grad">100%</b><span>back when you sell</span></div>
@@ -468,14 +497,15 @@ input[type=range]:focus{box-shadow:none}
     <div class="rv">
       <div class="kick">Guaranteed by contract</div>
       <div class="mega">€1M+</div>
-      <h2 style="margin-top:18px">in Facebook &amp; Instagram ads. <span class="serif" style="color:#a5762a">For the members.</span></h2>
+      <h2 style="margin-top:18px">in ads and <span class="serif" style="color:#a5762a">50,000+ new leads a year.</span></h2>
     </div>
     <div class="rv">
-      <p class="sub">We commit, in your membership contract, to invest more than one million euros in Meta ads to generate buyer leads for the members' zones. Not a promise on a slide. A clause you sign.</p>
+      <p class="sub">Two numbers written into your membership contract: more than one million euros invested in Facebook and Instagram ads, and a guaranteed minimum of 50,000 new buyer leads a year for the members' zones. Not a promise on a slide. A clause you sign.</p>
       <div class="chk">
         <div>100% legal leads: every person fills in a form and agrees to be contacted (GDPR / CCPA compliant)</div>
         <div>Campaigns in many countries and languages, aimed at buyers for each zone</div>
-        <div>Minimum 1,000+ qualified leads per member, every year</div>
+        <div>50,000+ new leads a year across all zones, guaranteed minimum</div>
+        <div>Minimum 1,000+ qualified leads for your zone, every year</div>
         <div>Spend and results visible in the CRM, live</div>
       </div>
     </div>
@@ -502,11 +532,17 @@ input[type=range]:focus{box-shadow:none}
     <h2 class="rv">Pick your zone <span class="serif grad">before someone else does.</span></h2>
     <p class="sub rv">A zone is a city, or a district in the biggest cities. We choose the agent or developer who adds the most, because you invest with us and become our partner: we exchange knowledge, contacts and leads. A buyer in Dubai who wants Miami goes to our Miami member. And back.</p>
     <div class="mapw rv">
-      <div class="map" id="map"><img src="/theresidence/world.svg" alt="" loading="lazy"><div class="tip" id="tip"></div></div>
-      <div class="maplg"><span><i style="background:var(--teal)"></i>Open zone · click to claim</span><span><i style="background:#fff"></i>The Residence · Karimunjawa</span><span>Showing featured cities · all 320 zones on request</span></div>
+      <div class="globe" id="globe"><svg id="gsvg" role="img" aria-label="Globe with the 320 zones"></svg><div class="tip" id="tip"></div>
+        <div class="gctl"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zres" aria-label="Reset view">⟲</button></div>
+        <div class="ghint">Drag to spin · scroll or pinch to zoom</div>
+      </div>
+      <div class="maplg"><span><i style="background:var(--teal)"></i>Open zone · click to claim</span><span><i style="background:#6b6a66;box-shadow:0 0 0 2px #e2bd73 inset"></i>Reserved for founding partners</span><span><i style="background:#fff"></i>The Residence · Karimunjawa</span><span id="openc"></span></div>
     </div>
-    <div class="board" id="board"></div>
-    <button class="btn ghost more" type="button" id="more">Show all cities ↓</button>
+    <div class="zl">
+      <div class="zbar"><input id="zq" type="search" placeholder="Search your city or zone…" aria-label="Search zones"><div class="ztabs" id="ztabs"></div></div>
+      <div class="board" id="board"></div>
+      <button class="btn ghost more" type="button" id="more">Show all 320 zones ↓</button>
+    </div>
     <p class="sub" style="font-size:15px;margin-top:18px">Don't see your zone? Apply anyway and tell us where you sell.</p>
   </div>
 </section>
@@ -602,7 +638,7 @@ input[type=range]:focus{box-shadow:none}
     <div class="kick rv">How we earn your trust</div>
     <h2 class="rv">Clear rules. <span class="serif grad">In writing.</span></h2>
     <div class="trustg">
-      <div class="tr rv"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><h4>Everything in your contract</h4><p>Exclusivity, €1M+ in ads, 1,000+ leads a year, 70% of the rent and the resale price. Signed, not promised.</p></div>
+      <div class="tr rv"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><h4>Everything in your contract</h4><p>Exclusivity, €1M+ in ads, 50,000+ new leads a year (1,000+ for your zone), 70% of the rent and the resale price. Signed, not promised.</p></div>
       <div class="tr rv"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h4>Total transparency</h4><p>Your CRM shows every lead, every ad euro and every booking of your cabin.</p></div>
       <div class="tr rv"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg></div><h4>Only consented leads</h4><p>Every buyer opts in through a form to be contacted. No bought lists, no scraping.</p></div>
       <div class="tr rv"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14M9 21v-5h6v5M8 10h.01M12 10h.01M16 10h.01"/></svg></div><h4>A US company</h4><p>Contract with Equinox Investment Group LLC (Wyoming, USA). Invoice in USD.</p></div>
@@ -623,6 +659,7 @@ input[type=range]:focus{box-shadow:none}
         <div class="r"><span>Your zone</span><span>Exclusive · 1 member</span></div>
         <div class="r"><span>Leads</span><span>Unlimited · 1,000+ / year minimum</span></div>
         <div class="r"><span>Ads for members</span><span>€1M+ by contract</span></div>
+        <div class="r"><span>New leads, all zones</span><span>50,000+ / year guaranteed</span></div>
         <div class="r"><span>Beach cabin</span><span>70 years · 365 nights</span></div>
         <div class="r"><span>When you're away</span><span>We rent it · you get 70%</span></div>
         <div class="r"><span>Maintenance</span><span>$95 / month (can come out of rent)</span></div>
@@ -701,7 +738,7 @@ input[type=range]:focus{box-shadow:none}
       <details><summary>What if nobody buys my zone when I want to sell?</summary><p>We keep advertising it and offering it to agents in your market. Until it's sold you keep everything: your cabin, the leads for your zone and 70% of the rent.</p></details>
       <details><summary>What does "unlimited leads" mean?</summary><p>There is no cap and no fee per lead: every qualified buyer our AI and ads bring in for your zone goes to you. The contract guarantees a minimum of 1,000+ a year.</p></details>
       <details><summary>Do I own the cabin?</summary><p>No. The land is held by our company under a leasehold. Your membership gives you the right to use your cabin for 70 years, 365 nights a year, to earn 70% of its rent when you're away, and to sell the membership.</p></details>
-      <details><summary>How is the €1M+ in ads guaranteed?</summary><p>It's written into the membership contract: we commit to invest more than €1M in Meta (Facebook and Instagram) ads to generate leads for the members, and you can follow the spend in the CRM.</p></details>
+      <details><summary>How are the €1M+ in ads and the 50,000 leads guaranteed?</summary><p>Both are written into the membership contract: we commit to invest more than €1M in Meta (Facebook and Instagram) ads and to deliver a minimum of 50,000 new leads a year across the members' zones, with at least 1,000 qualified leads a year for yours. You can follow the spend and the leads in the CRM.</p></details>
       <details><summary>Are the leads legal?</summary><p>Yes. Every lead comes from someone who filled in a form and agreed to be contacted. We don't buy or scrape lists.</p></details>
       <details><summary>What is a "zone"?</summary><p>A city, or in the largest markets a district (for example Brickell, Miami Beach or Coral Gables in Miami). We define it together on your call.</p></details>
       <details><summary>What does "hold my zone for 48 hours" mean?</summary><p>While we review your application and talk to you, we don't review anyone else for the same zone. It's free and doesn't commit you to anything.</p></details>
@@ -724,24 +761,59 @@ input[type=range]:focus{box-shadow:none}
 
 <script>
 (function(){
-  var PTS={"pts":{"Miami":[29.25,34.65],"Dubai":[64.32,34.98],"London":[49.97,19.42],"New York":[31.82,25.73],"Los Angeles":[20.17,29.69],"Boca Raton":[29.31,34.29],"Miami Beach":[29.27,34.63],"Naples, FL":[28.86,34.42],"Scottsdale":[21.71,30.02],"West Palm Beach":[29.34,34.08],"Austin":[25.03,31.96],"Dallas":[25.47,30.44],"Houston":[25.6,32.25],"Atlanta":[28.69,29.87],"Barcelona":[50.53,25.33],"Madrid":[49.09,25.9],"Marbella":[48.78,28.23],"Ibiza":[50.35,26.79],"Mexico City":[23.99,38.44],"Los Cabos":[21.37,36.37],"Fort Lauderdale":[29.28,34.44],"Orlando":[29.1,32.98],"Tampa":[28.79,33.35],"Las Vegas":[21.18,28.42],"Nashville":[28.28,28.42],"Charlotte":[29.69,28.98],"Phoenix":[21.67,30.06],"Gold Coast":[89.45,66.69],"Palma de Mallorca":[50.65,26.4],"Abu Dhabi":[64.11,35.44],"Ras Al Khaimah":[64.48,34.63],"Beverly Hills":[20.13,29.67],"Newport Beach":[20.2,29.94],"San Diego":[20.31,30.48],"San Francisco":[19.55,27.48],"Chicago":[28.59,25.04],"Boston":[32.68,24.75],"Seattle":[20.98,21.67],"Honolulu":[8.73,37.31],"The Hamptons":[32.24,25.58],"Coral Gables":[29.23,34.67],"Dublin":[48.57,18.38],"Puerto Ban\u00fas":[48.76,28.23],"Sarasota":[28.74,33.71],"Destin":[27.91,31.88],"Fort Worth":[25.34,30.46],"Lisbon":[47.74,26.9],"Toronto":[30.77,23.98],"Singapore":[77.73,49.19],"Hong Kong":[79.78,36.71],"Sydney":[88.17,70.19],"Melbourne":[86.05,72.56],"Paris":[50.55,20.94],"Milan":[52.21,22.92],"Zurich":[52.03,21.81],"Monaco":[51.8,23.94],"Amsterdam":[51.13,18.94],"Munich":[52.74,21.37],"Bangkok":[76.61,41.81],"Bali":[80.66,55.13],"Tokyo":[85.03,28.71],"Cape Town":[54.65,70.23],"S\u00e3o Paulo":[37.87,64.02],"Vancouver":[21.06,20.71]},"kj":[79.45,53.48]};
-  var CITIES=["Miami","New York","London","Dubai","Singapore","Los Angeles","Miami Beach","Boca Raton","Naples, FL","Scottsdale","West Palm Beach","Austin","Dallas","Houston","Atlanta","Chicago","Boston","San Francisco","San Diego","Seattle","Las Vegas","Nashville","Charlotte","Phoenix","Orlando","Tampa","Fort Lauderdale","Coral Gables","Sarasota","Destin","Fort Worth","Beverly Hills","Newport Beach","The Hamptons","Honolulu","Toronto","Vancouver","Mexico City","Los Cabos","São Paulo","Madrid","Barcelona","Marbella","Puerto Banús","Ibiza","Palma de Mallorca","Lisbon","Paris","Milan","Monaco","Zurich","Munich","Amsterdam","Dublin","Abu Dhabi","Ras Al Khaimah","Cape Town","Hong Kong","Tokyo","Bangkok","Bali","Sydney","Melbourne","Gold Coast"];
+  var ZD={"regions":["USA","Canada","Latin America & Caribbean","Europe","Middle East & North Africa","Asia","Oceania","Africa"],"z":[["Miami",0,25.774,-80.194,0],["New York",0,40.714,-74.006,0],["Los Angeles",0,34.052,-118.244,0],["Miami Beach",0,25.791,-80.13,0],["Beverly Hills",0,34.074,-118.4,0],["San Francisco",0,37.775,-122.419,0],["Palm Beach",0,26.706,-80.036,0],["Aspen",0,39.191,-106.818,0],["The Hamptons",0,42.229,-72.73,0],["Naples, FL",0,26.142,-81.796,0],["Scottsdale",0,33.509,-111.899,0],["Austin",0,30.267,-97.743,0],["Dallas",0,32.783,-96.807,0],["Houston",0,29.763,-95.363,0],["Boston",0,42.358,-71.06,0],["Chicago",0,41.85,-87.65,0],["Seattle",0,47.606,-122.332,0],["San Diego",0,32.716,-117.165,0],["Las Vegas",0,36.175,-115.137,0],["Boca Raton",0,26.359,-80.083,0],["Fort Lauderdale",0,26.122,-80.143,0],["West Palm Beach",0,26.715,-80.053,0],["Coral Gables",0,25.721,-80.268,0],["Newport Beach",0,33.619,-117.929,0],["Malibu",0,34.026,-118.78,0],["Santa Monica",0,34.019,-118.491,0],["Santa Barbara",0,34.421,-119.698,0],["Palo Alto",0,37.442,-122.143,0],["San Jose",0,37.339,-121.895,0],["Honolulu",0,21.307,-157.858,0],["Maui",0,20.89,-156.474,0],["Atlanta",0,33.749,-84.388,0],["Nashville",0,36.166,-86.784,0],["Charlotte",0,35.227,-80.843,0],["Orlando",0,28.538,-81.379,0],["Tampa",0,27.948,-82.458,0],["Sarasota",0,27.336,-82.531,0],["Destin",0,30.394,-86.496,0],["Phoenix",0,33.448,-112.074,0],["Denver",0,39.739,-104.985,0],["Park City",0,40.646,-111.498,0],["Jackson Hole",0,43.48,-110.76,0],["Vail",0,39.64,-106.37,0],["Washington DC",0,37.131,-113.508,0],["Greenwich, CT",0,41.026,-73.628,0],["Brooklyn",0,40.65,-73.95,0],["Manhattan",0,40.783,-73.966,0],["Jersey City",0,40.728,-74.078,0],["Philadelphia",0,39.952,-75.164,0],["Fort Worth",0,32.725,-97.321,0],["Plano",0,33.02,-96.699,0],["San Antonio",0,29.424,-98.494,0],["Raleigh",0,35.772,-78.639,1],["Charleston, SC",0,32.777,-79.931,0],["Savannah",0,32.084,-81.1,0],["Hilton Head",0,32.194,-80.738,0],["Myrtle Beach",0,33.689,-78.887,0],["Jacksonville",0,30.332,-81.656,0],["St. Petersburg, FL",0,27.773,-82.64,0],["Key West",0,24.555,-81.782,0],["Palm Springs",0,33.83,-116.545,0],["Irvine",0,33.669,-117.823,0],["Laguna Beach",0,33.542,-117.783,0],["La Jolla",0,32.847,-117.274,0],["Sacramento",0,38.582,-121.494,0],["Portland",0,45.523,-122.676,0],["Salt Lake City",0,40.761,-111.891,1],["Boise",0,43.614,-116.203,1],["Minneapolis",0,44.98,-93.264,0],["Detroit",0,42.331,-83.046,0],["Columbus",0,39.961,-82.999,1],["Indianapolis",0,39.768,-86.158,1],["Kansas City",0,39.1,-94.579,1],["St. Louis",0,38.627,-90.198,0],["New Orleans",0,29.955,-90.075,0],["Baltimore",0,39.29,-76.612,0],["Pittsburgh",0,40.441,-79.996,0],["Cincinnati",0,39.127,-84.514,0],["Cleveland",0,41.499,-81.695,0],["Milwaukee",0,43.039,-87.906,0],["Tucson",0,32.222,-110.926,0],["Albuquerque",0,35.084,-106.651,0],["Sedona",0,34.87,-111.761,0],["Lake Tahoe",0,38.933,-119.984,0],["Napa",0,38.297,-122.286,0],["Oakland",0,37.804,-122.271,0],["Bellevue",0,47.61,-122.201,0],["Anchorage",0,61.218,-149.9,0],["Richmond, VA",0,37.554,-77.46,1],["Virginia Beach",0,36.853,-75.978,0],["Fort Myers",0,26.622,-81.841,0],["Delray Beach",0,26.461,-80.073,0],["Aventura",0,25.956,-80.139,0],["Brickell",0,25.758,-80.193,0],["Hollywood, FL",0,26.011,-80.149,0],["Marco Island",0,25.941,-81.718,0],["Gulf Shores",0,30.246,-87.701,0],["Galveston",0,29.301,-94.798,0],["Asheville",0,35.601,-82.554,0],["Louisville",0,38.254,-85.759,1],["Toronto",1,43.7,-79.416,0],["Vancouver",1,49.25,-123.119,0],["Montreal",1,45.509,-73.588,0],["Calgary",1,51.05,-114.085,0],["Ottawa",1,45.411,-75.698,0],["Whistler",1,50.118,-122.954,0],["Victoria",1,48.436,-123.352,0],["Edmonton",1,53.55,-113.469,1],["Quebec City",1,46.812,-71.215,0],["Mississauga",1,43.579,-79.658,0],["Mexico City",2,19.428,-99.128,0],["Los Cabos",2,22.891,-109.912,0],["Tulum",2,20.212,-87.463,0],["Cancún",2,21.174,-86.847,0],["Playa del Carmen",2,20.627,-87.08,0],["Puerto Vallarta",2,20.617,-105.23,0],["Monterrey",2,25.675,-100.318,1],["Guadalajara",2,20.667,-103.392,0],["San Miguel de Allende",2,20.915,-100.744,0],["Mérida",2,20.975,-89.617,1],["Punta Cana",2,18.582,-68.404,0],["Santo Domingo",2,18.472,-69.892,0],["San Juan",2,18.466,-66.106,0],["Nassau",2,25.058,-77.343,0],["Grand Cayman",2,19.287,-81.374,0],["Barbados",2,13.107,-59.62,0],["St. Barths",2,17.896,-62.85,0],["Turks & Caicos",2,21.461,-71.142,0],["Aruba",2,12.524,-70.027,0],["Panama City",2,8.994,-79.52,0],["Costa Rica",2,9.933,-84.083,0],["Medellín",2,6.252,-75.564,0],["Bogotá",2,4.61,-74.082,0],["Cartagena",2,10.4,-75.514,0],["São Paulo",2,-23.547,-46.636,0],["Rio de Janeiro",2,-22.906,-43.182,0],["Florianópolis",2,-27.597,-48.549,0],["Buenos Aires",2,-34.613,-58.377,0],["Punta del Este",2,-34.947,-54.934,0],["Santiago",2,-33.457,-70.648,0],["Lima",2,-12.043,-77.028,0],["Montego Bay",2,18.471,-77.919,0],["London",3,51.509,-0.126,0],["Paris",3,48.853,2.349,0],["Monaco",3,43.733,7.417,0],["Madrid",3,40.416,-3.703,0],["Barcelona",3,41.389,2.159,0],["Marbella",3,36.515,-4.886,0],["Ibiza",3,38.909,1.433,0],["Palma de Mallorca",3,39.569,2.65,0],["Puerto Banús",3,36.487,-4.952,0],["Málaga",3,36.72,-4.42,0],["Lisbon",3,38.717,-9.133,0],["Cascais",3,38.697,-9.421,0],["Algarve",3,37.019,-7.927,0],["Porto",3,41.15,-8.611,1],["Milan",3,45.464,9.19,0],["Rome",3,41.892,12.511,0],["Florence",3,43.779,11.246,0],["Lake Como",3,45.808,9.083,0],["Costa Smeralda",3,41.141,9.533,0],["Amalfi Coast",3,40.628,14.484,0],["Zurich",3,47.367,8.55,0],["Geneva",3,46.204,6.143,0],["Gstaad",3,46.472,7.287,0],["St. Moritz",3,46.498,9.839,0],["Verbier",3,46.1,7.227,0],["Munich",3,48.137,11.575,0],["Berlin",3,52.524,13.411,0],["Hamburg",3,53.551,9.993,0],["Frankfurt",3,50.116,8.684,0],["Düsseldorf",3,51.222,6.776,0],["Amsterdam",3,52.374,4.89,0],["Brussels",3,50.85,4.349,0],["Antwerp",3,51.22,4.4,0],["Luxembourg",3,49.612,6.13,0],["Vienna",3,48.208,16.372,0],["Kitzbühel",3,47.446,12.392,0],["Copenhagen",3,55.676,12.566,0],["Stockholm",3,59.329,18.069,0],["Oslo",3,59.913,10.746,0],["Helsinki",3,60.17,24.935,0],["Dublin",3,53.333,-6.249,0],["Edinburgh",3,55.952,-3.196,0],["Manchester",3,53.481,-2.237,0],["Cannes",3,43.551,7.013,0],["Nice",3,43.703,7.266,0],["Saint-Tropez",3,43.268,6.64,0],["Courchevel",3,45.434,6.637,0],["Lyon",3,45.748,4.847,1],["Bordeaux",3,44.84,-0.581,1],["Biarritz",3,43.481,-1.557,0],["Athens",3,37.984,23.728,0],["Mykonos",3,37.445,25.329,0],["Santorini",3,36.416,25.432,0],["Crete",3,35.339,25.144,0],["Dubrovnik",3,42.641,18.109,0],["Split",3,43.509,16.439,0],["Montenegro",3,42.286,18.84,0],["Cyprus",3,34.684,33.038,0],["Malta",3,35.9,14.515,0],["Istanbul",3,41.014,28.95,0],["Bodrum",3,37.038,27.429,0],["Antalya",3,36.908,30.696,1],["Prague",3,50.088,14.421,0],["Budapest",3,47.498,19.04,0],["Warsaw",3,52.23,21.012,0],["Kraków",3,50.061,19.937,1],["Tallinn",3,59.437,24.754,0],["Riga",3,56.946,24.106,0],["Bucharest",3,44.432,26.106,1],["Sofia",3,42.698,23.324,0],["Valencia",3,39.47,-0.377,1],["Seville",3,37.383,-5.973,0],["Alicante",3,38.345,-0.481,0],["Tenerife",3,28.468,-16.255,0],["Gran Canaria",3,28.1,-15.413,0],["Sotogrande",3,36.211,-5.384,0],["Menorca",3,39.889,4.265,0],["Madeira",3,32.666,-16.925,0],["Comporta",3,38.177,-8.567,0],["Sardinia",3,39.231,9.119,0],["Venice",3,45.437,12.333,0],["Marseille",3,43.297,5.381,0],["Turin",3,45.07,7.687,0],["Naples",3,40.852,14.268,0],["Rotterdam",3,51.922,4.479,0],["Gothenburg",3,57.709,11.975,0],["Zermatt",3,46.02,7.749,0],["Sintra",3,38.801,-9.378,0],["San Sebastián",3,43.318,-1.981,0],["Capri",3,40.551,14.243,0],["Sicily",3,37.854,15.289,0],["Reykjavik",3,64.135,-21.895,0],["Bergen",3,60.393,5.324,0],["Dubai",4,25.077,55.309,0],["Abu Dhabi",4,24.451,54.397,0],["Ras Al Khaimah",4,25.79,55.943,0],["Sharjah",4,25.337,55.412,0],["Doha",4,25.285,51.531,0],["Riyadh",4,24.688,46.722,0],["Jeddah",4,21.49,39.186,0],["NEOM",4,28.4,36.572,0],["Kuwait City",4,29.37,47.978,0],["Manama",4,26.228,50.586,1],["Muscat",4,23.584,58.408,1],["Tel Aviv",4,32.081,34.781,0],["Beirut",4,33.893,35.502,0],["Amman",4,31.955,35.945,0],["Cairo",4,30.063,31.25,0],["El Gouna",4,27.257,33.813,0],["Marrakech",4,31.634,-8,0],["Tangier",4,35.767,-5.8,0],["Casablanca",4,33.588,-7.611,0],["Tbilisi",4,41.694,44.834,0],["Singapore",5,1.29,103.85,0],["Hong Kong",5,22.278,114.175,0],["Tokyo",5,35.69,139.692,0],["Bangkok",5,13.754,100.501,0],["Phuket",5,7.891,98.398,0],["Koh Samui",5,9.536,99.936,0],["Bali",5,-8.65,115.217,0],["Jakarta",5,-6.215,106.845,0],["Kuala Lumpur",5,3.141,101.687,0],["Penang",5,5.411,100.335,1],["Seoul",5,37.566,126.978,0],["Shanghai",5,31.222,121.458,0],["Beijing",5,39.907,116.397,0],["Shenzhen",5,22.546,114.068,0],["Taipei",5,25.048,121.532,0],["Osaka",5,34.694,135.502,0],["Kyoto",5,35.021,135.754,0],["Niseko",5,42.86,140.69,0],["Manila",5,14.604,120.982,0],["Cebu",5,10.317,123.891,0],["Ho Chi Minh City",5,10.823,106.63,0],["Hanoi",5,21.024,105.841,0],["Da Nang",5,16.068,108.221,1],["Mumbai",5,19.073,72.883,0],["Delhi",5,28.636,77.224,0],["Bangalore",5,12.972,77.594,0],["Goa",5,15.496,73.826,0],["Maldives",5,4.175,73.509,0],["Colombo",5,6.935,79.849,0],["Phnom Penh",5,11.562,104.916,0],["Chiang Mai",5,18.79,98.985,0],["Pattaya",5,12.933,100.883,0],["Lombok",5,-8.583,116.117,0],["Macau",5,22.201,113.546,0],["Almaty",5,43.257,76.929,0],["Busan",5,35.102,129.03,0],["Hangzhou",5,30.294,120.161,0],["Guangzhou",5,23.117,113.25,0],["Hua Hin",5,12.571,99.959,0],["Fukuoka",5,33.6,130.417,0],["Sydney",6,-33.868,151.207,0],["Melbourne",6,-37.814,144.963,0],["Gold Coast",6,-28,153.431,0],["Brisbane",6,-27.468,153.028,0],["Perth",6,-31.952,115.861,1],["Byron Bay",6,-28.65,153.612,0],["Sunshine Coast",6,-26.394,153.09,0],["Adelaide",6,-34.929,138.599,1],["Auckland",6,-36.849,174.763,0],["Queenstown",6,-45.03,168.663,0],["Wellington",6,-41.287,174.776,0],["Fiji",6,-17.803,177.416,0],["Tahiti",6,-17.537,-149.566,0],["Cairns",6,-16.924,145.766,0],["Hobart",6,-42.879,147.329,0],["Cape Town",7,-33.926,18.423,0],["Johannesburg",7,-26.202,28.044,0],["Durban",7,-29.858,31.029,1],["Mauritius",7,-20.162,57.499,0],["Seychelles",7,-4.62,55.455,0],["Zanzibar",7,-6.164,39.198,0],["Nairobi",7,-1.283,36.817,0],["Lagos",7,6.454,3.395,0],["Accra",7,5.556,-0.197,0],["Kigali",7,-1.95,30.059,0]]};
+  var ZN=ZD.z.map(function(x){return x[0]}),CITIES=ZD.z.filter(function(x){return !x[4]}).slice(0,60).map(function(x){return x[0]});
   function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
   function pick(c){document.getElementById('city').value=c;try{document.getElementById('exc').value=c}catch(x){}document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(function(){document.getElementById('email').focus({preventScroll:true})},700);try{gtag('event','city_click',{city:c})}catch(x){}}
   // personalisation ?city=
   var qp=new URLSearchParams(location.search),qc=(qp.get('city')||qp.get('zone')||'').trim().slice(0,40);
   if(qc){document.getElementById('pilltxt').textContent=qc+' is still open · applications in review';document.getElementById('herocta').textContent='Claim '+qc+' →';document.getElementById('city').value=qc;document.getElementById('stz').textContent=qc+' is still open';document.getElementById('dz').textContent=qc}
-  // board
-  var b=document.getElementById('board');
-  CITIES.forEach(function(c,ix){var e=document.createElement('button');e.type='button';e.className='city'+(ix>=18?' xtra':'');e.innerHTML='<span></span><small>OPEN</small>';e.firstChild.textContent=c;e.onclick=function(){pick(c)};b.appendChild(e)});
-  var $m=document.getElementById('more');$m.onclick=function(){b.classList.add('all');$m.remove()};
-  // map
-  var map=document.getElementById('map'),tip=document.getElementById('tip');
-  Object.keys(PTS.pts).forEach(function(c){var p=PTS.pts[c],e=document.createElement('button');e.type='button';e.className='pin';e.style.left=p[0]+'%';e.style.top=p[1]+'%';e.setAttribute('aria-label','Claim '+c);
-    e.onmouseenter=e.onfocus=function(){tip.textContent=c+' · open';tip.style.left=p[0]+'%';tip.style.top=p[1]+'%';tip.classList.add('show')};
-    e.onmouseleave=e.onblur=function(){tip.classList.remove('show')};e.onclick=function(){pick(c)};map.appendChild(e)});
-  var k=document.createElement('span');k.className='pin kj';k.style.left=PTS.kj[0]+'%';k.style.top=PTS.kj[1]+'%';map.appendChild(k);
-  var kl=document.createElement('span');kl.className='kjl';kl.textContent='The Residence · Karimunjawa';kl.style.left=PTS.kj[0]+'%';kl.style.top=PTS.kj[1]+'%';map.appendChild(kl);
+  // zone list
+  var b=document.getElementById('board'),zq=document.getElementById('zq'),zt=document.getElementById('ztabs'),$m=document.getElementById('more'),reg=-1,all=false;
+  var nOpen=ZD.z.filter(function(x){return !x[4]}).length;document.getElementById('openc').textContent=nOpen+' of 320 zones open';
+  ['All'].concat(ZD.regions).forEach(function(r,ix){var t=document.createElement('button');t.type='button';t.textContent=r==='Middle East & North Africa'?'Middle East':(r==='Latin America & Caribbean'?'Latin America':r);t.className=ix===0?'on':'';t.onclick=function(){reg=ix-1;zt.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===t)});draw()};zt.appendChild(t)});
+  function draw(){var q=zq.value.trim().toLowerCase(),h=0;b.innerHTML='';var lim=(all||q||reg>=0)?999:24;
+    ZD.z.forEach(function(x,ix){if(reg>=0&&x[1]!==reg)return;if(q&&x[0].toLowerCase().indexOf(q)<0)return;if(h>=lim){h++;return}h++;
+      var e=document.createElement('button');e.type='button';e.className='city'+(x[4]?' res':'');e.innerHTML='<span><em></em></span><small></small>';e.querySelector('em').textContent=(ix+1);e.firstChild.appendChild(document.createTextNode(' '+x[0]));e.lastChild.textContent=x[4]?'RESERVED':'OPEN';
+      if(!x[4])e.onclick=function(){pick(x[0])};else e.disabled=true;b.appendChild(e)});
+    if(!h){b.innerHTML='<p class="zno">Not on our list yet. Apply anyway and tell us where you sell: we add zones on request.</p>'}
+    $m.style.display=(h>lim)?'':'none';$m.textContent='Show all '+h+' zones ↓'}
+  zq.addEventListener('input',draw);$m.onclick=function(){all=true;draw()};draw();
+  // globe (d3-geo orthographic, loaded on demand)
+  (function(){var svg=document.getElementById('gsvg'),box=document.getElementById('globe'),tip=document.getElementById('tip'),NS='http://www.w3.org/2000/svg';
+    var rot=[98,-32],k=1,W=0,H=0,R=0,pend=false,P=null,path=null,land=null,grat=null,ready=false;
+    function el(t,c){var e=document.createElementNS(NS,t);if(c)e.setAttribute('class',c);svg.appendChild(e);return e}
+    var sea=el('path','sea'),gp=el('path','grat'),lp=el('path','land'),pins=[],kjc,kjt;
+    function sz(){W=box.clientWidth;H=box.clientHeight;R=Math.min(W,H)*0.46;svg.setAttribute('viewBox','0 0 '+W+' '+H)}
+    function render(){pend=false;if(!ready)return;P.rotate(rot).scale(R*k).translate([W/2,H/2]);
+      sea.setAttribute('d',path({type:'Sphere'}));gp.setAttribute('d',path(grat)||'');if(land)lp.setAttribute('d',path(land)||'');
+      var c=[-rot[0],-rot[1]];
+      ZD.z.forEach(function(x,i){var e=pins[i],ll=[x[3],x[2]];if(d3.geoDistance(ll,c)<1.55){var p=P(ll);e.setAttribute('cx',p[0]);e.setAttribute('cy',p[1]);e.style.display=''}else e.style.display='none'});
+      var kl=[110.45,-5.85];if(d3.geoDistance(kl,c)<1.55){var kp=P(kl);kjc.setAttribute('cx',kp[0]);kjc.setAttribute('cy',kp[1]);kjt.setAttribute('x',kp[0]+10);kjt.setAttribute('y',kp[1]+4);kjc.style.display=kjt.style.display=''}else kjc.style.display=kjt.style.display='none'}
+    function req(){if(!pend){pend=true;requestAnimationFrame(render)}}
+    function zoom(f){k=Math.max(0.8,Math.min(8,k*f));req()}
+    function init(){P=d3.geoOrthographic().clipAngle(90).precision(0.6);path=d3.geoPath(P);grat=d3.geoGraticule10();
+      pins=ZD.z.map(function(x){var c=el('circle','gp'+(x[4]?' r':''));c.setAttribute('r',x[4]?3.2:3.8);
+        c.addEventListener('mouseenter',function(){tip.textContent=x[0]+(x[4]?' · reserved':' · open');tip.style.left=c.getAttribute('cx')+'px';tip.style.top=c.getAttribute('cy')+'px';tip.classList.add('show')});
+        c.addEventListener('mouseleave',function(){tip.classList.remove('show')});
+        c.addEventListener('click',function(){if(!x[4])pick(x[0])});return c});
+      kjc=el('circle','gk');kjc.setAttribute('r',6);kjt=el('text','gkt');kjt.textContent='The Residence · Karimunjawa';
+      ready=true;sz();render();
+      fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(function(r){return r.json()}).then(function(t){land=topojson.feature(t,t.objects.land);req()}).catch(function(){})}
+    function load(src){return new Promise(function(ok,no){var s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+    var started=false;function go(){if(started)return;started=true;load('https://cdn.jsdelivr.net/npm/d3-array@3/dist/d3-array.min.js').then(function(){return load('https://cdn.jsdelivr.net/npm/d3-geo@3/dist/d3-geo.min.js')}).then(function(){return load('https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js')}).then(init).catch(function(){})}
+    try{new IntersectionObserver(function(es){if(es[0].isIntersecting)go()},{rootMargin:'600px'}).observe(box)}catch(e){go()}
+    var drag=null,pts={},pinch0=0,k0=1;
+    box.addEventListener('pointerdown',function(e){if(e.target.closest('.gctl'))return;pts[e.pointerId]=[e.clientX,e.clientY];try{box.setPointerCapture(e.pointerId)}catch(x){}var ids=Object.keys(pts);if(ids.length===1)drag=[e.clientX,e.clientY,rot[0],rot[1]];else if(ids.length===2){var a=pts[ids[0]],c=pts[ids[1]];pinch0=Math.hypot(a[0]-c[0],a[1]-c[1]);k0=k;drag=null}});
+    box.addEventListener('pointermove',function(e){if(!pts[e.pointerId])return;pts[e.pointerId]=[e.clientX,e.clientY];var ids=Object.keys(pts);
+      if(ids.length===2&&pinch0){var a=pts[ids[0]],c=pts[ids[1]];k=Math.max(0.8,Math.min(8,k0*Math.hypot(a[0]-c[0],a[1]-c[1])/pinch0));req();return}
+      if(drag){var f=0.28/k;rot[0]=drag[2]+(e.clientX-drag[0])*f;rot[1]=Math.max(-85,Math.min(85,drag[3]-(e.clientY-drag[1])*f));tip.classList.remove('show');req()}});
+    function up(e){delete pts[e.pointerId];if(Object.keys(pts).length<2)pinch0=0;if(!Object.keys(pts).length)drag=null}
+    box.addEventListener('pointerup',up);box.addEventListener('pointercancel',up);
+    box.addEventListener('wheel',function(e){e.preventDefault();zoom(e.deltaY<0?1.12:1/1.12)},{passive:false});
+    document.getElementById('zin').onclick=function(){zoom(1.4)};document.getElementById('zout').onclick=function(){zoom(1/1.4)};document.getElementById('zres').onclick=function(){rot=[98,-32];k=1;req()};
+    window.addEventListener('resize',function(){sz();req()});
+  })();
   // marquee
   var mq=document.getElementById('mq'),h='';CITIES.concat(CITIES).forEach(function(c){h+='<span>'+esc(c)+'<b>OPEN</b></span>'});mq.innerHTML=h;
   // feed
@@ -787,7 +859,7 @@ input[type=range]:focus{box-shadow:none}
   });
   // exit intent (desktop, once)
   var ex=$('exit'),shown=false;try{shown=sessionStorage.getItem('rx')==='1'}catch(x){}
-  document.addEventListener('mouseout',function(e){if(shown||e.relatedTarget||e.clientY>10||window.innerWidth<900||$('f').style.display==='none')return;shown=true;try{sessionStorage.setItem('rx','1')}catch(x){}ex.classList.add('show')});
+  document.addEventListener('mouseout',function(e){if(shown||e.relatedTarget||e.clientY>0||e.buttons||window.innerWidth<900||$('f').style.display==='none')return;shown=true;try{sessionStorage.setItem('rx','1')}catch(x){}ex.classList.add('show')});
   $('exx').onclick=function(){ex.classList.remove('show')};ex.onclick=function(e){if(e.target===ex)ex.classList.remove('show')};
   document.addEventListener('keydown',function(e){if(e.key==='Escape')ex.classList.remove('show')});
   $('exf').addEventListener('submit',function(e){e.preventDefault();var c=$('exc').value.trim(),mm=$('exe').value.trim();if(!c||!/^\S+@\S+\.\S+$/.test(mm))return;send('HOLD 48H · EXIT',{c:c,m:mm,h:true}).then(function(){$('exf').style.display='none';$('exok').style.display='block';try{fbq('track','Lead')}catch(x){}}).catch(function(){})});
