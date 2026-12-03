@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 172 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 172 casas es de 125.000 € (1.231 € por m², calculado con las 169 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 3 de diciembre de 2026, RealHunt publica 171 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 171 casas es de 125.000 € (1.232 € por m², calculado con las 168 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 172 |
+| Casas en RealHunt | 171 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.231 € (169 casas de superficie conocida) |
+| Precio mediano por m² | 1.232 € (168 casas de superficie conocida) |
 | Superficie mediana | 96 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 172 casas, de mejor a peor nota
+## Las 171 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -447,14 +447,6 @@ https://realhunt.co/es/deal/es-villanueva-de-las-torres-renovated-house-balcony-
 La casa ha sido reformada por completo, con nuevas paredes, suelos, ventanas y puertas. Está amueblada, cuenta con una cocina totalmente equipada y está lista para entrar a vivir. La vivienda de 169 metros cuadrados construidos tiene tres dormitorios, un despacho, dos baños (uno con ducha y otro con bañera), dos despensas y un cuarto de calderas. La calefacción es de gasoil. Un amplio patio privado trasero ofrece espacio para comer, descansar y hacer barbacoas, y se incluye un garaje. La casa se encuentra en una calle residencial tranquila con todos los servicios cerca, en Ayoó de Vidriales, Zamora. Precio €120.000, unos €710/m².
 
 https://realhunt.co/es/deal/es-ayoo-de-vidriales-renovated-village-house-120k
-
-### Casa reformada de piedra con patio y garaje en Congosta de Vidriales, Zamora
-
-120.000 € · Congosta de Vidriales, Zamora · 169 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-27
-
-Completamente reformada, amueblada y lista para entrar a vivir, con paredes, suelos, ventanas y puertas nuevos. La casa tiene 169 metros cuadrados construidos, una cocina-salón, tres dormitorios, un despacho, dos baños y dos despensas. Dispone de un amplio patio privado trasero, garaje y calefacción de gasoil. Está en una calle residencial tranquila de un pueblo, con todos los servicios cerca. Congosta de Vidriales está en la provincia de Zamora. Precio 120.000 €, unos 710 €/m².
-
-https://realhunt.co/es/deal/es-congosta-de-vidriales-renovated-stone-house-patio-garage-120k
 
 ### Casa de pueblo con vigas de madera y terraza cubierta en Jijona, Alicante
 

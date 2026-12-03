@@ -1,6 +1,6 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 69 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 69 homes is €130,000 (€1,397 per m², from the 68 homes with a known size); the cheapest costs €68,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 3 December 2026, RealHunt lists 68 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 68 homes is €130,000 (€1,397 per m², from the 67 homes with a known size); the cheapest costs €68,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/greece · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 69 |
+| Homes on RealHunt | 68 |
 | Median asking price | €130,000 |
-| Median price per m² | €1,397 (68 homes with a known size) |
-| Median size | 93 m² |
+| Median price per m² | €1,397 (67 homes with a known size) |
+| Median size | 90 m² |
 | Cheapest and most expensive | €68,000 · €210,000 |
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 5.5–7% of the price (as of 2026) |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/greece
 
-## The 69 homes, best score first
+## The 68 homes, best score first
 
 ### House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia
 
@@ -167,14 +167,6 @@ https://realhunt.co/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k
 This is a traditional stone house in Achladia, with a living area of about 95 m2. It has three bedrooms, one of which has a separate entrance, and one bathroom. The living area has a fireplace, and a courtyard leads to a roof terrace with views of the sea and mountains. The house stands on a plot of 114 m2. Solar panels and central heating are fitted, the sea is 8 km away, and all services are connected. Asking €86,000, about €905/m².
 
 https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
-
-### Renovated 3-bedroom house with sea views and roof terrace in Vasilitsi, Messenia
-
-€109,000 · Vasilitsi, Messenia · 116 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-29
-
-This two-storey house has 116 sq.m. of living space on a 77 sq.m. plot. It was built in 1980 and renovated in 2005, and it has 3 bedrooms, 2 kitchens, 2 living rooms and 2 bathrooms. A 12 sq.m. covered veranda sits on the upper floor, and a roof terrace offers views of the sea and the mountains. The interior has tiled and wooden flooring, air conditioning, double-glazed windows and electrical appliances. The property is reached by an asphalt road and lies 2.8 km from Memi Beach and 3.2 km from Ammoudi Beach. Asking €109,000, about €940/m².
-
-https://realhunt.co/deal/gr-vasilitsi-renovated-house-sea-views-109k
 
 ### Traditional 3-bedroom two-storey house with sea views in Tourloti, Crete
 

@@ -2,7 +2,7 @@
 
 Entre los 16 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Japón (340 €/m²), Bulgaria (690 €/m²) y Dinamarca (783 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Japón (49.680 €) y Alemania (55.000 €).
 
-Medianas de 1.366 anuncios en 30 países, revisados uno a uno por una persona, a 3 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 1.364 anuncios en 30 países, revisados uno a uno por una persona, a 3 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
 Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
@@ -25,12 +25,12 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Alemania | 18 | 55.000 € | 1.078 € | 18 | 54 m² | 40.000 € | 199.000 € | 7 | 80 |
 | Polonia | 35 | 75.398 € | 1.122 € | 35 | 65 m² | 49.707 € | 226.337 € | 21 | 86 |
 | Italia | 108 | 97.000 € | 1.138 € | 90 | 86 m² | 12.000 € | 215.000 € | 27 | 82 |
-| España | 172 | 125.000 € | 1.231 € | 169 | 96 m² | 39.000 € | 348.000 € | 44 | 84 |
+| España | 171 | 125.000 € | 1.232 € | 168 | 96 m² | 39.000 € | 348.000 € | 44 | 84 |
 | Tailandia (muestra pequeña) | 4 | 76.700 € | 1.237 € | 4 | 140 m² | 60.392 € | 139.500 € | 3 | 92 |
 | Portugal | 37 | 142.900 € | 1.264 € | 37 | 110 m² | 48.000 € | 200.000 € | 18 | 83 |
 | México | 12 | 98.621 € | 1.354 € | 12 | 78 m² | 50.575 € | 216.600 € | 5 | 86 |
 | Colombia (muestra pequeña) | 3 | 176.300 € | 1.377 € | 3 | 132 m² | 165.200 € | 203.500 € | 3 | 86 |
-| Grecia | 69 | 130.000 € | 1.397 € | 68 | 93 m² | 68.000 € | 210.000 € | 29 | 87 |
+| Grecia | 68 | 130.000 € | 1.397 € | 67 | 90 m² | 68.000 € | 210.000 € | 28 | 87 |
 | República Checa (muestra pequeña) | 3 | 159.600 € | 1.464 € | 3 | 109 m² | 130.900 € | 179.700 € | 3 | 84 |
 | Uruguay (muestra pequeña) | 6 | 164.607 € | 1.568 € | 6 | 115 m² | 93.425 € | 186.300 € | 4 | 85 |
 | Reino Unido (muestra pequeña) | 8 | 126.500 € | 1.806 € | 8 | 90 m² | 95.449 € | 198.400 € | 6 | 83 |
@@ -43,7 +43,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.366 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.364 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 - Los países con menos de 10 casas aparecen marcados como muestra pequeña; con menos de 3 no se publican.

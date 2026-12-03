@@ -7,7 +7,7 @@
    "by_kind": {
     "country": 30,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 20,
     "gband": 5,
     "band": 57,
     "feature": 204,
@@ -18,7 +18,7 @@
     "regionBand": 70,
     "near": 15,
     "combo": 49,
-    "region": 51,
+    "region": 53,
     "town": 9
    },
    "by_country": {
@@ -26,8 +26,8 @@
     "denmark": 53,
     "spain": 89,
     "united-states": 43,
-    "italy": 80,
-    "greece": 43,
+    "italy": 81,
+    "greece": 42,
     "sweden": 26,
     "poland": 16,
     "japan": 32,
@@ -54,18 +54,10 @@
     "thailand": 1,
     "all countries": 64
    },
-   "homes": 1340,
-   "homes_with_title": 1340,
-   "not_published": 248,
+   "homes": 1338,
+   "homes_with_title": 1338,
+   "not_published": 246,
    "not_published_sample": [
-    {
-     "path": "/homes/italy/abruzzo",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/homes/italy/lake-como",
-     "why": "over the page budget of the language (640)"
-    },
     {
      "path": "/homes/italy/lazio/under-50000",
      "why": "over the page budget of the language (640)"
@@ -108,10 +100,6 @@
     },
     {
      "path": "/homes/romania/under-100000",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/homes/spain/castile-and-leon",
      "why": "over the page budget of the language (640)"
     },
     {
@@ -297,6 +285,18 @@
     {
      "path": "/cheap-houses/with-garage-in-bulgaria",
      "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-switzerland",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-united-kingdom",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-uruguay",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -305,14 +305,14 @@
    "pages": 341,
    "by_kind": {
     "country": 30,
-    "ccyBand": 22,
+    "ccyBand": 20,
     "gband": 5,
-    "band": 57,
+    "band": 58,
     "setting": 23,
     "area": 16,
     "beds": 39,
     "ptype": 13,
-    "regionBand": 72,
+    "regionBand": 73,
     "region": 54,
     "town": 9
    },
@@ -321,8 +321,8 @@
     "denmark": 34,
     "spain": 55,
     "united-states": 24,
-    "italy": 49,
-    "greece": 18,
+    "italy": 50,
+    "greece": 17,
     "sweden": 13,
     "poland": 3,
     "japan": 14,
@@ -349,18 +349,10 @@
     "thailand": 1,
     "all countries": 9
    },
-   "homes": 1340,
-   "homes_with_title": 1340,
-   "not_published": 146,
+   "homes": 1338,
+   "homes_with_title": 1338,
+   "not_published": 144,
    "not_published_sample": [
-    {
-     "path": "/homes/italy/tuscany/under-80000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/under-20000",
-     "why": "over the page budget of the language (340)"
-    },
     {
      "path": "/homes/japan/kansai/under-50000",
      "why": "over the page budget of the language (340)"
@@ -383,10 +375,6 @@
     },
     {
      "path": "/homes/romania/under-100000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/spain/castile-and-leon",
      "why": "over the page budget of the language (340)"
     },
     {
@@ -592,6 +580,18 @@
     {
      "path": "/homes/portugal/guarda/under-150000",
      "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/slovenia/under-150000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/spain/castile-and-leon",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/spain/galicia",
+     "why": "over the page budget of the language (340)"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -601,7 +601,7 @@
    "by_kind": {
     "country": 30,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 20,
     "gband": 5,
     "band": 57,
     "feature": 204,
@@ -612,7 +612,7 @@
     "regionBand": 70,
     "near": 15,
     "combo": 49,
-    "region": 51,
+    "region": 53,
     "town": 9
    },
    "by_country": {
@@ -620,8 +620,8 @@
     "denmark": 53,
     "spain": 89,
     "united-states": 43,
-    "italy": 80,
-    "greece": 43,
+    "italy": 81,
+    "greece": 42,
     "sweden": 26,
     "poland": 16,
     "japan": 32,
@@ -648,18 +648,10 @@
     "thailand": 1,
     "all countries": 64
    },
-   "homes": 1340,
-   "homes_with_title": 1340,
-   "not_published": 248,
+   "homes": 1338,
+   "homes_with_title": 1338,
+   "not_published": 246,
    "not_published_sample": [
-    {
-     "path": "/homes/italy/abruzzo",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/homes/italy/lake-como",
-     "why": "over the page budget of the language (640)"
-    },
     {
      "path": "/homes/italy/lazio/under-50000",
      "why": "over the page budget of the language (640)"
@@ -702,10 +694,6 @@
     },
     {
      "path": "/homes/romania/under-100000",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/homes/spain/castile-and-leon",
      "why": "over the page budget of the language (640)"
     },
     {
@@ -891,6 +879,18 @@
     {
      "path": "/cheap-houses/with-garage-in-bulgaria",
      "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-switzerland",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-united-kingdom",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-uruguay",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -900,10 +900,10 @@
    "by_kind": {
     "country": 30,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 20,
     "gband": 5,
     "band": 55,
-    "feature": 199,
+    "feature": 201,
     "setting": 22,
     "area": 16,
     "beds": 36,
@@ -917,10 +917,10 @@
    "by_country": {
     "france": 70,
     "denmark": 52,
-    "spain": 88,
+    "spain": 89,
     "united-states": 43,
     "italy": 79,
-    "greece": 43,
+    "greece": 42,
     "sweden": 26,
     "poland": 16,
     "japan": 32,
@@ -947,18 +947,10 @@
     "thailand": 1,
     "all countries": 64
    },
-   "homes": 1340,
-   "homes_with_title": 1340,
-   "not_published": 268,
+   "homes": 1338,
+   "homes_with_title": 1338,
+   "not_published": 266,
    "not_published_sample": [
-    {
-     "path": "/cheap-houses/with-land-in-italy",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-spain",
-     "why": "over the page budget of the language (620)"
-    },
     {
      "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
      "why": "over the page budget of the language (620)"
@@ -1084,10 +1076,6 @@
      "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/spain/castile-and-leon",
-     "why": "over the page budget of the language (620)"
-    },
-    {
      "path": "/homes/spain/costa-blanca/under-100000",
      "why": "over the page budget of the language (620)"
     },
@@ -1189,6 +1177,18 @@
     },
     {
      "path": "/cheap-houses/over-80-sqm-in-united-kingdom",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/price-drops",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-canada",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-japan",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1199,10 +1199,10 @@
    "by_kind": {
     "country": 30,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 20,
     "gband": 5,
     "band": 55,
-    "feature": 199,
+    "feature": 201,
     "setting": 22,
     "area": 16,
     "beds": 36,
@@ -1216,10 +1216,10 @@
    "by_country": {
     "france": 70,
     "denmark": 52,
-    "spain": 88,
+    "spain": 89,
     "united-states": 43,
     "italy": 79,
-    "greece": 43,
+    "greece": 42,
     "sweden": 26,
     "poland": 16,
     "japan": 32,
@@ -1246,18 +1246,10 @@
     "thailand": 1,
     "all countries": 64
    },
-   "homes": 1340,
-   "homes_with_title": 1340,
-   "not_published": 268,
+   "homes": 1338,
+   "homes_with_title": 1338,
+   "not_published": 266,
    "not_published_sample": [
-    {
-     "path": "/cheap-houses/with-land-in-italy",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-spain",
-     "why": "over the page budget of the language (620)"
-    },
     {
      "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
      "why": "over the page budget of the language (620)"
@@ -1383,10 +1375,6 @@
      "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/homes/spain/castile-and-leon",
-     "why": "over the page budget of the language (620)"
-    },
-    {
      "path": "/homes/spain/costa-blanca/under-100000",
      "why": "over the page budget of the language (620)"
     },
@@ -1489,6 +1477,18 @@
     {
      "path": "/cheap-houses/over-80-sqm-in-united-kingdom",
      "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/price-drops",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-canada",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-japan",
+     "why": "over the page budget of the language (620)"
     }
    ],
    "sitemap": "sitemap-pl.xml"
@@ -1498,6 +1498,6 @@
   "english_pages_linked": 646,
   "spanish_pages_linked": 646
  },
- "home_pages_linked": 2634,
+ "home_pages_linked": 2630,
  "failures": []
 }

@@ -2,7 +2,7 @@
 
 > RealHunt (https://realhunt.co) is where foreigners find, check and buy property: homes for sale around the world, each checked by a person and graded from 70 to 98 against every other home on the site, with buying rules, taxes and costs by country. It is not an estate agent; every home links to its original listing. Legal and tax notes are general information, not advice.
 
-Updated 2026-12-03. 1366 homes. Short index: https://realhunt.co/llms.txt. You may quote this content with a link to the page it comes from.
+Updated 2026-12-03. 1364 homes. Short index: https://realhunt.co/llms.txt. You may quote this content with a link to the page it comes from.
 
 
 ---
@@ -159,7 +159,7 @@ Methodology
 
 The RealHunt score is a grade from 70 to 98 that every home on RealHunt carries. A person first decides whether a home is listed at all; the grade then averages up to 11 sub-scores from 0 to 100, all with the same weight, and compares the home with every other home on the site.
 
-Version 2026-11-14 · figures from 1,366 homes on 3 December 2026 · [Markdown version](https://realhunt.co/method.md)
+Version 2026-11-14 · figures from 1,364 homes on 3 December 2026 · [Markdown version](https://realhunt.co/method.md)
 
 ### Step 1. A person checks the home
 
@@ -169,32 +169,32 @@ Old is fine; neglected is not. RealHunt turns down about three listings for ever
 
 ### Step 2. The 11 sub-scores, from 0 to 100
 
-Sub-score | What it measures | Homes with it (of 1,366)
-Price | How cheap it is next to every other home here and in its country | 1,366
-Price per m² | How little you pay per square metre | 1,301
-Space | Size of the house | 1,305
-Move-in condition | Renovated or ready to live in scores more; homes that need work score less | 1,366
-Extras | Garden, terrace, pool, sauna, fireplace, views, land and more | 1,366
-Sea & lakes | How close it is to the sea or a lake | 480
+Sub-score | What it measures | Homes with it (of 1,364)
+Price | How cheap it is next to every other home here and in its country | 1,364
+Price per m² | How little you pay per square metre | 1,299
+Space | Size of the house | 1,303
+Move-in condition | Renovated or ready to live in scores more; homes that need work score less | 1,364
+Extras | Garden, terrace, pool, sauna, fireplace, views, land and more | 1,364
+Sea & lakes | How close it is to the sea or a lake | 479
 Good weather | Good-weather days a year where the home is: a high of 18–33 °C, dry, light wind (climate normals) | 242
-Airport | Nearest airport with scheduled flights: 20 km or less scores 100, then it drops evenly to 0 at 200 km or more | 1,355
-Buying costs | Taxes and fees to buy in this country: lower scores more | 1,293
-Listing detail | Photos, size and rooms published, verified by us | 1,366
-Buyer interest | Views and saves from RealHunt buyers | 1,366
+Airport | Nearest airport with scheduled flights: 20 km or less scores 100, then it drops evenly to 0 at 200 km or more | 1,353
+Buying costs | Taxes and fees to buy in this country: lower scores more | 1,291
+Listing detail | Photos, size and rooms published, verified by us | 1,364
+Buyer interest | Views and saves from RealHunt buyers | 1,364
 
-A sub-score is left out, not guessed, when the listing lacks what it needs: a home with no published size has no price per m² and no space sub-score, and a home with no sea or lake recorded nearby has no water sub-score. Today 155 of 1,366 homes have all 11.
+A sub-score is left out, not guessed, when the listing lacks what it needs: a home with no published size has no price per m² and no space sub-score, and a home with no sea or lake recorded nearby has no water sub-score. Today 155 of 1,364 homes have all 11.
 
 ### Step 3. From sub-scores to the grade
 
-The grade is the plain average of the sub-scores a home has, each with the same weight, placed on the 70 to 98 scale: the home with the lowest average on the site gets 70, the one with the highest gets 98, and the rest fall in between in proportion. So a grade compares a home with the other homes listed, and it can move when homes are added or removed. No sub-score counts double and none can be bought. You can check it on any home page: in today's data the grade equals about 47.2 plus 0.61 times the average of the home's sub-scores, and 93% of the 1,359 homes with at least 8 sub-scores are within one point of that line (99% within two).
+The grade is the plain average of the sub-scores a home has, each with the same weight, placed on the 70 to 98 scale: the home with the lowest average on the site gets 70, the one with the highest gets 98, and the rest fall in between in proportion. So a grade compares a home with the other homes listed, and it can move when homes are added or removed. No sub-score counts double and none can be bought. You can check it on any home page: in today's data the grade equals about 47.2 plus 0.61 times the average of the home's sub-scores, and 93% of the 1,357 homes with at least 8 sub-scores are within one point of that line (99% within two).
 
 Home pages, country pages and the front page are ordered by this grade, best first. Votes and saves only move the buyer-interest sub-score; nobody pays to rank higher.
 
 ### How to read a grade
 
 Grade | What it means | Homes today
-90–98 | Top of the site. Usually cheap for its size, ready to live in and well placed. | 227
-80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 972
+90–98 | Top of the site. Usually cheap for its size, ready to live in and well placed. | 226
+80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 971
 70–79 | Good. It passed the hand check, but the sub-scores show what you give up. | 167
 
 ### What the score is not: limits
@@ -234,13 +234,13 @@ Numbers updated 3 December 2026 · Press contact: carlos@equinoxinvestmentgroup.
 
 ### RealHunt in numbers
 
-- 1,366homes for sale on the site
+- 1,364homes for sale on the site
 - 30countries with at least 3 homes
 - €117,200median asking price
 - €7,400cheapest home today
 - 41%of homes cost €100,000 or less
 - 70–98range of scores today (scale 70 to 98)
-- 947homes added in the last 30 days
+- 945homes added in the last 30 days
 - 62portals and agencies the homes come from
 - 280answers to "can I buy there?" (14 nationalities, 20 countries)
 
@@ -256,7 +256,7 @@ Computed from the homes on the site each time it is updated. Asking prices in eu
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000). 77 homes at or under €50,000; most in Italy (32).
 - [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary). 1.5 years of net pay in Germany, 8 in the Netherlands.
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator). 9% of 585 homes are marked medium or high; 13 are marked high.
-- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €1,400/m² under 30 km from an airport, €978/m² between 30 and 60 km.
+- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €1,400/m² under 30 km from an airport, €984/m² between 30 and 60 km.
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices). From €1,366/m² in Batumi to €3,661/m² in Phuket.
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe). Lowest in Europe: €146/m² in Bjurholm, Västerbotten, Sweden; lowest median: Finland, €516/m².
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000). 86 homes by the sea at or under €100,000; most in Denmark (16).
@@ -302,7 +302,7 @@ RealHunt data
 
 ## RealHunt data: home prices, buying costs and rules for foreign buyers, by country
 
-RealHunt publishes 13 datasets, recomputed on every update from the 1,366 homes on the site and the buying rules of 20 countries. Anyone may quote them with a link.
+RealHunt publishes 13 datasets, recomputed on every update from the 1,364 homes on the site and the buying rules of 20 countries. Anyone may quote them with a link.
 
 Updated 3 December 2026 · Creative Commons BY 4.0
 
@@ -314,7 +314,7 @@ Updated 3 December 2026 · Creative Commons BY 4.0
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000)77 homes at or under €50,000; most in Italy (32).[CSV](https://realhunt.co/research/homes-under-50000.csv) · [Markdown](https://realhunt.co/research/homes-under-50000.md)
 - [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary)1.5 years of net pay in Germany, 8 in the Netherlands.[CSV](https://realhunt.co/research/years-of-salary.csv) · [Markdown](https://realhunt.co/research/years-of-salary.md)
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator)9% of 585 homes are marked medium or high; 13 are marked high.[CSV](https://realhunt.co/research/flood-indicator.csv) · [Markdown](https://realhunt.co/research/flood-indicator.md)
-- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance)€1,400/m² under 30 km from an airport, €978/m² between 30 and 60 km.[CSV](https://realhunt.co/research/price-by-airport-distance.csv) · [Markdown](https://realhunt.co/research/price-by-airport-distance.md)
+- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance)€1,400/m² under 30 km from an airport, €984/m² between 30 and 60 km.[CSV](https://realhunt.co/research/price-by-airport-distance.csv) · [Markdown](https://realhunt.co/research/price-by-airport-distance.md)
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices)From €1,366/m² in Batumi to €3,661/m² in Phuket.[CSV](https://realhunt.co/research/new-build-prices.csv) · [Markdown](https://realhunt.co/research/new-build-prices.md)
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe)Lowest in Europe: €146/m² in Bjurholm, Västerbotten, Sweden; lowest median: Finland, €516/m².[CSV](https://realhunt.co/research/cheapest-per-sqm-europe.csv) · [Markdown](https://realhunt.co/research/cheapest-per-sqm-europe.md)
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000)86 homes by the sea at or under €100,000; most in Denmark (16).[CSV](https://realhunt.co/research/sea-homes-under-100000.csv) · [Markdown](https://realhunt.co/research/sea-homes-under-100000.md)
@@ -322,7 +322,7 @@ Updated 3 December 2026 · Creative Commons BY 4.0
 
 ### What the data is
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Every figure carries its date and the number of homes behind it. Small samples are marked, never hidden.
 - Buying costs and rules for foreign buyers are compiled from the sources linked on each country page. General information, not legal or tax advice.
@@ -442,10 +442,10 @@ Region | Country | Homes | Median score | Best score | Median price | Median €
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -972,7 +972,7 @@ Tax on rental income: 10% of gross rental income (Investra, 2026).
 - Rules and rates change. This is general information, not tax or legal advice: check with a local lawyer or notary before you sign.
 - Agent fees paid by the seller, mortgage costs and currency exchange are not included.
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -1006,7 +1006,7 @@ RealHunt data
 
 The home with the lowest asking price per square metre in Europe on RealHunt is 1926 character home with a full home spa, sauna and geothermal heating in Bjurholm, Västerbotten, Sweden: €99,000 for 680 m², €146/m². By country, the lowest median price per m² is in Finland (€516/m²), Romania (€539/m²), Bulgaria (€690/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 1,103 homes in 19 European countries whose listing gives a size of at least 20 m², each checked by a person, 3 December 2026.
+From 1,101 homes in 19 European countries whose listing gives a size of at least 20 m², each checked by a person, 3 December 2026.
 
 Updated 3 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/cheapest-per-sqm-europe.csv) · [Markdown version](https://realhunt.co/research/cheapest-per-sqm-europe.md) · How to cite
 Median asking price per m² in Europe, by countryEuros per square metre, cheapest first. Homes on RealHunt with a known size, 3 December 2026.
@@ -1021,9 +1021,9 @@ Median asking price per m² in Europe, by countryEuros per square metre, cheapes
 - Germany 18 homes €1,078
 - Poland 35 homes €1,122
 - Italy 90 homes €1,138
-- Spain 169 homes €1,231
+- Spain 168 homes €1,232
 - Portugal 37 homes €1,264
-- Greece 68 homes €1,397
+- Greece 67 homes €1,397
 - Czech Republic small sample: 3 homes €1,464
 - United Kingdom small sample: 8 homes €1,806
 - Ireland small sample: 4 homes €2,255
@@ -1075,9 +1075,9 @@ Country | Homes with size | Median €/m² | Cheapest per m²
 [Germany](https://realhunt.co/homes/germany) | 18 | €1,078 | €741 ([Sunny attic flat with a balcony for €40,000 in Chemnitz](https://realhunt.co/deal/de-chemnitz-40k-931045))
 [Poland](https://realhunt.co/homes/poland) | 35 | €1,122 | €450 ([127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977))
 [Italy](https://realhunt.co/homes/italy) | 90 | €1,138 | €204 ([Four-level village house with sea and mountain views in Sangineto, Calabria](https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976))
-[Spain](https://realhunt.co/homes/spain) | 169 | €1,231 | €246 ([Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel](https://realhunt.co/deal/es-torre-los-negros-63k-028057))
+[Spain](https://realhunt.co/homes/spain) | 168 | €1,232 | €246 ([Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel](https://realhunt.co/deal/es-torre-los-negros-63k-028057))
 [Portugal](https://realhunt.co/homes/portugal) | 37 | €1,264 | €269 ([In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k))
-[Greece](https://realhunt.co/homes/greece) | 68 | €1,397 | €425 ([House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia](https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k))
+[Greece](https://realhunt.co/homes/greece) | 67 | €1,397 | €425 ([House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia](https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k))
 [Czech Republic](https://realhunt.co/homes/czech-republic) | 3 | €1,464 | €1,091 ([Maintained brick house with a heat pump and garden in Lomnička near Plesná, Cheb](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k))
 [United Kingdom](https://realhunt.co/homes/united-kingdom) | 8 | €1,806 | €1,049 ([Two-bedroom house with garden and off-street parking in Wingate, County Durham](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k))
 [Ireland](https://realhunt.co/homes/ireland) | 4 | €2,255 | €1,789 ([Renovated village house with an A3 energy rating near Killala harbour, Mayo](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k))
@@ -1087,13 +1087,13 @@ Country | Homes with size | Median €/m² | Cheapest per m²
 
 ### Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price per m² is the asking price divided by the size the listing gives. Homes under 20 m² and homes without a size are left out. Sizes are those of the listing and can be measured in different ways from one country to another.
 - Europe here means the countries of Europe, Cyprus included. Countries with fewer than 3 homes with a size are left out of the country table.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -1125,7 +1125,7 @@ RealHunt data
 
 ## Key facts for buying a cheap home, country by country
 
-For each of the 30 countries where RealHunt lists at least 3 homes: how many homes, the median asking price, the price per m², the taxes and fees to buy and the rule for foreign buyers, in full sentences with their date so each one can be quoted on its own. Figures of 3 December 2026, from 1,366 homes checked by a person.
+For each of the 30 countries where RealHunt lists at least 3 homes: how many homes, the median asking price, the price per m², the taxes and fees to buy and the rule for foreign buyers, in full sentences with their date so each one can be quoted on its own. Figures of 3 December 2026, from 1,364 homes checked by a person.
 
 Updated 3 December 2026
 
@@ -1140,7 +1140,7 @@ Updated 3 December 2026
 - Finland9
 - France307
 - Germany18
-- Greece69
+- Greece68
 - Ireland4
 - Italy108
 - Japan30
@@ -1151,7 +1151,7 @@ Updated 3 December 2026
 - Portugal37
 - Romania7
 - Slovenia5
-- Spain172
+- Spain171
 - Sweden37
 - Switzerland10
 - Thailand4
@@ -1190,7 +1190,7 @@ Rule: countries with at least 10 homes with a known size, sorted by median askin
 - Germany: €1,078/m² (18 homes)
 - Poland: €1,122/m² (35 homes)
 - Italy: €1,138/m² (90 homes)
-- Spain: €1,231/m² (169 homes)
+- Spain: €1,232/m² (168 homes)
 
 #### The 10 countries with the lowest taxes and fees to buy
 
@@ -1246,12 +1246,12 @@ Date of these figures | 3 December 2026
 
 ### Spain
 
-On 3 December 2026, RealHunt lists 172 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 172 homes is €125,000 (€1,231 per m², from the 169 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 3 December 2026, RealHunt lists 171 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 171 homes is €125,000 (€1,232 per m², from the 168 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Fact | Value
-Homes on RealHunt | 172
+Homes on RealHunt | 171
 Median asking price | €125,000
-Median price per m² | €1,231 (169 homes with a known size)
+Median price per m² | €1,232 (168 homes with a known size)
 Median size | 96 m²
 Cheapest and most expensive | €39,000 · €348,000
 Median RealHunt score (70 to 98) | 84
@@ -1260,7 +1260,7 @@ Can foreigners buy? | Yes, no restrictions at present; the government has propos
 Yearly property tax | IBI 0.4-1.1% of cadastral value (municipal), plus imputed income tax on unlet homes.
 Date of these figures | 3 December 2026
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain) · [Costs and taxes, with sources](https://realhunt.co/costs/spain) · [Buying guide, step by step](https://realhunt.co/guide/spain) · [Fact sheet (PDF)](https://realhunt.co/data/countries/spain.pdf) · [JSON](https://realhunt.co/data/countries/spain.json) · [Markdown](https://realhunt.co/data/countries/spain.md)
+[All 171 homes in Spain](https://realhunt.co/homes/spain) · [Costs and taxes, with sources](https://realhunt.co/costs/spain) · [Buying guide, step by step](https://realhunt.co/guide/spain) · [Fact sheet (PDF)](https://realhunt.co/data/countries/spain.pdf) · [JSON](https://realhunt.co/data/countries/spain.json) · [Markdown](https://realhunt.co/data/countries/spain.md)
 
 ### United States
 
@@ -1300,13 +1300,13 @@ Date of these figures | 3 December 2026
 
 ### Greece
 
-On 3 December 2026, RealHunt lists 69 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 69 homes is €130,000 (€1,397 per m², from the 68 homes with a known size); the cheapest costs €68,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 3 December 2026, RealHunt lists 68 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 68 homes is €130,000 (€1,397 per m², from the 67 homes with a known size); the cheapest costs €68,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Fact | Value
-Homes on RealHunt | 69
+Homes on RealHunt | 68
 Median asking price | €130,000
-Median price per m² | €1,397 (68 homes with a known size)
-Median size | 93 m²
+Median price per m² | €1,397 (67 homes with a known size)
+Median size | 90 m²
 Cheapest and most expensive | €68,000 · €210,000
 Median RealHunt score (70 to 98) | 87
 Taxes and fees to buy | 5.5–7% of the price (as of 2026)
@@ -1314,7 +1314,7 @@ Can foreigners buy? | Yes. Buyers from outside the EU and EFTA need a permit to 
 Yearly property tax | Owners on 1 January pay the unified property tax (ENFIA), calculated per property from its location, size, age and official zone value, with an extra charge if total Greek property exceeds €500,000.
 Date of these figures | 3 December 2026
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece) · [Costs and taxes, with sources](https://realhunt.co/costs/greece) · [Buying guide, step by step](https://realhunt.co/guide/greece) · [Fact sheet (PDF)](https://realhunt.co/data/countries/greece.pdf) · [JSON](https://realhunt.co/data/countries/greece.json) · [Markdown](https://realhunt.co/data/countries/greece.md)
+[All 68 homes in Greece](https://realhunt.co/homes/greece) · [Costs and taxes, with sources](https://realhunt.co/costs/greece) · [Buying guide, step by step](https://realhunt.co/guide/greece) · [Fact sheet (PDF)](https://realhunt.co/data/countries/greece.pdf) · [JSON](https://realhunt.co/data/countries/greece.json) · [Markdown](https://realhunt.co/data/countries/greece.md)
 
 ### Portugal
 
@@ -1776,7 +1776,7 @@ Data log
 
 ## What changed in RealHunt's data, day by day
 
-The last homes were added on 2 December 2026: 98 homes in Denmark (50) and United States (48). RealHunt lists 1,366 homes today, 3 December 2026. This page is rebuilt with every update and lists every day on which homes were added, the monthly totals and the dated changes to the method and the lists.
+The last homes were added on 2 December 2026: 98 homes in Denmark (50) and United States (48). RealHunt lists 1,364 homes today, 3 December 2026. This page is rebuilt with every update and lists every day on which homes were added, the monthly totals and the dated changes to the method and the lists.
 
 Updated 3 December 2026
 
@@ -1786,9 +1786,9 @@ Every day on which homes that are on the site today were approved, newest first 
 
 - 2 December 2026 98 homes added: Denmark (50) and United States (48). Cheapest: [Move-in-ready 2-bed condo with new kitchen, Old Norwood Park, Chicago](https://realhunt.co/deal/us-chicago-old-norwood-park-6022-230k), €210,782.
 - 30 November 2026 181 homes added: Denmark (181). Cheapest: [4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k), €26,700.
-- 29 November 2026 29 homes added: Finland (6), Romania (5), Bulgaria (3), Greece (3), Poland (3), Slovenia (2), United States (2), Canada (1), France (1), Panama (1), Spain (1) and Turkey (1). Cheapest: [Renovated 2-bedroom house with garden in Valkeakoski](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k), €44,900.
+- 29 November 2026 28 homes added: Finland (6), Romania (5), Bulgaria (3), Poland (3), Greece (2), Slovenia (2), United States (2), Canada (1), France (1), Panama (1), Spain (1) and Turkey (1). Cheapest: [Renovated 2-bedroom house with garden in Valkeakoski](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k), €44,900.
 - 28 November 2026 355 homes added: France (244), Greece (24), Portugal (17), Spain (16), Italy (6), Brazil (3), Finland (3), Turkey (3), United Kingdom (3), United States (3), Bulgaria (2), Canada (2), Egypt (2), Guatemala (2), Mauritius (2), Panama (2), Romania (2), Senegal (2), Thailand (2), Tunisia (2), Uruguay (2), Argentina (1), Chile (1), Croatia (1), Cyprus (1), Ecuador (1), Indonesia (1), Morocco (1), Poland (1), Serbia (1), Slovenia (1) and South Africa (1). Cheapest: [3-bedroom bungalow with garden, terrace and fireplace in Juoksenki, Lapland](https://realhunt.co/deal/fi-juoksenki-bungalow-garden-terrace-river-48k), €48,000.
-- 27 November 2026 100 homes added: Spain (33), France (26), Greece (19), Italy (18) and Portugal (4). Cheapest: [Renovated house with private courtyard and fireplace in Collebaldo, Umbria](https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k), €82,000.
+- 27 November 2026 99 homes added: Spain (32), France (26), Greece (19), Italy (18) and Portugal (4). Cheapest: [Renovated house with private courtyard and fireplace in Collebaldo, Umbria](https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k), €82,000.
 - 21 November 2026 13 homes added: Italy (7), Czech Republic (2), Slovenia (2), Austria (1) and Sweden (1). Cheapest: [Village house with a fruit garden and a countryside view in Giano dell'Umbria](https://realhunt.co/deal/it-giano-dell-umbria-village-house-garden-view-55k), €55,000.
 - 20 November 2026 72 homes added: Italy (13), United States (10), France (6), Canada (5), Greece (5), Ireland (4), Spain (4), Colombia (3), Japan (3), Mexico (3), Portugal (3), United Kingdom (3), Uruguay (3), Belgium (1), Cyprus (1), Czech Republic (1), Germany (1), Montenegro (1), Sweden (1) and Thailand (1). Cheapest: [Renovated red wooden villa with wide valley views near Fränsta, Västernorrland](https://realhunt.co/deal/se-fransta-romback-red-wooden-villa-valley-view-750k-sek), €68,000.
 - 18 November 2026 47 homes added: Italy (10), Greece (5), Portugal (4), Spain (4), France (3), United States (3), Canada (2), Japan (2), Mexico (2), Sweden (2), United Kingdom (2), Austria (1), Bulgaria (1), Cyprus (1), Denmark (1), Dominican Republic (1), Poland (1), Thailand (1) and Uruguay (1). Cheapest: [Misawa-built family house with a partial sea view on Awaji Island, Hyogo](https://realhunt.co/deal/jp-awaji-misawa-house-54k-788413), €54,300.
@@ -1821,7 +1821,7 @@ Every day on which homes that are on the site today were approved, newest first 
 
 Month | Homes added | Countries | Median asking price
 December 2026 | 98 | 2 | €608,783
-November 2026 | 862 | 44 | €125,000
+November 2026 | 860 | 44 | €125,000
 October 2026 | 296 | 17 | €87,100
 September 2026 | 110 | 10 | €59,000
 
@@ -1831,6 +1831,7 @@ The price series, one reading per month of all the homes, is in [prices by count
 
 The last 60 days, newest first. A home whose advert went offline keeps its page with a notice.
 
+- 3 December 2026 2 taken off the site: Renovated stone house with patio and garage in Congosta de Vidriales, Zamora, Renovated 3-bedroom house with sea views and roof terrace in Vasilitsi, Messenia.
 - 19 November 2026 4 no longer for sale (advert offline), 7 taken off the site, 1 back: [4-bedroom house in Flix](https://realhunt.co/deal/es-flix-80k-33800), Single-storey house with a private pool on a 1,000 m² plot near Seville, Log-and-stone mountain house among pines, sold furnished, 3-bedroom semi-detached house with patio in Roquetas de Mar, 2012 house with 4 bedrooms, renovated, near the coast in Shizuoka, Two-apartment 1950s house with geothermal heating and 6 more.
 - 18 November 2026 1 no longer for sale (advert offline): 2-bedroom country house with terrace in Xert.
 - 17 November 2026 12 no longer for sale (advert offline): Sea-view home with a panoramic terrace, 1-bedroom flat with terrace in Moguer, [Fully remodelled Alentejo village house with wooden ceilings in Chança, Alter do Chão](https://realhunt.co/deal/pt-alter-do-chao-115k-285437), [Detached five-bedroom house with garden, garage and central heating in Brunhoso, Mogadouro](https://realhunt.co/deal/pt-brunhoso-125k-258088), Fully remodelled three-storey house 50 metres from the town gates of Castelo de Vide, [Fully renovated three-storey village house in Peso, Covilhã, below Serra da Estrela](https://realhunt.co/deal/pt-covilha-peso-150k-280003) and 6 more.
@@ -1914,10 +1915,10 @@ These pages need no search and no JavaScript: each one lists its homes with pric
 Country | Homes | From | Pages by top price | File
 [France](https://realhunt.co/homes/france) | 307 | €39,000 | [€50,000](https://realhunt.co/homes/france/under-50000) · [€60,000](https://realhunt.co/homes/france/under-60000) · [€80,000](https://realhunt.co/homes/france/under-80000) · [€100,000](https://realhunt.co/homes/france/under-100000) · [€150,000](https://realhunt.co/homes/france/under-150000) | [JSON](https://realhunt.co/data/countries/france.json)
 [Denmark](https://realhunt.co/homes/denmark) | 277 | €26,700 | [€60,000](https://realhunt.co/homes/denmark/under-60000) · [€80,000](https://realhunt.co/homes/denmark/under-80000) · [€100,000](https://realhunt.co/homes/denmark/under-100000) · [€150,000](https://realhunt.co/homes/denmark/under-150000) | [JSON](https://realhunt.co/data/countries/denmark.json)
-[Spain](https://realhunt.co/homes/spain) | 172 | €39,000 | [€60,000](https://realhunt.co/homes/spain/under-60000) · [€80,000](https://realhunt.co/homes/spain/under-80000) · [€100,000](https://realhunt.co/homes/spain/under-100000) · [€150,000](https://realhunt.co/homes/spain/under-150000) · [€200,000](https://realhunt.co/homes/spain/under-200000) | [JSON](https://realhunt.co/data/countries/spain.json)
+[Spain](https://realhunt.co/homes/spain) | 171 | €39,000 | [€60,000](https://realhunt.co/homes/spain/under-60000) · [€80,000](https://realhunt.co/homes/spain/under-80000) · [€100,000](https://realhunt.co/homes/spain/under-100000) · [€150,000](https://realhunt.co/homes/spain/under-150000) · [€200,000](https://realhunt.co/homes/spain/under-200000) | [JSON](https://realhunt.co/data/countries/spain.json)
 [United States](https://realhunt.co/homes/united-states) | 114 | €65,428 | [€80,000](https://realhunt.co/homes/united-states/under-80000) · [€100,000](https://realhunt.co/homes/united-states/under-100000) · [€150,000](https://realhunt.co/homes/united-states/under-150000) · [€200,000](https://realhunt.co/homes/united-states/under-200000) | [JSON](https://realhunt.co/data/countries/united-states.json)
 [Italy](https://realhunt.co/homes/italy) | 108 | €12,000 | [€20,000](https://realhunt.co/homes/italy/under-20000) · [€30,000](https://realhunt.co/homes/italy/under-30000) · [€40,000](https://realhunt.co/homes/italy/under-40000) · [€50,000](https://realhunt.co/homes/italy/under-50000) · [€60,000](https://realhunt.co/homes/italy/under-60000) · [€80,000](https://realhunt.co/homes/italy/under-80000) · [€100,000](https://realhunt.co/homes/italy/under-100000) · [€150,000](https://realhunt.co/homes/italy/under-150000) | [JSON](https://realhunt.co/data/countries/italy.json)
-[Greece](https://realhunt.co/homes/greece) | 69 | €68,000 | [€80,000](https://realhunt.co/homes/greece/under-80000) · [€100,000](https://realhunt.co/homes/greece/under-100000) · [€150,000](https://realhunt.co/homes/greece/under-150000) · [€200,000](https://realhunt.co/homes/greece/under-200000) | [JSON](https://realhunt.co/data/countries/greece.json)
+[Greece](https://realhunt.co/homes/greece) | 68 | €68,000 | [€80,000](https://realhunt.co/homes/greece/under-80000) · [€100,000](https://realhunt.co/homes/greece/under-100000) · [€150,000](https://realhunt.co/homes/greece/under-150000) · [€200,000](https://realhunt.co/homes/greece/under-200000) | [JSON](https://realhunt.co/data/countries/greece.json)
 [Portugal](https://realhunt.co/homes/portugal) | 37 | €48,000 | [€100,000](https://realhunt.co/homes/portugal/under-100000) · [€150,000](https://realhunt.co/homes/portugal/under-150000) · [€200,000](https://realhunt.co/homes/portugal/under-200000) | [JSON](https://realhunt.co/data/countries/portugal.json)
 [Sweden](https://realhunt.co/homes/sweden) | 37 | €22,000 | [€60,000](https://realhunt.co/homes/sweden/under-60000) · [€80,000](https://realhunt.co/homes/sweden/under-80000) · [€100,000](https://realhunt.co/homes/sweden/under-100000) | [JSON](https://realhunt.co/data/countries/sweden.json)
 [Poland](https://realhunt.co/homes/poland) | 35 | €49,707 | [€60,000](https://realhunt.co/homes/poland/under-60000) · [€80,000](https://realhunt.co/homes/poland/under-80000) | [JSON](https://realhunt.co/data/countries/poland.json)
@@ -2016,11 +2017,11 @@ Every home page shows its own indicator with a link to the official flood map of
 
 - The indicator is a first filter, not a flood-risk assessment. Outside the United States it is a rough reading of the terrain: a home marked low can still flood, and a home marked medium may be perfectly safe behind a defence.
 - Countries are not measured with the same ruler: the United States figure uses official flood zones for most homes, the others do not. Compare countries with care.
-- 781 homes have no indicator yet and are not counted. Countries with fewer than 5 homes with the indicator are left out; with fewer than 10 they are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- 779 homes have no indicator yet and are not counted. Countries with fewer than 5 homes with the indicator are left out; with fewer than 10 they are marked as a small sample.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Before buying, check the address on the official flood map of the country and ask the seller and the insurer about past floods.
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -2052,7 +2053,7 @@ RealHunt data
 
 ## Where the homes under €50,000 are: countries and regions (2026)
 
-77 of the 1,366 homes on RealHunt cost €50,000 or less, and 27 cost €30,000 or less. Most are in Italy (32), Japan (16), Germany (7). The region with the most is Calabria, Italy, with 6.
+77 of the 1,364 homes on RealHunt cost €50,000 or less, and 27 cost €30,000 or less. Most are in Italy (32), Japan (16), Germany (7). The region with the most is Calabria, Italy, with 6.
 
 Homes checked by a person and ready to live in, at their asking price on 3 December 2026. Countries and regions with fewer than 3 such homes are not listed.
 
@@ -2092,13 +2093,13 @@ Below €25,000 there are 18 homes. A single town rarely has more than one or tw
 
 ### Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -2162,7 +2163,7 @@ Each destination has its ranking with every project: [Batumi](https://realhunt.c
 - This is one reading on one day. It is not a forecast of prices or of rental income.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -2230,7 +2231,7 @@ Country | Homes added | From | Median price | Best-scored home
 
 Month | Homes added | Countries | Median price
 December 2026 | 98 | 2 | €608,783
-November 2026 | 862 | 44 | €125,000
+November 2026 | 860 | 44 | €125,000
 October 2026 | 296 | 17 | €87,100
 September 2026 | 110 | 10 | €59,000
 
@@ -2238,12 +2239,12 @@ The newest homes one by one are in [new homes](https://realhunt.co/new); every d
 
 ### Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A home counts in the month it went up on RealHunt. A home that has since left the site is not counted, so the months before can only go down when homes leave.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -2275,15 +2276,15 @@ RealHunt data
 
 ## How the price of a cheap home changes with the distance to the airport (2026)
 
-Homes on RealHunt less than 30 km from an airport have a median asking price of €1,400/m² (415 homes); between 30 and 60 km it is €978/m² (503 homes), 30% less, and between 60 and 100 km €975/m² (331 homes). The median price of a whole home goes from €151,254 to €106,500 and €106,500.
+Homes on RealHunt less than 30 km from an airport have a median asking price of €1,400/m² (415 homes); between 30 and 60 km it is €984/m² (501 homes), 30% less, and between 60 and 100 km €975/m² (331 homes). The median price of a whole home goes from €151,254 to €106,500 and €106,500.
 
-1,356 homes with a known distance, 3 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
+1,354 homes with a known distance, 3 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
 
 Updated 3 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/price-by-airport-distance.csv) · [Markdown version](https://realhunt.co/research/price-by-airport-distance.md) · How to cite
 Median asking price per m², by distance to the nearest airportEuros per square metre; homes on RealHunt with a known size and distance, 3 December 2026.
 
 - under 30 km 415 homes €1,400
-- 30 to 60 km 503 homes €978
+- 30 to 60 km 501 homes €984
 - 60 to 100 km 331 homes €975
 - 100 km or more 55 homes €939
 
@@ -2291,7 +2292,7 @@ Median asking price per m², by distance to the nearest airportEuros per square 
 
 Distance to the airport | Homes | Median price | Median €/m² | Homes with size | Median score
 under 30 km | 431 | €151,254 | €1,400 | 415 | 85
-30 to 60 km | 525 | €106,500 | €978 | 503 | 85
+30 to 60 km | 523 | €106,500 | €984 | 501 | 85
 60 to 100 km | 342 | €106,500 | €975 | 331 | 84
 100 km or more | 58 | €123,000 | €939 | 55 | 83
 
@@ -2304,10 +2305,10 @@ Country | Median distance to the airport | Under 60 km | Homes
 [Romania](https://realhunt.co/homes/romania) (small sample) | 23 km | 86% | 7
 [Dominican Republic](https://realhunt.co/homes/dominican-republic) (small sample) | 25 km | 100% | 5
 [Slovenia](https://realhunt.co/homes/slovenia) (small sample) | 26 km | 100% | 5
-[Greece](https://realhunt.co/homes/greece) | 33 km | 91% | 69
+[Greece](https://realhunt.co/homes/greece) | 33 km | 91% | 68
 [Cyprus](https://realhunt.co/homes/cyprus) (small sample) | 36 km | 100% | 5
 [Denmark](https://realhunt.co/homes/denmark) | 36 km | 83% | 277
-[Spain](https://realhunt.co/homes/spain) | 38 km | 76% | 172
+[Spain](https://realhunt.co/homes/spain) | 38 km | 76% | 171
 [Japan](https://realhunt.co/homes/japan) | 44 km | 83% | 29
 [Italy](https://realhunt.co/homes/italy) | 45 km | 69% | 103
 [Bulgaria](https://realhunt.co/homes/bulgaria) | 47 km | 55% | 11
@@ -2327,11 +2328,11 @@ Country | Median distance to the airport | Under 60 km | Homes
 - This is a description of the homes listed, not proof that distance causes the price: country, region, size and condition change at the same time.
 - Distance is measured in a straight line, in kilometres, to the nearest airport with passenger flights; driving time is longer and depends on the roads. Bands include their lower bound.
 - Price per m² uses only homes that state their size and is shown from 5 homes. Bands or countries with fewer than 10 homes are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 1,366 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 1,364 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -2872,7 +2873,7 @@ Non-residents pay Greek tax on Greek rental income at 15% up to €12,000, 25% t
 - [€115,000 · Whitewashed Cretan village house with a roof terrace and spiral stairs](https://realhunt.co/deal/gr-crete-choumeriako-renovated-115k) · Choumeriako, near Neapoli, Crete · score 91 · 93 m² · 2 bed
 - [€150,000 · 2-bedroom house with terrace and views in Sinarades, Corfu](https://realhunt.co/deal/gr-sinarades-wooden-features-terrace-views-house-150k) · Sinarades, Corfu · score 91 · 125 m² · 2 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece)
 
 [How to buy a home in Greece, step by step](https://realhunt.co/guide/greece)
 
@@ -3370,7 +3371,7 @@ Regional tourist licence plus the national single rental registry number (mandat
 - [€119,000 · Fully renovated three-bedroom townhouse with a two-car garage in Colomera](https://realhunt.co/deal/es-colomera-renovated-119k-190020127) · Barrio Alto, Colomera, Granada (about 35 min from Granada) · score 91 · 228 m² · 3 bed
 - [€49,000 · Fully renovated Alpujarra village house with a sea-view terrace in Murtas](https://realhunt.co/deal/es-murtas-49k-185398398) · Murtas, Alpujarra (Granada) · score 91 · 86 m² · 2 bed
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain)
 
 [How to buy a home in Spain, step by step](https://realhunt.co/guide/spain)
 
@@ -3872,7 +3873,7 @@ Sources: [Your Europe (European Union)](https://europa.eu/youreurope/citizens/co
 
 ### Country by country
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - Sweden: [how to buy, step by step](https://realhunt.co/guide/sweden) · [costs, taxes and sources](https://realhunt.co/costs/sweden) · [cost calculator](https://realhunt.co/buying-costs/sweden) · [37 homes](https://realhunt.co/homes/sweden)
 - Netherlands: [how to buy, step by step](https://realhunt.co/guide/netherlands) · [costs, taxes and sources](https://realhunt.co/costs/netherlands) · [cost calculator](https://realhunt.co/buying-costs/netherlands) · [18 homes](https://realhunt.co/homes/netherlands)
 - France: [how to buy, step by step](https://realhunt.co/guide/france) · [costs, taxes and sources](https://realhunt.co/costs/france) · [cost calculator](https://realhunt.co/buying-costs/france) · [307 homes](https://realhunt.co/homes/france)
@@ -4020,7 +4021,7 @@ Source: [Service-Public.gouv.fr](https://www.service-public.gouv.fr/particuliers
 ### Country by country
 
 - United Kingdom: [how to buy, step by step](https://realhunt.co/guide/united-kingdom) · [costs, taxes and sources](https://realhunt.co/costs/united-kingdom) · [cost calculator](https://realhunt.co/buying-costs/united-kingdom) · [8 homes](https://realhunt.co/homes/united-kingdom)
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - France: [how to buy, step by step](https://realhunt.co/guide/france) · [costs, taxes and sources](https://realhunt.co/costs/france) · [cost calculator](https://realhunt.co/buying-costs/france) · [307 homes](https://realhunt.co/homes/france)
 
 ### Sources
@@ -4075,7 +4076,7 @@ In a normal purchase you visit the house, the seller answers for what they told 
 
 ### Country by country
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - Germany: [how to buy, step by step](https://realhunt.co/guide/germany) · [costs, taxes and sources](https://realhunt.co/costs/germany) · [cost calculator](https://realhunt.co/buying-costs/germany) · [18 homes](https://realhunt.co/homes/germany)
 
 ### Sources
@@ -4224,7 +4225,7 @@ Sources: RealHunt country files: [Denmark](https://realhunt.co/costs/denmark), [
 - Sweden: [how to buy, step by step](https://realhunt.co/guide/sweden) · [costs, taxes and sources](https://realhunt.co/costs/sweden) · [cost calculator](https://realhunt.co/buying-costs/sweden) · [37 homes](https://realhunt.co/homes/sweden)
 - Germany: [how to buy, step by step](https://realhunt.co/guide/germany) · [costs, taxes and sources](https://realhunt.co/costs/germany) · [cost calculator](https://realhunt.co/buying-costs/germany) · [18 homes](https://realhunt.co/homes/germany)
 - Italy: [how to buy, step by step](https://realhunt.co/guide/italy) · [costs, taxes and sources](https://realhunt.co/costs/italy) · [cost calculator](https://realhunt.co/buying-costs/italy) · [108 homes](https://realhunt.co/homes/italy)
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 
 ### Sources
 
@@ -4388,9 +4389,9 @@ Sources: RealHunt country files: [Spain](https://realhunt.co/costs/spain), [Ital
 - Italy: [how to buy, step by step](https://realhunt.co/guide/italy) · [costs, taxes and sources](https://realhunt.co/costs/italy) · [cost calculator](https://realhunt.co/buying-costs/italy) · [108 homes](https://realhunt.co/homes/italy)
 - France: [how to buy, step by step](https://realhunt.co/guide/france) · [costs, taxes and sources](https://realhunt.co/costs/france) · [cost calculator](https://realhunt.co/buying-costs/france) · [307 homes](https://realhunt.co/homes/france)
 - Germany: [how to buy, step by step](https://realhunt.co/guide/germany) · [costs, taxes and sources](https://realhunt.co/costs/germany) · [cost calculator](https://realhunt.co/buying-costs/germany) · [18 homes](https://realhunt.co/homes/germany)
-- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [69 homes](https://realhunt.co/homes/greece)
+- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [68 homes](https://realhunt.co/homes/greece)
 - Japan: [how to buy, step by step](https://realhunt.co/guide/japan) · [costs, taxes and sources](https://realhunt.co/costs/japan) · [cost calculator](https://realhunt.co/buying-costs/japan) · [30 homes](https://realhunt.co/homes/japan)
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - Portugal: [how to buy, step by step](https://realhunt.co/guide/portugal) · [costs, taxes and sources](https://realhunt.co/costs/portugal) · [cost calculator](https://realhunt.co/buying-costs/portugal) · [37 homes](https://realhunt.co/homes/portugal)
 
 ### Sources
@@ -4473,14 +4474,14 @@ Sources: [Service-Public.gouv.fr](https://www.service-public.gouv.fr/particulier
 
 ### Country by country
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - Italy: [how to buy, step by step](https://realhunt.co/guide/italy) · [costs, taxes and sources](https://realhunt.co/costs/italy) · [cost calculator](https://realhunt.co/buying-costs/italy) · [108 homes](https://realhunt.co/homes/italy)
 - Portugal: [how to buy, step by step](https://realhunt.co/guide/portugal) · [costs, taxes and sources](https://realhunt.co/costs/portugal) · [cost calculator](https://realhunt.co/buying-costs/portugal) · [37 homes](https://realhunt.co/homes/portugal)
 - Germany: [how to buy, step by step](https://realhunt.co/guide/germany) · [costs, taxes and sources](https://realhunt.co/costs/germany) · [cost calculator](https://realhunt.co/buying-costs/germany) · [18 homes](https://realhunt.co/homes/germany)
 - United Kingdom: [how to buy, step by step](https://realhunt.co/guide/united-kingdom) · [costs, taxes and sources](https://realhunt.co/costs/united-kingdom) · [cost calculator](https://realhunt.co/buying-costs/united-kingdom) · [8 homes](https://realhunt.co/homes/united-kingdom)
 - France: [how to buy, step by step](https://realhunt.co/guide/france) · [costs, taxes and sources](https://realhunt.co/costs/france) · [cost calculator](https://realhunt.co/buying-costs/france) · [307 homes](https://realhunt.co/homes/france)
 - Netherlands: [how to buy, step by step](https://realhunt.co/guide/netherlands) · [costs, taxes and sources](https://realhunt.co/costs/netherlands) · [cost calculator](https://realhunt.co/buying-costs/netherlands) · [18 homes](https://realhunt.co/homes/netherlands)
-- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [69 homes](https://realhunt.co/homes/greece)
+- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [68 homes](https://realhunt.co/homes/greece)
 - Japan: [how to buy, step by step](https://realhunt.co/guide/japan) · [costs, taxes and sources](https://realhunt.co/costs/japan) · [cost calculator](https://realhunt.co/buying-costs/japan) · [30 homes](https://realhunt.co/homes/japan)
 - United States: [how to buy, step by step](https://realhunt.co/guide/united-states) · [costs, taxes and sources](https://realhunt.co/costs/united-states) · [cost calculator](https://realhunt.co/buying-costs/united-states) · [114 homes](https://realhunt.co/homes/united-states)
 
@@ -4574,10 +4575,10 @@ Sources: RealHunt country files: [United States](https://realhunt.co/costs/unite
 
 ### Country by country
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - Italy: [how to buy, step by step](https://realhunt.co/guide/italy) · [costs, taxes and sources](https://realhunt.co/costs/italy) · [cost calculator](https://realhunt.co/buying-costs/italy) · [108 homes](https://realhunt.co/homes/italy)
 - Portugal: [how to buy, step by step](https://realhunt.co/guide/portugal) · [costs, taxes and sources](https://realhunt.co/costs/portugal) · [cost calculator](https://realhunt.co/buying-costs/portugal) · [37 homes](https://realhunt.co/homes/portugal)
-- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [69 homes](https://realhunt.co/homes/greece)
+- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [68 homes](https://realhunt.co/homes/greece)
 - France: [how to buy, step by step](https://realhunt.co/guide/france) · [costs, taxes and sources](https://realhunt.co/costs/france) · [cost calculator](https://realhunt.co/buying-costs/france) · [307 homes](https://realhunt.co/homes/france)
 
 ### Sources
@@ -4616,9 +4617,9 @@ Source: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-resid
 
 We list cheap homes, so the arithmetic is short.
 
-Today RealHunt lists 172 homes in Spain. Their median asking price is €125,000 and the most expensive costs €348,000, which is 50% of the €700,000 exempt minimum. A non-resident whose only asset in Spain is one of these homes is below the threshold of the state rule.
+Today RealHunt lists 171 homes in Spain. Their median asking price is €125,000 and the most expensive costs €348,000, which is 50% of the €700,000 exempt minimum. A non-resident whose only asset in Spain is one of these homes is below the threshold of the state rule.
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain)
 
 ### What this page does not cover
 
@@ -4634,7 +4635,7 @@ Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-resi
 
 ### Country by country
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 
 ### Sources
 
@@ -4699,7 +4700,7 @@ Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-resi
 
 ### Country by country
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - United Kingdom: [how to buy, step by step](https://realhunt.co/guide/united-kingdom) · [costs, taxes and sources](https://realhunt.co/costs/united-kingdom) · [cost calculator](https://realhunt.co/buying-costs/united-kingdom) · [8 homes](https://realhunt.co/homes/united-kingdom)
 - United States: [how to buy, step by step](https://realhunt.co/guide/united-states) · [costs, taxes and sources](https://realhunt.co/costs/united-states) · [cost calculator](https://realhunt.co/buying-costs/united-states) · [114 homes](https://realhunt.co/homes/united-states)
 - Germany: [how to buy, step by step](https://realhunt.co/guide/germany) · [costs, taxes and sources](https://realhunt.co/costs/germany) · [cost calculator](https://realhunt.co/buying-costs/germany) · [18 homes](https://realhunt.co/homes/germany)
@@ -6050,7 +6051,7 @@ This page is laid out for paper: print it from your browser, or save it as a PDF
 
 ### Buying in Greece: the rest of the picture
 
-- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [69 homes](https://realhunt.co/homes/greece)
+- Greece: [how to buy, step by step](https://realhunt.co/guide/greece) · [costs, taxes and sources](https://realhunt.co/costs/greece) · [cost calculator](https://realhunt.co/buying-costs/greece) · [68 homes](https://realhunt.co/homes/greece)
 - [The papers that prove who owns a house and what it owes, country by country](https://realhunt.co/guide/buying/property-papers-by-country)
 - [Buying from a distance: power of attorney, who signs and what still needs you](https://realhunt.co/guide/buying/power-of-attorney-and-buying-remotely)
 - [Renting out your home when you are not there: licence and tax, country by country](https://realhunt.co/guide/buying/renting-out-your-home)
@@ -6066,7 +6067,7 @@ Vasilitsi, Messinia · 116 m² · score 93
 - [€85,000 · Renovated 3-bedroom house with mountain views and roof terrace in Katsidoni, Crete](https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k)
 Katsidoni, Crete · 96 m² · score 93
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece)
 
 ### Glossaries of other countries
 
@@ -6949,7 +6950,7 @@ This page is laid out for paper: print it from your browser, or save it as a PDF
 
 ### Buying in Spain: the rest of the picture
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - [The papers that prove who owns a house and what it owes, country by country](https://realhunt.co/guide/buying/property-papers-by-country)
 - [Who inspects the house before you buy it, country by country](https://realhunt.co/guide/buying/home-inspection-by-country)
 - [Buying from a distance: power of attorney, who signs and what still needs you](https://realhunt.co/guide/buying/power-of-attorney-and-buying-remotely)
@@ -6968,7 +6969,7 @@ Rossell, Baix Maestrat (Castellón) · 120 m² · score 94
 - [€59,000 · 5-bedroom house with terrace in Sorvilán](https://realhunt.co/deal/es-sorvilan-59k-76765)
 Sorvilán, Granada, Spain · 147 m² · score 94
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain)
 
 ### Glossaries of other countries
 
@@ -7210,7 +7211,7 @@ Tax on rental income: Non-residents pay Greek tax on Greek rental income at 15% 
 - [€85,000 · Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi](https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k) · Katsidoni, Lasithi · score 92 · 96 m² · 3 bed
 - [€80,000 · Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k) · Mikropoli, Drama · score 92 · 148 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece)
 
 [Costs, taxes and sources for Greece](https://realhunt.co/costs/greece) · [Buying-cost calculator for Greece](https://realhunt.co/buying-costs/greece) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -7722,7 +7723,7 @@ The interpreter rules above apply at the notary. The papers you sign earlier, su
 ### Country by country
 
 - Germany: [how to buy, step by step](https://realhunt.co/guide/germany) · [costs, taxes and sources](https://realhunt.co/costs/germany) · [cost calculator](https://realhunt.co/buying-costs/germany) · [18 homes](https://realhunt.co/homes/germany)
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - Bulgaria: [how to buy, step by step](https://realhunt.co/guide/bulgaria) · [costs, taxes and sources](https://realhunt.co/costs/bulgaria) · [cost calculator](https://realhunt.co/buying-costs/bulgaria) · [11 homes](https://realhunt.co/homes/bulgaria)
 - Japan: [how to buy, step by step](https://realhunt.co/guide/japan) · [costs, taxes and sources](https://realhunt.co/costs/japan) · [cost calculator](https://realhunt.co/buying-costs/japan) · [30 homes](https://realhunt.co/homes/japan)
 
@@ -7784,7 +7785,7 @@ Sources: [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/no-resi
 
 ### Country by country
 
-- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [172 homes](https://realhunt.co/homes/spain)
+- Spain: [how to buy, step by step](https://realhunt.co/guide/spain) · [costs, taxes and sources](https://realhunt.co/costs/spain) · [cost calculator](https://realhunt.co/buying-costs/spain) · [171 homes](https://realhunt.co/homes/spain)
 - United Kingdom: [how to buy, step by step](https://realhunt.co/guide/united-kingdom) · [costs, taxes and sources](https://realhunt.co/costs/united-kingdom) · [cost calculator](https://realhunt.co/buying-costs/united-kingdom) · [8 homes](https://realhunt.co/homes/united-kingdom)
 - United States: [how to buy, step by step](https://realhunt.co/guide/united-states) · [costs, taxes and sources](https://realhunt.co/costs/united-states) · [cost calculator](https://realhunt.co/buying-costs/united-states) · [114 homes](https://realhunt.co/homes/united-states)
 
@@ -9573,7 +9574,7 @@ Source: https://realhunt.co/countries/bulgaria-vs-greece
 On RealHunt, homes in Bulgaria cost a median €690 per m², 51% less than in Greece (€1,397 per m²). Buying costs start at about 3.2% in Bulgaria and 5.5% in Greece.
 
 | Bulgaria | Greece
-Homes on RealHunt | 11 | 69
+Homes on RealHunt | 11 | 68
 Median price | €66,000 | €130,000
 Median price per m² | €690 | €1,397
 Cheapest home | €45,000 | €68,000
@@ -9599,7 +9600,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€109,000 · Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Messinia · score 93 · 116 m² · 3 bed
 - [€85,000 · Renovated 3-bedroom house with mountain views and roof terrace in Katsidoni, Crete](https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Crete · score 93 · 96 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
 
 
 ---
@@ -9829,12 +9830,12 @@ Source: https://realhunt.co/countries/bulgaria-vs-spain
 
 ## Bulgaria vs Spain: where is a cheap home better value?
 
-On RealHunt, homes in Bulgaria cost a median €690 per m², 44% less than in Spain (€1,231 per m²). Buying costs start at about 3.2% in Bulgaria and 7.5% in Spain.
+On RealHunt, homes in Bulgaria cost a median €690 per m², 44% less than in Spain (€1,232 per m²). Buying costs start at about 3.2% in Bulgaria and 7.5% in Spain.
 
 | Bulgaria | Spain
-Homes on RealHunt | 11 | 172
+Homes on RealHunt | 11 | 171
 Median price | €66,000 | €125,000
-Median price per m² | €690 | €1,231
+Median price per m² | €690 | €1,232
 Cheapest home | €45,000 | €39,000
 Median score | 91 | 84
 Costs on top of the price | 3.2-8.5% | 7.5-14%
@@ -9858,7 +9859,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€55,000 · Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380) · Rossell, Baix Maestrat (Castellón) · score 94 · 120 m² · 5 bed
 - [€59,000 · 5-bedroom house with terrace in Sorvilán](https://realhunt.co/deal/es-sorvilan-59k-76765) · Sorvilán, Granada, Spain · score 94 · 147 m² · 5 bed
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
 
 
 ---
@@ -10202,7 +10203,7 @@ Source: https://realhunt.co/countries/canada-vs-greece
 On RealHunt, homes in Canada cost a median €930 per m², 33% less than in Greece (€1,397 per m²). Buying costs start at about 1.5% in Canada and 5.5% in Greece.
 
 | Canada | Greece
-Homes on RealHunt | 19 | 69
+Homes on RealHunt | 19 | 68
 Median price | €99,323 | €130,000
 Median price per m² | €930 | €1,397
 Cheapest home | €54,029 | €68,000
@@ -10228,7 +10229,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€109,000 · Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Messinia · score 93 · 116 m² · 3 bed
 - [€85,000 · Renovated 3-bedroom house with mountain views and roof terrace in Katsidoni, Crete](https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Crete · score 93 · 96 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
 
 
 ---
@@ -10458,12 +10459,12 @@ Source: https://realhunt.co/countries/canada-vs-spain
 
 ## Canada vs Spain: where is a cheap home better value?
 
-On RealHunt, homes in Canada cost a median €930 per m², 24% less than in Spain (€1,231 per m²). Buying costs start at about 1.5% in Canada and 7.5% in Spain.
+On RealHunt, homes in Canada cost a median €930 per m², 25% less than in Spain (€1,232 per m²). Buying costs start at about 1.5% in Canada and 7.5% in Spain.
 
 | Canada | Spain
-Homes on RealHunt | 19 | 172
+Homes on RealHunt | 19 | 171
 Median price | €99,323 | €125,000
-Median price per m² | €930 | €1,231
+Median price per m² | €930 | €1,232
 Cheapest home | €54,029 | €39,000
 Median score | 87 | 84
 Costs on top of the price | 1.5-4% | 7.5-14%
@@ -10487,7 +10488,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€55,000 · Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380) · Rossell, Baix Maestrat (Castellón) · score 94 · 120 m² · 5 bed
 - [€59,000 · 5-bedroom house with terrace in Sorvilán](https://realhunt.co/deal/es-sorvilan-59k-76765) · Sorvilán, Granada, Spain · score 94 · 147 m² · 5 bed
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
 
 
 ---
@@ -10794,7 +10795,7 @@ Source: https://realhunt.co/countries/cyprus-vs-greece
 On RealHunt, homes in Greece cost a median €1,397 per m², 45% less than in Cyprus (€2,527 per m²). Buying costs start at about 2.5% in Cyprus and 5.5% in Greece.
 
 | Cyprus | Greece
-Homes on RealHunt | 5 | 69
+Homes on RealHunt | 5 | 68
 Median price | €187,000 | €130,000
 Median price per m² | €2,527 | €1,397
 Cheapest home | €130,000 | €68,000
@@ -10820,7 +10821,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€109,000 · Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Messinia · score 93 · 116 m² · 3 bed
 - [€85,000 · Renovated 3-bedroom house with mountain views and roof terrace in Katsidoni, Crete](https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Crete · score 93 · 96 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
 
 
 ---
@@ -11050,12 +11051,12 @@ Source: https://realhunt.co/countries/cyprus-vs-spain
 
 ## Cyprus vs Spain: where is a cheap home better value?
 
-On RealHunt, homes in Spain cost a median €1,231 per m², 51% less than in Cyprus (€2,527 per m²). Buying costs start at about 2.5% in Cyprus and 7.5% in Spain.
+On RealHunt, homes in Spain cost a median €1,232 per m², 51% less than in Cyprus (€2,527 per m²). Buying costs start at about 2.5% in Cyprus and 7.5% in Spain.
 
 | Cyprus | Spain
-Homes on RealHunt | 5 | 172
+Homes on RealHunt | 5 | 171
 Median price | €187,000 | €125,000
-Median price per m² | €2,527 | €1,231
+Median price per m² | €2,527 | €1,232
 Cheapest home | €130,000 | €39,000
 Median score | 84 | 84
 Costs on top of the price | 2.5-3.5% | 7.5-14%
@@ -11079,7 +11080,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€55,000 · Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380) · Rossell, Baix Maestrat (Castellón) · score 94 · 120 m² · 5 bed
 - [€59,000 · 5-bedroom house with terrace in Sorvilán](https://realhunt.co/deal/es-sorvilan-59k-76765) · Sorvilán, Granada, Spain · score 94 · 147 m² · 5 bed
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
 
 
 ---
@@ -11349,7 +11350,7 @@ Source: https://realhunt.co/countries/denmark-vs-greece
 On RealHunt, homes in Denmark cost a median €783 per m², 44% less than in Greece (€1,397 per m²). Buying costs start at about 1.5% in Denmark and 5.5% in Greece.
 
 | Denmark | Greece
-Homes on RealHunt | 277 | 69
+Homes on RealHunt | 277 | 68
 Median price | €106,500 | €130,000
 Median price per m² | €783 | €1,397
 Cheapest home | €26,700 | €68,000
@@ -11375,7 +11376,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€109,000 · Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Messinia · score 93 · 116 m² · 3 bed
 - [€85,000 · Renovated 3-bedroom house with mountain views and roof terrace in Katsidoni, Crete](https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Crete · score 93 · 96 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece) · [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs and sources](https://realhunt.co/costs/greece)
 
 
 ---
@@ -11457,12 +11458,12 @@ Source: https://realhunt.co/countries/italy-vs-spain
 
 ## Italy vs Spain: where is a cheap home better value?
 
-On RealHunt, homes in Italy cost a median €1,138 per m², 8% less than in Spain (€1,231 per m²). Buying costs start at about 4% in Italy and 7.5% in Spain.
+On RealHunt, homes in Italy cost a median €1,138 per m², 8% less than in Spain (€1,232 per m²). Buying costs start at about 4% in Italy and 7.5% in Spain.
 
 | Italy | Spain
-Homes on RealHunt | 108 | 172
+Homes on RealHunt | 108 | 171
 Median price | €97,000 | €125,000
-Median price per m² | €1,138 | €1,231
+Median price per m² | €1,138 | €1,232
 Cheapest home | €12,000 | €39,000
 Median score | 82 | 84
 Costs on top of the price | 4-15% | 7.5-14%
@@ -11486,7 +11487,7 @@ Prices describe the homes on RealHunt, each checked by a person, not every home 
 - [€55,000 · Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380) · Rossell, Baix Maestrat (Castellón) · score 94 · 120 m² · 5 bed
 - [€59,000 · 5-bedroom house with terrace in Sorvilán](https://realhunt.co/deal/es-sorvilan-59k-76765) · Sorvilán, Granada, Spain · score 94 · 147 m² · 5 bed
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain) · [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs and sources](https://realhunt.co/costs/spain)
 
 
 ---
@@ -14695,7 +14696,7 @@ Greece is in the Schengen area: with an American passport you can usually stay u
 - [€85,000 · Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi](https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k) · Katsidoni, Lasithi · score 92 · 96 m² · 3 bed
 - [€80,000 · Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k) · Mikropoli, Drama · score 92 · 148 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece)
 
 ### Questions
 
@@ -14721,7 +14722,7 @@ Greece has a golden visa for non-EU buyers. Since 2024 the minimum is €800,000
 
 #### How much does a home in Greece cost on RealHunt?
 
-The 69 homes in Greece on RealHunt start at €68,000, each checked by a person and scored from 70 to 98.
+The 68 homes in Greece on RealHunt start at €68,000, each checked by a person and scored from 70 to 98.
 
 [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs, taxes and sources](https://realhunt.co/costs/greece)
 
@@ -15458,7 +15459,7 @@ Spain is in the Schengen area: with an American passport you can usually stay up
 - [€63,500 · 2-bedroom country house with terrace in Benizalón](https://realhunt.co/deal/es-benizalon-63k-44767) · Benizalón, Almería, Spain · score 92 · 114 m² · 2 bed
 - [€39,000 · 3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637) · Nacimiento, Almería, Spain · score 92 · 100 m² · 3 bed
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain)
 
 ### Questions
 
@@ -15484,7 +15485,7 @@ Buying a home gives no right to live in Spain: the golden visa for property buye
 
 #### How much does a home in Spain cost on RealHunt?
 
-The 172 homes in Spain on RealHunt start at €39,000, each checked by a person and scored from 70 to 98.
+The 171 homes in Spain on RealHunt start at €39,000, each checked by a person and scored from 70 to 98.
 
 [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs, taxes and sources](https://realhunt.co/costs/spain)
 
@@ -16502,7 +16503,7 @@ Greece is in the Schengen area: with an Australian passport you can usually stay
 - [€85,000 · Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi](https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k) · Katsidoni, Lasithi · score 92 · 96 m² · 3 bed
 - [€80,000 · Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k) · Mikropoli, Drama · score 92 · 148 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece)
 
 ### Questions
 
@@ -16528,7 +16529,7 @@ Greece has a golden visa for non-EU buyers. Since 2024 the minimum is €800,000
 
 #### How much does a home in Greece cost on RealHunt?
 
-The 69 homes in Greece on RealHunt start at €68,000, each checked by a person and scored from 70 to 98.
+The 68 homes in Greece on RealHunt start at €68,000, each checked by a person and scored from 70 to 98.
 
 [How to buy in Greece](https://realhunt.co/guide/greece) · [Costs, taxes and sources](https://realhunt.co/costs/greece)
 
@@ -17257,7 +17258,7 @@ Spain is in the Schengen area: with an Australian passport you can usually stay 
 - [€63,500 · 2-bedroom country house with terrace in Benizalón](https://realhunt.co/deal/es-benizalon-63k-44767) · Benizalón, Almería, Spain · score 92 · 114 m² · 2 bed
 - [€39,000 · 3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637) · Nacimiento, Almería, Spain · score 92 · 100 m² · 3 bed
 
-[All 172 homes in Spain](https://realhunt.co/homes/spain)
+[All 171 homes in Spain](https://realhunt.co/homes/spain)
 
 ### Questions
 
@@ -17283,7 +17284,7 @@ Buying a home gives no right to live in Spain: the golden visa for property buye
 
 #### How much does a home in Spain cost on RealHunt?
 
-The 172 homes in Spain on RealHunt start at €39,000, each checked by a person and scored from 70 to 98.
+The 171 homes in Spain on RealHunt start at €39,000, each checked by a person and scored from 70 to 98.
 
 [How to buy in Spain](https://realhunt.co/guide/spain) · [Costs, taxes and sources](https://realhunt.co/costs/spain)
 
@@ -17492,16 +17493,16 @@ Source: https://realhunt.co/cheap-houses
 
 ## Cheap houses for sale, by what you are looking for
 
-1,366 homes in 30 countries, split into 940 searches: by budget, by the sea, in villages, with a garden or a pool, and by country. Every page lists real homes with photo, price, size and score.
+1,364 homes in 30 countries, split into 938 searches: by budget, by the sea, in villages, with a garden or a pool, and by country. Every page lists real homes with photo, price, size and score.
 
 Homes
-1,366
+1,364
 
 Countries
 30
 
 Searches
-940
+938
 
 ### By budget
 
@@ -17515,7 +17516,7 @@ For the winter [With a fireplace 330](https://realhunt.co/cheap-houses/with-fire
 
 ### In every country
 
-By feature [By the sea 183](https://realhunt.co/cheap-houses/by-the-sea) [Village houses 787](https://realhunt.co/cheap-houses/village-houses) [Near a lake 53](https://realhunt.co/cheap-houses/near-a-lake) [With a garden 634](https://realhunt.co/cheap-houses/with-garden) [With a pool 117](https://realhunt.co/cheap-houses/with-pool) [With a sauna 15](https://realhunt.co/cheap-houses/with-sauna) [Stone houses 142](https://realhunt.co/cheap-houses/stone-houses) [Cabins and cottages 64](https://realhunt.co/cheap-houses/cabins-and-cottages) [With a terrace 695](https://realhunt.co/cheap-houses/with-a-terrace) [Move-in ready 421](https://realhunt.co/cheap-houses/turnkey) [To renovate 4](https://realhunt.co/cheap-houses/to-renovate) [Sea view 77](https://realhunt.co/cheap-houses/with-sea-view) [500 m from the sea 11](https://realhunt.co/cheap-houses/near-the-beach) [With land 127](https://realhunt.co/cheap-houses/with-land) [With a fireplace 330](https://realhunt.co/cheap-houses/with-fireplace) [With a garage 483](https://realhunt.co/cheap-houses/with-garage) [On an island 97](https://realhunt.co/cheap-houses/on-an-island) [In the mountains 63](https://realhunt.co/cheap-houses/in-the-mountains) [Olive trees or vines 54](https://realhunt.co/cheap-houses/with-olive-trees-or-vines) [Near an airport 438](https://realhunt.co/cheap-houses/near-an-airport) [Under €500/m² 97](https://realhunt.co/cheap-houses/under-500-per-sqm) [Over 100 m² under €50,000 12](https://realhunt.co/cheap-houses/over-100-sqm-under-50000) [Score 90+ 225](https://realhunt.co/cheap-houses/score-90-plus) [Hand-picked 34](https://realhunt.co/cheap-houses/editors-picks) [New this month 934](https://realhunt.co/cheap-houses/new-this-month) [New this week 754](https://realhunt.co/cheap-houses/new-this-week) [Price cuts 4](https://realhunt.co/cheap-houses/price-drops) [Single-storey 77](https://realhunt.co/cheap-houses/single-storey) [Period features 128](https://realhunt.co/cheap-houses/with-period-features) [Good weather 58](https://realhunt.co/cheap-houses/good-weather) [Quiet location 266](https://realhunt.co/cheap-houses/quiet-location) [Low community fee 22](https://realhunt.co/cheap-houses/low-community-fee) [Unusual buildings 11](https://realhunt.co/cheap-houses/unusual-buildings) [Business premises 5](https://realhunt.co/cheap-houses/with-business-premises) [Fibre internet 21](https://realhunt.co/cheap-houses/with-fibre-internet) [Over 80 m² 984](https://realhunt.co/cheap-houses/over-80-sqm) [Over 120 m² 547](https://realhunt.co/cheap-houses/over-120-sqm)
+By feature [By the sea 183](https://realhunt.co/cheap-houses/by-the-sea) [Village houses 785](https://realhunt.co/cheap-houses/village-houses) [Near a lake 53](https://realhunt.co/cheap-houses/near-a-lake) [With a garden 634](https://realhunt.co/cheap-houses/with-garden) [With a pool 117](https://realhunt.co/cheap-houses/with-pool) [With a sauna 15](https://realhunt.co/cheap-houses/with-sauna) [Stone houses 141](https://realhunt.co/cheap-houses/stone-houses) [Cabins and cottages 64](https://realhunt.co/cheap-houses/cabins-and-cottages) [With a terrace 693](https://realhunt.co/cheap-houses/with-a-terrace) [Move-in ready 419](https://realhunt.co/cheap-houses/turnkey) [To renovate 4](https://realhunt.co/cheap-houses/to-renovate) [Sea view 76](https://realhunt.co/cheap-houses/with-sea-view) [500 m from the sea 11](https://realhunt.co/cheap-houses/near-the-beach) [With land 127](https://realhunt.co/cheap-houses/with-land) [With a fireplace 330](https://realhunt.co/cheap-houses/with-fireplace) [With a garage 482](https://realhunt.co/cheap-houses/with-garage) [On an island 97](https://realhunt.co/cheap-houses/on-an-island) [In the mountains 63](https://realhunt.co/cheap-houses/in-the-mountains) [Olive trees or vines 54](https://realhunt.co/cheap-houses/with-olive-trees-or-vines) [Near an airport 438](https://realhunt.co/cheap-houses/near-an-airport) [Under €500/m² 97](https://realhunt.co/cheap-houses/under-500-per-sqm) [Over 100 m² under €50,000 12](https://realhunt.co/cheap-houses/over-100-sqm-under-50000) [Score 90+ 224](https://realhunt.co/cheap-houses/score-90-plus) [Hand-picked 34](https://realhunt.co/cheap-houses/editors-picks) [New this month 932](https://realhunt.co/cheap-houses/new-this-month) [New this week 752](https://realhunt.co/cheap-houses/new-this-week) [Price cuts 4](https://realhunt.co/cheap-houses/price-drops) [Single-storey 77](https://realhunt.co/cheap-houses/single-storey) [Period features 128](https://realhunt.co/cheap-houses/with-period-features) [Good weather 58](https://realhunt.co/cheap-houses/good-weather) [Quiet location 266](https://realhunt.co/cheap-houses/quiet-location) [Low community fee 22](https://realhunt.co/cheap-houses/low-community-fee) [Unusual buildings 11](https://realhunt.co/cheap-houses/unusual-buildings) [Business premises 5](https://realhunt.co/cheap-houses/with-business-premises) [Fibre internet 21](https://realhunt.co/cheap-houses/with-fibre-internet) [Over 80 m² 982](https://realhunt.co/cheap-houses/over-80-sqm) [Over 120 m² 546](https://realhunt.co/cheap-houses/over-120-sqm)
 
 By feature and budget [Sea view under €100,000 34](https://realhunt.co/cheap-houses/with-sea-view-under-100000) [With a pool under €100,000 25](https://realhunt.co/cheap-houses/with-pool-under-100000) [Sea view under €50,000 10](https://realhunt.co/cheap-houses/with-sea-view-under-50000)
 
@@ -17527,15 +17528,15 @@ Near a city [Near Valencia 13](https://realhunt.co/cheap-houses/near-valencia) [
 
 #### [France](https://realhunt.co/homes/france) 301 homes[All 301 homes in France](https://realhunt.co/homes/france)
 
-[Under €50,000 5](https://realhunt.co/homes/france/under-50000) [Under €60,000 25](https://realhunt.co/homes/france/under-60000) [Under €80,000 44](https://realhunt.co/homes/france/under-80000) [Under €100,000 91](https://realhunt.co/homes/france/under-100000) [Under €150,000 268](https://realhunt.co/homes/france/under-150000) [Under £100,000 135](https://realhunt.co/cheap-houses/under-100000-pounds-in-france) [Under $100,000 59](https://realhunt.co/cheap-houses/under-100000-dollars-in-france) [Village houses 235](https://realhunt.co/homes/france/village-houses) [In town 43](https://realhunt.co/homes/france/in-town) [Limousin 26](https://realhunt.co/homes/france/limousin) [Apartments 11](https://realhunt.co/homes/france/apartments) [1 bedroom 13](https://realhunt.co/homes/france/1-bedroom) [2 bedrooms 78](https://realhunt.co/homes/france/2-bedroom) [3 bedrooms 116](https://realhunt.co/homes/france/3-bedroom) [4+ bedrooms 92](https://realhunt.co/homes/france/4-bedroom) [1 bedroom under €80,000 9](https://realhunt.co/homes/france/1-bedroom/under-80000) [2 bedrooms under €80,000 15](https://realhunt.co/homes/france/2-bedroom/under-80000) [3 bedrooms under €80,000 13](https://realhunt.co/homes/france/3-bedroom/under-80000) [4+ bedrooms under €80,000 5](https://realhunt.co/homes/france/4-bedroom/under-80000) [1 bedroom under €100,000 11](https://realhunt.co/homes/france/1-bedroom/under-100000) [2 bedrooms under €100,000 37](https://realhunt.co/homes/france/2-bedroom/under-100000) [3 bedrooms under €100,000 29](https://realhunt.co/homes/france/3-bedroom/under-100000) [4+ bedrooms under €100,000 12](https://realhunt.co/homes/france/4-bedroom/under-100000) [4+ bedrooms under €150,000 77](https://realhunt.co/homes/france/4-bedroom/under-150000) [Near a lake 3](https://realhunt.co/cheap-houses/near-a-lake-in-france) [With a garden 199](https://realhunt.co/cheap-houses/with-garden-in-france) [With a pool 8](https://realhunt.co/cheap-houses/with-pool-in-france) [Stone houses 65](https://realhunt.co/cheap-houses/stone-houses-in-france) [Cabins and cottages 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [With a terrace 139](https://realhunt.co/cheap-houses/with-a-terrace-in-france) [Move-in ready 73](https://realhunt.co/cheap-houses/turnkey-in-france) [With land 36](https://realhunt.co/cheap-houses/with-land-in-france) [With a fireplace 127](https://realhunt.co/cheap-houses/with-fireplace-in-france) [With a garage 147](https://realhunt.co/cheap-houses/with-garage-in-france) [In the mountains 6](https://realhunt.co/cheap-houses/in-the-mountains-in-france) [Olive trees or vines 10](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-france) [Near an airport 36](https://realhunt.co/cheap-houses/near-an-airport-in-france) [Under €500/m² 6](https://realhunt.co/cheap-houses/under-500-per-sqm-in-france) [Over 100 m² under €50,000 3](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-france) [Score 90+ 7](https://realhunt.co/cheap-houses/score-90-plus-in-france) [Hand-picked 8](https://realhunt.co/cheap-houses/editors-picks-in-france) [New this week 265](https://realhunt.co/cheap-houses/new-this-week-in-france) [Single-storey 12](https://realhunt.co/cheap-houses/single-storey-in-france) [Period features 37](https://realhunt.co/cheap-houses/with-period-features-in-france) [Quiet location 16](https://realhunt.co/cheap-houses/quiet-location-in-france) [Unusual buildings 3](https://realhunt.co/cheap-houses/unusual-buildings-in-france) [Business premises 3](https://realhunt.co/cheap-houses/with-business-premises-in-france) [Fibre internet 7](https://realhunt.co/cheap-houses/with-fibre-internet-in-france) [Over 80 m² 261](https://realhunt.co/cheap-houses/over-80-sqm-in-france) [Over 120 m² 121](https://realhunt.co/cheap-houses/over-120-sqm-in-france) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-france) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-france) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-france) [Village houses under €50,000 4](https://realhunt.co/cheap-houses/village-houses-under-50000-in-france) [Houses under €100,000 80](https://realhunt.co/cheap-houses/houses-under-100000-in-france) [With a garden under €100,000 47](https://realhunt.co/cheap-houses/with-garden-under-100000-in-france) [Move-in ready under €100,000 28](https://realhunt.co/cheap-houses/turnkey-under-100000-in-france) [Stone houses under €100,000 15](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-france)
+[Under €50,000 5](https://realhunt.co/homes/france/under-50000) [Under €60,000 25](https://realhunt.co/homes/france/under-60000) [Under €80,000 44](https://realhunt.co/homes/france/under-80000) [Under €100,000 91](https://realhunt.co/homes/france/under-100000) [Under €150,000 268](https://realhunt.co/homes/france/under-150000) [Under £100,000 137](https://realhunt.co/cheap-houses/under-100000-pounds-in-france) [Under $100,000 59](https://realhunt.co/cheap-houses/under-100000-dollars-in-france) [Village houses 235](https://realhunt.co/homes/france/village-houses) [In town 43](https://realhunt.co/homes/france/in-town) [Limousin 26](https://realhunt.co/homes/france/limousin) [Apartments 11](https://realhunt.co/homes/france/apartments) [1 bedroom 13](https://realhunt.co/homes/france/1-bedroom) [2 bedrooms 78](https://realhunt.co/homes/france/2-bedroom) [3 bedrooms 116](https://realhunt.co/homes/france/3-bedroom) [4+ bedrooms 92](https://realhunt.co/homes/france/4-bedroom) [1 bedroom under €80,000 9](https://realhunt.co/homes/france/1-bedroom/under-80000) [2 bedrooms under €80,000 15](https://realhunt.co/homes/france/2-bedroom/under-80000) [3 bedrooms under €80,000 13](https://realhunt.co/homes/france/3-bedroom/under-80000) [4+ bedrooms under €80,000 5](https://realhunt.co/homes/france/4-bedroom/under-80000) [1 bedroom under €100,000 11](https://realhunt.co/homes/france/1-bedroom/under-100000) [2 bedrooms under €100,000 37](https://realhunt.co/homes/france/2-bedroom/under-100000) [3 bedrooms under €100,000 29](https://realhunt.co/homes/france/3-bedroom/under-100000) [4+ bedrooms under €100,000 12](https://realhunt.co/homes/france/4-bedroom/under-100000) [4+ bedrooms under €150,000 77](https://realhunt.co/homes/france/4-bedroom/under-150000) [Near a lake 3](https://realhunt.co/cheap-houses/near-a-lake-in-france) [With a garden 199](https://realhunt.co/cheap-houses/with-garden-in-france) [With a pool 8](https://realhunt.co/cheap-houses/with-pool-in-france) [Stone houses 65](https://realhunt.co/cheap-houses/stone-houses-in-france) [Cabins and cottages 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [With a terrace 139](https://realhunt.co/cheap-houses/with-a-terrace-in-france) [Move-in ready 73](https://realhunt.co/cheap-houses/turnkey-in-france) [With land 36](https://realhunt.co/cheap-houses/with-land-in-france) [With a fireplace 127](https://realhunt.co/cheap-houses/with-fireplace-in-france) [With a garage 147](https://realhunt.co/cheap-houses/with-garage-in-france) [In the mountains 6](https://realhunt.co/cheap-houses/in-the-mountains-in-france) [Olive trees or vines 10](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-france) [Near an airport 36](https://realhunt.co/cheap-houses/near-an-airport-in-france) [Under €500/m² 6](https://realhunt.co/cheap-houses/under-500-per-sqm-in-france) [Over 100 m² under €50,000 3](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-france) [Score 90+ 7](https://realhunt.co/cheap-houses/score-90-plus-in-france) [Hand-picked 8](https://realhunt.co/cheap-houses/editors-picks-in-france) [New this week 265](https://realhunt.co/cheap-houses/new-this-week-in-france) [Single-storey 12](https://realhunt.co/cheap-houses/single-storey-in-france) [Period features 37](https://realhunt.co/cheap-houses/with-period-features-in-france) [Quiet location 16](https://realhunt.co/cheap-houses/quiet-location-in-france) [Unusual buildings 3](https://realhunt.co/cheap-houses/unusual-buildings-in-france) [Business premises 3](https://realhunt.co/cheap-houses/with-business-premises-in-france) [Fibre internet 7](https://realhunt.co/cheap-houses/with-fibre-internet-in-france) [Over 80 m² 261](https://realhunt.co/cheap-houses/over-80-sqm-in-france) [Over 120 m² 121](https://realhunt.co/cheap-houses/over-120-sqm-in-france) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-france) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-france) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-france) [Village houses under €50,000 4](https://realhunt.co/cheap-houses/village-houses-under-50000-in-france) [Houses under €100,000 80](https://realhunt.co/cheap-houses/houses-under-100000-in-france) [With a garden under €100,000 47](https://realhunt.co/cheap-houses/with-garden-under-100000-in-france) [Move-in ready under €100,000 28](https://realhunt.co/cheap-houses/turnkey-under-100000-in-france) [Stone houses under €100,000 15](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-france)
 
 #### [Denmark](https://realhunt.co/homes/denmark) 277 homes[All 277 homes in Denmark](https://realhunt.co/homes/denmark)
 
-[Under €60,000 10](https://realhunt.co/homes/denmark/under-60000) [Under €80,000 34](https://realhunt.co/homes/denmark/under-80000) [Under €100,000 115](https://realhunt.co/homes/denmark/under-100000) [Under €150,000 226](https://realhunt.co/homes/denmark/under-150000) [Under £100,000 174](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark) [Under $100,000 63](https://realhunt.co/cheap-houses/under-100000-dollars-in-denmark) [By the sea 16](https://realhunt.co/homes/denmark/by-the-sea) [Village houses 185](https://realhunt.co/homes/denmark/village-houses) [In town 56](https://realhunt.co/homes/denmark/in-town) [Jutland 188](https://realhunt.co/homes/denmark/jutland) [Lolland and Falster 4](https://realhunt.co/homes/denmark/lolland-falster) [1 bedroom 15](https://realhunt.co/homes/denmark/1-bedroom) [2 bedrooms 42](https://realhunt.co/homes/denmark/2-bedroom) [3 bedrooms 93](https://realhunt.co/homes/denmark/3-bedroom) [4+ bedrooms 124](https://realhunt.co/homes/denmark/4-bedroom) [2 bedrooms under €80,000 7](https://realhunt.co/homes/denmark/2-bedroom/under-80000) [3 bedrooms under €80,000 9](https://realhunt.co/homes/denmark/3-bedroom/under-80000) [4+ bedrooms under €80,000 17](https://realhunt.co/homes/denmark/4-bedroom/under-80000) [1 bedroom under €100,000 3](https://realhunt.co/homes/denmark/1-bedroom/under-100000) [2 bedrooms under €100,000 19](https://realhunt.co/homes/denmark/2-bedroom/under-100000) [3 bedrooms under €100,000 46](https://realhunt.co/homes/denmark/3-bedroom/under-100000) [4+ bedrooms under €100,000 45](https://realhunt.co/homes/denmark/4-bedroom/under-100000) [2 bedrooms under €150,000 25](https://realhunt.co/homes/denmark/2-bedroom/under-150000) [3 bedrooms under €150,000 80](https://realhunt.co/homes/denmark/3-bedroom/under-150000) [With a garden 140](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 107](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 95](https://realhunt.co/cheap-houses/turnkey-in-denmark) [With land 42](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 11](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 97](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 24](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 112](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 29](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 94](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this month 232](https://realhunt.co/cheap-houses/new-this-month-in-denmark) [Single-storey 24](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 30](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 31](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Fibre internet 4](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 186](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-denmark) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-denmark) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-denmark) [With a garden under €100,000 60](https://realhunt.co/cheap-houses/with-garden-under-100000-in-denmark) [Move-in ready under €100,000 49](https://realhunt.co/cheap-houses/turnkey-under-100000-in-denmark)
+[Under €60,000 10](https://realhunt.co/homes/denmark/under-60000) [Under €80,000 34](https://realhunt.co/homes/denmark/under-80000) [Under €100,000 115](https://realhunt.co/homes/denmark/under-100000) [Under €150,000 226](https://realhunt.co/homes/denmark/under-150000) [Under £100,000 192](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark) [Under $100,000 64](https://realhunt.co/cheap-houses/under-100000-dollars-in-denmark) [By the sea 16](https://realhunt.co/homes/denmark/by-the-sea) [Village houses 185](https://realhunt.co/homes/denmark/village-houses) [In town 56](https://realhunt.co/homes/denmark/in-town) [Jutland 188](https://realhunt.co/homes/denmark/jutland) [Lolland and Falster 4](https://realhunt.co/homes/denmark/lolland-falster) [1 bedroom 15](https://realhunt.co/homes/denmark/1-bedroom) [2 bedrooms 42](https://realhunt.co/homes/denmark/2-bedroom) [3 bedrooms 93](https://realhunt.co/homes/denmark/3-bedroom) [4+ bedrooms 124](https://realhunt.co/homes/denmark/4-bedroom) [2 bedrooms under €80,000 7](https://realhunt.co/homes/denmark/2-bedroom/under-80000) [3 bedrooms under €80,000 9](https://realhunt.co/homes/denmark/3-bedroom/under-80000) [4+ bedrooms under €80,000 17](https://realhunt.co/homes/denmark/4-bedroom/under-80000) [1 bedroom under €100,000 3](https://realhunt.co/homes/denmark/1-bedroom/under-100000) [2 bedrooms under €100,000 19](https://realhunt.co/homes/denmark/2-bedroom/under-100000) [3 bedrooms under €100,000 46](https://realhunt.co/homes/denmark/3-bedroom/under-100000) [4+ bedrooms under €100,000 45](https://realhunt.co/homes/denmark/4-bedroom/under-100000) [2 bedrooms under €150,000 25](https://realhunt.co/homes/denmark/2-bedroom/under-150000) [3 bedrooms under €150,000 80](https://realhunt.co/homes/denmark/3-bedroom/under-150000) [With a garden 140](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 107](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 95](https://realhunt.co/cheap-houses/turnkey-in-denmark) [With land 42](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 11](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 97](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 24](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 112](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 29](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 94](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this month 232](https://realhunt.co/cheap-houses/new-this-month-in-denmark) [Single-storey 24](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 30](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 31](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Fibre internet 4](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 186](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-denmark) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-denmark) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-denmark) [With a garden under €100,000 60](https://realhunt.co/cheap-houses/with-garden-under-100000-in-denmark) [Move-in ready under €100,000 49](https://realhunt.co/cheap-houses/turnkey-under-100000-in-denmark)
 
-#### [Spain](https://realhunt.co/homes/spain) 169 homes[All 169 homes in Spain](https://realhunt.co/homes/spain)
+#### [Spain](https://realhunt.co/homes/spain) 168 homes[All 168 homes in Spain](https://realhunt.co/homes/spain)
 
-[Under €60,000 11](https://realhunt.co/homes/spain/under-60000) [Under €80,000 35](https://realhunt.co/homes/spain/under-80000) [Under €100,000 77](https://realhunt.co/homes/spain/under-100000) [Under €150,000 113](https://realhunt.co/homes/spain/under-150000) [Under €200,000 158](https://realhunt.co/homes/spain/under-200000) [Under £50,000 7](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain) [By the sea 41](https://realhunt.co/homes/spain/by-the-sea) [Village houses 106](https://realhunt.co/homes/spain/village-houses) [In town 15](https://realhunt.co/homes/spain/in-town) [Costa Blanca 12](https://realhunt.co/homes/spain/costa-blanca) [Costa Cálida 5](https://realhunt.co/homes/spain/costa-calida) [Canary Islands 17](https://realhunt.co/homes/spain/canary-islands) [Green Spain 10](https://realhunt.co/homes/spain/green-spain) [Andalusia 51](https://realhunt.co/homes/spain/andalusia) [Valencian Community 48](https://realhunt.co/homes/spain/valencian-community) [Catalonia 6](https://realhunt.co/homes/spain/catalonia) [Galicia 4](https://realhunt.co/homes/spain/galicia) [Castile and León 5](https://realhunt.co/homes/spain/castile-and-leon) [Apartments 53](https://realhunt.co/homes/spain/apartments) [Houses 112](https://realhunt.co/homes/spain/houses) [1 bedroom 30](https://realhunt.co/homes/spain/1-bedroom) [2 bedrooms 56](https://realhunt.co/homes/spain/2-bedroom) [3 bedrooms 46](https://realhunt.co/homes/spain/3-bedroom) [4+ bedrooms 33](https://realhunt.co/homes/spain/4-bedroom) [1 bedroom under €80,000 6](https://realhunt.co/homes/spain/1-bedroom/under-80000) [2 bedrooms under €80,000 14](https://realhunt.co/homes/spain/2-bedroom/under-80000) [3 bedrooms under €80,000 6](https://realhunt.co/homes/spain/3-bedroom/under-80000) [4+ bedrooms under €80,000 8](https://realhunt.co/homes/spain/4-bedroom/under-80000) [1 bedroom under €100,000 18](https://realhunt.co/homes/spain/1-bedroom/under-100000) [2 bedrooms under €100,000 29](https://realhunt.co/homes/spain/2-bedroom/under-100000) [3 bedrooms under €100,000 14](https://realhunt.co/homes/spain/3-bedroom/under-100000) [4+ bedrooms under €100,000 13](https://realhunt.co/homes/spain/4-bedroom/under-100000) [1 bedroom under €150,000 21](https://realhunt.co/homes/spain/1-bedroom/under-150000) [2 bedrooms under €150,000 36](https://realhunt.co/homes/spain/2-bedroom/under-150000) [3 bedrooms under €150,000 30](https://realhunt.co/homes/spain/3-bedroom/under-150000) [4+ bedrooms under €150,000 23](https://realhunt.co/homes/spain/4-bedroom/under-150000) [With a garden 47](https://realhunt.co/cheap-houses/with-garden-in-spain) [With a pool 44](https://realhunt.co/cheap-houses/with-pool-in-spain) [Stone houses 7](https://realhunt.co/cheap-houses/stone-houses-in-spain) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain) [With a terrace 130](https://realhunt.co/cheap-houses/with-a-terrace-in-spain) [Move-in ready 102](https://realhunt.co/cheap-houses/turnkey-in-spain) [Sea view 15](https://realhunt.co/cheap-houses/with-sea-view-in-spain) [500 m from the sea 4](https://realhunt.co/cheap-houses/near-the-beach-in-spain) [With land 5](https://realhunt.co/cheap-houses/with-land-in-spain) [With a fireplace 48](https://realhunt.co/cheap-houses/with-fireplace-in-spain) [With a garage 48](https://realhunt.co/cheap-houses/with-garage-in-spain) [In the mountains 26](https://realhunt.co/cheap-houses/in-the-mountains-in-spain) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-spain) [Near an airport 46](https://realhunt.co/cheap-houses/near-an-airport-in-spain) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-spain) [Score 90+ 18](https://realhunt.co/cheap-houses/score-90-plus-in-spain) [Hand-picked 13](https://realhunt.co/cheap-houses/editors-picks-in-spain) [New this month 66](https://realhunt.co/cheap-houses/new-this-month-in-spain) [New this week 48](https://realhunt.co/cheap-houses/new-this-week-in-spain) [Single-storey 10](https://realhunt.co/cheap-houses/single-storey-in-spain) [Period features 10](https://realhunt.co/cheap-houses/with-period-features-in-spain) [Good weather 45](https://realhunt.co/cheap-houses/good-weather-in-spain) [Quiet location 77](https://realhunt.co/cheap-houses/quiet-location-in-spain) [Cave houses 6](https://realhunt.co/cheap-houses/cave-houses-in-spain) [Fibre internet 3](https://realhunt.co/cheap-houses/with-fibre-internet-in-spain) [Over 80 m² 105](https://realhunt.co/cheap-houses/over-80-sqm-in-spain) [Over 120 m² 55](https://realhunt.co/cheap-houses/over-120-sqm-in-spain) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-spain) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-spain) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-spain) [Move-in ready under €100,000 64](https://realhunt.co/cheap-houses/turnkey-under-100000-in-spain) [Houses under €100,000 48](https://realhunt.co/cheap-houses/houses-under-100000-in-spain) [Apartments under €100,000 25](https://realhunt.co/cheap-houses/apartments-under-100000-in-spain) [By the sea under €100,000 16](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-spain) [With a garden under €100,000 8](https://realhunt.co/cheap-houses/with-garden-under-100000-in-spain) [With a pool under €100,000 7](https://realhunt.co/cheap-houses/with-pool-under-100000-in-spain) [Sea view under €100,000 6](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-spain) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-spain) [Sea view under €200,000 12](https://realhunt.co/cheap-houses/with-sea-view-under-200000-in-spain)
+[Under €60,000 11](https://realhunt.co/homes/spain/under-60000) [Under €80,000 35](https://realhunt.co/homes/spain/under-80000) [Under €100,000 77](https://realhunt.co/homes/spain/under-100000) [Under €150,000 112](https://realhunt.co/homes/spain/under-150000) [Under €200,000 157](https://realhunt.co/homes/spain/under-200000) [Under £50,000 8](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain) [By the sea 41](https://realhunt.co/homes/spain/by-the-sea) [Village houses 105](https://realhunt.co/homes/spain/village-houses) [In town 15](https://realhunt.co/homes/spain/in-town) [Costa Blanca 12](https://realhunt.co/homes/spain/costa-blanca) [Costa Cálida 5](https://realhunt.co/homes/spain/costa-calida) [Canary Islands 17](https://realhunt.co/homes/spain/canary-islands) [Green Spain 10](https://realhunt.co/homes/spain/green-spain) [Andalusia 51](https://realhunt.co/homes/spain/andalusia) [Valencian Community 48](https://realhunt.co/homes/spain/valencian-community) [Catalonia 6](https://realhunt.co/homes/spain/catalonia) [Galicia 4](https://realhunt.co/homes/spain/galicia) [Castile and León 4](https://realhunt.co/homes/spain/castile-and-leon) [Apartments 53](https://realhunt.co/homes/spain/apartments) [Houses 111](https://realhunt.co/homes/spain/houses) [1 bedroom 30](https://realhunt.co/homes/spain/1-bedroom) [2 bedrooms 56](https://realhunt.co/homes/spain/2-bedroom) [3 bedrooms 45](https://realhunt.co/homes/spain/3-bedroom) [4+ bedrooms 33](https://realhunt.co/homes/spain/4-bedroom) [1 bedroom under €80,000 6](https://realhunt.co/homes/spain/1-bedroom/under-80000) [2 bedrooms under €80,000 14](https://realhunt.co/homes/spain/2-bedroom/under-80000) [3 bedrooms under €80,000 6](https://realhunt.co/homes/spain/3-bedroom/under-80000) [4+ bedrooms under €80,000 8](https://realhunt.co/homes/spain/4-bedroom/under-80000) [1 bedroom under €100,000 18](https://realhunt.co/homes/spain/1-bedroom/under-100000) [2 bedrooms under €100,000 29](https://realhunt.co/homes/spain/2-bedroom/under-100000) [3 bedrooms under €100,000 14](https://realhunt.co/homes/spain/3-bedroom/under-100000) [4+ bedrooms under €100,000 13](https://realhunt.co/homes/spain/4-bedroom/under-100000) [1 bedroom under €150,000 21](https://realhunt.co/homes/spain/1-bedroom/under-150000) [2 bedrooms under €150,000 36](https://realhunt.co/homes/spain/2-bedroom/under-150000) [3 bedrooms under €150,000 29](https://realhunt.co/homes/spain/3-bedroom/under-150000) [4+ bedrooms under €150,000 23](https://realhunt.co/homes/spain/4-bedroom/under-150000) [With a garden 47](https://realhunt.co/cheap-houses/with-garden-in-spain) [With a pool 44](https://realhunt.co/cheap-houses/with-pool-in-spain) [Stone houses 6](https://realhunt.co/cheap-houses/stone-houses-in-spain) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain) [With a terrace 129](https://realhunt.co/cheap-houses/with-a-terrace-in-spain) [Move-in ready 101](https://realhunt.co/cheap-houses/turnkey-in-spain) [Sea view 15](https://realhunt.co/cheap-houses/with-sea-view-in-spain) [500 m from the sea 4](https://realhunt.co/cheap-houses/near-the-beach-in-spain) [With land 5](https://realhunt.co/cheap-houses/with-land-in-spain) [With a fireplace 48](https://realhunt.co/cheap-houses/with-fireplace-in-spain) [With a garage 47](https://realhunt.co/cheap-houses/with-garage-in-spain) [In the mountains 26](https://realhunt.co/cheap-houses/in-the-mountains-in-spain) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-spain) [Near an airport 46](https://realhunt.co/cheap-houses/near-an-airport-in-spain) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-spain) [Score 90+ 18](https://realhunt.co/cheap-houses/score-90-plus-in-spain) [Hand-picked 13](https://realhunt.co/cheap-houses/editors-picks-in-spain) [New this month 65](https://realhunt.co/cheap-houses/new-this-month-in-spain) [New this week 47](https://realhunt.co/cheap-houses/new-this-week-in-spain) [Single-storey 10](https://realhunt.co/cheap-houses/single-storey-in-spain) [Period features 10](https://realhunt.co/cheap-houses/with-period-features-in-spain) [Good weather 45](https://realhunt.co/cheap-houses/good-weather-in-spain) [Quiet location 77](https://realhunt.co/cheap-houses/quiet-location-in-spain) [Cave houses 6](https://realhunt.co/cheap-houses/cave-houses-in-spain) [Fibre internet 3](https://realhunt.co/cheap-houses/with-fibre-internet-in-spain) [Over 80 m² 104](https://realhunt.co/cheap-houses/over-80-sqm-in-spain) [Over 120 m² 54](https://realhunt.co/cheap-houses/over-120-sqm-in-spain) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-spain) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-spain) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-spain) [Move-in ready under €100,000 64](https://realhunt.co/cheap-houses/turnkey-under-100000-in-spain) [Houses under €100,000 48](https://realhunt.co/cheap-houses/houses-under-100000-in-spain) [Apartments under €100,000 25](https://realhunt.co/cheap-houses/apartments-under-100000-in-spain) [By the sea under €100,000 16](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-spain) [With a garden under €100,000 8](https://realhunt.co/cheap-houses/with-garden-under-100000-in-spain) [With a pool under €100,000 7](https://realhunt.co/cheap-houses/with-pool-under-100000-in-spain) [Sea view under €100,000 6](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-spain) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-spain) [Sea view under €200,000 12](https://realhunt.co/cheap-houses/with-sea-view-under-200000-in-spain)
 
 #### [United States](https://realhunt.co/homes/united-states) 114 homes[All 114 homes in United States](https://realhunt.co/homes/united-states)
 
@@ -17543,11 +17544,11 @@ Near a city [Near Valencia 13](https://realhunt.co/cheap-houses/near-valencia) [
 
 #### [Italy](https://realhunt.co/homes/italy) 108 homes[All 108 homes in Italy](https://realhunt.co/homes/italy)
 
-[Under €20,000 5](https://realhunt.co/homes/italy/under-20000) [Under €30,000 13](https://realhunt.co/homes/italy/under-30000) [Under €40,000 22](https://realhunt.co/homes/italy/under-40000) [Under €50,000 32](https://realhunt.co/homes/italy/under-50000) [Under €60,000 37](https://realhunt.co/homes/italy/under-60000) [Under €80,000 43](https://realhunt.co/homes/italy/under-80000) [Under €100,000 58](https://realhunt.co/homes/italy/under-100000) [Under €150,000 81](https://realhunt.co/homes/italy/under-150000) [Under $50,000 28](https://realhunt.co/cheap-houses/under-50000-dollars-in-italy) [Under £100,000 67](https://realhunt.co/cheap-houses/under-100000-pounds-in-italy) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-italy) [By the sea 17](https://realhunt.co/homes/italy/by-the-sea) [Village houses 78](https://realhunt.co/homes/italy/village-houses) [In town 3](https://realhunt.co/homes/italy/in-town) [Southern Italy 36](https://realhunt.co/homes/italy/southern-italy) [Abruzzo and Marche 6](https://realhunt.co/homes/italy/abruzzo-and-marche) [Apartments 18](https://realhunt.co/homes/italy/apartments) [Houses 77](https://realhunt.co/homes/italy/houses) [1 bedroom 25](https://realhunt.co/homes/italy/1-bedroom) [2 bedrooms 47](https://realhunt.co/homes/italy/2-bedroom) [3 bedrooms 19](https://realhunt.co/homes/italy/3-bedroom) [4+ bedrooms 6](https://realhunt.co/homes/italy/4-bedroom) [Near a lake 14](https://realhunt.co/cheap-houses/near-a-lake-in-italy) [With a garden 43](https://realhunt.co/cheap-houses/with-garden-in-italy) [Stone houses 33](https://realhunt.co/cheap-houses/stone-houses-in-italy) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [With a terrace 61](https://realhunt.co/cheap-houses/with-a-terrace-in-italy) [Move-in ready 32](https://realhunt.co/cheap-houses/turnkey-in-italy) [Sea view 14](https://realhunt.co/cheap-houses/with-sea-view-in-italy) [With land 5](https://realhunt.co/cheap-houses/with-land-in-italy) [With a fireplace 43](https://realhunt.co/cheap-houses/with-fireplace-in-italy) [With a garage 25](https://realhunt.co/cheap-houses/with-garage-in-italy) [On an island 14](https://realhunt.co/cheap-houses/on-an-island-in-italy) [In the mountains 6](https://realhunt.co/cheap-houses/in-the-mountains-in-italy) [Olive trees or vines 8](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-italy) [Near an airport 26](https://realhunt.co/cheap-houses/near-an-airport-in-italy) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-italy) [Score 90+ 3](https://realhunt.co/cheap-houses/score-90-plus-in-italy) [Hand-picked 10](https://realhunt.co/cheap-houses/editors-picks-in-italy) [New this month 60](https://realhunt.co/cheap-houses/new-this-month-in-italy) [New this week 24](https://realhunt.co/cheap-houses/new-this-week-in-italy) [Period features 22](https://realhunt.co/cheap-houses/with-period-features-in-italy) [Good weather 3](https://realhunt.co/cheap-houses/good-weather-in-italy) [Quiet location 45](https://realhunt.co/cheap-houses/quiet-location-in-italy) [Unusual buildings 4](https://realhunt.co/cheap-houses/unusual-buildings-in-italy) [Over 80 m² 54](https://realhunt.co/cheap-houses/over-80-sqm-in-italy) [Over 120 m² 23](https://realhunt.co/cheap-houses/over-120-sqm-in-italy) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-italy) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-italy) [Village houses under €30,000 7](https://realhunt.co/cheap-houses/village-houses-under-30000-in-italy) [Village houses under €50,000 21](https://realhunt.co/cheap-houses/village-houses-under-50000-in-italy) [Houses under €50,000 19](https://realhunt.co/cheap-houses/houses-under-50000-in-italy) [Apartments under €50,000 9](https://realhunt.co/cheap-houses/apartments-under-50000-in-italy) [By the sea under €50,000 6](https://realhunt.co/cheap-houses/by-the-sea-under-50000-in-italy) [Stone houses under €50,000 5](https://realhunt.co/cheap-houses/stone-houses-under-50000-in-italy) [Houses under €100,000 37](https://realhunt.co/cheap-houses/houses-under-100000-in-italy) [Stone houses under €100,000 20](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-italy) [With a garden under €100,000 15](https://realhunt.co/cheap-houses/with-garden-under-100000-in-italy) [Apartments under €100,000 11](https://realhunt.co/cheap-houses/apartments-under-100000-in-italy) [Move-in ready under €100,000 11](https://realhunt.co/cheap-houses/turnkey-under-100000-in-italy) [By the sea under €100,000 8](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-italy) [Sea view under €100,000 7](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-italy) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-italy)
+[Under €20,000 5](https://realhunt.co/homes/italy/under-20000) [Under €30,000 13](https://realhunt.co/homes/italy/under-30000) [Under €40,000 22](https://realhunt.co/homes/italy/under-40000) [Under €50,000 32](https://realhunt.co/homes/italy/under-50000) [Under €60,000 37](https://realhunt.co/homes/italy/under-60000) [Under €80,000 43](https://realhunt.co/homes/italy/under-80000) [Under €100,000 58](https://realhunt.co/homes/italy/under-100000) [Under €150,000 81](https://realhunt.co/homes/italy/under-150000) [Under £100,000 67](https://realhunt.co/cheap-houses/under-100000-pounds-in-italy) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-italy) [By the sea 17](https://realhunt.co/homes/italy/by-the-sea) [Village houses 78](https://realhunt.co/homes/italy/village-houses) [In town 3](https://realhunt.co/homes/italy/in-town) [Southern Italy 36](https://realhunt.co/homes/italy/southern-italy) [Abruzzo and Marche 6](https://realhunt.co/homes/italy/abruzzo-and-marche) [Apartments 18](https://realhunt.co/homes/italy/apartments) [Houses 77](https://realhunt.co/homes/italy/houses) [1 bedroom 25](https://realhunt.co/homes/italy/1-bedroom) [2 bedrooms 47](https://realhunt.co/homes/italy/2-bedroom) [3 bedrooms 19](https://realhunt.co/homes/italy/3-bedroom) [4+ bedrooms 6](https://realhunt.co/homes/italy/4-bedroom) [Near a lake 14](https://realhunt.co/cheap-houses/near-a-lake-in-italy) [With a garden 43](https://realhunt.co/cheap-houses/with-garden-in-italy) [Stone houses 33](https://realhunt.co/cheap-houses/stone-houses-in-italy) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [With a terrace 61](https://realhunt.co/cheap-houses/with-a-terrace-in-italy) [Move-in ready 32](https://realhunt.co/cheap-houses/turnkey-in-italy) [Sea view 14](https://realhunt.co/cheap-houses/with-sea-view-in-italy) [With land 5](https://realhunt.co/cheap-houses/with-land-in-italy) [With a fireplace 43](https://realhunt.co/cheap-houses/with-fireplace-in-italy) [With a garage 25](https://realhunt.co/cheap-houses/with-garage-in-italy) [On an island 14](https://realhunt.co/cheap-houses/on-an-island-in-italy) [In the mountains 6](https://realhunt.co/cheap-houses/in-the-mountains-in-italy) [Olive trees or vines 8](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-italy) [Near an airport 26](https://realhunt.co/cheap-houses/near-an-airport-in-italy) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-italy) [Score 90+ 3](https://realhunt.co/cheap-houses/score-90-plus-in-italy) [Hand-picked 10](https://realhunt.co/cheap-houses/editors-picks-in-italy) [New this month 60](https://realhunt.co/cheap-houses/new-this-month-in-italy) [New this week 24](https://realhunt.co/cheap-houses/new-this-week-in-italy) [Period features 22](https://realhunt.co/cheap-houses/with-period-features-in-italy) [Good weather 3](https://realhunt.co/cheap-houses/good-weather-in-italy) [Quiet location 45](https://realhunt.co/cheap-houses/quiet-location-in-italy) [Unusual buildings 4](https://realhunt.co/cheap-houses/unusual-buildings-in-italy) [Over 80 m² 54](https://realhunt.co/cheap-houses/over-80-sqm-in-italy) [Over 120 m² 23](https://realhunt.co/cheap-houses/over-120-sqm-in-italy) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-italy) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-italy) [Village houses under €30,000 7](https://realhunt.co/cheap-houses/village-houses-under-30000-in-italy) [Village houses under €50,000 21](https://realhunt.co/cheap-houses/village-houses-under-50000-in-italy) [Houses under €50,000 19](https://realhunt.co/cheap-houses/houses-under-50000-in-italy) [Apartments under €50,000 9](https://realhunt.co/cheap-houses/apartments-under-50000-in-italy) [By the sea under €50,000 6](https://realhunt.co/cheap-houses/by-the-sea-under-50000-in-italy) [Stone houses under €50,000 5](https://realhunt.co/cheap-houses/stone-houses-under-50000-in-italy) [Houses under €100,000 37](https://realhunt.co/cheap-houses/houses-under-100000-in-italy) [Stone houses under €100,000 20](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-italy) [With a garden under €100,000 15](https://realhunt.co/cheap-houses/with-garden-under-100000-in-italy) [Apartments under €100,000 11](https://realhunt.co/cheap-houses/apartments-under-100000-in-italy) [Move-in ready under €100,000 11](https://realhunt.co/cheap-houses/turnkey-under-100000-in-italy) [By the sea under €100,000 8](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-italy) [Sea view under €100,000 7](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-italy) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-italy)
 
-#### [Greece](https://realhunt.co/homes/greece) 69 homes[All 69 homes in Greece](https://realhunt.co/homes/greece)
+#### [Greece](https://realhunt.co/homes/greece) 68 homes[All 68 homes in Greece](https://realhunt.co/homes/greece)
 
-[Under €80,000 7](https://realhunt.co/homes/greece/under-80000) [Under €100,000 17](https://realhunt.co/homes/greece/under-100000) [Under €150,000 43](https://realhunt.co/homes/greece/under-150000) [Under €200,000 67](https://realhunt.co/homes/greece/under-200000) [Under £100,000 25](https://realhunt.co/cheap-houses/under-100000-pounds-in-greece) [Under $100,000 15](https://realhunt.co/cheap-houses/under-100000-dollars-in-greece) [By the sea 31](https://realhunt.co/homes/greece/by-the-sea) [Village houses 36](https://realhunt.co/homes/greece/village-houses) [Peloponnese 12](https://realhunt.co/homes/greece/peloponnese) [Apartments 6](https://realhunt.co/homes/greece/apartments) [1 bedroom 8](https://realhunt.co/homes/greece/1-bedroom) [2 bedrooms 38](https://realhunt.co/homes/greece/2-bedroom) [3 bedrooms 21](https://realhunt.co/homes/greece/3-bedroom) [With a garden 40](https://realhunt.co/cheap-houses/with-garden-in-greece) [Stone houses 20](https://realhunt.co/cheap-houses/stone-houses-in-greece) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-greece) [With a terrace 44](https://realhunt.co/cheap-houses/with-a-terrace-in-greece) [Move-in ready 22](https://realhunt.co/cheap-houses/turnkey-in-greece) [Sea view 21](https://realhunt.co/cheap-houses/with-sea-view-in-greece) [With a fireplace 33](https://realhunt.co/cheap-houses/with-fireplace-in-greece) [With a garage 19](https://realhunt.co/cheap-houses/with-garage-in-greece) [On an island 37](https://realhunt.co/cheap-houses/on-an-island-in-greece) [In the mountains 13](https://realhunt.co/cheap-houses/in-the-mountains-in-greece) [Olive trees or vines 8](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-greece) [Near an airport 30](https://realhunt.co/cheap-houses/near-an-airport-in-greece) [Score 90+ 16](https://realhunt.co/cheap-houses/score-90-plus-in-greece) [New this month 56](https://realhunt.co/cheap-houses/new-this-month-in-greece) [New this week 46](https://realhunt.co/cheap-houses/new-this-week-in-greece) [Period features 4](https://realhunt.co/cheap-houses/with-period-features-in-greece) [Quiet location 19](https://realhunt.co/cheap-houses/quiet-location-in-greece) [Over 80 m² 44](https://realhunt.co/cheap-houses/over-80-sqm-in-greece) [Over 120 m² 15](https://realhunt.co/cheap-houses/over-120-sqm-in-greece) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-greece) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-greece) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-greece) [With a garden under €100,000 12](https://realhunt.co/cheap-houses/with-garden-under-100000-in-greece) [Sea view under €100,000 7](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-greece) [By the sea under €100,000 7](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-greece) [Move-in ready under €100,000 7](https://realhunt.co/cheap-houses/turnkey-under-100000-in-greece) [Stone houses under €100,000 6](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-greece) [Sea view under €150,000 12](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-greece)
+[Under €80,000 7](https://realhunt.co/homes/greece/under-80000) [Under €100,000 17](https://realhunt.co/homes/greece/under-100000) [Under €150,000 42](https://realhunt.co/homes/greece/under-150000) [Under €200,000 66](https://realhunt.co/homes/greece/under-200000) [Under £100,000 24](https://realhunt.co/cheap-houses/under-100000-pounds-in-greece) [By the sea 31](https://realhunt.co/homes/greece/by-the-sea) [Village houses 35](https://realhunt.co/homes/greece/village-houses) [Peloponnese 12](https://realhunt.co/homes/greece/peloponnese) [Apartments 6](https://realhunt.co/homes/greece/apartments) [1 bedroom 8](https://realhunt.co/homes/greece/1-bedroom) [2 bedrooms 38](https://realhunt.co/homes/greece/2-bedroom) [3 bedrooms 20](https://realhunt.co/homes/greece/3-bedroom) [With a garden 40](https://realhunt.co/cheap-houses/with-garden-in-greece) [Stone houses 20](https://realhunt.co/cheap-houses/stone-houses-in-greece) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-greece) [With a terrace 43](https://realhunt.co/cheap-houses/with-a-terrace-in-greece) [Move-in ready 21](https://realhunt.co/cheap-houses/turnkey-in-greece) [Sea view 20](https://realhunt.co/cheap-houses/with-sea-view-in-greece) [With a fireplace 33](https://realhunt.co/cheap-houses/with-fireplace-in-greece) [With a garage 19](https://realhunt.co/cheap-houses/with-garage-in-greece) [On an island 37](https://realhunt.co/cheap-houses/on-an-island-in-greece) [In the mountains 13](https://realhunt.co/cheap-houses/in-the-mountains-in-greece) [Olive trees or vines 8](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-greece) [Near an airport 30](https://realhunt.co/cheap-houses/near-an-airport-in-greece) [Score 90+ 15](https://realhunt.co/cheap-houses/score-90-plus-in-greece) [New this month 55](https://realhunt.co/cheap-houses/new-this-month-in-greece) [New this week 45](https://realhunt.co/cheap-houses/new-this-week-in-greece) [Period features 4](https://realhunt.co/cheap-houses/with-period-features-in-greece) [Quiet location 19](https://realhunt.co/cheap-houses/quiet-location-in-greece) [Over 80 m² 43](https://realhunt.co/cheap-houses/over-80-sqm-in-greece) [Over 120 m² 15](https://realhunt.co/cheap-houses/over-120-sqm-in-greece) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-greece) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-greece) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-greece) [With a garden under €100,000 12](https://realhunt.co/cheap-houses/with-garden-under-100000-in-greece) [Sea view under €100,000 7](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-greece) [By the sea under €100,000 7](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-greece) [Move-in ready under €100,000 7](https://realhunt.co/cheap-houses/turnkey-under-100000-in-greece) [Stone houses under €100,000 6](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-greece) [Sea view under €150,000 11](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-greece)
 
 #### [Sweden](https://realhunt.co/homes/sweden) 37 homes[All 37 homes in Sweden](https://realhunt.co/homes/sweden)
 
@@ -17659,9 +17660,9 @@ List last changed 18 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€85,0002-bedroom flat with a Lake Como view terracePeglio, Lake Como69 m² · 2 bed · €1,232/m² · 64 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/lake-como-peglio-85000)
-- [Cheapest€16,000Two-bedroom apartment with two balconies in a historic villageFiamignano, Lazio40 m² · 2 bed · €400/m² · 70 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/Dcsm9sZoDMp)
-- [Most space for the money€16,000Two-bedroom apartment with terrace in a historic Tuscan villageMontieri, Tuscany51 m² · 2 bed · €314/m² · 70 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/DdSm-JkiJem)
+- [Best score€85,0002-bedroom flat with a Lake Como view terracePeglio, Lake Como69 m² · 2 bed · €1,232/m² · 65 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/lake-como-peglio-85000)
+- [Cheapest€16,000Two-bedroom apartment with two balconies in a historic villageFiamignano, Lazio40 m² · 2 bed · €400/m² · 71 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/Dcsm9sZoDMp)
+- [Most space for the money€16,000Two-bedroom apartment with terrace in a historic Tuscan villageMontieri, Tuscany51 m² · 2 bed · €314/m² · 71 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/DdSm-JkiJem)
 
 RealHunt lists 11 apartments for sale in Italy under €100,000 today, priced from €16,000 to €100,000. The cheapest costs €16,000: [Two-bedroom apartment with two balconies in a historic village](https://realhunt.co/deal/Dcsm9sZoDMp), in Fiamignano (40 m², 2 bedrooms). The median price is €30,000 (€605/m²), against €97,000 (€1,138/m²) for the 108 homes we list in Italy.
 
@@ -17689,17 +17690,17 @@ Top score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/italy/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Italy&price=100000)
 
-- [Score 83€85,0002-bedroom flat with a Lake Como view terracePeglio, Lake Como69 m² · 2 bed · €1,232/m² · 64 days on RealHuntCommunity fee not stated€85,000 for a home above Lake Como.](https://realhunt.co/deal/lake-como-peglio-85000)
-- [Score 81New€100,000Beamed stone duplex with a lake-view garden and garage above Lake Iseo, ParzanicaParzanica, Lombardy80 m² · 1 bed · €1,250/m² · 14 days on RealHuntCommunity fee not statedA two-storey flat of 80 m² in the stone village of Parzanica, 750 metres up and, according to the advert, a ten-minute drive from Lake Iseo.](https://realhunt.co/deal/it-lake-iseo-parzanica-beamed-duplex-100k)
-- [Score 91€29,000Holiday flat with a big sea-view terrace and garden in CalabriaTorremezzo, Calabria55 m² · 1 bed · €527/m² · 30 days on RealHuntCommunity fee not statedA 47 m² ground-floor flat in the Residence Solemar at Torremezzo di Falconara Albanese, on the Tyrrhenian coast of Calabria.](https://realhunt.co/deal/it-falconara-torremezzo-sea-terrace-29k-942544)
-- [Score 88€30,000Furnished seaside flat a few steps from the beach at Acqualadrone, MessinaAcqualadrone, Sicily40 m² · 1 bed · €750/m² · 30 days on RealHuntCommunity fee not statedA 40 m² flat on the first floor of a 1985 building at Acqualadrone, on the northern tip of Sicily near Messina, with the sea right across the road.](https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356)
-- [Score 87€41,000Apartment with sea view in Falconara Albanese, CosenzaFalconara Albanese, Calabria86 m² · €477/m² · 71 days on RealHuntCommunity fee not stated€477/m² · 86 m² · 3 rooms.](https://realhunt.co/deal/falconara-albanese-41000)
-- [Score 86€28,000Furnished beachfront studio 50 m from a sandy beach in CalabriaFalerna Marina, Calabria40 m² · 1 bed · €700/m² · 30 days on RealHuntCommunity fee not statedA 40 m² studio on the 6th floor (with lift) of a seafront building at Falerna Marina, Calabria, 50 m from a long sandy beach with beach clubs.](https://realhunt.co/deal/it-falerna-beachfront-studio-28k-726771)
-- [Score 84€45,000Sea-view studio five minutes from the beachSicily70 days on RealHuntCommunity fee not statedStudio · 1 bathroom · 5 min to the beach · 1 hour 57 min to Palermo Airport.](https://realhunt.co/deal/DcyzSIdjOz6)
-- [Score 83€16,000Two-bedroom apartment with two balconies in a historic villageFiamignano, Lazio40 m² · 2 bed · €400/m² · 70 days on RealHuntCommunity fee not stated2 bedrooms, 1 bathroom, 40 m² (431 sq ft).](https://realhunt.co/deal/Dcsm9sZoDMp)
-- [Score 83€49,000Duplex in Acquedolci, MessinaAcquedolci, Sicily81 m² · €605/m² · 71 days on RealHuntCommunity fee not stated€605/m² · 81 m² · 4 rooms.](https://realhunt.co/deal/acquedolci-49000)
-- [Score 82€16,000Two-bedroom apartment with terrace in a historic Tuscan villageMontieri, Tuscany51 m² · 2 bed · €314/m² · 70 days on RealHuntCommunity fee not statedCharming 2-bedroom apartment in the historic Tuscan village of Montieri.](https://realhunt.co/deal/DdSm-JkiJem)
-- [Score 80€20,000Colorful one-bedroom apartment with attic and balconyGradoli, Lazio51 m² · 1 bed · €392/m² · 70 days on RealHuntCommunity fee not stated1 bedroom, 1 bathroom, 51 m² (549 sq ft).](https://realhunt.co/deal/Dcxwhq4kRRe)
+- [Score 83€85,0002-bedroom flat with a Lake Como view terracePeglio, Lake Como69 m² · 2 bed · €1,232/m² · 65 days on RealHuntCommunity fee not stated€85,000 for a home above Lake Como.](https://realhunt.co/deal/lake-como-peglio-85000)
+- [Score 81€100,000Beamed stone duplex with a lake-view garden and garage above Lake Iseo, ParzanicaParzanica, Lombardy80 m² · 1 bed · €1,250/m² · 15 days on RealHuntCommunity fee not statedA two-storey flat of 80 m² in the stone village of Parzanica, 750 metres up and, according to the advert, a ten-minute drive from Lake Iseo.](https://realhunt.co/deal/it-lake-iseo-parzanica-beamed-duplex-100k)
+- [Score 91€29,000Holiday flat with a big sea-view terrace and garden in CalabriaTorremezzo, Calabria55 m² · 1 bed · €527/m² · 31 days on RealHuntCommunity fee not statedA 47 m² ground-floor flat in the Residence Solemar at Torremezzo di Falconara Albanese, on the Tyrrhenian coast of Calabria.](https://realhunt.co/deal/it-falconara-torremezzo-sea-terrace-29k-942544)
+- [Score 88€30,000Furnished seaside flat a few steps from the beach at Acqualadrone, MessinaAcqualadrone, Sicily40 m² · 1 bed · €750/m² · 31 days on RealHuntCommunity fee not statedA 40 m² flat on the first floor of a 1985 building at Acqualadrone, on the northern tip of Sicily near Messina, with the sea right across the road.](https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356)
+- [Score 87€41,000Apartment with sea view in Falconara Albanese, CosenzaFalconara Albanese, Calabria86 m² · €477/m² · 72 days on RealHuntCommunity fee not stated€477/m² · 86 m² · 3 rooms.](https://realhunt.co/deal/falconara-albanese-41000)
+- [Score 86€28,000Furnished beachfront studio 50 m from a sandy beach in CalabriaFalerna Marina, Calabria40 m² · 1 bed · €700/m² · 31 days on RealHuntCommunity fee not statedA 40 m² studio on the 6th floor (with lift) of a seafront building at Falerna Marina, Calabria, 50 m from a long sandy beach with beach clubs.](https://realhunt.co/deal/it-falerna-beachfront-studio-28k-726771)
+- [Score 84€45,000Sea-view studio five minutes from the beachSicily71 days on RealHuntCommunity fee not statedStudio · 1 bathroom · 5 min to the beach · 1 hour 57 min to Palermo Airport.](https://realhunt.co/deal/DcyzSIdjOz6)
+- [Score 83€16,000Two-bedroom apartment with two balconies in a historic villageFiamignano, Lazio40 m² · 2 bed · €400/m² · 71 days on RealHuntCommunity fee not stated2 bedrooms, 1 bathroom, 40 m² (431 sq ft).](https://realhunt.co/deal/Dcsm9sZoDMp)
+- [Score 83€49,000Duplex in Acquedolci, MessinaAcquedolci, Sicily81 m² · €605/m² · 72 days on RealHuntCommunity fee not stated€605/m² · 81 m² · 4 rooms.](https://realhunt.co/deal/acquedolci-49000)
+- [Score 82€16,000Two-bedroom apartment with terrace in a historic Tuscan villageMontieri, Tuscany51 m² · 2 bed · €314/m² · 71 days on RealHuntCommunity fee not statedCharming 2-bedroom apartment in the historic Tuscan village of Montieri.](https://realhunt.co/deal/DdSm-JkiJem)
+- [Score 80€20,000Colorful one-bedroom apartment with attic and balconyGradoli, Lazio51 m² · 1 bed · €392/m² · 71 days on RealHuntCommunity fee not stated1 bedroom, 1 bathroom, 51 m² (549 sq ft).](https://realhunt.co/deal/Dcxwhq4kRRe)
 
 ### Compare the 11 homes, cheapest first
 
@@ -17727,7 +17728,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Where: Calabria (3), Sicily (3), Lazio (2), Lake Como (1), Lombardy (1), Tuscany (1).
 - Extras named in the listings: 3 with a garden, 6 with a terrace, 1 with a garage, 2 with a fireplace.
 - Scores: 80 to 91 out of 98. The best rated: [2-bedroom flat with a Lake Como view terrace](https://realhunt.co/deal/lake-como-peglio-85000).
-- Newest, added 18 November 2026: [Beamed stone duplex with a lake-view garden and garage above Lake Iseo, Parzanica](https://realhunt.co/deal/it-lake-iseo-parzanica-beamed-duplex-100k). 4 of these homes were added in the last 30 days.
+- Newest, added 18 November 2026: [Beamed stone duplex with a lake-view garden and garage above Lake Iseo, Parzanica](https://realhunt.co/deal/it-lake-iseo-parzanica-beamed-duplex-100k). 1 of these homes was added in the last 30 days.
 
 ### What your money buys here
 
@@ -17792,7 +17793,7 @@ Rankings [Most space for the money 20](https://realhunt.co/cheap-houses/most-spa
 
 By feature and budget [Houses under €100,000 37](https://realhunt.co/cheap-houses/houses-under-100000-in-italy) [Stone houses under €100,000 20](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-italy) [With a garden under €100,000 15](https://realhunt.co/cheap-houses/with-garden-under-100000-in-italy) [Move-in ready under €100,000 11](https://realhunt.co/cheap-houses/turnkey-under-100000-in-italy) [Apartments under €50,000 9](https://realhunt.co/cheap-houses/apartments-under-50000-in-italy) [By the sea under €100,000 8](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-italy) [Sea view under €100,000 7](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-italy)
 
-In pounds and dollars [Under £100,000 67](https://realhunt.co/cheap-houses/under-100000-pounds-in-italy) [Under $50,000 28](https://realhunt.co/cheap-houses/under-50000-dollars-in-italy) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-italy)
+In pounds and dollars [Under £100,000 67](https://realhunt.co/cheap-houses/under-100000-pounds-in-italy) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-italy)
 
 Near a city [Near Milan 9](https://realhunt.co/cheap-houses/near-milan) [Near Rome 8](https://realhunt.co/cheap-houses/near-rome) [Near Florence 23](https://realhunt.co/cheap-houses/near-florence)
 
@@ -17818,11 +17819,11 @@ List last changed 30 October 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€65,000Sunny three-bedroom flat with sea and mountain viewsCariño, A Coruña92 m² · 3 bed · €707/m² · 49 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-carino-65k-186545953)
-- [Cheapest€61,9902-bedroom flat with patioManresa, Barcelona55 m² · 2 bed · €1,127/m² · 62 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-manresa-61k-18808)
-- [Most space for the money€88,0002-bedroom flat in MazaricosMazaricos, A Coruña109 m² · 2 bed · €807/m² · 62 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-mazaricos-88k-64288)
+- [Best score€65,000Sunny three-bedroom flat with sea and mountain viewsCariño, A Coruña92 m² · 3 bed · €707/m² · 50 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-carino-65k-186545953)
+- [Cheapest€61,9902-bedroom flat with patioManresa, Barcelona55 m² · 2 bed · €1,127/m² · 63 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-manresa-61k-18808)
+- [Most space for the money€88,0002-bedroom flat in MazaricosMazaricos, A Coruña109 m² · 2 bed · €807/m² · 63 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/es-mazaricos-88k-64288)
 
-RealHunt lists 25 apartments for sale in Spain under €100,000 today, priced from €61,990 to €99,900. The cheapest costs €61,990: [2-bedroom flat with patio in Manresa](https://realhunt.co/deal/es-manresa-61k-18808), in Manresa (55 m², 2 bedrooms). The median price is €91,000 (€1,574/m²), against €120,000 (€1,225/m²) for the 169 homes we list in Spain.
+RealHunt lists 25 apartments for sale in Spain under €100,000 today, priced from €61,990 to €99,900. The cheapest costs €61,990: [2-bedroom flat with patio in Manresa](https://realhunt.co/deal/es-manresa-61k-18808), in Manresa (55 m², 2 bedrooms). The median price is €91,000 (€1,574/m²), against €125,000 (€1,225/m²) for the 168 homes we list in Spain.
 
 Homes
 25
@@ -17848,31 +17849,31 @@ Top score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/spain/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Spain&price=100000)
 
-- [Score 91€65,000Sunny three-bedroom flat with sea and mountain viewsCariño, A Coruña92 m² · 3 bed · €707/m² · 49 days on RealHuntCommunity fee not statedA roomy 92 m² furnished flat in the middle of Cariño, about 180 m from the beach and promenade: a hallway with a built-in wardrobe, a large…](https://realhunt.co/deal/es-carino-65k-186545953)
-- [Score 90€68,500Bright top-floor flat with a sea-view balcony in Corme Porto, Costa da MorteCorme Porto, A Coruña80 m² · 3 bed · €856/m² · 49 days on RealHuntCommunity fee not statedA well-kept three-bedroom flat in the centre of Corme, one of the prettiest fishing villages on the Costa da Morte: a separate kitchen, a pantry…](https://realhunt.co/deal/es-ponteceso-corme-68k-189908571)
-- [Score 87€88,0002-bedroom flat in MazaricosMazaricos, A Coruña109 m² · 2 bed · €807/m² · 62 days on RealHuntCommunity fee not stated€88,000 for 109 m² and 2 bedrooms in Mazaricos (A Coruña), about €807/m².](https://realhunt.co/deal/es-mazaricos-88k-64288)
-- [Score 87€79,9002-bedroom apartment with sea viewsCartagena, Murcia56 m² · 2 bed · €1,427/m² · 62 days on RealHuntCommunity fee not stated€79,900 for 56 m² and 2 bedrooms in Cartagena (Murcia), about €1,427/m².](https://realhunt.co/deal/es-cartagena-79k-19964)
-- [Score 85€91,0001-bedroom top-floor flat with poolAlbuñol, Granada75 m² · 1 bed · €1,213/m² · 62 days on RealHuntCommunity fee not stated€91,000 for 75 m² and 1 bedroom in Albuñol (Granada), about €1,213/m².](https://realhunt.co/deal/es-albunol-91k-41469)
-- [Score 85€88,0002-bedroom flat with patioCartagena, Murcia60 m² · 2 bed · €1,467/m² · 62 days on RealHuntCommunity fee not stated€88,000 for 60 m² and 2 bedrooms in Cartagena (Murcia), about €1,467/m².](https://realhunt.co/deal/es-cartagena-88k-38250)
-- [Score 85€91,0001-bedroom flat with poolSant Jaume d'Enveja, Tarragona68 m² · 1 bed · €1,338/m² · 62 days on RealHuntCommunity fee not stated€91,000 for 68 m² and 1 bedroom in Sant Jaume d'Enveja (Tarragona), about €1,338/m².](https://realhunt.co/deal/es-sant-jaume-d-enveja-91k-15282)
-- [Score 85€98,0002-bedroom flat in El EjidoEl Ejido, Almería79 m² · 2 bed · €1,241/m² · 62 days on RealHuntCommunity fee not stated€98,000 for 79 m² and 2 bedrooms in El Ejido (Almería), about €1,241/m².](https://realhunt.co/deal/es-el-ejido-98k-28806)
-- [Score 84€94,9001-bedroom apartment with poolTorrevieja, Alicante45 m² · 1 bed · €2,109/m² · 62 days on RealHuntCommunity fee not stated€94,900 for 45 m² and 1 bedroom in Torrevieja (Alicante), about €2,109/m².](https://realhunt.co/deal/es-torrevieja-94k-95673)
-- [Score 84€97,0001-bedroom flat with terraceTorrevieja, Alicante52 m² · 1 bed · €1,865/m² · 62 days on RealHuntCommunity fee not stated€97,000 for 52 m² and 1 bedroom in Torrevieja (Alicante), about €1,865/m².](https://realhunt.co/deal/es-torrevieja-97k-10226)
-- [Score 84€82,9001-bedroom apartment with sea viewsVícar, Almería47 m² · 1 bed · €1,764/m² · 62 days on RealHuntCommunity fee not stated€82,900 for 47 m² and 1 bedroom in Vícar (Almería), about €1,764/m².](https://realhunt.co/deal/es-vicar-82k-27426)
-- [Score 84€99,9002-bedroom flat with gardenMurcia64 m² · 2 bed · €1,561/m² · 62 days on RealHuntCommunity fee not stated€99,900 for 64 m² and 2 bedrooms in Murcia (Murcia), about €1,561/m².](https://realhunt.co/deal/es-murcia-99k-61734)
-- [Score 84€80,0001-bedroom flat with patioMurcia45 m² · 1 bed · €1,778/m² · 62 days on RealHuntCommunity fee not stated€80,000 for 45 m² and 1 bedroom in Murcia (Murcia), about €1,778/m².](https://realhunt.co/deal/es-murcia-80k-47450)
-- [Score 84€97,0002-bedroom apartment with gardenMurcia60 m² · 2 bed · €1,617/m² · 62 days on RealHuntCommunity fee not stated€97,000 for 60 m² and 2 bedrooms in Murcia (Murcia), about €1,617/m².](https://realhunt.co/deal/es-murcia-97k-60666)
-- [Score 83€97,9002-bedroom apartment with terraceAmposta, Tarragona62 m² · 2 bed · €1,579/m² · 62 days on RealHuntCommunity fee not stated€97,900 for 62 m² and 2 bedrooms in Amposta (Tarragona), about €1,579/m².](https://realhunt.co/deal/es-amposta-97k-10966)
-- [Score 83€99,9001-bedroom apartment with poolTorrevieja, Alicante47 m² · 1 bed · €2,126/m² · 62 days on RealHuntCommunity fee not stated€99,900 for 47 m² and 1 bedroom in Torrevieja (Alicante), about €2,126/m².](https://realhunt.co/deal/es-torrevieja-99k-86111)
-- [Score 83€99,0001-bedroom apartment with poolCatral, Alicante57 m² · 1 bed · €1,737/m² · 62 days on RealHuntCommunity fee not stated€99,000 for 57 m² and 1 bedroom in Catral (Alicante), about €1,737/m².](https://realhunt.co/deal/es-catral-99k-61991)
-- [Score 82€96,0002-bedroom ground-floor flat with garden and mountain viewsAnna, Valencia61 m² · 2 bed · €1,574/m² · 62 days on RealHuntCommunity fee not stated€96,000 for 61 m² and 2 bedrooms in Anna (Valencia), about €1,574/m².](https://realhunt.co/deal/es-anna-96k-34774)
-- [Score 82€97,000Flat with sea viewsRoses, Girona47 m² · €2,064/m² · 62 days on RealHuntCommunity fee not stated€97,000 for 47 m² in Roses (Girona), about €2,064/m².](https://realhunt.co/deal/es-roses-97k-57061)
-- [Score 82€98,0002-bedroom apartment with mountain viewsGarrucha, Almería59 m² · 2 bed · €1,661/m² · 62 days on RealHuntCommunity fee not stated€98,000 for 59 m² and 2 bedrooms in Garrucha (Almería), about €1,661/m².](https://realhunt.co/deal/es-garrucha-98k-95417)
-- [Score 82€85,0001-bedroom apartmentMurcia46 m² · 1 bed · €1,848/m² · 62 days on RealHuntCommunity fee not stated€85,000 for 46 m² and 1 bedroom in Murcia (Murcia), about €1,848/m².](https://realhunt.co/deal/es-murcia-85k-23435)
-- [Score 81€99,000Studio with communal pool 950 m from La Mata beach, TorreviejaTorreblanca, Alicante29 m² · €3,414/m² · 33 days on RealHuntCommunity fee not statedA bright 29 m² studio in the Torresol 2 gated complex, with an enclosed balcony, fitted kitchen and appliances, communal pool and gardens.](https://realhunt.co/deal/es-torrevieja-torresol-studio-pool-99k)
-- [Score 81€61,9902-bedroom flat with patioManresa, Barcelona55 m² · 2 bed · €1,127/m² · 62 days on RealHuntCommunity fee not stated€61,990 for 55 m² and 2 bedrooms in Manresa (Barcelona), about €1,127/m².](https://realhunt.co/deal/es-manresa-61k-18808)
-- [Score 81€85,0003-bedroom flat with mountain viewsReinosa, Cantabria80 m² · 3 bed · €1,063/m² · 62 days on RealHuntCommunity fee not stated€85,000 for 80 m² and 3 bedrooms in Reinosa (Cantabria), about €1,062/m².](https://realhunt.co/deal/es-reinosa-85k-84223)
-- [Score 81€65,0002-bedroom flat with terraceBejís, Castellón69 m² · 2 bed · €942/m² · 62 days on RealHuntCommunity fee not stated€65,000 for 69 m² and 2 bedrooms in Bejís (Castellón), about €942/m².](https://realhunt.co/deal/es-bejis-65k-97644)
+- [Score 91€65,000Sunny three-bedroom flat with sea and mountain viewsCariño, A Coruña92 m² · 3 bed · €707/m² · 50 days on RealHuntCommunity fee not statedA roomy 92 m² furnished flat in the middle of Cariño, about 180 m from the beach and promenade: a hallway with a built-in wardrobe, a large…](https://realhunt.co/deal/es-carino-65k-186545953)
+- [Score 90€68,500Bright top-floor flat with a sea-view balcony in Corme Porto, Costa da MorteCorme Porto, A Coruña80 m² · 3 bed · €856/m² · 50 days on RealHuntCommunity fee not statedA well-kept three-bedroom flat in the centre of Corme, one of the prettiest fishing villages on the Costa da Morte: a separate kitchen, a pantry…](https://realhunt.co/deal/es-ponteceso-corme-68k-189908571)
+- [Score 87€88,0002-bedroom flat in MazaricosMazaricos, A Coruña109 m² · 2 bed · €807/m² · 63 days on RealHuntCommunity fee not stated€88,000 for 109 m² and 2 bedrooms in Mazaricos (A Coruña), about €807/m².](https://realhunt.co/deal/es-mazaricos-88k-64288)
+- [Score 87€79,9002-bedroom apartment with sea viewsCartagena, Murcia56 m² · 2 bed · €1,427/m² · 63 days on RealHuntCommunity fee not stated€79,900 for 56 m² and 2 bedrooms in Cartagena (Murcia), about €1,427/m².](https://realhunt.co/deal/es-cartagena-79k-19964)
+- [Score 85€91,0001-bedroom top-floor flat with poolAlbuñol, Granada75 m² · 1 bed · €1,213/m² · 63 days on RealHuntCommunity fee not stated€91,000 for 75 m² and 1 bedroom in Albuñol (Granada), about €1,213/m².](https://realhunt.co/deal/es-albunol-91k-41469)
+- [Score 85€88,0002-bedroom flat with patioCartagena, Murcia60 m² · 2 bed · €1,467/m² · 63 days on RealHuntCommunity fee not stated€88,000 for 60 m² and 2 bedrooms in Cartagena (Murcia), about €1,467/m².](https://realhunt.co/deal/es-cartagena-88k-38250)
+- [Score 85€91,0001-bedroom flat with poolSant Jaume d'Enveja, Tarragona68 m² · 1 bed · €1,338/m² · 63 days on RealHuntCommunity fee not stated€91,000 for 68 m² and 1 bedroom in Sant Jaume d'Enveja (Tarragona), about €1,338/m².](https://realhunt.co/deal/es-sant-jaume-d-enveja-91k-15282)
+- [Score 85€98,0002-bedroom flat in El EjidoEl Ejido, Almería79 m² · 2 bed · €1,241/m² · 63 days on RealHuntCommunity fee not stated€98,000 for 79 m² and 2 bedrooms in El Ejido (Almería), about €1,241/m².](https://realhunt.co/deal/es-el-ejido-98k-28806)
+- [Score 84€94,9001-bedroom apartment with poolTorrevieja, Alicante45 m² · 1 bed · €2,109/m² · 63 days on RealHuntCommunity fee not stated€94,900 for 45 m² and 1 bedroom in Torrevieja (Alicante), about €2,109/m².](https://realhunt.co/deal/es-torrevieja-94k-95673)
+- [Score 84€97,0001-bedroom flat with terraceTorrevieja, Alicante52 m² · 1 bed · €1,865/m² · 63 days on RealHuntCommunity fee not stated€97,000 for 52 m² and 1 bedroom in Torrevieja (Alicante), about €1,865/m².](https://realhunt.co/deal/es-torrevieja-97k-10226)
+- [Score 84€82,9001-bedroom apartment with sea viewsVícar, Almería47 m² · 1 bed · €1,764/m² · 63 days on RealHuntCommunity fee not stated€82,900 for 47 m² and 1 bedroom in Vícar (Almería), about €1,764/m².](https://realhunt.co/deal/es-vicar-82k-27426)
+- [Score 84€99,9002-bedroom flat with gardenMurcia64 m² · 2 bed · €1,561/m² · 63 days on RealHuntCommunity fee not stated€99,900 for 64 m² and 2 bedrooms in Murcia (Murcia), about €1,561/m².](https://realhunt.co/deal/es-murcia-99k-61734)
+- [Score 84€80,0001-bedroom flat with patioMurcia45 m² · 1 bed · €1,778/m² · 63 days on RealHuntCommunity fee not stated€80,000 for 45 m² and 1 bedroom in Murcia (Murcia), about €1,778/m².](https://realhunt.co/deal/es-murcia-80k-47450)
+- [Score 84€97,0002-bedroom apartment with gardenMurcia60 m² · 2 bed · €1,617/m² · 63 days on RealHuntCommunity fee not stated€97,000 for 60 m² and 2 bedrooms in Murcia (Murcia), about €1,617/m².](https://realhunt.co/deal/es-murcia-97k-60666)
+- [Score 83€97,9002-bedroom apartment with terraceAmposta, Tarragona62 m² · 2 bed · €1,579/m² · 63 days on RealHuntCommunity fee not stated€97,900 for 62 m² and 2 bedrooms in Amposta (Tarragona), about €1,579/m².](https://realhunt.co/deal/es-amposta-97k-10966)
+- [Score 83€99,9001-bedroom apartment with poolTorrevieja, Alicante47 m² · 1 bed · €2,126/m² · 63 days on RealHuntCommunity fee not stated€99,900 for 47 m² and 1 bedroom in Torrevieja (Alicante), about €2,126/m².](https://realhunt.co/deal/es-torrevieja-99k-86111)
+- [Score 83€99,0001-bedroom apartment with poolCatral, Alicante57 m² · 1 bed · €1,737/m² · 63 days on RealHuntCommunity fee not stated€99,000 for 57 m² and 1 bedroom in Catral (Alicante), about €1,737/m².](https://realhunt.co/deal/es-catral-99k-61991)
+- [Score 82€96,0002-bedroom ground-floor flat with garden and mountain viewsAnna, Valencia61 m² · 2 bed · €1,574/m² · 63 days on RealHuntCommunity fee not stated€96,000 for 61 m² and 2 bedrooms in Anna (Valencia), about €1,574/m².](https://realhunt.co/deal/es-anna-96k-34774)
+- [Score 82€97,000Flat with sea viewsRoses, Girona47 m² · €2,064/m² · 63 days on RealHuntCommunity fee not stated€97,000 for 47 m² in Roses (Girona), about €2,064/m².](https://realhunt.co/deal/es-roses-97k-57061)
+- [Score 82€98,0002-bedroom apartment with mountain viewsGarrucha, Almería59 m² · 2 bed · €1,661/m² · 63 days on RealHuntCommunity fee not stated€98,000 for 59 m² and 2 bedrooms in Garrucha (Almería), about €1,661/m².](https://realhunt.co/deal/es-garrucha-98k-95417)
+- [Score 82€85,0001-bedroom apartmentMurcia46 m² · 1 bed · €1,848/m² · 63 days on RealHuntCommunity fee not stated€85,000 for 46 m² and 1 bedroom in Murcia (Murcia), about €1,848/m².](https://realhunt.co/deal/es-murcia-85k-23435)
+- [Score 81€99,000Studio with communal pool 950 m from La Mata beach, TorreviejaTorreblanca, Alicante29 m² · €3,414/m² · 34 days on RealHuntCommunity fee not statedA bright 29 m² studio in the Torresol 2 gated complex, with an enclosed balcony, fitted kitchen and appliances, communal pool and gardens.](https://realhunt.co/deal/es-torrevieja-torresol-studio-pool-99k)
+- [Score 81€61,9902-bedroom flat with patioManresa, Barcelona55 m² · 2 bed · €1,127/m² · 63 days on RealHuntCommunity fee not stated€61,990 for 55 m² and 2 bedrooms in Manresa (Barcelona), about €1,127/m².](https://realhunt.co/deal/es-manresa-61k-18808)
+- [Score 81€85,0003-bedroom flat with mountain viewsReinosa, Cantabria80 m² · 3 bed · €1,063/m² · 63 days on RealHuntCommunity fee not stated€85,000 for 80 m² and 3 bedrooms in Reinosa (Cantabria), about €1,062/m².](https://realhunt.co/deal/es-reinosa-85k-84223)
+- [Score 81€65,0002-bedroom flat with terraceBejís, Castellón69 m² · 2 bed · €942/m² · 63 days on RealHuntCommunity fee not stated€65,000 for 69 m² and 2 bedrooms in Bejís (Castellón), about €942/m².](https://realhunt.co/deal/es-bejis-65k-97644)
 
 ### Compare the 25 homes, cheapest first
 
@@ -17960,25 +17961,25 @@ The median is 60 m², and 2 bedrooms is the most common layout. The largest has 
 
 ### More searches in Spain
 
-By budget [Under €60,000 11](https://realhunt.co/homes/spain/under-60000) [Under €80,000 35](https://realhunt.co/homes/spain/under-80000) [Under €100,000 77](https://realhunt.co/homes/spain/under-100000) [Under €150,000 113](https://realhunt.co/homes/spain/under-150000) [Under €200,000 158](https://realhunt.co/homes/spain/under-200000)
+By budget [Under €60,000 11](https://realhunt.co/homes/spain/under-60000) [Under €80,000 35](https://realhunt.co/homes/spain/under-80000) [Under €100,000 77](https://realhunt.co/homes/spain/under-100000) [Under €150,000 112](https://realhunt.co/homes/spain/under-150000) [Under €200,000 157](https://realhunt.co/homes/spain/under-200000)
 
-By setting [By the sea 41](https://realhunt.co/homes/spain/by-the-sea) [Village houses 106](https://realhunt.co/homes/spain/village-houses) [In town 15](https://realhunt.co/homes/spain/in-town)
+By setting [By the sea 41](https://realhunt.co/homes/spain/by-the-sea) [Village houses 105](https://realhunt.co/homes/spain/village-houses) [In town 15](https://realhunt.co/homes/spain/in-town)
 
-By type [Apartments 53](https://realhunt.co/homes/spain/apartments) [Houses 112](https://realhunt.co/homes/spain/houses)
+By type [Apartments 53](https://realhunt.co/homes/spain/apartments) [Houses 111](https://realhunt.co/homes/spain/houses)
 
-By bedrooms [1 bedroom 30](https://realhunt.co/homes/spain/1-bedroom) [2 bedrooms 56](https://realhunt.co/homes/spain/2-bedroom) [3 bedrooms 46](https://realhunt.co/homes/spain/3-bedroom) [4+ bedrooms 33](https://realhunt.co/homes/spain/4-bedroom)
+By bedrooms [1 bedroom 30](https://realhunt.co/homes/spain/1-bedroom) [2 bedrooms 56](https://realhunt.co/homes/spain/2-bedroom) [3 bedrooms 45](https://realhunt.co/homes/spain/3-bedroom) [4+ bedrooms 33](https://realhunt.co/homes/spain/4-bedroom)
 
 By region [Alicante 38](https://realhunt.co/homes/spain/alicante) [Granada 22](https://realhunt.co/homes/spain/granada) [Murcia 19](https://realhunt.co/homes/spain/murcia) [Almería 16](https://realhunt.co/homes/spain/almeria) [Madrid 9](https://realhunt.co/homes/spain/madrid) [Tenerife 9](https://realhunt.co/homes/spain/tenerife) [Málaga 7](https://realhunt.co/homes/spain/malaga) [Valencia 7](https://realhunt.co/homes/spain/valencia) [Fuerteventura 6](https://realhunt.co/homes/spain/fuerteventura) [A Coruña 3](https://realhunt.co/homes/spain/a-coruna) [Asturias 3](https://realhunt.co/homes/spain/asturias) [Cantabria 3](https://realhunt.co/homes/spain/cantabria) [Castellón 3](https://realhunt.co/homes/spain/castellon) [Tarragona 3](https://realhunt.co/homes/spain/tarragona)
 
-By area [Costa Blanca 12](https://realhunt.co/homes/spain/costa-blanca) [Costa Cálida 5](https://realhunt.co/homes/spain/costa-calida) [Canary Islands 17](https://realhunt.co/homes/spain/canary-islands) [Green Spain 10](https://realhunt.co/homes/spain/green-spain) [Andalusia 51](https://realhunt.co/homes/spain/andalusia) [Valencian Community 48](https://realhunt.co/homes/spain/valencian-community) [Catalonia 6](https://realhunt.co/homes/spain/catalonia) [Galicia 4](https://realhunt.co/homes/spain/galicia) [Castile and León 5](https://realhunt.co/homes/spain/castile-and-leon)
+By area [Costa Blanca 12](https://realhunt.co/homes/spain/costa-blanca) [Costa Cálida 5](https://realhunt.co/homes/spain/costa-calida) [Canary Islands 17](https://realhunt.co/homes/spain/canary-islands) [Green Spain 10](https://realhunt.co/homes/spain/green-spain) [Andalusia 51](https://realhunt.co/homes/spain/andalusia) [Valencian Community 48](https://realhunt.co/homes/spain/valencian-community) [Catalonia 6](https://realhunt.co/homes/spain/catalonia) [Galicia 4](https://realhunt.co/homes/spain/galicia) [Castile and León 4](https://realhunt.co/homes/spain/castile-and-leon)
 
-By feature [With a garden 47](https://realhunt.co/cheap-houses/with-garden-in-spain) [With a pool 44](https://realhunt.co/cheap-houses/with-pool-in-spain) [Stone houses 7](https://realhunt.co/cheap-houses/stone-houses-in-spain) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain) [With a terrace 130](https://realhunt.co/cheap-houses/with-a-terrace-in-spain) [Move-in ready 102](https://realhunt.co/cheap-houses/turnkey-in-spain) [Sea view 15](https://realhunt.co/cheap-houses/with-sea-view-in-spain) [500 m from the sea 4](https://realhunt.co/cheap-houses/near-the-beach-in-spain) [With land 5](https://realhunt.co/cheap-houses/with-land-in-spain) [With a fireplace 48](https://realhunt.co/cheap-houses/with-fireplace-in-spain) [With a garage 48](https://realhunt.co/cheap-houses/with-garage-in-spain) [In the mountains 26](https://realhunt.co/cheap-houses/in-the-mountains-in-spain) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-spain) [Near an airport 46](https://realhunt.co/cheap-houses/near-an-airport-in-spain) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-spain) [Score 90+ 18](https://realhunt.co/cheap-houses/score-90-plus-in-spain) [Hand-picked 13](https://realhunt.co/cheap-houses/editors-picks-in-spain) [New this month 66](https://realhunt.co/cheap-houses/new-this-month-in-spain) [New this week 48](https://realhunt.co/cheap-houses/new-this-week-in-spain) [Single-storey 10](https://realhunt.co/cheap-houses/single-storey-in-spain) [Period features 10](https://realhunt.co/cheap-houses/with-period-features-in-spain) [Good weather 45](https://realhunt.co/cheap-houses/good-weather-in-spain) [Quiet location 77](https://realhunt.co/cheap-houses/quiet-location-in-spain) [Cave houses 6](https://realhunt.co/cheap-houses/cave-houses-in-spain) [Fibre internet 3](https://realhunt.co/cheap-houses/with-fibre-internet-in-spain) [Over 80 m² 105](https://realhunt.co/cheap-houses/over-80-sqm-in-spain) [Over 120 m² 55](https://realhunt.co/cheap-houses/over-120-sqm-in-spain)
+By feature [With a garden 47](https://realhunt.co/cheap-houses/with-garden-in-spain) [With a pool 44](https://realhunt.co/cheap-houses/with-pool-in-spain) [Stone houses 6](https://realhunt.co/cheap-houses/stone-houses-in-spain) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-spain) [With a terrace 129](https://realhunt.co/cheap-houses/with-a-terrace-in-spain) [Move-in ready 101](https://realhunt.co/cheap-houses/turnkey-in-spain) [Sea view 15](https://realhunt.co/cheap-houses/with-sea-view-in-spain) [500 m from the sea 4](https://realhunt.co/cheap-houses/near-the-beach-in-spain) [With land 5](https://realhunt.co/cheap-houses/with-land-in-spain) [With a fireplace 48](https://realhunt.co/cheap-houses/with-fireplace-in-spain) [With a garage 47](https://realhunt.co/cheap-houses/with-garage-in-spain) [In the mountains 26](https://realhunt.co/cheap-houses/in-the-mountains-in-spain) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-spain) [Near an airport 46](https://realhunt.co/cheap-houses/near-an-airport-in-spain) [Under €500/m² 10](https://realhunt.co/cheap-houses/under-500-per-sqm-in-spain) [Score 90+ 18](https://realhunt.co/cheap-houses/score-90-plus-in-spain) [Hand-picked 13](https://realhunt.co/cheap-houses/editors-picks-in-spain) [New this month 65](https://realhunt.co/cheap-houses/new-this-month-in-spain) [New this week 47](https://realhunt.co/cheap-houses/new-this-week-in-spain) [Single-storey 10](https://realhunt.co/cheap-houses/single-storey-in-spain) [Period features 10](https://realhunt.co/cheap-houses/with-period-features-in-spain) [Good weather 45](https://realhunt.co/cheap-houses/good-weather-in-spain) [Quiet location 77](https://realhunt.co/cheap-houses/quiet-location-in-spain) [Cave houses 6](https://realhunt.co/cheap-houses/cave-houses-in-spain) [Fibre internet 3](https://realhunt.co/cheap-houses/with-fibre-internet-in-spain) [Over 80 m² 104](https://realhunt.co/cheap-houses/over-80-sqm-in-spain) [Over 120 m² 54](https://realhunt.co/cheap-houses/over-120-sqm-in-spain)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-spain) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-spain) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-spain)
 
 By feature and budget [Move-in ready under €100,000 64](https://realhunt.co/cheap-houses/turnkey-under-100000-in-spain) [Houses under €100,000 48](https://realhunt.co/cheap-houses/houses-under-100000-in-spain) [By the sea under €100,000 16](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-spain) [With a garden under €100,000 8](https://realhunt.co/cheap-houses/with-garden-under-100000-in-spain) [With a pool under €100,000 7](https://realhunt.co/cheap-houses/with-pool-under-100000-in-spain) [Sea view under €100,000 6](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-spain)
 
-In pounds and dollars [Under £50,000 7](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain)
+In pounds and dollars [Under £50,000 8](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under $100,000 52](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain)
 
 Near a city [Near Valencia 13](https://realhunt.co/cheap-houses/near-valencia) [Near Alicante 59](https://realhunt.co/cheap-houses/near-alicante)
 
@@ -17988,7 +17989,7 @@ How we choose these homes: a person reads every listing and checks its price, si
 
 These listings come from fotocasa.es (24), sell-2-go.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Spain](https://realhunt.co/alerts?country=Spain&max=100000)[Filter and sort these homes](https://realhunt.co/?country=Spain&price=100000#filters)[All 169 homes in Spain](https://realhunt.co/homes/spain)[See these homes on the map](https://realhunt.co/map?country=Spain&price=100000)
+[Email me new homes in Spain](https://realhunt.co/alerts?country=Spain&max=100000)[Filter and sort these homes](https://realhunt.co/?country=Spain&price=100000#filters)[All 168 homes in Spain](https://realhunt.co/homes/spain)[See these homes on the map](https://realhunt.co/map?country=Spain&price=100000)
 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method)
 
@@ -18004,9 +18005,9 @@ List last changed 14 October 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€59,000Two-apartment house with river swimming spots and geothermal heatTegsnäset, Västerbotten156 m² · 4 bed · €378/m² · 70 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/Dc-RMNwIPpv)
-- [Cheapest€67,200Through-flat with three bedrooms and a sunny balcony in MalmöApelgården, Malmö84 m² · 3 bed · €800/m² · 49 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/se-malmo-rosengard-67k-1678590)
-- [Most space for the money€98,100Bright 1929 flat with three bedrooms near the centre of LandskronaLandskrona, Skåne110 m² · 3 bed · €892/m² · 49 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/se-landskrona-98k-1673127)
+- [Best score€59,000Two-apartment house with river swimming spots and geothermal heatTegsnäset, Västerbotten156 m² · 4 bed · €378/m² · 71 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/Dc-RMNwIPpv)
+- [Cheapest€67,200Through-flat with three bedrooms and a sunny balcony in MalmöApelgården, Malmö84 m² · 3 bed · €800/m² · 50 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/se-malmo-rosengard-67k-1678590)
+- [Most space for the money€98,100Bright 1929 flat with three bedrooms near the centre of LandskronaLandskrona, Skåne110 m² · 3 bed · €892/m² · 50 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/se-landskrona-98k-1673127)
 
 RealHunt lists 4 apartments for sale in Sweden under €100,000 today, priced from €59,000 to €98,100. The cheapest costs €59,000: [Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv), in Tegsnäset (156 m², 4 bedrooms). The median price is €98,100 (€892/m²), against €72,000 (€800/m²) for the 37 homes we list in Sweden.
 
@@ -18034,10 +18035,10 @@ Top score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Sweden&price=100000)
 
-- [Score 92€59,000Two-apartment house with river swimming spots and geothermal heatTegsnäset, Västerbotten156 m² · 4 bed · €378/m² · 70 days on RealHuntCommunity fee not statedA flexible 156 m² house that can be one generous home or keep its current setup of two separate 3-room living areas, one per floor.](https://realhunt.co/deal/Dc-RMNwIPpv)
-- [Score 90€67,200Through-flat with three bedrooms and a sunny balcony in MalmöApelgården, Malmö84 m² · 3 bed · €800/m² · 49 days on RealHuntCommunity fee not statedAn 84 m² through-flat on the 6th floor with a lift and open views over the area: a spacious living and dining room, three good bedrooms, a fresh…](https://realhunt.co/deal/se-malmo-rosengard-67k-1678590)
-- [Score 86€98,100Bright 1929 flat with three bedrooms near the centre of LandskronaLandskrona, Skåne110 m² · 3 bed · €892/m² · 49 days on RealHuntCommunity fee not statedA 110 m² second-floor flat from 1929 a stone's throw from the centre of Landskrona: a large hall, three proper bedrooms, a big living room with a…](https://realhunt.co/deal/se-landskrona-98k-1673127)
-- [Score 85€98,100Stylish three-bedroom flat with a 2023 kitchenCentral Eslöv, Skåne90 m² · 3 bed · €1,090/m² · 49 days on RealHuntCommunity fee not statedA 90.5 m² ground-floor through-flat in the middle of Eslöv: a bright hall, a large living room, three bedrooms (one opening onto a balcony over a…](https://realhunt.co/deal/se-eslov-98k-1701202)
+- [Score 92€59,000Two-apartment house with river swimming spots and geothermal heatTegsnäset, Västerbotten156 m² · 4 bed · €378/m² · 71 days on RealHuntCommunity fee not statedA flexible 156 m² house that can be one generous home or keep its current setup of two separate 3-room living areas, one per floor.](https://realhunt.co/deal/Dc-RMNwIPpv)
+- [Score 90€67,200Through-flat with three bedrooms and a sunny balcony in MalmöApelgården, Malmö84 m² · 3 bed · €800/m² · 50 days on RealHuntCommunity fee not statedAn 84 m² through-flat on the 6th floor with a lift and open views over the area: a spacious living and dining room, three good bedrooms, a fresh…](https://realhunt.co/deal/se-malmo-rosengard-67k-1678590)
+- [Score 86€98,100Bright 1929 flat with three bedrooms near the centre of LandskronaLandskrona, Skåne110 m² · 3 bed · €892/m² · 50 days on RealHuntCommunity fee not statedA 110 m² second-floor flat from 1929 a stone's throw from the centre of Landskrona: a large hall, three proper bedrooms, a big living room with a…](https://realhunt.co/deal/se-landskrona-98k-1673127)
+- [Score 85€98,100Stylish three-bedroom flat with a 2023 kitchenCentral Eslöv, Skåne90 m² · 3 bed · €1,090/m² · 50 days on RealHuntCommunity fee not statedA 90.5 m² ground-floor through-flat in the middle of Eslöv: a bright hall, a large living room, three bedrooms (one opening onto a balcony over a…](https://realhunt.co/deal/se-eslov-98k-1701202)
 
 ### Compare the 4 homes, cheapest first
 
@@ -18142,9 +18143,9 @@ List last changed 4 October 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 59 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
-- [Cheapest€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 59 days on RealHunt](https://realhunt.co/deal/ch-salgesch-49k-76547)
-- [Most space for the money€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 59 days on RealHunt](https://realhunt.co/deal/ch-raron-70k-61979)
+- [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 60 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Cheapest€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 60 days on RealHunt](https://realhunt.co/deal/ch-salgesch-49k-76547)
+- [Most space for the money€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 60 days on RealHunt](https://realhunt.co/deal/ch-raron-70k-61979)
 
 RealHunt lists 4 cabins and cottages in Switzerland today, priced from €52,800 to €80,700. The cheapest costs €52,800: [Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547), in Salgesch (40 m², 1 bedroom). The median price is €74,900 (€1,614/m²), against €70,100 (€2,337/m²) for the 10 homes we list in Switzerland.
 
@@ -18172,10 +18173,10 @@ Top score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Switzerland)
 
-- [Score 82€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 59 days on RealHuntA renovated 1.5-room chalet of about 30 m² on a plot of around 150 m², with large sliding windows, a new kitchen and a shower room.](https://realhunt.co/deal/ch-lignieres-65k-24005)
-- [Score 85€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 59 days on RealHuntAbout 40 m² on a plot of around 180 m² at Camping Swissplage, with a winter garden, an outdoor seating area for barbecues and a garden shed.](https://realhunt.co/deal/ch-salgesch-49k-76547)
-- [Score 83€80,700Year-round wooden chalet with garden and pool access near Lake ZurichGommiswald, St. Gallen50 m² · 2 bed · €1,614/m² · 59 days on RealHuntTwo bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich.](https://realhunt.co/deal/ch-gommiswald-75k-93656)
-- [Score 81€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 59 days on RealHuntA 2.5-room chalet of about 48 m² in a quiet corner of the 4-star Camping Santa Monica in Raron, right on the stream, usable all year.](https://realhunt.co/deal/ch-raron-70k-61979)
+- [Score 82€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 60 days on RealHuntA renovated 1.5-room chalet of about 30 m² on a plot of around 150 m², with large sliding windows, a new kitchen and a shower room.](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Score 85€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 60 days on RealHuntAbout 40 m² on a plot of around 180 m² at Camping Swissplage, with a winter garden, an outdoor seating area for barbecues and a garden shed.](https://realhunt.co/deal/ch-salgesch-49k-76547)
+- [Score 83€80,700Year-round wooden chalet with garden and pool access near Lake ZurichGommiswald, St. Gallen50 m² · 2 bed · €1,614/m² · 60 days on RealHuntTwo bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich.](https://realhunt.co/deal/ch-gommiswald-75k-93656)
+- [Score 81€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 60 days on RealHuntA 2.5-room chalet of about 48 m² in a quiet corner of the 4-star Camping Santa Monica in Raron, right on the stream, usable all year.](https://realhunt.co/deal/ch-raron-70k-61979)
 
 ### Compare the 4 homes, cheapest first
 
@@ -18251,6 +18252,24 @@ These listings come from immoscout24.ch (4). RealHunt is not an estate agent and
 [Email me new homes in Switzerland](https://realhunt.co/alerts?country=Switzerland)[Filter and sort these homes](https://realhunt.co/?country=Switzerland#filters)[All 10 homes in Switzerland](https://realhunt.co/homes/switzerland)[See these homes on the map](https://realhunt.co/map?country=Switzerland)
 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method)
+
+
+---
+Source: https://realhunt.co/homes/france/page/11 (updated 2026-11-29)
+
+## Houses for sale in France: page 11
+
+Homes 301 to 301 of 301, best score first. The first page has the prices, costs and questions for the whole country.
+
+### Houses for sale in France: page 11
+
+[See these homes on the map](https://realhunt.co/map?country=France)
+
+- [Score 86€46,0003-bed stone house in the heart of a villageLe Lonzac, Nouvelle-Aquitaine3 bed · 71 days on RealHuntStone house in the center of a village : Le Lonzac, Nouvelle-Aquitaine Right in the heart of village life, this stone village house offers a…](https://realhunt.co/deal/Dc-ogTBIKeI)
+
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 300 of these 301 homes were checked against the original listing in the last 30 days.
+
+[First page](https://realhunt.co/homes/france)
 
 
 ## Every home on RealHunt (title | country | price | size | score | page)
@@ -18472,7 +18491,6 @@ These listings come from immoscout24.ch (4). RealHunt is not an estate agent and
 - Modernised 4-bedroom house with land and water in Stoense, Funen | Denmark | €93,100 | 160 m² | 90 | https://realhunt.co/deal/dk-stoense-udflytter-modernised-house-plot-93k
 - Move-in-ready 3-bedroom house with garage and lake in Lechința, Mureș County | Romania | €73,500 | 100 m² | 90 | https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k
 - Move-in-ready 2-bedroom house with hardwood floors and garage in Evansville, Indiana | United States | €144,635 | 108 m² | 90 | https://realhunt.co/deal/us-evansville-quiet-cul-de-sac-house-145k
-- Renovated 3-bedroom house with sea views and roof terrace in Vasilitsi, Messenia | Greece | €109,000 | 116 m² | 90 | https://realhunt.co/deal/gr-vasilitsi-renovated-house-sea-views-109k
 - Renovated 2-bedroom house with garden in Valkeakoski | Finland | €44,900 | 80 m² | 90 | https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k
 - Well maintained 1-bedroom house with garage and views in Podturn, Slovenia | Slovenia | €118,000 | 129 m² | 90 | https://realhunt.co/deal/si-podturn-well-maintained-house-views-118k
 - Well-maintained 2-bedroom house with sauna and fireplace in Pello | Finland | €49,000 | 95 m² | 90 | https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k
@@ -18839,7 +18857,6 @@ These listings come from immoscout24.ch (4). RealHunt is not an estate agent and
 - Semi-detached 6-bedroom house with garden and land in Cirey-sur-Vezouze, Lorraine | France | €105,000 | 148 m² | 86 | https://realhunt.co/deal/fr-cirey-sur-vezouze-semi-detached-family-house-garden-105k
 - Renovated 4-bedroom house with garden and views in Lichères-sur-Yonne, Burgundy | France | €120,000 | 161 m² | 86 | https://realhunt.co/deal/fr-licheres-sur-yonne-renovated-longere-garden-views-120k
 - Family house with private garden and large outbuilding in Saint-Léomer, Poitou-Charentes | France | €104,500 | 143 m² | 86 | https://realhunt.co/deal/fr-saint-leomer-family-house-private-garden-outbuilding-104k
-- Renovated stone house with patio and garage in Congosta de Vidriales, Zamora | Spain | €120,000 | 169 m² | 86 | https://realhunt.co/deal/es-congosta-de-vidriales-renovated-stone-house-patio-garage-120k
 - Fully furnished 4-bedroom country house with pool and land in Tabernas, Almería | Spain | €200,000 | 150 m² | 86 | https://realhunt.co/deal/es-tabernas-hunting-estate-country-house-pool-200k
 - Renovated two-storey house, fully furnished, 50 m from the sea in Afissos, Magnesia | Greece | €180,000 | 104 m² | 86 | https://realhunt.co/deal/gr-afissos-renovated-furnished-two-storey-house-180k
 - Renovated 3-bedroom country house with terrace and wood burner in Brigueil-le-Chantre, Vienne | France | €109,000 | 108 m² | 86 | https://realhunt.co/deal/fr-brigueil-le-chantre-renovated-country-house-wood-burner-109k

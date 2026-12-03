@@ -16,13 +16,13 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
 | diciembre de 2026 | 98 | 2 | 608.783 € |
-| noviembre de 2026 | 862 | 44 | 125.000 € |
+| noviembre de 2026 | 860 | 44 | 125.000 € |
 | octubre de 2026 | 296 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.366 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.364 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

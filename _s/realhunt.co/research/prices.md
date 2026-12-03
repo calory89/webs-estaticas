@@ -2,7 +2,7 @@
 
 Among the 16 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in Japan (€340/m²), Bulgaria (€690/m²), Denmark (€783/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Japan (€49,680) and Germany (€55,000).
 
-Medians of 1,366 listings in 30 countries, each checked by a person, on 3 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 1,364 listings in 30 countries, each checked by a person, on 3 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
 Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
@@ -25,12 +25,12 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 | Germany | 18 | €55,000 | €1,078 | 18 | 54 m² | €40,000 | €199,000 | 7 | 80 |
 | Poland | 35 | €75,398 | €1,122 | 35 | 65 m² | €49,707 | €226,337 | 21 | 86 |
 | Italy | 108 | €97,000 | €1,138 | 90 | 86 m² | €12,000 | €215,000 | 27 | 82 |
-| Spain | 172 | €125,000 | €1,231 | 169 | 96 m² | €39,000 | €348,000 | 44 | 84 |
+| Spain | 171 | €125,000 | €1,232 | 168 | 96 m² | €39,000 | €348,000 | 44 | 84 |
 | Thailand (small sample) | 4 | €76,700 | €1,237 | 4 | 140 m² | €60,392 | €139,500 | 3 | 92 |
 | Portugal | 37 | €142,900 | €1,264 | 37 | 110 m² | €48,000 | €200,000 | 18 | 83 |
 | Mexico | 12 | €98,621 | €1,354 | 12 | 78 m² | €50,575 | €216,600 | 5 | 86 |
 | Colombia (small sample) | 3 | €176,300 | €1,377 | 3 | 132 m² | €165,200 | €203,500 | 3 | 86 |
-| Greece | 69 | €130,000 | €1,397 | 68 | 93 m² | €68,000 | €210,000 | 29 | 87 |
+| Greece | 68 | €130,000 | €1,397 | 67 | 90 m² | €68,000 | €210,000 | 28 | 87 |
 | Czech Republic (small sample) | 3 | €159,600 | €1,464 | 3 | 109 m² | €130,900 | €179,700 | 3 | 84 |
 | Uruguay (small sample) | 6 | €164,607 | €1,568 | 6 | 115 m² | €93,425 | €186,300 | 4 | 85 |
 | United Kingdom (small sample) | 8 | €126,500 | €1,806 | 8 | 90 m² | €95,449 | €198,400 | 6 | 83 |
@@ -43,7 +43,7 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

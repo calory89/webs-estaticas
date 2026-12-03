@@ -16,13 +16,13 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/new-home
 | Month | Homes added | Countries | Median price |
 | --- | --- | --- | --- |
 | December 2026 | 98 | 2 | €608,783 |
-| November 2026 | 862 | 44 | €125,000 |
+| November 2026 | 860 | 44 | €125,000 |
 | October 2026 | 296 | 17 | €87,100 |
 | September 2026 | 110 | 10 | €59,000 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A home counts in the month it went up on RealHunt. A home that has since left the site is not counted, so the months before can only go down when homes leave.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).

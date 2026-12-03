@@ -15,7 +15,7 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/property
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 172 checked homes, https://realhunt.co/homes/spain
+RealHunt: 171 checked homes, https://realhunt.co/homes/spain
 
 ## Portugal
 
@@ -178,7 +178,7 @@ RealHunt: 11 checked homes, https://realhunt.co/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 69 checked homes, https://realhunt.co/homes/greece
+RealHunt: 68 checked homes, https://realhunt.co/homes/greece
 
 ## Croatia
 

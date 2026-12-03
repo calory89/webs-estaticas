@@ -15,7 +15,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 172 casas revisadas, https://realhunt.co/es/homes/spain
+RealHunt: 171 casas revisadas, https://realhunt.co/es/homes/spain
 
 ## Portugal
 
@@ -178,7 +178,7 @@ RealHunt: 11 casas revisadas, https://realhunt.co/es/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 69 casas revisadas, https://realhunt.co/es/homes/greece
+RealHunt: 68 casas revisadas, https://realhunt.co/es/homes/greece
 
 ## Croacia
 

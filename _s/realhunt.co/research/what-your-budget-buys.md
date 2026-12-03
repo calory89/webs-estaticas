@@ -2,7 +2,7 @@
 
 Between €50,001 and €100,000, the homes on RealHunt are largest in Denmark (median 132 m²), Sweden (median 108 m²), Japan (median 106 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 5 countries, most of them in Italy (32), Japan (16), Germany (7).
 
-From 1,366 listings checked by a person, 3 December 2026. A home counts in one price band only.
+From 1,364 listings checked by a person, 3 December 2026. A home counts in one price band only.
 
 Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
@@ -60,8 +60,8 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/what-you
 | --- | --- | --- | --- | --- | --- |
 | France | 212 | 124 m² | €1,078 | 3 | [Fully renovated 250 m² house from 1900 with five bedrooms in La Courtine, Creuse](https://realhunt.co/deal/fr-la-courtine-149k-115059), €149,000, score 89 |
 | Denmark | 112 | 152 m² | €800 | 4 | [Well-kept 6-bedroom house with garden and garage in Roslev, West Jutland](https://realhunt.co/deal/dk-roslev-brick-house-garden-114k), €113,900, score 93 |
-| Spain | 84 | 115 m² | €1,333 | 3 | [Renovated four-bedroom Alpujarra house with a sunny porch and sea and mountain views in Nechite](https://realhunt.co/deal/es-nechite-145k-256936), €145,000, score 91 |
-| Greece | 50 | 93 m² | €1,529 | 2 | [Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k), €109,000, score 93 |
+| Spain | 83 | 114 m² | €1,333 | 3 | [Renovated four-bedroom Alpujarra house with a sunny porch and sea and mountain views in Nechite](https://realhunt.co/deal/es-nechite-145k-256936), €145,000, score 91 |
+| Greece | 49 | 90 m² | €1,529 | 2 | [Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k), €109,000, score 93 |
 | Italy | 47 | 110 m² | €1,345 | 2 | [Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany](https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k), €105,000, score 89 |
 | Portugal | 30 | 120 m² | €1,286 | 3 | [In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k), €112,500, score 93 |
 | United States | 16 | 117 m² | €1,362 | 3 | [Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), €150,535, score 95 |
@@ -89,7 +89,7 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/what-you
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,366 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

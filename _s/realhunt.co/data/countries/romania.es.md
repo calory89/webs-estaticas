@@ -62,7 +62,7 @@ https://realhunt.co/es/deal/ro-masloc-family-house-garden-cellar-95k
 
 ### Casa de 3 dormitorios bien mantenida con jardín y bodega en Mășloc, Timiș
 
-89.000 € · Mășloc, Timiș · 165 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-11-28
+89.000 € · Mașloc, Timiș · 165 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-11-28
 
 Esta casa bien mantenida tiene 3 dormitorios, 1 baño y 4 habitaciones en 165 m² de superficie habitable. Cada habitación tiene suelo de parquet y su propia estufa de azulejos, a la que se accede desde un pasillo tipo veranda. En el exterior hay un jardín amplio con frutales y viñas, un patio pavimentado, un garaje, una cocina de verano con desván y una terraza. Se accede a una bodega rústica desde una de las habitaciones. La calefacción es de caldera de pellets con radiadores, y las ventanas son de PVC con doble acristalamiento. Precio 89.000 €, unos 539 €/m².
 

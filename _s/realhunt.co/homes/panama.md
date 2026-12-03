@@ -9,7 +9,7 @@ List last changed 29 November 2026. Jump to the homes
 
 3 homes from €90,139 median €143,859
 
-RealHunt lists 3 houses for sale in Panama today, priced from €90,139 to €145,680. The cheapest costs €90,139: [Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k), in David (179 m², 3 bedrooms). The median price is €143,859 (€504/m²), against €117,200 (€1,055/m²) for the 1366 homes on RealHunt in 30 countries.
+RealHunt lists 3 houses for sale in Panama today, priced from €90,139 to €145,680. The cheapest costs €90,139: [Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k), in David (179 m², 3 bedrooms). The median price is €143,859 (€504/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 3
@@ -32,15 +32,15 @@ Top score
 Buying costs
 2–4%
 
-Data of 2 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 3 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Panama)
 
-- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 4 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and landSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 4 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
-- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 3 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
+- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 5 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and landSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 5 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
+- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 4 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -112,7 +112,7 @@ About 2 to 4% on top of the price: Transfer tax (ITBI) of 2% of the higher of th
 
 By budget [Under €150,000 3](https://realhunt.co/homes/panama/under-150000)
 
-By country [France 301](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 169](https://realhunt.co/homes/spain) [United States 114](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 69](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 301](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 168](https://realhunt.co/homes/spain) [United States 114](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Uruguay 6](https://realhunt.co/homes/uruguay) [Cyprus 5](https://realhunt.co/homes/cyprus) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Brazil 3](https://realhunt.co/homes/brazil) [Colombia 3](https://realhunt.co/homes/colombia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 

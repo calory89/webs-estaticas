@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 172 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 172 homes is €125,000 (€1,231 per m², from the 169 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 3 December 2026, RealHunt lists 171 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 171 homes is €125,000 (€1,232 per m², from the 168 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 172 |
+| Homes on RealHunt | 171 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,231 (169 homes with a known size) |
+| Median price per m² | €1,232 (168 homes with a known size) |
 | Median size | 96 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 172 homes, best score first
+## The 171 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -447,14 +447,6 @@ https://realhunt.co/deal/es-villanueva-de-las-torres-renovated-house-balcony-air
 The house has been completely renovated, with new walls, floors, windows and doors. It is furnished, includes a fully equipped kitchen, and is ready to move in. The 169 square metre home has three bedrooms, an office, two bathrooms (one with a shower and one with a bathtub), two pantries and a boiler room. Heating is by oil. A large private rear patio offers space for dining, relaxing and barbecues, and a garage is included. The house sits on a quiet residential street with all services nearby, in Ayoó de Vidriales, Zamora. Asking €120,000, about €710/m².
 
 https://realhunt.co/deal/es-ayoo-de-vidriales-renovated-village-house-120k
-
-### Renovated stone house with patio and garage in Congosta de Vidriales, Zamora
-
-€120,000 · Congosta de Vidriales, Zamora · 169 m² · 3 bedrooms · RealHunt score 86 · added 2026-11-27
-
-Completely renovated, furnished and ready to move in, with new walls, floors, windows and doors. The house has 169 square metres built, a kitchen-living room, three bedrooms, an office, two bathrooms and two pantries. It has a large private rear patio, a garage and oil heating. It stands on a quiet residential street in a village with all services nearby. Congosta de Vidriales is in the province of Zamora. Asking €120,000, about €710/m².
-
-https://realhunt.co/deal/es-congosta-de-vidriales-renovated-stone-house-patio-garage-120k
 
 ### Village house with wooden beams and covered terrace in Jijona, Alicante
 

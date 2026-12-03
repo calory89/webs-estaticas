@@ -730,11 +730,11 @@ Piso de 2 dormitorios y 2 baños de 1.036 pies cuadrados con planta flexible par
 
 https://realhunt.co/es/deal/us-doral-8290-236-285k
 
-### Condo de 2 dormitorios con ladrillo visto y chimenea cerca de The 606, Logan Square, Chicago
+### Condo de 2 dormitorios con ladrillo visto y chimenea cerca del parque lineal 606, Logan Square, Chicago
 
 274.961 € · Logan Square, Chicago, Illinois · 104 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-02
 
-Un condo de 2 dormitorios y 2 baños cerca del sendero The 606 y Mozart Park: mucha luz, ladrillo visto, suelos de madera y chimenea de gas. Techo nuevo en 2026 y calentadores de agua nuevos en 2025; Metra y autobuses a la puerta. HOA aproximadamente 497 dólares al mes.
+Un condo de 2 dormitorios y 2 baños cerca del parque lineal 606 y Mozart Park: mucha luz, ladrillo visto, suelos de madera y chimenea de gas. Techo nuevo en 2026 y calentadores de agua nuevos en 2025; Metra y autobuses a la puerta. HOA aproximadamente 497 dólares al mes.
 
 https://realhunt.co/es/deal/us-chicago-logan-square-1951-300k
 

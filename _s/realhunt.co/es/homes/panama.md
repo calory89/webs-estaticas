@@ -9,7 +9,7 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 90.139 € mediana 143.859 €
 
-RealHunt tiene hoy 3 casas en venta en Panamá, con precios de 90.139 € a 145.680 €. La más barata cuesta 90.139 €: [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k), en David (179 m², 3 dormitorios). El precio mediano es de 143.859 € (504 €/m²), frente a 117.200 € (1.055 €/m²) de las 1366 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 3 casas en venta en Panamá, con precios de 90.139 € a 145.680 €. La más barata cuesta 90.139 €: [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k), en David (179 m², 3 dormitorios). El precio mediano es de 143.859 € (504 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 3
@@ -32,15 +32,15 @@ Mejor nota
 Gastos de compra
 2–4%
 
-Datos del 2 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 3 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Panama)
 
-- [Nota 95Nueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardínDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 4 días en RealHuntEsta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio.](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [Nota 91Nueva143.859 €Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terrenoSorá, Panamá Oeste307 m² · 3 dorm. · 469 €/m² · 4 días en RealHuntEsta casa lista para entrar a vivir en Sorá está amueblada por completo.](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k)
-- [Nota 89Nueva145.680 €Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, PanamáSan Carlos265 m² · 3 dorm. · 550 €/m² · 3 días en RealHuntEsta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023.](https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
+- [Nota 95Nueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardínDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 5 días en RealHuntEsta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio.](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [Nota 91Nueva143.859 €Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terrenoSorá, Panamá Oeste307 m² · 3 dorm. · 469 €/m² · 5 días en RealHuntEsta casa lista para entrar a vivir en Sorá está amueblada por completo.](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k)
+- [Nota 89Nueva145.680 €Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, PanamáSan Carlos265 m² · 3 dorm. · 550 €/m² · 4 días en RealHuntEsta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023.](https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -112,7 +112,7 @@ Alrededor de un 2 a 4 % además del precio: Impuesto de transferencia (ITBI) de
 
 Por presupuesto [Menos de 150.000 € 3](https://realhunt.co/es/homes/panama/under-150000)
 
-Por país [Francia 301](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 169](https://realhunt.co/es/homes/spain) [Estados Unidos 114](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 69](https://realhunt.co/es/homes/greece) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 35](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 27](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Uruguay 6](https://realhunt.co/es/homes/uruguay) [Chipre 5](https://realhunt.co/es/homes/cyprus) [Eslovenia 5](https://realhunt.co/es/homes/slovenia) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Brasil 3](https://realhunt.co/es/homes/brazil) [Colombia 3](https://realhunt.co/es/homes/colombia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Francia 301](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 168](https://realhunt.co/es/homes/spain) [Estados Unidos 114](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 68](https://realhunt.co/es/homes/greece) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 35](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 27](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Uruguay 6](https://realhunt.co/es/homes/uruguay) [Chipre 5](https://realhunt.co/es/homes/cyprus) [Eslovenia 5](https://realhunt.co/es/homes/slovenia) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Brasil 3](https://realhunt.co/es/homes/brazil) [Colombia 3](https://realhunt.co/es/homes/colombia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 3 de estas 3 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 

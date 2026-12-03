@@ -36,7 +36,7 @@ Tax on rental income: Non-residents pay Greek tax on Greek rental income at 15% 
 - [€85,000 · Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi](https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k) · Katsidoni, Lasithi · score 92 · 96 m² · 3 bed
 - [€80,000 · Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k) · Mikropoli, Drama · score 92 · 148 m² · 3 bed
 
-[All 69 homes in Greece](https://realhunt.co/homes/greece)
+[All 68 homes in Greece](https://realhunt.co/homes/greece)
 
 [Costs, taxes and sources for Greece](https://realhunt.co/costs/greece) · [Buying-cost calculator for Greece](https://realhunt.co/buying-costs/greece) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

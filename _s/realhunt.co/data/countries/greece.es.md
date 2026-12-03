@@ -1,6 +1,6 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 69 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 69 casas es de 130.000 € (1.397 € por m², calculado con las 68 casas de superficie conocida); la más barata cuesta 68.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 3 de diciembre de 2026, RealHunt publica 68 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 68 casas es de 130.000 € (1.397 € por m², calculado con las 67 casas de superficie conocida); la más barata cuesta 68.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 69 |
+| Casas en RealHunt | 68 |
 | Precio de salida mediano | 130.000 € |
-| Precio mediano por m² | 1.397 € (68 casas de superficie conocida) |
-| Superficie mediana | 93 m² |
+| Precio mediano por m² | 1.397 € (67 casas de superficie conocida) |
+| Superficie mediana | 90 m² |
 | La más barata y la más cara | 68.000 € · 210.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 5,5–7% del precio (cifras de 2026) |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/greece
 
-## Las 69 casas, de mejor a peor nota
+## Las 68 casas, de mejor a peor nota
 
 ### Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia
 
@@ -167,14 +167,6 @@ https://realhunt.co/es/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k
 Se trata de una casa tradicional de piedra en Achladia, con unos 95 m2 de superficie habitable. Tiene tres dormitorios, uno con entrada independiente, y un baño. El salón cuenta con chimenea, y un patio conduce a una terraza en la azotea con vistas al mar y a las montañas. La parcela tiene 114 m2. Dispone de paneles solares y calefacción central, el mar está a 8 km y todos los servicios están conectados. Precio 86.000 €, unos 905 €/m².
 
 https://realhunt.co/es/deal/gr-achladia-traditional-stone-house-sea-views-86k
-
-### Casa renovada de 3 dormitorios con vistas al mar y azotea en Vasilitsi, Mesenia
-
-109.000 € · Vasilitsi, Messenia · 116 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-29
-
-Esta casa de dos plantas tiene 116 m2 habitables sobre una parcela de 77 m2. Fue construida en 1980 y renovada en 2005, y cuenta con 3 dormitorios, 2 cocinas, 2 salones y 2 baños. En la planta superior hay una terraza cubierta de 12 m2, y una azotea ofrece vistas al mar y a las montañas. El interior tiene suelos de azulejo y madera, aire acondicionado, ventanas de doble acristalamiento y electrodomésticos. Se accede por una carretera asfaltada y la casa está a 2,8 km de la playa de Memi y a 3,2 km de la playa de Ammoudi. Precio €109.000, unos €940/m².
-
-https://realhunt.co/es/deal/gr-vasilitsi-renovated-house-sea-views-109k
 
 ### Casa tradicional de 3 dormitorios de dos plantas con vistas al mar en Tourloti, Creta
 

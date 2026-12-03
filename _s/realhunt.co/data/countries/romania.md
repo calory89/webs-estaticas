@@ -62,7 +62,7 @@ https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
 
 ### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
 
-€89,000 · Mășloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
+€89,000 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
 
 This well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space. Each room has parquet flooring and its own tiled stove, reached through a veranda-style hallway. Outside, you will find a large garden with fruit trees and grapevines, a paved courtyard, a garage, a summer kitchen with an attic and a terrace. A rustic cellar is accessed from one of the rooms. Heating is provided by a pellet boiler with radiators, and the windows are double glazed PVC. Asking €89,000, about €539/m².
 

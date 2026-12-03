@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 - [85.000 € · Casa reformada de 3 dormitorios con terraza y vistas a la montaña en Katsidoni, Lasithi](https://realhunt.co/es/deal/gr-katsidoni-renovated-house-mountain-views-85k) · Katsidoni, Lasithi · nota 92 · 96 m² · 3 dorm.
 - [80.000 € · Casa renovada de 3 dormitorios con jardín y chimenea en Mikropoli, Drama](https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k) · Mikropoli, Drama · nota 92 · 148 m² · 3 dorm.
 
-[Las 69 casas en Grecia](https://realhunt.co/es/homes/greece)
+[Las 68 casas en Grecia](https://realhunt.co/es/homes/greece)
 
 [Gastos, impuestos y fuentes de Grecia](https://realhunt.co/es/costs/greece) · [Calculadora de gastos de compra para Grecia](https://realhunt.co/es/buying-costs/greece) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
