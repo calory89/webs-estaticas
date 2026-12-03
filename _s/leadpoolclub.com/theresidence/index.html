@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Residence · Unlimited leads. Only you in your zone. · LeadPool Club</title>
-<meta name="description" content="One real estate agent per zone. Unlimited access to the best AI-qualified buyer leads in your zone, €1M+ in Meta ads guaranteed by contract, and a beach cabin in Karimunjawa for 70 years. $69,500.">
+<meta name="description" content="One real estate agent per zone. Unlimited access to the best AI-qualified buyer leads in your zone, €1M+ in Meta ads guaranteed by contract, and a beach cabin in Karimunjawa for 70 years that earns you 70% of its rental income. $69,500.">
 <link rel="canonical" href="https://leadpoolclub.com/theresidence/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leadpoolclub.com/theresidence/">
 <meta property="og:title" content="Unlimited leads. Only you in your zone. · The Residence by LeadPool Club">
-<meta property="og:description" content="One agent per zone. AI finds, qualifies and sends you the buyers. €1M+ in ads by contract. Is your zone still free?">
+<meta property="og:description" content="One agent per zone. AI finds, qualifies and sends you the buyers. €1M+ in ads by contract. A beach cabin that pays you 70% of its rent. Is your zone still free?">
 <meta property="og:image" content="https://leadpoolclub.com/theresidence/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080a">
@@ -218,13 +218,106 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
 }
 @media (max-width:560px){.dash{padding:18px}.dash .feed{font-size:11.5px}.feed .row{padding:8px 12px;gap:10px}.kp b{font-size:21px}.board{grid-template-columns:1fr 1fr;gap:8px}.city{font-size:13.5px;padding:11px 10px}.city small{font-size:9px;padding:2px 6px}.nav .logo{font-size:13px}.ai{grid-template-columns:1fr}.isl{grid-auto-rows:150px}.fbox{padding:22px}}
 @media (prefers-reduced-motion:reduce){.marq .t{animation:none}.rv{opacity:1;transform:none}}
+
+/* ===== v4 additions ===== */
+[hidden]{display:none!important}
+.hero h1 .zn{display:block;font-size:.42em;letter-spacing:-.02em;font-weight:700;color:#fff;opacity:.92;margin-bottom:10px}
+.counter{display:inline-flex;gap:10px;align-items:center;margin-top:18px;font-size:14px;color:#e6e3dc}
+.counter b{color:var(--teal)}
+/* rent */
+.rent{background:linear-gradient(180deg,var(--bg),#0b0f10)}
+.rentg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.seventy{font-size:clamp(120px,17vw,230px);line-height:.8;font-weight:900;letter-spacing:-.07em}
+.rsteps{display:grid;gap:12px;margin-top:28px}
+.rimg{border-radius:28px;overflow:hidden;border:1px solid var(--line);position:relative;aspect-ratio:4/5}
+.rimg img{width:100%;height:100%;object-fit:cover}
+.rimg .tag2{position:absolute;left:16px;top:16px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.6);padding:6px 10px;border-radius:999px;color:var(--gold)}
+.rimg .stat2{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(10,11,13,.78);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;justify-content:space-between;gap:10px}
+.rimg .stat2 b{font-size:22px;letter-spacing:-.02em}.rimg .stat2 span{display:block;font-size:12px;color:var(--mut)}
+/* map */
+.mapw{position:relative;margin-top:44px;border-radius:28px;border:1px solid var(--line);background:radial-gradient(800px 300px at 50% 100%,rgba(94,230,200,.06),transparent),#0b0c0f;padding:18px;overflow:hidden}
+.map{position:relative;width:100%;aspect-ratio:1000/520}
+.map img{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--teal);border:0;cursor:pointer;box-shadow:0 0 0 3px rgba(94,230,200,.18);transition:transform .15s;padding:0}
+.pin:hover,.pin.on{transform:scale(1.7);background:var(--gold);box-shadow:0 0 0 4px rgba(226,189,115,.25);z-index:3}
+.pin.kj{background:#fff;width:14px;height:14px;margin:-7px 0 0 -7px;box-shadow:0 0 0 6px rgba(255,255,255,.15),0 0 30px 6px rgba(226,189,115,.5);cursor:default}
+.kjl{position:absolute;transform:translate(10px,-50%);font-size:11px;font-weight:700;white-space:nowrap;color:#fff;background:rgba(0,0,0,.6);padding:3px 8px;border-radius:999px}
+.tip{position:absolute;z-index:5;pointer-events:none;transform:translate(-50%,-130%);background:#fff;color:#111;font-size:12.5px;font-weight:700;padding:6px 10px;border-radius:10px;white-space:nowrap;opacity:0;transition:opacity .15s}
+.tip.show{opacity:1}
+.maplg{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:12px;font-size:13px;color:var(--mut);padding:0 6px}
+.maplg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+/* calculator */
+.calc{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;margin-top:48px}
+.cin,.cout{border-radius:28px;padding:32px;border:1px solid var(--line);background:var(--bg2)}
+.cout{background:linear-gradient(160deg,rgba(226,189,115,.14),rgba(94,230,200,.06));border-color:rgba(226,189,115,.4)}
+.cur{display:inline-flex;background:#0a0b0e;border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:24px}
+.cur button{border:0;background:transparent;color:#bdb9b0;font:inherit;font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px;cursor:pointer}
+.cur button.on{background:var(--gold);color:#141006}
+.fld{margin-bottom:22px}
+.fld .lab{display:flex;justify-content:space-between;font-size:14px;color:#cfcbc2;margin-bottom:10px;font-weight:600}
+.fld .lab b{color:#fff;font-size:16px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:999px;background:#25282e;padding:0;border:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--gold);border:3px solid #141006;cursor:pointer}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--gold);border:3px solid #141006;cursor:pointer}
+input[type=range]:focus{box-shadow:none}
+.big2{font-size:clamp(44px,5.4vw,72px);font-weight:900;letter-spacing:-.05em;line-height:1}
+.ol{color:#cfcbc2;font-size:14px;margin-top:6px}
+.orow{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.orow:last-of-type{border:0}
+.orow b{text-align:right}
+.payback{margin-top:20px;padding:18px;border-radius:18px;background:rgba(0,0,0,.35);border:1px solid rgba(94,230,200,.3);font-size:17px}
+.payback b{color:var(--teal)}
+.disc{font-size:12px;color:var(--mut);margin-top:14px}
+/* sample lead */
+.leadcard{margin-top:16px;border-radius:22px;border:1px solid var(--line);background:#0a0b0e;padding:24px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
+.av{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--gold),var(--teal));display:grid;place-items:center;font-weight:900;color:#111}
+.lc1 b{font-size:18px}.lc1 div{color:var(--mut);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:12.5px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.score{text-align:center}.score b{font-size:38px;font-weight:900;color:var(--teal);letter-spacing:-.04em;display:block;line-height:1}.score span{font-size:11px;color:var(--mut);letter-spacing:.1em}
+/* resale */
+.resale{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px;counter-reset:r}
+.rs{border-radius:20px;padding:24px;background:var(--bg2);border:1px solid var(--line)}
+.rs:before{counter-increment:r;content:"0" counter(r);font-weight:900;color:var(--gold);font-size:14px;letter-spacing:.08em}
+.rs b{display:block;font-size:18px;margin:10px 0 6px}.rs p{color:#aeaba3;font-size:15px}
+/* trust */
+.trustg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.tr{border-radius:22px;padding:26px;background:var(--bg2);border:1px solid var(--line)}
+.tr h4{font-size:19px;margin:12px 0 6px}.tr p{color:#aeaba3;font-size:15px}
+.tr .ic{font-size:22px}
+/* form steps */
+.stp{display:flex;gap:8px;margin-bottom:20px}
+.stp span{flex:1;height:4px;border-radius:4px;background:#25282e}
+.stp span.on{background:var(--gold)}
+.hold{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;border:1px solid rgba(94,230,200,.3);background:rgba(94,230,200,.05);cursor:pointer;font-size:14.5px;color:#d9d6ce}
+.hold input{width:20px;height:20px;margin-top:1px;accent-color:#5ee6c8;flex:none}
+.back{background:none;border:0;color:var(--mut);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline}
+.nexts{display:grid;gap:10px;margin-top:22px;text-align:left}
+.nexts div{display:flex;gap:12px;padding:14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);font-size:15px}
+.nexts b{color:var(--gold)}
+/* exit modal */
+.modal{position:fixed;inset:0;z-index:100;display:none;place-items:center;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);padding:20px}
+.modal.show{display:grid}
+.mbox{max-width:480px;width:100%;border-radius:28px;padding:32px;background:#121418;border:1px solid rgba(226,189,115,.4);position:relative}
+.mbox h3{font-size:30px;letter-spacing:-.03em;line-height:1.05;margin-bottom:10px}
+.mbox p{color:#c3c0b8;margin-bottom:18px}
+.mbox .x{position:absolute;right:16px;top:12px;background:none;border:0;color:#999;font-size:26px;cursor:pointer}
+.mbox form{display:grid;gap:10px}
+@media (max-width:960px){
+ .rentg,.calc{grid-template-columns:1fr}
+ .resale,.trustg{grid-template-columns:1fr 1fr}
+ .leadcard{grid-template-columns:auto 1fr}.score{grid-column:span 2;text-align:left;display:flex;gap:10px;align-items:baseline}
+ .rimg{aspect-ratio:4/3}
+ .pin{width:8px;height:8px;margin:-4px 0 0 -4px}
+}
+@media (max-width:560px){.resale,.trustg{grid-template-columns:1fr}.cin,.cout{padding:22px}.mapw{padding:8px}}
 </style>
 </head>
 <body>
 
 <nav class="nav">
   <a class="logo" href="/">LeadPool <span>Club</span> · The Residence</a>
-  <div class="links"><a href="#what">What it is</a><a href="#how">How it works</a><a href="#zones">Zones</a><a href="#island">The island</a><a href="#price">Price</a></div>
+  <div class="links"><a href="#what">What it is</a><a href="#zones">Zones</a><a href="#roi">ROI</a><a href="#island">The island</a><a href="#price">Price</a></div>
   <a class="btn sm" href="#apply">Claim your zone</a>
 </nav>
 
@@ -232,11 +325,11 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
   <img class="poster" src="/theresidence/poster.jpg" alt="">
   <video autoplay muted loop playsinline preload="auto" poster="/theresidence/poster.jpg"><source src="/theresidence/island.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <span class="pill"><span class="dot"></span>Applications open · 320 zones worldwide</span>
-    <h1>Unlimited leads.<br><span class="serif grad">Only you in your zone.</span></h1>
-    <p class="lead">The Residence by LeadPool Club gives <b>one real estate agent per zone</b> unlimited access to the best buyer leads in that zone. Found and qualified by our AI. Backed by <b>€1M+ in ads, guaranteed by contract</b>. With a beach cabin on our island in Indonesia, for 70 years.</p>
-    <div class="ctas"><a class="btn" href="#apply">Is my zone still free? →</a><a class="btn ghost" href="#what">See how it works</a></div>
-    <div class="trust"><span>1 agent per zone</span><span>1,000+ qualified leads / year minimum</span><span>€1M+ in ads by contract</span><span>Resell any time</span></div>
+    <span class="pill"><span class="dot"></span><span id="pilltxt">Applications open · founding members being selected</span></span>
+    <h1><span class="zn" id="zn" hidden></span>Unlimited leads.<br><span class="serif grad">Only you in your zone.</span></h1>
+    <p class="lead">The Residence by LeadPool Club gives <b>one real estate agent per zone</b> unlimited access to the best buyer leads in that zone, found and qualified by our AI and backed by <b>€1M+ in ads, guaranteed by contract</b>. Plus a beach cabin in Indonesia for 70 years that <b>pays you 70% of its rent</b> when you're not there.</p>
+    <div class="ctas"><a class="btn" href="#apply" id="herocta">Is my zone still free? →</a><a class="btn ghost" href="#roi">Calculate my ROI</a></div>
+    <div class="counter"><span class="dot"></span><span><b>320</b> of 320 zones open · USA · Europe · Middle East · Asia-Pacific</span></div>
   </div>
   <div class="vlabel">Karimunjawa, Indonesia · renders of the planned cabins + photos of the island</div>
 </header>
@@ -250,8 +343,8 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <p class="sub rv">Selling is the hardest part of any real estate business. We made it the easiest one.</p>
     <div class="pillars">
       <div class="pl nopic rv"><div class="big1 grad">∞</div><div class="n">01</div><h3>Unlimited access to the best leads</h3><p>Every qualified buyer our AI and our ads find for your zone goes to you. No cap. No fee per lead.</p></div>
-      <div class="pl nopic rv"><div class="big1 grad">1</div><div class="n">02</div><h3>Only you in your zone</h3><p>One member per zone. Never two. Your competitors can't buy in once your zone is taken.</p></div>
-      <div class="pl rv"><img src="/theresidence/r-cabin.webp" alt="Render of a beach cabin in Karimunjawa" loading="lazy"><div class="n">03</div><h3>Your beach cabin. 70 years.</h3><p>One of 320 cabins on our island in Karimunjawa. 365 nights a year. Rent it out when you're away.</p></div>
+      <div class="pl nopic rv"><div class="big1 grad">1</div><div class="n">02</div><h3>Only you in your zone</h3><p>One member per zone. Never two. Once your zone is taken, your competitors can't get in.</p></div>
+      <div class="pl rv"><img src="/theresidence/r-cabin.webp" alt="Render of a beach cabin in Karimunjawa" loading="lazy"><div class="n">03</div><h3>A beach cabin that pays you</h3><p>70 years, 365 nights. When you're away we rent it and pay you 70% of what it earns.</p></div>
     </div>
   </div>
 </section>
@@ -271,8 +364,8 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
         <li>You're the only member in your zone</li>
         <li>€1M+ in ads works for the members, by contract</li>
         <li>AI qualifies every lead before it reaches you</li>
-        <li>319 members abroad send you their clients for your zone</li>
-        <li>You're our partner: knowledge, contacts and deals shared</li></ul></div>
+        <li>Members in other zones send you their clients for your zone</li>
+        <li>Your cabin earns while you work</li></ul></div>
     </div>
   </div>
 </section>
@@ -290,12 +383,20 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
         <div class="st"><div class="i">4</div><div><b>Close, with full transparency</b><span>Every lead, every euro of ads and every result in a shared CRM.</span></div></div>
       </div>
     </div>
-    <div class="dash rv" aria-hidden="true">
-      <div class="dh"><div><div class="dt">YOUR ZONE</div><div class="dz">Miami · Brickell</div></div><span class="ex">● Exclusive</span></div>
-      <div class="kp"><div><b id="k1">1,248</b><span>leads this year</span></div><div><b>87%</b><span>qualified by AI</span></div><div><b>0</b><span>other agents</span></div></div>
-      <div class="dl">INCOMING · QUALIFIED</div>
-      <div class="feed" id="feed"></div>
-      <div class="dn">Example dashboard · illustration</div>
+    <div class="rv">
+      <div class="dash" aria-hidden="true">
+        <div class="dh"><div><div class="dt">YOUR ZONE</div><div class="dz" id="dz">Miami · Brickell</div></div><span class="ex">● Exclusive</span></div>
+        <div class="kp"><div><b id="k1">1,248</b><span>leads this year</span></div><div><b>87%</b><span>qualified by AI</span></div><div><b>0</b><span>other agents</span></div></div>
+        <div class="dl">INCOMING · QUALIFIED</div>
+        <div class="feed" id="feed"></div>
+        <div class="dn">Example dashboard · illustration</div>
+      </div>
+      <div class="leadcard" aria-hidden="true">
+        <div class="av">JM</div>
+        <div class="lc1"><b>James M. · from London</b><div>Wants a 2-bed condo with sea view in your zone</div>
+          <div class="chips"><span>Budget $650k–800k</span><span>Mortgage pre-approved</span><span>Buying in 2–3 months</span><span>Consent ✓</span></div></div>
+        <div class="score"><b>92</b><span>AI SCORE</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -310,7 +411,7 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <div class="rv">
       <p class="sub">We commit, in your membership contract, to invest more than one million euros in Meta ads to generate buyer leads for the members' zones. Not a promise on a slide. A clause you sign.</p>
       <div class="chk">
-        <div>100% legal leads: every person fills in a form and agrees to be contacted</div>
+        <div>100% legal leads: every person fills in a form and agrees to be contacted (GDPR / CCPA compliant)</div>
         <div>Campaigns in many countries and languages, aimed at buyers for each zone</div>
         <div>Minimum 1,000+ qualified leads per member, every year</div>
         <div>Spend and results visible in the CRM, live</div>
@@ -335,16 +436,64 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
 
 <section class="zones" id="zones">
   <div class="wrap">
-    <div class="kick rv">One agent per zone</div>
-    <h2 class="rv">We don't sell spots. <span class="serif grad">We choose partners.</span></h2>
-    <p class="sub rv">A zone is a city, or a district in the biggest cities. We review every application and choose the agent or developer who adds the most, because you invest with us and become our partner.</p>
-    <div class="zonenote">
-      <div class="rv"><b>You invest with us</b><span>So we win when you win. Real partners, not customers.</span></div>
-      <div class="rv"><b>We exchange everything</b><span>Knowledge, contacts and leads between 320 zones.</span></div>
-      <div class="rv"><b>Clients flow between zones</b><span>A buyer in Dubai who wants Miami goes to our Miami member. And back.</span></div>
+    <div class="kick rv">One agent per zone · worldwide</div>
+    <h2 class="rv">Pick your zone <span class="serif grad">before someone else does.</span></h2>
+    <p class="sub rv">A zone is a city, or a district in the biggest cities. We choose the agent or developer who adds the most, because you invest with us and become our partner: we exchange knowledge, contacts and leads. A buyer in Dubai who wants Miami goes to our Miami member. And back.</p>
+    <div class="mapw rv">
+      <div class="map" id="map"><img src="/theresidence/world.svg" alt="" loading="lazy"><div class="tip" id="tip"></div></div>
+      <div class="maplg"><span><i style="background:var(--teal)"></i>Open zone · click to claim</span><span><i style="background:#fff"></i>The Residence · Karimunjawa</span><span>Showing featured cities · all 320 zones on request</span></div>
     </div>
     <div class="board" id="board"></div>
     <p class="sub" style="font-size:15px;margin-top:18px">Don't see your zone? Apply anyway and tell us where you sell.</p>
+  </div>
+</section>
+
+<section id="roi">
+  <div class="wrap">
+    <div class="kick rv">Your numbers</div>
+    <h2 class="rv">How fast does it <span class="serif grad">pay for itself?</span></h2>
+    <p class="sub rv">Move the sliders with your own market and see how many closings pay it back, plus what your cabin earns while you work.</p>
+    <div class="calc rv">
+      <div class="cin">
+        <div class="cur" id="cur"><button data-c="USD" class="on">USD $</button><button data-c="EUR">EUR €</button><button data-c="GBP">GBP £</button><button data-c="SGD">SGD S$</button></div>
+        <div class="fld"><div class="lab">Average sale price in your zone <b id="vPrice"></b></div><input type="range" id="sPrice" min="150000" max="3000000" step="25000" value="600000"></div>
+        <div class="fld"><div class="lab">Your commission per sale <b id="vComm"></b></div><input type="range" id="sComm" min="1" max="6" step="0.25" value="2.5"></div>
+        <div class="fld"><div class="lab">Closing rate on qualified leads <b id="vRate"></b></div><input type="range" id="sRate" min="0.1" max="3" step="0.1" value="0.5"></div>
+        <div class="fld"><div class="lab">Nights your cabin is rented per year <b id="vNights"></b></div><input type="range" id="sNights" min="0" max="300" step="10" value="150"></div>
+        <div class="fld" style="margin-bottom:0"><div class="lab">Average nightly rate <b id="vRateN"></b></div><input type="range" id="sNightly" min="40" max="250" step="5" value="90"></div>
+      </div>
+      <div class="cout">
+        <div class="ol">Your estimated extra commission per year</div>
+        <div class="big2" id="oTotal"></div>
+        <div style="margin-top:18px">
+          <div class="orow"><span>Qualified leads / year (minimum)</span><b>1,000</b></div>
+          <div class="orow"><span>Estimated closings</span><b id="oClose"></b></div>
+          <div class="orow"><span>Commission per closing</span><b id="oPer"></b></div>
+          <div class="orow"><span>Your 70% of the cabin's rent</span><b id="oRent"></b></div>
+          <div class="orow"><span>Membership</span><b id="oPrice"></b></div>
+        </div>
+        <div class="payback" id="oPay"></div>
+        <p class="disc">Estimate based on your inputs, for illustration only. Not a promise of income. Prices billed in USD; other currencies are approximate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rent" id="rent" style="padding-top:0">
+  <div class="wrap rentg">
+    <div class="rv">
+      <div class="kick">When you're not there</div>
+      <div class="seventy grad">70%</div>
+      <h2 style="margin-top:14px">We rent your cabin. <span class="serif grad">You keep 70%.</span></h2>
+      <p class="sub">Use it whenever you want, 365 nights a year. The nights you don't, we rent it to travellers and pay you 70% of the rental income. We handle bookings, guests, cleaning and maintenance.</p>
+      <div class="rsteps">
+        <div class="st"><div class="i">1</div><div><b>Block your dates</b><span>In your member area. Your nights always come first.</span></div></div>
+        <div class="st"><div class="i">2</div><div><b>We rent the rest</b><span>Bookings, guests, cleaning: all handled by our team on the island.</span></div></div>
+        <div class="st"><div class="i">3</div><div><b>You get paid 70%</b><span>Every booking visible in your dashboard. The $95/month maintenance can come straight out of it.</span></div></div>
+      </div>
+    </div>
+    <div class="rimg rv"><img src="/theresidence/r-cabin-w.webp" alt="Render of a cabin terrace" loading="lazy"><span class="tag2">Render</span>
+      <div class="stat2"><div><span>Your share</span><b>70%</b></div><div><span>Our share</span><b>30%</b></div><div><span>Your nights</span><b>Unlimited</b></div></div></div>
   </div>
 </section>
 
@@ -359,7 +508,7 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
       <figure class="g3 rv"><img src="/theresidence/k-island.webp" alt="Karimunjawa from the air" loading="lazy"><figcaption><i>Real</i>Karimunjawa from above</figcaption></figure>
       <figure class="g4 rv"><img src="/theresidence/r-path.webp" alt="Render of the garden path between cabins" loading="lazy"><figcaption><i>Render</i>Garden paths</figcaption></figure>
       <figure class="g5 rv"><img src="/theresidence/k-sunset.webp" alt="Sunset from our land" loading="lazy"><figcaption><i>Real</i>Sunset from our land</figcaption></figure>
-      <figure class="g3 rv"><img src="/theresidence/r-cabin-w.webp" alt="Render of a cabin terrace" loading="lazy"><figcaption><i>Render</i>Private terrace</figcaption></figure>
+      <figure class="g3 rv"><img src="/theresidence/r-row.webp" alt="Render of the cabin row" loading="lazy"><figcaption><i>Render</i>Beachfront row</figcaption></figure>
       <figure class="g4 rv"><img src="/theresidence/r-night.webp" alt="Render of the cabins at night" loading="lazy"><figcaption><i>Render</i>Cabin row at night</figcaption></figure>
       <figure class="g5 rv"><img src="/theresidence/r-ocean.webp" alt="Render of the archipelago" loading="lazy"><figcaption><i>Render</i>The archipelago</figcaption></figure>
     </div>
@@ -373,10 +522,25 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <div class="perks">
       <div class="pk hl rv"><div class="ic">∞</div><h4>Unlimited leads in your zone</h4><p>All the qualified buyers we generate for your zone. Minimum 1,000+ a year.</p></div>
       <div class="pk hl rv"><div class="ic">①</div><h4>Exclusivity</h4><p>Only you in your zone, for as long as you hold the membership.</p></div>
+      <div class="pk hl rv"><div class="ic">💸</div><h4>70% of your cabin's rent</h4><p>When you're away we rent it and pay you 70% of the income.</p></div>
       <div class="pk rv"><div class="ic">🏝️</div><h4>70 years, 365 nights</h4><p>Your cabin under the company's leasehold. Come whenever you want.</p></div>
-      <div class="pk rv"><div class="ic">📈</div><h4>Rent pays for more leads</h4><p>When you're away, 70% of the rent goes into marketing for you.</p></div>
       <div class="pk rv"><div class="ic">🎤</div><h4>Monthly talks</h4><p>Online and on the island, with experts in sales, AI and real estate.</p></div>
-      <div class="pk rv"><div class="ic">🔁</div><h4>Resell any time</h4><p>At a fixed $69,500, to the next agent on your zone's waitlist.</p></div>
+      <div class="pk rv"><div class="ic">🤝</div><h4>Referrals between zones</h4><p>Members send each other the clients who want to buy in another zone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kick rv">How we earn your trust</div>
+    <h2 class="rv">Clear rules. <span class="serif grad">In writing.</span></h2>
+    <div class="trustg">
+      <div class="tr rv"><div class="ic">📄</div><h4>Everything in your contract</h4><p>Exclusivity, €1M+ in ads, 1,000+ leads a year, 70% of the rent and the resale price. Signed, not promised.</p></div>
+      <div class="tr rv"><div class="ic">🔍</div><h4>Total transparency</h4><p>Your CRM shows every lead, every ad euro and every booking of your cabin.</p></div>
+      <div class="tr rv"><div class="ic">✅</div><h4>Only consented leads</h4><p>Every buyer opts in through a form to be contacted. No bought lists, no scraping.</p></div>
+      <div class="tr rv"><div class="ic">🏢</div><h4>A US company</h4><p>Contract with Equinox Investment Group LLC (Wyoming, USA). Invoice in USD.</p></div>
+      <div class="tr rv"><div class="ic">🏗️</div><h4>The land exists</h4><p>Our own land in Karimunjawa with foundations for 320 cabins already built.</p></div>
+      <div class="tr rv"><div class="ic">💳</div><h4>Pay in two</h4><p>$34,750 now and $34,750 later. No interest.</p></div>
     </div>
   </div>
 </section>
@@ -386,16 +550,29 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <div class="kick rv">Price</div>
     <h2 class="rv">One price. <span class="serif grad">Seventy years.</span></h2>
     <div class="price">
-      <div class="pc rv"><div class="amt">$69,500</div><div class="or">or 2 payments of $34,750 · no interest</div><a class="btn" href="#apply">Claim your zone →</a></div>
+      <div class="pc rv"><div class="amt" id="pAmt">$69,500</div><div class="or" id="pOr">or 2 payments of $34,750 · no interest</div><a class="btn" href="#apply">Claim your zone →</a></div>
       <div class="rows rv">
         <div class="r"><span>Your zone</span><span>Exclusive · 1 member</span></div>
         <div class="r"><span>Leads</span><span>Unlimited · 1,000+ / year minimum</span></div>
         <div class="r"><span>Ads for members</span><span>€1M+ by contract</span></div>
         <div class="r"><span>Beach cabin</span><span>70 years · 365 nights</span></div>
-        <div class="r"><span>When you're away</span><span>70% of rent → your marketing</span></div>
+        <div class="r"><span>When you're away</span><span>We rent it · you get 70%</span></div>
         <div class="r"><span>Maintenance</span><span>$95 / month (can come out of rent)</span></div>
         <div class="r"><span>Resale</span><span>Any time · fixed $69,500</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kick rv">Your way out</div>
+    <h2 class="rv">Sell your membership <span class="serif grad">any time.</span></h2>
+    <div class="resale">
+      <div class="rs rv"><b>Tell us you want to sell</b><p>One message. No penalty.</p></div>
+      <div class="rs rv"><b>We offer it to your zone's waitlist</b><p>Agents who wanted your zone and didn't get it.</p></div>
+      <div class="rs rv"><b>Fixed price: $69,500</b><p>The same price you paid. No negotiation, no discount.</p></div>
+      <div class="rs rv"><b>Zone and cabin transfer</b><p>The new member takes over your zone, your cabin and the leads.</p></div>
     </div>
   </div>
 </section>
@@ -407,7 +584,7 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <div class="fomo">
       <div class="fm rv"><div class="k">01</div><b>Your competitor can apply today</b><p>If another agent gets your zone first, every lead for that zone goes to them.</p></div>
       <div class="fm rv"><div class="k">02</div><b>After that, only the waitlist</b><p>A taken zone opens only if its member sells. Then the next on the list buys at $69,500.</p></div>
-      <div class="fm rv"><div class="k">03</div><b>First come, first reviewed</b><p>Applying takes one minute and commits you to nothing. We call you and decide together.</p></div>
+      <div class="fm rv"><div class="k">03</div><b>Hold your zone for 48 hours, free</b><p>Apply and tick "hold my zone". Nobody else can be reviewed for it while we talk.</p></div>
     </div>
   </div>
 </section>
@@ -419,21 +596,29 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
     <p class="sub">One minute. No payment now. We call you within 48 hours.</p>
     <div class="fbox" style="text-align:left">
       <form class="f" id="f" novalidate>
-        <div class="two">
-          <div><label for="name">Full name</label><input id="name" autocomplete="name" required></div>
+        <div class="stp"><span class="on" id="st1"></span><span id="st2"></span></div>
+        <div id="p1" class="f">
           <div><label for="city">Your city or zone</label><input id="city" placeholder="e.g. Miami · Brickell" required></div>
+          <div><label for="email">Work email</label><input id="email" type="email" autocomplete="email" required></div>
+          <button class="btn" type="button" id="nx">Check my zone →</button>
         </div>
-        <div class="two">
-          <div><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
-          <div><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" autocomplete="tel" required></div>
+        <div id="p2" class="f" hidden>
+          <div class="two">
+            <div><label for="name">Full name</label><input id="name" autocomplete="name" required></div>
+            <div><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div><label for="why">Why should it be you? (agency, years, what you sell)</label><textarea id="why"></textarea></div>
+          <label class="hold"><input type="checkbox" id="hold" checked><span><b>Hold my zone for 48 hours, free.</b> No other application for this zone is reviewed while we talk.</span></label>
+          <button class="btn" id="sb" type="submit">Claim my zone →</button>
+          <button class="back" type="button" id="bk">← Back</button>
         </div>
-        <div><label for="why">Why should it be you? (agency, years, what you sell)</label><textarea id="why"></textarea></div>
         <input class="hp" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn" id="sb" type="submit">Claim my zone →</button>
         <div id="err" style="display:none;color:#ff8a80;font-size:14px;text-align:center"></div>
         <p class="note">By applying you agree that we contact you about The Residence. No spam, ever.</p>
       </form>
-      <div class="ok" id="ok"><div class="serif">Received.</div><p style="margin-top:10px;color:#cfcbc2">Your application for <b id="okcity"></b> is in. We'll call you within 48 hours.</p></div>
+      <div class="ok" id="ok"><div class="serif">Received.</div><p style="margin-top:10px;color:#cfcbc2">Your application for <b id="okcity"></b> is in<span id="okhold"></span>.</p>
+        <div class="nexts"><div><b>1</b>Within 48 hours we call you to confirm your zone.</div><div><b>2</b>You get the membership contract to review.</div><div><b>3</b>You sign, pay the first $34,750 and your zone is yours.</div></div>
+      </div>
     </div>
   </div>
 </section>
@@ -442,51 +627,99 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
   <div class="wrap">
     <div class="kick">Questions</div>
     <div class="faq" style="margin-left:0">
-      <details><summary>What exactly am I buying?</summary><p>A membership of The Residence by LeadPool Club: exclusivity in your zone, unlimited access to the qualified buyer leads we generate for it (minimum 1,000+ a year), the network of members, monthly talks, and 70 years of access to one of the 320 cabins on our land in Karimunjawa.</p></details>
+      <details><summary>What exactly am I buying?</summary><p>A membership of The Residence by LeadPool Club: exclusivity in your zone, unlimited access to the qualified buyer leads we generate for it (minimum 1,000+ a year), the network of members, monthly talks, and 70 years of access to one of the 320 cabins on our land in Karimunjawa, which we rent out for you when you're away.</p></details>
+      <details><summary>How does the rental income work?</summary><p>You block the dates you want to use your cabin. The rest of the year we rent it to travellers and pay you 70% of the rental income; we keep 30% for bookings, guests, cleaning and operations. The $95/month maintenance can be deducted from your share. Every booking is visible in your dashboard.</p></details>
       <details><summary>What does "unlimited leads" mean?</summary><p>There is no cap and no fee per lead: every qualified buyer our AI and ads bring in for your zone goes to you. The contract guarantees a minimum of 1,000+ a year.</p></details>
-      <details><summary>Do I own the cabin?</summary><p>No. The land is held by our company under a leasehold. Your membership gives you the right to use your cabin for 70 years, 365 nights a year, to rent it out through us when you're away, and to sell the membership.</p></details>
+      <details><summary>Do I own the cabin?</summary><p>No. The land is held by our company under a leasehold. Your membership gives you the right to use your cabin for 70 years, 365 nights a year, to earn 70% of its rent when you're away, and to sell the membership.</p></details>
       <details><summary>How is the €1M+ in ads guaranteed?</summary><p>It's written into the membership contract: we commit to invest more than €1M in Meta (Facebook and Instagram) ads to generate leads for the members, and you can follow the spend in the CRM.</p></details>
       <details><summary>Are the leads legal?</summary><p>Yes. Every lead comes from someone who filled in a form and agreed to be contacted. We don't buy or scrape lists.</p></details>
       <details><summary>What is a "zone"?</summary><p>A city, or in the largest markets a district (for example Brickell, Miami Beach or Coral Gables in Miami). We define it together on your call.</p></details>
+      <details><summary>What does "hold my zone for 48 hours" mean?</summary><p>While we review your application and talk to you, we don't review anyone else for the same zone. It's free and doesn't commit you to anything.</p></details>
       <details><summary>What if my zone is taken?</summary><p>You join that zone's waitlist. If the member sells, the next person on the list can buy at the fixed $69,500.</p></details>
       <details><summary>Where is the island and what is built?</summary><p>Karimunjawa is an archipelago in the Java Sea, Central Java, Indonesia. On our land the foundations, slabs and drainage for 320 cabins are in place; the new factory-built cabins (shown in the renders) will be installed on them. Environmental approval (AMDAL) is in progress.</p></details>
-      <details><summary>Who can apply?</summary><p>Licensed real estate agents, brokers and developers who sell, share and will make the group better.</p></details>
+      <details><summary>Which currency do I pay in?</summary><p>Prices are in US dollars and invoiced by Equinox Investment Group LLC. Amounts shown in EUR, GBP or SGD are approximate.</p></details>
+      <details><summary>Who can apply?</summary><p>Licensed real estate agents, brokers and developers in the USA, Europe, the Middle East and Asia-Pacific who sell, share and will make the group better.</p></details>
     </div>
   </div>
 </section>
 
-<footer><div class="wrap">The Residence is a programme of LeadPool Club, operated by Equinox Investment Group LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA. Images marked "Render" show the planned cabins. · <a href="/" style="text-decoration:underline">leadpoolclub.com</a></div></footer>
+<footer><div class="wrap">The Residence is a programme of LeadPool Club, operated by Equinox Investment Group LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA. Images marked "Render" show the planned cabins. Dashboard and lead examples are illustrations. ROI figures are estimates based on your inputs. · <a href="/" style="text-decoration:underline">leadpoolclub.com</a></div></footer>
 
-<div class="sticky" id="sticky"><div><b>Only you in your zone</b><div class="s2">Is yours still free?</div></div><a class="btn sm" href="#apply">Claim it →</a></div>
+<div class="sticky" id="sticky"><div><b id="stz">Only you in your zone</b><div class="s2">Is yours still free?</div></div><a class="btn sm" href="#apply">Claim it →</a></div>
+
+<div class="modal" id="exit" role="dialog" aria-modal="true" aria-labelledby="exh"><div class="mbox"><button class="x" id="exx" aria-label="Close">×</button>
+  <h3 id="exh">Before you go: hold your zone for 48 hours.</h3><p>Free. No payment. Nobody else is reviewed for your zone while we talk.</p>
+  <form id="exf"><input id="exc" placeholder="Your city or zone" required><input id="exe" type="email" placeholder="Work email" required><button class="btn" type="submit">Hold my zone →</button></form>
+  <p id="exok" style="display:none;color:var(--teal);margin:12px 0 0">Done. Your zone is on hold. We'll email you shortly.</p></div></div>
 
 <script>
 (function(){
-  var CITIES=["Miami","Dubai","London","New York","Los Angeles","Boca Raton","Miami Beach","Naples, FL","Scottsdale","West Palm Beach","Austin","Dallas","Houston","Atlanta","Barcelona","Madrid","Marbella","Ibiza","Mexico City","Los Cabos","Fort Lauderdale","Orlando","Tampa","Las Vegas","Nashville","Charlotte","Phoenix","Gold Coast","Palma de Mallorca","Abu Dhabi","Ras Al Khaimah","Beverly Hills","Newport Beach","San Diego","San Francisco","Chicago","Boston","Seattle","Honolulu","The Hamptons","Coral Gables","Dublin","Puerto Banús","Sarasota","Destin","Fort Worth","Lisbon","Toronto"];
+  var PTS={"pts":{"Miami":[29.25,34.65],"Dubai":[64.32,34.98],"London":[49.97,19.42],"New York":[31.82,25.73],"Los Angeles":[20.17,29.69],"Boca Raton":[29.31,34.29],"Miami Beach":[29.27,34.63],"Naples, FL":[28.86,34.42],"Scottsdale":[21.71,30.02],"West Palm Beach":[29.34,34.08],"Austin":[25.03,31.96],"Dallas":[25.47,30.44],"Houston":[25.6,32.25],"Atlanta":[28.69,29.87],"Barcelona":[50.53,25.33],"Madrid":[49.09,25.9],"Marbella":[48.78,28.23],"Ibiza":[50.35,26.79],"Mexico City":[23.99,38.44],"Los Cabos":[21.37,36.37],"Fort Lauderdale":[29.28,34.44],"Orlando":[29.1,32.98],"Tampa":[28.79,33.35],"Las Vegas":[21.18,28.42],"Nashville":[28.28,28.42],"Charlotte":[29.69,28.98],"Phoenix":[21.67,30.06],"Gold Coast":[89.45,66.69],"Palma de Mallorca":[50.65,26.4],"Abu Dhabi":[64.11,35.44],"Ras Al Khaimah":[64.48,34.63],"Beverly Hills":[20.13,29.67],"Newport Beach":[20.2,29.94],"San Diego":[20.31,30.48],"San Francisco":[19.55,27.48],"Chicago":[28.59,25.04],"Boston":[32.68,24.75],"Seattle":[20.98,21.67],"Honolulu":[8.73,37.31],"The Hamptons":[32.24,25.58],"Coral Gables":[29.23,34.67],"Dublin":[48.57,18.38],"Puerto Ban\u00fas":[48.76,28.23],"Sarasota":[28.74,33.71],"Destin":[27.91,31.88],"Fort Worth":[25.34,30.46],"Lisbon":[47.74,26.9],"Toronto":[30.77,23.98],"Singapore":[77.73,49.19],"Hong Kong":[79.78,36.71],"Sydney":[88.17,70.19],"Melbourne":[86.05,72.56],"Paris":[50.55,20.94],"Milan":[52.21,22.92],"Zurich":[52.03,21.81],"Monaco":[51.8,23.94],"Amsterdam":[51.13,18.94],"Munich":[52.74,21.37],"Bangkok":[76.61,41.81],"Bali":[80.66,55.13],"Tokyo":[85.03,28.71],"Cape Town":[54.65,70.23],"S\u00e3o Paulo":[37.87,64.02],"Vancouver":[21.06,20.71]},"kj":[79.45,53.48]};
+  var CITIES=["Miami","New York","London","Dubai","Singapore","Los Angeles","Miami Beach","Boca Raton","Naples, FL","Scottsdale","West Palm Beach","Austin","Dallas","Houston","Atlanta","Chicago","Boston","San Francisco","San Diego","Seattle","Las Vegas","Nashville","Charlotte","Phoenix","Orlando","Tampa","Fort Lauderdale","Coral Gables","Sarasota","Destin","Fort Worth","Beverly Hills","Newport Beach","The Hamptons","Honolulu","Toronto","Vancouver","Mexico City","Los Cabos","São Paulo","Madrid","Barcelona","Marbella","Puerto Banús","Ibiza","Palma de Mallorca","Lisbon","Paris","Milan","Monaco","Zurich","Munich","Amsterdam","Dublin","Abu Dhabi","Ras Al Khaimah","Cape Town","Hong Kong","Tokyo","Bangkok","Bali","Sydney","Melbourne","Gold Coast"];
+  function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+  function pick(c){document.getElementById('city').value=c;try{document.getElementById('exc').value=c}catch(x){}document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(function(){document.getElementById('email').focus({preventScroll:true})},700);try{gtag('event','city_click',{city:c})}catch(x){}}
+  // personalisation ?city=
+  var qp=new URLSearchParams(location.search),qc=(qp.get('city')||qp.get('zone')||'').trim().slice(0,40);
+  if(qc){var z=document.getElementById('zn');z.textContent=qc+':';z.hidden=false;document.getElementById('pilltxt').textContent=qc+' is still open · applications in review';document.getElementById('herocta').textContent='Claim '+qc+' →';document.getElementById('city').value=qc;document.getElementById('stz').textContent=qc+' is still open';document.getElementById('dz').textContent=qc}
+  // board
   var b=document.getElementById('board');
-  CITIES.forEach(function(c){var e=document.createElement('button');e.type='button';e.className='city';e.innerHTML='<span></span><small>AVAILABLE</small>';e.firstChild.textContent=c;e.onclick=function(){document.getElementById('city').value=c;document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(function(){document.getElementById('name').focus({preventScroll:true})},700);try{gtag('event','city_click',{city:c})}catch(x){}};b.appendChild(e)});
-  var mq=document.getElementById('mq'),h='';CITIES.concat(CITIES).forEach(function(c){h+='<span>'+c+'<b>OPEN</b></span>'});mq.innerHTML=h;
-  // live-style feed (illustrative)
-  var N=["From Toronto","From London","From Madrid","From Dubai","From New York","From São Paulo","From Berlin","From Mexico City"],k1=document.getElementById('k1'),kn=1248,feed=document.getElementById('feed'),Z=["Miami · Brickell","Dubai Marina","London · Chelsea","Marbella","Lisbon","Austin","Barcelona","Scottsdale","Toronto","Gold Coast"],B=["$450k–600k","$1.2M+","€380k","$900k","€650k","$2M+","$300k cash"],T=["buying in 3 months","pre-approved","relocating","investor · 2 units","holiday home","cash buyer"],rows=[];
-  function add(){var r=document.createElement('div');r.className='row';var z=Z[Math.random()*Z.length|0];r.innerHTML='<span class="ok">●</span><span>'+N[Math.random()*N.length|0]+'</span><span>'+B[Math.random()*B.length|0]+'</span><span class="z">'+T[Math.random()*T.length|0]+'</span>';feed.insertBefore(r,feed.firstChild);if(feed.children.length>8)feed.removeChild(feed.lastChild);kn++;if(k1)k1.textContent=kn.toLocaleString('en-US')}
-  for(var i=0;i<6;i++)add();setInterval(add,2200);
+  CITIES.forEach(function(c){var e=document.createElement('button');e.type='button';e.className='city';e.innerHTML='<span></span><small>OPEN</small>';e.firstChild.textContent=c;e.onclick=function(){pick(c)};b.appendChild(e)});
+  // map
+  var map=document.getElementById('map'),tip=document.getElementById('tip');
+  Object.keys(PTS.pts).forEach(function(c){var p=PTS.pts[c],e=document.createElement('button');e.type='button';e.className='pin';e.style.left=p[0]+'%';e.style.top=p[1]+'%';e.setAttribute('aria-label','Claim '+c);
+    e.onmouseenter=e.onfocus=function(){tip.textContent=c+' · open';tip.style.left=p[0]+'%';tip.style.top=p[1]+'%';tip.classList.add('show')};
+    e.onmouseleave=e.onblur=function(){tip.classList.remove('show')};e.onclick=function(){pick(c)};map.appendChild(e)});
+  var k=document.createElement('span');k.className='pin kj';k.style.left=PTS.kj[0]+'%';k.style.top=PTS.kj[1]+'%';map.appendChild(k);
+  var kl=document.createElement('span');kl.className='kjl';kl.textContent='The Residence · Karimunjawa';kl.style.left=PTS.kj[0]+'%';kl.style.top=PTS.kj[1]+'%';map.appendChild(kl);
+  // marquee
+  var mq=document.getElementById('mq'),h='';CITIES.concat(CITIES).forEach(function(c){h+='<span>'+esc(c)+'<b>OPEN</b></span>'});mq.innerHTML=h;
+  // feed
+  var N=["From Toronto","From London","From Madrid","From Dubai","From New York","From São Paulo","From Berlin","From Singapore"],B=["$450k–600k","$1.2M+","€380k","$900k","€650k","$2M+","$300k cash"],T=["buying in 3 months","pre-approved","relocating","investor · 2 units","holiday home","cash buyer"],k1=document.getElementById('k1'),kn=1248,feed=document.getElementById('feed');
+  function add(){var r=document.createElement('div');r.className='row';r.innerHTML='<span class="ok">●</span><span>'+N[Math.random()*N.length|0]+'</span><span>'+B[Math.random()*B.length|0]+'</span><span class="z">'+T[Math.random()*T.length|0]+'</span>';feed.insertBefore(r,feed.firstChild);if(feed.children.length>8)feed.removeChild(feed.lastChild);kn++;k1.textContent=kn.toLocaleString('en-US')}
+  for(var i=0;i<6;i++)add();setInterval(add,2600);
+  // currency + calculator
+  var FX={USD:[1,'$'],EUR:[0.93,'€'],GBP:[0.79,'£'],SGD:[1.35,'S$']},cur='USD';
+  try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';if(/^Europe\/London|^Europe\/Dublin/.test(tz))cur='GBP';else if(/^Europe\//.test(tz))cur='EUR';else if(/Singapore/.test(tz))cur='SGD'}catch(x){}
+  function m(v){var f=FX[cur];var n=v*f[0];return (cur==='USD'?'':'≈ ')+f[1]+Math.round(n).toLocaleString('en-US')}
+  function mk(v){var f=FX[cur],n=v*f[0];return f[1]+(n>=1e6?(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':Math.round(n/1000)+'k')}
+  var $=function(id){return document.getElementById(id)};
+  function calc(){var price=+$('sPrice').value,comm=+$('sComm').value,rate=+$('sRate').value,nights=+$('sNights').value,nightly=+$('sNightly').value;
+    $('vPrice').textContent=mk(price);$('vComm').textContent=comm+'%';$('vRate').textContent=rate+'%';$('vNights').textContent=nights;$('vRateN').textContent=m(nightly);
+    var closes=1000*rate/100,per=price*comm/100,com=closes*per,rent=nights*nightly*0.7;
+    $('oClose').textContent=closes.toFixed(1).replace(/\.0$/,'');$('oPer').textContent=m(per);$('oRent').textContent=m(rent)+' / yr';$('oTotal').textContent=m(com);$('oPrice').textContent=m(69500)+' once';
+    var need=69500/per;$('oPay').innerHTML='You pay it back with <b>'+(need<=1?'1 closing':Math.ceil(need*10)/10+' closings')+'</b>'+(com>0?' · about <b>'+Math.max(1,Math.round(69500/(com+rent)*12))+' months</b> at these numbers':'');
+    $('pOr').textContent=(cur==='USD'?'':m(69500)+' · ')+'or 2 payments of $34,750 · no interest';}
+  ['sPrice','sComm','sRate','sNights','sNightly'].forEach(function(id){$(id).addEventListener('input',calc)});
+  document.querySelectorAll('#cur button').forEach(function(bt){bt.classList.toggle('on',bt.dataset.c===cur);bt.onclick=function(){cur=bt.dataset.c;document.querySelectorAll('#cur button').forEach(function(x){x.classList.toggle('on',x===bt)});calc()}});
+  calc();
   // reveal
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-  var st=document.getElementById('sticky'),ap=document.getElementById('apply');
+  var st=$('sticky'),ap=$('apply');
   window.addEventListener('scroll',function(){var r=ap.getBoundingClientRect();st.classList.toggle('show',window.scrollY>700&&(r.top>window.innerHeight||r.bottom<0))},{passive:true});
-  var f=document.getElementById('f'),err=document.getElementById('err'),sb=document.getElementById('sb');
-  f.addEventListener('submit',function(ev){
-    ev.preventDefault();err.style.display='none';
-    var v=function(id){return document.getElementById(id).value.trim()};
-    if(v('website'))return;
-    var n=v('name'),c=v('city'),m=v('email'),p=v('phone'),w=v('why');
-    if(!n||!c||!/^\S+@\S+\.\S+$/.test(m)||p.replace(/\D/g,'').length<6){err.textContent='Please fill in your name, zone, a valid email and your phone.';err.style.display='block';return}
+  // submit helper
+  function send(tag,o){var msg='[THE RESIDENCE'+(tag?' · '+tag:'')+'] City: '+o.c+' | Name: '+(o.n||'-')+' | Phone: '+(o.p||'-')+' | Email: '+o.m+' | Hold48h: '+(o.h?'yes':'no')+' | Why: '+(o.w||'-')+' | Cur: '+cur+' | Ref: '+(document.referrer||'-')+' | '+location.search;
+    return fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/lp_feedback',{method:'POST',headers:{'apikey':'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({kind:'contact',message:msg.slice(0,4000),email:o.m,page:'/theresidence/',user_agent:navigator.userAgent.slice(0,300)})}).then(function(r){if(!r.ok)throw 0})}
+  var v=function(id){return $(id).value.trim()},err=$('err'),sb=$('sb'),partial=false;
+  function bad(t){err.textContent=t;err.style.display='block'}
+  $('nx').onclick=function(){err.style.display='none';if(v('website'))return;if(!v('city')||!/^\S+@\S+\.\S+$/.test(v('email'))){bad('Please enter your zone and a valid email.');return}
+    $('p1').hidden=true;$('p2').hidden=false;$('st2').classList.add('on');setTimeout(function(){$('name').focus()},50);
+    if(!partial){partial=true;send('STEP 1',{c:v('city'),m:v('email')}).catch(function(){})}try{gtag('event','residence_step1',{city:v('city')})}catch(x){}};
+  $('bk').onclick=function(){$('p2').hidden=true;$('p1').hidden=false;$('st2').classList.remove('on')};
+  $('f').addEventListener('submit',function(ev){ev.preventDefault();err.style.display='none';if(v('website'))return;
+    if($('p2').hidden){$('nx').click();return}
+    var o={n:v('name'),c:v('city'),m:v('email'),p:v('phone'),w:v('why'),h:$('hold').checked};
+    if(!o.n||o.p.replace(/\D/g,'').length<6){bad('Please add your name and phone.');return}
     sb.disabled=true;sb.textContent='Sending…';
-    var msg='[THE RESIDENCE] City: '+c+' | Name: '+n+' | Phone: '+p+' | Email: '+m+' | Why: '+(w||'-')+' | Ref: '+(document.referrer||'-')+' | '+location.search;
-    fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/lp_feedback',{method:'POST',headers:{'apikey':'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({kind:'contact',message:msg.slice(0,4000),email:m,page:'/theresidence/',user_agent:navigator.userAgent.slice(0,300)})})
-    .then(function(r){if(!r.ok)throw 0;f.style.display='none';document.getElementById('okcity').textContent=c;document.getElementById('ok').style.display='block';try{gtag('event','generate_lead',{form:'theresidence',city:c})}catch(x){}try{fbq('track','Lead')}catch(x){}})
-    .catch(function(){sb.disabled=false;sb.textContent='Claim my zone →';err.textContent='Something went wrong. Please try again, or email partners@leadpoolclub.com';err.style.display='block'});
+    send('',o).then(function(){$('f').style.display='none';$('okcity').textContent=o.c;$('okhold').textContent=o.h?' and your zone is on hold for 48 hours':'';$('ok').style.display='block';try{gtag('event','generate_lead',{form:'theresidence',city:o.c})}catch(x){}try{fbq('track','Lead')}catch(x){}})
+    .catch(function(){sb.disabled=false;sb.textContent='Claim my zone →';bad('Something went wrong. Please try again, or email partners@leadpoolclub.com')});
   });
+  // exit intent (desktop, once)
+  var ex=$('exit'),shown=false;try{shown=sessionStorage.getItem('rx')==='1'}catch(x){}
+  document.addEventListener('mouseout',function(e){if(shown||e.relatedTarget||e.clientY>10||window.innerWidth<900||$('f').style.display==='none')return;shown=true;try{sessionStorage.setItem('rx','1')}catch(x){}ex.classList.add('show')});
+  $('exx').onclick=function(){ex.classList.remove('show')};ex.onclick=function(e){if(e.target===ex)ex.classList.remove('show')};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')ex.classList.remove('show')});
+  $('exf').addEventListener('submit',function(e){e.preventDefault();var c=$('exc').value.trim(),mm=$('exe').value.trim();if(!c||!/^\S+@\S+\.\S+$/.test(mm))return;send('HOLD 48H · EXIT',{c:c,m:mm,h:true}).then(function(){$('exf').style.display='none';$('exok').style.display='block';try{fbq('track','Lead')}catch(x){}}).catch(function(){})});
 })();
 </script>
 </body>
