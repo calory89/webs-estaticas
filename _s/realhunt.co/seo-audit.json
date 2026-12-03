@@ -1243,13 +1243,14 @@
    "checked": 7152,
    "indexable": 6287,
    "max_depth": 3,
-   "titles_changed_since_last_build": 0,
+   "titles_changed_since_last_build": 1,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2004,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 20,
    "year_in_title": 2,
    "near_identical_pages": 552,
+   "title_changed_twice_in_28_days": 1,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1369,6 +1370,9 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
     "... 512 more"
+   ],
+   "title_changed_twice_in_28_days": [
+    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (451, from €7,400)"
    ]
   },
   "depth": {
