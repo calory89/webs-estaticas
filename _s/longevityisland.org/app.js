@@ -20,7 +20,7 @@
   // total
   function radio(n){var x=document.querySelector('input[name="'+n+'"]:checked');return x?x.value:''}
   // calculator
-  var yr=$('yrs');function calc(){var w=+yr.value,n=w*7*80,p=65000/n;$('yrsn').textContent=w;$('nights').textContent=n.toLocaleString('en-GB');$('ppn').textContent='€'+Math.round(p);$('pppn').textContent='€'+Math.round(p/2)}
+  var yr=$('yrs');function calc(){var w=+yr.value,n=w*7*80,p=69500/n;$('yrsn').textContent=w;$('nights').textContent=n.toLocaleString('en-GB');$('ppn').textContent='€'+Math.round(p);$('pppn').textContent='€'+Math.round(p/2)}
   if(yr){yr.addEventListener('input',calc);calc()}
   // summary
   // draft
@@ -56,11 +56,11 @@
     if(!$('ok').checked)return err('Please tick the box so we can email you about your reservation.','ok');
     if($('website').value)return;
     var ref='LI-K-'+Math.random().toString(36).slice(2,6).toUpperCase();
-    var row={name:name,email:em,phone:$('wa').value.trim()||null,consent:true,source:'karimunjawa/reserve',message:JSON.stringify({ref:ref,country:c,plan:'cabin-all-year-80y',phase:1,lang:$('lg').value,price_eur:65000,payment:'50/50',attr:a||{}})};
+    var row={name:name,email:em,phone:$('wa').value.trim()||null,consent:true,source:'karimunjawa/reserve',message:JSON.stringify({ref:ref,country:c,plan:'cabin-all-year-80y',phase:1,lang:$('lg').value,price_eur:69500,payment:'50/50',attr:a||{}})};
     var b=$('sb');b.disabled=true;b.textContent='Reserving your cabin…';
     (LIVE?fetch(SB.url+'/rest/v1/dossier_leads',{method:'POST',headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(row)}).then(function(r){if(!r.ok)throw 0}):Promise.resolve()).then(function(){
       $('rf').hidden=true;$('done').hidden=false;$('refno').textContent=ref;LS.set('lik_ref',ref);LS.set('lik_draft','');var ce=new Date(Date.now()+14*864e5);$('coolend').textContent=ce.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
-      $('share').href='https://wa.me/?text='+encodeURIComponent('I just reserved a cabin at Longevity Island in Karimunjawa: our own beach cabin for 80 years, founder price €65,000. Take a look: '+location.origin+location.pathname);
+      $('share').href='https://wa.me/?text='+encodeURIComponent('I just reserved a cabin at Longevity Island in Karimunjawa: our own beach cabin for 80 years, founder price €69,500. Take a look: '+location.origin+location.pathname);
       try{if(window.fbq)fbq('track','Lead')}catch(e){}
     }).catch(function(){b.disabled=false;b.textContent='Reserve my cabin, free →';err('Something went wrong. Please try again in a minute.')});
   });
