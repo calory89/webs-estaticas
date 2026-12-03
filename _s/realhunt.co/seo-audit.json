@@ -1243,14 +1243,13 @@
    "checked": 6968,
    "indexable": 6111,
    "max_depth": 3,
-   "titles_changed_since_last_build": 6,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 1916,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 19,
    "year_in_title": 2,
    "near_identical_pages": 549,
-   "title_changed_twice_in_28_days": 3,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1369,11 +1368,6 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
     "... 509 more"
-   ],
-   "title_changed_twice_in_28_days": [
-    "/es/homes/germany/chemnitz/under-50000: Pisos en Chemnitz por menos de 50.000 € (6, desde 40.000 €)",
-    "/es/homes/italy/sicily/under-50000: Pisos en Sicilia por menos de 50.000 € (5, desde 30.000 €)",
-    "/es/homes/united-states/florida/under-300000: Pisos en Florida por menos de 300.000 € (20) · RealHunt"
    ]
   },
   "depth": {

@@ -31,7 +31,7 @@
   "compared": true,
   "added": 0,
   "changed": 0,
-  "removed": 10
+  "removed": 0
  },
  "changed_today": 138,
  "press_pdf": [
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 109,
+ "releases": 110,
  "data_files": {
   "data/homes.jsonl": 1099237,
   "data/homes.csv": 377760,
