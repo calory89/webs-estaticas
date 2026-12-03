@@ -152,7 +152,16 @@
    "tokens_in": 182485,
    "tokens_out": 145890,
    "errors": 29
+  },
+  {
+   "day": "2026-12-03",
+   "usd": 0.0954,
+   "haiku_calls": 103,
+   "sonnet_calls": 0,
+   "tokens_in": 189921,
+   "tokens_out": 152881,
+   "errors": 32
   }
  ],
- "total_usd": 2.3291
+ "total_usd": 2.4245
 }
