@@ -16,7 +16,7 @@
     document.documentElement.lang=L;$('langb').textContent=FLAG[L];
     document.querySelectorAll('#langm a').forEach(function(a){if(a.getAttribute('data-l')===L)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
     if(L==='en'){heroIn();paint();return}
-    fetch('/i18n/'+L+'.json?v=17').then(function(r){return r.json()}).then(function(d){D=d;
+    fetch('/i18n/'+L+'.json?v=18').then(function(r){return r.json()}).then(function(d){D=d;
       document.querySelectorAll('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(d[k]!=null)e.innerHTML=d[k].replace(/\{(\d+)\}/g,function(_,v){return '<span class="m" data-usd="'+v+'"></span>'})});
       if(d._title)document.title=d._title;done()}).catch(done)
     function done(){document.documentElement.classList.remove('tl');heroIn();paint()}
@@ -56,7 +56,8 @@
     var r=$('reserve').getBoundingClientRect();st.classList.toggle('on',y>innerHeight*.8&&!(r.top<innerHeight&&r.bottom>0));
     if(!RM&&hb&&y<innerHeight*1.2)hb.style.transform='translate3d(0,'+(y*.28)+'px,0)';
     if(!RM&&isle){var b=isle.getBoundingClientRect();if(b.top<innerHeight&&b.bottom>0){var p=(b.top+b.height/2-innerHeight/2)/innerHeight;isle.querySelector('img').style.translate='0 '+(p*-40)+'px'}}}
-  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var dw=document.querySelector('.dwrap'),df=$('dfill');function dayFill(){if(!dw||!df)return;if(RM){df.style.transform='none';return}var b=dw.getBoundingClientRect(),p=(innerHeight*.65-b.top)/b.height;df.style.transform='scaleY('+Math.max(0,Math.min(1,p))+')'}
+  addEventListener('scroll',function(){onScroll();dayFill()},{passive:true});onScroll();dayFill();
   // ---------- reveal + counters ----------
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);var c=e.target.querySelectorAll('[data-count]');c.forEach(count)}})},{rootMargin:'0px 0px -8% 0px'}):null;
   document.querySelectorAll('.rv,.clip').forEach(function(el,i){if(io){var sib=el.parentElement?[].indexOf.call(el.parentElement.children,el):0;el.style.transitionDelay=Math.min(sib,6)*70+'ms';io.observe(el)}else el.classList.add('in')});
