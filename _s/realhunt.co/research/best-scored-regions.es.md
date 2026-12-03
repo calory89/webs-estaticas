@@ -1,6 +1,6 @@
 # Las regiones con mejor nota para comprar una casa barata (2026)
 
-Entre las 58 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en South Jutland, Dinamarca (90, precio mediano de 106.500 €); North Jutland, Dinamarca (89, precio mediano de 100.400 €); West Jutland, Dinamarca (89, precio mediano de 105.200 €).
+Entre las 59 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Santa Cruz de la Sierra, Bolivia (93, precio mediano de 78.298 €); South Jutland, Dinamarca (90, precio mediano de 106.500 €); North Jutland, Dinamarca (89, precio mediano de 100.400 €).
 
 La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 3 de diciembre de 2026.
 
@@ -10,6 +10,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 | Región | País | Casas | Nota mediana | Mejor nota | Precio mediano | Mediana €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
+| Santa Cruz de la Sierra | Bolivia | 6 | 93 | 94 | 78.298 € | 418 € |
 | South Jutland | Dinamarca | 19 | 90 | 95 | 106.500 € | 697 € |
 | North Jutland | Dinamarca | 80 | 89 | 98 | 100.400 € | 692 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
@@ -74,7 +75,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.364 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.403 anuncios escogidos (el 43% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

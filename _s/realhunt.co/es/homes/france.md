@@ -1,4 +1,4 @@
-Título: Casas en venta en Francia (301, desde 39.000 €) · RealHunt
+Título: Casas en venta en Francia (300, desde 39.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/france
 Actualizado: 2026-12-03
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 
-301 viviendas desde 39.000 € mediana 124.800 €
+300 viviendas desde 39.000 € mediana 124.800 €
 
 ### Tres de esta lista
 
@@ -15,10 +15,10 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 - [La más barata39.000 €Piso de dos habitaciones reformado por 39.000 € en Saint-ÉtienneMontaud, Saint-Étienne45 m² · 1 dorm. · 867 €/m² · 51 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662)
 - [Más metros por el dineroNueva95.700 €Casa lista para entrar a vivir de 4 dormitorios con sótano y dependenciasMonts-sur-Guesnes, Vienne238 m² · 4 dorm. · 402 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k)
 
-RealHunt tiene hoy 301 casas en venta en Francia, con precios de 39.000 € a 214.000 €. La más barata cuesta 39.000 €: [Piso de dos habitaciones reformado por 39.000 € en Saint-Étienne](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662), en Montaud (45 m², 1 dormitorio). El precio mediano es de 124.800 € (1.050 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 300 casas en venta en Francia, con precios de 39.000 € a 214.000 €. La más barata cuesta 39.000 €: [Piso de dos habitaciones reformado por 39.000 € en Saint-Étienne](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662), en Montaud (45 m², 1 dormitorio). El precio mediano es de 124.800 € (1.050 €/m²), frente a 115.000 € (1.037 €/m²) de las 1403 viviendas de RealHunt en 34 países.
 
 Viviendas
-301
+300
 
 Desde
 [39.000 €](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662)
@@ -45,7 +45,7 @@ Datos del 3 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 ### Por presupuesto
 
-### Las 30 mejores de 301, por nota
+### Las 30 mejores de 300, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=France)
 
@@ -80,9 +80,9 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 87Rebajada un 2 %130.000 €Casa familiar con garaje, chimenea y parcela de 400 m²Ambrières-les-Vallées, Mayenne125 m² · 5 dorm. · 1.040 €/m² · 5 días en RealHuntEsta casa familiar de unos 125 m² tiene un sótano con una habitación acabada y un dormitorio en planta baja.](https://realhunt.co/es/deal/fr-ambrieres-les-vallees-family-house-garage-fireplace-132k)
 - [Nota 87Nueva86.000 €Casa renovada de 3 dormitorios con jardín y vistas al campoSanxay, Vienne90 m² · 3 dorm. · 956 €/m² · 5 días en RealHuntEsta casa renovada, construida sobre cimientos medievales, es apta para vivir todo el año.](https://realhunt.co/es/deal/fr-sanxay-renovated-village-house-wine-cellar-86k)
 
-Se muestran las 30 con mejor nota de 301 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 300 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 30 más baratas de 301
+### Compara las 30 más baratas de 300
 
 Precio mediano por m² de esta lista: 1.050 €/m².
 
@@ -118,21 +118,21 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios con buhardilla convertida y tejado nuevo en Leugny, Borgoña](https://realhunt.co/es/deal/fr-leugny-village-house-converted-attic-66k) | Leugny, Burgundy | 66.000 € | 73 m² | 904 €/m² | 3 | 80 | 28 nov 2026
 [Casa con carácter y vistas panorámicas en Treignac](https://realhunt.co/es/deal/fr-treignac-66k-6l5r27) | Treignac, Corrèze | 66.600 € | 88 m² | 757 €/m² | 2 | 83 | 5 oct 2026
 
-### Las 301 viviendas en cifras
+### Las 300 viviendas en cifras
 
 - Tamaño: la mitad tiene 115 m² o más. La más grande tiene 307 m²: [Casona con 4 dormitorios, jardín, terraza y dependencia en Durance, Lot-et-Garonne](https://realhunt.co/es/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k).
-- Dormitorios: 13 con 1 dormitorio, 78 con 2, 116 con 3, 92 con 4 o más; 2 anuncios no lo indican.
-- Tipo: 11 pisos y 290 casas.
-- Entorno: 1 junto al mar, 235 en pueblos, 43 en ciudad.
+- Dormitorios: 13 con 1 dormitorio, 77 con 2, 116 con 3, 92 con 4 o más; 2 anuncios no lo indican.
+- Tipo: 11 pisos y 289 casas.
+- Entorno: 1 junto al mar, 234 en pueblos, 43 en ciudad.
 - Dónde: Charente (29), Burgundy (24), Languedoc (20), Dordogne (15), Bretaña (14), Vienne (14).
-- Precio mediano más bajo: Saint-Étienne, 55.500 € entre 4 viviendas. El más alto: Provence, 168.000 € entre 4.
-- Extras que mencionan los anuncios: 199 con jardín, 138 con terraza, 147 con garaje, 8 con piscina, 127 con chimenea, 1 con sauna.
+- Precio mediano más bajo: Saint-Étienne, 55.500 € entre 4 viviendas. El más alto: Provence, 168.000 € entre 3.
+- Extras que mencionan los anuncios: 198 con jardín, 138 con terraza, 147 con garaje, 8 con piscina, 127 con chimenea, 1 con sauna.
 - Notas: de 74 a 92 sobre 98. La de mejor nota: [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775).
-- La más reciente, añadida el 29 de noviembre de 2026: [Casa renovada de 2 dormitorios con sótano y balcón en Marcillat-en-Combraille, Allier](https://realhunt.co/es/deal/fr-marcillat-en-combraille-renovated-village-house-50k). 282 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 29 de noviembre de 2026: [Casa renovada de 2 dormitorios con sótano y balcón en Marcillat-en-Combraille, Allier](https://realhunt.co/es/deal/fr-marcillat-en-combraille-renovated-village-house-50k). 281 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 39.000 € a 105.520 €, 100 viviendas con una mediana de 86 m², casi siempre con 2 dormitorios; de 107.000 € a 137.000 €, 101 viviendas con una mediana de 116 m², casi siempre con 3 dormitorios; de 137.900 € a 214.000 €, 100 viviendas con una mediana de 130 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 39.000 € a 105.520 €, 100 viviendas con una mediana de 86 m², casi siempre con 2 dormitorios; de 107.000 € a 137.000 €, 100 viviendas con una mediana de 116 m², casi siempre con 3 dormitorios; de 137.000 € a 214.000 €, 100 viviendas con una mediana de 130 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Francia
 
@@ -201,7 +201,7 @@ Centre-Val de Loire | 1 | 149.900 €
 Côtes-d'Armor | 1 | 160.000 €
 Saône-et-Loire | 1 | 160.000 €
 Nièvre | 2 | 165.000 €
-[Provence](https://realhunt.co/es/homes/france/provence) | 4 | 168.000 €
+[Provence](https://realhunt.co/es/homes/france/provence) | 3 | 168.000 €
 Vosges | 2 | 175.000 €
 Tarn | 1 | 185.000 €
 Loir-et-Cher | 1 | 199.000 €
@@ -228,18 +228,18 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- 3 de los 301 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
+- 3 de los 300 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
 - 11 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 3 de 301 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 2 de 301 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
-- 2 de 301 muestran una posición aproximada en el mapa: el anuncio da la localidad, no la calle.
-- En conjunto, estas viviendas puntúan más bajo en gastos de compra (36/100 de media) y más alto en estado para entrar a vivir (78/100).
+- 3 de 300 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 2 de 300 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- 2 de 300 muestran una posición aproximada en el mapa: el anuncio da la localidad, no la calle.
+- En conjunto, estas viviendas puntúan más bajo en gastos de compra (36/100 de media) y más alto en cercanía a un aeropuerto (77/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Francia?
 
-Los precios de venta van de 39.000 € a 214.000 € entre 301 viviendas. La mediana es de 124.800 € (1.050 €/m²).
+Los precios de venta van de 39.000 € a 214.000 € entre 300 viviendas. La mediana es de 124.800 € (1.050 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Francia?
 
@@ -261,17 +261,17 @@ Entre las regiones con al menos 3 viviendas en RealHunt, Saint-Étienne tiene el
 
 Por presupuesto [Menos de 50.000 € 5](https://realhunt.co/es/homes/france/under-50000) [Menos de 60.000 € 25](https://realhunt.co/es/homes/france/under-60000) [Menos de 80.000 € 44](https://realhunt.co/es/homes/france/under-80000) [Menos de 100.000 € 91](https://realhunt.co/es/homes/france/under-100000) [Menos de 150.000 € 268](https://realhunt.co/es/homes/france/under-150000)
 
-Por entorno [Casas de pueblo 235](https://realhunt.co/es/homes/france/village-houses) [En ciudad 43](https://realhunt.co/es/homes/france/in-town)
+Por entorno [Casas de pueblo 234](https://realhunt.co/es/homes/france/village-houses) [En ciudad 43](https://realhunt.co/es/homes/france/in-town)
 
 Por tipo [Pisos 11](https://realhunt.co/es/homes/france/apartments)
 
-Por dormitorios [1 dormitorio 13](https://realhunt.co/es/homes/france/1-bedroom) [2 dormitorios 78](https://realhunt.co/es/homes/france/2-bedroom) [3 dormitorios 116](https://realhunt.co/es/homes/france/3-bedroom) [4 o más dormitorios 92](https://realhunt.co/es/homes/france/4-bedroom)
+Por dormitorios [1 dormitorio 13](https://realhunt.co/es/homes/france/1-bedroom) [2 dormitorios 77](https://realhunt.co/es/homes/france/2-bedroom) [3 dormitorios 116](https://realhunt.co/es/homes/france/3-bedroom) [4 o más dormitorios 92](https://realhunt.co/es/homes/france/4-bedroom)
 
 Por región [Charente 29](https://realhunt.co/es/homes/france/charente) [Burgundy 24](https://realhunt.co/es/homes/france/burgundy) [Languedoc 20](https://realhunt.co/es/homes/france/languedoc) [Dordogne 15](https://realhunt.co/es/homes/france/dordogne) [Bretaña 14](https://realhunt.co/es/homes/france/brittany) [Vienne 14](https://realhunt.co/es/homes/france/vienne) [Lot-et-Garonne 11](https://realhunt.co/es/homes/france/lot-et-garonne) [Deux-Sèvres 10](https://realhunt.co/es/homes/france/deux-sevres) [Poitou-Charentes 10](https://realhunt.co/es/homes/france/poitou-charentes) [Allier 9](https://realhunt.co/es/homes/france/allier) [Creuse 7](https://realhunt.co/es/homes/france/creuse) [Haute-Vienne 7](https://realhunt.co/es/homes/france/haute-vienne) [Corrèze 6](https://realhunt.co/es/homes/france/correze) [Gers 6](https://realhunt.co/es/homes/france/gers) [Indre-et-Loire 6](https://realhunt.co/es/homes/france/indre-et-loire) [Lorraine 6](https://realhunt.co/es/homes/france/lorraine) [Aude 5](https://realhunt.co/es/homes/france/aude) [Charente-Maritime 5](https://realhunt.co/es/homes/france/charente-maritime) [Auvergne 4](https://realhunt.co/es/homes/france/auvergne) [Aveyron 4](https://realhunt.co/es/homes/france/aveyron) [Haute-Marne 4](https://realhunt.co/es/homes/france/haute-marne) [Indre 4](https://realhunt.co/es/homes/france/indre) [Mayenne 4](https://realhunt.co/es/homes/france/mayenne) [Normandía 4](https://realhunt.co/es/homes/france/normandy)
 
 Por zona [Lemosín 26](https://realhunt.co/es/homes/france/limousin)
 
-Por característica [Cerca de un lago 3](https://realhunt.co/es/cheap-houses/near-a-lake-in-france) [Con jardín 199](https://realhunt.co/es/cheap-houses/with-garden-in-france) [Con piscina 8](https://realhunt.co/es/cheap-houses/with-pool-in-france) [Casas de piedra 65](https://realhunt.co/es/cheap-houses/stone-houses-in-france) [Cabañas y casas de campo 13](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-france) [Con terraza 139](https://realhunt.co/es/cheap-houses/with-a-terrace-in-france) [Para entrar a vivir 73](https://realhunt.co/es/cheap-houses/turnkey-in-france) [Con terreno 36](https://realhunt.co/es/cheap-houses/with-land-in-france) [Con chimenea 127](https://realhunt.co/es/cheap-houses/with-fireplace-in-france) [Con garaje 147](https://realhunt.co/es/cheap-houses/with-garage-in-france) [De montaña 6](https://realhunt.co/es/cheap-houses/in-the-mountains-in-france) [Olivos o viñas 10](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-france) [Cerca de un aeropuerto 36](https://realhunt.co/es/cheap-houses/near-an-airport-in-france) [Menos de 500 €/m² 6](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-france) [Más de 100 m² por menos de 50.000 € 3](https://realhunt.co/es/cheap-houses/over-100-sqm-under-50000-in-france) [Nota 90 o más 7](https://realhunt.co/es/cheap-houses/score-90-plus-in-france) [Elegidas a mano 8](https://realhunt.co/es/cheap-houses/editors-picks-in-france) [Nuevas esta semana 265](https://realhunt.co/es/cheap-houses/new-this-week-in-france) [De una planta 12](https://realhunt.co/es/cheap-houses/single-storey-in-france) [Elementos de época 37](https://realhunt.co/es/cheap-houses/with-period-features-in-france) [Zona tranquila 16](https://realhunt.co/es/cheap-houses/quiet-location-in-france) [Edificios singulares 3](https://realhunt.co/es/cheap-houses/unusual-buildings-in-france) [Con local comercial 3](https://realhunt.co/es/cheap-houses/with-business-premises-in-france) [Fibra óptica 7](https://realhunt.co/es/cheap-houses/with-fibre-internet-in-france) [Más de 80 m² 261](https://realhunt.co/es/cheap-houses/over-80-sqm-in-france) [Más de 120 m² 121](https://realhunt.co/es/cheap-houses/over-120-sqm-in-france)
+Por característica [Cerca de un lago 3](https://realhunt.co/es/cheap-houses/near-a-lake-in-france) [Con jardín 198](https://realhunt.co/es/cheap-houses/with-garden-in-france) [Con piscina 8](https://realhunt.co/es/cheap-houses/with-pool-in-france) [Casas de piedra 65](https://realhunt.co/es/cheap-houses/stone-houses-in-france) [Cabañas y casas de campo 13](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-france) [Con terraza 139](https://realhunt.co/es/cheap-houses/with-a-terrace-in-france) [Para entrar a vivir 72](https://realhunt.co/es/cheap-houses/turnkey-in-france) [Con terreno 36](https://realhunt.co/es/cheap-houses/with-land-in-france) [Con chimenea 127](https://realhunt.co/es/cheap-houses/with-fireplace-in-france) [Con garaje 147](https://realhunt.co/es/cheap-houses/with-garage-in-france) [De montaña 6](https://realhunt.co/es/cheap-houses/in-the-mountains-in-france) [Olivos o viñas 10](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-france) [Cerca de un aeropuerto 36](https://realhunt.co/es/cheap-houses/near-an-airport-in-france) [Menos de 500 €/m² 6](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-france) [Más de 100 m² por menos de 50.000 € 3](https://realhunt.co/es/cheap-houses/over-100-sqm-under-50000-in-france) [Nota 90 o más 7](https://realhunt.co/es/cheap-houses/score-90-plus-in-france) [Elegidas a mano 8](https://realhunt.co/es/cheap-houses/editors-picks-in-france) [Nuevas esta semana 265](https://realhunt.co/es/cheap-houses/new-this-week-in-france) [De una planta 12](https://realhunt.co/es/cheap-houses/single-storey-in-france) [Elementos de época 37](https://realhunt.co/es/cheap-houses/with-period-features-in-france) [Zona tranquila 15](https://realhunt.co/es/cheap-houses/quiet-location-in-france) [Edificios singulares 3](https://realhunt.co/es/cheap-houses/unusual-buildings-in-france) [Con local comercial 3](https://realhunt.co/es/cheap-houses/with-business-premises-in-france) [Fibra óptica 7](https://realhunt.co/es/cheap-houses/with-fibre-internet-in-france) [Más de 80 m² 260](https://realhunt.co/es/cheap-houses/over-80-sqm-in-france) [Más de 120 m² 121](https://realhunt.co/es/cheap-houses/over-120-sqm-in-france)
 
 Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-france) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-france) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-france)
 
@@ -281,13 +281,13 @@ En libras y en dólares [Menos de 100.000 libras 137](https://realhunt.co/es/che
 
 Cerca de una ciudad [Cerca de Lyon 7](https://realhunt.co/es/cheap-houses/near-lyon) [Cerca de Toulouse 31](https://realhunt.co/es/cheap-houses/near-toulouse)
 
-Países vecinos [España 168](https://realhunt.co/es/homes/spain) [Italia 108](https://realhunt.co/es/homes/italy) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Alemania 18](https://realhunt.co/es/homes/germany)
+Países vecinos [España 167](https://realhunt.co/es/homes/spain) [Italia 108](https://realhunt.co/es/homes/italy) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Alemania 18](https://realhunt.co/es/homes/germany)
 
-Por país [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 168](https://realhunt.co/es/homes/spain) [Estados Unidos 114](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 68](https://realhunt.co/es/homes/greece) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 35](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 27](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Uruguay 6](https://realhunt.co/es/homes/uruguay) [Chipre 5](https://realhunt.co/es/homes/cyprus) [Eslovenia 5](https://realhunt.co/es/homes/slovenia) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Panamá 3](https://realhunt.co/es/homes/panama) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Brasil 3](https://realhunt.co/es/homes/brazil) [Colombia 3](https://realhunt.co/es/homes/colombia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 167](https://realhunt.co/es/homes/spain) [Estados Unidos 113](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 68](https://realhunt.co/es/homes/greece) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 35](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 27](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Finlandia 9](https://realhunt.co/es/homes/finland) [Bolivia 7](https://realhunt.co/es/homes/bolivia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Túnez 7](https://realhunt.co/es/homes/tunisia) [Uruguay 7](https://realhunt.co/es/homes/uruguay) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Panamá 5](https://realhunt.co/es/homes/panama) [Eslovenia 5](https://realhunt.co/es/homes/slovenia) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Brasil 4](https://realhunt.co/es/homes/brazil) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Estonia 3](https://realhunt.co/es/homes/estonia) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 300 de estas 301 viviendas se comprobaron con su anuncio original en los últimos 30 días. 1 vivienda en Francia salió de RealHunt o se marcó como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 299 de estas 300 viviendas se comprobaron con su anuncio original en los últimos 30 días. 1 vivienda en Francia salió de RealHunt o se marcó como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
 
-Estos anuncios proceden de green-acres.fr (273), bienici.com (25), french-property.com (1), instagram.com (1), rightmove.co.uk (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (272), bienici.com (25), french-property.com (1), instagram.com (1), rightmove.co.uk (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Francia](https://realhunt.co/es/alerts?country=France)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=France#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=France)
 

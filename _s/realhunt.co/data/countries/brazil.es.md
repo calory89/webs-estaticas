@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 3 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 3 casas es de 100.733 € (392 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 62.683 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 3 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
+A 3 de diciembre de 2026, RealHunt publica 4 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 4 casas es de 100.733 € (392 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 27.628 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 4 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
+| Casas en RealHunt | 4 (muestra pequeña) |
 | Precio de salida mediano | 100.733 € |
-| Precio mediano por m² | 392 € (3 casas de superficie conocida) |
+| Precio mediano por m² | 392 € (4 casas de superficie conocida) |
 | Superficie mediana | 280 m² |
-| La más barata y la más cara | 62.683 € · 120.858 € |
+| La más barata y la más cara | 27.628 € · 120.858 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 3 casas, de mejor a peor nota
+## Las 4 casas, de mejor a peor nota
 
 ### Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo
 
@@ -50,6 +50,14 @@ https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k
 Esta casa rural de una sola planta ofrece 280 m² construidos en una parcela de 981 m². Tiene 2 dormitorios, un baño familiar, un baño adicional y un acogedor salón. Las zonas exteriores incluyen piscina, jardín, huerto, parcela vallada, balcón trasero con vistas al atardecer y zona de barbacoa. Cuenta con electricidad de red y un pozo tradicional. Está a unos 40 minutos de São Paulo, con fácil acceso a la autopista Fernão Dias. Precio 120.858 €, unos 432 €/m².
 
 https://realhunt.co/es/deal/br-atibaia-rural-house-pool-garden-121k
+
+### Casa de 2 dormitorios con baño en suite y aparcamiento cubierto en Madre Germana 2, Goiânia
+
+27.628 € · Madre Germana 2, Goiânia, Goiás · 125 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-03
+
+Una casa de 125 m² en una parcela de 250 m² en Madre Germana 2, a pocos metros de tiendas y la carretera GO-040. 2 dormitorios (uno en suite con mampara de ducha de vidrio), una sala de estar conectada al comedor, una cocina con armarios, un baño familiar exterior, una veranda trasera con zona de utilidad, un trastero y aparcamiento cubierto para 2 coches. Suelos de porcelana. Se pide €27.628, aproximadamente €221/m².
+
+https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo
 
 ### Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro
 

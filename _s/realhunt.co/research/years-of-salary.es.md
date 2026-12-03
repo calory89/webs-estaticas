@@ -25,7 +25,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.364 anuncios escogidos (el 41% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.403 anuncios escogidos (el 43% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Años = precio de salida mediano ÷ sueldo neto anual. No tiene en cuenta los impuestos y gastos de la compra, los intereses ni el coste de vida: es una vara para comparar países, no el tiempo que hace falta para ahorrar una casa.
 - Los sueldos son medias nacionales de 2025; las casas están donde RealHunt las ha encontrado, a menudo en regiones más baratas que la media del país. No aparecen los países que Eurostat no publica para ese año (Noruega, Suiza, Reino Unido, Estados Unidos, Japón y otros).

@@ -1,6 +1,6 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 3 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 3 casas es de 143.859 € (504 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 90.139 € y la más cara, 145.680 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026). Con 3 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
+A 3 de diciembre de 2026, RealHunt publica 5 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 5 casas es de 90.139 € (500 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 64.968 € y la más cara, 145.680 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
-| Precio de salida mediano | 143.859 € |
-| Precio mediano por m² | 504 € (3 casas de superficie conocida) |
-| Superficie mediana | 265 m² |
-| La más barata y la más cara | 90.139 € · 145.680 € |
+| Casas en RealHunt | 5 (muestra pequeña) |
+| Precio de salida mediano | 90.139 € |
+| Precio mediano por m² | 500 € (5 casas de superficie conocida) |
+| Superficie mediana | 210 m² |
+| La más barata y la más cara | 64.968 € · 145.680 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## Las 3 casas, de mejor a peor nota
+## Las 5 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí
 
@@ -43,6 +43,14 @@ Esta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos
 
 https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k
 
+### Casa de 2 dormitorios con patio grande en una comunidad tranquila en Las Cumbres, Ciudad de Panamá
+
+70.328 € · Pradera de San Lorenzo, Las Cumbres, Panama City · 210 m² · 2 dormitorios · nota RealHunt 93 · añadida el 2026-12-03
+
+Una casa de una planta recién pintada en la tranquila comunidad Pradera de San Lorenzo de Las Cumbres, cerca de escuelas, supermercados y farmacias. Aproximadamente 210 m² en total con 2 dormitorios, 1 cuarto de baño, sala de estar, comedor, cocina, lavandería cerrada y aparcamiento. Aire acondicionado en el dormitorio principal, calentador de agua, un patio espacioso y áreas verdes alrededor. Pidiendo €70.328, aproximadamente €335/m².
+
+https://realhunt.co/es/deal/pa-pradera-de-san-lorenzo-house-70k-g422
+
 ### Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá Oeste
 
 143.859 € · Sorá, Panamá Oeste · 307 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-11-28
@@ -50,6 +58,14 @@ https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k
 Esta casa lista para entrar a vivir en Sorá está amueblada por completo. Tiene tres dormitorios y dos baños completos, con baño privado en el tercero, separado de la zona de estar. Incluye terraza cubierta trasera, zona de lavado y cocina abierta con isla. La parcela de 612 m² tiene aparcamiento cubierto para dos vehículos, cerca en tres lados y un bohío cubierto con el depósito de agua. Está a unos 470 metros sobre el nivel del mar, en un entorno rural. Precio 143.859 €, unos 469 €/m².
 
 https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k
+
+### Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las Tablas
+
+64.968 € · El Carate, Las Tablas, Los Santos · 130 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-12-03
+
+Una casa de una planta en un lote de 454 m² en la tranquila aldea de El Carate, a minutos del centro de Las Tablas. 130 m² de construcción con 2 dormitorios, un cuarto de baño, sala y comedor y lavandería, además una terraza delantera, un refugio bohío tradicional para el café matutino, un gran patio con frutales y aparcamiento para 2 coches. Tasada en mayo de 2025. Pidiendo €64.968, aproximadamente €500/m².
+
+https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8
 
 ### Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, Panamá
 

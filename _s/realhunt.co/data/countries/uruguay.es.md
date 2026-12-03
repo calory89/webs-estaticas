@@ -1,6 +1,6 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 6 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 6 casas es de 164.607 € (1.568 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 93.425 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de Uruguay es solo orientativa.
+A 3 de diciembre de 2026, RealHunt publica 7 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 7 casas es de 150.300 € (1.503 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 93.425 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Uruguay es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 164.607 € |
-| Precio mediano por m² | 1.568 € (6 casas de superficie conocida) |
+| Casas en RealHunt | 7 (muestra pequeña) |
+| Precio de salida mediano | 150.300 € |
+| Precio mediano por m² | 1.503 € (7 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 93.425 € · 186.300 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 6 casas, de mejor a peor nota
+## Las 7 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -38,6 +38,14 @@ Fuentes:
 Esta propiedad es una cabaña y un estudio en una parcela de 495 m² en Piedras de Afilar, Canelones. La cabaña tiene una zona de estar de planta abierta y un dormitorio en altillo, y el anuncio indica 2 dormitorios y 1 baño en 173 m² construidos. El terreno incluye un jardín amplio con mucha sombra, una terraza, una zona de barbacoa cubierta con parrilla y un trastero. El estudio cuenta con una estufa de leña, y la playa está a 800 m. Precio 93.425 €, unos 540 €/m².
 
 https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
+
+### Dos casas con estufa de leña y jardín sombreado a 800 m de la playa en Cuchilla Alta
+
+93.425 € · Cuchilla Alta, Canelones · 173 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-03
+
+Dos viviendas en una parcela de 495 m² en Cuchilla Alta, a 800 m de la playa en la costa de Canelones: una cabaña con zona de estar de planta abierta y dormitorio en entresuelo, y un estudio con estufa de leña. 173 m² construidos en total, más un trastero, un área de barbacoa cubierta con parrilla y un espacioso jardín con mucha sombra. Precio solicitado 93.425 €, aproximadamente 540 €/m².
+
+https://realhunt.co/es/deal/uy-cuchilla-alta-house-93k-3aym
 
 ### Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha
 

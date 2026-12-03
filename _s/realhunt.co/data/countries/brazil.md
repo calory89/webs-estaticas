@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 3 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 3 homes is €100,733 (€392 per m², from the 3 homes with a known size); the cheapest costs €62,683 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 3 homes this is a small sample, so the median for Brazil is a rough guide.
+On 3 December 2026, RealHunt lists 4 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 4 homes is €100,733 (€392 per m², from the 4 homes with a known size); the cheapest costs €27,628 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 4 homes this is a small sample, so the median for Brazil is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
+| Homes on RealHunt | 4 (small sample) |
 | Median asking price | €100,733 |
-| Median price per m² | €392 (3 homes with a known size) |
+| Median price per m² | €392 (4 homes with a known size) |
 | Median size | 280 m² |
-| Cheapest and most expensive | €62,683 · €120,858 |
+| Cheapest and most expensive | €27,628 · €120,858 |
 | Median RealHunt score (70 to 98) | 92 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 3 homes, best score first
+## The 4 homes, best score first
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
@@ -50,6 +50,14 @@ https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k
 This single-storey rural house offers 280 m² of built area on a 981 m² plot. It has 2 bedrooms, a family bathroom, an additional bathroom and a welcoming living room. Outdoor features include a swimming pool, a garden, an orchard, a walled plot, a rear balcony with sunset views and a barbecue area. It has mains electricity and a traditional well. It is about 40 minutes from São Paulo, with easy access to the Fernão Dias Highway. Asking €120,858, about €432/m².
 
 https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k
+
+### 2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia
+
+€27,628 · Madre Germana 2, Goiânia, Goiás · 125 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-03
+
+A 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road. 2 bedrooms (one en-suite with a glass shower screen), a living room connected to the dining room, a kitchen with cupboards, an outside family bathroom, a rear veranda with utility area, a storeroom and covered parking for 2 cars. Porcelain tile floors. Asking €27,628, about €221/m².
+
+https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
 
 ### 4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro
 

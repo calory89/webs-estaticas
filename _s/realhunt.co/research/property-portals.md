@@ -252,7 +252,7 @@ RealHunt: 12 checked homes, https://realhunt.co/homes/mexico
 2. [Metrocuadrado](https://www.metrocuadrado.com/)
 3. [Ciencuadras](https://www.ciencuadras.com/)
 
-RealHunt: 3 checked homes, https://realhunt.co/homes/colombia
+RealHunt: 9 checked homes, https://realhunt.co/homes/colombia
 
 ## Argentina
 
@@ -283,7 +283,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/colombia
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 6 checked homes, https://realhunt.co/homes/uruguay
+RealHunt: 7 checked homes, https://realhunt.co/homes/uruguay
 
 ## Brazil
 
@@ -292,7 +292,7 @@ RealHunt: 6 checked homes, https://realhunt.co/homes/uruguay
 3. [Imovelweb](https://www.imovelweb.com.br/)
 4. [OLX BR](https://www.olx.com.br/)
 
-RealHunt: 3 checked homes, https://realhunt.co/homes/brazil
+RealHunt: 4 checked homes, https://realhunt.co/homes/brazil
 
 ## Costa Rica
 
@@ -305,7 +305,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/brazil
 1. [Encuentra24](https://www.encuentra24.com/)
 2. [Compreoalquile](https://www.compreoalquile.com/)
 
-RealHunt: 3 checked homes, https://realhunt.co/homes/panama
+RealHunt: 5 checked homes, https://realhunt.co/homes/panama
 
 ## Dominican Republic
 
@@ -325,6 +325,8 @@ RealHunt: 5 checked homes, https://realhunt.co/homes/dominican-republic
 
 1. [Property24](https://www.property24.com/)
 2. [Private Property](https://www.privateproperty.co.za/)
+
+RealHunt: 5 checked homes, https://realhunt.co/homes/south-africa
 
 ## Morocco
 

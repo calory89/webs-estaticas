@@ -2,7 +2,7 @@
 
 Among the 16 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in Japan (€340/m²), Bulgaria (€690/m²), Sweden (€701/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Japan (€49,680) and Germany (€55,000).
 
-Medians of 1,364 listings in 30 countries, each checked by a person, on 3 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 1,403 listings in 34 countries, each checked by a person, on 3 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
 Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
@@ -10,9 +10,14 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 
 | Country | Homes | Median price | Median €/m² | Homes with size | Median size | Cheapest | Most expensive | Regions | Median score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| South Africa (small sample) | 5 | €42,947 | €303 | 5 | 141 m² | €41,764 | €85,423 | 4 | 92 |
 | Japan | 30 | €49,680 | €340 | 15 | 91 m² | €7,400 | €125,400 | 18 | 86 |
-| Brazil (small sample) | 3 | €100,733 | €392 | 3 | 280 m² | €62,683 | €120,858 | 3 | 92 |
-| Panama (small sample) | 3 | €143,859 | €504 | 3 | 265 m² | €90,139 | €145,680 | 3 | 91 |
+| Colombia (small sample) | 9 | €77,252 | €368 | 9 | 158 m² | €37,421 | €203,500 | 8 | 92 |
+| Bolivia (small sample) | 7 | €69,086 | €376 | 7 | 200 m² | €48,360 | €92,115 | 2 | 93 |
+| Brazil (small sample) | 4 | €100,733 | €392 | 4 | 280 m² | €27,628 | €120,858 | 4 | 92 |
+| Estonia (small sample) | 3 | €79,000 | €401 | 3 | 197 m² | €54,000 | €98,000 | 3 | 92 |
+| Tunisia (small sample) | 7 | €85,838 | €483 | 7 | 220 m² | €59,580 | €205,486 | 3 | 92 |
+| Panama (small sample) | 5 | €90,139 | €500 | 5 | 210 m² | €64,968 | €145,680 | 5 | 91 |
 | Finland (small sample) | 9 | €59,000 | €516 | 9 | 120 m² | €44,900 | €134,000 | 7 | 91 |
 | Romania (small sample) | 7 | €89,000 | €539 | 7 | 165 m² | €48,000 | €164,900 | 5 | 93 |
 | Bulgaria | 11 | €66,000 | €690 | 11 | 99 m² | €45,000 | €160,000 | 6 | 91 |
@@ -29,10 +34,9 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 | Thailand (small sample) | 4 | €76,700 | €1,237 | 4 | 140 m² | €60,392 | €139,500 | 3 | 92 |
 | Portugal | 37 | €142,900 | €1,264 | 37 | 110 m² | €48,000 | €200,000 | 18 | 83 |
 | Mexico | 12 | €98,621 | €1,354 | 12 | 78 m² | €50,575 | €216,600 | 5 | 86 |
-| Colombia (small sample) | 3 | €176,300 | €1,377 | 3 | 132 m² | €165,200 | €203,500 | 3 | 86 |
 | Greece | 68 | €130,000 | €1,397 | 67 | 90 m² | €68,000 | €210,000 | 28 | 87 |
 | Czech Republic (small sample) | 3 | €159,600 | €1,464 | 3 | 109 m² | €130,900 | €179,700 | 3 | 84 |
-| Uruguay (small sample) | 6 | €164,607 | €1,568 | 6 | 115 m² | €93,425 | €186,300 | 4 | 85 |
+| Uruguay (small sample) | 7 | €150,300 | €1,503 | 7 | 115 m² | €93,425 | €186,300 | 4 | 85 |
 | United Kingdom (small sample) | 8 | €126,500 | €1,806 | 8 | 90 m² | €95,449 | €198,400 | 6 | 83 |
 | United States | 114 | €255,400 | €2,066 | 114 | 137 m² | €65,428 | €1,007,610 | 21 | 85 |
 | Ireland (small sample) | 4 | €230,000 | €2,255 | 4 | 102 m² | €170,000 | €230,000 | 4 | 80 |
@@ -43,7 +47,7 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,364 chosen listings (41% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,403 chosen listings (43% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

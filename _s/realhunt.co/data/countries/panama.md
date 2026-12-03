@@ -1,6 +1,6 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 3 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 3 homes is €143,859 (€504 per m², from the 3 homes with a known size); the cheapest costs €90,139 and the most expensive €145,680. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 3 homes this is a small sample, so the median for Panama is a rough guide.
+On 3 December 2026, RealHunt lists 5 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 5 homes is €90,139 (€500 per m², from the 5 homes with a known size); the cheapest costs €64,968 and the most expensive €145,680. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 5 homes this is a small sample, so the median for Panama is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/panama · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
-| Median asking price | €143,859 |
-| Median price per m² | €504 (3 homes with a known size) |
-| Median size | 265 m² |
-| Cheapest and most expensive | €90,139 · €145,680 |
+| Homes on RealHunt | 5 (small sample) |
+| Median asking price | €90,139 |
+| Median price per m² | €500 (5 homes with a known size) |
+| Median size | 210 m² |
+| Cheapest and most expensive | €64,968 · €145,680 |
 | Median RealHunt score (70 to 98) | 91 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
@@ -33,7 +33,7 @@ Sources:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## The 3 homes, best score first
+## The 5 homes, best score first
 
 ### Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí
 
@@ -43,6 +43,14 @@ This move-in ready house has three bedrooms, two bathrooms and service quarters.
 
 https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k
 
+### 2-bedroom house with a big patio in a quiet community in Las Cumbres, Panama City
+
+€70,328 · Pradera de San Lorenzo, Las Cumbres, Panama City · 210 m² · 2 bedrooms · RealHunt score 93 · added 2026-12-03
+
+A recently painted single-storey house in the quiet Pradera de San Lorenzo community of Las Cumbres, close to schools, supermarkets and pharmacies. About 210 m² in total with 2 bedrooms, 1 bathroom, living room, dining room, kitchen, enclosed laundry and parking. Air conditioning in the main bedroom, a water heater, a spacious patio and green areas around. Asking €70,328, about €335/m².
+
+https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422
+
 ### Move-in ready furnished 3-bedroom house with terrace and land in Sorá, Panamá Oeste
 
 €143,859 · Sorá, Panamá Oeste · 307 m² · 3 bedrooms · RealHunt score 91 · added 2026-11-28
@@ -50,6 +58,14 @@ https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k
 This move-in ready house in Sorá is fully furnished and ready to move in. It has three bedrooms and two full bathrooms, including a private bathroom in the separate third bedroom. Its covered rear terrace, laundry area and open kitchen with a work island complete the layout. The 612 m² plot has covered parking for two vehicles, fencing on three sides, flat side and rear yards, and a small covered bohío housing the water tank. It sits about 470 meters above sea level in a rural setting. Asking €143,859, about €469/m².
 
 https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k
+
+### 2-bedroom house with a bohío and fruit-tree garden in El Carate, Las Tablas
+
+€64,968 · El Carate, Las Tablas, Los Santos · 130 m² · 2 bedrooms · RealHunt score 90 · added 2026-12-03
+
+A single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas. 130 m² of construction with 2 bedrooms, a bathroom, living and dining room and laundry, plus a front terrace, a traditional bohío shelter for morning coffee, a large patio with fruit trees and parking for 2 cars. Appraised in May 2025. Asking €64,968, about €500/m².
+
+https://realhunt.co/deal/pa-el-carate-house-65k-giy8
 
 ### Renovated 3-bedroom house with terrace and garden in San Carlos, Panama
 

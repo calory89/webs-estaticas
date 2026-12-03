@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 6 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 6 homes is €164,607 (€1,568 per m², from the 6 homes with a known size); the cheapest costs €93,425 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026). With 6 homes this is a small sample, so the median for Uruguay is a rough guide.
+On 3 December 2026, RealHunt lists 7 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 7 homes is €150,300 (€1,503 per m², from the 7 homes with a known size); the cheapest costs €93,425 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026). With 7 homes this is a small sample, so the median for Uruguay is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €164,607 |
-| Median price per m² | €1,568 (6 homes with a known size) |
+| Homes on RealHunt | 7 (small sample) |
+| Median asking price | €150,300 |
+| Median price per m² | €1,503 (7 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €93,425 · €186,300 |
 | Median RealHunt score (70 to 98) | 85 |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 6 homes, best score first
+## The 7 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -38,6 +38,14 @@ Sources:
 This property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones. The cabin has an open-plan living area and a mezzanine bedroom, and the listing shows 2 bedrooms and 1 bathroom across 173 m² built. The grounds include a spacious garden with plenty of shade, a terrace, a covered barbecue area with grill and a storage room. The studio apartment has a wood-burning stove, and the beach is 800 m away. Asking €93,425, about €540/m².
 
 https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
+
+### Two houses with a wood stove and shady garden 800 m from the beach in Cuchilla Alta
+
+€93,425 · Cuchilla Alta, Canelones · 173 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-03
+
+Two dwellings on a 495 m² plot in Cuchilla Alta, 800 m from the beach on the Canelones coast: a cabin with open-plan living area and a mezzanine bedroom, and a studio with a wood-burning stove. 173 m² built in total, plus a storeroom, a covered barbecue area with grill and a spacious garden with plenty of shade. Asking €93,425, about €540/m².
+
+https://realhunt.co/deal/uy-cuchilla-alta-house-93k-3aym
 
 ### House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha
 

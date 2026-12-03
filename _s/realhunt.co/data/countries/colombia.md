@@ -1,6 +1,6 @@
 # Cheap homes in Colombia: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 3 homes for sale in Colombia, each one checked by a person. In Colombia, the median asking price of those 3 homes is €176,300 (€1,377 per m², from the 3 homes with a known size); the cheapest costs €165,200 and the most expensive €203,500. With 3 homes this is a small sample, so the median for Colombia is a rough guide.
+On 3 December 2026, RealHunt lists 9 homes for sale in Colombia, each one checked by a person. In Colombia, the median asking price of those 9 homes is €77,252 (€368 per m², from the 9 homes with a known size); the cheapest costs €37,421 and the most expensive €203,500. With 9 homes this is a small sample, so the median for Colombia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/colombia · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/colombia.json · PDF: https://realhunt.co/data/countries/colombia.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/colombia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
-| Median asking price | €176,300 |
-| Median price per m² | €1,377 (3 homes with a known size) |
-| Median size | 132 m² |
-| Cheapest and most expensive | €165,200 · €203,500 |
-| Median RealHunt score (70 to 98) | 86 |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €77,252 |
+| Median price per m² | €368 (9 homes with a known size) |
+| Median size | 158 m² |
+| Cheapest and most expensive | €37,421 · €203,500 |
+| Median RealHunt score (70 to 98) | 92 |
 | Can foreigners buy? | Yes. A home bought by a foreigner counts as foreign investment, which needs no prior authorization and is treated the same as investment by residents. When the money comes in through the foreign exchange market, the exchange declaration serves as its registration with the Banco de la República. |
 | Yearly property tax | Impuesto predial unificado: each municipality sets the rate between 5 and 16 per thousand of the cadastral value (avalúo catastral). |
 | Date of these figures | 3 December 2026 |
@@ -31,7 +31,55 @@ Sources:
 - https://www.gerencie.com/tarifas-notariales-y-registrales-en-colombia.html
 - https://normas.cra.gov.co/gestor/docs/ley_0044_1990.htm
 
-## The 3 homes, best score first
+## The 9 homes, best score first
+
+### House with porch, loft, garden and mountain views in a gated estate with pool in Nariño, Cundinamarca
+
+€51,945 · Nariño, Cundinamarca · 158 m² · 2 bedrooms · RealHunt score 95 · added 2026-12-03
+
+A house in a gated holiday estate in Nariño, in the warm valley near Girardot. A front garden and a welcoming porch, a loft with balcony that sleeps up to five, private parking and panoramic views of the mountains. The estate has a large swimming pool and gardens. Asking US$56,392 (about €51,945, €329/m²).
+
+https://realhunt.co/deal/co-narino-house-52k-6599
+
+### Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta
+
+€37,421 · Colinas de Vista Hermosa, Villa del Rosario, Cúcuta · 600 m² · 6 bedrooms · RealHunt score 93 · added 2026-12-03
+
+A spacious two-storey house in Colinas de Vista Hermosa, Villa del Rosario, in the Cúcuta metropolitan area. A study, 6 bedrooms, 6 bathrooms, large terraces and parking for several cars. Asking US$40,624 (about €37,421, €62/m²).
+
+https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625
+
+### Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lot in Carmen de Apicalá
+
+€77,252 · Carmen de Apicalá, Tolima · 210 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-03
+
+A two-storey house on a 520 m² lot in Carmen de Apicalá, a warm-weather town popular with families from Bogotá. 3 bedrooms, 2 bathrooms, an open living-dining room and kitchen, a balcony with views of nature, a BBQ area and parking for 3 cars. A licence to build a swimming pool is already granted. Sold furnished. Estate fee COP 210,000 a month. Asking US$83,865 (about €77,252, €368/m²).
+
+https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268
+
+### Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, Palmira
+
+€82,618 · Campos de la Italia, Palmira, Valle del Cauca · 244 m² · 5 bedrooms · RealHunt score 93 · added 2026-12-03
+
+A corner house of two floors plus a fully finished roof terrace, facing a park and green area in Campos de la Italia, Palmira. Front and side garden, private garage, a large living-dining room, a bedroom on the ground floor and a fitted kitchen with extractor hood and mains gas, with more bedrooms upstairs. Asking US$89,690 (about €82,618, €339/m²).
+
+https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895
+
+### 3-bedroom house with terrace in a gated estate with pool and tennis court in Girardot
+
+€72,291 · Girardot, Cundinamarca · 190 m² · 3 bedrooms · RealHunt score 92 · added 2026-12-03
+
+A house in a gated estate in Girardot: 3 bedrooms (the main one with its own terrace and bathroom), 3 bathrooms, living room, dining room, an open kitchen, a service room, laundry and a patio. The estate has a large swimming pool, a tennis court, a football pitch, a sauna, a BBQ area, a social hall and a playground. Asking US$78,479 (about €72,291, €380/m²).
+
+https://realhunt.co/deal/co-girardot-house-72k-3635
+
+### Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from Cali
+
+€54,184 · Urb. Bella Suiza, El Carmelo, Candelaria · 150 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-03
+
+A cool, spacious two-storey house with a garage in Urbanización Bella Suiza, El Carmelo, 13 minutes from Cali past the new Juanchito bridge. Downstairs: living and dining room, fitted kitchen, a bathroom, laundry and a large patio with room to build more rooms. Upstairs: 2 bedrooms (one with a balcony), a study or third bedroom and a full bathroom. Good finishes. Asking US$58,822 (about €54,184, €361/m²).
+
+https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451
 
 ### Fully remodelled three-bedroom house in a gated complex with pool, Santa Marta
 
