@@ -43,7 +43,7 @@ import { dldKf, wbLine, wayback as wbData, setLive as aliasLive } from './kbx_n3
 import { TB } from './kbx_strings.js';
 const ORIGIN = 'https://kolaboro.com';
 const RESERVED = new Set(['benchmark', 'reply', 'self-check', 'templates', 'index', 'index.html']);
-const CACHE_V = 'named-v173';   // v173: named.json read from named.json.gz; v172: p50 B10 Malaysia TEDUH; v171: p50 B09 Brigade; v170: p50 B08 Puravankara Mahindra; v169: p50 B07 Godrej India; v168: p50 B06 Uttar Pradesh; v167: p50 B05 Haryana older; v166: p50 B04 Haryana; v165: p50 B03 Gurugram; v164: p50 B02 Gurugram; v163: p50 B01; v162: review titles (p50); v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
+const CACHE_V = 'named-v174';   // v174: registry pages from data/rg (TEDUH completed); v173: named.json read from named.json.gz; v172: p50 B10 Malaysia TEDUH; v171: p50 B09 Brigade; v170: p50 B08 Puravankara Mahindra; v169: p50 B07 Godrej India; v168: p50 B06 Uttar Pradesh; v167: p50 B05 Haryana older; v166: p50 B04 Haryana; v165: p50 B03 Gurugram; v164: p50 B02 Gurugram; v163: p50 B01; v162: review titles (p50); v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
 export const OPINION_RX = /\b(scam\w*|fraud\w*|ponzi|swindl\w*|rip-?off|avoid\w*|beware|dodgy|shady|crook\w*|estafa\w*|fraude\w*|timo|timador\w*|betrug\w*|betrüg\w*|abzocke\w*|arnaque\w*|escroquer\w*|escroc\w*|oplichting|oplichter\w*|bedrog\w*)\b|мошен|обман|афер|骗局|诈骗|欺诈|احتيال|نصب/i;
 const SHARED = (globalThis.__kbJson = globalThis.__kbJson || {});
 function loadJson(env, name, ttl) {   // n40 d14: the shared copy (kbx_jget.js), not a private one
@@ -698,7 +698,7 @@ const D12CSS = '';
 const KP_CSS = '<link rel="stylesheet" href="/k/kp.css?v=8b60bd12d0">';
 const CV = '<script>if(location.hash)document.documentElement.classList.add("kb-h")</script><style id="kcv-css">html:not(.kb-h) .kwrap section.ks{content-visibility:auto;contain-intrinsic-size:auto 700px}html:not(.kb-h) .kwrap section.kz{content-visibility:visible}@media print{html:not(.kb-h) .kwrap section.ks{content-visibility:visible}}</style>';
 function head(pg, lang) {
-  const alts = LANGS.map(l => '<link rel="alternate" hreflang="' + l + '" href="' + pg.alt(l) + '">').join('') + '<link rel="alternate" hreflang="x-default" href="' + pg.alt('en') + '">';
+  const alts = pg.enOnly ? '<link rel="alternate" hreflang="en" href="' + pg.alt('en') + '"><link rel="alternate" hreflang="x-default" href="' + pg.alt('en') + '">' : LANGS.map(l => '<link rel="alternate" hreflang="' + l + '" href="' + pg.alt(l) + '">').join('') + '<link rel="alternate" hreflang="x-default" href="' + pg.alt('en') + '">';   // p50: registry pages exist in English only
   return '<title>' + esc(pg.title) + '</title><meta name="description" content="' + esc(pg.desc) + '"><link rel="canonical" href="' + pg.canon + '">' + alts +
     '<meta property="og:type" content="website"><meta property="og:site_name" content="Kolaboro"><meta property="og:title" content="' + esc(pg.title) + '"><meta property="og:description" content="' + esc(pg.desc) + '"><meta property="og:url" content="' + pg.canon + '"><meta property="og:locale" content="' + (LOCALE[lang] || 'en-GB').replace('-', '_') + '">' +
     (pg.feed ? '<meta property="og:image" content="' + ORIGIN + '/og' + pg.feed.path.replace(/\/$/, '') + '.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="' + esc(tr(lang, 'og_alt', { n: pg.feed.name })) + '"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + ORIGIN + '/og' + pg.feed.path.replace(/\/$/, '') + '.png">' : '<meta property="og:image" content="' + ORIGIN + '/k/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + ORIGIN + '/k/og.png">') + '<meta name="robots" content="' + (pg.noindex ? 'noindex' : 'index, follow, max-image-preview:large, max-snippet:-1') + '">' +
@@ -846,8 +846,9 @@ return new Response(old.body, { status: 200, headers: hh });
 const shP = shell(pre(lang) + '/how-we-score/'); shP.catch(() => {}); if (kind === 'developers' && key) warmDev(env);
 let ix; try { ix = (kind === 'developers' && key && await dvIx(env, key).catch(() => null)) || await data(env); } catch (e) { return null; }
 const t1 = Date.now();
-const pg = await render(ix, key ? kind : 'i', key, lang, env, ctx);
-if (pg && key) try { await seoLd(pg, env, kind, key, await lmFiles(ix, env)); } catch (e) {}
+let pg = await render(ix, key ? kind : 'i', key, lang, env, ctx);
+if (!pg && kind === 'projects' && key && lang === 'en') pg = await rgTry(env, key);   // p50: registry projects (kbx_rg.js), outside named.json
+if (pg && key && !pg.enOnly) try { await seoLd(pg, env, kind, key, await lmFiles(ix, env)); } catch (e) {}
 updLine(pg);
 const t2 = Date.now(), sh = await shP;
 if (!pg) {
@@ -859,6 +860,7 @@ const html = await assemble(pg, lang, sh), lm = new Date((pg.lastmod || '2026-11
 if (!pg.nocache) try { const put = fastPut(fk, html, await dataVer(ix, env, kind, key), lm); if (ctx && ctx.waitUntil) ctx.waitUntil(put.catch(() => {})); } catch (e) {}
 return new Response(html, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'x-named-cache': 'miss', 'cache-control': 'no-cache', 'last-modified': lm, 'server-timing': 'data;dur=' + (t1 - t0) + (ix.slice ? ';desc=slice' : '') + (DVHOW ? ', dv;desc=' + DVHOW : '') + ', render;dur=' + (t2 - t1) + ', page;dur=' + (t3 - t2) + (pg.tm ? ', ' + pg.tm : '') } });
 }
+async function rgTry(env, key) { try { const R = await import('./kbx_rg.js'); const x = await R.rgGet(env, key); return x ? R.rgPage(x, key) : null; } catch (e) { return null; } }
 function updLine(pg) {
 if (!pg || !pg.upd || !pg.lastmod || !iso(pg.lastmod)) return;
 const d = iso(pg.lastmod), l = pg.upd.lang;
@@ -882,9 +884,10 @@ const fastPut = (fk, html, ver, lm) => caches.default.put(fk, new Response(html,
 async function refresh(copy, fk, p, kind, key, lang, env, ctx, shell) {
 const ix = (kind === 'developers' && key && await dvIx(env, key).catch(() => null)) || await data(env), ver = await dataVer(ix, env, kind, key);
 if (copy.headers.get('x-ver') === encodeURIComponent(ver)) return fastPut(fk, await copy.text(), ver, copy.headers.get('x-lm'));
-const pg = await render(ix, key ? kind : 'i', key, lang, env, ctx);
+let pg = await render(ix, key ? kind : 'i', key, lang, env, ctx);
+if (!pg && kind === 'projects' && key && lang === 'en') pg = await rgTry(env, key);
 if (!pg) return caches.default.delete(fk);
-if (key) try { await seoLd(pg, env, kind, key, await lmFiles(ix, env)); } catch (e) {}
+if (key && !pg.enOnly) try { await seoLd(pg, env, kind, key, await lmFiles(ix, env)); } catch (e) {}
 updLine(pg);
 if (pg.nocache) return;
 const html = await assemble(pg, lang, await shell(pre(lang) + '/how-we-score/'));
