@@ -16,7 +16,7 @@
     document.documentElement.lang=L;$('langb').textContent=FLAG[L];
     document.querySelectorAll('#langm a').forEach(function(a){if(a.getAttribute('data-l')===L)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
     if(L==='en'){heroIn();paint();return}
-    fetch('/i18n/'+L+'.json?v=16').then(function(r){return r.json()}).then(function(d){D=d;
+    fetch('/i18n/'+L+'.json?v=17').then(function(r){return r.json()}).then(function(d){D=d;
       document.querySelectorAll('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(d[k]!=null)e.innerHTML=d[k].replace(/\{(\d+)\}/g,function(_,v){return '<span class="m" data-usd="'+v+'"></span>'})});
       if(d._title)document.title=d._title;done()}).catch(done)
     function done(){document.documentElement.classList.remove('tl');heroIn();paint()}
@@ -65,7 +65,7 @@
   if(!RM&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.tilt').forEach(function(c){c.addEventListener('mousemove',function(e){var b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;c.style.transform='perspective(900px) rotateX('+((.5-y)*6)+'deg) rotateY('+((x-.5)*8)+'deg) translateY(-4px)';c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%')});c.addEventListener('mouseleave',function(){c.style.transform=''})})}
   // ---------- lightbox ----------
   var lb=$('lb'),lbFrom=null;function lbOpen(i){lbFrom=i;lb.querySelector('img').src=i.currentSrc||i.src;lb.querySelector('img').alt=i.alt;lb.hidden=false;lb.querySelector('button').focus()}function lbClose(){if(lb.hidden)return;lb.hidden=true;if(lbFrom)lbFrom.focus()}
-  document.querySelectorAll('.photos img,.show img,.mosaic img,img.zoom').forEach(function(i){i.tabIndex=0;i.addEventListener('click',function(){lbOpen(i)});i.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();lbOpen(i)}})});
+  document.querySelectorAll('.photos img,.mosaic img,img.zoom').forEach(function(i){i.tabIndex=0;i.addEventListener('click',function(){lbOpen(i)});i.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();lbOpen(i)}})});
   lb.addEventListener('click',lbClose);addEventListener('keydown',function(e){if(e.key==='Escape'){lbClose();$('langm').classList.remove('open')}});
   // ---------- active nav ----------
   var links=[].slice.call(document.querySelectorAll('.nav ul.links a')),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
