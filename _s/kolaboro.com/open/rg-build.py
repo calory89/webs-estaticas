@@ -76,11 +76,13 @@ if __name__ == '__main__':
     named = json.load(open(os.path.join(SITE, 'data/named.json')))
     taken = {p['s'] for p in named['projects']}
     nkeys = {(re.sub(r'[^a-z0-9]', '', p['n'].lower()), p['mk']) for p in named['projects']}
-    out = {}
-    for line in open(sys.argv[2] if len(sys.argv) > 2 else '/home/claude/teduh/detail2.jsonl'):
+    out = {}; seen_ids = set()
+    import itertools
+    for line in itertools.chain.from_iterable(open(p) for p in (sys.argv[2] if len(sys.argv) > 2 else '/home/claude/teduh/detail2.jsonl,/home/claude/teduh/detail3.jsonl').split(',') if os.path.exists(p)):
         try: d = json.loads(line)
         except Exception: continue
-        if d.get('missing'): continue
+        if d.get('missing') or d.get('id') in seen_ids: continue
+        seen_ids.add(d.get('id'))
         r = build(d, taken)
         if not r: continue
         s, rec = r

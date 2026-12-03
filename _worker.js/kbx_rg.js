@@ -26,7 +26,7 @@ const money = (v, c) => v == null ? '' : (c === 'MYR' ? 'RM ' : c + ' ') + Math.
 const slugM = m => encodeURIComponent(String(m).toLowerCase().replace(/\s+/g, '-'));
 const row = (k, v) => v ? '<tr><th scope="row">' + esc(k) + '</th><td>' + v + '</td></tr>' : '';
 const months = (a, b) => { const x = new Date(a + 'T00:00:00Z'), y = new Date(b + 'T00:00:00Z'); return Math.round((y - x) / 2629800000); };
-export function rgPage(x, slug) {
+export function rgPage(x, slug, rel) {
   const url = ORIGIN + '/projects/' + slug + '/', cur = x.cur || 'MYR';
   const st = x.st === 'abandoned' ? 'abandoned (KPKT list of abandoned projects)' : x.st === 'completed' ? 'completed' + (x.cert ? ', certificate of ' + (x.cert === 'CCC' ? 'completion and compliance (CCC)' : 'fitness for occupation (CFO)') : '') : esc(x.st || '');
   let gap = '';
@@ -46,7 +46,8 @@ export function rgPage(x, slug) {
     row('Construction progress', x.prog != null ? esc(String(x.prog)) + '% (KPKT 7(f) report)' : '') + '</tbody></table>';
   const flags = (x.fl || []).length ? '<div class="kflag" role="note"><h2>On the record</h2><ul>' + x.fl.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul></div>' : '';
   const src = '<h2>Sources</h2><ul class="ksrc">' + (x.src || []).map(s => '<li><a href="' + esc(s[1]) + '" rel="nofollow noopener">' + esc(s[0]) + '</a>, read ' + fd(x.rd) + '</li>').join('') + '</ul>';
-  const mk = x.mk ? '<p>More projects in <a href="/m/' + slugM(x.mk) + '/">' + esc(x.mk) + '</a>. Buying off-plan there? <a href="/check/">Check a project before you pay</a>.</p>' : '';
+  const relH = rel && rel.length ? '<h2>Other projects by ' + esc(String(x.dv).replace(/\.$/, '')) + ' on the register</h2><ul>' + rel.map(r => '<li><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a>' + (r[2] ? ', ' + esc(r[2]) : '') + (r[4] ? ' (certificate ' + fd(r[4]) + ')' : r[3] === 'abandoned' ? ' (abandoned)' : '') + '</li>').join('') + '</ul>' : '';
+  const mk = relH + (x.mk ? '<p>More projects in <a href="/projects/registry-' + String(x.mk).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '/">the ' + esc(x.mk) + ' register list</a> and on the <a href="/m/' + slugM(x.mk) + '/">' + esc(x.mk) + ' market page</a>. Buying off-plan there? <a href="/check/">Check a project before you pay</a>.</p>' : '');
   const body = '<article class="kprj kprj-rg"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Kolaboro</a> › <a href="/m/' + slugM(x.mk) + '/">' + esc(x.mk) + '</a> › <span>' + esc(x.n) + '</span></nav>' +
     '<h1>' + esc(x.n) + '</h1><p class="kq">' + quick + '</p>' + flags + '<h2>What the register says</h2>' + tbl +
     '<p class="kmeta">Read from the official register on ' + fd(x.rd) + '. Kolaboro copies these facts with their source and does not score or judge this project. Developers and buyers can <a href="/corrections/">send a correction</a>.</p>' + src + mk + '</article>';
@@ -83,7 +84,7 @@ export async function rgIndex(env, key) {
       '<p>Open data: <a href="/data/rg/index.json">index.json</a>' + mks.map(([m]) => ', <a href="/data/rg/m/' + mkSlug(m) + '.csv">' + esc(m) + ' CSV</a>').join('') + ' (CC BY 4.0). Field list: <a href="/open/rg-schema.json">rg-schema.json</a>. Builder: <a href="/open/rg-build.py">rg-build.py</a>.</p>' +
       '<h2>How to read these pages</h2><p>Each page repeats what the register says and links to the register record, so you can check it yourself. When the completion certificate is dated after the possession date in the sale agreement, the page says by how many months. That gap is a fact from the register, not a judgement of the developer. Spot an error? <a href="/corrections/">Send a correction</a>.</p>' +
       '<p><a class="btn" href="/check/">Check a project you are about to buy</a></p>';
-    return { title: 'Housing projects from official registers | Kolaboro', desc: Number(I.count).toLocaleString('en-US') + ' completed and abandoned housing projects read from official registers, with permit, promised possession date and completion certificate date.', canon: url, body, ld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', '@id': url, name: 'Housing projects from official registers', url, isBasedOn: 'https://teduh.kpkt.gov.my/' }, crumbs([['Kolaboro', ORIGIN + '/'], ['Registry projects', url]])] }, lastmod: I.updated, alt: () => url, enOnly: true, h1: 'Housing projects from official registers' };
+    return { title: 'Housing projects from official registers | Kolaboro', desc: Number(I.count).toLocaleString('en-US') + ' completed and abandoned housing projects read from official registers, with permit, promised possession date and completion certificate date.', canon: url, body, ld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', '@id': url, name: 'Housing projects from official registers', url, isBasedOn: 'https://teduh.kpkt.gov.my/' }, { '@type': 'Dataset', '@id': url + '#dataset', name: 'Kolaboro registry projects', description: 'Completed and abandoned housing projects read from Malaysia\'s housing ministry register (KPKT TEDUH): permit, possession date in the sale agreement, completion certificate date.', url, license: 'https://creativecommons.org/licenses/by/4.0/', isBasedOn: 'https://teduh.kpkt.gov.my/', dateModified: I.updated, creator: { '@type': 'Organization', name: 'Kolaboro', url: ORIGIN + '/' }, distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: ORIGIN + '/data/rg/index.json' }].concat(mks.map(([m]) => ({ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: ORIGIN + '/data/rg/m/' + mkSlug(m) + '.csv' }))) }, crumbs([['Kolaboro', ORIGIN + '/'], ['Registry projects', url]])] }, lastmod: I.updated, alt: () => url, enOnly: true, h1: 'Housing projects from official registers' };
   }
   const m = /^registry-([a-z0-9-]+?)(?:-(\d{1,3}))?$/.exec(key); if (!m) return null;
   const hit = mks.find(([mk]) => mkSlug(mk) === m[1]); if (!hit) return null;
@@ -93,10 +94,20 @@ export async function rgIndex(env, key) {
   const base = '/projects/registry-' + m[1], url = ORIGIN + base + (pg > 1 ? '-' + pg : '') + '/';
   const rows = L.rows.slice((pg - 1) * PER, pg * PER);
   const nav = pages > 1 ? '<nav class="pager" aria-label="Pages">' + Array.from({ length: pages }, (_, i) => i + 1).map(i => i === pg ? '<b aria-current="page">' + i + '</b>' : '<a href="' + base + (i > 1 ? '-' + i : '') + '/">' + i + '</a>').join(' ') + '</nav>' : '';
-  const tbl = '<table class="kfacts"><thead><tr><th>Project</th><th>Area</th><th>Status</th><th>Certificate</th><th>Developer</th></tr></thead><tbody>' +
+  const flt = '<p><label>Filter this page <input type="search" id="rgf" placeholder="Project, area or developer" oninput="var q=this.value.toLowerCase();document.querySelectorAll(\'#rgt tbody tr\').forEach(function(r){r.hidden=q&&r.textContent.toLowerCase().indexOf(q)<0})"></label></p>';
+  const tbl = flt + '<table class="kfacts" id="rgt"><thead><tr><th>Project</th><th>Area</th><th>Status</th><th>Certificate</th><th>Developer</th></tr></thead><tbody>' +
     rows.map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + esc(r[2] || '') + '</td><td>' + esc(r[3] || '') + '</td><td>' + (r[4] ? fd(r[4]) : '') + '</td><td>' + esc(r[5] || '') + '</td></tr>').join('') + '</tbody></table>';
   const t = 'Housing projects in ' + hit[0] + ' from the official register' + (pg > 1 ? ', page ' + pg : '');
   const body = '<h1>' + esc(t) + '</h1><p class="lead">' + L.rows.length.toLocaleString('en-US') + ' housing projects in ' + esc(hit[0]) + ' from ' + esc(I.source) + ', read ' + read + '. Newest completion certificate first.' + (pages > 1 ? ' Page ' + pg + ' of ' + pages + '.' : '') + '</p>' + nav + tbl + nav +
     '<p><a href="/projects/registry/">All registry markets</a> · <a href="/m/' + slugM(hit[0]) + '/">' + esc(hit[0]) + ' market page</a></p>';
   return { title: t + ' | Kolaboro', desc: L.rows.length.toLocaleString('en-US') + ' completed and abandoned housing projects in ' + hit[0] + ' with permit, promised possession date and completion certificate date, from the housing ministry register.', canon: url, body, ld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', '@id': url, name: t, url }, crumbs([['Kolaboro', ORIGIN + '/'], ['Registry projects', ORIGIN + '/projects/registry/'], [hit[0], ORIGIN + base + '/']])] }, lastmod: I.updated, alt: () => url, enOnly: true, h1: t };
+}
+
+export async function rgRelated(env, x, slug) {
+  if (!x || !x.dv || !x.mk) return [];
+  const L = await aj(env, 'm/' + String(x.mk).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.json');
+  return L && Array.isArray(L.rows) ? L.rows.filter(r => r[5] === x.dv && r[0] !== slug).slice(0, 12) : [];
+}
+export function rgJson(x, slug) {
+  return new Response(JSON.stringify({ slug, url: ORIGIN + '/projects/' + slug + '/', record: x, schema: ORIGIN + '/open/rg-schema.json', license: 'CC BY 4.0 (compilation); facts from KPKT TEDUH' }), { headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=3600' } });
 }
