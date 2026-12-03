@@ -1,7 +1,7 @@
 {
  "built": "2026-12-03",
- "indexable": 8986,
- "pages_given_a_date": 8706,
+ "indexable": 8976,
+ "pages_given_a_date": 8697,
  "video_pages": 0,
  "listing_markdown": 60,
  "answers": {
@@ -31,7 +31,7 @@
   "compared": true,
   "added": 0,
   "changed": 0,
-  "removed": 0
+  "removed": 10
  },
  "changed_today": 138,
  "press_pdf": [
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 108,
+ "releases": 109,
  "data_files": {
   "data/homes.jsonl": 1099237,
   "data/homes.csv": 377760,

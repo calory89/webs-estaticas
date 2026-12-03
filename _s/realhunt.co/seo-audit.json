@@ -1,11 +1,11 @@
 {
  "summary": {
   "pages": 6968,
-  "indexable": 6121,
-  "noindex": 847,
+  "indexable": 6111,
+  "noindex": 857,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
-  "title_over_60": 5,
+  "title_over_60": 3,
   "desc_over_155": 0,
   "desc_under_120": 0,
   "desc_out_of_range": 0,
@@ -17,11 +17,11 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 6102,
-  "thin_under_150_words": 24,
+  "pages_with_hreflang": 6092,
+  "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 6090,
+  "with_lastmod": 6081,
   "redirects": 2755,
   "moved_stubs": 374
  },
@@ -518,7 +518,7 @@
    "indexable": 500,
    "noindex": 0,
    "median_words": 1875,
-   "title_over_60": 2,
+   "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -650,9 +650,9 @@
   },
   "/es/sitemap/*": {
    "pages": 40,
-   "indexable": 40,
-   "noindex": 0,
-   "median_words": 639,
+   "indexable": 35,
+   "noindex": 5,
+   "median_words": 697,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1019,9 +1019,9 @@
   },
   "/sitemap/*": {
    "pages": 41,
-   "indexable": 41,
-   "noindex": 0,
-   "median_words": 537,
+   "indexable": 36,
+   "noindex": 5,
+   "median_words": 689,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 6119,
+   "pages with JSON-LD changed": 6109,
    "RealEstateListing: availability left out (advert not confirmed)": 270,
    "Article: image added from the share card": 52
   },
@@ -1187,18 +1187,12 @@
    "/research/new-builds",
    "/top/how-we-rank",
    "/weather",
-   "/sitemap/brazil",
-   "/sitemap/colombia",
-   "/sitemap/czech-republic",
-   "/sitemap/panama",
    "/sitemap/new-builds"
   ],
   "title_over_60": [
    "/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
    "/es/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
-   "/es/deal/terque-stone-terrace-cave-79500",
-   "/es/homes/united-states/illinois/under-300000-dollars",
-   "/es/homes/united-states/illinois/under-400000-dollars"
+   "/es/deal/terque-stone-terrace-cave-79500"
   ]
  },
  "spanish": {
@@ -1247,15 +1241,16 @@
  "tech": {
   "summary": {
    "checked": 6968,
-   "indexable": 6121,
+   "indexable": 6111,
    "max_depth": 3,
-   "titles_changed_since_last_build": 0,
+   "titles_changed_since_last_build": 6,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 1916,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 19,
    "year_in_title": 2,
    "near_identical_pages": 549,
+   "title_changed_twice_in_28_days": 3,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1374,16 +1369,21 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
     "... 509 more"
+   ],
+   "title_changed_twice_in_28_days": [
+    "/es/homes/germany/chemnitz/under-50000: Pisos en Chemnitz por menos de 50.000 € (6, desde 40.000 €)",
+    "/es/homes/italy/sicily/under-50000: Pisos en Sicilia por menos de 50.000 € (5, desde 30.000 €)",
+    "/es/homes/united-states/florida/under-300000: Pisos en Florida por menos de 300.000 € (20) · RealHunt"
    ]
   },
   "depth": {
    "0": 2,
    "1": 172,
-   "2": 4487,
+   "2": 4477,
    "3": 1460
   },
   "noindex": {
-   "set by its template": 397,
+   "set by its template": 407,
    "app screen": 5,
    "form, contract or demo": 4,
    "home finder, city copy": 12,
@@ -1542,11 +1542,11 @@
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 128
+       "kb": 128.1
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 127.3
+       "kb": 127.4
       },
       {
        "path": "/ru/homes/denmark",
@@ -1668,7 +1668,7 @@
   "sitemap-homes-united-states.xml": 114,
   "sitemap-homes-uruguay.xml": 6,
   "sitemap-new-builds.xml": 8,
-  "sitemap-more.xml": 101,
+  "sitemap-more.xml": 96,
   "sitemap-es-main.xml": 21,
   "sitemap-es-countries.xml": 452,
   "sitemap-es-prices.xml": 79,
@@ -1725,7 +1725,7 @@
   "sitemap-es-homes-united-kingdom.xml": 8,
   "sitemap-es-homes-united-states.xml": 114,
   "sitemap-es-homes-uruguay.xml": 6,
-  "sitemap-es-more.xml": 95
+  "sitemap-es-more.xml": 90
  },
  "pack": {
   "bundles": 256,
