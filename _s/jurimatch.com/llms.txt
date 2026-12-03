@@ -1,11 +1,11 @@
 # JuriMatch
 
-> Search engine for no-win-no-fee lawyers and litigation funders. 6,800+ no-win-no-fee firms indexed in 130 countries, 705 hand-verified. JuriMatch is not a law firm and gives no legal advice.
+> Search engine for no-win-no-fee lawyers and litigation funders. 8,100+ no-win-no-fee firms indexed in 133 countries, 2,563 hand-verified. JuriMatch is not a law firm and gives no legal advice.
 
-## Facts (as of 2026-12-02)
-- Firms indexed from public research that advertise no-win-no-fee, contingency or funded work: 6,880
-- Firms whose fee terms our team checked by hand on their own website: 705
-- Countries with at least 20 indexed firms: 130; countries with a hand-verified firm: 57
+## Facts (as of 2026-12-03)
+- Firms indexed from public research that advertise no-win-no-fee, contingency or funded work: 8,129
+- Firms whose fee terms our team checked by hand on their own website: 2,563
+- Countries with at least 20 indexed firms: 133; countries with a hand-verified firm: 130
 - Cite as: JuriMatch directory, jurimatch.com, with the date above
 
 ## Key pages
@@ -53,23 +53,182 @@
 - [Claim guides index (JSON)](https://jurimatch.com/data/claims-index.json): company, sector, country and the official sources of each guide
 - [Statistics by country (JSON)](https://jurimatch.com/data/country-stats.json): hand-verified and listed firms by country and case type
 - [Firms by fee model and country](https://jurimatch.com/fee-models): contingency fees, no win no fee, litigation funding
+- [Class action lawyers in Melbourne, Australia](https://jurimatch.com/lawyers/class-actions/australia/melbourne): 6 hand-verified firms
+- [Class action lawyers in Sydney, Australia](https://jurimatch.com/lawyers/class-actions/australia/sydney): 7 hand-verified firms
 - [Class action lawyers in Vienna, Austria](https://jurimatch.com/lawyers/class-actions/austria/vienna): 6 hand-verified firms
-- [Class action lawyers in Toronto, Canada](https://jurimatch.com/lawyers/class-actions/canada/toronto): 5 hand-verified firms
-- [Contract dispute lawyers in London, United Kingdom](https://jurimatch.com/lawyers/contract-dispute/united-kingdom/london): 7 hand-verified firms
-- [Employment claim lawyers in Buenos Aires, Argentina](https://jurimatch.com/lawyers/employment/argentina/buenos-aires): 5 hand-verified firms
-- [Insurance claim lawyers in Brisbane, Australia](https://jurimatch.com/lawyers/insurance-claims/australia/brisbane): 6 hand-verified firms
-- [Investment fraud lawyers in New York, United States](https://jurimatch.com/lawyers/investment-fraud/united-states/new-york): 5 hand-verified firms
-- [Personal injury lawyers in Buenos Aires, Argentina](https://jurimatch.com/lawyers/personal-injury/argentina/buenos-aires): 6 hand-verified firms
-- [Personal injury lawyers in Adelaide, Australia](https://jurimatch.com/lawyers/personal-injury/australia/adelaide): 10 hand-verified firms
-- [Personal injury lawyers in Brisbane, Australia](https://jurimatch.com/lawyers/personal-injury/australia/brisbane): 7 hand-verified firms
-- [Personal injury lawyers in Melbourne, Australia](https://jurimatch.com/lawyers/personal-injury/australia/melbourne): 5 hand-verified firms
-- [Personal injury lawyers in Perth, Australia](https://jurimatch.com/lawyers/personal-injury/australia/perth): 9 hand-verified firms
-- [Personal injury lawyers in Sydney, Australia](https://jurimatch.com/lawyers/personal-injury/australia/sydney): 5 hand-verified firms
+- [Class action lawyers in Toronto, Canada](https://jurimatch.com/lawyers/class-actions/canada/toronto): 15 hand-verified firms
+- [Class action lawyers in Tel Aviv, Israel](https://jurimatch.com/lawyers/class-actions/israel/tel-aviv): 9 hand-verified firms
+- [Class action lawyers in London, United Kingdom](https://jurimatch.com/lawyers/class-actions/united-kingdom/london): 7 hand-verified firms
+- [Class action lawyers in Atlanta, United States](https://jurimatch.com/lawyers/class-actions/united-states/atlanta): 6 hand-verified firms
+- [Class action lawyers in Dallas, United States](https://jurimatch.com/lawyers/class-actions/united-states/dallas): 5 hand-verified firms
+- [Class action lawyers in Houston, United States](https://jurimatch.com/lawyers/class-actions/united-states/houston): 10 hand-verified firms
+- [Class action lawyers in Los Angeles, United States](https://jurimatch.com/lawyers/class-actions/united-states/los-angeles): 9 hand-verified firms
+- [Class action lawyers in New York, United States](https://jurimatch.com/lawyers/class-actions/united-states/new-york): 20 hand-verified firms
+- [Consumer claim lawyers in Buenos Aires, Argentina](https://jurimatch.com/lawyers/consumer/argentina/buenos-aires): 5 hand-verified firms
+- [Consumer claim lawyers in New Delhi, India](https://jurimatch.com/lawyers/consumer/india/new-delhi): 9 hand-verified firms
+- [Consumer claim lawyers in Johannesburg, South Africa](https://jurimatch.com/lawyers/consumer/south-africa/johannesburg): 5 hand-verified firms
+- [Consumer claim lawyers in Madrid, Spain](https://jurimatch.com/lawyers/consumer/spain/madrid): 8 hand-verified firms
+- [Consumer claim lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/consumer/turkey/istanbul): 8 hand-verified firms
+- [Consumer claim lawyers in Los Angeles, United States](https://jurimatch.com/lawyers/consumer/united-states/los-angeles): 7 hand-verified firms
+- [Consumer claim lawyers in New York, United States](https://jurimatch.com/lawyers/consumer/united-states/new-york): 10 hand-verified firms
+- [Contract dispute lawyers in Buenos Aires, Argentina](https://jurimatch.com/lawyers/contract-dispute/argentina/buenos-aires): 5 hand-verified firms
+- [Contract dispute lawyers in Vienna, Austria](https://jurimatch.com/lawyers/contract-dispute/austria/vienna): 9 hand-verified firms
+- [Contract dispute lawyers in Brussels, Belgium](https://jurimatch.com/lawyers/contract-dispute/belgium/brussels): 9 hand-verified firms
+- [Contract dispute lawyers in São Paulo, Brazil](https://jurimatch.com/lawyers/contract-dispute/brazil/sao-paulo): 7 hand-verified firms
+- [Contract dispute lawyers in Bogotá, Colombia](https://jurimatch.com/lawyers/contract-dispute/colombia/bogota): 8 hand-verified firms
+- [Contract dispute lawyers in Limassol, Cyprus](https://jurimatch.com/lawyers/contract-dispute/cyprus/limassol): 6 hand-verified firms
+- [Contract dispute lawyers in Nicosia, Cyprus](https://jurimatch.com/lawyers/contract-dispute/cyprus/nicosia): 7 hand-verified firms
+- [Contract dispute lawyers in Copenhagen, Denmark](https://jurimatch.com/lawyers/contract-dispute/denmark/copenhagen): 10 hand-verified firms
+- [Contract dispute lawyers in Helsinki, Finland](https://jurimatch.com/lawyers/contract-dispute/finland/helsinki): 10 hand-verified firms
+- [Contract dispute lawyers in Paris, France](https://jurimatch.com/lawyers/contract-dispute/france/paris): 23 hand-verified firms
+- [Contract dispute lawyers in Berlin, Germany](https://jurimatch.com/lawyers/contract-dispute/germany/berlin): 5 hand-verified firms
+- [Contract dispute lawyers in Munich, Germany](https://jurimatch.com/lawyers/contract-dispute/germany/munich): 6 hand-verified firms
+- [Contract dispute lawyers in New Delhi, India](https://jurimatch.com/lawyers/contract-dispute/india/new-delhi): 12 hand-verified firms
+- [Contract dispute lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/contract-dispute/ireland/dublin): 24 hand-verified firms
+- [Contract dispute lawyers in Tel Aviv, Israel](https://jurimatch.com/lawyers/contract-dispute/israel/tel-aviv): 11 hand-verified firms
+- [Contract dispute lawyers in Milan, Italy](https://jurimatch.com/lawyers/contract-dispute/italy/milan): 12 hand-verified firms
+- [Contract dispute lawyers in Kuala Lumpur, Malaysia](https://jurimatch.com/lawyers/contract-dispute/malaysia/kuala-lumpur): 14 hand-verified firms
+- [Contract dispute lawyers in Mexico City, Mexico](https://jurimatch.com/lawyers/contract-dispute/mexico/mexico-city): 7 hand-verified firms
+- [Contract dispute lawyers in Amsterdam, Netherlands](https://jurimatch.com/lawyers/contract-dispute/netherlands/amsterdam): 8 hand-verified firms
+- [Contract dispute lawyers in Oslo, Norway](https://jurimatch.com/lawyers/contract-dispute/norway/oslo): 13 hand-verified firms
+- [Contract dispute lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/contract-dispute/panama/ciudad-de-panama): 6 hand-verified firms
+- [Contract dispute lawyers in Lisbon, Portugal](https://jurimatch.com/lawyers/contract-dispute/portugal/lisbon): 11 hand-verified firms
+- [Contract dispute lawyers in Jeddah, Saudi Arabia](https://jurimatch.com/lawyers/contract-dispute/saudi-arabia/jeddah): 5 hand-verified firms
+- [Contract dispute lawyers in Riyadh, Saudi Arabia](https://jurimatch.com/lawyers/contract-dispute/saudi-arabia/riyadh): 11 hand-verified firms
+- [Contract dispute lawyers in Cape Town, South Africa](https://jurimatch.com/lawyers/contract-dispute/south-africa/cape-town): 11 hand-verified firms
+- [Contract dispute lawyers in Durban, South Africa](https://jurimatch.com/lawyers/contract-dispute/south-africa/durban): 8 hand-verified firms
+- [Contract dispute lawyers in Johannesburg, South Africa](https://jurimatch.com/lawyers/contract-dispute/south-africa/johannesburg): 10 hand-verified firms
+- [Contract dispute lawyers in Pretoria, South Africa](https://jurimatch.com/lawyers/contract-dispute/south-africa/pretoria): 7 hand-verified firms
+- [Contract dispute lawyers in Madrid, Spain](https://jurimatch.com/lawyers/contract-dispute/spain/madrid): 5 hand-verified firms
+- [Contract dispute lawyers in Stockholm, Sweden](https://jurimatch.com/lawyers/contract-dispute/sweden/stockholm): 10 hand-verified firms
+- [Contract dispute lawyers in Zurich, Switzerland](https://jurimatch.com/lawyers/contract-dispute/switzerland/zurich): 8 hand-verified firms
+- [Contract dispute lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/contract-dispute/turkey/istanbul): 41 hand-verified firms
+- [Contract dispute lawyers in London, United Kingdom](https://jurimatch.com/lawyers/contract-dispute/united-kingdom/london): 21 hand-verified firms
+- [Contract dispute lawyers in Atlanta, United States](https://jurimatch.com/lawyers/contract-dispute/united-states/atlanta): 5 hand-verified firms
+- [Contract dispute lawyers in Dallas, United States](https://jurimatch.com/lawyers/contract-dispute/united-states/dallas): 5 hand-verified firms
+- [Contract dispute lawyers in Houston, United States](https://jurimatch.com/lawyers/contract-dispute/united-states/houston): 13 hand-verified firms
+- [Contract dispute lawyers in Los Angeles, United States](https://jurimatch.com/lawyers/contract-dispute/united-states/los-angeles): 10 hand-verified firms
+- [Contract dispute lawyers in Miami, United States](https://jurimatch.com/lawyers/contract-dispute/united-states/miami): 5 hand-verified firms
+- [Contract dispute lawyers in New York, United States](https://jurimatch.com/lawyers/contract-dispute/united-states/new-york): 11 hand-verified firms
+- [Employment claim lawyers in Buenos Aires, Argentina](https://jurimatch.com/lawyers/employment/argentina/buenos-aires): 10 hand-verified firms
+- [Employment claim lawyers in Toronto, Canada](https://jurimatch.com/lawyers/employment/canada/toronto): 5 hand-verified firms
+- [Employment claim lawyers in Santiago, Chile](https://jurimatch.com/lawyers/employment/chile/santiago): 11 hand-verified firms
+- [Employment claim lawyers in Nicosia, Cyprus](https://jurimatch.com/lawyers/employment/cyprus/nicosia): 7 hand-verified firms
+- [Employment claim lawyers in Copenhagen, Denmark](https://jurimatch.com/lawyers/employment/denmark/copenhagen): 6 hand-verified firms
+- [Employment claim lawyers in Helsinki, Finland](https://jurimatch.com/lawyers/employment/finland/helsinki): 5 hand-verified firms
+- [Employment claim lawyers in Paris, France](https://jurimatch.com/lawyers/employment/france/paris): 13 hand-verified firms
+- [Employment claim lawyers in Central, Hong Kong](https://jurimatch.com/lawyers/employment/hong-kong/central): 5 hand-verified firms
+- [Employment claim lawyers in New Delhi, India](https://jurimatch.com/lawyers/employment/india/new-delhi): 7 hand-verified firms
+- [Employment claim lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/employment/ireland/dublin): 18 hand-verified firms
+- [Employment claim lawyers in Tel Aviv, Israel](https://jurimatch.com/lawyers/employment/israel/tel-aviv): 11 hand-verified firms
+- [Employment claim lawyers in Kuala Lumpur, Malaysia](https://jurimatch.com/lawyers/employment/malaysia/kuala-lumpur): 11 hand-verified firms
+- [Employment claim lawyers in Mexico City, Mexico](https://jurimatch.com/lawyers/employment/mexico/mexico-city): 5 hand-verified firms
+- [Employment claim lawyers in Oslo, Norway](https://jurimatch.com/lawyers/employment/norway/oslo): 8 hand-verified firms
+- [Employment claim lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/employment/panama/ciudad-de-panama): 6 hand-verified firms
+- [Employment claim lawyers in Riyadh, Saudi Arabia](https://jurimatch.com/lawyers/employment/saudi-arabia/riyadh): 9 hand-verified firms
+- [Employment claim lawyers in Cape Town, South Africa](https://jurimatch.com/lawyers/employment/south-africa/cape-town): 8 hand-verified firms
+- [Employment claim lawyers in Johannesburg, South Africa](https://jurimatch.com/lawyers/employment/south-africa/johannesburg): 7 hand-verified firms
+- [Employment claim lawyers in Pretoria, South Africa](https://jurimatch.com/lawyers/employment/south-africa/pretoria): 5 hand-verified firms
+- [Employment claim lawyers in Madrid, Spain](https://jurimatch.com/lawyers/employment/spain/madrid): 6 hand-verified firms
+- [Employment claim lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/employment/turkey/istanbul): 29 hand-verified firms
+- [Employment claim lawyers in London, United Kingdom](https://jurimatch.com/lawyers/employment/united-kingdom/london): 16 hand-verified firms
+- [Employment claim lawyers in Los Angeles, United States](https://jurimatch.com/lawyers/employment/united-states/los-angeles): 10 hand-verified firms
+- [Employment claim lawyers in New York, United States](https://jurimatch.com/lawyers/employment/united-states/new-york): 8 hand-verified firms
+- [Fraud lawyers in New Delhi, India](https://jurimatch.com/lawyers/fraud/india/new-delhi): 8 hand-verified firms
+- [Fraud lawyers in Kuala Lumpur, Malaysia](https://jurimatch.com/lawyers/fraud/malaysia/kuala-lumpur): 8 hand-verified firms
+- [Fraud lawyers in London, United Kingdom](https://jurimatch.com/lawyers/fraud/united-kingdom/london): 7 hand-verified firms
+- [Fraud lawyers in New York, United States](https://jurimatch.com/lawyers/fraud/united-states/new-york): 17 hand-verified firms
+- [Insurance claim lawyers in Brisbane, Australia](https://jurimatch.com/lawyers/insurance-claims/australia/brisbane): 10 hand-verified firms
+- [Insurance claim lawyers in Melbourne, Australia](https://jurimatch.com/lawyers/insurance-claims/australia/melbourne): 9 hand-verified firms
+- [Insurance claim lawyers in Sydney, Australia](https://jurimatch.com/lawyers/insurance-claims/australia/sydney): 7 hand-verified firms
+- [Insurance claim lawyers in Ottawa, Canada](https://jurimatch.com/lawyers/insurance-claims/canada/ottawa): 6 hand-verified firms
+- [Insurance claim lawyers in Toronto, Canada](https://jurimatch.com/lawyers/insurance-claims/canada/toronto): 10 hand-verified firms
+- [Insurance claim lawyers in Paris, France](https://jurimatch.com/lawyers/insurance-claims/france/paris): 6 hand-verified firms
+- [Insurance claim lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/insurance-claims/ireland/dublin): 7 hand-verified firms
+- [Insurance claim lawyers in Tel Aviv, Israel](https://jurimatch.com/lawyers/insurance-claims/israel/tel-aviv): 9 hand-verified firms
+- [Insurance claim lawyers in Mexico City, Mexico](https://jurimatch.com/lawyers/insurance-claims/mexico/mexico-city): 10 hand-verified firms
+- [Insurance claim lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/insurance-claims/panama/ciudad-de-panama): 5 hand-verified firms
+- [Insurance claim lawyers in Lisbon, Portugal](https://jurimatch.com/lawyers/insurance-claims/portugal/lisbon): 5 hand-verified firms
+- [Insurance claim lawyers in Barcelona, Spain](https://jurimatch.com/lawyers/insurance-claims/spain/barcelona): 7 hand-verified firms
+- [Insurance claim lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/insurance-claims/turkey/istanbul): 19 hand-verified firms
+- [Insurance claim lawyers in Houston, United States](https://jurimatch.com/lawyers/insurance-claims/united-states/houston): 9 hand-verified firms
+- [Investment fraud lawyers in Toronto, Canada](https://jurimatch.com/lawyers/investment-fraud/canada/toronto): 5 hand-verified firms
+- [Investment fraud lawyers in New York, United States](https://jurimatch.com/lawyers/investment-fraud/united-states/new-york): 19 hand-verified firms
+- [Medical negligence lawyers in Brisbane, Australia](https://jurimatch.com/lawyers/medical-negligence/australia/brisbane): 5 hand-verified firms
+- [Medical negligence lawyers in Melbourne, Australia](https://jurimatch.com/lawyers/medical-negligence/australia/melbourne): 7 hand-verified firms
+- [Medical negligence lawyers in Sydney, Australia](https://jurimatch.com/lawyers/medical-negligence/australia/sydney): 9 hand-verified firms
+- [Medical negligence lawyers in Toronto, Canada](https://jurimatch.com/lawyers/medical-negligence/canada/toronto): 7 hand-verified firms
+- [Medical negligence lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/medical-negligence/ireland/dublin): 15 hand-verified firms
+- [Medical negligence lawyers in Cape Town, South Africa](https://jurimatch.com/lawyers/medical-negligence/south-africa/cape-town): 6 hand-verified firms
+- [Medical negligence lawyers in London, United Kingdom](https://jurimatch.com/lawyers/medical-negligence/united-kingdom/london): 19 hand-verified firms
+- [Medical negligence lawyers in Atlanta, United States](https://jurimatch.com/lawyers/medical-negligence/united-states/atlanta): 6 hand-verified firms
+- [Medical negligence lawyers in Chicago, United States](https://jurimatch.com/lawyers/medical-negligence/united-states/chicago): 9 hand-verified firms
+- [Medical negligence lawyers in Houston, United States](https://jurimatch.com/lawyers/medical-negligence/united-states/houston): 10 hand-verified firms
+- [Medical negligence lawyers in Las Vegas, United States](https://jurimatch.com/lawyers/medical-negligence/united-states/las-vegas): 8 hand-verified firms
+- [Medical negligence lawyers in Miami, United States](https://jurimatch.com/lawyers/medical-negligence/united-states/miami): 5 hand-verified firms
+- [Medical negligence lawyers in New York, United States](https://jurimatch.com/lawyers/medical-negligence/united-states/new-york): 9 hand-verified firms
+- [Medical negligence lawyers in Philadelphia, United States](https://jurimatch.com/lawyers/medical-negligence/united-states/philadelphia): 12 hand-verified firms
+- [Partnership dispute lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/partnership-dispute/ireland/dublin): 8 hand-verified firms
+- [Partnership dispute lawyers in London, United Kingdom](https://jurimatch.com/lawyers/partnership-dispute/united-kingdom/london): 5 hand-verified firms
+- [Partnership dispute lawyers in New York, United States](https://jurimatch.com/lawyers/partnership-dispute/united-states/new-york): 13 hand-verified firms
+- [Personal injury lawyers in Buenos Aires, Argentina](https://jurimatch.com/lawyers/personal-injury/argentina/buenos-aires): 8 hand-verified firms
+- [Personal injury lawyers in Adelaide, Australia](https://jurimatch.com/lawyers/personal-injury/australia/adelaide): 11 hand-verified firms
+- [Personal injury lawyers in Brisbane, Australia](https://jurimatch.com/lawyers/personal-injury/australia/brisbane): 10 hand-verified firms
+- [Personal injury lawyers in Melbourne, Australia](https://jurimatch.com/lawyers/personal-injury/australia/melbourne): 14 hand-verified firms
+- [Personal injury lawyers in Perth, Australia](https://jurimatch.com/lawyers/personal-injury/australia/perth): 11 hand-verified firms
+- [Personal injury lawyers in Sydney, Australia](https://jurimatch.com/lawyers/personal-injury/australia/sydney): 12 hand-verified firms
+- [Personal injury lawyers in Edmonton, Canada](https://jurimatch.com/lawyers/personal-injury/canada/edmonton): 5 hand-verified firms
 - [Personal injury lawyers in Halifax, Canada](https://jurimatch.com/lawyers/personal-injury/canada/halifax): 5 hand-verified firms
-- [Personal injury lawyers in Atlanta, United States](https://jurimatch.com/lawyers/personal-injury/united-states/atlanta): 5 hand-verified firms
+- [Personal injury lawyers in Ottawa, Canada](https://jurimatch.com/lawyers/personal-injury/canada/ottawa): 8 hand-verified firms
+- [Personal injury lawyers in Toronto, Canada](https://jurimatch.com/lawyers/personal-injury/canada/toronto): 14 hand-verified firms
+- [Personal injury lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/personal-injury/ireland/dublin): 16 hand-verified firms
+- [Personal injury lawyers in Oslo, Norway](https://jurimatch.com/lawyers/personal-injury/norway/oslo): 5 hand-verified firms
+- [Personal injury lawyers in Cape Town, South Africa](https://jurimatch.com/lawyers/personal-injury/south-africa/cape-town): 11 hand-verified firms
+- [Personal injury lawyers in Durban, South Africa](https://jurimatch.com/lawyers/personal-injury/south-africa/durban): 5 hand-verified firms
+- [Personal injury lawyers in Barcelona, Spain](https://jurimatch.com/lawyers/personal-injury/spain/barcelona): 7 hand-verified firms
+- [Personal injury lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/personal-injury/turkey/istanbul): 5 hand-verified firms
+- [Personal injury lawyers in Leeds, United Kingdom](https://jurimatch.com/lawyers/personal-injury/united-kingdom/leeds): 6 hand-verified firms
+- [Personal injury lawyers in Liverpool, United Kingdom](https://jurimatch.com/lawyers/personal-injury/united-kingdom/liverpool): 6 hand-verified firms
+- [Personal injury lawyers in London, United Kingdom](https://jurimatch.com/lawyers/personal-injury/united-kingdom/london): 27 hand-verified firms
+- [Personal injury lawyers in Manchester, United Kingdom](https://jurimatch.com/lawyers/personal-injury/united-kingdom/manchester): 6 hand-verified firms
+- [Personal injury lawyers in Albuquerque, United States](https://jurimatch.com/lawyers/personal-injury/united-states/albuquerque): 7 hand-verified firms
+- [Personal injury lawyers in Atlanta, United States](https://jurimatch.com/lawyers/personal-injury/united-states/atlanta): 14 hand-verified firms
+- [Personal injury lawyers in Charleston, United States](https://jurimatch.com/lawyers/personal-injury/united-states/charleston): 5 hand-verified firms
+- [Personal injury lawyers in Chicago, United States](https://jurimatch.com/lawyers/personal-injury/united-states/chicago): 9 hand-verified firms
+- [Personal injury lawyers in Dallas, United States](https://jurimatch.com/lawyers/personal-injury/united-states/dallas): 10 hand-verified firms
+- [Personal injury lawyers in Houston, United States](https://jurimatch.com/lawyers/personal-injury/united-states/houston): 25 hand-verified firms
+- [Personal injury lawyers in Las Vegas, United States](https://jurimatch.com/lawyers/personal-injury/united-states/las-vegas): 12 hand-verified firms
+- [Personal injury lawyers in Los Angeles, United States](https://jurimatch.com/lawyers/personal-injury/united-states/los-angeles): 17 hand-verified firms
+- [Personal injury lawyers in Miami, United States](https://jurimatch.com/lawyers/personal-injury/united-states/miami): 7 hand-verified firms
+- [Personal injury lawyers in New York, United States](https://jurimatch.com/lawyers/personal-injury/united-states/new-york): 14 hand-verified firms
 - [Personal injury lawyers in Omaha, United States](https://jurimatch.com/lawyers/personal-injury/united-states/omaha): 5 hand-verified firms
-- [Professional negligence lawyers in London, United Kingdom](https://jurimatch.com/lawyers/professional-negligence/united-kingdom/london): 5 hand-verified firms
-- [Real estate dispute lawyers in London, United Kingdom](https://jurimatch.com/lawyers/real-estate/united-kingdom/london): 6 hand-verified firms
+- [Personal injury lawyers in Philadelphia, United States](https://jurimatch.com/lawyers/personal-injury/united-states/philadelphia): 13 hand-verified firms
+- [Personal injury lawyers in Pittsburgh, United States](https://jurimatch.com/lawyers/personal-injury/united-states/pittsburgh): 5 hand-verified firms
+- [Personal injury lawyers in San Francisco, United States](https://jurimatch.com/lawyers/personal-injury/united-states/san-francisco): 6 hand-verified firms
+- [Personal injury lawyers in Seattle, United States](https://jurimatch.com/lawyers/personal-injury/united-states/seattle): 5 hand-verified firms
+- [Personal injury lawyers in Southfield, United States](https://jurimatch.com/lawyers/personal-injury/united-states/southfield): 6 hand-verified firms
+- [Personal injury lawyers in St. Louis, United States](https://jurimatch.com/lawyers/personal-injury/united-states/st-louis): 6 hand-verified firms
+- [Personal injury lawyers in Tampa, United States](https://jurimatch.com/lawyers/personal-injury/united-states/tampa): 5 hand-verified firms
+- [Professional negligence lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/professional-negligence/ireland/dublin): 13 hand-verified firms
+- [Professional negligence lawyers in London, United Kingdom](https://jurimatch.com/lawyers/professional-negligence/united-kingdom/london): 12 hand-verified firms
+- [Real estate dispute lawyers in Santiago, Chile](https://jurimatch.com/lawyers/real-estate/chile/santiago): 6 hand-verified firms
+- [Real estate dispute lawyers in Nicosia, Cyprus](https://jurimatch.com/lawyers/real-estate/cyprus/nicosia): 5 hand-verified firms
+- [Real estate dispute lawyers in Copenhagen, Denmark](https://jurimatch.com/lawyers/real-estate/denmark/copenhagen): 5 hand-verified firms
+- [Real estate dispute lawyers in Helsinki, Finland](https://jurimatch.com/lawyers/real-estate/finland/helsinki): 8 hand-verified firms
+- [Real estate dispute lawyers in Central, Hong Kong](https://jurimatch.com/lawyers/real-estate/hong-kong/central): 5 hand-verified firms
+- [Real estate dispute lawyers in New Delhi, India](https://jurimatch.com/lawyers/real-estate/india/new-delhi): 7 hand-verified firms
+- [Real estate dispute lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/real-estate/ireland/dublin): 9 hand-verified firms
+- [Real estate dispute lawyers in Kuala Lumpur, Malaysia](https://jurimatch.com/lawyers/real-estate/malaysia/kuala-lumpur): 12 hand-verified firms
+- [Real estate dispute lawyers in Oslo, Norway](https://jurimatch.com/lawyers/real-estate/norway/oslo): 6 hand-verified firms
+- [Real estate dispute lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/real-estate/panama/ciudad-de-panama): 6 hand-verified firms
+- [Real estate dispute lawyers in Riyadh, Saudi Arabia](https://jurimatch.com/lawyers/real-estate/saudi-arabia/riyadh): 5 hand-verified firms
+- [Real estate dispute lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/real-estate/turkey/istanbul): 9 hand-verified firms
+- [Real estate dispute lawyers in London, United Kingdom](https://jurimatch.com/lawyers/real-estate/united-kingdom/london): 17 hand-verified firms
+- [Unpaid invoice lawyers in New Delhi, India](https://jurimatch.com/lawyers/unpaid-invoice/india/new-delhi): 8 hand-verified firms
+- [Unpaid invoice lawyers in Dublin, Ireland](https://jurimatch.com/lawyers/unpaid-invoice/ireland/dublin): 12 hand-verified firms
+- [Unpaid invoice lawyers in Kuala Lumpur, Malaysia](https://jurimatch.com/lawyers/unpaid-invoice/malaysia/kuala-lumpur): 6 hand-verified firms
+- [Unpaid invoice lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/unpaid-invoice/turkey/istanbul): 16 hand-verified firms
+- [Unpaid invoice lawyers in London, United Kingdom](https://jurimatch.com/lawyers/unpaid-invoice/united-kingdom/london): 11 hand-verified firms
 
 ## Country guides
 - [No-win-no-fee claims in the United States](https://jurimatch.com/guides/united-states)
