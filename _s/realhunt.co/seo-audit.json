@@ -1407,8 +1407,8 @@
      "html_raw_kb": 40.2,
      "jsonld_kb": 5.8,
      "blocking_css_kb": 25.2,
-     "entry_js_kb": 82.1,
-     "route_js_kb": 401.1,
+     "entry_js_kb": 82,
+     "route_js_kb": 400.9,
      "requests_in_html": 16,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1421,8 +1421,8 @@
      "html_raw_kb": 45.7,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 25.2,
-     "entry_js_kb": 82.1,
-     "route_js_kb": 401.1,
+     "entry_js_kb": 82,
+     "route_js_kb": 400.9,
      "requests_in_html": 15,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1435,8 +1435,8 @@
      "html_raw_kb": 134,
      "jsonld_kb": 8,
      "blocking_css_kb": 25.2,
-     "entry_js_kb": 82.1,
-     "route_js_kb": 401.1,
+     "entry_js_kb": 82,
+     "route_js_kb": 400.9,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1449,8 +1449,8 @@
      "html_raw_kb": 81.9,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 25.2,
-     "entry_js_kb": 82.1,
-     "route_js_kb": 401.1,
+     "entry_js_kb": 82,
+     "route_js_kb": 400.9,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1463,8 +1463,8 @@
      "html_raw_kb": 21.4,
      "jsonld_kb": 1.4,
      "blocking_css_kb": 25.2,
-     "entry_js_kb": 82.1,
-     "route_js_kb": 454.6,
+     "entry_js_kb": 82,
+     "route_js_kb": 454.4,
      "requests_in_html": 17,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1503,7 +1503,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2356,
-     "over": 610,
+     "over": 612,
      "biggest": [
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
@@ -1530,7 +1530,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 604,
+     "over": 605,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1546,7 +1546,7 @@
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 127.2
+       "kb": 127.3
       },
       {
        "path": "/ru/homes/denmark",
