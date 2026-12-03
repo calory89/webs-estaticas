@@ -1,0 +1,38 @@
+{
+  "name": "Kolaboro registry projects (/data/rg/)",
+  "version": 1,
+  "license": "CC BY 4.0 for the compilation; the facts come from Malaysia's housing ministry register KPKT TEDUH (https://teduh.kpkt.gov.my/)",
+  "files": {
+    "index.json": "count, by_market, by_status, stats, top_developers, sha256 of every bucket, s = [[slug, lastmod]]",
+    "000.json ... 127.json": "buckets {v, d: {slug: record}}; bucket = FNV-1a 32-bit hash of the slug, mod 128, zero-padded to 3 digits",
+    "m/<market>.json": "rows [slug, name, area, status, completed, developer], newest completion certificate first",
+    "m/<market>.csv": "the same rows as CSV, with the page URL"
+  },
+  "record": {
+    "n": "project name as on the register; when the register uses the developer's name, the register id and district are added",
+    "dv": "developer (licensed housing developer) as on the register",
+    "mk": "Kolaboro market",
+    "ar": "district and state",
+    "cc": "ISO 3166-1 country code",
+    "st": "completed or abandoned",
+    "cert": "CCC (certificate of completion and compliance) or CFO (certificate of fitness for occupation)",
+    "done": "date of the completion certificate (YYYY-MM-DD)",
+    "vp": "possession date in the sale and purchase agreement, as last amended on the register",
+    "vpx": "true when the register says the possession period was amended",
+    "pm": "advertising and sales permit number",
+    "pa": "permit start date",
+    "pb": "permit end date",
+    "spa": "statutory sale and purchase agreement form (Jadual G landed, Jadual H strata)",
+    "u": "number of units",
+    "pmin": "lowest listed price",
+    "pmax": "highest listed price",
+    "cur": "currency of the prices",
+    "ty": "unit types, translated to English",
+    "fl": "dated facts worth knowing, each with its source",
+    "src": "[[label, url]] sources read",
+    "id": "register project id",
+    "rd": "date Kolaboro read the register",
+    "lm": "last modified"
+  },
+  "not_copied": "phone numbers, emails and addresses of developers, even where the register shows them"
+}
