@@ -81,7 +81,7 @@ jobs:
             git update-index --add --cacheinfo 100644,$H2,_s/kolaboro.com/data/bali-cases.json
             H3=$(git hash-object -w "$RUNNER_TEMP/world-claims.json")
             git update-index --add --cacheinfo 100644,$H3,_s/kolaboro.com/data/world-claims.json
-            if [ -s "$RUNNER_TEMP/named.json" ]; then H4=$(git hash-object -w "$RUNNER_TEMP/named.json"); git update-index --add --cacheinfo 100644,$H4,_s/kolaboro.com/data/named.json; fi
+            if [ -s "$RUNNER_TEMP/named.json" ] && [ $(stat -c %s "$RUNNER_TEMP/named.json") -gt 25000000 ]; then echo "::warning::named.json over 25 MB (Cloudflare Pages file limit 25 MiB): kept the published copy"; elif [ -s "$RUNNER_TEMP/named.json" ]; then H4=$(git hash-object -w "$RUNNER_TEMP/named.json"); git update-index --add --cacheinfo 100644,$H4,_s/kolaboro.com/data/named.json; fi
             # per-market slices of bali-cases.json for the /m/<market>/ pages (n40 k49): built in this step from the file just written,
             # with the builder as published on the branch (_s/kolaboro.com/open/market-slices.py); no builder or a failure: the pages read the full file
             rm -rf "$RUNNER_TEMP/mslices"; mkdir -p "$RUNNER_TEMP/mslices"
