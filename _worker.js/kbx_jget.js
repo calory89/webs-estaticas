@@ -10,6 +10,11 @@ export function jget(env, key, au, fu, ttl) {
   if (FLY[key]) return FLY[key];
   const p = (async () => {
     let r = null, a = false;
+    if (GZ.test(key) && env && env.ASSETS) try {   // p50 (3 Dec 2026): named.json ships as named.json.gz (Pages 25 MiB file limit); same JSON after inflate
+      const g = await env.ASSETS.fetch(new Request(au + '.gz'));
+      if (g.ok && !/html/i.test(g.headers.get('content-type') || '')) { const enc = /gzip/i.test(g.headers.get('content-encoding') || ''); r = new Response(enc ? g.body : g.body.pipeThrough(new DecompressionStream('gzip')), { headers: { etag: 'gz-' + String(g.headers.get('etag') || '').replace(/^W\//, '').replace(/"/g, '') } }); a = true; }
+      else try { g.body && g.body.cancel(); } catch (e) {}
+    } catch (e) { r = null; a = false; }
     for (let i = 0; i < 2 && !a; i++) try { if (env && env.ASSETS) r = await env.ASSETS.fetch(new Request(au)); a = !!(r && r.ok); } catch (e) { r = null; }   // n40 d15: one retry before the network copy
     if (!r || !r.ok) r = await fetch(fu, { cf: { cacheTtl: ttl || 300, cacheEverything: true } });
     if (!r.ok) throw new Error(key + ' ' + r.status);
@@ -23,6 +28,7 @@ export function jget(env, key, au, fu, ttl) {
 // n40 k65: in these files the same source URLs, dates and labels repeat thousands of times, and every copy was its own string after the
 // parse; one shared copy of each value keeps about 7 MB less of named.json, 4 MB of bali-cases.json and 2 MB of price-history.json
 const DUPS = /^(?:named|bali-cases|price-history)\.json$/;
+const GZ = /^named\.json$/;   // p50: files read from their .gz copy first
 function intern(v, M) {
   if (Array.isArray(v)) { for (let i = 0; i < v.length; i++) { const x = v[i]; if (typeof x === 'string') { const c = M.get(x); if (c === undefined) M.set(x, x); else v[i] = c; } else if (x && typeof x === 'object') intern(x, M); } }
   else for (const k in v) { const x = v[k]; if (typeof x === 'string') { const c = M.get(x); if (c === undefined) M.set(x, x); else v[k] = c; } else if (x && typeof x === 'object') intern(x, M); }

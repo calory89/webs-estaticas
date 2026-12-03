@@ -661,6 +661,10 @@ export default {
     // n29t (item 49): one URL per page. A page path typed with capitals (/Projects/x/, /ES/...) or with a doubled slash answered 404
     // (or 503 on /countries/UAE/); it now gets a 301 to the lowercase, single-slash form. Only page sections whose URLs are all
     // lowercase; ids that keep capitals (/p/DXB-009/, /embed/, /api/, files) and percent escapes are left as they are.
+    if (host === 'kolaboro.com' && req.method === 'GET' && /^\/(?:_s\/kolaboro\.com\/)?data\/named\.json$/.test(u.pathname)) {   // p50 (3 Dec 2026): /data/named.json is stored gzipped (Pages 25 MiB file limit); readers get the same JSON
+      const g = await env.ASSETS.fetch(new Request('https://kolaboro.com/_s/kolaboro.com/data/named.json.gz'));
+      if (g.ok && !/html/i.test(g.headers.get('content-type') || '')) { const enc = /gzip/i.test(g.headers.get('content-encoding') || ''), et = String(g.headers.get('etag') || '').replace(/^W\//, '').replace(/"/g, ''); return new Response(enc ? g.body : g.body.pipeThrough(new DecompressionStream('gzip')), { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=600', 'access-control-allow-origin': '*', 'x-kb-src': 'gz', ...(et ? { etag: '"gz-' + et + '"' } : {}) } }); }
+    }
     if (host === 'kolaboro.com' && (req.method === 'GET' || req.method === 'HEAD')) { const kc = kbCaseFix(u); if (kc) return new Response(null, { status: 301, headers: { location: kc, 'cache-control': 'public, max-age=3600' } }); }
     // n29q: Sumba (conflict of interest) is shown only in the transparency ranking: its market file and anonymous project pages point there
     if (host === 'kolaboro.com' && (req.method === 'GET' || req.method === 'HEAD') && /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:m\/sumba|p\/sum-\d{1,4})\/?$/i.test(u.pathname)) { const lg = (/^\/(es|de|fr|nl|ru|zh|ar)\//.exec(u.pathname) || [])[1]; return new Response(null, { status: 301, headers: { location: (lg ? '/' + lg : '') + '/rankings/transparency/sumba/', 'cache-control': 'public, max-age=3600' } }); }
