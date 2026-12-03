@@ -1,6 +1,37 @@
 {
  "deploys": [
   {
+   "at": "2026-12-03T08:10:51Z",
+   "commit": "502cd8faa40e872a436fb4104df257a85f8980d2",
+   "checks_passed": 32,
+   "checks_total": 32,
+   "failed": [],
+   "run": "https://github.com/calory89/webs-estaticas/actions/runs/47063796491",
+   "result": "pass",
+   "wait_s": 1,
+   "changes": [
+    "1bca120bf22e",
+    "05e2febb0b2f",
+    "9e8a09d2629b",
+    "6dba3766d236",
+    "e4eb50e16bf0",
+    "42564c283609",
+    "43e33dfd1766",
+    "bf31cfddc4ad",
+    "7672ca63bc2e",
+    "85a8bdc94a94",
+    "d56549dffb47",
+    "cee0780c30d0",
+    "aded98c66369",
+    "e08994e9b099",
+    "51717ce23d65",
+    "8553f71a6f2e",
+    "176f0d540e87"
+   ],
+   "worker_tree": "afc11705adb2cf2f46d167d539aaf387bb5bdc08",
+   "dataset_sha256": "ba4dbddaa74da0db3aee8b28840b44c3cd22bc492f302c385bc0274e28e731e5"
+  },
+  {
    "at": "2026-12-02T03:29:23Z",
    "commit": "bc1788d18e8efe34a9dad1be897a96a6f29594a2",
    "checks_passed": 32,
@@ -3087,22 +3118,6 @@
    "changes": [
     "812f7f4b7eb5"
    ]
-  },
-  {
-   "at": "2026-11-04T00:05:38Z",
-   "commit": "3797618d3b32c02268e078a5f9b19701af94c076",
-   "checks_passed": 32,
-   "checks_total": 32,
-   "failed": [],
-   "run": "https://github.com/calory89/webs-estaticas/actions/runs/41743775792",
-   "result": "pass",
-   "wait_s": 102,
-   "changes": [
-    "6bf94beabca1",
-    "fade9564773e",
-    "7900a5b74818",
-    "3797618d3b32"
-   ]
   }
  ],
  "drills": [],
@@ -3110,83 +3125,83 @@
  "canary": "Cloudflare Pages sends each push to all visitors at once and offers no percentage canary, so none is claimed. A bad push can be visible for a few minutes until the rollback is live.",
  "rollback_mode": "Rollback: a git commit restoring the files changed since the last passing commit; Pages deploys it in about 1 to 2 minutes. An instant Cloudflare API rollback is built in but needs a Pages-scoped token, not configured yet.",
  "latest_checks": {
-  "at": "2026-12-02T03:29:23.521Z",
-  "commit": "bc1788d18e8efe34a9dad1be897a96a6f29594a2",
+  "at": "2026-12-03T08:10:51.739Z",
+  "commit": "502cd8faa40e872a436fb4104df257a85f8980d2",
   "checks": [
    {
     "name": "build: live commit",
     "ok": true,
-    "detail": "live bc1788d18e8e"
+    "detail": "live 502cd8faa40e"
    },
    {
     "name": "page /",
     "ok": true,
-    "detail": "200, 73287 bytes"
+    "detail": "200, 73271 bytes"
    },
    {
     "name": "page /check/",
     "ok": true,
-    "detail": "200, 37778 bytes"
+    "detail": "200, 37763 bytes"
    },
    {
     "name": "page /database/",
     "ok": true,
-    "detail": "200, 39721 bytes"
+    "detail": "200, 39706 bytes"
    },
    {
     "name": "page /pricing/",
     "ok": true,
-    "detail": "200, 36764 bytes"
+    "detail": "200, 36749 bytes"
    },
    {
     "name": "page /p/BALI-021",
     "ok": true,
-    "detail": "200, 108745 bytes"
+    "detail": "200, 109019 bytes"
    },
    {
     "name": "page /log/",
     "ok": true,
-    "detail": "200, 29434 bytes"
+    "detail": "200, 29419 bytes"
    },
    {
     "name": "page /verify/",
     "ok": true,
-    "detail": "200, 49125 bytes"
+    "detail": "200, 49110 bytes"
    },
    {
     "name": "page /status/",
     "ok": true,
-    "detail": "200, 47927 bytes"
+    "detail": "200, 47912 bytes"
    },
    {
     "name": "page /changelog/",
     "ok": true,
-    "detail": "200, 219566 bytes"
+    "detail": "200, 225561 bytes"
    },
    {
     "name": "page /docs/api/",
     "ok": true,
-    "detail": "200, 26372 bytes"
+    "detail": "200, 26357 bytes"
    },
    {
     "name": "page /investors/",
     "ok": true,
-    "detail": "200, 50181 bytes"
+    "detail": "200, 50166 bytes"
    },
    {
     "name": "page /trust/",
     "ok": true,
-    "detail": "200, 26275 bytes"
+    "detail": "200, 26260 bytes"
    },
    {
     "name": "page /investors/dossier/",
     "ok": true,
-    "detail": "200, 23734 bytes"
+    "detail": "200, 23719 bytes"
    },
    {
     "name": "api /api/open/stats",
     "ok": true,
-    "detail": "4618 projects"
+    "detail": "8701 projects"
    },
    {
     "name": "api /api/open/projects",
@@ -3201,7 +3216,7 @@
    {
     "name": "api /api/open/checkpoint",
     "ok": true,
-    "detail": "tree size 30"
+    "detail": "tree size 32"
    },
    {
     "name": "api /api/x/l/trust",
@@ -3275,7 +3290,7 @@
    }
   ]
  },
- "last_checked": "bc1788d18e8efe34a9dad1be897a96a6f29594a2",
- "last_good": "bc1788d18e8efe34a9dad1be897a96a6f29594a2",
- "updated": "2026-12-02T03:29:24Z"
+ "last_checked": "502cd8faa40e872a436fb4104df257a85f8980d2",
+ "last_good": "502cd8faa40e872a436fb4104df257a85f8980d2",
+ "updated": "2026-12-03T08:10:51Z"
 }
