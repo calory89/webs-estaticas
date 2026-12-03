@@ -3,6 +3,158 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'news',
+ 'slug': 'southwest-sumba-bride-capture-case-kodi-utara-16-year-old-2026',
+ 'slugs': {'es': 'sumba-suroccidental-caso-matrimonio-por-rapto-kodi-utara-joven-16-anos-2026', 'id': 'kasus-kawin-tangkap-kodi-utara-sumba-barat-daya-siswi-16-tahun-2026'},
+ 'date': '2026-12-04',
+ 'time': '07:00',
+ 'dateline': 'KODI UTARA',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Sumba bride capture', 'kawin tangkap Sumba', 'Southwest Sumba news', 'Kodi Utara', 'Sumba safety for travellers', 'Sumba police'],
+              'es': ['matrimonio por rapto Sumba', 'kawin tangkap Sumba', 'noticias Sumba Suroccidental', 'Kodi Utara', 'seguridad en Sumba', 'policía de Sumba'],
+              'id': ['kawin tangkap Sumba', 'kawin tangkap Sumba Barat Daya', 'Kodi Utara', 'Polres Sumba Barat Daya', 'berita Sumba', 'kawin paksa']},
+ 'image': {'ai': False,
+           'credit': 'Wybe',
+           'license': 'CC BY-SA 3.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/3.0/',
+           'page': 'https://commons.wikimedia.org/wiki/File:Houses_bondokodi_sumba.JPG',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: traditional houses with tall thatched roofs and stone tombs near Bondo Kodi, in the Kodi region of western Sumba. It does not show the incident or anyone '
+                             'involved. Photo: Wybe, CC BY-SA 3.0.',
+                       'es': 'Foto de archivo: casas tradicionales de altos tejados de paja y tumbas de piedra cerca de Bondo Kodi, en la región de Kodi, al oeste de Sumba. No muestra el suceso ni a '
+                             'ninguna persona implicada. Foto: Wybe, CC BY-SA 3.0.',
+                       'id': 'Foto arsip: rumah adat beratap ilalang tinggi dan kubur batu di dekat Bondo Kodi, wilayah Kodi di Sumba bagian barat. Foto ini tidak menunjukkan kejadian maupun pihak '
+                             'yang terlibat. Foto: Wybe, CC BY-SA 3.0.'}},
+ 'img_key': 'kodi',
+ 'en': {'title': 'Bride capture case in Southwest Sumba: 16-year-old taken to police',
+        'dek': 'Four men allegedly tried to take a schoolgirl to a forced marriage in Kodi Utara; Kompas reports four arrests, while the first reports name none.',
+        'answer': 'Four men allegedly tried to take a 16-year-old high school student to a forced marriage in Kodi Utara, Southwest Sumba, in the morning of 2 or 3 December 2026, according to Solo '
+                  'Balapan reports of Thursday 3 December. A local priest took her to the police. Kompas.com headlined that police arrested four suspects; the reports we could read name none and '
+                  'cite no law.',
+        'keys': ['Solo Balapan reported on Thursday 3 December 2026 that four men with machetes tried to take a 16-year-old student at Desa Homba Karipit, Kodi Utara, Southwest Sumba.',
+                 'Parish priest Romo Christo Ngasi took her into the parish compound and then to the Southwest Sumba police (Polres Sumba Barat Daya).',
+                 "Kompas.com's headline of the same evening says police arrested four suspects; we could not open the full text, so names and charges are unconfirmed here.",
+                 "The priest says the girl's mother had phoned the men and asked them for money; this is his account, and the reports carry no police confirmation.",
+                 'None of the reports involves a visitor or describes a risk to travellers.'],
+        'visitors': 'None of the reports involves a visitor, and they do not describe any danger to travellers in Kodi. If you ever see someone being forced into a vehicle or a marriage, keep '
+                    'yourself safe, do not confront armed people, and alert the police and your host or guide; filming for social media comes after safety.',
+        'faq': [['What is kawin tangkap in Sumba?',
+                 'Kawin tangkap means "marriage by capture": a woman is seized and taken to a man\'s family to force a marriage. Solo Balapan quotes Romo Christo Ngasi saying the Church keeps '
+                 'opposing the practice when it is carried out in the name of culture.'],
+                ['Is it safe to travel to Kodi and Southwest Sumba?',
+                 'The reports describe one case involving local people and do not assess safety for visitors. Our travel safety guide covers health, roads and what to do in an emergency.']],
+        'body': '<p>Four men allegedly tried to take a 16-year-old high school student to a forced marriage on a road in Kodi Utara, Southwest Sumba, in the morning of 2 or 3 December 2026, '
+                'according to two reports published on Thursday 3 December 2026 by Solo Balapan, a regional site of the Jawa Pos group. The reports differ on the day. A local priest took the girl to '
+                "the police, and Kompas.com's headline that evening says police arrested four suspects. Times are WITA (UTC+8).</p><h2>What the reports say happened</h2><p>According to Solo Balapan, "
+                'the girl was on her way to the market by motorbike taxi (<i>ojek</i>) when four men carrying machetes stopped the bike and forced her off. The event took place at Desa Homba '
+                'Karipit, <a href="/en/places/kodi/">Kodi Utara</a> district, in <a href="/en/places/southwest-sumba-regency/">Southwest Sumba</a>, near the parish house. Residents gathered but held '
+                'back because of the weapons. The man who stepped in was Romo Christo Ngasi, the parish priest (<i>pastor paroki</i>). He told Kompas.com, as quoted by Solo Balapan, that the girl '
+                'resisted and was pulled twice, that he took her hand and brought her into the parish compound, and that the four men then left. He and residents took her to the Southwest Sumba '
+                "police to make a report. A video of the scene spread on social media, Solo Balapan says.</p><h2>The mother, the money and the arrests</h2><p>Father Ngasi said the girl's mother had "
+                "phoned the four men beforehand and had asked the men's side for money, and that the girl had met the men before and refused. This is the priest's account of what the girl told him; "
+                'the Solo Balapan reports carry no confirmation from the police or the mother. The two reports also differ in detail: one headline says the mother had already received money, while '
+                'the quote in the text says she asked for it. He added that he deplored parents selling a child, and said women are always the victims.</p><p>Kompas.com published a report on the '
+                'evening of 3 December whose headline says police arrested four suspects in the case of a vocational school student in Southwest Sumba. We could not open the full text, so we cannot '
+                'confirm who was arrested, what the charges are or whether any adult relative is among them. Neither Solo Balapan report quotes a police officer or cites a law, and the priest said '
+                'only that the case would be handled according to the law.</p><h2>What is kawin tangkap, and is it custom?</h2><p><i>Kawin tangkap</i>, "marriage by capture", is the seizing of a '
+                'woman to force a marriage. Father Ngasi said the Church keeps voicing opposition to the practice when it is done in the name of culture. Earlier cases drew national attention: on 9 '
+                'September 2023 Koran Jakarta reported that police questioned six witnesses in another Sumba case that went viral. Neither report we read quotes anyone defending this case as '
+                'custom.</p><h2>What it means for visitors, residents and investors</h2><p>Visitors: the case involves local people, and nothing in the reports describes a risk to travellers. For '
+                'general advice read our <a href="/en/getting-here/sumba-travel-safety-health/">travel safety guide</a> and our <a href="/en/culture/sumba-etiquette-mistakes/">etiquette guide</a>. '
+                'If you witness something like this, keep your distance from armed people, alert the police and your host, and leave the filming for later. Residents: the case puts the police, '
+                'church and customary leaders in the spotlight; watch the police for confirmed charges. Investors and operators in Kodi: staff and guests look to local leaders for safe, clear rules, '
+                'and this is a reminder to know the nearest police contact.</p>'},
+ 'es': {'title': 'Rapto matrimonial en Kodi Utara: una joven de 16 años, a la policía',
+        'dek': 'Cuatro hombres intentaron llevarse a una estudiante a un matrimonio forzado en Kodi Utara; Kompas habla de cuatro detenidos, las primeras crónicas no.',
+        'answer': 'Cuatro hombres intentaron llevarse a una estudiante de 16 años a un matrimonio forzado en Kodi Utara, Sumba Suroccidental, las primeras horas del 2 o el 3 de diciembre de 2026, según '
+                  'informó Solo Balapan el jueves 3. Un sacerdote la llevó a la policía. Kompas.com titula que la policía detuvo a cuatro sospechosos; las crónicas que pudimos leer no nombran a '
+                  'nadie ni citan ninguna ley.',
+        'keys': ['Solo Balapan informó el jueves 3 de diciembre de 2026 de que cuatro hombres con machetes intentaron llevarse a una estudiante de 16 años en Desa Homba Karipit, Kodi Utara.',
+                 'El párroco, Romo Christo Ngasi, la acogió en el recinto parroquial y la acompañó a la policía de Sumba Suroccidental (Polres Sumba Barat Daya).',
+                 'El titular de Kompas.com de esa misma noche dice que la policía detuvo a cuatro sospechosos; no pudimos abrir el texto completo, así que nombres y cargos no están confirmados aquí.',
+                 'El sacerdote afirma que la madre de la joven había llamado a los hombres y les pidió dinero; es su versión y las crónicas no traen confirmación policial.',
+                 'Ninguna crónica menciona a un visitante ni describe riesgo alguno para los viajeros.'],
+        'visitors': 'Ninguna de las crónicas afecta a un visitante ni describe peligro para los viajeros en Kodi. Si alguna vez ves que alguien es metido a la fuerza en un vehículo o forzado a '
+                    'casarse, protege tu seguridad, no te enfrentes a personas armadas y avisa a la policía y a tu anfitrión o guía; grabar para redes viene después.',
+        'faq': [['¿Qué es el kawin tangkap en Sumba?',
+                 'Kawin tangkap significa «matrimonio por rapto»: se captura a una mujer y se la lleva a la familia de un hombre para forzar el casamiento. Solo Balapan cita al padre Christo Ngasi, '
+                 'que dice que la Iglesia sigue oponiéndose a esta práctica cuando se hace en nombre de la cultura.'],
+                ['¿Es seguro viajar a Kodi y a Sumba Suroccidental?',
+                 'Las crónicas describen un caso entre vecinos de la zona y no evalúan la seguridad de los visitantes. Nuestra guía de seguridad cubre salud, carreteras y qué hacer en una '
+                 'emergencia.']],
+        'body': '<p>Cuatro hombres intentaron llevarse a una estudiante de 16 años a un matrimonio forzado en una carretera de Kodi Utara, en Sumba Suroccidental, las primeras horas del 2 o el 3 de diciembre '
+                'de 2026, según dos crónicas que Solo Balapan, web regional del grupo Jawa Pos, publicó el jueves 3 de diciembre. Las crónicas no coinciden en el día. Un sacerdote de la zona llevó a '
+                'la joven a la policía, y el titular de Kompas.com de esa noche dice que la policía detuvo a cuatro sospechosos. Las horas son WITA (UTC+8).</p><h2>Qué cuentan las '
+                'crónicas</h2><p>Según Solo Balapan, la joven iba al mercado en una moto taxi (<i>ojek</i>) cuando cuatro hombres armados con machetes pararon la moto y la hicieron bajar a la '
+                'fuerza. Ocurrió en Desa Homba Karipit, en el distrito de <a href="/es/places/kodi/">Kodi Utara</a>, en <a href="/es/places/sumba-suroccidental-regencia/">Sumba Suroccidental</a>, '
+                'junto a la casa parroquial. Los vecinos se acercaron, pero no intervinieron por las armas. Quien dio el paso fue Romo Christo Ngasi, el párroco (<i>pastor paroki</i>). Según lo que '
+                'dijo a Kompas.com y recoge Solo Balapan, la joven se resistió y la jalaron dos veces; él la tomó de la mano y la llevó al recinto parroquial, tras lo cual los cuatro hombres se '
+                'marcharon. Él y varios vecinos la acompañaron a la policía de Sumba Suroccidental para denunciar. Un vídeo de la escena circuló por redes sociales, añade Solo Balapan.</p><h2>La '
+                'madre, el dinero y las detenciones</h2><p>El padre Ngasi dijo que la madre de la joven había llamado antes a los cuatro hombres y había pedido dinero a la parte de ellos, y que la '
+                'joven ya los había visto y los había rechazado. Es la versión del sacerdote sobre lo que le contó la joven; las crónicas de Solo Balapan no traen confirmación de la policía ni de la '
+                'madre. Además, difieren en un detalle: un titular afirma que la madre ya recibió dinero, mientras que la cita del texto dice que lo pidió. El sacerdote lamentó que haya padres que '
+                'vendan a sus hijas y dijo que las mujeres siempre son las víctimas.</p><p>Kompas.com publicó la noche del 3 de diciembre una crónica cuyo titular dice que la policía detuvo a cuatro '
+                'sospechosos en el caso de una estudiante de formación profesional en Sumba Suroccidental. No pudimos abrir el texto completo, así que no podemos confirmar quién fue detenido, de qué '
+                'se le acusa ni si hay algún familiar adulto entre ellos. Ninguna de las dos crónicas de Solo Balapan cita a un policía ni una ley; el sacerdote solo dijo que el caso se tramitaría '
+                'conforme a la ley.</p><h2>Qué es el kawin tangkap y si es costumbre</h2><p><i>Kawin tangkap</i>, «matrimonio por rapto», es apresar a una mujer para obligarla a casarse. El padre '
+                'Ngasi afirmó que la Iglesia sigue rechazando esta práctica cuando se hace en nombre de la cultura. Hubo casos anteriores que llegaron a la prensa nacional: el 9 de septiembre de '
+                '2023, Koran Jakarta informó de que la policía tomó declaración a seis testigos en otro caso viral en Sumba. Ninguna de las crónicas que leímos recoge a alguien que defienda este '
+                'caso como costumbre.</p><h2>Qué significa para visitantes, residentes e inversores</h2><p>Visitantes: el caso afecta a vecinos de la zona y nada en las crónicas describe un riesgo '
+                'para los viajeros. Para consejos generales, lee nuestra <a href="/es/getting-here/es-seguro-viajar-a-sumba-salud-malaria/">guía de seguridad</a> y la <a '
+                'href="/es/culture/normas-de-cortesia-en-sumba-15-errores/">guía de cortesía</a>. Si presencias algo así, mantén la distancia con personas armadas, avisa a la policía y a tu '
+                'anfitrión, y deja las grabaciones para después. Residentes: el caso pone el foco sobre la policía, la Iglesia y las autoridades consuetudinarias; conviene esperar a los cargos que '
+                'confirme la policía. Inversores y operadores en Kodi: el personal y los huéspedes esperan reglas claras y seguras de los líderes locales, y es un buen momento para conocer el '
+                'contacto de la comisaría más cercana.</p>'},
+ 'id': {'title': 'Kasus Kawin Tangkap di Kodi Utara: Siswi 16 Tahun Dibawa ke Polisi',
+        'dek': 'Empat pria diduga mencoba membawa siswi untuk dinikahkan paksa di Kodi Utara; Kompas menulis empat pelaku ditangkap, laporan awal belum menyebutnya.',
+        'answer': 'Empat pria diduga mencoba membawa seorang siswi berusia 16 tahun untuk dikawinkan paksa di Kodi Utara, Sumba Barat Daya, pada pagi 2 atau 3 Desember 2026, menurut laporan Solo '
+                  'Balapan pada Kamis 3 Desember. Seorang pastor membawanya ke polisi. Kompas.com menulis dalam judulnya bahwa polisi menangkap empat pelaku; laporan yang bisa kami baca tidak '
+                  'menyebut nama dan tidak mengutip pasal.',
+        'keys': ['Solo Balapan melaporkan pada Kamis 3 Desember 2026 bahwa empat pria bersenjata parang mencoba membawa seorang siswi 16 tahun di Desa Homba Karipit, Kodi Utara.',
+                 'Pastor paroki Romo Christo Ngasi membawanya masuk ke lingkungan pastoran lalu ke Polres Sumba Barat Daya.',
+                 'Judul Kompas.com pada malam yang sama menyebut polisi menangkap empat pelaku; kami tidak bisa membuka isi lengkapnya, jadi nama dan pasal belum terkonfirmasi di sini.',
+                 'Romo menyebut ibu siswi lebih dulu menelepon para pria itu dan meminta uang; ini keterangan beliau, dan laporan tidak memuat konfirmasi polisi.',
+                 'Tidak ada laporan yang melibatkan wisatawan atau menyebut risiko bagi pelancong.'],
+        'visitors': 'Tidak ada laporan yang melibatkan pengunjung, dan tidak ada yang menggambarkan bahaya bagi wisatawan di Kodi. Jika Anda melihat seseorang dipaksa naik kendaraan atau dipaksa '
+                    'menikah, utamakan keselamatan, jangan menghadapi orang bersenjata, dan segera beri tahu polisi serta tuan rumah atau pemandu Anda; merekam untuk media sosial menyusul setelah '
+                    'aman.',
+        'faq': [['Apa itu kawin tangkap di Sumba?',
+                 'Kawin tangkap adalah perbuatan menangkap seorang perempuan lalu membawanya ke keluarga laki-laki untuk dipaksa menikah. Solo Balapan mengutip Romo Christo Ngasi yang mengatakan '
+                 'Gereja terus menolak praktik ini bila dilakukan atas nama budaya.'],
+                ['Amankah berwisata ke Kodi dan Sumba Barat Daya?',
+                 'Laporan membahas satu kasus yang melibatkan warga setempat dan tidak menilai keamanan bagi pengunjung. Panduan keamanan kami membahas kesehatan, jalan, dan apa yang dilakukan saat '
+                 'darurat.']],
+        'body': '<p>Empat pria diduga mencoba membawa seorang siswi SMA berusia 16 tahun untuk dikawinkan paksa di sebuah ruas jalan di Kodi Utara, Sumba Barat Daya, pada pagi 2 atau 3 Desember '
+                '2026, menurut dua laporan Solo Balapan, situs regional grup Jawa Pos, yang terbit pada Kamis 3 Desember 2026. Kedua laporan berbeda soal harinya. Seorang pastor setempat membawa '
+                'siswi itu ke polisi, dan judul Kompas.com pada malam yang sama menyebut polisi menangkap empat pelaku. Waktu dalam WITA (UTC+8).</p><h2>Kronologi menurut laporan</h2><p>Menurut Solo '
+                'Balapan, siswi itu sedang menuju pasar dengan ojek ketika empat pria bersenjata parang menghentikan motor dan memaksanya turun. Kejadian berlangsung di Desa Homba Karipit, Kecamatan '
+                '<a href="/id/places/kodi/">Kodi Utara</a>, <a href="/id/places/kabupaten-sumba-barat-daya/">Sumba Barat Daya</a>, di dekat pastoran. Warga berkumpul tetapi tidak berani maju karena '
+                'senjata tajam. Yang turun tangan adalah Romo Christo Ngasi, pastor paroki. Kepada Kompas.com, sebagaimana dikutip Solo Balapan, ia mengatakan siswi itu melawan dan sempat ditarik '
+                'dua kali, ia menggandeng tangannya masuk ke lingkungan pastoran, lalu keempat pria itu pergi. Bersama warga, ia membawa siswi itu ke Polres Sumba Barat Daya untuk melapor. Video '
+                'kejadian itu menyebar di media sosial, tulis Solo Balapan.</p><h2>Ibu korban, uang, dan penangkapan</h2><p>Romo Ngasi mengatakan ibu siswi itu lebih dulu menelepon keempat pria dan '
+                'meminta uang kepada pihak laki-laki, dan bahwa siswi itu pernah bertemu mereka dan menolak. Ini keterangan sang pastor tentang cerita siswi itu; laporan Solo Balapan tidak memuat '
+                'konfirmasi polisi maupun sang ibu. Kedua laporan juga berbeda: satu judul menyebut ibu sudah menerima uang, sedangkan kutipan di isi berita menyebut ibu meminta uang. Ia '
+                'menyayangkan adanya orang tua yang menjual anaknya dan mengatakan perempuan selalu menjadi korban.</p><p>Kompas.com menerbitkan laporan pada malam 3 Desember yang judulnya menyebut '
+                'polisi menangkap empat pelaku dalam kasus siswi SMK di Sumba Barat Daya. Kami tidak bisa membuka isi lengkapnya, sehingga tidak bisa memastikan siapa yang ditangkap, pasal apa yang '
+                'dikenakan, atau apakah ada kerabat dewasa di antara mereka. Kedua laporan Solo Balapan tidak mengutip polisi maupun pasal; sang pastor hanya mengatakan kasus akan diproses sesuai '
+                'hukum yang berlaku.</p><h2>Apa itu kawin tangkap, dan apakah itu adat?</h2><p><i>Kawin tangkap</i> adalah menangkap seorang perempuan untuk memaksanya menikah. Romo Ngasi mengatakan '
+                'Gereja terus menyuarakan penolakan terhadap praktik ini bila dilakukan atas nama budaya. Kasus serupa pernah menjadi sorotan nasional: pada 9 September 2023 Koran Jakarta melaporkan '
+                'polisi memeriksa enam saksi dalam kasus lain di Sumba yang viral. Dua laporan yang kami baca tidak mengutip pihak yang membela kasus ini sebagai adat.</p><h2>Apa artinya bagi '
+                'wisatawan, penduduk, dan investor</h2><p>Wisatawan: kasus ini melibatkan warga setempat, dan tidak ada laporan yang menyebut risiko bagi pelancong. Untuk saran umum, baca <a '
+                'href="/id/getting-here/keamanan-dan-kesehatan-wisata-sumba/">panduan keamanan</a> dan <a href="/id/culture/etika-berkunjung-di-sumba-15-kesalahan/">panduan etika berkunjung</a> '
+                'kami. Jika Anda menyaksikan kejadian serupa, jaga jarak dari orang bersenjata, beri tahu polisi dan tuan rumah, dan tunda merekam. Penduduk: kasus ini menyorot polisi, Gereja, dan '
+                'pemuka adat; tunggu pasal yang dikonfirmasi polisi. Investor dan pelaku usaha di Kodi: staf dan tamu berharap aturan yang jelas dan aman dari tokoh setempat, dan ini pengingat untuk '
+                'mengetahui kontak polisi terdekat.</p>'},
+ 'sources': [['Solo Balapan: Viral Warga Gagalkan Aksi Kawin Tangkap Siswi SMA di Sumba Barat Daya NTT, Ini Kronologinya (3 Dec 2026)',
+              'https://solobalapan.jawapos.com/berita-utama/2612030061/viral-warga-gagalkan-aksi-kawin-tangkap-siswi-sma-di-sumba-barat-daya-ntt-ini-kronologinya'],
+             ['Solo Balapan: Fakta Baru Kawin Tangkap Siswi 16 Tahun di Sumba Viral, Ibu Korban Ternyata Sudah Terima Uang (3 Dec 2026)',
+              'https://solobalapan.jawapos.com/berita-utama/2612030062/fakta-baru-kawin-tangkap-siswi-16-tahun-di-sumba-viral-ibu-korban-ternyata-sudah-terima-uang'],
+             ['Kompas.com: 4 Pelaku Kawin Tangkap Siswi SMK di Sumba Barat Daya Ditangkap Polisi (3 Dec 2026, headline only)',
+              'https://regional.kompas.com/read/2026/12/03/211607578/4-pelaku-kawin-tangkap-siswi-smk-di-sumba-barat-daya-ditangkap-polisi'],
+             ['Koran Jakarta: Budaya Kawin Tangkap di Sumba Libatkan Kekerasan, Polisi Periksa 6 Saksi (9 Sep 2023)',
+              'https://koran-jakarta.com/2023-09-09/budaya-kawin-tangkap-di-sumba-libatkan-kekerasan-polisi-periksa-6-saksi/amp']]},
 {'date': '2026-12-03',
  'dateline': 'WAINGAPU',
  'en': {'answer': 'Officials met in Waingapu on Friday 31 July 2026 to speed up an immigration office for East Sumba, with a temporary '
@@ -188,7 +340,7 @@ BRIEFS = [
              ['TVOne News: Kebut Pembentukan Kantor Imigrasi Waingapu, Kanwil Ditjen Imigrasi NTT Sambangi Pemda Sumba Timur (1 May 2026)',
               'https://www.tvonenews.com/berita/nasional/436952-kebut-pembentukan-kantor-imigrasi-waingapu-kanwil-ditjen-imigrasi-ntt-sambangi-pemda-sumba-timur']],
  'time': '06:00',
- 'top': True},
+ },
 {'section': 'business',
  'slug': 'central-sumba-2027-budget-rp545-billion-regent-limu-2026',
  'date': '2026-12-02',
