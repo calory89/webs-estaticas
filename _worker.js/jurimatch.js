@@ -173,6 +173,27 @@ export function firmSlugs(rows) {
 }
 const badName = (n) => !/^[\p{L}\p{N}]/u.test(String(n || '').trim());
 
+// F19 (3-dic): About text from the record only; same wording as the app (src/lib/firmBio.ts).
+const bioLabel = (x) => String(x).replace(/_/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase().replace(/\bchf\b/g, 'CHF');
+const bioList = (xs) => (xs.length <= 1 ? xs.join('') : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1]);
+const THE = /^(United Kingdom|United States|Netherlands|United Arab Emirates|Philippines|Czech Republic|Dominican Republic|Bahamas|Gambia|Maldives)$/;
+const bioCountry = (c) => (THE.test(c) ? 'the ' + c : c);
+const hostOf = (u) => String(u || '').replace(/^https?:\/\//i, '').replace(/^www\./i, '').split('/')[0];
+function firmBio(f, researched, feesChecked) {
+  const name = String(f.firm_name).trim();
+  const kind = f.category === 'funder' ? 'a litigation funder' : f.category === 'asset_tracer' ? 'an asset tracing firm' : 'a law firm';
+  const countries = (f.countries_served || []).filter(Boolean).slice(0, 4);
+  const place = (String(f.description || '').match(/^Law (?:firm|office) (?:based )?in ([^.]{2,80})\./) || [])[1];
+  const p = [name + ' is ' + kind + (place ? ' in ' + place : countries.length ? ' working in ' + bioList(countries.map(bioCountry)) : '') + '.'];
+  const types = [...new Set([...(f.specialties || []), ...(f.case_types || [])].map(bioLabel))].filter(Boolean).slice(0, 6);
+  if (types.length) p.push('The cases it lists include ' + bioList(types) + '.');
+  const quote = researched ? String(f.typical_model || '').trim() : '';
+  p.push(quote ? 'On its own website it says: "' + quote + '"' : feesChecked ? 'JuriMatch read its fee terms on its own website.' : 'JuriMatch has not confirmed its fees. Ask ' + name + ' for its terms in writing before you sign anything.');
+  const site = hostOf(f.website);
+  if (site) p.push('Its website is ' + site + '.');
+  return p;
+}
+
 async function dynamicPage(path, m, ctx) {
   let mm;
   if ((mm = path.match(/^\/firms\/([a-z0-9-]+)$/))) {
@@ -245,6 +266,13 @@ async function dynamicPage(path, m, ctx) {
         ['Fee model', hand && f.typical_model ? feeLabel(f.typical_model) : ''],
         ['Case types', (f.case_types || []).slice(0, 6).map((x) => { const t = titleCaseLabel(x).toLowerCase(); return t.charAt(0).toUpperCase() + t.slice(1); }).join(', ').replace(/\bchf\b/gi, 'CHF')],
       ].filter((x) => x[1]),
+      // F19: About text and the questions people search for ("X reviews", "X opiniones"), answered from the record.
+      text: '## About ' + f.firm_name + '\n' + firmBio(f, researched, hand && f.fee_model_verified).join('\n') + '\n## Client reviews of ' + f.firm_name + '\n' + (nRev ? 'Clients who sent a case to ' + f.firm_name + ' through JuriMatch rate it ' + (avg != null ? avg + ' out of 5' : '') + ' (' + nRev + ' review' + (nRev === 1 ? '' : 's') + ').' : 'No client has reviewed ' + f.firm_name + ' on JuriMatch yet.') + '\nReviews come only from people who sent a case to the firm through JuriMatch. We do not write, buy or copy reviews.',
+      faq: nonFirm ? [] : [
+        { q: 'What do clients say about ' + f.firm_name + '?', a: nRev ? 'Clients who sent a case to ' + f.firm_name + ' through JuriMatch rate it ' + (avg != null ? avg + ' out of 5' : '') + ' from ' + nRev + ' review' + (nRev === 1 ? '' : 's') + '. Reviews come only from verified clients; we do not write, buy or copy them.' : 'There are no reviews of ' + f.firm_name + ' from verified JuriMatch clients yet. Reviews come only from people who sent a case to the firm through JuriMatch; we do not write, buy or copy them.' },
+        { q: 'Does ' + f.firm_name + ' work on a no win, no fee basis?', a: quote ? 'On its own website ' + f.firm_name + ' says: "' + quote + '" Get the terms in writing before you sign.' : 'JuriMatch has not confirmed the fee terms of ' + f.firm_name + '. Ask the firm in writing whether it offers no win, no fee terms for your case.' },
+        ...(hostOf(f.website) ? [{ q: 'How do I contact ' + f.firm_name + '?', a: 'Through its website, ' + hostOf(f.website) + ', or describe your case on JuriMatch and we send it to firms that take that kind of case.' }] : []),
+      ],
       links: [...firmLinks(f, m), ...twins],
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
