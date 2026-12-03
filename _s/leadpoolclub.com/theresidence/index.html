@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Residence · Only 1 real estate agent per city · LeadPool Club</title>
+<meta name="description" content="The most focused real estate residence in the world. 320 cities, one member per city. A home for 70 years, 365 nights a year, 1,000+ qualified leads every year, monthly talks and the best networking in real estate. $69,500.">
+<link rel="canonical" href="https://leadpoolclub.com/theresidence/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leadpoolclub.com/theresidence/">
+<meta property="og:title" content="Only 1 per city. The Residence by LeadPool Club">
+<meta property="og:description" content="320 cities. 320 members. One home each. 1,000+ qualified leads a year. Is your city still free?">
+<meta property="og:image" content="https://leadpoolclub.com/theresidence/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="/theresidence/hero-m.webp" media="(max-width: 900px)">
+<link rel="preload" as="image" href="/theresidence/hero.webp" media="(min-width: 901px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0b0c;--paper:#f6f3ee;--gold:#d8b26a;--gold2:#f1d595;--muted:#8a8780;--line:rgba(255,255,255,.12);--green:#3ddc84}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--ink);color:#fff;-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+/* top bar */
+.bar{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:linear-gradient(#0b0b0cdd,#0b0b0c00)}
+.logo{font-weight:800;letter-spacing:.02em;text-decoration:none;font-size:15px}
+.logo span{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#111;font-weight:700;border:0;border-radius:999px;padding:14px 24px;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s;font-family:inherit}
+.btn:hover{background:var(--gold2);transform:translateY(-1px)}
+.btn.sm{padding:9px 16px;font-size:14px}
+.btn.ghost{background:transparent;color:#fff;border:1px solid var(--line)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0c55 0%,#0b0b0c22 35%,#0b0b0ccc 72%,#0b0b0c 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:64px;padding-top:120px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#0b0b0c88;backdrop-filter:blur(8px);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 #3ddc8488;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #3ddc8488}70%{box-shadow:0 0 0 10px #3ddc8400}100%{box-shadow:0 0 0 0 #3ddc8400}}
+h1{font-size:clamp(64px,13vw,168px);line-height:.88;letter-spacing:-.02em;margin:22px 0 14px}
+h1 em{color:var(--gold);font-style:italic}
+.lead{font-size:clamp(18px,2.2vw,24px);max-width:720px;color:#e9e6df}
+.lead b{color:#fff}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.cap{position:absolute;right:18px;bottom:14px;z-index:2;font-size:11px;color:#ffffffaa;letter-spacing:.04em}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:28px 18px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat .n{font-size:clamp(34px,4.4vw,52px);line-height:1}
+.stat .l{font-size:13px;color:var(--muted);margin-top:8px;font-weight:500}
+section{padding:96px 0}
+.kicker{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+h2{font-size:clamp(40px,6vw,76px);line-height:.98;letter-spacing:-.01em;margin-bottom:18px}
+h2 em{color:var(--gold);font-style:italic}
+.sub{font-size:19px;color:#cfcbc2;max-width:680px}
+/* one per city */
+.one{background:var(--paper);color:var(--ink)}
+.one .sub{color:#4a4740}
+.one h2 em{color:#a8792a}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:40px}
+.city{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border:1px solid #e6e0d5;border-radius:14px;padding:14px 14px;font-weight:600;font-size:15px;cursor:pointer;transition:all .15s;text-align:left;font-family:inherit;color:var(--ink)}
+.city:hover{border-color:#a8792a;transform:translateY(-2px);box-shadow:0 8px 20px #0000000f}
+.city small{font-size:11px;font-weight:700;color:#1a8f4c;background:#e7f7ee;border-radius:999px;padding:3px 8px;white-space:nowrap}
+.more{margin-top:18px;font-size:15px;color:#4a4740}
+/* benefits */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.card{border:1px solid var(--line);border-radius:22px;padding:28px;background:linear-gradient(180deg,#ffffff08,#ffffff02)}
+.card .ic{font-size:28px}
+.card h3{font-size:22px;margin:14px 0 8px;font-weight:700;letter-spacing:-.01em}
+.card p{color:#bdb9b0;font-size:16px}
+.card.big{grid-column:span 3;background:linear-gradient(135deg,#d8b26a22,#ffffff05);border-color:#d8b26a55}
+.card.big h3{font-size:30px}
+/* gallery */
+.gal{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;margin-top:40px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;font-weight:600;background:#0b0b0cb0;padding:5px 10px;border-radius:999px}
+/* math */
+.math{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.price{font-size:clamp(70px,10vw,130px);line-height:.9;color:var(--gold)}
+.rows{border-top:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+.row span:last-child{font-weight:700;text-align:right}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;counter-reset:s}
+.step{border-top:2px solid var(--gold);padding-top:16px}
+.step:before{counter-increment:s;content:"0" counter(s);color:var(--gold);font-weight:800;font-size:14px}
+.step h4{font-size:19px;margin:8px 0 6px}
+.step p{color:#bdb9b0;font-size:15px}
+/* form */
+.apply{background:radial-gradient(1200px 500px at 50% 0,#d8b26a22,transparent),#0b0b0c}
+.formbox{max-width:640px;margin:40px auto 0;background:#141416;border:1px solid #d8b26a44;border-radius:26px;padding:30px}
+.f{display:grid;gap:12px}
+.f .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:13px;color:#bdb9b0;font-weight:600;display:block;margin-bottom:6px}
+input,textarea{width:100%;background:#0b0b0c;border:1px solid #2c2c30;border-radius:12px;color:#fff;font:inherit;font-size:16px;padding:14px}
+input:focus,textarea:focus{outline:none;border-color:var(--gold)}
+textarea{min-height:96px;resize:vertical}
+.f .btn{justify-content:center;width:100%;font-size:17px;padding:17px}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+.ok{display:none;text-align:center;padding:30px 10px}
+.ok .serif{font-size:44px;color:var(--gold)}
+.hp{position:absolute;left:-9999px}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:24px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:#bdb9b0;margin-top:10px;font-size:16px;max-width:820px}
+footer{padding:40px 0 110px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;justify-content:space-between;align-items:center;gap:10px;background:#141416ee;backdrop-filter:blur(10px);border:1px solid #d8b26a55;border-radius:18px;padding:10px 10px 10px 16px}
+.sticky b{font-size:14px}
+.sticky .s2{font-size:12px;color:var(--muted)}
+@media (max-width:900px){
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .stat{border-bottom:1px solid var(--line)}
+ .stat:nth-child(2n){border-right:0}
+ .stat:last-child{grid-column:span 2}
+ .grid{grid-template-columns:1fr}
+ .card.big{grid-column:auto}
+ .gal{grid-template-columns:1fr 1fr}
+ .gal figure:first-child{grid-column:span 2;aspect-ratio:16/10}
+ .math{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .f .two{grid-template-columns:1fr}
+ section{padding:72px 0}
+ .sticky.show{display:flex}
+ .city{font-size:14px;padding:12px 10px}
+ .city small{font-size:10px;padding:2px 6px}
+ .bar .btn{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="/">LeadPool <span>Club</span> · The Residence</a>
+  <a class="btn sm" href="#apply">Claim your city</a>
+</header>
+
+<section class="hero" style="padding:0">
+  <picture>
+    <source media="(max-width: 900px)" srcset="/theresidence/hero-m.webp">
+    <img src="/theresidence/hero.webp" alt="Foundations and columns already built at The Residence, facing the sea" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <span class="chip"><span class="dot"></span>Foundations done · 320 cities open</span>
+    <h1 class="serif">Only <em>1</em><br>per city.</h1>
+    <p class="lead">The most focused <b>real estate residence</b> in the world. <b>320 cities. 320 members.</b> One home each, 1,000+ qualified leads a year, and the best networking in real estate.</p>
+    <div class="ctas">
+      <a class="btn" href="#apply">Is my city still free? →</a>
+      <a class="btn ghost" href="#cities">See the cities</a>
+    </div>
+  </div>
+  <div class="cap">Real photo · foundations at The Residence, Sumba, Indonesia</div>
+</section>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><div class="n serif">1</div><div class="l">member per city. Ever.</div></div>
+    <div class="stat"><div class="n serif">320</div><div class="l">cities worldwide</div></div>
+    <div class="stat"><div class="n serif">1,000+</div><div class="l">qualified leads a year, minimum</div></div>
+    <div class="stat"><div class="n serif">70</div><div class="l">years of access to your home</div></div>
+    <div class="stat"><div class="n serif">365</div><div class="l">nights a year, whenever you want</div></div>
+  </div>
+</div>
+
+<section class="one" id="cities">
+  <div class="wrap">
+    <div class="kicker">The rule</div>
+    <h2 class="serif">One agent in Miami.<br>One in Dubai. <em>One in yours.</em></h2>
+    <p class="sub">When a city is taken, it is gone. Nobody else from your city can join, so every lead we find there and every referral from the other 319 members is yours.</p>
+    <div class="board" id="board"></div>
+    <p class="more">+ 272 more cities. Don't see yours? Apply with it and we'll tell you in 48 hours.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">What your membership gives you</div>
+    <h2 class="serif">A home. A lead machine.<br>A room full of <em>the best.</em></h2>
+    <div class="grid">
+      <div class="card big"><div class="ic">🎯</div><h3>1,000+ qualified leads every year. Minimum.</h3><p>People who want to buy or rent in your city. Our AI finds them, qualifies them and filters them before they reach you. We already generate hundreds of leads a day across dozens of cities with RealHunt and our own AI agents.</p></div>
+      <div class="card"><div class="ic">🏡</div><h3>Your home for 70 years</h3><p>Live in it, use it 365 nights a year, bring your family. Come whenever you want.</p></div>
+      <div class="card"><div class="ic">💸</div><h3>It works while you're away</h3><p>When you're not there, we rent it. 70% of what it earns goes straight into marketing that brings <b>you</b> more leads.</p></div>
+      <div class="card"><div class="ic">🎤</div><h3>Talks, offline and online</h3><p>Every month we bring top experts in real estate, sales and AI. Live at the residence, streamed and recorded for members everywhere.</p></div>
+      <div class="card"><div class="ic">🤝</div><h3>The best networking in real estate</h3><p>319 agents, each the only one in their city. A client moving from Miami to Madrid? You know exactly who to send them to, and they send theirs to you.</p></div>
+      <div class="card"><div class="ic">🤖</div><h3>Your AI agents, built for you</h3><p>We set up the AI agents that answer, qualify and follow up every lead, so none goes cold.</p></div>
+      <div class="card"><div class="ic">📊</div><h3>Total transparency</h3><p>Your own CRM: every lead, every night your home was rented, what it earned and what went into your marketing.</p></div>
+      <div class="card big"><div class="ic">🔁</div><h3>Sell your membership whenever you want</h3><p>Fixed resale price: <b>$69,500</b>, the same you paid. We keep a waitlist for every city, so the day you want out, someone from your city is already waiting to take your place.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Real photos · not renders</div>
+    <h2 class="serif">Already built. <em>Already open.</em></h2>
+    <p class="sub">The residence sits on a 2+ km beach in Sumba, Indonesia. Foundations are done for the next homes, and what's built is already welcoming guests.</p>
+    <div class="gal">
+      <figure><img src="/theresidence/hero-m.webp" alt="Foundations for the next homes, facing the sea"><figcaption>Foundations, done</figcaption></figure>
+      <figure><img src="/theresidence/built-1.webp" alt="Villa with private pool already built"><figcaption>Already built</figcaption></figure>
+      <figure><img src="/theresidence/built-2.webp" alt="Sea view terrace"><figcaption>Sea view terrace</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap math">
+    <div>
+      <div class="kicker">The numbers</div>
+      <div class="price serif">$69,500</div>
+      <p class="sub" style="margin-top:14px">One payment. 70 years. That's about <b style="color:#fff">$83 a month</b> for a home, 1,000+ leads a year, every talk and every event.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Membership</span><span>$69,500 · once</span></div>
+      <div class="row"><span>Access to your home</span><span>70 years</span></div>
+      <div class="row"><span>Nights per year</span><span>365, whenever you want</span></div>
+      <div class="row"><span>Qualified leads</span><span>1,000+ a year, minimum</span></div>
+      <div class="row"><span>Rental income when you're away</span><span>70% → your marketing</span></div>
+      <div class="row"><span>Maintenance</span><span>$95/month, paid from rental</span></div>
+      <div class="row"><span>Resale</span><span>Anytime · $69,500 fixed</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <h2 class="serif">Four steps. <em>Then it's yours.</em></h2>
+    <div class="steps">
+      <div class="step"><h4>Apply with your city</h4><p>Two minutes. Name, contact, your city and why you.</p></div>
+      <div class="step"><h4>15-minute call</h4><p>If your city is free, we call you within 48 hours.</p></div>
+      <div class="step"><h4>Your city is locked</h4><p>Sign the membership. Nobody else from your city can join.</p></div>
+      <div class="step"><h4>Leads start flowing</h4><p>Your AI agents and CRM go live, and your home is waiting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="apply" id="apply">
+  <div class="wrap">
+    <div style="text-align:center">
+      <div class="kicker">Only 1 per city</div>
+      <h2 class="serif">Claim <em>your city</em><br>before someone else does.</h2>
+      <p class="sub" style="margin:0 auto">First come, first served. If your city is already taken, you go first on its waitlist.</p>
+    </div>
+    <div class="formbox">
+      <form class="f" id="f" novalidate>
+        <div class="two">
+          <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="city">Your city</label><input id="city" name="city" placeholder="e.g. Miami" required></div>
+        </div>
+        <div class="two">
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 305 ..." required></div>
+        </div>
+        <div><label for="why">Why you? (one line is enough)</label><textarea id="why" name="why" placeholder="e.g. Top 1% agent in Miami, 12 years, 40 deals a year"></textarea></div>
+        <input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" type="submit" id="sb">Claim my city →</button>
+        <p class="note">No payment now. We call you within 48 hours if your city is free.</p>
+        <p class="note" id="err" style="color:#ff8a7a;display:none"></p>
+      </form>
+      <div class="ok" id="ok">
+        <div class="serif">You're in line.</div>
+        <p class="sub" style="margin:10px auto 0">We've received your application for <b id="okcity" style="color:#fff"></b>. If your city is free, we'll call you within 48 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="kicker">Questions</div>
+    <details><summary>Do I own the house?</summary><p>No. The homes sit on land we hold under a long-term leasehold in Indonesia. Your membership gives you the right to use your home for 70 years, 365 nights a year, under the membership agreement. That's why you can resell it at any time without notaries or property taxes.</p></details>
+    <details><summary>Where does the guarantee of 1,000+ leads come from?</summary><p>From our own lead engine. With RealHunt and our AI agents we already generate hundreds of leads a day in many cities. The AI finds people who want to buy or rent in your city, qualifies them and filters them. You get a minimum of 1,000 qualified leads a year, and you see every one of them in your CRM.</p></details>
+    <details><summary>What happens when I'm not using my home?</summary><p>We rent it. 70% of what it earns goes into marketing that brings you more leads, and the $95/month maintenance is paid from that rental. You see every night and every dollar in your CRM.</p></details>
+    <details><summary>How do I sell my membership?</summary><p>Tell us. We keep a waitlist for every city and offer your place to the next person in line. The resale price is fixed at $69,500.</p></details>
+    <details><summary>My city is already taken. What now?</summary><p>Apply anyway. You go on that city's waitlist, and the day the member sells, you're first.</p></details>
+    <details><summary>Who can apply?</summary><p>Real estate agents, brokers and team leaders who want to be the only one in their city. We review every application and choose one per city.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">LeadPool Club · The Residence. Operated by Equinox Investment Group LLC, 30 N Gould St Ste N, Sheridan, WY 82801, USA. Lead volumes are a minimum yearly commitment under the membership agreement. · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></div>
+</footer>
+
+<div class="sticky" id="sticky"><div><b>Only 1 per city</b><div class="s2">320 cities · $69,500</div></div><a class="btn sm" href="#apply">Claim my city</a></div>
+
+<script>
+(function(){
+  var CITIES=["Miami","Dubai","London","New York","Los Angeles","Boca Raton","Miami Beach","Naples, FL","Scottsdale","West Palm Beach","Austin","Dallas","Houston","Atlanta","Barcelona","Madrid","Marbella","Ibiza","Mexico City","Los Cabos","Fort Lauderdale","Orlando","Tampa","Las Vegas","Nashville","Charlotte","Phoenix","Gold Coast","Palma de Mallorca","Abu Dhabi","Ras Al Khaimah","Beverly Hills","Newport Beach","San Diego","San Francisco","Chicago","Boston","Seattle","Honolulu","The Hamptons","Coral Gables","Dublin","Puerto Banús","Sarasota","Destin","Fort Worth","Lisbon","Toronto"];
+  var b=document.getElementById('board');
+  CITIES.forEach(function(c){var e=document.createElement('button');e.type='button';e.className='city';e.innerHTML='<span></span><small>Available</small>';e.firstChild.textContent=c;e.onclick=function(){document.getElementById('city').value=c;document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(function(){document.getElementById('name').focus({preventScroll:true})},600);try{gtag('event','city_click',{city:c})}catch(x){}};b.appendChild(e)});
+  var st=document.getElementById('sticky'),ap=document.getElementById('apply');
+  window.addEventListener('scroll',function(){var r=ap.getBoundingClientRect();st.classList.toggle('show',window.scrollY>600&&(r.top>window.innerHeight||r.bottom<0))},{passive:true});
+  var f=document.getElementById('f'),err=document.getElementById('err'),sb=document.getElementById('sb');
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();err.style.display='none';
+    var v=function(id){return document.getElementById(id).value.trim()};
+    if(v('website'))return;
+    var n=v('name'),c=v('city'),m=v('email'),p=v('phone'),w=v('why');
+    if(!n||!c||!/^\S+@\S+\.\S+$/.test(m)||p.replace(/\D/g,'').length<6){err.textContent='Please fill in your name, city, a valid email and your phone.';err.style.display='block';return}
+    sb.disabled=true;sb.textContent='Sending…';
+    var msg='[THE RESIDENCE] City: '+c+' | Name: '+n+' | Phone: '+p+' | Email: '+m+' | Why: '+(w||'-')+' | Ref: '+(document.referrer||'-')+' | '+location.search;
+    fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/lp_feedback',{method:'POST',headers:{'apikey':'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({kind:'contact',message:msg.slice(0,4000),email:m,page:'/theresidence/',user_agent:navigator.userAgent.slice(0,300)})})
+    .then(function(r){if(!r.ok)throw 0;f.style.display='none';document.getElementById('okcity').textContent=c;document.getElementById('ok').style.display='block';try{gtag('event','generate_lead',{form:'theresidence',city:c})}catch(x){}try{fbq('track','Lead')}catch(x){}})
+    .catch(function(){sb.disabled=false;sb.textContent='Claim my city →';err.textContent='Something went wrong. Please try again, or email partners@leadpoolclub.com';err.style.display='block'});
+  });
+})();
+</script>
+</body>
+</html>
