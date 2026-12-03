@@ -1,6 +1,6 @@
 # Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026)
 
-50 de las 585 casas de RealHunt con indicador de inundación (el 9 %) están marcadas como riesgo medio o alto, y 13 como alto. La proporción es mayor en Dominican Republic (100 % de 5), Estados Unidos (31 % de 61) y Grecia (22 % de 23). Ninguna casa está marcada como riesgo medio o alto en Francia, Polonia, Alemania, los Países Bajos, Canadá, Portugal, Suiza, Bulgaria y el Reino Unido.
+50 de las 585 casas de RealHunt con indicador de inundación (el 9 %) están marcadas como riesgo medio o alto, y 13 como alto. La proporción es mayor en la República Dominicana (100 % de 5), Estados Unidos (31 % de 61) y Grecia (22 % de 23). Ninguna casa está marcada como riesgo medio o alto en Francia, Polonia, Alemania, los Países Bajos, Canadá, Portugal, Suiza, Bulgaria y el Reino Unido.
 
 El indicador es una primera comprobación propia de RealHunt, a 3 de diciembre de 2026: la zona oficial de inundación donde puede consultarse (54 casas, Estados Unidos) y, en el resto, una lectura aproximada de la altitud y de la distancia al mar y a un río grande. No es un mapa oficial de inundaciones.
 
@@ -10,7 +10,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 | País | Casas con indicador | Bajo | Medio | Alto | Medio o alto | Con zona oficial |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dominican Republic | 5 | 0 | 5 | 0 | 100% | 0 |
+| República Dominicana | 5 | 0 | 5 | 0 | 100% | 0 |
 | Estados Unidos | 61 | 42 | 6 | 13 | 31% | 54 |
 | Grecia | 23 | 18 | 5 | 0 | 22% | 0 |
 | España | 122 | 112 | 10 | 0 | 8% | 0 |

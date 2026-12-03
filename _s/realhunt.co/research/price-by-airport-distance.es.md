@@ -21,7 +21,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Estados Unidos | 15 km | 89% | 114 |
 | México | 20 km | 100% | 12 |
 | Rumanía | 23 km | 86% | 7 |
-| Dominican Republic | 25 km | 100% | 5 |
+| República Dominicana | 25 km | 100% | 5 |
 | Eslovenia | 26 km | 100% | 5 |
 | Grecia | 33 km | 91% | 68 |
 | Chipre | 36 km | 100% | 5 |

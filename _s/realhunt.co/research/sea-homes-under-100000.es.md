@@ -21,7 +21,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | México | 4 | 83.298 € | 97.100 € | 65 m² | Sinaloa (4) |
 | Estados Unidos | 2 | 88.800 € | 95.089 € | s. d. | South Carolina (1), Texas (1) |
 | Guatemala | 1 | 84.781 € | 84.781 € | s. d. | Escuintla (1) |
-| South Africa | 1 | 85.423 € | 85.423 € | s. d. | Western Cape (1) |
+| Sudáfrica | 1 | 85.423 € | 85.423 € | s. d. | Western Cape (1) |
 | Uruguay | 1 | 93.425 € | 93.425 € | s. d. | Canelones (1) |
 
 ## Método y límites

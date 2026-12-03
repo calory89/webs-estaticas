@@ -36,7 +36,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Reino Unido (muestra pequeña) | 8 | 126.500 € | 1.806 € | 8 | 90 m² | 95.449 € | 198.400 € | 6 | 83 |
 | Estados Unidos | 114 | 255.400 € | 2.066 € | 114 | 137 m² | 65.428 € | 1.007.610 € | 21 | 85 |
 | Irlanda (muestra pequeña) | 4 | 230.000 € | 2.255 € | 4 | 102 m² | 170.000 € | 230.000 € | 4 | 80 |
-| Dominican Republic (muestra pequeña) | 5 | 201.200 € | 2.282 € | 4 | 103 m² | 150.000 € | 223.600 € | 3 | 88 |
+| República Dominicana (muestra pequeña) | 5 | 201.200 € | 2.282 € | 4 | 103 m² | 150.000 € | 223.600 € | 3 | 88 |
 | Suiza | 10 | 70.100 € | 2.337 € | 10 | 40 m² | 32.300 € | 88.400 € | 4 | 82 |
 | Chipre (muestra pequeña) | 5 | 187.000 € | 2.527 € | 5 | 84 m² | 130.000 € | 470.000 € | 4 | 84 |
 | Países Bajos | 18 | 325.000 € | 4.286 € | 18 | 74 m² | 299.000 € | 339.500 € | 1 | 88 |
