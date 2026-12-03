@@ -1047,7 +1047,7 @@ Rank | Home | Place | Price | Size | €/m² | Score
 7 | [In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k) | Freineda, Guarda | €112,500 | 418 m² | €269 | 93
 8 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718) | Líjar, Almería | €69,000 | 237 m² | €291 | 95
 9 | [Renovated 4-bedroom house with cellar in Vestervig, North Jutland](https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k) | Vestervig, North Jutland | €77,000 | 262 m² | €294 | 94
-10 | [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgeva County | €54,000 | 183 m² | €295 | 93
+10 | [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgevamaa | €54,000 | 183 m² | €295 | 93
 11 | [5-bedroom house with terrace in Cehegín](https://realhunt.co/deal/es-cehegin-59k-77832) | Cehegín, Murcia, Spain | €59,900 | 200 m² | €300 | 88
 12 | [Two-bedroom apartment with terrace in a historic Tuscan village](https://realhunt.co/deal/DdSm-JkiJem) | Montieri, Grosseto, Tuscany, Italy | €16,000 | 51 m² | €314 | 82
 13 | [Stone house with a swimming pool in a Tuscan village](https://realhunt.co/deal/Dc6Y4UKDLyc) | Tuscany, Italy | €24,000 | 76 m² | €316 | 85

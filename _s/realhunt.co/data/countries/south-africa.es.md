@@ -43,7 +43,7 @@ Una casa bien mantenida en Tsakane Ext 5, a un corto paseo del centro comercial,
 
 https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr
 
-### Casa de 3 dormitorios con ventana de bahía, garaje y amplio patio en Noycedale, Nigel
+### Casa de 3 dormitorios con mirador, garaje y amplio patio en Noycedale, Nigel
 
 43.906 € · Noycedale, Nigel, Gauteng · 150 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-03
 

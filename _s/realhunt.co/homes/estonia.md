@@ -35,17 +35,17 @@ Data of 3 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Estonia)
 
-- [Score 93New€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgeva County183 m² · €295/m² · Added todayA 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake.](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
+- [Score 93New€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · Added todayA 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake.](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
 - [Score 92New€98,000Stone farmhouse with fireplace, sauna house and 7,235 m² of land on SaaremaaTammese, Saaremaa213 m² · 2 bed · €460/m² · Added todayA 1995 stone house on a historic farmstead (first records from 1699) on the quiet Tagamõisa peninsula of Saaremaa island.](https://realhunt.co/deal/ee-tammese-house-98k-ryco)
-- [Score 91New€79,000Two-storey family house with garden and well, 550 m from the centre of Suure-JaaniSuure-Jaani, Viljandi County197 m² · €401/m² · Added todayA two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools…](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75)
+- [Score 91New€79,000Two-storey family house with garden and well, 550 m from the centre of Suure-JaaniSuure-Jaani, Viljandimaa197 m² · €401/m² · Added todayA two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools…](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75)
 
 ### Compare the 3 homes, cheapest first
 
 Median price per m² of this list: €401/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgeva County | €54,000 | 183 m² | €295/m² | · | 93 | 3 Dec 2026
-[Two-storey family house with garden and well, 550 m from the centre of Suure-Jaani](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75) | Suure-Jaani, Viljandi County | €79,000 | 197 m² | €401/m² | · | 91 | 3 Dec 2026
+[3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgevamaa | €54,000 | 183 m² | €295/m² | · | 93 | 3 Dec 2026
+[Two-storey family house with garden and well, 550 m from the centre of Suure-Jaani](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75) | Suure-Jaani, Viljandimaa | €79,000 | 197 m² | €401/m² | · | 91 | 3 Dec 2026
 [Stone farmhouse with fireplace, sauna house and 7,235 m² of land on Saaremaa](https://realhunt.co/deal/ee-tammese-house-98k-ryco) | Tammese, Saaremaa | €98,000 | 213 m² | €460/m² | 2 | 92 | 3 Dec 2026
 
 ### The 3 homes in numbers
@@ -54,7 +54,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Bedrooms: 1 with 2 bedrooms; 2 listings do not say.
 - Type: 3 houses.
 - Setting: 3 in villages.
-- Where: Jõgeva County (1), Saaremaa (1), Viljandi County (1).
+- Where: Jõgevamaa (1), Saaremaa (1), Viljandimaa (1).
 - Extras named in the listings: 2 with a garden, 1 with a terrace, 3 with a garage, 1 with a fireplace, 2 with a sauna.
 - Scores: 91 to 93 out of 98. The best rated: [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds).
 - Newest, added 3 December 2026: [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds). 3 of these homes were added in the last 30 days.
@@ -62,8 +62,8 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 ### Median price by region in Estonia
 
 Region | Homes | Median price
-Jõgeva County | 1 | €54,000
-Viljandi County | 1 | €79,000
+Jõgevamaa | 1 | €54,000
+Viljandimaa | 1 | €79,000
 Saaremaa | 1 | €98,000
 
 ### What to watch out for

@@ -21,7 +21,7 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 
 ### Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa
 
-54.000 € · Põltsamaa, Jõgeva County · 183 m² · nota RealHunt 93 · añadida el 2026-12-03
+54.000 € · Põltsamaa, Jõgevamaa · 183 m² · nota RealHunt 93 · añadida el 2026-12-03
 
 Una casa de piedra de 1970 en una calle tranquila de viviendas unifamiliares en Põltsamaa, cerca del lago. La planta principal de 110 m² tiene un porche, vestíbulo, 3 habitaciones, cocina, WC, cuarto de ducha y despensa, con un garaje adosado y marquesina; el ático tiene dos habitaciones de verano y hay un sótano de 73 m². Calefacción por estufa y cocina de leña, pozo propio. El jardín tiene grosellas, grosellas espinosas, peonías e invernadero. Mayoritariamente original, así que listo para hacer tuyo. Pidiendo €54.000, aproximadamente €295/m².
 
@@ -37,7 +37,7 @@ https://realhunt.co/es/deal/ee-tammese-house-98k-ryco
 
 ### Casa familiar de dos plantas con jardín y pozo, 550 m del centro de Suure-Jaani
 
-79.000 € · Suure-Jaani, Viljandi County · 197 m² · nota RealHunt 91 · añadida el 2026-12-03
+79.000 € · Suure-Jaani, Viljandimaa · 197 m² · nota RealHunt 91 · añadida el 2026-12-03
 
 Una casa familiar de dos plantas 550 m del centro de Suure-Jaani, una pequeña ciudad con una playa pública en el lago, un centro de spa con piscinas y saunas, escuelas y tiendas; Viljandi está a 24 km. Aproximadamente 197 m² en tres niveles: 2 habitaciones, cocina, WC, cuarto de ducha y garaje en la planta baja, 3 habitaciones arriba y sótano. Agua y alcantarillado de red, tejado reemplazado hace aproximadamente 6 años, y un jardín vallado de 1.020 m² con pozo propio. Pidiendo €79.000, aproximadamente €401/m².
 

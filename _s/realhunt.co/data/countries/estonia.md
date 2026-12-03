@@ -21,7 +21,7 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 
 ### 3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa
 
-€54,000 · Põltsamaa, Jõgeva County · 183 m² · RealHunt score 93 · added 2026-12-03
+€54,000 · Põltsamaa, Jõgevamaa · 183 m² · RealHunt score 93 · added 2026-12-03
 
 A 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake. The 110 m² main floor has a porch, hall, 3 rooms, kitchen, WC, shower room and pantry, with an attached garage and carport; the attic has two summer rooms and there is a 73 m² cellar. Stove heating and a wood range, own well. The garden has currants, gooseberries, peonies and a greenhouse. Mostly original, so ready to make your own. Asking €54,000, about €295/m².
 
@@ -37,7 +37,7 @@ https://realhunt.co/deal/ee-tammese-house-98k-ryco
 
 ### Two-storey family house with garden and well, 550 m from the centre of Suure-Jaani
 
-€79,000 · Suure-Jaani, Viljandi County · 197 m² · RealHunt score 91 · added 2026-12-03
+€79,000 · Suure-Jaani, Viljandimaa · 197 m² · RealHunt score 91 · added 2026-12-03
 
 A two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools and shops; Viljandi is 24 km away. About 197 m² over three levels: 2 rooms, kitchen, WC, shower room and garage on the ground floor, 3 rooms upstairs and a cellar. Mains water and sewerage, a roof replaced about 6 years ago, and a fenced 1,020 m² garden with its own well. Asking €79,000, about €401/m².
 

@@ -11,11 +11,11 @@ Lista cambiada por última vez el 3 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva59.580 €Villa de estilo árabe con patio abovedado, terraza y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · Añadida hoy](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
+- [Mejor notaNueva59.580 €Villa de estilo árabe con patio de arcos, azotea y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · Añadida hoy](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
 - [La más barataNueva71.496 €Casa aislada de 4 dormitorios con jardín y terraza, lista para entrar a vivir, en El HaouariaCité Sprols, Cap Bon220 m² · 4 dorm. · 325 €/m² · Añadida hoy](https://realhunt.co/es/deal/tn-cite-sprols-house-71k-gp2p)
 - [Más metros por el dineroNueva85.838 €Casa de estilo árabe renovada con dos dormitorios principales y patio interiorEl Haouaria, Nabeul200 m² · 3 dorm. · 429 €/m² · Añadida hoy](https://realhunt.co/es/deal/tn-el-haouaria-house-86k-4ptu)
 
-RealHunt tiene hoy 7 casas en venta en Túnez, con precios de 59.580 € a 205.486 €. La más barata cuesta 59.580 €: [Villa de estilo árabe con patio abovedado, terraza y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3), en El Haouaria (308 m², 2 dormitorios). El precio mediano es de 85.838 € (483 €/m²), frente a 115.000 € (1.037 €/m²) de las 1403 viviendas de RealHunt en 34 países.
+RealHunt tiene hoy 7 casas en venta en Túnez, con precios de 59.580 € a 205.486 €. La más barata cuesta 59.580 €: [Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3), en El Haouaria (308 m², 2 dormitorios). El precio mediano es de 85.838 € (483 €/m²), frente a 115.000 € (1.037 €/m²) de las 1403 viviendas de RealHunt en 34 países.
 
 Viviendas
 7
@@ -43,7 +43,7 @@ Datos del 3 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/tunisia/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Tunisia)
 
-- [Nota 93Nueva59.580 €Villa de estilo árabe con patio abovedado, terraza y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · Añadida hoyUna villa vacía de estilo árabe de 308 m² en El Haouaria con vistas al mar, la isla de Zembra y la montaña.](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
+- [Nota 93Nueva59.580 €Villa de estilo árabe con patio de arcos, azotea y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · Añadida hoyUna villa vacía de estilo árabe de 308 m² en El Haouaria con vistas al mar, la isla de Zembra y la montaña.](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
 - [Nota 93Nueva71.496 €Casa aislada de 4 dormitorios con jardín y terraza, lista para entrar a vivir, en El HaouariaCité Sprols, Cap Bon220 m² · 4 dorm. · 325 €/m² · Añadida hoyUna casa aislada de 220 m² en una parcela de 267 m² en el área Cité Sprols de El Haouaria.](https://realhunt.co/es/deal/tn-cite-sprols-house-71k-gp2p)
 - [Nota 93Nueva205.486 €Villa de 3 dormitorios lista para entrar a vivir con piscina y jardínMidoun, Djerba425 m² · 3 dorm. · 483 €/m² · 5 días en RealHuntEsta villa lista para entrar a vivir está amueblada y preparada para habitarla de inmediato.](https://realhunt.co/es/deal/tn-midoun-furnished-villa-pool-garden-beach-205k)
 - [Nota 92Nueva102.734 €Villa nueva de una planta con 3 dormitorios, jardín y garajeDjerba170 m² · 3 dorm. · 604 €/m² · Añadida hoyVilla Portland, una casa de nueva construcción de una planta de aproximadamente 170 m² en una parcela de 405 m² en una zona residencial de Djerba.](https://realhunt.co/es/deal/tn-djerba-villa-103k-hz2p)
@@ -56,7 +56,7 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 Precio mediano por m² de esta lista: 483 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
-[Villa de estilo árabe con patio abovedado, terraza y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3) | El Haouaria, Nabeul | 59.580 € | 308 m² | 193 €/m² | 2 | 93 | 3 dic 2026
+[Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3) | El Haouaria, Nabeul | 59.580 € | 308 m² | 193 €/m² | 2 | 93 | 3 dic 2026
 [Casa aislada de 4 dormitorios con jardín y terraza, lista para entrar a vivir, en El Haouaria](https://realhunt.co/es/deal/tn-cite-sprols-house-71k-gp2p) | Cité Sprols, Cap Bon | 71.496 € | 220 m² | 325 €/m² | 4 | 93 | 3 dic 2026
 [Luminosa casa de una sola planta con 3 dormitorios y jardín a un paseo de la playa en Djerba](https://realhunt.co/es/deal/tn-midoun-house-86k-yynm) | Midoun, Djerba | 85.830 € | 125 m² | 687 €/m² | 3 | 90 | 3 dic 2026
 [Casa de estilo árabe renovada con dos dormitorios principales y patio interior en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-house-86k-4ptu) | El Haouaria, Nabeul | 85.838 € | 200 m² | 429 €/m² | 3 | 91 | 3 dic 2026
@@ -73,8 +73,8 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Dónde: Djerba (3), Nabeul (3), Cap Bon (1).
 - Precio mediano más bajo: Nabeul, 85.838 € entre 3 viviendas. El más alto: Djerba, 102.734 € entre 3.
 - Extras que mencionan los anuncios: 7 con jardín, 4 con terraza, 4 con garaje, 3 con piscina.
-- Notas: de 89 a 93 sobre 98. La de mejor nota: [Villa de estilo árabe con patio abovedado, terraza y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3).
-- La más reciente, añadida el 3 de diciembre de 2026: [Villa de estilo árabe con patio abovedado, terraza y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3). 7 de estas viviendas se añadieron en los últimos 30 días.
+- Notas: de 89 a 93 sobre 98. La de mejor nota: [Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3).
+- La más reciente, añadida el 3 de diciembre de 2026: [Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3). 7 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Túnez
 
@@ -95,7 +95,7 @@ Los precios de venta van de 59.580 € a 205.486 € entre 7 viviendas. La med
 
 #### ¿Cuál es la casa más barata en venta en Túnez?
 
-Villa de estilo árabe con patio abovedado, terraza y vistas al mar en El Haouaria, en El Haouaria, anunciada por 59.580 €, con 308 m² y 2 dormitorios. Su nota en RealHunt es 93.
+Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria, en El Haouaria, anunciada por 59.580 €, con 308 m² y 2 dormitorios. Su nota en RealHunt es 93.
 
 #### ¿Cuál es la región más barata en Túnez?
 

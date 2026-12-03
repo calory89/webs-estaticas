@@ -19,7 +19,7 @@ También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https:
 
 ## Las 7 casas, de mejor a peor nota
 
-### Villa de estilo árabe con patio abovedado, terraza y vistas al mar en El Haouaria
+### Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria
 
 59.580 € · El Haouaria, Cap Bon, Nabeul · 308 m² · 2 dormitorios · nota RealHunt 93 · añadida el 2026-12-03
 

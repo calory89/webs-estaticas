@@ -6,19 +6,19 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "ccyBand": 19,
+    "gfeature": 34,
+    "ccyBand": 20,
     "gband": 5,
-    "gfeature": 22,
-    "band": 62,
+    "band": 60,
     "feature": 207,
     "setting": 23,
     "area": 16,
     "beds": 40,
-    "ptype": 14,
-    "regionBand": 73,
+    "ptype": 13,
+    "regionBand": 69,
     "near": 15,
     "combo": 48,
-    "region": 57,
+    "region": 51,
     "town": 9
    },
    "by_country": {
@@ -26,12 +26,12 @@
     "denmark": 53,
     "spain": 88,
     "united-states": 42,
-    "italy": 86,
+    "italy": 79,
     "greece": 42,
     "sweden": 26,
-    "poland": 18,
-    "japan": 34,
-    "portugal": 22,
+    "poland": 16,
+    "japan": 32,
+    "portugal": 21,
     "canada": 21,
     "germany": 10,
     "netherlands": 6,
@@ -44,7 +44,7 @@
     "united-kingdom": 3,
     "uruguay": 3,
     "dominican-republic": 2,
-    "panama": 2,
+    "panama": 1,
     "slovenia": 1,
     "brazil": 1,
     "ireland": 1,
@@ -52,7 +52,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 47
+    "all countries": 60
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -120,11 +120,11 @@
     },
     {
      "path": "/homes/estonia",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/estonia/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/tunisia",
@@ -187,10 +187,6 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-a-lake",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/with-garden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -199,60 +195,64 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-sauna",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/cheap-houses/with-pool-under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/italy/abruzzo",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/lake-como",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/lazio/under-50000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/sicily/under-50000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/tuscany/under-80000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/under-20000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/japan/kansai/under-50000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/japan/wakayama",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/panama/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/poland/houses",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/poland/podlaskie",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/portugal/guarda",
+     "why": "over the page budget of the language (640)"
     },
     {
      "path": "/homes/romania/under-100000",
@@ -305,14 +305,14 @@
    "pages": 341,
    "by_kind": {
     "country": 30,
-    "ccyBand": 19,
+    "ccyBand": 20,
     "gband": 5,
     "band": 60,
     "setting": 23,
     "area": 16,
     "beds": 40,
     "ptype": 13,
-    "regionBand": 71,
+    "regionBand": 70,
     "region": 54,
     "town": 9
    },
@@ -321,7 +321,7 @@
     "denmark": 34,
     "spain": 54,
     "united-states": 24,
-    "italy": 48,
+    "italy": 47,
     "greece": 17,
     "sweden": 13,
     "poland": 3,
@@ -347,7 +347,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 8
+    "all countries": 9
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -387,11 +387,11 @@
     },
     {
      "path": "/homes/estonia",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/estonia/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/tunisia",
@@ -434,8 +434,8 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/cheap-houses/under-50000-pounds",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/italy/sicily/under-50000",
+     "why": "over the page budget of the language (340)"
     },
     {
      "path": "/homes/italy/tuscany/under-80000",
@@ -600,19 +600,19 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "ccyBand": 19,
+    "gfeature": 34,
+    "ccyBand": 20,
     "gband": 5,
-    "gfeature": 22,
-    "band": 62,
+    "band": 60,
     "feature": 207,
     "setting": 23,
     "area": 16,
     "beds": 40,
-    "ptype": 14,
-    "regionBand": 73,
+    "ptype": 13,
+    "regionBand": 69,
     "near": 15,
     "combo": 48,
-    "region": 57,
+    "region": 51,
     "town": 9
    },
    "by_country": {
@@ -620,12 +620,12 @@
     "denmark": 53,
     "spain": 88,
     "united-states": 42,
-    "italy": 86,
+    "italy": 79,
     "greece": 42,
     "sweden": 26,
-    "poland": 18,
-    "japan": 34,
-    "portugal": 22,
+    "poland": 16,
+    "japan": 32,
+    "portugal": 21,
     "canada": 21,
     "germany": 10,
     "netherlands": 6,
@@ -638,7 +638,7 @@
     "united-kingdom": 3,
     "uruguay": 3,
     "dominican-republic": 2,
-    "panama": 2,
+    "panama": 1,
     "slovenia": 1,
     "brazil": 1,
     "ireland": 1,
@@ -646,7 +646,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 47
+    "all countries": 60
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -714,11 +714,11 @@
     },
     {
      "path": "/homes/estonia",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/estonia/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/tunisia",
@@ -781,10 +781,6 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-a-lake",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/with-garden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -793,60 +789,64 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-sauna",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/cheap-houses/with-pool-under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/italy/abruzzo",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/lake-como",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/lazio/under-50000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/sicily/under-50000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/tuscany/under-80000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/italy/under-20000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/japan/kansai/under-50000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/japan/wakayama",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/panama/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/poland/houses",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/poland/podlaskie",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/portugal/guarda",
+     "why": "over the page budget of the language (640)"
     },
     {
      "path": "/homes/romania/under-100000",
@@ -899,25 +899,25 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "ccyBand": 19,
+    "gfeature": 34,
+    "ccyBand": 20,
     "gband": 5,
-    "gfeature": 22,
-    "band": 59,
-    "feature": 207,
-    "setting": 23,
+    "band": 57,
+    "feature": 205,
+    "setting": 22,
     "area": 16,
-    "beds": 38,
-    "ptype": 13,
-    "regionBand": 66,
+    "beds": 36,
+    "ptype": 12,
+    "regionBand": 65,
     "near": 15,
-    "combo": 48,
-    "region": 51,
-    "town": 8
+    "combo": 47,
+    "region": 49,
+    "town": 7
    },
    "by_country": {
-    "france": 72,
-    "denmark": 53,
-    "spain": 88,
+    "france": 70,
+    "denmark": 52,
+    "spain": 87,
     "united-states": 42,
     "italy": 79,
     "greece": 42,
@@ -925,18 +925,18 @@
     "poland": 16,
     "japan": 32,
     "portugal": 21,
-    "canada": 21,
+    "canada": 18,
     "germany": 8,
     "netherlands": 6,
-    "bulgaria": 13,
+    "bulgaria": 11,
     "switzerland": 6,
-    "colombia": 9,
-    "finland": 9,
+    "colombia": 7,
+    "finland": 8,
     "mexico": 6,
     "romania": 8,
     "united-kingdom": 3,
     "uruguay": 3,
-    "dominican-republic": 2,
+    "dominican-republic": 1,
     "panama": 1,
     "slovenia": 1,
     "brazil": 1,
@@ -945,7 +945,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 47
+    "all countries": 60
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -1013,11 +1013,11 @@
     },
     {
      "path": "/homes/estonia",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/estonia/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/tunisia",
@@ -1080,10 +1080,6 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-a-lake",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/with-garden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1092,60 +1088,64 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-sauna",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/cheap-houses/with-pool-under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-sauna-in-finland",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-bulgaria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-under-100000-in-spain",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/bulgaria/houses",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/canada/4-bedroom",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/canada/in-town",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/canada/nova-scotia/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/colombia/3-bedroom",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/colombia/under-80000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/charlottenlund",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/dominican-republic/under-300000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/france/aude",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/france/charente-maritime",
+     "why": "over the page budget of the language (620)"
     },
     {
      "path": "/homes/france/charente/nanteuil-en-vallee",
@@ -1198,25 +1198,25 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "ccyBand": 19,
+    "gfeature": 34,
+    "ccyBand": 20,
     "gband": 5,
-    "gfeature": 22,
-    "band": 59,
-    "feature": 207,
-    "setting": 23,
+    "band": 57,
+    "feature": 205,
+    "setting": 22,
     "area": 16,
-    "beds": 38,
-    "ptype": 13,
-    "regionBand": 66,
+    "beds": 36,
+    "ptype": 12,
+    "regionBand": 65,
     "near": 15,
-    "combo": 48,
-    "region": 51,
-    "town": 8
+    "combo": 47,
+    "region": 49,
+    "town": 7
    },
    "by_country": {
-    "france": 72,
-    "denmark": 53,
-    "spain": 88,
+    "france": 70,
+    "denmark": 52,
+    "spain": 87,
     "united-states": 42,
     "italy": 79,
     "greece": 42,
@@ -1224,18 +1224,18 @@
     "poland": 16,
     "japan": 32,
     "portugal": 21,
-    "canada": 21,
+    "canada": 18,
     "germany": 8,
     "netherlands": 6,
-    "bulgaria": 13,
+    "bulgaria": 11,
     "switzerland": 6,
-    "colombia": 9,
-    "finland": 9,
+    "colombia": 7,
+    "finland": 8,
     "mexico": 6,
     "romania": 8,
     "united-kingdom": 3,
     "uruguay": 3,
-    "dominican-republic": 2,
+    "dominican-republic": 1,
     "panama": 1,
     "slovenia": 1,
     "brazil": 1,
@@ -1244,7 +1244,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 47
+    "all countries": 60
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -1312,11 +1312,11 @@
     },
     {
      "path": "/homes/estonia",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/estonia/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/tunisia",
@@ -1379,10 +1379,6 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-a-lake",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/with-garden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1391,60 +1387,64 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-sauna",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
      "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/cheap-houses/with-pool-under-100000",
      "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-sauna-in-finland",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-bulgaria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-under-100000-in-spain",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/bulgaria/houses",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/canada/4-bedroom",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/canada/in-town",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/canada/nova-scotia/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/colombia/3-bedroom",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/colombia/under-80000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/denmark/copenhagen/charlottenlund",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/dominican-republic/under-300000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/france/aude",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/france/charente-maritime",
+     "why": "over the page budget of the language (620)"
     },
     {
      "path": "/homes/france/charente/nanteuil-en-vallee",
@@ -1495,8 +1495,8 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 641,
-  "spanish_pages_linked": 641
+  "english_pages_linked": 645,
+  "spanish_pages_linked": 645
  },
  "home_pages_linked": 2640,
  "failures": []

@@ -19,7 +19,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | 7 | [Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k) | Freineda, Guarda | 112.500 € | 418 m² | 269 € | 93 |
 | 8 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718) | Líjar, Almería | 69.000 € | 237 m² | 291 € | 95 |
 | 9 | [Casa renovada de 4 dormitorios con sótano en Vestervig, Jutlandia Septentrional](https://realhunt.co/es/deal/dk-vestervig-renovated-villa-centre-77k) | Vestervig, North Jutland | 77.000 € | 262 m² | 294 € | 94 |
-| 10 | [Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgeva County | 54.000 € | 183 m² | 295 € | 93 |
+| 10 | [Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgevamaa | 54.000 € | 183 m² | 295 € | 93 |
 | 11 | [Casa de 5 dormitorios con terraza en Cehegín](https://realhunt.co/es/deal/es-cehegin-59k-77832) | Cehegín, Murcia, Spain | 59.900 € | 200 m² | 300 € | 88 |
 | 12 | [Piso de dos dormitorios con terraza en un pueblo histórico toscano](https://realhunt.co/es/deal/DdSm-JkiJem) | Montieri, Grosseto, Tuscany, Italy | 16.000 € | 51 m² | 314 € | 82 |
 | 13 | [Casa de piedra con piscina en un pueblo toscano](https://realhunt.co/es/deal/Dc6Y4UKDLyc) | Tuscany, Italy | 24.000 € | 76 m² | 316 € | 85 |

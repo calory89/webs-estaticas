@@ -35,17 +35,17 @@ Datos del 3 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Estonia)
 
-- [Nota 93Nueva54.000 €Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lagoPõltsamaa, Jõgeva County183 m² · 295 €/m² · Añadida hoyUna casa de piedra de 1970 en una calle tranquila de viviendas unifamiliares en Põltsamaa, cerca del lago.](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds)
+- [Nota 93Nueva54.000 €Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lagoPõltsamaa, Jõgevamaa183 m² · 295 €/m² · Añadida hoyUna casa de piedra de 1970 en una calle tranquila de viviendas unifamiliares en Põltsamaa, cerca del lago.](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds)
 - [Nota 92Nueva98.000 €Casa de piedra con chimenea, casa de sauna y 7.235 m² de terreno en SaaremaaTammese, Saaremaa213 m² · 2 dorm. · 460 €/m² · Añadida hoyUna casa de piedra de 1995 en una granja histórica (primeros registros de 1699) en la tranquila península de Tagamõisa de la isla de Saaremaa.](https://realhunt.co/es/deal/ee-tammese-house-98k-ryco)
-- [Nota 91Nueva79.000 €Casa familiar de dos plantas con jardín y pozo, 550 m del centro de Suure-JaaniSuure-Jaani, Viljandi County197 m² · 401 €/m² · Añadida hoyUna casa familiar de dos plantas 550 m del centro de Suure-Jaani, una pequeña ciudad con una playa pública en el lago, un centro de spa con…](https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75)
+- [Nota 91Nueva79.000 €Casa familiar de dos plantas con jardín y pozo, 550 m del centro de Suure-JaaniSuure-Jaani, Viljandimaa197 m² · 401 €/m² · Añadida hoyUna casa familiar de dos plantas 550 m del centro de Suure-Jaani, una pequeña ciudad con una playa pública en el lago, un centro de spa con…](https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 401 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
-[Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgeva County | 54.000 € | 183 m² | 295 €/m² | · | 93 | 3 dic 2026
-[Casa familiar de dos plantas con jardín y pozo, 550 m del centro de Suure-Jaani](https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75) | Suure-Jaani, Viljandi County | 79.000 € | 197 m² | 401 €/m² | · | 91 | 3 dic 2026
+[Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgevamaa | 54.000 € | 183 m² | 295 €/m² | · | 93 | 3 dic 2026
+[Casa familiar de dos plantas con jardín y pozo, 550 m del centro de Suure-Jaani](https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75) | Suure-Jaani, Viljandimaa | 79.000 € | 197 m² | 401 €/m² | · | 91 | 3 dic 2026
 [Casa de piedra con chimenea, casa de sauna y 7.235 m² de terreno en Saaremaa](https://realhunt.co/es/deal/ee-tammese-house-98k-ryco) | Tammese, Saaremaa | 98.000 € | 213 m² | 460 €/m² | 2 | 92 | 3 dic 2026
 
 ### Las 3 viviendas en cifras
@@ -54,7 +54,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Dormitorios: 1 con 2 dormitorios; 2 anuncios no lo indican.
 - Tipo: 3 casas.
 - Entorno: 3 en pueblos.
-- Dónde: Jõgeva County (1), Saaremaa (1), Viljandi County (1).
+- Dónde: Jõgevamaa (1), Saaremaa (1), Viljandimaa (1).
 - Extras que mencionan los anuncios: 2 con jardín, 1 con terraza, 3 con garaje, 1 con chimenea, 2 con sauna.
 - Notas: de 91 a 93 sobre 98. La de mejor nota: [Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds).
 - La más reciente, añadida el 3 de diciembre de 2026: [Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds). 3 de estas viviendas se añadieron en los últimos 30 días.
@@ -62,8 +62,8 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 ### Precio mediano por región en Estonia
 
 Región | Viviendas | Precio mediano
-Jõgeva County | 1 | 54.000 €
-Viljandi County | 1 | 79.000 €
+Jõgevamaa | 1 | 54.000 €
+Viljandimaa | 1 | 79.000 €
 Saaremaa | 1 | 98.000 €
 
 ### En qué fijarse antes de comprar
