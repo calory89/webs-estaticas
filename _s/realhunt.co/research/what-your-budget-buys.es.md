@@ -1,6 +1,6 @@
 # Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)
 
-Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Dinamarca (mediana de 132 m²), Suecia (mediana de 108 m²) y Japón (mediana de 106 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 5 países, sobre todo en Italia (32), Japón (16) y Alemania (7).
+Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Dinamarca (mediana de 132 m²), Suecia (mediana de 110 m²) y Japón (mediana de 106 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 5 países, sobre todo en Italia (32), Japón (16) y Alemania (7).
 
 A partir de 1.364 anuncios revisados por una persona, a 3 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
@@ -34,7 +34,7 @@ Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Dinamarca | 113 | 132 m² | 623 € | 3 | [Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd), 79.800 €, nota 98 |
 | Francia | 88 | 84 m² | 988 € | 2 | [Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), 95.700 €, nota 92 |
 | España | 75 | 81 m² | 981 € | 2 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718), 69.000 €, nota 95 |
-| Suecia | 34 | 108 m² | 800 € | 3 | [Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989), 62.300 €, nota 93 |
+| Suecia | 34 | 110 m² | 701 € | 3 | [Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989), 62.300 €, nota 93 |
 | Polonia | 31 | 62 m² | 1.139 € | 3 | [Piso de 127 m² con cuatro estancias, logia y despensa en Bytom](https://realhunt.co/es/deal/pl-bytom-57k-186977), 57.120 €, nota 96 |
 | Italia | 26 | 97 m² | 842 € | 2 | [Casa de piedra reformada con balcón con vistas al lago de Como](https://realhunt.co/es/deal/it-san-siro-95k-057133), 95.000 €, nota 91 |
 | Grecia | 17 | 95 m² | 905 € | 2 | [Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia](https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k), 85.000 €, nota 96 |

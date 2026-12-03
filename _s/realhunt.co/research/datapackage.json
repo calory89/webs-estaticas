@@ -522,7 +522,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "The 25 homes with the lowest asking price per m² in Europe on RealHunt, and the median per country, from 1,101 real listings checked by a person. Chart, tables and CSV.",
+   "description": "The 25 homes with the lowest asking price per m² in Europe on RealHunt, and the median per country, from 1,099 real listings checked by a person. Chart, tables and CSV.",
    "schema": {
     "fields": [
      {

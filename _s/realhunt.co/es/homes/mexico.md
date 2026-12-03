@@ -15,7 +15,7 @@ Lista cambiada por última vez el 5 de octubre de 2026. Ir a las viviendas
 - [La más barata68.984 €Piso de 3 dormitoriosCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 71 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/cuautlancingo-68984)
 - [Más metros por el dinero70.805 €Casa de 2 dormitoriosTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 71 días en RealHunt](https://realhunt.co/es/deal/tonala-70805)
 
-RealHunt tiene hoy 7 pisos en venta en México, con precios de 50.575 € a 98.621 €. La más barata cuesta 50.575 €: [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), en San Pedro Tlaquepaque (49 m², 2 dormitorios). El precio mediano es de 83.298 € (1.108 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 7 pisos en venta en México, con precios de 50.575 € a 98.621 €. La más barata cuesta 50.575 €: [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), en San Pedro Tlaquepaque (49 m², 2 dormitorios). El precio mediano es de 83.298 € (1.108 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 ¿Puedes comprar aquí? Lee esto primero
 Sí, pero en la Zona Restringida (dentro de 50 km de la costa o 100 km de fronteras, que cubre Tulum y Playa del Carmen) solo mediante un fideicomiso bancario o una empresa mexicana; propiedad directa en otros lugares.
 

@@ -15,7 +15,7 @@ List last changed 28 November 2026. Jump to the homes
 - [Cheapest€48,000Freshly painted three-bedroom village house near the Sabor lakesBrunhoso, Bragança100 m² · 3 bed · €480/m² · 50 days on RealHunt](https://realhunt.co/deal/pt-mogadouro-48k-19109522)
 - [Most space for the moneyNew€189,900Move-in ready 3-bedroom house with fireplace and garageAlmendra, Guarda400 m² · 3 bed · €475/m² · 5 days on RealHunt](https://realhunt.co/deal/pt-almendra-house-fireplace-garage-balcony-190k)
 
-RealHunt lists 27 houses for sale in Portugal today, priced from €48,000 to €200,000. The cheapest costs €48,000: [Freshly painted three-bedroom village house near the Sabor lakes](https://realhunt.co/deal/pt-mogadouro-48k-19109522), in Brunhoso (100 m², 3 bedrooms). The median price is €140,000 (€1,250/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 27 houses for sale in Portugal today, priced from €48,000 to €200,000. The cheapest costs €48,000: [Freshly painted three-bedroom village house near the Sabor lakes](https://realhunt.co/deal/pt-mogadouro-48k-19109522), in Brunhoso (100 m², 3 bedrooms). The median price is €140,000 (€1,250/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 27

@@ -15,7 +15,7 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 - [La más barata39.000 €Casa de 3 dormitorios con terrazaNacimiento, Almería100 m² · 3 dorm. · 390 €/m² · 63 días en RealHunt](https://realhunt.co/es/deal/es-nacimiento-39k-60637)
 - [Más metros por el dinero63.000 €Casa tradicional aragonesa luminosa con patio de entrada empedradoTorre los Negros, Teruel256 m² · 4 dorm. · 246 €/m² · 19 días en RealHunt](https://realhunt.co/es/deal/es-torre-los-negros-63k-028057)
 
-RealHunt tiene hoy 168 casas en venta en España, con precios de 39.000 € a 348.000 €. La más barata cuesta 39.000 €: [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), en Nacimiento (100 m², 3 dormitorios). El precio mediano es de 125.000 € (1.225 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 168 casas en venta en España, con precios de 39.000 € a 348.000 €. La más barata cuesta 39.000 €: [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), en Nacimiento (100 m², 3 dormitorios). El precio mediano es de 125.000 € (1.225 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 168

@@ -15,7 +15,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 - [La más barataNueva150.300 €Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 dorm. · 1.503 €/m² · 13 días en RealHunt](https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
 - [Más metros por el dineroNueva164.607 €Casa en buen estado con estufa de leña y playa cercanaCerros de los Rochas, Rocha301 m² · 8 dorm. · 547 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
 
-RealHunt tiene hoy 6 casas en venta en Uruguay, con precios de 93.425 € a 186.300 €. La más barata cuesta 93.425 €: [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), en Piedras de Afilar (173 m², 2 dormitorios). El precio mediano es de 164.607 € (1.568 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 6 casas en venta en Uruguay, con precios de 93.425 € a 186.300 €. La más barata cuesta 93.425 €: [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), en Piedras de Afilar (173 m², 2 dormitorios). El precio mediano es de 164.607 € (1.568 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 6

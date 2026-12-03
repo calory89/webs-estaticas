@@ -9,7 +9,7 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 90.139 € mediana 143.859 €
 
-RealHunt tiene hoy 3 casas en venta en Panamá, con precios de 90.139 € a 145.680 €. La más barata cuesta 90.139 €: [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k), en David (179 m², 3 dormitorios). El precio mediano es de 143.859 € (504 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 3 casas en venta en Panamá, con precios de 90.139 € a 145.680 €. La más barata cuesta 90.139 €: [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k), en David (179 m², 3 dormitorios). El precio mediano es de 143.859 € (504 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 3

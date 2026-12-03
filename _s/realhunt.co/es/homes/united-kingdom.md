@@ -15,7 +15,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 - [La más barataNueva95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
 - [Más metros por el dineroNueva95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 
-RealHunt tiene hoy 7 casas en venta en el Reino Unido, con precios de 95.449 € a 198.400 €. La más barata cuesta 95.449 €: [Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k), en Wingate (91 m², 2 dormitorios). El precio mediano es de 121.000 € (1.505 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 7 casas en venta en el Reino Unido, con precios de 95.449 € a 198.400 €. La más barata cuesta 95.449 €: [Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k), en Wingate (91 m², 2 dormitorios). El precio mediano es de 121.000 € (1.505 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 7

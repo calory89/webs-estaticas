@@ -15,7 +15,7 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 - [La más barataNueva45.000 €Casa de 2 dormitorios bien mantenida con jardín y sótanoNovo Selo, Vidin94 m² · 2 dorm. · 479 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k)
 - [Más metros por el dineroNueva59.000 €Casa totalmente renovada de 2 dormitorios con terraza y jardínKula, Vidin122 m² · 2 dorm. · 484 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/bg-kula-renovated-house-terrace-59k)
 
-RealHunt tiene hoy 11 viviendas en venta en Bulgaria, con precios de 45.000 € a 160.000 €. La más barata cuesta 45.000 €: [Casa de 2 dormitorios bien mantenida con jardín y sótano en Novo Selo, Vidin](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k), en Novo Selo (94 m², 2 dormitorios). El precio mediano es de 66.000 € (690 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 11 viviendas en venta en Bulgaria, con precios de 45.000 € a 160.000 €. La más barata cuesta 45.000 €: [Casa de 2 dormitorios bien mantenida con jardín y sótano en Novo Selo, Vidin](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k), en Novo Selo (94 m², 2 dormitorios). El precio mediano es de 66.000 € (690 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 ¿Puedes comprar aquí? Lee esto primero
 Sí, edificios y apartamentos, con derechos similares a los locales; según GPG, los extranjeros no pueden ser propietarios de tierra directamente, por lo que una empresa búlgara es la ruta habitual.
 

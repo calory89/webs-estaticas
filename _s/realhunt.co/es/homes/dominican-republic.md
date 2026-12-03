@@ -15,7 +15,7 @@ Lista cambiada por última vez el 18 de noviembre de 2026. Ir a las viviendas
 - [La más barata150.000 €Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 dorm. · 1.456 €/m² · 15 días en RealHuntComunidad 127 dólares al mes](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
 - [Más metros por el dinero223.600 €Piso en primera línea de playa en Juan Dolio con piscina y jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 dorm. · 2.130 €/m² · 52 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078)
 
-RealHunt tiene hoy 5 pisos en venta en la República Dominicana, con precios de 150.000 € a 223.600 €. La más barata cuesta 150.000 €: [Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), en Puerto Plata (103 m², 2 dormitorios). El precio mediano es de 201.200 € (2.282 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 5 pisos en venta en la República Dominicana, con precios de 150.000 € a 223.600 €. La más barata cuesta 150.000 €: [Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), en Puerto Plata (103 m², 2 dormitorios). El precio mediano es de 201.200 € (2.282 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 5

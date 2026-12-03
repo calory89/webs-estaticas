@@ -9,7 +9,7 @@ List last changed 29 November 2026. Jump to the homes
 
 3 homes from €90,139 median €143,859
 
-RealHunt lists 3 houses for sale in Panama today, priced from €90,139 to €145,680. The cheapest costs €90,139: [Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k), in David (179 m², 3 bedrooms). The median price is €143,859 (€504/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 3 houses for sale in Panama today, priced from €90,139 to €145,680. The cheapest costs €90,139: [Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k), in David (179 m², 3 bedrooms). The median price is €143,859 (€504/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 3

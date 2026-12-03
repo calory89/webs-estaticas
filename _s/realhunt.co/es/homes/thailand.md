@@ -9,7 +9,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 60.392 € mediana 65.664 €
 
-RealHunt tiene hoy 3 casas en venta en Tailandia, con precios de 60.392 € a 139.500 €. La más barata cuesta 60.392 €: [Casa adosada esquinera amueblada con piscina y aire acondicionado en Min Buri, Bangkok](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k), en Min Buri (140 m², 3 dormitorios). El precio mediano es de 65.664 € (469 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 3 casas en venta en Tailandia, con precios de 60.392 € a 139.500 €. La más barata cuesta 60.392 €: [Casa adosada esquinera amueblada con piscina y aire acondicionado en Min Buri, Bangkok](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k), en Min Buri (140 m², 3 dormitorios). El precio mediano es de 65.664 € (469 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 ¿Puedes comprar aquí? Lee esto primero
 Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito.
 

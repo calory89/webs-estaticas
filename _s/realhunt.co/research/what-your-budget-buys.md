@@ -1,6 +1,6 @@
 # What €50,000, €100,000 and €200,000 buy, country by country (2026)
 
-Between €50,001 and €100,000, the homes on RealHunt are largest in Denmark (median 132 m²), Sweden (median 108 m²), Japan (median 106 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 5 countries, most of them in Italy (32), Japan (16), Germany (7).
+Between €50,001 and €100,000, the homes on RealHunt are largest in Denmark (median 132 m²), Sweden (median 110 m²), Japan (median 106 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 5 countries, most of them in Italy (32), Japan (16), Germany (7).
 
 From 1,364 listings checked by a person, 3 December 2026. A home counts in one price band only.
 
@@ -34,7 +34,7 @@ Updated 3 December 2026. Source: RealHunt, https://realhunt.co/research/what-you
 | Denmark | 113 | 132 m² | €623 | 3 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
 | France | 88 | 84 m² | €988 | 2 | [Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), €95,700, score 92 |
 | Spain | 75 | 81 m² | €981 | 2 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718), €69,000, score 95 |
-| Sweden | 34 | 108 m² | €800 | 3 | [Three-bedroom brick townhouse with a garden near the south coast in Skivarp](https://realhunt.co/deal/se-skivarp-62k-1795989), €62,300, score 93 |
+| Sweden | 34 | 110 m² | €701 | 3 | [Three-bedroom brick townhouse with a garden near the south coast in Skivarp](https://realhunt.co/deal/se-skivarp-62k-1795989), €62,300, score 93 |
 | Poland | 31 | 62 m² | €1,139 | 3 | [127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977), €57,120, score 96 |
 | Italy | 26 | 97 m² | €842 | 2 | [Renovated stone house with a lake-view balcony above Lake Como](https://realhunt.co/deal/it-san-siro-95k-057133), €95,000, score 91 |
 | Greece | 17 | 95 m² | €905 | 2 | [House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia](https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k), €85,000, score 96 |

@@ -15,7 +15,7 @@ List last changed 29 November 2026. Jump to the homes
 - [CheapestNew€45,000Well-maintained 2-bedroom house with garden and cellarNovo Selo, Vidin94 m² · 2 bed · €479/m² · 4 days on RealHunt](https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k)
 - [Most space for the moneyNew€59,000Fully renovated 2-bedroom house with terrace and gardenKula, Vidin122 m² · 2 bed · €484/m² · 4 days on RealHunt](https://realhunt.co/deal/bg-kula-renovated-house-terrace-59k)
 
-RealHunt lists 11 homes for sale in Bulgaria today, priced from €45,000 to €160,000. The cheapest costs €45,000: [Well-maintained 2-bedroom house with garden and cellar in Novo Selo, Vidin](https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k), in Novo Selo (94 m², 2 bedrooms). The median price is €66,000 (€690/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 11 homes for sale in Bulgaria today, priced from €45,000 to €160,000. The cheapest costs €45,000: [Well-maintained 2-bedroom house with garden and cellar in Novo Selo, Vidin](https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k), in Novo Selo (94 m², 2 bedrooms). The median price is €66,000 (€690/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 Can you buy here? Read this first
 Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route.
 

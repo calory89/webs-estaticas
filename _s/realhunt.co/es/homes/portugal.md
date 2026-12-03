@@ -15,7 +15,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 - [La más barata48.000 €Casa de pueblo recién pintada de tres dormitorios junto a los lagos del SaborBrunhoso, Bragança100 m² · 3 dorm. · 480 €/m² · 50 días en RealHunt](https://realhunt.co/es/deal/pt-mogadouro-48k-19109522)
 - [Más metros por el dineroNueva189.900 €Casa de 3 dormitorios lista para entrar a vivir con chimenea y garajeAlmendra, Guarda400 m² · 3 dorm. · 475 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/pt-almendra-house-fireplace-garage-balcony-190k)
 
-RealHunt tiene hoy 27 casas en venta en Portugal, con precios de 48.000 € a 200.000 €. La más barata cuesta 48.000 €: [Casa de pueblo recién pintada de tres dormitorios junto a los lagos del Sabor](https://realhunt.co/es/deal/pt-mogadouro-48k-19109522), en Brunhoso (100 m², 3 dormitorios). El precio mediano es de 140.000 € (1.250 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 27 casas en venta en Portugal, con precios de 48.000 € a 200.000 €. La más barata cuesta 48.000 €: [Casa de pueblo recién pintada de tres dormitorios junto a los lagos del Sabor](https://realhunt.co/es/deal/pt-mogadouro-48k-19109522), en Brunhoso (100 m², 3 dormitorios). El precio mediano es de 140.000 € (1.250 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 27

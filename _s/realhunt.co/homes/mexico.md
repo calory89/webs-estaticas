@@ -15,7 +15,7 @@ List last changed 5 October 2026. Jump to the homes
 - [Cheapest€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 71 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cuautlancingo-68984)
 - [Most space for the money€70,8052-bed house in Tonalá, JaliscoTonalá, Jalisco65 m² · 2 bed · €1,089/m² · 71 days on RealHunt](https://realhunt.co/deal/tonala-70805)
 
-RealHunt lists 7 apartments for sale in Mexico today, priced from €50,575 to €98,621. The cheapest costs €50,575: [2-bed apartment in San Pedro Tlaquepaque, Jalisco](https://realhunt.co/deal/san-pedro-tlaquepaque-50575), in San Pedro Tlaquepaque (49 m², 2 bedrooms). The median price is €83,298 (€1,108/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 7 apartments for sale in Mexico today, priced from €50,575 to €98,621. The cheapest costs €50,575: [2-bed apartment in San Pedro Tlaquepaque, Jalisco](https://realhunt.co/deal/san-pedro-tlaquepaque-50575), in San Pedro Tlaquepaque (49 m², 2 bedrooms). The median price is €83,298 (€1,108/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 Can you buy here? Read this first
 Yes, but in the Restricted Zone (within 50 km of the coast or 100 km of borders, which covers Tulum and Playa del Carmen) only through a fideicomiso bank trust or a Mexican company; direct ownership elsewhere.
 

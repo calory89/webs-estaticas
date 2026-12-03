@@ -9,7 +9,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 62.683 € mediana 100.733 €
 
-RealHunt tiene hoy 3 casas en venta en Brasil, con precios de 62.683 € a 120.858 €. La más barata cuesta 62.683 €: [Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro](https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k), en Cabo Frio (160 m², 4 dormitorios). El precio mediano es de 100.733 € (392 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 3 casas en venta en Brasil, con precios de 62.683 € a 120.858 €. La más barata cuesta 62.683 €: [Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro](https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k), en Cabo Frio (160 m², 4 dormitorios). El precio mediano es de 100.733 € (392 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 3

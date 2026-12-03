@@ -15,7 +15,7 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 - [La más barata39.000 €Piso de dos habitaciones reformado por 39.000 € en Saint-ÉtienneMontaud, Saint-Étienne45 m² · 1 dorm. · 867 €/m² · 51 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662)
 - [Más metros por el dineroNueva95.700 €Casa lista para entrar a vivir de 4 dormitorios con sótano y dependenciasMonts-sur-Guesnes, Vienne238 m² · 4 dorm. · 402 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k)
 
-RealHunt tiene hoy 301 casas en venta en Francia, con precios de 39.000 € a 214.000 €. La más barata cuesta 39.000 €: [Piso de dos habitaciones reformado por 39.000 € en Saint-Étienne](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662), en Montaud (45 m², 1 dormitorio). El precio mediano es de 124.800 € (1.050 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 301 casas en venta en Francia, con precios de 39.000 € a 214.000 €. La más barata cuesta 39.000 €: [Piso de dos habitaciones reformado por 39.000 € en Saint-Étienne](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662), en Montaud (45 m², 1 dormitorio). El precio mediano es de 124.800 € (1.050 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 301

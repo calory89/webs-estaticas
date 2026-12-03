@@ -15,7 +15,7 @@ List last changed 18 November 2026. Jump to the homes
 - [Cheapest€150,000Two-bedroom flat with a balcony and shared pool near Playa Dorada, Puerto PlataPuerto Plata103 m² · 2 bed · €1,456/m² · 15 days on RealHuntCommunity fee $127 a month](https://realhunt.co/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k)
 - [Most space for the money€223,600Front-line beach flat in Juan Dolio with pool and jacuzziJuan Dolio, San Pedro de Macorís105 m² · 2 bed · €2,130/m² · 52 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/dr-juan-dolio-224k-447078)
 
-RealHunt lists 5 apartments for sale in the Dominican Republic today, priced from €150,000 to €223,600. The cheapest costs €150,000: [Two-bedroom flat with a balcony and shared pool near Playa Dorada, Puerto Plata](https://realhunt.co/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), in Puerto Plata (103 m², 2 bedrooms). The median price is €201,200 (€2,282/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 5 apartments for sale in the Dominican Republic today, priced from €150,000 to €223,600. The cheapest costs €150,000: [Two-bedroom flat with a balcony and shared pool near Playa Dorada, Puerto Plata](https://realhunt.co/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k), in Puerto Plata (103 m², 2 bedrooms). The median price is €201,200 (€2,282/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 5

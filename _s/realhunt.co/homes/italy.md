@@ -15,7 +15,7 @@ List last changed 28 November 2026. Jump to the homes
 - [Cheapest€13,000Stone-village home near Viterbo, 1h30 from RomeGrotte Santo Stefano, Lazio25 m² · 1 bed · €520/m² · 72 days on RealHunt](https://realhunt.co/deal/grotte-santo-stefano-13000)
 - [Most space for the money€22,000Four-level village house with sea and mountain viewsSangineto, Calabria108 m² · 2 bed · €204/m² · 31 days on RealHunt](https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976)
 
-RealHunt lists 108 houses for sale in Italy today, priced from €12,000 to €215,000. The cheapest costs €12,000: [Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF), in Lazio (1 bedroom). The median price is €97,000 (€1,138/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 108 houses for sale in Italy today, priced from €12,000 to €215,000. The cheapest costs €12,000: [Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF), in Lazio (1 bedroom). The median price is €97,000 (€1,138/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 Can you buy here? Read this first
 Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify).
 

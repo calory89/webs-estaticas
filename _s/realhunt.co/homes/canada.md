@@ -15,7 +15,7 @@ List last changed 29 November 2026. Jump to the homes
 - [Cheapest€55,842Updated 2-bed houseBulyea, Saskatchewan62 m² · 2 bed · €901/m² · 71 days on RealHunt](https://realhunt.co/deal/bulyea-55842)
 - [Most space for the money€90,400Big family house with sea views over the Strait of CansoMulgrave, Nova Scotia215 m² · 3 bed · €420/m² · 59 days on RealHunt](https://realhunt.co/deal/ca-mulgrave-90k-623450)
 
-RealHunt lists 19 houses for sale in Canada today, priced from €54,029 to €190,700. The cheapest costs €54,029: [Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, Quebec](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k), in Belleterre (174 m², 4 bedrooms). The median price is €99,323 (€930/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 19 houses for sale in Canada today, priced from €54,029 to €190,700. The cheapest costs €54,029: [Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, Quebec](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k), in Belleterre (174 m², 4 bedrooms). The median price is €99,323 (€930/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 Can you buy here? Read this first
 Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied.
 

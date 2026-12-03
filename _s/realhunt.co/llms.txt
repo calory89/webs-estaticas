@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 1364 homes in 30 countries (a country counts from 3 homes). Updated 2026-12-03 04:08 UTC.
+Today: 1364 homes in 30 countries (a country counts from 3 homes). Updated 2026-12-03 05:52 UTC.
 
 ## Key pages
 
@@ -202,7 +202,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Italy](https://realhunt.co/homes/italy): 108 homes from €12,000, median €97,000 (€1,138/m²); buying costs about 4 to 15% on top of the price. Text: https://realhunt.co/homes/italy.md. Data: https://realhunt.co/data/countries/italy.json, https://realhunt.co/data/countries/italy.md
 - [Greece](https://realhunt.co/homes/greece): 68 homes from €68,000, median €130,000 (€1,397/m²); buying costs about 5.5 to 7% on top of the price. Text: https://realhunt.co/homes/greece.md. Data: https://realhunt.co/data/countries/greece.json, https://realhunt.co/data/countries/greece.md
 - [Portugal](https://realhunt.co/homes/portugal): 37 homes from €48,000, median €142,900 (€1,264/m²); buying costs about 3 to 12% on top of the price. Text: https://realhunt.co/homes/portugal.md. Data: https://realhunt.co/data/countries/portugal.json, https://realhunt.co/data/countries/portugal.md
-- [Sweden](https://realhunt.co/homes/sweden): 37 homes from €22,000, median €72,000 (€800/m²); buying costs about 1.5 to 3.5% on top of the price. Text: https://realhunt.co/homes/sweden.md. Data: https://realhunt.co/data/countries/sweden.json, https://realhunt.co/data/countries/sweden.md
+- [Sweden](https://realhunt.co/homes/sweden): 37 homes from €22,000, median €72,000 (€701/m²); buying costs about 1.5 to 3.5% on top of the price. Text: https://realhunt.co/homes/sweden.md. Data: https://realhunt.co/data/countries/sweden.json, https://realhunt.co/data/countries/sweden.md
 - [Poland](https://realhunt.co/homes/poland): 35 homes from €49,707, median €75,398 (€1,122/m²); buying costs about 2.5 to 4% on top of the price. Text: https://realhunt.co/homes/poland.md. Data: https://realhunt.co/data/countries/poland.json, https://realhunt.co/data/countries/poland.md
 - [Japan](https://realhunt.co/homes/japan): 30 homes from €7,400, median €49,680 (€340/m²); buying costs about 6 to 9% on top of the price. Text: https://realhunt.co/homes/japan.md. Data: https://realhunt.co/data/countries/japan.json, https://realhunt.co/data/countries/japan.md
 - [Canada](https://realhunt.co/homes/canada): 19 homes from €54,029, median €99,323 (€930/m²); buying costs about 1.5 to 4% on top of the price. Text: https://realhunt.co/homes/canada.md. Data: https://realhunt.co/data/countries/canada.json, https://realhunt.co/data/countries/canada.md

@@ -9,7 +9,7 @@ Lista cambiada por última vez el 20 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 165.200 € mediana 176.300 €
 
-RealHunt tiene hoy 3 casas en venta en Colombia, con precios de 165.200 € a 203.500 €. La más barata cuesta 165.200 €: [Casa de tres dormitorios completamente remodelada en complejo cerrado con piscina, Santa Marta](https://realhunt.co/es/deal/co-santa-marta-remodelled-house-pool-rodadero-590m), en Santa Marta (120 m², 3 dormitorios). El precio mediano es de 176.300 € (1.377 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 3 casas en venta en Colombia, con precios de 165.200 € a 203.500 €. La más barata cuesta 165.200 €: [Casa de tres dormitorios completamente remodelada en complejo cerrado con piscina, Santa Marta](https://realhunt.co/es/deal/co-santa-marta-remodelled-house-pool-rodadero-590m), en Santa Marta (120 m², 3 dormitorios). El precio mediano es de 176.300 € (1.377 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 3

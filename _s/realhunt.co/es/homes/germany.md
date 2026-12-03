@@ -15,7 +15,7 @@ Lista cambiada por última vez el 20 de noviembre de 2026. Ir a las viviendas
 - [La más barata40.000 €Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisiónSonnenberg, Chemnitz41 m² · 976 €/m² · 51 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
 - [Más metros por el dinero55.000 €Piso de tres habitaciones y 71 m² con suelos nuevos, a 10 km de SaarbrückenFischbach, Quierschied71 m² · 2 dorm. · 775 €/m² · 51 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-quierschied-55k-581809)
 
-RealHunt tiene hoy 18 pisos en venta en Alemania, con precios de 40.000 € a 199.000 €. La más barata cuesta 40.000 €: [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336), en Sonnenberg (41 m²). El precio mediano es de 55.000 € (1.078 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 18 pisos en venta en Alemania, con precios de 40.000 € a 199.000 €. La más barata cuesta 40.000 €: [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336), en Sonnenberg (41 m²). El precio mediano es de 55.000 € (1.078 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 18

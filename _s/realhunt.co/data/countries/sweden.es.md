@@ -1,6 +1,6 @@
 # Casas baratas en Suecia: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 37 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 37 casas es de 72.000 € (800 € por m², calculado con las 21 casas de superficie conocida); la más barata cuesta 22.000 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
+A 3 de diciembre de 2026, RealHunt publica 37 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 37 casas es de 72.000 € (701 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 22.000 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.es.pdf
@@ -11,8 +11,8 @@ También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https:/
 | --- | --- |
 | Casas en RealHunt | 37 |
 | Precio de salida mediano | 72.000 € |
-| Precio mediano por m² | 800 € (21 casas de superficie conocida) |
-| Superficie mediana | 108 m² |
+| Precio mediano por m² | 701 € (19 casas de superficie conocida) |
+| Superficie mediana | 110 m² |
 | La más barata y la más cara | 22.000 € · 178.900 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 1,5–3,5% del precio (cifras de 2026) |
@@ -275,7 +275,7 @@ https://realhunt.co/es/deal/DdSVb-ainBZ
 
 ### Casa de tres dormitorios con sauna, cabaña de invitados, dos garajes con calefacción y solárium de 2025
 
-81.000 € · Risögrund, Norrbotten, Sweden · 29 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-09-23
+81.000 € · Risögrund, Norrbotten, Sweden · 3 dormitorios · nota RealHunt 80 · añadida el 2026-09-23
 
 Una casa de una planta con distribución práctica: tres dormitorios, dos terrazas y un solárium acristalado nuevo de 2025. Entre los extras útiles hay sauna, cabaña de invitados y dos garajes con calefacción, uno de ellos un edificio independiente de 29 m² para almacenaje, taller o vehículos.
 
@@ -323,7 +323,7 @@ https://realhunt.co/es/deal/DcAr2EbIAqx
 
 ### Granja de 1922 con cuatro dormitorios, huerto de frutales y granero taller
 
-91.000 € · Fensbol, Torsby, Värmland, Sweden · 35 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-09-23
+91.000 € · Fensbol, Torsby, Värmland, Sweden · 4 dormitorios · nota RealHunt 77 · añadida el 2026-09-23
 
 Sandbacken tiene el aire de una pequeña granja del campo sueco. Construida en 1922, la casa conserva mucho carácter original y tiene cinco estancias en dos plantas, incluidos cuatro dormitorios y una cocina luminosa con una despensa antigua de las que se entra caminando.
 

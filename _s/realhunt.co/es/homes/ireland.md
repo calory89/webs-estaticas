@@ -15,7 +15,7 @@ Lista cambiada por última vez el 20 de noviembre de 2026. Ir a las viviendas
 - [La más barataNueva220.000 €Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, WaterfordTramore, condado de Waterford76 m² · 2 dorm. · 2.895 €/m² · 13 días en RealHuntComunidad 85 euros al mes](https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
 - [Más metros por el dineroNueva230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 13 días en RealHuntComunidad 169 euros al mes](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
 
-RealHunt tiene hoy 4 viviendas en venta en Irlanda, con precios de 170.000 € a 230.000 €. La más barata cuesta 170.000 €: [Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k), en Killala (95 m², 1 dormitorio). El precio mediano es de 230.000 € (2.255 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 4 viviendas en venta en Irlanda, con precios de 170.000 € a 230.000 €. La más barata cuesta 170.000 €: [Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k), en Killala (95 m², 1 dormitorio). El precio mediano es de 230.000 € (2.255 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 4

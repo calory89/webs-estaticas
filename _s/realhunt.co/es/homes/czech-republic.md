@@ -9,7 +9,7 @@ Lista cambiada por última vez el 21 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 130.900 € mediana 159.600 €
 
-RealHunt tiene hoy 3 casas en venta en la República Checa, con precios de 130.900 € a 179.700 €. La más barata cuesta 130.900 €: [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), en Lomnička (120 m², 1 dormitorio). El precio mediano es de 159.600 € (1.464 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 3 casas en venta en la República Checa, con precios de 130.900 € a 179.700 €. La más barata cuesta 130.900 €: [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), en Lomnička (120 m², 1 dormitorio). El precio mediano es de 159.600 € (1.464 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 3

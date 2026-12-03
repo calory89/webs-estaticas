@@ -1,6 +1,6 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,431,151254,1400,415,85,,
-band,30 to 60 km,30,60,523,106500,984,501,85,,
+band,under 30 km,0,30,431,151254,1400,414,85,,
+band,30 to 60 km,30,60,523,106500,984,500,85,,
 band,60 to 100 km,60,100,342,106500,975,331,84,,
 band,100 km or more,100,,58,123000,939,55,83,,
 country,Netherlands,,,18,,,,,14,100

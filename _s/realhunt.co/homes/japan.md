@@ -15,7 +15,7 @@ List last changed 20 November 2026. Jump to the homes
 - [Cheapest€7,400Mountain chalet with a wood stove and a loft in the Hida forestShokawa, Gifu94 m² · 2 bed · €79/m² · 31 days on RealHunt](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056)
 - [Most space for the money€10,240Mountain cabin with hot-spring water on tap, a big deck and a far sea view in IzuAmagi Kogen, Shizuoka66 m² · 2 bed · €155/m² · 31 days on RealHunt](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694)
 
-RealHunt lists 30 houses for sale in Japan today, priced from €7,400 to €125,400. The cheapest costs €7,400: [Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056), in Shokawa (94 m², 2 bedrooms). The median price is €49,680 (€340/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 30 houses for sale in Japan today, priced from €7,400 to €125,400. The cheapest costs €7,400: [Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056), in Shokawa (94 m², 2 bedrooms). The median price is €49,680 (€340/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 30

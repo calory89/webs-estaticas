@@ -15,7 +15,7 @@ Lista cambiada por última vez el 20 de noviembre de 2026. Ir a las viviendas
 - [La más barata7.400 €Chalet de montaña con estufa de leña y altillo en el bosque de HidaShokawa, Gifu94 m² · 2 dorm. · 79 €/m² · 31 días en RealHunt](https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056)
 - [Más metros por el dinero10.240 €Cabaña de montaña con agua de aguas termales en el grifo, una gran plataforma y vistas lejanas al mar en IzuAmagi Kogen, Shizuoka66 m² · 2 dorm. · 155 €/m² · 31 días en RealHunt](https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694)
 
-RealHunt tiene hoy 30 casas en venta en Japón, con precios de 7.400 € a 125.400 €. La más barata cuesta 7.400 €: [Chalet de montaña con estufa de leña y altillo en el bosque de Hida](https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056), en Shokawa (94 m², 2 dormitorios). El precio mediano es de 49.680 € (340 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 30 casas en venta en Japón, con precios de 7.400 € a 125.400 €. La más barata cuesta 7.400 €: [Chalet de montaña con estufa de leña y altillo en el bosque de Hida](https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056), en Shokawa (94 m², 2 dormitorios). El precio mediano es de 49.680 € (340 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 30

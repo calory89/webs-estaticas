@@ -15,7 +15,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 - [La más barata13.000 €Casa en un pueblo de piedra cerca de Viterbo, a 1 h 30 de RomaGrotte Santo Stefano, Lacio25 m² · 1 dorm. · 520 €/m² · 72 días en RealHunt](https://realhunt.co/es/deal/grotte-santo-stefano-13000)
 - [Más metros por el dinero22.000 €Casa de pueblo en cuatro niveles con vistas al mar y la montañaSangineto, Calabria108 m² · 2 dorm. · 204 €/m² · 31 días en RealHunt](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976)
 
-RealHunt tiene hoy 108 casas en venta en Italia, con precios de 12.000 € a 215.000 €. La más barata cuesta 12.000 €: [Casa de piedra en un pueblo de colina a 55 min de Roma](https://realhunt.co/es/deal/DcoUnwBDDxF), en Lacio (1 dormitorio). El precio mediano es de 97.000 € (1.138 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 108 casas en venta en Italia, con precios de 12.000 € a 215.000 €. La más barata cuesta 12.000 €: [Casa de piedra en un pueblo de colina a 55 min de Roma](https://realhunt.co/es/deal/DcoUnwBDDxF), en Lacio (1 dormitorio). El precio mediano es de 97.000 € (1.138 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 ¿Puedes comprar aquí? Lee esto primero
 Sí para ciudadanos de la UE; los compradores no comunitarios necesitan reciprocidad (EE.UU., Reino Unido, Canadá, Australia califican).
 

@@ -15,7 +15,7 @@ List last changed 28 November 2026. Jump to the homes
 - [CheapestNew€95,449Two-bedroom house with garden and off-street parkingWingate, County Durham91 m² · 2 bed · €1,049/m² · 5 days on RealHunt](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
 - [Most space for the moneyNew€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 5 days on RealHunt](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 
-RealHunt lists 7 houses for sale in the United Kingdom today, priced from €95,449 to €198,400. The cheapest costs €95,449: [Two-bedroom house with garden and off-street parking in Wingate, County Durham](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k), in Wingate (91 m², 2 bedrooms). The median price is €121,000 (€1,505/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 7 houses for sale in the United Kingdom today, priced from €95,449 to €198,400. The cheapest costs €95,449: [Two-bedroom house with garden and off-street parking in Wingate, County Durham](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k), in Wingate (91 m², 2 bedrooms). The median price is €121,000 (€1,505/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 7

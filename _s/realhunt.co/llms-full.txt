@@ -1006,7 +1006,7 @@ RealHunt data
 
 The home with the lowest asking price per square metre in Europe on RealHunt is 1926 character home with a full home spa, sauna and geothermal heating in Bjurholm, Västerbotten, Sweden: €99,000 for 680 m², €146/m². By country, the lowest median price per m² is in Finland (€516/m²), Romania (€539/m²), Bulgaria (€690/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 1,101 homes in 19 European countries whose listing gives a size of at least 20 m², each checked by a person, 3 December 2026.
+From 1,099 homes in 19 European countries whose listing gives a size of at least 20 m², each checked by a person, 3 December 2026.
 
 Updated 3 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/cheapest-per-sqm-europe.csv) · [Markdown version](https://realhunt.co/research/cheapest-per-sqm-europe.md) · How to cite
 Median asking price per m² in Europe, by countryEuros per square metre, cheapest first. Homes on RealHunt with a known size, 3 December 2026.
@@ -1014,8 +1014,8 @@ Median asking price per m² in Europe, by countryEuros per square metre, cheapes
 - Finland small sample: 9 homes €516
 - Romania small sample: 7 homes €539
 - Bulgaria 11 homes €690
+- Sweden 19 homes €701
 - Denmark 275 homes €783
-- Sweden 21 homes €800
 - Slovenia small sample: 5 homes €1,048
 - France 304 homes €1,050
 - Germany 18 homes €1,078
@@ -1068,8 +1068,8 @@ Country | Homes with size | Median €/m² | Cheapest per m²
 [Finland](https://realhunt.co/homes/finland) | 9 | €516 | €343 ([Spacious 4-bedroom detached house with plot, sauna and garage in Aavasaksa, Lapland](https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k))
 [Romania](https://realhunt.co/homes/romania) | 7 | €539 | €429 ([Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare County](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k))
 [Bulgaria](https://realhunt.co/homes/bulgaria) | 11 | €690 | €479 ([Well-maintained 2-bedroom house with garden and cellar in Novo Selo, Vidin](https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k))
+[Sweden](https://realhunt.co/homes/sweden) | 19 | €701 | €146 ([1926 character home with a full home spa, sauna and geothermal heating](https://realhunt.co/deal/DdAqg70oDDj))
 [Denmark](https://realhunt.co/homes/denmark) | 275 | €783 | €217 ([4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k))
-[Sweden](https://realhunt.co/homes/sweden) | 21 | €800 | €146 ([1926 character home with a full home spa, sauna and geothermal heating](https://realhunt.co/deal/DdAqg70oDDj))
 [Slovenia](https://realhunt.co/homes/slovenia) | 5 | €1,048 | €787 ([Well maintained detached house with garden and fireplace in Spodnji Ivanjci, Pomurje](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k))
 [France](https://realhunt.co/homes/france) | 304 | €1,050 | €234 ([171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775))
 [Germany](https://realhunt.co/homes/germany) | 18 | €1,078 | €741 ([Sunny attic flat with a balcony for €40,000 in Chemnitz](https://realhunt.co/deal/de-chemnitz-40k-931045))
@@ -1183,8 +1183,8 @@ Rule: countries with at least 10 homes with a known size, sorted by median askin
 
 - Japan: €340/m² (15 homes)
 - Bulgaria: €690/m² (11 homes)
+- Sweden: €701/m² (19 homes)
 - Denmark: €783/m² (275 homes)
-- Sweden: €800/m² (21 homes)
 - Canada: €930/m² (19 homes)
 - France: €1,050/m² (304 homes)
 - Germany: €1,078/m² (18 homes)
@@ -1336,13 +1336,13 @@ Date of these figures | 3 December 2026
 
 ### Sweden
 
-On 3 December 2026, RealHunt lists 37 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 37 homes is €72,000 (€800 per m², from the 21 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 3 December 2026, RealHunt lists 37 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 37 homes is €72,000 (€701 per m², from the 19 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 37
 Median asking price | €72,000
-Median price per m² | €800 (21 homes with a known size)
-Median size | 108 m²
+Median price per m² | €701 (19 homes with a known size)
+Median size | 110 m²
 Cheapest and most expensive | €22,000 · €178,900
 Median RealHunt score (70 to 98) | 84
 Taxes and fees to buy | 1.5–3.5% of the price (as of 2026)
@@ -2276,23 +2276,23 @@ RealHunt data
 
 ## How the price of a cheap home changes with the distance to the airport (2026)
 
-Homes on RealHunt less than 30 km from an airport have a median asking price of €1,400/m² (415 homes); between 30 and 60 km it is €984/m² (501 homes), 30% less, and between 60 and 100 km €975/m² (331 homes). The median price of a whole home goes from €151,254 to €106,500 and €106,500.
+Homes on RealHunt less than 30 km from an airport have a median asking price of €1,400/m² (414 homes); between 30 and 60 km it is €984/m² (500 homes), 30% less, and between 60 and 100 km €975/m² (331 homes). The median price of a whole home goes from €151,254 to €106,500 and €106,500.
 
 1,354 homes with a known distance, 3 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
 
 Updated 3 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/price-by-airport-distance.csv) · [Markdown version](https://realhunt.co/research/price-by-airport-distance.md) · How to cite
 Median asking price per m², by distance to the nearest airportEuros per square metre; homes on RealHunt with a known size and distance, 3 December 2026.
 
-- under 30 km 415 homes €1,400
-- 30 to 60 km 501 homes €984
+- under 30 km 414 homes €1,400
+- 30 to 60 km 500 homes €984
 - 60 to 100 km 331 homes €975
 - 100 km or more 55 homes €939
 
 ### Price by distance to the airport: the table
 
 Distance to the airport | Homes | Median price | Median €/m² | Homes with size | Median score
-under 30 km | 431 | €151,254 | €1,400 | 415 | 85
-30 to 60 km | 523 | €106,500 | €984 | 501 | 85
+under 30 km | 431 | €151,254 | €1,400 | 414 | 85
+30 to 60 km | 523 | €106,500 | €984 | 500 | 85
 60 to 100 km | 342 | €106,500 | €975 | 331 | 84
 100 km or more | 58 | €123,000 | €939 | 55 | 83
 
@@ -9867,12 +9867,12 @@ Source: https://realhunt.co/countries/bulgaria-vs-sweden
 
 ## Bulgaria vs Sweden: where is a cheap home better value?
 
-On RealHunt, homes in Bulgaria cost a median €690 per m², 14% less than in Sweden (€800 per m²). Buying costs start at about 3.2% in Bulgaria and 1.5% in Sweden.
+On RealHunt, homes in Bulgaria and Sweden cost about the same per m² (€690 and €701), with median prices of €66,000 and €72,000. Buying costs start at about 3.2% in Bulgaria and 1.5% in Sweden.
 
 | Bulgaria | Sweden
 Homes on RealHunt | 11 | 37
 Median price | €66,000 | €72,000
-Median price per m² | €690 | €800
+Median price per m² | €690 | €701
 Cheapest home | €45,000 | €22,000
 Median score | 91 | 84
 Costs on top of the price | 3.2-8.5% | 1.5-3.5%
@@ -10496,12 +10496,12 @@ Source: https://realhunt.co/countries/canada-vs-sweden
 
 ## Canada vs Sweden: where is a cheap home better value?
 
-On RealHunt, homes in Sweden cost a median €800 per m², 14% less than in Canada (€930 per m²). Buying costs start at about 1.5% in Canada and 1.5% in Sweden.
+On RealHunt, homes in Sweden cost a median €701 per m², 25% less than in Canada (€930 per m²). Buying costs start at about 1.5% in Canada and 1.5% in Sweden.
 
 | Canada | Sweden
 Homes on RealHunt | 19 | 37
 Median price | €99,323 | €72,000
-Median price per m² | €930 | €800
+Median price per m² | €930 | €701
 Cheapest home | €54,029 | €22,000
 Median score | 87 | 84
 Costs on top of the price | 1.5-4% | 1.5-3.5%
@@ -11088,12 +11088,12 @@ Source: https://realhunt.co/countries/cyprus-vs-sweden
 
 ## Cyprus vs Sweden: where is a cheap home better value?
 
-On RealHunt, homes in Sweden cost a median €800 per m², 68% less than in Cyprus (€2,527 per m²). Buying costs start at about 2.5% in Cyprus and 1.5% in Sweden.
+On RealHunt, homes in Sweden cost a median €701 per m², 72% less than in Cyprus (€2,527 per m²). Buying costs start at about 2.5% in Cyprus and 1.5% in Sweden.
 
 | Cyprus | Sweden
 Homes on RealHunt | 5 | 37
 Median price | €187,000 | €72,000
-Median price per m² | €2,527 | €800
+Median price per m² | €2,527 | €701
 Cheapest home | €130,000 | €22,000
 Median score | 84 | 84
 Costs on top of the price | 2.5-3.5% | 1.5-3.5%
@@ -17552,7 +17552,7 @@ Near a city [Near Valencia 13](https://realhunt.co/cheap-houses/near-valencia) [
 
 #### [Sweden](https://realhunt.co/homes/sweden) 37 homes[All 37 homes in Sweden](https://realhunt.co/homes/sweden)
 
-[Under €60,000 9](https://realhunt.co/homes/sweden/under-60000) [Under €80,000 23](https://realhunt.co/homes/sweden/under-80000) [Under €100,000 36](https://realhunt.co/homes/sweden/under-100000) [Under £50,000 8](https://realhunt.co/cheap-houses/under-50000-pounds-in-sweden) [Under $100,000 31](https://realhunt.co/cheap-houses/under-100000-dollars-in-sweden) [By the sea 4](https://realhunt.co/homes/sweden/by-the-sea) [Village houses 27](https://realhunt.co/homes/sweden/village-houses) [In town 5](https://realhunt.co/homes/sweden/in-town) [Norrland 12](https://realhunt.co/homes/sweden/norrland) [Houses 28](https://realhunt.co/homes/sweden/houses) [3 bedrooms 10](https://realhunt.co/homes/sweden/3-bedroom) [4+ bedrooms 7](https://realhunt.co/homes/sweden/4-bedroom) [Near a lake 6](https://realhunt.co/cheap-houses/near-a-lake-in-sweden) [With a garden 19](https://realhunt.co/cheap-houses/with-garden-in-sweden) [With a sauna 4](https://realhunt.co/cheap-houses/with-sauna-in-sweden) [Cabins and cottages 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [With a terrace 10](https://realhunt.co/cheap-houses/with-a-terrace-in-sweden) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-sweden) [With land 9](https://realhunt.co/cheap-houses/with-land-in-sweden) [With a fireplace 4](https://realhunt.co/cheap-houses/with-fireplace-in-sweden) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-sweden) [Olive trees or vines 3](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-sweden) [Near an airport 5](https://realhunt.co/cheap-houses/near-an-airport-in-sweden) [Under €500/m² 4](https://realhunt.co/cheap-houses/under-500-per-sqm-in-sweden) [Score 90+ 8](https://realhunt.co/cheap-houses/score-90-plus-in-sweden) [New this month 4](https://realhunt.co/cheap-houses/new-this-month-in-sweden) [Quiet location 15](https://realhunt.co/cheap-houses/quiet-location-in-sweden) [Over 80 m² 15](https://realhunt.co/cheap-houses/over-80-sqm-in-sweden) [Over 120 m² 6](https://realhunt.co/cheap-houses/over-120-sqm-in-sweden) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-sweden) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-sweden) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-sweden) [Apartments under €100,000 4](https://realhunt.co/cheap-houses/apartments-under-100000-in-sweden)
+[Under €60,000 9](https://realhunt.co/homes/sweden/under-60000) [Under €80,000 23](https://realhunt.co/homes/sweden/under-80000) [Under €100,000 36](https://realhunt.co/homes/sweden/under-100000) [Under £50,000 8](https://realhunt.co/cheap-houses/under-50000-pounds-in-sweden) [Under $100,000 31](https://realhunt.co/cheap-houses/under-100000-dollars-in-sweden) [By the sea 4](https://realhunt.co/homes/sweden/by-the-sea) [Village houses 27](https://realhunt.co/homes/sweden/village-houses) [In town 5](https://realhunt.co/homes/sweden/in-town) [Norrland 12](https://realhunt.co/homes/sweden/norrland) [Houses 28](https://realhunt.co/homes/sweden/houses) [3 bedrooms 10](https://realhunt.co/homes/sweden/3-bedroom) [4+ bedrooms 7](https://realhunt.co/homes/sweden/4-bedroom) [Near a lake 6](https://realhunt.co/cheap-houses/near-a-lake-in-sweden) [With a garden 19](https://realhunt.co/cheap-houses/with-garden-in-sweden) [With a sauna 4](https://realhunt.co/cheap-houses/with-sauna-in-sweden) [Cabins and cottages 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [With a terrace 10](https://realhunt.co/cheap-houses/with-a-terrace-in-sweden) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-sweden) [With land 9](https://realhunt.co/cheap-houses/with-land-in-sweden) [With a fireplace 4](https://realhunt.co/cheap-houses/with-fireplace-in-sweden) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-sweden) [Olive trees or vines 3](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-sweden) [Near an airport 5](https://realhunt.co/cheap-houses/near-an-airport-in-sweden) [Under €500/m² 4](https://realhunt.co/cheap-houses/under-500-per-sqm-in-sweden) [Score 90+ 8](https://realhunt.co/cheap-houses/score-90-plus-in-sweden) [New this month 4](https://realhunt.co/cheap-houses/new-this-month-in-sweden) [Quiet location 15](https://realhunt.co/cheap-houses/quiet-location-in-sweden) [Over 80 m² 15](https://realhunt.co/cheap-houses/over-80-sqm-in-sweden) [Over 120 m² 6](https://realhunt.co/cheap-houses/over-120-sqm-in-sweden) [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-sweden) [Most space for the money 19](https://realhunt.co/cheap-houses/most-space-for-the-money-in-sweden) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-sweden) [Apartments under €100,000 4](https://realhunt.co/cheap-houses/apartments-under-100000-in-sweden)
 
 #### [Poland](https://realhunt.co/homes/poland) 35 homes[All 35 homes in Poland](https://realhunt.co/homes/poland)
 
@@ -18009,7 +18009,7 @@ List last changed 14 October 2026. Jump to the homes
 - [Cheapest€67,200Through-flat with three bedrooms and a sunny balcony in MalmöApelgården, Malmö84 m² · 3 bed · €800/m² · 50 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/se-malmo-rosengard-67k-1678590)
 - [Most space for the money€98,100Bright 1929 flat with three bedrooms near the centre of LandskronaLandskrona, Skåne110 m² · 3 bed · €892/m² · 50 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/se-landskrona-98k-1673127)
 
-RealHunt lists 4 apartments for sale in Sweden under €100,000 today, priced from €59,000 to €98,100. The cheapest costs €59,000: [Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv), in Tegsnäset (156 m², 4 bedrooms). The median price is €98,100 (€892/m²), against €72,000 (€800/m²) for the 37 homes we list in Sweden.
+RealHunt lists 4 apartments for sale in Sweden under €100,000 today, priced from €59,000 to €98,100. The cheapest costs €59,000: [Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv), in Tegsnäset (156 m², 4 bedrooms). The median price is €98,100 (€892/m²), against €72,000 (€701/m²) for the 37 homes we list in Sweden.
 
 Homes
 4
@@ -18115,7 +18115,7 @@ By area [Norrland 12](https://realhunt.co/homes/sweden/norrland)
 
 By feature [Near a lake 6](https://realhunt.co/cheap-houses/near-a-lake-in-sweden) [With a garden 19](https://realhunt.co/cheap-houses/with-garden-in-sweden) [With a sauna 4](https://realhunt.co/cheap-houses/with-sauna-in-sweden) [Cabins and cottages 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [With a terrace 10](https://realhunt.co/cheap-houses/with-a-terrace-in-sweden) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-sweden) [With land 9](https://realhunt.co/cheap-houses/with-land-in-sweden) [With a fireplace 4](https://realhunt.co/cheap-houses/with-fireplace-in-sweden) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-sweden) [Olive trees or vines 3](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-sweden) [Near an airport 5](https://realhunt.co/cheap-houses/near-an-airport-in-sweden) [Under €500/m² 4](https://realhunt.co/cheap-houses/under-500-per-sqm-in-sweden) [Score 90+ 8](https://realhunt.co/cheap-houses/score-90-plus-in-sweden) [New this month 4](https://realhunt.co/cheap-houses/new-this-month-in-sweden) [Quiet location 15](https://realhunt.co/cheap-houses/quiet-location-in-sweden) [Over 80 m² 15](https://realhunt.co/cheap-houses/over-80-sqm-in-sweden) [Over 120 m² 6](https://realhunt.co/cheap-houses/over-120-sqm-in-sweden)
 
-Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-sweden) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-sweden) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-sweden)
+Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-sweden) [Most space for the money 19](https://realhunt.co/cheap-houses/most-space-for-the-money-in-sweden) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-sweden)
 
 In pounds and dollars [Under £50,000 8](https://realhunt.co/cheap-houses/under-50000-pounds-in-sweden) [Under $100,000 31](https://realhunt.co/cheap-houses/under-100000-dollars-in-sweden)
 
@@ -19429,7 +19429,7 @@ How we choose these homes: a person reads every listing and checks its price, si
 - Ground-floor flat with garden, terrace and garage in Szklarska Poręba, Karkonosze | Poland | €90,600 | 71 m² | 80 | https://realhunt.co/deal/pl-szklarska-poreba-garden-flat-91k-543867
 - Woodland summer cabin with guesthouse and swimming lakes nearby | Sweden | €71,000 | size n/a | 80 | https://realhunt.co/deal/DdSVb-ainBZ
 - Country home with fruit trees, a barn and a stable | Sweden | €85,000 | size n/a | 80 | https://realhunt.co/deal/Da4VmKMoP1y
-- Three-bedroom home with sauna, guest cabin, two heated garages and a 2025 sunroom | Sweden | €81,000 | 29 m² | 80 | https://realhunt.co/deal/DdC7bBTgSg1
+- Three-bedroom home with sauna, guest cabin, two heated garages and a 2025 sunroom | Sweden | €81,000 | size n/a | 80 | https://realhunt.co/deal/DdC7bBTgSg1
 - 5-bed 1929 house a short walk from Lake Lelång | Sweden | €90,000 | size n/a | 80 | https://realhunt.co/deal/DdXqydSo-Hu
 - Colorful one-bedroom apartment with attic and balcony | Italy | €20,000 | 51 m² | 80 | https://realhunt.co/deal/Dcxwhq4kRRe
 - Fully renovated, fully furnished stone home in a quiet Tuscan village | Italy | €75,000 | size n/a | 80 | https://realhunt.co/deal/Dc8Edq5j8H_
@@ -19575,7 +19575,7 @@ How we choose these homes: a person reads every listing and checks its price, si
 - One-bedroom flat with a sunny terrace, shared pool and sea views in Almuñécar | Spain | €149,000 | 45 m² | 77 | https://realhunt.co/deal/es-almunecar-los-pinos-sea-view-pool-flat-149k
 - Red 1870 stuga with a garden near Torsebro | Sweden | €93,823 | size n/a | 77 | https://realhunt.co/deal/DZ-9LczExWp
 - Former railway keeper's cottage with mountain views | Sweden | €73,000 | 50 m² | 77 | https://realhunt.co/deal/DcAr2EbIAqx
-- 1922 homestead with four bedrooms, orchard garden and workshop barn | Sweden | €91,000 | 35 m² | 77 | https://realhunt.co/deal/DdVLmcvoz1P
+- 1922 homestead with four bedrooms, orchard garden and workshop barn | Sweden | €91,000 | size n/a | 77 | https://realhunt.co/deal/DdVLmcvoz1P
 - Historic hilltop home with medieval cellars, terraces and valley views | Italy | €80,000 | size n/a | 77 | https://realhunt.co/deal/DcdKWJrleVQ
 - House in Ventimiglia di Sicilia, Palermo | Italy | €35,000 | 48 m² | 77 | https://realhunt.co/deal/ventimiglia-di-sicilia-35000
 - 3-bedroom house with cellar and double glazing in Mortagne-sur-Gironde, Charente-Maritime | France | €138,000 | 101 m² | 77 | https://realhunt.co/deal/fr-mortagne-sur-gironde-village-house-cellar-double-glazing-138k

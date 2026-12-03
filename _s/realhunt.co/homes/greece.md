@@ -15,7 +15,7 @@ List last changed 29 November 2026. Jump to the homes
 - [Cheapest€68,000Two-level stone house with a sea view in Marathokampos, SamosAgia Triada, Samos80 m² · 2 bed · €850/m² · 50 days on RealHunt](https://realhunt.co/deal/gr-samos-agia-triada-68k-20601330)
 - [Most space for the moneyNew€80,000Renovated 3-bedroom house with garden and fireplaceMikropoli, Drama148 m² · 3 bed · €541/m² · 4 days on RealHunt](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k)
 
-RealHunt lists 68 houses for sale in Greece today, priced from €68,000 to €210,000. The cheapest costs €68,000: [Two-level stone house with a sea view in Marathokampos, Samos](https://realhunt.co/deal/gr-samos-agia-triada-68k-20601330), in Agia Triada (80 m², 2 bedrooms). The median price is €130,000 (€1,397/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 68 houses for sale in Greece today, priced from €68,000 to €210,000. The cheapest costs €68,000: [Two-level stone house with a sea view in Marathokampos, Samos](https://realhunt.co/deal/gr-samos-agia-triada-68k-20601330), in Agia Triada (80 m², 2 bedrooms). The median price is €130,000 (€1,397/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 Can you buy here? Read this first
 Yes. Buyers from outside the EU and EFTA need a permit to buy in designated border areas (parts of northern Greece and eastern Aegean islands such as the Dodecanese and Rhodes). The government has announced a 15% transfer tax for non-EU buyers of homes from 1 January 2027, not yet final in September 2026.
 

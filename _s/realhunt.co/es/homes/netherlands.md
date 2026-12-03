@@ -15,7 +15,7 @@ Lista cambiada por última vez el 13 de octubre de 2026. Ir a las viviendas
 - [La más barata299.000 €Piso de tres habitaciones con terraza de 14 m² al sur junto al metro ReigersbosReigersbos, Amsterdam72 m² · 2 dorm. · 4.153 €/m² · 51 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/nl-amsterdam-299k-968188)
 - [Más metros por el dinero325.000 €Piso esquinero de 107 m² en la planta 10 con vistas a la naturaleza, ÁmsterdamGouden Rand, Amsterdam107 m² · 3 dorm. · 3.037 €/m² · 51 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/nl-amsterdam-325k-505653)
 
-RealHunt tiene hoy 18 pisos en venta en los Países Bajos, con precios de 299.000 € a 339.500 €. La más barata cuesta 299.000 €: [Piso esquinero remodelado con balcón al sur sobre el canal, Reigersbos](https://realhunt.co/es/deal/nl-amsterdam-299k-563619), en Reigersbos (73 m², 2 dormitorios). El precio mediano es de 325.000 € (4.286 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 18 pisos en venta en los Países Bajos, con precios de 299.000 € a 339.500 €. La más barata cuesta 299.000 €: [Piso esquinero remodelado con balcón al sur sobre el canal, Reigersbos](https://realhunt.co/es/deal/nl-amsterdam-299k-563619), en Reigersbos (73 m², 2 dormitorios). El precio mediano es de 325.000 € (4.286 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 18

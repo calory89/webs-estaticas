@@ -1,6 +1,6 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
-tramo,menos de 30 km,0,30,431,151254,1400,415,85,,
-tramo,de 30 a 60 km,30,60,523,106500,984,501,85,,
+tramo,menos de 30 km,0,30,431,151254,1400,414,85,,
+tramo,de 30 a 60 km,30,60,523,106500,984,500,85,,
 tramo,de 60 a 100 km,60,100,342,106500,975,331,84,,
 tramo,100 km o más,100,,58,123000,939,55,83,,
 pais,Países Bajos,,,18,,,,,14,100

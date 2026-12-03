@@ -15,7 +15,7 @@ List last changed 29 November 2026. Jump to the homes
 - [Cheapest€39,0003-bedroom house with terraceNacimiento, Almería100 m² · 3 bed · €390/m² · 63 days on RealHunt](https://realhunt.co/deal/es-nacimiento-39k-60637)
 - [Most space for the money€63,000Bright traditional Aragonese house with a stone-floored entrance patioTorre los Negros, Teruel256 m² · 4 bed · €246/m² · 19 days on RealHunt](https://realhunt.co/deal/es-torre-los-negros-63k-028057)
 
-RealHunt lists 168 houses for sale in Spain today, priced from €39,000 to €348,000. The cheapest costs €39,000: [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), in Nacimiento (100 m², 3 bedrooms). The median price is €125,000 (€1,225/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 168 houses for sale in Spain today, priced from €39,000 to €348,000. The cheapest costs €39,000: [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), in Nacimiento (100 m², 3 bedrooms). The median price is €125,000 (€1,225/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 168

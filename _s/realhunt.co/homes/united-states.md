@@ -15,7 +15,7 @@ List last changed 2 December 2026. Jump to the homes
 - [Cheapest€65,428Updated 3-bed townhouseMcKees Rocks, Pennsylvania106 m² · 3 bed · €617/m² · 71 days on RealHunt](https://realhunt.co/deal/mckees-rocks-65428)
 - [Most space for the money€82,875Move-in ready 2-bed houseChapmanville, West Virginia176 m² · 2 bed · €471/m² · 71 days on RealHunt](https://realhunt.co/deal/chapmanville-82875)
 
-RealHunt lists 114 homes for sale in the United States today, priced from €65,428 to €1,007,610. The cheapest costs €65,428: [Updated 3-bed townhouse in McKees Rocks, Pennsylvania](https://realhunt.co/deal/mckees-rocks-65428), in McKees Rocks (106 m², 3 bedrooms). The median price is €255,400 (€2,066/m²), against €117,200 (€1,058/m²) for the 1364 homes on RealHunt in 30 countries.
+RealHunt lists 114 homes for sale in the United States today, priced from €65,428 to €1,007,610. The cheapest costs €65,428: [Updated 3-bed townhouse in McKees Rocks, Pennsylvania](https://realhunt.co/deal/mckees-rocks-65428), in McKees Rocks (106 m², 3 bedrooms). The median price is €255,400 (€2,066/m²), against €117,200 (€1,055/m²) for the 1364 homes on RealHunt in 30 countries.
 
 Homes
 114

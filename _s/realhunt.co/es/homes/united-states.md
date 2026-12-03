@@ -15,7 +15,7 @@ Lista cambiada por última vez el 2 de diciembre de 2026. Ir a las viviendas
 - [La más barata65.428 €Casa adosada de 3 dormitorios actualizadaMcKees Rocks, Pensilvania106 m² · 3 dorm. · 617 €/m² · 71 días en RealHunt](https://realhunt.co/es/deal/mckees-rocks-65428)
 - [Más metros por el dinero82.875 €Casa de 2 dormitorios lista para entrar a vivir en Chapmanville, Virginia OccidentalChapmanville, West Virginia176 m² · 2 dorm. · 471 €/m² · 71 días en RealHunt](https://realhunt.co/es/deal/chapmanville-82875)
 
-RealHunt tiene hoy 114 viviendas en venta en Estados Unidos, con precios de 65.428 € a 1.007.610 €. La más barata cuesta 65.428 €: [Casa adosada de 3 dormitorios actualizada en McKees Rocks, Pensilvania](https://realhunt.co/es/deal/mckees-rocks-65428), en McKees Rocks (106 m², 3 dormitorios). El precio mediano es de 255.400 € (2.066 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 114 viviendas en venta en Estados Unidos, con precios de 65.428 € a 1.007.610 €. La más barata cuesta 65.428 €: [Casa adosada de 3 dormitorios actualizada en McKees Rocks, Pensilvania](https://realhunt.co/es/deal/mckees-rocks-65428), en McKees Rocks (106 m², 3 dormitorios). El precio mediano es de 255.400 € (2.066 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 114

@@ -15,7 +15,7 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 - [La más barataNueva105.000 €Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 dorm. · 1.346 €/m² · 12 días en RealHunt](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
 - [Más metros por el dineroNueva118.000 €Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, EsloveniaPodturn129 m² · 1 dorm. · 915 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k)
 
-RealHunt tiene hoy 5 casas en venta en Eslovenia, con precios de 105.000 € a 229.000 €. La más barata cuesta 105.000 €: [Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, Goričko](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k), en Ivanjševci (78 m², 1 dormitorio). El precio mediano es de 140.000 € (1.048 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 5 casas en venta en Eslovenia, con precios de 105.000 € a 229.000 €. La más barata cuesta 105.000 €: [Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, Goričko](https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k), en Ivanjševci (78 m², 1 dormitorio). El precio mediano es de 140.000 € (1.048 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 5

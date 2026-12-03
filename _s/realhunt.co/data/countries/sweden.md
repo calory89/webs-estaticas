@@ -1,6 +1,6 @@
 # Cheap homes in Sweden: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 37 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 37 homes is €72,000 (€800 per m², from the 21 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 3 December 2026, RealHunt lists 37 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 37 homes is €72,000 (€701 per m², from the 19 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/sweden · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.pdf
@@ -11,8 +11,8 @@ Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://rea
 | --- | --- |
 | Homes on RealHunt | 37 |
 | Median asking price | €72,000 |
-| Median price per m² | €800 (21 homes with a known size) |
-| Median size | 108 m² |
+| Median price per m² | €701 (19 homes with a known size) |
+| Median size | 110 m² |
 | Cheapest and most expensive | €22,000 · €178,900 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 1.5–3.5% of the price (as of 2026) |
@@ -275,7 +275,7 @@ https://realhunt.co/deal/DdSVb-ainBZ
 
 ### Three-bedroom home with sauna, guest cabin, two heated garages and a 2025 sunroom
 
-€81,000 · Risögrund, Norrbotten, Sweden · 29 m² · 3 bedrooms · RealHunt score 80 · added 2026-09-23
+€81,000 · Risögrund, Norrbotten, Sweden · 3 bedrooms · RealHunt score 80 · added 2026-09-23
 
 A single-storey home with a practical layout: three bedrooms, two terraces and a newly glazed sunroom from 2025. Useful extras include a sauna, a guest cabin and two heated garages, one of them a separate 29 m² building for storage, a workshop or vehicles.
 
@@ -323,7 +323,7 @@ https://realhunt.co/deal/DcAr2EbIAqx
 
 ### 1922 homestead with four bedrooms, orchard garden and workshop barn
 
-€91,000 · Fensbol, Torsby, Värmland, Sweden · 35 m² · 4 bedrooms · RealHunt score 77 · added 2026-09-23
+€91,000 · Fensbol, Torsby, Värmland, Sweden · 4 bedrooms · RealHunt score 77 · added 2026-09-23
 
 Sandbacken has the feel of a small Swedish countryside homestead. Built in 1922, the house keeps plenty of original character and offers five rooms across two floors, including four bedrooms and a bright kitchen with an old-fashioned walk-in pantry.
 

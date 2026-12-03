@@ -15,7 +15,7 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 - [La más barataNueva161.533 €Villa amueblada con piscina privada y jardínAlanya, Antalya250 m² · 2 dorm. · 646 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/tr-alanya-furnished-villa-private-pool-garden-162k)
 - [Más metros por el dineroNueva185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
 
-RealHunt tiene hoy 4 casas en venta en Turquía, con precios de 160.000 € a 185.000 €. La más barata cuesta 160.000 €: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), en Kadriye (195 m², 4 dormitorios). El precio mediano es de 179.000 € (881 €/m²), frente a 117.200 € (1.058 €/m²) de las 1364 viviendas de RealHunt en 30 países.
+RealHunt tiene hoy 4 casas en venta en Turquía, con precios de 160.000 € a 185.000 €. La más barata cuesta 160.000 €: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), en Kadriye (195 m², 4 dormitorios). El precio mediano es de 179.000 € (881 €/m²), frente a 117.200 € (1.055 €/m²) de las 1364 viviendas de RealHunt en 30 países.
 
 Viviendas
 4
