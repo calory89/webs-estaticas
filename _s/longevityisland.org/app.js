@@ -19,13 +19,10 @@
   try{var bl=(navigator.language||'en').slice(0,2).toLowerCase();if(['es','de','nl','fr','it'].indexOf(bl)>-1)$('lg').value=bl}catch(e){}
   // total
   function radio(n){var x=document.querySelector('input[name="'+n+'"]:checked');return x?x.value:''}
-  document.querySelectorAll('input[name="wk"]').forEach(function(r){r.addEventListener('change',function(){$('tot').textContent='€'+(6500*+radio('wk')).toLocaleString('en-GB')})});
   // calculator
-  var yr=$('yrs');function calc(){var y=+yr.value,n=y*6,p=Math.round(6500/n);$('yrsn').textContent=y;$('nights').textContent=n;$('ppn').textContent='€'+p;$('pppn').textContent='€'+Math.round(p/2)}
+  var yr=$('yrs');function calc(){var w=+yr.value,n=w*7*80,p=65000/n;$('yrsn').textContent=w;$('nights').textContent=n.toLocaleString('en-GB');$('ppn').textContent='€'+Math.round(p);$('pppn').textContent='€'+Math.round(p/2)}
   if(yr){yr.addEventListener('input',calc);calc()}
   // summary
-  function sum(){var w=+radio('wk'),se=radio('se');$('sum').textContent=w+(w>1?' weeks':' week')+' a year · '+(se==='Flexible'?'flexible season':se.replace('-','–'))+' · for 2 people'}
-  document.querySelectorAll('#rf input[type=radio]').forEach(function(r){r.addEventListener('change',sum)});
   // draft
   var F=['fn','em','co','wa'];try{var d=JSON.parse(LS.get('lik_draft')||'null');if(d)F.forEach(function(k){if(d[k])$(k).value=d[k]})}catch(e){}
   $('rf').addEventListener('input',function(e){if(e.target&&e.target.classList){e.target.classList.remove('bad');e.target.removeAttribute('aria-invalid')}var d={};F.forEach(function(k){d[k]=$(k).value});LS.set('lik_draft',JSON.stringify(d))});
@@ -59,12 +56,12 @@
     if(!$('ok').checked)return err('Please tick the box so we can email you about your reservation.','ok');
     if($('website').value)return;
     var ref='LI-K-'+Math.random().toString(36).slice(2,6).toUpperCase();
-    var row={name:name,email:em,phone:$('wa').value.trim()||null,consent:true,source:'karimunjawa/reserve',message:JSON.stringify({ref:ref,country:c,weeks:+radio('wk'),season:radio('se'),lang:$('lg').value,price_eur:6500*+radio('wk'),attr:a||{}})};
-    var b=$('sb');b.disabled=true;b.textContent='Reserving your week…';
+    var row={name:name,email:em,phone:$('wa').value.trim()||null,consent:true,source:'karimunjawa/reserve',message:JSON.stringify({ref:ref,country:c,plan:'cabin-all-year-80y',phase:1,lang:$('lg').value,price_eur:65000,payment:'50/50',attr:a||{}})};
+    var b=$('sb');b.disabled=true;b.textContent='Reserving your cabin…';
     (LIVE?fetch(SB.url+'/rest/v1/dossier_leads',{method:'POST',headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(row)}).then(function(r){if(!r.ok)throw 0}):Promise.resolve()).then(function(){
       $('rf').hidden=true;$('done').hidden=false;$('refno').textContent=ref;LS.set('lik_ref',ref);LS.set('lik_draft','');var ce=new Date(Date.now()+14*864e5);$('coolend').textContent=ce.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
-      $('share').href='https://wa.me/?text='+encodeURIComponent('I just reserved a week at Longevity Island in Karimunjawa: one week a year for 50 years, €6,500 for two. Take a look: '+location.origin+location.pathname);
+      $('share').href='https://wa.me/?text='+encodeURIComponent('I just reserved a cabin at Longevity Island in Karimunjawa: our own beach cabin for 80 years, founder price €65,000. Take a look: '+location.origin+location.pathname);
       try{if(window.fbq)fbq('track','Lead')}catch(e){}
-    }).catch(function(){b.disabled=false;b.textContent='Reserve my week, free →';err('Something went wrong. Please try again in a minute.')});
+    }).catch(function(){b.disabled=false;b.textContent='Reserve my cabin, free →';err('Something went wrong. Please try again in a minute.')});
   });
 })();
