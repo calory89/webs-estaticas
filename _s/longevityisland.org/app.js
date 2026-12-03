@@ -11,6 +11,19 @@
   document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
   // attribution
   try{var q=new URLSearchParams(location.search),a=JSON.parse(LS.get('lik_attr')||'null');if(q.get('utm_source')||q.get('fbclid')||!a){a={utm_source:q.get('utm_source'),utm_campaign:q.get('utm_campaign'),utm_content:q.get('utm_content'),fbclid:q.get('fbclid'),ref:document.referrer||null,landed_at:new Date().toISOString()};LS.set('lik_attr',JSON.stringify(a))}}catch(e){var a={}}
+  // currency (prices set in USD)
+  var RATES={USD:1,EUR:0.86,GBP:0.75,AUD:1.52,SGD:1.30,CHF:0.80},SYM={USD:'$',EUR:'€',GBP:'£',AUD:'A$',SGD:'S$',CHF:'CHF '},CUR='USD';
+  function money(v){var r=v*RATES[CUR];if(CUR!=='USD')r=r>=1000?Math.round(r/100)*100:Math.round(r);return (CUR==='USD'?'':'≈ ')+SYM[CUR]+Math.round(r).toLocaleString('en-GB')}
+  function paint(){document.querySelectorAll('.m[data-usd]').forEach(function(e){var t=e.textContent,pre=/^\s/.test(t)?' ':'',post=/\s$/.test(t)?' ':'',plus=/\+\s*$/.test(t)?'+':'';e.textContent=pre+money(+e.getAttribute('data-usd'))+plus+post});var n=$('curnote');if(n)n.hidden=CUR==='USD';if(window.__calc)window.__calc()}
+  function setCur(c){if(!RATES[c])c='USD';CUR=c;LS.set('li_cur',c);var sel=$('cur');if(sel)sel.value=c;paint()}
+  try{fetch('https://open.er-api.com/v6/latest/USD').then(function(r){return r.json()}).then(function(j){if(j&&j.rates){for(var k in RATES)if(j.rates[k])RATES[k]=j.rates[k];paint()}}).catch(function(){})}catch(e){}
+  $('cur').addEventListener('change',function(){setCur(this.value)});
+  setCur(LS.get('li_cur')||'USD');
+  // language (Google Translate, loaded only when a language is chosen)
+  function gtCookie(v){var c='googtrans='+v+';path=/';document.cookie=c;document.cookie=c+';domain='+location.hostname;document.cookie=c+';domain=.'+location.hostname.replace(/^www\./,'')}
+  var gm=document.cookie.match(/googtrans=\/en\/([A-Za-z-]+)/),GL=gm?gm[1]:'en';$('lang').value=GL;
+  $('lang').addEventListener('change',function(){gtCookie(this.value==='en'?'/en/en':'/en/'+this.value);location.reload()});
+  if(GL!=='en'){window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'gt')};var gs=document.createElement('script');gs.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';document.body.appendChild(gs)}
   // countries
   var C=['United Kingdom','Australia','Singapore','Netherlands','Germany','Switzerland','Austria','Ireland','United States','Canada','New Zealand','Hong Kong','United Arab Emirates','Saudi Arabia','Qatar','South Korea','Japan','Taiwan','China','Malaysia','Indonesia','Thailand','Philippines','India','France','Belgium','Luxembourg','Denmark','Sweden','Norway','Finland','Spain','Portugal','Italy','Poland','Czechia','Greece','Israel','Turkey','Mexico','Brazil','Argentina','Chile','Colombia','Other'];
   var co=$('co');co.innerHTML='<option value="">Select</option>'+C.map(function(x){return '<option>'+x+'</option>'}).join('');
@@ -20,7 +33,7 @@
   // total
   function radio(n){var x=document.querySelector('input[name="'+n+'"]:checked');return x?x.value:''}
   // calculator
-  var yr=$('yrs');function calc(){var w=+yr.value,n=w*7*80,p=69500/n;$('yrsn').textContent=w;$('nights').textContent=n.toLocaleString('en-GB');$('ppn').textContent='€'+Math.round(p);$('pppn').textContent='€'+Math.round(p/2)}
+  var yr=$('yrs');window.__calc=function(){if(!yr)return;var w=+yr.value,n=w*7*80,p=69500/n;$('yrsn').textContent=w;$('nights').textContent=n.toLocaleString('en-GB');$('ppn').textContent=money(p);$('pppn').textContent=money(p/2)};var calc=window.__calc;
   if(yr){yr.addEventListener('input',calc);calc()}
   // summary
   // draft
@@ -56,11 +69,11 @@
     if(!$('ok').checked)return err('Please tick the box so we can email you about your reservation.','ok');
     if($('website').value)return;
     var ref='LI-K-'+Math.random().toString(36).slice(2,6).toUpperCase();
-    var row={name:name,email:em,phone:$('wa').value.trim()||null,consent:true,source:'karimunjawa/reserve',message:JSON.stringify({ref:ref,country:c,plan:'cabin-all-year-80y',phase:1,lang:$('lg').value,price_eur:69500,payment:'50/50',attr:a||{}})};
+    var row={name:name,email:em,phone:$('wa').value.trim()||null,consent:true,source:'karimunjawa/reserve',message:JSON.stringify({ref:ref,country:c,plan:'cabin-all-year-80y',phase:1,lang:$('lg').value,price_usd:69500,currency_shown:CUR,payment:'50/50',attr:a||{}})};
     var b=$('sb');b.disabled=true;b.textContent='Reserving your cabin…';
     (LIVE?fetch(SB.url+'/rest/v1/dossier_leads',{method:'POST',headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(row)}).then(function(r){if(!r.ok)throw 0}):Promise.resolve()).then(function(){
       $('rf').hidden=true;$('done').hidden=false;$('refno').textContent=ref;LS.set('lik_ref',ref);LS.set('lik_draft','');var ce=new Date(Date.now()+14*864e5);$('coolend').textContent=ce.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
-      $('share').href='https://wa.me/?text='+encodeURIComponent('I just reserved a cabin at Longevity Island in Karimunjawa: our own beach cabin for 80 years, founder price €69,500. Take a look: '+location.origin+location.pathname);
+      $('share').href='https://wa.me/?text='+encodeURIComponent('I just reserved a cabin at Longevity Island in Karimunjawa: our own beach cabin for 80 years, founder price $69,500. Take a look: '+location.origin+location.pathname);
       try{if(window.fbq)fbq('track','Lead')}catch(e){}
     }).catch(function(){b.disabled=false;b.textContent='Reserve my cabin, free →';err('Something went wrong. Please try again in a minute.')});
   });

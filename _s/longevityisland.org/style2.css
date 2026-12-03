@@ -124,6 +124,13 @@
 .btn-line{border:1px solid var(--line);background:#fff;color:var(--ink)}
 @media print{.honest,.video,#reserve,.lb,.tools,.scrolldown,footer .foot>div:nth-child(2){display:none!important}.hero{min-height:0!important;color:#000}.hero img,.hero picture{display:none}.hero h1,.hero p{color:#000!important;text-shadow:none!important}.rv{opacity:1!important;transform:none!important}section{padding:24px 0!important;break-inside:avoid-page}details{display:block}details>p{display:block!important}.online,.reserve{background:#fff!important;color:#000!important}.online *,.reserve *{color:#000!important}}
 :where(img){height:auto}
+.navr{display:flex;align-items:center;gap:8px}
+.pick{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.14);color:inherit;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 12px;font:600 13px 'Hanken Grotesk',sans-serif;cursor:pointer}
+.nav.solid .pick{background:#fff;color:var(--ink);border-color:var(--line)}
+.pick option{color:#17211f}
+.curnote{font-size:13px;opacity:.9;margin:-14px 0 14px}
+@media(max-width:600px){.navr{gap:5px}.pick{padding:7px 8px;font-size:12px}.nav .btn{padding:9px 11px;font-size:12.5px}.logo span{font-size:0}.logo{gap:0}}
+.goog-te-banner-frame,.skiptranslate>iframe,#goog-gt-tt,.goog-te-balloon-frame{display:none!important}body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
 /* contrast (WCAG AA) */
 :root{--coral2:#a8452c}.btn-coral{background:#c4502f}.btn-coral:hover{background:#a8452c}.m-wet{color:#6b5f4c}
 @media print{.gal,.fac img,.fcard>.pill,.resale .media,.plan .media,img.zoom,.quick,.online,.week,.langs,#compare{display:none!important}.realgal img,.built img{height:150px!important}}
