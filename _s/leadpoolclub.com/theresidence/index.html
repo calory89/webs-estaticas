@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>The Residence · Unlimited leads. Only you in your zone. · LeadPool Club</title>
-<meta name="description" content="One real estate agent per zone. Unlimited access to the best AI-qualified buyer leads in your zone, €1M+ in Meta ads guaranteed by contract, and a beach cabin in Karimunjawa for 70 years that earns you 70% of its rental income. $69,500.">
+<title>The Residence · Don't pay for leads. Get them free and get your money back · LeadPool Club</title>
+<meta name="description" content="Don't pay for leads. Put $69,500 into a beach cabin on Karimunjawa, a UNESCO Biosphere Reserve in Indonesia. Get unlimited exclusive leads in your zone, free holidays and 70% of the rent, and sell your zone at the same price when you leave.">
 <link rel="canonical" href="https://leadpoolclub.com/theresidence/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leadpoolclub.com/theresidence/">
-<meta property="og:title" content="Unlimited leads. Only you in your zone. · The Residence by LeadPool Club">
+<meta property="og:title" content="Don't pay for leads. Get them free, get your money back. · The Residence">
 <meta property="og:description" content="One agent per zone. AI finds, qualifies and sends you the buyers. €1M+ in ads by contract. A beach cabin that pays you 70% of its rent. Is your zone still free?">
 <meta property="og:image" content="https://leadpoolclub.com/theresidence/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -219,6 +219,31 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid
 @media (max-width:560px){.dash{padding:18px}.dash .feed{font-size:11.5px}.feed .row{padding:8px 12px;gap:10px}.kp b{font-size:21px}.board{grid-template-columns:1fr 1fr;gap:8px}.city{font-size:13.5px;padding:11px 10px}.city small{font-size:9px;padding:2px 6px}.nav .logo{font-size:13px}.ai{grid-template-columns:1fr}.isl{grid-auto-rows:150px}.fbox{padding:22px}}
 @media (prefers-reduced-motion:reduce){.marq .t{animation:none}.rv{opacity:1;transform:none}}
 
+/* ===== v6 ===== */
+.eq{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px;margin:24px auto 0;max-width:820px}
+.eq span{font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px)}
+.eq span.hl{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#141006;border-color:transparent}
+.eq i{font-style:normal;color:var(--gold);font-weight:900}
+.vs2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.vs2 .col{border-radius:28px;padding:34px;border:1px solid var(--line);background:var(--bg2)}
+.vs2 .b{background:linear-gradient(160deg,rgba(226,189,115,.15),rgba(94,230,200,.06));border-color:rgba(226,189,115,.45)}
+.vs2 .h{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.vs2 .b .h{color:var(--gold)}
+.lnum{font-size:clamp(48px,6vw,80px);font-weight:900;letter-spacing:-.05em;line-height:1;margin-top:14px}
+.vs2 .a .lnum{color:#8f8c85;text-decoration:line-through;text-decoration-color:#e57373;text-decoration-thickness:4px}
+.lsub{color:#bdb9b0;margin-top:6px}
+.vs2 ul{list-style:none;margin:22px 0;display:grid;gap:10px}
+.vs2 li{display:flex;gap:10px;font-size:16.5px;color:#d9d6ce}
+.vs2 .a li:before{content:"✕";color:#e57373;font-weight:800}
+.vs2 .b li:before{content:"✓";color:var(--teal);font-weight:800}
+.res{border-top:1px solid var(--line);padding-top:18px;font-size:18px}
+.res b{font-size:30px;font-weight:900;letter-spacing:-.03em;margin-left:6px}
+.fine{font-size:13px;color:var(--mut);margin-top:16px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.facts div{border-radius:18px;padding:18px;background:var(--bg2);border:1px solid var(--line)}
+.facts b{display:block;font-size:28px;font-weight:900;letter-spacing:-.03em;color:var(--gold)}
+.facts span{font-size:13.5px;color:#aeaba3}
+@media (max-width:960px){.vs2{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.eq span{font-size:12.5px;padding:6px 11px}}
 /* ===== v5 polish ===== */
 .heroprice{margin-top:10px;font-size:13.5px;color:#d6d3cb;letter-spacing:.01em}
 .hero .wrap{position:relative}
@@ -355,12 +380,13 @@ input[type=range]:focus{box-shadow:none}
   <img class="poster" src="/theresidence/poster.jpg" alt="">
   <video autoplay muted loop playsinline preload="auto" poster="/theresidence/poster.jpg"><source src="/theresidence/island.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <span class="pill"><span class="dot"></span><span id="pilltxt">Applications open · founding members being selected</span></span>
-    <h1><span class="zn" id="zn" hidden></span>Unlimited leads.<br><span class="serif grad">Only you in your zone.</span></h1>
-    <p class="lead">The Residence by LeadPool Club gives <b>one real estate agent per zone</b> unlimited access to the best buyer leads in that zone, found and qualified by our AI and backed by <b>€1M+ in ads, guaranteed by contract</b>. Plus a beach cabin in Indonesia for 70 years that <b>pays you 70% of its rent</b> when you're not there.</p>
-    <div class="ctas"><a class="btn" href="#apply" id="herocta">Is my zone still free? →</a><a class="btn ghost" href="#roi">Calculate my ROI</a></div>
+    <span class="pill"><span class="dot"></span><span id="pilltxt">Only 1 agent per zone · 320 zones worldwide</span></span>
+    <h1><span class="zn" id="zn" hidden></span>Don't pay for leads.<br><span class="serif grad">Get them free. Get your money back.</span></h1>
+    <p class="lead">Your $69,500 isn't spent on leads. It goes into <b>a beach cabin on Karimunjawa, a UNESCO Biosphere Reserve</b> in Indonesia. Use it whenever you want, earn <b>70% of its rent</b>, get <b>unlimited exclusive leads in your zone</b>, and when you leave, <b>sell your zone at the same price you paid</b>.</p>
+    <div class="eq"><span>Free holidays</span><i>+</i><span>70% of the rent</span><i>+</i><span>1,000+ leads a year</span><i>=</i><span class="hl">and your $69,500 back when you sell</span></div>
+    <div class="ctas"><a class="btn" href="#apply" id="herocta">Is my zone still free? →</a><a class="btn ghost" href="#why">How is that possible?</a></div>
     <div class="counter"><span class="dot"></span><span><b>320</b> of 320 zones open · USA · Europe · Middle East · Asia-Pacific</span></div>
-    <div class="heroprice">$69,500 once · or 2 × $34,750 · resell any time at the same price</div>
+    <div class="heroprice">$69,500 · or 2 × $34,750 · only 320 memberships, ever</div>
   </div>
   <div class="vlabel">Karimunjawa, Indonesia · renders of the planned cabins + photos of the island</div>
 </header>
@@ -371,10 +397,27 @@ input[type=range]:focus{box-shadow:none}
   <div><b class="grad">∞</b><span>leads in your zone</span></div>
   <div><b class="grad">€1M+</b><span>ads by contract</span></div>
   <div><b class="grad">70%</b><span>of your cabin's rent</span></div>
-  <div><b class="grad">70 yrs</b><span>365 nights a year</span></div>
+  <div><b class="grad">100%</b><span>back when you sell</span></div>
 </div></div>
 
-<section id="what">
+<section id="why">
+  <div class="wrap">
+    <div class="kick rv">The idea</div>
+    <h2 class="rv">Everyone else makes you <span class="serif grad">pay for leads.</span> We don't.</h2>
+    <p class="sub rv">There are hundreds of websites that sell you leads. You pay, the money is gone, and the same leads go to five other agents. Here your money buys a real asset on a protected island, and the leads come with it.</p>
+    <div class="vs2">
+      <div class="col a rv"><div class="h">Buying leads</div><div class="lnum">$69,500</div><div class="lsub">spent on portals and ads</div>
+        <ul><li>Leads shared with other agents</li><li>No asset, no holidays, no income</li><li>Stop paying and the leads stop</li></ul>
+        <div class="res">You get back: <b>$0</b></div></div>
+      <div class="col b rv"><div class="h">The Residence</div><div class="lnum grad">$69,500</div><div class="lsub">into a beach cabin on a UNESCO island</div>
+        <ul><li>Unlimited leads, only you in your zone</li><li>Holidays whenever you want, 365 nights</li><li>70% of the rent when you're away</li></ul>
+        <div class="res">You get back: <b class="grad">$69,500</b> when you sell your zone</div></div>
+    </div>
+    <p class="fine rv">You sell at the same fixed price to the next agent on your zone's waitlist. Maintenance is $95/month and can be paid from your rental income.</p>
+  </div>
+</section>
+
+<section id="what" style="padding-top:0">
   <div class="wrap">
     <div class="kick rv">What it is</div>
     <h2 class="rv">Three things nobody has ever put <span class="serif grad">in one membership.</span></h2>
@@ -510,6 +553,7 @@ input[type=range]:focus{box-shadow:none}
           <div class="orow"><span>Commission per closing</span><b id="oPer"></b></div>
           <div class="orow"><span>Your 70% of the cabin's rent</span><b id="oRent"></b></div>
           <div class="orow"><span>Membership</span><b id="oPrice"></b></div>
+          <div class="orow"><span>When you sell your zone</span><b id="oBack" style="color:var(--teal)"></b></div>
         </div>
         <div class="payback" id="oPay"></div>
         <a class="btn" href="#apply" style="width:100%;margin-top:18px">Claim my zone with these numbers →</a>
@@ -541,7 +585,8 @@ input[type=range]:focus{box-shadow:none}
   <div class="wrap">
     <div class="kick rv">The island</div>
     <h2 class="rv">Karimunjawa. <span class="serif grad">Your second office is a beach.</span></h2>
-    <p class="sub rv">A protected archipelago of white sand and turquoise water in the Java Sea, Indonesia. On our land, the foundations for all 320 cabins are already built. The new factory-built cabins go on top.</p>
+    <p class="sub rv">27 islands of white sand and turquoise water in the Java Sea, protected as a national marine park and recognised by UNESCO as a Biosphere Reserve. On our land, the foundations for all 320 cabins are already built. The new factory-built cabins go on top.</p>
+    <div class="facts rv"><div><b>UNESCO</b><span>Biosphere Reserve since 2020</span></div><div><b>27</b><span>islands · national marine park</span></div><div><b>#1</b><span>Indonesia, Southeast Asia's largest economy</span></div><div><b>5.4%</b><span>GDP growth, first half of 2026</span></div></div>
     <div class="isl">
       <figure class="g1 rv"><img src="/theresidence/r-aerial.webp" alt="Render of the 320 cabins by the beach" loading="lazy"><figcaption><i>Render</i>320 cabins, 4 terraces, beach club</figcaption></figure>
       <figure class="g2 rv"><img src="/theresidence/r-cabin.webp" alt="Render of a cabin" loading="lazy"><figcaption><i>Render</i>Your cabin</figcaption></figure>
@@ -671,6 +716,7 @@ input[type=range]:focus{box-shadow:none}
     <div class="faq" style="margin-left:0">
       <details><summary>What exactly am I buying?</summary><p>A membership of The Residence by LeadPool Club: exclusivity in your zone, unlimited access to the qualified buyer leads we generate for it (minimum 1,000+ a year), the network of members, monthly talks, and 70 years of access to one of the 320 cabins on our land in Karimunjawa, which we rent out for you when you're away.</p></details>
       <details><summary>How does the rental income work?</summary><p>You block the dates you want to use your cabin. The rest of the year we rent it to travellers and pay you 70% of the rental income; we keep 30% for bookings, guests, cleaning and operations. The $95/month maintenance can be deducted from your share. Every booking is visible in your dashboard.</p></details>
+      <details><summary>Do I really get my money back?</summary><p>When you decide to leave, you sell your membership at the same fixed $69,500 to the next agent on your zone's waitlist, and your zone and cabin pass to them. We run the waitlist and keep advertising every zone. In the meantime you've had the holidays, the rental income and the leads.</p></details>
       <details><summary>What does "unlimited leads" mean?</summary><p>There is no cap and no fee per lead: every qualified buyer our AI and ads bring in for your zone goes to you. The contract guarantees a minimum of 1,000+ a year.</p></details>
       <details><summary>Do I own the cabin?</summary><p>No. The land is held by our company under a leasehold. Your membership gives you the right to use your cabin for 70 years, 365 nights a year, to earn 70% of its rent when you're away, and to sell the membership.</p></details>
       <details><summary>How is the €1M+ in ads guaranteed?</summary><p>It's written into the membership contract: we commit to invest more than €1M in Meta (Facebook and Instagram) ads to generate leads for the members, and you can follow the spend in the CRM.</p></details>
@@ -678,7 +724,7 @@ input[type=range]:focus{box-shadow:none}
       <details><summary>What is a "zone"?</summary><p>A city, or in the largest markets a district (for example Brickell, Miami Beach or Coral Gables in Miami). We define it together on your call.</p></details>
       <details><summary>What does "hold my zone for 48 hours" mean?</summary><p>While we review your application and talk to you, we don't review anyone else for the same zone. It's free and doesn't commit you to anything.</p></details>
       <details><summary>What if my zone is taken?</summary><p>You join that zone's waitlist. If the member sells, the next person on the list can buy at the fixed $69,500.</p></details>
-      <details><summary>Where is the island and what is built?</summary><p>Karimunjawa is an archipelago in the Java Sea, Central Java, Indonesia. On our land the foundations, slabs and drainage for 320 cabins are in place; the new factory-built cabins (shown in the renders) will be installed on them. Environmental approval (AMDAL) is in progress.</p></details>
+      <details><summary>Where is the island and what is built?</summary><p>Karimunjawa is an archipelago of 27 islands in the Java Sea, Central Java, Indonesia: a national marine park and part of the UNESCO Karimunjawa-Jepara-Muria Biosphere Reserve (2020). On our land the foundations, slabs and drainage for 320 cabins are in place; the new factory-built cabins (shown in the renders) will be installed on them. Environmental approval (AMDAL) is in progress.</p></details>
       <details><summary>Which currency do I pay in?</summary><p>Prices are in US dollars and invoiced by Equinox Investment Group LLC. Amounts shown in EUR, GBP or SGD are approximate.</p></details>
       <details><summary>Who can apply?</summary><p>Licensed real estate agents, brokers and developers in the USA, Europe, the Middle East and Asia-Pacific who sell, share and will make the group better.</p></details>
     </div>
@@ -702,7 +748,7 @@ input[type=range]:focus{box-shadow:none}
   function pick(c){document.getElementById('city').value=c;try{document.getElementById('exc').value=c}catch(x){}document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(function(){document.getElementById('email').focus({preventScroll:true})},700);try{gtag('event','city_click',{city:c})}catch(x){}}
   // personalisation ?city=
   var qp=new URLSearchParams(location.search),qc=(qp.get('city')||qp.get('zone')||'').trim().slice(0,40);
-  if(qc){var z=document.getElementById('zn');z.textContent=qc+':';z.hidden=false;document.getElementById('pilltxt').textContent=qc+' is still open · applications in review';document.getElementById('herocta').textContent='Claim '+qc+' →';document.getElementById('city').value=qc;document.getElementById('stz').textContent=qc+' is still open';document.getElementById('dz').textContent=qc}
+  if(qc){document.getElementById('pilltxt').textContent=qc+' is still open · applications in review';document.getElementById('herocta').textContent='Claim '+qc+' →';document.getElementById('city').value=qc;document.getElementById('stz').textContent=qc+' is still open';document.getElementById('dz').textContent=qc}
   // board
   var b=document.getElementById('board');
   CITIES.forEach(function(c,ix){var e=document.createElement('button');e.type='button';e.className='city'+(ix>=18?' xtra':'');e.innerHTML='<span></span><small>OPEN</small>';e.firstChild.textContent=c;e.onclick=function(){pick(c)};b.appendChild(e)});
@@ -729,7 +775,7 @@ input[type=range]:focus{box-shadow:none}
   function calc(){var price=+$('sPrice').value,comm=+$('sComm').value,rate=+$('sRate').value,nights=+$('sNights').value,nightly=+$('sNightly').value;
     $('vPrice').textContent=mk(price);$('vComm').textContent=comm+'%';$('vRate').textContent=rate+'%';$('vNights').textContent=nights;$('vRateN').textContent=m(nightly);
     var closes=1000*rate/100,per=price*comm/100,com=closes*per,rent=nights*nightly*0.7;
-    $('oClose').textContent=closes.toFixed(1).replace(/\.0$/,'');$('oPer').textContent=m(per);$('oRent').textContent=m(rent)+' / yr';$('oTotal').textContent=m(com);$('oPrice').textContent=m(69500)+' once';
+    $('oClose').textContent=closes.toFixed(1).replace(/\.0$/,'');$('oPer').textContent=m(per);$('oRent').textContent=m(rent)+' / yr';$('oTotal').textContent=m(com);$('oPrice').textContent='− '+m(69500);$('oBack').textContent='+ '+m(69500)+' back';
     var need=69500/per;$('oPay').innerHTML='You pay it back with <b>'+(need<=1?'1 closing':Math.ceil(need*10)/10+' closings')+'</b>'+(com>0?' · about <b>'+Math.max(1,Math.round(69500/(com+rent)*12))+' months</b> at these numbers':'');
     $('pOr').textContent=(cur==='USD'?'':m(69500)+' · ')+'or 2 payments of $34,750 · no interest';}
   ['sPrice','sComm','sRate','sNights','sNightly'].forEach(function(id){$(id).addEventListener('input',calc)});
