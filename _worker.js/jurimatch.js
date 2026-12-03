@@ -309,12 +309,15 @@ export async function route(req, u, env, ctx) {
   const urls = Object.entries(m.pages).filter(([, p]) => !p.noindex).map(([path, p]) => [ORIGIN + path, String(p.modified || day).slice(0, 10)]);
   const [firms, posts] = await Promise.all([
     // F3 (2-dic): every public firm with a working website, each under its own slug (see firmSlugs).
-    Promise.all([0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000].map((o) => sb('lawyers?select=id,firm_name,website,source,verified,last_verified_at,domain_checked_at&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
+    // Up to 45,000 firms (one sitemap file holds 50,000 URLs); was capped at 12,000 until 3-dic.
+    Promise.all(Array.from({ length: 45 }, (_, i) => i * 1000).map((o) => sb('lawyers?select=id,firm_name,website,source,verified,last_verified_at,domain_checked_at&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
     sb('blog_posts?select=slug,published_at,created_at&order=published_at.desc&limit=2000', ctx),
   ]);
+  const seenFirm = new Set();
   for (const [f, s] of firmSlugs(firms || [])) {
     const checked = isHand(f) || f.source === RESEARCH;
-    if (badName(f.firm_name) || (!checked && isNonFirm(f.firm_name))) continue;
+    if (seenFirm.has(s) || badName(f.firm_name) || (!checked && isNonFirm(f.firm_name))) continue;
+    seenFirm.add(s);
     urls.push([ORIGIN + '/firms/' + s, String(f.last_verified_at || f.domain_checked_at || day).slice(0, 10)]);
   }
   const dupes = m.blogRedirects || {}; const offTopic = new Set(m.blogNoindex || []);
