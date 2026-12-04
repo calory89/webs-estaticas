@@ -13,6 +13,7 @@
     fr: ["Passez devant la file", "Prenez votre zone.", "Un seul agent immobilier par zone entre à The Residence : des leads exclusifs illimités, une cabane sur une île UNESCO en Indonésie, 70 % de sa location et votre argent récupéré à la revente.", "Réservez votre zone →", "320 zones dans le monde"],
     de: ["Warteliste überspringen", "Sichern Sie Ihre Zone.", "Nur 1 Immobilienmakler pro Zone kommt in The Residence: unbegrenzte exklusive Leads, eine Strandhütte auf einer UNESCO-Insel in Indonesien, 70 % der Miete und Ihr Geld zurück beim Verkauf.", "Zone sichern →", "320 Zonen weltweit"]
   };
+  function U(u) { return lang() === "es" ? u.replace("/theresidence/", "/theresidence/es/") : u; }
   function lang() { var s = document.querySelector('header select[aria-label="Language"]'); var v = (s && s.value) || (document.documentElement.lang || "en").slice(0, 2); return TX[v] ? v : "en"; }
   function css() {
     if (document.getElementById("lp-res-css")) return;
@@ -24,13 +25,13 @@
   function nav() {
     var n = document.querySelector('header nav[aria-label="Main"]');
     if (n && !document.getElementById("lp-res-nav")) {
-      var a = document.createElement("a"); a.id = "lp-res-nav"; a.href = URL_NAV; a.innerHTML = "The Residence <i>1 PER ZONE</i>";
+      var a = document.createElement("a"); a.id = "lp-res-nav"; a.href = U(URL_NAV); a.innerHTML = "The Residence <i>1 PER ZONE</i>";
       a.addEventListener("click", function () { try { gtag("event", "residence_cta_click", { from: "nav" }); } catch (e) {} });
       n.appendChild(a);
     }
     var hd = document.querySelector("header");
     if (hd && !document.getElementById("lp-res-mob")) {
-      var m = document.createElement("a"); m.id = "lp-res-mob"; m.href = URL_NAV; m.innerHTML = "The Residence: only 1 agent per zone <b>CLAIM →</b>";
+      var m = document.createElement("a"); m.id = "lp-res-mob"; m.href = U(URL_NAV); m.innerHTML = "The Residence: only 1 agent per zone <b>CLAIM →</b>";
       m.addEventListener("click", function () { try { gtag("event", "residence_cta_click", { from: "nav_mobile" }); } catch (e) {} });
       hd.parentNode.insertBefore(m, hd.nextSibling);
     }
@@ -42,7 +43,7 @@
     if (!h) return;
     var x = TX[["en", "es", "pt", "fr", "de"][li]];
     var a = document.createElement("a");
-    a.id = "lp-res-cta"; a.href = URL_WL;
+    a.id = "lp-res-cta"; a.href = U(URL_WL);
     a.style.cssText = "display:block;margin:28px auto 0;max-width:460px;text-align:left;text-decoration:none;color:#111;background:linear-gradient(135deg,#f6dca2,#e2bd73);border-radius:24px;padding:22px 22px 20px;box-shadow:0 20px 60px rgba(216,178,106,.35)";
     a.innerHTML = '<div style="font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.75"></div>' +
       '<div style="font:700 26px/1.1 Inter,system-ui,sans-serif;margin:8px 0 6px;letter-spacing:-.01em"></div>' +

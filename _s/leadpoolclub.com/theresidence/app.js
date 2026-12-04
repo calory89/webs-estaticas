@@ -9,6 +9,7 @@
   var CAL='https://cal.com/call-15-min/leadpoolclub';
   function slug(t){return t.normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
   window.__zoneSlug=slug;
+  var ESZ=["Marbella", "Madrid", "Barcelona", "Ibiza", "Mexico City", "Tulum", "Los Cabos", "Palma de Mallorca", "Puerto Banús", "Cancún", "Málaga", "Playa del Carmen", "Puerto Vallarta", "Monterrey", "Guadalajara", "San Miguel de Allende", "Mérida", "Punta Cana", "Santo Domingo", "San Juan", "Nassau", "Grand Cayman", "Barbados", "St. Barths", "Turks & Caicos", "Aruba", "Panama City", "Costa Rica", "Medellín", "Bogotá", "Cartagena", "São Paulo", "Rio de Janeiro", "Florianópolis", "Buenos Aires", "Punta del Este", "Santiago", "Valencia", "Lima", "Seville", "Alicante", "Montego Bay", "Tenerife", "Gran Canaria", "Sotogrande", "Menorca", "San Sebastián"];(function(){var l=document.getElementById('lang');if(!l)return;var es=document.documentElement.lang==='es';if(qc&&ESZ.indexOf(qc)>=0)l.href=es?'/theresidence/'+slug(qc)+'/':'/theresidence/es/'+slug(qc)+'/'})();
   (function(){var dl=document.getElementById('zl'),o='';ZN.forEach(function(n){o+='<option value="'+esc(n)+'">'});dl.innerHTML=o})();
   document.getElementById('zf').addEventListener('submit',function(e){e.preventDefault();var t=document.getElementById('zfi').value.trim();if(!t)return;var i=-1;ZN.forEach(function(n,ix){if(i<0&&n.toLowerCase()===t.toLowerCase())i=ix});
     if(i<0)ZN.forEach(function(n,ix){if(i<0&&n.toLowerCase().indexOf(t.toLowerCase())===0)i=ix});
@@ -27,7 +28,7 @@
     document.title=qc+' · The Residence · only one agent in '+qc+' · LeadPool Club';
     if(!res)document.getElementById('certs').classList.add('show');document.getElementById('certh').textContent=qc;document.getElementById('certn').textContent=qc;
     document.getElementById('certz').textContent=zx?'Zone #'+(zi+1)+' of 320 · '+ZD.regions[zx[1]]:'Exclusive zone';document.getElementById('doorn').textContent='the '+qc+' member';
-    var cu=CAL+'?zone='+encodeURIComponent(qc);['calk','ktcal','calalt'].forEach(function(id){var a=document.getElementById(id);if(a)a.href=cu});
+    var cu=CAL+'?zone='+encodeURIComponent(qc);['calk','ktcal','calalt','stcall'].forEach(function(id){var a=document.getElementById(id);if(a)a.href=cu});
     if(zx){window.__zoneCur=(zx[1]===3?(/^(London|Edinburgh|Manchester|Birmingham|Bristol|Oxford|Cambridge|Bath|Glasgow|Leeds|Liverpool|Cotswolds|Surrey)$/.test(qc)?'GBP':'EUR'):(qc==='Singapore'?'SGD':'USD'));
       var tries=0,ft=setInterval(function(){tries++;if(window.__flyZone&&window.__flyZone(qc)===true||tries>240)clearInterval(ft)},500)}
   }
@@ -65,7 +66,7 @@
     function flyTo(ll,kk){var b=[-ll[0],Math.max(-60,Math.min(60,-ll[1]))];var d=b[0]-rot[0];d=((d+540)%360)-180;fly={t0:performance.now(),a:rot.slice(),b:[rot[0]+d,b[1]],ka:k,kb:kk||Math.max(k,1.8)};spin=false;idle=performance.now()}
     function open(i){var x=ZD.z[i];sel=i;card.querySelector('.gn').textContent=x[0];card.querySelector('.gm').textContent='#'+(i+1)+' of 320 · '+ZD.regions[x[1]];var st=card.querySelector('.gs');st.textContent=x[4]?'Reserved':'Open';st.className='gs'+(x[4]?' r':'');
       var bt=card.querySelector('.btn');bt.style.display=x[4]?'none':'';bt.textContent='Claim '+x[0]+' →';bt.onclick=function(){pick(x[0])};card.querySelector('.gw').textContent=x[4]?'Held for a founding partner. Join the waitlist for this zone.':'Every qualified buyer for '+x[0]+' goes only to its member.';
-      card.classList.add('show');req()}
+      card.classList.add('show');req();try{gtag('event','globe_zone_open',{zone:x[0]})}catch(e){}}
     window.__flyZone=function(name){var i=ZN.indexOf(name);if(i<0||!ready)return false;flyTo([ZD.z[i][3],ZD.z[i][2]],innerWidth<600?1.5:2);open(i);return true};
     function init(){P=d3.geoOrthographic().clipAngle(90).precision(0.5);path=d3.geoPath(P);grat=d3.geoGraticule10();
       atm.setAttribute('fill','url(#atm)');sea.setAttribute('fill','url(#shade)');
@@ -112,15 +113,28 @@
   function m(v){var f=FX[cur];var n=v*f[0];return (cur==='USD'?'':'≈ ')+f[1]+Math.round(n).toLocaleString('en-US')}
   function mk(v){var f=FX[cur],n=v*f[0];return (cur==='USD'?'':'≈ ')+f[1]+(n>=1e6?(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':Math.round(n/5000)*5+'k')}
   var $=function(id){return document.getElementById(id)};
-  function calc(){var price=+$('sPrice').value,comm=+$('sComm').value,rate=+$('sRate').value,nights=+$('sNights').value,nightly=+$('sNightly').value;
+  function calc(){var price=+$('sPrice').value,comm=+$('sComm').value,rate=+$('sRate').value,nights=+$('sNights').value,nightly=+$('sNightly').value,spend=+$('sSpend').value;$('vSpend').textContent=m(spend);
     $('vPrice').textContent=mk(price);$('vComm').textContent=comm+'%';$('vRate').textContent=rate+'%';$('vNights').textContent=nights;$('vRateN').textContent=m(nightly);
     var closes=1000*rate/100,per=price*comm/100,com=closes*per,rent=nights*nightly*0.7;
     $('oClose').textContent=closes.toFixed(1).replace(/\.0$/,'');$('oPer').textContent=m(per);$('oRent').textContent=m(rent)+' / yr';$('oTotal').textContent=m(com);$('oPrice').textContent='− '+m(69500);$('oBack').textContent='+ '+m(69500)+' back';
     var need=69500/per;$('oPay').innerHTML='You pay it back with <b>'+(need<=1?'1 closing':Math.ceil(need*10)/10+' closings')+'</b>'+(com>0?' · about <b>'+Math.max(1,Math.round(69500/(com+rent)*12))+' months</b> at these numbers':'');
+    $('oVs').innerHTML=spend>0?'Over 5 years you would spend <b>'+m(spend*5)+'</b> on leads and get nothing back. Here you get your <b>'+m(69500)+'</b> back when you sell your zone.':'';
     $('pOr').textContent=(cur==='USD'?'':m(69500)+' · ')+'or 2 payments of $34,750 · no interest';}
-  ['sPrice','sComm','sRate','sNights','sNightly'].forEach(function(id){$(id).addEventListener('input',calc)});
+  ['sPrice','sComm','sRate','sNights','sNightly','sSpend'].forEach(function(id){$(id).addEventListener('input',calc)});
   document.querySelectorAll('#cur button').forEach(function(bt){bt.classList.toggle('on',bt.dataset.c===cur);bt.onclick=function(){cur=bt.dataset.c;document.querySelectorAll('#cur button').forEach(function(x){x.classList.toggle('on',x===bt)});calc()}});
   calc();
+  // hero video only on larger screens / no data saver
+  (function(){var v=$('hv');if(!v)return;var c=navigator.connection||{};if(innerWidth<760||c.saveData||/2g/.test(c.effectiveType||''))return;v.src='/theresidence/island.mp4';v.play&&v.play().catch(function(){})})();
+  // deposit / factory / call events
+  document.querySelectorAll('[data-dep]').forEach(function(a){a.addEventListener('click',function(){try{gtag('event','deposit_click',{where:a.dataset.dep,zone:($('city')||{}).value||''})}catch(x){}try{fbq('track','InitiateCheckout',{value:2500,currency:'USD'})}catch(x){}try{clarity('event','deposit_click')}catch(x){}})});
+  [['fvisit','factory_visit_click'],['stcall','call_click'],['calk','call_click'],['ktcal','call_click'],['ktpdf','terms_pdf']].forEach(function(p){var e=$(p[0]);if(e)e.addEventListener('click',function(){try{gtag('event',p[1])}catch(x){}try{clarity('event',p[1])}catch(x){}})});
+  (function(){var z=$('zfi');if(z)z.addEventListener('change',function(){try{gtag('event','zone_search_input')}catch(x){}})})();
+  // reel from ad (?reel=stop|island|city)
+  (function(){var q=new URLSearchParams(location.search),r=(q.get('reel')||q.get('utm_content')||'').toLowerCase(),M={stop:'stop-paying-for-leads',island:'the-island',city:'one-agent-per-city'},k=null;
+    for(var x in M){if(r.indexOf(x)>=0||r.indexOf(M[x])>=0)k=M[x]}if(!k)return;var es=document.documentElement.lang==='es';
+    var w=$('reelw'),v=$('rvid');v.poster='/theresidence/reels/'+k+'.jpg';v.src='/theresidence/reels/'+k+'-'+(es?'es':'en')+'.mp4';w.hidden=false;
+    if(es){$('reelh').textContent='El vídeo que acabas de ver.';$('reelp').textContent='¿Quieres la historia completa? Carlos te lo explica todo aquí abajo en 3 minutos.';$('reelc').textContent='¿Sigue libre mi zona? →'}
+    var hv=$('hvid');if(hv)hv.textContent=es?'▶ Mira el vídeo del anuncio':'▶ Watch the video from the ad';try{gtag('event','reel_landing',{reel:k})}catch(e){}})();
   // founder video
   (function(){var v=$('fvid'),b=$('fplay');if(!v)return;var es=/^es/i.test(navigator.language||'');
     function tr(){for(var i=0;i<v.textTracks.length;i++){var t=v.textTracks[i];t.mode=(t.language===(es?'es':'en'))?'showing':'disabled'}}
@@ -145,12 +159,13 @@
   window.addEventListener('scroll',function(){var r=ap.getBoundingClientRect();st.classList.toggle('show',window.scrollY>700&&(r.top>window.innerHeight||r.bottom<0))},{passive:true});
   // submit helper
   function send(tag,o){var msg='[THE RESIDENCE'+(tag?' · '+tag:'')+'] City: '+o.c+' | Name: '+(o.n||'-')+' | Phone: '+(o.p||'-')+' | Email: '+o.m+' | Hold48h: '+(o.h?'yes':'no')+' | Why: '+(o.w||'-')+' | Cur: '+cur+' | Ref: '+(document.referrer||'-')+' | '+location.search;
+    try{fetch('https://hook.eu1.make.com/lask8w763nd4fcemws1cc5k34ekfjble',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({type:tag||'APPLICATION',zone:o.c,name:o.n||'',email:o.m,phone:o.p||'',hold:o.h?'yes':'no',why:o.w||'',page:location.pathname,src:location.search||document.referrer||'direct'})})}catch(x){}
     return fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/lp_feedback',{method:'POST',headers:{'apikey':'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({kind:'contact',message:msg.slice(0,4000),email:o.m,page:'/theresidence/',user_agent:navigator.userAgent.slice(0,300)})}).then(function(r){if(!r.ok)throw 0})}
   var v=function(id){return $(id).value.trim()},err=$('err'),sb=$('sb'),partial=false;
   function bad(t){err.textContent=t;err.style.display='block'}
   $('nx').onclick=function(){err.style.display='none';if(v('website'))return;if(!v('city')||!/^\S+@\S+\.\S+$/.test(v('email'))){bad('Please enter your zone and a valid email.');return}
     $('p1').hidden=true;$('p2').hidden=false;$('st2').classList.add('on');setTimeout(function(){$('name').focus()},50);
-    if(!partial){partial=true;send('STEP 1',{c:v('city'),m:v('email')}).catch(function(){})}try{gtag('event','residence_step1',{city:v('city')})}catch(x){}};
+    if(!partial){partial=true;send('STEP 1',{c:v('city'),m:v('email')}).catch(function(){})}try{gtag('event','residence_step1',{city:v('city')})}catch(x){}try{clarity('event','residence_step1')}catch(x){}};
   $('bk').onclick=function(){$('p2').hidden=true;$('p1').hidden=false;$('st2').classList.remove('on')};
   $('f').addEventListener('submit',function(ev){ev.preventDefault();err.style.display='none';if(v('website'))return;
     if($('p2').hidden){$('nx').click();return}

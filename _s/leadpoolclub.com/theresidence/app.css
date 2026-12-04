@@ -475,3 +475,22 @@ input[type=range]:focus{box-shadow:none}
 .ftt{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:14px;line-height:1.65}
 .ftt b{display:block;color:var(--txt);margin-bottom:6px}
 @media(max-width:760px){.ftt{grid-template-columns:1fr}.fplay{font-size:15px;padding:12px 20px 12px 14px}}
+
+/* v10 deposit, factory, sticky call, vs */
+.dep{margin-top:10px;width:100%}
+.depg{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+.depc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.depc:first-child{background:linear-gradient(160deg,rgba(226,189,115,.14),rgba(94,230,200,.05));border-color:rgba(226,189,115,.4)}
+.depc h3{font-size:26px;line-height:1.2;margin:10px 0 12px}
+.depc p{color:var(--mut);margin-bottom:14px}
+.deps{margin:0 0 18px 20px;color:var(--txt);line-height:1.8}
+.depok{margin-top:22px;padding:16px 18px;border:1px solid rgba(226,189,115,.4);border-radius:14px;background:rgba(226,189,115,.08);text-align:left;font-size:14px;color:#cfcbc2}
+.depok b{color:var(--txt)}.depok .btn{margin-top:10px}
+.stb{display:flex;gap:8px}
+.vsx{margin-top:10px;font-size:14px;color:var(--mut)}.vsx b{color:var(--txt)}
+@media(max-width:860px){.depg{grid-template-columns:1fr}.depc{padding:24px}.depc h3{font-size:22px}}
+.lang{font-size:13px;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:7px 11px;margin-right:10px}.lang:hover{color:var(--txt)}@media(max-width:560px){.lang{padding:6px 9px;margin-right:6px}}
+.reelw{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center;margin:26px 0 8px}.reelw[hidden]{display:none!important}
+.reelw video{width:300px;aspect-ratio:9/16;border-radius:20px;border:1px solid var(--line);background:#000;object-fit:cover}
+.reelt b{font-size:24px;display:block;margin-bottom:8px}.reelt p{color:var(--mut);margin-bottom:16px}
+@media(max-width:700px){.reelw{grid-template-columns:1fr;justify-items:center;text-align:center}.reelw video{width:min(78vw,320px)}}
