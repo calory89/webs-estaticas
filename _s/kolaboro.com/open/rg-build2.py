@@ -86,7 +86,8 @@ dsl = {v['name']: k for k, v in devs.items()}
 for f in sorted(glob.glob(os.path.join(RG, '[0-9][0-9][0-9].json'))):
     b = json.load(open(f))
     for s, r in b['d'].items():
-        if r.get('dv') in dsl: r['ds'] = dsl[r['dv']]
+        if r.get('dv') in dsl:
+            r['ds'] = dsl[r['dv']]; v = devs[r['ds']]; r['dst'] = [v['n'], v['both'], v['late'], v['late12'], v['abandoned']]
         if r.get('ar'): r['as'] = slugify(r['ar'])
     json.dump(b, open(f, 'w'), ensure_ascii=False, separators=(',', ':'))
 I['sha256'] = {os.path.basename(f)[:3]: hashlib.sha256(open(f, 'rb').read()).hexdigest() for f in sorted(glob.glob(os.path.join(RG, '[0-9][0-9][0-9].json')))}

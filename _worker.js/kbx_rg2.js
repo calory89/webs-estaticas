@@ -23,6 +23,12 @@ async function aj(env, path) {
 const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
 const LATE = 'Late here means the completion certificate is dated a month or more after the possession date in the sale and purchase agreement, as last amended on the register.';
 const gapTxt = g => g == null ? '' : g >= 1 ? g + ' mo after' : g <= -1 ? (-g) + ' mo before' : 'on time';
+const strip = t => String(t).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+// p52: buyer questions answered from the register; no review collection, no ratings, no Review markup
+function faq(head, QA, url) {
+  return [ '<section class="kfaq"><h2>' + esc(head) + '</h2>' + QA.map(q => '<h3>' + esc(q[0]) + '</h3><p>' + q[1] + '</p>').join('') + '</section>',
+    { '@type': 'FAQPage', '@id': url + '#faq', mainEntity: QA.map(q => ({ '@type': 'Question', name: strip(q[0]), acceptedAnswer: { '@type': 'Answer', text: strip(q[1]) } })) } ];
+}
 function page(key, title, desc, body, graph, h1) {
   const url = ORIGIN + '/projects/' + key + '/';
   return { title: title + ' | Kolaboro', desc, canon: url, body: '<h1>' + esc(h1 || title) + '</h1>' + body, ld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id': url, name: title, url }].concat(graph || []) }, lastmod: '2026-12-03', alt: () => url, enOnly: true };
@@ -103,7 +109,7 @@ async function developers(env) {
     '<h2>Most often late</h2><table class="kfacts">' + DEVH + '<tbody>' + late.map(devRow).join('') + '</tbody></table>' +
     (ab.length ? '<h2>Developers with abandoned projects</h2><table class="kfacts">' + DEVH + '<tbody>' + ab.map(devRow).join('') + '</tbody></table>' : '') +
     '<p class="k-small">A record is what the register shows, not a judgement of a company. Developers can <a href="/corrections/">send a correction</a>. Data: <a href="/data/rg/devs.json">devs.json</a> (CC BY 4.0).</p>';
-  return page('registry-developers', 'Developer delivery records from the housing register', 'Which Malaysian developers delivered by the date in the sale agreement, counted from ' + num(D.count) + ' developers on the KPKT register.', body,
+  return page('registry-developers', 'Malaysian developer reviews: who delivers on time', 'Which Malaysian developers delivered by the date in the sale agreement, counted from ' + num(D.count) + ' developers on the KPKT register.', body,
     [{ '@type': 'ItemList', name: 'Developers most often on time', itemListElement: onTime.slice(0, 20).map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', name: v.name })) }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Developers', '/projects/registry-developers/']])]);
 }
 async function developer(env, slug) {
@@ -113,14 +119,22 @@ async function developer(env, slug) {
   const quick = esc(nm) + ' has ' + num(v.n) + ' project' + (v.n === 1 ? '' : 's') + ' on Malaysia\'s housing register' + (v.first ? ', with completion certificates from ' + v.first + (v.last !== v.first ? ' to ' + v.last : '') : '') + '. ' +
     (v.both ? 'In ' + (v.both - v.late) + ' of ' + v.both + ' completed projects with both dates (' + pct(v.both - v.late, v.both) + ') the certificate came by the possession date in the sale agreement; in ' + v.late12 + ' it came a year or more after. ' : '') +
     (v.abandoned ? v.abandoned + ' project' + (v.abandoned === 1 ? ' is' : 's are') + ' listed as abandoned. ' : '');
-  const body = '<p class="lead">' + quick + '</p>' + nav +
+  let body = '<p class="lead">' + quick + '</p>' + nav +
     '<table class="kfacts"><tbody><tr><th>Projects on the register</th><td>' + num(v.n) + '</td></tr><tr><th>Completed / abandoned</th><td>' + v.completed + ' / ' + v.abandoned + '</td></tr><tr><th>Certificate by the agreed date</th><td>' + (v.both ? (v.both - v.late) + ' of ' + v.both : 'n/a') + '</td></tr><tr><th>A year or more after</th><td>' + v.late12 + '</td></tr><tr><th>Median gap</th><td>' + (v.median_gap == null ? 'n/a' : v.median_gap + ' months') + '</td></tr><tr><th>Units</th><td>' + num(v.units) + '</td></tr>' + (v.median_entry_price_myr ? '<tr><th>Median entry price</th><td>RM ' + num(v.median_entry_price_myr) + '</td></tr>' : '') + '<tr><th>Main districts</th><td>' + v.areas.map(a => '<a href="/projects/registry-area-' + slugify(a) + '/">' + esc(a) + '</a>').join('; ') + '</td></tr></tbody></table>' +
     (v.kolaboro ? '<p>Kolaboro profile with current projects and checks: <a href="' + esc(v.kolaboro) + '">' + esc(nm) + '</a>.</p>' : '') +
     '<h2>Projects</h2><table class="kfacts"><thead><tr><th>Project</th><th>District</th><th>Status</th><th>Certificate</th><th>Against the agreed date</th></tr></thead><tbody>' + v.projects.map(p => '<tr><td><a href="/projects/' + esc(p[0]) + '/">' + esc(p[1]) + '</a></td><td>' + esc(p[2] || '') + '</td><td>' + esc(p[3]) + '</td><td>' + (p[4] ? fd(p[4]) : '') + '</td><td>' + gapTxt(p[5]) + '</td></tr>').join('') + '</tbody></table>' +
     '<h2>Buying from ' + esc(nm) + ' now?</h2><p><a class="btn" href="/projects/registry-risk/?developer=' + encodeURIComponent(v.slug) + '">See the delay base rate</a> <a class="btn" href="/check/">Check a project before you pay</a></p>' +
     '<p class="k-small">' + LATE + ' Embed this record: ' + badge + ' <code>&lt;img src="' + ORIGIN + '/api/v1/registry/badge/dev-' + esc(v.slug) + '.svg"&gt;</code> · JSON: <a href="/api/v1/registry/developer/' + esc(v.slug) + '">/api/v1/registry/developer/' + esc(v.slug) + '</a> · <a href="/corrections/">Send a correction</a></p>';
-  return page('registry-dev-' + v.slug, nm + ': delivery record from the register', quick.slice(0, 155), body,
-    [{ '@type': 'Organization', name: nm, url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', sameAs: v.kolaboro ? [v.kolaboro] : undefined }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Developers', '/projects/registry-developers/'], [nm, '/projects/registry-dev-' + v.slug + '/']])], nm + ': delivery record');
+  const dURL = ORIGIN + '/projects/registry-dev-' + v.slug + '/';
+  const [fH, fL] = faq(nm + ' reviews and questions buyers ask', [
+    ['What do reviews of ' + nm + ' say?', 'Buyer reviews and forum opinions of a developer like ' + esc(nm) + ' usually cover finishing, defects and after-sales service; Kolaboro does not collect them or rate the company.' What the official register adds is the delivery record: ' + (v.both ? (v.both - v.late) + ' of ' + v.both + ' completed projects got their completion certificate by the possession date in the sale agreement, and ' + v.late12 + ' came a year or more after.' : 'no completed project with both dates yet.')],
+    ['Does ' + nm + ' deliver on time?', v.both ? 'In ' + pct(v.both - v.late, v.both) + ' of its dated projects on the register, yes. The median gap between the agreed possession date and the certificate is ' + (v.median_gap == null ? 'not known' : v.median_gap + ' months (negative means early)') + '.' : 'The register has no completed project with both dates for this developer.'],
+    ['Has ' + nm + ' abandoned any project?', v.abandoned ? 'Yes. ' + v.abandoned + ' project' + (v.abandoned === 1 ? ' is' : 's are') + ' listed as abandoned on the KPKT register; they are in the table above.' : 'None of its projects on the KPKT register is listed as abandoned.'],
+    ['Where does this record come from?', 'From Malaysia\'s housing ministry register (KPKT TEDUH), project by project, read on 3 Dec 2026. Each project page links to its register record.']
+  ], dURL);
+  body = body.replace('<h2>Buying from ', fH + '<h2>Buying from ');
+  return page('registry-dev-' + v.slug, nm + ' reviews: delivery track record', quick.slice(0, 155), body,
+    [fL, { '@type': 'Organization', name: nm, url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', sameAs: v.kolaboro ? [v.kolaboro] : undefined }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Developers', '/projects/registry-developers/'], [nm, '/projects/registry-dev-' + v.slug + '/']])], nm + ': delivery record');
 }
 async function areasPage(env) {
   const A = await aj(env, 'areas.json'); if (!A) return null;
@@ -136,7 +150,14 @@ async function area(env, slug) {
   const quick = num(a.n) + ' housing projects in ' + esc(a.name) + ' on the register. ' + (a.both ? pct(a.late, a.both) + ' got their completion certificate a month or more after the agreed possession date; ' + pct(a.late12, a.both) + ' a year or more after. ' : '') + (a.median_entry_price_myr ? 'Median entry price RM ' + num(a.median_entry_price_myr) + '.' : '');
   const body = '<p class="lead">' + quick + '</p>' + nav + '<p><a class="btn" href="/projects/registry-risk/?area=' + slug + '">Delay base rate for a developer here</a></p>' +
     '<table class="kfacts"><thead><tr><th>Project</th><th>Developer</th><th>Status</th><th>Year</th></tr></thead><tbody>' + rows.map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + (r[2] ? '<a href="/projects/registry-dev-' + esc(r[2]) + '/">' + esc(r[2].replace(/-/g, ' ')) + '</a>' : '') + '</td><td>' + esc(r[4]) + '</td><td>' + esc(r[5]) + '</td></tr>').join('') + '</tbody></table><p class="k-small">' + LATE + ' JSON: <a href="/api/v1/registry/area/' + slug + '">/api/v1/registry/area/' + slug + '</a></p>';
-  return page('registry-area-' + slug, 'Housing projects in ' + a.name + ': delivery record', quick.slice(0, 155), body, [{ '@type': 'Place', name: a.name }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Districts', '/projects/registry-areas/'], [a.name, '/projects/registry-area-' + slug + '/']])]);
+  const tops = Object.entries(rows.reduce((o, r) => (r[2] && (o[r[2]] = (o[r[2]] || 0) + 1), o), {})).sort((p, q) => q[1] - p[1]).slice(0, 5);
+  const [fH, fL] = faq('New homes in ' + a.name + ': reviews and questions buyers ask', [
+    ['Are new housing projects in ' + a.name + ' delivered on time?', a.both ? 'Of ' + a.both + ' completed projects with both dates on the register, ' + (a.both - a.late) + ' (' + pct(a.both - a.late, a.both) + ') got their completion certificate by the possession date in the sale agreement; ' + a.late12 + ' came a year or more late.' : 'The register has no completed project with both dates here.'],
+    ['Which developers build most in ' + a.name + '?', tops.length ? tops.map(t => '<a href="/projects/registry-dev-' + esc(t[0]) + '/">' + esc(t[0].replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())) + '</a> (' + t[1] + ')').join(', ') + '. Each link opens that developer\'s delivery record, the part that buyer reviews rarely cover.' : 'The register names no developer here.'],
+    ['What do new homes in ' + a.name + ' cost?', a.median_entry_price_myr ? 'The median lowest listed price across projects on the register is RM ' + num(a.median_entry_price_myr) + '. Prices are the developer\'s listed range at launch, not resale prices.' : 'The register lists no prices here.'],
+    ['Have any projects in ' + a.name + ' been abandoned?', a.abandoned ? a.abandoned + ' project' + (a.abandoned === 1 ? ' is' : 's are') + ' listed as abandoned. See <a href="/projects/registry-abandoned/">the abandoned list</a>.' : 'None on the KPKT register.']
+  ], ORIGIN + '/projects/registry-area-' + slug + '/');
+  return page('registry-area-' + slug, 'New homes in ' + a.name + ': developer reviews and delays', quick.slice(0, 155), body.replace('<table class="kfacts">', fH + '<h2>Projects</h2><table class="kfacts">'), [fL, { '@type': 'Place', name: a.name }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Districts', '/projects/registry-areas/'], [a.name, '/projects/registry-area-' + slug + '/']])]);
 }
 async function abandoned(env) {
   const F = await aj(env, 'feed.json'); if (!F) return null;
