@@ -138,7 +138,13 @@
   // founder video
   (function(){var v=$('fvid'),b=$('fplay');if(!v)return;var es=/^es/i.test(navigator.language||'');
     function tr(){for(var i=0;i<v.textTracks.length;i++){var t=v.textTracks[i];t.mode=(t.language===(es?'es':'en'))?'showing':'disabled'}}
-    v.addEventListener('loadedmetadata',tr);b.onclick=function(){v.parentNode.classList.add('on');tr();v.play();try{gtag('event','founder_video_play')}catch(x){}try{fbq('trackCustom','FounderVideoPlay')}catch(x){}};
+    v.addEventListener('loadedmetadata',tr);
+    var g=$('fgate'),ok=false;try{ok=localStorage.getItem('lpr_v')==='1'}catch(x){}
+    function go(){v.parentNode.classList.add('on');v.controls=true;tr();v.play();try{gtag('event','founder_video_play')}catch(x){}try{fbq('trackCustom','FounderVideoPlay')}catch(x){}}
+    b.onclick=function(){if(ok){go();return}b.style.display='none';g.hidden=false;setTimeout(function(){$('fge').focus({preventScroll:true})},50);try{gtag('event','video_gate_view')}catch(x){}};
+    g.addEventListener('submit',function(e){e.preventDefault();var m=$('fge').value.trim();if(!/^\S+@\S+\.\S+$/.test(m)){g.classList.add('err');return}g.classList.remove('err');
+      ok=true;try{localStorage.setItem('lpr_v','1')}catch(x){}var c=($('city')&&$('city').value)||window.ZONE||'-';try{if(!$('email').value)$('email').value=m}catch(x){}
+      try{send('VIDEO EMAIL',{c:c,m:m}).catch(function(){})}catch(x){}try{gtag('event','generate_lead',{form:'video_gate'})}catch(x){}try{fbq('track','Lead',{content_name:'video_gate'})}catch(x){}try{clarity('event','video_gate_email')}catch(x){}go()});
     v.addEventListener('play',function(){v.parentNode.classList.add('on')});
     if(es)document.querySelector('#founder .kick').textContent='Del fundador · subtítulos en español'})();
   // example year
