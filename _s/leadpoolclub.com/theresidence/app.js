@@ -121,6 +121,12 @@
   ['sPrice','sComm','sRate','sNights','sNightly'].forEach(function(id){$(id).addEventListener('input',calc)});
   document.querySelectorAll('#cur button').forEach(function(bt){bt.classList.toggle('on',bt.dataset.c===cur);bt.onclick=function(){cur=bt.dataset.c;document.querySelectorAll('#cur button').forEach(function(x){x.classList.toggle('on',x===bt)});calc()}});
   calc();
+  // founder video
+  (function(){var v=$('fvid'),b=$('fplay');if(!v)return;var es=/^es/i.test(navigator.language||'');
+    function tr(){for(var i=0;i<v.textTracks.length;i++){var t=v.textTracks[i];t.mode=(t.language===(es?'es':'en'))?'showing':'disabled'}}
+    v.addEventListener('loadedmetadata',tr);b.onclick=function(){v.parentNode.classList.add('on');tr();v.play();try{gtag('event','founder_video_play')}catch(x){}try{fbq('trackCustom','FounderVideoPlay')}catch(x){}};
+    v.addEventListener('play',function(){v.parentNode.classList.add('on')});
+    if(es)document.querySelector('#founder .kick').textContent='Del fundador · subtítulos en español'})();
   // example year
   (function(){var g=$('ygrid'),MO=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'],DM=[31,28,31,30,31,30,31,31,30,31,30,31],cells=[],h='';
     MO.forEach(function(mo,mi){h+='<span class="mo">'+mo+'</span>';for(var d=0;d<31;d++)h+=d<DM[mi]?'<i></i>':'<span></span>'});g.innerHTML=h;cells=[].slice.call(g.querySelectorAll('i'));

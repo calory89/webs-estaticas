@@ -462,3 +462,16 @@ input[type=range]:focus{box-shadow:none}
 .allz div{columns:5 150px;margin-top:12px;font-size:12px;line-height:1.9}
 .allz a{color:var(--mut)}
 .allz a:hover{color:var(--gold2)}
+
+/* v9 founder video */
+.hvid{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--gold2);border-bottom:1px solid rgba(246,220,162,.4);padding-bottom:2px}
+.fv{position:relative;margin-top:26px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#000;aspect-ratio:16/9}
+.fv video{width:100%;height:100%;display:block;object-fit:cover}
+.fplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:12px;background:linear-gradient(90deg,var(--gold2),var(--gold));color:#1b1a17;border:0;border-radius:999px;padding:16px 26px 16px 18px;font:700 17px "Inter Tight",sans-serif;cursor:pointer;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.fplay span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1b1a17;color:var(--gold2);font-size:13px;padding-left:2px}
+.fv.on .fplay{display:none}
+.ftr{margin-top:14px;color:var(--mut);font-size:14px}
+.ftr summary{cursor:pointer}
+.ftt{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:14px;line-height:1.65}
+.ftt b{display:block;color:var(--txt);margin-bottom:6px}
+@media(max-width:760px){.ftt{grid-template-columns:1fr}.fplay{font-size:15px;padding:12px 20px 12px 14px}}
