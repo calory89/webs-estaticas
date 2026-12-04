@@ -6,7 +6,7 @@
   // personalisation ?city=
   var qp=new URLSearchParams(location.search),qc=(qp.get('city')||qp.get('zone')||'').trim().slice(0,40);
   if(!qc&&window.ZONE)qc=window.ZONE;
-  var CAL='https://cal.com/call-15-min/the-residence';
+  var CAL='https://cal.com/call-15-min/leadpoolclub';
   function slug(t){return t.normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
   window.__zoneSlug=slug;
   (function(){var dl=document.getElementById('zl'),o='';ZN.forEach(function(n){o+='<option value="'+esc(n)+'">'});dl.innerHTML=o})();
