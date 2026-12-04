@@ -3,3 +3,7 @@
 function fix(){document.querySelectorAll('span.bg-gradient-to-br.from-sky-500').forEach(function(s){if(s.getAttribute('data-lpb'))return;s.setAttribute('data-lpb','1');n++;var id='lpgb'+n;s.style.background='none';s.style.boxShadow='none';
  s.innerHTML=S.replace('class="lpmark"','class="lpmark" style="width:100%;height:100%"').replace('id="lpg"','id="'+id+'"').replace('url(#lpg)','url(#'+id+')')})}
 fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true});})();
+/* 4-dec-2026: the hero buyer cards are examples, so their badge says "Example" (not "Live") */
+(function(){var W={en:'Example',es:'Ejemplo',pt:'Exemplo',fr:'Exemple',de:'Beispiel'};
+function fix(){var l=(document.documentElement.lang||'en').slice(0,2);document.querySelectorAll('span.text-emerald-300').forEach(function(s){var t=s.lastChild;if(t&&t.nodeType===3&&/^\s*Live\s*$/.test(t.nodeValue)){t.nodeValue=W[l]||W.en;s.setAttribute('data-lpx','1')}else if(s.getAttribute('data-lpx')&&t&&t.nodeType===3&&t.nodeValue!==(W[l]||W.en)){t.nodeValue=W[l]||W.en}})}
+fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,characterData:true});})();

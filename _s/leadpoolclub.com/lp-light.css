@@ -35,3 +35,6 @@ section.bg-slate-950[class*="pt-28"] a.border,section.bg-slate-950[class*="pt-28
 #lp-res-nav i{background:#f2661b!important;color:#fff!important}
 ::selection{background:#ffd8bf}
 section.bg-slate-950.scroll-mt-16 .rounded-xl svg:not(.bg-black *),section.bg-slate-950.scroll-mt-16 [class*="rounded-lg"] svg:not(.bg-black *){color:#0b6bd3}
+/* 4-dec-2026: header fits on tablets and small laptops (768-1199 px), no cut-off "Join free" */
+header nav[aria-label="Main"] button,header nav[aria-label="Main"] a{white-space:nowrap}
+@media (min-width:768px) and (max-width:1199px){header nav[aria-label="Main"]{gap:0!important;margin:0!important}header nav[aria-label="Main"]>button{padding-left:6px!important;padding-right:6px!important;font-size:13px!important}#lp-res-nav i{display:none!important}#lp-res-nav{padding-left:10px!important;padding-right:10px!important}header .container{gap:8px!important}}
