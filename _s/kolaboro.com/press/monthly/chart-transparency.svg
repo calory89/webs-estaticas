@@ -1,90 +1,252 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 806" width="760" height="806" role="img" aria-labelledby="t d">
-<title id="t">Transparency index by market</title><desc id="d">Markets with 10 or more tracked projects, 0 to 100 (n = projects). November 2026.. Kolaboro, kolaboro.com. CC BY 4.0. Data: kolaboro.com/data/api/open/markets, November 2026.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 2318" width="760" height="2318" role="img" aria-labelledby="t d">
+<title id="t">Transparency index by market</title><desc id="d">Markets with 10 or more tracked projects, 0 to 100 (n = projects). December 2026.. Kolaboro, kolaboro.com. CC BY 4.0. Data: kolaboro.com/data/api/open/markets, December 2026.</desc>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
 <g font-family="Archivo, 'Helvetica Neue', Arial, sans-serif">
 <text x="24" y="34" font-size="20" font-weight="700" fill="#17212B">Transparency index by market</text>
-<text x="24" y="56" font-size="13" fill="#5B6670">Markets with 10 or more tracked projects, 0 to 100 (n = projects). November 2026.</text>
-<line x1="190.0" x2="190.0" y1="72" y2="756" stroke="#E3E2DD"/>
-<text x="190.0" y="770" font-size="11" text-anchor="middle" fill="#5B6670">0</text>
-<line x1="302.5" x2="302.5" y1="72" y2="756" stroke="#E3E2DD"/>
-<text x="302.5" y="770" font-size="11" text-anchor="middle" fill="#5B6670">25</text>
-<line x1="415.0" x2="415.0" y1="72" y2="756" stroke="#E3E2DD"/>
-<text x="415.0" y="770" font-size="11" text-anchor="middle" fill="#5B6670">50</text>
-<line x1="527.5" x2="527.5" y1="72" y2="756" stroke="#E3E2DD"/>
-<text x="527.5" y="770" font-size="11" text-anchor="middle" fill="#5B6670">75</text>
-<line x1="640.0" x2="640.0" y1="72" y2="756" stroke="#E3E2DD"/>
-<text x="640.0" y="770" font-size="11" text-anchor="middle" fill="#5B6670">100</text>
-<text x="180" y="93" font-size="13" text-anchor="end" fill="#17212B">Dubai</text>
-<path d="M190 78 h369.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-369.5 z" fill="#FF5B14"><title>Dubai: 83 n=71</title></path>
-<text x="571.5" y="93" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">83</tspan> n=71</text>
-<text x="180" y="121" font-size="13" text-anchor="end" fill="#17212B">Abu Dhabi</text>
-<path d="M190 106 h311.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-311.0 z" fill="#FF5B14"><title>Abu Dhabi: 70 n=19</title></path>
-<text x="513.0" y="121" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">70</tspan> n=19</text>
-<text x="180" y="149" font-size="13" text-anchor="end" fill="#17212B">Malaysia</text>
-<path d="M190 134 h297.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-297.5 z" fill="#FF5B14"><title>Malaysia: 67 n=19</title></path>
-<text x="499.5" y="149" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">67</tspan> n=19</text>
-<text x="180" y="177" font-size="13" text-anchor="end" fill="#17212B">Istanbul</text>
-<path d="M190 162 h261.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-261.5 z" fill="#FF5B14"><title>Istanbul: 59 n=13</title></path>
-<text x="463.5" y="177" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">59</tspan> n=13</text>
-<text x="180" y="205" font-size="13" text-anchor="end" fill="#17212B">Philippines</text>
-<path d="M190 190 h252.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-252.5 z" fill="#FF5B14"><title>Philippines: 57 n=14</title></path>
-<text x="454.5" y="205" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">57</tspan> n=14</text>
-<text x="180" y="233" font-size="13" text-anchor="end" fill="#17212B">Vietnam</text>
-<path d="M190 218 h248.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-248.0 z" fill="#FF5B14"><title>Vietnam: 56 n=11</title></path>
-<text x="450.0" y="233" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">56</tspan> n=11</text>
-<text x="180" y="261" font-size="13" text-anchor="end" fill="#17212B">Costa del Sol</text>
-<path d="M190 246 h243.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-243.5 z" fill="#FF5B14"><title>Costa del Sol: 55 n=20</title></path>
-<text x="445.5" y="261" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">55</tspan> n=20</text>
-<text x="180" y="289" font-size="13" text-anchor="end" fill="#17212B">Pattaya</text>
-<path d="M190 274 h243.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-243.5 z" fill="#FF5B14"><title>Pattaya: 55 n=12</title></path>
-<text x="445.5" y="289" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">55</tspan> n=12</text>
-<text x="180" y="317" font-size="13" text-anchor="end" fill="#17212B">Spain</text>
-<path d="M190 302 h230.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-230.0 z" fill="#FF5B14"><title>Spain: 52 n=11</title></path>
-<text x="432.0" y="317" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">52</tspan> n=11</text>
-<text x="180" y="345" font-size="13" text-anchor="end" fill="#17212B">Phuket</text>
-<path d="M190 330 h221.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-221.0 z" fill="#FF5B14"><title>Phuket: 50 n=21</title></path>
-<text x="423.0" y="345" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">50</tspan> n=21</text>
-<text x="180" y="373" font-size="13" text-anchor="end" fill="#17212B">Miami</text>
-<path d="M190 358 h221.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-221.0 z" fill="#FF5B14"><title>Miami: 50 n=13</title></path>
-<text x="423.0" y="373" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">50</tspan> n=13</text>
-<text x="180" y="401" font-size="13" text-anchor="end" fill="#17212B">Georgia</text>
-<path d="M190 386 h212.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-212.0 z" fill="#FF5B14"><title>Georgia: 48 n=12</title></path>
-<text x="414.0" y="401" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">48</tspan> n=12</text>
-<text x="180" y="429" font-size="13" text-anchor="end" fill="#17212B">Oman</text>
-<path d="M190 414 h194.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-194.0 z" fill="#FF5B14"><title>Oman: 44 n=14</title></path>
-<text x="396.0" y="429" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">44</tspan> n=14</text>
-<text x="180" y="457" font-size="13" text-anchor="end" fill="#17212B">Sri Lanka</text>
-<path d="M190 442 h189.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-189.5 z" fill="#FF5B14"><title>Sri Lanka: 43 n=10</title></path>
-<text x="391.5" y="457" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">43</tspan> n=10</text>
-<text x="180" y="485" font-size="13" text-anchor="end" fill="#17212B">Egypt</text>
-<path d="M190 470 h185.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-185.0 z" fill="#FF5B14"><title>Egypt: 42 n=13</title></path>
-<text x="387.0" y="485" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">42</tspan> n=13</text>
-<text x="180" y="513" font-size="13" text-anchor="end" fill="#17212B">Ras Al Khaimah</text>
-<path d="M190 498 h176.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-176.0 z" fill="#FF5B14"><title>Ras Al Khaimah: 40 n=17</title></path>
-<text x="378.0" y="513" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">40</tspan> n=17</text>
-<text x="180" y="541" font-size="13" text-anchor="end" fill="#17212B">Greece</text>
-<path d="M190 526 h176.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-176.0 z" fill="#FF5B14"><title>Greece: 40 n=11</title></path>
-<text x="378.0" y="541" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">40</tspan> n=11</text>
-<text x="180" y="569" font-size="13" text-anchor="end" fill="#17212B">Puerto Vallarta</text>
-<path d="M190 554 h171.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-171.5 z" fill="#FF5B14"><title>Puerto Vallarta: 39 n=12</title></path>
-<text x="373.5" y="569" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">39</tspan> n=12</text>
-<text x="180" y="597" font-size="13" text-anchor="end" fill="#17212B">Riviera Maya</text>
-<path d="M190 582 h167.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-167.0 z" fill="#FF5B14"><title>Riviera Maya: 38 n=21</title></path>
-<text x="369.0" y="597" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">38</tspan> n=21</text>
-<text x="180" y="625" font-size="13" text-anchor="end" fill="#17212B">Bali</text>
-<path d="M190 610 h153.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-153.5 z" fill="#FF5B14"><title>Bali: 35 n=76</title></path>
-<text x="355.5" y="625" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">35</tspan> n=76</text>
-<text x="180" y="653" font-size="13" text-anchor="end" fill="#17212B">Los Cabos</text>
-<path d="M190 638 h149.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-149.0 z" fill="#FF5B14"><title>Los Cabos: 34 n=15</title></path>
-<text x="351.0" y="653" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">34</tspan> n=15</text>
-<text x="180" y="681" font-size="13" text-anchor="end" fill="#17212B">Koh Samui</text>
-<path d="M190 666 h149.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-149.0 z" fill="#FF5B14"><title>Koh Samui: 34 n=12</title></path>
-<text x="351.0" y="681" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">34</tspan> n=12</text>
-<text x="180" y="709" font-size="13" text-anchor="end" fill="#17212B">Sharjah</text>
-<path d="M190 694 h149.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-149.0 z" fill="#FF5B14"><title>Sharjah: 34 n=10</title></path>
-<text x="351.0" y="709" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">34</tspan> n=10</text>
-<text x="180" y="737" font-size="13" text-anchor="end" fill="#17212B">Lombok</text>
-<path d="M190 722 h135.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-135.5 z" fill="#FF5B14"><title>Lombok: 31 n=24</title></path>
-<text x="337.5" y="737" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">31</tspan> n=24</text>
-<text x="24" y="794" font-size="11" fill="#5B6670">Kolaboro, kolaboro.com. CC BY 4.0. Data: kolaboro.com/data/api/open/markets, November 2026.</text>
+<text x="24" y="56" font-size="13" fill="#5B6670">Markets with 10 or more tracked projects, 0 to 100 (n = projects). December 2026.</text>
+<line x1="190.0" x2="190.0" y1="72" y2="2268" stroke="#E3E2DD"/>
+<text x="190.0" y="2282" font-size="11" text-anchor="middle" fill="#5B6670">0</text>
+<line x1="302.5" x2="302.5" y1="72" y2="2268" stroke="#E3E2DD"/>
+<text x="302.5" y="2282" font-size="11" text-anchor="middle" fill="#5B6670">25</text>
+<line x1="415.0" x2="415.0" y1="72" y2="2268" stroke="#E3E2DD"/>
+<text x="415.0" y="2282" font-size="11" text-anchor="middle" fill="#5B6670">50</text>
+<line x1="527.5" x2="527.5" y1="72" y2="2268" stroke="#E3E2DD"/>
+<text x="527.5" y="2282" font-size="11" text-anchor="middle" fill="#5B6670">75</text>
+<line x1="640.0" x2="640.0" y1="72" y2="2268" stroke="#E3E2DD"/>
+<text x="640.0" y="2282" font-size="11" text-anchor="middle" fill="#5B6670">100</text>
+<text x="180" y="93" font-size="13" text-anchor="end" fill="#17212B">Malaysia</text>
+<path d="M190 78 h293.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-293.0 z" fill="#FF5B14"><title>Malaysia: 66 n=2680</title></path>
+<text x="495.0" y="93" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">66</tspan> n=2680</text>
+<text x="180" y="121" font-size="13" text-anchor="end" fill="#17212B">Dubai</text>
+<path d="M190 106 h284.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-284.0 z" fill="#FF5B14"><title>Dubai: 64 n=1195</title></path>
+<text x="486.0" y="121" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">64</tspan> n=1195</text>
+<text x="180" y="149" font-size="13" text-anchor="end" fill="#17212B">Kuala Lumpur</text>
+<path d="M190 134 h275.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-275.0 z" fill="#FF5B14"><title>Kuala Lumpur: 62 n=236</title></path>
+<text x="477.0" y="149" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">62</tspan> n=236</text>
+<text x="180" y="177" font-size="13" text-anchor="end" fill="#17212B">Gurugram</text>
+<path d="M190 162 h221.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-221.0 z" fill="#FF5B14"><title>Gurugram: 50 n=364</title></path>
+<text x="423.0" y="177" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">50</tspan> n=364</text>
+<text x="180" y="205" font-size="13" text-anchor="end" fill="#17212B">Haryana</text>
+<path d="M190 190 h221.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-221.0 z" fill="#FF5B14"><title>Haryana: 50 n=273</title></path>
+<text x="423.0" y="205" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">50</tspan> n=273</text>
+<text x="180" y="233" font-size="13" text-anchor="end" fill="#17212B">Sonipat</text>
+<path d="M190 218 h221.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-221.0 z" fill="#FF5B14"><title>Sonipat: 50 n=80</title></path>
+<text x="423.0" y="233" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">50</tspan> n=80</text>
+<text x="180" y="261" font-size="13" text-anchor="end" fill="#17212B">Faridabad</text>
+<path d="M190 246 h221.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-221.0 z" fill="#FF5B14"><title>Faridabad: 50 n=67</title></path>
+<text x="423.0" y="261" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">50</tspan> n=67</text>
+<text x="180" y="289" font-size="13" text-anchor="end" fill="#17212B">Panchkula</text>
+<path d="M190 274 h221.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-221.0 z" fill="#FF5B14"><title>Panchkula: 50 n=24</title></path>
+<text x="423.0" y="289" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">50</tspan> n=24</text>
+<text x="180" y="317" font-size="13" text-anchor="end" fill="#17212B">Pattaya</text>
+<path d="M190 302 h207.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-207.5 z" fill="#FF5B14"><title>Pattaya: 47 n=20</title></path>
+<text x="409.5" y="317" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">47</tspan> n=20</text>
+<text x="180" y="345" font-size="13" text-anchor="end" fill="#17212B">Georgia</text>
+<path d="M190 330 h185.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-185.0 z" fill="#FF5B14"><title>Georgia: 42 n=17</title></path>
+<text x="387.0" y="345" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">42</tspan> n=17</text>
+<text x="180" y="373" font-size="13" text-anchor="end" fill="#17212B">Uttar Pradesh</text>
+<path d="M190 358 h180.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-180.5 z" fill="#FF5B14"><title>Uttar Pradesh: 41 n=411</title></path>
+<text x="382.5" y="373" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">41</tspan> n=411</text>
+<text x="180" y="401" font-size="13" text-anchor="end" fill="#17212B">Lucknow</text>
+<path d="M190 386 h180.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-180.5 z" fill="#FF5B14"><title>Lucknow: 41 n=184</title></path>
+<text x="382.5" y="401" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">41</tspan> n=184</text>
+<text x="180" y="429" font-size="13" text-anchor="end" fill="#17212B">Noida</text>
+<path d="M190 414 h180.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-180.5 z" fill="#FF5B14"><title>Noida: 41 n=121</title></path>
+<text x="382.5" y="429" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">41</tspan> n=121</text>
+<text x="180" y="457" font-size="13" text-anchor="end" fill="#17212B">Ghaziabad</text>
+<path d="M190 442 h180.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-180.5 z" fill="#FF5B14"><title>Ghaziabad: 41 n=82</title></path>
+<text x="382.5" y="457" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">41</tspan> n=82</text>
+<text x="180" y="485" font-size="13" text-anchor="end" fill="#17212B">Abu Dhabi</text>
+<path d="M190 470 h180.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-180.5 z" fill="#FF5B14"><title>Abu Dhabi: 41 n=58</title></path>
+<text x="382.5" y="485" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">41</tspan> n=58</text>
+<text x="180" y="513" font-size="13" text-anchor="end" fill="#17212B">London</text>
+<path d="M190 498 h180.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-180.5 z" fill="#FF5B14"><title>London: 41 n=11</title></path>
+<text x="382.5" y="513" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">41</tspan> n=11</text>
+<text x="180" y="541" font-size="13" text-anchor="end" fill="#17212B">Pune</text>
+<path d="M190 526 h171.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-171.5 z" fill="#FF5B14"><title>Pune: 39 n=18</title></path>
+<text x="373.5" y="541" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">39</tspan> n=18</text>
+<text x="180" y="569" font-size="13" text-anchor="end" fill="#17212B">Mumbai</text>
+<path d="M190 554 h167.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-167.0 z" fill="#FF5B14"><title>Mumbai: 38 n=26</title></path>
+<text x="369.0" y="569" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">38</tspan> n=26</text>
+<text x="180" y="597" font-size="13" text-anchor="end" fill="#17212B">Mauritius</text>
+<path d="M190 582 h167.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-167.0 z" fill="#FF5B14"><title>Mauritius: 38 n=12</title></path>
+<text x="369.0" y="597" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">38</tspan> n=12</text>
+<text x="180" y="625" font-size="13" text-anchor="end" fill="#17212B">Philippines</text>
+<path d="M190 610 h162.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-162.5 z" fill="#FF5B14"><title>Philippines: 37 n=37</title></path>
+<text x="364.5" y="625" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">37</tspan> n=37</text>
+<text x="180" y="653" font-size="13" text-anchor="end" fill="#17212B">Egypt</text>
+<path d="M190 638 h162.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-162.5 z" fill="#FF5B14"><title>Egypt: 37 n=21</title></path>
+<text x="364.5" y="653" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">37</tspan> n=21</text>
+<text x="180" y="681" font-size="13" text-anchor="end" fill="#17212B">Puerto Vallarta</text>
+<path d="M190 666 h162.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-162.5 z" fill="#FF5B14"><title>Puerto Vallarta: 37 n=14</title></path>
+<text x="364.5" y="681" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">37</tspan> n=14</text>
+<text x="180" y="709" font-size="13" text-anchor="end" fill="#17212B">Panama City</text>
+<path d="M190 694 h162.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-162.5 z" fill="#FF5B14"><title>Panama City: 37 n=11</title></path>
+<text x="364.5" y="709" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">37</tspan> n=11</text>
+<text x="180" y="737" font-size="13" text-anchor="end" fill="#17212B">Ras Al Khaimah</text>
+<path d="M190 722 h158.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-158.0 z" fill="#FF5B14"><title>Ras Al Khaimah: 36 n=39</title></path>
+<text x="360.0" y="737" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">36</tspan> n=39</text>
+<text x="180" y="765" font-size="13" text-anchor="end" fill="#17212B">Bengaluru</text>
+<path d="M190 750 h158.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-158.0 z" fill="#FF5B14"><title>Bengaluru: 36 n=33</title></path>
+<text x="360.0" y="765" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">36</tspan> n=33</text>
+<text x="180" y="793" font-size="13" text-anchor="end" fill="#17212B">Oman</text>
+<path d="M190 778 h158.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-158.0 z" fill="#FF5B14"><title>Oman: 36 n=24</title></path>
+<text x="360.0" y="793" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">36</tspan> n=24</text>
+<text x="180" y="821" font-size="13" text-anchor="end" fill="#17212B">Portugal</text>
+<path d="M190 806 h158.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-158.0 z" fill="#FF5B14"><title>Portugal: 36 n=11</title></path>
+<text x="360.0" y="821" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">36</tspan> n=11</text>
+<text x="180" y="849" font-size="13" text-anchor="end" fill="#17212B">Greece</text>
+<path d="M190 834 h153.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-153.5 z" fill="#FF5B14"><title>Greece: 35 n=20</title></path>
+<text x="355.5" y="849" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">35</tspan> n=20</text>
+<text x="180" y="877" font-size="13" text-anchor="end" fill="#17212B">Costa Rica</text>
+<path d="M190 862 h153.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-153.5 z" fill="#FF5B14"><title>Costa Rica: 35 n=13</title></path>
+<text x="355.5" y="877" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">35</tspan> n=13</text>
+<text x="180" y="905" font-size="13" text-anchor="end" fill="#17212B">Costa del Sol</text>
+<path d="M190 890 h149.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-149.0 z" fill="#FF5B14"><title>Costa del Sol: 34 n=60</title></path>
+<text x="351.0" y="905" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">34</tspan> n=60</text>
+<text x="180" y="933" font-size="13" text-anchor="end" fill="#17212B">Los Cabos</text>
+<path d="M190 918 h149.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-149.0 z" fill="#FF5B14"><title>Los Cabos: 34 n=16</title></path>
+<text x="351.0" y="933" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">34</tspan> n=16</text>
+<text x="180" y="961" font-size="13" text-anchor="end" fill="#17212B">Saudi Arabia</text>
+<path d="M190 946 h144.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-144.5 z" fill="#FF5B14"><title>Saudi Arabia: 33 n=20</title></path>
+<text x="346.5" y="961" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">33</tspan> n=20</text>
+<text x="180" y="989" font-size="13" text-anchor="end" fill="#17212B">Ho Chi Minh City</text>
+<path d="M190 974 h144.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-144.5 z" fill="#FF5B14"><title>Ho Chi Minh City: 33 n=16</title></path>
+<text x="346.5" y="989" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">33</tspan> n=16</text>
+<text x="180" y="1017" font-size="13" text-anchor="end" fill="#17212B">Cyprus</text>
+<path d="M190 1002 h140.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-140.0 z" fill="#FF5B14"><title>Cyprus: 32 n=31</title></path>
+<text x="342.0" y="1017" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">32</tspan> n=31</text>
+<text x="180" y="1045" font-size="13" text-anchor="end" fill="#17212B">Sri Lanka</text>
+<path d="M190 1030 h140.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-140.0 z" fill="#FF5B14"><title>Sri Lanka: 32 n=20</title></path>
+<text x="342.0" y="1045" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">32</tspan> n=20</text>
+<text x="180" y="1073" font-size="13" text-anchor="end" fill="#17212B">French Riviera</text>
+<path d="M190 1058 h140.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-140.0 z" fill="#FF5B14"><title>French Riviera: 32 n=14</title></path>
+<text x="342.0" y="1073" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">32</tspan> n=14</text>
+<text x="180" y="1101" font-size="13" text-anchor="end" fill="#17212B">Balearics</text>
+<path d="M190 1086 h140.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-140.0 z" fill="#FF5B14"><title>Balearics: 32 n=12</title></path>
+<text x="342.0" y="1101" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">32</tspan> n=12</text>
+<text x="180" y="1129" font-size="13" text-anchor="end" fill="#17212B">Lombok</text>
+<path d="M190 1114 h135.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-135.5 z" fill="#FF5B14"><title>Lombok: 31 n=24</title></path>
+<text x="337.5" y="1129" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">31</tspan> n=24</text>
+<text x="180" y="1157" font-size="13" text-anchor="end" fill="#17212B">Koh Samui</text>
+<path d="M190 1142 h135.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-135.5 z" fill="#FF5B14"><title>Koh Samui: 31 n=16</title></path>
+<text x="337.5" y="1157" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">31</tspan> n=16</text>
+<text x="180" y="1185" font-size="13" text-anchor="end" fill="#17212B">Montenegro</text>
+<path d="M190 1170 h135.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-135.5 z" fill="#FF5B14"><title>Montenegro: 31 n=16</title></path>
+<text x="337.5" y="1185" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">31</tspan> n=16</text>
+<text x="180" y="1213" font-size="13" text-anchor="end" fill="#17212B">Malta</text>
+<path d="M190 1198 h135.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-135.5 z" fill="#FF5B14"><title>Malta: 31 n=10</title></path>
+<text x="337.5" y="1213" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">31</tspan> n=10</text>
+<text x="180" y="1241" font-size="13" text-anchor="end" fill="#17212B">Sharjah</text>
+<path d="M190 1226 h131.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-131.0 z" fill="#FF5B14"><title>Sharjah: 30 n=23</title></path>
+<text x="333.0" y="1241" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">30</tspan> n=23</text>
+<text x="180" y="1269" font-size="13" text-anchor="end" fill="#17212B">Algarve</text>
+<path d="M190 1254 h131.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-131.0 z" fill="#FF5B14"><title>Algarve: 30 n=15</title></path>
+<text x="333.0" y="1269" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">30</tspan> n=15</text>
+<text x="180" y="1297" font-size="13" text-anchor="end" fill="#17212B">Hua Hin</text>
+<path d="M190 1282 h131.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-131.0 z" fill="#FF5B14"><title>Hua Hin: 30 n=11</title></path>
+<text x="333.0" y="1297" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">30</tspan> n=11</text>
+<text x="180" y="1325" font-size="13" text-anchor="end" fill="#17212B">Nairobi</text>
+<path d="M190 1310 h131.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-131.0 z" fill="#FF5B14"><title>Nairobi: 30 n=11</title></path>
+<text x="333.0" y="1325" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">30</tspan> n=11</text>
+<text x="180" y="1353" font-size="13" text-anchor="end" fill="#17212B">Istanbul</text>
+<path d="M190 1338 h126.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-126.5 z" fill="#FF5B14"><title>Istanbul: 29 n=220</title></path>
+<text x="328.5" y="1353" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">29</tspan> n=220</text>
+<text x="180" y="1381" font-size="13" text-anchor="end" fill="#17212B">Bali</text>
+<path d="M190 1366 h126.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-126.5 z" fill="#FF5B14"><title>Bali: 29 n=136</title></path>
+<text x="328.5" y="1381" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">29</tspan> n=136</text>
+<text x="180" y="1409" font-size="13" text-anchor="end" fill="#17212B">Phuket</text>
+<path d="M190 1394 h126.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-126.5 z" fill="#FF5B14"><title>Phuket: 29 n=78</title></path>
+<text x="328.5" y="1409" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">29</tspan> n=78</text>
+<text x="180" y="1437" font-size="13" text-anchor="end" fill="#17212B">Bangkok</text>
+<path d="M190 1422 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Bangkok: 28 n=49</title></path>
+<text x="324.0" y="1437" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=49</text>
+<text x="180" y="1465" font-size="13" text-anchor="end" fill="#17212B">Vietnam</text>
+<path d="M190 1450 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Vietnam: 28 n=42</title></path>
+<text x="324.0" y="1465" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=42</text>
+<text x="180" y="1493" font-size="13" text-anchor="end" fill="#17212B">Japan</text>
+<path d="M190 1478 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Japan: 28 n=38</title></path>
+<text x="324.0" y="1493" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=38</text>
+<text x="180" y="1521" font-size="13" text-anchor="end" fill="#17212B">Tokyo</text>
+<path d="M190 1506 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Tokyo: 28 n=38</title></path>
+<text x="324.0" y="1521" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=38</text>
+<text x="180" y="1549" font-size="13" text-anchor="end" fill="#17212B">Costa Blanca</text>
+<path d="M190 1534 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Costa Blanca: 28 n=20</title></path>
+<text x="324.0" y="1549" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=20</text>
+<text x="180" y="1577" font-size="13" text-anchor="end" fill="#17212B">Canary Islands</text>
+<path d="M190 1562 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Canary Islands: 28 n=15</title></path>
+<text x="324.0" y="1577" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=15</text>
+<text x="180" y="1605" font-size="13" text-anchor="end" fill="#17212B">Zanzibar</text>
+<path d="M190 1590 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Zanzibar: 28 n=15</title></path>
+<text x="324.0" y="1605" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=15</text>
+<text x="180" y="1633" font-size="13" text-anchor="end" fill="#17212B">Palm Beach County</text>
+<path d="M190 1618 h122.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-122.0 z" fill="#FF5B14"><title>Palm Beach County: 28 n=11</title></path>
+<text x="324.0" y="1633" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">28</tspan> n=11</text>
+<text x="180" y="1661" font-size="13" text-anchor="end" fill="#17212B">Miami</text>
+<path d="M190 1646 h117.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-117.5 z" fill="#FF5B14"><title>Miami: 27 n=135</title></path>
+<text x="319.5" y="1661" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">27</tspan> n=135</text>
+<text x="180" y="1689" font-size="13" text-anchor="end" fill="#17212B">Cambodia</text>
+<path d="M190 1674 h117.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-117.5 z" fill="#FF5B14"><title>Cambodia: 27 n=27</title></path>
+<text x="319.5" y="1689" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">27</tspan> n=27</text>
+<text x="180" y="1717" font-size="13" text-anchor="end" fill="#17212B">Antalya</text>
+<path d="M190 1702 h117.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-117.5 z" fill="#FF5B14"><title>Antalya: 27 n=21</title></path>
+<text x="319.5" y="1717" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">27</tspan> n=21</text>
+<text x="180" y="1745" font-size="13" text-anchor="end" fill="#17212B">Lisbon</text>
+<path d="M190 1730 h117.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-117.5 z" fill="#FF5B14"><title>Lisbon: 27 n=11</title></path>
+<text x="319.5" y="1745" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">27</tspan> n=11</text>
+<text x="180" y="1773" font-size="13" text-anchor="end" fill="#17212B">Fort Lauderdale</text>
+<path d="M190 1758 h113.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-113.0 z" fill="#FF5B14"><title>Fort Lauderdale: 26 n=38</title></path>
+<text x="315.0" y="1773" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">26</tspan> n=38</text>
+<text x="180" y="1801" font-size="13" text-anchor="end" fill="#17212B">Brazil</text>
+<path d="M190 1786 h113.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-113.0 z" fill="#FF5B14"><title>Brazil: 26 n=22</title></path>
+<text x="315.0" y="1801" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">26</tspan> n=22</text>
+<text x="180" y="1829" font-size="13" text-anchor="end" fill="#17212B">Spain</text>
+<path d="M190 1814 h108.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-108.5 z" fill="#FF5B14"><title>Spain: 25 n=109</title></path>
+<text x="310.5" y="1829" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">25</tspan> n=109</text>
+<text x="180" y="1857" font-size="13" text-anchor="end" fill="#17212B">Northern Cyprus</text>
+<path d="M190 1842 h108.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-108.5 z" fill="#FF5B14"><title>Northern Cyprus: 25 n=53</title></path>
+<text x="310.5" y="1857" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">25</tspan> n=53</text>
+<text x="180" y="1885" font-size="13" text-anchor="end" fill="#17212B">Punta Cana</text>
+<path d="M190 1870 h108.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-108.5 z" fill="#FF5B14"><title>Punta Cana: 25 n=13</title></path>
+<text x="310.5" y="1885" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">25</tspan> n=13</text>
+<text x="180" y="1913" font-size="13" text-anchor="end" fill="#17212B">Gold Coast</text>
+<path d="M190 1898 h104.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-104.0 z" fill="#FF5B14"><title>Gold Coast: 24 n=48</title></path>
+<text x="306.0" y="1913" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">24</tspan> n=48</text>
+<text x="180" y="1941" font-size="13" text-anchor="end" fill="#17212B">Izmir</text>
+<path d="M190 1926 h104.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-104.0 z" fill="#FF5B14"><title>Izmir: 24 n=15</title></path>
+<text x="306.0" y="1941" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">24</tspan> n=15</text>
+<text x="180" y="1969" font-size="13" text-anchor="end" fill="#17212B">Perth</text>
+<path d="M190 1954 h99.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-99.5 z" fill="#FF5B14"><title>Perth: 23 n=20</title></path>
+<text x="301.5" y="1969" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">23</tspan> n=20</text>
+<text x="180" y="1997" font-size="13" text-anchor="end" fill="#17212B">Riviera Maya</text>
+<path d="M190 1982 h95.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-95.0 z" fill="#FF5B14"><title>Riviera Maya: 22 n=170</title></path>
+<text x="297.0" y="1997" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">22</tspan> n=170</text>
+<text x="180" y="2025" font-size="13" text-anchor="end" fill="#17212B">Sydney</text>
+<path d="M190 2010 h95.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-95.0 z" fill="#FF5B14"><title>Sydney: 22 n=91</title></path>
+<text x="297.0" y="2025" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">22</tspan> n=91</text>
+<text x="180" y="2053" font-size="13" text-anchor="end" fill="#17212B">Osaka</text>
+<path d="M190 2038 h95.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-95.0 z" fill="#FF5B14"><title>Osaka: 22 n=20</title></path>
+<text x="297.0" y="2053" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">22</tspan> n=20</text>
+<text x="180" y="2081" font-size="13" text-anchor="end" fill="#17212B">French Alps</text>
+<path d="M190 2066 h95.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-95.0 z" fill="#FF5B14"><title>French Alps: 22 n=14</title></path>
+<text x="297.0" y="2081" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">22</tspan> n=14</text>
+<text x="180" y="2109" font-size="13" text-anchor="end" fill="#17212B">Turkey</text>
+<path d="M190 2094 h90.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-90.5 z" fill="#FF5B14"><title>Turkey: 21 n=119</title></path>
+<text x="292.5" y="2109" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">21</tspan> n=119</text>
+<text x="180" y="2137" font-size="13" text-anchor="end" fill="#17212B">Melbourne</text>
+<path d="M190 2122 h90.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-90.5 z" fill="#FF5B14"><title>Melbourne: 21 n=73</title></path>
+<text x="292.5" y="2137" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">21</tspan> n=73</text>
+<text x="180" y="2165" font-size="13" text-anchor="end" fill="#17212B">Brisbane</text>
+<path d="M190 2150 h90.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-90.5 z" fill="#FF5B14"><title>Brisbane: 21 n=57</title></path>
+<text x="292.5" y="2165" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">21</tspan> n=57</text>
+<text x="180" y="2193" font-size="13" text-anchor="end" fill="#17212B">France</text>
+<path d="M190 2178 h90.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-90.5 z" fill="#FF5B14"><title>France: 21 n=28</title></path>
+<text x="292.5" y="2193" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">21</tspan> n=28</text>
+<text x="180" y="2221" font-size="13" text-anchor="end" fill="#17212B">Warsaw</text>
+<path d="M190 2206 h86.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-86.0 z" fill="#FF5B14"><title>Warsaw: 20 n=16</title></path>
+<text x="288.0" y="2221" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">20</tspan> n=16</text>
+<text x="180" y="2249" font-size="13" text-anchor="end" fill="#17212B">Poland</text>
+<path d="M190 2234 h86.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-86.0 z" fill="#FF5B14"><title>Poland: 20 n=11</title></path>
+<text x="288.0" y="2249" font-size="12" fill="#5B6670"><tspan font-weight="700" fill="#17212B">20</tspan> n=11</text>
+<text x="24" y="2306" font-size="11" fill="#5B6670">Kolaboro, kolaboro.com. CC BY 4.0. Data: kolaboro.com/data/api/open/markets, December 2026.</text>
 </g></svg>

@@ -1,18 +1,18 @@
 {
  "version": "press-monthly-1",
- "month": "2026-11",
- "title": "Kolaboro off-plan data, November 2026",
- "generated": "2026-11-04",
+ "month": "2026-12",
+ "title": "Kolaboro off-plan data, December 2026",
+ "generated": "2026-12-02",
  "licence": "CC BY 4.0",
  "credit": "Kolaboro, kolaboro.com",
  "contact": "press@kolaboro.com",
  "headlines": [
   {
    "key": "share_past_first",
-   "value": 8.2,
+   "value": 7.4,
    "unit": "%",
-   "display": "8.2%",
-   "text": "8.2% of tracked off-plan projects with a usable handover date (62 of 755) are past the first handover date on record.",
+   "display": "7.4%",
+   "text": "7.4% of tracked off-plan projects with a usable handover date (527 of 7163) are past the first handover date on record.",
    "source": [
     "https://kolaboro.com/index/delays/",
     "https://kolaboro.com/data/delay-index.json"
@@ -20,10 +20,10 @@
   },
   {
    "key": "median_late",
-   "value": 10.5,
+   "value": 9.0,
    "unit": "months",
-   "display": "10.5 months",
-   "text": "Median time past the first handover date among those 62 projects: 10.5 months (90th percentile: 35 months).",
+   "display": "9 months",
+   "text": "Median time past the first handover date among those 527 projects: 9 months (90th percentile: 124.8 months).",
    "source": [
     "https://kolaboro.com/index/delays/",
     "https://kolaboro.com/data/delay-index.json"
@@ -31,10 +31,10 @@
   },
   {
    "key": "share_past_current",
-   "value": 4.1,
+   "value": 6.1,
    "unit": "%",
-   "display": "4.1%",
-   "text": "4.1% (31 of 755) are past the handover date their sellers advertise today.",
+   "display": "6.1%",
+   "text": "6.1% (436 of 7163) are past the handover date their sellers advertise today.",
    "source": [
     "https://kolaboro.com/index/delays/",
     "https://kolaboro.com/data/bali-cases.json"
@@ -42,10 +42,10 @@
   },
   {
    "key": "transparency_median",
-   "value": 42.0,
+   "value": 33.0,
    "unit": "of 100",
-   "display": "42 of 100",
-   "text": "Median transparency index across 95 markets with 3 or more tracked projects: 42 out of 100.",
+   "display": "33 of 100",
+   "text": "Median transparency index across 167 markets with 3 or more tracked projects: 33 out of 100.",
    "source": [
     "https://kolaboro.com/transparency-index/",
     "https://kolaboro.com/api/open/markets"
@@ -53,10 +53,10 @@
   },
   {
    "key": "price_index",
-   "value": 100.03,
+   "value": 99.96,
    "unit": "index",
-   "display": "100.03",
-   "text": "Advertised asking-price index, all tracked markets: 100.03 on 2026-11-03 (base 100 on 2026-10-28, same-project pairs only).",
+   "display": "99.96",
+   "text": "Advertised asking-price index, all tracked markets: 99.96 on 2026-11-05 (base 100 on 2026-10-28, same-project pairs only).",
    "source": [
     "https://kolaboro.com/index/prices/",
     "https://kolaboro.com/data/price-index.json"
@@ -64,54 +64,37 @@
   }
  ],
  "paragraph": {
-  "text": "Kolaboro data show 896 tracked projects across 144 markets in November 2026. Of these, 755 projects have a handover date that can be used for the delay index. History for the delay index starts this month. Among those 755 projects, 62 are past the first handover date, a share of 8.2%, and 31 are past the current advertised handover date, a share of 4.1%. For projects past the first handover date, the median is 10.5 months and the 90th percentile is 35.0 months. In 50 markets, at least 5 projects have a handover date. The transparency index covers 95 markets, with a median of 42.0 on a scale with a maximum of 100. The price index for all markets stands at 100.03, against a base of 100.",
-  "by": "checked-draft",
+  "text": "Kolaboro data for December 2026 cover 8696 off-plan projects in 212 markets. Of the 7163 projects with a usable handover date that are not completed, 527 (7.4%) are past the first handover date on record, with a median of 9 months and a 90th percentile of 124.8 months past that date. 436 (6.1%) are past the date their sellers advertise today. The median transparency index across 167 markets with 3 or more projects is 33 out of 100. The advertised asking-price index for all tracked markets stood at 99.96 on 2026-11-05, against a base of 100 on 2026-10-28. History for the delay index starts this month.",
+  "by": "template",
   "check": {
-   "numbers_found": [
-    "896",
-    "144",
-    "2026",
-    "755",
-    "755",
-    "62",
-    "8.2",
-    "31",
-    "4.1",
-    "10.5",
-    "90",
-    "35.0",
-    "50",
-    "5",
-    "95",
-    "42.0",
-    "100",
-    "100.03",
-    "100"
-   ],
+   "numbers_found": [],
    "all_backed": true,
-   "problems": []
+   "problems": [],
+   "rejected": true,
+   "words": 0,
+   "draft": ""
   },
   "template_check": {
    "numbers_found": [
     "2026",
-    "896",
-    "144",
-    "755",
-    "62",
-    "8.2",
-    "10.5",
+    "8696",
+    "212",
+    "7163",
+    "527",
+    "7.4",
+    "9",
     "90",
-    "35",
-    "31",
-    "4.1",
-    "95",
+    "124.8",
+    "436",
+    "6.1",
+    "167",
     "3",
-    "42",
+    "33",
     "100",
-    "100.03",
+    "99.96",
     "2026",
     "11",
-    "03",
+    "05",
     "100",
     "2026",
     "10",
@@ -121,7 +104,16 @@
    "problems": []
   }
  },
- "ai_spend": null,
+ "ai_spend": {
+  "stop_reason": "max_tokens",
+  "blocks": [
+   "thinking"
+  ],
+  "words": 0,
+  "input_tokens": 480,
+  "output_tokens": 600,
+  "usd_upper_bound": 0.0104
+ },
  "charts": [
   {
    "file": "chart-delays.svg",
@@ -137,22 +129,22 @@
   }
  ],
  "facts": {
-  "month": "November 2026",
-  "tracked_projects": 896,
-  "markets_tracked": 144,
-  "projects_with_usable_handover_date": 755,
-  "past_first_handover": 62,
-  "share_past_first_pct": 8.2,
-  "past_current_advertised_handover": 31,
-  "share_past_current_pct": 4.1,
-  "median_months_past_first_handover": 10.5,
-  "p90_months_past_first_handover": 35.0,
-  "markets_with_at_least_5_dated_projects": 50,
-  "transparency_index_median": 42.0,
-  "markets_with_transparency_index": 95,
-  "price_index_all_markets": "100.03",
+  "month": "December 2026",
+  "tracked_projects": 8696,
+  "markets_tracked": 212,
+  "projects_with_usable_handover_date": 7163,
+  "past_first_handover": 527,
+  "share_past_first_pct": 7.4,
+  "past_current_advertised_handover": 436,
+  "share_past_current_pct": 6.1,
+  "median_months_past_first_handover": 9.0,
+  "p90_months_past_first_handover": 124.8,
+  "markets_with_at_least_5_dated_projects": 110,
+  "transparency_index_median": 33.0,
+  "markets_with_transparency_index": 167,
+  "price_index_all_markets": "99.96",
   "price_index_base_date": "2026-10-28",
-  "price_index_date": "2026-11-03",
+  "price_index_date": "2026-11-05",
   "constants": {
    "percentile": 90,
    "transparency_min_projects": 3,
@@ -164,14 +156,26 @@
  "inputs": [
   {
    "file": "/data/bali-cases.json",
-   "sha256": "b43b17f35cef73dd0c6740a22dfd01570891b622a69ce9c2ea64c3991b34dfec",
-   "updated": "2026-11-04",
-   "projects": 896
+   "sha256": "33e59478b676fce6afe5c6feb2ee01eaedb91df3ae8d253559f5bc32054112ee",
+   "updated": "2026-12-02",
+   "projects": 8696
+  },
+  {
+   "file": "/data/named.json",
+   "sha256": "ba4dbddaa74da0db3aee8b28840b44c3cd22bc492f302c385bc0274e28e731e5",
+   "updated": "2026-12-02",
+   "projects": 8701
+  },
+  {
+   "file": "/data/promises.json",
+   "sha256": "841b7b40fd0848a325a9401c6811a82bfbcb4afcb28dc187c08cfe573af0d10e",
+   "updated": "2026-12-03",
+   "projects": 822
   },
   {
    "file": "/data/price-index.json",
-   "sha256": "4ce4d49efcfdd774f1e3e2485db94eb4131ef6dc65136cdbf9c5c2f137ac0fbe",
-   "generated": "2026-11-03"
+   "sha256": "c66603a2d62453651a567569418ab5c5c6f9a4f5acb0eeb449812f6252b051ab",
+   "generated": "2026-11-20"
   }
  ],
  "rules": [
@@ -180,5 +184,17 @@
   "Adjectives appear only when a number in the same sentence backs them.",
   "Code checks that every number in the summary paragraph appears in the facts above, and uses the template text if any does not."
  ],
- "previous": []
+ "previous": [
+  {
+   "month": "2026-11",
+   "headlines": [
+    "8.2% of tracked off-plan projects with a usable handover date (62 of 755) are past the first handover date on record.",
+    "Median time past the first handover date among those 62 projects: 10.5 months (90th percentile: 35 months).",
+    "4.1% (31 of 755) are past the handover date their sellers advertise today.",
+    "Median transparency index across 95 markets with 3 or more tracked projects: 42 out of 100.",
+    "Advertised asking-price index, all tracked markets: 100.03 on 2026-11-03 (base 100 on 2026-10-28, same-project pairs only)."
+   ],
+   "paragraph": "Kolaboro data show 896 tracked projects across 144 markets in November 2026. Of these, 755 projects have a handover date that can be used for the delay index. History for the delay index starts this month. Among those 755 projects, 62 are past the first handover date, a share of 8.2%, and 31 are past the current advertised handover date, a share of 4.1%. For projects past the first handover date, the median is 10.5 months and the 90th percentile is 35.0 months. In 50 markets, at least 5 projects have a handover date. The transparency index covers 95 markets, with a median of 42.0 on a scale with a maximum of 100. The price index for all markets stands at 100.03, against a base of 100."
+  }
+ ]
 }
