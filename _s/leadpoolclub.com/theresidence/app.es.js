@@ -5,6 +5,12 @@
   function pick(c){document.getElementById('city').value=c;try{document.getElementById('exc').value=c}catch(x){}document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(function(){document.getElementById('email').focus({preventScroll:true})},700);try{gtag('event','city_click',{city:c})}catch(x){}}
   // personalisation ?city=
   var qp=new URLSearchParams(location.search),qc=(qp.get('city')||qp.get('zone')||'').trim().slice(0,40);
+  var ES_=document.documentElement.lang==='es';
+  (function(){var h=document.querySelector('.hero h1');if(!h)return;
+    if(window.ZONE){h.innerHTML=window.ZONE.replace(/[<>&]/g,'')+'.'+(ES_?' Un solo agente.':' One agent.')+'<br><span class="serif grad">'+(ES_?'¿Eres tú?':'Is it you?')+'</span>';return}
+    var v='A';try{v=localStorage.getItem('lpr_ab')||(Math.random()<.5?'A':'B');localStorage.setItem('lpr_ab',v)}catch(x){}window.__ab=v;
+    if(v==='B')h.innerHTML=ES_?'Todos los compradores de tu ciudad.<br><span class="serif grad">Un solo agente. Recuperas tus $69,500.</span>':'Every buyer in your city.<br><span class="serif grad">One agent. Your $69,500 back.</span>';
+    try{gtag('event','ab_headline',{variant:v})}catch(x){}try{clarity('set','ab_headline',v)}catch(x){}})();
   if(!qc&&window.ZONE)qc=window.ZONE;
   var CAL='https://cal.com/call-15-min/leadpoolclub';
   function slug(t){return t.normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
@@ -48,13 +54,13 @@
     var HOME=[98,-32],rot=HOME.slice(),k=1,W=0,H=0,R=0,pend=false,P=null,path=null,land=null,grat=null,ready=false,idle=0,spin=true,fly=null,sel=-1,KJ=[110.45,-5.85];
     function el(t,c,parent){var e=document.createElementNS(NS,t);if(c)e.setAttribute('class',c);(parent||svg).appendChild(e);return e}
     var defs=el('defs');defs.innerHTML='<radialGradient id="atm" cx="50%" cy="50%" r="50%"><stop offset="85%" stop-color="#5ee6c8" stop-opacity="0"/><stop offset="93%" stop-color="#5ee6c8" stop-opacity=".18"/><stop offset="100%" stop-color="#5ee6c8" stop-opacity="0"/></radialGradient><radialGradient id="shade" cx="38%" cy="32%" r="75%"><stop offset="0%" stop-color="#16303a"/><stop offset="100%" stop-color="#081217"/></radialGradient>';
-    var atm=el('circle','atm'),sea=el('path','sea'),gp=el('path','grat'),lp=el('path','land'),arcsG=el('g','arcs'),pinG=el('g'),pins=[],arcs=[],kjc,kjr,kjt,selr;
+    var atm=el('circle','atm'),sea=el('path','sea'),gp=el('path','grat'),lp=el('path','land'),arcsG=el('g','arcs'),pinG=el('g'),pins=[],arcs=[],kjc,kjr,kjt,selr,selArc=null,selArcE=null;
     function sz(){W=box.clientWidth;H=box.clientHeight;R=Math.min(W,H)*0.44;svg.setAttribute('viewBox','0 0 '+W+' '+H)}
     function vis(ll){return d3.geoDistance(ll,[-rot[0],-rot[1]])<1.53}
     function render(){pend=false;if(!ready)return;P.rotate(rot).scale(R*k).translate([W/2,H/2]);
       atm.setAttribute('cx',W/2);atm.setAttribute('cy',H/2);atm.setAttribute('r',R*k*1.09);
       sea.setAttribute('d',path({type:'Sphere'}));gp.setAttribute('d',path(grat)||'');if(land)lp.setAttribute('d',path(land)||'');
-      arcs.forEach(function(a){a.e.setAttribute('d',path(a.g)||'')});
+      arcs.forEach(function(a){a.e.setAttribute('d',path(a.g)||'')});if(selArcE)selArcE.setAttribute('d',selArc?(path(selArc)||''):'');
       ZD.z.forEach(function(x,i){var e=pins[i],ll=[x[3],x[2]];if(vis(ll)){var p=P(ll);e.setAttribute('cx',p[0]);e.setAttribute('cy',p[1]);e.style.display=''}else e.style.display='none'});
       if(vis(KJ)){var kp=P(KJ);[kjc,kjr].forEach(function(c){c.setAttribute('cx',kp[0]);c.setAttribute('cy',kp[1]);c.style.display=''});kjt.setAttribute('x',kp[0]+12);kjt.setAttribute('y',kp[1]+4);kjt.style.display=''}else{kjc.style.display=kjr.style.display=kjt.style.display='none'}
       if(sel>=0){var x=ZD.z[sel],ll2=[x[3],x[2]];if(vis(ll2)){var q=P(ll2);selr.setAttribute('cx',q[0]);selr.setAttribute('cy',q[1]);selr.style.display=''}else selr.style.display='none'}else selr.style.display='none'}
@@ -66,7 +72,7 @@
     function flyTo(ll,kk){var b=[-ll[0],Math.max(-60,Math.min(60,-ll[1]))];var d=b[0]-rot[0];d=((d+540)%360)-180;fly={t0:performance.now(),a:rot.slice(),b:[rot[0]+d,b[1]],ka:k,kb:kk||Math.max(k,1.8)};spin=false;idle=performance.now()}
     function open(i){var x=ZD.z[i];sel=i;card.querySelector('.gn').textContent=x[0];card.querySelector('.gm').textContent='#'+(i+1)+' de 320 · '+(RG[x[1]]||ZD.regions[x[1]]);var st=card.querySelector('.gs');st.textContent=x[4]?'Reservada':'Libre';st.className='gs'+(x[4]?' r':'');
       var bt=card.querySelector('.btn');bt.style.display=x[4]?'none':'';bt.textContent='Reservar '+x[0]+' →';bt.onclick=function(){pick(x[0])};card.querySelector('.gw').textContent=x[4]?'Reservada para un socio fundador. Apúntate a la lista de espera de esta zona.':'Cada comprador cualificado de '+x[0]+' va solo a su miembro.';
-      card.classList.add('show');req();try{gtag('event','globe_zone_open',{zone:x[0]})}catch(e){}}
+      card.classList.add('show');selArc={type:'LineString',coordinates:[[x[3],x[2]],KJ]};req();try{gtag('event','globe_zone_open',{zone:x[0]})}catch(e){}}
     window.__flyZone=function(name){var i=ZN.indexOf(name);if(i<0||!ready)return false;flyTo([ZD.z[i][3],ZD.z[i][2]],innerWidth<600?1.5:2);open(i);return true};
     function init(){P=d3.geoOrthographic().clipAngle(90).precision(0.5);path=d3.geoPath(P);grat=d3.geoGraticule10();
       atm.setAttribute('fill','url(#atm)');sea.setAttribute('fill','url(#shade)');
@@ -75,7 +81,7 @@
         c.addEventListener('mouseenter',function(){tip.textContent=x[0]+(x[4]?' · reservada':' · libre');tip.style.left=c.getAttribute('cx')+'px';tip.style.top=c.getAttribute('cy')+'px';tip.classList.add('show')});
         c.addEventListener('mouseleave',function(){tip.classList.remove('show')});
         c.addEventListener('click',function(ev){ev.stopPropagation();touch();open(i)});return c});
-      selr=el('circle','selr');selr.setAttribute('r',11);
+      selArcE=el('path','arc sel',arcsG);selr=el('circle','selr');selr.setAttribute('r',11);
       kjr=el('circle','gkr');kjr.setAttribute('r',8);kjc=el('circle','gk');kjc.setAttribute('r',6);kjt=el('text','gkt');kjt.textContent='The Residence · Karimunjawa';
       ready=true;sz();render();requestAnimationFrame(loop);
       fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json').then(function(r){return r.json()}).then(function(t){land=topojson.feature(t,t.objects.land);req()}).catch(function(){})}
@@ -92,8 +98,8 @@
     box.addEventListener('wheel',function(e){e.preventDefault();touch();k=Math.max(0.8,Math.min(8,k*(e.deltaY<0?1.12:1/1.12)));req()},{passive:false});
     function z(f){touch();fly={t0:performance.now(),a:rot.slice(),b:rot.slice(),ka:k,kb:Math.max(0.8,Math.min(8,k*f))}}
     document.getElementById('zin').onclick=function(){z(1.5)};document.getElementById('zout').onclick=function(){z(1/1.5)};
-    document.getElementById('zres').onclick=function(){sel=-1;card.classList.remove('show');fly={t0:performance.now(),a:rot.slice(),b:HOME.slice(),ka:k,kb:1};spin=false;idle=performance.now()-4000};
-    document.getElementById('gx').onclick=function(){sel=-1;card.classList.remove('show');req()};
+    document.getElementById('zres').onclick=function(){sel=-1;selArc=null;card.classList.remove('show');fly={t0:performance.now(),a:rot.slice(),b:HOME.slice(),ka:k,kb:1};spin=false;idle=performance.now()-4000};
+    document.getElementById('gx').onclick=function(){sel=-1;selArc=null;card.classList.remove('show');req()};
     window.addEventListener('resize',function(){sz();req()});
   })();
   // count-up + scroll progress
@@ -135,6 +141,30 @@
     var w=$('reelw'),v=$('rvid');v.poster='/theresidence/reels/'+k+'.jpg';v.src='/theresidence/reels/'+k+'-'+(es?'es':'en')+'.mp4';w.hidden=false;
     if(es){$('reelh').textContent='El vídeo que acabas de ver.';$('reelp').textContent='¿Quieres la historia completa? Carlos te lo explica todo aquí abajo en 3 minutos.';$('reelc').textContent='¿Sigue libre mi zona? →'}
     var hv=$('hvid');if(hv)hv.textContent=es?'▶ Mira el vídeo del anuncio':'▶ Watch the video from the ad';try{gtag('event','reel_landing',{reel:k})}catch(e){}})();
+
+  // v12: night poster, gallery lightbox, clickable year, sticky after video, zone card
+  (function(){var h=new Date().getHours();if((h>=19||h<6)&&innerWidth<760){var p=document.querySelector('.hero .poster');if(p)p.src='/theresidence/r-night.webp'}})();
+  (function(){var figs=[].slice.call(document.querySelectorAll('.isl figure'));if(!figs.length)return;var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button class="lx" aria-label="Close">×</button><button class="lp" aria-label="Previous">‹</button><img alt=""><button class="ln" aria-label="Next">›</button><div class="lc"></div>';document.body.appendChild(lb);
+    var im=lb.querySelector('img'),lc=lb.querySelector('.lc'),k=0,x0=null;function show(i){k=(i+figs.length)%figs.length;var f=figs[k];im.src=f.querySelector('img').src;im.alt=f.querySelector('img').alt;lc.textContent=f.querySelector('figcaption').textContent;lb.classList.add('show')}
+    figs.forEach(function(f,i){f.addEventListener('click',function(){show(i);try{gtag('event','gallery_open')}catch(e){}})});
+    lb.querySelector('.lx').onclick=function(){lb.classList.remove('show')};lb.querySelector('.lp').onclick=function(e){e.stopPropagation();show(k-1)};lb.querySelector('.ln').onclick=function(e){e.stopPropagation();show(k+1)};
+    lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('show')});document.addEventListener('keydown',function(e){if(!lb.classList.contains('show'))return;if(e.key==='ArrowRight')show(k+1);if(e.key==='ArrowLeft')show(k-1);if(e.key==='Escape')lb.classList.remove('show')});
+    lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)show(k+(d<0?1:-1));x0=null})})();
+  (function(){var g=$('ygrid');if(!g)return;g.addEventListener('click',function(e){var c=e.target;if(c.tagName!=='I')return;c.className=c.className==='m'?'':'m';try{gtag('event','year_cell_click')}catch(x){}})})();
+  (function(){var v=$('fvid'),st=$('sticky');if(!v||!st)return;var es=document.documentElement.lang==='es';function upd(){st.classList.add('vid');var s=st.querySelector('.s2');if(s)s.textContent=es?'Bloquea tu zona 48 h, gratis':'Hold your zone 48h, free';var a=st.querySelector('.btn:not(.ghost)');if(a)a.textContent=es?'Bloquear →':'Hold it →'}v.addEventListener('timeupdate',function(){if(v.currentTime>45)upd()});v.addEventListener('ended',upd)})();
+  window.__pass=function(o){var cv=$('pcv');if(!cv||!cv.getContext)return;var es=document.documentElement.lang==='es',x=cv.getContext('2d'),W=1080,H=1350,zi=-1;ZN.forEach(function(n,i){if(zi<0&&n.toLowerCase()===String(o.c).toLowerCase())zi=i});
+    var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0e1013');g.addColorStop(1,'#07080a');x.fillStyle=g;x.fillRect(0,0,W,H);
+    x.strokeStyle='#b8964f';x.lineWidth=3;x.strokeRect(40,40,W-80,H-80);x.strokeStyle='rgba(184,150,79,.4)';x.lineWidth=1.5;x.strokeRect(56,56,W-112,H-112);
+    x.textAlign='center';x.fillStyle='#e2bd73';x.font='700 30px "Inter Tight",sans-serif';x.fillText('LEADPOOL CLUB · THE RESIDENCE',W/2,170);
+    x.fillStyle='#f5f3ee';x.font='italic 64px "Instrument Serif",Georgia,serif';x.fillText(es?'Candidato a miembro fundador':'Founding member candidate',W/2,300);
+    var name=String(o.c||'').slice(0,22);x.font='900 '+(name.length>12?110:150)+'px "Inter Tight",sans-serif';var gg=x.createLinearGradient(200,0,880,0);gg.addColorStop(0,'#f6dca2');gg.addColorStop(.5,'#e2bd73');gg.addColorStop(1,'#5ee6c8');x.fillStyle=gg;x.fillText(name,W/2,560);
+    x.fillStyle='#cfcbc2';x.font='500 40px "Inter Tight",sans-serif';x.fillText(zi>=0?((es?'Zona #':'Zona #')+(zi+1)+(es?' de 320':' of 320')):(es?'Zona exclusiva':'Zona exclusiva'),W/2,650);
+    x.fillStyle='#f5f3ee';x.font='600 44px "Inter Tight",sans-serif';[[es?'1 agente por zona':'1 agent per zone',820],[es?'Una cabaña en Karimunjawa · 70 años':'A beach cabin in Karimunjawa · 70 years',900],[es?'70% del alquiler · reventa fija $69,500':'70% of the rent · fixed $69,500 resale',980]].forEach(function(l){x.fillText(l[0],W/2,l[1])});
+    x.fillStyle='#9a9890';x.font='500 30px "Inter Tight",sans-serif';x.fillText(es?'Solicitud enviada · pendiente de llamada':'Application sent · call pending',W/2,1150);x.fillStyle='#e2bd73';x.fillText('leadpoolclub.com/theresidence',W/2,1210);
+    try{$('pdl').href=cv.toDataURL('image/png')}catch(e){}
+    var url=location.origin+'/theresidence/'+(es?'es/':'')+'?utm_source=share&utm_medium=member_card',txt=es?'Solo un agente inmobiliario por ciudad. ¿Sigue libre la tuya?':'Only one real estate agent per city. Is yours still open?';
+    $('pshare').onclick=function(){try{gtag('event','share_click')}catch(e){}if(navigator.share){navigator.share({title:'The Residence',text:txt,url:url}).catch(function(){})}else{try{navigator.clipboard.writeText(txt+' '+url);$('pshare').textContent=es?'Enlace copiado ✓':'Link copied ✓'}catch(e){}}};
+    (function confetti(){var c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:150';c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);var q=c.getContext('2d'),P=[];for(var i=0;i<90;i++)P.push({x:Math.random()*c.width,y:-20-Math.random()*200,v:2+Math.random()*3,s:4+Math.random()*5,r:Math.random()*6,h:Math.random()<.6?'#e2bd73':'#5ee6c8'});var t0=performance.now();(function f(t){q.clearRect(0,0,c.width,c.height);P.forEach(function(p){p.y+=p.v;p.x+=Math.sin((t+p.r*100)/300);q.fillStyle=p.h;q.fillRect(p.x,p.y,p.s,p.s*.6)});if(t-t0<2600)requestAnimationFrame(f);else c.remove()})(t0)})()};
   // founder video
   (function(){var v=$('fvid'),b=$('fplay');if(!v)return;var es=true;
     function tr(){for(var i=0;i<v.textTracks.length;i++){var t=v.textTracks[i];t.mode=(t.language===(es?'es':'en'))?'showing':'disabled'}}
@@ -164,7 +194,7 @@
   var st=$('sticky'),ap=$('apply');
   window.addEventListener('scroll',function(){var r=ap.getBoundingClientRect();st.classList.toggle('show',window.scrollY>700&&(r.top>window.innerHeight||r.bottom<0))},{passive:true});
   // submit helper
-  function send(tag,o){var msg='[THE RESIDENCE'+(tag?' · '+tag:'')+'] City: '+o.c+' | Name: '+(o.n||'-')+' | Phone: '+(o.p||'-')+' | Email: '+o.m+' | Hold48h: '+(o.h?'yes':'no')+' | Why: '+(o.w||'-')+' | Cur: '+cur+' | Ref: '+(document.referrer||'-')+' | '+location.search;
+  function send(tag,o){var msg='[THE RESIDENCE'+(tag?' · '+tag:'')+'] City: '+o.c+' | Name: '+(o.n||'-')+' | Phone: '+(o.p||'-')+' | Email: '+o.m+' | Hold48h: '+(o.h?'yes':'no')+' | Why: '+(o.w||'-')+' | AB: '+(window.__ab||'zone')+' | Cur: '+cur+' | Ref: '+(document.referrer||'-')+' | '+location.search;
     try{fetch('https://hook.eu1.make.com/lask8w763nd4fcemws1cc5k34ekfjble',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({type:tag||'APPLICATION',zone:o.c,name:o.n||'',email:o.m,phone:o.p||'',hold:o.h?'yes':'no',why:o.w||'',page:location.pathname,src:location.search||document.referrer||'direct'})})}catch(x){}
     return fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/lp_feedback',{method:'POST',headers:{'apikey':'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({kind:'contact',message:msg.slice(0,4000),email:o.m,page:'/theresidence/',user_agent:navigator.userAgent.slice(0,300)})}).then(function(r){if(!r.ok)throw 0})}
   var v=function(id){return $(id).value.trim()},err=$('err'),sb=$('sb'),partial=false;
@@ -178,7 +208,7 @@
     var o={n:v('name'),c:v('city'),m:v('email'),p:v('phone'),w:v('whyme'),h:$('hold').checked};
     if(!o.n||o.p.replace(/\D/g,'').length<6){bad('Añade tu nombre y teléfono.');return}
     sb.disabled=true;sb.textContent='Enviando…';
-    send('',o).then(function(){$('f').style.display='none';$('okcity').textContent=o.c;$('okhold').textContent=o.h?' y tu zona está bloqueada 48 horas':'';$('ok').style.display='block';
+    send('',o).then(function(){$('f').style.display='none';$('okcity').textContent=o.c;$('okhold').textContent=o.h?' y tu zona está bloqueada 48 horas':'';$('ok').style.display='block';try{window.__pass(o)}catch(e){}
       var cq='?zone='+encodeURIComponent(o.c)+'&name='+encodeURIComponent(o.n)+'&email='+encodeURIComponent(o.m)+'&attendeePhoneNumber='+encodeURIComponent(o.p.replace(/[^\d+]/g,''));
       $('calf').src=CAL+cq+'&embed=true&theme=light&layout=month_view';$('calalt').href=CAL+cq;
       try{gtag('event','generate_lead',{form:'theresidence',city:o.c})}catch(x){}try{fbq('track','Lead')}catch(x){}})
