@@ -102,6 +102,20 @@
   </div>
 </section>
 
+<section id="behind" style="padding-top:44px;padding-bottom:0"><div class="wrap"><div class="behind rv">
+  <div class="bh-l"><img src="/theresidence/founder-face.jpg?v=2" alt="Carlos de Ory" loading="lazy"><div><b>Carlos de Ory</b><span>Fundador de LeadPool Club</span></div></div>
+  <div class="bh-r">
+    <div class="kick">Quién está detrás</div>
+    <h3>Un reclutador que se hizo marketer y lleva 11 años comprando atención.</h3>
+    <ul class="bh-facts">
+      <li><b>Robert Half · Kraft Heinz</b><span>Empezó en selección de talento: encontrar a la persona correcta, rápido y a escala.</span></li>
+      <li><b>11 años de marketing de resultados</b><span>Dirige un negocio de marketing de afiliación basado en anuncios de Facebook desde 2015.</span></li>
+      <li><b>400K+</b><span>Seguidores en Happy Low Cost, su página de chollos de viaje. Sabe cómo conseguir que la gente levante la mano.</span></li>
+      <li><b>Agentes de IA para crecer</b><span>Construye la IA que encuentra, cualifica y reparte los compradores que vas a recibir.</span></li>
+    </ul>
+  </div>
+</div></div></section>
+
 <section id="why">
   <div class="wrap">
     <div class="verbs rv"><span>Disfruta.</span><span>Gana.</span><span>Recupéralo.</span></div>
@@ -182,6 +196,35 @@
   </div>
 </section>
 
+<section id="learn" style="padding-top:0">
+  <div class="wrap">
+    <div class="lrng">
+      <div class="lcard rv">
+        <div class="kick">Tus primeros 30 días</div>
+        <ol class="tl">
+          <li><b>Día 1</b><span>Firmas y pagas. Tu zona es tuya.</span></li>
+          <li><b>Día 2</b><span>Acceso a tu CRM. Guardas tus leads actuales en la <a href="/vault/?lang=es">bóveda de leads</a>.</span></li>
+          <li><b>Semana 1</b><span>Montamos las campañas de tu zona y tus idiomas.</span></li>
+          <li><b>Semanas 2–4</b><span>Empiezan a llegar compradores cualificados a tu CRM, puntuados por nuestra IA.</span></li>
+          <li><b>Día 30</b><span>Llamada de revisión con Carlos: leads, inversión y qué ajustar.</span></li>
+        </ol>
+      </div>
+      <div class="lcard rv">
+        <div class="kick">Qué significa la puntuación</div>
+        <div class="sc"><i class="s90">90+</i><span><b>Listo.</b> Ha reservado llamada o ha respondido, plazo y presupuesto claros.</span></div>
+        <div class="sc"><i class="s75">70–89</i><span><b>Templado.</b> Ha interactuado varias veces, aún decidiendo.</span></div>
+        <div class="sc"><i class="s60">50–69</i><span><b>Inicial.</b> Ha rellenado un formulario, necesita una primera conversación.</span></div>
+        <div class="sc"><i class="s40">&lt;50</i><span><b>Frío.</b> Los seguimos trabajando antes de que te lleguen.</span></div>
+      </div>
+      <div class="lcard rv">
+        <div class="kick">Funciona con tus herramientas</div>
+        <p class="lp">Cada lead llega a tu CRM de LeadPool. Desde ahí lo exportas a CSV cuando quieras o lo envías automáticamente a tu propio CRM con Zapier, Make o un webhook.</p>
+        <div class="crms"><span>HubSpot</span><span>Follow Up Boss</span><span>kvCORE</span><span>Salesforce</span><span>Pipedrive</span><span>Google Sheets</span><span>Zapier</span><span>Make</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="mil">
   <div class="wrap milg">
     <div class="rv">
@@ -212,6 +255,27 @@
       <div class="ag rv"><div class="tag">AGENT_02 · QUALIFIER</div><h4>Los cualifica</h4><p>Habla con cada lead: presupuesto, plazos, financiación, zona. Filtra el ruido.</p></div>
       <div class="ag rv"><div class="tag">AGENT_03 · ROUTER</div><h4>Envía por zona</h4><p>Asigna cada comprador al único miembro dueño de la zona que busca.</p></div>
       <div class="ag rv"><div class="tag">AGENT_04 · CRM</div><h4>Te lo enseña todo</h4><p>Cada lead, conversación y euro gastado, en un panel transparente.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="network">
+  <div class="wrap">
+    <div class="kick rv">Directo de nuestra base de datos</div>
+    <h2 class="rv">Compradores reales. <span class="serif grad">Ya están aquí.</span></h2>
+    <p class="sub rv">Estos números se cargan en directo de la base de datos de LeadPool: personas que preguntaron por comprar una propiedad en el extranjero y aceptaron que las contacten. Los leads de tu zona vienen además, de las campañas que hacemos para ella.</p>
+    <div class="netg rv">
+      <div class="netk"><b id="nt">63,024</b><span>compradores en la red</span></div>
+      <div class="netk"><b id="nc">155</b><span>países</span></div>
+      <div class="netk"><b id="nh">7,610</b><span>con alta intención (80+)</span></div>
+      <div class="netbars" id="nbars"></div>
+    </div>
+    <div class="sample rv" id="sample">
+      <div class="smh"><div><b>Mira 10 compradores reales de tu país</b><span>Anonimizados: iniciales, idioma y puntuación de intención. El contacto se queda privado hasta que el comprador acepta hablar.</span></div>
+      <select id="scty" aria-label="Country"></select></div>
+      <form class="smgate" id="smgate" novalidate><input type="email" id="sme" placeholder="Tu email de trabajo" required><button class="btn" type="submit">Enséñame los compradores →</button></form>
+      <div class="smrows" id="smrows" hidden></div>
+      <div class="smfoot" id="smfoot" hidden></div>
     </div>
   </div>
 </section>
@@ -270,6 +334,16 @@
       </div>
     </div>
     <div class="rch rv" id="rch"><div class="rchh"><b>Cinco años, dos caminos.</b><span id="rchs">Tu dinero después de 5 años, con tus números de arriba.</span></div><svg id="rcsvg" viewBox="0 0 900 300" role="img" aria-label="Comparativa a cinco años"></svg><div class="rchl"><span class="k1">Seguir comprando leads</span><span class="k2">The Residence (alquiler + venta, sin contar comisiones)</span></div></div>
+    <div class="sim rv" id="sim">
+  <div class="simh"><div><b>¿Y si vendes en el año…</b><span>Mueve el control. Con los mismos números de arriba.</span></div><div class="simy"><input type="range" id="simy" min="1" max="10" value="3" aria-label="Year"><b id="simyv">3</b></div></div>
+  <div class="simg">
+    <div><span>Alquiler cobrado</span><b id="sim_r">—</b></div>
+    <div><span>Noches disfrutadas</span><b id="sim_n">—</b></div>
+    <div><span>Leads en tu zona (mínimo)</span><b id="sim_l">—</b></div>
+    <div class="simx"><span>Recuperas</span><b id="sim_b">$69,500</b></div>
+  </div>
+  <div class="simbank" id="simbank"></div>
+</div>
   </div>
 </section>
 
@@ -327,6 +401,13 @@
     <div class="ctarow rv"><a class="btn" href="#apply">Reserva tu zona y tu cabaña →</a><span>Una de 320. Cuando se acaben, se acabaron.</span></div>
   </div>
 </section>
+
+<section id="kj" style="padding-top:0"><div class="wrap"><div class="kmap rv"><div id="kmap" role="region" aria-label="Map of Karimunjawa"></div>
+  <div class="kml">
+    <b>Cómo llegar</b>
+    <span>Vuela a Semarang (SRG) o Yakarta y luego el barco rápido desde Jepara (unas 2 h) o un vuelo corto al aeropuerto de Dewadaru, junto a nuestro terreno.</span>
+    <small>Ubicaciones aproximadas.</small>
+  </div></div><div class="dayw rv"><div class="kick">Un día en The Residence · ejemplo</div><ol class="day"><li><b>07:00</b><span>Bañarte antes de que nadie se despierte</span></li><li><b>08:30</b><span>Café y llamadas: Europa se está despertando</span></li><li><b>10:00</b><span>Trabajar tus nuevos leads desde el CRM</span></li><li><b>13:00</b><span>Comer con agentes de otras zonas</span></li><li><b>15:00</b><span>Charla mensual: ventas, IA o inmobiliario</span></li><li><b>17:30</b><span>Snorkel en el arrecife y atardecer</span></li><li><b>20:00</b><span>Cena. Aquí salen los referidos.</span></li></ol></div></div></section>
 
 <section class="alt">
   <div class="wrap">
@@ -403,6 +484,30 @@
     </div>
   </div>
 </section>
+<section id="pay" style="padding-top:0"><div class="wrap"><div class="pay rv" id="payplan">
+  <div class="kick">Cómo pagas</div>
+  <div class="payg">
+    <div class="pst"><i>1</i><b>$2,500</b><span>Depósito · bloquea tu zona 14 días · reembolsable si no firmas</span><em id="pd1"></em></div>
+    <div class="pst"><i>2</i><b>$32,250</b><span>Al firmar · completa el primer pago de $34,750</span><em id="pd2"></em></div>
+    <div class="pst"><i>3</i><b>$34,750</b><span>Segundo pago · en la fecha de tu contrato · sin intereses</span><em>Según contrato</em></div>
+  </div>
+  <div class="paysum">Total $69,500 · facturado en USD por Equinox Investment Group LLC · <a href="/theresidence/docs/sample-invoice.pdf" target="_blank" rel="noopener">ver factura de ejemplo</a></div>
+</div></div></section>
+
+<section id="verify" style="padding-top:0">
+  <div class="wrap">
+    <div class="kick rv">No te fíes. Compruébalo.</div>
+    <h2 class="rv">Compruébalo todo <span class="serif grad">antes de llamar.</span></h2>
+    <div class="verg rv">
+      <a class="vc" href="https://wyobiz.wyo.gov/Business/FilingSearch.aspx" target="_blank" rel="noopener"><b>La empresa</b><span>Equinox Investment Group LLC · Wyoming, USA</span><em>Búscala en el registro de Wyoming ↗</em></a>
+      <a class="vc" href="/theresidence/es/verify/#land"><b>El terreno</b><span>Certificado HGB n.º 26 · Desa Kemujan, Karimunjawa</span><em>Mapa y permisos →</em></a>
+      <a class="vc" href="/theresidence/docs/sample-membership-agreement.pdf" target="_blank" rel="noopener"><b>El contrato</b><span>Contrato de ejemplo completo, todas las cláusulas</span><em>Descargar PDF ↓</em></a>
+      <a class="vc" href="/theresidence/docs/sample-invoice.pdf" target="_blank" rel="noopener"><b>La factura</b><span>Lo que recibes cuando pagas</span><em>PDF de ejemplo ↓</em></a>
+    </div>
+    <div class="rv" style="margin-top:16px"><a class="btn ghost" href="/theresidence/es/verify/">Abrir la página de verificación completa →</a></div>
+  </div>
+</section>
+
 <section id="terms" style="padding-top:0">
   <div class="wrap">
     <div class="kick rv">El contrato, en una página</div>
@@ -454,6 +559,19 @@
       <div class="fm rv"><div class="k">02</div><b>Después, solo queda la lista de espera</b><p>Una zona cogida solo se abre si su miembro la vende. Entonces el siguiente de la lista la compra a $69,500.</p></div>
       <div class="fm rv"><div class="k">03</div><b>Bloquea tu zona 48 horas, gratis</b><p>Solicítala y marca "bloquear mi zona". Mientras hablamos, no revisamos a nadie más para ella.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="tax" style="padding-top:0">
+  <div class="wrap">
+    <div class="kick rv">Impuestos, a grandes rasgos</div>
+    <h2 class="rv">Lo que mirará <span class="serif grad">tu gestor.</span></h2>
+    <div class="taxg rv">
+      <div class="tx"><b>🇺🇸 Estados Unidos</b><span>Los alquileres que cobras normalmente se declaran en tu renta. Una membresía comprada para tu negocio puede tratarse como gasto o activo del negocio. Lo decide tu CPA.</span></div>
+      <div class="tx"><b>🇪🇸 España</b><span>Los alquileres del extranjero se declaran en el IRPF; España e Indonesia tienen convenio de doble imposición. Como autónomo o sociedad, la compra puede deducirse como inversión del negocio.</span></div>
+      <div class="tx"><b>🇬🇧 Reino Unido</b><span>Los alquileres del extranjero van en tu Self Assessment (apartado de ingresos extranjeros). A través de una limited es activo e ingreso de la empresa. Pregunta a tu contable.</span></div>
+    </div>
+    <p class="fine rv">Información general, no es asesoramiento fiscal. Facturamos en USD desde una empresa de EE. UU., así que tu gestor recibe papeles claros.</p>
   </div>
 </section>
 
@@ -552,5 +670,7 @@
   <p id="exok" style="display:none;color:var(--teal);margin:12px 0 0">Hecho. Tu zona está bloqueada. Te escribimos enseguida.</p></div></div>
 
 <script>window.ZONE="S\u00e3o Paulo"</script><script src="/theresidence/app.es.js?v=1796357834"></script>
+<div class="act" id="act" hidden></div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" media="print" onload="this.media='all'">
 </body>
 </html>

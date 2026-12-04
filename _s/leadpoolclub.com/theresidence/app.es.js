@@ -279,3 +279,66 @@
     $('rchs').innerHTML=(es?'Diferencia a 5 años: <b style="color:#0c2340">'+m(df)+'</b>, antes de contar una sola comisión de tus leads.':'Difference after 5 years: <b style="color:#0c2340">'+m(df)+'</b>, before counting a single commission from your leads.')};
   window.__rch();
 })();
+/* v14: live network data, country sample, exit simulator, pay dates, map, neighbours, activity */
+(function(){
+  var es=document.documentElement.lang==='es',$=function(i){return document.getElementById(i)};
+  var SB='https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/rpc/',KEY='sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz';
+  function rpc(fn,b){return fetch(SB+fn,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(b||{})}).then(function(r){return r.ok?r.json():Promise.reject(r.status)})}
+  function f(n){return (+n||0).toLocaleString('en-US')}
+  var CN={ES:es?'España':'Spain',GB:es?'Reino Unido':'United Kingdom',MX:es?'México':'Mexico',US:es?'Estados Unidos':'United States',RO:es?'Rumanía':'Romania',DE:es?'Alemania':'Germany',AU:'Australia',FR:es?'Francia':'France',IT:es?'Italia':'Italy',PT:'Portugal',NL:es?'Países Bajos':'Netherlands',BE:es?'Bélgica':'Belgium',AE:es?'Emiratos':'UAE',CH:es?'Suiza':'Switzerland',RU:es?'Rusia':'Russia',NZ:es?'Nueva Zelanda':'New Zealand',DK:es?'Dinamarca':'Denmark',AT:'Austria',SE:es?'Suecia':'Sweden',IE:es?'Irlanda':'Ireland',CA:es?'Canadá':'Canada',SG:es?'Singapur':'Singapore',AR:'Argentina',CO:'Colombia',CL:'Chile',IN:'India',QA:'Qatar'};
+  function flag(c){return c.replace(/./g,function(ch){return String.fromCodePoint(127397+ch.charCodeAt(0))})}
+  // network
+  var pub=null;
+  rpc('lp_res_public').then(function(d){pub=d;
+    if(d.total){$('nt').textContent=f(d.total);$('nc').textContent=f(d.n_countries);$('nh').textContent=f(d.hot)}
+    var cs=(d.countries||[]).slice(0,8),mx=cs.length?cs[0].n:1,h='';
+    cs.forEach(function(c){h+='<div class="nb"><span>'+flag(c.country)+'</span><i style="width:'+Math.max(3,Math.round(c.n/mx*100))+'%"></i><em>'+f(c.n)+'</em></div>'});
+    $('nbars').innerHTML=h;
+    var sel=$('scty');if(sel){var opts=(d.countries||[]).map(function(c){return c.country});['CA','SG'].forEach(function(x){if(opts.indexOf(x)<0)opts.push(x)});
+      sel.innerHTML=opts.map(function(c){return '<option value="'+c+'">'+flag(c)+' '+(CN[c]||c)+'</option>'}).join('');
+      var lc=((navigator.language||'').split('-')[1]||'').toUpperCase();if(opts.indexOf(lc)>=0)sel.value=lc;}
+    activity(d);
+  }).catch(function(){});
+  // gated sample
+  var gate=$('smgate');if(gate){
+    function show(){var c=$('scty').value;rpc('lp_res_sample',{p_country:c}).then(function(d){var h='';
+      (d.rows||[]).forEach(function(r){var sig={call:es?'reservó una llamada':'booked a call',engaged:es?'interactuó':'engaged',form:es?'formulario':'form'}[r.sig];
+        h+='<div class="smr"><div class="av">'+(r.ini||'?')+'</div><b>'+r.score+'</b><span>'+(es?'Puntuación':'Score')+' · '+(r.lang||'').toUpperCase()+'<br>'+sig+'</span></div>'});
+      $('smrows').innerHTML=h||'<div class="smr">'+(es?'Aún no hay compradores de este país.':'No buyers from this country yet.')+'</div>';$('smrows').hidden=false;
+      $('smfoot').innerHTML=(es?'<b>'+f(d.n)+'</b> compradores de '+(CN[c]||c)+' en la red, <b>'+f(d.hot)+'</b> con alta intención. Contacto privado hasta que acepten hablar contigo.':'<b>'+f(d.n)+'</b> buyers from '+(CN[c]||c)+' in the network, <b>'+f(d.hot)+'</b> with high intent. Contact stays private until they agree to talk to you.');$('smfoot').hidden=false;
+      try{gtag('event','sample_view',{country:c})}catch(x){}})}
+    try{if(localStorage.getItem('lpr_smp'))gate.hidden=true,show()}catch(x){}
+    gate.addEventListener('submit',function(e){e.preventDefault();var m=$('sme').value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){$('sme').focus();return}
+      try{localStorage.setItem('lpr_smp',m)}catch(x){}
+      try{fetch('https://hook.eu1.make.com/lask8w763nd4fcemws1cc5k34ekfjble',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({type:'SAMPLE BUYERS',zone:window.__qc||window.ZONE||$('scty').value,name:'',email:m,phone:'',hold:'',why:'Viewed buyer sample · '+$('scty').value,page:location.pathname,src:location.search||document.referrer||'direct'})})}catch(x){}
+      try{fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/lp_feedback',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({kind:'contact',email:m,page:location.pathname,message:'[THE RESIDENCE · SAMPLE] City: '+(window.__qc||window.ZONE||'-')+' | Email: '+m+' | Country: '+$('scty').value})})}catch(x){}
+      gate.hidden=true;show()});
+    $('scty').addEventListener('change',function(){if(gate.hidden)show()});
+  }
+  // exit simulator
+  function simrun(){var v=window.__rv,m=window.__m;if(!v||!m||!$('simy'))return;var y=+$('simy').value;$('simyv').textContent=y;
+    var nights=+(($('yN')&&$('yN').value)||30);$('sim_r').textContent=m(v.rent*y);$('sim_n').textContent=f(nights*y);$('sim_l').textContent=f(1000*y)+'+';$('sim_b').textContent=m(69500);
+    var bank=69500*(Math.pow(1.03,y)-1);
+    $('simbank').innerHTML=es?'Si dejas $69,500 en el banco al 3%, en '+y+' año'+(y>1?'s':'')+' ganas <b>'+m(bank)+'</b>. Aquí, en el mismo tiempo, cobras <b>'+m(v.rent*y)+'</b> de alquiler, recibes al menos <b>'+f(1000*y)+'</b> leads, tienes vacaciones en la playa y recuperas tus $69,500.':'Leave $69,500 in the bank at 3% for '+y+' year'+(y>1?'s':'')+' and you earn <b>'+m(bank)+'</b>. Here, in the same time, you collect <b>'+m(v.rent*y)+'</b> in rent, receive at least <b>'+f(1000*y)+'</b> leads, holiday on the beach and get your $69,500 back.'}
+  if($('simy')){$('simy').addEventListener('input',simrun);var o=window.__rch;window.__rch=function(){o&&o();simrun()};simrun()}
+  // pay dates
+  function d(n){var x=new Date(Date.now()+n*864e5);return x.toLocaleDateString(es?'es-ES':'en-GB',{day:'numeric',month:'short',year:'numeric'})}
+  if($('pd1')){$('pd1').textContent=(es?'Hoy · ':'Today · ')+d(0);$('pd2').textContent=(es?'Antes del ':'By ')+d(14)}
+  // neighbours (zone pages)
+  var Z=window.__qc||window.ZONE,ZD=window.__ZD,ZN=window.__ZN||[];
+  if(Z&&ZD&&$('zrib')){var i=ZN.indexOf(Z);if(i>=0){var me=ZD.z[i],arr=[];ZD.z.forEach(function(z,j){if(j===i)return;var dx=z[2]-me[2],dy=(z[3]-me[3])*Math.cos(me[2]*Math.PI/180);arr.push([dx*dx+dy*dy,z])});arr.sort(function(a,b){return a[0]-b[0]});
+    var sl=window.__zoneSlug||function(t){return t.toLowerCase().replace(/[^a-z0-9]+/g,'-')},h='<span style="color:#fff;opacity:.85">'+(es?'Zonas cercanas:':'Nearby zones:')+'</span>';
+    arr.slice(0,3).forEach(function(a){var z=a[1];h+='<a href="'+(es?'/theresidence/es/':'/theresidence/')+sl(z[0])+'/">'+z[0]+' · <i>'+(z[4]?(es?'reservada':'reserved'):(es?'libre':'open'))+'</i></a>'});
+    var dv=document.createElement('div');dv.className='zn';dv.innerHTML=h;$('zrib').parentNode.insertBefore(dv,$('zrib').nextSibling)}}
+  // activity (real applications only)
+  function activity(d){var zs=d.zones||{},rec=d.recent||[];
+    if(Z&&zs[Z]){var r=$('zrib');if(r){var s=document.createElement('span');s.className='zchip';s.style.cssText='background:#fff4ec;color:#b5400a;border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px';s.textContent=zs[Z]+(es?' agente'+(zs[Z]>1?'s han':' ha')+' solicitado '+Z:' agent'+(zs[Z]>1?'s have':' has')+' applied for '+Z);r.appendChild(s)}}
+    if(rec.length){var a=$('act'),k=0;function nx(){var x=rec[k++%rec.length],h=Math.max(1,Math.round((Date.now()-new Date(x.at))/36e5));a.innerHTML=(es?'Alguien ha solicitado <b>'+x.zone+'</b> · hace '+(h<48?h+' h':Math.round(h/24)+' días'):'Someone applied for <b>'+x.zone+'</b> · '+(h<48?h+'h':Math.round(h/24)+' days')+' ago');a.hidden=false;setTimeout(function(){a.hidden=true},6000)}
+      setTimeout(nx,15000);setInterval(nx,45000)}}
+  // Karimunjawa map (Leaflet, lazy)
+  var km=$('kmap');if(km&&'IntersectionObserver' in window){var mo=new IntersectionObserver(function(e){if(!e[0].isIntersecting)return;mo.disconnect();
+    var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';s.onload=function(){var L=window.L,map=L.map(km,{scrollWheelZoom:false,attributionControl:true}).setView([-5.83,110.44],12);
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'© OpenStreetMap'}).addTo(map);
+      var P=[[-5.797,110.469,'#f2661b',es?'Nuestro terreno · Desa Kemujan (aprox.)':'Our land · Desa Kemujan (approx.)'],[-5.8009,110.4783,'#0b6bd3',es?'Aeropuerto Dewadaru':'Dewadaru Airport'],[-5.865,110.429,'#0b6bd3',es?'Puerto de Karimunjawa · ferry a Jepara':'Karimunjawa harbour · ferry to Jepara'],[-5.864,110.433,'#0a8f5c',es?'Centro de salud (Puskesmas)':'Health centre (Puskesmas)'],[-5.838,110.396,'#0ea5e9',es?'Playa Tanjung Gelam':'Tanjung Gelam beach']];
+      P.forEach(function(p){L.marker([p[0],p[1]],{icon:L.divIcon({className:'',html:'<div class="kmpin" style="background:'+p[2]+'"></div>',iconSize:[14,14]})}).addTo(map).bindTooltip(p[3],{permanent:p[2]==='#f2661b',direction:'top'})})};document.head.appendChild(s)},{rootMargin:'300px'});mo.observe(km)}
+})();
