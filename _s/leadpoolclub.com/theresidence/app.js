@@ -342,3 +342,17 @@
       var P=[[-5.797,110.469,'#f2661b',es?'Nuestro terreno · Desa Kemujan (aprox.)':'Our land · Desa Kemujan (approx.)'],[-5.8009,110.4783,'#0b6bd3',es?'Aeropuerto Dewadaru':'Dewadaru Airport'],[-5.865,110.429,'#0b6bd3',es?'Puerto de Karimunjawa · ferry a Jepara':'Karimunjawa harbour · ferry to Jepara'],[-5.864,110.433,'#0a8f5c',es?'Centro de salud (Puskesmas)':'Health centre (Puskesmas)']];
       P.forEach(function(p){L.marker([p[0],p[1]],{icon:L.divIcon({className:'',html:'<div class="kmpin" style="background:'+p[2]+'"></div>',iconSize:[14,14]})}).addTo(map).bindTooltip(p[3],{permanent:p[2]==='#f2661b',direction:'top'})})};document.head.appendChild(s)},{rootMargin:'300px'});mo.observe(km)}
 })();
+;(function(){try{
+var es=(document.documentElement.lang||'').indexOf('es')===0;
+var h=document.querySelector('.hero');if(h){
+['t','b'].forEach(function(k){var d=document.createElement('div');d.className='lb '+k;h.appendChild(d)});
+var caps=es?['Karimunjawa desde el aire','La piscina del club','Cabaña al anochecer','El arrecife, a 2 minutos','Tu oficina a las 18:00']:['Karimunjawa from the air','The club pool','Cabin at dusk','The reef, 2 minutes away','Your office at 6 pm'];
+var m=document.createElement('div');m.className='hmeta';m.innerHTML='<div class="hbars">'+caps.map(function(){return '<i><b></b></i>'}).join('')+'</div><div class="hcap"></div>';h.appendChild(m);
+var bars=m.querySelectorAll('.hbars i'),cap=m.querySelector('.hcap'),t0=performance.now()+1000,per=9000,last=-1;
+function tick(now){var k=Math.floor(((now-t0)%(per*5)+per*5)%(per*5)/per);if(k!==last){last=k;bars.forEach(function(b,j){b.className=j<k?'done':(j===k?'on':'')});cap.style.opacity=0;setTimeout(function(){cap.textContent=String(k+1).padStart(2,'0')+' / 05 · '+caps[k]+(es?' · render':' · render');cap.style.opacity=.85},300)}requestAnimationFrame(tick)}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(tick);else cap.textContent=caps[0]+' · render'}
+var ch=[].slice.call(document.querySelectorAll('.fch'));if(ch.length){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>.25)e.target.classList.add('in')})},{threshold:[.25,.5]});ch.forEach(function(c){io.observe(c)});
+var raf=0;function sc(){raf=0;var vh=innerHeight;ch.forEach(function(c){var r=c.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=Math.min(1,Math.max(0,(vh-r.top)/(r.height+vh)));c.querySelector('.fbg').style.setProperty('--s',(1.16-p*.14).toFixed(4))})}
+addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(sc)},{passive:true});sc()}
+}catch(e){}})();
