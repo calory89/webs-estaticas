@@ -711,3 +711,12 @@ details{box-shadow:none!important}
 .mil .big1,.big1{background:linear-gradient(180deg,#ff8a3d,#d4500c)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
 html,body{overflow-x:clip}
 @media(max-width:760px){.hero .pill+.geo{width:auto;max-width:calc(100vw - 32px);font-size:12.5px;flex-wrap:wrap;justify-content:center;border-radius:18px}}
+html,body{overflow-x:clip}
+@media(max-width:760px){.hero .pill+.geo{width:auto;max-width:calc(100vw - 32px);font-size:12.5px;flex-wrap:wrap;justify-content:center;border-radius:18px}}
+.logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--txt)}
+.logo .lpmark{width:30px;height:30px;flex:none;filter:drop-shadow(0 4px 10px rgba(11,107,211,.3))}
+.logo b{font-weight:800;letter-spacing:-.02em;font-size:16px}.logo b span{color:#0ea5e9}
+.logo em{font-style:normal;font-size:12px;font-weight:700;color:#e2560f;background:#fff1e6;border:1px solid rgba(242,102,27,.3);padding:3px 9px;border-radius:999px}
+@media(max-width:760px){.logo em{display:none}.logo b{font-size:15px}}
+.zrib{justify-content:center}
+.hero .zf{justify-content:center}

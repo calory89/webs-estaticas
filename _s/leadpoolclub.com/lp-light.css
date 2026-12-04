@@ -1,0 +1,37 @@
+/* LeadPool Club home: light theme, same palette as The Residence (white · LeadPool blue · orange CTAs) */
+:root{--lp-ink:#0c2340;--lp-mut:#40536b;--lp-blue:#0b6bd3;--lp-sky:#0ea5e9;--lp-or:#f2661b}
+html,body{background:#fff}
+body{color:var(--lp-ink)}
+/* 1) hero + video section become light */
+section.bg-slate-950[class*="pt-28"],section.bg-slate-950.scroll-mt-16{background:linear-gradient(180deg,#eef6ff 0%,#f7fbff 55%,#fff 100%)!important;color:var(--lp-ink)}
+section.bg-slate-950[class*="pt-28"] .text-white,section.bg-slate-950.scroll-mt-16 > * .text-white:not(.bg-black *),
+section.bg-slate-950[class*="pt-28"] .text-slate-200,section.bg-slate-950[class*="pt-28"] .text-white\/90{color:var(--lp-ink)!important}
+section.bg-slate-950[class*="pt-28"] .text-slate-300,section.bg-slate-950[class*="pt-28"] .text-slate-400,
+section.bg-slate-950.scroll-mt-16 .text-slate-300:not(.bg-black *),section.bg-slate-950.scroll-mt-16 .text-slate-400:not(.bg-black *){color:var(--lp-mut)!important}
+section.bg-slate-950[class*="pt-28"] .text-sky-300,section.bg-slate-950[class*="pt-28"] .text-sky-400,section.bg-slate-950.scroll-mt-16 .text-sky-400:not(.bg-black *){color:var(--lp-blue)!important}
+section.bg-slate-950[class*="pt-28"] .text-emerald-200,section.bg-slate-950[class*="pt-28"] .text-emerald-300,section.bg-slate-950[class*="pt-28"] .text-emerald-400{color:#0a7a52!important}
+section.bg-slate-950[class*="pt-28"] .border-white\/10,section.bg-slate-950[class*="pt-28"] .border-white\/15,section.bg-slate-950.scroll-mt-16 .border-white\/10:not(.bg-black){border-color:rgba(12,35,64,.12)!important}
+section.bg-slate-950[class*="pt-28"] .bg-white\/5,section.bg-slate-950[class*="pt-28"] .bg-white\/10,section.bg-slate-950.scroll-mt-16 .bg-white\/5:not(.bg-black *){background:#fff!important}
+section.bg-slate-950[class*="pt-28"] .bg-slate-900\/80{background:#fff!important;box-shadow:0 30px 70px -30px rgba(12,35,64,.35)!important}
+section.bg-slate-950[class*="pt-28"] .bg-sky-400\/10{background:#e7f2ff!important}
+section.bg-slate-950[class*="pt-28"] .border-sky-400\/30{border-color:rgba(11,107,211,.35)!important}
+section.bg-slate-950[class*="pt-28"] .bg-emerald-400\/10,section.bg-slate-950[class*="pt-28"] .bg-emerald-400\/15{background:#e6f7ef!important}
+section.bg-slate-950[class*="pt-28"] .border-emerald-400\/30{border-color:rgba(10,122,82,.3)!important}
+section.bg-slate-950[class*="pt-28"] .bg-gradient-to-r.bg-clip-text{background-image:linear-gradient(90deg,#0b6bd3,#0ea5e9 55%,#14b8a6)!important}
+/* hero decorative grid/glow: soften on light */
+section.bg-slate-950[class*="pt-28"] > div[aria-hidden],section.bg-slate-950[class*="pt-28"] > .absolute{opacity:.35}
+/* the video frame stays dark (it is a video) */
+section.bg-slate-950.scroll-mt-16 .bg-black{box-shadow:0 40px 90px -40px rgba(12,35,64,.5)!important}
+/* 2) other dark blocks: brand navy instead of near-black */
+.bg-slate-950:not(section[class*="pt-28"]):not(.scroll-mt-16){background-color:#0c2340!important}
+footer.bg-slate-950{background:#0c2340!important}
+.rounded-3xl.bg-slate-950.text-center{background:radial-gradient(120% 120% at 50% 0%,#1767c9 0%,#0c2340 70%)!important}
+/* 3) buttons: primary CTA orange, like The Residence */
+a.bg-sky-500,button.bg-sky-500{background:linear-gradient(180deg,#ff7a2e,#f2661b)!important;color:#fff!important;box-shadow:0 10px 26px -10px rgba(242,102,27,.65)!important}
+a.bg-sky-500:hover,button.bg-sky-500:hover{background:#e2560f!important}
+section.bg-slate-950[class*="pt-28"] a.border,section.bg-slate-950[class*="pt-28"] button.border:not(.bg-sky-500){color:var(--lp-ink)!important;border-color:rgba(12,35,64,.2)!important;background:#fff!important}
+/* header Residence pill in orange */
+#lp-res-nav{background:linear-gradient(180deg,#fff1e6,#ffe2cc)!important;color:#b5400a!important;border:1px solid rgba(242,102,27,.35)!important}
+#lp-res-nav i{background:#f2661b!important;color:#fff!important}
+::selection{background:#ffd8bf}
+section.bg-slate-950.scroll-mt-16 .rounded-xl svg:not(.bg-black *),section.bg-slate-950.scroll-mt-16 [class*="rounded-lg"] svg:not(.bg-black *){color:#0b6bd3}
