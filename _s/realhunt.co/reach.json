@@ -30,7 +30,7 @@
  "indexnow": {
   "compared": true,
   "added": 0,
-  "changed": 686,
+  "changed": 0,
   "removed": 0
  },
  "changed_today": 686,
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 118,
+ "releases": 119,
  "data_files": {
   "data/homes.jsonl": 1130558,
   "data/homes.csv": 390138,
