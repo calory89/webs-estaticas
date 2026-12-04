@@ -665,8 +665,9 @@ export default {
     // n29t (item 49): one URL per page. A page path typed with capitals (/Projects/x/, /ES/...) or with a doubled slash answered 404
     // (or 503 on /countries/UAE/); it now gets a 301 to the lowercase, single-slash form. Only page sections whose URLs are all
     // lowercase; ids that keep capitals (/p/DXB-009/, /embed/, /api/, files) and percent escapes are left as they are.
-    if (host === 'kolaboro.com' && req.method === 'GET' && /^\/api\/v1\/registry\/[a-z0-9-]{1,90}$/.test(u.pathname)) {   // p50: one registry project as JSON (kbx_rg.js), CORS open
-      try { const R = await import('./kbx_rg.js'); const sl = u.pathname.split('/').pop(), x = await R.rgGet(env, sl); if (x) return R.rgJson(x, sl); } catch (e) {}
+    if (host === 'kolaboro.com' && req.method === 'GET' && /^\/api\/v1\/registry\/[a-z0-9./-]{1,120}$/.test(u.pathname)) {   // p50/p51: registry API (kbx_rg.js, kbx_rg2.js), CORS open
+      try { const R = await import('./kbx_rg.js'), R2 = await import('./kbx_rg2.js'); const r = await R2.api(env, u, R.rgGet); if (r) return r;
+        if (r === undefined && /^\/api\/v1\/registry\/[a-z0-9-]{1,90}$/.test(u.pathname)) { const sl = u.pathname.split('/').pop(), x = await R.rgGet(env, sl); if (x) return R.rgJson(x, sl); } } catch (e) {}
       return new Response(JSON.stringify({ error: 'not found' }), { status: 404, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*' } });
     }
     if (host === 'kolaboro.com' && req.method === 'GET' && /^\/(?:_s\/kolaboro\.com\/)?data\/named\.json$/.test(u.pathname)) {   // p50 (3 Dec 2026): /data/named.json is stored gzipped (Pages 25 MiB file limit); readers get the same JSON

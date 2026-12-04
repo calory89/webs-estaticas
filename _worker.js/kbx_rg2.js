@@ -1,0 +1,222 @@
+// p51 (4 Dec 2026): what the registry store adds up to. Built on /data/rg/ (kbx_rg.js) and the derived files from /open/rg-build2.py:
+// devs.json (developer delivery track records), areas.json (district base rates), search.json, feed.json, index.json by_year.
+// Pages:  /projects/registry-developers/, /projects/registry-dev-<slug>/, /projects/registry-areas/, /projects/registry-area-<slug>/,
+//         /projects/registry-abandoned/, /projects/registry-risk/, /projects/registry-search/
+// API:    /api/v1/registry/search?q=, /developer/<slug>, /area/<slug>, /risk?developer=&area=, /badge/<slug>.svg, /feed.xml
+// MCP:    search_registry, registry_project, developer_track_record, delivery_delay_risk (kbx_e.js TOOLS4)
+// "Late" always means: completion certificate dated 1 month or more after the possession date in the sale and purchase agreement,
+// as last amended on the register. Counts only; the risk estimate is the register's own rates, shrunk toward the wider rate when the sample is small.
+const ORIGIN = 'https://kolaboro.com';
+const esc = t => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const fd = d => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ''); return m ? (+m[3]) + ' ' + MON[+m[2] - 1] + ' ' + m[1] : esc(d || ''); };
+const num = n => Number(n || 0).toLocaleString('en-US');
+const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : 'n/a';
+const slugify = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const K = 8;   // prior weight, in projects, for the shrinkage in risk()
+const J = new Map();
+async function aj(env, path) {
+  let p = J.get(path);
+  if (!p) { p = env.ASSETS.fetch(new Request(ORIGIN + '/_s/kolaboro.com/data/rg/' + path)).then(r => r.ok && !/html/i.test(r.headers.get('content-type') || '') ? r.json() : null).catch(() => null); J.set(path, p); while (J.size > 6) J.delete(J.keys().next().value); }
+  return p;
+}
+const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
+const LATE = 'Late here means the completion certificate is dated a month or more after the possession date in the sale and purchase agreement, as last amended on the register.';
+const gapTxt = g => g == null ? '' : g >= 1 ? g + ' mo after' : g <= -1 ? (-g) + ' mo before' : 'on time';
+function page(key, title, desc, body, graph, h1) {
+  const url = ORIGIN + '/projects/' + key + '/';
+  return { title: title + ' | Kolaboro', desc, canon: url, body: '<h1>' + esc(h1 || title) + '</h1>' + body, ld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id': url, name: title, url }].concat(graph || []) }, lastmod: '2026-12-03', alt: () => url, enOnly: true };
+}
+const nav = '<p class="k-small"><a href="/projects/registry/">Registry home</a> · <a href="/projects/registry-search/">Search</a> · <a href="/projects/registry-developers/">Developers</a> · <a href="/projects/registry-areas/">Districts</a> · <a href="/projects/registry-risk/">Delay risk</a> · <a href="/projects/registry-abandoned/">Abandoned</a></p>';
+
+// ---------- risk model ----------
+function findDev(D, q) {
+  if (!q) return null; const s = slugify(q).replace(/-?sdn-?bhd$|-?berhad$|-?bhd$/, '');
+  if (D.d[s]) return D.d[s];
+  const ql = String(q).toLowerCase(); let best = null;
+  for (const v of Object.values(D.d)) if (v.name.toLowerCase().includes(ql) && (!best || v.both > best.both)) best = v;
+  return best;
+}
+function findArea(A, q) {
+  if (!q) return null; const s = slugify(q); if (A.d[s]) return A.d[s];
+  const ql = String(q).toLowerCase(); let best = null;
+  for (const v of Object.values(A.d)) if (v.name.toLowerCase().includes(ql) && (!best || v.both > best.both)) best = v;
+  return best;
+}
+export async function risk(env, dq, aq) {
+  const [I, D, A] = await Promise.all([aj(env, 'index.json'), dq ? aj(env, 'devs.json') : null, aq ? aj(env, 'areas.json') : null]);
+  if (!I || !I.national) return { error: 'registry not loaded' };
+  const N = I.national, pn = N.late / N.both, pn12 = N.late12 / N.both;
+  const a = A && findArea(A, aq), d = D && findDev(D, dq);
+  const pa = a ? (a.late + K * pn) / (a.both + K) : pn, pa12 = a ? (a.late12 + K * pn12) / (a.both + K) : pn12;
+  const p = d ? (d.late + K * pa) / (d.both + K) : pa, p12 = d ? (d.late12 + K * pa12) / (d.both + K) : pa12;
+  const r3 = x => Math.round(x * 1000) / 1000;
+  return {
+    estimate: { late_1_month_or_more: r3(p), late_12_months_or_more: r3(p12) },
+    basis: {
+      national: { projects_with_both_dates: N.both, late: N.late, late12: N.late12, rate: r3(pn) },
+      area: a ? { name: a.name, slug: a.slug, projects_with_both_dates: a.both, late: a.late, late12: a.late12, rate: a.both ? r3(a.late / a.both) : null, url: ORIGIN + '/projects/registry-area-' + a.slug + '/' } : (aq ? 'not found' : null),
+      developer: d ? { name: d.name, slug: d.slug, projects_with_both_dates: d.both, late: d.late, late12: d.late12, abandoned: d.abandoned, rate: d.both ? r3(d.late / d.both) : null, url: ORIGIN + '/projects/registry-dev-' + d.slug + '/' } : (dq ? 'not found' : null)
+    },
+    method: 'Share of past projects on the register whose completion certificate came 1+ (or 12+) months after the possession date in the sale agreement. The developer rate is shrunk toward the district rate, and the district rate toward the national rate, with a weight of ' + K + ' projects, so a developer with few projects is not judged on one or two. A base rate from history, not a prediction for one project.',
+    source: I.source, read: I.updated, license: 'CC BY 4.0'
+  };
+}
+
+// ---------- search ----------
+export async function search(env, q, status, limit) {
+  const S = await aj(env, 'search.json'); if (!S) return { error: 'registry not loaded' };
+  const terms = String(q || '').toLowerCase().split(/\s+/).filter(t => t.length > 1).slice(0, 6); if (!terms.length) return { error: 'q needs 2 or more letters' };
+  const out = [];
+  for (const r of S.rows) {
+    if (status && r[4] !== status) continue;
+    const hay = (r[1] + ' ' + r[2].replace(/-/g, ' ') + ' ' + r[3]).toLowerCase();
+    if (terms.every(t => hay.includes(t))) { out.push(r); if (out.length >= 400) break; }
+  }
+  const lim = Math.max(1, Math.min(50, limit | 0 || 20));
+  const first = terms[0]; out.sort((x, y) => (y[1].toLowerCase().startsWith(first) - x[1].toLowerCase().startsWith(first)) || (y[5] || '').localeCompare(x[5] || ''));
+  return { q, total: out.length, results: out.slice(0, lim).map(r => ({ slug: r[0], name: r[1], developer: r[2] || null, area: r[3], status: r[4], certificate_year: r[5] || null, url: ORIGIN + '/projects/' + r[0] + '/', api: ORIGIN + '/api/v1/registry/' + r[0] })) };
+}
+
+// ---------- pages ----------
+function bars(by) {
+  const ys = Object.keys(by).filter(y => +y >= 2015 && +y <= 2026), W = 640, H = 170, bw = Math.floor((W - 40) / ys.length) - 6, mx = Math.max(...ys.map(y => by[y].n), 1);
+  return '<figure><svg viewBox="0 0 ' + W + ' ' + (H + 40) + '" role="img" aria-label="Completion certificates per year and share late" style="max-width:100%;height:auto">' + ys.map((y, i) => {
+    const v = by[y], h = Math.round((H - 20) * v.n / mx), x = 30 + i * (bw + 6), lh = v.both ? Math.round(h * v.late / v.both) : 0;
+    return '<rect x="' + x + '" y="' + (H - h) + '" width="' + bw + '" height="' + h + '" fill="#cfd8e3"/><rect x="' + x + '" y="' + (H - lh) + '" width="' + bw + '" height="' + lh + '" fill="#c2410c"/><text x="' + (x + bw / 2) + '" y="' + (H + 14) + '" font-size="11" text-anchor="middle">' + y + '</text><text x="' + (x + bw / 2) + '" y="' + (H - h - 4) + '" font-size="10" text-anchor="middle">' + pct(v.late, v.both) + '</text>';
+  }).join('') + '</svg><figcaption class="k-small">Projects by year of completion certificate (grey); the orange part and the label are the share late. ' + LATE + '</figcaption></figure>';
+}
+export function indexExtras(I) {
+  return (I.by_year ? '<h2>Year by year</h2>' + bars(I.by_year) : '') + '<h2>Tools on this data</h2>' + nav;
+}
+function devRow(v) { return '<tr><td><a href="/projects/registry-dev-' + esc(v.slug) + '/">' + esc(v.name) + '</a></td><td>' + v.both + '</td><td>' + (v.both - v.late) + ' (' + pct(v.both - v.late, v.both) + ')</td><td>' + v.late12 + '</td><td>' + (v.median_gap == null ? '' : v.median_gap) + '</td><td>' + v.abandoned + '</td></tr>'; }
+const DEVH = '<thead><tr><th>Developer</th><th>Projects with both dates</th><th>Certificate by the agreed date</th><th>A year or more after</th><th>Median gap (months)</th><th>Abandoned</th></tr></thead>';
+
+async function developers(env) {
+  const D = await aj(env, 'devs.json'); if (!D) return null;
+  const all = Object.values(D.d), big = all.filter(v => v.both >= 8);
+  const onTime = big.slice().sort((a, b) => (a.late / a.both - b.late / b.both) || b.both - a.both).slice(0, 50);
+  const late = big.slice().sort((a, b) => (b.late / b.both - a.late / a.both) || b.both - a.both).slice(0, 50);
+  const ab = all.filter(v => v.abandoned).sort((a, b) => b.abandoned - a.abandoned || a.name.localeCompare(b.name)).slice(0, 30);
+  const body = '<p class="lead">' + num(D.count) + ' developers on Malaysia\'s housing register, each with a delivery record counted project by project. Ranked only among the ' + big.length + ' with at least 8 completed projects carrying both dates. ' + esc(D.late_rule) + '.</p>' + nav +
+    '<h2>Most often on time</h2><table class="kfacts">' + DEVH + '<tbody>' + onTime.map(devRow).join('') + '</tbody></table>' +
+    '<h2>Most often late</h2><table class="kfacts">' + DEVH + '<tbody>' + late.map(devRow).join('') + '</tbody></table>' +
+    (ab.length ? '<h2>Developers with abandoned projects</h2><table class="kfacts">' + DEVH + '<tbody>' + ab.map(devRow).join('') + '</tbody></table>' : '') +
+    '<p class="k-small">A record is what the register shows, not a judgement of a company. Developers can <a href="/corrections/">send a correction</a>. Data: <a href="/data/rg/devs.json">devs.json</a> (CC BY 4.0).</p>';
+  return page('registry-developers', 'Developer delivery records from the housing register', 'Which Malaysian developers delivered by the date in the sale agreement, counted from ' + num(D.count) + ' developers on the KPKT register.', body,
+    [{ '@type': 'ItemList', name: 'Developers most often on time', itemListElement: onTime.slice(0, 20).map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', name: v.name })) }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Developers', '/projects/registry-developers/']])]);
+}
+async function developer(env, slug) {
+  const D = await aj(env, 'devs.json'); const v = D && D.d[slug]; if (!v) return null;
+  const nm = String(v.name).replace(/\.$/, '');
+  const badge = '<img src="' + ORIGIN + '/api/v1/registry/badge/dev-' + esc(v.slug) + '.svg" alt="Delivery record on the housing register" width="260" height="20">';
+  const quick = esc(nm) + ' has ' + num(v.n) + ' project' + (v.n === 1 ? '' : 's') + ' on Malaysia\'s housing register' + (v.first ? ', with completion certificates from ' + v.first + (v.last !== v.first ? ' to ' + v.last : '') : '') + '. ' +
+    (v.both ? 'In ' + (v.both - v.late) + ' of ' + v.both + ' completed projects with both dates (' + pct(v.both - v.late, v.both) + ') the certificate came by the possession date in the sale agreement; in ' + v.late12 + ' it came a year or more after. ' : '') +
+    (v.abandoned ? v.abandoned + ' project' + (v.abandoned === 1 ? ' is' : 's are') + ' listed as abandoned. ' : '');
+  const body = '<p class="lead">' + quick + '</p>' + nav +
+    '<table class="kfacts"><tbody><tr><th>Projects on the register</th><td>' + num(v.n) + '</td></tr><tr><th>Completed / abandoned</th><td>' + v.completed + ' / ' + v.abandoned + '</td></tr><tr><th>Certificate by the agreed date</th><td>' + (v.both ? (v.both - v.late) + ' of ' + v.both : 'n/a') + '</td></tr><tr><th>A year or more after</th><td>' + v.late12 + '</td></tr><tr><th>Median gap</th><td>' + (v.median_gap == null ? 'n/a' : v.median_gap + ' months') + '</td></tr><tr><th>Units</th><td>' + num(v.units) + '</td></tr>' + (v.median_entry_price_myr ? '<tr><th>Median entry price</th><td>RM ' + num(v.median_entry_price_myr) + '</td></tr>' : '') + '<tr><th>Main districts</th><td>' + v.areas.map(a => '<a href="/projects/registry-area-' + slugify(a) + '/">' + esc(a) + '</a>').join('; ') + '</td></tr></tbody></table>' +
+    (v.kolaboro ? '<p>Kolaboro profile with current projects and checks: <a href="' + esc(v.kolaboro) + '">' + esc(nm) + '</a>.</p>' : '') +
+    '<h2>Projects</h2><table class="kfacts"><thead><tr><th>Project</th><th>District</th><th>Status</th><th>Certificate</th><th>Against the agreed date</th></tr></thead><tbody>' + v.projects.map(p => '<tr><td><a href="/projects/' + esc(p[0]) + '/">' + esc(p[1]) + '</a></td><td>' + esc(p[2] || '') + '</td><td>' + esc(p[3]) + '</td><td>' + (p[4] ? fd(p[4]) : '') + '</td><td>' + gapTxt(p[5]) + '</td></tr>').join('') + '</tbody></table>' +
+    '<h2>Buying from ' + esc(nm) + ' now?</h2><p><a class="btn" href="/projects/registry-risk/?developer=' + encodeURIComponent(v.slug) + '">See the delay base rate</a> <a class="btn" href="/check/">Check a project before you pay</a></p>' +
+    '<p class="k-small">' + LATE + ' Embed this record: ' + badge + ' <code>&lt;img src="' + ORIGIN + '/api/v1/registry/badge/dev-' + esc(v.slug) + '.svg"&gt;</code> · JSON: <a href="/api/v1/registry/developer/' + esc(v.slug) + '">/api/v1/registry/developer/' + esc(v.slug) + '</a> · <a href="/corrections/">Send a correction</a></p>';
+  return page('registry-dev-' + v.slug, nm + ': delivery record from the register', quick.slice(0, 155), body,
+    [{ '@type': 'Organization', name: nm, url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', sameAs: v.kolaboro ? [v.kolaboro] : undefined }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Developers', '/projects/registry-developers/'], [nm, '/projects/registry-dev-' + v.slug + '/']])], nm + ': delivery record');
+}
+async function areasPage(env) {
+  const A = await aj(env, 'areas.json'); if (!A) return null;
+  const L = Object.values(A.d).sort((a, b) => b.n - a.n);
+  const body = '<p class="lead">' + L.length + ' districts on Malaysia\'s housing register, with how often projects there got their completion certificate after the date in the sale agreement, and the median entry price.</p>' + nav +
+    '<table class="kfacts"><thead><tr><th>District</th><th>Projects</th><th>Late (1+ month)</th><th>A year or more</th><th>Median gap</th><th>Abandoned</th><th>Median entry price</th></tr></thead><tbody>' +
+    L.map(a => '<tr><td><a href="/projects/registry-area-' + a.slug + '/">' + esc(a.name) + '</a></td><td>' + a.n + '</td><td>' + pct(a.late, a.both) + '</td><td>' + pct(a.late12, a.both) + '</td><td>' + (a.median_gap == null ? '' : a.median_gap) + '</td><td>' + a.abandoned + '</td><td>' + (a.median_entry_price_myr ? 'RM ' + num(a.median_entry_price_myr) : '') + '</td></tr>').join('') + '</tbody></table><p class="k-small">' + LATE + ' Data: <a href="/data/rg/areas.json">areas.json</a>.</p>';
+  return page('registry-areas', 'Delivery delays by district from the housing register', 'How often housing projects in each Malaysian district were certified after the date in the sale agreement.', body, [crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Districts', '/projects/registry-areas/']])]);
+}
+async function area(env, slug) {
+  const [A, S] = await Promise.all([aj(env, 'areas.json'), aj(env, 'search.json')]); const a = A && A.d[slug]; if (!a || !S) return null;
+  const rows = S.rows.filter(r => slugify(r[3]) === slug).sort((x, y) => (y[5] || '').localeCompare(x[5] || '')).slice(0, 400);
+  const quick = num(a.n) + ' housing projects in ' + esc(a.name) + ' on the register. ' + (a.both ? pct(a.late, a.both) + ' got their completion certificate a month or more after the agreed possession date; ' + pct(a.late12, a.both) + ' a year or more after. ' : '') + (a.median_entry_price_myr ? 'Median entry price RM ' + num(a.median_entry_price_myr) + '.' : '');
+  const body = '<p class="lead">' + quick + '</p>' + nav + '<p><a class="btn" href="/projects/registry-risk/?area=' + slug + '">Delay base rate for a developer here</a></p>' +
+    '<table class="kfacts"><thead><tr><th>Project</th><th>Developer</th><th>Status</th><th>Year</th></tr></thead><tbody>' + rows.map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + (r[2] ? '<a href="/projects/registry-dev-' + esc(r[2]) + '/">' + esc(r[2].replace(/-/g, ' ')) + '</a>' : '') + '</td><td>' + esc(r[4]) + '</td><td>' + esc(r[5]) + '</td></tr>').join('') + '</tbody></table><p class="k-small">' + LATE + ' JSON: <a href="/api/v1/registry/area/' + slug + '">/api/v1/registry/area/' + slug + '</a></p>';
+  return page('registry-area-' + slug, 'Housing projects in ' + a.name + ': delivery record', quick.slice(0, 155), body, [{ '@type': 'Place', name: a.name }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Districts', '/projects/registry-areas/'], [a.name, '/projects/registry-area-' + slug + '/']])]);
+}
+async function abandoned(env) {
+  const F = await aj(env, 'feed.json'); if (!F) return null;
+  const body = '<p class="lead">' + F.abandoned.length + ' housing projects the Malaysian housing ministry register lists as abandoned (terbengkalai), each with its own page and register link.</p>' + nav +
+    '<table class="kfacts"><thead><tr><th>Project</th><th>Developer</th><th>District</th><th>Units</th></tr></thead><tbody>' + F.abandoned.map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + esc(r[2] || '') + '</td><td>' + esc(r[3] || '') + '</td><td>' + (r[4] || '') + '</td></tr>').join('') + '</tbody></table><p class="k-small">Feed: <a href="/api/v1/registry/feed.xml">Atom</a> · Source: KPKT TEDUH, read ' + fd(F.updated) + '.</p>';
+  return page('registry-abandoned', 'Abandoned housing projects in Malaysia, from the register', F.abandoned.length + ' housing projects listed as abandoned on the KPKT register, with developer, district and units.', body, [crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Abandoned', '/projects/registry-abandoned/']])]);
+}
+const FORM_JS = (kind) => '<script>(function(){var f=document.getElementById("rgform"),o=document.getElementById("rgout"),p=new URLSearchParams(location.search);[].forEach.call(f.elements,function(e){if(e.name&&p.get(e.name))e.value=p.get(e.name)});function E(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]})}function go(ev){if(ev)ev.preventDefault();var q=new URLSearchParams(new FormData(f));history.replaceState(null,"","?"+q);o.textContent="Reading the register\\u2026";fetch("/api/v1/registry/' + kind + '?"+q).then(function(r){return r.json()}).then(function(j){o.innerHTML=R(j)}).catch(function(){o.textContent="Could not read the data. Try again."})}f.addEventListener("submit",go);if([].some.call(f.elements,function(e){return e.name&&p.get(e.name)}))go();' +
+  (kind === 'risk' ? 'function R(j){if(j.error)return E(j.error);var b=j.basis,s="<p class=\\"lead\\"><b>"+Math.round(j.estimate.late_1_month_or_more*100)+"%</b> of comparable past projects got their completion certificate a month or more after the agreed date; <b>"+Math.round(j.estimate.late_12_months_or_more*100)+"%</b> a year or more after.</p><ul>";if(b.developer&&b.developer.name)s+="<li>Developer: <a href=\\""+b.developer.url+"\\">"+E(b.developer.name)+"</a>, "+b.developer.late+" late of "+b.developer.projects_with_both_dates+"</li>";else if(b.developer)s+="<li>Developer not found on the register</li>";if(b.area&&b.area.name)s+="<li>District: <a href=\\""+b.area.url+"\\">"+E(b.area.name)+"</a>, "+b.area.late+" late of "+b.area.projects_with_both_dates+"</li>";else if(b.area)s+="<li>District not found</li>";s+="<li>Malaysia: "+b.national.late+" late of "+b.national.projects_with_both_dates+"</li></ul><p class=\\"k-small\\">"+E(j.method)+"</p>";return s}'
+    : 'function R(j){if(j.error)return E(j.error);if(!j.results.length)return "No project matches.";return "<p>"+j.total+" match"+(j.total==1?"":"es")+"</p><table class=\\"kfacts\\"><tbody>"+j.results.map(function(r){return "<tr><td><a href=\\"/projects/"+r.slug+"/\\">"+E(r.name)+"</a></td><td>"+E(r.area)+"</td><td>"+E(r.status)+"</td><td>"+E(r.certificate_year||"")+"</td><td>"+(r.developer?"<a href=\\"/projects/registry-dev-"+r.developer+"/\\">developer record</a>":"")+"</td></tr>"}).join("")+"</tbody></table>"}') + '})();</script>';
+function riskPage() {
+  const body = '<p class="lead">Buying off-plan in Malaysia? Before you sign, see how often projects like it were finished late. Enter the developer, the district, or both. The answer is counted from the housing ministry register: past projects, their agreed possession date and the date of their completion certificate.</p>' + nav +
+    '<form id="rgform" class="kform"><p><label>Developer <input name="developer" placeholder="e.g. Scientex Quatari" maxlength="80"></label></p><p><label>District <input name="area" placeholder="e.g. Seremban" maxlength="80"></label></p><p><button class="btn" type="submit">See the base rate</button></p></form><div id="rgout" aria-live="polite"></div>' +
+    '<p class="k-small">' + LATE + ' The same numbers are free as JSON: <code>/api/v1/registry/risk?developer=&amp;area=</code> (<a href="/open/rg-openapi.json">OpenAPI</a>), and to AI assistants through our MCP server at /mcp (tool delivery_delay_risk).</p>' + FORM_JS('risk');
+  return page('registry-risk', 'Delivery delay base rate for Malaysian housing projects', 'How often past projects by a developer or in a district were finished after the agreed date, from the KPKT register.', body, [{ '@type': 'WebApplication', name: 'Delivery delay base rate', applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }]);
+}
+function searchPage() {
+  const body = '<p class="lead">Search ' + 'every housing project we read from official registers by name, developer or district.</p>' + nav +
+    '<form id="rgform" class="kform" role="search"><p><label>Search <input name="q" type="search" minlength="2" maxlength="80" placeholder="Project, developer or district" required></label> <select name="status" aria-label="Status"><option value="">Any status</option><option value="completed">Completed</option><option value="abandoned">Abandoned</option></select> <button class="btn" type="submit">Search</button></p><input type="hidden" name="limit" value="50"></form><div id="rgout" aria-live="polite"></div>' + FORM_JS('search');
+  return page('registry-search', 'Search housing projects from official registers', 'Find a housing project, developer or district in the register data Kolaboro publishes.', body, [{ '@type': 'WebSite', url: ORIGIN + '/', potentialAction: { '@type': 'SearchAction', target: ORIGIN + '/projects/registry-search/?q={q}', 'query-input': 'required name=q' } }]);
+}
+export async function rgPage2(env, key) {
+  if (key === 'registry-developers') return developers(env);
+  if (key === 'registry-areas') return areasPage(env);
+  if (key === 'registry-abandoned') return abandoned(env);
+  if (key === 'registry-risk') return riskPage();
+  if (key === 'registry-search') return searchPage();
+  let m = /^registry-dev-([a-z0-9-]{1,80})$/.exec(key); if (m) return developer(env, m[1]);
+  m = /^registry-area-([a-z0-9-]{1,80})$/.exec(key); if (m) return area(env, m[1]);
+  return null;
+}
+export const isPage2 = key => /^registry-(developers|areas|abandoned|risk|search|dev-[a-z0-9-]+|area-[a-z0-9-]+)$/.test(key);
+
+// ---------- API ----------
+const J200 = (o, st) => new Response(JSON.stringify(o, null, 1), { status: st || 200, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=' + (st ? 60 : 3600) } });
+function badgeSvg(label, value, color) {
+  const lw = 6 * label.length + 12, vw = 6 * value.length + 12;
+  return new Response('<svg xmlns="http://www.w3.org/2000/svg" width="' + (lw + vw) + '" height="20" role="img" aria-label="' + esc(label + ': ' + value) + '"><title>' + esc(label + ': ' + value) + '</title><rect width="' + lw + '" height="20" fill="#1f2937"/><rect x="' + lw + '" width="' + vw + '" height="20" fill="' + color + '"/><g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11"><text x="6" y="14">' + esc(label) + '</text><text x="' + (lw + 6) + '" y="14">' + esc(value) + '</text></g></svg>',
+    { headers: { 'content-type': 'image/svg+xml; charset=utf-8', 'cache-control': 'public, max-age=86400', 'access-control-allow-origin': '*' } });
+}
+function atom(F) {
+  const e = (id, title, url, upd, sum) => '<entry><id>' + url + '#' + id + '</id><title>' + esc(title) + '</title><link href="' + url + '"/><updated>' + upd + 'T00:00:00Z</updated><summary>' + esc(sum) + '</summary></entry>';
+  const items = F.abandoned.map(r => e('ab', r[1] + ': listed as abandoned', ORIGIN + '/projects/' + r[0] + '/', F.updated, (r[2] || '') + ', ' + (r[3] || '') + '. Listed as abandoned on the KPKT register.'))
+    .concat(F.latest_certificates.map(r => e('cert', r[1] + ': completion certificate ' + r[4], ORIGIN + '/projects/' + r[0] + '/', r[4], (r[2] || '') + ', ' + (r[3] || '') + '. Certificate ' + gapTxt(r[5]) + ' the agreed possession date.')));
+  return new Response('<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><id>' + ORIGIN + '/api/v1/registry/feed.xml</id><title>Kolaboro: housing register (completion certificates and abandoned projects)</title><link rel="self" href="' + ORIGIN + '/api/v1/registry/feed.xml"/><link href="' + ORIGIN + '/projects/registry/"/><updated>' + F.updated + 'T00:00:00Z</updated><author><name>Kolaboro</name></author>' + items.join('') + '</feed>',
+    { headers: { 'content-type': 'application/atom+xml; charset=utf-8', 'cache-control': 'public, max-age=3600', 'access-control-allow-origin': '*' } });
+}
+export async function api(env, u, getRec) {
+  const p = u.pathname.replace(/^\/api\/v1\/registry\//, ''), qp = u.searchParams;
+  if (p === 'search') return J200(await search(env, qp.get('q'), qp.get('status'), +qp.get('limit')));
+  if (p === 'risk') { if (!qp.get('developer') && !qp.get('area')) return J200({ error: 'give developer, area or both' }, 400); return J200(await risk(env, (qp.get('developer') || '').slice(0, 80), (qp.get('area') || '').slice(0, 80))); }
+  if (p === 'feed.xml') { const F = await aj(env, 'feed.json'); return F ? atom(F) : null; }
+  let m = /^developer\/([a-z0-9-]{1,80})$/.exec(p);
+  if (m) { const D = await aj(env, 'devs.json'), v = D && D.d[m[1]]; return v ? J200(Object.assign({ url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', late_rule: D.late_rule, source: D.source, read: D.updated, license: 'CC BY 4.0' }, v)) : J200({ error: 'not found' }, 404); }
+  m = /^area\/([a-z0-9-]{1,80})$/.exec(p);
+  if (m) { const A = await aj(env, 'areas.json'), v = A && A.d[m[1]]; return v ? J200(Object.assign({ url: ORIGIN + '/projects/registry-area-' + v.slug + '/', read: A.updated, license: 'CC BY 4.0' }, v)) : J200({ error: 'not found' }, 404); }
+  m = /^badge\/(dev-)?([a-z0-9-]{1,90})\.svg$/.exec(p);
+  if (m) {
+    if (m[1]) { const D = await aj(env, 'devs.json'), v = D && D.d[m[2]]; if (!v) return null; return badgeSvg('Kolaboro register', v.both ? (v.both - v.late) + ' of ' + v.both + ' by agreed date' : v.n + ' projects', v.both && v.late / v.both > 0.5 ? '#b45309' : '#047857'); }
+    const x = await getRec(env, m[2]); if (!x) return null;
+    if (x.st === 'abandoned') return badgeSvg('Kolaboro register', 'listed as abandoned', '#b91c1c');
+    const g = x.vp && x.done ? Math.round((Date.parse(x.done) - Date.parse(x.vp)) / 2630016000) : null;
+    return badgeSvg('Kolaboro register', g == null ? 'certificate ' + (x.done || 'n/a') : g >= 1 ? 'certified ' + g + ' mo after agreed date' : 'certified by agreed date', g != null && g >= 1 ? '#b45309' : '#047857');
+  }
+  return undefined;   // not one of ours: the caller tries the project slug
+}
+
+// ---------- MCP ----------
+const ann = t => ({ title: t, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false });
+export const TOOLS4 = [
+  { name: 'search_registry', title: 'Search registry housing projects', description: 'Search the 12,000+ Malaysian housing projects Kolaboro read from the housing ministry register (KPKT TEDUH), completed since 2015 or abandoned, by project name, developer or district. Returns slug, name, district, status and certificate year. Use registry_project for the full record.', inputSchema: { type: 'object', additionalProperties: false, required: ['q'], properties: { q: { type: 'string', minLength: 2, maxLength: 80 }, status: { type: 'string', enum: ['completed', 'abandoned'] }, limit: { type: 'integer', minimum: 1, maximum: 50 } } }, annotations: ann('Search registry housing projects') },
+  { name: 'registry_project', title: 'One registry project', description: 'The register record of one project: developer, district, permit, possession date in the sale and purchase agreement, completion certificate type and date, units, price range, flags, sources with links.', inputSchema: { type: 'object', additionalProperties: false, required: ['slug'], properties: { slug: { type: 'string', pattern: '^[a-z0-9-]{1,90}$' } } }, annotations: ann('One registry project') },
+  { name: 'developer_track_record', title: 'Developer delivery track record', description: 'For a Malaysian housing developer (slug or name): projects on the register, how many got the completion certificate by the agreed possession date, how many a year or more after, median gap in months, abandoned projects, and the list of projects.', inputSchema: { type: 'object', additionalProperties: false, required: ['developer'], properties: { developer: { type: 'string', minLength: 2, maxLength: 80 } } }, annotations: ann('Developer delivery track record') },
+  { name: 'delivery_delay_risk', title: 'Delivery delay base rate', description: 'Share of comparable past projects (same developer and/or district, shrunk toward the national rate when the sample is small) whose completion certificate came 1+ or 12+ months after the agreed possession date, with the counts behind it. A historical base rate, not a prediction for one project.', inputSchema: { type: 'object', additionalProperties: false, properties: { developer: { type: 'string', maxLength: 80 }, area: { type: 'string', maxLength: 80 } } }, annotations: ann('Delivery delay base rate') }
+];
+export async function mcpTool4(env, name, a, getRec) {
+  const src = 'KPKT TEDUH via Kolaboro registry (CC BY 4.0)';
+  if (name === 'search_registry') { const r = await search(env, a.q, a.status, a.limit); return r.error ? { err: r.error } : { body: r, source: src }; }
+  if (name === 'registry_project') { const x = await getRec(env, a.slug); return x ? { body: { slug: a.slug, url: ORIGIN + '/projects/' + a.slug + '/', record: x }, source: src } : { status: 404, body: { error: 'not found' }, source: src }; }
+  if (name === 'developer_track_record') { const D = await aj(env, 'devs.json'), v = D && findDev(D, a.developer); return v ? { body: Object.assign({ url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', late_rule: D.late_rule }, v), source: src } : { status: 404, body: { error: 'developer not found on the register' }, source: src }; }
+  if (name === 'delivery_delay_risk') { if (!a.developer && !a.area) return { err: 'give developer, area or both' }; return { body: await risk(env, a.developer, a.area), source: src }; }
+  return null;
+}

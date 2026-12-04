@@ -1,0 +1,116 @@
+{
+ "name": "kolaboro-registry-projects",
+ "title": "Kolaboro registry projects: promised handover vs completion certificate",
+ "version": "2026-12-03",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "homepage": "https://kolaboro.com/projects/registry/",
+ "sources": [
+  {
+   "title": "KPKT TEDUH (Malaysia housing ministry)",
+   "path": "https://teduh.kpkt.gov.my/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "index",
+   "path": "https://kolaboro.com/data/rg/index.json",
+   "format": "json"
+  },
+  {
+   "name": "developers",
+   "path": "https://kolaboro.com/data/rg/devs.json",
+   "format": "json"
+  },
+  {
+   "name": "areas",
+   "path": "https://kolaboro.com/data/rg/areas.json",
+   "format": "json"
+  },
+  {
+   "name": "search",
+   "path": "https://kolaboro.com/data/rg/search.json",
+   "format": "json"
+  },
+  {
+   "name": "projects-malaysia",
+   "path": "https://kolaboro.com/data/rg/m/malaysia.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "area",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "completed",
+      "type": "date"
+     },
+     {
+      "name": "developer",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "projects-kuala-lumpur",
+   "path": "https://kolaboro.com/data/rg/m/kuala-lumpur.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "area",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "completed",
+      "type": "date"
+     },
+     {
+      "name": "developer",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}
