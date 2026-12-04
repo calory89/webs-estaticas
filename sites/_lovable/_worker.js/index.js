@@ -29,7 +29,11 @@ function harden(r, path) {
   return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h });
 }
 export default {
-  async fetch(req, env, ctx) { return harden(await handle(req, env, ctx), new URL(req.url).pathname); }
+  async fetch(req, env, ctx) {
+    // 4-dic-2026 (Carlos): Eco Beach City is the only brand. Every luxurybeachresidence.com URL -> ecobeachcity.com (301).
+    { let h = ''; try { h = new URL(req.url).hostname; } catch (e) {}
+      if (/(^|\.)luxurybeachresidence\.com$/.test(h)) { const u = new URL(req.url); return new Response(null, { status: 301, headers: { location: /^\/dossier/i.test(u.pathname) ? 'https://ecobeachcity.com/dossier/EcoBeachCity-Phase2-Dossier.pdf?v=16' : 'https://ecobeachcity.com/' + u.search, 'cache-control': 'public, max-age=3600' } }); } }
+    return harden(await handle(req, env, ctx), new URL(req.url).pathname); }
 };
 async function handle(req, env, ctx) {
   {
