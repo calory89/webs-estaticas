@@ -1,6 +1,6 @@
 Title: Houses for sale in Slovenia (5, from €105,000) · RealHunt
 URL: https://realhunt.co/homes/slovenia
-Updated: 2026-12-03
+Updated: 2026-12-04
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Slovenia
@@ -123,4 +123,4 @@ These listings come from green-acres.fr (3), bolha.com (2). RealHunt is not an e
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Slovenia](https://realhunt.co/sitemap/slovenia)
 
 ---
-Source: https://realhunt.co/homes/slovenia (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/slovenia (RealHunt, 2026-12-04). Licence CC BY 4.0: quote it with a link to the page.

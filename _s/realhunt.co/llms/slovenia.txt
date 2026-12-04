@@ -1,6 +1,6 @@
 # RealHunt: Slovenia
 
-> Homes for sale in Slovenia on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-03. 5 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Slovenia on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-04. 5 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -131,9 +131,9 @@ Source: https://realhunt.co/data/countries/slovenia.md
 
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 5 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 5 homes is €140,000 (€1,048 per m², from the 5 homes with a known size); the cheapest costs €105,000 and the most expensive €229,000. With 5 homes this is a small sample, so the median for Slovenia is a rough guide.
+On 4 December 2026, RealHunt lists 5 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 5 homes is €140,000 (€1,048 per m², from the 5 homes with a known size); the cheapest costs €105,000 and the most expensive €229,000. With 5 homes this is a small sample, so the median for Slovenia is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 4 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
 
 ## Key facts
@@ -148,7 +148,7 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 | Median RealHunt score (70 to 98) | 89 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
-| Date of these figures | 3 December 2026 |
+| Date of these figures | 4 December 2026 |
 
 ## Costs and taxes
 

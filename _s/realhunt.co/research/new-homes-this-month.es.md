@@ -1,10 +1,10 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 3 de diciembre de 2026, se añadieron 137 casas a RealHunt, en 18 países. La mayoría están en Dinamarca (50), Estados Unidos (48) y Bolivia (7). La más barata es Casa de 2 dormitorios con baño en suite y aparcamiento cubierto en Madre Germana 2, Goiânia, en Madre Germana 2, Goiânia, Goiás (27.628 €), y la de mejor nota es Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River, en Kingsview, White River, Mpumalanga (nota 95).
+En diciembre de 2026, hasta el 4 de diciembre de 2026, se añadieron 137 casas a RealHunt, en 18 países. La mayoría están en Dinamarca (50), Estados Unidos (48) y Bolivia (7). La más barata es Casa de 2 dormitorios con baño en suite y aparcamiento cubierto en Madre Germana 2, Goiânia, en Madre Germana 2, Goiânia, Goiás (27.628 €), y la de mejor nota es Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River, en Kingsview, White River, Mpumalanga (nota 95).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
-Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
+Actualizado el 4 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
 
 ## La tabla
 

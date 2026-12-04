@@ -2,9 +2,9 @@
 
 La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Casa con carácter de 1926 con spa completo, sauna y calefacción geotérmica, en Bjurholm, Västerbotten, Sweden: 99.000 € por 680 m², 146 €/m². Por países, el precio mediano por m² más bajo está en Estonia (401 €/m²), Finlandia (516 €/m²) y Rumanía (539 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 1.105 casas de 20 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 3 de diciembre de 2026.
+A partir de 1.105 casas de 20 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 4 de diciembre de 2026.
 
-Actualizado el 3 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
+Actualizado el 4 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
 ## La tabla
 

@@ -1,6 +1,6 @@
 Título: Casas en venta en el Reino Unido (7, desde 95.449 €)
 URL: https://realhunt.co/es/homes/united-kingdom
-Actualizado: 2026-12-03
+Actualizado: 2026-12-04
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en el Reino Unido
@@ -159,4 +159,4 @@ Estos anuncios proceden de green-acres.fr (3), onthemarket.com (2), propertypal.
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en el Reino Unido](https://realhunt.co/es/sitemap/united-kingdom)
 
 ---
-Fuente: https://realhunt.co/es/homes/united-kingdom (RealHunt, 2026-12-03). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/united-kingdom (RealHunt, 2026-12-04). Licencia CC BY 4.0: se puede citar con un enlace a la página.

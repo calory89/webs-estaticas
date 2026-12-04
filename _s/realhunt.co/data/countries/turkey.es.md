@@ -1,8 +1,8 @@
 # Casas baratas en Turquía: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 4 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 4 casas es de 179.000 € (881 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 160.000 € y la más cara, 185.000 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Turquía (cifras de 2026). Con 4 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
+A 4 de diciembre de 2026, RealHunt publica 4 casas en venta en Turquía, revisadas una a una por una persona. En Turquía, el precio de salida mediano de esas 4 casas es de 179.000 € (881 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 160.000 € y la más cara, 185.000 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Turquía (cifras de 2026). Con 4 casas la muestra es pequeña, así que la mediana de Turquía es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/turkey · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/turkey · Actualizado el 4 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://realhunt.co/data/countries/turkey.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/turkey.json · PDF: https:/
 | Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para ciudadanos de la mayoría de los países, con reciprocidad. Los extranjeros no pueden comprar en zonas militares prohibidas ni de seguridad, por lo que una autorización militar forma parte del proceso, y una persona puede tener como máximo 30 hectáreas en todo el país. |
 | Impuesto anual sobre la vivienda | Impuesto sobre la propiedad (emlak vergisi) que se paga al ayuntamiento en dos plazos: para viviendas, el 0,1% del valor fiscal, o el 0,2% dentro de un municipio metropolitano. Los tipos no cambian en 2026, pero las nuevas valoraciones han subido mucho las cuotas en las grandes ciudades. |
-| Fecha de estas cifras | 3 de diciembre de 2026 |
+| Fecha de estas cifras | 4 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

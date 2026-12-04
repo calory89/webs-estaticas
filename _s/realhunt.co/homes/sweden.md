@@ -1,6 +1,6 @@
 Title: Houses for sale in Sweden (37, from €22,000) · RealHunt
 URL: https://realhunt.co/homes/sweden
-Updated: 2026-12-03
+Updated: 2026-12-04
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Sweden
@@ -261,4 +261,4 @@ These listings come from hemnet.se (20), instagram.com (8), svenskfast.se (4), b
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Sweden](https://realhunt.co/sitemap/sweden)
 
 ---
-Source: https://realhunt.co/homes/sweden (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/sweden (RealHunt, 2026-12-04). Licence CC BY 4.0: quote it with a link to the page.

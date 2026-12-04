@@ -1,6 +1,6 @@
 Title: Homes for sale in the United States (113, from €65,428)
 URL: https://realhunt.co/homes/united-states
-Updated: 2026-12-03
+Updated: 2026-12-04
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Homes for sale in the United States
@@ -252,4 +252,4 @@ These listings come from coldwellbanker.com (86), redfin.com (15), estately.com 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in the United States](https://realhunt.co/sitemap/united-states)
 
 ---
-Source: https://realhunt.co/homes/united-states (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/united-states (RealHunt, 2026-12-04). Licence CC BY 4.0: quote it with a link to the page.

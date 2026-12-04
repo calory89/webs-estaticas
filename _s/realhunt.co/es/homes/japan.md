@@ -1,6 +1,6 @@
 Título: Casas en venta en Japón (30, desde 7.400 €) · RealHunt
 URL: https://realhunt.co/es/homes/japan
-Actualizado: 2026-12-03
+Actualizado: 2026-12-04
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Japón
@@ -238,4 +238,4 @@ Estos anuncios proceden de instagram.com (10), athome.co.jp (8), suumo.jp (4), h
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Japón](https://realhunt.co/es/sitemap/japan)
 
 ---
-Fuente: https://realhunt.co/es/homes/japan (RealHunt, 2026-12-03). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/japan (RealHunt, 2026-12-04). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -1,8 +1,8 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 3 de diciembre de 2026, RealHunt publica 3 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 3 casas es de 79.000 € (401 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 54.000 € y la más cara, 98.000 €. Con 3 casas la muestra es pequeña, así que la mediana de Estonia es solo orientativa.
+A 4 de diciembre de 2026, RealHunt publica 3 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 3 casas es de 79.000 € (401 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 54.000 € y la más cara, 98.000 €. Con 3 casas la muestra es pequeña, así que la mediana de Estonia es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 3 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 4 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 | Superficie mediana | 197 m² |
 | La más barata y la más cara | 54.000 € · 98.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
-| Fecha de estas cifras | 3 de diciembre de 2026 |
+| Fecha de estas cifras | 4 de diciembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 

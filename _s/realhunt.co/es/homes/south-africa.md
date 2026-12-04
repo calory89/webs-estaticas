@@ -1,6 +1,6 @@
 Título: Casas en venta en Sudáfrica (5, desde 41.764 €) · RealHunt
 URL: https://realhunt.co/es/homes/south-africa
-Actualizado: 2026-12-03
+Actualizado: 2026-12-04
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Sudáfrica
@@ -108,4 +108,4 @@ Estos anuncios proceden de za.green-acres.com (4), green-acres.fr (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Sudáfrica](https://realhunt.co/es/sitemap/south-africa)
 
 ---
-Fuente: https://realhunt.co/es/homes/south-africa (RealHunt, 2026-12-03). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/south-africa (RealHunt, 2026-12-04). Licencia CC BY 4.0: se puede citar con un enlace a la página.

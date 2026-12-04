@@ -6,23 +6,23 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "gfeature": 34,
+    "gfeature": 38,
     "ccyBand": 20,
     "gband": 5,
-    "band": 60,
+    "band": 59,
     "feature": 207,
     "setting": 23,
     "area": 16,
-    "beds": 40,
+    "beds": 38,
     "ptype": 13,
-    "regionBand": 69,
+    "regionBand": 67,
     "near": 15,
-    "combo": 48,
+    "combo": 49,
     "region": 51,
     "town": 9
    },
    "by_country": {
-    "france": 77,
+    "france": 74,
     "denmark": 53,
     "spain": 88,
     "united-states": 42,
@@ -33,7 +33,7 @@
     "japan": 32,
     "portugal": 21,
     "canada": 21,
-    "germany": 10,
+    "germany": 8,
     "netherlands": 6,
     "bulgaria": 13,
     "switzerland": 6,
@@ -52,7 +52,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 60
+    "all countries": 65
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -183,24 +183,24 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/cheap-houses/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/france/haute-vienne/under-100000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/with-garden",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/france/limousin/under-80000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/with-pool",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/france/under-50000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/germany/1-bedroom",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/with-pool-under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/germany/2-bedroom",
+     "why": "over the page budget of the language (640)"
     },
     {
      "path": "/homes/italy/abruzzo",
@@ -600,23 +600,23 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "gfeature": 34,
+    "gfeature": 38,
     "ccyBand": 20,
     "gband": 5,
-    "band": 60,
+    "band": 59,
     "feature": 207,
     "setting": 23,
     "area": 16,
-    "beds": 40,
+    "beds": 38,
     "ptype": 13,
-    "regionBand": 69,
+    "regionBand": 67,
     "near": 15,
-    "combo": 48,
+    "combo": 49,
     "region": 51,
     "town": 9
    },
    "by_country": {
-    "france": 77,
+    "france": 74,
     "denmark": 53,
     "spain": 88,
     "united-states": 42,
@@ -627,7 +627,7 @@
     "japan": 32,
     "portugal": 21,
     "canada": 21,
-    "germany": 10,
+    "germany": 8,
     "netherlands": 6,
     "bulgaria": 13,
     "switzerland": 6,
@@ -646,7 +646,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 60
+    "all countries": 65
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -777,24 +777,24 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/cheap-houses/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/france/haute-vienne/under-100000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/with-garden",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/france/limousin/under-80000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/with-pool",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/france/under-50000",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/germany/1-bedroom",
+     "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/with-pool-under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/homes/germany/2-bedroom",
+     "why": "over the page budget of the language (640)"
     },
     {
      "path": "/homes/italy/abruzzo",
@@ -899,32 +899,32 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "gfeature": 34,
+    "gfeature": 38,
     "ccyBand": 20,
     "gband": 5,
     "band": 57,
-    "feature": 205,
+    "feature": 202,
     "setting": 22,
     "area": 16,
     "beds": 36,
     "ptype": 12,
     "regionBand": 65,
     "near": 15,
-    "combo": 47,
+    "combo": 46,
     "region": 49,
     "town": 7
    },
    "by_country": {
     "france": 70,
     "denmark": 52,
-    "spain": 87,
-    "united-states": 42,
-    "italy": 79,
+    "spain": 86,
+    "united-states": 41,
+    "italy": 78,
     "greece": 42,
     "sweden": 26,
-    "poland": 16,
+    "poland": 15,
     "japan": 32,
-    "portugal": 21,
+    "portugal": 20,
     "canada": 18,
     "germany": 8,
     "netherlands": 6,
@@ -945,7 +945,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 60
+    "all countries": 65
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -1076,24 +1076,24 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/cheap-houses/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-garden-under-100000-in-poland",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/with-garden",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-garden-under-100000-in-united-states",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/with-pool",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-land-in-italy",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-land-in-spain",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/with-pool-under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
+     "why": "over the page budget of the language (620)"
     },
     {
      "path": "/cheap-houses/with-sauna-in-finland",
@@ -1198,32 +1198,32 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "gfeature": 34,
+    "gfeature": 38,
     "ccyBand": 20,
     "gband": 5,
     "band": 57,
-    "feature": 205,
+    "feature": 202,
     "setting": 22,
     "area": 16,
     "beds": 36,
     "ptype": 12,
     "regionBand": 65,
     "near": 15,
-    "combo": 47,
+    "combo": 46,
     "region": 49,
     "town": 7
    },
    "by_country": {
     "france": 70,
     "denmark": 52,
-    "spain": 87,
-    "united-states": 42,
-    "italy": 79,
+    "spain": 86,
+    "united-states": 41,
+    "italy": 78,
     "greece": 42,
     "sweden": 26,
-    "poland": 16,
+    "poland": 15,
     "japan": 32,
-    "portugal": 21,
+    "portugal": 20,
     "canada": 18,
     "germany": 8,
     "netherlands": 6,
@@ -1244,7 +1244,7 @@
     "cyprus": 1,
     "czech-republic": 1,
     "thailand": 1,
-    "all countries": 60
+    "all countries": 65
    },
    "homes": 1372,
    "homes_with_title": 1372,
@@ -1375,24 +1375,24 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/cheap-houses/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-garden-under-100000-in-poland",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/with-garden",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-garden-under-100000-in-united-states",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/with-pool",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-land-in-italy",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/near-an-airport",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-land-in-spain",
+     "why": "over the page budget of the language (620)"
     },
     {
-     "path": "/cheap-houses/with-pool-under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
+     "why": "over the page budget of the language (620)"
     },
     {
      "path": "/cheap-houses/with-sauna-in-finland",
@@ -1495,8 +1495,8 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 645,
-  "spanish_pages_linked": 645
+  "english_pages_linked": 650,
+  "spanish_pages_linked": 650
  },
  "home_pages_linked": 2640,
  "failures": []

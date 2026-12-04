@@ -1,6 +1,6 @@
 Title: Apartments for sale in Poland (35, from €49,707) · RealHunt
 URL: https://realhunt.co/homes/poland
-Updated: 2026-12-03
+Updated: 2026-12-04
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Apartments for sale in Poland
@@ -244,4 +244,4 @@ These listings come from morizon.pl (31), green-acres.fr (4). RealHunt is not an
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Poland](https://realhunt.co/sitemap/poland)
 
 ---
-Source: https://realhunt.co/homes/poland (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/poland (RealHunt, 2026-12-04). Licence CC BY 4.0: quote it with a link to the page.

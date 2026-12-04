@@ -1161,7 +1161,7 @@
  "json_ld": {
   "notes": {
    "pages with JSON-LD changed": 6285,
-   "RealEstateListing: availability left out (advert not confirmed)": 270,
+   "RealEstateListing: availability left out (advert not confirmed)": 628,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1209,7 +1209,7 @@
    "places": {
     "pages": 1016,
     "twins": 1016,
-    "words": 902861,
+    "words": 903296,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1243,13 +1243,13 @@
    "checked": 7152,
    "indexable": 6287,
    "max_depth": 3,
-   "titles_changed_since_last_build": 0,
+   "titles_changed_since_last_build": 358,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2004,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 20,
+   "keyword_stuffing": 21,
    "year_in_title": 2,
-   "near_identical_pages": 552,
+   "near_identical_pages": 555,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1302,17 +1302,18 @@
     "/ecobeachcity (39 words)"
    ],
    "keyword_stuffing": [
-    "/es/homes/denmark/page/8: \"copenhague apartamento\" 26 times, 10% of the words",
+    "/es/homes/denmark/page/2: \"copenhague apartamento\" 25 times, 10% of the words",
     "/es/homes/france/page/10: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/7: \"dormitorios con jardín\" 14 times, 10% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 19 times, 9% of the words",
-    "/homes/denmark/page/2: \"bedroom house\" 25 times, 13% of the words",
-    "/homes/denmark/page/3: \"bedroom house\" 26 times, 14% of the words",
-    "/homes/denmark/page/4: \"bedroom house\" 28 times, 15% of the words",
-    "/homes/denmark/page/5: \"bedroom house\" 27 times, 14% of the words",
-    "/homes/denmark/page/6: \"bedroom house\" 29 times, 17% of the words",
-    "/homes/denmark/page/7: \"bedroom house\" 18 times, 10% of the words",
+    "/homes/denmark/page/3: \"bedroom house\" 13 times, 7% of the words",
+    "/homes/denmark/page/4: \"bedroom house\" 24 times, 13% of the words",
+    "/homes/denmark/page/5: \"bedroom house\" 27 times, 15% of the words",
+    "/homes/denmark/page/6: \"bedroom house\" 30 times, 16% of the words",
+    "/homes/denmark/page/7: \"bedroom house\" 26 times, 14% of the words",
+    "/homes/denmark/page/8: \"bedroom house\" 29 times, 16% of the words",
+    "/homes/denmark/page/9: \"bedroom house\" 27 times, 15% of the words",
     "/homes/france/page/2: \"house with garden\" 12 times, 10% of the words",
     "/homes/france/page/3: \"house with garden\" 11 times, 9% of the words",
     "/homes/france/page/4: \"house with garden\" 11 times, 9% of the words",
@@ -1368,14 +1369,14 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
-    "... 512 more"
+    "... 515 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 180,
-   "2": 4545,
-   "3": 1560
+   "2": 4577,
+   "3": 1528
   },
   "noindex": {
    "set by its template": 415,
@@ -1403,7 +1404,7 @@
      "jsonld_kb": 5.8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
-     "route_js_kb": 400.9,
+     "route_js_kb": 401,
      "requests_in_html": 16,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1417,7 +1418,7 @@
      "jsonld_kb": 4.5,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
-     "route_js_kb": 400.9,
+     "route_js_kb": 401,
      "requests_in_html": 15,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1431,7 +1432,7 @@
      "jsonld_kb": 8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
-     "route_js_kb": 400.9,
+     "route_js_kb": 401,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1445,7 +1446,7 @@
      "jsonld_kb": 4.6,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
-     "route_js_kb": 400.9,
+     "route_js_kb": 401,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1459,7 +1460,7 @@
      "jsonld_kb": 1.4,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
-     "route_js_kb": 454.4,
+     "route_js_kb": 454.5,
      "requests_in_html": 17,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1525,7 +1526,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 574,
+     "over": 588,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1544,8 +1545,8 @@
        "kb": 127
       },
       {
-       "path": "/ru/homes/denmark",
-       "kb": 126.5
+       "path": "/ru/cheap-houses/under-100000-dollars-in-france",
+       "kb": 126.2
       }
      ]
     },

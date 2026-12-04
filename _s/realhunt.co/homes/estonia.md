@@ -1,6 +1,6 @@
 Title: Houses for sale in Estonia (3, from €54,000) · RealHunt
 URL: https://realhunt.co/homes/estonia
-Updated: 2026-12-03
+Updated: 2026-12-04
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Estonia
@@ -95,4 +95,4 @@ These listings come from ee.green-acres.com (3). RealHunt is not an estate agent
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Estonia](https://realhunt.co/sitemap/estonia)
 
 ---
-Source: https://realhunt.co/homes/estonia (RealHunt, 2026-12-03). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/estonia (RealHunt, 2026-12-04). Licence CC BY 4.0: quote it with a link to the page.

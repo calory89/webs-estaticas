@@ -1,8 +1,8 @@
 # Cheap homes in South Africa: key facts and every home on RealHunt
 
-On 3 December 2026, RealHunt lists 5 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 5 homes is €42,947 (€303 per m², from the 5 homes with a known size); the cheapest costs €41,764 and the most expensive €85,423. With 5 homes this is a small sample, so the median for South Africa is a rough guide.
+On 4 December 2026, RealHunt lists 5 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 5 homes is €42,947 (€303 per m², from the 5 homes with a known size); the cheapest costs €41,764 and the most expensive €85,423. With 5 homes this is a small sample, so the median for South Africa is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 3 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 4 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https
 | Median size | 141 m² |
 | Cheapest and most expensive | €41,764 · €85,423 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 3 December 2026 |
+| Date of these figures | 4 December 2026 |
 
 ## The 5 homes, best score first
 

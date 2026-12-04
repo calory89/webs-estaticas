@@ -1,6 +1,6 @@
 Título: Pisos en venta en la República Dominicana (5) · RealHunt
 URL: https://realhunt.co/es/homes/dominican-republic
-Actualizado: 2026-12-03
+Actualizado: 2026-12-04
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en la República Dominicana
@@ -148,4 +148,4 @@ Estos anuncios proceden de supercasas.com (5). RealHunt no es una inmobiliaria y
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en la República Dominicana](https://realhunt.co/es/sitemap/dominican-republic)
 
 ---
-Fuente: https://realhunt.co/es/homes/dominican-republic (RealHunt, 2026-12-03). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/dominican-republic (RealHunt, 2026-12-04). Licencia CC BY 4.0: se puede citar con un enlace a la página.
