@@ -267,15 +267,15 @@
     function X(t){return pl+(W-pl-pr)*t/Y}function YY(val){return pt+(H-pt-pb)*(mx-val)/(mx-mn)}
     function path(arr){return arr.map(function(val,t){return(t?'L':'M')+X(t).toFixed(1)+' '+YY(val).toFixed(1)}).join(' ')}
     function fm(val){return (val<0?'− ':'+ ')+m(Math.abs(val))}
-    var g='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+YY(0)+'" y2="'+YY(0)+'" stroke="#2a2c31" stroke-dasharray="4 5"/>';
+    var g='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+YY(0)+'" y2="'+YY(0)+'" stroke="#d5dee8" stroke-dasharray="4 5"/>';
     for(var t2=0;t2<=Y;t2++)g+='<text x="'+X(t2)+'" y="'+(H-10)+'" text-anchor="middle">'+(t2===0?(es?'Hoy':'Today'):(es?'Año ':'Year ')+t2)+'</text>';
-    g+='<path d="'+path(a)+'" fill="none" stroke="#ff8a7a" stroke-width="3" stroke-linecap="round"/>';
-    g+='<path d="'+path(b)+' L'+X(Y)+' '+YY(bEnd)+'" fill="none" stroke="#5ee6c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>';
-    g+='<circle cx="'+X(Y)+'" cy="'+YY(bEnd)+'" r="6" fill="#5ee6c8"/><circle cx="'+X(Y)+'" cy="'+YY(a[Y])+'" r="5" fill="#ff8a7a"/>';
-    g+='<text class="lv" x="'+(X(Y)+14)+'" y="'+(YY(bEnd)+5)+'" fill="#5ee6c8" style="fill:#5ee6c8">'+fm(bEnd)+'</text>';
-    g+='<text class="lv" x="'+(X(Y)+14)+'" y="'+(YY(a[Y])+5)+'" style="fill:#ff8a7a">'+fm(a[Y])+'</text>';
-    g+='<text x="'+(X(Y)-8)+'" y="'+((YY(b[Y])+YY(bEnd))/2)+'" text-anchor="end" style="fill:#9ff5e2">'+(es?'vendes: + ':'you sell: + ')+m(69500)+' ↑'+'</text>';
+    g+='<path d="'+path(a)+'" fill="none" stroke="#d9442b" stroke-width="3" stroke-linecap="round"/>';
+    g+='<path d="'+path(b)+' L'+X(Y)+' '+YY(bEnd)+'" fill="none" stroke="#0b6bd3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>';
+    g+='<circle cx="'+X(Y)+'" cy="'+YY(bEnd)+'" r="6" fill="#0b6bd3"/><circle cx="'+X(Y)+'" cy="'+YY(a[Y])+'" r="5" fill="#d9442b"/>';
+    g+='<text class="lv" x="'+(X(Y)+14)+'" y="'+(YY(bEnd)+5)+'" fill="#0b6bd3" style="fill:#0b6bd3">'+fm(bEnd)+'</text>';
+    g+='<text class="lv" x="'+(X(Y)+14)+'" y="'+(YY(a[Y])+5)+'" style="fill:#d9442b">'+fm(a[Y])+'</text>';
+    g+='<text x="'+(X(Y)-8)+'" y="'+((YY(b[Y])+YY(bEnd))/2)+'" text-anchor="end" style="fill:#0b6bd3">'+(es?'vendes: + ':'you sell: + ')+m(69500)+' ↑'+'</text>';
     svg.innerHTML=g;var df=bEnd-a[Y];
-    $('rchs').innerHTML=(es?'Diferencia a 5 años: <b style="color:#fff">'+m(df)+'</b>, antes de contar una sola comisión de tus leads.':'Difference after 5 years: <b style="color:#fff">'+m(df)+'</b>, before counting a single commission from your leads.')};
+    $('rchs').innerHTML=(es?'Diferencia a 5 años: <b style="color:#0c2340">'+m(df)+'</b>, antes de contar una sola comisión de tus leads.':'Difference after 5 years: <b style="color:#0c2340">'+m(df)+'</b>, before counting a single commission from your leads.')};
   window.__rch();
 })();
