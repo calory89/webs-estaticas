@@ -256,14 +256,6 @@ Esta casa de dos plantas se construyó en 1995 y se encuentra en una zona tranqu
 
 https://realhunt.co/es/deal/gr-varnavas-sea-view-two-storey-house-120k
 
-### Casa unifamiliar renovada de 3 dormitorios con chimenea y terreno en Kainourgio, Phthiotis
-
-130.000 € · Kainourgio, Phthiotis · 112 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-28
-
-Esta casa unifamiliar renovada está lista para entrar a vivir, con la estructura en buen estado. Tiene tres dormitorios, un salón-cocina abierto y un baño. Incluye chimenea, una parcela de unos 300 m², una plaza de aparcamiento al aire libre y un trastero independiente de 20 m². La vivienda cuenta con calefacción individual de gasoil y cuatro unidades de aire acondicionado. La playa está a unos 2,3 km, la autopista E75 a unos 3 km y el aeropuerto de Nea Anchialos a unos 114 km. Precio 130.000 €, unos 1.161 €/m².
-
-https://realhunt.co/es/deal/gr-kainourgio-renovated-detached-house-fireplace-130k
-
 ### Casa de piedra con vistas al mar y patio privado en Ano Manna, Syros
 
 130.000 € · Ano Manna, Syros · 85 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-27
@@ -271,6 +263,14 @@ https://realhunt.co/es/deal/gr-kainourgio-renovated-detached-house-fireplace-130
 Esta casa independiente de piedra de 85 m² está en buen estado y conserva su carácter tradicional. Cuenta con salón, cocina, dos dormitorios y un baño, además de una zona cubierta semiexterior, un WC exterior, un trastero y un aljibe. El patio privado tiene espacio para una zona de estar y comedor al aire libre, y la casa tiene vistas al mar. Dispone de calefacción central de gasóleo con radiadores, doble acristalamiento, alcantarillado público y una parcela de 151 m² con acceso desde la carretera, cerca de colegios locales. Precio 130.000 €, unos 1.529 €/m².
 
 https://realhunt.co/es/deal/gr-ano-manna-stone-detached-house-sea-views-130k
+
+### Casa unifamiliar renovada de 3 dormitorios con chimenea y terreno en Kainourgio, Phthiotis
+
+130.000 € · Kainourgio, Phthiotis · 112 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-28
+
+Esta casa unifamiliar renovada está lista para entrar a vivir, con la estructura en buen estado. Tiene tres dormitorios, un salón-cocina abierto y un baño. Incluye chimenea, una parcela de unos 300 m², una plaza de aparcamiento al aire libre y un trastero independiente de 20 m². La vivienda cuenta con calefacción individual de gasoil y cuatro unidades de aire acondicionado. La playa está a unos 2,3 km, la autopista E75 a unos 3 km y el aeropuerto de Nea Anchialos a unos 114 km. Precio 130.000 €, unos 1.161 €/m².
+
+https://realhunt.co/es/deal/gr-kainourgio-renovated-detached-house-fireplace-130k
 
 ### Villa de piedra tradicional de 3 dormitorios con estudio y vistas en Exo Apidi, Creta
 
@@ -448,14 +448,6 @@ Esta casa, construida en 1998, está en buen estado y se encuentra en la planta 
 
 https://realhunt.co/es/deal/gr-eretria-good-condition-ground-floor-house-108k
 
-### Casa en buen estado con chimenea y jardín en Foniskaria, Acaya, Grecia Occidental
-
-125.000 € · Foniskaria, Achaea, Western Greece · 82 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-11-28
-
-Esta casa en buen estado fue construida en 1960 y ofrece 82 metros cuadrados de superficie habitable. Tiene un dormitorio, un baño, un salón con chimenea y una cocina abierta al salón. La parcela de 4.087,87 metros cuadrados incluye 150 olivos, 100 limoneros, almacenes, gallineros y un depósito, además de jardín y dos plazas de aparcamiento. Cuenta con calefacción central de gasóleo y aire acondicionado. Precio 125.000 €, unos 1.524 €/m².
-
-https://realhunt.co/es/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k
-
 ### Casa de planta baja de 2 dormitorios con vistas y calefacción de leña en Milies, Pelion, Magnesia
 
 125.000 € · Milies, Pelion, Magnesia · 61 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
@@ -463,6 +455,14 @@ https://realhunt.co/es/deal/gr-foniskaria-good-condition-house-fireplace-garden-
 Construida en 1997 y en buen estado, esta casa independiente de planta baja tiene 61 m² de superficie habitable. Cuenta con dos dormitorios, un baño, cocina y salón, con marcos de ventana de madera, suelos de baldosa y calefacción por estufa. La parcela de 170 m² da a la calle, es ventilada y tiene vistas bonitas, y está cerca de un colegio y una iglesia. Se accede por un camino tradicional pavimentado, y hay playas de aguas turquesa cerca. Precio 125.000 €, unos 2.049 €/m².
 
 https://realhunt.co/es/deal/gr-milies-ground-floor-detached-house-views-125k
+
+### Casa en buen estado con chimenea y jardín en Foniskaria, Acaya, Grecia Occidental
+
+125.000 € · Foniskaria, Achaea, Western Greece · 82 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-11-28
+
+Esta casa en buen estado fue construida en 1960 y ofrece 82 metros cuadrados de superficie habitable. Tiene un dormitorio, un baño, un salón con chimenea y una cocina abierta al salón. La parcela de 4.087,87 metros cuadrados incluye 150 olivos, 100 limoneros, almacenes, gallineros y un depósito, además de jardín y dos plazas de aparcamiento. Cuenta con calefacción central de gasóleo y aire acondicionado. Precio 125.000 €, unos 1.524 €/m².
+
+https://realhunt.co/es/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k
 
 ### Casita nueva de 2025 con porche de pérgola a 400 m del mar en Calcídica
 
@@ -520,14 +520,6 @@ Casa tradicional reformada en dos niveles con 73 m² de superficie habitable, 2 
 
 https://realhunt.co/es/deal/gr-pitsidia-renovated-traditional-house-village-views-189k
 
-### Casa de patio de piedra restaurada con terraza con vistas al mar en Gytheio
-
-195.000 € · Gytheio, Laconia · 85 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
-
-Una casa de piedra tradicional de 85 m² en un callejón tranquilo sin coches en el casco antiguo de Gytheio, a corta distancia del paseo portuario, en una parcela vallada de 127 m². Restaurada con pavimento de piedra original, suelos de madera y puertas antiguas conservadas. Un salón con suelo de piedra se abre al patio, donde una cocina recientemente renovada y una ducha exterior se encuentran bajo un limonero. En la planta superior hay un dormitorio doble y uno individual y un baño moderno, y una terraza elevada mira sobre los tejados al mar. Se vende llave en mano; la playa de Mavrovouni está a 5 minutos en coche.
-
-https://realhunt.co/es/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
-
 ### Casa independiente reformada con jardín y terraza en Volos, Magnesia
 
 195.000 € · Volos, Magnesia · 77 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-11-27
@@ -535,6 +527,14 @@ https://realhunt.co/es/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-
 Casa independiente totalmente reformada de 77 m² sobre una parcela de 121 m² en Agios Konstantinos. Cuenta con recibidor, cocina independiente, comedor, salón, un dormitorio y un baño, además de un sótano de 20 m². Un patio privado rodea la propiedad, y la vivienda dispone de caldera individual de gas natural, aire acondicionado con inverter y sistema de alarma de seguridad. Está cerca del centro de la ciudad y del paseo marítimo. Precio 195.000 €, unos 2.532 €/m².
 
 https://realhunt.co/es/deal/gr-volos-renovated-detached-house-courtyard-195k
+
+### Casa de patio de piedra restaurada con terraza con vistas al mar en Gytheio
+
+195.000 € · Gytheio, Laconia · 85 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
+
+Una casa de piedra tradicional de 85 m² en un callejón tranquilo sin coches en el casco antiguo de Gytheio, a corta distancia del paseo portuario, en una parcela vallada de 127 m². Restaurada con pavimento de piedra original, suelos de madera y puertas antiguas conservadas. Un salón con suelo de piedra se abre al patio, donde una cocina recientemente renovada y una ducha exterior se encuentran bajo un limonero. En la planta superior hay un dormitorio doble y uno individual y un baño moderno, y una terraza elevada mira sobre los tejados al mar. Se vende llave en mano; la playa de Mavrovouni está a 5 minutos en coche.
+
+https://realhunt.co/es/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
 
 ### Villa adosada de dos plantas con piscina compartida y vistas a la montaña en Asproulianos, Creta
 

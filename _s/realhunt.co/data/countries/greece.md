@@ -256,14 +256,6 @@ This two-storey maisonette was built in 1995 and sits in a quiet location suitab
 
 https://realhunt.co/deal/gr-varnavas-sea-view-two-storey-house-120k
 
-### Renovated 3-bedroom detached house with fireplace and land in Kainourgio, Phthiotis
-
-€130,000 · Kainourgio, Phthiotis · 112 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-28
-
-This renovated detached house is move-in ready, with the structure in good condition. It has three bedrooms, an open-plan living room and kitchen, and one bathroom. Features include a fireplace, a plot of about 300 sq.m., an open parking space and an independent 20 sq.m. storage room. The home has individual oil heating and four air-conditioning units. The beach is about 2.3 km away, the E75 motorway about 3 km and Nea Anchialos Airport about 114 km. Asking €130,000, about €1,161/m².
-
-https://realhunt.co/deal/gr-kainourgio-renovated-detached-house-fireplace-130k
-
 ### Stone house with sea views and private courtyard in Ano Manna, Syros
 
 €130,000 · Ano Manna, Syros · 85 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-27
@@ -271,6 +263,14 @@ https://realhunt.co/deal/gr-kainourgio-renovated-detached-house-fireplace-130k
 This 85 m² stone-built detached house is in good condition and retains its traditional character. It has a living room, kitchen, two bedrooms and a bathroom, plus a semi-outdoor covered area, an external WC, a storage room and a water cistern. The private courtyard has space for outdoor seating and dining, and the house has sea views. Oil-fired central heating with radiators, double glazing and mains sewerage are included, and the property sits on a 151 m² plot with road frontage near local schools. Asking €130,000, about €1,529/m².
 
 https://realhunt.co/deal/gr-ano-manna-stone-detached-house-sea-views-130k
+
+### Renovated 3-bedroom detached house with fireplace and land in Kainourgio, Phthiotis
+
+€130,000 · Kainourgio, Phthiotis · 112 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-28
+
+This renovated detached house is move-in ready, with the structure in good condition. It has three bedrooms, an open-plan living room and kitchen, and one bathroom. Features include a fireplace, a plot of about 300 sq.m., an open parking space and an independent 20 sq.m. storage room. The home has individual oil heating and four air-conditioning units. The beach is about 2.3 km away, the E75 motorway about 3 km and Nea Anchialos Airport about 114 km. Asking €130,000, about €1,161/m².
+
+https://realhunt.co/deal/gr-kainourgio-renovated-detached-house-fireplace-130k
 
 ### Traditional stone 3-bedroom villa with studio and views in Exo Apidi, Crete
 
@@ -448,14 +448,6 @@ This house, built in 1998, is in good condition and sits on the ground floor. It
 
 https://realhunt.co/deal/gr-eretria-good-condition-ground-floor-house-108k
 
-### House in good condition with fireplace and garden in Foniskaria, Achaea, Western Greece
-
-€125,000 · Foniskaria, Achaea, Western Greece · 82 m² · 1 bedrooms · RealHunt score 84 · added 2026-11-28
-
-This house in good condition was built in 1960 and offers 82 square metres of living space. It has one bedroom, one bathroom, a living room with a fireplace and an open plan kitchen. The plot of 4,087.87 square metres includes 150 olive trees, 100 lemon trees, warehouses, chicken coops and a tank, plus a garden and two parking spaces. The home has oil-fired central heating and air conditioning. Asking €125,000, about €1,524/m².
-
-https://realhunt.co/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k
-
 ### Ground-floor 2-bedroom house with views and stove heating in Milies, Pelion, Magnesia
 
 €125,000 · Milies, Pelion, Magnesia · 61 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-27
@@ -463,6 +455,14 @@ https://realhunt.co/deal/gr-foniskaria-good-condition-house-fireplace-garden-125
 Built in 1997 and in good condition, this ground-floor detached house has 61 sq m of living space. It has two bedrooms, one bathroom, a kitchen and a living room, with wooden window frames, tiled floors and stove heating. The 170 sq m plot is street-front and airy, with beautiful views, and is close to a school and a church. Access is via a traditional paved road, and beaches with turquoise waters are nearby. Asking €125,000, about €2,049/m².
 
 https://realhunt.co/deal/gr-milies-ground-floor-detached-house-views-125k
+
+### House in good condition with fireplace and garden in Foniskaria, Achaea, Western Greece
+
+€125,000 · Foniskaria, Achaea, Western Greece · 82 m² · 1 bedrooms · RealHunt score 84 · added 2026-11-28
+
+This house in good condition was built in 1960 and offers 82 square metres of living space. It has one bedroom, one bathroom, a living room with a fireplace and an open plan kitchen. The plot of 4,087.87 square metres includes 150 olive trees, 100 lemon trees, warehouses, chicken coops and a tank, plus a garden and two parking spaces. The home has oil-fired central heating and air conditioning. Asking €125,000, about €1,524/m².
+
+https://realhunt.co/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k
 
 ### Brand-new 2025 cottage with a pergola deck 400 m from the sea in Halkidiki
 
@@ -520,14 +520,6 @@ Renovated traditional house on two levels with 73 m2 of living space, 2 bedrooms
 
 https://realhunt.co/deal/gr-pitsidia-renovated-traditional-house-village-views-189k
 
-### Restored stone courtyard house with a sea-view roof terrace in Gytheio
-
-€195,000 · Gytheio, Laconia · 85 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
-
-A traditional stone house of 85 m2 on a quiet car-free lane in the old town of Gytheio, a short walk from the harbour front, on a 127 m2 walled plot. Restored with original stone paving, wooden floors and old doors kept. A stone-floored living room opens to the courtyard, where a newly renovated kitchen and an outdoor shower sit under a lemon tree. Upstairs are a double and a single bedroom and a modern shower room, and a raised terrace looks over the rooftops to the sea. Sold turnkey; Mavrovouni beach is 5 minutes by car.
-
-https://realhunt.co/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
-
 ### Renovated 1-bedroom detached house with garden and terrace in Volos, Magnesia
 
 €195,000 · Volos, Magnesia · 77 m² · 1 bedrooms · RealHunt score 82 · added 2026-11-27
@@ -535,6 +527,14 @@ https://realhunt.co/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195
 Fully renovated detached house of 77 sq m on a 121 sq m plot in Agios Konstantinos. It has an entrance hall, separate kitchen, dining room, living room, one bedroom and one bathroom, plus a 20 sq m basement. A private courtyard surrounds the property, and the home has an individual natural gas boiler, inverter air conditioning and a security alarm system. It is close to the city centre and the seafront. Asking €195,000, about €2,532/m².
 
 https://realhunt.co/deal/gr-volos-renovated-detached-house-courtyard-195k
+
+### Restored stone courtyard house with a sea-view roof terrace in Gytheio
+
+€195,000 · Gytheio, Laconia · 85 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
+
+A traditional stone house of 85 m2 on a quiet car-free lane in the old town of Gytheio, a short walk from the harbour front, on a 127 m2 walled plot. Restored with original stone paving, wooden floors and old doors kept. A stone-floored living room opens to the courtyard, where a newly renovated kitchen and an outdoor shower sit under a lemon tree. Upstairs are a double and a single bedroom and a modern shower room, and a raised terrace looks over the rooftops to the sea. Sold turnkey; Mavrovouni beach is 5 minutes by car.
+
+https://realhunt.co/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
 
 ### Two-level semi-detached villa with shared pool and mountain views in Asproulianos, Crete
 

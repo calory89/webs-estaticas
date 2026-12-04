@@ -2,7 +2,7 @@
 
 > RealHunt publica casas baratas en venta en todo el mundo (la mayoría por menos de 100.000 €), revisadas una a una por una persona y calificadas de 70 a 98 frente a todas las demás casas de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original.
 
-Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-04 19:30 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
+Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-04 23:19 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
 
 ## Páginas principales
 
@@ -40,9 +40,9 @@ Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado
 - [Bajadas de precio: casas que acaban de abaratarse](https://realhunt.co/es/price-drops)
 - [Las mejores casas de RealHunt, por país](https://realhunt.co/es/best)
 - [Qué se compra con 100.000 € en 27 países](https://realhunt.co/es/what-100k-buys)
-- [Casas en venta en Francia (300, desde 39.000 €)](https://realhunt.co/es/homes/france)
+- [Casas en venta en Francia (293, desde 39.000 €)](https://realhunt.co/es/homes/france)
 - [Casas en venta en Dinamarca (277, desde 26.700 €)](https://realhunt.co/es/homes/denmark)
-- [Casas en venta en España (167, desde 39.000 €)](https://realhunt.co/es/homes/spain)
+- [Casas en venta en España (165, desde 39.000 €)](https://realhunt.co/es/homes/spain)
 - [Viviendas en venta en Estados Unidos (113, desde 65.428 €)](https://realhunt.co/es/homes/united-states)
 - [Casas en venta en Italia (108, desde 12.000 €)](https://realhunt.co/es/homes/italy)
 
@@ -115,16 +115,16 @@ Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado
 - [Pisos en venta en México](https://realhunt.co/es/homes/mexico): 12 casas. Texto: https://realhunt.co/es/homes/mexico.md
 - [Viviendas en venta en Bulgaria](https://realhunt.co/es/homes/bulgaria): 11 casas. Texto: https://realhunt.co/es/homes/bulgaria.md
 - [Casas en venta en Suiza](https://realhunt.co/es/homes/switzerland): 10 casas. Texto: https://realhunt.co/es/homes/switzerland.md
-- [Casas en venta en Colombia](https://realhunt.co/es/homes/colombia): 9 casas. Texto: https://realhunt.co/es/homes/colombia.md
 - [Casas en venta en Finlandia](https://realhunt.co/es/homes/finland): 9 casas. Texto: https://realhunt.co/es/homes/finland.md
+- [Casas en venta en Colombia](https://realhunt.co/es/homes/colombia): 9 casas. Texto: https://realhunt.co/es/homes/colombia.md
 - [Casas en venta en el Reino Unido](https://realhunt.co/es/homes/united-kingdom): 8 casas. Texto: https://realhunt.co/es/homes/united-kingdom.md
 - [Casas en venta en Uruguay](https://realhunt.co/es/homes/uruguay): 7 casas. Texto: https://realhunt.co/es/homes/uruguay.md
 - [Casas en venta en Túnez](https://realhunt.co/es/homes/tunisia): 7 casas. Texto: https://realhunt.co/es/homes/tunisia.md
 - [Casas en venta en Bolivia](https://realhunt.co/es/homes/bolivia): 7 casas. Texto: https://realhunt.co/es/homes/bolivia.md
 - [Casas en venta en Rumanía](https://realhunt.co/es/homes/romania): 7 casas. Texto: https://realhunt.co/es/homes/romania.md
+- [Casas en venta en Sudáfrica](https://realhunt.co/es/homes/south-africa): 5 casas. Texto: https://realhunt.co/es/homes/south-africa.md
 - [Pisos en venta en la República Dominicana](https://realhunt.co/es/homes/dominican-republic): 5 casas. Texto: https://realhunt.co/es/homes/dominican-republic.md
 - [Pisos en venta en Chipre](https://realhunt.co/es/homes/cyprus): 5 casas. Texto: https://realhunt.co/es/homes/cyprus.md
-- [Casas en venta en Sudáfrica](https://realhunt.co/es/homes/south-africa): 5 casas. Texto: https://realhunt.co/es/homes/south-africa.md
 - [Casas en venta en Panamá](https://realhunt.co/es/homes/panama): 5 casas. Texto: https://realhunt.co/es/homes/panama.md
 - [Casas en venta en Eslovenia](https://realhunt.co/es/homes/slovenia): 5 casas. Texto: https://realhunt.co/es/homes/slovenia.md
 - [Casas en venta en Turquía](https://realhunt.co/es/homes/turkey): 4 casas. Texto: https://realhunt.co/es/homes/turkey.md

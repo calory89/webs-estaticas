@@ -856,14 +856,6 @@ https://realhunt.co/deal/es-polaciones-76k-71631
 
 https://realhunt.co/deal/es-amposta-97k-10966
 
-### 1-bedroom apartment with pool in Catral
-
-€99,000 · Catral, Alicante, Spain · 57 m² · 1 bedrooms · RealHunt score 83 · added 2026-10-01
-
-€99,000 for 57 m² and 1 bedroom in Catral (Alicante), about €1,737/m². About 16 km from the coast (straight line). With pool and terrace. Ready to move in: listed as almost new, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
-
-https://realhunt.co/deal/es-catral-99k-61991
-
 ### Single-storey 3-bedroom detached house with garden and garage in Matanza, León
 
 €99,000 · Matanza, León, Castile and León · 103 m² · 3 bedrooms · RealHunt score 83 · added 2026-11-27
@@ -871,6 +863,14 @@ https://realhunt.co/deal/es-catral-99k-61991
 Built in 1972, this single-storey detached house is in good overall condition. It has 83 m² of built area, 3 bedrooms, a separate fully equipped kitchen with a pantry, and one full bathroom. The private garden includes a small outbuilding and a working well, and the garage has a bar counter and barbecue. The house has individual radiator heating with a fuel-based energy supply, plus fibre-optic internet. The village has a bar, shop, pharmacy and swimming pools. Asking €99,000, about €961/m².
 
 https://realhunt.co/deal/es-matanza-detached-single-storey-garden-garage-99k
+
+### 1-bedroom apartment with pool in Catral
+
+€99,000 · Catral, Alicante, Spain · 57 m² · 1 bedrooms · RealHunt score 83 · added 2026-10-01
+
+€99,000 for 57 m² and 1 bedroom in Catral (Alicante), about €1,737/m². About 16 km from the coast (straight line). With pool and terrace. Ready to move in: listed as almost new, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
+
+https://realhunt.co/deal/es-catral-99k-61991
 
 ### 1-bedroom apartment with pool in Torrevieja
 

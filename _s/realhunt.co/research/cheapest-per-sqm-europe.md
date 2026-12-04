@@ -44,8 +44,8 @@ Updated 4 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest
 | Bulgaria | 11 | €690 | €479 |
 | Sweden | 19 | €701 | €146 |
 | Denmark | 275 | €783 | €217 |
+| France | 304 | €1,048 | €234 |
 | Slovenia | 5 | €1,048 | €787 |
-| France | 304 | €1,050 | €234 |
 | Germany | 18 | €1,078 | €741 |
 | Poland | 35 | €1,122 | €450 |
 | Italy | 90 | €1,138 | €204 |

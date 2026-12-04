@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 4 December 2026, RealHunt lists 307 homes for sale in France, each one checked by a person. In France, the median asking price of those 307 homes is €123,735 (€1,050 per m², from the 304 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 4 December 2026, RealHunt lists 307 homes for sale in France, each one checked by a person. In France, the median asking price of those 307 homes is €123,735 (€1,048 per m², from the 304 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 4 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -11,7 +11,7 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 | --- | --- |
 | Homes on RealHunt | 307 |
 | Median asking price | €123,735 |
-| Median price per m² | €1,050 (304 homes with a known size) |
+| Median price per m² | €1,048 (304 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €214,000 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -163,7 +163,7 @@ https://realhunt.co/deal/fr-marcillat-en-combraille-renovated-village-house-50k
 
 ### Move-in ready stone townhouse with fireplace and terrace in Montsecret-Clairefougère, Normandy
 
-€69,000 · Montsecret-Clairefougère, Normandy · 104 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-28
+€67,000 · Montsecret-Clairefougère, Normandy · 104 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-28
 
 This move-in ready stone townhouse is ready to move in now, in a small village with a shop. It has 4 rooms, including 3 bedrooms, 1 bathroom, a separate toilet and a 28 m2 living room/kitchen with a fireplace. Outdoor features include a terrace, a covered patio and 1,238 sq ft of land. Electric radiators provide heating, and the home has fibre and collective sewer sanitation. Tinchebray is 6 km away and Flers is 11 km away. Asking €69,000, about €663/m².
 
@@ -529,6 +529,14 @@ This renovated house in Clamecy is move-in ready, with new windows and doors, up
 
 https://realhunt.co/deal/fr-clamecy-renovated-house-garden-attic-cellar-79k
 
+### Townhouse with commercial space, three suites and terrace in Ruffec, Charente
+
+€79,900 · Ruffec, Charente · 127 m² · 3 bedrooms · RealHunt score 85 · added 2026-11-28
+
+Townhouse on Ruffec's main square with a ground-floor commercial space of about 24 sqm, a shop window, WC and kitchen. Upstairs are three independent suites, including a 41 sqm suite with shower room, WC and private terrace. Features include a cellar, 549 sq ft of land and views of the town. Double glazing, electric heating and mains drainage with shops and the covered market steps away and Poitiers and Limoges airports under 45 minutes. Asking €99,900, about €787/m².
+
+https://realhunt.co/deal/fr-ruffec-townhouse-commercial-suites-terrace-100k
+
 ### 2-bedroom house with garden, fireplace and garages in Saint-Éloy-les-Mines, Auvergne
 
 €88,000 · Saint-Éloy-les-Mines, Auvergne · 90 m² · 2 bedrooms · RealHunt score 85 · added 2026-11-28
@@ -560,14 +568,6 @@ https://realhunt.co/deal/fr-marmande-stone-country-house-garden-outbuildings-90k
 This 2-bedroom house in good condition offers 103 m² of living space in Ploërdut. Downstairs there are an entrance, kitchen, lounge, utility room, WC and conservatory, and upstairs two bedrooms and a shower room with WC. The enclosed garden has its own well, the plot totals 274 m² of land, and a large attic offers potential for more living space. The house has double glazing, oil central heating and a woodburner. It is 8 minutes' drive from Guémené-sur-Scorff, 20 minutes from Rostrenen and about 45 minutes from the South Coast. Asking €91,120, about €885/m².
 
 https://realhunt.co/deal/fr-ploerdut-good-condition-house-conservatory-garden-91k
-
-### Townhouse with commercial space, three suites and terrace in Ruffec, Charente
-
-€99,900 · Ruffec, Charente · 127 m² · 3 bedrooms · RealHunt score 85 · added 2026-11-28
-
-Townhouse on Ruffec's main square with a ground-floor commercial space of about 24 sqm, a shop window, WC and kitchen. Upstairs are three independent suites, including a 41 sqm suite with shower room, WC and private terrace. Features include a cellar, 549 sq ft of land and views of the town. Double glazing, electric heating and mains drainage with shops and the covered market steps away and Poitiers and Limoges airports under 45 minutes. Asking €99,900, about €787/m².
-
-https://realhunt.co/deal/fr-ruffec-townhouse-commercial-suites-terrace-100k
 
 ### 4-bedroom house with terrace and fireplace in Ourjout, Ariège
 
@@ -745,14 +745,6 @@ This renovated stone house on two levels sits in a village about 10 minutes from
 
 https://realhunt.co/deal/fr-limoux-renovated-stone-village-house-cellar-108k
 
-### 2-bedroom country house with fireplace, land and outbuildings in Mautes, Creuse
-
-€110,000 · Mautes, Creuse · 137 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-28
-
-This country house has two bedrooms and 137 m² of living space. The ground floor holds a kitchen with dining room of 35 m², a 31 m² living room, a boiler room and a WC, while upstairs there is a hallway, a mezzanine and a shower room. The land includes 576 m² attached and 183 m² detached, plus an outbuilding on two levels, an old bread oven opposite the house and a fireplace. It has oil-fired central heating. Asking €110,000, about €803/m².
-
-https://realhunt.co/deal/fr-mautes-country-house-fireplace-land-outbuildings-110k
-
 ### House with courtyard terrace, pool and open fireplace in Aigre, Charente
 
 €110,000 · Aigre, Charente · 104 m² · 3 bedrooms · RealHunt score 84 · added 2026-11-27
@@ -760,6 +752,14 @@ https://realhunt.co/deal/fr-mautes-country-house-fireplace-land-outbuildings-110
 This 104 m2 house has three bedrooms and a bathroom on the first floor. The spacious living room is filled with natural light and has an open fireplace, with central oil-fired heating. The house has a private courtyard with a terrace and a small garden, and there is a private parking space. It is part of a small co-ownership of five houses that shares a secure in-ground swimming pool, a garden and a converted barn with a games room. Asking €110,000, about €1,058/m².
 
 https://realhunt.co/deal/fr-aigre-courtyard-terrace-pool-house-110k
+
+### 2-bedroom country house with fireplace, land and outbuildings in Mautes, Creuse
+
+€110,000 · Mautes, Creuse · 137 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-28
+
+This country house has two bedrooms and 137 m² of living space. The ground floor holds a kitchen with dining room of 35 m², a 31 m² living room, a boiler room and a WC, while upstairs there is a hallway, a mezzanine and a shower room. The land includes 576 m² attached and 183 m² detached, plus an outbuilding on two levels, an old bread oven opposite the house and a fireplace. It has oil-fired central heating. Asking €110,000, about €803/m².
+
+https://realhunt.co/deal/fr-mautes-country-house-fireplace-land-outbuildings-110k
 
 ### Renovated stone house with garden and countryside views in La Salvetat-Peyralès, Aveyron
 
@@ -785,14 +785,6 @@ This house in good condition sits in the city centre of Limoux. The first floor 
 
 https://realhunt.co/deal/fr-limoux-bright-house-garage-workshop-120k
 
-### Spacious 4-bedroom house with fireplace, garage and views in Simorre, Gers
-
-€123,000 · Simorre, Gers · 155 m² · 4 bedrooms · RealHunt score 84 · added 2026-11-28
-
-This large house suits a large family and could be divided into two separate apartments. It has four bedrooms, a lounge with kitchen corner, a living room with fireplace and kitchen area, a shower room and separate toilets. Extra features include a garage with toilet and views over the plain. Heating is by wood stove, with water connection, sewage, a telephone line and a gas bottle. It is in the centre of a small village in the department of Gers. Asking €123,000, about €794/m².
-
-https://realhunt.co/deal/fr-simorre-spacious-house-fireplace-garage-views-123k
-
 ### Bungalow with veranda and garden in Saint-Vite, Lot-et-Garonne
 
 €123,000 · Saint-Vite, Lot-et-Garonne · 104 m² · 3 bedrooms · RealHunt score 84 · added 2026-11-27
@@ -800,6 +792,14 @@ https://realhunt.co/deal/fr-simorre-spacious-house-fireplace-garage-views-123k
 The bungalow is in very good condition, with good insulation. It covers about 104 m2 with three bedrooms, a bathroom with bath and shower, and a separate toilet. The living and dining room has air conditioning and a fireplace, and the kitchen opens onto a veranda. A tiled terrace and a closed garden of 575 m2 with a well sit outside. It has double glazed windows and central gas heating, in a quiet area near all shops. Asking €123,000, about €1,183/m².
 
 https://realhunt.co/deal/fr-saint-vite-bungalow-veranda-garden-fireplace-123k
+
+### Spacious 4-bedroom house with fireplace, garage and views in Simorre, Gers
+
+€123,000 · Simorre, Gers · 155 m² · 4 bedrooms · RealHunt score 84 · added 2026-11-28
+
+This large house suits a large family and could be divided into two separate apartments. It has four bedrooms, a lounge with kitchen corner, a living room with fireplace and kitchen area, a shower room and separate toilets. Extra features include a garage with toilet and views over the plain. Heating is by wood stove, with water connection, sewage, a telephone line and a gas bottle. It is in the centre of a small village in the department of Gers. Asking €123,000, about €794/m².
+
+https://realhunt.co/deal/fr-simorre-spacious-house-fireplace-garage-views-123k
 
 ### Character 4-bedroom house with garden, terrace and cellar in Autun, Burgundy
 
@@ -1433,14 +1433,6 @@ A semi-detached brick house in the green Avesnois, next to the Belgian border. T
 
 https://realhunt.co/deal/fr-ohain-148k-150454
 
-### Well maintained 4-bedroom townhouse with garden and terrace in Richelieu, Indre-et-Loire
-
-€148,400 · Richelieu, Indre-et-Loire · 131 m² · 4 bedrooms · RealHunt score 82 · added 2026-11-28
-
-This well maintained townhouse offers 131 m2 of living space on two levels. The ground floor has a living room with fireplace, a large kitchen opening onto a terrace, a large bedroom and a small living area. The upper floor has three bedrooms, a study area and a bathroom. Outdoors there is a walled private garden with a covered passage to the street, and a double garage with courtyard is available to purchase. It has electric heating and sits close to the Market Square in Richelieu. Asking €148,400, about €1,133/m².
-
-https://realhunt.co/deal/fr-richelieu-well-maintained-townhouse-walled-garden-148k
-
 ### Bright 3-bedroom house with fireplaces and garden in Faye-la-Vineuse, Indre-et-Loire
 
 €148,400 · Faye-la-Vineuse, Indre-et-Loire · 129 m² · 3 bedrooms · RealHunt score 82 · added 2026-11-27
@@ -1448,6 +1440,14 @@ https://realhunt.co/deal/fr-richelieu-well-maintained-townhouse-walled-garden-14
 The house offers approximately 129 m² with three bedrooms, a very bright living and dining room with fireplaces, and a kitchen. It also has a small dining room opening onto a sunny courtyard, a cosy living room, a bathroom, a shower room, two separate WCs and a pantry. Outdoors there is a leafy garden with a small outbuilding. Heating is collective central heating. The house sits in a listed medieval village, 9 minutes from Richelieu. Asking €148,400, about €1,150/m².
 
 https://realhunt.co/deal/fr-faye-la-vineuse-unusual-bright-house-courtyard-148k
+
+### Well maintained 4-bedroom townhouse with garden and terrace in Richelieu, Indre-et-Loire
+
+€148,400 · Richelieu, Indre-et-Loire · 131 m² · 4 bedrooms · RealHunt score 82 · added 2026-11-28
+
+This well maintained townhouse offers 131 m2 of living space on two levels. The ground floor has a living room with fireplace, a large kitchen opening onto a terrace, a large bedroom and a small living area. The upper floor has three bedrooms, a study area and a bathroom. Outdoors there is a walled private garden with a covered passage to the street, and a double garage with courtyard is available to purchase. It has electric heating and sits close to the Market Square in Richelieu. Asking €148,400, about €1,133/m².
+
+https://realhunt.co/deal/fr-richelieu-well-maintained-townhouse-walled-garden-148k
 
 ### House with garage and open-plan kitchen in Caudiès-de-Fenouillèdes, Pyrénées-Orientales
 
@@ -1721,14 +1721,6 @@ This three-storey house in a quiet area of Espéraza offers 115 m2 of living spa
 
 https://realhunt.co/deal/fr-esperaza-three-storey-terrace-garden-views-130k
 
-### Move-in ready 4-bedroom bungalow with garden and terrace in Adriers, Vienne
-
-€130,800 · Adriers, Vienne, Poitou-Charentes · 100 m² · 4 bedrooms · RealHunt score 81 · added 2026-11-28
-
-This move-in ready detached bungalow is in good condition, with no work needed before you move in. It has 4 bedrooms, 2 bathrooms, an open plan living and dining room with a woodburner, and a modern fitted kitchen. Outside are a garden, a terrace, a pergola, a boules pitch and a garden shed. There is also a fireplace, a garage, a cellar, and 8,579 sq ft of land. Oil-fired central heating is fitted, the village shops are within walking distance, and L'ilse Jourdain is a 7 minute drive. Asking €130,800, about €1,308/m².
-
-https://realhunt.co/deal/fr-adriers-move-in-ready-bungalow-garden-131k
-
 ### Move-in-ready detached house with garden, barn and terrace in Chamberet, Corrèze
 
 €130,800 · Chamberet, Corrèze · 90 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-27
@@ -1736,6 +1728,14 @@ https://realhunt.co/deal/fr-adriers-move-in-ready-bungalow-garden-131k
 This detached house has 90 m² of living space, 3 bedrooms and 2 shower rooms with WCs. It is ready to move into and includes a fitted kitchen, a 25 m² living room with a wood-burning stove and oil-fired central heating. A south-east-facing wooden terrace and a flat garden surround the house, with a 30 m² timber barn, a 19 m² metal-roofed shed and an 18 m² garden shed. Shops and schools are close by, and the septic tank was recently installed. Asking €130,800, about €1,453/m².
 
 https://realhunt.co/deal/fr-chamberet-detached-house-barn-garden-130k
+
+### Move-in ready 4-bedroom bungalow with garden and terrace in Adriers, Vienne
+
+€130,800 · Adriers, Vienne, Poitou-Charentes · 100 m² · 4 bedrooms · RealHunt score 81 · added 2026-11-28
+
+This move-in ready detached bungalow is in good condition, with no work needed before you move in. It has 4 bedrooms, 2 bathrooms, an open plan living and dining room with a woodburner, and a modern fitted kitchen. Outside are a garden, a terrace, a pergola, a boules pitch and a garden shed. There is also a fireplace, a garage, a cellar, and 8,579 sq ft of land. Oil-fired central heating is fitted, the village shops are within walking distance, and L'ilse Jourdain is a 7 minute drive. Asking €130,800, about €1,308/m².
+
+https://realhunt.co/deal/fr-adriers-move-in-ready-bungalow-garden-131k
 
 ### Restored 2-bedroom townhouse with garden and fireplace in Bourbonne-les-Bains, Haute-Marne
 
@@ -1793,6 +1793,14 @@ This house is in good condition, with 120 m2 of living space, 3 bedrooms and 1 s
 
 https://realhunt.co/deal/fr-dommartin-good-condition-house-garden-views-140k
 
+### Move-in ready 3-bedroom townhouse with fireplace and terrace in La Châtre, Indre
+
+€143,100 · La Châtre, Indre · 150 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-28
+
+This move-in ready townhouse in the heart of La Châtre needs no work before you move in. It has three bedrooms, one bathroom, a shower room, separate toilets and a 45 m² living room with parquet flooring and a fireplace. An open plan equipped kitchen, a garden, a terrace, a cellar and 226 sq ft of land complete the home. Oil-fired central heating is installed, and all amenities are within walking distance. Asking €159,000, about €1,060/m².
+
+https://realhunt.co/deal/fr-la-chatre-ready-townhouse-fireplace-terrace-159k
+
 ### Renovated 3-bedroom stone house with garden and land in Le Gué-de-Velluire, Vendée
 
 €143,750 · Le Gué-de-Velluire, Vendée · 125 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-28
@@ -1824,14 +1832,6 @@ https://realhunt.co/deal/fr-bossay-sur-claise-four-bedroom-house-garden-fireplac
 Renovated stone house in the heart of a village, formerly a village café, with 137.96 m2 of living space. It has 2 bedrooms and 1 bathroom, with a 41.12 m2 living room opening onto a 195 m2 garden, a fitted kitchen opening onto a 17 m2 terrace, and a second-floor room with a 5.72 m2 terrace. The property includes an above-ground swimming pool and 3,122 sq ft of land. The village is in the Corbières vertes, with numerous hiking trails and multiple natural sites. Asking €148,400, about €1,083/m².
 
 https://realhunt.co/deal/fr-arques-renovated-stone-house-pool-garden-148k
-
-### Move-in ready 3-bedroom townhouse with fireplace and terrace in La Châtre, Indre
-
-€159,000 · La Châtre, Indre · 150 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-28
-
-This move-in ready townhouse in the heart of La Châtre needs no work before you move in. It has three bedrooms, one bathroom, a shower room, separate toilets and a 45 m² living room with parquet flooring and a fireplace. An open plan equipped kitchen, a garden, a terrace, a cellar and 226 sq ft of land complete the home. Oil-fired central heating is installed, and all amenities are within walking distance. Asking €159,000, about €1,060/m².
-
-https://realhunt.co/deal/fr-la-chatre-ready-townhouse-fireplace-terrace-159k
 
 ### Stone house with garden and wood-burning stove in Angliers, Vienne
 

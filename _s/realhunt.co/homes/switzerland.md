@@ -11,9 +11,9 @@ List last changed 4 October 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 60 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
-- [Cheapest€32,30070 m² modular house with heat pump, to move to your own plotLengnau, Bern70 m² · 1 bed · €461/m² · 60 days on RealHunt](https://realhunt.co/deal/ch-lengnau-30k-26130)
-- [Most space for the money€42,600Fenced 2.5-room camping house with a sunny terraceRaron, Valais45 m² · 2 bed · €947/m² · 60 days on RealHunt](https://realhunt.co/deal/ch-raron-40k-76568)
+- [Best score€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 61 days on RealHunt](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Cheapest€32,30070 m² modular house with heat pump, to move to your own plotLengnau, Bern70 m² · 1 bed · €461/m² · 61 days on RealHunt](https://realhunt.co/deal/ch-lengnau-30k-26130)
+- [Most space for the money€42,600Fenced 2.5-room camping house with a sunny terraceRaron, Valais45 m² · 2 bed · €947/m² · 61 days on RealHunt](https://realhunt.co/deal/ch-raron-40k-76568)
 
 RealHunt lists 10 houses for sale in Switzerland today, priced from €32,300 to €88,400. The cheapest costs €32,300: [70 m² modular house with heat pump, to move to your own plot](https://realhunt.co/deal/ch-lengnau-30k-26130), in Lengnau (70 m², 1 bedroom). The median price is €70,100 (€2,337/m²), against €115,000 (€1,037/m²) for the 1403 homes on RealHunt in 34 countries.
 Can you buy here? Read this first
@@ -45,7 +45,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 3 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 4 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -53,16 +53,16 @@ Data of 3 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Switzerland)
 
-- [Score 82€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 60 days on RealHuntA renovated 1.5-room chalet of about 30 m² on a plot of around 150 m², with large sliding windows, a new kitchen and a shower room.](https://realhunt.co/deal/ch-lignieres-65k-24005)
-- [Score 76€85,900Mobile home with 120 m² garden, gazebo and pellet heating in ValaisRaron, Valais34 m² · 1 bed · €2,526/m² · 60 days on RealHuntThe 'Bijou' mobile home: 34 m² of living space plus a veranda, on a 213 m² plot with about 120 m² of garden, a gazebo with lounge and an outdoor…](https://realhunt.co/deal/ch-raron-80k-63919)
-- [Score 70€88,400Like-new furnished camping house in the sunny Upper ValaisRaron, Valais34 m² · 2 bed · €2,600/m² · 60 days on RealHuntOnly two years old and sold furnished: about 34 m² with a cosy living area, kitchen, bathroom and bedroom, shutters and fly screens, plus extras…](https://realhunt.co/deal/ch-raron-82k-76555)
-- [Score 92€32,30070 m² modular house with heat pump, to move to your own plotLengnau, Bern70 m² · 1 bed · €461/m² · 60 days on RealHuntFour solid living modules under a classic pitched roof, about 70 m² gross: kitchen with fridge and oven, a bright open living and dining room, and…](https://realhunt.co/deal/ch-lengnau-30k-26130)
-- [Score 85€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 60 days on RealHuntAbout 40 m² on a plot of around 180 m² at Camping Swissplage, with a winter garden, an outdoor seating area for barbecues and a garden shed.](https://realhunt.co/deal/ch-salgesch-49k-76547)
-- [Score 84€42,600Fenced 2.5-room camping house with a sunny terraceRaron, Valais45 m² · 2 bed · €947/m² · 60 days on RealHuntA wooden camping house of about 45 m², fenced for privacy: furnished kitchen, a living corner and a dining area, a shower room, and two more…](https://realhunt.co/deal/ch-raron-40k-76568)
-- [Score 83€80,700Year-round wooden chalet with garden and pool access near Lake ZurichGommiswald, St. Gallen50 m² · 2 bed · €1,614/m² · 60 days on RealHuntTwo bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich.](https://realhunt.co/deal/ch-gommiswald-75k-93656)
-- [Score 81€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 60 days on RealHuntA 2.5-room chalet of about 48 m² in a quiet corner of the 4-star Camping Santa Monica in Raron, right on the stream, usable all year.](https://realhunt.co/deal/ch-raron-70k-61979)
-- [Score 78€59,300Wooden tiny house with two lofts and a wood stove, ready to moveBrig, Valais25 m² · 1 bed · €2,372/m² · 60 days on RealHuntA newly built tiny house: about 25 m² with an open living area, a custom kitchen with induction hob and oven, a shower room with flush toilet, two…](https://realhunt.co/deal/ch-brig-55k-63831)
-- [Score 74€59,300Bright as-new tiny house with sleeping loft and heat pumpBrig, Valais20 m² · 1 bed · €2,965/m² · 60 days on RealHuntBuilt in 2023 and as new: about 20 m² with an open living and dining area, a kitchenette with induction hob, a modern shower room and a sleeping…](https://realhunt.co/deal/ch-brig-55k-63824)
+- [Score 82€70,100Renovated chalet with garden in a green campsite in the Neuchâtel hillsLignières, Neuchâtel30 m² · 1 bed · €2,337/m² · 61 days on RealHuntA renovated 1.5-room chalet of about 30 m² on a plot of around 150 m², with large sliding windows, a new kitchen and a shower room.](https://realhunt.co/deal/ch-lignieres-65k-24005)
+- [Score 76€85,900Mobile home with 120 m² garden, gazebo and pellet heating in ValaisRaron, Valais34 m² · 1 bed · €2,526/m² · 61 days on RealHuntThe 'Bijou' mobile home: 34 m² of living space plus a veranda, on a 213 m² plot with about 120 m² of garden, a gazebo with lounge and an outdoor…](https://realhunt.co/deal/ch-raron-80k-63919)
+- [Score 70€88,400Like-new furnished camping house in the sunny Upper ValaisRaron, Valais34 m² · 2 bed · €2,600/m² · 61 days on RealHuntOnly two years old and sold furnished: about 34 m² with a cosy living area, kitchen, bathroom and bedroom, shutters and fly screens, plus extras…](https://realhunt.co/deal/ch-raron-82k-76555)
+- [Score 92€32,30070 m² modular house with heat pump, to move to your own plotLengnau, Bern70 m² · 1 bed · €461/m² · 61 days on RealHuntFour solid living modules under a classic pitched roof, about 70 m² gross: kitchen with fridge and oven, a bright open living and dining room, and…](https://realhunt.co/deal/ch-lengnau-30k-26130)
+- [Score 85€52,800Holiday cottage with winter garden by a bathing lakeSalgesch, Valais40 m² · 1 bed · €1,320/m² · 61 days on RealHuntAbout 40 m² on a plot of around 180 m² at Camping Swissplage, with a winter garden, an outdoor seating area for barbecues and a garden shed.](https://realhunt.co/deal/ch-salgesch-49k-76547)
+- [Score 84€42,600Fenced 2.5-room camping house with a sunny terraceRaron, Valais45 m² · 2 bed · €947/m² · 61 days on RealHuntA wooden camping house of about 45 m², fenced for privacy: furnished kitchen, a living corner and a dining area, a shower room, and two more…](https://realhunt.co/deal/ch-raron-40k-76568)
+- [Score 83€80,700Year-round wooden chalet with garden and pool access near Lake ZurichGommiswald, St. Gallen50 m² · 2 bed · €1,614/m² · 61 days on RealHuntTwo bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich.](https://realhunt.co/deal/ch-gommiswald-75k-93656)
+- [Score 81€74,900Winter-proof wooden chalet by a stream in the Valais AlpsRaron, Valais48 m² · 1 bed · €1,560/m² · 61 days on RealHuntA 2.5-room chalet of about 48 m² in a quiet corner of the 4-star Camping Santa Monica in Raron, right on the stream, usable all year.](https://realhunt.co/deal/ch-raron-70k-61979)
+- [Score 78€59,300Wooden tiny house with two lofts and a wood stove, ready to moveBrig, Valais25 m² · 1 bed · €2,372/m² · 61 days on RealHuntA newly built tiny house: about 25 m² with an open living area, a custom kitchen with induction hob and oven, a shower room with flush toilet, two…](https://realhunt.co/deal/ch-brig-55k-63831)
+- [Score 74€59,300Bright as-new tiny house with sleeping loft and heat pumpBrig, Valais20 m² · 1 bed · €2,965/m² · 61 days on RealHuntBuilt in 2023 and as new: about 20 m² with an open living and dining area, a kitchenette with induction hob, a modern shower room and a sleeping…](https://realhunt.co/deal/ch-brig-55k-63824)
 
 ### Compare the 10 homes, cheapest first
 
@@ -124,6 +124,7 @@ General information, not tax or legal advice. Figures checked in 2026.
 ### What to watch out for
 
 - 1 of 10 is close to a motorway, a railway or an airport (high on our noise check).
+- 10 of 10 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
 - As a group these homes score lowest on space (8/100 on average) and highest on move-in condition (78/100).
 
 ### Questions buyers ask
@@ -156,9 +157,9 @@ By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-swi
 
 By feature and budget [With a pool under €100,000 4](https://realhunt.co/cheap-houses/with-pool-under-100000-in-switzerland)
 
-Neighbouring countries [France 300](https://realhunt.co/homes/france) [Italy 108](https://realhunt.co/homes/italy) [Germany 18](https://realhunt.co/homes/germany)
+Neighbouring countries [France 293](https://realhunt.co/homes/france) [Italy 108](https://realhunt.co/homes/italy) [Germany 18](https://realhunt.co/homes/germany)
 
-By country [France 300](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 167](https://realhunt.co/homes/spain) [United States 113](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Panama 5](https://realhunt.co/homes/panama) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Estonia 3](https://realhunt.co/homes/estonia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 293](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 113](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 26](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Panama 5](https://realhunt.co/homes/panama) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Estonia 3](https://realhunt.co/homes/estonia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 10 homes were checked against the original listing in the last 30 days.
 

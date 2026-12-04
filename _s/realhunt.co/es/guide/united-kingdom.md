@@ -32,9 +32,9 @@ Impuesto sobre los ingresos por alquiler: Los arrendadores no residentes pagan e
 - [95.509 € · Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k) · Bishop Auckland, County Durham · nota 86 · 90 m² · 2 dorm.
 - [95.509 € · Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County Durham](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k) · Hunwick, County Durham, North East England · nota 86 · 80 m² · 2 dorm.
 - [95.449 € · Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k) · Wingate, County Durham · nota 86 · 91 m² · 2 dorm.
-- [161.000 € · Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, Fermanagh](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k) · Enniskillen, condado de Fermanagh (Irlanda del Norte) · nota 83 · 107 m² · 3 dorm.
 - [198.400 € · Casa adosada de época renovada con garaje doble en el pueblo de Lack, condado de Fermanagh](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k) · Lack, condado de Fermanagh, Irlanda del Norte · nota 83 · 107 m² · 3 dorm.
 - [126.500 € · Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de Macduff](https://realhunt.co/es/deal/uk-macduff-furnished-house-sea-views-110k) · Macduff, Aberdeenshire · nota 83 · 70 m² · 2 dorm.
+- [161.000 € · Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, Fermanagh](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k) · Enniskillen, condado de Fermanagh (Irlanda del Norte) · nota 83 · 107 m² · 3 dorm.
 
 [Las 8 casas en el Reino Unido](https://realhunt.co/es/homes/united-kingdom)
 

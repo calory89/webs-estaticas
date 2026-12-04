@@ -2,7 +2,7 @@
  "noindex_copies": 19,
  "written_by_hand": {
   "pages": 1517,
-  "words": 2648822,
+  "words": 2650065,
   "english": 33,
   "failed": [
    {
@@ -46,17 +46,17 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899",
+    "url": "https://realhunt.co/es/deal/jp-akagi-villa-28k-082879",
     "english": 1,
-    "words": 1751,
+    "words": 1530,
     "hits": [
      "map"
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-akagi-villa-28k-082879",
+    "url": "https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899",
     "english": 1,
-    "words": 1530,
+    "words": 1751,
     "hits": [
      "map"
     ]
@@ -70,11 +70,52 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/DdWPFmBkdhr",
+    "english": 1,
+    "words": 1638,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/DdL76VHCMsm",
+    "english": 1,
+    "words": 1742,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/Dc_EC5LDMeg",
+    "english": 1,
+    "words": 1749,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/DcjKIfMDIaB",
+    "english": 1,
+    "words": 1717,
+    "hits": [
+     "map"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/DbbD15oDKLz",
     "english": 1,
     "words": 1634,
     "hits": [
      "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
+    "english": 2,
+    "words": 1937,
+    "hits": [
+     "in",
+     "in"
     ]
    },
    {
@@ -142,22 +183,6 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/DdWPFmBkdhr",
-    "english": 1,
-    "words": 1638,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/DdL76VHCMsm",
-    "english": 1,
-    "words": 1742,
-    "hits": [
-     "map"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/DbA4_hKEThx",
     "english": 1,
     "words": 1688,
@@ -198,25 +223,9 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/Dc_EC5LDMeg",
-    "english": 1,
-    "words": 1749,
-    "hits": [
-     "map"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/DcTSbXtj9qu",
     "english": 1,
     "words": 1761,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/DcjKIfMDIaB",
-    "english": 1,
-    "words": 1717,
     "hits": [
      "map"
     ]
@@ -245,21 +254,12 @@
      "up",
      "up"
     ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
-    "english": 2,
-    "words": 1937,
-    "hits": [
-     "in",
-     "in"
-    ]
    }
   ]
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1575,
+ "twins": 1574,
  "groups": {
   "homes": {
    "pages": 1403,
@@ -270,9 +270,9 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1016,
-   "twins": 1016,
-   "words": 903296,
+   "pages": 1015,
+   "twins": 1015,
+   "words": 901481,
    "english": 0,
    "spanish_pct": 100
   },
@@ -287,7 +287,7 @@
   "content": {
    "pages": 599,
    "twins": 597,
-   "words": 469360,
+   "words": 469422,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

@@ -44,8 +44,8 @@ Actualizado el 4 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Bulgaria | 11 | 690 € | 479 € |
 | Suecia | 19 | 701 € | 146 € |
 | Dinamarca | 275 | 783 € | 217 € |
+| Francia | 304 | 1.048 € | 234 € |
 | Eslovenia | 5 | 1.048 € | 787 € |
-| Francia | 304 | 1.050 € | 234 € |
 | Alemania | 18 | 1.078 € | 741 € |
 | Polonia | 35 | 1.122 € | 450 € |
 | Italia | 90 | 1.138 € | 204 € |

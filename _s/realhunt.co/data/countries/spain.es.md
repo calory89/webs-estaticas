@@ -856,14 +856,6 @@ https://realhunt.co/es/deal/es-polaciones-76k-71631
 
 https://realhunt.co/es/deal/es-amposta-97k-10966
 
-### Apartamento de 1 dormitorio con piscina en Catral
-
-99.000 € · Catral, Alicante, Spain · 57 m² · 1 dormitorios · nota RealHunt 83 · añadida el 2026-10-01
-
-99.000 € por 57 m² y 1 dormitorio en Catral (Alicante), unos 1.737 €/m². A unos 16 km de la costa (en línea recta). Con piscina y terraza. Para entrar a vivir: anunciado como casi nuevo y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-catral-99k-61991
-
 ### Casa independiente de una planta de 3 dormitorios con jardín y garaje en Matanza, León
 
 99.000 € · Matanza, León, Castile and León · 103 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-11-27
@@ -871,6 +863,14 @@ https://realhunt.co/es/deal/es-catral-99k-61991
 Construida en 1972, esta casa independiente de una sola planta está en buen estado general. Tiene 83 m² construidos, 3 dormitorios, una cocina independiente totalmente equipada con despensa y un baño completo. El jardín privado incluye una pequeña caseta y un pozo en funcionamiento, y el garaje cuenta con barra y barbacoa. La vivienda dispone de calefacción individual por radiadores con suministro de combustible, además de internet por fibra óptica. El pueblo tiene bar, tienda, farmacia y piscinas. Precio 99.000 €, unos 961 €/m².
 
 https://realhunt.co/es/deal/es-matanza-detached-single-storey-garden-garage-99k
+
+### Apartamento de 1 dormitorio con piscina en Catral
+
+99.000 € · Catral, Alicante, Spain · 57 m² · 1 dormitorios · nota RealHunt 83 · añadida el 2026-10-01
+
+99.000 € por 57 m² y 1 dormitorio en Catral (Alicante), unos 1.737 €/m². A unos 16 km de la costa (en línea recta). Con piscina y terraza. Para entrar a vivir: anunciado como casi nuevo y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-catral-99k-61991
 
 ### Apartamento de 1 dormitorio con piscina en Torrevieja
 
