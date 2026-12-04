@@ -852,3 +852,51 @@ html,body{overflow-x:clip}
 .fcap{position:absolute;z-index:2;right:clamp(16px,3vw,40px);bottom:clamp(18px,4vh,40px);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 .fend{padding:60px 20px 90px;text-align:center;background:#05070b}
 @media(max-width:760px){.fch{height:130vh}.fbg:after{background:linear-gradient(180deg,#05070b 0%,rgba(5,7,11,.15) 25%,rgba(5,7,11,.35) 55%,rgba(5,7,11,.9) 85%,#05070b 100%)}.ftx{justify-content:flex-end;padding-bottom:24vh}}
+
+/* ===== v16 · white, small photos on the sides ===== */
+.hero{background:#fff!important}
+.hero:before{background:radial-gradient(60% 50% at 50% 0%,rgba(14,165,233,.10),rgba(255,255,255,0) 70%),radial-gradient(50% 40% at 90% 100%,rgba(242,102,27,.08),rgba(255,255,255,0) 70%)!important}
+.hero:after,.hero .lb,.hmeta{display:none!important}
+.hero .wrap:before{display:none!important}
+.hero,.hero h1,.hero .pill{color:#0c2340!important}
+.hero h1{text-shadow:none!important}
+.hero p.lead{color:#40536b!important;text-shadow:none!important}
+.hero p.lead b{color:#0c2340!important}
+.hero .pain{color:#9a3d0c!important;text-shadow:none!important}
+.hero .pain span{color:#5a6b80!important}
+.hero .micro,.heroprice{color:#5a6b80!important;text-shadow:none!important}
+.hero .vlabel{color:#8a97a8!important}
+.hero .pill{background:#fff;border:1px solid rgba(12,35,64,.12);box-shadow:0 10px 30px -18px rgba(12,35,64,.35)}
+.hero .geo{background:#fff!important;color:#0c2340!important;border:1px solid rgba(12,35,64,.12)}
+.hero .geo #geot{color:#0c2340!important}
+.hero .btn.ghost{color:#0c2340!important;border-color:rgba(12,35,64,.22)!important;background:#fff!important}
+.hero .hvid{color:#0b6bd3!important}
+.hero .zlab,.hero .zlab b{color:#0c2340!important}
+.hside{position:absolute;top:150px;bottom:120px;width:clamp(150px,13vw,210px);display:none;flex-direction:column;justify-content:center;gap:22px;z-index:0;pointer-events:none}
+.hside.l{left:clamp(14px,2.2vw,40px)}.hside.r{right:clamp(14px,2.2vw,40px)}
+.hside img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 26px 50px -24px rgba(12,35,64,.45);border:5px solid #fff;animation:v16f 9s ease-in-out infinite}
+.hside.l img:nth-child(1){transform:rotate(-4deg);margin-left:10px}.hside.l img:nth-child(2){transform:rotate(3deg);animation-delay:-3s}
+.hside.r img:nth-child(1){transform:rotate(4deg);animation-delay:-5s}.hside.r img:nth-child(2){transform:rotate(-3deg);margin-left:-10px;animation-delay:-1s}
+@keyframes v16f{50%{translate:0 -10px}}
+@media(min-width:1180px){.hside{display:flex}.hero .wrap{max-width:min(860px,calc(100vw - 2*13vw - 120px))}}
+@media(prefers-reduced-motion:reduce){.hside img{animation:none}}
+/* film: white split scenes */
+.film{background:#fff!important;color:#0c2340!important;padding:30px 0 10px}
+.fch2{max-width:1080px;margin:0 auto;padding:46px 22px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.fch2:nth-child(even){grid-template-columns:.75fr 1.25fr}.fch2:nth-child(even) .fimg{order:-1}
+.ftx2 .fno{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:20px;color:#f2661b}
+.ftx2 h2{font-size:clamp(36px,5vw,64px);line-height:.95;letter-spacing:-.045em;font-weight:900;margin:6px 0 14px;color:#0c2340}
+.ftx2 p{font-size:18px;line-height:1.55;color:#40536b;margin:0;max-width:520px}
+.fimg{margin:0;justify-self:center;width:100%;max-width:340px}
+.fimg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;border:6px solid #fff;box-shadow:0 30px 60px -30px rgba(12,35,64,.5);display:block}
+.fimg figcaption{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8a97a8;margin-top:10px;text-align:center}
+.fend{background:#fff!important;padding:20px 20px 70px}
+@media(max-width:760px){.fch2,.fch2:nth-child(even){grid-template-columns:1fr;gap:20px;padding:30px 22px}.fch2 .fimg,.fch2:nth-child(even) .fimg{order:-1;max-width:260px}}
+/* smaller photos elsewhere */
+.isl{max-width:900px;margin-left:auto;margin-right:auto}
+.rimg{max-width:400px;margin-left:auto;margin-right:auto}
+.pl img{max-height:220px;object-fit:cover}
+.hside img,.fimg img{height:auto!important}
+.hside{width:clamp(130px,11vw,175px)}
+.isl{max-width:820px}
+@media(max-width:760px){.fch2 .fimg,.fch2:nth-child(even) .fimg{max-width:200px}}
