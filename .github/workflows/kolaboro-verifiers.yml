@@ -2,8 +2,6 @@ name: Kolaboro verifiers
 # Daily: the three independent verifiers published on kolaboro.com (JavaScript, Python, Go) check the test vectors and the live site.
 # They must agree. The result is published to kolaboro.com/data/verifiers.json.
 on:
-  schedule:
-    - cron: '41 8 * * 6'
   workflow_dispatch:
 
 permissions:

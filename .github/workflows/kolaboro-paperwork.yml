@@ -6,8 +6,6 @@ name: Kolaboro paperwork
 #    OGL v3.0; New York City: DOB NOW filings; City of Miami: building permits). No personal data is copied.
 # Writes kolaboro.com/data/price-history.json and /data/planning.json (tools/kolaboro-agent/paperwork.py).
 on:
-  schedule:
-    - cron: '17 4 * * 0'   # weekly (Sunday): 0.50 USD/day budget, 9 Nov 2026
   workflow_dispatch:
 permissions:
   contents: write

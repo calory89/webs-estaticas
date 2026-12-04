@@ -9,8 +9,6 @@ name: Kolaboro quality
 # forward in the Actions cache and each run's set is kept as a single tar artifact for 30 days.
 # A page-weight budget breach marks the run failed after publishing. It never blocks or reverts a deploy.
 on:
-  schedule:
-    - cron: '41 6 * * 5'
   workflow_dispatch:
 
 permissions:

@@ -3,8 +3,6 @@ name: Kolaboro weekly digest
 # Built from the public /data/ files of kolaboro.com and their git history on pub/_lovable (GitHub API, one copy per day).
 # claude-sonnet-5-5 may draft the intro paragraph only; code checks every number in it against the counts, else a template is used.
 on:
-  schedule:
-    - cron: '23 6 * * 1'
   workflow_dispatch:
     inputs:
       no_ai:

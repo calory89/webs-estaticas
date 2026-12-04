@@ -3,8 +3,6 @@ name: Kolaboro radar and building footprints
 # and Overture Maps buildings with GERS first-seen dates for every project with a plot-level pin. No model calls.
 # Publishes kolaboro.com/data/satellite-radar.json and kolaboro.com/data/buildings.json (tools/kolaboro-agent/space_extra.py).
 on:
-  schedule:
-    - cron: '41 6 13 * *'
   workflow_dispatch:
     inputs:
       what: { description: 'radar, buildings or both', required: false, default: 'both' }

@@ -5,8 +5,6 @@ name: Kolaboro insolvency watch
 # kolaboro.com/data/insolvency-es-index.json (hashed index of Spanish insolvency acts for the buyer lookup).
 # The human-readable reason for each hit, with the company name, is kept as a private workflow artifact.
 on:
-  schedule:
-    - cron: '23 7 5 * *'
   workflow_dispatch:
     inputs:
       backfill_days:

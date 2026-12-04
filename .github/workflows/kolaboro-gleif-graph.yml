@@ -4,8 +4,6 @@ name: Kolaboro global company graph (GLEIF)
 # Publishes only an anonymised file, kolaboro.com/data/company-graph-global.json. The per-name match reasons are kept as a
 # private workflow artifact (this repository is private), never published.
 on:
-  schedule:
-    - cron: '17 4 4 * *'
   workflow_dispatch:
 
 permissions:

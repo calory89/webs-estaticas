@@ -4,8 +4,6 @@ name: Kolaboro money near the site (short lets and recorded sales)
 #  sold:     recorded sale prices within 1 km from HM Land Registry Price Paid (OGL), France DVF (Licence Ouverte), NYC rolling sales
 # Publishes kolaboro.com/data/short-lets.json and kolaboro.com/data/sales-nearby.json (tools/kolaboro-agent/money_nearby.py).
 on:
-  schedule:
-    - cron: '41 6 24 * *'    # monthly: HM Land Registry publishes around the 20th, NYC rolling sales monthly, Inside Airbnb quarterly
   workflow_dispatch:
     inputs:
       what: { description: 'shortlet, sold or both', required: false, default: 'both' }

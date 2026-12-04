@@ -2,8 +2,6 @@ name: Kolaboro outside probe
 # Hourly: a second vantage point for uptime (GitHub's runners, outside Cloudflare and outside our database host).
 # Results go to the worker with GitHub's OIDC token as proof of origin (no stored secret); they appear on kolaboro.com/status.
 on:
-  schedule:
-    - cron: '13 8 * * *'
   workflow_dispatch:
 
 permissions:

@@ -10,9 +10,6 @@ name: Kolaboro SEO
 #    JSON-LD validity, image sitemap, true lastmod of static pages. Result: kolaboro.com/data/seo-audit.json, on /engineering/seo/.
 # Batch 15 fix: the spend cut of 6 Nov left one weekly cron whose value matched neither job's condition, so no scheduled run happened.
 on:
-  schedule:
-    - cron: '41 9 * * *'
-    - cron: '47 9 * * 2'
   workflow_dispatch:
     inputs:
       job:

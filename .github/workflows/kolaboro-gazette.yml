@@ -4,8 +4,6 @@ name: Kolaboro gazette notices
 # Type, date and link only: no officer names, no notice text. No model calls. One job, incremental (the state is inside the
 # published file). Public: kolaboro.com/data/gazette.json, shown on developer pages (section "Official gazette notices").
 on:
-  schedule:
-    - cron: '41 4 6 * *'
   workflow_dispatch:
 
 permissions:

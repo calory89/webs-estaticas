@@ -3,8 +3,6 @@ name: Kolaboro company graph
 # directors run, read from Companies House public pages (about 2 seconds between requests). Publishes only an anonymised
 # file, kolaboro.com/data/company-graph.json: no company names or numbers, no officer names, birth dates or addresses.
 on:
-  schedule:
-    - cron: '41 5 8 * *'
   workflow_dispatch:
 
 permissions:

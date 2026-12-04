@@ -2,8 +2,6 @@ name: Kolaboro satellite watch
 # Weekly: Sentinel-2 composites + Sentinel-1 radar backscatter for every watched site (Copernicus Data Space), change since 2023,
 # published to kolaboro.com/k/sat/ and kolaboro.com/data/satellite.json.
 on:
-  schedule:
-    - cron: '41 7 3 * *'
   workflow_dispatch:
 
 permissions:

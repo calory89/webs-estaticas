@@ -2,8 +2,6 @@ name: Kolaboro registry watch
 # Weekly: re-check official registers (Thailand ONEP EIA approvals for now) for every watched project,
 # save the results on main, then rebuild the public data so each anonymous case shows the latest register status.
 on:
-  schedule:
-    - cron: '17 6 20 * *'
   workflow_dispatch:
 
 permissions:

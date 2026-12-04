@@ -5,8 +5,6 @@ name: Kolaboro site manifest
 # Logic: tools/kolaboro-manifest/manifest.py. A file is committed to pub/_lovable only when its content changed, so the
 # manifest's own deploy does not trigger another manifest.
 on:
-  schedule:
-    - cron: '23 4 * * 1'
   workflow_dispatch:
 
 permissions:

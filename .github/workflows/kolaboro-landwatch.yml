@@ -4,8 +4,6 @@ name: Kolaboro land watch (night lights, stalled sites)
 #  - stalled: Sentinel-2 L2A change between clear quarters at every project with coordinates -> kolaboro.com/data/stalled-sites.json
 # No paid imagery, no API keys.
 on:
-  schedule:
-    - cron: '41 4 12 * *'
   workflow_dispatch:
     inputs:
       only: { description: 'night, stalled or empty for both', required: false, default: '' }

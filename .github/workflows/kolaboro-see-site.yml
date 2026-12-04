@@ -4,9 +4,6 @@ name: Kolaboro see the site (street photos and 3D)
 #  3d:     Overture Maps building footprints within 250 m of each pin for the 3D view, monthly (Overture releases monthly)
 # Publishes kolaboro.com/data/street-photos.json and kolaboro.com/data/site-3d.json (tools/kolaboro-agent/see_site.py).
 on:
-  schedule:
-    - cron: '23 5 * * 2'     # street, weekly
-    - cron: '17 9 14 * *'    # 3d, monthly (after the buildings run on the 13th)
   workflow_dispatch:
     inputs:
       what: { description: 'street, 3d or both', required: false, default: 'both' }

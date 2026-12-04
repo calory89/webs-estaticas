@@ -3,8 +3,6 @@ name: Kolaboro discovery agent
 # validates them (2+ sources, live URL, no duplicates) and adds them to projects-world.json.
 # Spends at most KB_DISCOVER_MAX_USD (0.25) per UTC day across all runs, then triggers the research agent.
 on:
-  schedule:
-    - cron: '41 3 */2 * *'
   workflow_dispatch:
     inputs:
       min_usd:

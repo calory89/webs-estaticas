@@ -3,8 +3,6 @@ name: Kolaboro user journeys
 # verify its signed data on /verify, status page). Step timings and one screenshot per step go to kolaboro.com/data/journeys.json
 # (last 48 runs) and /data/journeys/<step>.webp; they are shown on kolaboro.com/status.
 on:
-  schedule:
-    - cron: '41 4 * * 4'
   workflow_dispatch:
 
 permissions:

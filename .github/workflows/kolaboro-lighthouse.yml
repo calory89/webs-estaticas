@@ -4,8 +4,6 @@ name: Kolaboro Lighthouse
 # (tools/kolaboro-lighthouse/thresholds.json, set from the first real run) the job is marked failed and the drop is flagged in the
 # published file. It never reverts anything: the deploy guard handles broken deploys, this only reports.
 on:
-  schedule:
-    - cron: '23 4 17 * *'
   workflow_dispatch:
 
 permissions:

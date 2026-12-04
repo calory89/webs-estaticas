@@ -4,8 +4,6 @@ name: Kolaboro deploy guard
 # Logic: kolaboro.com/open/deploy-guard.py (read from pub/_lovable at run time). The same file lives on main (schedule, manual drill)
 # and on pub/_lovable (push trigger). Pushes made by other workflows do not trigger push runs, so the schedule catches those.
 on:
-  schedule:
-    - cron: '37 6 * * *'
   workflow_dispatch:
     inputs:
       mode:

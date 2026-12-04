@@ -3,8 +3,6 @@ name: Kolaboro market truth
 # checks with SHA-256 archive, and the risk-patterns model. Publishes kolaboro.com/data/price-reality.json, risk.json
 # and register-checks.json. Research records (names, URLs, company numbers) are read here and never published.
 on:
-  schedule:
-    - cron: '17 4 13 * *'
   workflow_dispatch:
 
 permissions:

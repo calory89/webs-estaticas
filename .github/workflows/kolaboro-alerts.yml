@@ -5,8 +5,6 @@ name: Kolaboro alerts and portal lookup
 # 2. Calls the worker's daily web push job with a GitHub OIDC token (no stored secret): it compares each watched project's
 #    public record with the last state and sends one encrypted alert per changed project (kolaboro.com/alerts/).
 on:
-  schedule:
-    - cron: '37 10 * * 3'
   workflow_dispatch:
 
 permissions:

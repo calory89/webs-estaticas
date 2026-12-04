@@ -9,8 +9,6 @@ name: Kolaboro open history
 # files (sources cited, claims tested, URLs in the sitemaps, totals) as one row per UTC day in /data/progress.json "days", read from
 # the public JSON https://kolaboro.com/api/x/progress/today (counts only). Same budget gate and job; a few seconds.
 on:
-  schedule:
-    - cron: '41 0 * * *'
   workflow_dispatch:
 permissions:
   contents: write

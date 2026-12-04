@@ -5,8 +5,6 @@ name: Kolaboro rules on the land (protected land, map history)
 # Each run starts from the published file, redoes only projects whose pin changed or whose record is stale, stops after ~6 minutes
 # per part, and publishes nothing when nothing changed. Publishes kolaboro.com/data/land-rules.json and /data/map-history.json.
 on:
-  schedule:
-    - cron: '41 4 * * 3'     # weekly, Wednesday
   workflow_dispatch:
     inputs:
       only: { description: 'comma separated project ids (empty = stale ones)', required: false, default: '' }

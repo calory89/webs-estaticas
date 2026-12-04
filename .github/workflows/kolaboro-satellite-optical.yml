@@ -3,8 +3,6 @@ name: Kolaboro satellite optical progress
 # from Element84 Earth Search (STAC) and the Sentinel-2 COGs on AWS Open Data (no account).
 # Publishes kolaboro.com/data/satellite-optical.json and kolaboro.com/k/sat/<site>/opt/*.
 on:
-  schedule:
-    - cron: '17 9 11 * *'
   workflow_dispatch:
     inputs:
       sites: { description: 'comma separated site ids (empty = all)', required: false, default: '' }

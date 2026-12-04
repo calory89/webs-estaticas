@@ -3,8 +3,6 @@ name: Kolaboro partner webhooks
 # The worker compares each watched project's public record with the last state and POSTs one Ed25519-signed event per change to each
 # partner webhook (kolaboro.com/docs/webhooks/), retrying failures and logging every attempt. Project details stay out of this log.
 on:
-  schedule:
-    - cron: '53 10 * * 3'
   workflow_dispatch:
 
 permissions:

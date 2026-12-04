@@ -2,8 +2,6 @@ name: Kolaboro security scan
 # Weekly: OWASP ZAP baseline scan (passive, no attacks) of kolaboro.com. A summary by risk level is published to
 # kolaboro.com/data/security-scan.json; the full report stays in the run's artifacts.
 on:
-  schedule:
-    - cron: '29 4 * * 2'
   workflow_dispatch:
 
 permissions:

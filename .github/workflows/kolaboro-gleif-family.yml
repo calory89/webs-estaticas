@@ -5,8 +5,6 @@ name: Kolaboro corporate family (GLEIF level 2)
 # Light by design (budget rule, 9 Nov): incremental from the published file, at most 400 GLEIF requests (a few minutes),
 # nothing is committed when nothing changed.
 on:
-  schedule:
-    - cron: '41 3 * * 2'
   workflow_dispatch:
 
 permissions:

@@ -6,8 +6,6 @@ name: Kolaboro log witness
 # Needs the repository secret KB_WITNESS_KEY (base64 Ed25519 seed, made with: python3 kolaboro_witness.py keygen witness.key).
 # Without it the job only reports that nothing was signed.
 on:
-  schedule:
-    - cron: '43 8 * * 0'
   workflow_dispatch:
 
 permissions:

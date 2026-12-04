@@ -5,8 +5,6 @@ name: Kolaboro developer websites
 # kolaboro.com/data/dev-links.json (public identifiers shared by websites of different developers, /graph/developers/).
 # tools/kolaboro-agent/dev_web.py. Private state (robots, RDAP, sitemap results with dates) stays in the Actions cache.
 on:
-  schedule:
-    - cron: '23 4 * * *'
   workflow_dispatch:
     inputs:
       only: { description: 'comma separated domains (empty = all)', required: false, default: '' }

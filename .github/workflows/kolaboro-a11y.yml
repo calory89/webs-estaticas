@@ -2,8 +2,6 @@ name: Kolaboro accessibility
 # Nightly: axe-core (WCAG 2.x A and AA rules) in Chrome on every page of kolaboro.com/sitemap.xml. Violations by rule and by page
 # go to kolaboro.com/data/a11y.json and are shown on kolaboro.com/status. Goal: 0 serious or critical.
 on:
-  schedule:
-    - cron: '47 2 19 * *'
   workflow_dispatch:
 
 permissions:

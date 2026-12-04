@@ -3,8 +3,6 @@ name: Kolaboro page history
 # kolaboro.com/data/page-history-{0,1,2}.json for the "what changed" viewer on named project pages (/projects/<slug>/changes/).
 # No model calls, no cost: it only reads files already in this repository. Public named projects only (no Sumba: conflict of interest).
 on:
-  schedule:
-    - cron: '52 5 * * *'   # daily: 0.50 USD/day budget, 9 Nov 2026
   workflow_dispatch:
 permissions:
   contents: write

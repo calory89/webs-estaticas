@@ -3,8 +3,6 @@ name: Kolaboro discovery data
 # public project (open sentence-embedding model run on the runner, no API). Input is only the public /data/bali-cases.json.
 # Publishes /data/similar.json (with the market points inside, key market_points) to kolaboro.com; one file because the shared Pages project is at its file limit.
 on:
-  schedule:
-    - cron: '23 2 * * 2'
   workflow_dispatch:
 
 permissions:

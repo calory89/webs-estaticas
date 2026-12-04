@@ -3,8 +3,6 @@ name: Kolaboro developer intelligence
 # changes on developer pages) per anonymous project id, published to kolaboro.com/data/domain-age.json and promise-drift.json.
 # Domains stay private: the lookup cache lives only in the Actions cache, the public files carry derived dates only.
 on:
-  schedule:
-    - cron: '43 9 16 * *'
   workflow_dispatch:
 
 permissions:

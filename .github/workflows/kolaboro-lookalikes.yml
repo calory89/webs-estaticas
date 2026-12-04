@@ -4,8 +4,6 @@ name: Kolaboro lookalike websites
 # (a fourteenth of the websites per day, about 6 minutes in all), registry RDAP registration dates. The lookalike sites are never opened. No model calls.
 # tools/kolaboro-agent/fake_sites.py publishes kolaboro.com/data/lookalikes.json; private state stays in the Actions cache.
 on:
-  schedule:
-    - cron: '41 3 */2 * *'   # every second day: 0.50 USD/day budget, 9 Nov 2026
   workflow_dispatch:
     inputs:
       only: { description: 'comma separated official domains (empty = all, published)', required: false, default: '' }

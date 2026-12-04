@@ -2,8 +2,6 @@ name: Kolaboro natural hazards
 # Monthly: natural hazards (height, flood model, earthquakes, tsunami run-ups, volcanoes, coastline) for every tracked project
 # with coordinates and every satellite-watch area, published to kolaboro.com/data/hazards.json. Coordinates are never published.
 on:
-  schedule:
-    - cron: '17 3 9 * *'
   workflow_dispatch:
 
 permissions:

@@ -8,8 +8,6 @@ name: Kolaboro follow-up (promises and search alerts)
 # 2. alerts: calls the worker's daily search-alert job with a GitHub OIDC token (no stored secret). The worker evaluates every confirmed
 #    plain-language alert against the public data and sends at most one digest email per address per day.
 on:
-  schedule:
-    - cron: '23 11 * * 3'
   workflow_dispatch:
     inputs:
       run_usd:

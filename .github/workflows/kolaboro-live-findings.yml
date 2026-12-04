@@ -4,8 +4,6 @@ name: Kolaboro live findings
 # kolaboro.com/data/live-findings.json and /data/findings-by-project.json. Hard budget: 0.25 USD per UTC day in total for all runs
 # (scheduled and manual), priced from real token usage; the daily run may use what is left of the day.
 on:
-  schedule:
-    - cron: '34 7 * * *'
   workflow_dispatch:
     inputs:
       max_pages:
