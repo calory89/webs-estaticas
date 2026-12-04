@@ -22,6 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/theresidence/app.css?v=1796357834">
+<link rel="preload" as="image" href="/theresidence/hx-1.webp" media="(min-width:761px)"><link rel="preload" as="image" href="/theresidence/hx-1-m.webp" media="(max-width:760px)">
 </head>
 <body>
 
@@ -32,24 +33,21 @@
 </nav>
 
 <header class="hero">
-  <img class="poster" src="/theresidence/poster.jpg" alt="">
-  <video id="hv" autoplay muted loop playsinline preload="none" poster="/theresidence/poster.jpg"></video>
+  <div class="hs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
-    <span class="pill"><span class="dot"></span><span id="pilltxt">Miembros fundadores · solicitudes abiertas</span></span>
+    <span class="pill"><span class="dot"></span><span id="pilltxt">Miembros fundadores · solicitudes abiertas</span></span><div class="geo" id="geo" hidden><span class="gd"></span><span id="geot"></span><a id="geoa" href="#">Verla →</a></div>
     <h1>Florianópolis. Un solo agente.<br><span class="serif grad">¿Eres tú?</span></h1>
     <p class="pain" id="pain">“El único que gana dinero con tus leads es Mark Zuckerberg.” <span>El año pasado pagaste portales y Meta. ¿Cuánto de ese dinero volvió?</span></p>
-    <p class="lead">Tus $69,500 no se gastan en leads. Van a <b>una cabaña frente al mar en Karimunjawa, Reserva de la Biosfera de la UNESCO</b> en Indonesia. Úsala cuando quieras, gana <b>el 70% de su alquiler</b>, recibe <b>leads ilimitados y exclusivos en tu zona</b> y, cuando te vayas, <b>vende tu zona al mismo precio que pagaste</b>.</p>
-    <div class="eq"><span>Vacaciones gratis</span><i>+</i><span>70% del alquiler</span><i>+</i><span>1,000+ leads al año</span><i>=</i><span class="hl">y recuperas tus $69,500 al vender</span></div>
+    <p class="lead">Pon <b>$69,500 en una cabaña frente al mar</b> en una isla UNESCO de Indonesia. Recibe <b>todos los compradores de tu ciudad</b>, solo tú. Y <b>véndela cuando quieras</b> por los mismos $69,500.</p>
+    <div class="loop" id="loop"><div class="lend lin"><small>Pones</small><b>$69,500</b><span>una vez · o 2 × $34,750</span></div><div class="lflow" aria-hidden="true"><i></i></div><div class="lmid"><small>Mientras eres miembro</small><div class="lrow"><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></em><b><span data-cnt="1000">1,000</span>+</b><span>compradores al año, solo tuyos · <u>~3 al día</u></span></div><div class="lrow"><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></em><b>365</b><span>noches al año en tu cabaña frente al mar</span></div><div class="lrow"><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.6-3-1.6M12 6.5v1.5M12 16v1.5"/></svg></em><b>70%</b><span>del alquiler cuando no estás</span></div></div><div class="lflow" aria-hidden="true"><i></i></div><div class="lend lout"><small>Recuperas</small><b>$69,500</b><span>al vender · cuando quieras</span></div></div>
     <div class="ctas"><a class="btn" href="#apply" id="herocta">¿Sigue libre mi zona? →</a><a class="btn ghost" href="#why">¿Cómo es posible?</a></div>
     <div class="micro">Gratis · 1 minuto · sin pagar · bloqueamos tu zona 48 h</div>
     <form class="zf" id="zf" autocomplete="off"><input id="zfi" list="zl" placeholder="¿Dónde vendes? Escribe tu ciudad…" aria-label="Tu ciudad"><button class="btn sm" type="submit">Ver mi zona →</button></form><datalist id="zl"></datalist>
     <div class="zrib" id="zrib"><span id="zr1"></span><span id="zr2"></span><span id="zr3"></span><a href="/theresidence/es/">todas las zonas</a></div>
-    <div class="counter"><span class="dot"></span><span><b>295</b> de 320 zonas libres · EE. UU. · Europa · Oriente Medio · Asia-Pacífico</span></div>
     <div class="zprog" aria-label="320 zones"><div class="zbarp"><i class="o" style="width:92.2%"></i><i class="r" style="width:7.8%"></i></div><div class="zlab"><span><b>295</b> libres</span><span><b>25</b> reservadas para socios fundadores</span><span><b>0</b> firmadas · sé el miembro #1</span></div></div>
-    <div class="heroprice">$69,500 · o 2 × $34,750 · solo 320 membresías, para siempre</div>
     <a class="hvid" href="#founder" id="hvid">▶ Mira al fundador explicarlo · 3 min</a>
   </div>
-  <div class="vlabel">Karimunjawa, Indonesia · renders de las cabañas previstas + fotos de la isla</div>
+  <div class="vlabel">Karimunjawa, Indonesia · renders de las cabañas previstas</div>
 </header>
 
 <div class="marq" aria-hidden="true"><div class="t" id="mq"></div></div>
@@ -60,6 +58,36 @@
   <div><b class="grad">70%</b><span>del alquiler de tu cabaña</span></div>
   <div><b class="grad">100%</b><span>de vuelta al vender</span></div>
 </div></div>
+
+<section class="pil" id="promise">
+  <div class="wrap">
+    <div class="kick rv">Toda la idea en dos líneas</div>
+    <h2 class="rv">Tu dinero <span class="serif grad">vuelve.</span><br>Tu teléfono <span class="serif grad">no para.</span></h2>
+    <div class="pilg">
+      <div class="pc pc1 rv">
+        <div class="pch"><span class="pn">01</span><b>Puedes venderla cuando quieras.</b><p>Tus $69,500 no son una cuota. Están en una cabaña frente al mar y en una zona que otros agentes esperan para comprar. Vendes cuando quieras al mismo precio fijo, escrito en tu contrato.</p></div>
+        <div class="ledger">
+          <div class="lg"><span class="lgd">Día 1</span><span class="lgt">Entras</span><b class="neg">− $69,500</b></div>
+          <div class="lg"><span class="lgd">Cada año</span><span class="lgt">Leads en tu zona · 1,000+</span><b class="pos">tus cierres</b></div>
+          <div class="lg"><span class="lgd">Cada año</span><span class="lgt">El 70% del alquiler de tu cabaña</span><b class="pos">+ ingresos</b></div>
+          <div class="lg"><span class="lgd">Cada año</span><span class="lgt">Vacaciones en una isla UNESCO</span><b class="pos">365 noches</b></div>
+          <div class="lg lgx"><span class="lgd">El día que vendes</span><span class="lgt">La compra el siguiente agente de la lista de espera</span><b class="pos">+ $69,500</b></div>
+          <div class="lgsum"><span>Con lo que te quedas</span><b>Cada comisión, cada pago de alquiler, cada vacación</b></div>
+        </div>
+      </div>
+      <div class="pc pc2 rv">
+        <div class="pch"><span class="pn">02</span><b>Recibes compradores. Miles.</b><p>Más de 50,000 leads nuevos al año en el club y más de 1 M€ en anuncios, por contrato. En tu zona, al menos 1,000 al año. Unos 3 compradores nuevos cada día, y nadie más en tu ciudad los recibe.</p></div>
+        <div class="phone" aria-label="Ejemplo de leads entrantes">
+          <div class="ph-top"><span id="phz">Tu zona</span><span class="ph-live"><i></i>Entrando</span></div>
+          <div class="ph-feed" id="phfeed"></div>
+          <div class="ph-foot"><b id="phc">0</b> compradores nuevos esta semana en <span id="phz2">tu zona</span></div>
+          <div class="ph-note">Ejemplo · así llegan los leads a tu CRM</div>
+        </div>
+      </div>
+    </div>
+    <div class="pilcta rv"><a class="btn" href="#apply" id="pilcta">¿Mi zona sigue libre? →</a><span>Solicitarlo es gratis · bloqueamos tu zona 48 h</span></div>
+  </div>
+</section>
 
 <section id="founder" style="padding-bottom:0">
   <div class="wrap">
@@ -116,7 +144,7 @@
     <div class="pillars">
       <div class="pl nopic rv"><div class="big1 grad">∞</div><div class="n">01</div><h3>Acceso ilimitado a los mejores leads</h3><p>Cada comprador cualificado que nuestra IA y nuestros anuncios encuentran para tu zona va para ti. Sin límite. Sin coste por lead.</p></div>
       <div class="pl nopic rv"><div class="big1 grad">1</div><div class="n">02</div><h3>Solo tú en tu zona</h3><p>Un miembro por zona. Nunca dos. Cuando tu zona está cogida, tu competencia no puede entrar.</p></div>
-      <div class="pl rv"><img src="/theresidence/r-cabin.webp" alt="Render de una cabaña frente al mar en Karimunjawa" loading="lazy"><div class="n">03</div><h3>Una cabaña que te paga</h3><p>70 años, 365 noches. Cuando no estás, la alquilamos y te pagamos el 70% de lo que gana.</p></div>
+      <div class="pl rv"><img src="/theresidence/r-cabin.webp?v=13" alt="Render de una cabaña frente al mar en Karimunjawa" loading="lazy"><div class="n">03</div><h3>Una cabaña que te paga</h3><p>70 años, 365 noches. Cuando no estás, la alquilamos y te pagamos el 70% de lo que gana.</p></div>
     </div>
   </div>
 </section>
@@ -241,6 +269,7 @@
         <p class="disc">Estimación basada en tus datos, solo como ejemplo. No es una promesa de ingresos. Precios facturados en USD; otras monedas son aproximadas.</p>
       </div>
     </div>
+    <div class="rch rv" id="rch"><div class="rchh"><b>Cinco años, dos caminos.</b><span id="rchs">Tu dinero después de 5 años, con tus números de arriba.</span></div><svg id="rcsvg" viewBox="0 0 900 300" role="img" aria-label="Comparativa a cinco años"></svg><div class="rchl"><span class="k1">Seguir comprando leads</span><span class="k2">The Residence (alquiler + venta, sin contar comisiones)</span></div></div>
   </div>
 </section>
 
@@ -257,7 +286,7 @@
         <div class="st"><div class="i">3</div><div><b>Cobras el 70%</b><span>Cada reserva visible en tu panel. Los $95/mes de mantenimiento pueden salir directamente de ahí.</span></div></div>
       </div>
     </div>
-    <div class="rimg rv"><img src="/theresidence/r-cabin-w.webp" alt="Render de la terraza de una cabaña" loading="lazy"><span class="tag2">Render</span>
+    <div class="rimg rv"><img src="/theresidence/r-cabin-w.webp?v=13" alt="Render de la terraza de una cabaña" loading="lazy"><span class="tag2">Render</span>
       <div class="rcpt"><div class="rh">Extracto mensual de ejemplo · marzo</div><div><span>18 noches alquiladas × $90</span><b>$1,620</b></div><div><span>Tu 70%</span><b>$1,134</b></div><div><span>Mantenimiento</span><b>− $95</b></div><div class="rt"><span>Te pagamos</span><b>$1,039</b></div><small>Solo ejemplo. Los ingresos reales dependen de la ocupación y los precios.</small></div>
       <div class="stat2"><div><span>Tu parte</span><b>70%</b></div><div><span>Nuestra parte</span><b>30%</b></div><div><span>Tus noches</span><b>Ilimitadas</b></div></div></div>
   </div>
@@ -286,14 +315,14 @@
     <p class="sub rv">27 islas de arena blanca y agua turquesa en el mar de Java, protegidas como parque nacional marino y reconocidas por la UNESCO como Reserva de la Biosfera. En nuestro terreno ya están construidos los cimientos de las 320 cabañas. Las nuevas cabañas hechas en fábrica van encima.</p>
     <div class="facts rv"><div><b>UNESCO</b><span>Reserva de la Biosfera desde 2020</span></div><div><b>27</b><span>islas · parque nacional marino</span></div><div><b>#1</b><span>Indonesia, la mayor economía del Sudeste Asiático</span></div><div><b>5.4%</b><span>de crecimiento del PIB, primer semestre de 2026</span></div></div>
     <div class="isl">
-      <figure class="g1 rv"><img src="/theresidence/r-aerial.webp" alt="Render de las 320 cabañas junto a la playa" loading="lazy"><figcaption><i>Render</i>320 cabañas, 4 terrazas, beach club</figcaption></figure>
-      <figure class="g2 rv"><img src="/theresidence/r-cabin.webp" alt="Render de una cabaña" loading="lazy"><figcaption><i>Render</i>Tu cabaña</figcaption></figure>
-      <figure class="g3 rv"><img src="/theresidence/k-island.webp" alt="Karimunjawa desde el aire" loading="lazy"><figcaption><i>Real</i>Karimunjawa desde arriba</figcaption></figure>
-      <figure class="g4 rv"><img src="/theresidence/r-path.webp" alt="Render del camino de jardín entre cabañas" loading="lazy"><figcaption><i>Render</i>Caminos de jardín</figcaption></figure>
-      <figure class="g5 rv"><img src="/theresidence/k-sunset.webp" alt="Atardecer desde nuestro terreno" loading="lazy"><figcaption><i>Real</i>Atardecer desde nuestro terreno</figcaption></figure>
-      <figure class="g3 rv"><img src="/theresidence/r-row.webp" alt="Render de la fila de cabañas" loading="lazy"><figcaption><i>Render</i>Primera línea</figcaption></figure>
-      <figure class="g4 rv"><img src="/theresidence/r-night.webp" alt="Render de las cabañas de noche" loading="lazy"><figcaption><i>Render</i>Las cabañas de noche</figcaption></figure>
-      <figure class="g5 rv"><img src="/theresidence/r-ocean.webp" alt="Render del archipiélago" loading="lazy"><figcaption><i>Render</i>El archipiélago</figcaption></figure>
+      <figure class="g1 rv"><img src="/theresidence/r-aerial.webp?v=13" alt="Render de las 320 cabañas junto a la playa" loading="lazy"><figcaption><i>Render</i>320 cabañas, 4 terrazas, beach club</figcaption></figure>
+      <figure class="g2 rv"><img src="/theresidence/r-cabin.webp?v=13" alt="Render de una cabaña" loading="lazy"><figcaption><i>Render</i>Tu cabaña</figcaption></figure>
+      <figure class="g3 rv"><img src="/theresidence/k-island.webp?v=13" alt="Karimunjawa desde el aire" loading="lazy"><figcaption><i>Real</i>Karimunjawa desde arriba</figcaption></figure>
+      <figure class="g4 rv"><img src="/theresidence/r-path.webp?v=13" alt="Render del camino de jardín entre cabañas" loading="lazy"><figcaption><i>Render</i>Caminos de jardín</figcaption></figure>
+      <figure class="g5 rv"><img src="/theresidence/k-sunset.webp?v=13" alt="Atardecer desde nuestro terreno" loading="lazy"><figcaption><i>Real</i>Atardecer desde nuestro terreno</figcaption></figure>
+      <figure class="g3 rv"><img src="/theresidence/r-row.webp?v=13" alt="Render de la fila de cabañas" loading="lazy"><figcaption><i>Render</i>Primera línea</figcaption></figure>
+      <figure class="g4 rv"><img src="/theresidence/r-night.webp?v=13" alt="Render de las cabañas de noche" loading="lazy"><figcaption><i>Render</i>Las cabañas de noche</figcaption></figure>
+      <figure class="g5 rv"><img src="/theresidence/r-ocean.webp?v=13" alt="Render del archipiélago" loading="lazy"><figcaption><i>Render</i>El archipiélago</figcaption></figure>
     </div>
     <div class="ctarow rv"><a class="btn" href="#apply">Reserva tu zona y tu cabaña →</a><span>Una de 320. Cuando se acaben, se acabaron.</span></div>
   </div>
@@ -441,7 +470,7 @@
         <div class="cz" id="certz">Zona #1 de 320 · EE. UU.</div>
         <div class="cr"><div><b>1 agente</b>en esta zona</div><div><b>70 años</b>cabaña frente al mar</div><div><b>$69,500</b>reventa fija</div></div>
         <div class="pv">Vista previa · se emite al firmar</div></div>
-      <div class="door rv"><img src="/theresidence/r-cabin.webp" alt="Render de una cabaña" loading="lazy"><div class="sign"><small>Cabaña reservada para</small><b id="doorn">el miembro de Miami</b></div><span class="tag2">Render · vista previa</span></div>
+      <div class="door rv"><img src="/theresidence/r-cabin.webp?v=13" alt="Render de una cabaña" loading="lazy"><div class="sign"><small>Cabaña reservada para</small><b id="doorn">el miembro de Miami</b></div><span class="tag2">Render · vista previa</span></div>
     </div>
   </div>
 </section>

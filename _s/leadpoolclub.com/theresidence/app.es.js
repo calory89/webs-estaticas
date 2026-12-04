@@ -115,17 +115,18 @@
   // currency + calculator
   var FX={USD:[1,'$'],EUR:[0.93,'€'],GBP:[0.79,'£'],SGD:[1.35,'S$']},cur='USD';
   try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';if(/^Europe\/London|^Europe\/Dublin/.test(tz))cur='GBP';else if(/^Europe\//.test(tz))cur='EUR';else if(/Singapore/.test(tz))cur='SGD'}catch(x){}
+  window.__qc=qc;window.__ZN=ZN;window.__ZD=ZD;window.__ESZ=ESZ;
   if(window.__zoneCur)cur=window.__zoneCur;
   function m(v){var f=FX[cur];var n=v*f[0];return (cur==='USD'?'':'≈ ')+f[1]+Math.round(n).toLocaleString('en-US')}
   function mk(v){var f=FX[cur],n=v*f[0];return (cur==='USD'?'':'≈ ')+f[1]+(n>=1e6?(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':Math.round(n/5000)*5+'k')}
   var $=function(id){return document.getElementById(id)};
   function calc(){var price=+$('sPrice').value,comm=+$('sComm').value,rate=+$('sRate').value,nights=+$('sNights').value,nightly=+$('sNightly').value,spend=+$('sSpend').value;$('vSpend').textContent=m(spend);
     $('vPrice').textContent=mk(price);$('vComm').textContent=comm+'%';$('vRate').textContent=rate+'%';$('vNights').textContent=nights;$('vRateN').textContent=m(nightly);
-    var closes=1000*rate/100,per=price*comm/100,com=closes*per,rent=nights*nightly*0.7;
+    var closes=1000*rate/100,per=price*comm/100,com=closes*per,rent=nights*nightly*0.7;window.__rv={spend:spend,rent:rent,com:com};
     $('oClose').textContent=closes.toFixed(1).replace(/\.0$/,'');$('oPer').textContent=m(per);$('oRent').textContent=m(rent)+' / año';$('oTotal').textContent=m(com);$('oPrice').textContent='− '+m(69500);$('oBack').textContent='+ '+m(69500)+' de vuelta';
     var need=69500/per;$('oPay').innerHTML='La recuperas con <b>'+(need<=1?'1 cierre':Math.ceil(need*10)/10+' cierres')+'</b>'+(com>0?' · unos <b>'+Math.max(1,Math.round(69500/(com+rent)*12))+' meses</b> con estos números':'');
     $('oVs').innerHTML=spend>0?'En 5 años gastarías <b>'+m(spend*5)+'</b> en leads y no recuperarías nada. Aquí recuperas tus <b>'+m(69500)+'</b> al vender tu zona.':'';
-    $('pOr').textContent=(cur==='USD'?'':m(69500)+' · ')+'o 2 pagos de $34,750 · sin intereses';}
+    $('pOr').textContent=(cur==='USD'?'':m(69500)+' · ')+'o 2 pagos de $34,750 · sin intereses';window.__m=m;window.__rch&&window.__rch();}
   ['sPrice','sComm','sRate','sNights','sNightly','sSpend'].forEach(function(id){$(id).addEventListener('input',calc)});
   document.querySelectorAll('#cur button').forEach(function(bt){bt.classList.toggle('on',bt.dataset.c===cur);bt.onclick=function(){cur=bt.dataset.c;document.querySelectorAll('#cur button').forEach(function(x){x.classList.toggle('on',x===bt)});calc()}});
   calc();
@@ -143,7 +144,7 @@
     var hv=$('hvid');if(hv)hv.textContent=es?'▶ Mira el vídeo del anuncio':'▶ Watch the video from the ad';try{gtag('event','reel_landing',{reel:k})}catch(e){}})();
 
   // v12: night poster, gallery lightbox, clickable year, sticky after video, zone card
-  (function(){var h=new Date().getHours();if((h>=19||h<6)&&innerWidth<760){var p=document.querySelector('.hero .poster');if(p)p.src='/theresidence/r-night.webp'}})();
+  (function(){var h=new Date().getHours();if((h>=19||h<6)&&innerWidth<760){var p=document.querySelector('.hero .poster');if(p)p.src='/theresidence/r-night.webp?v=13'}})();
   (function(){var figs=[].slice.call(document.querySelectorAll('.isl figure'));if(!figs.length)return;var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button class="lx" aria-label="Close">×</button><button class="lp" aria-label="Previous">‹</button><img alt=""><button class="ln" aria-label="Next">›</button><div class="lc"></div>';document.body.appendChild(lb);
     var im=lb.querySelector('img'),lc=lb.querySelector('.lc'),k=0,x0=null;function show(i){k=(i+figs.length)%figs.length;var f=figs[k];im.src=f.querySelector('img').src;im.alt=f.querySelector('img').alt;lc.textContent=f.querySelector('figcaption').textContent;lb.classList.add('show')}
     figs.forEach(function(f,i){f.addEventListener('click',function(){show(i);try{gtag('event','gallery_open')}catch(e){}})});
@@ -220,4 +221,61 @@
   $('exx').onclick=function(){ex.classList.remove('show')};ex.onclick=function(e){if(e.target===ex)ex.classList.remove('show')};
   document.addEventListener('keydown',function(e){if(e.key==='Escape')ex.classList.remove('show')});
   $('exf').addEventListener('submit',function(e){e.preventDefault();var c=$('exc').value.trim(),mm=$('exe').value.trim();if(!c||!/^\S+@\S+\.\S+$/.test(mm))return;send('HOLD 48H · EXIT',{c:c,m:mm,h:true}).then(function(){$('exf').style.display='none';$('exok').style.display='block';try{fbq('track','Lead')}catch(x){}}).catch(function(){})});
+})();
+/* v13: geo zone hint, counters, phone lead feed, 5-year chart */
+(function(){
+  var es=document.documentElement.lang==='es',$=function(i){return document.getElementById(i)};
+  var ZN=window.__ZN||[],ZD=window.__ZD||{z:[]},slug=window.__zoneSlug||function(t){return t},ESZ=window.__ESZ||[];
+  var zone=window.__qc||window.ZONE||'';
+  function norm(t){return (t||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+  // geo hint from the browser time zone (no IP lookup)
+  if(!zone){try{
+    var tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||''),c=tz.split('/').pop().replace(/_/g,' ');
+    var A={'Calcutta':'Mumbai','Kolkata':'Mumbai','Saigon':'Ho Chi Minh City','Ho Chi Minh':'Ho Chi Minh City','Makassar':'Bali','Canary':'Tenerife','Busingen':'Zurich','Sao Paulo':'São Paulo','Bogota':'Bogotá','Panama':'Panama City','Kuwait':'Kuwait City','Bahrain':'Manama','Qatar':'Doha','Mexico City':'Mexico City','Cancun':'Cancún','Merida':'Mérida','Santo Domingo':'Santo Domingo','Puerto Rico':'San Juan','Costa Rica':'Costa Rica','Barbados':'Barbados','Aruba':'Aruba','Cayman':'Grand Cayman','Nassau':'Nassau','Mauritius':'Mauritius','Maldives':'Maldives','Fiji':'Fiji','Tahiti':'Tahiti','Malta':'Malta','Nicosia':'Cyprus','Monaco':'Monaco','Luxembourg':'Luxembourg','Honolulu':'Honolulu','Anchorage':'Anchorage','Detroit':'Detroit','Indianapolis':'Indianapolis','Louisville':'Louisville','Boise':'Boise','Edmonton':'Edmonton','Winnipeg':'','Halifax':'','Regina':''};
+    var g=A.hasOwnProperty(c)?A[c]:c,ix=-1;if(g){var n=norm(g);ZN.forEach(function(z,i){if(ix<0&&norm(z)===n)ix=i})}
+    if(ix>=0){zone=ZN[ix];var res=ZD.z[ix]&&ZD.z[ix][4],url=(es&&ESZ.indexOf(zone)>=0?'/theresidence/es/':'/theresidence/')+slug(zone)+'/'+location.search;
+      $('geot').textContent=es?(res?'¿Vendes en '+zone+'? Reservada para un socio fundador · lista de espera':'¿Vendes en '+zone+'? Sigue libre · 1 plaza'):(res?'Selling in '+zone+'? Reserved for a founding partner · waitlist':'Selling in '+zone+'? Still open · 1 seat');
+      $('geoa').href=url;$('geo').hidden=false;var hc=$('herocta');if(hc&&!res)hc.textContent=es?'¿'+zone+' sigue libre? →':'Is '+zone+' still free? →';
+      var pc=$('pilcta');if(pc&&!res)pc.textContent=hc.textContent;
+      try{gtag('event','geo_hint',{zone:zone})}catch(x){}
+      $('geoa').addEventListener('click',function(){try{gtag('event','geo_hint_click',{zone:zone})}catch(x){}})}
+  }catch(x){}}
+  // count-ups
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es_){es_.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,to=+el.dataset.cnt,t0=performance.now();
+    (function f(t){var k=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('en-US');if(k<1)requestAnimationFrame(f)})(t0)})},{threshold:.4}):null;
+  document.querySelectorAll('[data-cnt]').forEach(function(el){if(io){el.textContent='0';io.observe(el)}});
+  // phone feed (illustrative)
+  var feed=$('phfeed');if(feed){
+    var Z=zone||'Miami';$('phz').textContent=Z;$('phz2').textContent=Z;
+    var O=es?['Desde Londres','Desde Madrid','Desde Dubái','Desde Nueva York','Desde São Paulo','Desde Berlín','Desde Toronto','Desde Singapur','Desde Zúrich','Desde México','Local']:['From London','From Madrid','From Dubai','From New York','From São Paulo','From Berlin','From Toronto','From Singapore','From Zurich','From Mexico City','Local'];
+    var I=es?['compra en 3 meses','pago al contado','hipoteca preaprobada','se muda en primavera','inversor · 2 unidades','segunda residencia','busca vistas al mar','vende y compra']:['buying in 3 months','cash buyer','mortgage pre-approved','relocating in spring','investor · 2 units','holiday home','wants sea view','selling to buy'];
+    var D=es?['Lun','Mar','Mié','Jue','Vie','Sáb','Dom']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+    var L='ABCDEFGHJKLMNPRSTVW',B=[350,420,480,550,600,680,750,820,900,1100,1250,1500,1800,2400];
+    var n=0,cnt=$('phc'),seed=7;function r(k){seed=(seed*9301+49297)%233280;return Math.floor(seed/233280*k)}
+    function add(){var day=Math.min(6,Math.floor(n/3)),b=B[r(B.length)],h=8+r(11),mm=r(60);
+      var d=document.createElement('div');d.className='ln';
+      d.innerHTML='<span class="av">'+L[r(L.length)]+L[r(L.length)]+'</span><span class="t">'+O[r(O.length)]+' · $'+(b>=1000?(b/1000).toFixed(b%1000?1:0)+'M':b+'k')+'<small>'+I[r(I.length)]+' · '+D[day]+' '+(h<10?'0':'')+h+':'+(mm<10?'0':'')+mm+'</small></span><span class="sc">'+(72+r(26))+'</span>';
+      feed.insertBefore(d,feed.firstChild);while(feed.children.length>6)feed.removeChild(feed.lastChild);n++;cnt.textContent=n;if(n>=21){n=0}}
+    var started=false,tm=null;function go(){if(started)return;started=true;for(var i=0;i<3;i++)add();tm=setInterval(add,2400)}
+    if(io){var po=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();po.disconnect()}},{threshold:.05});po.observe(feed)}else go();setTimeout(go,6000);
+    document.addEventListener('visibilitychange',function(){if(!started)return;if(document.hidden){clearInterval(tm)}else{clearInterval(tm);tm=setInterval(add,2400)}});
+  }
+  // 5-year chart
+  window.__rch=function(){var v=window.__rv,m=window.__m,svg=$('rcsvg');if(!v||!m||!svg)return;
+    var W=900,H=300,pl=10,pr=150,pt=20,pb=34,Y=5,a=[],b=[];for(var t=0;t<=Y;t++){a.push(-v.spend*t);b.push(-69500+v.rent*t)}
+    var bEnd=v.rent*Y,mn=Math.min(a[Y],-69500,0),mx=Math.max(bEnd,0,b[0]);var pad=(mx-mn)*.08;mn-=pad;mx+=pad;
+    function X(t){return pl+(W-pl-pr)*t/Y}function YY(val){return pt+(H-pt-pb)*(mx-val)/(mx-mn)}
+    function path(arr){return arr.map(function(val,t){return(t?'L':'M')+X(t).toFixed(1)+' '+YY(val).toFixed(1)}).join(' ')}
+    function fm(val){return (val<0?'− ':'+ ')+m(Math.abs(val))}
+    var g='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+YY(0)+'" y2="'+YY(0)+'" stroke="#2a2c31" stroke-dasharray="4 5"/>';
+    for(var t2=0;t2<=Y;t2++)g+='<text x="'+X(t2)+'" y="'+(H-10)+'" text-anchor="middle">'+(t2===0?(es?'Hoy':'Today'):(es?'Año ':'Year ')+t2)+'</text>';
+    g+='<path d="'+path(a)+'" fill="none" stroke="#ff8a7a" stroke-width="3" stroke-linecap="round"/>';
+    g+='<path d="'+path(b)+' L'+X(Y)+' '+YY(bEnd)+'" fill="none" stroke="#5ee6c8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>';
+    g+='<circle cx="'+X(Y)+'" cy="'+YY(bEnd)+'" r="6" fill="#5ee6c8"/><circle cx="'+X(Y)+'" cy="'+YY(a[Y])+'" r="5" fill="#ff8a7a"/>';
+    g+='<text class="lv" x="'+(X(Y)+14)+'" y="'+(YY(bEnd)+5)+'" fill="#5ee6c8" style="fill:#5ee6c8">'+fm(bEnd)+'</text>';
+    g+='<text class="lv" x="'+(X(Y)+14)+'" y="'+(YY(a[Y])+5)+'" style="fill:#ff8a7a">'+fm(a[Y])+'</text>';
+    g+='<text x="'+(X(Y)-8)+'" y="'+((YY(b[Y])+YY(bEnd))/2)+'" text-anchor="end" style="fill:#9ff5e2">'+(es?'vendes: + ':'you sell: + ')+m(69500)+' ↑'+'</text>';
+    svg.innerHTML=g;var df=bEnd-a[Y];
+    $('rchs').innerHTML=(es?'Diferencia a 5 años: <b style="color:#fff">'+m(df)+'</b>, antes de contar una sola comisión de tus leads.':'Difference after 5 years: <b style="color:#fff">'+m(df)+'</b>, before counting a single commission from your leads.')};
+  window.__rch();
 })();

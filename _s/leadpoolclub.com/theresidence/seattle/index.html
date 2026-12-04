@@ -21,7 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/theresidence/app.css?v=1796364364">
+<link rel="stylesheet" href="/theresidence/app.css?v=1796375859">
+<link rel="preload" as="image" href="/theresidence/hx-1.webp" media="(min-width:761px)"><link rel="preload" as="image" href="/theresidence/hx-1-m.webp" media="(max-width:760px)">
 </head>
 <body>
 
@@ -32,24 +33,21 @@
 </nav>
 
 <header class="hero">
-  <img class="poster" src="/theresidence/poster.jpg" alt="">
-  <video id="hv" autoplay muted loop playsinline preload="none" poster="/theresidence/poster.jpg"></video>
+  <div class="hs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
-    <span class="pill"><span class="dot"></span><span id="pilltxt">Founding members · applications open</span></span>
+    <span class="pill"><span class="dot"></span><span id="pilltxt">Founding members · applications open</span></span><div class="geo" id="geo" hidden><span class="gd"></span><span id="geot"></span><a id="geoa" href="#">Check it →</a></div>
     <h1>Seattle. One agent.<br><span class="serif grad">Is it you?</span></h1>
     <p class="pain" id="pain">“The only one making money from your leads is Mark Zuckerberg.” <span>You paid portals and Meta last year. How much of it came back?</span></p>
-    <p class="lead">Your $69,500 isn't spent on leads. It goes into <b>a beach cabin on Karimunjawa, a UNESCO Biosphere Reserve</b> in Indonesia. Use it whenever you want, earn <b>70% of its rent</b>, get <b>unlimited exclusive leads in your zone</b>, and when you leave, <b>sell your zone at the same price you paid</b>.</p>
-    <div class="eq"><span>Free holidays</span><i>+</i><span>70% of the rent</span><i>+</i><span>1,000+ leads a year</span><i>=</i><span class="hl">and your $69,500 back when you sell</span></div>
+    <p class="lead">Put <b>$69,500 into a beach cabin</b> on a UNESCO island in Indonesia. Get <b>every buyer in your city</b>, only you. And <b>sell it back any time</b> for the same $69,500.</p>
+    <div class="loop" id="loop"><div class="lend lin"><small>You put in</small><b>$69,500</b><span>once · or 2 × $34,750</span></div><div class="lflow" aria-hidden="true"><i></i></div><div class="lmid"><small>While you're a member</small><div class="lrow"><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></em><b><span data-cnt="1000">1,000</span>+</b><span>buyers a year, only yours · <u>~3 a day</u></span></div><div class="lrow"><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></em><b>365</b><span>nights a year in your beach cabin</span></div><div class="lrow"><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.6-3-1.6M12 6.5v1.5M12 16v1.5"/></svg></em><b>70%</b><span>of the rent when you're away</span></div></div><div class="lflow" aria-hidden="true"><i></i></div><div class="lend lout"><small>You take out</small><b>$69,500</b><span>when you sell · any time</span></div></div>
     <div class="ctas"><a class="btn" href="#apply" id="herocta">Is my zone still free? →</a><a class="btn ghost" href="#why">How is that possible?</a></div>
     <div class="micro">Free · 1 minute · no payment · we hold your zone 48h</div>
     <form class="zf" id="zf" autocomplete="off"><input id="zfi" list="zl" placeholder="Where do you sell? Type your city…" aria-label="Your city"><button class="btn sm" type="submit">See my zone →</button></form><datalist id="zl"></datalist>
     <div class="zrib" id="zrib"><span id="zr1"></span><span id="zr2"></span><span id="zr3"></span><a href="/theresidence/">all zones</a></div>
-    <div class="counter"><span class="dot"></span><span><b>295</b> of 320 zones open · USA · Europe · Middle East · Asia-Pacific</span></div>
     <div class="zprog" aria-label="320 zones"><div class="zbarp"><i class="o" style="width:92.2%"></i><i class="r" style="width:7.8%"></i></div><div class="zlab"><span><b>295</b> open</span><span><b>25</b> reserved for founding partners</span><span><b>0</b> signed · be member #1</span></div></div>
-    <div class="heroprice">$69,500 · or 2 × $34,750 · only 320 memberships, ever</div>
     <a class="hvid" href="#founder" id="hvid">▶ Watch the founder explain it · 3 min</a>
   </div>
-  <div class="vlabel">Karimunjawa, Indonesia · renders of the planned cabins + photos of the island</div>
+  <div class="vlabel">Karimunjawa, Indonesia · renders of the planned cabins</div>
 </header>
 
 <div class="marq" aria-hidden="true"><div class="t" id="mq"></div></div>
@@ -60,6 +58,36 @@
   <div><b class="grad">70%</b><span>of your cabin's rent</span></div>
   <div><b class="grad">100%</b><span>back when you sell</span></div>
 </div></div>
+
+<section class="pil" id="promise">
+  <div class="wrap">
+    <div class="kick rv">The whole idea in two lines</div>
+    <h2 class="rv">Your money <span class="serif grad">comes back.</span><br>Your phone <span class="serif grad">doesn't stop.</span></h2>
+    <div class="pilg">
+      <div class="pc pc1 rv">
+        <div class="pch"><span class="pn">01</span><b>You can sell it whenever you want.</b><p>Your $69,500 is not a fee. It sits in a beach cabin and a zone that other agents are waiting to buy. Sell any time at the same fixed price, written in your contract.</p></div>
+        <div class="ledger">
+          <div class="lg"><span class="lgd">Day 1</span><span class="lgt">You join</span><b class="neg">− $69,500</b></div>
+          <div class="lg"><span class="lgd">Every year</span><span class="lgt">Leads in your zone · 1,000+</span><b class="pos">your closings</b></div>
+          <div class="lg"><span class="lgd">Every year</span><span class="lgt">70% of your cabin's rent</span><b class="pos">+ income</b></div>
+          <div class="lg"><span class="lgd">Every year</span><span class="lgt">Holidays on a UNESCO island</span><b class="pos">365 nights</b></div>
+          <div class="lg lgx"><span class="lgd">The day you sell</span><span class="lgt">Next agent on your zone's waitlist buys it</span><b class="pos">+ $69,500</b></div>
+          <div class="lgsum"><span>What you keep</span><b>Every commission, every rent payment, every holiday</b></div>
+        </div>
+      </div>
+      <div class="pc pc2 rv">
+        <div class="pch"><span class="pn">02</span><b>You get buyers. Thousands of them.</b><p>50,000+ new buyer leads a year across the club and €1M+ in ads, by contract. In your zone, at least 1,000 a year. That's about 3 new buyers every day, and nobody else in your city gets them.</p></div>
+        <div class="phone" aria-label="Example of incoming leads">
+          <div class="ph-top"><span id="phz">Your zone</span><span class="ph-live"><i></i>Incoming</span></div>
+          <div class="ph-feed" id="phfeed"></div>
+          <div class="ph-foot"><b id="phc">0</b> new buyers this week in <span id="phz2">your zone</span></div>
+          <div class="ph-note">Example · how leads arrive in your CRM</div>
+        </div>
+      </div>
+    </div>
+    <div class="pilcta rv"><a class="btn" href="#apply" id="pilcta">Is my zone still free? →</a><span>Free to apply · we hold your zone 48h</span></div>
+  </div>
+</section>
 
 <section id="founder" style="padding-bottom:0">
   <div class="wrap">
@@ -116,7 +144,7 @@
     <div class="pillars">
       <div class="pl nopic rv"><div class="big1 grad">∞</div><div class="n">01</div><h3>Unlimited access to the best leads</h3><p>Every qualified buyer our AI and our ads find for your zone goes to you. No cap. No fee per lead.</p></div>
       <div class="pl nopic rv"><div class="big1 grad">1</div><div class="n">02</div><h3>Only you in your zone</h3><p>One member per zone. Never two. Once your zone is taken, your competitors can't get in.</p></div>
-      <div class="pl rv"><img src="/theresidence/r-cabin.webp" alt="Render of a beach cabin in Karimunjawa" loading="lazy"><div class="n">03</div><h3>A beach cabin that pays you</h3><p>70 years, 365 nights. When you're away we rent it and pay you 70% of what it earns.</p></div>
+      <div class="pl rv"><img src="/theresidence/r-cabin.webp?v=13" alt="Render of a beach cabin in Karimunjawa" loading="lazy"><div class="n">03</div><h3>A beach cabin that pays you</h3><p>70 years, 365 nights. When you're away we rent it and pay you 70% of what it earns.</p></div>
     </div>
   </div>
 </section>
@@ -241,6 +269,7 @@
         <p class="disc">Estimate based on your inputs, for illustration only. Not a promise of income. Prices billed in USD; other currencies are approximate.</p>
       </div>
     </div>
+    <div class="rch rv" id="rch"><div class="rchh"><b>Five years, two paths.</b><span id="rchs">Your money after 5 years, with your numbers above.</span></div><svg id="rcsvg" viewBox="0 0 900 300" role="img" aria-label="Five-year comparison"></svg><div class="rchl"><span class="k1">Keep buying leads</span><span class="k2">The Residence (rent + sale, before commissions)</span></div></div>
   </div>
 </section>
 
@@ -257,7 +286,7 @@
         <div class="st"><div class="i">3</div><div><b>You get paid 70%</b><span>Every booking visible in your dashboard. The $95/month maintenance can come straight out of it.</span></div></div>
       </div>
     </div>
-    <div class="rimg rv"><img src="/theresidence/r-cabin-w.webp" alt="Render of a cabin terrace" loading="lazy"><span class="tag2">Render</span>
+    <div class="rimg rv"><img src="/theresidence/r-cabin-w.webp?v=13" alt="Render of a cabin terrace" loading="lazy"><span class="tag2">Render</span>
       <div class="rcpt"><div class="rh">Example monthly statement · March</div><div><span>18 nights rented × $90</span><b>$1,620</b></div><div><span>Your 70%</span><b>$1,134</b></div><div><span>Maintenance</span><b>− $95</b></div><div class="rt"><span>Paid to you</span><b>$1,039</b></div><small>Example only. Real income depends on occupancy and rates.</small></div>
       <div class="stat2"><div><span>Your share</span><b>70%</b></div><div><span>Our share</span><b>30%</b></div><div><span>Your nights</span><b>Unlimited</b></div></div></div>
   </div>
@@ -286,14 +315,14 @@
     <p class="sub rv">27 islands of white sand and turquoise water in the Java Sea, protected as a national marine park and recognised by UNESCO as a Biosphere Reserve. On our land, the foundations for all 320 cabins are already built. The new factory-built cabins go on top.</p>
     <div class="facts rv"><div><b>UNESCO</b><span>Biosphere Reserve since 2020</span></div><div><b>27</b><span>islands · national marine park</span></div><div><b>#1</b><span>Indonesia, Southeast Asia's largest economy</span></div><div><b>5.4%</b><span>GDP growth, first half of 2026</span></div></div>
     <div class="isl">
-      <figure class="g1 rv"><img src="/theresidence/r-aerial.webp" alt="Render of the 320 cabins by the beach" loading="lazy"><figcaption><i>Render</i>320 cabins, 4 terraces, beach club</figcaption></figure>
-      <figure class="g2 rv"><img src="/theresidence/r-cabin.webp" alt="Render of a cabin" loading="lazy"><figcaption><i>Render</i>Your cabin</figcaption></figure>
-      <figure class="g3 rv"><img src="/theresidence/k-island.webp" alt="Karimunjawa from the air" loading="lazy"><figcaption><i>Real</i>Karimunjawa from above</figcaption></figure>
-      <figure class="g4 rv"><img src="/theresidence/r-path.webp" alt="Render of the garden path between cabins" loading="lazy"><figcaption><i>Render</i>Garden paths</figcaption></figure>
-      <figure class="g5 rv"><img src="/theresidence/k-sunset.webp" alt="Sunset from our land" loading="lazy"><figcaption><i>Real</i>Sunset from our land</figcaption></figure>
-      <figure class="g3 rv"><img src="/theresidence/r-row.webp" alt="Render of the cabin row" loading="lazy"><figcaption><i>Render</i>Beachfront row</figcaption></figure>
-      <figure class="g4 rv"><img src="/theresidence/r-night.webp" alt="Render of the cabins at night" loading="lazy"><figcaption><i>Render</i>Cabin row at night</figcaption></figure>
-      <figure class="g5 rv"><img src="/theresidence/r-ocean.webp" alt="Render of the archipelago" loading="lazy"><figcaption><i>Render</i>The archipelago</figcaption></figure>
+      <figure class="g1 rv"><img src="/theresidence/r-aerial.webp?v=13" alt="Render of the 320 cabins by the beach" loading="lazy"><figcaption><i>Render</i>320 cabins, 4 terraces, beach club</figcaption></figure>
+      <figure class="g2 rv"><img src="/theresidence/r-cabin.webp?v=13" alt="Render of a cabin" loading="lazy"><figcaption><i>Render</i>Your cabin</figcaption></figure>
+      <figure class="g3 rv"><img src="/theresidence/k-island.webp?v=13" alt="Karimunjawa from the air" loading="lazy"><figcaption><i>Real</i>Karimunjawa from above</figcaption></figure>
+      <figure class="g4 rv"><img src="/theresidence/r-path.webp?v=13" alt="Render of the garden path between cabins" loading="lazy"><figcaption><i>Render</i>Garden paths</figcaption></figure>
+      <figure class="g5 rv"><img src="/theresidence/k-sunset.webp?v=13" alt="Sunset from our land" loading="lazy"><figcaption><i>Real</i>Sunset from our land</figcaption></figure>
+      <figure class="g3 rv"><img src="/theresidence/r-row.webp?v=13" alt="Render of the cabin row" loading="lazy"><figcaption><i>Render</i>Beachfront row</figcaption></figure>
+      <figure class="g4 rv"><img src="/theresidence/r-night.webp?v=13" alt="Render of the cabins at night" loading="lazy"><figcaption><i>Render</i>Cabin row at night</figcaption></figure>
+      <figure class="g5 rv"><img src="/theresidence/r-ocean.webp?v=13" alt="Render of the archipelago" loading="lazy"><figcaption><i>Render</i>The archipelago</figcaption></figure>
     </div>
     <div class="ctarow rv"><a class="btn" href="#apply">Claim your zone and your cabin →</a><span>One of 320. When they're gone, they're gone.</span></div>
   </div>
@@ -441,7 +470,7 @@
         <div class="cz" id="certz">Zone #1 of 320 · USA</div>
         <div class="cr"><div><b>1 agent</b>in this zone</div><div><b>70 years</b>beach cabin</div><div><b>$69,500</b>fixed resale</div></div>
         <div class="pv">Preview · issued when you sign</div></div>
-      <div class="door rv"><img src="/theresidence/r-cabin.webp" alt="Render of a cabin" loading="lazy"><div class="sign"><small>Cabin reserved for</small><b id="doorn">the Miami member</b></div><span class="tag2">Render · preview</span></div>
+      <div class="door rv"><img src="/theresidence/r-cabin.webp?v=13" alt="Render of a cabin" loading="lazy"><div class="sign"><small>Cabin reserved for</small><b id="doorn">the Miami member</b></div><span class="tag2">Render · preview</span></div>
     </div>
   </div>
 </section>
@@ -522,6 +551,6 @@
   <form id="exf"><input id="exc" placeholder="Your city or zone" required><input id="exe" type="email" placeholder="Work email" required><button class="btn" type="submit">Hold my zone →</button></form>
   <p id="exok" style="display:none;color:var(--teal);margin:12px 0 0">Done. Your zone is on hold. We'll email you shortly.</p></div></div>
 
-<script>window.ZONE="Seattle"</script><script src="/theresidence/app.js?v=1796364364"></script>
+<script>window.ZONE="Seattle"</script><script src="/theresidence/app.js?v=1796375859"></script>
 </body>
 </html>
