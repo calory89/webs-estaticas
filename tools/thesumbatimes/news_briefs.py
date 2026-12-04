@@ -4,13 +4,286 @@
 WA = "https://www.waingapu.com/"
 BRIEFS = [
 {'section': 'news',
+ 'slug': 'southwest-sumba-bride-capture-four-arrested-kodi-utara-police-ppa-2026',
+ 'slugs': {'es': 'sumba-suroccidental-rapto-matrimonial-cuatro-detenidos-kodi-utara-policia-2026',
+           'id': 'kawin-tangkap-kodi-utara-empat-pelaku-ditangkap-polres-sbd-2026'},
+ 'date': '2026-12-05',
+ 'time': '06:00',
+ 'dateline': 'TAMBOLAKA',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Sumba bride capture arrests',
+                     'kawin tangkap Sumba',
+                     'Southwest Sumba police',
+                     'Kodi Utara',
+                     'Sumba safety for travellers'],
+              'es': ['detenidos rapto matrimonial Sumba',
+                     'kawin tangkap Sumba',
+                     'policía de Sumba Suroccidental',
+                     'Kodi Utara',
+                     'seguridad en Sumba'],
+              'id': ['kawin tangkap Sumba',
+                     'empat pelaku kawin tangkap ditangkap',
+                     'Polres Sumba Barat Daya',
+                     'Kodi Utara',
+                     'keamanan wisatawan Sumba']},
+ 'image': {'ai': False,
+           'credit': 'Zahrasrtn',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0/',
+           'page': 'https://commons.wikimedia.org/wiki/File:Pantai_Mandorak,_Sumba_Barat_Daya.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: limestone cliffs and turquoise water at Mandorak Beach '
+                             'in the Kodi district of Southwest Sumba, 2017. It does not show the '
+                             'incident or anyone involved. Photo: Zahrasrtn, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: acantilados de piedra caliza y agua turquesa en la '
+                             'playa de Mandorak, distrito de Kodi, en Sumba Suroccidental, 2017. '
+                             'No muestra el suceso ni a ninguna persona implicada. Foto: '
+                             'Zahrasrtn, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: tebing karang dan air biru kehijauan di Pantai Mandorak, '
+                             'Kecamatan Kodi, Sumba Barat Daya, 2017. Foto ini tidak menunjukkan '
+                             'kejadian maupun pihak yang terlibat. Foto: Zahrasrtn, CC BY-SA '
+                             '4.0.'}},
+ 'en': {'title': 'Four arrested over bride capture attempt on Kodi Utara road',
+        'dek': 'Police say four men were arrested on 3 December after a 15-year-old student was '
+               'targeted on 2 December; a Sumba MP wants her protected.',
+        'answer': 'Police in Southwest Sumba arrested four men on Thursday 3 December 2026 over an '
+                  'attempt to seize a 15-year-old student on a road in Kodi Utara on 2 December, '
+                  'CNN Indonesia and detikBali report. The suspects are being questioned by the '
+                  'women and children protection unit; no charge has been named.',
+        'keys': ['The attempt took place on Wednesday 2 December 2026 at about 07:00 on the main '
+                 'road in Homba Karipit village, Kodi Utara.',
+                 "CNN Indonesia and detikBali give the student's age as 15; our earlier report "
+                 'said 16.',
+                 'Four men were arrested at their homes on Thursday 3 December and are questioned '
+                 'by the Polres SBD women and children protection unit.',
+                 'Neither outlet names a charge or law; the men are suspects and no court has '
+                 'ruled.',
+                 'A Sumba member of the national parliament asked police to arrange legal aid, '
+                 'psychological protection and trauma recovery for the girl.'],
+        'visitors': 'The reports involve local people and do not describe any risk to travellers. '
+                    'If you ever see someone being forced into a vehicle, keep your distance from '
+                    'armed people, call the police (110) or alert your host, and leave the filming '
+                    'for later.',
+        'faq': [['Were arrests made in the Kodi Utara bride capture case?',
+                 'Yes. CNN Indonesia and detikBali report that police arrested four men at their '
+                 'homes on Thursday 3 December 2026 and are questioning them. No charge has been '
+                 'named in those reports.'],
+                ['Is it safe to travel to Kodi and Southwest Sumba?',
+                 'The reports describe one case involving local people and do not assess safety '
+                 'for visitors. Our travel safety guide covers health, roads and what to do in an '
+                 'emergency.']],
+        'body': '<p>Police in Southwest Sumba have arrested four men over an attempt to seize a '
+                '15-year-old vocational school student on a road in Kodi Utara on Wednesday 2 '
+                'December 2026, according to CNN Indonesia and detikBali on Friday 4 December. '
+                'This follows <a '
+                'href="/en/news/southwest-sumba-bride-capture-case-kodi-utara-16-year-old-2026/">our '
+                'earlier report</a>, which could not confirm the arrests. It also corrects the '
+                "girl's age: two outlets give 15, not 16.</p><h2>What the reports say "
+                'happened</h2><p>Both outlets place the incident at about 07:00 on the main road '
+                'in front of SMA Santa Maria in Homba Karipit village, Kodi Utara district. A '
+                'video of about 2.5 minutes, which spread on social media, shows several men '
+                'trying to force the girl onto a motorbike. CNN Indonesia says she resisted and '
+                'screamed and the bike nearly tipped over, and that some of the men reportedly had '
+                'machetes tucked into their waistbands. A man then took her away from the scene. '
+                'The outlets call it <i>kawin tangkap</i>, "marriage by capture". Neither names '
+                'the girl, and we do not either. CNN Indonesia gives the time as WITA and '
+                'detikBali as WIB, so read "about 07:00" as approximate.</p><h2>Arrests and the '
+                'police process</h2><p>Both outlets say the four men fled after the incident and '
+                'were arrested at their homes on Thursday 3 December 2026: one at about 00:30 in '
+                'Gollu Wawi hamlet, Homba Karipit village; another at about 10:42 in the same '
+                'hamlet; and two at about 13:00 in Nangga Mutu village, Kodi Utara. They were '
+                'taken to the Southwest Sumba police (Polres SBD) and are being questioned by its '
+                'women and children protection unit (PPA). Iptu Yakobus Kokleo Sanam, head of the '
+                'criminal investigation unit, said on 4 December that the suspects were being '
+                'questioned to establish their involvement; detikBali adds that police carried out '
+                'a series of investigations before the arrests. Neither outlet names a charge or a '
+                'law. The men are suspects, and no court has ruled.</p><p>Umbu Rudi Kabunang, a '
+                'member of the national parliament (DPR RI, Commission III) from Sumba, said on 4 '
+                'December, as reported by VIVA NTT, that he will follow the case through the legal '
+                'process. He urged police to work with the district women and child protection '
+                'unit (UPTD PPA) so the girl receives legal aid, psychological protection and '
+                'trauma recovery, and called for heavy sentences if the suspects are proven '
+                'guilty. The reports do not say where the girl is now or whether any relative is '
+                'among the suspects.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p>Visitors: the reports involve local people and do not describe '
+                'any risk to travellers. If you ever see someone being forced into a vehicle, keep '
+                'your distance from armed people and call the police (110) or alert your host; '
+                'filming comes after safety. Our <a '
+                'href="/en/getting-here/sumba-travel-safety-health/">travel safety guide</a> has '
+                'the basics. Residents: the case tests how quickly police, the child protection '
+                'unit and prosecutors act, and which charges follow, so watch for the police '
+                'announcement. Investors and operators in Kodi: staff and guests expect clear, '
+                'safe rules and a known police contact, and hosts who take guests to villages '
+                'should agree ground rules with local leaders.</p>'},
+ 'es': {'title': 'Cuatro detenidos por el intento de rapto matrimonial en Kodi Utara',
+        'dek': 'La policía detuvo el 3 de diciembre a cuatro hombres por el intento de llevarse a '
+               'una estudiante de 15 años; un diputado pide protegerla.',
+        'answer': 'La policía de Sumba Suroccidental detuvo el jueves 3 de diciembre de 2026 a '
+                  'cuatro hombres por el intento de llevarse a una estudiante de 15 años en una '
+                  'carretera de Kodi Utara el día 2, según CNN Indonesia y detikBali. Los '
+                  'sospechosos son interrogados por la unidad de protección de mujeres y menores; '
+                  'no se ha citado ningún delito.',
+        'keys': ['El intento ocurrió el miércoles 2 de diciembre de 2026, hacia las 07:00, en la '
+                 'carretera principal de la aldea de Homba Karipit, Kodi Utara.',
+                 'CNN Indonesia y detikBali dan 15 años a la estudiante; nuestra crónica anterior '
+                 'decía 16.',
+                 'Cuatro hombres fueron detenidos en sus casas el jueves 3 de diciembre y los '
+                 'interroga la unidad de protección de mujeres y menores de la policía de Sumba '
+                 'Suroccidental.',
+                 'Ninguno de los dos medios cita un delito ni una ley; los hombres son sospechosos '
+                 'y ningún tribunal ha dictado sentencia.',
+                 'Un diputado nacional de Sumba pidió a la policía asistencia jurídica, protección '
+                 'psicológica y recuperación del trauma para la joven.'],
+        'visitors': 'Las crónicas hablan de personas locales y no describen ningún riesgo para los '
+                    'viajeros. Si alguna vez ves que alguien es metido a la fuerza en un vehículo, '
+                    'mantén la distancia con personas armadas, llama a la policía (110) o avisa a '
+                    'tu anfitrión, y deja la grabación para después.',
+        'faq': [['¿Hubo detenciones en el caso de rapto matrimonial de Kodi Utara?',
+                 'Sí. CNN Indonesia y detikBali informan de que la policía detuvo a cuatro hombres '
+                 'en sus casas el jueves 3 de diciembre de 2026 y los interroga. Esas crónicas no '
+                 'citan ningún delito.'],
+                ['¿Es seguro viajar a Kodi y Sumba Suroccidental?',
+                 'Las crónicas describen un caso entre personas locales y no evalúan la seguridad '
+                 'de los visitantes. Nuestra guía de seguridad cubre salud, carreteras y qué hacer '
+                 'en una emergencia.']],
+        'body': '<p>La policía de Sumba Suroccidental ha detenido a cuatro hombres por el intento '
+                'de llevarse a una estudiante de formación profesional de 15 años en una carretera '
+                'de Kodi Utara el miércoles 2 de diciembre de 2026, según CNN Indonesia y '
+                'detikBali el viernes 4 de diciembre. Es la continuación de <a '
+                'href="/es/news/sumba-suroccidental-caso-matrimonio-por-rapto-kodi-utara-joven-16-anos-2026/">nuestra '
+                'crónica anterior</a>, que no pudo confirmar las detenciones. También corrige la '
+                'edad de la joven: dos medios dan 15 años, no 16.</p><h2>Qué cuentan las '
+                'crónicas</h2><p>Ambos medios sitúan el suceso hacia las 07:00 en la carretera '
+                'principal, frente al instituto SMA Santa Maria, en la aldea de Homba Karipit, '
+                'distrito de Kodi Utara. Un vídeo de unos 2,5 minutos, difundido en redes '
+                'sociales, muestra a varios hombres intentando subir a la joven a una moto. CNN '
+                'Indonesia dice que ella se resistió y gritó, que la moto casi volcó y que algunos '
+                'hombres llevaban, según se informa, machetes en la cintura. Después un hombre la '
+                'sacó del lugar. Los medios lo llaman <i>kawin tangkap</i>, "matrimonio por '
+                'rapto". Ninguno da el nombre de la joven y nosotros tampoco. CNN Indonesia da la '
+                'hora en WITA y detikBali en WIB, así que "hacia las 07:00" es '
+                'aproximado.</p><h2>Detenciones y proceso policial</h2><p>Los dos medios cuentan '
+                'que los cuatro hombres huyeron tras el suceso y fueron detenidos en sus casas el '
+                'jueves 3 de diciembre de 2026: uno hacia las 00:30 en el caserío de Gollu Wawi, '
+                'aldea de Homba Karipit; otro hacia las 10:42 en el mismo caserío; y dos hacia las '
+                '13:00 en la aldea de Nangga Mutu, en Kodi Utara. Fueron llevados a la policía de '
+                'Sumba Suroccidental (Polres SBD) y los interroga su unidad de protección de '
+                'mujeres y menores (PPA). Iptu Yakobus Kokleo Sanam, jefe de la unidad de '
+                'investigación criminal, dijo el 4 de diciembre que se interroga a los sospechosos '
+                'para establecer su participación; detikBali añade que la policía hizo una serie '
+                'de pesquisas antes de las detenciones. Ninguno de los dos medios menciona un '
+                'delito concreto ni una ley. Los hombres son sospechosos y ningún tribunal ha '
+                'dictado sentencia.</p><p>Umbu Rudi Kabunang, diputado nacional (DPR RI, Comisión '
+                'III) originario de Sumba, dijo el 4 de diciembre, según VIVA NTT, que seguirá el '
+                'caso durante todo el proceso judicial. Pidió a la policía que colabore con la '
+                'unidad distrital de protección de mujeres y menores (UPTD PPA) para que la joven '
+                'reciba asistencia jurídica, protección psicológica y recuperación del trauma, y '
+                'reclamó penas severas si se prueba la culpabilidad. Las crónicas no dicen dónde '
+                'está ahora la joven ni si algún familiar figura entre los sospechosos.</p><h2>Qué '
+                'significa para visitantes, residentes e inversores</h2><p>Visitantes: las '
+                'crónicas hablan de personas locales y no describen ningún riesgo para los '
+                'viajeros. Si alguna vez ves que alguien es metido a la fuerza en un vehículo, '
+                'mantén la distancia con personas armadas y llama a la policía (110) o avisa a tu '
+                'anfitrión; grabar viene después de la seguridad. Nuestra <a '
+                'href="/es/getting-here/es-seguro-viajar-a-sumba-salud-malaria/">guía de '
+                'seguridad</a> recoge lo básico. Residentes: el caso mide la rapidez de la '
+                'policía, de la unidad de protección y de la fiscalía, y qué cargos llegan; '
+                'conviene esperar el comunicado policial. Inversores y operadores en Kodi: el '
+                'personal y los huéspedes esperan reglas claras y seguras y un contacto policial '
+                'conocido, y quien lleve huéspedes a aldeas debería acordar normas con los líderes '
+                'locales.</p>'},
+ 'id': {'title': 'Empat Pria Ditangkap atas Kawin Tangkap di Jalan Kodi Utara',
+        'dek': 'Polres SBD menangkap empat pria pada 3 Desember; korban siswi SMK 15 tahun, dan '
+               'anggota DPR RI meminta ia dilindungi.',
+        'answer': 'Polres Sumba Barat Daya menangkap empat pria pada Kamis 3 Desember 2026 terkait '
+                  'upaya membawa paksa seorang siswi 15 tahun di jalan Kodi Utara pada 2 Desember, '
+                  'lapor CNN Indonesia dan detikBali. Para terduga diperiksa Unit PPA; belum ada '
+                  'pasal yang disebut.',
+        'keys': ['Kejadian berlangsung Rabu 2 Desember 2026 sekitar pukul 07.00 di jalan raya Desa '
+                 'Homba Karipit, Kodi Utara.',
+                 'CNN Indonesia dan detikBali menyebut usia siswi 15 tahun; laporan kami '
+                 'sebelumnya menulis 16.',
+                 'Empat pria ditangkap di rumah masing-masing pada Kamis 3 Desember dan diperiksa '
+                 'Unit PPA Polres SBD.',
+                 'Kedua media tidak menyebut pasal atau undang-undang; para pria berstatus terduga '
+                 'dan belum ada putusan pengadilan.',
+                 'Seorang anggota DPR RI asal Sumba meminta polisi memastikan bantuan hukum, '
+                 'perlindungan psikologis, dan pemulihan trauma bagi korban.'],
+        'visitors': 'Laporan ini menyangkut warga setempat dan tidak menggambarkan risiko bagi '
+                    'wisatawan. Jika Anda melihat seseorang dipaksa naik ke kendaraan, jaga jarak '
+                    'dari orang bersenjata, hubungi polisi (110) atau beri tahu tuan rumah Anda, '
+                    'dan tunda merekam.',
+        'faq': [['Apakah ada penangkapan dalam kasus kawin tangkap di Kodi Utara?',
+                 'Ada. CNN Indonesia dan detikBali melaporkan polisi menangkap empat pria di rumah '
+                 'masing-masing pada Kamis 3 Desember 2026 dan memeriksa mereka. Laporan itu belum '
+                 'menyebut pasal yang dikenakan.'],
+                ['Apakah aman bepergian ke Kodi dan Sumba Barat Daya?',
+                 'Laporan menggambarkan satu kasus yang melibatkan warga setempat dan tidak '
+                 'menilai keamanan pengunjung. Panduan keamanan kami membahas kesehatan, jalan, '
+                 'dan apa yang dilakukan saat darurat.']],
+        'body': '<p>Polres Sumba Barat Daya menangkap empat pria terkait upaya membawa paksa '
+                'seorang siswi SMK berusia 15 tahun di jalan raya Kodi Utara pada Rabu 2 Desember '
+                '2026, menurut CNN Indonesia dan detikBali pada Jumat 4 Desember. Ini lanjutan '
+                'dari <a '
+                'href="/id/news/kasus-kawin-tangkap-kodi-utara-sumba-barat-daya-siswi-16-tahun-2026/">laporan '
+                'kami sebelumnya</a> yang belum dapat memastikan penangkapan. Laporan ini juga '
+                'mengoreksi usia korban: dua media menyebut 15 tahun, bukan 16.</p><h2>Apa yang '
+                'dilaporkan</h2><p>Kedua media menempatkan kejadian sekitar pukul 07.00 di jalan '
+                'raya depan SMA Santa Maria, Desa Homba Karipit, Kecamatan Kodi Utara. Video '
+                'berdurasi sekitar 2,5 menit yang beredar di media sosial memperlihatkan beberapa '
+                'pria berusaha menaikkan siswi itu ke sepeda motor. CNN Indonesia menulis ia '
+                'melawan dan berteriak, motor nyaris terguling, dan sebagian pria disebut '
+                'menyelipkan parang di pinggang. Seorang pria kemudian membawanya menjauh dari '
+                'lokasi. Media menyebutnya <i>kawin tangkap</i>. Keduanya tidak menyebut nama '
+                'korban, dan kami pun tidak. CNN Indonesia menulis jam dalam WITA dan detikBali '
+                'dalam WIB, jadi "sekitar pukul 07.00" bersifat perkiraan.</p><h2>Penangkapan dan '
+                'proses polisi</h2><p>Kedua media menyebut keempat pria sempat kabur setelah '
+                'kejadian dan ditangkap di rumah masing-masing pada Kamis 3 Desember 2026: satu '
+                'orang sekitar pukul 00.30 di Dusun Gollu Wawi, Desa Homba Karipit; satu lagi '
+                'sekitar pukul 10.42 di dusun yang sama; dan dua orang sekitar pukul 13.00 di Desa '
+                'Nangga Mutu, Kodi Utara. Mereka dibawa ke Polres Sumba Barat Daya dan diperiksa '
+                'Unit Pelayanan Perempuan dan Anak (PPA) Satreskrim. Kasatreskrim Iptu Yakobus '
+                'Kokleo Sanam menyatakan pada 4 Desember bahwa para terduga diperiksa intensif '
+                'untuk mengetahui keterlibatan mereka; detikBali menambahkan polisi melakukan '
+                'serangkaian penyelidikan sebelum penangkapan. Kedua media tidak menyebut pasal '
+                'atau undang-undang yang dikenakan. Para pria itu masih berstatus terduga pelaku '
+                'dan belum ada putusan pengadilan.</p><p>Umbu Rudi Kabunang, anggota DPR RI Komisi '
+                'III asal Sumba, menyatakan pada 4 Desember, seperti dilaporkan VIVA NTT, bahwa ia '
+                'akan mengawal kasus ini sampai tuntas. Ia meminta polisi berkoordinasi dengan '
+                'UPTD PPA kabupaten agar korban mendapat bantuan hukum, perlindungan psikologis, '
+                'dan pemulihan trauma, serta mengharapkan hukuman berat bila pelaku terbukti '
+                'bersalah. Laporan-laporan itu tidak menyebut di mana korban berada sekarang atau '
+                'apakah ada kerabat di antara para terduga.</p><h2>Apa artinya bagi pengunjung, '
+                'warga, dan investor</h2><p>Pengunjung: laporan ini menyangkut warga setempat dan '
+                'tidak menggambarkan risiko bagi wisatawan. Jika Anda melihat seseorang dipaksa '
+                'naik ke kendaraan, jaga jarak dari orang bersenjata dan hubungi polisi (110) atau '
+                'beri tahu tuan rumah Anda; merekam datang setelah keselamatan. <a '
+                'href="/id/getting-here/keamanan-dan-kesehatan-wisata-sumba/">Panduan keamanan</a> '
+                'kami memuat dasar-dasarnya. Warga: kasus ini menguji seberapa cepat polisi, unit '
+                'perlindungan, dan jaksa bertindak, serta pasal apa yang dikenakan; pantau '
+                'pengumuman polisi. Investor dan pengelola usaha di Kodi: staf dan tamu '
+                'mengharapkan aturan yang jelas dan aman serta kontak polisi yang diketahui, dan '
+                'penyelenggara yang membawa tamu ke desa sebaiknya menyepakati aturan dengan tokoh '
+                'setempat.</p>'},
+ 'sources': [['CNN Indonesia: Viral Kawin Tangkap Siswi SMK di Sumba Barat Daya, 4 Pria Diringkus '
+              '(4 Dec 2026, 15:27 WIB)',
+              'https://www.cnnindonesia.com/nasional/20261204132912-12-1434969/viral-kawin-tangkap-siswi-smk-di-sumba-barat-daya-4-pria-diringkus'],
+             ['detikBali: Polisi Bekuk 4 Pria Terlibat Kawin Tangkap Siswi SMK di Sumba Barat Daya '
+              '(4 Dec 2026, 12:47 WIB)',
+              'https://www.detik.com/bali/nusra/d-8782869/polisi-bekuk-4-pria-terlibat-kawin-tangkap-siswi-smk-di-sumba-barat-daya'],
+             ['VIVA NTT: Umbu Rudi Kawal Kasus Kawin Tangkap Siswi SMK di SBD (4 Dec 2026, 18:25 '
+              'WIB)',
+              'https://ntt.viva.co.id/news/4296-umbu-rudi-kawal-kasus-kawin-tangkap-siswi-smk-di-sumba-barat-daya-pelaku-harus-dihukum-berat']]},
+
+{'section': 'news',
  'slug': 'southwest-sumba-bride-capture-case-kodi-utara-16-year-old-2026',
  'slugs': {'es': 'sumba-suroccidental-caso-matrimonio-por-rapto-kodi-utara-joven-16-anos-2026', 'id': 'kasus-kawin-tangkap-kodi-utara-sumba-barat-daya-siswi-16-tahun-2026'},
  'date': '2026-12-04',
  'time': '07:00',
  'dateline': 'KODI UTARA',
  'kind': 'brief',
- 'top': True,
  'keywords': {'en': ['Sumba bride capture', 'kawin tangkap Sumba', 'Southwest Sumba news', 'Kodi Utara', 'Sumba safety for travellers', 'Sumba police'],
               'es': ['matrimonio por rapto Sumba', 'kawin tangkap Sumba', 'noticias Sumba Suroccidental', 'Kodi Utara', 'seguridad en Sumba', 'policía de Sumba'],
               'id': ['kawin tangkap Sumba', 'kawin tangkap Sumba Barat Daya', 'Kodi Utara', 'Polres Sumba Barat Daya', 'berita Sumba', 'kawin paksa']},
