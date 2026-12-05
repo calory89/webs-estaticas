@@ -3,6 +3,213 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'living',
+ 'slug': 'kpai-bride-capture-violence-not-tradition-child-protection-law-kodi-utara-2026',
+ 'slugs': {'es': 'kpai-rapto-matrimonial-sumba-violencia-no-tradicion-ley-proteccion-infancia-2026',
+           'id': 'kpai-kawin-tangkap-sumba-barat-daya-bukan-tradisi-kekerasan-anak-uu-tpks-2026'},
+ 'date': '2026-12-06',
+ 'time': '07:30',
+ 'dateline': 'JAKARTA',
+ 'kind': 'brief',
+ 'top': True,
+ 'img_key': 'southwest-sumba-regency',
+ 'keywords': {'en': ['Sumba bride capture law',
+                     'kawin tangkap Sumba',
+                     'KPAI Sumba',
+                     'forced marriage law Indonesia',
+                     'Kodi Utara',
+                     'Sumba child protection'],
+              'es': ['rapto matrimonial Sumba ley',
+                     'kawin tangkap Sumba',
+                     'KPAI Sumba',
+                     'matrimonio forzado Indonesia ley',
+                     'Kodi Utara',
+                     'protección de menores Sumba'],
+              'id': ['kawin tangkap Sumba',
+                     'KPAI Sumba Barat Daya',
+                     'UU TPKS pemaksaan perkawinan',
+                     'padeta Sumba',
+                     'Kodi Utara',
+                     'perlindungan anak Sumba']},
+ 'image': {'ai': False,
+           'credit': 'Allwyn Wawyn',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Wisata_Kampung_Adat_Ratenggaro.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: the river mouth below Ratenggaro, with the tall roofs of the village on the far bank, Southwest '
+                             'Sumba. It does not show the case or anyone involved. Photo: Allwyn Wawyn, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: la desembocadura del río junto a Ratenggaro, con los altos tejados de la aldea al fondo, en '
+                             'Sumba Suroccidental. No muestra el caso ni a ninguna persona implicada. Foto: Allwyn Wawyn, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: muara sungai di bawah Ratenggaro, dengan atap menara kampung di seberang, Sumba Barat Daya. Foto '
+                             'ini tidak menunjukkan kasus maupun pihak yang terlibat. Foto: Allwyn Wawyn, CC BY-SA 4.0.'}},
+ 'en': {'title': 'Child protection body: Sumba bride capture is violence, not custom',
+        'dek': "Indonesia's child protection commission KPAI says the Kodi Utara case is a crime against a 15-year-old and asks police to "
+               'use the 2022 sexual violence law.',
+        'answer': "Indonesia's Child Protection Commission (KPAI) said on Saturday 5 December 2026 that the alleged bride capture of a "
+                  '15-year-old girl in Kodi Utara, Southwest Sumba, is serious violence against a child and cannot be justified by custom, '
+                  'Tempus Dei reported. KPAI asked police to apply Article 10 of the 2022 Sexual Violence Crimes Law (UU TPKS) on forced '
+                  'marriage.',
+        'keys': ['KPAI commissioner Dian Sasmita said forcing a girl to be taken as a wife is "not just a matter of custom" but a '
+                 "violation of a child's rights and dignity.",
+                 'KPAI asked police to consider Article 10 of Law 12 of 2022 (UU TPKS), which covers forced marriage, including child '
+                 'marriage done in the name of cultural practice.',
+                 'KPAI says forced marriage is an ordinary offence, not one that needs a complaint, so police can act without waiting for '
+                 'the victim to report.',
+                 'It also asked for psychological support, a health check, protection from intimidation and continued schooling for the '
+                 'girl, and for media to keep her identity private.',
+                 'Four men were arrested on Thursday 3 December 2026; no charge has been named in the reports we have read.'],
+        'visitors': 'The case involves local people and does not describe a risk to travellers. It does show where the line sits: customs '
+                    'are respected on Sumba, but Indonesian law does not accept force against a child as custom. If you see someone being '
+                    'forced into a vehicle, keep your distance and call the police on 110.',
+        'faq': [['Is bride capture (kawin tangkap) legal in Indonesia?',
+                 'KPAI says it cannot be justified by custom and asks police to apply Article 10 of the 2022 Sexual Violence Crimes Law on '
+                 'forced marriage. The Jakarta Post reports that forced marriage carries a maximum of nine years in prison.'],
+                ['Does this affect visitors to Sumba?',
+                 'The reports describe a case between local people and do not assess risk to visitors. Our travel safety guide covers '
+                 'health, roads and emergencies.']],
+        'body': "<p>Indonesia's Child Protection Commission (KPAI) has condemned the alleged bride capture of a 15-year-old girl in Kodi "
+                'Utara, Southwest Sumba, calling it serious violence against a child that cannot be defended as custom. The statement, '
+                'dated Saturday 5 December 2026, was reported by Tempus Dei. It follows <a '
+                'href="/en/news/southwest-sumba-bride-capture-four-arrested-kodi-utara-police-ppa-2026/">our report on the four '
+                'arrests</a> made on Thursday 3 December. Times are WITA (UTC+8).</p><h2>What KPAI said about bride capture in '
+                'Sumba</h2><p>The practice, known locally as <i>padeta</i> and in Indonesian as <i>kawin tangkap</i> ("marriage by '
+                'capture"), was described by KPAI commissioner Dian Sasmita as a violation of a child\'s rights and dignity. "A child is '
+                'not an object whose future and marriage can be decided by the wishes of others," she said, according to Tempus Dei. KPAI '
+                'said the case falls under the Child Protection Law, in particular Articles 13 and 15, which protect children from '
+                "violence, abuse and sexual crimes, and that forced marriage can take away a child's right to education and "
+                'health.</p><h2>The law KPAI wants police to use</h2><p>KPAI asked investigators to look at Article 10 of Law 12 of 2022 '
+                'on Sexual Violence Crimes (UU TPKS), which covers forced marriage, including child marriage and forced marriage carried '
+                'out in the name of cultural practice. It stressed that the offence is an ordinary one (<i>delik biasa</i>), so police can '
+                'and should act without waiting for a complaint from the victim. The Jakarta Post separately reports that the 2022 law '
+                'carries a maximum of nine years in prison for forced marriage, and that the practice persists partly because of deeply '
+                'rooted customs and the reluctance of victims and families to go to the police.</p><p>KPAI also called for the girl to '
+                'receive psychological support, a health check, protection from intimidation and pressure, and a guarantee that her '
+                'schooling continues. It asked the media and everyone else to keep her identity private, and we do not name her. Police '
+                'have named no charge so far in the reports we have read, and the four men are suspects; no court has ruled.</p><h2>What '
+                'it means for visitors, residents and investors</h2><p>Visitors: the reports involve local people and do not describe a '
+                'risk to travellers, but they draw a clear line. Respect for custom is expected on the island, as our <a '
+                'href="/en/culture/sumba-etiquette-mistakes/">etiquette guide</a> explains, yet national law does not accept force against '
+                'a child as custom. Read our <a href="/en/getting-here/sumba-travel-safety-health/">travel safety guide</a> and the page '
+                'on <a href="/en/places/kodi/">Kodi</a> before you go. Residents: the national child protection body is now watching how '
+                'police in <a href="/en/places/southwest-sumba-regency/">Southwest Sumba</a> and prosecutors handle the file. Investors '
+                'and hosts: guests and staff expect clear rules, so agree ground rules with village leaders and know the local police '
+                'contact.</p>'},
+ 'es': {'title': 'La comisión de infancia: el rapto matrimonial en Sumba es violencia',
+        'dek': 'La comisión indonesia de protección de la infancia (KPAI) dice que el caso de Kodi Utara es un delito contra una menor de '
+               '15 años y pide aplicar la ley de 2022.',
+        'answer': 'La Comisión de Protección de la Infancia de Indonesia (KPAI) afirmó el sábado 5 de diciembre de 2026 que el presunto '
+                  'rapto matrimonial de una joven de 15 años en Kodi Utara, en Sumba Suroccidental, es violencia grave contra una menor y '
+                  'no puede justificarse por la costumbre, según Tempus Dei. La KPAI pidió a la policía aplicar el artículo 10 de la ley '
+                  'de 2022 sobre delitos de violencia sexual (UU TPKS), que cubre el matrimonio forzado.',
+        'keys': ['La comisionada de la KPAI Dian Sasmita dijo que obligar a una niña a convertirse en esposa "no es solo una cuestión de '
+                 'costumbre", sino una violación de los derechos y la dignidad de la menor.',
+                 'La KPAI pidió a la policía valorar el artículo 10 de la Ley 12 de 2022 (UU TPKS), que abarca el matrimonio forzado, '
+                 'incluido el matrimonio infantil practicado en nombre de la cultura.',
+                 'Según la KPAI, el matrimonio forzado es un delito de oficio, no sujeto a denuncia, de modo que la policía puede actuar '
+                 'sin esperar a que la víctima denuncie.',
+                 'También reclamó apoyo psicológico, un examen médico, protección frente a la intimidación y continuidad escolar para la '
+                 'joven, y que los medios guarden su identidad.',
+                 'Cuatro hombres fueron detenidos el jueves 3 de diciembre de 2026; las crónicas que hemos leído no citan ningún cargo.'],
+        'visitors': 'El caso afecta a personas de la isla y no describe ningún riesgo para los viajeros. Sí marca un límite: en Sumba se '
+                    'respetan las costumbres, pero la ley indonesia no admite como costumbre la fuerza contra una menor. Si ves que '
+                    'alguien es metido a la fuerza en un vehículo, mantén la distancia y llama a la policía al 110.',
+        'faq': [['¿Es legal el rapto matrimonial (kawin tangkap) en Indonesia?',
+                 'La KPAI sostiene que no puede justificarse por la costumbre y pide aplicar el artículo 10 de la ley de 2022 sobre '
+                 'delitos de violencia sexual, que cubre el matrimonio forzado. The Jakarta Post informa de que la pena máxima es de nueve '
+                 'años de prisión.'],
+                ['¿Afecta esto a quienes visitan Sumba?',
+                 'Las crónicas describen un caso entre personas de la isla y no evalúan el riesgo para los visitantes. Nuestra guía de '
+                 'seguridad cubre salud, carreteras y emergencias.']],
+        'body': '<p>La Comisión de Protección de la Infancia de Indonesia (KPAI) ha condenado el presunto rapto matrimonial de una joven '
+                'de 15 años en Kodi Utara, en Sumba Suroccidental, y lo considera violencia grave contra una menor que no se puede '
+                'defender como costumbre. El pronunciamiento, del sábado 5 de diciembre de 2026, lo recoge Tempus Dei. Llega después de <a '
+                'href="/es/news/southwest-sumba-bride-capture-four-arrested-kodi-utara-police-ppa-2026/">nuestra crónica sobre las cuatro '
+                'detenciones</a> del jueves 3 de diciembre. Las horas son WITA (UTC+8).</p><h2>Qué dijo la KPAI sobre el rapto matrimonial '
+                'en Sumba</h2><p>La comisionada Dian Sasmita describió la práctica, conocida en la zona como <i>padeta</i> y en indonesio '
+                'como <i>kawin tangkap</i> («matrimonio por captura»), como una violación de los derechos y la dignidad de la menor. «Una '
+                'niña no es un objeto cuyo futuro y matrimonio puedan decidir los deseos de otros», afirmó, según Tempus Dei. La KPAI '
+                'encuadra el caso en la Ley de Protección de la Infancia, en particular sus artículos 13 y 15, que protegen a los menores '
+                'de la violencia, el maltrato y los delitos sexuales, y advierte de que un matrimonio forzado puede privar a la menor de '
+                'educación y salud.</p><h2>La ley que la KPAI quiere que aplique la policía</h2><p>La KPAI pidió a los investigadores que '
+                'examinen el artículo 10 de la Ley 12 de 2022 sobre delitos de violencia sexual (UU TPKS), que abarca el matrimonio '
+                'forzado, incluido el matrimonio infantil y el forzado en nombre de prácticas culturales. Subrayó que es un delito de '
+                'oficio (<i>delik biasa</i>), de modo que la policía puede y debe actuar sin esperar la denuncia de la víctima. The '
+                'Jakarta Post añade que la ley de 2022 prevé hasta nueve años de cárcel por matrimonio forzado y que la práctica sobrevive '
+                'en parte por costumbres muy arraigadas y por la reticencia de víctimas y familias a acudir a la policía.</p><p>La KPAI '
+                'reclamó además apoyo psicológico para la joven, un examen médico, protección frente a la intimidación y la presión, y '
+                'garantías de que siga estudiando. Pidió a los medios y a todos que mantengan su identidad en reserva, y nosotros no la '
+                'citamos. Hasta ahora las crónicas que hemos leído no citan ningún cargo, y los cuatro hombres son sospechosos; ningún '
+                'tribunal se ha pronunciado.</p><h2>Qué significa para visitantes, residentes e inversores</h2><p>Visitantes: las crónicas '
+                'se refieren a personas de la isla y no describen ningún riesgo para los viajeros, pero trazan una línea clara. Se espera '
+                'respeto por la costumbre, como explica nuestra <a href="/es/culture/sumba-etiquette-mistakes/">guía de cortesía</a>, pero '
+                'la ley nacional no acepta como costumbre la fuerza contra una menor. Lee nuestra <a '
+                'href="/es/getting-here/sumba-travel-safety-health/">guía de seguridad</a> y la página de <a '
+                'href="/es/places/kodi/">Kodi</a> antes de viajar. Residentes: el organismo nacional de protección de la infancia vigila '
+                'ahora cómo tratan el caso la policía de <a href="/es/places/southwest-sumba-regency/">Sumba Suroccidental</a> y la '
+                'fiscalía. Inversores y anfitriones: huéspedes y personal esperan reglas claras, así que conviene pactar normas con los '
+                'líderes de la aldea y conocer el contacto policial local.</p>'},
+ 'id': {'title': 'KPAI: Kawin Tangkap di Sumba Barat Daya Kekerasan, Bukan Tradisi',
+        'dek': 'KPAI menilai kasus di Kodi Utara sebagai kekerasan terhadap anak 15 tahun dan meminta polisi menerapkan pasal pemaksaan '
+               'perkawinan dalam UU TPKS.',
+        'answer': 'Komisi Perlindungan Anak Indonesia (KPAI) menyatakan pada Sabtu 5 Desember 2026 bahwa dugaan kawin tangkap terhadap '
+                  'anak perempuan 15 tahun di Kodi Utara, Sumba Barat Daya, adalah kekerasan serius terhadap anak dan tidak dapat '
+                  'dibenarkan atas nama adat, lapor Tempus Dei. KPAI meminta polisi menerapkan Pasal 10 UU Nomor 12 Tahun 2022 tentang '
+                  'Tindak Pidana Kekerasan Seksual (UU TPKS) tentang pemaksaan perkawinan.',
+        'keys': ['Komisioner KPAI Dian Sasmita menyebut pemaksaan terhadap anak perempuan untuk dijadikan istri bukan sekadar persoalan '
+                 'adat, melainkan pelanggaran hak dan martabat anak.',
+                 'KPAI meminta aparat mendalami Pasal 10 UU TPKS yang mencakup pemaksaan perkawinan, termasuk perkawinan anak yang '
+                 'mengatasnamakan praktik budaya.',
+                 'Menurut KPAI, pemaksaan perkawinan adalah delik biasa, bukan delik aduan, sehingga polisi dapat menindaklanjuti tanpa '
+                 'menunggu laporan korban.',
+                 'KPAI juga meminta pendampingan psikologis, pemeriksaan kesehatan, perlindungan dari intimidasi, dan jaminan pendidikan '
+                 'bagi korban, serta agar media merahasiakan identitasnya.',
+                 'Empat pria ditangkap pada Kamis 3 Desember 2026; laporan yang kami baca belum menyebut pasal yang dikenakan.'],
+        'visitors': 'Kasus ini menyangkut warga setempat dan tidak menggambarkan risiko bagi wisatawan. Namun garisnya jelas: adat '
+                    'dihormati di Sumba, tetapi hukum Indonesia tidak menerima kekerasan terhadap anak sebagai adat. Jika Anda melihat '
+                    'seseorang dipaksa masuk ke kendaraan, jaga jarak dan hubungi polisi di nomor 110.',
+        'faq': [['Apakah kawin tangkap diperbolehkan di Indonesia?',
+                 'KPAI menegaskan praktik itu tidak dapat dibenarkan atas nama adat dan meminta polisi menerapkan Pasal 10 UU TPKS tentang '
+                 'pemaksaan perkawinan. The Jakarta Post melaporkan ancaman hukuman maksimal sembilan tahun penjara.'],
+                ['Apakah ini memengaruhi wisatawan di Sumba?',
+                 'Laporan menggambarkan kasus antarwarga dan tidak menilai risiko bagi pengunjung. Panduan keselamatan kami membahas '
+                 'kesehatan, jalan, dan keadaan darurat.']],
+        'body': '<p>Komisi Perlindungan Anak Indonesia (KPAI) mengecam dugaan kawin tangkap terhadap seorang anak perempuan berusia 15 '
+                'tahun di Kodi Utara, Kabupaten Sumba Barat Daya, dan menyebutnya kekerasan serius terhadap anak yang tidak dapat '
+                'dibenarkan sebagai adat. Pernyataan bertanggal Sabtu 5 Desember 2026 itu dimuat Tempus Dei. Pernyataan ini menyusul <a '
+                'href="/id/news/southwest-sumba-bride-capture-four-arrested-kodi-utara-police-ppa-2026/">laporan kami tentang penangkapan '
+                'empat pria</a> pada Kamis 3 Desember. Waktu dalam WITA (UTC+8).</p><h2>Pernyataan KPAI tentang kawin tangkap di '
+                'Sumba</h2><p>Komisioner KPAI Dian Sasmita menyebut praktik yang dikenal dengan istilah <i>padeta</i> itu sebagai '
+                'pelanggaran terhadap hak dan martabat anak. "Anak bukan objek yang dapat diputuskan masa depan dan perkawinannya '
+                'berdasarkan keinginan orang lain," katanya, seperti dikutip Tempus Dei. KPAI menilai kasus ini masuk dalam Undang-Undang '
+                'Perlindungan Anak, khususnya Pasal 13 dan Pasal 15 yang menjamin hak anak terbebas dari kekerasan, perlakuan salah, dan '
+                'kejahatan seksual, dan mengingatkan bahwa pemaksaan perkawinan dapat merampas hak anak atas pendidikan dan '
+                'kesehatan.</p><h2>Pasal yang diminta KPAI untuk diterapkan polisi</h2><p>KPAI meminta penyidik mendalami Pasal 10 UU '
+                'Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual (UU TPKS), yang mencakup pemaksaan perkawinan, termasuk '
+                'perkawinan anak dan pemaksaan yang mengatasnamakan praktik budaya. KPAI menekankan bahwa pasal itu adalah delik biasa, '
+                'bukan delik aduan, sehingga kepolisian dapat dan harus menindaklanjuti tanpa menunggu pengaduan korban. The Jakarta Post '
+                'menambahkan bahwa UU TPKS mengancam pelaku pemaksaan perkawinan dengan hukuman maksimal sembilan tahun penjara, dan '
+                'praktik ini bertahan antara lain karena adat yang mengakar dan keengganan korban serta keluarga melapor ke '
+                'polisi.</p><p>KPAI juga meminta agar korban mendapat pendampingan psikologis, pemeriksaan kesehatan, perlindungan dari '
+                'intimidasi dan tekanan, serta jaminan pendidikannya tetap berlanjut. Media dan semua pihak diminta merahasiakan '
+                'identitasnya, dan kami tidak menyebutkannya. Hingga kini laporan yang kami baca belum menyebut pasal yang dikenakan, dan '
+                'keempat pria berstatus terduga; belum ada putusan pengadilan.</p><h2>Apa artinya bagi wisatawan, penduduk, dan '
+                'investor</h2><p>Wisatawan: laporan menyangkut warga setempat dan tidak menggambarkan risiko bagi pelancong, tetapi '
+                'menarik garis yang jelas. Adat dihormati di pulau ini, seperti dijelaskan <a '
+                'href="/id/culture/sumba-etiquette-mistakes/">panduan etika berkunjung</a> kami, namun hukum nasional tidak menerima '
+                'kekerasan terhadap anak sebagai adat. Baca juga <a href="/id/getting-here/sumba-travel-safety-health/">panduan '
+                'keselamatan perjalanan</a> dan halaman <a href="/id/places/kodi/">Kodi</a> sebelum berangkat. Penduduk: lembaga '
+                'perlindungan anak nasional kini mengamati cara Polres dan kejaksaan di <a '
+                'href="/id/places/southwest-sumba-regency/">Sumba Barat Daya</a> menangani perkara ini. Investor dan pengelola penginapan: '
+                'tamu dan karyawan mengharapkan aturan yang jelas, jadi sepakati aturan main dengan tokoh kampung dan kenali kontak polisi '
+                'setempat.</p>'},
+ 'sources': [['Tempus Dei: KPAI: Kawin Tangkap Anak di Sumba Barat Daya Bukan Tradisi, Melainkan Kekerasan (5 Dec 2026)',
+              'https://www.tempusdei.id/2026/12/14796/kpai-kawin-tangkap-anak-di-sumba-barat-daya-bukan-tradisi-melainkan-kekerasan.php'],
+             ['The Jakarta Post: Four arrested in Southwest Sumba over attempted bride kidnapping (4 Dec 2026)',
+              'http://www.thejakartapost.com/indonesia/2026/12/05/four-arrested-in-southwest-sumba-over-attempted-bride-kidnapping'],
+             ['CNN Indonesia: Viral Kawin Tangkap Siswi SMK di Sumba Barat Daya, 4 Pria Diringkus (4 Dec 2026)',
+              'https://www.cnnindonesia.com/nasional/20261204132912-12-1434969/viral-kawin-tangkap-siswi-smk-di-sumba-barat-daya-4-pria-diringkus']]},
 {'section': 'news',
  'slug': 'southwest-sumba-bride-capture-four-arrested-kodi-utara-police-ppa-2026',
  'slugs': {'es': 'sumba-suroccidental-rapto-matrimonial-cuatro-detenidos-kodi-utara-policia-2026',
@@ -11,7 +218,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'TAMBOLAKA',
  'kind': 'brief',
- 'top': True,
  'keywords': {'en': ['Sumba bride capture arrests',
                      'kawin tangkap Sumba',
                      'Southwest Sumba police',
