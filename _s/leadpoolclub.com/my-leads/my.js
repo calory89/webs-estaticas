@@ -1,0 +1,154 @@
+// LeadPool Club company panel (/my-leads/): batches received, status per lead, alerts, earnings, templates,
+// Brevo webhook, suppression list and CSV with tracking links. 5-dec-2026. EN / ES.
+import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=1';
+
+const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
+const t = (en, es) => (ES ? es : en);
+const STATUS = [['new', t('New', 'Nuevo')], ['contacted', t('Contacted', 'Contactado')], ['replied', t('Replied', 'Respondió')], ['call', t('Call', 'Llamada')], ['visit', t('Visit', 'Visita')],
+  ['reserved', t('Reserved', 'Reservó')], ['bought', t('Bought', 'Compró')], ['not_interested', t('Not interested', 'No le interesa')], ['wrong_contact', t('Wrong contact', 'Contacto erróneo')]];
+const S = { tab: 'batches', batch: null, rows: [] };
+const TABS = [['batches', t('My batches', 'Mis tandas')], ['alerts', t('Hot now', 'Calientes ahora')], ['money', t('Earnings', 'Ganancias')], ['send', t('How to send', 'Cómo enviar')], ['data', t('Unsubscribes & duplicates', 'Bajas y duplicados')]];
+const body = $('#body');
+const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
+
+function tabs() {
+  $('#tabs').innerHTML = TABS.map(([k, l]) => `<span class="tab${S.tab === k ? ' on' : ''}" data-k="${k}">${l}</span>`).join('');
+  $('#tabs').onclick = (e) => { const x = e.target.closest('.tab'); if (!x) return; S.tab = x.dataset.k; tabs(); show(); };
+}
+async function guard(fn) {
+  body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
+  try { await fn(); } catch (e) {
+    body.innerHTML = `<div class="card"><p class="errmsg">${esc(/not allowed/.test(e.message) ? t('Your account is not linked to an approved company yet.', 'Tu cuenta aún no está vinculada a una empresa aprobada.') : e.message)}</p><a class="btn" href="/dashboard">${t('Go to my dashboard', 'Ir a mi panel')}</a></div>`;
+  }
+}
+
+async function batches() {
+  const b = await rpc('lp_my_batches');
+  const p = b.perf || {}, nx = b.next || {};
+  const nextTxt = !b.batches.length ? t('Your first batch is being prepared after approval.', 'Tu primera tanda se prepara tras la aprobación.')
+    : t(`Next batch: about ${nf(nx.size)} leads, from ${dt(nx.after)} or as soon as you have worked ${nf(nx.or_when_used)} leads of the last one.`,
+        `Próxima tanda: unos ${nf(nx.size)} leads, desde el ${dt(nx.after)} o en cuanto hayas trabajado ${nf(nx.or_when_used)} leads de la última.`);
+  body.innerHTML = `<div class="kpis">${kpi(t('Leads received', 'Leads recibidos'), nf(p.delivered))}${kpi(t('Worked', 'Trabajados'), nf(p.used))}${kpi(t('Positive (reply, call, visit)', 'Positivos (respuesta, llamada, visita)'), nf(p.positive))}${kpi(t('Sales from the network', 'Ventas de la red'), nf(p.sales))}</div>
+   <div class="card"><p>${esc(nextTxt)}</p><p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>
+   <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
+      at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button>` })}</div>
+   <div id="rows"></div>`;
+  if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
+}
+async function openBatch(id) {
+  S.batch = id;
+  $('#rows').innerHTML = `<p class="mut">${t('Loading leads…', 'Cargando leads…')}</p>`;
+  S.rows = await rpc('lp_my_batch_rows', { p_batch: id });
+  const zoneOf = (r) => Object.entries(r.interests || {}).sort((a, b) => b[1] - a[1])[0];
+  $('#rows').innerHTML = `<div class="card"><div class="top"><h2 style="margin:0">${t('Leads in this batch', 'Leads de esta tanda')} (${nf(S.rows.length)})</h2>
+    <input id="flt" placeholder="${t('Filter by name, country, status…', 'Filtrar por nombre, país, estado…')}" style="max-width:300px"></div>
+    <p class="mut">${t('Change the status as you work each lead: it improves the score of every buyer and gets you bigger batches.', 'Cambia el estado según trabajas cada lead: mejora la nota de cada comprador y te da tandas más grandes.')}</p>
+    <div id="tbl"></div></div>`;
+  const draw = () => {
+    const f = ($('#flt').value || '').toLowerCase();
+    const rows = S.rows.filter((r) => !f || [r.full_name, r.email, r.country, r.status, r.language].join(' ').toLowerCase().includes(f));
+    $('#tbl').innerHTML = table(rows.slice(0, 500), ['full_name', 'email', 'phone', 'country', 'language', 'score', 'ready', 'zone', 'status'], {
+      full_name: (v, r) => esc(v || '-') + (r.opted_out ? ' <span class="pill r">' + t('opted out', 'baja') + '</span>' : ''),
+      email: (v) => v ? `<a href="mailto:${esc(v)}">${esc(v)}</a>` : '-',
+      phone: (v) => esc(v || '-'),
+      score: (v) => `<span class="pill${v >= 70 ? ' g' : ''}">${v}</span>`,
+      ready: (v) => `<span class="pill${v >= 60 ? ' o' : ''}">${v}</span>`,
+      zone: (_, r) => { const z = zoneOf(r); return z ? esc(z[0]) + ' ' + z[1] : '-'; },
+      status: (v, r) => `<select data-tok="${r.token}" style="min-width:140px">${STATUS.map(([k, l]) => `<option value="${k}"${k === v ? ' selected' : ''}>${l}</option>`).join('')}</select>`,
+    }) + (rows.length > 500 ? `<p class="mut">${t('Showing 500. Download the CSV for all.', 'Se muestran 500. Descarga el CSV para verlos todos.')}</p>` : '');
+  };
+  $('#flt').oninput = draw; draw();
+}
+body.addEventListener('change', async (e) => {
+  const s = e.target.closest('select[data-tok]'); if (!s) return;
+  s.disabled = true;
+  try { await rpc('lp_set_delivery_status', { p_token: s.dataset.tok, p_status: s.value }); const r = S.rows.find((x) => x.token === s.dataset.tok); if (r) r.status = s.value; s.style.outline = '2px solid #13805a'; }
+  catch (err) { alert(err.message); }
+  s.disabled = false;
+});
+body.addEventListener('click', async (e) => {
+  const o = e.target.closest('[data-batch]'); if (o) { openBatch(o.dataset.batch); return; }
+  const c = e.target.closest('[data-csv]');
+  if (c) {
+    c.disabled = true;
+    try {
+      const rows = await rpc('lp_my_batch_rows', { p_batch: c.dataset.csv });
+      csv(rows.filter((r) => !r.opted_out).map((r) => {
+        const z = Object.entries(r.interests || {}).sort((a, b) => b[1] - a[1])[0];
+        return { name: r.full_name, email: r.email, phone: r.phone, country: r.country, language: r.language, score: r.score, ready_to_buy: r.ready,
+          top_zone: z ? z[0] : '', budget_min: r.budget_min, status: r.status, ...links(r.token, z ? z[0] : '') };
+      }), 'leadpool-' + c.dataset.csv.slice(0, 8) + '.csv');
+    } catch (err) { alert(err.message); }
+    c.disabled = false; return;
+  }
+  const cp = e.target.closest('[data-copy]'); if (cp) { navigator.clipboard.writeText(cp.dataset.copy); cp.textContent = t('Copied', 'Copiado'); }
+});
+
+async function alerts() {
+  const r = await rpc('lp_my_alerts', { p_days: 14 });
+  const K = { open: t('opened your email', 'abrió tu email'), click: t('clicked a link', 'hizo clic'), interest: t('said "I am interested"', 'dijo "me interesa"'), search: t('told us what they look for', 'nos dijo qué busca'),
+    reply: t('replied', 'respondió'), call_booked: t('booked a call', 'reservó llamada'), visit: t('visited', 'visitó'), view: t('looked at projects', 'miró proyectos') };
+  body.innerHTML = `<div class="card"><h2>${t('Your leads that showed interest (14 days)', 'Tus leads que mostraron interés (14 días)')}</h2>
+    <p class="mut">${t('Call or write to these first: they are warm now.', 'Llama o escribe primero a estos: ahora están calientes.')}</p>
+    ${table(r.map((x) => ({ ...x, what: K[x.kind] || x.kind })), ['at', 'full_name', 'what', 'zone', 'score'], { at: (v) => dt(v) })}</div>`;
+}
+
+async function money() {
+  const m = await rpc('lp_my_earnings');
+  body.innerHTML = `<div class="kpis">${kpi(t('Commission to pay', 'Comisión por pagar'), nf(m.owe) + ' €')}${kpi(t('Commission paid', 'Comisión pagada'), nf(m.paid) + ' €')}${kpi(t('Earned from your shared leads (2 %)', 'Ganado con tus leads compartidos (2 %)'), nf(Math.round(m.earned_from_shared)) + ' €')}</div>
+    <div class="card"><h2>${t('Your sales', 'Tus ventas')}</h2>${table(m.sales || [])}
+    <p class="mut">${t('When a network lead buys, mark it as "Bought" in My batches and declare the sale in your dashboard (Sales). You pay 5 % only on network buyers; leads that were already yours are excluded by the private duplicate check.', 'Cuando un lead de la red compre, márcalo como "Compró" en Mis tandas y declara la venta en tu panel (Ventas). Pagas un 5 % solo por compradores de la red; los leads que ya eran tuyos se excluyen con la comprobación privada de duplicados.')}</p>
+    <a class="btn" href="/dashboard/sales">${t('Declare a sale', 'Declarar una venta')}</a></div>`;
+}
+
+const TPL = {
+  en: [
+    ['A · New project, two ways to talk', 'Hi {name}, a new beachfront project in {zone}', 'Hi {name},\n\nYou asked about buying a beach home in Indonesia, so we thought this could interest you: {project}, in {zone}, from {price}.\n\nTwo things that make it different:\n- {point1}\n- {point2}\n\nIf you want to know more, you can book a 15-minute call here: {call_link}\nOr come and see it in person: {visit_link}\n\nIf it is not for you, this link removes you: {unsubscribe_url}\n\n{your_name}'],
+    ['B · Short question', '{name}, still looking in {zone}?', 'Hi {name},\n\nQuick question: are you still thinking about a place in {zone}?\n\nWe have {units} units left at {project}, {status}. I can send you the price list and photos, or we can talk for 15 minutes ({call_link}).\n\nJust reply to this email.\n\nNot interested? One click: {unsubscribe_url}\n\n{your_name}'],
+    ['C · Proof first', 'What {zone} buyers are choosing this year', 'Hi {name},\n\nWe build {project} in {zone}. {proof}.\n\nIf you would like to see the numbers and the plans, tell us here: {interested_url}\nOr visit us when you are in Indonesia: {visit_link}\n\nYou can stop these emails any time: {unsubscribe_url}\n\n{your_name}'],
+  ],
+  es: [
+    ['A · Proyecto nuevo, dos formas de hablar', 'Hola {name}, un proyecto nuevo frente al mar en {zone}', 'Hola {name}:\n\nPreguntaste por comprar una casa de playa en Indonesia, así que pensamos que esto te puede interesar: {project}, en {zone}, desde {price}.\n\nDos cosas que lo hacen distinto:\n- {point1}\n- {point2}\n\nSi quieres saber más, puedes reservar una llamada de 15 minutos aquí: {call_link}\nO venir a verlo en persona: {visit_link}\n\nSi no es para ti, con este enlace te das de baja: {unsubscribe_url}\n\n{your_name}'],
+    ['B · Pregunta corta', '{name}, ¿sigues buscando en {zone}?', 'Hola {name}:\n\nUna pregunta rápida: ¿sigues pensando en algo en {zone}?\n\nNos quedan {units} unidades en {project}, {status}. Te puedo mandar precios y fotos, o hablamos 15 minutos ({call_link}).\n\nSolo responde a este email.\n\n¿No te interesa? Un clic: {unsubscribe_url}\n\n{your_name}'],
+    ['C · Primero las pruebas', 'Lo que eligen este año los que compran en {zone}', 'Hola {name}:\n\nConstruimos {project} en {zone}. {proof}.\n\nSi quieres ver números y planos, dínoslo aquí: {interested_url}\nO visítanos cuando estés en Indonesia: {visit_link}\n\nPuedes dejar de recibir estos emails cuando quieras: {unsubscribe_url}\n\n{your_name}'],
+  ],
+};
+async function send() {
+  const b = await rpc('lp_my_batches');
+  const hook = await rpc('lp_my_hook').catch(() => null);
+  const tp = TPL[ES ? 'es' : 'en'];
+  body.innerHTML = `<div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
+     <li>${t('Email first, never a cold WhatsApp. Offer WhatsApp or a call inside the email.', 'Primero email, nunca un WhatsApp en frío. Ofrece WhatsApp o llamada dentro del email.')}</li>
+     <li>${t('Two differences of your project and two ways to act: book a call or visit in person.', 'Dos diferencias de tu proyecto y dos formas de actuar: reservar llamada o visitar en persona.')}</li>
+     <li>${t('Test 2 subject lines on 100 + 100 leads before sending to the rest.', 'Prueba 2 asuntos con 100 + 100 leads antes de enviar al resto.')}</li>
+     <li>${t('Always include the unsubscribe link of the CSV ({unsubscribe_url}) and the open pixel. Unsubscribes are respected by the whole network.', 'Incluye siempre el enlace de baja del CSV ({unsubscribe_url}) y el píxel de apertura. Las bajas las respeta toda la red.')}</li>
+     <li>${t('Write each campaign differently: same template to everyone ends in spam.', 'Escribe cada campaña distinta: la misma plantilla para todos acaba en spam.')}</li></ol></div>
+   <div class="card"><h2>${t('Connect Brevo (2 minutes)', 'Conecta Brevo (2 minutos)')}</h2>
+     <p>${t('In Brevo go to Settings, Webhooks, Add a webhook. Paste this URL and tick: opened, clicked, unsubscribed, hard bounce, spam. Your opens and clicks then improve each buyer\'s score and your batches.', 'En Brevo ve a Ajustes, Webhooks, Añadir webhook. Pega esta URL y marca: abierto, clic, baja, rebote duro, spam. Así tus aperturas y clics mejoran la nota de cada comprador y tus tandas.')}</p>
+     ${hook ? `<p><code>${esc(hook)}</code></p><button class="btn sm" data-copy="${esc(hook)}">${t('Copy URL', 'Copiar URL')}</button>` : `<p class="mut">${t('Only the company owner or admin sees this URL.', 'Solo el dueño o admin de la empresa ve esta URL.')}</p>`}
+     <p class="mut" style="margin-top:10px">${t('Without Brevo: in the CSV each lead has its own links (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + your URL). Use them as merge fields in any tool.', 'Sin Brevo: en el CSV cada lead lleva sus enlaces (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + tu URL). Úsalos como campos en cualquier herramienta.')}</p></div>
+   <div class="card"><h2>${t('Three templates (change them, never send the same one to everyone)', 'Tres plantillas (cámbialas, nunca envíes la misma a todos)')}</h2>
+     ${tp.map(([n, s, bd]) => `<h2 style="margin-top:14px">${esc(n)}</h2><p><b>${t('Subject', 'Asunto')}:</b> ${esc(s)}</p><textarea rows="12">${esc(bd)}</textarea>`).join('')}
+     <p class="mut">${t('Your zones', 'Tus zonas')}: ${esc((b.zones || []).join(', '))}</p></div>`;
+}
+
+async function data() {
+  const sup = await rpc('lp_my_suppressions');
+  body.innerHTML = `<div class="card"><h2>${t('People you must not email', 'Personas a las que no debes escribir')} (${nf(sup.length)})</h2>
+    <p class="mut">${t('Unsubscribed or bounced leads of your batches, from any company in the network. Import this list into your Brevo / Mailchimp as blocked contacts.', 'Leads de tus tandas que se dieron de baja o rebotaron, en cualquier empresa de la red. Importa esta lista en tu Brevo / Mailchimp como contactos bloqueados.')}</p>
+    <button class="btn" id="dl">${t('Download list (CSV)', 'Descargar lista (CSV)')}</button></div>
+   <div class="card"><h2>${t('Your own leads stay yours', 'Tus propios leads siguen siendo tuyos')}</h2>
+    <p>${t('Before your first batch, upload your existing leads to the private vault. They are encrypted on your computer; we never see them. Any lead that was already yours is excluded from commission.', 'Antes de tu primera tanda, sube tus leads actuales a la caja fuerte privada. Se cifran en tu ordenador; nunca los vemos. Cualquier lead que ya fuera tuyo queda fuera de la comisión.')}</p>
+    <a class="btn blue" href="/vault/">${t('Open the private vault', 'Abrir la caja fuerte privada')}</a></div>`;
+  $('#dl').onclick = () => csv(sup, 'leadpool-do-not-email.csv');
+}
+
+const VIEWS = { batches, alerts, money, send, data };
+function show() { guard(VIEWS[S.tab]); }
+(async () => {
+  const s = await needLogin('/my-leads/'); if (!s) return;
+  document.documentElement.lang = ES ? 'es' : 'en';
+  $('#who').textContent = s.user.email;
+  $('#h1').textContent = t('My leads', 'Mis leads');
+  tabs(); show();
+})();

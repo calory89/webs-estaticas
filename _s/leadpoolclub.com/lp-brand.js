@@ -7,3 +7,15 @@ fix();new MutationObserver(fix).observe(document.documentElement,{childList:true
 (function(){var W={en:'Example',es:'Ejemplo',pt:'Exemplo',fr:'Exemple',de:'Beispiel'};
 function fix(){var l=(document.documentElement.lang||'en').slice(0,2);document.querySelectorAll('span.text-emerald-300').forEach(function(s){var t=s.lastChild;if(t&&t.nodeType===3&&/^\s*Live\s*$/.test(t.nodeValue)){t.nodeValue=W[l]||W.en;s.setAttribute('data-lpx','1')}else if(s.getAttribute('data-lpx')&&t&&t.nodeType===3&&t.nodeValue!==(W[l]||W.en)){t.nodeValue=W[l]||W.en}})}
 fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,characterData:true});})();
+/* 5-dec-2026: inside the dashboard, quick links to the new panels (My leads for companies, Admin console for admins) */
+(function(){var ADM=['carlos@ecobeachcity.com','carlos@equinoxinvestmentgroup.com','rrppspain@gmail.com'];
+function email(){try{var v=JSON.parse(localStorage.getItem('sb-gmdalfsvtfhzepyrdmjj-auth-token')||'null');return ((v&&v.user&&v.user.email)||'').toLowerCase()}catch(e){return ''}}
+function bar(){var on=/^\/dashboard/.test(location.pathname),b=document.getElementById('lp-qbar');
+ if(!on){if(b)b.remove();return}
+ if(b)return;var es=(document.documentElement.lang||'en').slice(0,2)==='es';
+ b=document.createElement('div');b.id='lp-qbar';
+ b.setAttribute('style','position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px;font:600 13px Inter,system-ui,sans-serif');
+ var s='background:#fff;color:#0f1f3a;border:1px solid #e3e9f2;border-radius:999px;padding:9px 14px;text-decoration:none;box-shadow:0 4px 14px rgba(15,31,58,.12)';
+ b.innerHTML='<a href="/my-leads/" style="'+s+'">'+(es?'Mis tandas de leads':'My lead batches')+'</a>'+(ADM.indexOf(email())>=0?'<a href="/ops/" style="'+s+';background:#0f1f3a;color:#fff;border-color:#0f1f3a">Admin console</a>':'');
+ document.body.appendChild(b)}
+bar();setInterval(bar,1500);})();
