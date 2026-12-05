@@ -5,7 +5,7 @@ function fix(){document.querySelectorAll('span.bg-gradient-to-br.from-sky-500').
 fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true});})();
 /* 4-dec-2026: the hero buyer cards are examples, so their badge says "Example" (not "Live") */
 (function(){var W={en:'Example',es:'Ejemplo',pt:'Exemplo',fr:'Exemple',de:'Beispiel'};
-function fix(){var l=(document.documentElement.lang||'en').slice(0,2);document.querySelectorAll('span.text-emerald-300').forEach(function(s){var t=s.lastChild;if(t&&t.nodeType===3&&/^\s*Live\s*$/.test(t.nodeValue)){t.nodeValue=W[l]||W.en;s.setAttribute('data-lpx','1')}else if(s.getAttribute('data-lpx')&&t&&t.nodeType===3&&t.nodeValue!==(W[l]||W.en)){t.nodeValue=W[l]||W.en}})}
+function fix(){var l=(document.documentElement.lang||'en').slice(0,2);document.querySelectorAll('span.text-emerald-300').forEach(function(s){if(s.getAttribute('data-lpreal'))return;var t=s.lastChild;if(t&&t.nodeType===3&&/^\s*Live\s*$/.test(t.nodeValue)){t.nodeValue=W[l]||W.en;s.setAttribute('data-lpx','1')}else if(s.getAttribute('data-lpx')&&t&&t.nodeType===3&&t.nodeValue!==(W[l]||W.en)){t.nodeValue=W[l]||W.en}})}
 fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,characterData:true});})();
 /* 5-dec-2026: inside the dashboard, quick links to the new panels (My leads for companies, Admin console for admins) */
 (function(){var ADM=['carlos@ecobeachcity.com','carlos@equinoxinvestmentgroup.com','rrppspain@gmail.com'];
@@ -19,3 +19,27 @@ function bar(){var on=/^\/dashboard/.test(location.pathname),b=document.getEleme
  b.innerHTML='<a href="/my-leads/" style="'+s+'">'+(es?'Mis tandas de leads':'My lead batches')+'</a>'+(ADM.indexOf(email())>=0?'<a href="/ops/" style="'+s+';background:#0f1f3a;color:#fff;border-color:#0f1f3a">Admin console</a>':'');
  document.body.appendChild(b)}
 bar();setInterval(bar,1500);})();
+
+/* 5-dec-2026: honest hero. Headline says what the network really has, and the hero card shows live buyer counts per zone (no examples). */
+(function(){
+var H={en:'Buyers for your project in Indonesia, free until one buys.',es:'Compradores para tu proyecto en Indonesia, gratis hasta que uno compre.',pt:'Compradores para o teu projeto na Indonésia, grátis até um comprar.',fr:'Des acheteurs pour votre projet en Indonésie, gratuits jusqu’à la vente.',de:'Käufer für dein Projekt in Indonesien, kostenlos bis einer kauft.'};
+var C={en:['Buyers in the network now','buyers','Live'],es:['Compradores en la red ahora','compradores','En directo'],pt:['Compradores na rede agora','compradores','Ao vivo'],fr:['Acheteurs dans le réseau','acheteurs','En direct'],de:['Käufer im Netzwerk','Käufer','Live']};
+var ZN={sumba:'Sumba',indonesia:'Indonesia',lombok:'Lombok',bali:'Bali',gili:'Gili',flores:'Flores',karimunjawa:'Karimunjawa',europe:'Europe'};
+var data=null,TOT=null,ALL={en:'Total',es:'Total',pt:'Total',fr:'Total',de:'Gesamt'};
+function lang(){var l=(document.documentElement.lang||'en').slice(0,2);return H[l]?l:'en'}
+function load(){fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/rpc/lp_zone_stats',{method:'POST',headers:{apikey:'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','content-type':'application/json'},body:'{}'}).then(function(r){return r.json()}).then(function(j){data=j&&j.zones;return fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/rpc/lp_pool_stats',{method:'POST',headers:{apikey:'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','content-type':'application/json'},body:'{}'}).then(function(r){return r.json()}).then(function(p){TOT=p&&p.total;apply()})}).catch(function(){})}
+function set(el,txt){if(el&&el.textContent!==txt)el.textContent=txt}
+function apply(){
+ if(location.pathname!=='/'&&!/^\/(es|pt|fr|de)\/?$/.test(location.pathname))return;
+ var l=lang(),h=document.querySelector('main h1, h1');
+ if(h&&h.textContent!==H[l])h.textContent=H[l];
+ var live=document.querySelector('span.text-emerald-300');if(!live||!data)return;
+ var card=live.parentElement&&live.parentElement.parentElement;if(!card)return;
+ var title=card.querySelector('p');set(title,C[l][0]);
+ var t=live.lastChild;if(t&&t.nodeType===3&&t.nodeValue!==C[l][2])t.nodeValue=C[l][2];live.removeAttribute('data-lpx');live.setAttribute('data-lpreal','1');
+ var zs=Object.keys(data).sort(function(a,b){return data[b]-data[a]}).slice(0,3);
+ var rows=[].filter.call(card.querySelectorAll('p'),function(p){return p!==title&&p.parentElement&&p.parentElement.querySelector('span,div')&&/·/.test(p.textContent+'·')}).slice(0,3);
+ rows.forEach(function(p,i){var z=zs[i];if(!z){if(TOT){set(p,ALL[l]+' · '+Number(TOT).toLocaleString(l==='en'?'en-US':l)+' '+C[l][1]);var i2=p.previousElementSibling;if(i2&&i2.childElementCount===0)set(i2,'∑')}return}set(p,(ZN[z]||z)+' · '+Number(data[z]).toLocaleString(l==='en'?'en-US':l)+' '+C[l][1]);
+   var ini=p.previousElementSibling||p.parentElement.querySelector('span,div');if(ini&&ini.childElementCount===0)set(ini,(ZN[z]||z).slice(0,2).toUpperCase())});
+}
+load();new MutationObserver(function(){apply()}).observe(document.documentElement,{childList:true,subtree:true});})();
