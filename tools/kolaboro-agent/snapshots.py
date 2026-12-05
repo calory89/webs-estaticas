@@ -28,7 +28,7 @@ OUT = os.path.join(OUT_ROOT or REPO, '_s/kolaboro.com/data/snapshots')
 TODAY = datetime.now(timezone.utc).strftime('%Y-%m-%d')
 written = []
 def git(*a): return subprocess.run(['git', '-C', REPO] + list(a), check=True, capture_output=True).stdout
-log = git('log', '--format=%H %cI', REF, '--', F).decode().split('\n')
+log = git('log', '--format=%H %cI', REF, '--', F, F + '.gz').decode().split('\n')   # p53: since 5 Dec 2026 the file is published as named.json.gz only
 last = {}
 for line in reversed([l for l in log if l.strip()]):          # oldest first, so the last version of a day wins
     h, t = line.split(' ', 1)
@@ -50,7 +50,8 @@ for day in sorted(set(last) | set(E)):
         entries.append(e); prev = e['head']; continue
     if day >= TODAY: continue                                   # n31c: the UTC day is not over yet
     h, t = last[day]
-    b = git('show', h + ':' + F)
+    try: b = git('show', h + ':' + F)
+    except subprocess.CalledProcessError: b = gzip.decompress(git('show', h + ':' + F + '.gz'))   # same bytes as /data/named.json serves
     sha = hashlib.sha256(b).hexdigest()
     if entries and entries[-1]['sha256'] == sha: continue      # same bytes as the day before: nothing new to fix
     try: n = len(json.loads(b).get('projects') or [])
