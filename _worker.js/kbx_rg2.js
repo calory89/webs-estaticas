@@ -20,6 +20,8 @@ async function aj(env, path) {
   if (!p) { p = env.ASSETS.fetch(new Request(ORIGIN + '/_s/kolaboro.com/data/rg/' + path)).then(r => r.ok && !/html/i.test(r.headers.get('content-type') || '') ? r.json() : null).catch(() => null); J.set(path, p); while (J.size > 6) J.delete(J.keys().next().value); }
   return p;
 }
+const fnv = t => { let h = 0x811c9dc5; for (const c of new TextEncoder().encode(t)) h = Math.imul(h ^ c, 0x01000193) >>> 0; return h; };
+async function devFull(env, slug) { const b = await aj(env, 'dv/' + String(fnv(slug) % 32).padStart(2, '0') + '.json'); return b && b.d ? b.d[slug] || null : null; }   // p53: full record with projects
 const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
 const LATE = 'Late here means the completion certificate is dated a month or more after the possession date in the sale and purchase agreement, as last amended on the register.';
 const gapTxt = g => g == null ? '' : g >= 1 ? g + ' mo after' : g <= -1 ? (-g) + ' mo before' : 'on time';
@@ -113,7 +115,7 @@ async function developers(env) {
     [{ '@type': 'ItemList', name: 'Developers most often on time', itemListElement: onTime.slice(0, 20).map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', name: v.name })) }, crumbs([['Kolaboro', '/'], ['Registry', '/projects/registry/'], ['Developers', '/projects/registry-developers/']])]);
 }
 async function developer(env, slug) {
-  const D = await aj(env, 'devs.json'); const v = D && D.d[slug]; if (!v) return null;
+  const v = await devFull(env, slug); if (!v) return null;
   const nm = String(v.name).replace(/\.$/, '');
   const badge = '<img src="' + ORIGIN + '/api/v1/registry/badge/dev-' + esc(v.slug) + '.svg" alt="Delivery record on the housing register" width="260" height="20">';
   const quick = esc(nm) + ' has ' + num(v.n) + ' project' + (v.n === 1 ? '' : 's') + ' on Malaysia\'s housing register' + (v.first ? ', with completion certificates from ' + v.first + (v.last !== v.first ? ' to ' + v.last : '') : '') + '. ' +
@@ -211,7 +213,7 @@ export async function api(env, u, getRec) {
   if (p === 'risk') { if (!qp.get('developer') && !qp.get('area')) return J200({ error: 'give developer, area or both' }, 400); return J200(await risk(env, (qp.get('developer') || '').slice(0, 80), (qp.get('area') || '').slice(0, 80))); }
   if (p === 'feed.xml') { const F = await aj(env, 'feed.json'); return F ? atom(F) : null; }
   let m = /^developer\/([a-z0-9-]{1,80})$/.exec(p);
-  if (m) { const D = await aj(env, 'devs.json'), v = D && D.d[m[1]]; return v ? J200(Object.assign({ url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', late_rule: D.late_rule, source: D.source, read: D.updated, license: 'CC BY 4.0' }, v)) : J200({ error: 'not found' }, 404); }
+  if (m) { const v = await devFull(env, m[1]); return v ? J200(Object.assign({ url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', late_rule: 'late = completion certificate dated 1 month or more after the possession date in the sale and purchase agreement (as last amended on the register)', source: 'KPKT TEDUH', read: '2026-12-03', license: 'CC BY 4.0' }, v)) : J200({ error: 'not found' }, 404); }
   m = /^area\/([a-z0-9-]{1,80})$/.exec(p);
   if (m) { const A = await aj(env, 'areas.json'), v = A && A.d[m[1]]; return v ? J200(Object.assign({ url: ORIGIN + '/projects/registry-area-' + v.slug + '/', read: A.updated, license: 'CC BY 4.0' }, v)) : J200({ error: 'not found' }, 404); }
   m = /^badge\/(dev-)?([a-z0-9-]{1,90})\.svg$/.exec(p);
@@ -237,7 +239,7 @@ export async function mcpTool4(env, name, a, getRec) {
   const src = 'KPKT TEDUH via Kolaboro registry (CC BY 4.0)';
   if (name === 'search_registry') { const r = await search(env, a.q, a.status, a.limit); return r.error ? { err: r.error } : { body: r, source: src }; }
   if (name === 'registry_project') { const x = await getRec(env, a.slug); return x ? { body: { slug: a.slug, url: ORIGIN + '/projects/' + a.slug + '/', record: x }, source: src } : { status: 404, body: { error: 'not found' }, source: src }; }
-  if (name === 'developer_track_record') { const D = await aj(env, 'devs.json'), v = D && findDev(D, a.developer); return v ? { body: Object.assign({ url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', late_rule: D.late_rule }, v), source: src } : { status: 404, body: { error: 'developer not found on the register' }, source: src }; }
+  if (name === 'developer_track_record') { const D = await aj(env, 'devs.json'), v0 = D && findDev(D, a.developer), v = v0 && (await devFull(env, v0.slug) || v0); return v ? { body: Object.assign({ url: ORIGIN + '/projects/registry-dev-' + v.slug + '/', late_rule: D.late_rule }, v), source: src } : { status: 404, body: { error: 'developer not found on the register' }, source: src }; }
   if (name === 'delivery_delay_risk') { if (!a.developer && !a.area) return { err: 'give developer, area or both' }; return { body: await risk(env, a.developer, a.area), source: src }; }
   return null;
 }

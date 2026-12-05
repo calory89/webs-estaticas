@@ -77,8 +77,19 @@ for name, L in BYD.items():
     k2 = norm_dev(name)
     if k2 in kd: sm['kolaboro'] = ORIGIN + '/developers/' + kd[k2] + '/'
     devs[sl] = sm
+# p53: full records (with project lists) in 32 buckets by FNV-1a of the slug; devs.json keeps the summaries only
+def fnv(t):
+    h = 0x811c9dc5
+    for c in t.encode():
+        h = ((h ^ c) * 0x01000193) & 0xffffffff
+    return h
+os.makedirs(os.path.join(RG, 'dv'), exist_ok=True)
+DB = collections.defaultdict(dict)
+for k, v in devs.items(): DB['%02d' % (fnv(k) % 32)][k] = v
+for b, d in DB.items(): json.dump({'v': 1, 'd': d}, open(os.path.join(RG, 'dv', b + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+slim = {k: {kk: vv for kk, vv in v.items() if kk != 'projects'} for k, v in devs.items()}
 json.dump({'v': 1, 'updated': I['updated'], 'source': I['source'], 'late_rule': 'late = completion certificate dated 1 month or more after the possession date in the sale and purchase agreement (as last amended on the register)',
-           'count': len(devs), 'd': devs}, open(os.path.join(RG, 'devs.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+           'count': len(devs), 'buckets': 32, 'd': slim}, open(os.path.join(RG, 'devs.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 
 # 1b developer and district slugs written back into the buckets, so a project page links to both without loading devs.json
 import hashlib
