@@ -12,7 +12,12 @@ async function bucket(env, n) {
     p = env.ASSETS.fetch(new Request(ORIGIN + '/_s/kolaboro.com/data/rg/' + n + '.json')).then(r => r.ok && !/html/i.test(r.headers.get('content-type') || '') ? r.json() : null).catch(() => null);
     B.set(n, p); while (B.size > 6) B.delete(B.keys().next().value);
   }
-  return p;
+  const v = await p;
+  if (v == null && B.get(n) === p) {   // p53: a failed read is not kept, or every page of that bucket would 404 for the isolate's life; one retry now
+    B.delete(n); const q = env.ASSETS.fetch(new Request(ORIGIN + '/_s/kolaboro.com/data/rg/' + n + '.json')).then(r => r.ok && !/html/i.test(r.headers.get('content-type') || '') ? r.json() : null).catch(() => null);
+    const w = await q; if (w != null) B.set(n, q); return w;
+  }
+  return v;
 }
 export async function rgGet(env, slug) {
   if (!env || !env.ASSETS || !/^[a-z0-9-]{1,90}$/.test(String(slug || ''))) return null;
@@ -35,7 +40,7 @@ export function rgPage(x, slug, rel) {
     gap = g > 0 ? 'The completion certificate is dated ' + g + ' month' + (g === 1 ? '' : 's') + ' after the possession date in the sale and purchase agreement.' : g < 0 ? 'The completion certificate is dated ' + (-g) + ' month' + (g === -1 ? '' : 's') + ' before the possession date in the sale and purchase agreement.' : 'The completion certificate is dated in the same month as the possession date in the sale and purchase agreement.';
   }
   const ty0 = x.ty && x.ty.length ? String(x.ty[0]).replace(/ \(.*/, '').toLowerCase() : 'housing';
-  const quick = esc(x.n) + ' is ' + (/^[aeiou]/.test(ty0) ? 'an ' : 'a ') + esc(ty0) + ' project in ' + esc(x.ar) + ' by ' + esc(String(x.dv || 'a developer not named on the register').replace(/\.$/, '')) + '. ' +
+  const quick = esc(x.n) + ' is ' + (/^[aeiou]/.test(ty0) ? 'an ' : 'a ') + esc(ty0) + ' project in ' + esc(x.ar) + ' by ' + esc(String(x.dv || 'a developer not named on the register').replace(/\bSdn\.?\s*Bhd\.?$/i, 'Sdn Bhd').replace(/\bBhd\.$/i, 'Bhd').replace(/\.$/, '')) + '. ' +
     'Malaysia\'s housing ministry (KPKT) lists it as ' + st + (x.done ? ' (' + fd(x.done) + ')' : '') + '. ' + gap;
   const types = (x.ty || []).map(t => esc(String(t).replace(/^(\w)(\S*)( Suite)/, (m, a, b, c) => a + b + ' suite'))).join(', ');
   const tbl = '<table class="kfacts"><tbody>' +
@@ -46,12 +51,12 @@ export function rgPage(x, slug, rel) {
     row('Construction progress', x.prog != null ? esc(String(x.prog)) + '% (KPKT 7(f) report)' : '') + '</tbody></table>';
   const flags = (x.fl || []).length ? '<div class="kflag" role="note"><h2>On the record</h2><ul>' + x.fl.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul></div>' : '';
   const src = '<h2>Sources</h2><ul class="ksrc">' + (x.src || []).map(s => '<li><a href="' + esc(s[1]) + '" rel="nofollow noopener">' + esc(s[0]) + '</a>, read ' + fd(x.rd) + '</li>').join('') + '</ul>';
-  const recH = (x.ds ? '<p>Delivery record of this developer across all its projects: <a href="/projects/registry-dev-' + esc(x.ds) + '/">' + esc(String(x.dv).replace(/\.$/, '')) + '</a>.' : '<p>') + (x.as ? ' District base rate: <a href="/projects/registry-area-' + esc(x.as) + '/">' + esc(x.ar) + '</a>.' : '') + ' <a href="/projects/registry-risk/?' + (x.ds ? 'developer=' + encodeURIComponent(x.ds) : '') + (x.as ? (x.ds ? '&amp;' : '') + 'area=' + encodeURIComponent(x.as) : '') + '">Delay base rate</a>.</p><p class="k-small">Embed: <img src="/api/v1/registry/badge/' + esc(slug) + '.svg" alt="Register badge" height="20" loading="lazy"> <code>&lt;img src="https://kolaboro.com/api/v1/registry/badge/' + esc(slug) + '.svg"&gt;</code></p>';
-  const relH = rel && rel.length ? '<h2>Other projects by ' + esc(String(x.dv).replace(/\.$/, '')) + ' on the register</h2><ul>' + rel.map(r => '<li><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a>' + (r[2] ? ', ' + esc(r[2]) : '') + (r[4] ? ' (certificate ' + fd(r[4]) + ')' : r[3] === 'abandoned' ? ' (abandoned)' : '') + '</li>').join('') + '</ul>' : '';
+  const recH = (x.ds ? '<p>Delivery record of this developer across all its projects: <a href="/projects/registry-dev-' + esc(x.ds) + '/">' + esc(String(x.dv).replace(/\bSdn\.?\s*Bhd\.?$/i, 'Sdn Bhd').replace(/\bBhd\.$/i, 'Bhd').replace(/\.$/, '')) + '</a>.' : '<p>') + (x.as ? ' District base rate: <a href="/projects/registry-area-' + esc(x.as) + '/">' + esc(x.ar) + '</a>.' : '') + ' <a href="/projects/registry-risk/?' + (x.ds ? 'developer=' + encodeURIComponent(x.ds) : '') + (x.as ? (x.ds ? '&amp;' : '') + 'area=' + encodeURIComponent(x.as) : '') + '">Delay base rate</a>.</p><p class="k-small">Embed: <img src="/api/v1/registry/badge/' + esc(slug) + '.svg" alt="Register badge" height="20" loading="lazy"> <code>&lt;img src="https://kolaboro.com/api/v1/registry/badge/' + esc(slug) + '.svg"&gt;</code></p>';
+  const relH = rel && rel.length ? '<h2>Other projects by ' + esc(String(x.dv).replace(/\bSdn\.?\s*Bhd\.?$/i, 'Sdn Bhd').replace(/\bBhd\.$/i, 'Bhd').replace(/\.$/, '')) + ' on the register</h2><ul>' + rel.map(r => '<li><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a>' + (r[2] ? ', ' + esc(r[2]) : '') + (r[4] ? ' (certificate ' + fd(r[4]) + ')' : r[3] === 'abandoned' ? ' (abandoned)' : '') + '</li>').join('') + '</ul>' : '';
   const mk = recH + relH + (x.mk ? '<p>More projects in <a href="/projects/registry-' + String(x.mk).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '/">the ' + esc(x.mk) + ' register list</a> and on the <a href="/m/' + slugM(x.mk) + '/">' + esc(x.mk) + ' market page</a>. Buying off-plan there? <a href="/check/">Check a project before you pay</a>.</p>' : '');
   // p52 (4 Dec 2026): the questions people type before buying ("<project> review", "<developer> reviews", "is <project> delivered on time"),
   // answered from the register only. Kolaboro does not collect or show owner reviews or ratings; the text says so, and no Review or AggregateRating markup is emitted.
-  const dvn = String(x.dv || '').replace(/\.$/, ''), H = (() => { let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; })();
+  const dvn = String(x.dv || '').replace(/\bSdn\.?\s*Bhd\.?$/i, 'Sdn Bhd').replace(/\bBhd\.$/i, 'Bhd').replace(/\.$/, ''), H = (() => { let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; })();
   const gm = x.vp && x.done ? Math.round((Date.parse(x.done) - Date.parse(x.vp)) / 2630016000) : null;
   const onTime = x.st === 'abandoned' ? 'No. The register lists ' + esc(x.n) + ' as abandoned' + (x.u ? ', with ' + x.u + ' units' : '') + '.'
     : gm == null ? 'The register gives ' + (x.done ? 'a completion certificate dated ' + fd(x.done) : 'no completion certificate yet') + (x.vp ? ' and a possession date of ' + fd(x.vp) : '') + ', so the gap cannot be counted.'
@@ -86,7 +91,8 @@ const J = new Map();
 async function aj(env, path) {
   let p = J.get(path);
   if (!p) { p = env.ASSETS.fetch(new Request(ORIGIN + '/_s/kolaboro.com/data/rg/' + path)).then(r => r.ok && !/html/i.test(r.headers.get('content-type') || '') ? r.json() : null).catch(() => null); J.set(path, p); while (J.size > 4) J.delete(J.keys().next().value); }
-  return p;
+  const v = await p; if (v == null && J.get(path) === p) J.delete(path);   // p53: do not keep a failed read
+  return v;
 }
 const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: it[1] })) });
 export async function rgIndex(env, key) {

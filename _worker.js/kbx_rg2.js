@@ -18,7 +18,8 @@ const J = new Map();
 async function aj(env, path) {
   let p = J.get(path);
   if (!p) { p = env.ASSETS.fetch(new Request(ORIGIN + '/_s/kolaboro.com/data/rg/' + path)).then(r => r.ok && !/html/i.test(r.headers.get('content-type') || '') ? r.json() : null).catch(() => null); J.set(path, p); while (J.size > 6) J.delete(J.keys().next().value); }
-  return p;
+  const v = await p; if (v == null && J.get(path) === p) J.delete(path);   // p53: do not keep a failed read
+  return v;
 }
 const fnv = t => { let h = 0x811c9dc5; for (const c of new TextEncoder().encode(t)) h = Math.imul(h ^ c, 0x01000193) >>> 0; return h; };
 async function devFull(env, slug) { const b = await aj(env, 'dv/' + String(fnv(slug) % 32).padStart(2, '0') + '.json'); return b && b.d ? b.d[slug] || null : null; }   // p53: full record with projects
@@ -116,7 +117,7 @@ async function developers(env) {
 }
 async function developer(env, slug) {
   const v = await devFull(env, slug); if (!v) return null;
-  const nm = String(v.name).replace(/\.$/, '');
+  const nm = String(v.name).replace(/\bSdn\.?\s*Bhd\.?$/i, 'Sdn Bhd').replace(/\bBhd\.$/i, 'Bhd').replace(/\.$/, '');
   const badge = '<img src="' + ORIGIN + '/api/v1/registry/badge/dev-' + esc(v.slug) + '.svg" alt="Delivery record on the housing register" width="260" height="20">';
   const quick = esc(nm) + ' has ' + num(v.n) + ' project' + (v.n === 1 ? '' : 's') + ' on Malaysia\'s housing register' + (v.first ? ', with completion certificates from ' + v.first + (v.last !== v.first ? ' to ' + v.last : '') : '') + '. ' +
     (v.both ? 'In ' + (v.both - v.late) + ' of ' + v.both + ' completed projects with both dates (' + pct(v.both - v.late, v.both) + ') the certificate came by the possession date in the sale agreement; in ' + v.late12 + ' it came a year or more after. ' : '') +
