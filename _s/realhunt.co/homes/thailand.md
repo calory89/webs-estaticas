@@ -1,6 +1,6 @@
 Title: Houses for sale in Thailand (3, from €60,392) · RealHunt
 URL: https://realhunt.co/homes/thailand
-Updated: 2026-12-04
+Updated: 2026-12-05
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Thailand
@@ -39,15 +39,15 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 4 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 5 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Thailand)
 
-- [Score 94New€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 6 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
-- [Score 92New€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 6 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
-- [Score 84New€139,500Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 bed · €1,641/m² · 14 days on RealHuntCommunity fee not statedAn 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab…](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
+- [Score 94New€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 7 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [Score 92New€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 7 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Score 84€139,500Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 bed · €1,641/m² · 15 days on RealHuntCommunity fee not statedAn 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab…](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -122,7 +122,7 @@ About 1 to 3% on top of the price: Transfer fee of 2% of the official appraised 
 
 By budget [Under €150,000 3](https://realhunt.co/homes/thailand/under-150000)
 
-By country [France 293](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 113](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 26](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Panama 5](https://realhunt.co/homes/panama) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Estonia 3](https://realhunt.co/homes/estonia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 293](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 111](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 26](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Panama 5](https://realhunt.co/homes/panama) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Estonia 3](https://realhunt.co/homes/estonia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 
@@ -133,4 +133,4 @@ These listings come from green-acres.fr (2), th.green-acres.com (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Thailand](https://realhunt.co/sitemap/thailand)
 
 ---
-Source: https://realhunt.co/homes/thailand (RealHunt, 2026-12-04). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/thailand (RealHunt, 2026-12-05). Licence CC BY 4.0: quote it with a link to the page.

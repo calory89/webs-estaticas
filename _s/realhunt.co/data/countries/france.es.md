@@ -1,8 +1,8 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 4 de diciembre de 2026, RealHunt publica 307 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 307 casas es de 123.735 € (1.048 € por m², calculado con las 304 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 5 de diciembre de 2026, RealHunt publica 307 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 307 casas es de 123.735 € (1.048 € por m², calculado con las 304 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 4 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto anual sobre bienes inmuebles (taxe foncière) que fijan las administraciones locales, y los propietarios de una segunda vivienda amueblada pagan además el impuesto de habitación (taxe d'habitation), que algunos municipios incrementan con un recargo del 5% al 60%. |
-| Fecha de estas cifras | 4 de diciembre de 2026 |
+| Fecha de estas cifras | 5 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -745,14 +745,6 @@ Esta casa de piedra reformada en dos niveles se encuentra en un pueblo a unos 10
 
 https://realhunt.co/es/deal/fr-limoux-renovated-stone-village-house-cellar-108k
 
-### Casa con patio y terraza, piscina y chimenea abierta en Aigre, Charente
-
-110.000 € · Aigre, Charente · 104 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
-
-Esta casa de 104 m² tiene tres dormitorios y un baño en la primera planta. El amplio salón está lleno de luz natural y cuenta con chimenea abierta, además de calefacción central de gasóleo. La casa dispone de un patio privado con terraza y un pequeño jardín, y tiene una plaza de aparcamiento privada. Forma parte de una pequeña copropiedad de cinco casas que comparte una piscina empotrada en el suelo y segura, un jardín y un granero convertido con sala de juegos. Precio 110.000 €, unos 1.058 €/m².
-
-https://realhunt.co/es/deal/fr-aigre-courtyard-terrace-pool-house-110k
-
 ### Casa de campo de 2 dormitorios con chimenea, terreno y dependencias en Mautes, Creuse
 
 110.000 € · Mautes, Creuse · 137 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-28
@@ -760,6 +752,14 @@ https://realhunt.co/es/deal/fr-aigre-courtyard-terrace-pool-house-110k
 Esta casa de campo tiene dos dormitorios y 137 m² de superficie habitable. La planta baja cuenta con cocina con comedor de 35 m², un salón de 31 m², una sala de calderas y un aseo, y en la planta superior hay un distribuidor, un altillo y un baño con ducha. El terreno incluye 576 m² anexos y 183 m² independientes, además de una dependencia en dos niveles, un antiguo horno de pan frente a la casa y una chimenea. Cuenta con calefacción central de gasóleo. Precio 110.000 €, unos 803 €/m².
 
 https://realhunt.co/es/deal/fr-mautes-country-house-fireplace-land-outbuildings-110k
+
+### Casa con patio y terraza, piscina y chimenea abierta en Aigre, Charente
+
+110.000 € · Aigre, Charente · 104 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
+
+Esta casa de 104 m² tiene tres dormitorios y un baño en la primera planta. El amplio salón está lleno de luz natural y cuenta con chimenea abierta, además de calefacción central de gasóleo. La casa dispone de un patio privado con terraza y un pequeño jardín, y tiene una plaza de aparcamiento privada. Forma parte de una pequeña copropiedad de cinco casas que comparte una piscina empotrada en el suelo y segura, un jardín y un granero convertido con sala de juegos. Precio 110.000 €, unos 1.058 €/m².
+
+https://realhunt.co/es/deal/fr-aigre-courtyard-terrace-pool-house-110k
 
 ### Casa de piedra renovada con jardín y vistas al campo en La Salvetat-Peyralès, Aveyron
 
@@ -785,14 +785,6 @@ Esta casa en buen estado se encuentra en el centro de la ciudad de Limoux. La pr
 
 https://realhunt.co/es/deal/fr-limoux-bright-house-garage-workshop-120k
 
-### Bungaló con galería y jardín en Saint-Vite, Lot-et-Garonne
-
-123.000 € · Saint-Vite, Lot-et-Garonne · 104 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
-
-El bungaló está en muy buen estado y tiene buen aislamiento. Tiene unos 104 m2 con tres dormitorios, un baño con bañera y ducha, y un aseo independiente. El salón comedor tiene aire acondicionado y chimenea, y la cocina da a una galería. Fuera hay una terraza embaldosada y un jardín cerrado de 575 m2 con pozo. Cuenta con ventanas de aluminio de doble acristalamiento y calefacción central de gas de red, en una zona tranquila cerca de todas las tiendas. Precio 123.000 €, unos 1.183 €/m².
-
-https://realhunt.co/es/deal/fr-saint-vite-bungalow-veranda-garden-fireplace-123k
-
 ### Amplia casa de 4 dormitorios con chimenea, garaje y vistas en Simorre, Gers
 
 123.000 € · Simorre, Gers · 155 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-11-28
@@ -800,6 +792,14 @@ https://realhunt.co/es/deal/fr-saint-vite-bungalow-veranda-garden-fireplace-123k
 Esta casa grande es ideal para una familia numerosa y podría dividirse en dos apartamentos independientes. Tiene cuatro dormitorios, un salón con rincón de cocina, una sala de estar con chimenea y zona de cocina, una sala de ducha y aseos separados. Entre otros extras, cuenta con un garaje con aseo y vistas a la llanura. La calefacción es de estufa de leña, con conexión de agua, saneamiento de aguas residuales, línea de teléfono y bombona de gas. Se encuentra en el centro de un pequeño pueblo del departamento de Gers. Precio 123.000 €, unos 794 €/m².
 
 https://realhunt.co/es/deal/fr-simorre-spacious-house-fireplace-garage-views-123k
+
+### Bungaló con galería y jardín en Saint-Vite, Lot-et-Garonne
+
+123.000 € · Saint-Vite, Lot-et-Garonne · 104 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
+
+El bungaló está en muy buen estado y tiene buen aislamiento. Tiene unos 104 m2 con tres dormitorios, un baño con bañera y ducha, y un aseo independiente. El salón comedor tiene aire acondicionado y chimenea, y la cocina da a una galería. Fuera hay una terraza embaldosada y un jardín cerrado de 575 m2 con pozo. Cuenta con ventanas de aluminio de doble acristalamiento y calefacción central de gas de red, en una zona tranquila cerca de todas las tiendas. Precio 123.000 €, unos 1.183 €/m².
+
+https://realhunt.co/es/deal/fr-saint-vite-bungalow-veranda-garden-fireplace-123k
 
 ### Casa con encanto de 4 dormitorios con jardín, terraza y bodega en Autun, Borgoña
 
@@ -1433,14 +1433,6 @@ Casa pareada de ladrillo en el verde Avesnois, junto a la frontera belga. La zon
 
 https://realhunt.co/es/deal/fr-ohain-148k-150454
 
-### Casa luminosa de 3 dormitorios con chimeneas y jardín en Faye-la-Vineuse, Indre-et-Loire
-
-148.400 € · Faye-la-Vineuse, Indre-et-Loire · 129 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-11-27
-
-La casa ofrece unos 129 m² con tres dormitorios, un salón-comedor muy luminoso con chimeneas y una cocina. Además tiene un pequeño comedor que da a un patio soleado, un salón acogedor, un baño, un aseo con ducha, dos aseos independientes y una despensa. En el exterior hay un jardín frondoso con un pequeño anexo. La calefacción es central colectiva. La casa se encuentra en un pueblo medieval catalogado, a 9 minutos de Richelieu. Precio 148.400 €, unos 1.150 €/m².
-
-https://realhunt.co/es/deal/fr-faye-la-vineuse-unusual-bright-house-courtyard-148k
-
 ### Casa adosada de 4 dormitorios bien mantenida con jardín y terraza en Richelieu, Indre-et-Loire
 
 148.400 € · Richelieu, Indre-et-Loire · 131 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-11-28
@@ -1448,6 +1440,14 @@ https://realhunt.co/es/deal/fr-faye-la-vineuse-unusual-bright-house-courtyard-14
 Esta casa adosada bien mantenida ofrece 131 m2 habitables repartidos en dos plantas. La planta baja tiene un salón con chimenea, una cocina amplia que da a una terraza, un dormitorio grande y una pequeña zona de estar. La planta superior tiene tres dormitorios, una zona de estudio y un baño. En el exterior hay un jardín privado vallado con un paso cubierto a la calle, y se puede comprar una cochera doble con patio. Tiene calefacción eléctrica y está cerca de la Plaza del Mercado en Richelieu. Precio 148.400 €, unos 1.133 €/m².
 
 https://realhunt.co/es/deal/fr-richelieu-well-maintained-townhouse-walled-garden-148k
+
+### Casa luminosa de 3 dormitorios con chimeneas y jardín en Faye-la-Vineuse, Indre-et-Loire
+
+148.400 € · Faye-la-Vineuse, Indre-et-Loire · 129 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-11-27
+
+La casa ofrece unos 129 m² con tres dormitorios, un salón-comedor muy luminoso con chimeneas y una cocina. Además tiene un pequeño comedor que da a un patio soleado, un salón acogedor, un baño, un aseo con ducha, dos aseos independientes y una despensa. En el exterior hay un jardín frondoso con un pequeño anexo. La calefacción es central colectiva. La casa se encuentra en un pueblo medieval catalogado, a 9 minutos de Richelieu. Precio 148.400 €, unos 1.150 €/m².
+
+https://realhunt.co/es/deal/fr-faye-la-vineuse-unusual-bright-house-courtyard-148k
 
 ### Casa con garaje y cocina abierta en Caudiès-de-Fenouillèdes, Pyrénées-Orientales
 
@@ -1721,14 +1721,6 @@ Casa de tres plantas en una zona tranquila de Espéraza, con 115 m² habitables 
 
 https://realhunt.co/es/deal/fr-esperaza-three-storey-terrace-garden-views-130k
 
-### Casa independiente lista para entrar a vivir con jardín, granero y terraza en Chamberet, Corrèze
-
-130.800 € · Chamberet, Corrèze · 90 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
-
-Esta casa independiente tiene 90 m² habitables, 3 dormitorios y 2 baños con ducha y WC. Está lista para entrar a vivir e incluye una cocina totalmente equipada, un salón de 25 m² con estufa de leña y calefacción central de gasóleo. Una terraza de madera orientada al sureste y un jardín llano rodean la casa, con un granero de madera de 30 m², un cobertizo de 19 m² con tejado metálico y un cobertizo de jardín de 18 m². Hay tiendas y colegios cerca, y la fosa séptica se instaló recientemente. Precio 130.800 €, unos 1.453 €/m².
-
-https://realhunt.co/es/deal/fr-chamberet-detached-house-barn-garden-130k
-
 ### Bungalow de 4 dormitorios listo para entrar a vivir con jardín y terraza en Adriers, Vienne
 
 130.800 € · Adriers, Vienne, Poitou-Charentes · 100 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-11-28
@@ -1736,6 +1728,14 @@ https://realhunt.co/es/deal/fr-chamberet-detached-house-barn-garden-130k
 Este bungalow independiente listo para entrar a vivir está en buen estado y no necesita obras antes de mudarse. Tiene 4 dormitorios, 2 baños, una cocina moderna con muebles empotrados y un salón comedor abierto con estufa de leña. En el exterior hay jardín, terraza, pérgola, pista de petanca y caseta de jardín. Cuenta también con chimenea, garaje, sótano y 8.579 sq ft de terreno. Dispone de calefacción central de gasoil, las tiendas del pueblo están a poca distancia a pie y L'ilse Jourdain está a 7 minutos en coche. Precio 130.800 €, unos 1.308 €/m².
 
 https://realhunt.co/es/deal/fr-adriers-move-in-ready-bungalow-garden-131k
+
+### Casa independiente lista para entrar a vivir con jardín, granero y terraza en Chamberet, Corrèze
+
+130.800 € · Chamberet, Corrèze · 90 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
+
+Esta casa independiente tiene 90 m² habitables, 3 dormitorios y 2 baños con ducha y WC. Está lista para entrar a vivir e incluye una cocina totalmente equipada, un salón de 25 m² con estufa de leña y calefacción central de gasóleo. Una terraza de madera orientada al sureste y un jardín llano rodean la casa, con un granero de madera de 30 m², un cobertizo de 19 m² con tejado metálico y un cobertizo de jardín de 18 m². Hay tiendas y colegios cerca, y la fosa séptica se instaló recientemente. Precio 130.800 €, unos 1.453 €/m².
+
+https://realhunt.co/es/deal/fr-chamberet-detached-house-barn-garden-130k
 
 ### Casa adosada restaurada de 2 dormitorios con jardín y chimenea en Bourbonne-les-Bains, Haute-Marne
 

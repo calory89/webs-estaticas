@@ -10,19 +10,19 @@
     "ccyBand": 20,
     "gband": 5,
     "band": 59,
-    "feature": 208,
+    "feature": 206,
     "setting": 23,
     "area": 16,
-    "beds": 38,
+    "beds": 37,
     "ptype": 13,
-    "regionBand": 67,
+    "regionBand": 68,
     "near": 15,
-    "region": 50,
+    "region": 51,
     "combo": 49,
-    "town": 8
+    "town": 9
    },
    "by_country": {
-    "france": 73,
+    "france": 76,
     "denmark": 53,
     "spain": 88,
     "united-states": 42,
@@ -37,8 +37,8 @@
     "netherlands": 6,
     "bulgaria": 13,
     "switzerland": 6,
-    "colombia": 9,
     "finland": 9,
+    "colombia": 6,
     "mexico": 6,
     "romania": 8,
     "united-kingdom": 3,
@@ -54,9 +54,9 @@
     "thailand": 1,
     "all countries": 66
    },
-   "homes": 1362,
-   "homes_with_title": 1362,
-   "not_published": 289,
+   "homes": 1359,
+   "homes_with_title": 1359,
+   "not_published": 287,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -119,14 +119,6 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-100000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -183,16 +175,12 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/france/charente-maritime",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/estonia",
+     "why": "buying rules of estonia not translated"
     },
     {
-     "path": "/homes/france/charente/nanteuil-en-vallee",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/homes/france/limousin/under-80000",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/estonia/under-100000",
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/france/under-50000",
@@ -297,6 +285,18 @@
     {
      "path": "/homes/switzerland/valais/under-80000",
      "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-kingdom/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-states/pennsylvania/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/apartments-under-100000-in-sweden",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -310,9 +310,9 @@
     "band": 60,
     "setting": 23,
     "area": 16,
-    "beds": 40,
+    "beds": 39,
     "ptype": 13,
-    "regionBand": 70,
+    "regionBand": 71,
     "region": 54,
     "town": 9
    },
@@ -321,7 +321,7 @@
     "denmark": 34,
     "spain": 54,
     "united-states": 24,
-    "italy": 48,
+    "italy": 49,
     "greece": 17,
     "sweden": 13,
     "poland": 3,
@@ -332,8 +332,8 @@
     "netherlands": 4,
     "bulgaria": 6,
     "switzerland": 5,
-    "colombia": 5,
     "finland": 3,
+    "colombia": 4,
     "mexico": 5,
     "romania": 3,
     "united-kingdom": 2,
@@ -349,9 +349,9 @@
     "thailand": 1,
     "all countries": 9
    },
-   "homes": 1362,
-   "homes_with_title": 1362,
-   "not_published": 166,
+   "homes": 1359,
+   "homes_with_title": 1359,
+   "not_published": 165,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -384,14 +384,6 @@
     {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
      "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-100000",
-     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/tunisia",
@@ -434,8 +426,12 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/italy/tuscany/under-80000",
-     "why": "over the page budget of the language (340)"
+     "path": "/homes/estonia",
+     "why": "buying rules of estonia not translated"
+    },
+    {
+     "path": "/homes/estonia/under-100000",
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/italy/under-20000",
@@ -592,6 +588,10 @@
     {
      "path": "/homes/france/haute-marne",
      "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/haute-vienne/under-100000",
+     "why": "over the page budget of the language (340)"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -604,19 +604,19 @@
     "ccyBand": 20,
     "gband": 5,
     "band": 59,
-    "feature": 208,
+    "feature": 206,
     "setting": 23,
     "area": 16,
-    "beds": 38,
+    "beds": 37,
     "ptype": 13,
-    "regionBand": 67,
+    "regionBand": 68,
     "near": 15,
-    "region": 50,
+    "region": 51,
     "combo": 49,
-    "town": 8
+    "town": 9
    },
    "by_country": {
-    "france": 73,
+    "france": 76,
     "denmark": 53,
     "spain": 88,
     "united-states": 42,
@@ -631,8 +631,8 @@
     "netherlands": 6,
     "bulgaria": 13,
     "switzerland": 6,
-    "colombia": 9,
     "finland": 9,
+    "colombia": 6,
     "mexico": 6,
     "romania": 8,
     "united-kingdom": 3,
@@ -648,9 +648,9 @@
     "thailand": 1,
     "all countries": 66
    },
-   "homes": 1362,
-   "homes_with_title": 1362,
-   "not_published": 289,
+   "homes": 1359,
+   "homes_with_title": 1359,
+   "not_published": 287,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -713,14 +713,6 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-100000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -777,16 +769,12 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/france/charente-maritime",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/estonia",
+     "why": "buying rules of estonia not translated"
     },
     {
-     "path": "/homes/france/charente/nanteuil-en-vallee",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/homes/france/limousin/under-80000",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/estonia/under-100000",
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/homes/france/under-50000",
@@ -891,6 +879,18 @@
     {
      "path": "/homes/switzerland/valais/under-80000",
      "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-kingdom/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/homes/united-states/pennsylvania/under-150000",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/apartments-under-100000-in-sweden",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -926,14 +926,14 @@
     "japan": 32,
     "portugal": 20,
     "canada": 18,
-    "germany": 7,
+    "germany": 8,
     "netherlands": 6,
     "bulgaria": 11,
-    "switzerland": 5,
-    "colombia": 7,
+    "switzerland": 6,
     "finland": 8,
+    "colombia": 4,
     "mexico": 6,
-    "romania": 7,
+    "romania": 8,
     "united-kingdom": 3,
     "uruguay": 3,
     "dominican-republic": 1,
@@ -947,9 +947,9 @@
     "thailand": 1,
     "all countries": 66
    },
-   "homes": 1362,
-   "homes_with_title": 1362,
-   "not_published": 309,
+   "homes": 1359,
+   "homes_with_title": 1359,
+   "not_published": 307,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -1012,14 +1012,6 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-100000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -1076,16 +1068,12 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/cheap-houses/with-garden-in-germany",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/estonia",
+     "why": "buying rules of estonia not translated"
     },
     {
-     "path": "/cheap-houses/with-garden-in-romania",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-switzerland",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/estonia/under-100000",
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/cheap-houses/with-garden-under-100000-in-poland",
@@ -1105,6 +1093,10 @@
     },
     {
      "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-colombia",
      "why": "over the page budget of the language (620)"
     },
     {
@@ -1133,10 +1125,6 @@
     },
     {
      "path": "/homes/canada/nova-scotia/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/colombia/3-bedroom",
      "why": "over the page budget of the language (620)"
     },
     {
@@ -1189,6 +1177,18 @@
     },
     {
      "path": "/homes/italy/lazio/under-50000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/sicily/under-50000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/tuscany/under-80000",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1225,14 +1225,14 @@
     "japan": 32,
     "portugal": 20,
     "canada": 18,
-    "germany": 7,
+    "germany": 8,
     "netherlands": 6,
     "bulgaria": 11,
-    "switzerland": 5,
-    "colombia": 7,
+    "switzerland": 6,
     "finland": 8,
+    "colombia": 4,
     "mexico": 6,
-    "romania": 7,
+    "romania": 8,
     "united-kingdom": 3,
     "uruguay": 3,
     "dominican-republic": 1,
@@ -1246,9 +1246,9 @@
     "thailand": 1,
     "all countries": 66
    },
-   "homes": 1362,
-   "homes_with_title": 1362,
-   "not_published": 309,
+   "homes": 1359,
+   "homes_with_title": 1359,
+   "not_published": 307,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -1311,14 +1311,6 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-100000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -1375,16 +1367,12 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/cheap-houses/with-garden-in-germany",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/estonia",
+     "why": "buying rules of estonia not translated"
     },
     {
-     "path": "/cheap-houses/with-garden-in-romania",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-switzerland",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/estonia/under-100000",
+     "why": "buying rules of estonia not translated"
     },
     {
      "path": "/cheap-houses/with-garden-under-100000-in-poland",
@@ -1404,6 +1392,10 @@
     },
     {
      "path": "/cheap-houses/with-olive-trees-or-vines-in-portugal",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-colombia",
      "why": "over the page budget of the language (620)"
     },
     {
@@ -1432,10 +1424,6 @@
     },
     {
      "path": "/homes/canada/nova-scotia/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/colombia/3-bedroom",
      "why": "over the page budget of the language (620)"
     },
     {
@@ -1489,15 +1477,27 @@
     {
      "path": "/homes/italy/lazio/under-50000",
      "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/liguria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/sicily/under-50000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/tuscany/under-80000",
+     "why": "over the page budget of the language (620)"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 652,
-  "spanish_pages_linked": 652
+  "english_pages_linked": 650,
+  "spanish_pages_linked": 650
  },
- "home_pages_linked": 2620,
+ "home_pages_linked": 2614,
  "failures": []
 }

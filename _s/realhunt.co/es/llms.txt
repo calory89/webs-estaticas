@@ -2,7 +2,7 @@
 
 > RealHunt publica casas baratas en venta en todo el mundo (la mayoría por menos de 100.000 €), revisadas una a una por una persona y calificadas de 70 a 98 frente a todas las demás casas de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original.
 
-Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-04 23:48 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
+Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-05 22:49 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
 
 ## Páginas principales
 
@@ -43,7 +43,7 @@ Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado
 - [Casas en venta en Francia (293, desde 39.000 €)](https://realhunt.co/es/homes/france)
 - [Casas en venta en Dinamarca (277, desde 26.700 €)](https://realhunt.co/es/homes/denmark)
 - [Casas en venta en España (165, desde 39.000 €)](https://realhunt.co/es/homes/spain)
-- [Viviendas en venta en Estados Unidos (113, desde 65.428 €)](https://realhunt.co/es/homes/united-states)
+- [Viviendas en venta en Estados Unidos (111, desde 65.428 €)](https://realhunt.co/es/homes/united-states)
 - [Casas en venta en Italia (108, desde 12.000 €)](https://realhunt.co/es/homes/italy)
 
 ### Para los gastos de compra
@@ -119,8 +119,8 @@ Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado
 - [Casas en venta en Colombia](https://realhunt.co/es/homes/colombia): 9 casas. Texto: https://realhunt.co/es/homes/colombia.md
 - [Casas en venta en el Reino Unido](https://realhunt.co/es/homes/united-kingdom): 8 casas. Texto: https://realhunt.co/es/homes/united-kingdom.md
 - [Casas en venta en Uruguay](https://realhunt.co/es/homes/uruguay): 7 casas. Texto: https://realhunt.co/es/homes/uruguay.md
-- [Casas en venta en Túnez](https://realhunt.co/es/homes/tunisia): 7 casas. Texto: https://realhunt.co/es/homes/tunisia.md
 - [Casas en venta en Bolivia](https://realhunt.co/es/homes/bolivia): 7 casas. Texto: https://realhunt.co/es/homes/bolivia.md
+- [Casas en venta en Túnez](https://realhunt.co/es/homes/tunisia): 7 casas. Texto: https://realhunt.co/es/homes/tunisia.md
 - [Casas en venta en Rumanía](https://realhunt.co/es/homes/romania): 7 casas. Texto: https://realhunt.co/es/homes/romania.md
 - [Casas en venta en Sudáfrica](https://realhunt.co/es/homes/south-africa): 5 casas. Texto: https://realhunt.co/es/homes/south-africa.md
 - [Pisos en venta en la República Dominicana](https://realhunt.co/es/homes/dominican-republic): 5 casas. Texto: https://realhunt.co/es/homes/dominican-republic.md
@@ -129,7 +129,7 @@ Hoy: 1403 casas en 34 países (un país cuenta a partir de 3 casas). Actualizado
 - [Casas en venta en Eslovenia](https://realhunt.co/es/homes/slovenia): 5 casas. Texto: https://realhunt.co/es/homes/slovenia.md
 - [Casas en venta en Turquía](https://realhunt.co/es/homes/turkey): 4 casas. Texto: https://realhunt.co/es/homes/turkey.md
 - [Casas en venta en Brasil](https://realhunt.co/es/homes/brazil): 4 casas. Texto: https://realhunt.co/es/homes/brazil.md
-- [Viviendas en venta en Irlanda](https://realhunt.co/es/homes/ireland): 4 casas. Texto: https://realhunt.co/es/homes/ireland.md
 - [Casas en venta en Tailandia](https://realhunt.co/es/homes/thailand): 4 casas. Texto: https://realhunt.co/es/homes/thailand.md
+- [Viviendas en venta en Irlanda](https://realhunt.co/es/homes/ireland): 4 casas. Texto: https://realhunt.co/es/homes/ireland.md
 - [Casas en venta en Estonia](https://realhunt.co/es/homes/estonia): 3 casas. Texto: https://realhunt.co/es/homes/estonia.md
 - [Casas en venta en la República Checa](https://realhunt.co/es/homes/czech-republic): 3 casas. Texto: https://realhunt.co/es/homes/czech-republic.md

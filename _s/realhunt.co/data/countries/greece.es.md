@@ -1,8 +1,8 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 4 de diciembre de 2026, RealHunt publica 68 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 68 casas es de 130.000 € (1.397 € por m², calculado con las 67 casas de superficie conocida); la más barata cuesta 68.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 5 de diciembre de 2026, RealHunt publica 68 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 68 casas es de 130.000 € (1.397 € por m², calculado con las 67 casas de superficie conocida); la más barata cuesta 68.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 4 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 | Impuestos y gastos de compra | 5,5–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los compradores de fuera de la UE y EFTA necesitan un permiso para comprar en zonas fronterizas designadas (partes del norte de Grecia e islas del Egeo oriental como el Dodecaneso y Rodas). El gobierno ha anunciado un impuesto de transferencia del 15% para compradores no comunitarios de viviendas a partir del 1 de enero de 2027, aún no definitivo en septiembre de 2026. |
 | Impuesto anual sobre la vivienda | Quienes son propietarios a 1 de enero pagan el impuesto unificado sobre la propiedad (ENFIA), calculado por inmueble según su ubicación, superficie, antigüedad y valor oficial de la zona, con un recargo si el total de inmuebles en Grecia supera 500.000 €. |
-| Fecha de estas cifras | 4 de diciembre de 2026 |
+| Fecha de estas cifras | 5 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -72,14 +72,6 @@ Casa de dos plantas y 116 m² en Vasilitsi, en el extremo sur de la península d
 
 https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k
 
-### Casa renovada de 3 dormitorios con jardín y chimenea en Mikropoli, Drama
-
-80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-29
-
-Esta casa independiente fue construida antes de 1955, totalmente renovada en 1986 y ha sido pintada. Se distribuye en dos niveles conectados por una escalera interior y ofrece 148 m² de superficie. En el interior hay tres dormitorios con armarios, dos salas de estar, una cocina equipada con electrodomésticos, un baño y un trastero. La propiedad luminosa, con orientación doble, cuenta con chimenea, marcos de ventana de madera, suelos de madera y baldosa, y calefacción independiente de gasóleo. Está situada en una parcela de 830 m² con un jardín grande, está totalmente equipada y se encuentra disponible de inmediato. Precio €80.000, unos €541/m².
-
-https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k
-
 ### Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama
 
 80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-28
@@ -87,6 +79,14 @@ https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k
 Esta casa independiente totalmente reformada es anterior a 1955 y se distribuye en dos plantas conectadas por una escalera interior. Tiene tres dormitorios con armarios, dos salones, una cocina equipada con electrodomésticos y un baño. Entre sus extras destacan un jardín amplio, una chimenea, un trastero y una parcela de 830 m². Dispone de calefacción independiente de gasóleo. Está disponible de inmediato. Precio 80.000 €, unos 541 €/m².
 
 https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
+
+### Casa renovada de 3 dormitorios con jardín y chimenea en Mikropoli, Drama
+
+80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-29
+
+Esta casa independiente fue construida antes de 1955, totalmente renovada en 1986 y ha sido pintada. Se distribuye en dos niveles conectados por una escalera interior y ofrece 148 m² de superficie. En el interior hay tres dormitorios con armarios, dos salas de estar, una cocina equipada con electrodomésticos, un baño y un trastero. La propiedad luminosa, con orientación doble, cuenta con chimenea, marcos de ventana de madera, suelos de madera y baldosa, y calefacción independiente de gasóleo. Está situada en una parcela de 830 m² con un jardín grande, está totalmente equipada y se encuentra disponible de inmediato. Precio €80.000, unos €541/m².
+
+https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k
 
 ### Casa reformada de 3 dormitorios con terraza y vistas a la montaña en Katsidoni, Lasithi
 
@@ -256,14 +256,6 @@ Esta casa de dos plantas se construyó en 1995 y se encuentra en una zona tranqu
 
 https://realhunt.co/es/deal/gr-varnavas-sea-view-two-storey-house-120k
 
-### Casa de piedra con vistas al mar y patio privado en Ano Manna, Syros
-
-130.000 € · Ano Manna, Syros · 85 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-27
-
-Esta casa independiente de piedra de 85 m² está en buen estado y conserva su carácter tradicional. Cuenta con salón, cocina, dos dormitorios y un baño, además de una zona cubierta semiexterior, un WC exterior, un trastero y un aljibe. El patio privado tiene espacio para una zona de estar y comedor al aire libre, y la casa tiene vistas al mar. Dispone de calefacción central de gasóleo con radiadores, doble acristalamiento, alcantarillado público y una parcela de 151 m² con acceso desde la carretera, cerca de colegios locales. Precio 130.000 €, unos 1.529 €/m².
-
-https://realhunt.co/es/deal/gr-ano-manna-stone-detached-house-sea-views-130k
-
 ### Casa unifamiliar renovada de 3 dormitorios con chimenea y terreno en Kainourgio, Phthiotis
 
 130.000 € · Kainourgio, Phthiotis · 112 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-28
@@ -271,6 +263,14 @@ https://realhunt.co/es/deal/gr-ano-manna-stone-detached-house-sea-views-130k
 Esta casa unifamiliar renovada está lista para entrar a vivir, con la estructura en buen estado. Tiene tres dormitorios, un salón-cocina abierto y un baño. Incluye chimenea, una parcela de unos 300 m², una plaza de aparcamiento al aire libre y un trastero independiente de 20 m². La vivienda cuenta con calefacción individual de gasoil y cuatro unidades de aire acondicionado. La playa está a unos 2,3 km, la autopista E75 a unos 3 km y el aeropuerto de Nea Anchialos a unos 114 km. Precio 130.000 €, unos 1.161 €/m².
 
 https://realhunt.co/es/deal/gr-kainourgio-renovated-detached-house-fireplace-130k
+
+### Casa de piedra con vistas al mar y patio privado en Ano Manna, Syros
+
+130.000 € · Ano Manna, Syros · 85 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-27
+
+Esta casa independiente de piedra de 85 m² está en buen estado y conserva su carácter tradicional. Cuenta con salón, cocina, dos dormitorios y un baño, además de una zona cubierta semiexterior, un WC exterior, un trastero y un aljibe. El patio privado tiene espacio para una zona de estar y comedor al aire libre, y la casa tiene vistas al mar. Dispone de calefacción central de gasóleo con radiadores, doble acristalamiento, alcantarillado público y una parcela de 151 m² con acceso desde la carretera, cerca de colegios locales. Precio 130.000 €, unos 1.529 €/m².
+
+https://realhunt.co/es/deal/gr-ano-manna-stone-detached-house-sea-views-130k
 
 ### Villa de piedra tradicional de 3 dormitorios con estudio y vistas en Exo Apidi, Creta
 
@@ -448,14 +448,6 @@ Esta casa, construida en 1998, está en buen estado y se encuentra en la planta 
 
 https://realhunt.co/es/deal/gr-eretria-good-condition-ground-floor-house-108k
 
-### Casa de planta baja de 2 dormitorios con vistas y calefacción de leña en Milies, Pelion, Magnesia
-
-125.000 € · Milies, Pelion, Magnesia · 61 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
-
-Construida en 1997 y en buen estado, esta casa independiente de planta baja tiene 61 m² de superficie habitable. Cuenta con dos dormitorios, un baño, cocina y salón, con marcos de ventana de madera, suelos de baldosa y calefacción por estufa. La parcela de 170 m² da a la calle, es ventilada y tiene vistas bonitas, y está cerca de un colegio y una iglesia. Se accede por un camino tradicional pavimentado, y hay playas de aguas turquesa cerca. Precio 125.000 €, unos 2.049 €/m².
-
-https://realhunt.co/es/deal/gr-milies-ground-floor-detached-house-views-125k
-
 ### Casa en buen estado con chimenea y jardín en Foniskaria, Acaya, Grecia Occidental
 
 125.000 € · Foniskaria, Achaea, Western Greece · 82 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-11-28
@@ -463,6 +455,14 @@ https://realhunt.co/es/deal/gr-milies-ground-floor-detached-house-views-125k
 Esta casa en buen estado fue construida en 1960 y ofrece 82 metros cuadrados de superficie habitable. Tiene un dormitorio, un baño, un salón con chimenea y una cocina abierta al salón. La parcela de 4.087,87 metros cuadrados incluye 150 olivos, 100 limoneros, almacenes, gallineros y un depósito, además de jardín y dos plazas de aparcamiento. Cuenta con calefacción central de gasóleo y aire acondicionado. Precio 125.000 €, unos 1.524 €/m².
 
 https://realhunt.co/es/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k
+
+### Casa de planta baja de 2 dormitorios con vistas y calefacción de leña en Milies, Pelion, Magnesia
+
+125.000 € · Milies, Pelion, Magnesia · 61 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
+
+Construida en 1997 y en buen estado, esta casa independiente de planta baja tiene 61 m² de superficie habitable. Cuenta con dos dormitorios, un baño, cocina y salón, con marcos de ventana de madera, suelos de baldosa y calefacción por estufa. La parcela de 170 m² da a la calle, es ventilada y tiene vistas bonitas, y está cerca de un colegio y una iglesia. Se accede por un camino tradicional pavimentado, y hay playas de aguas turquesa cerca. Precio 125.000 €, unos 2.049 €/m².
+
+https://realhunt.co/es/deal/gr-milies-ground-floor-detached-house-views-125k
 
 ### Casita nueva de 2025 con porche de pérgola a 400 m del mar en Calcídica
 

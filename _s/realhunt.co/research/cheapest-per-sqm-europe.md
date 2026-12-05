@@ -2,9 +2,9 @@
 
 The home with the lowest asking price per square metre in Europe on RealHunt is 1926 character home with a full home spa, sauna and geothermal heating in Bjurholm, Västerbotten, Sweden: €99,000 for 680 m², €146/m². By country, the lowest median price per m² is in Estonia (€401/m²), Finland (€516/m²), Romania (€539/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 1,105 homes in 20 European countries whose listing gives a size of at least 20 m², each checked by a person, 4 December 2026.
+From 1,105 homes in 20 European countries whose listing gives a size of at least 20 m², each checked by a person, 5 December 2026.
 
-Updated 4 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.csv
+Updated 5 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.csv
 
 ## The table
 
@@ -49,7 +49,7 @@ Updated 4 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest
 | Germany | 18 | €1,078 | €741 |
 | Poland | 35 | €1,122 | €450 |
 | Italy | 90 | €1,138 | €204 |
-| Spain | 168 | €1,232 | €246 |
+| Spain | 168 | €1,231 | €246 |
 | Portugal | 37 | €1,264 | €269 |
 | Greece | 67 | €1,397 | €425 |
 | Czech Republic | 3 | €1,464 | €1,091 |

@@ -1,8 +1,8 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 4 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 7 homes this is a small sample, so the median for Romania is a rough guide.
+On 5 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 7 homes this is a small sample, so the median for Romania is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/romania · Updated 4 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/romania · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
 | Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before. |
-| Date of these figures | 4 December 2026 |
+| Date of these figures | 5 December 2026 |
 
 ## Costs and taxes
 
@@ -52,14 +52,6 @@ Fully renovated house in Vașcău, with the interior renovated in 2018 and the e
 
 https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k
 
-### Well-maintained 3-bedroom house with garden and cellar in Mașloc, Timiș
-
-€95,000 · Mașloc, Timiș · 200 m² · 3 bedrooms · RealHunt score 94 · added 2026-11-29
-
-This well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot. The fully furnished and equipped kitchen measures about 50 m², and there are four rooms with parquet flooring and tiled stoves, reached through a veranda-style hallway. Heating comes from a pellet-fired boiler with radiators, and a new sheet-metal roof and double-glazed PVC windows add to its condition. The paved courtyard of about 300 m² provides parking, and the property includes a garage, a summer kitchen with an attic, and a rustic cellar accessed from one of the rooms. A large garden with fruit trees and grapevines leaves room for vegetables, sheds or workshops, subject to regulations. Asking €95,000, about €475/m².
-
-https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
-
 ### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
 
 €89,000 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
@@ -67,6 +59,14 @@ https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
 This well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space. Each room has parquet flooring and its own tiled stove, reached through a veranda-style hallway. Outside, you will find a large garden with fruit trees and grapevines, a paved courtyard, a garage, a summer kitchen with an attic and a terrace. A rustic cellar is accessed from one of the rooms. Heating is provided by a pellet boiler with radiators, and the windows are double glazed PVC. Asking €89,000, about €539/m².
 
 https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k
+
+### Well-maintained 3-bedroom house with garden and cellar in Mașloc, Timiș
+
+€89,000 · Mașloc, Timiș · 200 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-29
+
+This well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot. The fully furnished and equipped kitchen measures about 50 m², and there are four rooms with parquet flooring and tiled stoves, reached through a veranda-style hallway. Heating comes from a pellet-fired boiler with radiators, and a new sheet-metal roof and double-glazed PVC windows add to its condition. The paved courtyard of about 300 m² provides parking, and the property includes a garage, a summer kitchen with an attic, and a rustic cellar accessed from one of the rooms. A large garden with fruit trees and grapevines leaves room for vegetables, sheds or workshops, subject to regulations. Asking €95,000, about €475/m².
+
+https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
 
 ### Move-in-ready 3-bedroom house with garage and lake in Lechința, Mureș County
 

@@ -2,9 +2,9 @@
 
 Among the 59 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); South Jutland, Denmark (90, median price €106,500); North Jutland, Denmark (89, median price €100,400).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 4 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 5 December 2026.
 
-Updated 4 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 5 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 

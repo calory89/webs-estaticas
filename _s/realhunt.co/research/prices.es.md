@@ -2,9 +2,9 @@
 
 Entre los 16 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Japón (340 €/m²), Bulgaria (690 €/m²) y Suecia (701 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Japón (49.680 €) y Alemania (55.000 €).
 
-Medianas de 1.403 anuncios en 34 países, revisados uno a uno por una persona, a 4 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 1.403 anuncios en 34 países, revisados uno a uno por una persona, a 5 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
-Actualizado el 4 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
+Actualizado el 5 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
 ## La tabla
 
@@ -30,7 +30,7 @@ Actualizado el 4 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Alemania | 18 | 55.000 € | 1.078 € | 18 | 54 m² | 40.000 € | 199.000 € | 7 | 80 |
 | Polonia | 35 | 75.398 € | 1.122 € | 35 | 65 m² | 49.707 € | 226.337 € | 21 | 86 |
 | Italia | 108 | 97.000 € | 1.138 € | 90 | 86 m² | 12.000 € | 215.000 € | 27 | 82 |
-| España | 171 | 125.000 € | 1.232 € | 168 | 96 m² | 39.000 € | 348.000 € | 44 | 84 |
+| España | 171 | 125.000 € | 1.231 € | 168 | 96 m² | 39.000 € | 348.000 € | 44 | 84 |
 | Tailandia (muestra pequeña) | 4 | 76.700 € | 1.237 € | 4 | 140 m² | 60.392 € | 139.500 € | 3 | 92 |
 | Portugal | 37 | 142.900 € | 1.264 € | 37 | 110 m² | 48.000 € | 200.000 € | 18 | 83 |
 | México | 12 | 98.621 € | 1.354 € | 12 | 78 m² | 50.575 € | 216.600 € | 5 | 86 |

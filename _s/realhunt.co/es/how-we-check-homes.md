@@ -4,23 +4,23 @@ Cómo trabaja RealHunt
 
 Cada noche un programa abre el anuncio original de cada casa y anota lo que encuentra. Una casa se marca como que ya no está a la venta solo cuando el anuncio aparece retirado dos días distintos, o cuando un visitante avisa. Cuando el programa no puede leer un anuncio, lo revisa una persona a mano, y una casa que nadie ha podido confirmar en 30 días lleva un aviso en su página.
 
-Actualizado el 4 de diciembre de 2026
+Actualizado el 5 de diciembre de 2026
 
 ### Las cifras de hoy
 
 Qué | Casas
 Casas en RealHunt hoy | 1.403
-Anuncio confirmado en los últimos 30 días | 1.071
-Última lectura: anuncio publicado | 970
-Última lectura: anuncio retirado | 58
-Última lectura: el portal bloqueó el programa | 317
-Última lectura: sin respuesta | 23
+Anuncio confirmado en los últimos 30 días | 1.082
+Última lectura: anuncio publicado | 1.000
+Última lectura: anuncio retirado | 63
+Última lectura: el portal bloqueó el programa | 304
+Última lectura: sin respuesta | 1
 Aún sin leer por el programa, o ilegibles (publicaciones en redes) | 35
-Marcadas como que ya no están a la venta | 41
-Con el aviso «no hemos podido confirmar que siga a la venta» | 314
+Marcadas como que ya no están a la venta | 44
+Con el aviso «no hemos podido confirmar que siga a la venta» | 304
 Con una revisión fechada por una persona en su página | 4
 
-Calculado con las casas de la web a 4 de diciembre de 2026. «Última lectura» es el resultado de la última vez que el programa abrió el anuncio.
+Calculado con las casas de la web a 5 de diciembre de 2026. «Última lectura» es el resultado de la última vez que el programa abrió el anuncio.
 
 ### 1. La revisión nocturna lee cada anuncio
 
@@ -63,4 +63,4 @@ Los anuncios cambian cada día y una revisión de anoche puede estar desfasada e
 - [Política editorial](https://realhunt.co/es/editorial-policy)
 
 ---
-Fuente: https://realhunt.co/es/how-we-check-homes (RealHunt, 2026-12-04)
+Fuente: https://realhunt.co/es/how-we-check-homes (RealHunt, 2026-12-05)

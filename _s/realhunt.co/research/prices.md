@@ -2,9 +2,9 @@
 
 Among the 16 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in Japan (€340/m²), Bulgaria (€690/m²), Sweden (€701/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Japan (€49,680) and Germany (€55,000).
 
-Medians of 1,403 listings in 34 countries, each checked by a person, on 4 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 1,403 listings in 34 countries, each checked by a person, on 5 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
-Updated 4 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
+Updated 5 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
 ## The table
 
@@ -30,7 +30,7 @@ Updated 4 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 | Germany | 18 | €55,000 | €1,078 | 18 | 54 m² | €40,000 | €199,000 | 7 | 80 |
 | Poland | 35 | €75,398 | €1,122 | 35 | 65 m² | €49,707 | €226,337 | 21 | 86 |
 | Italy | 108 | €97,000 | €1,138 | 90 | 86 m² | €12,000 | €215,000 | 27 | 82 |
-| Spain | 171 | €125,000 | €1,232 | 168 | 96 m² | €39,000 | €348,000 | 44 | 84 |
+| Spain | 171 | €125,000 | €1,231 | 168 | 96 m² | €39,000 | €348,000 | 44 | 84 |
 | Thailand (small sample) | 4 | €76,700 | €1,237 | 4 | 140 m² | €60,392 | €139,500 | 3 | 92 |
 | Portugal | 37 | €142,900 | €1,264 | 37 | 110 m² | €48,000 | €200,000 | 18 | 83 |
 | Mexico | 12 | €98,621 | €1,354 | 12 | 78 m² | €50,575 | €216,600 | 5 | 86 |

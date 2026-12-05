@@ -1,6 +1,6 @@
 # RealHunt: Panama
 
-> Homes for sale in Panama on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-04. 5 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Panama on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-05. 5 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -14,9 +14,9 @@ List last changed 3 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 6 days on RealHunt](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [CheapestNew€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 1 day on RealHunt](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
-- [Most space for the moneyNew€70,3282-bedroom house with a big patio in a quiet community in Las Cumbres, Panama CityPradera de San Lorenzo, Panama City210 m² · 2 bed · €335/m² · 1 day on RealHunt](https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
+- [Best scoreNew€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 7 days on RealHunt](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [CheapestNew€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 2 days on RealHunt](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
+- [Most space for the moneyNew€70,3282-bedroom house with a big patio in a quiet community in Las Cumbres, Panama CityPradera de San Lorenzo, Panama City210 m² · 2 bed · €335/m² · 2 days on RealHunt](https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
 
 RealHunt lists 5 houses for sale in Panama today, priced from €64,968 to €145,680. The cheapest costs €64,968: [2-bedroom house with a bohío and fruit-tree garden in El Carate, Las Tablas](https://realhunt.co/deal/pa-el-carate-house-65k-giy8), in El Carate (130 m², 2 bedrooms). The median price is €90,139 (€500/m²), against €115,000 (€1,037/m²) for the 1403 homes on RealHunt in 34 countries.
 
@@ -41,7 +41,7 @@ Top score
 Buying costs
 2–4%
 
-Data of 4 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 5 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -49,11 +49,11 @@ Data of 4 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Panama)
 
-- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 6 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [Score 93New€70,3282-bedroom house with a big patio in a quiet community in Las Cumbres, Panama CityPradera de San Lorenzo, Panama City210 m² · 2 bed · €335/m² · 1 day on RealHuntA recently painted single-storey house in the quiet Pradera de San Lorenzo community of Las Cumbres, close to schools, supermarkets and pharmacies.](https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
-- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and landSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 6 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
-- [Score 90New€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 1 day on RealHuntA single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas.](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
-- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 5 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
+- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 7 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [Score 93New€70,3282-bedroom house with a big patio in a quiet community in Las Cumbres, Panama CityPradera de San Lorenzo, Panama City210 m² · 2 bed · €335/m² · 2 days on RealHuntA recently painted single-storey house in the quiet Pradera de San Lorenzo community of Las Cumbres, close to schools, supermarkets and pharmacies.](https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
+- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and landSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 7 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
+- [Score 90New€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 2 days on RealHuntA single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas.](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
+- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 6 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
 
 ### Compare the 5 homes, cheapest first
 
@@ -131,7 +131,7 @@ By budget [Under €100,000 3](https://realhunt.co/homes/panama/under-100000) [U
 
 By feature [With a garden 4](https://realhunt.co/cheap-houses/with-garden-in-panama) [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-panama) [Under €500/m² 3](https://realhunt.co/cheap-houses/under-500-per-sqm-in-panama)
 
-By country [France 293](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 113](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 26](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Estonia 3](https://realhunt.co/homes/estonia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 293](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 111](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 26](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Estonia 3](https://realhunt.co/homes/estonia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 5 of these 5 homes were checked against the original listing in the last 30 days.
 
@@ -147,9 +147,9 @@ Source: https://realhunt.co/data/countries/panama.md
 
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 4 December 2026, RealHunt lists 5 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 5 homes is €90,139 (€500 per m², from the 5 homes with a known size); the cheapest costs €64,968 and the most expensive €145,680. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 5 homes this is a small sample, so the median for Panama is a rough guide.
+On 5 December 2026, RealHunt lists 5 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 5 homes is €90,139 (€500 per m², from the 5 homes with a known size); the cheapest costs €64,968 and the most expensive €145,680. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 5 homes this is a small sample, so the median for Panama is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/panama · Updated 4 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/panama · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
 
 ## Key facts
@@ -165,7 +165,7 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
 | Yearly property tax | Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%. |
-| Date of these figures | 4 December 2026 |
+| Date of these figures | 5 December 2026 |
 
 ## Costs and taxes
 

@@ -1,8 +1,8 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 4 de diciembre de 2026, RealHunt publica 171 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 171 casas es de 125.000 € (1.232 € por m², calculado con las 168 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 5 de diciembre de 2026, RealHunt publica 171 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 171 casas es de 125.000 € (1.231 € por m², calculado con las 168 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 4 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
 
 ## Datos clave
@@ -11,14 +11,14 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 | --- | --- |
 | Casas en RealHunt | 171 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.232 € (168 casas de superficie conocida) |
+| Precio mediano por m² | 1.231 € (168 casas de superficie conocida) |
 | Superficie mediana | 96 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 7,5–14% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, sin restricciones en la actualidad; el gobierno ha propuesto un impuesto del 100% sobre (o prohibición de) compradores no residentes no comunitarios, no promulgado. |
 | Impuesto anual sobre la vivienda | IBI 0,4-1,1% del valor catastral (municipal), más imputación de rentas en el IRPF/IRNR si no está alquilada. |
-| Fecha de estas cifras | 4 de diciembre de 2026 |
+| Fecha de estas cifras | 5 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -792,6 +792,14 @@ Construida en 2005, esta casa de campo ofrece 134 m² de superficie habitable. T
 
 https://realhunt.co/es/deal/es-sorbas-country-house-mountain-views-olive-155k
 
+### Casa de montaña amueblada de cinco dormitorios con vistas a Ubiñas en Quirós, Asturias
+
+159.000 € · Ricabo, Quirós, Asturias · 145 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-11-18
+
+Una casa de 145 m² en el pueblo de Ricabo, dentro del Parque Natural Las Ubiñas-La Mesa, con una terraza de patio mirando directamente a los picos. Renovada interiormente con cableado y tuberías rehecha y un calentador de agua nuevo, y vendida amueblada. Planta baja con sala de estar y chimenea, cocina, un dormitorio, baño, bodega y taller, tres dormitorios más y una segunda sala de estar arriba, más una buhardilla. Un garaje cerrado y una parcela cercana con huerta están incluidos. Radiadores están instalados pero la calefacción aún no está conectada. Pola de Lena está a aproximadamente 20 minutos de distancia.
+
+https://realhunt.co/es/deal/es-asturias-quiros-ricabo-mountain-house-180k
+
 ### Casa de pueblo con piscina privada y terraza cubierta en Monòver, Alicante
 
 164.995 € · Monòver, Alicante · 176 m² · 6 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
@@ -823,14 +831,6 @@ https://realhunt.co/es/deal/es-la-caleta-170k-006586
 Este cortijo tiene dos dormitorios, un baño con ducha y 152 m2 de superficie habitable. La cocina y el salón forman una única zona diáfana con chimenea, y en la fachada principal hay una amplia terraza cubierta. Junto a la casa se encuentra una piscina privada, en una parcela completamente llana y vallada con amplias vistas al paisaje. Huércal-Overa está a 10 minutos en coche, y los últimos 200 metros se recorren por una pista de tierra bien mantenida. La vivienda cuenta con agua de red y electricidad solar. Precio 175.000 €, unos 1.151 €/m².
 
 https://realhunt.co/es/deal/es-huercal-overa-farmhouse-pool-views-fireplace-175k
-
-### Casa de montaña amueblada de cinco dormitorios con vistas a Ubiñas en Quirós, Asturias
-
-180.000 € · Ricabo, Quirós, Asturias · 145 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-11-18
-
-Una casa de 145 m² en el pueblo de Ricabo, dentro del Parque Natural Las Ubiñas-La Mesa, con una terraza de patio mirando directamente a los picos. Renovada interiormente con cableado y tuberías rehecha y un calentador de agua nuevo, y vendida amueblada. Planta baja con sala de estar y chimenea, cocina, un dormitorio, baño, bodega y taller, tres dormitorios más y una segunda sala de estar arriba, más una buhardilla. Un garaje cerrado y una parcela cercana con huerta están incluidos. Radiadores están instalados pero la calefacción aún no está conectada. Pola de Lena está a aproximadamente 20 minutos de distancia.
-
-https://realhunt.co/es/deal/es-asturias-quiros-ricabo-mountain-house-180k
 
 ### Apartamento con vistas al mar junto al puerto deportivo, con terraza en esquina y piscina climatizada
 

@@ -1,8 +1,8 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 4 de diciembre de 2026, RealHunt publica 5 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 5 casas es de 42.947 € (303 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 41.764 € y la más cara, 85.423 €. Con 5 casas la muestra es pequeña, así que la mediana de Sudáfrica es solo orientativa.
+A 5 de diciembre de 2026, RealHunt publica 5 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 5 casas es de 42.947 € (303 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 41.764 € y la más cara, 85.423 €. Con 5 casas la muestra es pequeña, así que la mediana de Sudáfrica es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 4 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: h
 | Superficie mediana | 141 m² |
 | La más barata y la más cara | 41.764 € · 85.423 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
-| Fecha de estas cifras | 4 de diciembre de 2026 |
+| Fecha de estas cifras | 5 de diciembre de 2026 |
 
 ## Las 5 casas, de mejor a peor nota
 

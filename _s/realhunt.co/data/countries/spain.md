@@ -1,8 +1,8 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 4 December 2026, RealHunt lists 171 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 171 homes is €125,000 (€1,232 per m², from the 168 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 5 December 2026, RealHunt lists 171 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 171 homes is €125,000 (€1,231 per m², from the 168 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/spain · Updated 4 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/spain · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
 
 ## Key facts
@@ -11,14 +11,14 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 | --- | --- |
 | Homes on RealHunt | 171 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,232 (168 homes with a known size) |
+| Median price per m² | €1,231 (168 homes with a known size) |
 | Median size | 96 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 7.5–14% of the price (as of 2026) |
 | Can foreigners buy? | Yes, no restrictions at present; the government has proposed a 100% tax on (or ban for) non-EU non-resident buyers, not enacted. |
 | Yearly property tax | IBI 0.4-1.1% of cadastral value (municipal), plus imputed income tax on unlet homes. |
-| Date of these figures | 4 December 2026 |
+| Date of these figures | 5 December 2026 |
 
 ## Costs and taxes
 
@@ -792,6 +792,14 @@ Built in 2005, this country house offers 134 m² of living space. It has three b
 
 https://realhunt.co/deal/es-sorbas-country-house-mountain-views-olive-155k
 
+### Furnished five-bedroom mountain house with Ubiñas views in Quirós, Asturias
+
+€159,000 · Ricabo, Quirós, Asturias · 145 m² · 5 bedrooms · RealHunt score 84 · added 2026-11-18
+
+A house of 145 m2 in the village of Ricabo, inside the Las Ubiñas-La Mesa Natural Park, with a patio terrace looking straight at the peaks. Renovated inside with redone wiring and plumbing and a new water heater, and sold furnished. Ground floor with living room and fireplace, kitchen, a bedroom, bathroom, cellar and workshop, three more bedrooms and a second living room upstairs, plus an attic. A closed garage and a nearby plot with a vegetable garden are included. Radiators are in place but the heating is not yet connected. Pola de Lena is about 20 minutes away.
+
+https://realhunt.co/deal/es-asturias-quiros-ricabo-mountain-house-180k
+
 ### Village house with private pool and covered terrace in Monòver, Alicante
 
 €164,995 · Monòver, Alicante · 176 m² · 6 bedrooms · RealHunt score 84 · added 2026-11-27
@@ -823,14 +831,6 @@ https://realhunt.co/deal/es-la-caleta-170k-006586
 This farmhouse has two bedrooms, one bathroom with a shower and 152 m2 of living space. The open-plan kitchen and living room has a fireplace, and a spacious covered terrace lies at the front. A private swimming pool sits beside the house on a completely flat, fenced plot with wide views over the landscape. Huércal-Overa is a 10-minute drive away, and the last 200 meters are on a well-maintained unpaved road. The home is connected to mains water and solar electricity. Asking €175,000, about €1,151/m².
 
 https://realhunt.co/deal/es-huercal-overa-farmhouse-pool-views-fireplace-175k
-
-### Furnished five-bedroom mountain house with Ubiñas views in Quirós, Asturias
-
-€180,000 · Ricabo, Quirós, Asturias · 145 m² · 5 bedrooms · RealHunt score 84 · added 2026-11-18
-
-A house of 145 m2 in the village of Ricabo, inside the Las Ubiñas-La Mesa Natural Park, with a patio terrace looking straight at the peaks. Renovated inside with redone wiring and plumbing and a new water heater, and sold furnished. Ground floor with living room and fireplace, kitchen, a bedroom, bathroom, cellar and workshop, three more bedrooms and a second living room upstairs, plus an attic. A closed garage and a nearby plot with a vegetable garden are included. Radiators are in place but the heating is not yet connected. Pola de Lena is about 20 minutes away.
-
-https://realhunt.co/deal/es-asturias-quiros-ricabo-mountain-house-180k
 
 ### Sea-view flat by the marina with a corner terrace and heated pool
 

@@ -1,8 +1,8 @@
 # Cheap homes in Finland: key facts and every home on RealHunt
 
-On 4 December 2026, RealHunt lists 9 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 9 homes is €59,000 (€516 per m², from the 9 homes with a known size); the cheapest costs €44,900 and the most expensive €134,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026). With 9 homes this is a small sample, so the median for Finland is a rough guide.
+On 5 December 2026, RealHunt lists 9 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 9 homes is €59,000 (€516 per m², from the 9 homes with a known size); the cheapest costs €44,900 and the most expensive €134,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026). With 9 homes this is a small sample, so the median for Finland is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/finland · Updated 4 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/finland · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/finland.json · PDF: https://re
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA. |
 | Yearly property tax | Real estate tax (kiinteistövero) set every year by the municipality: in 2026, 0.41% to 1.00% of the taxable value for buildings used as a permanent home, 0.93% to 2.00% for other residential buildings such as holiday homes, and 1.30% to 2.00% for the land. |
-| Date of these figures | 4 December 2026 |
+| Date of these figures | 5 December 2026 |
 
 ## Costs and taxes
 
