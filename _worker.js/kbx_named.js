@@ -43,7 +43,7 @@ import { dldKf, wbLine, wayback as wbData, setLive as aliasLive } from './kbx_n3
 import { TB } from './kbx_strings.js';
 const ORIGIN = 'https://kolaboro.com';
 const RESERVED = new Set(['benchmark', 'reply', 'self-check', 'templates', 'index', 'index.html']);
-const CACHE_V = 'named-v180';   // v180: p53 developer records from 32 buckets (data/rg/dv/); v179: p52 review and buyer-question sections (FAQPage) on registry project, developer and district pages; v178: p51 developer records, districts, delay base rate, search, abandoned, badges, feed, MCP registry tools; v177: registry full run 12,427 (TEDUH), related projects, JSON API, Dataset LD; v176: registry stats, top developers, CSV, schema; a/an; v175: registry index pages /projects/registry/ and per market; developer-named projects carry the register id; v174: registry pages from data/rg (TEDUH completed); v173: named.json read from named.json.gz; v172: p50 B10 Malaysia TEDUH; v171: p50 B09 Brigade; v170: p50 B08 Puravankara Mahindra; v169: p50 B07 Godrej India; v168: p50 B06 Uttar Pradesh; v167: p50 B05 Haryana older; v166: p50 B04 Haryana; v165: p50 B03 Gurugram; v164: p50 B02 Gurugram; v163: p50 B01; v162: review titles (p50); v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
+const CACHE_V = 'named-v181';   // v181: registry pages render without loading named.json (fast path in handle and refresh); v180: p53 developer records from 32 buckets (data/rg/dv/); v179: p52 review and buyer-question sections (FAQPage) on registry project, developer and district pages; v178: p51 developer records, districts, delay base rate, search, abandoned, badges, feed, MCP registry tools; v177: registry full run 12,427 (TEDUH), related projects, JSON API, Dataset LD; v176: registry stats, top developers, CSV, schema; a/an; v175: registry index pages /projects/registry/ and per market; developer-named projects carry the register id; v174: registry pages from data/rg (TEDUH completed); v173: named.json read from named.json.gz; v172: p50 B10 Malaysia TEDUH; v171: p50 B09 Brigade; v170: p50 B08 Puravankara Mahindra; v169: p50 B07 Godrej India; v168: p50 B06 Uttar Pradesh; v167: p50 B05 Haryana older; v166: p50 B04 Haryana; v165: p50 B03 Gurugram; v164: p50 B02 Gurugram; v163: p50 B01; v162: review titles (p50); v161: GLEIF matches outside the developer's countries shown as possible, not confirmed (n40 k62); v160: site.css link marked for site-p.css (n40 d8); v159: overdue, moved and past-first counts from /data/on-time.json on every page; Mevacity Alanya counted in Alanya (n40 k24);
 export const OPINION_RX = /\b(scam\w*|fraud\w*|ponzi|swindl\w*|rip-?off|avoid\w*|beware|dodgy|shady|crook\w*|estafa\w*|fraude\w*|timo|timador\w*|betrug\w*|betrüg\w*|abzocke\w*|arnaque\w*|escroquer\w*|escroc\w*|oplichting|oplichter\w*|bedrog\w*)\b|мошен|обман|афер|骗局|诈骗|欺诈|احتيال|نصب/i;
 const SHARED = (globalThis.__kbJson = globalThis.__kbJson || {});
 function loadJson(env, name, ttl) {   // n40 d14: the shared copy (kbx_jget.js), not a private one
@@ -844,6 +844,10 @@ return new Response(old.body, { status: 200, headers: hh });
 }
 } catch (e) {}
 const shP = shell(pre(lang) + '/how-we-score/'); shP.catch(() => {}); if (kind === 'developers' && key) warmDev(env);
+if (kind === 'projects' && key && lang === 'en') { const rp = await rgTry(env, key);   // p53: registry pages render from the small rg store, without loading named.json
+  if (rp) { const html = await assemble(rp, lang, await shP), lm = new Date((rp.lastmod || '2026-12-03') + 'T00:00:00Z').toUTCString();
+    try { const put = fastPut(fk, html, RGV, lm); if (ctx && ctx.waitUntil) ctx.waitUntil(put.catch(() => {})); } catch (e) {}
+    return new Response(html, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'x-named-cache': 'miss-rg', 'cache-control': 'no-cache', 'last-modified': lm } }); } }
 let ix; try { ix = (kind === 'developers' && key && await dvIx(env, key).catch(() => null)) || await data(env); } catch (e) { return null; }
 const t1 = Date.now();
 let pg = await render(ix, key ? kind : 'i', key, lang, env, ctx);
@@ -860,6 +864,7 @@ const html = await assemble(pg, lang, sh), lm = new Date((pg.lastmod || '2026-11
 if (!pg.nocache) try { const put = fastPut(fk, html, await dataVer(ix, env, kind, key), lm); if (ctx && ctx.waitUntil) ctx.waitUntil(put.catch(() => {})); } catch (e) {}
 return new Response(html, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'x-named-cache': 'miss', 'cache-control': 'no-cache', 'last-modified': lm, 'server-timing': 'data;dur=' + (t1 - t0) + (ix.slice ? ';desc=slice' : '') + (DVHOW ? ', dv;desc=' + DVHOW : '') + ', render;dur=' + (t2 - t1) + ', page;dur=' + (t3 - t2) + (pg.tm ? ', ' + pg.tm : '') } });
 }
+const RGV = 'rg-' + CACHE_V;
 async function rgTry(env, key) { try { const R = await import('./kbx_rg.js'); if (/^registry(?:-|$)/.test(key)) return await R.rgIndex(env, key); const x = await R.rgGet(env, key); if (!x) return null; const rel = await R.rgRelated(env, x, key).catch(() => []); return R.rgPage(x, key, rel); } catch (e) { return null; } }
 function updLine(pg) {
 if (!pg || !pg.upd || !pg.lastmod || !iso(pg.lastmod)) return;
@@ -882,6 +887,8 @@ return (pj ? new Date().toISOString().slice(0, 10) + '|' : '') + ix.updated + '|
 }
 const fastPut = (fk, html, ver, lm) => caches.default.put(fk, new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'max-age=' + FAST_TTL, 'x-at': String(Date.now()), 'x-ver': encodeURIComponent(ver), 'x-lm': lm || '' } }));
 async function refresh(copy, fk, p, kind, key, lang, env, ctx, shell) {
+if (kind === 'projects' && key && lang === 'en') { const rp = await rgTry(env, key);   // p53
+  if (rp) return fastPut(fk, await assemble(rp, lang, await shell(pre(lang) + '/how-we-score/')), RGV, new Date((rp.lastmod || '2026-12-03') + 'T00:00:00Z').toUTCString()); }
 const ix = (kind === 'developers' && key && await dvIx(env, key).catch(() => null)) || await data(env), ver = await dataVer(ix, env, kind, key);
 if (copy.headers.get('x-ver') === encodeURIComponent(ver)) return fastPut(fk, await copy.text(), ver, copy.headers.get('x-lm'));
 let pg = await render(ix, key ? kind : 'i', key, lang, env, ctx);
