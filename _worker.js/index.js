@@ -671,9 +671,6 @@ export default {
       return new Response(JSON.stringify({ error: 'not found' }), { status: 404, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*' } });
     }
     if (host === 'kolaboro.com' && req.method === 'GET' && /^\/(?:_s\/kolaboro\.com\/)?data\/named\.json$/.test(u.pathname)) {   // p50 (3 Dec 2026): /data/named.json is stored gzipped (Pages 25 MiB file limit); readers get the same JSON
-      const pl = await env.ASSETS.fetch(new Request('https://kolaboro.com/_s/kolaboro.com/data/named.json'));   // p53: the plain file wins while it is published
-      if (pl.ok && !/html/i.test(pl.headers.get('content-type') || '')) return new Response(pl.body, { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=600', 'access-control-allow-origin': '*', 'x-kb-src': 'plain', etag: pl.headers.get('etag') || '' } });
-      try { pl.body && pl.body.cancel(); } catch (e) {}
       const g = await env.ASSETS.fetch(new Request('https://kolaboro.com/_s/kolaboro.com/data/named.json.gz'));
       if (g.ok && !/html/i.test(g.headers.get('content-type') || '')) { const enc = /gzip/i.test(g.headers.get('content-encoding') || ''), et = String(g.headers.get('etag') || '').replace(/^W\//, '').replace(/"/g, ''); return new Response(enc ? g.body : g.body.pipeThrough(new DecompressionStream('gzip')), { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=600', 'access-control-allow-origin': '*', 'x-kb-src': 'gz', ...(et ? { etag: '"gz-' + et + '"' } : {}) } }); }
     }
