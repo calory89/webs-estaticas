@@ -241,15 +241,20 @@ async function readAllPublicFirms(ctx) {
 }
 // Mejora 020 (7-dic): the whole list is also kept as one copy for 6 h; after 1 h it is still served at once
 // and refreshed in the background, so the directory and the sitemap no longer wait ~7 s every hour.
+let allFirmsInflight = null;
 async function allPublicFirms(ctx) {
   const cache = caches.default;
   const key = new Request('https://jurimatch-edge-cache.internal/all-firms/v1');
   const hit = await cache.match(key).catch(() => null);
-  const refresh = async () => {
+  // Mejora 097: requests that arrive while the list is being read wait for that one read instead of each
+  // starting their own 45 reads.
+  const refresh = () => allFirmsInflight || (allFirmsInflight = (async () => {
+    try {
     const rows = await readAllPublicFirms(ctx);
     if (rows.length) await cache.put(key, new Response(JSON.stringify({ at: Date.now(), rows }), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=21600' } })).catch(() => {});
     return rows;
-  };
+    } finally { allFirmsInflight = null; }
+  })());
   if (hit) {
     const v = await hit.json().catch(() => null);
     if (v && Array.isArray(v.rows) && v.rows.length) {
@@ -292,8 +297,13 @@ function countryGroups(listed) {
 // (up to ten reads; 2-3 s when nothing was cached). The name search stays as the fallback.
 let firmIx = null;
 let firmIxAt = 0;
-async function firmIndex(ctx) {
-  if (firmIx && Date.now() - firmIxAt < 600e3) return firmIx;
+// Mejora 098: one build of the index at a time per isolate (concurrent cold requests share it).
+let firmIxInflight = null;
+function firmIndex(ctx) {
+  if (firmIx && Date.now() - firmIxAt < 600e3) return Promise.resolve(firmIx);
+  return firmIxInflight || (firmIxInflight = buildFirmIndex(ctx).finally(() => { firmIxInflight = null; }));
+}
+async function buildFirmIndex(ctx) {
   const rows = await allPublicFirms(ctx);
   if (!rows.length) return firmIx;
   const bySlug = new Map();
@@ -415,7 +425,8 @@ async function dynamicPage(path, m, ctx) {
       d: grp.firms.length + ' law firms and legal service providers in ' + where + ' with a page on JuriMatch: client reviews, case types and websites. ' + slice.slice(0, 3).map(([f]) => String(f.firm_name).trim()).join(', ') + ' and more.',
       h1,
       lead: grp.firms.length + ' firms in ' + where + ' have a page on JuriMatch, in alphabetical order' + (pages > 1 ? ' (' + DIR_PER + ' per page)' : '') + '. Each page shows what the firm\'s records say and reviews from clients who sent it a case through JuriMatch.',
-      links: [...firmLinksHere, ...pager, { href: '/firms/in', text: 'All countries' }],
+      // Mejora 093: the country's hub page (case types, guides, hand-verified firms) when there is one.
+      links: [...firmLinksHere, ...pager, ...(((m && m.pages) || {})['/countries/' + mm[1]] ? [{ href: '/countries/' + mm[1], text: m.pages['/countries/' + mm[1]].h1 || ('No-win-no-fee lawyers in ' + where) }] : []), { href: '/firms/in', text: 'All countries' }],
       crumbs: [...crumbs, [grp.name + (pg > 1 ? ' (page ' + pg + ')' : ''), path]],
       dir: { path, h1, links: firmLinksHere, pager, back: { href: '/firms/in', text: 'All countries' } },
       alt: (() => { const esP = '/es/despachos-por-pais/' + slugify(esCountry(grp.name) || grp.name) + (pg > 1 ? '/' + pg : ''); return [{ hreflang: 'en', href: ORIGIN + path }, { hreflang: 'es', href: ORIGIN + esP }, { hreflang: 'x-default', href: ORIGIN + path }]; })(),
