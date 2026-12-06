@@ -566,6 +566,9 @@ async function sitemaps(env, B, name) {
 try { const FI = (await jget(env, 'fl/index.json', SITE + '/_s/kolaboro.com/data/fl/index.json', SITE + '/data/fl/index.json', 600)).v;   // p55: Florida condos
   if (FI && FI.v === 1) { const F = [{ loc: SITE + '/projects/florida-condos/', lastmod: FI.updated }]; for (const c of FI.counties) for (let i = 1; i <= Math.ceil(c.n / 200); i++) F.push({ loc: SITE + '/projects/florida-condos-' + c.slug + (i > 1 ? '-' + i : '') + '/', lastmod: FI.updated });
     S['florida-condos'] = F.concat(FI.s.slice(0, 49000 - F.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: FI.updated }))); } } catch (e) {}
+try { const NI = (await jget(env, 'ny/index.json', SITE + '/_s/kolaboro.com/data/ny/index.json', SITE + '/data/ny/index.json', 600)).v;   // p55: NYC new buildings
+  if (NI && NI.v === 1) { const F = [{ loc: SITE + '/projects/new-york-buildings/', lastmod: NI.updated }]; for (const b of NI.boroughs) for (let i = 1; i <= Math.ceil(b.n / 200); i++) F.push({ loc: SITE + '/projects/new-york-buildings-' + b.slug + (i > 1 ? '-' + i : '') + '/', lastmod: NI.updated });
+    S['new-york-buildings'] = F.concat(NI.s.slice(0, 49000 - F.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: NI.updated }))); } } catch (e) {}
 S['projects-registry'] = ix.concat(RI.s.slice(0, 49000 - ix.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: r[1] }))); } } catch (e) {}   // p50: registry project pages (kbx_rg.js)
   S.images = (await imageUrls(env, B, NP, ND, pages)).concat(mk.map(i => ({ loc: i.loc, lastmod: i.lastmod, img: [SITE + $q.mp] })));   // n40 R03-05: market pages with the share card they carry
   try { const MP = ((await file(env, $q.mq)) || {}).pages || {}, GL = MP.guides || [], LL = MP.law || [];   // n40 L1: the guides and delay rankings in 7 more languages (kbx_n32t.js), with hreflang
