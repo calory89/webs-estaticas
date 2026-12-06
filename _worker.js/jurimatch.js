@@ -605,8 +605,16 @@ export async function route(req, u, env, ctx) {
   const PER = 10000;
   const nFirm = Math.max(1, Math.ceil(firmUrls.length / PER));
   const xmlHead = { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } };
-  const urlset = (list) => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + list.map(([loc, mod]) => '  <url><loc>' + esc(loc) + '</loc><lastmod>' + mod + '</lastmod></url>').join('\n') + '\n</urlset>\n';
+  // Mejora 050 (7-dic): firm pages carry their English/Spanish pair in the sitemap too (xhtml:link hreflang),
+  // so search engines pair the two versions even before they crawl both.
+  const pairOf = (loc) => {
+    const en = /^https:\/\/jurimatch\.com\/firms\/[a-z0-9-]+$/.test(loc) && loc !== ORIGIN + '/firms/in' ? loc : loc.startsWith(ORIGIN + '/es/despachos/') ? loc.replace(ORIGIN + '/es/despachos/', ORIGIN + '/firms/') : null;
+    if (!en) return '';
+    const es = en.replace(ORIGIN + '/firms/', ORIGIN + '/es/despachos/');
+    return '<xhtml:link rel="alternate" hreflang="en" href="' + esc(en) + '"/><xhtml:link rel="alternate" hreflang="es" href="' + esc(es) + '"/><xhtml:link rel="alternate" hreflang="x-default" href="' + esc(en) + '"/>';
+  };
+  const urlset = (list) => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+    + list.map(([loc, mod]) => '  <url><loc>' + esc(loc) + '</loc><lastmod>' + mod + '</lastmod>' + pairOf(loc) + '</url>').join('\n') + '\n</urlset>\n';
   const newest = (list) => list.reduce((a, [, d]) => (d > a ? d : a), day);
   if (!sm[1]) {
     const parts = [['pages', pages], ['blog', blogUrls], ...Array.from({ length: nFirm }, (_, i) => ['firm-list-' + (i + 1), firmUrls.slice(i * PER, (i + 1) * PER)]), ...Array.from({ length: nFirm }, (_, i) => ['firm-list-es-' + (i + 1), esUrls.slice(i * PER, (i + 1) * PER)])];
