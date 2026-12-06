@@ -1160,6 +1160,15 @@ export default {
     // reelrole.com: candidate videos from the Cloudflare edge cache (see reelrole.js media()).
     if (host === 'reelrole.com' && (req.method === 'GET' || req.method === 'HEAD') && u.pathname.startsWith('/stream/')) { if (!rr) rr = await import('./reelrole.js'); return rr.media(req, u, ctx); }
     if (host === 'jurimatch.com' && req.method === 'GET' && /^\/(sitemap\.xml|sitemap-(?:pages|blog|firm-list-(?:es-)?\d+)\.xml|login|signin|sign-in|firm-listing|fees|guides|founding|for-lawyers\/founding)\/?$/.test(u.pathname)) { if (!jm) jm = await import('./jurimatch.js'); const sm = await jm.route(req, u, env, ctx); if (sm) return sm; }
+    // jurimatch.com mejora 092 (7-dic): HEAD answers with the same status and headers as GET (it got 200 and
+    // none of the page's headers for every address, even a firm that does not exist).
+    if (host === 'jurimatch.com' && req.method === 'HEAD') {
+      if (!jm) jm = await import('./jurimatch.js');
+      const g = new Request(req.url, { method: 'GET', headers: req.headers });
+      const viaRoute = await jm.route(g, u, env, ctx);
+      const out = viaRoute || await jm.render(g, await this.siteRaw(g, env, ctx, u, host), u, env, ctx);
+      return new Response(null, { status: out.status, headers: out.headers });
+    }
     const r = await this.siteRaw(req, env, ctx, u, host);
     if (host === 'realhunt.co' && req.method === 'GET' && /text\/html/.test(r.headers.get('content-type') || '')) { const rr = new HTMLRewriter().on('head', { element(e) { e.prepend("<script>/*rh-img-fb*/(function(){var M='https://realhunt-media.pages.dev/';document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG'||t.__rhfb)return;var s=t.currentSrc||t.getAttribute('src')||'';if(s.indexOf(M)!==0)return;t.__rhfb=1;e.stopImmediatePropagation();if(t.srcset)t.removeAttribute('srcset');t.src='https://realhunt.co/'+s.slice(M.length);},true);})();</script>", { html: true }); } }).on('body', { element(e) { e.append('<script src="/__k/kcheck.js?v=6" defer></script>', { html: true }); } }).transform(r); /* rh-sec-1 (9 Nov 2026): realhunt.co pages cannot be framed by other sites (clickjacking), no plugins, no <base> hijack */ const hh = new Headers(rr.headers); hh.set('x-frame-options', 'SAMEORIGIN'); hh.set('content-security-policy', "frame-ancestors 'self'; base-uri 'self'; object-src 'none'"); hh.set('permissions-policy', 'camera=(), microphone=(), geolocation=(self), payment=(), usb=(), interest-cohort=()'); return new Response(rr.body, { status: rr.status, statusText: rr.statusText, headers: hh }); }
     // jurimatch.com: per-URL title, description and canonical in the HTML (see jurimatch.js).
