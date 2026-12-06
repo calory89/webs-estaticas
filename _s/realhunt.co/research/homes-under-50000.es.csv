@@ -1,5 +1,5 @@
 ﻿tipo,pais,region,casas_hasta_50000,parte_del_pais_pct,casas_hasta_30000,mas_barata_eur,precio_mediano_eur,pagina
-pais,Dinamarca,,56,13,10,17158,,https://realhunt.co/homes/denmark/under-50000
+pais,Dinamarca,,58,14,11,17158,,https://realhunt.co/homes/denmark/under-50000
 pais,Italia,,32,30,13,12000,,https://realhunt.co/homes/italy/under-50000
 pais,Estados Unidos,,19,13,0,30090,,https://realhunt.co/homes/united-states/under-50000
 pais,Japón,,16,53,11,7400,,https://realhunt.co/homes/japan/under-50000
@@ -21,6 +21,7 @@ region,Japón,Wakayama,4,,,,34960,https://realhunt.co/homes/japan/wakayama
 region,Estados Unidos,Pennsylvania,4,,,,45366,https://realhunt.co/homes/united-states/pennsylvania
 region,Japón,Gifu,3,,,,11380,https://realhunt.co/homes/japan/gifu
 region,Italia,Tuscany,3,,,,24000,https://realhunt.co/homes/italy/tuscany
+region,Dinamarca,Roslev,3,,,,26139,https://realhunt.co/homes/denmark/roslev
 region,Italia,Sicily,3,,,,30000,https://realhunt.co/homes/italy/sicily
 region,Dinamarca,Aars,3,,,,30161,https://realhunt.co/homes/denmark/aars
 region,Dinamarca,Løkken,3,,,,36863,https://realhunt.co/homes/denmark/lokken

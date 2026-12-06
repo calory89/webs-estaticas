@@ -88,14 +88,6 @@ A village house of 160 m² on two floors with a roof terrace in Mesa Mouliana, S
 
 https://realhunt.co/deal/gr-mesa-mouliana-house-72k-d8z3
 
-### Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama
-
-€80,000 · Mikropoli, Drama · 148 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-28
-
-This fully renovated detached house dates from before 1955 and is arranged over two levels connected by an internal staircase. It has three bedrooms with wardrobes, two living rooms, a fitted kitchen with electrical appliances, and one bathroom. Outdoor and extra features include a large garden, a fireplace, a storage room, and an 830 sq.m. plot. The property has independent oil-fired heating. It is available immediately. Asking €80,000, about €541/m².
-
-https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
-
 ### Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama
 
 €80,000 · Mikropoli, Drama · 148 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-29
@@ -103,6 +95,14 @@ https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
 This detached house was built before 1955, fully renovated in 1986, and has been painted. It is arranged over two levels joined by an internal staircase and offers 148 sq.m of space. Inside there are three bedrooms with wardrobes, two living rooms, a kitchen equipped with electrical appliances, one bathroom and a storage room. The bright, dual-aspect property has a fireplace, wooden window frames, wood and tile floors and independent oil-fired heating. It sits on an 830 sq.m plot with a large garden, is fully equipped, and is available immediately. Asking €80,000, about €541/m².
 
 https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k
+
+### Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama
+
+€80,000 · Mikropoli, Drama · 148 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-28
+
+This fully renovated detached house dates from before 1955 and is arranged over two levels connected by an internal staircase. It has three bedrooms with wardrobes, two living rooms, a fitted kitchen with electrical appliances, and one bathroom. Outdoor and extra features include a large garden, a fireplace, a storage room, and an 830 sq.m. plot. The property has independent oil-fired heating. It is available immediately. Asking €80,000, about €541/m².
+
+https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
 
 ### Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi
 

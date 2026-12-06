@@ -88,14 +88,6 @@ Una casa de pueblo de 160 m² en dos plantas con terraza en azotea en Mesa Mouli
 
 https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3
 
-### Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama
-
-80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-28
-
-Esta casa independiente totalmente reformada es anterior a 1955 y se distribuye en dos plantas conectadas por una escalera interior. Tiene tres dormitorios con armarios, dos salones, una cocina equipada con electrodomésticos y un baño. Entre sus extras destacan un jardín amplio, una chimenea, un trastero y una parcela de 830 m². Dispone de calefacción independiente de gasóleo. Está disponible de inmediato. Precio 80.000 €, unos 541 €/m².
-
-https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
-
 ### Casa renovada de 3 dormitorios con jardín y chimenea en Mikropoli, Drama
 
 80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-29
@@ -103,6 +95,14 @@ https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
 Esta casa independiente fue construida antes de 1955, totalmente renovada en 1986 y ha sido pintada. Se distribuye en dos niveles conectados por una escalera interior y ofrece 148 m² de superficie. En el interior hay tres dormitorios con armarios, dos salas de estar, una cocina equipada con electrodomésticos, un baño y un trastero. La propiedad luminosa, con orientación doble, cuenta con chimenea, marcos de ventana de madera, suelos de madera y baldosa, y calefacción independiente de gasóleo. Está situada en una parcela de 830 m² con un jardín grande, está totalmente equipada y se encuentra disponible de inmediato. Precio €80.000, unos €541/m².
 
 https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k
+
+### Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama
+
+80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-28
+
+Esta casa independiente totalmente reformada es anterior a 1955 y se distribuye en dos plantas conectadas por una escalera interior. Tiene tres dormitorios con armarios, dos salones, una cocina equipada con electrodomésticos y un baño. Entre sus extras destacan un jardín amplio, una chimenea, un trastero y una parcela de 830 m². Dispone de calefacción independiente de gasóleo. Está disponible de inmediato. Precio 80.000 €, unos 541 €/m².
+
+https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
 
 ### Casa reformada de 3 dormitorios con terraza y vistas a la montaña en Katsidoni, Lasithi
 

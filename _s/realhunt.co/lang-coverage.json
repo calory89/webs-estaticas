@@ -22,11 +22,11 @@
     "town": 5
    },
    "by_country": {
-    "denmark": 63,
+    "denmark": 64,
     "france": 72,
     "spain": 79,
     "united-states": 47,
-    "italy": 75,
+    "italy": 74,
     "greece": 43,
     "poland": 24,
     "sweden": 24,
@@ -54,9 +54,9 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1590,
-   "homes_with_title": 1590,
-   "not_published": 379,
+   "homes": 1596,
+   "homes_with_title": 1596,
+   "not_published": 382,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -295,7 +295,7 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/italy/umbria/under-100000",
+     "path": "/homes/italy/sicily",
      "why": "over the page budget of the language (640)"
     }
    ],
@@ -312,14 +312,14 @@
     "beds": 36,
     "area": 16,
     "ptype": 14,
-    "regionBand": 67,
-    "region": 50,
+    "regionBand": 66,
+    "region": 51,
     "town": 5
    },
    "by_country": {
-    "denmark": 38,
+    "denmark": 39,
     "france": 44,
-    "spain": 53,
+    "spain": 52,
     "united-states": 25,
     "italy": 43,
     "greece": 17,
@@ -349,9 +349,9 @@
     "czech-republic": 1,
     "all countries": 9
    },
-   "homes": 1590,
-   "homes_with_title": 1590,
-   "not_published": 234,
+   "homes": 1596,
+   "homes_with_title": 1596,
+   "not_published": 237,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -512,6 +512,10 @@
     {
      "path": "/homes/chile/under-150000",
      "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/spain/tenerife/under-200000",
+     "why": "over the page budget of the language (340)"
     },
     {
      "path": "/homes/sweden/skane",
@@ -574,10 +578,6 @@
      "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/denmark/roslev",
-     "why": "over the page budget of the language (340)"
-    },
-    {
      "path": "/homes/denmark/spottrup",
      "why": "over the page budget of the language (340)"
     },
@@ -616,11 +616,11 @@
     "town": 5
    },
    "by_country": {
-    "denmark": 63,
+    "denmark": 64,
     "france": 72,
     "spain": 79,
     "united-states": 47,
-    "italy": 75,
+    "italy": 74,
     "greece": 43,
     "poland": 24,
     "sweden": 24,
@@ -648,9 +648,9 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1590,
-   "homes_with_title": 1590,
-   "not_published": 379,
+   "homes": 1596,
+   "homes_with_title": 1596,
+   "not_published": 382,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -889,7 +889,7 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/italy/umbria/under-100000",
+     "path": "/homes/italy/sicily",
      "why": "over the page budget of the language (640)"
     }
    ],
@@ -947,9 +947,9 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1590,
-   "homes_with_title": 1590,
-   "not_published": 399,
+   "homes": 1596,
+   "homes_with_title": 1596,
+   "not_published": 402,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -1246,9 +1246,9 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1590,
-   "homes_with_title": 1590,
-   "not_published": 399,
+   "homes": 1596,
+   "homes_with_title": 1596,
+   "not_published": 402,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -1498,6 +1498,6 @@
   "english_pages_linked": 654,
   "spanish_pages_linked": 654
  },
- "home_pages_linked": 3034,
+ "home_pages_linked": 3046,
  "failures": []
 }

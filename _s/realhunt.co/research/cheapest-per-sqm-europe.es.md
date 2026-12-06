@@ -2,7 +2,7 @@
 
 La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen, en Uglen, Lovech: 20.450 € por 230 m², 89 €/m². Por países, el precio mediano por m² más bajo está en Letonia (197 €/m²), Estonia (324 €/m²) y Serbia (446 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 1.290 casas de 22 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 6 de diciembre de 2026.
+A partir de 1.296 casas de 22 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 6 de diciembre de 2026.
 
 Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
@@ -26,7 +26,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | 14 | [Casa de piedra y madera de 334 m² en dos parcelas en Stromiec](https://realhunt.co/es/deal/pl-stromiec-house-56k-o70u) | Stromiec, Białobrzegi | 55.866 € | 334 m² | 167 € | 92 |
 | 15 | [Villa espaciosa de 180 m² entre Hjørring y Løkken en Hundelev](https://realhunt.co/es/deal/dk-hundelev-house-30k-e4fd) | Hundelev, Løkken | 30.161 € | 180 m² | 168 € | 93 |
 | 16 | [Casa de campo de 155 m² con vistas a campos hacia la iglesia de Thise cerca de Vrå](https://realhunt.co/es/deal/dk-em-house-26k-43b1) | Em, Vrå | 26.139 € | 155 m² | 169 € | 92 |
-| 17 | [Antigua casa misional en renovación a mitad de camino en el centro de Gedsted](https://realhunt.co/es/deal/dk-gedsted-house-33k-4b0c) | Gedsted | 33.244 € | 195 m² | 170 € | 93 |
+| 17 | [Antigua casa misional a medio renovar en el centro de Gedsted](https://realhunt.co/es/deal/dk-gedsted-house-33k-4b0c) | Gedsted | 33.244 € | 195 m² | 170 € | 93 |
 | 18 | [Casa de ladrillo en el campo en 1.900 m² junto a campos abiertos en Masuria](https://realhunt.co/es/deal/pl-kiekuty-house-32k-ox1m) | Kiełkuty, Małdyty | 31.579 € | 182 m² | 174 € | 92 |
 | 19 | [Casa de granja de 148 m² en una parcela de 5.140 m² a 1 km del Limfjord cerca de Roslev](https://realhunt.co/es/deal/dk-norrevejle-farmhouse-26k-3d1c) | Nørrevejle, Roslev | 26.139 € | 148 m² | 177 € | 93 |
 | 20 | [La antigua escuela en Faster con 440 m² de espacio habitable](https://realhunt.co/es/deal/dk-faster-house-80k-ceca) | Faster, Skjern | 79.759 € | 440 m² | 181 € | 91 |
@@ -43,7 +43,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Serbia | 6 | 446 € | 287 € |
 | Rumanía | 9 | 480 € | 215 € |
 | Finlandia | 9 | 516 € | 343 € |
-| Dinamarca | 414 | 590 € | 123 € |
+| Dinamarca | 420 | 583 € | 123 € |
 | Bulgaria | 12 | 690 € | 89 € |
 | Suecia | 19 | 701 € | 146 € |
 | Eslovenia | 9 | 787 € | 148 € |
@@ -63,7 +63,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.642 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.648 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - El precio por m² es el precio de salida dividido por la superficie que da el anuncio. Se dejan fuera las casas de menos de 20 m² y las que no indican superficie. Las superficies son las del anuncio y pueden medirse de forma distinta según el país.
 - Europa son aquí los países de Europa, Chipre incluido. Los países con menos de 3 casas con superficie no aparecen en la tabla por país.

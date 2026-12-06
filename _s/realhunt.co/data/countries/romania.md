@@ -60,14 +60,6 @@ Fully renovated house in Vașcău, with the interior renovated in 2018 and the e
 
 https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k
 
-### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
-
-€89,000 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
-
-This well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space. Each room has parquet flooring and its own tiled stove, reached through a veranda-style hallway. Outside, you will find a large garden with fruit trees and grapevines, a paved courtyard, a garage, a summer kitchen with an attic and a terrace. A rustic cellar is accessed from one of the rooms. Heating is provided by a pellet boiler with radiators, and the windows are double glazed PVC. Asking €89,000, about €539/m².
-
-https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k
-
 ### Well-maintained 3-bedroom house with garden and cellar in Mașloc, Timiș
 
 €89,000 · Mașloc, Timiș · 200 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-29
@@ -75,6 +67,14 @@ https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k
 This well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot. The fully furnished and equipped kitchen measures about 50 m², and there are four rooms with parquet flooring and tiled stoves, reached through a veranda-style hallway. Heating comes from a pellet-fired boiler with radiators, and a new sheet-metal roof and double-glazed PVC windows add to its condition. The paved courtyard of about 300 m² provides parking, and the property includes a garage, a summer kitchen with an attic, and a rustic cellar accessed from one of the rooms. A large garden with fruit trees and grapevines leaves room for vegetables, sheds or workshops, subject to regulations. Asking €95,000, about €475/m².
 
 https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
+
+### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
+
+€89,000 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
+
+This well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space. Each room has parquet flooring and its own tiled stove, reached through a veranda-style hallway. Outside, you will find a large garden with fruit trees and grapevines, a paved courtyard, a garage, a summer kitchen with an attic and a terrace. A rustic cellar is accessed from one of the rooms. Heating is provided by a pellet boiler with radiators, and the windows are double glazed PVC. Asking €89,000, about €539/m².
+
+https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k
 
 ### 3-bedroom house on a 1,800 m² plot in Valea lui Mihai
 

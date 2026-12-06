@@ -15,9 +15,9 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Pennsylvania | Estados Unidos | 15 | 92 | 94 | 62.957 € | 335 € |
 | Louisiana | Estados Unidos | 9 | 92 | 94 | 45.366 € | 234 € |
 | Fjerritslev | Dinamarca | 7 | 92 | 95 | 36.863 € | 210 € |
+| Roslev | Dinamarca | 6 | 92 | 94 | 50.268 € | 314 € |
 | Spøttrup | Dinamarca | 5 | 91 | 96 | 52.949 € | 303 € |
 | South Jutland | Dinamarca | 19 | 90 | 95 | 106.500 € | 697 € |
-| Roslev | Dinamarca | 5 | 90 | 94 | 50.268 € | 314 € |
 | North Jutland | Dinamarca | 80 | 89 | 98 | 100.400 € | 692 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Funen | Dinamarca | 15 | 89 | 94 | 93.200 € | 766 € |
@@ -80,7 +80,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.642 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.648 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar
