@@ -91,3 +91,12 @@ export async function nyApi(env, u) {
   if (/^[a-z0-9-]{1,90}$/.test(p)) { const x = await nyGet(env, p); return x ? J200({ slug: p, url: ORIGIN + '/projects/' + p + '/', record: x, source: SRC, license: 'CC BY 4.0 (compilation)' }) : J200({ error: 'not found' }, 404); }
   return J200({ error: 'not found' }, 404);
 }
+
+export const TOOLS6 = [{ name: 'new_york_building', title: 'New York City new building record', description: 'Search about 25,700 new residential buildings (3+ homes) filed with the NYC Department of Buildings by address or neighbourhood, or read one by slug: homes, storeys, height, owner company, zoning, and when it was filed, permitted and signed off.', inputSchema: { type: 'object', additionalProperties: false, properties: { q: { type: 'string', minLength: 2, maxLength: 80 }, slug: { type: 'string', pattern: '^[a-z0-9-]{1,90}$' } } }, annotations: { title: 'New York City new building record', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } }];
+export async function mcpTool6(env, name, a) {
+  if (name !== 'new_york_building') return null;
+  if (a.slug) { const x = await nyGet(env, a.slug); return x ? { body: { slug: a.slug, url: ORIGIN + '/projects/' + a.slug + '/', record: x }, source: 'NYC DOB via Kolaboro' } : { status: 404, body: { error: 'not found' }, source: 'NYC DOB via Kolaboro' }; }
+  if (!a.q) return { err: 'give q or slug' };
+  const r = await nyApi(env, new URL(ORIGIN + '/api/v1/new-york-buildings/search?q=' + encodeURIComponent(a.q)));
+  return { body: await r.json(), source: 'NYC DOB via Kolaboro' };
+}
