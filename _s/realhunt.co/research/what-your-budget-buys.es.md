@@ -1,8 +1,8 @@
 # Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)
 
-Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Bolivia (mediana de 208 m²), Uruguay (mediana de 196 m²) y Panamá (mediana de 194 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 12 países, sobre todo en Dinamarca (53), Italia (32) y Estados Unidos (19).
+Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Bolivia (mediana de 208 m²), Uruguay (mediana de 196 m²) y Panamá (mediana de 194 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 12 países, sobre todo en Dinamarca (56), Italia (32) y Estados Unidos (19).
 
-A partir de 1.611 anuncios revisados por una persona, a 6 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 1.642 anuncios revisados por una persona, a 6 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
 Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
@@ -13,7 +13,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 | País | Casas en el tramo | Superficie mediana | Mediana €/m² | Dormitorios (mediana) | Casa con mejor nota |
 | --- | --- | --- | --- | --- | --- |
-| Dinamarca | 53 | 157 m² | 246 € | 4 | [Granja de 220 m² en una parcela de 9.200 m² fuera de Fjerritslev](https://realhunt.co/es/deal/dk-aalegaardsmark-farmhouse-46k-9769), 46.247 €, nota 95 |
+| Dinamarca | 56 | 157 m² | 246 € | 4 | [Granja de 220 m² en una parcela de 9.200 m² fuera de Fjerritslev](https://realhunt.co/es/deal/dk-aalegaardsmark-farmhouse-46k-9769), 46.247 €, nota 95 |
 | Italia | 32 | 51 m² | 565 € | 1 | [Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976), 22.000 €, nota 93 |
 | Estados Unidos | 19 | 175 m² | 244 € | 4 | [Casa de 3 dormitorios en casi 1,5 acres con invernadero y garaje para dos coches en Shreveport](https://realhunt.co/es/deal/us-shreveport-house-46k-f4n0), 46.292 €, nota 94 |
 | Japón | 16 | 70 m² | 272 € | 2 | [Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano](https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899), 15.930 €, nota 94 |
@@ -45,7 +45,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 | País | Casas en el tramo | Superficie mediana | Mediana €/m² | Dormitorios (mediana) | Casa con mejor nota |
 | --- | --- | --- | --- | --- | --- |
-| Dinamarca | 170 | 157 m² | 512 € | 4 | [Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd), 79.800 €, nota 98 |
+| Dinamarca | 198 | 160 m² | 481 € | 4 | [Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd), 79.800 €, nota 98 |
 | Francia | 92 | 85 m² | 978 € | 2 | [Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), 95.700 €, nota 92 |
 | España | 76 | 81 m² | 981 € | 2 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718), 69.000 €, nota 95 |
 | Polonia | 35 | 65 m² | 1.122 € | 3 | [Piso de 127 m² con cuatro estancias, logia y despensa en Bytom](https://realhunt.co/es/deal/pl-bytom-57k-186977), 57.120 €, nota 96 |
@@ -118,7 +118,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.611 anuncios escogidos (el 50% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.642 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

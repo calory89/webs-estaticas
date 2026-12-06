@@ -1,6 +1,6 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 385 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 385 casas es de 93.200 € (627 € por m², calculado con las 383 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 416 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 416 casas es de 93.100 € (590 € por m², calculado con las 414 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 385 |
-| Precio de salida mediano | 93.200 € |
-| Precio mediano por m² | 627 € (383 casas de superficie conocida) |
-| Superficie mediana | 149 m² |
+| Casas en RealHunt | 416 |
+| Precio de salida mediano | 93.100 € |
+| Precio mediano por m² | 590 € (414 casas de superficie conocida) |
+| Superficie mediana | 152 m² |
 | La más barata y la más cara | 17.158 € · 2.742.952 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 1,5–3% del precio (cifras de 2026) |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 385 casas, de mejor a peor nota
+## Las 416 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -485,6 +485,22 @@ Una granja con entramado de madera de cuatro alas que se alza en Helnæs, suroes
 
 https://realhunt.co/es/deal/dk-helnaes-farmhouse-66k-3fa6
 
+### Casa espaciosa de 234 m² con ocho habitaciones cerca del puerto y la playa en Søby en Ærø
+
+66.354 € · Søby, Ærø · 234 m² · 7 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
+
+Una casa grande de 234 m² en Søby, en el norte de la isla de Ærø, con bosques y playa cerca y el puerto, tiendas, transporte y un restaurante a pocos cientos de metros. Tiene muchas habitaciones y dos baños, un jardín con flores, árboles y terrazas, construcciones auxiliares y una cochera, en una parcela de 996 m². Las fotos muestran una casa blanca con tejado rojo, un comedor luminoso y un jardín exuberante. Pidiendo DKK 495.000 (aproximadamente 66.354 euros), aproximadamente 284 euros/m².
+
+https://realhunt.co/es/deal/dk-soby-house-66k-c2d0
+
+### Casa de 1857 de 204 m² con vista panorámica sobre el agua en Thissinghus
+
+66.354 € · Thissinghus, Redsted M · 204 m² · 7 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
+
+Una villa sólida construida en 1857 de ladrillo de cal y arena blanca en Thissinghus en Mors, en una parcela de 3.635 m² con una vista amplia y abierta sobre el agua. La casa está en buen estado y conserva muchos detalles antiguos; el agente señala que también puede utilizarse como casa de vacaciones. Tiene 204 m² de espacio habitable. Las fotos muestran una terraza con vistas al fiordo, un jardín grande y una cocina blanca con suelo de tablero de ajedrez. Pidiendo DKK 495.000 (aproximadamente 66.354 euros), aproximadamente 325 euros/m².
+
+https://realhunt.co/es/deal/dk-thissinghus-house-66k-79c9
+
 ### Propiedad de campo de 271 m² con garaje integrado en 3.669 m² cerca de Bylderup-Bov
 
 66.354 € · Bylderup-Bov · 271 m² · 7 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
@@ -733,6 +749,14 @@ Una villa de 1925 con 175 m² de espacio habitable en dos plantas y un sótano d
 
 https://realhunt.co/es/deal/dk-hove-house-53k-6f12
 
+### Casa de campo en 6.430 m² con edificios anexos cerca del Limfjord en Attrup
+
+52.949 € · Attrup, Brovst · 135 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa de campo con buenos edificios anexos en una parcela de 6.430 m² cerca de Attrup, con espacio para caballos, un taller o agricultura de ocio. Attrup tiene un puerto deportivo y el Limfjord, el castillo de Kokkedal y las colinas de Alsbjerg están cerca; Skovsgård, con escuela y tiendas, está a unos 5 km. Tiene 135 m², un jardín con terraza y una sala de invierno. Las fotos muestran una casa blanca con ventanas rojas, una cocina blanca nueva y un baño renovado. Pidiendo DKK 395.000 (aproximadamente 52.949 euros), aproximadamente 392 euros/m².
+
+https://realhunt.co/es/deal/dk-attrup-house-53k-04fa
+
 ### Casa de 186 m² con sótano grande en la aldea de Thorshøj
 
 52.949 € · Thorshøj, Østervrå · 186 m² · 6 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
@@ -781,6 +805,14 @@ Una villa en forma de L de 262 m² en dos pisos en Sillerslev en la isla de Mors
 
 https://realhunt.co/es/deal/dk-sillerslev-house-66k-7d56
 
+### Casa familiar de 182 m² en una parcela de 6.005 m² con vistas al campo en todas direcciones en Veggerby
+
+66.354 € · Veggerby, Nibe · 182 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una gran villa de campo en Veggerbyvej cerca de Nibe, con una casa principal grande, un taller, terrazas cubiertas y un garaje en una parcela de 6.005 m². El jardín es privado y cerrado, con vistas abiertas sobre los campos circundantes. Tiene 182 m² y dos cuartos de baño. Las fotos muestran una casa blanca rodeada de campos verdes, un salón soleado y un comedor con techos de madera. Precio solicitado DKK 495.000 (aproximadamente 66.354 €), aproximadamente 365 €/m².
+
+https://realhunt.co/es/deal/dk-veggerby-house-66k-ccce
+
 ### Casa de 190 m² con taller grande y vistas desde el balcón en Tvede cerca de Randers
 
 66.890 € · Tvede, Randers NØ · 190 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
@@ -789,6 +821,14 @@ Una villa de 190 m² en dos plantas en el pueblo de Tvede, Randers NØ, con cuat
 
 https://realhunt.co/es/deal/dk-tvede-house-67k-e648
 
+### Casa de 187 m² bien cuidada con vistas al campo en Lyne cerca de Tarm
+
+77.078 € · Lyne, Tarm · 187 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una villa bien cuidada de 187 m² en Glibstrupvej en Lyne, con vistas tranquilas sobre los campos, cerca de Tarm y a corta distancia en coche de Varde y Esbjerg, en una parcela de 1.170 m². Las fotos muestran un gran jardín con campos abiertos, una cocina gris moderna, un salón luminoso y una terraza de jardín cubierta. Pidiendo DKK 575.000 (aproximadamente 77.078 euros), aproximadamente 412 euros/m².
+
+https://realhunt.co/es/deal/dk-lyne-house-77k-8b75
+
 ### Casa lista para entrar a vivir de 5 dormitorios con jardín en Skjellerup, Jutlandia Septentrional
 
 79.700 € · Skjellerup, North Jutland · 143 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-11-30
@@ -796,6 +836,14 @@ https://realhunt.co/es/deal/dk-tvede-house-67k-e648
 Esta casa lista para entrar a vivir tiene 143 metros cuadrados habitables repartidos en dos plantas. Fue construida en 1940 y el tejado se sustituyó en 2015. Las luminosas habitaciones incluyen varios dormitorios de buen tamaño, y la entrada da acceso al resto de la casa. La parcela mide 708 metros cuadrados e incluye un jardín casi cerrado. Dispone de internet por fibra, y Hobro está a pocos minutos en coche. La etiqueta energética es D. Precio 595.000 DKK (unos €79.700), unos €557/m².
 
 https://realhunt.co/es/deal/dk-skjellerup-move-in-ready-house-garden-80k
+
+### La antigua escuela de Tastum, una casa de 212 m² en 6.047 m²
+
+79.759 € · Tastum, Stoholm Jyll · 212 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+La antigua escuela de Tastum cerca de Stoholm, construida en 1900 y ahora una vivienda bien conservada de 212 m² en una parcela de 6.047 m² con jardines, un estanque y un refugio, mucho espacio dentro y fuera. Las fotos muestran el edificio escolar de ladrillo rojo en campo abierto, el estanque, una cocina blanca y los anexos. Precio solicitado DKK 595.000 (aproximadamente 79.759 €), aproximadamente 376 €/m².
+
+https://realhunt.co/es/deal/dk-tastum-house-80k-eab5
 
 ### Villa inusual de 407 m² cerca de Aalborg en Ajstrup
 
@@ -973,6 +1021,14 @@ Una casita con encanto bajo el cielo danés, rodeada de campos abiertos y campo 
 
 https://realhunt.co/es/deal/Dc4LcqwjPZX
 
+### Casa espaciosa con sótano de 100 m² y espacio de trabajo en 4.310 m² cerca de Nørager
+
+39.544 € · Grynderup, Nørager · 166 m² · 7 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una propiedad en Bratbjergvej en Grynderup cerca de Nørager con 144 m² en la planta baja, 72 m² arriba, un sótano de 100 m² y un espacio de trabajo de 50 m², en una parcela grande de 4.310 m². El diseño incluye dos cocinas, lo que facilita la división. Las fotos muestran una casa de ladrillo rojo con un segundo edificio, una cocina de madera y un comedor tipo sala de invierno luminoso. Pidiendo DKK 295.000 (aproximadamente 39.544 euros), aproximadamente 238 euros/m².
+
+https://realhunt.co/es/deal/dk-grynderup-house-40k-b141
+
 ### Villa con vistas a la naturaleza y sótano de 90 m² en Gundersted cerca de Nibe
 
 39.946 € · Gundersted, Nibe · 120 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -1012,6 +1068,14 @@ https://realhunt.co/es/deal/dk-jordlose-house-46k-8ed5
 Una casa de 1915 en el pequeño pueblo de Vittrup, no lejos de Løkken y el Mar del Norte, en una amplia parcela de 1.778 m² con construcciones adosadas que añaden muchos metros cuadrados de bonificación para aficiones. Las fotos muestran una casa amarilla, un salón con techo de madera y una cocina clara. Pidiendo DKK 350.000 (aproximadamente 46.917 €), aproximadamente 293 €/m².
 
 https://realhunt.co/es/deal/dk-vittrup-house-47k-dfb1
+
+### Gran casa de 1902 de 222 m² con diez habitaciones en Ulfborg Kirkeby
+
+49.598 € · Ulfborg · 222 m² · 9 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una gran villa de 222 m² de 1902 en Ulfborg Kirkeby, un pueblo con un gran jardín en el medio con parque infantil y campo de fútbol, autobuses a Holstebro y carriles bici a Ulfborg y Vemb. Se actualizó energéticamente en 2021 con una bomba de calor aire-agua y tiene dos grandes salones con estufa de leña y dos baños. Las fotos muestran una casa amarilla larga con tejado de tejas rojas y habitaciones luminosas con techos de madera. Pidiendo DKK 370.000 (aproximadamente 49.598 euros), aproximadamente 223 euros/m².
+
+https://realhunt.co/es/deal/dk-ulfborg-house-50k-226b
 
 ### Casa de ladrillo de 163 m² de 1979 con vista al fiordo en Tæbring
 
@@ -1053,6 +1117,14 @@ Una gran villa de 193 m² en una planta al final de un camino de grava en la tra
 
 https://realhunt.co/es/deal/dk-sperring-house-53k-fa6b
 
+### Casa encantadora de 175 m² junto a la estación de Nejrup cerca de Lemvig
+
+52.949 € · Engbjerg, Lemvig · 175 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una villa espaciosa de 175 m² en Engbjerg cerca de Lemvig, justo al lado de la parada de Nejrup en el ferrocarril local, con una primera planta luminosa renovada en 1999 y dos cuartos de baño, en una parcela de 1.309 m². Se adapta a una familia o podría usarse como casa de vacaciones. Las fotos muestran una casa blanca con tejado rojo y una ala oscura, un jardín grande y una cocina con escalera. Precio solicitado DKK 395.000 (aproximadamente 52.949 €), aproximadamente 303 €/m².
+
+https://realhunt.co/es/deal/dk-engbjerg-house-53k-9d5d
+
 ### Casa de 183 m² con dos baños y cochera en Andst cerca de Vejen
 
 53.351 € · Andst, Vejen · 183 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -1060,6 +1132,14 @@ https://realhunt.co/es/deal/dk-sperring-house-53k-fa6b
 Una casa de 183 m² en Stationsvej en Andst cerca de Vejen, con varios dormitorios, dos baños, cocina, comedor, sala de estar y oficina, cochera y dependencias útiles, en una parcela de 1.534 m². Necesita algunos trabajos, que el precio refleja. Las fotos muestran una casa blanca en un jardín verde, una cálida cocina comedor revestida de madera y un dormitorio luminoso. Precio solicitado de DKK 398.000 (aproximadamente €53.351), aproximadamente €292/m².
 
 https://realhunt.co/es/deal/dk-andst-house-53k-0deb
+
+### Casa modernizada de 145 m² a 4 km del Mar del Norte en Saltum
+
+56.971 € · Saltum · 145 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa en una parcela privada con un jardín cerrado en Saltum, entre Blokhus y Løkken, a distancia de paseo de tiendas, escuela y autobuses a Aalborg e Hjørring, y a unos 4 km de la playa. Ha sido modernizada paso a paso, con una cocina nueva en 2016, baño en 2020 y aseo de invitados en 2023. Tiene 145 m² en una parcela de 1.029 m². Las fotos muestran una casa de ladrillo rojo con un garaje y una cocina negra moderna. Pidiendo DKK 425.000 (aproximadamente 56.971 euros), aproximadamente 393 euros/m².
+
+https://realhunt.co/es/deal/dk-saltum-house-57k-f3f0
 
 ### Casa amarilla de pueblo con patio-jardín en Fionia por 60.000 €
 
@@ -1085,6 +1165,14 @@ Una propiedad especial de 222 m² en Stenstrupvej cerca de Fragdrup, apartada de
 
 https://realhunt.co/es/deal/dk-fragdrup-house-66k-893f
 
+### Casa familiar luminosa de 156 m² con tejado de 2010 y paneles solares en Sjørup
+
+66.354 € · Sjørup, Viborg · 156 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una villa familiar luminosa y lista para entrar en Sjørup entre Viborg, Holstebro, Skive y Herning, con sus propias tiendas y un gran bosque cercano. El tejado se reemplazó en 2010, se instaló un sistema solar de 4,5 kW, se renovaron parcialmente suelos y techos y la propiedad recibió una alcantarilla separada en 2023. Tiene 156 m² en una parcela de 919 m². Las fotos muestran una casa de ladrillo amarillo con garaje, una cocina blanca y un jardín ordenado. Pidiendo DKK 495.000 (aproximadamente 66.354 euros), aproximadamente 425 euros/m².
+
+https://realhunt.co/es/deal/dk-sjorup-house-66k-92e9
+
 ### Antigua escuela del pueblo, una villa de ladrillo rojo de 210 m² en Uhre
 
 66.354 € · Brande · 210 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -1093,6 +1181,22 @@ Una villa de ladrillo rojo acogedora de 210 m² en el pueblo de Uhre, a pocos ki
 
 https://realhunt.co/es/deal/dk-brande-house-66k-3b1f
 
+### Casa de 167 m² con garaje integrado y vistas al campo en Ansager
+
+66.354 € · Ansager · 167 m² · 7 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una villa grande en Ansager con naturaleza a la puerta, 167 m² de espacio habitable en tres niveles (270 m² en total), una cocina luminosa, un salón grande, dos baños y un garaje integrado en el sótano, en una parcela de 957 m². Las fotos muestran una casa blanca en un jardín con un estanque, una cocina con vistas al campo y un salón y comedor grande. Pidiendo DKK 495.000 (aproximadamente 66.354 euros), aproximadamente 397 euros/m².
+
+https://realhunt.co/es/deal/dk-ansager-house-66k-e601
+
+### Casa espaciosa de 226 m² en tres pisos en Bonderup cerca de Fjerritslev
+
+70.375 € · Bonderup, Fjerritslev · 226 m² · 7 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa espaciosa y flexible de 226 m² en Bonderup Østergade cerca de Fjerritslev, en la planta baja, primer piso y buhardilla, con un baño grande con calefacción por suelo radiante, un salón grande y varios dormitorios, en una parcela de 307 m². Las fotos muestran una casa blanca con balcón, un jardín trasero con terraza y una cocina blanca. Pidiendo DKK 525.000 (aproximadamente 70.375 euros), aproximadamente 311 euros/m².
+
+https://realhunt.co/es/deal/dk-bonderup-house-70k-058e
+
 ### Casa de campo de 202 m² con granero a 800 m del Mar del Norte en Fjaltring
 
 73.056 € · Fjaltring, Lemvig · 202 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -1100,6 +1204,14 @@ https://realhunt.co/es/deal/dk-brande-house-66k-3b1f
 Una casa de campo en Fjaltring, a 800 metros del Mar del Norte y sus largas y amplias playas de arena, rodeada de arbustos altos y manzanos. Desde el primer piso puedes ver la puesta de sol sobre el mar. La casa bien cuidada de 1½ pisos tiene 202 m², una gran sala de estar central y una cocina larga, con un granero espacioso y un pequeño invernadero en una parcela de 3.779 m². Las fotos muestran la casa blanca en un paisaje de dunas e interior de madera cálido. Precio solicitado DKK 545.000 (aproximadamente 73.056 €), aproximadamente 362 €/m².
 
 https://realhunt.co/es/deal/dk-fjaltring-house-73k-32d0
+
+### Casa de ladrillo rojo de 232 m² en el centro de Gjerrild en Djursland
+
+73.056 € · Gjerrild, Grenaa · 232 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una villa de ladrillo rojo en Gjerrild Bygade en el medio de Gjerrild, con 232 m² de espacio habitable, dos baños y un fácil jardín en una parcela de 515 m². Hay una escuela libre popular y guardería en el pueblo, y también puede utilizarse como casa de vacaciones bajo un acuerdo de vivienda flexible. Las fotos muestran una casa de ladrillo larga, una cocina blanca, un salón y un estudio en la buhardilla. Pidiendo DKK 545.000 (aproximadamente 73.056 euros), aproximadamente 315 euros/m².
+
+https://realhunt.co/es/deal/dk-gjerrild-house-73k-58e8
 
 ### Casa bien cuidada de 3 dormitorios con parcela de 485 m2 en Fåborg, Jutlandia Meridional
 
@@ -1117,6 +1229,14 @@ Construida en 1900, esta casa de 135 m2 ha sido renovada con el paso del tiempo.
 
 https://realhunt.co/es/deal/dk-hornum-renovated-house-plot-80k
 
+### Granja de 195 m² de una sola planta renovada en 3.159 m² cerca de Fjerritslev
+
+79.759 € · Bonderupvang, Fjerritslev · 195 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una propiedad rural de 195 m² en un nivel en Bonderupvang cerca de Fjerritslev, renovada y modernizada a lo largo de los años, con cuatro dormitorios, dos salones, un baño y un aseo de invitados en una parcela de 3.159 m². El salón tiene un techo de madera clara con vigas expuestas y calefacción por suelo radiante. Las fotos muestran edificios agrícolas blancos alrededor de un césped con un estanque y un gran salón amueblado. Pidiendo DKK 595.000 (aproximadamente 79.759 euros), aproximadamente 409 euros/m².
+
+https://realhunt.co/es/deal/dk-bonderupvang-farmhouse-80k-c7c6
+
 ### Casa atmosférica de 271 m² en el corazón de Fasterholt
 
 79.759 € · Fasterholt, Brande · 271 m² · 8 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -1132,6 +1252,14 @@ https://realhunt.co/es/deal/dk-fasterholt-house-80k-aed4
 La antigua escuela del pueblo en Faster cerca de Skjern, con 440 m² de espacio habitable en dos pisos en una parcela de 4.894 m²; la antigua casa del maestro es ahora el área de vivienda principal, con una gran sala de estar iluminada desde ambos lados, y hay espacio para varias generaciones u hobbies. Las fotos muestran un edificio de ladrillo rojo con un invernadero y habitaciones amplias y luminosas. Precio solicitado DKK 595.000 (aproximadamente €79.759), aproximadamente €181/m².
 
 https://realhunt.co/es/deal/dk-faster-house-80k-ceca
+
+### Casa histórica de 203 m² en el casco antiguo de Løgstør junto al Limfjord
+
+79.759 € · Løgstør · 203 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa histórica de 203 m² en Købmagergade en el barrio antiguo de Løgstør, cerca del Limfjord, con un vestíbulo de entrada grande, un dormitorio con su propio baño grande, un salón y comedor grande, un aseo de invitados y una terraza de patio soleada, en una parcela de 652 m². Las fotos muestran una casa roja en una calle adoquinada, una vista aérea de la ciudad y el fiordo y una cocina gris moderna. Pidiendo DKK 595.000 (aproximadamente 79.759 euros), aproximadamente 393 euros/m².
+
+https://realhunt.co/es/deal/dk-logstor-house-80k-12c5
 
 ### Casa lista para entrar a vivir de 3 dormitorios con vistas abiertas en Vindblæs, Jutlandia Septentrional
 
@@ -1196,6 +1324,14 @@ https://realhunt.co/es/deal/dk-nakskov-well-maintained-villa-carport-93k
 Construida en 1949, esta villa bien mantenida tiene un estilo clásico de ladrillo, tejado negro y ventanas atractivas. Es una villa funcional situada en el centro de Kollemorten, a poca distancia de la naturaleza. La parcela mide 905 m2 e incluye un gran jardín verde con espacio para jugar, un invernadero y zonas de terraza, protegido por un seto en 3 lados. La superficie habitable es de 139 m2 distribuida en 1,5 plantas, más un sótano de 5 m2. La planta baja tiene entrada, una cocina luminosa con buen espacio para comer y vistas al jardín, y un salón amplio. Precio 695.000 DKK (unos €93.100), unos €670/m².
 
 https://realhunt.co/es/deal/dk-kollemorten-well-maintained-villa-garden-93k
+
+### Casa de 246 m² con planta baja renovada y vistas cerca de Nordborg
+
+93.700 € · Havnbjerg, Nordborg · 246 m² · 6 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de 246 m² en Havnbjerg cerca de Nordborg en Als, con una planta baja totalmente renovada (cocina, cuarto de baño y lavadero nuevos) y ventanas de triple acristalamiento nuevas en toda la casa, en una parcela de 1.111 m² con vista sobre el campo verde. La primera planta está lista para renovación y la casa está preparada para dividirse en dos viviendas. Las fotos muestran la casa en un jardín verde y una cocina blanca completamente nueva. Precio solicitado DKK 699.000 (aproximadamente 93.700 €), aproximadamente 381 €/m².
+
+https://realhunt.co/es/deal/dk-havnbjerg-house-94k-3321
 
 ### Casa de 4 dormitorios bien mantenida con jardín y terreno en Jebjerg, Jutlandia Occidental
 
@@ -1337,7 +1473,7 @@ https://realhunt.co/es/deal/dk-skovsgaard-house-40k-77a3
 
 39.544 € · Jerslev J · 125 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Una encantadora casa adosada antigua de 125 m² de 1905 en Palægade en el centro de Jerslev, cerca de tiendas, escuela y actividades de ocio, con cuatro dormitorios, un luminoso salón con ventana salediza, una cocina comedor, un pequeño jardín y un gran garaje doble de 34 m². Las fotos muestran una casa blanca y un salón con techos de madera. Precio solicitado DKK 295.000 (aproximadamente 39.544 €), aproximadamente 316 €/m².
+Una encantadora casa unifamiliar de 1905 de 125 m² en Palægade en el centro de Jerslev, cerca de tiendas, escuela y actividades de ocio, con cuatro dormitorios, un luminoso salón con ventana salediza, cocina comedor, pequeño jardín y un gran garaje doble de 34 m². Las fotos muestran una casa blanca y un salón con techos de madera. Pidiendo DKK 295.000 (aproximadamente 39.544 euros), aproximadamente 316 euros/m².
 
 https://realhunt.co/es/deal/dk-jerslev-j-house-40k-f168
 
@@ -1373,6 +1509,14 @@ Una propiedad clásica de paja de 167 m² de 1893 en Gislev en Funen, en hermoso
 
 https://realhunt.co/es/deal/dk-gislev-house-46k-4aac
 
+### Casa pequeña de 120 m² con taller y cobertizo para maquinaria junto a campos abiertos en Troestrup
+
+46.917 € · Troestrup, Hobro · 120 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa pequeña y acogedora en Troestrup cerca de Hobro, mirando a campos abiertos con un jardín cerrado, más un taller y cobertizo para maquinaria, en una parcela de 1.354 m². El salón ha sido completamente renovado con aislamiento adicional en suelo y paredes, mientras que el comedor conserva sus detalles originales. Las fotos muestran una casa de ladrillo rojo con una construcción blanca y una cocina de país. Pidiendo DKK 350.000 (aproximadamente 46.917 euros), aproximadamente 391 euros/m².
+
+https://realhunt.co/es/deal/dk-troestrup-house-47k-9ec8
+
 ### Casa de 160 m² con paneles solares cerca de Tjele Langsø
 
 50.268 € · Nr Vinge, Tjele · 160 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -1380,6 +1524,14 @@ https://realhunt.co/es/deal/dk-gislev-house-46k-4aac
 Una casa de 160 m² en dos plantas en Nørre Vinge cerca de Tjele Langsø, con una cocina, un baño y un gran salón en forma de L que se abre a las terrazas, tres dormitorios en la planta superior, una gran construcción anexa con un taller, y un sistema solar de 3 kW en el tejado. Las fotos muestran una casa de ladrillo rojo y un salón luminoso. Pidiendo DKK 375.000 (aproximadamente 50.268 €), aproximadamente 314 €/m².
 
 https://realhunt.co/es/deal/dk-nr-vinge-house-50k-d951
+
+### Casa de 130 m² cerca de playa, escuela y tiendas en Harre
+
+50.268 € · Harre, Roslev · 130 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una encantadora casa en una carretera tranquila en Harre cerca de Roslev, cerca de la playa, escuela y tiendas, con cuatro dormitorios y un salón con estufa de leña, en una fácil parcela de 666 m². Es una base sólida con espacio para modernizar. Las fotos muestran una casa de ladrillo con un frontón de balcón, una cocina de madera y un salón luminoso. Pidiendo DKK 375.000 (aproximadamente 50.268 euros), aproximadamente 387 euros/m².
+
+https://realhunt.co/es/deal/dk-harre-house-50k-8678
 
 ### Propiedad de campo de cuatro alas en 4.100 m² cerca de Løgstør
 
@@ -1389,6 +1541,14 @@ Una propiedad de campo clásica de cuatro alas con 158 m² de espacio habitable 
 
 https://realhunt.co/es/deal/dk-salling-farmhouse-53k-a0d3
 
+### Casa bien conservada de 124 m² con jardín tipo parque cerca del fiordo en Lyngs
+
+52.949 € · Lyngs, Thyholm · 124 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa encantadora y bien conservada en Jestrup cerca de Lyngs en Thyholm, con buenos salones y un jardín tipo parque con una gran terraza orientada al sur, a unos diez minutos a pie del fiordo. Tiene permiso de vivienda flexible para uso vacacional y está a 6 km de Hvidbjerg, con trenes a Thisted y Struer. Las fotos muestran una casa amarilla con tejado de tejas naranjas, un garaje y un jardín cuidado con setos. Precio solicitado DKK 395.000 (aproximadamente 52.949 €), aproximadamente 427 €/m².
+
+https://realhunt.co/es/deal/dk-lyngs-house-53k-0636
+
 ### Casa de 1911 de 150 m² con estufa de leña y un taller grande en Lihme
 
 52.949 € · Lihme, Spøttrup · 150 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -1396,6 +1556,30 @@ https://realhunt.co/es/deal/dk-salling-farmhouse-53k-a0d3
 Una villa de 1911 en Lihme en Salling con espacios amplios, una distribución funcional y un taller grande para hobbies. El comedor y la sala de estar tienen una estufa de leña y una puerta a la terraza, y la cocina está abierta al comedor. Tiene 150 m² de espacio habitable en una parcela de 778 m². Las fotos muestran una casa blanca con tejado rojo, una puerta de cocina arqueada y un edificio garaje separado. Precio solicitado de DKK 395.000 (aproximadamente €52.949), aproximadamente €353/m².
 
 https://realhunt.co/es/deal/dk-lihme-house-53k-f793
+
+### Casa bien cuidada de 1971 de 128 m² con sótano de 128 m² en Kjeldbjerg
+
+52.949 € · Kjeldbjerg, Skive · 128 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa bien cuidada de 1971 en Kjeldbjerg cerca de Skive, en estado original, con 128 m² de espacio habitable más un sótano alto y útil de 128 m², en una parcela grande de 1.991 m² con jardines y un jardín maduro. Las fotos muestran una casa de ladrillo amarillo, una cocina de madera y un salón luminoso con estanterías integradas. Pidiendo DKK 395.000 (aproximadamente 52.949 euros), aproximadamente 414 euros/m².
+
+https://realhunt.co/es/deal/dk-kjeldbjerg-house-53k-0a10
+
+### Casa de campo de 156 m² en una parcela de 4.507 m² con árboles frutales cerca de Hjallerup
+
+56.971 € · Hjallerup · 156 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una propiedad de campo de bajo precio cerca de Hjallerup y la autopista de Jutlandia del Norte, en una parcela grande y protegida de 4.507 m² con muchos árboles antiguos y árboles frutales. La casa de 1½ pisos tiene 156 m² y dos baños. Las fotos muestran una casa blanca en un jardín verde, un vestíbulo con un baúl de madera y una cocina clásica. Pidiendo DKK 425.000 (aproximadamente 56.971 euros), aproximadamente 365 euros/m².
+
+https://realhunt.co/es/deal/dk-hjallerup-house-57k-c68e
+
+### Casa de ladrillo lista para ocupar de 140 m² con etiqueta energética B en Øster Assels
+
+56.971 € · Øster Assels · 140 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa de ladrillo luminosa y lista para ocupar de 140 m² de 1974 en una calle tranquila en Øster Assels en Mors, ampliamente renovada en 2021 con techos, suelos, paredes y accesorios nuevos, y etiqueta energética B. Los tejados del garaje y la terraza cubierta se sustituyeron en 2026. Las fotos muestran una casa de ladrillo amarillo, un jardín y una cocina nueva de madera clara. Precio solicitado DKK 425.000 (aproximadamente 56.971 €), aproximadamente 407 €/m².
+
+https://realhunt.co/es/deal/dk-oster-assels-house-57k-9fed
 
 ### Casa de campo con techo de paja de 165 m² cerca de Frøbjerg Bavnehøj en Orte
 
@@ -1437,6 +1621,14 @@ Una casa de campo tradicional de 1877 justo fuera de Hem en Salling, en una parc
 
 https://realhunt.co/es/deal/dk-hem-house-64k-c642
 
+### Casa de 175 m² con tres salones a pocos minutos de Kolding
+
+63.673 € · Sdr Vilstrup, Kolding · 175 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa de 175 m² en Sønder Vilstrup, con campos abiertos al otro lado de la carretera y solo a pocos minutos en coche de Kolding. La escuela y guardería de Eltang están a unos 4 km y el fiordo de Kolding está cerca. La planta baja tiene tres salones y hay dos baños, en una parcela de 1.138 m². Las fotos muestran una casa de ladrillo en un gran césped y habitaciones luminosas y vacías listas para decorar. Pidiendo DKK 475.000 (aproximadamente 63.673 euros), aproximadamente 364 euros/m².
+
+https://realhunt.co/es/deal/dk-sdr-vilstrup-house-64k-450a
+
 ### Villa familiar de 216 m² con un gran jardín en Vester Hvidbjerg en Mors
 
 63.673 € · V Hvidbjerg, Karby · 216 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -1452,6 +1644,14 @@ https://realhunt.co/es/deal/dk-v-hvidbjerg-house-64k-e517
 Una casa bien planificada de 195 m² en Junget cerca de Roslev, con una cocina comedor grande bajo vigas vistas, una zona de comedor con ventanales grandes, una sala de estar con puerta a la terraza y dos baños, en una parcela de 788 m². Varios dormitorios en la planta baja y arriba. Las fotos muestran una casa de ladrillo con paneles solares, una sala de jardín luminosa y una cocina con azulejos. Precio solicitado de DKK 495.000 (aproximadamente €66.354), aproximadamente €340/m².
 
 https://realhunt.co/es/deal/dk-junget-house-66k-7c92
+
+### Granja con entramado de madera de 183 m² cerca de playa y bosque en Husby
+
+66.354 € · Husby, Ejby · 183 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una granja llena de carácter en el pueblo de Husby cerca de Ejby en Funen, cerca de playa y bosque, con techos altos, dos salones conectados divididos por puertas de cristal francesas y dos cuartos de baño, en una parcela de 1.787 m². Las fotos muestran una casa de entramado de madera techada, un gran solario y amplios jardines. Precio solicitado DKK 495.000 (aproximadamente 66.354 €), aproximadamente 363 €/m².
+
+https://realhunt.co/es/deal/dk-husby-farmhouse-66k-2219
 
 ### Propiedad de dos unidades cerca del castillo de Gram y Gram Å
 
@@ -1469,6 +1669,30 @@ Una propiedad con entramado de madera de 243 m² de 1800 en un camino de grava p
 
 https://realhunt.co/es/deal/dk-pederstrup-house-66k-97ef
 
+### Casa clásica de ladrillo rojo de 1933 de 155 m² en Sangstrup cerca de Grenaa
+
+66.354 € · Sangstrup, Grenaa · 155 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa clásica de ladrillo rojo del maestro constructor de 1933 en Sangstrup cerca de Grenaa, sólida y bien construida, con 155 m² y espacio para modernizar al gusto propio, en una parcela de 985 m². El agente deja claro que necesita una serie de actualizaciones. Las fotos muestran una casa de ladrillo rojo en un jardín verde, una puerta de entrada con escalones de piedra y habitaciones luminosas bajo vigas expuestas. Pidiendo DKK 495.000 (aproximadamente 66.354 euros), aproximadamente 428 euros/m².
+
+https://realhunt.co/es/deal/dk-sangstrup-house-66k-3b4a
+
+### Casa familiar de 184 m² con vistas al campo y dos baños en Sørvad
+
+73.056 € · Sørvad · 184 m² · 6 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa de 184 m² en Vognstrupvej en Sørvad con dos salones, dos baños y una distribución familiar, en una parcela de 706 m² con jardín y terraza. Se encuentra en un entorno tranquilo con vistas a campos abiertos. Las fotos muestran una casa de ladrillo amarillo, una cocina blanca y un salón con techo de madera abovedado y grandes ventanas. Pidiendo DKK 545.000 (aproximadamente 73.056 euros), aproximadamente 397 euros/m².
+
+https://realhunt.co/es/deal/dk-sorvad-house-73k-d3d1
+
+### Casa de 163 m² modernizada con sótano de 85 m² en Uglev en Thyholm
+
+78.418 € · Uglev, Thyholm · 163 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa bien cuidada en Uglev en Thyholm, modernizada a lo largo de los años, con 163 m² en dos plantas, un sótano utilizable de 85 m² y un garaje de ladrillo de 30 m², en una parcela de 700 m² con jardín cerrado. Tiene permiso de vivienda flexible, por lo que también puede utilizarse como casa de vacaciones, y el tren está cerca. Las fotos muestran una casa de ladrillo rojo, una cocina abierta con isla y un balcón sobre el jardín. Pidiendo DKK 585.000 (aproximadamente 78.418 euros), aproximadamente 481 euros/m².
+
+https://realhunt.co/es/deal/dk-uglev-house-78k-e9e3
+
 ### Casa de 2 dormitorios bien conservada con amplio jardín en Gl. Ullits, Jutlandia Septentrional
 
 79.700 € · Gl. Ullits, North Jutland · 128 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-11-30
@@ -1485,6 +1709,22 @@ Una propiedad de 296 m² en una planta de 1922 en Harring Bro Vej cerca de Sneds
 
 https://realhunt.co/es/deal/dk-harring-farmhouse-80k-3885
 
+### Villa del maestro constructor de 1914 de 207 m² con cocina y baño nuevos en Vester Hæsinge
+
+79.759 € · V Hæsinge, Broby · 207 m² · 6 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa clásica del maestro constructor de 1914 en Birkevej en el pueblo tranquilo de Vester Hæsinge en Funen, con 207 m², dos baños, y una cocina, baño y ventanas nuevos instalados por los propietarios actuales, en una parcela de 930 m². Las fotos muestran una villa blanca con mirador, un salón luminoso y la planta. Pidiendo DKK 595.000 (aproximadamente 79.759 euros), aproximadamente 385 euros/m².
+
+https://realhunt.co/es/deal/dk-v-haesinge-house-80k-b177
+
+### Casa de 188 m² con terraza envolvente y vistas cerca de Aarup
+
+79.759 € · Ladegård, Aarup · 188 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una villa encantadora de 188 m² en Ladegård, a cinco minutos en coche de Aarup en Funen, con vistas sobre el campo y una gran terraza de madera alrededor de la esquina suroeste de la casa, dos cuartos de baño y una parcela de 1.043 m². Las fotos muestran una casa con tejado rojo en un jardín verde, una cocina de pino y la terraza. Precio solicitado DKK 595.000 (aproximadamente 79.759 €), aproximadamente 424 €/m².
+
+https://realhunt.co/es/deal/dk-ladegaard-house-80k-a5a8
+
 ### Casa de 270 m² en una parcela de 1.360 m² en el centro de Lintrup
 
 79.759 € · Lintrup · 270 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -1500,6 +1740,14 @@ https://realhunt.co/es/deal/dk-lintrup-house-80k-2c7c
 Una gran casa doble en Mintebjerg en la isla de Als, con una vivienda principal de 224 m² y un apartamento separado de 76 m² que está vacío para el comprador, en una parcela de 5.164 m². También hay una dependencia de 320 m² con un garaje y habitaciones de ocio. El tejado de un lado se renovó en 2014 y los propietarios actuales reemplazaron el otro lado. Las fotos muestran una granja amarilla, una cocina y una sala de estar con vigas expuestas. Pidiendo DKK 595.000 (aproximadamente €79.759), aproximadamente €356/m².
 
 https://realhunt.co/es/deal/dk-mintebjerg-farmhouse-80k-00a6
+
+### Gran casa de 210 m² con terraza orientada al sur entre campos cerca de Bjerringbro
+
+79.759 € · Lee, Bjerringbro · 210 m² · 6 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una gran villa de 210 m² en Lee Byvej cerca de Bjerringbro, rodeada de campos y con fácil acceso a las necesidades diarias, con dos baños, una terraza orientada al sur y una parcela de 2.215 m². Las fotos muestran una casa de ladrillo alrededor de un patio pavimentado y una gran cocina blanca con isla negra. Pidiendo DKK 595.000 (aproximadamente 79.759 euros), aproximadamente 380 euros/m².
+
+https://realhunt.co/es/deal/dk-lee-house-80k-1e2f
 
 ### Antigua lechería convertida en casa de 240 m² con 705 m² de dependencias en Rangstrup
 

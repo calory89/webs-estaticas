@@ -2,7 +2,7 @@
 
 > RealHunt publica casas baratas en venta en todo el mundo (la mayoría por menos de 100.000 €), revisadas una a una por una persona y calificadas de 70 a 98 frente a todas las demás casas de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original.
 
-Hoy: 1611 casas en 39 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-06 17:11 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
+Hoy: 1642 casas en 39 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-06 17:38 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
 
 ## Páginas principales
 
@@ -35,12 +35,12 @@ Hoy: 1611 casas en 39 países (un país cuenta a partir de 3 casas). Actualizado
 
 ### Para buscar casas
 
-- [Casas en venta por país: 1.611 viviendas en 39 países](https://realhunt.co/es/homes)
+- [Casas en venta por país: 1.642 viviendas en 39 países](https://realhunt.co/es/homes)
 - [Casas nuevas en RealHunt, primero las más recientes](https://realhunt.co/es/new)
 - [Bajadas de precio: casas que acaban de abaratarse](https://realhunt.co/es/price-drops)
 - [Las mejores casas de RealHunt, por país](https://realhunt.co/es/best)
 - [Qué se compra con 100.000 € en 32 países](https://realhunt.co/es/what-100k-buys)
-- [Casas en venta en Dinamarca (385, desde 17.158 €)](https://realhunt.co/es/homes/denmark)
+- [Casas en venta en Dinamarca (416, desde 17.158 €)](https://realhunt.co/es/homes/denmark)
 - [Casas en venta en Francia (293, desde 39.000 €)](https://realhunt.co/es/homes/france)
 - [Casas en venta en España (165, desde 39.000 €)](https://realhunt.co/es/homes/spain)
 - [Casas en venta en Estados Unidos (140, desde 30.090 €)](https://realhunt.co/es/homes/united-states)
@@ -99,7 +99,7 @@ Hoy: 1611 casas en 39 países (un país cuenta a partir de 3 casas). Actualizado
 
 ## Países
 
-- [Casas en venta en Dinamarca](https://realhunt.co/es/homes/denmark): 385 casas. Texto: https://realhunt.co/es/homes/denmark.md
+- [Casas en venta en Dinamarca](https://realhunt.co/es/homes/denmark): 416 casas. Texto: https://realhunt.co/es/homes/denmark.md
 - [Casas en venta en Francia](https://realhunt.co/es/homes/france): 312 casas. Texto: https://realhunt.co/es/homes/france.md
 - [Casas en venta en España](https://realhunt.co/es/homes/spain): 172 casas. Texto: https://realhunt.co/es/homes/spain.md
 - [Casas en venta en Estados Unidos](https://realhunt.co/es/homes/united-states): 144 casas. Texto: https://realhunt.co/es/homes/united-states.md

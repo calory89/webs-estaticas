@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 7776,
-  "indexable": 6909,
+  "pages": 7848,
+  "indexable": 6981,
   "noindex": 867,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,12 +17,12 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 6890,
+  "pages_with_hreflang": 6962,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 6881,
-  "redirects": 3421,
+  "with_lastmod": 6953,
+  "redirects": 3427,
   "moved_stubs": 448
  },
  "failures": [],
@@ -130,14 +130,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 3348,
+   "median_words": 3351,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 488,
-   "indexable": 488,
+   "pages": 489,
+   "indexable": 489,
    "noindex": 0,
    "median_words": 1865,
    "title_over_60": 1,
@@ -199,8 +199,8 @@
    "inlinks_under_3": 0
   },
   "/deal/*": {
-   "pages": 1611,
-   "indexable": 1611,
+   "pages": 1642,
+   "indexable": 1642,
    "noindex": 0,
    "median_words": 1580,
    "title_over_60": 1,
@@ -355,14 +355,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4073,
+   "median_words": 4078,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 488,
-   "indexable": 488,
+   "pages": 489,
+   "indexable": 489,
    "noindex": 0,
    "median_words": 2140,
    "title_over_60": 1,
@@ -424,10 +424,10 @@
    "inlinks_under_3": 0
   },
   "/es/deal/*": {
-   "pages": 1611,
-   "indexable": 1611,
+   "pages": 1642,
+   "indexable": 1642,
    "noindex": 0,
-   "median_words": 1544,
+   "median_words": 1541,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -514,8 +514,8 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 585,
-   "indexable": 585,
+   "pages": 589,
+   "indexable": 589,
    "noindex": 0,
    "median_words": 1833,
    "title_over_60": 0,
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1414,
+   "median_words": 1387,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -589,7 +589,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1345,
+   "median_words": 1359,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,8 +820,8 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 585,
-   "indexable": 585,
+   "pages": 589,
+   "indexable": 589,
    "noindex": 0,
    "median_words": 1590,
    "title_over_60": 0,
@@ -913,7 +913,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1221,
+   "median_words": 1217,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -958,7 +958,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1107,
+   "median_words": 1117,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 6907,
+   "pages with JSON-LD changed": 6979,
    "RealEstateListing: availability left out (advert not confirmed)": 582,
    "Article: image added from the share card": 52
   },
@@ -1198,35 +1198,35 @@
   ]
  },
  "spanish": {
-  "twins": 1674,
+  "twins": 1679,
   "groups": {
    "homes": {
-    "pages": 1611,
-    "twins": 1611,
+    "pages": 1642,
+    "twins": 1642,
     "words": 0,
     "english": 0,
-    "by_hand": 1611,
+    "by_hand": 1642,
     "spanish_pct": 0
    },
    "places": {
-    "pages": 1115,
-    "twins": 1115,
-    "words": 981974,
+    "pages": 1120,
+    "twins": 1120,
+    "words": 988989,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3571,
+    "words": 3556,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.05
+    "spanish_pct": 84.98
    },
    "content": {
     "pages": 599,
     "twins": 597,
-    "words": 470012,
+    "words": 470018,
     "english": 88,
     "by_hand": 44,
     "spanish_pct": 99.98
@@ -1242,17 +1242,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 7776,
-   "indexable": 6909,
+   "checked": 7848,
+   "indexable": 6981,
    "max_depth": 3,
-   "titles_changed_since_last_build": 151,
+   "titles_changed_since_last_build": 231,
    "external_link_hosts": 334,
-   "click_handler_instead_of_link": 2184,
+   "click_handler_instead_of_link": 2192,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 20,
    "year_in_title": 2,
    "near_identical_pages": 564,
-   "title_changed_twice_in_28_days": 118,
+   "title_changed_twice_in_28_days": 133,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1299,25 +1299,25 @@
     "/cheap-houses/cheapest: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 3 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/cheapest-in-denmark: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/cheapest-in-france: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
-    "... 2144 more"
+    "... 2152 more"
    ],
    "no_text_without_javascript": [
     "/ecobeachcity (39 words)"
    ],
    "keyword_stuffing": [
-    "/es/homes/denmark/page/6: \"copenhague apartamento\" 16 times, 6% of the words",
-    "/es/homes/denmark/page/7: \"copenhague apartamento\" 24 times, 10% of the words",
+    "/es/homes/denmark/page/7: \"copenhague apartamento\" 15 times, 6% of the words",
+    "/es/homes/denmark/page/8: \"copenhague apartamento\" 25 times, 10% of the words",
     "/es/homes/france/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/7: \"dormitorios con jardín\" 16 times, 11% of the words",
     "/es/homes/france/page/9: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 19 times, 9% of the words",
-    "/homes/denmark/page/10: \"bedroom house\" 30 times, 16% of the words",
-    "/homes/denmark/page/11: \"bedroom house\" 26 times, 14% of the words",
-    "/homes/denmark/page/12: \"bedroom house\" 29 times, 17% of the words",
-    "/homes/denmark/page/13: \"bedroom house\" 18 times, 11% of the words",
-    "/homes/denmark/page/5: \"bedroom house\" 12 times, 6% of the words",
-    "/homes/denmark/page/8: \"bedroom house\" 26 times, 14% of the words",
-    "/homes/denmark/page/9: \"bedroom house\" 24 times, 13% of the words",
+    "/homes/denmark/page/10: \"bedroom house\" 24 times, 13% of the words",
+    "/homes/denmark/page/11: \"bedroom house\" 30 times, 16% of the words",
+    "/homes/denmark/page/12: \"bedroom house\" 26 times, 14% of the words",
+    "/homes/denmark/page/13: \"bedroom house\" 29 times, 17% of the words",
+    "/homes/denmark/page/14: \"bedroom house\" 19 times, 11% of the words",
+    "/homes/denmark/page/6: \"bedroom house\" 12 times, 6% of the words",
+    "/homes/denmark/page/9: \"bedroom house\" 26 times, 14% of the words",
     "/homes/france/page/2: \"house with garden\" 12 times, 10% of the words",
     "/homes/france/page/3: \"house with garden\" 11 times, 9% of the words",
     "/homes/france/page/4: \"house with garden\" 10 times, 8% of the words",
@@ -1374,54 +1374,54 @@
     "... 524 more"
    ],
    "title_changed_twice_in_28_days": [
-    "/cheap-houses/by-the-sea: Houses by the sea (186, from €15,322) · RealHunt",
-    "/cheap-houses/near-aarhus: Cheap houses for sale within 100 km of Aarhus (125)",
-    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (550, from €10,240)",
-    "/cheap-houses/near-an-airport-in-denmark: Homes within 30 km of an airport in Denmark (149) · RealHunt",
-    "/cheap-houses/new-this-month: Houses added in the last 30 days (1141, from €15,322)",
-    "/cheap-houses/new-this-month-in-denmark: Cheap homes added in the last 30 days in Denmark (340)",
-    "/cheap-houses/new-this-week: Cheap homes added in the last 7 days (551, from €15,322)",
-    "/cheap-houses/over-100-sqm-under-50000: Cheap houses over 100 m² under €50,000 (120, from €15,322)",
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (775, from €15,322) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-denmark: Cheap houses over 120 m² in Denmark (288, from €26,139)",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (1205, from €7,400) · RealHunt",
-    "/cheap-houses/score-90-plus: Cheap houses scoring 90 or more (469, from €7,400)",
-    "/cheap-houses/score-90-plus-in-denmark: Cheap houses scoring 90 or more in Denmark (202) · RealHunt",
-    "/cheap-houses/single-storey: Single-storey houses (91, from €10,240) · RealHunt",
-    "/cheap-houses/single-storey-in-denmark: Single-storey houses in Denmark (27, from €26,139)",
-    "/cheap-houses/stone-houses: Stone houses (157, from €12,000) · RealHunt",
-    "/cheap-houses/to-renovate: Cheap houses to renovate (29, from €17,158) · RealHunt",
-    "/cheap-houses/turnkey: Cheap move-in ready homes (424, from €15,930) · RealHunt",
-    "/cheap-houses/turnkey-in-denmark: Cheap move-in ready houses in Denmark (99, from €30,161)",
-    "/cheap-houses/turnkey-under-100000-in-denmark: Cheap move-in ready houses in Denmark under €100,000 (53)",
-    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (794, from €7,400)",
-    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (652, from €7,400)",
-    "/cheap-houses/under-100000-dollars-in-denmark: Cheap houses for sale in Denmark under $100,000 (168)",
-    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (931, from €7,400)",
-    "/cheap-houses/under-100000-pounds-in-denmark: Cheap houses for sale in Denmark under £100,000 (282)",
-    "/cheap-houses/under-20000: Cheap houses for sale under €20,000 (16, from €7,400)",
-    "/cheap-houses/under-30000: Cheap houses for sale under €30,000 (48, from €7,400)",
-    "/cheap-houses/under-500-per-sqm: Cheap houses under €500 per m² (331, from €7,400) · RealHunt",
-    "/cheap-houses/under-500-per-sqm-in-denmark: Cheap houses under €500 per m² in Denmark (137) · RealHunt",
-    "/cheap-houses/under-50000: Cheap houses for sale under €50,000 (186, from €7,400)",
-    "/cheap-houses/under-50000-dollars: Cheap houses for sale under $50,000 (156, from €7,400)",
-    "/cheap-houses/under-50000-pounds: Cheap homes for sale under £50,000 (295, from €7,400)",
-    "/cheap-houses/under-75000: Cheap houses for sale under €75,000 (456, from €7,400)",
-    "/cheap-houses/unusual-buildings: Castles, mills, churches and other unusual buildings (14)",
-    "/cheap-houses/village-houses: Cheap village houses (906, from €7,400) · RealHunt",
-    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (775, from €10,240)",
-    "/cheap-houses/with-a-terrace-in-denmark: Houses with a terrace or balcony in Denmark (126) · RealHunt",
-    "/cheap-houses/with-fibre-internet: Houses with fibre internet (24, from €42,947) · RealHunt",
-    "/cheap-houses/with-fireplace: Houses with a fireplace (367, from €7,400) · RealHunt",
-    "/cheap-houses/with-fireplace-in-denmark: Cheap houses with a fireplace in Denmark (34, from €26,676)",
-    "... 78 more"
+    "/cheap-houses/near-aarhus: Cheap houses for sale within 100 km of Aarhus (139)",
+    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (566, from €10,240)",
+    "/cheap-houses/near-an-airport-in-denmark: Homes within 30 km of an airport in Denmark (165) · RealHunt",
+    "/cheap-houses/new-this-month: Houses added in the last 30 days (1172, from €15,322)",
+    "/cheap-houses/new-this-month-in-denmark: Cheap houses added in the last 30 days in Denmark (371)",
+    "/cheap-houses/new-this-week: Cheap houses added in the last 7 days (582, from €15,322)",
+    "/cheap-houses/on-an-island: Homes on an island (98, from €30,000) · RealHunt",
+    "/cheap-houses/on-an-island-in-denmark: Cheap houses on an island in Denmark (25, from €53,500)",
+    "/cheap-houses/over-100-sqm-under-50000: Cheap houses over 100 m² under €50,000 (123, from €15,322)",
+    "/cheap-houses/over-120-sqm: Houses over 120 m² (805, from €15,322) · RealHunt",
+    "/cheap-houses/over-120-sqm-in-denmark: Cheap houses over 120 m² in Denmark (318, from €26,139)",
+    "/cheap-houses/over-80-sqm: Houses over 80 m² (1236, from €7,400) · RealHunt",
+    "/cheap-houses/score-90-plus: Cheap houses scoring 90 or more (500, from €7,400)",
+    "/cheap-houses/score-90-plus-in-denmark: Cheap houses scoring 90 or more in Denmark (233) · RealHunt",
+    "/cheap-houses/single-storey: Single-storey houses (92, from €10,240) · RealHunt",
+    "/cheap-houses/single-storey-in-denmark: Single-storey houses in Denmark (28, from €26,139)",
+    "/cheap-houses/stone-houses: Stone houses (158, from €12,000) · RealHunt",
+    "/cheap-houses/to-renovate: Cheap houses to renovate (30, from €17,158) · RealHunt",
+    "/cheap-houses/turnkey: Cheap move-in ready homes (428, from €15,930) · RealHunt",
+    "/cheap-houses/turnkey-in-denmark: Cheap move-in ready houses in Denmark (103, from €30,161)",
+    "/cheap-houses/turnkey-under-100000-in-denmark: Cheap move-in ready houses in Denmark under €100,000 (57)",
+    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (825, from €7,400)",
+    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (682, from €7,400)",
+    "/cheap-houses/under-100000-dollars-in-denmark: Cheap houses for sale in Denmark under $100,000 (198)",
+    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (962, from €7,400)",
+    "/cheap-houses/under-100000-pounds-in-denmark: Cheap houses for sale in Denmark under £100,000 (313)",
+    "/cheap-houses/under-500-per-sqm: Cheap houses under €500 per m² (362, from €7,400) · RealHunt",
+    "/cheap-houses/under-500-per-sqm-in-denmark: Cheap houses under €500 per m² in Denmark (168) · RealHunt",
+    "/cheap-houses/under-50000: Cheap houses for sale under €50,000 (189, from €7,400)",
+    "/cheap-houses/under-50000-dollars: Cheap houses for sale under $50,000 (157, from €7,400)",
+    "/cheap-houses/under-50000-pounds: Cheap homes for sale under £50,000 (306, from €7,400)",
+    "/cheap-houses/under-75000: Cheap houses for sale under €75,000 (478, from €7,400)",
+    "/cheap-houses/village-houses: Cheap village houses (928, from €7,400) · RealHunt",
+    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (789, from €10,240)",
+    "/cheap-houses/with-a-terrace-in-denmark: Houses with a terrace or balcony in Denmark (140) · RealHunt",
+    "/cheap-houses/with-fireplace: Houses with a fireplace (369, from €7,400) · RealHunt",
+    "/cheap-houses/with-fireplace-in-denmark: Cheap houses with a fireplace in Denmark (36, from €26,676)",
+    "/cheap-houses/with-garage: Houses with a garage (577, from €17,158) · RealHunt",
+    "/cheap-houses/with-garage-in-denmark: Cheap houses with a garage in Denmark (138, from €17,158)",
+    "/cheap-houses/with-garden: Houses with a garden (788, from €17,158) · RealHunt",
+    "... 93 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 190,
-   "2": 5031,
-   "3": 1686
+   "2": 5073,
+   "3": 1716
   },
   "noindex": {
    "set by its template": 417,
@@ -1445,7 +1445,7 @@
     "home": {
      "path": "/",
      "html_kb": 10.4,
-     "html_raw_kb": 41,
+     "html_raw_kb": 40.9,
      "jsonld_kb": 5.7,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
@@ -1521,11 +1521,11 @@
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 277
+       "kb": 281.5
       },
       {
        "path": "/sitemap/homes",
-       "kb": 255.8
+       "kb": 259.9
       },
       {
        "path": "/es/rentals/copenhagen",
@@ -1543,9 +1543,13 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 2704,
-     "over": 647,
+     "pages": 2714,
+     "over": 653,
      "biggest": [
+      {
+       "path": "/es/homes/denmark",
+       "kb": 152
+      },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
        "kb": 151.6
@@ -1561,25 +1565,25 @@
       {
        "path": "/es/homes/france",
        "kb": 150
-      },
-      {
-       "path": "/es/homes/greece",
-       "kb": 150
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 467,
+     "over": 629,
      "biggest": [
       {
        "path": "/ru/homes/france",
-       "kb": 132.5
+       "kb": 132.6
+      },
+      {
+       "path": "/ru/homes/denmark",
+       "kb": 130.4
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 127.3
+       "kb": 127.4
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-france",
@@ -1587,17 +1591,13 @@
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 125.6
-      },
-      {
-       "path": "/ru/homes/greece",
-       "kb": 125.5
+       "kb": 125.7
       }
      ]
     },
     "deal": {
      "limit_kb": 120,
-     "pages": 3222,
+     "pages": 3284,
      "over": 0,
      "biggest": [
       {
@@ -1653,9 +1653,9 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 511,
+  "sitemap-countries.xml": 515,
   "sitemap-prices.xml": 114,
-  "sitemap-cheap-houses.xml": 489,
+  "sitemap-cheap-houses.xml": 490,
   "sitemap-guides.xml": 61,
   "sitemap-costs.xml": 56,
   "sitemap-blog.xml": 39,
@@ -1673,7 +1673,7 @@
   "sitemap-homes-croatia.xml": 2,
   "sitemap-homes-cyprus.xml": 5,
   "sitemap-homes-czech-republic.xml": 3,
-  "sitemap-homes-denmark.xml": 385,
+  "sitemap-homes-denmark.xml": 416,
   "sitemap-homes-dominican-republic.xml": 5,
   "sitemap-homes-ecuador.xml": 6,
   "sitemap-homes-egypt.xml": 2,
@@ -1717,9 +1717,9 @@
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 110,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 511,
+  "sitemap-es-countries.xml": 515,
   "sitemap-es-prices.xml": 114,
-  "sitemap-es-cheap-houses.xml": 489,
+  "sitemap-es-cheap-houses.xml": 490,
   "sitemap-es-guides.xml": 61,
   "sitemap-es-costs.xml": 56,
   "sitemap-es-blog.xml": 37,
@@ -1737,7 +1737,7 @@
   "sitemap-es-homes-croatia.xml": 2,
   "sitemap-es-homes-cyprus.xml": 5,
   "sitemap-es-homes-czech-republic.xml": 3,
-  "sitemap-es-homes-denmark.xml": 385,
+  "sitemap-es-homes-denmark.xml": 416,
   "sitemap-es-homes-dominican-republic.xml": 5,
   "sitemap-es-homes-ecuador.xml": 6,
   "sitemap-es-homes-egypt.xml": 2,
@@ -1783,14 +1783,14 @@
  "pack": {
   "bundles": 256,
   "in_bundles": {
-   "en": 1611,
-   "es": 1611
+   "en": 1642,
+   "es": 1642
   },
   "single_files": {
    "en": 0,
    "es": 0
   },
-  "in_sitemaps": 3222,
+  "in_sitemaps": 3284,
   "in_sitemaps_not_served": []
  }
 }

@@ -1,6 +1,6 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 63 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Fjerritslev, Denmark (93, median price €26,676); Løkken, Denmark (93, median price €46,917).
+Among the 64 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Løkken, Denmark (93, median price €46,917); Pennsylvania, United States (92, median price €62,957).
 
 The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 6 December 2026.
 
@@ -11,12 +11,13 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Region | Country | Homes | Median score | Best score | Median price | Median €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
 | Santa Cruz de la Sierra | Bolivia | 6 | 93 | 94 | €78,298 | €418 |
-| Fjerritslev | Denmark | 5 | 93 | 95 | €26,676 | €157 |
 | Løkken | Denmark | 5 | 93 | 94 | €46,917 | €279 |
 | Pennsylvania | United States | 15 | 92 | 94 | €62,957 | €335 |
 | Louisiana | United States | 9 | 92 | 94 | €45,366 | €234 |
+| Fjerritslev | Denmark | 7 | 92 | 95 | €36,863 | €210 |
 | Spøttrup | Denmark | 5 | 91 | 96 | €52,949 | €303 |
 | South Jutland | Denmark | 19 | 90 | 95 | €106,500 | €697 |
+| Roslev | Denmark | 5 | 90 | 94 | €50,268 | €314 |
 | North Jutland | Denmark | 80 | 89 | 98 | €100,400 | €692 |
 | West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
 | Funen | Denmark | 15 | 89 | 94 | €93,200 | €766 |
@@ -79,7 +80,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,611 chosen listings (50% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,642 chosen listings (51% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

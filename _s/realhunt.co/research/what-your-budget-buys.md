@@ -1,8 +1,8 @@
 # What €50,000, €100,000 and €200,000 buy, country by country (2026)
 
-Between €50,001 and €100,000, the homes on RealHunt are largest in Bolivia (median 208 m²), Uruguay (median 196 m²), Panama (median 194 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 12 countries, most of them in Denmark (53), Italy (32), the United States (19).
+Between €50,001 and €100,000, the homes on RealHunt are largest in Bolivia (median 208 m²), Uruguay (median 196 m²), Panama (median 194 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 12 countries, most of them in Denmark (56), Italy (32), the United States (19).
 
-From 1,611 listings checked by a person, 6 December 2026. A home counts in one price band only.
+From 1,642 listings checked by a person, 6 December 2026. A home counts in one price band only.
 
 Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
@@ -13,7 +13,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/what-you
 
 | Country | Homes in band | Median size | Median €/m² | Bedrooms (median) | Best-scored home |
 | --- | --- | --- | --- | --- | --- |
-| Denmark | 53 | 157 m² | €246 | 4 | [220 m² farmhouse on a 9,200 m² plot outside Fjerritslev](https://realhunt.co/deal/dk-aalegaardsmark-farmhouse-46k-9769), €46,247, score 95 |
+| Denmark | 56 | 157 m² | €246 | 4 | [220 m² farmhouse on a 9,200 m² plot outside Fjerritslev](https://realhunt.co/deal/dk-aalegaardsmark-farmhouse-46k-9769), €46,247, score 95 |
 | Italy | 32 | 51 m² | €565 | 1 | [Four-level village house with sea and mountain views in Sangineto, Calabria](https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976), €22,000, score 93 |
 | United States | 19 | 175 m² | €244 | 4 | [3-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in Shreveport](https://realhunt.co/deal/us-shreveport-house-46k-f4n0), €46,292, score 94 |
 | Japan | 16 | 70 m² | €272 | 2 | [Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899), €15,930, score 94 |
@@ -45,7 +45,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/what-you
 
 | Country | Homes in band | Median size | Median €/m² | Bedrooms (median) | Best-scored home |
 | --- | --- | --- | --- | --- | --- |
-| Denmark | 170 | 157 m² | €512 | 4 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
+| Denmark | 198 | 160 m² | €481 | 4 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
 | France | 92 | 85 m² | €978 | 2 | [Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), €95,700, score 92 |
 | Spain | 76 | 81 m² | €981 | 2 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718), €69,000, score 95 |
 | Poland | 35 | 65 m² | €1,122 | 3 | [127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977), €57,120, score 96 |
@@ -118,7 +118,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/what-you
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,611 chosen listings (50% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,642 chosen listings (51% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

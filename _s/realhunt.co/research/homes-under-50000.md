@@ -1,6 +1,6 @@
 # Where the homes under €50,000 are: countries and regions (2026)
 
-186 of the 1,611 homes on RealHunt cost €50,000 or less, and 48 cost €30,000 or less. Most are in Denmark (53), Italy (32), the United States (19). The region with the most is Louisiana, United States, with 7.
+189 of the 1,642 homes on RealHunt cost €50,000 or less, and 48 cost €30,000 or less. Most are in Denmark (56), Italy (32), the United States (19). The region with the most is Louisiana, United States, with 7.
 
 Homes checked by a person and ready to live in, at their asking price on 6 December 2026. Countries and regions with fewer than 3 such homes are not listed.
 
@@ -10,7 +10,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/homes-un
 
 | Country | Homes at or under €50,000 | Share of the country's homes | At or under €30,000 | Cheapest | Median size |
 | --- | --- | --- | --- | --- | --- |
-| Denmark | 53 | 14% | 10 | €17,158 | 157 m² |
+| Denmark | 56 | 13% | 10 | €17,158 | 157 m² |
 | Italy | 32 | 30% | 13 | €12,000 | 51 m² |
 | United States | 19 | 13% | 0 | €30,090 | 175 m² |
 | Japan | 16 | 53% | 11 | €7,400 | 70 m² |
@@ -42,7 +42,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/homes-un
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,611 chosen listings (50% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,642 chosen listings (51% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.
