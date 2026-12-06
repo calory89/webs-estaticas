@@ -197,6 +197,30 @@ function firmBio(f, researched, feesChecked) {
   return p;
 }
 
+// Mejora 037 (7-dic): Spanish firm profile at the edge (/es/despachos/<slug>), from the same record.
+// Only labels with a Spanish name are shown in Spanish; country and case-type names without one are left out
+// of the Spanish lists rather than mixed in English.
+const ES_CC = { 'united states': 'Estados Unidos', 'united kingdom': 'Reino Unido', spain: 'España', germany: 'Alemania', france: 'Francia', italy: 'Italia', portugal: 'Portugal', netherlands: 'Países Bajos', ireland: 'Irlanda', switzerland: 'Suiza', belgium: 'Bélgica', austria: 'Austria', mexico: 'México', brazil: 'Brasil', argentina: 'Argentina', colombia: 'Colombia', chile: 'Chile', panama: 'Panamá', canada: 'Canadá', australia: 'Australia', peru: 'Perú', poland: 'Polonia', 'south africa': 'Sudáfrica', japan: 'Japón', turkey: 'Turquía', india: 'India', slovakia: 'Eslovaquia', israel: 'Israel', romania: 'Rumanía', 'united arab emirates': 'Emiratos Árabes Unidos', norway: 'Noruega', vietnam: 'Vietnam', greece: 'Grecia', thailand: 'Tailandia', philippines: 'Filipinas', singapore: 'Singapur', 'saudi arabia': 'Arabia Saudí', nigeria: 'Nigeria', bulgaria: 'Bulgaria', finland: 'Finlandia', sweden: 'Suecia', malaysia: 'Malasia', 'czech republic': 'República Checa', estonia: 'Estonia', indonesia: 'Indonesia', kenya: 'Kenia', 'hong kong': 'Hong Kong', 'south korea': 'Corea del Sur', ecuador: 'Ecuador', serbia: 'Serbia', egypt: 'Egipto', denmark: 'Dinamarca', 'new zealand': 'Nueva Zelanda', venezuela: 'Venezuela', ghana: 'Ghana', lithuania: 'Lituania', taiwan: 'Taiwán', cyprus: 'Chipre', 'costa rica': 'Costa Rica', qatar: 'Catar', croatia: 'Croacia', hungary: 'Hungría', pakistan: 'Pakistán', paraguay: 'Paraguay', uruguay: 'Uruguay', jamaica: 'Jamaica', 'dominican republic': 'República Dominicana', lebanon: 'Líbano', senegal: 'Senegal', china: 'China', latvia: 'Letonia', ukraine: 'Ucrania', bahamas: 'Bahamas', morocco: 'Marruecos', guatemala: 'Guatemala', jordan: 'Jordania', slovenia: 'Eslovenia', bolivia: 'Bolivia', uganda: 'Uganda', honduras: 'Honduras', bangladesh: 'Bangladés', iceland: 'Islandia', 'bosnia and herzegovina': 'Bosnia y Herzegovina', 'trinidad and tobago': 'Trinidad y Tobago', russia: 'Rusia', 'puerto rico': 'Puerto Rico', cameroon: 'Camerún', malta: 'Malta', luxembourg: 'Luxemburgo', 'el salvador': 'El Salvador', nicaragua: 'Nicaragua', cuba: 'Cuba', andorra: 'Andorra', global: 'Global' };
+const ES_CT = { 'commercial litigation': 'litigios mercantiles', 'employment disputes': 'conflictos laborales', 'personal injury': 'lesiones personales', 'real estate disputes': 'conflictos inmobiliarios', insolvency: 'insolvencia', 'debt recovery': 'recobro de deudas', 'insurance disputes': 'conflictos con aseguradoras', 'civil claims': 'reclamaciones civiles', arbitration: 'arbitraje', 'consumer protection': 'protección del consumidor', 'medical negligence': 'negligencias médicas', 'social security benefits': 'prestaciones de la seguridad social', fraud: 'fraude', 'contract disputes': 'incumplimiento de contrato', 'contract dispute': 'incumplimiento de contrato', 'breach of contract': 'incumplimiento de contrato', 'securities fraud': 'fraude bursátil', 'intellectual property': 'propiedad intelectual', 'intellectual property disputes': 'propiedad intelectual', 'class action': 'demandas colectivas', 'class actions': 'demandas colectivas', 'consumer class action': 'demandas colectivas de consumidores', 'product claims': 'productos defectuosos', 'banking disputes': 'conflictos bancarios', 'banking litigation': 'conflictos bancarios', 'investment fraud': 'fraude de inversión', 'partnership and shareholder disputes': 'conflictos entre socios', 'partnership disputes': 'conflictos entre socios', 'shareholder disputes': 'conflictos entre socios', 'asset recovery': 'recuperación de activos', 'commercial fraud': 'fraude mercantil', 'unpaid invoices': 'facturas impagadas', 'commercial debt collection': 'recobro de deudas comerciales', 'judgment enforcement': 'ejecución de sentencias', 'consumer claims': 'reclamaciones de consumo', antitrust: 'competencia (antimonopolio)', 'professional negligence': 'negligencia profesional', whistleblower: 'denunciantes', 'financial disputes': 'conflictos financieros', 'data protection claims': 'protección de datos', 'dispute resolution': 'resolución de conflictos', 'construction disputes': 'conflictos de construcción', construction: 'construcción', 'insurance claims': 'reclamaciones a aseguradoras', 'consumer debt recovery': 'recobro de deudas de consumo', 'commercial disputes': 'conflictos mercantiles', 'international debt collection': 'recobro internacional de deudas', litigation: 'litigios', 'real estate': 'inmobiliario', 'b2b debt recovery': 'recobro de deudas entre empresas', 'civil litigation': 'litigios civiles', 'skip tracing': 'localización de deudores', 'corporate law': 'derecho mercantil', 'group litigation': 'demandas colectivas', 'shareholder disputes ': 'conflictos entre socios', 'cartel damages': 'daños por cártel', 'aviation claims': 'reclamaciones aéreas', 'flight delay claims': 'retrasos de vuelos', 'clinical negligence': 'negligencias médicas', 'employment law': 'derecho laboral', 'family law': 'derecho de familia', 'criminal defence': 'defensa penal', immigration: 'extranjería', 'tax disputes': 'conflictos fiscales' };
+const esCountry = (c) => ES_CC[String(c || '').trim().toLowerCase()] || null;
+const esType = (t) => ES_CT[String(t || '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase()] || null;
+const esList = (xs) => (xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1]);
+function firmBioEs(f, researched, feesChecked) {
+  const name = String(f.firm_name).trim();
+  const kind = f.category === 'funder' ? 'una financiadora de litigios' : f.category === 'asset_tracer' ? 'una empresa de localización de bienes' : 'un despacho de abogados';
+  const countries = [...new Set((f.countries_served || []).map(esCountry).filter(Boolean))].slice(0, 4);
+  const place = (String(f.description || '').match(/^Law (?:firm|office) (?:based )?in ([^.]{2,80})\./) || [])[1];
+  const art = (c) => ({ 'Reino Unido': 'el Reino Unido', 'Países Bajos': 'los Países Bajos', 'Emiratos Árabes Unidos': 'los Emiratos Árabes Unidos' }[c] || c);
+  const p = [name + ' es ' + kind + (place ? ' con sede en ' + place : countries.length ? ' que trabaja en ' + esList(countries.map(art)) : '') + '.'];
+  const types = [...new Set([...(f.specialties || []), ...(f.case_types || [])].map(esType).filter(Boolean))].slice(0, 6);
+  if (types.length) p.push('Entre los casos que indica están: ' + esList(types) + '.');
+  const quote = researched ? String(f.typical_model || '').trim() : '';
+  p.push(quote ? 'En su propia web dice: «' + quote + '»' : feesChecked ? 'JuriMatch leyó sus condiciones de honorarios en su propia web.' : 'JuriMatch no ha confirmado sus honorarios. Pida a ' + name + ' sus condiciones por escrito antes de firmar nada.');
+  const site = hostOf(f.website);
+  if (site) p.push('Su web es ' + site + '.');
+  return p;
+}
+
 // Every public firm with a working website (up to 45,000, read 1,000 at a time, each page cached 1 h).
 // Used by the sitemap and by the country directory (mejora 018).
 const ALL_FIRM_COLS = 'id,firm_name,website,source,verified,last_verified_at,domain_checked_at,countries_norm';
@@ -308,8 +332,12 @@ async function dynamicPage(path, m, ctx) {
       extraLd: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: h1, url: ORIGIN + path, mainEntity: { '@type': 'ItemList', numberOfItems: grp.firms.length, itemListElement: slice.map(([f, sl], i) => ({ '@type': 'ListItem', position: (pg - 1) * DIR_PER + i + 1, name: String(f.firm_name).trim(), url: ORIGIN + '/firms/' + sl })) } }],
     };
   }
-  if ((mm = path.match(/^\/firms\/([a-z0-9-]+)$/))) {
-    const slug = mm[1];
+  if ((mm = path.match(/^\/(firms|es\/despachos)\/([a-z0-9-]+)$/))) {
+    const slug = mm[2];
+    const isEs = mm[1] !== 'firms';
+    const enPath = '/firms/' + slug; const esPath = '/es/despachos/' + slug;
+    // Mejora 037: the English and Spanish pages of a firm point to each other (hreflang).
+    const alt = [{ hreflang: 'en', href: ORIGIN + enPath }, { hreflang: 'es', href: ORIGIN + esPath }, { hreflang: 'x-default', href: ORIGIN + enPath }];
     const all = slug.split('-').filter(Boolean);
     const findRows = async (words) => {
       // Up to 5,000 matches, read 1,000 at a time (a short name with the wide pattern can match thousands).
@@ -334,10 +362,10 @@ async function dynamicPage(path, m, ctx) {
     let hit = pick(rows);
     // A page of a firm that shares its name: the slug ends with its website (two to five words).
     for (let k = 2; !hit && k <= 5 && all.length - k >= 1; k++) hit = pick(await findRows(all.slice(0, all.length - k)));
-    if (!hit || badName(hit.f.firm_name)) return { t: 'Firm not found | JuriMatch', d: 'This firm profile is not available.', noindex: true, status: 404 };
+    if (!hit || badName(hit.f.firm_name)) return isEs ? { t: 'Despacho no encontrado | JuriMatch', d: 'Esta ficha de despacho no está disponible.', noindex: true, status: 404, lang: 'es' } : { t: 'Firm not found | JuriMatch', d: 'This firm profile is not available.', noindex: true, status: 404 };
     const f = hit.f;
     // Other firms with the same name, linked from each other's page.
-    const twins = [...hit.map].filter(([r, s]) => r !== f && slugify(r.firm_name) === slugify(f.firm_name)).map(([r, s]) => ({ href: '/firms/' + s, text: r.firm_name + ' (' + domSlug(r.website).replace(/-/g, '.') + ')' }));
+    const twins = [...hit.map].filter(([r, s]) => r !== f && slugify(r.firm_name) === slugify(f.firm_name)).map(([r, s]) => ({ href: (isEs ? '/es/despachos/' : '/firms/') + s, text: r.firm_name + ' (' + domSlug(r.website).replace(/-/g, '.') + ')' }));
     const hand = isHand(f);
     // Firms researched in Nov 2026: their own site says they charge only on a win (quote and page kept).
     const researched = !hand && f.source === RESEARCH;
@@ -361,7 +389,50 @@ async function dynamicPage(path, m, ctx) {
     const kind = f.category === 'funder' ? 'Litigation Funder Profile' : f.category === 'asset_tracer' ? 'Asset Tracing Firm Profile' : 'Law Firm Profile';
     const nonFirm = !hand && !researched && isNonFirm(f.firm_name);
     const label = nRev ? 'Client Reviews and Profile' : (hand || (researched && quote)) ? 'No-Win-No-Fee Firm Profile' : nonFirm ? 'Profile' : kind;
+    if (isEs) {
+      const name = String(f.firm_name).trim();
+      const whereEs = [...new Set((f.countries_served || []).map(esCountry).filter(Boolean))].slice(0, 3).join(', ');
+      const statusEs = hand ? 'Verificado a mano por JuriMatch' + (f.last_verified_at ? ' el ' + String(f.last_verified_at).slice(0, 10) : '')
+        : researched ? 'Condiciones de honorarios leídas en su propia web en noviembre de 2026, sin confirmar con el despacho'
+        : wiki ? 'Incluido a partir de Wikidata (datos abiertos); web comprobada por JuriMatch en diciembre de 2026; honorarios sin confirmar'
+        : osm ? 'Incluido a partir de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL: openstreetmap.org/copyright); web comprobada por JuriMatch en diciembre de 2026; honorarios sin confirmar'
+        : 'Indexado a partir de investigación pública, sin verificar por nuestro equipo';
+      const revEs = nRev ? (avg != null ? avg + ' sobre 5 de ' : '') + nRev + ' cliente' + (nRev === 1 ? ' verificado' : 's verificados') : 'Todavía no hay opiniones de clientes verificados';
+      const dEs = name + (whereEs ? ' (' + whereEs + ')' : '') + '. ' + statusEs + '. ' + (nRev ? 'Opiniones de ' + nRev + ' cliente' + (nRev === 1 ? '' : 's') + ' que le enviaron un caso por JuriMatch.' : 'Opiniones solo de clientes que le enviaron un caso por JuriMatch.');
+      const labelEs = nRev ? 'opiniones y ficha' : (hand || (researched && quote)) ? 'ficha del despacho a éxito' : 'ficha del despacho';
+      const typesEs = [...new Set((f.case_types || []).map(esType).filter(Boolean))].slice(0, 6).join(', ');
+      const firstCountry = (f.countries_norm || [])[0];
+      return {
+        lang: 'es',
+        alt,
+        t: (() => { const t = name + ': ' + labelEs; return (t + ' | JuriMatch').length <= 62 ? t + ' | JuriMatch' : t.length <= 62 ? t : name + ' | JuriMatch'; })(),
+        d: dEs.length > 300 ? dEs.slice(0, 297) + '...' : dEs,
+        ...(nonFirm ? { noindex: true } : {}),
+        h1: name,
+        lead: dEs,
+        ...(ogImg ? { image: ogImg } : {}),
+        facts: [
+          ['Estado', statusEs],
+          ['Opiniones de clientes', revEs],
+          ['Lo que dice su web sobre honorarios', quote ? '«' + quote + '»' : ''],
+          ['Condiciones leídas en', (hand || researched) && f.verification_source_url ? f.verification_source_url : ''],
+          ['Países', whereEs],
+          ['Tipos de caso', typesEs ? typesEs.charAt(0).toUpperCase() + typesEs.slice(1) : ''],
+        ].filter((x) => x[1]),
+        text: '## Sobre ' + name + '\n' + firmBioEs(f, researched, hand && f.fee_model_verified).join('\n') + '\n## Opiniones de clientes sobre ' + name + '\n' + (nRev ? 'Los clientes que enviaron un caso a ' + name + ' a través de JuriMatch le dan ' + (avg != null ? avg + ' sobre 5' : '') + ' (' + nRev + ' opinión' + (nRev === 1 ? '' : 'es') + ').' : 'Ningún cliente ha valorado todavía a ' + name + ' en JuriMatch.') + '\nLas opiniones solo vienen de personas que enviaron un caso al despacho a través de JuriMatch. No escribimos, compramos ni copiamos opiniones.',
+        faq: nonFirm ? [] : [
+          { q: '¿Qué opinan los clientes de ' + name + '?', a: nRev ? 'Los clientes que enviaron un caso a ' + name + ' a través de JuriMatch le dan ' + (avg != null ? avg + ' sobre 5' : '') + ' en ' + nRev + ' opinión' + (nRev === 1 ? '' : 'es') + '. Las opiniones solo vienen de clientes verificados; no las escribimos, compramos ni copiamos.' : 'Todavía no hay opiniones de ' + name + ' de clientes verificados de JuriMatch. Las opiniones solo vienen de personas que enviaron un caso al despacho a través de JuriMatch; no las escribimos, compramos ni copiamos.' },
+          { q: '¿' + name + ' trabaja a éxito (sin cobrar si no gana)?', a: quote ? 'En su propia web ' + name + ' dice: «' + quote + '» Pida las condiciones por escrito antes de firmar.' : 'JuriMatch no ha confirmado las condiciones de honorarios de ' + name + '. Pregunte al despacho por escrito si acepta su caso a éxito.' },
+          ...(hostOf(f.website) ? [{ q: '¿Cómo contacto con ' + name + '?', a: 'A través de su web, ' + hostOf(f.website) + ', o describa su caso en JuriMatch y lo enviamos a despachos que llevan ese tipo de caso.' }] : []),
+        ],
+        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...twins, ...(firstCountry && esCountry(firstCountry) ? [{ href: '/firms/in/' + slugify(firstCountry), text: 'Despachos en ' + esCountry(firstCountry) + ' (listado en inglés)' }] : [])],
+        crumbs: [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], [name, path]],
+        boot: { slug, firm: f },
+        extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
+      };
+    }
     return {
+      alt,
       t: (() => { const t = f.firm_name + ': ' + label; return (t + ' | JuriMatch').length <= 62 ? t + ' | JuriMatch' : t.length <= 62 ? t : f.firm_name + ' | JuriMatch'; })(),
       d: d.length > 300 ? d.slice(0, 297) + '...' : d,
       ...(nonFirm ? { noindex: true } : {}),
@@ -418,7 +489,7 @@ export async function route(req, u, env, ctx) {
   // Mejora 003 (7-dic): /sitemap.xml is an index of smaller files (pages, blog, firms in files of 10,000),
   // so Search Console reports each part on its own and the firm list can keep growing past 50,000.
   // 'firm-list-N': the first name (firms-N) got a 404 cached at the edge before the router knew it.
-  const sm = u.pathname.match(/^\/sitemap(?:-(pages|blog|firm-list-(\d+)))?\.xml$/);
+  const sm = u.pathname.match(/^\/sitemap(?:-(pages|blog|firm-list-(\d+)|firm-list-es-(\d+)))?\.xml$/);
   if (!sm) return null;
   const m = await loadManifest(env, u);
   if (!m) return null;
@@ -440,6 +511,8 @@ export async function route(req, u, env, ctx) {
   const blogUrls = [];
   const dupes = m.blogRedirects || {}; const offTopic = new Set(m.blogNoindex || []);
   for (const p of posts || []) if (p.slug && !dupes[p.slug] && !offTopic.has(p.slug)) blogUrls.push([ORIGIN + '/blog/' + p.slug, String(p.published_at || p.created_at || day).slice(0, 10)]);
+  // Mejora 037: the Spanish profile of each firm (same list, same order).
+  const esUrls = firmUrls.map(([loc, mod]) => [loc.replace(ORIGIN + '/firms/', ORIGIN + '/es/despachos/'), mod]);
   const PER = 10000;
   const nFirm = Math.max(1, Math.ceil(firmUrls.length / PER));
   const xmlHead = { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } };
@@ -447,16 +520,16 @@ export async function route(req, u, env, ctx) {
     + list.map(([loc, mod]) => '  <url><loc>' + esc(loc) + '</loc><lastmod>' + mod + '</lastmod></url>').join('\n') + '\n</urlset>\n';
   const newest = (list) => list.reduce((a, [, d]) => (d > a ? d : a), day);
   if (!sm[1]) {
-    const parts = [['pages', pages], ['blog', blogUrls], ...Array.from({ length: nFirm }, (_, i) => ['firm-list-' + (i + 1), firmUrls.slice(i * PER, (i + 1) * PER)])];
+    const parts = [['pages', pages], ['blog', blogUrls], ...Array.from({ length: nFirm }, (_, i) => ['firm-list-' + (i + 1), firmUrls.slice(i * PER, (i + 1) * PER)]), ...Array.from({ length: nFirm }, (_, i) => ['firm-list-es-' + (i + 1), esUrls.slice(i * PER, (i + 1) * PER)])];
     const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + parts.map(([name, list]) => '  <sitemap><loc>' + ORIGIN + '/sitemap-' + name + '.xml</loc><lastmod>' + newest(list) + '</lastmod></sitemap>').join('\n') + '\n</sitemapindex>\n';
     return new Response(xml, xmlHead);
   }
   if (sm[1] === 'pages') return new Response(urlset(pages), xmlHead);
   if (sm[1] === 'blog') return new Response(urlset(blogUrls), xmlHead);
-  const i = Number(sm[2]);
+  const i = Number(sm[2] || sm[3]);
   if (!(i >= 1 && i <= nFirm)) return new Response('Not found', { status: 404 });
-  return new Response(urlset(firmUrls.slice((i - 1) * PER, i * PER)), xmlHead);
+  return new Response(urlset((sm[3] ? esUrls : firmUrls).slice((i - 1) * PER, i * PER)), xmlHead);
 }
 
 // /lawyers/<alias>[/<alias>] and /claims/<alias> -> canonical URL (same alias tables as the app).
@@ -618,7 +691,7 @@ export async function render(req, res, u, env, ctx) {
   // has loaded (below) and is not preloaded here.
   // F4 (2-dic): firm profiles too: the edge summary already shows the firm (name, status, reviews, countries,
   // case types), so the app starts on the first interaction or 6 s after load, as on prerendered pages.
-  const deferApp = !!preHtml || /^\/firms\/(?:[a-z0-9-]+|in(?:\/[a-z0-9-]+(?:\/\d+)?)?)$/.test(path);
+  const deferApp = !!preHtml || /^\/(?:firms\/(?:[a-z0-9-]+|in(?:\/[a-z0-9-]+(?:\/\d+)?)?)|es\/despachos\/[a-z0-9-]+)$/.test(path);
   if (pre.length && !h.has('link') && !deferApp) h.set('link', pre.join(', '));
   if (page.noindex) h.set('x-robots-tag', 'noindex'); else h.delete('x-robots-tag');
   h.set('content-language', lang);
