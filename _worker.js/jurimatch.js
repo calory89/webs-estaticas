@@ -417,7 +417,8 @@ export async function route(req, u, env, ctx) {
   if (to) return Response.redirect(ORIGIN + to + u.search, 301);
   // Mejora 003 (7-dic): /sitemap.xml is an index of smaller files (pages, blog, firms in files of 10,000),
   // so Search Console reports each part on its own and the firm list can keep growing past 50,000.
-  const sm = u.pathname.match(/^\/sitemap(?:-(pages|blog|firms-(\d+)))?\.xml$/);
+  // 'firm-list-N': the first name (firms-N) got a 404 cached at the edge before the router knew it.
+  const sm = u.pathname.match(/^\/sitemap(?:-(pages|blog|firm-list-(\d+)))?\.xml$/);
   if (!sm) return null;
   const m = await loadManifest(env, u);
   if (!m) return null;
@@ -446,7 +447,7 @@ export async function route(req, u, env, ctx) {
     + list.map(([loc, mod]) => '  <url><loc>' + esc(loc) + '</loc><lastmod>' + mod + '</lastmod></url>').join('\n') + '\n</urlset>\n';
   const newest = (list) => list.reduce((a, [, d]) => (d > a ? d : a), day);
   if (!sm[1]) {
-    const parts = [['pages', pages], ['blog', blogUrls], ...Array.from({ length: nFirm }, (_, i) => ['firms-' + (i + 1), firmUrls.slice(i * PER, (i + 1) * PER)])];
+    const parts = [['pages', pages], ['blog', blogUrls], ...Array.from({ length: nFirm }, (_, i) => ['firm-list-' + (i + 1), firmUrls.slice(i * PER, (i + 1) * PER)])];
     const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + parts.map(([name, list]) => '  <sitemap><loc>' + ORIGIN + '/sitemap-' + name + '.xml</loc><lastmod>' + newest(list) + '</lastmod></sitemap>').join('\n') + '\n</sitemapindex>\n';
     return new Response(xml, xmlHead);
