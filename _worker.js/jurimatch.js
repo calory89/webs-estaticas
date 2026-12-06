@@ -600,8 +600,12 @@ export async function route(req, u, env, ctx) {
   const listed = listedFirms(firms);
   const firmUrls = listed.map(([f, s]) => [ORIGIN + '/firms/' + s, String(f.last_verified_at || f.domain_checked_at || day).slice(0, 10)]);
   // Mejora 018: the country directory (/firms/in and its pages) goes with the other pages.
+  const dirPairs = new Map();
   if (listed.length) {
     pages.push([ORIGIN + '/firms/in', day]);
+    dirPairs.set(ORIGIN + '/firms/in', [ORIGIN + '/firms/in', ORIGIN + '/es/despachos-por-pais']);
+    dirPairs.set(ORIGIN + '/es/despachos-por-pais', [ORIGIN + '/firms/in', ORIGIN + '/es/despachos-por-pais']);
+    for (const [k, v] of countryGroups(listed)) { const ek = slugify(esCountry(v.name) || v.name); for (let p = 1; p <= Math.ceil(v.firms.length / DIR_PER); p++) { const sfx = p > 1 ? '/' + p : ''; const pair = [ORIGIN + '/firms/in/' + k + sfx, ORIGIN + '/es/despachos-por-pais/' + ek + sfx]; dirPairs.set(pair[0], pair); dirPairs.set(pair[1], pair); } }
     for (const [k, v] of countryGroups(listed)) for (let p = 1; p <= Math.ceil(v.firms.length / DIR_PER); p++) pages.push([ORIGIN + '/firms/in/' + k + (p > 1 ? '/' + p : ''), day]);
     // Mejora 047: and its Spanish version.
     pages.push([ORIGIN + '/es/despachos-por-pais', day]);
@@ -618,6 +622,9 @@ export async function route(req, u, env, ctx) {
   // Mejora 050 (7-dic): firm pages carry their English/Spanish pair in the sitemap too (xhtml:link hreflang),
   // so search engines pair the two versions even before they crawl both.
   const pairOf = (loc) => {
+    // Mejora 077: directory pages too (/firms/in... <-> /es/despachos-por-pais...).
+    const dir = dirPairs.get(loc);
+    if (dir) return '<xhtml:link rel="alternate" hreflang="en" href="' + esc(dir[0]) + '"/><xhtml:link rel="alternate" hreflang="es" href="' + esc(dir[1]) + '"/><xhtml:link rel="alternate" hreflang="x-default" href="' + esc(dir[0]) + '"/>';
     const en = /^https:\/\/jurimatch\.com\/firms\/[a-z0-9-]+$/.test(loc) && loc !== ORIGIN + '/firms/in' ? loc : loc.startsWith(ORIGIN + '/es/despachos/') ? loc.replace(ORIGIN + '/es/despachos/', ORIGIN + '/firms/') : null;
     if (!en) return '';
     const es = en.replace(ORIGIN + '/firms/', ORIGIN + '/es/despachos/');
