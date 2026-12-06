@@ -117,10 +117,13 @@ async function listFirms(list, ctx) {
   return { verified: v || [], indexed: ix || [], nVerified: nv, nIndexed: ni };
 }
 
-function firmItem(f, verified, es) {
+// Mejora 073 (7-dic): every listed firm links to its page (indexed firms too, now that each has one), with the
+// slug from the firm index (right for firms that share a name) and the Spanish profile on Spanish pages.
+function firmItem(f, verified, es, slug) {
   const where = (f.countries_served || []).slice(0, 3).join(', ');
   const model = f.typical_model ? feeLabel(f.typical_model) : '';
-  return '<li>' + (verified ? '<a href="/firms/' + esc(slugify(f.firm_name)) + '">' + esc(f.firm_name) + '</a> (' + (es ? 'verificado a mano' : 'hand-verified') + ')' : esc(f.firm_name) + (es ? ' (indexado, sin verificar)' : ' (indexed, not verified)'))
+  const name = slug ? '<a href="' + esc((es ? '/es/despachos/' : '/firms/') + slug) + '">' + esc(f.firm_name) + '</a>' : esc(f.firm_name);
+  return '<li>' + name + ' (' + (verified ? (es ? 'verificado a mano' : 'hand-verified') : (es ? 'indexado, sin verificar' : 'indexed, not verified')) + ')'
     + (f.category === 'collection_agency' ? (es ? ', agencia de recobro (no es un despacho)' : ', debt collection agency (not a law firm)') : '')
     + (where ? ', ' + esc(where) : '') + (model ? ', ' + esc(model) : '') + '</li>';
 }
@@ -295,7 +298,9 @@ async function firmIndex(ctx) {
     if (!byBase.has(b)) byBase.set(b, []);
     byBase.get(b).push([f, s]);
   }
-  firmIx = { bySlug, byBase };
+  const byId = new Map();
+  for (const [sl, f] of bySlug) if (!byId.has(f.id)) byId.set(f.id, sl);
+  firmIx = { bySlug, byBase, byId };
   firmIxAt = Date.now();
   return firmIx;
 }
@@ -303,8 +308,11 @@ async function firmIndex(ctx) {
 // Mejora 001 (7-dic): the finished firm or blog page is kept at the edge for an hour, so a crawler or a
 // visitor does not wait for the name lookup again (it read up to ten database pages; 2.3 s on 6-dic).
 // "Database unreachable" (null) is never kept.
+const PAGE_V = 'w2';
 export async function cachedDynamicPage(path, m, ctx) {
-  const key = new Request('https://jurimatch-edge-cache.internal/page/v1' + path);
+  // Mejora 072: the key carries the build date and a version of this code, so a publish that changes the pages
+  // is not hidden behind an hour of old copies.
+  const key = new Request('https://jurimatch-edge-cache.internal/page/' + PAGE_V + '/' + String((m && m.generatedAt) || '').slice(0, 19) + path);
   const cache = caches.default;
   const hit = await cache.match(key).catch(() => null);
   if (hit) return hit.json();
@@ -751,12 +759,15 @@ export async function render(req, res, u, env, ctx) {
     try {
       const { verified, indexed, nVerified, nIndexed } = await listFirms(page.list, ctx);
       const es = lang === 'es';
+      const ix = await firmIndex(ctx).catch(() => null);
+      // A firm missing from the index (no public page yet) is listed without a link.
+      const slugOf = (f) => (ix && ix.byId.get(f.id)) || null;
       if (nVerified !== null && nIndexed !== null) body += es
         ? '<p><strong>Hoy en JuriMatch:</strong> ' + nVerified + ' despacho' + (nVerified === 1 ? '' : 's') + ' verificado' + (nVerified === 1 ? '' : 's') + ' a mano y ' + nIndexed + ' más de nuestro índice (sin verificar) llevan este tipo de caso aquí.</p>'
         : '<p><strong>On JuriMatch today:</strong> ' + nVerified + ' hand-verified firm' + (nVerified === 1 ? '' : 's') + ' and ' + nIndexed + ' more from our index (not verified) list this kind of case' + (page.list.country ? ' here' : '') + '.</p>';
-      if (verified.length) body += '<h2>' + (es ? 'Despachos verificados a mano' : 'Hand-verified firms') + '</h2><ul>' + verified.map((f) => firmItem(f, isHand(f), es)).join('') + '</ul>';
-      if (indexed.length) body += '<h2>' + (es ? 'Más despachos de nuestro índice' : 'More firms from our index') + '</h2><ul>' + indexed.map((f) => firmItem(f, false, es)).join('') + '</ul>';
-      if (verified.length) lds.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: page.h1, itemListElement: verified.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: ORIGIN + '/firms/' + slugify(f.firm_name), name: f.firm_name })) });
+      if (verified.length) body += '<h2>' + (es ? 'Despachos verificados a mano' : 'Hand-verified firms') + '</h2><ul>' + verified.map((f) => firmItem(f, isHand(f), es, slugOf(f))).join('') + '</ul>';
+      if (indexed.length) body += '<h2>' + (es ? 'Más despachos de nuestro índice' : 'More firms from our index') + '</h2><ul>' + indexed.map((f) => firmItem(f, false, es, slugOf(f))).join('') + '</ul>';
+      if (verified.length) lds.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: page.h1, itemListElement: verified.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: ORIGIN + (es ? '/es/despachos/' : '/firms/') + (slugOf(f) || slugify(f.firm_name)), name: f.firm_name })) });
     } catch (e) { /* summary without the list */ }
   }
   const chrome = CHROME[lang] || CHROME.en;
