@@ -130,7 +130,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 3164,
+   "median_words": 3166,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,7 +355,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 3823,
+   "median_words": 3824,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1365,
+   "median_words": 1370,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1021,7 +1021,7 @@
    "pages": 48,
    "indexable": 44,
    "noindex": 4,
-   "median_words": 528,
+   "median_words": 537,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1209,22 +1209,22 @@
    "places": {
     "pages": 1039,
     "twins": 1039,
-    "words": 911668,
+    "words": 911820,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3554,
+    "words": 3559,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 84.97
+    "spanish_pct": 85
    },
    "content": {
     "pages": 599,
     "twins": 597,
-    "words": 469645,
+    "words": 469657,
     "english": 88,
     "by_hand": 44,
     "spanish_pct": 99.98
@@ -1243,14 +1243,14 @@
    "checked": 7260,
    "indexable": 6393,
    "max_depth": 3,
-   "titles_changed_since_last_build": 425,
+   "titles_changed_since_last_build": 5,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2044,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 18,
    "year_in_title": 2,
    "near_identical_pages": 554,
-   "title_changed_twice_in_28_days": 348,
+   "title_changed_twice_in_28_days": 2,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1370,47 +1370,8 @@
     "... 514 more"
    ],
    "title_changed_twice_in_28_days": [
-    "/cheap-houses/by-the-sea: Houses by the sea (185, from €15,322) · RealHunt",
-    "/cheap-houses/cabins-and-cottages: Cheap cabins and cottages (67, from €7,400) · RealHunt",
-    "/cheap-houses/houses-under-100000-in-france: Cheap houses for sale in France under €100,000 (77)",
-    "/cheap-houses/houses-under-100000-in-spain: Cheap houses for sale in Spain under €100,000 (47)",
-    "/cheap-houses/near-a-lake: Cheap houses near a lake (56, from €12,000) · RealHunt",
-    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (464, from €10,240)",
-    "/cheap-houses/near-an-airport-in-greece: Houses within 30 km of an airport in Greece (29) · RealHunt",
-    "/cheap-houses/near-an-airport-in-poland: Cheap homes within 30 km of an airport in Poland (9)",
-    "/cheap-houses/near-an-airport-in-portugal: Houses within 30 km of an airport in Portugal (5) · RealHunt",
-    "/cheap-houses/near-an-airport-in-united-states: Homes within 30 km of an airport in the United States (84)",
-    "/cheap-houses/near-malaga: Cheap houses for sale within 100 km of Málaga (13)",
-    "/cheap-houses/near-toulouse: Houses for sale within 100 km of Toulouse (32, from €69,500)",
-    "/cheap-houses/new-this-month: Houses added in the last 30 days (961, from €15,322)",
-    "/cheap-houses/new-this-month-in-greece: Houses added in the last 30 days in Greece (54) · RealHunt",
-    "/cheap-houses/new-this-month-in-poland: Cheap houses added in the last 30 days in Poland (12)",
-    "/cheap-houses/new-this-month-in-spain: Houses added in the last 30 days in Spain (61, from €63,000)",
-    "/cheap-houses/new-this-month-in-united-states: Homes added in the last 30 days in the United States (87)",
-    "/cheap-houses/new-this-week: Homes added in the last 7 days (371, from €15,322)",
-    "/cheap-houses/on-an-island: Homes on an island (96, from €30,000) · RealHunt",
-    "/cheap-houses/on-an-island-in-greece: Houses on an island in Greece (36, from €68,000) · RealHunt",
-    "/cheap-houses/over-100-sqm-under-50000: Cheap houses over 100 m² under €50,000 (33, from €15,322)",
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (601, from €15,322) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-france: Houses over 120 m² in France (114, from €39,950) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-greece: Houses over 120 m² in Greece (14, from €80,000) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-portugal: Houses over 120 m² in Portugal (11, from €70,000) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-united-states: Homes over 120 m² in the United States (67, from €68,751)",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (1025, from €7,400) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-france: Houses over 80 m² in France (248, from €39,950) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-greece: Houses over 80 m² in Greece (42, from €80,000) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-portugal: Houses over 80 m² in Portugal (22, from €48,000) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-spain: Homes over 80 m² in Spain (101, from €39,000) · RealHunt",
-    "/cheap-houses/score-90-plus: Cheap houses scoring 90 or more (289, from €7,400)",
-    "/cheap-houses/score-90-plus-in-greece: Cheap houses scoring 90 or more in Greece (14, from €68,000)",
-    "/cheap-houses/score-90-plus-in-poland: Cheap homes scoring 90 or more in Poland (16, from €31,579)",
-    "/cheap-houses/stone-houses: Stone houses (143, from €12,000) · RealHunt",
-    "/cheap-houses/stone-houses-in-france: Stone houses in France (63, from €46,000) · RealHunt",
-    "/cheap-houses/to-renovate: Cheap homes to renovate (8, from €26,700) · RealHunt",
-    "/cheap-houses/turnkey-in-france: Move-in ready houses in France (68, from €50,500) · RealHunt",
-    "/cheap-houses/turnkey-in-poland: Cheap move-in ready homes in Poland (17, from €51,635)",
-    "/cheap-houses/turnkey-under-100000-in-france: Cheap move-in ready houses in France under €100,000 (27)",
-    "... 308 more"
+    "/cheap-houses/over-120-sqm-in-uruguay: Cheap houses over 120 m² in Uruguay (6, from €23,489)",
+    "/es/cheap-houses/over-120-sqm-in-uruguay: Casas baratas de más de 120 m² en venta en Uruguay (6)"
    ]
   },
   "depth": {
@@ -1440,8 +1401,8 @@
    "pages": {
     "home": {
      "path": "/",
-     "html_kb": 10.4,
-     "html_raw_kb": 40.8,
+     "html_kb": 10.3,
+     "html_raw_kb": 40.7,
      "jsonld_kb": 5.7,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
@@ -1483,7 +1444,7 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 19,
-     "html_raw_kb": 81.8,
+     "html_raw_kb": 82,
      "jsonld_kb": 4.6,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.2,
@@ -1540,7 +1501,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2536,
-     "over": 591,
+     "over": 595,
      "biggest": [
       {
        "path": "/es/homes/france/under-100000",
@@ -1555,11 +1516,11 @@
        "kb": 150.5
       },
       {
-       "path": "/es/cheap-houses/houses-under-100000-in-france",
+       "path": "/es/homes/france",
        "kb": 150.2
       },
       {
-       "path": "/es/homes/france",
+       "path": "/es/homes/greece",
        "kb": 150.2
       }
      ]
@@ -1567,23 +1528,23 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 440,
+     "over": 559,
      "biggest": [
       {
        "path": "/ru/homes/france",
-       "kb": 132.8
+       "kb": 133.4
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 128
+       "kb": 128.2
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 127.2
+       "kb": 127.8
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 126.4
+       "kb": 126.9
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-france",

@@ -55,7 +55,7 @@ Two dwellings on a 495 m² plot in Cuchilla Alta, 800 m from the beach on the Ca
 
 https://realhunt.co/deal/uy-cuchilla-alta-house-93k-3aym
 
-### Three homes on one 1,050 m² plot in Pando
+### Three houses on one 1,050 m² plot in Pando
 
 €62,902 · Pando, Canelones · 196 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
 

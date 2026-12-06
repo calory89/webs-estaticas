@@ -50,7 +50,7 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 91New€93,425Two houses with a wood stove and shady garden 800 m from the beachCuchilla Alta, Canelones173 m² · 2 bed · €540/m² · 3 days on RealHuntTwo dwellings on a 495 m² plot in Cuchilla Alta, 800 m from the beach on the Canelones coast: a cabin with open-plan living area and a mezzanine…](https://realhunt.co/deal/uy-cuchilla-alta-house-93k-3aym)
 - [Score 91New€23,489House two blocks from the bridgeCarmelo, Colonia175 m² · 1 bed · €134/m² · Added todayA house built in 1990 on Avenida Democracia in the east of Carmelo, two blocks from the bridge and a few steps from Avenida Rodó, with 175 m²…](https://realhunt.co/deal/uy-carmelo-house-23k-0776)
 - [Score 90New€71,6605-bedroom house on 1,225 m², a block from the seaPajas Blancas, Montevideo250 m² · 5 bed · €287/m² · Added todayA corner property on two plots with 1,225 m² of land just one block from the beach at Pajas Blancas, with 250 m² built: a large house with 5…](https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481)
-- [Score 90New€62,902Three homes on one 1,050 m² plotPando, Canelones196 m² · 5 bed · €321/m² · Added todayA single 1,050 m² plot in Pando with 196 m² built across three independent homes and an extra building to finish, in a quiet setting with open…](https://realhunt.co/deal/uy-pando-house-63k-1623)
+- [Score 90New€62,902Three houses on one 1,050 m² plotPando, Canelones196 m² · 5 bed · €321/m² · Added todayA single 1,050 m² plot in Pando with 196 m² built across three independent homes and an extra building to finish, in a quiet setting with open…](https://realhunt.co/deal/uy-pando-house-63k-1623)
 - [Score 88New€164,607House in good condition with wood stove and beach nearbyCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 8 days on RealHuntThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
 - [Score 85€180,300Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa GrandePlaya Grande, Maldonado115 m² · 2 bed · €1,568/m² · 16 days on RealHuntAsking US$198,000 (about €180,300).](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
 - [Score 85€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 16 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
@@ -63,7 +63,7 @@ Median price per m² of this list: €547/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [House two blocks from the bridge in Carmelo](https://realhunt.co/deal/uy-carmelo-house-23k-0776) | Carmelo, Colonia | €23,489 | 175 m² | €134/m² | 1 | 91 | 6 Dec 2026
-[Three homes on one 1,050 m² plot in Pando](https://realhunt.co/deal/uy-pando-house-63k-1623) | Pando, Canelones | €62,902 | 196 m² | €321/m² | 5 | 90 | 6 Dec 2026
+[Three houses on one 1,050 m² plot in Pando](https://realhunt.co/deal/uy-pando-house-63k-1623) | Pando, Canelones | €62,902 | 196 m² | €321/m² | 5 | 90 | 6 Dec 2026
 [5-bedroom house on 1,225 m², a block from the sea in Pajas Blancas](https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481) | Pajas Blancas, Montevideo | €71,660 | 250 m² | €287/m² | 5 | 90 | 6 Dec 2026
 [Two houses with a wood stove and shady garden 800 m from the beach in Cuchilla Alta](https://realhunt.co/deal/uy-cuchilla-alta-house-93k-3aym) | Cuchilla Alta, Canelones | €93,425 | 173 m² | €540/m² | 2 | 91 | 3 Dec 2026
 [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k) | Piedras de Afilar, Canelones | €93,425 | 173 m² | €540/m² | 2 | 92 | 28 Nov 2026
@@ -77,7 +77,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 
 - Size: half of them have 173 m² or more. The largest has 301 m²: [House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k).
 - Bedrooms: 1 with 1 bedroom, 3 with 2, 3 with 3, 3 with 4 or more.
-- Type: 9 houses.
+- Type: 10 houses.
 - Setting: 8 by the sea, 2 in villages.
 - Where: Canelones (3), Rocha (3), Colonia (2), Maldonado (1), Montevideo (1).
 - Lowest median price: Canelones, €93,425 across 3 homes. Highest: Rocha, €150,300 across 3.
@@ -148,8 +148,6 @@ By setting [By the sea 8](https://realhunt.co/homes/uruguay/by-the-sea)
 By region [Canelones 3](https://realhunt.co/homes/uruguay/canelones) [Rocha 3](https://realhunt.co/homes/uruguay/rocha)
 
 By feature [With a garden 7](https://realhunt.co/cheap-houses/with-garden-in-uruguay) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-uruguay) [With a terrace 5](https://realhunt.co/cheap-houses/with-a-terrace-in-uruguay) [With a fireplace 4](https://realhunt.co/cheap-houses/with-fireplace-in-uruguay) [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-uruguay) [Near an airport 3](https://realhunt.co/cheap-houses/near-an-airport-in-uruguay) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-uruguay) [Quiet location 3](https://realhunt.co/cheap-houses/quiet-location-in-uruguay) [Over 120 m² 6](https://realhunt.co/cheap-houses/over-120-sqm-in-uruguay)
-
-By feature and budget [Houses under €100,000 4](https://realhunt.co/cheap-houses/houses-under-100000-in-uruguay)
 
 Neighbouring countries [Brazil 5](https://realhunt.co/homes/brazil)
 

@@ -95,19 +95,19 @@ Una casa de ladrillo de 182 m² en Kiełkuty, municipio de Małdyty, en una parc
 
 https://realhunt.co/es/deal/pl-kiekuty-house-32k-ox1m
 
-### Casa de ladrillo adosada en parcela de 2.800 m² cerca de Leżajsk
+### Casa independiente de ladrillo en una parcela de 2.800 m² cerca de Leżajsk
 
 40.894 € · Leżajsk, Subcarpathia · 200 m² · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa adosada de aproximadamente 200 m² en una parcela grande de alrededor de 28 áreas cerca de Leżajsk, privada y tranquila pero con acceso conveniente a la ciudad. Las fotos aéreas muestran una casa de ladrillo alta con un largo césped verde y jardines. Pidiendo 40.894 €, aproximadamente 204 €/m².
+Una casa independiente de aproximadamente 200 m² en una parcela grande de alrededor de 28 áreas cerca de Leżajsk, privada y tranquila pero con acceso conveniente a la ciudad. Las fotos aéreas muestran una casa de ladrillo alta con un largo césped verde y jardines. Se piden 40.894 €, aproximadamente 204 €/m².
 
 https://realhunt.co/es/deal/pl-lezajsk-house-41k-ej8k
 
-### Casa adosada en parcela de 3.400 m² en Winiary Dolne
+### Casa independiente en una parcela de 3.400 m² en Winiary Dolne
 
 45.211 € · Winiary Dolne, Nowy Korczyn · 200 m² · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa adosada de 200 m² con 6 habitaciones en Winiary Dolne, Nowy Korczyn, en una parcela grande de 3.398 m² de aproximadamente 56 × 58 m, lista para modernización. Las fotos muestran una casa blanca de dos plantas entre árboles viejos y un gran jardín. Pidiendo 45.211 €, aproximadamente 226 €/m².
+Una casa independiente de 200 m² con 6 habitaciones en Winiary Dolne, Nowy Korczyn, en una parcela grande de 3.398 m² de aproximadamente 56 × 58 m, lista para modernización. Las fotos muestran una casa blanca de dos plantas entre árboles viejos y un gran jardín. Se piden 45.211 €, aproximadamente 226 €/m².
 
 https://realhunt.co/es/deal/pl-winiary-dolne-house-45k-3j0t
 
@@ -115,7 +115,7 @@ https://realhunt.co/es/deal/pl-winiary-dolne-house-45k-3j0t
 
 51.635 € · Jastrząb, Szydłowiec · 163 m² · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa unifamiliar adosada de los años 80, renovada en 2008 y sin usar durante algunos años, en una parcela con árboles y arbustos en Jastrząb. Necesita una renovación sustancial. Las fotos muestran una casa de tres plantas con balcones, una chimenea y amplias habitaciones. Pidiendo 51.635 €, aproximadamente 317 €/m².
+Una casa unifamiliar independiente de los años 80, renovada en 2008 y sin usar durante algunos años, en una parcela con árboles y arbustos en Jastrząb. Necesita una renovación sustancial. Las fotos muestran una casa de tres plantas con balcones, una chimenea y amplias habitaciones. Se piden 51.635 €, aproximadamente 317 €/m².
 
 https://realhunt.co/es/deal/pl-jastrzab-house-52k-wpqr
 
@@ -127,11 +127,11 @@ https://realhunt.co/es/deal/pl-jastrzab-house-52k-wpqr
 
 https://realhunt.co/es/deal/pl-zabrze-68k-033339
 
-### Casa de ladrillo de posguerra con parcela de 5.800 m² en Złotowo
+### Casa de ladrillo de antes de la guerra con parcela de 5.800 m² en Złotowo
 
 46.139 € · Złotowo, Stare Pole · 200 m² · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa pareada de posguerra de 200 m² con 5 habitaciones y una parcela grande de 5.807 m² en Złotowo cerca de Malbork, un lugar tranquilo con historia y carácter. Las fotos muestran paredes de ladrillo rojo, campos abiertos y un jardín antiguo. Se pide €46.139, aproximadamente €231/m².
+Una casa pareada de antes de la guerra de 200 m² con 5 habitaciones y una parcela grande de 5.807 m² en Złotowo cerca de Malbork, un lugar tranquilo con historia y carácter. Las fotos muestran paredes de ladrillo rojo, campos abiertos y un jardín antiguo. Se pide €46.139, aproximadamente €231/m².
 
 https://realhunt.co/es/deal/pl-zotowo-house-46k-1sz6
 

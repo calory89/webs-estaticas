@@ -15,10 +15,10 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | 3 | [Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en Sabile](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj) | Jaunsabile, Sabile | 30.000 € | 162 m² | 185 € | 92 |
 | 4 | [Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosque en Staicele](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj) | Staicele, Limbaži | 49.000 € | 249 m² | 197 € | 94 |
 | 5 | [Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976) | Sangineto, Cosenza, Calabria | 22.000 € | 108 m² | 204 € | 93 |
-| 6 | [Casa de ladrillo adosada en parcela de 2.800 m² cerca de Leżajsk](https://realhunt.co/es/deal/pl-lezajsk-house-41k-ej8k) | Leżajsk, Subcarpathia | 40.894 € | 200 m² | 204 € | 92 |
+| 6 | [Casa independiente de ladrillo en una parcela de 2.800 m² cerca de Leżajsk](https://realhunt.co/es/deal/pl-lezajsk-house-41k-ej8k) | Leżajsk, Subcarpathia | 40.894 € | 200 m² | 204 € | 92 |
 | 7 | [Casa de campo de 4 dormitorios para reformar con anexos cerca de Thorup Strand, Jutlandia Septentrional](https://realhunt.co/es/deal/dk-vester-thorup-country-house-outbuildings-27k) | Vester Thorup, North Jutland | 26.700 € | 123 m² | 217 € | 91 |
-| 8 | [Casa adosada en parcela de 3.400 m² en Winiary Dolne](https://realhunt.co/es/deal/pl-winiary-dolne-house-45k-3j0t) | Winiary Dolne, Nowy Korczyn | 45.211 € | 200 m² | 226 € | 92 |
-| 9 | [Casa de ladrillo de posguerra con parcela de 5.800 m² en Złotowo](https://realhunt.co/es/deal/pl-zotowo-house-46k-1sz6) | Złotowo, Stare Pole | 46.139 € | 200 m² | 231 € | 91 |
+| 8 | [Casa independiente en una parcela de 3.400 m² en Winiary Dolne](https://realhunt.co/es/deal/pl-winiary-dolne-house-45k-3j0t) | Winiary Dolne, Nowy Korczyn | 45.211 € | 200 m² | 226 € | 92 |
+| 9 | [Casa de ladrillo de antes de la guerra con parcela de 5.800 m² en Złotowo](https://realhunt.co/es/deal/pl-zotowo-house-46k-1sz6) | Złotowo, Stare Pole | 46.139 € | 200 m² | 231 € | 91 |
 | 10 | [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775) | Bussière-Poitevine, Haute-Vienne | 39.950 € | 171 m² | 234 € | 92 |
 | 11 | [Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel](https://realhunt.co/es/deal/es-torre-los-negros-63k-028057) | Torre los Negros, Teruel | 63.000 € | 256 m² | 246 € | 93 |
 | 12 | [Granja con parcela de 1.669 m² cerca del embalse de Repczyce](https://realhunt.co/es/deal/pl-czeremcha-house-34k-ogta) | Czeremcha, Hajnówka | 34.293 € | 137 m² | 250 € | 90 |

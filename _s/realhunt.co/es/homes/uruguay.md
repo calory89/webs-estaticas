@@ -77,7 +77,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 
 - Tamaño: la mitad tiene 173 m² o más. La más grande tiene 301 m²: [Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k).
 - Dormitorios: 1 con 1 dormitorio, 3 con 2, 3 con 3, 3 con 4 o más.
-- Tipo: 9 casas.
+- Tipo: 10 casas.
 - Entorno: 8 junto al mar, 2 en pueblos.
 - Dónde: Canelones (3), Rocha (3), Colonia (2), Maldonado (1), Montevideo (1).
 - Precio mediano más bajo: Canelones, 93.425 € entre 3 viviendas. El más alto: Rocha, 150.300 € entre 3.
@@ -148,8 +148,6 @@ Por entorno [Junto al mar 8](https://realhunt.co/es/homes/uruguay/by-the-sea)
 Por región [Canelones 3](https://realhunt.co/es/homes/uruguay/canelones) [Rocha 3](https://realhunt.co/es/homes/uruguay/rocha)
 
 Por característica [Con jardín 7](https://realhunt.co/es/cheap-houses/with-garden-in-uruguay) [Cabañas y casas de campo 4](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-uruguay) [Con terraza 5](https://realhunt.co/es/cheap-houses/with-a-terrace-in-uruguay) [Con chimenea 4](https://realhunt.co/es/cheap-houses/with-fireplace-in-uruguay) [Con garaje 4](https://realhunt.co/es/cheap-houses/with-garage-in-uruguay) [Cerca de un aeropuerto 3](https://realhunt.co/es/cheap-houses/near-an-airport-in-uruguay) [De una planta 3](https://realhunt.co/es/cheap-houses/single-storey-in-uruguay) [Zona tranquila 3](https://realhunt.co/es/cheap-houses/quiet-location-in-uruguay) [Más de 120 m² 6](https://realhunt.co/es/cheap-houses/over-120-sqm-in-uruguay)
-
-Por característica y presupuesto [Casas, menos de 100.000 € 4](https://realhunt.co/es/cheap-houses/houses-under-100000-in-uruguay)
 
 Países vecinos [Brasil 5](https://realhunt.co/es/homes/brazil)
 

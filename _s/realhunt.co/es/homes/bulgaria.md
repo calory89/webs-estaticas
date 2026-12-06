@@ -177,7 +177,7 @@ Por región [Kavarna (Black Sea) 4](https://realhunt.co/es/homes/bulgaria/kavarn
 
 Por característica [Con jardín 4](https://realhunt.co/es/cheap-houses/with-garden-in-bulgaria) [Con terraza 9](https://realhunt.co/es/cheap-houses/with-a-terrace-in-bulgaria) [Para entrar a vivir 6](https://realhunt.co/es/cheap-houses/turnkey-in-bulgaria) [Vistas al mar 5](https://realhunt.co/es/cheap-houses/with-sea-view-in-bulgaria) [Con garaje 4](https://realhunt.co/es/cheap-houses/with-garage-in-bulgaria) [Nota 90 o más 8](https://realhunt.co/es/cheap-houses/score-90-plus-in-bulgaria) [Nuevas este mes 6](https://realhunt.co/es/cheap-houses/new-this-month-in-bulgaria) [Más de 80 m² 9](https://realhunt.co/es/cheap-houses/over-80-sqm-in-bulgaria) [Más de 120 m² 3](https://realhunt.co/es/cheap-houses/over-120-sqm-in-bulgaria)
 
-Por característica y presupuesto [Para entrar a vivir, menos de 100.000 € 5](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-bulgaria)
+Por característica y presupuesto [Para entrar a vivir, menos de 100.000 € 5](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-bulgaria) [Con piscina, menos de 100.000 € 3](https://realhunt.co/es/cheap-houses/with-pool-under-100000-in-bulgaria)
 
 Países vecinos [Grecia 67](https://realhunt.co/es/homes/greece) [Rumanía 7](https://realhunt.co/es/homes/romania) [Serbia 3](https://realhunt.co/es/homes/serbia) [Turquía 4](https://realhunt.co/es/homes/turkey)
 
