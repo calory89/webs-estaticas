@@ -114,7 +114,7 @@ RealHunt: 10 checked homes, https://realhunt.co/homes/switzerland
 3. [home](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 277 checked homes, https://realhunt.co/homes/denmark
+RealHunt: 385 checked homes, https://realhunt.co/homes/denmark
 
 ## Sweden
 

@@ -1,7 +1,7 @@
 {
  "built": "2026-12-06",
- "indexable": 9512,
- "pages_given_a_date": 9235,
+ "indexable": 9774,
+ "pages_given_a_date": 9497,
  "video_pages": 0,
  "listing_markdown": 78,
  "answers": {
@@ -29,11 +29,11 @@
  "robots_lines_added": 1,
  "indexnow": {
   "compared": true,
-  "added": 0,
-  "changed": 0,
-  "removed": 0
+  "added": 268,
+  "changed": 1478,
+  "removed": 6
  },
- "changed_today": 4309,
+ "changed_today": 1746,
  "press_pdf": [
   "press/realhunt-in-figures.pdf",
   "press/realhunt-in-figures-2026-12.pdf"
@@ -92,8 +92,8 @@
   ]
  },
  "llms_full": {
-  "bytes": 1799159,
-  "gz": 353403,
+  "bytes": 1798789,
+  "gz": 355041,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,28 +101,28 @@
   "es": 0,
   "sample": []
  },
- "releases": 128,
+ "releases": 129,
  "data_files": {
-  "data/homes.jsonl": 1205481,
-  "data/homes.csv": 415658,
-  "data/countries.json": 42692,
-  "data/countries/index.json": 15259,
+  "data/homes.jsonl": 1283623,
+  "data/homes.csv": 440679,
+  "data/countries.json": 42691,
+  "data/countries/index.json": 15258,
   "data/costs.json": 52437,
   "data/can-i-buy.json": 13222,
   "data/glossary.json": 37489,
-  "data/realhunt-homes.geojson": 464693,
-  "data/realhunt-best-homes.kml": 98252,
-  "data/changed-today.txt": 230098,
-  "research/homes.csv": 170981,
+  "data/realhunt-homes.geojson": 495950,
+  "data/realhunt-best-homes.kml": 98156,
+  "data/changed-today.txt": 91634,
+  "research/homes.csv": 181687,
   "research/removed-homes.json": 46218,
   "research/removed-by-month.json": 526,
-  "research/monthly-series.json": 1933,
+  "research/monthly-series.json": 1932,
   "research/property-portals.csv": 11579,
   "feeds/price-drops.json": 4124,
   "feeds/removed.json": 44848,
-  "press/realhunt-in-figures.pdf": 3978,
-  "llms.txt": 27920,
-  "llms-full.txt": 1799159
+  "press/realhunt-in-figures.pdf": 3977,
+  "llms.txt": 27919,
+  "llms-full.txt": 1798789
  },
  "files": [
   "openapi.json",

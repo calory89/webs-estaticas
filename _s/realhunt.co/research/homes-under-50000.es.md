@@ -1,6 +1,6 @@
 # Dónde están las casas de menos de 50.000 €: países y regiones (2026)
 
-135 de las 1.503 casas de RealHunt cuestan 50.000 € o menos, y 39 cuestan 30.000 € o menos. La mayoría están en Italia (32), Estados Unidos (19) y Japón (16). La región con más es Louisiana, Estados Unidos, con 7.
+186 de las 1.611 casas de RealHunt cuestan 50.000 € o menos, y 48 cuestan 30.000 € o menos. La mayoría están en Dinamarca (53), Italia (32) y Estados Unidos (19). La región con más es Louisiana, Estados Unidos, con 7.
 
 Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 6 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
 
@@ -10,6 +10,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 | País | Casas de 50.000 € o menos | Parte de las casas del país | De 30.000 € o menos | La más barata | Superficie mediana |
 | --- | --- | --- | --- | --- | --- |
+| Dinamarca | 53 | 14% | 10 | 17.158 € | 157 m² |
 | Italia | 32 | 30% | 13 | 12.000 € | 51 m² |
 | Estados Unidos | 19 | 13% | 0 | 30.090 € | 175 m² |
 | Japón | 16 | 53% | 11 | 7.400 € | 70 m² |
@@ -27,17 +28,21 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Louisiana | Estados Unidos | 7 | 41.663 € | 234 € |
 | Calabria | Italia | 6 | 30.000 € | 700 € |
 | Chemnitz | Alemania | 6 | 50.000 € | 976 € |
+| Fjerritslev | Dinamarca | 5 | 26.676 € | 157 € |
 | Lazio | Italia | 4 | 16.000 € | 400 € |
+| Hjørring | Dinamarca | 4 | 33.499 € | 256 € |
 | Wakayama | Japón | 4 | 34.960 € | s. d. |
 | Pennsylvania | Estados Unidos | 4 | 45.366 € | 251 € |
 | Gifu | Japón | 3 | 11.380 € | 215 € |
 | Tuscany | Italia | 3 | 24.000 € | 316 € |
 | Sicily | Italia | 3 | 30.000 € | s. d. |
+| Aars | Dinamarca | 3 | 30.161 € | 216 € |
+| Løkken | Dinamarca | 3 | 36.863 € | 279 € |
 | Umbria | Italia | 3 | 43.500 € | s. d. |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.503 anuncios escogidos (el 46% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.611 anuncios escogidos (el 50% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

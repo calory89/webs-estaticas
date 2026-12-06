@@ -34,9 +34,9 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€66,400 · Fjord-view villa with a big garden in Thy for €66k](https://realhunt.co/deal/dk-hurup-66k-a04f4a) · Hurup, Thy · score 96 · 115 m² · 4 bed
 - [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
 - [€73,000 · Well-maintained 6-bedroom house with terrace and garden in Skibbild, West Jutland](https://realhunt.co/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, West Jutland · score 96 · 169 m² · 6 bed
-- [€52,900 · Well-maintained 3-bedroom house with terrace and garage in Jestrup, West Jutland](https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k) · Jestrup, West Jutland · score 95 · 124 m² · 3 bed
+- [€52,949 · Country house of 238 m² with a workshop, garage and big garden in Pandrup](https://realhunt.co/deal/dk-pandrup-house-53k-9416) · Pandrup · score 96 · 238 m² · 5 bed
 
-[All 277 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 385 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

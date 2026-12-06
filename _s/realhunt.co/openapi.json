@@ -53,8 +53,8 @@
       "schema": {
        "type": "string",
        "enum": [
-        "france",
         "denmark",
+        "france",
         "spain",
         "united-states",
         "italy",
@@ -154,8 +154,8 @@
       "schema": {
        "type": "string",
        "enum": [
-        "france",
         "denmark",
+        "france",
         "spain",
         "united-states",
         "italy",
@@ -220,8 +220,8 @@
       "schema": {
        "type": "string",
        "enum": [
-        "france",
         "denmark",
+        "france",
         "spain",
         "united-states",
         "italy",
@@ -473,8 +473,8 @@
       "schema": {
        "type": "string",
        "enum": [
-        "france",
         "denmark",
+        "france",
         "spain",
         "united-states",
         "italy",
@@ -605,8 +605,8 @@
       "schema": {
        "type": "string",
        "enum": [
-        "france",
         "denmark",
+        "france",
         "spain",
         "united-states",
         "italy",
@@ -670,8 +670,8 @@
       "schema": {
        "type": "string",
        "enum": [
-        "france",
         "denmark",
+        "france",
         "spain",
         "united-states",
         "italy",

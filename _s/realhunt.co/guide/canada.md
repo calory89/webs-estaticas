@@ -42,8 +42,8 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 
 ### Compare Canada
 
-- [Canada vs France](https://realhunt.co/countries/canada-vs-france)
 - [Canada vs Denmark](https://realhunt.co/countries/canada-vs-denmark)
+- [Canada vs France](https://realhunt.co/countries/canada-vs-france)
 - [Canada vs Spain](https://realhunt.co/countries/canada-vs-spain)
 - [Canada vs United States](https://realhunt.co/countries/canada-vs-united-states)
 - [Canada vs Italy](https://realhunt.co/countries/canada-vs-italy)

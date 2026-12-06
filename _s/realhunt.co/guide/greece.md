@@ -42,8 +42,8 @@ Tax on rental income: Non-residents pay Greek tax on Greek rental income at 15% 
 
 ### Compare Greece
 
-- [Greece vs France](https://realhunt.co/countries/france-vs-greece)
 - [Greece vs Denmark](https://realhunt.co/countries/denmark-vs-greece)
+- [Greece vs France](https://realhunt.co/countries/france-vs-greece)
 - [Greece vs Spain](https://realhunt.co/countries/greece-vs-spain)
 - [Greece vs United States](https://realhunt.co/countries/greece-vs-united-states)
 - [Greece vs Italy](https://realhunt.co/countries/greece-vs-italy)

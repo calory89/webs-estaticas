@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 1503 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-06 16:15 UTC.
+Today: 1611 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-06 16:40 UTC.
 
 ## Key pages
 
@@ -24,13 +24,13 @@ Today: 1503 homes in 39 countries (a country counts from 3 homes). Updated 2026-
 
 ### To find homes
 
-- [Homes for sale by country: 1503 homes in 39 countries](https://realhunt.co/homes)
+- [Homes for sale by country: 1611 homes in 39 countries](https://realhunt.co/homes)
 - [New homes on RealHunt, newest first](https://realhunt.co/new)
 - [Price drops: homes that just got cheaper](https://realhunt.co/price-drops)
 - [The best homes on RealHunt, by country](https://realhunt.co/best)
 - [What €100,000 buys in 32 countries](https://realhunt.co/what-100k-buys)
+- [Houses for sale in Denmark (385, from €17,158)](https://realhunt.co/homes/denmark)
 - [Houses for sale in France (293, from €39,000)](https://realhunt.co/homes/france)
-- [Houses for sale in Denmark (277, from €26,700)](https://realhunt.co/homes/denmark)
 - [Houses for sale in Spain (165, from €39,000)](https://realhunt.co/homes/spain)
 - [Houses for sale in the United States (140, from €30,090)](https://realhunt.co/homes/united-states)
 - [Houses for sale in Italy (108, from €12,000)](https://realhunt.co/homes/italy)
@@ -41,8 +41,8 @@ Today: 1503 homes in 39 countries (a country counts from 3 homes). Updated 2026-
 - [Buying costs calculator: taxes and fees in 27 countries](https://realhunt.co/buying-costs)
 - [Free calculators for buying a home abroad](https://realhunt.co/tools)
 - [Buying costs by country 2026: taxes and fees ranked](https://realhunt.co/research/buying-costs-by-country)
-- [Buying a home in France: real costs, taxes and rental yield](https://realhunt.co/costs/france)
 - [Buying a home in Denmark: real costs, taxes and rental yield](https://realhunt.co/costs/denmark)
+- [Buying a home in France: real costs, taxes and rental yield](https://realhunt.co/costs/france)
 - [Buying a home in Spain: real costs, taxes and rental yield](https://realhunt.co/costs/spain)
 - [Buying a home in the United States: costs and taxes](https://realhunt.co/costs/united-states)
 - [Buying a home in Italy: real costs, taxes and rental yield](https://realhunt.co/costs/italy)
@@ -55,8 +55,8 @@ Today: 1503 homes in 39 countries (a country counts from 3 homes). Updated 2026-
 - [Buying a home abroad: questions and short answers](https://realhunt.co/guide/questions)
 - [Buying a home abroad: guides by subject](https://realhunt.co/guide/buying)
 - [Property glossary by country: local words explained](https://realhunt.co/guide/glossary)
-- [How to buy a home in France as a foreigner: steps and costs](https://realhunt.co/guide/france)
 - [How to buy a home in Denmark as a foreigner: steps and costs](https://realhunt.co/guide/denmark)
+- [How to buy a home in France as a foreigner: steps and costs](https://realhunt.co/guide/france)
 - [How to buy a home in Spain as a foreigner: steps and costs](https://realhunt.co/guide/spain)
 - [How to buy a home in the United States as a foreigner](https://realhunt.co/guide/united-states)
 - [How to buy a home in Italy as a foreigner: steps and costs](https://realhunt.co/guide/italy)
@@ -162,8 +162,8 @@ Today: 1503 homes in 39 countries (a country counts from 3 homes). Updated 2026-
 
 Each file holds the country's listing page, its buying guide and costs, and every home: https://realhunt.co/llms/<country>.txt
 
+- [Denmark](https://realhunt.co/llms/denmark.txt): 385 homes
 - [France](https://realhunt.co/llms/france.txt): 312 homes
-- [Denmark](https://realhunt.co/llms/denmark.txt): 277 homes
 - [Spain](https://realhunt.co/llms/spain.txt): 172 homes
 - [United States](https://realhunt.co/llms/united-states.txt): 144 homes
 - [Italy](https://realhunt.co/llms/italy.txt): 108 homes
@@ -204,8 +204,8 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 
 ## Countries (figures of 2026-12-06)
 
+- [Denmark](https://realhunt.co/homes/denmark): 385 homes from €17,158, median €93,200 (€627/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md
 - [France](https://realhunt.co/homes/france): 312 homes from €39,000, median €123,050 (€1,045/m²); buying costs about 7 to 8.5% on top of the price. Text: https://realhunt.co/homes/france.md. Data: https://realhunt.co/data/countries/france.json, https://realhunt.co/data/countries/france.md
-- [Denmark](https://realhunt.co/homes/denmark): 277 homes from €26,700, median €106,500 (€783/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md
 - [Spain](https://realhunt.co/homes/spain): 172 homes from €39,000, median €125,000 (€1,225/m²); buying costs about 7.5 to 14% on top of the price. Text: https://realhunt.co/homes/spain.md. Data: https://realhunt.co/data/countries/spain.json, https://realhunt.co/data/countries/spain.md
 - [United States](https://realhunt.co/homes/united-states): 144 homes from €30,090, median €227,700 (€1,643/m²); buying costs about 2 to 5% on top of the price. Text: https://realhunt.co/homes/united-states.md. Data: https://realhunt.co/data/countries/united-states.json, https://realhunt.co/data/countries/united-states.md
 - [Italy](https://realhunt.co/homes/italy): 108 homes from €12,000, median €97,000 (€1,138/m²); buying costs about 4 to 15% on top of the price. Text: https://realhunt.co/homes/italy.md. Data: https://realhunt.co/data/countries/italy.json, https://realhunt.co/data/countries/italy.md

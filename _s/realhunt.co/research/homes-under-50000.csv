@@ -1,4 +1,5 @@
 ﻿level,country,region,homes_at_or_under_50000,share_of_country_pct,homes_at_or_under_30000,cheapest_eur,median_price_eur,page
+country,Denmark,,53,14,10,17158,,https://realhunt.co/homes/denmark/under-50000
 country,Italy,,32,30,13,12000,,https://realhunt.co/homes/italy/under-50000
 country,United States,,19,13,0,30090,,https://realhunt.co/homes/united-states/under-50000
 country,Japan,,16,53,11,7400,,https://realhunt.co/homes/japan/under-50000
@@ -13,10 +14,14 @@ country,Romania,,3,33,0,46000,,https://realhunt.co/homes/romania/under-50000
 region,United States,Louisiana,7,,,,41663,https://realhunt.co/homes/united-states/louisiana
 region,Italy,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
 region,Germany,Chemnitz,6,,,,50000,https://realhunt.co/homes/germany/chemnitz
+region,Denmark,Fjerritslev,5,,,,26676,https://realhunt.co/homes/denmark/fjerritslev
 region,Italy,Lazio,4,,,,16000,https://realhunt.co/homes/italy/lazio
+region,Denmark,Hjørring,4,,,,33499,https://realhunt.co/homes/denmark/hjorring
 region,Japan,Wakayama,4,,,,34960,https://realhunt.co/homes/japan/wakayama
 region,United States,Pennsylvania,4,,,,45366,https://realhunt.co/homes/united-states/pennsylvania
 region,Japan,Gifu,3,,,,11380,https://realhunt.co/homes/japan/gifu
 region,Italy,Tuscany,3,,,,24000,https://realhunt.co/homes/italy/tuscany
 region,Italy,Sicily,3,,,,30000,https://realhunt.co/homes/italy/sicily
+region,Denmark,Aars,3,,,,30161,https://realhunt.co/homes/denmark/aars
+region,Denmark,Løkken,3,,,,36863,https://realhunt.co/homes/denmark/lokken
 region,Italy,Umbria,3,,,,43500,https://realhunt.co/homes/italy/umbria

@@ -42,8 +42,8 @@ Impuesto sobre los ingresos por alquiler: A los no residentes se les retiene el 
 
 ### Compara Canadá
 
-- [Canadá vs Francia](https://realhunt.co/es/countries/canada-vs-france)
 - [Canadá vs Dinamarca](https://realhunt.co/es/countries/canada-vs-denmark)
+- [Canadá vs Francia](https://realhunt.co/es/countries/canada-vs-france)
 - [Canadá vs España](https://realhunt.co/es/countries/canada-vs-spain)
 - [Canadá vs Estados Unidos](https://realhunt.co/es/countries/canada-vs-united-states)
 - [Canadá vs Italia](https://realhunt.co/es/countries/canada-vs-italy)

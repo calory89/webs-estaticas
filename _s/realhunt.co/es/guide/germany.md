@@ -42,8 +42,8 @@ Impuesto sobre los ingresos por alquiler: Los propietarios no residentes tributa
 
 ### Compara Alemania
 
-- [Alemania vs Francia](https://realhunt.co/es/countries/france-vs-germany)
 - [Alemania vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-germany)
+- [Alemania vs Francia](https://realhunt.co/es/countries/france-vs-germany)
 - [Alemania vs España](https://realhunt.co/es/countries/germany-vs-spain)
 - [Alemania vs Estados Unidos](https://realhunt.co/es/countries/germany-vs-united-states)
 - [Alemania vs Italia](https://realhunt.co/es/countries/germany-vs-italy)

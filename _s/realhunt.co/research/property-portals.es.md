@@ -114,7 +114,7 @@ RealHunt: 10 casas revisadas, https://realhunt.co/es/homes/switzerland
 3. [home.dk](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 277 casas revisadas, https://realhunt.co/es/homes/denmark
+RealHunt: 385 casas revisadas, https://realhunt.co/es/homes/denmark
 
 ## Suecia
 

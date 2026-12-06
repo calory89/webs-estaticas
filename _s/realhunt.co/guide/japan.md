@@ -42,8 +42,8 @@ Tax on rental income: Rent paid to a non-resident is subject to 20.42% withholdi
 
 ### Compare Japan
 
-- [Japan vs France](https://realhunt.co/countries/france-vs-japan)
 - [Japan vs Denmark](https://realhunt.co/countries/denmark-vs-japan)
+- [Japan vs France](https://realhunt.co/countries/france-vs-japan)
 - [Japan vs Spain](https://realhunt.co/countries/japan-vs-spain)
 - [Japan vs United States](https://realhunt.co/countries/japan-vs-united-states)
 - [Japan vs Italy](https://realhunt.co/countries/italy-vs-japan)

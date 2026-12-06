@@ -42,8 +42,8 @@ Impuesto sobre los ingresos por alquiler: No residentes: retención del 25% de I
 
 ### Compara México
 
-- [México vs Francia](https://realhunt.co/es/countries/france-vs-mexico)
 - [México vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-mexico)
+- [México vs Francia](https://realhunt.co/es/countries/france-vs-mexico)
 - [México vs España](https://realhunt.co/es/countries/mexico-vs-spain)
 - [México vs Estados Unidos](https://realhunt.co/es/countries/mexico-vs-united-states)
 - [México vs Italia](https://realhunt.co/es/countries/italy-vs-mexico)

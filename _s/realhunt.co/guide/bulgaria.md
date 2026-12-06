@@ -42,8 +42,8 @@ Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly
 
 ### Compare Bulgaria
 
-- [Bulgaria vs France](https://realhunt.co/countries/bulgaria-vs-france)
 - [Bulgaria vs Denmark](https://realhunt.co/countries/bulgaria-vs-denmark)
+- [Bulgaria vs France](https://realhunt.co/countries/bulgaria-vs-france)
 - [Bulgaria vs Spain](https://realhunt.co/countries/bulgaria-vs-spain)
 - [Bulgaria vs United States](https://realhunt.co/countries/bulgaria-vs-united-states)
 - [Bulgaria vs Italy](https://realhunt.co/countries/bulgaria-vs-italy)
