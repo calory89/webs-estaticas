@@ -43,7 +43,7 @@ def build(d, taken):
     rows = st.get('rows') or []
     dones = [x for x in (d1(r.get('ccc')) or d1(r.get('vp')) for r in rows) if x]
     done = max(dones) if dones else None
-    if stage == 'completed' and (not done or done < datetime.date(2013, 1, 1)): return None   # p54 (6 Dec 2026): from 2013 (was 2015)
+    if stage == 'completed' and (not done or done < datetime.date(2000, 1, 1)): return None   # p54: from 2013; p55 (6 Dec 2026): from 2000
     vp = d1(pjb.get('serahKosongBaharuIkutPjbPertama')) or d1(pjb.get('serahKosongIkutPjb')); vp0 = d1(pjb.get('serahKosongIkutPjb'))
     vpx = pjb.get('pindaanTempohSerahKosong') == 'Ya'
     units = int(sum(num(r.get('unit')) or 0 for r in rows)) or None

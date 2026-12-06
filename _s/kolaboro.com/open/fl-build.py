@@ -45,9 +45,16 @@ MARKET = {'Dade': 'Miami', 'Miami-Dade': 'Miami'}
 reg = {}
 for f in ['Condo_NF', 'condo_CE', 'Condo_CW', 'Condo_MD', 'condo_PB']:
     for r in csv.DictReader(open(os.path.join(RAW, f + '.csv'), encoding='latin-1')):
-        if r.get('Project Number'): reg[r['Project Number'].strip()] = r
+        if r.get('Project Number'): r['_t'] = 'condo'; reg[r['Project Number'].strip()] = r
+# p55: cooperatives and timeshare projects from the same division
+for f, t, nk, dk in [('coopmailing', 'coop', 'COOP Name', 'Incorporated Date'), ('tsmailing', 'timeshare', 'TS Name', 'Approval Date')]:
+    try:
+        for r in csv.DictReader(open(os.path.join(RAW, f + '.csv'), encoding='latin-1')):
+            if r.get('Project Number') and r['Project Number'].strip() not in reg:
+                r['_t'] = t; r['Condo Name'] = r.get(nk, ''); r['Recorded Date'] = (r.get(dk) or '').strip('"'); reg[r['Project Number'].strip()] = r
+    except FileNotFoundError: pass
 pay = collections.defaultdict(dict)
-for f in glob.glob(os.path.join(RAW, 'paymenthist_8002*.csv')):
+for f in glob.glob(os.path.join(RAW, 'paymenthist_8002*.csv')) + glob.glob(os.path.join(RAW, 'paymenthist_8004.csv')) + glob.glob(os.path.join(RAW, 'paymenthist_8006.csv')):
     for r in csv.DictReader(open(f, encoding='latin-1')):
         try: y = int(r['Billing Year'])
         except Exception: continue
@@ -87,7 +94,7 @@ for pid, r in sorted(reg.items()):
     ph = [pay[pid][y] for y in sorted(pay.get(pid, {}))][-10:]
     try: units = int(r['Units'] or 0) or None
     except ValueError: units = None
-    rec = {'id': pid, 'fn': (r['File Number'] or '').strip() or None, 'n': name, 'addr': tc(addr.replace(', FL', ', FL')) if addr else None, 'city': city or None, 'county': county,
+    rec = {'t': r['_t'], 'wk': (int(r['Weeks']) if (r.get('Weeks') or '').isdigit() else None), 'id': pid, 'fn': (r['File Number'] or '').strip() or None, 'n': name, 'addr': tc(addr.replace(', FL', ', FL')) if addr else None, 'city': city or None, 'county': county,
            'mk': mk, 'cc': 'US', 'u': units, 'rec': rd.isoformat() if rd else None, 'ps': r['Primary Status'] or None, 'ss': r['Secondary Status'] or None,
            'me': tc(r['Managing Entity Name']) if r.get('Managing Entity Name') else None, 'mid': (r.get('Managing Entity Number') or '').strip() or None,
            'ph': ph, 'conv': True if pid in conv else None, 'rd': TODAY.isoformat()}
