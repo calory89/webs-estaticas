@@ -31,6 +31,7 @@ def tr(j):
     for k, v in TR.items():
         if j.lower().startswith(k.lower()): return v + j[len(k):]
     return j
+KEEP = {}
 def build(d, taken):
     pj = d.get('projek') or {}; pm = d.get('pemaju') or {}; pjb = d.get('pjb') or {}; st = d.get('status') or {}
     ov = st.get('keseluruhan') or ''
@@ -42,7 +43,7 @@ def build(d, taken):
     rows = st.get('rows') or []
     dones = [x for x in (d1(r.get('ccc')) or d1(r.get('vp')) for r in rows) if x]
     done = max(dones) if dones else None
-    if stage == 'completed' and (not done or done < datetime.date(2015, 1, 1)): return None
+    if stage == 'completed' and (not done or done < datetime.date(2013, 1, 1)): return None   # p54 (6 Dec 2026): from 2013 (was 2015)
     vp = d1(pjb.get('serahKosongBaharuIkutPjbPertama')) or d1(pjb.get('serahKosongIkutPjb')); vp0 = d1(pjb.get('serahKosongIkutPjb'))
     vpx = pjb.get('pindaanTempohSerahKosong') == 'Ya'
     units = int(sum(num(r.get('unit')) or 0 for r in rows)) or None
@@ -54,8 +55,10 @@ def build(d, taken):
     mk = 'Kuala Lumpur' if 'Kuala Lumpur' in neg else 'Malaysia'
     if re.sub(r'[^a-z0-9]', '', name.lower()) == re.sub(r'[^a-z0-9]', '', (pm.get('nama') or '').lower()):
         name = '%s project %s, %s' % (re.sub(r'\.$', '', name), pid, dae or neg or 'Malaysia')
-    base = slugify(name + ('' if str(pid) in name else '-' + (dae or neg or 'malaysia'))); s = base; k = 2
-    while s in taken: s = '%s-%d' % (base, k); k += 1
+    if str(pid) in KEEP: s = KEEP[str(pid)]   # p54: a published page keeps its URL
+    else:
+        base = slugify(name + ('' if str(pid) in name else '-' + (dae or neg or 'malaysia'))); s = base; k = 2
+        while s in taken: s = '%s-%d' % (base, k); k += 1
     taken.add(s)
     api = 'https://teduh.kpkt.gov.my/api/projek-swasta/%s' % pid
     br = (d.get('brochure') or {}).get('dokumen_url')
@@ -71,10 +74,38 @@ def build(d, taken):
            'cert': ('CCC' if 'CCC' in ov else 'CFO' if 'CFO' in ov else None), 'done': done.isoformat() if done else None,
            'vp': vp.isoformat() if vp else None, 'vpx': vpx or None, 'pm': pj.get('permitNo'), 'pa': pj.get('permitMula'), 'pb': pj.get('permitTamat'), 'spa': pjb.get('jenis'),
            'u': units, 'pmin': pmin, 'pmax': pmax, 'cur': 'MYR', 'ty': ty, 'fl': fl, 'src': src, 'rd': RD, 'lm': RD, 'id': pid}
+    # p54: more of what the register shows, for every project page
+    def mo(t):
+        m = re.match(r'(\d+)\s*Bulan', str(t or '')); return int(m.group(1)) if m else None
+    def area(t):
+        v = num(str(t or '').replace('mps', '')); return v if v and v > 5 else None
+    rec['rw'] = [[tr(r.get('jenis') or ''), (str(r.get('tingkat')) if r.get('tingkat') not in (None, '', '-', '0') else None), (int(num(r.get('bilik'))) if num(r.get('bilik')) else None),
+                  (int(num(r.get('tandas'))) if num(r.get('tandas')) else None), area(r.get('keluasan')), (int(num(r.get('unit'))) if num(r.get('unit')) else None),
+                  num(r.get('hargaMin')), num(r.get('hargaMax')), num(r.get('peratus')), (d1(r.get('ccc')).isoformat() if d1(r.get('ccc')) else None),
+                  (d1(r.get('vp')).isoformat() if d1(r.get('vp')) else None)] for r in rows[:30] if r.get('jenis')]
+    rec['spo'] = mo(pjb.get('tempohAsal')); rec['spx'] = mo(pjb.get('tempohTambahanDiluluskan'))
+    rec['spd'] = d1(pjb.get('tarikhPjbPertama')).isoformat() if d1(pjb.get('tarikhPjbPertama')) else None
+    if d.get('lat') and d.get('lng'):
+        try:
+            la, ln = float(d['lat']), float(d['lng'])
+            if 0.5 < la < 7.5 and 99 < ln < 120: rec['ge'] = [round(la, 5), round(ln, 5)]
+        except Exception: pass
+    ll = pm.get('latest_lesen') or {}
+    if ll.get('no_lesenpermit'): rec['dl'] = [ll.get('no_lesenpermit'), ll.get('tarikh_mula'), ll.get('tarikh_luput')]
+    w = (pm.get('alamat_web') or '').strip()
+    if w and re.match(r'^(https?://)?[a-z0-9.-]+\.[a-z]{2,}(/\S*)?$', w, re.I): rec['dw'] = w if w.startswith('http') else 'https://' + w
+    if pm.get('mempunyaiKesalahan') == 'Ada Kesalahan': rec['dof'] = True
+    if pm.get('statusPemaju') and pm.get('statusPemaju') != 'Aktif': rec['dps'] = 'wound up' if pm.get('statusPemaju') == 'Digulung' else pm.get('statusPemaju')
+    if pm.get('bilanganProjek'): rec['dnp'] = int(num(pm.get('bilanganProjek')) or 0) or None
     return s, {k: v for k, v in rec.items() if v not in (None, [], '')}
 if __name__ == '__main__':
-    named = json.load(open(os.path.join(SITE, 'data/named.json')))
-    taken = {p['s'] for p in named['projects']}
+    import gzip, glob as _g
+    _np = os.path.join(SITE, 'data/named.json')
+    named = json.load(open(_np) if os.path.exists(_np) else gzip.open(_np + '.gz'))
+    for _f in _g.glob(os.path.join(SITE, 'data/rg/[0-9][0-9][0-9].json')):
+        for _s, _r in json.load(open(_f))['d'].items():
+            if _r.get('id'): KEEP[str(_r['id'])] = _s
+    taken = {p['s'] for p in named['projects']}; taken |= set(KEEP.values())   # p54
     nkeys = {(re.sub(r'[^a-z0-9]', '', p['n'].lower()), p['mk']) for p in named['projects']}
     out = {}; seen_ids = set()
     import itertools

@@ -40,7 +40,9 @@ I = json.load(open(os.path.join(RG, 'index.json')))
 # Kolaboro developer profiles (named.json) for entity linking, matched on a normalised legal name
 kd = {}
 try:
-    for p in json.load(open(os.path.join(SITE, 'data/named.json')))['projects']:
+    import gzip
+    _np = os.path.join(SITE, 'data/named.json')
+    for p in json.load(open(_np) if os.path.exists(_np) else gzip.open(_np + '.gz'))['projects']:
         if p.get('dv') and p.get('dvs') and (p.get('co') == 'Malaysia' or p.get('mk') in I.get('by_market', {})):
             k = norm_dev(p['dv'])
             if len(k) >= 4: kd.setdefault(k, p['dvs'])
@@ -63,10 +65,19 @@ BYD = collections.defaultdict(list)
 for s, r in recs.items():
     if r.get('dv'): BYD[r['dv']].append((s, r))
 devs, taken = {}, set()
+# p54: a developer page keeps its URL across rebuilds (slug by legal name from the previous devs.json)
+KEEPD = {}
+for _pf in [os.environ.get('RG_PREV_DEVS', ''), os.path.join(RG, 'devs.json')]:
+    try:
+        if _pf and os.path.exists(_pf): KEEPD.update({v['name']: k for k, v in json.load(open(_pf))['d'].items()}); break
+    except Exception: pass
+taken |= set(KEEPD.values())
 for name, L in BYD.items():
-    sl = slugify(re.sub(r'\b(sdn\.?\s*bhd\.?|berhad|bhd\.?)\b', '', name, flags=re.I)) or slugify(name)
-    base, k = sl, 2
-    while sl in taken: sl = '%s-%d' % (base, k); k += 1
+    if name in KEEPD: sl = KEEPD[name]
+    else:
+        sl = slugify(re.sub(r'\b(sdn\.?\s*bhd\.?|berhad|bhd\.?)\b', '', name, flags=re.I)) or slugify(name)
+        base, k = sl, 2
+        while sl in taken: sl = '%s-%d' % (base, k); k += 1
     taken.add(sl)
     rows = [r for _, r in L]
     sm = summary(rows)
@@ -91,6 +102,26 @@ slim = {k: {kk: vv for kk, vv in v.items() if kk != 'projects'} for k, v in devs
 json.dump({'v': 1, 'updated': I['updated'], 'source': I['source'], 'late_rule': 'late = completion certificate dated 1 month or more after the possession date in the sale and purchase agreement (as last amended on the register)',
            'count': len(devs), 'buckets': 32, 'd': slim}, open(os.path.join(RG, 'devs.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 
+# p54: nearest registry projects within 3 km (haversine), from the register's own coordinates
+import math
+GEO = [(s, r['ge'][0], r['ge'][1]) for s, r in recs.items() if r.get('ge')]
+GRID = collections.defaultdict(list)
+for s, la, ln in GEO: GRID[(int(la * 20), int(ln * 20))].append((s, la, ln))
+def km(a, b, c, d):
+    p = math.pi / 180; x = math.sin((c - a) * p / 2) ** 2 + math.cos(a * p) * math.cos(c * p) * math.sin((d - b) * p / 2) ** 2
+    return 12742 * math.asin(math.sqrt(x))
+NB = {}
+for s, la, ln in GEO:
+    gi, gj = int(la * 20), int(ln * 20); cand = []
+    for di in (-1, 0, 1):
+        for dj in (-1, 0, 1):
+            for t, la2, ln2 in GRID.get((gi + di, gj + dj), []):
+                if t != s:
+                    dd = km(la, ln, la2, ln2)
+                    if dd <= 3: cand.append((dd, t))
+    cand.sort()
+    if cand: NB[s] = [[t, recs[t]['n'], round(dd, 1), recs[t]['st'], (recs[t].get('done') or '')[:4]] for dd, t in cand[:6]]
+
 # 1b developer and district slugs written back into the buckets, so a project page links to both without loading devs.json
 import hashlib
 dsl = {v['name']: k for k, v in devs.items()}
@@ -100,6 +131,8 @@ for f in sorted(glob.glob(os.path.join(RG, '[0-9][0-9][0-9].json'))):
         if r.get('dv') in dsl:
             r['ds'] = dsl[r['dv']]; v = devs[r['ds']]; r['dst'] = [v['n'], v['both'], v['late'], v['late12'], v['abandoned']]
         if r.get('ar'): r['as'] = slugify(r['ar'])
+        if s in NB: r['nb'] = NB[s]
+        else: r.pop('nb', None)
     json.dump(b, open(f, 'w'), ensure_ascii=False, separators=(',', ':'))
 I['sha256'] = {os.path.basename(f)[:3]: hashlib.sha256(open(f, 'rb').read()).hexdigest() for f in sorted(glob.glob(os.path.join(RG, '[0-9][0-9][0-9].json')))}
 
