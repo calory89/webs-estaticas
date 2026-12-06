@@ -2,7 +2,7 @@
  "license": "CC BY 4.0",
  "attribution": "JuriMatch, jurimatch.com",
  "source": "https://jurimatch.com/open-data",
- "generatedAt": "2026-12-06T19:23:31.001Z",
+ "generatedAt": "2026-12-06T19:46:08.454Z",
  "count": 14202,
  "firms": [
   {
@@ -11410,7 +11410,7 @@
     "Poland"
    ],
    "feeModel": null,
-   "website": "https://adwokatmazurek.pl/",
+   "website": "https://mazurek-adwokat.pl/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -11421,7 +11421,7 @@
     "Poland"
    ],
    "feeModel": null,
-   "website": "https://mazurek-adwokat.pl/",
+   "website": "https://adwokatmazurek.pl/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -12704,17 +12704,6 @@
   {
    "name": "AG Abogados",
    "category": "litigation_firm",
-   "homeCountry": "ecuador",
-   "countriesServed": [
-    "Ecuador"
-   ],
-   "feeModel": null,
-   "website": "https://www.agabogados.ec/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "AG Abogados",
-   "category": "litigation_firm",
    "homeCountry": "spain",
    "countriesServed": [
     "Spain"
@@ -12722,6 +12711,17 @@
    "feeModel": null,
    "website": "https://www.agabogados.com/",
    "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "AG Abogados",
+   "category": "litigation_firm",
+   "homeCountry": "ecuador",
+   "countriesServed": [
+    "Ecuador"
+   ],
+   "feeModel": null,
+   "website": "https://www.agabogados.ec/",
+   "lastChecked": "2026-12-03"
   },
   {
    "name": "AG Abogados",
@@ -16194,23 +16194,23 @@
   {
    "name": "Alliance Law Firm",
    "category": "litigation_firm",
-   "homeCountry": "nigeria",
-   "countriesServed": [
-    "Nigeria"
-   ],
-   "feeModel": null,
-   "website": "https://alliancelawfirm.ng/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Alliance Law Firm",
-   "category": "litigation_firm",
    "homeCountry": "egypt",
    "countriesServed": [
     "Egypt"
    ],
    "feeModel": null,
    "website": "https://alliancelaw.com.eg/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Alliance Law Firm",
+   "category": "litigation_firm",
+   "homeCountry": "nigeria",
+   "countriesServed": [
+    "Nigeria"
+   ],
+   "feeModel": null,
+   "website": "https://alliancelawfirm.ng/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -41794,9 +41794,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Non-recourse funding, file viable claims at no cost",
-   "website": "https://claimbnb.es/",
-   "lastChecked": "2026-10-06"
+   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
+   "website": "https://claimbnb.com",
+   "lastChecked": "2026-11-01"
   },
   {
    "name": "Claimbnb",
@@ -41805,9 +41805,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
-   "website": "https://claimbnb.com",
-   "lastChecked": "2026-11-01"
+   "feeModel": "Non-recourse funding, file viable claims at no cost",
+   "website": "https://claimbnb.es/",
+   "lastChecked": "2026-10-06"
   },
   {
    "name": "ClaimLion Law",
@@ -56878,23 +56878,23 @@
   {
    "name": "Estudio Bravo",
    "category": "litigation_firm",
-   "homeCountry": "chile",
-   "countriesServed": [
-    "Chile"
-   ],
-   "feeModel": null,
-   "website": "https://estudiobravo.cl/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Estudio Bravo",
-   "category": "litigation_firm",
    "homeCountry": "argentina",
    "countriesServed": [
     "Argentina"
    ],
    "feeModel": null,
    "website": "https://estudiobravocba.com.ar/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Estudio Bravo",
+   "category": "litigation_firm",
+   "homeCountry": "chile",
+   "countriesServed": [
+    "Chile"
+   ],
+   "feeModel": null,
+   "website": "https://estudiobravo.cl/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -61790,17 +61790,6 @@
   {
    "name": "FM Abogados",
    "category": "litigation_firm",
-   "homeCountry": "spain",
-   "countriesServed": [
-    "Spain"
-   ],
-   "feeModel": null,
-   "website": "https://www.fmabogados.com/",
-   "lastChecked": "2026-12-02"
-  },
-  {
-   "name": "FM Abogados",
-   "category": "litigation_firm",
    "homeCountry": "argentina",
    "countriesServed": [
     "Argentina"
@@ -61808,6 +61797,17 @@
    "feeModel": null,
    "website": "https://fmabogados.com.ar/",
    "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "FM Abogados",
+   "category": "litigation_firm",
+   "homeCountry": "spain",
+   "countriesServed": [
+    "Spain"
+   ],
+   "feeModel": null,
+   "website": "https://www.fmabogados.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "FNDL Advogados (Ferreira Neto, Delboni & Lemos)",
@@ -68444,23 +68444,23 @@
   {
    "name": "Grupo Legal",
    "category": "litigation_firm",
-   "homeCountry": "argentina",
-   "countriesServed": [
-    "Argentina"
-   ],
-   "feeModel": null,
-   "website": "https://grupolegal.com.ar/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Grupo Legal",
-   "category": "litigation_firm",
    "homeCountry": "panama",
    "countriesServed": [
     "Panama"
    ],
    "feeModel": null,
    "website": "https://www.grupolegal.com.pa/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Grupo Legal",
+   "category": "litigation_firm",
+   "homeCountry": "argentina",
+   "countriesServed": [
+    "Argentina"
+   ],
+   "feeModel": null,
+   "website": "https://grupolegal.com.ar/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -83572,17 +83572,6 @@
   },
   {
    "name": "Kancelaria Adwokacka Kowalski",
-   "category": "full_service",
-   "homeCountry": "poland",
-   "countriesServed": [
-    "Poland"
-   ],
-   "feeModel": null,
-   "website": "https://www.kancelariakowalski.pl/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Kancelaria Adwokacka Kowalski",
    "category": "litigation_firm",
    "homeCountry": "poland",
    "countriesServed": [
@@ -83590,6 +83579,17 @@
    ],
    "feeModel": null,
    "website": "http://adwkowalski.pl/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Kancelaria Adwokacka Kowalski",
+   "category": "full_service",
+   "homeCountry": "poland",
+   "countriesServed": [
+    "Poland"
+   ],
+   "feeModel": null,
+   "website": "https://www.kancelariakowalski.pl/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -94912,17 +94912,6 @@
   },
   {
    "name": "Legalist",
-   "category": "funder",
-   "homeCountry": "austria",
-   "countriesServed": [
-    "Austria"
-   ],
-   "feeModel": "No costs and no risk for the client; funder recovers bank fees and gambling losses",
-   "website": "https://legalist.at/",
-   "lastChecked": "2026-11-01"
-  },
-  {
-   "name": "Legalist",
    "category": "litigation_firm",
    "homeCountry": "india",
    "countriesServed": [
@@ -94931,6 +94920,17 @@
    "feeModel": null,
    "website": "https://legalist.in/",
    "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Legalist",
+   "category": "funder",
+   "homeCountry": "austria",
+   "countriesServed": [
+    "Austria"
+   ],
+   "feeModel": "No costs and no risk for the client; funder recovers bank fees and gambling losses",
+   "website": "https://legalist.at/",
+   "lastChecked": "2026-11-01"
   },
   {
    "name": "Legality Madagascar Firm",
@@ -109101,17 +109101,6 @@
   },
   {
    "name": "Morgan & Morgan",
-   "category": "litigation_firm",
-   "homeCountry": "united states",
-   "countriesServed": [
-    "United States"
-   ],
-   "feeModel": null,
-   "website": "https://www.forthepeople.com/",
-   "lastChecked": "2026-12-02"
-  },
-  {
-   "name": "Morgan & Morgan",
    "category": "full_service",
    "homeCountry": "panama",
    "countriesServed": [
@@ -109120,6 +109109,17 @@
    "feeModel": null,
    "website": "https://morimor.com/",
    "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Morgan & Morgan",
+   "category": "litigation_firm",
+   "homeCountry": "united states",
+   "countriesServed": [
+    "United States"
+   ],
+   "feeModel": null,
+   "website": "https://www.forthepeople.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "Morgan Coakle",
@@ -138096,23 +138096,23 @@
   {
    "name": "SSP Law Firm",
    "category": "litigation_firm",
-   "homeCountry": "saudi arabia",
-   "countriesServed": [
-    "Saudi Arabia"
-   ],
-   "feeModel": null,
-   "website": "https://ssfirm.com.sa/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "SSP Law Firm",
-   "category": "litigation_firm",
    "homeCountry": "indonesia",
    "countriesServed": [
     "Indonesia"
    ],
    "feeModel": null,
    "website": "https://www.ssplawfirm.co.id/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "SSP Law Firm",
+   "category": "litigation_firm",
+   "homeCountry": "saudi arabia",
+   "countriesServed": [
+    "Saudi Arabia"
+   ],
+   "feeModel": null,
+   "website": "https://ssfirm.com.sa/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -153108,23 +153108,23 @@
   {
    "name": "Williams & Associates",
    "category": "litigation_firm",
-   "homeCountry": "south africa",
-   "countriesServed": [
-    "South Africa"
-   ],
-   "feeModel": null,
-   "website": "https://willaw.co.za/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Williams & Associates",
-   "category": "litigation_firm",
    "homeCountry": "panama",
    "countriesServed": [
     "Panama"
    ],
    "feeModel": null,
    "website": "https://williamslawpanama.com/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Williams & Associates",
+   "category": "litigation_firm",
+   "homeCountry": "south africa",
+   "countriesServed": [
+    "South Africa"
+   ],
+   "feeModel": null,
+   "website": "https://willaw.co.za/",
    "lastChecked": "2026-12-03"
   },
   {

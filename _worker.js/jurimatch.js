@@ -315,6 +315,55 @@ export async function cachedDynamicPage(path, m, ctx) {
 
 async function dynamicPage(path, m, ctx) {
   let mm;
+  // Mejora 047 (7-dic): the country directory in Spanish (/es/despachos-por-pais[/<país>[/<página>]]), country
+  // slugs in Spanish where we have the Spanish name, linked to the Spanish profiles; paired with /firms/in.
+  if ((mm = path.match(/^\/es\/despachos-por-pais(?:\/([a-z0-9-]+)(?:\/(\d+))?)?$/))) {
+    const rows = await allPublicFirms(ctx);
+    if (!rows.length) return null;
+    const groups = countryGroups(listedFirms(rows));
+    const es = new Map();
+    for (const [k, v] of groups) { const n = esCountry(v.name) || v.name; es.set(slugify(n), { k, n, firms: v.firms }); }
+    const crumbs = [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], ['Despachos por país', '/es/despachos-por-pais']];
+    if (!mm[1]) {
+      const list = [...es.entries()].sort((a, b) => b[1].firms.length - a[1].firms.length || a[1].n.localeCompare(b[1].n, 'es'));
+      const links = list.map(([sl, v]) => ({ href: '/es/despachos-por-pais/' + sl, text: v.n + ' (' + v.firms.length + ')' }));
+      return {
+        lang: 'es',
+        alt: [{ hreflang: 'en', href: ORIGIN + '/firms/in' }, { hreflang: 'es', href: ORIGIN + path }, { hreflang: 'x-default', href: ORIGIN + '/firms/in' }],
+        t: 'Despachos de abogados por país: ' + list.length + ' países | JuriMatch',
+        d: 'Despachos de abogados, financiadoras de litigios y empresas de localización de bienes en JuriMatch, por país: ' + list.slice(0, 6).map(([, v]) => v.n).join(', ') + ' y más. Cada despacho tiene su ficha con opiniones de clientes.',
+        h1: 'Despachos de abogados por país',
+        lead: 'Todos los despachos con ficha en JuriMatch, agrupados por los países en los que trabajan (' + list.length + ' países). Un despacho que trabaja en varios países aparece en cada uno.',
+        links, crumbs,
+        dir: { path, h1: 'Despachos de abogados por país', links },
+      };
+    }
+    const grp = es.get(mm[1]);
+    const pages = grp ? Math.ceil(grp.firms.length / DIR_PER) : 0;
+    const pg = mm[2] ? Number(mm[2]) : 1;
+    if (!grp || pg < 1 || pg > pages || mm[2] === '1') return { t: 'Página no encontrada | JuriMatch', d: 'Esta página no está disponible.', noindex: true, status: 404, lang: 'es' };
+    const slice = grp.firms.slice((pg - 1) * DIR_PER, pg * DIR_PER);
+    const art = { 'Reino Unido': 'el Reino Unido', 'Países Bajos': 'los Países Bajos', 'Emiratos Árabes Unidos': 'los Emiratos Árabes Unidos' }[grp.n] || grp.n;
+    const base = '/es/despachos-por-pais/' + mm[1];
+    const pager = [];
+    if (pg > 1) pager.push({ href: base + (pg === 2 ? '' : '/' + (pg - 1)), text: 'Página anterior' });
+    if (pg < pages) pager.push({ href: base + '/' + (pg + 1), text: 'Página siguiente' });
+    const here = slice.map(([f, sl]) => ({ href: '/es/despachos/' + sl, text: String(f.firm_name).trim() }));
+    const h1 = 'Despachos de abogados en ' + art + (pages > 1 ? ' (página ' + pg + ' de ' + pages + ')' : '');
+    const enP = '/firms/in/' + grp.k + (pg > 1 ? '/' + pg : '');
+    return {
+      lang: 'es',
+      alt: [{ hreflang: 'en', href: ORIGIN + enP }, { hreflang: 'es', href: ORIGIN + path }, { hreflang: 'x-default', href: ORIGIN + enP }],
+      t: (() => { const b = 'Despachos de abogados en ' + grp.n + (pg > 1 ? ', página ' + pg : ''); for (const t of [b + ': opiniones y fichas | JuriMatch', b + ' | JuriMatch']) if (t.length <= 62) return t; return b; })(),
+      d: grp.firms.length + ' despachos y profesionales en ' + art + ' con ficha en JuriMatch: opiniones de clientes, tipos de caso y webs. ' + slice.slice(0, 3).map(([f]) => String(f.firm_name).trim()).join(', ') + ' y más.',
+      h1,
+      lead: grp.firms.length + ' despachos de ' + art + ' tienen ficha en JuriMatch, por orden alfabético' + (pages > 1 ? ' (' + DIR_PER + ' por página)' : '') + '. Cada ficha muestra lo que dice su registro y las opiniones de clientes que le enviaron un caso a través de JuriMatch.',
+      links: [...here, ...pager, { href: '/es/despachos-por-pais', text: 'Todos los países' }],
+      crumbs: [...crumbs, [grp.n + (pg > 1 ? ' (página ' + pg + ')' : ''), path]],
+      dir: { path, h1, links: here, pager, back: { href: '/es/despachos-por-pais', text: 'Todos los países' } },
+      extraLd: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: h1, url: ORIGIN + path, inLanguage: 'es', mainEntity: { '@type': 'ItemList', numberOfItems: grp.firms.length, itemListElement: slice.map(([f, sl], i) => ({ '@type': 'ListItem', position: (pg - 1) * DIR_PER + i + 1, name: String(f.firm_name).trim(), url: ORIGIN + '/es/despachos/' + sl })) } }],
+    };
+  }
   if ((mm = path.match(/^\/firms\/in(?:\/([a-z0-9-]+)(?:\/(\d+))?)?$/))) {
     const rows = await allPublicFirms(ctx);
     if (!rows.length) return null; // database unreachable: serve the page unchanged
@@ -331,6 +380,7 @@ async function dynamicPage(path, m, ctx) {
         links: list.map(([k, v]) => ({ href: '/firms/in/' + k, text: v.name + ' (' + v.firms.length + ')' })),
         crumbs,
         dir: { path, h1: 'Law firms by country', links: list.map(([k, v]) => ({ href: '/firms/in/' + k, text: v.name + ' (' + v.firms.length + ')' })) },
+        alt: [{ hreflang: 'en', href: ORIGIN + path }, { hreflang: 'es', href: ORIGIN + '/es/despachos-por-pais' }, { hreflang: 'x-default', href: ORIGIN + path }],
       };
     }
     const grp = groups.get(mm[1]);
@@ -352,6 +402,7 @@ async function dynamicPage(path, m, ctx) {
       links: [...firmLinksHere, ...pager, { href: '/firms/in', text: 'All countries' }],
       crumbs: [...crumbs, [grp.name + (pg > 1 ? ' (page ' + pg + ')' : ''), path]],
       dir: { path, h1, links: firmLinksHere, pager, back: { href: '/firms/in', text: 'All countries' } },
+      alt: (() => { const esP = '/es/despachos-por-pais/' + slugify(esCountry(grp.name) || grp.name) + (pg > 1 ? '/' + pg : ''); return [{ hreflang: 'en', href: ORIGIN + path }, { hreflang: 'es', href: ORIGIN + esP }, { hreflang: 'x-default', href: ORIGIN + path }]; })(),
       // Mejora 022: the page's list as schema.org ItemList (position, name, URL of each firm page).
       extraLd: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: h1, url: ORIGIN + path, mainEntity: { '@type': 'ItemList', numberOfItems: grp.firms.length, itemListElement: slice.map(([f, sl], i) => ({ '@type': 'ListItem', position: (pg - 1) * DIR_PER + i + 1, name: String(f.firm_name).trim(), url: ORIGIN + '/firms/' + sl })) } }],
     };
@@ -460,7 +511,7 @@ async function dynamicPage(path, m, ctx) {
           { q: '¿' + name + ' trabaja a éxito (sin cobrar si no gana)?', a: quote ? 'En su propia web ' + name + ' dice: «' + quote + '» Pida las condiciones por escrito antes de firmar.' : 'JuriMatch no ha confirmado las condiciones de honorarios de ' + name + '. Pregunte al despacho por escrito si acepta su caso a éxito.' },
           ...(hostOf(f.website) ? [{ q: '¿Cómo contacto con ' + name + '?', a: 'A través de su web, ' + hostOf(f.website) + ', o describa su caso en JuriMatch y lo enviamos a despachos que llevan ese tipo de caso.' }] : []),
         ],
-        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...twins, ...(firstCountry && esCountry(firstCountry) ? [{ href: '/firms/in/' + slugify(firstCountry), text: 'Despachos en ' + esCountry(firstCountry) + ' (listado en inglés)' }] : [])],
+        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...twins, ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
         crumbs: [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], [name, path]],
         boot: { slug, firm: f },
         extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
@@ -542,6 +593,9 @@ export async function route(req, u, env, ctx) {
   if (listed.length) {
     pages.push([ORIGIN + '/firms/in', day]);
     for (const [k, v] of countryGroups(listed)) for (let p = 1; p <= Math.ceil(v.firms.length / DIR_PER); p++) pages.push([ORIGIN + '/firms/in/' + k + (p > 1 ? '/' + p : ''), day]);
+    // Mejora 047: and its Spanish version.
+    pages.push([ORIGIN + '/es/despachos-por-pais', day]);
+    for (const [, v] of countryGroups(listed)) { const k = slugify(esCountry(v.name) || v.name); for (let p = 1; p <= Math.ceil(v.firms.length / DIR_PER); p++) pages.push([ORIGIN + '/es/despachos-por-pais/' + k + (p > 1 ? '/' + p : ''), day]); }
   }
   const blogUrls = [];
   const dupes = m.blogRedirects || {}; const offTopic = new Set(m.blogNoindex || []);
@@ -709,7 +763,7 @@ export async function render(req, res, u, env, ctx) {
   const headExtra = lds.map(ld).join('')
     + (page.alt || []).map((a) => '<link rel="alternate" hreflang="' + esc(a.hreflang) + '" href="' + esc(a.href) + '" />').join('')
     + (page.article && page.published ? '<meta property="article:published_time" content="' + esc(page.published) + '" />' : '')
-    + (page.dir ? '<script>window.__JM_DIR=' + JSON.stringify({ ...page.dir, t: page.t, d: page.d, crumbs: page.crumbs }).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + '</script>' : '')
+    + (page.dir ? '<script>window.__JM_DIR=' + JSON.stringify({ ...page.dir, t: page.t, d: page.d, crumbs: page.crumbs, alt: page.alt }).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + '</script>' : '')
     + (page.boot ? '<script>window.__JM_FIRM=' + JSON.stringify(page.boot).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + '</script>' : '');
 
   const html = await res.text();
@@ -726,7 +780,7 @@ export async function render(req, res, u, env, ctx) {
   // has loaded (below) and is not preloaded here.
   // F4 (2-dic): firm profiles too: the edge summary already shows the firm (name, status, reviews, countries,
   // case types), so the app starts on the first interaction or 6 s after load, as on prerendered pages.
-  const deferApp = !!preHtml || /^\/(?:firms\/(?:[a-z0-9-]+|in(?:\/[a-z0-9-]+(?:\/\d+)?)?)|es\/despachos\/[a-z0-9-]+)$/.test(path);
+  const deferApp = !!preHtml || /^\/(?:firms\/(?:[a-z0-9-]+|in(?:\/[a-z0-9-]+(?:\/\d+)?)?)|es\/despachos\/[a-z0-9-]+|es\/despachos-por-pais(?:\/[a-z0-9-]+(?:\/\d+)?)?)$/.test(path);
   if (pre.length && !h.has('link') && !deferApp) h.set('link', pre.join(', '));
   if (page.noindex) h.set('x-robots-tag', 'noindex'); else h.delete('x-robots-tag');
   h.set('content-language', lang);

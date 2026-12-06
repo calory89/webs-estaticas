@@ -1,8 +1,8 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-12-06T19:22:55.477Z",
- "listingCountsAt": "2026-12-06T19:22:48.019Z",
+ "firmIndexAt": "2026-12-06T19:45:35.104Z",
+ "listingCountsAt": "2026-12-06T19:45:27.096Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {
@@ -132,7 +132,7 @@
    "name": "Spain",
    "region": "Europe",
    "handVerifiedFirms": 422,
-   "handVerifiedOnNoWinNoFeeListings": 72,
+   "handVerifiedOnNoWinNoFeeListings": 71,
    "citiesWithPages": [
     "Madrid",
     "Barcelona",
@@ -141,7 +141,7 @@
    "feeModels": {
     "contingency-fee": 52,
     "no-win-no-fee": 18,
-    "litigation-funding": 8
+    "litigation-funding": 7
    },
    "listedFirms": {
     "contract-dispute": 24,
@@ -431,7 +431,7 @@
    "slug": "austria",
    "name": "Austria",
    "region": "Europe",
-   "handVerifiedFirms": 161,
+   "handVerifiedFirms": 160,
    "handVerifiedOnNoWinNoFeeListings": 26,
    "citiesWithPages": [
     "Vienna"
@@ -802,13 +802,13 @@
    "slug": "mexico",
    "name": "Mexico",
    "region": "Latin America",
-   "handVerifiedFirms": 259,
-   "handVerifiedOnNoWinNoFeeListings": 26,
+   "handVerifiedFirms": 260,
+   "handVerifiedOnNoWinNoFeeListings": 27,
    "citiesWithPages": [
     "Mexico City"
    ],
    "feeModels": {
-    "contingency-fee": 20,
+    "contingency-fee": 21,
     "no-win-no-fee": 7,
     "litigation-funding": 1
    },
@@ -867,10 +867,11 @@
    "slug": "argentina",
    "name": "Argentina",
    "region": "Latin America",
-   "handVerifiedFirms": 226,
+   "handVerifiedFirms": 227,
    "handVerifiedOnNoWinNoFeeListings": 28,
    "citiesWithPages": [
-    "Buenos Aires"
+    "Buenos Aires",
+    "Córdoba"
    ],
    "feeModels": {
     "contingency-fee": 19,
@@ -900,15 +901,15 @@
    "slug": "colombia",
    "name": "Colombia",
    "region": "Latin America",
-   "handVerifiedFirms": 130,
-   "handVerifiedOnNoWinNoFeeListings": 24,
+   "handVerifiedFirms": 129,
+   "handVerifiedOnNoWinNoFeeListings": 23,
    "citiesWithPages": [
     "Bogotá",
     "Medellín"
    ],
    "feeModels": {
-    "contingency-fee": 22,
-    "no-win-no-fee": 3,
+    "contingency-fee": 21,
+    "no-win-no-fee": 2,
     "litigation-funding": 1
    },
    "listedFirms": {
@@ -934,13 +935,13 @@
    "slug": "chile",
    "name": "Chile",
    "region": "Latin America",
-   "handVerifiedFirms": 165,
-   "handVerifiedOnNoWinNoFeeListings": 26,
+   "handVerifiedFirms": 164,
+   "handVerifiedOnNoWinNoFeeListings": 25,
    "citiesWithPages": [
     "Santiago"
    ],
    "feeModels": {
-    "contingency-fee": 21,
+    "contingency-fee": 20,
     "no-win-no-fee": 4,
     "litigation-funding": 2
    },
@@ -967,7 +968,7 @@
    "slug": "panama",
    "name": "Panama",
    "region": "Latin America",
-   "handVerifiedFirms": 69,
+   "handVerifiedFirms": 70,
    "handVerifiedOnNoWinNoFeeListings": 12,
    "citiesWithPages": [
     "Ciudad de Panamá",
@@ -1226,15 +1227,15 @@
    "slug": "india",
    "name": "India",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 325,
-   "handVerifiedOnNoWinNoFeeListings": 58,
+   "handVerifiedFirms": 326,
+   "handVerifiedOnNoWinNoFeeListings": 59,
    "citiesWithPages": [
     "New Delhi",
     "Mumbai"
    ],
    "feeModels": {
-    "contingency-fee": 43,
-    "no-win-no-fee": 14,
+    "contingency-fee": 44,
+    "no-win-no-fee": 15,
     "litigation-funding": 18
    },
    "listedFirms": {
