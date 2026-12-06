@@ -53,6 +53,7 @@ const FEE_RULES = [
   [/commission/i, 'Commission on recovery'],
 ];
 const feeLabel = (raw) => { const s = titleCaseLabel(raw); if (!s) return ''; for (const [re, l] of FEE_RULES) if (re.test(s)) return l; return s.length <= 40 ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : ''; };
+const INDEXED_SHORT = 'Fee terms not confirmed by JuriMatch; reviews come only from verified clients.';
 const INDEXED_NOTE = "Indexed from public research. Our team has not confirmed this firm's fee terms; check them with the firm.";
 
 export function normPath(p) {
@@ -186,7 +187,8 @@ function firmBio(f, researched, feesChecked) {
   const name = String(f.firm_name).trim();
   const kind = f.category === 'funder' ? 'a litigation funder' : f.category === 'asset_tracer' ? 'an asset tracing firm' : 'a law firm';
   const countries = (f.countries_served || []).filter(Boolean).slice(0, 4);
-  const place = (String(f.description || '').match(/^Law (?:firm|office) (?:based )?in ([^.]{2,80})\./) || [])[1];
+  // Mejora 044: the place also from hand-checked descriptions ("Murcia · ...").
+  const place = (String(f.description || '').match(/^Law (?:firm|office) (?:based )?in ([^.]{2,80})\./) || String(f.description || '').match(/^([^·.]{2,60}) · /) || [])[1];
   const p = [name + ' is ' + kind + (place ? ' in ' + place : countries.length ? ' working in ' + bioList(countries.map(bioCountry)) : '') + '.'];
   const types = [...new Set([...(f.specialties || []), ...(f.case_types || [])].map(bioLabel))].filter(Boolean).slice(0, 6);
   if (types.length) p.push('The cases it lists include ' + bioList(types) + '.');
@@ -209,7 +211,7 @@ function firmBioEs(f, researched, feesChecked) {
   const name = String(f.firm_name).trim();
   const kind = f.category === 'funder' ? 'una financiadora de litigios' : f.category === 'asset_tracer' ? 'una empresa de localización de bienes' : 'un despacho de abogados';
   const countries = [...new Set((f.countries_served || []).map(esCountry).filter(Boolean))].slice(0, 4);
-  const place = (String(f.description || '').match(/^Law (?:firm|office) (?:based )?in ([^.]{2,80})\./) || [])[1];
+  const place = (String(f.description || '').match(/^Law (?:firm|office) (?:based )?in ([^.]{2,80})\./) || String(f.description || '').match(/^([^·.]{2,60}) · /) || [])[1];
   const art = (c) => ({ 'Reino Unido': 'el Reino Unido', 'Países Bajos': 'los Países Bajos', 'Emiratos Árabes Unidos': 'los Emiratos Árabes Unidos' }[c] || c);
   const p = [name + ' es ' + kind + (place ? ' con sede en ' + place : countries.length ? ' que trabaja en ' + esList(countries.map(art)) : '') + '.'];
   const types = [...new Set([...(f.specialties || []), ...(f.case_types || [])].map(esType).filter(Boolean))].slice(0, 6);
@@ -382,9 +384,9 @@ async function dynamicPage(path, m, ctx) {
     // Only descriptions our team checked are shown; indexed firms get a factual note.
     const d = hand ? (clean(f.description) || (f.firm_name + (where ? ', ' + where : '') + '.'))
       : researched && clean(f.description) ? clean(f.description).replace(/^Based in [^.]+\.\s*/, '') + (quote ? ' Its website says: "' + quote + '"' : '')
-      : wiki && clean(f.description) ? clean(f.description).replace(/^Law firm/, f.firm_name + ' is a law firm') + ' ' + INDEXED_NOTE
-      : osm && clean(f.description) ? clean(f.description).replace(/^Law office/, f.firm_name + ' is a law office') + ' ' + INDEXED_NOTE
-      : (f.firm_name + (where ? ' (' + where + ')' : '') + '. ' + INDEXED_NOTE);
+      // Mejora 043 (7-dic): indexed firms get a description from their own record (what it is, where, which
+      // cases) instead of the same note on 18,000 pages; the note on unconfirmed fees stays, shorter.
+      : (() => { const b = firmBio(f, false, false); return b[0] + (b[1] && /^The cases/.test(b[1]) ? ' ' + b[1] : '') + ' ' + INDEXED_SHORT; })();
     // F2: "No-Win-No-Fee" only where the fee terms were checked; "Reviews" only where there are reviews.
     const kind = f.category === 'funder' ? 'Litigation Funder Profile' : f.category === 'asset_tracer' ? 'Asset Tracing Firm Profile' : 'Law Firm Profile';
     const nonFirm = !hand && !researched && isNonFirm(f.firm_name);
@@ -398,7 +400,9 @@ async function dynamicPage(path, m, ctx) {
         : osm ? 'Incluido a partir de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL: openstreetmap.org/copyright); web comprobada por JuriMatch en diciembre de 2026; honorarios sin confirmar'
         : 'Indexado a partir de investigación pública, sin verificar por nuestro equipo';
       const revEs = nRev ? (avg != null ? avg + ' sobre 5 de ' : '') + nRev + ' cliente' + (nRev === 1 ? ' verificado' : 's verificados') : 'Todavía no hay opiniones de clientes verificados';
-      const dEs = name + (whereEs ? ' (' + whereEs + ')' : '') + '. ' + statusEs + '. ' + (nRev ? 'Opiniones de ' + nRev + ' cliente' + (nRev === 1 ? '' : 's') + ' que le enviaron un caso por JuriMatch.' : 'Opiniones solo de clientes que le enviaron un caso por JuriMatch.');
+      const bEs = firmBioEs(f, false, false);
+      // Mejora 043: the Spanish summary from the record too (what it is, where, which cases), then its status.
+      const dEs = bEs[0] + (bEs[1] && /^Entre/.test(bEs[1]) ? ' ' + bEs[1] : '') + (hand ? ' Verificado a mano por JuriMatch.' : researched ? ' Condiciones de honorarios leídas en su propia web, sin confirmar con el despacho.' : ' Honorarios sin confirmar por JuriMatch.') + (nRev ? ' Opiniones de ' + nRev + ' cliente' + (nRev === 1 ? ' verificado.' : 's verificados.') : ' Las opiniones solo vienen de clientes verificados.');
       const labelEs = nRev ? 'opiniones y ficha' : (hand || (researched && quote)) ? 'ficha del despacho a éxito' : 'ficha del despacho';
       const typesEs = [...new Set((f.case_types || []).map(esType).filter(Boolean))].slice(0, 6).join(', ');
       const firstCountry = (f.countries_norm || [])[0];
