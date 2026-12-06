@@ -1,24 +1,24 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 5 de diciembre de 2026, RealHunt publica 4 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 4 casas es de 100.733 € (392 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 27.628 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 4 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 5 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 5 casas es de 62.683 € (347 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 4 (muestra pequeña) |
-| Precio de salida mediano | 100.733 € |
-| Precio mediano por m² | 392 € (4 casas de superficie conocida) |
+| Casas en RealHunt | 5 (muestra pequeña) |
+| Precio de salida mediano | 62.683 € |
+| Precio mediano por m² | 347 € (5 casas de superficie conocida) |
 | Superficie mediana | 280 m² |
-| La más barata y la más cara | 27.628 € · 120.858 € |
+| La más barata y la más cara | 15.322 € · 120.858 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
-| Fecha de estas cifras | 5 de diciembre de 2026 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 4 casas, de mejor a peor nota
+## Las 5 casas, de mejor a peor nota
 
 ### Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo
 
@@ -42,6 +42,14 @@ Fuentes:
 Casa de campo de una sola planta en Itatiba, estado de São Paulo. Tiene 2 dormitorios, un salón con entreplanta, una cocina, 2 baños, una lavandería, una zona gourmet con barbacoa y estufa de leña, y un trastero. En el exterior hay piscina con terraza de madera, veranda, huerto, huerto de frutales, garaje para 6 coches con 1 cubierto, puerta automática, anexo y 12.917 pies cuadrados de terreno con vistas panorámicas. El vecindario tiene calles asfaltadas, variedad de comercios y un centro de salud. Precio 100.733 €, unos 347 €/m².
 
 https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k
+
+### Casa de 3 dormitorios con veranda larga cerca de Pipa Beach
+
+15.322 € · Pipa, Tibau do Sul · 324 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
+
+Una casa de 3 dormitorios (dos en suite) con sala y comedor, cocina y una veranda azulejos larga, en una parcela de 18 × 30 m (540 m²) en Tibau do Sul, la ciudad de Pipa Beach. Las fotos muestran una casa pintada de verde entre palmeras. Se pide €15.322, aproximadamente €47/m².
+
+https://realhunt.co/es/deal/br-pipa-house-15k-wtbw
 
 ### Casa rural de 2 dormitorios con piscina y jardín en Atibaia, São Paulo
 

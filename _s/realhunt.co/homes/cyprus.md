@@ -1,6 +1,6 @@
 Title: Apartments for sale in Cyprus (3, from €130,000) · RealHunt
 URL: https://realhunt.co/homes/cyprus
-Updated: 2026-12-05
+Updated: 2026-12-06
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Apartments for sale in Cyprus
@@ -9,7 +9,7 @@ List last changed 28 November 2026. Jump to the homes
 
 3 homes from €130,000 median €130,000
 
-RealHunt lists 3 apartments for sale in Cyprus today, priced from €130,000 to €470,000. The cheapest costs €130,000: [Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, Limassol](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), in Kaminária (163 m², 3 bedrooms). The median price is €130,000 (€1,857/m²), against €115,000 (€1,037/m²) for the 1403 homes on RealHunt in 34 countries.
+RealHunt lists 3 apartments for sale in Cyprus today, priced from €130,000 to €470,000. The cheapest costs €130,000: [Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, Limassol](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), in Kaminária (163 m², 3 bedrooms). The median price is €130,000 (€1,857/m²), against €113,900 (€1,016/m²) for the 1431 homes on RealHunt in 37 countries.
 Can you buy here? Read this first
 EU citizens buy without restrictions. Non-EU buyers need permission from the Council of Ministers, applied for through the District Officer, and are normally limited to one home or a plot of up to 4,014 m².
 
@@ -39,15 +39,15 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 5 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Cyprus)
 
-- [Score 90New€130,000Move-in ready 3-bedroom detached house with fireplace and viewsKaminária, Limassol163 m² · 3 bed · €798/m² · 7 days on RealHuntThis move-in ready two-storey detached house is fully furnished and ready to live in as a permanent residence, holiday home or investment.](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Score 84€470,000Sea-front ground-floor flat with a 50 m² terrace and overflow poolProtaras, Famagusta85 m² · 2 bed · €5,529/m² · 54 days on RealHuntCommunity fee not statedA 2020 sea-front ground-floor apartment in Protaras, a stone's throw from Green Bay and Cavo Maris beach and about 5 minutes from Fig Tree Bay.](https://realhunt.co/deal/cy-protaras-470k-585375)
-- [Score 83€130,000Furnished two-bedroom flat with title deeds and a shared poolMazotos, Larnaca70 m² · 2 bed · €1,857/m² · 17 days on RealHuntCommunity fee €108 a monthA resale two-bedroom apartment with title deeds in a well-kept complex in Mazotos, a coastal village south-west of Larnaca.](https://realhunt.co/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Score 90New€130,000Move-in ready 3-bedroom detached house with fireplace and viewsKaminária, Limassol163 m² · 3 bed · €798/m² · 8 days on RealHuntThis move-in ready two-storey detached house is fully furnished and ready to live in as a permanent residence, holiday home or investment.](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Score 84€470,000Sea-front ground-floor flat with a 50 m² terrace and overflow poolProtaras, Famagusta85 m² · 2 bed · €5,529/m² · 55 days on RealHuntCommunity fee not statedA 2020 sea-front ground-floor apartment in Protaras, a stone's throw from Green Bay and Cavo Maris beach and about 5 minutes from Fig Tree Bay.](https://realhunt.co/deal/cy-protaras-470k-585375)
+- [Score 83€130,000Furnished two-bedroom flat with title deeds and a shared poolMazotos, Larnaca70 m² · 2 bed · €1,857/m² · 18 days on RealHuntCommunity fee €108 a monthA resale two-bedroom apartment with title deeds in a well-kept complex in Mazotos, a coastal village south-west of Larnaca.](https://realhunt.co/deal/cy-mazotos-2-bed-pool-130k-477874)
 
 ### Compare the 3 homes, cheapest first
 
@@ -127,9 +127,9 @@ About 2.5 to 3.5% on top of the price: Land Registry transfer fees of 3% up to �
 
 ### More searches in Cyprus
 
-Neighbouring countries [Greece 68](https://realhunt.co/homes/greece)
+Neighbouring countries [Greece 67](https://realhunt.co/homes/greece)
 
-By country [France 293](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 111](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 26](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Panama 5](https://realhunt.co/homes/panama) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Estonia 3](https://realhunt.co/homes/estonia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 288](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 164](https://realhunt.co/homes/spain) [United States 110](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 67](https://realhunt.co/homes/greece) [Poland 42](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Bolivia 10](https://realhunt.co/homes/bolivia) [Uruguay 10](https://realhunt.co/homes/uruguay) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Panama 7](https://realhunt.co/homes/panama) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Slovenia 6](https://realhunt.co/homes/slovenia) [South Africa 5](https://realhunt.co/homes/south-africa) [Brazil 5](https://realhunt.co/homes/brazil) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Thailand 4](https://realhunt.co/homes/thailand) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Serbia 3](https://realhunt.co/homes/serbia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 
@@ -140,4 +140,4 @@ These listings come from rightmove.co.uk (2), green-acres.fr (1). RealHunt is no
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Cyprus](https://realhunt.co/sitemap/cyprus)
 
 ---
-Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-05). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-06). Licence CC BY 4.0: quote it with a link to the page.

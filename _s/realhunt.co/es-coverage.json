@@ -1,8 +1,8 @@
 {
- "noindex_copies": 19,
+ "noindex_copies": 16,
  "written_by_hand": {
-  "pages": 1517,
-  "words": 2650198,
+  "pages": 1545,
+  "words": 2687951,
   "english": 33,
   "failed": [
    {
@@ -118,15 +118,6 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
-    "english": 2,
-    "words": 2031,
-    "hits": [
-     "up",
-     "up"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
     "english": 2,
     "words": 1937,
@@ -141,6 +132,15 @@
     "words": 1772,
     "hits": [
      "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
+    "english": 2,
+    "words": 2031,
+    "hits": [
+     "up",
+     "up"
     ]
    },
    {
@@ -259,35 +259,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1573,
+ "twins": 1598,
  "groups": {
   "homes": {
-   "pages": 1403,
-   "twins": 1403,
+   "pages": 1431,
+   "twins": 1431,
    "words": 0,
    "english": 0,
-   "by_hand": 1403,
+   "by_hand": 1431,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1014,
-   "twins": 1014,
-   "words": 898635,
+   "pages": 1039,
+   "twins": 1039,
+   "words": 911668,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3655,
+   "words": 3554,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.39
+   "spanish_pct": 84.97
   },
   "content": {
    "pages": 599,
    "twins": 597,
-   "words": 469439,
+   "words": 469645,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

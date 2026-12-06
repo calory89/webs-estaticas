@@ -1,6 +1,6 @@
 Título: Pisos en venta en Chipre (3, desde 130.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/cyprus
-Actualizado: 2026-12-05
+Actualizado: 2026-12-06
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en Chipre
@@ -9,7 +9,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 130.000 € mediana 130.000 €
 
-RealHunt tiene hoy 3 pisos en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 130.000 € (1.857 €/m²), frente a 115.000 € (1.037 €/m²) de las 1403 viviendas de RealHunt en 34 países.
+RealHunt tiene hoy 3 pisos en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 130.000 € (1.857 €/m²), frente a 113.900 € (1.016 €/m²) de las 1431 viviendas de RealHunt en 37 países.
 ¿Puedes comprar aquí? Lee esto primero
 Los ciudadanos de la UE compran sin restricciones. Los compradores no ciudadanos de la UE necesitan permiso del Consejo de Ministros, solicitado a través del Oficial de Distrito, y normalmente están limitados a una vivienda o una parcela de hasta 4.014 m².
 
@@ -39,15 +39,15 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 5 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Cyprus)
 
-- [Nota 90Nueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 7 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 54 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
-- [Nota 83130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 17 días en RealHuntComunidad 108 euros al mesUn apartamento de dos dormitorios de reventa con escritura de propiedad en un complejo bien mantenido en Mazotos, un pueblo costero al sudoeste de…](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Nota 90Nueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 8 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 55 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
+- [Nota 83130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 18 días en RealHuntComunidad 108 euros al mesUn apartamento de dos dormitorios de reventa con escritura de propiedad en un complejo bien mantenido en Mazotos, un pueblo costero al sudoeste de…](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -127,9 +127,9 @@ Alrededor de un 2,5 a 3,5 % además del precio: Tasas de transmisión del Regis
 
 ### Más búsquedas en Chipre
 
-Países vecinos [Grecia 68](https://realhunt.co/es/homes/greece)
+Países vecinos [Grecia 67](https://realhunt.co/es/homes/greece)
 
-Por país [Francia 293](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 111](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 68](https://realhunt.co/es/homes/greece) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 35](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 26](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Bolivia 7](https://realhunt.co/es/homes/bolivia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Túnez 7](https://realhunt.co/es/homes/tunisia) [Uruguay 7](https://realhunt.co/es/homes/uruguay) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Panamá 5](https://realhunt.co/es/homes/panama) [Eslovenia 5](https://realhunt.co/es/homes/slovenia) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Brasil 4](https://realhunt.co/es/homes/brazil) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Estonia 3](https://realhunt.co/es/homes/estonia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Francia 288](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 164](https://realhunt.co/es/homes/spain) [Estados Unidos 110](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 67](https://realhunt.co/es/homes/greece) [Polonia 42](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 27](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Uruguay 10](https://realhunt.co/es/homes/uruguay) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Panamá 7](https://realhunt.co/es/homes/panama) [Rumanía 7](https://realhunt.co/es/homes/romania) [Túnez 7](https://realhunt.co/es/homes/tunisia) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Estonia 6](https://realhunt.co/es/homes/estonia) [Eslovenia 6](https://realhunt.co/es/homes/slovenia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Brasil 5](https://realhunt.co/es/homes/brazil) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Tailandia 4](https://realhunt.co/es/homes/thailand) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Serbia 3](https://realhunt.co/es/homes/serbia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 3 de estas 3 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -140,4 +140,4 @@ Estos anuncios proceden de rightmove.co.uk (2), green-acres.fr (1). RealHunt no 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chipre](https://realhunt.co/es/sitemap/cyprus)
 
 ---
-Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-05). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.

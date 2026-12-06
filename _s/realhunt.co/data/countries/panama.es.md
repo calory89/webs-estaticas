@@ -1,24 +1,24 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 5 de diciembre de 2026, RealHunt publica 5 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 5 casas es de 90.139 € (500 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 64.968 € y la más cara, 145.680 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 7 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 7 casas es de 75.648 € (469 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 64.968 € y la más cara, 145.680 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
-| Precio de salida mediano | 90.139 € |
-| Precio mediano por m² | 500 € (5 casas de superficie conocida) |
+| Casas en RealHunt | 7 (muestra pequeña) |
+| Precio de salida mediano | 75.648 € |
+| Precio mediano por m² | 469 € (7 casas de superficie conocida) |
 | Superficie mediana | 210 m² |
 | La más barata y la más cara | 64.968 € · 145.680 € |
-| Nota RealHunt mediana (de 70 a 98) | 91 |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
 | Impuesto anual sobre la vivienda | Impuesto progresivo sobre el valor registrado. Una vivienda principal registrada no paga nada por los primeros 120.000 US$, un 0,5% desde ahí hasta 700.000 US$ y un 0,7% por encima; los demás inmuebles pagan tipos más altos, hasta un 1% aproximadamente. |
-| Fecha de estas cifras | 5 de diciembre de 2026 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -33,7 +33,7 @@ Fuentes:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## Las 5 casas, de mejor a peor nota
+## Las 7 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí
 
@@ -66,6 +66,22 @@ https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k
 Una casa de una planta en un lote de 454 m² en la tranquila aldea de El Carate, a minutos del centro de Las Tablas. 130 m² de construcción con 2 dormitorios, un cuarto de baño, sala y comedor y lavandería, además una terraza delantera, un refugio bohío tradicional para el café matutino, un gran patio con frutales y aparcamiento para 2 coches. Tasada en mayo de 2025. Pidiendo €64.968, aproximadamente €500/m².
 
 https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8
+
+### Casa de 2 dormitorios en Quintas del Pacífico con piscina comunitaria
+
+68.528 € · Puerto Caimito, La Chorrera · 194 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa con 2 dormitorios, un baño, sala y comedor, cocina, lavandería cubierta, terraza y aparcamiento en Quintas del Pacífico, una comunidad cerrada con seguridad, piscina, senderos y zona de juegos, en Puerto Caimito, La Chorrera. Se pide €68.528, aproximadamente €353/m².
+
+https://realhunt.co/es/deal/pa-puerto-caimito-house-69k-sxh3
+
+### Casa de 2 dormitorios con piscina y jardín trasero en La Chorrera
+
+75.648 € · Fuentes del Chase, La Chorrera · 226 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa de dos dormitorios con dos baños, sala y comedor, cocina, lavandería, terraza, jardín trasero y piscina cerca de Anclas Mall, Plaza Italia y el centro de La Chorrera. Las fotos muestran un garaje cubierto grande y un interior amueblado y ordenado. Se pide €75.648, aproximadamente €335/m².
+
+https://realhunt.co/es/deal/pa-fuentes-del-chase-house-76k-bbsd
 
 ### Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, Panamá
 

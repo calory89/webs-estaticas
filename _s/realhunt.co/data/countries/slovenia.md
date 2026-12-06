@@ -1,23 +1,23 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 5 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 5 homes is €140,000 (€1,048 per m², from the 5 homes with a known size); the cheapest costs €105,000 and the most expensive €229,000. With 5 homes this is a small sample, so the median for Slovenia is a rough guide.
+On 6 December 2026, RealHunt lists 6 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 6 homes is €140,000 (€1,048 per m², from the 6 homes with a known size); the cheapest costs €55,000 and the most expensive €229,000. With 6 homes this is a small sample, so the median for Slovenia is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
+| Homes on RealHunt | 6 (small sample) |
 | Median asking price | €140,000 |
-| Median price per m² | €1,048 (5 homes with a known size) |
+| Median price per m² | €1,048 (6 homes with a known size) |
 | Median size | 143 m² |
-| Cheapest and most expensive | €105,000 · €229,000 |
-| Median RealHunt score (70 to 98) | 89 |
+| Cheapest and most expensive | €55,000 · €229,000 |
+| Median RealHunt score (70 to 98) | 90 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
-| Date of these figures | 5 December 2026 |
+| Date of these figures | 6 December 2026 |
 
 ## Costs and taxes
 
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 5 homes, best score first
+## The 6 homes, best score first
 
 ### Well maintained detached house with garden and fireplace in Spodnji Ivanjci, Pomurje
 
@@ -41,6 +41,14 @@ Sources:
 This well maintained detached house, built in 1989, stands on a 1,015 m² plot in a quiet hilly setting. It offers 2 bedrooms, 2 bathrooms, a living room opening onto a glazed winter garden, and a basement cellar. Extras include a garden, a balcony, a wood-burning fireplace, a garage with carport and a cellar. It is heated by central radiators with a pellet boiler and lies about 12 km from Gornja Radgona and 8 km from the Pomurje motorway. Asking €140,000, about €787/m².
 
 https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k
+
+### Stone house with an outbuilding and yard in the hill village of Lig
+
+€55,000 · Lig, Kanal ob Soči · 139 m² · RealHunt score 90 · added 2026-12-06
+
+A detached stone house of 139 m² net floor area with its own farm building and yard in Lig, in the hills above the Soča valley near Kanal. It needs complete renovation. Photos show handsome old stone walls in a green village. Asking €55,000, about €396/m².
+
+https://realhunt.co/deal/si-lig-house-55k-wbv2
 
 ### Well maintained 1-bedroom house with garage and views in Podturn, Slovenia
 

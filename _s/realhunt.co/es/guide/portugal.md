@@ -31,11 +31,11 @@ Impuesto sobre los ingresos por alquiler: Larga estancia: 25% fijo para no resid
 - [112.500 € · Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k) · Freineda, Guarda · nota 93 · 418 m² · 4 dorm.
 - [140.000 € · Casa de piedra totalmente reformada con terraza y anexo en Tabuaço, Douro](https://realhunt.co/es/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k) · Tabuaço, Douro, Viseu · nota 92 · 173 m² · 3 dorm.
 - [117.500 € · Casa de tres dormitorios amueblada y lista para entrar, a 5 km de Vila Nova de Paiva](https://realhunt.co/es/deal/pt-vila-nova-de-paiva-117k-355340) · Touro, Vila Nova de Paiva, Viseu · nota 91 · 144 m² · 3 dorm.
+- [70.000 € · Casa de pueblo con vistas a viñedos del Douro cerca de Peso da Régua](https://realhunt.co/es/deal/pt-sanhoane-house-70k-0c6g) · Sanhoane, Santa Marta de Penaguião · nota 91 · 280 m² · 2 dorm.
 - [125.000 € · Casa independiente de cinco dormitorios con jardín, garaje y calefacción central en Brunhoso, Mogadouro](https://realhunt.co/es/deal/pt-brunhoso-125k-258088) · Brunhoso, Mogadouro, Bragança · nota 90 · 170 m² · 5 dorm.
 - [92.500 € · Casa de 2 dormitorios lista para entrar a vivir con chimenea y terreno en Aldeias, Guarda](https://realhunt.co/es/deal/pt-aldeias-move-in-ready-house-fireplace-92k) · Aldeias, Guarda · nota 88 · 110 m² · 2 dorm.
-- [68.500 € · Casa alentejana de una planta rehabilitada con techos de caña cerca de Mértola](https://realhunt.co/es/deal/pt-mertola-68k-313027) · Penilhos, Mértola, Beja · nota 87 · 75 m² · 2 dorm.
 
-[Las 37 casas en Portugal](https://realhunt.co/es/homes/portugal)
+[Las 38 casas en Portugal](https://realhunt.co/es/homes/portugal)
 
 [Gastos, impuestos y fuentes de Portugal](https://realhunt.co/es/costs/portugal) · [Calculadora de gastos de compra para Portugal](https://realhunt.co/es/buying-costs/portugal) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -47,8 +47,8 @@ Impuesto sobre los ingresos por alquiler: Larga estancia: 25% fijo para no resid
 - [Portugal vs Estados Unidos](https://realhunt.co/es/countries/portugal-vs-united-states)
 - [Portugal vs Italia](https://realhunt.co/es/countries/italy-vs-portugal)
 - [Portugal vs Grecia](https://realhunt.co/es/countries/greece-vs-portugal)
-- [Portugal vs Suecia](https://realhunt.co/es/countries/portugal-vs-sweden)
 - [Portugal vs Polonia](https://realhunt.co/es/countries/poland-vs-portugal)
+- [Portugal vs Suecia](https://realhunt.co/es/countries/portugal-vs-sweden)
 
 ### Fuentes
 
@@ -60,4 +60,4 @@ Impuesto sobre los ingresos por alquiler: Larga estancia: 25% fijo para no resid
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/portugal (RealHunt, 2026-12-05)
+Fuente: https://realhunt.co/es/guide/portugal (RealHunt, 2026-12-06)

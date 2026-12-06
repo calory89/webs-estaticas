@@ -1,24 +1,24 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 35 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 35 homes is €75,398 (€1,122 per m², from the 35 homes with a known size); the cheapest costs €49,707 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 6 December 2026, RealHunt lists 42 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 42 homes is €72,885 (€1,077 per m², from the 42 homes with a known size); the cheapest costs €31,579 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/poland · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/poland · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 35 |
-| Median asking price | €75,398 |
-| Median price per m² | €1,122 (35 homes with a known size) |
-| Median size | 65 m² |
-| Cheapest and most expensive | €49,707 · €226,337 |
-| Median RealHunt score (70 to 98) | 86 |
+| Homes on RealHunt | 42 |
+| Median asking price | €72,885 |
+| Median price per m² | €1,077 (42 homes with a known size) |
+| Median size | 71 m² |
+| Cheapest and most expensive | €31,579 · €226,337 |
+| Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
 | Yearly property tax | Owners pay a local property tax (podatek od nieruchomości) set by the commune, capped in 2026 at PLN 1.25 per m² of usable floor space for flats and houses. |
-| Date of these figures | 5 December 2026 |
+| Date of these figures | 6 December 2026 |
 
 ## Costs and taxes
 
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 35 homes, best score first
+## The 42 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -87,6 +87,38 @@ https://realhunt.co/deal/pl-jedrzejow-54k-977114
 
 https://realhunt.co/deal/pl-bytom-68k-687710
 
+### Brick country house on 1,900 m² by open fields in Masuria
+
+€31,579 · Kiełkuty, Małdyty · 182 m² · RealHunt score 92 · added 2026-12-06
+
+A 182 m² brick house in Kiełkuty, Małdyty municipality, on a 1,900 m² plot at the edge of the village next to open green space. It needs complete renovation. Photos show the house among lawns and trees, with forest and lakes nearby. Asking €31,579, about €174/m².
+
+https://realhunt.co/deal/pl-kiekuty-house-32k-ox1m
+
+### Detached brick house on a 2,800 m² plot near Leżajsk
+
+€40,894 · Leżajsk, Subcarpathia · 200 m² · RealHunt score 92 · added 2026-12-06
+
+A detached house of about 200 m² on a large plot of around 28 ares near Leżajsk, private and quiet but with convenient access to the town. Photos from the air show a tall brick house with a long green lawn and gardens. Asking €40,894, about €204/m².
+
+https://realhunt.co/deal/pl-lezajsk-house-41k-ej8k
+
+### Detached house on a 3,400 m² plot in Winiary Dolne
+
+€45,211 · Winiary Dolne, Nowy Korczyn · 200 m² · RealHunt score 92 · added 2026-12-06
+
+A 200 m² detached house with 6 rooms in Winiary Dolne, Nowy Korczyn, on a large 3,398 m² plot of about 56 × 58 m, ready for modernisation. Photos show a white two-storey house among old trees and a big garden. Asking €45,211, about €226/m².
+
+https://realhunt.co/deal/pl-winiary-dolne-house-45k-3j0t
+
+### Detached 5-room house from the 1980s in Jastrząb
+
+€51,635 · Jastrząb, Szydłowiec · 163 m² · RealHunt score 92 · added 2026-12-06
+
+A detached single-family house from the 1980s, renovated in 2008 and unused for some years, on a plot with trees and shrubs in Jastrząb. It needs substantial renovation. Photos show a three-storey house with balconies, a fireplace and large rooms. Asking €51,635, about €317/m².
+
+https://realhunt.co/deal/pl-jastrzab-house-52k-wpqr
+
 ### Five-room flat in a 1904 building next to the medical university in Zabrze
 
 €68,316 · Centrum, Zabrze · 77 m² · 4 bedrooms · RealHunt score 92 · added 2026-10-13
@@ -95,6 +127,14 @@ https://realhunt.co/deal/pl-bytom-68k-687710
 
 https://realhunt.co/deal/pl-zabrze-68k-033339
 
+### Pre-war brick house with a 5,800 m² plot in Złotowo
+
+€46,139 · Złotowo, Stare Pole · 200 m² · RealHunt score 91 · added 2026-12-06
+
+A pre-war semi-detached house of 200 m² with 5 rooms and a large plot of 5,807 m² in Złotowo near Malbork, a quiet spot with history and character. Photos show red-brick walls, open fields and an old garden. Asking €46,139, about €231/m².
+
+https://realhunt.co/deal/pl-zotowo-house-46k-1sz6
+
 ### Renovated 5-bedroom house with fireplace and garden views in Radom
 
 €226,337 · Radom · 300 m² · 5 bedrooms · RealHunt score 91 · added 2026-11-29
@@ -102,6 +142,22 @@ https://realhunt.co/deal/pl-zabrze-68k-033339
 The house was built in 1993, covers about 300 m2 and was renovated in 2026. It stands on a 1,600 m2 plot with mature trees and plenty of room to arrange a garden. Wooden beams, high ceilings and large glazed areas bring in plenty of natural light. The spacious living room has a fireplace and views of the garden. It has gas heating, a mains water and sewerage connection, and a garage within the house. It sits in a quiet neighbourhood of detached homes a short distance from the centre of Radom. Asking €226,337, about €754/m².
 
 https://realhunt.co/deal/pl-radom-renovated-house-garden-226k
+
+### Homestead with a 1,669 m² plot near the Repczyce reservoir
+
+€34,293 · Czeremcha, Hajnówka · 137 m² · RealHunt score 90 · added 2026-12-06
+
+A homestead at 1 Maja Street in Czeremcha with a 137 m² house on a 1,669 m² plot in a quiet part of the village, close to the Repczyce reservoir. It can be remodelled. Photos show a two-storey house, a wooden barn and a large yard. Asking €34,293, about €250/m².
+
+https://realhunt.co/deal/pl-czeremcha-house-34k-ogta
+
+### Two-storey house on 1,000 m² among orchards in Winiary, Sandomierz
+
+€59,056 · Winiary, Dwikozy, Sandomierz · 200 m² · RealHunt score 90 · added 2026-12-06
+
+A detached two-storey house built in 1982 from durable materials in Winiary near Sandomierz, with 175 m² of usable floor area (200 m² total) on a 1,012 m² plot. Photos taken from the air show orchards and open countryside. Asking €59,056, about €295/m².
+
+https://realhunt.co/deal/pl-winiary-house-59k-30h8
 
 ### Restored two-level loft with brick walls and beams in Ostróda
 

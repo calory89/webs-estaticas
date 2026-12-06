@@ -1,24 +1,24 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 4 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 4 homes is €100,733 (€392 per m², from the 4 homes with a known size); the cheapest costs €27,628 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 4 homes this is a small sample, so the median for Brazil is a rough guide.
+On 6 December 2026, RealHunt lists 5 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 5 homes is €62,683 (€347 per m², from the 5 homes with a known size); the cheapest costs €15,322 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 5 homes this is a small sample, so the median for Brazil is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/brazil · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/brazil · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 4 (small sample) |
-| Median asking price | €100,733 |
-| Median price per m² | €392 (4 homes with a known size) |
+| Homes on RealHunt | 5 (small sample) |
+| Median asking price | €62,683 |
+| Median price per m² | €347 (5 homes with a known size) |
 | Median size | 280 m² |
-| Cheapest and most expensive | €27,628 · €120,858 |
+| Cheapest and most expensive | €15,322 · €120,858 |
 | Median RealHunt score (70 to 98) | 92 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
-| Date of these figures | 5 December 2026 |
+| Date of these figures | 6 December 2026 |
 
 ## Costs and taxes
 
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 4 homes, best score first
+## The 5 homes, best score first
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
@@ -42,6 +42,14 @@ Sources:
 Single-storey country house in Itatiba, São Paulo State. It has 2 bedrooms, a living room with a mezzanine, a kitchen, 2 bathrooms, a laundry room, a gourmet area with a barbecue and wood-burning stove, and a storage room. Outdoors there is a swimming pool with deck, a veranda, a vegetable garden, an orchard, a garage for 6 cars with 1 covered, an automatic gate, an annex, and 12,917 sq ft of land with panoramic views. The neighbourhood has paved roads, a variety of shops and a health centre. Asking €100,733, about €347/m².
 
 https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k
+
+### 3-bedroom house with a long veranda near Pipa Beach
+
+€15,322 · Pipa, Tibau do Sul · 324 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A 3-bedroom house (two en-suite) with a living and dining room, kitchen and a long tiled veranda, on an 18 × 30 m plot (540 m²) in Tibau do Sul, the town of Pipa Beach. Photos show a green-painted house among palm trees. Asking €15,322, about €47/m².
+
+https://realhunt.co/deal/br-pipa-house-15k-wtbw
 
 ### Rural 2-bedroom house with pool and garden in Atibaia, São Paulo
 

@@ -1,23 +1,23 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 5 de diciembre de 2026, RealHunt publica 5 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 5 casas es de 140.000 € (1.048 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 105.000 € y la más cara, 229.000 €. Con 5 casas la muestra es pequeña, así que la mediana de Eslovenia es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 6 casas es de 140.000 € (1.048 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 55.000 € y la más cara, 229.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Eslovenia es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
+| Casas en RealHunt | 6 (muestra pequeña) |
 | Precio de salida mediano | 140.000 € |
-| Precio mediano por m² | 1.048 € (5 casas de superficie conocida) |
+| Precio mediano por m² | 1.048 € (6 casas de superficie conocida) |
 | Superficie mediana | 143 m² |
-| La más barata y la más cara | 105.000 € · 229.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 89 |
+| La más barata y la más cara | 55.000 € · 229.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
 | ¿Puede comprar un extranjero? | Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados Unidos, el Reino Unido y Canadá), que compran como los eslovenos. Los ciudadanos de los países candidatos a la UE (Macedonia del Norte, Serbia, Montenegro, Albania, Ucrania, Moldavia, Bosnia y Herzegovina y Georgia) necesitan antes una resolución que confirme la reciprocidad, y los de los demás países, como China y Rusia, no pueden comprar, solo heredar cuando hay reciprocidad. |
 | Impuesto anual sobre la vivienda | Quien usa directamente la vivienda, normalmente el propietario, paga una tasa anual por el uso del suelo urbano (nadomestilo za uporabo stavbnega zemljišča, NUSZ), que fija la ordenanza de cada municipio y que la administración tributaria (FURS) liquida una vez al año; los propietarios de casas de vacaciones pagan además el impuesto sobre el patrimonio (davek od premoženja). |
-| Fecha de estas cifras | 5 de diciembre de 2026 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -32,7 +32,7 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, Pomurje
 
@@ -41,6 +41,14 @@ Fuentes:
 Esta casa independiente bien mantenida, construida en 1989, se asienta en una parcela de 1.015 m² en un entorno tranquilo y montañoso. Ofrece 2 dormitorios, 2 baños, un salón que da a un jardín de invierno acristalado y un sótano con bodega. Entre sus extras hay jardín, balcón, chimenea de leña, garaje con cochera y bodega. Se calienta con radiadores centrales y una caldera de pellets, y se encuentra a unos 12 km de Gornja Radgona y a 8 km de la autovía de Pomurje. Precio 140.000 €, unos 787 €/m².
 
 https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k
+
+### Casa de piedra con edificio agrícola y jardín en la aldea de Lig
+
+55.000 € · Lig, Kanal ob Soči · 139 m² · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa de piedra independiente de 139 m² de superficie útil con su propio edificio agrícola y jardín en Lig, en las colinas sobre el valle de Soča cerca de Kanal. Necesita renovación completa. Las fotos muestran hermosas paredes de piedra antigua en un pueblo verde. Se pide €55.000, aproximadamente €396/m².
+
+https://realhunt.co/es/deal/si-lig-house-55k-wbv2
 
 ### Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, Eslovenia
 

@@ -1,23 +1,23 @@
 # Cheap homes in Bolivia: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 7 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 7 homes is €69,086 (€376 per m², from the 7 homes with a known size); the cheapest costs €48,360 and the most expensive €92,115. With 7 homes this is a small sample, so the median for Bolivia is a rough guide.
+On 6 December 2026, RealHunt lists 10 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 10 homes is €69,086 (€345 per m², from the 10 homes with a known size); the cheapest costs €46,181 and the most expensive €92,115.
 
-Source: RealHunt, https://realhunt.co/homes/bolivia · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/bolivia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 7 (small sample) |
+| Homes on RealHunt | 10 |
 | Median asking price | €69,086 |
-| Median price per m² | €376 (7 homes with a known size) |
-| Median size | 200 m² |
-| Cheapest and most expensive | €48,360 · €92,115 |
-| Median RealHunt score (70 to 98) | 93 |
-| Date of these figures | 5 December 2026 |
+| Median price per m² | €345 (10 homes with a known size) |
+| Median size | 205 m² |
+| Cheapest and most expensive | €46,181 · €92,115 |
+| Median RealHunt score (70 to 98) | 92 |
+| Date of these figures | 6 December 2026 |
 
-## The 7 homes, best score first
+## The 10 homes, best score first
 
 ### New 3-bedroom house with suite, walk-in closet and balcony in Urb. Andalucía, east Santa Cruz
 
@@ -66,6 +66,30 @@ https://realhunt.co/deal/bo-urb-juan-pablo-ii-house-69k-1210
 A two-storey house of 200 m² on a 240 m² plot near the Mercado Monumental, with transport one block away. 3 bedrooms (one suite with walk-in closet), a large living-dining room plus a family room, an American kitchen, a garage for 2 cars, a patio and a service room. Asking US$75,000 (about €69,086, €345/m²).
 
 https://realhunt.co/deal/bo-integracion-del-norte-house-69k-8548
+
+### 3-bedroom house with a big garden in Urbanización San Francisco
+
+€46,181 · Valle Sánchez, Santa Cruz · 180 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A cosy 3-bedroom house with 180 m² built on a 450 m² plot in Urbanización San Francisco, Valle Sánchez, north Santa Cruz, close to schools, hospitals and the sports complex, with a kitchen with gas and a large gallery. Photos show a long garden path between green lawns. Asking US$49,880 (about €46,181), about €257/m².
+
+https://realhunt.co/deal/bo-valle-sanchez-house-46k-3669
+
+### Two-storey family house with a rental unit in Luján, Santa Cruz
+
+€59,717 · Luján, Santa Cruz · 292 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A family house on a double road soon to be paved in Luján, east Santa Cruz, with 292 m² built on a 393 m² plot over two floors, plus an extra building at the back with 3 rooms, kitchen and bathroom, and a garage for 2 cars. Photos show a yellow house with balconies. Asking US$64,500 (about €59,717), about €205/m².
+
+https://realhunt.co/deal/bo-lujan-house-60k-0255
+
+### 3-bedroom house on 450 m² in Condominio Akualand
+
+€59,717 · Akualand Guapay, Santa Cruz · 220 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A house with 220 m² built on a 450 m² plot in Condominio Akualand Guapay, north Santa Cruz, with 3 bedrooms (1 en suite), a living-dining room, a large kitchen, a guest bathroom, a wide gallery, a large back patio and parking for 2 cars. Photos show a modern kitchen island. Asking US$64,500 (about €59,717), about €271/m².
+
+https://realhunt.co/deal/bo-akualand-guapay-house-60k-7167
 
 ### New 4-bedroom house with garden and barbecue near the 6th ring, south Santa Cruz
 

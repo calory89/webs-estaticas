@@ -1,0 +1,44 @@
+# Cheap homes in Serbia: key facts and every home on RealHunt
+
+On 6 December 2026, RealHunt lists 3 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 3 homes is €80,000 (€430 per m², from the 3 homes with a known size); the cheapest costs €50,000 and the most expensive €105,000. With 3 homes this is a small sample, so the median for Serbia is a rough guide.
+
+Source: RealHunt, https://realhunt.co/homes/serbia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.pdf
+
+## Key facts
+
+| Fact | Value |
+| --- | --- |
+| Homes on RealHunt | 3 (small sample) |
+| Median asking price | €80,000 |
+| Median price per m² | €430 (3 homes with a known size) |
+| Median size | 186 m² |
+| Cheapest and most expensive | €50,000 · €105,000 |
+| Median RealHunt score (70 to 98) | 90 |
+| Date of these figures | 6 December 2026 |
+
+## The 3 homes, best score first
+
+### Move-in ready 6-bedroom weekend house near the lake and forest in Vlasina
+
+€80,000 · Vlasina Rid, Surdulica · 186 m² · 6 bedrooms · RealHunt score 92 · added 2026-12-03
+
+A furnished, move-in ready weekend house of 186 m² on a 408 m² plot at Vlasina, near the lake and the forest in the mountains of south-east Serbia. Two floors with 7 rooms including 6 bedrooms, 2 bathrooms with bath and shower, a fitted kitchen and dining area, central heating, wooden joinery and laminate floors. The terrace looks over the garden. Registered ownership. Asking €80,000, about €430/m².
+
+https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51
+
+### 5-bedroom house with garden near the Vranjska Banja spa
+
+€105,000 · Kumarevo, Vranje · 302 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A 302 m² house with 7 rooms and 5 bedrooms over two floors on a 682 m² plot in Kumarevo, close to the spa town of Vranjska Banja in southern Serbia. Photos show a vine-covered pergola, a stone garden path and renovated rooms. Asking €105,000, about €348/m².
+
+https://realhunt.co/deal/rs-kumarevo-house-105k-perr
+
+### Move-in ready 2-bedroom house with garden and land in Debeljaca, South Banat
+
+€50,000 · Debeljaca, South Banat · 73 m² · 2 bedrooms · RealHunt score 89 · added 2026-11-28
+
+This move-in ready home is a single-storey house with 73 m² of living space. It has a living room, two bedrooms, one bathroom, a hallway and an entrance hall, and the rooms are functional. The house is sold partially furnished. The property includes a garden and a plot of 3.64 acres, giving plenty of space for outdoor time and gardening. It is in order and ready to move into immediately. Asking €50,000, about €685/m².
+
+https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k

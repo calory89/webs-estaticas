@@ -1,23 +1,23 @@
 # Casas baratas en Bolivia: datos clave y todas las casas de RealHunt
 
-A 5 de diciembre de 2026, RealHunt publica 7 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 7 casas es de 69.086 € (376 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 48.360 € y la más cara, 92.115 €. Con 7 casas la muestra es pequeña, así que la mediana de Bolivia es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 10 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 10 casas es de 69.086 € (345 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 46.181 € y la más cara, 92.115 €.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/bolivia · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/bolivia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 7 (muestra pequeña) |
+| Casas en RealHunt | 10 |
 | Precio de salida mediano | 69.086 € |
-| Precio mediano por m² | 376 € (7 casas de superficie conocida) |
-| Superficie mediana | 200 m² |
-| La más barata y la más cara | 48.360 € · 92.115 € |
-| Nota RealHunt mediana (de 70 a 98) | 93 |
-| Fecha de estas cifras | 5 de diciembre de 2026 |
+| Precio mediano por m² | 345 € (10 casas de superficie conocida) |
+| Superficie mediana | 205 m² |
+| La más barata y la más cara | 46.181 € · 92.115 € |
+| Nota RealHunt mediana (de 70 a 98) | 92 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
 
-## Las 7 casas, de mejor a peor nota
+## Las 10 casas, de mejor a peor nota
 
 ### Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz
 
@@ -66,6 +66,30 @@ https://realhunt.co/es/deal/bo-urb-juan-pablo-ii-house-69k-1210
 Una casa de dos plantas de 200 m² en una parcela de 240 m² cerca del Mercado Monumental, con transporte a una manzana de distancia. 3 dormitorios (uno con suite y armario empotrado), una gran sala de estar-comedor más una sala familiar, una cocina americana, un garaje para 2 coches, un patio y una habitación de servicio. Precio solicitado US$75.000 (aproximadamente 69.086 €, 345 €/m²).
 
 https://realhunt.co/es/deal/bo-integracion-del-norte-house-69k-8548
+
+### Casa de 3 dormitorios con gran jardín en Urbanización San Francisco
+
+46.181 € · Valle Sánchez, Santa Cruz · 180 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una acogedora casa de 3 dormitorios con 180 m² construidos en una parcela de 450 m² en Urbanización San Francisco, Valle Sánchez, norte de Santa Cruz, cerca de escuelas, hospitales y el complejo deportivo, con cocina de gas y galería grande. Las fotos muestran un largo camino de jardín entre céspedes verdes. Pidiendo US$ 49.880 (aproximadamente 46.181 €), aproximadamente 257 €/m².
+
+https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669
+
+### Casa familiar de dos plantas con unidad de alquiler en Luján, Santa Cruz
+
+59.717 € · Luján, Santa Cruz · 292 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa familiar en una calle doble próxima a ser asfaltada en Luján, este de Santa Cruz, con 292 m² construidos en una parcela de 393 m² en dos plantas, más un edificio adicional en la parte trasera con 3 habitaciones, cocina y cuarto de baño, y garaje para 2 coches. Las fotos muestran una casa amarilla con balcones. Pidiendo US$ 64.500 (aproximadamente 59.717 €), aproximadamente 205 €/m².
+
+https://realhunt.co/es/deal/bo-lujan-house-60k-0255
+
+### Casa de 3 dormitorios en 450 m² en Condominio Akualand
+
+59.717 € · Akualand Guapay, Santa Cruz · 220 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa con 220 m² construidos en una parcela de 450 m² en Condominio Akualand Guapay, norte de Santa Cruz, con 3 dormitorios (1 en suite), salón-comedor, cocina grande, cuarto de baño de invitados, galería amplia, patio trasero grande y aparcamiento para 2 coches. Las fotos muestran una cocina moderna con isla. Pidiendo US$ 64.500 (aproximadamente 59.717 €), aproximadamente 271 €/m².
+
+https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167
 
 ### Casa nueva de 4 dormitorios con jardín y barbacoa cerca del 6.º anillo, sur Santa Cruz
 

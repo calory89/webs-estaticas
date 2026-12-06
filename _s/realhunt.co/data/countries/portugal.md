@@ -1,24 +1,24 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 37 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 37 homes is €142,900 (€1,264 per m², from the 37 homes with a known size); the cheapest costs €48,000 and the most expensive €200,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 6 December 2026, RealHunt lists 38 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 38 homes is €142,900 (€1,264 per m², from the 38 homes with a known size); the cheapest costs €48,000 and the most expensive €200,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/portugal · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/portugal · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 37 |
+| Homes on RealHunt | 38 |
 | Median asking price | €142,900 |
-| Median price per m² | €1,264 (37 homes with a known size) |
+| Median price per m² | €1,264 (38 homes with a known size) |
 | Median size | 110 m² |
 | Cheapest and most expensive | €48,000 · €200,000 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
 | Yearly property tax | IMI 0.3-0.45% of taxable value (urban), set by municipality. |
-| Date of these figures | 5 December 2026 |
+| Date of these figures | 6 December 2026 |
 
 ## Costs and taxes
 
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 37 homes, best score first
+## The 38 homes, best score first
 
 ### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
 
@@ -61,6 +61,14 @@ https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k
 This fully renovated stone house is ready to move into, with a stone façade that gives good insulation. It has 3 bedrooms, 2 bathrooms and 173 m2 of living area, plus a terrace, a fireplace and a parking space. A private plot of 428 m2 includes a detached outbuilding of 107.5 m2 that could become a second home, a local accommodation project or a garage. The house sits in a peaceful parish with vineyard views, just minutes from the Douro. Asking €140,000, about €809/m².
 
 https://realhunt.co/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k
+
+### Village house with Douro vineyard views near Peso da Régua
+
+€70,000 · Sanhoane, Santa Marta de Penaguião · 280 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A country house with 280 m² gross area in Sanhoane, 5 km from Peso da Régua and 17 km from Vila Real, in the Douro wine region. It needs renovation. Photos taken from above show terraced vineyards all around the village. Asking €70,000, about €250/m².
+
+https://realhunt.co/deal/pt-sanhoane-house-70k-0c6g
 
 ### Furnished three-bedroom house ready to move into, 5 km from Vila Nova de Paiva
 

@@ -2,7 +2,7 @@
 
 Este es un directorio de 179 portales inmobiliarios de 54 países: los portales nacionales, las grandes webs de anuncios clasificados y los portales pensados para compradores extranjeros, cada uno con su dirección. Aparecen en el orden en que RealHunt los consulta cuando busca casas en ese país. Estar en la lista no es una recomendación ni una valoración.
 
-Actualizado el 5 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
+Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
 
 ## España
 
@@ -26,7 +26,7 @@ RealHunt: 171 casas revisadas, https://realhunt.co/es/homes/spain
 5. [OLX](https://www.olx.pt/)
 6. [RE/MAX PT](https://www.remax.pt/)
 
-RealHunt: 37 casas revisadas, https://realhunt.co/es/homes/portugal
+RealHunt: 38 casas revisadas, https://realhunt.co/es/homes/portugal
 
 ## Italia
 
@@ -142,7 +142,7 @@ RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 35 casas revisadas, https://realhunt.co/es/homes/poland
+RealHunt: 42 casas revisadas, https://realhunt.co/es/homes/poland
 
 ## Chequia
 
@@ -191,7 +191,7 @@ RealHunt: 68 casas revisadas, https://realhunt.co/es/homes/greece
 1. [Nepremičnine.net](https://www.nepremicnine.net/)
 2. [Bolha](https://www.bolha.com/)
 
-RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/slovenia
+RealHunt: 6 casas revisadas, https://realhunt.co/es/homes/slovenia
 
 ## Chipre
 
@@ -283,7 +283,7 @@ RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/colombia
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 7 casas revisadas, https://realhunt.co/es/homes/uruguay
+RealHunt: 10 casas revisadas, https://realhunt.co/es/homes/uruguay
 
 ## Brasil
 
@@ -292,7 +292,7 @@ RealHunt: 7 casas revisadas, https://realhunt.co/es/homes/uruguay
 3. [Imovelweb](https://www.imovelweb.com.br/)
 4. [OLX BR](https://www.olx.com.br/)
 
-RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/brazil
+RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/brazil
 
 ## Costa Rica
 
@@ -305,7 +305,7 @@ RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/brazil
 1. [Encuentra24](https://www.encuentra24.com/)
 2. [Compreoalquile](https://www.compreoalquile.com/)
 
-RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/panama
+RealHunt: 7 casas revisadas, https://realhunt.co/es/homes/panama
 
 ## República Dominicana
 
@@ -341,7 +341,7 @@ RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/south-africa
 3. [FazWaz](https://www.fazwaz.com/)
 4. [Dot Property](https://www.dotproperty.co.th/)
 
-RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/thailand
+RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/thailand
 
 ## Indonesia
 

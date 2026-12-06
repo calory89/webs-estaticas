@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 - [49.707 € · Casa adosada bien mantenida con jardín y chimenea en Rumia, Pomerania](https://realhunt.co/es/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · nota 93 · 100 m²
 - [68.316 € · Piso de cinco habitaciones en un edificio de 1904 junto a la universidad de medicina de Zabrze](https://realhunt.co/es/deal/pl-zabrze-68k-033339) · Centrum, Zabrze · nota 92 · 77 m² · 4 dorm.
 
-[Las 35 casas en Polonia](https://realhunt.co/es/homes/poland)
+[Las 42 casas en Polonia](https://realhunt.co/es/homes/poland)
 
 [Gastos, impuestos y fuentes de Polonia](https://realhunt.co/es/costs/poland) · [Calculadora de gastos de compra para Polonia](https://realhunt.co/es/buying-costs/poland) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -61,4 +61,4 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/poland (RealHunt, 2026-12-05)
+Fuente: https://realhunt.co/es/guide/poland (RealHunt, 2026-12-06)

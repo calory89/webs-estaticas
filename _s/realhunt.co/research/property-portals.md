@@ -2,7 +2,7 @@
 
 This is a directory of 179 property portals in 54 countries: the national portals, the large classified sites and the portals made for foreign buyers, each with its web address. They are in the order RealHunt checks them when it looks for homes in that country. Being listed here is not a recommendation or a rating.
 
-Updated 5 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
+Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
 
 ## Spain
 
@@ -26,7 +26,7 @@ RealHunt: 171 checked homes, https://realhunt.co/homes/spain
 5. [OLX](https://www.olx.pt/)
 6. [RE/MAX PT](https://www.remax.pt/)
 
-RealHunt: 37 checked homes, https://realhunt.co/homes/portugal
+RealHunt: 38 checked homes, https://realhunt.co/homes/portugal
 
 ## Italy
 
@@ -142,7 +142,7 @@ RealHunt: 9 checked homes, https://realhunt.co/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 35 checked homes, https://realhunt.co/homes/poland
+RealHunt: 42 checked homes, https://realhunt.co/homes/poland
 
 ## Czechia
 
@@ -191,7 +191,7 @@ RealHunt: 68 checked homes, https://realhunt.co/homes/greece
 1. [Nepremičnine.net](https://www.nepremicnine.net/)
 2. [Bolha](https://www.bolha.com/)
 
-RealHunt: 5 checked homes, https://realhunt.co/homes/slovenia
+RealHunt: 6 checked homes, https://realhunt.co/homes/slovenia
 
 ## Cyprus
 
@@ -283,7 +283,7 @@ RealHunt: 9 checked homes, https://realhunt.co/homes/colombia
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 7 checked homes, https://realhunt.co/homes/uruguay
+RealHunt: 10 checked homes, https://realhunt.co/homes/uruguay
 
 ## Brazil
 
@@ -292,7 +292,7 @@ RealHunt: 7 checked homes, https://realhunt.co/homes/uruguay
 3. [Imovelweb](https://www.imovelweb.com.br/)
 4. [OLX BR](https://www.olx.com.br/)
 
-RealHunt: 4 checked homes, https://realhunt.co/homes/brazil
+RealHunt: 5 checked homes, https://realhunt.co/homes/brazil
 
 ## Costa Rica
 
@@ -305,7 +305,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/brazil
 1. [Encuentra24](https://www.encuentra24.com/)
 2. [Compreoalquile](https://www.compreoalquile.com/)
 
-RealHunt: 5 checked homes, https://realhunt.co/homes/panama
+RealHunt: 7 checked homes, https://realhunt.co/homes/panama
 
 ## Dominican Republic
 
@@ -341,7 +341,7 @@ RealHunt: 5 checked homes, https://realhunt.co/homes/south-africa
 3. [FazWaz](https://www.fazwaz.com/)
 4. [Dot Property](https://www.dotproperty.co.th/)
 
-RealHunt: 4 checked homes, https://realhunt.co/homes/thailand
+RealHunt: 5 checked homes, https://realhunt.co/homes/thailand
 
 ## Indonesia
 

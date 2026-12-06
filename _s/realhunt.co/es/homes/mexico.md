@@ -1,6 +1,6 @@
 Título: Pisos en venta en México (7, desde 50.575 €) · RealHunt
 URL: https://realhunt.co/es/homes/mexico
-Actualizado: 2026-12-05
+Actualizado: 2026-12-06
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en México
@@ -11,11 +11,11 @@ Lista cambiada por última vez el 5 de octubre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota50.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 73 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
-- [La más barata68.984 €Piso de 3 dormitoriosCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 73 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/cuautlancingo-68984)
-- [Más metros por el dinero70.805 €Casa de 2 dormitoriosTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 73 días en RealHunt](https://realhunt.co/es/deal/tonala-70805)
+- [Mejor nota50.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 74 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
+- [La más barata68.984 €Piso de 3 dormitoriosCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 74 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/cuautlancingo-68984)
+- [Más metros por el dinero70.805 €Casa de 2 dormitoriosTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 74 días en RealHunt](https://realhunt.co/es/deal/tonala-70805)
 
-RealHunt tiene hoy 7 pisos en venta en México, con precios de 50.575 € a 98.621 €. La más barata cuesta 50.575 €: [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), en San Pedro Tlaquepaque (49 m², 2 dormitorios). El precio mediano es de 83.298 € (1.108 €/m²), frente a 115.000 € (1.037 €/m²) de las 1403 viviendas de RealHunt en 34 países.
+RealHunt tiene hoy 7 pisos en venta en México, con precios de 50.575 € a 98.621 €. La más barata cuesta 50.575 €: [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), en San Pedro Tlaquepaque (49 m², 2 dormitorios). El precio mediano es de 83.298 € (1.108 €/m²), frente a 113.900 € (1.016 €/m²) de las 1431 viviendas de RealHunt en 37 países.
 ¿Puedes comprar aquí? Lee esto primero
 Sí, pero en la Zona Restringida (dentro de 50 km de la costa o 100 km de fronteras, que cubre Tulum y Playa del Carmen) solo mediante un fideicomiso bancario o una empresa mexicana; propiedad directa en otros lugares.
 
@@ -45,7 +45,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 5 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -53,13 +53,13 @@ Datos del 5 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/mexico/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Mexico)
 
-- [Nota 9350.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 73 días en RealHuntCuota de comunidad no indicada49 m², 2 dormitorios.](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
-- [Nota 8970.805 €Casa de 2 dormitoriosTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 73 días en RealHunt65 m², 2 dormitorios.](https://realhunt.co/es/deal/tonala-70805)
-- [Nota 8768.984 €Piso de 3 dormitoriosCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 73 días en RealHuntCuota de comunidad no indicada78 m², 3 dormitorios, 2 baños.](https://realhunt.co/es/deal/cuautlancingo-68984)
-- [Nota 8698.621 €Piso de 2 dormitoriosMazatlán, Sinaloa89 m² · 2 dorm. · 1.108 €/m² · 73 días en RealHuntCuota de comunidad no indicadaApartamento de 89 m² con dos dormitorios y dos baños en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-98621)
-- [Nota 8683.298 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 73 días en RealHuntCuota de comunidad no indicada60 m², 2 dormitorios.](https://realhunt.co/es/deal/mazatlan-83298)
-- [Nota 8497.100 €Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de MazatlánMazatlán, Sinaloa65 m² · 2 dorm. · 1.494 €/m² · 61 días en RealHuntCuota de comunidad no indicadaPiso de 65 m² en Adora Residencial, urbanización privada y cerrada en Mazatlán: dos dormitorios, dos baños y aparcamiento cubierto, con piscina…](https://realhunt.co/es/deal/mx-mazatlan-97k-889034)
-- [Nota 8483.448 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.391 €/m² · 73 días en RealHuntCuota de comunidad no indicadaApartamento de 60 m² con dos dormitorios en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-83448)
+- [Nota 9350.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 74 días en RealHuntCuota de comunidad no indicada49 m², 2 dormitorios.](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
+- [Nota 8970.805 €Casa de 2 dormitoriosTonalá, Jalisco65 m² · 2 dorm. · 1.089 €/m² · 74 días en RealHunt65 m², 2 dormitorios.](https://realhunt.co/es/deal/tonala-70805)
+- [Nota 8768.984 €Piso de 3 dormitoriosCuautlancingo, Puebla78 m² · 3 dorm. · 884 €/m² · 74 días en RealHuntCuota de comunidad no indicada78 m², 3 dormitorios, 2 baños.](https://realhunt.co/es/deal/cuautlancingo-68984)
+- [Nota 8698.621 €Piso de 2 dormitoriosMazatlán, Sinaloa89 m² · 2 dorm. · 1.108 €/m² · 74 días en RealHuntCuota de comunidad no indicadaApartamento de 89 m² con dos dormitorios y dos baños en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-98621)
+- [Nota 8683.298 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 74 días en RealHuntCuota de comunidad no indicada60 m², 2 dormitorios.](https://realhunt.co/es/deal/mazatlan-83298)
+- [Nota 8497.100 €Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de MazatlánMazatlán, Sinaloa65 m² · 2 dorm. · 1.494 €/m² · 62 días en RealHuntCuota de comunidad no indicadaPiso de 65 m² en Adora Residencial, urbanización privada y cerrada en Mazatlán: dos dormitorios, dos baños y aparcamiento cubierto, con piscina…](https://realhunt.co/es/deal/mx-mazatlan-97k-889034)
+- [Nota 8483.448 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.391 €/m² · 74 días en RealHuntCuota de comunidad no indicadaApartamento de 60 m² con dos dormitorios en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-83448)
 
 ### Compara las 7 viviendas, de más barata a más cara
 
@@ -150,9 +150,9 @@ Por característica [Con garaje 5](https://realhunt.co/es/cheap-houses/with-gara
 
 En libras y en dólares [Menos de 100.000 dólares 5](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-mexico)
 
-Países vecinos [Estados Unidos 111](https://realhunt.co/es/homes/united-states)
+Países vecinos [Estados Unidos 110](https://realhunt.co/es/homes/united-states)
 
-Por país [Francia 293](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 111](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 68](https://realhunt.co/es/homes/greece) [Suecia 37](https://realhunt.co/es/homes/sweden) [Polonia 35](https://realhunt.co/es/homes/poland) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 26](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Bolivia 7](https://realhunt.co/es/homes/bolivia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Túnez 7](https://realhunt.co/es/homes/tunisia) [Uruguay 7](https://realhunt.co/es/homes/uruguay) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Panamá 5](https://realhunt.co/es/homes/panama) [Eslovenia 5](https://realhunt.co/es/homes/slovenia) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Brasil 4](https://realhunt.co/es/homes/brazil) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Tailandia 3](https://realhunt.co/es/homes/thailand) [Estonia 3](https://realhunt.co/es/homes/estonia) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Francia 288](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 164](https://realhunt.co/es/homes/spain) [Estados Unidos 110](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 67](https://realhunt.co/es/homes/greece) [Polonia 42](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 27](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Uruguay 10](https://realhunt.co/es/homes/uruguay) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Panamá 7](https://realhunt.co/es/homes/panama) [Rumanía 7](https://realhunt.co/es/homes/romania) [Túnez 7](https://realhunt.co/es/homes/tunisia) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [Estonia 6](https://realhunt.co/es/homes/estonia) [Eslovenia 6](https://realhunt.co/es/homes/slovenia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Brasil 5](https://realhunt.co/es/homes/brazil) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Tailandia 4](https://realhunt.co/es/homes/thailand) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Serbia 3](https://realhunt.co/es/homes/serbia) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 0 de estas 7 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -163,4 +163,4 @@ Estos anuncios proceden de casasyterrenos.com (7). RealHunt no es una inmobiliar
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en México](https://realhunt.co/es/sitemap/mexico)
 
 ---
-Fuente: https://realhunt.co/es/homes/mexico (RealHunt, 2026-12-05). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/mexico (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -1,23 +1,23 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 5 de diciembre de 2026, RealHunt publica 7 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 7 casas es de 150.300 € (1.503 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 93.425 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Uruguay es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 10 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 10 casas es de 150.300 € (547 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 7 (muestra pequeña) |
+| Casas en RealHunt | 10 |
 | Precio de salida mediano | 150.300 € |
-| Precio mediano por m² | 1.503 € (7 casas de superficie conocida) |
-| Superficie mediana | 115 m² |
-| La más barata y la más cara | 93.425 € · 186.300 € |
-| Nota RealHunt mediana (de 70 a 98) | 85 |
+| Precio mediano por m² | 547 € (10 casas de superficie conocida) |
+| Superficie mediana | 173 m² |
+| La más barata y la más cara | 23.489 € · 186.300 € |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 5–8% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros en Uruguay, y tienen los mismos derechos de propiedad que los ciudadanos. |
-| Fecha de estas cifras | 5 de diciembre de 2026 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 7 casas, de mejor a peor nota
+## Las 10 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -39,6 +39,14 @@ Esta propiedad es una cabaña y un estudio en una parcela de 495 m² en Piedras 
 
 https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
 
+### Casa a dos cuadras del puente en Carmelo
+
+23.489 € · Carmelo, Colonia · 175 m² · 1 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa construida en 1990 en Avenida Democracia en el este de Carmelo, a dos cuadras del puente y a pocos pasos de Avenida Rodó, con 175 m² cubiertos y 75 m² de terreno abierto. Las fotos muestran un mural colorido, una estufa de leña y un patio con baldosas. Se pide US$25.370 (aproximadamente €23.489), aproximadamente €134/m².
+
+https://realhunt.co/es/deal/uy-carmelo-house-23k-0776
+
 ### Dos casas con estufa de leña y jardín sombreado a 800 m de la playa en Cuchilla Alta
 
 93.425 € · Cuchilla Alta, Canelones · 173 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-03
@@ -46,6 +54,22 @@ https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
 Dos viviendas en una parcela de 495 m² en Cuchilla Alta, a 800 m de la playa en la costa de Canelones: una cabaña con zona de estar de planta abierta y dormitorio en entresuelo, y un estudio con estufa de leña. 173 m² construidos en total, más un trastero, un área de barbacoa cubierta con parrilla y un espacioso jardín con mucha sombra. Precio solicitado 93.425 €, aproximadamente 540 €/m².
 
 https://realhunt.co/es/deal/uy-cuchilla-alta-house-93k-3aym
+
+### Tres viviendas en una parcela de 1.050 m² en Pando
+
+62.902 € · Pando, Canelones · 196 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una parcela única de 1.050 m² en Pando con 196 m² construidos distribuidos en tres viviendas independientes y un edificio extra para terminar, en un entorno tranquilo con vistas abiertas a la naturaleza. Las fotos muestran un césped verde, salones coloridos y una cocina con vigas de madera. Se pide US$67.940 (aproximadamente €62.902), aproximadamente €321/m².
+
+https://realhunt.co/es/deal/uy-pando-house-63k-1623
+
+### Casa de 5 dormitorios en 1.225 m², una manzana del mar en Pajas Blancas
+
+71.660 € · Pajas Blancas, Montevideo · 250 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una propiedad de esquina en dos parcelas con 1.225 m² de terreno a solo una manzana de la playa de Pajas Blancas, con 250 m² construidos: una casa grande con 5 habitaciones, 3 salones, 3 baños y una cocina grande con una estufa de hierro. Las fotos aéreas muestran la costa y el entorno verde. Se pide US$ 77.400 (aproximadamente €71.660), aproximadamente €287/m².
+
+https://realhunt.co/es/deal/uy-pajas-blancas-house-72k-6481
 
 ### Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha
 

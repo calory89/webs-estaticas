@@ -31,11 +31,11 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 - [€112,500 · In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k) · Freineda, Guarda · score 93 · 418 m² · 4 bed
 - [€140,000 · Fully renovated stone house with terrace and outbuilding in Tabuaço, Douro](https://realhunt.co/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k) · Tabuaço, Douro, Viseu · score 92 · 173 m² · 3 bed
 - [€117,500 · Furnished three-bedroom house ready to move into, 5 km from Vila Nova de Paiva](https://realhunt.co/deal/pt-vila-nova-de-paiva-117k-355340) · Touro, Vila Nova de Paiva, Viseu · score 91 · 144 m² · 3 bed
+- [€70,000 · Village house with Douro vineyard views near Peso da Régua](https://realhunt.co/deal/pt-sanhoane-house-70k-0c6g) · Sanhoane, Santa Marta de Penaguião · score 91 · 280 m² · 2 bed
 - [€125,000 · Detached five-bedroom house with garden, garage and central heating in Brunhoso, Mogadouro](https://realhunt.co/deal/pt-brunhoso-125k-258088) · Brunhoso, Mogadouro, Bragança · score 90 · 170 m² · 5 bed
 - [€92,500 · Move-in ready 2-bedroom house with fireplace and land in Aldeias, Guarda](https://realhunt.co/deal/pt-aldeias-move-in-ready-house-fireplace-92k) · Aldeias, Guarda · score 88 · 110 m² · 2 bed
-- [€68,500 · Restored single-storey Alentejo house with reed ceilings near Mértola](https://realhunt.co/deal/pt-mertola-68k-313027) · Penilhos, Mértola, Beja · score 87 · 75 m² · 2 bed
 
-[All 37 homes in Portugal](https://realhunt.co/homes/portugal)
+[All 38 homes in Portugal](https://realhunt.co/homes/portugal)
 
 [Costs, taxes and sources for Portugal](https://realhunt.co/costs/portugal) · [Buying-cost calculator for Portugal](https://realhunt.co/buying-costs/portugal) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -47,8 +47,8 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 - [Portugal vs United States](https://realhunt.co/countries/portugal-vs-united-states)
 - [Portugal vs Italy](https://realhunt.co/countries/italy-vs-portugal)
 - [Portugal vs Greece](https://realhunt.co/countries/greece-vs-portugal)
-- [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)
 - [Portugal vs Poland](https://realhunt.co/countries/poland-vs-portugal)
+- [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)
 
 ### Sources
 
@@ -60,4 +60,4 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/portugal (RealHunt, 2026-12-05)
+Source: https://realhunt.co/guide/portugal (RealHunt, 2026-12-06)

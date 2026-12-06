@@ -48,8 +48,8 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 - [Bulgaria vs Estados Unidos](https://realhunt.co/es/countries/bulgaria-vs-united-states)
 - [Bulgaria vs Italia](https://realhunt.co/es/countries/bulgaria-vs-italy)
 - [Bulgaria vs Grecia](https://realhunt.co/es/countries/bulgaria-vs-greece)
+- [Bulgaria vs Polonia](https://realhunt.co/es/countries/bulgaria-vs-poland)
 - [Bulgaria vs Portugal](https://realhunt.co/es/countries/bulgaria-vs-portugal)
-- [Bulgaria vs Suecia](https://realhunt.co/es/countries/bulgaria-vs-sweden)
 
 ### Fuentes
 
@@ -60,4 +60,4 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/bulgaria (RealHunt, 2026-12-05)
+Fuente: https://realhunt.co/es/guide/bulgaria (RealHunt, 2026-12-06)

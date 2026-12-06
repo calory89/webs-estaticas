@@ -48,8 +48,8 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 - [Suecia vs Estados Unidos](https://realhunt.co/es/countries/sweden-vs-united-states)
 - [Suecia vs Italia](https://realhunt.co/es/countries/italy-vs-sweden)
 - [Suecia vs Grecia](https://realhunt.co/es/countries/greece-vs-sweden)
-- [Suecia vs Portugal](https://realhunt.co/es/countries/portugal-vs-sweden)
 - [Suecia vs Polonia](https://realhunt.co/es/countries/poland-vs-sweden)
+- [Suecia vs Portugal](https://realhunt.co/es/countries/portugal-vs-sweden)
 
 ### Fuentes
 
@@ -63,4 +63,4 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/sweden (RealHunt, 2026-12-05)
+Fuente: https://realhunt.co/es/guide/sweden (RealHunt, 2026-12-06)

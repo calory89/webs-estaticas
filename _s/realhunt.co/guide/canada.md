@@ -48,8 +48,8 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 - [Canada vs United States](https://realhunt.co/countries/canada-vs-united-states)
 - [Canada vs Italy](https://realhunt.co/countries/canada-vs-italy)
 - [Canada vs Greece](https://realhunt.co/countries/canada-vs-greece)
+- [Canada vs Poland](https://realhunt.co/countries/canada-vs-poland)
 - [Canada vs Portugal](https://realhunt.co/countries/canada-vs-portugal)
-- [Canada vs Sweden](https://realhunt.co/countries/canada-vs-sweden)
 
 ### Sources
 
@@ -67,4 +67,4 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/canada (RealHunt, 2026-12-05)
+Source: https://realhunt.co/guide/canada (RealHunt, 2026-12-06)

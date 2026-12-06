@@ -1,24 +1,24 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 5 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 5 homes is €90,139 (€500 per m², from the 5 homes with a known size); the cheapest costs €64,968 and the most expensive €145,680. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 5 homes this is a small sample, so the median for Panama is a rough guide.
+On 6 December 2026, RealHunt lists 7 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 7 homes is €75,648 (€469 per m², from the 7 homes with a known size); the cheapest costs €64,968 and the most expensive €145,680. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 7 homes this is a small sample, so the median for Panama is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/panama · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/panama · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
-| Median asking price | €90,139 |
-| Median price per m² | €500 (5 homes with a known size) |
+| Homes on RealHunt | 7 (small sample) |
+| Median asking price | €75,648 |
+| Median price per m² | €469 (7 homes with a known size) |
 | Median size | 210 m² |
 | Cheapest and most expensive | €64,968 · €145,680 |
-| Median RealHunt score (70 to 98) | 91 |
+| Median RealHunt score (70 to 98) | 90 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
 | Yearly property tax | Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%. |
-| Date of these figures | 5 December 2026 |
+| Date of these figures | 6 December 2026 |
 
 ## Costs and taxes
 
@@ -33,7 +33,7 @@ Sources:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## The 5 homes, best score first
+## The 7 homes, best score first
 
 ### Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí
 
@@ -66,6 +66,22 @@ https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k
 A single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas. 130 m² of construction with 2 bedrooms, a bathroom, living and dining room and laundry, plus a front terrace, a traditional bohío shelter for morning coffee, a large patio with fruit trees and parking for 2 cars. Appraised in May 2025. Asking €64,968, about €500/m².
 
 https://realhunt.co/deal/pa-el-carate-house-65k-giy8
+
+### 2-bedroom house in Quintas del Pacífico with a community pool
+
+€68,528 · Puerto Caimito, La Chorrera · 194 m² · 2 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A house with 2 bedrooms, a bathroom, living and dining room, kitchen, covered laundry, terrace and parking in Quintas del Pacífico, a gated community with security, a pool, trails and a playground, in Puerto Caimito, La Chorrera. Asking €68,528, about €353/m².
+
+https://realhunt.co/deal/pa-puerto-caimito-house-69k-sxh3
+
+### 2-bedroom house with a pool and backyard in La Chorrera
+
+€75,648 · Fuentes del Chase, La Chorrera · 226 m² · 2 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A two-bedroom house with two bathrooms, a living and dining room, kitchen, laundry, terrace, backyard and pool near Anclas Mall, Plaza Italia and downtown La Chorrera. Photos show a large covered garage and a furnished, tidy interior. Asking €75,648, about €335/m².
+
+https://realhunt.co/deal/pa-fuentes-del-chase-house-76k-bbsd
 
 ### Renovated 3-bedroom house with terrace and garden in San Carlos, Panama
 

@@ -1,23 +1,23 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 7 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 7 homes is €150,300 (€1,503 per m², from the 7 homes with a known size); the cheapest costs €93,425 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026). With 7 homes this is a small sample, so the median for Uruguay is a rough guide.
+On 6 December 2026, RealHunt lists 10 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 10 homes is €150,300 (€547 per m², from the 10 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 7 (small sample) |
+| Homes on RealHunt | 10 |
 | Median asking price | €150,300 |
-| Median price per m² | €1,503 (7 homes with a known size) |
-| Median size | 115 m² |
-| Cheapest and most expensive | €93,425 · €186,300 |
-| Median RealHunt score (70 to 98) | 85 |
+| Median price per m² | €547 (10 homes with a known size) |
+| Median size | 173 m² |
+| Cheapest and most expensive | €23,489 · €186,300 |
+| Median RealHunt score (70 to 98) | 90 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens. |
-| Date of these figures | 5 December 2026 |
+| Date of these figures | 6 December 2026 |
 
 ## Costs and taxes
 
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 7 homes, best score first
+## The 10 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -39,6 +39,14 @@ This property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Cane
 
 https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
 
+### House two blocks from the bridge in Carmelo
+
+€23,489 · Carmelo, Colonia · 175 m² · 1 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A house built in 1990 on Avenida Democracia in the east of Carmelo, two blocks from the bridge and a few steps from Avenida Rodó, with 175 m² covered and 75 m² of open land. Photos show a colourful mural, a wood stove and a tiled patio. Asking US$25,370 (about €23,489), about €134/m².
+
+https://realhunt.co/deal/uy-carmelo-house-23k-0776
+
 ### Two houses with a wood stove and shady garden 800 m from the beach in Cuchilla Alta
 
 €93,425 · Cuchilla Alta, Canelones · 173 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-03
@@ -46,6 +54,22 @@ https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
 Two dwellings on a 495 m² plot in Cuchilla Alta, 800 m from the beach on the Canelones coast: a cabin with open-plan living area and a mezzanine bedroom, and a studio with a wood-burning stove. 173 m² built in total, plus a storeroom, a covered barbecue area with grill and a spacious garden with plenty of shade. Asking €93,425, about €540/m².
 
 https://realhunt.co/deal/uy-cuchilla-alta-house-93k-3aym
+
+### Three homes on one 1,050 m² plot in Pando
+
+€62,902 · Pando, Canelones · 196 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A single 1,050 m² plot in Pando with 196 m² built across three independent homes and an extra building to finish, in a quiet setting with open views of nature. Photos show a green lawn, colourful living rooms and a wood-beamed kitchen. Asking US$67,940 (about €62,902), about €321/m².
+
+https://realhunt.co/deal/uy-pando-house-63k-1623
+
+### 5-bedroom house on 1,225 m², a block from the sea in Pajas Blancas
+
+€71,660 · Pajas Blancas, Montevideo · 250 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A corner property on two plots with 1,225 m² of land just one block from the beach at Pajas Blancas, with 250 m² built: a large house with 5 rooms, 3 living rooms, 3 bathrooms and a big kitchen with an iron stove. Photos from the air show the coast and green surroundings. Asking US$77,400 (about €71,660), about €287/m².
+
+https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481
 
 ### House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha
 

@@ -1,6 +1,6 @@
 Title: Houses for sale in Colombia (8, from €37,421) · RealHunt
 URL: https://realhunt.co/homes/colombia
-Updated: 2026-12-05
+Updated: 2026-12-06
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Colombia
@@ -11,11 +11,11 @@ List last changed 3 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 2 days on RealHunt](https://realhunt.co/deal/co-narino-house-52k-6599)
-- [CheapestNew€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 2 days on RealHunt](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Most space for the moneyNew€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 2 days on RealHunt](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
+- [Best scoreNew€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 3 days on RealHunt](https://realhunt.co/deal/co-narino-house-52k-6599)
+- [CheapestNew€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 3 days on RealHunt](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Most space for the moneyNew€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 3 days on RealHunt](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
 
-RealHunt lists 8 houses for sale in Colombia today, priced from €37,421 to €203,500. The cheapest costs €37,421: [Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625), in Colinas de Vista Hermosa (600 m², 6 bedrooms). The median price is €77,252 (€368/m²), against €115,000 (€1,037/m²) for the 1403 homes on RealHunt in 34 countries.
+RealHunt lists 8 houses for sale in Colombia today, priced from €37,421 to €203,500. The cheapest costs €37,421: [Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625), in Colinas de Vista Hermosa (600 m², 6 bedrooms). The median price is €77,252 (€368/m²), against €113,900 (€1,016/m²) for the 1431 homes on RealHunt in 37 countries.
 
 Homes
 8
@@ -35,7 +35,7 @@ Median size
 Top score
 95
 
-Data of 5 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,14 +43,14 @@ Data of 5 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Colombia)
 
-- [Score 95New€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 2 days on RealHuntA house in a gated holiday estate in Nariño, in the warm valley near Girardot.](https://realhunt.co/deal/co-narino-house-52k-6599)
-- [Score 93New€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 2 days on RealHuntA corner house of two floors plus a fully finished roof terrace, facing a park and green area in Campos de la Italia, Palmira.](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
-- [Score 93New€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 2 days on RealHuntA spacious two-storey house in Colinas de Vista Hermosa, Villa del Rosario, in the Cúcuta metropolitan area.](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Score 93New€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 2 days on RealHuntA two-storey house on a 520 m² lot in Carmen de Apicalá, a warm-weather town popular with families from Bogotá.](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
-- [Score 92New€72,2913-bedroom house with terrace in a gated estate with pool and tennis courtGirardot, Cundinamarca190 m² · 3 bed · €380/m² · 2 days on RealHuntA house in a gated estate in Girardot: 3 bedrooms (the main one with its own terrace and bathroom), 3 bathrooms, living room, dining room, an open…](https://realhunt.co/deal/co-girardot-house-72k-3635)
-- [Score 91New€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 2 days on RealHuntA cool, spacious two-storey house with a garage in Urbanización Bella Suiza, El Carmelo, 13 minutes from Cali past the new Juanchito bridge.](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
-- [Score 86€176,300Two-storey house with a mountain-view balcony and estate poolSanta Fe de Antioquia, Antioquia150 m² · 3 bed · €1,175/m² · 15 days on RealHuntCommunity fee €149 a monthAsking COP 650,000,000 (about €176,300).](https://realhunt.co/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m)
-- [Score 85€203,500Sea-view four-bed flat on the 16th floor one block from Marbella beach, CartagenaMarbella, Bolívar132 m² · 4 bed · €1,542/m² · 15 days on RealHuntCommunity fee €203 a monthAsking COP 750,000,000 (about €203,500).](https://realhunt.co/deal/co-cartagena-marbella-sea-view-flat-four-bed-750m)
+- [Score 95New€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 3 days on RealHuntA house in a gated holiday estate in Nariño, in the warm valley near Girardot.](https://realhunt.co/deal/co-narino-house-52k-6599)
+- [Score 93New€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 3 days on RealHuntA corner house of two floors plus a fully finished roof terrace, facing a park and green area in Campos de la Italia, Palmira.](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
+- [Score 93New€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 3 days on RealHuntA spacious two-storey house in Colinas de Vista Hermosa, Villa del Rosario, in the Cúcuta metropolitan area.](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Score 93New€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 3 days on RealHuntA two-storey house on a 520 m² lot in Carmen de Apicalá, a warm-weather town popular with families from Bogotá.](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
+- [Score 92New€72,2913-bedroom house with terrace in a gated estate with pool and tennis courtGirardot, Cundinamarca190 m² · 3 bed · €380/m² · 3 days on RealHuntA house in a gated estate in Girardot: 3 bedrooms (the main one with its own terrace and bathroom), 3 bathrooms, living room, dining room, an open…](https://realhunt.co/deal/co-girardot-house-72k-3635)
+- [Score 91New€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 3 days on RealHuntA cool, spacious two-storey house with a garage in Urbanización Bella Suiza, El Carmelo, 13 minutes from Cali past the new Juanchito bridge.](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
+- [Score 86€176,300Two-storey house with a mountain-view balcony and estate poolSanta Fe de Antioquia, Antioquia150 m² · 3 bed · €1,175/m² · 16 days on RealHuntCommunity fee €149 a monthAsking COP 650,000,000 (about €176,300).](https://realhunt.co/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m)
+- [Score 85€203,500Sea-view four-bed flat on the 16th floor one block from Marbella beach, CartagenaMarbella, Bolívar132 m² · 4 bed · €1,542/m² · 16 days on RealHuntCommunity fee €203 a monthAsking COP 750,000,000 (about €203,500).](https://realhunt.co/deal/co-cartagena-marbella-sea-view-flat-four-bed-750m)
 
 ### Compare the 8 homes, cheapest first
 
@@ -127,11 +127,9 @@ By setting [Village houses 3](https://realhunt.co/homes/colombia/village-houses)
 
 By feature [With a garden 3](https://realhunt.co/cheap-houses/with-garden-in-colombia) [With a pool 5](https://realhunt.co/cheap-houses/with-pool-in-colombia) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-colombia) [Near an airport 4](https://realhunt.co/cheap-houses/near-an-airport-in-colombia)
 
-By feature and budget [With a pool under €100,000 3](https://realhunt.co/cheap-houses/with-pool-under-100000-in-colombia)
+Neighbouring countries [Panama 7](https://realhunt.co/homes/panama) [Brazil 5](https://realhunt.co/homes/brazil)
 
-Neighbouring countries [Panama 5](https://realhunt.co/homes/panama) [Brazil 4](https://realhunt.co/homes/brazil)
-
-By country [France 293](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 111](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 68](https://realhunt.co/homes/greece) [Sweden 37](https://realhunt.co/homes/sweden) [Poland 35](https://realhunt.co/homes/poland) [Japan 30](https://realhunt.co/homes/japan) [Portugal 26](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Bolivia 7](https://realhunt.co/homes/bolivia) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [Uruguay 7](https://realhunt.co/homes/uruguay) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [South Africa 5](https://realhunt.co/homes/south-africa) [Panama 5](https://realhunt.co/homes/panama) [Slovenia 5](https://realhunt.co/homes/slovenia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Brazil 4](https://realhunt.co/homes/brazil) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Thailand 3](https://realhunt.co/homes/thailand) [Estonia 3](https://realhunt.co/homes/estonia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [France 288](https://realhunt.co/homes/france) [Denmark 277](https://realhunt.co/homes/denmark) [Spain 164](https://realhunt.co/homes/spain) [United States 110](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 67](https://realhunt.co/homes/greece) [Poland 42](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Bolivia 10](https://realhunt.co/homes/bolivia) [Uruguay 10](https://realhunt.co/homes/uruguay) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Panama 7](https://realhunt.co/homes/panama) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Slovenia 6](https://realhunt.co/homes/slovenia) [South Africa 5](https://realhunt.co/homes/south-africa) [Brazil 5](https://realhunt.co/homes/brazil) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Thailand 4](https://realhunt.co/homes/thailand) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Serbia 3](https://realhunt.co/homes/serbia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 8 of these 8 homes were checked against the original listing in the last 30 days.
 
@@ -142,4 +140,4 @@ These listings come from fincaraiz.com.co (8). RealHunt is not an estate agent a
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Colombia](https://realhunt.co/sitemap/colombia)
 
 ---
-Source: https://realhunt.co/homes/colombia (RealHunt, 2026-12-05). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/colombia (RealHunt, 2026-12-06). Licence CC BY 4.0: quote it with a link to the page.

@@ -1,24 +1,24 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 5 de diciembre de 2026, RealHunt publica 37 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 37 casas es de 142.900 € (1.264 € por m², calculado con las 37 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 200.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 38 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 38 casas es de 142.900 € (1.264 € por m², calculado con las 38 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 200.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 37 |
+| Casas en RealHunt | 38 |
 | Precio de salida mediano | 142.900 € |
-| Precio mediano por m² | 1.264 € (37 casas de superficie conocida) |
+| Precio mediano por m² | 1.264 € (38 casas de superficie conocida) |
 | Superficie mediana | 110 m² |
 | La más barata y la más cara | 48.000 € · 200.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025). |
 | Impuesto anual sobre la vivienda | IMI 0,3-0,45% del valor fiscal (urbano), fijado por cada municipio. |
-| Fecha de estas cifras | 5 de diciembre de 2026 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 37 casas, de mejor a peor nota
+## Las 38 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda
 
@@ -61,6 +61,14 @@ https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-11
 Esta casa de piedra totalmente reformada está lista para entrar a vivir, con una fachada de piedra que aporta buen aislamiento. Tiene 3 dormitorios, 2 baños y 173 m2 habitables, además de terraza, chimenea y una plaza de aparcamiento. Una parcela privada de 428 m2 incluye un anexo independiente de 107,5 m2 que podría convertirse en segunda vivienda, alojamiento local o garaje. La casa se encuentra en una parroquia tranquila con vistas a viñedos, a pocos minutos del Duero. Precio 140.000 €, unos 809 €/m².
 
 https://realhunt.co/es/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k
+
+### Casa de pueblo con vistas a viñedos del Douro cerca de Peso da Régua
+
+70.000 € · Sanhoane, Santa Marta de Penaguião · 280 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de campo con 280 m² de superficie bruta en Sanhoane, a 5 km de Peso da Régua y a 17 km de Vila Real, en la región vinícola del Douro. Necesita renovación. Las fotos tomadas desde arriba muestran viñedos en terrazas alrededor del pueblo. Se pide €70.000, aproximadamente €250/m².
+
+https://realhunt.co/es/deal/pt-sanhoane-house-70k-0c6g
 
 ### Casa de tres dormitorios amueblada y lista para entrar, a 5 km de Vila Nova de Paiva
 

@@ -1,24 +1,24 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 5 de diciembre de 2026, RealHunt publica 35 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 35 casas es de 75.398 € (1.122 € por m², calculado con las 35 casas de superficie conocida); la más barata cuesta 49.707 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 42 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 42 casas es de 72.885 € (1.077 € por m², calculado con las 42 casas de superficie conocida); la más barata cuesta 31.579 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 5 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 35 |
-| Precio de salida mediano | 75.398 € |
-| Precio mediano por m² | 1.122 € (35 casas de superficie conocida) |
-| Superficie mediana | 65 m² |
-| La más barata y la más cara | 49.707 € · 226.337 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| Casas en RealHunt | 42 |
+| Precio de salida mediano | 72.885 € |
+| Precio mediano por m² | 1.077 € (42 casas de superficie conocida) |
+| Superficie mediana | 71 m² |
+| La más barata y la más cara | 31.579 € · 226.337 € |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto local sobre bienes inmuebles (podatek od nieruchomości) que fija el municipio, con un máximo en 2026 de 1,25 PLN por m² de superficie útil en pisos y casas. |
-| Fecha de estas cifras | 5 de diciembre de 2026 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 35 casas, de mejor a peor nota
+## Las 42 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -87,6 +87,38 @@ https://realhunt.co/es/deal/pl-jedrzejow-54k-977114
 
 https://realhunt.co/es/deal/pl-bytom-68k-687710
 
+### Casa de ladrillo en el campo en 1.900 m² junto a campos abiertos en Masuria
+
+31.579 € · Kiełkuty, Małdyty · 182 m² · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa de ladrillo de 182 m² en Kiełkuty, municipio de Małdyty, en una parcela de 1.900 m² al borde del pueblo junto a espacio verde abierto. Necesita renovación completa. Las fotos muestran la casa entre césped y árboles, con bosque y lagos cercanos. Se pide €31.579, aproximadamente €174/m².
+
+https://realhunt.co/es/deal/pl-kiekuty-house-32k-ox1m
+
+### Casa de ladrillo adosada en parcela de 2.800 m² cerca de Leżajsk
+
+40.894 € · Leżajsk, Subcarpathia · 200 m² · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa adosada de aproximadamente 200 m² en una parcela grande de alrededor de 28 áreas cerca de Leżajsk, privada y tranquila pero con acceso conveniente a la ciudad. Las fotos aéreas muestran una casa de ladrillo alta con un largo césped verde y jardines. Pidiendo 40.894 €, aproximadamente 204 €/m².
+
+https://realhunt.co/es/deal/pl-lezajsk-house-41k-ej8k
+
+### Casa adosada en parcela de 3.400 m² en Winiary Dolne
+
+45.211 € · Winiary Dolne, Nowy Korczyn · 200 m² · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa adosada de 200 m² con 6 habitaciones en Winiary Dolne, Nowy Korczyn, en una parcela grande de 3.398 m² de aproximadamente 56 × 58 m, lista para modernización. Las fotos muestran una casa blanca de dos plantas entre árboles viejos y un gran jardín. Pidiendo 45.211 €, aproximadamente 226 €/m².
+
+https://realhunt.co/es/deal/pl-winiary-dolne-house-45k-3j0t
+
+### Casa unifamiliar de 5 habitaciones de los años 80 en Jastrząb
+
+51.635 € · Jastrząb, Szydłowiec · 163 m² · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa unifamiliar adosada de los años 80, renovada en 2008 y sin usar durante algunos años, en una parcela con árboles y arbustos en Jastrząb. Necesita una renovación sustancial. Las fotos muestran una casa de tres plantas con balcones, una chimenea y amplias habitaciones. Pidiendo 51.635 €, aproximadamente 317 €/m².
+
+https://realhunt.co/es/deal/pl-jastrzab-house-52k-wpqr
+
 ### Piso de cinco habitaciones en un edificio de 1904 junto a la universidad de medicina de Zabrze
 
 68.316 € · Centrum, Zabrze · 77 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-10-13
@@ -95,6 +127,14 @@ https://realhunt.co/es/deal/pl-bytom-68k-687710
 
 https://realhunt.co/es/deal/pl-zabrze-68k-033339
 
+### Casa de ladrillo de posguerra con parcela de 5.800 m² en Złotowo
+
+46.139 € · Złotowo, Stare Pole · 200 m² · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa pareada de posguerra de 200 m² con 5 habitaciones y una parcela grande de 5.807 m² en Złotowo cerca de Malbork, un lugar tranquilo con historia y carácter. Las fotos muestran paredes de ladrillo rojo, campos abiertos y un jardín antiguo. Se pide €46.139, aproximadamente €231/m².
+
+https://realhunt.co/es/deal/pl-zotowo-house-46k-1sz6
+
 ### Casa de 5 dormitorios renovada con chimenea y vistas al jardín en Radom
 
 226.337 € · Radom · 300 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-11-29
@@ -102,6 +142,22 @@ https://realhunt.co/es/deal/pl-zabrze-68k-033339
 La casa, construida en 1993, tiene unos 300 m2 y fue renovada en 2026. Se encuentra en una parcela de 1.600 m2 con árboles maduros y amplio espacio para organizar el jardín. Las vigas de madera, los techos altos y las grandes superficies acristaladas aportan mucha luz natural. El amplio salón tiene chimenea y vistas al jardín. Dispone de calefacción de gas, conexión a la red de agua y alcantarillado, y garaje dentro de la casa. Está en una zona tranquila de viviendas unifamiliares, a poca distancia del centro de Radom. Precio €226.337, unos €754/m².
 
 https://realhunt.co/es/deal/pl-radom-renovated-house-garden-226k
+
+### Granja con parcela de 1.669 m² cerca del embalse de Repczyce
+
+34.293 € · Czeremcha, Hajnówka · 137 m² · nota RealHunt 90 · añadida el 2026-12-06
+
+Una granja en la calle 1 Maja en Czeremcha con una casa de 137 m² en una parcela de 1.669 m² en la parte tranquila de la aldea, cerca del embalse de Repczyce. Puede ser remodelada. Las fotos muestran una casa de dos plantas, un granero de madera y un patio grande. Pidiendo 34.293 €, aproximadamente 250 €/m².
+
+https://realhunt.co/es/deal/pl-czeremcha-house-34k-ogta
+
+### Casa de dos plantas en 1.000 m² entre huertos en Winiary, Sandomierz
+
+59.056 € · Winiary, Dwikozy, Sandomierz · 200 m² · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa independiente de dos plantas construida en 1982 con materiales duraderos en Winiary cerca de Sandomierz, con 175 m² de superficie útil (200 m² totales) en una parcela de 1.012 m². Las fotos aéreas muestran huertos y zona rural abierta. Se pide €59.056, aproximadamente €295/m².
+
+https://realhunt.co/es/deal/pl-winiary-house-59k-30h8
 
 ### Dúplex restaurado con ladrillo visto y vigas en Ostróda
 

@@ -47,8 +47,8 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto sobre
 - [Chipre vs Estados Unidos](https://realhunt.co/es/countries/cyprus-vs-united-states)
 - [Chipre vs Italia](https://realhunt.co/es/countries/cyprus-vs-italy)
 - [Chipre vs Grecia](https://realhunt.co/es/countries/cyprus-vs-greece)
+- [Chipre vs Polonia](https://realhunt.co/es/countries/cyprus-vs-poland)
 - [Chipre vs Portugal](https://realhunt.co/es/countries/cyprus-vs-portugal)
-- [Chipre vs Suecia](https://realhunt.co/es/countries/cyprus-vs-sweden)
 
 ### Fuentes
 
@@ -64,4 +64,4 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto sobre
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/cyprus (RealHunt, 2026-12-05)
+Fuente: https://realhunt.co/es/guide/cyprus (RealHunt, 2026-12-06)

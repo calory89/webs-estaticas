@@ -1,24 +1,24 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 5 December 2026, RealHunt lists 4 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 4 homes is €76,700 (€1,237 per m², from the 4 homes with a known size); the cheapest costs €60,392 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 4 homes this is a small sample, so the median for Thailand is a rough guide.
+On 6 December 2026, RealHunt lists 5 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 5 homes is €65,664 (€469 per m², from the 5 homes with a known size); the cheapest costs €26,431 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 5 homes this is a small sample, so the median for Thailand is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/thailand · Updated 5 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/thailand · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 4 (small sample) |
-| Median asking price | €76,700 |
-| Median price per m² | €1,237 (4 homes with a known size) |
+| Homes on RealHunt | 5 (small sample) |
+| Median asking price | €65,664 |
+| Median price per m² | €469 (5 homes with a known size) |
 | Median size | 140 m² |
-| Cheapest and most expensive | €60,392 · €139,500 |
+| Cheapest and most expensive | €26,431 · €139,500 |
 | Median RealHunt score (70 to 98) | 92 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right. |
 | Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%. |
-| Date of these figures | 5 December 2026 |
+| Date of these figures | 6 December 2026 |
 
 ## Costs and taxes
 
@@ -33,7 +33,15 @@ Sources:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## The 4 homes, best score first
+## The 5 homes, best score first
+
+### 2-storey house in Na Yai Am, Chanthaburi
+
+€26,431 · Na Yai Am, Chanthaburi · 348 m² · 2 bedrooms · RealHunt score 94 · added 2026-12-06
+
+A two-storey detached house in the Ua-Athorn Na Yai Am project in Chanthaburi province, with 2 bedrooms, 1 bathroom, a kitchen, a hall and parking for one car, on a 6 × 29 m plot. Photos show a newly painted house with a covered porch and clean tiled rooms. Asking €26,431, about €76/m².
+
+https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2
 
 ### Move-in ready furnished 3-bedroom house with garden and parking in Saraphi, Chiang Mai
 
