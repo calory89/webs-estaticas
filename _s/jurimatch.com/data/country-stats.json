@@ -1,8 +1,8 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-12-06T17:34:48.680Z",
- "listingCountsAt": "2026-12-06T17:34:40.776Z",
+ "firmIndexAt": "2026-12-06T17:48:14.227Z",
+ "listingCountsAt": "2026-12-06T17:48:06.246Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {

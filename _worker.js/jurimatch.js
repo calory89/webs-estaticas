@@ -17,7 +17,7 @@ const WIKIDATA = 'wikidata_2026_12';
 const OSM = 'osm_2026_12';
 // F2 (2-dic): public bodies and associations that the automatic research picked up are not firms: their
 // pages stay out of search results and the sitemap.
-const NON_FIRM = /\b(court|courts|poder judicial|tribunal|ministry|ministerio|government|gobierno|university|universidad|ombudsman|bar association|lawyers'? association|colegio de abogados|law society|association|federation|council)\b/i;
+const NON_FIRM = /\b(court|courts|poder judicial|tribunal|ministry|ministerio|government|gobierno|university|universidad|ombudsman|bar association|lawyers'? association|colegio de abogados|law society|association|federation|council|asociaci[oó]n|agrupaci[oó]n|federaci[oó]n|associa[cç][aã]o|sindicato|ayuntamiento|juzgado|stowarzyszenie|verband|verein)\b/i; // mejora 024: Spanish, Portuguese, Polish and German names of associations and public bodies
 const isNonFirm = (n) => NON_FIRM.test(n) && !/\b(chambers|partners|funding|llp)\b/i.test(n);
 const OG_IMAGE = ORIGIN + '/og-image.png';
 const MANIFEST_TTL = 10 * 60 * 1000;
@@ -69,7 +69,9 @@ async function sb(path, ctx) {
   const key = new Request('https://jurimatch-edge-cache.internal/' + encodeURIComponent(url));
   const hit = await cache.match(key).catch(() => null); // Mejora 002: a cache error falls back to the database
   if (hit) return hit.json();
-  const r = await fetch(url, { headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch' } });
+  // Mejora 023: a database read that takes over 8 s gives up (the page is then served unchanged).
+  const r = await fetch(url, { headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch' }, signal: AbortSignal.timeout(8000) }).catch(() => null);
+  if (!r) return null;
   if (!r.ok) return null;
   const data = await r.json();
   ctx.waitUntil(cache.put(key, new Response(JSON.stringify(data), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=3600' } })));
@@ -91,7 +93,8 @@ async function sbCount(path, ctx) {
   const key = new Request('https://jurimatch-edge-cache.internal/count/' + encodeURIComponent(url));
   const hit = await cache.match(key).catch(() => null); // Mejora 002: a cache error falls back to the database
   if (hit) return Number(await hit.text());
-  const r = await fetch(url, { method: 'HEAD', headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch', prefer: 'count=exact' } });
+  const r = await fetch(url, { method: 'HEAD', headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch', prefer: 'count=exact' }, signal: AbortSignal.timeout(8000) }).catch(() => null);
+  if (!r) return null;
   const m = (r.headers.get('content-range') || '').match(/\/(\d+)$/);
   if (!m) return null;
   ctx.waitUntil(cache.put(key, new Response(m[1], { headers: { 'cache-control': 'public, max-age=3600' } })));
@@ -197,9 +200,29 @@ function firmBio(f, researched, feesChecked) {
 // Every public firm with a working website (up to 45,000, read 1,000 at a time, each page cached 1 h).
 // Used by the sitemap and by the country directory (mejora 018).
 const ALL_FIRM_COLS = 'id,firm_name,website,source,verified,last_verified_at,domain_checked_at,countries_norm';
-async function allPublicFirms(ctx) {
+async function readAllPublicFirms(ctx) {
   const pages = await Promise.all(Array.from({ length: 45 }, (_, i) => i * 1000).map((o) => sb('lawyers?select=' + ALL_FIRM_COLS + '&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx)));
   return pages.flatMap((x) => x || []);
+}
+// Mejora 020 (7-dic): the whole list is also kept as one copy for 6 h; after 1 h it is still served at once
+// and refreshed in the background, so the directory and the sitemap no longer wait ~7 s every hour.
+async function allPublicFirms(ctx) {
+  const cache = caches.default;
+  const key = new Request('https://jurimatch-edge-cache.internal/all-firms/v1');
+  const hit = await cache.match(key).catch(() => null);
+  const refresh = async () => {
+    const rows = await readAllPublicFirms(ctx);
+    if (rows.length) await cache.put(key, new Response(JSON.stringify({ at: Date.now(), rows }), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=21600' } })).catch(() => {});
+    return rows;
+  };
+  if (hit) {
+    const v = await hit.json().catch(() => null);
+    if (v && Array.isArray(v.rows) && v.rows.length) {
+      if (Date.now() - v.at > 3600e3) ctx.waitUntil(refresh().catch(() => {}));
+      return v.rows;
+    }
+  }
+  return refresh();
 }
 // The firms that get a public page, each once, with its slug (same rules as the sitemap).
 function listedFirms(rows) {
@@ -281,6 +304,8 @@ async function dynamicPage(path, m, ctx) {
       links: [...firmLinksHere, ...pager, { href: '/firms/in', text: 'All countries' }],
       crumbs: [...crumbs, [grp.name + (pg > 1 ? ' (page ' + pg + ')' : ''), path]],
       dir: { path, h1, links: firmLinksHere, pager, back: { href: '/firms/in', text: 'All countries' } },
+      // Mejora 022: the page's list as schema.org ItemList (position, name, URL of each firm page).
+      extraLd: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: h1, url: ORIGIN + path, mainEntity: { '@type': 'ItemList', numberOfItems: grp.firms.length, itemListElement: slice.map(([f, sl], i) => ({ '@type': 'ListItem', position: (pg - 1) * DIR_PER + i + 1, name: String(f.firm_name).trim(), url: ORIGIN + '/firms/' + sl })) } }],
     };
   }
   if ((mm = path.match(/^\/firms\/([a-z0-9-]+)$/))) {
@@ -364,7 +389,7 @@ async function dynamicPage(path, m, ctx) {
       links: [...firmLinks(f, m), ...twins, ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter(Boolean))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
-      extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
+      extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), ...((f.case_types || []).length ? { knowsAbout: (f.case_types || []).slice(0, 8).map((x) => titleCaseLabel(x).toLowerCase()) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
     };
   }
   if ((mm = path.match(/^\/blog\/([a-z0-9-]+)$/))) {

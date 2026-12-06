@@ -1,0 +1,1 @@
+import{r as e}from"./vendor-query-BS8sNufZ-r2.js";import{b as r,u as s}from"./vendor-react-CpGeCVZg-r2.js";const n=()=>{const t=r(),a=s();return e.useEffect(()=>{t(`/auth${a.search}${a.hash}`,{replace:!0})},[t,a.search,a.hash]),null};export{n as default};
