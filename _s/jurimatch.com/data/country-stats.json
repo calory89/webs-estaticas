@@ -1,16 +1,16 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-12-06T20:31:32.265Z",
- "listingCountsAt": "2026-12-06T20:31:24.657Z",
+ "firmIndexAt": "2026-12-06T20:54:34.040Z",
+ "listingCountsAt": "2026-12-06T20:54:26.922Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {
    "slug": "united-states",
    "name": "United States",
    "region": "North America",
-   "handVerifiedFirms": 1214,
-   "handVerifiedOnNoWinNoFeeListings": 577,
+   "handVerifiedFirms": 1215,
+   "handVerifiedOnNoWinNoFeeListings": 578,
    "citiesWithPages": [
     "Atlanta",
     "Boston",
@@ -57,7 +57,7 @@
     "Wilmington"
    ],
    "feeModels": {
-    "contingency-fee": 536,
+    "contingency-fee": 537,
     "no-win-no-fee": 75,
     "litigation-funding": 29
    },
@@ -85,8 +85,8 @@
    "slug": "united-kingdom",
    "name": "United Kingdom",
    "region": "Europe",
-   "handVerifiedFirms": 362,
-   "handVerifiedOnNoWinNoFeeListings": 253,
+   "handVerifiedFirms": 361,
+   "handVerifiedOnNoWinNoFeeListings": 252,
    "citiesWithPages": [
     "London",
     "Edinburgh",
@@ -105,7 +105,7 @@
    ],
    "feeModels": {
     "contingency-fee": 62,
-    "no-win-no-fee": 212,
+    "no-win-no-fee": 211,
     "litigation-funding": 36
    },
    "listedFirms": {
@@ -117,7 +117,7 @@
     "partnership-dispute": 53,
     "employment": 90,
     "real-estate": 78,
-    "personal-injury": 157,
+    "personal-injury": 156,
     "medical-negligence": 84,
     "consumer": 12,
     "intellectual-property": 10,
@@ -132,7 +132,7 @@
    "name": "Spain",
    "region": "Europe",
    "handVerifiedFirms": 422,
-   "handVerifiedOnNoWinNoFeeListings": 72,
+   "handVerifiedOnNoWinNoFeeListings": 71,
    "citiesWithPages": [
     "Madrid",
     "Barcelona",
@@ -141,7 +141,7 @@
    "feeModels": {
     "contingency-fee": 52,
     "no-win-no-fee": 18,
-    "litigation-funding": 8
+    "litigation-funding": 7
    },
    "listedFirms": {
     "contract-dispute": 24,
@@ -614,11 +614,11 @@
    "slug": "poland",
    "name": "Poland",
    "region": "Europe",
-   "handVerifiedFirms": 809,
-   "handVerifiedOnNoWinNoFeeListings": 20,
+   "handVerifiedFirms": 808,
+   "handVerifiedOnNoWinNoFeeListings": 19,
    "citiesWithPages": [],
    "feeModels": {
-    "contingency-fee": 19,
+    "contingency-fee": 18,
     "no-win-no-fee": 1,
     "litigation-funding": 1
    },
@@ -631,11 +631,11 @@
     "partnership-dispute": 3,
     "employment": 5,
     "real-estate": 3,
-    "personal-injury": 7,
+    "personal-injury": 6,
     "medical-negligence": 2,
     "consumer": 8,
     "intellectual-property": 4,
-    "insurance-claims": 4,
+    "insurance-claims": 3,
     "class-actions": 2
    },
    "contractLimitation": "3–6 years"
@@ -867,14 +867,14 @@
    "slug": "argentina",
    "name": "Argentina",
    "region": "Latin America",
-   "handVerifiedFirms": 226,
-   "handVerifiedOnNoWinNoFeeListings": 28,
+   "handVerifiedFirms": 227,
+   "handVerifiedOnNoWinNoFeeListings": 29,
    "citiesWithPages": [
     "Buenos Aires",
     "Córdoba"
    ],
    "feeModels": {
-    "contingency-fee": 19,
+    "contingency-fee": 20,
     "no-win-no-fee": 4,
     "litigation-funding": 2
    },
@@ -968,16 +968,16 @@
    "slug": "panama",
    "name": "Panama",
    "region": "Latin America",
-   "handVerifiedFirms": 71,
-   "handVerifiedOnNoWinNoFeeListings": 13,
+   "handVerifiedFirms": 69,
+   "handVerifiedOnNoWinNoFeeListings": 12,
    "citiesWithPages": [
     "Ciudad de Panamá",
     "Panama City"
    ],
    "feeModels": {
     "contingency-fee": 12,
-    "no-win-no-fee": 2,
-    "litigation-funding": 2
+    "no-win-no-fee": 1,
+    "litigation-funding": 1
    },
    "listedFirms": {
     "contract-dispute": 16,

@@ -55,6 +55,7 @@ Argentina,Buenos Aires,Estudio Turzi,https://jurimatch.com/firms/estudio-turzi,E
 Argentina,Buenos Aires,Feito Abogados,https://jurimatch.com/firms/feito-abogados,Employment claim; Personal injury; Contract dispute,,no,2026-12-03
 Argentina,Buenos Aires,Frascino Estudio Jurídico,https://jurimatch.com/firms/frascino-estudio-juridico,Employment claim; Social security benefits,,no,2026-12-03
 Argentina,Buenos Aires,Frías y Asociados,https://jurimatch.com/firms/frias-y-asociados,Unpaid invoice,,no,2026-12-03
+Argentina,Buenos Aires,Grupo Legal,https://jurimatch.com/firms/grupo-legal,Employment claim; Personal injury,Contingency fee,yes,2026-12-03
 Argentina,Buenos Aires,Leguizamón & Asoc.,https://jurimatch.com/firms/leguizamon-asoc,Employment claim; Personal injury; Medical negligence; Insurance claim; Contract dispute,,no,2026-12-03
 Argentina,Buenos Aires,Mario Vadillo Abogado,https://jurimatch.com/firms/mario-vadillo-abogado,Personal injury; Insurance claim; Consumer claim; Real estate dispute,,no,2026-12-03
 Argentina,Buenos Aires,Marval O'Farrell Mairal,https://jurimatch.com/firms/marval-o-farrell-mairal,Employment claim; Insurance claim; Consumer claim; Contract dispute; Real estate dispute,"Contingency fee; No win, no fee",yes,2026-12-03
@@ -5144,7 +5145,6 @@ Panama,Ciudad de Panamá,Fábrega Molino,https://jurimatch.com/firms/fabrega-mol
 Panama,Ciudad de Panamá,FT International Law Firm,https://jurimatch.com/firms/ft-international-law-firm,Employment claim; Contract dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Garzón & Durán,https://jurimatch.com/firms/garzon-duran,Employment claim; Consumer claim; Contract dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Gavrilidis Abogados,https://jurimatch.com/firms/gavrilidis-abogados,Employment claim; Medical negligence; Contract dispute; Real estate dispute,,no,2026-12-03
-Panama,Ciudad de Panamá,Grupo Legal,https://jurimatch.com/firms/grupo-legal,Unpaid invoice,,no,2026-12-03
 Panama,Ciudad de Panamá,GZ Asociados,https://jurimatch.com/firms/gz-asociados,Employment claim,,no,2026-12-03
 Panama,Ciudad de Panamá,"Icaza, González-Ruiz & Alemán",https://jurimatch.com/firms/icaza-gonzalez-ruiz-aleman,Employment claim; Social security benefits; Insurance claim; Consumer claim; Contract dispute; Real estate dispute,Conditional fee agreement (CFA); Contingency fee,yes,2026-12-03
 Panama,Ciudad de Panamá,JSF & Asociados,https://jurimatch.com/firms/jsf-asociados,Social security benefits; Insurance claim; Real estate dispute,,no,2026-12-03
@@ -5160,7 +5160,6 @@ Panama,Ciudad de Panamá,Mi Abogado en Panamá,https://jurimatch.com/firms/mi-ab
 Panama,Ciudad de Panamá,Molina y Asociados,https://jurimatch.com/firms/molina-y-asociados,Employment claim; Insurance claim; Contract dispute; Real estate dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Mónica Castillo Abogados,https://jurimatch.com/firms/monica-castillo-abogados,Employment claim; Insurance claim; Contract dispute; Real estate dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Morán Rodríguez Abogados,https://jurimatch.com/firms/moran-rodriguez-abogados,Employment claim; Real estate dispute,,no,2026-12-03
-Panama,Ciudad de Panamá,Morgan & Morgan,https://jurimatch.com/firms/morgan-morgan,Employment claim; Insurance claim; Consumer claim; Contract dispute; Real estate dispute,"No win, no fee; Litigation funding",yes,2026-12-03
 Panama,Ciudad de Panamá,MYD Law,https://jurimatch.com/firms/myd-law,Employment claim; Real estate dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Panalegal & Co,https://jurimatch.com/firms/panalegal-co,Employment claim; Contract dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Panama GS Abogados,https://jurimatch.com/firms/panama-gs-abogados,Employment claim; Social security benefits; Contract dispute; Real estate dispute; Fraud,,no,2026-12-03
@@ -5404,7 +5403,6 @@ Poland,Katowice,Kancelaria Adwokacka Adwokat Paweł Walkowski,https://jurimatch.
 Poland,Katowice,Kancelaria Adwokacka Łukasz Oleś,https://jurimatch.com/firms/kancelaria-adwokacka-ukasz-oles,Personal injury; Medical negligence; Consumer claim; Employment claim; Insurance claim; Contract dispute,,no,2026-12-03
 Poland,Katowice,Kancelaria Adwokacka Olga Zubrzycka-Staniczek,https://jurimatch.com/firms/kancelaria-adwokacka-olga-zubrzycka-staniczek,Personal injury; Employment claim; Contract dispute; Real estate dispute,,no,2026-12-03
 Poland,Katowice,Kancelaria Chmielniak Adwokaci,https://jurimatch.com/firms/kancelaria-chmielniak-adwokaci,Personal injury; Medical negligence; Contract dispute,,no,2026-12-03
-Poland,Katowice,Kancelaria Meritum,https://jurimatch.com/firms/kancelaria-meritum,Personal injury; Insurance claim,Commission on recovery,yes,2026-11-01
 Poland,Katowice,Kancelaria Prawa Pracy Katowice,https://jurimatch.com/firms/kancelaria-prawa-pracy-katowice,Personal injury; Employment claim; Contract dispute,,no,2026-12-03
 Poland,Katowice,Kancelaria Radcy Prawnego Adriana Dzwonka,https://jurimatch.com/firms/kancelaria-radcy-prawnego-adriana-dzwonka,Contract dispute; Real estate dispute,,no,2026-12-03
 Poland,Katowice,Kancelaria Radcy Prawnego Rafał Kolano,https://jurimatch.com/firms/kancelaria-radcy-prawnego-rafa-kolano,Personal injury; Employment claim; Contract dispute; Real estate dispute,,no,2026-12-03
@@ -6888,7 +6886,7 @@ Spain,"Logroño, La Rioja",Mingo de Miguel & Jalón Abogados,https://jurimatch.c
 Spain,"Logroño, La Rioja",Novalex Abogados,https://jurimatch.com/firms/novalex-abogados,Consumer claim,,no,2026-12-02
 Spain,"Loja, Andalucía",Beatriz Gámiz Castillo Abogada,https://jurimatch.com/firms/beatriz-gamiz-castillo-abogada,Employment claim; Consumer claim,,no,2026-12-02
 Spain,Madrid,Abogados Lesiones,https://jurimatch.com/firms/abogados-lesiones,Personal injury,,yes,2026-11-01
-Spain,Madrid,Claimbnb,https://jurimatch.com/firms/claimbnb,Contract dispute; Partnership dispute; Class action,Litigation funding,yes,2026-10-06
+Spain,Madrid,Claimbnb,https://jurimatch.com/firms/claimbnb,Contract dispute,,no,2026-11-01
 Spain,Madrid,DMD Asesores,https://jurimatch.com/firms/dmd-asesores,Consumer claim,,no,2026-11-01
 Spain,Madrid,El Cobrador del Frac,https://jurimatch.com/firms/el-cobrador-del-frac,Unpaid invoice,,no,2026-12-03
 Spain,Madrid,Equity & Law (Picado Gestión),https://jurimatch.com/firms/equity-law-picado-gestion,Class action; Contract dispute,Litigation funding,yes,2026-10-06
@@ -8005,7 +8003,6 @@ United Kingdom,Guildford,Stevens & Bolton,https://jurimatch.com/firms/stevens-bo
 United Kingdom,Hartlepool,Tilly Bailey & Irvine,https://jurimatch.com/firms/tilly-bailey-irvine,Personal injury; Medical negligence; Employment claim; Professional negligence; Contract dispute; Unpaid invoice,"No win, no fee",yes,2026-12-02
 United Kingdom,Huddersfield,Chadwick Lawrence,https://jurimatch.com/firms/chadwick-lawrence,Personal injury; Medical negligence; Employment claim; Professional negligence; Contract dispute; Real estate dispute; Unpaid invoice,"No win, no fee",yes,2026-12-02
 United Kingdom,Huddersfield,Ramsdens Solicitors,https://jurimatch.com/firms/ramsdens-solicitors,Personal injury; Medical negligence,"No win, no fee",yes,2026-11-01
-United Kingdom,Hull,Hamers Solicitors,https://jurimatch.com/firms/hamers-solicitors,Personal injury,"No win, no fee",yes,2026-11-01
 United Kingdom,Hull,Williamsons Solicitors,https://jurimatch.com/firms/williamsons-solicitors,Personal injury,"No win, no fee",yes,2026-11-01
 United Kingdom,Ipswich,Prettys,https://jurimatch.com/firms/prettys,Personal injury; Employment claim; Professional negligence; Contract dispute; Real estate dispute; Partnership dispute,"Conditional fee agreement (CFA); No win, no fee",yes,2026-12-02
 United Kingdom,Kettering,Wilson Browne Solicitors,https://jurimatch.com/firms/wilson-browne-solicitors,Contract dispute; Professional negligence,"No win, no fee; Contingency fee; Hybrid (fixed fee plus success fee)",yes,2026-10-06
@@ -9101,6 +9098,7 @@ United States,Orlando,HF Holdings,https://jurimatch.com/firms/hf-holdings,Unpaid
 United States,"Orlando, Florida",Bogin Munns & Munns,https://jurimatch.com/firms/bogin-munns-munns,Personal injury; Medical negligence; Employment claim,,no,2026-12-02
 United States,"Orlando, Florida",Colling Gilbert Wright & Carter,https://jurimatch.com/firms/colling-gilbert-wright-carter,Personal injury; Medical negligence; Class action; Insurance claim; Investment fraud; Contract dispute,Contingency fee,yes,2026-12-02
 United States,"Orlando, Florida",Dan Newlin Injury Attorneys,https://jurimatch.com/firms/dan-newlin-injury-attorneys,Personal injury,Pay nothing until we win,no,2026-11-01
+United States,"Orlando, Florida",Morgan & Morgan,https://jurimatch.com/firms/morgan-morgan,Personal injury; Medical negligence; Class action; Employment claim; Insurance claim; Contract dispute,Contingency fee,yes,2026-12-02
 United States,"Orlando, Florida",Newsome Melton,https://jurimatch.com/firms/newsome-melton,Personal injury; Class action; Contract dispute,,no,2026-12-02
 United States,"Painesville, Ohio",Dworken & Bernstein,https://jurimatch.com/firms/dworken-bernstein,Personal injury; Employment claim; Contract dispute; Class action,,no,2026-12-02
 United States,"Palm Bay, Florida",Alpizar Law,https://jurimatch.com/firms/alpizar-law,Personal injury; Medical negligence; Insurance claim,Contingency fee,yes,2026-12-02
