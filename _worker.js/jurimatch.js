@@ -278,6 +278,28 @@ function countryGroups(listed) {
   return g;
 }
 
+// Mejora 045 (7-dic): slug -> firm from the cached list of all public firms (the same slugs as the sitemap),
+// kept in the isolate for 10 minutes. A profile then needs one database read by id instead of the name search
+// (up to ten reads; 2-3 s when nothing was cached). The name search stays as the fallback.
+let firmIx = null;
+let firmIxAt = 0;
+async function firmIndex(ctx) {
+  if (firmIx && Date.now() - firmIxAt < 600e3) return firmIx;
+  const rows = await allPublicFirms(ctx);
+  if (!rows.length) return firmIx;
+  const bySlug = new Map();
+  const byBase = new Map();
+  for (const [f, s] of firmSlugs(rows)) {
+    if (!bySlug.has(s)) bySlug.set(s, f);
+    const b = slugify(f.firm_name);
+    if (!byBase.has(b)) byBase.set(b, []);
+    byBase.get(b).push([f, s]);
+  }
+  firmIx = { bySlug, byBase };
+  firmIxAt = Date.now();
+  return firmIx;
+}
+
 // Mejora 001 (7-dic): the finished firm or blog page is kept at the edge for an hour, so a crawler or a
 // visitor does not wait for the name lookup again (it read up to ten database pages; 2.3 s on 6-dic).
 // "Database unreachable" (null) is never kept.
@@ -359,15 +381,24 @@ async function dynamicPage(path, m, ctx) {
       return rows;
     };
     const pick = (rows) => { if (!rows) return null; const map = firmSlugs(rows); for (const [r, s] of map) if (s === slug) return { f: r, map }; return null; };
-    let rows = await findRows(all);
-    if (!rows) return null; // database unreachable: serve the page unchanged
-    let hit = pick(rows);
-    // A page of a firm that shares its name: the slug ends with its website (two to five words).
-    for (let k = 2; !hit && k <= 5 && all.length - k >= 1; k++) hit = pick(await findRows(all.slice(0, all.length - k)));
+    let hit = null;
+    const ix = await firmIndex(ctx).catch(() => null);
+    const known = ix && ix.bySlug.get(slug);
+    if (known) {
+      const one = await sb('lawyers?select=' + PROFILE_COLS + '&id=eq.' + encodeURIComponent(known.id) + '&status=eq.active&limit=1', ctx);
+      if (one && one[0]) hit = { f: one[0], map: new Map(ix.byBase.get(slugify(known.firm_name)) || []) };
+    }
+    if (!hit) {
+      const rows = await findRows(all);
+      if (!rows) return null; // database unreachable: serve the page unchanged
+      hit = pick(rows);
+      // A page of a firm that shares its name: the slug ends with its website (two to five words).
+      for (let k = 2; !hit && k <= 5 && all.length - k >= 1; k++) hit = pick(await findRows(all.slice(0, all.length - k)));
+    }
     if (!hit || badName(hit.f.firm_name)) return isEs ? { t: 'Despacho no encontrado | JuriMatch', d: 'Esta ficha de despacho no está disponible.', noindex: true, status: 404, lang: 'es' } : { t: 'Firm not found | JuriMatch', d: 'This firm profile is not available.', noindex: true, status: 404 };
     const f = hit.f;
     // Other firms with the same name, linked from each other's page.
-    const twins = [...hit.map].filter(([r, s]) => r !== f && slugify(r.firm_name) === slugify(f.firm_name)).map(([r, s]) => ({ href: (isEs ? '/es/despachos/' : '/firms/') + s, text: r.firm_name + ' (' + domSlug(r.website).replace(/-/g, '.') + ')' }));
+    const twins = [...hit.map].filter(([r, s]) => r !== f && r.id !== f.id && slugify(r.firm_name) === slugify(f.firm_name)).map(([r, s]) => ({ href: (isEs ? '/es/despachos/' : '/firms/') + s, text: r.firm_name + ' (' + domSlug(r.website).replace(/-/g, '.') + ')' }));
     const hand = isHand(f);
     // Firms researched in Nov 2026: their own site says they charge only on a win (quote and page kept).
     const researched = !hand && f.source === RESEARCH;
