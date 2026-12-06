@@ -138,8 +138,14 @@ function firmLinks(f, m) {
   const pages = (m && m.pages) || {};
   const out = [];
   const add = (href, text) => { if (pages[href] && !out.some((x) => x.href === href) && out.length < 10) out.push({ href, text }); };
-  const types = (f.case_types || []).map((x) => String(x).replace(/_/g, '-')).slice(0, 6);
-  const countries = (f.countries_served || []).map((c) => slugify(c)).slice(0, 3);
+  // Mejora 091 (7-dic): case types and countries as they are written in the records ("personal injury",
+  // "employment disputes", "United Kingdom") resolved with the manifest's own aliases. Before, only
+  // "personal_injury"-style values matched, so most profiles linked to no listing page.
+  const A = (m && m.aliases) || {};
+  const typeOf = (x) => { const k = slugify(String(x).replace(/_/g, ' ')); return pages['/lawyers/' + k] ? k : (A.type || {})[k] || null; };
+  const countryOf = (x) => { const k = slugify(x); return (A.country || {})[k] || k; };
+  const types = [...new Set((f.case_types || []).map(typeOf).filter(Boolean))].slice(0, 6);
+  const countries = [...new Set((f.countries_served || []).map(countryOf).filter(Boolean))].slice(0, 3);
   for (const t of types) for (const c of countries) add('/lawyers/' + t + '/' + c, (pages['/lawyers/' + t + '/' + c] || {}).h1 || '');
   for (const c of countries) add('/countries/' + c, (pages['/countries/' + c] || {}).h1 || '');
   for (const t of types) add('/lawyers/' + t, (pages['/lawyers/' + t] || {}).h1 || '');
@@ -310,7 +316,7 @@ async function firmIndex(ctx) {
 // Mejora 001 (7-dic): the finished firm or blog page is kept at the edge for an hour, so a crawler or a
 // visitor does not wait for the name lookup again (it read up to ten database pages; 2.3 s on 6-dic).
 // "Database unreachable" (null) is never kept.
-const PAGE_V = 'w2';
+const PAGE_V = 'w3';
 export async function cachedDynamicPage(path, m, ctx) {
   // Mejora 072: the key carries the build date and a version of this code, so a publish that changes the pages
   // is not hidden behind an hour of old copies.
@@ -538,7 +544,9 @@ async function dynamicPage(path, m, ctx) {
           { q: '¿' + name + ' trabaja a éxito (sin cobrar si no gana)?', a: quote ? 'En su propia web ' + name + ' dice: «' + quote + '» Pida las condiciones por escrito antes de firmar.' : 'JuriMatch no ha confirmado las condiciones de honorarios de ' + name + '. Pregunte al despacho por escrito si acepta su caso a éxito.' },
           ...(hostOf(f.website) ? [{ q: '¿Cómo contacto con ' + name + '?', a: 'A través de su web, ' + hostOf(f.website) + ', o describa su caso en JuriMatch y lo enviamos a despachos que llevan ese tipo de caso.' }] : []),
         ],
-        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...twins, ...sibLinks(true), ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
+        // Mejora 090: the Spanish listing pages for the firm's case types and countries (the Spanish pair of each
+        // English listing the English profile links to, when it exists).
+        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...firmLinks(f, m).map((l) => { const pg = ((m && m.pages) || {})[l.href]; const es = pg && (pg.alt || []).find((a) => a.hreflang === 'es'); const ep = es && es.href.replace(ORIGIN, ''); const ePg = ep && m.pages[ep]; return ePg && ePg.h1 ? { href: ep, text: ePg.h1 } : null; }).filter(Boolean), ...twins, ...sibLinks(true), ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
         crumbs: [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], [name, path]],
         boot: { slug, firm: f },
         extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', '@id': ORIGIN + enPath + '#firm', mainEntityOfPage: ORIGIN + path, ...(f.logo_url ? { logo: f.logo_url, image: f.logo_url } : {}), ...(hand && f.fee_model_verified ? { priceRange: 'Sin éxito no se cobra' } : {}), name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
