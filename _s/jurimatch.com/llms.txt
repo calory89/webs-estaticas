@@ -103,7 +103,7 @@
 - [Contract dispute lawyers in Amsterdam, Netherlands](https://jurimatch.com/lawyers/contract-dispute/netherlands/amsterdam): 15 hand-verified firms
 - [Contract dispute lawyers in Auckland, New Zealand](https://jurimatch.com/lawyers/contract-dispute/new-zealand/auckland): 6 hand-verified firms
 - [Contract dispute lawyers in Oslo, Norway](https://jurimatch.com/lawyers/contract-dispute/norway/oslo): 13 hand-verified firms
-- [Contract dispute lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/contract-dispute/panama/ciudad-de-panama): 6 hand-verified firms
+- [Contract dispute lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/contract-dispute/panama/ciudad-de-panama): 7 hand-verified firms
 - [Contract dispute lawyers in Lisbon, Portugal](https://jurimatch.com/lawyers/contract-dispute/portugal/lisbon): 13 hand-verified firms
 - [Contract dispute lawyers in Jeddah, Saudi Arabia](https://jurimatch.com/lawyers/contract-dispute/saudi-arabia/jeddah): 5 hand-verified firms
 - [Contract dispute lawyers in Riyadh, Saudi Arabia](https://jurimatch.com/lawyers/contract-dispute/saudi-arabia/riyadh): 11 hand-verified firms
@@ -111,7 +111,7 @@
 - [Contract dispute lawyers in Durban, South Africa](https://jurimatch.com/lawyers/contract-dispute/south-africa/durban): 8 hand-verified firms
 - [Contract dispute lawyers in Johannesburg, South Africa](https://jurimatch.com/lawyers/contract-dispute/south-africa/johannesburg): 10 hand-verified firms
 - [Contract dispute lawyers in Pretoria, South Africa](https://jurimatch.com/lawyers/contract-dispute/south-africa/pretoria): 7 hand-verified firms
-- [Contract dispute lawyers in Madrid, Spain](https://jurimatch.com/lawyers/contract-dispute/spain/madrid): 7 hand-verified firms
+- [Contract dispute lawyers in Madrid, Spain](https://jurimatch.com/lawyers/contract-dispute/spain/madrid): 8 hand-verified firms
 - [Contract dispute lawyers in Stockholm, Sweden](https://jurimatch.com/lawyers/contract-dispute/sweden/stockholm): 12 hand-verified firms
 - [Contract dispute lawyers in Zurich, Switzerland](https://jurimatch.com/lawyers/contract-dispute/switzerland/zurich): 8 hand-verified firms
 - [Contract dispute lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/contract-dispute/turkey/istanbul): 41 hand-verified firms
@@ -139,7 +139,7 @@
 - [Employment claim lawyers in Amsterdam, Netherlands](https://jurimatch.com/lawyers/employment/netherlands/amsterdam): 8 hand-verified firms
 - [Employment claim lawyers in Auckland, New Zealand](https://jurimatch.com/lawyers/employment/new-zealand/auckland): 5 hand-verified firms
 - [Employment claim lawyers in Oslo, Norway](https://jurimatch.com/lawyers/employment/norway/oslo): 8 hand-verified firms
-- [Employment claim lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/employment/panama/ciudad-de-panama): 5 hand-verified firms
+- [Employment claim lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/employment/panama/ciudad-de-panama): 6 hand-verified firms
 - [Employment claim lawyers in Lisbon, Portugal](https://jurimatch.com/lawyers/employment/portugal/lisbon): 5 hand-verified firms
 - [Employment claim lawyers in Riyadh, Saudi Arabia](https://jurimatch.com/lawyers/employment/saudi-arabia/riyadh): 9 hand-verified firms
 - [Employment claim lawyers in Cape Town, South Africa](https://jurimatch.com/lawyers/employment/south-africa/cape-town): 7 hand-verified firms
@@ -170,6 +170,7 @@
 - [Insurance claim lawyers in Amsterdam, Netherlands](https://jurimatch.com/lawyers/insurance-claims/netherlands/amsterdam): 6 hand-verified firms
 - [Insurance claim lawyers in Auckland, New Zealand](https://jurimatch.com/lawyers/insurance-claims/new-zealand/auckland): 5 hand-verified firms
 - [Insurance claim lawyers in Christchurch, New Zealand](https://jurimatch.com/lawyers/insurance-claims/new-zealand/christchurch): 5 hand-verified firms
+- [Insurance claim lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/insurance-claims/panama/ciudad-de-panama): 5 hand-verified firms
 - [Insurance claim lawyers in Lisbon, Portugal](https://jurimatch.com/lawyers/insurance-claims/portugal/lisbon): 7 hand-verified firms
 - [Insurance claim lawyers in Barcelona, Spain](https://jurimatch.com/lawyers/insurance-claims/spain/barcelona): 8 hand-verified firms
 - [Insurance claim lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/insurance-claims/turkey/istanbul): 19 hand-verified firms
@@ -248,7 +249,7 @@
 - [Real estate dispute lawyers in Kuala Lumpur, Malaysia](https://jurimatch.com/lawyers/real-estate/malaysia/kuala-lumpur): 12 hand-verified firms
 - [Real estate dispute lawyers in Amsterdam, Netherlands](https://jurimatch.com/lawyers/real-estate/netherlands/amsterdam): 8 hand-verified firms
 - [Real estate dispute lawyers in Oslo, Norway](https://jurimatch.com/lawyers/real-estate/norway/oslo): 6 hand-verified firms
-- [Real estate dispute lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/real-estate/panama/ciudad-de-panama): 6 hand-verified firms
+- [Real estate dispute lawyers in Ciudad de Panamá, Panama](https://jurimatch.com/lawyers/real-estate/panama/ciudad-de-panama): 7 hand-verified firms
 - [Real estate dispute lawyers in Riyadh, Saudi Arabia](https://jurimatch.com/lawyers/real-estate/saudi-arabia/riyadh): 5 hand-verified firms
 - [Real estate dispute lawyers in İstanbul, Turkey](https://jurimatch.com/lawyers/real-estate/turkey/istanbul): 9 hand-verified firms
 - [Real estate dispute lawyers in London, United Kingdom](https://jurimatch.com/lawyers/real-estate/united-kingdom/london): 17 hand-verified firms

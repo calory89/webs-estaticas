@@ -2,7 +2,7 @@
  "license": "CC BY 4.0",
  "attribution": "JuriMatch, jurimatch.com",
  "source": "https://jurimatch.com/open-data",
- "generatedAt": "2026-12-06T20:55:09.684Z",
+ "generatedAt": "2026-12-06T21:45:09.212Z",
  "count": 14199,
  "firms": [
   {
@@ -12704,23 +12704,23 @@
   {
    "name": "AG Abogados",
    "category": "litigation_firm",
-   "homeCountry": "ecuador",
-   "countriesServed": [
-    "Ecuador"
-   ],
-   "feeModel": null,
-   "website": "https://www.agabogados.ec/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "AG Abogados",
-   "category": "litigation_firm",
    "homeCountry": "paraguay",
    "countriesServed": [
     "Paraguay"
    ],
    "feeModel": null,
    "website": "https://agabogados.com.py/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "AG Abogados",
+   "category": "litigation_firm",
+   "homeCountry": "ecuador",
+   "countriesServed": [
+    "Ecuador"
+   ],
+   "feeModel": null,
+   "website": "https://www.agabogados.ec/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -17063,23 +17063,23 @@
   {
    "name": "AM Law Firm",
    "category": "litigation_firm",
-   "homeCountry": "armenia",
-   "countriesServed": [
-    "Armenia"
-   ],
-   "feeModel": null,
-   "website": "https://am.am/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "AM Law Firm",
-   "category": "litigation_firm",
    "homeCountry": "lithuania",
    "countriesServed": [
     "Lithuania"
    ],
    "feeModel": null,
    "website": "https://www.amlaw.lt/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "AM Law Firm",
+   "category": "litigation_firm",
+   "homeCountry": "armenia",
+   "countriesServed": [
+    "Armenia"
+   ],
+   "feeModel": null,
+   "website": "https://am.am/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -41794,9 +41794,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
-   "website": "https://claimbnb.com",
-   "lastChecked": "2026-11-01"
+   "feeModel": "Non-recourse funding, file viable claims at no cost",
+   "website": "https://claimbnb.es/",
+   "lastChecked": "2026-10-06"
   },
   {
    "name": "Claimbnb",
@@ -41805,9 +41805,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Non-recourse funding, file viable claims at no cost",
-   "website": "https://claimbnb.es/",
-   "lastChecked": "2026-10-06"
+   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
+   "website": "https://claimbnb.com",
+   "lastChecked": "2026-11-01"
   },
   {
    "name": "ClaimLion Law",
@@ -96211,23 +96211,23 @@
   {
    "name": "Lex Group",
    "category": "litigation_firm",
-   "homeCountry": "canada",
-   "countriesServed": [
-    "Canada"
-   ],
-   "feeModel": "up to this class action since our firm is only paid on a contingency basis from the potential compensation recovered in this",
-   "website": "https://www.lexgroup.ca/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Lex Group",
-   "category": "litigation_firm",
    "homeCountry": "bulgaria",
    "countriesServed": [
     "Bulgaria"
    ],
    "feeModel": null,
    "website": "https://lexgroup.bg/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Lex Group",
+   "category": "litigation_firm",
+   "homeCountry": "canada",
+   "countriesServed": [
+    "Canada"
+   ],
+   "feeModel": "up to this class action since our firm is only paid on a contingency basis from the potential compensation recovered in this",
+   "website": "https://www.lexgroup.ca/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -109068,17 +109068,6 @@
   },
   {
    "name": "Morgan & Morgan",
-   "category": "full_service",
-   "homeCountry": "panama",
-   "countriesServed": [
-    "Panama"
-   ],
-   "feeModel": null,
-   "website": "https://morimor.com/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Morgan & Morgan",
    "category": "litigation_firm",
    "homeCountry": "united states",
    "countriesServed": [
@@ -109087,6 +109076,17 @@
    "feeModel": null,
    "website": "https://www.forthepeople.com/",
    "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Morgan & Morgan",
+   "category": "full_service",
+   "homeCountry": "panama",
+   "countriesServed": [
+    "Panama"
+   ],
+   "feeModel": null,
+   "website": "https://morimor.com/",
+   "lastChecked": "2026-12-03"
   },
   {
    "name": "Morgan Coakle",
@@ -153075,23 +153075,23 @@
   {
    "name": "Williams & Associates",
    "category": "litigation_firm",
-   "homeCountry": "south africa",
-   "countriesServed": [
-    "South Africa"
-   ],
-   "feeModel": null,
-   "website": "https://willaw.co.za/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Williams & Associates",
-   "category": "litigation_firm",
    "homeCountry": "panama",
    "countriesServed": [
     "Panama"
    ],
    "feeModel": null,
    "website": "https://williamslawpanama.com/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Williams & Associates",
+   "category": "litigation_firm",
+   "homeCountry": "south africa",
+   "countriesServed": [
+    "South Africa"
+   ],
+   "feeModel": null,
+   "website": "https://willaw.co.za/",
    "lastChecked": "2026-12-03"
   },
   {

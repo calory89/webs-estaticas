@@ -1,16 +1,16 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-12-06T20:54:34.040Z",
- "listingCountsAt": "2026-12-06T20:54:26.922Z",
+ "firmIndexAt": "2026-12-06T21:44:34.779Z",
+ "listingCountsAt": "2026-12-06T21:44:23.263Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {
    "slug": "united-states",
    "name": "United States",
    "region": "North America",
-   "handVerifiedFirms": 1215,
-   "handVerifiedOnNoWinNoFeeListings": 578,
+   "handVerifiedFirms": 1214,
+   "handVerifiedOnNoWinNoFeeListings": 577,
    "citiesWithPages": [
     "Atlanta",
     "Boston",
@@ -57,7 +57,7 @@
     "Wilmington"
    ],
    "feeModels": {
-    "contingency-fee": 537,
+    "contingency-fee": 536,
     "no-win-no-fee": 75,
     "litigation-funding": 29
    },
@@ -132,7 +132,7 @@
    "name": "Spain",
    "region": "Europe",
    "handVerifiedFirms": 422,
-   "handVerifiedOnNoWinNoFeeListings": 71,
+   "handVerifiedOnNoWinNoFeeListings": 72,
    "citiesWithPages": [
     "Madrid",
     "Barcelona",
@@ -141,7 +141,7 @@
    "feeModels": {
     "contingency-fee": 52,
     "no-win-no-fee": 18,
-    "litigation-funding": 7
+    "litigation-funding": 8
    },
    "listedFirms": {
     "contract-dispute": 24,
@@ -431,7 +431,7 @@
    "slug": "austria",
    "name": "Austria",
    "region": "Europe",
-   "handVerifiedFirms": 161,
+   "handVerifiedFirms": 160,
    "handVerifiedOnNoWinNoFeeListings": 26,
    "citiesWithPages": [
     "Vienna"
@@ -968,16 +968,16 @@
    "slug": "panama",
    "name": "Panama",
    "region": "Latin America",
-   "handVerifiedFirms": 69,
-   "handVerifiedOnNoWinNoFeeListings": 12,
+   "handVerifiedFirms": 70,
+   "handVerifiedOnNoWinNoFeeListings": 13,
    "citiesWithPages": [
     "Ciudad de Panamá",
     "Panama City"
    ],
    "feeModels": {
     "contingency-fee": 12,
-    "no-win-no-fee": 1,
-    "litigation-funding": 1
+    "no-win-no-fee": 2,
+    "litigation-funding": 2
    },
    "listedFirms": {
     "contract-dispute": 16,
@@ -1227,15 +1227,15 @@
    "slug": "india",
    "name": "India",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 325,
-   "handVerifiedOnNoWinNoFeeListings": 58,
+   "handVerifiedFirms": 326,
+   "handVerifiedOnNoWinNoFeeListings": 59,
    "citiesWithPages": [
     "New Delhi",
     "Mumbai"
    ],
    "feeModels": {
-    "contingency-fee": 43,
-    "no-win-no-fee": 14,
+    "contingency-fee": 44,
+    "no-win-no-fee": 15,
     "litigation-funding": 18
    },
    "listedFirms": {
