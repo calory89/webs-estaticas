@@ -79,7 +79,7 @@ async function sb(path, ctx) {
 const FIRM_COLS = 'id,firm_name,description,category,typical_model,countries_served,case_types,source,website,last_verified_at,verification_source_url';
 // T3 (27-nov): the profile page gets the same public columns the app reads (useFirmProfile.ts FIRM_PROFILE_FULL_COLS),
 // handed to the app in window.__JM_FIRM so the profile renders without waiting for its own database read.
-const PROFILE_COLS = FIRM_COLS + ',jurisdictions,specialties,fee_models,verified,fee_model_verified,logo_url,min_claim_size,min_claim_threshold,domain_checked_at,domain_resolves,listing_tier';
+const PROFILE_COLS = FIRM_COLS + ',countries_norm,jurisdictions,specialties,fee_models,verified,fee_model_verified,logo_url,min_claim_size,min_claim_threshold,domain_checked_at,domain_resolves,listing_tier';
 // Hand-verified = fee terms confirmed by our team on the firm's own site, less than 12 months ago.
 const isHand = (f) => f.source === CURATED && !!f.last_verified_at && Date.now() - Date.parse(f.last_verified_at) < 365 * 864e5;
 const pgArr = (vals) => '{' + vals.map((v) => '"' + String(v).replace(/(["\\])/g, '\\$1') + '"').join(',') + '}';
@@ -194,6 +194,41 @@ function firmBio(f, researched, feesChecked) {
   return p;
 }
 
+// Every public firm with a working website (up to 45,000, read 1,000 at a time, each page cached 1 h).
+// Used by the sitemap and by the country directory (mejora 018).
+const ALL_FIRM_COLS = 'id,firm_name,website,source,verified,last_verified_at,domain_checked_at,countries_norm';
+async function allPublicFirms(ctx) {
+  const pages = await Promise.all(Array.from({ length: 45 }, (_, i) => i * 1000).map((o) => sb('lawyers?select=' + ALL_FIRM_COLS + '&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx)));
+  return pages.flatMap((x) => x || []);
+}
+// The firms that get a public page, each once, with its slug (same rules as the sitemap).
+function listedFirms(rows) {
+  const out = [];
+  const seen = new Set();
+  for (const [f, s] of firmSlugs(rows || [])) {
+    const checked = isHand(f) || f.source === RESEARCH;
+    if (seen.has(s) || badName(f.firm_name) || (!checked && isNonFirm(f.firm_name))) continue;
+    seen.add(s);
+    out.push([f, s]);
+  }
+  return out;
+}
+const countryName = (n) => String(n || '').trim().replace(/\b[a-z]/g, (x) => x.toUpperCase()).replace(/\b(And|Of|The)\b/g, (x) => x.toLowerCase());
+const DIR_PER = 200;
+// Mejora 018 (7-dic): firms grouped by country, 200 per page, so every firm page is reachable from the site
+// through ordinary links (until now only the sitemap pointed to the 18,000 indexed firms).
+function countryGroups(listed) {
+  const g = new Map();
+  for (const [f, s] of listed) for (const c of new Set((f.countries_norm || []).map((x) => String(x).trim().toLowerCase()).filter(Boolean))) {
+    const k = slugify(c);
+    if (!k) continue;
+    if (!g.has(k)) g.set(k, { name: countryName(c), firms: [] });
+    g.get(k).firms.push([f, s]);
+  }
+  for (const v of g.values()) v.firms.sort((a, b) => String(a[0].firm_name).localeCompare(String(b[0].firm_name)));
+  return g;
+}
+
 // Mejora 001 (7-dic): the finished firm or blog page is kept at the edge for an hour, so a crawler or a
 // visitor does not wait for the name lookup again (it read up to ten database pages; 2.3 s on 6-dic).
 // "Database unreachable" (null) is never kept.
@@ -209,6 +244,45 @@ export async function cachedDynamicPage(path, m, ctx) {
 
 async function dynamicPage(path, m, ctx) {
   let mm;
+  if ((mm = path.match(/^\/firms\/in(?:\/([a-z0-9-]+)(?:\/(\d+))?)?$/))) {
+    const rows = await allPublicFirms(ctx);
+    if (!rows.length) return null; // database unreachable: serve the page unchanged
+    const groups = countryGroups(listedFirms(rows));
+    const crumbs = [['Home', '/'], ['Firms', '/firms'], ['Firms by country', '/firms/in']];
+    if (!mm[1]) {
+      const list = [...groups.entries()].sort((a, b) => b[1].firms.length - a[1].firms.length || a[1].name.localeCompare(b[1].name));
+      const n = list.reduce((a, [, v]) => a + v.firms.length, 0);
+      return {
+        t: 'Law Firms by Country: ' + list.length + ' Countries | JuriMatch',
+        d: 'Law firms, litigation funders and asset tracers listed on JuriMatch, by country: ' + list.slice(0, 6).map(([, v]) => v.name).join(', ') + ' and more. Each firm has its own page with client reviews.',
+        h1: 'Law firms by country',
+        lead: 'Every firm with a public page on JuriMatch, grouped by the countries it works in (' + list.length + ' countries). A firm that works in several countries is listed under each.',
+        links: list.map(([k, v]) => ({ href: '/firms/in/' + k, text: v.name + ' (' + v.firms.length + ')' })),
+        crumbs,
+        dir: { path, h1: 'Law firms by country', links: list.map(([k, v]) => ({ href: '/firms/in/' + k, text: v.name + ' (' + v.firms.length + ')' })) },
+      };
+    }
+    const grp = groups.get(mm[1]);
+    const pages = grp ? Math.ceil(grp.firms.length / DIR_PER) : 0;
+    const pg = mm[2] ? Number(mm[2]) : 1;
+    if (!grp || pg < 1 || pg > pages || mm[2] === '1') return { t: 'Page not found | JuriMatch', d: 'This page is not available.', noindex: true, status: 404 };
+    const slice = grp.firms.slice((pg - 1) * DIR_PER, pg * DIR_PER);
+    const where = bioCountry(grp.name);
+    const pager = [];
+    if (pg > 1) pager.push({ href: '/firms/in/' + mm[1] + (pg === 2 ? '' : '/' + (pg - 1)), text: 'Previous page' });
+    if (pg < pages) pager.push({ href: '/firms/in/' + mm[1] + '/' + (pg + 1), text: 'Next page' });
+    const firmLinksHere = slice.map(([f, s]) => ({ href: '/firms/' + s, text: String(f.firm_name).trim() }));
+    const h1 = 'Law firms in ' + where + (pages > 1 ? ' (page ' + pg + ' of ' + pages + ')' : '');
+    return {
+      t: (() => { const b = 'Law Firms in ' + grp.name + (pg > 1 ? ', Page ' + pg : ''); for (const t of [b + ': Reviews and Profiles | JuriMatch', b + ': Reviews and Profiles', b + ' | JuriMatch']) if (t.length <= 62) return t; return b; })(),
+      d: grp.firms.length + ' law firms and legal service providers in ' + where + ' with a page on JuriMatch: client reviews, case types and websites. ' + slice.slice(0, 3).map(([f]) => String(f.firm_name).trim()).join(', ') + ' and more.',
+      h1,
+      lead: grp.firms.length + ' firms in ' + where + ' have a page on JuriMatch, in alphabetical order' + (pages > 1 ? ' (' + DIR_PER + ' per page)' : '') + '. Each page shows what the firm\'s records say and reviews from clients who sent it a case through JuriMatch.',
+      links: [...firmLinksHere, ...pager, { href: '/firms/in', text: 'All countries' }],
+      crumbs: [...crumbs, [grp.name + (pg > 1 ? ' (page ' + pg + ')' : ''), path]],
+      dir: { path, h1, links: firmLinksHere, pager, back: { href: '/firms/in', text: 'All countries' } },
+    };
+  }
   if ((mm = path.match(/^\/firms\/([a-z0-9-]+)$/))) {
     const slug = mm[1];
     const all = slug.split('-').filter(Boolean);
@@ -286,7 +360,8 @@ async function dynamicPage(path, m, ctx) {
         { q: 'Does ' + f.firm_name + ' work on a no win, no fee basis?', a: quote ? 'On its own website ' + f.firm_name + ' says: "' + quote + '" Get the terms in writing before you sign.' : 'JuriMatch has not confirmed the fee terms of ' + f.firm_name + '. Ask the firm in writing whether it offers no win, no fee terms for your case.' },
         ...(hostOf(f.website) ? [{ q: 'How do I contact ' + f.firm_name + '?', a: 'Through its website, ' + hostOf(f.website) + ', or describe your case on JuriMatch and we send it to firms that take that kind of case.' }] : []),
       ],
-      links: [...firmLinks(f, m), ...twins],
+      // Mejora 018: up to two links to the country directory, where this firm is listed.
+      links: [...firmLinks(f, m), ...twins, ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter(Boolean))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
       extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
@@ -326,16 +401,15 @@ export async function route(req, u, env, ctx) {
   const [firms, posts] = await Promise.all([
     // F3 (2-dic): every public firm with a working website, each under its own slug (see firmSlugs).
     // Up to 45,000 firms; was capped at 12,000 until 3-dic.
-    Promise.all(Array.from({ length: 45 }, (_, i) => i * 1000).map((o) => sb('lawyers?select=id,firm_name,website,source,verified,last_verified_at,domain_checked_at&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
+    allPublicFirms(ctx),
     sb('blog_posts?select=slug,published_at,created_at&order=published_at.desc&limit=2000', ctx),
   ]);
-  const firmUrls = [];
-  const seenFirm = new Set();
-  for (const [f, s] of firmSlugs(firms || [])) {
-    const checked = isHand(f) || f.source === RESEARCH;
-    if (seenFirm.has(s) || badName(f.firm_name) || (!checked && isNonFirm(f.firm_name))) continue;
-    seenFirm.add(s);
-    firmUrls.push([ORIGIN + '/firms/' + s, String(f.last_verified_at || f.domain_checked_at || day).slice(0, 10)]);
+  const listed = listedFirms(firms);
+  const firmUrls = listed.map(([f, s]) => [ORIGIN + '/firms/' + s, String(f.last_verified_at || f.domain_checked_at || day).slice(0, 10)]);
+  // Mejora 018: the country directory (/firms/in and its pages) goes with the other pages.
+  if (listed.length) {
+    pages.push([ORIGIN + '/firms/in', day]);
+    for (const [k, v] of countryGroups(listed)) for (let p = 1; p <= Math.ceil(v.firms.length / DIR_PER); p++) pages.push([ORIGIN + '/firms/in/' + k + (p > 1 ? '/' + p : ''), day]);
   }
   const blogUrls = [];
   const dupes = m.blogRedirects || {}; const offTopic = new Set(m.blogNoindex || []);
@@ -501,6 +575,7 @@ export async function render(req, res, u, env, ctx) {
   const headExtra = lds.map(ld).join('')
     + (page.alt || []).map((a) => '<link rel="alternate" hreflang="' + esc(a.hreflang) + '" href="' + esc(a.href) + '" />').join('')
     + (page.article && page.published ? '<meta property="article:published_time" content="' + esc(page.published) + '" />' : '')
+    + (page.dir ? '<script>window.__JM_DIR=' + JSON.stringify({ ...page.dir, t: page.t, d: page.d, crumbs: page.crumbs }).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + '</script>' : '')
     + (page.boot ? '<script>window.__JM_FIRM=' + JSON.stringify(page.boot).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + '</script>' : '');
 
   const html = await res.text();
@@ -517,7 +592,7 @@ export async function render(req, res, u, env, ctx) {
   // has loaded (below) and is not preloaded here.
   // F4 (2-dic): firm profiles too: the edge summary already shows the firm (name, status, reviews, countries,
   // case types), so the app starts on the first interaction or 6 s after load, as on prerendered pages.
-  const deferApp = !!preHtml || /^\/firms\/[a-z0-9-]+$/.test(path);
+  const deferApp = !!preHtml || /^\/firms\/(?:[a-z0-9-]+|in(?:\/[a-z0-9-]+(?:\/\d+)?)?)$/.test(path);
   if (pre.length && !h.has('link') && !deferApp) h.set('link', pre.join(', '));
   if (page.noindex) h.set('x-robots-tag', 'noindex'); else h.delete('x-robots-tag');
   h.set('content-language', lang);

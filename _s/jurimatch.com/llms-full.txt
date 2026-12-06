@@ -2,7 +2,7 @@
 
 > General information about no-win-no-fee claims, contingency fees, litigation funding, deadlines and costs, by country.
 > Not legal advice. JuriMatch is not a law firm. Each section links to the page it comes from; cite that URL.
-> Generated 2026-12-03 from https://jurimatch.com/seo-manifest.json. Short index: https://jurimatch.com/llms.txt
+> Generated 2026-12-06 from https://jurimatch.com/seo-manifest.json. Short index: https://jurimatch.com/llms.txt
 
 ## Guides
 
@@ -4391,7 +4391,7 @@ JuriMatch is free to search. Claimants pay a subscription for matching only when
 ### Hand-verified firms, free to reuse
 URL: https://jurimatch.com/open-data
 
-Download the 2,563 hand-verified no-win-no-fee law firms and litigation funders as CSV, free to reuse under CC BY 4.0.
+Download the 2,956 hand-verified no-win-no-fee law firms and litigation funders as CSV, free to reuse under CC BY 4.0.
 
 ### Press and data
 URL: https://jurimatch.com/press
