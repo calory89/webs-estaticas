@@ -1544,7 +1544,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2704,
-     "over": 648,
+     "over": 647,
      "biggest": [
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
@@ -1571,15 +1571,15 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 523,
+     "over": 467,
      "biggest": [
       {
        "path": "/ru/homes/france",
-       "kb": 132.6
+       "kb": 132.5
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 127.4
+       "kb": 127.3
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-france",
@@ -1587,11 +1587,11 @@
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 125.7
+       "kb": 125.6
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 125.6
+       "kb": 125.5
       }
      ]
     },
