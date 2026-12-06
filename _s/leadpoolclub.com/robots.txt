@@ -12,3 +12,10 @@ Allow: /
 
 User-agent: *
 Allow: /
+Disallow: /ops/
+Disallow: /my-leads/
+Disallow: /u/
+Disallow: /i/
+Disallow: /s/
+
+Sitemap: https://leadpoolclub.com/sitemap.xml

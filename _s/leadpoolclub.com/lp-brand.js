@@ -43,3 +43,45 @@ function apply(){
    var ini=p.previousElementSibling||p.parentElement.querySelector('span,div');if(ini&&ini.childElementCount===0)set(ini,(ZN[z]||z).slice(0,2).toUpperCase())});
 }
 load();new MutationObserver(function(){apply()}).observe(document.documentElement,{childList:true,subtree:true});})();
+/* 6-dec-2026: translate the English footer and contact page, honest buyer number, page title per language, zones block on the home page */
+(function(){
+var D={
+ es:{'Contact Us':'Contacto','Help & FAQ':'Ayuda y preguntas','Terms & Conditions':'Términos y condiciones','Privacy Policy':'Política de privacidad','About Us':'Sobre nosotros','Network agreement':'Acuerdo de la red','Contact':'Contacto','Company':'Empresa','Legal':'Legal',
+  "Have any questions? We're here to help. Contact us and we'll get back to you as soon as possible.":'¿Tienes dudas? Escríbenos y te respondemos lo antes posible.','Send us a Message':'Envíanos un mensaje','Full Name':'Nombre completo','Phone Number':'Teléfono','Message':'Mensaje','Send Message':'Enviar mensaje','All rights reserved.':'Todos los derechos reservados.'},
+ pt:{'Contact Us':'Contacto','Help & FAQ':'Ajuda e perguntas','Terms & Conditions':'Termos e condições','Privacy Policy':'Política de privacidade','About Us':'Sobre nós','Network agreement':'Acordo da rede','Contact':'Contacto','Company':'Empresa','Legal':'Legal',
+  "Have any questions? We're here to help. Contact us and we'll get back to you as soon as possible.":'Tens dúvidas? Escreve-nos e respondemos o mais rápido possível.','Send us a Message':'Envia-nos uma mensagem','Full Name':'Nome completo','Phone Number':'Telefone','Message':'Mensagem','Send Message':'Enviar mensagem','All rights reserved.':'Todos os direitos reservados.'},
+ fr:{'Contact Us':'Contact','Help & FAQ':'Aide et FAQ','Terms & Conditions':'Conditions générales','Privacy Policy':'Politique de confidentialité','About Us':'À propos','Network agreement':'Accord du réseau','Contact':'Contact','Company':'Entreprise','Legal':'Mentions légales',
+  "Have any questions? We're here to help. Contact us and we'll get back to you as soon as possible.":'Des questions ? Écrivez-nous et nous vous répondrons au plus vite.','Send us a Message':'Envoyez-nous un message','Full Name':'Nom complet','Phone Number':'Téléphone','Message':'Message','Send Message':'Envoyer','All rights reserved.':'Tous droits réservés.'},
+ de:{'Contact Us':'Kontakt','Help & FAQ':'Hilfe und FAQ','Terms & Conditions':'AGB','Privacy Policy':'Datenschutz','About Us':'Über uns','Network agreement':'Netzwerkvertrag','Contact':'Kontakt','Company':'Unternehmen','Legal':'Rechtliches',
+  "Have any questions? We're here to help. Contact us and we'll get back to you as soon as possible.":'Fragen? Schreib uns und wir antworten so schnell wie möglich.','Send us a Message':'Schreib uns eine Nachricht','Full Name':'Vollständiger Name','Phone Number':'Telefon','Message':'Nachricht','Send Message':'Nachricht senden','All rights reserved.':'Alle Rechte vorbehalten.'}};
+var HON={en:[/hundreds of thousands of buyer leads/i,'over 150,000 buyers'],es:[/cientos de miles de leads compradores/i,'más de 150.000 compradores'],pt:[/centenas de milhares de leads (de )?compradores/i,'mais de 150.000 compradores'],fr:[/des centaines de milliers de leads (d'|d’)?acheteurs/i,'plus de 150 000 acheteurs'],de:[/Hunderttausende (von )?Käufer-?Leads/i,'über 150.000 Käufer']};
+var TI={en:'LeadPool Club: buyers for your project in Indonesia, free until one buys',es:'LeadPool Club: compradores para tu proyecto en Indonesia, gratis hasta que uno compre',pt:'LeadPool Club: compradores para o teu projeto na Indonésia, grátis até um comprar',fr:'LeadPool Club : des acheteurs pour votre projet en Indonésie, gratuits jusqu’à la vente',de:'LeadPool Club: Käufer für dein Projekt in Indonesien, kostenlos bis einer kauft'};
+var CT={es:'Contacto · LeadPool Club',pt:'Contacto · LeadPool Club',fr:'Contact · LeadPool Club',de:'Kontakt · LeadPool Club'};
+var ZB={en:['Buyers by zone','See how many buyers fit your zone','All zones'],es:['Compradores por zona','Mira cuántos compradores encajan con tu zona','Todas las zonas'],pt:['Compradores por zona','Vê quantos compradores encaixam na tua zona','Todas as zonas'],fr:['Acheteurs par zone','Voyez combien d’acheteurs correspondent à votre zone','Toutes les zones'],de:['Käufer nach Zone','So viele Käufer passen zu deiner Zone','Alle Zonen']};
+var ZS=[['sumba','Sumba'],['lombok','Lombok'],['bali','Bali'],['gili','Gili'],['flores','Flores'],['karimunjawa','Karimunjawa']];
+function L(){var l=(document.documentElement.lang||'en').slice(0,2);return /^(en|es|pt|fr|de)$/.test(l)?l:'en'}
+var busy=false;
+function run(){if(busy)return;busy=true;try{
+ var l=L(),d=D[l];
+ if(d){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,todo=[];
+  while(n=w.nextNode()){var t=n.nodeValue,k=t.trim();if(!k||k.length>140)continue;
+   if(d[k])todo.push([n,t.replace(k,d[k])]);else if(k.indexOf('All rights reserved.')>=0)todo.push([n,t.replace('All rights reserved.',d['All rights reserved.'])]);}
+  todo.forEach(function(x){if(x[0].nodeValue!==x[1])x[0].nodeValue=x[1]});
+  [].forEach.call(document.querySelectorAll('input[placeholder],textarea[placeholder]'),function(i){var k=i.getAttribute('placeholder');if(d[k])i.setAttribute('placeholder',d[k])});}
+ var h=HON[l];if(h){[].forEach.call(document.querySelectorAll('main p, section p, p'),function(p){if(p.childElementCount===0&&h[0].test(p.textContent)){var v=p.textContent.replace(h[0],h[1]);if(v!==p.textContent)p.textContent=v}})}
+ var path=location.pathname;
+ if(path==='/'&&document.title!==TI[l])document.title=TI[l];
+ if(/^\/contact\/?$/.test(path)&&CT[l]&&document.title!==CT[l])document.title=CT[l];
+ // footer: links to zones and blog
+ var leg=[].filter.call(document.querySelectorAll('footer a'),function(a){return a.getAttribute('href')==='/demand'})[0];
+ if(leg&&!document.getElementById('lp-f-zones')){var li=leg.closest('li');if(li){var z=li.cloneNode(true);z.id='lp-f-zones';var a=z.querySelector('a');a.setAttribute('href','/zones/');a.textContent=ZB[l][0];li.parentNode.insertBefore(z,li.nextSibling);
+   var bl=li.cloneNode(true);bl.id='lp-f-blog';var b2=bl.querySelector('a');b2.setAttribute('href',l==='es'?'/es/blog/':'/blog/');b2.textContent='Blog';z.parentNode.insertBefore(bl,z.nextSibling);}}
+ var fz=document.querySelector('#lp-f-zones a');if(fz&&fz.textContent!==ZB[l][0])fz.textContent=ZB[l][0];
+ // home: zones block after the live countries section
+ if(path==='/'){var hs=[].filter.call(document.querySelectorAll('h2'),function(x){return /^\s*[\d.,\s ]{4,}\D/.test(x.textContent)});var sec=hs[0]&&(hs[0].closest('section')||hs[0].parentElement.parentElement);
+  if(sec){var blk=document.getElementById('lp-zones');if(!blk){blk=document.createElement('section');blk.id='lp-zones';blk.setAttribute('style','padding:8px 16px 40px;text-align:center');sec.parentNode.insertBefore(blk,sec.nextSibling)}
+   if(blk.getAttribute('data-l')!==l){blk.setAttribute('data-l',l);var c='display:inline-block;margin:5px;padding:10px 16px;border-radius:999px;border:1px solid #e3e9f2;background:#fff;color:#0f1f3a;font:600 14px Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 1px 2px rgba(15,31,58,.05)';
+    blk.innerHTML='<h3 style="font:700 20px Inter,system-ui,sans-serif;color:#0f1f3a;margin:0 0 6px">'+ZB[l][0]+'</h3><p style="font:15px Inter,system-ui,sans-serif;color:#5b6b82;margin:0 0 12px">'+ZB[l][1]+'</p><div>'+ZS.map(function(z){return '<a style="'+c+'" href="/zones/'+z[0]+'/">'+z[1]+'</a>'}).join('')+'<a style="'+c+';background:#0f1f3a;color:#fff;border-color:#0f1f3a" href="/zones/">'+ZB[l][2]+' →</a></div>'}}}
+}catch(e){}busy=false}
+var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;run()},120)}).observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['lang']});
+run();})();
