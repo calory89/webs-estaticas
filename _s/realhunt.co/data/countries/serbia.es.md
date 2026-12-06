@@ -35,11 +35,11 @@ Una casa de múltiples plantas de 223 m² en una parcela de 667 m² en una zona 
 
 https://realhunt.co/es/deal/rs-smederevska-palanka-house-64k-xz1d
 
-### Casa de estilo Voivoda con edificios anexos en una parcela de 1.950 m² en Mramorak
+### Casa de estilo de Voivodina con edificios anexos en una parcela de 1.950 m² en Mramorak
 
 86.000 € · Mramorak, Kovin · 193 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Una casa espaciosa de estilo Voivoda de 193 m² con 4 habitaciones incluyendo 3 dormitorios, situada en una parcela grande, llana y bien mantenida de 19,5 áreas en el corazón de Mramorak, Kovin, con edificios anexos. Las fotos muestran muebles de época, ventanas altas de madera y paredes estampadas. Precio solicitado 86.000 €, aproximadamente 446 €/m².
+Una casa espaciosa de estilo de Voivodina de 193 m² con 4 habitaciones incluyendo 3 dormitorios, situada en una parcela grande, llana y bien mantenida de 19,5 áreas en el corazón de Mramorak, Kovin, con edificios anexos. Las fotos muestran muebles de época, ventanas altas de madera y paredes estampadas. Precio solicitado 86.000 €, aproximadamente 446 €/m².
 
 https://realhunt.co/es/deal/rs-mramorak-house-86k-4zdg
 
@@ -47,7 +47,7 @@ https://realhunt.co/es/deal/rs-mramorak-house-86k-4zdg
 
 105.000 € · Kumarevo, Vranje · 302 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Una casa de 302 m² con 7 habitaciones y 5 dormitorios en dos plantas en una parcela de 682 m² en Kumarevo, cerca de la ciudad balnearia de Vranjska Banja en el sur de Serbia. Las fotos muestran una pérgola cubierta de vides, un camino de jardín de piedra y habitaciones renovadas. Pidiendo 105.000 €, aproximadamente 348 €/m².
+Una casa de 302 m² con 7 habitaciones y 5 dormitorios en dos plantas en una parcela de 682 m² en Kumarevo, cerca de la ciudad balnearia de Vranjska Banja en el sur de Serbia. Las fotos muestran una pérgola cubierta de vides, un camino de jardín de piedra y habitaciones renovadas. Se piden 105.000 €, aproximadamente 348 €/m².
 
 https://realhunt.co/es/deal/rs-kumarevo-house-105k-perr
 

@@ -13,7 +13,7 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 - [Mejor nota39.950 €Casa de 171 m² con antiguo local comercial en el centro de Bussière-PoitevineBussière-Poitevine, Haute-Vienne171 m² · 3 dorm. · 234 €/m² · 53 días en RealHunt](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775)
 - [La más barata39.000 €Piso de dos habitaciones reformado por 39.000 € en Saint-ÉtienneMontaud, Saint-Étienne45 m² · 1 dorm. · 867 €/m² · 54 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662)
-- [Más metros por el dineroNueva45.000 €Casa de pueblo de piedra con dependencias y jardínMiramont-de-Guyenne, Lot-et-Garonne235 m² · 4 dorm. · 191 €/m² · Añadida hoy](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6)
+- [Más metros por el dineroNueva45.000 €Casa urbana de piedra con dependencias y jardínMiramont-de-Guyenne, Lot-et-Garonne235 m² · 4 dorm. · 191 €/m² · Añadida hoy](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6)
 
 RealHunt tiene hoy 293 casas en venta en Francia, con precios de 39.000 € a 214.000 €. La más barata cuesta 39.000 €: [Piso de dos habitaciones reformado por 39.000 € en Saint-Étienne](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662), en Montaud (45 m², 1 dormitorio). El precio mediano es de 123.050 € (1.048 €/m²), frente a 106.500 € (981 €/m²) de las 1503 viviendas de RealHunt en 39 países.
 
@@ -51,7 +51,7 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 
 - [Nota 9239.950 €Casa de 171 m² con antiguo local comercial en el centro de Bussière-PoitevineBussière-Poitevine, Haute-Vienne171 m² · 3 dorm. · 234 €/m² · 53 días en RealHuntEn pleno centro del pueblo, junto a la panadería, la farmacia y el colegio: bodega, cocina, salón, aseo y un antiguo local con escaparate en la…](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775)
 - [Nota 92Nueva95.700 €Casa lista para entrar a vivir de 4 dormitorios con sótano y dependenciasMonts-sur-Guesnes, Vienne238 m² · 4 dorm. · 402 €/m² · 8 días en RealHuntCasa lista para entrar a vivir en Monts-sur-Guesnes, con 238 m² habitables y 4 dormitorios.](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k)
-- [Nota 91Nueva45.000 €Casa de pueblo de piedra con dependencias y jardínMiramont-de-Guyenne, Lot-et-Garonne235 m² · 4 dorm. · 191 €/m² · Añadida hoyUna casa de pueblo construida en piedra de aproximadamente 235 m² en Miramont-de-Guyenne, Lot-et-Garonne, con 6 habitaciones incluyendo 4…](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6)
+- [Nota 91Nueva45.000 €Casa urbana de piedra con dependencias y jardínMiramont-de-Guyenne, Lot-et-Garonne235 m² · 4 dorm. · 191 €/m² · Añadida hoyUna casa urbana construida en piedra de aproximadamente 235 m² en Miramont-de-Guyenne, Lot-et-Garonne, con 6 habitaciones incluyendo 4…](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6)
 - [Nota 91Nueva67.840 €Casa de piedra de 4 dormitorios con jardín y árbolesCourpière, Puy-de-Dôme158 m² · 4 dorm. · 429 €/m² · Añadida hoyUna pequeña casa de 158 m² parcialmente de piedra en Courpière, Puy-de-Dôme, con 5 habitaciones incluyendo 4 dormitorios en una parcela de 500 m²…](https://realhunt.co/es/deal/fr-courpiere-house-68k-wc2g)
 - [Nota 91Nueva100.000 €Casa familiar de 4 dormitorios totalmente reformada con jardín y garajes en Magnac-Laval, LimusínMagnac-Laval, Limousin158 m² · 4 dorm. · 633 €/m² · 8 días en RealHuntEsta casa totalmente reformada ha sido completamente recableada, con fontanería renovada y doble acristalamiento.](https://realhunt.co/es/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k)
 - [Nota 91Nueva59.400 €Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistasAubin, Aveyron132 m² · 2 dorm. · 450 €/m² · 8 días en RealHuntEsta casa en Aubin está lista para entrar a vivir y es una casa de piedra con espacios habitables.](https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k)
@@ -89,7 +89,7 @@ Precio mediano por m² de esta lista: 1.048 €/m².
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Piso de dos habitaciones reformado por 39.000 € en Saint-Étienne](https://realhunt.co/es/deal/fr-saint-etienne-39k-705662) | Montaud, Saint-Étienne | 39.000 € | 45 m² | 867 €/m² | 1 | 84 | 13 oct 2026
 [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775) | Bussière-Poitevine, Haute-Vienne | 39.950 € | 171 m² | 234 €/m² | 3 | 92 | 14 oct 2026
-[Casa de pueblo de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) | Miramont-de-Guyenne, Lot-et-Garonne | 45.000 € | 235 m² | 191 €/m² | 4 | 91 | 6 dic 2026
+[Casa urbana de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) | Miramont-de-Guyenne, Lot-et-Garonne | 45.000 € | 235 m² | 191 €/m² | 4 | 91 | 6 dic 2026
 [Casa de piedra de 3 dormitorios en pleno centro del pueblo](https://realhunt.co/es/deal/Dc-ogTBIKeI) | Le Lonzac, Nouvelle-Aquitaine | 46.000 € | · | · | 3 | 86 | 23 sept 2026
 [Casa de campo con veranda junto al lago de Saint-Rémy, Thiers](https://realhunt.co/es/deal/fr-thiers-49k-mo1869) | Thiers, Puy-de-Dôme | 49.900 € | 120 m² | 416 €/m² | 3 | 89 | 14 oct 2026
 [Casa reformada de tres plantas con certificado C en Decazeville, Aveyron](https://realhunt.co/es/deal/fr-decazeville-49k-900846) | Decazeville, Aveyron | 49.980 € | 116 m² | 431 €/m² | 3 | 90 | 14 oct 2026
@@ -128,7 +128,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Precio mediano más bajo: Saint-Étienne, 55.500 € entre 4 viviendas. El más alto: Provence, 168.000 € entre 3.
 - Extras que mencionan los anuncios: 192 con jardín, 135 con terraza, 147 con garaje, 8 con piscina, 122 con chimenea, 1 con sauna.
 - Notas: de 74 a 92 sobre 98. La de mejor nota: [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775).
-- La más reciente, añadida el 6 de diciembre de 2026: [Casa de pueblo de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6). 274 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 6 de diciembre de 2026: [Casa urbana de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6). 274 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 

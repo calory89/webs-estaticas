@@ -37,7 +37,7 @@ https://realhunt.co/deal/ec-los-claveles-house-41k-2in2
 
 ### Three-storey corner house with 7 bedrooms in southern Guayaquil
 
-€61,426 · Southern Guayaquil, Guayas · 202 m² · 7 bedrooms · RealHunt score 92 · added 2026-12-06
+€61,426 · Guayaquil, Guayas · 202 m² · 7 bedrooms · RealHunt score 92 · added 2026-12-06
 
 A three-storey corner house of 202 m² on a 96 m² plot in southern Guayaquil, with 7 bedrooms, suited to a family home with a business on the ground floor. Photos show a corner building with balconies, a large ground-floor space, a kitchen and a furnished living room. Asking €61,426, about €304/m².
 

@@ -204,7 +204,7 @@ https://realhunt.co/deal/us-lake-charles-house-37k-n5ch
 
 ### 1923 Colonial with 4 bedrooms, a fireplace and a balcony in Detroit
 
-€36,941 · Midwest neighbourhood, Detroit, Michigan · 151 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+€36,941 · Midwest, Detroit, Michigan · 151 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
 
 A 1923 Colonial-style house of 1,620 sq ft (about 151 m²) with 4 bedrooms, 2 full bathrooms and a half bathroom in Detroit's Midwest neighbourhood, with a living room with a fireplace, a formal dining room, a sitting room, hardwood floors, a balcony and a fenced backyard, close to Mexicantown and Downtown. It is sold as-is. Photos show arched doorways and a built-in brick fireplace. Asking US$39,900 (about €36,941), about €245/m².
 
@@ -268,7 +268,7 @@ https://realhunt.co/deal/us-shreveport-house-42k-cwia
 
 ### 4,630 sq ft three-level house near downtown Goldsboro
 
-€41,663 · Downtown Goldsboro, North Carolina · 430 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+€41,663 · Goldsboro, North Carolina · 430 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
 
 A spacious 4,630 sq ft (about 430 m²) house on three levels built in 1960 on a 0.3-acre lot near downtown Goldsboro, with room for up to 7 bedrooms, 4 bathrooms and laundry rooms on two floors, original hardwood floors and architectural details, a detached garage and a storage shed. It needs updating throughout. Photos show an ornate wooden porch, stained glass and a grand staircase. Asking US$45,000 (about €41,663), about €97/m².
 

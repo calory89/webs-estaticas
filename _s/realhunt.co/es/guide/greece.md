@@ -31,7 +31,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 
 - [85.000 € · Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia](https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k) · Sperchogeia, Messenia, Peloponnese · nota 96 · 200 m² · 3 dorm.
 - [109.000 € · Casa de pueblo de tres dormitorios con terraza de parra y vistas al mar en Mesenia](https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Mesenia · nota 93 · 116 m² · 3 dorm.
-- [69.000 € · Casa antigua de prensa de aceitunas con vistas al mar en Spartilas, Corfú](https://realhunt.co/es/deal/gr-spartilas-house-69k-zfaa) · Spartilas, Corfu · nota 93 · 173 m²
+- [69.000 € · Antigua almazara convertida en casa con vistas al mar en Spartilas, Corfú](https://realhunt.co/es/deal/gr-spartilas-house-69k-zfaa) · Spartilas, Corfu · nota 93 · 173 m²
 - [85.000 € · Casa reformada de 3 dormitorios con vistas a la montaña y azotea en Katsidoni, Creta](https://realhunt.co/es/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Creta · nota 93 · 96 m² · 3 dorm.
 - [130.000 € · Dúplex de 3 dormitorios en buen estado con vistas a la montaña y chimenea en Archanes, Creta](https://realhunt.co/es/deal/gr-archanes-mountain-views-maisonette-fireplace-130k) · Archanes, Creta · nota 92 · 190 m² · 3 dorm.
 - [72.000 € · Casa de pueblo en dos plantas con terraza en azotea en Mesa Mouliana, Creta](https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3) · Mesa Mouliana, Sitia · nota 92 · 160 m² · 2 dorm.

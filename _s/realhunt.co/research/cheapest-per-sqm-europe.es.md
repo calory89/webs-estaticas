@@ -20,7 +20,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | 8 | [Casa de piedra y madera de 334 m² en dos parcelas en Stromiec](https://realhunt.co/es/deal/pl-stromiec-house-56k-o70u) | Stromiec, Białobrzegi | 55.866 € | 334 m² | 167 € | 92 |
 | 9 | [Casa de ladrillo en el campo en 1.900 m² junto a campos abiertos en Masuria](https://realhunt.co/es/deal/pl-kiekuty-house-32k-ox1m) | Kiełkuty, Małdyty | 31.579 € | 182 m² | 174 € | 92 |
 | 10 | [Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en Sabile](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj) | Jaunsabile, Sabile | 30.000 € | 162 m² | 185 € | 92 |
-| 11 | [Casa de pueblo de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) | Miramont-de-Guyenne, Lot-et-Garonne | 45.000 € | 235 m² | 191 € | 91 |
+| 11 | [Casa urbana de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) | Miramont-de-Guyenne, Lot-et-Garonne | 45.000 € | 235 m² | 191 € | 91 |
 | 12 | [Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosque en Staicele](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj) | Staicele, Limbaži | 49.000 € | 249 m² | 197 € | 94 |
 | 13 | [Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976) | Sangineto, Cosenza, Calabria | 22.000 € | 108 m² | 204 € | 93 |
 | 14 | [Casa independiente de ladrillo en una parcela de 2.800 m² cerca de Leżajsk](https://realhunt.co/es/deal/pl-lezajsk-house-41k-ej8k) | Leżajsk, Subcarpathia | 40.894 € | 200 m² | 204 € | 92 |

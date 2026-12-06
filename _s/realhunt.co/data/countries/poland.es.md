@@ -179,7 +179,7 @@ https://realhunt.co/es/deal/pl-radom-renovated-house-garden-226k
 
 34.293 € · Czeremcha, Hajnówka · 137 m² · nota RealHunt 90 · añadida el 2026-12-06
 
-Una granja en la calle 1 Maja en Czeremcha con una casa de 137 m² en una parcela de 1.669 m² en la parte tranquila de la aldea, cerca del embalse de Repczyce. Puede ser remodelada. Las fotos muestran una casa de dos plantas, un granero de madera y un patio grande. Pidiendo 34.293 €, aproximadamente 250 €/m².
+Una granja en la calle 1 Maja en Czeremcha con una casa de 137 m² en una parcela de 1.669 m² en la parte tranquila de la aldea, cerca del embalse de Repczyce. Puede ser remodelada. Las fotos muestran una casa de dos plantas, un granero de madera y un patio grande. Se piden 34.293 €, aproximadamente 250 €/m².
 
 https://realhunt.co/es/deal/pl-czeremcha-house-34k-ogta
 

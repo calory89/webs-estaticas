@@ -55,7 +55,7 @@ https://realhunt.co/es/deal/tn-djerba-villa-103k-hz2p
 
 25.159 € · Kélibia, Nabeul · 200 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa de estilo árabe de 200 m² en Kélibia que da a dos calles, con una gran sala de estar, 3 dormitorios, una cocina, un baño, un patio interior y un gran patio. Las fotos muestran paredes blancas, una terraza con vistas al campo y azulejos con motivos. Pidiendo €25.159, aproximadamente €126/m².
+Una casa de estilo árabe de 200 m² en Kélibia que da a dos calles, con una gran sala de estar, 3 dormitorios, una cocina, un baño, un patio interior y un gran patio. Las fotos muestran paredes blancas, una terraza con vistas al campo y azulejos con motivos. Se piden €25.159, aproximadamente €126/m².
 
 https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc
 

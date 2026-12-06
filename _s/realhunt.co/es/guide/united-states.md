@@ -34,7 +34,7 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [78.426 € · Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental](https://realhunt.co/es/deal/huntington-78426) · Huntington, Virginia Occidental · nota 95 · 150 m² · 3 dorm.
 - [46.292 € · Casa de 3 dormitorios en casi 1,5 acres con invernadero y garaje para dos coches en Shreveport](https://realhunt.co/es/deal/us-shreveport-house-46k-f4n0) · Sunset Acres, Shreveport, Louisiana · nota 94 · 198 m² · 3 dorm.
 - [62.957 € · Casa de 4 dormitorios bien cuidada con cocina de granito, vistas a la montaña y garaje para 3 autos](https://realhunt.co/es/deal/us-johnstown-house-63k-pfez) · Ebensburg Road, Johnstown, Pensilvania · nota 94 · 188 m² · 4 dorm.
-- [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y ventanas de vidrio biselado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
+- [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
 
 [Las 144 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 

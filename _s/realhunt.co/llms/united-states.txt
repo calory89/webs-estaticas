@@ -72,7 +72,7 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 92New€36,9414-bedroom house with a large backyardLake Charles, Louisiana158 m² · 4 bed · €234/m² · Added todayA 1965 house of 1,700 sq ft (about 158 m²) with 4 bedrooms and 2 bathrooms on 14th Street in Lake Charles, with a spacious interior and a large…](https://realhunt.co/deal/us-lake-charles-house-37k-n5ch)
 - [Score 92New€64,809Brick 3-bedroom house with a courtyard and two-car garage on nearly an acrePayne Street, Louisiana191 m² · 3 bed · €339/m² · Added todayA spacious 1960 brick house of 2,055 sq ft (about 191 m²) with 3 bedrooms, 2 bathrooms, an office, a formal living room and a large den on a…](https://realhunt.co/deal/us-alexandria-house-65k-fw5w)
 - [Score 92New€45,3661920 4-bedroom house with original hardwood floors in Alexandria's Garden DistrictGarden District, Louisiana185 m² · 4 bed · €245/m² · Added todayA 1920 house of about 1,995 sq ft (about 185 m²) with 4 bedrooms and 2 bathrooms in Alexandria's historic Garden District, with beautiful original…](https://realhunt.co/deal/us-alexandria-house-45k-j961)
-- [Score 92New€36,9411923 Colonial with 4 bedrooms, a fireplace and a balcony in DetroitMidwest neighbourhood, Michigan151 m² · 4 bed · €245/m² · Added todayA 1923 Colonial-style house of 1,620 sq ft (about 151 m²) with 4 bedrooms, 2 full bathrooms and a half bathroom in Detroit's Midwest…](https://realhunt.co/deal/us-detroit-house-37k-zip0)
+- [Score 92New€36,9411923 Colonial with 4 bedrooms, a fireplace and a balcony in DetroitMidwest, Michigan151 m² · 4 bed · €245/m² · Added todayA 1923 Colonial-style house of 1,620 sq ft (about 151 m²) with 4 bedrooms, 2 full bathrooms and a half bathroom in Detroit's Midwest…](https://realhunt.co/deal/us-detroit-house-37k-zip0)
 - [Score 92New€40,7371920 house with bay windows, a balcony and attic spaceAltoona, Pennsylvania188 m² · 3 bed · €217/m² · Added todayA 1920 house of 2,020 sq ft (about 188 m²) with 3 bedrooms and a bathroom on 5th Avenue in Altoona, with bay windows on the first and second…](https://realhunt.co/deal/us-altoona-house-41k-kcnj)
 - [Score 92New€32,404Two-storey 3-bedroom house with a covered balcony near downtown ShreveportBeverly Hills, Louisiana143 m² · 3 bed · €227/m² · Added todayA charming two-storey 1935 house of 1,540 sq ft (about 143 m²) in Shreveport's Beverly Hills neighbourhood, with a covered balcony, a spacious…](https://realhunt.co/deal/us-shreveport-house-32k-mu5y)
 - [Score 91€153,900The historic Savage House: a white Victorian with a gingerbread porchScotland Neck, North Carolina199 m² · 3 bed · €773/m² · 51 days on RealHuntStep into the charm of the historic Savage House, a beautiful 1900 Victorian in Scotland Neck, North Carolina: 2,143 sq ft (199 m²) with three…](https://realhunt.co/deal/us-north-carolina-victorian-170k)
@@ -92,7 +92,7 @@ Median price per m² of this list: €1,607/m².
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt) | 11th Ward, Pennsylvania | €30,090 | 134 m² | €225/m² | 3 | 93 | 6 Dec 2026
 [Two-storey 3-bedroom house with a covered balcony near downtown Shreveport](https://realhunt.co/deal/us-shreveport-house-32k-mu5y) | Beverly Hills, Louisiana | €32,404 | 143 m² | €227/m² | 3 | 92 | 6 Dec 2026
-[1923 Colonial with 4 bedrooms, a fireplace and a balcony in Detroit](https://realhunt.co/deal/us-detroit-house-37k-zip0) | Midwest neighbourhood, Michigan | €36,941 | 151 m² | €245/m² | 4 | 92 | 6 Dec 2026
+[1923 Colonial with 4 bedrooms, a fireplace and a balcony in Detroit](https://realhunt.co/deal/us-detroit-house-37k-zip0) | Midwest, Michigan | €36,941 | 151 m² | €245/m² | 4 | 92 | 6 Dec 2026
 [4-bedroom house with a large backyard in Lake Charles](https://realhunt.co/deal/us-lake-charles-house-37k-n5ch) | Lake Charles, Louisiana | €36,941 | 158 m² | €234/m² | 4 | 92 | 6 Dec 2026
 [1920 house with bay windows, a balcony and attic space in Altoona](https://realhunt.co/deal/us-altoona-house-41k-kcnj) | Altoona, Pennsylvania | €40,737 | 188 m² | €217/m² | 3 | 92 | 6 Dec 2026
 [1940 Craftsman bungalow with a garage apartment in Shreveport](https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd) | Highland Stoner Hill, Louisiana | €41,200 | 189 m² | €218/m² | 3 | 93 | 6 Dec 2026
@@ -590,7 +590,7 @@ https://realhunt.co/deal/us-lake-charles-house-37k-n5ch
 
 ### 1923 Colonial with 4 bedrooms, a fireplace and a balcony in Detroit
 
-€36,941 · Midwest neighbourhood, Detroit, Michigan · 151 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+€36,941 · Midwest, Detroit, Michigan · 151 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
 
 A 1923 Colonial-style house of 1,620 sq ft (about 151 m²) with 4 bedrooms, 2 full bathrooms and a half bathroom in Detroit's Midwest neighbourhood, with a living room with a fireplace, a formal dining room, a sitting room, hardwood floors, a balcony and a fenced backyard, close to Mexicantown and Downtown. It is sold as-is. Photos show arched doorways and a built-in brick fireplace. Asking US$39,900 (about €36,941), about €245/m².
 
@@ -654,7 +654,7 @@ https://realhunt.co/deal/us-shreveport-house-42k-cwia
 
 ### 4,630 sq ft three-level house near downtown Goldsboro
 
-€41,663 · Downtown Goldsboro, North Carolina · 430 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+€41,663 · Goldsboro, North Carolina · 430 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
 
 A spacious 4,630 sq ft (about 430 m²) house on three levels built in 1960 on a 0.3-acre lot near downtown Goldsboro, with room for up to 7 bedrooms, 4 bathrooms and laundry rooms on two floors, original hardwood floors and architectural details, a detached garage and a storage shed. It needs updating throughout. Photos show an ornate wooden porch, stained glass and a grand staircase. Asking US$45,000 (about €41,663), about €97/m².
 

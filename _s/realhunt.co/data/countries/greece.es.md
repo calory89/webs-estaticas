@@ -56,7 +56,7 @@ Esta casa de planta baja está en buen estado, con una estructura sólida y un e
 
 https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k
 
-### Casa antigua de prensa de aceitunas con vistas al mar en Spartilas, Corfú
+### Antigua almazara convertida en casa con vistas al mar en Spartilas, Corfú
 
 69.000 € · Spartilas, Corfu · 173 m² · nota RealHunt 93 · añadida el 2026-12-06
 
@@ -192,11 +192,11 @@ Casa de piedra cuidada de 80 m² en la parte alta de Marathokampos, zona de Agia
 
 https://realhunt.co/es/deal/gr-samos-agia-triada-68k-20601330
 
-### Casa de pueblo adosada de dos niveles con patio en Limnes, Creta
+### Casa de pueblo independiente de dos niveles con patio en Limnes, Creta
 
 70.000 € · Limnes, Agios Nikolaos · 163 m² · 1 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Una casa adosada de 163 m² en dos niveles en Limnes cerca de Agios Nikolaos, Creta Oriental, en una parcela de 186 m², con un dormitorio, una cocina y una sala de estar, marcos de ventana de madera y un patio. Las fotos muestran un callejón de pueblo de piedra, una chimenea de piedra antigua y un pozo. Precio solicitado 70.000 €, aproximadamente 429 €/m².
+Una casa independiente de 163 m² en dos niveles en Limnes cerca de Agios Nikolaos, Creta Oriental, en una parcela de 186 m², con un dormitorio, una cocina y una sala de estar, marcos de ventana de madera y un patio. Las fotos muestran un callejón de pueblo de piedra, una chimenea de piedra antigua y un pozo. Precio solicitado 70.000 €, aproximadamente 429 €/m².
 
 https://realhunt.co/es/deal/gr-limnes-house-70k-c4k5
 

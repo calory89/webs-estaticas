@@ -37,9 +37,9 @@ https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2
 
 ### Casa esquinera de tres plantas con 7 dormitorios en el sur de Guayaquil
 
-61.426 € · Southern Guayaquil, Guayas · 202 m² · 7 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+61.426 € · Guayaquil, Guayas · 202 m² · 7 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur de Guayaquil, con 7 dormitorios, adecuada para una vivienda familiar con un negocio en la planta baja. Las fotos muestran un edificio esquinero con balcones, un gran espacio en planta baja, una cocina y una sala de estar amueblada. Pidiendo €61.426, aproximadamente €304/m².
+Una casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur de Guayaquil, con 7 dormitorios, adecuada para una vivienda familiar con un negocio en la planta baja. Las fotos muestran un edificio esquinero con balcones, un gran espacio en planta baja, una cocina y una sala de estar amueblada. Se piden €61.426, aproximadamente €304/m².
 
 https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq
 

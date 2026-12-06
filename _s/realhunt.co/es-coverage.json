@@ -2,7 +2,7 @@
  "noindex_copies": 14,
  "written_by_hand": {
   "pages": 1617,
-  "words": 2805574,
+  "words": 2805489,
   "english": 33,
   "failed": [
    {
@@ -272,22 +272,22 @@
   "places": {
    "pages": 1092,
    "twins": 1092,
-   "words": 953029,
+   "words": 952864,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3574,
+   "words": 3571,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.06
+   "spanish_pct": 85.05
   },
   "content": {
    "pages": 599,
    "twins": 597,
-   "words": 470216,
+   "words": 470129,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

@@ -71,7 +71,7 @@ https://realhunt.co/es/deal/bo-integracion-del-norte-house-69k-8548
 
 46.181 € · Valle Sánchez, Santa Cruz · 180 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una acogedora casa de 3 dormitorios con 180 m² construidos en una parcela de 450 m² en Urbanización San Francisco, Valle Sánchez, norte de Santa Cruz, cerca de escuelas, hospitales y el complejo deportivo, con cocina de gas y galería grande. Las fotos muestran un largo camino de jardín entre céspedes verdes. Pidiendo US$ 49.880 (aproximadamente 46.181 €), aproximadamente 257 €/m².
+Una acogedora casa de 3 dormitorios con 180 m² construidos en una parcela de 450 m² en Urbanización San Francisco, Valle Sánchez, norte de Santa Cruz, cerca de escuelas, hospitales y el complejo deportivo, con cocina de gas y galería grande. Las fotos muestran un largo camino de jardín entre céspedes verdes. Se piden US$ 49.880 (aproximadamente 46.181 €), aproximadamente 257 €/m².
 
 https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669
 
@@ -79,7 +79,7 @@ https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669
 
 59.717 € · Luján, Santa Cruz · 292 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa familiar en una calle doble próxima a ser asfaltada en Luján, este de Santa Cruz, con 292 m² construidos en una parcela de 393 m² en dos plantas, más un edificio adicional en la parte trasera con 3 habitaciones, cocina y cuarto de baño, y garaje para 2 coches. Las fotos muestran una casa amarilla con balcones. Pidiendo US$ 64.500 (aproximadamente 59.717 €), aproximadamente 205 €/m².
+Una casa familiar en una calle doble próxima a ser asfaltada en Luján, este de Santa Cruz, con 292 m² construidos en una parcela de 393 m² en dos plantas, más un edificio adicional en la parte trasera con 3 habitaciones, cocina y cuarto de baño, y garaje para 2 coches. Las fotos muestran una casa amarilla con balcones. Se piden US$ 64.500 (aproximadamente 59.717 €), aproximadamente 205 €/m².
 
 https://realhunt.co/es/deal/bo-lujan-house-60k-0255
 
@@ -87,7 +87,7 @@ https://realhunt.co/es/deal/bo-lujan-house-60k-0255
 
 59.717 € · Akualand Guapay, Santa Cruz · 220 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Una casa con 220 m² construidos en una parcela de 450 m² en Condominio Akualand Guapay, norte de Santa Cruz, con 3 dormitorios (1 en suite), salón-comedor, cocina grande, cuarto de baño de invitados, galería amplia, patio trasero grande y aparcamiento para 2 coches. Las fotos muestran una cocina moderna con isla. Pidiendo US$ 64.500 (aproximadamente 59.717 €), aproximadamente 271 €/m².
+Una casa con 220 m² construidos en una parcela de 450 m² en Condominio Akualand Guapay, norte de Santa Cruz, con 3 dormitorios (1 en suite), salón-comedor, cocina grande, cuarto de baño de invitados, galería amplia, patio trasero grande y aparcamiento para 2 coches. Las fotos muestran una cocina moderna con isla. Se piden US$ 64.500 (aproximadamente 59.717 €), aproximadamente 271 €/m².
 
 https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167
 

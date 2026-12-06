@@ -31,7 +31,7 @@ https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds
 
 39.900 € · Õruste, Valga · 123 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa de campo en una parcela bien cuidada de 0,8 hectáreas en Õruste, con una casa antigua de troncos, una sauna, un invernadero y construcciones auxiliares, árboles frutales, flores y mucha privacidad. Las fotos muestran céspedes verdes, una sauna de barril y un salón luminoso. Pidiendo 39.900 €, aproximadamente 324 €/m².
+Una casa de campo en una parcela bien cuidada de 0,8 hectáreas en Õruste, con una casa antigua de troncos, una sauna, un invernadero y construcciones auxiliares, árboles frutales, flores y mucha privacidad. Las fotos muestran céspedes verdes, una sauna de barril y un salón luminoso. Se piden 39.900 €, aproximadamente 324 €/m².
 
 https://realhunt.co/es/deal/ee-oruste-house-40k-zbi9
 
@@ -47,7 +47,7 @@ https://realhunt.co/es/deal/ee-tammese-house-98k-ryco
 
 49.000 € · Nina, Peipsiääre · 152 m² · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa de troncos construida en los años 30 y mantenida en gran medida en su forma original en la aldea de Nina, justo al lado del Lago Peipus, en una parcela de 2.465 m² con una casa de sauna de 16 m² con calefacción de leña independiente. Se conservan detalles arquitectónicos de los Antiguos Creyentes. Las fotos muestran una casa de madera verde en un prado. Pidiendo 49.000 €, aproximadamente 322 €/m².
+Una casa de troncos construida en los años 30 y mantenida en gran medida en su forma original en la aldea de Nina, justo al lado del Lago Peipus, en una parcela de 2.465 m² con una casa de sauna de 16 m² con calefacción de leña independiente. Se conservan detalles arquitectónicos de los Antiguos Creyentes. Las fotos muestran una casa de madera verde en un prado. Se piden 49.000 €, aproximadamente 322 €/m².
 
 https://realhunt.co/es/deal/ee-nina-house-49k-kq6p
 

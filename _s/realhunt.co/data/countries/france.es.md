@@ -65,11 +65,11 @@ Casa lista para entrar a vivir en Monts-sur-Guesnes, con 238 m² habitables y 4 
 
 https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k
 
-### Casa de pueblo de piedra con dependencias y jardín en Miramont-de-Guyenne
+### Casa urbana de piedra con dependencias y jardín en Miramont-de-Guyenne
 
 45.000 € · Miramont-de-Guyenne, Lot-et-Garonne · 235 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa de pueblo construida en piedra de aproximadamente 235 m² en Miramont-de-Guyenne, Lot-et-Garonne, con 6 habitaciones incluyendo 4 dormitorios, varias dependencias y un jardín; en la planta baja hay un vestíbulo, un dormitorio y un cuarto de ducha. Las fotos muestran chimeneas de mármol, suelos de madera, techos altos y una gran entrada de garaje antiguo. Precio solicitado €45.000, aproximadamente €191/m².
+Una casa urbana construida en piedra de aproximadamente 235 m² en Miramont-de-Guyenne, Lot-et-Garonne, con 6 habitaciones incluyendo 4 dormitorios, varias dependencias y un jardín; en la planta baja hay un vestíbulo, un dormitorio y un cuarto de ducha. Las fotos muestran chimeneas de mármol, suelos de madera, techos altos y una gran entrada de garaje antiguo. Precio solicitado €45.000, aproximadamente €191/m².
 
 https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6
 
@@ -125,7 +125,7 @@ https://realhunt.co/es/deal/fr-mulhouse-52k-754748
 
 69.000 € · Merlines, Corrèze · 270 m² · nota RealHunt 90 · añadida el 2026-12-06
 
-Una gran casa de 270 m² con 12 habitaciones en Merlines, Corrèze, construida con calidad: un tejado de pizarra natural, estructura tradicional y paredes de piedra de granito, con la estructura, suelos y techos en buen estado, en una parcela de 310 m². Las fotos muestran una casa alta con buhardillas, una cocina de madera equipada y comedores y salas de estar amuebladas. Pidiendo €69.000, aproximadamente €256/m².
+Una gran casa de 270 m² con 12 habitaciones en Merlines, Corrèze, construida con calidad: un tejado de pizarra natural, estructura tradicional y paredes de piedra de granito, con la estructura, suelos y techos en buen estado, en una parcela de 310 m². Las fotos muestran una casa alta con buhardillas, una cocina de madera equipada y comedores y salas de estar amuebladas. Se piden €69.000, aproximadamente €256/m².
 
 https://realhunt.co/es/deal/fr-merlines-house-69k-fqck
 
@@ -133,7 +133,7 @@ https://realhunt.co/es/deal/fr-merlines-house-69k-fqck
 
 70.000 € · Pionsat, Puy-de-Dôme · 283 m² · 7 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Una gran casa de pueblo esquinera exenta de 283 m² con 17 habitaciones incluidos 7 dormitorios, un agradable jardín privado amurallado y un garaje, a pocos metros de todas las tiendas del pueblo de Pionsat, Puy-de-Dôme, en una parcela de 408 m². Las fotos muestran una escalera de caracol, suelos de madera y vistas de la iglesia románica. Pidiendo €70.000, aproximadamente €247/m².
+Una gran casa de pueblo esquinera exenta de 283 m² con 17 habitaciones incluidos 7 dormitorios, un agradable jardín privado amurallado y un garaje, a pocos metros de todas las tiendas del pueblo de Pionsat, Puy-de-Dôme, en una parcela de 408 m². Las fotos muestran una escalera de caracol, suelos de madera y vistas de la iglesia románica. Se piden €70.000, aproximadamente €247/m².
 
 https://realhunt.co/es/deal/fr-pionsat-townhouse-70k-62tz
 

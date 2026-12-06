@@ -86,7 +86,7 @@ https://realhunt.co/es/deal/us-shreveport-house-46k-f4n0
 
 62.957 € · Ebensburg Road, Johnstown, Pennsylvania · 188 m² · 4 dormitorios · nota RealHunt 94 · añadida el 2026-12-06
 
-Una casa meticulosamente mantenida de 2.026 pies cuadrados (aproximadamente 188 m²) con 4 dormitorios y 2 baños en Ebensburg Road, Johnstown, con una cocina comedor actualizada con armarios de roble y encimeras de granito, techos con vigas, patio de adoquines de ladrillo, desván de fácil acceso, sótano de salida con taller, dos sistemas de calefacción de gas, porche cubierto con vistas a la montaña y garaje para tres autos; el techo fue reemplazado en 2018. Pidiendo US$68.000 (aproximadamente €62.957), aproximadamente €335/m².
+Una casa meticulosamente mantenida de 2.026 pies cuadrados (aproximadamente 188 m²) con 4 dormitorios y 2 baños en Ebensburg Road, Johnstown, con una cocina comedor actualizada con armarios de roble y encimeras de granito, techos con vigas, patio de adoquines de ladrillo, desván de fácil acceso, sótano de salida con taller, dos sistemas de calefacción de gas, porche cubierto con vistas a la montaña y garaje para tres autos; el techo fue reemplazado en 2018. Se piden US$68.000 (aproximadamente €62.957), aproximadamente €335/m².
 
 https://realhunt.co/es/deal/us-johnstown-house-63k-pfez
 
@@ -102,7 +102,7 @@ https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt
 
 41.200 € · Highland Stoner Hill, Shreveport, Louisiana · 189 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
 
-Un bungaló Craftsman de 1940 de 2.032 pies cuadrados (aproximadamente 189 m²) incluido un apartamento en garaje, con 3 dormitorios y 2 baños en el área Highland Stoner Hill de Shreveport, sombreado por árboles maduros. La renovación ha comenzado: nuevo panel de yeso colgado y cintado en casi toda la casa, y los suelos de madera noble originales están listos para ser restaurados. Las fotos muestran un porche cubierto con columnas ahusadas, una chimenea y grandes ventanas de madera originales. Pidiendo US$44.500 (aproximadamente €41.200), aproximadamente €218/m².
+Un bungaló Craftsman de 1940 de 2.032 pies cuadrados (aproximadamente 189 m²) incluido un apartamento en garaje, con 3 dormitorios y 2 baños en el área Highland Stoner Hill de Shreveport, sombreado por árboles maduros. La renovación ha comenzado: nuevo panel de yeso colgado y cintado en casi toda la casa, y los suelos de madera noble originales están listos para ser restaurados. Las fotos muestran un porche cubierto con columnas ahusadas, una chimenea y grandes ventanas de madera originales. Se piden US$44.500 (aproximadamente €41.200), aproximadamente €218/m².
 
 https://realhunt.co/es/deal/us-shreveport-bungalow-41k-ijqd
 
@@ -118,7 +118,7 @@ https://realhunt.co/es/deal/us-jackson-house-46k-13hg
 
 46.292 € · Swanyea, Shreveport, Louisiana · 211 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
 
-Una casa unifamiliar de 1953 de 2.272 pies cuadrados (aproximadamente 211 m²) con 4 dormitorios, 2,5 baños y dos habitaciones de oficina adicionales en Swanyea, Shreveport, con una cocina grande y un amplio espacio de estar; el techo y el calentador de agua tienen solo unos años. Se vende tal cual. Las fotos muestran una casa larga con porche cubierto, un gran jardín y árboles altos. Pidiendo US$50.000 (aproximadamente €46.292), aproximadamente €219/m².
+Una casa unifamiliar de 1953 de 2.272 pies cuadrados (aproximadamente 211 m²) con 4 dormitorios, 2,5 baños y dos habitaciones de oficina adicionales en Swanyea, Shreveport, con una cocina grande y un amplio espacio de estar; el techo y el calentador de agua tienen solo unos años. Se vende tal cual. Las fotos muestran una casa larga con porche cubierto, un gran jardín y árboles altos. Se piden US$50.000 (aproximadamente €46.292), aproximadamente €219/m².
 
 https://realhunt.co/es/deal/us-shreveport-house-46k-wney
 
@@ -126,7 +126,7 @@ https://realhunt.co/es/deal/us-shreveport-house-46k-wney
 
 50.921 € · Oakwood, Jackson, Mississippi · 175 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
 
-Una casa de una sola planta de 1972 de 1.885 pies cuadrados (aproximadamente 175 m²) con 4 dormitorios y 3,5 baños en 0,55 acres en Oakwood, Jackson, con una sala de estar con chimenea de ladrillo, comedor, cocina, lavadero, cochera para dos autos, porche trasero, gran patio trasero y cobertizo de almacenamiento. Las fotos muestran una casa de rancho de ladrillo y habitaciones vacías luminosas. Pidiendo US$55.000 (aproximadamente €50.921), aproximadamente €291/m².
+Una casa de una sola planta de 1972 de 1.885 pies cuadrados (aproximadamente 175 m²) con 4 dormitorios y 3,5 baños en 0,55 acres en Oakwood, Jackson, con una sala de estar con chimenea de ladrillo, comedor, cocina, lavadero, cochera para dos autos, porche trasero, gran patio trasero y cobertizo de almacenamiento. Las fotos muestran una casa de rancho de ladrillo y habitaciones vacías luminosas. Se piden US$55.000 (aproximadamente €50.921), aproximadamente €291/m².
 
 https://realhunt.co/es/deal/us-jackson-house-51k-6nh0
 
@@ -134,15 +134,15 @@ https://realhunt.co/es/deal/us-jackson-house-51k-6nh0
 
 50.921 € · Johnstown, Pennsylvania · 209 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
 
-Una espaciosa casa de 4 dormitorios y 2 baños de 2.254 pies cuadrados (aproximadamente 209 m²) en Johnstown con cocina, comedor, sala de estar, baño completo y 2 habitaciones adicionales en la planta principal, cuatro dormitorios y un segundo baño en la planta superior, techo nuevo, patio vallado y primera planta accesible. Las fotos muestran una casa verde de dos plantas y habitaciones luminosas con pisos nuevos. Pidiendo US$55.000 (aproximadamente €50.921), aproximadamente €244/m².
+Una espaciosa casa de 4 dormitorios y 2 baños de 2.254 pies cuadrados (aproximadamente 209 m²) en Johnstown con cocina, comedor, sala de estar, baño completo y 2 habitaciones adicionales en la planta principal, cuatro dormitorios y un segundo baño en la planta superior, techo nuevo, patio vallado y primera planta accesible. Las fotos muestran una casa verde de dos plantas y habitaciones luminosas con pisos nuevos. Se piden US$55.000 (aproximadamente €50.921), aproximadamente €244/m².
 
 https://realhunt.co/es/deal/us-johnstown-house-51k-zrnh
 
-### Casa de ladrillo de 1941 con 5 dormitorios y ventanas de vidrio biselado en Johnstown
+### Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown
 
 55.549 € · Maple Avenue, Johnstown, Pennsylvania · 242 m² · 5 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
 
-Una espaciosa casa de ladrillo de 1941 de 2.600 pies cuadrados (aproximadamente 242 m²) con 5 dormitorios y 3 baños en Maple Avenue, Johnstown, con ventanas de vidrio biselado, pisos de madera dura, porche frontal cubierto y garaje independiente; el certificado de ocupación está completo. Las fotos muestran un porche con azulejos y columnas, un jardín y un fondo de montaña. Pidiendo US$59.999 (aproximadamente €55.549), aproximadamente €230/m².
+Una espaciosa casa de ladrillo de 1941 de 2.600 pies cuadrados (aproximadamente 242 m²) con 5 dormitorios y 3 baños en Maple Avenue, Johnstown, con vidrieras de colores, pisos de madera dura, porche frontal cubierto y garaje independiente; el certificado de ocupación está completo. Las fotos muestran un porche con azulejos y columnas, un jardín y un fondo de montaña. Se piden US$59.999 (aproximadamente €55.549), aproximadamente €230/m².
 
 https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt
 
@@ -150,7 +150,7 @@ https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt
 
 60.087 € · Decatur, Illinois · 253 m² · 5 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
 
-Una casa de 1944 de 2.725 pies cuadrados (aproximadamente 253 m²) con 5 dormitorios y 3 baños en N Church Street en Decatur, zonificada para uso residencial y comercial, con acabados interiores actualizados, una cocina con electrodomésticos más nuevos, un baño actualizado en el piso superior, un sótano ampliado con una bomba de sentina en funcionamiento, lavadora y secadora y almacenamiento independiente. Las fotos muestran una casa azul de dos plantas con escaleras exteriores y un lote grande. Pidiendo US$64.900 (aproximadamente €60.087), aproximadamente €237/m².
+Una casa de 1944 de 2.725 pies cuadrados (aproximadamente 253 m²) con 5 dormitorios y 3 baños en N Church Street en Decatur, zonificada para uso residencial y comercial, con acabados interiores actualizados, una cocina con electrodomésticos más nuevos, un baño actualizado en el piso superior, un sótano ampliado con una bomba de sentina en funcionamiento, lavadora y secadora y almacenamiento independiente. Las fotos muestran una casa azul de dos plantas con escaleras exteriores y un lote grande. Se piden US$64.900 (aproximadamente €60.087), aproximadamente €237/m².
 
 https://realhunt.co/es/deal/us-decatur-house-60k-ghdu
 
@@ -198,13 +198,13 @@ https://realhunt.co/es/deal/us-shreveport-house-32k-mu5y
 
 36.941 € · Lake Charles, Louisiana · 158 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa de 1965 de 1.700 pies cuadrados (aproximadamente 158 m²) con 4 dormitorios y 2 baños en 14th Street en Lake Charles, con un interior espacioso y un gran patio trasero en un lote de 0,24 acres. Se vende tal cual. Las fotos muestran una casa de una sola planta con garaje, dormitorios alfombrados y una cocina con pisos de madera. Pidiendo US$39.900 (aproximadamente €36.941), aproximadamente €234/m².
+Una casa de 1965 de 1.700 pies cuadrados (aproximadamente 158 m²) con 4 dormitorios y 2 baños en 14th Street en Lake Charles, con un interior espacioso y un gran patio trasero en un lote de 0,24 acres. Se vende tal cual. Las fotos muestran una casa de una sola planta con garaje, dormitorios alfombrados y una cocina con pisos de madera. Se piden US$39.900 (aproximadamente €36.941), aproximadamente €234/m².
 
 https://realhunt.co/es/deal/us-lake-charles-house-37k-n5ch
 
 ### Casa Colonial de 1923 con 4 dormitorios, chimenea y balcón en Detroit
 
-36.941 € · Midwest neighbourhood, Detroit, Michigan · 151 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+36.941 € · Midwest, Detroit, Michigan · 151 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
 Una casa de estilo Colonial de 1923 de 1.620 pies cuadrados (aproximadamente 151 m²) con 4 dormitorios, 2 cuartos de baño completos y medio cuarto de baño en el barrio Midwest de Detroit, con salón con chimenea, comedor formal, sala de estar, suelos de madera, balcón y patio vallado, cerca de Mexicantown y Downtown. Se vende tal cual. Las fotos muestran puertas abovedadas y una chimenea de ladrillo empotrada. Precio solicitado US$ 39.900 (aproximadamente 36.941 €), aproximadamente 245 €/m².
 
@@ -214,7 +214,7 @@ https://realhunt.co/es/deal/us-detroit-house-37k-zip0
 
 40.737 € · Altoona, Pennsylvania · 188 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa de 1920 de 2.020 pies cuadrados (aproximadamente 188 m²) con 3 dormitorios y un baño en la 5ª Avenida en Altoona, con ventanales en el primer y segundo piso, una hermosa escalera, un balcón en la parte trasera, lavadero en el segundo piso, espacio para un 4º dormitorio en la buhardilla, interruptores de 200 amperios, calefacción por aire forzado y un calentador de agua de 2020. Las fotos muestran un porche delantero de estilo victoriano y una chimenea antigua. Pidiendo US$44.000 (aproximadamente €40.737), aproximadamente €217/m².
+Una casa de 1920 de 2.020 pies cuadrados (aproximadamente 188 m²) con 3 dormitorios y un baño en la 5ª Avenida en Altoona, con ventanales en el primer y segundo piso, una hermosa escalera, un balcón en la parte trasera, lavadero en el segundo piso, espacio para un 4º dormitorio en la buhardilla, interruptores de 200 amperios, calefacción por aire forzado y un calentador de agua de 2020. Las fotos muestran un porche delantero de estilo victoriano y una chimenea antigua. Se piden US$44.000 (aproximadamente €40.737), aproximadamente €217/m².
 
 https://realhunt.co/es/deal/us-altoona-house-41k-kcnj
 
@@ -230,7 +230,7 @@ https://realhunt.co/es/deal/us-altoona-house-45k-surc
 
 45.366 € · Garden District, Alexandria, Louisiana · 185 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa de 1920 de aproximadamente 1.995 pies cuadrados (aproximadamente 185 m²) con 4 dormitorios y 2 baños en el histórico Garden District de Alexandria, con hermosos suelos de madera noble originales y detalles arquitectónicos clásicos. Las fotos muestran un porche delantero de estilo artesano en un césped verde, una cocina larga con armarios vintage y habitaciones luminosas. Pidiendo US$49.000 (aproximadamente €45.366), aproximadamente €245/m².
+Una casa de 1920 de aproximadamente 1.995 pies cuadrados (aproximadamente 185 m²) con 4 dormitorios y 2 baños en el histórico Garden District de Alexandria, con hermosos suelos de madera noble originales y detalles arquitectónicos clásicos. Las fotos muestran un porche delantero de estilo artesano en un césped verde, una cocina larga con armarios vintage y habitaciones luminosas. Se piden US$49.000 (aproximadamente €45.366), aproximadamente €245/m².
 
 https://realhunt.co/es/deal/us-alexandria-house-45k-j961
 
@@ -238,7 +238,7 @@ https://realhunt.co/es/deal/us-alexandria-house-45k-j961
 
 48.607 € · Nelson Place, Jackson, Mississippi · 156 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa de 1955 de 1.680 pies cuadrados (aproximadamente 156 m²) con 4 dormitorios y 2 baños en Nelson Place, Jackson, con suelos de madera noble natural, laminado nuevo en el dormitorio principal, tejado recientemente reemplazado en la parte trasera, lavadero interior, una gran sala de almacenamiento a la que se accede por un pasillo cubierto, patio vallado y aparcamiento pavimentado. Las fotos muestran una casa de una sola planta de color rosa y habitaciones con paneles de madera. Pidiendo US$52.500 (aproximadamente €48.607), aproximadamente €312/m².
+Una casa de 1955 de 1.680 pies cuadrados (aproximadamente 156 m²) con 4 dormitorios y 2 baños en Nelson Place, Jackson, con suelos de madera noble natural, laminado nuevo en el dormitorio principal, tejado recientemente reemplazado en la parte trasera, lavadero interior, una gran sala de almacenamiento a la que se accede por un pasillo cubierto, patio vallado y aparcamiento pavimentado. Las fotos muestran una casa de una sola planta de color rosa y habitaciones con paneles de madera. Se piden US$52.500 (aproximadamente €48.607), aproximadamente €312/m².
 
 https://realhunt.co/es/deal/us-jackson-house-49k-3jt8
 
@@ -246,7 +246,7 @@ https://realhunt.co/es/deal/us-jackson-house-49k-3jt8
 
 60.180 € · Gilmor Street, Baltimore, Maryland · 167 m² · 2 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa adosada de Baltimore de 1915 de 1.800 pies cuadrados (aproximadamente 167 m²) con 2 dormitorios grandes con techos altos y 2 baños completos en S Gilmor Street, con área de estar, cocina actualizada, lavadero, terraza trasera y sótano completo con el segundo baño. Las fotos muestran pisos de madera, una chimenea antigua y una cocina equipada. Pidiendo US$65.000 (aproximadamente €60.180), aproximadamente €360/m².
+Una casa adosada de Baltimore de 1915 de 1.800 pies cuadrados (aproximadamente 167 m²) con 2 dormitorios grandes con techos altos y 2 baños completos en S Gilmor Street, con área de estar, cocina actualizada, lavadero, terraza trasera y sótano completo con el segundo baño. Las fotos muestran pisos de madera, una chimenea antigua y una cocina equipada. Se piden US$65.000 (aproximadamente €60.180), aproximadamente €360/m².
 
 https://realhunt.co/es/deal/us-baltimore-townhouse-60k-vxmt
 
@@ -268,7 +268,7 @@ https://realhunt.co/es/deal/us-shreveport-house-42k-cwia
 
 ### Casa de tres niveles de 4.630 pies cuadrados cerca del centro de Goldsboro
 
-41.663 € · Downtown Goldsboro, North Carolina · 430 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+41.663 € · Goldsboro, North Carolina · 430 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
 Casa espaciosa de 4.630 pies cuadrados (aproximadamente 430 m²) en tres niveles construida en 1960 en un lote de 0,3 acres cerca del centro de Goldsboro, con espacio para hasta 7 dormitorios, 4 baños y cuartos de lavandería en dos plantas, suelos de madera originales y detalles arquitectónicos, un garaje separado y un cobertizo de almacenamiento. Necesita actualización en toda la propiedad. Las fotos muestran un porche de madera ornamentado, vidrieras y una gran escalera. Precio solicitado US$45.000 (aproximadamente €41.663), aproximadamente €97/m².
 
@@ -286,7 +286,7 @@ https://realhunt.co/es/deal/us-elmira-house-43k-lz8y
 
 46.291 € · Bement, Evansville, Indiana · 188 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa de 1904 de 2.028 pies cuadrados (aproximadamente 188 m²) con 3 dormitorios y 2 baños completos en Fountain Avenue, Evansville, con pisos de madera dura y ventanas altas en casi todas las habitaciones, una gran sala de estar, espacio para comedor, cocina con isla, lavandería en la planta principal, una habitación para un cuarto dormitorio, garaje, cochera y un gran patio trasero. Las fotos muestran pisos de madera rica y paredes azules. Pidiendo US$49.999 (aproximadamente €46.291), aproximadamente €246/m².
+Una casa de 1904 de 2.028 pies cuadrados (aproximadamente 188 m²) con 3 dormitorios y 2 baños completos en Fountain Avenue, Evansville, con pisos de madera dura y ventanas altas en casi todas las habitaciones, una gran sala de estar, espacio para comedor, cocina con isla, lavandería en la planta principal, una habitación para un cuarto dormitorio, garaje, cochera y un gran patio trasero. Las fotos muestran pisos de madera rica y paredes azules. Se piden US$49.999 (aproximadamente €46.291), aproximadamente €246/m².
 
 https://realhunt.co/es/deal/us-evansville-house-46k-niyk
 
@@ -310,7 +310,7 @@ https://realhunt.co/es/deal/us-pittsburgh-house-51k-p0xd
 
 59.624 € · 3rd Avenue, Evansville, Indiana · 176 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa actualizada y lista para entrar a vivir de 1.896 pies cuadrados (aproximadamente 176 m²) con 3 dormitorios y un baño en N 3rd Avenue, Evansville, con una suite de dormitorio en la planta principal, una habitación flexible, una cocina comedor con armarios y encimeras blancas nuevos, comedor formal, pintura fresca, pisos nuevos, ventanas más nuevas, lavandería en la planta principal y garaje independiente. Las fotos muestran habitaciones luminosas y vacías con pisos nuevos. Pidiendo US$64.400 (aproximadamente €59.624), aproximadamente €339/m².
+Una casa actualizada y lista para entrar a vivir de 1.896 pies cuadrados (aproximadamente 176 m²) con 3 dormitorios y un baño en N 3rd Avenue, Evansville, con una suite de dormitorio en la planta principal, una habitación flexible, una cocina comedor con armarios y encimeras blancas nuevos, comedor formal, pintura fresca, pisos nuevos, ventanas más nuevas, lavandería en la planta principal y garaje independiente. Las fotos muestran habitaciones luminosas y vacías con pisos nuevos. Se piden US$64.400 (aproximadamente €59.624), aproximadamente €339/m².
 
 https://realhunt.co/es/deal/us-evansville-house-60k-whcl
 
@@ -334,7 +334,7 @@ https://realhunt.co/es/deal/cleveland-68917
 
 69.438 € · 2nd Street, Lake Charles, Louisiana · 201 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa de 1951 de 2.165 pies cuadrados (aproximadamente 201 m²) con 3 dormitorios y 2 baños en 2nd Street en Lake Charles, con habitaciones amplias, una suite principal espaciosa, armarios grandes y un área de sala de estar y comedor abierta; la instalación eléctrica está actualizada y el HVAC, calentador de agua y techo son más nuevos. Las fotos muestran una casa blanca, pisos de madera oscura, columnas y una cocina equipada. Pidiendo US$75.000 (aproximadamente €69.438), aproximadamente €345/m².
+Una casa de 1951 de 2.165 pies cuadrados (aproximadamente 201 m²) con 3 dormitorios y 2 baños en 2nd Street en Lake Charles, con habitaciones amplias, una suite principal espaciosa, armarios grandes y un área de sala de estar y comedor abierta; la instalación eléctrica está actualizada y el HVAC, calentador de agua y techo son más nuevos. Las fotos muestran una casa blanca, pisos de madera oscura, columnas y una cocina equipada. Se piden US$75.000 (aproximadamente €69.438), aproximadamente €345/m².
 
 https://realhunt.co/es/deal/us-lake-charles-house-69k-h6r4
 
@@ -350,15 +350,15 @@ https://realhunt.co/es/deal/us-north-carolina-victorian-170k
 
 46.199 € · West End, Pittsburgh, Pennsylvania · 158 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Una casa de 1876 de aproximadamente 1.704 pies cuadrados (aproximadamente 158 m²) con 4 dormitorios y 2 baños en West End de Pittsburgh, con pisos de madera dura, techos altos, moldura original, porche frontal cubierto, sala de estar, sala familiar, cocina grande, sótano sin terminar y espacio al aire libre en la parte trasera. Necesita renovación. Las fotos muestran una casa blanca con contraventanas verdes y una chimenea. Pidiendo US$49.900 (aproximadamente €46.199), aproximadamente €292/m².
+Una casa de 1876 de aproximadamente 1.704 pies cuadrados (aproximadamente 158 m²) con 4 dormitorios y 2 baños en West End de Pittsburgh, con pisos de madera dura, techos altos, moldura original, porche frontal cubierto, sala de estar, sala familiar, cocina grande, sótano sin terminar y espacio al aire libre en la parte trasera. Necesita renovación. Las fotos muestran una casa blanca con contraventanas verdes y una chimenea. Se piden US$49.900 (aproximadamente €46.199), aproximadamente €292/m².
 
 https://realhunt.co/es/deal/us-pittsburgh-house-46k-payn
 
-### Casa de piedra adosada al final de fila de 1920 con 4 dormitorios y 4 baños en Baltimore
+### Casa adosada de ladrillo de 1920 al final de la hilera, con 4 dormitorios y 4 baños en Baltimore
 
 46.199 € · Penn North, Baltimore, Maryland · 139 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
 
-Casa de piedra adosada al final de fila de estilo Federal de 1920 de 1.500 pies cuadrados (aproximadamente 139 m²) en Penn North, Baltimore, con 4 dormitorios, 4 baños completos, una cocina comedor con encimeras de granito, armarios de madera y electrodomésticos de acero inoxidable, un dormitorio en el nivel de entrada y un sótano sin acabar. Las fotos muestran suelos nuevos oscuros, un jardín en la parte trasera y una fachada de calle de ladrillo. Precio solicitado US$49.900 (aproximadamente €46.199), aproximadamente €332/m².
+Casa adosada de ladrillo al final de la hilera de estilo Federal de 1920 de 1.500 pies cuadrados (aproximadamente 139 m²) en Penn North, Baltimore, con 4 dormitorios, 4 baños completos, una cocina comedor con encimeras de granito, armarios de madera y electrodomésticos de acero inoxidable, un dormitorio en el nivel de entrada y un sótano sin acabar. Las fotos muestran suelos nuevos oscuros, un jardín en la parte trasera y una fachada de calle de ladrillo. Precio solicitado US$49.900 (aproximadamente €46.199), aproximadamente €332/m².
 
 https://realhunt.co/es/deal/us-baltimore-townhouse-46k-or1a
 

@@ -31,7 +31,7 @@ https://realhunt.co/es/deal/sn-somone-villa-152k-eoaz
 
 176.067 € · Saly, Mbour · 250 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una villa de 250 m² en Saly detrás del Instituto Diambar, con 3 dormitorios (el principal con vestidor y cuarto de baño), un salón de 80 m² y una amplia cocina de planta abierta, alrededor de una piscina privada. Las fotos muestran un interior moderno e impecable. Pidiendo 176.067 €, aproximadamente 704 €/m².
+Una villa de 250 m² en Saly detrás del Instituto Diambar, con 3 dormitorios (el principal con vestidor y cuarto de baño), un salón de 80 m² y una amplia cocina de planta abierta, alrededor de una piscina privada. Las fotos muestran un interior moderno e impecable. Se piden 176.067 €, aproximadamente 704 €/m².
 
 https://realhunt.co/es/deal/sn-saly-villa-176k-bcb0
 

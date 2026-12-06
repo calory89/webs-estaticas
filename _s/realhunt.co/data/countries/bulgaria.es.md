@@ -58,7 +58,7 @@ https://realhunt.co/es/deal/bg-kavarna-66k-89698
 
 20.450 € · Uglen, Lovech · 230 m² · nota RealHunt 93 · añadida el 2026-12-06
 
-Una gran casa en el pueblo de Uglen, Lovech, en una parcela de 1.200 m² con dos edificios: la casa principal tiene dos plantas de 97 m² cada una, un tercer nivel de aproximadamente 30 m² y un semisótano luminoso de 90 m², con techos de 3,04 m y estructura de vigas de madera. Necesita renovación pero está en buen estado. Las fotos muestran una casa alta con una torre con ventanales y un gran jardín con árboles. Pidiendo €20.450, aproximadamente €89/m².
+Una gran casa en el pueblo de Uglen, Lovech, en una parcela de 1.200 m² con dos edificios: la casa principal tiene dos plantas de 97 m² cada una, un tercer nivel de aproximadamente 30 m² y un semisótano luminoso de 90 m², con techos de 3,04 m y estructura de vigas de madera. Necesita renovación pero está en buen estado. Las fotos muestran una casa alta con una torre con ventanales y un gran jardín con árboles. Se piden €20.450, aproximadamente €89/m².
 
 https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe
 

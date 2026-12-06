@@ -80,7 +80,7 @@ https://realhunt.co/es/deal/ro-masloc-family-house-garden-cellar-95k
 
 50.000 € · Valea lui Mihai, Bihor · 198 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
 
-Una casa de 198 m² con 4 habitaciones incluidos 3 dormitorios en Valea lui Mihai, Bihor, en una generosa parcela de 1.802 m² con espacio para un jardín, construcciones auxiliares o un garaje, cerca de una carretera pavimentada. Necesita renovación. Las fotos muestran estufas de azulejos, suelos de madera, techos altos y una puerta de madera al patio. Pidiendo €50.000, aproximadamente €253/m².
+Una casa de 198 m² con 4 habitaciones incluidos 3 dormitorios en Valea lui Mihai, Bihor, en una generosa parcela de 1.802 m² con espacio para un jardín, construcciones auxiliares o un garaje, cerca de una carretera pavimentada. Necesita renovación. Las fotos muestran estufas de azulejos, suelos de madera, techos altos y una puerta de madera al patio. Se piden €50.000, aproximadamente €253/m².
 
 https://realhunt.co/es/deal/ro-valea-lui-mihai-house-50k-eu3k
 

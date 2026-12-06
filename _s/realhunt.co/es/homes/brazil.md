@@ -13,7 +13,7 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 - [Mejor notaNueva100.733 €Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São PauloItatiba, São Paulo State290 m² · 2 dorm. · 347 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k)
 - [La más barataNueva15.322 €Casa de 3 dormitorios con veranda larga cerca de Pipa BeachPipa, Tibau do Sul324 m² · 3 dorm. · 47 €/m² · Añadida hoy](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw)
-- [Más metros por el dineroNueva26.048 €Casa de pueblo sobrado de 3 dormitoriosGuarulhos, São Paulo220 m² · 3 dorm. · 118 €/m² · Añadida hoy](https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz)
+- [Más metros por el dineroNueva26.048 €Casa adosada tipo sobrado de 3 dormitoriosGuarulhos, São Paulo220 m² · 3 dorm. · 118 €/m² · Añadida hoy](https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz)
 
 RealHunt tiene hoy 8 casas en venta en Brasil, con precios de 15.322 € a 120.858 €. La más barata cuesta 15.322 €: [Casa de 3 dormitorios con veranda larga cerca de Pipa Beach](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw), en Pipa (324 m², 3 dormitorios). El precio mediano es de 38.179 € (221 €/m²), frente a 106.500 € (981 €/m²) de las 1503 viviendas de RealHunt en 39 países.
 
@@ -48,7 +48,7 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 
 - [Nota 94Nueva100.733 €Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São PauloItatiba, São Paulo State290 m² · 2 dorm. · 347 €/m² · 8 días en RealHuntCasa de campo de una sola planta en Itatiba, estado de São Paulo.](https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k)
 - [Nota 93Nueva15.322 €Casa de 3 dormitorios con veranda larga cerca de Pipa BeachPipa, Tibau do Sul324 m² · 3 dorm. · 47 €/m² · Añadida hoyUna casa de 3 dormitorios (dos en suite) con sala y comedor, cocina y una veranda azulejos larga, en una parcela de 18 × 30 m (540 m²) en Tibau do…](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw)
-- [Nota 93Nueva26.048 €Casa de pueblo sobrado de 3 dormitoriosGuarulhos, São Paulo220 m² · 3 dorm. · 118 €/m² · Añadida hoyUn sobrado de dos plantas de aproximadamente 220 m² en Guarulhos, São Paulo, con 3 dormitorios, sala de estar, comedor, cocina abierta de estilo…](https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz)
+- [Nota 93Nueva26.048 €Casa adosada tipo sobrado de 3 dormitoriosGuarulhos, São Paulo220 m² · 3 dorm. · 118 €/m² · Añadida hoyUn sobrado de dos plantas de aproximadamente 220 m² en Guarulhos, São Paulo, con 3 dormitorios, sala de estar, comedor, cocina abierta de estilo…](https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz)
 - [Nota 92Nueva38.179 €Casa de dos plantas con 4 dormitorios, balcón y patio en Rio ClaroRecanto Paraíso, Rio Claro220 m² · 4 dorm. · 174 €/m² · Añadida hoyUna casa de dos plantas de 220 m² en una parcela de 207 m² en el barrio Recanto Paraíso de Rio Claro, São Paulo, con 4 dormitorios, 2 baños, 2…](https://realhunt.co/es/deal/br-recanto-paraiso-house-38k-tuao)
 - [Nota 92Nueva33.709 €Casa principal más segunda casa de 2 dormitorios cerca de UEL en LondrinaJardim Tókio, Londrina169 m² · 5 dorm. · 199 €/m² · Añadida hoyUna propiedad en Jardim Tókio, Londrina, cerca de la Universidad Estatal (UEL), con una casa principal de 3 dormitorios, un baño compartido y 2…](https://realhunt.co/es/deal/br-jardim-tokio-house-34k-g748)
 - [Nota 92Nueva120.858 €Casa rural de 2 dormitorios con piscina y jardínAtibaia, São Paulo280 m² · 2 dorm. · 432 €/m² · 8 días en RealHuntEsta casa rural de una sola planta ofrece 280 m² construidos en una parcela de 981 m².](https://realhunt.co/es/deal/br-atibaia-rural-house-pool-garden-121k)
@@ -61,7 +61,7 @@ Precio mediano por m² de esta lista: 221 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios con veranda larga cerca de Pipa Beach](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw) | Pipa, Tibau do Sul | 15.322 € | 324 m² | 47 €/m² | 3 | 93 | 6 dic 2026
-[Casa de pueblo sobrado de 3 dormitorios en Guarulhos](https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz) | Guarulhos, São Paulo | 26.048 € | 220 m² | 118 €/m² | 3 | 93 | 6 dic 2026
+[Casa adosada tipo sobrado de 3 dormitorios en Guarulhos](https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz) | Guarulhos, São Paulo | 26.048 € | 220 m² | 118 €/m² | 3 | 93 | 6 dic 2026
 [Casa de 2 dormitorios con baño en suite y aparcamiento cubierto en Madre Germana 2, Goiânia](https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo) | Madre Germana 2, Goiás | 27.628 € | 125 m² | 221 €/m² | 2 | 91 | 3 dic 2026
 [Casa principal más segunda casa de 2 dormitorios cerca de UEL en Londrina](https://realhunt.co/es/deal/br-jardim-tokio-house-34k-g748) | Jardim Tókio, Londrina | 33.709 € | 169 m² | 199 €/m² | 5 | 92 | 6 dic 2026
 [Casa de dos plantas con 4 dormitorios, balcón y patio en Rio Claro](https://realhunt.co/es/deal/br-recanto-paraiso-house-38k-tuao) | Recanto Paraíso, Rio Claro | 38.179 € | 220 m² | 174 €/m² | 4 | 92 | 6 dic 2026

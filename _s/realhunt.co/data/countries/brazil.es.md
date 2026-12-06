@@ -51,7 +51,7 @@ Una casa de 3 dormitorios (dos en suite) con sala y comedor, cocina y una verand
 
 https://realhunt.co/es/deal/br-pipa-house-15k-wtbw
 
-### Casa de pueblo sobrado de 3 dormitorios en Guarulhos
+### Casa adosada tipo sobrado de 3 dormitorios en Guarulhos
 
 26.048 € · Guarulhos, São Paulo · 220 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
 
@@ -63,7 +63,7 @@ https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz
 
 33.709 € · Jardim Tókio, Londrina · 169 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una propiedad en Jardim Tókio, Londrina, cerca de la Universidad Estatal (UEL), con una casa principal de 3 dormitorios, un baño compartido y 2 plazas de aparcamiento, y una segunda casa en la parte trasera con 2 dormitorios, un baño y una plaza de aparcamiento, adecuada para alquiler o familia; 169 m² de área construida en total. Las fotos muestran un patio con plantas, una cocina abierta con encimera de ladrillo y una sala de estar amueblada. Pidiendo €33.709, aproximadamente €199/m².
+Una propiedad en Jardim Tókio, Londrina, cerca de la Universidad Estatal (UEL), con una casa principal de 3 dormitorios, un baño compartido y 2 plazas de aparcamiento, y una segunda casa en la parte trasera con 2 dormitorios, un baño y una plaza de aparcamiento, adecuada para alquiler o familia; 169 m² de área construida en total. Las fotos muestran un patio con plantas, una cocina abierta con encimera de ladrillo y una sala de estar amueblada. Se piden €33.709, aproximadamente €199/m².
 
 https://realhunt.co/es/deal/br-jardim-tokio-house-34k-g748
 
@@ -71,7 +71,7 @@ https://realhunt.co/es/deal/br-jardim-tokio-house-34k-g748
 
 38.179 € · Recanto Paraíso, Rio Claro · 220 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
 
-Una casa de dos plantas de 220 m² en una parcela de 207 m² en el barrio Recanto Paraíso de Rio Claro, São Paulo, con 4 dormitorios, 2 baños, 2 salas de estar, 2 cocinas, una sala de lavandería, una plaza de aparcamiento cubierta, un balcón, un patio con un árbol y 2 habitaciones en construcción. Las fotos muestran la fachada de una casa de color verde y rojo y una terraza cubierta. Pidiendo €38.179, aproximadamente €174/m².
+Una casa de dos plantas de 220 m² en una parcela de 207 m² en el barrio Recanto Paraíso de Rio Claro, São Paulo, con 4 dormitorios, 2 baños, 2 salas de estar, 2 cocinas, una sala de lavandería, una plaza de aparcamiento cubierta, un balcón, un patio con un árbol y 2 habitaciones en construcción. Las fotos muestran la fachada de una casa de color verde y rojo y una terraza cubierta. Se piden €38.179, aproximadamente €174/m².
 
 https://realhunt.co/es/deal/br-recanto-paraiso-house-38k-tuao
 

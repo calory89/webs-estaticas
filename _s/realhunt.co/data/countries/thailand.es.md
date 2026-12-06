@@ -39,7 +39,7 @@ Fuentes:
 
 24.089 € · Khua Mung, Saraphi · 300 m² · 2 dormitorios · nota RealHunt 94 · añadida el 2026-12-06
 
-Una casa adosada de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437 m², con 2 dormitorios y un cuarto de baño. Las fotos muestran un acceso vallado, un jardín, una gran área exterior cubierta y habitaciones espaciosas con baldosas. Precio solicitado 24.089 €, aproximadamente 80 €/m².
+Una casa independiente de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437 m², con 2 dormitorios y un cuarto de baño. Las fotos muestran un acceso vallado, un jardín, una gran área exterior cubierta y habitaciones espaciosas con baldosas. Precio solicitado 24.089 €, aproximadamente 80 €/m².
 
 https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv
 
@@ -47,7 +47,7 @@ https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv
 
 26.431 € · Na Yai Am, Chanthaburi · 348 m² · 2 dormitorios · nota RealHunt 94 · añadida el 2026-12-06
 
-Una casa adosada de dos plantas en el proyecto Ua-Athorn Na Yai Am en la provincia de Chanthaburi, con 2 dormitorios, 1 cuarto de baño, cocina, salón y aparcamiento para un coche, en una parcela de 6 × 29 m. Las fotos muestran una casa recién pintada con un porche cubierto y habitaciones limpias con azulejos. Pidiendo 26.431 €, aproximadamente 76 €/m².
+Una casa adosada de dos plantas en el proyecto Ua-Athorn Na Yai Am en la provincia de Chanthaburi, con 2 dormitorios, 1 cuarto de baño, cocina, salón y aparcamiento para un coche, en una parcela de 6 × 29 m. Las fotos muestran una casa recién pintada con un porche cubierto y habitaciones limpias con azulejos. Se piden 26.431 €, aproximadamente 76 €/m².
 
 https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2
 
