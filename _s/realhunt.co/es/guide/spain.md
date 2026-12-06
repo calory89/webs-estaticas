@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: No residentes: UE/EEE 19% sobre el ren
 - [63.500 € · Casa de campo de 2 dormitorios con terraza en Benizalón](https://realhunt.co/es/deal/es-benizalon-63k-44767) · Benizalón, Almería, España · nota 92 · 114 m² · 2 dorm.
 - [39.000 € · Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637) · Nacimiento, Almería, España · nota 92 · 100 m² · 3 dorm.
 
-[Las 171 casas en España](https://realhunt.co/es/homes/spain)
+[Las 172 casas en España](https://realhunt.co/es/homes/spain)
 
 [Gastos, impuestos y fuentes de España](https://realhunt.co/es/costs/spain) · [Calculadora de gastos de compra para España](https://realhunt.co/es/buying-costs/spain) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

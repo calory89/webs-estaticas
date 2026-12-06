@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 42 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 42 homes is €72,885 (€1,077 per m², from the 42 homes with a known size); the cheapest costs €31,579 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 6 December 2026, RealHunt lists 45 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 45 homes is €72,885 (€997 per m², from the 45 homes with a known size); the cheapest costs €27,127 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 42 |
+| Homes on RealHunt | 45 |
 | Median asking price | €72,885 |
-| Median price per m² | €1,077 (42 homes with a known size) |
-| Median size | 71 m² |
-| Cheapest and most expensive | €31,579 · €226,337 |
+| Median price per m² | €997 (45 homes with a known size) |
+| Median size | 72 m² |
+| Cheapest and most expensive | €27,127 · €226,337 |
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 42 homes, best score first
+## The 45 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -62,6 +62,22 @@ https://realhunt.co/deal/pl-bytom-57k-186977
 78 m² on the top floor of a small 1925 building in Dębowa Góra: four rooms, a white kitchen, a modern bathroom with a bath and access to a shared attic. Light floors and fresh walls, ready to live in; the buyer pays no commission. Asking 265,000 zł (about €60,547). At about €776/m² it is roughly 48% below the median asking price for flats in Sosnowiec (6,587 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-sosnowiec-61k-790712
+
+### Red-brick village house on a 3,900 m² plot near Namysłów
+
+€27,127 · Wilków, Namysłów · 200 m² · RealHunt score 93 · added 2026-12-06
+
+A red-brick house of about 200 m² on a large 3,900 m² plot in a quiet village near Namysłów, Opole, in need of complete renovation, with barns and outbuildings. Photos show a long brick house on a green lawn, a furnished living room and an old wooden balcony. Asking €27,127, about €136/m².
+
+https://realhunt.co/deal/pl-wilkow-house-27k-asfc
+
+### 280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy
+
+€36,351 · Koziegłowy, Silesia · 280 m² · RealHunt score 93 · added 2026-12-06
+
+A spacious house of about 280 m² with 8 rooms on a 905 m² plot in the heart of Koziegłowy, Silesia, suited to a large family, a business or splitting into several units. Photos show a two-storey brick house on the main street and a long green garden behind it. Asking €36,351, about €130/m².
+
+https://realhunt.co/deal/pl-koziegowy-house-36k-zgte
 
 ### Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania
 
@@ -134,6 +150,14 @@ https://realhunt.co/deal/pl-zabrze-68k-033339
 A pre-war semi-detached house of 200 m² with 5 rooms and a large plot of 5,807 m² in Złotowo near Malbork, a quiet spot with history and character. Photos show red-brick walls, open fields and an old garden. Asking €46,139, about €231/m².
 
 https://realhunt.co/deal/pl-zotowo-house-46k-1sz6
+
+### House on a 1,784 m² building plot in Skorogoszcz
+
+€50,166 · Skorogoszcz, Lewin Brzeski · 300 m² · RealHunt score 91 · added 2026-12-06
+
+A house of about 300 m² with 6 rooms on the main street of Skorogoszcz, Lewin Brzeski, on a 1,784 m² plot that is all designated for building. Photos show a two-storey house with a garage and a large garden behind it, seen from above. Asking €50,166, about €167/m².
+
+https://realhunt.co/deal/pl-skorogoszcz-house-50k-iqxe
 
 ### Renovated 5-bedroom house with fireplace and garden views in Radom
 

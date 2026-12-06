@@ -16,7 +16,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Funen | Dinamarca | 15 | 89 | 94 | 93.200 € | 766 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
-| Almería | España | 14 | 88 | 95 | 89.000 € | 1.144 € |
+| Almería | España | 15 | 88 | 95 | 82.900 € | 981 € |
 | Pennsylvania | Estados Unidos | 7 | 88 | 93 | 85.929 € | 872 € |
 | Nova Scotia | Canadá | 6 | 88 | 94 | 127.100 € | 930 € |
 | Crete | Grecia | 25 | 87 | 93 | 135.000 € | 1.381 € |
@@ -50,7 +50,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Limousin | Francia | 6 | 83 | 91 | 99.000 € | 1.125 € |
 | Charente | Francia | 31 | 82 | 89 | 123.735 € | 1.050 € |
 | Languedoc | Francia | 20 | 82 | 87 | 117.000 € | 1.083 € |
-| Lot-et-Garonne | Francia | 12 | 82 | 85 | 130.000 € | 1.047 € |
+| Lot-et-Garonne | Francia | 13 | 82 | 91 | 129.600 € | 1.006 € |
 | Madrid | España | 9 | 82 | 87 | 169.000 € | 1.432 € |
 | Indre-et-Loire | Francia | 6 | 82 | 86 | 148.400 € | 1.150 € |
 | Aude | Francia | 5 | 82 | 84 | 108.000 € | 1.165 € |
@@ -75,7 +75,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.431 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.461 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

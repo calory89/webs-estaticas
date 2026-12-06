@@ -1,6 +1,6 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 307 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 307 casas es de 123.735 € (1.048 € por m², calculado con las 304 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 309 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 309 casas es de 123.650 € (1.048 € por m², calculado con las 306 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 307 |
-| Precio de salida mediano | 123.735 € |
-| Precio mediano por m² | 1.048 € (304 casas de superficie conocida) |
+| Casas en RealHunt | 309 |
+| Precio de salida mediano | 123.650 € |
+| Precio mediano por m² | 1.048 € (306 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 39.000 € · 214.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 307 casas, de mejor a peor nota
+## Las 309 casas, de mejor a peor nota
 
 ### Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine
 
@@ -65,6 +65,14 @@ Casa lista para entrar a vivir en Monts-sur-Guesnes, con 238 m² habitables y 4 
 
 https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k
 
+### Casa de pueblo de piedra con dependencias y jardín en Miramont-de-Guyenne
+
+45.000 € · Miramont-de-Guyenne, Lot-et-Garonne · 235 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de pueblo construida en piedra de aproximadamente 235 m² en Miramont-de-Guyenne, Lot-et-Garonne, con 6 habitaciones incluyendo 4 dormitorios, varias dependencias y un jardín; en la planta baja hay un vestíbulo, un dormitorio y un cuarto de ducha. Las fotos muestran chimeneas de mármol, suelos de madera, techos altos y una gran entrada de garaje antiguo. Precio solicitado €45.000, aproximadamente €191/m².
+
+https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6
+
 ### Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron
 
 59.400 € · Aubin, Aveyron · 132 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-28
@@ -72,6 +80,14 @@ https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings
 Esta casa en Aubin está lista para entrar a vivir y es una casa de piedra con espacios habitables. Tiene 2 dormitorios, 1 baño y 132 m2 de superficie habitable. Un balcón ofrece vistas panorámicas al pueblo y a las montañas, y la propiedad incluye 840 sq ft de terreno. Cuenta con doble acristalamiento, y las tiendas y cafés del pueblo están a poca distancia a pie. Rodez está a unos 38 km y el aeropuerto de Toulouse-Blagnac a unos 150 km. Precio 59.400 €, unos 450 €/m².
 
 https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k
+
+### Casa de piedra de 4 dormitorios con jardín y árboles en Courpière
+
+67.840 € · Courpière, Puy-de-Dôme · 158 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una pequeña casa de 158 m² parcialmente de piedra en Courpière, Puy-de-Dôme, con 5 habitaciones incluyendo 4 dormitorios en una parcela de 500 m² con un jardín y algunos árboles hermosos. El tejado y los suelos están en buen estado; el resto es un proyecto de reforma. Las fotos muestran una casa de dos plantas junto a un río con suelos de madera y puertas antiguas. Precio solicitado €67.840, aproximadamente €429/m².
+
+https://realhunt.co/es/deal/fr-courpiere-house-68k-wc2g
 
 ### Casa renovada de 4 dormitorios con patio y granero en Les Salles-Lavauguyon, Haute-Vienne
 

@@ -1,8 +1,8 @@
 {
- "noindex_copies": 16,
+ "noindex_copies": 14,
  "written_by_hand": {
-  "pages": 1545,
-  "words": 2688092,
+  "pages": 1575,
+  "words": 2733615,
   "english": 33,
   "failed": [
    {
@@ -135,15 +135,6 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
-    "english": 2,
-    "words": 2031,
-    "hits": [
-     "up",
-     "up"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/jp-miura-misaki-four-bed-house-2004-80k",
     "english": 1,
     "words": 1887,
@@ -173,6 +164,15 @@
     "words": 1909,
     "hits": [
      "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
+    "english": 2,
+    "words": 2031,
+    "hits": [
+     "up",
+     "up"
     ]
    },
    {
@@ -259,35 +259,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1598,
+ "twins": 1625,
  "groups": {
   "homes": {
-   "pages": 1431,
-   "twins": 1431,
+   "pages": 1461,
+   "twins": 1461,
    "words": 0,
    "english": 0,
-   "by_hand": 1431,
+   "by_hand": 1461,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1039,
-   "twins": 1039,
-   "words": 911820,
+   "pages": 1066,
+   "twins": 1066,
+   "words": 927995,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3559,
+   "words": 3540,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85
+   "spanish_pct": 84.92
   },
   "content": {
    "pages": 599,
    "twins": 597,
-   "words": 469657,
+   "words": 469795,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

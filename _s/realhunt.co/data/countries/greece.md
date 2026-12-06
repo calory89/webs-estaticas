@@ -1,6 +1,6 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 68 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 68 homes is €130,000 (€1,397 per m², from the 67 homes with a known size); the cheapest costs €68,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 6 December 2026, RealHunt lists 76 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 76 homes is €125,000 (€1,278 per m², from the 75 homes with a known size); the cheapest costs €50,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/greece · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 68 |
-| Median asking price | €130,000 |
-| Median price per m² | €1,397 (67 homes with a known size) |
-| Median size | 90 m² |
-| Cheapest and most expensive | €68,000 · €210,000 |
-| Median RealHunt score (70 to 98) | 87 |
+| Homes on RealHunt | 76 |
+| Median asking price | €125,000 |
+| Median price per m² | €1,278 (75 homes with a known size) |
+| Median size | 96 m² |
+| Cheapest and most expensive | €50,000 · €210,000 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 5.5–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Buyers from outside the EU and EFTA need a permit to buy in designated border areas (parts of northern Greece and eastern Aegean islands such as the Dodecanese and Rhodes). The government has announced a 15% transfer tax for non-EU buyers of homes from 1 January 2027, not yet final in September 2026. |
 | Yearly property tax | Owners on 1 January pay the unified property tax (ENFIA), calculated per property from its location, size, age and official zone value, with an extra charge if total Greek property exceeds €500,000. |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/greece
 
-## The 68 homes, best score first
+## The 76 homes, best score first
 
 ### House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia
 
@@ -55,6 +55,14 @@ Full guide: https://realhunt.co/guide/greece
 This ground-floor house is in good condition, with a sound structure and exterior. It has 200 square metres of living space, 3 bedrooms, 1 bathroom, a sitting room and a living room with wood parquet floors. Outdoor features include a terrace, a garden, a plot of 500 square metres, a west orientation and a view of the square. The sea is 4000 metres away and the airport is 5000 metres away. Wooden window frames complete the property. Asking €85,000, about €425/m².
 
 https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k
+
+### Former olive press house with sea views in Spartilas, Corfu
+
+€69,000 · Spartilas, Corfu · 173 m² · RealHunt score 93 · added 2026-12-06
+
+A former olive press of 172.55 m² in the traditional village of Spartilas, Corfu, overlooking the sea, on two levels, partially renovated in 2010. Photos show the original millstones, white walls, new wooden ceilings and a terrace with wide views of the sea. Asking €69,000, about €399/m².
+
+https://realhunt.co/deal/gr-spartilas-house-69k-zfaa
 
 ### Renovated 3-bedroom house with mountain views and roof terrace in Katsidoni, Crete
 
@@ -71,6 +79,14 @@ https://realhunt.co/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k
 A 116 m² two-storey house in Vasilitsi, at the southern tip of the Messinian peninsula, with views over the sea and the hills: three bedrooms, two kitchens, two living rooms and two bathrooms, a covered veranda and a vine-shaded terrace with blue railings, plus a roof terrace with views of the sea and mountains. Air conditioning, double glazing and wooden floors. Memi and Ammoudi beaches are about 3 km away. Asking €109,000, about €940/m².
 
 https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k
+
+### Village house on two floors with a roof terrace in Mesa Mouliana, Crete
+
+€72,000 · Mesa Mouliana, Sitia · 160 m² · 2 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A village house of 160 m² on two floors with a roof terrace in Mesa Mouliana, Sitia, East Crete, on a 133 m² plot, with an 80 m² open-plan ground floor, a courtyard at the front and 2 bedrooms. Photos show mountain views over green valleys and a white house above a village lane. Asking €72,000, about €450/m².
+
+https://realhunt.co/deal/gr-mesa-mouliana-house-72k-d8z3
 
 ### Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama
 
@@ -112,6 +128,22 @@ This ground-floor maisonette is in good condition. It has 3 bedrooms, a living r
 
 https://realhunt.co/deal/gr-archanes-mountain-views-maisonette-fireplace-130k
 
+### Two-level 1955 house near the sea in Charakopio, Koroni
+
+€50,000 · Charakopio, Koroni · 170 m² · RealHunt score 91 · added 2026-12-06
+
+A 170 m² house on two levels built in 1955 in Charakopio near Koroni, Messenia, on a 125 m² plot, with wooden floors, parking and a ceramic tile roof. Photos taken from above show a white house with a red roof among olive groves, with the sea on the horizon. Asking €50,000, about €294/m².
+
+https://realhunt.co/deal/gr-charakopio-house-50k-zgpe
+
+### Stone village house on a 330 m² plot in Krokees, Peloponnese
+
+€55,000 · Krokees, Laconia · 176 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A charming 176 m² stone village house on a 330 m² plot in the small town of Krokees, Laconia, 25 minutes' drive from the beach, with 2 bedrooms, a veranda and a garden with lemon trees. It is structurally sound but would benefit from renovation. Photos show a white stone house under fruit trees and a fireplace. Asking €55,000, about €312/m².
+
+https://realhunt.co/deal/gr-krokees-house-55k-x8jw
+
 ### Whitewashed Cretan village house with a roof terrace and spiral stairs
 
 €115,000 · Choumeriako, near Neapoli, Crete · 93 m² · 2 bedrooms · RealHunt score 91 · added 2026-10-16
@@ -144,6 +176,14 @@ Renovated traditional former olive oil mill with 154 m² of built area, 4 bedroo
 
 https://realhunt.co/deal/gr-kalamitsi-alexandrou-renovated-olive-mill-terrace-160k
 
+### Traditional two-storey house 3 km from the sea in Sfaka, Crete
+
+€67,000 · Sfaka, Sitia · 123 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A traditional two-storey house of 123 m² in Sfaka, Sitia, East Crete, 3 km from the sea, on a 107 m² plot, with 7 rooms including 3 bedrooms and a 12 m² terrace with beautiful views. Photos show a shady veranda among vines and olive trees, and simple furnished rooms. Asking €67,000, about €545/m².
+
+https://realhunt.co/deal/gr-sfaka-house-67k-213u
+
 ### Two-level stone house with a sea view in Marathokampos, Samos
 
 €68,000 · Agia Triada, Marathokampos, Samos (Greece) · 80 m² · 2 bedrooms · RealHunt score 90 · added 2026-10-14
@@ -151,6 +191,30 @@ https://realhunt.co/deal/gr-kalamitsi-alexandrou-renovated-olive-mill-terrace-16
 A well-kept 80 m² stone house in the upper part of Marathokampos, in the Agia Triada area, with a wonderful view of the sea. On the ground floor a kitchen, a dining room and a bathroom; upstairs two bedrooms, a living room, a hall and a WC. Wooden window frames, parquet and tiled floors and a wood boiler for heating. A traditional house in a picturesque spot, ready to live in. Asking €68,000, about €850/m².
 
 https://realhunt.co/deal/gr-samos-agia-triada-68k-20601330
+
+### Detached two-level village house with a courtyard in Limnes, Crete
+
+€70,000 · Limnes, Agios Nikolaos · 163 m² · 1 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A detached house of 163 sq m on two levels in Limnes near Agios Nikolaos, East Crete, on a 186 m² plot, with a bedroom, a kitchen and a living room, wooden window frames and a courtyard. Photos show a stone village lane, an old stone fireplace and a well. Asking €70,000, about €429/m².
+
+https://realhunt.co/deal/gr-limnes-house-70k-c4k5
+
+### Two-storey house 7 km from the sea in Stavrochori, Crete
+
+€70,000 · Stavrochori, Makry Gialos · 140 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A two-storey house of 140 m² in Stavrochori, Makry Gialos, East Crete, 7 km from the sea, on a plot of about 100 m², with 4 rooms downstairs and 4 bedrooms upstairs. It needs renovation. Photos show a courtyard under vines, blue stairs, an old stone kitchen with a fireplace and sea views from the top. Asking €70,000, about €500/m².
+
+https://realhunt.co/deal/gr-stavrochori-house-70k-x0lv
+
+### Large old stone house with a private entrance in Limnes, Crete
+
+€75,000 · Limnes, Lasithi · 166 m² · RealHunt score 90 · added 2026-12-06
+
+A spacious old stone house of 166 m² for renovation behind a private entrance in the centre of Limnes village, East Crete, on a 260 m² plot, with 4 rooms on the ground floor and 3 more upstairs. Photos show wooden ceilings, a stone arch, a paved courtyard and furnished rooms. Asking €75,000, about €452/m².
+
+https://realhunt.co/deal/gr-limnes-house-75k-he1t
 
 ### 2-bedroom house with garden and courtyard in Stavrochori, Crete
 

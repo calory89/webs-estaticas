@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 171 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 171 casas es de 125.000 € (1.231 € por m², calculado con las 168 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 172 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 172 casas es de 125.000 € (1.225 € por m², calculado con las 169 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 171 |
+| Casas en RealHunt | 172 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.231 € (168 casas de superficie conocida) |
+| Precio mediano por m² | 1.225 € (169 casas de superficie conocida) |
 | Superficie mediana | 96 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 171 casas, de mejor a peor nota
+## Las 172 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -159,6 +159,14 @@ https://realhunt.co/es/deal/es-nechite-145k-256936
 Piso de tres dormitorios bien conservado en el centro de Corme, uno de los pueblos marineros más bonitos de la Costa da Morte: cocina independiente, despensa, zona de lavado, salón con salida a un balcón amplio con vistas al mar y baño reformado. Cuarta y última planta sin vecinos encima, muy tranquilo. El edificio de los años 80 tiene fachada y zonas comunes renovadas. Tiendas, farmacia y cafeterías a pie de calle y el paseo marítimo a pocos metros. Se vende amueblado. Precio 68.500 €, unos 856 €/m².
 
 https://realhunt.co/es/deal/es-ponteceso-corme-68k-189908571
+
+### Casa de campo con vistas al valle en 1.660 m² en Oria
+
+69.500 € · Oria, Almería · 283 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa de campo espaciosa de 283 m² con 4 a 5 dormitorios encaramada en la ladera de la Rambla de Oria, Almería, con vistas impresionantes, en una parcela en su mayor parte llana de 1.661 m². El agente dice que se encuentra en buen estado y se puede habitar mientras se realizan actualizaciones. Las fotos muestran una casa de piedra, salas de estar amuebladas y una cocina. Precio solicitado 69.500 €, aproximadamente 246 €/m².
+
+https://realhunt.co/es/deal/es-oria-house-70k-d07q
 
 ### Casa de pueblo renovada en 2024 con azotea y vistas a la sierra en Vélez-Blanco
 

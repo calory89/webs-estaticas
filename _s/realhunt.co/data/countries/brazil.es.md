@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 5 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 5 casas es de 62.683 € (347 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 6 casas es de 62.683 € (347 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
+| Casas en RealHunt | 6 (muestra pequeña) |
 | Precio de salida mediano | 62.683 € |
-| Precio mediano por m² | 347 € (5 casas de superficie conocida) |
+| Precio mediano por m² | 347 € (6 casas de superficie conocida) |
 | Superficie mediana | 280 m² |
 | La más barata y la más cara | 15.322 € · 120.858 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| Nota RealHunt mediana (de 70 a 98) | 93 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo
 
@@ -50,6 +50,14 @@ https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k
 Una casa de 3 dormitorios (dos en suite) con sala y comedor, cocina y una veranda azulejos larga, en una parcela de 18 × 30 m (540 m²) en Tibau do Sul, la ciudad de Pipa Beach. Las fotos muestran una casa pintada de verde entre palmeras. Se pide €15.322, aproximadamente €47/m².
 
 https://realhunt.co/es/deal/br-pipa-house-15k-wtbw
+
+### Casa de pueblo sobrado de 3 dormitorios en Guarulhos
+
+26.048 € · Guarulhos, São Paulo · 220 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
+
+Un sobrado de dos plantas de aproximadamente 220 m² en Guarulhos, São Paulo, con 3 dormitorios, sala de estar, comedor, cocina abierta de estilo americano y cuarto de baño con ducha de cristal. Las fotos muestran suelos de baldosas, un balcón en la fachada y habitaciones amuebladas y habitadas. Precio solicitado €26.048, aproximadamente €118/m².
+
+https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz
 
 ### Casa rural de 2 dormitorios con piscina y jardín en Atibaia, São Paulo
 

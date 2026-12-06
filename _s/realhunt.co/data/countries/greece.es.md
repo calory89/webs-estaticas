@@ -1,6 +1,6 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 68 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 68 casas es de 130.000 € (1.397 € por m², calculado con las 67 casas de superficie conocida); la más barata cuesta 68.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 76 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 76 casas es de 125.000 € (1.278 € por m², calculado con las 75 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 68 |
-| Precio de salida mediano | 130.000 € |
-| Precio mediano por m² | 1.397 € (67 casas de superficie conocida) |
-| Superficie mediana | 90 m² |
-| La más barata y la más cara | 68.000 € · 210.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Casas en RealHunt | 76 |
+| Precio de salida mediano | 125.000 € |
+| Precio mediano por m² | 1.278 € (75 casas de superficie conocida) |
+| Superficie mediana | 96 m² |
+| La más barata y la más cara | 50.000 € · 210.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 5,5–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los compradores de fuera de la UE y EFTA necesitan un permiso para comprar en zonas fronterizas designadas (partes del norte de Grecia e islas del Egeo oriental como el Dodecaneso y Rodas). El gobierno ha anunciado un impuesto de transferencia del 15% para compradores no comunitarios de viviendas a partir del 1 de enero de 2027, aún no definitivo en septiembre de 2026. |
 | Impuesto anual sobre la vivienda | Quienes son propietarios a 1 de enero pagan el impuesto unificado sobre la propiedad (ENFIA), calculado por inmueble según su ubicación, superficie, antigüedad y valor oficial de la zona, con un recargo si el total de inmuebles en Grecia supera 500.000 €. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/greece
 
-## Las 68 casas, de mejor a peor nota
+## Las 76 casas, de mejor a peor nota
 
 ### Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia
 
@@ -55,6 +55,14 @@ Guía completa: https://realhunt.co/es/guide/greece
 Esta casa de planta baja está en buen estado, con una estructura sólida y un exterior en buen estado. Tiene 200 metros cuadrados habitables, 3 dormitorios, 1 baño, un salón y una sala de estar con suelos de parquet de madera. Entre sus exteriores destacan una terraza, un jardín, una parcela de 500 metros cuadrados, orientación oeste y vistas a la plaza. El mar está a 4000 metros y el aeropuerto a 5000 metros. Las ventanas son de madera. Precio 85.000 €, unos 425 €/m².
 
 https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k
+
+### Casa antigua de prensa de aceitunas con vistas al mar en Spartilas, Corfú
+
+69.000 € · Spartilas, Corfu · 173 m² · nota RealHunt 93 · añadida el 2026-12-06
+
+Una antigua prensa de aceitunas de 172,55 m² en la aldea tradicional de Spartilas, Corfú, con vistas al mar, en dos niveles, parcialmente reformada en 2010. Las fotos muestran las piedras de molino originales, paredes blancas, techos de madera nueva y una terraza con amplias vistas del mar. Precio solicitado €69.000, aproximadamente €399/m².
+
+https://realhunt.co/es/deal/gr-spartilas-house-69k-zfaa
 
 ### Casa reformada de 3 dormitorios con vistas a la montaña y azotea en Katsidoni, Creta
 
@@ -71,6 +79,14 @@ https://realhunt.co/es/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-8
 Casa de dos plantas y 116 m² en Vasilitsi, en el extremo sur de la península de Mesenia, con vistas al mar y a las colinas: tres dormitorios, dos cocinas, dos salones y dos baños, una veranda cubierta y una terraza bajo la parra con barandillas azules, más una azotea con vistas al mar y a la montaña. Aire acondicionado, doble acristalamiento y suelos de madera. Las playas de Memi y Ammoudi quedan a unos 3 km. Precio 109.000 €, unos 940 €/m².
 
 https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k
+
+### Casa de pueblo en dos plantas con terraza en azotea en Mesa Mouliana, Creta
+
+72.000 € · Mesa Mouliana, Sitia · 160 m² · 2 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa de pueblo de 160 m² en dos plantas con terraza en azotea en Mesa Mouliana, Sitia, Creta Oriental, en una parcela de 133 m², con una planta baja de planta abierta de 80 m², un patio delantero y 2 dormitorios. Las fotos muestran vistas a las montañas sobre valles verdes y una casa blanca sobre un callejón del pueblo. Precio solicitado €72.000, aproximadamente €450/m².
+
+https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3
 
 ### Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama
 
@@ -112,6 +128,22 @@ Este dúplex de planta baja está en buen estado. Tiene 3 dormitorios, salón, c
 
 https://realhunt.co/es/deal/gr-archanes-mountain-views-maisonette-fireplace-130k
 
+### Casa de dos niveles de 1955 cerca del mar en Charakopio, Koroni
+
+50.000 € · Charakopio, Koroni · 170 m² · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de 170 m² en dos niveles construida en 1955 en Charakopio cerca de Koroni, Mesenia, en una parcela de 125 m², con suelos de madera, aparcamiento y tejado de baldosas cerámicas. Las fotos tomadas desde arriba muestran una casa blanca con tejado rojo entre olivos, con el mar en el horizonte. Se pide €50.000, aproximadamente €294/m².
+
+https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe
+
+### Casa de pueblo de piedra en una parcela de 330 m² en Krokees, Peloponeso
+
+55.000 € · Krokees, Laconia · 176 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una encantadora casa de pueblo de piedra de 176 m² en una parcela de 330 m² en la pequeña localidad de Krokees, Laconia, a 25 minutos en coche de la playa, con 2 dormitorios, una galería y un jardín con limoneros. Es estructuralmente sólida pero se beneficiaría de una reforma. Las fotos muestran una casa de piedra blanca bajo árboles frutales y una chimenea. Precio solicitado €55.000, aproximadamente €312/m².
+
+https://realhunt.co/es/deal/gr-krokees-house-55k-x8jw
+
 ### Casa encalada en un pueblo de Creta con azotea y escalera de caracol
 
 115.000 € · Choumeriako, near Neapoli, Crete · 93 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-10-16
@@ -144,6 +176,14 @@ Antiguo molino de aceite tradicional reformado, con 154 m² construidos, 4 dormi
 
 https://realhunt.co/es/deal/gr-kalamitsi-alexandrou-renovated-olive-mill-terrace-160k
 
+### Casa tradicional de dos plantas a 3 km del mar en Sfaka, Creta
+
+67.000 € · Sfaka, Sitia · 123 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa tradicional de dos plantas de 123 m² en Sfaka, Sitia, Creta Oriental, a 3 km del mar, en una parcela de 107 m², con 7 habitaciones incluyendo 3 dormitorios y una terraza de 12 m² con hermosas vistas. Las fotos muestran una galería sombreada entre viñas y olivos, y habitaciones amuebladas sencillas. Se pide €67.000, aproximadamente €545/m².
+
+https://realhunt.co/es/deal/gr-sfaka-house-67k-213u
+
 ### Casa de piedra de dos plantas con vistas al mar en Marathokampos, Samos
 
 68.000 € · Agia Triada, Marathokampos, Samos (Greece) · 80 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-10-14
@@ -151,6 +191,30 @@ https://realhunt.co/es/deal/gr-kalamitsi-alexandrou-renovated-olive-mill-terrace
 Casa de piedra cuidada de 80 m² en la parte alta de Marathokampos, zona de Agia Triada, con una vista preciosa al mar. En planta baja cocina, comedor y baño; arriba dos dormitorios, salón, distribuidor y aseo. Carpintería de madera, suelos de parqué y baldosa y caldera de leña para la calefacción. Una casa tradicional en un rincón pintoresco, lista para vivir. Precio 68.000 €, unos 850 €/m².
 
 https://realhunt.co/es/deal/gr-samos-agia-triada-68k-20601330
+
+### Casa de pueblo adosada de dos niveles con patio en Limnes, Creta
+
+70.000 € · Limnes, Agios Nikolaos · 163 m² · 1 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa adosada de 163 m² en dos niveles en Limnes cerca de Agios Nikolaos, Creta Oriental, en una parcela de 186 m², con un dormitorio, una cocina y una sala de estar, marcos de ventana de madera y un patio. Las fotos muestran un callejón de pueblo de piedra, una chimenea de piedra antigua y un pozo. Precio solicitado 70.000 €, aproximadamente 429 €/m².
+
+https://realhunt.co/es/deal/gr-limnes-house-70k-c4k5
+
+### Casa de dos plantas a 7 km del mar en Stavrochori, Creta
+
+70.000 € · Stavrochori, Makry Gialos · 140 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa de dos plantas de 140 m² en Stavrochori, Makry Gialos, Creta Oriental, a 7 km del mar, en una parcela de aproximadamente 100 m², con 4 habitaciones en la planta baja y 4 dormitorios arriba. Necesita renovación. Las fotos muestran un patio bajo viñas, escaleras azules, una antigua cocina de piedra con chimenea y vistas al mar desde arriba. Se pide €70.000, aproximadamente €500/m².
+
+https://realhunt.co/es/deal/gr-stavrochori-house-70k-x0lv
+
+### Casa antigua de piedra de grandes dimensiones con entrada privada en Limnes, Creta
+
+75.000 € · Limnes, Lasithi · 166 m² · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa antigua de piedra espaciosa de 166 m² para reforma detrás de una entrada privada en el centro del pueblo de Limnes, Creta Oriental, en una parcela de 260 m², con 4 habitaciones en la planta baja y 3 más arriba. Las fotos muestran techos de madera, un arco de piedra, un patio pavimentado y habitaciones amuebladas. Precio solicitado €75.000, aproximadamente €452/m².
+
+https://realhunt.co/es/deal/gr-limnes-house-75k-he1t
 
 ### Casa de 2 dormitorios con jardín y patio en Stavrochori, Creta
 

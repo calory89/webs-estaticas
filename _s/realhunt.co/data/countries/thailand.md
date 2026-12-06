@@ -1,6 +1,6 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 5 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 5 homes is €65,664 (€469 per m², from the 5 homes with a known size); the cheapest costs €26,431 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 5 homes this is a small sample, so the median for Thailand is a rough guide.
+On 6 December 2026, RealHunt lists 6 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 6 homes is €65,664 (€469 per m², from the 6 homes with a known size); the cheapest costs €24,089 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 6 homes this is a small sample, so the median for Thailand is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/thailand · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
+| Homes on RealHunt | 6 (small sample) |
 | Median asking price | €65,664 |
-| Median price per m² | €469 (5 homes with a known size) |
+| Median price per m² | €469 (6 homes with a known size) |
 | Median size | 140 m² |
-| Cheapest and most expensive | €26,431 · €139,500 |
-| Median RealHunt score (70 to 98) | 92 |
+| Cheapest and most expensive | €24,089 · €139,500 |
+| Median RealHunt score (70 to 98) | 94 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right. |
 | Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%. |
@@ -33,7 +33,15 @@ Sources:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## The 5 homes, best score first
+## The 6 homes, best score first
+
+### Single-storey house with 300 m² of living space in Saraphi, Chiang Mai
+
+€24,089 · Khua Mung, Saraphi · 300 m² · 2 bedrooms · RealHunt score 94 · added 2026-12-06
+
+A single-storey detached house with 300 m² of usable area in Khua Mung, Saraphi, Chiang Mai, on a plot of about 437 m², with 2 bedrooms and a bathroom. Photos show a gated drive, a garden, a large covered outdoor area and spacious tiled rooms. Asking €24,089, about €80/m².
+
+https://realhunt.co/deal/th-khua-mung-house-24k-pdfv
 
 ### 2-storey house in Na Yai Am, Chanthaburi
 

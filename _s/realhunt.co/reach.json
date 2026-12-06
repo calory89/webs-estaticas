@@ -1,14 +1,14 @@
 {
  "built": "2026-12-06",
- "indexable": 9258,
- "pages_given_a_date": 8977,
+ "indexable": 9376,
+ "pages_given_a_date": 9095,
  "video_pages": 0,
- "listing_markdown": 74,
+ "listing_markdown": 78,
  "answers": {
   "en": 26,
   "es": 26
  },
- "llms_by_country": 37,
+ "llms_by_country": 39,
  "open_data": [
   "data/countries.json",
   "data/glossary.json",
@@ -29,20 +29,20 @@
  "robots_lines_added": 1,
  "indexnow": {
   "compared": true,
-  "added": 0,
-  "changed": 0,
-  "removed": 0
+  "added": 130,
+  "changed": 2082,
+  "removed": 12
  },
- "changed_today": 2981,
+ "changed_today": 2212,
  "press_pdf": [
   "press/realhunt-in-figures.pdf",
   "press/realhunt-in-figures-2026-12.pdf"
  ],
  "data_readme": 20,
  "llms_check": {
-  "urls": 329,
-  "pages": 110,
-  "files": 214,
+  "urls": 339,
+  "pages": 112,
+  "files": 222,
   "missing": [],
   "families": {
    "front": 1,
@@ -56,7 +56,7 @@
    "compare": 1,
    "new-builds": 1,
    "blog": 1,
-   "country": 37,
+   "country": 39,
    "knowledge": 3,
    "app": 5
   },
@@ -66,9 +66,9 @@
   ]
  },
  "llms_check_es": {
-  "urls": 132,
-  "pages": 85,
-  "files": 46,
+  "urls": 136,
+  "pages": 87,
+  "files": 48,
   "missing": [],
   "families": {
    "front": 1,
@@ -82,7 +82,7 @@
    "compare": 1,
    "blog": 1,
    "app": 5,
-   "country": 37,
+   "country": 39,
    "knowledge": 3
   },
   "families_absent": [
@@ -92,8 +92,8 @@
   ]
  },
  "llms_full": {
-  "bytes": 1799733,
-  "gz": 352630,
+  "bytes": 1799852,
+  "gz": 353135,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,28 +101,28 @@
   "es": 0,
   "sample": []
  },
- "releases": 124,
+ "releases": 125,
  "data_files": {
-  "data/homes.jsonl": 1151360,
-  "data/homes.csv": 397493,
-  "data/countries.json": 41905,
-  "data/countries/index.json": 14524,
+  "data/homes.jsonl": 1173560,
+  "data/homes.csv": 404785,
+  "data/countries.json": 42692,
+  "data/countries/index.json": 15259,
   "data/costs.json": 52437,
   "data/can-i-buy.json": 13222,
   "data/glossary.json": 37489,
-  "data/realhunt-homes.geojson": 443644,
-  "data/realhunt-best-homes.kml": 91580,
-  "data/changed-today.txt": 156598,
-  "research/homes.csv": 163480,
+  "data/realhunt-homes.geojson": 452405,
+  "data/realhunt-best-homes.kml": 96118,
+  "data/changed-today.txt": 115011,
+  "research/homes.csv": 166548,
   "research/removed-homes.json": 46218,
   "research/removed-by-month.json": 526,
-  "research/monthly-series.json": 1935,
+  "research/monthly-series.json": 1934,
   "research/property-portals.csv": 11579,
   "feeds/price-drops.json": 4124,
   "feeds/removed.json": 44848,
   "press/realhunt-in-figures.pdf": 3980,
-  "llms.txt": 27294,
-  "llms-full.txt": 1799733
+  "llms.txt": 27919,
+  "llms-full.txt": 1799852
  },
  "files": [
   "openapi.json",

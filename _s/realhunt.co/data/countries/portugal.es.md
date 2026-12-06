@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 38 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 38 casas es de 142.900 € (1.264 € por m², calculado con las 38 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 200.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 41 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 41 casas es de 140.000 € (1.221 € por m², calculado con las 41 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 200.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 38 |
-| Precio de salida mediano | 142.900 € |
-| Precio mediano por m² | 1.264 € (38 casas de superficie conocida) |
+| Casas en RealHunt | 41 |
+| Precio de salida mediano | 140.000 € |
+| Precio mediano por m² | 1.221 € (41 casas de superficie conocida) |
 | Superficie mediana | 110 m² |
 | La más barata y la más cara | 48.000 € · 200.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 38 casas, de mejor a peor nota
+## Las 41 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda
 
@@ -62,6 +62,14 @@ Esta casa de piedra totalmente reformada está lista para entrar a vivir, con un
 
 https://realhunt.co/es/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k
 
+### Casa de granito con un segundo edificio, patio amurallado y huerta en Póvoa de Midões
+
+67.000 € · Póvoa de Midões, Tábua · 270 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una propiedad tradicional de 270 m² con dos edificios de granito, un patio amurallado, una huerta y un horno de leña en Póvoa de Midões, Tábua, en 365 m² de terreno, con 3 dormitorios y gran potencial de renovación. Las fotos muestran una terraza cubierta, una cocina antigua con chimenea y un tejado de tejas rojas. Se pide €67.000, aproximadamente €248/m².
+
+https://realhunt.co/es/deal/pt-povoa-de-midoes-house-67k-gjbu
+
 ### Casa de pueblo con vistas a viñedos del Douro cerca de Peso da Régua
 
 70.000 € · Sanhoane, Santa Marta de Penaguião · 280 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -77,6 +85,22 @@ https://realhunt.co/es/deal/pt-sanhoane-house-70k-0c6g
 Casa de tres dormitorios que se vende totalmente amueblada y lista para vivir, en un lugar tranquilo a 5 km de Vila Nova de Paiva. Estructura sólida con muros de granito e interior en buen estado, sin señales de humedad. Cocina amplia con chimenea, comedor, tres dormitorios y un baño. El mobiliario es de madera tallada clásica portuguesa. Precio 117.500 €, unos 816 €/m².
 
 https://realhunt.co/es/deal/pt-vila-nova-de-paiva-117k-355340
+
+### Casa adosada de pueblo de tres plantas con tienda y 5 dormitorios en Vale de Azares
+
+49.500 € · Vale de Azares, Celorico da Beira · 340 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa adosada de tres plantas de 340 m² en el corazón de Vale de Azares, Celorico da Beira, con una amplia tienda de paredes de piedra en la planta baja, una cocina con chimenea y una sala de estar arriba, y 5 dormitorios. Las fotos muestran una casa de piedra con un balcón acristalado y habitaciones con baldosas ordenadas. Se pide €49.500, aproximadamente €146/m².
+
+https://realhunt.co/es/deal/pt-vale-de-azares-townhouse-50k-ddmk
+
+### Casa de 4 dormitorios con anexo, terreno y vistas a la montaña en Nogueira do Cravo
+
+78.500 € · Nogueira do Cravo, Oliveira do Hospital · 350 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa de tres plantas con 4 dormitorios de 350 m² con un anexo independiente para renovar en Nogueira do Cravo, Oliveira do Hospital, en 962 m² de terreno con vistas espectaculares de la Serra da Estrela. Las fotos muestran una galería cubierta, una cocina, un cuarto de baño y amplias vistas a la montaña. Se pide €78.500, aproximadamente €224/m².
+
+https://realhunt.co/es/deal/pt-nogueira-do-cravo-house-78k-hzue
 
 ### Casa independiente de cinco dormitorios con jardín, garaje y calefacción central en Brunhoso, Mogadouro
 

@@ -1,4 +1,4 @@
-Título: Casas en venta en Tailandia (4, desde 26.431 €) · RealHunt
+Título: Casas en venta en Tailandia (5, desde 24.089 €) · RealHunt
 URL: https://realhunt.co/es/homes/thailand
 Actualizado: 2026-12-06
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,31 +7,31 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
-4 viviendas desde 26.431 € mediana 65.664 €
+5 viviendas desde 24.089 € mediana 60.392 €
 
 ### Tres de esta lista
 
 - [Mejor notaNueva26.431 €Casa de 2 plantasNa Yai Am, Chanthaburi348 m² · 2 dorm. · 76 €/m² · Añadida hoy](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2)
-- [La más barataNueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
-- [Más metros por el dineroNueva65.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamientoSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [La más barataNueva24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · Añadida hoy](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
+- [Más metros por el dineroNueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
 
-RealHunt tiene hoy 4 casas en venta en Tailandia, con precios de 26.431 € a 139.500 €. La más barata cuesta 26.431 €: [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2), en Na Yai Am (348 m², 2 dormitorios). El precio mediano es de 65.664 € (469 €/m²), frente a 113.900 € (1.016 €/m²) de las 1431 viviendas de RealHunt en 37 países.
+RealHunt tiene hoy 5 casas en venta en Tailandia, con precios de 24.089 € a 139.500 €. La más barata cuesta 24.089 €: [Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv), en Khua Mung (300 m², 2 dormitorios). El precio mediano es de 60.392 € (431 €/m²), frente a 110.000 € (1.000 €/m²) de las 1461 viviendas de RealHunt en 39 países.
 ¿Puedes comprar aquí? Lee esto primero
 Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito.
 
 [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Tailandia
 
 Viviendas
-4
+5
 
 Desde
-[26.431 €](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2)
+[24.089 €](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
 
 Precio mediano
-65.664 €
+60.392 €
 
 Mediana por m²
-469 €/m²
+431 €/m²
 
 Tamaño mediano
 140 m²
@@ -47,39 +47,42 @@ Con límites
 
 Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
-### Las 4 viviendas, de mejor a peor nota
+### Las 5 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Thailand)
 
 - [Nota 94Nueva26.431 €Casa de 2 plantasNa Yai Am, Chanthaburi348 m² · 2 dorm. · 76 €/m² · Añadida hoyUna casa adosada de dos plantas en el proyecto Ua-Athorn Na Yai Am en la provincia de Chanthaburi, con 2 dormitorios, 1 cuarto de baño, cocina…](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2)
+- [Nota 94Nueva24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · Añadida hoyUna casa adosada de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437 m², con…](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
 - [Nota 94Nueva65.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamientoSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 8 días en RealHuntEsta casa de una sola planta lista para entrar a vivir está amueblada, así que se puede habitar desde ya.](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
 - [Nota 92Nueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 8 días en RealHuntEsta casa adosada de 2 plantas en esquina se encuentra en Min Buri, Bangkok, con una superficie útil de 140 metros cuadrados.](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
 - [Nota 84139.500 €Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 dorm. · 1.641 €/m² · 16 días en RealHuntCuota de comunidad no indicadaUn condominio de 85,3 m² con dos dormitorios y dos cuartos de baño en la 6ª planta de The Seacraze, un edificio bajo de 2012 a corta distancia de…](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
 
-### Compara las 4 viviendas, de más barata a más cara
+### Compara las 5 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 469 €/m².
+Precio mediano por m² de esta lista: 431 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
+[Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv) | Khua Mung, Saraphi | 24.089 € | 300 m² | 80 €/m² | 2 | 94 | 6 dic 2026
 [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2) | Na Yai Am, Chanthaburi | 26.431 € | 348 m² | 76 €/m² | 2 | 94 | 6 dic 2026
 [Casa adosada esquinera amueblada con piscina y aire acondicionado en Min Buri, Bangkok](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k) | Min Buri, Bangkok | 60.392 € | 140 m² | 431 €/m² | 3 | 92 | 28 nov 2026
 [Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamiento en Saraphi, Chiang Mai](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k) | Saraphi, Chiang Mai | 65.664 € | 140 m² | 469 €/m² | 3 | 94 | 28 nov 2026
 [Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua Hin](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k) | Khao Takiab, Prachuap Khiri Khan | 139.500 € | 85 m² | 1.641 €/m² | 2 | 84 | 20 nov 2026
 
-### Las 4 viviendas en cifras
+### Las 5 viviendas en cifras
 
 - Tamaño: la mitad tiene 140 m² o más. La más grande tiene 348 m²: [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2).
-- Dormitorios: 2 con 2 dormitorios, 2 con 3.
-- Tipo: 1 piso y 3 casas.
-- Entorno: 1 junto al mar, 2 en pueblos, 1 en ciudad.
-- Dónde: Bangkok (1), Chanthaburi (1), Chiang Mai (1), Prachuap Khiri Khan (1).
-- Extras que mencionan los anuncios: 1 con jardín, 2 con terraza, 3 con garaje, 2 con piscina.
+- Dormitorios: 3 con 2 dormitorios, 2 con 3.
+- Tipo: 1 piso y 4 casas.
+- Entorno: 1 junto al mar, 3 en pueblos, 1 en ciudad.
+- Dónde: Bangkok (1), Chanthaburi (1), Chiang Mai (1), Prachuap Khiri Khan (1), Saraphi (1).
+- Extras que mencionan los anuncios: 2 con jardín, 2 con terraza, 3 con garaje, 2 con piscina.
 - Notas: de 84 a 94 sobre 98. La de mejor nota: [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2).
-- La más reciente, añadida el 6 de diciembre de 2026: [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2). 4 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 6 de diciembre de 2026: [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2). 5 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Tailandia
 
 Región | Viviendas | Precio mediano
+Saraphi | 1 | 24.089 €
 Chanthaburi | 1 | 26.431 €
 Bangkok | 1 | 60.392 €
 Chiang Mai | 1 | 65.664 €
@@ -93,7 +96,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Los impuestos y gastos añaden alrededor de un 1 a 3 % al precio: Tasa de transmisión del 2% del valor oficial de tasación, a menudo repartida entre comprador y vendedor según el contrato; el vendedor paga un impuesto especial del 3,3% si vende antes de cinco años (si no, un 0,5% de timbre) y la retención; un arrendamiento de terreno se inscribe por el 1% de la renta total; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (65.664 €) son de 657 € a 1.970 €, es decir, de 66.321 € a 67.634 € en total.
+Los impuestos y gastos añaden alrededor de un 1 a 3 % al precio: Tasa de transmisión del 2% del valor oficial de tasación, a menudo repartida entre comprador y vendedor según el contrato; el vendedor paga un impuesto especial del 3,3% si vende antes de cinco años (si no, un 0,5% de timbre) y la retención; un arrendamiento de terreno se inscribe por el 1% de la renta total; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (60.392 €) son de 604 € a 1.812 €, es decir, de 60.996 € a 62.204 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 400 € a 1.200 €; sobre 80.000 €, de 800 € a 2.400 €; sobre 150.000 €, de 1.500 € a 4.500 €.
 
@@ -106,18 +109,18 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 ### En qué fijarse antes de comprar
 
 - 1 está en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 1 de 4 está donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
-- En conjunto, estas viviendas puntúan más bajo en extras (70/100 de media) y más alto en cercanía a un aeropuerto (92/100).
+- 1 de 5 está donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
+- En conjunto, estas viviendas puntúan más bajo en extras (67/100 de media) y más alto en cercanía a un aeropuerto (94/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Tailandia?
 
-Los precios de venta van de 26.431 € a 139.500 € entre 4 viviendas. La mediana es de 65.664 € (469 €/m²).
+Los precios de venta van de 24.089 € a 139.500 € entre 5 viviendas. La mediana es de 60.392 € (431 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Tailandia?
 
-Casa de 2 plantas en Na Yai Am, Chanthaburi, en Na Yai Am, anunciada por 26.431 €, con 348 m² y 2 dormitorios. Su nota en RealHunt es 94.
+Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai, en Khua Mung, anunciada por 24.089 €, con 300 m² y 2 dormitorios. Su nota en RealHunt es 94.
 
 #### ¿Pueden los extranjeros comprar una casa en Tailandia?
 
@@ -125,19 +128,21 @@ Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un pi
 
 #### ¿Cuáles son los gastos de compra en Tailandia?
 
-Alrededor de un 1 a 3 % además del precio: Tasa de transmisión del 2% del valor oficial de tasación, a menudo repartida entre comprador y vendedor según el contrato; el vendedor paga un impuesto especial del 3,3% si vende antes de cinco años (si no, un 0,5% de timbre) y la retención; un arrendamiento de terreno se inscribe por el 1% de la renta total; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (65.664 €) son de 657 € a 1.970 €. Información general, no asesoramiento fiscal.
+Alrededor de un 1 a 3 % además del precio: Tasa de transmisión del 2% del valor oficial de tasación, a menudo repartida entre comprador y vendedor según el contrato; el vendedor paga un impuesto especial del 3,3% si vende antes de cinco años (si no, un 0,5% de timbre) y la retención; un arrendamiento de terreno se inscribe por el 1% de la renta total; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (60.392 €) son de 604 € a 1.812 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Tailandia
 
-Por presupuesto [Menos de 80.000 € 3](https://realhunt.co/es/homes/thailand/under-80000)
+Por presupuesto [Menos de 80.000 € 4](https://realhunt.co/es/homes/thailand/under-80000)
 
-Por característica [Cerca de un aeropuerto 3](https://realhunt.co/es/cheap-houses/near-an-airport-in-thailand)
+Por entorno [Casas de pueblo 3](https://realhunt.co/es/homes/thailand/village-houses)
 
-Por país [Francia 288](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 164](https://realhunt.co/es/homes/spain) [Estados Unidos 110](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 67](https://realhunt.co/es/homes/greece) [Polonia 42](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 27](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Uruguay 10](https://realhunt.co/es/homes/uruguay) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Panamá 7](https://realhunt.co/es/homes/panama) [Rumanía 7](https://realhunt.co/es/homes/romania) [Túnez 7](https://realhunt.co/es/homes/tunisia) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Estonia 6](https://realhunt.co/es/homes/estonia) [Eslovenia 6](https://realhunt.co/es/homes/slovenia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Brasil 5](https://realhunt.co/es/homes/brazil) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Serbia 3](https://realhunt.co/es/homes/serbia) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por característica [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-thailand) [Cerca de un aeropuerto 4](https://realhunt.co/es/cheap-houses/near-an-airport-in-thailand)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 4 de estas 4 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Por país [Francia 290](https://realhunt.co/es/homes/france) [Dinamarca 277](https://realhunt.co/es/homes/denmark) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 110](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 75](https://realhunt.co/es/homes/greece) [Polonia 45](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 30](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Bulgaria 11](https://realhunt.co/es/homes/bulgaria) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Eslovenia 9](https://realhunt.co/es/homes/slovenia) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Panamá 7](https://realhunt.co/es/homes/panama) [Rumanía 7](https://realhunt.co/es/homes/romania) [Túnez 7](https://realhunt.co/es/homes/tunisia) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Brasil 6](https://realhunt.co/es/homes/brazil) [Estonia 6](https://realhunt.co/es/homes/estonia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Ecuador 5](https://realhunt.co/es/homes/ecuador) [Serbia 5](https://realhunt.co/es/homes/serbia) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Chile 3](https://realhunt.co/es/homes/chile) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Estos anuncios proceden de green-acres.fr (3), th.green-acres.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 4 de estas 5 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+
+Estos anuncios proceden de green-acres.fr (4), th.green-acres.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Tailandia](https://realhunt.co/es/alerts?country=Thailand)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Thailand#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Thailand)
 

@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 307 homes for sale in France, each one checked by a person. In France, the median asking price of those 307 homes is €123,735 (€1,048 per m², from the 304 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 6 December 2026, RealHunt lists 309 homes for sale in France, each one checked by a person. In France, the median asking price of those 309 homes is €123,650 (€1,048 per m², from the 306 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 307 |
-| Median asking price | €123,735 |
-| Median price per m² | €1,048 (304 homes with a known size) |
+| Homes on RealHunt | 309 |
+| Median asking price | €123,650 |
+| Median price per m² | €1,048 (306 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €214,000 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 307 homes, best score first
+## The 309 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -65,6 +65,14 @@ Move-in ready house in Monts-sur-Guesnes, with 238 m² of living space and 4 bed
 
 https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k
 
+### Stone town house with outbuildings and a garden in Miramont-de-Guyenne
+
+€45,000 · Miramont-de-Guyenne, Lot-et-Garonne · 235 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A stone-built town house of about 235 m² in Miramont-de-Guyenne, Lot-et-Garonne, with 6 rooms including 4 bedrooms, several outbuildings and a garden; on the ground floor there is an entrance hall, a bedroom and a shower room. Photos show marble fireplaces, wooden floors, high ceilings and a large old garage front. Asking €45,000, about €191/m².
+
+https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6
+
 ### Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron
 
 €59,400 · Aubin, Aveyron · 132 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-28
@@ -72,6 +80,14 @@ https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96
 This move-in ready house in Aubin is a stone village home with habitable living spaces. It has 2 bedrooms, 1 bathroom and 132 m2 of living area. A balcony offers panoramic village and mountain views, and the property includes 840 sq ft of land. Double glazing is fitted, and village shops and cafés are within walking distance. Rodez is about 38 km away and Toulouse-Blagnac Airport about 150 km. Asking €59,400, about €450/m².
 
 https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k
+
+### 4-bedroom stone house with a garden and trees in Courpière
+
+€67,840 · Courpière, Puy-de-Dôme · 158 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A small house of 158 m² partly in stone in Courpière, Puy-de-Dôme, with 5 rooms including 4 bedrooms on a 500 m² plot with a garden and some beautiful trees. The roof and floors are in good condition; the rest is a renovation project. Photos show a two-storey house by a river with wooden floors and old doors. Asking €67,840, about €429/m².
+
+https://realhunt.co/deal/fr-courpiere-house-68k-wc2g
 
 ### Renovated 4-bedroom house with courtyard and barn in Les Salles-Lavauguyon, Haute-Vienne
 

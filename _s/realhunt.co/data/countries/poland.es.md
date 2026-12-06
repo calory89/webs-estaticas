@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 42 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 42 casas es de 72.885 € (1.077 € por m², calculado con las 42 casas de superficie conocida); la más barata cuesta 31.579 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 45 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 45 casas es de 72.885 € (997 € por m², calculado con las 45 casas de superficie conocida); la más barata cuesta 27.127 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 42 |
+| Casas en RealHunt | 45 |
 | Precio de salida mediano | 72.885 € |
-| Precio mediano por m² | 1.077 € (42 casas de superficie conocida) |
-| Superficie mediana | 71 m² |
-| La más barata y la más cara | 31.579 € · 226.337 € |
+| Precio mediano por m² | 997 € (45 casas de superficie conocida) |
+| Superficie mediana | 72 m² |
+| La más barata y la más cara | 27.127 € · 226.337 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 42 casas, de mejor a peor nota
+## Las 45 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -62,6 +62,22 @@ https://realhunt.co/es/deal/pl-bytom-57k-186977
 78 m² en la última planta de un pequeño edificio de 1925 en Dębowa Góra: cuatro estancias, cocina blanca, baño moderno con bañera y acceso a un desván común. Suelos claros y paredes recién pintadas, listo para vivir; el comprador no paga comisión. Precio 265.000 zł (unos 60.547 €). A unos 776 €/m² está aproximadamente un 48% por debajo de la mediana de pisos en venta en Sosnowiec (6.587 zł/m², muestra de Morizon, octubre de 2026).
 
 https://realhunt.co/es/deal/pl-sosnowiec-61k-790712
+
+### Casa de pueblo de ladrillo rojo en una parcela de 3.900 m² cerca de Namysłów
+
+27.127 € · Wilków, Namysłów · 200 m² · nota RealHunt 93 · añadida el 2026-12-06
+
+Una casa de ladrillo rojo de aproximadamente 200 m² en una gran parcela de 3.900 m² en un pueblo tranquilo cerca de Namysłów, Opole, que necesita renovación completa, con establos y dependencias. Las fotos muestran una larga casa de ladrillo en un jardín verde, una sala de estar amueblada y un antiguo balcón de madera. Se pide €27.127, aproximadamente €136/m².
+
+https://realhunt.co/es/deal/pl-wilkow-house-27k-asfc
+
+### Casa de 280 m² con 8 habitaciones en una parcela de 905 m² en Koziegłowy central
+
+36.351 € · Koziegłowy, Silesia · 280 m² · nota RealHunt 93 · añadida el 2026-12-06
+
+Una casa espaciosa de aproximadamente 280 m² con 8 habitaciones en una parcela de 905 m² en el corazón de Koziegłowy, Silesia, adecuada para una familia grande, un negocio o división en varios inmuebles. Las fotos muestran una casa de ladrillo de dos plantas en la calle principal y un largo jardín verde detrás. Precio solicitado 36.351 €, aproximadamente 130 €/m².
+
+https://realhunt.co/es/deal/pl-koziegowy-house-36k-zgte
 
 ### Casa adosada bien mantenida con jardín y chimenea en Rumia, Pomerania
 
@@ -134,6 +150,14 @@ https://realhunt.co/es/deal/pl-zabrze-68k-033339
 Una casa pareada de antes de la guerra de 200 m² con 5 habitaciones y una parcela grande de 5.807 m² en Złotowo cerca de Malbork, un lugar tranquilo con historia y carácter. Las fotos muestran paredes de ladrillo rojo, campos abiertos y un jardín antiguo. Se pide €46.139, aproximadamente €231/m².
 
 https://realhunt.co/es/deal/pl-zotowo-house-46k-1sz6
+
+### Casa en una parcela de construcción de 1.784 m² en Skorogoszcz
+
+50.166 € · Skorogoszcz, Lewin Brzeski · 300 m² · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de aproximadamente 300 m² con 6 habitaciones en la calle principal de Skorogoszcz, Lewin Brzeski, en una parcela de 1.784 m² toda designada para construcción. Las fotos muestran una casa de dos plantas con un garaje y un gran jardín detrás, vistas desde arriba. Se pide €50.166, aproximadamente €167/m².
+
+https://realhunt.co/es/deal/pl-skorogoszcz-house-50k-iqxe
 
 ### Casa de 5 dormitorios renovada con chimenea y vistas al jardín en Radom
 

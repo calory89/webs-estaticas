@@ -26,7 +26,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Median asking price, price per m² and cheapest home in 37 countries, from 1,431 homes checked by a person. Chart, table, CSV and method. Free to quote with a link.",
+   "description": "Median asking price, price per m² and cheapest home in 39 countries, from 1,461 homes checked by a person. Chart, table, CSV and method. Free to quote with a link.",
    "schema": {
     "fields": [
      {
@@ -78,7 +78,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "How many homes, how big and at what price per m² you find for up to €50,000, €100,000 and €200,000 in 37 countries. Chart, tables and CSV.",
+   "description": "How many homes, how big and at what price per m² you find for up to €50,000, €100,000 and €200,000 in 39 countries. Chart, tables and CSV.",
    "schema": {
     "fields": [
      {
@@ -295,7 +295,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "99 homes at or under €50,000, checked by a person: how many each country and region has, the cheapest and the median size. Chart, tables and CSV.",
+   "description": "110 homes at or under €50,000, checked by a person: how many each country and region has, the cheapest and the median size. Chart, tables and CSV.",
    "schema": {
     "fields": [
      {
@@ -424,7 +424,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Median price and price per m² of 1,420 cheap homes by distance to the nearest airport: under 30 km, 30 to 60, 60 to 100 and beyond. Chart, tables and CSV.",
+   "description": "Median price and price per m² of 1,450 cheap homes by distance to the nearest airport: under 30 km, 30 to 60, 60 to 100 and beyond. Chart, tables and CSV.",
    "schema": {
     "fields": [
      {
@@ -522,7 +522,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "The 25 homes with the lowest asking price per m² in Europe on RealHunt, and the median per country, from 1,121 real listings checked by a person. Chart, tables and CSV.",
+   "description": "The 25 homes with the lowest asking price per m² in Europe on RealHunt, and the median per country, from 1,143 real listings checked by a person. Chart, tables and CSV.",
    "schema": {
     "fields": [
      {
@@ -611,7 +611,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "165 homes added to RealHunt in December 2026, in 24 countries: how many per country, the cheapest, the median price and the best scored. With the months before. Chart, tables and CSV.",
+   "description": "195 homes added to RealHunt in December 2026, in 27 countries: how many per country, the cheapest, the median price and the best scored. With the months before. Chart, tables and CSV.",
    "schema": {
     "fields": [
      {

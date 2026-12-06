@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 10 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 10 homes is €150,300 (€547 per m², from the 10 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 6 December 2026, RealHunt lists 12 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 12 homes is €93,425 (€540 per m², from the 12 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 10 |
-| Median asking price | €150,300 |
-| Median price per m² | €547 (10 homes with a known size) |
+| Homes on RealHunt | 12 |
+| Median asking price | €93,425 |
+| Median price per m² | €540 (12 homes with a known size) |
 | Median size | 173 m² |
 | Cheapest and most expensive | €23,489 · €186,300 |
 | Median RealHunt score (70 to 98) | 90 |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 10 homes, best score first
+## The 12 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -46,6 +46,22 @@ https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
 A house built in 1990 on Avenida Democracia in the east of Carmelo, two blocks from the bridge and a few steps from Avenida Rodó, with 175 m² covered and 75 m² of open land. Photos show a colourful mural, a wood stove and a tiled patio. Asking US$25,370 (about €23,489), about €134/m².
 
 https://realhunt.co/deal/uy-carmelo-house-23k-0776
+
+### 3-bedroom house with a wood stove on a 302 m² plot in Rivera
+
+€40,039 · Lagos del Norte, Rivera · 150 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A spacious 150 m² house on a 302 m² plot in Lagos del Norte, Rivera, with a large living room, a dining room with a wood-burning stove and integrated kitchen, 3 bedrooms, a bathroom, a storage room and a second bathroom. Photos show tiled floors, wooden ceilings and a brick fireplace. Asking €40,039, about €267/m².
+
+https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l
+
+### House with a wood stove, barbecue area and garage in central Rivera
+
+€71,403 · Rivera, Uruguay · 231 m² · 1 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A house of about 231 m² on a 309 m² plot on Gral. Fructuoso Rivera street in Rivera, with a living room with a wood-burning stove, a bedroom, a bathroom, a kitchen-diner, a barbecue area with a grill, a patio and a garage. Photos show a long bright living room, wooden floors and a covered patio. Asking €71,403, about €309/m².
+
+https://realhunt.co/deal/uy-rivera-house-71k-6bcp
 
 ### Two houses with a wood stove and shady garden 800 m from the beach in Cuchilla Alta
 

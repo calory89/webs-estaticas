@@ -1,6 +1,6 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 10 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 10 casas es de 150.300 € (547 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 12 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 12 casas es de 93.425 € (540 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 10 |
-| Precio de salida mediano | 150.300 € |
-| Precio mediano por m² | 547 € (10 casas de superficie conocida) |
+| Casas en RealHunt | 12 |
+| Precio de salida mediano | 93.425 € |
+| Precio mediano por m² | 540 € (12 casas de superficie conocida) |
 | Superficie mediana | 173 m² |
 | La más barata y la más cara | 23.489 € · 186.300 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 10 casas, de mejor a peor nota
+## Las 12 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -46,6 +46,22 @@ https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
 Una casa construida en 1990 en Avenida Democracia en el este de Carmelo, a dos cuadras del puente y a pocos pasos de Avenida Rodó, con 175 m² cubiertos y 75 m² de terreno abierto. Las fotos muestran un mural colorido, una estufa de leña y un patio con baldosas. Se pide US$25.370 (aproximadamente €23.489), aproximadamente €134/m².
 
 https://realhunt.co/es/deal/uy-carmelo-house-23k-0776
+
+### Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en Rivera
+
+40.039 € · Lagos del Norte, Rivera · 150 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una espaciosa casa de 150 m² en una parcela de 302 m² en Lagos del Norte, Rivera, con un amplio salón, un comedor con estufa de leña e cocina integrada, 3 dormitorios, un cuarto de baño, un trastero y un segundo cuarto de baño. Las fotos muestran suelos de baldosas, techos de madera y una chimenea de ladrillo. Se pide €40.039, aproximadamente €267/m².
+
+https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l
+
+### Casa con estufa de leña, zona de barbacoa y garaje en el centro de Rivera
+
+71.403 € · Rivera, Uruguay · 231 m² · 1 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de aproximadamente 231 m² en una parcela de 309 m² en la calle Gral. Fructuoso Rivera en Rivera, con una sala de estar con estufa de leña, un dormitorio, un cuarto de baño, una cocina-comedor, una zona de barbacoa con parrilla, un patio y un garaje. Las fotos muestran una larga sala de estar luminosa, suelos de madera y un patio cubierto. Precio solicitado €71.403, aproximadamente €309/m².
+
+https://realhunt.co/es/deal/uy-rivera-house-71k-6bcp
 
 ### Dos casas con estufa de leña y jardín sombreado a 800 m de la playa en Cuchilla Alta
 

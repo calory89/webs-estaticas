@@ -1,36 +1,38 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,465,140000,1345,448,86,,
-band,30 to 60 km,30,60,542,106500,961,519,85,,
-band,60 to 100 km,60,100,355,105000,937,344,84,,
+band,under 30 km,0,30,479,134400,1282,462,86,,
+band,30 to 60 km,30,60,554,105000,946,531,85,,
+band,60 to 100 km,60,100,359,102500,930,348,84,,
 band,100 km or more,100,,58,123000,939,55,83,,
+country,Ecuador,,,5,,,,,4,100
 country,Bolivia,,,10,,,,,7,100
 country,Netherlands,,,18,,,,,14,100
-country,Thailand,,,5,,,,,14,80
+country,Thailand,,,6,,,,,14,83
 country,United States,,,114,,,,,15,89
 country,Colombia,,,9,,,,,16,100
 country,Mexico,,,12,,,,,20,100
 country,Romania,,,7,,,,,23,86
 country,Dominican Republic,,,5,,,,,25,100
 country,South Africa,,,5,,,,,27,80
-country,Slovenia,,,6,,,,,30,100
+country,Slovenia,,,9,,,,,30,100
 country,Panama,,,6,,,,,31,67
-country,Greece,,,68,,,,,33,91
-country,Brazil,,,5,,,,,36,80
+country,Greece,,,76,,,,,32,92
+country,Brazil,,,6,,,,,36,83
 country,Cyprus,,,5,,,,,36,100
 country,Denmark,,,277,,,,,36,83
-country,Spain,,,171,,,,,38,76
+country,Uruguay,,,12,,,,,37,67
+country,Spain,,,172,,,,,38,76
 country,Japan,,,29,,,,,44,83
 country,Italy,,,103,,,,,45,69
 country,Bulgaria,,,11,,,,,47,55
 country,Sweden,,,33,,,,,48,73
 country,Estonia,,,6,,,,,53,100
 country,Tunisia,,,7,,,,,53,57
-country,Uruguay,,,10,,,,,54,60
 country,United Kingdom,,,8,,,,,55,63
-country,France,,,307,,,,,58,52
+country,France,,,309,,,,,58,52
+country,Poland,,,45,,,,,60,49
+country,Portugal,,,41,,,,,60,49
 country,Canada,,,19,,,,,61,37
-country,Poland,,,42,,,,,61,48
-country,Portugal,,,38,,,,,64,45
 country,Germany,,,18,,,,,66,28
+country,Serbia,,,5,,,,,68,40
 country,Switzerland,,,10,,,,,71,30
 country,Finland,,,9,,,,,75,33

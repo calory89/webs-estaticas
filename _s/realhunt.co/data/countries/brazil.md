@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 5 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 5 homes is €62,683 (€347 per m², from the 5 homes with a known size); the cheapest costs €15,322 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 5 homes this is a small sample, so the median for Brazil is a rough guide.
+On 6 December 2026, RealHunt lists 6 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 6 homes is €62,683 (€347 per m², from the 6 homes with a known size); the cheapest costs €15,322 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 6 homes this is a small sample, so the median for Brazil is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
+| Homes on RealHunt | 6 (small sample) |
 | Median asking price | €62,683 |
-| Median price per m² | €347 (5 homes with a known size) |
+| Median price per m² | €347 (6 homes with a known size) |
 | Median size | 280 m² |
 | Cheapest and most expensive | €15,322 · €120,858 |
-| Median RealHunt score (70 to 98) | 92 |
+| Median RealHunt score (70 to 98) | 93 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 5 homes, best score first
+## The 6 homes, best score first
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
@@ -50,6 +50,14 @@ https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k
 A 3-bedroom house (two en-suite) with a living and dining room, kitchen and a long tiled veranda, on an 18 × 30 m plot (540 m²) in Tibau do Sul, the town of Pipa Beach. Photos show a green-painted house among palm trees. Asking €15,322, about €47/m².
 
 https://realhunt.co/deal/br-pipa-house-15k-wtbw
+
+### 3-bedroom sobrado townhouse in Guarulhos
+
+€26,048 · Guarulhos, São Paulo · 220 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A two-storey sobrado of about 220 m² in Guarulhos, São Paulo, with 3 bedrooms, a living room, a dining room, an open American-style kitchen and a bathroom with a glass shower. Photos show tiled floors, a balcony at the front and furnished, lived-in rooms. Asking €26,048, about €118/m².
+
+https://realhunt.co/deal/br-guarulhos-townhouse-26k-likz
 
 ### Rural 2-bedroom house with pool and garden in Atibaia, São Paulo
 

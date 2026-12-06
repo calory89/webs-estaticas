@@ -1,6 +1,6 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 5 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 5 casas es de 65.664 € (469 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 26.431 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 6 casas es de 65.664 € (469 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 24.089 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
+| Casas en RealHunt | 6 (muestra pequeña) |
 | Precio de salida mediano | 65.664 € |
-| Precio mediano por m² | 469 € (5 casas de superficie conocida) |
+| Precio mediano por m² | 469 € (6 casas de superficie conocida) |
 | Superficie mediana | 140 m² |
-| La más barata y la más cara | 26.431 € · 139.500 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| La más barata y la más cara | 24.089 € · 139.500 € |
+| Nota RealHunt mediana (de 70 a 98) | 94 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito. |
 | Impuesto anual sobre la vivienda | Impuesto sobre terrenos y edificios sobre el valor oficial de tasación, con tipos según el uso: una vivienda que no es la residencia principal registrada del dueño paga desde el 0,02%, y el suelo comercial o sin uso paga más, hasta el 1,2%. |
@@ -33,7 +33,15 @@ Fuentes:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
+
+### Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai
+
+24.089 € · Khua Mung, Saraphi · 300 m² · 2 dormitorios · nota RealHunt 94 · añadida el 2026-12-06
+
+Una casa adosada de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437 m², con 2 dormitorios y un cuarto de baño. Las fotos muestran un acceso vallado, un jardín, una gran área exterior cubierta y habitaciones espaciosas con baldosas. Precio solicitado 24.089 €, aproximadamente 80 €/m².
+
+https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv
 
 ### Casa de 2 plantas en Na Yai Am, Chanthaburi
 

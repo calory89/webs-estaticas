@@ -1,6 +1,6 @@
 # RealHunt: France
 
-> Homes for sale in France on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-06. 307 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in France on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-06. 309 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -8,20 +8,20 @@ Source: https://realhunt.co/homes/france
 
 ## Houses for sale in France
 
-List last changed 29 November 2026. Jump to the homes
+List last changed 6 December 2026. Jump to the homes
 
-288 homes from €39,000 median €124,800
+290 homes from €39,000 median €124,800
 
 ### Three picks from this list
 
 - [Best score€39,950171 m² house with a former shop in the centre of Bussière-PoitevineBussière-Poitevine, Haute-Vienne171 m² · 3 bed · €234/m² · 53 days on RealHunt](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775)
 - [Cheapest€39,000Renovated two-room flat for €39,000 in Saint-ÉtienneMontaud, Saint-Étienne45 m² · 1 bed · €867/m² · 54 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/fr-saint-etienne-39k-705662)
-- [Most space for the moneyNew€95,700Move-in ready 4-bedroom house with cellar and outbuildingsMonts-sur-Guesnes, Vienne238 m² · 4 bed · €402/m² · 8 days on RealHunt](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k)
+- [Most space for the moneyNew€45,000Stone town house with outbuildings and a gardenMiramont-de-Guyenne, Lot-et-Garonne235 m² · 4 bed · €191/m² · Added today](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6)
 
-RealHunt lists 288 houses for sale in France today, priced from €39,000 to €214,000. The cheapest costs €39,000: [Renovated two-room flat for €39,000 in Saint-Étienne](https://realhunt.co/deal/fr-saint-etienne-39k-705662), in Montaud (45 m², 1 bedroom). The median price is €124,800 (€1,050/m²), against €113,900 (€1,016/m²) for the 1431 homes on RealHunt in 37 countries.
+RealHunt lists 290 houses for sale in France today, priced from €39,000 to €214,000. The cheapest costs €39,000: [Renovated two-room flat for €39,000 in Saint-Étienne](https://realhunt.co/deal/fr-saint-etienne-39k-705662), in Montaud (45 m², 1 bedroom). The median price is €124,800 (€1,050/m²), against €110,000 (€1,000/m²) for the 1461 homes on RealHunt in 39 countries.
 
 Homes
-288
+290
 
 From
 [€39,000](https://realhunt.co/deal/fr-saint-etienne-39k-705662)
@@ -33,7 +33,7 @@ Median per m²
 €1,050/m²
 
 Median size
-114 m²
+115 m²
 
 Top score
 92
@@ -48,12 +48,14 @@ Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
-### The 30 best of 288, by score
+### The 30 best of 290, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=France)
 
 - [Score 92€39,950171 m² house with a former shop in the centre of Bussière-PoitevineBussière-Poitevine, Haute-Vienne171 m² · 3 bed · €234/m² · 53 days on RealHuntIn the heart of the village, next to the baker, pharmacy and school: a cellar, a kitchen, a living room, a WC and a former shop with a street…](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775)
 - [Score 92New€95,700Move-in ready 4-bedroom house with cellar and outbuildingsMonts-sur-Guesnes, Vienne238 m² · 4 bed · €402/m² · 8 days on RealHuntMove-in ready house in Monts-sur-Guesnes, with 238 m² of living space and 4 bedrooms.](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k)
+- [Score 91New€45,000Stone town house with outbuildings and a gardenMiramont-de-Guyenne, Lot-et-Garonne235 m² · 4 bed · €191/m² · Added todayA stone-built town house of about 235 m² in Miramont-de-Guyenne, Lot-et-Garonne, with 6 rooms including 4 bedrooms, several outbuildings and a…](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6)
+- [Score 91New€67,8404-bedroom stone house with a garden and treesCourpière, Puy-de-Dôme158 m² · 4 bed · €429/m² · Added todayA small house of 158 m² partly in stone in Courpière, Puy-de-Dôme, with 5 rooms including 4 bedrooms on a 500 m² plot with a garden and some…](https://realhunt.co/deal/fr-courpiere-house-68k-wc2g)
 - [Score 91New€100,000Fully renovated 4-bedroom family house with garden and garagesMagnac-Laval, Limousin158 m² · 4 bed · €633/m² · 8 days on RealHuntThis fully renovated house has been rewired, replumbed and fitted with full double glazing.](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k)
 - [Score 91New€59,400Move-in ready 2-bedroom stone house with balcony and viewsAubin, Aveyron132 m² · 2 bed · €450/m² · 8 days on RealHuntThis move-in ready house in Aubin is a stone village home with habitable living spaces.](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k)
 - [Score 91New€99,999Renovated 4-bedroom house with courtyard and barnLes Salles-Lavauguyon, Haute-Vienne180 m² · 4 bed · €556/m² · 8 days on RealHuntRenovated four-bedroom house of 180 m2 in the centre of a village.](https://realhunt.co/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k)
@@ -80,18 +82,17 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 87New€86,000Renovated 3-bedroom house with garden and countryside viewsSanxay, Vienne90 m² · 3 bed · €956/m² · 8 days on RealHuntThis renovated house on medieval foundations is suitable for all year living.](https://realhunt.co/deal/fr-sanxay-renovated-village-house-wine-cellar-86k)
 - [Score 87New€60,000Cottage with barn, fireplace and gardenBussière-Poitevine, Haute-Vienne90 m² · 2 bed · €667/m² · 8 days on RealHuntThis cottage sits in a quiet hamlet and is ideal to lock up and leave.](https://realhunt.co/deal/fr-bussiere-poitevine-cottage-barn-fireplace-garden-60k)
 - [Score 87New€56,0002-bedroom cottage with barn and landExideuil-sur-Vienne, Charente84 m² · 2 bed · €667/m² · 8 days on RealHuntThis two-bedroom cottage sits in a well maintained hamlet in Exideuil-sur-Vienne.](https://realhunt.co/deal/fr-exideuil-sur-vienne-holiday-cottage-barn-plot-56k)
-- [Score 87New€115,0003-bedroom house with garden and garage in Antugnac, Aude, LanguedocAntugnac, Languedoc160 m² · 3 bed · €719/m² · 8 days on RealHuntThis house in the village of Antugnac offers approximately 160 m2 of living space on three levels.](https://realhunt.co/deal/fr-antugnac-family-house-garden-garage-115k)
-- [Score 86New€159,000Fully renovated 3-bedroom village house with roof terrace and viewsCruzy, Hérault158 m² · 3 bed · €1,006/m² · 8 days on RealHuntThis fully renovated village house is move-in ready.](https://realhunt.co/deal/fr-cruzy-renovated-village-house-terrace-views-159k)
 
-Showing the 30 best-scored of 288 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 290 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 288
+### Compare the 30 cheapest of 290
 
 Median price per m² of this list: €1,050/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Renovated two-room flat for €39,000 in Saint-Étienne](https://realhunt.co/deal/fr-saint-etienne-39k-705662) | Montaud, Saint-Étienne | €39,000 | 45 m² | €867/m² | 1 | 84 | 13 Oct 2026
 [171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775) | Bussière-Poitevine, Haute-Vienne | €39,950 | 171 m² | €234/m² | 3 | 92 | 14 Oct 2026
+[Stone town house with outbuildings and a garden in Miramont-de-Guyenne](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) | Miramont-de-Guyenne, Lot-et-Garonne | €45,000 | 235 m² | €191/m² | 4 | 91 | 6 Dec 2026
 [3-bed stone house in the heart of a village](https://realhunt.co/deal/Dc-ogTBIKeI) | Le Lonzac, Nouvelle-Aquitaine | €46,000 | · | · | 3 | 86 | 23 Sep 2026
 [Country house with a veranda near the Saint-Rémy lake, Thiers](https://realhunt.co/deal/fr-thiers-49k-mo1869) | Thiers, Puy-de-Dôme | €49,900 | 120 m² | €416/m² | 3 | 89 | 14 Oct 2026
 [Renovated three-level house with an energy rating C in Decazeville, Aveyron](https://realhunt.co/deal/fr-decazeville-49k-900846) | Decazeville, Aveyron | €49,980 | 116 m² | €431/m² | 3 | 90 | 14 Oct 2026
@@ -119,28 +120,26 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Move-in ready 2-bedroom townhouse with river views and fireplace in Chabanais, Charente](https://realhunt.co/deal/fr-chabanais-riverside-townhouse-river-views-fireplace-64k) | Chabanais, Charente | €64,500 | 97 m² | €665/m² | 2 | 89 | 28 Nov 2026
 [3-bedroom house with converted attic and new roof in Leugny, Burgundy](https://realhunt.co/deal/fr-leugny-village-house-converted-attic-66k) | Leugny, Burgundy | €66,000 | 73 m² | €904/m² | 3 | 80 | 28 Nov 2026
 [Character house with panoramic views in Treignac](https://realhunt.co/deal/fr-treignac-66k-6l5r27) | Treignac, Corrèze | €66,600 | 88 m² | €757/m² | 2 | 83 | 5 Oct 2026
-[Move-in ready stone townhouse with fireplace and terrace in Montsecret-Clairefougère, Normandy](https://realhunt.co/deal/fr-montsecret-clairefougere-stone-townhouse-fireplace-terrace-69k) | Montsecret-Clairefougère, Normandy | €67,000 | 104 m² | €644/m² | 3 | 88 | 28 Nov 2026
 
-### The 288 homes in numbers
+### The 290 homes in numbers
 
-- Size: half of them have 114 m² or more. The largest has 307 m²: [4-bedroom manor house with garden, terrace and outbuilding in Durance, Lot-et-Garonne](https://realhunt.co/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k).
-- Bedrooms: 13 with 1 bedroom, 75 with 2, 112 with 3, 86 with 4 or more; 2 listings do not say.
-- Type: 11 apartments and 277 houses.
-- Setting: 1 by the sea, 224 in villages, 41 in towns.
+- Size: half of them have 115 m² or more. The largest has 307 m²: [4-bedroom manor house with garden, terrace and outbuilding in Durance, Lot-et-Garonne](https://realhunt.co/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k).
+- Bedrooms: 13 with 1 bedroom, 75 with 2, 112 with 3, 88 with 4 or more; 2 listings do not say.
+- Type: 11 apartments and 279 houses.
+- Setting: 1 by the sea, 226 in villages, 41 in towns.
 - Where: Charente (27), Burgundy (22), Languedoc (19), Dordogne (14), Brittany (13), Vienne (13).
 - Lowest median price: Saint-Étienne, €55,500 across 4 homes. Highest: Provence, €168,000 across 3.
-- Extras named in the listings: 189 with a garden, 134 with a terrace, 145 with a garage, 8 with a pool, 121 with a fireplace, 1 with a sauna.
+- Extras named in the listings: 191 with a garden, 134 with a terrace, 146 with a garage, 8 with a pool, 122 with a fireplace, 1 with a sauna.
 - Scores: 74 to 92 out of 98. The best rated: [171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775).
-- Newest, added 29 November 2026: [Renovated 2-bedroom house with cellar and balcony in Marcillat-en-Combraille, Allier](https://realhunt.co/deal/fr-marcillat-en-combraille-renovated-village-house-50k). 269 of these homes were added in the last 30 days.
+- Newest, added 6 December 2026: [Stone town house with outbuildings and a garden in Miramont-de-Guyenne](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6). 271 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €39,000 to €105,000, 96 homes with a median of 85 m², most often 2 bedrooms; from €105,520 to €137,900, 96 homes with a median of 116 m², most often 3 bedrooms; from €138,000 to €214,000, 96 homes with a median of 130 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €39,000 to €105,000, 97 homes with a median of 85 m², most often 2 bedrooms; from €105,000 to €137,000, 96 homes with a median of 116 m², most often 3 bedrooms; from €137,900 to €214,000, 97 homes with a median of 129 m², most often 3 bedrooms.
 
 ### Median price by region in France
 
 Region | Homes | Median price
-Puy-de-Dôme | 1 | €49,900
 Mulhouse | 1 | €51,800
 Marseille | 1 | €54,000
 Le Mans | 1 | €55,000
@@ -150,6 +149,7 @@ Dijon | 1 | €57,000
 Grenoble | 1 | €59,000
 Le Havre | 1 | €59,990
 Perpignan | 2 | €60,000
+Puy-de-Dôme | 2 | €67,840
 [Aveyron](https://realhunt.co/homes/france/aveyron) | 4 | €75,000
 Normandy | 2 | €95,850
 Limousin | 6 | €99,000
@@ -172,7 +172,7 @@ Pas-de-Calais | 2 | €116,000
 Morbihan | 1 | €125,080
 Haute-Loire | 1 | €127,000
 [Brittany](https://realhunt.co/homes/france/brittany) | 13 | €129,000
-[Lot-et-Garonne](https://realhunt.co/homes/france/lot-et-garonne) | 11 | €129,600
+[Lot-et-Garonne](https://realhunt.co/homes/france/lot-et-garonne) | 12 | €129,600
 [Haute-Marne](https://realhunt.co/homes/france/haute-marne) | 4 | €129,800
 Lot | 2 | €129,900
 Île-de-France | 1 | €129,990
@@ -230,18 +230,18 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 3 of the 288 listings give no floor area, so their price per m² cannot be compared.
+- 3 of the 290 listings give no floor area, so their price per m² cannot be compared.
 - 11 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 3 of 288 are close to a motorway, a railway or an airport (high on our noise check).
-- 4 of 288 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- 2 of 288 show an approximate map position: the listing names the town, not the street.
+- 3 of 290 are close to a motorway, a railway or an airport (high on our noise check).
+- 4 of 290 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 2 of 290 show an approximate map position: the listing names the town, not the street.
 - As a group these homes score lowest on buying costs (36/100 on average) and highest on distance to an airport (77/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in France cost?
 
-Asking prices run from €39,000 to €214,000 across 288 homes. The median is €124,800, or €1,050/m².
+Asking prices run from €39,000 to €214,000 across 290 homes. The median is €124,800, or €1,050/m².
 
 #### What is the cheapest house for sale in France?
 
@@ -261,35 +261,35 @@ Among regions with at least 3 homes on RealHunt, Saint-Étienne has the lowest m
 
 ### More searches in France
 
-By budget [Under €50,000 5](https://realhunt.co/homes/france/under-50000) [Under €60,000 25](https://realhunt.co/homes/france/under-60000) [Under €80,000 44](https://realhunt.co/homes/france/under-80000) [Under €100,000 88](https://realhunt.co/homes/france/under-100000) [Under €150,000 259](https://realhunt.co/homes/france/under-150000)
+By budget [Under €50,000 6](https://realhunt.co/homes/france/under-50000) [Under €60,000 26](https://realhunt.co/homes/france/under-60000) [Under €80,000 46](https://realhunt.co/homes/france/under-80000) [Under €100,000 90](https://realhunt.co/homes/france/under-100000) [Under €150,000 261](https://realhunt.co/homes/france/under-150000)
 
-By setting [Village houses 224](https://realhunt.co/homes/france/village-houses) [In town 41](https://realhunt.co/homes/france/in-town)
+By setting [Village houses 226](https://realhunt.co/homes/france/village-houses) [In town 41](https://realhunt.co/homes/france/in-town)
 
 By type [Apartments 11](https://realhunt.co/homes/france/apartments)
 
-By bedrooms [1 bedroom 13](https://realhunt.co/homes/france/1-bedroom) [2 bedrooms 75](https://realhunt.co/homes/france/2-bedroom) [3 bedrooms 112](https://realhunt.co/homes/france/3-bedroom) [4+ bedrooms 86](https://realhunt.co/homes/france/4-bedroom)
+By bedrooms [1 bedroom 13](https://realhunt.co/homes/france/1-bedroom) [2 bedrooms 75](https://realhunt.co/homes/france/2-bedroom) [3 bedrooms 112](https://realhunt.co/homes/france/3-bedroom) [4+ bedrooms 88](https://realhunt.co/homes/france/4-bedroom)
 
-By region [Charente 27](https://realhunt.co/homes/france/charente) [Burgundy 22](https://realhunt.co/homes/france/burgundy) [Languedoc 19](https://realhunt.co/homes/france/languedoc) [Dordogne 14](https://realhunt.co/homes/france/dordogne) [Brittany 13](https://realhunt.co/homes/france/brittany) [Vienne 13](https://realhunt.co/homes/france/vienne) [Lot-et-Garonne 11](https://realhunt.co/homes/france/lot-et-garonne) [Deux-Sèvres 10](https://realhunt.co/homes/france/deux-sevres) [Poitou-Charentes 10](https://realhunt.co/homes/france/poitou-charentes) [Allier 9](https://realhunt.co/homes/france/allier) [Creuse 7](https://realhunt.co/homes/france/creuse) [Corrèze 6](https://realhunt.co/homes/france/correze) [Gers 6](https://realhunt.co/homes/france/gers) [Haute-Vienne 6](https://realhunt.co/homes/france/haute-vienne) [Indre-et-Loire 6](https://realhunt.co/homes/france/indre-et-loire) [Lorraine 6](https://realhunt.co/homes/france/lorraine) [Aude 5](https://realhunt.co/homes/france/aude) [Charente-Maritime 5](https://realhunt.co/homes/france/charente-maritime) [Auvergne 4](https://realhunt.co/homes/france/auvergne) [Aveyron 4](https://realhunt.co/homes/france/aveyron) [Haute-Marne 4](https://realhunt.co/homes/france/haute-marne) [Indre 4](https://realhunt.co/homes/france/indre) [Mayenne 4](https://realhunt.co/homes/france/mayenne) [Saint-Étienne 4](https://realhunt.co/homes/france/saint-etienne)
+By region [Charente 27](https://realhunt.co/homes/france/charente) [Burgundy 22](https://realhunt.co/homes/france/burgundy) [Languedoc 19](https://realhunt.co/homes/france/languedoc) [Dordogne 14](https://realhunt.co/homes/france/dordogne) [Brittany 13](https://realhunt.co/homes/france/brittany) [Vienne 13](https://realhunt.co/homes/france/vienne) [Lot-et-Garonne 12](https://realhunt.co/homes/france/lot-et-garonne) [Deux-Sèvres 10](https://realhunt.co/homes/france/deux-sevres) [Poitou-Charentes 10](https://realhunt.co/homes/france/poitou-charentes) [Allier 9](https://realhunt.co/homes/france/allier) [Creuse 7](https://realhunt.co/homes/france/creuse) [Corrèze 6](https://realhunt.co/homes/france/correze) [Gers 6](https://realhunt.co/homes/france/gers) [Haute-Vienne 6](https://realhunt.co/homes/france/haute-vienne) [Indre-et-Loire 6](https://realhunt.co/homes/france/indre-et-loire) [Lorraine 6](https://realhunt.co/homes/france/lorraine) [Aude 5](https://realhunt.co/homes/france/aude) [Charente-Maritime 5](https://realhunt.co/homes/france/charente-maritime) [Auvergne 4](https://realhunt.co/homes/france/auvergne) [Aveyron 4](https://realhunt.co/homes/france/aveyron) [Haute-Marne 4](https://realhunt.co/homes/france/haute-marne) [Indre 4](https://realhunt.co/homes/france/indre) [Mayenne 4](https://realhunt.co/homes/france/mayenne) [Saint-Étienne 4](https://realhunt.co/homes/france/saint-etienne)
 
 By area [Limousin 25](https://realhunt.co/homes/france/limousin)
 
-By feature [Near a lake 3](https://realhunt.co/cheap-houses/near-a-lake-in-france) [With a garden 189](https://realhunt.co/cheap-houses/with-garden-in-france) [With a pool 8](https://realhunt.co/cheap-houses/with-pool-in-france) [Stone houses 63](https://realhunt.co/cheap-houses/stone-houses-in-france) [Cabins and cottages 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [With a terrace 135](https://realhunt.co/cheap-houses/with-a-terrace-in-france) [Move-in ready 68](https://realhunt.co/cheap-houses/turnkey-in-france) [With land 34](https://realhunt.co/cheap-houses/with-land-in-france) [With a fireplace 121](https://realhunt.co/cheap-houses/with-fireplace-in-france) [With a garage 145](https://realhunt.co/cheap-houses/with-garage-in-france) [In the mountains 6](https://realhunt.co/cheap-houses/in-the-mountains-in-france) [Olive trees or vines 9](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-france) [Near an airport 35](https://realhunt.co/cheap-houses/near-an-airport-in-france) [Under €500/m² 6](https://realhunt.co/cheap-houses/under-500-per-sqm-in-france) [Over 100 m² under €50,000 3](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-france) [Score 90+ 7](https://realhunt.co/cheap-houses/score-90-plus-in-france) [Hand-picked 8](https://realhunt.co/cheap-houses/editors-picks-in-france) [Price cuts 5](https://realhunt.co/cheap-houses/price-drops-in-france) [Single-storey 12](https://realhunt.co/cheap-houses/single-storey-in-france) [Period features 34](https://realhunt.co/cheap-houses/with-period-features-in-france) [Quiet location 15](https://realhunt.co/cheap-houses/quiet-location-in-france) [Unusual buildings 3](https://realhunt.co/cheap-houses/unusual-buildings-in-france) [Business premises 3](https://realhunt.co/cheap-houses/with-business-premises-in-france) [Fibre internet 7](https://realhunt.co/cheap-houses/with-fibre-internet-in-france) [Over 80 m² 248](https://realhunt.co/cheap-houses/over-80-sqm-in-france) [Over 120 m² 114](https://realhunt.co/cheap-houses/over-120-sqm-in-france)
+By feature [Near a lake 3](https://realhunt.co/cheap-houses/near-a-lake-in-france) [With a garden 191](https://realhunt.co/cheap-houses/with-garden-in-france) [With a pool 8](https://realhunt.co/cheap-houses/with-pool-in-france) [Stone houses 65](https://realhunt.co/cheap-houses/stone-houses-in-france) [Cabins and cottages 13](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [With a terrace 135](https://realhunt.co/cheap-houses/with-a-terrace-in-france) [Move-in ready 68](https://realhunt.co/cheap-houses/turnkey-in-france) [With land 34](https://realhunt.co/cheap-houses/with-land-in-france) [With a fireplace 122](https://realhunt.co/cheap-houses/with-fireplace-in-france) [With a garage 146](https://realhunt.co/cheap-houses/with-garage-in-france) [In the mountains 6](https://realhunt.co/cheap-houses/in-the-mountains-in-france) [Olive trees or vines 9](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-france) [Near an airport 37](https://realhunt.co/cheap-houses/near-an-airport-in-france) [Under €500/m² 8](https://realhunt.co/cheap-houses/under-500-per-sqm-in-france) [Over 100 m² under €50,000 4](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-france) [Score 90+ 9](https://realhunt.co/cheap-houses/score-90-plus-in-france) [Hand-picked 8](https://realhunt.co/cheap-houses/editors-picks-in-france) [New this week 3](https://realhunt.co/cheap-houses/new-this-week-in-france) [Price cuts 5](https://realhunt.co/cheap-houses/price-drops-in-france) [Single-storey 12](https://realhunt.co/cheap-houses/single-storey-in-france) [Period features 34](https://realhunt.co/cheap-houses/with-period-features-in-france) [Quiet location 15](https://realhunt.co/cheap-houses/quiet-location-in-france) [Unusual buildings 3](https://realhunt.co/cheap-houses/unusual-buildings-in-france) [Business premises 3](https://realhunt.co/cheap-houses/with-business-premises-in-france) [Fibre internet 7](https://realhunt.co/cheap-houses/with-fibre-internet-in-france) [Over 80 m² 250](https://realhunt.co/cheap-houses/over-80-sqm-in-france) [Over 120 m² 116](https://realhunt.co/cheap-houses/over-120-sqm-in-france)
 
-Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-france) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-france) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-france)
+Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-france) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-france)
 
-By feature and budget [Houses under €100,000 77](https://realhunt.co/cheap-houses/houses-under-100000-in-france) [With a garden under €100,000 45](https://realhunt.co/cheap-houses/with-garden-under-100000-in-france) [Move-in ready under €100,000 27](https://realhunt.co/cheap-houses/turnkey-under-100000-in-france) [Stone houses under €100,000 15](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-france) [Village houses under €50,000 4](https://realhunt.co/cheap-houses/village-houses-under-50000-in-france)
+By feature and budget [Houses under €100,000 79](https://realhunt.co/cheap-houses/houses-under-100000-in-france) [With a garden under €100,000 47](https://realhunt.co/cheap-houses/with-garden-under-100000-in-france) [Move-in ready under €100,000 27](https://realhunt.co/cheap-houses/turnkey-under-100000-in-france) [Stone houses under €100,000 17](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-france) [Village houses under €50,000 5](https://realhunt.co/cheap-houses/village-houses-under-50000-in-france)
 
-In pounds and dollars [Under £100,000 132](https://realhunt.co/cheap-houses/under-100000-pounds-in-france) [Under $100,000 58](https://realhunt.co/cheap-houses/under-100000-dollars-in-france)
+In pounds and dollars [Under £100,000 134](https://realhunt.co/cheap-houses/under-100000-pounds-in-france) [Under $100,000 60](https://realhunt.co/cheap-houses/under-100000-dollars-in-france)
 
 Near a city [Near Lyon 7](https://realhunt.co/cheap-houses/near-lyon) [Near Toulouse 32](https://realhunt.co/cheap-houses/near-toulouse)
 
-Neighbouring countries [Spain 164](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Switzerland 10](https://realhunt.co/homes/switzerland) [Germany 18](https://realhunt.co/homes/germany)
+Neighbouring countries [Spain 165](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Switzerland 10](https://realhunt.co/homes/switzerland) [Germany 18](https://realhunt.co/homes/germany)
 
-By country [Denmark 277](https://realhunt.co/homes/denmark) [Spain 164](https://realhunt.co/homes/spain) [United States 110](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 67](https://realhunt.co/homes/greece) [Poland 42](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 27](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Bolivia 10](https://realhunt.co/homes/bolivia) [Uruguay 10](https://realhunt.co/homes/uruguay) [Switzerland 10](https://realhunt.co/homes/switzerland) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Panama 7](https://realhunt.co/homes/panama) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Slovenia 6](https://realhunt.co/homes/slovenia) [South Africa 5](https://realhunt.co/homes/south-africa) [Brazil 5](https://realhunt.co/homes/brazil) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Thailand 4](https://realhunt.co/homes/thailand) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Serbia 3](https://realhunt.co/homes/serbia) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 277](https://realhunt.co/homes/denmark) [Spain 165](https://realhunt.co/homes/spain) [United States 110](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 75](https://realhunt.co/homes/greece) [Poland 45](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Uruguay 12](https://realhunt.co/homes/uruguay) [Bulgaria 11](https://realhunt.co/homes/bulgaria) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Panama 7](https://realhunt.co/homes/panama) [Romania 7](https://realhunt.co/homes/romania) [Tunisia 7](https://realhunt.co/homes/tunisia) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Brazil 6](https://realhunt.co/homes/brazil) [Estonia 6](https://realhunt.co/homes/estonia) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Ecuador 5](https://realhunt.co/homes/ecuador) [Serbia 5](https://realhunt.co/homes/serbia) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 287 of these 288 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 287 of these 290 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (260), bienici.com (25), french-property.com (1), instagram.com (1), rightmove.co.uk (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (262), bienici.com (25), french-property.com (1), instagram.com (1), rightmove.co.uk (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in France](https://realhunt.co/alerts?country=France)[Filter and sort these homes](https://realhunt.co/?country=France#filters)[See these homes on the map](https://realhunt.co/map?country=France)
 
@@ -332,12 +332,12 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 
 - [€39,950 · 171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · score 92 · 171 m² · 3 bed
 - [€95,700 · Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · score 92 · 238 m² · 4 bed
+- [€45,000 · Stone town house with outbuildings and a garden in Miramont-de-Guyenne](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) · Miramont-de-Guyenne, Lot-et-Garonne · score 91 · 235 m² · 4 bed
+- [€67,840 · 4-bedroom stone house with a garden and trees in Courpière](https://realhunt.co/deal/fr-courpiere-house-68k-wc2g) · Courpière, Puy-de-Dôme · score 91 · 158 m² · 4 bed
 - [€100,000 · Fully renovated 4-bedroom family house with garden and garages in Magnac-Laval, Limousin](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · score 91 · 158 m² · 4 bed
 - [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
-- [€99,999 · Renovated 4-bedroom house with courtyard and barn in Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · score 91 · 180 m² · 4 bed
-- [€49,980 · Renovated three-level house with an energy rating C in Decazeville, Aveyron](https://realhunt.co/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · score 90 · 116 m² · 3 bed
 
-[All 307 homes in France](https://realhunt.co/homes/france)
+[All 309 homes in France](https://realhunt.co/homes/france)
 
 [Costs, taxes and sources for France](https://realhunt.co/costs/france) · [Buying-cost calculator for France](https://realhunt.co/buying-costs/france) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -404,16 +404,16 @@ Non-residents pay French income tax on French rental income at a minimum rate of
 
 - [€39,950 · 171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · score 92 · 171 m² · 3 bed
 - [€95,700 · Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · score 92 · 238 m² · 4 bed
+- [€45,000 · Stone town house with outbuildings and a garden in Miramont-de-Guyenne](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) · Miramont-de-Guyenne, Lot-et-Garonne · score 91 · 235 m² · 4 bed
+- [€67,840 · 4-bedroom stone house with a garden and trees in Courpière](https://realhunt.co/deal/fr-courpiere-house-68k-wc2g) · Courpière, Puy-de-Dôme · score 91 · 158 m² · 4 bed
 - [€100,000 · Fully renovated 4-bedroom family house with garden and garages in Magnac-Laval, Limousin](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · score 91 · 158 m² · 4 bed
 - [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
 - [€99,999 · Renovated 4-bedroom house with courtyard and barn in Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · score 91 · 180 m² · 4 bed
 - [€49,980 · Renovated three-level house with an energy rating C in Decazeville, Aveyron](https://realhunt.co/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · score 90 · 116 m² · 3 bed
 - [€51,800 · Four-room 71 m² flat with two balconies in Mulhouse](https://realhunt.co/deal/fr-mulhouse-52k-754748) · Bourtzwiller, Mulhouse · score 90 · 71 m² · 3 bed
 - [€149,000 · Fully renovated 250 m² house from 1900 with five bedrooms in La Courtine, Creuse](https://realhunt.co/deal/fr-la-courtine-149k-115059) · La Courtine, Creuse · score 89 · 250 m² · 5 bed
-- [€49,900 · Country house with a veranda near the Saint-Rémy lake, Thiers](https://realhunt.co/deal/fr-thiers-49k-mo1869) · Thiers, Puy-de-Dôme · score 89 · 120 m² · 3 bed
-- [€64,500 · Move-in ready 2-bedroom townhouse with river views and fireplace in Chabanais, Charente](https://realhunt.co/deal/fr-chabanais-riverside-townhouse-river-views-fireplace-64k) · Chabanais, Charente · score 89 · 97 m² · 2 bed
 
-[All 307 homes in France](https://realhunt.co/homes/france)
+[All 309 homes in France](https://realhunt.co/homes/france)
 
 [How to buy a home in France, step by step](https://realhunt.co/guide/france)
 
@@ -425,7 +425,7 @@ Source: https://realhunt.co/data/countries/france.md
 
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 307 homes for sale in France, each one checked by a person. In France, the median asking price of those 307 homes is €123,735 (€1,048 per m², from the 304 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 6 December 2026, RealHunt lists 309 homes for sale in France, each one checked by a person. In France, the median asking price of those 309 homes is €123,650 (€1,048 per m², from the 306 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -434,9 +434,9 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 307 |
-| Median asking price | €123,735 |
-| Median price per m² | €1,048 (304 homes with a known size) |
+| Homes on RealHunt | 309 |
+| Median asking price | €123,650 |
+| Median price per m² | €1,048 (306 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €214,000 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -472,7 +472,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 307 homes, best score first
+## The 309 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -490,6 +490,14 @@ Move-in ready house in Monts-sur-Guesnes, with 238 m² of living space and 4 bed
 
 https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k
 
+### Stone town house with outbuildings and a garden in Miramont-de-Guyenne
+
+€45,000 · Miramont-de-Guyenne, Lot-et-Garonne · 235 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A stone-built town house of about 235 m² in Miramont-de-Guyenne, Lot-et-Garonne, with 6 rooms including 4 bedrooms, several outbuildings and a garden; on the ground floor there is an entrance hall, a bedroom and a shower room. Photos show marble fireplaces, wooden floors, high ceilings and a large old garage front. Asking €45,000, about €191/m².
+
+https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6
+
 ### Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron
 
 €59,400 · Aubin, Aveyron · 132 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-28
@@ -497,6 +505,14 @@ https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96
 This move-in ready house in Aubin is a stone village home with habitable living spaces. It has 2 bedrooms, 1 bathroom and 132 m2 of living area. A balcony offers panoramic village and mountain views, and the property includes 840 sq ft of land. Double glazing is fitted, and village shops and cafés are within walking distance. Rodez is about 38 km away and Toulouse-Blagnac Airport about 150 km. Asking €59,400, about €450/m².
 
 https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k
+
+### 4-bedroom stone house with a garden and trees in Courpière
+
+€67,840 · Courpière, Puy-de-Dôme · 158 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A small house of 158 m² partly in stone in Courpière, Puy-de-Dôme, with 5 rooms including 4 bedrooms on a 500 m² plot with a garden and some beautiful trees. The roof and floors are in good condition; the rest is a renovation project. Photos show a two-storey house by a river with wooden floors and old doors. Asking €67,840, about €429/m².
+
+https://realhunt.co/deal/fr-courpiere-house-68k-wc2g
 
 ### Renovated 4-bedroom house with courtyard and barn in Les Salles-Lavauguyon, Haute-Vienne
 

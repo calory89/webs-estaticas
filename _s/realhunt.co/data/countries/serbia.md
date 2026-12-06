@@ -1,6 +1,6 @@
 # Cheap homes in Serbia: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 3 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 3 homes is €80,000 (€430 per m², from the 3 homes with a known size); the cheapest costs €50,000 and the most expensive €105,000. With 3 homes this is a small sample, so the median for Serbia is a rough guide.
+On 6 December 2026, RealHunt lists 5 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 5 homes is €80,000 (€430 per m², from the 5 homes with a known size); the cheapest costs €50,000 and the most expensive €105,000. With 5 homes this is a small sample, so the median for Serbia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/serbia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
+| Homes on RealHunt | 5 (small sample) |
 | Median asking price | €80,000 |
-| Median price per m² | €430 (3 homes with a known size) |
-| Median size | 186 m² |
+| Median price per m² | €430 (5 homes with a known size) |
+| Median size | 193 m² |
 | Cheapest and most expensive | €50,000 · €105,000 |
 | Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 6 December 2026 |
 
-## The 3 homes, best score first
+## The 5 homes, best score first
 
 ### Move-in ready 6-bedroom weekend house near the lake and forest in Vlasina
 
@@ -26,6 +26,22 @@ Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://rea
 A furnished, move-in ready weekend house of 186 m² on a 408 m² plot at Vlasina, near the lake and the forest in the mountains of south-east Serbia. Two floors with 7 rooms including 6 bedrooms, 2 bathrooms with bath and shower, a fitted kitchen and dining area, central heating, wooden joinery and laminate floors. The terrace looks over the garden. Registered ownership. Asking €80,000, about €430/m².
 
 https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51
+
+### Multi-storey 223 m² house on a 667 m² plot in Smederevska Palanka
+
+€64,000 · Smederevska Palanka, Podunavlje · 223 m² · RealHunt score 90 · added 2026-12-06
+
+A multi-storey house of 223 m² on a 667 m² plot in a residential and commercial area of Smederevska Palanka, suited to living and running a business. Photos show a two-storey house with a long garden, a bright fitted kitchen and a dining room. Asking €64,000, about €287/m².
+
+https://realhunt.co/deal/rs-smederevska-palanka-house-64k-xz1d
+
+### Vojvodina-style house with outbuildings on a 1,950 m² plot in Mramorak
+
+€86,000 · Mramorak, Kovin · 193 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A spacious 193 m² Vojvodina-style house with 4 rooms including 3 bedrooms, set on a large, level and well-maintained plot of 19.5 ares in the heart of Mramorak, Kovin, with outbuildings. Photos show period furniture, tall wooden windows and patterned walls. Asking €86,000, about €446/m².
+
+https://realhunt.co/deal/rs-mramorak-house-86k-4zdg
 
 ### 5-bedroom house with garden near the Vranjska Banja spa
 

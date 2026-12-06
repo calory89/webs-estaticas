@@ -1,0 +1,44 @@
+# Casas baratas en Chile: datos clave y todas las casas de RealHunt
+
+A 6 de diciembre de 2026, RealHunt publica 3 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 3 casas es de 88.463 € (553 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 105.455 €. Con 3 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
+
+Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.es.pdf
+
+## Datos clave
+
+| Dato | Valor |
+| --- | --- |
+| Casas en RealHunt | 3 (muestra pequeña) |
+| Precio de salida mediano | 88.463 € |
+| Precio mediano por m² | 553 € (3 casas de superficie conocida) |
+| Superficie mediana | 160 m² |
+| La más barata y la más cara | 63.980 € · 105.455 € |
+| Nota RealHunt mediana (de 70 a 98) | 91 |
+| Fecha de estas cifras | 6 de diciembre de 2026 |
+
+## Las 3 casas, de mejor a peor nota
+
+### Casa de madera en el campo con terraza de piscina en 5.000 m² en Valle Quepilcho
+
+63.980 € · Valle Quepilcho, Valparaíso · 265 m² · 1 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa de madera de aproximadamente 265 m² con terreno de aproximadamente 5.000 m² en Valle Quepilcho cerca de Melosilla, región de Valparaíso, en un entorno tranquilo y lleno de naturaleza. Las fotos muestran una piscina en una gran terraza de madera, terrazas con amplias vistas del valle y las montañas, y una cocina abierta y sala de estar. Precio solicitado €63.980, aproximadamente €241/m².
+
+https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61
+
+### Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de Santiago
+
+88.463 € · Villa El Olivar, Colina, Santiago Metropolitan Region · 160 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-03
+
+Una casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores. 5 dormitorios, 2 baños, una sala de utilidad, 2 terrazas, un jardín delantero, un patio trasero y aparcamiento para 3 coches. Se pide €88.463, aproximadamente €553/m².
+
+https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6
+
+### Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, Valparaíso
+
+105.455 € · Limache, Valparaíso Region · 126 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-28
+
+Casa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio. Tiene salón, comedor separado, cocina, lavadero, trastero y bodega. En el exterior, la parcela de 5.000 m2 ofrece piscina, un quincho con horno de barro y vistas al valle. Aparcamiento cubierto para 2 vehículos y espacio adicional para más. Cuenta con electricidad conectada y estufa de leña, y Viña del Mar está a 30 minutos. Precio 105.455 €, unos 837 €/m².
+
+https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k

@@ -1,6 +1,6 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 6 casas es de 140.000 € (1.048 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 55.000 € y la más cara, 229.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Eslovenia es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 9 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 9 casas es de 105.000 € (787 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Con 9 casas la muestra es pequeña, así que la mediana de Eslovenia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 140.000 € |
-| Precio mediano por m² | 1.048 € (6 casas de superficie conocida) |
-| Superficie mediana | 143 m² |
-| La más barata y la más cara | 55.000 € · 229.000 € |
+| Casas en RealHunt | 9 (muestra pequeña) |
+| Precio de salida mediano | 105.000 € |
+| Precio mediano por m² | 787 € (9 casas de superficie conocida) |
+| Superficie mediana | 153 m² |
+| La más barata y la más cara | 29.000 € · 229.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | ¿Puede comprar un extranjero? | Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados Unidos, el Reino Unido y Canadá), que compran como los eslovenos. Los ciudadanos de los países candidatos a la UE (Macedonia del Norte, Serbia, Montenegro, Albania, Ucrania, Moldavia, Bosnia y Herzegovina y Georgia) necesitan antes una resolución que confirme la reciprocidad, y los de los demás países, como China y Rusia, no pueden comprar, solo heredar cuando hay reciprocidad. |
 | Impuesto anual sobre la vivienda | Quien usa directamente la vivienda, normalmente el propietario, paga una tasa anual por el uso del suelo urbano (nadomestilo za uporabo stavbnega zemljišča, NUSZ), que fija la ordenanza de cada municipio y que la administración tributaria (FURS) liquida una vez al año; los propietarios de casas de vacaciones pagan además el impuesto sobre el patrimonio (davek od premoženja). |
@@ -32,7 +32,31 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 6 casas, de mejor a peor nota
+## Las 9 casas, de mejor a peor nota
+
+### Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč
+
+29.000 € · Gorenjski Vrh, Zavrč · 196 m² · nota RealHunt 95 · añadida el 2026-12-06
+
+Una casa de aproximadamente 196 m² en una parcela de 268 m² en la cima de una colina en Gorenjski Vrh, Zavrč, con vistas abiertas sobre viñedos en terrazas y bosque. El agente es franco en que la casa podría ser demolida y reconstruida; la vista es la razón para comprar. Las fotos desde arriba muestran una casa blanca alargada en una cresta verde. Precio solicitado 29.000 €, aproximadamente 148 €/m².
+
+https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y
+
+### Casa adosada de 1906 con terraza y calefacción por estufa de leña en Podvelka
+
+49.000 € · Podvelka, Drava Valley · 153 m² · 2 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una unidad de casa adosada de 153 m² construida en 1906 en Podvelka, en una parcela de 255 m², ocupada hasta hace poco, con 4 habitaciones incluyendo 2 dormitorios y calefacción central por estufa de leña. Las fotos muestran una terraza cubierta sobre el bosque, leña apilada y una cocina luminosa. Se pide €49.000, aproximadamente €320/m².
+
+https://realhunt.co/es/deal/si-podvelka-house-49k-73qe
+
+### Amplia casa adosada de pueblo de 1700 en Podkraj
+
+59.000 € · Podkraj, Ajdovščina · 195 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una amplia casa adosada de 194,8 m² netos, construida en 1700, en el pueblo de Podkraj, Ajdovščina, con 4 habitaciones incluyendo 3 dormitorios en una gran parcela de terreno. Requiere renovación completa. Las fotos muestran una larga casa de tres plantas con un balcón y escaleras de piedra a un jardín. Se pide €59.000, aproximadamente €303/m².
+
+https://realhunt.co/es/deal/si-podkraj-house-59k-3t2t
 
 ### Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, Pomurje
 

@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 171 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 171 homes is €125,000 (€1,231 per m², from the 168 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 6 December 2026, RealHunt lists 172 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 172 homes is €125,000 (€1,225 per m², from the 169 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 171 |
+| Homes on RealHunt | 172 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,231 (168 homes with a known size) |
+| Median price per m² | €1,225 (169 homes with a known size) |
 | Median size | 96 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 171 homes, best score first
+## The 172 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -159,6 +159,14 @@ https://realhunt.co/deal/es-nechite-145k-256936
 A well-kept three-bedroom flat in the centre of Corme, one of the prettiest fishing villages on the Costa da Morte: a separate kitchen, a pantry, a laundry area, a living room opening onto a wide balcony with sea views and a renovated bathroom. Top (fourth) floor with no neighbours above, so it is quiet. The 1980s building has a renovated facade and common areas. Shops, a pharmacy and cafés are downstairs and the seafront promenade is a few metres away. Sold furnished. Asking €68,500, about €856/m².
 
 https://realhunt.co/deal/es-ponteceso-corme-68k-189908571
+
+### Country house with valley views on 1,660 m² in Oria
+
+€69,500 · Oria, Almería · 283 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A spacious country house of 283 m² with 4 to 5 bedrooms perched high on the side of the Rambla de Oria, Almería, with stunning views, on a mostly flat plot of 1,661 m². The agent says it is in good condition and can be lived in while updates are made. Photos show a stone house, furnished living rooms and a kitchen. Asking €69,500, about €246/m².
+
+https://realhunt.co/deal/es-oria-house-70k-d07q
 
 ### Village house renovated in 2024 with a roof terrace and sierra views in Vélez-Blanco
 

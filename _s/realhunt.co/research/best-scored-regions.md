@@ -16,7 +16,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
 | Funen | Denmark | 15 | 89 | 94 | €93,200 | €766 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
-| Almería | Spain | 14 | 88 | 95 | €89,000 | €1,144 |
+| Almería | Spain | 15 | 88 | 95 | €82,900 | €981 |
 | Pennsylvania | United States | 7 | 88 | 93 | €85,929 | €872 |
 | Nova Scotia | Canada | 6 | 88 | 94 | €127,100 | €930 |
 | Crete | Greece | 25 | 87 | 93 | €135,000 | €1,381 |
@@ -50,7 +50,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Limousin | France | 6 | 83 | 91 | €99,000 | €1,125 |
 | Charente | France | 31 | 82 | 89 | €123,735 | €1,050 |
 | Languedoc | France | 20 | 82 | 87 | €117,000 | €1,083 |
-| Lot-et-Garonne | France | 12 | 82 | 85 | €130,000 | €1,047 |
+| Lot-et-Garonne | France | 13 | 82 | 91 | €129,600 | €1,006 |
 | Madrid | Spain | 9 | 82 | 87 | €169,000 | €1,432 |
 | Indre-et-Loire | France | 6 | 82 | 86 | €148,400 | €1,150 |
 | Aude | France | 5 | 82 | 84 | €108,000 | €1,165 |
@@ -75,7 +75,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,431 chosen listings (44% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,461 chosen listings (45% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 38 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 38 homes is €142,900 (€1,264 per m², from the 38 homes with a known size); the cheapest costs €48,000 and the most expensive €200,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 6 December 2026, RealHunt lists 41 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 41 homes is €140,000 (€1,221 per m², from the 41 homes with a known size); the cheapest costs €48,000 and the most expensive €200,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 38 |
-| Median asking price | €142,900 |
-| Median price per m² | €1,264 (38 homes with a known size) |
+| Homes on RealHunt | 41 |
+| Median asking price | €140,000 |
+| Median price per m² | €1,221 (41 homes with a known size) |
 | Median size | 110 m² |
 | Cheapest and most expensive | €48,000 · €200,000 |
 | Median RealHunt score (70 to 98) | 83 |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 38 homes, best score first
+## The 41 homes, best score first
 
 ### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
 
@@ -62,6 +62,14 @@ This fully renovated stone house is ready to move into, with a stone façade tha
 
 https://realhunt.co/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k
 
+### Granite house with a second building, walled courtyard and orchard in Póvoa de Midões
+
+€67,000 · Póvoa de Midões, Tábua · 270 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A traditional property of 270 m² with two granite buildings, a walled courtyard, an orchard and a wood-fired oven in Póvoa de Midões, Tábua, on 365 m² of land, with 3 bedrooms and great renovation potential. Photos show a covered terrace, an old kitchen with a fireplace and a red-tiled roof. Asking €67,000, about €248/m².
+
+https://realhunt.co/deal/pt-povoa-de-midoes-house-67k-gjbu
+
 ### Village house with Douro vineyard views near Peso da Régua
 
 €70,000 · Sanhoane, Santa Marta de Penaguião · 280 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-06
@@ -77,6 +85,22 @@ https://realhunt.co/deal/pt-sanhoane-house-70k-0c6g
 A three-bedroom house sold fully furnished and ready to live in, in a quiet spot 5 km from Vila Nova de Paiva. Solid structure with granite stone walls, an interior in good condition with no signs of damp. Large kitchen with a fireplace, dining room, three bedrooms and a bathroom. The furniture is classic Portuguese carved wood. Asking €117,500, about €816/m².
 
 https://realhunt.co/deal/pt-vila-nova-de-paiva-117k-355340
+
+### Three-floor village townhouse with a shop and 5 bedrooms in Vale de Azares
+
+€49,500 · Vale de Azares, Celorico da Beira · 340 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A three-floor townhouse of 340 m² in the heart of Vale de Azares, Celorico da Beira, with a spacious stone-walled shop on the ground floor, a kitchen with a fireplace and a living room upstairs, and 5 bedrooms. Photos show a stone house with a glazed balcony and tidy tiled rooms. Asking €49,500, about €146/m².
+
+https://realhunt.co/deal/pt-vale-de-azares-townhouse-50k-ddmk
+
+### 4-bedroom house with an annex, land and mountain views in Nogueira do Cravo
+
+€78,500 · Nogueira do Cravo, Oliveira do Hospital · 350 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A three-storey 4-bedroom house of 350 m² with an independent annex for renovation in Nogueira do Cravo, Oliveira do Hospital, on 962 m² of land with stunning views of the Serra da Estrela. Photos show a covered veranda, a kitchen, a bathroom and wide mountain views. Asking €78,500, about €224/m².
+
+https://realhunt.co/deal/pt-nogueira-do-cravo-house-78k-hzue
 
 ### Detached five-bedroom house with garden, garage and central heating in Brunhoso, Mogadouro
 

@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 6 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 6 homes is €140,000 (€1,048 per m², from the 6 homes with a known size); the cheapest costs €55,000 and the most expensive €229,000. With 6 homes this is a small sample, so the median for Slovenia is a rough guide.
+On 6 December 2026, RealHunt lists 9 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 9 homes is €105,000 (€787 per m², from the 9 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. With 9 homes this is a small sample, so the median for Slovenia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €140,000 |
-| Median price per m² | €1,048 (6 homes with a known size) |
-| Median size | 143 m² |
-| Cheapest and most expensive | €55,000 · €229,000 |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €105,000 |
+| Median price per m² | €787 (9 homes with a known size) |
+| Median size | 153 m² |
+| Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 90 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
@@ -32,7 +32,31 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 6 homes, best score first
+## The 9 homes, best score first
+
+### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
+
+€29,000 · Gorenjski Vrh, Zavrč · 196 m² · RealHunt score 95 · added 2026-12-06
+
+A house of about 196 m² on a 268 m² plot on a hilltop in Gorenjski Vrh, Zavrč, with open views over terraced vineyards and forest. The agent is frank that the house could be demolished and rebuilt; the view is the reason to buy. Photos from above show a long white house on a green ridge. Asking €29,000, about €148/m².
+
+https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y
+
+### 1906 semi-detached house with a terrace and wood-fired heating in Podvelka
+
+€49,000 · Podvelka, Drava Valley · 153 m² · 2 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A semi-detached house unit of 153 m² built in 1906 in Podvelka, on a 255 m² plot, occupied until recently, with 4 rooms including 2 bedrooms and central wood-fired heating. Photos show a covered terrace above the forest, stacked firewood and a bright kitchen. Asking €49,000, about €320/m².
+
+https://realhunt.co/deal/si-podvelka-house-49k-73qe
+
+### Spacious 1700s semi-detached village house in Podkraj
+
+€59,000 · Podkraj, Ajdovščina · 195 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A spacious semi-detached house of 194.8 m² net, built in 1700, in the village of Podkraj, Ajdovščina, with 4 rooms including 3 bedrooms on a large plot of land. It requires complete renovation. Photos show a long three-storey house with a balcony and stone steps to a garden. Asking €59,000, about €303/m².
+
+https://realhunt.co/deal/si-podkraj-house-59k-3t2t
 
 ### Well maintained detached house with garden and fireplace in Spodnji Ivanjci, Pomurje
 

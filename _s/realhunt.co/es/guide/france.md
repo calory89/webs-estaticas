@@ -31,12 +31,12 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 
 - [39.950 € · Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · nota 92 · 171 m² · 3 dorm.
 - [95.700 € · Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · nota 92 · 238 m² · 4 dorm.
+- [45.000 € · Casa de pueblo de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) · Miramont-de-Guyenne, Lot-et-Garonne · nota 91 · 235 m² · 4 dorm.
+- [67.840 € · Casa de piedra de 4 dormitorios con jardín y árboles en Courpière](https://realhunt.co/es/deal/fr-courpiere-house-68k-wc2g) · Courpière, Puy-de-Dôme · nota 91 · 158 m² · 4 dorm.
 - [100.000 € · Casa familiar de 4 dormitorios totalmente reformada con jardín y garajes en Magnac-Laval, Limusín](https://realhunt.co/es/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · nota 91 · 158 m² · 4 dorm.
 - [59.400 € · Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron](https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · nota 91 · 132 m² · 2 dorm.
-- [99.999 € · Casa renovada de 4 dormitorios con patio y granero en Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/es/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · nota 91 · 180 m² · 4 dorm.
-- [49.980 € · Casa reformada de tres plantas con certificado C en Decazeville, Aveyron](https://realhunt.co/es/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · nota 90 · 116 m² · 3 dorm.
 
-[Las 307 casas en Francia](https://realhunt.co/es/homes/france)
+[Las 309 casas en Francia](https://realhunt.co/es/homes/france)
 
 [Gastos, impuestos y fuentes de Francia](https://realhunt.co/es/costs/france) · [Calculadora de gastos de compra para Francia](https://realhunt.co/es/buying-costs/france) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
