@@ -1,17 +1,21 @@
 ﻿tipo,pais,region,casas_hasta_50000,parte_del_pais_pct,casas_hasta_30000,mas_barata_eur,precio_mediano_eur,pagina
 pais,Italia,,32,30,13,12000,,https://realhunt.co/homes/italy/under-50000
+pais,Estados Unidos,,19,13,0,30090,,https://realhunt.co/homes/united-states/under-50000
 pais,Japón,,16,53,11,7400,,https://realhunt.co/homes/japan/under-50000
-pais,Polonia,,8,18,1,27127,,https://realhunt.co/homes/poland/under-50000
+pais,Polonia,,8,17,1,27127,,https://realhunt.co/homes/poland/under-50000
 pais,Alemania,,7,39,0,40000,,https://realhunt.co/homes/germany/under-50000
 pais,Francia,,6,2,0,39000,,https://realhunt.co/homes/france/under-50000
+pais,Brasil,,5,63,3,15322,,https://realhunt.co/homes/brazil/under-50000
 pais,Finlandia,,4,44,0,44900,,https://realhunt.co/homes/finland/under-50000
 pais,Sudáfrica,,4,80,0,41764,,https://realhunt.co/homes/south-africa/under-50000
-pais,Brasil,,3,50,3,15322,,https://realhunt.co/homes/brazil/under-50000
 pais,Estonia,,3,50,0,35000,,https://realhunt.co/homes/estonia/under-50000
+pais,Rumanía,,3,33,0,46000,,https://realhunt.co/homes/romania/under-50000
+region,Estados Unidos,Louisiana,7,,,,41663,https://realhunt.co/homes/united-states/louisiana
 region,Italia,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
 region,Alemania,Chemnitz,6,,,,50000,https://realhunt.co/homes/germany/chemnitz
 region,Italia,Lazio,4,,,,16000,https://realhunt.co/homes/italy/lazio
 region,Japón,Wakayama,4,,,,34960,https://realhunt.co/homes/japan/wakayama
+region,Estados Unidos,Pennsylvania,4,,,,45366,https://realhunt.co/homes/united-states/pennsylvania
 region,Japón,Gifu,3,,,,11380,https://realhunt.co/homes/japan/gifu
 region,Italia,Tuscany,3,,,,24000,https://realhunt.co/homes/italy/tuscany
 region,Italia,Sicily,3,,,,30000,https://realhunt.co/homes/italy/sicily

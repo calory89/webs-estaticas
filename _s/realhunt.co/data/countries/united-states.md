@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 114 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 114 homes is €255,400 (€2,066 per m², from the 114 homes with a known size); the cheapest costs €65,428 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 6 December 2026, RealHunt lists 144 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 144 homes is €227,700 (€1,643 per m², from the 144 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 114 |
-| Median asking price | €255,400 |
-| Median price per m² | €2,066 (114 homes with a known size) |
-| Median size | 137 m² |
-| Cheapest and most expensive | €65,428 · €1,007,610 |
-| Median RealHunt score (70 to 98) | 85 |
+| Homes on RealHunt | 144 |
+| Median asking price | €227,700 |
+| Median price per m² | €1,643 (144 homes with a known size) |
+| Median size | 149 m² |
+| Cheapest and most expensive | €30,090 · €1,007,610 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There is no federal ban on foreigners buying homes, but about 30 states have added some limits, and Texas and Florida restrict buyers from certain countries such as China. |
 | Yearly property tax | Property tax is set locally and in 2024 averaged about 1.22% of value across the largest city in each state, from 0.30% in Honolulu to 3.02% in Detroit. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 114 homes, best score first
+## The 144 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -73,6 +73,86 @@ https://realhunt.co/deal/chapmanville-82875
 This move-in ready house has been remodeled and updated throughout. It offers 3 bedrooms and 2 bathrooms, plus a separate living room, a family room, a dining area and a new oversized kitchen. Outside, there is a wraparound front porch, off-street parking and 4,865 sq ft of land. Extra features include a fireplace in the family room and a full cellar. Heating comes from a high-efficiency furnace and hot water tank installed in 2023. Asking €150,535, about €590/m².
 
 https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k
+
+### 3-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in Shreveport
+
+€46,292 · Sunset Acres, Shreveport, Louisiana · 198 m² · 3 bedrooms · RealHunt score 94 · added 2026-12-06
+
+A spacious 1940 house of 2,135 sq ft (about 198 m²) with 3 bedrooms and 2 bathrooms on nearly 1.5 acres in Sunset Acres, Shreveport, with a living room with a decorative fireplace and built-in shelves, a galley kitchen with a breakfast nook, a flex room, a fenced backyard with a greenhouse and storage shed, and a detached two-car garage. The agent notes there is no central heating or air, only window units. Asking US$50,000 (about €46,292), about €234/m².
+
+https://realhunt.co/deal/us-shreveport-house-46k-f4n0
+
+### Well-kept 4-bedroom house with a granite kitchen, mountain views and 3-car garage
+
+€62,957 · Ebensburg Road, Johnstown, Pennsylvania · 188 m² · 4 bedrooms · RealHunt score 94 · added 2026-12-06
+
+A meticulously maintained house of 2,026 sq ft (about 188 m²) with 4 bedrooms and 2 bathrooms on Ebensburg Road, Johnstown, with an updated eat-in kitchen with oak cabinets and granite counters, beamed ceilings, a brick paver patio, a walk-up attic, a walk-out basement with a workshop, two gas heating systems, a covered porch with mountain views and a three-car garage; the roof was replaced in 2018. Asking US$68,000 (about €62,957), about €335/m².
+
+https://realhunt.co/deal/us-johnstown-house-63k-pfez
+
+### Move-in-ready 3-bedroom house with a private backyard in Johnstown
+
+€30,090 · 11th Ward, Johnstown, Pennsylvania · 134 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A move-in-ready 3-bedroom, 1-bathroom house of 1,440 sq ft (about 134 m²) in the 11th Ward of Johnstown, with a spacious living room, a separate dining room, a large open kitchen and a private backyard with room for a garden or patio. Photos show a three-storey wooden house with a porch, a furnished living room and a dining room. Asking US$32,500 (about €30,090), about €225/m².
+
+https://realhunt.co/deal/us-johnstown-house-30k-dnjt
+
+### 1940 Craftsman bungalow with a garage apartment in Shreveport
+
+€41,200 · Highland Stoner Hill, Shreveport, Louisiana · 189 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A 1940 Craftsman bungalow of 2,032 sq ft (about 189 m²) including a garage apartment, with 3 bedrooms and 2 bathrooms in the Highland Stoner Hill area of Shreveport, shaded by mature trees. The renovation has started: new drywall is hung and taped almost throughout, and the original hardwood floors are ready to refinish. Photos show a covered porch with tapered columns, a fireplace and big original wood windows. Asking US$44,500 (about €41,200), about €218/m².
+
+https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd
+
+### 4-bedroom house with a fireplace in Oak Forest, Jackson
+
+€46,199 · Oak Forest, Jackson, Mississippi · 167 m² · 4 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A 1960 house of 1,794 sq ft (about 167 m²) with 4 bedrooms and 2 bathrooms in Oak Forest, Jackson, with a living room, a kitchen with white cabinets, a dining area and extra interior space, on a 0.22-acre lot. It is sold as-is. Photos show a long single-storey house, dark wood floors, a white fireplace and empty rooms ready to move into. Asking US$49,900 (about €46,199), about €277/m².
+
+https://realhunt.co/deal/us-jackson-house-46k-13hg
+
+### Spacious 4-bedroom house with two offices and a porch in Shreveport
+
+€46,292 · Swanyea, Shreveport, Louisiana · 211 m² · 4 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A 1953 single-family house of 2,272 sq ft (about 211 m²) with 4 bedrooms, 2.5 bathrooms and two extra office rooms in Swanyea, Shreveport, with a large kitchen and a big living space; the roof and water heater are only a few years old. It is sold as-is. Photos show a long house with a covered porch, a big lawn and tall trees. Asking US$50,000 (about €46,292), about €219/m².
+
+https://realhunt.co/deal/us-shreveport-house-46k-wney
+
+### 4-bedroom ranch house with a fireplace on half an acre in Jackson
+
+€50,921 · Oakwood, Jackson, Mississippi · 175 m² · 4 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A 1972 single-storey house of 1,885 sq ft (about 175 m²) with 4 bedrooms and 3.5 bathrooms on 0.55 acres in Oakwood, Jackson, with a living room with a brick fireplace, a dining room, a kitchen, a laundry room, a two-car carport, a back porch, a large backyard and a storage outbuilding. Photos show a brick ranch house and bright empty rooms. Asking US$55,000 (about €50,921), about €291/m².
+
+https://realhunt.co/deal/us-jackson-house-51k-6nh0
+
+### 4-bedroom house with a new roof and fenced yard in Johnstown
+
+€50,921 · Johnstown, Pennsylvania · 209 m² · 4 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A spacious 4-bedroom, 2-bathroom house of 2,254 sq ft (about 209 m²) in Johnstown with a kitchen, dining room, living room, full bathroom and 2 bonus rooms on the main floor, four bedrooms and a second bathroom upstairs, a new roof, a fenced yard and an accessible first floor. Photos show a green two-storey house and bright rooms with new floors. Asking US$55,000 (about €50,921), about €244/m².
+
+https://realhunt.co/deal/us-johnstown-house-51k-zrnh
+
+### 1941 brick house with 5 bedrooms and stained-glass windows in Johnstown
+
+€55,549 · Maple Avenue, Johnstown, Pennsylvania · 242 m² · 5 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A spacious 1941 brick house of 2,600 sq ft (about 242 m²) with 5 bedrooms and 3 bathrooms on Maple Avenue, Johnstown, with stained-glass windows, hardwood floors, a covered front porch and a detached garage; the occupancy certificate is complete. Photos show a tiled porch with columns, a garden and a mountain backdrop. Asking US$59,999 (about €55,549), about €230/m².
+
+https://realhunt.co/deal/us-johnstown-house-56k-cpjt
+
+### 5-bedroom house with updated finishes and a basement in Decatur
+
+€60,087 · Decatur, Illinois · 253 m² · 5 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A 1944 house of 2,725 sq ft (about 253 m²) with 5 bedrooms and 3 bathrooms on N Church Street in Decatur, zoned for both residential and commercial use, with updated interior finishes, a kitchen with newer appliances, an updated bathroom upstairs, an extended basement with a working sump pump, a washer and dryer and detached storage. Photos show a blue two-storey house with outside stairs and a large lot. Asking US$64,900 (about €60,087), about €237/m².
+
+https://realhunt.co/deal/us-decatur-house-60k-ghdu
 
 ### Updated 3-bed townhouse in McKees Rocks, Pennsylvania
 
@@ -106,6 +186,142 @@ Asking US$245,000 (about €223,300) for a renovated 1889 Victorian of about 289
 
 https://realhunt.co/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k
 
+### Two-storey 3-bedroom house with a covered balcony near downtown Shreveport
+
+€32,404 · Beverly Hills, Shreveport, Louisiana · 143 m² · 3 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A charming two-storey 1935 house of 1,540 sq ft (about 143 m²) in Shreveport's Beverly Hills neighbourhood, with a covered balcony, a spacious living-dining area, three large bedrooms, a bathroom, a garage and a fenced backyard, close to downtown and Barksdale Air Force Base. Photos show hardwood floors, a fireplace, a curved staircase and a white kitchen. Asking US$35,000 (about €32,404), about €227/m².
+
+https://realhunt.co/deal/us-shreveport-house-32k-mu5y
+
+### 4-bedroom house with a large backyard in Lake Charles
+
+€36,941 · Lake Charles, Louisiana · 158 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A 1965 house of 1,700 sq ft (about 158 m²) with 4 bedrooms and 2 bathrooms on 14th Street in Lake Charles, with a spacious interior and a large backyard on a 0.24-acre lot. It is sold as-is. Photos show a single-storey house with a garage, carpeted bedrooms and a kitchen with wood floors. Asking US$39,900 (about €36,941), about €234/m².
+
+https://realhunt.co/deal/us-lake-charles-house-37k-n5ch
+
+### 1923 Colonial with 4 bedrooms, a fireplace and a balcony in Detroit
+
+€36,941 · Midwest neighbourhood, Detroit, Michigan · 151 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A 1923 Colonial-style house of 1,620 sq ft (about 151 m²) with 4 bedrooms, 2 full bathrooms and a half bathroom in Detroit's Midwest neighbourhood, with a living room with a fireplace, a formal dining room, a sitting room, hardwood floors, a balcony and a fenced backyard, close to Mexicantown and Downtown. It is sold as-is. Photos show arched doorways and a built-in brick fireplace. Asking US$39,900 (about €36,941), about €245/m².
+
+https://realhunt.co/deal/us-detroit-house-37k-zip0
+
+### 1920 house with bay windows, a balcony and attic space in Altoona
+
+€40,737 · Altoona, Pennsylvania · 188 m² · 3 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A 1920 house of 2,020 sq ft (about 188 m²) with 3 bedrooms and a bathroom on 5th Avenue in Altoona, with bay windows on the first and second floors, a lovely staircase, a balcony at the back, second-floor laundry, room for a 4th bedroom in the attic, 200-amp breakers, forced-air heating and a water heater from 2020. Photos show a Victorian-style front porch and an old fireplace. Asking US$44,000 (about €40,737), about €217/m².
+
+https://realhunt.co/deal/us-altoona-house-41k-kcnj
+
+### 3-bedroom house with a fenced yard and detached garage in Altoona
+
+€45,366 · Altoona, Pennsylvania · 181 m² · 3 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A 1920 house of 1,950 sq ft (about 181 m²) with 3 bedrooms, a full bathroom and a half bathroom in the basement on 14th Street in Altoona, with a living room, dining area and kitchen, a fenced yard, a detached garage and off-street parking. The agent says it needs only light work. Photos show a white house with a porch, a green lawn and a large garage. Asking US$49,000 (about €45,366), about €251/m².
+
+https://realhunt.co/deal/us-altoona-house-45k-surc
+
+### 1920 4-bedroom house with original hardwood floors in Alexandria's Garden District
+
+€45,366 · Garden District, Alexandria, Louisiana · 185 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A 1920 house of about 1,995 sq ft (about 185 m²) with 4 bedrooms and 2 bathrooms in Alexandria's historic Garden District, with beautiful original hardwood floors and classic architectural details. Photos show a craftsman-style front porch on a green lawn, a long kitchen with vintage cabinets and bright rooms. Asking US$49,000 (about €45,366), about €245/m².
+
+https://realhunt.co/deal/us-alexandria-house-45k-j961
+
+### 4-bedroom house with hardwood floors and a fenced yard in Jackson
+
+€48,607 · Nelson Place, Jackson, Mississippi · 156 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A 1955 house of 1,680 sq ft (about 156 m²) with 4 bedrooms and 2 bathrooms in Nelson Place, Jackson, with natural hardwood floors, new laminate in the main bedroom, a recently replaced roof on the rear part, indoor laundry, a large storage room reached by a covered walkway, a fenced backyard and paved parking. Photos show a pink single-storey house and wood-panelled rooms. Asking US$52,500 (about €48,607), about €312/m².
+
+https://realhunt.co/deal/us-jackson-house-49k-3jt8
+
+### 1915 row house with an updated kitchen, deck and basement in Baltimore
+
+€60,180 · Gilmor Street, Baltimore, Maryland · 167 m² · 2 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A 1915 Baltimore row house of 1,800 sq ft (about 167 m²) with 2 large bedrooms with high ceilings and 2 full bathrooms on S Gilmor Street, with a living area, an updated kitchen, a laundry room, a rear deck and a full basement with the second bathroom. Photos show wood floors, an old fireplace mantel and a fitted kitchen. Asking US$65,000 (about €60,180), about €360/m².
+
+https://realhunt.co/deal/us-baltimore-townhouse-60k-vxmt
+
+### Brick 3-bedroom house with a courtyard and two-car garage on nearly an acre
+
+€64,809 · Payne Street, Alexandria, Louisiana · 191 m² · 3 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A spacious 1960 brick house of 2,055 sq ft (about 191 m²) with 3 bedrooms, 2 bathrooms, an office, a formal living room and a large den on a 0.99-acre lot in Alexandria, with updated kitchen cabinets, a laundry room, a bricked-in courtyard, a two-car garage, a side carport and storage. It is ready for restoration. Photos show a long brick house on a wide lawn. Asking US$70,000 (about €64,809), about €339/m².
+
+https://realhunt.co/deal/us-alexandria-house-65k-fw5w
+
+### 4-bedroom house with a gated, fenced lot and covered parking in Shreveport
+
+€41,663 · Hillcrest, Shreveport, Louisiana · 171 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A 1968 house of 1,843 sq ft (about 171 m²) with 4 bedrooms and 2 bathrooms in Hillcrest, Shreveport, with several living areas, a large kitchen with lots of cabinets, a fully fenced lot with gated access, off-street and covered parking. It is sold in its current condition. Photos show wood-panelled rooms with beamed ceilings and a staircase. Asking US$45,000 (about €41,663), about €244/m².
+
+https://realhunt.co/deal/us-shreveport-house-42k-cwia
+
+### 4,630 sq ft three-level house near downtown Goldsboro
+
+€41,663 · Downtown Goldsboro, North Carolina · 430 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A spacious 4,630 sq ft (about 430 m²) house on three levels built in 1960 on a 0.3-acre lot near downtown Goldsboro, with room for up to 7 bedrooms, 4 bathrooms and laundry rooms on two floors, original hardwood floors and architectural details, a detached garage and a storage shed. It needs updating throughout. Photos show an ornate wooden porch, stained glass and a grand staircase. Asking US$45,000 (about €41,663), about €97/m².
+
+https://realhunt.co/deal/us-goldsboro-house-42k-oh1q
+
+### 1890 two-storey house with a porch to update in Elmira
+
+€42,589 · Standish Street, Elmira, New York · 189 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+An 1890 two-storey house of 2,032 sq ft (about 189 m²) with 3 bedrooms and a bathroom on Standish Street, Elmira, a project for a buyer who wants to update a home. Photos show a blue house with a wide covered porch on a corner, wooden floors and large windows. Asking US$46,000 (about €42,589), about €225/m².
+
+https://realhunt.co/deal/us-elmira-house-43k-lz8y
+
+### 1904 house with hardwood floors, tall windows and a big back yard in Evansville
+
+€46,291 · Bement, Evansville, Indiana · 188 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A 1904 house of 2,028 sq ft (about 188 m²) with 3 bedrooms and 2 full bathrooms on Fountain Avenue, Evansville, with hardwood floors and tall windows in almost every room, a large living room, a dining space, a kitchen with an island, main-floor laundry, a room for a fourth bedroom, a garage, a carport and a large back yard. Photos show rich wood floors and blue walls. Asking US$49,999 (about €46,291), about €246/m².
+
+https://realhunt.co/deal/us-evansville-house-46k-niyk
+
+### 1905 4-bedroom house with a new roof and porch in Kankakee
+
+€46,292 · Hickory Street, Kankakee, Illinois · 175 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A 1905 house of 1,880 sq ft (about 175 m²) with 4 bedrooms and 2 full bathrooms on W Hickory Street, Kankakee, once two units and now zoned single-family, with a large kitchen, a full basement and a side yard; the roof, gutters and porch were replaced in 2026. It needs renovation inside. Photos show a tall blue-grey house under big trees with a new wooden porch. Asking US$50,000 (about €46,292), about €265/m².
+
+https://realhunt.co/deal/us-kankakee-house-46k-h9qf
+
+### 1907 brick house with 6 bedrooms and a newer roof in Pittsburgh
+
+€50,829 · Suncrest Street, Pittsburgh, Pennsylvania · 201 m² · 6 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A 1907 brick house of 2,168 sq ft (about 201 m²) with 6 bedrooms and a bathroom on Suncrest Street, Pittsburgh, with a spacious entry, a large living room, a sunny dining room, a big kitchen, four bedrooms on the second floor and two on the third, a basement, a newer roof and off-street parking. It needs cosmetic work. Photos show a red-brick house with a porch and wood floors. Asking US$54,900 (about €50,829), about €253/m².
+
+https://realhunt.co/deal/us-pittsburgh-house-51k-p0xd
+
+### Updated, move-in-ready 3-bedroom house with a garage in Evansville
+
+€59,624 · 3rd Avenue, Evansville, Indiana · 176 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+An updated, move-in-ready house of 1,896 sq ft (about 176 m²) with 3 bedrooms and a bathroom on N 3rd Avenue, Evansville, with a main-floor bedroom suite, a flex room, an eat-in kitchen with new white cabinets and counters, a formal dining room, fresh paint, new floors, newer windows, main-floor laundry and a detached garage. Photos show bright, empty rooms with new floors. Asking US$64,400 (about €59,624), about €339/m².
+
+https://realhunt.co/deal/us-evansville-house-60k-whcl
+
+### 4-bedroom brick house with two backyard apartments in Selma
+
+€64,809 · Church Street, Selma, Alabama · 282 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A 1953 brick house of 3,033 sq ft (about 282 m²) with 4 bedrooms and 3 full bathrooms on a 0.32-acre lot on Church Street, Selma, with an eat-in kitchen, a family den, a carport, a big parking area and two apartment-style buildings in the backyard for guests or rental. Photos show a long brick ranch house, a lawn and a fitted kitchen with stainless-steel appliances. Asking US$70,000 (about €64,809), about €230/m².
+
+https://realhunt.co/deal/us-selma-house-65k-yiwd
+
 ### Updated 2-bed house in Cleveland, Oklahoma
 
 €68,917 · Cleveland, Oklahoma · 98 m² · 2 bedrooms · RealHunt score 91 · added 2026-09-23
@@ -114,6 +330,14 @@ https://realhunt.co/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k
 
 https://realhunt.co/deal/cleveland-68917
 
+### 3-bedroom house with a newer roof, HVAC and wiring in Lake Charles
+
+€69,438 · 2nd Street, Lake Charles, Louisiana · 201 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A 1951 house of 2,165 sq ft (about 201 m²) with 3 bedrooms and 2 bathrooms on 2nd Street in Lake Charles, with large rooms, a spacious main suite, walk-in closets and an open living and dining area; the electrics are updated and the HVAC, water heater and roof are newer. Photos show a white house, dark wood floors, columns and a fitted kitchen. Asking US$75,000 (about €69,438), about €345/m².
+
+https://realhunt.co/deal/us-lake-charles-house-69k-h6r4
+
 ### The historic Savage House: a white Victorian with a gingerbread porch
 
 €153,900 · Scotland Neck, North Carolina · 199 m² · 3 bedrooms · RealHunt score 91 · added 2026-10-16
@@ -121,6 +345,22 @@ https://realhunt.co/deal/cleveland-68917
 Step into the charm of the historic Savage House, a beautiful 1900 Victorian in Scotland Neck, North Carolina: 2,143 sq ft (199 m²) with three bedrooms and two bathrooms, gingerbread trim, a front porch reached by a brick path, high ceilings and freshly finished interiors with wood floors, on a large shaded lot. Asking $169,900 (about €151,000), about €759/m².
 
 https://realhunt.co/deal/us-north-carolina-victorian-170k
+
+### 1876 house with 4 bedrooms, tall ceilings and a front porch in Pittsburgh's West End
+
+€46,199 · West End, Pittsburgh, Pennsylvania · 158 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
+
+An 1876 house of about 1,704 sq ft (about 158 m²) with 4 bedrooms and 2 bathrooms in Pittsburgh's West End, with hardwood floors, tall ceilings, original trim, a covered front porch, a living room, a family room, a large kitchen, an unfinished basement and outdoor space at the back. It needs renovation. Photos show a white house with green shutters and a fireplace. Asking US$49,900 (about €46,199), about €292/m².
+
+https://realhunt.co/deal/us-pittsburgh-house-46k-payn
+
+### 1920 end-of-row brick townhouse with 4 bedrooms and 4 bathrooms in Baltimore
+
+€46,199 · Penn North, Baltimore, Maryland · 139 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A 1920 Federal-style end-of-row brick townhouse of 1,500 sq ft (about 139 m²) in Penn North, Baltimore, with 4 bedrooms, 4 full bathrooms, an eat-in kitchen with granite counters, wood cabinets and stainless-steel appliances, a bedroom on the entry level and an unfinished basement. Photos show new dark floors, a garden at the back and a brick street front. Asking US$49,900 (about €46,199), about €332/m².
+
+https://realhunt.co/deal/us-baltimore-townhouse-46k-or1a
 
 ### Move-in-ready 2-bedroom house with hardwood floors and garage in Evansville, Indiana
 

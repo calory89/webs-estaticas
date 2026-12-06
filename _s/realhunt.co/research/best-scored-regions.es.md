@@ -1,6 +1,6 @@
 # Las regiones con mejor nota para comprar una casa barata (2026)
 
-Entre las 59 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Santa Cruz de la Sierra, Bolivia (93, precio mediano de 78.298 €); South Jutland, Dinamarca (90, precio mediano de 106.500 €); North Jutland, Dinamarca (89, precio mediano de 100.400 €).
+Entre las 60 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Santa Cruz de la Sierra, Bolivia (93, precio mediano de 78.298 €); Pennsylvania, Estados Unidos (92, precio mediano de 62.957 €); Louisiana, Estados Unidos (92, precio mediano de 45.366 €).
 
 La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 6 de diciembre de 2026.
 
@@ -11,13 +11,14 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Región | País | Casas | Nota mediana | Mejor nota | Precio mediano | Mediana €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
 | Santa Cruz de la Sierra | Bolivia | 6 | 93 | 94 | 78.298 € | 418 € |
+| Pennsylvania | Estados Unidos | 15 | 92 | 94 | 62.957 € | 335 € |
+| Louisiana | Estados Unidos | 9 | 92 | 94 | 45.366 € | 234 € |
 | South Jutland | Dinamarca | 19 | 90 | 95 | 106.500 € | 697 € |
 | North Jutland | Dinamarca | 80 | 89 | 98 | 100.400 € | 692 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Funen | Dinamarca | 15 | 89 | 94 | 93.200 € | 766 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
 | Almería | España | 15 | 88 | 95 | 82.900 € | 981 € |
-| Pennsylvania | Estados Unidos | 7 | 88 | 93 | 85.929 € | 872 € |
 | Nova Scotia | Canadá | 6 | 88 | 94 | 127.100 € | 930 € |
 | Crete | Grecia | 25 | 87 | 93 | 135.000 € | 1.381 € |
 | East Jutland | Dinamarca | 19 | 87 | 94 | 119.900 € | 729 € |
@@ -40,7 +41,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Gers | Francia | 6 | 84 | 86 | 144.000 € | 993 € |
 | Piedmont | Italia | 6 | 84 | 88 | 140.000 € | 1.167 € |
 | Sinaloa | México | 5 | 84 | 86 | 97.100 € | 1.391 € |
-| Illinois | Estados Unidos | 49 | 83 | 89 | 504.262 € | 2.622 € |
+| Illinois | Estados Unidos | 51 | 83 | 93 | 504.172 € | 2.603 € |
 | Alicante | España | 33 | 83 | 91 | 149.000 € | 1.865 € |
 | Dordogne | Francia | 15 | 83 | 86 | 139.000 € | 1.006 € |
 | Deux-Sèvres | Francia | 10 | 83 | 88 | 130.800 € | 988 € |
@@ -63,8 +64,8 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Umbria | Italia | 11 | 81 | 89 | 118.000 € | 1.193 € |
 | Tenerife | España | 9 | 81 | 84 | 196.000 € | 2.873 € |
 | Sardinia | Italia | 8 | 81 | 84 | 155.000 € | 1.490 € |
+| Corrèze | Francia | 7 | 81 | 90 | 130.800 € | 1.133 € |
 | Lazio | Italia | 7 | 81 | 89 | 20.000 € | 520 € |
-| Corrèze | Francia | 6 | 81 | 83 | 135.000 € | 1.217 € |
 | Málaga | España | 5 | 81 | 92 | 95.995 € | 1.491 € |
 | Copenhagen | Dinamarca | 50 | 79 | 84 | 788.766 € | 8.977 € |
 | Valais | Suiza | 7 | 78 | 85 | 59.300 € | 2.372 € |
@@ -75,7 +76,7 @@ Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.461 anuncios escogidos (el 45% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.503 anuncios escogidos (el 46% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

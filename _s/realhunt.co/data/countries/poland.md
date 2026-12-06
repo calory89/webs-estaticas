@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 45 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 45 homes is €72,885 (€997 per m², from the 45 homes with a known size); the cheapest costs €27,127 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 6 December 2026, RealHunt lists 46 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 46 homes is €72,885 (€997 per m², from the 46 homes with a known size); the cheapest costs €27,127 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 45 |
+| Homes on RealHunt | 46 |
 | Median asking price | €72,885 |
-| Median price per m² | €997 (45 homes with a known size) |
-| Median size | 72 m² |
+| Median price per m² | €997 (46 homes with a known size) |
+| Median size | 74 m² |
 | Cheapest and most expensive | €27,127 · €226,337 |
-| Median RealHunt score (70 to 98) | 87 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
 | Yearly property tax | Owners pay a local property tax (podatek od nieruchomości) set by the commune, capped in 2026 at PLN 1.25 per m² of usable floor space for flats and houses. |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 45 homes, best score first
+## The 46 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -134,6 +134,14 @@ https://realhunt.co/deal/pl-winiary-dolne-house-45k-3j0t
 A detached single-family house from the 1980s, renovated in 2008 and unused for some years, on a plot with trees and shrubs in Jastrząb. It needs substantial renovation. Photos show a three-storey house with balconies, a fireplace and large rooms. Asking €51,635, about €317/m².
 
 https://realhunt.co/deal/pl-jastrzab-house-52k-wpqr
+
+### 334 m² stone-and-timber house on two plots in Stromiec
+
+€55,866 · Stromiec, Białobrzegi · 334 m² · RealHunt score 92 · added 2026-12-06
+
+A residential building of about 334 m² with 6 rooms on Białobrzeska Street in Stromiec, Masovia, on two adjoining plots of 1,700 m² in all. Photos show a three-storey house with a stone ground floor, timber upper floors, a covered balcony, arched porches and a big lawn. Asking €55,866, about €167/m².
+
+https://realhunt.co/deal/pl-stromiec-house-56k-o70u
 
 ### Five-room flat in a 1904 building next to the medical university in Zabrze
 

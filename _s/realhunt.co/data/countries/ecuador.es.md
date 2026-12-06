@@ -1,6 +1,6 @@
 # Casas baratas en Ecuador: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 5 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 5 casas es de 66.040 € (385 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €. Con 5 casas la muestra es pequeña, así que la mediana de Ecuador es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 6 casas es de 66.040 € (385 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €. Con 6 casas la muestra es pequeña, así que la mediana de Ecuador es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/ecuador · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
+| Casas en RealHunt | 6 (muestra pequeña) |
 | Precio de salida mediano | 66.040 € |
-| Precio mediano por m² | 385 € (5 casas de superficie conocida) |
-| Superficie mediana | 160 m² |
+| Precio mediano por m² | 385 € (6 casas de superficie conocida) |
+| Superficie mediana | 202 m² |
 | La más barata y la más cara | 41.052 € · 132.023 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
 | Fecha de estas cifras | 6 de diciembre de 2026 |
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Casa espaciosa de 5 dormitorios en varios niveles en La Prosperina
 
@@ -34,6 +34,14 @@ https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d
 Una casa de 160 m² en una parcela de 122 m² en la comunidad privada Los Claveles en Guayaquil, con seguridad, perímetro cerrado, garaje, salas de estar y comedor, cocina y patio en la planta baja, y sala de televisión y tres dormitorios en la planta alta, con 5 dormitorios y 4 cuartos de baño en total. Las fotos muestran habitaciones coloridas y habitadas. Precio solicitado €41.052, aproximadamente €257/m².
 
 https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2
+
+### Casa esquinera de tres plantas con 7 dormitorios en el sur de Guayaquil
+
+61.426 € · Southern Guayaquil, Guayas · 202 m² · 7 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur de Guayaquil, con 7 dormitorios, adecuada para una vivienda familiar con un negocio en la planta baja. Las fotos muestran un edificio esquinero con balcones, un gran espacio en planta baja, una cocina y una sala de estar amueblada. Pidiendo €61.426, aproximadamente €304/m².
+
+https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq
 
 ### Casa moderna de 4 dormitorios con sauna y terraza de barbacoa en Quito
 

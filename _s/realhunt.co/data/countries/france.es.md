@@ -1,6 +1,6 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 309 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 309 casas es de 123.650 € (1.048 € por m², calculado con las 306 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 312 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 312 casas es de 123.050 € (1.045 € por m², calculado con las 309 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 309 |
-| Precio de salida mediano | 123.650 € |
-| Precio mediano por m² | 1.048 € (306 casas de superficie conocida) |
+| Casas en RealHunt | 312 |
+| Precio de salida mediano | 123.050 € |
+| Precio mediano por m² | 1.045 € (309 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 39.000 € · 214.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 309 casas, de mejor a peor nota
+## Las 312 casas, de mejor a peor nota
 
 ### Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine
 
@@ -120,6 +120,30 @@ https://realhunt.co/es/deal/fr-decazeville-49k-900846
 71 m² en 4ª planta: salón amplio con balcón, cocina equipada con un segundo balcón, tres dormitorios luminosos, baño con bañera, aseo aparte y trastero. Armarios empotrados en la entrada. Certificado energético F, sin ascensor. Precio 51.800 €, unos 730 €/m².
 
 https://realhunt.co/es/deal/fr-mulhouse-52k-754748
+
+### Gran casa de granito con tejado de pizarra y 12 habitaciones en Merlines
+
+69.000 € · Merlines, Corrèze · 270 m² · nota RealHunt 90 · añadida el 2026-12-06
+
+Una gran casa de 270 m² con 12 habitaciones en Merlines, Corrèze, construida con calidad: un tejado de pizarra natural, estructura tradicional y paredes de piedra de granito, con la estructura, suelos y techos en buen estado, en una parcela de 310 m². Las fotos muestran una casa alta con buhardillas, una cocina de madera equipada y comedores y salas de estar amuebladas. Pidiendo €69.000, aproximadamente €256/m².
+
+https://realhunt.co/es/deal/fr-merlines-house-69k-fqck
+
+### Gran casa de pueblo esquinera exenta con jardín amurallado y garaje en Pionsat
+
+70.000 € · Pionsat, Puy-de-Dôme · 283 m² · 7 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una gran casa de pueblo esquinera exenta de 283 m² con 17 habitaciones incluidos 7 dormitorios, un agradable jardín privado amurallado y un garaje, a pocos metros de todas las tiendas del pueblo de Pionsat, Puy-de-Dôme, en una parcela de 408 m². Las fotos muestran una escalera de caracol, suelos de madera y vistas de la iglesia románica. Pidiendo €70.000, aproximadamente €247/m².
+
+https://realhunt.co/es/deal/fr-pionsat-townhouse-70k-62tz
+
+### Casa habitable de 5 dormitorios con terraza, vistas y bosque en Virlet
+
+78.000 € · Virlet, Puy-de-Dôme · 154 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa habitable de 154 m² en Virlet, Puy-de-Dôme, originalmente dos casas parcialmente renovadas en una vivienda grande, con 8 habitaciones incluidos 5 dormitorios, una gran terraza embaldosada con bonitas vistas, un pequeño edificio anexo y bosque, 2.950 m² de terreno en total. Las fotos muestran una casa de piedra en el campo verde, una cocina y un cuarto de ducha. Precio solicitado 78.000 €, aproximadamente 506 €/m².
+
+https://realhunt.co/es/deal/fr-virlet-house-78k-uzca
 
 ### Casa de campo con veranda junto al lago de Saint-Rémy, Thiers
 

@@ -1,6 +1,6 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 7 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 7 casas es de 89.000 € (539 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 9 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 9 casas es de 73.500 € (480 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 46.000 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 7 (muestra pequeña) |
-| Precio de salida mediano | 89.000 € |
-| Precio mediano por m² | 539 € (7 casas de superficie conocida) |
-| Superficie mediana | 165 m² |
-| La más barata y la más cara | 48.000 € · 164.900 € |
+| Casas en RealHunt | 9 (muestra pequeña) |
+| Precio de salida mediano | 73.500 € |
+| Precio mediano por m² | 480 € (9 casas de superficie conocida) |
+| Superficie mediana | 175 m² |
+| La más barata y la más cara | 46.000 € · 164.900 € |
 | Nota RealHunt mediana (de 70 a 98) | 93 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana. |
@@ -34,7 +34,15 @@ Fuentes:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## Las 7 casas, de mejor a peor nota
+## Las 9 casas, de mejor a peor nota
+
+### Casa en buen estado con parcela de 2.000 m² en Terebești
+
+46.000 € · Terebești, Satu Mare · 214 m² · nota RealHunt 95 · añadida el 2026-12-06
+
+Una casa de 214 m² en buen estado con 4 habitaciones en Terebești, Satu Mare, en una parcela total de 20 áreas, sin asociación de vivienda. Las fotos muestran un salón amueblado con alfombras, una cocina, un cuarto de baño, un dormitorio y un patio con mesa. Precio solicitado 46.000 €, aproximadamente 215 €/m².
+
+https://realhunt.co/es/deal/ro-terebesti-house-46k-im5s
 
 ### Casa renovada de 2 dormitorios con terraza y anexo en Căpleni, condado de Satu Mare
 
@@ -67,6 +75,14 @@ https://realhunt.co/es/deal/ro-masloc-well-maintained-house-garden-cellar-89k
 Esta casa bien mantenida ofrece 165 m² de superficie útil en un amplio terreno de 1.437 m². La cocina, de unos 50 m², está completamente amueblada y equipada, y hay cuatro habitaciones con suelo de parqué y estufas de azulejo, a las que se accede desde un vestíbulo tipo galería. La calefacción procede de una caldera de pellets con radiadores, y las nuevas cubiertas de chapa y las ventanas de PVC con doble acristalamiento completan su buen estado. El patio pavimentado de unos 300 m² permite aparcar y incluye un garaje, una cocina de verano con desván y una bodega rústica a la que se entra desde una de las habitaciones. El gran jardín, con frutales y viñas, deja espacio para hortalizas, cobertizos o un taller, sujeto a la normativa aplicable. Precio €95.000, unos €475/m².
 
 https://realhunt.co/es/deal/ro-masloc-family-house-garden-cellar-95k
+
+### Casa de 3 dormitorios en una parcela de 1.800 m² en Valea lui Mihai
+
+50.000 € · Valea lui Mihai, Bihor · 198 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de 198 m² con 4 habitaciones incluidos 3 dormitorios en Valea lui Mihai, Bihor, en una generosa parcela de 1.802 m² con espacio para un jardín, construcciones auxiliares o un garaje, cerca de una carretera pavimentada. Necesita renovación. Las fotos muestran estufas de azulejos, suelos de madera, techos altos y una puerta de madera al patio. Pidiendo €50.000, aproximadamente €253/m².
+
+https://realhunt.co/es/deal/ro-valea-lui-mihai-house-50k-eu3k
 
 ### Casa de 3 dormitorios lista para entrar con garaje y lago en Lechința, condado de Mureș
 

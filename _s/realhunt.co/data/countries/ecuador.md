@@ -1,6 +1,6 @@
 # Cheap homes in Ecuador: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 5 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 5 homes is €66,040 (€385 per m², from the 5 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023. With 5 homes this is a small sample, so the median for Ecuador is a rough guide.
+On 6 December 2026, RealHunt lists 6 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 6 homes is €66,040 (€385 per m², from the 6 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023. With 6 homes this is a small sample, so the median for Ecuador is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/ecuador · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
+| Homes on RealHunt | 6 (small sample) |
 | Median asking price | €66,040 |
-| Median price per m² | €385 (5 homes with a known size) |
-| Median size | 160 m² |
+| Median price per m² | €385 (6 homes with a known size) |
+| Median size | 202 m² |
 | Cheapest and most expensive | €41,052 · €132,023 |
 | Median RealHunt score (70 to 98) | 92 |
 | Date of these figures | 6 December 2026 |
 
-## The 5 homes, best score first
+## The 6 homes, best score first
 
 ### Spacious 5-bedroom house over several levels in La Prosperina
 
@@ -34,6 +34,14 @@ https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d
 A 160 m² house on a 122 m² plot in the gated Los Claveles community in Guayaquil, with security, an enclosed perimeter, a garage, living and dining rooms, a kitchen and patio downstairs, and a TV room and three bedrooms upstairs, with 5 bedrooms and 4 bathrooms in all. Photos show colourful, lived-in rooms. Asking €41,052, about €257/m².
 
 https://realhunt.co/deal/ec-los-claveles-house-41k-2in2
+
+### Three-storey corner house with 7 bedrooms in southern Guayaquil
+
+€61,426 · Southern Guayaquil, Guayas · 202 m² · 7 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A three-storey corner house of 202 m² on a 96 m² plot in southern Guayaquil, with 7 bedrooms, suited to a family home with a business on the ground floor. Photos show a corner building with balconies, a large ground-floor space, a kitchen and a furnished living room. Asking €61,426, about €304/m².
+
+https://realhunt.co/deal/ec-southern-guayaquil-house-61k-azyq
 
 ### Modern 4-bedroom house with a sauna and BBQ terrace in Quito
 

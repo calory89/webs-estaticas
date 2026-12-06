@@ -36,7 +36,7 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 - [€100,000 · Fully renovated 4-bedroom family house with garden and garages in Magnac-Laval, Limousin](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · score 91 · 158 m² · 4 bed
 - [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
 
-[All 309 homes in France](https://realhunt.co/homes/france)
+[All 312 homes in France](https://realhunt.co/homes/france)
 
 [Costs, taxes and sources for France](https://realhunt.co/costs/france) · [Buying-cost calculator for France](https://realhunt.co/buying-costs/france) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

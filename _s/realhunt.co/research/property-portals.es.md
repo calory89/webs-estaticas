@@ -50,7 +50,7 @@ RealHunt: 108 casas revisadas, https://realhunt.co/es/homes/italy
 6. [Green-Acres](https://www.green-acres.fr/)
 7. [Superimmo](https://www.superimmo.com/)
 
-RealHunt: 309 casas revisadas, https://realhunt.co/es/homes/france
+RealHunt: 312 casas revisadas, https://realhunt.co/es/homes/france
 
 ## Alemania
 
@@ -142,7 +142,7 @@ RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 45 casas revisadas, https://realhunt.co/es/homes/poland
+RealHunt: 46 casas revisadas, https://realhunt.co/es/homes/poland
 
 ## Chequia
 
@@ -162,7 +162,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/czech-republic
 2. [Storia](https://www.storia.ro/)
 3. [OLX RO](https://www.olx.ro/)
 
-RealHunt: 7 casas revisadas, https://realhunt.co/es/homes/romania
+RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/romania
 
 ## Bulgaria
 
@@ -170,7 +170,7 @@ RealHunt: 7 casas revisadas, https://realhunt.co/es/homes/romania
 2. [Homes.bg](https://www.homes.bg/)
 3. [Imoti.net](https://www.imoti.net/)
 
-RealHunt: 11 casas revisadas, https://realhunt.co/es/homes/bulgaria
+RealHunt: 12 casas revisadas, https://realhunt.co/es/homes/bulgaria
 
 ## Grecia
 
@@ -225,7 +225,7 @@ RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 114 casas revisadas, https://realhunt.co/es/homes/united-states
+RealHunt: 144 casas revisadas, https://realhunt.co/es/homes/united-states
 
 ## Canadá
 
@@ -279,7 +279,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/chile
 1. [Plusvalía](https://www.plusvalia.com/)
 2. [Properati EC](https://www.properati.com.ec/)
 
-RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/ecuador
+RealHunt: 6 casas revisadas, https://realhunt.co/es/homes/ecuador
 
 ## Uruguay
 
@@ -296,7 +296,7 @@ RealHunt: 12 casas revisadas, https://realhunt.co/es/homes/uruguay
 3. [Imovelweb](https://www.imovelweb.com.br/)
 4. [OLX BR](https://www.olx.com.br/)
 
-RealHunt: 6 casas revisadas, https://realhunt.co/es/homes/brazil
+RealHunt: 8 casas revisadas, https://realhunt.co/es/homes/brazil
 
 ## Costa Rica
 

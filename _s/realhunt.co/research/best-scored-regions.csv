@@ -1,12 +1,13 @@
 ﻿region,country,homes,median_score,best_score,median_price_eur,median_eur_per_sqm,page
 Santa Cruz de la Sierra,Bolivia,6,93,94,78298,418,https://realhunt.co/homes/bolivia/santa-cruz-de-la-sierra
+Pennsylvania,United States,15,92,94,62957,335,https://realhunt.co/homes/united-states/pennsylvania
+Louisiana,United States,9,92,94,45366,234,https://realhunt.co/homes/united-states/louisiana
 South Jutland,Denmark,19,90,95,106500,697,https://realhunt.co/homes/denmark/south-jutland
 North Jutland,Denmark,80,89,98,100400,692,https://realhunt.co/homes/denmark/north-jutland
 West Jutland,Denmark,61,89,96,105200,723,https://realhunt.co/homes/denmark/west-jutland
 Funen,Denmark,15,89,94,93200,766,https://realhunt.co/homes/denmark/funen
 Amsterdam,Netherlands,18,88,94,325000,4286,https://realhunt.co/homes/netherlands/amsterdam
 Almería,Spain,15,88,95,82900,981,https://realhunt.co/homes/spain/almeria
-Pennsylvania,United States,7,88,93,85929,872,https://realhunt.co/homes/united-states/pennsylvania
 Nova Scotia,Canada,6,88,94,127100,930,https://realhunt.co/homes/canada/nova-scotia
 Crete,Greece,25,87,93,135000,1381,https://realhunt.co/homes/greece/crete
 East Jutland,Denmark,19,87,94,119900,729,https://realhunt.co/homes/denmark/east-jutland
@@ -29,7 +30,7 @@ Creuse,France,7,84,89,110000,1222,https://realhunt.co/homes/france/creuse
 Gers,France,6,84,86,144000,993,https://realhunt.co/homes/france/gers
 Piedmont,Italy,6,84,88,140000,1167,https://realhunt.co/homes/italy/piedmont
 Sinaloa,Mexico,5,84,86,97100,1391,https://realhunt.co/homes/mexico/sinaloa
-Illinois,United States,49,83,89,504262,2622,https://realhunt.co/homes/united-states/illinois
+Illinois,United States,51,83,93,504172,2603,https://realhunt.co/homes/united-states/illinois
 Alicante,Spain,33,83,91,149000,1865,https://realhunt.co/homes/spain/alicante
 Dordogne,France,15,83,86,139000,1006,https://realhunt.co/homes/france/dordogne
 Deux-Sèvres,France,10,83,88,130800,988,https://realhunt.co/homes/france/deux-sevres
@@ -52,8 +53,8 @@ Chemnitz,Germany,12,81,87,55000,976,https://realhunt.co/homes/germany/chemnitz
 Umbria,Italy,11,81,89,118000,1193,https://realhunt.co/homes/italy/umbria
 Tenerife,Spain,9,81,84,196000,2873,https://realhunt.co/homes/spain/tenerife
 Sardinia,Italy,8,81,84,155000,1490,https://realhunt.co/homes/italy/sardinia
+Corrèze,France,7,81,90,130800,1133,https://realhunt.co/homes/france/correze
 Lazio,Italy,7,81,89,20000,520,https://realhunt.co/homes/italy/lazio
-Corrèze,France,6,81,83,135000,1217,https://realhunt.co/homes/france/correze
 Málaga,Spain,5,81,92,95995,1491,https://realhunt.co/homes/spain/malaga
 Copenhagen,Denmark,50,79,84,788766,8977,https://realhunt.co/homes/denmark/copenhagen
 Valais,Switzerland,7,78,85,59300,2372,https://realhunt.co/homes/switzerland/valais

@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 6 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 6 homes is €62,683 (€347 per m², from the 6 homes with a known size); the cheapest costs €15,322 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 6 homes this is a small sample, so the median for Brazil is a rough guide.
+On 6 December 2026, RealHunt lists 8 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 8 homes is €38,179 (€221 per m², from the 8 homes with a known size); the cheapest costs €15,322 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 8 homes this is a small sample, so the median for Brazil is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €62,683 |
-| Median price per m² | €347 (6 homes with a known size) |
-| Median size | 280 m² |
+| Homes on RealHunt | 8 (small sample) |
+| Median asking price | €38,179 |
+| Median price per m² | €221 (8 homes with a known size) |
+| Median size | 220 m² |
 | Cheapest and most expensive | €15,322 · €120,858 |
-| Median RealHunt score (70 to 98) | 93 |
+| Median RealHunt score (70 to 98) | 92 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 6 homes, best score first
+## The 8 homes, best score first
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
@@ -58,6 +58,22 @@ https://realhunt.co/deal/br-pipa-house-15k-wtbw
 A two-storey sobrado of about 220 m² in Guarulhos, São Paulo, with 3 bedrooms, a living room, a dining room, an open American-style kitchen and a bathroom with a glass shower. Photos show tiled floors, a balcony at the front and furnished, lived-in rooms. Asking €26,048, about €118/m².
 
 https://realhunt.co/deal/br-guarulhos-townhouse-26k-likz
+
+### Main house plus a 2-bedroom second house near UEL in Londrina
+
+€33,709 · Jardim Tókio, Londrina · 169 m² · 5 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A property in Jardim Tókio, Londrina, near the State University (UEL), with a main house of 3 bedrooms, a shared bathroom and 2 parking spaces, and a second house at the back with 2 bedrooms, a bathroom and a parking space, suited to renting out or family; 169 m² of built area in all. Photos show a patio with plants, an open kitchen with a brick counter and a furnished living room. Asking €33,709, about €199/m².
+
+https://realhunt.co/deal/br-jardim-tokio-house-34k-g748
+
+### Two-storey 4-bedroom house with a balcony and yard in Rio Claro
+
+€38,179 · Recanto Paraíso, Rio Claro · 220 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living rooms, 2 kitchens, a laundry room, a covered parking space, a balcony, a yard with a tree and 2 rooms under construction. Photos show a green and red house front and a covered terrace. Asking €38,179, about €174/m².
+
+https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao
 
 ### Rural 2-bedroom house with pool and garden in Atibaia, São Paulo
 

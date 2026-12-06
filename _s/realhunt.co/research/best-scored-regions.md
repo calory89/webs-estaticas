@@ -1,6 +1,6 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 59 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); South Jutland, Denmark (90, median price €106,500); North Jutland, Denmark (89, median price €100,400).
+Among the 60 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Pennsylvania, United States (92, median price €62,957); Louisiana, United States (92, median price €45,366).
 
 The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 6 December 2026.
 
@@ -11,13 +11,14 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Region | Country | Homes | Median score | Best score | Median price | Median €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
 | Santa Cruz de la Sierra | Bolivia | 6 | 93 | 94 | €78,298 | €418 |
+| Pennsylvania | United States | 15 | 92 | 94 | €62,957 | €335 |
+| Louisiana | United States | 9 | 92 | 94 | €45,366 | €234 |
 | South Jutland | Denmark | 19 | 90 | 95 | €106,500 | €697 |
 | North Jutland | Denmark | 80 | 89 | 98 | €100,400 | €692 |
 | West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
 | Funen | Denmark | 15 | 89 | 94 | €93,200 | €766 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
 | Almería | Spain | 15 | 88 | 95 | €82,900 | €981 |
-| Pennsylvania | United States | 7 | 88 | 93 | €85,929 | €872 |
 | Nova Scotia | Canada | 6 | 88 | 94 | €127,100 | €930 |
 | Crete | Greece | 25 | 87 | 93 | €135,000 | €1,381 |
 | East Jutland | Denmark | 19 | 87 | 94 | €119,900 | €729 |
@@ -40,7 +41,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Gers | France | 6 | 84 | 86 | €144,000 | €993 |
 | Piedmont | Italy | 6 | 84 | 88 | €140,000 | €1,167 |
 | Sinaloa | Mexico | 5 | 84 | 86 | €97,100 | €1,391 |
-| Illinois | United States | 49 | 83 | 89 | €504,262 | €2,622 |
+| Illinois | United States | 51 | 83 | 93 | €504,172 | €2,603 |
 | Alicante | Spain | 33 | 83 | 91 | €149,000 | €1,865 |
 | Dordogne | France | 15 | 83 | 86 | €139,000 | €1,006 |
 | Deux-Sèvres | France | 10 | 83 | 88 | €130,800 | €988 |
@@ -63,8 +64,8 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Umbria | Italy | 11 | 81 | 89 | €118,000 | €1,193 |
 | Tenerife | Spain | 9 | 81 | 84 | €196,000 | €2,873 |
 | Sardinia | Italy | 8 | 81 | 84 | €155,000 | €1,490 |
+| Corrèze | France | 7 | 81 | 90 | €130,800 | €1,133 |
 | Lazio | Italy | 7 | 81 | 89 | €20,000 | €520 |
-| Corrèze | France | 6 | 81 | 83 | €135,000 | €1,217 |
 | Málaga | Spain | 5 | 81 | 92 | €95,995 | €1,491 |
 | Copenhagen | Denmark | 50 | 79 | 84 | €788,766 | €8,977 |
 | Valais | Switzerland | 7 | 78 | 85 | €59,300 | €2,372 |
@@ -75,7 +76,7 @@ Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,461 chosen listings (45% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,503 chosen listings (46% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

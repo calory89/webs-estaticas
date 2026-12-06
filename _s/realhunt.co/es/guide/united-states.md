@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [150.535 € · Casa lista para entrar a vivir reformada con chimenea y porche envolvente en Cleveland, Ohio](https://realhunt.co/es/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k) · Cleveland, Ohio · nota 95 · 255 m² · 3 dorm.
 - [82.875 € · Casa de 2 dormitorios lista para entrar a vivir en Chapmanville, Virginia Occidental](https://realhunt.co/es/deal/chapmanville-82875) · Chapmanville, Virginia Occidental · nota 95 · 176 m² · 2 dorm.
 - [78.426 € · Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental](https://realhunt.co/es/deal/huntington-78426) · Huntington, Virginia Occidental · nota 95 · 150 m² · 3 dorm.
-- [118.824 € · Casa de 3 dormitorios lista para entrar a vivir con chimenea, terraza y garaje en Dayton, Ohio](https://realhunt.co/es/deal/us-dayton-ready-house-fireplace-garage-119k) · Dayton, Ohio · nota 93 · 128 m² · 3 dorm.
-- [68.751 € · Casa con gran jardín, vidrieras y taller en Conneautville, Pensilvania](https://realhunt.co/es/deal/us-conneautville-stained-glass-woodwork-yard-house-69k) · Conneautville, Pensilvania · nota 93 · 140 m² · 3 dorm.
-- [223.300 € · Casa victoriana de 1889 renovada con porche delantero profundo en Lynchburg, Virginia](https://realhunt.co/es/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k) · Lynchburg, Virginia · nota 93 · 289 m² · 3 dorm.
+- [46.292 € · Casa de 3 dormitorios en casi 1,5 acres con invernadero y garaje para dos coches en Shreveport](https://realhunt.co/es/deal/us-shreveport-house-46k-f4n0) · Sunset Acres, Shreveport, Louisiana · nota 94 · 198 m² · 3 dorm.
+- [62.957 € · Casa de 4 dormitorios bien cuidada con cocina de granito, vistas a la montaña y garaje para 3 autos](https://realhunt.co/es/deal/us-johnstown-house-63k-pfez) · Ebensburg Road, Johnstown, Pensilvania · nota 94 · 188 m² · 4 dorm.
+- [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y ventanas de vidrio biselado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
 
-[Las 114 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
+[Las 144 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 
 [Gastos, impuestos y fuentes de Estados Unidos](https://realhunt.co/es/costs/united-states) · [Calculadora de gastos de compra para Estados Unidos](https://realhunt.co/es/buying-costs/united-states) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

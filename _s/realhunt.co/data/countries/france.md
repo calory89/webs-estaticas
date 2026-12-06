@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 309 homes for sale in France, each one checked by a person. In France, the median asking price of those 309 homes is €123,650 (€1,048 per m², from the 306 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 6 December 2026, RealHunt lists 312 homes for sale in France, each one checked by a person. In France, the median asking price of those 312 homes is €123,050 (€1,045 per m², from the 309 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 309 |
-| Median asking price | €123,650 |
-| Median price per m² | €1,048 (306 homes with a known size) |
+| Homes on RealHunt | 312 |
+| Median asking price | €123,050 |
+| Median price per m² | €1,045 (309 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €214,000 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 309 homes, best score first
+## The 312 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -120,6 +120,30 @@ https://realhunt.co/deal/fr-decazeville-49k-900846
 71 m² on the 4th floor: a spacious living room with a balcony, a fitted kitchen with a second balcony, three bright bedrooms, a bathroom with a bath, a separate WC and a cellar. Built-in wardrobes in the hall. Energy rating F, no lift. Asking €51,800, about €730/m².
 
 https://realhunt.co/deal/fr-mulhouse-52k-754748
+
+### Large granite house with a slate roof and 12 rooms in Merlines
+
+€69,000 · Merlines, Corrèze · 270 m² · RealHunt score 90 · added 2026-12-06
+
+A large 270 m² house with 12 rooms in Merlines, Corrèze, built with quality: a natural slate roof, traditional framework and granite stone walls, with the structure, floors and ceilings in good condition, on a 310 m² plot. Photos show a tall house with dormer windows, a fitted wooden kitchen and furnished dining and living rooms. Asking €69,000, about €256/m².
+
+https://realhunt.co/deal/fr-merlines-house-69k-fqck
+
+### Large detached corner town house with a walled garden and garage in Pionsat
+
+€70,000 · Pionsat, Puy-de-Dôme · 283 m² · 7 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A large detached corner town house of 283 m² with 17 rooms including 7 bedrooms, a pleasant walled private garden and a garage, a few metres from all the shops in the village of Pionsat, Puy-de-Dôme, on a 408 m² plot. Photos show a spiral staircase, wooden floors and views of the Romanesque church. Asking €70,000, about €247/m².
+
+https://realhunt.co/deal/fr-pionsat-townhouse-70k-62tz
+
+### Habitable 5-bedroom house with a terrace, view and woodland in Virlet
+
+€78,000 · Virlet, Puy-de-Dôme · 154 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A habitable house of 154 m² in Virlet, Puy-de-Dôme, originally two houses partly renovated into one large home, with 8 rooms including 5 bedrooms, a large tiled terrace with a nice view, a small outbuilding and woodland, 2,950 m² of land in all. Photos show a stone house in green countryside, a kitchen and a shower room. Asking €78,000, about €506/m².
+
+https://realhunt.co/deal/fr-virlet-house-78k-uzca
 
 ### Country house with a veranda near the Saint-Rémy lake, Thiers
 

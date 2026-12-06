@@ -1,6 +1,6 @@
 # Casas baratas en Túnez: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 7 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 7 casas es de 85.838 € (483 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 59.580 € y la más cara, 205.486 €. Con 7 casas la muestra es pequeña, así que la mediana de Túnez es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 8 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 8 casas es de 85.838 € (483 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €. Con 8 casas la muestra es pequeña, así que la mediana de Túnez es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/tunisia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 7 (muestra pequeña) |
+| Casas en RealHunt | 8 (muestra pequeña) |
 | Precio de salida mediano | 85.838 € |
-| Precio mediano por m² | 483 € (7 casas de superficie conocida) |
+| Precio mediano por m² | 483 € (8 casas de superficie conocida) |
 | Superficie mediana | 220 m² |
-| La más barata y la más cara | 59.580 € · 205.486 € |
+| La más barata y la más cara | 25.159 € · 205.486 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
 | Fecha de estas cifras | 6 de diciembre de 2026 |
 
-## Las 7 casas, de mejor a peor nota
+## Las 8 casas, de mejor a peor nota
 
 ### Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria
 
@@ -50,6 +50,14 @@ https://realhunt.co/es/deal/tn-midoun-furnished-villa-pool-garden-beach-205k
 Villa Portland, una casa de nueva construcción de una planta de aproximadamente 170 m² en una parcela de 405 m² en una zona residencial de Djerba. Salón luminoso, comedor con un gran ventanal, cocina equipada independiente que abre a la terraza, dos dormitorios con un gran baño y una suite principal independiente. Un jardín rodea la casa y el garaje conecta directamente con ella. Orientación sureste. Precio solicitado 102.734 €, aproximadamente 604 €/m².
 
 https://realhunt.co/es/deal/tn-djerba-villa-103k-hz2p
+
+### Casa de estilo árabe con 3 dormitorios y patio interior en Kélibia
+
+25.159 € · Kélibia, Nabeul · 200 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de estilo árabe de 200 m² en Kélibia que da a dos calles, con una gran sala de estar, 3 dormitorios, una cocina, un baño, un patio interior y un gran patio. Las fotos muestran paredes blancas, una terraza con vistas al campo y azulejos con motivos. Pidiendo €25.159, aproximadamente €126/m².
+
+https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc
 
 ### Casa de estilo árabe renovada con dos dormitorios principales y patio interior en El Haouaria
 

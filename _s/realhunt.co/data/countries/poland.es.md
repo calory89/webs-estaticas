@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 45 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 45 casas es de 72.885 € (997 € por m², calculado con las 45 casas de superficie conocida); la más barata cuesta 27.127 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 6 de diciembre de 2026, RealHunt publica 46 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 46 casas es de 72.885 € (997 € por m², calculado con las 46 casas de superficie conocida); la más barata cuesta 27.127 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 45 |
+| Casas en RealHunt | 46 |
 | Precio de salida mediano | 72.885 € |
-| Precio mediano por m² | 997 € (45 casas de superficie conocida) |
-| Superficie mediana | 72 m² |
+| Precio mediano por m² | 997 € (46 casas de superficie conocida) |
+| Superficie mediana | 74 m² |
 | La más barata y la más cara | 27.127 € · 226.337 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto local sobre bienes inmuebles (podatek od nieruchomości) que fija el municipio, con un máximo en 2026 de 1,25 PLN por m² de superficie útil en pisos y casas. |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 45 casas, de mejor a peor nota
+## Las 46 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -134,6 +134,14 @@ https://realhunt.co/es/deal/pl-winiary-dolne-house-45k-3j0t
 Una casa unifamiliar independiente de los años 80, renovada en 2008 y sin usar durante algunos años, en una parcela con árboles y arbustos en Jastrząb. Necesita una renovación sustancial. Las fotos muestran una casa de tres plantas con balcones, una chimenea y amplias habitaciones. Se piden 51.635 €, aproximadamente 317 €/m².
 
 https://realhunt.co/es/deal/pl-jastrzab-house-52k-wpqr
+
+### Casa de piedra y madera de 334 m² en dos parcelas en Stromiec
+
+55.866 € · Stromiec, Białobrzegi · 334 m² · nota RealHunt 92 · añadida el 2026-12-06
+
+Un edificio residencial de aproximadamente 334 m² con 6 habitaciones en la calle Białobrzeska en Stromiec, Masovia, en dos parcelas adyacentes de 1.700 m² en total. Las fotos muestran una casa de tres plantas con planta baja de piedra, plantas superiores de madera, un balcón cubierto, porches abovedados y un gran césped. Precio solicitado 55.866 €, aproximadamente 167 €/m².
+
+https://realhunt.co/es/deal/pl-stromiec-house-56k-o70u
 
 ### Piso de cinco habitaciones en un edificio de 1904 junto a la universidad de medicina de Zabrze
 

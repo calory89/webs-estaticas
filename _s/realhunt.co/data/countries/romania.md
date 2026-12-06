@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 7 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 7 homes is €89,000 (€539 per m², from the 7 homes with a known size); the cheapest costs €48,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 7 homes this is a small sample, so the median for Romania is a rough guide.
+On 6 December 2026, RealHunt lists 9 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 9 homes is €73,500 (€480 per m², from the 9 homes with a known size); the cheapest costs €46,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 9 homes this is a small sample, so the median for Romania is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 7 (small sample) |
-| Median asking price | €89,000 |
-| Median price per m² | €539 (7 homes with a known size) |
-| Median size | 165 m² |
-| Cheapest and most expensive | €48,000 · €164,900 |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €73,500 |
+| Median price per m² | €480 (9 homes with a known size) |
+| Median size | 175 m² |
+| Cheapest and most expensive | €46,000 · €164,900 |
 | Median RealHunt score (70 to 98) | 93 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
@@ -34,7 +34,15 @@ Sources:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## The 7 homes, best score first
+## The 9 homes, best score first
+
+### House in good condition with a 2,000 m² plot in Terebești
+
+€46,000 · Terebești, Satu Mare · 214 m² · RealHunt score 95 · added 2026-12-06
+
+A house of 214 m² in good condition with 4 rooms in Terebești, Satu Mare, on a total plot of 20 ares, with no housing association. Photos show a furnished living room with carpets, a kitchen, a bathroom, a bedroom and a patio with a table. Asking €46,000, about €215/m².
+
+https://realhunt.co/deal/ro-terebesti-house-46k-im5s
 
 ### Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare County
 
@@ -67,6 +75,14 @@ https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k
 This well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot. The fully furnished and equipped kitchen measures about 50 m², and there are four rooms with parquet flooring and tiled stoves, reached through a veranda-style hallway. Heating comes from a pellet-fired boiler with radiators, and a new sheet-metal roof and double-glazed PVC windows add to its condition. The paved courtyard of about 300 m² provides parking, and the property includes a garage, a summer kitchen with an attic, and a rustic cellar accessed from one of the rooms. A large garden with fruit trees and grapevines leaves room for vegetables, sheds or workshops, subject to regulations. Asking €95,000, about €475/m².
 
 https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
+
+### 3-bedroom house on a 1,800 m² plot in Valea lui Mihai
+
+€50,000 · Valea lui Mihai, Bihor · 198 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A house of 198 m² with 4 rooms including 3 bedrooms in Valea lui Mihai, Bihor, on a generous 1,802 m² plot with room for a garden, outbuildings or a garage, close to a paved road. It needs renovation. Photos show tiled stoves, wooden floors, high ceilings and a wooden gate to the yard. Asking €50,000, about €253/m².
+
+https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k
 
 ### Move-in-ready 3-bedroom house with garage and lake in Lechința, Mureș County
 

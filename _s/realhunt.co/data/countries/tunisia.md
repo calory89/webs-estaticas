@@ -1,6 +1,6 @@
 # Cheap homes in Tunisia: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 7 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 7 homes is €85,838 (€483 per m², from the 7 homes with a known size); the cheapest costs €59,580 and the most expensive €205,486. With 7 homes this is a small sample, so the median for Tunisia is a rough guide.
+On 6 December 2026, RealHunt lists 8 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 8 homes is €85,838 (€483 per m², from the 8 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486. With 8 homes this is a small sample, so the median for Tunisia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/tunisia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 7 (small sample) |
+| Homes on RealHunt | 8 (small sample) |
 | Median asking price | €85,838 |
-| Median price per m² | €483 (7 homes with a known size) |
+| Median price per m² | €483 (8 homes with a known size) |
 | Median size | 220 m² |
-| Cheapest and most expensive | €59,580 · €205,486 |
+| Cheapest and most expensive | €25,159 · €205,486 |
 | Median RealHunt score (70 to 98) | 92 |
 | Date of these figures | 6 December 2026 |
 
-## The 7 homes, best score first
+## The 8 homes, best score first
 
 ### Arab-style villa with arched courtyard, roof terrace and sea views in El Haouaria
 
@@ -50,6 +50,14 @@ https://realhunt.co/deal/tn-midoun-furnished-villa-pool-garden-beach-205k
 Villa Portland, a newly built single-storey home of about 170 m² on a 405 m² plot in a residential area of Djerba. Bright living room, dining room with a large bay window, separate equipped kitchen opening onto the terrace, two bedrooms with a large bathroom and an independent master suite. A garden surrounds the house and the garage connects directly to it. South-east facing. Asking €102,734, about €604/m².
 
 https://realhunt.co/deal/tn-djerba-villa-103k-hz2p
+
+### Arab-style 3-bedroom house with an interior courtyard in Kélibia
+
+€25,159 · Kélibia, Nabeul · 200 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
+
+An Arab-style house of 200 m² in Kélibia that opens onto two streets, with a large living room, 3 bedrooms, a kitchen, a bathroom, an interior courtyard and a large patio. Photos show white walls, a terrace with countryside views and patterned tiles. Asking €25,159, about €126/m².
+
+https://realhunt.co/deal/tn-kelibia-house-25k-b1qc
 
 ### Renovated Arab-style house with two master suites and an inner courtyard in El Haouaria
 

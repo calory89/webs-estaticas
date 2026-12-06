@@ -1,6 +1,6 @@
 # Casas baratas en Serbia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 5 casas en venta en Serbia, revisadas una a una por una persona. En Serbia, el precio de salida mediano de esas 5 casas es de 80.000 € (430 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 105.000 €. Con 5 casas la muestra es pequeña, así que la mediana de Serbia es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Serbia, revisadas una a una por una persona. En Serbia, el precio de salida mediano de esas 6 casas es de 86.000 € (446 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 189.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Serbia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/serbia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/serbia.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
-| Precio de salida mediano | 80.000 € |
-| Precio mediano por m² | 430 € (5 casas de superficie conocida) |
-| Superficie mediana | 193 m² |
-| La más barata y la más cara | 50.000 € · 105.000 € |
+| Casas en RealHunt | 6 (muestra pequeña) |
+| Precio de salida mediano | 86.000 € |
+| Precio mediano por m² | 446 € (6 casas de superficie conocida) |
+| Superficie mediana | 223 m² |
+| La más barata y la más cara | 50.000 € · 189.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 6 de diciembre de 2026 |
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Casa de fin de semana lista para ocupar con 6 dormitorios cerca del lago y del bosque en Vlasina
 
@@ -50,6 +50,14 @@ https://realhunt.co/es/deal/rs-mramorak-house-86k-4zdg
 Una casa de 302 m² con 7 habitaciones y 5 dormitorios en dos plantas en una parcela de 682 m² en Kumarevo, cerca de la ciudad balnearia de Vranjska Banja en el sur de Serbia. Las fotos muestran una pérgola cubierta de vides, un camino de jardín de piedra y habitaciones renovadas. Pidiendo 105.000 €, aproximadamente 348 €/m².
 
 https://realhunt.co/es/deal/rs-kumarevo-house-105k-perr
+
+### Casa familiar de 350 m² en cuatro plantas con parcela de 800 m² en Sremčica
+
+189.000 € · Sremčica, Belgrade · 350 m² · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa familiar en cuatro plantas con una superficie de 106 m² y 350 m² en total en una parcela de 800 m² en la calle Porodice Živanović en Sremčica, Belgrado; el semisótano con garaje, tres habitaciones y un cuarto de baño está sin terminar, y la planta baja está lista para ocupar. Las fotos muestran balcones con vistas sobre colinas verdes. Precio solicitado 189.000 €, aproximadamente 540 €/m².
+
+https://realhunt.co/es/deal/rs-sremcica-house-189k-ja2k
 
 ### Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato Sur
 

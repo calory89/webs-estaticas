@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 6 casas es de 62.683 € (347 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
+A 6 de diciembre de 2026, RealHunt publica 8 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 8 casas es de 38.179 € (221 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 8 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 62.683 € |
-| Precio mediano por m² | 347 € (6 casas de superficie conocida) |
-| Superficie mediana | 280 m² |
+| Casas en RealHunt | 8 (muestra pequeña) |
+| Precio de salida mediano | 38.179 € |
+| Precio mediano por m² | 221 € (8 casas de superficie conocida) |
+| Superficie mediana | 220 m² |
 | La más barata y la más cara | 15.322 € · 120.858 € |
-| Nota RealHunt mediana (de 70 a 98) | 93 |
+| Nota RealHunt mediana (de 70 a 98) | 92 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 6 casas, de mejor a peor nota
+## Las 8 casas, de mejor a peor nota
 
 ### Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo
 
@@ -58,6 +58,22 @@ https://realhunt.co/es/deal/br-pipa-house-15k-wtbw
 Un sobrado de dos plantas de aproximadamente 220 m² en Guarulhos, São Paulo, con 3 dormitorios, sala de estar, comedor, cocina abierta de estilo americano y cuarto de baño con ducha de cristal. Las fotos muestran suelos de baldosas, un balcón en la fachada y habitaciones amuebladas y habitadas. Precio solicitado €26.048, aproximadamente €118/m².
 
 https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz
+
+### Casa principal más segunda casa de 2 dormitorios cerca de UEL en Londrina
+
+33.709 € · Jardim Tókio, Londrina · 169 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una propiedad en Jardim Tókio, Londrina, cerca de la Universidad Estatal (UEL), con una casa principal de 3 dormitorios, un baño compartido y 2 plazas de aparcamiento, y una segunda casa en la parte trasera con 2 dormitorios, un baño y una plaza de aparcamiento, adecuada para alquiler o familia; 169 m² de área construida en total. Las fotos muestran un patio con plantas, una cocina abierta con encimera de ladrillo y una sala de estar amueblada. Pidiendo €33.709, aproximadamente €199/m².
+
+https://realhunt.co/es/deal/br-jardim-tokio-house-34k-g748
+
+### Casa de dos plantas con 4 dormitorios, balcón y patio en Rio Claro
+
+38.179 € · Recanto Paraíso, Rio Claro · 220 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una casa de dos plantas de 220 m² en una parcela de 207 m² en el barrio Recanto Paraíso de Rio Claro, São Paulo, con 4 dormitorios, 2 baños, 2 salas de estar, 2 cocinas, una sala de lavandería, una plaza de aparcamiento cubierta, un balcón, un patio con un árbol y 2 habitaciones en construcción. Las fotos muestran la fachada de una casa de color verde y rojo y una terraza cubierta. Pidiendo €38.179, aproximadamente €174/m².
+
+https://realhunt.co/es/deal/br-recanto-paraiso-house-38k-tuao
 
 ### Casa rural de 2 dormitorios con piscina y jardín en Atibaia, São Paulo
 

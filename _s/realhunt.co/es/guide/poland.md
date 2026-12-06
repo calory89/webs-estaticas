@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 - [27.127 € · Casa de pueblo de ladrillo rojo en una parcela de 3.900 m² cerca de Namysłów](https://realhunt.co/es/deal/pl-wilkow-house-27k-asfc) · Wilków, Namysłów · nota 93 · 200 m²
 - [36.351 € · Casa de 280 m² con 8 habitaciones en una parcela de 905 m² en Koziegłowy central](https://realhunt.co/es/deal/pl-koziegowy-house-36k-zgte) · Koziegłowy, Silesia · nota 93 · 280 m²
 
-[Las 45 casas en Polonia](https://realhunt.co/es/homes/poland)
+[Las 46 casas en Polonia](https://realhunt.co/es/homes/poland)
 
 [Gastos, impuestos y fuentes de Polonia](https://realhunt.co/es/costs/poland) · [Calculadora de gastos de compra para Polonia](https://realhunt.co/es/buying-costs/poland) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

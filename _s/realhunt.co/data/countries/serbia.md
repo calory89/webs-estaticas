@@ -1,6 +1,6 @@
 # Cheap homes in Serbia: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 5 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 5 homes is €80,000 (€430 per m², from the 5 homes with a known size); the cheapest costs €50,000 and the most expensive €105,000. With 5 homes this is a small sample, so the median for Serbia is a rough guide.
+On 6 December 2026, RealHunt lists 6 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 6 homes is €86,000 (€446 per m², from the 6 homes with a known size); the cheapest costs €50,000 and the most expensive €189,000. With 6 homes this is a small sample, so the median for Serbia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/serbia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
-| Median asking price | €80,000 |
-| Median price per m² | €430 (5 homes with a known size) |
-| Median size | 193 m² |
-| Cheapest and most expensive | €50,000 · €105,000 |
+| Homes on RealHunt | 6 (small sample) |
+| Median asking price | €86,000 |
+| Median price per m² | €446 (6 homes with a known size) |
+| Median size | 223 m² |
+| Cheapest and most expensive | €50,000 · €189,000 |
 | Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 6 December 2026 |
 
-## The 5 homes, best score first
+## The 6 homes, best score first
 
 ### Move-in ready 6-bedroom weekend house near the lake and forest in Vlasina
 
@@ -50,6 +50,14 @@ https://realhunt.co/deal/rs-mramorak-house-86k-4zdg
 A 302 m² house with 7 rooms and 5 bedrooms over two floors on a 682 m² plot in Kumarevo, close to the spa town of Vranjska Banja in southern Serbia. Photos show a vine-covered pergola, a stone garden path and renovated rooms. Asking €105,000, about €348/m².
 
 https://realhunt.co/deal/rs-kumarevo-house-105k-perr
+
+### 350 m² family house on four levels with an 800 m² plot in Sremčica
+
+€189,000 · Sremčica, Belgrade · 350 m² · RealHunt score 90 · added 2026-12-06
+
+A family house on four levels with a 106 m² footprint and 350 m² in all on an 800 m² plot on Porodice Živanović Street in Sremčica, Belgrade; the semi-basement with a garage, three rooms and a bathroom is unfinished, and the ground floor is ready to move into. Photos show balconies with views over green hills. Asking €189,000, about €540/m².
+
+https://realhunt.co/deal/rs-sremcica-house-189k-ja2k
 
 ### Move-in ready 2-bedroom house with garden and land in Debeljaca, South Banat
 

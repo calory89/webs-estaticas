@@ -50,7 +50,7 @@ RealHunt: 108 checked homes, https://realhunt.co/homes/italy
 6. [Green-Acres](https://www.green-acres.fr/)
 7. [Superimmo](https://www.superimmo.com/)
 
-RealHunt: 309 checked homes, https://realhunt.co/homes/france
+RealHunt: 312 checked homes, https://realhunt.co/homes/france
 
 ## Germany
 
@@ -142,7 +142,7 @@ RealHunt: 9 checked homes, https://realhunt.co/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 45 checked homes, https://realhunt.co/homes/poland
+RealHunt: 46 checked homes, https://realhunt.co/homes/poland
 
 ## Czechia
 
@@ -162,7 +162,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/czech-republic
 2. [Storia](https://www.storia.ro/)
 3. [OLX RO](https://www.olx.ro/)
 
-RealHunt: 7 checked homes, https://realhunt.co/homes/romania
+RealHunt: 9 checked homes, https://realhunt.co/homes/romania
 
 ## Bulgaria
 
@@ -170,7 +170,7 @@ RealHunt: 7 checked homes, https://realhunt.co/homes/romania
 2. [Homes.bg](https://www.homes.bg/)
 3. [Imoti.net](https://www.imoti.net/)
 
-RealHunt: 11 checked homes, https://realhunt.co/homes/bulgaria
+RealHunt: 12 checked homes, https://realhunt.co/homes/bulgaria
 
 ## Greece
 
@@ -225,7 +225,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 114 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 144 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 
@@ -279,7 +279,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/chile
 1. [Plusvalía](https://www.plusvalia.com/)
 2. [Properati EC](https://www.properati.com.ec/)
 
-RealHunt: 5 checked homes, https://realhunt.co/homes/ecuador
+RealHunt: 6 checked homes, https://realhunt.co/homes/ecuador
 
 ## Uruguay
 
@@ -296,7 +296,7 @@ RealHunt: 12 checked homes, https://realhunt.co/homes/uruguay
 3. [Imovelweb](https://www.imovelweb.com.br/)
 4. [OLX BR](https://www.olx.com.br/)
 
-RealHunt: 6 checked homes, https://realhunt.co/homes/brazil
+RealHunt: 8 checked homes, https://realhunt.co/homes/brazil
 
 ## Costa Rica
 

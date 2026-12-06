@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 - [100.000 € · Casa familiar de 4 dormitorios totalmente reformada con jardín y garajes en Magnac-Laval, Limusín](https://realhunt.co/es/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · nota 91 · 158 m² · 4 dorm.
 - [59.400 € · Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron](https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · nota 91 · 132 m² · 2 dorm.
 
-[Las 309 casas en Francia](https://realhunt.co/es/homes/france)
+[Las 312 casas en Francia](https://realhunt.co/es/homes/france)
 
 [Gastos, impuestos y fuentes de Francia](https://realhunt.co/es/costs/france) · [Calculadora de gastos de compra para Francia](https://realhunt.co/es/buying-costs/france) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
