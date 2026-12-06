@@ -3,6 +3,419 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'news',
+ 'slug': 'waingapu-ksop-christmas-new-year-sea-safety-campaign-2026',
+ 'slugs': {'es': 'ksop-waingapu-campana-seguridad-maritima-navidad-ano-nuevo-2026',
+           'id': 'ksop-waingapu-kampanye-keselamatan-pelayaran-nataru-2026'},
+ 'date': '2026-12-07',
+ 'time': '07:20',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'img_key': 'waingapu-port-drug-checks-ferry-passengers',
+ 'image': {'ai': False,
+           'credit': 'Herry Wibowo81',
+           'license': 'CC BY-SA 3.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/3.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Waingapu_Port.jpg',
+           'w': 1280,
+           'h': 960,
+           'caption': {'en': 'File photo: Waingapu port, East Sumba. It does not show the safety campaign. Photo: Herry '
+                             'Wibowo81, CC BY-SA 3.0.',
+                       'es': 'Foto de archivo: el puerto de Waingapu, en Sumba Oriental. No muestra la campaña de seguridad. '
+                             'Foto: Herry Wibowo81, CC BY-SA 3.0.',
+                       'id': 'Foto arsip: Pelabuhan Waingapu, Sumba Timur. Foto ini tidak menunjukkan kegiatan kampanye. Foto: '
+                             'Herry Wibowo81, CC BY-SA 3.0.'}},
+ 'keywords': {'en': ['Waingapu port',
+                     'Sumba ferry Christmas 2026',
+                     'sea transport Sumba holidays',
+                     'ship safety Indonesia Christmas New Year',
+                     'KSOP Waingapu'],
+              'es': ['puerto de Waingapu',
+                     'ferri Sumba Navidad 2026',
+                     'transporte marítimo Sumba fiestas',
+                     'seguridad de barcos Indonesia Navidad',
+                     'KSOP Waingapu'],
+              'id': ['Pelabuhan Waingapu',
+                     'angkutan laut Nataru 2026 Sumba',
+                     'keselamatan pelayaran Nataru',
+                     'kapal Natal Tahun Baru Sumba',
+                     'KSOP Waingapu']},
+ 'en': {'title': 'Waingapu port tightens ship safety checks for Christmas season',
+        'dek': 'The harbour authority joined the navy and police for a safety campaign reported on 6 December as holiday sea '
+               'traffic builds.',
+        'answer': 'The Waingapu harbour authority (KSOP Class IV Waingapu) has started preparing for the Christmas 2026 and New '
+                  'Year 2027 sea transport period, holding a shipping safety campaign at Waingapu port with the navy, the police '
+                  'and a Tanjung Perak coast guard base, Waingapu.Com reported on Sunday 6 December 2026. Nationally, the '
+                  'transport ministry plans a joint command post from 18 December 2026 to 6 January 2027.',
+        'keys': ['KSOP Class IV Waingapu held a Shipping Safety Campaign at Waingapu port with the Tanjung Perak Class II coast '
+                 'guard base (KPLP), the navy (TNI AL) and the police, according to Waingapu.Com on 6 December 2026.',
+                 'KSOP head Fadly Afand Djafar said safety comes first: seaworthiness of ships, crew readiness and the safety '
+                 'equipment that must be on board are all to be checked before a ship sails.',
+                 'The transport ministry says it tested the seaworthiness of 2,140 ships from 1 to 30 November 2026, and that '
+                 'ships that fail the requirements must not operate.',
+                 'A national Christmas and New Year command post is planned from 18 December 2026 to 6 January 2027, with data '
+                 'monitored until 8 January 2027.',
+                 'No Waingapu-specific passenger forecast or timetable change was published in the reports we have read.'],
+        'visitors': 'If you cross by sea around Christmas and New Year, book early, confirm the sailing time with the operator '
+                    'the day before and expect more checks and crowds at the port. Wear a life jacket if one is offered, and be '
+                    'ready to postpone if wind and waves are high. For flights, see our airport guide.',
+        'faq': [['When is the Christmas and New Year sea transport period in Indonesia?',
+                 'The transport ministry plans its joint command post from 18 December 2026 to 6 January 2027, and monitors data '
+                 'until 8 January 2027, according to a report by Pasardana citing Antara on 4 November 2026.'],
+                ['Are ferries to and from Sumba running over Christmas?',
+                 'The reports we have read announce safety checks, not a timetable. Confirm departure times with the operator or '
+                 'the port the day before you travel.']],
+        'body': '<p>The harbour authority in East Sumba has begun its Christmas and New Year safety preparations. The Waingapu '
+                'harbour master and port authority office (KSOP Class IV Waingapu) held a Shipping Safety Campaign at Waingapu '
+                'port together with the Tanjung Perak Class II coast guard base (KPLP), the Indonesian navy (TNI AL) and the '
+                'police, Waingapu.Com reported on Sunday 6 December 2026. The campaign precedes the sea transport period known '
+                'in Indonesia as Nataru, short for Natal and Tahun Baru (Christmas and New Year). Times are WITA '
+                '(UTC+8).</p><h2>What KSOP Waingapu said about ship safety</h2><p>According to Waingapu.Com, more people '
+                'travelling and more ships moving before the holidays call for closer supervision. KSOP head Fadly Afand Djafar '
+                'said safety must be the first priority in every sea transport operation, and that preparation is not only about '
+                'keeping ships running. Before a ship sails, its seaworthiness, the readiness of the crew and the safety '
+                'equipment that must be on board all have to be checked. He added that compliance needs the commitment of ship '
+                'operators, crews and the agencies that supervise shipping.</p><h2>National sea transport checks before '
+                'Christmas 2026</h2><p>The local campaign sits inside a national programme. Acting Director General of Sea '
+                'Transport Samsuddin said on Tuesday 3 November 2026, as reported by Pasardana citing Antara, that the ministry '
+                'tested the seaworthiness of 2,140 ships from 1 to 30 November 2026. The checks cover safety and firefighting '
+                'equipment, evacuation routes, engines, navigation and crew readiness for emergencies. Ships that do not meet '
+                'the requirements may not be operated, he said. A joint Nataru command post is planned from 18 December 2026 to '
+                '6 January 2027, with data monitored until 8 January 2027.</p><h2>Sea conditions around Sumba</h2><p>The Tenau '
+                'maritime meteorology station of BMKG, the national weather agency, warned on 30 November 2026 of waves of 1.25 '
+                'to 2.5 metres in parts of NTT waters, including the west of the Sumba Strait, the Savu Sea and the waters south '
+                'of Sumba, from 30 November to 3 December, with winds from the east to southeast at 7 to 30 knots, Antara '
+                'reported. That period has ended, but it shows how quickly sea conditions can change in the rainy season. Our <a '
+                'href="/en/business/ksop-waingapu-small-vessel-permit-counter-salura-island-2026/">earlier report on the KSOP '
+                'permit counter for small vessels</a> and the story on the <a '
+                'href="/en/travel/waikelo-sape-ferry-reopens/">Waikelo to Sape ferry</a> give more background.</p><h2>What it '
+                'means for travellers and residents</h2><p>The reports describe checks and a campaign. They do not announce '
+                'extra sailings, a passenger forecast for Waingapu or any change to timetables, and we do not infer one. For '
+                'visitors, the practical points are to book early, confirm departures with the operator the day before and allow '
+                'a spare day if you have a flight to catch. Read our guide to <a '
+                'href="/en/getting-here/getting-around-sumba/">getting around Sumba</a>, the page on <a '
+                'href="/en/places/waingapu-town/">Waingapu</a> and the <a '
+                'href="/en/getting-here/sumba-travel-safety-health/">travel safety guide</a>. Residents sending goods should '
+                'expect busier port hours in late December.</p>'},
+ 'es': {'title': 'El puerto de Waingapu refuerza la seguridad naval en Navidad',
+        'dek': 'La autoridad portuaria, la marina y la policía hicieron una campaña de seguridad, según informó Waingapu.Com el '
+               '6 de diciembre.',
+        'answer': 'La autoridad portuaria de Waingapu (KSOP Clase IV Waingapu) ha empezado a preparar el transporte marítimo de '
+                  'Navidad 2026 y Año Nuevo 2027 con una campaña de seguridad en el puerto de Waingapu junto con la marina, la '
+                  'policía y una base de guardacostas de Tanjung Perak, informó Waingapu.Com el domingo 6 de diciembre de 2026. '
+                  'A escala nacional, el Ministerio de Transporte prevé un puesto de mando conjunto del 18 de diciembre de 2026 '
+                  'al 6 de enero de 2027.',
+        'keys': ['La KSOP Clase IV Waingapu celebró una campaña de seguridad marítima en el puerto con la base de guardacostas '
+                 'de Tanjung Perak (KPLP), la marina (TNI AL) y la policía, según Waingapu.Com el 6 de diciembre de 2026.',
+                 'El jefe de la KSOP, Fadly Afand Djafar, dijo que la seguridad es lo primero: antes de zarpar se revisan la '
+                 'navegabilidad del barco, la preparación de la tripulación y el equipo de seguridad obligatorio.',
+                 'El Ministerio de Transporte afirma que probó la navegabilidad de 2.140 barcos entre el 1 y el 30 de noviembre '
+                 'de 2026 y que los que no cumplan los requisitos no pueden operar.',
+                 'Se prevé un puesto de mando nacional de Navidad y Año Nuevo del 18 de diciembre de 2026 al 6 de enero de 2027, '
+                 'con datos vigilados hasta el 8 de enero.',
+                 'Las crónicas que hemos leído no publican previsión de pasajeros ni cambios de horarios específicos para '
+                 'Waingapu.'],
+        'visitors': 'Si vas a cruzar por mar en Navidad o Año Nuevo, reserva con tiempo, confirma la hora de salida con el '
+                    'operador el día antes y cuenta con más controles y más gente en el puerto. Ponte el chaleco salvavidas si '
+                    'te lo ofrecen y prepárate para aplazar el viaje si hay mucho viento y oleaje. Para volar, consulta nuestra '
+                    'guía del aeropuerto.',
+        'faq': [['¿Cuándo es el periodo de transporte marítimo de Navidad y Año Nuevo en Indonesia?',
+                 'El Ministerio de Transporte prevé su puesto de mando conjunto del 18 de diciembre de 2026 al 6 de enero de '
+                 '2027 y vigila los datos hasta el 8 de enero, según Pasardana citando a Antara el 4 de noviembre de 2026.'],
+                ['¿Funcionan los ferris de Sumba en Navidad?',
+                 'Las informaciones que hemos leído anuncian controles de seguridad, no un calendario de salidas. Confirma el '
+                 'horario con el operador o el puerto el día antes de viajar.']],
+        'body': '<p>La autoridad portuaria de Sumba Oriental ha empezado a preparar la seguridad para Navidad y Año Nuevo. La '
+                'oficina de capitanía y autoridad portuaria (KSOP Clase IV Waingapu) celebró una campaña de seguridad marítima '
+                'en el puerto de Waingapu junto con la base de guardacostas de Tanjung Perak (KPLP) de Clase II, la marina '
+                'indonesia (TNI AL) y la policía, informó Waingapu.Com el domingo 6 de diciembre de 2026. La campaña precede al '
+                'periodo de transporte marítimo que en Indonesia se conoce como Nataru, de Natal y Tahun Baru (Navidad y Año '
+                'Nuevo). Las horas son WITA (UTC+8).</p><h2>Qué dijo la KSOP de Waingapu sobre la seguridad de los '
+                'barcos</h2><p>Según Waingapu.Com, más viajeros y más barcos en movimiento antes de las fiestas exigen una '
+                'vigilancia más estrecha. El jefe de la KSOP, Fadly Afand Djafar, dijo que la seguridad debe ser la prioridad en '
+                'todo transporte marítimo y que la preparación no consiste solo en que los barcos sigan navegando. Antes de '
+                'zarpar hay que comprobar la navegabilidad del barco, la preparación de la tripulación y el equipo de seguridad '
+                'que debe haber a bordo. Añadió que el cumplimiento exige el compromiso de armadores, tripulaciones y organismos '
+                'de supervisión.</p><h2>Controles nacionales de transporte marítimo antes de Navidad 2026</h2><p>La campaña '
+                'local forma parte de un programa nacional. El director general interino de Transporte Marítimo, Samsuddin, dijo '
+                'el martes 3 de noviembre de 2026, según Pasardana citando a Antara, que el ministerio probó la navegabilidad de '
+                '2.140 barcos entre el 1 y el 30 de noviembre de 2026. Los controles abarcan equipos de seguridad y extinción de '
+                'incendios, vías de evacuación, motores, navegación y preparación de la tripulación ante emergencias. Los barcos '
+                'que no cumplan los requisitos no pueden operar, afirmó. Se prevé un puesto de mando conjunto de Nataru del 18 '
+                'de diciembre de 2026 al 6 de enero de 2027, con datos vigilados hasta el 8 de enero de 2027.</p><h2>Estado del '
+                'mar alrededor de Sumba</h2><p>La estación de meteorología marítima de Tenau de la BMKG, la agencia '
+                'meteorológica nacional, avisó el 30 de noviembre de 2026 de olas de 1,25 a 2,5 metros en partes de las aguas de '
+                'NTT, entre ellas el oeste del estrecho de Sumba, el mar de Savu y las aguas al sur de Sumba, del 30 de '
+                'noviembre al 3 de diciembre, con vientos del este al sureste de 7 a 30 nudos, según Antara. Ese periodo ya '
+                'terminó, pero muestra con qué rapidez cambia el mar en la estación de lluvias. Nuestra <a '
+                'href="/es/business/ventanilla-permisos-barcas-pequenas-isla-salura-ksop-waingapu-2026/">información sobre la '
+                'ventanilla de permisos de la KSOP para barcas pequeñas</a> y la noticia del <a '
+                'href="/es/travel/waikelo-sape-ferry-reopens/">ferri de Waikelo a Sape</a> dan más contexto.</p><h2>Qué '
+                'significa para viajeros y residentes</h2><p>Las informaciones describen controles y una campaña. No anuncian '
+                'salidas extra, una previsión de pasajeros para Waingapu ni cambios de horario, y nosotros no lo damos por '
+                'hecho. Para los visitantes, lo práctico es reservar con antelación, confirmar la salida con el operador el día antes y '
+                'dejar un día de margen si tienes un vuelo que coger. Lee nuestra guía para <a '
+                'href="/es/getting-here/getting-around-sumba/">moverse por Sumba</a>, la página de <a '
+                'href="/es/places/waingapu-town/">Waingapu</a> y la <a '
+                'href="/es/getting-here/es-seguro-viajar-a-sumba-salud-malaria/">guía de seguridad</a>. Los residentes que '
+                'envían mercancías deben prever más movimiento en el puerto a finales de diciembre.</p>'},
+ 'id': {'title': 'KSOP Waingapu perketat keselamatan pelayaran jelang Nataru',
+        'dek': 'KSOP, TNI AL, dan Polri menggelar kampanye keselamatan pelayaran di Pelabuhan Waingapu, dilaporkan Waingapu.Com '
+               'pada 6 Desember.',
+        'answer': 'Kantor KSOP Kelas IV Waingapu mulai menyiapkan angkutan laut Natal 2026 dan Tahun Baru 2027 dengan menggelar '
+                  'Kampanye Keselamatan Pelayaran di Pelabuhan Waingapu bersama Pangkalan KPLP Kelas II Tanjung Perak, TNI '
+                  'Angkatan Laut, dan Polri, lapor Waingapu.Com pada Minggu 6 Desember 2026. Secara nasional, Kemenhub '
+                  'merencanakan posko terpadu pada 18 Desember 2026 hingga 6 Januari 2027.',
+        'keys': ['KSOP Kelas IV Waingapu menggelar Kampanye Keselamatan Pelayaran di Pelabuhan Waingapu bersama Pangkalan KPLP '
+                 'Kelas II Tanjung Perak, TNI AL, dan Polri, menurut Waingapu.Com pada 6 Desember 2026.',
+                 'Kepala KSOP Fadly Afand Djafar menegaskan keselamatan harus menjadi prioritas: kelaiklautan kapal, kesiapan '
+                 'awak, dan kelengkapan peralatan keselamatan harus diperiksa sebelum berlayar.',
+                 'Kemenhub menyebut telah menguji kelaiklautan 2.140 kapal pada 1 hingga 30 November 2026, dan kapal yang tidak '
+                 'memenuhi syarat tidak boleh dioperasikan.',
+                 'Posko Terpadu Angkutan Nataru direncanakan pada 18 Desember 2026 hingga 6 Januari 2027, dengan pemantauan data '
+                 'hingga 8 Januari 2027.',
+                 'Laporan yang kami baca tidak memuat prakiraan jumlah penumpang atau perubahan jadwal khusus di Waingapu.'],
+        'visitors': 'Jika Anda menyeberang lewat laut saat Natal dan Tahun Baru, pesan tiket lebih awal, pastikan jam berangkat '
+                    'ke operator sehari sebelumnya, dan siap menghadapi pemeriksaan serta keramaian di pelabuhan. Kenakan jaket '
+                    'pelampung bila disediakan, dan siap menunda perjalanan jika angin dan gelombang tinggi. Untuk penerbangan, '
+                    'lihat panduan bandara kami.',
+        'faq': [['Kapan periode angkutan laut Natal dan Tahun Baru 2026/2027?',
+                 'Kemenhub merencanakan posko terpadu pada 18 Desember 2026 hingga 6 Januari 2027, dengan pemantauan data hingga '
+                 '8 Januari 2027, menurut Pasardana yang mengutip Antara pada 4 November 2026.'],
+                ['Apakah kapal dan feri Sumba tetap berlayar saat Natal?',
+                 'Laporan yang kami baca mengumumkan pemeriksaan keselamatan, bukan jadwal pelayaran. Pastikan jadwal ke '
+                 'operator atau pelabuhan sehari sebelum berangkat.']],
+        'body': '<p>Otoritas pelabuhan di Sumba Timur mulai memperkuat persiapan keselamatan menjelang Natal dan Tahun Baru. '
+                'Kantor Kesyahbandaran dan Otoritas Pelabuhan (KSOP) Kelas IV Waingapu menggelar Kampanye Keselamatan Pelayaran '
+                'di Pelabuhan Waingapu bersama Pangkalan KPLP Kelas II Tanjung Perak, TNI Angkatan Laut, dan Polri, lapor '
+                'Waingapu.Com pada Minggu 6 Desember 2026. Kegiatan ini mendahului periode angkutan laut Natal dan Tahun Baru '
+                '(Nataru). Jam ditulis dalam WITA (UTC+8).</p><h2>Pernyataan KSOP Waingapu soal keselamatan kapal</h2><p>Menurut '
+                'Waingapu.Com, meningkatnya jumlah penumpang dan aktivitas kapal menjelang libur membutuhkan pengawasan yang '
+                'lebih ketat. Kepala KSOP Kelas IV Waingapu Fadly Afand Djafar menegaskan keselamatan pelayaran harus menjadi '
+                'prioritas utama dalam setiap penyelenggaraan angkutan laut, dan persiapan tidak cukup hanya memastikan kapal '
+                'beroperasi lancar. Kelaiklautan kapal, kesiapan awak kapal, dan kelengkapan peralatan keselamatan wajib '
+                'diperiksa sebelum kapal berlayar. Ia menekankan kepatuhan butuh komitmen operator kapal, awak kapal, dan '
+                'instansi pengawas.</p><h2>Pemeriksaan kelaiklautan nasional jelang Natal 2026</h2><p>Kampanye lokal ini bagian '
+                'dari program nasional. Plt Direktur Jenderal Perhubungan Laut Samsuddin mengatakan pada Selasa 3 November 2026, '
+                'seperti dikutip Pasardana dari Antara, bahwa Ditjen Perhubungan Laut menguji kelaiklautan 2.140 kapal pada 1 '
+                'hingga 30 November 2026. Pemeriksaan mencakup alat keselamatan dan pemadam kebakaran, jalur evakuasi, mesin dan '
+                'navigasi, serta kesiapan awak menghadapi keadaan darurat. Kapal yang belum memenuhi persyaratan tidak boleh '
+                'dioperasikan, katanya. Posko Terpadu Angkutan Nataru direncanakan beroperasi pada 18 Desember 2026 hingga 6 '
+                'Januari 2027, dengan pemantauan data hingga 8 Januari 2027.</p><h2>Kondisi laut di sekitar Sumba</h2><p>Stasiun '
+                'Meteorologi Maritim Tenau Kupang BMKG pada 30 November 2026 mengingatkan potensi gelombang 1,25 hingga 2,5 '
+                'meter di sejumlah perairan NTT, termasuk Selat Sumba bagian barat, Laut Sawu, dan perairan selatan Sumba, pada '
+                '30 November hingga 3 Desember, dengan angin dari timur hingga tenggara berkecepatan 7 hingga 30 knot, lapor '
+                'Antara. Periode itu sudah lewat, tetapi menunjukkan betapa cepat kondisi laut berubah di musim hujan. <a '
+                'href="/id/business/gerai-pas-kecil-pelabuhan-salura-ksop-waingapu-2026/">Berita kami tentang gerai pas kecil '
+                'KSOP</a> dan <a href="/id/travel/waikelo-sape-ferry-reopens/">feri Waikelo-Sape</a> memberi latar lebih '
+                'lengkap.</p><h2>Apa artinya bagi wisatawan dan warga</h2><p>Laporan yang ada menjelaskan pemeriksaan dan '
+                'kampanye. Laporan itu tidak mengumumkan pelayaran tambahan, prakiraan penumpang Waingapu, atau perubahan '
+                'jadwal, dan kami tidak menyimpulkannya. Bagi pengunjung, langkah praktisnya: pesan lebih awal, pastikan '
+                'keberangkatan ke operator sehari sebelumnya, dan sisakan satu hari cadangan bila Anda mengejar penerbangan. '
+                'Baca panduan kami <a href="/id/getting-here/getting-around-sumba/">berkeliling Sumba</a>, halaman <a '
+                'href="/id/places/waingapu-town/">Waingapu</a>, dan <a '
+                'href="/id/getting-here/keamanan-dan-kesehatan-wisata-sumba/">panduan keamanan dan kesehatan</a>. Warga yang '
+                'mengirim barang sebaiknya bersiap menghadapi pelabuhan yang lebih ramai pada akhir Desember.</p>'},
+ 'sources': [['Waingapu.Com: Jelang Nataru 2026/2027, KSOP Waingapu Gandeng TNI AL dan Polri Perketat Keselamatan Pelayaran (6 '
+              'Dec 2026)',
+              'https://www.waingapu.com/jelang-nataru-2026-2027-ksop-waingapu-gandeng-tni-al-dan-polri-perketat-keselamatan-pelayaran/'],
+             ['Pasardana, citing Antara: Langkah Strategis Kemenhub Hadapi Angkutan Nataru 2026/2027 di Sektor Laut (4 Nov 2026)',
+              'https://pasardana.id/news/2026/11/5/langkah-strategis-kemenhub-hadapi-angkutan-nataru-2026-2027-di-sektor-laut'],
+             ['ANTARA Kupang: BMKG mengingatkan pelayaran waspadai gelombang 2,5 meter di NTT (30 Nov 2026)',
+              'https://kupang.antaranews.com/berita/207603/bmkg-mengingatkan-pelayaran-waspadai-gelombang-25-meter-di-ntt']]},
+{'section': 'living',
+ 'slug': 'praiwangga-river-illegal-gold-panning-raid-umalulu-east-sumba-2026',
+ 'slugs': {'es': 'redada-minas-oro-ilegales-rio-praiwangga-umalulu-sumba-oriental-2026',
+           'id': 'penggerebekan-pendulang-emas-sungai-praiwangga-umalulu-sumba-timur-2026'},
+ 'date': '2026-12-07',
+ 'time': '07:05',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'img_key': 'illegal-gold-panning-east-sumba-paberiwai',
+ 'image': {'w': 1280,
+           'h': 960,
+           'credit': 'Djakartacaver',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Puru_Kambera,_Sumba_Timur.jpg',
+           'ai': False,
+           'caption': {'en': 'File photo: savanna and coast at Puru Kambera, East Sumba. It does not show the raid or the river. '
+                             'Photo: Djakartacaver, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: sabana y costa en Puru Kambera, Sumba Oriental. No muestra la redada ni el río. '
+                             'Foto: Djakartacaver, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: sabana dan pesisir di Puru Kambera, Sumba Timur. Foto ini tidak menunjukkan '
+                             'penggerebekan maupun sungainya. Foto: Djakartacaver, CC BY-SA 4.0.'}},
+ 'keywords': {'en': ['illegal gold mining Sumba',
+                     'Praiwangga river',
+                     'Umalulu East Sumba',
+                     'protected forest Sumba',
+                     'East Sumba police gold panning'],
+              'es': ['minería ilegal de oro Sumba',
+                     'río Praiwangga',
+                     'Umalulu Sumba Oriental',
+                     'bosque protegido Sumba',
+                     'policía Sumba Oriental extracción de oro'],
+              'id': ['pendulangan emas liar Sumba Timur',
+                     'Sungai Praiwangga',
+                     'Umalulu Sumba Timur',
+                     'hutan lindung Sumba',
+                     'Polres Sumba Timur tambang emas']},
+ 'en': {'title': 'Police raid illegal gold panning on Praiwangga River in East Sumba',
+        'dek': 'More than 30 people were taken in on Friday 4 December from a protected forest area at Umalulu, in a case that '
+               'went viral online.',
+        'answer': 'East Sumba police detained more than 30 residents on Friday 4 December 2026 during a raid on suspected '
+                  'illegal gold panning on the Praiwangga River in Umalulu, an area described as protected forest, Waingapu.Com '
+                  'reported on 6 December. The people were taken to the East Sumba police station for questioning; the reports '
+                  'we have read name no charge.',
+        'keys': ['Police from the special crimes unit (Tipiter) of the East Sumba criminal investigation unit, with Umalulu '
+                 'sub-district police, went to the Praiwangga River on Friday 4 December 2026.',
+                 'More than 30 residents were taken to the East Sumba police station for questioning, according to Waingapu.Com '
+                 'on 6 December 2026.',
+                 'The area is described as protected forest (hutan lindung).',
+                 'Photos and video of the raid spread on social media, and the debate covered both the crackdown and the '
+                 'presence of residents panning there.',
+                 'No charges, names or court decisions had been reported in what we have read.'],
+        'visitors': 'Gold panning sites are not visitor attractions, and the area is described as protected forest. Stay on '
+                    'marked trails and with a local guide when hiking in East Sumba. Malaria is present in East Sumba, so use '
+                    'mosquito protection and see our travel safety guide.',
+        'faq': [['Where is the Praiwangga River?',
+                 'Waingapu.Com places it in Umalulu, East Sumba, in an area described as protected forest.'],
+                ['Were charges filed after the raid?',
+                 'The reports we have read do not name any charge. The residents were taken to the East Sumba police station for '
+                 'questioning.']],
+        'body': '<p>Police in East Sumba carried out a raid on suspected illegal gold panning on the Praiwangga River in Umalulu '
+                'on Friday 4 December 2026, detaining more than 30 residents, Waingapu.Com reported on Sunday 6 December. The '
+                'area is described as protected forest (<i>hutan lindung</i>). Photos and video of the operation circulated '
+                'widely on social media before police confirmed it. Times are WITA (UTC+8).</p><h2>What police confirmed about '
+                'the Praiwangga River raid</h2><p>The operation was carried out by the special crimes unit (Tipiter) of the East '
+                'Sumba criminal investigation unit together with officers from Umalulu sub-district police. After they were '
+                'detained, the residents were taken to the East Sumba police station to be questioned, Waingapu.Com reported. '
+                'Umalulu police chief Ipda Deverson Prayogi Tanesib, speaking for East Sumba police chief AKBP Nanang Wahyudi, '
+                'confirmed the operation. He said around 11:00 the Tipiter team came to the Umalulu police post, and that he '
+                'accompanied them after learning they were heading to the mine site. Waingapu.Com also quotes the East Sumba '
+                'head of criminal investigation, Iotu Rizaldi Haris, as confirming the raid.</p><h2>Why it matters beyond the '
+                'arrests</h2><p>Waingapu.Com says the online debate was about both the enforcement and the fact that residents '
+                'were panning for gold in the area. The reports we have read do not say what the residents will be charged with, '
+                'how long they were held or whether any have been released, and we do not guess. Until a prosecutor or a court '
+                'says otherwise, they are people who were questioned, not convicted. Gold panning has appeared in our coverage '
+                'before: on 14 November we reported that East Sumba had logged 250 malaria cases in 2026, and that health '
+                'officials suspect <a href="/en/news/east-sumba-malaria-250-cases-2026-illegal-gold-pits/">abandoned pits at '
+                'illegal gold-panning sites</a> may breed mosquitoes, a preliminary finding. Umalulu was one of the districts '
+                'with higher counts.</p><h2>What it means for travellers, residents and investors</h2><p>Visitors: this is not a '
+                'tourism story, but it concerns a protected forest in East Sumba, where we advise staying on marked trails with '
+                'a local guide. Take malaria precautions and read our <a '
+                'href="/en/getting-here/sumba-travel-safety-health/">travel safety guide</a>. See also the page on <a '
+                'href="/en/places/east-sumba-regency/">East Sumba</a> and the town of <a '
+                'href="/en/places/waingapu-town/">Waingapu</a>. Residents: the case shows how police respond when activity in a '
+                'protected forest becomes public. Investors and hosts who plan land or ecotourism projects near forest areas '
+                'should check boundaries and permits with the local authorities before signing anything.</p>'},
+ 'es': {'title': 'Redada contra la extracción ilegal de oro en el río Praiwangga',
+        'dek': 'Más de 30 personas fueron detenidas el viernes 4 de diciembre en una zona de bosque protegido de Umalulu, en un '
+               'caso viral.',
+        'answer': 'La policía de Sumba Oriental retuvo a más de 30 vecinos el viernes 4 de diciembre de 2026 en una redada '
+                  'contra la presunta extracción ilegal de oro en el río Praiwangga, en Umalulu, una zona descrita como bosque '
+                  'protegido, informó Waingapu.Com el 6 de diciembre. Los vecinos fueron llevados a la comisaría de Sumba '
+                  'Oriental para ser interrogados; las crónicas que hemos leído no citan ningún cargo.',
+        'keys': ['Agentes de la unidad de delitos especiales (Tipiter) de la brigada de investigación de Sumba Oriental, con la '
+                 'policía del subdistrito de Umalulu, acudieron al río Praiwangga el viernes 4 de diciembre de 2026.',
+                 'Más de 30 vecinos fueron llevados a la comisaría de Sumba Oriental para ser interrogados, según Waingapu.Com '
+                 'el 6 de diciembre de 2026.',
+                 'La zona se describe como bosque protegido (hutan lindung).',
+                 'Fotos y vídeos de la redada circularon en redes y el debate se centró tanto en la actuación policial como en '
+                 'la presencia de vecinos lavando oro allí.',
+                 'En lo que hemos leído no constan cargos, nombres ni decisiones judiciales.'],
+        'visitors': 'Los lugares de extracción de oro no son atractivos turísticos y la zona se describe como bosque protegido. '
+                    'Si haces senderismo en Sumba Oriental, mantente en los senderos señalizados y con un guía local. En Sumba '
+                    'Oriental hay malaria: usa protección contra mosquitos y consulta nuestra guía de seguridad.',
+        'faq': [['¿Dónde está el río Praiwangga?',
+                 'Waingapu.Com lo sitúa en Umalulu, Sumba Oriental, en una zona descrita como bosque protegido.'],
+                ['¿Hubo cargos tras la redada?',
+                 'Las informaciones que hemos leído no citan ningún cargo. Los vecinos fueron llevados a la comisaría de Sumba '
+                 'Oriental para ser interrogados.']],
+        'body': '<p>La policía de Sumba Oriental realizó el viernes 4 de diciembre de 2026 una redada contra la presunta '
+                'extracción ilegal de oro en el río Praiwangga, en Umalulu, y retuvo a más de 30 vecinos, informó Waingapu.Com '
+                'el domingo 6 de diciembre. La zona se describe como bosque protegido (<i>hutan lindung</i>). Fotos y vídeos de '
+                'la operación circularon ampliamente en redes antes de que la policía la confirmara. Las horas son WITA '
+                '(UTC+8).</p><h2>Qué confirmó la policía sobre la redada en el río Praiwangga</h2><p>La operación la llevó a '
+                'cabo la unidad de delitos especiales (Tipiter) de la brigada de investigación de Sumba Oriental junto con '
+                'agentes de la policía del subdistrito de Umalulu. Tras ser retenidos, los vecinos fueron llevados a la '
+                'comisaría de Sumba Oriental para ser interrogados, informó Waingapu.Com. El jefe de la policía de Umalulu, Ipda '
+                'Deverson Prayogi Tanesib, en nombre del jefe de la policía de Sumba Oriental, AKBP Nanang Wahyudi, confirmó la '
+                'operación. Dijo que hacia las 11:00 el equipo de Tipiter llegó al puesto policial de Umalulu y que él los '
+                'acompañó al saber que iban al lugar de la mina. Waingapu.Com también cita al jefe de investigación criminal de '
+                'Sumba Oriental, Iotu Rizaldi Haris, que confirmó la redada.</p><h2>Por qué importa más allá de las '
+                'detenciones</h2><p>Según Waingapu.Com, el debate en línea giró tanto en torno a la actuación policial como a '
+                'que hubiera vecinos lavando oro en la zona. Las informaciones que hemos leído no dicen de qué se acusará a los '
+                'vecinos, cuánto tiempo estuvieron retenidos ni si alguno ha sido liberado, y no lo suponemos. Mientras un '
+                'fiscal o un tribunal no digan otra cosa, son personas interrogadas, no condenadas. El oro ya apareció en '
+                'nuestra cobertura: el 14 de noviembre informamos de que Sumba Oriental registró 250 casos de malaria en 2026 y '
+                'de que las autoridades sanitarias sospechan que los <a '
+                'href="/es/news/sumba-oriental-250-casos-malaria-2026-minas-oro-ilegales/">pozos abandonados en zonas de '
+                'extracción ilegal de oro</a> pueden criar mosquitos, un hallazgo preliminar. Umalulu fue uno de los distritos '
+                'con más casos.</p><h2>Qué significa para viajeros, residentes e inversores</h2><p>Visitantes: no es una noticia '
+                'turística, pero afecta a un bosque protegido de Sumba Oriental, donde aconsejamos ir por senderos señalizados y '
+                'con un guía local. Toma precauciones contra la malaria y lee nuestra <a '
+                'href="/es/getting-here/es-seguro-viajar-a-sumba-salud-malaria/">guía de seguridad</a>. Consulta también la '
+                'página de <a href="/es/places/east-sumba-regency/">Sumba Oriental</a> y la de <a '
+                'href="/es/places/waingapu-town/">Waingapu</a>. Residentes: el caso muestra cómo reacciona la policía cuando una '
+                'actividad en un bosque protegido se hace pública. Los inversores y anfitriones que planeen proyectos de terreno '
+                'o ecoturismo cerca de zonas forestales deben comprobar límites y permisos con las autoridades locales antes de '
+                'firmar nada.</p>'},
+ 'id': {'title': 'Puluhan pendulang emas ilegal Sungai Praiwangga digerebek polisi',
+        'dek': 'Lebih dari 30 warga diamankan pada Jumat 4 Desember di kawasan hutan lindung Umalulu, kasus yang viral di media '
+               'sosial.',
+        'answer': 'Polisi Sumba Timur mengamankan lebih dari 30 warga pada Jumat 4 Desember 2026 dalam penggerebekan dugaan '
+                  'pendulangan emas liar di Sungai Praiwangga, Umalulu, kawasan yang disebut hutan lindung, lapor Waingapu.Com '
+                  'pada 6 Desember. Mereka dibawa ke Mapolres Sumba Timur untuk diperiksa; laporan yang kami baca tidak menyebut '
+                  'pasal yang dikenakan.',
+        'keys': ['Unit Tindak Pidana Tertentu (Tipiter) Satreskrim Polres Sumba Timur bersama personel Polsek Umalulu mendatangi '
+                 'Sungai Praiwangga pada Jumat 4 Desember 2026.',
+                 'Lebih dari 30 warga dibawa ke Mapolres Sumba Timur untuk menjalani pemeriksaan, menurut Waingapu.Com pada 6 '
+                 'Desember 2026.',
+                 'Lokasi disebut masuk kategori hutan lindung.',
+                 'Foto dan video penggerebekan beredar luas di media sosial, dan perdebatan menyangkut penindakan serta '
+                 'keberadaan warga yang mendulang di sana.',
+                 'Belum ada pasal, nama tersangka, atau putusan pengadilan yang dilaporkan dalam laporan yang kami baca.'],
+        'visitors': 'Lokasi pendulangan emas bukan atraksi wisata dan kawasannya disebut hutan lindung. Saat mendaki di Sumba '
+                    'Timur, tetaplah di jalur yang ditandai dan bersama pemandu lokal. Malaria ada di Sumba Timur, jadi gunakan '
+                    'perlindungan dari nyamuk dan baca panduan keamanan kami.',
+        'faq': [['Di mana Sungai Praiwangga?',
+                 'Waingapu.Com menyebutnya berada di Umalulu, Sumba Timur, di kawasan yang disebut hutan lindung.'],
+                ['Apakah ada pasal yang dikenakan setelah penggerebekan?',
+                 'Laporan yang kami baca tidak menyebut pasal apa pun. Warga dibawa ke Mapolres Sumba Timur untuk diperiksa.']],
+        'body': '<p>Polisi di Sumba Timur menggerebek dugaan pendulangan emas liar di Sungai Praiwangga, Umalulu, pada Jumat 4 '
+                'Desember 2026 dan mengamankan lebih dari 30 warga, lapor Waingapu.Com pada Minggu 6 Desember. Lokasi itu '
+                'disebut masuk kategori hutan lindung. Foto dan video penindakan beredar luas di media sosial sebelum polisi '
+                'membenarkannya. Jam ditulis dalam WITA (UTC+8).</p><h2>Yang dibenarkan polisi soal penggerebekan di Sungai '
+                'Praiwangga</h2><p>Penindakan dilakukan Unit Tindak Pidana Tertentu (Tipiter) Satreskrim Polres Sumba Timur '
+                'bersama personel Polsek Umalulu. Setelah diamankan, warga dibawa ke Mapolres Sumba Timur untuk diperiksa, lapor '
+                'Waingapu.Com. Kapolsek Umalulu Ipda Deverson Prayogi Tanesib, atas nama Kapolres Sumba Timur AKBP Nanang '
+                'Wahyudi, membenarkan kegiatan itu. Ia mengatakan sekitar pukul 11.00 siang Unit Tipiter tiba di Polsek Umalulu '
+                'dan ia ikut mendampingi setelah mengetahui mereka hendak menuju lokasi tambang. Waingapu.Com juga mengutip '
+                'Kasatreskrim Polres Sumba Timur Iotu Rizaldi Haris yang membenarkan penggerebekan tersebut.</p><h2>Mengapa ini '
+                'penting selain soal penangkapan</h2><p>Menurut Waingapu.Com, perdebatan warganet menyangkut penindakan terhadap '
+                'tambang liar sekaligus keberadaan warga yang mendulang emas di kawasan itu. Laporan yang kami baca tidak '
+                'menyebut pasal yang akan dikenakan, berapa lama warga ditahan, atau apakah ada yang sudah dilepas, dan kami '
+                'tidak menebak. Sebelum jaksa atau pengadilan menyatakan lain, mereka adalah orang yang diperiksa, bukan '
+                'terpidana. Isu pendulangan emas pernah kami muat: pada 14 November kami melaporkan Sumba Timur mencatat 250 '
+                'kasus malaria pada 2026, dan petugas kesehatan menduga <a '
+                'href="/id/news/malaria-sumba-timur-250-kasus-2026-lubang-tambang-emas-ilegal/">lubang bekas pendulangan emas '
+                'ilegal</a> dapat menjadi tempat nyamuk berkembang biak, temuan yang masih awal. Umalulu termasuk kecamatan '
+                'dengan kasus lebih banyak.</p><h2>Apa artinya bagi wisatawan, warga, dan investor</h2><p>Pengunjung: ini bukan '
+                'berita wisata, tetapi menyangkut hutan lindung di Sumba Timur, tempat kami menyarankan tetap di jalur yang '
+                'ditandai bersama pemandu lokal. Lakukan pencegahan malaria dan baca <a '
+                'href="/id/getting-here/keamanan-dan-kesehatan-wisata-sumba/">panduan keamanan dan kesehatan</a> kami. Lihat '
+                'juga halaman <a href="/id/places/east-sumba-regency/">Sumba Timur</a> dan <a '
+                'href="/id/places/waingapu-town/">Waingapu</a>. Warga: kasus ini memperlihatkan bagaimana polisi bertindak '
+                'ketika aktivitas di hutan lindung menjadi perhatian publik. Investor dan pelaku usaha yang merencanakan proyek '
+                'lahan atau ekowisata dekat kawasan hutan sebaiknya memeriksa batas dan izin ke pemerintah daerah sebelum '
+                'menandatangani apa pun.</p>'},
+ 'sources': [['Waingapu.Com: Berawal Viral di Media Sosial, Berujung Puluhan Pendulang Emas Sungai Praiwangga Digerebek Tipiter '
+              'Polres Sumba Timur (6 Dec 2026)',
+              'https://www.waingapu.com/diawali-viral-di-media-sosial-berujung-puluhan-pendulang-emas-sungai-praiwangga-digerebek-tipiter-polres-sumba-timur/'],
+             ['Pos-Kupang.com: Lubang Tambang Emas Ilegal di Sumba Timur Diduga Picu Lonjakan Kasus Malaria (13 Nov 2026)',
+              'https://kupang.tribunnews.com/regional-ntt/986949/lubang-tambang-emas-ilegal-di-sumba-timur-diduga-picu-lonjakan-kasus-malaria']]},
 {'section': 'living',
  'slug': 'kpai-bride-capture-violence-not-tradition-child-protection-law-kodi-utara-2026',
  'slugs': {'es': 'kpai-rapto-matrimonial-sumba-violencia-no-tradicion-ley-proteccion-infancia-2026',
@@ -11,7 +424,6 @@ BRIEFS = [
  'time': '07:30',
  'dateline': 'JAKARTA',
  'kind': 'brief',
- 'top': True,
  'img_key': 'southwest-sumba-regency',
  'keywords': {'en': ['Sumba bride capture law',
                      'kawin tangkap Sumba',
