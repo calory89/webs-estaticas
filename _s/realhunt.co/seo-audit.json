@@ -1243,14 +1243,13 @@
    "checked": 7260,
    "indexable": 6393,
    "max_depth": 3,
-   "titles_changed_since_last_build": 5,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2044,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 18,
    "year_in_title": 2,
    "near_identical_pages": 554,
-   "title_changed_twice_in_28_days": 2,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1368,10 +1367,6 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
     "... 514 more"
-   ],
-   "title_changed_twice_in_28_days": [
-    "/cheap-houses/over-120-sqm-in-uruguay: Cheap houses over 120 m² in Uruguay (6, from €23,489)",
-    "/es/cheap-houses/over-120-sqm-in-uruguay: Casas baratas de más de 120 m² en venta en Uruguay (6)"
    ]
   },
   "depth": {
