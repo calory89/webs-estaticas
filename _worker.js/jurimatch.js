@@ -514,7 +514,7 @@ async function dynamicPage(path, m, ctx) {
         links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...twins, ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
         crumbs: [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], [name, path]],
         boot: { slug, firm: f },
-        extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
+        extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', '@id': ORIGIN + enPath + '#firm', mainEntityOfPage: ORIGIN + path, ...(f.logo_url ? { logo: f.logo_url, image: f.logo_url } : {}), ...(hand && f.fee_model_verified ? { priceRange: 'Sin éxito no se cobra' } : {}), name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
       };
     }
     return {
@@ -546,7 +546,9 @@ async function dynamicPage(path, m, ctx) {
       links: [...firmLinks(f, m), ...twins, ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter(Boolean))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
-      extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), ...((f.case_types || []).length ? { knowsAbout: (f.case_types || []).slice(0, 8).map((x) => titleCaseLabel(x).toLowerCase()) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
+      // Mejoras 064-066: same @id and page link as the app, the logo when there is one, and "No win, no fee" only
+      // where our team checked the fee terms.
+      extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', '@id': ORIGIN + enPath + '#firm', mainEntityOfPage: ORIGIN + path, ...(f.logo_url ? { logo: f.logo_url, image: f.logo_url } : {}), ...(hand && f.fee_model_verified ? { priceRange: 'No win, no fee' } : {}), name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), ...((f.case_types || []).length ? { knowsAbout: (f.case_types || []).slice(0, 8).map((x) => titleCaseLabel(x).toLowerCase()) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
     };
   }
   if ((mm = path.match(/^\/blog\/([a-z0-9-]+)$/))) {
