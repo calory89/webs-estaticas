@@ -67,7 +67,7 @@ async function sb(path, ctx) {
   const url = SB + path;
   const cache = caches.default;
   const key = new Request('https://jurimatch-edge-cache.internal/' + encodeURIComponent(url));
-  const hit = await cache.match(key);
+  const hit = await cache.match(key).catch(() => null); // Mejora 002: a cache error falls back to the database
   if (hit) return hit.json();
   const r = await fetch(url, { headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch' } });
   if (!r.ok) return null;
@@ -89,7 +89,7 @@ async function sbCount(path, ctx) {
   const url = SB + path;
   const cache = caches.default;
   const key = new Request('https://jurimatch-edge-cache.internal/count/' + encodeURIComponent(url));
-  const hit = await cache.match(key);
+  const hit = await cache.match(key).catch(() => null); // Mejora 002: a cache error falls back to the database
   if (hit) return Number(await hit.text());
   const r = await fetch(url, { method: 'HEAD', headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch', prefer: 'count=exact' } });
   const m = (r.headers.get('content-range') || '').match(/\/(\d+)$/);
@@ -192,6 +192,19 @@ function firmBio(f, researched, feesChecked) {
   const site = hostOf(f.website);
   if (site) p.push('Its website is ' + site + '.');
   return p;
+}
+
+// Mejora 001 (7-dic): the finished firm or blog page is kept at the edge for an hour, so a crawler or a
+// visitor does not wait for the name lookup again (it read up to ten database pages; 2.3 s on 6-dic).
+// "Database unreachable" (null) is never kept.
+export async function cachedDynamicPage(path, m, ctx) {
+  const key = new Request('https://jurimatch-edge-cache.internal/page/v1' + path);
+  const cache = caches.default;
+  const hit = await cache.match(key).catch(() => null);
+  if (hit) return hit.json();
+  const page = await dynamicPage(path, m, ctx);
+  if (page) ctx.waitUntil(cache.put(key, new Response(JSON.stringify(page), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=3600' } })).catch(() => {}));
+  return page;
 }
 
 async function dynamicPage(path, m, ctx) {
@@ -302,29 +315,48 @@ const REDIRECTS = { '/login': '/auth', '/signin': '/auth', '/sign-in': '/auth', 
 export async function route(req, u, env, ctx) {
   const to = REDIRECTS[normPath(u.pathname)];
   if (to) return Response.redirect(ORIGIN + to + u.search, 301);
-  if (u.pathname !== '/sitemap.xml') return null;
+  // Mejora 003 (7-dic): /sitemap.xml is an index of smaller files (pages, blog, firms in files of 10,000),
+  // so Search Console reports each part on its own and the firm list can keep growing past 50,000.
+  const sm = u.pathname.match(/^\/sitemap(?:-(pages|blog|firms-(\d+)))?\.xml$/);
+  if (!sm) return null;
   const m = await loadManifest(env, u);
   if (!m) return null;
   const day = (m.generatedAt || new Date().toISOString()).slice(0, 10);
-  const urls = Object.entries(m.pages).filter(([, p]) => !p.noindex).map(([path, p]) => [ORIGIN + path, String(p.modified || day).slice(0, 10)]);
+  const pages = Object.entries(m.pages).filter(([, p]) => !p.noindex).map(([path, p]) => [ORIGIN + path, String(p.modified || day).slice(0, 10)]);
   const [firms, posts] = await Promise.all([
     // F3 (2-dic): every public firm with a working website, each under its own slug (see firmSlugs).
-    // Up to 45,000 firms (one sitemap file holds 50,000 URLs); was capped at 12,000 until 3-dic.
+    // Up to 45,000 firms; was capped at 12,000 until 3-dic.
     Promise.all(Array.from({ length: 45 }, (_, i) => i * 1000).map((o) => sb('lawyers?select=id,firm_name,website,source,verified,last_verified_at,domain_checked_at&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx))).then((pages) => pages.flatMap((x) => x || [])),
     sb('blog_posts?select=slug,published_at,created_at&order=published_at.desc&limit=2000', ctx),
   ]);
+  const firmUrls = [];
   const seenFirm = new Set();
   for (const [f, s] of firmSlugs(firms || [])) {
     const checked = isHand(f) || f.source === RESEARCH;
     if (seenFirm.has(s) || badName(f.firm_name) || (!checked && isNonFirm(f.firm_name))) continue;
     seenFirm.add(s);
-    urls.push([ORIGIN + '/firms/' + s, String(f.last_verified_at || f.domain_checked_at || day).slice(0, 10)]);
+    firmUrls.push([ORIGIN + '/firms/' + s, String(f.last_verified_at || f.domain_checked_at || day).slice(0, 10)]);
   }
+  const blogUrls = [];
   const dupes = m.blogRedirects || {}; const offTopic = new Set(m.blogNoindex || []);
-  for (const p of posts || []) if (p.slug && !dupes[p.slug] && !offTopic.has(p.slug)) urls.push([ORIGIN + '/blog/' + p.slug, String(p.published_at || p.created_at || day).slice(0, 10)]);
-  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + urls.map(([loc, mod]) => '  <url><loc>' + esc(loc) + '</loc><lastmod>' + mod + '</lastmod></url>').join('\n') + '\n</urlset>\n';
-  return new Response(xml, { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+  for (const p of posts || []) if (p.slug && !dupes[p.slug] && !offTopic.has(p.slug)) blogUrls.push([ORIGIN + '/blog/' + p.slug, String(p.published_at || p.created_at || day).slice(0, 10)]);
+  const PER = 10000;
+  const nFirm = Math.max(1, Math.ceil(firmUrls.length / PER));
+  const xmlHead = { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } };
+  const urlset = (list) => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + list.map(([loc, mod]) => '  <url><loc>' + esc(loc) + '</loc><lastmod>' + mod + '</lastmod></url>').join('\n') + '\n</urlset>\n';
+  const newest = (list) => list.reduce((a, [, d]) => (d > a ? d : a), day);
+  if (!sm[1]) {
+    const parts = [['pages', pages], ['blog', blogUrls], ...Array.from({ length: nFirm }, (_, i) => ['firms-' + (i + 1), firmUrls.slice(i * PER, (i + 1) * PER)])];
+    const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+      + parts.map(([name, list]) => '  <sitemap><loc>' + ORIGIN + '/sitemap-' + name + '.xml</loc><lastmod>' + newest(list) + '</lastmod></sitemap>').join('\n') + '\n</sitemapindex>\n';
+    return new Response(xml, xmlHead);
+  }
+  if (sm[1] === 'pages') return new Response(urlset(pages), xmlHead);
+  if (sm[1] === 'blog') return new Response(urlset(blogUrls), xmlHead);
+  const i = Number(sm[2]);
+  if (!(i >= 1 && i <= nFirm)) return new Response('Not found', { status: 404 });
+  return new Response(urlset(firmUrls.slice((i - 1) * PER, i * PER)), xmlHead);
 }
 
 // /lawyers/<alias>[/<alias>] and /claims/<alias> -> canonical URL (same alias tables as the app).
@@ -406,7 +438,7 @@ export async function render(req, res, u, env, ctx) {
     if (keep) return Response.redirect(ORIGIN + '/blog/' + keep, 301);
   }
   if (!page) {
-    try { page = await dynamicPage(path, m, ctx); } catch (e) { page = null; }
+    try { page = await cachedDynamicPage(path, m, ctx); } catch (e) { page = null; }
     if (page && page.status) status = page.status;
   }
   if (!page && (m.appPatterns || []).some((p) => new RegExp(p).test(path))) {
