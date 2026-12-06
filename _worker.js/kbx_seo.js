@@ -563,6 +563,9 @@ async function sitemaps(env, B, name) {
   if (AR && AR.d) for (const k of Object.keys(AR.d)) L.push({ loc: SITE + '/projects/registry-area-' + k + '/', lastmod: lm });
   if (DV && DV.d) for (const k of Object.keys(DV.d)) L.push({ loc: SITE + '/projects/registry-dev-' + k + '/', lastmod: lm });
   S['registry-records'] = L.slice(0, 49000); } catch (e) {}
+try { const FI = (await jget(env, 'fl/index.json', SITE + '/_s/kolaboro.com/data/fl/index.json', SITE + '/data/fl/index.json', 600)).v;   // p55: Florida condos
+  if (FI && FI.v === 1) { const F = [{ loc: SITE + '/projects/florida-condos/', lastmod: FI.updated }]; for (const c of FI.counties) for (let i = 1; i <= Math.ceil(c.n / 200); i++) F.push({ loc: SITE + '/projects/florida-condos-' + c.slug + (i > 1 ? '-' + i : '') + '/', lastmod: FI.updated });
+    S['florida-condos'] = F.concat(FI.s.slice(0, 49000 - F.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: FI.updated }))); } } catch (e) {}
 S['projects-registry'] = ix.concat(RI.s.slice(0, 49000 - ix.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: r[1] }))); } } catch (e) {}   // p50: registry project pages (kbx_rg.js)
   S.images = (await imageUrls(env, B, NP, ND, pages)).concat(mk.map(i => ({ loc: i.loc, lastmod: i.lastmod, img: [SITE + $q.mp] })));   // n40 R03-05: market pages with the share card they carry
   try { const MP = ((await file(env, $q.mq)) || {}).pages || {}, GL = MP.guides || [], LL = MP.law || [];   // n40 L1: the guides and delay rankings in 7 more languages (kbx_n32t.js), with hreflang
