@@ -300,7 +300,9 @@ async function firmIndex(ctx) {
   }
   const byId = new Map();
   for (const [sl, f] of bySlug) if (!byId.has(f.id)) byId.set(f.id, sl);
-  firmIx = { bySlug, byBase, byId };
+  // Mejora 084: firms with a public page per country, in name order (the same lists as the directory).
+  const byCountry = countryGroups(listedFirms(rows));
+  firmIx = { bySlug, byBase, byId, byCountry };
   firmIxAt = Date.now();
   return firmIx;
 }
@@ -459,6 +461,23 @@ async function dynamicPage(path, m, ctx) {
     // Other firms with the same name, linked from each other's page.
     const twins = [...hit.map].filter(([r, s]) => r !== f && r.id !== f.id && slugify(r.firm_name) === slugify(f.firm_name)).map(([r, s]) => ({ href: (isEs ? '/es/despachos/' : '/firms/') + s, text: r.firm_name + ' (' + domSlug(r.website).replace(/-/g, '.') + ')' }));
     const hand = isHand(f);
+    // Mejora 084 (7-dic): six other firms of the same country, the neighbours of this one in the directory's
+    // name order, so each profile links to others (and is linked from them) beyond the sitemap.
+    const siblings = (() => {
+      const c = (f.countries_norm || [])[0];
+      const g = c && ix && ix.byCountry ? ix.byCountry.get(slugify(String(c).trim().toLowerCase())) : null;
+      if (!g || g.firms.length < 2) return { name: '', list: [] };
+      const at = g.firms.findIndex(([, sl]) => sl === slug);
+      const out = [];
+      for (let d = 1; out.length < 6 && d < g.firms.length; d++) {
+        for (const i of [at - d, at + d]) {
+          if (out.length < 6 && at >= 0 && i >= 0 && i < g.firms.length) out.push(g.firms[i]);
+        }
+        if (at < 0 && out.length < 6) out.push(g.firms[d - 1]);
+      }
+      return { name: g.name, list: out };
+    })();
+    const sibLinks = (es) => siblings.list.filter(([r]) => slugify(r.firm_name) !== slugify(f.firm_name)).map(([r, sl]) => ({ href: (es ? '/es/despachos/' : '/firms/') + sl, text: String(r.firm_name).trim() }));
     // Firms researched in Nov 2026: their own site says they charge only on a win (quote and page kept).
     const researched = !hand && f.source === RESEARCH;
     const wiki = !hand && f.source === WIKIDATA;
@@ -519,7 +538,7 @@ async function dynamicPage(path, m, ctx) {
           { q: '¿' + name + ' trabaja a éxito (sin cobrar si no gana)?', a: quote ? 'En su propia web ' + name + ' dice: «' + quote + '» Pida las condiciones por escrito antes de firmar.' : 'JuriMatch no ha confirmado las condiciones de honorarios de ' + name + '. Pregunte al despacho por escrito si acepta su caso a éxito.' },
           ...(hostOf(f.website) ? [{ q: '¿Cómo contacto con ' + name + '?', a: 'A través de su web, ' + hostOf(f.website) + ', o describa su caso en JuriMatch y lo enviamos a despachos que llevan ese tipo de caso.' }] : []),
         ],
-        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...twins, ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
+        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...twins, ...sibLinks(true), ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
         crumbs: [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], [name, path]],
         boot: { slug, firm: f },
         extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', '@id': ORIGIN + enPath + '#firm', mainEntityOfPage: ORIGIN + path, ...(f.logo_url ? { logo: f.logo_url, image: f.logo_url } : {}), ...(hand && f.fee_model_verified ? { priceRange: 'Sin éxito no se cobra' } : {}), name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
@@ -551,7 +570,7 @@ async function dynamicPage(path, m, ctx) {
         ...(hostOf(f.website) ? [{ q: 'How do I contact ' + f.firm_name + '?', a: 'Through its website, ' + hostOf(f.website) + ', or describe your case on JuriMatch and we send it to firms that take that kind of case.' }] : []),
       ],
       // Mejora 018: up to two links to the country directory, where this firm is listed.
-      links: [...firmLinks(f, m), ...twins, ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter(Boolean))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
+      links: [...firmLinks(f, m), ...twins, ...sibLinks(false), ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter(Boolean))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
       // Mejoras 064-066: same @id and page link as the app, the logo when there is one, and "No win, no fee" only
