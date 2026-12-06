@@ -91,7 +91,7 @@ export function rgPage(x, slug, rel) {
   const title = nm + (x.st === 'abandoned' ? ' review: abandoned project' : gm == null ? ' review: delivery record' : ' review: delivered on time?') + ' | Kolaboro';
   const desc = (esc(x.n) + ' review from the official register, by ' + (x.dv || 'unknown developer') + ', ' + x.ar + ': ' + (x.st === 'completed' ? 'completed' + (x.done ? ' ' + fd(x.done) : '') : x.st) + (x.vp ? '; SPA possession date ' + fd(x.vp) : '') + '. Facts from KPKT TEDUH.').replace(/&amp;/g, '&').slice(0, 158);
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Residence', '@id': url + '#place', name: x.n, url, address: { '@type': 'PostalAddress', addressLocality: x.ar, addressCountry: x.cc || 'MY' }, ...(x.dv ? { provider: { '@type': 'Organization', name: x.dv } } : {}), isBasedOn: (x.src || []).map(s => s[1]) },
+    { '@type': 'Residence', '@id': url + '#place', name: x.n, url, address: { '@type': 'PostalAddress', addressLocality: x.ar, addressCountry: x.cc || 'MY' }, ...(x.ge ? { geo: { '@type': 'GeoCoordinates', latitude: x.ge[0], longitude: x.ge[1] } } : {}), ...(x.u ? { numberOfAccommodationUnits: x.u } : {}), ...(x.dv ? { provider: { '@type': 'Organization', name: x.dv } } : {}), isBasedOn: (x.src || []).map(s => s[1]) },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kolaboro', item: ORIGIN + '/' }, { '@type': 'ListItem', position: 2, name: x.mk, item: ORIGIN + '/m/' + slugM(x.mk) + '/' }, { '@type': 'ListItem', position: 3, name: x.n, item: url }] }, faqLd] };
   return { title, desc, canon: url, body, ld, lastmod: x.lm || x.rd || '2026-12-03', alt: () => url, enOnly: true };
 }
@@ -108,7 +108,7 @@ async function aj(env, path) {
 const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: it[1] })) });
 export async function rgIndex(env, key) {
   if (!env || !env.ASSETS) return null;
-  if (/^registry-(developers|areas|abandoned|risk|search|dev-[a-z0-9-]+|area-[a-z0-9-]+)$/.test(key)) return (await import('./kbx_rg2.js')).rgPage2(env, key);
+  if (/^registry-(developers|areas|abandoned|risk|search|flags|compare|dev-[a-z0-9-]+|area-[a-z0-9-]+)$/.test(key)) return (await import('./kbx_rg2.js')).rgPage2(env, key);
   const I = await aj(env, 'index.json'); if (!I || I.v !== 1) return null;
   const mkSlug = m => String(m).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const mks = Object.entries(I.by_market || {}).sort((a, b) => b[1] - a[1]);

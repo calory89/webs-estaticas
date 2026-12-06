@@ -111,12 +111,13 @@ def km(a, b, c, d):
     p = math.pi / 180; x = math.sin((c - a) * p / 2) ** 2 + math.cos(a * p) * math.cos(c * p) * math.sin((d - b) * p / 2) ** 2
     return 12742 * math.asin(math.sqrt(x))
 NB = {}
+stt = lambda r: str(r.get('ar') or '').split(',')[-1].strip().lower()
 for s, la, ln in GEO:
     gi, gj = int(la * 20), int(ln * 20); cand = []
     for di in (-1, 0, 1):
         for dj in (-1, 0, 1):
             for t, la2, ln2 in GRID.get((gi + di, gj + dj), []):
-                if t != s:
+                if t != s and stt(recs[t]) == stt(recs[s]):   # same state: a few register coordinates are wrong
                     dd = km(la, ln, la2, ln2)
                     if dd <= 3: cand.append((dd, t))
     cand.sort()
@@ -158,10 +159,47 @@ I['national'] = {k: nat[k] for k in ('n', 'completed', 'abandoned', 'both', 'lat
 I['derived'] = {'developers': ORIGIN + '/data/rg/devs.json', 'areas': ORIGIN + '/data/rg/areas.json', 'search': ORIGIN + '/data/rg/search.json', 'feed': ORIGIN + '/data/rg/feed.json'}
 json.dump(I, open(os.path.join(RG, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 
+# p54: GeoJSON of every project with register coordinates; price per m2 by district and by year; agreement and extension stats
+def ppm(r):
+    v = [x[6] / x[4] for x in (r.get('rw') or []) if x[4] and x[6] and x[4] > 15]
+    return round(min(v)) if v else None
+feats = [{'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': [r['ge'][1], r['ge'][0]]},
+          'properties': {'slug': s, 'name': r['n'], 'status': r['st'], 'year': (r.get('done') or '')[:4] or None, 'gap_months': gap(r), 'developer': r.get('dv'),
+                         'url': ORIGIN + '/projects/' + s + '/'}} for s, r in recs.items() if r.get('ge')]
+json.dump({'type': 'FeatureCollection', 'name': 'kolaboro-registry', 'license': 'CC BY 4.0', 'source': I['source'], 'features': feats},
+          open(os.path.join(RG, 'geo.geojson'), 'w'), ensure_ascii=False, separators=(',', ':'))
+for a in areas.values():
+    v = [ppm(r) for r in BYA[a['name']] if ppm(r)]
+    a['median_price_m2_myr'] = round(med(v)) if v else None
+json.dump({'v': 1, 'updated': I['updated'], 'count': len(areas), 'd': areas}, open(os.path.join(RG, 'areas.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+for y, v in by_year.items():
+    pv = [ppm(r) for r in BYY[y] if ppm(r)]
+    v['median_price_m2_myr'] = round(med(pv)) if pv else None
+spo = collections.Counter(r.get('spo') for r in recs.values() if r.get('spo'))
+I['agreements'] = {'construction_period_months': dict(spo.most_common(6)), 'extension_approved': sum(1 for r in recs.values() if r.get('spx')),
+                   'possession_date_amended': sum(1 for r in recs.values() if r.get('vpx')), 'with_coordinates': len(feats),
+                   'developers_wound_up': len({r['dv'] for r in recs.values() if r.get('dps')}), 'developers_with_offence_flag': len({r['dv'] for r in recs.values() if r.get('dof')})}
+I['derived']['geojson'] = ORIGIN + '/data/rg/geo.geojson'
+json.dump(I, open(os.path.join(RG, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+FLAGGED = sorted({(r['dv'], bool(r.get('dps')), bool(r.get('dof'))) for r in recs.values() if r.get('dv') and (r.get('dps') or r.get('dof'))})
+json.dump({'v': 1, 'updated': I['updated'], 'note': 'Flags exactly as the KPKT register shows them: Digulung (wound up) and Ada Kesalahan (has a recorded offence). The register does not say which project or when.',
+           'rows': [[n, dslug0.get(n), w, o, len(BYD.get(n, []))] for n, w, o in FLAGGED]} if (dslug0 := {v['name']: k for k, v in devs.items()}) else {},
+          open(os.path.join(RG, 'flags.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+
 # 4 search index: [slug, name, developer slug, area, status, year]
 dslug = {v['name']: k for k, v in devs.items()}
 S = [[s, r['n'], dslug.get(r.get('dv'), ''), r.get('ar') or '', r['st'], (r.get('done') or '')[:4]] for s, r in recs.items()]
 json.dump({'v': 1, 'cols': ['slug', 'name', 'developer_slug', 'area', 'status', 'year'], 'rows': S}, open(os.path.join(RG, 'search.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+
+# p54: richer CSV per market (coordinates, units, price per m2, gap)
+import csv
+for mk in I['by_market']:
+    with open(os.path.join(RG, 'm', slugify(mk) + '-full.csv'), 'w', newline='', encoding='utf-8') as fh:
+        w = csv.writer(fh); w.writerow(['slug', 'name', 'developer', 'area', 'status', 'certificate', 'possession_date_agreed', 'gap_months', 'units', 'price_min_myr', 'price_max_myr', 'price_m2_myr', 'lat', 'lng', 'permit', 'url'])
+        for s2, r in sorted(recs.items()):
+            if r['mk'] != mk: continue
+            w.writerow([s2, r['n'], r.get('dv', ''), r.get('ar', ''), r['st'], r.get('done', ''), r.get('vp', ''), gap(r) if gap(r) is not None else '', r.get('u', ''), r.get('pmin', ''), r.get('pmax', ''), ppm(r) or '',
+                        (r.get('ge') or ['', ''])[0], (r.get('ge') or ['', ''])[1], r.get('pm', ''), ORIGIN + '/projects/' + s2 + '/'])
 
 # 5 feed: newest certificates and every abandoned project
 new = sorted((x for x in recs.items() if x[1].get('done')), key=lambda x: x[1]['done'], reverse=True)[:60]
@@ -172,7 +210,7 @@ json.dump({'v': 1, 'updated': I['updated'], 'latest_certificates': [[s, r['n'], 
 
 # 6 open data descriptors
 OP = os.path.join(SITE, 'open')
-res = [{'name': 'index', 'path': ORIGIN + '/data/rg/index.json', 'format': 'json'}, {'name': 'developers', 'path': ORIGIN + '/data/rg/devs.json', 'format': 'json'},
+res = [{'name': 'geojson', 'path': ORIGIN + '/data/rg/geo.geojson', 'format': 'geojson'}, {'name': 'flags', 'path': ORIGIN + '/data/rg/flags.json', 'format': 'json'}, {'name': 'index', 'path': ORIGIN + '/data/rg/index.json', 'format': 'json'}, {'name': 'developers', 'path': ORIGIN + '/data/rg/devs.json', 'format': 'json'},
        {'name': 'areas', 'path': ORIGIN + '/data/rg/areas.json', 'format': 'json'}, {'name': 'search', 'path': ORIGIN + '/data/rg/search.json', 'format': 'json'}]
 for mk in I['by_market']:
     res.append({'name': 'projects-' + slugify(mk), 'path': ORIGIN + '/data/rg/m/%s.csv' % slugify(mk), 'format': 'csv', 'mediatype': 'text/csv',
@@ -198,6 +236,9 @@ json.dump({'openapi': '3.1.0', 'info': {'title': 'Kolaboro registry API', 'versi
                '/api/v1/registry/risk': {'get': {'summary': 'Delivery-delay risk estimate from the register (developer and district shrunk toward the national rate)', 'parameters': [
                    {'name': 'developer', 'in': 'query', 'schema': {'type': 'string'}}, {'name': 'area', 'in': 'query', 'schema': {'type': 'string'}}], 'responses': ok('Estimate with the counts behind it')}},
                '/api/v1/registry/badge/{slug}.svg': {'get': {'summary': 'Embeddable SVG badge for a project or developer (dev-<slug>)', 'parameters': [slugp], 'responses': {'200': {'description': 'SVG', 'content': {'image/svg+xml': {}}}}}},
+               '/api/v1/registry/near': {'get': {'summary': 'Registry projects near a point, with the share delivered late', 'parameters': [
+                   {'name': 'lat', 'in': 'query', 'required': True, 'schema': {'type': 'number'}}, {'name': 'lng', 'in': 'query', 'required': True, 'schema': {'type': 'number'}},
+                   {'name': 'km', 'in': 'query', 'schema': {'type': 'number', 'minimum': 0.2, 'maximum': 10}}, {'name': 'limit', 'in': 'query', 'schema': {'type': 'integer', 'minimum': 1, 'maximum': 50}}], 'responses': ok('Projects within the radius')}},
                '/api/v1/registry/feed.xml': {'get': {'summary': 'Atom feed: newest completion certificates and abandoned projects', 'responses': {'200': {'description': 'Atom', 'content': {'application/atom+xml': {}}}}}}}},
           open(os.path.join(OP, 'rg-openapi.json'), 'w'), indent=1)
 print('devs', len(devs), 'linked', sum('kolaboro' in v for v in devs.values()), 'areas', len(areas), 'years', len(by_year), 'search', len(S), 'abandoned', len(ab))

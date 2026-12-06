@@ -17,6 +17,16 @@
  ],
  "resources": [
   {
+   "name": "geojson",
+   "path": "https://kolaboro.com/data/rg/geo.geojson",
+   "format": "geojson"
+  },
+  {
+   "name": "flags",
+   "path": "https://kolaboro.com/data/rg/flags.json",
+   "format": "json"
+  },
+  {
    "name": "index",
    "path": "https://kolaboro.com/data/rg/index.json",
    "format": "json"

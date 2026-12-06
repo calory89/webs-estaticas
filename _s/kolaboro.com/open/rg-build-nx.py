@@ -62,7 +62,7 @@ for pid, p in want.items():
     if not d: continue
     pm = d.get('pemaju') or {}; pjb = d.get('pjb') or {}; st = d.get('status') or {}; pj = d.get('projek') or {}
     rows = st.get('rows') or []
-    x = {'id': pid, 'rd': '2026-12-03', 'stage': st.get('keseluruhan'), 'note': (st.get('nota') or '')[:300] or None,
+    x = {'id': pid, 'rd': '2026-12-03', 'stage': st.get('keseluruhan'), 
          'rw': [[B.tr(r.get('jenis') or ''), (str(r.get('tingkat')) if r.get('tingkat') not in (None, '', '-', '0') else None),
                  (int(B.num(r.get('bilik'))) if B.num(r.get('bilik')) else None), (int(B.num(r.get('tandas'))) if B.num(r.get('tandas')) else None),
                  area(r.get('keluasan')), (int(B.num(r.get('unit'))) if B.num(r.get('unit')) else None), B.num(r.get('hargaMin')), B.num(r.get('hargaMax')),
@@ -92,6 +92,7 @@ for pid, p in want.items():
             for di in (-1, 0, 1):
                 for dj in (-1, 0, 1):
                     for t, la2, ln2 in GRID.get((gi + di, gj + dj), []):
+                        if str(recs[t].get('ar') or '').split(',')[-1].strip().lower() != str(ar or '').split(',')[-1].strip().lower(): continue   # same state
                         dd = km(la, ln, la2, ln2)
                         if dd <= 3: cand.append((dd, t))
             cand.sort()
