@@ -36,7 +36,7 @@ function page(key, title, desc, body, graph, h1) {
   const url = ORIGIN + '/projects/' + key + '/';
   return { title: title + ' | Kolaboro', desc, canon: url, body: '<h1>' + esc(h1 || title) + '</h1>' + body, ld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id': url, name: title, url }].concat(graph || []) }, lastmod: '2026-12-03', alt: () => url, enOnly: true };
 }
-const nav = '<p class="k-small"><a href="/projects/registry/">Registry home</a> · <a href="/projects/registry-search/">Search</a> · <a href="/projects/registry-developers/">Developers</a> · <a href="/projects/registry-compare/">Compare</a> · <a href="/projects/registry-flags/">Flags</a> · <a href="/projects/registry-areas/">Districts</a> · <a href="/projects/registry-risk/">Delay risk</a> · <a href="/projects/registry-abandoned/">Abandoned</a></p>';
+const nav = '<p class="k-small"><a href="/projects/registry/">Registry home</a> · <a href="/projects/registry-search/">Search</a> · <a href="/projects/registry-developers/">Developers</a> · <a href="/projects/registry-compare/">Compare</a> · <a href="/projects/registry-flags/">Flags</a> · <a href="/projects/registry-lad/">Late compensation</a> · <a href="/projects/registry-areas/">Districts</a> · <a href="/projects/registry-risk/">Delay risk</a> · <a href="/projects/registry-abandoned/">Abandoned</a></p>';
 
 // ---------- risk model ----------
 function findDev(D, q) {
@@ -186,6 +186,13 @@ function searchPage() {
     '<form id="rgform" class="kform" role="search"><p><label>Search <input name="q" type="search" minlength="2" maxlength="80" placeholder="Project, developer or district" required></label> <select name="status" aria-label="Status"><option value="">Any status</option><option value="completed">Completed</option><option value="abandoned">Abandoned</option></select> <button class="btn" type="submit">Search</button></p><input type="hidden" name="limit" value="50"></form><div id="rgout" aria-live="polite"></div>' + FORM_JS('search');
   return page('registry-search', 'Search housing projects from official registers', 'Find a housing project, developer or district in the register data Kolaboro publishes.', body, [{ '@type': 'WebSite', url: ORIGIN + '/', potentialAction: { '@type': 'SearchAction', target: ORIGIN + '/projects/registry-search/?q={q}', 'query-input': 'required name=q' } }]);
 }
+function ladPage() {
+  const js = '<script>(function(){var f=document.getElementById("lad"),o=document.getElementById("ladout"),p=new URLSearchParams(location.search);[].forEach.call(f.elements,function(e){if(e.name&&p.get(e.name))e.value=p.get(e.name)});function n(v){return Math.round(v).toLocaleString("en-US")}function go(ev){if(ev)ev.preventDefault();var pr=+f.price.value,sd=Date.parse(f.spa.value),vd=Date.parse(f.vp.value),m=f.form.value==="H"?36:24,ext=+f.ext.value||0;if(!pr||!sd||!vd){o.textContent="Fill in the price and both dates.";return}var due=new Date(sd);due.setMonth(due.getMonth()+m+ext);var d=Math.round((vd-due)/864e5);if(d<=0){o.innerHTML="<p class=\\"lead\\">Delivered by the due date ("+due.toISOString().slice(0,10)+"). No late-delivery damages.</p>";return}o.innerHTML="<p class=\\"lead\\">Due date: <b>"+due.toISOString().slice(0,10)+"</b>. Days late: <b>"+d+"</b>. Late-delivery damages at 10% a year: about <b>RM "+n(pr*0.1*d/365)+"</b>.</p><p class=\\"k-small\\">"+n(pr)+" x 10% x "+d+" / 365. Illustration only, not legal advice.</p>"}f.addEventListener("submit",go);if(p.get("price"))go()})();</script>';
+  const body = '<p class="lead">Bought a home in Malaysia on the statutory agreement and got the keys late? The developer owes you late-delivery damages (LAD) of 10% a year of the purchase price, day by day, from the end of the construction period (24 months for landed homes under Schedule G, 36 for strata under Schedule H) to the day you got vacant possession.</p>' + nav +
+    '<form id="lad" class="kform"><p><label>Purchase price in your agreement (RM) <input name="price" type="number" min="1" step="1" required></label></p><p><label>Agreement <select name="form"><option value="G">Schedule G, landed (24 months)</option><option value="H">Schedule H, strata (36 months)</option></select></label></p><p><label>Date of your sale agreement (or booking fee) <input name="spa" type="date" required></label></p><p><label>Approved extension, months <input name="ext" type="number" min="0" max="60" value="0"></label></p><p><label>Date you got vacant possession <input name="vp" type="date" required></label></p><p><button class="btn" type="submit">Work it out</button></p></form><div id="ladout" aria-live="polite"></div>' +
+    '<h2>Good to know</h2><ul><li>Malaysia\'s Federal Court has held that the period can run from the date the booking fee was paid, not the later agreement date. Check with a lawyer which date applies to you.</li><li>An extension approved by the housing ministry shortens what you can claim; the register shows whether a project had one.</li><li>Look up your project on the <a href="/projects/registry-search/">register search</a> to see its agreed possession date and certificate date.</li></ul><p class="k-small">Illustration only, not legal advice. Sources: Housing Development (Control and Licensing) Regulations 1989, Schedules G and H.</p>' + js;
+  return page('registry-lad', 'Late-delivery compensation calculator (LAD) for Malaysian homes', 'Work out the late-delivery damages a Malaysian developer owes under Schedule G or H: 10% a year of the price, day by day.', body, [{ '@type': 'WebApplication', name: 'LAD calculator', applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }]);
+}
 async function flagsPage(env) {
   const F = await aj(env, 'flags.json'); if (!F || !F.rows) return null;
   const body = '<p class="lead">' + F.rows.length + ' housing developers carry a flag on Malaysia\'s housing ministry register: wound up (Digulung) or a recorded offence (Ada Kesalahan). ' + esc(F.note) + '</p>' + nav +
@@ -209,6 +216,7 @@ export async function nearby(env, lat, lng, kmMax, limit) {
 }
 export async function rgPage2(env, key) {
   if (key === 'registry-flags') return flagsPage(env);
+  if (key === 'registry-lad') return ladPage();
   if (key === 'registry-compare') return comparePage();
   if (key === 'registry-developers') return developers(env);
   if (key === 'registry-areas') return areasPage(env);
@@ -219,7 +227,7 @@ export async function rgPage2(env, key) {
   m = /^registry-area-([a-z0-9-]{1,80})$/.exec(key); if (m) return area(env, m[1]);
   return null;
 }
-export const isPage2 = key => /^registry-(developers|areas|abandoned|risk|search|flags|compare|dev-[a-z0-9-]+|area-[a-z0-9-]+)$/.test(key);
+export const isPage2 = key => /^registry-(developers|areas|abandoned|risk|search|flags|compare|lad|dev-[a-z0-9-]+|area-[a-z0-9-]+)$/.test(key);
 
 // ---------- API ----------
 const J200 = (o, st) => new Response(JSON.stringify(o, null, 1), { status: st || 200, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=' + (st ? 60 : 3600) } });
