@@ -885,7 +885,7 @@ export async function render(req, res, u, env, ctx) {
 
   // ---- Crawlable summary inside #root (replaced by the app on load) ----
   const chromeTop = CHROME[lang] || CHROME.en;
-  let body = '<header class="jm-bar"><a class="jm-logo" href="' + (lang === 'es' ? '/es' : '/') + '" aria-label="' + esc(chromeTop.home) + '"><b aria-hidden="true">j</b>JuriMatch</a><a class="jm-cta" href="/qualify">' + esc(chromeTop.cta) + '</a></header>'
+  let body = '<header class="jm-bar"><a class="jm-logo" href="' + (lang === 'es' ? '/es' : '/') + '" title="' + esc(chromeTop.home) + '"><b aria-hidden="true">j</b>JuriMatch</a><a class="jm-cta" href="/qualify">' + esc(chromeTop.cta) + '</a></header>'
     + '<main id="seo-summary" style="max-width:860px;margin:0 auto;padding:104px 20px 48px;font-family:system-ui,sans-serif">';
   if (page.crumbs) body += '<nav aria-label="Breadcrumb"><ol style="list-style:none;padding:0;display:flex;gap:8px;flex-wrap:wrap;font-size:14px">' + page.crumbs.map(([n, p]) => '<li><a href="' + esc(p) + '">' + esc(n) + '</a></li>').join('') + '</ol></nav>';
   body += '<h1>' + esc(page.h1 || page.t) + '</h1>';
@@ -993,7 +993,7 @@ export async function render(req, res, u, env, ctx) {
       // T5b: the app starts on the visitor's first interaction (touch, click, key, scroll) or 6 s after load,
       // whichever comes first; links in the prerendered page work before that as ordinary links. Tools start
       // right after load, so nothing typed into a form is lost when the app takes over the page.
-      e.replace('<script>(function(){var done=0,go=function(){if(done)return;done=1;var s=document.createElement("script");s.type="module";s.crossOrigin="";s.src=' + JSON.stringify(src) + ';document.head.appendChild(s)};["pointerdown","keydown","touchstart","wheel","scroll"].forEach(function(n){addEventListener(n,go,{once:true,passive:true})});var t=function(){setTimeout(go,' + (/^\/(tools|es\/herramientas)\//.test(u.pathname) ? 0 : 6000) + ')};if(document.readyState==="complete")t();else addEventListener("load",t)})()</script>', { html: true });
+      e.replace('<script>(function(){var done=0,go=function(){if(done)return;done=1;var s=document.createElement("script");s.type="module";s.crossOrigin="";s.src=' + JSON.stringify(src) + ';document.head.appendChild(s)};["pointerdown","keydown","touchstart","wheel","scroll"].forEach(function(n){addEventListener(n,go,{once:true,passive:true})});var t=function(){setTimeout(go,' + (/^\/(tools|es\/herramientas)\//.test(u.pathname) || u.pathname === '/' || u.pathname === '/es' ? 0 : 6000) + ')};if(document.readyState==="complete")t();else addEventListener("load",t)})()</script>', { html: true });
     } })
     .on('noscript', { element(e) { e.remove(); } })
     .transform(new Response(html, { status, headers: h }));
