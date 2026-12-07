@@ -36,15 +36,18 @@ function setDark(v){dk=v;document.documentElement.classList.toggle('lpx-d',v);tr
 var b=document.createElement('button');b.id='lpx-dark';b.type='button';b.title=T('Dark mode','Modo oscuro');b.onclick=function(){setDark(!dk)};document.body.appendChild(b);setDark(dk);
 
 // tanda 10: private notes and a reminder date per lead (saved in this browser only), on tables with lead status selects
-function store(){try{return JSON.parse(localStorage.getItem('lpx-notes')||'{}')}catch(e){return {}}}
-function save(o){try{localStorage.setItem('lpx-notes',JSON.stringify(o))}catch(e){}}
-function notes(){var all=store(),today=new Date().toISOString().slice(0,10),due=0;
+var DB=null,DBT=0;function tokn(){try{var v=JSON.parse(localStorage.getItem('sb-gmdalfsvtfhzepyrdmjj-auth-token')||'null');return v&&v.access_token}catch(e){return null}}
+function rpcN(f,b){var t=tokn();if(!t)return Promise.reject();return fetch('https://gmdalfsvtfhzepyrdmjj.supabase.co/rest/v1/rpc/'+f,{method:'POST',headers:{apikey:'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz',authorization:'Bearer '+t,'content-type':'application/json'},body:JSON.stringify(b||{})}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function loadDB(){if(DBT&&Date.now()-DBT<60000)return;DBT=Date.now();rpcN('lp_my_notes').then(function(d){DB=d||{};[].forEach.call(document.querySelectorAll('.lpx-nb'),function(b){b.remove()});notes()}).catch(function(){})}
+function store(){if(DB)return DB;try{return JSON.parse(localStorage.getItem('lpx-notes')||'{}')}catch(e){return {}}}
+function save(o,tok){if(DB&&tok){var x=o[tok]||{};rpcN('lp_set_note',{p_token:tok,p_note:x.t||'',p_remind:x.d||null,p_tags:x.g&&x.g.length?x.g:null}).catch(function(){toast(T('Not saved, try again','No guardado, prueba otra vez'))});return}try{localStorage.setItem('lpx-notes',JSON.stringify(o))}catch(e){}}
+function notes(){if(document.querySelector('select[data-tok]'))loadDB();var all=store(),today=new Date().toISOString().slice(0,10),due=0;
  [].forEach.call(document.querySelectorAll('select[data-tok]'),function(sel){var tok=sel.getAttribute('data-tok'),td=sel.closest('td');var n0=all[tok];if(n0&&n0.d&&n0.d<=today)due++;if(!td||td.querySelector('.lpx-nb'))return;
   var n=all[tok]||{},b=document.createElement('button');b.type='button';b.className='btn sm lpx-nb';b.style.marginLeft='6px';
-  var paint=function(){var x=all[tok]||{};b.textContent=(x.t?'\u270e ':'+ ')+T('Note','Nota')+(x.d?' \u00b7 '+x.d:'');b.style.borderColor=x.d&&x.d<=today?'#c2392b':''};paint();
-  b.onclick=function(){var x=all[tok]||{};var t=prompt(T('Private note for this lead (only in this browser):','Nota privada de este lead (solo en este navegador):'),x.t||'');if(t===null)return;
+  var paint=function(){var x=all[tok]||{};b.textContent=(x.t?'\u270e ':'+ ')+T('Note','Nota')+(x.d?' \u00b7 '+x.d:'')+(x.g&&x.g.length?' \u00b7 #'+x.g.join(' #'):'');b.title=x.t||'';b.style.borderColor=x.d&&x.d<=today?'#c2392b':''};paint();
+  b.onclick=function(){var x=all[tok]||{};var t=prompt(T(DB?'Team note for this lead (your company sees it):':'Private note for this lead (only in this browser):',DB?'Nota del equipo para este lead (la ve tu empresa):':'Nota privada de este lead (solo en este navegador):'),x.t||'');if(t===null)return;
    var d=prompt(T('Reminder date (YYYY-MM-DD), empty for none:','Fecha de recordatorio (AAAA-MM-DD), vac\u00edo para ninguna:'),x.d||'');if(d===null)d=x.d||'';d=/^\d{4}-\d\d-\d\d$/.test(d.trim())?d.trim():'';
-   if(!t&&!d)delete all[tok];else all[tok]={t:t,d:d};save(all);paint()};
+   var g=prompt(T('Tags, separated by commas (optional):','Etiquetas separadas por comas (opcional):'),(x.g||[]).join(', '));g=g===null?(x.g||[]):g.split(',').map(function(v){return v.trim()}).filter(Boolean).slice(0,8);if(!t&&!d&&!g.length)delete all[tok];else all[tok]={t:t,d:d,g:g};save(all,tok);paint()};
   td.appendChild(b)});
  var bn=document.getElementById('lpx-due');if(due&&!bn){bn=document.createElement('div');bn.id='lpx-due';bn.className='card';bn.style.borderColor='#c2392b';var w=document.querySelector('.wrap');if(w)w.insertBefore(bn,w.children[1]||null)}
  if(bn)bn.textContent=due?T(due+' lead reminder(s) due today or earlier. Look for the red note buttons.',due+' recordatorio(s) de leads para hoy o antes. Busca los botones de nota en rojo.'):''}
