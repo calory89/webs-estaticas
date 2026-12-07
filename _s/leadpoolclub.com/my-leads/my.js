@@ -1,9 +1,12 @@
 // LeadPool Club company panel (/my-leads/): batches received, status per lead, alerts, earnings, templates,
 // Brevo webhook, suppression list and CSV with tracking links. 5-dec-2026. EN / ES.
-import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=1';
+import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=2';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
+window.LP_LABELS = ES
+  ? { full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
+  : { full_name: 'name', ready: 'ready to buy', at: 'date', n: 'leads', what: 'what they did' };
 const STATUS = [['new', t('New', 'Nuevo')], ['contacted', t('Contacted', 'Contactado')], ['replied', t('Replied', 'Respondió')], ['call', t('Call', 'Llamada')], ['visit', t('Visit', 'Visita')],
   ['reserved', t('Reserved', 'Reservó')], ['bought', t('Bought', 'Compró')], ['not_interested', t('Not interested', 'No le interesa')], ['wrong_contact', t('Wrong contact', 'Contacto erróneo')]];
 const S = { tab: 'batches', batch: null, rows: [] };
@@ -28,8 +31,14 @@ async function batches() {
   const nextTxt = !b.batches.length ? t('Your first batch is being prepared after approval.', 'Tu primera tanda se prepara tras la aprobación.')
     : t(`Next batch: about ${nf(nx.size)} leads, from ${dt(nx.after)} or as soon as you have worked ${nf(nx.or_when_used)} leads of the last one.`,
         `Próxima tanda: unos ${nf(nx.size)} leads, desde el ${dt(nx.after)} o en cuanto hayas trabajado ${nf(nx.or_when_used)} leads de la última.`);
-  body.innerHTML = `<div class="kpis">${kpi(t('Leads received', 'Leads recibidos'), nf(p.delivered))}${kpi(t('Worked', 'Trabajados'), nf(p.used))}${kpi(t('Positive (reply, call, visit)', 'Positivos (respuesta, llamada, visita)'), nf(p.positive))}${kpi(t('Sales from the network', 'Ventas de la red'), nf(p.sales))}</div>
-   <div class="card lpx-next"><p class="lpx-nt">${esc(nextTxt)}</p>${b.batches.length && nx.or_when_used ? `<div class="lpx-tide"><i style="--w:${Math.min(100, Math.round((b.batches[0].used / nx.or_when_used) * 100))}%"></i></div><p class="lpx-tl">${nf(b.batches[0].used)} / ${nf(nx.or_when_used)} ${t('leads worked from your last batch', 'leads trabajados de tu última tanda')}</p>` : ''}<p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>
+  const rate = p.used ? (p.positive / p.used) * 100 : null;
+  const tip = !b.batches.length ? '' : `<p class="lpx-tip">${p.delivered && p.used / p.delivered < 0.3
+    ? t('Tip: work at least 30 % of your last batch to open the next one sooner.', 'Consejo: trabaja al menos el 30 % de tu última tanda para abrir antes la siguiente.')
+    : rate !== null && rate < 2
+      ? t('Tip: few replies so far. Try a shorter first email with one question, and test two subject lines.', 'Consejo: pocas respuestas por ahora. Prueba un primer email más corto con una pregunta y dos asuntos distintos.') + ` <a href="${ES ? '/es/blog/primer-email-a-un-lead/' : '/blog/first-email-to-a-shared-lead/'}">${t('See the guide', 'Ver la guía')}</a>`
+      : t('Good pace. Companies with replies and visits unlock buyers with a score of 90 or more.', 'Buen ritmo. Las empresas con respuestas y visitas desbloquean compradores con nota de 90 o más.')}</p>`;
+  body.innerHTML = `<div class="kpis">${kpi(t('Leads received', 'Leads recibidos'), nf(p.delivered))}${kpi(t('Worked', 'Trabajados'), nf(p.used))}${kpi(t('Positive (reply, call, visit)', 'Positivos (respuesta, llamada, visita)'), nf(p.positive))}${kpi(t('Sales from the network', 'Ventas de la red'), nf(p.sales))}${p.used ? kpi(t('Positive rate', 'Tasa de positivos'), (Math.round((p.positive / p.used) * 1000) / 10).toLocaleString(ES ? 'es-ES' : 'en-US') + ' %') : ''}</div>
+   <div class="card lpx-next"><p class="lpx-nt">${esc(nextTxt)}</p>${b.batches.length && nx.or_when_used ? `<div class="lpx-tide"><i style="--w:${Math.min(100, Math.round((b.batches[0].used / nx.or_when_used) * 100))}%"></i></div><p class="lpx-tl">${nf(b.batches[0].used)} / ${nf(nx.or_when_used)} ${t('leads worked from your last batch', 'leads trabajados de tu última tanda')}</p>` : ''}${tip}<p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>
    <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
       at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button>` })}</div>
    <div id="rows"></div>`;
@@ -150,5 +159,8 @@ function show() { guard(VIEWS[S.tab]); }
   document.documentElement.lang = ES ? 'es' : 'en';
   $('#who').textContent = s.user.email;
   $('#h1').textContent = t('My leads', 'Mis leads');
+  const lg = $('#lang'); if (lg) { lg.textContent = ES ? 'English' : 'Español'; lg.onclick = () => { localStorage.setItem('lp-lang', ES ? 'en' : 'es'); location.reload(); }; }
+  const dh = $('#dash'); if (dh) dh.textContent = t('Dashboard', 'Panel');
+  document.title = t('My leads', 'Mis leads') + ' · LeadPool Club';
   tabs(); show();
 })();

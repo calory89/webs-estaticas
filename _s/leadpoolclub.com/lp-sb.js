@@ -20,7 +20,7 @@ export async function needLogin(next) {
 export function table(rows, cols, fmt = {}) {
   if (!rows || !rows.length) return '<p class="mut">-</p>';
   cols = cols || Object.keys(rows[0]);
-  return '<div class="tw"><table><thead><tr>' + cols.map((c) => '<th>' + esc(c.replace(/_/g, ' ')) + '</th>').join('') + '</tr></thead><tbody>' +
+  return '<div class="tw"><table><thead><tr>' + cols.map((c) => '<th data-k="' + esc(c) + '">' + esc((window.LP_LABELS && window.LP_LABELS[c]) || c.replace(/_/g, ' ')) + '</th>').join('') + '</tr></thead><tbody>' +
     rows.map((r) => '<tr>' + cols.map((c) => '<td>' + (fmt[c] ? fmt[c](r[c], r) : cell(r[c])) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
 }
 function cell(v) {
