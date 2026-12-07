@@ -461,6 +461,15 @@ async function stats(env) {
   try { const kb = await import('./kolaboro.js'); const u = new URL(ORIGIN + $q.gr); const r = await kb.open(new Request(u), u, env); if (r && r.ok) { const j = await r.json(); if (j && j.projects) v = j; } } catch (e) { v = null; }
   STATS = { t: Date.now(), v }; return v;
 }
+// p57 (7 Dec 2026): the fourth tile shows the register records (Malaysia, Florida, New York, Sydney) from data/registers.json; falls back to changes in 7 days
+let REGS = null;
+async function regTile(env, l, P, tile, g) {
+  try {
+    if (!REGS || Date.now() - REGS.t > 600000) { const r = await env.ASSETS.fetch(new Request(ORIGIN + '/_s/kolaboro.com/data/registers.json')); REGS = { t: Date.now(), v: r.ok && !/html/i.test(r.headers.get('content-type') || '') ? await r.json() : null }; }
+    const R = REGS.v; if (R && R.total) return tile(P + '/projects/registry/', nf(R.total, l), t(l, 'hp_t4b'));
+  } catch (e) {}
+  return tile(P + $q.gC, nf(g.w, l), t(l, 'hp_t4'));
+}
 async function homeBits(l, env) {
 const s = await stats(env); if (!s) return null;
 const g = progStats(), P = pre(l), b = v => '<b>' + v + '</b>';
@@ -470,7 +479,7 @@ const band = $q.gy + dir(l) + '>' + esc(t(l, 'hp_h')) + $q.gz + dir(l) + '>' +
 tile(P + $q.j, nf(s.projects, l), tf(l, 'hp_t1', { m: nf(s.markets, l), c: nf(s.countries, l) })) +
 tile($q.gA, nf(IX.regs, l), t(l, 'hp_t2')) +
 tile(P + $q.gB, pct1(g.conf, g.tot, l), tf(l, 'hp_t3', { n: nf(g.tot, l) })) +
-tile(P + $q.gC, nf(g.w, l), t(l, 'hp_t4')) + '</ul>' +
+(await regTile(env, l, P, tile, g)) + '</ul>' +
 $q.gD + dir(l) + '>' + esc(tf(l, $q.gE, { s: nf(s.sources, l), f: nf(IX.src, l) })) + $q.s + P + $q.aY + esc(t(l, $q.gF)) + '</a>' + $t.DOT + $q.n + P + $q.t + esc(t(l, 'vf_l')) + $q.aj;
 return [proof, band];
 }
