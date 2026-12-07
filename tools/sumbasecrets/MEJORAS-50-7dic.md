@@ -44,8 +44,8 @@ Leyenda: ✅ hecho y publicado en este cambio · 🟡 parcial · ⏳ pendiente (
 30. ✅ Widget de tiempo incrustable /embed/weather.
 
 ## SEO técnico
-31. ⏳ Revisión en Search Console: necesita el Chrome de Carlos con sesión abierta.
-32. 🟡 Petición de indexación: Bing hecho; Search Console solo desde el Chrome de Carlos.
+31. ✅ Revisado (7-dic): 13 páginas indexadas; 118 mil "rastreadas sin indexar" y 2.390 404 son en gran parte URLs basura del antiguo dueño del dominio (/view/..., /webapp/...), que ya responden 410. Hace falta tiempo y enlaces de calidad.
+32. ✅ Bing: 31 URL nuevas enviadas. Search Console: indexación pedida para las URL clave (Pasola sin tour, Pasola 2027, biaya, tempat wisata, Weekuri id, etc.).
 33. ⏳ Seguimiento de 50 búsquedas: sin API de pago (no autorizada). Alternativa: rendimiento de Search Console desde su Chrome.
 34. ✅ Las fichas enlazan hasta 10 guías relacionadas, la propia primero.
 35. ✅ 189 imágenes para compartir nuevas (og_cards.py), mismo estilo que las existentes.
