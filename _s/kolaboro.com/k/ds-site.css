@@ -1259,3 +1259,7 @@ nav.pager details.pg-all p{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;ma
 .kmp-rbl{margin:10px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px;font-size:var(--k-fs-sm)}
 .kmp-rbl:empty{display:none}.kmp-rbl li{margin:0}.kmp-rbl small{display:block;color:var(--k-muted)}.kmp-rbh{grid-column:1/-1}
 .kmp-pop b{display:block;font-size:14px;margin-bottom:2px}.kmp-pop small{display:block;color:#59626B;margin-top:2px}
+/* p61c: one back-to-top button, never under the floating "Check this project" button; larger touch targets */
+html.kp59 .totop{display:none!important}
+@media (min-width:761px){html:has(.mcta.kn31c.show) .kp-top{bottom:112px}}
+@media (pointer:coarse){button.k31w{min-width:36px;min-height:36px}ul.lk>li>a,ul.lk.k6>li>a{padding-block:8px}.kg27-l>li>a,.kfa-l>li>a{display:inline-block;padding-block:6px}}
