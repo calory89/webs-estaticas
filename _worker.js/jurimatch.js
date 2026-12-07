@@ -713,11 +713,44 @@ function aliasTarget(path, m) {
 // Chrome of the crawlable summary and the Open Graph locale, per page language (manifest "lang").
 const OG_LOCALE = { en: 'en_US', es: 'es_ES', de: 'de_DE', 'pt-BR': 'pt_BR', fr: 'fr_FR', it: 'it_IT', pl: 'pl_PL' };
 const CHROME = {
-  en: { faq: 'Frequently asked questions', lawyers: 'Lawyers', pricing: 'Pricing', about: 'About' },
-  es: { faq: 'Preguntas frecuentes', lawyers: 'Abogados', pricing: 'Precios', about: 'Quiénes somos' },
-  de: { faq: 'Häufige Fragen', lawyers: 'Anwälte', pricing: 'Preise', about: 'Über uns' },
-  'pt-BR': { faq: 'Perguntas frequentes', lawyers: 'Advogados', pricing: 'Preços', about: 'Quem somos' },
+  en: { faq: 'Frequently asked questions', lawyers: 'Lawyers', pricing: 'Pricing', about: 'About', cta: 'Check my case', home: 'JuriMatch home' },
+  es: { faq: 'Preguntas frecuentes', lawyers: 'Abogados', pricing: 'Precios', about: 'Quiénes somos', cta: 'Valorar mi caso', home: 'Inicio de JuriMatch' },
+  de: { faq: 'Häufige Fragen', lawyers: 'Anwälte', pricing: 'Preise', about: 'Über uns', cta: 'Fall prüfen', home: 'JuriMatch Startseite' },
+  'pt-BR': { faq: 'Perguntas frequentes', lawyers: 'Advogados', pricing: 'Preços', about: 'Quem somos', cta: 'Avaliar meu caso', home: 'Página inicial do JuriMatch' },
 };
+
+// Mejoras 117-130 (7-dic): the page the edge builds is what visitors see until the app starts (first
+// interaction or 6 s on profiles and directories), so it gets the site's look: a top bar like the app's
+// (logo and the main action, same height, so nothing jumps when the app takes over), the brand type and
+// colours from the app's own CSS variables (dark mode included), facts as a two-column table, link lists in
+// columns, breadcrumbs with separators. Pure CSS scoped to #seo-summary; no script, nothing fetched.
+const SUMMARY_CSS = '<style id="jm-summary-css">'
+  + '.jm-bar{position:fixed;inset:0 0 auto 0;height:64px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 max(20px,calc((100vw - 1280px)/2));background:hsl(var(--background,0 0% 100%)/.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid hsl(var(--border,216 23% 89%));font-family:"Public Sans Variable","Public Sans",system-ui,sans-serif}'
+  + '.jm-logo{display:inline-flex;align-items:center;gap:8px;font:700 20px/1 "Bricolage Grotesque Variable","Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;color:hsl(var(--foreground,215 50% 12%));text-decoration:none}'
+  + '.jm-logo b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:hsl(var(--primary,229 74% 47%));color:#fff;font-size:17px}'
+  + '.jm-cta{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:8px;background:hsl(var(--primary,229 74% 47%));color:#fff!important;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}'
+  + '.dark .jm-cta,.dark .jm-logo b{color:hsl(var(--background))!important}'
+  + '#seo-summary{color:hsl(var(--foreground,215 50% 12%));font-family:"Public Sans Variable","Public Sans",system-ui,sans-serif!important;font-size:16px;line-height:1.65}'
+  + '#seo-summary a{color:hsl(var(--primary,229 74% 47%));text-underline-offset:3px}'
+  + '#seo-summary nav ol{color:hsl(var(--muted-foreground,218 17% 35%));margin:0 0 20px!important}'
+  + '#seo-summary nav li+li:before{content:"/";margin-right:8px;opacity:.6}'
+  + '#seo-summary nav a{color:inherit;text-decoration:none}'
+  + '#seo-summary nav li{border:0;padding:0}'
+  + '#seo-summary h1{font:600 clamp(30px,5.2vw,46px)/1.08 "Bricolage Grotesque Variable","Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.025em;margin:0 0 14px;text-wrap:balance}'
+  + '#seo-summary h1+p{font-size:clamp(17px,2.2vw,19px);color:hsl(var(--muted-foreground,218 17% 35%));max-width:68ch}'
+  + '#seo-summary h2{font:600 22px/1.25 "Bricolage Grotesque Variable","Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.01em;margin:40px 0 10px;padding-top:24px;border-top:1px solid hsl(var(--border,216 23% 89%))}'
+  + '#seo-summary h3{font-size:16px;font-weight:600;margin:20px 0 4px}'
+  + '#seo-summary p{margin:0 0 12px;max-width:72ch}'
+  + '#seo-summary article p{color:hsl(var(--muted-foreground,218 17% 35%))}'
+  + '#seo-summary dl{display:grid;grid-template-columns:minmax(110px,32%) 1fr;margin:28px 0;border:1px solid hsl(var(--border,216 23% 89%));border-radius:14px;overflow:hidden;background:hsl(var(--card,0 0% 100%))}'
+  + '#seo-summary dt,#seo-summary dd{margin:0;padding:12px 16px;border-top:1px solid hsl(var(--border,216 23% 89%))}'
+  + '#seo-summary dt{font-size:13px;font-weight:600;color:hsl(var(--muted-foreground,218 17% 35%));background:hsl(var(--muted,216 33% 97%)/.6)}'
+  + '#seo-summary dt:first-of-type,#seo-summary dt:first-of-type+dd{border-top:0}'
+  + '#seo-summary ul{list-style:none;padding:0;margin:12px 0 24px;columns:2 260px;column-gap:28px}'
+  + '#seo-summary li{break-inside:avoid;padding:5px 0;border-bottom:1px dashed hsl(var(--border,216 23% 89%))}'
+  + '#seo-summary>p:last-child{margin-top:48px;padding-top:20px;border-top:1px solid hsl(var(--border,216 23% 89%));font-size:14px;color:hsl(var(--muted-foreground,218 17% 35%))}'
+  + '@media (max-width:480px){.jm-cta{padding:0 12px;font-size:14px}#seo-summary dl{grid-template-columns:1fr}#seo-summary dd{border-top:0;padding-top:0}}'
+  + '</style>';
 
 // Item 290: what the site loads. Supabase goes through the same-origin /__sb proxy; GA4, Clarity and
 // Cloudflare Web Analytics/Zaraz are the only third-party scripts; fonts are self-hosted (fontsource);
@@ -794,7 +827,9 @@ export async function render(req, res, u, env, ctx) {
   for (const x of page.extraLd || []) lds.push(x);
 
   // ---- Crawlable summary inside #root (replaced by the app on load) ----
-  let body = '<main id="seo-summary" style="max-width:860px;margin:0 auto;padding:96px 20px 40px;font-family:system-ui,sans-serif">';
+  const chromeTop = CHROME[lang] || CHROME.en;
+  let body = '<header class="jm-bar"><a class="jm-logo" href="' + (lang === 'es' ? '/es' : '/') + '" aria-label="' + esc(chromeTop.home) + '"><b aria-hidden="true">j</b>JuriMatch</a><a class="jm-cta" href="/qualify">' + esc(chromeTop.cta) + '</a></header>'
+    + '<main id="seo-summary" style="max-width:860px;margin:0 auto;padding:104px 20px 48px;font-family:system-ui,sans-serif">';
   if (page.crumbs) body += '<nav aria-label="Breadcrumb"><ol style="list-style:none;padding:0;display:flex;gap:8px;flex-wrap:wrap;font-size:14px">' + page.crumbs.map(([n, p]) => '<li><a href="' + esc(p) + '">' + esc(n) + '</a></li>').join('') + '</ol></nav>';
   body += '<h1>' + esc(page.h1 || page.t) + '</h1>';
   if (page.lead) body += '<p>' + esc(page.lead) + '</p>';
@@ -826,7 +861,7 @@ export async function render(req, res, u, env, ctx) {
   if (page.pre && /^[a-z0-9_]+\.html$/.test(page.pre)) {
     try { const pr = await env.ASSETS.fetch(new Request(new URL('/_s/jurimatch.com/_pre/' + page.pre, u))); if (pr.ok) { const x = await pr.text(); if (x.includes('<h1')) preHtml = x; } } catch (e) { preHtml = ''; }
   }
-  const headExtra = lds.map(ld).join('')
+  const headExtra = (preHtml ? '' : SUMMARY_CSS) + lds.map(ld).join('')
     + (page.alt || []).map((a) => '<link rel="alternate" hreflang="' + esc(a.hreflang) + '" href="' + esc(a.href) + '" />').join('')
     + (page.article && page.published ? '<meta property="article:published_time" content="' + esc(page.published) + '" />' : '')
     + (page.dir ? '<script>window.__JM_DIR=' + JSON.stringify({ ...page.dir, t: page.t, d: page.d, crumbs: page.crumbs, alt: page.alt }).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029') + '</script>' : '')
