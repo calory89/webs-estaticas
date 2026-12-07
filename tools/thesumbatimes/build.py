@@ -773,7 +773,7 @@ def article_page(a, l):
     s += f"""<main id="main" class="w"><article class="nar">{crumbs}<p class="k">{badge(a)}{('<span class="ty">' + TYPE_T[l][type_of(a)] + '</span> · ') if TYPE_T[l][type_of(a)].lower() != kicker(a,l).lower() else ''}{esc(kicker(a,l))}</p>
 <h1>{esc(c["title"])}</h1><p class="dek">{esc(c["dek"])}</p>
 <div class="meta"><span><b>{x["desk"]}</b></span><span>{x["pub"]} <time datetime="{iso(a)}">{fdate(a,l)}</time></span>{upd}{seo_extra.reviewed_html(globals(), a, l)}<span>{mins(a,l)} {x["min"]}</span></div>
-<div class="rtb">{reader_tools.listen_button(l)}{reader_tools.save_button(l)}</div>
+<div class="rtb">{reader_tools.listen_button(l)}{reader_tools.save_button(l)}{wow.share_button(l)}</div>
 {picture(a,l,eager=True)}{top_x}{context_html(a, l)}{toc}<div class="{"body" if not a.get("dateline") and kind_of(a) != "letter" else "body0"}">{b}</div>{bot_x}{pages_geo.place_box(globals(), a, l)}{pages_hubs.nearby_html(globals(), a, l)}{seo_extra.topics_html(a, l)}{pages_tools.tools_line(globals(), a, l)}{plan_cta}{engage.helpful_html(l, CONTACT) if kind_of(a) == "guide" else ""}{share(a,l)}
 <div class="src"><b>{u["sources"]}</b><ol>{srcs}</ol><p class="corr">{x["corr"]} <a href="mailto:{CONTACT}">{CONTACT}</a>.</p></div>
 {prev_next(a, l)}<div style="margin-top:26px">{subscribe(l, False, newsletter.topic_of(a), "article-end")}</div></article>{related(a,l)}</main>""" + footer(l) + reader_tools.listen_js(l)
@@ -891,13 +891,20 @@ def live_box(l):
 <p class="src2">{n["wx_src"]}</p></section>"""
 
 def live_js(l):
+    """Front-page live box. One same-origin call (/api/live, cached 10 min at the edge by the Worker, so readers' browsers
+    call the weather or currency services when the edge has them; if it does not, the browser asks them directly, as before).
+    Sunrise and sunset are also worked out here, so they show even when every call fails."""
     n = N[l]
     return f"""<script>(function(){{var W={json.dumps(n["wcode"], ensure_ascii=False)};function wc(c){{c=+c;var ks=Object.keys(W).map(Number).sort(function(a,b){{return a-b}}),r=W['0'];ks.forEach(function(k){{if(c>=k)r=W[k]}});return r}}
 function set(id,t){{var e=document.getElementById(id);if(e)e.textContent=t}}
-fetch('https://api.open-meteo.com/v1/forecast?latitude=-9.656,-9.43&longitude=120.264,119.24&current=temperature_2m,weather_code&daily=sunrise,sunset&timezone=Asia%2FMakassar&forecast_days=1').then(function(r){{return r.json()}}).then(function(j){{
-var a=j[0],b=j[1];function t(x){{return Math.round(x.current.temperature_2m)+'°C · '+wc(x.current.weather_code)}}
-set('wx-wgp',t(a));set('wx-tmc',t(b));set('ear-wx','Waingapu '+t(a));set('wx-sun',a.daily.sunrise[0].slice(11)+' / '+a.daily.sunset[0].slice(11)+' WITA')}}).catch(function(){{set('wx-wgp','–');set('wx-tmc','–');set('wx-sun','–')}});
-fetch('https://open.er-api.com/v6/latest/EUR').then(function(r){{return r.json()}}).then(function(j){{var e=j.rates.IDR,u=j.rates.IDR/j.rates.USD;set('fx','1 € = '+Math.round(e).toLocaleString('{l}')+' IDR · 1 $ = '+Math.round(u).toLocaleString('{l}')+' IDR')}}).catch(function(){{set('fx','–')}});}})();</script>"""
+function sun(lat,lon){{var R=Math.PI/180,w=new Date(Date.now()+288e5),n=Math.round(Date.UTC(w.getUTCFullYear(),w.getUTCMonth(),w.getUTCDate(),12)/864e5+2440587.5-2451545),Js=n-lon/360,M=(357.5291+0.98560028*Js)%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),Lm=(M+C+282.9372)%360,Jt=2451545+Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*Lm*R),sd=Math.sin(Lm*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),h0=Math.acos((Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd))/R;
+function f(J){{var t=new Date((J-2440587.5)*864e5+288e5);return ('0'+t.getUTCHours()).slice(-2)+':'+('0'+t.getUTCMinutes()).slice(-2)}}return f(Jt-h0/360)+' / '+f(Jt+h0/360)+' WITA'}}
+set('wx-sun',sun(-9.656,120.264));
+function wxs(a,b){{function t(x){{return Math.round(x.t)+'°C · '+wc(x.c)}}if(a){{set('wx-wgp',t(a));set('ear-wx','Waingapu '+t(a))}}else set('wx-wgp','–');if(b)set('wx-tmc',t(b));else set('wx-tmc','–')}}
+function fxs(f){{set('fx',f?'1 € = '+Math.round(f.eur).toLocaleString('{l}')+' IDR · 1 $ = '+Math.round(f.usd).toLocaleString('{l}')+' IDR':'–')}}
+function wxDirect(){{fetch('https://api.open-meteo.com/v1/forecast?latitude=-9.656,-9.43&longitude=120.264,119.24&current=temperature_2m,weather_code&daily=sunrise,sunset&timezone=Asia%2FMakassar&forecast_days=1').then(function(r){{return r.json()}}).then(function(j){{wxs({{t:j[0].current.temperature_2m,c:j[0].current.weather_code}},{{t:j[1].current.temperature_2m,c:j[1].current.weather_code}})}}).catch(function(){{wxs(null,null)}})}}
+function fxDirect(){{fetch('https://open.er-api.com/v6/latest/EUR').then(function(r){{return r.json()}}).then(function(j){{fxs({{eur:j.rates.IDR,usd:j.rates.IDR/j.rates.USD}})}}).catch(function(){{fxs(null)}})}}
+fetch('/api/live').then(function(r){{return r.json()}}).then(function(j){{if(j.wgp)wxs(j.wgp,j.tmc);else wxDirect();if(j.sun)set('wx-sun',j.sun[0]+' / '+j.sun[1]+' WITA');if(j.fx)fxs(j.fx);else fxDirect()}}).catch(function(){{wxDirect();fxDirect()}});}})();</script>"""
 
 TOOLS_T = {
     "en": [("data", "Open data on Sumba (CSV, JSON, maps)"), ("distances", "Road distances and driving times"), ("flights", "Flights to Sumba"), ("events", "Events calendar"), ("sumba-in", "Weather month by month"), ("earthquakes", "Earthquakes near Sumba"), ("glossary", "Sumba glossary"), ("faq", "Questions about Sumba")],
@@ -948,7 +955,7 @@ def home(l):
         f'<div class="bi"><time datetime="{iso(a)}">{dt(a).strftime("%d/%m · %H:%M")}</time><a href="{url_of(a,l)}">{esc(a[l]["title"])}</a></div>' for a in briefs[:7]) + "".join(
         f'<div class="bi xtra" hidden><time datetime="{iso(a)}">{dt(a).strftime("%d/%m · %H:%M")}</time><a href="{url_of(a,l)}">{esc(a[l]["title"])}</a></div>' for a in brf_x) + f'<a class="more" href="/{l}/news/">{n["more_news"]} →</a><a class="more" href="/{l}/week/">{WEEK_T[l][0]} →</a></div>'
     rail = f"""<div class="rail">{reader_tools.live_box_plus(live_box(l), l)}<section class="desk"><h2 class="rh">{n["travel_desk"]}</h2>{hl(feat, l, img=True, when=False)}
-<a class="plan" href="/{l}/start/"><b>{n["start"]}</b><span>{pages_start.S[l]["desc"].split(":")[0]}.</span></a></section>{engage.most_read_html(l)}{rail_more(l, rail_x)}</div>"""
+<a class="plan" href="/{l}/start/"><b>{n["start"]}</b><span>{pages_start.S[l]["desc"].split(":")[0]}.</span></a></section>{engage.most_read_html(l)}{wow.recent_box()}{rail_more(l, rail_x)}</div>"""
     s += f"""<main id="main" class="w"><div class="ticker" aria-label="{x["ticker"]}"><b>{x["ticker"]}</b>{ticker}</div>
 <section class="fp" data-bal>{brief_col}{lead}{rail}</section>"""
     # secondary strip: next stories with photos (news first, then guides)
@@ -1118,7 +1125,7 @@ def notfound(l):
 <form action="/{l}/search/" method="get" role="search" style="margin:14px 0"><input type="search" name="q" id="nfq" aria-label="{t[1]}" placeholder="{t[1]}" style="font:inherit;padding:8px;width:min(100%,24em)"> <button class="btnp" type="submit">{x["search"]}</button></form>
 <section id="nfs" data-block="nf-suggest" hidden><h2 class="rh">{t[0]}</h2><ul></ul></section>
 <p><a href="/{l}/">{x["back"]}</a> · <a href="/{l}/start/">{t[2]}</a> · <a href="/{l}/sitemap/">{esc(SMAP[l][0])}</a></p>
-{engage.most_read_html(l)}<div style="margin-top:26px">{subscribe(l, False, None, "404")}</div></div></main>
+{wow.recent_box()}{engage.most_read_html(l)}<div style="margin-top:26px">{subscribe(l, False, None, "404")}</div></div></main>
 <script>(function(){{var w=decodeURIComponent(location.pathname).toLowerCase().split('/').filter(function(x){{return x&&x.length>2&&!/^(en|es|id|index\\.html|404\\.html)$/.test(x)}}).join('-').split(/[^a-z0-9\\u00c0-\\u024f]+/).filter(function(x){{return x.length>2}});if(!w.length)return;
 document.getElementById('nfq').value=w.join(' ');fetch('/{l}/search.json').then(function(r){{return r.json()}}).then(function(ix){{var out=ix.map(function(a){{var h=(a.u+' '+a.t).toLowerCase(),sc=0;w.forEach(function(k){{if(h.indexOf(k)>-1)sc+=k.length}});return [sc,a]}}).filter(function(z){{return z[0]>3}}).sort(function(a,b){{return b[0]-a[0]}}).slice(0,5);
 if(!out.length)return;var s=document.getElementById('nfs'),ul=s.querySelector('ul');out.forEach(function(z){{var li=document.createElement('li'),a=document.createElement('a');a.href=z[1].u;a.textContent=z[1].t;li.appendChild(a);ul.appendChild(li)}});s.hidden=false}}).catch(function(){{}})}})()</script>''' + footer(l)

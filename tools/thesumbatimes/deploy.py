@@ -127,6 +127,15 @@ async function ev(req,env){try{if(req.method!=='POST')return new Response('',{st
  else if(b.k==='q'){const q=clean(b.q).slice(0,40);if(q.length>1){const f=b.n>0?'q':'q0';d[f]=d[f]||{};inc(d[f],q,300)}}
  else return new Response(null,{status:204});
  await env.IMG.put(k,JSON.stringify(d),{expirationTtl:86400*120});return new Response(null,{status:204})}catch(e){return new Response(null,{status:204})}}
+// Front-page live box: weather at both airports, sunrise and sunset, EUR and USD in rupiah. One edge-cached answer for
+// every reader (10 min), so readers' browsers never contact the weather or currency services themselves.
+async function live(req,env,ctx){const H=Object.assign({'content-type':'application/json; charset=utf-8','cache-control':'public, max-age=600','x-robots-tag':'noindex'},SEC);
+ const ck=new Request('https://thesumbatimes.com/api/live?v=1');try{const c=await caches.default.match(ck);if(c)return c}catch(e){}
+ const o={at:new Date().toISOString()};
+ const wx=fetch('https://api.open-meteo.com/v1/forecast?latitude=-9.656,-9.43&longitude=120.264,119.24&current=temperature_2m,weather_code&daily=sunrise,sunset&timezone=Asia%2FMakassar&forecast_days=1').then(r=>r.ok?r.json():null).then(j=>{if(j&&j[0]&&j[1]){o.wgp={t:j[0].current.temperature_2m,c:j[0].current.weather_code};o.tmc={t:j[1].current.temperature_2m,c:j[1].current.weather_code};o.sun=[j[0].daily.sunrise[0].slice(11),j[0].daily.sunset[0].slice(11)]}}).catch(()=>{});
+ const fx=fetch('https://open.er-api.com/v6/latest/EUR').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.rates&&j.rates.IDR&&j.rates.USD)o.fx={eur:j.rates.IDR,usd:j.rates.IDR/j.rates.USD}}).catch(()=>{});
+ await Promise.all([wx,fx]);const R=new Response(JSON.stringify(o),{headers:H});
+ if((o.wgp||o.fx)&&ctx)ctx.waitUntil(caches.default.put(ck,R.clone()).catch(()=>{}));return R}
 async function top(req,env,u,ctx){const l=['en','es','id'].includes(u.searchParams.get('l'))?u.searchParams.get('l'):'en';const ck=new Request(u.origin+'/api/top?l='+l);
  try{const c=await caches.default.match(ck);if(c)return c}catch(e){}
  const tot={};const now=Date.now();const days=[];for(let i=0;i<7;i++)days.push('st/'+new Date(now-i*86400000).toISOString().slice(0,10));
@@ -151,6 +160,7 @@ let SLUGS=null;function slugIndex(){if(!SLUGS){SLUGS={};for(const k in F){const 
 export default{async fetch(req,env,ctx){const u=new URL(req.url);
  if(u.pathname==='/api/ev')return ev(req,env);
  if(u.pathname==='/api/top')return top(req,env,u,ctx);
+ if(u.pathname==='/api/live')return live(req,env,ctx);
  if(u.pathname.startsWith('/api/nl/'))return nl(req,env,u);
  if(u.pathname==='/api/ask')return ask(req,env);
  if(u.pathname==='/api/question')return question(req,env);
