@@ -34,6 +34,20 @@ document.addEventListener('keydown',function(e){if(e.key!=='/'||/input|textarea|
 var dk=false;try{dk=localStorage.getItem('lpx-dark')==='1'}catch(e){}
 function setDark(v){dk=v;document.documentElement.classList.toggle('lpx-d',v);try{localStorage.setItem('lpx-dark',v?'1':'0')}catch(e){}var b=document.getElementById('lpx-dark');if(b)b.textContent=v?'\u2600':'\u263e'}
 var b=document.createElement('button');b.id='lpx-dark';b.type='button';b.title=T('Dark mode','Modo oscuro');b.onclick=function(){setDark(!dk)};document.body.appendChild(b);setDark(dk);
-function scan(){[].forEach.call(document.querySelectorAll('.tw'),enhance)}
+
+// tanda 10: private notes and a reminder date per lead (saved in this browser only), on tables with lead status selects
+function store(){try{return JSON.parse(localStorage.getItem('lpx-notes')||'{}')}catch(e){return {}}}
+function save(o){try{localStorage.setItem('lpx-notes',JSON.stringify(o))}catch(e){}}
+function notes(){var all=store(),today=new Date().toISOString().slice(0,10),due=0;
+ [].forEach.call(document.querySelectorAll('select[data-tok]'),function(sel){var tok=sel.getAttribute('data-tok'),td=sel.closest('td');var n0=all[tok];if(n0&&n0.d&&n0.d<=today)due++;if(!td||td.querySelector('.lpx-nb'))return;
+  var n=all[tok]||{},b=document.createElement('button');b.type='button';b.className='btn sm lpx-nb';b.style.marginLeft='6px';
+  var paint=function(){var x=all[tok]||{};b.textContent=(x.t?'\u270e ':'+ ')+T('Note','Nota')+(x.d?' \u00b7 '+x.d:'');b.style.borderColor=x.d&&x.d<=today?'#c2392b':''};paint();
+  b.onclick=function(){var x=all[tok]||{};var t=prompt(T('Private note for this lead (only in this browser):','Nota privada de este lead (solo en este navegador):'),x.t||'');if(t===null)return;
+   var d=prompt(T('Reminder date (YYYY-MM-DD), empty for none:','Fecha de recordatorio (AAAA-MM-DD), vac\u00edo para ninguna:'),x.d||'');if(d===null)d=x.d||'';d=/^\d{4}-\d\d-\d\d$/.test(d.trim())?d.trim():'';
+   if(!t&&!d)delete all[tok];else all[tok]={t:t,d:d};save(all);paint()};
+  td.appendChild(b)});
+ var bn=document.getElementById('lpx-due');if(due&&!bn){bn=document.createElement('div');bn.id='lpx-due';bn.className='card';bn.style.borderColor='#c2392b';var w=document.querySelector('.wrap');if(w)w.insertBefore(bn,w.children[1]||null)}
+ if(bn)bn.textContent=due?T(due+' lead reminder(s) due today or earlier. Look for the red note buttons.',due+' recordatorio(s) de leads para hoy o antes. Busca los botones de nota en rojo.'):''}
+function scan(){[].forEach.call(document.querySelectorAll('.tw'),enhance);notes()}
 var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(){tm=null;scan()},100)}).observe(document.body,{childList:true,subtree:true});scan();
 })();
