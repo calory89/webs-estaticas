@@ -573,6 +573,7 @@ try { const AI = (await jget(env, 'au/index.json', SITE + '/_s/kolaboro.com/data
   if (AI && AI.v === 1) { const F = [{ loc: SITE + '/projects/sydney-strata/', lastmod: AI.updated }]; for (const g of AI.lgas) for (let i = 1; i <= Math.ceil(g.n / 200); i++) F.push({ loc: SITE + '/projects/sydney-strata-' + g.slug + (i > 1 ? '-' + i : '') + '/', lastmod: AI.updated });
     const all = F.concat(AI.s.map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: AI.updated }))); S['nsw-strata-1'] = all.slice(0, 40000); S['nsw-strata-2'] = all.slice(40000, 80000); } } catch (e) {}
 S['projects-registry'] = ix.concat(RI.s.slice(0, 49000 - ix.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: r[1] }))); } } catch (e) {}   // p50: registry project pages (kbx_rg.js)
+  try { S['registry-ms'] = await (await import('./kbx_p61.js')).msSitemap(env); } catch (e) {}   // p61: the Malaysian register pages in Bahasa Melayu
   try { const P = await import('./kbx_p57.js'); S['business'] = (await P.allUrls(env)).map(loc => ({ loc, lastmod: '2026-12-07' })); } catch (e) {}   // p57: business pages and the Transparency Index Q4 2026
   S.images = (await imageUrls(env, B, NP, ND, pages)).concat(mk.map(i => ({ loc: i.loc, lastmod: i.lastmod, img: [SITE + $q.mp] })));   // n40 R03-05: market pages with the share card they carry
   try { const MP = ((await file(env, $q.mq)) || {}).pages || {}, GL = MP.guides || [], LL = MP.law || [];   // n40 L1: the guides and delay rankings in 7 more languages (kbx_n32t.js), with hreflang

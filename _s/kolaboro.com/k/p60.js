@@ -3,7 +3,7 @@
   'use strict';
   var D = document, W = window, H = D.documentElement;
   if (W.__kp60) return; W.__kp60 = 1;
-  var lang = (H.getAttribute('lang') || 'en').slice(0, 2), main = D.querySelector('main') || D.body;
+  var main = D.querySelector('main') || D.body, lang = ((main.getAttribute && main.getAttribute('lang')) || H.getAttribute('lang') || 'en').slice(0, 2);
   var RM = W.matchMedia && W.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var T = {
     en: { chart: 'Show as chart', table: 'Show as table', expand: 'Full screen', close: 'Close', more: 'Show all', less: 'Show fewer', cite: 'Copy citation', citeOk: 'Citation copied', md: 'Copy as Markdown', units: 'Switch units', found: 'Found on this page', prevS: 'Previous section', nextS: 'Next section', txt: 'Text size', total: 'Total', avg: 'Average', print: 'Print this table', mapIt: 'Open in a map', copied: 'Copied' },
@@ -77,10 +77,10 @@
   safe(function () {
     var art = main.querySelector('.kprj-rg, article.kprj'); var acts = main.querySelector('.kp-acts'); var h1 = main.querySelector('h1'); if (!art || !h1) return;
     var facts = {}; [].forEach.call(art.querySelectorAll('table.kfacts tr'), function (r) { if (r.cells.length === 2) facts[r.cells[0].textContent.trim()] = r.cells[1].textContent.trim(); });
-    var idk = ['Register project number', 'Strata plan', 'BIN', 'Job number', 'Permit number', 'Advertising and sales permit', 'Project code'].filter(function (k) { return facts[k]; })[0];
-    var src = (art.textContent.match(/(KPKT TEDUH|Florida Department of Business and Professional Regulation|DBPR|NYC Department of Buildings|NSW Strata Hub|NSW Land Registry Services)/) || [])[1] || 'official register';
-    var read = (art.textContent.match(/(?:read|checked|Read)\s+(?:on\s+)?(\d{1,2} [A-Z][a-z]{2} \d{4})/) || [])[1] || new Date().toISOString().slice(0, 10);
-    var cite = h1.textContent.replace(/#$/, '').trim() + '. ' + src + (idk ? ', ' + idk.toLowerCase() + ' ' + facts[idk] : '') + '. Read by Kolaboro on ' + read + '. ' + location.href.split('#')[0];
+    var idk = ['Register project number', 'Strata plan', 'Building number (BIN)', 'BIN', 'Job number', 'Permit number', 'Advertising and sales permit', 'Permit iklan dan jualan', 'Project code'].filter(function (k) { return facts[k]; })[0];
+    var s1 = art.querySelector('.ksrc a'), src = (s1 && s1.textContent.replace(/[\u2197\u2196]/g, '').trim()) || (art.textContent.match(/(KPKT TEDUH|TEDUH KPKT|Florida Department of Business and Professional Regulation|DBPR|NYC Department of Buildings|NSW Strata Hub|NSW Land Registry Services)/) || [])[1] || (lang === 'ms' ? 'daftar rasmi' : 'official register');   // the first source on the page names the register
+    var read = (art.textContent.match(/(?:read|checked|Read|dibaca|Dibaca)\s+(?:on\s+|daripada daftar rasmi pada\s+)?(\d{1,2} [A-Z][a-z]{2,3} \d{4})/) || [])[1] || new Date().toISOString().slice(0, 10);
+    var cite = h1.textContent.replace(/#$/, '').trim() + '. ' + src + (idk ? ', ' + idk.toLowerCase() + ' ' + facts[idk].replace(/\s*\(.*$/, '') : '') + (lang === 'ms' ? '. Dibaca oleh Kolaboro pada ' : '. Read by Kolaboro on ') + read + '. ' + location.href.split('#')[0];
     var b = btn(L.cite, function () { copy(cite, L.citeOk); }); if (acts) acts.appendChild(b); else { var box = el('div', { cls: 'kp-acts' }); box.appendChild(b); h1.after(box); }
   });
 

@@ -4,7 +4,7 @@
   'use strict';
   var D = document, W = window, H = D.documentElement;
   if (W.__kp59) return; W.__kp59 = 1;
-  var lang = (H.getAttribute('lang') || 'en').slice(0, 2), rtl = H.getAttribute('dir') === 'rtl';
+  var m0 = D.querySelector('main'), lang = ((m0 && m0.getAttribute('lang')) || H.getAttribute('lang') || 'en').slice(0, 2), rtl = H.getAttribute('dir') === 'rtl';   // <main lang> wins: the Bahasa Melayu register pages keep the English site frame
   var RM = W.matchMedia && W.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var L = {
     en: { tools: 'Table tools', top: 'Back to top', filter: 'Filter this table', rows: 'rows', csv: 'Download CSV', copyT: 'Copy table', copied: 'Copied', linkC: 'Link copied', sortBy: 'Sort by', read: 'min read', recent: 'Recently viewed', clear: 'Clear', print: 'Print', share: 'Share', quote: 'Copy link to this text', keys: 'Keyboard shortcuts', kSearch: 'Search', kTop: 'Back to top', kPrev: 'Previous page', kNext: 'Next page', kHelp: 'This list', close: 'Close', exp: 'Open all', col: 'Close all', onPage: 'On this page', copy: 'Copy' },
