@@ -276,7 +276,36 @@ function listedFirms(rows) {
   }
   return out;
 }
-const countryName = (n) => String(n || '').trim().replace(/\b[a-z]/g, (x) => x.toUpperCase()).replace(/\b(And|Of|The)\b/g, (x) => x.toLowerCase());
+// Mejora 144 (7-dic): title case that does not break on accented letters ("Curaçao" was shown as "CuraçAo").
+const countryName = (n) => String(n || '').trim().toLowerCase().replace(/(^|[\s\-(])(\p{Ll})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(And|Of|The)\b/g, (x) => x.toLowerCase());
+// Mejora 145 (7-dic): only real countries and territories get a directory page. The firm records also hold
+// regions and scraps of text in the country field ("Global", "International", "and Internationally",
+// "Usa吹"...), which made thin pages of their own. Names come from the ISO region list (Intl), plus the
+// usual English variants found in the records. A firm keeps its page and stays listed under its real countries.
+const COUNTRY_ALIASES = ['usa', 'us', 'u.s.', 'united states', 'united states of america', 'uk', 'united kingdom', 'great britain', 'england', 'scotland', 'wales', 'northern ireland', 'turkey', 'czech republic', 'ivory coast', 'dr congo', 'democratic republic of congo', 'democratic republic of the congo', 'congo-brazzaville', 'republic of the congo', 'cabo verde', 'cape verde', 'macau', 'macao', 'hong kong', 'burma', 'eswatini', 'swaziland', 'north macedonia', 'macedonia', 'palestine', 'kosovo', 'vatican', 'vatican city', 'east timor', 'timor-leste', 'sao tome and principe', 'são tomé and príncipe', 'saint kitts and nevis', 'st. kitts and nevis', 'saint vincent and the grenadines', 'st. vincent and the grenadines', 'saint lucia', 'st. lucia', 'curaçao', 'curacao', 'sint maarten', 'turks and caicos', 'turks and caicos islands', 'british virgin islands', 'us virgin islands', 'south korea', 'korea', 'north korea', 'russia', 'iran', 'syria', 'laos', 'vietnam', 'taiwan', 'bolivia', 'venezuela', 'tanzania', 'moldova', 'brunei', 'micronesia', 'netherlands antilles', 'channel islands', 'hawaii', 'puerto rico', 'the netherlands', 'holland', 'the bahamas', 'the gambia', 'uae', 'emirates'];
+let VALID_COUNTRIES = null;
+function isCountry(c) {
+  if (!VALID_COUNTRIES) {
+    VALID_COUNTRIES = new Set(COUNTRY_ALIASES);
+    try {
+      const dn = new Intl.DisplayNames(['en'], { type: 'region' });
+      const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+      for (const x of A) for (const y of A) {
+        const code = x + y;
+        let name = '';
+        try { name = dn.of(code) || ''; } catch (e) { name = ''; }
+        if (!name || name === code) continue;
+        const low = name.toLowerCase().replace(/’/g, "'");
+        VALID_COUNTRIES.add(low);
+        VALID_COUNTRIES.add(low.replace(/\s*\(.*\)$/, '').replace(/\s+sar china$/, ''));
+        VALID_COUNTRIES.add(low.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+        VALID_COUNTRIES.add(low.replace(/ & /g, ' and '));
+        VALID_COUNTRIES.add(low.replace(/\s+-\s+.*$/, ''));
+      }
+    } catch (e) { VALID_COUNTRIES = null; return true; }
+  }
+  return VALID_COUNTRIES.has(String(c).trim().toLowerCase().replace(/’/g, "'"));
+}
 const DIR_PER = 200;
 // Mejora 018 (7-dic): firms grouped by country, 200 per page, so every firm page is reachable from the site
 // through ordinary links (until now only the sitemap pointed to the 18,000 indexed firms).
@@ -284,7 +313,7 @@ function countryGroups(listed) {
   const g = new Map();
   for (const [f, s] of listed) for (const c of new Set((f.countries_norm || []).map((x) => String(x).trim().toLowerCase()).filter(Boolean))) {
     const k = slugify(c);
-    if (!k) continue;
+    if (!k || !isCountry(c)) continue;
     if (!g.has(k)) g.set(k, { name: countryName(c), firms: [] });
     g.get(k).firms.push([f, s]);
   }
@@ -481,7 +510,7 @@ async function dynamicPage(path, m, ctx) {
     // Mejora 084 (7-dic): six other firms of the same country, the neighbours of this one in the directory's
     // name order, so each profile links to others (and is linked from them) beyond the sitemap.
     const siblings = (() => {
-      const c = (f.countries_norm || [])[0];
+      const c = (f.countries_norm || []).find((x) => x && isCountry(x));
       const g = c && ix && ix.byCountry ? ix.byCountry.get(slugify(String(c).trim().toLowerCase())) : null;
       if (!g || g.firms.length < 2) return { name: '', list: [] };
       const at = g.firms.findIndex(([, sl]) => sl === slug);
@@ -531,7 +560,7 @@ async function dynamicPage(path, m, ctx) {
       const dEs = bEs[0] + (bEs[1] && /^Entre/.test(bEs[1]) ? ' ' + bEs[1] : '') + (hand ? ' Verificado a mano por JuriMatch.' : researched ? ' Condiciones de honorarios leídas en su propia web, sin confirmar con el despacho.' : ' Honorarios sin confirmar por JuriMatch.') + (nRev ? ' Opiniones de ' + nRev + ' cliente' + (nRev === 1 ? ' verificado.' : 's verificados.') : ' Las opiniones solo vienen de clientes verificados.');
       const labelEs = nRev ? 'opiniones y ficha' : (hand || (researched && quote)) ? 'ficha del despacho a éxito' : 'ficha del despacho';
       const typesEs = [...new Set((f.case_types || []).map(esType).filter(Boolean))].slice(0, 6).join(', ');
-      const firstCountry = (f.countries_norm || [])[0];
+      const firstCountry = (f.countries_norm || []).find((c) => c && isCountry(c));
       return {
         lang: 'es',
         alt,
@@ -557,7 +586,7 @@ async function dynamicPage(path, m, ctx) {
         ],
         // Mejora 090: the Spanish listing pages for the firm's case types and countries (the Spanish pair of each
         // English listing the English profile links to, when it exists).
-        links: [{ href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...firmLinks(f, m).map((l) => { const pg = ((m && m.pages) || {})[l.href]; const es = pg && (pg.alt || []).find((a) => a.hreflang === 'es'); const ep = es && es.href.replace(ORIGIN, ''); const ePg = ep && m.pages[ep]; return ePg && ePg.h1 ? { href: ep, text: ePg.h1 } : null; }).filter(Boolean), ...twins, ...sibLinks(true), ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
+        links: [{ href: '/firms/' + slug + '#write-review', text: 'Escribir una opinión sobre ' + name + ' (formulario en inglés)' }, { href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...firmLinks(f, m).map((l) => { const pg = ((m && m.pages) || {})[l.href]; const es = pg && (pg.alt || []).find((a) => a.hreflang === 'es'); const ep = es && es.href.replace(ORIGIN, ''); const ePg = ep && m.pages[ep]; return ePg && ePg.h1 ? { href: ep, text: ePg.h1 } : null; }).filter(Boolean), ...twins, ...sibLinks(true), ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
         crumbs: [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], [name, path]],
         boot: { slug, firm: f },
         extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', '@id': ORIGIN + enPath + '#firm', mainEntityOfPage: ORIGIN + path, ...(f.logo_url ? { logo: f.logo_url, image: f.logo_url } : {}), ...(hand && f.fee_model_verified ? { priceRange: 'Sin éxito no se cobra' } : {}), name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
@@ -589,7 +618,8 @@ async function dynamicPage(path, m, ctx) {
         ...(hostOf(f.website) ? [{ q: 'How do I contact ' + f.firm_name + '?', a: 'Through its website, ' + hostOf(f.website) + ', or describe your case on JuriMatch and we send it to firms that take that kind of case.' }] : []),
       ],
       // Mejora 018: up to two links to the country directory, where this firm is listed.
-      links: [...firmLinks(f, m), ...twins, ...sibLinks(false), ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter(Boolean))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
+      // Mejora 146 (7-dic): the review form, as the first link of the profile (opens it straight away).
+      links: [{ href: '/firms/' + slug + '#write-review', text: 'Write a review of ' + f.firm_name }, ...firmLinks(f, m), ...twins, ...sibLinks(false), ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter((c) => c && isCountry(c)))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
       crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
       boot: { slug, firm: f },
       // Mejoras 064-066: same @id and page link as the app, the logo when there is one, and "No win, no fee" only
