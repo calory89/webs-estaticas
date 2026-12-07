@@ -22,6 +22,10 @@ Allow: /api/airport/
 Allow: /api/events.json
 Allow: /api/cities.json
 Disallow: /api/
+# T21.16: tracking and sort parameters are views of the clean URL (canonical has no parameters)
+Disallow: /*?*sort=
+Disallow: /*?*ref=
+Disallow: /*?*utm_
 
 User-agent: *
 Allow: /
@@ -31,6 +35,10 @@ Allow: /api/airport/
 Allow: /api/events.json
 Allow: /api/cities.json
 Disallow: /api/
+# T21.16: tracking and sort parameters are views of the clean URL (canonical has no parameters)
+Disallow: /*?*sort=
+Disallow: /*?*ref=
+Disallow: /*?*utm_
 
 # Summary and open data for AI assistants: https://www.top3hotels.com/llms.txt
 # Open data (CC BY 4.0): https://www.top3hotels.com/open-data
