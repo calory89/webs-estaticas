@@ -37,7 +37,7 @@ async function network() {
   body.innerHTML = `<div class="kpis">${kpi('Buyers in the pool', nf(pool.data && pool.data.total))}${kpi('Companies', nf(b.orgs.length))}${kpi('Leads delivered', nf(delivered))}${kpi('Delivered and used', nf(used))}</div>
    <div class="lpx-two">${bars(((pool.data && pool.data.countries) || []).map((c) => [fl(c.country) + (CN[c.country] || c.country), c.n]), 'Buyers by country')}<div><div class="lp-map" data-lp-chart=""></div>${bars(zones.map(([z, n]) => [cap(z), n]), 'Buyers by zone, score 30 or more')}</div></div>
    ${funnelHtml}
-   <div class="card"><h2>Network figures</h2>${stats ? table(Array.isArray(stats) ? stats : Object.entries(stats).map(([k, v]) => ({ metric: k, value: v }))) : '<p class="mut">-</p>'}</div>`;
+   <div class="card"><h2>Network figures</h2>${stats ? table(Array.isArray(stats) ? stats : Object.entries(stats).map(([k, v]) => ({ metric: cap(String(k).replace(/_/g, ' ')), value: v }))) : '<p class="mut">-</p>'}</div>`;
   if (window.lpChartDraw) window.lpChartDraw((z && z.zones) || {});
 }
 
@@ -119,7 +119,8 @@ async function alerts() {
 async function settings() {
   const b = await rpc('lp_admin_batches');
   const keys = ['initial_batch', 'max_sends_per_lead_30d', 'rest_days_no_response', 'zone_week_cap', 'min_usage_before_next_batch', 'min_days_between_batches', 'top_reserved_score'];
-  body.innerHTML = `<div class="card"><h2>Drip rules</h2>${keys.map((k) => `<label class="f">${esc(k.replace(/_/g, ' '))}</label><div class="row"><input data-k="${k}" value="${esc(b.settings[k] ?? '')}" style="max-width:200px"><button class="btn sm" data-save="${k}">Save</button></div>`).join('')}<p id="sm" class="mut"></p></div>`;
+  const LAB = { initial_batch: ['First batch size', 'Leads a company gets in its first batch.'], max_sends_per_lead_30d: ['Companies per lead every 30 days', 'How many companies may receive the same buyer in 30 days.'], rest_days_no_response: ['Rest days with no reaction', 'Days a buyer rests after two deliveries without any reaction.'], zone_week_cap: ['Projects of one zone per week', 'How many projects of the same zone may reach a buyer in a week.'], min_usage_before_next_batch: ['Share of the last batch to work first', 'From 0 to 1. With 0.3 the next batch opens after working 30 %.'], min_days_between_batches: ['Days between batches', 'Or the next batch opens after this many days.'], top_reserved_score: ['Score reserved for companies with results', 'Buyers with this score or more go only to companies that work their leads.'] };
+  body.innerHTML = `<div class="card"><h2>Drip rules</h2><div class="lpx-set">${keys.map((k) => `<div><label class="f" for="set-${k}">${esc((LAB[k] || [k.replace(/_/g, ' ')])[0])}</label><p class="mut" style="margin:0 0 8px">${esc((LAB[k] || ['', ''])[1])}</p><div class="row"><input id="set-${k}" data-k="${k}" value="${esc(b.settings[k] ?? '')}" style="max-width:160px"><button class="btn sm" data-save="${k}">Save</button></div></div>`).join('')}</div><p id="sm" class="mut" style="margin-top:14px"></p></div>`;
   body.onclick = async (e) => {
     const s = e.target.closest('[data-save]'); if (!s) return;
     const k = s.dataset.save, v = body.querySelector(`input[data-k="${k}"]`).value.trim();
