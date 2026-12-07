@@ -214,3 +214,6 @@ body:not(.lp-page):not(.lp-app)::before{content:"";display:block;height:6px;back
 body:not(.lp-page):not(.lp-app) .wrap{padding-top:34px}
 body:not(.lp-page):not(.lp-app) .card{padding:26px;border-radius:18px}
 .lp-skip2{position:absolute;left:-999px;top:8px;z-index:60;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}.lp-skip2:focus{left:8px}
+
+/* guides print cleanly: no menus, no dark bands */
+@media print{.lp-nav,.lp-footer,.cta,.lp-toc,.lp-prog,.lp-skip2,.lp-rel,.lp-map{display:none!important}.lp-hero{background:none!important;color:#000}.lp-hero h1{color:#000;font-size:28px}.lp-hero .crumb,.lp-hero .crumb a,.lp-hero .mut{color:#333}body{background:#fff}.lp-page .wrap{max-width:none;padding:0}.card{border:0;padding:0}a{color:#000;text-decoration:underline}}
