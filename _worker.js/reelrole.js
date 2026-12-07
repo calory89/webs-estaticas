@@ -55,6 +55,16 @@ const NOINDEX_OK = /^\/(r\/[A-Za-z0-9_-]{2,32}|v\/preview-[a-z0-9-]{2,80})$/;
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const ld = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, '\\u003c') + '</script>';
 const clean = (s) => String(s || '').replace(/\s*[—–]\s*/g, ', ').trim();
+// Names typed all in capitals or all lowercase shown in normal case (same rule as src/lib/names.ts).
+const displayName = (raw) => {
+  const s = String(raw || '').replace(/\s+/g, ' ').trim();
+  const letters = s.replace(/[^\p{L}]/gu, '');
+  if (!letters) return s;
+  const up = letters === letters.toUpperCase() && letters.length > 1;
+  const low = letters === letters.toLowerCase();
+  if (!up && !low) return s;
+  return s.toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, (_m, a, b) => a + b.toUpperCase());
+};
 
 function rewrite(res, { title, description, canonical, robots, ogType, extraHead, status }) {
   const h = new Headers(res.headers);
@@ -153,7 +163,7 @@ export async function render(req, res, u, env, ctx) {
       if (!t || !t.video_url || t.video_approved === false) {
         return rewrite(res, { title: 'Profile not found | ReelRole', robots: 'noindex, follow', canonical: null, status: 404 });
       }
-      const name = clean(t.full_name) || 'ReelRole talent';
+      const name = displayName(clean(t.full_name)) || 'ReelRole talent';
       const role = clean(t.role_title) || 'Professional';
       const place = [t.city, t.country].filter(Boolean).map(clean).join(', ');
       const canonical = ORIGIN + '/v/' + m[1].toLowerCase();
