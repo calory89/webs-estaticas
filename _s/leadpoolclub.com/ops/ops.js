@@ -35,9 +35,10 @@ async function network() {
   const fmax = fsteps.length ? Math.max(...fsteps.map(([, v]) => v)) : 0;
   const funnelHtml = fsteps.length && fmax > 0 ? `<div class="card"><h2>Funnel, last 30 days</h2><div class="lpx-funnel">${fsteps.map(([k, v], i) => { const prev = i ? fsteps[i - 1][1] : 0; return `<div class="lpx-fs"><div class="lpx-fb" style="height:${Math.max(6, (v / fmax) * 120)}px"></div><b>${nf(v)}</b><span>${esc(cap(k.replace(/_/g, ' ')))}</span><em>${i && prev ? (Math.round((v / prev) * 1000) / 10) + ' % of previous' : '&nbsp;'}</em></div>`; }).join('')}</div></div>` : (funnel ? `<div class="card"><h2>Funnel, last 30 days</h2>${table(Array.isArray(funnel) ? funnel : Object.entries(funnel).map(([k, v]) => ({ step: k, value: v })))}</div>` : '');
   body.innerHTML = `<div class="kpis">${kpi('Buyers in the pool', nf(pool.data && pool.data.total))}${kpi('Companies', nf(b.orgs.length))}${kpi('Leads delivered', nf(delivered))}${kpi('Delivered and used', nf(used))}</div>
-   <div class="lpx-two">${bars(((pool.data && pool.data.countries) || []).map((c) => [fl(c.country) + (CN[c.country] || c.country), c.n]), 'Buyers by country')}${bars(zones.map(([z, n]) => [cap(z), n]), 'Buyers by zone, score 30 or more')}</div>
+   <div class="lpx-two">${bars(((pool.data && pool.data.countries) || []).map((c) => [fl(c.country) + (CN[c.country] || c.country), c.n]), 'Buyers by country')}<div><div class="lp-map" data-lp-chart=""></div>${bars(zones.map(([z, n]) => [cap(z), n]), 'Buyers by zone, score 30 or more')}</div></div>
    ${funnelHtml}
    <div class="card"><h2>Network figures</h2>${stats ? table(Array.isArray(stats) ? stats : Object.entries(stats).map(([k, v]) => ({ metric: k, value: v }))) : '<p class="mut">-</p>'}</div>`;
+  if (window.lpChartDraw) window.lpChartDraw((z && z.zones) || {});
 }
 
 async function companies() {

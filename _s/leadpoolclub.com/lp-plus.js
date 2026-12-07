@@ -78,7 +78,7 @@ var LAND=[[[108,-6.75],[108.6,-6.75],[110,-6.9],[110.7,-6.4],[111.5,-6.65],[112.
 [[119.8,-8.45],[120.5,-8.25],[121.3,-8.45],[122.3,-8.6],[122.85,-8.1],[123,-8.3],[122.8,-8.6],[122,-8.75],[121.5,-8.85],[120.9,-8.9],[120.1,-8.8],[119.8,-8.75]],
 [[118.95,-9.55],[119.2,-9.38],[119.95,-9.3],[120.45,-9.6],[120.85,-10],[120.7,-10.25],[120.2,-10.25],[119.6,-9.8],[119,-9.75]]];
 function px(lon){return (lon-108)/15*600}function py(lat){return (-lat-4)/7*280}
-function chartSvg(zs,l){var mx=0,k,s='<svg viewBox="0 0 600 280" role="img" aria-label="'+T[l].chartT+'">';for(k in ZP){if((zs[k]||0)>mx)mx=zs[k]}
+function chartSvg(zs,l){var mx=0,k,s='<svg viewBox="0 0 600 280" aria-label="'+T[l].chartT+'">';for(k in ZP){if((zs[k]||0)>mx)mx=zs[k]}
  [110,115,120].forEach(function(g){s+='<line class="g" x1="'+px(g)+'" y1="0" x2="'+px(g)+'" y2="280"/><text class="gl" x="'+(px(g)+4)+'" y="274">'+g+'\u00b0E</text>'});
  [-5,-10].forEach(function(g){s+='<line class="g" x1="0" y1="'+py(g)+'" x2="600" y2="'+py(g)+'"/><text class="gl" x="5" y="'+(py(g)-5)+'">'+(-g)+'\u00b0S</text>'});
  LAND.forEach(function(p){s+='<polygon class="land" points="'+p.map(function(c){return px(c[0]).toFixed(1)+','+py(c[1]).toFixed(1)}).join(' ')+'"/>'});
