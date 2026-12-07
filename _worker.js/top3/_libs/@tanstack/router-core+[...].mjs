@@ -772,7 +772,7 @@ function readArrayBufferView(value, isDataView) {
 	};
 }
 //#endregion
-//#region node_modules/seroval/dist/write-B_hZaAwC.js
+//#region node_modules/seroval/dist/write-CoFCvNK-.js
 function createSerovalNode(t, i, s, c, m, p, e, a, f, b, o, l) {
 	if (c === void 0 && m === void 0 && p === void 0 && e === void 0 && a === void 0 && f === void 0 && b === void 0 && o === void 0 && l === void 0) return {
 		t,
@@ -2034,12 +2034,15 @@ function serializeSequence(ctx, node) {
 	if (size > 0) {
 		ctx.base.stack.push(id);
 		let result = serializeSequenceItem(ctx, id, 0, items[0]);
+		let lastDeferred = result === "";
 		for (let i = 1, item; i < size; i++) {
 			item = serializeSequenceItem(ctx, id, i, items[i]);
-			result += (item && result && ",") + item;
+			result += "," + item;
+			lastDeferred = item === "";
 		}
 		ctx.base.stack.pop();
-		if (result) return "{__SEROVAL_SEQUENCE__:!0,v:[" + result + "],t:" + +node.s + ",d:" + +node.l + "}";
+		if (lastDeferred) result += ",";
+		return "{__SEROVAL_SEQUENCE__:!0,v:[" + result + "],t:" + +node.s + ",d:" + +node.l + "}";
 	}
 	return "{__SEROVAL_SEQUENCE__:!0,v:[],t:-1,d:0}";
 }

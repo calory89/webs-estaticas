@@ -1,5 +1,5 @@
 import { A as TEMPORAL_TYPE_NAME, C as SerovalDeserializationError, D as SerovalPluginValidationError, E as SerovalMissingPluginError, F as isStream, I as resolvePlugins, L as sequenceToIterator, M as deserializeString, N as getReference, O as SerovalUnsupportedNodeError, P as isSequence, R as streamToAsyncIterable, S as SerovalDepthLimitError, T as SerovalMissingInstanceError, _ as SYM_ASYNC_ITERATOR, b as SYM_TO_STRING_TAG, d as decodeArrayBuffer, f as getTypedArrayConstructor, g as SYMBOL_REF, h as PROMISE_CONSTRUCTOR, j as createSequence, k as Stream, m as ERROR_CONSTRUCTOR, p as CONSTANT_VAL, v as SYM_IS_CONCAT_SPREADABLE, w as SerovalMalformedNodeError, x as SerovalConflictedNodeIdError, y as SYM_ITERATOR } from "./@tanstack/router-core+[...].mjs";
-//#region node_modules/seroval/dist/read-B3lBprVF.js
+//#region node_modules/seroval/dist/read-kweiqV4t.js
 function isValidKey(key) {
 	switch (key) {
 		case "constructor":
@@ -35,6 +35,7 @@ function applyObjectFlag(obj, flag) {
 var DEFAULT_DEPTH_LIMIT = 1e3;
 var MAX_REGEXP_PROPERTY_ESCAPES = 32;
 var REGEXP_PROPERTY_ESCAPE = /\\[pP]\{/g;
+var REGEXP_EMOJI_ESCAPE = /\\p\{RGI_Emoji/g;
 function createBaseDeserializerContext(options) {
 	const maxBase64Length = options.maxBase64Length ?? DEFAULT_MAX_BASE64_LENGTH;
 	if (!Number.isSafeInteger(maxBase64Length) || maxBase64Length < 0) throw new RangeError("maxBase64Length must be a non-negative safe integer");
@@ -105,16 +106,26 @@ function assignStringProperty(object, key, value) {
 		writable: true
 	});
 }
+var SYM_NONE = Symbol();
+function validatePropertyValue(key, value) {
+	if (value.t === 28 && key !== SYM_ITERATOR || value.t === 30 && key !== SYM_ASYNC_ITERATOR) throw new SerovalMalformedNodeError(value);
+}
 function assignProperty(ctx, depth, object, key, value) {
-	if (typeof key === "string") assignStringProperty(object, deserializeString(key), deserialize$1(ctx, depth, value));
-	else {
+	if (typeof key === "string") {
+		validatePropertyValue(SYM_NONE, value);
+		assignStringProperty(object, deserializeString(key), deserialize$1(ctx, depth, value));
+	} else {
 		const actual = deserialize$1(ctx, depth, key);
 		switch (typeof actual) {
 			case "string":
+				validatePropertyValue(SYM_NONE, value);
 				assignStringProperty(object, actual, deserialize$1(ctx, depth, value));
 				break;
 			case "symbol":
-				if (isValidSymbol(actual)) object[actual] = deserialize$1(ctx, depth, value);
+				if (isValidSymbol(actual)) {
+					validatePropertyValue(actual, value);
+					object[actual] = deserialize$1(ctx, depth, value);
+				}
 				break;
 			default: throw new SerovalMalformedNodeError(key);
 		}
@@ -155,7 +166,8 @@ function deserializeRegExp(ctx, node) {
 		if (/[uv]/.test(String(node.m))) {
 			const escapes = source.match(REGEXP_PROPERTY_ESCAPE);
 			if (escapes) {
-				ctx.base.regexpPropertyEscapes -= escapes.length;
+				const emoji = source.match(REGEXP_EMOJI_ESCAPE);
+				ctx.base.regexpPropertyEscapes -= escapes.length + (emoji ? emoji.length * 15 : 0);
 				if (ctx.base.regexpPropertyEscapes < 0) throw new SerovalMalformedNodeError(node);
 			}
 		}
@@ -226,7 +238,14 @@ function deserializePromise(ctx, depth, node) {
 	return result;
 }
 function deserializeBoxed(ctx, depth, node) {
-	return assignIndexedValue(ctx, node.i, Object(deserialize$1(ctx, depth, node.f)));
+	const value = deserialize$1(ctx, depth, node.f);
+	switch (typeof value) {
+		case "boolean":
+		case "number":
+		case "string":
+		case "bigint": return assignIndexedValue(ctx, node.i, Object(value));
+		default: throw new SerovalMalformedNodeError(node.f);
+	}
 }
 function getPluginFieldChecks(node, validate) {
 	const info = node.s;
