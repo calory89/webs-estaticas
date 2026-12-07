@@ -195,3 +195,16 @@ html.lpx-d .lp-app #body>p.mut:only-child{background:linear-gradient(100deg,#132
 .lp-map svg .lv{fill:#ffd2b8;font-weight:600}.lp-map svg a:hover .dot{fill:#fff}
 .lp-map-note{font-size:12px;color:#8fb0db;margin:6px 4px 0;text-align:right}
 @media (max-width:600px){.lp-map svg .lb{font-size:17px}.lp-map svg .gl{font-size:13px}.lp-map{padding:10px 10px 6px}}
+
+/* guides index and in-page menu of tools */
+.lp-page .wrap.lp-index{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px}
+.lp-index>.card{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.lp-index>.card h2{font-size:20px;line-height:1.2;margin:0}.lp-index>.card h2 a{color:var(--ink);text-decoration:none}.lp-index>.card:hover h2 a{color:var(--sea)}
+.lp-index>.card:first-child{grid-column:1/-1;background:var(--chart);border:0;padding:30px}.lp-index>.card:first-child h2{font-size:clamp(24px,3vw,34px)}.lp-index>.card:first-child h2 a{color:#fff}.lp-index>.card:first-child .mut{color:#c6d6ec;font-size:16px}
+.lp-index>.cta,.lp-index>p{grid-column:1/-1}
+@media (max-width:700px){.lp-page .wrap.lp-index{grid-template-columns:1fr}}
+.lp-toc{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;position:sticky;top:57px;z-index:5;background:var(--bg);scrollbar-width:none}
+.lp-toc::-webkit-scrollbar{display:none}
+.lp-toc a{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600;color:var(--ink2);text-decoration:none}.lp-toc a:hover{border-color:var(--sea);color:var(--sea)}
+.lp-page .card[id]{scroll-margin-top:118px}
+@media (max-width:860px){.lp-toc{top:86px}}
