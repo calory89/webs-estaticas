@@ -208,3 +208,8 @@ html.lpx-d .lp-app #body>p.mut:only-child{background:linear-gradient(100deg,#132
 .lp-toc a{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600;color:var(--ink2);text-decoration:none}.lp-toc a:hover{border-color:var(--sea);color:var(--sea)}
 .lp-page .card[id]{scroll-margin-top:118px}
 @media (max-width:860px){.lp-toc{top:86px}}
+.lp-app .tab[data-k=alerts]::before{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a6 6 0 016 6v4.500l2 3.500H4l2-3.500V8a6 6 0 016-6zm-2.500 16h5a2.500 2.500 0 01-5 0z'/%3E%3C/svg%3E")}
+/* lead pages (unsubscribe, interest, survey): a tide line on top, calm and centred */
+body:not(.lp-page):not(.lp-app)::before{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--lagoon),var(--sea) 70%,var(--coral))}
+body:not(.lp-page):not(.lp-app) .wrap{padding-top:34px}
+body:not(.lp-page):not(.lp-app) .card{padding:26px;border-radius:18px}
