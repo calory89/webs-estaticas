@@ -3,6 +3,194 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'living',
+ 'slug': 'east-sumba-six-puskesmas-blud-health-centres-2026',
+ 'slugs': {'es': 'sumba-oriental-seis-puskesmas-blud-centros-salud-2026', 'id': 'sumba-timur-enam-puskesmas-blud-2026'},
+ 'date': '2026-12-08',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'image': {'ai': False,
+           'credit': 'Wybe',
+           'license': 'CC BY 3.0',
+           'license_url': 'https://creativecommons.org/licenses/by/3.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:ZiekenhuisPajetiSoemba.JPG',
+           'w': 1280,
+           'h': 960,
+           'caption': {'en': 'File photo: a hospital courtyard in Pajeti near Waingapu, 2008. It is not a Puskesmas '
+                             'and does not show the centres in this story. Photo: Wybe, CC BY 3.0.',
+                       'es': 'Foto de archivo: patio de un hospital en Pajeti, cerca de Waingapu, 2008. No es un '
+                             'Puskesmas ni muestra los centros de esta noticia. Foto: Wybe, CC BY 3.0.',
+                       'id': 'Foto arsip: halaman rumah sakit di Pajeti dekat Waingapu, 2008. Foto ini bukan Puskesmas '
+                             'dan tidak menunjukkan puskesmas dalam berita ini. Foto: Wybe, CC BY 3.0.'}},
+ 'keywords': {'en': ['Puskesmas East Sumba',
+                     'BLUD health centres Sumba',
+                     'Waingapu health centre',
+                     'Sumba healthcare 2026',
+                     'East Sumba regent health'],
+              'es': ['Puskesmas Sumba Oriental',
+                     'centros de salud BLUD Sumba',
+                     'centro de salud Waingapu',
+                     'sanidad en Sumba 2026'],
+              'id': ['Puskesmas BLUD Sumba Timur',
+                     'Puskesmas Waingapu',
+                     'layanan kesehatan Sumba Timur 2026',
+                     'Bupati Umbu Lili Pekuwali Puskesmas']},
+ 'en': {'title': 'East Sumba readies six health centres for new BLUD status',
+        'dek': "The regent said on 4 December that six clinics come first; none of the regency's 24 Puskesmas holds "
+               'BLUD status yet.',
+        'answer': 'East Sumba has begun turning Puskesmas (community health centres) into BLUD, regional public '
+                  'service agencies. Regent Umbu Lili Pekuwali said on 4 December 2026 that six centres are first: '
+                  'Waingapu Town, Kambaniru, Kawangu, Lewa, Melolo and Pehunga Lodu. None of the 24 Puskesmas holds '
+                  'BLUD status yet, Waingapu.Com reported on 7 December 2026.',
+        'keys': ['Six Puskesmas are first in line: Waingapu Town, Kambaniru, Kawangu, Lewa, Melolo and Pehunga Lodu.',
+                 'The regent spoke on Friday 4 December 2026; preparation and assistance are under way.',
+                 'East Sumba has 24 Puskesmas and, as of December 2026, none holds BLUD status.',
+                 'The aim is more flexible management of money, staff and supplies, and faster supply of health '
+                 'workers, medicines and equipment.',
+                 'The report gives no date, budget or change to fees, hours or services.'],
+        'visitors': 'Nothing in the report changes how a Puskesmas works for visitors at present. Carry any medicine you '
+                    'need, check opening hours locally and read our travel safety and health guide before you go.',
+        'faq': [['What is a BLUD Puskesmas?',
+                 'BLUD stands for Badan Layanan Umum Daerah, a regional public service agency. Waingapu.Com describes '
+                 "the status as a different way of managing a health centre's finances, staff and operating needs, "
+                 'still under regional government supervision.'],
+                ['How many health centres does East Sumba have?',
+                 'The regency has 24 Puskesmas, and as of December 2026 none holds BLUD status, according to '
+                 'Waingapu.Com.']],
+        'body': '<p>East Sumba is preparing to change how its public health centres are run. The regency government '
+                'has started turning Puskesmas (community health centres) into BLUD, short for Badan Layanan Umum '
+                'Daerah, a regional public service agency. Six centres are in the first stage, Waingapu.Com reported '
+                'on 7 December 2026. Times are WITA (UTC+8).</p><h2>Which six health centres are first</h2><p>Regent '
+                'Umbu Lili Pekuwali named them in his office on the afternoon of Friday 4 December 2026: Waingapu '
+                'Town, Kambaniru, Kawangu, Lewa, Melolo and Pehunga Lodu. He said preparation and assistance for the '
+                'six are under way. The regency has 24 Puskesmas, and as of December 2026 none of them holds BLUD '
+                "status, according to the report. The longer-term plan is for all of the regency's first-level "
+                'government health facilities to make the change.</p><h2>What the new status is meant to do</h2><p>The '
+                'report says the change is meant to alter how each centre handles its finances, staff and operating '
+                'needs, with more room to manage resources according to local conditions. The regional government '
+                'hopes the new model will speed up the supply of health workers, medicines and medical equipment, '
+                'which until now have had to pass through a centralised budgeting process. The centres stay under '
+                'regional government supervision, and the change is expected to go together with better quality and '
+                'reach of health services.</p><h2>What has not been reported</h2><p>Waingapu.Com gives no date for the '
+                'switch, no budget, no list of the legal steps still needed and no change to fees, opening hours or '
+                "services. This is a single-outlet report of the regent's statement, and the process is described as "
+                'in progress, not finished.</p><h2>What it means for visitors, residents and investors</h2><p>For '
+                'visitors, nothing in the report changes how a Puskesmas works at present. Before you travel, read our <a '
+                'href="/en/getting-here/sumba-travel-safety-health/">travel safety and health guide</a> and the page '
+                'on <a href="/en/places/waingapu-town/">Waingapu</a>. For residents of the six catchment areas, the '
+                'change could matter for the supply of medicines and staff, but only if it is carried out, and no '
+                'timetable exists yet. For investors and health-service operators, it shows how the regency wants to '
+                'manage basic care; watch for a regulation or a start date. See also our <a '
+                'href="/en/living/east-sumba-targets-end-of-aids-tb-malaria-malaria-rate-0-84/">earlier report on East '
+                "Sumba's disease elimination plan</a>.</p>"},
+ 'es': {'title': 'Sumba Oriental prepara seis centros de salud para ser BLUD',
+        'dek': 'El regente dijo el 4 de diciembre que seis centros van primero; ninguno de los 24 Puskesmas de la '
+               'regencia es BLUD todavía.',
+        'answer': 'Sumba Oriental ha empezado a convertir sus Puskesmas (centros de salud comunitarios) en BLUD, '
+                  'organismos regionales de servicio público. El regente Umbu Lili Pekuwali dijo el 4 de diciembre de '
+                  '2026 que seis centros van primero: Waingapu Ciudad, Kambaniru, Kawangu, Lewa, Melolo y Pehunga '
+                  'Lodu. Ninguno de los 24 Puskesmas es BLUD todavía, informó Waingapu.Com el 7 de diciembre de 2026.',
+        'keys': ['Seis Puskesmas van primero: Waingapu Ciudad, Kambaniru, Kawangu, Lewa, Melolo y Pehunga Lodu.',
+                 'El regente habló el viernes 4 de diciembre de 2026; la preparación y el acompañamiento están en '
+                 'marcha.',
+                 'Sumba Oriental tiene 24 Puskesmas y, a diciembre de 2026, ninguno tiene estatus BLUD.',
+                 'El objetivo es gestionar con más flexibilidad el dinero, el personal y los suministros, y acelerar '
+                 'la llegada de personal sanitario, medicinas y equipos.',
+                 'La información no da fecha, presupuesto ni cambios en tarifas, horarios o servicios.'],
+        'visitors': 'Nada en la información cambia actualmente cómo funciona un Puskesmas para los visitantes. Lleva la '
+                    'medicación que necesites, confirma los horarios en el lugar y lee nuestra guía de seguridad y '
+                    'salud antes de viajar.',
+        'faq': [['¿Qué es un Puskesmas BLUD?',
+                 'BLUD significa Badan Layanan Umum Daerah, un organismo regional de servicio público. Waingapu.Com '
+                 'describe el estatus como otra forma de gestionar las finanzas, el personal y las necesidades de '
+                 'funcionamiento de un centro de salud, siempre bajo la supervisión del gobierno regional.'],
+                ['¿Cuántos centros de salud tiene Sumba Oriental?',
+                 'La regencia tiene 24 Puskesmas y, a diciembre de 2026, ninguno tiene estatus BLUD, según '
+                 'Waingapu.Com.']],
+        'body': '<p>Sumba Oriental se prepara para cambiar la forma de gestionar sus centros de salud públicos. El '
+                'gobierno de la regencia ha empezado a convertir los Puskesmas (centros de salud comunitarios) en '
+                'BLUD, siglas de Badan Layanan Umum Daerah, un organismo regional de servicio público. Seis centros '
+                'forman la primera fase, informó Waingapu.Com el 7 de diciembre de 2026. Las horas son WITA '
+                '(UTC+8).</p><h2>Cuáles son los seis primeros centros</h2><p>El regente, Umbu Lili Pekuwali, los '
+                'nombró en su despacho la tarde del viernes 4 de diciembre de 2026: Waingapu Ciudad, Kambaniru, '
+                'Kawangu, Lewa, Melolo y Pehunga Lodu. Dijo que la preparación y el acompañamiento de los seis están '
+                'en marcha. La regencia tiene 24 Puskesmas y, a diciembre de 2026, ninguno tiene estatus BLUD, según '
+                'la información. El plan a más largo plazo es que todos los centros de salud públicos de primer nivel '
+                'de la regencia hagan el cambio.</p><h2>Para qué sirve el nuevo estatus</h2><p>Según la información, '
+                'el cambio busca modificar cómo cada centro gestiona sus finanzas, su personal y sus necesidades de '
+                'funcionamiento, con más margen para manejar los recursos según las condiciones locales. El gobierno '
+                'regional espera que el nuevo modelo acelere el suministro de personal sanitario, medicamentos y '
+                'equipos médicos, que hasta ahora debían pasar por un proceso de presupuesto centralizado. Los centros '
+                'siguen bajo la supervisión del gobierno regional, y se espera que el cambio vaya de la mano de una '
+                'mejor calidad y alcance de los servicios de salud.</p><h2>Lo que no se ha '
+                'informado</h2><p>Waingapu.Com no da fecha para el cambio, ni presupuesto, ni los trámites legales que '
+                'faltan, ni cambios en tarifas, horarios o servicios. Es una información de un solo medio sobre lo '
+                'dicho por el regente, y el proceso se describe como en marcha, no terminado.</p><h2>Qué significa '
+                'para visitantes, residentes e inversores</h2><p>Para los visitantes, nada en la información cambia '
+                'cómo funciona actualmente un Puskesmas. Antes de viajar, lee nuestra <a '
+                'href="/es/getting-here/es-seguro-viajar-a-sumba-salud-malaria/">guía de seguridad y salud</a> y la '
+                'página de <a href="/es/places/waingapu-town/">Waingapu</a>. Para los residentes de las seis zonas, el '
+                'cambio podría influir en el suministro de medicinas y personal, pero solo si se lleva a cabo, y '
+                'todavía no hay calendario. Para inversores y operadores de servicios de salud, muestra cómo quiere '
+                'gestionar la regencia la atención básica; conviene vigilar un reglamento o una fecha de inicio. Mira '
+                'también nuestra <a '
+                'href="/es/living/sumba-oriental-quiere-eliminar-sida-tuberculosis-malaria-tasa-0-84/">información '
+                'anterior sobre el plan de eliminación de enfermedades de Sumba Oriental</a>.</p>'},
+ 'id': {'title': 'Sumba Timur siapkan 6 Puskesmas jadi BLUD, target 24 unit',
+        'dek': 'Bupati menyebut pada 4 Desember enam Puskesmas jadi tahap pertama; belum ada dari 24 Puskesmas di '
+               'Sumba Timur yang berstatus BLUD.',
+        'answer': 'Sumba Timur mulai mengubah status Puskesmas menjadi BLUD, Badan Layanan Umum Daerah. Bupati Umbu '
+                  'Lili Pekuwali menyebut pada 4 Desember 2026 bahwa enam Puskesmas menjadi prioritas tahap pertama: '
+                  'Kota Waingapu, Kambaniru, Kawangu, Lewa, Melolo, dan Pehunga Lodu. Dari 24 Puskesmas, belum ada '
+                  'yang berstatus BLUD, lapor Waingapu.Com pada 7 Desember 2026.',
+        'keys': ['Enam Puskesmas tahap pertama: Kota Waingapu, Kambaniru, Kawangu, Lewa, Melolo, dan Pehunga Lodu.',
+                 'Bupati menyampaikannya pada Jumat 4 Desember 2026; persiapan dan pendampingan sedang berjalan.',
+                 'Sumba Timur punya 24 Puskesmas dan hingga Desember 2026 belum ada yang berstatus BLUD.',
+                 'Tujuannya pengelolaan dana, tenaga, dan perbekalan yang lebih leluasa, serta pemenuhan tenaga '
+                 'kesehatan, obat, dan alat yang lebih cepat.',
+                 'Laporan tidak menyebut tanggal, anggaran, atau perubahan tarif, jam buka, dan layanan.'],
+        'visitors': 'Laporan itu tidak mengubah cara kerja Puskesmas bagi wisatawan saat ini. Bawa obat yang Anda '
+                    'perlukan, pastikan jam buka di lokasi, dan baca panduan keamanan dan kesehatan kami sebelum '
+                    'berangkat.',
+        'faq': [['Apa itu Puskesmas BLUD?',
+                 'BLUD adalah singkatan dari Badan Layanan Umum Daerah. Waingapu.Com menggambarkan status ini sebagai '
+                 'pola pengelolaan keuangan, SDM, dan kebutuhan operasional Puskesmas yang berbeda, tetap di bawah '
+                 'pengawasan pemerintah daerah.'],
+                ['Berapa jumlah Puskesmas di Sumba Timur?',
+                 'Sumba Timur memiliki 24 Puskesmas dan hingga Desember 2026 belum ada yang berstatus BLUD, menurut '
+                 'Waingapu.Com.']],
+        'body': '<p>Sumba Timur bersiap mengubah cara pengelolaan pusat kesehatan masyarakat milik pemerintah. '
+                'Pemerintah kabupaten mulai memproses perubahan status Puskesmas menjadi BLUD, singkatan dari Badan '
+                'Layanan Umum Daerah. Enam Puskesmas menjadi prioritas tahap pertama, lapor Waingapu.Com pada 7 '
+                'Desember 2026. Jam ditulis dalam WITA (UTC+8).</p><h2>Enam Puskesmas tahap pertama</h2><p>Bupati Umbu '
+                'Lili Pekuwali menyebutkan nama-namanya di ruang kerjanya pada Jumat sore, 4 Desember 2026: Puskesmas '
+                'Kota Waingapu, Kambaniru, Kawangu, Lewa, Melolo, dan Pehunga Lodu. Ia mengatakan persiapan dan '
+                'pendampingan untuk keenamnya sedang berjalan. Sumba Timur memiliki 24 Puskesmas, dan hingga Desember '
+                '2026 belum ada satu pun yang berstatus BLUD, menurut laporan itu. Rencana jangka panjangnya, seluruh '
+                'fasilitas kesehatan tingkat pertama milik pemerintah daerah diharapkan ikut berubah.</p><h2>Tujuan '
+                'status BLUD</h2><p>Menurut laporan itu, perubahan ini dimaksudkan mengubah pola pengelolaan keuangan, '
+                'sumber daya manusia, dan kebutuhan operasional tiap Puskesmas, dengan keleluasaan lebih besar '
+                'mengelola sumber daya sesuai kondisi di lapangan. Pemerintah daerah berharap pola baru ini '
+                'mempercepat pemenuhan tenaga kesehatan, obat-obatan, dan alat kesehatan yang selama ini harus melalui '
+                'mekanisme penganggaran terpusat. Puskesmas tetap berada dalam pengawasan pemerintah daerah, dan '
+                'perubahan ini diharapkan sejalan dengan peningkatan kualitas dan jangkauan layanan '
+                'kesehatan.</p><h2>Yang belum dilaporkan</h2><p>Waingapu.Com tidak menyebut tanggal peralihan, '
+                'anggaran, tahapan hukum yang masih diperlukan, atau perubahan tarif, jam buka, dan layanan. Ini '
+                'laporan satu media tentang pernyataan bupati, dan prosesnya digambarkan masih berjalan, belum '
+                'selesai.</p><h2>Apa artinya bagi wisatawan, warga, dan investor</h2><p>Bagi wisatawan, laporan itu '
+                'tidak mengubah cara kerja Puskesmas saat ini. Sebelum berangkat, baca <a '
+                'href="/id/getting-here/keamanan-dan-kesehatan-wisata-sumba/">panduan keamanan dan kesehatan</a> kami '
+                'dan halaman <a href="/id/places/waingapu-town/">Waingapu</a>. Bagi warga di enam wilayah layanan, '
+                'perubahan ini bisa berpengaruh pada pasokan obat dan tenaga, tetapi hanya jika benar dijalankan, dan '
+                'belum ada jadwal. Bagi investor dan pelaku layanan kesehatan, ini menunjukkan arah pengelolaan '
+                'layanan dasar kabupaten; pantau peraturan atau tanggal mulai. Baca juga <a '
+                'href="/id/living/sumba-timur-bertekad-eliminasi-aids-tbc-malaria-api-0-84/">laporan kami sebelumnya '
+                'tentang rencana eliminasi penyakit di Sumba Timur</a>.</p>'},
+ 'sources': [['Waingapu.Com: Pemkab Sumba Timur Siapkan 6 Puskesmas Jadi BLUD, Targetkan Seluruh 24 Unit '
+              'Bertransformasi (7 Dec 2026)',
+              'https://www.waingapu.com/pemkab-sumba-timur-siapkan-6-puskesmas-jadi-blud-targetkan-seluruh-24-unit-bertransformasi/']]},
 {'section': 'news',
  'slug': 'waingapu-ksop-christmas-new-year-sea-safety-campaign-2026',
  'slugs': {'es': 'ksop-waingapu-campana-seguridad-maritima-navidad-ano-nuevo-2026',
@@ -11,7 +199,6 @@ BRIEFS = [
  'time': '07:20',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'img_key': 'waingapu-port-drug-checks-ferry-passengers',
  'image': {'ai': False,
            'credit': 'Herry Wibowo81',
