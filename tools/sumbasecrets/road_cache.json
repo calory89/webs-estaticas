@@ -1,0 +1,576 @@
+{
+"brotherhood-hill": {
+"at": "-9.67398,120.29623",
+"km": {
+"TMC": 177.1,
+"WGP": 3.6,
+"base": 146.5,
+"tambolaka": 175.4,
+"waibakul": 114.0,
+"waikabubak": 137.6,
+"waingapu": 6.7
+},
+"snap": 61,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"deri-kambajawa": {
+"at": "-9.61756,119.64548",
+"km": {
+"TMC": 70.2,
+"WGP": 108.0,
+"base": 39.6,
+"tambolaka": 68.5,
+"waibakul": 7.1,
+"waikabubak": 30.7,
+"waingapu": 101.9
+},
+"snap": 46,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"gallubakul-tomb": {
+"at": "-9.62195,119.56607",
+"km": {
+"TMC": 63.0,
+"WGP": 120.7,
+"base": 34.4,
+"tambolaka": 61.4,
+"waibakul": 7.0,
+"waikabubak": 23.6,
+"waingapu": 114.6
+},
+"snap": 24,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"harunda-waterfall": {
+"at": "-9.56479,119.85587",
+"km": {
+"TMC": 116.4,
+"WGP": 101.7,
+"base": 78.4,
+"tambolaka": 114.7,
+"waibakul": 53.3,
+"waikabubak": 76.9,
+"waingapu": 95.5
+},
+"snap": 1403,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"kapulit-beach": {
+"at": "-9.35987,119.56700",
+"km": {
+"TMC": 53.9,
+"WGP": 122.2,
+"base": 8.6,
+"tambolaka": 52.4,
+"waibakul": 40.7,
+"waikabubak": 55.7,
+"waingapu": 116.0
+},
+"snap": 2189,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"karendi-beach": {
+"at": "-9.37700,119.42818",
+"km": {
+"TMC": 31.8,
+"WGP": 170.8,
+"base": 24.3,
+"tambolaka": 30.3,
+"waibakul": 60.3,
+"waikabubak": 47.9,
+"waingapu": 164.6
+},
+"snap": 1995,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"kolam-jodoh-waterfall": {
+"at": "-9.81055,119.78883",
+"km": {
+"TMC": 130.8,
+"WGP": 83.3,
+"base": 100.2,
+"tambolaka": 129.1,
+"waibakul": 67.7,
+"waikabubak": 91.3,
+"waingapu": 77.1
+},
+"snap": 735,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"konda-beach": {
+"at": "-9.77796,119.66349",
+"km": {
+"TMC": 97.1,
+"WGP": 147.6,
+"base": 68.4,
+"tambolaka": 95.4,
+"waibakul": 33.7,
+"waikabubak": 57.6,
+"waingapu": 141.4
+},
+"snap": 490,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"lapopu-waterfall": {
+"at": "-9.67832,119.49298",
+"km": {
+"TMC": 62.7,
+"WGP": 133.2,
+"base": 46.7,
+"tambolaka": 61.0,
+"waibakul": 22.8,
+"waikabubak": 23.2,
+"waingapu": 127.0
+},
+"snap": 1544,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"lenang-beach": {
+"at": "-9.38797,119.74912",
+"km": {
+"TMC": 75.1,
+"WGP": 96.5,
+"base": 29.9,
+"tambolaka": 73.7,
+"waibakul": 61.9,
+"waikabubak": 76.9,
+"waingapu": 90.4
+},
+"snap": 18,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"londa-lima-beach": {
+"at": "-9.59250,120.22940",
+"km": {
+"TMC": 177.8,
+"WGP": 19.3,
+"base": 107.3,
+"tambolaka": 176.1,
+"waibakul": 114.8,
+"waikabubak": 138.3,
+"waingapu": 13.2
+},
+"snap": 151,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"maloba-beach": {
+"at": "-9.76297,119.61820",
+"km": {
+"TMC": 97.8,
+"WGP": 148.3,
+"base": 69.2,
+"tambolaka": 96.1,
+"waibakul": 34.5,
+"waikabubak": 58.3,
+"waingapu": 142.1
+},
+"snap": 1396,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"mamboro-savanna": {
+"at": "-9.38440,119.54020",
+"km": {
+"TMC": 45.3,
+"WGP": 147.9,
+"base": 1.4,
+"tambolaka": 43.8,
+"waibakul": 37.4,
+"waikabubak": 47.1,
+"waingapu": 141.7
+},
+"snap": 31,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"mananga-beach": {
+"at": "-9.37703,119.53667",
+"km": {
+"TMC": 46.1,
+"WGP": 147.9,
+"base": 1.5,
+"tambolaka": 44.7,
+"waibakul": 37.5,
+"waikabubak": 47.9,
+"waingapu": 141.7
+},
+"snap": 163,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"mandorak-beach": {
+"at": "-9.49860,118.95449",
+"km": {
+"TMC": 41.4,
+"WGP": 210.7,
+"base": 84.1,
+"tambolaka": 39.7,
+"waibakul": 100.3,
+"waikabubak": 74.6,
+"waingapu": 204.5
+},
+"snap": 89,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"marosi-beach": {
+"at": "-9.76237,119.31461",
+"km": {
+"TMC": 69.8,
+"WGP": 166.9,
+"base": 76.4,
+"tambolaka": 68.1,
+"waibakul": 56.5,
+"waikabubak": 28.9,
+"waingapu": 160.7
+},
+"snap": 21,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"matayangu-waterfall": {
+"at": "-9.67329,119.50470",
+"km": {
+"TMC": 62.1,
+"WGP": 132.6,
+"base": 46.1,
+"tambolaka": 60.4,
+"waibakul": 22.2,
+"waikabubak": 22.6,
+"waingapu": 126.4
+},
+"snap": 971,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"napu-valley": {
+"at": "-9.39504,119.92855",
+"km": {
+"TMC": 140.0,
+"WGP": 69.4,
+"base": 57.7,
+"tambolaka": 138.3,
+"waibakul": 77.0,
+"waikabubak": 100.6,
+"waingapu": 63.3
+},
+"snap": 97,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"padadita-beach": {
+"at": "-9.64110,120.28110",
+"km": {
+"TMC": 173.9,
+"WGP": 7.3,
+"base": 143.3,
+"tambolaka": 172.2,
+"waibakul": 110.9,
+"waikabubak": 134.5,
+"waingapu": 3.2
+},
+"snap": 54,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"pasola-wanokaka": {
+"at": "-9.72054,119.45254",
+"km": {
+"TMC": 56.1,
+"WGP": 146.2,
+"base": 62.7,
+"tambolaka": 54.4,
+"waibakul": 35.7,
+"waikabubak": 15.2,
+"waingapu": 140.0
+},
+"snap": 51,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"pasunga-village": {
+"at": "-9.58777,119.57497",
+"km": {
+"TMC": 61.3,
+"WGP": 117.1,
+"base": 30.7,
+"tambolaka": 59.6,
+"waibakul": 6.6,
+"waikabubak": 21.9,
+"waingapu": 110.9
+},
+"snap": 3,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"pero-beach": {
+"at": "-9.60751,118.98635",
+"km": {
+"TMC": 43.7,
+"WGP": 213.1,
+"base": 86.5,
+"tambolaka": 42.0,
+"waibakul": 102.6,
+"waikabubak": 76.9,
+"waingapu": 206.9
+},
+"snap": 79,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"prai-ijing": {
+"at": "-9.62866,119.46095",
+"km": {
+"TMC": 47.4,
+"WGP": 132.5,
+"base": 45.9,
+"tambolaka": 45.7,
+"waibakul": 22.0,
+"waikabubak": 7.9,
+"waingapu": 126.3
+},
+"snap": 14,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"prailiu-village": {
+"at": "-9.65913,120.27668",
+"km": {
+"TMC": 172.5,
+"WGP": 5.6,
+"base": 141.9,
+"tambolaka": 170.8,
+"waibakul": 109.4,
+"waikabubak": 133.0,
+"waingapu": 2.1
+},
+"snap": 24,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"praiyawang-rende": {
+"at": "-9.93560,120.66996",
+"km": {
+"TMC": 239.9,
+"WGP": 64.2,
+"base": 209.3,
+"tambolaka": 238.2,
+"waibakul": 176.9,
+"waikabubak": 200.5,
+"waingapu": 69.5
+},
+"snap": 4,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"puru-kambera": {
+"at": "-9.48493,120.13265",
+"km": {
+"TMC": 170.1,
+"WGP": 38.9,
+"base": 87.8,
+"tambolaka": 168.4,
+"waibakul": 107.0,
+"waikabubak": 130.6,
+"waingapu": 32.7
+},
+"snap": 154,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"ratenggaro": {
+"at": "-9.62959,119.00041",
+"km": {
+"TMC": 46.9,
+"WGP": 216.2,
+"base": 89.6,
+"tambolaka": 45.2,
+"waibakul": 105.8,
+"waikabubak": 80.0,
+"waingapu": 210.0
+},
+"snap": 167,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"rua-beach": {
+"at": "-9.76228,119.41624",
+"km": {
+"TMC": 59.4,
+"WGP": 156.5,
+"base": 66.0,
+"tambolaka": 57.7,
+"waibakul": 46.1,
+"waikabubak": 18.6,
+"waingapu": 150.4
+},
+"snap": 179,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"tanggedu-waterfall": {
+"at": "-9.57510,120.09010",
+"km": {
+"TMC": 180.7,
+"WGP": 56.3,
+"base": 98.4,
+"tambolaka": 179.0,
+"waibakul": 117.6,
+"waikabubak": 141.2,
+"waingapu": 50.2
+},
+"snap": 1107,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"tarimbang-bay": {
+"at": "-9.97390,119.94917",
+"km": {
+"TMC": 167.5,
+"WGP": 94.3,
+"base": 136.9,
+"tambolaka": 165.8,
+"waibakul": 104.4,
+"waikabubak": 128.0,
+"waingapu": 88.1
+},
+"snap": 180,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"tarung-village": {
+"at": "-9.63234,119.40754",
+"km": {
+"TMC": 40.6,
+"WGP": 138.4,
+"base": 47.9,
+"tambolaka": 39.0,
+"waibakul": 28.0,
+"waikabubak": 0.9,
+"waingapu": 132.3
+},
+"snap": 19,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"waigalli-village": {
+"at": "-9.70740,119.45440",
+"km": {
+"TMC": 54.5,
+"WGP": 144.6,
+"base": 61.1,
+"tambolaka": 52.8,
+"waibakul": 34.1,
+"waikabubak": 13.7,
+"waingapu": 138.4
+},
+"snap": 60,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"waimarang-waterfall": {
+"at": "-9.96871,120.60280",
+"km": {
+"TMC": 248.5,
+"WGP": 72.8,
+"base": 217.9,
+"tambolaka": 246.8,
+"waibakul": 185.5,
+"waikabubak": 209.0,
+"waingapu": 78.1
+},
+"snap": 530,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"wainyapu": {
+"at": "-9.63099,119.00769",
+"km": {
+"TMC": 56.4,
+"WGP": 206.8,
+"base": 99.1,
+"tambolaka": 54.7,
+"waibakul": 96.3,
+"waikabubak": 70.6,
+"waingapu": 200.6
+},
+"snap": 186,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"wairinding-hill": {
+"at": "-9.67946,120.10005",
+"km": {
+"TMC": 147.2,
+"WGP": 31.4,
+"base": 116.6,
+"tambolaka": 145.5,
+"waibakul": 84.1,
+"waikabubak": 107.7,
+"waingapu": 25.3
+},
+"snap": 174,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"walakiri-beach": {
+"at": "-9.62861,120.42751",
+"km": {
+"TMC": 192.7,
+"WGP": 17.0,
+"base": 162.1,
+"tambolaka": 191.0,
+"waibakul": 129.6,
+"waikabubak": 153.2,
+"waingapu": 22.3
+},
+"snap": 105,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"wanggameti": {
+"at": "-10.11644,120.23623",
+"km": {
+"TMC": 253.0,
+"WGP": 77.3,
+"base": 222.4,
+"tambolaka": 251.3,
+"waibakul": 189.9,
+"waikabubak": 213.5,
+"waingapu": 82.6
+},
+"snap": 4120,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"watu-maladong": {
+"at": "-9.71406,119.10297",
+"km": {
+"TMC": 51.8,
+"WGP": 204.2,
+"base": 113.7,
+"tambolaka": 50.1,
+"waibakul": 93.8,
+"waikabubak": 66.2,
+"waingapu": 198.0
+},
+"snap": 869,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"weekacura-waterfall": {
+"at": "-9.59514,119.33214",
+"km": {
+"TMC": 31.2,
+"WGP": 148.9,
+"base": 58.4,
+"tambolaka": 29.6,
+"waibakul": 38.5,
+"waikabubak": 12.8,
+"waingapu": 142.7
+},
+"snap": 53,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"weekuri-lagoon": {
+"at": "-9.49109,118.95983",
+"km": {
+"TMC": 41.3,
+"WGP": 210.6,
+"base": 84.0,
+"tambolaka": 39.6,
+"waibakul": 100.2,
+"waikabubak": 74.5,
+"waingapu": 204.5
+},
+"snap": 118,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+},
+"wunga-village": {
+"at": "-9.37630,119.94040",
+"km": {
+"TMC": 143.6,
+"WGP": 70.0,
+"base": 61.3,
+"tambolaka": 142.0,
+"waibakul": 80.6,
+"waikabubak": 104.2,
+"waingapu": 63.9
+},
+"snap": 64,
+"t": "waingapu@-9.64967,120.26375|waikabubak@-9.63556,119.41005|tambolaka@-9.42422,119.24479|waibakul@-9.62162,119.59867|TMC@-9.40970,119.24450|WGP@-9.66920,120.30200|base@-9.37716,119.54607"
+}
+}

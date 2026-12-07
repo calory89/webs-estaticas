@@ -212,3 +212,6 @@ EXTRA_UI3 = {
  "pl_routes_t": "How to get here",
  "pl_area_t": "More in this area",
 }
+
+from ui4 import EXTRA_UI4
+EXTRA_UI3.update(EXTRA_UI4)  # 7-dic-2026

@@ -67,7 +67,7 @@ G("watu-bella-beach", "marosi-beach", "Watu Bella Beach (Pantai Watubela), Lambo
 <h2>Lokasi</h2><p>Menurut Merahputih, pantai ini berada di Desa Patiala Bawa, Kecamatan Lamboya, sekitar satu jam dari Waikabubak atau 1 jam 45 menit dari Bandara Tambolaka.</p>
 <h2>Tips</h2><ul><li>Warga sering menawarkan kelapa muda segar.</li><li>Pesisir selatan menghadap Samudra Hindia; perhatikan ombak sebelum berenang.</li><li>Gabungkan dengan Pantai Marosi dan kampung-kampung di Lamboya.</li></ul>""" + SRC_ID(("Merahputih (2018)", "https://www.merahputih.com/post/read/pantai-watubela-sepotong-surga-di-sumba-barat")),
    "faq": [["Di mana Pantai Watubela?", "Di Desa Patiala Bawa, Kecamatan Lamboya, Sumba Barat."]]}),
-G("pasola-2027", "pasola-wanokaka", "Pasola 2027: expected dates, locations and how the schedule is set",
+G("pasola-2027", "pasola-wanokaka", "Pasola 2027: expected dates, places and how dates are set",
   "When is Pasola 2027 in Sumba? How the dates are set, the expected February and March windows, the 2026 schedule for reference, and how to plan your trip.",
   """<p>The Pasola, the mounted spear-throwing ritual of West and Southwest Sumba, is the most searched event on the island. <b>The official 2027 dates have not been announced yet.</b> We will publish them here as soon as they are confirmed. Until then, this page explains how the dates are set and how to plan.</p>
 <h2>When Pasola usually happens</h2><p>Pasola takes place in February and March. The exact days are decided by the Marapu priests (rato) according to the traditional calendar and the appearance of the nyale sea worms on the beaches. In recent years local governments have announced the schedule in advance to help visitors, but it can still change.</p>

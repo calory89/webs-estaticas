@@ -19,6 +19,11 @@ for _p in PLACES:
 GALLERY.update(MAMBORO_GAL)
 for _l, _m in TR6.items():  # hand translations for the six extra languages
     for _en, _tx in _m.items(): translate.CACHE[translate.key(_l, _en)] = _tx
+from ui4 import EXTRA_UI4 as _U4
+from ui4_id import UI4_ID, MONTH_T_ID  # 7-dic-2026: native Indonesian for new interface strings and month titles
+for _k, _tx in UI4_ID.items(): translate.CACHE[translate.key("id", _U4[_k])] = _tx
+from months import MONTHS as _MO
+for _i, _tx in MONTH_T_ID.items(): translate.CACHE[translate.key("id", _MO[_i]["t"])] = _tx
 
 NEW = ["it", "zh", "ja", "ko", "ru", "pt"]
 LANGS = HAND + NEW
@@ -91,15 +96,16 @@ for g in guides4.GUIDES4 + guides5.GUIDES5:
     GUIDES_ALL.append(ng)
 # ---- batch 6 (23-nov-2026): 100 guides; English kept in the Worker, other languages' bodies go to KV (DATA) to stay under the 3 MB limit ----
 import guides6_data, guides6a, guides6b, guides6c, hashlib as _hl
-import guides7, guides8, guides9
-GUIDES6 = guides6_data.GUIDES6D + guides6a.GUIDES6A + guides6b.GUIDES6B + guides6c.GUIDES6C + guides7.GUIDES7 + guides8.GUIDES8 + guides9.GUIDES9
+import guides7, guides8, guides9, guides10
+from id_native import IDN  # 7-dic-2026: Indonesian written natively for five existing guides
+GUIDES6 = guides6_data.GUIDES6D + guides6a.GUIDES6A + guides6b.GUIDES6B + guides6c.GUIDES6C + guides7.GUIDES7 + guides8.GUIDES8 + guides9.GUIDES9 + guides10.GUIDES10
 KV6 = []
 for g in GUIDES6:
     e = {"t": g["t"], "d": g["d"], "b": g["b"], "faq": g["faq"]}
     ng = {"s": g["s"], "img": g["img"], "en": e, "kv": 1}
     if g.get("rt"): ng["rt"] = g["rt"]
     for l in LANGS[1:]:
-        if l == "id" and g.get("id_native"): tr = g["id_native"]  # Indonesian written natively, not machine translated
+        if l == "id" and (g.get("id_native") or IDN.get(g["s"])): tr = g.get("id_native") or IDN[g["s"]]  # Indonesian written natively, not machine translated
         else:
             tr = tr_tree(dict(e, b=_parts(e["b"])), l)
             if isinstance(tr.get("b"), list): tr = dict(tr, b="".join(tr["b"]))
@@ -120,6 +126,8 @@ for l in LANGS:
     pls = [(p, {**p["en"], **p.get(l, {})}) for p in PLACES]
     _pl[l] = {"t": src["t"], "d": src["d"], "b": native.build(l, pls, UI[l], src), "faq": src["faq"]}
 GUIDES_ALL.append(_pl)
+for _g in GUIDES_ALL:  # native Indonesian for guides kept inside the Worker
+    if _g["s"] in IDN and not _g.get("kv"): _g["id"] = dict(IDN[_g["s"]])
 TOWNS_ALL = {}
 for s, e in TOWNS_TXT.items():
     TOWNS_ALL[s] = {"en": e}
@@ -142,6 +150,19 @@ data = {"langs": LANGS, "lname": LNAME, "tl": TIMES_LANG, "ui": UI, "ui2": UI2, 
         "guides": GUIDES_ALL, "credits": CREDITS, "rtxt": REGION_TXT, "rslug": REGION_SLUG, "cslug": CAT_SLUG, "ctxt": CAT_TXT, "season": SEASON,
         "gallery": GALLERY, "airports": AIRPORTS, "regions": json.load(open("regions.json")), "indexnow": "5f0c3b7e9a2d4c18b6e1a7f3d9c2e0b4",
         "built": datetime.date.today().isoformat(), "ver": datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H%M%S"), "nbase": NEAR_BASE, "svc": json.load(open("osm_services.json")), "climate": json.load(open("climate.json")), "months": MONTHS_ALL, "near": NEAR, "videos": VIDEOS, "vmeta": VIDEO_META}
+# ---- 7-dic-2026: data for the extra module ----
+import re as _re7
+from pasola import PASOLA
+try:
+    from id_places import IDP
+except ImportError:
+    IDP = {}
+data["x"] = {"pasola": PASOLA, "idp": IDP,
+             "sunset": [p["s"] for p in PLACES if _re7.search(r"sunset", p["en"]["t"] + " " + p["en"]["tip"], _re7.I)],  # places our own text recommends for sunset
+             "feat": ["sumba-travel-guide", "pasola-2027", "pasola-without-a-tour", "bali-to-sumba", "itinerary-7-days", "things-to-do-in-sumba"]}
+from road import road_table  # real road km (OpenStreetMap routing), cached in road_cache.json
+data["x"]["road"] = road_table([(p["s"], p["ll"]) for p in PLACES], [(t["s"], t["ll"]) for t in TOWNS] + [(a["code"], a["ll"]) for a in AIRPORTS] + [("base", NEAR_BASE["ll"])])
+assert len(data["x"]["road"]) >= len(PLACES) - 2, "road distances missing"
 # ---- real lastmod per page: date changes only when that page's content changes ----
 import hashlib, os
 _lm = json.load(open("lastmod.json")) if os.path.exists("lastmod.json") else {}
@@ -155,6 +176,7 @@ for g in GUIDES_ALL: _stamp(f"/guide/{g['s']}/", g)
 json.dump(_lm, open("lastmod.json", "w"), indent=0, sort_keys=True)
 data["mod"] = {k: v[1] for k, v in _lm.items()}
 tpl = open("worker.tpl.js").read()
+tpl = tpl.replace("/*__X__*/", open("worker_x.js").read())  # 7-dic-2026: extra module (Pasola band, guides hub, compare, road routes, stats)
 out = tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 open("worker.js", "w").write(out)
 print("worker.js", len(out.encode()), "bytes,", len(LANGS), "languages,", len(PLACES), "places,", len(GUIDES_ALL), "guides")
