@@ -80,7 +80,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,648 chosen listings (51% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,649 chosen listings (51% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

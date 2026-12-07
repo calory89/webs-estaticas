@@ -9,7 +9,7 @@ List last changed 21 November 2026. Jump to the homes
 
 3 homes from €130,900 median €159,600
 
-RealHunt lists 3 houses for sale in the Czech Republic today, priced from €130,900 to €179,700. The cheapest costs €130,900: [Maintained brick house with a heat pump and garden in Lomnička near Plesná, Cheb](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), in Lomnička (120 m², 1 bedroom). The median price is €159,600 (€1,464/m²), against €99,900 (€905/m²) for the 1648 homes on RealHunt in 39 countries.
+RealHunt lists 3 houses for sale in the Czech Republic today, priced from €130,900 to €179,700. The cheapest costs €130,900: [Maintained brick house with a heat pump and garden in Lomnička near Plesná, Cheb](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), in Lomnička (120 m², 1 bedroom). The median price is €159,600 (€1,464/m²), against €99,900 (€905/m²) for the 1649 homes on RealHunt in 39 countries.
 
 Homes
 3
@@ -29,15 +29,15 @@ Median size
 Top score
 85
 
-Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Czech+Republic)
 
-- [Score 85€130,900Maintained brick house with a heat pump and garden in Lomnička near Plesná, ChebLomnička, Karlovy Vary region120 m² · 1 bed · €1,091/m² · 16 days on RealHuntAsking 3,182,000 CZK (about €130,900).](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k)
-- [Score 84€159,600Renovated single-storey house with a 50 m² terrace and big gardenČastohostice, Vysočina region109 m² · 3 bed · €1,464/m² · 15 days on RealHuntAsking 3,900,000 CZK (about €159,600), a private sale with no agency.](https://realhunt.co/deal/cz-castohostice-renovated-four-room-house-big-garden-160k)
-- [Score 77€179,700Bright flat with two long balconies and a view over the old town of LitoměřiceLitoměřice, Ústí nad Labem region61 m² · 1 bed · €2,946/m² · 15 days on RealHuntCommunity fee not statedAsking 4,390,000 CZK (about €179,700).](https://realhunt.co/deal/cz-litomerice-two-balcony-flat-old-town-view-180k)
+- [Score 85€130,900Maintained brick house with a heat pump and garden in Lomnička near Plesná, ChebLomnička, Karlovy Vary region120 m² · 1 bed · €1,091/m² · 17 days on RealHuntAsking 3,182,000 CZK (about €130,900).](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k)
+- [Score 84€159,600Renovated single-storey house with a 50 m² terrace and big gardenČastohostice, Vysočina region109 m² · 3 bed · €1,464/m² · 16 days on RealHuntAsking 3,900,000 CZK (about €159,600), a private sale with no agency.](https://realhunt.co/deal/cz-castohostice-renovated-four-room-house-big-garden-160k)
+- [Score 77€179,700Bright flat with two long balconies and a view over the old town of LitoměřiceLitoměřice, Ústí nad Labem region61 m² · 1 bed · €2,946/m² · 16 days on RealHuntCommunity fee not statedAsking 4,390,000 CZK (about €179,700).](https://realhunt.co/deal/cz-litomerice-two-balcony-flat-old-town-view-180k)
 
 ### Compare the 3 homes, cheapest first
 

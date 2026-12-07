@@ -11,11 +11,11 @@ List last changed 29 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€54,029Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, QuebecBelleterre, Quebec174 m² · 4 bed · €311/m² · 8 days on RealHunt](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k)
-- [Cheapest€55,842Updated 2-bed houseBulyea, Saskatchewan62 m² · 2 bed · €901/m² · 74 days on RealHunt](https://realhunt.co/deal/bulyea-55842)
-- [Most space for the money€90,400Big family house with sea views over the Strait of CansoMulgrave, Nova Scotia215 m² · 3 bed · €420/m² · 62 days on RealHunt](https://realhunt.co/deal/ca-mulgrave-90k-623450)
+- [Best scoreNew€54,029Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, QuebecBelleterre, Quebec174 m² · 4 bed · €311/m² · 9 days on RealHunt](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k)
+- [Cheapest€55,842Updated 2-bed houseBulyea, Saskatchewan62 m² · 2 bed · €901/m² · 75 days on RealHunt](https://realhunt.co/deal/bulyea-55842)
+- [Most space for the money€90,400Big family house with sea views over the Strait of CansoMulgrave, Nova Scotia215 m² · 3 bed · €420/m² · 63 days on RealHunt](https://realhunt.co/deal/ca-mulgrave-90k-623450)
 
-RealHunt lists 19 houses for sale in Canada today, priced from €54,029 to €190,700. The cheapest costs €54,029: [Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, Quebec](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k), in Belleterre (174 m², 4 bedrooms). The median price is €99,323 (€930/m²), against €99,900 (€905/m²) for the 1648 homes on RealHunt in 39 countries.
+RealHunt lists 19 houses for sale in Canada today, priced from €54,029 to €190,700. The cheapest costs €54,029: [Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, Quebec](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k), in Belleterre (174 m², 4 bedrooms). The median price is €99,323 (€930/m²), against €99,900 (€905/m²) for the 1649 homes on RealHunt in 39 countries.
 Can you buy here? Read this first
 Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied.
 
@@ -45,7 +45,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -53,25 +53,25 @@ Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/canada/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Canada)
 
-- [Score 93New€54,029Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, QuebecBelleterre, Quebec174 m² · 4 bed · €311/m² · 8 days on RealHuntThis move-in ready house in the village of Belleterre is ready for new owners to move in now.](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k)
-- [Score 90€123,400Updated five-bedroom house with a bathroom for every bedroomTwillingate, Newfoundland203 m² · 5 bed · €608/m² · 16 days on RealHuntAsking C$194,000 (about €123,400), under €610 per m².](https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k)
-- [Score 88New€62,901Seaside 3-bedroom house with new roof and large shed in Rivière-au-Tonnerre, QuebecRivière-au-Tonnerre, Minganie-Basse-Côte-Nord85 m² · 3 bed · €740/m² · 7 days on RealHuntThis 85 m2 house has 3 bedrooms and 2 bathrooms, with the option to create up to 5 bedrooms.](https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k)
-- [Score 88€124,000Freshly painted three-bedroom house with ocean viewsHillsburn, Nova Scotia106 m² · 3 bed · €1,170/m² · 16 days on RealHuntAsking C$194,900 (about €124,000) for a three-bedroom house of about 106 m² on a hillside plot in Hillsburn, a shore village on the Bay of Fundy…](https://realhunt.co/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k)
-- [Score 87New€127,654Renovated 3-bedroom house with open plan kitchen and landSaint-Fabien, Quebec163 m² · 3 bed · €783/m² · 8 days on RealHuntThis renovated house has had several recent renovations, including the kitchen and ground-floor flooring.](https://realhunt.co/deal/ca-saint-fabien-renovated-bright-house-heat-pump-128k)
-- [Score 87€159,000Character 1888 house with harbour views and a koi pond gardenPictou, Nova Scotia171 m² · 3 bed · €930/m² · 16 days on RealHuntAsking C$249,900 (about €159,000) for a white wooden house of about 171 m², built in 1888 in the preserved old town of Pictou, with views over the…](https://realhunt.co/deal/ca-pictou-ns-1888-house-harbour-views-koi-pond-250k)
-- [Score 86€127,100Cottage-style house with a new kitchen near the waterfrontPictou, Nova Scotia132 m² · 3 bed · €963/m² · 18 days on RealHuntAsking C$199,900 (about €127,100) for a white cottage-style house of about 132 m² in the heart of Pictou, a historic harbour town on the…](https://realhunt.co/deal/ca-pictou-ns-cottage-new-kitchen-200k)
-- [Score 85€140,000Updated character house with a wood stove and workshopLiverpool, Nova Scotia155 m² · 3 bed · €903/m² · 16 days on RealHuntAsking C$220,000 (about €140,000) for a 1935 house of about 155 m², a few minutes from downtown Liverpool, a harbour town on Nova Scotia's South…](https://realhunt.co/deal/ca-liverpool-ns-updated-character-house-workshop-220k)
-- [Score 82€190,700Four-bed heritage house with tin ceilings and flower gardens in downtown SummersideSummerside, Prince Edward Island156 m² · 4 bed · €1,222/m² · 16 days on RealHuntAsking C$299,900 (about €190,700).](https://realhunt.co/deal/ca-summerside-pe-heritage-house-tin-ceilings-300k)
-- [Score 82€190,700Four-bedroom house on about five acresSaint Andrews, New Brunswick150 m² · 4 bed · €1,271/m² · 18 days on RealHuntAsking C$299,900 (about €190,700) for a white house of about 150 m² on roughly five acres at the edge of Saint Andrews, a well-known coastal…](https://realhunt.co/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k)
-- [Score 94€86,962Updated 2-bed houseGlace Bay, Nova Scotia124 m² · 2 bed · €701/m² · 74 days on RealHunt124 m² (1,334 sq ft), 2 bed, 1 bath.](https://realhunt.co/deal/glace-bay-86962)
-- [Score 92€90,400Big family house with sea views over the Strait of CansoMulgrave, Nova Scotia215 m² · 3 bed · €420/m² · 62 days on RealHuntA well-kept 1949 house in Mulgrave, Nova Scotia, with three bedrooms, 1.5 baths and beautiful views over the Strait of Canso.](https://realhunt.co/deal/ca-mulgrave-90k-623450)
-- [Score 88€55,842Updated 2-bed houseBulyea, Saskatchewan62 m² · 2 bed · €901/m² · 74 days on RealHunt62 m² (672 sq ft), 2 bed, 1 bath, built 1957.](https://realhunt.co/deal/bulyea-55842)
-- [Score 88€68,327Updated 2-bed houseAvonlea, Saskatchewan77 m² · 2 bed · €887/m² · 74 days on RealHunt77 m² (824 sq ft), 2 bed, 1 bath, built 1926.](https://realhunt.co/deal/avonlea-68327)
-- [Score 86€99,500Acadian coast house with 4 bedrooms and a new bathroomGrande-Anse, New Brunswick107 m² · 4 bed · €930/m² · 62 days on RealHuntA 1.5-storey house of about 107 m² in Grande-Anse on New Brunswick's Acadian coast, by the Bay of Chaleur.](https://realhunt.co/deal/ca-grande-anse-99k-148091)
-- [Score 86€93,111Renovated 2-bed houseAstle, New Brunswick94 m² · 2 bed · €991/m² · 74 days on RealHunt94 m² (1,016 sq ft), 2 bed, 1 bath.](https://realhunt.co/deal/astle-93111)
-- [Score 85€99,323Move-in ready 2-bed houseShearstown, Newfoundland79 m² · 2 bed · €1,257/m² · 74 days on RealHunt79 m² (855 sq ft), 2 bed, 1 bath, built 1945.](https://realhunt.co/deal/shearstown-99323)
-- [Score 85€99,323Updated 2-bed houseMinto, New Brunswick83 m² · 2 bed · €1,197/m² · 74 days on RealHunt83 m² (896 sq ft), 2 bed, 1 bath.](https://realhunt.co/deal/minto-99323)
-- [Score 81€92,552Updated 2-bed houseHughes Brook, Newfoundland62 m² · 2 bed · €1,493/m² · 74 days on RealHunt62 m² (672 sq ft), 2 bed, 1 bath, built 1962.](https://realhunt.co/deal/hughes-brook-92552)
+- [Score 93New€54,029Move-in ready 4-bedroom house with garage and land in Belleterre, Témiscamingue, QuebecBelleterre, Quebec174 m² · 4 bed · €311/m² · 9 days on RealHuntThis move-in ready house in the village of Belleterre is ready for new owners to move in now.](https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k)
+- [Score 90€123,400Updated five-bedroom house with a bathroom for every bedroomTwillingate, Newfoundland203 m² · 5 bed · €608/m² · 17 days on RealHuntAsking C$194,000 (about €123,400), under €610 per m².](https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k)
+- [Score 88New€62,901Seaside 3-bedroom house with new roof and large shed in Rivière-au-Tonnerre, QuebecRivière-au-Tonnerre, Minganie-Basse-Côte-Nord85 m² · 3 bed · €740/m² · 8 days on RealHuntThis 85 m2 house has 3 bedrooms and 2 bathrooms, with the option to create up to 5 bedrooms.](https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k)
+- [Score 88€124,000Freshly painted three-bedroom house with ocean viewsHillsburn, Nova Scotia106 m² · 3 bed · €1,170/m² · 17 days on RealHuntAsking C$194,900 (about €124,000) for a three-bedroom house of about 106 m² on a hillside plot in Hillsburn, a shore village on the Bay of Fundy…](https://realhunt.co/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k)
+- [Score 87New€127,654Renovated 3-bedroom house with open plan kitchen and landSaint-Fabien, Quebec163 m² · 3 bed · €783/m² · 9 days on RealHuntThis renovated house has had several recent renovations, including the kitchen and ground-floor flooring.](https://realhunt.co/deal/ca-saint-fabien-renovated-bright-house-heat-pump-128k)
+- [Score 87€159,000Character 1888 house with harbour views and a koi pond gardenPictou, Nova Scotia171 m² · 3 bed · €930/m² · 17 days on RealHuntAsking C$249,900 (about €159,000) for a white wooden house of about 171 m², built in 1888 in the preserved old town of Pictou, with views over the…](https://realhunt.co/deal/ca-pictou-ns-1888-house-harbour-views-koi-pond-250k)
+- [Score 86€127,100Cottage-style house with a new kitchen near the waterfrontPictou, Nova Scotia132 m² · 3 bed · €963/m² · 19 days on RealHuntAsking C$199,900 (about €127,100) for a white cottage-style house of about 132 m² in the heart of Pictou, a historic harbour town on the…](https://realhunt.co/deal/ca-pictou-ns-cottage-new-kitchen-200k)
+- [Score 85€140,000Updated character house with a wood stove and workshopLiverpool, Nova Scotia155 m² · 3 bed · €903/m² · 17 days on RealHuntAsking C$220,000 (about €140,000) for a 1935 house of about 155 m², a few minutes from downtown Liverpool, a harbour town on Nova Scotia's South…](https://realhunt.co/deal/ca-liverpool-ns-updated-character-house-workshop-220k)
+- [Score 82€190,700Four-bed heritage house with tin ceilings and flower gardens in downtown SummersideSummerside, Prince Edward Island156 m² · 4 bed · €1,222/m² · 17 days on RealHuntAsking C$299,900 (about €190,700).](https://realhunt.co/deal/ca-summerside-pe-heritage-house-tin-ceilings-300k)
+- [Score 82€190,700Four-bedroom house on about five acresSaint Andrews, New Brunswick150 m² · 4 bed · €1,271/m² · 19 days on RealHuntAsking C$299,900 (about €190,700) for a white house of about 150 m² on roughly five acres at the edge of Saint Andrews, a well-known coastal…](https://realhunt.co/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k)
+- [Score 94€86,962Updated 2-bed houseGlace Bay, Nova Scotia124 m² · 2 bed · €701/m² · 75 days on RealHunt124 m² (1,334 sq ft), 2 bed, 1 bath.](https://realhunt.co/deal/glace-bay-86962)
+- [Score 92€90,400Big family house with sea views over the Strait of CansoMulgrave, Nova Scotia215 m² · 3 bed · €420/m² · 63 days on RealHuntA well-kept 1949 house in Mulgrave, Nova Scotia, with three bedrooms, 1.5 baths and beautiful views over the Strait of Canso.](https://realhunt.co/deal/ca-mulgrave-90k-623450)
+- [Score 88€55,842Updated 2-bed houseBulyea, Saskatchewan62 m² · 2 bed · €901/m² · 75 days on RealHunt62 m² (672 sq ft), 2 bed, 1 bath, built 1957.](https://realhunt.co/deal/bulyea-55842)
+- [Score 88€68,327Updated 2-bed houseAvonlea, Saskatchewan77 m² · 2 bed · €887/m² · 75 days on RealHunt77 m² (824 sq ft), 2 bed, 1 bath, built 1926.](https://realhunt.co/deal/avonlea-68327)
+- [Score 86€99,500Acadian coast house with 4 bedrooms and a new bathroomGrande-Anse, New Brunswick107 m² · 4 bed · €930/m² · 63 days on RealHuntA 1.5-storey house of about 107 m² in Grande-Anse on New Brunswick's Acadian coast, by the Bay of Chaleur.](https://realhunt.co/deal/ca-grande-anse-99k-148091)
+- [Score 86€93,111Renovated 2-bed houseAstle, New Brunswick94 m² · 2 bed · €991/m² · 75 days on RealHunt94 m² (1,016 sq ft), 2 bed, 1 bath.](https://realhunt.co/deal/astle-93111)
+- [Score 85€99,323Move-in ready 2-bed houseShearstown, Newfoundland79 m² · 2 bed · €1,257/m² · 75 days on RealHunt79 m² (855 sq ft), 2 bed, 1 bath, built 1945.](https://realhunt.co/deal/shearstown-99323)
+- [Score 85€99,323Updated 2-bed houseMinto, New Brunswick83 m² · 2 bed · €1,197/m² · 75 days on RealHunt83 m² (896 sq ft), 2 bed, 1 bath.](https://realhunt.co/deal/minto-99323)
+- [Score 81€92,552Updated 2-bed houseHughes Brook, Newfoundland62 m² · 2 bed · €1,493/m² · 75 days on RealHunt62 m² (672 sq ft), 2 bed, 1 bath, built 1962.](https://realhunt.co/deal/hughes-brook-92552)
 
 ### Compare the 19 homes, cheapest first
 

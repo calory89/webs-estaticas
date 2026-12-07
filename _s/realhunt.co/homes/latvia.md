@@ -9,7 +9,7 @@ List last changed 6 December 2026. Jump to the homes
 
 3 homes from €30,000 median €49,000
 
-RealHunt lists 3 houses for sale in Latvia today, priced from €30,000 to €80,000. The cheapest costs €30,000: [Historic two-storey stone house with a building plot near the Abava river in Sabile](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj), in Jaunsabile (162 m²). The median price is €49,000 (€197/m²), against €99,900 (€905/m²) for the 1648 homes on RealHunt in 39 countries.
+RealHunt lists 3 houses for sale in Latvia today, priced from €30,000 to €80,000. The cheapest costs €30,000: [Historic two-storey stone house with a building plot near the Abava river in Sabile](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj), in Jaunsabile (162 m²). The median price is €49,000 (€197/m²), against €99,900 (€905/m²) for the 1649 homes on RealHunt in 39 countries.
 
 Homes
 3
@@ -29,15 +29,15 @@ Median size
 Top score
 94
 
-Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Latvia)
 
-- [Score 94New€49,00010-room brick house with 6,400 m² of land by the forestStaicele, Limbaži249 m² · €197/m² · Added todayA 249 m², 10-room brick house in the small riverside town of Staicele, on a 6,390 m² plot with the forest as its neighbour and the Salaca river…](https://realhunt.co/deal/lv-staicele-house-49k-idhj)
-- [Score 92New€30,000Historic two-storey stone house with a building plot near the Abava river in SabileJaunsabile, Sabile162 m² · €185/m² · Added todayA historic two-storey masonry house of 162 m² in Jaunsabile, Sabile, laid out as five flats, on 800 m² of land, sold together with a 1,630 m² free…](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj)
-- [Score 90New€80,000House with sauna and garage near the Gauja river and the sea, with trains to RigaGauja, near Riga151 m² · €530/m² · 3 days on RealHuntA 151 m² house in Gauja village near Carnikava: a 1990 house with a new part added in 2007, a garage and a sauna.](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
+- [Score 94New€49,00010-room brick house with 6,400 m² of land by the forestStaicele, Limbaži249 m² · €197/m² · 1 day on RealHuntA 249 m², 10-room brick house in the small riverside town of Staicele, on a 6,390 m² plot with the forest as its neighbour and the Salaca river…](https://realhunt.co/deal/lv-staicele-house-49k-idhj)
+- [Score 92New€30,000Historic two-storey stone house with a building plot near the Abava river in SabileJaunsabile, Sabile162 m² · €185/m² · 1 day on RealHuntA historic two-storey masonry house of 162 m² in Jaunsabile, Sabile, laid out as five flats, on 800 m² of land, sold together with a 1,630 m² free…](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj)
+- [Score 90New€80,000House with sauna and garage near the Gauja river and the sea, with trains to RigaGauja, near Riga151 m² · €530/m² · 4 days on RealHuntA 151 m² house in Gauja village near Carnikava: a 1990 house with a new part added in 2007, a garage and a sauna.](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
 
 ### Compare the 3 homes, cheapest first
 

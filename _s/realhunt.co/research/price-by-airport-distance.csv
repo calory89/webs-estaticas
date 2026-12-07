@@ -1,6 +1,6 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
 band,under 30 km,0,30,559,118000,1048,542,87,,
-band,30 to 60 km,30,60,642,98100,854,619,86,,
+band,30 to 60 km,30,60,643,98000,854,620,86,,
 band,60 to 100 km,60,100,377,99500,901,366,84,,
 band,100 km or more,100,,58,123000,939,55,83,,
 country,Ecuador,,,6,,,,,4,100

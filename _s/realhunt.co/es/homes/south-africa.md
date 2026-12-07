@@ -11,11 +11,11 @@ Lista cambiada por última vez el 3 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva41.764 €Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White RiverKingsview, Mpumalanga175 m² · 3 dorm. · 239 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg)
-- [La más barataNueva42.781 €Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 dorm. · 303 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr)
-- [Más metros por el dineroNueva43.906 €Casa de 3 dormitorios con mirador, garaje y amplio patio en Noycedale, NigelNoycedale, Gauteng150 m² · 3 dorm. · 293 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/za-noycedale-house-44k-suc4)
+- [Mejor notaNueva41.764 €Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White RiverKingsview, Mpumalanga175 m² · 3 dorm. · 239 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg)
+- [La más barataNueva42.781 €Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 dorm. · 303 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr)
+- [Más metros por el dineroNueva43.906 €Casa de 3 dormitorios con mirador, garaje y amplio patio en Noycedale, NigelNoycedale, Gauteng150 m² · 3 dorm. · 293 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/za-noycedale-house-44k-suc4)
 
-RealHunt tiene hoy 5 casas en venta en Sudáfrica, con precios de 41.764 € a 85.423 €. La más barata cuesta 41.764 €: [Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg), en Kingsview (175 m², 3 dormitorios). El precio mediano es de 42.947 € (303 €/m²), frente a 99.900 € (905 €/m²) de las 1648 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 5 casas en venta en Sudáfrica, con precios de 41.764 € a 85.423 €. La más barata cuesta 41.764 €: [Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg), en Kingsview (175 m², 3 dormitorios). El precio mediano es de 42.947 € (303 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
 
 Viviendas
 5
@@ -35,17 +35,17 @@ Tamaño mediano
 Mejor nota
 95
 
-Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 5 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=South+Africa)
 
-- [Nota 95Nueva41.764 €Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White RiverKingsview, Mpumalanga175 m² · 3 dorm. · 239 €/m² · 3 días en RealHuntUna vivienda de 3 dormitorios en la tranquila zona Kingsview, a pocos minutos de White River.](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg)
-- [Nota 94Nueva42.947 €Moderna casa adosada de 2 dormitorios con patio y piscina comunitaria en Radiokop, RoodepoortBelvedere complex, Roodepoort126 m² · 2 dorm. · 341 €/m² · 3 días en RealHuntUna moderna y bien mantenida casa adosada de 126 m² en el complejo Belvedere en Radiokop.](https://realhunt.co/es/deal/za-belvedere-complex-townhouse-43k-mps9)
-- [Nota 92Nueva42.781 €Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 dorm. · 303 €/m² · 3 días en RealHuntUna casa bien mantenida en Tsakane Ext 5, a un corto paseo del centro comercial, colegios y transporte.](https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr)
-- [Nota 91Nueva43.906 €Casa de 3 dormitorios con mirador, garaje y amplio patio en Noycedale, NigelNoycedale, Gauteng150 m² · 3 dorm. · 293 €/m² · 3 días en RealHuntUna casa familiar en una parcela espaciosa en Noycedale, Nigel.](https://realhunt.co/es/deal/za-noycedale-house-44k-suc4)
-- [Nota 86Nueva85.423 €Casita de 2 dormitorios lista para entrar con garaje y acceso a la playaGansbaai, Western Cape91 m² · 2 dorm. · 939 €/m² · 8 días en RealHuntEsta casita lista para entrar a vivir tiene dos dormitorios, un baño y una zona de estar abierta.](https://realhunt.co/es/deal/za-gansbaai-move-ready-cottage-beach-access-85k)
+- [Nota 95Nueva41.764 €Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White RiverKingsview, Mpumalanga175 m² · 3 dorm. · 239 €/m² · 4 días en RealHuntUna vivienda de 3 dormitorios en la tranquila zona Kingsview, a pocos minutos de White River.](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg)
+- [Nota 94Nueva42.947 €Moderna casa adosada de 2 dormitorios con patio y piscina comunitaria en Radiokop, RoodepoortBelvedere complex, Roodepoort126 m² · 2 dorm. · 341 €/m² · 4 días en RealHuntUna moderna y bien mantenida casa adosada de 126 m² en el complejo Belvedere en Radiokop.](https://realhunt.co/es/deal/za-belvedere-complex-townhouse-43k-mps9)
+- [Nota 92Nueva42.781 €Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 dorm. · 303 €/m² · 4 días en RealHuntUna casa bien mantenida en Tsakane Ext 5, a un corto paseo del centro comercial, colegios y transporte.](https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr)
+- [Nota 91Nueva43.906 €Casa de 3 dormitorios con mirador, garaje y amplio patio en Noycedale, NigelNoycedale, Gauteng150 m² · 3 dorm. · 293 €/m² · 4 días en RealHuntUna casa familiar en una parcela espaciosa en Noycedale, Nigel.](https://realhunt.co/es/deal/za-noycedale-house-44k-suc4)
+- [Nota 86Nueva85.423 €Casita de 2 dormitorios lista para entrar con garaje y acceso a la playaGansbaai, Western Cape91 m² · 2 dorm. · 939 €/m² · 9 días en RealHuntEsta casita lista para entrar a vivir tiene dos dormitorios, un baño y una zona de estar abierta.](https://realhunt.co/es/deal/za-gansbaai-move-ready-cottage-beach-access-85k)
 
 ### Compara las 5 viviendas, de más barata a más cara
 

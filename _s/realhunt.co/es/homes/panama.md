@@ -11,11 +11,11 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardínDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [La más barataNueva64.968 €Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las TablasEl Carate, Los Santos130 m² · 2 dorm. · 500 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8)
-- [Más metros por el dineroNueva75.648 €Casa de 2 dormitorios con piscina y jardín trasero en La ChorreraFuentes del Chase, La Chorrera226 m² · 2 dorm. · 335 €/m² · Añadida hoy](https://realhunt.co/es/deal/pa-fuentes-del-chase-house-76k-bbsd)
+- [Mejor notaNueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardínDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [La más barataNueva64.968 €Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las TablasEl Carate, Los Santos130 m² · 2 dorm. · 500 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8)
+- [Más metros por el dineroNueva75.648 €Casa de 2 dormitorios con piscina y jardín trasero en La ChorreraFuentes del Chase, La Chorrera226 m² · 2 dorm. · 335 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/pa-fuentes-del-chase-house-76k-bbsd)
 
-RealHunt tiene hoy 7 casas en venta en Panamá, con precios de 64.968 € a 145.680 €. La más barata cuesta 64.968 €: [Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las Tablas](https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8), en El Carate (130 m², 2 dormitorios). El precio mediano es de 75.648 € (469 €/m²), frente a 99.900 € (905 €/m²) de las 1648 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 7 casas en venta en Panamá, con precios de 64.968 € a 145.680 €. La más barata cuesta 64.968 €: [Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las Tablas](https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8), en El Carate (130 m², 2 dormitorios). El precio mediano es de 75.648 € (469 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
 
 Viviendas
 7
@@ -38,7 +38,7 @@ Mejor nota
 Gastos de compra
 2–4%
 
-Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -46,13 +46,13 @@ Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Panama)
 
-- [Nota 95Nueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardínDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 8 días en RealHuntEsta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio.](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [Nota 93Nueva70.328 €Casa de 2 dormitorios con patio grande en una comunidad tranquila en Las Cumbres, Ciudad de PanamáPradera de San Lorenzo, Panama City210 m² · 2 dorm. · 335 €/m² · 3 días en RealHuntUna casa de una planta recién pintada en la tranquila comunidad Pradera de San Lorenzo de Las Cumbres, cerca de escuelas, supermercados y farmacias.](https://realhunt.co/es/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
-- [Nota 91Nueva143.859 €Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terrenoSorá, Panamá Oeste307 m² · 3 dorm. · 469 €/m² · 8 días en RealHuntEsta casa lista para entrar a vivir en Sorá está amueblada por completo.](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k)
-- [Nota 90Nueva68.528 €Casa de 2 dormitorios en Quintas del Pacífico con piscina comunitariaPuerto Caimito, La Chorrera194 m² · 2 dorm. · 353 €/m² · Añadida hoyUna casa con 2 dormitorios, un baño, sala y comedor, cocina, lavandería cubierta, terraza y aparcamiento en Quintas del Pacífico, una comunidad…](https://realhunt.co/es/deal/pa-puerto-caimito-house-69k-sxh3)
-- [Nota 90Nueva64.968 €Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las TablasEl Carate, Los Santos130 m² · 2 dorm. · 500 €/m² · 3 días en RealHuntUna casa de una planta en un lote de 454 m² en la tranquila aldea de El Carate, a minutos del centro de Las Tablas.](https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8)
-- [Nota 90Nueva75.648 €Casa de 2 dormitorios con piscina y jardín trasero en La ChorreraFuentes del Chase, La Chorrera226 m² · 2 dorm. · 335 €/m² · Añadida hoyUna casa de dos dormitorios con dos baños, sala y comedor, cocina, lavandería, terraza, jardín trasero y piscina cerca de Anclas Mall, Plaza…](https://realhunt.co/es/deal/pa-fuentes-del-chase-house-76k-bbsd)
-- [Nota 89Nueva145.680 €Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, PanamáSan Carlos265 m² · 3 dorm. · 550 €/m² · 7 días en RealHuntEsta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023.](https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
+- [Nota 95Nueva90.139 €Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardínDavid, Chiriquí179 m² · 3 dorm. · 504 €/m² · 9 días en RealHuntEsta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio.](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [Nota 93Nueva70.328 €Casa de 2 dormitorios con patio grande en una comunidad tranquila en Las Cumbres, Ciudad de PanamáPradera de San Lorenzo, Panama City210 m² · 2 dorm. · 335 €/m² · 4 días en RealHuntUna casa de una planta recién pintada en la tranquila comunidad Pradera de San Lorenzo de Las Cumbres, cerca de escuelas, supermercados y farmacias.](https://realhunt.co/es/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
+- [Nota 91Nueva143.859 €Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terrenoSorá, Panamá Oeste307 m² · 3 dorm. · 469 €/m² · 9 días en RealHuntEsta casa lista para entrar a vivir en Sorá está amueblada por completo.](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k)
+- [Nota 90Nueva68.528 €Casa de 2 dormitorios en Quintas del Pacífico con piscina comunitariaPuerto Caimito, La Chorrera194 m² · 2 dorm. · 353 €/m² · 1 día en RealHuntUna casa con 2 dormitorios, un baño, sala y comedor, cocina, lavandería cubierta, terraza y aparcamiento en Quintas del Pacífico, una comunidad…](https://realhunt.co/es/deal/pa-puerto-caimito-house-69k-sxh3)
+- [Nota 90Nueva64.968 €Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las TablasEl Carate, Los Santos130 m² · 2 dorm. · 500 €/m² · 4 días en RealHuntUna casa de una planta en un lote de 454 m² en la tranquila aldea de El Carate, a minutos del centro de Las Tablas.](https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8)
+- [Nota 90Nueva75.648 €Casa de 2 dormitorios con piscina y jardín trasero en La ChorreraFuentes del Chase, La Chorrera226 m² · 2 dorm. · 335 €/m² · 1 día en RealHuntUna casa de dos dormitorios con dos baños, sala y comedor, cocina, lavandería, terraza, jardín trasero y piscina cerca de Anclas Mall, Plaza…](https://realhunt.co/es/deal/pa-fuentes-del-chase-house-76k-bbsd)
+- [Nota 89Nueva145.680 €Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, PanamáSan Carlos265 m² · 3 dorm. · 550 €/m² · 8 días en RealHuntEsta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023.](https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
 
 ### Compara las 7 viviendas, de más barata a más cara
 

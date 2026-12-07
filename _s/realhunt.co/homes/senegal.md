@@ -11,11 +11,11 @@ List last changed 6 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€152,0004-bedroom villa that can be two homesSomone, Mbour240 m² · 4 bed · €633/m² · Added today](https://realhunt.co/deal/sn-somone-villa-152k-eoaz)
-- [CheapestNew€176,067Modern 3-bedroom villa with a poolSaly, Mbour250 m² · 3 bed · €704/m² · Added today](https://realhunt.co/deal/sn-saly-villa-176k-bcb0)
-- [Most space for the moneyNew€205,2003-bedroom villa with private pool, garden and terrace in Warang, Petite Côte, ThièsWarang, Thiès277 m² · 3 bed · €741/m² · 8 days on RealHunt](https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k)
+- [Best scoreNew€152,0004-bedroom villa that can be two homesSomone, Mbour240 m² · 4 bed · €633/m² · 1 day on RealHunt](https://realhunt.co/deal/sn-somone-villa-152k-eoaz)
+- [CheapestNew€176,067Modern 3-bedroom villa with a poolSaly, Mbour250 m² · 3 bed · €704/m² · 1 day on RealHunt](https://realhunt.co/deal/sn-saly-villa-176k-bcb0)
+- [Most space for the moneyNew€205,2003-bedroom villa with private pool, garden and terrace in Warang, Petite Côte, ThièsWarang, Thiès277 m² · 3 bed · €741/m² · 9 days on RealHunt](https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k)
 
-RealHunt lists 4 houses for sale in Senegal today, priced from €152,000 to €205,200. The cheapest costs €152,000: [4-bedroom villa that can be two homes, in Somone](https://realhunt.co/deal/sn-somone-villa-152k-eoaz), in Somone (240 m², 4 bedrooms). The median price is €199,500 (€741/m²), against €99,900 (€905/m²) for the 1648 homes on RealHunt in 39 countries.
+RealHunt lists 4 houses for sale in Senegal today, priced from €152,000 to €205,200. The cheapest costs €152,000: [4-bedroom villa that can be two homes, in Somone](https://realhunt.co/deal/sn-somone-villa-152k-eoaz), in Somone (240 m², 4 bedrooms). The median price is €199,500 (€741/m²), against €99,900 (€905/m²) for the 1649 homes on RealHunt in 39 countries.
 
 Homes
 4
@@ -35,16 +35,16 @@ Median size
 Top score
 93
 
-Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/cheap-houses/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Senegal)
 
-- [Score 93New€152,0004-bedroom villa that can be two homesSomone, Mbour240 m² · 4 bed · €633/m² · Added todayA 240 m² villa on a 300 m² plot in Somone on Senegal's Petite Côte, laid out over two floors so it can work as two independent homes.](https://realhunt.co/deal/sn-somone-villa-152k-eoaz)
-- [Score 91New€176,067Modern 3-bedroom villa with a poolSaly, Mbour250 m² · 3 bed · €704/m² · Added todayA 250 m² villa in Saly behind the Diambar Institute, with 3 bedrooms (the master with a dressing room and shower room), an 80 m² living room and a…](https://realhunt.co/deal/sn-saly-villa-176k-bcb0)
-- [Score 88New€199,500Villa with sea views, terraces and garage 30 m from the beachPopenguine, Thiès Region248 m² · 7 bed · €804/m² · 8 days on RealHuntThis 248.5 m² villa stands on the second line of properties on the heights of Popenguine.](https://realhunt.co/deal/sn-popenguine-sea-view-villa-terraces-beach-200k)
-- [Score 87New€205,2003-bedroom villa with private pool, garden and terrace in Warang, Petite Côte, ThièsWarang, Thiès277 m² · 3 bed · €741/m² · 8 days on RealHuntThis single-level villa in a quiet, residential area of Warang offers 277 m² of living space.](https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k)
+- [Score 93New€152,0004-bedroom villa that can be two homesSomone, Mbour240 m² · 4 bed · €633/m² · 1 day on RealHuntA 240 m² villa on a 300 m² plot in Somone on Senegal's Petite Côte, laid out over two floors so it can work as two independent homes.](https://realhunt.co/deal/sn-somone-villa-152k-eoaz)
+- [Score 91New€176,067Modern 3-bedroom villa with a poolSaly, Mbour250 m² · 3 bed · €704/m² · 1 day on RealHuntA 250 m² villa in Saly behind the Diambar Institute, with 3 bedrooms (the master with a dressing room and shower room), an 80 m² living room and a…](https://realhunt.co/deal/sn-saly-villa-176k-bcb0)
+- [Score 88New€199,500Villa with sea views, terraces and garage 30 m from the beachPopenguine, Thiès Region248 m² · 7 bed · €804/m² · 9 days on RealHuntThis 248.5 m² villa stands on the second line of properties on the heights of Popenguine.](https://realhunt.co/deal/sn-popenguine-sea-view-villa-terraces-beach-200k)
+- [Score 87New€205,2003-bedroom villa with private pool, garden and terrace in Warang, Petite Côte, ThièsWarang, Thiès277 m² · 3 bed · €741/m² · 9 days on RealHuntThis single-level villa in a quiet, residential area of Warang offers 277 m² of living space.](https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k)
 
 ### Compare the 4 homes, cheapest first
 

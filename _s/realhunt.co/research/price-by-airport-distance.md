@@ -1,8 +1,8 @@
 # How the price of a cheap home changes with the distance to the airport (2026)
 
-Homes on RealHunt less than 30 km from an airport have a median asking price of €1,048/m² (542 homes); between 30 and 60 km it is €854/m² (619 homes), 19% less, and between 60 and 100 km €901/m² (366 homes). The median price of a whole home goes from €118,000 to €98,100 and €99,500.
+Homes on RealHunt less than 30 km from an airport have a median asking price of €1,048/m² (542 homes); between 30 and 60 km it is €854/m² (620 homes), 19% less, and between 60 and 100 km €901/m² (366 homes). The median price of a whole home goes from €118,000 to €98,000 and €99,500.
 
-1,636 homes with a known distance, 7 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
+1,637 homes with a known distance, 7 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
 
 Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.csv
 
@@ -11,7 +11,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/price-by
 | Distance to the airport | Homes | Median price | Median €/m² | Homes with size | Median score |
 | --- | --- | --- | --- | --- | --- |
 | under 30 km | 559 | €118,000 | €1,048 | 542 | 87 |
-| 30 to 60 km | 642 | €98,100 | €854 | 619 | 86 |
+| 30 to 60 km | 643 | €98,000 | €854 | 620 | 86 |
 | 60 to 100 km | 377 | €99,500 | €901 | 366 | 84 |
 | 100 km or more | 58 | €123,000 | €939 | 55 | 83 |
 
@@ -56,7 +56,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/price-by
 - This is a description of the homes listed, not proof that distance causes the price: country, region, size and condition change at the same time.
 - Distance is measured in a straight line, in kilometres, to the nearest airport with passenger flights; driving time is longer and depends on the roads. Bands include their lower bound.
 - Price per m² uses only homes that state their size and is shown from 5 homes. Bands or countries with fewer than 10 homes are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,648 chosen listings (51% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,649 chosen listings (51% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 

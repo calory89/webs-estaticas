@@ -11,11 +11,11 @@ List last changed 3 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€41,7643-bedroom house with fruit garden and views over Rocky Drift in White RiverKingsview, Mpumalanga175 m² · 3 bed · €239/m² · 3 days on RealHunt](https://realhunt.co/deal/za-kingsview-house-42k-kmtg)
-- [CheapestNew€42,7812-bedroom house with fireplace, double garage and outside rooms in Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 bed · €303/m² · 3 days on RealHunt](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr)
-- [Most space for the moneyNew€43,9063-bedroom house with bay window, garage and a large yard in Noycedale, NigelNoycedale, Gauteng150 m² · 3 bed · €293/m² · 3 days on RealHunt](https://realhunt.co/deal/za-noycedale-house-44k-suc4)
+- [Best scoreNew€41,7643-bedroom house with fruit garden and views over Rocky Drift in White RiverKingsview, Mpumalanga175 m² · 3 bed · €239/m² · 4 days on RealHunt](https://realhunt.co/deal/za-kingsview-house-42k-kmtg)
+- [CheapestNew€42,7812-bedroom house with fireplace, double garage and outside rooms in Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 bed · €303/m² · 4 days on RealHunt](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr)
+- [Most space for the moneyNew€43,9063-bedroom house with bay window, garage and a large yard in Noycedale, NigelNoycedale, Gauteng150 m² · 3 bed · €293/m² · 4 days on RealHunt](https://realhunt.co/deal/za-noycedale-house-44k-suc4)
 
-RealHunt lists 5 houses for sale in South Africa today, priced from €41,764 to €85,423. The cheapest costs €41,764: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg), in Kingsview (175 m², 3 bedrooms). The median price is €42,947 (€303/m²), against €99,900 (€905/m²) for the 1648 homes on RealHunt in 39 countries.
+RealHunt lists 5 houses for sale in South Africa today, priced from €41,764 to €85,423. The cheapest costs €41,764: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg), in Kingsview (175 m², 3 bedrooms). The median price is €42,947 (€303/m²), against €99,900 (€905/m²) for the 1649 homes on RealHunt in 39 countries.
 
 Homes
 5
@@ -35,17 +35,17 @@ Median size
 Top score
 95
 
-Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 5 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=South+Africa)
 
-- [Score 95New€41,7643-bedroom house with fruit garden and views over Rocky Drift in White RiverKingsview, Mpumalanga175 m² · 3 bed · €239/m² · 3 days on RealHuntA 3-bedroom home in the quiet Kingsview area, a few minutes from White River.](https://realhunt.co/deal/za-kingsview-house-42k-kmtg)
-- [Score 94New€42,947Modern 2-bedroom townhouse with patio and complex pool in Radiokop, RoodepoortBelvedere complex, Roodepoort126 m² · 2 bed · €341/m² · 3 days on RealHuntA modern, well-maintained 126 m² townhouse in the Belvedere complex in Radiokop.](https://realhunt.co/deal/za-belvedere-complex-townhouse-43k-mps9)
-- [Score 92New€42,7812-bedroom house with fireplace, double garage and outside rooms in Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 bed · €303/m² · 3 days on RealHuntA well-maintained house in Tsakane Ext 5, a short walk from the mall, schools and transport.](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr)
-- [Score 91New€43,9063-bedroom house with bay window, garage and a large yard in Noycedale, NigelNoycedale, Gauteng150 m² · 3 bed · €293/m² · 3 days on RealHuntA family house on a spacious stand in Noycedale, Nigel.](https://realhunt.co/deal/za-noycedale-house-44k-suc4)
-- [Score 86New€85,423Move-in ready 2-bedroom cottage with garage and beach accessGansbaai, Western Cape91 m² · 2 bed · €939/m² · 8 days on RealHuntThis move-in ready cottage has two bedrooms, one bathroom and an open-plan living area.](https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k)
+- [Score 95New€41,7643-bedroom house with fruit garden and views over Rocky Drift in White RiverKingsview, Mpumalanga175 m² · 3 bed · €239/m² · 4 days on RealHuntA 3-bedroom home in the quiet Kingsview area, a few minutes from White River.](https://realhunt.co/deal/za-kingsview-house-42k-kmtg)
+- [Score 94New€42,947Modern 2-bedroom townhouse with patio and complex pool in Radiokop, RoodepoortBelvedere complex, Roodepoort126 m² · 2 bed · €341/m² · 4 days on RealHuntA modern, well-maintained 126 m² townhouse in the Belvedere complex in Radiokop.](https://realhunt.co/deal/za-belvedere-complex-townhouse-43k-mps9)
+- [Score 92New€42,7812-bedroom house with fireplace, double garage and outside rooms in Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 bed · €303/m² · 4 days on RealHuntA well-maintained house in Tsakane Ext 5, a short walk from the mall, schools and transport.](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr)
+- [Score 91New€43,9063-bedroom house with bay window, garage and a large yard in Noycedale, NigelNoycedale, Gauteng150 m² · 3 bed · €293/m² · 4 days on RealHuntA family house on a spacious stand in Noycedale, Nigel.](https://realhunt.co/deal/za-noycedale-house-44k-suc4)
+- [Score 86New€85,423Move-in ready 2-bedroom cottage with garage and beach accessGansbaai, Western Cape91 m² · 2 bed · €939/m² · 9 days on RealHuntThis move-in ready cottage has two bedrooms, one bathroom and an open-plan living area.](https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k)
 
 ### Compare the 5 homes, cheapest first
 

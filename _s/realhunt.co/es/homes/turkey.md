@@ -11,11 +11,11 @@ Lista cambiada por última vez el 29 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [La más barataNueva161.533 €Villa amueblada con piscina privada y jardínAlanya, Antalya250 m² · 2 dorm. · 646 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/tr-alanya-furnished-villa-private-pool-garden-162k)
-- [Más metros por el dineroNueva185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Mejor notaNueva160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [La más barataNueva161.533 €Villa amueblada con piscina privada y jardínAlanya, Antalya250 m² · 2 dorm. · 646 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/tr-alanya-furnished-villa-private-pool-garden-162k)
+- [Más metros por el dineroNueva185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
 
-RealHunt tiene hoy 4 casas en venta en Turquía, con precios de 160.000 € a 185.000 €. La más barata cuesta 160.000 €: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), en Kadriye (195 m², 4 dormitorios). El precio mediano es de 179.000 € (881 €/m²), frente a 99.900 € (905 €/m²) de las 1648 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 4 casas en venta en Turquía, con precios de 160.000 € a 185.000 €. La más barata cuesta 160.000 €: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), en Kadriye (195 m², 4 dormitorios). El precio mediano es de 179.000 € (881 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
 
 Viviendas
 4
@@ -38,16 +38,16 @@ Mejor nota
 Gastos de compra
 2–5%
 
-Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/turkey/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Turkey)
 
-- [Nota 90Nueva160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 7 días en RealHuntLa casa amueblada por completo está lista para entrar a vivir y ofrece 4 dormitorios y 3 baños en 160 m² de superficie útil sobre una parcela de…](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [Nota 90Nueva161.533 €Villa amueblada con piscina privada y jardínAlanya, Antalya250 m² · 2 dorm. · 646 €/m² · 8 días en RealHuntEsta villa amueblada ofrece 250 m² de superficie habitable con dos dormitorios y dos baños.](https://realhunt.co/es/deal/tr-alanya-furnished-villa-private-pool-garden-162k)
-- [Nota 89Nueva185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 8 días en RealHuntEsta villa semiadosada lista para entrar a vivir está totalmente amueblada y preparada para habitarla desde el primer día.](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
-- [Nota 87Nueva179.000 €Villa adosada de 3 dormitorios lista para entrar a vivir con piscina y vistasAlanya, Antalya150 m² · 3 dorm. · 1.193 €/m² · 8 días en RealHuntEsta villa adosada lista para entrar a vivir se construyó en 2006 y tiene tres plantas.](https://realhunt.co/es/deal/tr-alanya-furnished-villa-pool-views-179k)
+- [Nota 90Nueva160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 8 días en RealHuntLa casa amueblada por completo está lista para entrar a vivir y ofrece 4 dormitorios y 3 baños en 160 m² de superficie útil sobre una parcela de…](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [Nota 90Nueva161.533 €Villa amueblada con piscina privada y jardínAlanya, Antalya250 m² · 2 dorm. · 646 €/m² · 9 días en RealHuntEsta villa amueblada ofrece 250 m² de superficie habitable con dos dormitorios y dos baños.](https://realhunt.co/es/deal/tr-alanya-furnished-villa-private-pool-garden-162k)
+- [Nota 89Nueva185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 9 días en RealHuntEsta villa semiadosada lista para entrar a vivir está totalmente amueblada y preparada para habitarla desde el primer día.](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Nota 87Nueva179.000 €Villa adosada de 3 dormitorios lista para entrar a vivir con piscina y vistasAlanya, Antalya150 m² · 3 dorm. · 1.193 €/m² · 9 días en RealHuntEsta villa adosada lista para entrar a vivir se construyó en 2006 y tiene tres plantas.](https://realhunt.co/es/deal/tr-alanya-furnished-villa-pool-views-179k)
 
 ### Compara las 4 viviendas, de más barata a más cara
 

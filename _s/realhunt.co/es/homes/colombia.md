@@ -11,11 +11,11 @@ Lista cambiada por última vez el 3 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva51.945 €Casa con porche, desván, jardín y vistas a las montañas en una urbanización cerrada con piscinaNariño, Cundinamarca158 m² · 2 dorm. · 329 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/co-narino-house-52k-6599)
-- [La más barataNueva37.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Más metros por el dineroNueva82.618 €Casa de esquina con 5 dormitorios y terraza en la azotea enfrente de un parque en Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 dorm. · 339 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/co-campos-de-la-italia-house-83k-5895)
+- [Mejor notaNueva51.945 €Casa con porche, desván, jardín y vistas a las montañas en una urbanización cerrada con piscinaNariño, Cundinamarca158 m² · 2 dorm. · 329 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/co-narino-house-52k-6599)
+- [La más barataNueva37.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Más metros por el dineroNueva82.618 €Casa de esquina con 5 dormitorios y terraza en la azotea enfrente de un parque en Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 dorm. · 339 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/co-campos-de-la-italia-house-83k-5895)
 
-RealHunt tiene hoy 8 casas en venta en Colombia, con precios de 37.421 € a 203.500 €. La más barata cuesta 37.421 €: [Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, Cúcuta](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625), en Colinas de Vista Hermosa (600 m², 6 dormitorios). El precio mediano es de 77.252 € (368 €/m²), frente a 99.900 € (905 €/m²) de las 1648 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 8 casas en venta en Colombia, con precios de 37.421 € a 203.500 €. La más barata cuesta 37.421 €: [Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, Cúcuta](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625), en Colinas de Vista Hermosa (600 m², 6 dormitorios). El precio mediano es de 77.252 € (368 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
 
 Viviendas
 8
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 95
 
-Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,14 +43,14 @@ Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Colombia)
 
-- [Nota 95Nueva51.945 €Casa con porche, desván, jardín y vistas a las montañas en una urbanización cerrada con piscinaNariño, Cundinamarca158 m² · 2 dorm. · 329 €/m² · 3 días en RealHuntUna casa en una urbanización cerrada de vacaciones en Nariño, en el valle cálido cerca de Girardot.](https://realhunt.co/es/deal/co-narino-house-52k-6599)
-- [Nota 93Nueva82.618 €Casa de esquina con 5 dormitorios y terraza en la azotea enfrente de un parque en Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 dorm. · 339 €/m² · 3 días en RealHuntUna casa de esquina de dos pisos más una terraza en la azotea totalmente acabada, enfrente de un parque y un área verde en Campos de la Italia…](https://realhunt.co/es/deal/co-campos-de-la-italia-house-83k-5895)
-- [Nota 93Nueva37.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 3 días en RealHuntUna amplia casa de 2 pisos en Colinas de Vista Hermosa, Villa del Rosario, en el área metropolitana de Cúcuta.](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Nota 93Nueva77.252 €Casa de 2 pisos con 3 dormitorios, balcón con vistas y barbacoa en una parcela de 520 m²Carmen de Apicalá, Tolima210 m² · 3 dorm. · 368 €/m² · 3 días en RealHuntUna casa de 2 pisos en una parcela de 520 m² en Carmen de Apicalá, una ciudad de clima cálido popular entre familias de Bogotá.](https://realhunt.co/es/deal/co-carmen-de-apicala-house-77k-1268)
-- [Nota 92Nueva72.291 €Casa de 3 dormitorios con terraza en una urbanización cerrada con piscina y pista de tenisGirardot, Cundinamarca190 m² · 3 dorm. · 380 €/m² · 3 días en RealHuntUna casa en una urbanización cerrada en Girardot: 3 dormitorios (el principal con su propia terraza y cuarto de baño), 3 cuartos de baño, salón…](https://realhunt.co/es/deal/co-girardot-house-72k-3635)
-- [Nota 91Nueva54.184 €Casa de dos plantas con 3 dormitorios, garaje y balcón en El Carmelo, 13 minutos de CaliUrb. Bella Suiza, Candelaria150 m² · 3 dorm. · 361 €/m² · 3 días en RealHuntUna fresca y espaciosa casa de dos plantas con un garaje en Urbanización Bella Suiza, El Carmelo, 13 minutos de Cali pasado el nuevo puente de…](https://realhunt.co/es/deal/co-urb-bella-suiza-house-54k-5451)
-- [Nota 86176.300 €Casa de dos plantas con balcón con vistas a las montañas y piscina de fincaSanta Fe de Antioquia, Antioquia150 m² · 3 dorm. · 1.175 €/m² · 16 días en RealHuntComunidad 149 euros al mesSe pide COP 650.000.000 (aproximadamente €176.300).](https://realhunt.co/es/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m)
-- [Nota 85203.500 €Piso de cuatro dormitorios con vistas al mar en la planta 16 a una manzana de la playa de Marbella, CartagenaMarbella, Bolívar132 m² · 4 dorm. · 1.542 €/m² · 16 días en RealHuntComunidad 203 euros al mesSe pide COP 750.000.000 (aproximadamente €203.500).](https://realhunt.co/es/deal/co-cartagena-marbella-sea-view-flat-four-bed-750m)
+- [Nota 95Nueva51.945 €Casa con porche, desván, jardín y vistas a las montañas en una urbanización cerrada con piscinaNariño, Cundinamarca158 m² · 2 dorm. · 329 €/m² · 4 días en RealHuntUna casa en una urbanización cerrada de vacaciones en Nariño, en el valle cálido cerca de Girardot.](https://realhunt.co/es/deal/co-narino-house-52k-6599)
+- [Nota 93Nueva82.618 €Casa de esquina con 5 dormitorios y terraza en la azotea enfrente de un parque en Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 dorm. · 339 €/m² · 4 días en RealHuntUna casa de esquina de dos pisos más una terraza en la azotea totalmente acabada, enfrente de un parque y un área verde en Campos de la Italia…](https://realhunt.co/es/deal/co-campos-de-la-italia-house-83k-5895)
+- [Nota 93Nueva37.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 4 días en RealHuntUna amplia casa de 2 pisos en Colinas de Vista Hermosa, Villa del Rosario, en el área metropolitana de Cúcuta.](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Nota 93Nueva77.252 €Casa de 2 pisos con 3 dormitorios, balcón con vistas y barbacoa en una parcela de 520 m²Carmen de Apicalá, Tolima210 m² · 3 dorm. · 368 €/m² · 4 días en RealHuntUna casa de 2 pisos en una parcela de 520 m² en Carmen de Apicalá, una ciudad de clima cálido popular entre familias de Bogotá.](https://realhunt.co/es/deal/co-carmen-de-apicala-house-77k-1268)
+- [Nota 92Nueva72.291 €Casa de 3 dormitorios con terraza en una urbanización cerrada con piscina y pista de tenisGirardot, Cundinamarca190 m² · 3 dorm. · 380 €/m² · 4 días en RealHuntUna casa en una urbanización cerrada en Girardot: 3 dormitorios (el principal con su propia terraza y cuarto de baño), 3 cuartos de baño, salón…](https://realhunt.co/es/deal/co-girardot-house-72k-3635)
+- [Nota 91Nueva54.184 €Casa de dos plantas con 3 dormitorios, garaje y balcón en El Carmelo, 13 minutos de CaliUrb. Bella Suiza, Candelaria150 m² · 3 dorm. · 361 €/m² · 4 días en RealHuntUna fresca y espaciosa casa de dos plantas con un garaje en Urbanización Bella Suiza, El Carmelo, 13 minutos de Cali pasado el nuevo puente de…](https://realhunt.co/es/deal/co-urb-bella-suiza-house-54k-5451)
+- [Nota 86176.300 €Casa de dos plantas con balcón con vistas a las montañas y piscina de fincaSanta Fe de Antioquia, Antioquia150 m² · 3 dorm. · 1.175 €/m² · 17 días en RealHuntComunidad 149 euros al mesSe pide COP 650.000.000 (aproximadamente €176.300).](https://realhunt.co/es/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m)
+- [Nota 85203.500 €Piso de cuatro dormitorios con vistas al mar en la planta 16 a una manzana de la playa de Marbella, CartagenaMarbella, Bolívar132 m² · 4 dorm. · 1.542 €/m² · 17 días en RealHuntComunidad 203 euros al mesSe pide COP 750.000.000 (aproximadamente €203.500).](https://realhunt.co/es/deal/co-cartagena-marbella-sea-view-flat-four-bed-750m)
 
 ### Compara las 8 viviendas, de más barata a más cara
 

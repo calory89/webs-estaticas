@@ -11,11 +11,11 @@ List last changed 3 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 3 days on RealHunt](https://realhunt.co/deal/co-narino-house-52k-6599)
-- [CheapestNew€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 3 days on RealHunt](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Most space for the moneyNew€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 3 days on RealHunt](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
+- [Best scoreNew€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 4 days on RealHunt](https://realhunt.co/deal/co-narino-house-52k-6599)
+- [CheapestNew€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 4 days on RealHunt](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Most space for the moneyNew€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 4 days on RealHunt](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
 
-RealHunt lists 8 houses for sale in Colombia today, priced from €37,421 to €203,500. The cheapest costs €37,421: [Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625), in Colinas de Vista Hermosa (600 m², 6 bedrooms). The median price is €77,252 (€368/m²), against €99,900 (€905/m²) for the 1648 homes on RealHunt in 39 countries.
+RealHunt lists 8 houses for sale in Colombia today, priced from €37,421 to €203,500. The cheapest costs €37,421: [Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625), in Colinas de Vista Hermosa (600 m², 6 bedrooms). The median price is €77,252 (€368/m²), against €99,900 (€905/m²) for the 1649 homes on RealHunt in 39 countries.
 
 Homes
 8
@@ -35,7 +35,7 @@ Median size
 Top score
 95
 
-Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,14 +43,14 @@ Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Colombia)
 
-- [Score 95New€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 3 days on RealHuntA house in a gated holiday estate in Nariño, in the warm valley near Girardot.](https://realhunt.co/deal/co-narino-house-52k-6599)
-- [Score 93New€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 3 days on RealHuntA corner house of two floors plus a fully finished roof terrace, facing a park and green area in Campos de la Italia, Palmira.](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
-- [Score 93New€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 3 days on RealHuntA spacious two-storey house in Colinas de Vista Hermosa, Villa del Rosario, in the Cúcuta metropolitan area.](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Score 93New€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 3 days on RealHuntA two-storey house on a 520 m² lot in Carmen de Apicalá, a warm-weather town popular with families from Bogotá.](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
-- [Score 92New€72,2913-bedroom house with terrace in a gated estate with pool and tennis courtGirardot, Cundinamarca190 m² · 3 bed · €380/m² · 3 days on RealHuntA house in a gated estate in Girardot: 3 bedrooms (the main one with its own terrace and bathroom), 3 bathrooms, living room, dining room, an open…](https://realhunt.co/deal/co-girardot-house-72k-3635)
-- [Score 91New€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 3 days on RealHuntA cool, spacious two-storey house with a garage in Urbanización Bella Suiza, El Carmelo, 13 minutes from Cali past the new Juanchito bridge.](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
-- [Score 86€176,300Two-storey house with a mountain-view balcony and estate poolSanta Fe de Antioquia, Antioquia150 m² · 3 bed · €1,175/m² · 16 days on RealHuntCommunity fee €149 a monthAsking COP 650,000,000 (about €176,300).](https://realhunt.co/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m)
-- [Score 85€203,500Sea-view four-bed flat on the 16th floor one block from Marbella beach, CartagenaMarbella, Bolívar132 m² · 4 bed · €1,542/m² · 16 days on RealHuntCommunity fee €203 a monthAsking COP 750,000,000 (about €203,500).](https://realhunt.co/deal/co-cartagena-marbella-sea-view-flat-four-bed-750m)
+- [Score 95New€51,945House with porch, loft, garden and mountain views in a gated estate with poolNariño, Cundinamarca158 m² · 2 bed · €329/m² · 4 days on RealHuntA house in a gated holiday estate in Nariño, in the warm valley near Girardot.](https://realhunt.co/deal/co-narino-house-52k-6599)
+- [Score 93New€82,618Corner house with 5 bedrooms and roof terrace opposite a park in Campos de la Italia, PalmiraCampos de la Italia, Valle del Cauca244 m² · 5 bed · €339/m² · 4 days on RealHuntA corner house of two floors plus a fully finished roof terrace, facing a park and green area in Campos de la Italia, Palmira.](https://realhunt.co/deal/co-campos-de-la-italia-house-83k-5895)
+- [Score 93New€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 4 days on RealHuntA spacious two-storey house in Colinas de Vista Hermosa, Villa del Rosario, in the Cúcuta metropolitan area.](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Score 93New€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 4 days on RealHuntA two-storey house on a 520 m² lot in Carmen de Apicalá, a warm-weather town popular with families from Bogotá.](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
+- [Score 92New€72,2913-bedroom house with terrace in a gated estate with pool and tennis courtGirardot, Cundinamarca190 m² · 3 bed · €380/m² · 4 days on RealHuntA house in a gated estate in Girardot: 3 bedrooms (the main one with its own terrace and bathroom), 3 bathrooms, living room, dining room, an open…](https://realhunt.co/deal/co-girardot-house-72k-3635)
+- [Score 91New€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 4 days on RealHuntA cool, spacious two-storey house with a garage in Urbanización Bella Suiza, El Carmelo, 13 minutes from Cali past the new Juanchito bridge.](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
+- [Score 86€176,300Two-storey house with a mountain-view balcony and estate poolSanta Fe de Antioquia, Antioquia150 m² · 3 bed · €1,175/m² · 17 days on RealHuntCommunity fee €149 a monthAsking COP 650,000,000 (about €176,300).](https://realhunt.co/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m)
+- [Score 85€203,500Sea-view four-bed flat on the 16th floor one block from Marbella beach, CartagenaMarbella, Bolívar132 m² · 4 bed · €1,542/m² · 17 days on RealHuntCommunity fee €203 a monthAsking COP 750,000,000 (about €203,500).](https://realhunt.co/deal/co-cartagena-marbella-sea-view-flat-four-bed-750m)
 
 ### Compare the 8 homes, cheapest first
 

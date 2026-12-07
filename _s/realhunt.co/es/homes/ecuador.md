@@ -11,11 +11,11 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva66.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · Añadida hoy](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
-- [La más barataNueva41.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · Añadida hoy](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
-- [Más metros por el dineroNueva61.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · Añadida hoy](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
+- [Mejor notaNueva66.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
+- [La más barataNueva41.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
+- [Más metros por el dineroNueva61.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
 
-RealHunt tiene hoy 6 casas en venta en Ecuador, con precios de 41.052 € a 132.023 €. La más barata cuesta 41.052 €: [Casa de 5 dormitorios en una comunidad privada en Guayaquil](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2), en Los Claveles (160 m², 5 dormitorios). El precio mediano es de 66.040 € (385 €/m²), frente a 99.900 € (905 €/m²) de las 1648 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 6 casas en venta en Ecuador, con precios de 41.052 € a 132.023 €. La más barata cuesta 41.052 €: [Casa de 5 dormitorios en una comunidad privada en Guayaquil](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2), en Los Claveles (160 m², 5 dormitorios). El precio mediano es de 66.040 € (385 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
 
 Viviendas
 6
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 93
 
-Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,12 +43,12 @@ Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Ecuador)
 
-- [Nota 93Nueva66.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · Añadida hoyUna casa familiar espaciosa de 240 m² en una parcela de 104 m² en La Prosperina, Guayaquil, distribuida en varios niveles, con garaje para 2…](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
-- [Nota 92Nueva41.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · Añadida hoyUna casa de 160 m² en una parcela de 122 m² en la comunidad privada Los Claveles en Guayaquil, con seguridad, perímetro cerrado, garaje, salas de…](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
-- [Nota 92Nueva61.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · Añadida hoyUna casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur de Guayaquil, con 7 dormitorios, adecuada para una vivienda…](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
-- [Nota 92Nueva82.768 €Casa moderna de 4 dormitorios con sauna y terraza de barbacoaQuito, Pichincha215 m² · 4 dorm. · 385 €/m² · Añadida hoyUna casa moderna de 215 m² en una parcela de 246 m² en Quito, con 4 dormitorios, 5 cuartos de baño, 2 plazas de aparcamiento, una terraza con zona…](https://realhunt.co/es/deal/ec-quito-house-83k-6yxm)
-- [Nota 90Nueva53.414 €Casa de 3 plantas con patio cubierto en una comunidad cerradaPomasqui, Quito132 m² · 3 dorm. · 405 €/m² · 3 días en RealHuntUna casa de tres plantas de 132 m² en una comunidad cerrada en Pomasqui, al norte de Quito.](https://realhunt.co/es/deal/ec-pomasqui-house-53k-zuo1)
-- [Nota 89Nueva132.023 €Villa lista para entrar a vivir de 3 dormitorios con piscina privada y despachoGuayaquil, Guayas160 m² · 3 dorm. · 825 €/m² · 8 días en RealHuntEsta villa lista para entrar a vivir es una casa moderna en una comunidad cerrada.](https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k)
+- [Nota 93Nueva66.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · 1 día en RealHuntUna casa familiar espaciosa de 240 m² en una parcela de 104 m² en La Prosperina, Guayaquil, distribuida en varios niveles, con garaje para 2…](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
+- [Nota 92Nueva41.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · 1 día en RealHuntUna casa de 160 m² en una parcela de 122 m² en la comunidad privada Los Claveles en Guayaquil, con seguridad, perímetro cerrado, garaje, salas de…](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
+- [Nota 92Nueva61.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · 1 día en RealHuntUna casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur de Guayaquil, con 7 dormitorios, adecuada para una vivienda…](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
+- [Nota 92Nueva82.768 €Casa moderna de 4 dormitorios con sauna y terraza de barbacoaQuito, Pichincha215 m² · 4 dorm. · 385 €/m² · 1 día en RealHuntUna casa moderna de 215 m² en una parcela de 246 m² en Quito, con 4 dormitorios, 5 cuartos de baño, 2 plazas de aparcamiento, una terraza con zona…](https://realhunt.co/es/deal/ec-quito-house-83k-6yxm)
+- [Nota 90Nueva53.414 €Casa de 3 plantas con patio cubierto en una comunidad cerradaPomasqui, Quito132 m² · 3 dorm. · 405 €/m² · 4 días en RealHuntUna casa de tres plantas de 132 m² en una comunidad cerrada en Pomasqui, al norte de Quito.](https://realhunt.co/es/deal/ec-pomasqui-house-53k-zuo1)
+- [Nota 89Nueva132.023 €Villa lista para entrar a vivir de 3 dormitorios con piscina privada y despachoGuayaquil, Guayas160 m² · 3 dorm. · 825 €/m² · 9 días en RealHuntEsta villa lista para entrar a vivir es una casa moderna en una comunidad cerrada.](https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k)
 
 ### Compara las 6 viviendas, de más barata a más cara
 
@@ -103,7 +103,7 @@ Por característica [Con garaje 4](https://realhunt.co/es/cheap-houses/with-gara
 
 Por país [Dinamarca 422](https://realhunt.co/es/homes/denmark) [Francia 293](https://realhunt.co/es/homes/france) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 140](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 75](https://realhunt.co/es/homes/greece) [Polonia 46](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 30](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Eslovenia 9](https://realhunt.co/es/homes/slovenia) [Rumanía 9](https://realhunt.co/es/homes/romania) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Brasil 8](https://realhunt.co/es/homes/brazil) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Panamá 7](https://realhunt.co/es/homes/panama) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Estonia 6](https://realhunt.co/es/homes/estonia) [Serbia 6](https://realhunt.co/es/homes/serbia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Tailandia 5](https://realhunt.co/es/homes/thailand) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Chile 3](https://realhunt.co/es/homes/chile) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 2 de estas 6 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 6 de estas 6 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
 Estos anuncios proceden de green-acres.fr (5), ec.green-acres.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 

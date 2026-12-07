@@ -11,11 +11,11 @@ Lista cambiada por última vez el 20 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [La más barata220.000 €Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, WaterfordTramore, condado de Waterford76 m² · 2 dorm. · 2.895 €/m² · 16 días en RealHuntComunidad 85 euros al mes](https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
-- [Más metros por el dinero230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 16 días en RealHuntComunidad 169 euros al mes](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Mejor nota170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 17 días en RealHunt](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [La más barata220.000 €Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, WaterfordTramore, condado de Waterford76 m² · 2 dorm. · 2.895 €/m² · 17 días en RealHuntComunidad 85 euros al mes](https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
+- [Más metros por el dinero230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 17 días en RealHuntComunidad 169 euros al mes](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
 
-RealHunt tiene hoy 4 viviendas en venta en Irlanda, con precios de 170.000 € a 230.000 €. La más barata cuesta 170.000 €: [Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k), en Killala (95 m², 1 dormitorio). El precio mediano es de 230.000 € (2.255 €/m²), frente a 99.900 € (905 €/m²) de las 1648 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 4 viviendas en venta en Irlanda, con precios de 170.000 € a 230.000 €. La más barata cuesta 170.000 €: [Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k), en Killala (95 m², 1 dormitorio). El precio mediano es de 230.000 € (2.255 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
 
 Viviendas
 4
@@ -38,16 +38,16 @@ Mejor nota
 Gastos de compra
 2.5–3.5%
 
-Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/ireland/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Ireland)
 
-- [Nota 83170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 16 días en RealHuntUna casa de dos plantas recientemente renovada en Gore Street en el centro de Killala, a un corto paseo del puerto en Killala Bay.](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [Nota 80230.000 €Casa adosada de dos dormitorios con vistas al mar en el Atlántico en Kilkieran, ConnemaraKilkieran, condado de Galway102 m² · 2 dorm. · 2.255 €/m² · 16 días en RealHuntUna casa adosada en un pequeño y ordenado desarrollo en un sitio elevado sobre el Atlántico cerca del pueblo de Kilkieran en Connemara, con…](https://realhunt.co/es/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
-- [Nota 80230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 16 días en RealHuntComunidad 169 euros al mesUn apartamento de tres dormitorios de 121 m² por 230.000 euros, vendido completamente amueblado, con un amarre privado en el puerto incluido.](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
-- [Nota 77220.000 €Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, WaterfordTramore, condado de Waterford76 m² · 2 dorm. · 2.895 €/m² · 16 días en RealHuntComunidad 85 euros al mesUn piso de planta baja en la promoción Pebble Beach en Tramore, a distancia de paseo de la playa y del paseo marítimo, situado entre césped con…](https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
+- [Nota 83170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 17 días en RealHuntUna casa de dos plantas recientemente renovada en Gore Street en el centro de Killala, a un corto paseo del puerto en Killala Bay.](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [Nota 80230.000 €Casa adosada de dos dormitorios con vistas al mar en el Atlántico en Kilkieran, ConnemaraKilkieran, condado de Galway102 m² · 2 dorm. · 2.255 €/m² · 17 días en RealHuntUna casa adosada en un pequeño y ordenado desarrollo en un sitio elevado sobre el Atlántico cerca del pueblo de Kilkieran en Connemara, con…](https://realhunt.co/es/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
+- [Nota 80230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 17 días en RealHuntComunidad 169 euros al mesUn apartamento de tres dormitorios de 121 m² por 230.000 euros, vendido completamente amueblado, con un amarre privado en el puerto incluido.](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Nota 77220.000 €Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, WaterfordTramore, condado de Waterford76 m² · 2 dorm. · 2.895 €/m² · 17 días en RealHuntComunidad 85 euros al mesUn piso de planta baja en la promoción Pebble Beach en Tramore, a distancia de paseo de la playa y del paseo marítimo, situado entre césped con…](https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
 
 ### Compara las 4 viviendas, de más barata a más cara
 

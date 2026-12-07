@@ -9,7 +9,7 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 3 viviendas desde 30.000 € mediana 49.000 €
 
-RealHunt tiene hoy 3 casas en venta en Letonia, con precios de 30.000 € a 80.000 €. La más barata cuesta 30.000 €: [Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en Sabile](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj), en Jaunsabile (162 m²). El precio mediano es de 49.000 € (197 €/m²), frente a 99.900 € (905 €/m²) de las 1648 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 3 casas en venta en Letonia, con precios de 30.000 € a 80.000 €. La más barata cuesta 30.000 €: [Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en Sabile](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj), en Jaunsabile (162 m²). El precio mediano es de 49.000 € (197 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
 
 Viviendas
 3
@@ -29,15 +29,15 @@ Tamaño mediano
 Mejor nota
 94
 
-Datos del 6 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Latvia)
 
-- [Nota 94Nueva49.000 €Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosqueStaicele, Limbaži249 m² · 197 €/m² · Añadida hoyUna casa de ladrillo de 249 m² con 10 habitaciones en la pequeña ciudad ribereña de Staicele, en una parcela de 6.390 m² con el bosque como vecino…](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj)
-- [Nota 92Nueva30.000 €Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en SabileJaunsabile, Sabile162 m² · 185 €/m² · Añadida hoyUna casa histórica de mampostería de dos plantas de 162 m² en Jaunsabile, Sabile, distribuida como cinco pisos, en 800 m² de terreno, vendida…](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj)
-- [Nota 90Nueva80.000 €Casa con sauna y garaje cerca del río Gauja y el mar, con trenes a RigaGauja, cerca de Riga151 m² · 530 €/m² · 3 días en RealHuntUna casa de 151 m² en Gauja cerca de Carnikava: una casa de 1990 con una parte nueva añadida en 2007, un garaje y una sauna.](https://realhunt.co/es/deal/lv-gauja-house-80k-35jh)
+- [Nota 94Nueva49.000 €Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosqueStaicele, Limbaži249 m² · 197 €/m² · 1 día en RealHuntUna casa de ladrillo de 249 m² con 10 habitaciones en la pequeña ciudad ribereña de Staicele, en una parcela de 6.390 m² con el bosque como vecino…](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj)
+- [Nota 92Nueva30.000 €Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en SabileJaunsabile, Sabile162 m² · 185 €/m² · 1 día en RealHuntUna casa histórica de mampostería de dos plantas de 162 m² en Jaunsabile, Sabile, distribuida como cinco pisos, en 800 m² de terreno, vendida…](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj)
+- [Nota 90Nueva80.000 €Casa con sauna y garaje cerca del río Gauja y el mar, con trenes a RigaGauja, cerca de Riga151 m² · 530 €/m² · 4 días en RealHuntUna casa de 151 m² en Gauja cerca de Carnikava: una casa de 1990 con una parte nueva añadida en 2007, un garaje y una sauna.](https://realhunt.co/es/deal/lv-gauja-house-80k-35jh)
 
 ### Compara las 3 viviendas, de más barata a más cara
 

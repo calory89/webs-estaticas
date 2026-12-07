@@ -1,6 +1,6 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 7 de diciembre de 2026, se añadieron 382 casas a RealHunt, en 29 países. La mayoría están en Dinamarca (195), Estados Unidos (78) y Polonia (11). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul (15.322 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 7 de diciembre de 2026, se añadieron 383 casas a RealHunt, en 30 países. La mayoría están en Dinamarca (195), Estados Unidos (78) y Polonia (11). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul (15.322 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
@@ -37,19 +37,20 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Bélgica | 1 | 99.000 € | 99.000 € |
 | Bulgaria | 1 | 20.450 € | 20.450 € |
 | Croacia | 1 | 25.000 € | 25.000 € |
+| Georgia | 1 | 40.290 € | 40.290 € |
 | Perú | 1 | 52.511 € | 52.511 € |
 | España | 1 | 69.500 € | 69.500 € |
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| diciembre de 2026 | 382 | 29 | 66.354 € |
+| diciembre de 2026 | 383 | 30 | 66.354 € |
 | noviembre de 2026 | 860 | 44 | 125.000 € |
 | octubre de 2026 | 296 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.648 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.649 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

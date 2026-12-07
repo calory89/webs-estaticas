@@ -7975,6 +7975,7 @@ m/sb/fr-provence-riez-renovated-village-house-dpe-b-159k-0.webp
 m/sb/fr-provence-saint-martin-de-castillon-village-house-210k-0.webp
 m/sb/fr-virlet-house-78k-uzca-0.webp
 m/sb/fr-yvrac-et-malleyrand-1700s-stone-house-180m2-189k-0.webp
+m/sb/ge-ruispiri-house-40k-0759-0.webp
 m/sb/gr-ano-volos-pelion-stone-house-gulf-view-167k-0.webp
 m/sb/gr-charakopio-house-50k-zgpe-0.webp
 m/sb/gr-chios-volissos-1881-stone-house-175k-0.webp
@@ -10208,6 +10209,16 @@ sb/fr-yvrac-et-malleyrand-1700s-stone-house-180m2-189k-6.webp
 sb/fr-yvrac-et-malleyrand-1700s-stone-house-180m2-189k-7.webp
 sb/fr-yvrac-et-malleyrand-1700s-stone-house-180m2-189k-8.webp
 sb/fr-yvrac-et-malleyrand-1700s-stone-house-180m2-189k-9.webp
+sb/ge-ruispiri-house-40k-0759-0.webp
+sb/ge-ruispiri-house-40k-0759-1.webp
+sb/ge-ruispiri-house-40k-0759-2.webp
+sb/ge-ruispiri-house-40k-0759-3.webp
+sb/ge-ruispiri-house-40k-0759-4.webp
+sb/ge-ruispiri-house-40k-0759-5.webp
+sb/ge-ruispiri-house-40k-0759-6.webp
+sb/ge-ruispiri-house-40k-0759-7.webp
+sb/ge-ruispiri-house-40k-0759-8.webp
+sb/ge-ruispiri-house-40k-0759-9.webp
 sb/gr-ano-volos-pelion-stone-house-gulf-view-167k-0.webp
 sb/gr-ano-volos-pelion-stone-house-gulf-view-167k-1.webp
 sb/gr-ano-volos-pelion-stone-house-gulf-view-167k-2.webp

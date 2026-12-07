@@ -11,11 +11,11 @@ List last changed 6 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€66,040Spacious 5-bedroom house over several levelsLa Prosperina, Guayaquil240 m² · 5 bed · €275/m² · Added today](https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d)
-- [CheapestNew€41,0525-bedroom house in a gated community in GuayaquilLos Claveles, Guayaquil160 m² · 5 bed · €257/m² · Added today](https://realhunt.co/deal/ec-los-claveles-house-41k-2in2)
-- [Most space for the moneyNew€61,426Three-storey corner house with 7 bedrooms in southern GuayaquilGuayaquil, Guayas202 m² · 7 bed · €304/m² · Added today](https://realhunt.co/deal/ec-southern-guayaquil-house-61k-azyq)
+- [Best scoreNew€66,040Spacious 5-bedroom house over several levelsLa Prosperina, Guayaquil240 m² · 5 bed · €275/m² · 1 day on RealHunt](https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d)
+- [CheapestNew€41,0525-bedroom house in a gated community in GuayaquilLos Claveles, Guayaquil160 m² · 5 bed · €257/m² · 1 day on RealHunt](https://realhunt.co/deal/ec-los-claveles-house-41k-2in2)
+- [Most space for the moneyNew€61,426Three-storey corner house with 7 bedrooms in southern GuayaquilGuayaquil, Guayas202 m² · 7 bed · €304/m² · 1 day on RealHunt](https://realhunt.co/deal/ec-southern-guayaquil-house-61k-azyq)
 
-RealHunt lists 6 houses for sale in Ecuador today, priced from €41,052 to €132,023. The cheapest costs €41,052: [5-bedroom house in a gated community in Guayaquil](https://realhunt.co/deal/ec-los-claveles-house-41k-2in2), in Los Claveles (160 m², 5 bedrooms). The median price is €66,040 (€385/m²), against €99,900 (€905/m²) for the 1648 homes on RealHunt in 39 countries.
+RealHunt lists 6 houses for sale in Ecuador today, priced from €41,052 to €132,023. The cheapest costs €41,052: [5-bedroom house in a gated community in Guayaquil](https://realhunt.co/deal/ec-los-claveles-house-41k-2in2), in Los Claveles (160 m², 5 bedrooms). The median price is €66,040 (€385/m²), against €99,900 (€905/m²) for the 1649 homes on RealHunt in 39 countries.
 
 Homes
 6
@@ -35,7 +35,7 @@ Median size
 Top score
 93
 
-Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,12 +43,12 @@ Data of 6 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Ecuador)
 
-- [Score 93New€66,040Spacious 5-bedroom house over several levelsLa Prosperina, Guayaquil240 m² · 5 bed · €275/m² · Added todayA spacious 240 m² family house on a 104 m² plot in La Prosperina, Guayaquil, laid out over several levels, with a garage for 2 vehicles, a front…](https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d)
-- [Score 92New€41,0525-bedroom house in a gated community in GuayaquilLos Claveles, Guayaquil160 m² · 5 bed · €257/m² · Added todayA 160 m² house on a 122 m² plot in the gated Los Claveles community in Guayaquil, with security, an enclosed perimeter, a garage, living and…](https://realhunt.co/deal/ec-los-claveles-house-41k-2in2)
-- [Score 92New€61,426Three-storey corner house with 7 bedrooms in southern GuayaquilGuayaquil, Guayas202 m² · 7 bed · €304/m² · Added todayA three-storey corner house of 202 m² on a 96 m² plot in southern Guayaquil, with 7 bedrooms, suited to a family home with a business on the…](https://realhunt.co/deal/ec-southern-guayaquil-house-61k-azyq)
-- [Score 92New€82,768Modern 4-bedroom house with a sauna and BBQ terraceQuito, Pichincha215 m² · 4 bed · €385/m² · Added todayA modern 215 m² house on a 246 m² plot in Quito, with 4 bedrooms, 5 bathrooms, 2 parking spaces, a terrace with a BBQ area, a sauna, a Turkish…](https://realhunt.co/deal/ec-quito-house-83k-6yxm)
-- [Score 90New€53,4143-storey house with covered patio in a gated communityPomasqui, Quito132 m² · 3 bed · €405/m² · 3 days on RealHuntA three-storey house of 132 m² in a gated community in Pomasqui, north of Quito.](https://realhunt.co/deal/ec-pomasqui-house-53k-zuo1)
-- [Score 89New€132,023Move-in ready 3-bedroom villa with private pool and officeGuayaquil, Guayas160 m² · 3 bed · €825/m² · 8 days on RealHuntThis move-in ready villa is a modern home in a gated community.](https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k)
+- [Score 93New€66,040Spacious 5-bedroom house over several levelsLa Prosperina, Guayaquil240 m² · 5 bed · €275/m² · 1 day on RealHuntA spacious 240 m² family house on a 104 m² plot in La Prosperina, Guayaquil, laid out over several levels, with a garage for 2 vehicles, a front…](https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d)
+- [Score 92New€41,0525-bedroom house in a gated community in GuayaquilLos Claveles, Guayaquil160 m² · 5 bed · €257/m² · 1 day on RealHuntA 160 m² house on a 122 m² plot in the gated Los Claveles community in Guayaquil, with security, an enclosed perimeter, a garage, living and…](https://realhunt.co/deal/ec-los-claveles-house-41k-2in2)
+- [Score 92New€61,426Three-storey corner house with 7 bedrooms in southern GuayaquilGuayaquil, Guayas202 m² · 7 bed · €304/m² · 1 day on RealHuntA three-storey corner house of 202 m² on a 96 m² plot in southern Guayaquil, with 7 bedrooms, suited to a family home with a business on the…](https://realhunt.co/deal/ec-southern-guayaquil-house-61k-azyq)
+- [Score 92New€82,768Modern 4-bedroom house with a sauna and BBQ terraceQuito, Pichincha215 m² · 4 bed · €385/m² · 1 day on RealHuntA modern 215 m² house on a 246 m² plot in Quito, with 4 bedrooms, 5 bathrooms, 2 parking spaces, a terrace with a BBQ area, a sauna, a Turkish…](https://realhunt.co/deal/ec-quito-house-83k-6yxm)
+- [Score 90New€53,4143-storey house with covered patio in a gated communityPomasqui, Quito132 m² · 3 bed · €405/m² · 4 days on RealHuntA three-storey house of 132 m² in a gated community in Pomasqui, north of Quito.](https://realhunt.co/deal/ec-pomasqui-house-53k-zuo1)
+- [Score 89New€132,023Move-in ready 3-bedroom villa with private pool and officeGuayaquil, Guayas160 m² · 3 bed · €825/m² · 9 days on RealHuntThis move-in ready villa is a modern home in a gated community.](https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k)
 
 ### Compare the 6 homes, cheapest first
 
@@ -103,7 +103,7 @@ By feature [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-ecu
 
 By country [Denmark 422](https://realhunt.co/homes/denmark) [France 293](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 140](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 75](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 12](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Romania 9](https://realhunt.co/homes/romania) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Panama 7](https://realhunt.co/homes/panama) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Serbia 6](https://realhunt.co/homes/serbia) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 2 of these 6 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 6 of these 6 homes were checked against the original listing in the last 30 days.
 
 These listings come from green-acres.fr (5), ec.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
