@@ -1,6 +1,6 @@
 # ReelRole
 
-> ReelRole is a video-first hiring platform. Talent (including remote high-ticket sales closers) records a 30–90 second video instead of sending a CV. Companies browse video profiles for free and pay only to unlock contact details: €5 per unlock or €20/month for unlimited unlocks. Free for talent, always. Operated by Equinox Investment Group LLC.
+> ReelRole is a video-first hiring platform. Talent (including remote high-ticket sales closers) records a 30 to 90 second video instead of sending a CV. Companies browse video profiles for free and pay only to unlock contact details: €5 per unlock or €20/month for unlimited unlocks. Free for talent, always. Operated by Equinox Investment Group LLC.
 
 ## Key pages
 - [Home](https://reelrole.com/): what ReelRole is
