@@ -888,3 +888,227 @@ a.k-src:hover{color:var(--k-sea);border-bottom-color:currentColor}
   .sx-tw td[data-l="#"]+td{display:inline-block;width:calc(100% - 2.8em);text-align:start!important;font-weight:700;font-size:var(--k-fs-md,16px);padding:0 0 8px}
   .sx-tw td[data-l="#"]+td::before{content:none!important}
 }
+
+/* ==== p58 design polish (7 Dec 2026): 100 numbered improvements, loaded on every page after the design system.
+   Tokens only (--k-*), so light and dark themes both work. The homepage payment-check animation (.ka*) is not touched. ==== */
+
+/* 1 generated pages (registers, business, index editions): the site container, set by the worker (.kgen) */
+.kgen{padding-block:clamp(20px,3vw,40px) var(--k-sec)}
+.kgen>.wrap{max-width:var(--k-wrap)}
+/* 2 every data table scrolls inside itself on small screens, never the page */
+@media (max-width:820px){main table.kfacts,main table.k-table,main .ti-t{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}}
+.ktable-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+/* 3 table frame: hairline border, rounded corners */
+.kgen table.kfacts,.ktable-wrap>table{border:1px solid var(--k-line);border-radius:10px;border-collapse:separate;border-spacing:0;background:var(--k-surface);width:100%}
+/* 4 table head: small, muted, on a sunken band */
+.kgen table.kfacts thead th,.ktable-wrap>table thead th{background:var(--k-sunken);color:var(--k-muted);font-size:var(--k-fs-xs);font-weight:650;text-align:start;letter-spacing:.01em;padding:10px 12px;border-bottom:1px solid var(--k-line);vertical-align:bottom}
+/* 5 sticky header inside the scroll box */
+.ktable-wrap{max-height:none}.ktable-wrap>table thead th{position:sticky;top:0;z-index:1}
+/* 6 roomier cells */
+.kgen table.kfacts td,.kgen table.kfacts tbody th,.ktable-wrap>table td{padding:9px 12px;border-bottom:1px solid var(--k-line);vertical-align:top}
+.kgen table.kfacts tr:last-child>*{border-bottom:0}
+/* 7 zebra rows */
+.kgen table.kfacts tbody tr:nth-child(even)>*{background:color-mix(in srgb,var(--k-sunken) 45%,transparent)}
+/* 8 row hover */
+.kgen table.kfacts tbody tr:hover>*{background:var(--k-brand-soft)}
+/* 9 tabular figures in tables, stats and prices */
+table,.hp-t,.price,.kti-stat b,.tile b{font-variant-numeric:tabular-nums}
+/* 10 numbers do not wrap mid-figure */
+.kgen td:has(>b:only-child),.kgen td:not(:first-child){white-space:nowrap}
+/* 11 first column sticks while a wide table scrolls on mobile */
+@media (max-width:820px){.kgen table.kfacts td:first-child,.kgen table.kfacts th:first-child{position:sticky;left:0;background:var(--k-surface);z-index:1}}
+/* 12 scroll shadows show there is more table to the side */
+.ktable-wrap{background:linear-gradient(90deg,var(--k-surface) 30%,transparent) left/40px 100% no-repeat local,linear-gradient(270deg,var(--k-surface) 30%,transparent) right/40px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(14,26,43,.14),transparent) left/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(14,26,43,.14),transparent) right/12px 100% no-repeat scroll;border-radius:10px;margin:16px 0 24px}
+/* 13 thin scrollbars on side-scrolling rows */
+.ktable-wrap,.kchips,.ktoc,.n33-ms .wrap{scrollbar-width:thin;scrollbar-color:var(--k-line-2) transparent}
+/* 14 balanced headings */
+h1,h2,h3,.lead{text-wrap:balance}
+/* 15 no orphans in paragraphs */
+p,li{text-wrap:pretty}
+/* 16 generated pages: display type for h1 */
+.kgen h1{font-family:var(--k-display);font-size:var(--k-fs-4xl);line-height:var(--k-lh-tight);letter-spacing:-.01em;margin:0 0 14px;max-width:22ch}
+/* 17 generated pages: section headings rhythm */
+.kgen h2{font-family:var(--k-display);font-size:var(--k-fs-2xl);line-height:var(--k-lh-snug);margin:clamp(32px,4vw,48px) 0 12px}
+.kgen h3{font-size:var(--k-fs-lg);margin:24px 0 8px}
+/* 18 generated pages: lead paragraph */
+.kgen .lead{font-size:var(--k-fs-lg);color:var(--k-ink-2);line-height:1.55;max-width:var(--k-measure);margin:0 0 20px}
+/* 19 reading measure for body text */
+.kgen p,.kgen ul,.kgen ol{max-width:var(--k-measure)}
+/* 20 lists: brand markers */
+.kgen ul li::marker{color:var(--k-brand)}
+.kgen ul,.kgen ol{padding-inline-start:1.2em}.kgen li{margin:0 0 8px}
+/* 21 numbered steps as circles */
+.kgen ol:not(.ksrc){list-style:none;counter-reset:ks;padding-inline-start:0}
+.kgen ol:not(.ksrc)>li{counter-increment:ks;position:relative;padding-inline-start:46px;margin:0 0 18px;min-height:32px}
+.kgen ol:not(.ksrc)>li::before{content:counter(ks);position:absolute;inset-inline-start:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--k-brand);color:var(--k-on-brand);display:grid;place-items:center;font-weight:700;font-size:var(--k-fs-sm)}
+/* 22 sources list: small and numbered */
+.ksrc{font-size:var(--k-fs-sm);color:var(--k-muted)}.ksrc li::marker{color:var(--k-faint)}
+/* 23 small print */
+.k-small{font-size:var(--k-fs-sm);color:var(--k-muted)}
+/* 24 code chips */
+.kgen code,.prose code{font-family:var(--k-mono);font-size:.88em;background:var(--k-sunken);border:1px solid var(--k-line);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+/* 25 long links and hashes never break the layout */
+.kgen a,.k-small,.ksrc{overflow-wrap:anywhere}
+/* 26 link underline that reads well */
+main a:not(.btn):not(.k-btn){text-underline-offset:.18em;text-decoration-thickness:from-font}
+/* 27 link hover */
+main a:not(.btn):not(.k-btn):hover{text-decoration-thickness:2px}
+/* 28 chip navigation */
+.kchips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:8px 0 20px;scroll-snap-type:x proximity;max-width:100%}
+.kchips>a,.kchips>b{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--k-line-2);border-radius:999px;padding:7px 14px;font-size:var(--k-fs-sm);text-decoration:none;color:var(--k-ink-2);background:var(--k-surface);white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
+.kchips>a:hover{border-color:var(--k-brand);color:var(--k-brand)}
+/* 29 current chip */
+.kchips>b{background:var(--k-ink);border-color:var(--k-ink);color:var(--k-paper)}
+/* 30 tool cards grid */
+.kbiz-t{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;max-width:none!important}
+.kbiz-t>li{border:1px solid var(--k-line);border-radius:12px;padding:16px 18px;background:var(--k-surface);margin:0;color:var(--k-muted);font-size:var(--k-fs-sm);transition:border-color .15s,transform .15s,box-shadow .15s}
+.kbiz-t>li b{color:var(--k-ink);font-size:var(--k-fs-md)}.kbiz-t>li a{text-decoration:none}
+/* 31 card hover lift */
+.kbiz-t>li:hover{border-color:var(--k-brand);transform:translateY(-2px);box-shadow:0 8px 24px rgba(14,26,43,.08)}
+/* 32 card arrow */
+.kbiz-t>li a b::after{content:" \2192";color:var(--k-brand)}
+[dir=rtl] .kbiz-t>li a b::after{content:" \2190"}
+/* 33 generated page hero band */
+.kgen-h{background:var(--k-sunken);border-bottom:1px solid var(--k-line);padding:clamp(28px,4vw,56px) 0 clamp(20px,3vw,36px);margin:0}.kgen-h+.kgen{padding-top:clamp(16px,2.5vw,32px)}.kgen-h .kchips{margin-bottom:0}
+.kgen-h .eyebrow{font-size:var(--k-fs-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--k-brand);margin:0 0 10px}
+/* 34 call-to-action box */
+.kcta{border:1px solid var(--k-line);background:linear-gradient(135deg,var(--k-brand-soft),var(--k-surface));border-radius:14px;padding:clamp(18px,2.5vw,28px);margin:36px 0 8px;max-width:820px}
+.kcta h2{margin-top:0!important}.kcta .btn{margin:6px 8px 0 0}
+/* 35 "not offered yet" list in muted ink */
+.knot li{color:var(--k-muted)}.knot li::marker{content:"\25CB  ";color:var(--k-faint)}
+/* 36 rules box */
+.krules{border-inline-start:3px solid var(--k-ok);background:var(--k-ok-bg);border-radius:0 12px 12px 0;padding:6px 20px 10px;margin:28px 0;max-width:820px}
+.krules h2{margin-top:14px!important;font-size:var(--k-fs-xl)!important}
+/* 37 download links as chips */
+.kdl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}.kdl a{border:1px solid var(--k-line-2);border-radius:8px;padding:6px 12px;font-size:var(--k-fs-sm);text-decoration:none;background:var(--k-surface)}.kdl a:hover{border-color:var(--k-brand)}
+/* 38 stat boxes */
+.kti-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:8px 0 28px;max-width:900px}
+.kti-stat{border:1px solid var(--k-line);border-radius:12px;padding:14px 16px;background:var(--k-surface)}
+.kti-stat b{display:block;font-family:var(--k-display);font-size:var(--k-fs-3xl);line-height:1.1;color:var(--k-ink)}
+.kti-stat span{font-size:var(--k-fs-sm);color:var(--k-muted)}
+/* 39 index value with a bar */
+.kbar{display:inline-flex;align-items:center;gap:8px;min-width:120px}.kbar i{display:inline-block;height:8px;border-radius:4px;background:var(--k-viz-track);width:64px;position:relative;overflow:hidden}
+.kbar i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:var(--k-brand);border-radius:4px}
+/* 40 small sample label */
+.ksm{display:inline-block;font-size:var(--k-fs-xs);color:var(--k-warn);background:var(--k-warn-bg);border-radius:999px;padding:1px 8px;margin-inline-start:6px;white-space:nowrap}
+/* 41 pager buttons */
+nav.pager{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}nav.pager a,nav.pager b{min-width:36px;min-height:36px;display:inline-grid;place-items:center;border:1px solid var(--k-line-2);border-radius:8px;text-decoration:none;font-size:var(--k-fs-sm);padding:0 8px;background:var(--k-surface)}
+/* 42 current page */
+nav.pager b{background:var(--k-ink);color:var(--k-paper);border-color:var(--k-ink)}nav.pager a:hover{border-color:var(--k-brand)}
+/* 43 FAQ blocks on generated pages */
+.kgen .kfaq{border-top:1px solid var(--k-line);margin-top:36px}.kgen .kfaq h3{border-top:1px solid var(--k-line);padding-top:16px;margin-top:16px}.kgen .kfaq h3:first-of-type{border-top:0}
+/* 44 register facts table as a card */
+.kprj-rg>table.kfacts{max-width:720px}.kprj-rg>table.kfacts tbody th{width:38%;color:var(--k-muted);font-weight:600;text-align:start;background:var(--k-sunken)}
+/* 45 map links as buttons */
+.kprj-rg>p>a[href*="openstreetmap"],.kprj-rg>p>a[href*="google.com/maps"]{display:inline-flex;align-items:center;border:1px solid var(--k-line-2);border-radius:8px;padding:6px 12px;text-decoration:none;background:var(--k-surface);margin:2px 4px 2px 0}
+/* 46 register "by market" and similar short lists as chips */
+.kgen .kchipl{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+/* 47 breadcrumbs */
+.crumb{font-size:var(--k-fs-sm);color:var(--k-muted)}.crumb a{color:inherit}
+/* 48 anchors land below the sticky header */
+:target,h2[id],h3[id],section[id]{scroll-margin-top:84px}
+/* 49 smooth in-page scrolling */
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* 50 clear keyboard focus */
+:focus-visible{outline:3px solid var(--k-brand);outline-offset:2px;border-radius:4px}
+/* 51 selection colour */
+::selection{background:var(--k-brand-soft);color:var(--k-ink)}
+/* 52 images never overflow */
+main img{max-width:100%;height:auto}
+/* 53 buttons press feedback */
+.btn:active,.k-btn:active{transform:translateY(1px)}
+/* 54 primary buttons hover depth */
+.btn-hi:hover{box-shadow:0 6px 18px rgba(35,64,184,.28)}
+/* 55 hero search field focus glow */
+.hero-check input:focus-visible,.k-omni input:focus-visible{box-shadow:0 0 0 4px var(--k-brand-soft);outline-offset:0}
+/* 56 form fields fill their column */
+.kb-short label.f input,.kb-short label.f textarea,.kb-short label.f select{width:100%;box-sizing:border-box}
+/* 57 roomier form fields */
+.kb-short input[type=email],.kb-short input[type=text],.kb-short textarea{min-height:46px;border-radius:10px}
+/* 58 brand checkboxes and radios */
+input[type=checkbox],input[type=radio],input[type=range],progress{accent-color:var(--k-brand)}
+/* 59 readable placeholders */
+::placeholder{color:var(--k-faint);opacity:1}
+/* 60 pricing feature rows keep the "on request" tag beside the text */
+.price~ul li,.card ul li{display:list-item}.card ul li .tag,.per .tag{margin-inline-start:6px;vertical-align:1px}
+/* 61 recommended plan stands out */
+.card.hot,.hot.card{box-shadow:0 18px 40px rgba(14,26,43,.18)}
+/* 62 FAQ summary hover */
+details>summary{cursor:pointer}details>summary:hover{color:var(--k-brand)}
+/* 63 FAQ open animation where supported */
+@supports (interpolate-size:allow-keywords){:root{interpolate-size:allow-keywords}details::details-content{transition:block-size .25s ease,content-visibility .25s allow-discrete;block-size:0;overflow:hidden}details[open]::details-content{block-size:auto}}
+/* 64 footer link hover */
+.fgrid a:hover{color:var(--k-brand);text-decoration:underline}
+/* 65 sticky header glass */
+@supports (backdrop-filter:blur(8px)){.nav{backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px)}}
+/* 66 header shadow once the page scrolls (CSS scroll timeline) */
+@supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){.nav{animation:kp58sh linear both;animation-timeline:scroll(root);animation-range:0 120px}@keyframes kp58sh{to{box-shadow:0 6px 20px rgba(14,26,43,.08)}}}}
+/* 67 reading progress bar on long pages */
+@supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){body:has(.kgen,.kwrap,.prose)::before{content:"";position:fixed;inset:0 0 auto 0;height:3px;background:var(--k-brand);transform-origin:0 50%;transform:scaleX(0);z-index:200;animation:kp58pr linear both;animation-timeline:scroll(root)}@keyframes kp58pr{to{transform:scaleX(1)}}}}
+[dir=rtl] body::before{transform-origin:100% 50%}
+/* 68 shipping ticker pauses under the pointer */
+.ship:hover *{animation-play-state:paused!important}
+/* 69 cross-fade between pages */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}}
+/* 70 Discovery Map preview: rounded with depth */
+.kdm-img img,.kdm-img{border-radius:14px}.kdm-img{box-shadow:0 18px 48px rgba(14,26,43,.14);overflow:hidden}
+/* 71 Discovery Map preview zooms a little on hover */
+@media (hover:hover){.kdm-img img{transition:transform .5s ease}.kdm-img:hover img{transform:scale(1.02)}}
+/* 72 evidence cards on the homepage: hover border */
+.fd{transition:border-color .15s,box-shadow .15s}.fd:hover{border-color:var(--k-line-2);box-shadow:0 8px 22px rgba(14,26,43,.07)}
+/* 73 evidence cards: equal height rows */
+.fds{align-items:stretch}.fds>.fd{height:100%;box-sizing:border-box}
+/* 74 founder quote accent */
+.founder blockquote,.founder .sig{border-inline-start:3px solid var(--k-brand);padding-inline-start:16px}
+/* 75 how-it-works step numbers react */
+.how .node{transition:background-color .2s,color .2s,border-color .2s}.how .node:hover{background:var(--k-brand);color:var(--k-on-brand);border-color:var(--k-brand)}
+/* 76 tighter section spacing on phones */
+@media (max-width:600px){.sec{padding-block:clamp(40px,10vw,56px)}}
+/* 77 phone hero heading size */
+@media (max-width:420px){.hero h1{font-size:clamp(2rem,9vw,2.4rem)}}
+/* 78 bigger tap targets in link rows */
+@media (pointer:coarse){.ktoc a,.kchips a,.n33-ms a{min-height:44px;display:inline-flex;align-items:center}}
+/* 79 project contents bar: fades at the edges and snaps */
+.ktoc{scroll-snap-type:x proximity;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 24px),transparent)}.ktoc a{scroll-snap-align:start}
+/* 80 project pages: data tables never push the page sideways */
+.kwrap{min-width:0}.kwrap table{max-width:100%}
+/* 81 pills */
+.kpill{white-space:nowrap}
+/* 82 abbreviations */
+abbr[title]{text-decoration:underline dotted;text-underline-offset:.2em;cursor:help}
+/* 83 quotes */
+main blockquote{border-inline-start:3px solid var(--k-line-2);margin:20px 0;padding:4px 0 4px 18px;color:var(--k-ink-2)}
+/* 84 horizontal rules */
+main hr{border:0;border-top:1px solid var(--k-line);margin:32px 0}
+/* 85 skip link visible on focus */
+.skip:focus{position:fixed;top:10px;left:10px;z-index:300;background:var(--k-ink);color:var(--k-paper);padding:10px 14px;border-radius:8px}
+/* 86 no layout jump when a scrollbar appears */
+@media (min-width:900px){html{scrollbar-gutter:stable}}
+/* 87 German and Dutch long words hyphenate */
+:lang(de) main p,:lang(nl) main p,:lang(ru) main p{hyphens:auto}
+/* 88 Arabic tables align to the start */
+[dir=rtl] .kgen table th,[dir=rtl] .kgen table td{text-align:right}
+/* 89 empty table cells show a quiet dash */
+.kgen table.kfacts td:empty::after{content:"\2013";color:var(--k-faint)}
+/* 90 strong numbers in tables in ink */
+.kgen table.kfacts td b{color:var(--k-ink)}
+/* 91 headings link colour stays ink */
+.kgen h2 a,.kgen h3 a{color:inherit}
+/* 92 business and index articles keep a readable width */
+.kbiz,.kti,.kprj-rg{max-width:1080px}
+/* 93 lead in muted on index pages under h1 */
+.kgen h1+.lead{margin-top:4px}
+/* 94 nav "Business pages" sticky under the header on desktop */
+@media (min-width:900px){.kbiz>.kchips{position:sticky;top:64px;z-index:5;background:var(--k-paper);padding-top:8px}}
+/* 95 bar charts keep their labels legible */
+.kgen svg text{font-family:var(--k-font)}
+/* 96 dark theme: zebra and hover stay subtle */
+[data-theme=dark] .kgen table.kfacts tbody tr:nth-child(even)>*{background:rgba(255,255,255,.03)}[data-theme=dark] .kgen table.kfacts tbody tr:hover>*{background:rgba(255,255,255,.06)}
+/* 97 reduced motion: no lifts or zooms */
+@media (prefers-reduced-motion:reduce){.kbiz-t>li,.kbiz-t>li:hover,.kdm-img img{transition:none!important;transform:none!important}}
+/* 98 print: no chrome, sources keep their addresses */
+@media print{.nav,.ship,footer,.mcta,.kchips,.ktoc,nav.pager,.kcta{display:none!important}.kgen a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;color:#555}body::before{display:none!important}.kgen table.kfacts{display:table!important}}
+/* 99 print: black on white */
+@media print{body,.kgen,.kgen-h{background:#fff!important;color:#000!important}}
+/* 100 high-contrast mode keeps borders */
+@media (forced-colors:active){.kbiz-t>li,.kti-stat,.kchips>a,.kchips>b,nav.pager a{border:1px solid CanvasText}}
