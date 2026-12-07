@@ -733,6 +733,30 @@ def _text(a, l):
 def _ld(objs): return '<script type="application/ld+json">' + json.dumps(objs, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 def _crumb_ld(crumbs):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + u} for i, (n, u) in enumerate(crumbs)]}
+# Short equivalent of each term for the <title>, taken from its own definition. People search "ojek meaning",
+# "kabupaten in english", "warung que es" (Search Console, Dec 2026): the title now answers that.
+GLOSS = {"en": {"marapu": "ancestral religion of Sumba", "pasola": "ritual spear fight on horseback", "rato": "Marapu ritual leader", "ikat": "cloth dyed before weaving",
+                "hinggi": "men's ikat cloth", "lau": "women's tubular skirt", "mamuli": "gold or silver ornament", "belis": "bridewealth", "nyale": "sea worms",
+                "wulla-poddu": "Marapu sacred month", "parang": "machete", "hak-ulayat": "communal customary land right", "wita": "Central Indonesia Time",
+                "ojek": "motorbike taxi", "bemo": "public minibus", "warung": "small eatery or shop"},
+         "es": {"marapu": "religión ancestral de Sumba", "pasola": "combate ritual a caballo", "rato": "jefe ritual marapu", "ikat": "tejido teñido antes de tejer",
+                "hinggi": "tela masculina de ikat", "lau": "falda tubular femenina", "mamuli": "adorno de oro o plata", "belis": "dote matrimonial", "nyale": "gusanos marinos",
+                "wulla-poddu": "mes sagrado marapu", "parang": "machete", "hak-ulayat": "derecho colectivo sobre la tierra", "wita": "hora de Indonesia central",
+                "ojek": "mototaxi", "bemo": "minibús público", "warung": "local de comida o tienda"}}
+TITLE_FIX = {("kubur-batu", "en"): "Kubur batu meaning in English: megalithic tomb", ("kubur-batu", "es"): "Kubur batu: qué es y qué significa (tumba megalítica)",
+             ("wita", "id"): "WITA artinya Waktu Indonesia Tengah (UTC+8): penjelasan"}
+def term_title(t, l, default):
+    """<title> of a glossary term. English and Spanish name the meaning; other cases keep the old pattern."""
+    name = t["name"][l]
+    if (t["slug"], l) in TITLE_FIX: return TITLE_FIX[(t["slug"], l)]
+    m = re.match(r"^(.*?) \((.*)\)$", name)
+    base, gloss = (m.group(1), m.group(2)) if m else (name, (GLOSS.get(l) or {}).get(t["slug"]))
+    if not gloss or t["slug"] in ("sandalwood-pony", "travel"): return default.format(n=name)
+    pats = {"en": ["{b} meaning in English: {g}", "{b} in English: {g}", "{b}: {g}"], "es": ["{b}: qué es y qué significa ({g})", "{b}: qué significa ({g})", "{b}: {g}"]}.get(l)
+    if not pats: return default.format(n=name)
+    for pt in pats:
+        if len(pt.format(b=base, g=gloss)) <= 60: return pt.format(b=base, g=gloss)
+    return pats[-1].format(b=base, g=gloss)
 def _page(g, l, tpl, title, desc, h1, crumbs, body, ld, kicker="", tail=""):
     """One hub page: head with JSON-LD (the given objects plus BreadcrumbList), masthead, crumbs, a single <h1>, body, footer."""
     s = g["head"](l, title + " · The Sumba Times", desc, tpl, extra=_ld(ld + [_crumb_ld(crumbs + [(h1, tpl.format(l=l))])])) + g["masthead"](l, tpl)
@@ -852,7 +876,7 @@ def _glossary(g, l):
         near = [order[(i + d) % len(order)] for d in (-2, -1, 1, 2)]
         more = f'<section class="gl-more"><h2>{t_["more"]}</h2><ul>' + "".join(f'<li><a href="/{l}/glossary/{x["slug"]}/">{esc(x["name"][l])}</a></li>' for x in near) + f'<li><a href="/{l}/glossary/">{t_["all_terms"]} →</a></li></ul></section>'
         html_ = f'<div class="ans"><b>{t_["def"]}</b><p>{esc(t["def"][l])}</p></div>' + (f'<dl class="gmeta">{meta}</dl>' if meta else "") + f'<div class="body0">{body}</div>{used_h}{src_h}{more}'
-        _page(g, l, tpl, t_["t_title"].format(n=name), t["def"][l], name, [home, (t_["gl"], f"/{l}/glossary/")], html_, [ld], kicker=t_["kick"])
+        _page(g, l, tpl, term_title(t, l, t_["t_title"]), t["def"][l], name, [home, (t_["gl"], f"/{l}/glossary/")], html_, [ld], kicker=t_["kick"])
     groups = ""
     for key, slugs in GL_GROUPS:
         ts = [by[s] for s in slugs if s in by]

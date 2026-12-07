@@ -143,11 +143,21 @@ def place_sentence(g, a, l):
     i = _place_idx(a)
     if i is None or km(i, 0) is None or km(i, 1) is None: return ""
     return S[l]["sentence"].format(n=pages_hubs.pname(a, l), area=pages_hubs.area_l(a, l) or "Sumba", k1=num(km(i, 0), l), h1=HUB["tmc"][l], t1=drv(km(i, 0), l), k2=num(km(i, 1), l), h2=HUB["wgp"][l], t2=drv(km(i, 1), l))
+def _pairs(l):
+    """The town pairs people ask about most, with road km and our driving estimate, for the description of /distances/."""
+    w = {"en": "{a} to {b} {k} km ({t})", "es": "{a} a {b} {k} km ({t})", "id": "{a} ke {b} {k} km ({t})"}[l]
+    out = [w.format(a=HUB[x][l], b=HUB[y][l], k=num(km(IDX[x], IDX[y]), l), t=drv(km(IDX[x], IDX[y]), l)) for x, y in (("tambolaka", "waingapu"), ("waingapu", "waikabubak"))]
+    return ", ".join(out) if l != "es" else "De " + ", de ".join(out)
 def place_desc(g, a, l):
     """Hard facts first for the meta description of a place page (road km from the nearer airport), or ''."""
     i = _place_idx(a)
     if i is None or km(i, 0) is None: return ""
     h = 0 if km(i, 0) <= km(i, 1) else 1; hk = "tmc" if h == 0 else "wgp"
+    reg = regency_of(a)
+    if reg:  # "where is X" is the commonest question about a place: regency and island come first
+        pat = {"en": "In {r} regency, Sumba: {k} km by road from {h} (about {t}).", "es": "En {r}, isla de Sumba: a {k} km por carretera del {h} (unos {t}).",
+               "id": "Di Kabupaten {r}, Pulau Sumba (NTT): {k} km lewat jalan dari {h} (sekitar {t})."}[l]
+        return pat.format(r=REG_NAME[reg][l], k=num(km(i, h), l), h=HUB[hk][l], t=drv(km(i, h), l))
     pat = {"en": "{k} km by road from {h} (about {t}).", "es": "A {k} km por carretera del {h} (unos {t}).", "id": "{k} km lewat jalan dari {h} (sekitar {t})."}[l]
     return pat.format(k=num(km(i, h), l), h=HUB[hk][l], t=drv(km(i, h), l))
 REG_PAGE = {"Southwest Sumba": "southwest-sumba-regency", "West Sumba": "west-sumba-regency", "Central Sumba": "central-sumba-regency", "East Sumba": "east-sumba-regency"}
@@ -203,7 +213,7 @@ def place_box(g, a, l):
 # ---------- pages ----------
 P = {
  "en": {"d_title": "Sumba distances and driving times: table and calculator", "d_h1": "Distances and driving times in Sumba",
-        "d_desc": "Road distance and driving time between Tambolaka, Waikabubak, Waibakul, Waingapu, both airports and {n} places in Sumba. Calculated on OpenStreetMap roads.",
+        "d_desc": "{pairs}. Road distances and driving times between the towns, both airports and {n} places in Sumba, with a calculator.",
         "d_lead": "How far is it? This page gives the road distance and the driving time between the four towns of Sumba, its two airports, the port of Waikelo and {n} beaches, waterfalls, villages and viewpoints. Pick two points in the calculator or read the tables.",
         "calc_t": "Distance calculator", "from": "From", "to": "To", "res": "{a} to {b}: {k} km by road, about {t} driving.", "towns_t": "Between towns, airports and port", "places_t": "From the airports to every place",
         "place": "Place", "area": "Regency", "pairs_t": "Town to town, with the stops on the way", "method_t": "How these numbers were calculated",
@@ -228,7 +238,7 @@ P = {
         "x_lead": "These are the tables behind the pages of The Sumba Times, ready to download. Journalists, students, guides and developers can reuse them under the Creative Commons Attribution 4.0 licence (CC BY 4.0): credit The Sumba Times and link to this page. Each file states its source and the date of the data.",
         "x_file": "File", "x_rows": "Rows", "x_what": "What it contains", "x_src": "Source", "x_lic": "Reuse", "x_lic_p": "Our own compilation is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The underlying sources keep their own terms: OpenStreetMap data is under ODbL, the USGS catalogue is public domain, and Open-Meteo ERA5 data is under CC BY 4.0. Flight and event rows cite the source of each item on its page.", "x_crumb": "Data"},
  "es": {"d_title": "Distancias en Sumba y tiempos en coche: tabla y calculadora", "d_h1": "Distancias y tiempos de trayecto en Sumba",
-        "d_desc": "Distancia por carretera y tiempo en coche entre Tambolaka, Waikabubak, Waibakul, Waingapu, los dos aeropuertos y {n} lugares de Sumba. Calculado sobre carreteras de OpenStreetMap.",
+        "d_desc": "{pairs}. Distancias por carretera y tiempos en coche entre las ciudades, los dos aeropuertos y {n} lugares de Sumba, con calculadora.",
         "d_lead": "¿Cuánto se tarda? Esta página da la distancia por carretera y el tiempo en coche entre las cuatro ciudades de Sumba, sus dos aeropuertos, el puerto de Waikelo y {n} playas, cascadas, aldeas y miradores. Elige dos puntos en la calculadora o consulta las tablas.",
         "calc_t": "Calculadora de distancias", "from": "Desde", "to": "Hasta", "res": "De {a} a {b}: {k} km por carretera, unos {t} en coche.", "towns_t": "Entre ciudades, aeropuertos y puerto", "places_t": "De los aeropuertos a cada lugar",
         "place": "Lugar", "area": "Regencia", "pairs_t": "De ciudad a ciudad, con las paradas del camino", "method_t": "Cómo se han calculado estas cifras",
@@ -253,7 +263,7 @@ P = {
         "x_lead": "Estas son las tablas que hay detrás de las páginas de The Sumba Times, listas para descargar. Periodistas, estudiantes, guías y desarrolladores pueden reutilizarlas con la licencia Creative Commons Atribución 4.0 (CC BY 4.0): hay que citar a The Sumba Times y enlazar esta página. Cada archivo indica su fuente y la fecha de los datos.",
         "x_file": "Archivo", "x_rows": "Filas", "x_what": "Qué contiene", "x_src": "Fuente", "x_lic": "Reutilización", "x_lic_p": "Nuestra recopilación se publica con licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Las fuentes de origen mantienen sus condiciones: los datos de OpenStreetMap están bajo ODbL, el catálogo del USGS es de dominio público y los datos ERA5 de Open-Meteo están bajo CC BY 4.0. Las filas de vuelos y eventos citan la fuente de cada dato en su página.", "x_crumb": "Datos"},
  "id": {"d_title": "Jarak dan waktu tempuh di Sumba: tabel dan kalkulator", "d_h1": "Jarak dan waktu tempuh di Sumba",
-        "d_desc": "Jarak lewat jalan darat dan waktu berkendara antara Tambolaka, Waikabubak, Waibakul, Waingapu, dua bandara, dan {n} tempat wisata di Sumba. Dihitung dari data jalan OpenStreetMap.",
+        "d_desc": "{pairs}. Jarak lewat jalan dan waktu berkendara antarkota, dua bandara, dan {n} tempat wisata di Sumba, dengan kalkulator.",
         "d_lead": "Berapa jauh dan berapa jam? Halaman ini memuat jarak lewat jalan darat dan waktu berkendara antara empat kota di Sumba, dua bandaranya, Pelabuhan Waikelo, dan {n} pantai, air terjun, kampung adat, dan bukit. Pilih dua titik di kalkulator atau baca tabelnya.",
         "calc_t": "Kalkulator jarak", "from": "Dari", "to": "Ke", "res": "{a} ke {b}: {k} km lewat jalan darat, sekitar {t} berkendara.", "towns_t": "Antarkota, bandara, dan pelabuhan", "places_t": "Dari bandara ke setiap tempat wisata",
         "place": "Tempat", "area": "Kabupaten", "pairs_t": "Rute antarkota dan tempat singgah di jalan", "method_t": "Cara angka ini dihitung",
@@ -348,8 +358,8 @@ def _distances(g, l):
             + _table([t["place"], t["area"], esc(HUB["tmc"][l]), "", esc(HUB["wgp"][l]), ""], prow, 2) +
             f'<h2 id="method">{t["method_t"]}</h2><p>{esc(t["method"].format(d=fdate(g, l)))}</p><p><a href="/data/sumba-distances.csv">{t["dl"]} (CSV)</a> · <a href="/{l}/data/">{P[l]["x_h1"]}</a> · <a href="/{l}/map/">{P[l]["m_h1"]}</a></p>')
     url = pages_hubs.BASE + tpl.format(l=l)
-    pages_hubs._page(g, l, tpl, t["d_title"], t["d_desc"].format(n=n), t["d_h1"], _crumbs(l, g), body,
-                     [_ds(t["d_h1"], t["d_desc"].format(n=n), url, [("/data/sumba-distances.csv", "text/csv")], l), webapp(t["calc_t"], t["d_desc"].format(n=n), url, l)], t["kicker"], js)
+    pages_hubs._page(g, l, tpl, t["d_title"], t["d_desc"].format(n=n, pairs=_pairs(l)), t["d_h1"], _crumbs(l, g), body,
+                     [_ds(t["d_h1"], t["d_desc"].format(n=n, pairs=_pairs(l)), url, [("/data/sumba-distances.csv", "text/csv")], l), webapp(t["calc_t"], t["d_desc"].format(n=n, pairs=_pairs(l)), url, l)], t["kicker"], js)
 
 def _seg_dist(px, py, ax, ay, bx, by):
     dx, dy = bx - ax, by - ay; q = dx * dx + dy * dy

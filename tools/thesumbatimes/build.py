@@ -36,6 +36,7 @@ ARTICLES = ARTICLES + [g for g in _GUIDES if g["slug"] not in _have]
 BASE = "https://thesumbatimes.com"
 INDEXNOW = "7f3c1e9a5b2d4c8e9f0a1b2c3d4e5f60"   # public IndexNow key (served at /<key>.txt)
 import newsletter, seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, engage, pages_start, pages_tools, pages_photo, wow, design
+import seo_overrides
 MODULES = [seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, pages_tools, pages_start, pages_photo, wow]   # extra page modules: each has build(g) and optional SITEMAP / CSS
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 CLARITY = "z9xpaay63s"
@@ -752,7 +753,13 @@ def article_page(a, l):
     if a["slug"] in AIRPORT_LD: extra += '<script type="application/ld+json">' + json.dumps(dict({"@context": "https://schema.org", "@type": "Airport", "address": {"@type": "PostalAddress", "addressRegion": "East Nusa Tenggara", "addressCountry": "ID"}, "containedInPlace": {"@type": "Place", "name": "Sumba"}, "url": url}, **AIRPORT_LD[a["slug"]]), ensure_ascii=False) + "</script>"
     extra += f'<link rel="alternate" type="text/markdown" href="{url}index.md">'
     _pd = pages_geo.place_desc(globals(), a, l)
-    s = head(l, (c.get("seo_title") or c["title"]) + " · The Sumba Times", (_pd + " " + c["dek"]) if _pd else c["dek"], tpl, "article", extra, og) + masthead(l, tpl, grp)
+    _ov = seo_overrides.get(a["slug"], l)
+    _tt = _ov.get("t") or c.get("seo_title") or c["title"]
+    if l == "id" and _pd and not _ov.get("t") and ", Sumba:" in _tt and pages_geo.regency_of(a):
+        # Indonesian readers search the place with its regency ("melolo sumba timur", "kodi sumba barat daya")
+        _t2 = _tt.replace(", Sumba:", ", " + pages_geo.REG_NAME[pages_geo.regency_of(a)]["id"] + ":", 1)
+        if len(_t2) <= 60: _tt = _t2   # only when nothing has to be cut: a title cut mid-phrase reads worse than one without the regency
+    s = head(l, _tt + " · The Sumba Times", _ov.get("d") or ((_pd + " " + c["dek"]) if _pd else c["dek"]), tpl, "article", extra, og) + masthead(l, tpl, grp)
     write(tpl[l] + "index.md", markdown_of(a, l, url))
     srcs = "".join(f'<li><a href="{esc(h)}" rel="{"noopener" if OFFICIAL_SRC.search(h) else "nofollow noopener"}" target="_blank">{esc(t)}</a></li>' for t, h in a.get("sources", []))
     b, toc = with_toc(pages_hubs.glossary_links(globals(), ss_links(place_links(fix_links(body_raw(a, l)), a, l), l), l), l)
