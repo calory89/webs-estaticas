@@ -57,7 +57,7 @@ export async function flPage(env, x, slug) {
   const title = String(x.n).slice(0, 38) + (x.t === 'timeshare' ? ' review: Florida timeshare record' : x.t === 'coop' ? ' review: Florida co-op record' : ' review: Florida condo record') + ' | Kolaboro';
   const desc = strip(quick).slice(0, 155);
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'ApartmentComplex', '@id': url + '#place', name: x.n, url, address: { '@type': 'PostalAddress', streetAddress: x.addr, addressLocality: x.city, addressRegion: 'FL', addressCountry: 'US' }, ...(x.u ? { numberOfAccommodationUnits: x.u } : {}), isBasedOn: SRC },
+    { '@type': 'ApartmentComplex', '@id': url + '#place', name: x.n, url, ...(x.id ? { identifier: { '@type': 'PropertyValue', propertyID: 'Florida DBPR condominium project number', value: x.id } } : {}), ...(x.rd ? { dateModified: x.rd } : {}), address: { '@type': 'PostalAddress', streetAddress: x.addr, addressLocality: x.city, addressRegion: 'FL', addressCountry: 'US' }, ...(x.u ? { numberOfAccommodationUnits: x.u } : {}), isBasedOn: SRC },
     { '@type': 'FAQPage', '@id': url + '#faq', mainEntity: QA.map(q => ({ '@type': 'Question', name: strip(q[0]), acceptedAnswer: { '@type': 'Answer', text: strip(q[1]) } })) },
     crumbs([['Kolaboro', '/'], ['Florida condos', '/projects/florida-condos/'], [x.county + ' County', '/projects/florida-condos-' + slugify(x.county) + '/'], [x.n, '/projects/' + slug + '/']])] };
   return { title, desc, canon: url, body, ld, lastmod: x.rd, alt: () => url, enOnly: true };
