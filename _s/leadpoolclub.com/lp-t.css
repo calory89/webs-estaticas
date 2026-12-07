@@ -182,3 +182,16 @@ html.lpx-d .lp-app #body>p.mut:only-child{background:linear-gradient(100deg,#132
 .lpx-cards select[data-tok]{width:auto;flex:0 1 auto;min-width:0!important}.lpx-cards .lpx-nb{margin:0 0 0 auto!important}
 .lp-app .top{gap:6px}.lp-app .top .brand{font-size:16px}}
 @media (min-width:901px){.lp-app .wrap.wide{grid-template-columns:216px minmax(0,1fr)}.lp-app #body{padding:22px 22px 70px}.lp-app #tbl table{font-size:13.5px}.lp-app td[data-l="email"]{max-width:200px;overflow:hidden;text-overflow:ellipsis}}
+
+/* archipelago chart on static pages (lp-chart.js) */
+.lp-map{background:var(--chart);border-radius:18px;padding:14px 14px 8px;margin:0 0 16px}
+.lp-map svg{width:100%;height:auto;display:block;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:rgba(4,14,30,.38)}
+.lp-map svg .g{stroke:rgba(255,255,255,.13);stroke-width:1}.lp-map svg .gl{fill:#8fb0db;font-size:9px}
+.lp-map svg .land{fill:rgba(255,255,255,.1);stroke:rgba(255,255,255,.4);stroke-width:.8;stroke-linejoin:round}
+.lp-map svg .halo{fill:rgba(242,102,27,.26);stroke:rgba(255,154,97,.8);stroke-width:1}
+.lp-map svg .ring{fill:none;stroke:#fff;stroke-width:1.6;stroke-dasharray:3 3}
+.lp-map svg .dot{fill:#ff8a4a;stroke:#fff;stroke-width:1.2}.lp-map svg .dot0{fill:#0c2548;stroke:#9fc0ea;stroke-width:1.2}
+.lp-map svg .lb{fill:#fff;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#0a1c38;stroke-width:3px;stroke-linejoin:round}.lp-map svg .lb.dim{fill:#a9c6ec;font-weight:500}
+.lp-map svg .lv{fill:#ffd2b8;font-weight:600}.lp-map svg a:hover .dot{fill:#fff}
+.lp-map-note{font-size:12px;color:#8fb0db;margin:6px 4px 0;text-align:right}
+@media (max-width:600px){.lp-map svg .lb{font-size:17px}.lp-map svg .gl{font-size:13px}.lp-map{padding:10px 10px 6px}}
