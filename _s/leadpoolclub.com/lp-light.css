@@ -61,3 +61,5 @@ main .grid.grid-cols-2.gap-3>.rounded-2xl.border.bg-white{position:relative;over
 main .grid.grid-cols-2.gap-3>.rounded-2xl.border.bg-white:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,#0ea5e9,#0b6bd3)}
 #lp-qbar{bottom:76px!important}#lp-qbar a{font-family:Inter,system-ui,sans-serif!important;border-color:#dbe4ef!important}
 aside.bg-slate-950.overflow-hidden{background:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 72px),repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 72px),repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 1px,transparent 1px 18px),repeating-linear-gradient(90deg,rgba(255,255,255,.028) 0 1px,transparent 1px 18px),linear-gradient(165deg,#081629 0%,#0c2548 58%,#0b3f7c 135%)!important}
+/* hero: a faint chart grid, the light side of the same sea chart */
+section.bg-slate-950[class*="pt-28"]{background:repeating-linear-gradient(0deg,rgba(11,107,211,.05) 0 1px,transparent 1px 72px),repeating-linear-gradient(90deg,rgba(11,107,211,.05) 0 1px,transparent 1px 72px),linear-gradient(180deg,#e9f3ff 0%,#f6faff 60%,#fff 100%)!important}
