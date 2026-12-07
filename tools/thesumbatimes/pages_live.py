@@ -150,6 +150,15 @@ F = {
 ROUTE_GUIDES = ["how-to-get-to-sumba-from-bali", "kupang-to-sumba", "labuan-bajo-to-sumba", "surabaya-to-sumba", "jakarta-to-sumba", "europe-to-sumba", "australia-to-sumba"]
 FLIGHT_NEWS = ["new-direct-flights-bali-waingapu"]
 
+def origin_table(g, l, origin="DPS"):
+    """Table of the flights from one origin to both Sumba airports, same rows and sources as /LANG/flights/ (used by route guides)."""
+    t = F[l]; chk_s = _date(g, datetime.date.fromisoformat(CHECKED), l)
+    th = {"en": ["To", "Airline", "Frequency", "Flight time", "Source"], "es": ["Destino", "Aerolínea", "Frecuencia", "Duración", "Fuente"], "id": ["Tujuan", "Maskapai", "Frekuensi", "Lama terbang", "Sumber"]}[l]
+    rows = "".join(f'<tr><td>{esc(AIRPORTS[r["to"]][l].split(",")[0])}</td><td>{esc(r["airline"])}</td><td>{esc(r["freq"][l])}<small>{esc(r["note"][l])}</small></td><td>{_dur(r["mins"], l)}</td><td><a href="{esc(r["source"])}" rel="noopener nofollow">{esc(r["src_name"])}</a><small>{chk_s}</small></td></tr>'
+                   for r in FLIGHTS if r["from"] == origin)
+    return (f'<div class="tw" tabindex="0" role="region" aria-label="{esc(ORIGINS[origin])}"><table class="lv"><caption>{t["cap"]}</caption><thead><tr>'
+            + "".join(f"<th scope=col>{h}</th>" for h in th) + f"</tr></thead><tbody>{rows}</tbody></table></div>")
+
 def flights_page(g, l):
     t = F[l]; tpl = "/{l}/flights/"; chk = datetime.date.fromisoformat(CHECKED); chk_s = _date(g, chk, l)
     body = f'<h1>{t["h1"]}</h1><p class="dek">{t["dek"]}</p><p class="lv-upd">{t["checked"]}: <time datetime="{CHECKED}">{chk_s}</time></p><p>{t["intro"]}</p>'

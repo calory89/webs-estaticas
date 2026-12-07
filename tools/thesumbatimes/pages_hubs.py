@@ -1015,3 +1015,9 @@ def build(g):
     for l in g["LANGS"]:
         _glossary(g, l); best = _best(g, l); _near(g, l); COUNTS[l] = {"glossary": len(TERMS) + 1, "best": len(best) + 1, "near": len(NEAR), "faq_pages": 1, "faq_questions": _faq(g, l)}
     SITEMAP[:] = ["/{l}/glossary/"] + ["/{l}/glossary/" + t["slug"] + "/" for t in TERMS] + ["/{l}/best/"] + ["/{l}/best/" + s + "/" for s in best] + ["/{l}/faq/"] + ["/{l}/near/" + n[0] + "/" for n in NEAR]
+
+# Spanish false friends (Dec 2026): "pasar" is the common verb (to pass, to spend time) and "rato" means "a while"
+# ("un rato"), so in Spanish the Indonesian market word is never linked and Rato only after "los", "ancianos", "sacerdotes".
+for _t in TERMS:
+    if _t["slug"] == "pasar" and "es" not in _t["nolink"]: _t["nolink"] = tuple(_t["nolink"]) + ("es",)
+    if _t["slug"] == "rato": _t["rx"] = dict(_t["rx"], es=r"(?:(?<=los )|(?<=ancianos )|(?<=sacerdotes ))rato\b")

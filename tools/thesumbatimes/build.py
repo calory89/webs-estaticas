@@ -1272,7 +1272,15 @@ def assets():
     except Exception as e:
         print("icons skipped:", e)
 
+def _extend_guides():
+    """Generated extras of some guides (data shared with module pages, so both stay the same)."""
+    import importlib.util as _iu
+    spec = _iu.spec_from_file_location("g_bali_route", os.path.join(os.path.dirname(os.path.abspath(__file__)), "guides", "g_bali_route.py")); m = _iu.module_from_spec(spec); spec.loader.exec_module(m)
+    by = {a["slug"]: a for a in all_items()}
+    m.extend(ARTICLES, lambda l: pages_live.origin_table(globals(), l, "DPS"), lambda slug, l: url_of(by[slug], l) if slug in by else None)
+
 if __name__ == "__main__":
+    _extend_guides()
     shutil.rmtree(OUT, ignore_errors=True)
     for l in LANGS:
         home(l); feed(l); about(l); search_page(l); notfound(l)
