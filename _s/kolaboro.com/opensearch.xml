@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>Kolaboro</ShortName>
+  <Description>Search off-plan projects, developers and official register records on Kolaboro</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="64" height="64" type="image/svg+xml">https://kolaboro.com/k/favicon.svg</Image>
+  <Url type="text/html" method="get" template="https://kolaboro.com/search/?q={searchTerms}"/>
+  <moz:SearchForm>https://kolaboro.com/search/</moz:SearchForm>
+</OpenSearchDescription>
