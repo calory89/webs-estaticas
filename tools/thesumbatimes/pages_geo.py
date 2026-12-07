@@ -288,7 +288,7 @@ CSS = """
 .gtab{width:100%;border-collapse:collapse;font:14.5px/1.35 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;margin:8px 0 18px}.gtab th,.gtab td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.gtab th{font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}.gtab td.n,.gtab th.n{text-align:right;white-space:nowrap}.gscroll{overflow-x:auto}
 .gcp{font:inherit;background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer}
 .gupd dt{font:700 15px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;margin-top:10px}.gupd dd{margin:2px 0 0}
-.gcalc{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 16px;margin:0 0 18px;font:15.5px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.gcalc label{display:inline-block;margin:0 12px 8px 0}.gcalc select{font:inherit;padding:6px;max-width:100%}.gcalc output{display:block;font-weight:700;margin-top:6px}
+.gcalc{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:0;padding:14px 16px;margin:0 0 18px;font:15.5px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.gcalc label{display:inline-block;margin:0 12px 8px 0}.gcalc select{font:inherit;padding:6px;max-width:100%}.gcalc output{display:block;font-weight:700;margin-top:6px}
 @media(max-width:600px){.gbox dl{grid-template-columns:1fr}.gbox dt{margin-top:6px}}
 """
 

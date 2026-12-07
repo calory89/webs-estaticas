@@ -24,7 +24,7 @@ LD_TYPE = {"standards": "WebPage", "corrections": "WebPage", "ai-policy": "WebPa
 TOP_N = 40   # rows in the table of most cited outlets
 
 CSS = """.tru h2{margin-top:1.5em}.tru .rev{font:13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:var(--muted);margin:0 0 1.2em}
-.tru .box{border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--card);padding:12px 16px;margin:16px 0}.tru .box p{margin:.3em 0}
+.tru .box{border:1px solid var(--line);border-top:3px solid var(--ink);background:var(--card);padding:12px 16px;margin:16px 0}.tru .box p{margin:.3em 0}
 .tru td.n,.tru th.n{text-align:right;white-space:nowrap}.tru .more{border-top:3px double var(--line);margin-top:2.2em;padding-top:.6em}.tru .more ul{columns:2;column-gap:28px;padding-left:1.1em}
 @media(max-width:560px){.tru .more ul{columns:1}}"""
 
