@@ -46,6 +46,8 @@ const PAGES = {
   '/hire/closers-uk': ['Hire Closers in the UK | ReelRole', 'Closers in the UK and Ireland who sell in English, on video.'],
   '/guia-closer': ['Cómo ser closer high-ticket en remoto | ReelRole', 'Qué hace un closer, cuánto gana, qué piden las empresas y cómo conseguir tu primer trabajo.'],
   '/closer-guide': ['How to Become a Remote High-Ticket Closer | ReelRole', 'What a closer does, how much they earn, what companies look for and how to land your first job.'],
+  '/hiring-guide': ['How to Hire a High-Ticket Closer | ReelRole', 'What to define before you search, what to look for, how to shortlist by video and how to test a closer before giving them your leads.'],
+  '/guia-contratar-closer': ['Cómo contratar un closer high-ticket | ReelRole', 'Qué definir antes de buscar, qué mirar en un candidato, cómo filtrar por vídeo y cómo probar a un closer antes de darle tus leads.'],
 };
 // App screens: served normally but never indexed.
 const APP = /^\/(talent|company|admin|messages|auth|login|register|reset-password)(\/|$)/;
