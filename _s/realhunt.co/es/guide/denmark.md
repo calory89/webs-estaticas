@@ -32,9 +32,9 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [79.800 € · Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd) · Ranum, Jutlandia Septentrional · nota 98 · 198 m² · 5 dorm.
 - [79.800 € · Villa familiar de 182 m² entre bosque y mar, a 84 min de Copenhague](https://realhunt.co/es/deal/dk-orehoved-80k-12ff7b) · Orehoved, Falster · nota 97 · 182 m² · 5 dorm.
 - [66.400 € · Villa con vistas al fiordo y gran jardín en Thy por 66.000 €](https://realhunt.co/es/deal/dk-hurup-66k-a04f4a) · Hurup, Thy · nota 96 · 115 m² · 4 dorm.
-- [66.300 € · Casa de 3 dormitorios bien conservada con terraza y chimenea en Håsum, Jutlandia Occidental](https://realhunt.co/es/deal/dk-haasum-modernised-house-garden-66k) · Håsum, Jutlandia Occidental · nota 96 · 155 m² · 3 dorm.
-- [73.000 € · Casa de 6 dormitorios bien conservada con terraza y jardín en Skibbild, Jutlandia Occidental](https://realhunt.co/es/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, Jutlandia Occidental · nota 96 · 169 m² · 6 dorm.
 - [52.949 € · Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup](https://realhunt.co/es/deal/dk-pandrup-house-53k-9416) · Pandrup · nota 96 · 238 m² · 5 dorm.
+- [52.949 € · Villa bien mantenida de 244 m² con tres salones en el centro de Balling](https://realhunt.co/es/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · nota 96 · 244 m² · 7 dorm.
+- [66.300 € · Casa de 3 dormitorios bien conservada con terraza y chimenea en Håsum, Jutlandia Occidental](https://realhunt.co/es/deal/dk-haasum-modernised-house-garden-66k) · Håsum, Jutlandia Occidental · nota 96 · 155 m² · 3 dorm.
 
 [Las 421 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
 

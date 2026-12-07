@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 7838,
-  "indexable": 6969,
+  "pages": 7836,
+  "indexable": 6967,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,12 +17,12 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 6950,
+  "pages_with_hreflang": 6948,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 6549,
-  "redirects": 3188,
+  "with_lastmod": 6547,
+  "redirects": 3190,
   "moved_stubs": 468
  },
  "failures": [],
@@ -139,7 +139,7 @@
    "pages": 484,
    "indexable": 484,
    "noindex": 0,
-   "median_words": 1888,
+   "median_words": 1887,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -199,8 +199,8 @@
    "inlinks_under_3": 0
   },
   "/deal/*": {
-   "pages": 1642,
-   "indexable": 1642,
+   "pages": 1641,
+   "indexable": 1641,
    "noindex": 0,
    "median_words": 1580,
    "title_over_60": 1,
@@ -364,7 +364,7 @@
    "pages": 484,
    "indexable": 484,
    "noindex": 0,
-   "median_words": 2159,
+   "median_words": 2155,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -424,10 +424,10 @@
    "inlinks_under_3": 0
   },
   "/es/deal/*": {
-   "pages": 1642,
-   "indexable": 1642,
+   "pages": 1641,
+   "indexable": 1641,
    "noindex": 0,
-   "median_words": 1542,
+   "median_words": 1541,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 6967,
+   "pages with JSON-LD changed": 6965,
    "RealEstateListing: availability left out (advert not confirmed)": 582,
    "Article: image added from the share card": 52
   },
@@ -1200,17 +1200,17 @@
   "twins": 1673,
   "groups": {
    "homes": {
-    "pages": 1642,
-    "twins": 1642,
+    "pages": 1641,
+    "twins": 1641,
     "words": 0,
     "english": 0,
-    "by_hand": 1642,
+    "by_hand": 1641,
     "spanish_pct": 0
    },
    "places": {
     "pages": 1114,
     "twins": 1114,
-    "words": 982058,
+    "words": 981722,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1225,7 +1225,7 @@
    "content": {
     "pages": 599,
     "twins": 597,
-    "words": 469990,
+    "words": 469954,
     "english": 88,
     "by_hand": 44,
     "spanish_pct": 99.98
@@ -1241,16 +1241,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 7838,
-   "indexable": 6969,
+   "checked": 7836,
+   "indexable": 6967,
    "max_depth": 3,
-   "titles_changed_since_last_build": 0,
+   "titles_changed_since_last_build": 62,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2180,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 18,
    "year_in_title": 2,
-   "near_identical_pages": 568,
+   "near_identical_pages": 569,
+   "title_changed_twice_in_28_days": 43,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1367,14 +1368,57 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/french-in-dominican-republic (94%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
-    "... 528 more"
+    "... 529 more"
+   ],
+   "title_changed_twice_in_28_days": [
+    "/cheap-houses/by-the-sea: Houses by the sea (184, from €15,322) · RealHunt",
+    "/cheap-houses/near-valencia: Cheap homes for sale within 100 km of Valencia (11)",
+    "/cheap-houses/over-80-sqm: Houses over 80 m² (1231, from €7,400) · RealHunt",
+    "/cheap-houses/over-80-sqm-in-spain: Homes over 80 m² in Spain (98, from €39,000) · RealHunt",
+    "/cheap-houses/quiet-location-in-spain: Cheap homes away from motorways and railways in Spain (74)",
+    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (787, from €10,240)",
+    "/cheap-houses/with-a-terrace-in-spain: Houses with a terrace or balcony in Spain (124) · RealHunt",
+    "/cheap-houses/with-garden: Houses with a garden (785, from €17,158) · RealHunt",
+    "/cheap-houses/with-garden-in-spain: Houses with a garden in Spain (44, from €60,000) · RealHunt",
+    "/cheap-houses/with-pool: Houses with a pool (123, from €19,910) · RealHunt",
+    "/cheap-houses/with-pool-in-spain: Homes with a pool in Spain (40, from €91,000) · RealHunt",
+    "/es/cheap-houses/by-the-sea: Casas junto al mar en venta (184, desde 15.322 €) · RealHunt",
+    "/es/cheap-houses/near-valencia: Viviendas baratas en venta a menos de 100 km de Valencia",
+    "/es/cheap-houses/over-80-sqm: Casas de más de 80 m² en venta (1231, desde 7.400 €)",
+    "/es/cheap-houses/over-80-sqm-in-spain: Viviendas de más de 80 m² en venta en España (98) · RealHunt",
+    "/es/cheap-houses/quiet-location-in-spain: Casas lejos de autopistas y vías de tren en España (74)",
+    "/es/cheap-houses/with-a-terrace: Casas con terraza o balcón en venta (787, desde 10.240 €)",
+    "/es/cheap-houses/with-a-terrace-in-spain: Casas con terraza o balcón en venta en España (124)",
+    "/es/cheap-houses/with-garden: Casas con jardín en venta (785, desde 17.158 €) · RealHunt",
+    "/es/cheap-houses/with-garden-in-spain: Casas con jardín en venta en España (44, desde 60.000 €)",
+    "/es/cheap-houses/with-pool: Casas con piscina en venta (123, desde 19.910 €) · RealHunt",
+    "/es/cheap-houses/with-pool-in-spain: Viviendas con piscina en venta en España (40) · RealHunt",
+    "/es/homes: Casas en venta por país: 1.641 viviendas en 39 países",
+    "/es/homes/spain/2-bedroom: Viviendas de 2 dormitorios en venta en España (50)",
+    "/es/homes/spain: Casas en venta en España (161, desde 39.000 €) · RealHunt",
+    "/es/homes/spain/page/2: Casas en venta en España (161, desde 39.000 €): página 2",
+    "/es/homes/spain/page/3: Casas en venta en España (161, desde 39.000 €): página 3",
+    "/es/homes/spain/page/4: Casas en venta en España (161, desde 39.000 €): página 4",
+    "/es/homes/spain/page/5: Casas en venta en España (161, desde 39.000 €): página 5",
+    "/es/homes/spain/page/6: Casas en venta en España (161, desde 39.000 €): página 6",
+    "/es/homes/spain/under-200000: Casas en venta en España por menos de 200.000 € (151)",
+    "/es/homes/spain/valencian-community: Viviendas en venta en la Comunidad Valenciana (44)",
+    "/es/homes/spain/valencian-community/under-200000: Casas en la Comunidad Valenciana por menos de 200.000 € (39)",
+    "/homes: Homes for sale by country: 1641 homes in 39 countries",
+    "/homes/spain/2-bedroom: 2-bedroom homes for sale in Spain (50, from €49,000)",
+    "/homes/spain: Houses for sale in Spain (161, from €39,000) · RealHunt",
+    "/homes/spain/page/2: Houses for sale in Spain (161, from €39,000): page 2",
+    "/homes/spain/page/3: Houses for sale in Spain (161, from €39,000): page 3",
+    "/homes/spain/page/4: Houses for sale in Spain (161, from €39,000): page 4",
+    "/homes/spain/page/5: Houses for sale in Spain (161, from €39,000): page 5",
+    "... 3 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 190,
    "2": 5065,
-   "3": 1712
+   "3": 1710
   },
   "noindex": {
    "set by its template": 419,
@@ -1474,11 +1518,11 @@
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 281.5
+       "kb": 281.3
       },
       {
        "path": "/sitemap/homes",
-       "kb": 259.9
+       "kb": 259.8
       },
       {
        "path": "/es/rentals/copenhagen",
@@ -1524,7 +1568,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 634,
+     "over": 632,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1550,7 +1594,7 @@
     },
     "deal": {
      "limit_kb": 120,
-     "pages": 3284,
+     "pages": 3282,
      "over": 0,
      "biggest": [
       {
@@ -1577,16 +1621,7 @@
     }
    }
   },
-  "dupes": [
-   {
-    "why": "price_size_place",
-    "key": "190000|85|cumbre del sol, benitachell (jávea)|spain",
-    "slugs": [
-     "es-cumbre-del-sol-190k-901839",
-     "es-cumbre-del-sol-190k-503985"
-    ]
-   }
-  ]
+  "dupes": []
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
@@ -1643,7 +1678,7 @@
   "sitemap-homes-serbia.xml": 6,
   "sitemap-homes-slovenia.xml": 9,
   "sitemap-homes-south-africa.xml": 5,
-  "sitemap-homes-spain.xml": 170,
+  "sitemap-homes-spain.xml": 169,
   "sitemap-homes-sweden.xml": 37,
   "sitemap-homes-switzerland.xml": 10,
   "sitemap-homes-thailand.xml": 6,
@@ -1708,7 +1743,7 @@
   "sitemap-es-homes-serbia.xml": 6,
   "sitemap-es-homes-slovenia.xml": 9,
   "sitemap-es-homes-south-africa.xml": 5,
-  "sitemap-es-homes-spain.xml": 170,
+  "sitemap-es-homes-spain.xml": 169,
   "sitemap-es-homes-sweden.xml": 37,
   "sitemap-es-homes-switzerland.xml": 10,
   "sitemap-es-homes-thailand.xml": 6,
@@ -1722,14 +1757,14 @@
  "pack": {
   "bundles": 256,
   "in_bundles": {
-   "en": 1642,
-   "es": 1642
+   "en": 1641,
+   "es": 1641
   },
   "single_files": {
    "en": 0,
    "es": 0
   },
-  "in_sitemaps": 3284,
+  "in_sitemaps": 3282,
   "in_sitemaps_not_served": []
  }
 }

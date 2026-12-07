@@ -9,9 +9,9 @@ Updated 7 December 2026
 ### Today's figures
 
 What | Homes
-Homes on RealHunt today | 1,642
-Advert confirmed online in the last 30 days | 1,189
-Last reading: advert online | 1,086
+Homes on RealHunt today | 1,641
+Advert confirmed online in the last 30 days | 1,188
+Last reading: advert online | 1,085
 Last reading: advert removed | 75
 Last reading: the portal blocked the program | 444
 Last reading: no answer | 2

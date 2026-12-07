@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 7 December 2026, RealHunt lists 170 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 170 homes is €125,000 (€1,231 per m², from the 167 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 7 December 2026, RealHunt lists 169 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 169 homes is €125,000 (€1,231 per m², from the 166 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 170 |
+| Homes on RealHunt | 169 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,231 (167 homes with a known size) |
-| Median size | 99 m² |
+| Median price per m² | €1,231 (166 homes with a known size) |
+| Median size | 100 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 7.5–14% of the price (as of 2026) |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 170 homes, best score first
+## The 169 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -1167,14 +1167,6 @@ https://realhunt.co/deal/es-puerto-de-la-cruz-173k-078511
 A first-floor flat in the Frontera-Primavera complex in Costa del Silencio, south Tenerife, finished with wood panelling and a vertical garden: living room with an equipped open kitchen and air conditioning, a separate bedroom, a bathroom with shower and a large terrace with an awning. Communal pool and gardens. Sold furnished. Tenerife South airport is 10 minutes away.
 
 https://realhunt.co/deal/es-costa-del-silencio-190k-930174
-
-### Bright 2-bed flat with open views and a palm-fringed pool in Cumbre del Sol
-
-€190,000 · Cumbre del Sol, Benitachell (Jávea) · 85 m² · 2 bedrooms · RealHunt score 81 · added 2026-10-11
-
-A bright flat in Cumbre del Sol, Benitachell, with open, clear views over the hills: two large double bedrooms with built-in wardrobes, a full bathroom, a cosy living-dining room with a fully equipped open kitchen and split air conditioning, and a 15 m² terrace. Lift, communal pool among palms and gardens. Jávea and Moraira are 10 minutes away.
-
-https://realhunt.co/deal/es-cumbre-del-sol-190k-901839
 
 ### 2-bedroom bungalow with private garden and terrace in Orihuela, Costa Blanca, Alicante
 

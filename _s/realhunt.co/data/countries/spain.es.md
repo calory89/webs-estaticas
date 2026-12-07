@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 7 de diciembre de 2026, RealHunt publica 170 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 170 casas es de 125.000 € (1.231 € por m², calculado con las 167 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 7 de diciembre de 2026, RealHunt publica 169 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 169 casas es de 125.000 € (1.231 € por m², calculado con las 166 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 170 |
+| Casas en RealHunt | 169 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.231 € (167 casas de superficie conocida) |
-| Superficie mediana | 99 m² |
+| Precio mediano por m² | 1.231 € (166 casas de superficie conocida) |
+| Superficie mediana | 100 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 7,5–14% del precio (cifras de 2026) |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 170 casas, de mejor a peor nota
+## Las 169 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -1167,14 +1167,6 @@ https://realhunt.co/es/deal/es-puerto-de-la-cruz-173k-078511
 Apartamento en primera planta del complejo Frontera-Primavera, en Costa del Silencio (sur de Tenerife), acabado con paneles de madera y jardín vertical: salón con cocina abierta equipada y aire acondicionado, dormitorio independiente, baño con ducha y una gran terraza con toldo. Piscina y jardines comunitarios. Se vende amueblado. El aeropuerto de Tenerife Sur está a 10 minutos.
 
 https://realhunt.co/es/deal/es-costa-del-silencio-190k-930174
-
-### Piso luminoso de 2 dormitorios con vistas abiertas y piscina con palmeras en Cumbre del Sol
-
-190.000 € · Cumbre del Sol, Benitachell (Jávea) · 85 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-10-11
-
-Piso luminoso en Cumbre del Sol, Benitachell, con vistas abiertas y despejadas sobre las lomas: dos dormitorios dobles amplios con armarios empotrados, baño completo, salón comedor acogedor con cocina americana totalmente equipada y aire acondicionado por split, y terraza de 15 m². Ascensor, piscina comunitaria entre palmeras y jardines. Jávea y Moraira a 10 minutos.
-
-https://realhunt.co/es/deal/es-cumbre-del-sol-190k-901839
 
 ### Bungalow de 2 dormitorios con jardín privado y terraza en Orihuela, Costa Blanca, Alicante
 

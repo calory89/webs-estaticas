@@ -15,7 +15,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/property
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 170 checked homes, https://realhunt.co/homes/spain
+RealHunt: 169 checked homes, https://realhunt.co/homes/spain
 
 ## Portugal
 

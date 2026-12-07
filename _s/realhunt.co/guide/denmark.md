@@ -32,9 +32,9 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€79,800 · 198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd) · Ranum, North Jutland · score 98 · 198 m² · 5 bed
 - [€79,800 · 182 m² family villa between forest and water, 84 min from Copenhagen](https://realhunt.co/deal/dk-orehoved-80k-12ff7b) · Orehoved, Falster · score 97 · 182 m² · 5 bed
 - [€66,400 · Fjord-view villa with a big garden in Thy for €66k](https://realhunt.co/deal/dk-hurup-66k-a04f4a) · Hurup, Thy · score 96 · 115 m² · 4 bed
-- [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
-- [€73,000 · Well-maintained 6-bedroom house with terrace and garden in Skibbild, West Jutland](https://realhunt.co/deal/dk-skibbild-south-terrace-villa-73k) · Skibbild, West Jutland · score 96 · 169 m² · 6 bed
 - [€52,949 · Country house of 238 m² with a workshop, garage and big garden in Pandrup](https://realhunt.co/deal/dk-pandrup-house-53k-9416) · Pandrup · score 96 · 238 m² · 5 bed
+- [€52,949 · Well-kept 244 m² villa with three living rooms in central Balling](https://realhunt.co/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · score 96 · 244 m² · 7 bed
+- [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
 
 [All 421 homes in Denmark](https://realhunt.co/homes/denmark)
 

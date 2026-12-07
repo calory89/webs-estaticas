@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 1642 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-07 14:10 UTC.
+Today: 1641 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-07 14:37 UTC.
 
 ## Key pages
 
@@ -24,14 +24,14 @@ Today: 1642 homes in 39 countries (a country counts from 3 homes). Updated 2026-
 
 ### To find homes
 
-- [Homes for sale by country: 1642 homes in 39 countries](https://realhunt.co/homes)
+- [Homes for sale by country: 1641 homes in 39 countries](https://realhunt.co/homes)
 - [New homes on RealHunt, newest first](https://realhunt.co/new)
 - [Price drops: homes that just got cheaper](https://realhunt.co/price-drops)
 - [The best homes on RealHunt, by country](https://realhunt.co/best)
 - [What €100,000 buys in 32 countries](https://realhunt.co/what-100k-buys)
 - [Houses for sale in Denmark (421, from €17,158)](https://realhunt.co/homes/denmark)
 - [Houses for sale in France (293, from €39,000)](https://realhunt.co/homes/france)
-- [Houses for sale in Spain (162, from €39,000)](https://realhunt.co/homes/spain)
+- [Houses for sale in Spain (161, from €39,000)](https://realhunt.co/homes/spain)
 - [Houses for sale in the United States (139, from €30,090)](https://realhunt.co/homes/united-states)
 - [Houses for sale in Italy (107, from €12,000)](https://realhunt.co/homes/italy)
 
@@ -164,7 +164,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 
 - [Denmark](https://realhunt.co/llms/denmark.txt): 421 homes
 - [France](https://realhunt.co/llms/france.txt): 312 homes
-- [Spain](https://realhunt.co/llms/spain.txt): 170 homes
+- [Spain](https://realhunt.co/llms/spain.txt): 169 homes
 - [United States](https://realhunt.co/llms/united-states.txt): 144 homes
 - [Italy](https://realhunt.co/llms/italy.txt): 108 homes
 - [Greece](https://realhunt.co/llms/greece.txt): 74 homes
@@ -206,7 +206,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 
 - [Denmark](https://realhunt.co/homes/denmark): 421 homes from €17,158, median €93,100 (€583/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md
 - [France](https://realhunt.co/homes/france): 312 homes from €39,000, median €123,050 (€1,045/m²); buying costs about 7 to 8.5% on top of the price. Text: https://realhunt.co/homes/france.md. Data: https://realhunt.co/data/countries/france.json, https://realhunt.co/data/countries/france.md
-- [Spain](https://realhunt.co/homes/spain): 170 homes from €39,000, median €125,000 (€1,231/m²); buying costs about 7.5 to 14% on top of the price. Text: https://realhunt.co/homes/spain.md. Data: https://realhunt.co/data/countries/spain.json, https://realhunt.co/data/countries/spain.md
+- [Spain](https://realhunt.co/homes/spain): 169 homes from €39,000, median €125,000 (€1,231/m²); buying costs about 7.5 to 14% on top of the price. Text: https://realhunt.co/homes/spain.md. Data: https://realhunt.co/data/countries/spain.json, https://realhunt.co/data/countries/spain.md
 - [United States](https://realhunt.co/homes/united-states): 144 homes from €30,090, median €227,700 (€1,643/m²); buying costs about 2 to 5% on top of the price. Text: https://realhunt.co/homes/united-states.md. Data: https://realhunt.co/data/countries/united-states.json, https://realhunt.co/data/countries/united-states.md
 - [Italy](https://realhunt.co/homes/italy): 108 homes from €12,000, median €97,000 (€1,138/m²); buying costs about 4 to 15% on top of the price. Text: https://realhunt.co/homes/italy.md. Data: https://realhunt.co/data/countries/italy.json, https://realhunt.co/data/countries/italy.md
 - [Greece](https://realhunt.co/homes/greece): 74 homes from €50,000, median €129,000 (€1,357/m²); buying costs about 5.5 to 7% on top of the price. Text: https://realhunt.co/homes/greece.md. Data: https://realhunt.co/data/countries/greece.json, https://realhunt.co/data/countries/greece.md

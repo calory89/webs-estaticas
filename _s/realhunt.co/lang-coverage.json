@@ -54,8 +54,8 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1587,
-   "homes_with_title": 1587,
+   "homes": 1586,
+   "homes_with_title": 1586,
    "not_published": 373,
    "not_published_sample": [
     {
@@ -349,8 +349,8 @@
     "czech-republic": 1,
     "all countries": 9
    },
-   "homes": 1587,
-   "homes_with_title": 1587,
+   "homes": 1586,
+   "homes_with_title": 1586,
    "not_published": 232,
    "not_published_sample": [
     {
@@ -648,8 +648,8 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1587,
-   "homes_with_title": 1587,
+   "homes": 1586,
+   "homes_with_title": 1586,
    "not_published": 373,
    "not_published_sample": [
     {
@@ -947,8 +947,8 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1587,
-   "homes_with_title": 1587,
+   "homes": 1586,
+   "homes_with_title": 1586,
    "not_published": 393,
    "not_published_sample": [
     {
@@ -1246,8 +1246,8 @@
     "czech-republic": 1,
     "all countries": 64
    },
-   "homes": 1587,
-   "homes_with_title": 1587,
+   "homes": 1586,
+   "homes_with_title": 1586,
    "not_published": 393,
    "not_published_sample": [
     {
@@ -1498,6 +1498,6 @@
   "english_pages_linked": 649,
   "spanish_pages_linked": 649
  },
- "home_pages_linked": 3026,
+ "home_pages_linked": 3024,
  "failures": []
 }
