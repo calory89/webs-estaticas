@@ -28,11 +28,16 @@ async function network() {
   const pool = await sb.rpc('lp_pool_stats');
   const delivered = b.batches.reduce((s, x) => s + x.n, 0), used = b.batches.reduce((s, x) => s + x.used, 0);
   const zones = Object.entries((z && z.zones) || {}).sort((a, b) => b[1] - a[1]);
+  const CN = { ES: 'Spain', GB: 'United Kingdom', IT: 'Italy', US: 'United States', AU: 'Australia', FR: 'France', DE: 'Germany', RO: 'Romania', PT: 'Portugal', NL: 'Netherlands', MX: 'Mexico', CA: 'Canada' };
+  const fl = (c) => { try { return String.fromCodePoint(0x1F1E6 + c.charCodeAt(0) - 65, 0x1F1E6 + c.charCodeAt(1) - 65) + ' '; } catch (e) { return ''; } };
+  const cap = (z) => String(z).charAt(0).toUpperCase() + String(z).slice(1);
+  const fsteps = funnel && !Array.isArray(funnel) ? Object.entries(funnel).filter(([, v]) => typeof v === 'number') : [];
+  const fmax = fsteps.length ? Math.max(...fsteps.map(([, v]) => v)) : 0;
+  const funnelHtml = fsteps.length && fmax > 0 ? `<div class="card"><h2>Funnel, last 30 days</h2><div class="lpx-funnel">${fsteps.map(([k, v], i) => { const prev = i ? fsteps[i - 1][1] : 0; return `<div class="lpx-fs"><div class="lpx-fb" style="height:${Math.max(6, (v / fmax) * 120)}px"></div><b>${nf(v)}</b><span>${esc(cap(k.replace(/_/g, ' ')))}</span><em>${i && prev ? (Math.round((v / prev) * 1000) / 10) + ' % of previous' : '&nbsp;'}</em></div>`; }).join('')}</div></div>` : (funnel ? `<div class="card"><h2>Funnel, last 30 days</h2>${table(Array.isArray(funnel) ? funnel : Object.entries(funnel).map(([k, v]) => ({ step: k, value: v })))}</div>` : '');
   body.innerHTML = `<div class="kpis">${kpi('Buyers in the pool', nf(pool.data && pool.data.total))}${kpi('Companies', nf(b.orgs.length))}${kpi('Leads delivered', nf(delivered))}${kpi('Delivered and used', nf(used))}</div>
-   ${bars(((pool.data && pool.data.countries) || []).map((c) => [c.country, c.n]), 'Buyers by country')}${bars(zones, 'Buyers by zone (score 30+), chart')}${funnel && !Array.isArray(funnel) ? bars(Object.entries(funnel).filter(([, v]) => typeof v === 'number'), 'Funnel, last 30 days, chart') : ''}
-   <div class="card"><h2>Buyers by zone (score 30+)</h2>${table(zones.map(([zone, n]) => ({ zone, buyers: n })))}</div>
-   <div class="card"><h2>Funnel, last 30 days</h2>${funnel ? table(Array.isArray(funnel) ? funnel : Object.entries(funnel).map(([k, v]) => ({ step: k, value: v }))) : '<p class="mut">-</p>'}</div>
-   <div class="card"><h2>Stats</h2>${stats ? table(Array.isArray(stats) ? stats : Object.entries(stats).map(([k, v]) => ({ metric: k, value: v }))) : '<p class="mut">-</p>'}</div>`;
+   <div class="lpx-two">${bars(((pool.data && pool.data.countries) || []).map((c) => [fl(c.country) + (CN[c.country] || c.country), c.n]), 'Buyers by country')}${bars(zones.map(([z, n]) => [cap(z), n]), 'Buyers by zone, score 30 or more')}</div>
+   ${funnelHtml}
+   <div class="card"><h2>Network figures</h2>${stats ? table(Array.isArray(stats) ? stats : Object.entries(stats).map(([k, v]) => ({ metric: k, value: v }))) : '<p class="mut">-</p>'}</div>`;
 }
 
 async function companies() {
