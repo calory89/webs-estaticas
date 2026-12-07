@@ -710,6 +710,10 @@ export default {
     // kolaboro.com (b9a, batch 9): public named-facts API /api/v1/projects/<slug>, search index, Atom/JSON feeds, email watch (see kbx_follow.js)
     // kolaboro.com (b10b, batch 10): DID document for did:web:kolaboro.com, the issuer of Kolaboro's W3C verifiable credentials (see kbx_acct.js)
     if (host === 'kolaboro.com' && u.pathname === '/.well-known/did.json' && (req.method === 'GET' || req.method === 'HEAD')) { const ka = await import('./kbx_acct.js'); return ka.did(env); }
+    // kolaboro.com (p57, 7 Dec 2026): /business/<segment>/, /business/products/, /business/pilot/, /transparency-index/2026-q4/ (+ per country) (see kbx_p57.js)
+    if (host === 'kolaboro.com' && (req.method === 'GET' || req.method === 'HEAD') && /^\/business\/[a-z-]+\/?$|^\/transparency-index\/2026-q4/.test(u.pathname)) {
+      try { const P = await import('./kbx_p57.js'); if (P.PATHS.test(u.pathname)) { const shell = p => { const su = new URL(p, u); return this.site(new Request(su, { method: 'GET', headers: { accept: 'text/html' } }), env, ctx, su, host); }; const r = await P.handle(req, u, env, ctx, shell); if (r) return /text\/html/.test(r.headers.get('content-type') || '') ? kbHeaders(r, u) : r; } } catch (e) {}
+    }
     // kolaboro.com (n31a, batch 31): /funnel/, /request-project/, /business/, /money/, /already-signed/, /report/sample/<slug>/, /api/open/{fn,funnel,sv} (see kbx_n31a.js);
     // /pricing/ goes through it only when the owner turns on a flagged offer (env KB_N31_OFFERS), otherwise it is untouched
     if (host === 'kolaboro.com' && (KN31X.test(u.pathname) || (env && env.KB_N31_OFFERS && req.method === 'GET' && /^\/(?:(es|de|fr|nl|ru|zh|ar)\/)?pricing\/$/.test(u.pathname)))) {
@@ -717,7 +721,7 @@ export default {
       const shell = p => { const su = new URL(p, u); return this.site(new Request(su, { method: 'GET', headers: { accept: 'text/html' } }), env, ctx, su, host); };
       try {
         if (!KN31X.test(u.pathname)) { const lg = (/^\/(es|de|fr|nl|ru|zh|ar)\//.exec(u.pathname) || [])[1] || 'en'; const r0 = await this.site(req, env, ctx, u, host); if (r0 && r0.status === 200) return kbHeaders(await kn31x.pricingOffers(r0, lg, env), u); }
-        else { const r = await kn31x.handle(req, u, env, ctx, shell); if (r) return /text\/html/.test(r.headers.get('content-type') || '') ? kbHeaders(r, u) : r; }
+        else { let r = await kn31x.handle(req, u, env, ctx, shell); if (r && u.pathname === '/business/' && r.status === 200) { try { r = await (await import('./kbx_p57.js')).bizAppend(r); } catch (e) {} } if (r) return /text\/html/.test(r.headers.get('content-type') || '') ? kbHeaders(r, u) : r; }
       } catch (e) {}
     }
     // kolaboro.com (n31b, batch 31): /case-studies/, /conflicts-of-interest/, /what-we-cannot-know/, /data-removal/, /report-fraud/, /transparency-report/2026/,
