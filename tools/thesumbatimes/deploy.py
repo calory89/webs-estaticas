@@ -14,13 +14,16 @@ for root, _, files in os.walk(OUT):
         if f.endswith(".html") or f.endswith(".md"):
             # page bodies live in KV under pg/<sha16 of content> (immutable keys), not in the bundle: the bundle only maps path -> key
             _t = open(fp, encoding="utf-8").read(); _k = hashlib.sha1(_t.encode()).hexdigest()[:16]; PAGES[_k] = _t; F[p] = {"k": _k, "e": _k}
+            if '"NewsArticle"' in _t: F[p]["n"] = 1   # news story: never a target when guessing the closest page for an unknown address
         elif f.endswith(TEXT):
             _t = open(fp, encoding="utf-8").read(); F[p] = {"t": _t, "e": hashlib.sha1(_t.encode()).hexdigest()[:16]}
         else: F[p] = {"b64": base64.b64encode(open(fp, "rb").read()).decode()}
 OGF = {}
 if "/_og.json" in F:
     for j in json.loads(F.pop("/_og.json")["t"]): OGF[j["k"][3:]] = j["fb"]
-JS = "const F=" + json.dumps(F, ensure_ascii=False) + ";\nconst OGF=" + json.dumps(OGF) + r""";
+import re as _re
+_CUR = {"css": next((k for k in F if _re.match(r"^/s\.[0-9a-f]+\.css$", k)), ""), "js": {m.group(1): k for k in F for m in [_re.match(r"^/j\.(en|es|id)\.[0-9a-f]+\.js$", k)] if m}}
+JS = "const F=" + json.dumps(F, ensure_ascii=False) + ";\nconst CUR=" + json.dumps(_CUR) + ";\nconst OGF=" + json.dumps(OGF) + r""";
 const RD=F['/_redirects.json']?JSON.parse(F['/_redirects.json'].t):{};
 const ES=new Set(['ES','MX','AR','CO','CL','PE','VE','EC','GT','CU','BO','DO','HN','PY','SV','NI','CR','PA','UY','PR','GQ']);
 const BOT=/bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|whatsapp|telegram|lighthouse|headless|gptbot|claude|anthropic|perplexity|google-extended|ccbot|bytespider|applebot|bingpreview/i;
@@ -103,6 +106,7 @@ async function nl(req,env,u){const H=Object.assign({'content-type':'application/
 // country and referrer host. Bots are skipped. Read by claude-ops jobs/tst_metrics.py for the weekly panel.
 const AIB=[['gptbot','GPTBot'],['oai-searchbot','OAI-SearchBot'],['chatgpt-user','ChatGPT-User'],['claudebot','ClaudeBot'],['claude-user','Claude-User'],['claude-searchbot','Claude-SearchBot'],['perplexitybot','PerplexityBot'],['perplexity-user','Perplexity-User'],['google-extended','Google-Extended'],['googlebot','Googlebot'],['bingbot','bingbot'],['applebot','Applebot'],['bytespider','Bytespider'],['ccbot','CCBot'],['amazonbot','Amazonbot'],['meta-externalagent','Meta-ExternalAgent'],['duckduckbot','DuckDuckBot'],['yandex','Yandex']];
 function refGroup(h){if(!h)return'';if(/(^|\.)google\./.test(h))return'google';if(/bing\.com$/.test(h))return'bing';if(/chatgpt\.com$|openai\.com$/.test(h))return'chatgpt';if(/perplexity\.ai$/.test(h))return'perplexity';if(/copilot\.microsoft\.com$/.test(h))return'copilot';if(/gemini\.google\.com$/.test(h))return'gemini';if(/claude\.ai$/.test(h))return'claude';if(/duckduckgo\.com$|yandex\.|yahoo\.|ecosia\.org$|brave\.com$/.test(h))return'other-search';if(/facebook\.com$|instagram\.com$|t\.co$|x\.com$|tiktok\.com$|pinterest\.|youtube\.com$|linkedin\.com$|reddit\.com$|wa\.me$|whatsapp\.com$|t\.me$/.test(h))return'social';return'other-site'}
+function utmGroup(x){x=(x||'').toLowerCase();if(/chatgpt|openai/.test(x))return'chatgpt';if(/perplexity/.test(x))return'perplexity';if(/copilot/.test(x))return'copilot';if(/gemini/.test(x))return'gemini';if(/claude|anthropic/.test(x))return'claude';if(/newsletter|brevo/.test(x))return'newsletter';return'campaign'}
 async function hit(req,env,u,p){try{const ua=(req.headers.get('user-agent')||'').toLowerCase();if(!ua||req.method!=='GET')return;
  if(BOT.test(ua)){const b=AIB.find(x=>ua.includes(x[0]));if(!b)return;const kb='sb/'+new Date().toISOString().slice(0,10);let o={b:{},p:{}};const vb=await env.IMG.get(kb);if(vb){try{o=JSON.parse(vb)}catch(e){}}
   o.b[b[1]]=(o.b[b[1]]||0)+1;if(/gpt|oai|claude|perplexity/.test(b[0])){const pp=p.replace(/index\.html$/,'');if(o.p[pp]||Object.keys(o.p).length<300)o.p[pp]=(o.p[pp]||0)+1}else if(/googlebot|bingbot/.test(b[0])){const f=b[0].indexOf('google')>-1?'g':'m';o[f]=o[f]||{};const pp=p.replace(/index\.html$/,'');if(o[f][pp]||Object.keys(o[f]).length<1500)o[f][pp]=(o[f][pp]||0)+1}
@@ -111,7 +115,7 @@ async function hit(req,env,u,p){try{const ua=(req.headers.get('user-agent')||'')
  const k='st/'+new Date().toISOString().slice(0,10);let d={pv:0,l:{},p:{},c:{},r:{},s:{}};const v=await env.IMG.get(k);if(v){try{d=JSON.parse(v)}catch(e){}}
  if(d.pv>20000&&Math.random()>0.1)return;const w=d.pv>20000?10:1;const inc=(o,key)=>{if(o[key]||Object.keys(o).length<400)o[key]=(o[key]||0)+w};
  d.pv+=w;d.hr=d.hr||{};inc(d.hr,String(new Date().getUTCHours()));const m=p.match(/^\/(en|es|id)\//);inc(d.l,m?m[1]:'-');inc(d.p,p.replace(/index\.html$/,''));inc(d.c,(req.cf&&req.cf.country)||'-');
- const us_=u.searchParams.get('utm_source');let rh='';try{rh=new URL(req.headers.get('referer')||'').hostname.replace(/^www\./,'')}catch(e){}if(rh&&rh!=='thesumbatimes.com'){inc(d.r,rh);d.g=d.g||{};inc(d.g,refGroup(rh))}else if(!rh){d.g=d.g||{};inc(d.g,us_?'campaign':'direct')}
+ const us_=u.searchParams.get('utm_source');let rh='';try{rh=new URL(req.headers.get('referer')||'').hostname.replace(/^www\./,'')}catch(e){}if(rh&&rh!=='thesumbatimes.com'){inc(d.r,rh);d.g=d.g||{};inc(d.g,refGroup(rh))}else if(!rh){d.g=d.g||{};inc(d.g,us_?utmGroup(us_):'direct')}
  if(us_)inc(d.s,us_.slice(0,30).toLowerCase());
  await env.IMG.put(k,JSON.stringify(d),{expirationTtl:86400*120})}catch(e){}}
 async function ev(req,env){try{if(req.method!=='POST')return new Response('',{status:405});const ua=req.headers.get('user-agent')||'';if(!ua||BOT.test(ua))return new Response(null,{status:204});
@@ -135,6 +139,15 @@ async function top(req,env,u,ctx){const l=['en','es','id'].includes(u.searchPara
 async function miss(req,env,p){try{const ua=req.headers.get('user-agent')||'';if(!ua||BOT.test(ua)||req.headers.get('sec-fetch-mode')!=='navigate')return;const k='st/'+new Date().toISOString().slice(0,10);let d={pv:0,l:{},p:{},c:{},r:{},s:{}};const v=await env.IMG.get(k);if(v){try{d=JSON.parse(v)}catch(e){}}
  d.nf=d.nf||{};const pp=p.replace(/index\.html$/,'').slice(0,120);if(d.nf[pp]||Object.keys(d.nf).length<200)d.nf[pp]=(d.nf[pp]||0)+1;await env.IMG.put(k,JSON.stringify(d),{expirationTtl:86400*120})}catch(e){}}
 const TRK=['fbclid','gclid','igshid','msclkid','mc_cid','mc_eid','ref','ref_src'];
+function pickLang(req){const ck=(req.headers.get('cookie')||'').match(/(?:^|;\s*)st_lang=(en|es|id)/);let l=ck?ck[1]:null;
+ if(!l){const c=(req.cf&&req.cf.country)||req.headers.get('cf-ipcountry')||'';l=ES.has(c)?'es':(c==='ID'?'id':null);}
+ if(!l){const al=(req.headers.get('accept-language')||'').toLowerCase().slice(0,2);l=al==='es'?'es':(al==='id'||al==='ms')?'id':'en';}return l}
+const STOPW=new Set('in to the of a an and for from at on is how what with sumba island indonesia de la el en y los las del para que como por di ke dan yang dari untuk pulau'.split(' '));
+function words(x){return x.split('-').filter(w=>w.length>1&&!STOPW.has(w))}
+let WIDX=null;function guess(l,slug,sec){if(!WIDX){WIDX={en:[],es:[],id:[]};for(const k in F){if(F[k].n)continue;const m=k.match(/^\/(en|es|id)\/(?:(.+?)\/)?([^\/]+)\/index\.html$/);if(m&&!/^\d+$/.test(m[3]))WIDX[m[1]].push([k.slice(0,-10),new Set(words(m[3])),m[2]||m[3],k.split('/').length])}}
+ const q=words(slug);if(q.length<2)return null;let best=null,bs=0,second=0;for(const [path,set,section,depth] of WIDX[l]){let n=0;for(const w of q)if(set.has(w))n++;if(n<2||n/q.length<0.66)continue;const sc=n/q.length-(set.size-n)*0.01+(section===sec?0.005:0)+depth*0.001;if(sc>bs){second=bs;bs=sc;best=path}else if(sc>second)second=sc}
+ return best&&bs>second?best:null}
+let SLUGS=null;function slugIndex(){if(!SLUGS){SLUGS={};for(const k in F){const m=k.match(/^\/(en|es|id)\/(?:.+\/)?([^\/]+)\/index\.html$/);if(m){const key=m[1]+'|'+m[2];SLUGS[key]=SLUGS[key]===undefined?k.slice(0,-10):null}}}return SLUGS}
 export default{async fetch(req,env,ctx){const u=new URL(req.url);
  if(u.pathname==='/api/ev')return ev(req,env);
  if(u.pathname==='/api/top')return top(req,env,u,ctx);
@@ -147,16 +160,25 @@ export default{async fetch(req,env,ctx){const u=new URL(req.url);
  if(/[A-Z]/.test(p)&&!F[p]&&!F[p.endsWith('/')?p+'index.html':p]){const lo=p.toLowerCase();if(F[lo]||F[lo.endsWith('/')?lo+'index.html':lo+'/index.html'])return Response.redirect(u.origin+lo+u.search,301);}
  if(p.endsWith('/index.html')&&p!=='/index.html'){return Response.redirect(u.origin+p.slice(0,-10)+u.search,301);}
  if(p==='/'||p==='/index.html'){const ua=req.headers.get('user-agent')||'';
-  if(!BOT.test(ua)){const ck=(req.headers.get('cookie')||'').match(/(?:^|;\s*)st_lang=(en|es|id)/);
-   let l=ck?ck[1]:null;if(!l){const c=(req.cf&&req.cf.country)||req.headers.get('cf-ipcountry')||'';l=ES.has(c)?'es':(c==='ID'?'id':null);}
-   if(!l){const al=(req.headers.get('accept-language')||'').toLowerCase().slice(0,2);l=al==='es'?'es':(al==='id'||al==='ms')?'id':'en';}
-   return new Response(null,{status:302,headers:Object.assign({'location':'/'+l+'/'+u.search,'cache-control':'private, no-store','vary':'Cookie, Accept-Language'},SEC)});}}
+  if(!BOT.test(ua)){const l=pickLang(req);
+   return new Response(null,{status:302,headers:Object.assign({'location':'/'+l+'/'+u.search,'cache-control':'private, no-store','vary':'Cookie, Accept-Language'},SEC)});}
+  // crawlers and AI assistants get the English front page here (same content the reader is sent to), not an empty language chooser
+  if(F['/en/index.html']){if(env.IMG&&ctx)ctx.waitUntil(hit(req,env,u,'/index.html'));const r1=await page('/en/index.html',200,env);r1.headers.set('content-language','en');return r1;}}
  if(RD[p]||RD[p+'/']){return Response.redirect(u.origin+(RD[p]||RD[p+'/'])+u.search,301);}
  if(p.startsWith('/pdf/')){const k=p.slice(1);const v=env.IMG?await env.IMG.get(k,{type:'arrayBuffer'}):null;if(v){return new Response(v,{headers:Object.assign({'content-type':'application/pdf','cache-control':'public, max-age=86400','x-robots-tag':'noindex'},SEC)});}const m=p.match(/-(en|es|id)\.pdf$/);return Response.redirect(u.origin+'/'+(m?m[1]:'en')+'/guide/sumba-7-days/',302);}
  if(p.startsWith('/img/')||p.startsWith('/og/')){const ck=new Request(u.origin+p);try{const ch=await caches.default.match(ck);if(ch)return ch}catch(e){}const k=p.slice(1);const v=env.IMG?await env.IMG.get(k,{type:'arrayBuffer'}):null;if(v){const R=new Response(v,{headers:hdr(k.split('.').pop(),p.startsWith('/og/')?'public, max-age=86400':'public, max-age=2592000')});if(ctx)ctx.waitUntil(caches.default.put(ck,R.clone()).catch(()=>{}));return R;}const fb=OGF[p.slice(4)];if(fb){const v2=await env.IMG.get('og/'+fb+'.jpg',{type:'arrayBuffer'});if(v2)return new Response(v2,{headers:hdr('jpg','public, max-age=3600')});}return new Response('Not found',{status:404,headers:hdr('txt','public, max-age=60')});}
  if(p.endsWith('/'))p+='index.html';
+ if(p.endsWith('/index.html')&&/text\/markdown/.test(req.headers.get('accept')||'')&&F[p.slice(0,-10)+'index.md']){const rm=await page(p.slice(0,-10)+'index.md',200,env);rm.headers.set('vary','Accept');rm.headers.set('x-robots-tag','noindex');if(env.IMG&&ctx)ctx.waitUntil(hit(req,env,u,p));return rm;}
  if(F[p]){const et=F[p].e?'W/"'+F[p].e+'"':null;if(et&&(req.headers.get('if-none-match')||'').replace(/^W\//,'')===et.slice(2)){return new Response(null,{status:304,headers:Object.assign({'etag':et,'cache-control':'public, max-age=300'},SEC)});}if(p.endsWith('.html')&&env.IMG&&ctx)ctx.waitUntil(hit(req,env,u,p));const r0=await page(p,200,env);if(et)r0.headers.set('etag',et);if(p.endsWith('.json'))r0.headers.set('x-robots-tag','noindex');return r0;}
  if(!/\.[a-z0-9]{2,12}$/i.test(p)&&F[p+'/index.html']){return Response.redirect(u.origin+u.pathname+'/'+u.search,301);}
+ {const ma=p.match(/^\/s\.[0-9a-f]{6,20}\.css$/)?CUR.css:((p.match(/^\/j\.(en|es|id)\.[0-9a-f]{6,20}\.js$/)||[])[1]?CUR.js[p.match(/^\/j\.(en|es|id)\./)[1]]:null);
+  if(ma&&ma!==p)return new Response(null,{status:302,headers:Object.assign({'location':ma,'cache-control':'public, max-age=300'},SEC)});}
+ if(!/^\/(en|es|id)\//.test(p)){const base=p.endsWith('/index.html')?p.slice(0,-10):(/\.[a-z0-9]{2,12}$/i.test(p)?null:p+'/');
+  const cand=base?base+'index.html':p;
+  if(F['/en'+cand]){const bot=BOT.test(req.headers.get('user-agent')||'');const l=bot?'en':pickLang(req);const to=(F['/'+l+cand]?'/'+l:'/en')+(base||p);
+   return new Response(null,{status:bot?301:302,headers:Object.assign({'location':to+u.search,'cache-control':bot?'public, max-age=3600':'private, no-store','vary':'Cookie, Accept-Language'},SEC)});}}
+ {const ml=p.match(/^\/(en|es|id)\/(?:.+\/)?([^\/]+)\/index\.html$/);if(ml&&ml[2].length>5&&/[a-z]/.test(ml[2])){const to=slugIndex()[ml[1]+'|'+ml[2]];if(to)return Response.redirect(u.origin+to+u.search,301);}
+  if(ml&&ml[2].length>5){const gs=guess(ml[1],ml[2],(p.split('/')[2]||''));if(gs){if(env.IMG&&ctx)ctx.waitUntil(miss(req,env,p));return new Response(null,{status:302,headers:Object.assign({'location':gs+u.search,'cache-control':'public, max-age=600','x-tst-guess':'1'},SEC)});}}}
  if(env.IMG&&ctx)ctx.waitUntil(miss(req,env,p));
  const m=p.match(/^\/(en|es|id)\//);return page(m&&F['/'+m[1]+'/404.html']?'/'+m[1]+'/404.html':'/404.html',404,env);}};
 """
