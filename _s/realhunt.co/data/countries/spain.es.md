@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 7 de diciembre de 2026, RealHunt publica 172 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 172 casas es de 125.000 € (1.225 € por m², calculado con las 169 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 7 de diciembre de 2026, RealHunt publica 170 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 170 casas es de 125.000 € (1.231 € por m², calculado con las 167 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 172 |
+| Casas en RealHunt | 170 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.225 € (169 casas de superficie conocida) |
-| Superficie mediana | 96 m² |
+| Precio mediano por m² | 1.231 € (167 casas de superficie conocida) |
+| Superficie mediana | 99 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 7,5–14% del precio (cifras de 2026) |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 172 casas, de mejor a peor nota
+## Las 170 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -199,14 +199,6 @@ https://realhunt.co/es/deal/es-el-valle-93k-84294
 Chalet de una planta en la montaña, a 6 minutos de Villar del Arzobispo, con privacidad y vistas bonitas: salón comedor de 35-40 m², dos dormitorios cada uno con su baño, aire acondicionado, piscina privada, jardín y aparcamiento. Camino asfaltado salvo los últimos 300 metros de pista. 198 m² construidos.
 
 https://realhunt.co/es/deal/es-villar-del-arzobispo-125k-092921
-
-### Terraza comedor de piedra sobre el valle del Andarax
-
-79.500 € · Terque, Almería · 81 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-10-02
-
-Una terraza rústica de piedra con comedor exterior y vistas al valle del Andarax es lo mejor de esta casa cueva amueblada en la zona de Al-Kamar, en Terque. El anuncio incluye dos dormitorios, un baño y un salón abierto con chimenea, y la describe lista para entrar a vivir. Está en el interior, a unos 30 km de la costa. Los interiores conservan acabados tradicionales y sencillos.
-
-https://realhunt.co/es/deal/terque-stone-terrace-cave-79500
 
 ### Casa de 1 dormitorio con terraza en Gualchos
 
@@ -1103,14 +1095,6 @@ https://realhunt.co/es/deal/es-calanas-69k-50943
 85.000 € por 80 m² y 3 dormitorios en Reinosa (Cantabria), unos 1.062 €/m². Con vistas a la montaña. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-reinosa-85k-84223
-
-### Casa reformada de 2 dormitorios con azotea y vistas en Galera, Granada
-
-95.000 € · Galera, Granada · 82 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
-
-La casa está totalmente reformada y modernizada, con cocina nueva y dos baños repartidos en dos plantas. Ofrece 82 m2 habitables con 2 dormitorios y un estudio independiente en la planta baja, con cocina y baño propios. La zona exterior incluye una terraza vallada y una azotea de unos 6 x 6 metros con vistas al pueblo y a las montañas. Un trastero o garaje para un coche está junto a la casa. Huéscar está a 15 minutos y Baza a unos 30 minutos. Precio 95.000 €, unos 1.159 €/m².
-
-https://realhunt.co/es/deal/es-galera-renovated-house-rooftop-terrace-views-95k
 
 ### Casa de 2 dormitorios en Benamargosa
 

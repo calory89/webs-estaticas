@@ -1,6 +1,6 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 7 de diciembre de 2026, RealHunt publica 9 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 9 casas es de 73.500 € (480 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 46.000 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
+A 7 de diciembre de 2026, RealHunt publica 8 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 8 casas es de 73.500 € (539 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 46.000 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026). Con 8 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 9 (muestra pequeña) |
+| Casas en RealHunt | 8 (muestra pequeña) |
 | Precio de salida mediano | 73.500 € |
-| Precio mediano por m² | 480 € (9 casas de superficie conocida) |
+| Precio mediano por m² | 539 € (8 casas de superficie conocida) |
 | Superficie mediana | 175 m² |
 | La más barata y la más cara | 46.000 € · 164.900 € |
 | Nota RealHunt mediana (de 70 a 98) | 93 |
@@ -34,7 +34,7 @@ Fuentes:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## Las 9 casas, de mejor a peor nota
+## Las 8 casas, de mejor a peor nota
 
 ### Casa en buen estado con parcela de 2.000 m² en Terebești
 
@@ -59,14 +59,6 @@ https://realhunt.co/es/deal/ro-capleni-renovated-house-outbuilding-48k
 Casa totalmente reformada en Vașcău, con el interior renovado en 2018 y el exterior en 2024. Tiene cinco habitaciones, cocina equipada, baño, sótano, garaje y cobertizo de almacenaje. Dispone de terraza, un gran jardín y huerto con cenador, y vistas al bosque. El jardín tiene acceso directo al río Crișul Negru. La calefacción es de caldera de leña y caldera eléctrica trifásica, y el centro de esquí Vârtop y el complejo de Moneasa están a unos 30 km. Precio 72.000 €, unos 480 €/m².
 
 https://realhunt.co/es/deal/ro-vascau-renovated-house-forest-views-river-72k
-
-### Casa de 3 dormitorios bien mantenida con jardín y bodega en Mașloc, Timiș
-
-89.000 € · Mașloc, Timiș · 200 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-11-29
-
-Esta casa bien mantenida ofrece 165 m² de superficie útil en un amplio terreno de 1.437 m². La cocina, de unos 50 m², está completamente amueblada y equipada, y hay cuatro habitaciones con suelo de parqué y estufas de azulejo, a las que se accede desde un vestíbulo tipo galería. La calefacción procede de una caldera de pellets con radiadores, y las nuevas cubiertas de chapa y las ventanas de PVC con doble acristalamiento completan su buen estado. El patio pavimentado de unos 300 m² permite aparcar y incluye un garaje, una cocina de verano con desván y una bodega rústica a la que se entra desde una de las habitaciones. El gran jardín, con frutales y viñas, deja espacio para hortalizas, cobertizos o un taller, sujeto a la normativa aplicable. Precio €95.000, unos €475/m².
-
-https://realhunt.co/es/deal/ro-masloc-family-house-garden-cellar-95k
 
 ### Casa de 3 dormitorios bien mantenida con jardín y bodega en Mășloc, Timiș
 
@@ -94,7 +86,7 @@ https://realhunt.co/es/deal/ro-lechinta-classic-house-lake-garage-74k
 
 ### Casa renovada de 3 dormitorios con terraza y garaje en Săbăreni, Giurgiu
 
-137.000 € · Săbăreni, Giurgiu · 175 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
+133.000 € · Săbăreni, Giurgiu · 175 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
 
 La casa se construyó en 2009 y se renovó en 2023, y está totalmente terminada, con suelos y paredes de azulejo, tarima de parquet, puertas interiores y ventanas de doble acristalamiento. La planta baja cuenta con salón, cocina, dormitorio, baño, vestidor y caja de escalera, mientras que la planta superior tiene 2 dormitorios, un despacho, un baño y un balcón, lo que suma 175 m2 de superficie habitable con habitaciones amplias y luminosas. La cocina está amueblada y/o equipada. La calefacción es por radiadores con un sistema central de gas, y la estructura es de hormigón armado con muros de bloques AAC, enlucidos, con aislamiento térmico y cubierta de teja. Cuenta además con un garaje de 24 m2 y una terraza cubierta de 13 m2. El acceso es fácil por Chitila o Dragomirești, por la A0 y/o la A1. Precio €137.000, unos €783/m².
 

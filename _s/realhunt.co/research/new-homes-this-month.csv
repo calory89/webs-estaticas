@@ -1,5 +1,5 @@
 ﻿month,country,homes_added,cheapest_eur,median_price_eur,best_home_url,best_home_score
-2026-12,Denmark,195,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
+2026-12,Denmark,194,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
 2026-12,United States,78,30090,274961,https://realhunt.co/deal/us-shreveport-house-46k-f4n0,94
 2026-12,Poland,11,27127,45211,https://realhunt.co/deal/pl-wilkow-house-27k-asfc,93
 2026-12,Bolivia,10,46181,69086,https://realhunt.co/deal/bo-condominio-amaranto-house-78k-8884,94
@@ -7,11 +7,11 @@
 2026-12,Colombia,6,37421,72291,https://realhunt.co/deal/co-narino-house-52k-6599,95
 2026-12,Estonia,6,35000,54000,https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds,93
 2026-12,Tunisia,6,25159,85830,https://realhunt.co/deal/tn-el-haouaria-villa-60k-kos3,93
-2026-12,Uruguay,6,23489,71403,https://realhunt.co/deal/uy-cuchilla-alta-house-93k-3aym,91
 2026-12,Brazil,5,15322,27628,https://realhunt.co/deal/br-pipa-house-15k-wtbw,93
 2026-12,Ecuador,5,41052,61426,https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d,93
 2026-12,France,5,45000,69000,https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6,91
 2026-12,Serbia,5,64000,86000,https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51,92
+2026-12,Uruguay,5,23489,62902,https://realhunt.co/deal/uy-rivera-house-71k-6bcp,91
 2026-12,Panama,4,64968,70328,https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422,93
 2026-12,Portugal,4,49500,70000,https://realhunt.co/deal/pt-povoa-de-midoes-house-67k-gjbu,91
 2026-12,Slovenia,4,29000,55000,https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y,95
@@ -31,17 +31,17 @@
 2026-12,Spain,1,69500,69500,https://realhunt.co/deal/es-oria-house-70k-d07q,90
 2026-11,France,288,50500,126600,https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k,92
 2026-11,Denmark,182,26700,106500,https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k,96
-2026-11,Spain,68,63000,150000,https://realhunt.co/deal/es-lijar-69k-658718,95
+2026-11,Spain,67,63000,150000,https://realhunt.co/deal/es-lijar-69k-658718,95
 2026-11,Italy,60,22000,130000,https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976,93
-2026-11,Greece,55,80000,140000,https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k,96
+2026-11,Greece,53,80000,145000,https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k,96
 2026-11,United States,43,68751,232400,https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k,95
 2026-11,Portugal,35,68500,145000,https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k,93
 2026-11,Japan,13,7400,22750,https://realhunt.co/deal/jp-saku-forest-villa-16k-837899,94
 2026-11,Canada,10,54029,127654,https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k,93
 2026-11,Finland,9,44900,59000,https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k,93
 2026-11,United Kingdom,8,95449,126500,https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k,86
-2026-11,Romania,7,48000,89000,https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k,94
 2026-11,Bulgaria,6,45000,85000,https://realhunt.co/deal/bg-kula-renovated-house-terrace-59k,91
+2026-11,Romania,6,48000,89000,https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k,94
 2026-11,Uruguay,6,93425,164607,https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k,92
 2026-11,Mexico,5,143000,160200,https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m,88
 2026-11,Poland,5,49707,147509,https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k,93
@@ -73,7 +73,7 @@
 2026-11,Morocco,1,190000,190000,https://realhunt.co/deal/ma-essaouira-pool-garden-terrace-house-190k,90
 2026-11,Serbia,1,50000,50000,https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k,89
 2026-11,South Africa,1,85423,85423,https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k,86
-2026-10,Spain,101,39000,95000,https://realhunt.co/deal/es-rossell-55k-187471380,94
+2026-10,Spain,100,39000,95995,https://realhunt.co/deal/es-rossell-55k-187471380,94
 2026-10,Denmark,43,59700,93200,https://realhunt.co/deal/dk-ranum-79k-6d9fbd,98
 2026-10,Poland,30,53693,75170,https://realhunt.co/deal/pl-bytom-57k-186977,96
 2026-10,Netherlands,18,299000,325000,https://realhunt.co/deal/nl-amsterdam-299k-563619,94

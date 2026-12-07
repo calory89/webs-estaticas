@@ -22,7 +22,7 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Funen | Dinamarca | 15 | 89 | 94 | 93.200 € | 766 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
-| Almería | España | 15 | 88 | 95 | 82.900 € | 981 € |
+| Almería | España | 14 | 88 | 95 | 89.000 € | 1.144 € |
 | Nova Scotia | Canadá | 6 | 88 | 94 | 127.100 € | 930 € |
 | Crete | Grecia | 25 | 87 | 93 | 135.000 € | 1.381 € |
 | East Jutland | Dinamarca | 19 | 87 | 94 | 119.900 € | 729 € |
@@ -33,7 +33,7 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Guarda | Portugal | 5 | 87 | 93 | 135.000 € | 841 € |
 | Podlaskie | Polonia | 5 | 87 | 88 | 71.971 € | 1.087 € |
 | Wakayama | Japón | 5 | 87 | 89 | 34.960 € | s. d. |
-| Granada | España | 20 | 86 | 94 | 95.000 € | 914 € |
+| Granada | España | 19 | 86 | 94 | 95.000 € | 914 € |
 | Vienne | Francia | 14 | 86 | 92 | 122.000 € | 988 € |
 | Lorraine | Francia | 7 | 85 | 89 | 110.000 € | 735 € |
 | Abruzzo | Italia | 5 | 85 | 87 | 59.000 € | 556 € |
@@ -80,7 +80,7 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.649 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.642 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

@@ -2,7 +2,7 @@
 
 Among the 18 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in Japan (€340/m²), Bolivia (€345/m²), Uruguay (€540/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Japan (€49,680) and Germany (€55,000).
 
-Medians of 1,649 listings in 39 countries, each checked by a person, on 7 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 1,642 listings in 39 countries, each checked by a person, on 7 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
 Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
@@ -21,12 +21,12 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 | Serbia (small sample) | 6 | €86,000 | €446 | 6 | 223 m² | €50,000 | €189,000 | 6 | 90 |
 | Thailand (small sample) | 6 | €65,664 | €469 | 6 | 140 m² | €24,089 | €139,500 | 5 | 94 |
 | Panama (small sample) | 7 | €75,648 | €469 | 7 | 210 m² | €64,968 | €145,680 | 6 | 90 |
-| Romania (small sample) | 9 | €73,500 | €480 | 9 | 175 m² | €46,000 | €164,900 | 7 | 93 |
 | Tunisia (small sample) | 8 | €85,838 | €483 | 8 | 220 m² | €25,159 | €205,486 | 3 | 92 |
 | Finland (small sample) | 9 | €59,000 | €516 | 9 | 120 m² | €44,900 | €134,000 | 7 | 91 |
-| Uruguay | 12 | €93,425 | €540 | 12 | 173 m² | €23,489 | €186,300 | 6 | 90 |
+| Romania (small sample) | 8 | €73,500 | €539 | 8 | 175 m² | €46,000 | €164,900 | 7 | 93 |
+| Uruguay | 11 | €93,425 | €540 | 11 | 173 m² | €23,489 | €186,300 | 6 | 90 |
 | Chile (small sample) | 3 | €88,463 | €553 | 3 | 160 m² | €63,980 | €105,455 | 3 | 91 |
-| Denmark | 422 | €93,100 | €583 | 420 | 152 m² | €17,158 | €2,742,952 | 109 | 90 |
+| Denmark | 421 | €93,100 | €583 | 419 | 152 m² | €17,158 | €2,742,952 | 109 | 90 |
 | Bulgaria | 12 | €66,000 | €690 | 12 | 99 m² | €20,450 | €160,000 | 7 | 92 |
 | Sweden | 37 | €72,000 | €701 | 19 | 110 m² | €22,000 | €178,900 | 23 | 84 |
 | Senegal (small sample) | 4 | €199,500 | €741 | 4 | 250 m² | €152,000 | €205,200 | 3 | 91 |
@@ -38,9 +38,9 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 | Germany | 18 | €55,000 | €1,078 | 18 | 54 m² | €40,000 | €199,000 | 7 | 80 |
 | Italy | 108 | €97,000 | €1,138 | 90 | 86 m² | €12,000 | €215,000 | 27 | 82 |
 | Portugal | 41 | €140,000 | €1,221 | 41 | 110 m² | €48,000 | €200,000 | 22 | 83 |
-| Spain | 172 | €125,000 | €1,225 | 169 | 96 m² | €39,000 | €348,000 | 44 | 84 |
-| Greece | 76 | €125,000 | €1,278 | 75 | 96 m² | €50,000 | €210,000 | 32 | 88 |
+| Spain | 170 | €125,000 | €1,231 | 167 | 99 m² | €39,000 | €348,000 | 44 | 84 |
 | Mexico | 12 | €98,621 | €1,354 | 12 | 78 m² | €50,575 | €216,600 | 5 | 86 |
+| Greece | 74 | €129,000 | €1,357 | 73 | 96 m² | €50,000 | €210,000 | 32 | 87 |
 | Czech Republic (small sample) | 3 | €159,600 | €1,464 | 3 | 109 m² | €130,900 | €179,700 | 3 | 84 |
 | United States | 144 | €227,700 | €1,643 | 144 | 149 m² | €30,090 | €1,007,610 | 25 | 86 |
 | United Kingdom (small sample) | 8 | €126,500 | €1,806 | 8 | 90 m² | €95,449 | €198,400 | 6 | 83 |
@@ -52,7 +52,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/prices (
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,649 chosen listings (51% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,642 chosen listings (51% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

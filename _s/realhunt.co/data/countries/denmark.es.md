@@ -1,6 +1,6 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 7 de diciembre de 2026, RealHunt publica 422 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 422 casas es de 93.100 € (583 € por m², calculado con las 420 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 7 de diciembre de 2026, RealHunt publica 421 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 421 casas es de 93.100 € (583 € por m², calculado con las 419 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 422 |
+| Casas en RealHunt | 421 |
 | Precio de salida mediano | 93.100 € |
-| Precio mediano por m² | 583 € (420 casas de superficie conocida) |
+| Precio mediano por m² | 583 € (419 casas de superficie conocida) |
 | Superficie mediana | 152 m² |
 | La más barata y la más cara | 17.158 € · 2.742.952 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 422 casas, de mejor a peor nota
+## Las 421 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -1564,14 +1564,6 @@ https://realhunt.co/es/deal/dk-harre-house-50k-8678
 Una propiedad de campo clásica de cuatro alas con 158 m² de espacio habitable en Aarsvej cerca de Løgstør, en tranquilos alrededores verdes, en una parcela de 4.100 m², cerca de las tiendas, escuelas y puerto de la ciudad. Las fotos muestran una granja amarilla larga, una cocina blanca y un comedor luminoso. Precio: 395.000 coronas danesas (unos 52.949 €), unos 335 €/m².
 
 https://realhunt.co/es/deal/dk-salling-farmhouse-53k-a0d3
-
-### Casa bien conservada de 124 m² con jardín tipo parque cerca del fiordo en Lyngs
-
-52.949 € · Lyngs, Thyholm · 124 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
-
-Una villa encantadora y bien conservada en Jestrup cerca de Lyngs en Thyholm, con buenos salones y un jardín tipo parque con una gran terraza orientada al sur, a unos diez minutos a pie del fiordo. Tiene permiso de vivienda flexible para uso vacacional y está a 6 km de Hvidbjerg, con trenes a Thisted y Struer. Las fotos muestran una casa amarilla con tejado de tejas naranjas, un garaje y un jardín cuidado con setos. Precio: 395.000 coronas danesas (unos 52.949 €), unos 427 €/m².
-
-https://realhunt.co/es/deal/dk-lyngs-house-53k-0636
 
 ### Casa de 1911 de 150 m² con estufa de leña y un taller grande en Lihme
 

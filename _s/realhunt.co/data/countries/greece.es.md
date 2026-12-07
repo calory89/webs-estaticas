@@ -1,6 +1,6 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 7 de diciembre de 2026, RealHunt publica 76 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 76 casas es de 125.000 € (1.278 € por m², calculado con las 75 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 7 de diciembre de 2026, RealHunt publica 74 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 74 casas es de 129.000 € (1.357 € por m², calculado con las 73 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 210.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 76 |
-| Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.278 € (75 casas de superficie conocida) |
+| Casas en RealHunt | 74 |
+| Precio de salida mediano | 129.000 € |
+| Precio mediano por m² | 1.357 € (73 casas de superficie conocida) |
 | Superficie mediana | 96 m² |
 | La más barata y la más cara | 50.000 € · 210.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 5,5–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los compradores de fuera de la UE y EFTA necesitan un permiso para comprar en zonas fronterizas designadas (partes del norte de Grecia e islas del Egeo oriental como el Dodecaneso y Rodas). El gobierno ha anunciado un impuesto de transferencia del 15% para compradores no comunitarios de viviendas a partir del 1 de enero de 2027, aún no definitivo en septiembre de 2026. |
 | Impuesto anual sobre la vivienda | Quienes son propietarios a 1 de enero pagan el impuesto unificado sobre la propiedad (ENFIA), calculado por inmueble según su ubicación, superficie, antigüedad y valor oficial de la zona, con un recargo si el total de inmuebles en Grecia supera 500.000 €. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/greece
 
-## Las 76 casas, de mejor a peor nota
+## Las 74 casas, de mejor a peor nota
 
 ### Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia
 
@@ -88,14 +88,6 @@ Una casa de pueblo de 160 m² en dos plantas con terraza en azotea en Mesa Mouli
 
 https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3
 
-### Casa renovada de 3 dormitorios con jardín y chimenea en Mikropoli, Drama
-
-80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-29
-
-Esta casa independiente fue construida antes de 1955, totalmente renovada en 1986 y ha sido pintada. Se distribuye en dos niveles conectados por una escalera interior y ofrece 148 m² de superficie. En el interior hay tres dormitorios con armarios, dos salas de estar, una cocina equipada con electrodomésticos, un baño y un trastero. La propiedad luminosa, con orientación doble, cuenta con chimenea, marcos de ventana de madera, suelos de madera y baldosa, y calefacción independiente de gasóleo. Está situada en una parcela de 830 m² con un jardín grande, está totalmente equipada y se encuentra disponible de inmediato. Precio €80.000, unos €541/m².
-
-https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k
-
 ### Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama
 
 80.000 € · Mikropoli, Drama · 148 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-28
@@ -103,14 +95,6 @@ https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-80k
 Esta casa independiente totalmente reformada es anterior a 1955 y se distribuye en dos plantas conectadas por una escalera interior. Tiene tres dormitorios con armarios, dos salones, una cocina equipada con electrodomésticos y un baño. Entre sus extras destacan un jardín amplio, una chimenea, un trastero y una parcela de 830 m². Dispone de calefacción independiente de gasóleo. Está disponible de inmediato. Precio 80.000 €, unos 541 €/m².
 
 https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
-
-### Casa reformada de 3 dormitorios con terraza y vistas a la montaña en Katsidoni, Lasithi
-
-85.000 € · Katsidoni, Lasithi · 96 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-11-29
-
-Esta casa tradicional está reformada y amueblada por completo, con 96 m2 de superficie habitable en dos plantas. Tiene 3 dormitorios y 1 baño. La planta baja cuenta con una zona de estar abierta con cocina, un baño y un dormitorio, y una escalera interior de madera conduce a la segunda planta, que tiene una sala de estar y dos dormitorios con vistas a la montaña. Un patio de unos 15 m2 tiene escaleras metálicas que suben a una terraza en la azotea con vistas a la montaña, y la parcela mide 70 m2. La propiedad dispone de paneles solares y antena de televisión, y está a 12 km del mar, con vistas a la montaña y al pueblo. Precio €85.000, unos €885/m².
-
-https://realhunt.co/es/deal/gr-katsidoni-renovated-house-mountain-views-85k
 
 ### Casa de 2 dormitorios con vistas al mar y terraza en Agios Stefanos, Creta
 

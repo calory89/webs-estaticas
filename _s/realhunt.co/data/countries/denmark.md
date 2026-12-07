@@ -1,6 +1,6 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 7 December 2026, RealHunt lists 422 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 422 homes is €93,100 (€583 per m², from the 420 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 7 December 2026, RealHunt lists 421 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 421 homes is €93,100 (€583 per m², from the 419 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/denmark · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 422 |
+| Homes on RealHunt | 421 |
 | Median asking price | €93,100 |
-| Median price per m² | €583 (420 homes with a known size) |
+| Median price per m² | €583 (419 homes with a known size) |
 | Median size | 152 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
 | Median RealHunt score (70 to 98) | 90 |
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 422 homes, best score first
+## The 421 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -1564,14 +1564,6 @@ https://realhunt.co/deal/dk-harre-house-50k-8678
 A classic four-winged country property with 158 m² of living space on Aarsvej near Løgstør, in quiet green surroundings, on a 4,100 m² plot, close to the town's shops, schools and harbour. Photos show a long yellow farmhouse, a white kitchen and a bright dining room. Asking DKK 395,000 (about €52,949), about €335/m².
 
 https://realhunt.co/deal/dk-salling-farmhouse-53k-a0d3
-
-### Well-kept 124 m² house with a park-like garden near the fjord in Lyngs
-
-€52,949 · Lyngs, Thyholm · 124 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A charming, well-kept villa in Jestrup near Lyngs on Thyholm, with good living rooms and a park-like garden with a large south-facing terrace, about ten minutes on foot from the fjord. It has a flex-home permit for holiday use and is 6 km from Hvidbjerg, with trains to Thisted and Struer. Photos show a yellow house with an orange tile roof, a garage and a neat hedged garden. Asking DKK 395,000 (about €52,949), about €427/m².
-
-https://realhunt.co/deal/dk-lyngs-house-53k-0636
 
 ### 1911 house of 150 m² with a wood stove and a large workshop in Lihme
 

@@ -1,6 +1,6 @@
 # Dónde están las casas de menos de 50.000 €: países y regiones (2026)
 
-192 de las 1.649 casas de RealHunt cuestan 50.000 € o menos, y 49 cuestan 30.000 € o menos. La mayoría están en Dinamarca (58), Italia (32) y Estados Unidos (19). La región con más es Louisiana, Estados Unidos, con 7.
+192 de las 1.642 casas de RealHunt cuestan 50.000 € o menos, y 49 cuestan 30.000 € o menos. La mayoría están en Dinamarca (58), Italia (32) y Estados Unidos (19). La región con más es Louisiana, Estados Unidos, con 7.
 
 Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 7 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
 
@@ -21,7 +21,7 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Finlandia | 4 | 44% | 0 | 44.900 € | 120 m² |
 | Sudáfrica | 4 | 80% | 0 | 41.764 € | 150 m² |
 | Estonia | 3 | 50% | 0 | 35.000 € | 134 m² |
-| Rumanía | 3 | 33% | 0 | 46.000 € | 198 m² |
+| Rumanía | 3 | 38% | 0 | 46.000 € | 198 m² |
 
 | Región | País | Casas de 50.000 € o menos | Precio mediano | Mediana €/m² |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.649 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.642 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 7 December 2026, RealHunt lists 12 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 12 homes is €93,425 (€540 per m², from the 12 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 7 December 2026, RealHunt lists 11 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 11 homes is €93,425 (€540 per m², from the 11 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 12 |
+| Homes on RealHunt | 11 |
 | Median asking price | €93,425 |
-| Median price per m² | €540 (12 homes with a known size) |
+| Median price per m² | €540 (11 homes with a known size) |
 | Median size | 173 m² |
 | Cheapest and most expensive | €23,489 · €186,300 |
 | Median RealHunt score (70 to 98) | 90 |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 12 homes, best score first
+## The 11 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -62,14 +62,6 @@ https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l
 A house of about 231 m² on a 309 m² plot on Gral. Fructuoso Rivera street in Rivera, with a living room with a wood-burning stove, a bedroom, a bathroom, a kitchen-diner, a barbecue area with a grill, a patio and a garage. Photos show a long bright living room, wooden floors and a covered patio. Asking €71,403, about €309/m².
 
 https://realhunt.co/deal/uy-rivera-house-71k-6bcp
-
-### Two houses with a wood stove and shady garden 800 m from the beach in Cuchilla Alta
-
-€93,425 · Cuchilla Alta, Canelones · 173 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-03
-
-Two dwellings on a 495 m² plot in Cuchilla Alta, 800 m from the beach on the Canelones coast: a cabin with open-plan living area and a mezzanine bedroom, and a studio with a wood-burning stove. 173 m² built in total, plus a storeroom, a covered barbecue area with grill and a spacious garden with plenty of shade. Asking €93,425, about €540/m².
-
-https://realhunt.co/deal/uy-cuchilla-alta-house-93k-3aym
 
 ### Three houses on one 1,050 m² plot in Pando
 

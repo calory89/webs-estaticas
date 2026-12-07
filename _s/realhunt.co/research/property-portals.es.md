@@ -15,7 +15,7 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 172 casas revisadas, https://realhunt.co/es/homes/spain
+RealHunt: 170 casas revisadas, https://realhunt.co/es/homes/spain
 
 ## Portugal
 
@@ -114,7 +114,7 @@ RealHunt: 10 casas revisadas, https://realhunt.co/es/homes/switzerland
 3. [home.dk](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 422 casas revisadas, https://realhunt.co/es/homes/denmark
+RealHunt: 421 casas revisadas, https://realhunt.co/es/homes/denmark
 
 ## Suecia
 
@@ -162,7 +162,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/czech-republic
 2. [Storia](https://www.storia.ro/)
 3. [OLX RO](https://www.olx.ro/)
 
-RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/romania
+RealHunt: 8 casas revisadas, https://realhunt.co/es/homes/romania
 
 ## Bulgaria
 
@@ -178,7 +178,7 @@ RealHunt: 12 casas revisadas, https://realhunt.co/es/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 76 casas revisadas, https://realhunt.co/es/homes/greece
+RealHunt: 74 casas revisadas, https://realhunt.co/es/homes/greece
 
 ## Croacia
 
@@ -287,7 +287,7 @@ RealHunt: 6 casas revisadas, https://realhunt.co/es/homes/ecuador
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 12 casas revisadas, https://realhunt.co/es/homes/uruguay
+RealHunt: 11 casas revisadas, https://realhunt.co/es/homes/uruguay
 
 ## Brasil
 

@@ -1,6 +1,6 @@
 # Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026)
 
-50 de las 585 casas de RealHunt con indicador de inundación (el 9 %) están marcadas como riesgo medio o alto, y 13 como alto. La proporción es mayor en la República Dominicana (100 % de 5), Estados Unidos (31 % de 61) y Grecia (22 % de 23). Ninguna casa está marcada como riesgo medio o alto en Francia, Polonia, Alemania, los Países Bajos, Canadá, Portugal, Suiza, Bulgaria y el Reino Unido.
+50 de las 584 casas de RealHunt con indicador de inundación (el 9 %) están marcadas como riesgo medio o alto, y 13 como alto. La proporción es mayor en la República Dominicana (100 % de 5), Estados Unidos (31 % de 61) y Grecia (22 % de 23). Ninguna casa está marcada como riesgo medio o alto en Francia, Polonia, Alemania, los Países Bajos, Canadá, Portugal, Suiza, Bulgaria y el Reino Unido.
 
 El indicador es una primera comprobación propia de RealHunt, a 7 de diciembre de 2026: la zona oficial de inundación donde puede consultarse (54 casas, Estados Unidos) y, en el resto, una lectura aproximada de la altitud y de la distancia al mar y a un río grande. No es un mapa oficial de inundaciones.
 
@@ -13,7 +13,7 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | República Dominicana | 5 | 0 | 5 | 0 | 100% | 0 |
 | Estados Unidos | 61 | 42 | 6 | 13 | 31% | 54 |
 | Grecia | 23 | 18 | 5 | 0 | 22% | 0 |
-| España | 122 | 112 | 10 | 0 | 8% | 0 |
+| España | 121 | 111 | 10 | 0 | 8% | 0 |
 | México | 12 | 11 | 1 | 0 | 8% | 0 |
 | Japón | 29 | 27 | 2 | 0 | 7% | 0 |
 | Dinamarca | 46 | 44 | 2 | 0 | 4% | 0 |
@@ -33,8 +33,8 @@ Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 
 - El indicador es un primer filtro, no una evaluación del riesgo de inundación. Fuera de Estados Unidos es una lectura aproximada del terreno: una casa marcada como riesgo bajo puede inundarse, y una marcada como medio puede estar perfectamente protegida por una defensa.
 - Los países no se miden con la misma regla: la cifra de Estados Unidos usa zonas oficiales de inundación en la mayoría de las casas, y los demás no. Compara países con cuidado.
-- 1.064 casas aún no tienen indicador y no se cuentan. No aparecen los países con menos de 5 casas con indicador; con menos de 10 van marcados como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.649 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
+- 1.058 casas aún no tienen indicador y no se cuentan. No aparecen los países con menos de 5 casas con indicador; con menos de 10 van marcados como muestra pequeña.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.642 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
 - Antes de comprar, comprueba la dirección en el mapa oficial de inundaciones del país y pregunta al vendedor y a la aseguradora por inundaciones anteriores.
 
 ## Cómo citar

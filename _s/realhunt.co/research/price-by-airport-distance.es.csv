@@ -1,8 +1,8 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
-tramo,menos de 30 km,0,30,559,118000,1048,542,87,,
-tramo,de 30 a 60 km,30,60,643,98000,854,620,86,,
-tramo,de 60 a 100 km,60,100,377,99500,901,366,84,,
-tramo,100 km o más,100,,58,123000,939,55,83,,
+tramo,menos de 30 km,0,30,556,118824,1049,539,87,,
+tramo,de 30 a 60 km,30,60,641,98100,854,618,86,,
+tramo,de 60 a 100 km,60,100,376,99510,901,365,84,,
+tramo,100 km o más,100,,57,123000,939,54,83,,
 pais,Ecuador,,,6,,,,,4,100
 pais,Bolivia,,,10,,,,,7,100
 pais,Países Bajos,,,18,,,,,14,100
@@ -10,17 +10,17 @@ pais,Tailandia,,,6,,,,,14,83
 pais,Estados Unidos,,,144,,,,,14,90
 pais,Colombia,,,9,,,,,16,100
 pais,México,,,12,,,,,20,100
-pais,Rumanía,,,9,,,,,23,89
 pais,República Dominicana,,,5,,,,,25,100
+pais,Rumanía,,,8,,,,,26,88
 pais,Sudáfrica,,,5,,,,,27,80
 pais,Eslovenia,,,9,,,,,30,100
 pais,Panamá,,,6,,,,,31,67
-pais,Grecia,,,76,,,,,32,92
-pais,Dinamarca,,,422,,,,,35,86
+pais,Grecia,,,74,,,,,32,93
+pais,Dinamarca,,,421,,,,,35,86
 pais,Brasil,,,8,,,,,36,75
 pais,Chipre,,,5,,,,,36,100
-pais,Uruguay,,,12,,,,,37,67
-pais,España,,,172,,,,,38,76
+pais,Uruguay,,,11,,,,,37,64
+pais,España,,,170,,,,,38,76
 pais,Japón,,,29,,,,,44,83
 pais,Italia,,,103,,,,,45,69
 pais,Bulgaria,,,11,,,,,47,55

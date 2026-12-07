@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 7 December 2026, RealHunt lists 9 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 9 homes is €73,500 (€480 per m², from the 9 homes with a known size); the cheapest costs €46,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 9 homes this is a small sample, so the median for Romania is a rough guide.
+On 7 December 2026, RealHunt lists 8 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 8 homes is €73,500 (€539 per m², from the 8 homes with a known size); the cheapest costs €46,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 8 homes this is a small sample, so the median for Romania is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
+| Homes on RealHunt | 8 (small sample) |
 | Median asking price | €73,500 |
-| Median price per m² | €480 (9 homes with a known size) |
+| Median price per m² | €539 (8 homes with a known size) |
 | Median size | 175 m² |
 | Cheapest and most expensive | €46,000 · €164,900 |
 | Median RealHunt score (70 to 98) | 93 |
@@ -34,7 +34,7 @@ Sources:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## The 9 homes, best score first
+## The 8 homes, best score first
 
 ### House in good condition with a 2,000 m² plot in Terebești
 
@@ -59,14 +59,6 @@ https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k
 Fully renovated house in Vașcău, with the interior renovated in 2018 and the exterior in 2024. It has five rooms, an equipped kitchen, a bathroom, a cellar, a garage and a storage shed. It has a terrace, a large garden and orchard with a gazebo, and views of the forest. The garden has direct access to the Crișul Negru River. Heating comes from a wood-fired boiler and a three-phase electric boiler, and the Vârtop ski slope and Moneasa resort are about 30 km away. Asking €72,000, about €480/m².
 
 https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k
-
-### Well-maintained 3-bedroom house with garden and cellar in Mașloc, Timiș
-
-€89,000 · Mașloc, Timiș · 200 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-29
-
-This well-maintained house offers 165 m² of usable area on a generous 1,437 m² plot. The fully furnished and equipped kitchen measures about 50 m², and there are four rooms with parquet flooring and tiled stoves, reached through a veranda-style hallway. Heating comes from a pellet-fired boiler with radiators, and a new sheet-metal roof and double-glazed PVC windows add to its condition. The paved courtyard of about 300 m² provides parking, and the property includes a garage, a summer kitchen with an attic, and a rustic cellar accessed from one of the rooms. A large garden with fruit trees and grapevines leaves room for vegetables, sheds or workshops, subject to regulations. Asking €95,000, about €475/m².
-
-https://realhunt.co/deal/ro-masloc-family-house-garden-cellar-95k
 
 ### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
 
@@ -94,7 +86,7 @@ https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k
 
 ### Renovated 3-bedroom house with terrace and garage in Săbăreni, Giurgiu
 
-€137,000 · Săbăreni, Giurgiu · 175 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-29
+€133,000 · Săbăreni, Giurgiu · 175 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-29
 
 The house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and double-glazed windows. The ground floor has a living room, kitchen, bedroom, bathroom, dressing room and stairwell, while the upper floor has 2 bedrooms, an office, a bathroom and a balcony, giving 175 m2 of living space with large, bright rooms. The kitchen is furnished and/or equipped. Heating comes from radiators on a gas-fired central heating system, and the structure is reinforced concrete with AAC block walls, plastered, thermally insulated and roofed with tiles. Extras include a 24 m2 garage and a 13 m2 covered terrace. Access is easy via Chitila or Dragomirești using the A0 and/or A1. Asking €137,000, about €783/m².
 

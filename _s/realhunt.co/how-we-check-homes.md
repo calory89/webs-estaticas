@@ -9,16 +9,16 @@ Updated 7 December 2026
 ### Today's figures
 
 What | Homes
-Homes on RealHunt today | 1,649
-Advert confirmed online in the last 30 days | 1,195
-Last reading: advert online | 1,092
+Homes on RealHunt today | 1,642
+Advert confirmed online in the last 30 days | 1,189
+Last reading: advert online | 1,086
 Last reading: advert removed | 75
-Last reading: the portal blocked the program | 445
+Last reading: the portal blocked the program | 444
 Last reading: no answer | 2
 Not read by the program yet, or not readable (social posts) | 35
-Marked as no longer for sale | 52
+Marked as no longer for sale | 55
 With the notice "we could not confirm this home is still for sale" | 291
-With a dated check by a person on their page | 4
+With a dated check by a person on their page | 3
 
 Computed from the homes on the site on 7 December 2026. "Last reading" is the result of the last time the program opened the advert.
 

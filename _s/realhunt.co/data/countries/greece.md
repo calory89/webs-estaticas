@@ -1,6 +1,6 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 7 December 2026, RealHunt lists 76 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 76 homes is €125,000 (€1,278 per m², from the 75 homes with a known size); the cheapest costs €50,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 7 December 2026, RealHunt lists 74 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 74 homes is €129,000 (€1,357 per m², from the 73 homes with a known size); the cheapest costs €50,000 and the most expensive €210,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/greece · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 76 |
-| Median asking price | €125,000 |
-| Median price per m² | €1,278 (75 homes with a known size) |
+| Homes on RealHunt | 74 |
+| Median asking price | €129,000 |
+| Median price per m² | €1,357 (73 homes with a known size) |
 | Median size | 96 m² |
 | Cheapest and most expensive | €50,000 · €210,000 |
-| Median RealHunt score (70 to 98) | 88 |
+| Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 5.5–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Buyers from outside the EU and EFTA need a permit to buy in designated border areas (parts of northern Greece and eastern Aegean islands such as the Dodecanese and Rhodes). The government has announced a 15% transfer tax for non-EU buyers of homes from 1 January 2027, not yet final in September 2026. |
 | Yearly property tax | Owners on 1 January pay the unified property tax (ENFIA), calculated per property from its location, size, age and official zone value, with an extra charge if total Greek property exceeds €500,000. |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/greece
 
-## The 76 homes, best score first
+## The 74 homes, best score first
 
 ### House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia
 
@@ -88,14 +88,6 @@ A village house of 160 m² on two floors with a roof terrace in Mesa Mouliana, S
 
 https://realhunt.co/deal/gr-mesa-mouliana-house-72k-d8z3
 
-### Renovated 3-bedroom house with garden and fireplace in Mikropoli, Drama
-
-€80,000 · Mikropoli, Drama · 148 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-29
-
-This detached house was built before 1955, fully renovated in 1986, and has been painted. It is arranged over two levels joined by an internal staircase and offers 148 sq.m of space. Inside there are three bedrooms with wardrobes, two living rooms, a kitchen equipped with electrical appliances, one bathroom and a storage room. The bright, dual-aspect property has a fireplace, wooden window frames, wood and tile floors and independent oil-fired heating. It sits on an 830 sq.m plot with a large garden, is fully equipped, and is available immediately. Asking €80,000, about €541/m².
-
-https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k
-
 ### Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama
 
 €80,000 · Mikropoli, Drama · 148 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-28
@@ -103,14 +95,6 @@ https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-80k
 This fully renovated detached house dates from before 1955 and is arranged over two levels connected by an internal staircase. It has three bedrooms with wardrobes, two living rooms, a fitted kitchen with electrical appliances, and one bathroom. Outdoor and extra features include a large garden, a fireplace, a storage room, and an 830 sq.m. plot. The property has independent oil-fired heating. It is available immediately. Asking €80,000, about €541/m².
 
 https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
-
-### Renovated 3-bedroom house with roof terrace and mountain views in Katsidoni, Lasithi
-
-€85,000 · Katsidoni, Lasithi · 96 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-29
-
-This traditional house has been renovated and is fully furnished, with 96 m2 of living space over two levels. It has 3 bedrooms and 1 bathroom. The ground floor has an open plan living area with a kitchen, a bathroom and a bedroom, and an internal wooden staircase leads to the second floor, which has a living area and two bedrooms with mountain views. A courtyard of about 15 m2 has metal steps up to a roof terrace with mountain views, and the plot measures 70 m2. The property has solar panels and a TV antenna, and it is 12 km from the sea, with mountain and village views. Asking €85,000, about €885/m².
-
-https://realhunt.co/deal/gr-katsidoni-renovated-house-mountain-views-85k
 
 ### 2-bedroom house with sea views and terrace in Agios Stefanos, Crete
 

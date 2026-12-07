@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 7 December 2026, RealHunt lists 172 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 172 homes is €125,000 (€1,225 per m², from the 169 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 7 December 2026, RealHunt lists 170 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 170 homes is €125,000 (€1,231 per m², from the 167 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 172 |
+| Homes on RealHunt | 170 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,225 (169 homes with a known size) |
-| Median size | 96 m² |
+| Median price per m² | €1,231 (167 homes with a known size) |
+| Median size | 99 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 7.5–14% of the price (as of 2026) |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 172 homes, best score first
+## The 170 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -199,14 +199,6 @@ https://realhunt.co/deal/es-el-valle-93k-84294
 Single-storey chalet in the hills 6 minutes from Villar del Arzobispo, with privacy and lovely views: a 35–40 m² living-dining room, two bedrooms each with its own bathroom, air conditioning, a private pool, garden and parking. Paved road except the last 300 metres of dirt track. 198 m² built.
 
 https://realhunt.co/deal/es-villar-del-arzobispo-125k-092921
-
-### A stone dining terrace above the Andarax valley
-
-€79,500 · Terque, Almería · 81 m² · 2 bedrooms · RealHunt score 89 · added 2026-10-02
-
-A rustic stone terrace with outdoor dining and views towards the Andarax valley is the highlight of this furnished cave home in Terque's Al-Kamar area. The listing includes two bedrooms, one bathroom and an open living area with a fireplace, and describes it as ready to move into. It is inland, with the coast approximately 30 km away. Interiors retain traditional, modest finishes.
-
-https://realhunt.co/deal/terque-stone-terrace-cave-79500
 
 ### 1-bedroom house with terrace in Gualchos
 
@@ -1103,14 +1095,6 @@ https://realhunt.co/deal/es-calanas-69k-50943
 €85,000 for 80 m² and 3 bedrooms in Reinosa (Cantabria), about €1,062/m². With mountain views. Ready to move in: listed as renovated, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-reinosa-85k-84223
-
-### Renovated 2-bedroom house with rooftop terrace and views in Galera, Granada
-
-€95,000 · Galera, Granada · 82 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-27
-
-The house has been fully renovated and modernized, with a new kitchen and two bathrooms across two floors. It offers 82 m2 of living space with 2 bedrooms and a self-contained ground-floor studio with its own kitchen and bathroom. Outdoor space includes a fenced terrace and a rooftop terrace of about 6 x 6 meters with views over the village and surrounding mountains. A storage room/garage for one car sits next to the house. Huéscar is 15 minutes away and Baza about 30 minutes. Asking €95,000, about €1,159/m².
-
-https://realhunt.co/deal/es-galera-renovated-house-rooftop-terrace-views-95k
 
 ### 2-bedroom house in Benamargosa
 

@@ -22,7 +22,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
 | Funen | Denmark | 15 | 89 | 94 | €93,200 | €766 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
-| Almería | Spain | 15 | 88 | 95 | €82,900 | €981 |
+| Almería | Spain | 14 | 88 | 95 | €89,000 | €1,144 |
 | Nova Scotia | Canada | 6 | 88 | 94 | €127,100 | €930 |
 | Crete | Greece | 25 | 87 | 93 | €135,000 | €1,381 |
 | East Jutland | Denmark | 19 | 87 | 94 | €119,900 | €729 |
@@ -33,7 +33,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Guarda | Portugal | 5 | 87 | 93 | €135,000 | €841 |
 | Podlaskie | Poland | 5 | 87 | 88 | €71,971 | €1,087 |
 | Wakayama | Japan | 5 | 87 | 89 | €34,960 | n/a |
-| Granada | Spain | 20 | 86 | 94 | €95,000 | €914 |
+| Granada | Spain | 19 | 86 | 94 | €95,000 | €914 |
 | Vienne | France | 14 | 86 | 92 | €122,000 | €988 |
 | Lorraine | France | 7 | 85 | 89 | €110,000 | €735 |
 | Abruzzo | Italy | 5 | 85 | 87 | €59,000 | €556 |
@@ -80,7 +80,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,649 chosen listings (51% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,642 chosen listings (51% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

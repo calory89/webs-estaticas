@@ -15,7 +15,7 @@ Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/property
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 172 checked homes, https://realhunt.co/homes/spain
+RealHunt: 170 checked homes, https://realhunt.co/homes/spain
 
 ## Portugal
 
@@ -114,7 +114,7 @@ RealHunt: 10 checked homes, https://realhunt.co/homes/switzerland
 3. [home](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 422 checked homes, https://realhunt.co/homes/denmark
+RealHunt: 421 checked homes, https://realhunt.co/homes/denmark
 
 ## Sweden
 
@@ -162,7 +162,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/czech-republic
 2. [Storia](https://www.storia.ro/)
 3. [OLX RO](https://www.olx.ro/)
 
-RealHunt: 9 checked homes, https://realhunt.co/homes/romania
+RealHunt: 8 checked homes, https://realhunt.co/homes/romania
 
 ## Bulgaria
 
@@ -178,7 +178,7 @@ RealHunt: 12 checked homes, https://realhunt.co/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 76 checked homes, https://realhunt.co/homes/greece
+RealHunt: 74 checked homes, https://realhunt.co/homes/greece
 
 ## Croatia
 
@@ -287,7 +287,7 @@ RealHunt: 6 checked homes, https://realhunt.co/homes/ecuador
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 12 checked homes, https://realhunt.co/homes/uruguay
+RealHunt: 11 checked homes, https://realhunt.co/homes/uruguay
 
 ## Brazil
 

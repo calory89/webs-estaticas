@@ -1,31 +1,37 @@
-Título: Pisos en venta en Chipre (3, desde 130.000 €) · RealHunt
+Título: Viviendas en venta en Chipre (4, desde 130.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/cyprus
 Actualizado: 2026-12-07
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
-## Pisos en venta en Chipre
+## Viviendas en venta en Chipre
 
 Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
-3 viviendas desde 130.000 € mediana 130.000 €
+4 viviendas desde 130.000 € mediana 187.000 €
 
-RealHunt tiene hoy 3 pisos en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 130.000 € (1.857 €/m²), frente a 99.900 € (905 €/m²) de las 1649 viviendas de RealHunt en 39 países.
+### Tres de esta lista
+
+- [Mejor notaNueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [La más barata130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 19 días en RealHuntComunidad 108 euros al mes](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Más metros por el dinero187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 17 días en RealHunt](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+
+RealHunt tiene hoy 4 viviendas en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 187.000 € (2.527 €/m²), frente a 99.900 € (909 €/m²) de las 1642 viviendas de RealHunt en 39 países.
 ¿Puedes comprar aquí? Lee esto primero
 Los ciudadanos de la UE compran sin restricciones. Los compradores no ciudadanos de la UE necesitan permiso del Consejo de Ministros, solicitado a través del Oficial de Distrito, y normalmente están limitados a una vivienda o una parcela de hasta 4.014 m².
 
 [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Chipre
 
 Viviendas
-3
+4
 
 Desde
 [130.000 €](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
 
 Precio mediano
-130.000 €
+187.000 €
 
 Mediana por m²
-1.857 €/m²
+2.527 €/m²
 
 Tamaño mediano
 85 m²
@@ -41,40 +47,42 @@ Con límites
 
 Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
-### Las 3 viviendas, de mejor a peor nota
+### Las 4 viviendas, de mejor a peor nota
 
-Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Cyprus)
+Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/cyprus/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Cyprus)
 
 - [Nota 90Nueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 9 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
 - [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 56 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
 - [Nota 83130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 19 días en RealHuntComunidad 108 euros al mesUn apartamento de dos dormitorios de reventa con escritura de propiedad en un complejo bien mantenido en Mazotos, un pueblo costero al sudoeste de…](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Nota 82187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 17 días en RealHuntUna casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada.](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
 
-### Compara las 3 viviendas, de más barata a más cara
+### Compara las 4 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 1.857 €/m².
+Precio mediano por m² de esta lista: 2.527 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k) | Kaminária, Limassol | 130.000 € | 163 m² | 798 €/m² | 3 | 90 | 28 nov 2026
 [Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartida en Mazotos, Larnaca](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874) | Mazotos, Larnaca | 130.000 € | 70 m² | 1.857 €/m² | 2 | 83 | 18 nov 2026
+[Casa adosada de dos dormitorios completamente renovada con escritura de propiedad en Paralimni, Famagusta](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k) | Paralimni, Famagusta | 187.000 € | 74 m² | 2.527 €/m² | 2 | 82 | 20 nov 2026
 [Bajo frente al mar con terraza de 50 m² y piscina desbordante en Protaras](https://realhunt.co/es/deal/cy-protaras-470k-585375) | Protaras, Famagusta | 470.000 € | 85 m² | 5.529 €/m² | 2 | 84 | 12 oct 2026
 
-### Las 3 viviendas en cifras
+### Las 4 viviendas en cifras
 
 - Tamaño: la mitad tiene 85 m² o más. La más grande tiene 163 m²: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k).
-- Dormitorios: 2 con 2 dormitorios, 1 con 3.
-- Tipo: 2 pisos y 1 casa.
-- Entorno: 2 junto al mar, 1 en pueblos.
-- Dónde: Famagusta (1), Larnaca (1), Limassol (1).
-- Extras que mencionan los anuncios: 2 con terraza, 3 con garaje, 2 con piscina, 1 con chimenea.
-- Notas: de 83 a 90 sobre 98. La de mejor nota: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k).
-- La más reciente, añadida el 28 de noviembre de 2026: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k). 2 de estas viviendas se añadieron en los últimos 30 días.
+- Dormitorios: 3 con 2 dormitorios, 1 con 3.
+- Tipo: 2 pisos y 2 casas.
+- Entorno: 3 junto al mar, 1 en pueblos.
+- Dónde: Famagusta (2), Larnaca (1), Limassol (1).
+- Extras que mencionan los anuncios: 3 con terraza, 4 con garaje, 2 con piscina, 1 con chimenea.
+- Notas: de 82 a 90 sobre 98. La de mejor nota: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k).
+- La más reciente, añadida el 28 de noviembre de 2026: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k). 3 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Chipre
 
 Región | Viviendas | Precio mediano
 Larnaca | 1 | 130.000 €
 Limassol | 1 | 130.000 €
-Famagusta | 1 | 470.000 €
+Famagusta | 2 | 470.000 €
 
 ### Gastos de compra y normas para extranjeros en Chipre
 
@@ -84,7 +92,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Los impuestos y gastos añaden alrededor de un 2,5 a 3,5 % al precio: Tasas de transmisión del Registro de la Propiedad del 3% hasta 85.000 €, 5% hasta 170.000 € y 8% por encima, reducidas a la mitad en compras de segunda mano sin IVA (1,5%, 2,5% y 4%); el impuesto de actos jurídicos documentados se suprimió el 1 de enero de 2026; abogado alrededor del 1% más IVA; pequeñas tasas del Registro de la Propiedad. En la vivienda mediana de esta página (130.000 €) son de 3.250 € a 4.550 €, es decir, de 133.250 € a 134.550 € en total.
+Los impuestos y gastos añaden alrededor de un 2,5 a 3,5 % al precio: Tasas de transmisión del Registro de la Propiedad del 3% hasta 85.000 €, 5% hasta 170.000 € y 8% por encima, reducidas a la mitad en compras de segunda mano sin IVA (1,5%, 2,5% y 4%); el impuesto de actos jurídicos documentados se suprimió el 1 de enero de 2026; abogado alrededor del 1% más IVA; pequeñas tasas del Registro de la Propiedad. En la vivienda mediana de esta página (187.000 €) son de 4.675 € a 6.545 €, es decir, de 191.675 € a 193.545 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 1.000 € a 1.400 €; sobre 80.000 €, de 2.000 € a 2.800 €; sobre 150.000 €, de 3.750 € a 5.250 €.
 
@@ -104,16 +112,16 @@ Fuente: [Departamento de Tierras y Catastro de Chipre, compra de inmuebles: la i
 
 - 1 anuncio indica la cuota mensual de comunidad, de 108 EUR. Súmala a tus gastos anuales.
 - 1 está en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 1 de 3 está donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
-- En conjunto, estas viviendas puntúan más bajo en precio (23/100 de media) y más alto en cercanía a un aeropuerto (93/100).
+- 1 de 4 está donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
+- En conjunto, estas viviendas puntúan más bajo en precio (21/100 de media) y más alto en cercanía a un aeropuerto (92/100).
 
 ### Preguntas de quienes compran
 
-#### ¿Cuánto cuesta un piso en venta en Chipre?
+#### ¿Cuánto cuesta una vivienda en venta en Chipre?
 
-Los precios de venta van de 130.000 € a 470.000 € entre 3 viviendas. La mediana es de 130.000 € (1.857 €/m²).
+Los precios de venta van de 130.000 € a 470.000 € entre 4 viviendas. La mediana es de 187.000 € (2.527 €/m²).
 
-#### ¿Cuál es el piso más barato en venta en Chipre?
+#### ¿Cuál es la vivienda más barata en venta en Chipre?
 
 Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol, en Kaminária, anunciada por 130.000 €, con 163 m² y 3 dormitorios. Su nota en RealHunt es 90.
 
@@ -123,17 +131,21 @@ Los ciudadanos de la UE compran sin restricciones. Los compradores no ciudadanos
 
 #### ¿Cuáles son los gastos de compra en Chipre?
 
-Alrededor de un 2,5 a 3,5 % además del precio: Tasas de transmisión del Registro de la Propiedad del 3% hasta 85.000 €, 5% hasta 170.000 € y 8% por encima, reducidas a la mitad en compras de segunda mano sin IVA (1,5%, 2,5% y 4%); el impuesto de actos jurídicos documentados se suprimió el 1 de enero de 2026; abogado alrededor del 1% más IVA; pequeñas tasas del Registro de la Propiedad. En la vivienda mediana de esta página (130.000 €) son de 3.250 € a 4.550 €. Información general, no asesoramiento fiscal.
+Alrededor de un 2,5 a 3,5 % además del precio: Tasas de transmisión del Registro de la Propiedad del 3% hasta 85.000 €, 5% hasta 170.000 € y 8% por encima, reducidas a la mitad en compras de segunda mano sin IVA (1,5%, 2,5% y 4%); el impuesto de actos jurídicos documentados se suprimió el 1 de enero de 2026; abogado alrededor del 1% más IVA; pequeñas tasas del Registro de la Propiedad. En la vivienda mediana de esta página (187.000 €) son de 4.675 € a 6.545 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Chipre
 
-Países vecinos [Grecia 75](https://realhunt.co/es/homes/greece)
+Por presupuesto [Menos de 200.000 € 3](https://realhunt.co/es/homes/cyprus/under-200000)
 
-Por país [Dinamarca 422](https://realhunt.co/es/homes/denmark) [Francia 293](https://realhunt.co/es/homes/france) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 140](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 75](https://realhunt.co/es/homes/greece) [Polonia 46](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 30](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Eslovenia 9](https://realhunt.co/es/homes/slovenia) [Rumanía 9](https://realhunt.co/es/homes/romania) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Brasil 8](https://realhunt.co/es/homes/brazil) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Panamá 7](https://realhunt.co/es/homes/panama) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Estonia 6](https://realhunt.co/es/homes/estonia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Tailandia 5](https://realhunt.co/es/homes/thailand) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Chile 3](https://realhunt.co/es/homes/chile) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por entorno [Junto al mar 3](https://realhunt.co/es/homes/cyprus/by-the-sea)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 3 de estas 3 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Países vecinos [Grecia 73](https://realhunt.co/es/homes/greece)
 
-Estos anuncios proceden de rightmove.co.uk (2), green-acres.fr (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Por país [Dinamarca 421](https://realhunt.co/es/homes/denmark) [Francia 293](https://realhunt.co/es/homes/france) [España 162](https://realhunt.co/es/homes/spain) [Estados Unidos 139](https://realhunt.co/es/homes/united-states) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 73](https://realhunt.co/es/homes/greece) [Polonia 46](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 30](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Uruguay 11](https://realhunt.co/es/homes/uruguay) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Eslovenia 9](https://realhunt.co/es/homes/slovenia) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Brasil 8](https://realhunt.co/es/homes/brazil) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Panamá 7](https://realhunt.co/es/homes/panama) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Estonia 6](https://realhunt.co/es/homes/estonia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [Tailandia 5](https://realhunt.co/es/homes/thailand) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Chile 3](https://realhunt.co/es/homes/chile) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 4 de estas 4 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+
+Estos anuncios proceden de rightmove.co.uk (2), cy.green-acres.com (1), green-acres.fr (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Chipre](https://realhunt.co/es/alerts?country=Cyprus)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Cyprus#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Cyprus)
 
