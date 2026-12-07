@@ -1,0 +1,9 @@
+/* TEAM */
+Founder: Carlos de Ory
+Company: Equinox Investment Group
+Site: https://leadpoolclub.com
+
+/* SITE */
+Last update: 2026-12-07
+Languages: English, Spanish, Portuguese, French, German
+Built with: React, Supabase, Cloudflare Pages

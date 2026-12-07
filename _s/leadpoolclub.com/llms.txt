@@ -1,0 +1,19 @@
+# LeadPool Club
+
+> A network that gives property developers and agencies in Indonesia buyers for their projects, free until a buyer from the network purchases (5% of the price, paid only on a completed sale). Companies that share old leads earn 2% when one of them buys elsewhere, paid out of the 5%.
+
+Key facts:
+- Over 150,000 active buyers, mostly from Spain, the UK, Italy, the US, Australia, France, Germany and the Netherlands. Live figures: https://leadpoolclub.com/zones/
+- Each buyer has a 0-100 score per zone (Sumba, Lombok, Bali, Gili, Flores, Karimunjawa, Indonesia) built from opens, clicks, searches and enquiries: https://leadpoolclub.com/how-we-score/
+- Leads are released in batches: 1,000 first, the next after 30% use or 7 days. At most 2 companies per buyer every 30 days; never two projects of the same zone in the same week.
+- Every buyer can unsubscribe from a zone or the whole network in one click. Consent is logged per lead.
+- A company's own leads stay private in its Lead Vault and are never charged.
+
+## Pages
+- [Home](https://leadpoolclub.com/)
+- [Buyers by zone](https://leadpoolclub.com/zones/)
+- [How we score buyers](https://leadpoolclub.com/how-we-score/)
+- [Free tools for developers](https://leadpoolclub.com/tools/)
+- [Glossary: property in Indonesia](https://leadpoolclub.com/glossary/)
+- [Blog](https://leadpoolclub.com/blog/)
+- [FAQ](https://leadpoolclub.com/faq)
