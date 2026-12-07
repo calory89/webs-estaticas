@@ -1,0 +1,462 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.tst{font-family:var(--font-anthropic-sans);color:var(--color-fg);font-size:var(--cds-font-size-body);line-height:1.5;max-width:1180px;margin:0 auto}
+.tst *{box-sizing:border-box}
+.tst-h1{font:400 clamp(27px,4.2vw,40px)/1.1 var(--font-anthropic-serif);letter-spacing:-.01em;margin:0 0 var(--cds-gap-md);text-wrap:balance}
+.tst-lead{font-size:clamp(16px,1.9vw,19px);line-height:1.5;margin:0 0 var(--cds-gap-md);max-width:64ch;text-wrap:pretty}
+.tst-lead b,.tst-p b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.tst-n:empty{display:inline-block;min-width:3ch;min-height:1em;vertical-align:baseline}
+.tst-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5;max-width:78ch;margin:var(--cds-gap-sm) 0 0;text-wrap:pretty}
+.tst-p{margin:var(--cds-gap-sm) 0 0;max-width:70ch}
+.tst-figs{overflow:hidden;border-top:2px solid var(--color-fg);border-bottom:1px solid var(--color-border-line);margin:var(--cds-gap-lg) 0 0}
+.tst-figs-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));margin:-1px 0 0 calc(-1 * var(--cds-pad-md) - 1px)}
+.tst-fig{border-left:1px solid var(--color-border-line);border-top:1px solid var(--color-border-line);padding:var(--cds-pad-md)}
+.tst-fig-l{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tst-fig-n{margin:2px 0 4px;font:400 clamp(30px,4vw,40px)/1.1 var(--font-anthropic-serif);font-variant-numeric:tabular-nums;min-height:1.1em;min-width:3ch;width:fit-content}
+.tst-fig-s{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.45}
+.tst-fig-s b{font-weight:var(--cds-font-weight-medium);color:var(--color-fg);font-variant-numeric:tabular-nums}
+.tst-up{color:var(--color-ok)!important}.tst-down{color:var(--color-bad)!important}
+.tst-sec{border-top:1px solid var(--color-fg);margin-top:var(--cds-gap-xl);padding-top:var(--cds-pad-md)}
+.tst-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:var(--cds-gap-xl);margin-top:var(--cds-gap-xl)}
+.tst-two>.tst-sec{margin-top:0;min-width:0}
+.tst-h2{font:400 clamp(20px,2.4vw,24px)/1.2 var(--font-anthropic-serif);margin:0 0 2px;text-wrap:balance}
+.tst-sub{margin:0 0 var(--cds-gap-md);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);max-width:78ch;text-wrap:pretty}
+.tst-chart{position:relative;min-height:240px}
+.tst-chart-s{min-height:190px}
+.tst-svg{display:block;max-width:100%;overflow:visible}
+.tst-svg text{font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary);font-variant-numeric:tabular-nums}
+.tst-tip{position:absolute;top:0;left:0;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 9px;font-size:var(--cds-font-size-caption);line-height:1.45;white-space:nowrap;z-index:2;color:var(--color-fg)}
+.tst-tip[hidden]{display:none}
+.tst-tip b{display:block;font-weight:var(--cds-font-weight-medium)}
+.tst-tip span{display:block;color:var(--cds-text-secondary)}
+.tst-legend{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tst-key{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px;background:var(--color-fg-muted)}
+.tst-key-sq{height:10px;width:10px}
+.tst-bars{min-height:120px}
+.tst-bar{display:grid;grid-template-columns:minmax(96px,36%) 1fr auto;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--color-border-line)}
+.tst-bar-l{overflow-wrap:anywhere;line-height:1.3}
+.tst-bar-t{display:block;height:10px}
+.tst-bar-f{display:block;height:100%;border-radius:2px;min-width:2px}
+.tst-bar-v{font-variant-numeric:tabular-nums;min-width:4ch;text-align:right}
+.tst-tw{overflow-x:auto}
+.tst-t{width:100%;border-collapse:collapse}
+.tst-t th{text-align:left;font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);padding:6px 10px 6px 0;border-bottom:1px solid var(--color-fg);vertical-align:bottom}
+.tst-t td{padding:7px 10px 7px 0;border-bottom:1px solid var(--color-border-line);vertical-align:top;overflow-wrap:anywhere}
+.tst-t th:last-child,.tst-t td:last-child{padding-right:0}
+.tst-t .tst-num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;overflow-wrap:normal}
+.tst-t tbody:empty{display:block;min-height:140px}
+.tst-empty{color:var(--color-fg-muted)}
+.tst-foot{margin-top:var(--cds-gap-xl);border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tst-foot summary{cursor:pointer;color:var(--color-fg)}
+.tst-foot p{max-width:80ch;margin:var(--cds-gap-sm) 0 0}
+@media print{.tst-sec{break-inside:avoid}.tst-tip{display:none}}
+</style>
+
+<div class="tst">
+  <header id="cabecera">
+    <h1 class="tst-h1">The Sumba Times: panel de la redacción</h1>
+    <p class="tst-lead">En los últimos siete días completos se vieron <b class="tst-n" data-draw="ult7" data-source="resumen" data-field="ult7" data-row="0"></b> páginas, un <b class="tst-n" data-draw="cambio" data-source="resumen" data-field="cambio7" data-row="0"></b> respecto a los siete días anteriores. El mejor día fue el <b class="tst-n" data-draw="mejor-dia" data-source="resumen" data-field="mejor_dia" data-row="0"></b>, con <b class="tst-n" data-draw="mejor-valor" data-source="resumen" data-field="mejor_valor" data-row="0"></b> páginas vistas.</p>
+    <p class="tst-note">El contador descarta los bots que se identifican, pero no reconoce a los programas que se hacen pasar por personas. Una parte grande de las visitas directas (sin referente) llega de países donde el periódico no tiene lectores conocidos, así que conviene leerlas con cautela. Las llegadas desde Google, ChatGPT y otros sitios son la señal más fiable de lectores reales.</p>
+  </header>
+
+  <div class="tst-figs" id="cifras"><div class="tst-figs-in">
+    <div class="tst-fig" id="cifra-paginas">
+      <p class="tst-fig-l">Páginas vistas</p>
+      <p class="tst-fig-n dash-skeleton" data-draw="ult7" data-source="resumen" data-field="ult7" data-row="0"></p>
+      <p class="tst-fig-s">Últimos 7 días completos. <b class="tst-n" data-draw="cambio" data-source="resumen" data-field="cambio7" data-row="0"></b> frente a los 7 anteriores.</p>
+    </div>
+    <div class="tst-fig" id="cifra-google">
+      <p class="tst-fig-l">Llegadas desde Google</p>
+      <p class="tst-fig-n dash-skeleton" data-draw="c-google" data-source="canales" data-field="paginas" data-where="clave=google"></p>
+      <p class="tst-fig-s">Páginas vistas en 30 días con Google como origen.</p>
+    </div>
+    <div class="tst-fig" id="cifra-chatgpt">
+      <p class="tst-fig-l">Llegadas desde ChatGPT</p>
+      <p class="tst-fig-n dash-skeleton" data-draw="e-chatgpt" data-source="etiquetas" data-field="visitas" data-where="origen=chatgpt.com"></p>
+      <p class="tst-fig-s">30 días, por los enlaces que ChatGPT marca con su nombre.</p>
+    </div>
+    <div class="tst-fig" id="cifra-ia">
+      <p class="tst-fig-l">Lecturas de asistentes de IA</p>
+      <p class="tst-fig-n dash-skeleton" data-draw="bots-ia" data-source="resumen" data-field="bots_ia30" data-row="0"></p>
+      <p class="tst-fig-s">Peticiones de sus bots en 30 días. Los buscadores hicieron <b class="tst-n" data-draw="bots-busc" data-source="resumen" data-field="bots_busc30" data-row="0"></b>.</p>
+    </div>
+    <div class="tst-fig" id="cifra-boletin">
+      <p class="tst-fig-l">Suscriptores del boletín</p>
+      <p class="tst-fig-n dash-skeleton" data-draw="b-conf" data-source="boletin" data-field="valor" data-where="clave=confirmados"></p>
+      <p class="tst-fig-s">Confirmados hoy. Otros <b class="tst-n" data-draw="b-pend" data-source="boletin" data-field="valor" data-where="clave=pendientes"></b> aún no han confirmado su correo.</p>
+    </div>
+  </div></div>
+
+  <section class="tst-sec" id="dias">
+    <h2 class="tst-h2">Páginas vistas por día</h2>
+    <p class="tst-sub">El contador empezó el 11 de noviembre y los bots se cuentan aparte desde el 14 de noviembre. El último punto, hueco, es el día en curso y está incompleto.</p>
+    <p class="tst-legend"><span><span class="tst-key tst-key-a"></span>Páginas vistas por lectores</span><span><span class="tst-key tst-key-m"></span>Peticiones de bots</span></p>
+    <div class="tst-chart dash-skeleton" data-draw="g-dias" data-source="dias"></div>
+  </section>
+
+  <div class="tst-two">
+    <section class="tst-sec" id="canales">
+      <h2 class="tst-h2">De dónde llegan</h2>
+      <p class="tst-sub">Páginas vistas en 30 días según el origen de la visita. El origen se anota desde el 14 de noviembre.</p>
+      <div class="tst-bars dash-skeleton" data-draw="bar-canales"></div>
+      <p class="tst-note">ChatGPT añade utm_source=chatgpt.com a los enlaces que recomienda. Esas visitas aparecen aquí como enlaces con etiqueta y no en la fila de ChatGPT, que solo recoge las que traen referente.</p>
+    </section>
+    <section class="tst-sec" id="idiomas">
+      <h2 class="tst-h2">En qué idioma se lee</h2>
+      <p class="tst-sub">Páginas vistas en 30 días por edición.</p>
+      <div class="tst-bars dash-skeleton" data-draw="bar-idiomas"></div>
+      <h2 class="tst-h2" id="paises" style="margin-top:var(--cds-gap-xl)">Desde qué países</h2>
+      <p class="tst-sub">Los doce primeros en 30 días. Estados Unidos, Singapur y China suelen concentrar centros de datos: parte de esas visitas son programas.</p>
+      <div class="tst-bars dash-skeleton" data-draw="bar-paises"></div>
+    </section>
+  </div>
+
+  <section class="tst-sec" id="paginas">
+    <h2 class="tst-h2">Lo más leído</h2>
+    <p class="tst-sub">Las veinte páginas con más vistas en 30 días.</p>
+    <div class="tst-tw"><table class="tst-t" data-source="paginas" data-row-key="pagina">
+      <thead><tr><th data-field="pagina">Página</th><th class="tst-num" data-field="vistas">Vistas</th></tr></thead>
+      <tbody data-draw="t-paginas"></tbody>
+    </table></div>
+  </section>
+
+  <div class="tst-two">
+    <section class="tst-sec" id="referentes">
+      <h2 class="tst-h2">Quién enlaza</h2>
+      <p class="tst-sub">Sitios desde los que llegaron visitas en 30 días.</p>
+      <div class="tst-tw"><table class="tst-t" data-source="referentes" data-row-key="sitio">
+        <thead><tr><th data-field="sitio">Sitio</th><th class="tst-num" data-field="visitas">Visitas</th></tr></thead>
+        <tbody data-draw="t-referentes"></tbody>
+      </table></div>
+    </section>
+    <section class="tst-sec" id="etiquetas">
+      <h2 class="tst-h2">Enlaces con etiqueta</h2>
+      <p class="tst-sub">Visitas en 30 días por el valor de utm_source del enlace.</p>
+      <div class="tst-tw"><table class="tst-t" data-source="etiquetas" data-row-key="origen">
+        <thead><tr><th data-field="origen">Etiqueta</th><th class="tst-num" data-field="visitas">Visitas</th></tr></thead>
+        <tbody data-draw="t-etiquetas"></tbody>
+      </table></div>
+    </section>
+  </div>
+
+  <div class="tst-two">
+    <section class="tst-sec" id="rastreadores">
+      <h2 class="tst-h2">Quién rastrea la web</h2>
+      <p class="tst-sub">Peticiones de cada bot en 30 días.</p>
+      <p class="tst-legend"><span><span class="tst-key tst-key-sq tst-key-a"></span>Asistente de IA</span><span><span class="tst-key tst-key-sq tst-key-b"></span>Buscador</span></p>
+      <div class="tst-bars dash-skeleton" data-draw="bar-rastreadores"></div>
+      <p class="tst-p">Googlebot ha leído <b class="tst-n" data-draw="cob-g" data-source="cobertura" data-field="valor" data-where="clave=googlebot"></b> páginas distintas y Bingbot <b class="tst-n" data-draw="cob-b" data-source="cobertura" data-field="valor" data-where="clave=bingbot"></b>.</p>
+    </section>
+    <section class="tst-sec" id="paginas-ia">
+      <h2 class="tst-h2">Qué leen los asistentes de IA</h2>
+      <p class="tst-sub">Páginas más pedidas por los bots de IA en 30 días. La barra sola es la portada sin idioma.</p>
+      <div class="tst-tw"><table class="tst-t" data-source="paginas_ia" data-row-key="pagina">
+        <thead><tr><th data-field="pagina">Página</th><th class="tst-num" data-field="lecturas">Lecturas</th></tr></thead>
+        <tbody data-draw="t-ia"></tbody>
+      </table></div>
+    </section>
+  </div>
+
+  <section class="tst-sec" id="bloques">
+    <h2 class="tst-h2">Qué bloques reciben clics</h2>
+    <p class="tst-sub">Un bloque cuenta como visto cuando entra en la pantalla del lector. La última columna son los clics por cada cien veces visto.</p>
+    <div class="tst-tw"><table class="tst-t" data-source="bloques" data-row-key="bloque">
+      <thead><tr><th data-field="bloque">Bloque</th><th class="tst-num" data-field="vistas">Veces visto</th><th class="tst-num" data-field="clics">Clics</th><th class="tst-num" data-field="ctr">Por cada 100</th></tr></thead>
+      <tbody data-draw="t-bloques"></tbody>
+    </table></div>
+  </section>
+
+  <section class="tst-sec" id="horas">
+    <h2 class="tst-h2">A qué hora se lee</h2>
+    <p class="tst-sub">Páginas vistas en 30 días por hora del día, en hora de Sumba (UTC+8).</p>
+    <div class="tst-chart tst-chart-s dash-skeleton" data-draw="g-horas" data-source="horas"></div>
+  </section>
+
+  <div class="tst-two">
+    <section class="tst-sec" id="busquedas">
+      <h2 class="tst-h2">Qué se busca dentro de la web</h2>
+      <p class="tst-sub">Consultas del buscador interno en 30 días. Las que no dan resultado señalan una página que falta.</p>
+      <div class="tst-tw"><table class="tst-t" data-source="busquedas" data-row-key="consulta">
+        <thead><tr><th data-field="consulta">Consulta</th><th class="tst-num" data-field="veces">Veces</th><th data-field="resultado">Resultado</th></tr></thead>
+        <tbody data-draw="t-busquedas"></tbody>
+      </table></div>
+    </section>
+    <section class="tst-sec" id="errores">
+      <h2 class="tst-h2">Páginas no encontradas</h2>
+      <p class="tst-sub">Direcciones que dieron error 404 a visitantes. Los enlaces rotos van primero; los sondeos automáticos buscan fallos de otros sistemas y no requieren nada.</p>
+      <div class="tst-tw"><table class="tst-t" data-source="errores" data-row-key="ruta">
+        <thead><tr><th data-field="ruta">Dirección</th><th class="tst-num" data-field="veces">Veces</th><th data-field="tipo">Tipo</th></tr></thead>
+        <tbody data-draw="t-errores"></tbody>
+      </table></div>
+    </section>
+  </div>
+
+  <section class="tst-sec" id="boletin">
+    <h2 class="tst-h2">Boletín</h2>
+    <p class="tst-sub">Estado de la lista en el momento de la exportación.</p>
+    <div class="tst-tw"><table class="tst-t" data-source="boletin" data-row-key="dato">
+      <thead><tr><th data-field="dato">Dato</th><th class="tst-num" data-field="valor">Valor</th></tr></thead>
+      <tbody data-draw="t-boletin"></tbody>
+    </table></div>
+  </section>
+
+  <details class="tst-foot" id="notas">
+    <summary>Cómo se cuentan estas cifras</summary>
+    <p>Una página vista es una carga de página hecha por un navegador que no se identifica como bot. No se usan cookies ni se guarda nada del lector: solo se suman contadores por día.</p>
+    <p>El origen de una visita sale del referente del navegador o de la etiqueta utm_source del enlace. Si no hay ninguno de los dos, la visita cuenta como directa.</p>
+    <p>Las peticiones de bots se cuentan aparte y no entran en las páginas vistas. Se separan los buscadores (Google, Bing, Yandex, DuckDuckGo, Apple) de los asistentes de IA (OpenAI, Perplexity, Anthropic, Meta, Amazon, ByteDance).</p>
+    <p>Estas cifras son una foto fija del archivo adjunto. Cambian solo cuando se sube un archivo nuevo.</p>
+  </details>
+</div>
+
+<script>
+dash.loader('dias', {description: 'Lista de días del archivo.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.dias; }});
+dash.loader('canales', {description: 'Páginas vistas por origen.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.canales; }});
+dash.loader('idiomas', {description: 'Páginas vistas por edición.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.idiomas; }});
+dash.loader('paginas', {description: 'Páginas más vistas.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.paginas; }});
+dash.loader('paises', {description: 'Páginas vistas por país.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.paises; }});
+dash.loader('referentes', {description: 'Sitios que enlazan.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.referentes; }});
+dash.loader('etiquetas', {description: 'Visitas por etiqueta utm_source.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.etiquetas; }});
+dash.loader('rastreadores', {description: 'Peticiones por bot.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.rastreadores; }});
+dash.loader('paginas_ia', {description: 'Páginas pedidas por bots de IA.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.paginas_ia; }});
+dash.loader('bloques', {description: 'Vistas y clics por bloque.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.bloques; }});
+dash.loader('horas', {description: 'Páginas vistas por hora de Sumba.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.horas; }});
+dash.loader('busquedas', {description: 'Consultas del buscador interno.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.busquedas; }});
+dash.loader('errores', {description: 'Direcciones que dieron 404.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.errores; }});
+dash.loader('boletin', {description: 'Estado del boletín.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.boletin; }});
+dash.loader('cobertura', {description: 'Páginas distintas leídas por Googlebot y Bingbot.', fn: function (o) { var a = typeof o.answer === 'string' ? JSON.parse(o.answer) : o.answer; return a.cobertura; }});
+
+dash.calc('resumen', {
+  inputs: ['dias', 'rastreadores'],
+  title: 'Resumen de los últimos días',
+  description: 'Suma los 7 últimos días completos y los 7 anteriores, busca el mejor día y separa los bots de IA de los buscadores.',
+  fn: function (dias, rastreadores) {
+    var completos = dias.filter(function (r) { return +r.completo === 1; });
+    var suma = function (filas, campo) { return filas.reduce(function (s, r) { return s + (+r[campo] || 0); }, 0); };
+    var ult7 = suma(completos.slice(-7), 'paginas');
+    var prev7 = suma(completos.slice(-14, -7), 'paginas');
+    var mejor = completos.reduce(function (b, r) { return !b || +r.paginas > +b.paginas ? r : b; }, null);
+    return [{
+      ult7: ult7,
+      prev7: prev7,
+      cambio7: prev7 ? Math.round((ult7 - prev7) / prev7 * 1000) / 10 : null,
+      mejor_dia: mejor ? mejor.fecha : null,
+      mejor_valor: mejor ? +mejor.paginas : null,
+      bots_ia30: suma(rastreadores.filter(function (r) { return r.tipo === 'Asistente de IA'; }), 'peticiones'),
+      bots_busc30: suma(rastreadores.filter(function (r) { return r.tipo !== 'Asistente de IA'; }), 'peticiones')
+    }];
+  }
+});
+</script>
+
+<script>
+(function () {
+  var MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  var MESL = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  var nf;
+  try { nf = new Intl.NumberFormat('es-ES', {useGrouping: 'always', maximumFractionDigits: 1}); }
+  catch (e) { nf = new Intl.NumberFormat('es-ES', {maximumFractionDigits: 1}); }
+  function fmt(v) { return nf.format(+v || 0); }
+  function diaLargo(s) { var p = String(s).split('-'); return (+p[2]) + ' de ' + MESL[+p[1] - 1]; }
+  function diaCorto(d) { return d.getUTCDate() + ' ' + MES[d.getUTCMonth()]; }
+  function enc(s) { return String(s).replace(/[%&=]/g, function (c) { return '%' + c.charCodeAt(0).toString(16).toUpperCase(); }); }
+  function node(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function fail(el, msg) {
+    if (el.tagName === 'TBODY') {
+      var tr = node('tr'), td = node('td', 'tst-empty', msg); td.colSpan = 9; tr.appendChild(td); el.replaceChildren(tr);
+    } else { el.replaceChildren(); el.textContent = msg; }
+  }
+  // Rows of a source, or null while it loads or when it failed (the element then says so).
+  function rowsOf(el, id) {
+    var g = dash.data(id);
+    if (g.status === 'loading') return null;
+    el.classList.remove('dash-skeleton');
+    if (g.status !== 'ok' || !g.data) { fail(el, g.status === 'error' ? 'No se pudo cargar esta parte.' : 'Sin dato'); return null; }
+    return g.data;
+  }
+
+  function value(name, id, pick, show) {
+    dash.draw(name, function (el) {
+      var g = dash.data(id);
+      if (g.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      var v = g.status === 'ok' && g.data ? pick(g.data) : null;
+      el.classList.remove('tst-up', 'tst-down');
+      if (v == null) { el.textContent = 'sin dato'; return; }
+      show(el, v);
+    });
+  }
+  function first(field) { return function (rows) { return rows[0] ? rows[0][field] : null; }; }
+  function where(key, val, field) { return function (rows) { var r = rows.filter(function (x) { return String(x[key]) === val; })[0]; return r ? r[field] : null; }; }
+  function plain(el, v) { el.textContent = fmt(v); }
+
+  value('ult7', 'resumen', first('ult7'), plain);
+  value('mejor-valor', 'resumen', first('mejor_valor'), plain);
+  value('mejor-dia', 'resumen', first('mejor_dia'), function (el, v) { el.textContent = diaLargo(v); });
+  value('cambio', 'resumen', first('cambio7'), function (el, v) {
+    el.textContent = (v > 0 ? '+' : v < 0 ? '−' : '') + fmt(Math.abs(v)) + ' %';
+    el.classList.add(v >= 0 ? 'tst-up' : 'tst-down');
+  });
+  value('bots-ia', 'resumen', first('bots_ia30'), plain);
+  value('bots-busc', 'resumen', first('bots_busc30'), plain);
+  value('c-google', 'canales', where('clave', 'google', 'paginas'), plain);
+  value('e-chatgpt', 'etiquetas', where('origen', 'chatgpt.com', 'visitas'), plain);
+  value('b-conf', 'boletin', where('clave', 'confirmados', 'valor'), plain);
+  value('b-pend', 'boletin', where('clave', 'pendientes', 'valor'), plain);
+  value('cob-g', 'cobertura', where('clave', 'googlebot', 'valor'), plain);
+  value('cob-b', 'cobertura', where('clave', 'bingbot', 'valor'), plain);
+
+  function bars(name, id, o) {
+    dash.draw(name, function (el) {
+      var rows = rowsOf(el, id); if (!rows) return;
+      rows = rows.slice(0, o.n || 99);
+      if (!rows.length) { fail(el, 'Todavía no hay datos.'); return; }
+      var max = d3.max(rows, function (r) { return +r[o.value]; }) || 1;
+      el.replaceChildren.apply(el, rows.map(function (r) {
+        var row = node('div', 'tst-bar');
+        var track = node('span', 'tst-bar-t'), fill = node('span', 'tst-bar-f');
+        fill.style.width = Math.max(0.6, 100 * (+r[o.value]) / max) + '%';
+        fill.style.background = o.color ? o.color(r) : dash.colors[0];
+        track.appendChild(fill);
+        var v = node('span', 'tst-bar-v', fmt(r[o.value]));
+        v.setAttribute('data-source', id); v.setAttribute('data-field', o.value);
+        v.setAttribute('data-where', o.key + '=' + enc(r[o.key]));
+        row.append(node('span', 'tst-bar-l', r[o.label]), track, v);
+        return row;
+      }));
+    });
+  }
+  bars('bar-canales', 'canales', {label: 'canal', value: 'paginas', key: 'clave'});
+  bars('bar-idiomas', 'idiomas', {label: 'idioma', value: 'paginas', key: 'clave'});
+  bars('bar-paises', 'paises', {label: 'pais', value: 'paginas', key: 'codigo', n: 12});
+  bars('bar-rastreadores', 'rastreadores', {label: 'bot', value: 'peticiones', key: 'bot',
+    color: function (r) { return r.tipo === 'Asistente de IA' ? dash.colors[0] : dash.colors[1]; }});
+
+  function table(name, id, cols, n) {
+    dash.draw(name, function (el) {
+      var rows = rowsOf(el, id); if (!rows) return;
+      if (!rows.length) { fail(el, 'Todavía no hay nada que mostrar.'); return; }
+      el.replaceChildren.apply(el, rows.slice(0, n || 999).map(function (r) {
+        var tr = node('tr');
+        cols.forEach(function (c) { tr.appendChild(node('td', c.num ? 'tst-num' : '', c.num ? fmt(r[c.f]) : String(r[c.f]))); });
+        return tr;
+      }));
+    });
+  }
+  table('t-paginas', 'paginas', [{f: 'pagina'}, {f: 'vistas', num: 1}], 20);
+  table('t-referentes', 'referentes', [{f: 'sitio'}, {f: 'visitas', num: 1}], 12);
+  table('t-etiquetas', 'etiquetas', [{f: 'origen'}, {f: 'visitas', num: 1}], 12);
+  table('t-ia', 'paginas_ia', [{f: 'pagina'}, {f: 'lecturas', num: 1}], 12);
+  table('t-bloques', 'bloques', [{f: 'bloque'}, {f: 'vistas', num: 1}, {f: 'clics', num: 1}, {f: 'ctr', num: 1}]);
+  table('t-busquedas', 'busquedas', [{f: 'consulta'}, {f: 'veces', num: 1}, {f: 'resultado'}], 20);
+  table('t-errores', 'errores', [{f: 'ruta'}, {f: 'veces', num: 1}, {f: 'tipo'}], 20);
+  table('t-boletin', 'boletin', [{f: 'dato'}, {f: 'valor', num: 1}]);
+
+  function tipOf(el) {
+    var t = node('div', 'tst-tip'); t.hidden = true; el.appendChild(t);
+    return {
+      show: function (x, y, title, lines) {
+        t.replaceChildren(node('b', '', title));
+        lines.forEach(function (s) { t.appendChild(node('span', '', s)); });
+        t.hidden = false;
+        var w = t.offsetWidth, W = el.clientWidth;
+        t.style.left = Math.max(0, Math.min(W - w, x + 12 > W - w ? x - w - 12 : x + 12)) + 'px';
+        t.style.top = Math.max(0, y) + 'px';
+      },
+      hide: function () { t.hidden = true; }
+    };
+  }
+  function leftMargin(svg, label) {
+    var probe = svg.append('text').text(label);
+    var w = probe.node().getComputedTextLength(); probe.remove();
+    return Math.ceil(w) + 10;
+  }
+
+  dash.draw('g-dias', function (el) {
+    var rows = rowsOf(el, 'dias'); if (!rows) return;
+    el.replaceChildren();
+    if (!rows.length) { fail(el, 'Todavía no hay datos.'); return; }
+    var parse = d3.utcParse('%Y-%m-%d');
+    var data = rows.map(function (r) { return {t: parse(r.fecha), pv: +r.paginas, bots: +r.bots, full: +r.completo === 1}; });
+    var firstBot = data.findIndex(function (d) { return d.bots > 0; });
+    var bots = firstBot < 0 ? [] : data.slice(firstBot);
+    var W = el.clientWidth || 640, H = Math.round(Math.max(230, Math.min(340, W * 0.4)));
+    var svg = d3.select(el).append('svg').attr('class', 'tst-svg').attr('width', W).attr('height', H)
+      .attr('role', 'img').attr('aria-label', 'Páginas vistas por lectores y peticiones de bots, día a día');
+    var y = d3.scaleLinear().domain([0, d3.max(data, function (d) { return Math.max(d.pv, d.bots); }) || 1]).nice(4);
+    var ticks = y.ticks(4);
+    var m = {t: 10, r: 16, b: 26, l: leftMargin(svg, fmt(ticks[ticks.length - 1]))};
+    y.range([H - m.b, m.t]);
+    var x = d3.scaleUtc().domain(d3.extent(data, function (d) { return d.t; })).range([m.l, W - m.r]);
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', W - m.r)
+      .attr('y1', y).attr('y2', y).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', m.l - 7).attr('y', y).attr('dy', '0.32em')
+      .attr('text-anchor', 'end').text(fmt);
+    var xt = x.ticks(Math.max(2, Math.floor((W - m.l - m.r) / 96)));
+    svg.append('g').selectAll('text').data(xt).join('text').attr('y', H - 7)
+      .attr('x', x).attr('text-anchor', function (d) { return x(d) > W - m.r - 24 ? 'end' : x(d) < m.l + 24 ? 'start' : 'middle'; })
+      .text(diaCorto);
+    var line = function (key) { return d3.line().x(function (d) { return x(d.t); }).y(function (d) { return y(d[key]); }); };
+    if (bots.length > 1) svg.append('path').attr('d', line('bots')(bots)).attr('fill', 'none')
+      .style('stroke', 'var(--cds-chart-muted)').attr('stroke-width', 1.5);
+    var full = data.filter(function (d) { return d.full; }), last = data[data.length - 1];
+    svg.append('path').attr('d', line('pv')(full)).attr('fill', 'none').style('stroke', dash.colors[0])
+      .attr('stroke-width', 2).attr('stroke-linejoin', 'round');
+    if (!last.full && full.length) {
+      svg.append('path').attr('d', line('pv')([full[full.length - 1], last])).attr('fill', 'none')
+        .style('stroke', dash.colors[0]).attr('stroke-width', 1.5).attr('stroke-dasharray', '3 4');
+      svg.append('circle').attr('cx', x(last.t)).attr('cy', y(last.pv)).attr('r', 3.5)
+        .style('fill', 'var(--color-bg)').style('stroke', dash.colors[0]).attr('stroke-width', 1.5);
+    }
+    var guide = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)').attr('hidden', true);
+    var dot = svg.append('circle').attr('r', 4).style('fill', dash.colors[0]).attr('hidden', true);
+    var tip = tipOf(el), bis = d3.bisector(function (d) { return d.t; }).center;
+    svg.on('pointermove', function (ev) {
+      var p = d3.pointer(ev, svg.node()), d = data[bis(data, x.invert(p[0]))];
+      if (!d) return;
+      guide.attr('hidden', null).attr('x1', x(d.t)).attr('x2', x(d.t));
+      dot.attr('hidden', null).attr('cx', x(d.t)).attr('cy', y(d.pv));
+      var lines = [fmt(d.pv) + ' páginas vistas' + (d.full ? '' : ' (día incompleto)')];
+      if (firstBot >= 0 && d.t >= bots[0].t) lines.push(fmt(d.bots) + ' peticiones de bots');
+      tip.show(x(d.t), m.t, d.t.getUTCDate() + ' de ' + MESL[d.t.getUTCMonth()], lines);
+    }).on('pointerleave', function () { guide.attr('hidden', true); dot.attr('hidden', true); tip.hide(); });
+  });
+
+  dash.draw('g-horas', function (el) {
+    var rows = rowsOf(el, 'horas'); if (!rows) return;
+    el.replaceChildren();
+    if (!rows.length) { fail(el, 'Todavía no hay datos.'); return; }
+    var data = rows.map(function (r) { return {h: String(r.hora), v: +r.paginas}; });
+    var W = el.clientWidth || 640, H = Math.round(Math.max(180, Math.min(260, W * 0.3)));
+    var svg = d3.select(el).append('svg').attr('class', 'tst-svg').attr('width', W).attr('height', H)
+      .attr('role', 'img').attr('aria-label', 'Páginas vistas por hora del día, en hora de Sumba');
+    var y = d3.scaleLinear().domain([0, d3.max(data, function (d) { return d.v; }) || 1]).nice(4);
+    var ticks = y.ticks(4);
+    var m = {t: 10, r: 4, b: 26, l: leftMargin(svg, fmt(ticks[ticks.length - 1]))};
+    y.range([H - m.b, m.t]);
+    var x = d3.scaleBand().domain(data.map(function (d) { return d.h; })).range([m.l, W - m.r]).padding(0.22);
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', W - m.r)
+      .attr('y1', y).attr('y2', y).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', m.l - 7).attr('y', y).attr('dy', '0.32em')
+      .attr('text-anchor', 'end').text(fmt);
+    var step = W < 520 ? 6 : 3;
+    svg.append('g').selectAll('text').data(data.filter(function (d, i) { return i % step === 0; })).join('text')
+      .attr('x', function (d) { return x(d.h) + x.bandwidth() / 2; }).attr('y', H - 7).attr('text-anchor', 'middle')
+      .text(function (d) { return d.h + ' h'; });
+    var tip = tipOf(el);
+    svg.append('g').selectAll('rect').data(data).join('rect').attr('x', function (d) { return x(d.h); })
+      .attr('width', x.bandwidth()).attr('y', function (d) { return y(d.v); })
+      .attr('height', function (d) { return Math.max(0, y(0) - y(d.v)); }).attr('rx', 2).style('fill', dash.colors[0])
+      .on('pointerenter pointermove', function (ev, d) {
+        tip.show(x(d.h) + x.bandwidth() / 2, m.t, 'De ' + d.h + ':00 a ' + d.h + ':59', [fmt(d.v) + ' páginas vistas']);
+      }).on('pointerleave', function () { tip.hide(); });
+  });
+
+  // Legend swatches take the series colours; only style is set here.
+  document.querySelectorAll('.tst-key-a').forEach(function (e) { e.style.background = dash.colors[0]; });
+  document.querySelectorAll('.tst-key-b').forEach(function (e) { e.style.background = dash.colors[1]; });
+  document.querySelectorAll('.tst-key-m').forEach(function (e) { e.style.background = 'var(--cds-chart-muted)'; });
+})();
+</script>

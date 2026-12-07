@@ -60,3 +60,16 @@ New photos for KV: add {slug: commons direct url} to `data/thesumbatimes/images.
 ## Added 7 Dec 2026 (design and functions)
 - `wow.py`: reader experience layer. Site-wide: instant search palette ("/" or Ctrl/Cmd+K, or the Search link), phone bottom bar, view transitions, reading progress, photo zoom, copy-link on h2, recently viewed. Pages `/LANG/my-trip/` (route builder: best order by road km, days, airport comparison, Google Maps and GPX export, share link; state in localStorage `st-trip`) and `/LANG/compare/`. Front-page map `wow.home_map`, button `wow.trip_button` on place pages. Data in `/data/app-LANG.json`.
 - If the deploy run shows "cancelled" in GitHub Actions (another push to claude-ops arrived while it ran), append one more comment line to `jobs/tst_deploy.sh` and push again: the data files are already committed.
+
+## Newsroom dashboard (added 7 Dec 2026)
+
+There is no admin area inside the site: one would need a password or Cloudflare Access, and that is Carlos's call.
+The dashboard is a private claude.ai Dashboard artifact ("The Sumba Times: panel de la redacción").
+Its numbers come from one attached file, `tst-panel.json`, built from the first-party counter:
+
+1. Run the metrics job in claude-ops (`jobs/tst_metrics.py`); the last line of `out/tst_metrics.txt` starts with `##JSON##`.
+2. Save that JSON as `metrics.json` and run `python3 panel/mk_panel.py metrics.json tst-panel.json`.
+3. Upload the new file to the artifact as an attached file and point every dataset's `source.url` at it (with a fresh `updated.at`).
+
+`panel/index.html` is the page stored in the artifact (document `files/index.html`). The file is a snapshot: it changes only when a new one is uploaded.
+Everyone who can open the dashboard can read the whole attached file, so keep it private or share it knowing that.
