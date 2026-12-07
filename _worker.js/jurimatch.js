@@ -213,7 +213,29 @@ function firmBio(f, researched, feesChecked) {
 // of the Spanish lists rather than mixed in English.
 const ES_CC = { 'united states': 'Estados Unidos', 'united kingdom': 'Reino Unido', spain: 'España', germany: 'Alemania', france: 'Francia', italy: 'Italia', portugal: 'Portugal', netherlands: 'Países Bajos', ireland: 'Irlanda', switzerland: 'Suiza', belgium: 'Bélgica', austria: 'Austria', mexico: 'México', brazil: 'Brasil', argentina: 'Argentina', colombia: 'Colombia', chile: 'Chile', panama: 'Panamá', canada: 'Canadá', australia: 'Australia', peru: 'Perú', poland: 'Polonia', 'south africa': 'Sudáfrica', japan: 'Japón', turkey: 'Turquía', india: 'India', slovakia: 'Eslovaquia', israel: 'Israel', romania: 'Rumanía', 'united arab emirates': 'Emiratos Árabes Unidos', norway: 'Noruega', vietnam: 'Vietnam', greece: 'Grecia', thailand: 'Tailandia', philippines: 'Filipinas', singapore: 'Singapur', 'saudi arabia': 'Arabia Saudí', nigeria: 'Nigeria', bulgaria: 'Bulgaria', finland: 'Finlandia', sweden: 'Suecia', malaysia: 'Malasia', 'czech republic': 'República Checa', estonia: 'Estonia', indonesia: 'Indonesia', kenya: 'Kenia', 'hong kong': 'Hong Kong', 'south korea': 'Corea del Sur', ecuador: 'Ecuador', serbia: 'Serbia', egypt: 'Egipto', denmark: 'Dinamarca', 'new zealand': 'Nueva Zelanda', venezuela: 'Venezuela', ghana: 'Ghana', lithuania: 'Lituania', taiwan: 'Taiwán', cyprus: 'Chipre', 'costa rica': 'Costa Rica', qatar: 'Catar', croatia: 'Croacia', hungary: 'Hungría', pakistan: 'Pakistán', paraguay: 'Paraguay', uruguay: 'Uruguay', jamaica: 'Jamaica', 'dominican republic': 'República Dominicana', lebanon: 'Líbano', senegal: 'Senegal', china: 'China', latvia: 'Letonia', ukraine: 'Ucrania', bahamas: 'Bahamas', morocco: 'Marruecos', guatemala: 'Guatemala', jordan: 'Jordania', slovenia: 'Eslovenia', bolivia: 'Bolivia', uganda: 'Uganda', honduras: 'Honduras', bangladesh: 'Bangladés', iceland: 'Islandia', 'bosnia and herzegovina': 'Bosnia y Herzegovina', 'trinidad and tobago': 'Trinidad y Tobago', russia: 'Rusia', 'puerto rico': 'Puerto Rico', cameroon: 'Camerún', malta: 'Malta', luxembourg: 'Luxemburgo', 'el salvador': 'El Salvador', nicaragua: 'Nicaragua', cuba: 'Cuba', andorra: 'Andorra', global: 'Global' };
 const ES_CT = { 'commercial litigation': 'litigios mercantiles', 'employment disputes': 'conflictos laborales', 'personal injury': 'lesiones personales', 'real estate disputes': 'conflictos inmobiliarios', insolvency: 'insolvencia', 'debt recovery': 'recobro de deudas', 'insurance disputes': 'conflictos con aseguradoras', 'civil claims': 'reclamaciones civiles', arbitration: 'arbitraje', 'consumer protection': 'protección del consumidor', 'medical negligence': 'negligencias médicas', 'social security benefits': 'prestaciones de la seguridad social', fraud: 'fraude', 'contract disputes': 'incumplimiento de contrato', 'contract dispute': 'incumplimiento de contrato', 'breach of contract': 'incumplimiento de contrato', 'securities fraud': 'fraude bursátil', 'intellectual property': 'propiedad intelectual', 'intellectual property disputes': 'propiedad intelectual', 'class action': 'demandas colectivas', 'class actions': 'demandas colectivas', 'consumer class action': 'demandas colectivas de consumidores', 'product claims': 'productos defectuosos', 'banking disputes': 'conflictos bancarios', 'banking litigation': 'conflictos bancarios', 'investment fraud': 'fraude de inversión', 'partnership and shareholder disputes': 'conflictos entre socios', 'partnership disputes': 'conflictos entre socios', 'shareholder disputes': 'conflictos entre socios', 'asset recovery': 'recuperación de activos', 'commercial fraud': 'fraude mercantil', 'unpaid invoices': 'facturas impagadas', 'commercial debt collection': 'recobro de deudas comerciales', 'judgment enforcement': 'ejecución de sentencias', 'consumer claims': 'reclamaciones de consumo', antitrust: 'competencia (antimonopolio)', 'professional negligence': 'negligencia profesional', whistleblower: 'denunciantes', 'financial disputes': 'conflictos financieros', 'data protection claims': 'protección de datos', 'dispute resolution': 'resolución de conflictos', 'construction disputes': 'conflictos de construcción', construction: 'construcción', 'insurance claims': 'reclamaciones a aseguradoras', 'consumer debt recovery': 'recobro de deudas de consumo', 'commercial disputes': 'conflictos mercantiles', 'international debt collection': 'recobro internacional de deudas', litigation: 'litigios', 'real estate': 'inmobiliario', 'b2b debt recovery': 'recobro de deudas entre empresas', 'civil litigation': 'litigios civiles', 'skip tracing': 'localización de deudores', 'corporate law': 'derecho mercantil', 'group litigation': 'demandas colectivas', 'shareholder disputes ': 'conflictos entre socios', 'cartel damages': 'daños por cártel', 'aviation claims': 'reclamaciones aéreas', 'flight delay claims': 'retrasos de vuelos', 'clinical negligence': 'negligencias médicas', 'employment law': 'derecho laboral', 'family law': 'derecho de familia', 'criminal defence': 'defensa penal', immigration: 'extranjería', 'tax disputes': 'conflictos fiscales' };
-const esCountry = (c) => ES_CC[String(c || '').trim().toLowerCase()] || null;
+// Mejora 148 (7-dic): every country gets its Spanish name. The hand-made list (ES_CC) wins; the rest come from
+// the ISO region names in Spanish (Intl), matched through their English names ("Iran" -> "Irán").
+let ES_INTL = null;
+function esIntl(low) {
+  if (!ES_INTL) {
+    ES_INTL = new Map();
+    try {
+      const en = new Intl.DisplayNames(['en'], { type: 'region' });
+      const esN = new Intl.DisplayNames(['es'], { type: 'region' });
+      const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+      for (const x of A) for (const y of A) {
+        const code = x + y;
+        let e = '', n = '';
+        try { e = en.of(code) || ''; n = esN.of(code) || ''; } catch (err) { e = ''; }
+        if (!e || e === code || !n || n === code) continue;
+        const name = n.replace(/\s*\(.*\)$/, '').replace(/\s+RAE de China$/, '');
+        for (const k of [e.toLowerCase(), e.toLowerCase().replace(/ & /g, ' and '), e.toLowerCase().replace(/\s*\(.*\)$/, ''), e.toLowerCase().replace(/\s+-\s+.*$/, '')]) if (!ES_INTL.has(k)) ES_INTL.set(k, name);
+      }
+    } catch (err) { /* no Intl: English names stay */ }
+  }
+  return ES_INTL.get(low) || null;
+}
+const esCountry = (c) => { const low = String(c || '').trim().toLowerCase(); if (!low || low === 'global') return ES_CC[low] || null; return ES_CC[low] || esIntl(low); };
 const esType = (t) => ES_CT[String(t || '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase()] || null;
 const esList = (xs) => (xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1]);
 function firmBioEs(f, researched, feesChecked) {
@@ -393,7 +415,11 @@ async function dynamicPage(path, m, ctx) {
         dir: { path, h1: 'Despachos de abogados por país', links },
       };
     }
-    const grp = es.get(mm[1]);
+    let grp = es.get(mm[1]);
+    if (!grp) {
+      const old = [...es.entries()].find(([, v]) => v.k === mm[1]);
+      if (old) return { redirect: '/es/despachos-por-pais/' + old[0] + (mm[2] ? '/' + mm[2] : '') };
+    }
     const pages = grp ? Math.ceil(grp.firms.length / DIR_PER) : 0;
     const pg = mm[2] ? Number(mm[2]) : 1;
     if (!grp || pg < 1 || pg > pages || mm[2] === '1') return { t: 'Página no encontrada | JuriMatch', d: 'Esta página no está disponible.', noindex: true, status: 404, lang: 'es' };
@@ -620,7 +646,7 @@ async function dynamicPage(path, m, ctx) {
       // Mejora 018: up to two links to the country directory, where this firm is listed.
       // Mejora 146 (7-dic): the review form, as the first link of the profile (opens it straight away).
       links: [{ href: '/firms/' + slug + '#write-review', text: 'Write a review of ' + f.firm_name }, ...firmLinks(f, m), ...twins, ...sibLinks(false), ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter((c) => c && isCountry(c)))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
-      crumbs: [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]],
+      crumbs: (() => { const c = (f.countries_norm || []).map((x) => String(x).trim()).find((x) => x && isCountry(x)); return c ? [['Home', '/'], ['Firms', '/firms'], ['Law firms in ' + bioCountry(countryName(c)), '/firms/in/' + slugify(c.toLowerCase())], [f.firm_name, path]] : [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]]; })(),
       boot: { slug, firm: f },
       // Mejoras 064-066: same @id and page link as the app, the logo when there is one, and "No win, no fee" only
       // where our team checked the fee terms.
@@ -827,6 +853,7 @@ export async function render(req, res, u, env, ctx) {
   }
   if (!page) {
     try { page = await cachedDynamicPage(path, m, ctx); } catch (e) { page = null; }
+    if (page && page.redirect) return Response.redirect(ORIGIN + page.redirect + u.search, 301);
     if (page && page.status) status = page.status;
   }
   if (!page && (m.appPatterns || []).some((p) => new RegExp(p).test(path))) {
