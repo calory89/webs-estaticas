@@ -15,12 +15,21 @@ async function guard(fn) {
 }
 const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
 
+
+// 7-dic-2026 tanda 3: horizontal bar charts (no library)
+function bars(rows, title) {
+  rows = (rows || []).filter((r) => r && Number(r[1]) > 0);
+  if (!rows.length) return '';
+  const mx = Math.max(...rows.map((r) => Number(r[1])));
+  return `<div class="card"><h2>${title}</h2>` + rows.map(([k, v]) => `<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>${String(k).replace(/[<>&]/g, '')}</span><b>${nf(v)}</b></div><div style="background:#eef3fa;border-radius:6px;height:8px"><div style="background:#2f6fd6;height:8px;border-radius:6px;width:${Math.max(1.5, (Number(v) / mx) * 100)}%"></div></div></div>`).join('') + '</div>';
+}
 async function network() {
   const [b, z, funnel, stats] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_zone_stats'), rpc('lp_admin_funnel', { p_days: 30 }).catch(() => null), rpc('lp_admin_stats').catch(() => null)]);
   const pool = await sb.rpc('lp_pool_stats');
   const delivered = b.batches.reduce((s, x) => s + x.n, 0), used = b.batches.reduce((s, x) => s + x.used, 0);
   const zones = Object.entries((z && z.zones) || {}).sort((a, b) => b[1] - a[1]);
   body.innerHTML = `<div class="kpis">${kpi('Buyers in the pool', nf(pool.data && pool.data.total))}${kpi('Companies', nf(b.orgs.length))}${kpi('Leads delivered', nf(delivered))}${kpi('Delivered and used', nf(used))}</div>
+   ${bars(((pool.data && pool.data.countries) || []).map((c) => [c.country, c.n]), 'Buyers by country')}${bars(zones, 'Buyers by zone (score 30+), chart')}${funnel && !Array.isArray(funnel) ? bars(Object.entries(funnel).filter(([, v]) => typeof v === 'number'), 'Funnel, last 30 days, chart') : ''}
    <div class="card"><h2>Buyers by zone (score 30+)</h2>${table(zones.map(([zone, n]) => ({ zone, buyers: n })))}</div>
    <div class="card"><h2>Funnel, last 30 days</h2>${funnel ? table(Array.isArray(funnel) ? funnel : Object.entries(funnel).map(([k, v]) => ({ step: k, value: v }))) : '<p class="mut">-</p>'}</div>
    <div class="card"><h2>Stats</h2>${stats ? table(Array.isArray(stats) ? stats : Object.entries(stats).map(([k, v]) => ({ metric: k, value: v }))) : '<p class="mut">-</p>'}</div>`;
@@ -91,6 +100,7 @@ async function signals() {
   body.innerHTML = `<div class="card"><h2>How the score learns</h2>
     <p class="mut">Each lead has a 0-100 score per zone. Every signal adds or subtracts points (weight below); old signals weigh less but never below 25 %. "Ready to buy" uses only activity of the last 30-60 days. Scores are recalculated every night and right after each signal.</p>
     ${table(r, ['kind', 'weight', 'n', 'leads', 'pct_replied_after', 'pct_bought_after'])}
+    ${bars((r || []).map((x) => [x.kind, x.n]), 'Signals by kind')}
     <p class="mut">Monthly check (item 18): if a signal with a low weight is often followed by replies or purchases, raise its weight in Settings and tell Claude.</p></div>`;
 }
 
