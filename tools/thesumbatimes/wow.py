@@ -20,7 +20,7 @@ COL = {"beach": "#1f7a8c", "water": "#2a6fdb", "village": "#a3271c", "view": "#c
 
 S = {
  "en": {"search_ph": "Search places, guides and news", "tools": "Tools", "recent": "Recently viewed", "nores": "Nothing found. Try another word.", "close": "Close", "hint": "↑ ↓ to move · Enter to open · Esc to close",
-        "b_today": "Today", "b_places": "Places", "b_tools": "Tools", "b_trip": "My trip", "b_search": "Search", "left": "min left", "copied": "Link copied", "copy_h": "Copy link to this section", "zoom": "Enlarge photo",
+        "b_today": "Today", "b_places": "Places", "b_tools": "Tools", "b_trip": "My trip", "b_search": "Search", "left": "min left", "copied": "Link copied", "copy_h": "Copy link to this section", "pk_done": "{n} of {t} packed", "pk_reset": "Clear ticks", "pk_hint": "Tick what is already in your bag. Saved on this device only.", "zoom": "Enlarge photo",
         "add": "Add to my trip", "added": "In my trip ✓", "open_trip": "Open my trip", "cmp": "Compare with another place",
         "t_title": "Sumba trip builder: plan your route between places", "t_h1": "My trip: build your route around Sumba", "t_desc": "Pick the places you want to see in Sumba and get the best order by road, the kilometres and driving time of each leg, the days you need and which airport to land at. Free, no account.",
         "t_lead": "Choose places, tell us where you land and where you leave, and the planner orders the stops to keep the driving short. Everything stays in your browser.",
@@ -33,7 +33,7 @@ S = {
         "c_lead": "Choose two or three places. The table reads the facts from each place page.", "c_pick": "Place", "c_type": "Type", "c_reg": "Regency", "c_entry": "Entrance fee", "c_best": "Best time", "c_between": "Road distance between them", "c_page": "Full guide", "c_none": "Choose at least two places.",
         "m_h": "Explore the island", "m_p": "{n} places with their own guide. Tap a dot, or filter by type.", "m_all": "All", "m_build": "Build my trip", "m_cmp": "Compare places", "m_from": "{k} km from {h}", "crumb_t": "My trip", "crumb_c": "Compare"},
  "es": {"search_ph": "Busca lugares, guías y noticias", "tools": "Herramientas", "recent": "Visto hace poco", "nores": "No hay resultados. Prueba con otra palabra.", "close": "Cerrar", "hint": "↑ ↓ para moverte · Intro para abrir · Esc para cerrar",
-        "b_today": "Hoy", "b_places": "Lugares", "b_tools": "Útiles", "b_trip": "Mi viaje", "b_search": "Buscar", "left": "min restantes", "copied": "Enlace copiado", "copy_h": "Copiar el enlace a este apartado", "zoom": "Ampliar la foto",
+        "b_today": "Hoy", "b_places": "Lugares", "b_tools": "Útiles", "b_trip": "Mi viaje", "b_search": "Buscar", "left": "min restantes", "copied": "Enlace copiado", "copy_h": "Copiar el enlace a este apartado", "pk_done": "{n} de {t} en la maleta", "pk_reset": "Borrar marcas", "pk_hint": "Marca lo que ya tienes en la maleta. Se guarda solo en este dispositivo.", "zoom": "Ampliar la foto",
         "add": "Añadir a mi viaje", "added": "En mi viaje ✓", "open_trip": "Abrir mi viaje", "cmp": "Comparar con otro lugar",
         "t_title": "Planificador de ruta por Sumba: organiza tu viaje entre lugares", "t_h1": "Mi viaje: monta tu ruta por Sumba", "t_desc": "Elige los lugares que quieres ver en Sumba y obtén el mejor orden por carretera, los kilómetros y el tiempo de cada tramo, los días que necesitas y en qué aeropuerto aterrizar. Gratis y sin cuenta.",
         "t_lead": "Elige lugares, dinos dónde aterrizas y desde dónde te vas, y el planificador ordena las paradas para conducir lo menos posible. Todo se queda en tu navegador.",
@@ -46,7 +46,7 @@ S = {
         "c_lead": "Elige dos o tres lugares. La tabla lee los datos de cada ficha.", "c_pick": "Lugar", "c_type": "Tipo", "c_reg": "Regencia", "c_entry": "Entrada", "c_best": "Mejor momento", "c_between": "Distancia por carretera entre ellos", "c_page": "Ficha completa", "c_none": "Elige al menos dos lugares.",
         "m_h": "Explora la isla", "m_p": "{n} lugares con ficha propia. Toca un punto o filtra por tipo.", "m_all": "Todos", "m_build": "Montar mi viaje", "m_cmp": "Comparar lugares", "m_from": "a {k} km del {h}", "crumb_t": "Mi viaje", "crumb_c": "Comparar"},
  "id": {"search_ph": "Cari tempat, panduan, dan berita", "tools": "Alat bantu", "recent": "Baru dilihat", "nores": "Tidak ada hasil. Coba kata lain.", "close": "Tutup", "hint": "↑ ↓ untuk berpindah · Enter untuk membuka · Esc untuk menutup",
-        "b_today": "Hari ini", "b_places": "Tempat", "b_tools": "Alat", "b_trip": "Rencana", "b_search": "Cari", "left": "menit lagi", "copied": "Tautan disalin", "copy_h": "Salin tautan ke bagian ini", "zoom": "Perbesar foto",
+        "b_today": "Hari ini", "b_places": "Tempat", "b_tools": "Alat", "b_trip": "Rencana", "b_search": "Cari", "left": "menit lagi", "copied": "Tautan disalin", "copy_h": "Salin tautan ke bagian ini", "pk_done": "{n} dari {t} sudah dikemas", "pk_reset": "Hapus centang", "pk_hint": "Centang yang sudah masuk tas. Tersimpan hanya di perangkat ini.", "zoom": "Perbesar foto",
         "add": "Tambahkan ke rencana saya", "added": "Ada di rencana ✓", "open_trip": "Buka rencana saya", "cmp": "Bandingkan dengan tempat lain",
         "t_title": "Perencana rute Sumba: susun perjalanan antartempat wisata", "t_h1": "Rencana saya: susun rute keliling Sumba", "t_desc": "Pilih tempat yang ingin dikunjungi di Sumba dan dapatkan urutan terbaik lewat jalan darat, jarak dan waktu tiap ruas, jumlah hari yang dibutuhkan, dan bandara tempat mendarat. Gratis, tanpa akun.",
         "t_lead": "Pilih tempat, tentukan bandara kedatangan dan kepulangan, lalu perencana mengurutkan persinggahan agar waktu berkendara sesingkat mungkin. Semua data tersimpan di peramban Anda.",
@@ -94,6 +94,9 @@ body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}.sa{bottom:calc(72p
 .tact{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.tsug{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}.tsug button{font:14px -apple-system,sans-serif;border:1px dashed var(--muted);background:none;color:var(--ink);border-radius:20px;padding:6px 12px;cursor:pointer}
 .cmp select{font:16px -apple-system,sans-serif;padding:8px;max-width:100%;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);margin:0 8px 10px 0}.cmp table{width:100%;border-collapse:collapse;font:15px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;margin-top:8px}.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}.cmp thead th{font-size:17px}.cmp tbody th{font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);width:9em}
 @media(max-width:700px){.gtab td:first-child,.gtab th:first-child,.cmp tbody th{position:sticky;left:0;background:var(--bg);z-index:1}.cmp{overflow-x:auto}.cmp table{min-width:520px}}
+.pk{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;margin:26px 0 4px;font:15px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;position:sticky;top:0;background:var(--bg);z-index:2}.pk b{font-size:16px;font-variant-numeric:tabular-nums}.pk span{color:var(--muted);flex:1 1 220px}.pk button{font:600 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:6px 12px;cursor:pointer;min-height:32px}
+@media(min-width:701px){.pk{top:50px}}@media(max-width:700px){.pk span{display:none}.pk{justify-content:space-between}}ul.pk-ul{padding-left:0}.pk-li{list-style:none;position:relative;padding-left:36px;cursor:pointer}.pk-li a{cursor:pointer}.pk-c{position:absolute;left:0;top:.12em;width:24px;height:24px;margin:0;accent-color:var(--red);cursor:pointer}.pk-on{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+@media print{.pk{position:static}.pk span,.pk button{display:none}.pk-on{text-decoration:none;color:inherit}}
 """
 
 ICON = {"today": '<svg viewBox="0 0 24 24"><path d="M4 5h16v15H4zM4 9h16M8 3v4M16 3v4"/></svg>', "places": '<svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11A6.5 6.5 0 0 1 12 3.5 6.5 6.5 0 0 1 18.5 10c0 4.800-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.300"/></svg>',
@@ -152,6 +155,17 @@ document.addEventListener('click',function(e){var im=e.target.closest&&e.target.
 /* add to my trip buttons */
 function trip(){try{var t=JSON.parse(localStorage.getItem('st-trip')||'{}');if(!Array.isArray(t.p))t.p=[];return t}catch(e){return {p:[]}}}
 document.querySelectorAll('.tbtn[data-slug]').forEach(function(b){var s=b.dataset.slug;function paint(){var has=trip().p.indexOf(s)>-1;b.classList.toggle('in',has);b.textContent=has?T.added:T.add}paint();b.onclick=function(){var t=trip(),i=t.p.indexOf(s);if(i>-1)t.p.splice(i,1);else t.p.push(s);try{localStorage.setItem('st-trip',JSON.stringify(t))}catch(e){}paint();ev({k:'b',b:'tripadd'})}});
+/* packing checklist on the packing guide (ticks stay in this browser) */
+if(/\/(sumba-packing-list|que-llevar-a-sumba|daftar-bawaan-ke-sumba)\/$/.test(location.pathname)){var pb=document.querySelector('article .body');var lis=pb?[].filter.call(pb.querySelectorAll('ul>li'),function(li){return !li.closest('nav,aside,table,[data-block],.toc,.sub')}):[];
+if(lis.length>5){var PK={};try{PK=JSON.parse(localStorage.getItem('st-pack')||'{}')||{}}catch(e){}
+var pk=document.createElement('div');pk.className='pk';var pc=document.createElement('b'),ph=document.createElement('span'),pr=document.createElement('button');pr.type='button';pr.textContent=T.pk_reset;ph.textContent=T.pk_hint;pk.appendChild(pc);pk.appendChild(ph);pk.appendChild(pr);pk.setAttribute('role','status');
+function hk(x){var h=5381;for(var i=0;i<x.length;i++)h=((h<<5)+h+x.charCodeAt(i))|0;return 'k'+(h>>>0).toString(36)}
+function pkp(){var n=lis.filter(function(li){return li.classList.contains('pk-on')}).length;pc.textContent=T.pk_done.replace('{n}',n).replace('{t}',lis.length);pr.hidden=!n}
+var sent=false;lis.forEach(function(li){var tx=li.textContent.trim(),k=hk(tx.slice(0,70)),c=document.createElement('input');c.type='checkbox';c.className='pk-c';c.checked=!!PK[k];c.setAttribute('aria-label',tx.slice(0,90));li.classList.add('pk-li');li.parentNode.classList.add('pk-ul');li.classList.toggle('pk-on',c.checked);li.insertBefore(c,li.firstChild);
+function set(){li.classList.toggle('pk-on',c.checked);if(c.checked)PK[k]=1;else delete PK[k];try{localStorage.setItem('st-pack',JSON.stringify(PK))}catch(e){}pkp();if(!sent){sent=true;ev({k:'b',b:'packtick'})}}
+c.addEventListener('change',set);li.addEventListener('click',function(e){if(e.target.closest('a,input'))return;c.checked=!c.checked;set()})});
+pr.onclick=function(){PK={};try{localStorage.removeItem('st-pack')}catch(e){}lis.forEach(function(li){li.classList.remove('pk-on');li.firstChild.checked=false});pkp()};
+var an=lis[0].parentNode,h=an.previousElementSibling;while(h&&h.tagName!=='H2')h=h.previousElementSibling;(h||an).parentNode.insertBefore(pk,h||an);pkp();var rl0=$('rpl');if(rl0)rl0.style.display='none'}}
 /* front page map */
 var xm=document.querySelector('.xwrap');if(xm){var tip=xm.querySelector('.xtip');function show(a){var c=a.querySelector('circle'),bx=xm.getBoundingClientRect(),cb=c.getBoundingClientRect();tip.innerHTML='';var b=document.createElement('b');b.textContent=a.dataset.n;tip.appendChild(b);tip.appendChild(document.createTextNode(a.dataset.d));tip.style.left=Math.min(bx.width-90,Math.max(90,cb.left-bx.left+cb.width/2))+'px';tip.style.top=(cb.top-bx.top)+'px';tip.hidden=false}
 xm.querySelectorAll('svg a').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',function(){tip.hidden=true});a.addEventListener('blur',function(){tip.hidden=true})});
@@ -161,7 +175,7 @@ document.querySelectorAll('.xchips button').forEach(function(b){b.onclick=functi
 def js(l):
     t = S[l]
     tools = [[u.format(l=l), d[l][0], d[l][1]] for u, d in pages_tools.TOOLS] + [[f"/{l}/start/", {"en": "Start here", "es": "Empieza aquí", "id": "Mulai di sini"}[l], ""]]
-    keys = ("recent", "tools", "nores", "left", "copied", "copy_h", "zoom", "add", "added")
+    keys = ("recent", "tools", "nores", "left", "copied", "copy_h", "zoom", "add", "added", "pk_done", "pk_reset", "pk_hint")
     return _JS.replace("__L__", l).replace("__T__", _j({k: t[k] for k in keys})).replace("__TOOLS__", _j(tools))
 
 # ---------- data shared by the tools ----------
