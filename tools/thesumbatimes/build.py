@@ -35,8 +35,8 @@ ARTICLES = ARTICLES + [g for g in _GUIDES if g["slug"] not in _have]
 
 BASE = "https://thesumbatimes.com"
 INDEXNOW = "7f3c1e9a5b2d4c8e9f0a1b2c3d4e5f60"   # public IndexNow key (served at /<key>.txt)
-import newsletter, seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, engage, pages_start, pages_tools, pages_photo
-MODULES = [seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, pages_tools, pages_start, pages_photo]   # extra page modules: each has build(g) and optional SITEMAP / CSS
+import newsletter, seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, engage, pages_start, pages_tools, pages_photo, wow
+MODULES = [seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, pages_tools, pages_start, pages_photo, wow]   # extra page modules: each has build(g) and optional SITEMAP / CSS
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 CLARITY = "z9xpaay63s"
 SB_URL = "https://oykcsmextclpdnugixqz.supabase.co"
@@ -421,10 +421,10 @@ def footer_scripts(l):
     """Shared footer scripts (newsletter, saved list, assistant, service worker) go to one cached file per language instead of being repeated in every page."""
     if l not in _FJS:
         import hashlib
-        raw = BAL_JS + sub_js(l) + reader_tools.saved_js(l) + assistant(l) + engage.js(l) + "<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})</script>"
+        raw = BAL_JS + sub_js(l) + reader_tools.saved_js(l) + assistant(l) + engage.js(l) + wow.js(l) + "<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})</script>"
         js = ";\n".join(re.findall(r"<script>(.*?)</script>", raw, re.S)); htm = re.sub(r"<script>.*?</script>", "", raw, flags=re.S)
         path = f"/j.{l}.{hashlib.sha1(js.encode()).hexdigest()[:10]}.js"
-        _FJS[l] = (htm + engage.spec_rules() + f'<script src="{path}" defer></script>', path, js)
+        _FJS[l] = (htm + wow.chrome_html(l) + engage.spec_rules() + f'<script src="{path}" defer></script>', path, js)
     return _FJS[l][0]
 def foot_links(l):
     rows = list(FOOT)
@@ -971,6 +971,7 @@ def home(l):
     ess = "".join(f'<li{"" if i < 6 else " class=xtra hidden"}><a href="{url_of(a,l)}">{esc(a[l]["title"])}</a></li>' for i, a in enumerate(guides[:12]))
     s += f"""<section class="bottom" data-bal>{figures(l, tools=True)}<section class="ess"><h2 class="rh">{n["essential_t"]}</h2><ol>{ess}</ol></section>
 <section class="letter"><h2 class="rh">{n["letter_t"]}</h2>{hl(LETTER, l, img=False, when=True)}{subscribe(l)}</section></section>"""
+    s += wow.home_map(globals(), l)
     s += pages_start.all_guides_html(globals(), l)
     s += "</main>" + footer(l) + live_js(l) + reader_tools.live_extra_js(l)
     write(tpl.format(l=l), s)

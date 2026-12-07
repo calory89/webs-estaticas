@@ -197,7 +197,7 @@ def place_box(g, a, l):
     note = t["note"].format(d=fdate(g, l)) + (" " + t["snap"].format(m=num(round(snap / 100) / 10, l)) if snap >= 600 else "")
     dots = town_dots() + [(PTS[IDX[b["slug"]]]["lon"], PTS[IDX[b["slug"]]]["lat"], 3.5, "#1f7a8c") for _, _, b in nb] + [(p["lon"], p["lat"], 7, "#a3271c")]
     fig = f'<figure class="gfig">{svg(l, t["map_alt"].format(n=name), dots, labels=town_labels(l))}<figcaption>{esc(t["map_cap"].format(n=name))} <a href="/{l}/map/">{t["see_map"]} →</a></figcaption></figure>'
-    return (f'<section class="gbox" data-block="geo"><h2 id="distances">{t["box_t"]}</h2><p class="gsent">{esc(place_sentence(g, a, l))}</p><dl>{rows}</dl>{comb}{fig}'
+    return (f'<section class="gbox" data-block="geo"><h2 id="distances">{t["box_t"]}</h2><p class="gsent">{esc(place_sentence(g, a, l))}</p>{g["wow"].trip_button(g, a, l) if g.get("wow") else ""}<dl>{rows}</dl>{comb}{fig}'
             f'<p class="gnote">{esc(note)} <a href="/{l}/distances/">{t["all_d"]} →</a></p></section>')
 
 # ---------- pages ----------
