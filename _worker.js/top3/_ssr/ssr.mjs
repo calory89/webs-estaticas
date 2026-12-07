@@ -4773,79 +4773,79 @@ var gsc_cities_default = [
 	"lourdes",
 	"baghdad",
 	"bratislava",
-	"nuuk",
 	"guildford",
+	"nuuk",
 	"chisinau",
 	"geneva",
 	"bath",
 	"johor-bahru",
-	"salalah",
-	"boucherville",
-	"mostar",
 	"chiclayo",
+	"salalah",
 	"jaca",
+	"mostar",
 	"travemunde",
+	"boucherville",
+	"windhoek",
+	"montpellier",
 	"cork",
 	"odense",
 	"valletta",
-	"montpellier",
-	"windhoek",
 	"bikaner",
-	"thun",
-	"yangshuo",
-	"ahmedabad",
-	"heidelberg",
-	"manama",
-	"dusseldorf",
-	"budva",
 	"leipzig",
+	"heidelberg",
+	"ahmedabad",
+	"thun",
+	"dusseldorf",
+	"manama",
+	"budva",
+	"yangshuo",
 	"carcassonne",
-	"vienna",
 	"knokke-heist",
-	"paris",
-	"opatija",
-	"colima",
-	"dubai",
-	"casablanca",
 	"taranto",
-	"asti",
-	"santa-fe-argentina",
-	"dortmund",
-	"tallinn",
+	"casablanca",
+	"dubai",
+	"vienna",
+	"colima",
+	"opatija",
+	"paris",
+	"muscat",
 	"vodice",
-	"la-paz-bolivia",
-	"darmstadt",
+	"asti",
 	"bremerhaven",
+	"reykjavik",
+	"colombo",
+	"darmstadt",
 	"hangzhou",
 	"larnaca",
-	"salzburg",
-	"alcala-de-henares",
-	"colombo",
-	"la-paz-mexico",
-	"setubal",
-	"wismar",
 	"hobart",
-	"muscat",
-	"reykjavik",
+	"tallinn",
 	"oslo",
+	"la-paz-mexico",
+	"alcala-de-henares",
+	"wismar",
+	"dortmund",
+	"la-paz-bolivia",
+	"santa-fe-argentina",
+	"salzburg",
+	"setubal",
+	"duisburg",
+	"osnabruck",
+	"offenbach",
+	"saint-raphael",
 	"boston",
 	"bytom",
-	"aqaba",
-	"rovaniemi",
-	"offenbach",
-	"iasi",
-	"riyadh",
-	"osnabruck",
-	"andorra-la-vella",
-	"bristol",
-	"saint-raphael",
-	"duisburg",
-	"luxor",
-	"lubeck",
 	"leeuwarden",
-	"rapallo",
+	"durban",
+	"riyadh",
+	"luxor",
 	"beziers",
-	"durban"
+	"rapallo",
+	"lubeck",
+	"rovaniemi",
+	"andorra-la-vella",
+	"iasi",
+	"aqaba",
+	"bristol"
 ];
 var live_prices_default = {
 	london: {
@@ -77546,9 +77546,9 @@ function hhmm(v) {
 	return `${String(h).padStart(2, "0")}:${String(mi).padStart(2, "0")}`;
 }
 var decode = (s) => s.replace(/&nbsp;|&#160;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;|&#34;/g, "\"").replace(/&#39;|&apos;|&#x27;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)));
-var norm$1 = (s) => decode(s).replace(/[  ]/g, " ").replace(/\s+/g, " ").replace(/\s*([;:!?])/g, "$1").trim().toLowerCase();
+var norm$2 = (s) => decode(s).replace(/[  ]/g, " ").replace(/\s+/g, " ").replace(/\s*([;:!?])/g, "$1").trim().toLowerCase();
 /** visible text of a body (no scripts, styles or tags) */
-var visibleText = (body) => norm$1(body.replace(/<(script|style|template)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " "));
+var visibleText = (body) => norm$2(body.replace(/<(script|style|template)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " "));
 var isBk = (u) => typeof u === "string" && /^https:\/\/cf\.bstatic\.com\//.test(u);
 var bkImage = (u) => ({
 	"@type": "ImageObject",
@@ -77655,8 +77655,8 @@ function ld13(ld, o) {
 	let out = ld.map((x) => clean(fix(x, ctx))).filter(Boolean).flatMap((x) => {
 		if (!typeOf(x).includes("FAQPage")) return [x];
 		const qs = (Array.isArray(x.mainEntity) ? x.mainEntity : [x.mainEntity]).filter((q) => {
-			const name = norm$1(String(q?.name ?? ""));
-			const ans = norm$1(String(q?.acceptedAnswer?.text ?? "")).slice(0, 60);
+			const name = norm$2(String(q?.name ?? ""));
+			const ans = norm$2(String(q?.acceptedAnswer?.text ?? "")).slice(0, 60);
 			return name && vis.includes(name) && (!ans || vis.includes(ans));
 		});
 		return qs.length ? [{
@@ -95672,7 +95672,7 @@ ${{
 	}[L] ?? "Last updated"}: ${CONTENT_DATE}
 `;
 }
-var TT$1 = {
+var TT$2 = {
 	en: {
 		b_t: "Best hotels under your budget",
 		b_d: "Pick a nightly budget and get the best-rated hotels in our picks that fit it, worldwide.",
@@ -95740,8 +95740,8 @@ var TT$1 = {
 		a_find: "Busca tu ciudad"
 	}
 };
-Object.assign(TT$1, TT5);
-var tt = (L) => TT$1[L] ?? TT$1.en;
+Object.assign(TT$2, TT5);
+var tt = (L) => TT$2[L] ?? TT$2.en;
 var CATS = [
 	["budget", "Budget"],
 	["value", "Best Value"],
@@ -99499,16 +99499,16 @@ var WD = {
 	}
 };
 var w = (L) => WD[L] ?? WD.en;
-var norm = (s) => s.toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ß/g, "ss").replace(/ł/g, "l").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+var norm$1 = (s) => s.toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/ß/g, "ss").replace(/ł/g, "l").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 async function findCity(q) {
 	if (!q || !q.trim()) return void 0;
 	const rs = await rows19();
 	const s = q.trim().toLowerCase();
-	const n = norm(q);
+	const n = norm$1(q);
 	const bySlug = rs.find((c) => c.s === s);
 	if (bySlug) return bySlug;
 	const top = (xs) => xs.sort((a, b) => b.pop - a.pop)[0] ?? null;
-	const loc = (c) => L7.map((l) => norm(cityName({
+	const loc = (c) => L7.map((l) => norm$1(cityName({
 		id: c.id,
 		city: c.c
 	}, l)));
@@ -100305,7 +100305,7 @@ var TOOLS = [
 		}
 	}
 ];
-var TT = {
+var TT$1 = {
 	en: {
 		t: "Travel tools",
 		d: "Free Top3Hotels tools: city search in any language, saved hotels, map, cities near you, cheapest cities and the hotel price index.",
@@ -100469,7 +100469,7 @@ var extras19 = (L) => {
 	return `<section id="random"><h2>${esc(r[0])}</h2><form class="t19f" method="get" action="/random" style="display:flex;gap:12px;flex-wrap:wrap;align-items:end"><input type="hidden" name="lang" value="${L}"><label>${esc(r[1])}<br><select name="continent"><option value="">${esc(r[3])}</option>${CONT19.map(([k, n]) => `<option value="${k}">${esc(n[L])}</option>`).join("")}</select></label><label>${esc(r[2])}<br><input name="max" type="number" min="0" step="5" value="100" style="width:110px;min-height:44px"></label><button class="btn" type="submit">🎲 ${esc(r[0])}</button></form></section><section id="embed"><h2>${esc(r[4])}</h2><p>${esc(r[5])}</p><pre style="white-space:pre-wrap;background:rgba(127,127,127,.12);padding:12px;border-radius:10px;font-size:13px">${esc(code)}</pre></section>`;
 };
 function toolsPage19(L) {
-	const t = TT[L] ?? TT.en;
+	const t = TT$1[L] ?? TT$1.en;
 	const items = TOOLS.map((x) => {
 		return `<li><h2><a href="${!x.langs || x.langs.includes(L) ? P(L, x.path) : x.path}">${esc(x.n[L])}</a></h2><p>${esc(x.h[L])}</p></li>`;
 	}).join("");
@@ -100567,7 +100567,7 @@ var a11yTests18 = (L) => {
 	const a = AT[L] ?? AT.en;
 	return `<h2>${esc(a.h)}</h2><ul>${a.li.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
 };
-var toolsName19 = (L) => (TT[L] ?? TT.en).t;
+var toolsName19 = (L) => (TT$1[L] ?? TT$1.en).t;
 /** FNV-1a 32-bit hash as 8 hex chars (sync, no crypto needed in the isolate). */
 function hash17(s) {
 	let h = 2166136261;
@@ -164268,8 +164268,8 @@ var airport_web_default = {
 	DTW: "http://www.metroairport.com/",
 	DUB: "http://www.dublinairport.com/",
 	DUD: "https://www.dnairport.co.nz/",
-	DUS: "http://www.dus.com/dus_en/",
-	DXB: "https://www.dubaiairport.com/",
+	DUS: "https://www.dus.com/en",
+	DXB: "https://www.dubaiairports.ae/",
 	EAS: "https://www.aena.es/en/san-sebastian.html",
 	EDI: "http://www.edinburghairport.com/",
 	EGC: "https://www.bergerac.aeroport.fr/",
@@ -164293,7 +164293,7 @@ var airport_web_default = {
 	FNC: "http://www.aeroportomadeira.pt",
 	FNI: "https://www.nimes.aeroport.fr/en",
 	FOR: "https://fortaleza-airport.com.br/en",
-	FRA: "https://www.frankfurt-airport.de/",
+	FRA: "https://www.frankfurt-airport.com/",
 	FRL: "https://www.forliairport.net/",
 	FSC: "https://figari-aeroport.cci.corsica/",
 	FSZ: "https://www.mtfuji-shizuokaairport.jp.e.ajl.hp.transer.com/",
@@ -164377,14 +164377,14 @@ var airport_web_default = {
 	KSF: "http://www.flughafenkassel.de/",
 	KTI: "https://www.techoairport.com.kh/",
 	KTM: "https://www.tiairport.com.np/",
-	KTW: "http://katowice.airport.com",
+	KTW: "https://www.katowice-airport.com/",
 	KUN: "http://www.kaunasair.lt/index.php?lang=2&m=2&p=210",
 	KYA: "http://www.konya.dhmi.gov.tr/havaalanlari/default.aspx?hv=28",
 	LAP: "https://www.aeropuertosgap.com.mx/en/la-paz-3.html",
 	LAS: "https://www.harryreidairport.com/",
 	LAX: "https://www.flylax.com/",
 	LBA: "http://www.lbia.co.uk/",
-	LBC: "https://www.flughafen-luebeck.de/en/home",
+	LBC: "https://www.flughafen-luebeck.de/",
 	LCA: "http://www.cyprusairports.com.cy/showpage.php?PageID=2",
 	LCG: "https://www.aena.es/en/a-coruna.html",
 	LCJ: "https://www.lodz-airport.pl/en",
@@ -164393,7 +164393,6 @@ var airport_web_default = {
 	LEI: "https://www.aena.es/en/almeria.html",
 	LEJ: "https://www.mdf-ag.com/",
 	LEN: "https://www.aena.es/en/leon.html",
-	LEU: "http://www10.gencat.net/ptop/AppJava/cat/aerotrans/aerodroms/aerodroms/pirineus.jsp",
 	LGA: "https://www.laguardiaairport.com/",
 	LGB: "http://www.lgb.org/",
 	LGW: "http://www.gatwickairport.com/",
@@ -164578,7 +164577,7 @@ var airport_web_default = {
 	SOC: "https://adisumarmo-airport.com/en",
 	SOF: "http://sofia-airport.bg",
 	SOU: "http://www.southamptonairport.com/",
-	SPU: "https://split-airport.hr",
+	SPU: "https://www.split-airport.hr/",
 	SRG: "https://www.ahmadyani-airport.com/id",
 	SRQ: "https://flysrq.com",
 	SSA: "https://www4.infraero.gov.br/aeroportos/aeroporto-internacional-de-salvador-dep-luis-eduardo-magalhaes/web",
@@ -164683,6 +164682,709 @@ var airport_web_default = {
 	ZRH: "http://www.zurich-airport.com/",
 	ZTH: "https://www.zth-airport.gr"
 };
+var gsc_hero_q_default = {
+	kathmandu: [
+		{
+			"l": "en",
+			"q": "hotel katmandu",
+			"p": 1,
+			"i": 6
+		},
+		{
+			"l": "en",
+			"q": "hotel kathmandu",
+			"p": 1.2,
+			"i": 22
+		},
+		{
+			"l": "en",
+			"q": "kathmandu hotel",
+			"p": 27,
+			"i": 16
+		}
+	],
+	medellin: [{
+		"l": "en",
+		"q": "best hotels in medellin",
+		"p": 1,
+		"i": 38
+	}],
+	lourdes: [
+		{
+			"l": "en",
+			"q": "hotel lourdes",
+			"p": 49,
+			"i": 12
+		},
+		{
+			"l": "en",
+			"q": "lourdes hotel",
+			"p": 55.5,
+			"i": 6
+		},
+		{
+			"l": "en",
+			"q": "lourdes hotels",
+			"p": 56,
+			"i": 4
+		}
+	],
+	baghdad: [{
+		"l": "en",
+		"q": "baghdad hotels",
+		"p": 59.5,
+		"i": 4
+	}, {
+		"l": "en",
+		"q": "hotels in baghdad",
+		"p": 68.8,
+		"i": 8
+	}],
+	bratislava: [{
+		"l": "en",
+		"q": "hotels in bratislava",
+		"p": 999,
+		"i": 9
+	}],
+	guildford: [
+		{
+			"l": "en",
+			"q": "hotel guildford",
+			"p": 19.4,
+			"i": 5
+		},
+		{
+			"l": "en",
+			"q": "guildford hotels",
+			"p": 21.5,
+			"i": 4
+		},
+		{
+			"l": "en",
+			"q": "hotels near guildford",
+			"p": 27.3,
+			"i": 3
+		},
+		{
+			"l": "en",
+			"q": "hotels in guildford",
+			"p": 49.3,
+			"i": 6
+		}
+	],
+	nuuk: [{
+		"l": "da",
+		"q": "ophold nuuk",
+		"p": 70.2,
+		"i": 5
+	}, {
+		"l": "en",
+		"q": "hotel nuuk",
+		"p": 74.3,
+		"i": 13
+	}],
+	chisinau: [{
+		"l": "en",
+		"q": "hotel chisinau",
+		"p": 49,
+		"i": 7
+	}],
+	geneva: [{
+		"l": "en",
+		"q": "book hotels in geneva",
+		"p": 87,
+		"i": 8
+	}],
+	bath: [{
+		"l": "en",
+		"q": "bath hotels",
+		"p": 64.7,
+		"i": 3
+	}, {
+		"l": "en",
+		"q": "hotels in bath uk",
+		"p": 68.5,
+		"i": 8
+	}],
+	chiclayo: [{
+		"l": "es",
+		"q": "hospedaje en chiclayo",
+		"p": 82.8,
+		"i": 6
+	}, {
+		"l": "es",
+		"q": "alojamiento en chiclayo",
+		"p": 90,
+		"i": 1
+	}],
+	salalah: [{
+		"l": "en",
+		"q": "best hotels salalah",
+		"p": 79,
+		"i": 7
+	}],
+	jaca: [{
+		"l": "en",
+		"q": "hotel jaca",
+		"p": 59.3,
+		"i": 7
+	}],
+	mostar: [{
+		"l": "en",
+		"q": "mostar hotel",
+		"p": 46.9,
+		"i": 7
+	}],
+	travemunde: [{
+		"l": "en",
+		"q": "hotels in travemünde",
+		"p": 74,
+		"i": 5
+	}],
+	boucherville: [
+		{
+			"l": "en",
+			"q": "boucherville hotels",
+			"p": 60,
+			"i": 1
+		},
+		{
+			"l": "en",
+			"q": "hotel a boucherville",
+			"p": 61,
+			"i": 1
+		},
+		{
+			"l": "en",
+			"q": "boucherville hotel",
+			"p": 63,
+			"i": 1
+		},
+		{
+			"l": "en",
+			"q": "hotel boucherville",
+			"p": 63,
+			"i": 1
+		},
+		{
+			"l": "en",
+			"q": "hotels boucherville",
+			"p": 66.5,
+			"i": 2
+		}
+	],
+	windhoek: [{
+		"l": "en",
+		"q": "hotels near windhoek",
+		"p": 57,
+		"i": 3
+	}, {
+		"l": "en",
+		"q": "hotels windhoek",
+		"p": 999,
+		"i": 2
+	}],
+	montpellier: [{
+		"l": "en",
+		"q": "recommend hotels in montpellier",
+		"p": 999,
+		"i": 2
+	}],
+	cork: [{
+		"l": "en",
+		"q": "cork hotel",
+		"p": 61,
+		"i": 4
+	}],
+	odense: [{
+		"l": "en",
+		"q": "hotel odense",
+		"p": 91,
+		"i": 4
+	}],
+	valletta: [{
+		"l": "en",
+		"q": "valletta hotels",
+		"p": 72.7,
+		"i": 6
+	}],
+	bikaner: [{
+		"l": "en",
+		"q": "3 star hotel in bikaner",
+		"p": 2,
+		"i": 4
+	}, {
+		"l": "en",
+		"q": "bikaner 3 star hotels",
+		"p": 2,
+		"i": 1
+	}],
+	leipzig: [{
+		"l": "en",
+		"q": "best value accommodation leipzig",
+		"p": 91,
+		"i": 4
+	}],
+	heidelberg: [{
+		"l": "en",
+		"q": "hotels in heidelberg",
+		"p": 81,
+		"i": 4
+	}],
+	thun: [{
+		"l": "en",
+		"q": "thun wellnesshotel",
+		"p": 90.5,
+		"i": 2
+	}],
+	dusseldorf: [{
+		"l": "en",
+		"q": "hotels in düsseldorf",
+		"p": 71,
+		"i": 2
+	}],
+	manama: [{
+		"l": "es",
+		"q": "hoteles bahrein",
+		"p": 2.5,
+		"i": 4
+	}],
+	budva: [{
+		"l": "en",
+		"q": "budva hotel",
+		"p": 30,
+		"i": 1
+	}, {
+		"l": "en",
+		"q": "hotels in budva",
+		"p": 54.7,
+		"i": 3
+	}],
+	carcassonne: [{
+		"l": "en",
+		"q": "carcassonne hotels",
+		"p": 61,
+		"i": 3
+	}],
+	taranto: [{
+		"l": "en",
+		"q": "hotel taranto",
+		"p": 48.3,
+		"i": 3
+	}],
+	casablanca: [{
+		"l": "fr",
+		"q": "hôtels à casablanca",
+		"p": 87.7,
+		"i": 3
+	}],
+	vienna: [{
+		"l": "es",
+		"q": "los mejores hoteles de viena",
+		"p": 71,
+		"i": 3
+	}],
+	opatija: [{
+		"l": "en",
+		"q": "hotels in opatija",
+		"p": 64.3,
+		"i": 3
+	}],
+	vodice: [{
+		"l": "es",
+		"q": "hoteles vodice",
+		"p": 17,
+		"i": 2
+	}],
+	reykjavik: [{
+		"l": "en",
+		"q": "hotels in reykjavík",
+		"p": 91,
+		"i": 2
+	}],
+	hangzhou: [{
+		"l": "en",
+		"q": "hotel di hangzhou",
+		"p": 67,
+		"i": 1
+	}],
+	hobart: [{
+		"l": "en",
+		"q": "best hotel hobart",
+		"p": 92,
+		"i": 1
+	}],
+	"la-paz-mexico": [{
+		"l": "en",
+		"q": "hotel la paz",
+		"p": 73,
+		"i": 2
+	}],
+	dortmund: [{
+		"l": "en",
+		"q": "hotel dortmund günstig",
+		"p": 49,
+		"i": 1
+	}],
+	"la-paz-bolivia": [{
+		"l": "en",
+		"q": "hotel la paz",
+		"p": 73,
+		"i": 2
+	}],
+	setubal: [{
+		"l": "en",
+		"q": "hotel setúbal",
+		"p": 81,
+		"i": 2
+	}]
+};
+var OGSET = /* @__PURE__ */ new Set([
+	"ahmedabad",
+	"alcala-de-henares",
+	"andorra-la-vella",
+	"aqaba",
+	"asti",
+	"baghdad",
+	"bath",
+	"beziers",
+	"bikaner",
+	"boston",
+	"boucherville",
+	"bratislava",
+	"bremerhaven",
+	"bristol",
+	"budva",
+	"bytom",
+	"carcassonne",
+	"casablanca",
+	"chiclayo",
+	"chisinau",
+	"colima",
+	"colombo",
+	"cork",
+	"darmstadt",
+	"dortmund",
+	"dubai",
+	"duisburg",
+	"durban",
+	"dusseldorf",
+	"geneva",
+	"guildford",
+	"hangzhou",
+	"heidelberg",
+	"hobart",
+	"iasi",
+	"jaca",
+	"johor-bahru",
+	"kathmandu",
+	"knokke-heist",
+	"la-paz-bolivia",
+	"la-paz-mexico",
+	"larnaca",
+	"leeuwarden",
+	"lourdes",
+	"lubeck",
+	"manama",
+	"medellin",
+	"mostar",
+	"muscat",
+	"nuuk",
+	"odense",
+	"offenbach",
+	"opatija",
+	"oslo",
+	"osnabruck",
+	"paris",
+	"rapallo",
+	"reykjavik",
+	"riyadh",
+	"rovaniemi",
+	"saint-raphael",
+	"salalah",
+	"salzburg",
+	"santa-fe-argentina",
+	"setubal",
+	"tallinn",
+	"taranto",
+	"thun",
+	"travemunde",
+	"valletta",
+	"vienna",
+	"vodice",
+	"windhoek",
+	"wismar",
+	"yangshuo"
+]);
+/** T22.28: OG image with the 3 picks for hero cities (null when not generated) */
+var heroOg22 = (slug) => OGSET.has(slug) ? `https://www.top3hotels.com/og/h22/${slug}.jpg` : null;
+var HEROES = gsc_cities_default;
+var HSET = new Set(HEROES);
+var isHero22 = (slug) => HSET.has(slug);
+/** rank of a city in the GSC list (lower = more searched); -1 when absent */
+var heroRank22 = (slug) => HEROES.indexOf(slug);
+var norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+var SHAPES = {
+	en: {
+		"hotel {C}": ["Hotel {C}", "plain"],
+		"{C} hotel": ["{C} Hotel", "plain"],
+		"{C} hotels": ["{C} Hotels", "plain"],
+		"hotels {C}": ["Hotels {C}", "plain"],
+		"hotels in {C}": ["Hotels in {C}", "plain"],
+		"hotel in {C}": ["Hotel in {C}", "plain"],
+		"hotels in {C} uk": ["Hotels in {C}, UK", "plain"],
+		"best hotels in {C}": ["Best Hotels in {C}", "best"],
+		"best hotels {C}": ["Best Hotels in {C}", "best"],
+		"best hotel {C}": ["Best Hotel in {C}", "best"],
+		"best hotel in {C}": ["Best Hotel in {C}", "best"],
+		"hotels near {C}": ["Hotels near {C}", "near"],
+		"book hotels in {C}": ["Book Hotels in {C}", "plain"],
+		"recommend hotels in {C}": ["Recommended Hotels in {C}", "best"],
+		"3 star hotel in {C}": ["3-Star Hotel in {C}", "star3"],
+		"{C} 3 star hotels": ["{C} 3-Star Hotels", "star3"],
+		"best value accommodation {C}": ["Best Value Accommodation in {C}", "value"]
+	},
+	es: {
+		"hoteles {C}": ["Hoteles en {C}", "plain"],
+		"hoteles en {C}": ["Hoteles en {C}", "plain"],
+		"hotel {C}": ["Hotel en {C}", "plain"],
+		"hospedaje en {C}": ["Hospedaje en {C}", "stay"],
+		"alojamiento en {C}": ["Alojamiento en {C}", "stay"],
+		"los mejores hoteles de {C}": ["Los mejores hoteles de {C}", "best"],
+		"mejores hoteles {C}": ["Mejores hoteles en {C}", "best"]
+	},
+	fr: {
+		"hotels a {C}": ["Hôtels à {C}", "plain"],
+		"hotel a {C}": ["Hôtel à {C}", "plain"],
+		"hotel {C}": ["Hôtel {C}", "plain"]
+	},
+	de: {
+		"hotel {C} gunstig": ["Hotel {C} günstig", "cheap"],
+		"{C} wellnesshotel": ["Wellnesshotel {C}", "wellness"],
+		"hotels in {C}": ["Hotels in {C}", "plain"]
+	},
+	da: {
+		"ophold {C}": ["Ophold i {C}", "stay"],
+		"hotel {C}": ["Hotel i {C}", "plain"]
+	}
+};
+/** Best usable query for this page (most impressions among the known shapes), or null. */
+function heroQuery22(slug, L, cityNames, homonym) {
+	if (homonym) return null;
+	const rows = (gsc_hero_q_default[slug] ?? []).slice().sort((a, b) => b.i - a.i || a.p - b.p);
+	const cw = cityNames.map(norm).filter(Boolean).sort((a, b) => b.length - a.length);
+	const disp = cityNames[0];
+	for (const r of rows) {
+		let s = " " + norm(r.q) + " ";
+		const hit = cw.find((c) => s.includes(" " + c + " "));
+		if (!hit) continue;
+		s = s.replace(" " + hit + " ", " {C} ").trim().replace(/\s+/g, " ");
+		const want = r.l === L ? SHAPES[L]?.[s] : L !== "en" && r.l === "en" && /gunstig|wellnesshotel/.test(s) ? SHAPES[L]?.[s] : void 0;
+		if (want) return {
+			phrase: want[0].replace("{C}", disp),
+			intent: want[1],
+			q: r.q
+		};
+	}
+	return null;
+}
+var TT = {
+	en: {
+		t: (ph, pr) => `${ph}: Top 3 Picks for 2026 (from ${pr})`,
+		t0: (ph) => `${ph}: Top 3 Picks for 2026 (Budget to Luxury)`
+	},
+	es: {
+		t: (ph, pr) => `${ph}: los 3 mejores de 2026 (desde ${pr})`,
+		t0: (ph) => `${ph}: los 3 mejores de 2026 (económico a lujo)`
+	},
+	fr: {
+		t: (ph, pr) => `${ph} : les 3 meilleurs en 2026 (dès ${pr})`,
+		t0: (ph) => `${ph} : les 3 meilleurs en 2026`
+	},
+	de: {
+		t: (ph, pr) => `${ph}: die 3 besten 2026 (ab ${pr})`,
+		t0: (ph) => `${ph}: die 3 besten 2026`
+	},
+	da: {
+		t: (ph, pr) => `${ph}: de 3 bedste hoteller i 2026 (fra ${pr})`,
+		t0: (ph) => `${ph}: de 3 bedste hoteller i 2026`
+	}
+};
+/** T22.2: title in the searcher's words; the price is only added when it is a real hook (same rule as the description). */
+function heroTitle22(ph, L, fromPrice) {
+	const f = TT[L];
+	if (!f) return null;
+	const a = fromPrice ? f.t(ph, fromPrice) : f.t0(ph);
+	return a.length <= 66 ? a : f.t0(ph).length <= 66 ? f.t0(ph) : null;
+}
+var WW = {
+	en: {
+		s1: (v) => `our pick is ${v.name} (${v.lab}${v.score ? `, ${v.score}/10${v.reviews ? ` from ${v.reviews} reviews` : ""}` : ""}${v.price ? `, about ${v.price} a night` : ""}).`,
+		s2: (b, l) => `For less, ${b.name}${b.price ? ` (${b.price})` : ""}; for more comfort, ${l.name}${l.stars ? ` (${l.stars} stars)` : ""}.`,
+		star3: (hs) => {
+			const x = hs.filter((h) => h.stars === 3);
+			return x.length ? `${x.map((h) => `${h.name} (${h.lab})`).join(" and ")} ${x.length > 1 ? "are 3-star hotels" : "is a 3-star hotel"} among our picks.` : `None of our 3 picks is a 3-star hotel.`;
+		},
+		desc: (ph, b, v, l, n, d) => `${ph}: ${b.name}${b.price ? ` from ${b.price}` : ""}, ${v.name}${v.score ? ` (${v.score}/10)` : ""} and ${l.name}${l.stars ? ` (${l.stars}★)` : ""}. ${n > 3 ? `From ${n} hotels compared, p` : "P"}rices checked ${d}.`,
+		descS: (ph, b, v, l, n, d) => `${ph}: Budget${b.price ? ` from ${b.price}` : ""}, Best Value${v.score ? ` rated ${v.score}/10` : ""}, ${l.stars ? `${l.stars}-star ` : ""}${l.lab}. ${n > 3 ? `${n} hotels compared on Booking.com, ` : ""}checked ${d}.`,
+		q: {
+			best: (c) => `What are the best hotels in ${c}?`,
+			near: (c) => `Which hotels are near ${c}?`,
+			star3: (c) => `Is there a good 3-star hotel in ${c}?`,
+			value: (c) => `What is the best value accommodation in ${c}?`,
+			plain: (c) => `Which hotel should I book in ${c}?`
+		}
+	},
+	es: {
+		s1: (v) => `nuestra elección es ${v.name} (${v.lab}${v.score ? `, ${v.score}/10${v.reviews ? ` con ${v.reviews} opiniones` : ""}` : ""}${v.price ? `, unos ${v.price} la noche` : ""}).`,
+		s2: (b, l) => `Por menos, ${b.name}${b.price ? ` (${b.price})` : ""}; con más comodidad, ${l.name}${l.stars ? ` (${l.stars} estrellas)` : ""}.`,
+		star3: () => "",
+		desc: (ph, b, v, l, n, d) => `${ph}: ${b.name}${b.price ? ` desde ${b.price}` : ""}, ${v.name}${v.score ? ` (${v.score}/10)` : ""} y ${l.name}${l.stars ? ` (${l.stars}★)` : ""}. ${n > 3 ? `Entre ${n} hoteles comparados, p` : "P"}recios del ${d}.`,
+		descS: (ph, b, v, l, n, d) => `${ph}: económico${b.price ? ` desde ${b.price}` : ""}, calidad-precio${v.score ? ` con ${v.score}/10` : ""} y ${l.stars ? `${l.stars} estrellas` : l.lab.toLowerCase()}. ${n > 3 ? `${n} hoteles comparados en Booking.com, ` : ""}precios del ${d}.`,
+		q: {
+			best: (c) => `¿Cuáles son los mejores hoteles de ${c}?`,
+			stay: (c) => `¿Dónde alojarse en ${c}?`,
+			plain: (c) => `¿Qué hotel reservar en ${c}?`
+		}
+	},
+	fr: {
+		s1: (v) => `notre choix est ${v.name} (${v.lab}${v.score ? `, ${v.score}/10${v.reviews ? ` sur ${v.reviews} avis` : ""}` : ""}${v.price ? `, environ ${v.price} la nuit` : ""}).`,
+		s2: (b, l) => `Pour moins cher, ${b.name}${b.price ? ` (${b.price})` : ""} ; pour plus de confort, ${l.name}${l.stars ? ` (${l.stars} étoiles)` : ""}.`,
+		star3: () => "",
+		desc: (ph, b, v, l, n, d) => `${ph} : ${b.name}${b.price ? ` dès ${b.price}` : ""}, ${v.name}${v.score ? ` (${v.score}/10)` : ""} et ${l.name}${l.stars ? ` (${l.stars}★)` : ""}. Prix relevés le ${d}.`,
+		descS: (ph, b, v, l, n, d) => `${ph} : petit budget${b.price ? ` dès ${b.price}` : ""}, rapport qualité-prix${v.score ? ` noté ${v.score}/10` : ""} et luxe. ${n > 3 ? `${n} hôtels comparés sur Booking.com, ` : ""}prix du ${d}.`,
+		q: { plain: (c) => `Quel hôtel choisir à ${c} ?` }
+	},
+	de: {
+		s1: (v) => `unsere Wahl ist ${v.name} (${v.lab}${v.score ? `, ${v.score}/10${v.reviews ? ` aus ${v.reviews} Bewertungen` : ""}` : ""}${v.price ? `, etwa ${v.price} pro Nacht` : ""}).`,
+		s2: (b, l) => `Günstiger: ${b.name}${b.price ? ` (${b.price})` : ""}; mehr Komfort: ${l.name}${l.stars ? ` (${l.stars} Sterne)` : ""}.`,
+		star3: () => "",
+		desc: (ph, b, v, l, n, d) => `${ph}: ${b.name}${b.price ? ` ab ${b.price}` : ""}, ${v.name}${v.score ? ` (${v.score}/10)` : ""} und ${l.name}${l.stars ? ` (${l.stars}★)` : ""}. Preise vom ${d}.`,
+		descS: (ph, b, v, l, n, d) => `${ph}: günstig${b.price ? ` ab ${b.price}` : ""}, Preis-Leistung${v.score ? ` mit ${v.score}/10` : ""} und Luxus. ${n > 3 ? `${n} Hotels auf Booking.com verglichen, ` : ""}Preise vom ${d}.`,
+		q: {
+			cheap: (c) => `Welches günstige Hotel in ${c}?`,
+			plain: (c) => `Welches Hotel in ${c} buchen?`,
+			wellness: (c) => `Welches Hotel in ${c} buchen?`
+		}
+	},
+	da: {
+		s1: (v) => `vores valg er ${v.name} (${v.lab}${v.score ? `, ${v.score}/10${v.reviews ? ` fra ${v.reviews} anmeldelser` : ""}` : ""}${v.price ? `, ca. ${v.price} pr. nat` : ""}).`,
+		s2: (b, l) => `Billigere: ${b.name}${b.price ? ` (${b.price})` : ""}; mere komfort: ${l.name}${l.stars ? ` (${l.stars} stjerner)` : ""}.`,
+		star3: () => "",
+		desc: (ph, b, v, l, n, d) => `${ph}: ${b.name}${b.price ? ` fra ${b.price}` : ""}, ${v.name}${v.score ? ` (${v.score}/10)` : ""} og ${l.name}${l.stars ? ` (${l.stars}★)` : ""}. Priser tjekket ${d}.`,
+		descS: (ph, b, v, l, n, d) => `${ph}: billigt${b.price ? ` fra ${b.price}` : ""}, mest for pengene${v.score ? ` med ${v.score}/10` : ""} og luksus. ${n > 3 ? `${n} hoteller sammenlignet på Booking.com, ` : ""}priser fra ${d}.`,
+		q: {
+			stay: (c) => `Hvor skal man bo i ${c}?`,
+			plain: (c) => `Hvilket hotel skal man vælge i ${c}?`
+		}
+	}
+};
+/** T22.3: the searcher's phrase and a two-sentence answer (which hotel and why). */
+function heroAnswer22(ph, intent, L, hs) {
+	const w = WW[L];
+	if (!w) return null;
+	const [b, v, l] = hs;
+	const text = `${(intent === "star3" && L === "en" ? `${w.star3(hs)} Overall, ${w.s1(v)}` : w.s1(v)).trim()} ${w.s2(b, l)}`.replace(/\s+/g, " ");
+	return {
+		text,
+		html: `<strong>${esc22(ph)}</strong>${L === "fr" ? " :" : ":"} ${esc22(text)}`
+	};
+}
+/** T22.14: meta description with the phrase and a differentiator (price, score, stars), names when they fit. */
+function heroDesc22(ph, L, hs, n, date) {
+	const w = WW[L];
+	if (!w) return null;
+	const [b, v, l] = hs;
+	const a = w.desc(ph, b, v, l, n, date);
+	if (a.length <= 160) return a;
+	const s = w.descS(ph, b, v, l, n, date);
+	return s.length <= 160 ? s : null;
+}
+/** T22.10: one FAQ question in the searcher's words, answered with the same two sentences. */
+function heroFaq22(intent, L, city, answer) {
+	const q = WW[L]?.q;
+	if (!q) return null;
+	const f = q[intent] ?? q.plain;
+	return f ? [f(city), answer.charAt(0).toUpperCase() + answer.slice(1)] : null;
+}
+var COL = {
+	budget: "#1f7a5a",
+	value: "#d83b51",
+	lux: "#b8860b"
+};
+var KMT = {
+	en: ["City centre", "Where the 3 picks are"],
+	es: ["Centro", "Dónde están los 3 hoteles"],
+	de: ["Zentrum", "Wo die 3 Hotels liegen"],
+	fr: ["Centre", "Où sont les 3 hôtels"],
+	it: ["Centro", "Dove sono i 3 hotel"],
+	pt: ["Centro", "Onde ficam os 3 hotéis"],
+	da: ["Centrum", "Hvor de 3 hoteller ligger"]
+};
+function heroMap22(hs, c, L, city) {
+	if (!c.lat || !c.lng || hs.some((h) => h.lat == null || h.lng == null)) return "";
+	const k = Math.cos(c.lat * Math.PI / 180);
+	const pts = hs.map((h) => ({
+		h,
+		x: (h.lng - c.lng) * 111.32 * k,
+		y: (h.lat - c.lat) * 110.57
+	}));
+	const ext = Math.max(.6, ...pts.map((p) => Math.max(Math.abs(p.x), Math.abs(p.y)))) * 1.25;
+	if (ext > 40) return "";
+	const W = 320, H = 200, s = Math.min(W, H) / 2 / ext;
+	const X = (x) => (W / 2 + x * s).toFixed(1), Y = (y) => (H / 2 - y * s).toFixed(1);
+	const bar = [
+		.5,
+		1,
+		2,
+		5,
+		10,
+		20
+	].find((b) => b * s >= 50) ?? 20;
+	const [cen, cap] = KMT[L] ?? KMT.en;
+	const lab = `${cap}: ${city}`;
+	return `<figure class="m22"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc22(lab)}"><title>${esc22(lab)}</title><rect width="${W}" height="${H}" rx="12" fill="var(--soft,#f4f1ea)"/><circle cx="${W / 2}" cy="${H / 2}" r="${Math.min(W, H) / 2 * .8}" fill="none" stroke="#c9c2b4" stroke-dasharray="3 4"/><path d="M${W / 2 - 6} ${H / 2}h12M${W / 2} ${H / 2 - 6}v12" stroke="#46566a" stroke-width="2"/><text x="${W / 2 - 8}" y="118" font-size="11" text-anchor="end" fill="#46566a">${esc22(cen)}</text>${pts.map((p, i) => `<a href="#${p.h.k}"><circle cx="${X(p.x)}" cy="${Y(p.y)}" r="9" fill="${COL[p.h.k] ?? "#333"}" stroke="#fff" stroke-width="2"><title>${esc22(`${p.h.lab}: ${p.h.name}`)}</title></circle><text x="${X(p.x)}" y="${(+Y(p.y) + 4).toFixed(1)}" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">${i + 1}</text></a>`).join("")}<path d="M12 186h${(bar * s).toFixed(1)}" stroke="#46566a" stroke-width="3"/><text x="12" y="180" font-size="11" fill="#46566a">${bar} km</text></svg><figcaption>${hs.map((h, i) => `<span><i style="background:${COL[h.k] ?? "#333"}">${i + 1}</i>${esc22(h.name)}</span>`).join("")}</figcaption></figure>`;
+}
+var CSS22 = `.hero .in p.lead.answer.q22{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;opacity:.95;font-size:15px!important}.qa22h{margin:18px 0 6px;font-weight:700}.m22{margin:12px 0 16px;max-width:340px}.m22 svg{width:100%;height:auto;display:block}.m22 figcaption{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:6px}.m22 figcaption i{display:inline-block;width:18px;height:18px;border-radius:50%;color:#fff;font-style:normal;font-size:11px;text-align:center;line-height:18px;margin-right:4px}.nb22{margin:10px 0;font-size:15px}`;
+var NB = {
+	en: "Also searched nearby",
+	es: "También buscado cerca",
+	de: "In der Nähe auch gesucht",
+	fr: "Aussi recherché à proximité",
+	it: "Cercato anche nei dintorni",
+	pt: "Também procurado perto",
+	da: "Også søgt i nærheden"
+};
+function heroNeighbour22(near, L) {
+	const n = near.filter((c) => HSET.has(c.slug) && c.km != null && c.km <= 250).sort((a, b) => heroRank22(a.slug) - heroRank22(b.slug))[0];
+	return n ? `<p class="nb22">${esc22(NB[L] ?? NB.en)}: <a href="${n.href}">${esc22(n.name)}</a></p>` : "";
+}
+var MS = {
+	en: (c) => `Most searched cities in ${c}`,
+	es: (c) => `Ciudades más buscadas de ${c}`,
+	de: (c) => `Meistgesuchte Städte in ${c}`,
+	fr: (c) => `Villes les plus recherchées : ${c}`,
+	it: (c) => `Città più cercate: ${c}`,
+	pt: (c) => `Cidades mais procuradas: ${c}`,
+	da: (c) => `Mest søgte byer i ${c}`
+};
+function countryHeroes22(cities, cname, L) {
+	const xs = cities.filter((c) => HSET.has(c.slug)).sort((a, b) => heroRank22(a.slug) - heroRank22(b.slug)).slice(0, 8);
+	return xs.length ? `<section class="ms22"><h2>${esc22((MS[L] ?? MS.en)(cname))}</h2><ul class="grid">${xs.map((c) => `<li><a href="${c.href}">${esc22(c.name)}</a></li>`).join("")}</ul></section>` : "";
+}
+var QA = {
+	en: "Quick answer",
+	es: "Respuesta rápida",
+	de: "Kurze Antwort",
+	fr: "Réponse rapide",
+	it: "Risposta rapida",
+	pt: "Resposta rápida",
+	da: "Kort svar"
+};
+var quickH22 = (L) => QA[L] ?? QA.en;
+function esc22(s) {
+	return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
 /**
 * Server-rendered SEO layer for Top3Hotels (v2).
 *
@@ -166370,6 +167072,24 @@ async function cityPage(city0, L) {
 		description: desc0,
 		path: "/x"
 	}).description.length < 110 ? SHORT[L] : desc0;
+	const hero22 = isHero22(city.slug);
+	const p22 = hs.map((h) => ({
+		k: catKey(h),
+		lab: label(h, L),
+		name: h.name,
+		...h.booking?.score ? { score: scoreL(h.booking.score, L) } : {},
+		...h.booking?.count ? { reviews: intL(h.booking.count, L) } : {},
+		...h.offer?.nightly ? { price: moneyL(h.offer.nightly, L) } : {},
+		...h.booking?.stars ? { stars: h.booking.stars } : {},
+		...h.coordinates ? {
+			lat: h.coordinates.latitude,
+			lng: h.coordinates.longitude
+		} : {}
+	}));
+	const hq22 = hero22 ? heroQuery22(city.slug, L, [city.city, city0.city], homonym) : null;
+	const ans22 = hq22 ? heroAnswer22(hq22.phrase, hq22.intent, L, p22) : null;
+	const title22 = hq22 ? heroTitle22(hq22.phrase, L, from) : null;
+	const desc22 = hq22 ? heroDesc22(hq22.phrase, L, p22, sample ?? 0, fmtDate(cityChecked(hs), L)) : null;
 	[...new Set(hs.map((h) => h.area).filter(Boolean))].join(", ");
 	const dates = range(o0.checkin, o0.checkout, L);
 	const pageDate = cityChecked(hs);
@@ -166548,6 +167268,10 @@ async function cityPage(city0, L) {
 			da: "den"
 		}[L]} ${fmtDate(pageDate, L)}`)]
 	];
+	if (ans22 && hq22) {
+		const f22 = heroFaq22(hq22.intent, L, city.city, ans22.text);
+		if (f22 && !faq.some(([q]) => q === f22[0])) faq.splice(3, 0, f22);
+	}
 	if (iCheap >= 0 && iCheap !== 0) faq.push([c4.faqCheap(city.city), ans(hs[iCheap])]);
 	else if (iCheap === 0) faq.push([c4.faqCheap(city.city), ans(budget)]);
 	if (iTop >= 0) faq.push([c4.faqTop(city.city), ans(hs[iTop])]);
@@ -166596,7 +167320,7 @@ async function cityPage(city0, L) {
 	const embed = `<iframe src="${SITE}/embed/${city.slug}" width="100%" height="420" style="border:0;border-radius:16px;max-width:720px" loading="lazy" title="Top 3 hotels in ${city.city} · Top3Hotels"></iframe>`;
 	const same = (byCountry.get(city.cslug) ?? []).filter((c) => c.slug !== city.slug).slice(0, 24);
 	const path = `/${city.slug}`;
-	const image = hero?.img ?? hs.find((h) => h.gallery?.[0]?.src)?.gallery?.[0]?.src;
+	const image = heroOg22(city.slug) ?? hero?.img ?? hs.find((h) => h.gallery?.[0]?.src)?.gallery?.[0]?.src;
 	const reg12 = regionOf(city.slug);
 	const ld = [
 		{
@@ -166737,92 +167461,98 @@ async function cityPage(city0, L) {
 			}))
 		}
 	];
-	return page({
-		L,
-		title,
-		description,
-		path,
-		body: `<style>${C4_CSS}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${reg12 ? `<a href="${P(L, `/regions/${reg12.slug}`)}">${esc(reg12.name)}</a> › ` : ""}${esc(city.city)}</p>${hom4}
-<div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(city.city)}" width="1280" height="850" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
-<div class="in"><p class="eyebrow">${esc(cname)} · Top 3</p><h1>${esc(t.h1(homs.length ? `${city.city}, ${cname}` : city.city))}<em>.</em></h1><p class="lead">${esc(t.lead(sample))}</p><p class="lead answer">${esc(description)}</p></div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
-${await nearIntro(city.slug, L).catch(() => "")}${localLangLink(city.cc, city.slug, L)}<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span><a class="ok t15meth" href="${P(L, "/how-we-choose")}">${esc({
-			en: "Public method",
-			es: "Método público",
-			de: "Öffentliche Methode",
-			fr: "Méthode publique",
-			it: "Metodo pubblico",
-			pt: "Método público",
-			da: "Offentlig metode"
-		}[L])} →</a></p>${cite14b}${noStay15(L, city.slug)}${flights}${in1}${in1b}${how4}${allBk}${jump}<span hidden data-track="${esc(JSON.stringify({
-			s: city.slug,
-			c: city.city
-		}))}"></span>
+	const body = `<style>${C4_CSS}${hero22 ? CSS22 : ""}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${reg12 ? `<a href="${P(L, `/regions/${reg12.slug}`)}">${esc(reg12.name)}</a> › ` : ""}${esc(city.city)}</p>${hom4}
+<div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(`${city.city}, ${cname} (Wikimedia Commons)`)}" width="1280" height="850" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
+<div class="in"><p class="eyebrow">${esc(cname)} · Top 3</p><h1>${esc(t.h1(homs.length ? `${city.city}, ${cname}` : city.city))}<em>.</em></h1>${ans22 ? "" : `<p class="lead">${esc(t.lead(sample))}</p>`}${ans22 ? `<p class="lead answer q22">${ans22.html}</p>` : `<p class="lead answer">${esc(description)}</p>`}</div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
+${hero22 ? in1.replace(`<p class="in1h">${esc(y.in1)}</p>`, `<p class="in1h qa22h">${esc(quickH22(L))}</p>`) : ""}${await nearIntro(city.slug, L).catch(() => "")}${localLangLink(city.cc, city.slug, L)}<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><!--rt23--><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span><a class="ok t15meth" href="${P(L, "/how-we-choose")}">${esc({
+		en: "Public method",
+		es: "Método público",
+		de: "Öffentliche Methode",
+		fr: "Méthode publique",
+		it: "Metodo pubblico",
+		pt: "Método público",
+		da: "Offentlig metode"
+	}[L])} →</a></p>${cite14b}${noStay15(L, city.slug)}${flights}${hero22 ? "" : in1}${in1b}${how4}${allBk}${hero22 ? heroNeighbour22(near.map((c) => ({
+		slug: c.slug,
+		name: cityName(c, L),
+		href: P(L, "/" + c.slug),
+		...c.lat && city.lat ? { km: km({
+			lat: city.lat,
+			lng: city.lng
+		}, {
+			lat: c.lat,
+			lng: c.lng
+		}) } : {}
+	})), L) : ""}${jump}<span hidden data-track="${esc(JSON.stringify({
+		s: city.slug,
+		c: city.city
+	}))}"></span>
 <form class="plan" action="/" method="get"><input type="hidden" name="city" value="${esc(city.slug)}"><label>${esc(t.checkIn)}<input type="date" name="checkin"></label><label>${esc(t.checkOut)}<input type="date" name="checkout"></label>${guestSel}${curSel}<button class="btn" type="submit" data-t="dates_submit" data-city="${esc(city.slug)}">${esc(t.seeDates)}</button><div class="quick"><span>${esc(xt.quick)}:</span><button type="button" data-quick="-1">${esc(xt.thisWeekend)}</button><button type="button" data-quick="-2">${esc(xt.nextWeekend)}</button><button type="button" data-quick="30">${esc(xt.inAMonth)}</button></div></form>
 <p class="t3dn" hidden data-datesnote role="status">${esc(bx.datesOn)}</p>
 <div class="cards" id="hotels">${hs.map((h, i) => card(h, city, i, L, sights, hero?.img ? `/api/img/${city.id}/big` : void 0, hpLive.has(hotelSlug(h.name, city.slug)) ? P(hpL.get(hotelSlug(h.name, city.slug))?.includes(L) ? L : "en", `/hotel/${hotelSlug(h.name, city.slug)}`) : void 0, h === lux ? payMore : h === budget ? budgetLose15(L, budget, value) : "", x4[i])).join("")}</div>
 <p class="c4row c4cmp"><a href="#cmp">⇄ ${esc(c4.cmp3)}</a></p>
 <section class="c4ref" aria-labelledby="c4ref"><h2 id="c4ref">${esc(c4.refineH)}</h2><p class="more-links" style="margin:14px 0 4px;font-size:15px"><a href="#cmp">${{
-			es: "Comparar los tres hoteles",
-			de: "Die drei Hotels im Vergleich",
-			fr: "Comparer les trois hôtels",
-			it: "Confronta i tre hotel",
-			pt: "Comparar os três hotéis",
-			da: "Sammenlign de tre hoteller"
-		}[L] ?? "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${{
-			es: "Hoteles cerca de",
-			de: "Hotels in der Nähe von",
-			fr: "Hôtels près de",
-			it: "Hotel vicino a",
-			pt: "Hotéis perto de",
-			da: "Hoteller nær"
-		}[L] ?? "Hotels near"}:${(sights ?? []).slice(0, 6).map((x) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>${GROWTH_LANGS.includes(L) ? voteWidget(L, city.slug) : ""}
+		es: "Comparar los tres hoteles",
+		de: "Die drei Hotels im Vergleich",
+		fr: "Comparer les trois hôtels",
+		it: "Confronta i tre hotel",
+		pt: "Comparar os três hotéis",
+		da: "Sammenlign de tre hoteller"
+	}[L] ?? "Compare the three hotels side by side"}</a>${(sights ?? []).length ? ` · ${{
+		es: "Hoteles cerca de",
+		de: "Hotels in der Nähe von",
+		fr: "Hôtels près de",
+		it: "Hotel vicino a",
+		pt: "Hotéis perto de",
+		da: "Hoteller nær"
+	}[L] ?? "Hotels near"}:${(sights ?? []).slice(0, 6).map((x) => `<a href="${P(GROWTH_LANGS.includes(L) ? L : "en", `/near/${city.slug}/${x.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}">${esc(x.name)}</a>`).join(", ")}` : ""}</p>${GROWTH_LANGS.includes(L) ? voteWidget(L, city.slug) : ""}
 ${filterChips({
-			slug: city.slug,
-			id: city.id,
-			L,
-			gym: Boolean(gymLink(city.id, city.slug, L)),
-			pool: Boolean(poolLink(city.id, city.slug, L))
-		})}</section><aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M$1[L].curatorT)}</h3><p>${esc(M$1[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M$1[L].how)} →</a><a href="${P(L, "/affiliate-disclosure")}">${esc(M$1[L].money)} →</a></p></div></aside>${guideFor(city.slug, L) ? `<p class="note" style="margin:14px 0"><a href="${P(L, `/guides/${guideFor(city.slug, L).slug}`)}">📖 ${esc(guideFor(city.slug, L).h1)}: ${esc(GX[L].cityLink)} →</a></p>` : ""}
+		slug: city.slug,
+		id: city.id,
+		L,
+		gym: Boolean(gymLink(city.id, city.slug, L)),
+		pool: Boolean(poolLink(city.id, city.slug, L))
+	})}</section><aside class="curator"><span class="av" aria-hidden="true">CO</span><div><h3>${esc(M$1[L].curatorT)}</h3><p>${esc(M$1[L].curatorB)}</p><p style="margin-top:6px"><a href="/how-we-choose">${esc(M$1[L].how)} →</a><a href="${P(L, "/affiliate-disclosure")}">${esc(M$1[L].money)} →</a></p></div></aside>${guideFor(city.slug, L) ? `<p class="note" style="margin:14px 0"><a href="${P(L, `/guides/${guideFor(city.slug, L).slug}`)}">📖 ${esc(guideFor(city.slug, L).h1)}: ${esc(GX[L].cityLink)} →</a></p>` : ""}
 <p class="note">${esc(t.refRate)}: ${esc(dates)}, ${esc({
-			es: "2 adultos, 1 habitación",
-			de: "2 Erwachsene, 1 Zimmer",
-			fr: "2 adultes, 1 chambre",
-			it: "2 adulti, 1 camera",
-			pt: "2 adultos, 1 quarto",
-			da: "2 voksne, 1 værelse"
-		}[L] || "2 adults, 1 room")} · ${esc(checkedText)}.${esc(cur4)}</p>
+		es: "2 adultos, 1 habitación",
+		de: "2 Erwachsene, 1 Zimmer",
+		fr: "2 adultes, 1 chambre",
+		it: "2 adulti, 1 camera",
+		pt: "2 adultos, 1 quarto",
+		da: "2 voksne, 1 værelse"
+	}[L] || "2 adults, 1 room")} · ${esc(checkedText)}.${esc(cur4)}</p>
 <div class="sharebar"><span>${esc(xt.share)}:</span>${copy4}<button type="button" data-shareimg="${esc(JSON.stringify({
-			slug: city.slug,
-			city: city.city,
-			t1: "Top 3 hotels in",
-			url: `top3hotels.com/${city.slug}`,
-			h: hs.map((h) => ({
-				k: catKey(h),
-				l: label(h, "en"),
-				n: h.name,
-				s: `${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}${money(h.offer?.nightly)} / night`
-			}))
-		}))}">📸 ${esc(M$1[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " https://www.top3hotels.com" + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\nhttps://www.top3hotels.com" + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
+		slug: city.slug,
+		city: city.city,
+		t1: "Top 3 hotels in",
+		url: `top3hotels.com/${city.slug}`,
+		h: hs.map((h) => ({
+			k: catKey(h),
+			l: label(h, "en"),
+			n: h.name,
+			s: `${h.booking?.score ? h.booking.score.toFixed(1) + "/10 · " : ""}${money(h.offer?.nightly)} / night`
+		}))
+	}))}">📸 ${esc(M$1[L].shareImg)}</button><a href="https://wa.me/?text=${encodeURIComponent(t.h1(city.city) + " https://www.top3hotels.com" + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="whatsapp">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE + P(L, path))}" target="_blank" rel="noopener" data-t="share" data-p="facebook">Facebook</a><a href="https://x.com/intent/post?url=${encodeURIComponent(SITE + P(L, path))}&amp;text=${encodeURIComponent(t.h1(city.city))}" target="_blank" rel="noopener" data-t="share" data-p="x">X</a><button type="button" data-copy="${esc(SITE + P(L, path))}" data-done="${esc(xt.copied)}">${esc(xt.copyLink)}</button><a href="mailto:?subject=${encodeURIComponent(t.h1(city.city))}&amp;body=${encodeURIComponent(hs.map((h) => `${label(h, L)}: ${h.name} (${h.booking?.score?.toFixed(1) ?? "–"}/10, ${money(h.offer?.nightly)} ${t.perNight})`).join("\n") + "\n\nhttps://www.top3hotels.com" + P(L, path))}" data-t="share" data-p="email">✉ ${esc(xt.emailMe)}</a></div>
 ${filmingBlock(city, L)}
 ${guideBlock(city, L)}
 ${areaBlock}
 ${fw4}${price4}${fac4}${car4}${kids4}
-<section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2><div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div>${route4}</section>
+<section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2>${hero22 ? heroMap22(p22, city, L, city.city) : ""}<div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div>${route4}</section>
 <section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}${allD ? `<th>${esc(c4.toCentre)}</th>` : ""}</tr></thead><tbody>
 ${hs.map((h, i) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `<a href="${esc(bks(h, "t3city-t"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-table" aria-label="${esc(ariaH(h))}">${esc(h.name)}<span aria-hidden="true"> ↗</span></a>` : esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td${i === iTop ? " class=\"win\"" : ""}>${h.booking?.score != null ? scoreL(h.booking.score, L) : "–"} (${intL(h.booking?.count, L)})</td><td${i === iCheap ? " class=\"win\"" : ""}>${moneyL(h.offer?.nightly, L)}</td>${allD ? `<td${i === iCentral ? " class=\"win\"" : ""}>${km1(dC[i])} km</td>` : ""}</tr>`).join("")}
 </tbody></table></div>${chart16(hs.map((h) => [
-			label(h, L).slice(0, 16),
-			catKey(h),
-			h.booking?.score
-		]), allD ? dC.map((d) => Math.round(d * 10) / 10) : null, L)}<p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}${ap && airport_web_default[ap.i] ? ` <a href="${esc(airport_web_default[ap.i])}" target="_blank" rel="nofollow noopener">${esc({
-			en: "Official website",
-			es: "Web oficial",
-			de: "Offizielle Website",
-			fr: "Site officiel",
-			it: "Sito ufficiale",
-			pt: "Site oficial",
-			da: "Officiel hjemmeside"
-		}[L] ?? "Official website")}: ${esc(ap.n)}<span aria-hidden="true"> ↗</span></a>` : ""}${x4.some((x) => x.dist.includes("🚆")) ? ` ${esc(tx5(L).stNote)}` : ""}</p></section>
+		label(h, L).length > 16 ? label(h, L).slice(0, 16).replace(/\s+\S*$/, "") + "…" : label(h, L),
+		catKey(h),
+		h.booking?.score
+	]), allD ? dC.map((d) => Math.round(d * 10) / 10) : null, L)}<p class="note">${esc(c4.scale)}${ap ? ` ${esc(c4.srcAir)}` : ""}${ap && airport_web_default[ap.i] ? ` <a href="${esc(airport_web_default[ap.i])}" target="_blank" rel="nofollow noopener">${esc({
+		en: "Official website",
+		es: "Web oficial",
+		de: "Offizielle Website",
+		fr: "Site officiel",
+		it: "Sito ufficiale",
+		pt: "Site oficial",
+		da: "Officiel hjemmeside"
+	}[L] ?? "Official website")}: ${esc(ap.n)}<span aria-hidden="true"> ↗</span></a>` : ""}${x4.some((x) => x.dist.includes("🚆")) ? ` ${esc(tx5(L).stNote)}` : ""}</p></section>
 ${qa14(L, faq.slice(0, 3))}
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.slice(3).map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
 ${events4}${sim4}${next4}${await regionLine(city.slug, L).catch(() => "")}${await acrossBorder(city.slug, L).catch(() => "")}
@@ -166836,7 +167566,25 @@ ${newsBlock(L)}
 ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cname))}</h2><ul class="grid">${same.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, `/country/${city.cslug}`)}">${esc(t.allIn(cname))}</a></p></section>` : ""}
 ${cprev}${quickBk}${((g, pl) => g || pl ? `<div class="notfit"><p>${esc(bx.none(city.city))}</p>${g}${pl}</div>` : "")(gymLink(city.id, city.slug, L, city.city), poolLink(city.id, city.slug, L, city.city))}
 <div class="sticky">${bks(value, "t3city-s") ? `<a class="btn coral" href="${esc(bks(value, "t3city-s"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="value" data-p="booking-sticky">★ ${esc(t.checkPrice)}</a>` : ""}</div>
-<nav class="sticky3" aria-label="${esc(bx.quick)}">${hs.map((h) => bks(h, "t3city-s3") ? `<a class="${catKey(h)}" href="${esc(bks(h, "t3city-s3"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-sticky3"><span>${esc(label(h, L))}</span><b data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></b></a>` : "").join("")}</nav>`,
+<nav class="sticky3" aria-label="${esc(bx.quick)}">${hs.map((h) => bks(h, "t3city-s3") ? `<a class="${catKey(h)}" href="${esc(bks(h, "t3city-s3"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-sticky3"><span>${esc(label(h, L))}</span><b data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></b></a>` : "").join("")}</nav>`;
+	const words23 = body.replace(/<(script|style|svg|code|form|nav)[^>]*>[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter((w) => /\p{L}{2,}/u.test(w)).length;
+	const rt23 = Math.max(1, Math.round(words23 / 220));
+	const RT23 = {
+		en: (n) => `${n} min read`,
+		es: (n) => `${n} min de lectura`,
+		de: (n) => `${n} Min. Lesezeit`,
+		fr: (n) => `${n} min de lecture`,
+		it: (n) => `${n} min di lettura`,
+		pt: (n) => `${n} min de leitura`,
+		da: (n) => `${n} min. læsning`
+	};
+	const body23 = body.replace("<!--rt23-->", `<span class="ok rt23">${esc((RT23[L] ?? RT23.en)(rt23))}</span>`);
+	return page({
+		L,
+		title: title22 ?? title,
+		description: desc22 ?? description,
+		path,
+		body: body23,
 		ld,
 		...image ? { image } : {},
 		langs: true,
@@ -167027,7 +167775,11 @@ ${countryMap16(rows.filter((r) => r.d).map(({ c, d }) => ({
 		href: P(L, "/" + c.slug),
 		w: Math.max(0, ...d.hotels.map((h) => h.candidateCount ?? 0))
 	})), cname, L)}
-<div class="tiles">${tiles.join("")}</div>
+<div class="tiles">${tiles.join("")}</div>${countryHeroes22(list.map((c) => ({
+		slug: c.slug,
+		name: cityName(c, L),
+		href: P(L, "/" + c.slug)
+	})), cname, L)}
 <section><div class="tablewrap"><table><thead><tr><th>${esc(t.allDest)}</th><th>${esc(t.cat.Budget)}</th><th>${esc(t.cat["Best Value"])}</th><th>${esc(t.cat.Luxury)}</th></tr></thead><tbody>
 ${rows.filter((r) => r.d).map(({ c, d }) => `<tr><td><a href="${P(L, "/" + c.slug)}"><strong>${esc(c.city)}</strong></a></td>${d.hotels.map((h) => `<td>${hh.get(c.slug + "|" + h.name) ? `<a href="${hh.get(c.slug + "|" + h.name)}">${esc(h.name)}</a>` : esc(h.name)}<br><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)}</small></td>`).join("")}</tr>`).join("")}
 </tbody></table></div></section>${countryRegions(list[0].cc, L)}${await countryBlocks(cslug, L).catch(() => "")}${countryAirports(list, L)}${await countryFilterBlock(cslug, list.map((c) => ({
