@@ -1,13 +1,13 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-CoKGV--R.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-C2JzeGjZ.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/home/claude/top-3-hotels/src/routes/__root.tsx",
 		children: ["/", "/$citySlug"],
-		preloads: ["/assets/index-dbhUDulJ.js"],
+		preloads: ["/assets/index-D9j5zmCB.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-dbhUDulJ.js"
+			src: "/assets/index-D9j5zmCB.js"
 		} }]
 	},
 	"/": {
@@ -19,9 +19,9 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/home/claude/top-3-hotels/src/routes/$citySlug.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/_citySlug--2KH2dsX.js",
-			"/assets/SiteFooter-xAzE7SeX.js",
-			"/assets/_citySlug-HSYvlko7.js"
+			"/assets/_citySlug-CaQSkYvj.js",
+			"/assets/SiteFooter-B4p0nj2F.js",
+			"/assets/_citySlug-D3ui-_UA.js"
 		]
 	}
 } });
