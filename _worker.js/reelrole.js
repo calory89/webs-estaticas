@@ -66,7 +66,7 @@ const displayName = (raw) => {
   return s.toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, (_m, a, b) => a + b.toUpperCase());
 };
 
-function rewrite(res, { title, description, canonical, robots, ogType, extraHead, status }) {
+function rewrite(res, { title, description, canonical, robots, ogType, extraHead, status, alt, lang }) {
   const h = new Headers(res.headers);
   h.delete('content-length'); h.delete('etag');
   if (robots && robots.startsWith('noindex')) h.set('x-robots-tag', 'noindex');
@@ -79,6 +79,14 @@ function rewrite(res, { title, description, canonical, robots, ogType, extraHead
     .on('meta[property="og:description"], meta[name="twitter:description"]', { element(e) { if (description) e.setAttribute('content', description); } })
     .on('meta[property="og:url"]', { element(e) { e.setAttribute('content', canonical || ORIGIN); } })
     .on('meta[property="og:type"]', { element(e) { if (ogType) e.setAttribute('content', ogType); } });
+  // Same URL serves English and, with ?lang=es, Spanish: each version is its own canonical and they point at each other.
+  if (alt) {
+    const es = alt + (alt.includes('?') ? '&' : '?') + 'lang=es';
+    const links = `<link rel="alternate" hreflang="en" href="${alt}"><link rel="alternate" hreflang="es" href="${es}"><link rel="alternate" hreflang="x-default" href="${alt}">`;
+    extraHead = (extraHead || '') + links;
+  }
+  if (lang) rw = rw.on('html', { element(e) { e.setAttribute('lang', lang); } });
+  if (lang === 'es') rw = rw.on('meta[property="og:locale"]', { element(e) { e.setAttribute('content', 'es_ES'); } });
   if (extraHead) rw = rw.on('head', { element(e) { e.append(extraHead, { html: true }); } });
   return rw.transform(new Response(res.body, { status: status || res.status, headers: h }));
 }
@@ -118,9 +126,15 @@ export async function render(req, res, u, env, ctx) {
     const ct = res.headers.get('content-type') || '';
     if (res.status !== 200 || !ct.includes('text/html')) return res;
     const path = u.pathname.length > 1 ? u.pathname.replace(/\/+$/, '') : '/';
+    const es = u.searchParams.get('lang') === 'es';
+    const lang = es ? 'es' : 'en';
+    const canon = (base) => (es ? base + '?lang=es' : base);
 
     const page = PAGES[path];
-    if (page) return rewrite(res, { title: page[0], description: page[1], canonical: ORIGIN + (path === '/' ? '/' : path), robots: 'index, follow' });
+    if (page) {
+      const base = ORIGIN + (path === '/' ? '/' : path);
+      return rewrite(res, { title: page[0], description: page[1], canonical: canon(base), robots: 'index, follow', alt: base, lang });
+    }
 
     if (APP.test(path)) return rewrite(res, { robots: 'noindex, nofollow', canonical: null });
     if (NOINDEX_OK.test(path)) return rewrite(res, { robots: 'noindex, follow', canonical: null });
@@ -152,7 +166,7 @@ export async function render(req, res, u, env, ctx) {
         posting.applicantLocationRequirements = { '@type': 'Country', name: clean(j.country) || 'Worldwide' };
       }
       if (j.city || j.country) posting.jobLocation = { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: clean(j.city) || undefined, addressCountry: clean(j.country) || undefined } };
-      return rewrite(res, { title, description, canonical: canonicalJob, robots: 'index, follow', extraHead: ld(posting) });
+      return rewrite(res, { title, description, canonical: canon(canonicalJob), robots: 'index, follow', extraHead: ld(posting), alt: canonicalJob, lang });
     }
 
     const m = path.match(/^\/v\/([^/]+)$/);
@@ -173,7 +187,7 @@ export async function render(req, res, u, env, ctx) {
       if (Array.isArray(t.languages) && t.languages.length) person.knowsLanguage = t.languages;
       if (t.created_at) person.subjectOf = { '@type': 'VideoObject', name: `${name}, ${role}: video introduction`, description: `Short video introduction by ${name} on ReelRole.`, thumbnailUrl: [OG_IMAGE], uploadDate: t.created_at, embedUrl: canonical };
       const extraHead = ld({ '@context': 'https://schema.org', '@type': 'ProfilePage', url: canonical, mainEntity: person });
-      return rewrite(res, { title, description, canonical, robots: 'index, follow', ogType: 'profile', extraHead });
+      return rewrite(res, { title, description, canonical: canon(canonical), robots: 'index, follow', ogType: 'profile', extraHead, alt: canonical, lang });
     }
 
     // Anything else is not a page of this site.
