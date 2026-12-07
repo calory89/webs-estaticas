@@ -1,8 +1,8 @@
 # Casas baratas en Túnez: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 8 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 8 casas es de 85.838 € (483 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €. Con 8 casas la muestra es pequeña, así que la mediana de Túnez es solo orientativa.
+A 7 de diciembre de 2026, RealHunt publica 8 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 8 casas es de 85.838 € (483 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €. Con 8 casas la muestra es pequeña, así que la mediana de Túnez es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/tunisia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/tunisia · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https:
 | Superficie mediana | 220 m² |
 | La más barata y la más cara | 25.159 € · 205.486 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
-| Fecha de estas cifras | 6 de diciembre de 2026 |
+| Fecha de estas cifras | 7 de diciembre de 2026 |
 
 ## Las 8 casas, de mejor a peor nota
 

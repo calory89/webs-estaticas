@@ -1,8 +1,8 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 8 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 8 casas es de 38.179 € (221 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 8 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
+A 7 de diciembre de 2026, RealHunt publica 8 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 8 casas es de 38.179 € (221 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 120.858 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026). Con 8 casas la muestra es pequeña, así que la mediana de Brasil es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
-| Fecha de estas cifras | 6 de diciembre de 2026 |
+| Fecha de estas cifras | 7 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

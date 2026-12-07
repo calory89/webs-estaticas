@@ -1,6 +1,6 @@
 Título: Casas en venta en Tailandia (5, desde 24.089 €) · RealHunt
 URL: https://realhunt.co/es/homes/thailand
-Actualizado: 2026-12-06
+Actualizado: 2026-12-07
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Tailandia
@@ -149,4 +149,4 @@ Estos anuncios proceden de green-acres.fr (4), th.green-acres.com (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Tailandia](https://realhunt.co/es/sitemap/thailand)
 
 ---
-Fuente: https://realhunt.co/es/homes/thailand (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/thailand (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.

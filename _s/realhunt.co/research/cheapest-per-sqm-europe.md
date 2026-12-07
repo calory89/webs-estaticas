@@ -2,9 +2,9 @@
 
 The home with the lowest asking price per square metre in Europe on RealHunt is Large three-level house with a second building on a 1,200 m² plot in Uglen in Uglen, Lovech: €20,450 for 230 m², €89/m². By country, the lowest median price per m² is in Latvia (€197/m²), Estonia (€324/m²), Serbia (€446/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 1,296 homes in 22 European countries whose listing gives a size of at least 20 m², each checked by a person, 6 December 2026.
+From 1,296 homes in 22 European countries whose listing gives a size of at least 20 m², each checked by a person, 7 December 2026.
 
-Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.csv
+Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.csv
 
 ## The table
 

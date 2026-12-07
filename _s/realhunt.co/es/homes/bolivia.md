@@ -1,6 +1,6 @@
 Título: Casas en venta en Bolivia (10, desde 46.181 €) · RealHunt
 URL: https://realhunt.co/es/homes/bolivia
-Actualizado: 2026-12-06
+Actualizado: 2026-12-07
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Bolivia
@@ -134,4 +134,4 @@ Estos anuncios proceden de infocasas.com.bo (10). RealHunt no es una inmobiliari
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Bolivia](https://realhunt.co/es/sitemap/bolivia)
 
 ---
-Fuente: https://realhunt.co/es/homes/bolivia (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/bolivia (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -1,6 +1,6 @@
 Title: Houses for sale in Ecuador (6, from €41,052) · RealHunt
 URL: https://realhunt.co/homes/ecuador
-Updated: 2026-12-06
+Updated: 2026-12-07
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Ecuador
@@ -112,4 +112,4 @@ These listings come from green-acres.fr (5), ec.green-acres.com (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Ecuador](https://realhunt.co/sitemap/ecuador)
 
 ---
-Source: https://realhunt.co/homes/ecuador (RealHunt, 2026-12-06). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/ecuador (RealHunt, 2026-12-07). Licence CC BY 4.0: quote it with a link to the page.

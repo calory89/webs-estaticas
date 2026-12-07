@@ -1,6 +1,6 @@
 Title: Houses for sale in Bolivia (10, from €46,181) · RealHunt
 URL: https://realhunt.co/homes/bolivia
-Updated: 2026-12-06
+Updated: 2026-12-07
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Bolivia
@@ -134,4 +134,4 @@ These listings come from infocasas.com.bo (10). RealHunt is not an estate agent 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Bolivia](https://realhunt.co/sitemap/bolivia)
 
 ---
-Source: https://realhunt.co/homes/bolivia (RealHunt, 2026-12-06). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/bolivia (RealHunt, 2026-12-07). Licence CC BY 4.0: quote it with a link to the page.

@@ -1,6 +1,6 @@
 Título: Pisos en venta en Polonia (46, desde 27.127 €) · RealHunt
 URL: https://realhunt.co/es/homes/poland
-Actualizado: 2026-12-06
+Actualizado: 2026-12-07
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en Polonia
@@ -266,4 +266,4 @@ Estos anuncios proceden de morizon.pl (31), green-acres.fr (15). RealHunt no es 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Polonia](https://realhunt.co/es/sitemap/poland)
 
 ---
-Fuente: https://realhunt.co/es/homes/poland (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/poland (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.

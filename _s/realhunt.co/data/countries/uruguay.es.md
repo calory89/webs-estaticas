@@ -1,8 +1,8 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 12 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 12 casas es de 93.425 € (540 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 7 de diciembre de 2026, RealHunt publica 12 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 12 casas es de 93.425 € (540 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
 
 ## Datos clave
@@ -17,7 +17,7 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 5–8% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros en Uruguay, y tienen los mismos derechos de propiedad que los ciudadanos. |
-| Fecha de estas cifras | 6 de diciembre de 2026 |
+| Fecha de estas cifras | 7 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

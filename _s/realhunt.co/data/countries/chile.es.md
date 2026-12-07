@@ -1,8 +1,8 @@
 # Casas baratas en Chile: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 3 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 3 casas es de 88.463 € (553 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 105.455 €. Con 3 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
+A 7 de diciembre de 2026, RealHunt publica 3 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 3 casas es de 88.463 € (553 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 105.455 €. Con 3 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://
 | Superficie mediana | 160 m² |
 | La más barata y la más cara | 63.980 € · 105.455 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
-| Fecha de estas cifras | 6 de diciembre de 2026 |
+| Fecha de estas cifras | 7 de diciembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 

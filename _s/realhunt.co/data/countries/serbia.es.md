@@ -1,8 +1,8 @@
 # Casas baratas en Serbia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 6 casas en venta en Serbia, revisadas una a una por una persona. En Serbia, el precio de salida mediano de esas 6 casas es de 86.000 € (446 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 189.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Serbia es solo orientativa.
+A 7 de diciembre de 2026, RealHunt publica 6 casas en venta en Serbia, revisadas una a una por una persona. En Serbia, el precio de salida mediano de esas 6 casas es de 86.000 € (446 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 189.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Serbia es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/serbia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/serbia · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/serbia.json · PDF: https:/
 | Superficie mediana | 223 m² |
 | La más barata y la más cara | 50.000 € · 189.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
-| Fecha de estas cifras | 6 de diciembre de 2026 |
+| Fecha de estas cifras | 7 de diciembre de 2026 |
 
 ## Las 6 casas, de mejor a peor nota
 

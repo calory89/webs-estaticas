@@ -1,6 +1,6 @@
 Título: Casas en venta en Dinamarca (422, desde 17.158 €) · RealHunt
 URL: https://realhunt.co/es/homes/denmark
-Actualizado: 2026-12-06
+Actualizado: 2026-12-07
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Dinamarca
@@ -336,4 +336,4 @@ Estos anuncios proceden de boligsiden.dk (369), estate.dk (51), boliga.dk (2). R
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Dinamarca](https://realhunt.co/es/sitemap/denmark)
 
 ---
-Fuente: https://realhunt.co/es/homes/denmark (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/denmark (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.

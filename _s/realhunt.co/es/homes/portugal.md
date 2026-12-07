@@ -1,6 +1,6 @@
 Título: Casas en venta en Portugal (30, desde 48.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/portugal
-Actualizado: 2026-12-06
+Actualizado: 2026-12-07
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Portugal
@@ -229,4 +229,4 @@ Estos anuncios proceden de green-acres.pt (24), green-acres.fr (5), imovirtual.c
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Portugal](https://realhunt.co/es/sitemap/portugal)
 
 ---
-Fuente: https://realhunt.co/es/homes/portugal (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/portugal (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.

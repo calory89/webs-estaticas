@@ -1,8 +1,8 @@
 # Casas baratas en Senegal: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 4 casas en venta en Senegal, revisadas una a una por una persona. En Senegal, el precio de salida mediano de esas 4 casas es de 199.500 € (741 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 152.000 € y la más cara, 205.200 €. Con 4 casas la muestra es pequeña, así que la mediana de Senegal es solo orientativa.
+A 7 de diciembre de 2026, RealHunt publica 4 casas en venta en Senegal, revisadas una a una por una persona. En Senegal, el precio de salida mediano de esas 4 casas es de 199.500 € (741 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 152.000 € y la más cara, 205.200 €. Con 4 casas la muestra es pequeña, así que la mediana de Senegal es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/senegal · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/senegal · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/senegal.json · PDF: https:
 | Superficie mediana | 250 m² |
 | La más barata y la más cara | 152.000 € · 205.200 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
-| Fecha de estas cifras | 6 de diciembre de 2026 |
+| Fecha de estas cifras | 7 de diciembre de 2026 |
 
 ## Las 4 casas, de mejor a peor nota
 

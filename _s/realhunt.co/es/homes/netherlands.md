@@ -1,6 +1,6 @@
 Título: Pisos en venta en los Países Bajos (18, desde 299.000 €)
 URL: https://realhunt.co/es/homes/netherlands
-Actualizado: 2026-12-06
+Actualizado: 2026-12-07
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en los Países Bajos
@@ -172,4 +172,4 @@ Estos anuncios proceden de funda.nl (18). RealHunt no es una inmobiliaria y no v
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en los Países Bajos](https://realhunt.co/es/sitemap/netherlands)
 
 ---
-Fuente: https://realhunt.co/es/homes/netherlands (RealHunt, 2026-12-06). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/netherlands (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.

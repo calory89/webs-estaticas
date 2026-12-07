@@ -1,8 +1,8 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 9 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 9 homes is €73,500 (€480 per m², from the 9 homes with a known size); the cheapest costs €46,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 9 homes this is a small sample, so the median for Romania is a rough guide.
+On 7 December 2026, RealHunt lists 9 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 9 homes is €73,500 (€480 per m², from the 9 homes with a known size); the cheapest costs €46,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 9 homes this is a small sample, so the median for Romania is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/romania · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/romania · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
 | Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before. |
-| Date of these figures | 6 December 2026 |
+| Date of these figures | 7 December 2026 |
 
 ## Costs and taxes
 

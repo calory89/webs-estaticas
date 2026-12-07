@@ -1,8 +1,8 @@
 # Casas baratas en Bolivia: datos clave y todas las casas de RealHunt
 
-A 6 de diciembre de 2026, RealHunt publica 10 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 10 casas es de 69.086 € (345 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 46.181 € y la más cara, 92.115 €.
+A 7 de diciembre de 2026, RealHunt publica 10 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 10 casas es de 69.086 € (345 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 46.181 € y la más cara, 92.115 €.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/bolivia · Actualizado el 6 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/bolivia · Actualizado el 7 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https:
 | Superficie mediana | 205 m² |
 | La más barata y la más cara | 46.181 € · 92.115 € |
 | Nota RealHunt mediana (de 70 a 98) | 92 |
-| Fecha de estas cifras | 6 de diciembre de 2026 |
+| Fecha de estas cifras | 7 de diciembre de 2026 |
 
 ## Las 10 casas, de mejor a peor nota
 

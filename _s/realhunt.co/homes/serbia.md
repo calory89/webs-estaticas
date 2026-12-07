@@ -1,6 +1,6 @@
 Title: Houses for sale in Serbia (6, from €50,000) · RealHunt
 URL: https://realhunt.co/homes/serbia
-Updated: 2026-12-06
+Updated: 2026-12-07
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Serbia
@@ -114,4 +114,4 @@ These listings come from green-acres.fr (5), rs.green-acres.com (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Serbia](https://realhunt.co/sitemap/serbia)
 
 ---
-Source: https://realhunt.co/homes/serbia (RealHunt, 2026-12-06). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/serbia (RealHunt, 2026-12-07). Licence CC BY 4.0: quote it with a link to the page.

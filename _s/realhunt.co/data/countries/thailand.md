@@ -1,8 +1,8 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 6 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 6 homes is €65,664 (€469 per m², from the 6 homes with a known size); the cheapest costs €24,089 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 6 homes this is a small sample, so the median for Thailand is a rough guide.
+On 7 December 2026, RealHunt lists 6 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 6 homes is €65,664 (€469 per m², from the 6 homes with a known size); the cheapest costs €24,089 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 6 homes this is a small sample, so the median for Thailand is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/thailand · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/thailand · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right. |
 | Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%. |
-| Date of these figures | 6 December 2026 |
+| Date of these figures | 7 December 2026 |
 
 ## Costs and taxes
 

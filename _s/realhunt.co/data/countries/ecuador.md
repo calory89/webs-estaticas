@@ -1,8 +1,8 @@
 # Cheap homes in Ecuador: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 6 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 6 homes is €66,040 (€385 per m², from the 6 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023. With 6 homes this is a small sample, so the median for Ecuador is a rough guide.
+On 7 December 2026, RealHunt lists 6 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 6 homes is €66,040 (€385 per m², from the 6 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023. With 6 homes this is a small sample, so the median for Ecuador is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/ecuador · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/ecuador · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://re
 | Median size | 202 m² |
 | Cheapest and most expensive | €41,052 · €132,023 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 6 December 2026 |
+| Date of these figures | 7 December 2026 |
 
 ## The 6 homes, best score first
 

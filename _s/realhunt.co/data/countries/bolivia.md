@@ -1,8 +1,8 @@
 # Cheap homes in Bolivia: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 10 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 10 homes is €69,086 (€345 per m², from the 10 homes with a known size); the cheapest costs €46,181 and the most expensive €92,115.
+On 7 December 2026, RealHunt lists 10 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 10 homes is €69,086 (€345 per m², from the 10 homes with a known size); the cheapest costs €46,181 and the most expensive €92,115.
 
-Source: RealHunt, https://realhunt.co/homes/bolivia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/bolivia · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://re
 | Median size | 205 m² |
 | Cheapest and most expensive | €46,181 · €92,115 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 6 December 2026 |
+| Date of these figures | 7 December 2026 |
 
 ## The 10 homes, best score first
 

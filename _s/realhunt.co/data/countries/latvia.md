@@ -1,8 +1,8 @@
 # Cheap homes in Latvia: key facts and every home on RealHunt
 
-On 6 December 2026, RealHunt lists 3 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 3 homes is €49,000 (€197 per m², from the 3 homes with a known size); the cheapest costs €30,000 and the most expensive €80,000. With 3 homes this is a small sample, so the median for Latvia is a rough guide.
+On 7 December 2026, RealHunt lists 3 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 3 homes is €49,000 (€197 per m², from the 3 homes with a known size); the cheapest costs €30,000 and the most expensive €80,000. With 3 homes this is a small sample, so the median for Latvia is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/latvia · Updated 6 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/latvia · Updated 7 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://realhunt.co/data/countries/latvia.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://rea
 | Median size | 162 m² |
 | Cheapest and most expensive | €30,000 · €80,000 |
 | Median RealHunt score (70 to 98) | 92 |
-| Date of these figures | 6 December 2026 |
+| Date of these figures | 7 December 2026 |
 
 ## The 3 homes, best score first
 

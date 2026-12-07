@@ -2,9 +2,9 @@
 
 Entre las 64 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Santa Cruz de la Sierra, Bolivia (93, precio mediano de 78.298 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Pennsylvania, Estados Unidos (92, precio mediano de 62.957 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 6 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 7 de diciembre de 2026.
 
-Actualizado el 6 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 7 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 

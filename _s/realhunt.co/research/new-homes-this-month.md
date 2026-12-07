@@ -1,10 +1,10 @@
 # New homes on RealHunt in December 2026, by country
 
-382 homes were added to RealHunt in December 2026 up to 6 December 2026, in 29 countries. Most are in Denmark (195), the United States (78), Poland (11). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul (€15,322) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
+382 homes were added to RealHunt in December 2026 up to 7 December 2026, in 29 countries. Most are in Denmark (195), the United States (78), Poland (11). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul (€15,322) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
 
 Counted on the day each home went up on RealHunt. Homes that have already left the site are not counted. The page is rebuilt with every update.
 
-Updated 6 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
+Updated 7 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
 
 ## The table
 
