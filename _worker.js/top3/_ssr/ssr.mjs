@@ -243,7 +243,7 @@ var en$1 = {
 	photo: "Photo",
 	mapHint: "The three picks and the city's best-known sights."
 };
-var T$1 = {
+var T$2 = {
 	en: en$1,
 	es: {
 		...en$1,
@@ -77807,7 +77807,7 @@ function ld13(ld, o) {
 	return out;
 }
 var SITE$2 = "https://www.top3hotels.com";
-var esc$4 = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+var esc$5 = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 /** T14.15: the JSON download as NDJSON, first line the metadata (licence, notes), then one pick per line. */
 function datasetNdjson(json) {
 	const { rows, ...meta } = JSON.parse(json);
@@ -77861,7 +77861,7 @@ function citeBlock(L, o) {
 	const url = SITE$2 + o.path;
 	const apa = `Top3Hotels. (${y}). ${o.title} [Data set]. ${url}`;
 	const bib = `@misc{top3hotels_${y},\n  author = {{Top3Hotels}},\n  title = {${o.title}},\n  year = {${y}},\n  howpublished = {\\url{${url}}},\n  note = {CC BY 4.0}\n}`;
-	return `<h2 id="cite">${esc$4(c.h)}</h2><p>${esc$4(c.lic)} <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a></p><p>${esc$4(c.p)}</p><p><b>APA</b></p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px">${esc$4(apa)}</pre><p><b>BibTeX</b></p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px">${esc$4(bib)}</pre>`;
+	return `<h2 id="cite">${esc$5(c.h)}</h2><p>${esc$5(c.lic)} <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a></p><p>${esc$5(c.p)}</p><p><b>APA</b></p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px">${esc$5(apa)}</pre><p><b>BibTeX</b></p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px">${esc$5(bib)}</pre>`;
 }
 /** Booking.com language codes for each site language. */
 var BK_LANG = {
@@ -95741,7 +95741,7 @@ var TT$2 = {
 	}
 };
 Object.assign(TT$2, TT5);
-var tt = (L) => TT$2[L] ?? TT$2.en;
+var tt$1 = (L) => TT$2[L] ?? TT$2.en;
 var CATS = [
 	["budget", "Budget"],
 	["value", "Best Value"],
@@ -95749,7 +95749,7 @@ var CATS = [
 ];
 var shareBar = (url, text, label) => `<p class="note">${esc(label)}: <a href="https://wa.me/?text=${encodeURIComponent(text + " " + url)}" rel="nofollow noopener" target="_blank">WhatsApp</a> · <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}" rel="nofollow noopener" target="_blank">X</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" rel="nofollow noopener" target="_blank">Facebook</a> · <a href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}" rel="nofollow noopener" target="_blank">Telegram</a></p>`;
 async function budgetPage(L, q) {
-	const t = tt(L);
+	const t = tt$1(L);
 	const max = Math.max(10, Math.min(1e3, Math.round(Number(q.get("max")) || 60)));
 	const cat = CATS.find(([k]) => k === q.get("cat"))?.[1];
 	const rows = (await allPicks()).filter((r) => r.nightly && r.nightly <= max && (r.score ?? 0) >= 8 && (!cat || r.cat === cat)).sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || (b.reviews ?? 0) - (a.reviews ?? 0)).slice(0, 100);
@@ -95769,7 +95769,7 @@ async function budgetPage(L, q) {
 	});
 }
 async function escapePage(L, q) {
-	const t = tt(L);
+	const t = tt$1(L);
 	const max = Math.max(20, Math.min(1e3, Math.round(Number(q.get("max")) || 80)));
 	const pool = (await allPicks()).filter((r) => r.nightly && r.nightly <= max && (r.score ?? 0) >= 8.5);
 	const r = pool[Math.floor(Math.random() * pool.length)];
@@ -95791,7 +95791,7 @@ ${r ? `<div style="border:1px solid rgba(127,127,127,.25);border-radius:18px;pad
 	});
 }
 function splitPage(L) {
-	const t = tt(L);
+	const t = tt$1(L);
 	const body = `${CSS$2}<main class="gw"><h1>${t.s_h}</h1><p class="lead">${esc(t.s_d)}</p>
 <form id="spl" style="display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:16px 0"><label>${t.price}<br><input name="p" type="number" min="0" step="1" value="120" style="width:130px"></label><label>${t.nights}<br><input name="n" type="number" min="1" step="1" value="2" style="width:90px"></label><label>${t.people}<br><input name="k" type="number" min="1" step="1" value="2" style="width:90px"></label></form>
 <p style="font-size:30px;font-weight:800;margin:6px 0" id="splA"></p><p style="font-size:18px;margin:0" id="splB"></p>
@@ -95807,7 +95807,7 @@ function splitPage(L) {
 	});
 }
 async function awardsPage(L) {
-	const t = tt(L);
+	const t = tt$1(L);
 	const st = (await cityStats()).sort((a, b) => b.pop - a.pop);
 	const code = `<a href="${SITE}/rome" title="Top3Hotels Pick"><img src="${SITE}/badge/rome/lux.svg" alt="Top3Hotels Pick 2026" width="160" height="160"></a>`;
 	const body = `${CSS$2}<main class="gw"><h1>${t.a_h}</h1><p class="lead">${esc(t.a_lead)}</p>
@@ -97129,7 +97129,7 @@ var pools_index_default = {
 	file: "/data/t3d/pools.df88d3bd9e.json",
 	ids: /* @__PURE__ */ JSON.parse("{\"a-coruna-spain\":\"A Coruña\",\"aachen-germany\":\"Aachen\",\"aalborg-denmark\":\"Aalborg\",\"aalst-belgium\":\"Aalst\",\"aarhus-denmark\":\"Aarhus\",\"abano-terme-italy\":\"Abano Terme\",\"aberdeen-unitedkingdom\":\"Aberdeen\",\"abidjan-ivory-coast\":\"Abidjan\",\"abu-dhabi-unitedarabemirates\":\"Abu Dhabi\",\"abuja-nigeria\":\"Abuja\",\"accra-ghana\":\"Accra\",\"adana-turkiye\":\"Adana\",\"addis-ababa-ethiopia\":\"Addis Ababa\",\"adeje-spain\":\"Adeje\",\"adelaide-australia\":\"Adelaide\",\"agra-india\":\"Agra\",\"agrigento-italy\":\"Agrigento\",\"aguascalientes-mexico\":\"Aguascalientes\",\"ahmedabad-india\":\"Ahmedabad\",\"airdrie-canada\":\"Airdrie\",\"aix-en-provence-france\":\"Aix-en-Provence\",\"aix-les-bains-france\":\"Aix-les-Bains\",\"ajaccio-france\":\"Ajaccio\",\"ajman-united-arab-emirates\":\"Ajman\",\"akron-united-states\":\"Akron\",\"alajuela-costa-rica\":\"Alajuela\",\"alanya-turkiye\":\"Alanya\",\"alba-italy\":\"Alba\",\"albacete-spain\":\"Albacete\",\"albufeira-portugal\":\"Albufeira\",\"albuquerque-united-states\":\"Albuquerque\",\"alcala-de-henares-spain\":\"Alcalá de Henares\",\"alcobendas-spain\":\"Alcobendas\",\"alessandria-italy\":\"Alessandria\",\"alesund-norway\":\"Ålesund\",\"alghero-italy\":\"Alghero\",\"alicante-spain\":\"Alicante\",\"alkmaar-netherlands\":\"Alkmaar\",\"almaty-kazakhstan\":\"Almaty\",\"almeria-spain\":\"Almería\",\"almunecar-spain\":\"Almuñécar\",\"alnwick-united-kingdom\":\"Alnwick\",\"alpharetta-united-states\":\"Alpharetta\",\"altea-spain\":\"Altea\",\"altoona-united-states\":\"Altoona\",\"amalfi-italy\":\"Amalfi\",\"amarante-portugal\":\"Amarante\",\"amarillo-united-states\":\"Amarillo\",\"amboise-france\":\"Amboise\",\"ames-united-states\":\"Ames\",\"amiens-france\":\"Amiens\",\"amman-jordan\":\"Amman\",\"amritsar-india\":\"Amritsar\",\"amstelveen-the-netherlands\":\"Amstelveen\",\"amsterdam-netherlands\":\"Amsterdam\",\"anaheim-united-states\":\"Anaheim\",\"ancona-italy\":\"Ancona\",\"andorra-la-vella-andorra\":\"Andorra la Vella\",\"angers-france\":\"Angers\",\"angra-do-heroismo-portugal\":\"Angra do Heroísmo\",\"ankara-trkiye\":\"Ankara\",\"ann-arbor-united-states\":\"Ann Arbor\",\"annapolis-united-states\":\"Annapolis\",\"annecy-france\":\"Annecy\",\"antalya-trkiye\":\"Antalya\",\"antequera-spain\":\"Antequera\",\"antibes-france\":\"Antibes\",\"antigua-guatemala-guatemala\":\"Antigua Guatemala\",\"antwerp-belgium\":\"Antwerp\",\"apeldoorn-netherlands\":\"Apeldoorn\",\"apia-samoa\":\"Apia\",\"appleton-united-states\":\"Appleton\",\"aqaba-jordan\":\"Aqaba\",\"aranjuez-spain\":\"Aranjuez\",\"arcachon-france\":\"Arcachon\",\"arcadia-united-states\":\"Arcadia\",\"arequipa-peru\":\"Arequipa\",\"arezzo-italy\":\"Arezzo\",\"arica-chile\":\"Arica\",\"arles-france\":\"Arles\",\"arlington-united-states\":\"Arlington\",\"arras-france\":\"Arras\",\"arrecife-spain\":\"Arrecife\",\"arusha-tanzania\":\"Arusha\",\"ascona-switzerland\":\"Ascona\",\"asheville-united-states\":\"Asheville\",\"assisi-italy\":\"Assisi\",\"astana-kazakhstan\":\"Astana\",\"asti-italy\":\"Asti\",\"astorga-spain\":\"Astorga\",\"asuncion-paraguay\":\"Asuncion\",\"aswan-egypt\":\"Aswan\",\"athens-greece\":\"Athens\",\"atlanta-united-states\":\"Atlanta\",\"atlantic-city-united-states\":\"Atlantic City\",\"atlixco-mexico\":\"Atlixco\",\"atyrau-kazakhstan\":\"Atyrau\",\"auburn-alabama-united-states\":\"Auburn, Alabama\",\"auckland-newzealand\":\"Auckland\",\"augsburg-germany\":\"Augsburg\",\"augusta-united-states\":\"Augusta\",\"aurangabad-india\":\"Aurangabad\",\"aurora-united-states\":\"Aurora\",\"austin-unitedstates\":\"Austin\",\"aveiro-portugal\":\"Aveiro\",\"avignon-france\":\"Avignon\",\"avila-spain\":\"Ávila\",\"aviles-spain\":\"Avilés\",\"ayr-unitedkingdom\":\"Ayr\",\"bacolod-philippines\":\"Bacolod\",\"bad-hofgastein-austria\":\"Bad Hofgastein\",\"bad-homburg-vor-der-hohe-germany\":\"Bad Homburg vor der Höhe\",\"bad-ischl-austria\":\"Bad Ischl\",\"badajoz-spain\":\"Badajoz\",\"baden-baden-germany\":\"Baden-Baden\",\"baeza-spain\":\"Baeza\",\"baghdad-iraq\":\"Baghdad\",\"bakersfield-united-states\":\"Bakersfield\",\"baku-azerbaijan\":\"Baku\",\"bali-indonesia\":\"Bali\",\"balneario-camboriu-brazil\":\"Balneario Camboriu\",\"baltimore-united-states\":\"Baltimore\",\"bandar-seri-begawan-brunei\":\"Bandar Seri Begawan\",\"bandung-indonesia\":\"Bandung\",\"banff-canada\":\"Banff\",\"bangkok-thailand\":\"Bangkok\",\"banja-luka-bosnia-and-herzegovina\":\"Banja Luka\",\"banyuwangi-indonesia\":\"Banyuwangi\",\"barcelona\":\"Barcelona\",\"bari-italy\":\"Bari\",\"barnstaple-unitedkingdom\":\"Barnstaple\",\"barranquilla-colombia\":\"Barranquilla\",\"barueri-brazil\":\"Barueri\",\"basel-switzerland\":\"Basel\",\"basingstoke-united-kingdom\":\"Basingstoke\",\"bastia-france\":\"Bastia\",\"bath-unitedkingdom\":\"Bath\",\"baton-rouge-united-states\":\"Baton Rouge\",\"battambang-cambodia\":\"Battambang\",\"batumi-georgia\":\"Batumi\",\"bauru-brazil\":\"Bauru\",\"bayeux-france\":\"Bayeux\",\"bayonne-france\":\"Bayonne\",\"bayreuth-germany\":\"Bayreuth\",\"beaune-france\":\"Beaune\",\"beaverton-united-states\":\"Beaverton\",\"beijing-china\":\"Beijing\",\"beirut-lebanon\":\"Beirut\",\"bekasi-indonesia\":\"Bekasi\",\"belem-brazil\":\"Belem\",\"belfast-unitedkingdom\":\"Belfast\",\"belgrade-serbia\":\"Belgrade\",\"bellevue-united-states\":\"Bellevue\",\"bellingham-united-states\":\"Bellingham\",\"belo-horizonte-brazil\":\"Belo Horizonte\",\"benalmadena-spain\":\"Benalmádena\",\"bend-united-states\":\"Bend\",\"benevento-italy\":\"Benevento\",\"benicassim-spain\":\"Benicàssim\",\"benidorm-spain\":\"Benidorm\",\"bento-goncalves-brazil\":\"Bento Gonçalves\",\"bentonville-united-states\":\"Bentonville\",\"beppu-japan\":\"Beppu\",\"bergamo-italy\":\"Bergamo\",\"bergen-norway\":\"Bergen\",\"berkeley-united-states\":\"Berkeley\",\"berlin-germany\":\"Berlin\",\"bern-switzerland\":\"Bern\",\"besancon-france\":\"Besançon\",\"bethesda-united-states\":\"Bethesda\",\"bethlehem-united-states\":\"Bethlehem\",\"beziers-france\":\"Béziers\",\"bhopal-india\":\"Bhopal\",\"biarritz-france\":\"Biarritz\",\"biaystok-poland\":\"Białystok\",\"bielefeld-germany\":\"Bielefeld\",\"bielsko-biaa-poland\":\"Bielsko-Biała\",\"bikaner-india\":\"Bikaner\",\"bilbao-spain\":\"Bilbao\",\"billings-united-states\":\"Billings\",\"billund-denmark\":\"Billund\",\"biloxi-united-states\":\"Biloxi\",\"binghamton-united-states\":\"Binghamton\",\"binz-germany\":\"Binz\",\"birmingham-alabama-united-states\":\"Birmingham, Alabama\",\"birmingham-united-kingdom\":\"Birmingham\",\"bismarck-united-states\":\"Bismarck\",\"bitola-north-macedonia\":\"Bitola\",\"blackpool-united-kingdom\":\"Blackpool\",\"blacksburg-united-states\":\"Blacksburg\",\"blankenberge-belgium\":\"Blankenberge\",\"bled-slovenia\":\"Bled\",\"bloemfontein-south-africa\":\"Bloemfontein\",\"blois-france\":\"Blois\",\"bloomington-united-states\":\"Bloomington\",\"blumenau-brazil\":\"Blumenau\",\"boa-vista-brazil\":\"Boa Vista\",\"boca-raton-united-states\":\"Boca Raton\",\"bogor-indonesia\":\"Bogor\",\"bogota-colombia\":\"Bogotá\",\"boise-united-states\":\"Boise\",\"bologna-italy\":\"Bologna\",\"bolzano-italy\":\"Bolzano\",\"bonn-germany\":\"Bonn\",\"bordeaux-france\":\"Bordeaux\",\"bossier-city-united-states\":\"Bossier City\",\"boston-unitedstates\":\"Boston\",\"boucherville-canada\":\"Boucherville\",\"boulder-united-states\":\"Boulder\",\"bourges-france\":\"Bourges\",\"bournemouth-united-kingdom\":\"Bournemouth\",\"bowie-united-states\":\"Bowie\",\"bowling-green-united-states\":\"Bowling Green\",\"bozeman-united-states\":\"Bozeman\",\"bradenton-united-states\":\"Bradenton\",\"braga-portugal\":\"Braga\",\"braganca-portugal\":\"Bragança\",\"branson-united-states\":\"Branson\",\"brasilia-brazil\":\"Brasília\",\"brasov-romania\":\"Brașov\",\"bratislava-slovakia\":\"Bratislava\",\"breda-netherlands\":\"Breda\",\"bregenz-austria\":\"Bregenz\",\"bremen-germany\":\"Bremen\",\"bremerhaven-germany\":\"Bremerhaven\",\"brentwood-united-states\":\"Brentwood\",\"brescia-italy\":\"Brescia\",\"brest-france\":\"Brest\",\"bridgetown-barbados\":\"Bridgetown\",\"brindisi-italy\":\"Brindisi\",\"brisbane-australia\":\"Brisbane\",\"bristol-unitedkingdom\":\"Bristol\",\"brno-czechia\":\"Brno\",\"brookline-united-states\":\"Brookline\",\"brooklyn-united-states\":\"Brooklyn\",\"brossard-canada\":\"Brossard\",\"bruges-belgium\":\"Bruges\",\"brussels-belgium\":\"Brussels\",\"bryan-united-states\":\"Bryan\",\"bucharest-romania\":\"Bucharest\",\"budapest-hungary\":\"Budapest\",\"budva-montenegro\":\"Budva\",\"buena-park-united-states\":\"Buena Park\",\"buenos-aires-argentina\":\"Buenos Aires\",\"buffalo-united-states\":\"Buffalo\",\"burbank-united-states\":\"Burbank\",\"burgas-bulgaria\":\"Burgas\",\"burgos-spain\":\"Burgos\",\"burlington-united-states\":\"Burlington\",\"burnaby-canada\":\"Burnaby\",\"burnley-united-kingdom\":\"Burnley\",\"bursa-turkiye\":\"Bursa\",\"busan-southkorea\":\"Busan\",\"bydgoszcz-poland\":\"Bydgoszcz\",\"bytom-poland\":\"Bytom\",\"cabo-san-lucas-mexico\":\"Cabo San Lucas\",\"caceres-spain\":\"Cáceres\",\"cadiz-spain\":\"Cádiz\",\"caen-france\":\"Caen\",\"cairns-australia\":\"Cairns\",\"cairo-egypt\":\"Cairo\",\"cajamarca-peru\":\"Cajamarca\",\"caldas-da-rainha-portugal\":\"Caldas da Rainha\",\"caldas-novas-brazil\":\"Caldas Novas\",\"calgary-canada\":\"Calgary\",\"cali-colombia\":\"Cali\",\"calpe-spain\":\"Calpe\",\"cambridge-massachusetts-united-states\":\"Cambridge, Massachusetts\",\"cambridge-unitedkingdom\":\"Cambridge\",\"camden-united-states\":\"Camden\",\"campeche-mexico\":\"Campeche\",\"campinas-brazil\":\"Campinas\",\"campo-grande-brazil\":\"Campo Grande\",\"campos-do-jordao-brazil\":\"Campos do Jordao\",\"can-tho-vietnam\":\"Can Tho\",\"canakkale-turkiye\":\"Çanakkale\",\"canberra-australia\":\"Canberra\",\"cancun-mexico\":\"Cancún\",\"canela-brazil\":\"Canela\",\"canggu-indonesia\":\"Canggu\",\"cannes-france\":\"Cannes\",\"canterbury-united-kingdom\":\"Canterbury\",\"cape-coral-united-states\":\"Cape Coral\",\"cape-town-southafrica\":\"Cape Town\",\"caracas-venezuela\":\"Caracas\",\"caraguatatuba-brazil\":\"Caraguatatuba\",\"carcassonne-france\":\"Carcassonne\",\"cardiff-unitedkingdom\":\"Cardiff\",\"carlisle-united-kingdom\":\"Carlisle\",\"carmel-united-states\":\"Carmel\",\"carpi-italy\":\"Carpi\",\"cartagena-spain\":\"Cartagena\",\"cary-united-states\":\"Cary\",\"casablanca-morocco\":\"Casablanca\",\"cascais-portugal\":\"Cascais\",\"caserta-italy\":\"Caserta\",\"casper-united-states\":\"Casper\",\"cassis-france\":\"Cassis\",\"castelldefels-spain\":\"Castelldefels\",\"castellon-de-la-plana-spain\":\"Castellón de la Plana\",\"catania-italy\":\"Catania\",\"cattolica-italy\":\"Cattolica\",\"caxias-do-sul-brazil\":\"Caxias do Sul\",\"cayenne-french-guiana\":\"Cayenne\",\"cebu-city-philippines\":\"Cebu City\",\"cedar-rapids-united-states\":\"Cedar Rapids\",\"cefalu-italy\":\"Cefalù\",\"centennial-united-states\":\"Centennial\",\"cesena-italy\":\"Cesena\",\"cesenatico-italy\":\"Cesenatico\",\"ceske-budejovice-czechia\":\"Ceske Budejovice\",\"chalon-sur-saone-france\":\"Chalon-sur-Saône\",\"chandigarh-india\":\"Chandigarh\",\"chandler-united-states\":\"Chandler\",\"chania-greece\":\"Chania\",\"chantilly-france\":\"Chantilly\",\"chapel-hill-united-states\":\"Chapel Hill\",\"charleston-unitedstates\":\"Charleston\",\"charlotte-united-states\":\"Charlotte\",\"charlottesville-united-states\":\"Charlottesville\",\"charlottetown-canada\":\"Charlottetown\",\"chartres-france\":\"Chartres\",\"chatham-canada\":\"Chatham\",\"chattanooga-united-states\":\"Chattanooga\",\"chaves-portugal\":\"Chaves\",\"cheltenham-unitedkingdom\":\"Cheltenham\",\"chemnitz-germany\":\"Chemnitz\",\"chengdu-china\":\"Chengdu\",\"cherkasy-ukraine\":\"Cherkasy\",\"chernivtsi-ukraine\":\"Chernivtsi\",\"chester-united-kingdom\":\"Chester\",\"chesterfield-united-kingdom\":\"Chesterfield\",\"cheyenne-united-states\":\"Cheyenne\",\"chianciano-terme-italy\":\"Chianciano Terme\",\"chiang-mai-thailand\":\"Chiang Mai\",\"chiang-rai-thailand\":\"Chiang Rai\",\"chiba-japan\":\"Chiba\",\"chicago-unitedstates\":\"Chicago\",\"chiclana-de-la-frontera-spain\":\"Chiclana de la Frontera\",\"chiclayo-peru\":\"Chiclayo\",\"chico-united-states\":\"Chico\",\"chihuahua-mexico\":\"Chihuahua\",\"chilliwack-canada\":\"Chilliwack\",\"chisinau-moldova\":\"Chisinau\",\"chongqing-china\":\"Chongqing\",\"chorzow-poland\":\"Chorzow\",\"christchurch-newzealand\":\"Christchurch\",\"chula-vista-united-states\":\"Chula Vista\",\"cincinnati-united-states\":\"Cincinnati\",\"cirebon-indonesia\":\"Cirebon\",\"cirencester-united-kingdom\":\"Cirencester\",\"ciudad-real-spain\":\"Ciudad Real\",\"ciudad-victoria-mexico\":\"Ciudad Victoria\",\"clermont-ferrand-france\":\"Clermont-Ferrand\",\"cleveland-united-states\":\"Cleveland\",\"cluj-napoca-romania\":\"Cluj-Napoca\",\"coatzacoalcos-mexico\":\"Coatzacoalcos\",\"cochabamba-bolivia\":\"Cochabamba\",\"coeur-d-alene-united-states\":\"Coeur d'Alene\",\"cognac-france\":\"Cognac\",\"coimbatore-india\":\"Coimbatore\",\"coimbra-portugal\":\"Coimbra\",\"colchester-united-kingdom\":\"Colchester\",\"colima-mexico\":\"Colima\",\"colmar-france\":\"Colmar\",\"cologne-germany\":\"Cologne\",\"colombo-srilanka\":\"Colombo\",\"colorado-springs-united-states\":\"Colorado Springs\",\"columbia-united-states\":\"Columbia\",\"columbus-united-states\":\"Columbus\",\"comayagua-honduras\":\"Comayagua\",\"comitan-mexico\":\"Comitan\",\"como-italy\":\"Como\",\"compiegne-france\":\"Compiègne\",\"concepcion-chile\":\"Concepcion\",\"conil-de-la-frontera-spain\":\"Conil de la Frontera\",\"constanta-romania\":\"Constanta\",\"conwy-united-kingdom\":\"Conwy\",\"copenhagen-denmark\":\"Copenhagen\",\"cordoba-argentina\":\"Córdoba\",\"cordoba-mexico\":\"Cordoba\",\"cordoba-spain\":\"Córdoba\",\"corfu-greece\":\"Corfu\",\"cork-ireland\":\"Cork\",\"corlu-turkiye\":\"Corlu\",\"corpus-christi-united-states\":\"Corpus Christi\",\"corralejo-spain\":\"Corralejo\",\"costa-mesa-united-states\":\"Costa Mesa\",\"cotonou-benin\":\"Cotonou\",\"cottbus-germany\":\"Cottbus\",\"coventry-unitedkingdom\":\"Coventry\",\"cozumel-mexico\":\"Cozumel\",\"craiova-romania\":\"Craiova\",\"crawley-united-kingdom\":\"Crawley\",\"cremona-italy\":\"Cremona\",\"cromer-united-kingdom\":\"Cromer\",\"cuenca-ecuador\":\"Cuenca\",\"cuernavaca-mexico\":\"Cuernavaca\",\"cuiaba-brazil\":\"Cuiaba\",\"culiacan-mexico\":\"Culiacan\",\"cullera-spain\":\"Cullera\",\"cuneo-italy\":\"Cuneo\",\"cupertino-united-states\":\"Cupertino\",\"curitiba-brazil\":\"Curitiba\",\"cusco-peru\":\"Cusco\",\"da-nang-vietnam\":\"Da Nang\",\"daegu-south-korea\":\"Daegu\",\"daejeon-south-korea\":\"Daejeon\",\"dakar-senegal\":\"Dakar\",\"dalat-vietnam\":\"Dalat\",\"dalian-china\":\"Dalian\",\"dallas-united-states\":\"Dallas\",\"dambulla-sri-lanka\":\"Dambulla\",\"danville-united-states\":\"Danville\",\"dar-es-salaam-tanzania\":\"Dar es Salaam\",\"darlington-united-kingdom\":\"Darlington\",\"darmstadt-germany\":\"Darmstadt\",\"darwin-australia\":\"Darwin\",\"davenport-united-states\":\"Davenport\",\"davis-united-states\":\"Davis\",\"dax-france\":\"Dax\",\"dayton-united-states\":\"Dayton\",\"daytona-beach-united-states\":\"Daytona Beach\",\"deadwood-united-states\":\"Deadwood\",\"deauville-france\":\"Deauville\",\"debrecen-hungary\":\"Debrecen\",\"delft-netherlands\":\"Delft\",\"delray-beach-united-states\":\"Delray Beach\",\"denia-spain\":\"Dénia\",\"denizli-turkiye\":\"Denizli\",\"denpasar-indonesia\":\"Denpasar\",\"denver-unitedstates\":\"Denver\",\"derby-unitedkingdom\":\"Derby\",\"derry-londonderry-united-kingdom\":\"Derry Londonderry\",\"des-moines-united-states\":\"Des Moines\",\"desenzano-del-garda-italy\":\"Desenzano del Garda\",\"detroit-united-states\":\"Detroit\",\"deventer-netherlands\":\"Deventer\",\"dijon-france\":\"Dijon\",\"dinan-france\":\"Dinan\",\"dinard-france\":\"Dinard\",\"diyarbakr-turkiye\":\"Diyarbakır\",\"doha-qatar\":\"Doha\",\"doncaster-united-kingdom\":\"Doncaster\",\"dortmund-germany\":\"Dortmund\",\"dresden-germany\":\"Dresden\",\"dubai\":\"Dubai\",\"dublin-ireland\":\"Dublin\",\"dublin-united-states\":\"Dublin\",\"dubrovnik-croatia\":\"Dubrovnik\",\"duisburg-germany\":\"Duisburg\",\"dumaguete-philippines\":\"Dumaguete\",\"dundee-united-kingdom\":\"Dundee\",\"dunkerque-france\":\"Dunkerque\",\"durban-southafrica\":\"Durban\",\"durham-united-kingdom\":\"Durham\",\"durham-united-states\":\"Durham\",\"dusseldorf-germany\":\"Düsseldorf\",\"eastbourne-unitedkingdom\":\"Eastbourne\",\"edinburgh-unitedkingdom\":\"Edinburgh\",\"edirne-turkiye\":\"Edirne\",\"eindhoven-netherlands\":\"Eindhoven\",\"eisenach-germany\":\"Eisenach\",\"el-puerto-de-santa-maria-spain\":\"El Puerto de Santa María\",\"elche-spain\":\"Elche\",\"enniskillen-united-kingdom\":\"Enniskillen\",\"epinal-france\":\"Épinal\",\"erfurt-germany\":\"Erfurt\",\"erzurum-turkiye\":\"Erzurum\",\"eskisehir-turkiye\":\"Eskişehir\",\"essaouira-morocco\":\"Essaouira\",\"essen-germany\":\"Essen\",\"estepona-spain\":\"Estepona\",\"estoril-portugal\":\"Estoril\",\"evian-les-bains-france\":\"Évian-les-Bains\",\"evora-portugal\":\"Évora\",\"exeter-united-kingdom\":\"Exeter\",\"falmouth-unitedkingdom\":\"Falmouth\",\"fano-italy\":\"Fano\",\"farnborough-united-kingdom\":\"Farnborough\",\"faro-portugal\":\"Faro\",\"fatima-portugal\":\"Fátima\",\"ferrara-italy\":\"Ferrara\",\"figueres-spain\":\"Figueres\",\"flagstaff-united-states\":\"Flagstaff\",\"flensburg-germany\":\"Flensburg\",\"florence-italy\":\"Florence\",\"florianopolis-brazil\":\"Florianópolis\",\"foggia-italy\":\"Foggia\",\"foligno-italy\":\"Foligno\",\"folkestone-unitedkingdom\":\"Folkestone\",\"forli-italy\":\"Forlì\",\"fort-lauderdale-united-states\":\"Fort Lauderdale\",\"fortaleza-brazil\":\"Fortaleza\",\"forte-dei-marmi-italy\":\"Forte dei Marmi\",\"foz-do-iguacu-brazil\":\"Foz do Iguaçu\",\"frankfurt-germany\":\"Frankfurt\",\"franklin-united-states\":\"Franklin\",\"fredericton-canada\":\"Fredericton\",\"freetown-sierra-leone\":\"Freetown\",\"friedrichshafen-germany\":\"Friedrichshafen\",\"fuengirola-spain\":\"Fuengirola\",\"fukuoka-japan\":\"Fukuoka\",\"fulda-germany\":\"Fulda\",\"funchal-portugal\":\"Funchal\",\"gaborone-botswana\":\"Gaborone\",\"gaeta-italy\":\"Gaeta\",\"gallipoli-italy\":\"Gallipoli\",\"galway-ireland\":\"Galway\",\"gandia-spain\":\"Gandía\",\"garmisch-partenkirchen-germany\":\"Garmisch-Partenkirchen\",\"gaziantep-turkiye\":\"Gaziantep\",\"gdansk-poland\":\"Gdańsk\",\"gdynia-poland\":\"Gdynia\",\"geelong-australia\":\"Geelong\",\"geneva-switzerland\":\"Geneva\",\"genoa-italy\":\"Genoa\",\"georgetown-guyana\":\"Georgetown\",\"getafe-spain\":\"Getafe\",\"ghent-belgium\":\"Ghent\",\"gijon-spain\":\"Gijón\",\"girona-spain\":\"Girona\",\"glasgow-unitedkingdom\":\"Glasgow\",\"gliwice-poland\":\"Gliwice\",\"gloucester-unitedkingdom\":\"Gloucester\",\"gold-coast-australia\":\"Gold Coast\",\"gothenburg-sweden\":\"Gothenburg\",\"gottingen-germany\":\"Göttingen\",\"granada-nicaragua\":\"Granada\",\"granada-spain\":\"Granada\",\"graz-austria\":\"Graz\",\"great-yarmouth-united-kingdom\":\"Great Yarmouth\",\"grenoble-france\":\"Grenoble\",\"grindelwald-switzerland\":\"Grindelwald\",\"groningen-netherlands\":\"Groningen\",\"grosseto-italy\":\"Grosseto\",\"guadalajara-mexico\":\"Guadalajara\",\"guadalajara-spain\":\"Guadalajara\",\"guanajuato-mexico\":\"Guanajuato\",\"guangzhou-china\":\"Guangzhou\",\"gubbio-italy\":\"Gubbio\",\"guildford-unitedkingdom\":\"Guildford\",\"guilin-china\":\"Guilin\",\"guimaraes-portugal\":\"Guimarães\",\"gyeongju-south-korea\":\"Gyeongju\",\"ha-long-vietnam\":\"Ha Long\",\"hakodate-japan\":\"Hakodate\",\"hakone-japan\":\"Hakone\",\"halifax-canada\":\"Halifax\",\"hamamatsu-japan\":\"Hamamatsu\",\"hamburg-germany\":\"Hamburg\",\"hamilton-canada\":\"Hamilton\",\"hangzhou-china\":\"Hangzhou\",\"hanoi-vietnam\":\"Hanoi\",\"harbin-china\":\"Harbin\",\"harrogate-united-kingdom\":\"Harrogate\",\"hasselt-belgium\":\"Hasselt\",\"hat-yai-thailand\":\"Hat Yai\",\"heidelberg-germany\":\"Heidelberg\",\"heilbronn-germany\":\"Heilbronn\",\"helsinki-finland\":\"Helsinki\",\"heraklion-greece\":\"Heraklion\",\"heringsdorf-germany\":\"Heringsdorf\",\"hersonissos-greece\":\"Hersonissos\",\"hiroshima-japan\":\"Hiroshima\",\"ho-chi-minh-city-vietnam\":\"Ho Chi Minh City\",\"hobart-australia\":\"Hobart\",\"hoi-an-vietnam\":\"Hoi An\",\"hondarribia-spain\":\"Hondarribia\",\"honfleur-france\":\"Honfleur\",\"hong-kong-hongkong\":\"Hong Kong\",\"honolulu-unitedstates\":\"Honolulu\",\"horta-portugal\":\"Horta\",\"houston-united-states\":\"Houston\",\"hua-hin-thailand\":\"Hua Hin\",\"huddersfield-united-kingdom\":\"Huddersfield\",\"hue-vietnam\":\"Hue\",\"huelva-spain\":\"Huelva\",\"huesca-spain\":\"Huesca\",\"hull-united-kingdom\":\"Hull\",\"huntsville-united-states\":\"Huntsville\",\"hurghada-egypt\":\"Hurghada\",\"hyderabad-india\":\"Hyderabad\",\"hyeres-france\":\"Hyères\",\"iasi-romania\":\"Iași\",\"ibiza-spain\":\"Ibiza\",\"ierapetra-greece\":\"Ierapetra\",\"ikeja-nigeria\":\"Ikeja\",\"imola-italy\":\"Imola\",\"imperia-italy\":\"Imperia\",\"incheon-south-korea\":\"Incheon\",\"indianapolis-united-states\":\"Indianapolis\",\"ingolstadt-germany\":\"Ingolstadt\",\"innsbruck-austria\":\"Innsbruck\",\"interlaken-switzerland\":\"Interlaken\",\"inverness-unitedkingdom\":\"Inverness\",\"ioannina-greece\":\"Ioannina\",\"ipswich-united-kingdom\":\"Ipswich\",\"iquitos-peru\":\"Iquitos\",\"istanbul-trkiye\":\"Istanbul\",\"izmir-trkiye\":\"Izmir\",\"jaca-spain\":\"Jaca\",\"jackson-wyoming-united-states\":\"Jackson, Wyoming\",\"jaen-spain\":\"Jaén\",\"jaipur-india\":\"Jaipur\",\"jakarta-indonesia\":\"Jakarta\",\"jeddah-saudiarabia\":\"Jeddah\",\"jerez-de-la-frontera-spain\":\"Jerez de la Frontera\",\"jimbaran-indonesia\":\"Jimbaran\",\"jodhpur-india\":\"Jodhpur\",\"johannesburg-southafrica\":\"Johannesburg\",\"johor-bahru-malaysia\":\"Johor Bahru\",\"kagoshima-japan\":\"Kagoshima\",\"kaiserslautern-germany\":\"Kaiserslautern\",\"kanazawa-japan\":\"Kanazawa\",\"kandy-srilanka\":\"Kandy\",\"kaohsiung-taiwan\":\"Kaohsiung\",\"karachi-pakistan\":\"Karachi\",\"karlsruhe-germany\":\"Karlsruhe\",\"karpacz-poland\":\"Karpacz\",\"kathmandu-nepal\":\"Kathmandu\",\"katowice-poland\":\"Katowice\",\"kaunas-lithuania\":\"Kaunas\",\"kayseri-turkiye\":\"Kayseri\",\"kelowna-canada\":\"Kelowna\",\"kemer-turkiye\":\"Kemer\",\"kiel-germany\":\"Kiel\",\"kielce-poland\":\"Kielce\",\"kigali-rwanda\":\"Kigali\",\"kingston-canada\":\"Kingston\",\"kingston-jamaica\":\"Kingston\",\"kitzbuhel-austria\":\"Kitzbühel\",\"klagenfurt-austria\":\"Klagenfurt\",\"knokke-heist-belgium\":\"Knokke-Heist\",\"kobe-japan\":\"Kobe\",\"koblenz-germany\":\"Koblenz\",\"kolkata-india\":\"Kolkata\",\"konstanz-germany\":\"Konstanz\",\"konya-turkiye\":\"Konya\",\"koobrzeg-poland\":\"Kołobrzeg\",\"kortrijk-belgium\":\"Kortrijk\",\"kosice-slovakia\":\"Kosice\",\"kotor-montenegro\":\"Kotor\",\"krakow-poland\":\"Kraków\",\"krynica-zdroj-poland\":\"Krynica Zdrój\",\"kumamoto-japan\":\"Kumamoto\",\"kunming-china\":\"Kunming\",\"kurashiki-japan\":\"Kurashiki\",\"kusadas-turkiye\":\"Kuşadası\",\"kuta-indonesia\":\"Kuta\",\"kyoto-japan\":\"Kyoto\",\"la-baule-france\":\"La Baule\",\"la-paz-bolivia\":\"La Paz\",\"la-paz-mexico\":\"La Paz\",\"la-rochelle-france\":\"La Rochelle\",\"la-spezia-italy\":\"La Spezia\",\"lagos-nigeria\":\"Lagos\",\"lagos-portugal\":\"Lagos\",\"lamego-portugal\":\"Lamego\",\"lamezia-terme-italy\":\"Lamezia Terme\",\"larnaca-cyprus\":\"Larnaca\",\"las-palmas-de-gran-canaria-spain\":\"Las Palmas de Gran Canaria\",\"las-vegas-unitedstates\":\"Las Vegas\",\"latina-italy\":\"Latina\",\"lausanne-switzerland\":\"Lausanne\",\"le-havre-france\":\"Le Havre\",\"le-mans-france\":\"Le Mans\",\"le-puy-en-velay-france\":\"Le Puy-en-Velay\",\"le-touquet-paris-plage-france\":\"Le Touquet-Paris-Plage\",\"lecce-italy\":\"Lecce\",\"leeds-united-kingdom\":\"Leeds\",\"leeuwarden-netherlands\":\"Leeuwarden\",\"lefkada-greece\":\"Lefkada\",\"legian-indonesia\":\"Legian\",\"leicester-unitedkingdom\":\"Leicester\",\"leipzig-germany\":\"Leipzig\",\"leiria-portugal\":\"Leiria\",\"leon-nicaragua\":\"Leon\",\"les-sables-d-olonne-france\":\"Les Sables-d'Olonne\",\"leuven-belgium\":\"Leuven\",\"liege-belgium\":\"Liège\",\"liepaja-latvia\":\"Liepaja\",\"lijiang-china\":\"Lijiang\",\"lille-france\":\"Lille\",\"lima-peru\":\"Lima\",\"limassol-cyprus\":\"Limassol\",\"limoges-france\":\"Limoges\",\"linz-austria\":\"Linz\",\"lisbon-portugal\":\"Lisbon\",\"livermore-united-states\":\"Livermore\",\"liverpool-unitedkingdom\":\"Liverpool\",\"livorno-italy\":\"Livorno\",\"ljubljana-slovenia\":\"Ljubljana\",\"llanes-spain\":\"Llanes\",\"lleida-spain\":\"Lleida\",\"lloret-de-mar-spain\":\"Lloret de Mar\",\"locarno-switzerland\":\"Locarno\",\"logrono-spain\":\"Logroño\",\"london-canada\":\"London\",\"london\":\"London\",\"los-angeles-unitedstates\":\"Los Angeles\",\"louisville-united-states\":\"Louisville\",\"lourdes-france\":\"Lourdes\",\"loutraki-greece\":\"Loutraki\",\"lovina-indonesia\":\"Lovina\",\"luang-prabang-laos\":\"Luang Prabang\",\"lubeck-germany\":\"Lübeck\",\"lublin-poland\":\"Lublin\",\"lucca-italy\":\"Lucca\",\"lucerne-switzerland\":\"Lucerne\",\"ludwigsburg-germany\":\"Ludwigsburg\",\"ludwigshafen-am-rhein-germany\":\"Ludwigshafen am Rhein\",\"lugano-switzerland\":\"Lugano\",\"lugo-spain\":\"Lugo\",\"lund-sweden\":\"Lund\",\"luxembourg-city-luxembourg\":\"Luxembourg City\",\"luxor-egypt\":\"Luxor\",\"lynchburg-united-states\":\"Lynchburg\",\"lyon-france\":\"Lyon\",\"maastricht-netherlands\":\"Maastricht\",\"macao-macao\":\"Macao\",\"madison-united-states\":\"Madison\",\"madrid-spain\":\"Madrid\",\"mahon-spain\":\"Mahón\",\"maidstone-unitedkingdom\":\"Maidstone\",\"mainz-germany\":\"Mainz\",\"makarska-croatia\":\"Makarska\",\"malaga-spain\":\"Málaga\",\"malang-indonesia\":\"Malang\",\"male-maldives\":\"Malé\",\"malmo-sweden\":\"Malmö\",\"manama-bahrain\":\"Manama\",\"manchester-unitedkingdom\":\"Manchester\",\"manila-philippines\":\"Manila\",\"mannheim-germany\":\"Mannheim\",\"marbella-spain\":\"Marbella\",\"marmaris-turkiye\":\"Marmaris\",\"marsala-italy\":\"Marsala\",\"marseille-france\":\"Marseille\",\"maspalomas-spain\":\"Maspalomas\",\"mataro-spain\":\"Mataró\",\"matera-italy\":\"Matera\",\"matsumoto-japan\":\"Matsumoto\",\"matsuyama-japan\":\"Matsuyama\",\"mazatlan-mexico\":\"Mazatlan\",\"mechelen-belgium\":\"Mechelen\",\"medan-indonesia\":\"Medan\",\"medellin-colombia\":\"Medellín\",\"melbourne-australia\":\"Melbourne\",\"melbourne-united-states\":\"Melbourne\",\"memphis-united-states\":\"Memphis\",\"mendoza-argentina\":\"Mendoza\",\"menton-france\":\"Menton\",\"merano-italy\":\"Merano\",\"merida-mexico\":\"Mérida\",\"merida-spain\":\"Mérida\",\"messina-italy\":\"Messina\",\"metz-france\":\"Metz\",\"mexico-city-mexico\":\"Mexico City\",\"miami-unitedstates\":\"Miami\",\"middlesbrough-united-kingdom\":\"Middlesbrough\",\"miedzyzdroje-poland\":\"Międzyzdroje\",\"milan-italy\":\"Milan\",\"milton-keynes-unitedkingdom\":\"Milton Keynes\",\"milwaukee-united-states\":\"Milwaukee\",\"minneapolis-united-states\":\"Minneapolis\",\"miskolc-hungary\":\"Miskolc\",\"miyazaki-japan\":\"Miyazaki\",\"modena-italy\":\"Modena\",\"modica-italy\":\"Modica\",\"mombasa-kenya\":\"Mombasa\",\"monopoli-italy\":\"Monopoli\",\"montecatini-terme-italy\":\"Montecatini Terme\",\"monterey-united-states\":\"Monterey\",\"monterrey-mexico\":\"Monterrey\",\"montevideo-uruguay\":\"Montevideo\",\"montpellier-france\":\"Montpellier\",\"montreal-canada\":\"Montreal\",\"montreux-switzerland\":\"Montreux\",\"morelia-mexico\":\"Morelia\",\"mostar-bosniaandherzegovina\":\"Mostar\",\"motril-spain\":\"Motril\",\"mui-ne-vietnam\":\"Mui Ne\",\"mulhouse-france\":\"Mulhouse\",\"munduk-indonesia\":\"Munduk\",\"munich-germany\":\"Munich\",\"munster-germany\":\"Münster\",\"murcia-spain\":\"Murcia\",\"muscat-oman\":\"Muscat\",\"mytilene-greece\":\"Mytilene\",\"nadi-fiji\":\"Nadi\",\"nafplio-greece\":\"Nafplio\",\"nagasaki-japan\":\"Nagasaki\",\"nagoya-japan\":\"Nagoya\",\"naha-japan\":\"Naha\",\"nairobi-kenya\":\"Nairobi\",\"namur-belgium\":\"Namur\",\"nancy-france\":\"Nancy\",\"nanjing-china\":\"Nanjing\",\"nantes-france\":\"Nantes\",\"naples-florida-united-states\":\"Naples, Florida\",\"naples-italy\":\"Naples\",\"nara-japan\":\"Nara\",\"narbonne-france\":\"Narbonne\",\"nashville-unitedstates\":\"Nashville\",\"naxos-chora-greece\":\"Naxos Chora\",\"nazare-portugal\":\"Nazaré\",\"nerja-spain\":\"Nerja\",\"new-delhi-india\":\"New Delhi\",\"new-orleans-unitedstates\":\"New Orleans\",\"new-york-unitedstates\":\"New York\",\"newcastle-australia\":\"Newcastle\",\"newcastle-south-africa\":\"Newcastle\",\"newcastle-upon-tyne-united-kingdom\":\"Newcastle upon Tyne\",\"newport-rhode-island-united-states\":\"Newport, Rhode Island\",\"newquay-unitedkingdom\":\"Newquay\",\"nha-trang-vietnam\":\"Nha Trang\",\"niagara-falls-canada\":\"Niagara Falls\",\"nice-france\":\"Nice\",\"nicosia-cyprus\":\"Nicosia\",\"nijmegen-netherlands\":\"Nijmegen\",\"nimes-france\":\"Nîmes\",\"north-vancouver-canada\":\"North Vancouver\",\"norwich-united-kingdom\":\"Norwich\",\"nottingham-united-kingdom\":\"Nottingham\",\"novi-sad-serbia\":\"Novi Sad\",\"nuremberg-germany\":\"Nuremberg\",\"nusa-dua-indonesia\":\"Nusa Dua\",\"nusa-lembongan-indonesia\":\"Nusa Lembongan\",\"nusa-penida-indonesia\":\"Nusa Penida\",\"oban-unitedkingdom\":\"Oban\",\"oberstdorf-germany\":\"Oberstdorf\",\"obidos-portugal\":\"Óbidos\",\"odense-denmark\":\"Odense\",\"odz-poland\":\"Łódź\",\"ohrid-northmacedonia\":\"Ohrid\",\"oia-greece\":\"Oia\",\"okayama-japan\":\"Okayama\",\"oklahoma-city-united-states\":\"Oklahoma City\",\"olbia-italy\":\"Olbia\",\"olhao-portugal\":\"Olhão\",\"olomouc-czechia\":\"Olomouc\",\"olsztyn-poland\":\"Olsztyn\",\"omaha-united-states\":\"Omaha\",\"opatija-croatia\":\"Opatija\",\"opole-poland\":\"Opole\",\"oristano-italy\":\"Oristano\",\"orlando-unitedstates\":\"Orlando\",\"orleans-france\":\"Orléans\",\"orvieto-italy\":\"Orvieto\",\"osaka-japan\":\"Osaka\",\"osijek-croatia\":\"Osijek\",\"oslo-norway\":\"Oslo\",\"osnabruck-germany\":\"Osnabrück\",\"ostend-belgium\":\"Ostend\",\"ostuni-italy\":\"Ostuni\",\"ottawa-canada\":\"Ottawa\",\"oulu-finland\":\"Oulu\",\"ourense-spain\":\"Ourense\",\"ouro-preto-brazil\":\"Ouro Preto\",\"oviedo-spain\":\"Oviedo\",\"oxford-unitedkingdom\":\"Oxford\",\"paignton-unitedkingdom\":\"Paignton\",\"pakse-laos\":\"Pakse\",\"palenque-mexico\":\"Palenque\",\"palermo-italy\":\"Palermo\",\"palm-springs-united-states\":\"Palm Springs\",\"palma-spain\":\"Palma\",\"pamplona-spain\":\"Pamplona\",\"panama-city-panama\":\"Panama City\",\"paphos-cyprus\":\"Paphos\",\"paris\":\"Paris\",\"parma-italy\":\"Parma\",\"pattaya-thailand\":\"Pattaya\",\"pau-france\":\"Pau\",\"peniche-portugal\":\"Peniche\",\"perpignan-france\":\"Perpignan\",\"perth-australia\":\"Perth\",\"perugia-italy\":\"Perugia\",\"pesaro-italy\":\"Pesaro\",\"pescara-italy\":\"Pescara\",\"peterborough-unitedkingdom\":\"Peterborough\",\"philadelphia-unitedstates\":\"Philadelphia\",\"phnom-penh-cambodia\":\"Phnom Penh\",\"phoenix-united-states\":\"Phoenix\",\"phuket-thailand\":\"Phuket\",\"piacenza-italy\":\"Piacenza\",\"pisa-italy\":\"Pisa\",\"pitlochry-unitedkingdom\":\"Pitlochry\",\"pittsburgh-united-states\":\"Pittsburgh\",\"plasencia-spain\":\"Plasencia\",\"playa-blanca-spain\":\"Playa Blanca\",\"playa-del-carmen-mexico\":\"Playa del Carmen\",\"pleasanton-united-states\":\"Pleasanton\",\"plovdiv-bulgaria\":\"Plovdiv\",\"plymouth-united-states\":\"Plymouth\",\"plymouth-unitedkingdom\":\"Plymouth\",\"poitiers-france\":\"Poitiers\",\"pokhara-nepal\":\"Pokhara\",\"polignano-a-mare-italy\":\"Polignano a Mare\",\"pompei-italy\":\"Pompei\",\"ponferrada-spain\":\"Ponferrada\",\"ponta-delgada-portugal\":\"Ponta Delgada\",\"ponte-de-lima-portugal\":\"Ponte de Lima\",\"pontresina-switzerland\":\"Pontresina\",\"porec-croatia\":\"Poreč\",\"portimao-portugal\":\"Portimão\",\"portland-unitedstates\":\"Portland\",\"porto-moniz-portugal\":\"Porto Moniz\",\"porto-portugal\":\"Porto\",\"porto-vecchio-france\":\"Porto-Vecchio\",\"portree-unitedkingdom\":\"Portree\",\"portrush-united-kingdom\":\"Portrush\",\"portsmouth-united-kingdom\":\"Portsmouth\",\"portsmouth-united-states\":\"Portsmouth\",\"potenza-italy\":\"Potenza\",\"potsdam-germany\":\"Potsdam\",\"poznan-poland\":\"Poznań\",\"prague-czechia\":\"Prague\",\"presidente-prudente-brazil\":\"Presidente Prudente\",\"preston-united-kingdom\":\"Preston\",\"puebla-mexico\":\"Puebla\",\"puerto-de-la-cruz-spain\":\"Puerto de la Cruz\",\"puerto-del-carmen-spain\":\"Puerto del Carmen\",\"puerto-princesa-philippines\":\"Puerto Princesa\",\"puerto-vallarta-mexico\":\"Puerto Vallarta\",\"puerto-varas-chile\":\"Puerto Varas\",\"pula-croatia\":\"Pula\",\"pune-india\":\"Pune\",\"punta-arenas-chile\":\"Punta Arenas\",\"punta-del-este-uruguay\":\"Punta del Este\",\"qingdao-china\":\"Qingdao\",\"quarteira-portugal\":\"Quarteira\",\"quebec-city-canada\":\"Quebec City\",\"quedlinburg-germany\":\"Quedlinburg\",\"queenstown-newzealand\":\"Queenstown\",\"queretaro-mexico\":\"Querétaro\",\"quimper-france\":\"Quimper\",\"quito-ecuador\":\"Quito\",\"quy-nhon-vietnam\":\"Quy Nhon\",\"rabat-morocco\":\"Rabat\",\"ragusa-italy\":\"Ragusa\",\"raleigh-united-states\":\"Raleigh\",\"rapallo-italy\":\"Rapallo\",\"ravenna-italy\":\"Ravenna\",\"reading-unitedkingdom\":\"Reading\",\"recife-brazil\":\"Recife\",\"regensburg-germany\":\"Regensburg\",\"reggio-emilia-italy\":\"Reggio Emilia\",\"regina-canada\":\"Regina\",\"reims-france\":\"Reims\",\"rennes-france\":\"Rennes\",\"reno-united-states\":\"Reno\",\"rethymno-greece\":\"Rethymno\",\"reykjavik-iceland\":\"Reykjavík\",\"rhodes-greece\":\"Rhodes\",\"ribadesella-spain\":\"Ribadesella\",\"riccione-italy\":\"Riccione\",\"richmond-united-states\":\"Richmond\",\"riga-latvia\":\"Riga\",\"rimini-italy\":\"Rimini\",\"rio-branco-brazil\":\"Rio Branco\",\"rio-de-janeiro-brazil\":\"Rio de Janeiro\",\"riva-del-garda-italy\":\"Riva del Garda\",\"riyadh-saudiarabia\":\"Riyadh\",\"rochefort-france\":\"Rochefort\",\"rochester-united-states\":\"Rochester\",\"rock-hill-united-states\":\"Rock Hill\",\"rome\":\"Rome\",\"ronda-spain\":\"Ronda\",\"ronne-denmark\":\"Rønne\",\"roscoff-france\":\"Roscoff\",\"roses-spain\":\"Roses\",\"rostock-germany\":\"Rostock\",\"rotterdam-netherlands\":\"Rotterdam\",\"rouen-france\":\"Rouen\",\"rovaniemi-finland\":\"Rovaniemi\",\"rovinj-croatia\":\"Rovinj\",\"royal-tunbridge-wells-unitedkingdom\":\"Royal Tunbridge Wells\",\"royan-france\":\"Royan\",\"rye-unitedkingdom\":\"Rye\",\"rzeszow-poland\":\"Rzeszów\",\"saarbrucken-germany\":\"Saarbrücken\",\"sabadell-spain\":\"Sabadell\",\"sacramento-united-states\":\"Sacramento\",\"saint-brieuc-france\":\"Saint-Brieuc\",\"saint-jean-de-luz-france\":\"Saint-Jean-de-Luz\",\"saint-malo-france\":\"Saint-Malo\",\"saint-raphael-france\":\"Saint-Raphaël\",\"saint-tropez-france\":\"Saint-Tropez\",\"salalah-oman\":\"Salalah\",\"salamanca-spain\":\"Salamanca\",\"salen-sweden\":\"Sälen\",\"salerno-italy\":\"Salerno\",\"salou-spain\":\"Salou\",\"salt-lake-city-united-states\":\"Salt Lake City\",\"salta-argentina\":\"Salta\",\"salvador-brazil\":\"Salvador\",\"salzburg-austria\":\"Salzburg\",\"samsun-turkiye\":\"Samsun\",\"san-antonio-united-states\":\"San Antonio\",\"san-benedetto-del-tronto-italy\":\"San Benedetto del Tronto\",\"san-carlos-de-bariloche-argentina\":\"San Carlos de Bariloche\",\"san-cristobal-de-las-casas-mexico\":\"San Cristóbal de las Casas\",\"san-diego-unitedstates\":\"San Diego\",\"san-francisco-unitedstates\":\"San Francisco\",\"san-jose-costarica\":\"San José\",\"san-jose-united-states\":\"San Jose\",\"san-miguel-de-allende-mexico\":\"San Miguel de Allende\",\"san-sebastian-spain\":\"San Sebastián\",\"sanford-united-states\":\"Sanford\",\"sanlucar-de-barrameda-spain\":\"Sanlúcar de Barrameda\",\"sanremo-italy\":\"Sanremo\",\"santa-barbara-united-states\":\"Santa Barbara\",\"santa-cruz-de-tenerife-spain\":\"Santa Cruz de Tenerife\",\"santa-fe-argentina\":\"Santa Fe\",\"santa-fe-united-states\":\"Santa Fe\",\"santa-margherita-ligure-italy\":\"Santa Margherita Ligure\",\"santa-marta-colombia\":\"Santa Marta\",\"santander-spain\":\"Santander\",\"santiago-chile\":\"Santiago\",\"santiago-de-compostela-spain\":\"Santiago de Compostela\",\"santo-domingo-dominicanrepublic\":\"Santo Domingo\",\"sanur-indonesia\":\"Sanur\",\"sao-paulo-brazil\":\"São Paulo\",\"sapporo-japan\":\"Sapporo\",\"sarajevo-bosniaandherzegovina\":\"Sarajevo\",\"sarande-albania\":\"Sarandë\",\"sarlat-la-caneda-france\":\"Sarlat-la-Canéda\",\"saskatoon-canada\":\"Saskatoon\",\"savannah-unitedstates\":\"Savannah\",\"scarborough-united-kingdom\":\"Scarborough\",\"schwerin-germany\":\"Schwerin\",\"seattle-unitedstates\":\"Seattle\",\"seefeld-in-tirol-austria\":\"Seefeld in Tirol\",\"segovia-spain\":\"Segovia\",\"semarang-indonesia\":\"Semarang\",\"seminyak-indonesia\":\"Seminyak\",\"sendai-japan\":\"Sendai\",\"senigallia-italy\":\"Senigallia\",\"seoul-southkorea\":\"Seoul\",\"sesimbra-portugal\":\"Sesimbra\",\"sestri-levante-italy\":\"Sestri Levante\",\"setubal-portugal\":\"Setúbal\",\"seville-spain\":\"Seville\",\"shanghai-china\":\"Shanghai\",\"sharjah-unitedarabemirates\":\"Sharjah\",\"sharm-el-sheikh-egypt\":\"Sharm El Sheikh\",\"sheffield-united-kingdom\":\"Sheffield\",\"sheki-azerbaijan\":\"Sheki\",\"shenzhen-china\":\"Shenzhen\",\"shimla-india\":\"Shimla\",\"shizuoka-japan\":\"Shizuoka\",\"shrewsbury-unitedkingdom\":\"Shrewsbury\",\"sibenik-croatia\":\"Šibenik\",\"side-turkiye\":\"Side\",\"siem-reap-cambodia\":\"Siem Reap\",\"siena-italy\":\"Siena\",\"sierra-vista-united-states\":\"Sierra Vista\",\"sihanoukville-cambodia\":\"Sihanoukville\",\"siliguri-india\":\"Siliguri\",\"singapore-singapore\":\"Singapore\",\"sintra-portugal\":\"Sintra\",\"sirmione-italy\":\"Sirmione\",\"sitges-spain\":\"Sitges\",\"skopje-northmacedonia\":\"Skopje\",\"sliema-malta\":\"Sliema\",\"sofia-bulgaria\":\"Sofia\",\"solo-indonesia\":\"Solo\",\"sopot-poland\":\"Sopot\",\"sopron-hungary\":\"Sopron\",\"soria-spain\":\"Soria\",\"sorrento-italy\":\"Sorrento\",\"southampton-united-kingdom\":\"Southampton\",\"southport-united-kingdom\":\"Southport\",\"spa-belgium\":\"Spa\",\"split-croatia\":\"Split\",\"spokane-united-states\":\"Spokane\",\"spoleto-italy\":\"Spoleto\",\"st-albans-unitedkingdom\":\"St Albans\",\"st-andrews-united-kingdom\":\"St Andrews\",\"st-augustine-united-states\":\"St. Augustine\",\"st-gallen-switzerland\":\"St. Gallen\",\"st-john-s-canada\":\"St. John's\",\"stamford-united-states\":\"Stamford\",\"stavanger-norway\":\"Stavanger\",\"stellenbosch-southafrica\":\"Stellenbosch\",\"stockholm-sweden\":\"Stockholm\",\"strasbourg-france\":\"Strasbourg\",\"stresa-italy\":\"Stresa\",\"stuttgart-germany\":\"Stuttgart\",\"sucre-bolivia\":\"Sucre\",\"sunderland-united-kingdom\":\"Sunderland\",\"surabaya-indonesia\":\"Surabaya\",\"suva-fiji\":\"Suva\",\"suwon-south-korea\":\"Suwon\",\"suzhou-china\":\"Suzhou\",\"swakopmund-namibia\":\"Swakopmund\",\"swansea-united-kingdom\":\"Swansea\",\"swinoujscie-poland\":\"Świnoujście\",\"sydney-australia\":\"Sydney\",\"syracuse-italy\":\"Syracuse\",\"szczecin-poland\":\"Szczecin\",\"szczyrk-poland\":\"Szczyrk\",\"szklarska-poreba-poland\":\"Szklarska Poręba\",\"ta-if-saudi-arabia\":\"Ta'if\",\"taichung-taiwan\":\"Taichung\",\"tainan-taiwan\":\"Tainan\",\"taipei-taiwan\":\"Taipei\",\"tallinn-estonia\":\"Tallinn\",\"tampa-united-states\":\"Tampa\",\"tampere-finland\":\"Tampere\",\"tampico-mexico\":\"Tampico\",\"tangier-morocco\":\"Tangier\",\"taormina-italy\":\"Taormina\",\"taos-united-states\":\"Taos\",\"taranto-italy\":\"Taranto\",\"tarifa-spain\":\"Tarifa\",\"tarragona-spain\":\"Tarragona\",\"tartu-estonia\":\"Tartu\",\"tavira-portugal\":\"Tavira\",\"tbilisi-georgia\":\"Tbilisi\",\"tel-aviv-israel\":\"Tel Aviv\",\"tenby-united-kingdom\":\"Tenby\",\"terrassa-spain\":\"Terrassa\",\"teruel-spain\":\"Teruel\",\"the-hague-netherlands\":\"The Hague\",\"thessaloniki-greece\":\"Thessaloniki\",\"thun-switzerland\":\"Thun\",\"tilburg-netherlands\":\"Tilburg\",\"timmendorfer-strand-germany\":\"Timmendorfer Strand\",\"tirana-albania\":\"Tirana\",\"titisee-neustadt-germany\":\"Titisee-Neustadt\",\"tokyo\":\"Tokyo\",\"toledo-spain\":\"Toledo\",\"tomar-portugal\":\"Tomar\",\"toronto-canada\":\"Toronto\",\"torquay-unitedkingdom\":\"Torquay\",\"torremolinos-spain\":\"Torremolinos\",\"torrevieja-spain\":\"Torrevieja\",\"torshavn-faroe-islands\":\"Tórshavn\",\"torun-poland\":\"Toruń\",\"toulon-france\":\"Toulon\",\"toulouse-france\":\"Toulouse\",\"tours-france\":\"Tours\",\"townsville-australia\":\"Townsville\",\"trabzon-turkiye\":\"Trabzon\",\"trani-italy\":\"Trani\",\"trapani-italy\":\"Trapani\",\"travemunde-germany\":\"Travemünde\",\"traverse-city-united-states\":\"Traverse City\",\"trento-italy\":\"Trento\",\"treviso-italy\":\"Treviso\",\"trieste-italy\":\"Trieste\",\"trogir-croatia\":\"Trogir\",\"troms-norway\":\"Tromsø\",\"trondheim-norway\":\"Trondheim\",\"trouville-sur-mer-france\":\"Trouville-sur-Mer\",\"troyes-france\":\"Troyes\",\"truro-unitedkingdom\":\"Truro\",\"tubingen-germany\":\"Tübingen\",\"tucson-united-states\":\"Tucson\",\"tudela-spain\":\"Tudela\",\"tulum-mexico\":\"Tulum\",\"tunis-tunisia\":\"Tunis\",\"turin-italy\":\"Turin\",\"turku-finland\":\"Turku\",\"ubeda-spain\":\"Úbeda\",\"ubud-indonesia\":\"Ubud\",\"udaipur-india\":\"Udaipur\",\"udine-italy\":\"Udine\",\"ulaanbaatar-mongolia\":\"Ulaanbaatar\",\"ulm-germany\":\"Ulm\",\"umea-sweden\":\"Umeå\",\"uppsala-sweden\":\"Uppsala\",\"ushuaia-argentina\":\"Ushuaia\",\"ustka-poland\":\"Ustka\",\"utrecht-netherlands\":\"Utrecht\",\"vaasa-finland\":\"Vaasa\",\"valdosta-united-states\":\"Valdosta\",\"valence-france\":\"Valence\",\"valencia-spain\":\"Valencia\",\"valencia-united-states\":\"Valencia\",\"valencia-venezuela\":\"Valencia\",\"valkenburg-netherlands\":\"Valkenburg\",\"valladolid-spain\":\"Valladolid\",\"valletta-malta\":\"Valletta\",\"vancouver-canada\":\"Vancouver\",\"vancouver-united-states\":\"Vancouver\",\"vannes-france\":\"Vannes\",\"varanasi-india\":\"Varanasi\",\"varese-italy\":\"Varese\",\"varna-bulgaria\":\"Varna\",\"venice-italy\":\"Venice\",\"ventura-united-states\":\"Ventura\",\"verona-italy\":\"Verona\",\"versailles-france\":\"Versailles\",\"vevey-switzerland\":\"Vevey\",\"viana-do-castelo-portugal\":\"Viana do Castelo\",\"viareggio-italy\":\"Viareggio\",\"vicenza-italy\":\"Vicenza\",\"vichy-france\":\"Vichy\",\"victoria-canada\":\"Victoria\",\"vienna-austria\":\"Vienna\",\"vientiane-laos\":\"Vientiane\",\"vigo-spain\":\"Vigo\",\"vila-real-portugal\":\"Vila Real\",\"vilamoura-portugal\":\"Vilamoura\",\"villach-austria\":\"Villach\",\"vilnius-lithuania\":\"Vilnius\",\"viseu-portugal\":\"Viseu\",\"viterbo-italy\":\"Viterbo\",\"vitoria-gasteiz-spain\":\"Vitoria-Gasteiz\",\"vodice-croatia\":\"Vodice\",\"volos-greece\":\"Volos\",\"warsaw-poland\":\"Warsaw\",\"washington-dc-unitedstates\":\"Washington DC\",\"watford-unitedkingdom\":\"Watford\",\"weimar-germany\":\"Weimar\",\"wellington-newzealand\":\"Wellington\",\"whistler-canada\":\"Whistler\",\"wiesbaden-germany\":\"Wiesbaden\",\"wilmington-north-carolina-united-states\":\"Wilmington, North Carolina\",\"winchester-unitedkingdom\":\"Winchester\",\"windermere-united-kingdom\":\"Windermere\",\"windhoek-namibia\":\"Windhoek\",\"windsor-canada\":\"Windsor\",\"windsor-unitedkingdom\":\"Windsor\",\"winnipeg-canada\":\"Winnipeg\",\"wisa-poland\":\"Wisła\",\"wismar-germany\":\"Wismar\",\"wolfsburg-germany\":\"Wolfsburg\",\"worcester-united-states\":\"Worcester\",\"worcester-unitedkingdom\":\"Worcester\",\"wrocaw-poland\":\"Wrocław\",\"wurzburg-germany\":\"Würzburg\",\"xian-china\":\"Xi’an\",\"yamagata-japan\":\"Yamagata\",\"yangon-myanmar\":\"Yangon\",\"yangshuo-china\":\"Yangshuo\",\"yantai-china\":\"Yantai\",\"yaounde-cameroon\":\"Yaounde\",\"yerevan-armenia\":\"Yerevan\",\"yogyakarta-indonesia\":\"Yogyakarta\",\"yokohama-japan\":\"Yokohama\",\"york-unitedkingdom\":\"York\",\"zaandam-netherlands\":\"Zaandam\",\"zacatecas-mexico\":\"Zacatecas\",\"zadar-croatia\":\"Zadar\",\"zagreb-croatia\":\"Zagreb\",\"zakopane-poland\":\"Zakopane\",\"zakynthos-greece\":\"Zakynthos\",\"zalaegerszeg-hungary\":\"Zalaegerszeg\",\"zamora-spain\":\"Zamora\",\"zandvoort-netherlands\":\"Zandvoort\",\"zanzibar-city-tanzania\":\"Zanzibar City\",\"zaragoza-spain\":\"Zaragoza\",\"zell-am-see-austria\":\"Zell am See\",\"zielona-gora-poland\":\"Zielona Góra\",\"zurich-switzerland\":\"Zurich\",\"zwolle-netherlands\":\"Zwolle\"}")
 };
-var esc$3 = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({
+var esc$4 = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({
 	"&": "&amp;",
 	"<": "&lt;",
 	">": "&gt;",
@@ -97242,25 +97242,25 @@ function fxCrumbs(o) {
 		item: SITE$1 + P$2(L, "/")
 	}];
 	if (o.country) {
-		parts.push(`<a href="${P$2(L, `/country/${o.country.slug}`)}">${esc$3(o.country.name)}</a>`);
+		parts.push(`<a href="${P$2(L, `/country/${o.country.slug}`)}">${esc$4(o.country.name)}</a>`);
 		ld.push({
 			name: o.country.name,
 			item: SITE$1 + P$2(L, `/country/${o.country.slug}`)
 		});
 	}
 	if (o.city.inCatalogue) {
-		parts.push(`<a href="${P$2(L, `/${o.city.slug}`)}">${esc$3(o.city.name)}</a>`);
+		parts.push(`<a href="${P$2(L, `/${o.city.slug}`)}">${esc$4(o.city.name)}</a>`);
 		ld.push({
 			name: o.city.name,
 			item: SITE$1 + P$2(L, `/${o.city.slug}`)
 		});
 	}
-	parts.push(`<a href="${P$2(L, o.filter.path)}">${esc$3(o.filter.name)}</a>`);
+	parts.push(`<a href="${P$2(L, o.filter.path)}">${esc$4(o.filter.name)}</a>`);
 	ld.push({
 		name: o.filter.name,
 		item: SITE$1 + P$2(L, o.filter.path)
 	});
-	parts.push(`<span aria-current="page">${esc$3(o.city.name)}</span>`);
+	parts.push(`<span aria-current="page">${esc$4(o.city.name)}</span>`);
 	ld.push({
 		name: o.city.name,
 		item: SITE$1 + P$2(L, o.path)
@@ -97284,7 +97284,7 @@ function fxBlocks(o) {
 	const x = TXA$2[L];
 	const anyKm = picks.some((p) => p.km != null);
 	const cols = x.cols(kind).filter((_, i) => i !== 5 || anyKm);
-	const table = picks.length >= 2 ? `<h2 class="fxh" id="compare">${esc$3(x.cmpH(city, kind))}</h2><div class="fxwrap"><table class="fxt"><thead><tr>${cols.map((c) => `<th scope="col">${esc$3(c)}</th>`).join("")}</tr></thead><tbody>${picks.map((p) => `<tr><td>${esc$3(p.tier)}</td><td><b>${esc$3(p.hotel)}</b></td><td>${p.stars ? `${p.stars} ★` : "–"}</td><td>${p.nightly ? `${esc$3(eur$2(p.nightly, L))}${p.checked ? `<br><small>${esc$3(fmtDay(p.checked, L))}</small>` : ""}` : "–"}</td><td>${esc$3(p.detail || "–")}</td>${anyKm ? `<td>${p.km != null ? `${esc$3(km1(p.km, L))} km` : "–"}</td>` : ""}<td>${p.top ? esc$3(x.yes) : esc$3(x.no)}</td></tr>`).join("")}</tbody></table></div><p class="note" style="font-size:13px">${esc$3(x.priceNote)}</p>` : "";
+	const table = picks.length >= 2 ? `<h2 class="fxh" id="compare">${esc$4(x.cmpH(city, kind))}</h2><div class="fxwrap"><table class="fxt"><thead><tr>${cols.map((c) => `<th scope="col">${esc$4(c)}</th>`).join("")}</tr></thead><tbody>${picks.map((p) => `<tr><td>${esc$4(p.tier)}</td><td><b>${esc$4(p.hotel)}</b></td><td>${p.stars ? `${p.stars} ★` : "–"}</td><td>${p.nightly ? `${esc$4(eur$2(p.nightly, L))}${p.checked ? `<br><small>${esc$4(fmtDay(p.checked, L))}</small>` : ""}` : "–"}</td><td>${esc$4(p.detail || "–")}</td>${anyKm ? `<td>${p.km != null ? `${esc$4(km1(p.km, L))} km` : "–"}</td>` : ""}<td>${p.top ? esc$4(x.yes) : esc$4(x.no)}</td></tr>`).join("")}</tbody></table></div><p class="note" style="font-size:13px">${esc$4(x.priceNote)}</p>` : "";
 	const faq = [];
 	const priced = picks.filter((p) => p.nightly).sort((a, b) => a.nightly - b.nightly);
 	if (priced.length) faq.push([x.cheapQ(city, kind), x.cheapA(priced[0].hotel, eur$2(priced[0].nightly, L), fmtDay(priced[0].checked, L) || "2026")]);
@@ -97296,7 +97296,7 @@ function fxBlocks(o) {
 		const n = [...withKm].sort((a, b) => a.km - b.km)[0];
 		faq.push([x.nearQ(city), x.nearA(n.hotel, km1(n.km, L))]);
 	}
-	const faqHtml = faq.length >= 2 ? `<h2 class="fxh" id="faq">${esc$3(x.faqH(city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc$3(q)}</dt><dd>${esc$3(a)}</dd>`).join("")}</dl>` : "";
+	const faqHtml = faq.length >= 2 ? `<h2 class="fxh" id="faq">${esc$4(x.faqH(city))}</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc$4(q)}</dt><dd>${esc$4(a)}</dd>`).join("")}</dl>` : "";
 	const faqLd = faq.length >= 2 ? {
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
@@ -97330,7 +97330,7 @@ var spa_cities_default = /*#__PURE__*/ JSON.parse("[\"a-coruna\",\"aachen\",\"aa
 * Spa pages are made by the top3-live Worker; src/generated/spa-cities.json is the list of their slugs
 * (tools/spa/fetch_slugs.py reads the Worker's sitemap), so we only ever link to spa pages that exist.
 */
-var esc$2 = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+var esc$3 = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 var P$1 = (L, p) => L === "en" ? p : `/${L}${p === "/" ? "" : p}`;
 var SPA_SET$1 = new Set(spa_cities_default);
 var hasSpaPage = (slug) => SPA_SET$1.has(slug);
@@ -97403,16 +97403,16 @@ function filterChips(o) {
 	const f = FL[L];
 	const gp = L === "es" ? "es" : "en";
 	const items = [];
-	if (hasSpaPage(slug)) items.push(`<li><a href="${spaHref(slug, L)}" data-t="filter_chip" data-p="spa">${icon("spa")}${esc$2(f.spa)}</a></li>`);
+	if (hasSpaPage(slug)) items.push(`<li><a href="${spaHref(slug, L)}" data-t="filter_chip" data-p="spa">${icon("spa")}${esc$3(f.spa)}</a></li>`);
 	const pp = isL5(L) && o.id && TR_POOLS.has(o.id) ? L : gp;
 	const gg = isL5(L) && o.id && TR_GYMS.has(o.id) ? L : gp;
-	if (o.pool) items.push(`<li><a href="${P$1(pp, `/pools/${slug}`)}" data-t="filter_chip" data-p="pool"${pp !== L ? ` hreflang="${pp}"` : ""}>${icon("pool")}${esc$2(f.pool)}</a></li>`);
-	if (o.gym) items.push(`<li><a href="${P$1(gg, `/gyms/${slug}`)}" data-t="filter_chip" data-p="gym"${gg !== L ? ` hreflang="${gg}"` : ""}>${icon("gym")}${esc$2(f.gym)}</a></li>`);
+	if (o.pool) items.push(`<li><a href="${P$1(pp, `/pools/${slug}`)}" data-t="filter_chip" data-p="pool"${pp !== L ? ` hreflang="${pp}"` : ""}>${icon("pool")}${esc$3(f.pool)}</a></li>`);
+	if (o.gym) items.push(`<li><a href="${P$1(gg, `/gyms/${slug}`)}" data-t="filter_chip" data-p="gym"${gg !== L ? ` hreflang="${gg}"` : ""}>${icon("gym")}${esc$3(f.gym)}</a></li>`);
 	if (!items.length) return "";
-	return `<style>${CHIP_CSS}</style>${ICON_SPRITE}<p class="t3fh" id="filters">${esc$2(f.h)}</p><ul class="t3fchips">${items.join("")}</ul>`;
+	return `<style>${CHIP_CSS}</style>${ICON_SPRITE}<p class="t3fh" id="filters">${esc$3(f.h)}</p><ul class="t3fchips">${items.join("")}</ul>`;
 }
 /** T6.28: link to the spa page from the gym and pool pages (only if it exists). */
-var spaLink = (slug, L, cityName) => hasSpaPage(slug) ? `<p class="note" style="margin:10px 0"><a href="${spaHref(slug, L)}" data-t="spa_link" data-city="${esc$2(slug)}">${icon("spa")} ${esc$2(FL[L].spaCity(cityName))} →</a></p>` : "";
+var spaLink = (slug, L, cityName) => hasSpaPage(slug) ? `<p class="note" style="margin:10px 0"><a href="${spaHref(slug, L)}" data-t="spa_link" data-city="${esc$3(slug)}">${icon("spa")} ${esc$3(FL[L].spaCity(cityName))} →</a></p>` : "";
 /** T7.48: French typography in the visible text of /fr pages: narrow no-break space before ; ! ? and
 *  no-break space before ":" (only text nodes; scripts, styles, tags and attributes are left alone). */
 function frTypo(h) {
@@ -99525,7 +99525,7 @@ var ctry = (c, L) => {
 		return c.k;
 	}
 };
-var catL = (L, h) => h.k === "l" && h.st && h.st < 5 ? T$1[L].cat.Upscale : T$1[L].cat[CK[h.k]];
+var catL = (L, h) => h.k === "l" && h.st && h.st < 5 ? T$2[L].cat.Upscale : T$2[L].cat[CK[h.k]];
 var eur$1 = (n) => `<span data-eur="${n}"><span class="v">${money(n)}</span></span>`;
 var num$1 = (n, L, d = 1) => n.toLocaleString(LOC$1[L], {
 	minimumFractionDigits: d,
@@ -99574,7 +99574,7 @@ async function comparePage19(L, q) {
 		"b",
 		"v",
 		"l"
-	].map((k) => `<option value="${k}"${k === "v" ? " selected" : ""}>${esc(T$1[L].cat[CK[k]])}</option>`).join("")}</select></label><button class="btn" type="submit">${esc(t.cmpAdd)}</button></form><p class="help">${esc(t.cmpEmpty)} <a href="${url("rome.v,paris.v,lisbon.v")}">Rome · Paris · Lisbon</a></p>`;
+	].map((k) => `<option value="${k}"${k === "v" ? " selected" : ""}>${esc(T$2[L].cat[CK[k]])}</option>`).join("")}</select></label><button class="btn" type="submit">${esc(t.cmpAdd)}</button></form><p class="help">${esc(t.cmpEmpty)} <a href="${url("rome.v,paris.v,lisbon.v")}">Rome · Paris · Lisbon</a></p>`;
 	let table = "";
 	if (sel.length) {
 		const rows = [
@@ -99683,7 +99683,7 @@ async function getawayPage(L, q) {
 		"b",
 		"v",
 		"l"
-	].map((x) => `<th scope="col">${esc(T$1[L].cat[CK[x]])}</th>`).join("")}</tr></thead><tbody>${near.map(({ c, d }) => `<tr><td><a href="${P(L, "/" + c.s)}">${esc(cname(c, L))}</a><br><small>${esc(ctry(c, L))}</small></td><td class="num">${Math.round(d).toLocaleString(LOC$1[L])} km</td>${[
+	].map((x) => `<th scope="col">${esc(T$2[L].cat[CK[x]])}</th>`).join("")}</tr></thead><tbody>${near.map(({ c, d }) => `<tr><td><a href="${P(L, "/" + c.s)}">${esc(cname(c, L))}</a><br><small>${esc(ctry(c, L))}</small></td><td class="num">${Math.round(d).toLocaleString(LOC$1[L])} km</td>${[
 		"b",
 		"v",
 		"l"
@@ -105210,7 +105210,7 @@ var FAC$1 = {
 		da: "Kæledyr tilladt"
 	}
 };
-var T = {
+var T$1 = {
 	es: {
 		feedback: (s, n, p, m) => `Opiniones: ${s}/10 de ${n} reseñas de huéspedes; puesto ${p} de ${m} hoteles de la muestra por nota (empatado).`,
 		feedbackOf: (s, n, p, e, c) => `Opiniones: ${s}/10 de ${n} reseñas de huéspedes; puesto ${p} de ${e} hoteles elegibles por nota (de ${c} en la muestra).`,
@@ -105445,7 +105445,7 @@ function reasonL(r, L) {
 		const fs = sm[2] ? sm[2].split(", ") : [];
 		if (fs.every((f) => SFAC[f]?.[L])) return SHORT[sm[1]][L] + (fs.length ? " · " + fs.map((f) => SFAC[f][L]).join(", ") : "") + ".";
 	}
-	const t = T[L];
+	const t = T$1[L];
 	if (!t) return r;
 	let m;
 	if (m = r.match(/^Guest feedback: ([\d.]+)\/10 from ([\d,]+) guest reviews; joint review-score position (\d+) of (\d+) hotels in the sample\.$/)) return t.feedback(dec(m[1], L), num(m[2], L), m[3], m[4]);
@@ -166206,7 +166206,7 @@ var OFFICIAL = {
 	zurich: "https://www.stadt-zuerich.ch/",
 	zwolle: "https://www.zwolle.nl/"
 };
-var esc$1 = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+var esc$2 = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 var TX = {
 	en: {
 		h: (c) => `${c} in context`,
@@ -166273,14 +166273,566 @@ function context23(o) {
 	if (o.avg && xs.length >= 5) {
 		const med = xs.length % 2 ? xs[(xs.length - 1) / 2] : (xs[xs.length / 2 - 1] + xs[xs.length / 2]) / 2;
 		const diff = (o.avg - med) / med;
-		lines.push(esc$1(Math.abs(diff) < .1 ? t.same(o.money(o.avg), o.money(med), xs.length, o.cname) : t.vs(o.money(o.avg), o.money(med), xs.length, o.cname, diff > 0)));
+		lines.push(esc$2(Math.abs(diff) < .1 ? t.same(o.money(o.avg), o.money(med), xs.length, o.cname) : t.vs(o.money(o.avg), o.money(med), xs.length, o.cname, diff > 0)));
 	}
-	if (o.cheaper) lines.push(esc$1(t.cheap("§", String(Math.round(o.cheaper.km)), o.money(o.cheaper.price))).replace("§", `<a href="${o.cheaper.href}">${esc$1(o.cheaper.name)}</a>`));
+	if (o.cheaper) lines.push(esc$2(t.cheap("§", String(Math.round(o.cheaper.km)), o.money(o.cheaper.price))).replace("§", `<a href="${o.cheaper.href}">${esc$2(o.cheaper.name)}</a>`));
 	const off = OFFICIAL[o.slug];
-	const offL = off ? `<p class="note"><a href="${esc$1(off)}" target="_blank" rel="noopener">${esc$1(t.off(o.city))}: ${esc$1(off.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}<span aria-hidden="true"> ↗</span></a> <small>(Wikidata)</small></p>` : "";
+	const offL = off ? `<p class="note"><a href="${esc$2(off)}" target="_blank" rel="noopener">${esc$2(t.off(o.city))}: ${esc$2(off.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}<span aria-hidden="true"> ↗</span></a> <small>(Wikidata)</small></p>` : "";
 	if (!lines.length && !offL) return "";
-	return `<section aria-labelledby="c23"><h2 id="c23">${esc$1(t.h(o.city))}</h2>${lines.map((l) => `<p>${l}</p>`).join("")}${lines.length ? `<p class="note">${esc$1(t.note)}</p>` : ""}${offL}</section>`;
+	return `<section aria-labelledby="c23"><h2 id="c23">${esc$2(t.h(o.city))}</h2>${lines.map((l) => `<p>${l}</p>`).join("")}${lines.length ? `<p class="note">${esc$2(t.note)}${o.meth ?? ""}</p>` : ""}${offL}</section>`;
 }
+var ADV = {
+	Albania: "https://www.gov.uk/foreign-travel-advice/albania",
+	Andorra: "https://www.gov.uk/foreign-travel-advice/andorra",
+	Argentina: "https://www.gov.uk/foreign-travel-advice/argentina",
+	Armenia: "https://www.gov.uk/foreign-travel-advice/armenia",
+	Australia: "https://www.gov.uk/foreign-travel-advice/australia",
+	Austria: "https://www.gov.uk/foreign-travel-advice/austria",
+	Azerbaijan: "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+	Bahrain: "https://www.gov.uk/foreign-travel-advice/bahrain",
+	Barbados: "https://www.gov.uk/foreign-travel-advice/barbados",
+	Belgium: "https://www.gov.uk/foreign-travel-advice/belgium",
+	Benin: "https://www.gov.uk/foreign-travel-advice/benin",
+	Bolivia: "https://www.gov.uk/foreign-travel-advice/bolivia",
+	"Bosnia and Herzegovina": "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina",
+	Botswana: "https://www.gov.uk/foreign-travel-advice/botswana",
+	Brazil: "https://www.gov.uk/foreign-travel-advice/brazil",
+	Brunei: "https://www.gov.uk/foreign-travel-advice/brunei",
+	Bulgaria: "https://www.gov.uk/foreign-travel-advice/bulgaria",
+	Cambodia: "https://www.gov.uk/foreign-travel-advice/cambodia",
+	Cameroon: "https://www.gov.uk/foreign-travel-advice/cameroon",
+	Canada: "https://www.gov.uk/foreign-travel-advice/canada",
+	Chile: "https://www.gov.uk/foreign-travel-advice/chile",
+	China: "https://www.gov.uk/foreign-travel-advice/china",
+	Colombia: "https://www.gov.uk/foreign-travel-advice/colombia",
+	"Costa Rica": "https://www.gov.uk/foreign-travel-advice/costa-rica",
+	Croatia: "https://www.gov.uk/foreign-travel-advice/croatia",
+	Cyprus: "https://www.gov.uk/foreign-travel-advice/cyprus",
+	Czechia: "https://www.gov.uk/foreign-travel-advice/czechia",
+	Denmark: "https://www.gov.uk/foreign-travel-advice/denmark",
+	"Dominican Republic": "https://www.gov.uk/foreign-travel-advice/dominican-republic",
+	Ecuador: "https://www.gov.uk/foreign-travel-advice/ecuador",
+	Egypt: "https://www.gov.uk/foreign-travel-advice/egypt",
+	Estonia: "https://www.gov.uk/foreign-travel-advice/estonia",
+	Ethiopia: "https://www.gov.uk/foreign-travel-advice/ethiopia",
+	"Faroe Islands": "https://www.gov.uk/foreign-travel-advice/denmark",
+	Fiji: "https://www.gov.uk/foreign-travel-advice/fiji",
+	Finland: "https://www.gov.uk/foreign-travel-advice/finland",
+	France: "https://www.gov.uk/foreign-travel-advice/france",
+	"French Guiana": "https://www.gov.uk/foreign-travel-advice/french-guiana",
+	Georgia: "https://www.gov.uk/foreign-travel-advice/georgia",
+	Germany: "https://www.gov.uk/foreign-travel-advice/germany",
+	Ghana: "https://www.gov.uk/foreign-travel-advice/ghana",
+	Greece: "https://www.gov.uk/foreign-travel-advice/greece",
+	Greenland: "https://www.gov.uk/foreign-travel-advice/denmark",
+	Guatemala: "https://www.gov.uk/foreign-travel-advice/guatemala",
+	Guyana: "https://www.gov.uk/foreign-travel-advice/guyana",
+	Honduras: "https://www.gov.uk/foreign-travel-advice/honduras",
+	"Hong Kong": "https://www.gov.uk/foreign-travel-advice/hong-kong",
+	Hungary: "https://www.gov.uk/foreign-travel-advice/hungary",
+	Iceland: "https://www.gov.uk/foreign-travel-advice/iceland",
+	India: "https://www.gov.uk/foreign-travel-advice/india",
+	Indonesia: "https://www.gov.uk/foreign-travel-advice/indonesia",
+	Iraq: "https://www.gov.uk/foreign-travel-advice/iraq",
+	Ireland: "https://www.gov.uk/foreign-travel-advice/ireland",
+	Israel: "https://www.gov.uk/foreign-travel-advice/israel",
+	Italy: "https://www.gov.uk/foreign-travel-advice/italy",
+	"Ivory Coast": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire",
+	Jamaica: "https://www.gov.uk/foreign-travel-advice/jamaica",
+	Japan: "https://www.gov.uk/foreign-travel-advice/japan",
+	Jordan: "https://www.gov.uk/foreign-travel-advice/jordan",
+	Kazakhstan: "https://www.gov.uk/foreign-travel-advice/kazakhstan",
+	Kenya: "https://www.gov.uk/foreign-travel-advice/kenya",
+	Laos: "https://www.gov.uk/foreign-travel-advice/laos",
+	Latvia: "https://www.gov.uk/foreign-travel-advice/latvia",
+	Lebanon: "https://www.gov.uk/foreign-travel-advice/lebanon",
+	Lithuania: "https://www.gov.uk/foreign-travel-advice/lithuania",
+	Luxembourg: "https://www.gov.uk/foreign-travel-advice/luxembourg",
+	Macao: "https://www.gov.uk/foreign-travel-advice/macao",
+	Malaysia: "https://www.gov.uk/foreign-travel-advice/malaysia",
+	Maldives: "https://www.gov.uk/foreign-travel-advice/maldives",
+	Malta: "https://www.gov.uk/foreign-travel-advice/malta",
+	Mexico: "https://www.gov.uk/foreign-travel-advice/mexico",
+	Moldova: "https://www.gov.uk/foreign-travel-advice/moldova",
+	Mongolia: "https://www.gov.uk/foreign-travel-advice/mongolia",
+	Montenegro: "https://www.gov.uk/foreign-travel-advice/montenegro",
+	Morocco: "https://www.gov.uk/foreign-travel-advice/morocco",
+	Myanmar: "https://www.gov.uk/foreign-travel-advice/myanmar",
+	Namibia: "https://www.gov.uk/foreign-travel-advice/namibia",
+	Nepal: "https://www.gov.uk/foreign-travel-advice/nepal",
+	Netherlands: "https://www.gov.uk/foreign-travel-advice/netherlands",
+	"New Zealand": "https://www.gov.uk/foreign-travel-advice/new-zealand",
+	Nicaragua: "https://www.gov.uk/foreign-travel-advice/nicaragua",
+	Nigeria: "https://www.gov.uk/foreign-travel-advice/nigeria",
+	"North Macedonia": "https://www.gov.uk/foreign-travel-advice/north-macedonia",
+	Norway: "https://www.gov.uk/foreign-travel-advice/norway",
+	Oman: "https://www.gov.uk/foreign-travel-advice/oman",
+	Pakistan: "https://www.gov.uk/foreign-travel-advice/pakistan",
+	Panama: "https://www.gov.uk/foreign-travel-advice/panama",
+	Paraguay: "https://www.gov.uk/foreign-travel-advice/paraguay",
+	Peru: "https://www.gov.uk/foreign-travel-advice/peru",
+	Philippines: "https://www.gov.uk/foreign-travel-advice/philippines",
+	Poland: "https://www.gov.uk/foreign-travel-advice/poland",
+	Portugal: "https://www.gov.uk/foreign-travel-advice/portugal",
+	Qatar: "https://www.gov.uk/foreign-travel-advice/qatar",
+	Romania: "https://www.gov.uk/foreign-travel-advice/romania",
+	Rwanda: "https://www.gov.uk/foreign-travel-advice/rwanda",
+	Samoa: "https://www.gov.uk/foreign-travel-advice/samoa",
+	"Saudi Arabia": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+	Senegal: "https://www.gov.uk/foreign-travel-advice/senegal",
+	Serbia: "https://www.gov.uk/foreign-travel-advice/serbia",
+	"Sierra Leone": "https://www.gov.uk/foreign-travel-advice/sierra-leone",
+	Singapore: "https://www.gov.uk/foreign-travel-advice/singapore",
+	Slovakia: "https://www.gov.uk/foreign-travel-advice/slovakia",
+	Slovenia: "https://www.gov.uk/foreign-travel-advice/slovenia",
+	"South Africa": "https://www.gov.uk/foreign-travel-advice/south-africa",
+	"South Korea": "https://www.gov.uk/foreign-travel-advice/south-korea",
+	Spain: "https://www.gov.uk/foreign-travel-advice/spain",
+	"Sri Lanka": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
+	Sweden: "https://www.gov.uk/foreign-travel-advice/sweden",
+	Switzerland: "https://www.gov.uk/foreign-travel-advice/switzerland",
+	Taiwan: "https://www.gov.uk/foreign-travel-advice/taiwan",
+	Tanzania: "https://www.gov.uk/foreign-travel-advice/tanzania",
+	Thailand: "https://www.gov.uk/foreign-travel-advice/thailand",
+	Tunisia: "https://www.gov.uk/foreign-travel-advice/tunisia",
+	Türkiye: "https://www.gov.uk/foreign-travel-advice/turkey",
+	Ukraine: "https://www.gov.uk/foreign-travel-advice/ukraine",
+	"United Arab Emirates": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+	"United States": "https://www.gov.uk/foreign-travel-advice/usa",
+	Uruguay: "https://www.gov.uk/foreign-travel-advice/uruguay",
+	Venezuela: "https://www.gov.uk/foreign-travel-advice/venezuela",
+	Vietnam: "https://www.gov.uk/foreign-travel-advice/vietnam"
+};
+var esc$1 = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+/** Topics of the Booking.com review summaries ("Location: ...", "Staff: ...") grouped and translated. */
+var TOPIC = {
+	location: "location",
+	position: "location",
+	proximity: "location",
+	neighborhood: "location",
+	setting: "location",
+	surroundings: "location",
+	staff: "staff",
+	team: "staff",
+	reception: "staff",
+	host: "host",
+	hosts: "host",
+	breakfast: "breakfast",
+	buffet: "breakfast",
+	cleanliness: "clean",
+	"room cleanliness": "clean",
+	views: "views",
+	"city views": "views",
+	scenery: "views",
+	"swimming pool": "pool",
+	pool: "pool",
+	pools: "pool",
+	"rooftop pool": "pool",
+	room: "rooms",
+	rooms: "rooms",
+	"room size": "rooms",
+	beds: "beds",
+	apartment: "rooms",
+	kitchen: "kitchen",
+	value: "value",
+	"value for money": "value",
+	price: "value",
+	rates: "value",
+	parking: "parking",
+	beach: "beach",
+	"beach access": "beach",
+	"public transport": "transport",
+	transport: "transport",
+	"airport access": "transport",
+	"connection to the airport": "transport",
+	"airport transfer": "transport",
+	"shuttle service": "transport",
+	"spa facilities": "spa",
+	sauna: "spa",
+	restaurant: "restaurant"
+};
+var TN = {
+	en: {
+		location: "location",
+		staff: "staff",
+		host: "host",
+		breakfast: "breakfast",
+		clean: "cleanliness",
+		views: "views",
+		pool: "pool",
+		rooms: "rooms",
+		beds: "beds",
+		kitchen: "kitchen",
+		value: "value for money",
+		parking: "parking",
+		beach: "beach",
+		transport: "transport links",
+		spa: "spa",
+		restaurant: "restaurant"
+	},
+	es: {
+		location: "ubicación",
+		staff: "personal",
+		host: "anfitrión",
+		breakfast: "desayuno",
+		clean: "limpieza",
+		views: "vistas",
+		pool: "piscina",
+		rooms: "habitaciones",
+		beds: "camas",
+		kitchen: "cocina",
+		value: "relación calidad-precio",
+		parking: "aparcamiento",
+		beach: "playa",
+		transport: "transporte",
+		spa: "spa",
+		restaurant: "restaurante"
+	},
+	de: {
+		location: "Lage",
+		staff: "Personal",
+		host: "Gastgeber",
+		breakfast: "Frühstück",
+		clean: "Sauberkeit",
+		views: "Aussicht",
+		pool: "Pool",
+		rooms: "Zimmer",
+		beds: "Betten",
+		kitchen: "Küche",
+		value: "Preis-Leistung",
+		parking: "Parken",
+		beach: "Strand",
+		transport: "Verkehrsanbindung",
+		spa: "Spa",
+		restaurant: "Restaurant"
+	},
+	fr: {
+		location: "emplacement",
+		staff: "personnel",
+		host: "hôte",
+		breakfast: "petit-déjeuner",
+		clean: "propreté",
+		views: "vue",
+		pool: "piscine",
+		rooms: "chambres",
+		beds: "literie",
+		kitchen: "cuisine",
+		value: "rapport qualité-prix",
+		parking: "parking",
+		beach: "plage",
+		transport: "transports",
+		spa: "spa",
+		restaurant: "restaurant"
+	},
+	it: {
+		location: "posizione",
+		staff: "personale",
+		host: "host",
+		breakfast: "colazione",
+		clean: "pulizia",
+		views: "vista",
+		pool: "piscina",
+		rooms: "camere",
+		beds: "letti",
+		kitchen: "cucina",
+		value: "rapporto qualità-prezzo",
+		parking: "parcheggio",
+		beach: "spiaggia",
+		transport: "trasporti",
+		spa: "spa",
+		restaurant: "ristorante"
+	},
+	pt: {
+		location: "localização",
+		staff: "funcionários",
+		host: "anfitrião",
+		breakfast: "pequeno-almoço",
+		clean: "limpeza",
+		views: "vista",
+		pool: "piscina",
+		rooms: "quartos",
+		beds: "camas",
+		kitchen: "cozinha",
+		value: "qualidade-preço",
+		parking: "estacionamento",
+		beach: "praia",
+		transport: "transportes",
+		spa: "spa",
+		restaurant: "restaurante"
+	},
+	da: {
+		location: "beliggenhed",
+		staff: "personale",
+		host: "vært",
+		breakfast: "morgenmad",
+		clean: "rengøring",
+		views: "udsigt",
+		pool: "pool",
+		rooms: "værelser",
+		beds: "senge",
+		kitchen: "køkken",
+		value: "pris og kvalitet",
+		parking: "parkering",
+		beach: "strand",
+		transport: "transport",
+		spa: "spa",
+		restaurant: "restaurant"
+	}
+};
+var T = {
+	en: {
+		sumH: "In short",
+		cheap: (n, p) => `Lowest price: ${n}, ${p} a night`,
+		top: (n, s) => `Best guest score: ${n}, ${s}/10`,
+		central: (n, k) => `Closest to the centre: ${n}, ${k} km`,
+		h: (c) => `Practical notes for ${c}`,
+		data: "Data",
+		zone: (a, n, s) => `Best-rated location: ${a}, where ${n} has a location score of ${s}/10 from Booking.com guests.`,
+		zoneN: (n, s) => `Best-rated location: ${n}, with a location score of ${s}/10 from Booking.com guests.`,
+		guestsH: "What guests mention most",
+		guests: "Topics from the Booking.com summaries of guest reviews, not our own opinion.",
+		pets: (l) => `Pets allowed according to Booking.com: ${l}. Check the conditions with the hotel.`,
+		work: (n, k) => `On a work trip: ${n} is the closest of the three to the city centre (${k} km in a straight line).`,
+		adv: (c) => `Official travel advice for ${c} (UK government)`,
+		tip: "Prices change with the dates and the demand. The prices here are reference prices from a past check: look up your own dates before you decide.",
+		gloss: "Hotel terms explained",
+		method: "How we read these data",
+		srcH: "Sources of this page",
+		sBk: "Booking.com: prices, guest scores, review summaries and listed facilities",
+		sWd: "Wikidata: official website of the city",
+		sCommons: "Wikimedia Commons: city photo",
+		sFcdo: "GOV.UK (FCDO): travel advice",
+		sMap: "OpenStreetMap: map",
+		faqLoc: (c) => `Which hotel in ${c} has the best location score?`,
+		faqLocA: (n, s, a) => `${n}${a ? ` (${a})` : ""}, with a location score of ${s}/10 from Booking.com guests.`
+	},
+	es: {
+		sumH: "En resumen",
+		cheap: (n, p) => `Precio más bajo: ${n}, ${p} la noche`,
+		top: (n, s) => `Mejor nota de huéspedes: ${n}, ${s}/10`,
+		central: (n, k) => `Más cerca del centro: ${n}, ${k} km`,
+		h: (c) => `Notas prácticas para ${c}`,
+		data: "Datos",
+		zone: (a, n, s) => `Ubicación mejor valorada: ${a}, donde ${n} tiene una nota de ubicación de ${s}/10 de los huéspedes de Booking.com.`,
+		zoneN: (n, s) => `Ubicación mejor valorada: ${n}, con una nota de ubicación de ${s}/10 de los huéspedes de Booking.com.`,
+		guestsH: "Lo que más mencionan los huéspedes",
+		guests: "Temas de los resúmenes de opiniones de Booking.com, no es nuestra opinión.",
+		pets: (l) => `Se admiten mascotas según Booking.com: ${l}. Consulta las condiciones con el hotel.`,
+		work: (n, k) => `En viaje de trabajo: ${n} es la opción más cercana al centro (${k} km en línea recta).`,
+		adv: (c) => `Recomendaciones oficiales de viaje para ${c} (Gobierno del Reino Unido)`,
+		tip: "Los precios cambian con las fechas y la demanda. Los de esta página son precios de referencia de una comprobación pasada: mira tus fechas antes de decidir.",
+		gloss: "Glosario de términos de hotel",
+		method: "Cómo leemos estos datos",
+		srcH: "Fuentes de esta página",
+		sBk: "Booking.com: precios, notas de huéspedes, resúmenes de opiniones y servicios",
+		sWd: "Wikidata: web oficial de la ciudad",
+		sCommons: "Wikimedia Commons: foto de la ciudad",
+		sFcdo: "GOV.UK (FCDO): recomendaciones de viaje",
+		sMap: "OpenStreetMap: mapa",
+		faqLoc: (c) => `¿Qué hotel de ${c} tiene la mejor nota de ubicación?`,
+		faqLocA: (n, s, a) => `${n}${a ? ` (${a})` : ""}, con una nota de ubicación de ${s}/10 de los huéspedes de Booking.com.`
+	},
+	de: {
+		sumH: "Kurz gesagt",
+		cheap: (n, p) => `Niedrigster Preis: ${n}, ${p} pro Nacht`,
+		top: (n, s) => `Beste Gästebewertung: ${n}, ${s}/10`,
+		central: (n, k) => `Am nächsten zum Zentrum: ${n}, ${k} km`,
+		h: (c) => `Praktische Hinweise für ${c}`,
+		data: "Daten",
+		zone: (a, n, s) => `Am besten bewertete Lage: ${a}, wo ${n} von Booking.com-Gästen ${s}/10 für die Lage erhält.`,
+		zoneN: (n, s) => `Am besten bewertete Lage: ${n}, mit ${s}/10 für die Lage von Booking.com-Gästen.`,
+		guestsH: "Was Gäste am häufigsten nennen",
+		guests: "Themen der Zusammenfassungen der Booking.com-Bewertungen, nicht unsere Meinung.",
+		pets: (l) => `Haustiere erlaubt laut Booking.com: ${l}. Bedingungen beim Hotel prüfen.`,
+		work: (n, k) => `Auf Geschäftsreise: ${n} liegt von den dreien am nächsten am Zentrum (${k} km Luftlinie).`,
+		adv: (c) => `Offizielle Reisehinweise für ${c} (britische Regierung)`,
+		tip: "Preise ändern sich mit Datum und Nachfrage. Die Preise hier sind Referenzpreise einer früheren Prüfung: Prüfen Sie Ihre eigenen Daten, bevor Sie entscheiden.",
+		gloss: "Hotelbegriffe erklärt",
+		method: "Wie wir diese Daten lesen",
+		srcH: "Quellen dieser Seite",
+		sBk: "Booking.com: Preise, Gästebewertungen, Bewertungszusammenfassungen und Ausstattung",
+		sWd: "Wikidata: offizielle Website der Stadt",
+		sCommons: "Wikimedia Commons: Foto der Stadt",
+		sFcdo: "GOV.UK (FCDO): Reisehinweise",
+		sMap: "OpenStreetMap: Karte",
+		faqLoc: (c) => `Welches Hotel in ${c} hat die beste Lagebewertung?`,
+		faqLocA: (n, s, a) => `${n}${a ? ` (${a})` : ""}, mit ${s}/10 für die Lage von Booking.com-Gästen.`
+	},
+	fr: {
+		sumH: "En bref",
+		cheap: (n, p) => `Prix le plus bas : ${n}, ${p} la nuit`,
+		top: (n, s) => `Meilleure note des clients : ${n}, ${s}/10`,
+		central: (n, k) => `Le plus proche du centre : ${n}, ${k} km`,
+		h: (c) => `Notes pratiques pour ${c}`,
+		data: "Données",
+		zone: (a, n, s) => `Emplacement le mieux noté : ${a}, où ${n} obtient ${s}/10 pour l'emplacement auprès des clients de Booking.com.`,
+		zoneN: (n, s) => `Emplacement le mieux noté : ${n}, avec ${s}/10 pour l'emplacement auprès des clients de Booking.com.`,
+		guestsH: "Ce que les clients citent le plus",
+		guests: "Thèmes des résumés d'avis Booking.com, pas notre avis.",
+		pets: (l) => `Animaux admis selon Booking.com : ${l}. Vérifiez les conditions auprès de l'hôtel.`,
+		work: (n, k) => `En voyage d'affaires : ${n} est le plus proche du centre des trois (${k} km à vol d'oiseau).`,
+		adv: (c) => `Conseils officiels aux voyageurs pour ${c} (gouvernement britannique)`,
+		tip: "Les prix changent selon les dates et la demande. Les prix ici sont des prix de référence d'un relevé passé : vérifiez vos dates avant de décider.",
+		gloss: "Glossaire des termes hôteliers",
+		method: "Comment nous lisons ces données",
+		srcH: "Sources de cette page",
+		sBk: "Booking.com : prix, notes des clients, résumés d'avis et équipements",
+		sWd: "Wikidata : site officiel de la ville",
+		sCommons: "Wikimedia Commons : photo de la ville",
+		sFcdo: "GOV.UK (FCDO) : conseils aux voyageurs",
+		sMap: "OpenStreetMap : carte",
+		faqLoc: (c) => `Quel hôtel de ${c} a la meilleure note d'emplacement ?`,
+		faqLocA: (n, s, a) => `${n}${a ? ` (${a})` : ""}, avec ${s}/10 pour l'emplacement auprès des clients de Booking.com.`
+	},
+	it: {
+		sumH: "In breve",
+		cheap: (n, p) => `Prezzo più basso: ${n}, ${p} a notte`,
+		top: (n, s) => `Voto degli ospiti più alto: ${n}, ${s}/10`,
+		central: (n, k) => `Più vicino al centro: ${n}, ${k} km`,
+		h: (c) => `Note pratiche per ${c}`,
+		data: "Dati",
+		zone: (a, n, s) => `Posizione più apprezzata: ${a}, dove ${n} ha un voto di ${s}/10 per la posizione dagli ospiti di Booking.com.`,
+		zoneN: (n, s) => `Posizione più apprezzata: ${n}, con un voto di ${s}/10 per la posizione dagli ospiti di Booking.com.`,
+		guestsH: "Cosa citano di più gli ospiti",
+		guests: "Temi dei riassunti delle recensioni di Booking.com, non la nostra opinione.",
+		pets: (l) => `Animali ammessi secondo Booking.com: ${l}. Verifica le condizioni con l'hotel.`,
+		work: (n, k) => `In viaggio di lavoro: ${n} è il più vicino al centro dei tre (${k} km in linea d'aria).`,
+		adv: (c) => `Avvisi ufficiali di viaggio per ${c} (governo britannico)`,
+		tip: "I prezzi cambiano con le date e la domanda. Quelli di questa pagina sono prezzi di riferimento di un controllo passato: verifica le tue date prima di decidere.",
+		gloss: "Glossario dei termini alberghieri",
+		method: "Come leggiamo questi dati",
+		srcH: "Fonti di questa pagina",
+		sBk: "Booking.com: prezzi, voti degli ospiti, riassunti delle recensioni e servizi",
+		sWd: "Wikidata: sito ufficiale della città",
+		sCommons: "Wikimedia Commons: foto della città",
+		sFcdo: "GOV.UK (FCDO): avvisi di viaggio",
+		sMap: "OpenStreetMap: mappa",
+		faqLoc: (c) => `Quale hotel di ${c} ha il voto migliore per la posizione?`,
+		faqLocA: (n, s, a) => `${n}${a ? ` (${a})` : ""}, con un voto di ${s}/10 per la posizione dagli ospiti di Booking.com.`
+	},
+	pt: {
+		sumH: "Em resumo",
+		cheap: (n, p) => `Preço mais baixo: ${n}, ${p} por noite`,
+		top: (n, s) => `Melhor nota dos hóspedes: ${n}, ${s}/10`,
+		central: (n, k) => `Mais perto do centro: ${n}, ${k} km`,
+		h: (c) => `Notas práticas para ${c}`,
+		data: "Dados",
+		zone: (a, n, s) => `Localização mais bem avaliada: ${a}, onde ${n} tem uma nota de localização de ${s}/10 dos hóspedes do Booking.com.`,
+		zoneN: (n, s) => `Localização mais bem avaliada: ${n}, com uma nota de localização de ${s}/10 dos hóspedes do Booking.com.`,
+		guestsH: "O que os hóspedes mais referem",
+		guests: "Temas dos resumos de avaliações do Booking.com, não a nossa opinião.",
+		pets: (l) => `Animais aceites segundo o Booking.com: ${l}. Confirme as condições com o hotel.`,
+		work: (n, k) => `Em viagem de trabalho: ${n} é o mais perto do centro dos três (${k} km em linha reta).`,
+		adv: (c) => `Conselhos oficiais de viagem para ${c} (governo britânico)`,
+		tip: "Os preços mudam com as datas e a procura. Os desta página são preços de referência de uma verificação anterior: veja as suas datas antes de decidir.",
+		gloss: "Glossário de termos de hotel",
+		method: "Como lemos estes dados",
+		srcH: "Fontes desta página",
+		sBk: "Booking.com: preços, notas dos hóspedes, resumos de avaliações e serviços",
+		sWd: "Wikidata: site oficial da cidade",
+		sCommons: "Wikimedia Commons: foto da cidade",
+		sFcdo: "GOV.UK (FCDO): conselhos de viagem",
+		sMap: "OpenStreetMap: mapa",
+		faqLoc: (c) => `Que hotel de ${c} tem a melhor nota de localização?`,
+		faqLocA: (n, s, a) => `${n}${a ? ` (${a})` : ""}, com uma nota de localização de ${s}/10 dos hóspedes do Booking.com.`
+	},
+	da: {
+		sumH: "Kort fortalt",
+		cheap: (n, p) => `Laveste pris: ${n}, ${p} pr. nat`,
+		top: (n, s) => `Bedste gæstekarakter: ${n}, ${s}/10`,
+		central: (n, k) => `Tættest på centrum: ${n}, ${k} km`,
+		h: (c) => `Praktiske noter om ${c}`,
+		data: "Data",
+		zone: (a, n, s) => `Bedst bedømte beliggenhed: ${a}, hvor ${n} får ${s}/10 for beliggenheden af Booking.com-gæster.`,
+		zoneN: (n, s) => `Bedst bedømte beliggenhed: ${n}, med ${s}/10 for beliggenheden af Booking.com-gæster.`,
+		guestsH: "Det gæsterne nævner mest",
+		guests: "Emner fra Booking.coms sammendrag af anmeldelser, ikke vores egen mening.",
+		pets: (l) => `Kæledyr tilladt ifølge Booking.com: ${l}. Tjek betingelserne med hotellet.`,
+		work: (n, k) => `På forretningsrejse: ${n} ligger tættest på centrum af de tre (${k} km i luftlinje).`,
+		adv: (c) => `Officielle rejseråd for ${c} (den britiske regering)`,
+		tip: "Priserne ændrer sig med datoer og efterspørgsel. Priserne her er referencepriser fra et tidligere tjek: se dine egne datoer, før du beslutter dig.",
+		gloss: "Ordliste over hotelbegreber",
+		method: "Sådan læser vi disse data",
+		srcH: "Kilder til denne side",
+		sBk: "Booking.com: priser, gæstekarakterer, sammendrag af anmeldelser og faciliteter",
+		sWd: "Wikidata: byens officielle hjemmeside",
+		sCommons: "Wikimedia Commons: foto af byen",
+		sFcdo: "GOV.UK (FCDO): rejseråd",
+		sMap: "OpenStreetMap: kort",
+		faqLoc: (c) => `Hvilket hotel i ${c} har den bedste karakter for beliggenhed?`,
+		faqLocA: (n, s, a) => `${n}${a ? ` (${a})` : ""}, med ${s}/10 for beliggenheden af Booking.com-gæster.`
+	}
+};
+var tt = (L) => T[L] ?? T.en;
+/** T23.37: three bullets at the top, only for clear winners (indexes are -1 when there is a tie or data is missing). */
+function summary23(L, hs, iCheap, iTop, iCentral) {
+	const t = tt(L);
+	const li = [];
+	const uq = (i, f) => i >= 0 && hs[i]?.[f] != null && hs.filter((h) => h[f] === hs[i][f]).length === 1;
+	if (!uq(iCheap, "price")) iCheap = -1;
+	if (!uq(iTop, "score")) iTop = -1;
+	if (!uq(iCentral, "km")) iCentral = -1;
+	if (iCheap >= 0 && hs[iCheap]?.price) li.push(t.cheap(`§${iCheap}`, hs[iCheap].price));
+	if (iTop >= 0 && hs[iTop]?.score) li.push(t.top(`§${iTop}`, hs[iTop].score));
+	if (iCentral >= 0 && hs[iCentral]?.km) li.push(t.central(`§${iCentral}`, hs[iCentral].km));
+	if (li.length < 2) return "";
+	const link = (s) => esc$1(s).replace(/§(\d)/, (_, i) => `<a href="#${hs[+i].k}">${esc$1(hs[+i].name)}</a>`);
+	return `<section class="s23" aria-label="${esc$1(t.sumH)}"><p class="s23h">${esc$1(t.sumH)}</p><ul>${li.map((x) => `<li>${link(x)}</li>`).join("")}</ul></section>`;
+}
+var shortArea = (a) => a && a.length <= 28 && !/\d/.test(a) && !/top-rated area/i.test(a) ? a : "";
+/** Best location score among the 3 (unique winner, from Booking.com guests). */
+function bestLoc23(hs) {
+	const v = hs.map((h) => h.loc ?? 0);
+	const m = Math.max(...v);
+	if (!(m > 0) || v.filter((x) => x === m).length !== 1) return -1;
+	return v.indexOf(m);
+}
+function faqLoc23(L, city, hs) {
+	const i = bestLoc23(hs);
+	if (i < 0) return null;
+	const t = tt(L);
+	return [t.faqLoc(city), t.faqLocA(hs[i].name, hs[i].locS, shortArea(hs[i].area))];
+}
+function more23(o) {
+	const t = tt(o.L);
+	const TNL = TN[o.L] ?? TN.en;
+	const a = (h) => `<a href="#${h.k}">${esc$1(h.name)}</a>`;
+	const ps = [];
+	const iL = bestLoc23(o.hs);
+	if (iL >= 0) {
+		const h = o.hs[iL], ar = shortArea(h.area);
+		ps.push(ar ? esc$1(t.zone(ar, "§", h.locS)).replace("§", a(h)) : esc$1(t.zoneN("§", h.locS)).replace("§", a(h)));
+	}
+	const pets = o.hs.filter((h) => h.tags?.includes("pets"));
+	if (pets.length) ps.push(esc$1(t.pets("§")).replace("§", pets.map(a).join("; ")));
+	const iC = o.iCentral >= 0 && o.hs[o.iCentral]?.km && o.hs.filter((h) => h.km === o.hs[o.iCentral].km).length === 1 ? o.iCentral : -1;
+	if (iC >= 0) ps.push(esc$1(t.work("§", o.hs[iC].km)).replace("§", a(o.hs[iC])));
+	const gl = o.hs.map((h) => ({
+		h,
+		tp: [...new Set((h.pros ?? []).map((p) => TOPIC[p.split(":")[0].trim().toLowerCase()]).filter((x) => Boolean(x)))].map((x) => TNL[x])
+	})).filter((x) => x.tp.length);
+	const guests = gl.length >= 2 ? `<h3>${esc$1(t.guestsH)}</h3><ul>${gl.map((x) => `<li>${a(x.h)}: ${esc$1(x.tp.join(", "))}</li>`).join("")}</ul><p class="note">${esc$1(t.guests)}</p>` : "";
+	const adv = ADV[o.ckey] ? `<p class="note"><a href="${esc$1(ADV[o.ckey])}" target="_blank" rel="noopener">${esc$1(t.adv(o.cname))}<span aria-hidden="true"> ↗</span></a></p>` : "";
+	if (!ps.length && !guests && !adv) return "";
+	return `<section class="m23" aria-labelledby="m23"><h2 id="m23">${esc$1(t.h(o.city))} <small class="d23">${esc$1(t.data)}</small></h2>${ps.map((p) => `<p>${p}</p>`).join("")}${guests}<p class="note">${esc$1(t.tip)}</p>${adv}<p class="note"><a href="${o.method}">${esc$1(t.method)} →</a> · <a href="${o.glossary}">${esc$1(t.gloss)} →</a></p></section>`;
+}
+/** T23.35: list of the sources the page uses. */
+function sources23(L, ckey, has) {
+	const t = tt(L);
+	const li = [
+		t.sBk,
+		...has.wd ? [t.sWd] : [],
+		...has.photo ? [t.sCommons] : [],
+		...ADV[ckey] ? [t.sFcdo] : [],
+		...has.map ? [t.sMap] : []
+	];
+	return `<h3 class="src23">${esc$1(t.srcH)}</h3><ul class="src23">${li.map((x) => `<li>${esc$1(x)}</li>`).join("")}</ul>`;
+}
+var CSS23 = `.s23{margin:14px 0;padding:12px 16px;border:1px solid var(--line,#e5e2dc);border-radius:14px;background:var(--card,#fff)}.s23h{margin:0 0 6px;font-weight:700;font-size:15px}.s23 ul{margin:0;padding-left:20px}.s23 li{margin:2px 0}.m23 h3{font-size:17px;margin:14px 0 6px}.d23{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid currentColor;vertical-align:middle;margin-left:6px;opacity:.75}ul.src23{margin:6px 0 0;padding-left:20px;font-size:14px}h3.src23{font-size:16px;margin:14px 0 0}
+.cards,.in1,table,.c4fac,.qbk .m,[data-eur]{font-variant-numeric:tabular-nums}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+.top23{display:inline-block;margin:18px 0 0;font-size:14px}
+@media print{.sticky,.sticky3,.sharebar,form.plan,.forhotels,[data-recent],.top23,.c4ref,iframe{display:none!important}a[href^="http"]:after{content:""}}`;
 /**
 * Server-rendered SEO layer for Top3Hotels (v2).
 *
@@ -167118,7 +167670,7 @@ var range = (a, b, L = "en") => {
 };
 var json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
 var catKey = (h) => h.category === "Budget" ? "budget" : h.category === "Best Value" ? "value" : "lux";
-var label = (h, L) => h.category === "Luxury" && (h.booking?.stars ?? 5) < 5 ? T$1[L].cat.Upscale : T$1[L].cat[h.category];
+var label = (h, L) => h.category === "Luxury" && (h.booking?.stars ?? 5) < 5 ? T$2[L].cat.Upscale : T$2[L].cat[h.category];
 var km = (a, b) => {
 	const r = (x) => x * Math.PI / 180;
 	const x = Math.sin(r(b.lat - a.lat) / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(r(b.lng - a.lng) / 2) ** 2;
@@ -167135,8 +167687,8 @@ function walkText(h, sights, L) {
 		d: km(pos, s)
 	})).sort((a, b) => a.d - b.d)[0];
 	const walkKm = best.d * 1.25;
-	if (walkKm <= 3) return T$1[L].walk(Math.max(1, Math.round(walkKm / 4.8 * 60)), best.s.name);
-	return T$1[L].km(best.d.toFixed(1), best.s.name);
+	if (walkKm <= 3) return T$2[L].walk(Math.max(1, Math.round(walkKm / 4.8 * 60)), best.s.name);
+	return T$2[L].km(best.d.toFixed(1), best.s.name);
 }
 function walkMinutes(h, sights) {
 	if (!h.coordinates || !sights?.length) return null;
@@ -167514,12 +168066,12 @@ function page(o) {
 			...o.noindex ? { noindex: true } : {}
 		})
 	};
-	const t = T$1[o.L];
+	const t = T$2[o.L];
 	const url = SITE + P(o.L, o.path);
 	const image = (o.image ?? ogImage(o.L)).replace(/^(https:\/\/cf\.bstatic\.com\/xdata\/images\/hotel\/)max1024x768\//, "$1max1280x900/");
 	const alt = o.altLinks ? o.altLinks.map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${h}">`).join("") + (o.altLinks.find(([l]) => l === "en") ? `<link rel="alternate" hreflang="x-default" href="${SITE}${o.altLinks.find(([l]) => l === "en")[1]}">` : "") : o.langs ? LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}${P(l, o.path)}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${o.path}">` : o.alts ? o.alts.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}${P(l, o.path)}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${o.path}">` : "";
 	const selL = o.langs ? LANGS : o.alts && o.alts.length > 1 && o.alts.includes(o.L) ? o.alts : null;
-	const langSel = selL ? `<label class="lang"><span class="sr" hidden>Language</span><select aria-label="Language" onchange="location.href=this.value">${selL.map((l) => `<option value="${P(l, o.path)}"${l === o.L ? " selected" : ""}>${T$1[l].name}</option>`).join("")}</select></label>` : "";
+	const langSel = selL ? `<label class="lang"><span class="sr" hidden>Language</span><select aria-label="Language" onchange="location.href=this.value">${selL.map((l) => `<option value="${P(l, o.path)}"${l === o.L ? " selected" : ""}>${T$2[l].name}</option>`).join("")}</select></label>` : "";
 	return icons16(`<!doctype html><html lang="${t.htmlLang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(o.title)}</title><meta name="description" content="${esc(o.description)}">
 ${o.noindex ? "<meta name=\"robots\" content=\"noindex,follow\">" : `<link rel="canonical" href="${esc(url)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">`}<link rel="alternate" type="application/feed+json" title="Top3Hotels" href="/feed.json">${alt}
@@ -167840,7 +168392,7 @@ var NO5 = {
 	da: "Der er intet egnet 5-stjernet hotel i vores udvalg for denne by, så luksusvalget er et 4-stjernet hotel."
 };
 function card(h, city, i, L, sights, cityImg, review, extra = "", x4 = {}) {
-	const t = T$1[L];
+	const t = T$2[L];
 	const b = h.booking ?? {}, o = h.offer ?? {}, ex = h.extras ?? {};
 	const img = h.gallery?.find((g) => g.src && !BROKEN_PH.has(g.src))?.src;
 	const k = catKey(h);
@@ -167933,7 +168485,7 @@ async function cityPage(city0, L) {
 	const hpL = new Map(hpRows.map((x) => [x.slug, hpLangs(x)]));
 	const cd = await cityData(city.id);
 	if (!cd || cd.hotels?.length !== 3) return null;
-	const t = T$1[L];
+	const t = T$2[L];
 	const hs = cd.hotels;
 	const [budget, value, lux] = hs;
 	if ((value.offer?.nightly ?? 0) > (lux.offer?.nightly ?? Infinity)) lux.deal = true;
@@ -168075,6 +168627,40 @@ async function cityPage(city0, L) {
 	const tagged = hs.some((h) => h.extras?.tags?.length);
 	const withTag = (k) => hs.filter((h) => h.extras?.tags?.includes(k));
 	const andL = (xs) => xs.length > 1 ? `${xs.slice(0, -1).join(", ")} ${c4.and} ${xs[xs.length - 1]}` : xs[0] ?? "";
+	const h23 = hs.map((h, i) => ({
+		k: catKey(h),
+		name: h.name,
+		...h.area ? { area: h.area } : {},
+		...h.offer?.nightly ? { price: moneyL(h.offer.nightly, L) } : {},
+		...h.booking?.score ? { score: scoreL(h.booking.score, L) } : {},
+		...dC[i] != null ? { km: km1(dC[i]) } : {},
+		...h.extras?.loc ? {
+			loc: h.extras.loc,
+			locS: scoreL(h.extras.loc, L)
+		} : {},
+		pros: h.extras?.pros ?? [],
+		tags: h.extras?.tags ?? []
+	}));
+	const sum23 = summary23(L, h23, iCheap, iTop, iCentral);
+	const more23h = more23({
+		L,
+		city: city.city,
+		cname,
+		ckey: city0.country,
+		hs: h23,
+		iCentral,
+		glossary: "/glossary",
+		method: P(L, "/how-we-choose")
+	});
+	const meth23 = ` <a href="${P(L, "/how-we-choose")}">${esc({
+		en: "Method",
+		es: "Método",
+		de: "Methode",
+		fr: "Méthode",
+		it: "Metodo",
+		pt: "Método",
+		da: "Metode"
+	}[L] ?? "Method")} →</a>`;
 	`${esc(c4.sum(budget.name, budget.offer?.nightly ? "§" : "", value.name, lux.name, lux.booking?.stars === 5, lux.booking?.stars)).replace("§", `<span data-eur="${budget.offer?.nightly ?? ""}"><span class="v">${moneyL(budget.offer?.nightly, L)}</span></span>`)}`;
 	const scs = hs.map((h) => h.booking?.score).filter((x) => x != null);
 	const how4 = sample && sample > 3 && scs.length === 3 ? `<details class="c4how"><summary>${esc(c4.howH)}</summary><p>${esc(c4.how(sample, scoreL(Math.min(...scs), L), scoreL(Math.max(...scs), L)))} <a href="/how-we-choose">${esc(t.how)} →</a></p></details>` : "";
@@ -168097,7 +168683,7 @@ async function cityPage(city0, L) {
 	const fw4 = `<section class="c4fw" aria-labelledby="c4fw"><h2 id="c4fw">${esc(c4.forWhomH)}</h2><ul>${hs.map(fwLine).join("")}</ul></section>`;
 	const pr = hs.map((h) => h.offer?.nightly);
 	const pLine = (a, b, pa, pb) => pb >= pa ? c4.priceUp(label(a, L), label(b, L), moneyL(pb - pa, L)) : c4.priceDown(label(a, L), label(b, L), moneyL(pa - pb, L));
-	const price4 = pr.every((x) => x) ? `<section aria-labelledby="c4pr"><h2 id="c4pr">${esc(c4.priceH)}</h2><p>${esc(pLine(budget, value, pr[0], pr[1]))} ${esc(pLine(value, lux, pr[1], pr[2]))}</p><p class="note">${esc(c4.priceDate(updated0()))}</p></section>` : "";
+	const price4 = pr.every((x) => x) ? `<section aria-labelledby="c4pr"><h2 id="c4pr">${esc(c4.priceH)}</h2><p>${esc(pLine(budget, value, pr[0], pr[1]))} ${esc(pLine(value, lux, pr[1], pr[2]))}</p><p class="note">${esc(c4.priceDate(updated0()))}${meth23}</p></section>` : "";
 	function updated0() {
 		return fmtDate(pageDate, L);
 	}
@@ -168110,7 +168696,7 @@ async function cityPage(city0, L) {
 		"pets",
 		"family"
 	];
-	const fac4 = tagged ? `<section aria-labelledby="c4fac"><h2 id="c4fac">${esc(c4.facH)}</h2><div class="tablewrap"><table class="c4fac"><thead><tr><th>${esc(c4.hotel)}</th>${FAC.map((k) => `<th>${esc(t.tags[k] ?? k)}</th>`).join("")}</tr></thead><tbody>${hs.map((h) => `<tr><td><a href="#${catKey(h)}">${esc(h.name)}</a></td>${FAC.map((k) => `<td>${h.extras?.tags?.length ? h.extras.tags.includes(k) ? "<span aria-label=\"✓\">✓</span>" : "–" : ""}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="note">${esc(c4.facNote)}</p></section>` : "";
+	const fac4 = tagged ? `<section aria-labelledby="c4fac"><h2 id="c4fac">${esc(c4.facH)}</h2><div class="tablewrap"><table class="c4fac"><thead><tr><th>${esc(c4.hotel)}</th>${FAC.map((k) => `<th>${esc(t.tags[k] ?? k)}</th>`).join("")}</tr></thead><tbody>${hs.map((h) => `<tr><td><a href="#${catKey(h)}">${esc(h.name)}</a></td>${FAC.map((k) => `<td>${h.extras?.tags?.length ? h.extras.tags.includes(k) ? "<span aria-label=\"✓\">✓</span>" : "–" : ""}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="note">${esc(c4.facNote)}${meth23}</p></section>` : "";
 	const park = withTag("parking"), fam = withTag("family");
 	const car4 = park.length ? `<section aria-labelledby="c4car"><h2 id="c4car">🚗 ${esc(c4.carH)}</h2><p>${esc(c4.car)} ${park.map((h) => `<a href="#${catKey(h)}">${esc(h.name)}</a>`).join(", ")}.</p></section>` : "";
 	const kids4 = fam.length ? `<section aria-labelledby="c4kid"><h2 id="c4kid">👨‍👩‍👧 ${esc(c4.kidsH)}</h2><p>${esc(c4.kids)} ${fam.map((h) => `<a href="#${catKey(h)}">${esc(h.name)}</a>`).join(", ")}.</p><p class="note"><a href="${P(L, "/lists/family")}">${esc(c4.kidsMore)} →</a></p></section>` : "";
@@ -168140,6 +168726,7 @@ async function cityPage(city0, L) {
 		p: ((await cityData(c.id))?.hotels)?.find((h) => h.category === "Budget")?.offer?.nightly
 	})))).filter((x) => x.p && x.d <= 100 && x.p <= bp23 * .85).sort((a, b) => a.p - b.p)[0] : void 0;
 	const ctx23 = context23({
+		meth: meth23,
 		L,
 		slug: city.slug,
 		city: city.city,
@@ -168203,6 +168790,10 @@ async function cityPage(city0, L) {
 	if (iCheap >= 0 && iCheap !== 0) faq.push([c4.faqCheap(city.city), ans(hs[iCheap])]);
 	else if (iCheap === 0) faq.push([c4.faqCheap(city.city), ans(budget)]);
 	if (iTop >= 0) faq.push([c4.faqTop(city.city), ans(hs[iTop])]);
+	{
+		const fl23 = faqLoc23(L, city.city, h23);
+		if (fl23) faq.push(fl23);
+	}
 	faq.push([c4.faqFive(city.city), lux.booking?.stars === 5 ? c4.faqFiveA(lux.name) : c4.faqNoFive(city.city)]);
 	if (allD && iCentral >= 0) faq.push([c4.faqCentre(city.city), c4.faqCentreA(hs[iCentral].name, `${km1(dC[iCentral])} km`)]);
 	if (tagged) {
@@ -168389,7 +168980,7 @@ async function cityPage(city0, L) {
 			}))
 		}
 	];
-	const body = `<style>${C4_CSS}${hero22 ? CSS22 : ""}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${reg12 ? `<a href="${P(L, `/regions/${reg12.slug}`)}">${esc(reg12.name)}</a> › ` : ""}${esc(city.city)}</p>${hom4}
+	const body = `<style>${C4_CSS}${hero22 ? CSS22 : ""}${CSS23}</style><span hidden data-c4live data-s="${esc(c4.saved)}" data-r="${esc(c4.removed)}"></span><p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › <a href="${P(L, `/country/${city.cslug}`)}">${flag(city.cc) ? `<span class="c4flag" aria-hidden="true">${flag(city.cc)}</span>` : ""}${esc(cname)}</a> › ${reg12 ? `<a href="${P(L, `/regions/${reg12.slug}`)}">${esc(reg12.name)}</a> › ` : ""}${esc(city.city)}</p>${hom4}
 <div class="hero${hero?.img ? "" : " noimg"}">${hero?.img ? `<img src="/api/img/${esc(city.id)}/big" srcset="/api/img/${esc(city.id)}/small 500w, /api/img/${esc(city.id)}/mid 960w, /api/img/${esc(city.id)}/big 1280w" sizes="(max-width: 960px) 100vw, 1180px" alt="${esc(`${city.city}, ${cname} (Wikimedia Commons)`)}" width="1280" height="850" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='/api/img/${esc(city.id)}/orig'">` : ""}
 <div class="in"><p class="eyebrow">${esc(cname)} · Top 3</p><h1>${esc(t.h1(homs.length ? `${city.city}, ${cname}` : city.city))}<em>.</em></h1>${ans22 ? "" : `<p class="lead">${esc(t.lead(sample))}</p>`}${ans22 ? `<p class="lead answer q22">${ans22.html}</p>` : `<p class="lead answer">${esc(description)}</p>`}</div>${hero?.page ? `<small>${esc(t.photo)}: <a href="${esc(hero.page)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></small>` : ""}</div>
 ${hero22 ? in1.replace(`<p class="in1h">${esc(y.in1)}</p>`, `<p class="in1h qa22h">${esc(quickH22(L))}</p>`) : ""}${await nearIntro(city.slug, L).catch(() => "")}${localLangLink(city.cc, city.slug, L)}<p class="byline"><span class="ok">${esc(xt.reviewed(updated))}</span><!--rt23--><span class="ok">${esc(xt.independent)}</span><span class="ok">${esc(xt.noPaid)}</span><a class="ok t15meth" href="${P(L, "/how-we-choose")}">${esc({
@@ -168400,7 +168991,7 @@ ${hero22 ? in1.replace(`<p class="in1h">${esc(y.in1)}</p>`, `<p class="in1h qa22
 		it: "Metodo pubblico",
 		pt: "Método público",
 		da: "Offentlig metode"
-	}[L])} →</a></p>${cite14b}${noStay15(L, city.slug)}${flights}${hero22 ? "" : in1}${in1b}${how4}${allBk}${hero22 ? heroNeighbour22(near.map((c) => ({
+	}[L])} →</a></p>${sum23}${cite14b}${noStay15(L, city.slug)}${flights}${hero22 ? "" : in1}${in1b}${how4}${allBk}${hero22 ? heroNeighbour22(near.map((c) => ({
 		slug: c.slug,
 		name: cityName(c, L),
 		href: P(L, "/" + c.slug),
@@ -168464,7 +169055,7 @@ ${filterChips({
 ${filmingBlock(city, L)}
 ${guideBlock(city, L)}
 ${areaBlock}
-${fw4}${price4}${ctx23}${fac4}${car4}${kids4}
+${fw4}${price4}${ctx23}${more23h}${fac4}${car4}${kids4}
 <section aria-labelledby="maph"><h2 id="maph">${esc(t.map)}</h2>${hero22 ? heroMap22(p22, city, L, city.city) : ""}<div id="map" role="img" aria-label="${esc(t.mapHint)}"></div><div class="legend"><span><i style="background:#1f7a5a"></i>${esc(t.cat.Budget)}</span><span><i style="background:#d83b51"></i>${esc(t.cat["Best Value"])}</span><span><i style="background:#b8860b"></i>${esc(label(lux, L))}</span>${sights?.length ? `<span><i style="background:#46566a"></i>${esc(sights.map((s) => s.name).join(" · "))}</span>` : ""}</div>${route4}</section>
 <section aria-labelledby="cmp"><h2 id="cmp">${esc(t.compared(city.city))}</h2><div class="tablewrap"><table><thead><tr>${t.cols.map((c) => `<th>${esc(c)}</th>`).join("")}${allD ? `<th>${esc(c4.toCentre)}</th>` : ""}</tr></thead><tbody>
 ${hs.map((h, i) => `<tr><td>${esc(label(h, L))}</td><td>${bks(h, "t3city-t") ? `<a href="${esc(bks(h, "t3city-t"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-table" aria-label="${esc(ariaH(h))}">${esc(h.name)}<span aria-hidden="true"> ↗</span></a>` : esc(h.name)}</td><td>${esc(h.area ?? "")}</td><td>${h.booking?.stars ?? "–"}</td><td${i === iTop ? " class=\"win\"" : ""}>${h.booking?.score != null ? scoreL(h.booking.score, L) : "–"} (${intL(h.booking?.count, L)})</td><td${i === iCheap ? " class=\"win\"" : ""}>${moneyL(h.offer?.nightly, L)}</td>${allD ? `<td${i === iCentral ? " class=\"win\"" : ""}>${km1(dC[i])} km</td>` : ""}</tr>`).join("")}
@@ -168485,14 +169076,26 @@ ${qa14(L, faq.slice(0, 3))}
 <section aria-labelledby="faq"><h2 id="faq">${esc(t.faqTitle(city.city))}</h2><dl class="faq">${faq.slice(3).map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl></section>
 ${events4}${sim4}${next4}${await regionLine(city.slug, L).catch(() => "")}${await acrossBorder(city.slug, L).catch(() => "")}
 <section aria-labelledby="how"><h2 id="how">${esc(t.howTitle)}</h2><p class="lead">${esc(t.howText)} <a href="/how-we-choose">${esc(t.how)} →</a></p></section>
-<section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(checkedText)}.</p>
+<section aria-labelledby="src"><h2 id="src">${esc(xt.sources)}</h2><p class="sources">${esc(xt.sourcesText)} ${esc(checkedText)}.</p>${sources23(L, city0.country, {
+		wd: ctx23.includes("(Wikidata)"),
+		photo: Boolean(hero?.page),
+		map: true
+	})}
 <div class="forhotels"><h3 class="serif" style="font-size:22px;margin:0 0 6px">${esc(xt.badgeQ)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(xt.badgeHow)}</p>${hs.map((h) => `<p style="margin:12px 0 0;font-weight:600">${esc(h.name)}</p><code>${esc(`<a href="${SITE}/${city.slug}" target="_blank" rel="noopener" title="Top3Hotels ${label(h, "en")} pick in ${city.city}"><img src="${SITE}/badge/${city.slug}/${catKey(h)}.svg" width="180" height="60" alt="Top 3 ${label(h, "en")} pick in ${city.city} 2026 · Top3Hotels"></a>`)}</code>`).join("")}<p style="margin:0;font-size:13px"><a href="/partners">${esc(xt.forHotels)} →</a></p><h3 class="serif" style="font-size:22px;margin:22px 0 6px">${esc(y.embedTitle)}</h3><p style="margin:0;font-size:14px;color:var(--muted)">${esc(y.embedHow)} <a href="/embed/${esc(city.slug)}" target="_blank" rel="noopener">Preview ↗</a></p><code>${esc(embed)}</code></div></section>
 ${near.length ? `<section aria-labelledby="near"><h2 id="near">${esc(t.near(city.city))}</h2><ul class="grid">${near.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))} <span>${esc(countryName(c, L))}</span></a></li>`).join("")}</ul><p class="note" style="margin-top:14px">${esc(y.compareWith(cityName(city, L)))}: ${POPULAR.filter((s) => s !== city.slug).slice(0, 6).map((s) => bySlug.get(s)).filter((c) => Boolean(c)).map((c) => `<a href="${P(L, `/compare/${city.slug}/${c.slug}`)}">${esc(cityName(c, L))}</a>`).join(" · ")}</p></section>` : ""}
 ${hotelsBlock(city, L)}
 <section hidden data-recent><h2>${esc(y.js["recent"])}</h2><div class="chipsrow"></div></section>
 ${newsBlock(L)}
 ${same.length ? `<section aria-labelledby="more"><h2 id="more">${esc(t.moreIn(cname))}</h2><ul class="grid">${same.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, `/country/${city.cslug}`)}">${esc(t.allIn(cname))}</a></p></section>` : ""}
-${cprev}${quickBk}${((g, pl) => g || pl ? `<div class="notfit"><p>${esc(bx.none(city.city))}</p>${g}${pl}</div>` : "")(gymLink(city.id, city.slug, L, city.city), poolLink(city.id, city.slug, L, city.city))}
+${cprev}${quickBk}<a class="top23" href="#">↑ ${esc({
+		en: "Back to top",
+		es: "Volver arriba",
+		de: "Nach oben",
+		fr: "Haut de page",
+		it: "Torna su",
+		pt: "Voltar ao topo",
+		da: "Til toppen"
+	}[L] ?? "Back to top")}</a>${((g, pl) => g || pl ? `<div class="notfit"><p>${esc(bx.none(city.city))}</p>${g}${pl}</div>` : "")(gymLink(city.id, city.slug, L, city.city), poolLink(city.id, city.slug, L, city.city))}
 <div class="sticky">${bks(value, "t3city-s") ? `<a class="btn coral" href="${esc(bks(value, "t3city-s"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="value" data-p="booking-sticky">★ ${esc(t.checkPrice)}</a>` : ""}</div>
 <nav class="sticky3" aria-label="${esc(bx.quick)}">${hs.map((h) => bks(h, "t3city-s3") ? `<a class="${catKey(h)}" href="${esc(bks(h, "t3city-s3"))}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(city.slug)}" data-cat="${catKey(h)}" data-p="booking-sticky3"><span>${esc(label(h, L))}</span><b data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></b></a>` : "").join("")}</nav>`;
 	const words23 = body.replace(/<(script|style|svg|code|form|nav)[^>]*>[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter((w) => /\p{L}{2,}/u.test(w)).length;
@@ -168527,7 +169130,7 @@ async function tileFor(c, h, L, extra = "") {
 	const bkT = bookingLink(h, void 0, void 0, "t3list", L);
 	const bx = bkx(L);
 	const tile = `<a class="tile ${catKey(h)}" href="${P(L, hasHp ? `/hotel/${hs}` : "/" + c.slug)}">${img ? `<img src="${esc(img)}" alt="${esc(h.name)}, ${esc(cityName(c, L))}" width="480" height="300" loading="lazy" referrerpolicy="no-referrer"${fbAttr([...(h.gallery ?? []).map((g) => g.src).filter((s) => s && s !== img).slice(0, 3), `/api/img/${c.id}/small`])}>` : ""}<div><strong>${esc(h.name)}</strong>${esc(cityName(c, L))}, ${esc(countryName(c, L))} · ${esc(label(h, L))} · ${scoreL(h.booking?.score, L)}/10${h.booking?.count ? ` (${intL(h.booking.count, L)})` : ""} · ${moneyL(h.offer?.nightly, L)}${extra}</div></a>`;
-	return bkT ? `<div class="tilew">${tile}<a class="bkb" href="${esc(bkT)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(c.slug)}" data-cat="${catKey(h)}" data-p="booking-list" aria-label="${esc(bx.aria(h.name, [h.booking?.stars ? bx.stars(h.booking.stars) : "", label(h, L)].filter(Boolean).join(", ")))}">${esc(h.offer?.nightly ? T$1[L].checkPrice : bx.avail)}<span aria-hidden="true"> ↗</span></a></div>` : tile;
+	return bkT ? `<div class="tilew">${tile}<a class="bkb" href="${esc(bkT)}" rel="sponsored nofollow noopener" target="_blank" data-t="check_availability" data-city="${esc(c.slug)}" data-cat="${catKey(h)}" data-p="booking-list" aria-label="${esc(bx.aria(h.name, [h.booking?.stars ? bx.stars(h.booking.stars) : "", label(h, L)].filter(Boolean).join(", ")))}">${esc(h.offer?.nightly ? T$2[L].checkPrice : bx.avail)}<span aria-hidden="true"> ↗</span></a></div>` : tile;
 }
 function countryIntro(rows, cname, L) {
 	if (L !== "en" && L !== "es") return "";
@@ -168636,7 +169239,7 @@ async function countryPage(cslug, L) {
 	const { byCountry } = await data();
 	const list = byCountry.get(cslug);
 	if (!list?.length) return null;
-	const t = T$1[L];
+	const t = T$2[L];
 	const cname = countryName(list[0], L);
 	const rows = await Promise.all(list.map(async (c) => ({
 		c: {
@@ -168749,7 +169352,7 @@ ${rows.filter((r) => r.d).map(({ c, d }) => `<tr><td><a href="${P(L, "/" + c.slu
 }
 async function destinationsPage(L) {
 	const { byCountry, index } = await data();
-	const t = T$1[L];
+	const t = T$2[L];
 	const countries = [...byCountry.entries()].sort((a, b) => countryName(a[1][0], L).localeCompare(countryName(b[1][0], L), L));
 	const first = /* @__PURE__ */ new Map();
 	const seen = /* @__PURE__ */ new Set();
@@ -168805,7 +169408,7 @@ async function themeRows(theme) {
 	return out;
 }
 async function listsIndex(L) {
-	const t = T$1[L];
+	const t = T$2[L];
 	const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(t.lists)}</p><h1>${esc(t.listsTitle)}<em>.</em></h1><p class="lead">${esc(t.listsLead)}</p>
 <section><ul class="grid">${THEMES.map((th) => `<li><a href="${P(L, `/lists/${th}`)}">${esc(t.themes[th].title)}</a></li>`).join("")}</ul></section>
 ${rankLinks21(L)}
@@ -168848,7 +169451,7 @@ function spaCityLinks(cs, L) {
 	return `<section><h2>${esc(h)}</h2><ul class="grid">${ok.map((c) => `<li><a href="${spaHref(c.slug, L)}">${esc(cityName(c, L))}</a></li>`).join("")}</ul><p class="note"><a href="${P(L, "/spa-hotels")}">${esc(all)} →</a></p></section>`;
 }
 async function themePage(theme, L) {
-	const t = T$1[L];
+	const t = T$2[L];
 	const th = t.themes[theme];
 	const rows = (await themeRows(theme)).slice(0, 60);
 	const tiles = await Promise.all(rows.map(({ c, h }) => tileFor(c, h, L)));
@@ -168913,7 +169516,7 @@ async function eventPage(slug, L) {
 	if (!c) return null;
 	const d = await cityData(c.id);
 	if (!d) return null;
-	const t = T$1[L];
+	const t = T$2[L];
 	const yr = evYear(ev);
 	const title = `Best hotels for ${ev.name} (${yr}): the 3 to book | Top3Hotels`;
 	const evd = nextEd(ev);
@@ -169027,7 +169630,7 @@ ${distH}
 	});
 }
 function notFoundPage(path, L, sug = []) {
-	const t = T$1[L];
+	const t = T$2[L];
 	const dym = sug.length ? `<p style="text-align:center;margin:18px 0 0;font-size:18px">${L === "es" ? "¿Quizás buscabas" : "Did you mean"} ${sug.map((c) => `<a href="${P(L, "/" + c.slug)}"><b>${esc(c.city)}</b></a>`).join(", ")}?</p>` : "";
 	return page({
 		L,
@@ -169354,7 +169957,7 @@ async function fromPage(key, L) {
 	const ap = (await airports())[key];
 	if (!ap) return null;
 	const { byId } = await data();
-	const t = T$1[L];
+	const t = T$2[L];
 	const rows = (await Promise.all(ap.dest.map(async ([id, code]) => {
 		const c = byId.get(id);
 		const d = c ? await cityData(id) : null;
@@ -169418,14 +170021,14 @@ async function homeExtra(L) {
 	const { index, byCountry } = await data();
 	const top = [...index].sort((a, b) => (b.pop ?? 0) - (a.pop ?? 0)).slice(0, 36);
 	const cs = [...byCountry.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 24);
-	return `<section><h2>${esc(hx.cities)}</h2><ul class="grid">${top.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(T$1[L].h1(cityName(c, L)))}</a></li>`).join("")}</ul></section>
+	return `<section><h2>${esc(hx.cities)}</h2><ul class="grid">${top.map((c) => `<li><a href="${P(L, "/" + c.slug)}">${esc(T$2[L].h1(cityName(c, L)))}</a></li>`).join("")}</ul></section>
 <section><h2>${esc(hx.countries)}</h2><ul class="grid">${cs.map(([k, v]) => `<li><a href="${P(L, "/country/" + k)}">${esc(countryName(v[0], L))} <span>${v.length}</span></a></li>`).join("")}</ul></section>
 <section><h2>${esc(hx.how)}</h2><ol>${hx.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol><p><a href="/how-we-choose">→</a></p></section>
 <section><h2>${esc(hx.faqH)}</h2>${hx.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>`;
 }
 async function landingPage(L) {
 	const { bySlug, byCountry } = await data();
-	const t = T$1[L];
+	const t = T$2[L];
 	const tiles = await Promise.all(POPULAR.map(async (s) => {
 		const c = bySlug.get(s);
 		const d = c ? await cityData(c.id) : null;
@@ -169519,7 +170122,7 @@ function savedPage(L) {
 		path: "/saved",
 		noindex: true,
 		langs: true,
-		body: `<p class="crumbs"><a href="${P(L, "/")}">${esc(T$1[L].home)}</a> › ${esc(y.js["saved"])}</p><h1>${esc(y.savedTitle)}<em>.</em></h1><p class="lead">${esc(y.savedLead)}</p><section style="margin-top:26px"><div class="saved" data-savedpage data-bk="${esc(bkx(L).btn)}" data-clear="${esc(CLR16[L] ?? CLR16.en)}"></div></section><section hidden data-recent><h2>${esc(y.js["recent"])}</h2><div class="chipsrow"></div></section>`
+		body: `<p class="crumbs"><a href="${P(L, "/")}">${esc(T$2[L].home)}</a> › ${esc(y.js["saved"])}</p><h1>${esc(y.savedTitle)}<em>.</em></h1><p class="lead">${esc(y.savedLead)}</p><section style="margin-top:26px"><div class="saved" data-savedpage data-bk="${esc(bkx(L).btn)}" data-clear="${esc(CLR16[L] ?? CLR16.en)}"></div></section><section hidden data-recent><h2>${esc(y.js["recent"])}</h2><div class="chipsrow"></div></section>`
 	});
 }
 async function citiesJson() {
@@ -169566,7 +170169,7 @@ async function cheapRows() {
 	return out;
 }
 async function cheapPage(L) {
-	const y = Y[L], t = T$1[L];
+	const y = Y[L], t = T$2[L];
 	const rows = (await cheapRows()).slice(0, 250);
 	const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(y.cheapNav)}</p><h1>${esc(y.cheapTitle)}<em>.</em></h1><p class="lead">${esc(y.cheapLead(rows.length))}</p>
 <div class="filters" role="group"><button type="button" data-max="0" aria-pressed="true">${esc(y.all)}</button>${[
@@ -169605,7 +170208,7 @@ async function comparePage(a, b, L) {
 	if (!ca || !cb || a === b) return null;
 	const [da, db] = await Promise.all([cityData(ca.id), cityData(cb.id)]);
 	if (!da || !db) return null;
-	const y = Y[L], t = T$1[L];
+	const y = Y[L], t = T$2[L];
 	const col = (c, d) => `<div><p class="eyebrow">${esc(countryName(c, L))}</p><h2><a href="${P(L, "/" + c.slug)}" style="color:inherit;text-decoration:none">${esc(c.city)}</a></h2>${d.hotels.map((h) => `<div class="row"><div><small>${esc(label(h, L))}</small><b>${esc(h.name)}</b><small>${esc(h.area ?? "")}</small></div><div class="pr"><b data-eur="${h.offer?.nightly ?? ""}"><span class="v">${money(h.offer?.nightly)}</span></b><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${fmtInt(h.booking?.count)}</small></div></div>`).join("")}<a class="btn ghost" style="width:100%;margin-top:10px" href="${P(L, "/" + c.slug)}">${esc(t.h1(c.city))} →</a></div>`;
 	const body = `<p class="crumbs"><a href="${P(L, "/")}">${esc(t.home)}</a> › ${esc(y.jCompare)}</p><h1>${esc(y.vsTitle(ca.city, cb.city))}<em>.</em></h1><p class="lead">${esc(y.vsLead(ca.city, cb.city))}</p><section style="margin-top:26px"><div class="vs">${col(ca, da)}${col(cb, db)}</div></section>`;
 	return page({
@@ -169623,7 +170226,7 @@ async function embedPage(slug) {
 	const c = bySlug.get(slug);
 	const d = c ? await cityData(c.id) : null;
 	if (!c || !d) return null;
-	const t = T$1.en;
+	const t = T$2.en;
 	const items = d.hotels.map((h) => {
 		const img = h.gallery?.find((g) => g.src)?.src;
 		return `<a class="h ${catKey(h)}" href="${SITE}/${c.slug}#${catKey(h)}" target="_blank" rel="noopener">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer"${fbAttr((h.gallery ?? []).map((g) => g.src).filter((s) => s && s !== img).slice(0, 3))}>` : ""}<span class="t">${esc(label(h, "en"))}</span><strong>${esc(h.name)}</strong><small>${h.booking?.score?.toFixed(1) ?? "–"}/10 · ${money(h.offer?.nightly)} ${esc(t.perNight)}</small></a>`;
@@ -170086,11 +170689,11 @@ async function hotelPage(slug, L) {
 	});
 	if (tags5?.length && !/park/i.test(fq0)) faq5.push({
 		q: h5.qPark(f.name),
-		a: tags5.includes("parking") ? h5.yes((T$1[L].tags["parking"] ?? "parking").toLowerCase()) : h5.no
+		a: tags5.includes("parking") ? h5.yes((T$2[L].tags["parking"] ?? "parking").toLowerCase()) : h5.no
 	});
 	if (tags5?.length && !/pet|mascot|haustier|animal|kæledyr/i.test(fq0)) faq5.push({
 		q: h5.qPets(f.name),
-		a: tags5.includes("pets") ? h5.yes((T$1[L].tags["pets"] ?? "pets").toLowerCase()) : h5.no
+		a: tags5.includes("pets") ? h5.yes((T$2[L].tags["pets"] ?? "pets").toLowerCase()) : h5.no
 	});
 	const faqAll = [...c.faq ?? [], ...faq5];
 	const catK = {
@@ -171023,7 +171626,7 @@ Policy: https://www.top3hotels.com/terms
 }
 var serverEntryPromise;
 async function getServerEntry() {
-	if (!serverEntryPromise) serverEntryPromise = import("./server-BHSuJFau.mjs").then((m) => m.default ?? m);
+	if (!serverEntryPromise) serverEntryPromise = import("./server-DM5EqeVr.mjs").then((m) => m.default ?? m);
 	return serverEntryPromise;
 }
 async function normalizeCatastrophicSsrResponse(response) {
