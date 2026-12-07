@@ -35,7 +35,7 @@ ARTICLES = ARTICLES + [g for g in _GUIDES if g["slug"] not in _have]
 
 BASE = "https://thesumbatimes.com"
 INDEXNOW = "7f3c1e9a5b2d4c8e9f0a1b2c3d4e5f60"   # public IndexNow key (served at /<key>.txt)
-import newsletter, seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, engage, pages_start, pages_tools, pages_photo, wow
+import newsletter, seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, engage, pages_start, pages_tools, pages_photo, wow, design
 MODULES = [seo_extra, reader_tools, pages_live, press, pages_trust, pages_hubs, pages_months, pages_geo, pages_tools, pages_start, pages_photo, wow]   # extra page modules: each has build(g) and optional SITEMAP / CSS
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 CLARITY = "z9xpaay63s"
@@ -324,7 +324,7 @@ body{padding-bottom:64px}
 THEME_JS = "<script>try{var t=localStorage.getItem('st-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>"
 
 _CSSH = []
-def css_all(): return CSS + engage.CSS + "".join("\n" + getattr(m, "CSS", "") for m in MODULES)
+def css_all(): return CSS + engage.CSS + design.CSS + "".join("\n" + getattr(m, "CSS", "") for m in MODULES)
 def css_hash():
     if not _CSSH:
         import hashlib; _CSSH.append(hashlib.sha1(css_all().encode()).hexdigest()[:10])
@@ -424,7 +424,7 @@ def footer_scripts(l):
         raw = BAL_JS + sub_js(l) + reader_tools.saved_js(l) + assistant(l) + engage.js(l) + wow.js(l) + "<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})</script>"
         js = ";\n".join(re.findall(r"<script>(.*?)</script>", raw, re.S)); htm = re.sub(r"<script>.*?</script>", "", raw, flags=re.S)
         path = f"/j.{l}.{hashlib.sha1(js.encode()).hexdigest()[:10]}.js"
-        _FJS[l] = (htm + wow.chrome_html(l) + engage.spec_rules() + f'<script src="{path}" defer></script>', path, js)
+        _FJS[l] = (htm + wow.chrome_html(l) + design.sticky(l, f"/{l}/", "".join(f'<a href="/{l}/{s_}/">{esc(sec_name(l, s_))}</a>' for s_ in NAV)) + engage.spec_rules() + f'<script src="{path}" defer></script>', path, js)
     return _FJS[l][0]
 def foot_links(l):
     rows = list(FOOT)
@@ -444,9 +444,9 @@ def essential_links(l):
 def footer(l):
     u = UI[l]; x = X[l]
     links = "".join(f'<a href="/{l}/{s}/">{esc(sec_name(l,s))}</a>' for s in NAV)
-    return f"""<div class="w"><footer><div class="links">{links}</div><div class="links l2" data-block="footguides">{essential_links(l)}</div><div class="links l2">{foot_links(l)}</div><p><b>The Sumba Times</b> · <a href="/{l}/about/">{x["about"]}</a> · <a href="/{l}/newsletter/">{newsletter.S[l]["name"]}</a> · {reader_tools.saved_link(l)} · <a href="/{l}/feed.xml">{x["rss"]}</a> · <a href="https://sumbasecrets.com/{l}/">Sumba Secrets: {SS_LAB[l]}</a> · <a href="mailto:{CONTACT}">{CONTACT}</a><br>
-{pages_trust.trust_footer_links(l)}<br>
-<a href="https://ecobeachcity.com/" rel="noopener">{u["published_by"]}</a>. {u["disclosure"]}<br>© {NOW.year} The Sumba Times</p></footer></div>{footer_scripts(l)}</body></html>"""
+    paper = f'<a href="/{l}/about/">{x["about"]}</a><a href="/{l}/newsletter/">{newsletter.S[l]["name"]}</a>{reader_tools.saved_link(l)}<a href="/{l}/feed.xml">{x["rss"]}</a>{pages_trust.trust_footer_links(l)}<a href="https://sumbasecrets.com/{l}/">Sumba Secrets: {SS_LAB[l]}</a><a href="mailto:{CONTACT}">{CONTACT}</a>'
+    legal = f'<a href="https://ecobeachcity.com/" rel="noopener">{u["published_by"]}</a>. {u["disclosure"]}<br>© {NOW.year} The Sumba Times'
+    return f"""<div class="w">{design.footer(l, f"/{l}/", links, x["guides_t"], essential_links(l), foot_links(l), paper, legal)}</div>{footer_scripts(l)}</body></html>"""
 
 def picture(a, l, sizes="(max-width: 820px) 100vw, 760px", eager=False, cap=True):
     im = img_of(a)
