@@ -27,6 +27,18 @@ for _w in ("tanjung", "sabana", "warung", "bemo", "ojek", "bukit", "danau", "kai
     SRC["kbbi_" + _w] = ["KBBI daring: " + _w, "https://kbbi.web.id/" + _w]
 
 TERMS = []
+_GD = {}
+def _gd(t, l):
+    """First sentence of a term's definition, for the hover note on glossary links."""
+    import html as _html
+    k = (t["slug"], l)
+    if k not in _GD:
+        d = re.sub(r"<[^>]+>", "", t["def"][l]).strip()
+        m = re.match(r"(.+?[.!?])(\s|$)", d)
+        x = m.group(1) if m else d
+        if len(x) > 170: x = x[:167].rsplit(" ", 1)[0] + "…"
+        _GD[k] = _html.escape(x, quote=True)
+    return _GD[k]
 def term(slug, name, rx, see, src, en, es, id, aka=None, pron=None, nolink=()):
     """name: str or {lang: str}; rx: regex (str or {lang: str}) that finds the term in our texts; see: item slugs listed first;
     en/es/id: (definition, explanation with paragraphs separated by newlines); nolink: languages where the word is too ordinary to link."""
@@ -696,7 +708,7 @@ CSS = """.hub h1{margin:.2em 0 .35em}.hub .lead{font-size:19px;line-height:1.55}
 .gmeta{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:14px 0;font-family:Inter,Arial,sans-serif;font-size:15px}.gmeta dt{color:var(--muted)}.gmeta dd{margin:0}.gmeta small{color:var(--muted)}
 .gl-g{margin:26px 0 0}.gl-g h2{border-top:3px solid var(--ink);padding-top:8px;font-size:22px}.gl-l{list-style:none;padding:0;margin:0}.gl-l li{border-bottom:1px solid var(--line);padding:12px 0}.gl-l a{font-weight:700;font-size:19px;text-decoration:none}.gl-l p{margin:.25em 0 0}
 .gl-used ul,.gl-more ul{padding-left:20px}.gl-used li{margin:.3em 0}.gl-more ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.gl-more a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none;color:var(--ink);font-family:Inter,Arial,sans-serif;font-size:14px}.gl-more a:hover{border-color:var(--accent);color:var(--accent)}
-a.gl{text-decoration:underline dotted;text-underline-offset:3px}
+a.gl{text-decoration:underline dotted;text-underline-offset:3px}@media(hover:hover){a.gl[data-d]{position:relative}a.gl[data-d]:hover::after,a.gl[data-d]:focus-visible::after{content:attr(data-d);position:absolute;left:0;bottom:calc(100% + 7px);z-index:5;width:max-content;max-width:min(330px,60vw);background:var(--ink);color:var(--bg);font:400 13.5px/1.42 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:8px 11px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.22);white-space:normal;text-align:left;text-decoration:none;pointer-events:none}}@media print{a.gl[data-d]::after{display:none!important}}
 .bi{border-top:1px solid var(--line);padding:18px 0 6px}.bi h2{margin:0 0 .1em;font-size:25px}.bi h2 .n{font-family:Inter,Arial,sans-serif;font-size:14px;color:var(--muted);margin-right:6px}.bi h2 a{text-decoration:none}.bi .where{font-family:Inter,Arial,sans-serif;font-size:14px;color:var(--muted);margin:0 0 .5em}
 .bi dl{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:3px 14px;margin:10px 0;font-family:Inter,Arial,sans-serif;font-size:14.5px}.bi dt{color:var(--muted)}.bi dd{margin:0}.bi .go{font-family:Inter,Arial,sans-serif;font-size:15px}
 .hub-l{list-style:none;padding:0;margin:14px 0}.hub-l li{border-bottom:1px solid var(--line);padding:12px 0}.hub-l a{font-weight:700;font-size:20px;text-decoration:none}.hub-l small{font-family:Inter,Arial,sans-serif;color:var(--muted);margin-left:6px}.hub-l p{margin:.25em 0 0}
@@ -806,7 +818,7 @@ def glossary_links(g, html_, l, skip=None, limit=5):
             if not part or part.startswith("<"): continue
             m = _GRX[k].search(part)
             if m:
-                parts[i] = part[:m.start()] + f'<a class="gl" href="{href}">{m.group(1)}</a>' + part[m.end():]
+                parts[i] = part[:m.start()] + f'<a class="gl" href="{href}" data-d="{_gd(t, l)}">{m.group(1)}</a>' + part[m.end():]
                 n += 1; html_ = "".join(parts); break
     return html_
 
