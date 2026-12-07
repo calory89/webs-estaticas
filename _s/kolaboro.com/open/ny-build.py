@@ -52,6 +52,21 @@ for l in open(RAW):
     if not u or u < 3 or r.get('withdrawal_flag') not in (None, '0', 0): continue
     if r.get('job_status') in ('9',) : continue
     rows.append(r)
+# p56: DOB NOW filings (jobs filed from 2020 on the new system), mapped to the same fields
+NOWMAP = {'LOC Issued': 'SIGNED OFF', 'CO Issued': 'CO ISSUED', 'Approved': 'PLAN EXAM - APPROVED', 'Permit Entire': 'PERMIT ISSUED - ENTIRE JOB/WORK', 'Permit Issued': 'PERMIT ISSUED - ENTIRE JOB/WORK'}
+NOW = os.path.join(os.path.dirname(RAW), 'dobnow.jsonl')
+if os.path.exists(NOW):
+    for l in open(NOW):
+        q = json.loads(l)
+        u = fi(q.get('proposed_dwelling_units'))
+        if not u or u < 3 or 'Withdrawn' in (q.get('filing_status') or ''): continue
+        stt = NOWMAP.get(q.get('filing_status'), 'IN REVIEW')
+        rows.append({'job__': (q.get('job_filing_number') or '').split('-')[0], 'borough': (q.get('borough') or '').upper(), 'house__': q.get('house_no'), 'street_name': q.get('street_name'),
+                     'block': q.get('block'), 'lot': q.get('lot'), 'bin__': q.get('bin'), 'bbl': q.get('bbl'), 'job_status_descrp': stt, 'pre__filing_date': q.get('filing_date'),
+                     'approved': q.get('approved_date'), 'fully_permitted': q.get('first_permit_date'), 'signoff_date': q.get('current_status_date') if stt in ('SIGNED OFF', 'CO ISSUED') else None,
+                     'proposed_no_of_stories': q.get('proposed_no_of_stories'), 'proposed_height': q.get('proposed_height'), 'proposed_dwelling_units': q.get('proposed_dwelling_units'),
+                     'owner_s_business_name': q.get('owner_s_business_name'), 'owner_type': q.get('owner_type'), 'gis_latitude': q.get('latitude'), 'gis_longitude': q.get('longitude'),
+                     'gis_nta_name': q.get('nta'), 'total_construction_floor_area': q.get('total_construction_floor_area'), '_now': True})
 best = {}
 for r in rows:
     k = (r.get('bin__') or '').strip()
@@ -90,7 +105,7 @@ for k, (fdte, r) in sorted(best.items(), key=lambda x: x[0]):
            'lot': (r.get('lot') or '').lstrip('0') or None, 'bin': (r.get('bin__') or '').strip() or None, 'u': fi(r.get('proposed_dwelling_units')), 'fl': fi(r.get('proposed_no_of_stories')),
            'ht': fi(r.get('proposed_height')), 'area': fi(r.get('total_construction_floor_area')), 'occ': r.get('proposed_occupancy'), 'zone': r.get('zoning_dist1'),
            'st': r.get('job_status_descrp'), 'own': biz, 'ot': (r.get('owner_type') or '').title() or None, 'np': r.get('non_profit') == 'Y' or None,
-           'lm': r.get('landmarked') == 'Y' or None, 'le': r.get('little_e') == 'Y' or None, 'rd': TODAY.isoformat()}
+           'lm': r.get('landmarked') == 'Y' or None, 'now': r.get('_now') or None, 'le': r.get('little_e') == 'Y' or None, 'rd': TODAY.isoformat()}
     for kk, v in dates.items():
         if v and v.year > 1950: rec[kk] = v.isoformat()
     if la and ln and 40.4 < la < 41 and -74.3 < ln < -73.6: rec['ge'] = [round(la, 5), round(ln, 5)]

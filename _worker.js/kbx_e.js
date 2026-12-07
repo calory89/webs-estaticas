@@ -194,6 +194,8 @@ import { TOOLS5 } from './kbx_fl.js';   // p55: florida_condo
 TOOLS.push(...TOOLS5);
 import { TOOLS6 } from './kbx_ny.js';   // p55: new_york_building
 TOOLS.push(...TOOLS6);
+import { TOOLS7 } from './kbx_au.js';   // p56: nsw_strata
+TOOLS.push(...TOOLS7);
 const TOOL_NAMES = TOOLS.map(t => t.name);
 function argErr(msg) { const e = new Error(msg); e.arg = true; return e; }
 function str(a, k, max) { const v = a[k]; if (v === undefined || v === null || v === '') return null; if (typeof v !== $q.d || v.length > (max || 60)) throw argErr(k + $q.C + (max || 60) + $q.D); return v.trim(); }
@@ -204,8 +206,8 @@ if (a === undefined || a === null) a = {};
 if (typeof a !== $q.H || Array.isArray(a)) throw argErr($q.I);
 const known = (TOOLS.find(t => t.name === name).inputSchema.properties) || {};
 const extra = Object.keys(a).filter(k => !(k in known)); if (extra.length) throw argErr($q.J + extra.join(', '));
-if (TOOLS2.some(t => t.name === name) || TOOLS3.some(t => t.name === name) || TOOLS4.some(t => t.name === name) || TOOLS5.some(t => t.name === name) || TOOLS6.some(t => t.name === name)) {
-const r = TOOLS6.some(t => t.name === name) ? await (await import('./kbx_ny.js')).mcpTool6(env, name, a) : TOOLS5.some(t => t.name === name) ? await (await import('./kbx_fl.js')).mcpTool5(env, name, a) : TOOLS4.some(t => t.name === name) ? await (await import('./kbx_rg2.js')).mcpTool4(env, name, a, (await import('./kbx_rg.js')).rgGet) : TOOLS3.some(t => t.name === name) ? await (await import('./kbx_n37u.js')).mcpTool3(env, name, a) : await mcpTool(env, name, a);
+if (TOOLS2.some(t => t.name === name) || TOOLS3.some(t => t.name === name) || TOOLS4.some(t => t.name === name) || TOOLS5.some(t => t.name === name) || TOOLS6.some(t => t.name === name) || TOOLS7.some(t => t.name === name)) {
+const r = TOOLS7.some(t => t.name === name) ? await (await import('./kbx_au.js')).mcpTool7(env, name, a) : TOOLS6.some(t => t.name === name) ? await (await import('./kbx_ny.js')).mcpTool6(env, name, a) : TOOLS5.some(t => t.name === name) ? await (await import('./kbx_fl.js')).mcpTool5(env, name, a) : TOOLS4.some(t => t.name === name) ? await (await import('./kbx_rg2.js')).mcpTool4(env, name, a, (await import('./kbx_rg.js')).rgGet) : TOOLS3.some(t => t.name === name) ? await (await import('./kbx_n37u.js')).mcpTool3(env, name, a) : await mcpTool(env, name, a);
 if (!r) throw argErr($q.K);
 if (r.err) throw argErr(r.err);
 if (r.status === 404) return [{ status: 404, local: true, body: JSON.stringify(r.body, null, 1), source: r.source || $q.L }];
