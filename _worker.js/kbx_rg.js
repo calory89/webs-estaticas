@@ -33,6 +33,8 @@ const slugM = m => encodeURIComponent(String(m).toLowerCase().replace(/\s+/g, '-
 const row = (k, v) => v ? '<tr><th scope="row">' + esc(k) + '</th><td>' + v + '</td></tr>' : '';
 const months = (a, b) => { const x = new Date(a + 'T00:00:00Z'), y = new Date(b + 'T00:00:00Z'); return Math.round((y - x) / 2629800000); };
 export function rgPage(x, slug, rel) {
+  let doneBad = '';   // p61: a certificate date after the day we read the register is a typing error there (one record says 2103): shown as written, never counted from
+  if (x.done && x.done > (x.rd || new Date().toISOString().slice(0, 10))) { doneBad = x.done; x = Object.assign({}, x, { done: null }); }
   const url = ORIGIN + '/projects/' + slug + '/', cur = x.cur || 'MYR';
   const st = x.st === 'abandoned' ? 'abandoned (KPKT list of abandoned projects)' : x.st === 'completed' ? 'completed' + (x.cert ? ', certificate of ' + (x.cert === 'CCC' ? 'completion and compliance (CCC)' : 'fitness for occupation (CFO)') : '') : esc(x.st || '');
   let gap = '';
@@ -48,7 +50,7 @@ export function rgPage(x, slug, rel) {
     row('Developer', esc(x.dv || '') + (x.dvp && x.dvp !== x.dv ? ' (part of ' + esc(x.dvp) + ')' : '')) + row('Location', esc(x.ar)) + row('Status on the register', st) +
     row('Units', x.u ? String(x.u) + (types ? ' (' + types + ')' : '') : types) + row('Listed prices', x.pmin ? money(x.pmin, cur) + (x.pmax && x.pmax !== x.pmin ? ' to ' + money(x.pmax, cur) : '') : '') +
     row('Advertising and sales permit', x.pm ? esc(x.pm) + (x.pa ? ' (' + fd(x.pa) + ' to ' + fd(x.pb) + ')' : '') : '') + row('Sale and purchase agreement', x.spa ? esc(x.spa) + ({ 'Jadual G': ' (statutory form for landed homes)', 'Jadual H': ' (statutory form for strata homes)', 'Jadual I': ' (statutory form, Sabah or Sarawak)', 'Jadual J': ' (statutory form, Sabah or Sarawak)' }[x.spa] || '') : '') +
-    row('Possession date in the agreement', x.vp ? fd(x.vp) + (x.vpx ? ' (extended)' : '') : '') + row('Completion certificate', x.done ? fd(x.done) + (x.cert ? ' (' + esc(x.cert) + ')' : '') : '') +
+    row('Possession date in the agreement', x.vp ? fd(x.vp) + (x.vpx ? ' (extended)' : '') : '') + row('Completion certificate', x.done ? fd(x.done) + (x.cert ? ' (' + esc(x.cert) + ')' : '') : doneBad ? fd(doneBad) + ' as written on the register. That date is in the future, so it is likely a typing error on the register and nothing on this page is counted from it.' : '') +
     row('Construction progress', x.prog != null ? esc(String(x.prog)) + '% (KPKT 7(f) report)' : '') + '</tbody></table>';
   const flags = (x.fl || []).length ? '<div class="kflag" role="note"><h2>On the record</h2><ul>' + x.fl.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul></div>' : '';
   // p54 (6 Dec 2026): everything else the register shows for this project
@@ -71,6 +73,7 @@ export function rgPage(x, slug, rel) {
   const dvn = String(x.dv || '').replace(/\bSdn\.?\s*Bhd\.?$/i, 'Sdn Bhd').replace(/\bBhd\.$/i, 'Bhd').replace(/\.$/, ''), H = (() => { let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; })();
   const gm = x.vp && x.done ? Math.round((Date.parse(x.done) - Date.parse(x.vp)) / 2630016000) : null;
   const onTime = x.st === 'abandoned' ? 'No. The register lists ' + esc(x.n) + ' as abandoned' + (x.u ? ', with ' + x.u + ' units' : '') + '.'
+    : doneBad ? 'The register lists ' + esc(x.n) + ' as completed, but the certificate date it shows (' + fd(doneBad) + ') is in the future. That is a typing error on the register, so the gap cannot be counted.'
     : gm == null ? 'The register gives ' + (x.done ? 'a completion certificate dated ' + fd(x.done) : 'no completion certificate yet') + (x.vp ? ' and a possession date of ' + fd(x.vp) : '') + ', so the gap cannot be counted.'
     : gm >= 1 ? 'Not by the agreed date. The completion certificate (' + fd(x.done) + ') came ' + gm + ' month' + (gm === 1 ? '' : 's') + ' after the possession date in the sale and purchase agreement (' + fd(x.vp) + (x.vpx ? ', already an extended date' : '') + ').'
     : 'Yes. The completion certificate (' + fd(x.done) + ') is dated ' + (gm <= -1 ? (-gm) + ' month' + (gm === -1 ? '' : 's') + ' before' : 'in the same month as') + ' the possession date in the sale and purchase agreement (' + fd(x.vp) + ')' + (x.vpx ? ', although that date had been extended once' : '') + '.';
@@ -134,11 +137,12 @@ export async function rgIndex(env, key) {
   const L = await aj(env, 'm/' + m[1] + '.json'); if (!L || !Array.isArray(L.rows)) return null;
   const pages = Math.max(1, Math.ceil(L.rows.length / PER)); if (pg > pages) return null;
   const base = '/projects/registry-' + m[1], url = ORIGIN + base + (pg > 1 ? '-' + pg : '') + '/';
-  const rows = L.rows.slice((pg - 1) * PER, pg * PER);
-  const nav = pages > 1 ? '<nav class="pager" aria-label="Pages">' + Array.from({ length: pages }, (_, i) => i + 1).map(i => i === pg ? '<b aria-current="page">' + i + '</b>' : '<a href="' + base + (i > 1 ? '-' + i : '') + '/">' + i + '</a>').join(' ') + '</nav>' : '';
-  const flt = '<p><label>Filter this page <input type="search" id="rgf" placeholder="Project, area or developer" oninput="var q=this.value.toLowerCase();document.querySelectorAll(\'#rgt tbody tr\').forEach(function(r){r.hidden=q&&r.textContent.toLowerCase().indexOf(q)<0})"></label></p>';
+  const T0 = new Date().toISOString().slice(0, 10), badD = r => r[4] && r[4] > T0;   // p61: rows whose certificate date is in the future (a typing error on the register) go last
+  const rows = (L.rows.some(badD) ? L.rows.filter(r => !badD(r)).concat(L.rows.filter(badD)) : L.rows).slice((pg - 1) * PER, pg * PER);
+  const nav = pages > 1 ? '<nav class="pager" aria-label="Pages">' + ((pg > 1 ? '<a rel="prev" class="pg-step" href="' + base + (pg > 2 ? '-' + (pg - 1) : '') + '/">‹</a> ' : '') + Array.from({ length: pages }, (_, i) => i + 1).filter(i => pages <= 12 || i === 1 || i === pages || Math.abs(i - pg) <= 2 || i % 10 === 0).map((i, k, a) => (k && i - a[k - 1] > 1 ? '<span class="pg-gap" aria-hidden="true">…</span> ' : '') + (i === pg ? '<b aria-current="page">' + i + '</b>' : '<a href="' + base + (i > 1 ? '-' + i : '') + '/">' + i + '</a>')).join(' ') + (pg < pages ? ' <a rel="next" class="pg-step" href="' + base + '-' + (pg + 1) + '/">›</a>' : '')) + '</nav>' : '';
+  const flt = '';   // p61: the inline oninput filter never ran under the CSP (script-src-attr 'none'); the table tools filter (p59) does the job
   const tbl = flt + '<table class="kfacts" id="rgt"><thead><tr><th>Project</th><th>Area</th><th>Status</th><th>Certificate</th><th>Developer</th></tr></thead><tbody>' +
-    rows.map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + esc(r[2] || '') + '</td><td>' + esc(r[3] || '') + '</td><td>' + (r[4] ? fd(r[4]) : '') + '</td><td>' + esc(r[5] || '') + '</td></tr>').join('') + '</tbody></table>';
+    rows.map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + esc(r[2] || '') + '</td><td>' + esc(r[3] || '') + '</td><td>' + (r[4] ? fd(r[4]) + (badD(r) ? ' (as written on the register)' : '') : '') + '</td><td>' + esc(r[5] || '') + '</td></tr>').join('') + '</tbody></table>';
   const t = 'Housing projects in ' + hit[0] + ' from the official register' + (pg > 1 ? ', page ' + pg : '');
   const body = '<h1>' + esc(t) + '</h1><p class="lead">' + L.rows.length.toLocaleString('en-US') + ' housing projects in ' + esc(hit[0]) + ' from ' + esc(I.source) + ', read ' + read + '. Newest completion certificate first.' + (pages > 1 ? ' Page ' + pg + ' of ' + pages + '.' : '') + '</p>' + nav + tbl + nav +
     '<p><a href="/projects/registry/">All registry markets</a> · <a href="/m/' + slugM(hit[0]) + '/">' + esc(hit[0]) + ' market page</a></p>';

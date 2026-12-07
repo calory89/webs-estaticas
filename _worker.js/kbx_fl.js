@@ -24,7 +24,7 @@ export async function flGet(env, slug) {
   return b && b.d ? b.d[slug] || null : null;
 }
 const SRC = 'https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/public-records/';
-const nav = '<p class="k-small"><a href="/projects/florida-condos/">Florida condos home</a> · <a href="/m/miami/">Miami market</a> · <a href="/check/">Check a project before you pay</a></p>';
+const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/florida-condos/">Florida condos home</a><a href="/m/miami/">Miami market</a><a href="/check/">Check a project before you pay</a><a href="/compare/registers/">Compare buildings</a></nav>';
 const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
 
 export async function flPage(env, x, slug) {
@@ -83,7 +83,7 @@ export async function flIndex(env, key) {
   const C = await aj(env, 'c/' + cs + '.json'); if (!C) return null;
   const pages = Math.max(1, Math.ceil(C.rows.length / PER)); if (pg > pages) return null;
   const base = '/projects/florida-condos-' + cs, url = ORIGIN + base + (pg > 1 ? '-' + pg : '') + '/';
-  const navp = pages > 1 ? '<nav class="pager" aria-label="Pages">' + Array.from({ length: pages }, (_, i) => i + 1).map(i => i === pg ? '<b aria-current="page">' + i + '</b>' : '<a href="' + base + (i > 1 ? '-' + i : '') + '/">' + i + '</a>').join(' ') + '</nav>' : '';
+  const navp = pages > 1 ? '<nav class="pager" aria-label="Pages">' + ((pg > 1 ? '<a rel="prev" class="pg-step" href="' + base + (pg > 2 ? '-' + (pg - 1) : '') + '/">‹</a> ' : '') + Array.from({ length: pages }, (_, i) => i + 1).filter(i => pages <= 12 || i === 1 || i === pages || Math.abs(i - pg) <= 2 || i % 10 === 0).map((i, k, a) => (k && i - a[k - 1] > 1 ? '<span class="pg-gap" aria-hidden="true">…</span> ' : '') + (i === pg ? '<b aria-current="page">' + i + '</b>' : '<a href="' + base + (i > 1 ? '-' + i : '') + '/">' + i + '</a>')).join(' ') + (pg < pages ? ' <a rel="next" class="pg-step" href="' + base + '-' + (pg + 1) + '/">›</a>' : '')) + '</nav>' : '';
   const t = 'Condominiums in ' + c.name + ' County, Florida' + (pg > 1 ? ', page ' + pg : '');
   const body = '<h1>' + esc(t) + '</h1><p class="lead">' + num(c.n) + ' condominiums with ' + num(c.units) + ' units on the state register; ' + num(c.over30) + ' with declarations 30 or more years old; ' + num(c.delinquent) + ' associations delinquent with state fees.' + (pages > 1 ? ' Page ' + pg + ' of ' + pages + ', by city.' : '') + '</p>' + nav + navp +
     '<div class="ktable-wrap"><table class="kfacts"><thead><tr><th>Condominium</th><th>City</th><th>Units</th><th>Recorded</th><th>Status</th></tr></thead><tbody>' + C.rows.slice((pg - 1) * PER, pg * PER).map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + esc(r[2] || '') + '</td><td>' + (r[3] ? num(r[3]) : '') + '</td><td>' + esc(r[4] || '') + '</td><td>' + esc(r[5] || '') + '</td></tr>').join('') + '</tbody></table></div>' + navp;

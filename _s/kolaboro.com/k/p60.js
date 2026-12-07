@@ -13,6 +13,7 @@
     nl: { chart: 'Als grafiek', table: 'Als tabel', expand: 'Volledig scherm', close: 'Sluiten', more: 'Alles tonen', less: 'Minder tonen', cite: 'Bronvermelding kopiëren', citeOk: 'Bronvermelding gekopieerd', md: 'Kopiëren als Markdown', units: 'Eenheden wisselen', found: 'Gevonden op deze pagina', prevS: 'Vorige sectie', nextS: 'Volgende sectie', txt: 'Tekstgrootte', total: 'Totaal', avg: 'Gemiddelde', print: 'Deze tabel afdrukken', mapIt: 'Openen in een kaart', copied: 'Gekopieerd' },
     ru: { chart: 'Показать график', table: 'Показать таблицу', expand: 'Во весь экран', close: 'Закрыть', more: 'Показать все', less: 'Свернуть', cite: 'Копировать ссылку на источник', citeOk: 'Скопировано', md: 'Копировать как Markdown', units: 'Сменить единицы', found: 'Найдено на странице', prevS: 'Предыдущий раздел', nextS: 'Следующий раздел', txt: 'Размер текста', total: 'Итого', avg: 'Среднее', print: 'Печать таблицы', mapIt: 'Открыть на карте', copied: 'Скопировано' },
     zh: { chart: '显示图表', table: '显示表格', expand: '全屏', close: '关闭', more: '显示全部', less: '收起', cite: '复制引用', citeOk: '引用已复制', md: '复制为 Markdown', units: '切换单位', found: '在本页找到', prevS: '上一节', nextS: '下一节', txt: '文字大小', total: '合计', avg: '平均', print: '打印此表', mapIt: '在地图中打开', copied: '已复制' },
+    ms: { chart: 'Papar sebagai carta', table: 'Papar sebagai jadual', expand: 'Skrin penuh', close: 'Tutup', more: 'Papar semua', less: 'Papar kurang', cite: 'Salin petikan', citeOk: 'Petikan disalin', md: 'Salin sebagai Markdown', units: 'Tukar unit', found: 'Ditemui di halaman ini', prevS: 'Bahagian sebelumnya', nextS: 'Bahagian seterusnya', txt: 'Saiz teks', total: 'Jumlah', avg: 'Purata', print: 'Cetak jadual ini', mapIt: 'Buka dalam peta', copied: 'Disalin' },
     ar: { chart: 'عرض كرسم بياني', table: 'عرض كجدول', expand: 'ملء الشاشة', close: 'إغلاق', more: 'عرض الكل', less: 'عرض أقل', cite: 'نسخ الاقتباس', citeOk: 'تم نسخ الاقتباس', md: 'نسخ بصيغة Markdown', units: 'تبديل الوحدات', found: 'موجود في هذه الصفحة', prevS: 'القسم السابق', nextS: 'القسم التالي', txt: 'حجم النص', total: 'المجموع', avg: 'المتوسط', print: 'طباعة هذا الجدول', mapIt: 'فتح في خريطة', copied: 'تم النسخ' }
   };
   var L = T[lang] || T.en;
@@ -21,7 +22,9 @@
   function toast(m) { var b = D.querySelector('.kp-toast'); if (!b) { b = el('div', { cls: 'kp-toast', role: 'status', 'aria-live': 'polite' }); D.body.appendChild(b); } b.textContent = m; b.classList.add('on'); clearTimeout(b._t); b._t = setTimeout(function () { b.classList.remove('on'); }, 1800); }
   function copy(t, m) { if (navigator.clipboard && W.isSecureContext) navigator.clipboard.writeText(t).then(function () { toast(m || L.copied); }); }
   function num(s) { s = String(s || '').replace(/[\s,  $€£%]|RM|MYR/g, '').replace(/^−/, '-'); return /^-?\d+(\.\d+)?$/.test(s) ? parseFloat(s) : null; }
-  function tbar(tb) { var p = tb.closest('.ktable-wrap') || tb, b = p.previousElementSibling; if (b && b.classList.contains('kp-tbar')) return b; b = el('div', { cls: 'kp-tbar' }); p.parentNode.insertBefore(b, p); return b; }
+  function tbar(tb, create) { var p = tb.closest('.ktable-wrap') || tb, b = p.previousElementSibling; if (b && b.classList.contains('kp-tbar')) return b; if (!create) return null; b = el('div', { cls: 'kp-tbar' }); p.parentNode.insertBefore(b, p); return b; }
+  function tmenu(tb) { var b = tbar(tb); return b ? b.querySelector('.kp-tpanel') : null; }   // the "Table tools" menu p59 builds on tables of six rows or more
+  function isYearTable(tb) { var rows = [].slice.call(tb.tBodies[0].rows); return rows.length >= 3 && rows.every(function (r) { return r.cells[0] && /^(19|20)\d\d$/.test(r.cells[0].textContent.trim()); }); }
   function btn(txt, f) { var b = el('button', { type: 'button', cls: 'kp-tbtn' }, txt); b.addEventListener('click', f); return b; }
   var tables = [].filter.call(main.querySelectorAll('table'), function (t) { return t.tHead && t.tBodies[0] && !t.closest('.ka, .kp-noenh, dialog'); });
 
@@ -43,22 +46,22 @@
         box.innerHTML = svg + '</svg><figcaption>' + cols.map(function (c, k) { return '<button type="button" class="kp-ser' + (k === j ? ' on' : '') + '" data-j="' + k + '"><span class="kp-key s' + k + '"></span>' + heads[c] + '</button>'; }).join(' ') + '</figcaption>'; }
       draw(0); box.addEventListener('click', function (e) { var t = e.target.closest('.kp-ser'); if (t) draw(+t.dataset.j); });
       var host = tb.closest('.ktable-wrap') || tb; host.parentNode.insertBefore(box, host.nextSibling);
-      var b = btn(L.chart, function () { var show = box.hidden; box.hidden = !show; host.hidden = show; b.textContent = show ? L.table : L.chart; }); tbar(tb).appendChild(b);
+      var b = btn(L.chart, function () { var show = box.hidden; box.hidden = !show; host.hidden = show; b.textContent = show ? L.table : L.chart; }); var tb0 = tbar(tb, true); tb0.insertBefore(b, tb0.querySelector('.kp-tmenu'));
     });
   });
 
   /* 7 to 9: wide tables get "Full screen" (7) in a dialog that keeps sorting and filtering (8) and returns the table to its place on close (9) */
   safe(function () {
     tables.forEach(function (tb) { var host = tb.closest('.ktable-wrap') || tb; if (tb.tHead.rows[0].cells.length < 6 && tb.tBodies[0].rows.length < 25) return;
-      tbar(tb).appendChild(btn(L.expand, function () { var dlg = el('dialog', { cls: 'kp-full' }), ph = D.createComment('kp'), x = btn(L.close, function () { dlg.close(); }); host.parentNode.insertBefore(ph, host); dlg.appendChild(x); dlg.appendChild(host); D.body.appendChild(dlg); dlg.addEventListener('close', function () { ph.parentNode.insertBefore(host, ph); ph.remove(); dlg.remove(); }); dlg.showModal(); })); });
+      var mn = tmenu(tb); if (!mn) return; mn.appendChild(btn(L.expand, function () { var dlg = el('dialog', { cls: 'kp-full' }), ph = D.createComment('kp'), x = btn(L.close, function () { dlg.close(); }); host.parentNode.insertBefore(ph, host); dlg.appendChild(x); dlg.appendChild(host); D.body.appendChild(dlg); dlg.addEventListener('close', function () { ph.parentNode.insertBefore(host, ph); ph.remove(); dlg.remove(); }); dlg.showModal(); })); });
   });
 
   /* 10 copy any table as Markdown (for notes, GitHub and AI assistants) */
-  safe(function () { tables.forEach(function (tb) { if (tb.tBodies[0].rows.length < 3) return; tbar(tb).appendChild(btn(L.md, function () { var rows = [].filter.call(tb.rows, function (r) { return !r.hidden; }).map(function (r) { return '| ' + [].map.call(r.cells, function (c) { return c.textContent.replace(/[↕↑↓]/g, '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim(); }).join(' | ') + ' |'; }); rows.splice(1, 0, '|' + rows[0].split(' | ').map(function () { return ' --- '; }).join('|') + '|'); copy(rows.join('\n')); })); }); });
+  safe(function () { tables.forEach(function (tb) { var mn = tmenu(tb); if (!mn) return; mn.appendChild(btn(L.md, function () { var rows = [].filter.call(tb.rows, function (r) { return !r.hidden; }).map(function (r) { return '| ' + [].map.call(r.cells, function (c) { return c.textContent.replace(/[↕↑↓]/g, '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim(); }).join(' | ') + ' |'; }); rows.splice(1, 0, '|' + rows[0].split(' | ').map(function () { return ' --- '; }).join('|') + '|'); copy(rows.join('\n')); })); }); });
 
   /* 11 and 12: numeric tables with 3 to 60 rows show a total and an average for money and count columns, under the table, never in it */
   safe(function () {
-    tables.forEach(function (tb) { var rows = [].slice.call(tb.tBodies[0].rows); if (rows.length < 3 || rows.length > 60) return; var heads = [].map.call(tb.tHead.rows[0].cells, function (c) { return c.textContent.replace(/[↕↑↓]/g, '').trim(); });
+    tables.forEach(function (tb) { var rows = [].slice.call(tb.tBodies[0].rows); if (rows.length < 3 || rows.length > 60 || !isYearTable(tb)) return; var heads = [].map.call(tb.tHead.rows[0].cells, function (c) { return c.textContent.replace(/[↕↑↓]/g, '').trim(); });
       var out = []; heads.forEach(function (hd, c) { if (!c || !/(billed|paid|due|units|lots|projects|fees|amount|price|total)/i.test(hd) || /median|average|%|year|rank|index|gap/i.test(hd)) return; var vs = rows.map(function (r) { return r.cells[c] ? num(r.cells[c].textContent) : null; }); if (vs.some(function (v) { return v == null; })) return; var s = vs.reduce(function (a, b) { return a + b; }, 0), nf = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 }); out.push(hd + ': ' + L.total.toLowerCase() + ' ' + nf.format(s) + ', ' + L.avg.toLowerCase() + ' ' + nf.format(s / vs.length)); });
       if (!out.length) return; var p = el('p', { cls: 'kp-sum' }, out.join(' · ')); var host = tb.closest('.ktable-wrap') || tb; host.parentNode.insertBefore(p, host.nextSibling); });
   });
@@ -110,7 +113,7 @@
   safe(function () { var a = main.querySelector('a[href*="openstreetmap.org/?mlat"], a[href*="google.com/maps?q="]'); if (!a || main.querySelector('.kp-geo') || !/Android|iPhone|iPad/.test(navigator.userAgent)) return; var m = /(?:mlat=|q=)(-?\d+\.\d+)[,&](?:mlon=)?(-?\d+\.\d+)/.exec(a.href); if (!m) return; var g = el('a', { cls: 'kp-geo', href: (/iPhone|iPad/.test(navigator.userAgent) ? 'https://maps.apple.com/?ll=' + m[1] + ',' + m[2] + '&q=' : 'geo:' + m[1] + ',' + m[2] + '?q=' + m[1] + ',' + m[2]) }, L.mapIt); a.parentNode.insertBefore(D.createTextNode(' · '), a.nextSibling); a.parentNode.insertBefore(g, a.nextSibling.nextSibling); });
 
   /* 29 print just one table: the rest of the page is hidden while printing */
-  safe(function () { tables.forEach(function (tb) { if (tb.tBodies[0].rows.length < 8) return; tbar(tb).appendChild(btn(L.print, function () { var host = tb.closest('.ktable-wrap') || tb; host.classList.add('kp-printonly'); H.classList.add('kp-printing'); W.print(); setTimeout(function () { host.classList.remove('kp-printonly'); H.classList.remove('kp-printing'); }, 500); })); }); });
+  safe(function () { tables.forEach(function (tb) { var mn = tmenu(tb); if (!mn || tb.tBodies[0].rows.length < 8) return; mn.appendChild(btn(L.print, function () { var host = tb.closest('.ktable-wrap') || tb; host.classList.add('kp-printonly'); H.classList.add('kp-printing'); W.print(); setTimeout(function () { host.classList.remove('kp-printonly'); H.classList.remove('kp-printing'); }, 500); })); }); });
 
   /* 30 links to projects you have already opened are marked (uses the recently viewed list kept in this browser) */
   safe(function () { var seen = {}; try { (JSON.parse(localStorage.getItem('kp-recent') || '[]') || []).forEach(function (x) { seen[x.p] = 1; }); } catch (e) { } [].forEach.call(main.querySelectorAll('a[href^="/projects/"]'), function (a) { if (seen[a.getAttribute('href')]) a.classList.add('kp-seen'); }); });

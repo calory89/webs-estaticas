@@ -22,7 +22,7 @@ export async function auGet(env, slug) {
   return b && b.d ? b.d[slug] || null : null;
 }
 const SRC = 'https://portal.spatial.nsw.gov.au/server/rest/services/StrataHub/MapServer/0';
-const nav = '<p class="k-small"><a href="/projects/sydney-strata/">NSW strata home</a> · <a href="/check/">Check a project before you pay</a></p>';
+const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/sydney-strata/">NSW strata home</a><a href="/check/">Check a project before you pay</a><a href="/compare/registers/">Compare buildings</a></nav>';
 const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
 export function auPage(x, slug) {
   const url = ORIGIN + '/projects/' + slug + '/', nm = esc(x.n), recent = (x.reg || '') >= '2018';
@@ -67,7 +67,7 @@ export async function auIndex(env, key) {
   const C = await aj(env, 'l/' + gs + '.json'); if (!C) return null;
   const pages = Math.max(1, Math.ceil(C.rows.length / PER)); if (pg > pages) return null;
   const base = '/projects/sydney-strata-' + gs, url = ORIGIN + base + (pg > 1 ? '-' + pg : '') + '/';
-  const navp = pages > 1 ? '<nav class="pager" aria-label="Pages">' + Array.from({ length: pages }, (_, i) => i + 1).map(i => i === pg ? '<b aria-current="page">' + i + '</b>' : '<a href="' + base + (i > 1 ? '-' + i : '') + '/">' + i + '</a>').join(' ') + '</nav>' : '';
+  const navp = pages > 1 ? '<nav class="pager" aria-label="Pages">' + ((pg > 1 ? '<a rel="prev" class="pg-step" href="' + base + (pg > 2 ? '-' + (pg - 1) : '') + '/">‹</a> ' : '') + Array.from({ length: pages }, (_, i) => i + 1).filter(i => pages <= 12 || i === 1 || i === pages || Math.abs(i - pg) <= 2 || i % 10 === 0).map((i, k, a) => (k && i - a[k - 1] > 1 ? '<span class="pg-gap" aria-hidden="true">…</span> ' : '') + (i === pg ? '<b aria-current="page">' + i + '</b>' : '<a href="' + base + (i > 1 ? '-' + i : '') + '/">' + i + '</a>')).join(' ') + (pg < pages ? ' <a rel="next" class="pg-step" href="' + base + '-' + (pg + 1) + '/">›</a>' : '')) + '</nav>' : '';
   const t = 'Strata buildings in ' + g.name + ', NSW' + (pg > 1 ? ', page ' + pg : '');
   const body = '<h1>' + esc(t) + '</h1><p class="lead">' + num(g.n) + ' strata schemes, ' + num(g.lots) + ' lots; median age ' + g.median_age + ' years.' + (pages > 1 ? ' Page ' + pg + ' of ' + pages + ', by suburb.' : '') + '</p>' + nav + navp +
     '<div class="ktable-wrap"><table class="kfacts"><thead><tr><th>Building</th><th>Suburb</th><th>Lots</th><th>Registered</th><th>Plan</th></tr></thead><tbody>' + C.rows.slice((pg - 1) * PER, pg * PER).map(r => '<tr><td><a href="/projects/' + esc(r[0]) + '/">' + esc(r[1]) + '</a></td><td>' + esc(r[2] || '') + '</td><td>' + num(r[3]) + '</td><td>' + esc(r[4] || '') + '</td><td>' + esc(r[5]) + '</td></tr>').join('') + '</tbody></table></div>' + navp;

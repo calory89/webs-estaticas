@@ -158,8 +158,8 @@ export async function handle(req, u, env, ctx, shell) {
 }
 
 // The block added at the end of /business/ (English): segments, products, pilot.
-const BIZ_BLOCK = '<section class="kbiz-more"><h2>The trust infrastructure for international property</h2><p>Banks, insurers, portals, platforms and AI assistants can check a project before they lend, insure, list, fund or answer. Pick your team:</p><ul class="kbiz-t">' +
-  Object.entries(SEG).map(([k, s]) => '<li><a href="/business/' + k + '/"><b>' + esc(s.nav) + '</b></a></li>').join('') + '</ul><p><a href="/business/products/">Products and what works today</a> · <a href="/business/pilot/">Free pilot on real data</a> · <a href="/transparency-index/2026-q4/">Transparency Index Q4 2026</a></p></section>';
+const BIZ_BLOCK = '<section class="sec kbiz-more"><div class="wrap"><h2>The trust infrastructure for international property</h2><p>Banks, insurers, portals, platforms and AI assistants can check a project before they lend, insure, list, fund or answer. Pick your team:</p><ul class="kbiz-t">' +
+  Object.entries(SEG).map(([k, s]) => '<li><a href="/business/' + k + '/"><b>' + esc(s.nav) + '</b></a></li>').join('') + '</ul><p><a href="/business/products/">Products and what works today</a> · <a href="/business/pilot/">Free pilot on real data</a> · <a href="/transparency-index/2026-q4/">Transparency Index Q4 2026</a></p></div></section>';
 export async function bizAppend(res) {
   return new HTMLRewriter().on('main', { element(e) { e.append(BIZ_BLOCK, { html: true }); } }).transform(res);
 }

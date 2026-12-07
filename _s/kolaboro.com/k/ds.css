@@ -935,10 +935,10 @@ a.k-src:hover{color:var(--k-sea);border-bottom-color:currentColor}
 .kgen table.kfacts tbody tr:hover>*{background:var(--k-brand-soft)}
 /* 9 tabular figures in tables, stats and prices */
 table,.hp-t,.price,.kti-stat b,.tile b{font-variant-numeric:tabular-nums}
-/* 10 numbers do not wrap mid-figure */
-.kgen td:has(>b:only-child),.kgen td:not(:first-child){white-space:nowrap}
+/* 10 numbers do not wrap mid-figure (p61: only cells the table script marks as numbers; text columns wrap again) */
+.kgen td.kp-num,.kwrap td.kp-num,.ktable-wrap td.kp-num{white-space:nowrap}
 /* 11 first column sticks while a wide table scrolls on mobile */
-@media (max-width:820px){.kgen table.kfacts td:first-child,.kgen table.kfacts th:first-child{position:sticky;left:0;background:var(--k-surface);z-index:1}}
+@media (max-width:820px){.kgen table.kfacts thead~tbody td:first-child,.kgen table.kfacts thead th:first-child{position:sticky;inset-inline-start:0;background:var(--k-surface);z-index:1;max-width:46vw;box-shadow:1px 0 0 var(--k-line)}.kgen table.kfacts thead th:first-child{background:var(--k-sunken);z-index:2}}
 /* 12 scroll shadows show there is more table to the side */
 .ktable-wrap{background:linear-gradient(90deg,var(--k-surface) 30%,transparent) left/40px 100% no-repeat local,linear-gradient(270deg,var(--k-surface) 30%,transparent) right/40px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(14,26,43,.14),transparent) left/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(14,26,43,.14),transparent) right/12px 100% no-repeat scroll;border-radius:10px;margin:16px 0 24px}
 /* 13 thin scrollbars on side-scrolling rows */
@@ -1195,3 +1195,44 @@ a.kp-seen{text-decoration-style:dotted}a.kp-seen::before{content:"\2713\00a0";co
 @media print{html.kp-printing body *{visibility:hidden}html.kp-printing .kp-printonly,html.kp-printing .kp-printonly *{visibility:visible}html.kp-printing .kp-printonly{position:absolute;top:0;left:0;width:100%}}
 @media print{.kp-chart:not([hidden]){break-inside:avoid}.kp-more{display:none}}
 .kp-ser{all:unset;cursor:pointer;font-size:var(--k-fs-xs);color:var(--k-muted);padding:3px 8px;border-radius:6px;margin-inline-end:6px}.kp-ser.on{color:var(--k-ink);background:var(--k-sunken);font-weight:600}.kp-ser:focus-visible{outline:2px solid var(--k-brand)}
+
+/* ==== p61 (7 Dec 2026): fixes found in the page-by-page review, forms, table tools menu, compact pager ==== */
+/* data tables: the first column keeps a readable width; text columns wrap; key-value tables never scroll sideways */
+.kgen table.kfacts thead~tbody td:first-child,.ktable-wrap>table thead~tbody td:first-child{min-width:min(11.5em,44vw)}
+.kgen table.kfacts tbody th{text-align:start;font-weight:600;color:var(--k-muted);background:var(--k-sunken);width:38%;vertical-align:top}
+@media (max-width:820px){main table.kfacts:not(:has(thead)){display:table;width:100%;table-layout:fixed}main table.kfacts:not(:has(thead)) td,main table.kfacts:not(:has(thead)) th{overflow-wrap:anywhere}}
+.kgen table.kfacts:not(:has(thead)){max-width:760px}
+/* table tools: one quiet menu instead of a row of buttons */
+.kp-tmenu{position:relative;margin-inline-start:auto}
+.kp-tmenu-b::after{content:"";display:inline-block;margin-inline-start:7px;border:4px solid transparent;border-top-color:currentColor;border-bottom:0;vertical-align:2px}
+.kp-tmenu-b[aria-expanded=true]{border-color:var(--k-brand);color:var(--k-brand)}
+.kp-tpanel{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:30;background:var(--k-surface);border:1px solid var(--k-line);border-radius:12px;box-shadow:0 14px 36px rgba(14,26,43,.18);padding:6px;display:grid;gap:2px;min-width:210px}
+.kp-tpanel[hidden]{display:none}
+.kp-tpanel .kp-tbtn{border:0;background:transparent;display:flex;align-items:center;text-align:start;min-height:40px;border-radius:8px;width:100%;font-size:var(--k-fs-sm);font-weight:500;color:var(--k-ink)}
+.kp-tpanel .kp-tbtn:hover,.kp-tpanel .kp-tbtn:focus-visible{background:var(--k-sunken);color:var(--k-brand)}
+.kp-tbar{position:relative}
+@media (pointer:coarse){.kp-tbtn{min-height:42px;padding:0 14px}.kp-tfilter{min-height:44px}.kp-cp{min-height:32px;padding:2px 10px}}
+/* chips: the page you are on */
+.kchips>a[aria-current]{background:var(--k-ink);border-color:var(--k-ink);color:var(--k-paper)}
+/* compact pager */
+nav.pager{align-items:center}nav.pager .pg-gap{color:var(--k-faint);padding:0 2px}nav.pager .pg-step{font-size:1.15em;font-weight:600}
+@media (pointer:coarse){nav.pager a,nav.pager b{min-width:42px;min-height:42px}}
+/* forms on tool pages (register search, delay base rate, developer comparison, late-delivery calculator) */
+.kform{display:grid;gap:14px;max-width:600px;margin:20px 0 24px;padding:clamp(16px,2.5vw,24px);border:1px solid var(--k-line);border-radius:14px;background:var(--k-surface);box-shadow:0 1px 2px rgba(14,26,43,.04)}
+.kform p{margin:0;max-width:none}
+.kform label{display:grid;gap:6px;font-weight:600;font-size:var(--k-fs-sm);color:var(--k-ink-2)}
+.kform input:not([type=hidden]):not([type=checkbox]):not([type=radio]),.kform select{min-height:46px;border:1px solid var(--k-line-2);border-radius:10px;padding:0 12px;font:inherit;font-weight:400;font-size:var(--k-fs-md);background:var(--k-paper);color:var(--k-ink);width:100%;box-sizing:border-box}
+.kform input:focus-visible,.kform select:focus-visible{outline:0;border-color:var(--k-brand);box-shadow:0 0 0 4px var(--k-brand-soft)}
+.kform .btn{min-height:46px;justify-self:start}
+.kform[role=search] p{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.kform[role=search] label{flex:1 1 240px}.kform[role=search] select{flex:0 1 170px;width:auto}
+.kform+div[aria-live]:not(:empty){border-inline-start:3px solid var(--k-brand);padding:2px 0 2px 18px;margin:0 0 24px;max-width:900px}
+.kform+div[aria-live] .lead{margin:0 0 8px}
+/* buttons: one disabled look, one busy look, and no text selection on double tap */
+.btn[disabled],.k-btn[disabled],.kp-tbtn[disabled],button[disabled].btn-hi{opacity:.55;cursor:not-allowed;box-shadow:none;transform:none}
+.btn,.k-btn,.kp-tbtn{user-select:none;-webkit-tap-highlight-color:transparent}
+.btn[aria-busy=true]{position:relative;color:transparent!important;pointer-events:none}
+.btn[aria-busy=true]::after{content:"";position:absolute;inset:0;margin:auto;width:18px;height:18px;border:2px solid var(--k-on-brand);border-inline-end-color:transparent;border-radius:50%;animation:kp61sp .7s linear infinite}
+@keyframes kp61sp{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.btn[aria-busy=true]::after{animation-duration:2s}}
+.kgen .btn+.btn,.kcta .btn+.btn{margin-inline-start:8px}
+@media (max-width:480px){.kgen p>.btn,.kcta>.btn{display:flex;width:100%;justify-content:center;margin:8px 0 0!important;box-sizing:border-box}}
