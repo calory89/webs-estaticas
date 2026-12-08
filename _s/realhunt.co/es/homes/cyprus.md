@@ -1,6 +1,6 @@
 Título: Viviendas en venta en Chipre (4, desde 130.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/cyprus
-Actualizado: 2026-12-07
+Actualizado: 2026-12-08
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Viviendas en venta en Chipre
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [La más barata130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 19 días en RealHuntComunidad 108 euros al mes](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
-- [Más metros por el dinero187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 17 días en RealHunt](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Mejor notaNueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 10 días en RealHunt](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [La más barata130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 20 días en RealHuntComunidad 108 euros al mes](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Más metros por el dinero187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 18 días en RealHunt](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
 
 RealHunt tiene hoy 4 viviendas en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 187.000 € (2.527 €/m²), frente a 99.900 € (909 €/m²) de las 1641 viviendas de RealHunt en 39 países.
 ¿Puedes comprar aquí? Lee esto primero
@@ -45,16 +45,16 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 8 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/cyprus/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Cyprus)
 
-- [Nota 90Nueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 9 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 56 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
-- [Nota 83130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 19 días en RealHuntComunidad 108 euros al mesUn apartamento de dos dormitorios de reventa con escritura de propiedad en un complejo bien mantenido en Mazotos, un pueblo costero al sudoeste de…](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
-- [Nota 82187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 17 días en RealHuntUna casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada.](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Nota 90Nueva130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 10 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 57 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
+- [Nota 83130.000 €Apartamento amueblado de dos dormitorios con escritura de propiedad y piscina compartidaMazotos, Larnaca70 m² · 2 dorm. · 1.857 €/m² · 20 días en RealHuntComunidad 108 euros al mesUn apartamento de dos dormitorios de reventa con escritura de propiedad en un complejo bien mantenido en Mazotos, un pueblo costero al sudoeste de…](https://realhunt.co/es/deal/cy-mazotos-2-bed-pool-130k-477874)
+- [Nota 82187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 18 días en RealHuntUna casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada.](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
 
 ### Compara las 4 viviendas, de más barata a más cara
 
@@ -152,4 +152,4 @@ Estos anuncios proceden de rightmove.co.uk (2), cy.green-acres.com (1), green-ac
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chipre](https://realhunt.co/es/sitemap/cyprus)
 
 ---
-Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-08). Licencia CC BY 4.0: se puede citar con un enlace a la página.

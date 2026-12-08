@@ -21,9 +21,9 @@
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 6547,
+  "with_lastmod": 6551,
   "redirects": 3190,
-  "moved_stubs": 468
+  "moved_stubs": 470
  },
  "failures": [],
  "groups": {
@@ -139,7 +139,7 @@
    "pages": 484,
    "indexable": 484,
    "noindex": 0,
-   "median_words": 1887,
+   "median_words": 1888,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -364,7 +364,7 @@
    "pages": 484,
    "indexable": 484,
    "noindex": 0,
-   "median_words": 2155,
+   "median_words": 2159,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -823,7 +823,7 @@
    "pages": 588,
    "indexable": 588,
    "noindex": 0,
-   "median_words": 1588,
+   "median_words": 1589,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1161,7 +1161,7 @@
  "json_ld": {
   "notes": {
    "pages with JSON-LD changed": 6965,
-   "RealEstateListing: availability left out (advert not confirmed)": 582,
+   "RealEstateListing: availability left out (advert not confirmed)": 562,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1210,7 +1210,7 @@
    "places": {
     "pages": 1114,
     "twins": 1114,
-    "words": 981722,
+    "words": 981697,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1244,14 +1244,14 @@
    "checked": 7836,
    "indexable": 6967,
    "max_depth": 3,
-   "titles_changed_since_last_build": 62,
+   "titles_changed_since_last_build": 36,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2180,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 18,
+   "keyword_stuffing": 20,
    "year_in_title": 2,
    "near_identical_pages": 569,
-   "title_changed_twice_in_28_days": 43,
+   "title_changed_twice_in_28_days": 5,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1304,17 +1304,19 @@
     "/ecobeachcity (39 words)"
    ],
    "keyword_stuffing": [
-    "/es/homes/denmark/page/8: \"copenhague apartamento\" 28 times, 11% of the words",
+    "/es/homes/denmark/page/13: \"dormitorios bien\" 13 times, 6% of the words",
+    "/es/homes/denmark/page/8: \"copenhague apartamento\" 27 times, 10% of the words",
     "/es/homes/france/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/7: \"dormitorios con jardín\" 16 times, 11% of the words",
     "/es/homes/france/page/9: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 19 times, 9% of the words",
-    "/homes/denmark/page/10: \"bedroom house\" 24 times, 13% of the words",
-    "/homes/denmark/page/11: \"bedroom house\" 30 times, 16% of the words",
-    "/homes/denmark/page/12: \"bedroom house\" 26 times, 14% of the words",
-    "/homes/denmark/page/13: \"bedroom house\" 29 times, 16% of the words",
+    "/homes/denmark/page/10: \"bedroom house\" 25 times, 13% of the words",
+    "/homes/denmark/page/11: \"bedroom house\" 27 times, 15% of the words",
+    "/homes/denmark/page/12: \"bedroom house\" 27 times, 15% of the words",
+    "/homes/denmark/page/13: \"bedroom house\" 28 times, 16% of the words",
     "/homes/denmark/page/14: \"bedroom house\" 24 times, 13% of the words",
-    "/homes/denmark/page/9: \"bedroom house\" 22 times, 11% of the words",
+    "/homes/denmark/page/7: \"bedroom house\" 13 times, 7% of the words",
+    "/homes/denmark/page/9: \"bedroom house\" 14 times, 7% of the words",
     "/homes/france/page/2: \"house with garden\" 12 times, 10% of the words",
     "/homes/france/page/3: \"house with garden\" 11 times, 9% of the words",
     "/homes/france/page/4: \"house with garden\" 10 times, 8% of the words",
@@ -1371,47 +1373,11 @@
     "... 529 more"
    ],
    "title_changed_twice_in_28_days": [
-    "/cheap-houses/by-the-sea: Houses by the sea (184, from €15,322) · RealHunt",
-    "/cheap-houses/near-valencia: Cheap homes for sale within 100 km of Valencia (11)",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (1231, from €7,400) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-spain: Homes over 80 m² in Spain (98, from €39,000) · RealHunt",
-    "/cheap-houses/quiet-location-in-spain: Cheap homes away from motorways and railways in Spain (74)",
-    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (787, from €10,240)",
-    "/cheap-houses/with-a-terrace-in-spain: Houses with a terrace or balcony in Spain (124) · RealHunt",
-    "/cheap-houses/with-garden: Houses with a garden (785, from €17,158) · RealHunt",
-    "/cheap-houses/with-garden-in-spain: Houses with a garden in Spain (44, from €60,000) · RealHunt",
-    "/cheap-houses/with-pool: Houses with a pool (123, from €19,910) · RealHunt",
-    "/cheap-houses/with-pool-in-spain: Homes with a pool in Spain (40, from €91,000) · RealHunt",
-    "/es/cheap-houses/by-the-sea: Casas junto al mar en venta (184, desde 15.322 €) · RealHunt",
-    "/es/cheap-houses/near-valencia: Viviendas baratas en venta a menos de 100 km de Valencia",
-    "/es/cheap-houses/over-80-sqm: Casas de más de 80 m² en venta (1231, desde 7.400 €)",
-    "/es/cheap-houses/over-80-sqm-in-spain: Viviendas de más de 80 m² en venta en España (98) · RealHunt",
-    "/es/cheap-houses/quiet-location-in-spain: Casas lejos de autopistas y vías de tren en España (74)",
-    "/es/cheap-houses/with-a-terrace: Casas con terraza o balcón en venta (787, desde 10.240 €)",
-    "/es/cheap-houses/with-a-terrace-in-spain: Casas con terraza o balcón en venta en España (124)",
-    "/es/cheap-houses/with-garden: Casas con jardín en venta (785, desde 17.158 €) · RealHunt",
-    "/es/cheap-houses/with-garden-in-spain: Casas con jardín en venta en España (44, desde 60.000 €)",
-    "/es/cheap-houses/with-pool: Casas con piscina en venta (123, desde 19.910 €) · RealHunt",
-    "/es/cheap-houses/with-pool-in-spain: Viviendas con piscina en venta en España (40) · RealHunt",
-    "/es/homes: Casas en venta por país: 1.641 viviendas en 39 países",
-    "/es/homes/spain/2-bedroom: Viviendas de 2 dormitorios en venta en España (50)",
-    "/es/homes/spain: Casas en venta en España (161, desde 39.000 €) · RealHunt",
-    "/es/homes/spain/page/2: Casas en venta en España (161, desde 39.000 €): página 2",
-    "/es/homes/spain/page/3: Casas en venta en España (161, desde 39.000 €): página 3",
-    "/es/homes/spain/page/4: Casas en venta en España (161, desde 39.000 €): página 4",
-    "/es/homes/spain/page/5: Casas en venta en España (161, desde 39.000 €): página 5",
-    "/es/homes/spain/page/6: Casas en venta en España (161, desde 39.000 €): página 6",
-    "/es/homes/spain/under-200000: Casas en venta en España por menos de 200.000 € (151)",
-    "/es/homes/spain/valencian-community: Viviendas en venta en la Comunidad Valenciana (44)",
-    "/es/homes/spain/valencian-community/under-200000: Casas en la Comunidad Valenciana por menos de 200.000 € (39)",
-    "/homes: Homes for sale by country: 1641 homes in 39 countries",
-    "/homes/spain/2-bedroom: 2-bedroom homes for sale in Spain (50, from €49,000)",
-    "/homes/spain: Houses for sale in Spain (161, from €39,000) · RealHunt",
-    "/homes/spain/page/2: Houses for sale in Spain (161, from €39,000): page 2",
-    "/homes/spain/page/3: Houses for sale in Spain (161, from €39,000): page 3",
-    "/homes/spain/page/4: Houses for sale in Spain (161, from €39,000): page 4",
-    "/homes/spain/page/5: Houses for sale in Spain (161, from €39,000): page 5",
-    "... 3 more"
+    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (676, from €7,400)",
+    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (958, from €7,400)",
+    "/cheap-houses/under-50000-pounds: Cheap homes for sale under £50,000 (307, from €7,400)",
+    "/es/cheap-houses/under-100000-pounds: Viviendas baratas en venta por menos de 100.000 libras (958)",
+    "/es/cheap-houses/under-50000-pounds: Viviendas baratas en venta por menos de 50.000 libras (307)"
    ]
   },
   "depth": {
@@ -1484,7 +1450,7 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 19.4,
-     "html_raw_kb": 83.5,
+     "html_raw_kb": 83.6,
      "jsonld_kb": 4.7,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
@@ -1540,8 +1506,8 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 2724,
-     "over": 650,
+     "pages": 2726,
+     "over": 653,
      "biggest": [
       {
        "path": "/es/homes/denmark",
@@ -1549,11 +1515,11 @@
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 151.7
+       "kb": 151.5
       },
       {
        "path": "/es/homes/france/under-100000",
-       "kb": 150.8
+       "kb": 150.9
       },
       {
        "path": "/es/homes/france/4-bedroom/under-150000",
@@ -1568,7 +1534,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 632,
+     "over": 629,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1580,15 +1546,15 @@
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 127.3
+       "kb": 127.4
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-france",
-       "kb": 126.5
+       "kb": 126.4
       },
       {
-       "path": "/ru/homes/greece",
-       "kb": 125.5
+       "path": "/ru/homes/united-states",
+       "kb": 125.6
       }
      ]
     },

@@ -1,6 +1,6 @@
 Title: Houses for sale in Thailand (5, from €24,089) · RealHunt
 URL: https://realhunt.co/homes/thailand
-Updated: 2026-12-07
+Updated: 2026-12-08
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Thailand
@@ -11,9 +11,9 @@ List last changed 6 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€26,4312-storey house in Na Yai Am, ChanthaburiNa Yai Am, Chanthaburi348 m² · 2 bed · €76/m² · 1 day on RealHunt](https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2)
-- [CheapestNew€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 1 day on RealHunt](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
-- [Most space for the moneyNew€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 9 days on RealHunt](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Best scoreNew€26,4312-storey house in Na Yai Am, ChanthaburiNa Yai Am, Chanthaburi348 m² · 2 bed · €76/m² · 2 days on RealHunt](https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2)
+- [CheapestNew€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 2 days on RealHunt](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
+- [Most space for the moneyNew€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 10 days on RealHunt](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
 
 RealHunt lists 5 houses for sale in Thailand today, priced from €24,089 to €139,500. The cheapest costs €24,089: [Single-storey house with 300 m² of living space in Saraphi, Chiang Mai](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv), in Khua Mung (300 m², 2 bedrooms). The median price is €60,392 (€431/m²), against €99,900 (€909/m²) for the 1641 homes on RealHunt in 39 countries.
 Can you buy here? Read this first
@@ -45,17 +45,17 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 8 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 5 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Thailand)
 
-- [Score 94New€26,4312-storey house in Na Yai Am, ChanthaburiNa Yai Am, Chanthaburi348 m² · 2 bed · €76/m² · 1 day on RealHuntA two-storey detached house in the Ua-Athorn Na Yai Am project in Chanthaburi province, with 2 bedrooms, 1 bathroom, a kitchen, a hall and parking…](https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2)
-- [Score 94New€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 1 day on RealHuntA single-storey detached house with 300 m² of usable area in Khua Mung, Saraphi, Chiang Mai, on a plot of about 437 m², with 2 bedrooms and a…](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
-- [Score 94New€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 9 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
-- [Score 92New€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 9 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
-- [Score 84€139,500Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 bed · €1,641/m² · 17 days on RealHuntCommunity fee not statedAn 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab…](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
+- [Score 94New€26,4312-storey house in Na Yai Am, ChanthaburiNa Yai Am, Chanthaburi348 m² · 2 bed · €76/m² · 2 days on RealHuntA two-storey detached house in the Ua-Athorn Na Yai Am project in Chanthaburi province, with 2 bedrooms, 1 bathroom, a kitchen, a hall and parking…](https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2)
+- [Score 94New€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 2 days on RealHuntA single-storey detached house with 300 m² of usable area in Khua Mung, Saraphi, Chiang Mai, on a plot of about 437 m², with 2 bedrooms and a…](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
+- [Score 94New€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 10 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [Score 92New€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 10 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Score 84€139,500Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 bed · €1,641/m² · 18 days on RealHuntCommunity fee not statedAn 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab…](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
 
 ### Compare the 5 homes, cheapest first
 
@@ -149,4 +149,4 @@ These listings come from green-acres.fr (4), th.green-acres.com (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Thailand](https://realhunt.co/sitemap/thailand)
 
 ---
-Source: https://realhunt.co/homes/thailand (RealHunt, 2026-12-07). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/thailand (RealHunt, 2026-12-08). Licence CC BY 4.0: quote it with a link to the page.

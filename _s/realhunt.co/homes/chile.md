@@ -1,6 +1,6 @@
 Title: Houses for sale in Chile (3, from €63,980) · RealHunt
 URL: https://realhunt.co/homes/chile
-Updated: 2026-12-07
+Updated: 2026-12-08
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Chile
@@ -29,15 +29,15 @@ Median size
 Top score
 92
 
-Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 8 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Chile)
 
-- [Score 92New€63,980Wooden country house with a pool deck on 5,000 m²Valle Quepilcho, Valparaíso265 m² · 1 bed · €241/m² · 1 day on RealHuntA wooden country house of about 265 m² with land of about 5,000 m² in Valle Quepilcho near Melosilla, Valparaíso region, in a quiet, nature-filled…](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61)
-- [Score 91New€88,4635-bedroom house with two terraces and garden on a 480 m² plot in Colina, north of SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 bed · €553/m² · 4 days on RealHuntA 160 m² house on a large 480 m² plot in Villa El Olivar, Colina, 200 m from the Los Libertadores road.](https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6)
-- [Score 89New€105,455Move-in ready 3-bedroom house with pool and valley viewsLimache, Valparaíso Region126 m² · 3 bed · €837/m² · 9 days on RealHuntMove-in ready house of 126 m2 with 3 bedrooms and 2 bathrooms, including an en-suite main bedroom.](https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k)
+- [Score 92New€63,980Wooden country house with a pool deck on 5,000 m²Valle Quepilcho, Valparaíso265 m² · 1 bed · €241/m² · 2 days on RealHuntA wooden country house of about 265 m² with land of about 5,000 m² in Valle Quepilcho near Melosilla, Valparaíso region, in a quiet, nature-filled…](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61)
+- [Score 91New€88,4635-bedroom house with two terraces and garden on a 480 m² plot in Colina, north of SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 bed · €553/m² · 5 days on RealHuntA 160 m² house on a large 480 m² plot in Villa El Olivar, Colina, 200 m from the Los Libertadores road.](https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6)
+- [Score 89New€105,455Move-in ready 3-bedroom house with pool and valley viewsLimache, Valparaíso Region126 m² · 3 bed · €837/m² · 10 days on RealHuntMove-in ready house of 126 m2 with 3 bedrooms and 2 bathrooms, including an en-suite main bedroom.](https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -94,4 +94,4 @@ These listings come from green-acres.fr (2), cl.green-acres.com (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Chile](https://realhunt.co/sitemap/chile)
 
 ---
-Source: https://realhunt.co/homes/chile (RealHunt, 2026-12-07). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/chile (RealHunt, 2026-12-08). Licence CC BY 4.0: quote it with a link to the page.

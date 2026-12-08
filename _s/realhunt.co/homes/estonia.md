@@ -1,6 +1,6 @@
 Title: Houses for sale in Estonia (6, from €35,000) · RealHunt
 URL: https://realhunt.co/homes/estonia
-Updated: 2026-12-07
+Updated: 2026-12-08
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Estonia
@@ -11,9 +11,9 @@ List last changed 6 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 4 days on RealHunt](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
-- [CheapestNew€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 1 day on RealHunt](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
-- [Most space for the moneyNew€49,0001930s log house with a sauna by Lake PeipusNina, Peipsiääre152 m² · €322/m² · 1 day on RealHunt](https://realhunt.co/deal/ee-nina-house-49k-kq6p)
+- [Best scoreNew€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 5 days on RealHunt](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
+- [CheapestNew€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 2 days on RealHunt](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
+- [Most space for the moneyNew€49,0001930s log house with a sauna by Lake PeipusNina, Peipsiääre152 m² · €322/m² · 2 days on RealHunt](https://realhunt.co/deal/ee-nina-house-49k-kq6p)
 
 RealHunt lists 6 houses for sale in Estonia today, priced from €35,000 to €98,000. The cheapest costs €35,000: [Characterful house with a 2,200 m² garden near the lake in Puka](https://realhunt.co/deal/ee-puka-house-35k-a8ow), in Puka (134 m², 1 bedroom). The median price is €54,000 (€324/m²), against €99,900 (€909/m²) for the 1641 homes on RealHunt in 39 countries.
 
@@ -35,7 +35,7 @@ Median size
 Top score
 93
 
-Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 8 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,12 +43,12 @@ Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Estonia)
 
-- [Score 93New€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 4 days on RealHuntA 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake.](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
-- [Score 92New€39,900Old log house with a sauna on 0.8 hectaresÕruste, Valga123 m² · 3 bed · €324/m² · 1 day on RealHuntA country home on a well-kept 0.8-hectare plot in Õruste, with an old log house, a sauna, a greenhouse and outbuildings, fruit trees, flowers and…](https://realhunt.co/deal/ee-oruste-house-40k-zbi9)
-- [Score 92New€98,000Stone farmhouse with fireplace, sauna house and 7,235 m² of land on SaaremaaTammese, Saaremaa213 m² · 2 bed · €460/m² · 4 days on RealHuntA 1995 stone house on a historic farmstead (first records from 1699) on the quiet Tagamõisa peninsula of Saaremaa island.](https://realhunt.co/deal/ee-tammese-house-98k-ryco)
-- [Score 91New€79,000Two-storey family house with garden and well, 550 m from the centre of Suure-JaaniSuure-Jaani, Viljandimaa197 m² · €401/m² · 4 days on RealHuntA two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools…](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75)
-- [Score 91New€49,0001930s log house with a sauna by Lake PeipusNina, Peipsiääre152 m² · €322/m² · 1 day on RealHuntA log house built in the 1930s and kept largely in its original form in Nina village, right by Lake Peipus, on a 2,465 m² plot with a separate 16…](https://realhunt.co/deal/ee-nina-house-49k-kq6p)
-- [Score 90New€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 1 day on RealHuntA characterful 134 m² house with 4 rooms in the quiet small town of Puka near Otepää, on a 2,192 m² plot with plenty of privacy and greenery and a…](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
+- [Score 93New€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 5 days on RealHuntA 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake.](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
+- [Score 92New€39,900Old log house with a sauna on 0.8 hectaresÕruste, Valga123 m² · 3 bed · €324/m² · 2 days on RealHuntA country home on a well-kept 0.8-hectare plot in Õruste, with an old log house, a sauna, a greenhouse and outbuildings, fruit trees, flowers and…](https://realhunt.co/deal/ee-oruste-house-40k-zbi9)
+- [Score 92New€98,000Stone farmhouse with fireplace, sauna house and 7,235 m² of land on SaaremaaTammese, Saaremaa213 m² · 2 bed · €460/m² · 5 days on RealHuntA 1995 stone house on a historic farmstead (first records from 1699) on the quiet Tagamõisa peninsula of Saaremaa island.](https://realhunt.co/deal/ee-tammese-house-98k-ryco)
+- [Score 91New€79,000Two-storey family house with garden and well, 550 m from the centre of Suure-JaaniSuure-Jaani, Viljandimaa197 m² · €401/m² · 5 days on RealHuntA two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools…](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75)
+- [Score 91New€49,0001930s log house with a sauna by Lake PeipusNina, Peipsiääre152 m² · €322/m² · 2 days on RealHuntA log house built in the 1930s and kept largely in its original form in Nina village, right by Lake Peipus, on a 2,465 m² plot with a separate 16…](https://realhunt.co/deal/ee-nina-house-49k-kq6p)
+- [Score 90New€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 2 days on RealHuntA characterful 134 m² house with 4 rooms in the quiet small town of Puka near Otepää, on a 2,192 m² plot with plenty of privacy and greenery and a…](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
 
 ### Compare the 6 homes, cheapest first
 
@@ -116,4 +116,4 @@ These listings come from ee.green-acres.com (3), green-acres.fr (3). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Estonia](https://realhunt.co/sitemap/estonia)
 
 ---
-Source: https://realhunt.co/homes/estonia (RealHunt, 2026-12-07). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/estonia (RealHunt, 2026-12-08). Licence CC BY 4.0: quote it with a link to the page.

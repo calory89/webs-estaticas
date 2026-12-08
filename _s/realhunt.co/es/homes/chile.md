@@ -1,6 +1,6 @@
 Título: Casas en venta en Chile (3, desde 63.980 €) · RealHunt
 URL: https://realhunt.co/es/homes/chile
-Actualizado: 2026-12-07
+Actualizado: 2026-12-08
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Chile
@@ -29,15 +29,15 @@ Tamaño mediano
 Mejor nota
 92
 
-Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 8 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Chile)
 
-- [Nota 92Nueva63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 1 día en RealHuntUna casa de madera de aproximadamente 265 m² con terreno de aproximadamente 5.000 m² en Valle Quepilcho cerca de Melosilla, región de Valparaíso…](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
-- [Nota 91Nueva88.463 €Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 dorm. · 553 €/m² · 4 días en RealHuntUna casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores.](https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6)
-- [Nota 89Nueva105.455 €Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, ValparaísoLimache, Valparaíso Region126 m² · 3 dorm. · 837 €/m² · 9 días en RealHuntCasa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio.](https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k)
+- [Nota 92Nueva63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 2 días en RealHuntUna casa de madera de aproximadamente 265 m² con terreno de aproximadamente 5.000 m² en Valle Quepilcho cerca de Melosilla, región de Valparaíso…](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
+- [Nota 91Nueva88.463 €Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 dorm. · 553 €/m² · 5 días en RealHuntUna casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores.](https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6)
+- [Nota 89Nueva105.455 €Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, ValparaísoLimache, Valparaíso Region126 m² · 3 dorm. · 837 €/m² · 10 días en RealHuntCasa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio.](https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -94,4 +94,4 @@ Estos anuncios proceden de green-acres.fr (2), cl.green-acres.com (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chile](https://realhunt.co/es/sitemap/chile)
 
 ---
-Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-08). Licencia CC BY 4.0: se puede citar con un enlace a la página.

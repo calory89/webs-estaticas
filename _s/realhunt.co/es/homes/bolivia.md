@@ -1,6 +1,6 @@
 Título: Casas en venta en Bolivia (10, desde 46.181 €) · RealHunt
 URL: https://realhunt.co/es/homes/bolivia
-Actualizado: 2026-12-07
+Actualizado: 2026-12-08
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Bolivia
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva78.298 €Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa CruzCondominio Amaranto, Santa Cruz de la Sierra208 m² · 3 dorm. · 376 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884)
-- [La más barataNueva46.181 €Casa de 3 dormitorios con gran jardín en Urbanización San FranciscoValle Sánchez, Santa Cruz180 m² · 3 dorm. · 257 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669)
-- [Más metros por el dineroNueva59.717 €Casa familiar de dos plantas con unidad de alquilerLuján, Santa Cruz292 m² · 5 dorm. · 205 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/bo-lujan-house-60k-0255)
+- [Mejor notaNueva78.298 €Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa CruzCondominio Amaranto, Santa Cruz de la Sierra208 m² · 3 dorm. · 376 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884)
+- [La más barataNueva46.181 €Casa de 3 dormitorios con gran jardín en Urbanización San FranciscoValle Sánchez, Santa Cruz180 m² · 3 dorm. · 257 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669)
+- [Más metros por el dineroNueva59.717 €Casa familiar de dos plantas con unidad de alquilerLuján, Santa Cruz292 m² · 5 dorm. · 205 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/bo-lujan-house-60k-0255)
 
 RealHunt tiene hoy 10 casas en venta en Bolivia, con precios de 46.181 € a 92.115 €. La más barata cuesta 46.181 €: [Casa de 3 dormitorios con gran jardín en Urbanización San Francisco](https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669), en Valle Sánchez (180 m², 3 dormitorios). El precio mediano es de 69.086 € (345 €/m²), frente a 99.900 € (909 €/m²) de las 1641 viviendas de RealHunt en 39 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 94
 
-Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 8 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,16 +43,16 @@ Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Bolivia)
 
-- [Nota 94Nueva78.298 €Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa CruzCondominio Amaranto, Santa Cruz de la Sierra208 m² · 3 dorm. · 376 €/m² · 4 días en RealHuntUna casa de 208 m² en una parcela de 177 m² en el Condominio Amaranto cerrado en la carretera a Cotoca.](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884)
-- [Nota 94Nueva48.360 €Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa CruzUrb. Andalucía, Santa Cruz de la Sierra160 m² · 3 dorm. · 302 €/m² · 4 días en RealHuntUna casa nueva, lista para entrar a vivir, de 160 m² en una parcela de 8 x 25 m en Urbanización Andalucía cerca del octavo anillo.](https://realhunt.co/es/deal/bo-urb-andalucia-house-48k-0118)
-- [Nota 94Nueva69.086 €Casa de 3 dormitorios en buen estado con aire acondicionado y garajeCondominio Akualand, north Santa Cruz de la Sierra220 m² · 3 dorm. · 314 €/m² · 4 días en RealHuntUna espaciosa casa de 220 m² en buen estado en una parcela de 450 m² en el condominio Akualand en el norte en desarrollo de Santa Cruz.](https://realhunt.co/es/deal/bo-condominio-akualand-house-69k-9239)
-- [Nota 93Nueva85.667 €Casa nueva de 4 dormitorios con jardín grande en Condominio Santa Fe, este Santa CruzCondominio Santa Fe, Santa Cruz de la Sierra205 m² · 4 dorm. · 418 €/m² · 4 días en RealHuntUna casa completamente nueva de 205 m² en una parcela de 400 m² en el Condominio Santa Fe cerrado, cerca del 9.º anillo, supermercados, colegios y…](https://realhunt.co/es/deal/bo-condominio-santa-fe-house-86k-0015)
-- [Nota 92Nueva69.086 €Casa nueva de 2 pisos con 3 dormitorios y jardín en Urb. Juan Pablo II, norte Santa CruzUrb. Juan Pablo II, Santa Cruz de la Sierra160 m² · 3 dorm. · 432 €/m² · 4 días en RealHuntUna casa nueva de 2 pisos de 160 m² en una parcela de 199 m² enfrente del Mercado Monumental.](https://realhunt.co/es/deal/bo-urb-juan-pablo-ii-house-69k-1210)
-- [Nota 92Nueva69.086 €Casa de dos plantas con 3 dormitorios, garaje para 2 coches, norte Santa CruzIntegración del Norte, Santa Cruz de la Sierra200 m² · 3 dorm. · 345 €/m² · 4 días en RealHuntUna casa de dos plantas de 200 m² en una parcela de 240 m² cerca del Mercado Monumental, con transporte a una manzana de distancia.](https://realhunt.co/es/deal/bo-integracion-del-norte-house-69k-8548)
-- [Nota 91Nueva46.181 €Casa de 3 dormitorios con gran jardín en Urbanización San FranciscoValle Sánchez, Santa Cruz180 m² · 3 dorm. · 257 €/m² · 1 día en RealHuntUna acogedora casa de 3 dormitorios con 180 m² construidos en una parcela de 450 m² en Urbanización San Francisco, Valle Sánchez, norte de Santa…](https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669)
-- [Nota 91Nueva59.717 €Casa familiar de dos plantas con unidad de alquilerLuján, Santa Cruz292 m² · 5 dorm. · 205 €/m² · 1 día en RealHuntUna casa familiar en una calle doble próxima a ser asfaltada en Luján, este de Santa Cruz, con 292 m² construidos en una parcela de 393 m² en dos…](https://realhunt.co/es/deal/bo-lujan-house-60k-0255)
-- [Nota 90Nueva92.115 €Casa nueva de 4 dormitorios con jardín y barbacoa cerca del 6.º anillo, sur Santa CruzAv. Santos Dumont, Santa Cruz de la Sierra160 m² · 4 dorm. · 576 €/m² · 4 días en RealHuntUna casa nueva, nunca habitada, de 160 m² en una parcela de 210 m² en Av.](https://realhunt.co/es/deal/bo-av-santos-dumont-house-92k-9898)
-- [Nota 90Nueva59.717 €Casa de 3 dormitorios en 450 m² en Condominio AkualandAkualand Guapay, Santa Cruz220 m² · 3 dorm. · 271 €/m² · 1 día en RealHuntUna casa con 220 m² construidos en una parcela de 450 m² en Condominio Akualand Guapay, norte de Santa Cruz, con 3 dormitorios (1 en suite)…](https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167)
+- [Nota 94Nueva78.298 €Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa CruzCondominio Amaranto, Santa Cruz de la Sierra208 m² · 3 dorm. · 376 €/m² · 5 días en RealHuntUna casa de 208 m² en una parcela de 177 m² en el Condominio Amaranto cerrado en la carretera a Cotoca.](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884)
+- [Nota 94Nueva48.360 €Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa CruzUrb. Andalucía, Santa Cruz de la Sierra160 m² · 3 dorm. · 302 €/m² · 5 días en RealHuntUna casa nueva, lista para entrar a vivir, de 160 m² en una parcela de 8 x 25 m en Urbanización Andalucía cerca del octavo anillo.](https://realhunt.co/es/deal/bo-urb-andalucia-house-48k-0118)
+- [Nota 94Nueva69.086 €Casa de 3 dormitorios en buen estado con aire acondicionado y garajeCondominio Akualand, north Santa Cruz de la Sierra220 m² · 3 dorm. · 314 €/m² · 5 días en RealHuntUna espaciosa casa de 220 m² en buen estado en una parcela de 450 m² en el condominio Akualand en el norte en desarrollo de Santa Cruz.](https://realhunt.co/es/deal/bo-condominio-akualand-house-69k-9239)
+- [Nota 93Nueva85.667 €Casa nueva de 4 dormitorios con jardín grande en Condominio Santa Fe, este Santa CruzCondominio Santa Fe, Santa Cruz de la Sierra205 m² · 4 dorm. · 418 €/m² · 5 días en RealHuntUna casa completamente nueva de 205 m² en una parcela de 400 m² en el Condominio Santa Fe cerrado, cerca del 9.º anillo, supermercados, colegios y…](https://realhunt.co/es/deal/bo-condominio-santa-fe-house-86k-0015)
+- [Nota 92Nueva69.086 €Casa nueva de 2 pisos con 3 dormitorios y jardín en Urb. Juan Pablo II, norte Santa CruzUrb. Juan Pablo II, Santa Cruz de la Sierra160 m² · 3 dorm. · 432 €/m² · 5 días en RealHuntUna casa nueva de 2 pisos de 160 m² en una parcela de 199 m² enfrente del Mercado Monumental.](https://realhunt.co/es/deal/bo-urb-juan-pablo-ii-house-69k-1210)
+- [Nota 92Nueva69.086 €Casa de dos plantas con 3 dormitorios, garaje para 2 coches, norte Santa CruzIntegración del Norte, Santa Cruz de la Sierra200 m² · 3 dorm. · 345 €/m² · 5 días en RealHuntUna casa de dos plantas de 200 m² en una parcela de 240 m² cerca del Mercado Monumental, con transporte a una manzana de distancia.](https://realhunt.co/es/deal/bo-integracion-del-norte-house-69k-8548)
+- [Nota 91Nueva46.181 €Casa de 3 dormitorios con gran jardín en Urbanización San FranciscoValle Sánchez, Santa Cruz180 m² · 3 dorm. · 257 €/m² · 2 días en RealHuntUna acogedora casa de 3 dormitorios con 180 m² construidos en una parcela de 450 m² en Urbanización San Francisco, Valle Sánchez, norte de Santa…](https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669)
+- [Nota 91Nueva59.717 €Casa familiar de dos plantas con unidad de alquilerLuján, Santa Cruz292 m² · 5 dorm. · 205 €/m² · 2 días en RealHuntUna casa familiar en una calle doble próxima a ser asfaltada en Luján, este de Santa Cruz, con 292 m² construidos en una parcela de 393 m² en dos…](https://realhunt.co/es/deal/bo-lujan-house-60k-0255)
+- [Nota 90Nueva92.115 €Casa nueva de 4 dormitorios con jardín y barbacoa cerca del 6.º anillo, sur Santa CruzAv. Santos Dumont, Santa Cruz de la Sierra160 m² · 4 dorm. · 576 €/m² · 5 días en RealHuntUna casa nueva, nunca habitada, de 160 m² en una parcela de 210 m² en Av.](https://realhunt.co/es/deal/bo-av-santos-dumont-house-92k-9898)
+- [Nota 90Nueva59.717 €Casa de 3 dormitorios en 450 m² en Condominio AkualandAkualand Guapay, Santa Cruz220 m² · 3 dorm. · 271 €/m² · 2 días en RealHuntUna casa con 220 m² construidos en una parcela de 450 m² en Condominio Akualand Guapay, norte de Santa Cruz, con 3 dormitorios (1 en suite)…](https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167)
 
 ### Compara las 10 viviendas, de más barata a más cara
 
@@ -134,4 +134,4 @@ Estos anuncios proceden de infocasas.com.bo (10). RealHunt no es una inmobiliari
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Bolivia](https://realhunt.co/es/sitemap/bolivia)
 
 ---
-Fuente: https://realhunt.co/es/homes/bolivia (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/bolivia (RealHunt, 2026-12-08). Licencia CC BY 4.0: se puede citar con un enlace a la página.

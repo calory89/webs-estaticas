@@ -1,6 +1,6 @@
 Título: Casas en venta en Serbia (6, desde 50.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/serbia
-Actualizado: 2026-12-07
+Actualizado: 2026-12-08
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Serbia
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva80.000 €Casa de fin de semana lista para ocupar con 6 dormitorios cerca del lago y del bosque en VlasinaVlasina Rid, Surdulica186 m² · 6 dorm. · 430 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/rs-vlasina-rid-house-80k-de51)
-- [La más barataNueva50.000 €Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato SurDebeljaca, South Banat73 m² · 2 dorm. · 685 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
-- [Más metros por el dineroNueva64.000 €Casa de múltiples plantas de 223 m² en una parcela de 667 m²Smederevska Palanka, Podunavlje223 m² · 287 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/rs-smederevska-palanka-house-64k-xz1d)
+- [Mejor notaNueva80.000 €Casa de fin de semana lista para ocupar con 6 dormitorios cerca del lago y del bosque en VlasinaVlasina Rid, Surdulica186 m² · 6 dorm. · 430 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/rs-vlasina-rid-house-80k-de51)
+- [La más barataNueva50.000 €Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato SurDebeljaca, South Banat73 m² · 2 dorm. · 685 €/m² · 10 días en RealHunt](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
+- [Más metros por el dineroNueva64.000 €Casa de múltiples plantas de 223 m² en una parcela de 667 m²Smederevska Palanka, Podunavlje223 m² · 287 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/rs-smederevska-palanka-house-64k-xz1d)
 
 RealHunt tiene hoy 6 casas en venta en Serbia, con precios de 50.000 € a 189.000 €. La más barata cuesta 50.000 €: [Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato Sur](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k), en Debeljaca (73 m², 2 dormitorios). El precio mediano es de 86.000 € (446 €/m²), frente a 99.900 € (909 €/m²) de las 1641 viviendas de RealHunt en 39 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 92
 
-Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 8 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,12 +43,12 @@ Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Serbia)
 
-- [Nota 92Nueva80.000 €Casa de fin de semana lista para ocupar con 6 dormitorios cerca del lago y del bosque en VlasinaVlasina Rid, Surdulica186 m² · 6 dorm. · 430 €/m² · 4 días en RealHuntUna casa de fin de semana amueblada, lista para ocupar, de 186 m² en una parcela de 408 m² en Vlasina, cerca del lago y del bosque en las montañas…](https://realhunt.co/es/deal/rs-vlasina-rid-house-80k-de51)
-- [Nota 90Nueva64.000 €Casa de múltiples plantas de 223 m² en una parcela de 667 m²Smederevska Palanka, Podunavlje223 m² · 287 €/m² · 1 día en RealHuntUna casa de múltiples plantas de 223 m² en una parcela de 667 m² en una zona residencial y comercial de Smederevska Palanka, adecuada para vivir y…](https://realhunt.co/es/deal/rs-smederevska-palanka-house-64k-xz1d)
-- [Nota 90Nueva105.000 €Casa de 5 dormitorios con jardín cerca del balneario Vranjska BanjaKumarevo, Vranje302 m² · 5 dorm. · 348 €/m² · 1 día en RealHuntUna casa de 302 m² con 7 habitaciones y 5 dormitorios en dos plantas en una parcela de 682 m² en Kumarevo, cerca de la ciudad balnearia de…](https://realhunt.co/es/deal/rs-kumarevo-house-105k-perr)
-- [Nota 90Nueva189.000 €Casa familiar de 350 m² en cuatro plantas con parcela de 800 m²Sremčica, Belgrade350 m² · 540 €/m² · 1 día en RealHuntUna casa familiar en cuatro plantas con una superficie de 106 m² y 350 m² en total en una parcela de 800 m² en la calle Porodice Živanović en…](https://realhunt.co/es/deal/rs-sremcica-house-189k-ja2k)
-- [Nota 90Nueva86.000 €Casa de estilo de Voivodina con edificios anexos en una parcela de 1.950 m²Mramorak, Kovin193 m² · 3 dorm. · 446 €/m² · 1 día en RealHuntUna casa espaciosa de estilo de Voivodina de 193 m² con 4 habitaciones incluyendo 3 dormitorios, situada en una parcela grande, llana y bien…](https://realhunt.co/es/deal/rs-mramorak-house-86k-4zdg)
-- [Nota 89Nueva50.000 €Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato SurDebeljaca, South Banat73 m² · 2 dorm. · 685 €/m² · 9 días en RealHuntEsta casa de una planta lista para entrar a vivir tiene 73 m² de superficie habitable.](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
+- [Nota 92Nueva80.000 €Casa de fin de semana lista para ocupar con 6 dormitorios cerca del lago y del bosque en VlasinaVlasina Rid, Surdulica186 m² · 6 dorm. · 430 €/m² · 5 días en RealHuntUna casa de fin de semana amueblada, lista para ocupar, de 186 m² en una parcela de 408 m² en Vlasina, cerca del lago y del bosque en las montañas…](https://realhunt.co/es/deal/rs-vlasina-rid-house-80k-de51)
+- [Nota 90Nueva64.000 €Casa de múltiples plantas de 223 m² en una parcela de 667 m²Smederevska Palanka, Podunavlje223 m² · 287 €/m² · 2 días en RealHuntUna casa de múltiples plantas de 223 m² en una parcela de 667 m² en una zona residencial y comercial de Smederevska Palanka, adecuada para vivir y…](https://realhunt.co/es/deal/rs-smederevska-palanka-house-64k-xz1d)
+- [Nota 90Nueva105.000 €Casa de 5 dormitorios con jardín cerca del balneario Vranjska BanjaKumarevo, Vranje302 m² · 5 dorm. · 348 €/m² · 2 días en RealHuntUna casa de 302 m² con 7 habitaciones y 5 dormitorios en dos plantas en una parcela de 682 m² en Kumarevo, cerca de la ciudad balnearia de…](https://realhunt.co/es/deal/rs-kumarevo-house-105k-perr)
+- [Nota 90Nueva189.000 €Casa familiar de 350 m² en cuatro plantas con parcela de 800 m²Sremčica, Belgrade350 m² · 540 €/m² · 2 días en RealHuntUna casa familiar en cuatro plantas con una superficie de 106 m² y 350 m² en total en una parcela de 800 m² en la calle Porodice Živanović en…](https://realhunt.co/es/deal/rs-sremcica-house-189k-ja2k)
+- [Nota 90Nueva86.000 €Casa de estilo de Voivodina con edificios anexos en una parcela de 1.950 m²Mramorak, Kovin193 m² · 3 dorm. · 446 €/m² · 2 días en RealHuntUna casa espaciosa de estilo de Voivodina de 193 m² con 4 habitaciones incluyendo 3 dormitorios, situada en una parcela grande, llana y bien…](https://realhunt.co/es/deal/rs-mramorak-house-86k-4zdg)
+- [Nota 89Nueva50.000 €Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato SurDebeljaca, South Banat73 m² · 2 dorm. · 685 €/m² · 10 días en RealHuntEsta casa de una planta lista para entrar a vivir tiene 73 m² de superficie habitable.](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
 
 ### Compara las 6 viviendas, de más barata a más cara
 
@@ -114,4 +114,4 @@ Estos anuncios proceden de green-acres.fr (5), rs.green-acres.com (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Serbia](https://realhunt.co/es/sitemap/serbia)
 
 ---
-Fuente: https://realhunt.co/es/homes/serbia (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/serbia (RealHunt, 2026-12-08). Licencia CC BY 4.0: se puede citar con un enlace a la página.

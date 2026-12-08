@@ -1,6 +1,6 @@
 Title: Houses for sale in Brazil (8, from €15,322) · RealHunt
 URL: https://realhunt.co/homes/brazil
-Updated: 2026-12-07
+Updated: 2026-12-08
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Brazil
@@ -11,9 +11,9 @@ List last changed 6 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 9 days on RealHunt](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
-- [CheapestNew€15,3223-bedroom house with a long veranda near Pipa BeachPipa, Tibau do Sul324 m² · 3 bed · €47/m² · 1 day on RealHunt](https://realhunt.co/deal/br-pipa-house-15k-wtbw)
-- [Most space for the moneyNew€26,0483-bedroom sobrado townhouseGuarulhos, São Paulo220 m² · 3 bed · €118/m² · 1 day on RealHunt](https://realhunt.co/deal/br-guarulhos-townhouse-26k-likz)
+- [Best scoreNew€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 10 days on RealHunt](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
+- [CheapestNew€15,3223-bedroom house with a long veranda near Pipa BeachPipa, Tibau do Sul324 m² · 3 bed · €47/m² · 2 days on RealHunt](https://realhunt.co/deal/br-pipa-house-15k-wtbw)
+- [Most space for the moneyNew€26,0483-bedroom sobrado townhouseGuarulhos, São Paulo220 m² · 3 bed · €118/m² · 2 days on RealHunt](https://realhunt.co/deal/br-guarulhos-townhouse-26k-likz)
 
 RealHunt lists 8 houses for sale in Brazil today, priced from €15,322 to €120,858. The cheapest costs €15,322: [3-bedroom house with a long veranda near Pipa Beach](https://realhunt.co/deal/br-pipa-house-15k-wtbw), in Pipa (324 m², 3 bedrooms). The median price is €38,179 (€221/m²), against €99,900 (€909/m²) for the 1641 homes on RealHunt in 39 countries.
 
@@ -38,7 +38,7 @@ Top score
 Buying costs
 4–7%
 
-Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 8 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -46,14 +46,14 @@ Data of 7 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Brazil)
 
-- [Score 94New€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 9 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
-- [Score 93New€15,3223-bedroom house with a long veranda near Pipa BeachPipa, Tibau do Sul324 m² · 3 bed · €47/m² · 1 day on RealHuntA 3-bedroom house (two en-suite) with a living and dining room, kitchen and a long tiled veranda, on an 18 × 30 m plot (540 m²) in Tibau do Sul…](https://realhunt.co/deal/br-pipa-house-15k-wtbw)
-- [Score 93New€26,0483-bedroom sobrado townhouseGuarulhos, São Paulo220 m² · 3 bed · €118/m² · 1 day on RealHuntA two-storey sobrado of about 220 m² in Guarulhos, São Paulo, with 3 bedrooms, a living room, a dining room, an open American-style kitchen and a…](https://realhunt.co/deal/br-guarulhos-townhouse-26k-likz)
-- [Score 92New€38,179Two-storey 4-bedroom house with a balcony and yard in Rio ClaroRecanto Paraíso, Rio Claro220 m² · 4 bed · €174/m² · 1 day on RealHuntA two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living…](https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao)
-- [Score 92New€33,709Main house plus a 2-bedroom second house near UEL in LondrinaJardim Tókio, Londrina169 m² · 5 bed · €199/m² · 1 day on RealHuntA property in Jardim Tókio, Londrina, near the State University (UEL), with a main house of 3 bedrooms, a shared bathroom and 2 parking spaces…](https://realhunt.co/deal/br-jardim-tokio-house-34k-g748)
-- [Score 92New€120,858Rural 2-bedroom house with pool and gardenAtibaia, São Paulo280 m² · 2 bed · €432/m² · 9 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
-- [Score 91New€27,6282-bedroom house with en-suite and covered parking in Madre Germana 2, GoiâniaMadre Germana 2, Goiás125 m² · 2 bed · €221/m² · 4 days on RealHuntA 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road.](https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo)
-- [Score 88New€62,6834-bedroom house with garage and front balconyCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 9 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
+- [Score 94New€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 10 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
+- [Score 93New€15,3223-bedroom house with a long veranda near Pipa BeachPipa, Tibau do Sul324 m² · 3 bed · €47/m² · 2 days on RealHuntA 3-bedroom house (two en-suite) with a living and dining room, kitchen and a long tiled veranda, on an 18 × 30 m plot (540 m²) in Tibau do Sul…](https://realhunt.co/deal/br-pipa-house-15k-wtbw)
+- [Score 93New€26,0483-bedroom sobrado townhouseGuarulhos, São Paulo220 m² · 3 bed · €118/m² · 2 days on RealHuntA two-storey sobrado of about 220 m² in Guarulhos, São Paulo, with 3 bedrooms, a living room, a dining room, an open American-style kitchen and a…](https://realhunt.co/deal/br-guarulhos-townhouse-26k-likz)
+- [Score 92New€38,179Two-storey 4-bedroom house with a balcony and yard in Rio ClaroRecanto Paraíso, Rio Claro220 m² · 4 bed · €174/m² · 2 days on RealHuntA two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living…](https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao)
+- [Score 92New€33,709Main house plus a 2-bedroom second house near UEL in LondrinaJardim Tókio, Londrina169 m² · 5 bed · €199/m² · 2 days on RealHuntA property in Jardim Tókio, Londrina, near the State University (UEL), with a main house of 3 bedrooms, a shared bathroom and 2 parking spaces…](https://realhunt.co/deal/br-jardim-tokio-house-34k-g748)
+- [Score 92New€120,858Rural 2-bedroom house with pool and gardenAtibaia, São Paulo280 m² · 2 bed · €432/m² · 10 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
+- [Score 91New€27,6282-bedroom house with en-suite and covered parking in Madre Germana 2, GoiâniaMadre Germana 2, Goiás125 m² · 2 bed · €221/m² · 5 days on RealHuntA 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road.](https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo)
+- [Score 88New€62,6834-bedroom house with garage and front balconyCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 10 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
 
 ### Compare the 8 homes, cheapest first
 
@@ -151,4 +151,4 @@ These listings come from green-acres.fr (7), br.green-acres.com (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Brazil](https://realhunt.co/sitemap/brazil)
 
 ---
-Source: https://realhunt.co/homes/brazil (RealHunt, 2026-12-07). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/brazil (RealHunt, 2026-12-08). Licence CC BY 4.0: quote it with a link to the page.

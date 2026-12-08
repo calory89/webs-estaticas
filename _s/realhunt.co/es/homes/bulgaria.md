@@ -1,6 +1,6 @@
 Título: Viviendas en venta en Bulgaria (12, desde 20.450 €)
 URL: https://realhunt.co/es/homes/bulgaria
-Actualizado: 2026-12-07
+Actualizado: 2026-12-08
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Viviendas en venta en Bulgaria
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota66.000 €Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en KavarnaKavarna Paradise, Kavarna (Black Sea)90 m² · 2 dorm. · 733 €/m² · 54 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/bg-kavarna-66k-89698)
-- [La más barataNueva20.450 €Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m²Uglen, Lovech230 m² · 89 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe)
-- [Más metros por el dineroNueva45.000 €Casa de 2 dormitorios bien mantenida con jardín y sótanoNovo Selo, Vidin94 m² · 2 dorm. · 479 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k)
+- [Mejor nota66.000 €Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en KavarnaKavarna Paradise, Kavarna (Black Sea)90 m² · 2 dorm. · 733 €/m² · 55 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/bg-kavarna-66k-89698)
+- [La más barataNueva20.450 €Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m²Uglen, Lovech230 m² · 89 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe)
+- [Más metros por el dineroNueva45.000 €Casa de 2 dormitorios bien mantenida con jardín y sótanoNovo Selo, Vidin94 m² · 2 dorm. · 479 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k)
 
 RealHunt tiene hoy 12 viviendas en venta en Bulgaria, con precios de 20.450 € a 160.000 €. La más barata cuesta 20.450 €: [Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen](https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe), en Uglen (230 m²). El precio mediano es de 66.000 € (690 €/m²), frente a 99.900 € (909 €/m²) de las 1641 viviendas de RealHunt en 39 países.
 ¿Puedes comprar aquí? Lee esto primero
@@ -45,7 +45,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 8 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -53,18 +53,18 @@ Datos del 7 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/bulgaria/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Bulgaria)
 
-- [Nota 9466.000 €Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en KavarnaKavarna Paradise, Kavarna (Black Sea)90 m² · 2 dorm. · 733 €/m² · 54 días en RealHuntCuota de comunidad no indicadaPiso amplio de 89,5 m² en la tercera planta de un edificio de cinco alturas dentro del complejo cerrado y cuidado Kavarna Paradise, a 3 minutos…](https://realhunt.co/es/deal/bg-kavarna-66k-89698)
-- [Nota 9369.000 €Piso de dos dormitorios con dos terrazas con panorámica al marKavarna Hills, Kavarna (Black Sea)100 m² · 2 dorm. · 690 €/m² · 54 días en RealHuntCuota de comunidad no indicadaPiso amueblado de 99,6 m² en la cuarta de seis plantas de un edificio de ladrillo de 2008 en el complejo Kavarna Hills, en la parte de la ciudad…](https://realhunt.co/es/deal/bg-kavarna-hills-69k-1606144)
-- [Nota 9370.000 €Piso amueblado de dos dormitorios con terraza con vistas al mar a 300 m de la playaKavarna, Kavarna (Black Sea)99 m² · 2 dorm. · 707 €/m² · 54 días en RealHuntCuota de comunidad no indicadaPiso de 99 m² en la quinta de seis plantas, a unos 300 m de la playa: pasillo, salón amplio con cocina, dos baños completos, dos dormitorios…](https://realhunt.co/es/deal/bg-kavarna-70k-1672825)
-- [Nota 93Nueva20.450 €Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m²Uglen, Lovech230 m² · 89 €/m² · 1 día en RealHuntUna gran casa en el pueblo de Uglen, Lovech, en una parcela de 1.200 m² con dos edificios: la casa principal tiene dos plantas de 97 m² cada una…](https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe)
-- [Nota 9258.900 €Apartamento con vistas al mar y piscina en la costa del mar Negro (Bulgaria)Byala, Varna53 m² · 1 dorm. · 1.111 €/m² · 63 días en RealHuntCuota de comunidad no indicadaApartamento terminado de un dormitorio y 53 m² en un complejo cerrado de Byala, 50 km al sur de Varna, en el mar Negro, con terraza panorámica…](https://realhunt.co/es/deal/bg-byala-58k-fbw62u)
-- [Nota 9266.000 €Piso de dos dormitorios listo para entrar con terraza con vistas al mar en KavarnaKavarna Paradise, Kavarna (Black Sea)87 m² · 2 dorm. · 759 €/m² · 54 días en RealHuntCuota de comunidad no indicadaPiso de 86,5 m² en planta baja de un complejo cuidado de 2007, a 3 minutos andando de la playa: recibidor, salón con cocina equipada y comedor…](https://realhunt.co/es/deal/bg-kavarna-66k-89682)
-- [Nota 91Nueva59.000 €Casa totalmente renovada de 2 dormitorios con terraza y jardínKula, Vidin122 m² · 2 dorm. · 484 €/m² · 8 días en RealHuntLa casa totalmente renovada y aislada ofrece 122 m2 construidos en dos plantas de 61 m2 cada una, conectadas por una escalera interior.](https://realhunt.co/es/deal/bg-kula-renovated-house-terrace-59k)
-- [Nota 90Nueva45.000 €Casa de 2 dormitorios bien mantenida con jardín y sótanoNovo Selo, Vidin94 m² · 2 dorm. · 479 €/m² · 8 días en RealHuntEsta casa de una sola planta ofrece 94 m² de espacio habitable funcional, con recibidor, cocina, un amplio salón, dos dormitorios y un baño con…](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k)
-- [Nota 90Nueva85.000 €Casa de 3 dormitorios lista para entrar a vivir con terraza y jardín en Stokite, provincia de GabrovoStokite, Gabrovo Province128 m² · 3 dorm. · 664 €/m² · 9 días en RealHuntCasa de dos plantas lista para entrar a vivir, de construcción sólida con muros de ladrillo, levantada entre 1984 y 1991.](https://realhunt.co/es/deal/bg-stokite-solid-mountain-house-terrace-garden-85k)
-- [Nota 88Nueva52.000 €Casa renovada de 2 dormitorios con jardín y anexosNovo Selo, Vidin99 m² · 2 dorm. · 525 €/m² · 8 días en RealHuntEsta casa de una sola planta, totalmente renovada, tiene 99 m² de superficie y está amueblada y equipada con muebles y electrodomésticos modernos…](https://realhunt.co/es/deal/bg-novo-selo-renovated-house-garden-52k)
-- [Nota 88Nueva160.000 €Casa renovada de 5 dormitorios con terraza, chimenea y terrenoTryavna, Gabrovo273 m² · 5 dorm. · 586 €/m² · 9 días en RealHuntEsta casa renovada está lista para entrar a vivir y ofrece 273 m2 de superficie habitable.](https://realhunt.co/es/deal/bg-tryavna-renovated-house-terrace-fireplace-160k)
-- [Nota 8489.000 €Piso con vista al mar de un dormitorio con piscina y sin cuota de mantenimientoSveti Vlas, Burgas64 m² · 1 dorm. · 1.391 €/m² · 19 días en RealHuntUn piso amueblado de 64 m² (57 m² neto) en la 2ª planta de un pequeño edificio de tres plantas en Sveti Vlas, a unos 300 m de la playa.](https://realhunt.co/es/deal/bg-sveti-vlas-sea-view-89k-92034)
+- [Nota 9466.000 €Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en KavarnaKavarna Paradise, Kavarna (Black Sea)90 m² · 2 dorm. · 733 €/m² · 55 días en RealHuntCuota de comunidad no indicadaPiso amplio de 89,5 m² en la tercera planta de un edificio de cinco alturas dentro del complejo cerrado y cuidado Kavarna Paradise, a 3 minutos…](https://realhunt.co/es/deal/bg-kavarna-66k-89698)
+- [Nota 9369.000 €Piso de dos dormitorios con dos terrazas con panorámica al marKavarna Hills, Kavarna (Black Sea)100 m² · 2 dorm. · 690 €/m² · 55 días en RealHuntCuota de comunidad no indicadaPiso amueblado de 99,6 m² en la cuarta de seis plantas de un edificio de ladrillo de 2008 en el complejo Kavarna Hills, en la parte de la ciudad…](https://realhunt.co/es/deal/bg-kavarna-hills-69k-1606144)
+- [Nota 9370.000 €Piso amueblado de dos dormitorios con terraza con vistas al mar a 300 m de la playaKavarna, Kavarna (Black Sea)99 m² · 2 dorm. · 707 €/m² · 55 días en RealHuntCuota de comunidad no indicadaPiso de 99 m² en la quinta de seis plantas, a unos 300 m de la playa: pasillo, salón amplio con cocina, dos baños completos, dos dormitorios…](https://realhunt.co/es/deal/bg-kavarna-70k-1672825)
+- [Nota 93Nueva20.450 €Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m²Uglen, Lovech230 m² · 89 €/m² · 2 días en RealHuntUna gran casa en el pueblo de Uglen, Lovech, en una parcela de 1.200 m² con dos edificios: la casa principal tiene dos plantas de 97 m² cada una…](https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe)
+- [Nota 9258.900 €Apartamento con vistas al mar y piscina en la costa del mar Negro (Bulgaria)Byala, Varna53 m² · 1 dorm. · 1.111 €/m² · 64 días en RealHuntCuota de comunidad no indicadaApartamento terminado de un dormitorio y 53 m² en un complejo cerrado de Byala, 50 km al sur de Varna, en el mar Negro, con terraza panorámica…](https://realhunt.co/es/deal/bg-byala-58k-fbw62u)
+- [Nota 9266.000 €Piso de dos dormitorios listo para entrar con terraza con vistas al mar en KavarnaKavarna Paradise, Kavarna (Black Sea)87 m² · 2 dorm. · 759 €/m² · 55 días en RealHuntCuota de comunidad no indicadaPiso de 86,5 m² en planta baja de un complejo cuidado de 2007, a 3 minutos andando de la playa: recibidor, salón con cocina equipada y comedor…](https://realhunt.co/es/deal/bg-kavarna-66k-89682)
+- [Nota 91Nueva59.000 €Casa totalmente renovada de 2 dormitorios con terraza y jardínKula, Vidin122 m² · 2 dorm. · 484 €/m² · 9 días en RealHuntLa casa totalmente renovada y aislada ofrece 122 m2 construidos en dos plantas de 61 m2 cada una, conectadas por una escalera interior.](https://realhunt.co/es/deal/bg-kula-renovated-house-terrace-59k)
+- [Nota 90Nueva45.000 €Casa de 2 dormitorios bien mantenida con jardín y sótanoNovo Selo, Vidin94 m² · 2 dorm. · 479 €/m² · 9 días en RealHuntEsta casa de una sola planta ofrece 94 m² de espacio habitable funcional, con recibidor, cocina, un amplio salón, dos dormitorios y un baño con…](https://realhunt.co/es/deal/bg-novo-selo-furnished-house-garden-45k)
+- [Nota 90Nueva85.000 €Casa de 3 dormitorios lista para entrar a vivir con terraza y jardín en Stokite, provincia de GabrovoStokite, Gabrovo Province128 m² · 3 dorm. · 664 €/m² · 10 días en RealHuntCasa de dos plantas lista para entrar a vivir, de construcción sólida con muros de ladrillo, levantada entre 1984 y 1991.](https://realhunt.co/es/deal/bg-stokite-solid-mountain-house-terrace-garden-85k)
+- [Nota 88Nueva52.000 €Casa renovada de 2 dormitorios con jardín y anexosNovo Selo, Vidin99 m² · 2 dorm. · 525 €/m² · 9 días en RealHuntEsta casa de una sola planta, totalmente renovada, tiene 99 m² de superficie y está amueblada y equipada con muebles y electrodomésticos modernos…](https://realhunt.co/es/deal/bg-novo-selo-renovated-house-garden-52k)
+- [Nota 88Nueva160.000 €Casa renovada de 5 dormitorios con terraza, chimenea y terrenoTryavna, Gabrovo273 m² · 5 dorm. · 586 €/m² · 10 días en RealHuntEsta casa renovada está lista para entrar a vivir y ofrece 273 m2 de superficie habitable.](https://realhunt.co/es/deal/bg-tryavna-renovated-house-terrace-fireplace-160k)
+- [Nota 8489.000 €Piso con vista al mar de un dormitorio con piscina y sin cuota de mantenimientoSveti Vlas, Burgas64 m² · 1 dorm. · 1.391 €/m² · 20 días en RealHuntUn piso amueblado de 64 m² (57 m² neto) en la 2ª planta de un pequeño edificio de tres plantas en Sveti Vlas, a unos 300 m de la playa.](https://realhunt.co/es/deal/bg-sveti-vlas-sea-view-89k-92034)
 
 ### Compara las 12 viviendas, de más barata a más cara
 
@@ -195,4 +195,4 @@ Estos anuncios proceden de green-acres.fr (7), bulgarianproperties.com (3), home
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Bulgaria](https://realhunt.co/es/sitemap/bulgaria)
 
 ---
-Fuente: https://realhunt.co/es/homes/bulgaria (RealHunt, 2026-12-07). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/bulgaria (RealHunt, 2026-12-08). Licencia CC BY 4.0: se puede citar con un enlace a la página.
