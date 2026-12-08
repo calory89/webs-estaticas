@@ -433,7 +433,7 @@ main section.hero>h1{font-size:clamp(60px,5.4vw,80px)!important}
 .v3-spot a:nth-child(3):before{background:radial-gradient(80% 100% at 0% 0%,#2fd3a777,transparent 62%),radial-gradient(70% 90% at 100% 100%,#ff4d6466,transparent 60%)}
 .v3-spot a:after{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px)!important;background-size:auto,48px 48px,48px 48px!important;opacity:.28;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
 .v3-spot small{color:#ffb3bd!important}
-</style></head><body><style id="t3-v6">
+</style><style id="t28h">@media (max-width:820px){input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}}</style></head><body><style id="t3-v6">
 /* ---------- v6 brand ---------- */
 a.t3-brand{display:inline-flex!important;align-items:center!important;gap:10px!important;flex:none;text-decoration:none!important;color:inherit!important;letter-spacing:0!important;margin-right:clamp(18px,3vw,44px)!important;border-radius:12px}
 a.t3-brand:focus-visible{outline:3px solid #ff4d64;outline-offset:4px}
