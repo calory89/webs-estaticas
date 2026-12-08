@@ -418,6 +418,9 @@ BAL_JS = ("<script>(function(){function bot(c){var t=c.getBoundingClientRect().t
           "var d=tg-bot(c),rs=[].filter.call(c.querySelectorAll('.bi,.rel li,.ess li,.tools li,.lv div'),function(r){return r.offsetParent!==null});if(d>2&&rs.length){var pp=Math.min(d/rs.length/2,18);rs.forEach(function(r){var cs=getComputedStyle(r);r.setAttribute('data-sp','');r.style.paddingTop=(parseFloat(cs.paddingTop)+pp)+'px';r.style.paddingBottom=(parseFloat(cs.paddingBottom)+pp)+'px'})}})})}"
           "window.stBal=bal;bal();addEventListener('load',function(){bal();setTimeout(bal,1500)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(bal);var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(bal,150)})})()</script>")
 
+# Same column fit as BAL_JS, run inline at the end of <main> so the grid has its final columns before the first paint
+# (the deferred footer script used to change them after paint: layout shift of 0.17 on section pages, 8 Dec 2026).
+FIT0_JS = "<script>(function(){" + BAL_JS[BAL_JS.index("function fit()"):BAL_JS.index("function bal()")] + "fit()})()</script>"
 def footer_scripts(l):
     """Shared footer scripts (newsletter, saved list, assistant, service worker) go to one cached file per language instead of being repeated in every page."""
     if l not in _FJS:
@@ -519,6 +522,7 @@ def write(p, s):
     if m2_ and "</main>" in s: s = s.replace("</main>", f'<div class="w">{archive_links(m2_.group(1))}</div></main>', 1)
     if m_ and "</main>" in s:
         s = s.replace("</main>", f'<div class="nar"><section class="nearby" data-block="reltools"><h2>{REL_TOOLS_T[l_]}</h2><ul>{li_}</ul></section></div></main>', 1)
+    if 'class="grid' in s and "</main>" in s: s = s.replace("</main>", FIT0_JS + "</main>", 1)
     fp = os.path.join(OUT, p.lstrip("/"))
     if fp.endswith("/"): fp += "index.html"
     os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -902,7 +906,7 @@ function f(J){{var t=new Date((J-2440587.5)*864e5+288e5);return ('0'+t.getUTCHou
 set('wx-sun',sun(-9.656,120.264));
 function wxs(a,b){{function t(x){{return Math.round(x.t)+'°C · '+wc(x.c)}}if(a){{set('wx-wgp',t(a));set('ear-wx','Waingapu '+t(a))}}else set('wx-wgp','–');if(b)set('wx-tmc',t(b));else set('wx-tmc','–')}}
 function fxs(f){{set('fx',f?'1 € = '+Math.round(f.eur).toLocaleString('{l}')+' IDR · 1 $ = '+Math.round(f.usd).toLocaleString('{l}')+' IDR':'–')}}
-function wxDirect(){{fetch('https://api.open-meteo.com/v1/forecast?latitude=-9.656,-9.43&longitude=120.264,119.24&current=temperature_2m,weather_code&daily=sunrise,sunset&timezone=Asia%2FMakassar&forecast_days=1').then(function(r){{return r.json()}}).then(function(j){{wxs({{t:j[0].current.temperature_2m,c:j[0].current.weather_code}},{{t:j[1].current.temperature_2m,c:j[1].current.weather_code}})}}).catch(function(){{wxs(null,null)}})}}
+function wxDirect(){{fetch('/api/om/forecast?latitude=-9.656,-9.43&longitude=120.264,119.24&current=temperature_2m,weather_code&daily=sunrise,sunset&timezone=Asia%2FMakassar&forecast_days=1').then(function(r){{return r.json()}}).then(function(j){{wxs({{t:j[0].current.temperature_2m,c:j[0].current.weather_code}},{{t:j[1].current.temperature_2m,c:j[1].current.weather_code}})}}).catch(function(){{wxs(null,null)}})}}
 function fxDirect(){{fetch('https://open.er-api.com/v6/latest/EUR').then(function(r){{return r.json()}}).then(function(j){{fxs({{eur:j.rates.IDR,usd:j.rates.IDR/j.rates.USD}})}}).catch(function(){{fxs(null)}})}}
 fetch('/api/live').then(function(r){{return r.json()}}).then(function(j){{if(j.wgp)wxs(j.wgp,j.tmc);else wxDirect();if(j.sun)set('wx-sun',j.sun[0]+' / '+j.sun[1]+' WITA');if(j.fx)fxs(j.fx);else fxDirect()}}).catch(function(){{wxDirect();fxDirect()}});}})();</script>"""
 

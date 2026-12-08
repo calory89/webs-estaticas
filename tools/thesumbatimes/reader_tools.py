@@ -347,9 +347,9 @@ function ok(x){return typeof x==='number'&&isFinite(x)}
 function num(x){try{return x.toLocaleString(L,{minimumFractionDigits:1,maximumFractionDigits:1})}catch(e){return x.toFixed(1)}}
 try{var p=(((Date.now()/864e5-10962.76)/29.530588853)%1+1)%1,il=Math.round((1-Math.cos(2*Math.PI*p))*50),k=p<0.034||p>=0.966?0:p<0.216?1:p<0.284?2:p<0.466?3:p<0.534?4:p<0.716?5:p<0.784?6:7;row('wx-moon',T.ph[k]+' · '+il+'%')}catch(e){}
 if(!window.fetch)return;function js(r){if(!r.ok)throw 0;return r.json()}
-fetch('https://api.open-meteo.com/v1/forecast?'+Q+'&daily=uv_index_max&forecast_days=1').then(js).then(function(j){var a=j[0].daily.uv_index_max[0],b=j[1].daily.uv_index_max[0];if(!ok(a)||!ok(b))return;
+fetch('/api/om/forecast?'+Q+'&daily=uv_index_max&forecast_days=1').then(js).then(function(j){var a=j[0].daily.uv_index_max[0],b=j[1].daily.uv_index_max[0];if(!ok(a)||!ok(b))return;
 a=Math.round(a);b=Math.round(b);var u=Math.max(a,b);row('wx-uv','Waingapu '+a+' · Tambolaka '+b+' · '+T.lv[u<3?0:u<6?1:u<8?2:u<11?3:4])}).catch(function(){});
-fetch('https://marine-api.open-meteo.com/v1/marine?'+Q+'&current=wave_height,swell_wave_period').then(js).then(function(j){function w(x){var c=x&&x.current;if(!c||!ok(c.wave_height))return'';
+fetch('/api/om/marine?'+Q+'&current=wave_height,swell_wave_period').then(js).then(function(j){function w(x){var c=x&&x.current;if(!c||!ok(c.wave_height))return'';
 return num(c.wave_height)+' m'+(ok(c.swell_wave_period)?' · '+T.swell+' '+Math.round(c.swell_wave_period)+' s':'')}row('wx-sea-wgp',w(j[0]));row('wx-sea-tmc',w(j[1]))}).catch(function(){})})();</script>"""
 
 def live_extra_js(l):
@@ -374,7 +374,7 @@ function $(i){return document.getElementById(i)}$('t').textContent=s.t;$('by').t
 function wc(c){c=+c;var r=W['0']||'';Object.keys(W).map(Number).sort(function(a,b){return a-b}).forEach(function(k){if(c>=k)r=W[k]});return r}
 function put(e,x){e.textContent='';var st=document.createElement('strong');st.textContent=Math.round(x.current.temperature_2m)+'°C';e.appendChild(st);e.appendChild(document.createTextNode(' '+wc(x.current.weather_code)))}
 function fail(){$('a').textContent=s.f;$('b').textContent=''}if(!window.fetch){fail();return}
-fetch('https://api.open-meteo.com/v1/forecast?latitude=__LA__&longitude=__LO__&current=temperature_2m,weather_code&timezone=Asia%2FMakassar').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){put($('a'),j[0]);put($('b'),j[1])}).catch(fail)})();</script></body></html>"""
+fetch('/api/om/forecast?latitude=__LA__&longitude=__LO__&current=temperature_2m,weather_code&timezone=Asia%2FMakassar').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){put($('a'),j[0]);put($('b'),j[1])}).catch(fail)})();</script></body></html>"""
 
 def widget(g):
     """Writes /widget/weather.html: standalone, no site CSS or scripts, language from ?lang=."""

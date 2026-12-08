@@ -129,6 +129,15 @@ async function ev(req,env){try{if(req.method!=='POST')return new Response('',{st
  await env.IMG.put(k,JSON.stringify(d),{expirationTtl:86400*120});return new Response(null,{status:204})}catch(e){return new Response(null,{status:204})}}
 // Front-page live box: weather at both airports, sunrise and sunset, EUR and USD in rupiah. One edge-cached answer for
 // every reader (10 min), so readers' browsers never contact the weather or currency services themselves.
+// Weather proxy: readers' browsers call /api/om/forecast or /api/om/marine instead of open-meteo.com directly.
+// One edge-cached answer per query for 15 min, so readers never hit the free API's rate limit (429) and the box loads faster.
+async function om(req,u,ctx){const H=Object.assign({'content-type':'application/json; charset=utf-8','cache-control':'public, max-age=900','x-robots-tag':'noindex','access-control-allow-origin':'*'},SEC);
+ const kind=u.pathname.slice(8);const up=kind==='forecast'?'https://api.open-meteo.com/v1/forecast':kind==='marine'?'https://marine-api.open-meteo.com/v1/marine':null;
+ if(!up||u.search.length>400)return new Response('{}',{status:404,headers:H});
+ const ck=new Request(u.origin+u.pathname+u.search);try{const c=await caches.default.match(ck);if(c)return c}catch(e){}
+ let r;try{r=await fetch(up+u.search,{cf:{cacheTtl:900,cacheEverything:true}})}catch(e){return new Response('{}',{status:502,headers:H})}
+ if(!r.ok)return new Response('{}',{status:r.status===429?503:502,headers:Object.assign({},H,{'cache-control':'no-store'})});
+ const R=new Response(await r.text(),{headers:H});if(ctx)ctx.waitUntil(caches.default.put(ck,R.clone()).catch(()=>{}));return R}
 async function live(req,env,ctx){const H=Object.assign({'content-type':'application/json; charset=utf-8','cache-control':'public, max-age=600','x-robots-tag':'noindex'},SEC);
  const ck=new Request('https://thesumbatimes.com/api/live?v=1');try{const c=await caches.default.match(ck);if(c)return c}catch(e){}
  const o={at:new Date().toISOString()};
@@ -161,6 +170,7 @@ export default{async fetch(req,env,ctx){const u=new URL(req.url);
  if(u.pathname==='/api/ev')return ev(req,env);
  if(u.pathname==='/api/top')return top(req,env,u,ctx);
  if(u.pathname==='/api/live')return live(req,env,ctx);
+ if(u.pathname.startsWith('/api/om/'))return om(req,u,ctx);
  if(u.pathname.startsWith('/api/nl/'))return nl(req,env,u);
  if(u.pathname==='/api/ask')return ask(req,env);
  if(u.pathname==='/api/question')return question(req,env);

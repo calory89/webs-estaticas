@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"; MSG="${1:-update}"
 # Commit trailers: set TST_SESSION=<session url> to add the Claude-Session line.
-TRAILER="Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"; [ -n "${TST_SESSION:-}" ] && TRAILER="$TRAILER"$'\n'"Claude-Session: $TST_SESSION"
+TRAILER="Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"; [ -n "${TST_SESSION:-}" ] && TRAILER="$TRAILER"$'\n'"Claude-Session: $TST_SESSION"
 OPS="$(cd "${TST_OPS:-../../../claude-ops/data/thesumbatimes}" && pwd)"; OPSROOT="$(cd "$OPS/../.." && pwd)"
 python3 build.py > /tmp/tst_build.log 2>&1 || { tail -20 /tmp/tst_build.log; echo "BUILD FAILED"; exit 1; }
 python3 check.py > /tmp/tst_check.log 2>&1 || { grep '^error' /tmp/tst_check.log | head -40; echo "CHECK FAILED"; exit 1; }
