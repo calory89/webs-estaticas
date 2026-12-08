@@ -32,6 +32,12 @@ const PAGES = {
   '/jobs': ['Jobs with video interviews | ReelRole', 'Open roles where you apply by answering short video questions. Free for candidates.'],
   '/guest-video-recording': ['Record Your Video | ReelRole', 'Record a short video profile in your browser. No account needed to start.'],
   '/hire': ['Hire Sales Talent Through Video | ReelRole', 'Hire sales closers, SDRs, account executives and remote sales people. Watch their video first and unlock contact details for 5 euros.'],
+  '/hire/closers-real-estate': ["Hire real estate closers with video | ReelRole", "Real estate closers on video: hear how they handle high-value property sales before you unlock their contact."],
+  '/hire/closers-coaching': ["Hire coaching closers with video | ReelRole", "Closers for coaching and mentoring programmes: hear how they qualify and close before you unlock them."],
+  '/hire/closers-online-courses': ["Hire online course closers with video | ReelRole", "Closers for online courses and academies: hear how they sell education before you unlock their contact."],
+  '/hire/closers-investments': ["Hire investment closers with video | ReelRole", "Closers for investment and finance offers: hear how they explain risk before you unlock their contact."],
+  '/hire/closers-saas': ["Hire SaaS closers with video | ReelRole", "Closers for SaaS and B2B software: hear how they run a discovery call before you unlock their contact."],
+  '/hire/closers-travel': ["Hire travel closers with video | ReelRole", "Closers for travel and tourism offers: hear how they sell experiences before you unlock their contact."],
   '/hire/sales-closers': ['Hire Sales Closers | ReelRole', 'Watch sales closers pitch themselves on video before the first call. Unlock the ones you like for 5 euros each.'],
   '/hire/sdr': ['Hire SDRs | ReelRole', 'Hear how SDR candidates open a conversation before you interview them. Browse video profiles free, unlock for 5 euros.'],
   '/hire/account-executives': ['Hire Account Executives | ReelRole', 'See account executive candidates present themselves on video. Browse free and pay only to contact the ones you want.'],
@@ -44,8 +50,15 @@ const PAGES = {
   '/hire/closers-mexico': ['Hire Closers in Mexico | ReelRole', 'Closers in Mexico for Spanish-speaking markets, with an intro video.'],
   '/hire/closers-latam': ['Hire Closers in Latin America | ReelRole', 'Remote closers in Argentina, Colombia, Venezuela, Chile and more, on video.'],
   '/hire/closers-uk': ['Hire Closers in the UK | ReelRole', 'Closers in the UK and Ireland who sell in English, on video.'],
+  '/hire/closers-usa': ['Hire Closers in the USA | ReelRole', 'Closers in the United States who sell in English. Hear them on video before you unlock their contact.'],
+  '/hire/closers-canada': ['Hire Closers in Canada | ReelRole', 'Closers in Canada who sell in English or French, on video.'],
+  '/hire/closers-australia': ['Hire Closers in Australia | ReelRole', 'Closers in Australia and New Zealand who sell in English, on video.'],
+  '/hire/closers-argentina': ['Hire Closers in Argentina | ReelRole', 'Closers in Argentina for Spanish-speaking markets, with an intro video.'],
+  '/hire/closers-colombia': ['Hire Closers in Colombia | ReelRole', 'Closers in Colombia for Spanish-speaking markets, with an intro video.'],
   '/guia-closer': ['Cómo ser closer high-ticket en remoto | ReelRole', 'Qué hace un closer, cuánto gana, qué piden las empresas y cómo conseguir tu primer trabajo.'],
   '/closer-guide': ['How to Become a Remote High-Ticket Closer | ReelRole', 'What a closer does, how much they earn, what companies look for and how to land your first job.'],
+  '/hiring-guide': ['How to Hire a High-Ticket Closer | ReelRole', 'What to define before you search, what to look for, how to shortlist by video and how to test a closer before giving them your leads.'],
+  '/guia-contratar-closer': ['Cómo contratar un closer high-ticket | ReelRole', 'Qué definir antes de buscar, qué mirar en un candidato, cómo filtrar por vídeo y cómo probar a un closer antes de darle tus leads.'],
 };
 // App screens: served normally but never indexed.
 const APP = /^\/(talent|company|admin|messages|auth|login|register|reset-password)(\/|$)/;
@@ -55,8 +68,18 @@ const NOINDEX_OK = /^\/(r\/[A-Za-z0-9_-]{2,32}|v\/preview-[a-z0-9-]{2,80})$/;
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const ld = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, '\\u003c') + '</script>';
 const clean = (s) => String(s || '').replace(/\s*[—–]\s*/g, ', ').trim();
+// Names typed all in capitals or all lowercase shown in normal case (same rule as src/lib/names.ts).
+const displayName = (raw) => {
+  const s = String(raw || '').replace(/\s+/g, ' ').trim();
+  const letters = s.replace(/[^\p{L}]/gu, '');
+  if (!letters) return s;
+  const up = letters === letters.toUpperCase() && letters.length > 1;
+  const low = letters === letters.toLowerCase();
+  if (!up && !low) return s;
+  return s.toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, (_m, a, b) => a + b.toUpperCase());
+};
 
-function rewrite(res, { title, description, canonical, robots, ogType, extraHead, status }) {
+function rewrite(res, { title, description, canonical, robots, ogType, extraHead, status, alt, lang }) {
   const h = new Headers(res.headers);
   h.delete('content-length'); h.delete('etag');
   if (robots && robots.startsWith('noindex')) h.set('x-robots-tag', 'noindex');
@@ -69,6 +92,14 @@ function rewrite(res, { title, description, canonical, robots, ogType, extraHead
     .on('meta[property="og:description"], meta[name="twitter:description"]', { element(e) { if (description) e.setAttribute('content', description); } })
     .on('meta[property="og:url"]', { element(e) { e.setAttribute('content', canonical || ORIGIN); } })
     .on('meta[property="og:type"]', { element(e) { if (ogType) e.setAttribute('content', ogType); } });
+  // Same URL serves English and, with ?lang=es, Spanish: each version is its own canonical and they point at each other.
+  if (alt) {
+    const es = alt + (alt.includes('?') ? '&' : '?') + 'lang=es';
+    const links = `<link rel="alternate" hreflang="en" href="${alt}"><link rel="alternate" hreflang="es" href="${es}"><link rel="alternate" hreflang="x-default" href="${alt}">`;
+    extraHead = (extraHead || '') + links;
+  }
+  if (lang) rw = rw.on('html', { element(e) { e.setAttribute('lang', lang); } });
+  if (lang === 'es') rw = rw.on('meta[property="og:locale"]', { element(e) { e.setAttribute('content', 'es_ES'); } });
   if (extraHead) rw = rw.on('head', { element(e) { e.append(extraHead, { html: true }); } });
   return rw.transform(new Response(res.body, { status: status || res.status, headers: h }));
 }
@@ -108,9 +139,15 @@ export async function render(req, res, u, env, ctx) {
     const ct = res.headers.get('content-type') || '';
     if (res.status !== 200 || !ct.includes('text/html')) return res;
     const path = u.pathname.length > 1 ? u.pathname.replace(/\/+$/, '') : '/';
+    const es = u.searchParams.get('lang') === 'es';
+    const lang = es ? 'es' : 'en';
+    const canon = (base) => (es ? base + '?lang=es' : base);
 
     const page = PAGES[path];
-    if (page) return rewrite(res, { title: page[0], description: page[1], canonical: ORIGIN + (path === '/' ? '/' : path), robots: 'index, follow' });
+    if (page) {
+      const base = ORIGIN + (path === '/' ? '/' : path);
+      return rewrite(res, { title: page[0], description: page[1], canonical: canon(base), robots: 'index, follow', alt: base, lang });
+    }
 
     if (APP.test(path)) return rewrite(res, { robots: 'noindex, nofollow', canonical: null });
     if (NOINDEX_OK.test(path)) return rewrite(res, { robots: 'noindex, follow', canonical: null });
@@ -142,7 +179,7 @@ export async function render(req, res, u, env, ctx) {
         posting.applicantLocationRequirements = { '@type': 'Country', name: clean(j.country) || 'Worldwide' };
       }
       if (j.city || j.country) posting.jobLocation = { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: clean(j.city) || undefined, addressCountry: clean(j.country) || undefined } };
-      return rewrite(res, { title, description, canonical: canonicalJob, robots: 'index, follow', extraHead: ld(posting) });
+      return rewrite(res, { title, description, canonical: canon(canonicalJob), robots: 'index, follow', extraHead: ld(posting), alt: canonicalJob, lang });
     }
 
     const m = path.match(/^\/v\/([^/]+)$/);
@@ -153,7 +190,7 @@ export async function render(req, res, u, env, ctx) {
       if (!t || !t.video_url || t.video_approved === false) {
         return rewrite(res, { title: 'Profile not found | ReelRole', robots: 'noindex, follow', canonical: null, status: 404 });
       }
-      const name = clean(t.full_name) || 'ReelRole talent';
+      const name = displayName(clean(t.full_name)) || 'ReelRole talent';
       const role = clean(t.role_title) || 'Professional';
       const place = [t.city, t.country].filter(Boolean).map(clean).join(', ');
       const canonical = ORIGIN + '/v/' + m[1].toLowerCase();
@@ -163,7 +200,7 @@ export async function render(req, res, u, env, ctx) {
       if (Array.isArray(t.languages) && t.languages.length) person.knowsLanguage = t.languages;
       if (t.created_at) person.subjectOf = { '@type': 'VideoObject', name: `${name}, ${role}: video introduction`, description: `Short video introduction by ${name} on ReelRole.`, thumbnailUrl: [OG_IMAGE], uploadDate: t.created_at, embedUrl: canonical };
       const extraHead = ld({ '@context': 'https://schema.org', '@type': 'ProfilePage', url: canonical, mainEntity: person });
-      return rewrite(res, { title, description, canonical, robots: 'index, follow', ogType: 'profile', extraHead });
+      return rewrite(res, { title, description, canonical: canon(canonical), robots: 'index, follow', ogType: 'profile', extraHead, alt: canonical, lang });
     }
 
     // Anything else is not a page of this site.
