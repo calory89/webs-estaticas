@@ -284,10 +284,10 @@ With cash a food bank can buy exactly what it is short of, including fresh food 
 """,
     rel=['giving-tuesday-2026', 'help-someone-homeless-winter', 'food-banks-open-today'], cat='help', alts={'es': 'que-donar-a-un-banco-de-alimentos'})
 
-art('giving-tuesday-2026', 'en', 'Giving Tuesday, 1 December 2026: give to the places on the map',
-    'Giving Tuesday falls on 1 December 2026. How to give locally: food banks, soup kitchens and shelters near you, with their volunteer and donation pages.',
+art('giving-tuesday-2026', 'en', 'After Giving Tuesday 2026: keep giving to the places on the map',
+    'Giving Tuesday was on 1 December 2026, but food banks, soup kitchens and shelters need help all winter. How to give locally, with their volunteer and donation pages.',
     """
-! **Giving Tuesday is on 1 December 2026.** The simplest gift that goes far is local: a food bank, a soup kitchen or a shelter in your own city. Every city on SupportNear with a food page has a **volunteer and donate** page listing them, with phone numbers.
+! **Giving Tuesday was on 1 December 2026; the next one is on 30 November 2027.** Local food banks, soup kitchens and shelters need help all winter, and January is often harder than December. The simplest gift that goes far is local: a food bank, a soup kitchen or a shelter in your own city. Every city on SupportNear with a food page has a **volunteer and donate** page listing them, with phone numbers.
 
 ## Three ways to give
 
@@ -303,7 +303,7 @@ art('giving-tuesday-2026', 'en', 'Giving Tuesday, 1 December 2026: give to the p
 
 SupportNear is free and non-profit. The best way to help it is to [add a missing service](add-your-organisation) or share it with a library or day centre.
 """,
-    rel=['what-to-donate-food-bank', 'help-someone-homeless-winter'], cat='help')
+    rel=['what-to-donate-food-bank', 'help-someone-homeless-winter'], cat='help', upd='2026-12-08')
 
 art('emergency-numbers-by-country', 'en', 'Emergency numbers by country',
     'The emergency number in every country (112, 911, 999...) plus the social helplines we know, checked by hand.',
