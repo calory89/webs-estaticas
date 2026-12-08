@@ -66,7 +66,7 @@
 
   function init() {
     var mob = matchMedia('(max-width:860px)').matches;
-    map = L.map($('.dv-m'), { zoomControl: !mob, worldCopyJump: true, minZoom: 2, maxZoom: 18, zoomSnap: .5, attributionControl: true }).setView([18, 30], mob ? 2 : 2.5);
+    map = L.map($('.dv-m'), { zoomControl: !mob, worldCopyJump: true, minZoom: 2, maxZoom: 18, zoomSnap: 1, attributionControl: true }).setView([18, 30], mob ? 2 : 3);
     tiles.osm = L.tileLayer(OSM, { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
     tiles.sat = L.tileLayer(SAT, { maxZoom: 18, attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics' });
     layer = L.layerGroup().addTo(map);
