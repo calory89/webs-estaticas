@@ -3,6 +3,154 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'business',
+ 'slug': 'ntt-foreign-arrivals-october-2026-west-sumba-hotel-occupancy',
+ 'slugs': {'es': 'llegadas-extranjeros-ntt-octubre-2026-ocupacion-hoteles-sumba-occidental',
+           'id': 'kunjungan-wisman-ntt-oktober-2026-hunian-hotel-sumba-barat'},
+ 'date': '2026-12-09',
+ 'time': '06:00',
+ 'dateline': 'KUPANG',
+ 'kind': 'brief',
+ 'top': True,
+ 'image': {'ai': False,
+           'credit': 'Djakartacaver',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Bukit_Wairinding-Sumba_Timur.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: the grassy hills of Wairinding, East Sumba. It does not show the figures in this story. Photo: '
+                             'Djakartacaver, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: las colinas cubiertas de hierba de Wairinding, en Sumba Oriental. No muestra las cifras de esta '
+                             'noticia. Foto: Djakartacaver, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: perbukitan sabana Wairinding, Sumba Timur. Foto ini tidak menunjukkan angka dalam berita ini. Foto: '
+                             'Djakartacaver, CC BY-SA 4.0.'}},
+ 'keywords': {'en': ['NTT foreign visitors October 2026', 'West Sumba hotel occupancy', 'BPS NTT tourism', 'Sumba tourism 2026', 'Sumba hotels'],
+              'es': ['turistas extranjeros NTT octubre 2026', 'ocupación hotelera Sumba Occidental', 'BPS NTT turismo', 'turismo en Sumba 2026'],
+              'id': ['wisman NTT Oktober 2026',
+                     'hunian hotel Sumba Barat',
+                     'BPS NTT pariwisata',
+                     'pariwisata Sumba 2026',
+                     'TPK hotel bintang Sumba Barat']},
+ 'en': {'title': 'NTT foreign visits up 17.8% in October; West Sumba star hotels 50.8% full',
+        'dek': 'BPS says West Sumba had the second-highest star-hotel occupancy in NTT, but gives no foreign-visitor count for Sumba.',
+        'answer': 'BPS NTT said on 7 December 2026 that foreign visits to East Nusa Tenggara reached 27,434 in October, up 17.83% on October 2025 '
+                  'and down 3.13% on September. Star hotels in West Sumba were 50.84% occupied, the second highest of any regency or city in the '
+                  'province, ANTARA Kupang reported. The figures give no separate count for Sumba.',
+        'keys': ['Foreign visits to NTT: 27,434 in October 2026, up 17.83% year on year and down 3.13% from September.',
+                 'About 87.85% of foreign visitors came overland, 11.99% by air and 0.16% by sea; the top origins were Timor-Leste, Malaysia and '
+                 'Indonesians living abroad.',
+                 'Star-hotel occupancy in West Sumba was 50.84%, second to Manggarai Barat (58.68%) and ahead of Kupang city (40.98%).',
+                 'The province-wide star-hotel rate was 46.66%, lower than in September and in October 2025.',
+                 'The report gives no foreign-visitor count for Sumba and no Sumba figure for non-star hotels.'],
+        'visitors': 'Mid-range and star hotels in West Sumba were busier than most of NTT in October, so book ahead for the Christmas and New Year '
+                    'weeks. The data do not show how many guests were foreign.',
+        'body': '<p>Foreign visits to East Nusa Tenggara (NTT) rose almost 18% in October 2026 compared with a year earlier, and star hotels in West '
+                'Sumba were among the busiest in the province, according to Statistics NTT (BPS), as reported by ANTARA Kupang on 7 December 2026. '
+                'Times are WITA (UTC+8).</p><h2>The October numbers</h2><p>BPS NTT head Matamira B. Kale said the province recorded 27,434 foreign '
+                'visits in October. That is 17.83% more than in October 2025 but 3.13% fewer than in September 2026. Most arrived by land, 87.85%, '
+                'through the border posts at Motaain, Motamasin, Wini and Napan; 11.99% came by air and 0.16% by sea. The top three origins were '
+                'Timor-Leste, Malaysia and Indonesian citizens who have lived abroad for more than a year. Domestic trips to NTT reached 951,061, up '
+                '8.59% on October 2025, and about 90% of them came from inside the province.</p><h2>Where Sumba stands</h2><p>Star-hotel occupancy '
+                'across NTT was 46.66%, down 4.85% from September and 6.89% from October 2025. The highest rates were in Manggarai Barat (58.68%), '
+                'West Sumba (50.84%) and Kupang city (40.98%). Star hotels hosted 67,031 guests, 58.02% of them domestic, for an average stay of '
+                '1.63 nights. No Sumba regency appears among the top three for non-star hotels, which were led by Kupang regency '
+                '(33.82%).</p><h2>What the report does not say</h2><p>The article gives no foreign-visitor figure for Sumba, and because only about '
+                '12% of foreign visits came by air, the national border posts dominate the total. It does not say which hotels were counted or '
+                'whether the West Sumba rate is typical. This is a single-outlet report of BPS figures. For the previous month, see <a '
+                'href="/en/business/ntt-foreign-arrivals-september-2026-west-sumba-hotels/">our report on September</a>.</p><h2>What it means for '
+                'visitors, residents and investors</h2><p>Visitors: West Sumba hotels were busy, so reserve early for the year-end holidays; read '
+                'our page on <a href="/en/places/west-sumba-regency/">West Sumba</a>. Residents: steady hotel demand supports local jobs, though the '
+                'report shows no Sumba breakdown by guest origin. Investors: a 50.84% rate is a useful signal of demand but only a one-month '
+                'snapshot of star hotels; look at several months and at BPS regency tables before drawing conclusions.</p>',
+        'faq': [['How many foreign visitors came to NTT in October 2026?',
+                 'BPS NTT reported 27,434 foreign visits, up 17.83% on October 2025 and down 3.13% on September, according to ANTARA Kupang.'],
+                ['How full were West Sumba hotels in October 2026?',
+                 'Star hotels in West Sumba were 50.84% occupied, the second highest in NTT after Manggarai Barat, according to BPS NTT.']]},
+ 'es': {'title': 'Extranjeros en NTT +17,8%; hoteles de Sumba Occidental al 50,8%',
+        'dek': 'BPS dice que Sumba Occidental tuvo la segunda mayor ocupación de hoteles con estrellas de NTT, pero no da cifras de extranjeros en '
+               'Sumba.',
+        'answer': 'BPS NTT informó el 7 de diciembre de 2026 de que las visitas de extranjeros a Nusa Tenggara Oriental llegaron a 27.434 en '
+                  'octubre, un 17,83% más que en octubre de 2025 y un 3,13% menos que en septiembre. Los hoteles con estrellas de Sumba Occidental '
+                  'tuvieron una ocupación del 50,84%, la segunda más alta de la provincia, según ANTARA Kupang. Las cifras no dan un recuento aparte '
+                  'de Sumba.',
+        'keys': ['Visitas de extranjeros a NTT: 27.434 en octubre de 2026, un 17,83% más que hace un año y un 3,13% menos que en septiembre.',
+                 'Un 87,85% de los extranjeros llegó por tierra, un 11,99% por aire y un 0,16% por mar; los principales orígenes fueron Timor '
+                 'Oriental, Malasia e indonesios residentes en el extranjero.',
+                 'La ocupación de hoteles con estrellas en Sumba Occidental fue del 50,84%, tras Manggarai Barat (58,68%) y por delante de la ciudad '
+                 'de Kupang (40,98%).',
+                 'La tasa de toda la provincia fue del 46,66%, inferior a la de septiembre y a la de octubre de 2025.',
+                 'La información no da cifra de extranjeros en Sumba ni dato de Sumba para hoteles sin estrellas.'],
+        'visitors': 'Los hoteles con estrellas de Sumba Occidental estuvieron más llenos que la mayor parte de NTT en octubre, así que reserva con '
+                    'antelación para Navidad y Fin de Año. Los datos no muestran cuántos huéspedes eran extranjeros.',
+        'body': '<p>Las visitas de extranjeros a Nusa Tenggara Oriental (NTT) subieron casi un 18% en octubre de 2026 frente a un año antes, y los '
+                'hoteles con estrellas de Sumba Occidental figuraron entre los más ocupados de la provincia, según la oficina de estadística BPS '
+                'NTT, recogida por ANTARA Kupang el 7 de diciembre de 2026. Las horas son WITA (UTC+8).</p><h2>Las cifras de octubre</h2><p>El jefe '
+                'de BPS NTT, Matamira B. Kale, dijo que la provincia registró 27.434 visitas de extranjeros en octubre. Son un 17,83% más que en '
+                'octubre de 2025, pero un 3,13% menos que en septiembre de 2026. La mayoría llegó por tierra, el 87,85%, por los pasos de Motaain, '
+                'Motamasin, Wini y Napan; el 11,99% vino por aire y el 0,16% por mar. Los tres orígenes principales fueron Timor Oriental, Malasia y '
+                'ciudadanos indonesios que llevan más de un año viviendo fuera. Los viajes nacionales a NTT sumaron 951.061, un 8,59% más que en '
+                'octubre de 2025, y cerca del 90% procedían de dentro de la provincia.</p><h2>Dónde queda Sumba</h2><p>La ocupación de hoteles con '
+                'estrellas en NTT fue del 46,66%, un 4,85% menos que en septiembre y un 6,89% menos que en octubre de 2025. Las tasas más altas '
+                'fueron las de Manggarai Barat (58,68%), Sumba Occidental (50,84%) y la ciudad de Kupang (40,98%). Los hoteles con estrellas '
+                'recibieron 67.031 huéspedes, el 58,02% nacionales, con una estancia media de 1,63 noches. Ninguna regencia de Sumba figura entre '
+                'las tres primeras de hoteles sin estrellas, encabezadas por la regencia de Kupang (33,82%).</p><h2>Lo que la información no '
+                'dice</h2><p>El artículo no da cifra de extranjeros para Sumba y, como solo alrededor del 12% llegó por aire, los pasos fronterizos '
+                'dominan el total. Tampoco explica qué hoteles se contaron ni si la tasa de Sumba Occidental es habitual. Es una información de un '
+                'solo medio sobre cifras de BPS. Para septiembre, mira <a '
+                'href="/es/business/turistas-extranjeros-ntt-septiembre-2026-hoteles-sumba-occidental/">nuestra información sobre '
+                'septiembre</a>.</p><h2>Qué significa para visitantes, residentes e inversores</h2><p>Visitantes: los hoteles de Sumba Occidental '
+                'estuvieron concurridos, así que reserva pronto para las fiestas de fin de año; lee nuestra página de <a '
+                'href="/es/places/sumba-occidental-regencia/">Sumba Occidental</a>. Residentes: una demanda hotelera sostenida ayuda al empleo '
+                'local, aunque la información no desglosa Sumba por origen de los huéspedes. Inversores: un 50,84% es una señal útil de demanda, '
+                'pero solo una foto de un mes de los hoteles con estrellas; conviene mirar varios meses y las tablas de BPS por regencia antes de '
+                'sacar conclusiones.</p>',
+        'faq': [['¿Cuántos extranjeros visitaron NTT en octubre de 2026?',
+                 'BPS NTT registró 27.434 visitas de extranjeros, un 17,83% más que en octubre de 2025 y un 3,13% menos que en septiembre, según '
+                 'ANTARA Kupang.'],
+                ['¿Qué ocupación tuvieron los hoteles de Sumba Occidental en octubre de 2026?',
+                 'Los hoteles con estrellas de Sumba Occidental tuvieron una ocupación del 50,84%, la segunda más alta de NTT tras Manggarai Barat, '
+                 'según BPS NTT.']]},
+ 'id': {'title': 'Wisman NTT naik 17,83%; hotel bintang Sumba Barat terisi 50,84%',
+        'dek': 'BPS menyebut hunian hotel bintang Sumba Barat tertinggi kedua di NTT, tetapi tidak merinci jumlah wisman di Sumba.',
+        'answer': 'BPS NTT menyampaikan pada 7 Desember 2026 bahwa kunjungan wisatawan mancanegara ke Nusa Tenggara Timur mencapai 27.434 pada '
+                  'Oktober, naik 17,83 persen dibanding Oktober 2025 dan turun 3,13 persen dari September. Tingkat penghunian kamar hotel bintang di '
+                  'Sumba Barat 50,84 persen, tertinggi kedua di provinsi, lapor ANTARA Kupang. Angka itu tidak merinci wisman untuk Sumba.',
+        'keys': ['Kunjungan wisman ke NTT: 27.434 pada Oktober 2026, naik 17,83 persen secara tahunan dan turun 3,13 persen dari September.',
+                 'Sekitar 87,85 persen wisman masuk lewat darat, 11,99 persen lewat udara, dan 0,16 persen lewat laut; asal terbanyak Timor Leste, '
+                 'Malaysia, dan WNI yang tinggal di luar negeri.',
+                 'TPK hotel bintang di Sumba Barat 50,84 persen, di bawah Manggarai Barat (58,68 persen) dan di atas Kota Kupang (40,98 persen).',
+                 'TPK hotel bintang se-provinsi 46,66 persen, lebih rendah dari September dan Oktober 2025.',
+                 'Laporan tidak menyebut jumlah wisman di Sumba maupun angka hotel nonbintang untuk Sumba.'],
+        'visitors': 'Hotel bintang di Sumba Barat lebih ramai dibanding sebagian besar wilayah NTT pada Oktober, jadi pesan kamar lebih awal untuk '
+                    'libur Natal dan Tahun Baru. Data tidak menunjukkan berapa tamu yang berasal dari luar negeri.',
+        'body': '<p>Kunjungan wisatawan mancanegara ke Nusa Tenggara Timur (NTT) naik hampir 18 persen pada Oktober 2026 dibanding setahun '
+                'sebelumnya, dan hotel bintang di Sumba Barat termasuk yang paling ramai di provinsi ini, menurut Badan Pusat Statistik (BPS) NTT '
+                'yang dikutip ANTARA Kupang pada 7 Desember 2026. Waktu ditulis dalam WITA (UTC+8).</p><h2>Angka Oktober</h2><p>Kepala BPS NTT '
+                'Matamira B. Kale mengatakan provinsi ini mencatat 27.434 kunjungan wisman pada Oktober. Angka itu 17,83 persen lebih tinggi dari '
+                'Oktober 2025 tetapi 3,13 persen lebih rendah dari September 2026. Sebagian besar masuk lewat darat, 87,85 persen, melalui PLBN '
+                'Motaain, Motamasin, Wini, dan Napan; 11,99 persen lewat udara dan 0,16 persen lewat laut. Tiga asal terbanyak adalah Timor Leste, '
+                'Malaysia, dan WNI yang tinggal di luar negeri lebih dari setahun. Perjalanan wisatawan nusantara ke NTT mencapai 951.061, naik 8,59 '
+                'persen dibanding Oktober 2025, dan sekitar 90 persen berasal dari dalam provinsi.</p><h2>Posisi Sumba</h2><p>Tingkat penghunian '
+                'kamar (TPK) hotel bintang di NTT 46,66 persen, turun 4,85 persen dari September dan 6,89 persen dari Oktober 2025. TPK tertinggi '
+                'ada di Manggarai Barat (58,68 persen), Sumba Barat (50,84 persen), dan Kota Kupang (40,98 persen). Hotel bintang menerima 67.031 '
+                'tamu, 58,02 persen di antaranya wisatawan nusantara, dengan rata-rata menginap 1,63 malam. Tidak ada kabupaten di Sumba yang masuk '
+                'tiga besar hotel nonbintang, yang dipimpin Kabupaten Kupang (33,82 persen).</p><h2>Yang tidak disebutkan laporan</h2><p>Artikel itu '
+                'tidak memuat angka wisman untuk Sumba, dan karena hanya sekitar 12 persen wisman datang lewat udara, pos lintas batas mendominasi '
+                'total. Laporan juga tidak menjelaskan hotel mana yang dihitung atau apakah TPK Sumba Barat tergolong biasa. Ini laporan satu media '
+                'atas angka BPS. Untuk bulan sebelumnya, baca <a href="/id/business/kunjungan-wisman-ntt-september-2026-hotel-sumba-barat/">laporan '
+                'kami tentang September</a>.</p><h2>Apa artinya bagi wisatawan, warga, dan investor</h2><p>Wisatawan: hotel di Sumba Barat ramai, '
+                'jadi pesan lebih awal untuk libur akhir tahun; baca halaman <a href="/id/places/kabupaten-sumba-barat/">Kabupaten Sumba Barat</a>. '
+                'Warga: permintaan hotel yang stabil mendukung lapangan kerja lokal, meski laporan tidak merinci Sumba menurut asal tamu. Investor: '
+                'TPK 50,84 persen adalah sinyal permintaan yang berguna, tetapi hanya potret satu bulan hotel bintang; lihat beberapa bulan dan '
+                'tabel BPS per kabupaten sebelum menyimpulkan.</p>',
+        'faq': [['Berapa wisman yang datang ke NTT pada Oktober 2026?',
+                 'BPS NTT mencatat 27.434 kunjungan wisman, naik 17,83 persen dibanding Oktober 2025 dan turun 3,13 persen dari September, menurut '
+                 'ANTARA Kupang.'],
+                ['Berapa hunian hotel di Sumba Barat pada Oktober 2026?',
+                 'TPK hotel bintang di Sumba Barat 50,84 persen, tertinggi kedua di NTT setelah Manggarai Barat, menurut BPS NTT.']]},
+ 'sources': [['ANTARA Kupang: BPS: Kunjungan wisman ke NTT meningkat 17,83 persen pada Oktober 2026 (7 Dec 2026)',
+              'https://kupang.antaranews.com/berita/208699/bps-kunjungan-wisman-ke-ntt-meningkat-1783-persen-pada-oktober-2026']]},
 {'section': 'living',
  'slug': 'east-sumba-six-puskesmas-blud-health-centres-2026',
  'slugs': {'es': 'sumba-oriental-seis-puskesmas-blud-centros-salud-2026', 'id': 'sumba-timur-enam-puskesmas-blud-2026'},
@@ -10,7 +158,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'image': {'ai': False,
            'credit': 'Wybe',
            'license': 'CC BY 3.0',
