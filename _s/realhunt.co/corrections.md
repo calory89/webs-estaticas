@@ -8,12 +8,9 @@ Updated 9 December 2026
 
 ### Prices changed to match the advert
 
-The asking price on RealHunt changed for these homes: the nightly check read a new price in the original advert on two different days, or a person corrected it. Newest first (16).
+The asking price on RealHunt changed for these homes: the nightly check read a new price in the original advert on two different days, or a person corrected it. Newest first (13).
 
 Date | Home | Before | After
-9 December 2026 | [Furnished 3-bedroom house with garage and land in Roche Bois, Port Louis, Mauritius](https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k) | €94,000 | €99,090
-9 December 2026 | [Fully renovated 4-bedroom house with basement and garage in Junay, Burgundy](https://realhunt.co/deal/fr-junay-renovated-house-full-basement-garage-159k) | €159,000 | €149,900
-9 December 2026 | [4-bedroom manor house with garden, terrace and outbuilding in Durance, Lot-et-Garonne](https://realhunt.co/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k) | €149,800 | €128,400
 19 November 2026 | [The historic Savage House: a white Victorian with a gingerbread porch](https://realhunt.co/deal/us-north-carolina-victorian-170k) | €151,000 | €153,900
 19 November 2026 | [Well-kept A-frame on 2.5 acres in Michigan's Upper Peninsula](https://realhunt.co/deal/us-michigan-a-frame-2-5-acres-160k) | €142,200 | €173,100
 19 November 2026 | [Riverfront house on French Island with views of the Penobscot](https://realhunt.co/deal/us-maine-old-town-riverfront-185k) | €164,400 | €159,400
