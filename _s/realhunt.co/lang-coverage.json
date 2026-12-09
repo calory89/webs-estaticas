@@ -13,20 +13,20 @@
     "band": 68,
     "setting": 24,
     "beds": 36,
-    "area": 16,
+    "area": 15,
     "combo": 51,
-    "near": 14,
+    "near": 13,
     "ptype": 14,
-    "regionBand": 63,
-    "region": 48,
+    "regionBand": 64,
+    "region": 49,
     "town": 5
    },
    "by_country": {
     "denmark": 64,
     "france": 71,
-    "spain": 79,
+    "spain": 81,
     "united-states": 48,
-    "italy": 75,
+    "italy": 74,
     "greece": 43,
     "poland": 25,
     "sweden": 24,
@@ -52,11 +52,11 @@
     "ireland": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 64
+    "all countries": 63
    },
-   "homes": 1586,
-   "homes_with_title": 1586,
-   "not_published": 373,
+   "homes": 1580,
+   "homes_with_title": 1580,
+   "not_published": 372,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -295,7 +295,7 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/spain/fuerteventura",
+     "path": "/homes/spain/malaga",
      "why": "over the page budget of the language (640)"
     }
    ],
@@ -307,10 +307,10 @@
     "country": 30,
     "ccyBand": 23,
     "gband": 5,
-    "band": 68,
+    "band": 69,
     "setting": 24,
     "beds": 36,
-    "area": 16,
+    "area": 15,
     "ptype": 14,
     "regionBand": 65,
     "region": 52,
@@ -321,7 +321,7 @@
     "france": 44,
     "spain": 53,
     "united-states": 28,
-    "italy": 42,
+    "italy": 41,
     "greece": 17,
     "poland": 9,
     "sweden": 13,
@@ -331,7 +331,7 @@
     "germany": 6,
     "netherlands": 4,
     "bulgaria": 5,
-    "uruguay": 3,
+    "uruguay": 4,
     "switzerland": 5,
     "finland": 3,
     "slovenia": 4,
@@ -349,9 +349,9 @@
     "czech-republic": 1,
     "all countries": 9
    },
-   "homes": 1586,
-   "homes_with_title": 1586,
-   "not_published": 232,
+   "homes": 1580,
+   "homes_with_title": 1580,
+   "not_published": 231,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -512,10 +512,6 @@
     {
      "path": "/homes/chile/under-150000",
      "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/uruguay/under-100000",
-     "why": "over the page budget of the language (340)"
     },
     {
      "path": "/cheap-houses/under-100000-dollars-in-mexico",
@@ -592,6 +588,10 @@
     {
      "path": "/homes/germany/1-bedroom",
      "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/germany/2-bedroom",
+     "why": "over the page budget of the language (340)"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -607,20 +607,20 @@
     "band": 68,
     "setting": 24,
     "beds": 36,
-    "area": 16,
+    "area": 15,
     "combo": 51,
-    "near": 14,
+    "near": 13,
     "ptype": 14,
-    "regionBand": 63,
-    "region": 48,
+    "regionBand": 64,
+    "region": 49,
     "town": 5
    },
    "by_country": {
     "denmark": 64,
     "france": 71,
-    "spain": 79,
+    "spain": 81,
     "united-states": 48,
-    "italy": 75,
+    "italy": 74,
     "greece": 43,
     "poland": 25,
     "sweden": 24,
@@ -646,11 +646,11 @@
     "ireland": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 64
+    "all countries": 63
    },
-   "homes": 1586,
-   "homes_with_title": 1586,
-   "not_published": 373,
+   "homes": 1580,
+   "homes_with_title": 1580,
+   "not_published": 372,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -889,7 +889,7 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/spain/fuerteventura",
+     "path": "/homes/spain/malaga",
      "why": "over the page budget of the language (640)"
     }
    ],
@@ -908,9 +908,9 @@
     "beds": 31,
     "area": 14,
     "combo": 51,
-    "near": 14,
+    "near": 13,
     "ptype": 12,
-    "regionBand": 55,
+    "regionBand": 56,
     "region": 47,
     "town": 5
    },
@@ -926,7 +926,7 @@
     "japan": 28,
     "portugal": 20,
     "canada": 18,
-    "germany": 6,
+    "germany": 7,
     "netherlands": 4,
     "bulgaria": 10,
     "uruguay": 6,
@@ -945,11 +945,11 @@
     "ireland": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 64
+    "all countries": 63
    },
-   "homes": 1586,
-   "homes_with_title": 1586,
-   "not_published": 393,
+   "homes": 1580,
+   "homes_with_title": 1580,
+   "not_published": 392,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -1188,7 +1188,7 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/germany/chemnitz/under-50000",
+     "path": "/homes/greece/apartments",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1207,9 +1207,9 @@
     "beds": 31,
     "area": 14,
     "combo": 51,
-    "near": 14,
+    "near": 13,
     "ptype": 12,
-    "regionBand": 55,
+    "regionBand": 56,
     "region": 47,
     "town": 5
    },
@@ -1225,7 +1225,7 @@
     "japan": 28,
     "portugal": 20,
     "canada": 18,
-    "germany": 6,
+    "germany": 7,
     "netherlands": 4,
     "bulgaria": 10,
     "uruguay": 6,
@@ -1244,11 +1244,11 @@
     "ireland": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 64
+    "all countries": 63
    },
-   "homes": 1586,
-   "homes_with_title": 1586,
-   "not_published": 393,
+   "homes": 1580,
+   "homes_with_title": 1580,
+   "not_published": 392,
    "not_published_sample": [
     {
      "path": "/homes/south-africa",
@@ -1487,7 +1487,7 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/germany/chemnitz/under-50000",
+     "path": "/homes/greece/apartments",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1495,9 +1495,9 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 649,
-  "spanish_pages_linked": 649
+  "english_pages_linked": 648,
+  "spanish_pages_linked": 648
  },
- "home_pages_linked": 3024,
+ "home_pages_linked": 3012,
  "failures": []
 }

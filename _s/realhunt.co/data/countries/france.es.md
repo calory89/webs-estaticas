@@ -1,8 +1,8 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 8 de diciembre de 2026, RealHunt publica 312 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 312 casas es de 123.050 € (1.045 € por m², calculado con las 309 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 9 de diciembre de 2026, RealHunt publica 312 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 312 casas es de 123.050 € (1.045 € por m², calculado con las 309 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 8 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 9 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto anual sobre bienes inmuebles (taxe foncière) que fijan las administraciones locales, y los propietarios de una segunda vivienda amueblada pagan además el impuesto de habitación (taxe d'habitation), que algunos municipios incrementan con un recargo del 5% al 60%. |
-| Fecha de estas cifras | 8 de diciembre de 2026 |
+| Fecha de estas cifras | 9 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -657,6 +657,14 @@ Esta casa reformada de tres dormitorios está lista para entrar a vivir. La plan
 
 https://realhunt.co/es/deal/fr-tonneins-renovated-house-terrace-garage-127k
 
+### Casona con 4 dormitorios, jardín, terraza y dependencia en Durance, Lot-et-Garonne
+
+128.400 € · Durance, Lot-et-Garonne · 307 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
+
+Esta casona en Durance ofrece 307 m2 de superficie habitable y cuatro dormitorios. La planta baja tiene un recibidor, un estudio, un amplio salón, una sala de estar, una cocina, una cocina trasera y un aseo. En la planta superior hay cuatro dormitorios, dos baños y una habitación adicional, además de un aseo separado. Fuera, un parque de 4.900 m2 con árboles tiene un jardín, una terraza y una dependencia independiente, en una parcela de 52.743 sq ft. La vivienda cuenta con calefacción central de gasóleo y una plaza de aparcamiento. Precio 149.800 €, unos 488 €/m².
+
+https://realhunt.co/es/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k
+
 ### Casa de 4 dormitorios bien mantenida con jardín y acceso al lago en Callac, Bretaña
 
 129.000 € · Callac, Brittany · 115 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
@@ -688,14 +696,6 @@ https://realhunt.co/es/deal/fr-saint-martory-two-apartment-courtyard-house-139k
 Esta casa de 201 m² tiene cuatro dormitorios y un salón de 73 m² con un altillo que lo rodea. También cuenta con cocina independiente equipada, un aseo con ducha y una sala en planta baja que podría ser un despacho. Entre las zonas exteriores hay un jardín, una terraza cubierta y un patio privado. Un garaje, dos plazas de aparcamiento y 54.358 sq ft de terreno completan la parcela. Tiene calefacción eléctrica y el pueblo de Nanteuil-en-Vallée está a 10 minutos en coche. Precio 147.970 €, unos 736 €/m².
 
 https://realhunt.co/es/deal/fr-nanteuil-en-vallee-spacious-family-house-terrace-garden-148k
-
-### Casona con 4 dormitorios, jardín, terraza y dependencia en Durance, Lot-et-Garonne
-
-149.800 € · Durance, Lot-et-Garonne · 307 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
-
-Esta casona en Durance ofrece 307 m2 de superficie habitable y cuatro dormitorios. La planta baja tiene un recibidor, un estudio, un amplio salón, una sala de estar, una cocina, una cocina trasera y un aseo. En la planta superior hay cuatro dormitorios, dos baños y una habitación adicional, además de un aseo separado. Fuera, un parque de 4.900 m2 con árboles tiene un jardín, una terraza y una dependencia independiente, en una parcela de 52.743 sq ft. La vivienda cuenta con calefacción central de gasóleo y una plaza de aparcamiento. Precio 149.800 €, unos 488 €/m².
-
-https://realhunt.co/es/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k
 
 ### Casa de piedra renovada de 4 dormitorios con piscina y vistas en Allonne, Deux-Sèvres
 
@@ -1193,6 +1193,14 @@ Esta casa adosada bien mantenida ofrece 143 m2 de superficie habitable a un paso
 
 https://realhunt.co/es/deal/fr-richelieu-well-maintained-townhouse-walled-garden-145k
 
+### Casa totalmente reformada de 4 dormitorios con sótano y garaje en Junay, Borgoña
+
+149.900 € · Junay, Burgundy · 164 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-11-28
+
+Esta casa totalmente reformada está lista para entrar a vivir sin necesidad de obras. Tiene cuatro dormitorios, dos en la planta principal y dos en la planta superior, además de una cocina equipada y una gran sala de estar de casi 60 m² con insertable de leña. Dispone de balcón, sótano completo con zona de garaje y bodega, y un garaje independiente con foso de inspección y taller. La parcela tiene 11,388 sq ft. La calefacción es central de gasóleo con caldera de condensación, además de aire acondicionado reversible con bomba de calor y doble acristalamiento. Precio 159.000 €, unos 970 €/m².
+
+https://realhunt.co/es/deal/fr-junay-renovated-house-full-basement-garage-159k
+
 ### Casa de piedra lista para entrar a vivir, con terraza y jardín en Exideuil-sur-Vienne, Charente
 
 149.900 € · Exideuil-sur-Vienne, Charente · 143 m² · 6 dormitorios · nota RealHunt 83 · añadida el 2026-11-28
@@ -1216,14 +1224,6 @@ https://realhunt.co/es/deal/fr-ruffec-pavilion-pool-garden-terrace-views-150k
 Esta casa totalmente reformada se terminó en 2024 y tiene un tejado nuevo. La planta baja tiene un salón comedor de 34 m², una cocina equipada, un despacho, un lavadero y una galería de 30 m², y arriba hay cuatro dormitorios y un baño. En el exterior hay un jardín, un garaje de 19 m² con puerta eléctrica, un cobertizo de 13 m² y una dependencia de 11 m² en una parcela de 17,244 sq ft. Calefacción por caldera de gas y una estufa de leña nueva en el salón. Precio 159.000 €, unos 1.082 €/m².
 
 https://realhunt.co/es/deal/fr-exideuil-sur-vienne-renovated-house-garden-outbuildings-159k
-
-### Casa totalmente reformada de 4 dormitorios con sótano y garaje en Junay, Borgoña
-
-159.000 € · Junay, Burgundy · 164 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-11-28
-
-Esta casa totalmente reformada está lista para entrar a vivir sin necesidad de obras. Tiene cuatro dormitorios, dos en la planta principal y dos en la planta superior, además de una cocina equipada y una gran sala de estar de casi 60 m² con insertable de leña. Dispone de balcón, sótano completo con zona de garaje y bodega, y un garaje independiente con foso de inspección y taller. La parcela tiene 11,388 sq ft. La calefacción es central de gasóleo con caldera de condensación, además de aire acondicionado reversible con bomba de calor y doble acristalamiento. Precio 159.000 €, unos 970 €/m².
-
-https://realhunt.co/es/deal/fr-junay-renovated-house-full-basement-garage-159k
 
 ### Casa de campo independiente de 4 dormitorios con jardín y terreno en Plumieux, Côtes-d'Armor
 

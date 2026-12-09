@@ -1,6 +1,6 @@
 Title: Houses for sale in the United Kingdom (7, from €95,449)
 URL: https://realhunt.co/homes/united-kingdom
-Updated: 2026-12-08
+Updated: 2026-12-09
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in the United Kingdom
@@ -11,9 +11,9 @@ List last changed 28 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€95,509Terraced 2-bedroom family house with covered yardBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 10 days on RealHunt](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
-- [CheapestNew€95,449Two-bedroom house with garden and off-street parkingWingate, County Durham91 m² · 2 bed · €1,049/m² · 10 days on RealHunt](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
-- [Most space for the moneyNew€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 10 days on RealHunt](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
+- [Best scoreNew€95,509Terraced 2-bedroom family house with covered yardBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 11 days on RealHunt](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [CheapestNew€95,449Two-bedroom house with garden and off-street parkingWingate, County Durham91 m² · 2 bed · €1,049/m² · 11 days on RealHunt](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+- [Most space for the moneyNew€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 11 days on RealHunt](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 
 RealHunt lists 7 houses for sale in the United Kingdom today, priced from €95,449 to €198,400. The cheapest costs €95,449: [Two-bedroom house with garden and off-street parking in Wingate, County Durham](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k), in Wingate (91 m², 2 bedrooms). The median price is €121,000 (€1,505/m²), against €99,900 (€909/m²) for the 1641 homes on RealHunt in 39 countries.
 
@@ -41,7 +41,7 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of 8 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 9 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -49,13 +49,13 @@ Data of 8 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=United+Kingdom)
 
-- [Score 86New€95,509Terraced 2-bedroom family house with covered yardBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 10 days on RealHuntThis terraced family home in Bishop Auckland is offered for sale with no onward chain.](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
-- [Score 86New€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 10 days on RealHuntThis modern terraced house is in good condition and offered with no onward chain.](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
-- [Score 86New€95,449Two-bedroom house with garden and off-street parkingWingate, County Durham91 m² · 2 bed · €1,049/m² · 10 days on RealHuntThis is a two-bedroom mid terrace house in Wingate, County Durham.](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
-- [Score 83€198,400Refurbished period townhouse with a double garage in Lack village, County FermanaghLack, Northern Ireland107 m² · 3 bed · €1,854/m² · 18 days on RealHuntAsking £172,500 (about €198,400) for a 107 m² traditional end-terrace townhouse that has been fully and carefully refurbished, keeping its…](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k)
-- [Score 83€126,500Furnished two-bedroom house with Moray Firth sea views in the harbour town of MacduffMacduff, Aberdeenshire70 m² · 2 bed · €1,807/m² · 20 days on RealHuntA well-presented semi-detached house in the centre of Macduff, a coastal town on the Moray Firth in north-east Scotland, sold fully furnished and…](https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k)
-- [Score 83€161,000Well-kept three-bed semi-detached house with solar panels in Enniskillen, FermanaghEnniskillen, Northern Ireland107 m² · 3 bed · €1,505/m² · 18 days on RealHuntAsking £140,000 (about €161,000).](https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)
-- [Score 81€121,000Traditional two-bedroom cottage with wood burner and large garden in Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 bed · €1,806/m² · 20 days on RealHuntA traditional terraced cottage in the centre of Whithorn, in the far south-west of Scotland.](https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k)
+- [Score 86New€95,509Terraced 2-bedroom family house with covered yardBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 11 days on RealHuntThis terraced family home in Bishop Auckland is offered for sale with no onward chain.](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
+- [Score 86New€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 11 days on RealHuntThis modern terraced house is in good condition and offered with no onward chain.](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
+- [Score 86New€95,449Two-bedroom house with garden and off-street parkingWingate, County Durham91 m² · 2 bed · €1,049/m² · 11 days on RealHuntThis is a two-bedroom mid terrace house in Wingate, County Durham.](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+- [Score 83€198,400Refurbished period townhouse with a double garage in Lack village, County FermanaghLack, Northern Ireland107 m² · 3 bed · €1,854/m² · 19 days on RealHuntAsking £172,500 (about €198,400) for a 107 m² traditional end-terrace townhouse that has been fully and carefully refurbished, keeping its…](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k)
+- [Score 83€126,500Furnished two-bedroom house with Moray Firth sea views in the harbour town of MacduffMacduff, Aberdeenshire70 m² · 2 bed · €1,807/m² · 21 days on RealHuntA well-presented semi-detached house in the centre of Macduff, a coastal town on the Moray Firth in north-east Scotland, sold fully furnished and…](https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k)
+- [Score 83€161,000Well-kept three-bed semi-detached house with solar panels in Enniskillen, FermanaghEnniskillen, Northern Ireland107 m² · 3 bed · €1,505/m² · 19 days on RealHuntAsking £140,000 (about €161,000).](https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)
+- [Score 81€121,000Traditional two-bedroom cottage with wood burner and large garden in Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 bed · €1,806/m² · 21 days on RealHuntA traditional terraced cottage in the centre of Whithorn, in the far south-west of Scotland.](https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k)
 
 ### Compare the 7 homes, cheapest first
 
@@ -146,9 +146,9 @@ By setting [Village houses 4](https://realhunt.co/homes/united-kingdom/village-h
 
 By feature [With a garden 6](https://realhunt.co/cheap-houses/with-garden-in-united-kingdom) [With a garage 4](https://realhunt.co/cheap-houses/with-garage-in-united-kingdom) [Quiet location 3](https://realhunt.co/cheap-houses/quiet-location-in-united-kingdom) [Over 80 m² 4](https://realhunt.co/cheap-houses/over-80-sqm-in-united-kingdom)
 
-Neighbouring countries [Ireland 4](https://realhunt.co/homes/ireland) [France 293](https://realhunt.co/homes/france)
+Neighbouring countries [Ireland 4](https://realhunt.co/homes/ireland) [France 289](https://realhunt.co/homes/france)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 293](https://realhunt.co/homes/france) [Spain 161](https://realhunt.co/homes/spain) [United States 139](https://realhunt.co/homes/united-states) [Italy 107](https://realhunt.co/homes/italy) [Greece 73](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 11](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [Panama 7](https://realhunt.co/homes/panama) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 161](https://realhunt.co/homes/spain) [United States 139](https://realhunt.co/homes/united-states) [Italy 106](https://realhunt.co/homes/italy) [Greece 72](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 11](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [Panama 7](https://realhunt.co/homes/panama) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 7 of these 7 homes were checked against the original listing in the last 30 days.
 
@@ -159,4 +159,4 @@ These listings come from green-acres.fr (3), onthemarket.com (2), propertypal.co
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in the United Kingdom](https://realhunt.co/sitemap/united-kingdom)
 
 ---
-Source: https://realhunt.co/homes/united-kingdom (RealHunt, 2026-12-08). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/united-kingdom (RealHunt, 2026-12-09). Licence CC BY 4.0: quote it with a link to the page.

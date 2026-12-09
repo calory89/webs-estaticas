@@ -1,11 +1,11 @@
 {
  "summary": {
-  "pages": 7836,
-  "indexable": 6967,
+  "pages": 7834,
+  "indexable": 6965,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
-  "title_over_60": 4,
+  "title_over_60": 6,
   "desc_over_155": 0,
   "desc_under_120": 0,
   "desc_out_of_range": 0,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 6948,
+  "pages_with_hreflang": 6946,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
   "with_lastmod": 6551,
-  "redirects": 3190,
-  "moved_stubs": 470
+  "redirects": 3192,
+  "moved_stubs": 472
  },
  "failures": [],
  "groups": {
@@ -139,7 +139,7 @@
    "pages": 484,
    "indexable": 484,
    "noindex": 0,
-   "median_words": 1888,
+   "median_words": 1891,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -157,7 +157,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 465,
+   "median_words": 515,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -203,7 +203,7 @@
    "indexable": 1641,
    "noindex": 0,
    "median_words": 1580,
-   "title_over_60": 1,
+   "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -364,7 +364,7 @@
    "pages": 484,
    "indexable": 484,
    "noindex": 0,
-   "median_words": 2159,
+   "median_words": 2188,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -382,7 +382,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 567,
+   "median_words": 633,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -428,7 +428,7 @@
    "indexable": 1641,
    "noindex": 0,
    "median_words": 1541,
-   "title_over_60": 1,
+   "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -514,10 +514,10 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 588,
-   "indexable": 588,
+   "pages": 587,
+   "indexable": 587,
    "noindex": 0,
-   "median_words": 1827,
+   "median_words": 1811,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -580,7 +580,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 348,
+   "median_words": 412,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,8 +820,8 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 588,
-   "indexable": 588,
+   "pages": 587,
+   "indexable": 587,
    "noindex": 0,
    "median_words": 1589,
    "title_over_60": 0,
@@ -949,7 +949,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 301,
+   "median_words": 359,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 6965,
+   "pages with JSON-LD changed": 6963,
    "RealEstateListing: availability left out (advert not confirmed)": 562,
    "Article: image added from the share card": 52
   },
@@ -1192,12 +1192,14 @@
   "title_over_60": [
    "/cheap-houses/unusual-buildings-in-denmark",
    "/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
+   "/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k",
    "/es/cheap-houses/unusual-buildings-in-denmark",
-   "/es/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k"
+   "/es/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
+   "/es/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k"
   ]
  },
  "spanish": {
-  "twins": 1673,
+  "twins": 1672,
   "groups": {
    "homes": {
     "pages": 1641,
@@ -1208,9 +1210,9 @@
     "spanish_pct": 0
    },
    "places": {
-    "pages": 1114,
-    "twins": 1114,
-    "words": 981697,
+    "pages": 1113,
+    "twins": 1113,
+    "words": 979756,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1225,7 +1227,7 @@
    "content": {
     "pages": 599,
     "twins": 597,
-    "words": 469954,
+    "words": 469992,
     "english": 88,
     "by_hand": 44,
     "spanish_pct": 99.98
@@ -1241,17 +1243,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 7836,
-   "indexable": 6967,
+   "checked": 7834,
+   "indexable": 6965,
    "max_depth": 3,
-   "titles_changed_since_last_build": 36,
+   "titles_changed_since_last_build": 219,
    "external_link_hosts": 334,
-   "click_handler_instead_of_link": 2180,
+   "click_handler_instead_of_link": 2178,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 20,
+   "keyword_stuffing": 19,
    "year_in_title": 2,
-   "near_identical_pages": 569,
-   "title_changed_twice_in_28_days": 5,
+   "near_identical_pages": 568,
+   "title_changed_twice_in_28_days": 82,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1298,7 +1300,7 @@
     "/cheap-houses/cheapest-in-france: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/cheapest-in-greece: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 7 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/cheapest-in-japan: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 9 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
-    "... 2140 more"
+    "... 2138 more"
    ],
    "no_text_without_javascript": [
     "/ecobeachcity (39 words)"
@@ -1306,9 +1308,8 @@
    "keyword_stuffing": [
     "/es/homes/denmark/page/13: \"dormitorios bien\" 13 times, 6% of the words",
     "/es/homes/denmark/page/8: \"copenhague apartamento\" 27 times, 10% of the words",
-    "/es/homes/france/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
-    "/es/homes/france/page/7: \"dormitorios con jardín\" 16 times, 11% of the words",
-    "/es/homes/france/page/9: \"dormitorios con jardín\" 10 times, 7% of the words",
+    "/es/homes/france/page/4: \"dormitorios con jardín\" 11 times, 8% of the words",
+    "/es/homes/france/page/7: \"dormitorios con jardín\" 15 times, 10% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 19 times, 9% of the words",
     "/homes/denmark/page/10: \"bedroom house\" 25 times, 13% of the words",
     "/homes/denmark/page/11: \"bedroom house\" 27 times, 15% of the words",
@@ -1317,12 +1318,12 @@
     "/homes/denmark/page/14: \"bedroom house\" 24 times, 13% of the words",
     "/homes/denmark/page/7: \"bedroom house\" 13 times, 7% of the words",
     "/homes/denmark/page/9: \"bedroom house\" 14 times, 7% of the words",
-    "/homes/france/page/2: \"house with garden\" 12 times, 10% of the words",
+    "/homes/france/page/2: \"house with garden\" 11 times, 9% of the words",
     "/homes/france/page/3: \"house with garden\" 11 times, 9% of the words",
-    "/homes/france/page/4: \"house with garden\" 10 times, 8% of the words",
-    "/homes/france/page/7: \"house with garden\" 14 times, 11% of the words",
-    "/homes/france/page/8: \"house with garden\" 11 times, 9% of the words",
-    "/homes/france/page/9: \"house with garden\" 12 times, 10% of the words",
+    "/homes/france/page/4: \"house with garden\" 11 times, 9% of the words",
+    "/homes/france/page/7: \"house with garden\" 15 times, 12% of the words",
+    "/homes/france/page/8: \"house with garden\" 10 times, 8% of the words",
+    "/homes/france/page/9: \"house with garden\" 10 times, 8% of the words",
     "/homes/spain/page/2: \"bedroom house\" 13 times, 7% of the words"
    ],
    "year_in_title": [
@@ -1370,21 +1371,57 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/french-in-dominican-republic (94%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
-    "... 529 more"
+    "... 528 more"
    ],
    "title_changed_twice_in_28_days": [
-    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (676, from €7,400)",
-    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (958, from €7,400)",
-    "/cheap-houses/under-50000-pounds: Cheap homes for sale under £50,000 (307, from €7,400)",
-    "/es/cheap-houses/under-100000-pounds: Viviendas baratas en venta por menos de 100.000 libras (958)",
-    "/es/cheap-houses/under-50000-pounds: Viviendas baratas en venta por menos de 50.000 libras (307)"
+    "/cheap-houses/by-the-sea: Houses by the sea (183, from €15,322) · RealHunt",
+    "/cheap-houses/houses-under-100000-in-italy: Cheap houses for sale in Italy under €100,000 (35)",
+    "/cheap-houses/in-the-mountains: Cheap houses in the mountains (66, from €7,400) · RealHunt",
+    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (566, from €10,240)",
+    "/cheap-houses/new-this-month: Houses added in the last 30 days (1165, from €15,322)",
+    "/cheap-houses/new-this-month-in-greece: Houses added in the last 30 days in Greece (59) · RealHunt",
+    "/cheap-houses/new-this-month-in-italy: Homes added in the last 30 days in Italy (53, from €55,000)",
+    "/cheap-houses/over-120-sqm: Cheap houses over 120 m² (803, from €15,322) · RealHunt",
+    "/cheap-houses/over-80-sqm: Houses over 80 m² (1225, from €7,400) · RealHunt",
+    "/cheap-houses/over-80-sqm-in-greece: Houses over 80 m² in Greece (47, from €50,000) · RealHunt",
+    "/cheap-houses/over-80-sqm-in-italy: Houses over 80 m² in Italy (52, from €22,000) · RealHunt",
+    "/cheap-houses/turnkey: Cheap move-in ready homes (425, from €15,930) · RealHunt",
+    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (819, from €7,400)",
+    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (675, from €7,400)",
+    "/cheap-houses/under-100000-dollars-in-italy: Cheap homes for sale in Italy under $100,000 (50) · RealHunt",
+    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (955, from €7,400)",
+    "/cheap-houses/under-100000-pounds-in-france: Cheap houses for sale in France under £100,000 (133)",
+    "/cheap-houses/under-100000-pounds-in-italy: Cheap homes for sale in Italy under £100,000 (65) · RealHunt",
+    "/cheap-houses/under-50000-pounds: Cheap homes for sale under £50,000 (306, from €7,400)",
+    "/cheap-houses/under-75000: Cheap houses for sale under €75,000 (479, from €7,400)",
+    "/cheap-houses/village-houses: Cheap village houses (923, from €7,400) · RealHunt",
+    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (785, from €10,240)",
+    "/cheap-houses/with-fireplace: Houses with a fireplace (366, from €7,400) · RealHunt",
+    "/cheap-houses/with-garage: Houses with a garage (572, from €17,158) · RealHunt",
+    "/cheap-houses/with-garden: Houses with a garden (783, from €17,158) · RealHunt",
+    "/cheap-houses/with-land: Cheap houses with 1,000 m² of land or more (227) · RealHunt",
+    "/cheap-houses/with-olive-trees-or-vines: Houses with olive trees, vines or fruit trees (64)",
+    "/cheap-houses/with-sea-view: Homes with a sea view (76, from €10,240) · RealHunt",
+    "/es/cheap-houses/by-the-sea: Casas junto al mar en venta (183, desde 15.322 €) · RealHunt",
+    "/es/cheap-houses/houses-under-100000-in-italy: Casas baratas en venta en Italia por menos de 100.000 € (35)",
+    "/es/cheap-houses/in-the-mountains: Casas baratas de montaña en venta (66, desde 7.400 €)",
+    "/es/cheap-houses/near-an-airport: Viviendas a menos de 30 km de un aeropuerto en venta (566)",
+    "/es/cheap-houses/new-this-month: Casas añadidas en los últimos 30 días en venta (1165)",
+    "/es/cheap-houses/over-120-sqm: Casas baratas de más de 120 m² en venta (803) · RealHunt",
+    "/es/cheap-houses/over-80-sqm: Casas de más de 80 m² en venta (1225, desde 7.400 €)",
+    "/es/cheap-houses/over-80-sqm-in-greece: Casas de más de 80 m² en venta en Grecia (47) · RealHunt",
+    "/es/cheap-houses/over-80-sqm-in-italy: Casas de más de 80 m² en venta en Italia (52) · RealHunt",
+    "/es/cheap-houses/turnkey: Viviendas baratas para entrar a vivir en venta (425)",
+    "/es/cheap-houses/under-100000: Casas baratas en venta por menos de 100.000 € (819)",
+    "/es/cheap-houses/under-100000-dollars-in-italy: Casas baratas en Italia por menos de 100.000 dólares (50)",
+    "... 42 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 190,
-   "2": 5065,
-   "3": 1710
+   "2": 5061,
+   "3": 1712
   },
   "noindex": {
    "set by its template": 419,
@@ -1507,7 +1544,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2726,
-     "over": 653,
+     "over": 652,
      "biggest": [
       {
        "path": "/es/homes/denmark",
@@ -1515,7 +1552,7 @@
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 151.5
+       "kb": 151.4
       },
       {
        "path": "/es/homes/france/under-100000",
@@ -1523,7 +1560,7 @@
       },
       {
        "path": "/es/homes/france/4-bedroom/under-150000",
-       "kb": 150.3
+       "kb": 150.4
       },
       {
        "path": "/es/homes/france",
@@ -1534,7 +1571,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 629,
+     "over": 626,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1546,11 +1583,11 @@
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 127.4
+       "kb": 127.3
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-france",
-       "kb": 126.4
+       "kb": 126.3
       },
       {
        "path": "/ru/homes/united-states",
@@ -1591,7 +1628,7 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 512,
+  "sitemap-countries.xml": 511,
   "sitemap-prices.xml": 116,
   "sitemap-cheap-houses.xml": 485,
   "sitemap-guides.xml": 61,
@@ -1656,7 +1693,7 @@
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 110,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 512,
+  "sitemap-es-countries.xml": 511,
   "sitemap-es-prices.xml": 116,
   "sitemap-es-cheap-houses.xml": 485,
   "sitemap-es-guides.xml": 61,

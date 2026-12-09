@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 1641 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-08 05:34 UTC.
+Today: 1641 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-09 01:58 UTC.
 
 ## Key pages
 
@@ -30,10 +30,10 @@ Today: 1641 homes in 39 countries (a country counts from 3 homes). Updated 2026-
 - [The best homes on RealHunt, by country](https://realhunt.co/best)
 - [What €100,000 buys in 32 countries](https://realhunt.co/what-100k-buys)
 - [Houses for sale in Denmark (421, from €17,158)](https://realhunt.co/homes/denmark)
-- [Houses for sale in France (293, from €39,000)](https://realhunt.co/homes/france)
+- [Houses for sale in France (289, from €39,000)](https://realhunt.co/homes/france)
 - [Houses for sale in Spain (161, from €39,000)](https://realhunt.co/homes/spain)
 - [Houses for sale in the United States (139, from €30,090)](https://realhunt.co/homes/united-states)
-- [Houses for sale in Italy (107, from €12,000)](https://realhunt.co/homes/italy)
+- [Houses for sale in Italy (106, from €12,000)](https://realhunt.co/homes/italy)
 
 ### For buying costs
 
@@ -202,7 +202,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Czech Republic](https://realhunt.co/llms/czech-republic.txt): 3 homes
 - [Latvia](https://realhunt.co/llms/latvia.txt): 3 homes
 
-## Countries (figures of 2026-12-08)
+## Countries (figures of 2026-12-09)
 
 - [Denmark](https://realhunt.co/homes/denmark): 421 homes from €17,158, median €93,100 (€583/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md
 - [France](https://realhunt.co/homes/france): 312 homes from €39,000, median €123,050 (€1,045/m²); buying costs about 7 to 8.5% on top of the price. Text: https://realhunt.co/homes/france.md. Data: https://realhunt.co/data/countries/france.json, https://realhunt.co/data/countries/france.md

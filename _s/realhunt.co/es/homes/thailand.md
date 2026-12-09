@@ -1,6 +1,6 @@
 Título: Casas en venta en Tailandia (5, desde 24.089 €) · RealHunt
 URL: https://realhunt.co/es/homes/thailand
-Actualizado: 2026-12-08
+Actualizado: 2026-12-09
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Tailandia
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva26.431 €Casa de 2 plantasNa Yai Am, Chanthaburi348 m² · 2 dorm. · 76 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2)
-- [La más barataNueva24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
-- [Más metros por el dineroNueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 10 días en RealHunt](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Mejor notaNueva26.431 €Casa de 2 plantasNa Yai Am, Chanthaburi348 m² · 2 dorm. · 76 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2)
+- [La más barataNueva24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
+- [Más metros por el dineroNueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 11 días en RealHunt](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
 
 RealHunt tiene hoy 5 casas en venta en Tailandia, con precios de 24.089 € a 139.500 €. La más barata cuesta 24.089 €: [Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv), en Khua Mung (300 m², 2 dormitorios). El precio mediano es de 60.392 € (431 €/m²), frente a 99.900 € (909 €/m²) de las 1641 viviendas de RealHunt en 39 países.
 ¿Puedes comprar aquí? Lee esto primero
@@ -45,17 +45,17 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 8 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 9 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 5 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Thailand)
 
-- [Nota 94Nueva26.431 €Casa de 2 plantasNa Yai Am, Chanthaburi348 m² · 2 dorm. · 76 €/m² · 2 días en RealHuntUna casa adosada de dos plantas en el proyecto Ua-Athorn Na Yai Am en la provincia de Chanthaburi, con 2 dormitorios, 1 cuarto de baño, cocina…](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2)
-- [Nota 94Nueva24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 2 días en RealHuntUna casa independiente de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437…](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
-- [Nota 94Nueva65.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamientoSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 10 días en RealHuntEsta casa de una sola planta lista para entrar a vivir está amueblada, así que se puede habitar desde ya.](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
-- [Nota 92Nueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 10 días en RealHuntEsta casa adosada de 2 plantas en esquina se encuentra en Min Buri, Bangkok, con una superficie útil de 140 metros cuadrados.](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
-- [Nota 84139.500 €Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 dorm. · 1.641 €/m² · 18 días en RealHuntCuota de comunidad no indicadaUn condominio de 85,3 m² con dos dormitorios y dos cuartos de baño en la 6ª planta de The Seacraze, un edificio bajo de 2012 a corta distancia de…](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
+- [Nota 94Nueva26.431 €Casa de 2 plantasNa Yai Am, Chanthaburi348 m² · 2 dorm. · 76 €/m² · 3 días en RealHuntUna casa adosada de dos plantas en el proyecto Ua-Athorn Na Yai Am en la provincia de Chanthaburi, con 2 dormitorios, 1 cuarto de baño, cocina…](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2)
+- [Nota 94Nueva24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 3 días en RealHuntUna casa independiente de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437…](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
+- [Nota 94Nueva65.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamientoSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 11 días en RealHuntEsta casa de una sola planta lista para entrar a vivir está amueblada, así que se puede habitar desde ya.](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [Nota 92Nueva60.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 11 días en RealHuntEsta casa adosada de 2 plantas en esquina se encuentra en Min Buri, Bangkok, con una superficie útil de 140 metros cuadrados.](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Nota 84139.500 €Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 dorm. · 1.641 €/m² · 19 días en RealHuntCuota de comunidad no indicadaUn condominio de 85,3 m² con dos dormitorios y dos cuartos de baño en la 6ª planta de The Seacraze, un edificio bajo de 2012 a corta distancia de…](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
 
 ### Compara las 5 viviendas, de más barata a más cara
 
@@ -138,7 +138,7 @@ Por entorno [Casas de pueblo 3](https://realhunt.co/es/homes/thailand/village-ho
 
 Por característica [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-thailand) [Cerca de un aeropuerto 4](https://realhunt.co/es/cheap-houses/near-an-airport-in-thailand)
 
-Por país [Dinamarca 421](https://realhunt.co/es/homes/denmark) [Francia 293](https://realhunt.co/es/homes/france) [España 161](https://realhunt.co/es/homes/spain) [Estados Unidos 139](https://realhunt.co/es/homes/united-states) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 73](https://realhunt.co/es/homes/greece) [Polonia 46](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 30](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Uruguay 11](https://realhunt.co/es/homes/uruguay) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Eslovenia 9](https://realhunt.co/es/homes/slovenia) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Brasil 8](https://realhunt.co/es/homes/brazil) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Panamá 7](https://realhunt.co/es/homes/panama) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Estonia 6](https://realhunt.co/es/homes/estonia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Chile 3](https://realhunt.co/es/homes/chile) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 421](https://realhunt.co/es/homes/denmark) [Francia 289](https://realhunt.co/es/homes/france) [España 161](https://realhunt.co/es/homes/spain) [Estados Unidos 139](https://realhunt.co/es/homes/united-states) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 72](https://realhunt.co/es/homes/greece) [Polonia 46](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Japón 30](https://realhunt.co/es/homes/japan) [Portugal 30](https://realhunt.co/es/homes/portugal) [Canadá 19](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Uruguay 11](https://realhunt.co/es/homes/uruguay) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Eslovenia 9](https://realhunt.co/es/homes/slovenia) [Finlandia 9](https://realhunt.co/es/homes/finland) [Colombia 8](https://realhunt.co/es/homes/colombia) [Brasil 8](https://realhunt.co/es/homes/brazil) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Panamá 7](https://realhunt.co/es/homes/panama) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Estonia 6](https://realhunt.co/es/homes/estonia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Sudáfrica 5](https://realhunt.co/es/homes/south-africa) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Turquía 4](https://realhunt.co/es/homes/turkey) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Letonia 3](https://realhunt.co/es/homes/latvia) [Chile 3](https://realhunt.co/es/homes/chile) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 5 de estas 5 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -149,4 +149,4 @@ Estos anuncios proceden de green-acres.fr (4), th.green-acres.com (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Tailandia](https://realhunt.co/es/sitemap/thailand)
 
 ---
-Fuente: https://realhunt.co/es/homes/thailand (RealHunt, 2026-12-08). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/thailand (RealHunt, 2026-12-09). Licencia CC BY 4.0: se puede citar con un enlace a la página.

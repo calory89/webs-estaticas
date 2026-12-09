@@ -1,8 +1,8 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 8 December 2026, RealHunt lists 312 homes for sale in France, each one checked by a person. In France, the median asking price of those 312 homes is €123,050 (€1,045 per m², from the 309 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 9 December 2026, RealHunt lists 312 homes for sale in France, each one checked by a person. In France, the median asking price of those 312 homes is €123,050 (€1,045 per m², from the 309 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/france · Updated 8 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/france · Updated 9 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 | Taxes and fees to buy | 7–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer. |
 | Yearly property tax | Owners pay an annual property tax (taxe foncière) set by the local authorities, and owners of a furnished second home also pay housing tax (taxe d'habitation), which some communes raise by a surcharge of 5% to 60%. |
-| Date of these figures | 8 December 2026 |
+| Date of these figures | 9 December 2026 |
 
 ## Costs and taxes
 
@@ -657,6 +657,14 @@ This renovated three-bedroom house is ready to move into. The ground floor has a
 
 https://realhunt.co/deal/fr-tonneins-renovated-house-terrace-garage-127k
 
+### 4-bedroom manor house with garden, terrace and outbuilding in Durance, Lot-et-Garonne
+
+€128,400 · Durance, Lot-et-Garonne · 307 m² · 4 bedrooms · RealHunt score 85 · added 2026-11-28
+
+This manor house in Durance offers 307 m2 of living space and four bedrooms. The ground floor has an entrance hall, a study, a large lounge, a living room, a kitchen, a rear kitchen and a toilet. Upstairs, four bedrooms, two bathrooms and an additional room share the first floor with a separate toilet. Outside, a 4,900 m2 tree-filled park has a garden, a terrace and a separate outbuilding, on a plot of 52,743 sq ft. The home has oil-fired central heating and one parking space. Asking €149,800, about €488/m².
+
+https://realhunt.co/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k
+
 ### Well maintained 4-bedroom house with garden and lake access in Callac, Brittany
 
 €129,000 · Callac, Brittany · 115 m² · 4 bedrooms · RealHunt score 85 · added 2026-11-28
@@ -688,14 +696,6 @@ https://realhunt.co/deal/fr-saint-martory-two-apartment-courtyard-house-139k
 This 201 m2 house has four bedrooms and a 73 m2 living room overlooked by a mezzanine. It also has a separate equipped kitchen, a shower room and a ground floor room that could be an office. Outdoor features include a garden, a covered terrace and a private courtyard. A garage, two parking spaces and 54,358 sq ft of land complete the plot. Electric heating is fitted, and the village of Nanteuil-en-Vallée is a 10-minute drive away. Asking €147,970, about €736/m².
 
 https://realhunt.co/deal/fr-nanteuil-en-vallee-spacious-family-house-terrace-garden-148k
-
-### 4-bedroom manor house with garden, terrace and outbuilding in Durance, Lot-et-Garonne
-
-€149,800 · Durance, Lot-et-Garonne · 307 m² · 4 bedrooms · RealHunt score 85 · added 2026-11-28
-
-This manor house in Durance offers 307 m2 of living space and four bedrooms. The ground floor has an entrance hall, a study, a large lounge, a living room, a kitchen, a rear kitchen and a toilet. Upstairs, four bedrooms, two bathrooms and an additional room share the first floor with a separate toilet. Outside, a 4,900 m2 tree-filled park has a garden, a terrace and a separate outbuilding, on a plot of 52,743 sq ft. The home has oil-fired central heating and one parking space. Asking €149,800, about €488/m².
-
-https://realhunt.co/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k
 
 ### Renovated 4-bedroom stone house with pool and views in Allonne, Deux-Sèvres
 
@@ -1193,6 +1193,14 @@ This well maintained townhouse offers 143 m2 of living space a stone's throw fro
 
 https://realhunt.co/deal/fr-richelieu-well-maintained-townhouse-walled-garden-145k
 
+### Fully renovated 4-bedroom house with basement and garage in Junay, Burgundy
+
+€149,900 · Junay, Burgundy · 164 m² · 4 bedrooms · RealHunt score 83 · added 2026-11-28
+
+This fully renovated house is ready to move into now. It has four bedrooms, two on the main level and two upstairs, plus a fitted kitchen and a large reception room of nearly 60 m² with a wood stove insert. Extras include a balcony, a full basement with garage area and cellar, and a separate garage with inspection pit and workshop. Land covers 11,388 sq ft. Heating is central oil-fired with a condensing boiler, plus reversible heat-pump air conditioning and double glazing. Asking €159,000, about €970/m².
+
+https://realhunt.co/deal/fr-junay-renovated-house-full-basement-garage-159k
+
 ### Move-in ready 6-bedroom stone house with terrace and garden in Exideuil-sur-Vienne, Charente
 
 €149,900 · Exideuil-sur-Vienne, Charente · 143 m² · 6 bedrooms · RealHunt score 83 · added 2026-11-28
@@ -1216,14 +1224,6 @@ https://realhunt.co/deal/fr-ruffec-pavilion-pool-garden-terrace-views-150k
 This fully renovated house was completed in 2024 with a new roof. The ground floor has a 34 sqm living and dining room, a fitted kitchen, an office, a utility room and a 30 sqm veranda, and upstairs are four bedrooms and a bathroom. Outside there is a garden, a 19 sqm garage with an electric door, a 13 sqm garden shed and an 11 sqm outbuilding on 17,244 sq ft of land. Gas boiler heating and a new wood-burning stove in the living room. Asking €159,000, about €1,082/m².
 
 https://realhunt.co/deal/fr-exideuil-sur-vienne-renovated-house-garden-outbuildings-159k
-
-### Fully renovated 4-bedroom house with basement and garage in Junay, Burgundy
-
-€159,000 · Junay, Burgundy · 164 m² · 4 bedrooms · RealHunt score 83 · added 2026-11-28
-
-This fully renovated house is ready to move into now. It has four bedrooms, two on the main level and two upstairs, plus a fitted kitchen and a large reception room of nearly 60 m² with a wood stove insert. Extras include a balcony, a full basement with garage area and cellar, and a separate garage with inspection pit and workshop. Land covers 11,388 sq ft. Heating is central oil-fired with a condensing boiler, plus reversible heat-pump air conditioning and double glazing. Asking €159,000, about €970/m².
-
-https://realhunt.co/deal/fr-junay-renovated-house-full-basement-garage-159k
 
 ### Detached 4-bedroom farmhouse with garden and land in Plumieux, Côtes-d'Armor
 

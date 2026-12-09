@@ -2,9 +2,9 @@
 
 Among the 64 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Løkken, Denmark (93, median price €46,917); Pennsylvania, United States (92, median price €62,957).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 8 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 9 December 2026.
 
-Updated 8 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 9 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -55,13 +55,13 @@ Updated 8 December 2026. Source: RealHunt, https://realhunt.co/research/best-sco
 | Limousin | France | 6 | 83 | 91 | €99,000 | €1,125 |
 | Charente | France | 31 | 82 | 89 | €123,735 | €1,050 |
 | Languedoc | France | 20 | 82 | 87 | €117,000 | €1,083 |
-| Lot-et-Garonne | France | 13 | 82 | 91 | €129,600 | €1,006 |
+| Lot-et-Garonne | France | 13 | 82 | 91 | €128,400 | €1,006 |
 | Madrid | Spain | 9 | 82 | 87 | €169,000 | €1,432 |
 | Indre-et-Loire | France | 6 | 82 | 86 | €148,400 | €1,150 |
 | Aude | France | 5 | 82 | 84 | €108,000 | €1,165 |
 | Charente-Maritime | France | 5 | 82 | 86 | €137,000 | €1,028 |
 | Värmland | Sweden | 5 | 82 | 85 | €83,000 | n/a |
-| Burgundy | France | 24 | 81 | 86 | €123,000 | €925 |
+| Burgundy | France | 24 | 81 | 86 | €123,000 | €914 |
 | Tuscany | Italy | 23 | 81 | 89 | €140,000 | €1,252 |
 | Brittany | France | 14 | 81 | 88 | €129,000 | €1,200 |
 | Chemnitz | Germany | 12 | 81 | 87 | €55,000 | €976 |

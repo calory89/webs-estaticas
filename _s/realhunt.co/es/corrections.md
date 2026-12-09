@@ -4,13 +4,16 @@ Confianza
 
 Cuando vemos que algo que publicamos estaba mal o desfasado, cambiamos la página y su fecha, y anotamos el cambio aquí. Esta página recoge los cambios de precio de las casas, los cambios del método y las correcciones que nos han comunicado.
 
-Actualizado el 8 de diciembre de 2026
+Actualizado el 9 de diciembre de 2026
 
 ### Precios cambiados para coincidir con el anuncio
 
-El precio de salida en RealHunt cambió en estas casas: la revisión nocturna leyó un precio nuevo en el anuncio original dos días distintos, o una persona lo corrigió. De la más reciente a la más antigua (13).
+El precio de salida en RealHunt cambió en estas casas: la revisión nocturna leyó un precio nuevo en el anuncio original dos días distintos, o una persona lo corrigió. De la más reciente a la más antigua (16).
 
 Fecha | Casa | Antes | Después
+9 de diciembre de 2026 | [Casa de 3 dormitorios amueblada con garaje y terreno en Roche Bois, Port Louis, Mauricio](https://realhunt.co/es/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k) | 94.000 € | 99.090 €
+9 de diciembre de 2026 | [Casa totalmente reformada de 4 dormitorios con sótano y garaje en Junay, Borgoña](https://realhunt.co/es/deal/fr-junay-renovated-house-full-basement-garage-159k) | 159.000 € | 149.900 €
+9 de diciembre de 2026 | [Casona con 4 dormitorios, jardín, terraza y dependencia en Durance, Lot-et-Garonne](https://realhunt.co/es/deal/fr-durance-manor-house-garden-terrace-outbuilding-150k) | 149.800 € | 128.400 €
 19 de noviembre de 2026 | [La histórica Savage House: casa victoriana blanca con porche de encaje](https://realhunt.co/es/deal/us-north-carolina-victorian-170k) | 151.000 € | 153.900 €
 19 de noviembre de 2026 | [A-frame bien cuidada en 1 hectárea en la península superior de Michigan](https://realhunt.co/es/deal/us-michigan-a-frame-2-5-acres-160k) | 142.200 € | 173.100 €
 19 de noviembre de 2026 | [Casa a la orilla del río en French Island con vistas al Penobscot](https://realhunt.co/es/deal/us-maine-old-town-riverfront-185k) | 164.400 € | 159.400 €
@@ -52,4 +55,4 @@ Escribe a carlos@equinoxinvestmentgroup.com con la página y qué está mal. Si 
 - [Política editorial](https://realhunt.co/es/editorial-policy)
 
 ---
-Fuente: https://realhunt.co/es/corrections (RealHunt, 2026-12-08)
+Fuente: https://realhunt.co/es/corrections (RealHunt, 2026-12-09)
