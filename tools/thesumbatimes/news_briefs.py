@@ -3,6 +3,186 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'travel',
+ 'slug': 'batik-air-surabaya-tambolaka-direct-flight-15-january-2027',
+ 'slugs': {'es': 'batik-air-vuelo-directo-surabaya-tambolaka-15-enero-2027',
+           'id': 'batik-air-rute-langsung-surabaya-tambolaka-15-januari-2027'},
+ 'date': '2026-12-10',
+ 'time': '06:00',
+ 'dateline': 'TAMBOLAKA',
+ 'kind': 'brief',
+ 'top': True,
+ 'image': {'ai': False,
+           'credit': 'Zahrasrtn',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Kampung_Adat_Praijing,_Sumba_Barat.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: peaked thatched roofs in the traditional village of Praijing, near Waikabubak, West Sumba. It '
+                             'does not show the airport or the flight. Photo: Zahrasrtn, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: techos de paja en punta del poblado tradicional de Praijing, cerca de Waikabubak, en Sumba '
+                             'Occidental. No muestra el aeropuerto ni el vuelo. Foto: Zahrasrtn, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: atap alang-alang runcing di kampung adat Praijing, dekat Waikabubak, Sumba Barat. Foto ini tidak '
+                             'menunjukkan bandara atau penerbangan. Foto: Zahrasrtn, CC BY-SA 4.0.'}},
+ 'keywords': {'en': ['Batik Air Surabaya Tambolaka',
+                     'flights to Sumba',
+                     'Surabaya to Sumba direct flight',
+                     'Tambolaka airport',
+                     'Sumba flights 2027'],
+              'es': ['Batik Air Surabaya Tambolaka',
+                     'vuelos a Sumba',
+                     'vuelo directo Surabaya Sumba',
+                     'aeropuerto de Tambolaka',
+                     'vuelos Sumba 2027'],
+              'id': ['Batik Air Surabaya Tambolaka',
+                     'penerbangan ke Sumba',
+                     'rute langsung Surabaya Sumba',
+                     'Bandara Lede Kalumbang',
+                     'penerbangan Sumba 2027']},
+ 'en': {'title': 'Batik Air to fly Surabaya-Tambolaka non-stop daily from 15 January',
+        'dek': 'Flights ID-6328 and ID-6329 will link Juanda and Lede Kalumbang airports; Kompas saw a Rp2.0 million fare for the first '
+               'day.',
+        'answer': 'Batik Air will start daily non-stop flights between Surabaya (SUB) and Tambolaka (TMC), Sumba, on 15 January 2027, '
+                  'Kompas Travel and detikTravel reported on 9 December 2026. ID-6328 leaves Surabaya at 11:50 WIB and lands at 14:10 '
+                  'WITA; ID-6329 returns at 14:50 WITA.',
+        'keys': ['Start date: 15 January 2027, every day, Surabaya Juanda (SUB) to Tambolaka Lede Kalumbang (TMC).',
+                 'ID-6328 departs Surabaya 11:50 WIB and arrives 14:10 WITA; ID-6329 departs Tambolaka 14:50 WITA and arrives 15:25 WIB.',
+                 'Kompas Travel saw Traveloka fares of Rp2,009,100 (Surabaya to Tambolaka) and Rp1,914,200 (return) for 15 January.',
+                 'Lion Air Group says travellers from more than 20 cities can connect through Surabaya.',
+                 'The reports do not give the aircraft type or seat numbers.'],
+        'visitors': 'From 15 January, Tambolaka can be reached from Surabaya without a stop. Fares and schedules can change, so confirm '
+                    'with Batik Air before you book, and check the Waingapu side separately because this route does not serve it.',
+        'body': '<p>Batik Air will fly non-stop between Surabaya and Tambolaka every day from 15 January 2027, giving West and Southwest '
+                'Sumba a direct link to East Java, according to Kompas Travel and detikTravel on 9 December 2026. Times below are local: '
+                'WIB (UTC+7) in Surabaya and WITA (UTC+8) in Tambolaka.</p><h2>Surabaya to Tambolaka flight times</h2><p>The route joins '
+                'Juanda International Airport in Surabaya (SUB) with Lede Kalumbang Airport in Tambolaka (TMC), Southwest Sumba. Kompas '
+                'Travel, citing Lion Air Group corporate communications officer Danang Mandala Prihantoro, listed this '
+                'schedule:</p><table><thead><tr><th>Flight</th><th>Route</th><th>Departs</th><th>Arrives</th></tr></thead><tbody><tr><td>ID-6328</td><td>Surabaya '
+                '(SUB) to Tambolaka (TMC)</td><td>11:50 WIB</td><td>14:10 WITA</td></tr><tr><td>ID-6329</td><td>Tambolaka (TMC) to '
+                'Surabaya (SUB)</td><td>14:50 WITA</td><td>15:25 WIB</td></tr></tbody></table><p>Converting both times to WITA, we '
+                'calculate flying times of about 1 hour 20 minutes outbound and 1 hour 35 minutes on the return. The sources do not state '
+                'them. Detik gives the same outbound flight number and the same start date.</p><h2>Fares and connections</h2><p>When '
+                'Kompas Travel checked Traveloka on 9 December, a non-stop ticket on 15 January cost Rp2,009,100 from Surabaya to '
+                'Tambolaka and Rp1,914,200 the other way, roughly US$110 to US$125 at recent exchange rates (our rounded estimate). That '
+                'is one listing for the opening day, and fares change by date. Danang said travellers from more than 20 cities can connect '
+                'through Surabaya. The reports do not name those cities, the aircraft type or the number of seats.</p><h2>Which Sumba '
+                'airport</h2><p>Kompas notes that Tambolaka airport serves all four Sumba regencies: Southwest Sumba, West Sumba, Central '
+                'Sumba and East Sumba. Waingapu (WGP), in the east, has its own airport and is not on this route. Both reports rely on '
+                "Lion Air Group's schedule; we have not seen an airline announcement of our own, so confirm with Batik Air before booking. "
+                'For the existing Bali service, read our <a href="/en/getting-here/how-to-get-to-sumba-from-bali/">guide to getting to '
+                'Sumba from Bali</a>, and see the <a href="/en/flights/">flights page</a> for current routes.</p><h2>What it means for '
+                'visitors, residents and investors</h2><p>Visitors: from 15 January you can reach Tambolaka, the gateway to <a '
+                'href="/en/places/tambolaka-town/">Tambolaka</a>, Kodi, Wanokaka and the traditional villages, without changing planes in '
+                'Bali or Jakarta if you start from Surabaya or connect there. Residents: the afternoon return gives Sumba families and '
+                'businesses a same-day link to East Java and its connections. Investors: a new daily route is a sign of airline interest '
+                'in Sumba, but one schedule does not show load factors or how long the airline will keep the flight.</p>',
+        'faq': [['When does Batik Air start flying Surabaya to Tambolaka?',
+                 'Daily from 15 January 2027, according to Kompas Travel and detikTravel on 9 December 2026.'],
+                ['What are the flight times Surabaya to Tambolaka?',
+                 'ID-6328 leaves Surabaya at 11:50 WIB and arrives at 14:10 WITA; ID-6329 leaves Tambolaka at 14:50 WITA and arrives at '
+                 '15:25 WIB, per Kompas Travel.'],
+                ['How much is the Batik Air Surabaya to Tambolaka fare?',
+                 'Kompas Travel saw Rp2,009,100 for Surabaya to Tambolaka and Rp1,914,200 for the return on 15 January 2027 on Traveloka, '
+                 'on 9 December 2026.']]},
+ 'es': {'title': 'Batik Air volará sin escalas Surabaya-Tambolaka desde el 15 de enero',
+        'dek': 'Los vuelos ID-6328 e ID-6329 unirán Juanda y Lede Kalumbang; Kompas vio un billete de 2 millones de rupias el primer día.',
+        'answer': 'Batik Air empezará vuelos diarios sin escalas entre Surabaya (SUB) y Tambolaka (TMC), en Sumba, el 15 de enero de 2027, '
+                  'informaron Kompas Travel y detikTravel el 9 de diciembre de 2026. El ID-6328 sale de Surabaya a las 11:50 WIB y llega a '
+                  'las 14:10 WITA; el ID-6329 regresa a las 14:50 WITA.',
+        'keys': ['Inicio: 15 de enero de 2027, todos los días, de Surabaya Juanda (SUB) a Tambolaka Lede Kalumbang (TMC).',
+                 'El ID-6328 sale de Surabaya a las 11:50 WIB y llega a las 14:10 WITA; el ID-6329 sale de Tambolaka a las 14:50 WITA y '
+                 'llega a las 15:25 WIB.',
+                 'Kompas Travel vio en Traveloka tarifas de 2.009.100 rupias (Surabaya a Tambolaka) y 1.914.200 (vuelta) para el 15 de '
+                 'enero.',
+                 'Lion Air Group dice que viajeros de más de 20 ciudades pueden enlazar por Surabaya.',
+                 'Las noticias no dan el tipo de avión ni el número de asientos.'],
+        'visitors': 'Desde el 15 de enero se puede llegar a Tambolaka desde Surabaya sin escalas. Tarifas y horarios pueden cambiar, así '
+                    'que confirma con Batik Air antes de reservar y revisa aparte el lado de Waingapu, porque esta ruta no lo cubre.',
+        'body': '<p>Batik Air volará sin escalas entre Surabaya y Tambolaka todos los días a partir del 15 de enero de 2027, lo que da a '
+                'Sumba Occidental y Sumba Suroccidental un enlace directo con Java Oriental, según Kompas Travel y detikTravel del 9 de '
+                'diciembre de 2026. Las horas son locales: WIB (UTC+7) en Surabaya y WITA (UTC+8) en Tambolaka.</p><h2>Horarios del vuelo '
+                'Surabaya-Tambolaka</h2><p>La ruta une el Aeropuerto Internacional Juanda de Surabaya (SUB) con el Aeropuerto Lede '
+                'Kalumbang de Tambolaka (TMC), en Sumba Suroccidental. Kompas Travel, citando a Danang Mandala Prihantoro, responsable de '
+                'comunicación corporativa de Lion Air Group, publicó este '
+                'horario:</p><table><thead><tr><th>Vuelo</th><th>Ruta</th><th>Sale</th><th>Llega</th></tr></thead><tbody><tr><td>ID-6328</td><td>Surabaya '
+                '(SUB) a Tambolaka (TMC)</td><td>11:50 WIB</td><td>14:10 WITA</td></tr><tr><td>ID-6329</td><td>Tambolaka (TMC) a Surabaya '
+                '(SUB)</td><td>14:50 WITA</td><td>15:25 WIB</td></tr></tbody></table><p>Si pasamos ambas horas a WITA, calculamos unos 1 h '
+                '20 min de vuelo a la ida y 1 h 35 min a la vuelta. Las fuentes no lo indican. Detik da el mismo número de vuelo de ida y '
+                'la misma fecha de inicio.</p><h2>Precios y conexiones</h2><p>Cuando Kompas Travel consultó Traveloka el 9 de diciembre, '
+                'un billete sin escalas el 15 de enero costaba 2.009.100 rupias de Surabaya a Tambolaka y 1.914.200 en sentido contrario, '
+                'es decir, unos 100 euros (entre 110 y 125 dólares) según el cambio reciente (cálculo redondeado nuestro). Es un solo '
+                'anuncio para el primer día y las tarifas cambian según la fecha. Danang dijo que viajeros de más de 20 ciudades pueden '
+                'enlazar por Surabaya. Las noticias no nombran esas ciudades, ni el tipo de avión ni el número de asientos.</p><h2>Qué '
+                'aeropuerto de Sumba</h2><p>Kompas recuerda que el aeropuerto de Tambolaka da servicio a los cuatro distritos de Sumba: '
+                'Sumba Suroccidental, Sumba Occidental, Sumba Central y Sumba Oriental. Waingapu (WGP), en el este, tiene su propio '
+                'aeropuerto y no está en esta ruta. Las dos noticias se basan en el horario de Lion Air Group; no hemos visto un anuncio '
+                'propio de la aerolínea, así que confirma con Batik Air antes de reservar. Para el servicio actual desde Bali, lee nuestra '
+                '<a href="/es/getting-here/how-to-get-to-sumba-from-bali/">guía para llegar a Sumba desde Bali</a> y consulta la <a '
+                'href="/es/flights/">página de vuelos</a> con las rutas vigentes.</p><h2>Qué significa para visitantes, residentes e '
+                'inversores</h2><p>Visitantes: desde el 15 de enero se puede llegar a Tambolaka, puerta de entrada a <a '
+                'href="/es/places/tambolaka-town/">Tambolaka</a>, Kodi, Wanokaka y los poblados tradicionales, sin cambiar de avión en '
+                'Bali ni en Yakarta si sales de Surabaya o enlazas allí. Residentes: la vuelta por la tarde da a familias y empresas de '
+                'Sumba un enlace el mismo día con Java Oriental y sus conexiones. Inversores: una ruta diaria nueva indica interés de la '
+                'aerolínea por Sumba, pero un horario no muestra la ocupación ni cuánto tiempo mantendrá el vuelo.</p>',
+        'faq': [['¿Cuándo empieza Batik Air a volar de Surabaya a Tambolaka?',
+                 'Todos los días desde el 15 de enero de 2027, según Kompas Travel y detikTravel del 9 de diciembre de 2026.'],
+                ['¿Cuáles son los horarios Surabaya-Tambolaka?',
+                 'El ID-6328 sale de Surabaya a las 11:50 WIB y llega a las 14:10 WITA; el ID-6329 sale de Tambolaka a las 14:50 WITA y '
+                 'llega a las 15:25 WIB, según Kompas Travel.'],
+                ['¿Cuánto cuesta el vuelo Batik Air Surabaya-Tambolaka?',
+                 'Kompas Travel vio en Traveloka 2.009.100 rupias de Surabaya a Tambolaka y 1.914.200 de vuelta para el 15 de enero de '
+                 '2027, el 9 de diciembre de 2026.']]},
+ 'id': {'title': 'Batik Air buka rute langsung Surabaya-Tambolaka mulai 15 Januari',
+        'dek': 'Penerbangan ID-6328 dan ID-6329 akan menghubungkan Juanda dan Lede Kalumbang; Kompas menemukan tiket Rp2 juta di hari '
+               'pertama.',
+        'answer': 'Batik Air akan memulai penerbangan harian tanpa transit Surabaya (SUB) dan Tambolaka (TMC), Sumba, pada 15 Januari '
+                  '2027, lapor Kompas Travel dan detikTravel pada 9 Desember 2026. ID-6328 berangkat dari Surabaya pukul 11.50 WIB dan '
+                  'tiba 14.10 WITA; ID-6329 pulang pukul 14.50 WITA.',
+        'keys': ['Mulai 15 Januari 2027, setiap hari, dari Juanda Surabaya (SUB) ke Lede Kalumbang Tambolaka (TMC).',
+                 'ID-6328 berangkat Surabaya 11.50 WIB, tiba 14.10 WITA; ID-6329 berangkat Tambolaka 14.50 WITA, tiba 15.25 WIB.',
+                 'Kompas Travel melihat harga Traveloka Rp2.009.100 (Surabaya-Tambolaka) dan Rp1.914.200 (pulang) untuk 15 Januari.',
+                 'Lion Air Group menyebut penumpang dari lebih dari 20 kota dapat menyambung lewat Surabaya.',
+                 'Pemberitaan tidak memuat jenis pesawat maupun jumlah kursi.'],
+        'visitors': 'Mulai 15 Januari, Tambolaka bisa dicapai dari Surabaya tanpa transit. Tarif dan jadwal dapat berubah, jadi pastikan '
+                    'ke Batik Air sebelum memesan, dan cek terpisah untuk Waingapu karena rute ini tidak melayaninya.',
+        'body': '<p>Batik Air akan terbang langsung Surabaya-Tambolaka setiap hari mulai 15 Januari 2027, sehingga Sumba Barat dan Sumba '
+                'Barat Daya punya penghubung langsung ke Jawa Timur, menurut Kompas Travel dan detikTravel pada 9 Desember 2026. Jam di '
+                'bawah memakai waktu setempat: WIB (UTC+7) di Surabaya dan WITA (UTC+8) di Tambolaka.</p><h2>Jadwal penerbangan '
+                'Surabaya-Tambolaka</h2><p>Rute ini menghubungkan Bandara Internasional Juanda Surabaya (SUB) dengan Bandara Lede '
+                'Kalumbang di Tambolaka (TMC), Sumba Barat Daya. Kompas Travel, mengutip Corporate Communications Strategic Lion Air Group '
+                'Danang Mandala Prihantoro, memuat jadwal '
+                'berikut:</p><table><thead><tr><th>Penerbangan</th><th>Rute</th><th>Berangkat</th><th>Tiba</th></tr></thead><tbody><tr><td>ID-6328</td><td>Surabaya '
+                '(SUB) ke Tambolaka (TMC)</td><td>11.50 WIB</td><td>14.10 WITA</td></tr><tr><td>ID-6329</td><td>Tambolaka (TMC) ke '
+                'Surabaya (SUB)</td><td>14.50 WITA</td><td>15.25 WIB</td></tr></tbody></table><p>Jika kedua jam disamakan ke WITA, kami '
+                'menghitung waktu terbang sekitar 1 jam 20 menit untuk berangkat dan 1 jam 35 menit untuk pulang. Sumber tidak '
+                'menyebutkannya. Detik memuat nomor penerbangan berangkat dan tanggal mulai yang sama.</p><h2>Harga tiket dan '
+                'sambungan</h2><p>Saat Kompas Travel memeriksa Traveloka pada 9 Desember, tiket langsung 15 Januari Surabaya-Tambolaka '
+                'Rp2.009.100 dan arah sebaliknya Rp1.914.200. Itu satu daftar harga untuk hari pembukaan; tarif berbeda di tiap tanggal. '
+                'Danang mengatakan penumpang dari lebih dari 20 kota dapat menyambung lewat Surabaya. Pemberitaan tidak menyebut '
+                'kota-kotanya, jenis pesawat, maupun jumlah kursi.</p><h2>Bandara mana di Sumba</h2><p>Kompas mencatat Bandara Tambolaka '
+                'melayani empat kabupaten di Sumba: Sumba Barat Daya, Sumba Barat, Sumba Tengah, dan Sumba Timur. Waingapu (WGP) di timur '
+                'punya bandara sendiri dan tidak termasuk rute ini. Kedua pemberitaan bersandar pada jadwal Lion Air Group; kami belum '
+                'melihat pengumuman maskapai sendiri, jadi pastikan ke Batik Air sebelum memesan. Untuk layanan dari Bali yang sudah ada, '
+                'baca <a href="/id/getting-here/how-to-get-to-sumba-from-bali/">panduan ke Sumba dari Bali</a> dan lihat <a '
+                'href="/id/flights/">halaman penerbangan</a> untuk rute terkini.</p><h2>Apa artinya bagi wisatawan, warga, dan '
+                'investor</h2><p>Wisatawan: mulai 15 Januari Anda bisa tiba di Tambolaka, pintu masuk ke <a '
+                'href="/id/places/tambolaka-town/">Tambolaka</a>, Kodi, Wanokaka, dan kampung adat, tanpa berganti pesawat di Bali atau '
+                'Jakarta jika berangkat dari Surabaya atau menyambung di sana. Warga: jadwal pulang sore memberi keluarga dan pelaku usaha '
+                'di Sumba hubungan di hari yang sama ke Jawa Timur dan sambungannya. Investor: rute harian baru menandakan minat maskapai '
+                'pada Sumba, tetapi satu jadwal tidak menunjukkan keterisian kursi atau berapa lama penerbangan dipertahankan.</p>',
+        'faq': [['Kapan Batik Air mulai terbang Surabaya-Tambolaka?',
+                 'Setiap hari mulai 15 Januari 2027, menurut Kompas Travel dan detikTravel pada 9 Desember 2026.'],
+                ['Jam berapa penerbangan Surabaya-Tambolaka?',
+                 'ID-6328 berangkat Surabaya 11.50 WIB, tiba 14.10 WITA; ID-6329 berangkat Tambolaka 14.50 WITA, tiba 15.25 WIB, menurut '
+                 'Kompas Travel.'],
+                ['Berapa harga tiket Batik Air Surabaya-Tambolaka?',
+                 'Kompas Travel melihat Rp2.009.100 untuk Surabaya-Tambolaka dan Rp1.914.200 untuk pulang pada 15 Januari 2027 di '
+                 'Traveloka, pada 9 Desember 2026.']]},
+ 'sources': [['Kompas Travel: Batik Air Buka Rute Baru Surabaya-Sumba Tanpa Transit, Tiket Rp 2 juta (9 Dec 2026)',
+              'https://travel.kompas.com/read/2026/12/09/190000727/batik-air-buka-rute-baru-surabaya-sumba-tanpa-transit-tiket-rp-2-juta'],
+             ['detikTravel: Batik Air Buka Rute Langsung Surabaya-Sumba Mulai 15 Januari 2027 (Dec 2026)',
+              'https://travel.detik.com/travel-news/d-8787890/batik-air-buka-rute-langsung-surabaya-sumba-mulai-15-januari-2027']]},
 {'section': 'business',
  'slug': 'ntt-foreign-arrivals-october-2026-west-sumba-hotel-occupancy',
  'slugs': {'es': 'llegadas-extranjeros-ntt-octubre-2026-ocupacion-hoteles-sumba-occidental',
@@ -11,8 +191,7 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'KUPANG',
  'kind': 'brief',
- 'top': True,
- 'image': {'ai': False,
+  'image': {'ai': False,
            'credit': 'Djakartacaver',
            'license': 'CC BY-SA 4.0',
            'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
