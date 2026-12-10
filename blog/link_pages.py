@@ -8,11 +8,13 @@ import articles as A
 import content_es1, content_es2, content_es3, content_en, content_other
 TITLE = {a['slug']: a['title'] for a in A.ARTS}
 
-ES = {'food': ['comedores-sociales-abiertos-hoy', 'banco-de-alimentos-como-pedir-comida'], 'shelter': ['donde-dormir-esta-noche-albergues', 'campana-de-frio-2026-2027'],
+ES = {'food': ['comedores-sociales-abiertos-hoy', 'banco-de-alimentos-como-pedir-comida', 'comidas-solidarias-navidad'],  # R50: Navidad solo en diciembre
+      'shelter': ['donde-dormir-esta-noche-albergues', 'campana-de-frio-2026-2027'],
       'hygiene': ['duchas-gratis'], 'health': ['medico-gratis-sin-papeles'], 'social': ['como-funciona-la-ayuda-social-en-espana', 'ingreso-minimo-vital-como-pedirlo'],
       'warm': ['cargar-el-movil-y-wifi-gratis'], 'clothes': ['roperos-y-tiendas-solidarias'],
       'volunteer': ['que-donar-a-un-banco-de-alimentos', 'voluntariado-en-un-comedor-social'], '': ['primeras-24-horas-en-la-calle', 'como-funciona-la-ayuda-social-en-espana']}
-EN = {'food': ['food-banks-open-today'], 'hygiene': ['free-showers-near-me'], 'health': ['free-medical-care'], 'volunteer': ['what-to-donate-food-bank', 'giving-tuesday-2026']}
+EN = {'food': ['food-banks-open-today', 'free-christmas-dinner'],  # R50: free-christmas-dinner solo en diciembre (quitar en enero)
+       'hygiene': ['free-showers-near-me'], 'health': ['free-medical-care'], 'volunteer': ['what-to-donate-food-bank', 'giving-tuesday-2026']}
 EN_UKIE = {'shelter': ['cold-weather-shelters-uk-ireland'], 'social': ['free-help-uk-ireland'], '': ['free-help-uk-ireland']}
 FR = {'food': ['ou-manger-gratuitement'], 'hygiene': ['douches-gratuites']}
 HUB = {'madrid': 'guia-ayuda-madrid', 'barcelona': 'guia-ayuda-barcelona', 'badalona': 'ayuda-social-badalona', 'dublin': 'homeless-help-dublin', 'london': 'homeless-help-london'}

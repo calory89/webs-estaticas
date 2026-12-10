@@ -321,7 +321,7 @@ if os.path.isdir(SD):
         for f, s in grp:
             ad = re.search(r'<dt>[^<]*</dt><dd>([^<]*)</dd>', s)
             a = H.unescape(ad.group(1)).split(',')[0].strip() if ad else ''
-            if not a or not re.search(r'\d', a) or len(a) > 48: new = None; break
+            if not a or not re.search(r'\d', a) or not re.search(r'[^\W\d_]{3}', a) or len(a) > 48: new = None; break
             new[f] = a
         if not new or len(set(new.values())) != len(new): continue
         for f, s in grp:
@@ -341,4 +341,26 @@ for k, (a, b) in _CTRY.items():
     s = io.open(p, encoding='utf-8', newline='').read()
     s2 = s.replace('<title>%s · SupportNear</title>' % a, '<title>%s · SupportNear</title>' % b).replace('<meta property="og:title" content="%s">' % a, '<meta property="og:title" content="%s">' % b)
     if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r46 titulo pais = capital')
+# R50: la gente busca la dirección de un sitio («calle richard wagner 15 zaragoza», «6 place henri frenay paris»): la calle va en el título de la ficha
+SD = os.path.join(D, 's')
+if os.path.isdir(SD):
+    for f in os.listdir(SD):
+        if not f.endswith('.html'): continue
+        p = os.path.join(SD, f); s = io.open(p, encoding='utf-8', newline='').read()
+        m = re.search(r'<title>([^<]*) · SupportNear</title>', s)
+        if m and re.search(r' \([\d\s-]+\) — ', m.group(1)):  # R50: quitar «(3400)» (código postal suelto puesto por R46)
+            t0 = m.group(1); t1 = re.sub(r' \([\d\s-]+\) — ', ' — ', t0, count=1)
+            s = s.replace('<title>%s · SupportNear</title>' % t0, '<title>%s · SupportNear</title>' % t1, 1).replace('<meta property="og:title" content="%s">' % t0, '<meta property="og:title" content="%s">' % t1, 1)
+            io.open(p, 'w', encoding='utf-8', newline='').write(s); bump('r50 quita numero suelto'); m = re.search(r'<title>([^<]*) · SupportNear</title>', s)
+        ad = re.search(r'<dt>[^<]*</dt><dd>([^<]*)</dd>', s)
+        if not m or not ad or ' — ' not in m.group(1): continue
+        t = m.group(1); a = H.unescape(ad.group(1)).split(',')[0].strip()
+        if not re.search(r'\d', a) or not re.search(r'[^\W\d_]{3}', a) or re.search(r'\d:\d\d|–', a) or len(a) > 40 or H.escape(a, quote=False) in t: continue
+        nm, rest = t.split(' — ', 1)
+        if H.unescape(nm).strip().lower() == a.lower(): continue
+        t2 = '%s (%s) — %s' % (nm, H.escape(a, quote=False), rest)
+        if len(H.unescape(t2)) > 90: continue
+        s2 = s.replace('<title>%s · SupportNear</title>' % t, '<title>%s · SupportNear</title>' % t2, 1)
+        s2 = s2.replace('<meta property="og:title" content="%s">' % t, '<meta property="og:title" content="%s">' % H.escape(H.unescape(t2)), 1)
+        if s2 != s: io.open(p, 'w', encoding='utf-8', newline='').write(s2); bump('r50 calle en el titulo')
 print('persist', cnt)

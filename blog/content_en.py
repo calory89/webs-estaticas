@@ -403,3 +403,41 @@ See the Spanish report: [Mapa de la ayuda gratuita en España 2026](informe-ayud
 Data: OpenStreetMap, downloaded 28 October 2026. Free to quote with a link to this page; raw data in [open data](datos-abiertos-y-widget).
 """,
     rel=['add-your-organisation', 'emergency-numbers-by-country'], cat='data', alts={'es': 'informe-ayuda-gratuita-espana-2026'}, kind='Report')
+
+# R50 (10-dic-2026): comidas de Navidad (pareja de comidas-solidarias-navidad)
+art('free-christmas-dinner', 'en', 'Free Christmas dinner and meals over the holidays',
+    'Where to find a free Christmas dinner and meals over the holidays: soup kitchens, churches, mosques, gurdwaras and charity Christmas centres, and why you should call first.',
+    """
+! Over Christmas many soup kitchens and food banks **change their hours or close for a few days**, while churches, mosques, gurdwaras, community centres and charities put on **free Christmas meals**. Call before you go, and ask the council or a day centre: they usually know what is on in your town.
+
+## How to find a free Christmas meal
+
+1. **Ask where you already go.** Your soup kitchen, day centre or food bank knows its own holiday hours and what else is on nearby.
+2. **Call the council or social services**, or **211** in the US and Canada: they keep lists of holiday meals and shelters.
+3. **Places of worship and community groups.** Many churches, mosques and community centres serve a free meal on Christmas Day, and gurdwara kitchens (langar) feed anyone who comes, all year round.
+4. **Charity Christmas centres.** In the UK, [Crisis at Christmas](https://www.crisis.org.uk/crisis-at-christmas/) opens centres for people who are homeless, with hot meals, a warm place and services; check its page for this year's dates and how to get a place.
+5. **Stock up before the holidays.** Food banks often close for a few days between Christmas Eve and New Year, so collect a parcel the week before if you can.
+
+## Free food on the map
+
+UK and Ireland:
+
+{{table:food|cc=GB,IE|City|Free food on the map|List|see the list}}
+
+US and Canada:
+
+{{table:food|cc=US,CA|City|Free food on the map|List|see the list}}
+
+Australia and New Zealand:
+
+{{table:food|cc=AU,NZ|City|Free food on the map|List|see the list}}
+
+## If you want to help
+
+Christmas Day volunteer places fill up early, and soup kitchens are often shorter of help in January. See [what to donate to a food bank](what-to-donate-food-bank) and [how to help someone who is homeless in winter](help-someone-homeless-winter).
+""",
+    faq=[('Do food banks open over Christmas?', 'Many close for a few days between Christmas Eve and New Year, and their hours change. Call yours, and collect a parcel the week before if you can.'),
+         ('Do I need to book a free Christmas dinner?', 'Some community dinners ask you to register in advance, others welcome anyone who turns up. Call first.')],
+    src=[('Crisis: Crisis at Christmas', 'https://www.crisis.org.uk/crisis-at-christmas/')],
+    rel=['food-banks-open-today', 'help-someone-homeless-winter', 'cold-weather-shelters-uk-ireland'], cat='season',
+    alts={'es': 'comidas-solidarias-navidad'}, pub='2026-12-10', upd='2026-12-10')
