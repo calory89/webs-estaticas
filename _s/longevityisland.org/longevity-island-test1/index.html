@@ -107,6 +107,12 @@ nav.on{box-shadow:0 1px 0 var(--line)}
 .grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s}
 .card:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.card .ic{height:132px;display:flex;align-items:flex-end;justify-content:space-between;padding:22px 26px;background:var(--sand2);border-bottom:1px solid var(--line)}
+.card .ic svg{width:52px;height:52px;fill:none;stroke:var(--sea);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card .ic .nb{font-family:'Gloock',serif;font-size:44px;line-height:1;color:rgba(11,53,51,.18)}
+.card.star .ic{background:var(--sea);border-bottom:none}
+.card.star .ic svg{stroke:var(--gold2)}
+.card.star .ic .nb{color:rgba(224,185,104,.35)}
 .card .ph{aspect-ratio:16/10;overflow:hidden;position:relative}
 .card .ph img{width:100%;height:100%;object-fit:cover}
 .card .num{position:absolute;top:14px;right:14px;z-index:2;background:var(--sea);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:12.5px;padding:6px 11px;border-radius:999px}
@@ -304,27 +310,27 @@ footer .credits{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:22px}
     </div>
     <div class="grid6">
       <div class="card rv">
-        <div class="ph"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_2z9XDqynuU5WRhBw45bpIGEZG9V/62499b06-8309-4b3b-ae7e-d8b349ded18f.webp" alt="Design render of a cabin with terrace among palms"><span class="lbl r">Design render</span><span class="num">01</span></div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6 8 6v9H4z"/><path d="M10 20v-5h4v5"/></svg><span class="nb">01</span></div>
         <div class="bd"><h3>Your cabin, 70 years</h3><p>Yours all year, whenever you want. Steps from the sea. Leave it to your children.</p></div>
       </div>
       <div class="card star rv">
-        <div class="ph"><img loading="lazy" src="/img/k-boats.webp" alt="Boats in the harbour of Karimunjawa"><span class="lbl">Real photo</span><span class="num">02</span></div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="nb">02</span></div>
         <div class="bd"><h3>A share of the profits</h3><p>Rentals, beach club, lab, restaurant, events. When the resort makes a profit, you get your part.</p><span class="badge">Founding Partners only</span></div>
       </div>
       <div class="card star rv">
-        <div class="ph"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_2z9XDqynuU5WRhBw45bpIGEZG9V/86daa61a-6c12-432c-9f7b-7357e9699b6c.webp" alt="Design render of the sauna and ice bath"><span class="lbl r">Design render</span><span class="num">03</span></div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="15" height="10" rx="2"/><rect x="6" y="9" width="15" height="10" rx="2"/></svg><span class="nb">03</span></div>
         <div class="bd"><h3>Six Platinum cards</h3><p>For your partner, children, parents or best friends. Beach club, sauna, gym and padel, for life.</p><span class="badge">Founding Partners only</span></div>
       </div>
       <div class="card rv">
-        <div class="ph"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_2z9XDqynuU5WRhBw45bpIGEZG9V/ca558d95-2fcc-4b01-96d0-4efcb799f8bc.webp" alt="Design render of the health lab"><span class="lbl r">Design render</span><span class="num">04</span></div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg><span class="nb">04</span></div>
         <div class="bd"><h3>Your health, measured</h3><p>Fitness, muscle, grip and stress, tested on arrival and before you leave. A yearly report of what improved.</p></div>
       </div>
       <div class="card star rv">
-        <div class="ph"><img loading="lazy" src="/img/k-surga.webp" alt="Small island in turquoise water, Karimunjawa"><span class="lbl">Real photo</span><span class="num">05</span></div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 4h11l-2 4 2 4H6"/></svg><span class="nb">05</span></div>
         <div class="bd"><h3>First choice, every island</h3><p>Pick your cabin before anyone else. First access to every future Longevity Island.</p><span class="badge">Founding Partners only</span></div>
       </div>
       <div class="card rv">
-        <div class="ph"><img loading="lazy" src="/img/k-dock.webp" alt="Sunset over a dock, Karimunjawa"><span class="lbl">Real photo</span><span class="num">06</span></div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5c0-1 1-1.5 2.5-1.5s2.5.6 2.5 1.6-1 1.4-2.5 1.4-2.5.5-2.5 1.5 1 1.5 2.5 1.5 2.5-.5 2.5-1.5"/></svg><span class="nb">06</span></div>
         <div class="bd"><h3>70% while you are away</h3><p>Not there? We rent your cabin to guests. You keep 70% of the rental income.</p></div>
       </div>
     </div>
