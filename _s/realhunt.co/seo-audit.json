@@ -1,14 +1,14 @@
 {
  "summary": {
-  "pages": 8200,
-  "indexable": 7333,
+  "pages": 8220,
+  "indexable": 7353,
   "noindex": 867,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
-  "title_over_60": 6,
+  "title_over_60": 10,
   "desc_over_155": 0,
-  "desc_under_120": 0,
-  "desc_out_of_range": 0,
+  "desc_under_120": 2,
+  "desc_out_of_range": 2,
   "duplicate_titles": 0,
   "duplicate_descriptions": 0,
   "h1_not_one": 0,
@@ -17,11 +17,11 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 7314,
+  "pages_with_hreflang": 7334,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 7107,
+  "with_lastmod": 7129,
   "redirects": 3130,
   "moved_stubs": 462
  },
@@ -76,18 +76,18 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 665,
+   "median_words": 975,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/blog/*": {
-   "pages": 17,
-   "indexable": 17,
+   "pages": 27,
+   "indexable": 27,
    "noindex": 0,
-   "median_words": 1211,
-   "title_over_60": 0,
-   "desc_out_of_range": 0,
+   "median_words": 1719,
+   "title_over_60": 1,
+   "desc_out_of_range": 2,
    "inlinks_under_3": 0
   },
   "/buying-costs": {
@@ -301,17 +301,17 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 737,
+   "median_words": 1114,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/blog/*": {
-   "pages": 16,
-   "indexable": 16,
+   "pages": 26,
+   "indexable": 26,
    "noindex": 0,
-   "median_words": 1337,
-   "title_over_60": 0,
+   "median_words": 1880,
+   "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -1021,7 +1021,7 @@
    "pages": 50,
    "indexable": 47,
    "noindex": 3,
-   "median_words": 501,
+   "median_words": 540,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 7331,
+   "pages with JSON-LD changed": 7351,
    "RealEstateListing: availability left out (advert not confirmed)": 558,
    "Article: image added from the share card": 52
   },
@@ -1189,17 +1189,25 @@
    "/weather",
    "/sitemap/new-builds"
   ],
+  "desc_under_120": [
+   "/blog/cheapest-houses-per-square-metre-2026",
+   "/blog/houses-near-an-airport-under-230000"
+  ],
   "title_over_60": [
+   "/blog/stone-and-village-houses-southern-europe-2026",
    "/cheap-houses/unusual-buildings-in-denmark",
    "/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
    "/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k",
+   "/es/blog/houses-with-a-pool-under-230000-euros",
+   "/es/blog/move-in-ready-houses-usa-canada-december-2026",
+   "/es/blog/stone-and-village-houses-southern-europe-2026",
    "/es/cheap-houses/unusual-buildings-in-denmark",
    "/es/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
    "/es/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k"
   ]
  },
  "spanish": {
-  "twins": 1755,
+  "twins": 1765,
   "groups": {
    "homes": {
     "pages": 1741,
@@ -1225,9 +1233,9 @@
     "spanish_pct": 85.05
    },
    "content": {
-    "pages": 599,
-    "twins": 597,
-    "words": 470781,
+    "pages": 609,
+    "twins": 607,
+    "words": 499359,
     "english": 88,
     "by_hand": 44,
     "spanish_pct": 99.98
@@ -1243,17 +1251,16 @@
  },
  "tech": {
   "summary": {
-   "checked": 8200,
-   "indexable": 7333,
+   "checked": 8220,
+   "indexable": 7353,
    "max_depth": 3,
-   "titles_changed_since_last_build": 513,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2342,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 23,
    "year_in_title": 2,
    "near_identical_pages": 573,
-   "title_changed_twice_in_28_days": 270,
    "fixed_here": 12,
    "links_pointed_past_a_redirect": 12
   },
@@ -1376,55 +1383,12 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "... 533 more"
-   ],
-   "title_changed_twice_in_28_days": [
-    "/cheap-houses/by-the-sea: Houses by the sea (204, from €15,322) · RealHunt",
-    "/cheap-houses/cabins-and-cottages: Cheap cabins and cottages (72, from €7,400) · RealHunt",
-    "/cheap-houses/houses-under-100000-in-italy: Cheap houses for sale in Italy under €100,000 (36)",
-    "/cheap-houses/in-the-mountains: Houses in the mountains (74, from €7,400) · RealHunt",
-    "/cheap-houses/in-the-mountains-in-greece: Houses in the mountains in Greece (17, from €70,000)",
-    "/cheap-houses/in-the-mountains-in-spain: Homes in the mountains in Spain (26, from €59,000)",
-    "/cheap-houses/near-a-lake: Cheap houses near a lake (65, from €12,000) · RealHunt",
-    "/cheap-houses/near-alicante: Homes for sale within 100 km of Alicante (56, from €60,000)",
-    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (596, from €10,240)",
-    "/cheap-houses/near-an-airport-in-greece: Houses within 30 km of an airport in Greece (39) · RealHunt",
-    "/cheap-houses/near-an-airport-in-spain: Homes within 30 km of an airport in Spain (44, from €52,000)",
-    "/cheap-houses/near-an-airport-in-united-states: Homes within 30 km of an airport in the United States (113)",
-    "/cheap-houses/near-athens: Homes for sale within 100 km of Athens (10, from €108,000)",
-    "/cheap-houses/new-this-month: Houses added in the last 30 days (1235, from €15,322)",
-    "/cheap-houses/new-this-month-in-greece: Houses added in the last 30 days in Greece (80) · RealHunt",
-    "/cheap-houses/new-this-month-in-italy: Houses added in the last 30 days in Italy (57, from €55,000)",
-    "/cheap-houses/new-this-month-in-spain: Houses added in the last 30 days in Spain (63, from €63,000)",
-    "/cheap-houses/new-this-week: Cheap houses added in the last 7 days (383, from €15,322)",
-    "/cheap-houses/new-this-week-in-united-states: Cheap houses added in the last 7 days in the United States",
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (861, from €15,322) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-france: Houses over 120 m² in France (119, from €39,950) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-greece: Houses over 120 m² in Greece (30, from €50,000) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-spain: Houses over 120 m² in Spain (55, from €59,000) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-united-states: Homes over 120 m² in the United States (100, from €30,090)",
-    "/cheap-houses/over-120-sqm-in-uruguay: Cheap houses over 120 m² in Uruguay (8, from €23,489)",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (1310, from €7,400) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-france: Houses over 80 m² in France (253, from €39,950) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-greece: Houses over 80 m² in Greece (63, from €50,000) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-italy: Houses over 80 m² in Italy (55, from €22,000) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-spain: Houses over 80 m² in Spain (102, from €39,000) · RealHunt",
-    "/cheap-houses/score-90-plus: Cheap houses scoring 90 or more (502, from €7,400)",
-    "/cheap-houses/single-storey: Single-storey houses (101, from €10,240) · RealHunt",
-    "/cheap-houses/stone-houses: Stone houses (169, from €12,000) · RealHunt",
-    "/cheap-houses/stone-houses-in-italy: Cheap stone houses in Italy (33, from €12,000) · RealHunt",
-    "/cheap-houses/turnkey: Move-in ready homes (437, from €15,930) · RealHunt",
-    "/cheap-houses/turnkey-in-france: Move-in ready houses in France (69, from €50,500) · RealHunt",
-    "/cheap-houses/turnkey-in-italy: Move-in ready homes in Italy (33, from €30,000) · RealHunt",
-    "/cheap-houses/turnkey-in-spain: Cheap move-in ready homes in Spain (99, from €39,000)",
-    "/cheap-houses/turnkey-in-united-states: Move-in ready homes in the United States (21, from €30,090)",
-    "/cheap-houses/turnkey-under-100000-in-italy: Cheap move-in ready homes in Italy under €100,000 (11)",
-    "... 230 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 190,
-   "2": 5331,
+   "2": 5351,
    "3": 1810
   },
   "noindex": {
@@ -1520,7 +1484,7 @@
    "sizes": {
     "other": {
      "limit_kb": 100,
-     "pages": 2299,
+     "pages": 2319,
      "over": 7,
      "biggest": [
       {
@@ -1637,7 +1601,7 @@
   "sitemap-cheap-houses.xml": 521,
   "sitemap-guides.xml": 61,
   "sitemap-costs.xml": 56,
-  "sitemap-blog.xml": 39,
+  "sitemap-blog.xml": 49,
   "sitemap-can-i-buy.xml": 269,
   "sitemap-compare.xml": 172,
   "sitemap-homes-argentina.xml": 2,
@@ -1702,7 +1666,7 @@
   "sitemap-es-cheap-houses.xml": 521,
   "sitemap-es-guides.xml": 61,
   "sitemap-es-costs.xml": 56,
-  "sitemap-es-blog.xml": 37,
+  "sitemap-es-blog.xml": 47,
   "sitemap-es-can-i-buy.xml": 269,
   "sitemap-es-compare.xml": 172,
   "sitemap-es-homes-argentina.xml": 2,

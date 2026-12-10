@@ -1,7 +1,7 @@
 {
  "built": "2026-12-10",
- "indexable": 10198,
- "pages_given_a_date": 9723,
+ "indexable": 10218,
+ "pages_given_a_date": 9725,
  "video_pages": 0,
  "listing_markdown": 78,
  "answers": {
@@ -23,25 +23,25 @@
   "es": 24
  },
  "sitemaps": {
-  "news": 0,
+  "news": 20,
   "video": 0
  },
  "robots_lines_added": 1,
  "indexnow": {
   "compared": true,
-  "added": 380,
-  "changed": 2726,
-  "removed": 12
+  "added": 20,
+  "changed": 39,
+  "removed": 0
  },
- "changed_today": 3106,
+ "changed_today": 59,
  "press_pdf": [
   "press/realhunt-in-figures.pdf",
   "press/realhunt-in-figures-2026-12.pdf"
  ],
  "data_readme": 20,
  "llms_check": {
-  "urls": 339,
-  "pages": 112,
+  "urls": 366,
+  "pages": 139,
   "files": 222,
   "missing": [],
   "families": {
@@ -55,7 +55,7 @@
    "tools": 16,
    "compare": 1,
    "new-builds": 1,
-   "blog": 1,
+   "blog": 28,
    "country": 39,
    "knowledge": 3,
    "app": 5
@@ -66,8 +66,8 @@
   ]
  },
  "llms_check_es": {
-  "urls": 136,
-  "pages": 87,
+  "urls": 162,
+  "pages": 113,
   "files": 48,
   "missing": [],
   "families": {
@@ -80,7 +80,7 @@
    "can-i-buy": 1,
    "tools": 2,
    "compare": 1,
-   "blog": 1,
+   "blog": 27,
    "app": 5,
    "country": 39,
    "knowledge": 3
@@ -92,8 +92,8 @@
   ]
  },
  "llms_full": {
-  "bytes": 1799280,
-  "gz": 361342,
+  "bytes": 1798943,
+  "gz": 352531,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 144,
+ "releases": 145,
  "data_files": {
   "data/homes.jsonl": 1386881,
   "data/homes.csv": 475790,
@@ -112,7 +112,7 @@
   "data/glossary.json": 37489,
   "data/realhunt-homes.geojson": 536553,
   "data/realhunt-best-homes.kml": 103591,
-  "data/changed-today.txt": 167986,
+  "data/changed-today.txt": 3495,
   "research/homes.csv": 196804,
   "research/removed-homes.json": 47065,
   "research/removed-by-month.json": 526,
@@ -121,8 +121,8 @@
   "feeds/price-drops.json": 4124,
   "feeds/removed.json": 45024,
   "press/realhunt-in-figures.pdf": 3955,
-  "llms.txt": 27876,
-  "llms-full.txt": 1799280
+  "llms.txt": 35525,
+  "llms-full.txt": 1798943
  },
  "files": [
   "openapi.json",

@@ -259,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1755,
+ "twins": 1765,
  "groups": {
   "homes": {
    "pages": 1741,
@@ -285,9 +285,9 @@
    "spanish_pct": 85.05
   },
   "content": {
-   "pages": 599,
-   "twins": 597,
-   "words": 470781,
+   "pages": 609,
+   "twins": 607,
+   "words": 499359,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98
@@ -514,7 +514,7 @@
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w47",
    "english": 33,
-   "words": 1391,
+   "words": 1674,
    "hits": [
     "Country",
     "house",
