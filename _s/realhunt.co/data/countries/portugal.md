@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 41 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 41 homes is €140,000 (€1,221 per m², from the 41 homes with a known size); the cheapest costs €48,000 and the most expensive €200,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 10 December 2026, RealHunt lists 45 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 45 homes is €142,900 (€1,250 per m², from the 45 homes with a known size); the cheapest costs €48,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 41 |
-| Median asking price | €140,000 |
-| Median price per m² | €1,221 (41 homes with a known size) |
-| Median size | 110 m² |
-| Cheapest and most expensive | €48,000 · €200,000 |
+| Homes on RealHunt | 45 |
+| Median asking price | €142,900 |
+| Median price per m² | €1,250 (45 homes with a known size) |
+| Median size | 120 m² |
+| Cheapest and most expensive | €48,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 41 homes, best score first
+## The 45 homes, best score first
 
 ### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
 
@@ -246,6 +246,14 @@ A house on two floors in the quiet village of Castelo, in Mação, in excellent 
 
 https://realhunt.co/deal/pt-macao-145k-270445
 
+### 3-bedroom recently rebuilt house with panoramic terrace in Martianas, Fundão
+
+€230,000 · Martianas, Fundão · 214 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-10
+
+This recently rebuilt house has three en-suite bedrooms, including one with a walk-in wardrobe, plus a guest bathroom. Its open-plan living area is complemented by a second sitting room and a panoramic terrace. It also has parking for one vehicle and storage with an electrical connection ready for electric vehicle charging. Asking €230,000, about €1,075/m².
+
+https://realhunt.co/deal/pt-martianas-rebuilt-house-panoramic-terrace-230k
+
 ### Two-house property with 3 bedrooms and land in Meixedo e Padornelos, Trás-os-Montes
 
 €139,000 · Meixedo e Padornelos, Trás-os-Montes · 110 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-28
@@ -334,6 +342,14 @@ A fully renovated stone cottage in Silveira, 3 km from the old whaling town of L
 
 https://realhunt.co/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-179k
 
+### 2-bedroom stone house with garden and wine cellar in Figueira, Pedrógão Grande
+
+€204,500 · Figueira, Pedrógão Grande · 157 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-10
+
+The two-floor house has two bedrooms, a bathroom and a living room with a wood stove. The maintained terraced land includes fruit trees, a well, storage spaces and green areas. A stone wine cellar has wooden ceilings and a fireplace, and the property also has a barbecue, wood-fired oven and private parking. The listing describes the home as ready to live in. Asking €204,500, about €1,303/m².
+
+https://realhunt.co/deal/pt-figueira-stone-house-wine-cellar-garden-204k
+
 ### Renovated two-bedroom whitewashed cottage in Alcaria Ruiva, near Mértola, Alentejo
 
 €95,000 · Alcaria Ruiva, Mértola, Beja · 46 m² · 2 bedrooms · RealHunt score 77 · added 2026-11-18
@@ -342,6 +358,14 @@ A single-storey Alentejo cottage with blue trim and a red door on a cobbled stre
 
 https://realhunt.co/deal/pt-alentejo-alcaria-ruiva-renovated-cottage-95k
 
+### 3-bedroom country cottage with olive trees in Rego Da Murta, Central Portugal
+
+€155,000 · Rego Da Murta, Central Portugal · 104 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-10
+
+This single-storey cottage has three bedrooms, two living areas and a functional, well-maintained bathroom. It is completely habitable and includes radiator heating and a wood-burning stove. The approximately 1,500 m² plot is mostly flat, with olive and fruit trees, paved terraces and parking space. Alvaiázere is around five or six minutes away. Asking €155,000, about €1,490/m².
+
+https://realhunt.co/deal/pt-rego-da-murta-country-cottage-olive-trees-155k
+
 ### Traditional single-story house with private patio and land in Baleizão, Alentejo
 
 €179,000 · Baleizão, Alentejo · 83 m² · 3 bedrooms · RealHunt score 77 · added 2026-11-27
@@ -349,6 +373,14 @@ https://realhunt.co/deal/pt-alentejo-alcaria-ruiva-renovated-cottage-95k
 This traditional single-story Alentejo house in Baleizão is fully furnished and ready to move in. It has three bedrooms and a living room on one side, and a kitchen and bathroom on the other, with separate street access to each part. A private patio sits between the two sections and is easy to maintain. The village is about 12 km from Beja, with a café and a small supermarket, and Beja offers more shops, services and an inland river beach. Asking €179,000, about €2,157/m².
 
 https://realhunt.co/deal/pt-baleizao-traditional-alentejo-patio-house-179k
+
+### 3-bedroom farmhouse with olive grove in Pisco, Sardoal
+
+€200,000 · Pisco, Sardoal · 157 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-10
+
+The single-storey home has 3 bedrooms, 3 bathrooms, a living room with a fireplace, and a kitchen. The 7,280 m² property includes 70 mature olive trees, fruit trees, a well, a barbecue, a traditional oven, and a garage for two cars. The roof was recently renovated and the windows are new; the property also has an active, transferable Local Accommodation licence. Sardoal is 1.5 km away, Abrantes is 15 km away, and Tomar is a 30-minute drive. Asking €200,000, about €1,274/m².
+
+https://realhunt.co/deal/pt-pisco-farmhouse-olive-grove-fruit-trees-200k
 
 ### Fully restored granite house with a private garden in Bravães, Ponte da Barca
 

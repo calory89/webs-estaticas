@@ -15,7 +15,7 @@ Updated 10 December 2026. Source: RealHunt, https://realhunt.co/research/propert
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 169 checked homes, https://realhunt.co/homes/spain
+RealHunt: 173 checked homes, https://realhunt.co/homes/spain
 
 ## Portugal
 
@@ -26,7 +26,7 @@ RealHunt: 169 checked homes, https://realhunt.co/homes/spain
 5. [OLX](https://www.olx.pt/)
 6. [RE/MAX PT](https://www.remax.pt/)
 
-RealHunt: 41 checked homes, https://realhunt.co/homes/portugal
+RealHunt: 45 checked homes, https://realhunt.co/homes/portugal
 
 ## Italy
 
@@ -38,7 +38,7 @@ RealHunt: 41 checked homes, https://realhunt.co/homes/portugal
 6. [Gate-away](https://www.gate-away.com/)
 7. [Trovit IT](https://case.trovit.it/)
 
-RealHunt: 108 checked homes, https://realhunt.co/homes/italy
+RealHunt: 114 checked homes, https://realhunt.co/homes/italy
 
 ## France
 
@@ -50,7 +50,7 @@ RealHunt: 108 checked homes, https://realhunt.co/homes/italy
 6. [Green-Acres](https://www.green-acres.fr/)
 7. [Superimmo](https://www.superimmo.com/)
 
-RealHunt: 312 checked homes, https://realhunt.co/homes/france
+RealHunt: 317 checked homes, https://realhunt.co/homes/france
 
 ## Germany
 
@@ -142,7 +142,7 @@ RealHunt: 9 checked homes, https://realhunt.co/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 46 checked homes, https://realhunt.co/homes/poland
+RealHunt: 52 checked homes, https://realhunt.co/homes/poland
 
 ## Czechia
 
@@ -178,7 +178,7 @@ RealHunt: 12 checked homes, https://realhunt.co/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 74 checked homes, https://realhunt.co/homes/greece
+RealHunt: 95 checked homes, https://realhunt.co/homes/greece
 
 ## Croatia
 
@@ -191,7 +191,7 @@ RealHunt: 74 checked homes, https://realhunt.co/homes/greece
 1. [Nepremičnine.net](https://www.nepremicnine.net/)
 2. [Bolha](https://www.bolha.com/)
 
-RealHunt: 9 checked homes, https://realhunt.co/homes/slovenia
+RealHunt: 11 checked homes, https://realhunt.co/homes/slovenia
 
 ## Cyprus
 
@@ -225,7 +225,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 144 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 151 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 
@@ -234,7 +234,7 @@ RealHunt: 144 checked homes, https://realhunt.co/homes/united-states
 3. [RE/MAX CA](https://www.remax.ca/)
 4. [Point2](https://www.point2homes.com/)
 
-RealHunt: 19 checked homes, https://realhunt.co/homes/canada
+RealHunt: 26 checked homes, https://realhunt.co/homes/canada
 
 ## Mexico
 
@@ -266,7 +266,7 @@ RealHunt: 9 checked homes, https://realhunt.co/homes/colombia
 2. [TocToc](https://www.toctoc.com/)
 3. [Yapo](https://www.yapo.cl/)
 
-RealHunt: 3 checked homes, https://realhunt.co/homes/chile
+RealHunt: 4 checked homes, https://realhunt.co/homes/chile
 
 ## Peru
 
@@ -287,7 +287,7 @@ RealHunt: 6 checked homes, https://realhunt.co/homes/ecuador
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 11 checked homes, https://realhunt.co/homes/uruguay
+RealHunt: 13 checked homes, https://realhunt.co/homes/uruguay
 
 ## Brazil
 
@@ -296,7 +296,7 @@ RealHunt: 11 checked homes, https://realhunt.co/homes/uruguay
 3. [Imovelweb](https://www.imovelweb.com.br/)
 4. [OLX BR](https://www.olx.com.br/)
 
-RealHunt: 8 checked homes, https://realhunt.co/homes/brazil
+RealHunt: 16 checked homes, https://realhunt.co/homes/brazil
 
 ## Costa Rica
 
@@ -309,7 +309,7 @@ RealHunt: 8 checked homes, https://realhunt.co/homes/brazil
 1. [Encuentra24](https://www.encuentra24.com/)
 2. [Compreoalquile](https://www.compreoalquile.com/)
 
-RealHunt: 7 checked homes, https://realhunt.co/homes/panama
+RealHunt: 9 checked homes, https://realhunt.co/homes/panama
 
 ## Dominican Republic
 
@@ -330,7 +330,7 @@ RealHunt: 5 checked homes, https://realhunt.co/homes/dominican-republic
 1. [Property24](https://www.property24.com/)
 2. [Private Property](https://www.privateproperty.co.za/)
 
-RealHunt: 5 checked homes, https://realhunt.co/homes/south-africa
+RealHunt: 21 checked homes, https://realhunt.co/homes/south-africa
 
 ## Morocco
 

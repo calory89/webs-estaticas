@@ -36,7 +36,7 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [€62,957 · Well-kept 4-bedroom house with a granite kitchen, mountain views and 3-car garage](https://realhunt.co/deal/us-johnstown-house-63k-pfez) · Ebensburg Road, Johnstown, Pennsylvania · score 94 · 188 m² · 4 bed
 - [€55,549 · 1941 brick house with 5 bedrooms and stained-glass windows in Johnstown](https://realhunt.co/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pennsylvania · score 93 · 242 m² · 5 bed
 
-[All 144 homes in the United States](https://realhunt.co/homes/united-states)
+[All 151 homes in the United States](https://realhunt.co/homes/united-states)
 
 [Costs, taxes and sources for United States](https://realhunt.co/costs/united-states) · [Buying-cost calculator for United States](https://realhunt.co/buying-costs/united-states) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

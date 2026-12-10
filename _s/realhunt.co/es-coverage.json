@@ -1,8 +1,8 @@
 {
  "noindex_copies": 15,
  "written_by_hand": {
-  "pages": 1755,
-  "words": 3049416,
+  "pages": 1855,
+  "words": 3210038,
   "english": 33,
   "failed": [
    {
@@ -129,7 +129,7 @@
    {
     "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
     "english": 2,
-    "words": 1938,
+    "words": 1934,
     "hits": [
      "in",
      "in"
@@ -259,35 +259,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1672,
+ "twins": 1755,
  "groups": {
   "homes": {
-   "pages": 1641,
-   "twins": 1641,
+   "pages": 1741,
+   "twins": 1741,
    "words": 0,
    "english": 0,
-   "by_hand": 1641,
+   "by_hand": 1741,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1113,
-   "twins": 1113,
-   "words": 979289,
+   "pages": 1196,
+   "twins": 1196,
+   "words": 1052583,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3565,
+   "words": 3571,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.02
+   "spanish_pct": 85.05
   },
   "content": {
    "pages": 599,
    "twins": 597,
-   "words": 469987,
+   "words": 470781,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

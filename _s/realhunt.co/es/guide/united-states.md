@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [62.957 € · Casa de 4 dormitorios bien cuidada con cocina de granito, vistas a la montaña y garaje para 3 autos](https://realhunt.co/es/deal/us-johnstown-house-63k-pfez) · Ebensburg Road, Johnstown, Pensilvania · nota 94 · 188 m² · 4 dorm.
 - [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
 
-[Las 144 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
+[Las 151 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 
 [Gastos, impuestos y fuentes de Estados Unidos](https://realhunt.co/es/costs/united-states) · [Calculadora de gastos de compra para Estados Unidos](https://realhunt.co/es/buying-costs/united-states) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

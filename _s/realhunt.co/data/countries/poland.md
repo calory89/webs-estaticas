@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 46 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 46 homes is €72,885 (€997 per m², from the 46 homes with a known size); the cheapest costs €27,127 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 10 December 2026, RealHunt lists 52 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 52 homes is €73,114 (€1,077 per m², from the 52 homes with a known size); the cheapest costs €27,127 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 46 |
-| Median asking price | €72,885 |
-| Median price per m² | €997 (46 homes with a known size) |
-| Median size | 74 m² |
+| Homes on RealHunt | 52 |
+| Median asking price | €73,114 |
+| Median price per m² | €1,077 (52 homes with a known size) |
+| Median size | 77 m² |
 | Cheapest and most expensive | €27,127 · €226,337 |
-| Median RealHunt score (70 to 98) | 88 |
+| Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
 | Yearly property tax | Owners pay a local property tax (podatek od nieruchomości) set by the commune, capped in 2026 at PLN 1.25 per m² of usable floor space for flats and houses. |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 46 homes, best score first
+## The 52 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -287,6 +287,22 @@ https://realhunt.co/deal/pl-przasnysz-73k-780590
 
 https://realhunt.co/deal/pl-debica-80k-628111
 
+### 5-bedroom house with landscaped garden in Krzywopłoty, Kraków-Częstochowa Upland
+
+€179,667 · Krzywopłoty, Kraków-Częstochowa Upland · 240 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-10
+
+This furnished, fully equipped house has 240 m² of living area across three levels, with five bedrooms and two bathrooms. The fenced, landscaped plot has two driveways and plenty of greenery. The home has gas heating, air conditioning and an alarm system. Olkusz is 10 minutes away, Kraków 45 minutes and the Silesian metropolitan area about 35 minutes. Asking €179,667, about €749/m².
+
+https://realhunt.co/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k
+
+### 4-bedroom house with mountain views and a terrace in Cisownica, Silesian Voivodeship
+
+€217,894 · Cisownica, Silesian Voivodeship · 200 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-10
+
+This detached house has four bedrooms, two bathrooms and a usable attic. It has a large terrace with panoramic views of Ustroń and the Beskid peaks, plus two garages. The home is ready to move into and stands about 2.5 km from Ustroń centre. Asking €217,894, about €807/m².
+
+https://realhunt.co/deal/pl-cisownica-mountain-view-family-house-218k
+
 ### Four-room flat with a cellar on a quiet estate in Jarocin
 
 €72,885 · Jarocin, Greater Poland · 62 m² · 3 bedrooms · RealHunt score 84 · added 2026-10-13
@@ -375,6 +391,14 @@ https://realhunt.co/deal/pl-ostrowiec-swietokrzyski-77k-057950
 
 https://realhunt.co/deal/pl-namyslow-80k-909104
 
+### 4-bedroom house with sauna and lake views in Liski, Warmian-Masurian Voivodeship
+
+€175,395 · Liski, Warmian-Masurian Voivodeship · 122 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-10
+
+The house has four separate bedrooms, a living room with an open-plan kitchen, a sauna and a room with a jacuzzi. Its 1,500 m² landscaped plot includes two garages, a barbecue and a children’s play area. The terrace overlooks the lake and surrounding fields, and the house is around 200 metres from the lake and 15 km from Ełk. It is in good condition and ready for immediate use. Asking €175,395, about €1,026/m².
+
+https://realhunt.co/deal/pl-liski-lake-view-sauna-house-liski-175k
+
 ### Renovated, furnished four-room flat with a balcony in Suwałki
 
 €79,740 · Suwałki, Podlaskie · 60 m² · 3 bedrooms · RealHunt score 81 · added 2026-10-13
@@ -414,3 +438,27 @@ https://realhunt.co/deal/pl-szklarska-poreba-garden-flat-91k-543867
 56 m² on the 4th floor of an insulated block surrounded by green space: four rooms, a new dark kitchen, a bathroom, two loggias and a cellar. Sold with all furniture and appliances: you walk in and live. Asking 350,000 zł (about €79,968). At about €1,422/m² it is about 65% above the median for flats in Łobez (3,765 zł/m²), the price of its condition.
 
 https://realhunt.co/deal/pl-lobez-80k-191746
+
+### Wooden house with a private plot near Krasnopol, Sejny County
+
+€220,368 · Krasnopol, Sejny County · 150 m² · RealHunt score 78 · added 2026-12-10
+
+The 150 m² wooden house has four rooms and is ready to move into. It has electric and fireplace heating, with photovoltaic panels. The property offers a large plot, privacy and access via a tarmac road; Suwałki is 25 km away. Asking €220,368, about €1,469/m².
+
+https://realhunt.co/deal/pl-krasnopol-wooden-house-private-plot-220k
+
+### 4-bedroom modern house with a 1,000 m² plot in Kołdowo, Pomeranian Voivodeship
+
+€221,492 · Kołdowo, Pomeranian Voivodeship · 139 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-10
+
+This single-storey detached house has 4 bedrooms and a spacious living room, with 139 m² of usable floor area. The 1,000 m² plot includes a terrace, and the living room opens directly onto it. The house has a bathroom with a bathtub and shower, plus gas, electricity, mains water and sewerage. Asking €221,492, about €1,288/m².
+
+https://realhunt.co/deal/pl-kodowo-modern-house-terrace-plot-221k
+
+### Year-round house with 480 m² plot in Regiel, Masurian Region
+
+€222,616 · Regiel, Masurian region · 93 m² · RealHunt score 75 · added 2026-12-10
+
+The 93.06 m² house stands on a 480 m² plot in a small private residential complex. It is insulated, well maintained, furnished and prepared for year-round use. Regiel is 5 km from Ełk, and the house can also be used for tourism. Asking €222,616, about €2,394/m².
+
+https://realhunt.co/deal/pl-regiel-year-round-house-regiel-223k

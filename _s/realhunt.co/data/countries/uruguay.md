@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 11 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 11 homes is €93,425 (€540 per m², from the 11 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 10 December 2026, RealHunt lists 13 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 13 homes is €133,264 (€547 per m², from the 13 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 11 |
-| Median asking price | €93,425 |
-| Median price per m² | €540 (11 homes with a known size) |
+| Homes on RealHunt | 13 |
+| Median asking price | €133,264 |
+| Median price per m² | €547 (13 homes with a known size) |
 | Median size | 173 m² |
 | Cheapest and most expensive | €23,489 · €186,300 |
-| Median RealHunt score (70 to 98) | 90 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens. |
 | Date of these figures | 10 December 2026 |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 11 homes, best score first
+## The 13 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -118,3 +118,19 @@ https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k
 Asking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese riverside town facing Buenos Aires. The advert puts it 300 metres from the Rambla Costanera and a short distance from the old town. It has three bedrooms, two full bathrooms, a modern kitchen open to the living and dining room, air conditioning in the living room and main bedroom, a garage and a private patio with a built-in barbecue. The back garden is large and green. It is described as in excellent condition and ready to live in.
 
 https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k
+
+### 3-bedroom house with garden and views of Villa Serrana in Lavalleja
+
+€174,622 · Villa Serrana, Lavalleja · 183 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-10
+
+The house has a living and dining room with a wood-burning stove, a separate kitchen and three bedrooms. It has two bathrooms, including one in the auxiliary room. The landscaped 2,000 m² grounds offer shade and views of Villa Serrana. Asking €174,622, about €954/m².
+
+https://realhunt.co/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k
+
+### 1-bedroom house with pool and spacious patio in Rivera, Rivera
+
+€133,264 · Rivera · 65 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-10
+
+The house has one bedroom, a kitchen with a barbecue grill, and a living room with a wood-burning stove. The listing says a large room could allow for two more bedrooms to be built inside. Outside, there is a swimming pool with a waterfall, a spacious patio, two barbecue areas, and a pantry. Asking €133,264, about €2,050/m².
+
+https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k

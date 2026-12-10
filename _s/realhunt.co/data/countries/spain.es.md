@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 169 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 169 casas es de 125.000 € (1.231 € por m², calculado con las 166 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 173 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 173 casas es de 125.000 € (1.232 € por m², calculado con las 170 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 169 |
+| Casas en RealHunt | 173 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.231 € (166 casas de superficie conocida) |
+| Precio mediano por m² | 1.232 € (170 casas de superficie conocida) |
 | Superficie mediana | 100 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 169 casas, de mejor a peor nota
+## Las 173 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -920,6 +920,14 @@ Casa de pueblo de 1925 restaurada en 1995 y en perfecto estado: vigas de madera 
 
 https://realhunt.co/es/deal/es-villa-del-prado-169k-315730
 
+### Casa rural de 7 dormitorios con piscina privada en Calasparra, Murcia
+
+170.000 € · Calasparra, Murcia · 250 m² · 7 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
+
+La vivienda ofrece más de 250 m² de superficie habitable y siete dormitorios. La parcela tiene más de 1.000 m² e incluye una gran piscina privada. Cuenta con un salón diáfano de 80 m² diseñado con estilo de bar. Está situada cerca de Calasparra. Precio 170.000 €, unos 680 €/m².
+
+https://realhunt.co/es/deal/es-calasparra-country-house-private-pool-170k
+
 ### Casa de 1920 en la plaza mayor de Corpa con cuatro dormitorios y terraza
 
 173.000 € · Corpa, Madrid · 145 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-10-07
@@ -1176,6 +1184,14 @@ Bungalow en planta baja construido en 2008, en buen estado. Ofrece 90 m² constr
 
 https://realhunt.co/es/deal/es-orihuela-bungalow-private-garden-terrace-198k
 
+### Casa adosada de 2 dormitorios con terraza en la azotea y vistas al pueblo en Sayalonga, Málaga
+
+199.000 € · Sayalonga, Málaga, Andalusia · 144 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
+
+Esta casa adosada tiene dos dormitorios, salón, comedor y una bodega grande con posibles usos como estudio o taller. Su terraza en la azotea tiene dos zonas con vistas a Sayalonga y al campo de los alrededores. La cocina amueblada y el baño se han renovado recientemente, y el salón y los dormitorios cuentan con nuevos aparatos de aire acondicionado. La playa está a unos 20 minutos en coche y el aeropuerto internacional de Málaga, a una hora. Precio 199.000 €, unos 1.382 €/m².
+
+https://realhunt.co/es/deal/es-sayalonga-townhouse-roof-terrace-village-views-199k
+
 ### Bungaló reformado y amueblado de 2 dormitorios con terraza en Orihuela, Costa Blanca, Alicante
 
 199.000 € · Orihuela, Costa Blanca, Alicante · 85 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
@@ -1311,6 +1327,22 @@ https://realhunt.co/es/deal/es-biar-85k-66151
 Este adosado de 3 dormitorios y 2 baños en Los Balcones, Torrevieja, ofrece 91 m2 de superficie habitable. Los tres dormitorios y el baño familiar están completamente reformados. Tiene jardín delantero y un jardín trasero soleado para comer al aire libre. Un amplio trastero ofrece espacio para bicicletas, maletas y muebles de exterior. La parcela tiene 1.432 sq ft de terreno. Precio 194.950 €, unos 2.142 €/m².
 
 https://realhunt.co/es/deal/es-torrevieja-renovated-townhouse-garden-storeroom-194k
+
+### Casa de pueblo de 4 dormitorios con patio y vistas a la montaña en Almáchar, Málaga
+
+199.000 € · Almáchar, Málaga · 120 m² · 4 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
+
+Esta casa de pueblo de varias plantas tiene cuatro dormitorios, incluida una habitación que actualmente se usa como despacho, y dos baños. Cuenta con un patio privado, una terraza con cocina exterior y vistas al pueblo, al campo y a las montañas cercanas. Las tiendas, los restaurantes y otros servicios del pueblo están a poca distancia a pie, y hay un aparcamiento público a unos dos minutos. La playa está a 30 minutos y el aeropuerto internacional de Málaga, a 50 minutos. Precio 199.000 €, unos 1.658 €/m².
+
+https://realhunt.co/es/deal/es-almachar-village-house-patio-mountain-views-199k
+
+### Villa de 3 dormitorios con espacio exterior y vistas al mar en Orihuela, Alicante
+
+225.260 € · Orihuela, Alicante · 95 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
+
+Esta villa independiente cuenta con 3 dormitorios, 2 baños y aproximadamente 95 m² de superficie habitable. Dispone de una parcela privada con zonas soleadas, una terraza cerrada y un solárium. La propiedad ofrece vistas al mar y acceso a una piscina comunitaria. Las playas de Orihuela Costa están a unos 3 km, al igual que varios campos de golf. Precio 225.260 €, unos 2.371 €/m².
+
+https://realhunt.co/es/deal/es-orihuela-villa-private-plot-sea-views-225k
 
 ### Apartamento de un dormitorio con terraza soleada, piscina compartida y vistas al mar en Almuñécar
 

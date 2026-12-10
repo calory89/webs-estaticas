@@ -5,298 +5,298 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "gfeature": 38,
-    "ccyBand": 23,
-    "gband": 5,
-    "feature": 205,
-    "band": 68,
-    "setting": 24,
-    "beds": 36,
-    "area": 15,
+    "country": 18,
+    "feature": 195,
+    "band": 76,
+    "ccyBand": 21,
+    "setting": 19,
+    "gfeature": 13,
+    "beds": 21,
+    "gband": 3,
+    "area": 18,
     "combo": 51,
-    "near": 13,
-    "ptype": 14,
-    "regionBand": 64,
-    "region": 49,
-    "town": 5
+    "near": 12,
+    "regionBand": 94,
+    "region": 75,
+    "ptype": 9,
+    "town": 15
    },
    "by_country": {
-    "denmark": 63,
-    "france": 71,
-    "spain": 81,
-    "united-states": 48,
-    "italy": 75,
-    "greece": 43,
-    "poland": 25,
-    "sweden": 24,
-    "japan": 30,
-    "portugal": 21,
-    "canada": 18,
-    "germany": 7,
-    "netherlands": 5,
-    "bulgaria": 10,
-    "uruguay": 6,
-    "switzerland": 5,
-    "finland": 7,
-    "slovenia": 9,
-    "brazil": 5,
-    "colombia": 4,
-    "mexico": 4,
-    "panama": 3,
-    "romania": 4,
-    "united-kingdom": 3,
-    "dominican-republic": 1,
-    "thailand": 1,
+    "denmark": 83,
+    "sweden": 34,
+    "japan": 40,
+    "germany": 13,
+    "netherlands": 7,
+    "bulgaria": 18,
+    "switzerland": 11,
+    "colombia": 7,
+    "finland": 12,
+    "mexico": 7,
+    "romania": 9,
+    "united-kingdom": 8,
+    "dominican-republic": 5,
+    "thailand": 3,
     "cyprus": 1,
-    "ireland": 1,
-    "turkey": 1,
+    "ireland": 4,
+    "turkey": 4,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 32,
+    "france": 74,
+    "spain": 76,
+    "italy": 68,
+    "united-states": 35,
+    "poland": 17,
+    "greece": 21,
+    "portugal": 13,
+    "canada": 14,
+    "brazil": 5,
+    "slovenia": 5,
+    "panama": 5,
+    "uruguay": 8
    },
-   "homes": 1578,
-   "homes_with_title": 1578,
-   "not_published": 372,
+   "homes": 1677,
+   "homes_with_title": 1577,
+   "not_published": 451,
    "not_published_sample": [
     {
-     "path": "/homes/south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/cheap-houses/with-garden-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia/under-80000",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-land-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-fireplace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-60000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-garage-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/in-town",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/over-120-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/most-space-for-the-money-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/3-bedroom",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/magnesia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-80000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/achaea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-100000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/euboea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-150000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/chalkidiki",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-200000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/corinthia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/by-the-sea",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/lasithi",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/apartments",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/1-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/cheap-houses/with-garden-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/cheap-houses/stone-houses-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/peloponnese",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
+     "path": "/homes/greece/peloponnese/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
+     "path": "/cheap-houses/with-sea-view-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-land-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/under-50000",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-fireplace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/under-80000",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-garage-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/under-60000",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/on-an-island-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/village-houses",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/in-the-mountains-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-a-lake-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/near-an-airport-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-sauna-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/new-this-month-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-land-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/new-this-week-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/over-80-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/over-120-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/most-space-for-the-money-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/spain/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
+     "path": "/homes/spain/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
+     "path": "/homes/spain/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
+     "path": "/homes/spain/alicante",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
+     "path": "/homes/spain/murcia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/spain/malaga",
-     "why": "over the page budget of the language (640)"
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -304,294 +304,294 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 23,
-    "gband": 5,
+    "country": 18,
     "band": 69,
-    "setting": 24,
-    "beds": 36,
-    "area": 15,
-    "ptype": 14,
-    "regionBand": 65,
-    "region": 52,
-    "town": 7
+    "ccyBand": 21,
+    "setting": 15,
+    "beds": 21,
+    "gband": 3,
+    "area": 13,
+    "regionBand": 86,
+    "region": 71,
+    "ptype": 9,
+    "town": 14
    },
    "by_country": {
-    "denmark": 38,
-    "france": 44,
-    "spain": 53,
-    "united-states": 28,
-    "italy": 42,
-    "greece": 17,
-    "poland": 9,
-    "sweden": 13,
-    "japan": 14,
-    "portugal": 9,
-    "canada": 11,
-    "germany": 6,
+    "denmark": 54,
+    "sweden": 15,
+    "japan": 16,
+    "germany": 8,
     "netherlands": 4,
-    "bulgaria": 5,
-    "uruguay": 4,
-    "switzerland": 5,
+    "bulgaria": 8,
+    "switzerland": 7,
+    "colombia": 4,
     "finland": 3,
-    "slovenia": 4,
-    "brazil": 3,
-    "colombia": 3,
-    "mexico": 4,
-    "panama": 2,
-    "romania": 2,
-    "united-kingdom": 2,
-    "dominican-republic": 1,
+    "mexico": 5,
+    "romania": 3,
+    "united-kingdom": 3,
+    "dominican-republic": 2,
     "thailand": 1,
     "cyprus": 1,
-    "ireland": 1,
+    "ireland": 2,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 9
+    "all countries": 5,
+    "france": 52,
+    "spain": 45,
+    "italy": 40,
+    "united-states": 17,
+    "poland": 7,
+    "greece": 9,
+    "portugal": 7,
+    "canada": 10,
+    "slovenia": 2,
+    "brazil": 3,
+    "panama": 2,
+    "uruguay": 3
    },
-   "homes": 1578,
-   "homes_with_title": 1578,
-   "not_published": 231,
+   "homes": 1677,
+   "homes_with_title": 1577,
+   "not_published": 278,
    "not_published_sample": [
     {
+     "path": "/homes/poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/poland/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/magnesia",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/achaea",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/euboea",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/chalkidiki",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/corinthia",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/lasithi",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/apartments",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/1-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/peloponnese",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/peloponnese/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/alicante",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/murcia",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/malaga",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/alicante/orihuela",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/costa-blanca",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/andalusia",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/valencian-community",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/south-africa",
-     "why": "buying rules of south-africa not translated"
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/south-africa/under-50000",
      "why": "buying rules of south-africa not translated"
     },
     {
-     "path": "/homes/latvia",
-     "why": "buying rules of latvia not translated"
+     "path": "/homes/south-africa/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia/under-80000",
-     "why": "buying rules of latvia not translated"
+     "path": "/homes/south-africa/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-60000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/in-town",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/gauteng",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/western-cape",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/3-bedroom",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/south-africa/gauteng/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/south-africa/gauteng/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-80000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/cheap-houses/under-100000-pounds-in-south-africa",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-100000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/slovenia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-150000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/slovenia/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-200000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/by-the-sea",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/united-states/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/united-states/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/united-states/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/united-states/under-300000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-50000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-80000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-60000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/village-houses",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-mexico",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/brazil/in-town",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/brazil/under-50000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/bulgaria/under-60000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/bulgaria/village-houses",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/canada/4-bedroom",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/canada/in-town",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/canada/nova-scotia/under-150000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/colombia/under-80000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/denmark/copenhagen/charlottenlund",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/denmark/fjerritslev/under-50000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/denmark/lokken",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/denmark/spottrup",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/dominican-republic/under-300000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/france/aude",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/france/charente-maritime",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/france/charente/nanteuil-en-vallee",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/france/charente/under-80000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/germany/1-bedroom",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/germany/2-bedroom",
-     "why": "over the page budget of the language (340)"
+     "path": "/homes/united-states/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -599,298 +599,298 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "gfeature": 38,
-    "ccyBand": 23,
-    "gband": 5,
-    "feature": 205,
-    "band": 68,
-    "setting": 24,
-    "beds": 36,
-    "area": 15,
+    "country": 18,
+    "feature": 195,
+    "band": 76,
+    "ccyBand": 21,
+    "setting": 19,
+    "gfeature": 13,
+    "beds": 21,
+    "gband": 3,
+    "area": 18,
     "combo": 51,
-    "near": 13,
-    "ptype": 14,
-    "regionBand": 64,
-    "region": 49,
-    "town": 5
+    "near": 12,
+    "regionBand": 94,
+    "region": 75,
+    "ptype": 9,
+    "town": 15
    },
    "by_country": {
-    "denmark": 63,
-    "france": 71,
-    "spain": 81,
-    "united-states": 48,
-    "italy": 75,
-    "greece": 43,
-    "poland": 25,
-    "sweden": 24,
-    "japan": 30,
-    "portugal": 21,
-    "canada": 18,
-    "germany": 7,
-    "netherlands": 5,
-    "bulgaria": 10,
-    "uruguay": 6,
-    "switzerland": 5,
-    "finland": 7,
-    "slovenia": 9,
-    "brazil": 5,
-    "colombia": 4,
-    "mexico": 4,
-    "panama": 3,
-    "romania": 4,
-    "united-kingdom": 3,
-    "dominican-republic": 1,
-    "thailand": 1,
+    "denmark": 83,
+    "sweden": 34,
+    "japan": 40,
+    "germany": 13,
+    "netherlands": 7,
+    "bulgaria": 18,
+    "switzerland": 11,
+    "colombia": 7,
+    "finland": 12,
+    "mexico": 7,
+    "romania": 9,
+    "united-kingdom": 8,
+    "dominican-republic": 5,
+    "thailand": 3,
     "cyprus": 1,
-    "ireland": 1,
-    "turkey": 1,
+    "ireland": 4,
+    "turkey": 4,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 32,
+    "france": 74,
+    "spain": 76,
+    "italy": 68,
+    "united-states": 35,
+    "poland": 17,
+    "greece": 21,
+    "portugal": 13,
+    "canada": 14,
+    "brazil": 5,
+    "slovenia": 5,
+    "panama": 5,
+    "uruguay": 8
    },
-   "homes": 1578,
-   "homes_with_title": 1578,
-   "not_published": 372,
+   "homes": 1677,
+   "homes_with_title": 1577,
+   "not_published": 451,
    "not_published_sample": [
     {
-     "path": "/homes/south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/cheap-houses/with-garden-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia/under-80000",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-land-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-fireplace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-60000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-garage-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/in-town",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/over-120-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/most-space-for-the-money-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/3-bedroom",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/magnesia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-80000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/achaea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-100000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/euboea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-150000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/chalkidiki",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-200000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/corinthia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/by-the-sea",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/lasithi",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/apartments",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/1-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/cheap-houses/with-garden-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/cheap-houses/stone-houses-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/peloponnese",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
+     "path": "/homes/greece/peloponnese/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
+     "path": "/cheap-houses/with-sea-view-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-land-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/under-50000",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-fireplace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/under-80000",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-garage-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/under-60000",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/on-an-island-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/estonia/village-houses",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/in-the-mountains-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-a-lake-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/near-an-airport-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-sauna-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/new-this-month-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-land-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/new-this-week-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-estonia",
-     "why": "buying rules of estonia not translated"
+     "path": "/cheap-houses/over-80-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/over-120-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/most-space-for-the-money-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/spain/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
+     "path": "/homes/spain/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
+     "path": "/homes/spain/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
+     "path": "/homes/spain/alicante",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
+     "path": "/homes/spain/murcia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/spain/malaga",
-     "why": "over the page budget of the language (640)"
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -898,298 +898,298 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "gfeature": 38,
-    "ccyBand": 23,
-    "gband": 5,
-    "feature": 205,
-    "band": 66,
-    "setting": 24,
-    "beds": 31,
-    "area": 14,
+    "country": 18,
+    "feature": 175,
+    "band": 76,
+    "ccyBand": 21,
+    "setting": 19,
+    "gfeature": 13,
+    "beds": 21,
+    "gband": 3,
+    "area": 18,
     "combo": 51,
-    "near": 13,
-    "ptype": 12,
-    "regionBand": 56,
-    "region": 47,
-    "town": 5
+    "near": 12,
+    "regionBand": 94,
+    "region": 75,
+    "ptype": 9,
+    "town": 15
    },
    "by_country": {
-    "denmark": 63,
-    "france": 71,
-    "spain": 76,
-    "united-states": 48,
-    "italy": 69,
-    "greece": 41,
-    "poland": 25,
-    "sweden": 24,
-    "japan": 28,
-    "portugal": 20,
-    "canada": 18,
-    "germany": 7,
-    "netherlands": 4,
-    "bulgaria": 10,
-    "uruguay": 6,
-    "switzerland": 5,
-    "finland": 7,
-    "slovenia": 9,
-    "brazil": 5,
-    "colombia": 4,
-    "mexico": 2,
-    "panama": 3,
-    "romania": 3,
-    "united-kingdom": 3,
-    "dominican-republic": 1,
-    "thailand": 1,
+    "denmark": 83,
+    "sweden": 33,
+    "japan": 39,
+    "germany": 12,
+    "netherlands": 7,
+    "bulgaria": 17,
+    "switzerland": 11,
+    "colombia": 7,
+    "finland": 10,
+    "mexico": 7,
+    "romania": 9,
+    "united-kingdom": 7,
+    "dominican-republic": 5,
+    "thailand": 3,
     "cyprus": 1,
-    "ireland": 1,
-    "turkey": 1,
+    "ireland": 2,
+    "turkey": 2,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 32,
+    "france": 71,
+    "spain": 75,
+    "italy": 66,
+    "united-states": 35,
+    "poland": 16,
+    "greece": 21,
+    "portugal": 13,
+    "canada": 14,
+    "brazil": 5,
+    "slovenia": 5,
+    "panama": 5,
+    "uruguay": 6
    },
-   "homes": 1578,
-   "homes_with_title": 1578,
-   "not_published": 392,
+   "homes": 1677,
+   "homes_with_title": 1577,
+   "not_published": 471,
    "not_published_sample": [
     {
-     "path": "/homes/south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/cheap-houses/with-garden-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia/under-80000",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-land-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-fireplace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-60000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-garage-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/in-town",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/over-120-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/most-space-for-the-money-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/3-bedroom",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/magnesia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-80000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/achaea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-100000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/euboea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-150000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/chalkidiki",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-200000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/corinthia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/by-the-sea",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-50000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-80000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-60000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/village-houses",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/near-a-lake-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sauna-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
+     "path": "/homes/greece/lasithi",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/greece/apartments",
-     "why": "over the page budget of the language (620)"
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/1-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/stone-houses-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/peloponnese",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/peloponnese/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/most-space-for-the-money-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/alicante",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/murcia",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/malaga",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-nl.xml"
@@ -1197,307 +1197,307 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "gfeature": 38,
-    "ccyBand": 23,
-    "gband": 5,
-    "feature": 205,
-    "band": 66,
-    "setting": 24,
-    "beds": 31,
-    "area": 14,
+    "country": 18,
+    "feature": 175,
+    "band": 76,
+    "ccyBand": 21,
+    "setting": 19,
+    "gfeature": 13,
+    "beds": 21,
+    "gband": 3,
+    "area": 18,
     "combo": 51,
-    "near": 13,
-    "ptype": 12,
-    "regionBand": 56,
-    "region": 47,
-    "town": 5
+    "near": 12,
+    "regionBand": 94,
+    "region": 75,
+    "ptype": 9,
+    "town": 15
    },
    "by_country": {
-    "denmark": 63,
-    "france": 71,
-    "spain": 76,
-    "united-states": 48,
-    "italy": 69,
-    "greece": 41,
-    "poland": 25,
-    "sweden": 24,
-    "japan": 28,
-    "portugal": 20,
-    "canada": 18,
-    "germany": 7,
-    "netherlands": 4,
-    "bulgaria": 10,
-    "uruguay": 6,
-    "switzerland": 5,
-    "finland": 7,
-    "slovenia": 9,
-    "brazil": 5,
-    "colombia": 4,
-    "mexico": 2,
-    "panama": 3,
-    "romania": 3,
-    "united-kingdom": 3,
-    "dominican-republic": 1,
-    "thailand": 1,
+    "denmark": 83,
+    "sweden": 33,
+    "japan": 39,
+    "germany": 12,
+    "netherlands": 7,
+    "bulgaria": 17,
+    "switzerland": 11,
+    "colombia": 7,
+    "finland": 10,
+    "mexico": 7,
+    "romania": 9,
+    "united-kingdom": 7,
+    "dominican-republic": 5,
+    "thailand": 3,
     "cyprus": 1,
-    "ireland": 1,
-    "turkey": 1,
+    "ireland": 2,
+    "turkey": 2,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 32,
+    "france": 71,
+    "spain": 75,
+    "italy": 66,
+    "united-states": 35,
+    "poland": 16,
+    "greece": 21,
+    "portugal": 13,
+    "canada": 14,
+    "brazil": 5,
+    "slovenia": 5,
+    "panama": 5,
+    "uruguay": 6
    },
-   "homes": 1578,
-   "homes_with_title": 1578,
-   "not_published": 392,
+   "homes": 1677,
+   "homes_with_title": 1577,
+   "not_published": 471,
    "not_published_sample": [
     {
-     "path": "/homes/south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/homes/poland/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "buying rules of south-africa not translated"
+     "path": "/cheap-houses/with-garden-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/latvia/under-80000",
-     "why": "buying rules of latvia not translated"
+     "path": "/cheap-houses/turnkey-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-land-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-fireplace-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/under-60000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/with-garage-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/in-town",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/new-this-week-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/over-120-sqm-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz",
-     "why": "buying rules of bolivia not translated"
+     "path": "/cheap-houses/most-space-for-the-money-in-poland",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/3-bedroom",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garden-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/with-garage-in-bolivia",
-     "why": "buying rules of bolivia not translated"
+     "path": "/homes/greece/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/magnesia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-80000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/achaea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-100000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/euboea",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-150000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/chalkidiki",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/under-200000",
-     "why": "buying rules of tunisia not translated"
+     "path": "/homes/greece/corinthia",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/tunisia/by-the-sea",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-50000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-80000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-60000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/village-houses",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/near-a-lake-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sauna-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
+     "path": "/homes/greece/lasithi",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/greece/apartments",
-     "why": "over the page budget of the language (620)"
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/1-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/stone-houses-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/peloponnese",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/greece/peloponnese/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/most-space-for-the-money-in-greece",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/by-the-sea",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/alicante",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/murcia",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/malaga",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/2-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/spain/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-spain",
+     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 648,
-  "spanish_pages_linked": 648
+  "english_pages_linked": 641,
+  "spanish_pages_linked": 641
  },
- "home_pages_linked": 3008,
+ "home_pages_linked": 1216,
  "failures": []
 }

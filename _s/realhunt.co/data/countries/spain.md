@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 169 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 169 homes is €125,000 (€1,231 per m², from the 166 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 10 December 2026, RealHunt lists 173 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 173 homes is €125,000 (€1,232 per m², from the 170 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 169 |
+| Homes on RealHunt | 173 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,231 (166 homes with a known size) |
+| Median price per m² | €1,232 (170 homes with a known size) |
 | Median size | 100 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 169 homes, best score first
+## The 173 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -920,6 +920,14 @@ A 1925 village house restored in 1995 and kept in perfect condition: exposed woo
 
 https://realhunt.co/deal/es-villa-del-prado-169k-315730
 
+### 7-bedroom country house with private pool in Calasparra, Murcia
+
+€170,000 · Calasparra, Murcia · 250 m² · 7 bedrooms · RealHunt score 83 · added 2026-12-10
+
+The home offers over 250 m² of living space and seven bedrooms. Its plot measures more than 1,000 m² and includes a large private swimming pool. An 80 m² open-plan lounge is designed in a bar style. It is located close to Calasparra. Asking €170,000, about €680/m².
+
+https://realhunt.co/deal/es-calasparra-country-house-private-pool-170k
+
 ### 1920 house on the main square of Corpa with four bedrooms and a terrace
 
 €173,000 · Corpa, Madrid · 145 m² · 4 bedrooms · RealHunt score 83 · added 2026-10-07
@@ -1176,6 +1184,14 @@ Ground-floor bungalow built in 2008, in good condition. It offers 90 m² of buil
 
 https://realhunt.co/deal/es-orihuela-bungalow-private-garden-terrace-198k
 
+### 2-bedroom townhouse with roof terrace and village views in Sayalonga, Málaga
+
+€199,000 · Sayalonga, Málaga, Andalusia · 144 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-10
+
+This townhouse has two bedrooms, a living room, a dining room and a large bodega with potential uses including a studio or workshop. Its roof terrace has two areas with views over Sayalonga and the surrounding countryside. The fitted kitchen and bathroom have been recently renovated, and the living room and bedrooms have new air-conditioning units. The beach is around 20 minutes away by car, and Málaga International Airport is one hour away. Asking €199,000, about €1,382/m².
+
+https://realhunt.co/deal/es-sayalonga-townhouse-roof-terrace-village-views-199k
+
 ### Renovated furnished 2-bedroom bungalow with terrace in Orihuela, Costa Blanca, Alicante
 
 €199,000 · Orihuela, Costa Blanca, Alicante · 85 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-27
@@ -1311,6 +1327,22 @@ https://realhunt.co/deal/es-biar-85k-66151
 This 3-bedroom, 2-bathroom townhouse in Los Balcones, Torrevieja, offers 91 m2 of living space. All three bedrooms and the family bathroom have been fully renovated. It has a front garden and a sunny rear garden for outdoor dining. A large storeroom provides space for bicycles, suitcases and outdoor furniture. The plot measures 1,432 sq ft of land. Asking €194,950, about €2,142/m².
 
 https://realhunt.co/deal/es-torrevieja-renovated-townhouse-garden-storeroom-194k
+
+### 4-bedroom village house with patio and mountain views in Almáchar, Málaga
+
+€199,000 · Almáchar, Málaga · 120 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-10
+
+This multi-level village house has four bedrooms, including a room currently used as an office, and two bathrooms. It offers a private patio, a terrace with an outdoor kitchen, and views of the village, countryside and surrounding mountains. Shops, restaurants and other village amenities are within walking distance, with a public car park about two minutes away. The beach is 30 minutes away and Málaga International Airport is 50 minutes away. Asking €199,000, about €1,658/m².
+
+https://realhunt.co/deal/es-almachar-village-house-patio-mountain-views-199k
+
+### 3-bedroom villa with outdoor space and sea views in Orihuela, Alicante
+
+€225,260 · Orihuela, Alicante · 95 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-10
+
+This detached villa has 3 bedrooms, 2 bathrooms and approximately 95 m² of living space. It has a private plot with sunny areas, an enclosed terrace and a solarium. The property offers sea views and access to a communal swimming pool. The beaches of Orihuela Costa are approximately 3 km away, as are several golf courses. Asking €225,260, about €2,371/m².
+
+https://realhunt.co/deal/es-orihuela-villa-private-plot-sea-views-225k
 
 ### One-bedroom flat with a sunny terrace, shared pool and sea views in Almuñécar
 

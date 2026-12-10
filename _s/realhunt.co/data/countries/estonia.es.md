@@ -1,6 +1,6 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 6 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 6 casas es de 54.000 € (324 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 35.000 € y la más cara, 98.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Estonia es solo orientativa.
+A 10 de diciembre de 2026, RealHunt publica 11 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 11 casas es de 79.000 € (460 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 35.000 € y la más cara, 229.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 54.000 € |
-| Precio mediano por m² | 324 € (6 casas de superficie conocida) |
-| Superficie mediana | 183 m² |
-| La más barata y la más cara | 35.000 € · 98.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| Casas en RealHunt | 11 |
+| Precio de salida mediano | 79.000 € |
+| Precio mediano por m² | 460 € (11 casas de superficie conocida) |
+| Superficie mediana | 134 m² |
+| La más barata y la más cara | 35.000 € · 229.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 10 de diciembre de 2026 |
 
-## Las 6 casas, de mejor a peor nota
+## Las 11 casas, de mejor a peor nota
 
 ### Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa
 
@@ -66,3 +66,43 @@ https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75
 Una casa con carácter de 134 m² con 4 habitaciones en la tranquila pequeña ciudad de Puka cerca de Otepää, en una parcela de 2.192 m² con mucha privacidad y vegetación y un lago cercano. Las fotos muestran una casa de madera amarilla y un gran jardín verde. Se pide €35.000, aproximadamente €261/m².
 
 https://realhunt.co/es/deal/ee-puka-house-35k-a8ow
+
+### Casa rural histórica con jardín en Eassalu, Pärnu linn
+
+79.000 € · Eassalu, Pärnu linn · 126 m² · nota RealHunt 84 · añadida el 2026-12-10
+
+Esta casa rural histórica tiene 126 m² de superficie habitable y 45.510 pies cuadrados de terreno. La vivienda se describe en buen estado y lista para disfrutar. En el patio crecen flores tradicionales y la propiedad cuenta con un pozo perforado propio. Linda con una carretera asfaltada. Precio 79.000 €, unos 627 €/m².
+
+https://realhunt.co/es/deal/ee-eassalu-historic-farmhouse-garden-79k
+
+### Casa de madera con estanque y terreno forestal en Põlendmaa, Pärnu County
+
+119.000 € · Põlendmaa, Pärnu County · 120 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-12-10
+
+Esta casa de madera de 1923 tiene dos habitaciones y una veranda en la planta baja, además de un cuarto de ducha y una sauna. La propiedad de 59.186 m² incluye un patio privado con estanque, un cobertizo y 23.951 m² de terreno forestal. La segunda planta no se ha utilizado como espacio habitable y podría albergar hasta tres habitaciones adicionales. La propiedad está a 20 km del centro de Pärnu y a 5,9 km del centro de Seljametsa. Precio 119.000 €, unos 992 €/m².
+
+https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k
+
+### Casa de campo de 6 habitaciones con vistas al estanque y 8,5 acres en Kirikuküla, Tõrva vald
+
+190.000 € · Kirikuküla, Tõrva vald · 137 m² · 6 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+La casa de 137 m² tiene seis habitaciones en dos plantas, además de cocina y un baño con ducha. La propiedad de 34.384 m² incluye un estanque, una sauna, un granero y un cobertizo. El anuncio menciona vistas al estanque y árboles maduros alrededor de la propiedad. Está a unos 6 km de Tõrva, con 3,5 km de camino de grava hasta la propiedad. Precio 190.000 €, unos 1.387 €/m².
+
+https://realhunt.co/es/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k
+
+### Casa de troncos de 3 dormitorios con jardín cerca de la playa en Pihlaspea, Haljala vald
+
+229.000 € · Pihlaspea, Haljala vald · 88 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-10
+
+Esta casa de verano de troncos y dos niveles tiene tres dormitorios y se puede usar durante todo el año. La planta principal cuenta con una cocina-salón diáfana con salida a una terraza, una zona de sauna y una chimenea. El jardín cerrado tiene distintas plantas y árboles frutales, además de un pequeño edificio auxiliar y una casita de verano con varias plazas para dormir. El mar está a unos 200 m. Precio 229.000 €, unos 2.602 €/m².
+
+https://realhunt.co/es/deal/ee-pihlaspea-log-cottage-near-beach-229k
+
+### Casa de troncos renovada de 2 dormitorios con patio cerrado en Rakvere, condado de Lääne-Viru
+
+179.000 € · Rakvere, Lääne-Viru County · 91 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-10
+
+Esta casa de troncos renovada tiene una cocina y sala de estar de concepto abierto, dos dormitorios independientes y un vestidor con zona de servicio. El patio cerrado tiene 717 m² y un edificio auxiliar de troncos de 70,7 m² ofrece espacio de almacenamiento. La calefacción funciona con una bomba de calor aire-agua, con el apoyo de una estufa y una cocina de leña. El centro, las escuelas, las guarderías, el hospital, los parques y las instalaciones deportivas están a poca distancia a pie. Precio 179.000 €, unos 1.967 €/m².
+
+https://realhunt.co/es/deal/ee-rakvere-renovated-log-house-yard-179k

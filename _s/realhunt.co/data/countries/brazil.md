@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 8 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 8 homes is €38,179 (€221 per m², from the 8 homes with a known size); the cheapest costs €15,322 and the most expensive €120,858. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026). With 8 homes this is a small sample, so the median for Brazil is a rough guide.
+On 10 December 2026, RealHunt lists 16 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 16 homes is €134,333 (€829 per m², from the 16 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 8 (small sample) |
-| Median asking price | €38,179 |
-| Median price per m² | €221 (8 homes with a known size) |
-| Median size | 220 m² |
-| Cheapest and most expensive | €15,322 · €120,858 |
-| Median RealHunt score (70 to 98) | 92 |
+| Homes on RealHunt | 16 |
+| Median asking price | €134,333 |
+| Median price per m² | €829 (16 homes with a known size) |
+| Median size | 180 m² |
+| Cheapest and most expensive | €15,322 · €226,586 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 8 homes, best score first
+## The 16 homes, best score first
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
@@ -98,3 +98,67 @@ https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
 This house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land. It has 4 bedrooms, including 1 en-suite, and 2 bathrooms. The layout includes 2 living rooms, a dining area, a kitchen and a utility room. The home is on the upper level, with access via the garage, which has 1 parking space, and it has a front balcony. Asking €62,683, about €392/m².
 
 https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k
+
+### 4-bedroom house with pool and sea views in Porto Seguro, Bahia
+
+€226,586 · Porto Seguro, Bahia · 250 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-10
+
+The house has 250 m² of built area, with a living room, kitchen with fitted cupboards and four bedrooms. Its leisure area includes a gourmet balcony, barbecue and swimming pool. The condominium’s lookout point has sea views, and the house has two covered parking spaces. Asking €226,586, about €906/m².
+
+https://realhunt.co/deal/br-porto-seguro-house-pool-sea-views-227k
+
+### 4-bedroom house with backyard near Manguinhos Beach in Armação dos Búzios, Rio de Janeiro
+
+€169,939 · Armação dos Búzios, Rio de Janeiro · 205 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-10
+
+The house has four suites, two living rooms and a functional kitchen. The living rooms connect with the kitchen and backyard, and there is a full bathroom in the outdoor area. The gated community has a swimming pool, sauna, barbecue area and football pitch. Manguinhos Beach, a school and local shops are within walking distance. Asking €169,939, about €829/m².
+
+https://realhunt.co/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k
+
+### 3-bedroom house with a private deck in Armação dos Búzios, Rio de Janeiro
+
+€218,493 · Armação dos Búzios, Rio de Janeiro · 175 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-10
+
+This well-maintained house has 3 bedrooms, including 2 en-suite, and a living room with two distinct areas. Its outdoor space includes a private gourmet area, a balcony and a wooden deck. It is in a residential condominium with a pool, sauna, football pitch and visitor parking, close to shops and beaches. Asking €218,493, about €1,249/m².
+
+https://realhunt.co/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k
+
+### 3-bedroom furnished villa with a deck and green views in Tibau do Sul, Rio Grande do Norte
+
+€224,100 · Tibau do Sul, Rio Grande do Norte · 180 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-10
+
+This furnished villa has 3 bedrooms, including 2 suites, and 3 bathrooms. It features a spacious deck with views of greenery and a balcony. The leafy condominium has 2 leisure areas, and the home is 1 km from the center of Pipa. Asking €224,100, about €1,245/m².
+
+https://realhunt.co/deal/br-tibau-do-sul-furnished-villa-green-views-224k
+
+### 2-bedroom house with garden and pool in São José, Búzios
+
+€178,032 · São José, Búzios, Rio de Janeiro · 100 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-10
+
+This single-storey house has 2 en-suite bedrooms, an open-plan living room and kitchen, and 3 parking spaces. The 100 m² home sits on a 360 m² plot, with the bedrooms opening onto the garden and pool. The residential neighbourhood has access to beaches, schools, public transport and shops. Asking €178,032, about €1,780/m².
+
+https://realhunt.co/deal/br-sao-jose-buzios-house-garden-pool-buzios-178k
+
+### 3-bedroom single-storey house with pool and garden in Armação dos Búzios, Rio de Janeiro
+
+€178,032 · Armação dos Búzios, Rio de Janeiro · 120 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-10
+
+This single-storey house has 120 m² of built area on a 420 m² plot. It has three suites, an open-plan kitchen connected to the living room and utility area, and a living room with two areas and a high ceiling. Outside, there is a swimming pool, space for entertaining, and a well-kept garden. Asking €178,032, about €1,484/m².
+
+https://realhunt.co/deal/br-armacao-dos-buzios-single-storey-house-pool-garden-178k
+
+### 3-bedroom newly built house with private pool in Rasa, Búzios, Rio de Janeiro
+
+€134,333 · Armação dos Búzios, Rio de Janeiro · 92 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-10
+
+This newly built house has 3 bedrooms, including an en-suite, and a guest bathroom. The 92.25 m² home includes a living room integrated with the kitchen, a laundry room, and a private pool with a shower. Its outdoor area is suitable for a gourmet space, and the garage has room for up to 3 vehicles. The gated community is 150 metres from Praça do Cruzeiro, with Praia Rasa about 10 minutes away. Asking €134,333, about €1,460/m².
+
+https://realhunt.co/deal/br-armacao-dos-buzios-new-house-private-pool-134k
+
+### 3-bedroom house near Geribá Beach in Armação dos Búzios, Rio de Janeiro
+
+€186,124 · Armação dos Búzios, Rio de Janeiro · 95 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-10
+
+The house has 3 bedrooms, a living room, an open-plan kitchen and 1 bathroom. Outdoor spaces include a veranda, a gourmet area and a utility area. It is 400 metres from Geribá Beach and has 1 parking space. The condominium has a swimming pool and a football pitch. Asking €186,124, about €1,959/m².
+
+https://realhunt.co/deal/br-armacao-dos-buzios-house-near-geriba-beach-186k

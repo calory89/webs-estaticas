@@ -1,6 +1,6 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 5 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 5 casas es de 42.947 € (303 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 41.764 € y la más cara, 85.423 €. Con 5 casas la muestra es pequeña, así que la mediana de Sudáfrica es solo orientativa.
+A 10 de diciembre de 2026, RealHunt publica 21 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 21 casas es de 145.338 € (479 € por m², calculado con las 21 casas de superficie conocida); la más barata cuesta 41.764 € y la más cara, 227.255 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: h
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
-| Precio de salida mediano | 42.947 € |
-| Precio mediano por m² | 303 € (5 casas de superficie conocida) |
-| Superficie mediana | 141 m² |
-| La más barata y la más cara | 41.764 € · 85.423 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| Casas en RealHunt | 21 |
+| Precio de salida mediano | 145.338 € |
+| Precio mediano por m² | 479 € (21 casas de superficie conocida) |
+| Superficie mediana | 240 m² |
+| La más barata y la más cara | 41.764 € · 227.255 € |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Fecha de estas cifras | 10 de diciembre de 2026 |
 
-## Las 5 casas, de mejor a peor nota
+## Las 21 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River
 
@@ -51,6 +51,54 @@ Una casa familiar en una parcela espaciosa en Noycedale, Nigel. Suelos de lamina
 
 https://realhunt.co/es/deal/za-noycedale-house-44k-suc4
 
+### Casa de 5 dormitorios con jardín y piscina en Brakpan, Gauteng
+
+142.166 € · Brakpan, Gauteng · 361 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-10
+
+La vivienda cuenta con cinco dormitorios, tres baños, un estudio y varias salas de estar. El apartamento independiente de un dormitorio tiene entrada propia, sala de estar, baño y cocina pequeña. El patio cubierto da al jardín y la piscina; la propiedad también tiene cuatro garajes con control remoto, un invernadero y un sistema de riego. Precio 142.166 €, unos 394 €/m².
+
+https://realhunt.co/es/deal/za-brakpan-five-bedroom-house-garden-pool-142k
+
+### Casa de 5 dormitorios con piscina y amplios jardines en Sandton, Gauteng
+
+145.338 € · Sandton, Gauteng · 400 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-10
+
+La casa tiene cinco dormitorios, dos baños en la vivienda principal y un baño independiente para el personal. Las zonas de estar incluyen un salón formal, comedor y sala familiar, además de una cocina con rincón para desayunar y despensa independiente. En el exterior, los amplios jardines cuentan con una piscina con red de seguridad; las dependencias incluyen un garaje doble, lavandería, trastero y alojamiento para el personal. Está cerca de lugares de culto y escuelas, y tiene acceso a Woodmead, Sandton City, la estación de Gautrain de Marlboro y las principales autopistas. Precio 145.338 €, unos 363 €/m².
+
+https://realhunt.co/es/deal/za-sandton-five-bedroom-house-pool-gardens-145k
+
+### Casa familiar de 5 dormitorios con piscina y jardín en Klerksdorp, North West
+
+79.011 € · Klerksdorp, North West · 272 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
+
+Esta casa cuenta con 5 dormitorios y 3 baños, incluidos 2 en suite. El comedor diáfano y la sala de televisión con chimenea dan a un patio cerrado para reuniones, con braai integrado. El patio da a una piscina y un jardín paisajístico con sistema de riego. Hay dos garajes automatizados, dos cocheras con cubierta de red y aparcamiento adicional. Precio 79.011 €, unos 290 €/m².
+
+https://realhunt.co/es/deal/za-klerksdorp-family-house-pool-garden-79k
+
+### Casa de 3 dormitorios con vistas a la presa y balcones en Bronkhorstspruit, Gauteng
+
+114.949 € · Bronkhorstspruit, Gauteng · 240 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
+
+Esta casa de tres plantas tiene tres dormitorios, tres baños, una cocina y sala de estar de planta abierta, y un garaje doble. Los balcones de la segunda y tercera planta ofrecen vistas a la presa y a las puestas de sol. La urbanización cuenta con instalaciones para botar embarcaciones, zonas de braai y una piscina. Bronkhorstspruit está a 15 minutos en coche. Precio 114.949 €, unos 479 €/m².
+
+https://realhunt.co/es/deal/za-bronkhorstspruit-three-bedroom-dam-view-house-115k
+
+### Casa familiar de 3 dormitorios con jardín y balcón en Pretoria, Gauteng
+
+153.212 € · Pretoria, Gauteng · 320 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
+
+Esta casa de 320 m² tiene tres dormitorios, dos baños, un salón formal, una sala de televisión y un comedor de planta abierta. El jardín cuenta con un sistema de riego, y el dormitorio principal da a un balcón con vistas al jardín. La vivienda se describe en buen estado, y la urbanización cuenta con piscina, club social y pista de tenis compartidos. Precio 153.212 €, unos 479 €/m².
+
+https://realhunt.co/es/deal/za-pretoria-family-house-garden-balcony-153k
+
+### Casa familiar de 4 dormitorios con jardín y sala de braai en Kempton Park, Gauteng
+
+211.136 € · Kempton Park, Gauteng · 641 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
+
+La casa tiene cuatro dormitorios, tres baños, un estudio y una sala de estar familiar en la planta superior. Cuenta con una sala cerrada de braai, una cocina de planta abierta y un jardín frondoso y consolidado con espacio para una piscina. Dispone de dos garajes automatizados y estacionamiento para aproximadamente cuatro vehículos. El sistema solar incluye 13 paneles, un inversor híbrido de 8 kW y una batería de litio de 10 kW. Precio 211.136 €, unos 704 €/m².
+
+https://realhunt.co/es/deal/za-kempton-park-family-house-garden-braai-room-211k
+
 ### Casita de 2 dormitorios lista para entrar con garaje y acceso a la playa en Gansbaai, Western Cape
 
 85.423 € · Gansbaai, Western Cape · 91 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
@@ -58,3 +106,83 @@ https://realhunt.co/es/deal/za-noycedale-house-44k-suc4
 Esta casita lista para entrar a vivir tiene dos dormitorios, un baño y una zona de estar abierta. La cocina moderna cuenta con cocina de gas y un rincón para desayunar, y hay una zona de lavandería. En el exterior hay un pequeño jardín delantero, una terraza, un patio y un garaje de tamaño extra, sobre un terreno de 292 sq ft. Un camino directo da acceso a la orilla de la playa. Tiene electricidad de prepago y está preparada para fibra. Precio 85.423 €, unos 939 €/m².
 
 https://realhunt.co/es/deal/za-gansbaai-move-ready-cottage-beach-access-85k
+
+### Casa de 3 dormitorios con piscina y vistas al Lowveld en Nelspruit, Mpumalanga
+
+125.783 € · Nelspruit, Mpumalanga · 288 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-10
+
+Esta casa impecable y bien cuidada tiene tres dormitorios y dos baños completos, uno de ellos en suite. La cocina de planta abierta cuenta con encimeras de granito, lavadero independiente y despensa transitable. La zona de estar con braai integrado se abre mediante ventanas apilables a vistas del Lowveld, y la zona de bar y braai está junto a la piscina. Precio 125.783 €, unos 437 €/m².
+
+https://realhunt.co/es/deal/za-nelspruit-house-pool-lowveld-views-126k
+
+### Casa contemporánea de 3 dormitorios con patio y piscina en Boksburg, Gauteng
+
+169.067 € · Boksburg, Gauteng · 350 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-10
+
+Esta casa de dos plantas tiene 3 dormitorios, 2 baños, un aseo para invitados y un distribuidor en la planta superior utilizado como zona de estudio. Las zonas diáfanas de salón y comedor conectan con una cocina con encimeras de mármol y una zona de lavandería independiente. El exterior cuenta con un patio cubierto, una barbacoa integrada, un jardín y una piscina. La propiedad también incluye un garaje doble automatizado y se describe como impecable. Precio 169.067 €, unos 483 €/m².
+
+https://realhunt.co/es/deal/za-boksburg-contemporary-house-patio-pool-169k
+
+### Casa de diseño arquitectónico de 3 dormitorios con piscina y vistas al cinturón verde en Randburg, Gauteng
+
+145.311 € · Randburg, Gauteng · 209 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
+
+Esta casa de diseño arquitectónico cuenta con tres dormitorios, dos baños y una habitación adicional versátil junto a la zona de estar. El salón y el comedor de planta abierta conectan con un patio cubierto y una terraza de entretenimiento con vistas a la piscina. Los dormitorios tienen vistas elevadas y el dormitorio principal da al cinturón verde vecino. Precio 145.311 €, unos 695 €/m².
+
+https://realhunt.co/es/deal/za-randburg-architect-designed-house-pool-green-belt-145k
+
+### Casa rústica de 4 dormitorios con piscina y jardines en Klerksdorp, North West
+
+158.497 € · Klerksdorp, North West · 647 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
+
+La casa de 647 m² tiene cuatro dormitorios, tres baños, dos salas de estar y dos comedores. La suite principal incluye una sala privada y un estudio; la vivienda también cuenta con una sala de trabajo independiente y un apartamento. Entre sus espacios exteriores hay jardines consolidados, un patio, una piscina, zonas cubiertas para reuniones y una zona de braai. Dispone de dos garajes cerrados y aparcamiento cubierto para seis vehículos adicionales. Precio 158.497 €, unos 245 €/m².
+
+https://realhunt.co/es/deal/za-klerksdorp-rustic-house-pool-gardens-158k
+
+### Casa de 3 dormitorios con jardín y patio interior en Centurion, Gauteng
+
+188.146 € · Centurion, Gauteng · 214 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
+
+Esta casa de una sola planta tiene tres dormitorios, un baño en suite y otro baño compartido por los dormitorios 2 y 3. El salón y el comedor de planta abierta conectan con un patio interior, y la cocina cuenta con cocina de gas y lavadero independiente. También dispone de una zona exterior de entretenimiento, jardín y garaje doble. Precio 188.146 €, unos 879 €/m².
+
+https://realhunt.co/es/deal/za-centurion-house-garden-indoor-patio-188k
+
+### Casa de 4 dormitorios con piscina y dos apartamentos para familiares en Boksburg, Gauteng
+
+200.302 € · Boksburg, Gauteng · 336 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
+
+La casa cuenta con cuatro dormitorios, tres baños, un estudio y una sala de estar independiente. Dos apartamentos para familiares ofrecen espacio adicional, y la casa principal tiene una cocina con encimeras de granito. En el exterior hay una piscina, una lapa con barbacoa incorporada, una sauna y un jacuzzi. Precio 200.302 €, unos 596 €/m².
+
+https://realhunt.co/es/deal/za-boksburg-house-pool-granny-flats-boksburg-200k
+
+### Casa con carácter de 4 dormitorios, piscina y apartamento independiente en Gqeberha, Eastern Cape
+
+227.255 € · Gqeberha, Eastern Cape · 412 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
+
+La casa cuenta con cuatro dormitorios, un salón con chimenea, un solárium, una sala de televisión, un comedor y un estudio en la planta superior. El patio tiene una zona de braai al aire libre, y la propiedad también incluye piscina y garaje doble. Un apartamento independiente completamente renovado tiene su propio salón, cocina, dormitorio y baño. La casa está a poca distancia a pie de la playa y de escuelas locales, y cerca de Boardwalk Mall. Precio 227.255 €, unos 552 €/m².
+
+https://realhunt.co/es/deal/za-gqeberha-character-house-pool-flatlet-227k
+
+### Casa de 3 dormitorios con piscina y patio en Centurion, Gauteng
+
+192.902 € · Centurion, Gauteng · 200 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
+
+Esta casa de una sola planta tiene tres dormitorios, cada uno con baño en suite, además de un cuarto dormitorio flexible o una suite para el personal con baño propio. La zona de estar de planta abierta cuenta con vigas de techo expuestas, chimenea y cocina con un horno SMEG grande. Las puertas dan a un patio central con piscina y braai integrado; también hay jardín, un boma independiente y garaje doble. Incluye paneles solares, batería de respaldo y un inversor de 5 kW. Precio 192.902 €, unos 965 €/m².
+
+https://realhunt.co/es/deal/za-centurion-house-pool-central-courtyard-193k
+
+### Casa contemporánea de 3 dormitorios con jardín y piscina de inmersión en Milnerton, Western Cape
+
+198.188 € · Milnerton, Western Cape · 117 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-10
+
+La casa cuenta con tres dormitorios, dos baños y una sala de estar y zona de juegos en distintos niveles. Las puertas plegables dan a un patio cubierto con braai integrado, tarima, piscina de inmersión y jardín privado. También dispone de garaje doble, elementos de seguridad y un depósito JoJo. La playa y el club de golf de Milnerton están a cinco minutos, y Mediclinic, a tres minutos. Precio 198.188 €, unos 1.694 €/m².
+
+https://realhunt.co/es/deal/za-milnerton-contemporary-house-garden-plunge-pool-198k
+
+### Casa de 3 dormitorios con piscina y vistas a la montaña en Cape Town, Western Cape
+
+158.550 € · Cape Town, Western Cape · 69 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
+
+Esta casa cuenta con tres dormitorios, dos baños y una cocina funcional. La parcela esquinera de 325 m² incluye una piscina, una zona de braai y un patio privado junto al dormitorio principal. También ofrece vistas a la montaña, un garaje individual y dos plazas de aparcamiento seguras adicionales. Precio 158.550 €, unos 2.298 €/m².
+
+https://realhunt.co/es/deal/za-cape-town-house-pool-mountain-views-159k

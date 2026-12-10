@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 9 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 9 homes is €105,000 (€787 per m², from the 9 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. With 9 homes this is a small sample, so the median for Slovenia is a rough guide.
+On 10 December 2026, RealHunt lists 11 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 11 homes is €118,000 (€915 per m², from the 11 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €105,000 |
-| Median price per m² | €787 (9 homes with a known size) |
-| Median size | 153 m² |
+| Homes on RealHunt | 11 |
+| Median asking price | €118,000 |
+| Median price per m² | €915 (11 homes with a known size) |
+| Median size | 143 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 90 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 9 homes, best score first
+## The 11 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -105,3 +105,19 @@ https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229
 A traditional Prekmurje house from about 1900 in the quiet village of Ivanjševci in the Goričko hills, close to the Hungarian border, carefully adapted in 2010 to 2012. The roof, floors and plaster are new, with new double windows made in the old style, made-to-measure doors and a fresh facade. About 78 m²: an entrance porch, a shower room with WC, a living room, a fitted kitchen with dining area and a bedroom, heated by wood stoves. A 75 m² old farm building and a field come with it, 1,814 m² in all. Both buildings have permits and the title is clear. Energy class F.
 
 https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
+
+### Modern semi-detached house with terrace in Ranče, Rače–Fram
+
+€219,000 · Ranče, Rače–Fram · 136 m² · RealHunt score 79 · added 2026-12-10
+
+This completed and furnished home was first occupied in 2022 and has 136.10 m² of living area. It has a basement, ground floor and attic, plus a terrace accessed from the living room. The 166 m² plot includes a carport for one vehicle and additional parking. Fram's wider range of amenities is about 2 kilometres away. Asking €219,000, about €1,251/m².
+
+https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k
+
+### 1-bedroom A-frame cottage with river views in Radlje ob Dravi, Koroška
+
+€159,000 · Radlje ob Dravi, Koroška · 86 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-10
+
+This 86 m² cottage has an open-plan living area, one attic sleeping space and a separate bathroom. Its outdoor spaces include a balcony, loggia, terrace and lawn, with two parking spaces. The home has panoramic river views and combines electric central heating with a solid-fuel stove. Asking €159,000, about €1,849/m².
+
+https://realhunt.co/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k

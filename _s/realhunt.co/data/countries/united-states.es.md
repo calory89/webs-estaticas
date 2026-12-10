@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 144 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 144 casas es de 227.700 € (1.643 € por m², calculado con las 144 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 151 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 151 casas es de 220.575 € (1.594 € por m², calculado con las 151 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 144 |
-| Precio de salida mediano | 227.700 € |
-| Precio mediano por m² | 1.643 € (144 casas de superficie conocida) |
-| Superficie mediana | 149 m² |
+| Casas en RealHunt | 151 |
+| Precio de salida mediano | 220.575 € |
+| Precio mediano por m² | 1.594 € (151 casas de superficie conocida) |
+| Superficie mediana | 148 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 144 casas, de mejor a peor nota
+## Las 151 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -442,6 +442,14 @@ Una casa unifamiliar en un lote de 32 pies en una calle de casas: suelos de made
 
 https://realhunt.co/es/deal/us-chicago-portage-park-4850-500k
 
+### Casa reformada de 2 dormitorios con vistas al lago en North Fort Myers, Lee
+
+68.838 € · North Fort Myers, Lee · 107 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-10
+
+Esta casa reformada de 1985 tiene 2 dormitorios y vistas al lago desde una amplia parcela en esquina. Incluye un porche cerrado, canalones y cochera nuevos, además de un techo de membrana con garantía de por vida. El cobertizo doble ofrece espacio de almacenamiento y taller, y la propiedad cuenta con dos entradas para vehículos y jardines cuidados. Precio 68.838 €, unos 643 €/m².
+
+https://realhunt.co/es/deal/us-north-fort-myers-remodeled-house-lake-views-69k
+
 ### Casa de 3 dormitorios lista para entrar a vivir en McKeesport, Pensilvania
 
 82.875 € · McKeesport, Pennsylvania · 95 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-09-23
@@ -514,6 +522,14 @@ Una casa de tres dormitorios de 1.258 pies cuadrados (117 m²) en la histórica 
 
 https://realhunt.co/es/deal/us-maine-old-town-riverfront-185k
 
+### Casa ranchera actualizada de 3 dormitorios en Indianapolis, Marion
+
+160.836 € · Indianapolis, Marion · 125 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
+
+Esta casa ranchera actualizada cuenta con 3 dormitorios, 1 baño y una sala adicional versátil para comer, trabajar o jugar. La cocina renovada tiene armarios nuevos, despensa, isla portátil y electrodomésticos de acero inoxidable más recientes. También incluye un garaje adjunto para un coche y un terreno de 8.708 pies cuadrados. Entre las mejoras recientes hay suelos nuevos, lavadora y secadora apilables y calentador de agua a gas; el trabajo de alcantarillado ya finalizado cuenta con una garantía transferible de por vida. Precio 160.836 €, unos 1.287 €/m².
+
+https://realhunt.co/es/deal/us-indianapolis-updated-ranch-house-indianapolis-161k
+
 ### Casa de campo en los Adirondacks con 4 hectáreas de bosque otoñal
 
 163.100 € · Forestport, Adirondack foothills, New York · 147 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-16
@@ -521,6 +537,14 @@ https://realhunt.co/es/deal/us-maine-old-town-riverfront-185k
 Refugio en las estribaciones de los Adirondacks, en Forestport, con 4,4 hectáreas: casa de campo de 1918 de 147 m² con tres dormitorios, cocina gris reformada con encimera de madera, comedor, salón con pared de piedra y porche acristalado, rodeada de un bosque de arces que cada octubre se vuelve rojo y dorado. Precio 179.000 $ (unos 159.100 €), unos 1.082 €/m².
 
 https://realhunt.co/es/deal/us-adirondacks-farmhouse-10-acres-179k
+
+### Casa de campo de 2 dormitorios con 6 acres en Marietta, Prentiss
+
+182.434 € · Marietta, Prentiss · 156 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
+
+La vivienda tiene 2 dormitorios y 2 amplias salas de estar. Se encuentra en una parcela de 6 acres en un entorno rural tranquilo. Entre las mejoras recientes se incluyen suelo vinílico nuevo, pintura reciente, muebles y encimeras de cocina nuevos, ventanas nuevas e instalación eléctrica nueva. También cuenta con un garaje adosado individual, 2 cubiertas para coches, 3 edificios de almacenamiento y un refugio contra tormentas. Precio 182.434 €, unos 1.169 €/m².
+
+https://realhunt.co/es/deal/us-marietta-country-house-six-acres-182k
 
 ### Colonial de tres dormitorios bien cuidada con tejado de metal en Geneva, Finger Lakes
 
@@ -618,6 +642,14 @@ Pidiendo US$235,000 (aproximadamente €213,600) por una casa adosada de ladrill
 
 https://realhunt.co/es/deal/us-lancaster-pa-renovated-brick-rowhouse-235k
 
+### Casa de ladrillo de 3 dormitorios con terreno en Gaylord, Sibley
+
+220.575 € · Gaylord, Sibley · 176 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-10
+
+Esta casa totalmente de ladrillo tiene 3 dormitorios y 1.894 pies cuadrados de superficie habitable. Los suelos originales de madera recorren el salón y el comedor, suben por las escaleras y continúan por toda la planta superior. El salón cuenta con chimenea y estanterías empotradas, y el comedor tiene armarios empotrados. La casa se encuentra en un terreno de 13.110 pies cuadrados, a unas pocas manzanas de la piscina, el campo de béisbol y el lago Titlow. Precio 220.575 €, unos 1.253 €/m².
+
+https://realhunt.co/es/deal/us-gaylord-brick-house-large-lot-221k
+
 ### Condo tranquilo de 2 dormitorios en un edificio de cuatro unidades con aparcamiento, Rogers Park, Chicago
 
 237.004 € · Rogers Park, Chicago, Illinois · 111 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-02
@@ -689,6 +721,22 @@ https://realhunt.co/es/deal/us-wisconsin-scandi-log-cabin-179k
 Justo afuera de Kenton, en la zona del Bosque Nacional de Ottawa en la Península Superior de Michigan, una casa A-frame bien cuidada de 1984 en 2,49 acres: 1.097 pies cuadrados (102 m²) con tres dormitorios, una cocina con isla, una buhardilla abovedada con paneles de madera, una galería acristalada con vistas al bosque, una terraza y una zona de fuego. Las pistas de motos de nieve y ATV comienzan cerca. Pidiendo $190.000 (alrededor de €173.100), aproximadamente €1.700/m².
 
 https://realhunt.co/es/deal/us-michigan-a-frame-2-5-acres-160k
+
+### Casa de 3 dormitorios con solárium y amplio jardín en Biloxi, Harrison
+
+192.911 € · Biloxi, Harrison · 111 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
+
+Esta casa lista para entrar a vivir tiene 3 dormitorios, 1 baño y 1.192 pies cuadrados de espacio habitable. Cuenta con suelo de madera, una chimenea de leña, comedor y solárium. El jardín incluye una nueva valla de privacidad, césped nuevo y un taller con electricidad. Entre las mejoras recientes hay un tejado nuevo, aislamiento, sistema de climatización, calentador de agua y ventanas. Precio 192.911 €, unos 1.738 €/m².
+
+https://realhunt.co/es/deal/us-biloxi-house-sunroom-spacious-yard-193k
+
+### Casa tipo rancho de 3 dormitorios con solárium y piscina enterrada en Medway, Maine
+
+225.170 € · Medway, Maine · 172 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
+
+Esta casa tipo rancho cuenta con cocina con zona para comer, comedor luminoso y sala de estar con suelos originales de madera y chimenea con hogar de ladrillo. Las puertas francesas dobles dan a un amplio solárium y a una piscina enterrada de estilo atrio. La propiedad incluye un sótano completo y seco, y una parcela adicional al otro lado de la calle con garaje independiente. Las mejoras recientes incluyen tres bombas de calor, un calentador de agua con bomba de calor, un depósito de gasóleo y suelos de vinilo de lujo en los dormitorios. Precio 225.170 €, unos 1.309 €/m².
+
+https://realhunt.co/es/deal/us-medway-ranch-sunroom-inground-pool-225k
 
 ### Casa de tres dormitorios lista para entrar a vivir a corta distancia del centro de Bedford, Virginia
 
@@ -1201,3 +1249,11 @@ https://realhunt.co/es/deal/us-chicago-wicker-park-2035-550k
 Un dúplex de nueva construcción en un edificio de tres viviendas: 4 dormitorios y 3.5 baños, planta abierta, techos de nueve pies, ventanas de suelo a techo en la fachada y electrodomésticos de alta gama. HOA aproximadamente 275 dólares al mes.
 
 https://realhunt.co/es/deal/us-chicago-west-town-2616-800k
+
+### Cabaña de troncos de 1 dormitorio con vistas al río en Solon, Somerset
+
+215.980 € · Solon, Somerset · 66 m² · 1 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
+
+Esta cabaña de troncos tiene un dormitorio, un baño y una zona de estar diáfana con techos catedralicios. Un altillo para dormir da al salón, y las ventanas grandes enmarcan vistas al río. La propiedad también cuenta con una terraza junto al río y acceso directo a rutas locales para ATV y motos de nieve. Precio 215.980 €, unos 3.272 €/m².
+
+https://realhunt.co/es/deal/us-solon-riverfront-log-cabin-216k

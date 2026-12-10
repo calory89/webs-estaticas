@@ -35,7 +35,7 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 - [€70,000 · Village house with Douro vineyard views near Peso da Régua](https://realhunt.co/deal/pt-sanhoane-house-70k-0c6g) · Sanhoane, Santa Marta de Penaguião · score 91 · 280 m² · 2 bed
 - [€125,000 · Detached five-bedroom house with garden, garage and central heating in Brunhoso, Mogadouro](https://realhunt.co/deal/pt-brunhoso-125k-258088) · Brunhoso, Mogadouro, Bragança · score 90 · 170 m² · 5 bed
 
-[All 41 homes in Portugal](https://realhunt.co/homes/portugal)
+[All 45 homes in Portugal](https://realhunt.co/homes/portugal)
 
 [Costs, taxes and sources for Portugal](https://realhunt.co/costs/portugal) · [Buying-cost calculator for Portugal](https://realhunt.co/buying-costs/portugal) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

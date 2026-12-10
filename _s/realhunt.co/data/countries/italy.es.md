@@ -1,6 +1,6 @@
 # Casas baratas en Italia: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 108 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 108 casas es de 97.000 € (1.138 € por m², calculado con las 90 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 215.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 114 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 114 casas es de 100.000 € (1.150 € por m², calculado con las 96 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 220.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/italy · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 108 |
-| Precio de salida mediano | 97.000 € |
-| Precio mediano por m² | 1.138 € (90 casas de superficie conocida) |
+| Casas en RealHunt | 114 |
+| Precio de salida mediano | 100.000 € |
+| Precio mediano por m² | 1.150 € (96 casas de superficie conocida) |
 | Superficie mediana | 86 m² |
-| La más barata y la más cara | 12.000 € · 215.000 € |
+| La más barata y la más cara | 12.000 € · 220.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 4–15% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para ciudadanos de la UE; los compradores no comunitarios necesitan reciprocidad (EE.UU., Reino Unido, Canadá, Australia califican). |
@@ -43,7 +43,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/italy
 
-## Las 108 casas, de mejor a peor nota
+## Las 114 casas, de mejor a peor nota
 
 ### Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria
 
@@ -549,6 +549,14 @@ Casa de piedra tradicional renovada con dos apartamentos independientes, cada un
 
 https://realhunt.co/es/deal/it-petacciato-renovated-stone-house-independent-apartments-119k
 
+### Casa de campo de 3 dormitorios con jardín cerrado en Città di Castello, Perugia
+
+130.000 € · Città di Castello, Perugia · 130 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
+
+Esta casa de campo de aproximadamente 130 m² tiene tres dormitorios, un baño, una cocina totalmente equipada y un salón con chimenea tradicional. Está rodeada por un jardín privado y cerrado de unos 2.000 m², con portón para vehículos, acceso peatonal y pozo privado. La vivienda está lista para entrar a vivir y se encuentra a unos 10 km del centro de Città di Castello. Precio 130.000 €, unos 1.000 €/m².
+
+https://realhunt.co/es/deal/it-citta-di-castello-country-house-enclosed-garden-130k
+
 ### Casa torre renovada de 2 dormitorios con vistas panorámicas en Sinalunga, Toscana
 
 140.000 € · Sinalunga, Tuscany · 120 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
@@ -677,6 +685,22 @@ Construida en 2000 y en buen estado, esta villa adosada de esquina ofrece unos 1
 
 https://realhunt.co/es/deal/it-montefollonico-end-terrace-villa-garden-views-178k
 
+### Casa rústica de 2 dormitorios con jardín y piscina privada en Coreglia Antelminelli, Lucca
+
+100.000 € · Coreglia Antelminelli, Lucca · 77 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-10
+
+Esta casa rústica de 77 m² tiene 4 habitaciones y 2 dormitorios. Cuenta con un jardín llano y bien cuidado, una piscina privada y una parcela de aproximadamente 600 m². Está lista para entrar a vivir y anteriormente se ha alquilado a turistas. El pueblo más cercano, con tienda de comestibles, farmacia y otros servicios, está a unos minutos en coche. Precio 100.000 €, unos 1.299 €/m².
+
+https://realhunt.co/es/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-100k
+
+### Casa trullo restaurada de 1 dormitorio con patio en Ostuni, Brindisi
+
+110.000 € · Ostuni, Brindisi · 80 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-10
+
+Este trullo amueblado tiene un amplio salón, cocina, una alcoba con cama doble y otra más pequeña con sofá cama. Cuenta con un baño con ducha y una estufa de pellets para usarlo en invierno. La propiedad incluye un patio y unos 5.000 m² de terreno. Precio 110.000 €, unos 1.375 €/m².
+
+https://realhunt.co/es/deal/it-ostuni-restored-trullo-courtyard-house-110k
+
 ### Casa adosada independiente con tres dormitorios en suite en la Iglesias antigua, Cerdeña
 
 155.000 € · Iglesias, Sardinia · 104 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-11-20
@@ -700,6 +724,14 @@ https://realhunt.co/es/deal/it-rocchetta-di-fazio-restored-14th-century-stone-ho
 Una sólida casa de piedra de unos 145 m² en tres plantas, listada en buen estado estructural. La planta baja tiene un gran salón con vigas y chimenea y una cocina, más un baño. En la planta superior hay dos dormitorios y dos baños más. La planta baja tiene dos habitaciones extra con ventanas y su propia puerta de acceso exterior, útil como estudio o taller. Se incluyen un cobertizo de leña separado y un jardín con césped. Las fotos claras y limpias muestran suelos de terracota ordenados y techos de madera. Pidiendo €165.000, unos €1.140 por m².
 
 https://realhunt.co/es/deal/it-chiusi-della-verna-stone-country-house-garden-165k
+
+### Casa de piedra de 2 dormitorios con jardín y vistas a las colinas en Montegabbione, Terni
+
+220.000 € · Montegabbione, Terni, Umbria · 117 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-10
+
+Esta casa de piedra cuenta con una planta habitable de 117 m² con dos dormitorios, un baño, salón-comedor y cocina. También tiene terraza, porche acristalado, jardín privado, un pequeño olivar y una parcela de bosque independiente, en aproximadamente 1,9 hectáreas de terreno. La propiedad está en buen estado y ofrece vistas panorámicas a las colinas de Umbría. Desde allí se puede llegar a Orvieto, al lago Trasimeno y al Val d’Orcia. Precio 220.000 €, unos 1.880 €/m².
+
+https://realhunt.co/es/deal/it-montegabbione-stone-farmhouse-olive-grove-hills-220k
 
 ### Piso de planta baja con jardín orientado al sur de 225 m² en Savignone, Liguria
 
@@ -740,6 +772,14 @@ https://realhunt.co/es/deal/it-umbria-gubbio-stone-farmhouse-3-hectares-148k
 Construida en 1940 y completamente reformada, esta casa independiente de dos niveles tiene dos dormitorios y una cocina equipada. Su amplia terraza da al casco histórico de Ostuni, ofrece vistas al mar y cuenta con iluminación exterior. La vivienda dispone de aire acondicionado, calefacción eléctrica y armarios empotrados, además de marcos de ventana de madera nuevos en la planta baja. Está en el centro de Ostuni, a distancia de paseo de los principales servicios del centro histórico y de la zona más moderna de la ciudad. Precio 170.000 €, unos 2.125 €/m².
 
 https://realhunt.co/es/deal/it-ostuni-renovated-terrace-views-house-170k
+
+### Villa de 2 dormitorios con jardín en Avetrana, Taranto
+
+175.000 € · Avetrana, Taranto · 100 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
+
+Esta villa de 100 m² tiene dos dormitorios, dos baños, un salón con chimenea y una cocina abierta. Un jardín de 300 m² con plantas ornamentales y árboles frutales rodea la vivienda por tres lados. Construida en 2006, está en buen estado y se encuentra a 5 km de las playas de Salento. Precio 175.000 €, unos 1.750 €/m².
+
+https://realhunt.co/es/deal/it-avetrana-villa-garden-salento-175k
 
 ### Casa adosada amueblada de 2 dormitorios con jardín y piscina en Trinità d'Agultu e Vignola, Cerdeña
 
@@ -828,6 +868,14 @@ https://realhunt.co/es/deal/it-raggiolo-renovated-townhouse-fireplace-valley-vie
 El trullo ha sido reformado con cuidado y está en excelentes condiciones, listo para vivir en él o como inversión. Tiene un dormitorio, una zona de cocina, un salón y un baño bien amueblado, con 75 m2 comerciales. Una chimenea, un jardín privado sobre 1.900 m2 de terreno, calefacción, aire acondicionado y un sistema solar térmico garantizan confort durante todo el año. Una cisterna de agua de 140 a 160 quintales, un portero con videoportero y cámaras exteriores completan la vivienda. Precio 189.000 €, unos 2.520 €/m².
 
 https://realhunt.co/es/deal/it-ostuni-restored-trullo-fireplace-garden-189k
+
+### Casa de campo de 2 dormitorios con terrazas y vistas al mar en Stazzema, Lucca
+
+190.000 € · Stazzema, Lucca · 89 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-10
+
+Esta casa de 4 habitaciones, con calificación A3, tiene 89 m² de superficie habitable y orientación sur. Está rodeada de montañas, con vistas al mar a lo lejos, y cuenta con aproximadamente 7.800 m² de terreno aterrazado con olivos y árboles frutales. Entre sus características hay amplias terrazas, paneles fotovoltaicos y calefacción por suelo radiante con bomba de calor. Los últimos aproximadamente 500 metros del camino de acceso solo se pueden recorrer con vehículos pequeños o a pie, y no hay aparcamiento junto a la casa. Precio 190.000 €, unos 2.135 €/m².
+
+https://realhunt.co/es/deal/it-stazzema-country-house-terraces-sea-views-190k
 
 ### Chalet de piedra renovado de 3 dormitorios con chimenea y terreno en San Romano in Garfagnana, Toscana
 

@@ -1,6 +1,6 @@
 # Casas baratas en Chile: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 3 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 3 casas es de 88.463 € (553 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 105.455 €. Con 3 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
+A 10 de diciembre de 2026, RealHunt publica 4 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 4 casas es de 105.455 € (837 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 206.540 €. Con 4 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
-| Precio de salida mediano | 88.463 € |
-| Precio mediano por m² | 553 € (3 casas de superficie conocida) |
+| Casas en RealHunt | 4 (muestra pequeña) |
+| Precio de salida mediano | 105.455 € |
+| Precio mediano por m² | 837 € (4 casas de superficie conocida) |
 | Superficie mediana | 160 m² |
-| La más barata y la más cara | 63.980 € · 105.455 € |
+| La más barata y la más cara | 63.980 € · 206.540 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
 | Fecha de estas cifras | 10 de diciembre de 2026 |
 
-## Las 3 casas, de mejor a peor nota
+## Las 4 casas, de mejor a peor nota
 
 ### Casa de madera en el campo con terraza de piscina en 5.000 m² en Valle Quepilcho
 
@@ -42,3 +42,11 @@ https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6
 Casa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio. Tiene salón, comedor separado, cocina, lavadero, trastero y bodega. En el exterior, la parcela de 5.000 m2 ofrece piscina, un quincho con horno de barro y vistas al valle. Aparcamiento cubierto para 2 vehículos y espacio adicional para más. Cuenta con electricidad conectada y estufa de leña, y Viña del Mar está a 30 minutos. Precio 105.455 €, unos 837 €/m².
 
 https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k
+
+### Casa de 3 dormitorios con jardín y vistas al volcán en Pucón, Cautín
+
+206.540 € · Pucón, Cautín · 160 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
+
+La casa tiene tres dormitorios, dos baños y un espacio diáfano que combina comedor, cocina y sala de estar. Se vende totalmente amueblada y está lista para entrar a vivir; la documentación está al día. El jardín cuenta con riego automático y la casa ofrece vistas panorámicas al volcán Villarrica. Precio 206.540 €, unos 1.291 €/m².
+
+https://realhunt.co/es/deal/cl-pucon-house-garden-volcano-views-207k

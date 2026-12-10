@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 144 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 144 homes is €227,700 (€1,643 per m², from the 144 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 10 December 2026, RealHunt lists 151 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 151 homes is €220,575 (€1,594 per m², from the 151 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 144 |
-| Median asking price | €227,700 |
-| Median price per m² | €1,643 (144 homes with a known size) |
-| Median size | 149 m² |
+| Homes on RealHunt | 151 |
+| Median asking price | €220,575 |
+| Median price per m² | €1,594 (151 homes with a known size) |
+| Median size | 148 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 144 homes, best score first
+## The 151 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -442,6 +442,14 @@ A single-family house on a 32-foot lot on a street of houses: hardwood floors th
 
 https://realhunt.co/deal/us-chicago-portage-park-4850-500k
 
+### 2-bedroom remodeled house with lake views in North Fort Myers, Lee
+
+€68,838 · North Fort Myers, Lee · 107 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-10
+
+This remodeled 1985 home has 2 bedrooms and lake views from a spacious corner lot. It includes a new lanai, gutters and carport, plus a lifetime membrane roof. The double shed offers storage and workshop space, and the property has dual driveways and landscaped grounds. Asking €68,838, about €643/m².
+
+https://realhunt.co/deal/us-north-fort-myers-remodeled-house-lake-views-69k
+
 ### Move-in ready 3-bed house in McKeesport, Pennsylvania
 
 €82,875 · McKeesport, Pennsylvania · 95 m² · 3 bedrooms · RealHunt score 88 · added 2026-09-23
@@ -514,6 +522,14 @@ A 1,258 sq ft (117 m²) three-bedroom home on historic French Island in Old Town
 
 https://realhunt.co/deal/us-maine-old-town-riverfront-185k
 
+### Updated 3-bedroom ranch house in Indianapolis, Marion
+
+€160,836 · Indianapolis, Marion · 125 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-10
+
+This updated ranch has 3 bedrooms, 1 bathroom, and a versatile bonus room for dining, work, or play. The refreshed kitchen has new cabinetry, a pantry, a portable island, and newer stainless steel appliances. It also includes an attached one-car garage and 8,708 sq ft of land. Recent updates include new flooring, a stackable washer and dryer, and a gas water heater; completed sewer work has a lifetime transferable warranty. Asking €160,836, about €1,287/m².
+
+https://realhunt.co/deal/us-indianapolis-updated-ranch-house-indianapolis-161k
+
 ### Adirondack farmhouse on 10.8 acres of autumn forest
 
 €163,100 · Forestport, Adirondack foothills, New York · 147 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-16
@@ -521,6 +537,14 @@ https://realhunt.co/deal/us-maine-old-town-riverfront-185k
 Forestport Adirondack foothills retreat on 10.8 acres: a 1918 farmhouse of 1,577 sq ft (147 m²) with three bedrooms, a renovated grey kitchen with butcher-block counters, a dining room, a living room with a stone accent wall and an enclosed sun porch, surrounded by maple forest that turns red and gold every October. Asking $179,000 (about €159,100), about €1,082/m².
 
 https://realhunt.co/deal/us-adirondacks-farmhouse-10-acres-179k
+
+### 2-bedroom country house with 6 acres in Marietta, Prentiss
+
+€182,434 · Marietta, Prentiss · 156 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-10
+
+The home has 2 bedrooms and 2 spacious living areas. It sits on 6 acres in a quiet country setting. Recent updates include new vinyl flooring, fresh paint, new kitchen cabinetry and countertops, new windows, and new electrical. It also has an attached single garage, 2 car covers, 3 storage buildings, and a storm shelter. Asking €182,434, about €1,169/m².
+
+https://realhunt.co/deal/us-marietta-country-house-six-acres-182k
 
 ### Well-kept three-bedroom colonial with a metal roof in Geneva, Finger Lakes
 
@@ -618,6 +642,14 @@ Asking US$235,000 (about €213,600) for a brick rowhouse of about 127 m² that 
 
 https://realhunt.co/deal/us-lancaster-pa-renovated-brick-rowhouse-235k
 
+### 3-bedroom brick house with land in Gaylord, Sibley
+
+€220,575 · Gaylord, Sibley · 176 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-10
+
+This fully brick home has 3 bedrooms and 1,894 sq ft of living space. Original hardwood floors run through the living room and dining room, up the stairs and across the upper level. The living room features a fireplace and built-in bookcases, while the dining room has built-in cabinets. The home sits on 13,110 sq ft of land, just blocks from the pool, ballfield and Lake Titlow. Asking €220,575, about €1,253/m².
+
+https://realhunt.co/deal/us-gaylord-brick-house-large-lot-221k
+
 ### Quiet 2-bed condo in a four-unit building with parking, Rogers Park, Chicago
 
 €237,004 · Rogers Park, Chicago, Illinois · 111 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-02
@@ -689,6 +721,22 @@ https://realhunt.co/deal/us-wisconsin-scandi-log-cabin-179k
 Just outside Kenton, in the Ottawa National Forest area of Michigan's Upper Peninsula, a well-kept 1984 A-frame on 2.49 acres: 1,097 sq ft (102 m²) with three bedrooms, a kitchen with an island, a vaulted wood-panelled loft, a sunroom looking onto the woods, a deck and a fire pit. Snowmobile and ATV trails start nearby. Asking $190,000 (about €173,100), about €1,700/m².
 
 https://realhunt.co/deal/us-michigan-a-frame-2-5-acres-160k
+
+### 3-bedroom house with a sunroom and spacious yard in Biloxi, Harrison
+
+€192,911 · Biloxi, Harrison · 111 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-10
+
+This move-in-ready home has 3 bedrooms, 1 bathroom and 1,192 sq. ft. of living space. It features wood flooring, a wood-burning fireplace, a dining room and a sunroom. The yard includes a new privacy fence, new sod and a powered workshop. Recent updates include a new roof, insulation, HVAC system, hot water heater and windows. Asking €192,911, about €1,738/m².
+
+https://realhunt.co/deal/us-biloxi-house-sunroom-spacious-yard-193k
+
+### 3-bedroom ranch house with sunroom and in-ground pool in Medway, Maine
+
+€225,170 · Medway, Maine · 172 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-10
+
+This ranch has an eat-in kitchen, a sunny dining area and a living room with original hardwood floors and a brick hearth fireplace. Double French doors open to an expansive sunroom and an atrium-style in-ground swimming pool. The property includes a full dry basement and an extra parcel across the street with a detached garage. Recent upgrades include three heat pumps, a heat pump water heater, an oil tank and luxury vinyl bedroom flooring. Asking €225,170, about €1,309/m².
+
+https://realhunt.co/deal/us-medway-ranch-sunroom-inground-pool-225k
 
 ### Move-in ready three-bedroom house a short walk from downtown Bedford, Virginia
 
@@ -1201,3 +1249,11 @@ https://realhunt.co/deal/us-chicago-wicker-park-2035-550k
 A new-construction duplex in a building of three homes: 4 bedrooms and 3.5 baths, an open plan, nine-foot ceilings, floor-to-ceiling front windows and high-end appliances. HOA about $275 a month.
 
 https://realhunt.co/deal/us-chicago-west-town-2616-800k
+
+### 1-bedroom log cabin with river views in Solon, Somerset
+
+€215,980 · Solon, Somerset · 66 m² · 1 bedrooms · RealHunt score 78 · added 2026-12-10
+
+This log cabin has one bedroom, one bathroom, and an open-concept living area with cathedral ceilings. A sleeping loft overlooks the main living area, and large windows frame views of the river. The property also has a riverfront deck and direct access to local ATV and snowmobile trails. Asking €215,980, about €3,272/m².
+
+https://realhunt.co/deal/us-solon-riverfront-log-cabin-216k

@@ -1,6 +1,6 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 10 de diciembre de 2026, se añadieron 381 casas a RealHunt, en 30 países. La mayoría están en Dinamarca (194), Estados Unidos (78) y Polonia (11). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul (15.322 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 10 de diciembre de 2026, se añadieron 481 casas a RealHunt, en 33 países. La mayoría están en Dinamarca (194), Estados Unidos (85) y Grecia (29). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul (15.322 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
@@ -11,46 +11,49 @@ Actualizado el 10 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Casas añadidas | Desde | Precio mediano |
 | --- | --- | --- | --- |
 | Dinamarca | 194 | 17.158 € | 66.354 € |
-| Estados Unidos | 78 | 30.090 € | 274.961 € |
-| Polonia | 11 | 27.127 € | 45.211 € |
+| Estados Unidos | 85 | 30.090 € | 255.799 € |
+| Grecia | 29 | 50.000 € | 190.000 € |
+| Sudáfrica | 20 | 41.764 € | 153.212 € |
+| Polonia | 17 | 27.127 € | 51.635 € |
+| Brasil | 13 | 15.322 € | 169.939 € |
+| Estonia | 11 | 35.000 € | 79.000 € |
 | Bolivia | 10 | 46.181 € | 69.086 € |
-| Grecia | 8 | 50.000 € | 70.000 € |
+| Francia | 10 | 45.000 € | 192.000 € |
+| Portugal | 8 | 49.500 € | 155.000 € |
+| Canadá | 7 | 179.330 € | 189.936 € |
+| Uruguay | 7 | 23.489 € | 71.403 € |
 | Colombia | 6 | 37.421 € | 72.291 € |
-| Estonia | 6 | 35.000 € | 54.000 € |
+| Italia | 6 | 100.000 € | 175.000 € |
+| Letonia | 6 | 30.000 € | 140.000 € |
+| Panamá | 6 | 64.968 € | 75.648 € |
+| Eslovenia | 6 | 29.000 € | 59.000 € |
 | Túnez | 6 | 25.159 € | 85.830 € |
-| Brasil | 5 | 15.322 € | 27.628 € |
 | Ecuador | 5 | 41.052 € | 61.426 € |
-| Francia | 5 | 45.000 € | 69.000 € |
 | Serbia | 5 | 64.000 € | 86.000 € |
-| Uruguay | 5 | 23.489 € | 62.902 € |
-| Panamá | 4 | 64.968 € | 70.328 € |
-| Portugal | 4 | 49.500 € | 70.000 € |
-| Eslovenia | 4 | 29.000 € | 55.000 € |
-| Sudáfrica | 4 | 41.764 € | 42.947 € |
-| Letonia | 3 | 30.000 € | 49.000 € |
-| Chile | 2 | 63.980 € | 88.463 € |
+| España | 5 | 69.500 € | 199.000 € |
+| Chile | 3 | 63.980 € | 88.463 € |
 | Nicaragua | 2 | 71.063 € | 76.011 € |
 | Paraguay | 2 | 80.264 € | 87.562 € |
 | Rumanía | 2 | 46.000 € | 50.000 € |
 | Senegal | 2 | 152.000 € | 176.067 € |
 | Tailandia | 2 | 24.089 € | 26.431 € |
+| Argentina | 1 | 151.645 € | 151.645 € |
 | Bélgica | 1 | 99.000 € | 99.000 € |
 | Bulgaria | 1 | 20.450 € | 20.450 € |
 | Croacia | 1 | 25.000 € | 25.000 € |
 | Georgia | 1 | 40.290 € | 40.290 € |
 | Perú | 1 | 52.511 € | 52.511 € |
-| España | 1 | 69.500 € | 69.500 € |
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| diciembre de 2026 | 381 | 30 | 66.354 € |
+| diciembre de 2026 | 481 | 33 | 78.418 € |
 | noviembre de 2026 | 856 | 44 | 125.000 € |
 | octubre de 2026 | 294 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.641 anuncios escogidos (el 51% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.741 anuncios escogidos (el 48% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

@@ -1,6 +1,6 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 9 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 9 casas es de 105.000 € (787 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Con 9 casas la muestra es pequeña, así que la mediana de Eslovenia es solo orientativa.
+A 10 de diciembre de 2026, RealHunt publica 11 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 11 casas es de 118.000 € (915 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 9 (muestra pequeña) |
-| Precio de salida mediano | 105.000 € |
-| Precio mediano por m² | 787 € (9 casas de superficie conocida) |
-| Superficie mediana | 153 m² |
+| Casas en RealHunt | 11 |
+| Precio de salida mediano | 118.000 € |
+| Precio mediano por m² | 915 € (11 casas de superficie conocida) |
+| Superficie mediana | 143 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | ¿Puede comprar un extranjero? | Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados Unidos, el Reino Unido y Canadá), que compran como los eslovenos. Los ciudadanos de los países candidatos a la UE (Macedonia del Norte, Serbia, Montenegro, Albania, Ucrania, Moldavia, Bosnia y Herzegovina y Georgia) necesitan antes una resolución que confirme la reciprocidad, y los de los demás países, como China y Rusia, no pueden comprar, solo heredar cuando hay reciprocidad. |
@@ -32,7 +32,7 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 9 casas, de mejor a peor nota
+## Las 11 casas, de mejor a peor nota
 
 ### Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč
 
@@ -105,3 +105,19 @@ https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-
 Una casa tradicional de Prekmurje de alrededor de 1900 en el pueblo tranquilo de Ivanjševci en las colinas de Goričko, cerca de la frontera con Hungría, cuidadosamente adaptada entre 2010 y 2012. El tejado, los suelos y el yeso son nuevos, con nuevas ventanas dobles hechas al estilo antiguo, puertas hechas a medida y una fachada fresca. Aproximadamente 78 m²: un porche de entrada, un cuarto de ducha con WC, una sala de estar, una cocina equipada con comedor y un dormitorio, calefaccionado por estufas de leña. Un edificio de granja antiguo de 75 m² y un campo lo acompañan, 1.814 m² en total. Ambos edificios tienen permisos y el título es claro. Clase energética F.
 
 https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
+
+### Casa pareada moderna con terraza en Ranče, Rače–Fram
+
+219.000 € · Ranče, Rače–Fram · 136 m² · nota RealHunt 79 · añadida el 2026-12-10
+
+Esta vivienda terminada y amueblada se ocupó por primera vez en 2022 y tiene 136,10 m² de superficie habitable. Cuenta con sótano, planta baja y ático, además de una terraza con acceso desde el salón. La parcela de 166 m² incluye un aparcamiento cubierto para un vehículo y plazas adicionales. La oferta más amplia de servicios de Fram está a unos 2 kilómetros. Precio 219.000 €, unos 1.251 €/m².
+
+https://realhunt.co/es/deal/si-rance-modern-semi-detached-house-terrace-219k
+
+### Casa rural en A con 1 dormitorio y vistas al río en Radlje ob Dravi, Koroška
+
+159.000 € · Radlje ob Dravi, Koroška · 86 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+Esta casa rural de 86 m² cuenta con una zona de estar diáfana, un espacio para dormir en el ático y un baño independiente. Sus espacios exteriores incluyen balcón, logia, terraza y césped, además de dos plazas de aparcamiento. La vivienda ofrece vistas panorámicas al río y combina calefacción central eléctrica con una estufa de combustible sólido. Precio 159.000 €, unos 1.849 €/m².
+
+https://realhunt.co/es/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k

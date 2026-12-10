@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: A los no residentes se les retiene el 
 - [86.962 € · Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia](https://realhunt.co/es/deal/glace-bay-86962) · Glace Bay, Nueva Escocia · nota 94 · 124 m² · 2 dorm.
 - [54.029 € · Casa de 4 dormitorios lista para entrar con garaje y terreno en Belleterre, Témiscamingue, Quebec](https://realhunt.co/es/deal/ca-belleterre-move-in-ready-house-garage-54k) · Belleterre, Témiscamingue, Quebec · nota 93 · 174 m² · 4 dorm.
 - [90.400 € · Casa familiar grande con vistas al mar sobre el estrecho de Canso](https://realhunt.co/es/deal/ca-mulgrave-90k-623450) · Mulgrave, Nueva Escocia · nota 92 · 215 m² · 3 dorm.
+- [185.115 € · Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k) · Chambord, Saguenay–Lac-Saint-Jean · nota 91 · 1258 m² · 4 dorm.
 - [123.400 € · Casa actualizada de cinco dormitorios con cuarto de baño para cada dormitorio en Twillingate, Terranova](https://realhunt.co/es/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k) · Twillingate, Terranova · nota 90 · 203 m² · 5 dorm.
 - [62.901 € · Casa de 3 dormitorios junto al mar con tejado nuevo y cobertizo grande en Rivière-au-Tonnerre, Quebec](https://realhunt.co/es/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k) · Rivière-au-Tonnerre, Minganie-Basse-Côte-Nord · nota 88 · 85 m² · 3 dorm.
-- [124.000 € · Casa de tres dormitorios recién pintada con vistas al océano en Hillsburn, Nueva Escocia](https://realhunt.co/es/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k) · Hillsburn, Nueva Escocia · nota 88 · 106 m² · 3 dorm.
 
-[Las 19 casas en Canadá](https://realhunt.co/es/homes/canada)
+[Las 26 casas en Canadá](https://realhunt.co/es/homes/canada)
 
 [Gastos, impuestos y fuentes de Canadá](https://realhunt.co/es/costs/canada) · [Calculadora de gastos de compra para Canadá](https://realhunt.co/es/buying-costs/canada) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

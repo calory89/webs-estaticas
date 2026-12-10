@@ -35,7 +35,7 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 - [105.000 € · Casa de campo de 6 dormitorios en buen estado con jardín, terraza y chimenea en Piteglio, Toscana](https://realhunt.co/es/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Toscana · nota 89 · 260 m² · 6 dorm.
 - [85.000 € · Casa de 3 dormitorios en buen estado con terraza y terreno en San Venanzo, Umbría](https://realhunt.co/es/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbría · nota 89 · 166 m² · 3 dorm.
 
-[Las 108 casas en Italia](https://realhunt.co/es/homes/italy)
+[Las 114 casas en Italia](https://realhunt.co/es/homes/italy)
 
 [Gastos, impuestos y fuentes de Italia](https://realhunt.co/es/costs/italy) · [Calculadora de gastos de compra para Italia](https://realhunt.co/es/buying-costs/italy) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

@@ -1,6 +1,6 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 7 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 7 homes is €75,648 (€469 per m², from the 7 homes with a known size); the cheapest costs €64,968 and the most expensive €145,680. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 7 homes this is a small sample, so the median for Panama is a rough guide.
+On 10 December 2026, RealHunt lists 9 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 9 homes is €90,139 (€469 per m², from the 9 homes with a known size); the cheapest costs €64,968 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 9 homes this is a small sample, so the median for Panama is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/panama · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 7 (small sample) |
-| Median asking price | €75,648 |
-| Median price per m² | €469 (7 homes with a known size) |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €90,139 |
+| Median price per m² | €469 (9 homes with a known size) |
 | Median size | 210 m² |
-| Cheapest and most expensive | €64,968 · €145,680 |
+| Cheapest and most expensive | €64,968 · €155,322 |
 | Median RealHunt score (70 to 98) | 90 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
@@ -33,7 +33,7 @@ Sources:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## The 7 homes, best score first
+## The 9 homes, best score first
 
 ### Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí
 
@@ -83,6 +83,14 @@ A two-bedroom house with two bathrooms, a living and dining room, kitchen, laund
 
 https://realhunt.co/deal/pa-fuentes-del-chase-house-76k-bbsd
 
+### 2-bedroom beach house with Pacific views in Las Tablas, Los Santos
+
+€151,645 · Las Tablas, Los Santos · 570 m² · 2 bedrooms · RealHunt score 90 · added 2026-12-10
+
+The furnished main house has 2 bedrooms and 1 bathroom, with a living area opening onto a covered terrace. A separate gazebo has its own kitchen and bathroom, and the fenced, mostly flat lot faces Playa La Colorada with open Pacific views. The center of Las Tablas is about 15 minutes away. The home runs on its own power system with a generator. Asking €151,645, about €266/m².
+
+https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k
+
 ### Renovated 3-bedroom house with terrace and garden in San Carlos, Panama
 
 €145,680 · San Carlos, Panama · 265 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-29
@@ -90,3 +98,11 @@ https://realhunt.co/deal/pa-fuentes-del-chase-house-76k-bbsd
 This detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023. It offers 265 m2 of living area over 3 bedrooms and 3 bathrooms, with large showers, one bathroom with a bathtub, and hot water throughout, and it is designed for ease of access, including for people with reduced mobility. A separate independent apartment of about 60 m2 has its own private entrance, kitchen and garden area. Two large covered terraces include one with two grills, and the house is partially furnished. The fully fenced plot of 7,291 m2 has a park with mature trees and fruit trees on one half, while the rest stays in its natural state with steps and pathways, and a separate tool shed offers room to expand. A 750-liter water tank and a pumping station provide a constant water supply, and the house is located in El Espino. Asking €145,680, about €550/m².
 
 https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k
+
+### 2-bedroom townhouse with plunge pool and garden in Pedasí, Azuero Peninsula
+
+€155,322 · Pedasí, Azuero Peninsula · 105 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-10
+
+This move-in-ready townhouse has 2 bedrooms and 2 bathrooms. Its open-concept living area connects to a private outdoor space with a shaded terrace, tropical landscaping and a plunge pool. The home is minutes from Pedasí town center and nearby beaches. Asking €155,322, about €1,479/m².
+
+https://realhunt.co/deal/pa-pedasi-townhouse-plunge-pool-garden-155k

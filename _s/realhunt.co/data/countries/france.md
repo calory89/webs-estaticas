@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 312 homes for sale in France, each one checked by a person. In France, the median asking price of those 312 homes is €123,050 (€1,045 per m², from the 309 homes with a known size); the cheapest costs €39,000 and the most expensive €214,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 10 December 2026, RealHunt lists 317 homes for sale in France, each one checked by a person. In France, the median asking price of those 317 homes is €123,735 (€1,048 per m², from the 314 homes with a known size); the cheapest costs €39,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 312 |
-| Median asking price | €123,050 |
-| Median price per m² | €1,045 (309 homes with a known size) |
+| Homes on RealHunt | 317 |
+| Median asking price | €123,735 |
+| Median price per m² | €1,048 (314 homes with a known size) |
 | Median size | 115 m² |
-| Cheapest and most expensive | €39,000 · €214,000 |
+| Cheapest and most expensive | €39,000 · €227,000 |
 | Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 7–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer. |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 312 homes, best score first
+## The 317 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -2489,6 +2489,14 @@ Recently renovated single-storey house with 87 m² of living space, 3 bedrooms, 
 
 https://realhunt.co/deal/fr-liffol-le-grand-renovated-single-storey-enclosed-garden-175k
 
+### 4-bedroom stone house with courtyard in Cascastel-des-Corbières, Aude
+
+€217,000 · Cascastel-des-Corbières, Aude · 125 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-10
+
+This 125 m² home has four bedrooms and an open-plan kitchen, dining and living area of 48 m². Outdoor space includes a 20 m² front terrace and a south-facing rear courtyard of about 40 m² with views of the surrounding Mediterranean countryside. The house is in good condition and ready to move into. Amenities are about 2 km away, and Durban-Corbières is around 7 km away. Asking €217,000, about €1,736/m².
+
+https://realhunt.co/deal/fr-cascastel-des-corbieres-stone-house-courtyard-217k
+
 ### One-bedroom flat four minutes' walk from Grenoble station
 
 €59,000 · Berriat, Grenoble · 33 m² · 1 bedrooms · RealHunt score 76 · added 2026-10-13
@@ -2537,6 +2545,22 @@ This two-level house in Peyremale offers 123 m2 of living space, with a kitchen,
 
 https://realhunt.co/deal/fr-peyremale-two-level-house-attic-land-150k
 
+### 4-bedroom stone house with gardens and valley views in Laboule, Ardèche
+
+€220,000 · Laboule, Ardèche · 153 m² · 4 bedrooms · RealHunt score 75 · added 2026-12-10
+
+The property comprises two independent dwellings of 102 m² and 50.7 m², with four bedrooms in total. Each dwelling has its own garden, and the total plot measures 571 m². The house has an unobstructed valley view and several cellars. Asking €220,000, about €1,447/m².
+
+https://realhunt.co/deal/fr-laboule-stone-house-valley-views-220k
+
+### 5-bedroom stone townhouse with garden in Rébénacq, Pyrénées-Atlantiques
+
+€227,000 · Rébénacq, Pyrénées-Atlantiques · 120 m² · 5 bedrooms · RealHunt score 75 · added 2026-12-10
+
+This 120 m² stone townhouse has up to five bedrooms, a living room, a fitted and equipped kitchen, and a shower room. Outside, it has two terraces totaling around 25 m² and a private 85 m² garden. The house is in good overall condition, with no work expected, and is a few minutes from Nay. Asking €227,000, about €1,892/m².
+
+https://realhunt.co/deal/fr-rebenacq-stone-townhouse-garden-rebenacq-227k
+
 ### Furnished 3-level village house with pellet stove in Sillans-la-Cascade, Var, Provence
 
 €168,000 · Sillans-la-Cascade, Var, Provence · 82 m² · 1 bedrooms · RealHunt score 74 · added 2026-11-27
@@ -2544,3 +2568,19 @@ https://realhunt.co/deal/fr-peyremale-two-level-house-attic-land-150k
 Village house of 82 m² over three levels, sold furnished. The ground floor has a fitted open kitchen connected to the dining room and a storeroom. The first floor offers a shower room, a separate toilet and a space that can be a living room or a second bedroom, while the second floor has a large bedroom with a private toilet and hand basin. Heating is by pellet stove, with DPE rating C. It is on a quiet street with free public parking nearby. Asking €168,000, about €2,049/m².
 
 https://realhunt.co/deal/fr-sillans-la-cascade-furnished-village-house-pellet-heating-168k
+
+### 4-bedroom stone house with courtyard in Les Vans, Ardèche
+
+€192,000 · Les Vans, Ardèche · 100 m² · 4 bedrooms · RealHunt score 74 · added 2026-12-10
+
+This 18th-century stone house offers approximately 100 m² of living space, with 4 bedrooms and 2 shower rooms. It has 340 m² of land and an inner courtyard. The roof has been recently renovated, and the house is in a peaceful hamlet surrounded by nature, 25 minutes from Les Vans. Asking €192,000, about €1,901/m².
+
+https://realhunt.co/deal/fr-les-vans-stone-house-inner-courtyard-192k
+
+### 2-bedroom stone house with garden and spa in Campagnac-lès-Quercy, Dordogne
+
+€215,000 · Campagnac-lès-Quercy, Dordogne · 60 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-10
+
+This stone house is in very good condition and has a living room with a fitted kitchen, fireplace and woodstove. It includes one bedroom upstairs and a separate bedroom with its own access in the garden. The 2,637 m² plot is partly wooded and has terraces, fruit trees, a spa and a summer kitchen. Asking €215,000, about €3,583/m².
+
+https://realhunt.co/deal/fr-campagnac-les-quercy-stone-house-garden-spa-215k

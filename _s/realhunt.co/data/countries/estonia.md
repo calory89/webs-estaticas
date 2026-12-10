@@ -1,6 +1,6 @@
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 6 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 6 homes is €54,000 (€324 per m², from the 6 homes with a known size); the cheapest costs €35,000 and the most expensive €98,000. With 6 homes this is a small sample, so the median for Estonia is a rough guide.
+On 10 December 2026, RealHunt lists 11 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 11 homes is €79,000 (€460 per m², from the 11 homes with a known size); the cheapest costs €35,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/estonia · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €54,000 |
-| Median price per m² | €324 (6 homes with a known size) |
-| Median size | 183 m² |
-| Cheapest and most expensive | €35,000 · €98,000 |
-| Median RealHunt score (70 to 98) | 92 |
+| Homes on RealHunt | 11 |
+| Median asking price | €79,000 |
+| Median price per m² | €460 (11 homes with a known size) |
+| Median size | 134 m² |
+| Cheapest and most expensive | €35,000 · €229,000 |
+| Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 10 December 2026 |
 
-## The 6 homes, best score first
+## The 11 homes, best score first
 
 ### 3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa
 
@@ -66,3 +66,43 @@ https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75
 A characterful 134 m² house with 4 rooms in the quiet small town of Puka near Otepää, on a 2,192 m² plot with plenty of privacy and greenery and a lake nearby. Photos show a yellow wooden house and a large green yard. Asking €35,000, about €261/m².
 
 https://realhunt.co/deal/ee-puka-house-35k-a8ow
+
+### Historic farmhouse with garden in Eassalu, Pärnu linn
+
+€79,000 · Eassalu, Pärnu linn · 126 m² · RealHunt score 84 · added 2026-12-10
+
+This historic farmhouse has 126 m² of living area and 45,510 sq ft of land. The home is described as being in good condition and ready to enjoy. Traditional flowers grow in the yard, and the property has its own bore well. It borders a paved road. Asking €79,000, about €627/m².
+
+https://realhunt.co/deal/ee-eassalu-historic-farmhouse-garden-79k
+
+### Wooden house with a pond and forest land in Põlendmaa, Pärnu County
+
+€119,000 · Põlendmaa, Pärnu County · 120 m² · 1 bedrooms · RealHunt score 80 · added 2026-12-10
+
+This 1923 wooden house has two rooms and a veranda on the ground floor, plus a shower room and sauna room. The 59,186 m² property includes a private yard with a pond, a shed and 23,951 m² of forest land. The second floor has not been used as living space and could accommodate up to three additional rooms. The property is 20 km from central Pärnu and 5.9 km from Seljametsa village centre. Asking €119,000, about €992/m².
+
+https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k
+
+### 6-room farmhouse with pond views and 8.5 acres in Kirikuküla, Tõrva vald
+
+€190,000 · Kirikuküla, Tõrva vald · 137 m² · 6 bedrooms · RealHunt score 77 · added 2026-12-10
+
+The 137 m² home has six rooms across two floors, including a kitchen and a WC-shower room. The 34,384 m² property includes a pond, sauna house, barn and shed. The listing describes views of the pond and mature trees around the property. It is about 6 km from Tõrva, with 3.5 km of gravel road leading to the property. Asking €190,000, about €1,387/m².
+
+https://realhunt.co/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k
+
+### 3-bedroom log cottage with garden near the beach in Pihlaspea, Haljala vald
+
+€229,000 · Pihlaspea, Haljala vald · 88 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-10
+
+This two-level log summer house has three bedrooms and can be used year-round. The main floor has an open kitchen-living room with access to a terrace, a sauna area and a fireplace. The fenced garden has different plants and fruit trees, plus a small utility building and a summer cabin with several sleeping places. The sea is about 200 m away. Asking €229,000, about €2,602/m².
+
+https://realhunt.co/deal/ee-pihlaspea-log-cottage-near-beach-229k
+
+### 2-bedroom renovated log house with enclosed yard in Rakvere, Lääne-Viru County
+
+€179,000 · Rakvere, Lääne-Viru County · 91 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-10
+
+This renovated log house has an open-plan kitchen and living room, two separate bedrooms, and a walk-in wardrobe with a utility area. The enclosed yard covers 717 m², and a 70.7 m² log outbuilding provides storage space. Heating is provided by an air-to-water heat pump, with a stove and wood-burning cooker for support. The town centre, schools, kindergartens, hospital, parks, and sports facilities are within walking distance. Asking €179,000, about €1,967/m².
+
+https://realhunt.co/deal/ee-rakvere-renovated-log-house-yard-179k

@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 46 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 46 casas es de 72.885 € (997 € por m², calculado con las 46 casas de superficie conocida); la más barata cuesta 27.127 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 52 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 52 casas es de 73.114 € (1.077 € por m², calculado con las 52 casas de superficie conocida); la más barata cuesta 27.127 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 46 |
-| Precio de salida mediano | 72.885 € |
-| Precio mediano por m² | 997 € (46 casas de superficie conocida) |
-| Superficie mediana | 74 m² |
+| Casas en RealHunt | 52 |
+| Precio de salida mediano | 73.114 € |
+| Precio mediano por m² | 1.077 € (52 casas de superficie conocida) |
+| Superficie mediana | 77 m² |
 | La más barata y la más cara | 27.127 € · 226.337 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto local sobre bienes inmuebles (podatek od nieruchomości) que fija el municipio, con un máximo en 2026 de 1,25 PLN por m² de superficie útil en pisos y casas. |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 46 casas, de mejor a peor nota
+## Las 52 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -287,6 +287,22 @@ https://realhunt.co/es/deal/pl-przasnysz-73k-780590
 
 https://realhunt.co/es/deal/pl-debica-80k-628111
 
+### Casa de 5 dormitorios con jardín ajardinado en Krzywopłoty, meseta de Cracovia-Częstochowa
+
+179.667 € · Krzywopłoty, Kraków-Częstochowa Upland · 240 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-10
+
+Esta casa amueblada y totalmente equipada tiene 240 m² de superficie habitable distribuidos en tres niveles, con cinco dormitorios y dos baños. La parcela ajardinada y vallada cuenta con dos entradas y abundante vegetación. La vivienda dispone de calefacción de gas, aire acondicionado y sistema de alarma. Olkusz está a 10 minutos, Cracovia a 45 minutos y el área metropolitana de Silesia a unos 35 minutos. Precio 179.667 €, unos 749 €/m².
+
+https://realhunt.co/es/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k
+
+### Casa de 4 dormitorios con vistas a la montaña y terraza en Cisownica, voivodato de Silesia
+
+217.894 € · Cisownica, Silesian Voivodeship · 200 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
+
+Esta casa independiente cuenta con cuatro dormitorios, dos baños y un ático utilizable. Tiene una amplia terraza con vistas panorámicas a Ustroń y a los Beskides, además de dos garajes. La vivienda está lista para entrar a vivir y se encuentra a unos 2,5 km del centro de Ustroń. Precio 217.894 €, unos 807 €/m².
+
+https://realhunt.co/es/deal/pl-cisownica-mountain-view-family-house-218k
+
 ### Piso de cuatro estancias con trastero en una urbanización tranquila de Jarocin
 
 72.885 € · Jarocin, Greater Poland · 62 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-10-13
@@ -375,6 +391,14 @@ https://realhunt.co/es/deal/pl-ostrowiec-swietokrzyski-77k-057950
 
 https://realhunt.co/es/deal/pl-namyslow-80k-909104
 
+### Casa de 4 dormitorios con sauna y vistas al lago en Liski, Voivodato de Varmia y Masuria
+
+175.395 € · Liski, Warmian-Masurian Voivodeship · 122 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
+
+La casa cuenta con cuatro dormitorios independientes, un salón con cocina abierta, una sauna y una habitación con jacuzzi. La parcela ajardinada de 1.500 m² incluye dos garajes, una barbacoa y una zona de juegos infantil. La terraza ofrece vistas al lago y a los campos de alrededor; la casa está a unos 200 metros del lago y a 15 km de Ełk. Está en buen estado y lista para usar de inmediato. Precio 175.395 €, unos 1.026 €/m².
+
+https://realhunt.co/es/deal/pl-liski-lake-view-sauna-house-liski-175k
+
 ### Piso de cuatro estancias reformado y amueblado con balcón en Suwałki
 
 79.740 € · Suwałki, Podlaskie · 60 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-10-13
@@ -414,3 +438,27 @@ https://realhunt.co/es/deal/pl-szklarska-poreba-garden-flat-91k-543867
 56 m² en la 4ª planta de un bloque aislado rodeado de zonas verdes: cuatro estancias, cocina nueva en gris oscuro, baño, dos logias y trastero. Se vende con todos los muebles y electrodomésticos: entras y vives. Precio 350.000 zł (unos 79.968 €). A unos 1.422 €/m² está un 65% por encima de la mediana de pisos en Łobez (3.765 zł/m²), el precio de su estado.
 
 https://realhunt.co/es/deal/pl-lobez-80k-191746
+
+### Casa de madera con parcela privada cerca de Krasnopol, Sejny County
+
+220.368 € · Krasnopol, Sejny County · 150 m² · nota RealHunt 78 · añadida el 2026-12-10
+
+La casa de madera de 150 m² tiene cuatro habitaciones y está lista para entrar a vivir. Cuenta con calefacción eléctrica y chimenea, además de paneles fotovoltaicos. La propiedad ofrece una parcela amplia, privacidad y acceso por una carretera asfaltada; Suwałki está a 25 km. Precio 220.368 €, unos 1.469 €/m².
+
+https://realhunt.co/es/deal/pl-krasnopol-wooden-house-private-plot-220k
+
+### Casa moderna de 4 dormitorios con parcela de 1.000 m² en Kołdowo, Pomeranian Voivodeship
+
+221.492 € · Kołdowo, Pomeranian Voivodeship · 139 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+Esta casa independiente de una sola planta tiene 4 dormitorios y un amplio salón, con 139 m² de superficie útil. La parcela de 1.000 m² incluye una terraza, a la que da acceso directo el salón. La casa cuenta con un baño con bañera y ducha, además de gas, electricidad, agua corriente y alcantarillado. Precio 221.492 €, unos 1.288 €/m².
+
+https://realhunt.co/es/deal/pl-kodowo-modern-house-terrace-plot-221k
+
+### Casa para todo el año con parcela de 480 m² en Regiel, región de Masuria
+
+222.616 € · Regiel, Masurian region · 93 m² · nota RealHunt 75 · añadida el 2026-12-10
+
+La casa de 93,06 m² se encuentra en una parcela de 480 m² dentro de un pequeño complejo residencial privado. Está aislada, bien mantenida, amueblada y preparada para usarse durante todo el año. Regiel está a 5 km de Ełk y la casa también puede destinarse al turismo. Precio 222.616 €, unos 2.394 €/m².
+
+https://realhunt.co/es/deal/pl-regiel-year-round-house-regiel-223k

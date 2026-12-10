@@ -1,6 +1,6 @@
 # Casas baratas en Canadá: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 19 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 19 casas es de 99.323 € (930 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 190.700 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 26 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 26 casas es de 127.100 € (991 € por m², calculado con las 26 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 19 |
-| Precio de salida mediano | 99.323 € |
-| Precio mediano por m² | 930 € (19 casas de superficie conocida) |
-| Superficie mediana | 124 m² |
-| La más barata y la más cara | 54.029 € · 190.700 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Casas en RealHunt | 26 |
+| Precio de salida mediano | 127.100 € |
+| Precio mediano por m² | 991 € (26 casas de superficie conocida) |
+| Superficie mediana | 132 m² |
+| La más barata y la más cara | 54.029 € · 224.324 € |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Mayormente no por ahora: una prohibición federal impide que no canadienses compren viviendas en ciudades y pueblos grandes hasta el 1 de enero de 2027, con excepciones como titulares de permiso de trabajo y cónyuges de ciudadanos o residentes permanentes. La prohibición no cubre áreas rurales y pueblos pequeños, y el gobierno ha dicho que no tiene previsto simplemente extenderla, pero se está estudiando un sustituto. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad lo fija cada ciudad como un porcentaje del valor tasado, desde alrededor del 0,3% en Vancouver hasta el 2,12% en Saint John en 2026. |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/canada
 
-## Las 19 casas, de mejor a peor nota
+## Las 26 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia
 
@@ -76,6 +76,14 @@ https://realhunt.co/es/deal/ca-belleterre-move-in-ready-house-garage-54k
 Casa de 1949 bien cuidada en Mulgrave, Nueva Escocia, con tres dormitorios, baño y medio y vistas preciosas al estrecho de Canso. Cocina reformada, electricidad de 200 A y fontanería nueva; unos 215 m² en total. Precio: 144.500 CAD. Unos 90.400 €. La prohibición de Canadá a compradores extranjeros se aplica en ciudades y pueblos de más de 10.000 habitantes hasta el 1 de enero de 2027; pregunta a la agencia si afecta a esta zona.
 
 https://realhunt.co/es/deal/ca-mulgrave-90k-623450
+
+### Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean
+
+185.115 € · Chambord, Saguenay–Lac-Saint-Jean · 1258 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-10
+
+Esta casa de ladrillo tiene 4 dormitorios espaciosos y vistas al lago Saint-Jean. Su amplio jardín privado ajardinado incluye una bañera de hidromasaje, y la propiedad está cerca de un carril bici. Precio 185.115 €, unos 147 €/m².
+
+https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k
 
 ### Casa actualizada de cinco dormitorios con cuarto de baño para cada dormitorio en Twillingate, Terranova
 
@@ -181,6 +189,30 @@ Se pide C$220,000 (aproximadamente €140,000) por una casa de 1935 de aproximad
 
 https://realhunt.co/es/deal/ca-liverpool-ns-updated-character-house-workshop-220k
 
+### Casa de una planta con 3 dormitorios y patio junto a la montaña en Port-Cartier, Quebec
+
+189.936 € · Port-Cartier, Quebec · 153 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
+
+Esta casa de una planta tiene tres dormitorios, un baño espacioso y una amplia zona de estar compartida con luz natural. Incluye garaje y un gran patio privado junto a la montaña, con acceso directo a senderos. Hay playas cerca y la casa se ha mantenido en excelentes condiciones. Precio 189.936 €, unos 1.241 €/m².
+
+https://realhunt.co/es/deal/ca-port-cartier-mountain-backed-yard-house-190k
+
+### Casa centenaria de 4 dormitorios con vistas al río en Cloridorme-Ouest, Les Îles-de-la-Madeleine
+
+217.896 € · Cloridorme-Ouest, Les Îles-de-la-Madeleine · 193 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
+
+Esta casa centenaria, cuidadosamente mantenida, tiene cuatro dormitorios y un baño con ducha separada. La sala de estar y el comedor de planta abierta conectan con una cocina funcional, y una estufa de leña aporta calidez. En el exterior, hay terrenos verdes y una veranda cubierta cerca del río San Lorenzo, con vistas costeras. Precio 217.896 €, unos 1.129 €/m².
+
+https://realhunt.co/es/deal/ca-cloridorme-ouest-century-old-house-river-views-218k
+
+### Casa de 3 dormitorios con vistas al lago en Saint-Ambroise, Quebec
+
+179.330 € · Saint-Ambroise, Quebec · 134 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
+
+La casa tiene 3 dormitorios, con posibilidad de crear hasta 5. Está situada en una parcela de más de 42.000 pies cuadrados a orillas del Lac-Vert. Sus grandes ventanas aportan abundante luz natural. Precio 179.330 €, unos 1.338 €/m².
+
+https://realhunt.co/es/deal/ca-saint-ambroise-lakefront-house-large-plot-179k
+
 ### Casa histórica de cuatro dormitorios con techos de hojalata y jardines de flores en el centro de Summerside
 
 190.700 € · Summerside, Prince Edward Island · 156 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
@@ -204,3 +236,27 @@ https://realhunt.co/es/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k
 62 m² (672 pies cuadrados), 2 dormitorios, 1 baño, construida en 1962. Precio: 149.000 C$. El anuncio menciona: encimera de cuarzo, muebles oscuros, electrodomésticos de acero inoxidable, isla grande.
 
 https://realhunt.co/es/deal/hughes-brook-92552
+
+### Casa de 2 dormitorios con vistas al lago en Rimouski, Le Haut-Saint-Laurent
+
+192.186 € · Rimouski, Le Haut-Saint-Laurent · 72 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-10
+
+Esta casa de 2 dormitorios está junto a la orilla de un lago, en un entorno boscoso. La zona de estar de concepto abierto cuenta con carpintería de madera y vigas vistas, y la cocina incluye una isla central. También dispone de un sótano parcialmente terminado y una terraza exterior. Precio 192.186 €, unos 2.669 €/m².
+
+https://realhunt.co/es/deal/ca-rimouski-house-lake-views-wooded-setting-192k
+
+### Casa de 3 dormitorios con vistas al río en La Malbaie, Quebec
+
+185.758 € · La Malbaie, Quebec · 104 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+La casa tiene 3 dormitorios, cocina, sala de estar y baño. El sótano incluye una sala familiar y un baño con ducha. El terreno de 16.135 pies cuadrados ofrece vistas al río y no tiene vecinos detrás, y la casa cuenta con garaje adosado. Precio 185.758 €, unos 1.786 €/m².
+
+https://realhunt.co/es/deal/ca-la-malbaie-river-view-garage-house-186k
+
+### Casa de 1 dormitorio con terraza y acceso al río en Saint-Donat, Lotbinière
+
+224.324 € · Saint-Donat, Lotbinière · 71 m² · 1 dormitorios · nota RealHunt 74 · añadida el 2026-12-10
+
+Esta casa de una planta tiene un dormitorio con dos armarios dobles, una cocina luminosa, un lavadero independiente y una sala de estar con chimenea de leña. El terreno elevado mide aproximadamente 23.780 pies cuadrados y está rodeado de árboles maduros. Cuenta con una terraza y acceso al río Rivière Blanche, navegable hasta Lac Ouareau. Mont Garceau, senderos, pistas de esquí de fondo y el pueblo de Saint-Donat están cerca. Precio 224.324 €, unos 3.159 €/m².
+
+https://realhunt.co/es/deal/ca-saint-donat-river-access-wood-fireplace-224k

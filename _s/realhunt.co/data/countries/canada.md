@@ -1,6 +1,6 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 19 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 19 homes is €99,323 (€930 per m², from the 19 homes with a known size); the cheapest costs €54,029 and the most expensive €190,700. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 10 December 2026, RealHunt lists 26 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 26 homes is €127,100 (€991 per m², from the 26 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/canada · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 19 |
-| Median asking price | €99,323 |
-| Median price per m² | €930 (19 homes with a known size) |
-| Median size | 124 m² |
-| Cheapest and most expensive | €54,029 · €190,700 |
-| Median RealHunt score (70 to 98) | 87 |
+| Homes on RealHunt | 26 |
+| Median asking price | €127,100 |
+| Median price per m² | €991 (26 homes with a known size) |
+| Median size | 132 m² |
+| Cheapest and most expensive | €54,029 · €224,324 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied. |
 | Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026. |
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 19 homes, best score first
+## The 26 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -76,6 +76,14 @@ https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k
 A well-kept 1949 house in Mulgrave, Nova Scotia, with three bedrooms, 1.5 baths and beautiful views over the Strait of Canso. Updated kitchen, 200-amp electrics and new plumbing; about 215 m² in total. Asking price CAD 144,500. Canada's ban on foreign buyers applies in cities and towns of 10,000+ people until 1 January 2027; ask the agent whether it applies here.
 
 https://realhunt.co/deal/ca-mulgrave-90k-623450
+
+### 4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean
+
+€185,115 · Chambord, Saguenay–Lac-Saint-Jean · 1258 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-10
+
+This brick house has 4 spacious bedrooms and views of Lac Saint-Jean. Its large, private landscaped yard includes a hot tub, and the property is near a cycling path. Asking €185,115, about €147/m².
+
+https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k
 
 ### Updated five-bedroom house with a bathroom for every bedroom in Twillingate, Newfoundland
 
@@ -181,6 +189,30 @@ Asking C$220,000 (about €140,000) for a 1935 house of about 155 m², a few min
 
 https://realhunt.co/deal/ca-liverpool-ns-updated-character-house-workshop-220k
 
+### 3-bedroom single-storey house with mountain-backed yard in Port-Cartier, Quebec
+
+€189,936 · Port-Cartier, Quebec · 153 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-10
+
+This single-storey home has three bedrooms, one spacious bathroom, and a bright, generous shared living area. It includes a garage and a large private backyard backing onto the mountain, with direct access to trails. Beaches are nearby, and the home has been remarkably well maintained. Asking €189,936, about €1,241/m².
+
+https://realhunt.co/deal/ca-port-cartier-mountain-backed-yard-house-190k
+
+### 4-bedroom century-old house with river views in Cloridorme-Ouest, Les Îles-de-la-Madeleine
+
+€217,896 · Cloridorme-Ouest, Les Îles-de-la-Madeleine · 193 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-10
+
+This carefully maintained century-old home has four bedrooms and one bathroom with a separate shower. The open-plan living and dining area connects to a functional kitchen, and a wood-burning stove adds warmth. Outside, green grounds and a covered veranda sit close to the St. Lawrence River, with coastal views. Asking €217,896, about €1,129/m².
+
+https://realhunt.co/deal/ca-cloridorme-ouest-century-old-house-river-views-218k
+
+### 3-bedroom house with lake views in Saint-Ambroise, Quebec
+
+€179,330 · Saint-Ambroise, Quebec · 134 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-10
+
+The house has 3 bedrooms, with the possibility of creating up to 5. It sits on a plot of over 42,000 sq. ft. on the shores of Lac-Vert. Large windows bring in abundant natural light. Asking €179,330, about €1,338/m².
+
+https://realhunt.co/deal/ca-saint-ambroise-lakefront-house-large-plot-179k
+
 ### Four-bed heritage house with tin ceilings and flower gardens in downtown Summerside
 
 €190,700 · Summerside, Prince Edward Island · 156 m² · 4 bedrooms · RealHunt score 82 · added 2026-11-20
@@ -204,3 +236,27 @@ https://realhunt.co/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k
 62 m² (672 sq ft), 2 bed, 1 bath, built 1962. Asking C$149,000. The listing mentions: quartz countertop, dark cabinetry, stainless steel appliances, large island.
 
 https://realhunt.co/deal/hughes-brook-92552
+
+### 2-bedroom house with lake views in Rimouski, Le Haut-Saint-Laurent
+
+€192,186 · Rimouski, Le Haut-Saint-Laurent · 72 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-10
+
+This 2-bedroom house sits on the shore of a lake in a wooded setting. The open-concept living area has woodwork and exposed beams, and the kitchen includes a central island. A partially finished basement and an outdoor terrace are also included. Asking €192,186, about €2,669/m².
+
+https://realhunt.co/deal/ca-rimouski-house-lake-views-wooded-setting-192k
+
+### 3-bedroom house with river views in La Malbaie, Quebec
+
+€185,758 · La Malbaie, Quebec · 104 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-10
+
+The house has 3 bedrooms, a kitchen, a living room, and a bathroom. The basement includes a family room and a shower room. The 16,135 sq ft lot has river views and no neighbours behind, and the home has an attached garage. Asking €185,758, about €1,786/m².
+
+https://realhunt.co/deal/ca-la-malbaie-river-view-garage-house-186k
+
+### 1-bedroom house with terrace and river access in Saint-Donat, Lotbinière
+
+€224,324 · Saint-Donat, Lotbinière · 71 m² · 1 bedrooms · RealHunt score 74 · added 2026-12-10
+
+This single-storey house has one bedroom with two double closets, a bright kitchen, a separate laundry room and a living room with a wood-burning fireplace. The elevated lot is approximately 23,780 sq. ft. and is surrounded by mature trees. It has a terrace and access to the Rivière Blanche, navigable as far as Lac Ouareau. Mont Garceau, trails, cross-country ski trails and the village of Saint-Donat are nearby. Asking €224,324, about €3,159/m².
+
+https://realhunt.co/deal/ca-saint-donat-river-access-wood-fireplace-224k

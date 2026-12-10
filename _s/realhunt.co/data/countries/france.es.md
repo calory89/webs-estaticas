@@ -1,6 +1,6 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 312 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 312 casas es de 123.050 € (1.045 € por m², calculado con las 309 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 214.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 317 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 317 casas es de 123.735 € (1.048 € por m², calculado con las 314 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 312 |
-| Precio de salida mediano | 123.050 € |
-| Precio mediano por m² | 1.045 € (309 casas de superficie conocida) |
+| Casas en RealHunt | 317 |
+| Precio de salida mediano | 123.735 € |
+| Precio mediano por m² | 1.048 € (314 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
-| La más barata y la más cara | 39.000 € · 214.000 € |
+| La más barata y la más cara | 39.000 € · 227.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 312 casas, de mejor a peor nota
+## Las 317 casas, de mejor a peor nota
 
 ### Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine
 
@@ -2489,6 +2489,14 @@ Casa de una planta recientemente renovada con 87 m² habitables, 3 dormitorios, 
 
 https://realhunt.co/es/deal/fr-liffol-le-grand-renovated-single-storey-enclosed-garden-175k
 
+### Casa de piedra de 4 dormitorios con patio en Cascastel-des-Corbières, Aude
+
+217.000 € · Cascastel-des-Corbières, Aude · 125 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+Esta vivienda de 125 m² tiene cuatro dormitorios y una zona diáfana de cocina, comedor y salón de 48 m². El espacio exterior incluye una terraza delantera de 20 m² y un patio trasero orientado al sur de unos 40 m², con vistas al paisaje mediterráneo de los alrededores. La casa está en buen estado y lista para entrar a vivir. Los servicios están a unos 2 km y Durban-Corbières se encuentra a unos 7 km. Precio 217.000 €, unos 1.736 €/m².
+
+https://realhunt.co/es/deal/fr-cascastel-des-corbieres-stone-house-courtyard-217k
+
 ### Piso de un dormitorio a cuatro minutos a pie de la estación de Grenoble
 
 59.000 € · Berriat, Grenoble · 33 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-10-13
@@ -2537,6 +2545,22 @@ Esta casa de dos niveles en Peyremale ofrece 123 m2 habitables, con cocina, sal�
 
 https://realhunt.co/es/deal/fr-peyremale-two-level-house-attic-land-150k
 
+### Casa de piedra de 4 dormitorios con jardines y vistas al valle en Laboule, Ardèche
+
+220.000 € · Laboule, Ardèche · 153 m² · 4 dormitorios · nota RealHunt 75 · añadida el 2026-12-10
+
+La propiedad cuenta con dos viviendas independientes de 102 m² y 50,7 m², con cuatro dormitorios en total. Cada vivienda tiene su propio jardín y la parcela mide 571 m². La casa disfruta de vistas despejadas al valle y dispone de varias bodegas. Precio 220.000 €, unos 1.447 €/m².
+
+https://realhunt.co/es/deal/fr-laboule-stone-house-valley-views-220k
+
+### Casa adosada de piedra de 5 dormitorios con jardín en Rébénacq, Pyrénées-Atlantiques
+
+227.000 € · Rébénacq, Pyrénées-Atlantiques · 120 m² · 5 dormitorios · nota RealHunt 75 · añadida el 2026-12-10
+
+Esta casa adosada de piedra de 120 m² tiene hasta cinco dormitorios, un salón, una cocina equipada y un cuarto de ducha. En el exterior, cuenta con dos terrazas de unos 25 m² en total y un jardín privado de 85 m². La vivienda está en buen estado general, no necesita obras y se encuentra a pocos minutos de Nay. Precio 227.000 €, unos 1.892 €/m².
+
+https://realhunt.co/es/deal/fr-rebenacq-stone-townhouse-garden-rebenacq-227k
+
 ### Casa de pueblo de tres plantas amueblada con estufa de pellets en Sillans-la-Cascade, Var, Provenza
 
 168.000 € · Sillans-la-Cascade, Var, Provence · 82 m² · 1 dormitorios · nota RealHunt 74 · añadida el 2026-11-27
@@ -2544,3 +2568,19 @@ https://realhunt.co/es/deal/fr-peyremale-two-level-house-attic-land-150k
 Casa de pueblo de 82 m² repartida en tres plantas, vendida amueblada. La planta baja tiene una cocina abierta equipada conectada al comedor y un trastero. La primera planta ofrece un baño con ducha, un aseo independiente y un espacio que puede ser salón o segundo dormitorio, mientras que la segunda planta tiene un amplio dormitorio con aseo y lavabo privados. Calefacción por estufa de pellets, con calificación DPE C. Está en una calle tranquila con aparcamiento público gratuito cercano. Precio 168.000 €, unos 2.049 €/m².
 
 https://realhunt.co/es/deal/fr-sillans-la-cascade-furnished-village-house-pellet-heating-168k
+
+### Casa de piedra de 4 dormitorios con patio en Les Vans, Ardèche
+
+192.000 € · Les Vans, Ardèche · 100 m² · 4 dormitorios · nota RealHunt 74 · añadida el 2026-12-10
+
+Esta casa de piedra del siglo XVIII ofrece aproximadamente 100 m² de superficie habitable, con 4 dormitorios y 2 cuartos de ducha. Cuenta con 340 m² de terreno y un patio interior. El tejado se ha renovado recientemente y la casa está en una tranquila aldea rodeada de naturaleza, a 25 minutos de Les Vans. Precio 192.000 €, unos 1.901 €/m².
+
+https://realhunt.co/es/deal/fr-les-vans-stone-house-inner-courtyard-192k
+
+### Casa de piedra de 2 dormitorios con jardín y spa en Campagnac-lès-Quercy, Dordogne
+
+215.000 € · Campagnac-lès-Quercy, Dordogne · 60 m² · 2 dormitorios · nota RealHunt 74 · añadida el 2026-12-10
+
+Esta casa de piedra está en muy buen estado y cuenta con un salón con cocina equipada, chimenea y estufa de leña. Tiene un dormitorio en la planta superior y otro dormitorio independiente con acceso propio en el jardín. La parcela de 2.637 m² está parcialmente arbolada y cuenta con terrazas, árboles frutales, spa y cocina de verano. Precio 215.000 €, unos 3.583 €/m².
+
+https://realhunt.co/es/deal/fr-campagnac-les-quercy-stone-house-garden-spa-215k

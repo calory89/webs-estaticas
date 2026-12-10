@@ -1,43 +1,45 @@
-Title: Houses for sale in South Africa (5, from €41,764) · RealHunt
+Title: Houses for sale in South Africa (21, from €41,764)
 URL: https://realhunt.co/homes/south-africa
 Updated: 2026-12-10
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in South Africa
 
-List last changed 3 December 2026. Jump to the homes
+List last changed 10 December 2026. Jump to the homes
 
-5 homes from €41,764 median €42,947
+21 homes from €41,764 median €145,338
 
 ### Three picks from this list
 
 - [Best scoreNew€41,7643-bedroom house with fruit garden and views over Rocky Drift in White RiverKingsview, Mpumalanga175 m² · 3 bed · €239/m² · 7 days on RealHunt](https://realhunt.co/deal/za-kingsview-house-42k-kmtg)
 - [CheapestNew€42,7812-bedroom house with fireplace, double garage and outside rooms in Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 bed · €303/m² · 7 days on RealHunt](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr)
-- [Most space for the moneyNew€43,9063-bedroom house with bay window, garage and a large yard in Noycedale, NigelNoycedale, Gauteng150 m² · 3 bed · €293/m² · 7 days on RealHunt](https://realhunt.co/deal/za-noycedale-house-44k-suc4)
+- [Most space for the moneyNew€158,4974-bedroom rustic house with pool and gardensKlerksdorp, North West647 m² · 4 bed · €245/m² · Added today](https://realhunt.co/deal/za-klerksdorp-rustic-house-pool-gardens-158k)
 
-RealHunt lists 5 houses for sale in South Africa today, priced from €41,764 to €85,423. The cheapest costs €41,764: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg), in Kingsview (175 m², 3 bedrooms). The median price is €42,947 (€303/m²), against €99,900 (€909/m²) for the 1641 homes on RealHunt in 39 countries.
+RealHunt lists 21 houses for sale in South Africa today, priced from €41,764 to €227,255. The cheapest costs €41,764: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg), in Kingsview (175 m², 3 bedrooms). The median price is €145,338 (€479/m²), against €106,500 (€930/m²) for the 1741 homes on RealHunt in 39 countries.
 
 Homes
-5
+21
 
 From
 [€41,764](https://realhunt.co/deal/za-kingsview-house-42k-kmtg)
 
 Median price
-€42,947
+€145,338
 
 Median per m²
-€303/m²
+€479/m²
 
 Median size
-141 m²
+240 m²
 
 Top score
 95
 
 Data of 10 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
-### The 5 homes, best score first
+### By budget
+
+### The 21 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=South+Africa)
 
@@ -45,63 +47,116 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 94New€42,947Modern 2-bedroom townhouse with patio and complex pool in Radiokop, RoodepoortBelvedere complex, Roodepoort126 m² · 2 bed · €341/m² · 7 days on RealHuntA modern, well-maintained 126 m² townhouse in the Belvedere complex in Radiokop.](https://realhunt.co/deal/za-belvedere-complex-townhouse-43k-mps9)
 - [Score 92New€42,7812-bedroom house with fireplace, double garage and outside rooms in Tsakane, BrakpanTsakane Ext 5, Gauteng141 m² · 2 bed · €303/m² · 7 days on RealHuntA well-maintained house in Tsakane Ext 5, a short walk from the mall, schools and transport.](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr)
 - [Score 91New€43,9063-bedroom house with bay window, garage and a large yard in Noycedale, NigelNoycedale, Gauteng150 m² · 3 bed · €293/m² · 7 days on RealHuntA family house on a spacious stand in Noycedale, Nigel.](https://realhunt.co/deal/za-noycedale-house-44k-suc4)
+- [Score 91New€142,1665-bedroom house with garden and poolBrakpan, Gauteng361 m² · 5 bed · €394/m² · Added todayThe home has five bedrooms, three bathrooms, a study and several reception rooms.](https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k)
+- [Score 89New€145,3385-bedroom house with pool and extensive gardensSandton, Gauteng400 m² · 5 bed · €363/m² · Added todayThe house has five bedrooms, two bathrooms in the main home, and a separate staff bathroom.](https://realhunt.co/deal/za-sandton-five-bedroom-house-pool-gardens-145k)
+- [Score 87New€114,9493-bedroom house with dam views and balconiesBronkhorstspruit, Gauteng240 m² · 3 bed · €479/m² · Added todayThis triple-storey house has three bedrooms, three bathrooms, an open-plan kitchen and lounge, and a double garage.](https://realhunt.co/deal/za-bronkhorstspruit-three-bedroom-dam-view-house-115k)
+- [Score 87New€211,1364-bedroom family house with garden and braai roomKempton Park, Gauteng641 m² · 4 bed · €329/m² · Added todayThe house has four bedrooms, three bathrooms, a study, and an upstairs pajama lounge.](https://realhunt.co/deal/za-kempton-park-family-house-garden-braai-room-211k)
+- [Score 87New€153,2123-bedroom family house with garden and balconyPretoria, Gauteng320 m² · 3 bed · €479/m² · Added todayThis 320 m² house has three bedrooms, two bathrooms, a formal lounge, a TV room and an open-plan dining area.](https://realhunt.co/deal/za-pretoria-family-house-garden-balcony-153k)
+- [Score 87New€79,0115-bedroom family house with pool and gardenKlerksdorp, North West272 m² · 5 bed · €290/m² · Added todayThis house has 5 bedrooms and 3 bathrooms, including 2 en-suites.](https://realhunt.co/deal/za-klerksdorp-family-house-pool-garden-79k)
+- [Score 86New€169,0673-bedroom contemporary house with patio and poolBoksburg, Gauteng350 m² · 3 bed · €483/m² · Added todayThis double-storey home has 3 bedrooms, 2 bathrooms, a guest toilet and an upstairs landing used as a study area.](https://realhunt.co/deal/za-boksburg-contemporary-house-patio-pool-169k)
+- [Score 86New€125,7833-bedroom house with pool and Lowveld viewsNelspruit, Mpumalanga288 m² · 3 bed · €437/m² · Added todayThis neat, spotless home has three bedrooms and two full bathrooms, including an en-suite.](https://realhunt.co/deal/za-nelspruit-house-pool-lowveld-views-126k)
 - [Score 86New€85,423Move-in ready 2-bedroom cottage with garage and beach accessGansbaai, Western Cape91 m² · 2 bed · €939/m² · 12 days on RealHuntThis move-in ready cottage has two bedrooms, one bathroom and an open-plan living area.](https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k)
+- [Score 85New€158,4974-bedroom rustic house with pool and gardensKlerksdorp, North West647 m² · 4 bed · €245/m² · Added todayThe 647 m² house has four bedrooms, three bathrooms, two living areas and two dining rooms.](https://realhunt.co/deal/za-klerksdorp-rustic-house-pool-gardens-158k)
+- [Score 85New€145,3113-bedroom architect-designed house with pool and green-belt viewsRandburg, Gauteng209 m² · 3 bed · €695/m² · Added todayThis architect-designed house has three bedrooms, two bathrooms and an additional versatile room beside the living area.](https://realhunt.co/deal/za-randburg-architect-designed-house-pool-green-belt-145k)
+- [Score 83New€188,1463-bedroom house with garden and indoor patioCenturion, Gauteng214 m² · 3 bed · €879/m² · Added todayThis single-level home has three bedrooms, an en-suite bathroom and a separate bathroom shared by bedrooms 2 and 3.](https://realhunt.co/deal/za-centurion-house-garden-indoor-patio-188k)
+- [Score 82New€227,2554-bedroom character house with pool and flatletGqeberha, Eastern Cape412 m² · 4 bed · €552/m² · Added todayThe house has four bedrooms, a lounge with a fireplace, a sunroom, a TV room, a dining room, and an upstairs study.](https://realhunt.co/deal/za-gqeberha-character-house-pool-flatlet-227k)
+- [Score 82New€200,3024-bedroom house with pool and two granny flatsBoksburg, Gauteng336 m² · 4 bed · €596/m² · Added todayThe home has four bedrooms, three bathrooms, a study and a separate family room.](https://realhunt.co/deal/za-boksburg-house-pool-granny-flats-boksburg-200k)
+- [Score 81New€192,9023-bedroom house with pool and courtyardCenturion, Gauteng200 m² · 3 bed · €965/m² · Added todayThis single-level home has three bedrooms, each with an en-suite bathroom, plus a flexible fourth bedroom or staff suite with its own bathroom.](https://realhunt.co/deal/za-centurion-house-pool-central-courtyard-193k)
+- [Score 80New€198,1883-bedroom contemporary house with garden and plunge poolMilnerton, Western Cape117 m² · 3 bed · €1,694/m² · Added todayThe house has three bedrooms, two bathrooms and a split-level lounge and games area.](https://realhunt.co/deal/za-milnerton-contemporary-house-garden-plunge-pool-198k)
+- [Score 78New€158,5503-bedroom house with pool and mountain viewsCape Town, Western Cape69 m² · 3 bed · €2,298/m² · Added todayThis home has three bedrooms, two bathrooms and a functional kitchen.](https://realhunt.co/deal/za-cape-town-house-pool-mountain-views-159k)
 
-### Compare the 5 homes, cheapest first
+### Compare the 21 homes, cheapest first
 
-Median price per m² of this list: €303/m².
+Median price per m² of this list: €479/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg) | Kingsview, Mpumalanga | €41,764 | 175 m² | €239/m² | 3 | 95 | 3 Dec 2026
 [2-bedroom house with fireplace, double garage and outside rooms in Tsakane, Brakpan](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr) | Tsakane Ext 5, Gauteng | €42,781 | 141 m² | €303/m² | 2 | 92 | 3 Dec 2026
 [Modern 2-bedroom townhouse with patio and complex pool in Radiokop, Roodepoort](https://realhunt.co/deal/za-belvedere-complex-townhouse-43k-mps9) | Belvedere complex, Roodepoort | €42,947 | 126 m² | €341/m² | 2 | 94 | 3 Dec 2026
 [3-bedroom house with bay window, garage and a large yard in Noycedale, Nigel](https://realhunt.co/deal/za-noycedale-house-44k-suc4) | Noycedale, Gauteng | €43,906 | 150 m² | €293/m² | 3 | 91 | 3 Dec 2026
+[5-bedroom family house with pool and garden in Klerksdorp, North West](https://realhunt.co/deal/za-klerksdorp-family-house-pool-garden-79k) | Klerksdorp, North West | €79,011 | 272 m² | €290/m² | 5 | 87 | 10 Dec 2026
 [Move-in ready 2-bedroom cottage with garage and beach access in Gansbaai, Western Cape](https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k) | Gansbaai, Western Cape | €85,423 | 91 m² | €939/m² | 2 | 86 | 28 Nov 2026
+[3-bedroom house with dam views and balconies in Bronkhorstspruit, Gauteng](https://realhunt.co/deal/za-bronkhorstspruit-three-bedroom-dam-view-house-115k) | Bronkhorstspruit, Gauteng | €114,949 | 240 m² | €479/m² | 3 | 87 | 10 Dec 2026
+[3-bedroom house with pool and Lowveld views in Nelspruit, Mpumalanga](https://realhunt.co/deal/za-nelspruit-house-pool-lowveld-views-126k) | Nelspruit, Mpumalanga | €125,783 | 288 m² | €437/m² | 3 | 86 | 10 Dec 2026
+[5-bedroom house with garden and pool in Brakpan, Gauteng](https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k) | Brakpan, Gauteng | €142,166 | 361 m² | €394/m² | 5 | 91 | 10 Dec 2026
+[3-bedroom architect-designed house with pool and green-belt views in Randburg, Gauteng](https://realhunt.co/deal/za-randburg-architect-designed-house-pool-green-belt-145k) | Randburg, Gauteng | €145,311 | 209 m² | €695/m² | 3 | 85 | 10 Dec 2026
+[5-bedroom house with pool and extensive gardens in Sandton, Gauteng](https://realhunt.co/deal/za-sandton-five-bedroom-house-pool-gardens-145k) | Sandton, Gauteng | €145,338 | 400 m² | €363/m² | 5 | 89 | 10 Dec 2026
+[3-bedroom family house with garden and balcony in Pretoria, Gauteng](https://realhunt.co/deal/za-pretoria-family-house-garden-balcony-153k) | Pretoria, Gauteng | €153,212 | 320 m² | €479/m² | 3 | 87 | 10 Dec 2026
+[4-bedroom rustic house with pool and gardens in Klerksdorp, North West](https://realhunt.co/deal/za-klerksdorp-rustic-house-pool-gardens-158k) | Klerksdorp, North West | €158,497 | 647 m² | €245/m² | 4 | 85 | 10 Dec 2026
+[3-bedroom house with pool and mountain views in Cape Town, Western Cape](https://realhunt.co/deal/za-cape-town-house-pool-mountain-views-159k) | Cape Town, Western Cape | €158,550 | 69 m² | €2,298/m² | 3 | 78 | 10 Dec 2026
+[3-bedroom contemporary house with patio and pool in Boksburg, Gauteng](https://realhunt.co/deal/za-boksburg-contemporary-house-patio-pool-169k) | Boksburg, Gauteng | €169,067 | 350 m² | €483/m² | 3 | 86 | 10 Dec 2026
+[3-bedroom house with garden and indoor patio in Centurion, Gauteng](https://realhunt.co/deal/za-centurion-house-garden-indoor-patio-188k) | Centurion, Gauteng | €188,146 | 214 m² | €879/m² | 3 | 83 | 10 Dec 2026
+[3-bedroom house with pool and courtyard in Centurion, Gauteng](https://realhunt.co/deal/za-centurion-house-pool-central-courtyard-193k) | Centurion, Gauteng | €192,902 | 200 m² | €965/m² | 3 | 81 | 10 Dec 2026
+[3-bedroom contemporary house with garden and plunge pool in Milnerton, Western Cape](https://realhunt.co/deal/za-milnerton-contemporary-house-garden-plunge-pool-198k) | Milnerton, Western Cape | €198,188 | 117 m² | €1,694/m² | 3 | 80 | 10 Dec 2026
+[4-bedroom house with pool and two granny flats in Boksburg, Gauteng](https://realhunt.co/deal/za-boksburg-house-pool-granny-flats-boksburg-200k) | Boksburg, Gauteng | €200,302 | 336 m² | €596/m² | 4 | 82 | 10 Dec 2026
+[4-bedroom family house with garden and braai room in Kempton Park, Gauteng](https://realhunt.co/deal/za-kempton-park-family-house-garden-braai-room-211k) | Kempton Park, Gauteng | €211,136 | 641 m² | €329/m² | 4 | 87 | 10 Dec 2026
+[4-bedroom character house with pool and flatlet in Gqeberha, Eastern Cape](https://realhunt.co/deal/za-gqeberha-character-house-pool-flatlet-227k) | Gqeberha, Eastern Cape | €227,255 | 412 m² | €552/m² | 4 | 82 | 10 Dec 2026
 
-### The 5 homes in numbers
+### The 21 homes in numbers
 
-- Size: half of them have 141 m² or more. The largest has 175 m²: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg).
-- Bedrooms: 3 with 2 bedrooms, 2 with 3.
-- Type: 5 houses.
-- Setting: 1 by the sea, 2 in towns.
-- Where: Gauteng (2), Mpumalanga (1), Roodepoort (1), Western Cape (1).
-- Extras named in the listings: 4 with a garden, 3 with a terrace, 5 with a garage, 1 with a pool, 1 with a fireplace.
-- Scores: 86 to 95 out of 98. The best rated: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg).
-- Newest, added 3 December 2026: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg). 5 of these homes were added in the last 30 days.
+- Size: half of them have 240 m² or more. The largest has 647 m²: [4-bedroom rustic house with pool and gardens in Klerksdorp, North West](https://realhunt.co/deal/za-klerksdorp-rustic-house-pool-gardens-158k).
+- Bedrooms: 3 with 2 bedrooms, 11 with 3, 7 with 4 or more.
+- Type: 21 houses.
+- Setting: 2 by the sea, 15 in towns.
+- Where: Gauteng (12), Western Cape (3), Mpumalanga (2), North West (2), Eastern Cape (1), Roodepoort (1).
+- Lowest median price: Gauteng, €153,212 across 12 homes. Highest: Western Cape, €158,550 across 3.
+- Extras named in the listings: 15 with a garden, 12 with a terrace, 17 with a garage, 16 with a pool, 4 with a fireplace, 1 with a sauna.
+- Scores: 78 to 95 out of 98. The best rated: [3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg).
+- Newest, added 10 December 2026: [5-bedroom house with garden and pool in Brakpan, Gauteng](https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k). 21 of these homes were added in the last 30 days.
+
+### What your money buys here
+
+Split into three groups of the same size by asking price: from €41,764 to €114,949, 7 homes with a median of 150 m², most often 2 bedrooms; from €125,783 to €158,550, 7 homes with a median of 320 m², most often 3 bedrooms; from €169,067 to €227,255, 7 homes with a median of 336 m², most often 3 bedrooms.
 
 ### Median price by region in South Africa
 
 Region | Homes | Median price
-Mpumalanga | 1 | €41,764
 Roodepoort | 1 | €42,947
-Gauteng | 2 | €43,906
-Western Cape | 1 | €85,423
+Mpumalanga | 2 | €125,783
+[Gauteng](https://realhunt.co/homes/south-africa/gauteng) | 12 | €153,212
+North West | 2 | €158,497
+[Western Cape](https://realhunt.co/homes/south-africa/western-cape) | 3 | €158,550
+Eastern Cape | 1 | €227,255
 
 ### What to watch out for
 
-- As a group these homes score lowest on space (65/100 on average) and highest on price per m² (92/100).
+- As a group these homes score lowest on price (47/100 on average) and highest on distance to an airport (84/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in South Africa cost?
 
-Asking prices run from €41,764 to €85,423 across 5 homes. The median is €42,947, or €303/m².
+Asking prices run from €41,764 to €227,255 across 21 homes. The median is €145,338, or €479/m².
 
 #### What is the cheapest house for sale in South Africa?
 
 3-bedroom house with fruit garden and views over Rocky Drift in White River in Kingsview, listed at €41,764, 175 m², 3 bedrooms. Its RealHunt score is 95.
 
+#### Which region is cheapest in South Africa?
+
+Among regions with at least 3 homes on RealHunt, Gauteng has the lowest median price, €153,212 across 12 homes, and Western Cape the highest, €158,550.
+
 ### More searches in South Africa
 
-By budget [Under €50,000 4](https://realhunt.co/homes/south-africa/under-50000)
+By budget [Under €50,000 4](https://realhunt.co/homes/south-africa/under-50000) [Under €80,000 5](https://realhunt.co/homes/south-africa/under-80000) [Under €100,000 6](https://realhunt.co/homes/south-africa/under-100000) [Under €150,000 11](https://realhunt.co/homes/south-africa/under-150000) [Under €200,000 18](https://realhunt.co/homes/south-africa/under-200000)
 
-By feature [With a garden 4](https://realhunt.co/cheap-houses/with-garden-in-south-africa) [With a terrace 3](https://realhunt.co/cheap-houses/with-a-terrace-in-south-africa) [Near an airport 3](https://realhunt.co/cheap-houses/near-an-airport-in-south-africa)
+By setting [In town 15](https://realhunt.co/homes/south-africa/in-town)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 161](https://realhunt.co/homes/spain) [United States 138](https://realhunt.co/homes/united-states) [Italy 105](https://realhunt.co/homes/italy) [Greece 72](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 11](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [Panama 7](https://realhunt.co/homes/panama) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By bedrooms [3 bedrooms 11](https://realhunt.co/homes/south-africa/3-bedroom) [4+ bedrooms 7](https://realhunt.co/homes/south-africa/4-bedroom)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 5 of these 5 homes were checked against the original listing in the last 30 days.
+By region [Gauteng 12](https://realhunt.co/homes/south-africa/gauteng) [Western Cape 3](https://realhunt.co/homes/south-africa/western-cape)
 
-These listings come from za.green-acres.com (4), green-acres.fr (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+By feature [With a garden 15](https://realhunt.co/cheap-houses/with-garden-in-south-africa) [With a pool 16](https://realhunt.co/cheap-houses/with-pool-in-south-africa) [With a terrace 12](https://realhunt.co/cheap-houses/with-a-terrace-in-south-africa) [With a fireplace 4](https://realhunt.co/cheap-houses/with-fireplace-in-south-africa) [With a garage 17](https://realhunt.co/cheap-houses/with-garage-in-south-africa) [Near an airport 14](https://realhunt.co/cheap-houses/near-an-airport-in-south-africa) [Under €500/m² 13](https://realhunt.co/cheap-houses/under-500-per-sqm-in-south-africa) [Score 90+ 5](https://realhunt.co/cheap-houses/score-90-plus-in-south-africa) [Over 120 m² 18](https://realhunt.co/cheap-houses/over-120-sqm-in-south-africa)
+
+Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-south-africa)
+
+In pounds and dollars [Under £100,000 7](https://realhunt.co/cheap-houses/under-100000-pounds-in-south-africa)
+
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 294](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 145](https://realhunt.co/homes/united-states) [Italy 111](https://realhunt.co/homes/italy) [Greece 93](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 30](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Panama 9](https://realhunt.co/homes/panama) [Colombia 8](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 5 of these 21 homes were checked against the original listing in the last 30 days.
+
+These listings come from green-acres.es (16), za.green-acres.com (4), green-acres.fr (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in South Africa](https://realhunt.co/alerts?country=South%20Africa)[Filter and sort these homes](https://realhunt.co/?country=South+Africa#filters)[See these homes on the map](https://realhunt.co/map?country=South+Africa)
 

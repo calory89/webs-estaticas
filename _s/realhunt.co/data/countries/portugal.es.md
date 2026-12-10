@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 41 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 41 casas es de 140.000 € (1.221 € por m², calculado con las 41 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 200.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 45 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 45 casas es de 142.900 € (1.250 € por m², calculado con las 45 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 41 |
-| Precio de salida mediano | 140.000 € |
-| Precio mediano por m² | 1.221 € (41 casas de superficie conocida) |
-| Superficie mediana | 110 m² |
-| La más barata y la más cara | 48.000 € · 200.000 € |
+| Casas en RealHunt | 45 |
+| Precio de salida mediano | 142.900 € |
+| Precio mediano por m² | 1.250 € (45 casas de superficie conocida) |
+| Superficie mediana | 120 m² |
+| La más barata y la más cara | 48.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025). |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 41 casas, de mejor a peor nota
+## Las 45 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda
 
@@ -246,6 +246,14 @@ Casa de dos plantas en la tranquila aldea de Castelo, en Mação, en excelente e
 
 https://realhunt.co/es/deal/pt-macao-145k-270445
 
+### Casa reconstruida de 3 dormitorios con terraza panorámica en Martianas, Fundão
+
+230.000 € · Martianas, Fundão · 214 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
+
+Esta casa reconstruida recientemente cuenta con tres dormitorios con baño en suite, uno de ellos con vestidor, además de un aseo para invitados. La zona de estar diáfana se complementa con una segunda sala de estar y una terraza panorámica. También dispone de aparcamiento para un vehículo y un trastero con conexión eléctrica preparada para cargar vehículos eléctricos. Precio 230.000 €, unos 1.075 €/m².
+
+https://realhunt.co/es/deal/pt-martianas-rebuilt-house-panoramic-terrace-230k
+
 ### Propiedad con dos casas, 3 dormitorios y terreno en Meixedo e Padornelos, Trás-os-Montes
 
 139.000 € · Meixedo e Padornelos, Trás-os-Montes · 110 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-11-28
@@ -334,6 +342,14 @@ Una casa de piedra completamente renovada en Silveira, 3 km del antiguo pueblo b
 
 https://realhunt.co/es/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-179k
 
+### Casa de piedra de 2 dormitorios con jardín y bodega en Figueira, Pedrógão Grande
+
+204.500 € · Figueira, Pedrógão Grande · 157 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
+
+La casa de dos plantas cuenta con dos dormitorios, un baño y una sala de estar con estufa de leña. El terreno aterrazado y cuidado incluye árboles frutales, un pozo, espacios de almacenamiento y zonas verdes. La bodega de piedra tiene techos de madera y una chimenea; la propiedad también dispone de barbacoa, horno de leña y aparcamiento privado. El anuncio describe la vivienda como lista para entrar a vivir. Precio 204.500 €, unos 1.303 €/m².
+
+https://realhunt.co/es/deal/pt-figueira-stone-house-wine-cellar-garden-204k
+
 ### Cabaña encalada de dos dormitorios renovada en Alcaria Ruiva, cerca de Mértola, Alentejo
 
 95.000 € · Alcaria Ruiva, Mértola, Beja · 46 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-11-18
@@ -342,6 +358,14 @@ Una cabaña del Alentejo de una sola planta con ribete azul y puerta roja en una
 
 https://realhunt.co/es/deal/pt-alentejo-alcaria-ruiva-renovated-cottage-95k
 
+### Casa de campo de 3 dormitorios con olivos en Rego Da Murta, Portugal Central
+
+155.000 € · Rego Da Murta, Central Portugal · 104 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+Esta casa de campo de una sola planta tiene tres dormitorios, dos salas de estar y un baño funcional y bien mantenido. Está completamente habitable e incluye calefacción por radiadores y una estufa de leña. La parcela, de aproximadamente 1.500 m², es mayormente llana y cuenta con olivos y árboles frutales, terrazas pavimentadas y espacio para aparcar. Alvaiázere está a unos cinco o seis minutos. Precio 155.000 €, unos 1.490 €/m².
+
+https://realhunt.co/es/deal/pt-rego-da-murta-country-cottage-olive-trees-155k
+
 ### Casa tradicional de una planta con patio privado y terreno en Baleizão, Alentejo
 
 179.000 € · Baleizão, Alentejo · 83 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-11-27
@@ -349,6 +373,14 @@ https://realhunt.co/es/deal/pt-alentejo-alcaria-ruiva-renovated-cottage-95k
 Esta casa tradicional de una planta en Baleizão, de estilo alentejano, está totalmente amueblada y lista para entrar a vivir. Tiene tres dormitorios y una sala de estar en un lado, y una cocina y un baño en el otro, con acceso independiente desde la calle en cada parte. Un patio privado separa las dos zonas y es fácil de mantener. La localidad está a unos 12 km de Beja, con un café y un pequeño supermercado, y Beja ofrece más tiendas, servicios y una playa fluvial en el interior. Precio 179.000 €, unos 2.157 €/m².
 
 https://realhunt.co/es/deal/pt-baleizao-traditional-alentejo-patio-house-179k
+
+### Casa de campo de 3 dormitorios con olivar en Pisco, Sardoal
+
+200.000 € · Pisco, Sardoal · 157 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+La vivienda de una sola planta tiene 3 dormitorios, 3 baños, un salón con chimenea y una cocina. La propiedad de 7.280 m² incluye 70 olivos maduros, árboles frutales, un pozo, una barbacoa, un horno tradicional y un garaje para dos coches. El tejado se renovó recientemente y las ventanas son nuevas; además, la propiedad tiene una licencia de Alojamiento Local activa y transferible. Sardoal está a 1,5 km, Abrantes a 15 km y Tomar a 30 minutos en coche. Precio 200.000 €, unos 1.274 €/m².
+
+https://realhunt.co/es/deal/pt-pisco-farmhouse-olive-grove-fruit-trees-200k
 
 ### Casa de granito completamente restaurada con jardín privado en Bravães, Ponte da Barca
 

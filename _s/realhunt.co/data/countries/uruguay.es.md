@@ -1,6 +1,6 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 10 de diciembre de 2026, RealHunt publica 11 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 11 casas es de 93.425 € (540 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 10 de diciembre de 2026, RealHunt publica 13 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 13 casas es de 133.264 € (547 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 10 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 11 |
-| Precio de salida mediano | 93.425 € |
-| Precio mediano por m² | 540 € (11 casas de superficie conocida) |
+| Casas en RealHunt | 13 |
+| Precio de salida mediano | 133.264 € |
+| Precio mediano por m² | 547 € (13 casas de superficie conocida) |
 | Superficie mediana | 173 m² |
 | La más barata y la más cara | 23.489 € · 186.300 € |
-| Nota RealHunt mediana (de 70 a 98) | 90 |
+| Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 5–8% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros en Uruguay, y tienen los mismos derechos de propiedad que los ciudadanos. |
 | Fecha de estas cifras | 10 de diciembre de 2026 |
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 11 casas, de mejor a peor nota
+## Las 13 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -118,3 +118,19 @@ https://realhunt.co/es/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k
 Se pide 205.000 dólares estadounidenses (alrededor de 186.300 €) por una casa de ladrillo de una planta de 113 m² en una parcela de 475 m² en Colonia del Sacramento, el antiguo pueblo portuario portugués frente a Buenos Aires. El anuncio la sitúa a 300 metros de la Rambla Costanera y a corta distancia del casco antiguo. Tiene tres dormitorios, dos baños completos, una cocina moderna abierta al salón y comedor, aire acondicionado en el salón y dormitorio principal, garaje y patio privado con barbacoa construida. El jardín trasero es amplio y verde. Se describe como en excelente estado y listo para vivir en él.
 
 https://realhunt.co/es/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k
+
+### Casa de 3 dormitorios con jardín y vistas a Villa Serrana en Lavalleja
+
+174.622 € · Villa Serrana, Lavalleja · 183 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
+
+La casa cuenta con salón-comedor con estufa de leña, cocina independiente y tres dormitorios. Tiene dos baños, uno de ellos en la habitación auxiliar. El jardín paisajístico de 2.000 m² ofrece sombra y vistas a Villa Serrana. Precio 174.622 €, unos 954 €/m².
+
+https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k
+
+### Casa de 1 dormitorio con piscina y amplio patio en Rivera, Rivera
+
+133.264 € · Rivera · 65 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+
+La casa tiene un dormitorio, una cocina con parrilla y un salón con estufa de leña. Según el anuncio, una habitación grande permitiría construir dos dormitorios más en el interior. En el exterior hay una piscina con cascada, un patio amplio, dos zonas de barbacoa y una despensa. Precio 133.264 €, unos 2.050 €/m².
+
+https://realhunt.co/es/deal/uy-rivera-house-pool-spacious-patio-133k

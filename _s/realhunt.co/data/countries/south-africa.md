@@ -1,6 +1,6 @@
 # Cheap homes in South Africa: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 5 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 5 homes is €42,947 (€303 per m², from the 5 homes with a known size); the cheapest costs €41,764 and the most expensive €85,423. With 5 homes this is a small sample, so the median for South Africa is a rough guide.
+On 10 December 2026, RealHunt lists 21 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 21 homes is €145,338 (€479 per m², from the 21 homes with a known size); the cheapest costs €41,764 and the most expensive €227,255.
 
 Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
-| Median asking price | €42,947 |
-| Median price per m² | €303 (5 homes with a known size) |
-| Median size | 141 m² |
-| Cheapest and most expensive | €41,764 · €85,423 |
-| Median RealHunt score (70 to 98) | 92 |
+| Homes on RealHunt | 21 |
+| Median asking price | €145,338 |
+| Median price per m² | €479 (21 homes with a known size) |
+| Median size | 240 m² |
+| Cheapest and most expensive | €41,764 · €227,255 |
+| Median RealHunt score (70 to 98) | 86 |
 | Date of these figures | 10 December 2026 |
 
-## The 5 homes, best score first
+## The 21 homes, best score first
 
 ### 3-bedroom house with fruit garden and views over Rocky Drift in White River
 
@@ -51,6 +51,54 @@ A family house on a spacious stand in Noycedale, Nigel. Laminate floors in the l
 
 https://realhunt.co/deal/za-noycedale-house-44k-suc4
 
+### 5-bedroom house with garden and pool in Brakpan, Gauteng
+
+€142,166 · Brakpan, Gauteng · 361 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-10
+
+The home has five bedrooms, three bathrooms, a study and several reception rooms. A separate one-bedroom flatlet has its own entrance, lounge, bathroom and kitchenette. The covered patio overlooks the garden and pool, and the property also has four remote-control garages, a greenhouse and an irrigation system. Asking €142,166, about €394/m².
+
+https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k
+
+### 5-bedroom house with pool and extensive gardens in Sandton, Gauteng
+
+€145,338 · Sandton, Gauteng · 400 m² · 5 bedrooms · RealHunt score 89 · added 2026-12-10
+
+The house has five bedrooms, two bathrooms in the main home, and a separate staff bathroom. Living spaces include a formal lounge, dining room, and family room, alongside a kitchen with a breakfast nook and separate scullery. Outside, the extensive gardens include a swimming pool with a safety net, and the outbuildings include a double garage, laundry, storage room, and staff quarters. It is close to places of worship and schools, with access to Woodmead, Sandton City, Marlboro Gautrain station, and the main highways. Asking €145,338, about €363/m².
+
+https://realhunt.co/deal/za-sandton-five-bedroom-house-pool-gardens-145k
+
+### 5-bedroom family house with pool and garden in Klerksdorp, North West
+
+€79,011 · Klerksdorp, North West · 272 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-10
+
+This house has 5 bedrooms and 3 bathrooms, including 2 en-suites. The open-plan dining area and TV lounge with a fireplace flow to an enclosed entertainment patio with a built-in braai. The patio overlooks a swimming pool and landscaped garden with a sprinkler system. There are two automated garages, two net-covered carports and additional parking. Asking €79,011, about €290/m².
+
+https://realhunt.co/deal/za-klerksdorp-family-house-pool-garden-79k
+
+### 3-bedroom house with dam views and balconies in Bronkhorstspruit, Gauteng
+
+€114,949 · Bronkhorstspruit, Gauteng · 240 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-10
+
+This triple-storey house has three bedrooms, three bathrooms, an open-plan kitchen and lounge, and a double garage. Balconies on the second and third floors offer views of the dam and sunsets. The estate has boat-launch facilities, braai areas and a swimming pool. Bronkhorstspruit is a 15-minute drive away. Asking €114,949, about €479/m².
+
+https://realhunt.co/deal/za-bronkhorstspruit-three-bedroom-dam-view-house-115k
+
+### 3-bedroom family house with garden and balcony in Pretoria, Gauteng
+
+€153,212 · Pretoria, Gauteng · 320 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-10
+
+This 320 m² house has three bedrooms, two bathrooms, a formal lounge, a TV room and an open-plan dining area. The garden has a sprinkler system, and the main bedroom opens onto a balcony overlooking it. The home is described as being in great condition, and the estate has a shared swimming pool, clubhouse and tennis court. Asking €153,212, about €479/m².
+
+https://realhunt.co/deal/za-pretoria-family-house-garden-balcony-153k
+
+### 4-bedroom family house with garden and braai room in Kempton Park, Gauteng
+
+€211,136 · Kempton Park, Gauteng · 641 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-10
+
+The house has four bedrooms, three bathrooms, a study, and an upstairs pajama lounge. It features an enclosed braai room, an open-plan kitchen, and a lush established garden with space for a swimming pool. Two automated garages and parking for approximately four vehicles are provided. The solar system includes 13 panels, an 8 kW hybrid inverter, and a 10 kW lithium battery. Asking €211,136, about €704/m².
+
+https://realhunt.co/deal/za-kempton-park-family-house-garden-braai-room-211k
+
 ### Move-in ready 2-bedroom cottage with garage and beach access in Gansbaai, Western Cape
 
 €85,423 · Gansbaai, Western Cape · 91 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-28
@@ -58,3 +106,83 @@ https://realhunt.co/deal/za-noycedale-house-44k-suc4
 This move-in ready cottage has two bedrooms, one bathroom and an open-plan living area. The modern kitchen has a gas stove and a breakfast nook, and there is a laundry area. Outside, there is a small front garden, a terrace, a patio and an extra-length garage, on 292 sq ft of land. A direct walkway gives access to the beach shoreline. It has pre-paid electricity and is fibre-ready. Asking €85,423, about €939/m².
 
 https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k
+
+### 3-bedroom house with pool and Lowveld views in Nelspruit, Mpumalanga
+
+€125,783 · Nelspruit, Mpumalanga · 288 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-10
+
+This neat, spotless home has three bedrooms and two full bathrooms, including an en-suite. The open-plan kitchen has granite tops, a separate scullery and a walk-in pantry. A living area with a built-in braai opens through stacking windows to views of the Lowveld, and the bar and braai area is next to the pool. Asking €125,783, about €437/m².
+
+https://realhunt.co/deal/za-nelspruit-house-pool-lowveld-views-126k
+
+### 3-bedroom contemporary house with patio and pool in Boksburg, Gauteng
+
+€169,067 · Boksburg, Gauteng · 350 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-10
+
+This double-storey home has 3 bedrooms, 2 bathrooms, a guest toilet and an upstairs landing used as a study area. Its open-plan living and dining areas connect to a kitchen with marble countertops and a separate scullery. The outdoor area has a covered patio, built-in braai, garden and swimming pool. The property also includes a double automated garage and is described as immaculate. Asking €169,067, about €483/m².
+
+https://realhunt.co/deal/za-boksburg-contemporary-house-patio-pool-169k
+
+### 3-bedroom architect-designed house with pool and green-belt views in Randburg, Gauteng
+
+€145,311 · Randburg, Gauteng · 209 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-10
+
+This architect-designed house has three bedrooms, two bathrooms and an additional versatile room beside the living area. Its open-plan lounge and dining area connect to a covered patio and an entertainment deck overlooking the swimming pool. The bedrooms have elevated views, and the main bedroom looks out over the neighbouring green belt. Asking €145,311, about €695/m².
+
+https://realhunt.co/deal/za-randburg-architect-designed-house-pool-green-belt-145k
+
+### 4-bedroom rustic house with pool and gardens in Klerksdorp, North West
+
+€158,497 · Klerksdorp, North West · 647 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-10
+
+The 647 m² house has four bedrooms, three bathrooms, two living areas and two dining rooms. The main suite includes a private lounge and study, and the home also has a separate workroom and flat. Outdoor features include established gardens, a courtyard, a swimming pool, covered entertainment areas and braai facilities. There are two lock-up garages and undercover parking for six additional vehicles. Asking €158,497, about €245/m².
+
+https://realhunt.co/deal/za-klerksdorp-rustic-house-pool-gardens-158k
+
+### 3-bedroom house with garden and indoor patio in Centurion, Gauteng
+
+€188,146 · Centurion, Gauteng · 214 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-10
+
+This single-level home has three bedrooms, an en-suite bathroom and a separate bathroom shared by bedrooms 2 and 3. Its open-plan lounge and dining area connect to an indoor patio, and the kitchen has a gas stove and separate scullery. There is also an outdoor entertainment area, a garden and a double garage. Asking €188,146, about €879/m².
+
+https://realhunt.co/deal/za-centurion-house-garden-indoor-patio-188k
+
+### 4-bedroom house with pool and two granny flats in Boksburg, Gauteng
+
+€200,302 · Boksburg, Gauteng · 336 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-10
+
+The home has four bedrooms, three bathrooms, a study and a separate family room. Two granny flats provide additional living space, and the main house has a kitchen with granite countertops. Outside, there is a swimming pool, a lapa with built-in braai, a sauna and a jacuzzi. Asking €200,302, about €596/m².
+
+https://realhunt.co/deal/za-boksburg-house-pool-granny-flats-boksburg-200k
+
+### 4-bedroom character house with pool and flatlet in Gqeberha, Eastern Cape
+
+€227,255 · Gqeberha, Eastern Cape · 412 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-10
+
+The house has four bedrooms, a lounge with a fireplace, a sunroom, a TV room, a dining room, and an upstairs study. Its patio has an outdoor braai, and the property also includes a swimming pool and double garage. A fully renovated flatlet has its own lounge, kitchen, bedroom, and bathroom. The home is within walking distance of the beach and local schools, and close to Boardwalk Mall. Asking €227,255, about €552/m².
+
+https://realhunt.co/deal/za-gqeberha-character-house-pool-flatlet-227k
+
+### 3-bedroom house with pool and courtyard in Centurion, Gauteng
+
+€192,902 · Centurion, Gauteng · 200 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-10
+
+This single-level home has three bedrooms, each with an en-suite bathroom, plus a flexible fourth bedroom or staff suite with its own bathroom. The open-plan living area has exposed roof trusses, a fireplace and a kitchen with a large SMEG oven. Doors open onto a central courtyard with a pool and built-in braai, while the property also has a garden, a separate boma and a double garage. Solar panels, battery backup and a 5 kW inverter are included. Asking €192,902, about €965/m².
+
+https://realhunt.co/deal/za-centurion-house-pool-central-courtyard-193k
+
+### 3-bedroom contemporary house with garden and plunge pool in Milnerton, Western Cape
+
+€198,188 · Milnerton, Western Cape · 117 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-10
+
+The house has three bedrooms, two bathrooms and a split-level lounge and games area. Stacking doors open to a covered patio with a built-in braai, decking, a plunge pool and a private garden. It also has a double garage, security features and a JoJo tank. The beach and Milnerton Golf Club are five minutes away, and Mediclinic is three minutes away. Asking €198,188, about €1,694/m².
+
+https://realhunt.co/deal/za-milnerton-contemporary-house-garden-plunge-pool-198k
+
+### 3-bedroom house with pool and mountain views in Cape Town, Western Cape
+
+€158,550 · Cape Town, Western Cape · 69 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-10
+
+This home has three bedrooms, two bathrooms and a functional kitchen. The 325 m² corner plot includes a swimming pool, a braai area and a private courtyard off the main bedroom. It also has mountain views, a single garage and two additional secure parking bays. Asking €158,550, about €2,298/m².
+
+https://realhunt.co/deal/za-cape-town-house-pool-mountain-views-159k

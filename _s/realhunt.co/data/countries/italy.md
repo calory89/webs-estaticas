@@ -1,6 +1,6 @@
 # Cheap homes in Italy: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 108 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 108 homes is €97,000 (€1,138 per m², from the 90 homes with a known size); the cheapest costs €12,000 and the most expensive €215,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 10 December 2026, RealHunt lists 114 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 114 homes is €100,000 (€1,150 per m², from the 96 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/italy · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 108 |
-| Median asking price | €97,000 |
-| Median price per m² | €1,138 (90 homes with a known size) |
+| Homes on RealHunt | 114 |
+| Median asking price | €100,000 |
+| Median price per m² | €1,150 (96 homes with a known size) |
 | Median size | 86 m² |
-| Cheapest and most expensive | €12,000 · €215,000 |
+| Cheapest and most expensive | €12,000 · €220,000 |
 | Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 4–15% of the price (as of 2026) |
 | Can foreigners buy? | Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify). |
@@ -43,7 +43,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/italy
 
-## The 108 homes, best score first
+## The 114 homes, best score first
 
 ### Four-level village house with sea and mountain views in Sangineto, Calabria
 
@@ -549,6 +549,14 @@ Renovated traditional stone house with two independent apartments, each with its
 
 https://realhunt.co/deal/it-petacciato-renovated-stone-house-independent-apartments-119k
 
+### 3-bedroom country house with enclosed garden in Città di Castello, Perugia
+
+€130,000 · Città di Castello, Perugia · 130 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-10
+
+This approximately 130 m² country house has three bedrooms, a bathroom, a fully equipped kitchen and a living room with a traditional fireplace. It sits in a fully enclosed private garden of about 2,000 m², with vehicle and pedestrian gates and a private well. The property is ready to move into and is about 10 km from the centre of Città di Castello. Asking €130,000, about €1,000/m².
+
+https://realhunt.co/deal/it-citta-di-castello-country-house-enclosed-garden-130k
+
 ### Renovated 2-bedroom tower house with panoramic views in Sinalunga, Tuscany
 
 €140,000 · Sinalunga, Tuscany · 120 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-27
@@ -677,6 +685,22 @@ Built in 2000 and in good condition, this end-of-terrace villa offers about 154 
 
 https://realhunt.co/deal/it-montefollonico-end-terrace-villa-garden-views-178k
 
+### 2-bedroom rustic cottage with garden and private pool in Coreglia Antelminelli, Lucca
+
+€100,000 · Coreglia Antelminelli, Lucca · 77 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-10
+
+This 77 m² rustic cottage has 4 rooms and 2 bedrooms. It has a well-maintained, level garden, a private swimming pool and a plot of approximately 600 m². The property is ready to move into and has previously been rented to holidaymakers. The nearest village, with a grocery shop, pharmacy and other amenities, is a few minutes away by car. Asking €100,000, about €1,299/m².
+
+https://realhunt.co/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-100k
+
+### 1-bedroom restored trullo house with courtyard in Ostuni, Brindisi
+
+€110,000 · Ostuni, Brindisi · 80 m² · 1 bedrooms · RealHunt score 79 · added 2026-12-10
+
+This furnished trullo has a large living room, kitchen, a double-bed alcove and a smaller alcove with a sofa bed. It has one bathroom with a shower and a pellet stove for use in winter. The property includes a courtyard and about 5,000 m² of land. Asking €110,000, about €1,375/m².
+
+https://realhunt.co/deal/it-ostuni-restored-trullo-courtyard-house-110k
+
 ### Detached town house with three en-suite bedrooms in old Iglesias, Sardinia
 
 €155,000 · Iglesias, Sardinia · 104 m² · 3 bedrooms · RealHunt score 79 · added 2026-11-20
@@ -700,6 +724,14 @@ https://realhunt.co/deal/it-rocchetta-di-fazio-restored-14th-century-stone-house
 A solid stone house of about 145 m² on three floors, listed in good structural condition. The ground floor has a large beamed living room with a fireplace and a kitchen corner, plus a bathroom. Upstairs are two bedrooms and two more bathrooms. The lower floor has two extra rooms with windows and their own outside door, useful as a studio or workshop. A separate woodshed and a lawned garden come with it. The bright, clean photos show tidy terracotta floors and wooden ceilings. Asking €165,000, about €1,140 per m².
 
 https://realhunt.co/deal/it-chiusi-della-verna-stone-country-house-garden-165k
+
+### 2-bedroom stone farmhouse with garden and hillside views in Montegabbione, Terni
+
+€220,000 · Montegabbione, Terni, Umbria · 117 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-10
+
+This stone farmhouse has a 117 sqm living floor with two bedrooms, one bathroom, a living and dining area, and a kitchen. It also has a terrace, a glazed porch, a private garden, a small olive grove and a separate woodland plot on approximately 1.9 hectares of land. The property is in good condition and has panoramic views over the Umbrian hills. Orvieto, Lake Trasimeno and the Val d’Orcia are reachable from the property. Asking €220,000, about €1,880/m².
+
+https://realhunt.co/deal/it-montegabbione-stone-farmhouse-olive-grove-hills-220k
 
 ### Ground-floor flat with a 225 m2 south-facing garden in Savignone, Liguria
 
@@ -740,6 +772,14 @@ https://realhunt.co/deal/it-umbria-gubbio-stone-farmhouse-3-hectares-148k
 Built in 1940 and completely renovated, this two-level independent house has two bedrooms and an equipped kitchen. Its large terrace overlooks the historic area of Ostuni, offers a sea view and has outdoor lighting. The home has air conditioning, electric heating and built-in wardrobes, and new wooden frames on the ground floor. It sits in the heart of Ostuni, within walking distance of major services in the historic centre and the newer part of town. Asking €170,000, about €2,125/m².
 
 https://realhunt.co/deal/it-ostuni-renovated-terrace-views-house-170k
+
+### 2-bedroom villa with garden in Avetrana, Taranto
+
+€175,000 · Avetrana, Taranto · 100 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-10
+
+This 100 m² villa has two bedrooms, two bathrooms, a living room with a fireplace and an open kitchen. A 300 m² garden with ornamental plants and fruit trees surrounds the home on three sides. Built in 2006, it is in good condition and is 5 km from the beaches of Salento. Asking €175,000, about €1,750/m².
+
+https://realhunt.co/deal/it-avetrana-villa-garden-salento-175k
 
 ### Furnished 2-bedroom townhouse with garden and pool in Trinità d'Agultu e Vignola, Sardinia
 
@@ -828,6 +868,14 @@ https://realhunt.co/deal/it-raggiolo-renovated-townhouse-fireplace-valley-views-
 The trullo has been renovated with care and is in excellent condition, ready to live in or for investment. It has one bedroom, a corner kitchen, a living room and a finely furnished bathroom, with 75 m2 of commercial area. A fireplace, a private garden on 1,900 m2 of land, heating, air conditioning and a solar thermal system provide year-round comfort. A water cistern of 140 to 160 quintals, an intercom with video entry and external cameras complete the home. Asking €189,000, about €2,520/m².
 
 https://realhunt.co/deal/it-ostuni-restored-trullo-fireplace-garden-189k
+
+### 2-bedroom country house with terraces and sea views in Stazzema, Lucca
+
+€190,000 · Stazzema, Lucca · 89 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-10
+
+This A3-rated, 4-room house has 89 m² of living space and a south-facing aspect. It sits among mountain scenery with distant sea views and is surrounded by approximately 7,800 m² of terraced land, with olive and fruit trees. Spacious terraces, photovoltaic panels and underfloor heating powered by a heat pump are among its features. The final approximately 500 metres of the access road are suitable only for small vehicles or travel on foot, and there is no parking directly at the house. Asking €190,000, about €2,135/m².
+
+https://realhunt.co/deal/it-stazzema-country-house-terraces-sea-views-190k
 
 ### Renovated 3-bedroom stone chalet with fireplace and land in San Romano in Garfagnana, Tuscany
 
