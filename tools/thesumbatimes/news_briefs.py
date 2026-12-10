@@ -3,6 +3,186 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'business',
+ 'slug': 'east-sumba-seaweed-target-39700-tonnes-2027-ped-kupang-meeting',
+ 'slugs': {'es': 'sumba-oriental-meta-39700-toneladas-algas-2027-reunion-kupang',
+           'id': 'sumba-timur-target-39700-ton-rumput-laut-2027-rakor-kupang'},
+ 'date': '2026-12-11',
+ 'time': '06:00',
+ 'dateline': 'KUPANG',
+ 'kind': 'brief',
+ 'top': True,
+ 'image': {'ai': False,
+           'credit': '06Ivonne',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:A_view_from_Walakeri_Beach.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: mangroves and a low-tide flat at Walakeri Beach, East Sumba. It does not show seaweed farms or '
+                             'the meeting. Photo: 06Ivonne, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: manglares y marea baja en la playa de Walakeri, en Sumba Oriental. No muestra cultivos de '
+                             'algas ni la reunión. Foto: 06Ivonne, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: bakau dan hamparan pantai saat surut di Pantai Walakeri, Sumba Timur. Foto ini tidak menunjukkan '
+                             'budidaya rumput laut atau rapat. Foto: 06Ivonne, CC BY-SA 4.0.'}},
+ 'keywords': {'en': ['East Sumba seaweed',
+                     'Sumba seaweed target 2027',
+                     'Sumba Timur rumput laut',
+                     'seaweed farming Indonesia NTT',
+                     'East Sumba economy'],
+              'es': ['algas Sumba Oriental',
+                     'meta de algas Sumba 2027',
+                     'cultivo de algas Indonesia',
+                     'economía de Sumba Oriental',
+                     'Sumba Oriental regente'],
+              'id': ['rumput laut Sumba Timur',
+                     'target rumput laut 2027',
+                     'PED rumput laut NTT',
+                     'budidaya rumput laut Sumba',
+                     'ekonomi Sumba Timur']},
+ 'en': {'title': 'East Sumba sets 39,700-tonne seaweed target for 2027',
+        'dek': 'Regent Umbu Lili Pekuwali outlined three ways to align planning, budgets and programmes at a Kupang meeting facilitated by '
+               'OJK.',
+        'answer': "East Sumba's regent, Umbu Lili Pekuwali, set out three strategies (aligned planning, budgets and programmes) at a "
+                  'seaweed coordination meeting in Kupang on 9 December 2026, Waingapu.Com reported. The production target is 39,700 '
+                  'tonnes by 2027; the report gives no hectares, prices, budget or timetable.',
+        'keys': ['Meeting on Wednesday 9 December 2026 at Hotel Harper, Kupang, facilitated by OJK for NTT, on the seaweed cooperation '
+                 'agreement under the PED programme.',
+                 'Three strategies: align planning, align budgets, integrate programme delivery across sectors.',
+                 "Target: 39,700 tonnes of seaweed by 2027, tied to the regency's Renstra and RPJMD.",
+                 'No hectares, farmer numbers, prices, budget amounts or timetable were reported.',
+                 'Single-outlet report: Waingapu.Com, 10 December 2026.'],
+        'visitors': 'No effect on travel plans. This is a policy item about an industry on the East Sumba coast; no tourism measures were '
+                    'announced.',
+        'body': '<p>East Sumba wants to raise seaweed output to 39,700 tonnes by 2027 and has set out three ways to get there. Regent Umbu '
+                'Lili Pekuwali presented them at a coordination meeting in Kupang on Wednesday 9 December 2026, according to Waingapu.Com '
+                'on 10 December. The report does not say whether the target is wet or dry weight, or what output is now.</p><h2>What the '
+                'regent proposed</h2><p>The meeting followed up a cooperation agreement (PKS) under the Regional Economic Development '
+                'Programme (PED, Program Pengembangan Ekonomi Daerah) for seaweed, and was held at Hotel Harper in Kupang. The Financial '
+                'Services Authority (OJK) for East Nusa Tenggara (NTT) facilitated it, the report says. Umbu Lili Pekuwali argued that '
+                'raising production depends on more than coastal farmers alone, and named three strategies.</p><p>First, align planning: '
+                'regional government units fit their development plans together so that every programme and activity serves seaweed, which '
+                "becomes a shared regional priority and not one agency's job. Second, align budgeting: funding from several sectors is "
+                'directed at seaweed needs so that programmes work and reach coastal communities directly. Third, integrate delivery: '
+                'cross-sector activities support each other within one development ecosystem, from raising production to adding economic '
+                'value to the crop.</p><h2>The 39,700-tonne target</h2><p>Waingapu.Com reports a production target of 39,700 tonnes of '
+                "seaweed by 2027, tied to the regency's strategic plan (Renstra) and medium-term development plan (RPJMD). The meeting "
+                "also covered how the cooperation will be carried out, the obstacles seaweed businesses face and each party's readiness to "
+                'help. The report gives no hectares, number of farmers or villages, prices, budget amounts, timetable or named '
+                'responsibilities, and OJK is the only partner it names. This is one outlet; we have not found a second report of the '
+                'meeting.</p><h2>Context on the coast</h2><p>Seaweed is one of several coastal and port-linked economic themes in the '
+                'regency. See our reports on the <a '
+                'href="/en/business/salura-island-jetty-rp50-billion-east-sumba-regent-visit-2026/">Salura island jetty repair</a> and on '
+                'the governor\'s <a href="/en/business/waingapu-port-direct-export-shrimp-sugar-governor-visit-2026/">inspection of '
+                'Waingapu port for shrimp and sugar exports</a>.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p>Visitors: nothing changes for travel. The report is about an industry on the coast and names no tourism '
+                'measures. Residents: coastal communities are the stated beneficiaries, but no funding, dates or farmer numbers were '
+                'announced. Investors: 39,700 tonnes is a government target, not a forecast, and without hectares, prices or budget it '
+                'cannot yet be turned into a business case. The second strategy, aligning budgets, is the one to watch in regional '
+                'spending plans.</p>',
+        'faq': [["What is East Sumba's seaweed production target?",
+                 '39,700 tonnes by 2027, according to Waingapu.Com on 10 December 2026. The report does not say whether this is wet or dry '
+                 'weight.'],
+                ['Who presented the East Sumba seaweed plan?',
+                 'Regent Umbu Lili Pekuwali, at a coordination meeting in Kupang on 9 December 2026 under the PED programme, facilitated '
+                 'by OJK for NTT.']]},
+ 'es': {'title': 'Sumba Oriental fija una meta de 39.700 toneladas de algas para 2027',
+        'dek': 'El regente Umbu Lili Pekuwali expuso en Kupang tres vías para alinear planes, presupuestos y programas, con la OJK como '
+               'facilitadora.',
+        'answer': 'El regente de Sumba Oriental, Umbu Lili Pekuwali, expuso tres estrategias (planes, presupuestos y programas alineados) '
+                  'en una reunión sobre algas en Kupang el 9 de diciembre de 2026, informó Waingapu.Com. La meta de producción es de '
+                  '39.700 toneladas en 2027; la noticia no da hectáreas, precios, presupuesto ni calendario.',
+        'keys': ['Reunión el miércoles 9 de diciembre de 2026 en el Hotel Harper de Kupang, facilitada por la OJK de NTT, sobre el acuerdo '
+                 'de cooperación de algas del programa PED.',
+                 'Tres estrategias: alinear la planificación, alinear los presupuestos e integrar la ejecución de programas entre '
+                 'sectores.',
+                 'Meta: 39.700 toneladas de algas en 2027, vinculada al Renstra y al RPJMD de la regencia.',
+                 'No se informó de hectáreas, número de cultivadores, precios, importes ni calendario.',
+                 'Informa un solo medio: Waingapu.Com, 10 de diciembre de 2026.'],
+        'visitors': 'No afecta a los planes de viaje. Es una noticia de política sobre una industria de la costa de Sumba Oriental; no se '
+                    'anunciaron medidas turísticas.',
+        'body': '<p>Sumba Oriental quiere elevar la producción de algas a 39.700 toneladas en 2027 y ha fijado tres vías para lograrlo. El '
+                'regente Umbu Lili Pekuwali las presentó en una reunión de coordinación en Kupang el miércoles 9 de diciembre de 2026, '
+                'según Waingapu.Com el 10 de diciembre. La noticia no aclara si la meta se mide en peso húmedo o seco, ni cuál es la '
+                'producción actual.</p><h2>Qué propuso el regente</h2><p>La reunión dio seguimiento a un acuerdo de cooperación (PKS) del '
+                'Programa de Desarrollo Económico Regional (PED, Program Pengembangan Ekonomi Daerah) para las algas y se celebró en el '
+                'Hotel Harper de Kupang. Según la crónica, la facilitó la Autoridad de Servicios Financieros (OJK) de Nusa Tenggara '
+                'Oriental (NTT). Umbu Lili Pekuwali sostuvo que subir la producción no depende solo de los cultivadores de la costa y '
+                'enumeró tres estrategias.</p><p>Primera, alinear la planificación: las unidades del gobierno regional ajustan sus planes '
+                'de desarrollo para que todos los programas y actividades sirvan a las algas, que pasan a ser una prioridad compartida y '
+                'no tarea de un solo organismo. Segunda, alinear el presupuesto: la financiación de varios sectores se dirige a las '
+                'necesidades de las algas para que los programas funcionen y lleguen directamente a las comunidades costeras. Tercera, '
+                'integrar la ejecución: las actividades de distintos sectores se refuerzan dentro de un mismo ecosistema de desarrollo, '
+                'desde subir la producción hasta dar más valor económico al cultivo.</p><h2>La meta de 39.700 '
+                'toneladas</h2><p>Waingapu.Com informa de una meta de producción de 39.700 toneladas de algas en 2027, vinculada al plan '
+                'estratégico (Renstra) y al plan de desarrollo a medio plazo (RPJMD) de la regencia. La reunión trató además cómo se '
+                'aplicará la cooperación, los obstáculos de las empresas de algas y la disposición de cada parte a apoyar. La noticia no '
+                'da hectáreas, número de cultivadores o aldeas, precios, importes presupuestarios, calendario ni responsables concretos, y '
+                'la OJK es el único socio que cita. Es un solo medio: no hemos encontrado otra crónica de la reunión.</p><h2>Contexto en '
+                'la costa</h2><p>Las algas son uno de los temas económicos de costa y puerto de la regencia. Lee también nuestras noticias '
+                'sobre la <a href="/es/business/embarcadero-isla-salura-50000-millones-rupias-regente-sumba-oriental-2026/">reparación del '
+                'embarcadero de la isla Salura</a> y sobre la <a '
+                'href="/es/business/puerto-waingapu-exportacion-directa-camarones-azucar-gobernador-ntt-2026/">inspección del gobernador '
+                'al puerto de Waingapu para exportar camarones y azúcar</a>.</p><h2>Qué significa para visitantes, residentes e '
+                'inversores</h2><p>Visitantes: no cambia nada para viajar. La noticia trata de una industria de la costa y no cita medidas '
+                'turísticas. Residentes: las comunidades costeras son las beneficiarias declaradas, pero no se anunció financiación, '
+                'fechas ni número de cultivadores. Inversores: 39.700 toneladas es un objetivo del gobierno, no una previsión, y sin '
+                'hectáreas, precios ni presupuesto aún no sirve para un plan de negocio. La segunda estrategia, alinear los presupuestos, '
+                'es la que conviene seguir en los planes de gasto regionales.</p>',
+        'faq': [['¿Cuál es la meta de producción de algas de Sumba Oriental?',
+                 '39.700 toneladas en 2027, según Waingapu.Com el 10 de diciembre de 2026. La noticia no aclara si es peso húmedo o seco.'],
+                ['¿Quién presentó el plan de algas de Sumba Oriental?',
+                 'El regente Umbu Lili Pekuwali, en una reunión de coordinación en Kupang el 9 de diciembre de 2026 dentro del programa '
+                 'PED, facilitada por la OJK de NTT.']]},
+ 'id': {'title': 'Sumba Timur targetkan 39.700 ton rumput laut pada 2027',
+        'dek': 'Bupati Umbu Lili Pekuwali memaparkan tiga strategi penyelarasan rencana, anggaran, dan program dalam rapat di Kupang yang '
+               'difasilitasi OJK.',
+        'answer': 'Bupati Sumba Timur Umbu Lili Pekuwali memaparkan tiga strategi (penyelarasan perencanaan, penganggaran, dan program) '
+                  'dalam rapat koordinasi rumput laut di Kupang pada 9 Desember 2026, lapor Waingapu.Com. Target produksinya 39.700 ton '
+                  'pada 2027; laporan tidak memuat luas lahan, harga, anggaran, atau jadwal.',
+        'keys': ['Rapat Rabu, 9 Desember 2026 di Hotel Harper, Kupang, difasilitasi OJK Provinsi NTT, menindaklanjuti PKS rumput laut '
+                 'dalam program PED.',
+                 'Tiga strategi: penyelarasan perencanaan, penyelarasan penganggaran, dan integrasi pelaksanaan program lintas sektor.',
+                 'Target: 39.700 ton rumput laut pada 2027, selaras dengan Renstra dan RPJMD kabupaten.',
+                 'Tidak dilaporkan luas lahan, jumlah pembudidaya, harga, nilai anggaran, maupun jadwal.',
+                 'Dilaporkan satu media: Waingapu.Com, 10 Desember 2026.'],
+        'visitors': 'Tidak memengaruhi rencana perjalanan. Ini kabar kebijakan tentang industri di pesisir Sumba Timur; tidak ada langkah '
+                    'pariwisata yang diumumkan.',
+        'body': '<p>Kabupaten Sumba Timur menargetkan produksi rumput laut mencapai 39.700 ton pada 2027 dan menyiapkan tiga strategi '
+                'untuk mencapainya. Bupati Umbu Lili Pekuwali memaparkannya dalam rapat koordinasi di Kupang pada Rabu, 9 Desember 2026, '
+                'menurut Waingapu.Com pada 10 Desember. Laporan itu tidak menyebut apakah target dihitung dalam bobot basah atau kering, '
+                'maupun besar produksi saat ini.</p><h2>Apa yang disampaikan bupati</h2><p>Rapat itu menindaklanjuti perjanjian kerja sama '
+                '(PKS) Program Pengembangan Ekonomi Daerah (PED) komoditas rumput laut dan digelar di Hotel Harper, Kupang. Menurut '
+                'laporan tersebut, rapat difasilitasi Otoritas Jasa Keuangan (OJK) Provinsi Nusa Tenggara Timur (NTT). Umbu Lili Pekuwali '
+                'menegaskan bahwa peningkatan produksi tidak hanya bergantung pada pembudidaya di pesisir, lalu menyebut tiga '
+                'strategi.</p><p>Pertama, penyelarasan perencanaan: perangkat daerah menyesuaikan rencana pembangunan mereka agar seluruh '
+                'program dan kegiatan mendukung rumput laut, yang menjadi prioritas bersama daerah dan bukan tugas satu instansi. Kedua, '
+                'penyelarasan penganggaran: dana dari berbagai sektor diarahkan pada kebutuhan pengembangan rumput laut agar program '
+                'berjalan efektif dan langsung dirasakan masyarakat pesisir. Ketiga, integrasi pelaksanaan program: kegiatan lintas sektor '
+                'saling menguatkan dalam satu ekosistem pembangunan, dari peningkatan produksi hingga penguatan nilai ekonomi '
+                'komoditas.</p><h2>Target 39.700 ton</h2><p>Waingapu.Com melaporkan target produksi 39.700 ton rumput laut pada 2027 yang '
+                'diselaraskan dengan rencana strategis (Renstra) dan rencana pembangunan jangka menengah daerah (RPJMD) kabupaten. Rapat '
+                'juga membahas pelaksanaan kerja sama, kendala yang dihadapi pelaku usaha rumput laut, serta kesiapan setiap pihak untuk '
+                'mendukung. Laporan itu tidak memuat luas lahan, jumlah pembudidaya atau desa, harga, nilai anggaran, jadwal, maupun '
+                'penanggung jawab, dan OJK adalah satu-satunya mitra yang disebut. Ini baru satu media; kami belum menemukan laporan kedua '
+                'tentang rapat tersebut.</p><h2>Konteks pesisir</h2><p>Rumput laut adalah salah satu tema ekonomi pesisir dan pelabuhan di '
+                'kabupaten ini. Baca juga laporan kami tentang <a '
+                'href="/id/business/dermaga-pulau-salura-rp50-miliar-bupati-sumba-timur-2026/">perbaikan dermaga Pulau Salura</a> dan <a '
+                'href="/id/business/pelabuhan-waingapu-ekspor-langsung-udang-gula-gubernur-ntt-2026/">peninjauan gubernur ke Pelabuhan '
+                'Waingapu untuk ekspor udang dan gula</a>.</p><h2>Apa artinya bagi wisatawan, penduduk, dan investor</h2><p>Wisatawan: '
+                'perjalanan Anda tidak terpengaruh. Laporan ini tentang industri pesisir dan tidak menyebut langkah pariwisata. Penduduk: '
+                'masyarakat pesisir disebut sebagai penerima manfaat, tetapi belum ada dana, tanggal, atau jumlah pembudidaya yang '
+                'diumumkan. Investor: 39.700 ton adalah target pemerintah, bukan perkiraan, dan tanpa luas lahan, harga, atau anggaran '
+                'belum bisa dijadikan dasar rencana bisnis. Strategi kedua, penyelarasan anggaran, patut dipantau dalam rencana belanja '
+                'daerah.</p>',
+        'faq': [['Berapa target produksi rumput laut Sumba Timur?',
+                 '39.700 ton pada 2027, menurut Waingapu.Com pada 10 Desember 2026. Laporan tidak menyebut apakah itu bobot basah atau '
+                 'kering.'],
+                ['Siapa yang memaparkan rencana rumput laut Sumba Timur?',
+                 'Bupati Umbu Lili Pekuwali, dalam rapat koordinasi di Kupang pada 9 Desember 2026 dalam program PED, difasilitasi OJK '
+                 'Provinsi NTT.']]},
+ 'sources': [['Waingapu.Com: Bukan Sekadar Kejar Produksi, Bupati Sumba Timur Siapkan Tiga Strategi Pengembangan Rumput Laut (10 Dec 2026)',
+              'https://www.waingapu.com/bukan-sekadar-kejar-produksi-bupati-sumba-timur-siapkan-tiga-strategi-pengembangan-rumput-laut/']]},
 {'section': 'travel',
  'slug': 'batik-air-surabaya-tambolaka-direct-flight-15-january-2027',
  'slugs': {'es': 'batik-air-vuelo-directo-surabaya-tambolaka-15-enero-2027',
@@ -11,7 +191,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'TAMBOLAKA',
  'kind': 'brief',
- 'top': True,
  'image': {'ai': False,
            'credit': 'Zahrasrtn',
            'license': 'CC BY-SA 4.0',
