@@ -1,6 +1,6 @@
 Title: Apartments for sale in Mexico (7, from €50,575) · RealHunt
 URL: https://realhunt.co/homes/mexico
-Updated: 2026-12-09
+Updated: 2026-12-10
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Apartments for sale in Mexico
@@ -11,9 +11,9 @@ List last changed 5 October 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 77 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
-- [Cheapest€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 77 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cuautlancingo-68984)
-- [Most space for the money€70,8052-bed house in Tonalá, JaliscoTonalá, Jalisco65 m² · 2 bed · €1,089/m² · 77 days on RealHunt](https://realhunt.co/deal/tonala-70805)
+- [Best score€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 78 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
+- [Cheapest€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 78 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cuautlancingo-68984)
+- [Most space for the money€70,8052-bed house in Tonalá, JaliscoTonalá, Jalisco65 m² · 2 bed · €1,089/m² · 78 days on RealHunt](https://realhunt.co/deal/tonala-70805)
 
 RealHunt lists 7 apartments for sale in Mexico today, priced from €50,575 to €98,621. The cheapest costs €50,575: [2-bed apartment in San Pedro Tlaquepaque, Jalisco](https://realhunt.co/deal/san-pedro-tlaquepaque-50575), in San Pedro Tlaquepaque (49 m², 2 bedrooms). The median price is €83,298 (€1,108/m²), against €99,900 (€909/m²) for the 1641 homes on RealHunt in 39 countries.
 Can you buy here? Read this first
@@ -45,7 +45,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 9 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 10 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -53,13 +53,13 @@ Data of 9 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/mexico/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Mexico)
 
-- [Score 93€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 77 days on RealHuntCommunity fee not stated49 m², 2 bed.](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
-- [Score 89€70,8052-bed house in Tonalá, JaliscoTonalá, Jalisco65 m² · 2 bed · €1,089/m² · 77 days on RealHunt65 m², 2 bed.](https://realhunt.co/deal/tonala-70805)
-- [Score 87€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 77 days on RealHuntCommunity fee not stated78 m², 3 bed, 2 bath.](https://realhunt.co/deal/cuautlancingo-68984)
-- [Score 86€98,6212-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa89 m² · 2 bed · €1,108/m² · 77 days on RealHuntCommunity fee not statedAn 89 m² apartment with two bedrooms and two bathrooms in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-98621)
-- [Score 86€83,2982-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,388/m² · 77 days on RealHuntCommunity fee not stated60 m², 2 bed.](https://realhunt.co/deal/mazatlan-83298)
-- [Score 84€97,1002-bed, 2-bath apartment with pool in a gated Mazatlán complexMazatlán, Sinaloa65 m² · 2 bed · €1,494/m² · 65 days on RealHuntCommunity fee not statedA 65 m² apartment in Adora Residencial, a private gated community in Mazatlán: two bedrooms, two bathrooms and covered parking, with a pool…](https://realhunt.co/deal/mx-mazatlan-97k-889034)
-- [Score 84€83,4482-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,391/m² · 77 days on RealHuntCommunity fee not statedA 60 m² two-bedroom apartment in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-83448)
+- [Score 93€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 78 days on RealHuntCommunity fee not stated49 m², 2 bed.](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
+- [Score 89€70,8052-bed house in Tonalá, JaliscoTonalá, Jalisco65 m² · 2 bed · €1,089/m² · 78 days on RealHunt65 m², 2 bed.](https://realhunt.co/deal/tonala-70805)
+- [Score 87€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 78 days on RealHuntCommunity fee not stated78 m², 3 bed, 2 bath.](https://realhunt.co/deal/cuautlancingo-68984)
+- [Score 86€98,6212-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa89 m² · 2 bed · €1,108/m² · 78 days on RealHuntCommunity fee not statedAn 89 m² apartment with two bedrooms and two bathrooms in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-98621)
+- [Score 86€83,2982-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,388/m² · 78 days on RealHuntCommunity fee not stated60 m², 2 bed.](https://realhunt.co/deal/mazatlan-83298)
+- [Score 84€97,1002-bed, 2-bath apartment with pool in a gated Mazatlán complexMazatlán, Sinaloa65 m² · 2 bed · €1,494/m² · 66 days on RealHuntCommunity fee not statedA 65 m² apartment in Adora Residencial, a private gated community in Mazatlán: two bedrooms, two bathrooms and covered parking, with a pool…](https://realhunt.co/deal/mx-mazatlan-97k-889034)
+- [Score 84€83,4482-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,391/m² · 78 days on RealHuntCommunity fee not statedA 60 m² two-bedroom apartment in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-83448)
 
 ### Compare the 7 homes, cheapest first
 
@@ -150,9 +150,9 @@ By feature [With a garage 5](https://realhunt.co/cheap-houses/with-garage-in-mex
 
 In pounds and dollars [Under $100,000 5](https://realhunt.co/cheap-houses/under-100000-dollars-in-mexico)
 
-Neighbouring countries [United States 139](https://realhunt.co/homes/united-states)
+Neighbouring countries [United States 138](https://realhunt.co/homes/united-states)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 161](https://realhunt.co/homes/spain) [United States 139](https://realhunt.co/homes/united-states) [Italy 106](https://realhunt.co/homes/italy) [Greece 72](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 11](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [Panama 7](https://realhunt.co/homes/panama) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Estonia 6](https://realhunt.co/homes/estonia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 161](https://realhunt.co/homes/spain) [United States 138](https://realhunt.co/homes/united-states) [Italy 105](https://realhunt.co/homes/italy) [Greece 72](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 11](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [Panama 7](https://realhunt.co/homes/panama) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Estonia 6](https://realhunt.co/homes/estonia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 0 of these 7 homes were checked against the original listing in the last 30 days.
 
@@ -163,4 +163,4 @@ These listings come from casasyterrenos.com (7). RealHunt is not an estate agent
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Mexico](https://realhunt.co/sitemap/mexico)
 
 ---
-Source: https://realhunt.co/homes/mexico (RealHunt, 2026-12-09). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/mexico (RealHunt, 2026-12-10). Licence CC BY 4.0: quote it with a link to the page.

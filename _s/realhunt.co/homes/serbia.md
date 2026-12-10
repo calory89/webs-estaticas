@@ -1,6 +1,6 @@
 Title: Houses for sale in Serbia (6, from €50,000) · RealHunt
 URL: https://realhunt.co/homes/serbia
-Updated: 2026-12-09
+Updated: 2026-12-10
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Serbia
@@ -11,9 +11,9 @@ List last changed 6 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€80,000Move-in ready 6-bedroom weekend house near the lake and forest in VlasinaVlasina Rid, Surdulica186 m² · 6 bed · €430/m² · 6 days on RealHunt](https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51)
-- [CheapestNew€50,000Move-in ready 2-bedroom house with garden and landDebeljaca, South Banat73 m² · 2 bed · €685/m² · 11 days on RealHunt](https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
-- [Most space for the moneyNew€64,000Multi-storey 223 m² house on a 667 m² plotSmederevska Palanka, Podunavlje223 m² · €287/m² · 3 days on RealHunt](https://realhunt.co/deal/rs-smederevska-palanka-house-64k-xz1d)
+- [Best scoreNew€80,000Move-in ready 6-bedroom weekend house near the lake and forest in VlasinaVlasina Rid, Surdulica186 m² · 6 bed · €430/m² · 7 days on RealHunt](https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51)
+- [CheapestNew€50,000Move-in ready 2-bedroom house with garden and landDebeljaca, South Banat73 m² · 2 bed · €685/m² · 12 days on RealHunt](https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
+- [Most space for the moneyNew€64,000Multi-storey 223 m² house on a 667 m² plotSmederevska Palanka, Podunavlje223 m² · €287/m² · 4 days on RealHunt](https://realhunt.co/deal/rs-smederevska-palanka-house-64k-xz1d)
 
 RealHunt lists 6 houses for sale in Serbia today, priced from €50,000 to €189,000. The cheapest costs €50,000: [Move-in ready 2-bedroom house with garden and land in Debeljaca, South Banat](https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k), in Debeljaca (73 m², 2 bedrooms). The median price is €86,000 (€446/m²), against €99,900 (€909/m²) for the 1641 homes on RealHunt in 39 countries.
 
@@ -35,7 +35,7 @@ Median size
 Top score
 92
 
-Data of 9 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 10 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,12 +43,12 @@ Data of 9 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Serbia)
 
-- [Score 92New€80,000Move-in ready 6-bedroom weekend house near the lake and forest in VlasinaVlasina Rid, Surdulica186 m² · 6 bed · €430/m² · 6 days on RealHuntA furnished, move-in ready weekend house of 186 m² on a 408 m² plot at Vlasina, near the lake and the forest in the mountains of south-east Serbia.](https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51)
-- [Score 90New€64,000Multi-storey 223 m² house on a 667 m² plotSmederevska Palanka, Podunavlje223 m² · €287/m² · 3 days on RealHuntA multi-storey house of 223 m² on a 667 m² plot in a residential and commercial area of Smederevska Palanka, suited to living and running a business.](https://realhunt.co/deal/rs-smederevska-palanka-house-64k-xz1d)
-- [Score 90New€105,0005-bedroom house with garden near the Vranjska Banja spaKumarevo, Vranje302 m² · 5 bed · €348/m² · 3 days on RealHuntA 302 m² house with 7 rooms and 5 bedrooms over two floors on a 682 m² plot in Kumarevo, close to the spa town of Vranjska Banja in southern Serbia.](https://realhunt.co/deal/rs-kumarevo-house-105k-perr)
-- [Score 90New€189,000350 m² family house on four levels with an 800 m² plotSremčica, Belgrade350 m² · €540/m² · 3 days on RealHuntA family house on four levels with a 106 m² footprint and 350 m² in all on an 800 m² plot on Porodice Živanović Street in Sremčica, Belgrade; the…](https://realhunt.co/deal/rs-sremcica-house-189k-ja2k)
-- [Score 90New€86,000Vojvodina-style house with outbuildings on a 1,950 m² plotMramorak, Kovin193 m² · 3 bed · €446/m² · 3 days on RealHuntA spacious 193 m² Vojvodina-style house with 4 rooms including 3 bedrooms, set on a large, level and well-maintained plot of 19.5 ares in the…](https://realhunt.co/deal/rs-mramorak-house-86k-4zdg)
-- [Score 89New€50,000Move-in ready 2-bedroom house with garden and landDebeljaca, South Banat73 m² · 2 bed · €685/m² · 11 days on RealHuntThis move-in ready home is a single-storey house with 73 m² of living space.](https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
+- [Score 92New€80,000Move-in ready 6-bedroom weekend house near the lake and forest in VlasinaVlasina Rid, Surdulica186 m² · 6 bed · €430/m² · 7 days on RealHuntA furnished, move-in ready weekend house of 186 m² on a 408 m² plot at Vlasina, near the lake and the forest in the mountains of south-east Serbia.](https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51)
+- [Score 90New€64,000Multi-storey 223 m² house on a 667 m² plotSmederevska Palanka, Podunavlje223 m² · €287/m² · 4 days on RealHuntA multi-storey house of 223 m² on a 667 m² plot in a residential and commercial area of Smederevska Palanka, suited to living and running a business.](https://realhunt.co/deal/rs-smederevska-palanka-house-64k-xz1d)
+- [Score 90New€105,0005-bedroom house with garden near the Vranjska Banja spaKumarevo, Vranje302 m² · 5 bed · €348/m² · 4 days on RealHuntA 302 m² house with 7 rooms and 5 bedrooms over two floors on a 682 m² plot in Kumarevo, close to the spa town of Vranjska Banja in southern Serbia.](https://realhunt.co/deal/rs-kumarevo-house-105k-perr)
+- [Score 90New€189,000350 m² family house on four levels with an 800 m² plotSremčica, Belgrade350 m² · €540/m² · 4 days on RealHuntA family house on four levels with a 106 m² footprint and 350 m² in all on an 800 m² plot on Porodice Živanović Street in Sremčica, Belgrade; the…](https://realhunt.co/deal/rs-sremcica-house-189k-ja2k)
+- [Score 90New€86,000Vojvodina-style house with outbuildings on a 1,950 m² plotMramorak, Kovin193 m² · 3 bed · €446/m² · 4 days on RealHuntA spacious 193 m² Vojvodina-style house with 4 rooms including 3 bedrooms, set on a large, level and well-maintained plot of 19.5 ares in the…](https://realhunt.co/deal/rs-mramorak-house-86k-4zdg)
+- [Score 89New€50,000Move-in ready 2-bedroom house with garden and landDebeljaca, South Banat73 m² · 2 bed · €685/m² · 12 days on RealHuntThis move-in ready home is a single-storey house with 73 m² of living space.](https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k)
 
 ### Compare the 6 homes, cheapest first
 
@@ -103,7 +103,7 @@ By budget [Under €80,000 3](https://realhunt.co/homes/serbia/under-80000) [Und
 
 By feature [With a garden 4](https://realhunt.co/cheap-houses/with-garden-in-serbia) [Under €500/m² 4](https://realhunt.co/cheap-houses/under-500-per-sqm-in-serbia) [Score 90+ 5](https://realhunt.co/cheap-houses/score-90-plus-in-serbia)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 161](https://realhunt.co/homes/spain) [United States 139](https://realhunt.co/homes/united-states) [Italy 106](https://realhunt.co/homes/italy) [Greece 72](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 11](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [Panama 7](https://realhunt.co/homes/panama) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Ecuador 6](https://realhunt.co/homes/ecuador) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 161](https://realhunt.co/homes/spain) [United States 138](https://realhunt.co/homes/united-states) [Italy 105](https://realhunt.co/homes/italy) [Greece 72](https://realhunt.co/homes/greece) [Poland 46](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Japan 30](https://realhunt.co/homes/japan) [Portugal 30](https://realhunt.co/homes/portugal) [Canada 19](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Uruguay 11](https://realhunt.co/homes/uruguay) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 9](https://realhunt.co/homes/slovenia) [Finland 9](https://realhunt.co/homes/finland) [Colombia 8](https://realhunt.co/homes/colombia) [Brazil 8](https://realhunt.co/homes/brazil) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [Panama 7](https://realhunt.co/homes/panama) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Estonia 6](https://realhunt.co/homes/estonia) [Ecuador 6](https://realhunt.co/homes/ecuador) [South Africa 5](https://realhunt.co/homes/south-africa) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Latvia 3](https://realhunt.co/homes/latvia) [Chile 3](https://realhunt.co/homes/chile) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 6 of these 6 homes were checked against the original listing in the last 30 days.
 
@@ -114,4 +114,4 @@ These listings come from green-acres.fr (5), rs.green-acres.com (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Serbia](https://realhunt.co/sitemap/serbia)
 
 ---
-Source: https://realhunt.co/homes/serbia (RealHunt, 2026-12-09). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/serbia (RealHunt, 2026-12-10). Licence CC BY 4.0: quote it with a link to the page.

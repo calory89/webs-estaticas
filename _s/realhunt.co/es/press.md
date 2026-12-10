@@ -4,7 +4,7 @@ Prensa
 
 RealHunt (realhunt.co) es una web donde los extranjeros encuentran, comprueban y compran vivienda: reúne casas baratas en venta en todo el mundo, cada una revisada por una persona y puntuada de 70 a 98 frente a todas las demás de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original y los compradores no pagan nada. También publica, con permiso para citarlos, las normas de compra, los impuestos y los gastos de 20 países y datos sobre lo que cuestan las casas baratas.
 
-Cifras actualizadas el 9 de diciembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
+Cifras actualizadas el 10 de diciembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt en cifras
 
@@ -14,7 +14,7 @@ Cifras actualizadas el 9 de diciembre de 2026 · Contacto de prensa: carlos@equi
 - 7.400 €la casa más barata hoy
 - 51%de las casas cuesta 100.000 € o menos
 - 70–98rango de notas hoy (escala de 70 a 98)
-- 1.196casas añadidas en los últimos 30 días
+- 1.195casas añadidas en los últimos 30 días
 - 77portales y agencias de los que salen las casas
 - 280respuestas a «¿puedo comprar allí?» (14 nacionalidades, 20 países)
 
@@ -69,4 +69,4 @@ Prensa, peticiones de datos y entrevistas: carlos@equinoxinvestmentgroup.com. Re
 Escribir al contacto de prensa[Todos los datos](https://realhunt.co/es/research)[Insignias y widgets](https://realhunt.co/es/embed)
 
 ---
-Fuente: https://realhunt.co/es/press (RealHunt, 2026-12-09)
+Fuente: https://realhunt.co/es/press (RealHunt, 2026-12-10)

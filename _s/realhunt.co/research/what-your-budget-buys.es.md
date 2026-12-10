@@ -2,9 +2,9 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Bolivia (mediana de 208 m²), Panamá (mediana de 194 m²) y Colombia (mediana de 190 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 12 países, sobre todo en Dinamarca (58), Italia (32) y Estados Unidos (19).
 
-A partir de 1.641 anuncios revisados por una persona, a 9 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 1.641 anuncios revisados por una persona, a 10 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 9 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 10 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 
@@ -30,14 +30,14 @@ Actualizado el 9 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Tailandia | 2 | s. d. | s. d. | 2 | [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2), 26.431 €, nota 94 |
 | España | 2 | s. d. | s. d. | 3 | [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), 39.000 €, nota 92 |
 | Portugal | 2 | s. d. | s. d. | 5 | [Casa adosada de pueblo de tres plantas con tienda y 5 dormitorios en Vale de Azares](https://realhunt.co/es/deal/pt-vale-de-azares-townhouse-50k-ddmk), 49.500 €, nota 90 |
-| Suiza | 2 | s. d. | s. d. | 2 | [Casa modular de 70 m² con bomba de calor, para llevar a tu propio terreno](https://realhunt.co/es/deal/ch-lengnau-30k-26130), 32.300 €, nota 92 |
 | Bolivia | 2 | s. d. | s. d. | 3 | [Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz](https://realhunt.co/es/deal/bo-urb-andalucia-house-48k-0118), 48.360 €, nota 94 |
+| Suiza | 2 | s. d. | s. d. | 2 | [Casa modular de 70 m² con bomba de calor, para llevar a tu propio terreno](https://realhunt.co/es/deal/ch-lengnau-30k-26130), 32.300 €, nota 92 |
 | Uruguay | 2 | s. d. | s. d. | 3 | [Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en Rivera](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l), 40.039 €, nota 91 |
 | Eslovenia | 2 | s. d. | s. d. | 2 | [Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč](https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y), 29.000 €, nota 95 |
 | Suecia | 2 | s. d. | s. d. | s. d. | [Villa acogedora con sauna, a 100 m del río](https://realhunt.co/es/deal/DdPBLT2CLlb), 25.960 €, nota 93 |
 | Colombia | 1 | s. d. | s. d. | 6 | [Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, Cúcuta](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625), 37.421 €, nota 93 |
-| Serbia | 1 | s. d. | s. d. | 2 | [Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato Sur](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k), 50.000 €, nota 89 |
 | Grecia | 1 | s. d. | s. d. | s. d. | [Casa de dos niveles de 1955 cerca del mar en Charakopio, Koroni](https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe), 50.000 €, nota 91 |
+| Serbia | 1 | s. d. | s. d. | 2 | [Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato Sur](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k), 50.000 €, nota 89 |
 | Ecuador | 1 | s. d. | s. d. | 5 | [Casa de 5 dormitorios en una comunidad privada en Guayaquil](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2), 41.052 €, nota 92 |
 | Túnez | 1 | s. d. | s. d. | 3 | [Casa de estilo árabe con 3 dormitorios y patio interior en Kélibia](https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc), 25.159 €, nota 91 |
 
@@ -58,11 +58,11 @@ Actualizado el 9 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Alemania | 10 | 57 m² | 1.078 € | 1 | [Ático de 65 m² con ventanas de tejado y balcón en Chemnitz-Gablenz](https://realhunt.co/es/deal/de-chemnitz-55k-462680), 55.000 €, nota 84 |
 | Bulgaria | 9 | 99 m² | 707 € | 2 | [Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89698), 66.000 €, nota 94 |
 | Portugal | 9 | 110 m² | 841 € | 2 | [Casa de granito con un segundo edificio, patio amurallado y huerta en Póvoa de Midões](https://realhunt.co/es/deal/pt-povoa-de-midoes-house-67k-gjbu), 67.000 €, nota 91 |
-| Suiza | 8 | 34 m² | 2.372 € | 1 | [Casita de vacaciones con jardín de invierno junto a un lago de baño en Salgesch](https://realhunt.co/es/deal/ch-salgesch-49k-76547), 52.800 €, nota 85 |
 | Bolivia | 8 | 208 m² | 376 € | 3 | [Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa Cruz](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884), 78.298 €, nota 94 |
+| Suiza | 8 | 34 m² | 2.372 € | 1 | [Casita de vacaciones con jardín de invierno junto a un lago de baño en Salgesch](https://realhunt.co/es/deal/ch-salgesch-49k-76547), 52.800 €, nota 85 |
 | México | 7 | 65 m² | 1.108 € | 2 | [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), 50.575 €, nota 93 |
-| Panamá | 5 | 194 m² | 353 € | 2 | [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k), 90.139 €, nota 95 |
 | Colombia | 5 | 190 m² | 361 € | 3 | [Casa con porche, desván, jardín y vistas a las montañas en una urbanización cerrada con piscina en Nariño, Cundinamarca](https://realhunt.co/es/deal/co-narino-house-52k-6599), 51.945 €, nota 95 |
+| Panamá | 5 | 194 m² | 353 € | 2 | [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k), 90.139 €, nota 95 |
 | Uruguay | 4 | 231 m² | 321 € | 5 | [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), 93.425 €, nota 92 |
 | Ecuador | 4 | 215 m² | 385 € | 5 | [Casa espaciosa de 5 dormitorios en varios niveles en La Prosperina](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d), 66.040 €, nota 93 |
 | Túnez | 4 | 220 m² | 429 € | 3 | [Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3), 59.580 €, nota 93 |
@@ -99,9 +99,9 @@ Actualizado el 9 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Senegal | 3 | 248 m² | 704 € | 4 | [Villa de 4 dormitorios que puede ser dos viviendas, en Somone](https://realhunt.co/es/deal/sn-somone-villa-152k-eoaz), 152.000 €, nota 93 |
 | República Checa | 3 | 109 m² | 1.464 € | 1 | [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), 130.900 €, nota 85 |
 | Brasil | 2 | s. d. | s. d. | 2 | [Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo](https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k), 100.733 €, nota 94 |
+| Colombia | 2 | s. d. | s. d. | 3 | [Casa de dos plantas con balcón con vistas a las montañas y piscina de finca en Santa Fe de Antioquia](https://realhunt.co/es/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m), 176.300 €, nota 86 |
 | Japón | 2 | s. d. | s. d. | 3 | [Casa moderna de tres dormitorios de 2015 con sala de doble altura en Yakumo, Matsue](https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k), 125.400 €, nota 77 |
 | Panamá | 2 | s. d. | s. d. | 3 | [Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá Oeste](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k), 143.859 €, nota 91 |
-| Colombia | 2 | s. d. | s. d. | 3 | [Casa de dos plantas con balcón con vistas a las montañas y piscina de finca en Santa Fe de Antioquia](https://realhunt.co/es/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m), 176.300 €, nota 86 |
 | República Dominicana | 2 | s. d. | s. d. | 2 | [Piso amueblado en primera línea en Juan Dolio con balcón con vistas al mar](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359), 187.800 €, nota 89 |
 | Serbia | 2 | s. d. | s. d. | 5 | [Casa de 5 dormitorios con jardín cerca del balneario Vranjska Banja](https://realhunt.co/es/deal/rs-kumarevo-house-105k-perr), 105.000 €, nota 90 |
 | Finlandia | 2 | s. d. | s. d. | 5 | [Casa renovada de 5 dormitorios con terraza y garaje en Keminmaa](https://realhunt.co/es/deal/fi-keminmaa-renovated-house-garage-128k), 128.000 €, nota 93 |
@@ -110,8 +110,8 @@ Actualizado el 9 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/
 | Bulgaria | 1 | s. d. | s. d. | 5 | [Casa renovada de 5 dormitorios con terraza, chimenea y terreno en Tryavna, Gabrovo](https://realhunt.co/es/deal/bg-tryavna-renovated-house-terrace-fireplace-160k), 160.000 €, nota 88 |
 | Tailandia | 1 | s. d. | s. d. | 2 | [Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua Hin](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k), 139.500 €, nota 84 |
 | Polonia | 1 | s. d. | s. d. | 4 | [Casa renovada de 4 dormitorios con jardín y chimenea en Stary Sącz, Nowy Sącz County](https://realhunt.co/es/deal/pl-stary-sacz-renovated-house-garden-148k), 147.509 €, nota 88 |
-| Alemania | 1 | s. d. | s. d. | 2 | [Apartamento a nivel del jardín con terraza sur a pasos de la playa en el fiordo de Flensburg](https://realhunt.co/es/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k), 199.000 €, nota 77 |
 | Ecuador | 1 | s. d. | s. d. | 3 | [Villa lista para entrar a vivir de 3 dormitorios con piscina privada y despacho en Guayaquil, Guayas](https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k), 132.023 €, nota 89 |
+| Alemania | 1 | s. d. | s. d. | 2 | [Apartamento a nivel del jardín con terraza sur a pasos de la playa en el fiordo de Flensburg](https://realhunt.co/es/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k), 199.000 €, nota 77 |
 | Suecia | 1 | s. d. | s. d. | 4 | [Villa de los años 20 renovada con galería acristalada y garaje doble en Lenhovda, Småland](https://realhunt.co/es/deal/se-lenhovda-renovated-1920s-villa-glazed-veranda-179k), 178.900 €, nota 84 |
 | Chile | 1 | s. d. | s. d. | 3 | [Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, Valparaíso](https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k), 105.455 €, nota 89 |
 | Irlanda | 1 | s. d. | s. d. | 1 | [Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k), 170.000 €, nota 83 |
