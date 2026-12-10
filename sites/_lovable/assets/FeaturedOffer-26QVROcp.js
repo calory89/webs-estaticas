@@ -1,0 +1,6 @@
+import{u as a,j as e}from"./utils-DdGt-Wxm.js";import{F as s}from"./i18n-mGeL1cLS.js";import{L as i}from"./vendor-Cj4EnYxi.js";import{m as n,n as d,A as l}from"./index-DFZOtkw7.js";/**
+ * @license lucide-react v0.462.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const f=n("Flame",[["path",{d:"M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z",key:"96xj49"}]]),u=({className:t})=>{const{t:r}=a();return e.jsxs("aside",{className:d("rounded-[16px] bg-rr-ink p-5 text-white shadow-lg md:p-6",t),"aria-labelledby":"featured-offer-title",children:[e.jsxs("span",{className:"inline-flex items-center gap-1 rounded-full bg-rr-sun px-2.5 py-1 text-xs font-bold text-rr-ink",children:[e.jsx(f,{className:"h-3.5 w-3.5","aria-hidden":"true"}),r("featuredOffer.badge")]}),e.jsx("h2",{id:"featured-offer-title",className:"rr-heading mt-3 text-xl",children:r("featuredOffer.title")}),e.jsx("p",{className:"mt-2 text-sm leading-relaxed text-white/80",children:r("featuredOffer.text")}),e.jsxs(i,{to:`/jobs/${s}`,className:"rr-btn rr-btn-primary mt-4 inline-flex",children:[r("featuredOffer.cta"),e.jsx(l,{className:"rr-nudge h-4 w-4","aria-hidden":"true"})]})]})};export{u as F};
