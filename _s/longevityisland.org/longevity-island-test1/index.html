@@ -291,6 +291,35 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
 .sigx{font-family:'Mrs Saint Delafield',cursive;font-size:64px;line-height:1;color:var(--sea);margin-top:18px}
 .final .reas{display:flex;justify-content:center;gap:10px 26px;flex-wrap:wrap;margin-top:30px;font-size:15px;color:rgba(255,255,255,.85)}
 .final .reas span::before{content:"\2713  ";color:var(--gold2)}
+
+/* v10 */
+.pano{position:relative;height:78vh;min-height:460px;overflow:hidden;display:flex;align-items:flex-end;padding:0}
+.pano img{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover;will-change:transform}
+.pano::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,25,24,0) 40%,rgba(5,25,24,.7))}
+.pano .wrap{position:relative;z-index:2;padding-bottom:64px;color:#fff;width:100%}
+.pano p{font-family:'Gloock',serif;font-size:clamp(34px,4.4vw,64px);line-height:1.08;max-width:900px}
+.pano small{display:block;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.vs{margin-top:64px;overflow-x:auto}
+.vs table{width:100%;min-width:720px;border-collapse:collapse}
+.vs th,.vs td{padding:20px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:17px;vertical-align:top}
+.vs thead th{font-family:'Gloock',serif;font-weight:400;font-size:24px;border-bottom:1.5px solid var(--ink)}
+.vs td:first-child{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);width:22%}
+.vs td{color:var(--mute)}
+.vs .us{background:var(--sea);color:#fff}
+.vs thead .us{color:var(--gold2);border-bottom-color:var(--gold2)}
+.vs td.us{font-weight:600;border-bottom-color:rgba(255,255,255,.14)}
+.ey .no{color:var(--mute);margin-right:10px}
+.cue{margin-top:46px;display:inline-flex;align-items:center;gap:12px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);text-decoration:none}
+.cue span{width:1px;height:38px;background:var(--line);position:relative;overflow:hidden}
+.cue span::after{content:"";position:absolute;left:0;top:-38px;width:1px;height:38px;background:var(--coral);animation:cue 2s infinite}
+@keyframes cue{to{top:38px}}
+@media(min-width:1000px){.faq .narrow{max-width:1240px}.faq .fq{display:grid;grid-template-columns:1fr 1fr;column-gap:70px}.faq .fq details:nth-of-type(2){border-top:1px solid var(--line)}}
+footer .fcols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;padding-bottom:40px;margin-bottom:34px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer .fl{font-family:'Gloock',serif;font-size:30px;color:#fff;margin-bottom:10px}
+footer h4{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-weight:500;margin-bottom:14px}
+footer .fcols a{display:block;color:rgba(255,255,255,.85);text-decoration:none;padding:4px 0}
+footer .fcols a:hover{color:#fff}
+@media(max-width:800px){footer .fcols{grid-template-columns:1fr;gap:30px}}
 </style>
 </head>
 <body>
@@ -317,6 +346,7 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
       <a class="ln" href="#offer">The Founding Partner offer</a>
     </div>
     <div class="trust"><span>No payment today</span><span>14 days to change your mind</span><span>Contract before you pay</span></div>
+    <a class="cue" href="#island"><span></span>Scroll</a>
     <a class="fdr" href="#founder"><span class="av">CdO</span><span><b>Carlos de Ory</b> · founder</span></a>
   </div>
   <div class="hp" id="car">
@@ -366,6 +396,12 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
       <figure><img loading="lazy" src="/img/k-boats.webp" alt="Traditional boats in the harbour, Karimunjawa"><figcaption class="cap"><i>Real photo</i>Island boats</figcaption></figure>
     </div>
   </div>
+</section>
+
+
+<section class="pano" aria-label="Karimunjawa">
+  <img loading="lazy" src="/img/k-beach.webp" alt="Long empty white beach on Karimunjawa">
+  <div class="wrap rv"><p>Here, the loudest thing is the sea.</p><small>Real photo · Karimunjawa</small></div>
 </section>
 
 <section class="offer" id="offer">
@@ -455,6 +491,27 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
       <div><b>3</b><h3>You keep 70%</h3><p>Of the rental income, every time it is rented.</p></div>
       <p class="f">Rental income depends on bookings and is not guaranteed. This is a membership to use, not an investment product.</p>
     </div>
+  </div>
+</section>
+
+
+<section class="cmp2">
+  <div class="wrap">
+    <div class="rv" style="max-width:820px">
+      <span class="ey">Why not just…</span>
+      <h2 class="h2">A hotel week ends. A holiday home needs you. This does neither.</h2>
+    </div>
+    <div class="vs rv"><table>
+      <thead><tr><th></th><th>A week in a luxury resort</th><th>A holiday home</th><th class="us">Longevity Island</th></tr></thead>
+      <tbody>
+        <tr><td>How long</td><td>Seven days</td><td>As long as you keep it</td><td class="us">70 years, all year</td></tr>
+        <tr><td>Who looks after it</td><td>The hotel</td><td>You</td><td class="us">We do</td></tr>
+        <tr><td>Your health</td><td>Not measured</td><td>Not measured</td><td class="us">Measured every visit</td></tr>
+        <tr><td>When you are away</td><td>Nothing</td><td>Empty, or you manage rentals</td><td class="us">We rent it, you keep 70%</td></tr>
+        <tr><td>Facilities</td><td>The resort's</td><td>Your own, if any</td><td class="us">10 longevity facilities</td></tr>
+        <tr><td>For your children</td><td>A memory</td><td>A property to manage</td><td class="us">A cabin they can inherit</td></tr>
+      </tbody>
+    </table></div>
   </div>
 </section>
 
@@ -638,6 +695,7 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
 <section class="faq" id="faq">
   <div class="narrow">
     <div class="rv"><span class="ey">Questions</span><h2 class="h2">Straight answers.</h2></div>
+    <div class="fq">
     <details><summary>What is the difference between A and B?</summary><p>Same cabin, same 70 years, same facilities and health plan. B adds a share of the resort's profits, six Platinum cards, first choice of cabin and first access to future islands.</p></details>
     <details><summary>How does the share of profits work?</summary><p>Partners get a profit share in the company that operates the resort. It is not land, and not a share of the island. When there is profit to distribute, each partner receives their part. Profits are never guaranteed. Full terms come privately before you decide.</p></details>
     <details><summary>Why is option B private?</summary><p>A share of a company's profits is an investment. We can only offer it privately, to qualified investors, with full written terms. Option A is open to everyone.</p></details>
@@ -647,6 +705,8 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
     <details><summary>When can I go for the first time?</summary><p>Once the environmental approval is in place and the cabins are installed. Until then, dates are estimates, and we keep you updated.</p></details>
     <details><summary>Can I visit the land first?</summary><p>Please do. Write to us before you travel and someone will show you the site.</p></details>
     <details><summary>Is this medical treatment?</summary><p>No. It is a wellbeing and fitness programme with yearly tests, with La Clinique Swiss as medical partner. It does not replace your doctor.</p></details>
+    <details><summary>What does the cabin look like inside?</summary><p>23 m² plus an 8 m² covered terrace: queen bed, wardrobe, desk, rain shower, air con and blackout. Glass only at the front, with teak louvres, so neighbours never look in.</p></details>
+    </div>
   </div>
 </section>
 
@@ -665,6 +725,11 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
 
 <footer>
   <div class="wrap">
+    <div class="fcols">
+      <div><div class="fl">Longevity Island</div><p>A cabin on a UNESCO island, yours for 70 years. Karimunjawa, Indonesia.</p></div>
+      <div><h4>Explore</h4><a href="#island">The island</a><a href="#offer">The offer</a><a href="#cabin">The cabin</a><a href="#prices">Prices</a><a href="#faq">Questions</a></div>
+      <div><h4>Talk to us</h4><a href="/#reserve">Reserve free</a><a href="mailto:carlos@equinoxinvestmentgroup.com?subject=Visit%20the%20land">Visit the land</a><a href="mailto:carlos@equinoxinvestmentgroup.com">Email the founder</a><a href="https://www.linkedin.com/in/carlosdeory" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
     <p><b>Longevity Island</b> · Karimunjawa, Jepara, Central Java, Indonesia. A project by Equinox Investment Group LLC (Wyoming, USA). Medical partner: La Clinique Swiss.</p>
     <p><b>Option A</b> is a 70-year membership to use and enjoy, not an investment product. No land or property title is sold or transferred. Rental income depends on bookings and is not guaranteed.</p>
     <p><b>Option B</b> includes a profit share in the company that operates the resort. It is not a share of the land, and no land rights are transferred. Nothing on this page is an offer to sell or a solicitation to buy securities. Partner terms are provided only privately, to people who qualify as accredited, qualified or professional investors under the rules of their country, with full written terms and risk information. Profits are not guaranteed and you could lose the money you invest in the partner share.</p>
@@ -688,6 +753,8 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
   var wk=document.getElementById('wk'),f=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
   function cl(){var w=+wk.value,n=w*7*70;document.getElementById('wkv').textContent=w;document.getElementById('cn').textContent=f(69950/n);document.getElementById('tn').textContent=f(69950/n+950/(w*7))}
   wk.addEventListener('input',cl);cl();
+  var pi=document.querySelector('.pano img');if(pi){addEventListener('scroll',function(){var r=pi.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)pi.style.transform='translateY('+(r.top*-0.12)+'px)'},{passive:true})}
+  var no=0;document.querySelectorAll('section .ey').forEach(function(e){no++;var s=document.createElement('span');s.className='no';s.textContent=(no<10?'0':'')+no;e.prepend(s)});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 })();
