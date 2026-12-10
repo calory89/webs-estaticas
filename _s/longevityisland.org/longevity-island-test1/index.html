@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#f4efe6">
 <link rel="preconnect" href="https://d2ol7oe51mr4n9.cloudfront.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/k-gelam.webp" fetchpriority="high">
 <style>
 :root{--bg:#f4efe6;--paper:#fbf8f2;--ink:#0f1716;--ink2:#2a3533;--mute:#4f5a57;--line:#d9cfbd;--sea:#0c3b38;--sea2:#0f4c48;--gold:#b98a3a;--gold2:#e2bd70;--coral:#c4502f;--coral2:#a8432a;--ease:cubic-bezier(.2,.7,.2,1)}
@@ -257,14 +257,50 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
 .rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hp figure{transition:none}}
+
+/* v9 polish */
+.prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--coral);z-index:70;transition:width .1s linear}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hp figure.on img{animation:kb 9s ease-out forwards}
+.mani{padding:170px 0;text-align:center;background:var(--bg)}
+.mani p{font-family:'Gloock',serif;font-size:clamp(30px,3.6vw,52px);line-height:1.2;max-width:1000px;margin:0 auto;color:var(--ink)}
+.mani p em{font-style:italic;color:var(--coral2)}
+.mani .sm{display:block;margin-top:34px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.list li{transition:background .3s,padding .3s}
+.list li:hover{background:rgba(185,138,58,.06)}
+.list li.pt .n{color:var(--coral2)}
+.cabin{background:var(--paper)}
+.cg{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:start;margin-top:64px}
+.cph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:16px;height:560px}
+.cph figure{position:relative;overflow:hidden;border-radius:4px}
+.cph figure:first-child{grid-row:span 2}
+.cph img{width:100%;height:100%;object-fit:cover}
+.cph i{position:absolute;left:12px;top:12px;font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:rgba(15,23,22,.7);color:#fff;padding:5px 9px;border-radius:999px}
+.spec{list-style:none;border-top:1px solid var(--line);margin-top:30px}
+.spec li{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink2)}
+.spec li b{color:var(--ink);text-align:right}
+.plan{margin-top:30px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px}
+.plan svg{width:100%;height:auto}
+.rent{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:90px;border-top:1px solid var(--line)}
+.rent div{padding:32px 30px 0 0}
+.rent b{display:block;font-family:'Gloock',serif;font-weight:400;font-size:60px;line-height:1;color:var(--gold)}
+.rent h3{font-size:26px;margin:12px 0 6px}
+.rent p{font-size:16.5px;color:var(--ink2)}
+.rent .f{grid-column:1/-1;font-size:14px;color:var(--mute);padding-top:20px}
+@media(max-width:900px){.cg{grid-template-columns:1fr;gap:40px}.cph{height:420px}.rent{grid-template-columns:1fr}.rent div{padding:26px 0 0}}
+.sigx{font-family:'Mrs Saint Delafield',cursive;font-size:64px;line-height:1;color:var(--sea);margin-top:18px}
+.final .reas{display:flex;justify-content:center;gap:10px 26px;flex-wrap:wrap;margin-top:30px;font-size:15px;color:rgba(255,255,255,.85)}
+.final .reas span::before{content:"\2713  ";color:var(--gold2)}
 </style>
 </head>
 <body>
+<div class="prog" id="prog"></div>
 <nav id="nav">
   <a class="logo" href="#top">Longevity Island</a>
   <div class="nl">
     <a class="l" href="#island">The island</a>
     <a class="l" href="#offer">The offer</a>
+    <a class="l" href="#cabin">The cabin</a>
     <a class="l" href="#prices">Prices</a>
     <a class="l" href="#faq">Questions</a>
     <a class="btn btn-c" href="/#reserve">Reserve free</a>
@@ -303,6 +339,14 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
   </div>
 </section>
 
+
+<section class="mani">
+  <div class="wrap rv">
+    <p>Most resorts sell you a week. We are building a place you <em>come back to for the rest of your life</em>, a little stronger every time.</p>
+    <span class="sm">Seventy years · Three hundred and twenty cabins · One quiet island</span>
+  </div>
+</section>
+
 <section class="isl" id="island">
   <div class="wrap">
     <div class="top rv">
@@ -336,10 +380,10 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
     <div class="rv">
       <ol class="list">
         <li><span class="n">01</span><div><h3>Your cabin, for 70 years</h3><p>Yours all year, steps from the sea. Pass it on to your children.</p></div></li>
-        <li><span class="n">02</span><div><h3>A share of the profits <small>Partners</small></h3><p>Rentals, beach club, lab, restaurant, events. When the resort makes a profit, you receive your part.</p></div></li>
-        <li><span class="n">03</span><div><h3>Six Platinum cards <small>Partners</small></h3><p>For the people you love. Lifetime access to every facility on the island.</p></div></li>
+        <li class="pt"><span class="n">02</span><div><h3>A share of the profits <small>Partners</small></h3><p>Rentals, beach club, lab, restaurant, events. When the resort makes a profit, you receive your part.</p></div></li>
+        <li class="pt"><span class="n">03</span><div><h3>Six Platinum cards <small>Partners</small></h3><p>For the people you love. Lifetime access to every facility on the island.</p></div></li>
         <li><span class="n">04</span><div><h3>Your health, measured</h3><p>Fitness, muscle, grip and stress, tested on arrival and before you leave. A yearly report of what improved.</p></div></li>
-        <li><span class="n">05</span><div><h3>First choice, on every island <small>Partners</small></h3><p>Your cabin before anyone else. First access to every future Longevity Island.</p></div></li>
+        <li class="pt"><span class="n">05</span><div><h3>First choice, on every island <small>Partners</small></h3><p>Your cabin before anyone else. First access to every future Longevity Island.</p></div></li>
         <li><span class="n">06</span><div><h3>70% while you are away</h3><p>Not there? We rent your cabin to guests. You keep 70% of the rental income.</p></div></li>
       </ol>
       <div class="scar"><p><b>70 Founding Partner places.</b> When they are taken, they do not reopen.</p><a class="btn btn-g" href="#prices">See prices <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
@@ -362,6 +406,54 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
         <li><b>First stays</b><span>Once approved and installed</span></li>
       </ul>
       <a class="ln" href="mailto:carlos@equinoxinvestmentgroup.com?subject=Visit%20the%20land">Come and see it →</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="cabin" id="cabin">
+  <div class="wrap">
+    <div class="rv" style="max-width:760px">
+      <span class="ey">Your cabin</span>
+      <h2 class="h2">Small on purpose. Beautiful in every detail.</h2>
+      <p class="lead">A private cabin for two, with its own terrace, steps from the sea. Steel, glass and warm wood, built for the tropics.</p>
+    </div>
+    <div class="cg">
+      <div class="cph rv">
+        <figure><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_2z9XDqynuU5WRhBw45bpIGEZG9V/32251db2-0911-48a5-8f1f-27ec451954fb.webp" alt="Design render of the cabin front with terrace and teak louvres"><i>Design render</i></figure>
+        <figure><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_2z9XDqynuU5WRhBw45bpIGEZG9V/c7c28a43-e28a-40ff-bf5b-d1ccd5ddf8ba.webp" alt="Design render of the bedroom"><i>Design render</i></figure>
+        <figure><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_2z9XDqynuU5WRhBw45bpIGEZG9V/5f644a0b-bf7a-45ab-be16-5e7e0a37a6b3.webp" alt="Design render of the bathroom"><i>Design render</i></figure>
+      </div>
+      <div class="rv">
+        <ul class="spec">
+          <li><span>Inside</span><b>23 m²</b></li>
+          <li><span>Covered terrace</span><b>8 m²</b></li>
+          <li><span>Sleeps</span><b>2 adults</b></li>
+          <li><span>Bedroom</span><b>Queen bed, wardrobe, desk</b></li>
+          <li><span>Bathroom</span><b>Rain shower</b></li>
+          <li><span>Privacy</span><b>Glass front only, teak louvres</b></li>
+          <li><span>Sleep</span><b>Air con, blackout, fast Wi-Fi</b></li>
+        </ul>
+        <div class="plan"><svg viewBox="0 0 400 230" role="img" aria-label="Floor plan: bathroom at the back, bedroom, glass front, terrace">
+          <rect x="20" y="20" width="270" height="170" fill="#fbf8f2" stroke="#0c3b38" stroke-width="3"/>
+          <line x1="90" y1="20" x2="90" y2="190" stroke="#0c3b38" stroke-width="2"/>
+          <rect x="290" y="20" width="90" height="170" fill="#efe5d2" stroke="#b98a3a" stroke-width="2" stroke-dasharray="6 5"/>
+          <line x1="290" y1="30" x2="290" y2="180" stroke="#7fb3b0" stroke-width="5"/>
+          <rect x="140" y="60" width="100" height="80" rx="4" fill="none" stroke="#b98a3a" stroke-width="1.5"/>
+          <text x="55" y="110" text-anchor="middle" font-family="Hanken Grotesk" font-size="13" fill="#0c3b38">Bath</text>
+          <text x="190" y="105" text-anchor="middle" font-family="Hanken Grotesk" font-size="13" fill="#0c3b38">Bedroom</text>
+          <text x="335" y="110" text-anchor="middle" font-family="Hanken Grotesk" font-size="13" fill="#0c3b38">Terrace</text>
+          <text x="155" y="214" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#4f5a57">6.0 m</text>
+          <text x="10" y="110" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#4f5a57" transform="rotate(-90 10 110)">3.85 m</text>
+          <text x="300" y="14" font-family="IBM Plex Mono" font-size="11" fill="#4f5a57">glass front</text>
+        </svg></div>
+      </div>
+    </div>
+    <div class="rent rv">
+      <div><b>1</b><h3>Tell us your dates</h3><p>Block your weeks, for you, family or friends.</p></div>
+      <div><b>2</b><h3>We rent the rest</h3><p>Bookings, cleaning, guests, care. All handled.</p></div>
+      <div><b>3</b><h3>You keep 70%</h3><p>Of the rental income, every time it is rented.</p></div>
+      <p class="f">Rental income depends on bookings and is not guaranteed. This is a membership to use, not an investment product.</p>
     </div>
   </div>
 </section>
@@ -474,6 +566,7 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
     <div class="rv">
       <span class="ey">From the founder</span>
       <p class="quote">“I would rather you <em>trust us slowly</em> than buy quickly.”</p>
+      <div class="sigx">Carlos de Ory</div>
       <p class="sig"><b>Carlos de Ory</b>, founder. The land is real, the foundations are built, and you read everything before you pay anything. Write to me. I answer myself.</p>
     </div>
     <div class="fc rv">
@@ -566,6 +659,7 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
       <a class="btn btn-c" href="/#reserve">Reserve free</a>
       <a class="btn btn-w" href="mailto:carlos@equinoxinvestmentgroup.com?subject=Founding%20Partner%20%E2%80%94%20Longevity%20Island">Founding Partner terms</a>
     </div>
+    <div class="reas"><span>No payment today</span><span>14 days to change your mind</span><span>Contract before you pay</span></div>
   </div>
 </section>
 
@@ -584,7 +678,7 @@ footer .cr{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:24px}
 <script>
 (function(){
   var nav=document.getElementById('nav'),st=document.getElementById('sticky');
-  function s(){var y=scrollY;nav.classList.toggle('on',y>30);st.classList.toggle('show',y>520)}
+  var pg=document.getElementById('prog');function s(){var y=scrollY;pg.style.width=(y/(document.documentElement.scrollHeight-innerHeight)*100)+'%';nav.classList.toggle('on',y>30);st.classList.toggle('show',y>520)}
   addEventListener('scroll',s,{passive:true});s();
   var c=document.getElementById('car'),fs=c.querySelectorAll('figure'),bs=c.querySelectorAll('.bar i'),k=0,pz=false;
   function go(n){fs[k].classList.remove('on');bs[k].classList.remove('on');k=(n+fs.length)%fs.length;fs[k].classList.add('on');bs[k].classList.add('on');fs[(k+1)%fs.length].querySelector('img').loading='eager'}
