@@ -1,5 +1,8 @@
 name: Kolaboro backup
-# Daily: database snapshot (30 kept) and every evidence file, by SHA-256, into this private repo.
+# Database snapshot (30 kept) and every evidence file, by SHA-256, into this repository.
+# The snapshot holds client emails, phones, cases and messages, so it may only be committed while the repository is PRIVATE.
+# 11 Dec 2026 (security review): this repository is public, so the first step stops the run. The snapshots that were here
+# were taken out of main; the newest one is kept in the private repo calory89/claude-ops (data/kolaboro/backups).
 on:
   workflow_dispatch:
 
@@ -14,6 +17,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Refuse to store personal data in a public repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" != "true" ]; then
+            echo "::error::This repository is public. The Kolaboro backup contains personal data and must not be committed here. Make the repository private, or point the backup at a private store, before running it again."
+            exit 1
+          fi
       - name: Kolaboro budget gate (max 80 Actions minutes a day, about 0.50 USD)
         env:
           GH_TOKEN: ${{ github.token }}
