@@ -3,6 +3,207 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'living',
+ 'slug': 'bmkg-heavy-rain-warning-sumba-11-13-december-2026-rainy-season-starts',
+ 'slugs': {'es': 'bmkg-aviso-lluvias-fuertes-sumba-11-13-diciembre-2026-llega-temporada-lluvias',
+           'id': 'bmkg-peringatan-hujan-lebat-sumba-11-13-desember-2026-awal-musim-hujan'},
+ 'date': '2026-12-12',
+ 'time': '06:40',
+ 'dateline': 'KUPANG',
+ 'kind': 'brief',
+ 'top': True,
+ 'img_key': 'sumba-rainy-season',
+ 'keywords': {'en': ['Sumba weather warning',
+                     'Sumba rainy season December 2026',
+                     'BMKG heavy rain NTT',
+                     'Sumba weather December',
+                     'Southwest Sumba heavy rain'],
+              'es': ['tiempo en Sumba diciembre',
+                     'aviso de lluvias Sumba',
+                     'temporada de lluvias Sumba 2026',
+                     'BMKG lluvias fuertes NTT',
+                     'Sumba Suroccidental lluvia'],
+              'id': ['cuaca Sumba Desember 2026',
+                     'peringatan hujan lebat Sumba',
+                     'awal musim hujan NTT 2026',
+                     'BMKG hujan lebat NTT',
+                     'hujan lebat Sumba Barat Daya']},
+ 'en': {'title': 'BMKG warns of heavy rain across Sumba from 11 to 13 December',
+        'dek': 'The Kupang weather office put Southwest Sumba on alert for heavy to very heavy rain on 11 December, with rain '
+               'forecast on all four regencies.',
+        'answer': "BMKG's El Tari station in Kupang said on Friday 11 December 2026 that moderate to heavy rain, lightning and "
+                  'gusty wind are forecast across much of Sumba from 11 to 13 December, as NTT moves from the dry to the rainy '
+                  'season. Southwest Sumba was on alert for heavy to very heavy rain on 11 December, according to ANTARA, as '
+                  'carried by Koran Jakarta.',
+        'keys': ['On Friday 11 December 2026, forecaster Listy Aziza Kurnianingrum of BMKG El Tari Kupang said NTT is moving '
+                 'from the dry season into the rainy season.',
+                 'Alert status (siaga) for heavy to very heavy rain on 11 December: Southwest Sumba, plus Manggarai Barat, '
+                 'Manggarai, Ende, South Central Timor and Belu.',
+                 'Moderate to heavy rain forecast for West, Central and East Sumba on 11 December, and for all four Sumba '
+                 'regencies on Saturday 12 December.',
+                 'On Sunday 13 December the list includes Southwest, West and Central Sumba; East Sumba is not named.',
+                 'The reports mention no closed roads, flight cancellations or ferry changes in Sumba.'],
+        'visitors': 'Expect showers and thunderstorms rather than a settled forecast if you travel this weekend. Allow extra '
+                    'time on unpaved or hilly roads, check your flight and ferry status on the day, and avoid river crossings '
+                    'and beach swims during heavy rain or lightning.',
+        'body': "<p>BMKG, Indonesia's meteorology agency, has forecast moderate to heavy rain across Sumba from Friday 11 to "
+                "Sunday 13 December 2026. The warning came from its El Tari station in Kupang, and ANTARA's report was carried "
+                'by Koran Jakarta on 11 December. All times are WITA (UTC+8).</p><h2>Where the heavy rain is '
+                'forecast</h2><p>Forecaster Listy Aziza Kurnianingrum said in Kupang on Friday that East Nusa Tenggara (NTT), '
+                'the province that includes Sumba, is moving from the dry season into the rainy season, and that some areas have '
+                'already had early rain. She warned of moderate to heavy rain with lightning and gusty wind that could cause '
+                'hydrometeorological disasters, such as floods and landslides, and disrupt daily '
+                'activity.</p><table><thead><tr><th>Day</th><th>Sumba regencies named by '
+                'BMKG</th></tr></thead><tbody><tr><td>Fri 11 December</td><td>West, Central and East Sumba: moderate to heavy '
+                'rain. Southwest Sumba: alert for heavy to very heavy rain</td></tr><tr><td>Sat 12 December</td><td>Southwest, '
+                'West, Central and East Sumba: moderate to heavy rain</td></tr><tr><td>Sun 13 December</td><td>Southwest, West '
+                'and Central Sumba: moderate to heavy rain</td></tr></tbody></table><p>An earlier BMKG early warning from '
+                'Kupang, reported by Media Indonesia on 6 December, had already listed Southwest, West and Central Sumba for '
+                'rain on 6 to 8 December. At that point BMKG said it had not issued an alert or a top-level warning.</p><h2>Is '
+                'this the start of the Sumba rainy season?</h2><p>It fits the seasonal outlook. On 30 September 2026 the BMKG '
+                "climatology station for NTT said 27 of the province's 28 seasonal zones would start the rainy season in "
+                'December, with the peak in January or February 2027. The NTT agriculture office, which published that outlook, '
+                "does not name Sumba. It follows BMKG's September warning that a very strong El Niño would delay the rains; see "
+                '<a href="/en/living/el-nino-late-rainy-season-ntt-sumba-2026/">our earlier report on the late '
+                'rains</a>.</p><h2>What it means</h2><p>For a traveller, the rain is a reason to plan with slack rather than to '
+                'cancel. Roads to the south coast and to waterfalls can turn slippery or muddy, and rivers rise quickly. Our '
+                'guide to <a href="/en/things-to-do/sumba-rainy-season/">Sumba in the rainy season</a> explains what changes, '
+                'and <a href="/en/living/bmkg-weather-wave-warnings-sumba/">how to read BMKG weather and wave warnings</a> shows '
+                'where to check the next update. For health and safety basics, see the <a '
+                'href="/en/getting-here/sumba-travel-safety-health/">travel safety guide</a>, and use the <a '
+                'href="/en/plan/">trip planner</a> to leave buffer days. Warnings can change within hours, so check BMKG\'s page '
+                'for your regency on the day.</p>',
+        'faq': [['Is it raining in Sumba now?',
+                 'BMKG El Tari Kupang forecast moderate to heavy rain for parts of Sumba on 11, 12 and 13 December 2026, with '
+                 'Southwest Sumba on alert for heavy to very heavy rain on 11 December.'],
+                ['Has the Sumba rainy season started?',
+                 'BMKG said on 11 December 2026 that NTT is moving from dry to rainy season and some areas already have early '
+                 'rain. Its September outlook put the start for most of NTT in December.'],
+                ['Are flights and ferries to Sumba affected by the rain warning?',
+                 'The reports on the warning mention no flight, ferry or road disruption in Sumba. Check with the airline, the '
+                 'ferry operator or the harbour office on the day of travel.']]},
+ 'es': {'title': 'BMKG avisa de lluvias fuertes en Sumba del 11 al 13 de diciembre',
+        'dek': 'La oficina meteorológica de Kupang puso en alerta a Sumba Suroccidental por lluvia fuerte a muy fuerte el 11 de '
+               'diciembre; llueve en las cuatro regencias.',
+        'answer': 'La estación El Tari de BMKG, en Kupang, dijo el viernes 11 de diciembre de 2026 que se prevén lluvias de '
+                  'moderadas a fuertes, rayos y viento racheado en buena parte de Sumba del 11 al 13 de diciembre, mientras NTT '
+                  'pasa de la estación seca a la lluviosa. Sumba Suroccidental estaba en alerta por lluvia fuerte a muy fuerte '
+                  'el 11 de diciembre, según ANTARA, recogida por Koran Jakarta.',
+        'keys': ['El viernes 11 de diciembre de 2026, la meteoróloga Listy Aziza Kurnianingrum, de BMKG El Tari Kupang, dijo que '
+                 'NTT pasa de la estación seca a la lluviosa.',
+                 'Alerta (siaga) por lluvia fuerte a muy fuerte el 11 de diciembre: Sumba Suroccidental, además de Manggarai '
+                 'Barat, Manggarai, Ende, Timor Centro Sur y Belu.',
+                 'Lluvia de moderada a fuerte prevista en Sumba Occidental, Central y Oriental el 11 de diciembre, y en las '
+                 'cuatro regencias el sábado 12.',
+                 'El domingo 13 de diciembre figuran Sumba Suroccidental, Occidental y Central; Sumba Oriental no aparece.',
+                 'Las informaciones no mencionan carreteras cortadas, vuelos cancelados ni cambios en los ferris de Sumba.'],
+        'visitors': 'Si viajas este fin de semana, cuenta con chubascos y tormentas más que con un tiempo estable. Deja margen '
+                    'en caminos sin asfaltar o con cuestas, consulta el estado de tu vuelo o ferri el mismo día y evita cruzar '
+                    'ríos o bañarte en la playa con lluvia fuerte o rayos.',
+        'body': '<p>BMKG, la agencia meteorológica de Indonesia, prevé lluvias de moderadas a fuertes en Sumba desde el viernes '
+                '11 hasta el domingo 13 de diciembre de 2026. El aviso procede de su estación El Tari, en Kupang, y la '
+                'información de ANTARA la publicó Koran Jakarta el 11 de diciembre. Las horas son WITA (UTC+8).</p><h2>Dónde se '
+                'esperan las lluvias más fuertes</h2><p>La meteoróloga Listy Aziza Kurnianingrum explicó en Kupang el viernes '
+                'que Nusa Tenggara Oriental (NTT), la provincia a la que pertenece Sumba, pasa de la estación seca a la '
+                'lluviosa, y que algunas zonas ya han tenido las primeras lluvias. Advirtió de lluvias de moderadas a fuertes, '
+                'con rayos y viento racheado, que pueden causar desastres hidrometeorológicos, como inundaciones y '
+                'deslizamientos, y alterar la vida diaria.</p><table><thead><tr><th>Día</th><th>Regencias de Sumba que cita '
+                'BMKG</th></tr></thead><tbody><tr><td>Vie 11 de diciembre</td><td>Sumba Occidental, Central y Oriental: lluvia '
+                'de moderada a fuerte. Sumba Suroccidental: alerta por lluvia fuerte a muy fuerte</td></tr><tr><td>Sáb 12 de '
+                'diciembre</td><td>Sumba Suroccidental, Occidental, Central y Oriental: lluvia de moderada a '
+                'fuerte</td></tr><tr><td>Dom 13 de diciembre</td><td>Sumba Suroccidental, Occidental y Central: lluvia de '
+                'moderada a fuerte</td></tr></tbody></table><p>Un aviso previo de BMKG desde Kupang, que Media Indonesia recogió '
+                'el 6 de diciembre, ya incluía a Sumba Suroccidental, Occidental y Central para las lluvias del 6 al 8 de '
+                'diciembre. Entonces BMKG dijo que no había emitido ninguna alerta ni el aviso máximo.</p><h2>¿Empieza ya la '
+                'temporada de lluvias en Sumba?</h2><p>Encaja con el pronóstico estacional. El 30 de septiembre de 2026, la '
+                'estación de climatología de BMKG para NTT dijo que 27 de las 28 zonas estacionales de la provincia empezarían '
+                'la temporada lluviosa en diciembre, con el máximo en enero o febrero de 2027. La consejería de agricultura de '
+                'NTT, que publicó ese pronóstico, no menciona Sumba. Se suma a la advertencia de BMKG de septiembre de que un El '
+                'Niño muy fuerte retrasaría las lluvias; consulta <a '
+                'href="/es/living/el-nino-retrasa-lluvias-sumba-ntt-diciembre-2026/">nuestra información anterior sobre el '
+                'retraso</a>.</p><h2>Qué significa</h2><p>Para quien viaja, la lluvia es motivo para planificar con margen, no '
+                'para cancelar. Las carreteras de la costa sur y las de las cascadas pueden volverse resbaladizas o embarrarse, '
+                'y los ríos suben deprisa. Nuestra guía de <a href="/es/things-to-do/sumba-en-temporada-de-lluvias/">Sumba en '
+                'temporada de lluvias</a> explica qué cambia, y <a href="/es/living/bmkg-alertas-tiempo-olas-sumba/">cómo leer '
+                'los avisos de tiempo y olas de BMKG</a> indica dónde mirar la siguiente actualización. Para lo básico de salud '
+                'y seguridad, mira la <a href="/es/getting-here/es-seguro-viajar-a-sumba-salud-malaria/">guía de seguridad</a>, '
+                'y usa el <a href="/es/plan/">planificador de viaje</a> para dejar días de colchón. Los avisos pueden cambiar en '
+                'pocas horas: consulta la página de BMKG de tu regencia el mismo día.</p>',
+        'faq': [['¿Está lloviendo en Sumba ahora?',
+                 'BMKG El Tari Kupang previó lluvia de moderada a fuerte en partes de Sumba el 11, 12 y 13 de diciembre de 2026, '
+                 'con Sumba Suroccidental en alerta por lluvia fuerte a muy fuerte el 11 de diciembre.'],
+                ['¿Ha empezado la temporada de lluvias en Sumba?',
+                 'BMKG dijo el 11 de diciembre de 2026 que NTT pasa de la estación seca a la lluviosa y que algunas zonas ya '
+                 'tienen las primeras lluvias. Su pronóstico de septiembre situaba el inicio en diciembre para la mayor parte de '
+                 'NTT.'],
+                ['¿Afecta el aviso de lluvias a los vuelos y ferris a Sumba?',
+                 'Las informaciones sobre el aviso no mencionan problemas de vuelos, ferris o carreteras en Sumba. Consulta con '
+                 'la aerolínea, el operador del ferri o la capitanía el día del viaje.']]},
+ 'id': {'title': 'BMKG: hujan lebat di Sumba 11 sampai 13 Desember 2026',
+        'dek': 'BMKG Kupang menetapkan status siaga hujan lebat hingga sangat lebat di Sumba Barat Daya pada 11 Desember; hujan '
+               'diprakirakan di empat kabupaten.',
+        'answer': 'BMKG Stasiun Meteorologi El Tari Kupang menyampaikan pada Jumat 11 Desember 2026 bahwa hujan sedang hingga '
+                  'lebat disertai petir dan angin kencang diprakirakan terjadi di sebagian besar Sumba pada 11 hingga 13 '
+                  'Desember, seiring peralihan NTT dari musim kemarau ke musim hujan. Sumba Barat Daya berstatus siaga hujan '
+                  'lebat hingga sangat lebat pada 11 Desember, menurut ANTARA yang dimuat Koran Jakarta.',
+        'keys': ['Jumat 11 Desember 2026, prakirawan BMKG El Tari Kupang Listy Aziza Kurnianingrum menyebut NTT sedang beralih '
+                 'dari musim kemarau ke musim hujan.',
+                 'Status siaga hujan lebat hingga sangat lebat pada 11 Desember: Sumba Barat Daya, serta Manggarai Barat, '
+                 'Manggarai, Ende, TTS, dan Belu.',
+                 'Hujan sedang hingga lebat diprakirakan di Sumba Barat, Sumba Tengah, dan Sumba Timur pada 11 Desember, dan di '
+                 'keempat kabupaten di Sumba pada Sabtu 12 Desember.',
+                 'Pada Minggu 13 Desember tercantum Sumba Barat Daya, Sumba Barat, dan Sumba Tengah; Sumba Timur tidak disebut.',
+                 'Laporan tidak menyebut jalan terputus, penerbangan dibatalkan, atau perubahan jadwal kapal di Sumba.'],
+        'visitors': 'Jika Anda bepergian akhir pekan ini, bersiaplah menghadapi hujan dan petir, bukan cuaca yang stabil. Beri '
+                    'waktu lebih di jalan tanah atau berbukit, cek status penerbangan dan kapal pada hari keberangkatan, dan '
+                    'hindari menyeberang sungai atau berenang di pantai saat hujan lebat atau petir.',
+        'body': '<p>BMKG memprakirakan hujan sedang hingga lebat di Sumba dari Jumat 11 hingga Minggu 13 Desember 2026. '
+                'Peringatan itu disampaikan Stasiun Meteorologi El Tari Kupang, dan berita ANTARA dimuat Koran Jakarta pada 11 '
+                'Desember. Waktu ditulis dalam WITA (UTC+8).</p><h2>Wilayah yang diprakirakan hujan lebat</h2><p>Prakirawan '
+                'Listy Aziza Kurnianingrum di Kupang pada Jumat mengatakan Nusa Tenggara Timur (NTT) sedang beralih dari musim '
+                'kemarau ke musim hujan, dan sebagian wilayah sudah memasuki awal musim hujan. Ia mengingatkan hujan sedang '
+                'hingga lebat disertai petir dan angin kencang yang "berpotensi menyebabkan bencana hidrometeorologi dan '
+                'gangguan aktivitas masyarakat".</p><table><thead><tr><th>Hari</th><th>Kabupaten di Sumba yang disebut '
+                'BMKG</th></tr></thead><tbody><tr><td>Jumat 11 Desember</td><td>Sumba Barat, Sumba Tengah, Sumba Timur: hujan '
+                'sedang hingga lebat. Sumba Barat Daya: siaga hujan lebat hingga sangat lebat</td></tr><tr><td>Sabtu 12 '
+                'Desember</td><td>Sumba Barat Daya, Sumba Barat, Sumba Tengah, Sumba Timur: hujan sedang hingga '
+                'lebat</td></tr><tr><td>Minggu 13 Desember</td><td>Sumba Barat Daya, Sumba Barat, Sumba Tengah: hujan sedang '
+                'hingga lebat</td></tr></tbody></table><p>Peringatan dini BMKG sebelumnya dari Kupang, yang dimuat Media '
+                'Indonesia pada 6 Desember, sudah mencantumkan Sumba Barat Daya, Sumba Barat, dan Sumba Tengah untuk hujan pada '
+                '6 hingga 8 Desember. Saat itu BMKG menyatakan belum menetapkan status siaga maupun awas.</p><h2>Apakah ini awal '
+                'musim hujan di Sumba?</h2><p>Sesuai dengan prakiraan musiman. Pada 30 September 2026, Stasiun Klimatologi BMKG '
+                'untuk NTT menyampaikan bahwa 27 dari 28 zona musim di provinsi ini memasuki musim hujan pada Desember, dengan '
+                'puncak pada Januari atau Februari 2027. Dinas Pertanian dan Ketahanan Pangan NTT, yang menerbitkan prakiraan '
+                'itu, tidak menyebut Sumba secara khusus. Ini melanjutkan peringatan BMKG pada September bahwa El Nino sangat '
+                'kuat akan memundurkan hujan; baca <a '
+                'href="/id/living/el-nino-sangat-kuat-mundurkan-musim-hujan-ntt-sumba-2026/">laporan kami sebelumnya tentang '
+                'mundurnya hujan</a>.</p><h2>Apa artinya</h2><p>Bagi wisatawan, hujan adalah alasan untuk merencanakan '
+                'perjalanan dengan waktu cadangan, bukan membatalkannya. Jalan menuju pantai selatan dan air terjun bisa licin '
+                'atau berlumpur, dan sungai cepat meluap. Panduan kami tentang <a '
+                'href="/id/things-to-do/sumba-saat-musim-hujan/">Sumba saat musim hujan</a> menjelaskan apa yang berubah, dan <a '
+                'href="/id/living/cara-membaca-peringatan-cuaca-gelombang-bmkg-sumba/">cara membaca peringatan cuaca dan '
+                'gelombang BMKG</a> menunjukkan tempat memeriksa pembaruan berikutnya. Untuk dasar kesehatan dan keselamatan, '
+                'lihat <a href="/id/getting-here/keamanan-dan-kesehatan-wisata-sumba/">panduan keamanan</a>, dan gunakan <a '
+                'href="/id/plan/">perencana perjalanan</a> untuk menyisakan hari cadangan. Peringatan dapat berubah dalam '
+                'hitungan jam, jadi periksa halaman BMKG untuk kabupaten Anda pada hari keberangkatan.</p>',
+        'faq': [['Apakah sedang hujan di Sumba?',
+                 'BMKG El Tari Kupang memprakirakan hujan sedang hingga lebat di sebagian Sumba pada 11, 12, dan 13 Desember '
+                 '2026, dengan Sumba Barat Daya berstatus siaga hujan lebat hingga sangat lebat pada 11 Desember.'],
+                ['Apakah musim hujan di Sumba sudah mulai?',
+                 'BMKG menyampaikan pada 11 Desember 2026 bahwa NTT beralih dari kemarau ke musim hujan dan sebagian wilayah '
+                 'sudah mengalami awal musim hujan. Prakiraan September menempatkan awal musim hujan di sebagian besar NTT pada '
+                 'Desember.'],
+                ['Apakah peringatan hujan memengaruhi penerbangan dan kapal ke Sumba?',
+                 'Laporan tentang peringatan itu tidak menyebut gangguan penerbangan, kapal, atau jalan di Sumba. Periksa ke '
+                 'maskapai, operator kapal, atau kantor pelabuhan pada hari keberangkatan.']]},
+ 'sources': [['Koran Jakarta (ANTARA): BMKG: Hujan Lebat di NTT Berpotensi Menyebabkan Bencana Hidrometeorologi (11 Dec 2026)',
+              'https://koran-jakarta.com/2026-12-11/bmkg-hujan-lebat-di-ntt-berpotensi-menyebabkan-bencana-hidrometeorologi'],
+             ['Indo Maritim: Waspadai Hujan Lebat di Nusa Tenggara Timur (11 Dec 2026)',
+              'https://www.indomaritim.com/2026/12/11/waspadai-hujan-lebat-di-nusa-tenggara-timur/'],
+             ['Media Indonesia: BMKG Peringatkan Potensi Hujan Lebat di Sembilan Kabupaten NTT hingga 8 Desember (6 Dec 2026)',
+              'https://mediaindonesia.com/nusantara/964387/bmkg-peringatkan-potensi-hujan-lebat-di-sembilan-kabupaten-ntt-hingga-8-desember'],
+             ['Dinas Pertanian dan Ketahanan Pangan NTT: Musim Hujan 2026/2027 di NTT Diprediksi Mundur (30 Sep 2026)',
+              'https://distankp.nttprov.go.id/prediksi-musim-hujan-ntt-2026-2027-jadwal-tanam/']]},
 {'section': 'business',
  'slug': 'east-sumba-seaweed-target-39700-tonnes-2027-ped-kupang-meeting',
  'slugs': {'es': 'sumba-oriental-meta-39700-toneladas-algas-2027-reunion-kupang',
@@ -11,7 +212,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'KUPANG',
  'kind': 'brief',
- 'top': True,
  'image': {'ai': False,
            'credit': '06Ivonne',
            'license': 'CC BY-SA 4.0',
