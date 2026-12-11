@@ -1,6 +1,6 @@
 Title: Houses for sale in Uruguay (13, from €23,489) · RealHunt
 URL: https://realhunt.co/homes/uruguay
-Updated: 2026-12-10
+Updated: 2026-12-11
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Uruguay
@@ -11,9 +11,9 @@ List last changed 10 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€93,4252-bedroom cabin and studio with garden near the beachPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 12 days on RealHunt](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [CheapestNew€23,489House two blocks from the bridgeCarmelo, Colonia175 m² · 1 bed · €134/m² · 4 days on RealHunt](https://realhunt.co/deal/uy-carmelo-house-23k-0776)
-- [Most space for the moneyNew€40,0393-bedroom house with a wood stove on a 302 m² plot in RiveraLagos del Norte, Rivera150 m² · 3 bed · €267/m² · 4 days on RealHunt](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l)
+- [Best scoreNew€93,4252-bedroom cabin and studio with garden near the beachPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 13 days on RealHunt](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [CheapestNew€23,489House two blocks from the bridgeCarmelo, Colonia175 m² · 1 bed · €134/m² · 5 days on RealHunt](https://realhunt.co/deal/uy-carmelo-house-23k-0776)
+- [Most space for the moneyNew€40,0393-bedroom house with a wood stove on a 302 m² plot in RiveraLagos del Norte, Rivera150 m² · 3 bed · €267/m² · 5 days on RealHunt](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l)
 
 RealHunt lists 13 houses for sale in Uruguay today, priced from €23,489 to €186,300. The cheapest costs €23,489: [House two blocks from the bridge in Carmelo](https://realhunt.co/deal/uy-carmelo-house-23k-0776), in Carmelo (175 m², 1 bedroom). The median price is €133,264 (€547/m²), against €106,500 (€930/m²) for the 1741 homes on RealHunt in 39 countries.
 
@@ -38,7 +38,7 @@ Top score
 Buying costs
 5–8%
 
-Data of 10 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 11 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -46,19 +46,19 @@ Data of 10 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/uruguay/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Uruguay)
 
-- [Score 92New€93,4252-bedroom cabin and studio with garden near the beachPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 12 days on RealHuntThis property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones.](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
-- [Score 91New€71,403House with a wood stove, barbecue area and garage in central RiveraRivera231 m² · 1 bed · €309/m² · 4 days on RealHuntA house of about 231 m² on a 309 m² plot on Gral.](https://realhunt.co/deal/uy-rivera-house-71k-6bcp)
-- [Score 91New€40,0393-bedroom house with a wood stove on a 302 m² plot in RiveraLagos del Norte, Rivera150 m² · 3 bed · €267/m² · 4 days on RealHuntA spacious 150 m² house on a 302 m² plot in Lagos del Norte, Rivera, with a large living room, a dining room with a wood-burning stove and…](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l)
-- [Score 91New€23,489House two blocks from the bridgeCarmelo, Colonia175 m² · 1 bed · €134/m² · 4 days on RealHuntA house built in 1990 on Avenida Democracia in the east of Carmelo, two blocks from the bridge and a few steps from Avenida Rodó, with 175 m²…](https://realhunt.co/deal/uy-carmelo-house-23k-0776)
-- [Score 90New€71,6605-bedroom house on 1,225 m², a block from the seaPajas Blancas, Montevideo250 m² · 5 bed · €287/m² · 4 days on RealHuntA corner property on two plots with 1,225 m² of land just one block from the beach at Pajas Blancas, with 250 m² built: a large house with 5…](https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481)
-- [Score 90New€62,902Three houses on one 1,050 m² plotPando, Canelones196 m² · 5 bed · €321/m² · 4 days on RealHuntA single 1,050 m² plot in Pando with 196 m² built across three independent homes and an extra building to finish, in a quiet setting with open…](https://realhunt.co/deal/uy-pando-house-63k-1623)
-- [Score 88New€164,607House in good condition with wood stove and beach nearbyCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 12 days on RealHuntThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
-- [Score 85€180,300Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa GrandePlaya Grande, Maldonado115 m² · 2 bed · €1,568/m² · 20 days on RealHuntAsking US$198,000 (about €180,300).](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
-- [Score 85€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 20 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
-- [Score 82€150,300Recently built three-bed house three blocks from the beachLa Paloma, Rocha90 m² · 3 bed · €1,670/m² · 20 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
-- [Score 82€186,300Three-bedroom house with a barbecue patio near the ramblaColonia del Sacramento, Colonia113 m² · 3 bed · €1,649/m² · 22 days on RealHuntAsking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese…](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
-- [Score 81New€174,6223-bedroom house with garden and views of Villa Serrana in LavallejaVilla Serrana, Lavalleja183 m² · 3 bed · €954/m² · Added todayThe house has a living and dining room with a wood-burning stove, a separate kitchen and three bedrooms.](https://realhunt.co/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k)
-- [Score 77New€133,2641-bedroom house with pool and spacious patio in Rivera, RiveraRivera65 m² · 1 bed · €2,050/m² · Added todayThe house has one bedroom, a kitchen with a barbecue grill, and a living room with a wood-burning stove.](https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k)
+- [Score 92New€93,4252-bedroom cabin and studio with garden near the beachPiedras de Afilar, Canelones173 m² · 2 bed · €540/m² · 13 days on RealHuntThis property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Canelones.](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k)
+- [Score 91New€71,403House with a wood stove, barbecue area and garage in central RiveraRivera231 m² · 1 bed · €309/m² · 5 days on RealHuntA house of about 231 m² on a 309 m² plot on Gral.](https://realhunt.co/deal/uy-rivera-house-71k-6bcp)
+- [Score 91New€40,0393-bedroom house with a wood stove on a 302 m² plot in RiveraLagos del Norte, Rivera150 m² · 3 bed · €267/m² · 5 days on RealHuntA spacious 150 m² house on a 302 m² plot in Lagos del Norte, Rivera, with a large living room, a dining room with a wood-burning stove and…](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l)
+- [Score 91New€23,489House two blocks from the bridgeCarmelo, Colonia175 m² · 1 bed · €134/m² · 5 days on RealHuntA house built in 1990 on Avenida Democracia in the east of Carmelo, two blocks from the bridge and a few steps from Avenida Rodó, with 175 m²…](https://realhunt.co/deal/uy-carmelo-house-23k-0776)
+- [Score 90New€71,6605-bedroom house on 1,225 m², a block from the seaPajas Blancas, Montevideo250 m² · 5 bed · €287/m² · 5 days on RealHuntA corner property on two plots with 1,225 m² of land just one block from the beach at Pajas Blancas, with 250 m² built: a large house with 5…](https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481)
+- [Score 90New€62,902Three houses on one 1,050 m² plotPando, Canelones196 m² · 5 bed · €321/m² · 5 days on RealHuntA single 1,050 m² plot in Pando with 196 m² built across three independent homes and an extra building to finish, in a quiet setting with open…](https://realhunt.co/deal/uy-pando-house-63k-1623)
+- [Score 88New€164,607House in good condition with wood stove and beach nearbyCerros de los Rochas, Rocha301 m² · 8 bed · €547/m² · 13 days on RealHuntThis property is in good condition and comprises two houses and a cabin on one 510 m² plot.](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k)
+- [Score 85€180,300Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa GrandePlaya Grande, Maldonado115 m² · 2 bed · €1,568/m² · 21 days on RealHuntAsking US$198,000 (about €180,300).](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
+- [Score 85€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 21 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
+- [Score 82€150,300Recently built three-bed house three blocks from the beachLa Paloma, Rocha90 m² · 3 bed · €1,670/m² · 21 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
+- [Score 82€186,300Three-bedroom house with a barbecue patio near the ramblaColonia del Sacramento, Colonia113 m² · 3 bed · €1,649/m² · 23 days on RealHuntAsking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese…](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
+- [Score 81New€174,6223-bedroom house with garden and views of Villa Serrana in LavallejaVilla Serrana, Lavalleja183 m² · 3 bed · €954/m² · 1 day on RealHuntThe house has a living and dining room with a wood-burning stove, a separate kitchen and three bedrooms.](https://realhunt.co/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k)
+- [Score 77New€133,2641-bedroom house with pool and spacious patio in Rivera, RiveraRivera65 m² · 1 bed · €2,050/m² · 1 day on RealHuntThe house has one bedroom, a kitchen with a barbecue grill, and a living room with a wood-burning stove.](https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k)
 
 ### Compare the 13 homes, cheapest first
 
@@ -163,9 +163,9 @@ Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-uru
 
 Neighbouring countries [Brazil 16](https://realhunt.co/homes/brazil)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 294](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 145](https://realhunt.co/homes/united-states) [Italy 111](https://realhunt.co/homes/italy) [Greece 93](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 30](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Panama 9](https://realhunt.co/homes/panama) [Colombia 8](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 145](https://realhunt.co/homes/united-states) [Italy 110](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 30](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Panama 9](https://realhunt.co/homes/panama) [Colombia 8](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 11 of these 13 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 13 of these 13 homes were checked against the original listing in the last 30 days.
 
 These listings come from infocasas.com.uy (7), green-acres.fr (4), green-acres.es (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
@@ -174,4 +174,4 @@ These listings come from infocasas.com.uy (7), green-acres.fr (4), green-acres.e
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Uruguay](https://realhunt.co/sitemap/uruguay)
 
 ---
-Source: https://realhunt.co/homes/uruguay (RealHunt, 2026-12-10). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/uruguay (RealHunt, 2026-12-11). Licence CC BY 4.0: quote it with a link to the page.

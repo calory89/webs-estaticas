@@ -33,8 +33,8 @@ Impuesto sobre los ingresos por alquiler: El alquiler pagado a un no residente t
 - [7.400 € · Chalet de montaña con estufa de leña y altillo en el bosque de Hida](https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056) · Shokawa, Takayama, Gifu · nota 93 · 94 m² · 2 dorm.
 - [10.240 € · Cabaña de montaña con agua de aguas termales en el grifo, una gran plataforma y vistas lejanas al mar en Izu](https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694) · Amagi Kogen, Ito, Shizuoka · nota 91 · 66 m² · 2 dorm.
 - [22.750 € · Cabaña forestal revestida de cedro renovada en 2023, con una plataforma y una gran habitación de altillo](https://realhunt.co/es/deal/jp-agano-forest-cabin-23k-775004) · Shinkoji Village, Agano, Niigata · nota 90 · 75 m² · 3 dorm.
-- [19.910 € · Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama](https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · nota 89 · 70 m² · 2 dorm.
 - [18.770 € · Casa de 3 dormitorios completamente renovada en Gifu con cocina nueva de fábrica](https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953) · Akutami, Gifu · nota 89 · 69 m² · 3 dorm.
+- [19.910 € · Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama](https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · nota 89 · 70 m² · 2 dorm.
 
 [Las 30 casas en Japón](https://realhunt.co/es/homes/japan)
 
@@ -65,4 +65,4 @@ Impuesto sobre los ingresos por alquiler: El alquiler pagado a un no residente t
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/japan (RealHunt, 2026-12-10)
+Fuente: https://realhunt.co/es/guide/japan (RealHunt, 2026-12-11)

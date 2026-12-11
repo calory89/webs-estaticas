@@ -2,17 +2,9 @@
  "noindex_copies": 15,
  "written_by_hand": {
   "pages": 1855,
-  "words": 3210038,
+  "words": 3218023,
   "english": 33,
   "failed": [
-   {
-    "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
-    "english": 1,
-    "words": 1646,
-    "hits": [
-     "map"
-    ]
-   },
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056",
     "english": 1,
@@ -22,9 +14,33 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
+    "english": 1,
+    "words": 1646,
+    "hits": [
+     "map"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694",
     "english": 1,
     "words": 1681,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899",
+    "english": 1,
+    "words": 1751,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
+    "english": 1,
+    "words": 1805,
     "hits": [
      "map"
     ]
@@ -49,22 +65,6 @@
     "url": "https://realhunt.co/es/deal/jp-akagi-villa-28k-082879",
     "english": 1,
     "words": 1530,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899",
-    "english": 1,
-    "words": 1751,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
-    "english": 1,
-    "words": 1805,
     "hits": [
      "map"
     ]
@@ -259,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1765,
+ "twins": 1766,
  "groups": {
   "homes": {
    "pages": 1741,
@@ -270,9 +270,9 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1196,
-   "twins": 1196,
-   "words": 1052583,
+   "pages": 1197,
+   "twins": 1197,
+   "words": 1052403,
    "english": 0,
    "spanish_pct": 100
   },
@@ -287,7 +287,7 @@
   "content": {
    "pages": 609,
    "twins": 607,
-   "words": 499359,
+   "words": 499367,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

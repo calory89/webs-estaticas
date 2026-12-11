@@ -1,8 +1,8 @@
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 10 December 2026, RealHunt lists 11 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 11 homes is €79,000 (€460 per m², from the 11 homes with a known size); the cheapest costs €35,000 and the most expensive €229,000.
+On 11 December 2026, RealHunt lists 11 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 11 homes is €79,000 (€460 per m², from the 11 homes with a known size); the cheapest costs €35,000 and the most expensive €229,000.
 
-Source: RealHunt, https://realhunt.co/homes/estonia · Updated 10 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/estonia · Updated 11 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 | Median size | 134 m² |
 | Cheapest and most expensive | €35,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 90 |
-| Date of these figures | 10 December 2026 |
+| Date of these figures | 11 December 2026 |
 
 ## The 11 homes, best score first
 

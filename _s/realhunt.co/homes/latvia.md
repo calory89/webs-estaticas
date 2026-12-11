@@ -1,6 +1,6 @@
 Title: Houses for sale in Latvia (6, from €30,000) · RealHunt
 URL: https://realhunt.co/homes/latvia
-Updated: 2026-12-10
+Updated: 2026-12-11
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Latvia
@@ -11,9 +11,9 @@ List last changed 10 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€49,00010-room brick house with 6,400 m² of land by the forestStaicele, Limbaži249 m² · €197/m² · 4 days on RealHunt](https://realhunt.co/deal/lv-staicele-house-49k-idhj)
-- [CheapestNew€30,000Historic two-storey stone house with a building plot near the Abava river in SabileJaunsabile, Sabile162 m² · €185/m² · 4 days on RealHunt](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj)
-- [Most space for the moneyNew€80,000House with sauna and garage near the Gauja river and the sea, with trains to RigaGauja, near Riga151 m² · €530/m² · 7 days on RealHunt](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
+- [Best scoreNew€49,00010-room brick house with 6,400 m² of land by the forestStaicele, Limbaži249 m² · €197/m² · 5 days on RealHunt](https://realhunt.co/deal/lv-staicele-house-49k-idhj)
+- [CheapestNew€30,000Historic two-storey stone house with a building plot near the Abava river in SabileJaunsabile, Sabile162 m² · €185/m² · 5 days on RealHunt](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj)
+- [Most space for the moneyNew€80,000House with sauna and garage near the Gauja river and the sea, with trains to RigaGauja, near Riga151 m² · €530/m² · 8 days on RealHunt](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
 
 RealHunt lists 6 houses for sale in Latvia today, priced from €30,000 to €225,000. The cheapest costs €30,000: [Historic two-storey stone house with a building plot near the Abava river in Sabile](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj), in Jaunsabile (162 m²). The median price is €140,000 (€714/m²), against €106,500 (€930/m²) for the 1741 homes on RealHunt in 39 countries.
 
@@ -35,7 +35,7 @@ Median size
 Top score
 94
 
-Data of 10 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 11 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,12 +43,12 @@ Data of 10 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Latvia)
 
-- [Score 94New€49,00010-room brick house with 6,400 m² of land by the forestStaicele, Limbaži249 m² · €197/m² · 4 days on RealHuntA 249 m², 10-room brick house in the small riverside town of Staicele, on a 6,390 m² plot with the forest as its neighbour and the Salaca river…](https://realhunt.co/deal/lv-staicele-house-49k-idhj)
-- [Score 92New€30,000Historic two-storey stone house with a building plot near the Abava river in SabileJaunsabile, Sabile162 m² · €185/m² · 4 days on RealHuntA historic two-storey masonry house of 162 m² in Jaunsabile, Sabile, laid out as five flats, on 800 m² of land, sold together with a 1,630 m² free…](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj)
-- [Score 90New€80,000House with sauna and garage near the Gauja river and the sea, with trains to RigaGauja, near Riga151 m² · €530/m² · 7 days on RealHuntA 151 m² house in Gauja village near Carnikava: a 1990 house with a new part added in 2007, a garage and a sauna.](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
-- [Score 85New€225,000Renovated two-storey house with gardenSalaspils, Riga239 m² · €941/m² · Added todayThis renovated two-storey detached house has two separate rooms on each floor and a veranda.](https://realhunt.co/deal/lv-salaspils-renovated-house-garden-sauna-225k)
-- [Score 81New€225,0004-bedroom log house with a lake and terracesZaube, Vidzeme179 m² · 4 bed · €1,257/m² · Added todayThe 179.4 m² log house has four bedrooms, two bathrooms, a fireplace and a terrace.](https://realhunt.co/deal/lv-zaube-log-house-private-lake-terraces-225k)
-- [Score 81New€140,0003-bedroom house with an orchard and lake accessKombuļi, Latgale196 m² · 3 bed · €714/m² · Added todayThe two-storey house has 3 bedrooms, a spacious living room with a fireplace, a kitchen and a bathroom.](https://realhunt.co/deal/lv-kombuli-house-orchard-lake-access-140k)
+- [Score 94New€49,00010-room brick house with 6,400 m² of land by the forestStaicele, Limbaži249 m² · €197/m² · 5 days on RealHuntA 249 m², 10-room brick house in the small riverside town of Staicele, on a 6,390 m² plot with the forest as its neighbour and the Salaca river…](https://realhunt.co/deal/lv-staicele-house-49k-idhj)
+- [Score 92New€30,000Historic two-storey stone house with a building plot near the Abava river in SabileJaunsabile, Sabile162 m² · €185/m² · 5 days on RealHuntA historic two-storey masonry house of 162 m² in Jaunsabile, Sabile, laid out as five flats, on 800 m² of land, sold together with a 1,630 m² free…](https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj)
+- [Score 90New€80,000House with sauna and garage near the Gauja river and the sea, with trains to RigaGauja, near Riga151 m² · €530/m² · 8 days on RealHuntA 151 m² house in Gauja village near Carnikava: a 1990 house with a new part added in 2007, a garage and a sauna.](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
+- [Score 85New€225,000Renovated two-storey house with gardenSalaspils, Riga239 m² · €941/m² · 1 day on RealHuntThis renovated two-storey detached house has two separate rooms on each floor and a veranda.](https://realhunt.co/deal/lv-salaspils-renovated-house-garden-sauna-225k)
+- [Score 81New€225,0004-bedroom log house with a lake and terracesZaube, Vidzeme179 m² · 4 bed · €1,257/m² · 1 day on RealHuntThe 179.4 m² log house has four bedrooms, two bathrooms, a fireplace and a terrace.](https://realhunt.co/deal/lv-zaube-log-house-private-lake-terraces-225k)
+- [Score 81New€140,0003-bedroom house with an orchard and lake accessKombuļi, Latgale196 m² · 3 bed · €714/m² · 1 day on RealHuntThe two-storey house has 3 bedrooms, a spacious living room with a fireplace, a kitchen and a bathroom.](https://realhunt.co/deal/lv-kombuli-house-orchard-lake-access-140k)
 
 ### Compare the 6 homes, cheapest first
 
@@ -105,9 +105,9 @@ By setting [Village houses 4](https://realhunt.co/homes/latvia/village-houses)
 
 By feature [With a garden 4](https://realhunt.co/cheap-houses/with-garden-in-latvia) [With a sauna 3](https://realhunt.co/cheap-houses/with-sauna-in-latvia) [With land 3](https://realhunt.co/cheap-houses/with-land-in-latvia)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 294](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 145](https://realhunt.co/homes/united-states) [Italy 111](https://realhunt.co/homes/italy) [Greece 93](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 30](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Panama 9](https://realhunt.co/homes/panama) [Colombia 8](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 145](https://realhunt.co/homes/united-states) [Italy 110](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 30](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Panama 9](https://realhunt.co/homes/panama) [Colombia 8](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 6 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 6 of these 6 homes were checked against the original listing in the last 30 days.
 
 These listings come from green-acres.es (3), green-acres.fr (2), lv.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
@@ -116,4 +116,4 @@ These listings come from green-acres.es (3), green-acres.fr (2), lv.green-acres.
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Latvia](https://realhunt.co/sitemap/latvia)
 
 ---
-Source: https://realhunt.co/homes/latvia (RealHunt, 2026-12-10). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/latvia (RealHunt, 2026-12-11). Licence CC BY 4.0: quote it with a link to the page.

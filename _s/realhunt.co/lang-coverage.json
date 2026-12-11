@@ -22,7 +22,7 @@
     "town": 15
    },
    "by_country": {
-    "denmark": 83,
+    "denmark": 84,
     "sweden": 34,
     "japan": 40,
     "germany": 13,
@@ -43,7 +43,7 @@
     "all countries": 32,
     "france": 74,
     "spain": 76,
-    "italy": 68,
+    "italy": 67,
     "united-states": 35,
     "poland": 17,
     "greece": 21,
@@ -54,9 +54,9 @@
     "panama": 5,
     "uruguay": 8
    },
-   "homes": 1677,
-   "homes_with_title": 1577,
-   "not_published": 451,
+   "homes": 1670,
+   "homes_with_title": 1570,
+   "not_published": 452,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -135,11 +135,11 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/achaea",
+     "path": "/homes/greece/euboea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/euboea",
+     "path": "/homes/greece/achaea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -317,7 +317,7 @@
     "town": 14
    },
    "by_country": {
-    "denmark": 54,
+    "denmark": 55,
     "sweden": 15,
     "japan": 16,
     "germany": 8,
@@ -338,7 +338,7 @@
     "all countries": 5,
     "france": 52,
     "spain": 45,
-    "italy": 40,
+    "italy": 39,
     "united-states": 17,
     "poland": 7,
     "greece": 9,
@@ -349,9 +349,9 @@
     "panama": 2,
     "uruguay": 3
    },
-   "homes": 1677,
-   "homes_with_title": 1577,
-   "not_published": 278,
+   "homes": 1670,
+   "homes_with_title": 1570,
+   "not_published": 279,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -394,11 +394,11 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/achaea",
+     "path": "/homes/greece/euboea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/euboea",
+     "path": "/homes/greece/achaea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -616,7 +616,7 @@
     "town": 15
    },
    "by_country": {
-    "denmark": 83,
+    "denmark": 84,
     "sweden": 34,
     "japan": 40,
     "germany": 13,
@@ -637,7 +637,7 @@
     "all countries": 32,
     "france": 74,
     "spain": 76,
-    "italy": 68,
+    "italy": 67,
     "united-states": 35,
     "poland": 17,
     "greece": 21,
@@ -648,9 +648,9 @@
     "panama": 5,
     "uruguay": 8
    },
-   "homes": 1677,
-   "homes_with_title": 1577,
-   "not_published": 451,
+   "homes": 1670,
+   "homes_with_title": 1570,
+   "not_published": 452,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -729,11 +729,11 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/achaea",
+     "path": "/homes/greece/euboea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/euboea",
+     "path": "/homes/greece/achaea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -915,7 +915,7 @@
     "town": 15
    },
    "by_country": {
-    "denmark": 83,
+    "denmark": 84,
     "sweden": 33,
     "japan": 39,
     "germany": 12,
@@ -936,7 +936,7 @@
     "all countries": 32,
     "france": 71,
     "spain": 75,
-    "italy": 66,
+    "italy": 65,
     "united-states": 35,
     "poland": 16,
     "greece": 21,
@@ -947,9 +947,9 @@
     "panama": 5,
     "uruguay": 6
    },
-   "homes": 1677,
-   "homes_with_title": 1577,
-   "not_published": 471,
+   "homes": 1670,
+   "homes_with_title": 1570,
+   "not_published": 472,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -1028,11 +1028,11 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/achaea",
+     "path": "/homes/greece/euboea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/euboea",
+     "path": "/homes/greece/achaea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1214,7 +1214,7 @@
     "town": 15
    },
    "by_country": {
-    "denmark": 83,
+    "denmark": 84,
     "sweden": 33,
     "japan": 39,
     "germany": 12,
@@ -1235,7 +1235,7 @@
     "all countries": 32,
     "france": 71,
     "spain": 75,
-    "italy": 66,
+    "italy": 65,
     "united-states": 35,
     "poland": 16,
     "greece": 21,
@@ -1246,9 +1246,9 @@
     "panama": 5,
     "uruguay": 6
    },
-   "homes": 1677,
-   "homes_with_title": 1577,
-   "not_published": 471,
+   "homes": 1670,
+   "homes_with_title": 1570,
+   "not_published": 472,
    "not_published_sample": [
     {
      "path": "/homes/poland",
@@ -1327,11 +1327,11 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/achaea",
+     "path": "/homes/greece/euboea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/homes/greece/euboea",
+     "path": "/homes/greece/achaea",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
