@@ -1995,7 +1995,6 @@ The price series, one reading per month of all the homes, is in [prices by count
 
 The last 60 days, newest first. A home whose advert went offline keeps its page with a notice.
 
-- 12 December 2026 4 no longer for sale (advert offline), 1 back: [Fully remodelled three-bedroom house in a gated complex with pool, Santa Marta](https://realhunt.co/deal/co-santa-marta-remodelled-house-pool-rodadero-590m), [Renovated stone house with a fireplace in the Monte Amiata woods at Selva, Santa Fiora](https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k), [Renovated stone house with terrace in medieval Arcidosso, Monte Amiata](https://realhunt.co/deal/it-tuscany-arcidosso-stone-house-terrace-115k), [Mountain chalet with a wood stove and a loft in the Hida forest](https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056), [Corner three-bed condo with three balconies in Downtown Hollywood](https://realhunt.co/deal/us-hollywood-140-501-290k).
 - 11 December 2026 8 no longer for sale (advert offline), 1 back: [4-bedroom brick house with garage, cellars and outbuildings in Orbec, Calvados](https://realhunt.co/deal/fr-orbec-brick-house-garage-cellars-88k), [Well maintained townhouse with garden and garage in Arnac-la-Poste, Haute-Vienne](https://realhunt.co/deal/fr-arnac-la-poste-well-maintained-townhouse-garden-garage-104k), [Fully renovated 3-bedroom stone village house with cellar in Beaumontois-en-Périgord, Dordogne](https://realhunt.co/deal/fr-beaumontois-en-perigord-renovated-stone-village-house-cellar-125k), [House with 7 bedrooms, garden and land in Dracy-Saint-Loup, Burgundy](https://realhunt.co/deal/fr-dracy-saint-loup-two-house-garden-land-142k), [Renovated 3-bedroom townhouse with cellar and clear views in Lacaune, Tarn](https://realhunt.co/deal/fr-lacaune-renovated-townhouse-cellar-views-85k), [Stone country house with garden and outbuildings in Marmande, Lot-et-Garonne](https://realhunt.co/deal/fr-marmande-stone-country-house-garden-outbuildings-90k) and 3 more.
 - 10 December 2026 2 no longer for sale (advert offline): [Renovated stone house with two independent apartments near beaches in Petacciato, Molise](https://realhunt.co/deal/it-petacciato-renovated-stone-house-independent-apartments-119k), [Move-in-ready 2-bed condo with new kitchen, Old Norwood Park, Chicago](https://realhunt.co/deal/us-chicago-old-norwood-park-6022-230k).
 - 6 December 2026 10 no longer for sale (advert offline), 2 back: [4-bedroom house with terrace and fireplace in Ourjout, Ariège](https://realhunt.co/deal/fr-ourjout-fireplace-terrace-house-village-108k), [Move-in ready house with garden, barn and wood stove in Saint-Jeanvrin, Cher](https://realhunt.co/deal/fr-saint-jeanvrin-ready-house-garden-barn-woodland-139k), [Townhouse with former bar, patio and roof solarium in Tolox, Málaga, Andalusia](https://realhunt.co/deal/es-tolox-townhouse-bar-roof-solarium-patio-76k), [Renovated 3-bedroom farmhouse with garden and fireplace in Adriers, Vienne](https://realhunt.co/deal/fr-adriers-renovated-farmhouse-garden-cellar-fireplace-122k), [Move-in ready 6-bedroom stone house with terrace and garden in Exideuil-sur-Vienne, Charente](https://realhunt.co/deal/fr-exideuil-sur-vienne-stone-house-wood-stove-terrace-150k), [Move-in ready 4-bedroom house with garden and garage in Manot, Charente](https://realhunt.co/deal/fr-manot-move-in-ready-house-garden-60k) and 6 more.
@@ -2320,6 +2319,20 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000)
 - [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month)
 - [All datasets](https://realhunt.co/research)
+
+
+---
+Source: https://realhunt.co/research/new-builds
+
+## State of cheap new builds
+
+A monthly report on the new-build homes under €100,000 that RealHunt tracks: how many there are, the cheapest countries and the median starting prices. Free to quote with a link to this page.
+
+### Where the figures come from
+
+Starting prices published by each developer and checked by RealHunt. They are asking prices, not sale prices, and they can change.
+
+See also [the Top 100 new builds by destination](https://realhunt.co/top), [prices by country](https://realhunt.co/research/prices) and [all our research](https://realhunt.co/research).
 
 
 ---
@@ -16878,101 +16891,103 @@ These listings come from fotocasa.es (23), sell-2-go.com (1). RealHunt is not an
 
 
 ---
-Source: https://realhunt.co/cheap-houses/with-sauna-in-latvia (updated 2026-12-10)
+Source: https://realhunt.co/cheap-houses/near-a-lake-in-estonia (updated 2026-12-06)
 
-## Houses with a sauna in Latvia
+## Cheap houses near a lake in Estonia
 
-List last changed 10 December 2026. Jump to the homes
+List last changed 6 December 2026. Jump to the homes
 
-3 homes from €80,000 median €225,000
+3 homes from €35,000 median €49,000
 
-RealHunt lists 3 houses with a sauna in Latvia today, priced from €80,000 to €225,000. The cheapest costs €80,000: [House with sauna and garage near the Gauja river and the sea, with trains to Riga](https://realhunt.co/deal/lv-gauja-house-80k-35jh), in Gauja (151 m²). The median price is €225,000 (€941/m²), against €140,000 (€714/m²) for the 6 homes we list in Latvia.
+RealHunt lists 3 houses near a lake in Estonia today, priced from €35,000 to €54,000. The cheapest costs €35,000: [Characterful house with a 2,200 m² garden near the lake in Puka](https://realhunt.co/deal/ee-puka-house-35k-a8ow), in Puka (134 m², 1 bedroom). The median price is €49,000 (€295/m²), against €79,000 (€460/m²) for the 11 homes we list in Estonia.
 
 Homes
 3
 
 From
-[€80,000](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
+[€35,000](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
 
 Median price
-€225,000
+€49,000
 
 Median per m²
-€941/m²
+€295/m²
 
 Median size
-179 m²
+152 m²
 
 Top score
-90
+93
 
 ### By budget
 
 ### The 3 homes, best score first
 
-Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Latvia)
+Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Estonia)
 
-- [Score 90New€80,000House with sauna and garage near the Gauja river and the sea, with trains to RigaGauja, near Riga151 m² · €530/m² · 9 days on RealHuntA 151 m² house in Gauja village near Carnikava: a 1990 house with a new part added in 2007, a garage and a sauna.](https://realhunt.co/deal/lv-gauja-house-80k-35jh)
-- [Score 85New€225,000Renovated two-storey house with gardenSalaspils, Riga239 m² · €941/m² · 2 days on RealHuntThis renovated two-storey detached house has two separate rooms on each floor and a veranda.](https://realhunt.co/deal/lv-salaspils-renovated-house-garden-sauna-225k)
-- [Score 81New€225,0004-bedroom log house with a lake and terracesZaube, Vidzeme179 m² · 4 bed · €1,257/m² · 2 days on RealHuntThe 179.4 m² log house has four bedrooms, two bathrooms, a fireplace and a terrace.](https://realhunt.co/deal/lv-zaube-log-house-private-lake-terraces-225k)
+- [Score 93New€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 9 days on RealHuntA 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake.](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
+- [Score 91New€49,0001930s log house with a sauna by Lake PeipusNina, Peipsiääre152 m² · €322/m² · 6 days on RealHuntA log house built in the 1930s and kept largely in its original form in Nina village, right by Lake Peipus, on a 2,465 m² plot with a separate 16…](https://realhunt.co/deal/ee-nina-house-49k-kq6p)
+- [Score 90New€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 6 days on RealHuntA characterful 134 m² house with 4 rooms in the quiet small town of Puka near Otepää, on a 2,192 m² plot with plenty of privacy and greenery and a…](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
 
 ### Compare the 3 homes, cheapest first
 
-Median price per m² of this list: €941/m².
+Median price per m² of this list: €295/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[House with sauna and garage near the Gauja river and the sea, with trains to Riga](https://realhunt.co/deal/lv-gauja-house-80k-35jh) | Gauja, near Riga | €80,000 | 151 m² | €530/m² | · | 90 | 3 Dec 2026
-[Renovated two-storey house with garden in Salaspils, Riga](https://realhunt.co/deal/lv-salaspils-renovated-house-garden-sauna-225k) | Salaspils, Riga | €225,000 | 239 m² | €941/m² | · | 85 | 10 Dec 2026
-[4-bedroom log house with a lake and terraces in Zaube, Vidzeme](https://realhunt.co/deal/lv-zaube-log-house-private-lake-terraces-225k) | Zaube, Vidzeme | €225,000 | 179 m² | €1,257/m² | 4 | 81 | 10 Dec 2026
+[Characterful house with a 2,200 m² garden near the lake in Puka](https://realhunt.co/deal/ee-puka-house-35k-a8ow) | Puka, Otepää | €35,000 | 134 m² | €261/m² | 1 | 90 | 6 Dec 2026
+[1930s log house with a sauna by Lake Peipus](https://realhunt.co/deal/ee-nina-house-49k-kq6p) | Nina, Peipsiääre | €49,000 | 152 m² | €322/m² | · | 91 | 6 Dec 2026
+[3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds) | Põltsamaa, Jõgevamaa | €54,000 | 183 m² | €295/m² | · | 93 | 3 Dec 2026
 
 ### The 3 homes in numbers
 
-- Size: half of them have 179 m² or more. The largest has 239 m²: [Renovated two-storey house with garden in Salaspils, Riga](https://realhunt.co/deal/lv-salaspils-renovated-house-garden-sauna-225k).
-- Bedrooms: 1 with 4 or more bedrooms; 2 listings do not say.
+- Size: half of them have 152 m² or more. The largest has 183 m²: [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds).
+- Bedrooms: 1 with 1 bedroom; 2 listings do not say.
 - Type: 3 houses.
-- Setting: 1 in villages, 1 in towns.
-- Where: the Riga area (1), Riga (1), Vidzeme (1).
-- Extras named in the listings: 1 with a garden, 1 with a terrace, 1 with a garage, 1 with a fireplace.
-- Scores: 81 to 90 out of 98. The best rated: [House with sauna and garage near the Gauja river and the sea, with trains to Riga](https://realhunt.co/deal/lv-gauja-house-80k-35jh).
-- Newest, added 10 December 2026: [Renovated two-storey house with garden in Salaspils, Riga](https://realhunt.co/deal/lv-salaspils-renovated-house-garden-sauna-225k). 3 of these homes were added in the last 30 days.
+- Setting: 2 in villages.
+- Where: Jõgevamaa (1), Otepää (1), Peipsiääre (1).
+- Extras named in the listings: 2 with a garden, 1 with a terrace, 1 with a garage, 1 with a sauna.
+- Scores: 90 to 93 out of 98. The best rated: [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds).
+- Newest, added 6 December 2026: [1930s log house with a sauna by Lake Peipus](https://realhunt.co/deal/ee-nina-house-49k-kq6p). 3 of these homes were added in the last 30 days.
 
 ### What to watch out for
 
-- As a group these homes score lowest on price (32/100 on average) and highest on distance to an airport (87/100).
+- As a group these homes score lowest on move-in condition (65/100 on average) and highest on price per m² (94/100).
 
 ### Questions buyers ask
 
-#### How much does a house with a sauna in Latvia cost?
+#### How much does a house near a lake in Estonia cost?
 
-Asking prices run from €80,000 to €225,000 across 3 homes. The median is €225,000, or €941/m².
+Asking prices run from €35,000 to €54,000 across 3 homes. The median is €49,000, or €295/m².
 
-#### What is the cheapest house with a sauna in Latvia?
+#### What is the cheapest house near a lake in Estonia?
 
-House with sauna and garage near the Gauja river and the sea, with trains to Riga in Gauja, listed at €80,000, 151 m². Its RealHunt score is 90.
+Characterful house with a 2,200 m² garden near the lake in Puka in Puka, listed at €35,000, 134 m², 1 bedroom. Its RealHunt score is 90.
 
-#### Where are the houses with a sauna in Latvia?
+#### Where are the houses near a lake in Estonia?
 
-Mostly in the Riga area (1), Riga (1), Vidzeme (1).
+Mostly in Jõgevamaa (1), Otepää (1), Peipsiääre (1).
 
-#### How big are the houses with a sauna in Latvia?
+#### How big are the houses near a lake in Estonia?
 
-The median is 179 m², and 4 or more bedrooms is the most common layout. The largest has 239 m², in Salaspils.
+The median is 152 m², and 1 bedroom is the most common layout. The largest has 183 m², in Põltsamaa.
 
-### More searches in Latvia
+### More searches in Estonia
 
-By budget [Under €80,000 3](https://realhunt.co/homes/latvia/under-80000) [Under €150,000 4](https://realhunt.co/homes/latvia/under-150000) [Under €300,000 6](https://realhunt.co/homes/latvia/under-300000)
+By budget [Under €50,000 3](https://realhunt.co/homes/estonia/under-50000) [Under €60,000 4](https://realhunt.co/homes/estonia/under-60000) [Under €80,000 6](https://realhunt.co/homes/estonia/under-80000) [Under €100,000 7](https://realhunt.co/homes/estonia/under-100000) [Under €150,000 8](https://realhunt.co/homes/estonia/under-150000) [Under €200,000 10](https://realhunt.co/homes/estonia/under-200000)
 
-By setting [Village houses 4](https://realhunt.co/homes/latvia/village-houses)
+By setting [Village houses 7](https://realhunt.co/homes/estonia/village-houses)
 
-By feature [With a garden 4](https://realhunt.co/cheap-houses/with-garden-in-latvia) [With land 3](https://realhunt.co/cheap-houses/with-land-in-latvia)
+By feature [With a garden 8](https://realhunt.co/cheap-houses/with-garden-in-estonia) [With a sauna 7](https://realhunt.co/cheap-houses/with-sauna-in-estonia) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-estonia) [With land 7](https://realhunt.co/cheap-houses/with-land-in-estonia) [With a garage 3](https://realhunt.co/cheap-houses/with-garage-in-estonia) [Under €500/m² 6](https://realhunt.co/cheap-houses/under-500-per-sqm-in-estonia) [Over 120 m² 8](https://realhunt.co/cheap-houses/over-120-sqm-in-estonia)
 
-With a sauna in other countries [Estonia 7](https://realhunt.co/cheap-houses/with-sauna-in-estonia) [Finland 5](https://realhunt.co/cheap-houses/with-sauna-in-finland) [Sweden 4](https://realhunt.co/cheap-houses/with-sauna-in-sweden)
+By feature and budget [With a garden under €100,000 5](https://realhunt.co/cheap-houses/with-garden-under-100000-in-estonia)
+
+Near a lake in other countries [United States 17](https://realhunt.co/cheap-houses/near-a-lake-in-united-states) [Italy 14](https://realhunt.co/cheap-houses/near-a-lake-in-italy) [Canada 6](https://realhunt.co/cheap-houses/near-a-lake-in-canada) [Sweden 6](https://realhunt.co/cheap-houses/near-a-lake-in-sweden) [Japan 4](https://realhunt.co/cheap-houses/near-a-lake-in-japan) [France 3](https://realhunt.co/cheap-houses/near-a-lake-in-france)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.es (2), lv.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (2), ee.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
-[Email me new homes in Latvia](https://realhunt.co/alerts?country=Latvia)[Filter and sort these homes](https://realhunt.co/?country=Latvia#filters)[All 6 homes in Latvia](https://realhunt.co/homes/latvia)[See these homes on the map](https://realhunt.co/map?country=Latvia)
+[Email me new homes in Estonia](https://realhunt.co/alerts?country=Estonia)[Filter and sort these homes](https://realhunt.co/?country=Estonia#filters)[All 11 homes in Estonia](https://realhunt.co/homes/estonia)[See these homes on the map](https://realhunt.co/map?country=Estonia)
 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method)
 
