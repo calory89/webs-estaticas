@@ -2,13 +2,13 @@
  "noindex_copies": 15,
  "written_by_hand": {
   "pages": 1855,
-  "words": 3218023,
+  "words": 3218373,
   "english": 33,
   "failed": [
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056",
     "english": 1,
-    "words": 1654,
+    "words": 1687,
     "hits": [
      "map"
     ]
@@ -16,7 +16,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
     "english": 1,
-    "words": 1646,
+    "words": 1610,
     "hits": [
      "map"
     ]
@@ -40,7 +40,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
     "english": 1,
-    "words": 1805,
+    "words": 1749,
     "hits": [
      "map"
     ]
@@ -259,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1766,
+ "twins": 1764,
  "groups": {
   "homes": {
    "pages": 1741,
@@ -270,9 +270,9 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1197,
-   "twins": 1197,
-   "words": 1052403,
+   "pages": 1195,
+   "twins": 1195,
+   "words": 1050548,
    "english": 0,
    "spanish_pct": 100
   },
@@ -287,7 +287,7 @@
   "content": {
    "pages": 609,
    "twins": 607,
-   "words": 499367,
+   "words": 499364,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

@@ -1,6 +1,6 @@
 Title: Houses for sale in Romania (7, from €46,000) · RealHunt
 URL: https://realhunt.co/homes/romania
-Updated: 2026-12-11
+Updated: 2026-12-12
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Romania
@@ -11,9 +11,9 @@ List last changed 6 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€46,000House in good condition with a 2,000 m² plotTerebești, Satu Mare214 m² · €215/m² · 5 days on RealHunt](https://realhunt.co/deal/ro-terebesti-house-46k-im5s)
-- [CheapestNew€48,000Renovated 2-bedroom house with terrace and outbuildingsCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 12 days on RealHunt](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
-- [Most space for the moneyNew€50,0003-bedroom house on a 1,800 m² plotValea lui Mihai, Bihor198 m² · 3 bed · €253/m² · 5 days on RealHunt](https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k)
+- [Best scoreNew€46,000House in good condition with a 2,000 m² plotTerebești, Satu Mare214 m² · €215/m² · 6 days on RealHunt](https://realhunt.co/deal/ro-terebesti-house-46k-im5s)
+- [CheapestNew€48,000Renovated 2-bedroom house with terrace and outbuildingsCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 13 days on RealHunt](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
+- [Most space for the moneyNew€50,0003-bedroom house on a 1,800 m² plotValea lui Mihai, Bihor198 m² · 3 bed · €253/m² · 6 days on RealHunt](https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k)
 
 RealHunt lists 7 houses for sale in Romania today, priced from €46,000 to €164,900. The cheapest costs €46,000: [House in good condition with a 2,000 m² plot in Terebești](https://realhunt.co/deal/ro-terebesti-house-46k-im5s), in Terebești (214 m²). The median price is €72,000 (€480/m²), against €106,500 (€930/m²) for the 1741 homes on RealHunt in 39 countries.
 
@@ -38,7 +38,7 @@ Top score
 Buying costs
 1–3%
 
-Data of 11 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 12 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -46,13 +46,13 @@ Data of 11 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Romania)
 
-- [Score 95New€46,000House in good condition with a 2,000 m² plotTerebești, Satu Mare214 m² · €215/m² · 5 days on RealHuntA house of 214 m² in good condition with 4 rooms in Terebești, Satu Mare, on a total plot of 20 ares, with no housing association.](https://realhunt.co/deal/ro-terebesti-house-46k-im5s)
-- [Score 94New€48,000Renovated 2-bedroom house with terrace and outbuildingsCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 12 days on RealHuntThis single-storey house has about 112 m² of usable area and was renovated inside in 2014.](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
-- [Score 94New€72,000Fully renovated 5-bedroom house with garden and river accessVașcău, Bihor County150 m² · 5 bed · €480/m² · 13 days on RealHuntFully renovated house in Vașcău, with the interior renovated in 2018 and the exterior in 2024.](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k)
-- [Score 93New€89,000Well maintained 3-bedroom house with garden and cellar in Mășloc, TimișMașloc, Timiș165 m² · 3 bed · €539/m² · 13 days on RealHuntThis well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space.](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k)
-- [Score 91New€50,0003-bedroom house on a 1,800 m² plotValea lui Mihai, Bihor198 m² · 3 bed · €253/m² · 5 days on RealHuntA house of 198 m² with 4 rooms including 3 bedrooms in Valea lui Mihai, Bihor, on a generous 1,802 m² plot with room for a garden, outbuildings or…](https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k)
-- [Score 89Price cut 3%€133,000Renovated 3-bedroom house with terrace and garageSăbăreni, Giurgiu175 m² · 3 bed · €760/m² · 12 days on RealHuntThe house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and…](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k)
-- [Score 88New€164,900Spacious 5-bedroom house with terraces and gardenPădureni, Timiș192 m² · 5 bed · €859/m² · 12 days on RealHuntThe house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows.](https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k)
+- [Score 95New€46,000House in good condition with a 2,000 m² plotTerebești, Satu Mare214 m² · €215/m² · 6 days on RealHuntA house of 214 m² in good condition with 4 rooms in Terebești, Satu Mare, on a total plot of 20 ares, with no housing association.](https://realhunt.co/deal/ro-terebesti-house-46k-im5s)
+- [Score 94New€48,000Renovated 2-bedroom house with terrace and outbuildingsCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 13 days on RealHuntThis single-storey house has about 112 m² of usable area and was renovated inside in 2014.](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
+- [Score 94New€72,000Fully renovated 5-bedroom house with garden and river accessVașcău, Bihor County150 m² · 5 bed · €480/m² · 14 days on RealHuntFully renovated house in Vașcău, with the interior renovated in 2018 and the exterior in 2024.](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k)
+- [Score 93New€89,000Well maintained 3-bedroom house with garden and cellar in Mășloc, TimișMașloc, Timiș165 m² · 3 bed · €539/m² · 14 days on RealHuntThis well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space.](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k)
+- [Score 91New€50,0003-bedroom house on a 1,800 m² plotValea lui Mihai, Bihor198 m² · 3 bed · €253/m² · 6 days on RealHuntA house of 198 m² with 4 rooms including 3 bedrooms in Valea lui Mihai, Bihor, on a generous 1,802 m² plot with room for a garden, outbuildings or…](https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k)
+- [Score 89Price cut 3%€133,000Renovated 3-bedroom house with terrace and garageSăbăreni, Giurgiu175 m² · 3 bed · €760/m² · 13 days on RealHuntThe house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and…](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k)
+- [Score 88New€164,900Spacious 5-bedroom house with terraces and gardenPădureni, Timiș192 m² · 5 bed · €859/m² · 13 days on RealHuntThe house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows.](https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k)
 
 ### Compare the 7 homes, cheapest first
 
@@ -133,7 +133,7 @@ By budget [Under €50,000 3](https://realhunt.co/homes/romania/under-50000) [Un
 
 By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-romania) [With a terrace 6](https://realhunt.co/cheap-houses/with-a-terrace-in-romania) [With a garage 5](https://realhunt.co/cheap-houses/with-garage-in-romania) [Near an airport 5](https://realhunt.co/cheap-houses/near-an-airport-in-romania) [Over 120 m² 6](https://realhunt.co/cheap-houses/over-120-sqm-in-romania)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 145](https://realhunt.co/homes/united-states) [Italy 110](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 30](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Panama 9](https://realhunt.co/homes/panama) [Colombia 8](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 144](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 29](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Panama 9](https://realhunt.co/homes/panama) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 7 of these 7 homes were checked against the original listing in the last 30 days.
 
@@ -144,4 +144,4 @@ These listings come from green-acres.fr (7). RealHunt is not an estate agent and
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Romania](https://realhunt.co/sitemap/romania)
 
 ---
-Source: https://realhunt.co/homes/romania (RealHunt, 2026-12-11). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/romania (RealHunt, 2026-12-12). Licence CC BY 4.0: quote it with a link to the page.

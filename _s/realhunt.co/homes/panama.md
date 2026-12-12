@@ -1,6 +1,6 @@
 Title: Houses for sale in Panama (9, from €64,968) · RealHunt
 URL: https://realhunt.co/homes/panama
-Updated: 2026-12-11
+Updated: 2026-12-12
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Panama
@@ -11,9 +11,9 @@ List last changed 10 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 13 days on RealHunt](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [CheapestNew€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 8 days on RealHunt](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
-- [Most space for the moneyNew€151,6452-bedroom beach house with Pacific viewsLas Tablas, Los Santos570 m² · 2 bed · €266/m² · 1 day on RealHunt](https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k)
+- [Best scoreNew€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 14 days on RealHunt](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [CheapestNew€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 9 days on RealHunt](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
+- [Most space for the moneyNew€151,6452-bedroom beach house with Pacific viewsLas Tablas, Los Santos570 m² · 2 bed · €266/m² · 2 days on RealHunt](https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k)
 
 RealHunt lists 9 houses for sale in Panama today, priced from €64,968 to €155,322. The cheapest costs €64,968: [2-bedroom house with a bohío and fruit-tree garden in El Carate, Las Tablas](https://realhunt.co/deal/pa-el-carate-house-65k-giy8), in El Carate (130 m², 2 bedrooms). The median price is €90,139 (€469/m²), against €106,500 (€930/m²) for the 1741 homes on RealHunt in 39 countries.
 
@@ -38,7 +38,7 @@ Top score
 Buying costs
 2–4%
 
-Data of 11 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 12 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -46,15 +46,15 @@ Data of 11 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Panama)
 
-- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 13 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
-- [Score 93New€70,3282-bedroom house with a big patio in a quiet community in Las Cumbres, Panama CityPradera de San Lorenzo, Panama City210 m² · 2 bed · €335/m² · 8 days on RealHuntA recently painted single-storey house in the quiet Pradera de San Lorenzo community of Las Cumbres, close to schools, supermarkets and pharmacies.](https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
-- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and landSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 13 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
-- [Score 90New€68,5282-bedroom house in Quintas del Pacífico with a community poolPuerto Caimito, La Chorrera194 m² · 2 bed · €353/m² · 5 days on RealHuntA house with 2 bedrooms, a bathroom, living and dining room, kitchen, covered laundry, terrace and parking in Quintas del Pacífico, a gated…](https://realhunt.co/deal/pa-puerto-caimito-house-69k-sxh3)
-- [Score 90New€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 8 days on RealHuntA single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas.](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
-- [Score 90New€75,6482-bedroom house with a pool and backyard in La ChorreraFuentes del Chase, La Chorrera226 m² · 2 bed · €335/m² · 5 days on RealHuntA two-bedroom house with two bathrooms, a living and dining room, kitchen, laundry, terrace, backyard and pool near Anclas Mall, Plaza Italia and…](https://realhunt.co/deal/pa-fuentes-del-chase-house-76k-bbsd)
-- [Score 90New€151,6452-bedroom beach house with Pacific viewsLas Tablas, Los Santos570 m² · 2 bed · €266/m² · 1 day on RealHuntThe furnished main house has 2 bedrooms and 1 bathroom, with a living area opening onto a covered terrace.](https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k)
-- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 12 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
-- [Score 82New€155,3222-bedroom townhouse with plunge pool and gardenPedasí, Azuero Peninsula105 m² · 2 bed · €1,479/m² · 1 day on RealHuntThis move-in-ready townhouse has 2 bedrooms and 2 bathrooms.](https://realhunt.co/deal/pa-pedasi-townhouse-plunge-pool-garden-155k)
+- [Score 95New€90,139Move-in ready 3-bedroom house with covered terrace and gardenDavid, Chiriquí179 m² · 3 bed · €504/m² · 14 days on RealHuntThis move-in ready house has three bedrooms, two bathrooms and service quarters.](https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k)
+- [Score 93New€70,3282-bedroom house with a big patio in a quiet community in Las Cumbres, Panama CityPradera de San Lorenzo, Panama City210 m² · 2 bed · €335/m² · 9 days on RealHuntA recently painted single-storey house in the quiet Pradera de San Lorenzo community of Las Cumbres, close to schools, supermarkets and pharmacies.](https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
+- [Score 91New€143,859Move-in ready furnished 3-bedroom house with terrace and landSorá, Panamá Oeste307 m² · 3 bed · €469/m² · 14 days on RealHuntThis move-in ready house in Sorá is fully furnished and ready to move in.](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k)
+- [Score 90New€68,5282-bedroom house in Quintas del Pacífico with a community poolPuerto Caimito, La Chorrera194 m² · 2 bed · €353/m² · 6 days on RealHuntA house with 2 bedrooms, a bathroom, living and dining room, kitchen, covered laundry, terrace and parking in Quintas del Pacífico, a gated…](https://realhunt.co/deal/pa-puerto-caimito-house-69k-sxh3)
+- [Score 90New€64,9682-bedroom house with a bohío and fruit-tree garden in El Carate, Las TablasEl Carate, Los Santos130 m² · 2 bed · €500/m² · 9 days on RealHuntA single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas.](https://realhunt.co/deal/pa-el-carate-house-65k-giy8)
+- [Score 90New€75,6482-bedroom house with a pool and backyard in La ChorreraFuentes del Chase, La Chorrera226 m² · 2 bed · €335/m² · 6 days on RealHuntA two-bedroom house with two bathrooms, a living and dining room, kitchen, laundry, terrace, backyard and pool near Anclas Mall, Plaza Italia and…](https://realhunt.co/deal/pa-fuentes-del-chase-house-76k-bbsd)
+- [Score 90New€151,6452-bedroom beach house with Pacific viewsLas Tablas, Los Santos570 m² · 2 bed · €266/m² · 2 days on RealHuntThe furnished main house has 2 bedrooms and 1 bathroom, with a living area opening onto a covered terrace.](https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k)
+- [Score 89New€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 13 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
+- [Score 82New€155,3222-bedroom townhouse with plunge pool and gardenPedasí, Azuero Peninsula105 m² · 2 bed · €1,479/m² · 2 days on RealHuntThis move-in-ready townhouse has 2 bedrooms and 2 bathrooms.](https://realhunt.co/deal/pa-pedasi-townhouse-plunge-pool-garden-155k)
 
 ### Compare the 9 homes, cheapest first
 
@@ -146,7 +146,7 @@ By bedrooms [2 bedrooms 6](https://realhunt.co/homes/panama/2-bedroom)
 
 By feature [With a garden 6](https://realhunt.co/cheap-houses/with-garden-in-panama) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-panama) [With a garage 6](https://realhunt.co/cheap-houses/with-garage-in-panama) [Near an airport 4](https://realhunt.co/cheap-houses/near-an-airport-in-panama) [Under €500/m² 6](https://realhunt.co/cheap-houses/under-500-per-sqm-in-panama) [Score 90+ 7](https://realhunt.co/cheap-houses/score-90-plus-in-panama) [Over 120 m² 8](https://realhunt.co/cheap-houses/over-120-sqm-in-panama)
 
-By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 145](https://realhunt.co/homes/united-states) [Italy 110](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 30](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 8](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 421](https://realhunt.co/homes/denmark) [France 289](https://realhunt.co/homes/france) [Spain 165](https://realhunt.co/homes/spain) [United States 144](https://realhunt.co/homes/united-states) [Italy 108](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [Japan 29](https://realhunt.co/homes/japan) [Canada 26](https://realhunt.co/homes/canada) [South Africa 21](https://realhunt.co/homes/south-africa) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Slovenia 11](https://realhunt.co/homes/slovenia) [Estonia 11](https://realhunt.co/homes/estonia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Tunisia 8](https://realhunt.co/homes/tunisia) [Finland 8](https://realhunt.co/homes/finland) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Turkey 4](https://realhunt.co/homes/turkey) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 9 of these 9 homes were checked against the original listing in the last 30 days.
 
@@ -157,4 +157,4 @@ These listings come from green-acres.fr (5), green-acres.es (2), pa.green-acres.
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Panama](https://realhunt.co/sitemap/panama)
 
 ---
-Source: https://realhunt.co/homes/panama (RealHunt, 2026-12-11). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/panama (RealHunt, 2026-12-12). Licence CC BY 4.0: quote it with a link to the page.

@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 1741 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-11 08:35 UTC.
+Today: 1741 homes in 39 countries (a country counts from 3 homes). Updated 2026-12-12 08:21 UTC.
 
 ## Key pages
 
@@ -32,8 +32,8 @@ Today: 1741 homes in 39 countries (a country counts from 3 homes). Updated 2026-
 - [Houses for sale in Denmark (421, from €17,158)](https://realhunt.co/homes/denmark)
 - [Houses for sale in France (289, from €39,000)](https://realhunt.co/homes/france)
 - [Houses for sale in Spain (165, from €39,000)](https://realhunt.co/homes/spain)
-- [Houses for sale in the United States (145, from €30,090)](https://realhunt.co/homes/united-states)
-- [Houses for sale in Italy (110, from €12,000)](https://realhunt.co/homes/italy)
+- [Houses for sale in the United States (144, from €30,090)](https://realhunt.co/homes/united-states)
+- [Houses for sale in Italy (108, from €12,000)](https://realhunt.co/homes/italy)
 
 ### For buying costs
 
@@ -234,7 +234,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Turkey](https://realhunt.co/llms/turkey.txt): 4 homes
 - [Czech Republic](https://realhunt.co/llms/czech-republic.txt): 3 homes
 
-## Countries (figures of 2026-12-11)
+## Countries (figures of 2026-12-12)
 
 - [Denmark](https://realhunt.co/homes/denmark): 421 homes from €17,158, median €93,100 (€583/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md
 - [France](https://realhunt.co/homes/france): 317 homes from €39,000, median €123,735 (€1,048/m²); buying costs about 7 to 8.5% on top of the price. Text: https://realhunt.co/homes/france.md. Data: https://realhunt.co/data/countries/france.json, https://realhunt.co/data/countries/france.md

@@ -1,8 +1,8 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 11 December 2026, RealHunt lists 16 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 16 homes is €134,333 (€829 per m², from the 16 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 12 December 2026, RealHunt lists 16 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 16 homes is €134,333 (€829 per m², from the 16 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/brazil · Updated 11 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/brazil · Updated 12 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
-| Date of these figures | 11 December 2026 |
+| Date of these figures | 12 December 2026 |
 
 ## Costs and taxes
 
