@@ -1254,14 +1254,13 @@
    "checked": 8262,
    "indexable": 7395,
    "max_depth": 3,
-   "titles_changed_since_last_build": 301,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 334,
    "click_handler_instead_of_link": 2356,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 21,
    "year_in_title": 2,
    "near_identical_pages": 576,
-   "title_changed_twice_in_28_days": 181,
    "fixed_here": 12,
    "links_pointed_past_a_redirect": 12
   },
@@ -1382,49 +1381,6 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "... 536 more"
-   ],
-   "title_changed_twice_in_28_days": [
-    "/cheap-houses/near-a-lake: Cheap houses near a lake (66, from €12,000) · RealHunt",
-    "/cheap-houses/near-a-lake-in-canada: Cheap houses near a lake in Canada (7, from €76,721)",
-    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (599, from €10,240)",
-    "/cheap-houses/near-an-airport-in-south-africa: Houses within 30 km of an airport in South Africa (15)",
-    "/cheap-houses/near-an-airport-in-united-states: Homes within 30 km of an airport in the United States (113)",
-    "/cheap-houses/new-this-month: Houses added in the last 30 days (1241, from €15,322)",
-    "/cheap-houses/new-this-month-in-canada: Houses added in the last 30 days in Canada (19) · RealHunt",
-    "/cheap-houses/new-this-month-in-denmark: Cheap houses added in the last 30 days in Denmark (382)",
-    "/cheap-houses/new-this-week: Cheap houses added in the last 7 days (359, from €15,322)",
-    "/cheap-houses/on-an-island: Homes on an island (104, from €30,000) · RealHunt",
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (872, from €15,322) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-canada: Houses over 120 m² in Canada (16, from €54,029) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-denmark: Cheap houses over 120 m² in Denmark (328, from €26,139)",
-    "/cheap-houses/over-120-sqm-in-united-states: Homes over 120 m² in the United States (100, from €30,090)",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (1314, from €15,322) · RealHunt",
-    "/cheap-houses/over-80-sqm-in-canada: Houses over 80 m² in Canada (22, from €54,029) · RealHunt",
-    "/cheap-houses/score-90-plus: Cheap houses scoring 90 or more (515, from €10,240)",
-    "/cheap-houses/score-90-plus-in-canada: Cheap houses scoring 90 or more in Canada (7, from €54,029)",
-    "/cheap-houses/score-90-plus-in-denmark: Cheap houses scoring 90 or more in Denmark (244) · RealHunt",
-    "/cheap-houses/single-storey: Single-storey houses (102, from €10,240) · RealHunt",
-    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (833, from €10,240)",
-    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (689, from €10,240)",
-    "/cheap-houses/under-100000-dollars-in-canada: Cheap houses for sale in Canada under $100,000 (8)",
-    "/cheap-houses/under-100000-dollars-in-denmark: Cheap houses for sale in Denmark under $100,000 (206)",
-    "/cheap-houses/under-100000-pounds: Cheap homes for sale under £100,000 (968, from €10,240)",
-    "/cheap-houses/under-30000: Cheap houses for sale under €30,000 (49, from €10,240)",
-    "/cheap-houses/under-500-per-sqm: Cheap houses under €500 per m² (389, from €10,240)",
-    "/cheap-houses/under-500-per-sqm-in-denmark: Cheap houses under €500 per m² in Denmark (179) · RealHunt",
-    "/cheap-houses/under-50000: Cheap houses for sale under €50,000 (195, from €10,240)",
-    "/cheap-houses/under-50000-dollars: Cheap houses for sale under $50,000 (149, from €10,240)",
-    "/cheap-houses/under-50000-dollars-in-denmark: Cheap houses for sale in Denmark under $50,000 (45)",
-    "/cheap-houses/under-50000-pounds: Cheap homes for sale under £50,000 (315, from €10,240)",
-    "/cheap-houses/under-75000: Cheap houses for sale under €75,000 (490, from €10,240)",
-    "/cheap-houses/village-houses: Cheap village houses (973, from €10,240) · RealHunt",
-    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (829, from €10,240)",
-    "/cheap-houses/with-a-terrace-in-denmark: Cheap houses with a terrace or balcony in Denmark (143)",
-    "/cheap-houses/with-a-terrace-in-south-africa: Houses with a terrace or balcony in South Africa (13)",
-    "/cheap-houses/with-a-terrace-in-united-states: Houses with a terrace or balcony in the United States (77)",
-    "/cheap-houses/with-fireplace: Houses with a fireplace (384, from €13,000) · RealHunt",
-    "/cheap-houses/with-fireplace-in-united-states: Homes with a fireplace in the United States (35) · RealHunt",
-    "... 141 more"
    ]
   },
   "depth": {
@@ -1482,8 +1438,8 @@
     },
     "country": {
      "path": "/homes/spain",
-     "html_kb": 27.6,
-     "html_raw_kb": 133.6,
+     "html_kb": 27.8,
+     "html_raw_kb": 134.5,
      "jsonld_kb": 8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
@@ -1554,7 +1510,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 2908,
-     "over": 690,
+     "over": 693,
      "biggest": [
       {
        "path": "/es/cheap-houses",
@@ -1562,7 +1518,11 @@
       },
       {
        "path": "/es/homes/greece",
-       "kb": 151.2
+       "kb": 152.1
+      },
+      {
+       "path": "/es/homes/denmark",
+       "kb": 151
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
@@ -1571,37 +1531,33 @@
       {
        "path": "/cheap-houses",
        "kb": 150.4
-      },
-      {
-       "path": "/es/homes/france/under-100000",
-       "kb": 150.4
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 108,
+     "over": 658,
      "biggest": [
       {
+       "path": "/ru/homes/france",
+       "kb": 132.1
+      },
+      {
+       "path": "/ru/homes/denmark",
+       "kb": 129.3
+      },
+      {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 126.6
+       "kb": 126.8
+      },
+      {
+       "path": "/ru/homes/united-states",
+       "kb": 126
       },
       {
        "path": "/ru/cheap-houses/under-100000-dollars-in-france",
-       "kb": 125.6
-      },
-      {
-       "path": "/ru/homes/france/under-100000",
-       "kb": 121.2
-      },
-      {
-       "path": "/ru/homes/france/under-150000",
-       "kb": 120.5
-      },
-      {
-       "path": "/ru/homes/france/3-bedroom",
-       "kb": 119.9
+       "kb": 125.8
       }
      ]
     },
@@ -1612,23 +1568,23 @@
      "biggest": [
       {
        "path": "/es/deal/us-aventura-2750-2404-259k",
-       "kb": 56.5
+       "kb": 57
       },
       {
        "path": "/es/deal/us-aventura-18041-1201-260k",
-       "kb": 56.2
+       "kb": 56.7
       },
       {
        "path": "/es/deal/us-aventura-18011-1904-350k",
-       "kb": 56
+       "kb": 56.5
       },
       {
        "path": "/es/deal/us-aventura-20335-2302-265k",
-       "kb": 56
+       "kb": 56.5
       },
       {
        "path": "/es/deal/us-aventura-18011-705-275k",
-       "kb": 55.8
+       "kb": 56.3
       }
      ]
     }
