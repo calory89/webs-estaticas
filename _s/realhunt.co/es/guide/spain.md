@@ -13,7 +13,7 @@ Sí, sin restricciones en la actualidad; el gobierno ha propuesto un impuesto de
 - Reserva con un contrato de arras: Un contrato privado con una señal, normalmente del 10%. Si el vendedor se echa atrás, normalmente la devuelve el doble.
 - Revisa la casa: Encarga una nota simple del Registro de la Propiedad (propietario y deudas). En el campo, verifica el estatus del terreno (suelo rústico) y que los edificios sean legales. Pide los últimos recibos de IBI.
 - Firma la escritura ante notario e inscríbela: La escritura se firma ante un notario y luego se inscribe en el Registro de la Propiedad.
-- Paga el impuesto de transmisión: Las viviendas de reventa pagan ITP del 6-10% según la región, más notario e inscripción de aproximadamente 1 €-2.000.
+- Paga el impuesto de transmisión: Las viviendas de reventa pagan ITP del 6-10% según la región, más notario e inscripción de aproximadamente 1.000 €-2.000.
 
 ### Gastos además del precio
 
