@@ -1,6 +1,6 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 13 de diciembre de 2026, RealHunt publica 13 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 13 casas es de 133.264 € (547 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 13 de diciembre de 2026, RealHunt publica 13 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 13 casas es de 129.016 € (547 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
@@ -10,7 +10,7 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 | Dato | Valor |
 | --- | --- |
 | Casas en RealHunt | 13 |
-| Precio de salida mediano | 133.264 € |
+| Precio de salida mediano | 129.016 € |
 | Precio mediano por m² | 547 € (13 casas de superficie conocida) |
 | Superficie mediana | 173 m² |
 | La más barata y la más cara | 23.489 € · 186.300 € |
@@ -121,7 +121,7 @@ https://realhunt.co/es/deal/uy-colonia-del-sacramento-three-bed-house-near-rambl
 
 ### Casa de 3 dormitorios con jardín y vistas a Villa Serrana en Lavalleja
 
-174.622 € · Villa Serrana, Lavalleja · 183 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
+169.056 € · Villa Serrana, Lavalleja · 183 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-10
 
 La casa cuenta con salón-comedor con estufa de leña, cocina independiente y tres dormitorios. Tiene dos baños, uno de ellos en la habitación auxiliar. El jardín paisajístico de 2.000 m² ofrece sombra y vistas a Villa Serrana. Precio 174.622 €, unos 954 €/m².
 
@@ -129,7 +129,7 @@ https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-17
 
 ### Casa de 1 dormitorio con piscina y amplio patio en Rivera, Rivera
 
-133.264 € · Rivera · 65 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+129.016 € · Rivera · 65 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
 
 La casa tiene un dormitorio, una cocina con parrilla y un salón con estufa de leña. Según el anuncio, una habitación grande permitiría construir dos dormitorios más en el interior. En el exterior hay una piscina con cascada, un patio amplio, dos zonas de barbacoa y una despensa. Precio 133.264 €, unos 2.050 €/m².
 

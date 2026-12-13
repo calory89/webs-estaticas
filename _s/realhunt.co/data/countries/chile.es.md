@@ -1,6 +1,6 @@
 # Casas baratas en Chile: datos clave y todas las casas de RealHunt
 
-A 13 de diciembre de 2026, RealHunt publica 4 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 4 casas es de 105.455 € (837 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 206.540 €. Con 4 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
+A 13 de diciembre de 2026, RealHunt publica 4 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 4 casas es de 105.455 € (837 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 210.220 €. Con 4 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.es.pdf
@@ -13,7 +13,7 @@ También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://
 | Precio de salida mediano | 105.455 € |
 | Precio mediano por m² | 837 € (4 casas de superficie conocida) |
 | Superficie mediana | 160 m² |
-| La más barata y la más cara | 63.980 € · 206.540 € |
+| La más barata y la más cara | 63.980 € · 210.220 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
 | Fecha de estas cifras | 13 de diciembre de 2026 |
 
@@ -45,7 +45,7 @@ https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k
 
 ### Casa de 3 dormitorios con jardín y vistas al volcán en Pucón, Cautín
 
-206.540 € · Pucón, Cautín · 160 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
+210.220 € · Pucón, Cautín · 160 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-10
 
 La casa tiene tres dormitorios, dos baños y un espacio diáfano que combina comedor, cocina y sala de estar. Se vende totalmente amueblada y está lista para entrar a vivir; la documentación está al día. El jardín cuenta con riego automático y la casa ofrece vistas panorámicas al volcán Villarrica. Precio 206.540 €, unos 1.291 €/m².
 

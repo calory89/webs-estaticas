@@ -1,6 +1,6 @@
 # Cheap homes in Chile: key facts and every home on RealHunt
 
-On 13 December 2026, RealHunt lists 4 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 4 homes is €105,455 (€837 per m², from the 4 homes with a known size); the cheapest costs €63,980 and the most expensive €206,540. With 4 homes this is a small sample, so the median for Chile is a rough guide.
+On 13 December 2026, RealHunt lists 4 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 4 homes is €105,455 (€837 per m², from the 4 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 4 homes this is a small sample, so the median for Chile is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/chile · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.pdf
@@ -13,7 +13,7 @@ Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://real
 | Median asking price | €105,455 |
 | Median price per m² | €837 (4 homes with a known size) |
 | Median size | 160 m² |
-| Cheapest and most expensive | €63,980 · €206,540 |
+| Cheapest and most expensive | €63,980 · €210,220 |
 | Median RealHunt score (70 to 98) | 91 |
 | Date of these figures | 13 December 2026 |
 
@@ -45,7 +45,7 @@ https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k
 
 ### 3-bedroom house with garden and volcano views in Pucón, Cautín
 
-€206,540 · Pucón, Cautín · 160 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-10
+€210,220 · Pucón, Cautín · 160 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-10
 
 The house has three bedrooms, two bathrooms and an open-plan dining room, kitchen and living room. It is fully furnished and ready to move into, with paperwork up to date. The garden has an automatic irrigation system, and the house has panoramic views of Villarrica Volcano. Asking €206,540, about €1,291/m².
 

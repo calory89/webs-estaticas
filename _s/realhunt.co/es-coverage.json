@@ -1,8 +1,8 @@
 {
  "noindex_copies": 15,
  "written_by_hand": {
-  "pages": 1869,
-  "words": 3241634,
+  "pages": 1878,
+  "words": 3256373,
   "english": 33,
   "failed": [
    {
@@ -14,17 +14,17 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
+    "url": "https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694",
     "english": 1,
-    "words": 1610,
+    "words": 1681,
     "hits": [
      "map"
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694",
+    "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
     "english": 1,
-    "words": 1681,
+    "words": 1610,
     "hits": [
      "map"
     ]
@@ -234,7 +234,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dc07Tz9DoUf",
     "english": 1,
-    "words": 1715,
+    "words": 1786,
     "hits": [
      "map"
     ]
@@ -259,35 +259,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1772,
+ "twins": 1763,
  "groups": {
   "homes": {
-   "pages": 1755,
-   "twins": 1755,
+   "pages": 1764,
+   "twins": 1764,
    "words": 0,
    "english": 0,
-   "by_hand": 1755,
+   "by_hand": 1764,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1203,
-   "twins": 1203,
-   "words": 1056429,
+   "pages": 1194,
+   "twins": 1194,
+   "words": 1053771,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3559,
+   "words": 3564,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85
+   "spanish_pct": 85.02
   },
   "content": {
    "pages": 609,
    "twins": 607,
-   "words": 499289,
+   "words": 499350,
    "english": 88,
    "by_hand": 44,
    "spanish_pct": 99.98

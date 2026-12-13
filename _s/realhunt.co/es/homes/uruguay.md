@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 10 de diciembre de 2026. Ir a las viviendas
 
-13 viviendas desde 23.489 € mediana 133.264 €
+13 viviendas desde 23.489 € mediana 129.016 €
 
 ### Tres de esta lista
 
@@ -15,7 +15,7 @@ Lista cambiada por última vez el 10 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva23.489 €Casa a dos cuadras del puenteCarmelo, Colonia175 m² · 1 dorm. · 134 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/uy-carmelo-house-23k-0776)
 - [Más metros por el dineroNueva40.039 €Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en RiveraLagos del Norte, Rivera150 m² · 3 dorm. · 267 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l)
 
-RealHunt tiene hoy 13 casas en venta en Uruguay, con precios de 23.489 € a 186.300 €. La más barata cuesta 23.489 €: [Casa a dos cuadras del puente en Carmelo](https://realhunt.co/es/deal/uy-carmelo-house-23k-0776), en Carmelo (175 m², 1 dormitorio). El precio mediano es de 133.264 € (547 €/m²), frente a 105.000 € (926 €/m²) de las 1755 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 13 casas en venta en Uruguay, con precios de 23.489 € a 186.300 €. La más barata cuesta 23.489 €: [Casa a dos cuadras del puente en Carmelo](https://realhunt.co/es/deal/uy-carmelo-house-23k-0776), en Carmelo (175 m², 1 dormitorio). El precio mediano es de 129.016 € (547 €/m²), frente a 105.000 € (923 €/m²) de las 1764 viviendas de RealHunt en 39 países.
 
 Viviendas
 13
@@ -24,7 +24,7 @@ Desde
 [23.489 €](https://realhunt.co/es/deal/uy-carmelo-house-23k-0776)
 
 Precio mediano
-133.264 €
+129.016 €
 
 Mediana por m²
 547 €/m²
@@ -57,8 +57,8 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 85150.300 €Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 dorm. · 1.503 €/m² · 23 días en RealHuntSe pide US$165.000 (unos €150.300).](https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
 - [Nota 82150.300 €Casa de tres dormitorios recién construida a tres manzanas de la playaLa Paloma, Rocha90 m² · 3 dorm. · 1.670 €/m² · 23 días en RealHuntSe pide US$165.000 (aproximadamente €150.300).](https://realhunt.co/es/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
 - [Nota 82186.300 €Casa de tres dormitorios con patio de barbacoa cerca de la ramblaColonia del Sacramento, Colonia113 m² · 3 dorm. · 1.649 €/m² · 25 días en RealHuntSe pide 205.000 dólares estadounidenses (alrededor de 186.300 €) por una casa de ladrillo de una planta de 113 m² en una parcela de 475 m² en…](https://realhunt.co/es/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
-- [Nota 81Nueva174.622 €Casa de 3 dormitorios con jardín y vistas a Villa Serrana en LavallejaVilla Serrana, Lavalleja183 m² · 3 dorm. · 954 €/m² · 3 días en RealHuntLa casa cuenta con salón-comedor con estufa de leña, cocina independiente y tres dormitorios.](https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k)
-- [Nota 77Nueva133.264 €Casa de 1 dormitorio con piscina y amplio patio en Rivera, RiveraRivera65 m² · 1 dorm. · 2.050 €/m² · 3 días en RealHuntLa casa tiene un dormitorio, una cocina con parrilla y un salón con estufa de leña.](https://realhunt.co/es/deal/uy-rivera-house-pool-spacious-patio-133k)
+- [Nota 80Rebajada un 3 %169.056 €Casa de 3 dormitorios con jardín y vistas a Villa Serrana en LavallejaVilla Serrana, Lavalleja183 m² · 3 dorm. · 924 €/m² · 3 días en RealHuntLa casa cuenta con salón-comedor con estufa de leña, cocina independiente y tres dormitorios.](https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k)
+- [Nota 77Rebajada un 3 %129.016 €Casa de 1 dormitorio con piscina y amplio patio en Rivera, RiveraRivera65 m² · 1 dorm. · 1.985 €/m² · 3 días en RealHuntLa casa tiene un dormitorio, una cocina con parrilla y un salón con estufa de leña.](https://realhunt.co/es/deal/uy-rivera-house-pool-spacious-patio-133k)
 
 ### Compara las 13 viviendas, de más barata a más cara
 
@@ -71,11 +71,11 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa con estufa de leña, zona de barbacoa y garaje en el centro de Rivera](https://realhunt.co/es/deal/uy-rivera-house-71k-6bcp) | Rivera | 71.403 € | 231 m² | 309 €/m² | 1 | 91 | 6 dic 2026
 [Casa de 5 dormitorios en 1.225 m², una manzana del mar en Pajas Blancas](https://realhunt.co/es/deal/uy-pajas-blancas-house-72k-6481) | Pajas Blancas, Montevideo | 71.660 € | 250 m² | 287 €/m² | 5 | 90 | 6 dic 2026
 [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k) | Piedras de Afilar, Canelones | 93.425 € | 173 m² | 540 €/m² | 2 | 92 | 28 nov 2026
-[Casa de 1 dormitorio con piscina y amplio patio en Rivera, Rivera](https://realhunt.co/es/deal/uy-rivera-house-pool-spacious-patio-133k) | Rivera | 133.264 € | 65 m² | 2.050 €/m² | 1 | 77 | 10 dic 2026
+[Casa de 1 dormitorio con piscina y amplio patio en Rivera, Rivera](https://realhunt.co/es/deal/uy-rivera-house-pool-spacious-patio-133k) | Rivera | 129.016 € | 65 m² | 1.985 €/m² | 1 | 77 | 10 dic 2026
 [Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La Paloma](https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k) | La Aguada, Rocha | 150.300 € | 100 m² | 1.503 €/m² | 3 | 85 | 20 nov 2026
 [Casa de tres dormitorios recién construida a tres manzanas de la playa en La Paloma, Rocha](https://realhunt.co/es/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k) | La Paloma, Rocha | 150.300 € | 90 m² | 1.670 €/m² | 3 | 82 | 20 nov 2026
 [Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k) | Cerros de los Rochas, Rocha | 164.607 € | 301 m² | 547 €/m² | 8 | 88 | 28 nov 2026
-[Casa de 3 dormitorios con jardín y vistas a Villa Serrana en Lavalleja](https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k) | Villa Serrana, Lavalleja | 174.622 € | 183 m² | 954 €/m² | 3 | 81 | 10 dic 2026
+[Casa de 3 dormitorios con jardín y vistas a Villa Serrana en Lavalleja](https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k) | Villa Serrana, Lavalleja | 169.056 € | 183 m² | 924 €/m² | 3 | 80 | 10 dic 2026
 [Casa de techo de madera con chimenea y barbacoa a menos de 100 m del mar, Playa Grande](https://realhunt.co/es/deal/uy-piriapolis-playa-grande-house-near-sea-198k) | Playa Grande, Maldonado | 180.300 € | 115 m² | 1.568 €/m² | 2 | 85 | 20 nov 2026
 [Casa de tres dormitorios con patio de barbacoa cerca de la rambla en Colonia del Sacramento](https://realhunt.co/es/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k) | Colonia del Sacramento, Colonia | 186.300 € | 113 m² | 1.649 €/m² | 3 | 82 | 18 nov 2026
 
@@ -102,7 +102,7 @@ Rivera | 3 | 71.403 €
 Montevideo | 1 | 71.660 €
 Canelones | 2 | 93.425 €
 [Rocha](https://realhunt.co/es/homes/uruguay/rocha) | 3 | 150.300 €
-Lavalleja | 1 | 174.622 €
+Lavalleja | 1 | 169.056 €
 Maldonado | 1 | 180.300 €
 Colonia | 2 | 186.300 €
 
@@ -113,7 +113,7 @@ Gastos de compra
 
 ¿Pueden comprar los extranjeros? Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros en Uruguay, y tienen los mismos derechos de propiedad que los ciudadanos.
 
-Los impuestos y gastos añaden alrededor de un 5 a 8 % al precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (133.264 €) son de 6.663 € a 10.661 €, es decir, de 139.927 € a 143.925 € en total.
+Los impuestos y gastos añaden alrededor de un 5 a 8 % al precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (129.016 €) son de 6.451 € a 10.321 €, es decir, de 135.467 € a 139.337 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 2.000 € a 3.200 €; sobre 80.000 €, de 4.000 € a 6.400 €; sobre 150.000 €, de 7.500 € a 12.000 €.
 
@@ -129,7 +129,7 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 #### ¿Cuánto cuesta una casa en venta en Uruguay?
 
-Los precios de venta van de 23.489 € a 186.300 € entre 13 viviendas. La mediana es de 133.264 € (547 €/m²).
+Los precios de venta van de 23.489 € a 186.300 € entre 13 viviendas. La mediana es de 129.016 € (547 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Uruguay?
 
@@ -141,7 +141,7 @@ Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros
 
 #### ¿Cuáles son los gastos de compra en Uruguay?
 
-Alrededor de un 5 a 8 % además del precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (133.264 €) son de 6.663 € a 10.661 €. Información general, no asesoramiento fiscal.
+Alrededor de un 5 a 8 % además del precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (129.016 €) son de 6.451 € a 10.321 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Uruguay?
 
@@ -163,7 +163,7 @@ Clasificaciones [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/b
 
 Países vecinos [Brasil 16](https://realhunt.co/es/homes/brazil)
 
-Por país [Dinamarca 427](https://realhunt.co/es/homes/denmark) [Francia 289](https://realhunt.co/es/homes/france) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 145](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 92](https://realhunt.co/es/homes/greece) [Polonia 52](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Portugal 34](https://realhunt.co/es/homes/portugal) [Japón 29](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Sudáfrica 25](https://realhunt.co/es/homes/south-africa) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Brasil 16](https://realhunt.co/es/homes/brazil) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Estonia 12](https://realhunt.co/es/homes/estonia) [Eslovenia 11](https://realhunt.co/es/homes/slovenia) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Panamá 9](https://realhunt.co/es/homes/panama) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Finlandia 8](https://realhunt.co/es/homes/finland) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Letonia 6](https://realhunt.co/es/homes/latvia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Tailandia 5](https://realhunt.co/es/homes/thailand) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Chile 4](https://realhunt.co/es/homes/chile) [Turquía 4](https://realhunt.co/es/homes/turkey) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 427](https://realhunt.co/es/homes/denmark) [Francia 282](https://realhunt.co/es/homes/france) [España 163](https://realhunt.co/es/homes/spain) [Estados Unidos 148](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 92](https://realhunt.co/es/homes/greece) [Polonia 52](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Portugal 34](https://realhunt.co/es/homes/portugal) [Sudáfrica 31](https://realhunt.co/es/homes/south-africa) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Brasil 16](https://realhunt.co/es/homes/brazil) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Estonia 12](https://realhunt.co/es/homes/estonia) [Eslovenia 11](https://realhunt.co/es/homes/slovenia) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Panamá 9](https://realhunt.co/es/homes/panama) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Letonia 6](https://realhunt.co/es/homes/latvia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Chile 4](https://realhunt.co/es/homes/chile) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Turquía 3](https://realhunt.co/es/homes/turkey) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 13 de estas 13 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 

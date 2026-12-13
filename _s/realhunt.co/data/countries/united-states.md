@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 13 December 2026, RealHunt lists 152 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 152 homes is €220,575 (€1,594 per m², from the 152 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 13 December 2026, RealHunt lists 155 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 155 homes is €218,100 (€1,570 per m², from the 155 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 152 |
-| Median asking price | €220,575 |
-| Median price per m² | €1,594 (152 homes with a known size) |
+| Homes on RealHunt | 155 |
+| Median asking price | €218,100 |
+| Median price per m² | €1,570 (155 homes with a known size) |
 | Median size | 149 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
 | Median RealHunt score (70 to 98) | 86 |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 152 homes, best score first
+## The 155 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -338,6 +338,22 @@ A 1951 house of 2,165 sq ft (about 201 m²) with 3 bedrooms and 2 bathrooms on 2
 
 https://realhunt.co/deal/us-lake-charles-house-69k-h6r4
 
+### All-brick 1939 house with two fireplaces, a three-season room and two garages on 0.64 acres in Saginaw
+
+€115,527 · Saginaw, Michigan · 221 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-13
+
+A charming all-brick house built in 1939 in Saginaw, Michigan, with 2,375 sq ft (about 221 m²), 4 bedrooms and 3 bathrooms on a 0.64-acre lot. It has wood floors, cove ceilings, a living room with a fireplace, a sunny sitting room, a kitchen with a dining area, a formal dining room, a three-season room over the back yard, a full basement with a second fireplace, an unfinished attic, a mostly fenced yard, an attached two-car garage, a detached 2.5-car garage with a loft and a 20 × 22 ft workshop building. Property tax about US$2,914 a year. Asking US$125,000 (about €115,527), about €523/m².
+
+https://realhunt.co/deal/us-saginaw-house-116k-joex
+
+### 4-bedroom house with a sunroom, fireplace, covered patio and garage in Binghamton
+
+€120,055 · Binghamton, New York · 243 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-13
+
+A 4-bedroom, 2-bathroom house of 2,621 sq ft (about 244 m²) built in 1935 in Binghamton, New York. The lower level has a workshop and a large sunroom with a fireplace that opens to a covered back patio and fenced yard; a vestibule links the garage to the house, and the rooms get plenty of natural light. Property tax about US$5,166 a year. Asking US$129,900 (about €120,055), about €494/m².
+
+https://realhunt.co/deal/us-binghamton-house-120k-lxnk
+
 ### The historic Savage House: a white Victorian with a gingerbread porch
 
 €153,900 · Scotland Neck, North Carolina · 199 m² · 3 bedrooms · RealHunt score 91 · added 2026-10-16
@@ -361,6 +377,14 @@ https://realhunt.co/deal/us-pittsburgh-house-46k-payn
 A 1920 Federal-style end-of-row brick townhouse of 1,500 sq ft (about 139 m²) in Penn North, Baltimore, with 4 bedrooms, 4 full bathrooms, an eat-in kitchen with granite counters, wood cabinets and stainless-steel appliances, a bedroom on the entry level and an unfinished basement. Photos show new dark floors, a garden at the back and a brick street front. Asking US$49,900 (about €46,199), about €332/m².
 
 https://realhunt.co/deal/us-baltimore-townhouse-46k-or1a
+
+### 3-bedroom house with central air and a fenced yard in Erie
+
+€73,845 · Erie, Pennsylvania · 153 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-13
+
+A 1,652 sq ft (about 153 m²) house built in 1903 in Erie, Pennsylvania, with 3 bedrooms and 1 bathroom. The listing names an updated furnace and central air, a newer water heater, updated electrics, new flooring downstairs, new steel doors, a brick front porch, a fenced back yard and a paved driveway. Property tax about US$1,773 a year. Asking US$79,900 (about €73,845), about €483/m².
+
+https://realhunt.co/deal/us-erie-house-74k-wq1h
 
 ### 3-bedroom house with a wrap-around enclosed porch on 0.28 acres in Bradford
 
@@ -452,7 +476,7 @@ https://realhunt.co/deal/us-chicago-portage-park-4850-500k
 
 ### 2-bedroom remodeled house with lake views in North Fort Myers, Lee
 
-€68,838 · North Fort Myers, Lee · 107 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-10
+€66,616 · North Fort Myers, Lee · 107 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-10
 
 This remodeled 1985 home has 2 bedrooms and lake views from a spacious corner lot. It includes a new lanai, gutters and carport, plus a lifetime membrane roof. The double shed offers storage and workshop space, and the property has dual driveways and landscaped grounds. Asking €68,838, about €643/m².
 

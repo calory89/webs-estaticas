@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 13 de diciembre de 2026, RealHunt publica 152 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 152 casas es de 220.575 € (1.594 € por m², calculado con las 152 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 13 de diciembre de 2026, RealHunt publica 155 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 155 casas es de 218.100 € (1.570 € por m², calculado con las 155 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 152 |
-| Precio de salida mediano | 220.575 € |
-| Precio mediano por m² | 1.594 € (152 casas de superficie conocida) |
+| Casas en RealHunt | 155 |
+| Precio de salida mediano | 218.100 € |
+| Precio mediano por m² | 1.570 € (155 casas de superficie conocida) |
 | Superficie mediana | 149 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 152 casas, de mejor a peor nota
+## Las 155 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -338,6 +338,22 @@ Una casa de 1951 de 2.165 pies cuadrados (aproximadamente 201 m²) con 3 dormito
 
 https://realhunt.co/es/deal/us-lake-charles-house-69k-h6r4
 
+### Casa de ladrillo de 1939 con dos chimeneas, sala de tres temporadas y dos garajes en 0,64 acres en Saginaw
+
+115.527 € · Saginaw, Michigan · 221 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-13
+
+Una casa encantadora de ladrillo de todo construida en 1939 en Saginaw, Míchigan, con 2.375 sq ft (aproximadamente 221 m²), 4 dormitorios y 3 baños en una parcela de 0,64 acres. Tiene suelos de madera, techos cóncavos, salón con chimenea, sala de estar soleada, cocina con comedor, comedor formal, sala de tres temporadas sobre el patio trasero, sótano completo con segunda chimenea, ático sin terminar, patio mayormente vallado, garaje adosado para dos coches, garaje separado para 2,5 coches con loft y edificio taller de 20 × 22 ft. Impuesto de propiedad aproximadamente US$2.914 al año. Precio solicitado US$125.000 (aproximadamente €115.527), aproximadamente €523/m².
+
+https://realhunt.co/es/deal/us-saginaw-house-116k-joex
+
+### Casa de 4 dormitorios con sala de sol, chimenea, patio cubierto y garaje en Binghamton
+
+120.055 € · Binghamton, New York · 243 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-13
+
+Una casa de 4 dormitorios y 2 baños de 2.621 sq ft (aproximadamente 244 m²) construida en 1935 en Binghamton, Nueva York. El nivel inferior tiene un taller y una gran sala de sol con chimenea que se abre a un patio trasero cubierto y un patio vallado; un vestíbulo une el garaje a la casa, y las habitaciones reciben mucha luz natural. Impuesto de propiedad aproximadamente US$5.166 al año. Precio solicitado US$129.900 (aproximadamente €120.055), aproximadamente €494/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-120k-lxnk
+
 ### La histórica Savage House: casa victoriana blanca con porche de encaje
 
 153.900 € · Scotland Neck, North Carolina · 199 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-10-16
@@ -361,6 +377,14 @@ https://realhunt.co/es/deal/us-pittsburgh-house-46k-payn
 Casa adosada de ladrillo al final de la hilera de estilo Federal de 1920 de 1.500 pies cuadrados (aproximadamente 139 m²) en Penn North, Baltimore, con 4 dormitorios, 4 baños completos, una cocina comedor con encimeras de granito, armarios de madera y electrodomésticos de acero inoxidable, un dormitorio en el nivel de entrada y un sótano sin acabar. Las fotos muestran suelos nuevos oscuros, un jardín en la parte trasera y una fachada de calle de ladrillo. Precio solicitado US$49.900 (aproximadamente €46.199), aproximadamente €332/m².
 
 https://realhunt.co/es/deal/us-baltimore-townhouse-46k-or1a
+
+### Casa de 3 dormitorios con aire central y patio vallado en Erie
+
+73.845 € · Erie, Pennsylvania · 153 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
+
+Una casa de 1.652 sq ft (aproximadamente 153 m²) construida en 1903 en Erie, Pensilvania, con 3 dormitorios y 1 baño. El anuncio menciona una caldera actualizada y aire central, un calentador de agua más nuevo, electrónica actualizada, suelos nuevos en la planta baja, puertas de acero nuevas, porche delantero de ladrillo, patio trasero vallado y entrada pavimentada. Impuesto de propiedad aproximadamente US$1.773 al año. Precio solicitado US$79.900 (aproximadamente €73.845), aproximadamente €483/m².
+
+https://realhunt.co/es/deal/us-erie-house-74k-wq1h
 
 ### Casa de 3 dormitorios con porche cerrado de envolvente en 0,28 acres en Bradford
 
@@ -452,7 +476,7 @@ https://realhunt.co/es/deal/us-chicago-portage-park-4850-500k
 
 ### Casa reformada de 2 dormitorios con vistas al lago en North Fort Myers, Lee
 
-68.838 € · North Fort Myers, Lee · 107 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-10
+66.616 € · North Fort Myers, Lee · 107 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-10
 
 Esta casa reformada de 1985 tiene 2 dormitorios y vistas al lago desde una amplia parcela en esquina. Incluye un porche cerrado, canalones y cochera nuevos, además de un techo de membrana con garantía de por vida. El cobertizo doble ofrece espacio de almacenamiento y taller, y la propiedad cuenta con dos entradas para vehículos y jardines cuidados. Precio 68.838 €, unos 643 €/m².
 

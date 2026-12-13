@@ -1,6 +1,6 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 68 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Løkken, Denmark (93, median price €46,917); Pennsylvania, United States (92, median price €65,428).
+Among the 68 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Løkken, Denmark (93, median price €46,917); Louisiana, United States (92, median price €45,366).
 
 The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 13 December 2026.
 
@@ -12,16 +12,16 @@ Updated 13 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | --- | --- | --- | --- | --- | --- | --- |
 | Santa Cruz de la Sierra | Bolivia | 6 | 93 | 94 | €78,298 | €418 |
 | Løkken | Denmark | 5 | 93 | 94 | €46,917 | €279 |
-| Pennsylvania | United States | 16 | 92 | 94 | €65,428 | €424 |
 | Louisiana | United States | 9 | 92 | 94 | €45,366 | €234 |
 | Fjerritslev | Denmark | 7 | 92 | 95 | €36,863 | €210 |
 | Roslev | Denmark | 6 | 92 | 94 | €50,268 | €314 |
+| Pennsylvania | United States | 17 | 91 | 94 | €65,428 | €424 |
 | Spøttrup | Denmark | 5 | 91 | 96 | €52,949 | €303 |
+| Gauteng | South Africa | 21 | 90 | 92 | €69,607 | €303 |
 | South Jutland | Denmark | 19 | 90 | 95 | €106,500 | €697 |
 | North Jutland | Denmark | 81 | 89 | 98 | €99,900 | €681 |
 | West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
 | Funen | Denmark | 17 | 89 | 94 | €93,100 | €737 |
-| Gauteng | South Africa | 16 | 89 | 92 | €145,311 | €394 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
 | Almería | Spain | 14 | 88 | 95 | €89,000 | €1,144 |
 | Nova Scotia | Canada | 6 | 88 | 94 | €127,100 | €930 |
@@ -76,7 +76,7 @@ Updated 13 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Málaga | Spain | 6 | 81 | 92 | €149,000 | €1,658 |
 | Copenhagen | Denmark | 50 | 79 | 84 | €788,766 | €8,977 |
 | Valais | Switzerland | 7 | 78 | 85 | €59,300 | €2,372 |
-| Rio de Janeiro | Brazil | 7 | 77 | 88 | €178,032 | €1,460 |
+| Rio de Janeiro | Brazil | 7 | 77 | 88 | €183,354 | €1,504 |
 | Liguria | Italy | 5 | 77 | 78 | €170,000 | €2,329 |
 
 ## Method and limits
@@ -84,7 +84,7 @@ Updated 13 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,755 chosen listings (48% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,764 chosen listings (49% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

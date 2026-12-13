@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 13 de diciembre de 2026, RealHunt publica 16 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 16 casas es de 134.333 € (829 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 13 de diciembre de 2026, RealHunt publica 16 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 16 casas es de 138.349 € (854 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -10,8 +10,8 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 | Dato | Valor |
 | --- | --- |
 | Casas en RealHunt | 16 |
-| Precio de salida mediano | 134.333 € |
-| Precio mediano por m² | 829 € (16 casas de superficie conocida) |
+| Precio de salida mediano | 138.349 € |
+| Precio mediano por m² | 854 € (16 casas de superficie conocida) |
 | Superficie mediana | 180 m² |
 | La más barata y la más cara | 15.322 € · 226.586 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
@@ -109,7 +109,7 @@ https://realhunt.co/es/deal/br-porto-seguro-house-pool-sea-views-227k
 
 ### Casa de 4 dormitorios con patio cerca de la playa de Manguinhos en Armação dos Búzios, Rio de Janeiro
 
-169.939 € · Armação dos Búzios, Rio de Janeiro · 205 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
+175.020 € · Armação dos Búzios, Rio de Janeiro · 205 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
 
 La casa cuenta con cuatro suites, dos salones y una cocina funcional. Los salones se conectan con la cocina y el patio, y hay un baño completo en la zona exterior. La comunidad cerrada dispone de piscina, sauna, zona de barbacoa y campo de fútbol. La playa de Manguinhos, una escuela y comercios locales están a poca distancia a pie. Precio 169.939 €, unos 829 €/m².
 
@@ -117,7 +117,7 @@ https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-17
 
 ### Casa de 3 dormitorios con terraza privada en Armação dos Búzios, Rio de Janeiro
 
-218.493 € · Armação dos Búzios, Rio de Janeiro · 175 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
+225.026 € · Armação dos Búzios, Rio de Janeiro · 175 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
 
 Esta casa bien mantenida tiene 3 dormitorios, 2 de ellos en suite, y un salón con dos ambientes diferenciados. Su espacio exterior incluye una zona gourmet privada, un balcón y una terraza de madera. Está en un condominio residencial con piscina, sauna, campo de fútbol y aparcamiento para visitantes, cerca de tiendas y playas. Precio 218.493 €, unos 1.249 €/m².
 
@@ -133,7 +133,7 @@ https://realhunt.co/es/deal/br-tibau-do-sul-furnished-villa-green-views-224k
 
 ### Casa de 2 dormitorios con jardín y piscina en São José, Búzios
 
-178.032 € · São José, Búzios, Rio de Janeiro · 100 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+183.354 € · São José, Búzios, Rio de Janeiro · 100 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
 
 Esta casa de una sola planta tiene 2 dormitorios en suite, sala de estar y cocina de concepto abierto, y 3 plazas de aparcamiento. La vivienda de 100 m² se encuentra en una parcela de 360 m², y los dormitorios dan al jardín y a la piscina. El barrio residencial tiene acceso a playas, escuelas, transporte público y comercios. Precio 178.032 €, unos 1.780 €/m².
 
@@ -141,7 +141,7 @@ https://realhunt.co/es/deal/br-sao-jose-buzios-house-garden-pool-buzios-178k
 
 ### Casa de una planta de 3 dormitorios con piscina y jardín en Armação dos Búzios, Rio de Janeiro
 
-178.032 € · Armação dos Búzios, Rio de Janeiro · 120 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
+183.354 € · Armação dos Búzios, Rio de Janeiro · 120 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
 
 Esta casa de una planta tiene 120 m² construidos en una parcela de 420 m². Cuenta con tres suites, una cocina abierta conectada al salón y al área de servicio, y un salón con dos ambientes y techo alto. En el exterior hay una piscina, espacio para recibir invitados y un jardín bien cuidado. Precio 178.032 €, unos 1.484 €/m².
 
@@ -149,7 +149,7 @@ https://realhunt.co/es/deal/br-armacao-dos-buzios-single-storey-house-pool-garde
 
 ### Casa nueva de 3 dormitorios con piscina privada en Rasa, Búzios, Rio de Janeiro
 
-134.333 € · Armação dos Búzios, Rio de Janeiro · 92 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-10
+138.349 € · Armação dos Búzios, Rio de Janeiro · 92 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-10
 
 Esta casa de nueva construcción tiene 3 dormitorios, uno de ellos en suite, y un baño para invitados. La vivienda de 92,25 m² incluye un salón integrado con la cocina, una lavandería y una piscina privada con ducha. Su zona exterior es adecuada para un espacio gourmet y el garaje tiene sitio para hasta 3 vehículos. La comunidad cerrada está a 150 metros de la Praça do Cruzeiro y Praia Rasa se encuentra a unos 10 minutos. Precio 134.333 €, unos 1.460 €/m².
 
@@ -157,7 +157,7 @@ https://realhunt.co/es/deal/br-armacao-dos-buzios-new-house-private-pool-134k
 
 ### Casa de 3 dormitorios cerca de la playa de Geribá en Armação dos Búzios, Rio de Janeiro
 
-186.124 € · Armação dos Búzios, Rio de Janeiro · 95 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-10
+191.688 € · Armação dos Búzios, Rio de Janeiro · 95 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-10
 
 La casa tiene 3 dormitorios, salón, cocina abierta y 1 baño. Entre sus espacios exteriores hay una veranda, una zona gourmet y un área de servicio. Está a 400 metros de la playa de Geribá y dispone de 1 plaza de aparcamiento. El condominio cuenta con piscina y campo de fútbol. Precio 186.124 €, unos 1.959 €/m².
 

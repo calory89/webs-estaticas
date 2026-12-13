@@ -225,7 +225,7 @@ RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 152 casas revisadas, https://realhunt.co/es/homes/united-states
+RealHunt: 155 casas revisadas, https://realhunt.co/es/homes/united-states
 
 ## Canadá
 
@@ -330,7 +330,7 @@ RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/dominican-republic
 1. [Property24](https://www.property24.com/)
 2. [Private Property](https://www.privateproperty.co.za/)
 
-RealHunt: 25 casas revisadas, https://realhunt.co/es/homes/south-africa
+RealHunt: 31 casas revisadas, https://realhunt.co/es/homes/south-africa
 
 ## Marruecos
 

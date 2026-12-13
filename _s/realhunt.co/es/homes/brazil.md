@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 10 de diciembre de 2026. Ir a las viviendas
 
-16 viviendas desde 15.322 € mediana 134.333 €
+16 viviendas desde 15.322 € mediana 138.349 €
 
 ### Tres de esta lista
 
@@ -15,7 +15,7 @@ Lista cambiada por última vez el 10 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva15.322 €Casa de 3 dormitorios con veranda larga cerca de Pipa BeachPipa, Tibau do Sul324 m² · 3 dorm. · 47 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw)
 - [Más metros por el dineroNueva26.048 €Casa adosada tipo sobrado de 3 dormitoriosGuarulhos, São Paulo220 m² · 3 dorm. · 118 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/br-guarulhos-townhouse-26k-likz)
 
-RealHunt tiene hoy 16 casas en venta en Brasil, con precios de 15.322 € a 226.586 €. La más barata cuesta 15.322 €: [Casa de 3 dormitorios con veranda larga cerca de Pipa Beach](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw), en Pipa (324 m², 3 dormitorios). El precio mediano es de 134.333 € (829 €/m²), frente a 105.000 € (926 €/m²) de las 1755 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 16 casas en venta en Brasil, con precios de 15.322 € a 226.586 €. La más barata cuesta 15.322 €: [Casa de 3 dormitorios con veranda larga cerca de Pipa Beach](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw), en Pipa (324 m², 3 dormitorios). El precio mediano es de 138.349 € (854 €/m²), frente a 105.000 € (923 €/m²) de las 1764 viviendas de RealHunt en 39 países.
 
 Viviendas
 16
@@ -24,10 +24,10 @@ Desde
 [15.322 €](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw)
 
 Precio mediano
-134.333 €
+138.349 €
 
 Mediana por m²
-829 €/m²
+854 €/m²
 
 Tamaño mediano
 180 m²
@@ -55,17 +55,17 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 91Nueva27.628 €Casa de 2 dormitorios con baño en suite y aparcamiento cubierto en Madre Germana 2, GoiâniaMadre Germana 2, Goiás125 m² · 2 dorm. · 221 €/m² · 10 días en RealHuntUna casa de 125 m² en una parcela de 250 m² en Madre Germana 2, a pocos metros de tiendas y la carretera GO-040.](https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo)
 - [Nota 8862.683 €Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de JaneiroCabo Frio, Rio de Janeiro160 m² · 4 dorm. · 392 €/m² · 15 días en RealHuntEsta casa en Cabo Frio, Río de Janeiro ofrece 160 m2 de superficie habitable sobre 1.722 sq ft de terreno.](https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
 - [Nota 85Nueva226.586 €Casa de 4 dormitorios con piscina y vistas al marPorto Seguro, Bahia250 m² · 4 dorm. · 906 €/m² · 3 días en RealHuntLa casa tiene 250 m² construidos, con salón, cocina con armarios empotrados y cuatro dormitorios.](https://realhunt.co/es/deal/br-porto-seguro-house-pool-sea-views-227k)
-- [Nota 83Nueva169.939 €Casa de 4 dormitorios con patio cerca de la playa de ManguinhosArmação dos Búzios, Rio de Janeiro205 m² · 4 dorm. · 829 €/m² · 3 días en RealHuntLa casa cuenta con cuatro suites, dos salones y una cocina funcional.](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k)
-- [Nota 82Nueva218.493 €Casa de 3 dormitorios con terraza privadaArmação dos Búzios, Rio de Janeiro175 m² · 3 dorm. · 1.249 €/m² · 3 días en RealHuntEsta casa bien mantenida tiene 3 dormitorios, 2 de ellos en suite, y un salón con dos ambientes diferenciados.](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k)
+- [Nota 83Nueva175.020 €Casa de 4 dormitorios con patio cerca de la playa de ManguinhosArmação dos Búzios, Rio de Janeiro205 m² · 4 dorm. · 854 €/m² · 3 días en RealHuntLa casa cuenta con cuatro suites, dos salones y una cocina funcional.](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k)
+- [Nota 81Nueva225.026 €Casa de 3 dormitorios con terraza privadaArmação dos Búzios, Rio de Janeiro175 m² · 3 dorm. · 1.286 €/m² · 3 días en RealHuntEsta casa bien mantenida tiene 3 dormitorios, 2 de ellos en suite, y un salón con dos ambientes diferenciados.](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k)
 - [Nota 79Nueva224.100 €Villa amueblada de 3 dormitorios con terraza y vistas al verdeTibau do Sul, Rio Grande do Norte180 m² · 3 dorm. · 1.245 €/m² · 3 días en RealHuntEsta villa amueblada tiene 3 dormitorios, incluidos 2 en suite, y 3 baños.](https://realhunt.co/es/deal/br-tibau-do-sul-furnished-villa-green-views-224k)
-- [Nota 77Nueva178.032 €Casa de 2 dormitorios con jardín y piscina en São José, BúziosSão José, Rio de Janeiro100 m² · 2 dorm. · 1.780 €/m² · 3 días en RealHuntEsta casa de una sola planta tiene 2 dormitorios en suite, sala de estar y cocina de concepto abierto, y 3 plazas de aparcamiento.](https://realhunt.co/es/deal/br-sao-jose-buzios-house-garden-pool-buzios-178k)
-- [Nota 77Nueva178.032 €Casa de una planta de 3 dormitorios con piscina y jardínArmação dos Búzios, Rio de Janeiro120 m² · 3 dorm. · 1.484 €/m² · 3 días en RealHuntEsta casa de una planta tiene 120 m² construidos en una parcela de 420 m².](https://realhunt.co/es/deal/br-armacao-dos-buzios-single-storey-house-pool-garden-178k)
-- [Nota 76Nueva134.333 €Casa nueva de 3 dormitorios con piscina privada en Rasa, Búzios, Rio de JaneiroArmação dos Búzios, Rio de Janeiro92 m² · 3 dorm. · 1.460 €/m² · 3 días en RealHuntEsta casa de nueva construcción tiene 3 dormitorios, uno de ellos en suite, y un baño para invitados.](https://realhunt.co/es/deal/br-armacao-dos-buzios-new-house-private-pool-134k)
-- [Nota 74Nueva186.124 €Casa de 3 dormitorios cerca de la playa de GeribáArmação dos Búzios, Rio de Janeiro95 m² · 3 dorm. · 1.959 €/m² · 3 días en RealHuntLa casa tiene 3 dormitorios, salón, cocina abierta y 1 baño.](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-near-geriba-beach-186k)
+- [Nota 77Nueva183.354 €Casa de 2 dormitorios con jardín y piscina en São José, BúziosSão José, Rio de Janeiro100 m² · 2 dorm. · 1.834 €/m² · 3 días en RealHuntEsta casa de una sola planta tiene 2 dormitorios en suite, sala de estar y cocina de concepto abierto, y 3 plazas de aparcamiento.](https://realhunt.co/es/deal/br-sao-jose-buzios-house-garden-pool-buzios-178k)
+- [Nota 77Nueva183.354 €Casa de una planta de 3 dormitorios con piscina y jardínArmação dos Búzios, Rio de Janeiro120 m² · 3 dorm. · 1.528 €/m² · 3 días en RealHuntEsta casa de una planta tiene 120 m² construidos en una parcela de 420 m².](https://realhunt.co/es/deal/br-armacao-dos-buzios-single-storey-house-pool-garden-178k)
+- [Nota 76Nueva138.349 €Casa nueva de 3 dormitorios con piscina privada en Rasa, Búzios, Rio de JaneiroArmação dos Búzios, Rio de Janeiro92 m² · 3 dorm. · 1.504 €/m² · 3 días en RealHuntEsta casa de nueva construcción tiene 3 dormitorios, uno de ellos en suite, y un baño para invitados.](https://realhunt.co/es/deal/br-armacao-dos-buzios-new-house-private-pool-134k)
+- [Nota 74Nueva191.688 €Casa de 3 dormitorios cerca de la playa de GeribáArmação dos Búzios, Rio de Janeiro95 m² · 3 dorm. · 2.018 €/m² · 3 días en RealHuntLa casa tiene 3 dormitorios, salón, cocina abierta y 1 baño.](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-near-geriba-beach-186k)
 
 ### Compara las 16 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 829 €/m².
+Precio mediano por m² de esta lista: 854 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios con veranda larga cerca de Pipa Beach](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw) | Pipa, Tibau do Sul | 15.322 € | 324 m² | 47 €/m² | 3 | 93 | 6 dic 2026
@@ -76,13 +76,13 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro](https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k) | Cabo Frio, Rio de Janeiro | 62.683 € | 160 m² | 392 €/m² | 4 | 88 | 28 nov 2026
 [Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo](https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k) | Itatiba, São Paulo State | 100.733 € | 290 m² | 347 €/m² | 2 | 94 | 28 nov 2026
 [Casa rural de 2 dormitorios con piscina y jardín en Atibaia, São Paulo](https://realhunt.co/es/deal/br-atibaia-rural-house-pool-garden-121k) | Atibaia, São Paulo | 120.858 € | 280 m² | 432 €/m² | 2 | 92 | 28 nov 2026
-[Casa nueva de 3 dormitorios con piscina privada en Rasa, Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-new-house-private-pool-134k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 134.333 € | 92 m² | 1.460 €/m² | 3 | 76 | 10 dic 2026
-[Casa de 4 dormitorios con patio cerca de la playa de Manguinhos en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 169.939 € | 205 m² | 829 €/m² | 4 | 83 | 10 dic 2026
-[Casa de una planta de 3 dormitorios con piscina y jardín en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-single-storey-house-pool-garden-178k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 178.032 € | 120 m² | 1.484 €/m² | 3 | 77 | 10 dic 2026
-[Casa de 2 dormitorios con jardín y piscina en São José, Búzios](https://realhunt.co/es/deal/br-sao-jose-buzios-house-garden-pool-buzios-178k) | São José, Rio de Janeiro | 178.032 € | 100 m² | 1.780 €/m² | 2 | 77 | 10 dic 2026
-[Casa de 3 dormitorios cerca de la playa de Geribá en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-near-geriba-beach-186k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 186.124 € | 95 m² | 1.959 €/m² | 3 | 74 | 10 dic 2026
-[Casa de 3 dormitorios con terraza privada en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 218.493 € | 175 m² | 1.249 €/m² | 3 | 82 | 10 dic 2026
+[Casa nueva de 3 dormitorios con piscina privada en Rasa, Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-new-house-private-pool-134k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 138.349 € | 92 m² | 1.504 €/m² | 3 | 76 | 10 dic 2026
+[Casa de 4 dormitorios con patio cerca de la playa de Manguinhos en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 175.020 € | 205 m² | 854 €/m² | 4 | 83 | 10 dic 2026
+[Casa de una planta de 3 dormitorios con piscina y jardín en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-single-storey-house-pool-garden-178k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 183.354 € | 120 m² | 1.528 €/m² | 3 | 77 | 10 dic 2026
+[Casa de 2 dormitorios con jardín y piscina en São José, Búzios](https://realhunt.co/es/deal/br-sao-jose-buzios-house-garden-pool-buzios-178k) | São José, Rio de Janeiro | 183.354 € | 100 m² | 1.834 €/m² | 2 | 77 | 10 dic 2026
+[Casa de 3 dormitorios cerca de la playa de Geribá en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-near-geriba-beach-186k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 191.688 € | 95 m² | 2.018 €/m² | 3 | 74 | 10 dic 2026
 [Villa amueblada de 3 dormitorios con terraza y vistas al verde en Tibau do Sul, Rio Grande do Norte](https://realhunt.co/es/deal/br-tibau-do-sul-furnished-villa-green-views-224k) | Tibau do Sul, Rio Grande do Norte | 224.100 € | 180 m² | 1.245 €/m² | 3 | 79 | 10 dic 2026
+[Casa de 3 dormitorios con terraza privada en Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k) | [Armação dos Búzios, Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro/armacao-dos-buzios) | 225.026 € | 175 m² | 1.286 €/m² | 3 | 81 | 10 dic 2026
 [Casa de 4 dormitorios con piscina y vistas al mar en Porto Seguro, Bahia](https://realhunt.co/es/deal/br-porto-seguro-house-pool-sea-views-227k) | Porto Seguro, Bahia | 226.586 € | 250 m² | 906 €/m² | 4 | 85 | 10 dic 2026
 
 ### Las 16 viviendas en cifras
@@ -98,7 +98,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 15.322 € a 38.179 €, 5 viviendas con una mediana de 220 m², casi siempre con 3 dormitorios; de 62.683 € a 178.032 €, 6 viviendas con una mediana de 205 m², casi siempre con 2 dormitorios; de 178.032 € a 226.586 €, 5 viviendas con una mediana de 175 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 15.322 € a 38.179 €, 5 viviendas con una mediana de 220 m², casi siempre con 3 dormitorios; de 62.683 € a 183.354 €, 6 viviendas con una mediana de 205 m², casi siempre con 2 dormitorios; de 183.354 € a 226.586 €, 5 viviendas con una mediana de 175 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Brasil
 
@@ -109,7 +109,7 @@ Londrina | 1 | 33.709 €
 Rio Claro | 1 | 38.179 €
 São Paulo State | 1 | 100.733 €
 São Paulo | 2 | 120.858 €
-[Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro) | 7 | 178.032 €
+[Rio de Janeiro](https://realhunt.co/es/homes/brazil/rio-de-janeiro) | 7 | 183.354 €
 Rio Grande do Norte | 1 | 224.100 €
 Bahia | 1 | 226.586 €
 
@@ -120,7 +120,7 @@ Gastos de compra
 
 ¿Pueden comprar los extranjeros? Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional.
 
-Los impuestos y gastos añaden alrededor de un 4 a 7 % al precio: Impuesto municipal de transmisión (ITBI) a cargo del comprador, que fija cada ciudad, normalmente del 2% al 3% (Río de Janeiro 2%, São Paulo 3%); escritura ante notario y registro de la propiedad según tablas estatales, en total de un 1% a un 2%; conviene una revisión legal de un 1% a un 2%; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (134.333 €) son de 5.373 € a 9.403 €, es decir, de 139.706 € a 143.736 € en total.
+Los impuestos y gastos añaden alrededor de un 4 a 7 % al precio: Impuesto municipal de transmisión (ITBI) a cargo del comprador, que fija cada ciudad, normalmente del 2% al 3% (Río de Janeiro 2%, São Paulo 3%); escritura ante notario y registro de la propiedad según tablas estatales, en total de un 1% a un 2%; conviene una revisión legal de un 1% a un 2%; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (138.349 €) son de 5.534 € a 9.684 €, es decir, de 143.883 € a 148.033 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 1.600 € a 2.800 €; sobre 80.000 €, de 3.200 € a 5.600 €; sobre 150.000 €, de 6.000 € a 10.500 €.
 
@@ -138,7 +138,7 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 #### ¿Cuánto cuesta una casa en venta en Brasil?
 
-Los precios de venta van de 15.322 € a 226.586 € entre 16 viviendas. La mediana es de 134.333 € (829 €/m²).
+Los precios de venta van de 15.322 € a 226.586 € entre 16 viviendas. La mediana es de 138.349 € (854 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Brasil?
 
@@ -150,7 +150,7 @@ Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urba
 
 #### ¿Cuáles son los gastos de compra en Brasil?
 
-Alrededor de un 4 a 7 % además del precio: Impuesto municipal de transmisión (ITBI) a cargo del comprador, que fija cada ciudad, normalmente del 2% al 3% (Río de Janeiro 2%, São Paulo 3%); escritura ante notario y registro de la propiedad según tablas estatales, en total de un 1% a un 2%; conviene una revisión legal de un 1% a un 2%; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (134.333 €) son de 5.373 € a 9.403 €. Información general, no asesoramiento fiscal.
+Alrededor de un 4 a 7 % además del precio: Impuesto municipal de transmisión (ITBI) a cargo del comprador, que fija cada ciudad, normalmente del 2% al 3% (Río de Janeiro 2%, São Paulo 3%); escritura ante notario y registro de la propiedad según tablas estatales, en total de un 1% a un 2%; conviene una revisión legal de un 1% a un 2%; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (138.349 €) son de 5.534 € a 9.684 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Brasil
 
@@ -168,7 +168,7 @@ Clasificaciones [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/b
 
 En libras y en dólares [Menos de 100.000 libras 7](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-brazil)
 
-Por país [Dinamarca 427](https://realhunt.co/es/homes/denmark) [Francia 289](https://realhunt.co/es/homes/france) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 145](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 92](https://realhunt.co/es/homes/greece) [Polonia 52](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Portugal 34](https://realhunt.co/es/homes/portugal) [Japón 29](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Sudáfrica 25](https://realhunt.co/es/homes/south-africa) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Uruguay 13](https://realhunt.co/es/homes/uruguay) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Estonia 12](https://realhunt.co/es/homes/estonia) [Eslovenia 11](https://realhunt.co/es/homes/slovenia) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Panamá 9](https://realhunt.co/es/homes/panama) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Finlandia 8](https://realhunt.co/es/homes/finland) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Letonia 6](https://realhunt.co/es/homes/latvia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Tailandia 5](https://realhunt.co/es/homes/thailand) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Chile 4](https://realhunt.co/es/homes/chile) [Turquía 4](https://realhunt.co/es/homes/turkey) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 427](https://realhunt.co/es/homes/denmark) [Francia 282](https://realhunt.co/es/homes/france) [España 163](https://realhunt.co/es/homes/spain) [Estados Unidos 148](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 92](https://realhunt.co/es/homes/greece) [Polonia 52](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Portugal 34](https://realhunt.co/es/homes/portugal) [Sudáfrica 31](https://realhunt.co/es/homes/south-africa) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Uruguay 13](https://realhunt.co/es/homes/uruguay) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Estonia 12](https://realhunt.co/es/homes/estonia) [Eslovenia 11](https://realhunt.co/es/homes/slovenia) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Panamá 9](https://realhunt.co/es/homes/panama) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Letonia 6](https://realhunt.co/es/homes/latvia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Chile 4](https://realhunt.co/es/homes/chile) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Turquía 3](https://realhunt.co/es/homes/turkey) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 16 de estas 16 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 

@@ -225,7 +225,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 152 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 155 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 
@@ -330,7 +330,7 @@ RealHunt: 5 checked homes, https://realhunt.co/homes/dominican-republic
 1. [Property24](https://www.property24.com/)
 2. [Private Property](https://www.privateproperty.co.za/)
 
-RealHunt: 25 checked homes, https://realhunt.co/homes/south-africa
+RealHunt: 31 checked homes, https://realhunt.co/homes/south-africa
 
 ## Morocco
 
