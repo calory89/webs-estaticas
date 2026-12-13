@@ -53,9 +53,9 @@ Argentina,Buenos Aires,Estudio Suez,https://jurimatch.com/firms/estudio-suez,Per
 Argentina,Buenos Aires,Estudio Szlit & Asociados,https://jurimatch.com/firms/estudio-szlit-asociados,Employment claim,Cuota litis (success fee),yes,2026-11-01
 Argentina,Buenos Aires,Estudio Turzi,https://jurimatch.com/firms/estudio-turzi,Employment claim; Personal injury; Social security benefits; Contract dispute,,no,2026-12-03
 Argentina,Buenos Aires,Feito Abogados,https://jurimatch.com/firms/feito-abogados,Employment claim; Personal injury; Contract dispute,,no,2026-12-03
+Argentina,Buenos Aires,FM Abogados,https://jurimatch.com/firms/fm-abogados,Employment claim; Personal injury; Insurance claim; Class action,,no,2026-12-03
 Argentina,Buenos Aires,Frascino Estudio Jurídico,https://jurimatch.com/firms/frascino-estudio-juridico,Employment claim; Social security benefits,,no,2026-12-03
 Argentina,Buenos Aires,Frías y Asociados,https://jurimatch.com/firms/frias-y-asociados,Unpaid invoice,,no,2026-12-03
-Argentina,Buenos Aires,Grupo Legal,https://jurimatch.com/firms/grupo-legal,Employment claim; Personal injury,Contingency fee,yes,2026-12-03
 Argentina,Buenos Aires,Leguizamón & Asoc.,https://jurimatch.com/firms/leguizamon-asoc,Employment claim; Personal injury; Medical negligence; Insurance claim; Contract dispute,,no,2026-12-03
 Argentina,Buenos Aires,Mario Vadillo Abogado,https://jurimatch.com/firms/mario-vadillo-abogado,Personal injury; Insurance claim; Consumer claim; Real estate dispute,,no,2026-12-03
 Argentina,Buenos Aires,Marval O'Farrell Mairal,https://jurimatch.com/firms/marval-o-farrell-mairal,Employment claim; Insurance claim; Consumer claim; Contract dispute; Real estate dispute,"Contingency fee; No win, no fee",yes,2026-12-03
@@ -89,7 +89,6 @@ Argentina,Córdoba,Abogado Exequiel Vergara,https://jurimatch.com/firms/abogado-
 Argentina,Córdoba,Abogados en Córdoba - Estudio Jurídico Integral,https://jurimatch.com/firms/abogados-en-cordoba-estudio-juridico-integral,Employment claim; Personal injury; Social security benefits; Insurance claim; Consumer claim; Unpaid invoice; Contract dispute; Real estate dispute,,no,2026-12-03
 Argentina,Córdoba,Espacio Legal,https://jurimatch.com/firms/espacio-legal,Employment claim; Personal injury; Social security benefits; Medical negligence; Insurance claim; Consumer claim; Contract dispute; Real estate dispute,,no,2026-12-03
 Argentina,Córdoba,Estudio Ab Initio,https://jurimatch.com/firms/estudio-ab-initio,Employment claim; Personal injury; Social security benefits; Contract dispute; Real estate dispute,,no,2026-12-03
-Argentina,Córdoba,Estudio Bravo,https://jurimatch.com/firms/estudio-bravo,Personal injury; Insurance claim; Consumer claim; Unpaid invoice; Contract dispute; Real estate dispute,Contingency fee; Cuota litis (success fee),yes,2026-12-03
 Argentina,Córdoba,Estudio Bustos y Asociados,https://jurimatch.com/firms/estudio-bustos-y-asociados,Employment claim; Personal injury; Insurance claim,,no,2026-12-03
 Argentina,Córdoba,Estudio Cabrera Bonaudi,https://jurimatch.com/firms/estudio-cabrera-bonaudi,Employment claim; Personal injury; Social security benefits; Medical negligence; Consumer claim; Contract dispute; Real estate dispute,,no,2026-12-03
 Argentina,Córdoba,Estudio Camberos,https://jurimatch.com/firms/estudio-camberos,Medical negligence; Insurance claim,,no,2026-12-03
@@ -352,12 +351,10 @@ Australia,Sutherland,Outstanding Collections,https://jurimatch.com/firms/outstan
 Australia,Sydney,Aequitas Litigation Funding,https://jurimatch.com/firms/aequitas-litigation-funding,,,no,2026-11-01
 Australia,Sydney,Brydens Lawyers,https://jurimatch.com/firms/brydens-lawyers,Personal injury; Medical negligence,"No win, no fee",yes,2026-11-01
 Australia,Sydney,ComCol Services,https://jurimatch.com/firms/comcol-services,Unpaid invoice,,no,2026-12-03
-Australia,Sydney,Court House Capital,https://jurimatch.com/firms/court-house-capital,Contract dispute; Class action,,no,2026-12-03
 Australia,Sydney,GMP Law (Gerard Malouf & Partners),https://jurimatch.com/firms/gmp-law-gerard-malouf-partners,Class action,"No win, no fee",yes,2026-10-06
 Australia,Sydney,Law Advice Compensation Lawyers,https://jurimatch.com/firms/law-advice-compensation-lawyers,Personal injury; Insurance claim,"No win, no fee",yes,2026-11-01
 Australia,Sydney,Litigation Capital Management (LCM),https://jurimatch.com/firms/litigation-capital-management-lcm,Contract dispute; Class action; Fraud; Crypto fraud,Litigation funding,yes,2026-10-06
 Australia,Sydney,Litigation Funding Solutions,https://jurimatch.com/firms/litigation-funding-solutions,Fraud; Crypto fraud; Class action; Unpaid invoice,Litigation funding,yes,2026-10-06
-Australia,Sydney,Litigation Lending Services,https://jurimatch.com/firms/litigation-lending-services,Contract dispute; Class action,"No win, no fee",yes,2026-12-03
 Australia,Sydney,MA Legal Funding (MA Financial Group),https://jurimatch.com/firms/ma-legal-funding-ma-financial-group,Personal injury,Disbursement funding for law firms,no,2026-12-03
 Australia,Sydney,Omni Bridgeway,https://jurimatch.com/firms/omni-bridgeway,Contract dispute; Fraud; Crypto fraud; Class action,Litigation funding,yes,2026-10-06
 Australia,Sydney,Slater Byrne Recoveries,https://jurimatch.com/firms/slater-byrne-recoveries,Unpaid invoice,"No win, no fee",no,2026-12-03
@@ -383,6 +380,7 @@ Australia,"Wollongong, New South Wales",Melinda Griffiths Lawyers,https://jurima
 Australia,"Woolloongabba, Queensland",TPIL Lawyers,https://jurimatch.com/firms/tpil-lawyers,Personal injury; Medical negligence; Insurance claim,"No win, no fee",yes,2026-12-02
 Austria,Austria,Aequitas Prozessfinanzierung,https://jurimatch.com/firms/aequitas-prozessfinanzierung,Consumer claim; Investment fraud,,no,2026-11-01
 Austria,Austria,dP die Prozessfinanzierer,https://jurimatch.com/firms/dp-die-prozessfinanzierer,Contract dispute; Consumer claim,,yes,2026-11-01
+Austria,Austria,Legalist,https://jurimatch.com/firms/legalist,Consumer claim,,no,2026-11-01
 Austria,Austria,Padronus,https://jurimatch.com/firms/padronus,Class action; Consumer claim,Litigation funding; Commission on recovery,yes,2026-11-01
 Austria,Bad Hall,HÖKA Inkasso,https://jurimatch.com/firms/hoka-inkasso,Unpaid invoice,,no,2026-12-03
 Austria,"Dornbirn, Vorarlberg",Reiterer Ulmer,https://jurimatch.com/firms/reiterer-ulmer,Consumer claim; Medical negligence; Employment claim; Personal injury,,no,2026-12-02
@@ -562,7 +560,6 @@ Belgium,Arlon,LBP Associés,https://jurimatch.com/firms/lbp-associes,Contract di
 Belgium,Arlon,Neyens Verdure Louette,https://jurimatch.com/firms/neyens-verdure-louette,Real estate dispute; Insurance claim,,no,2026-12-03
 Belgium,Berchem-Sainte-Agathe,Avocat Burlacu,https://jurimatch.com/firms/avocat-burlacu,Contract dispute; Personal injury,,no,2026-12-03
 Belgium,Bilzen,Vandersanden Advocaten,https://jurimatch.com/firms/vandersanden-advocaten,Insurance claim; Personal injury; Medical negligence; Contract dispute; Real estate dispute,,no,2026-12-03
-Belgium,Brasschaat,Advox,https://jurimatch.com/firms/advox,Personal injury; Medical negligence; Contract dispute; Unpaid invoice,,no,2026-12-03
 Belgium,Brugge,Ad Verlaw,https://jurimatch.com/firms/ad-verlaw,Contract dispute; Insurance claim,,no,2026-12-03
 Belgium,Brugge,Advocaat Brugge,https://jurimatch.com/firms/advocaat-brugge,Contract dispute; Personal injury; Real estate dispute; Employment claim; Insurance claim,,no,2026-12-03
 Belgium,Brugge,Advocatenkantoor Callant,https://jurimatch.com/firms/advocatenkantoor-callant,Contract dispute; Insurance claim,,no,2026-12-03
@@ -1686,8 +1683,6 @@ Canada,"Mississauga, Ontario",Foisy & Associates,https://jurimatch.com/firms/foi
 Canada,"Mississauga, Ontario",Hannan Virdi Dog Bite Injury Lawyers,https://jurimatch.com/firms/hannan-virdi-dog-bite-injury-lawyers,Personal injury,"No win, no fee",yes,2026-12-02
 Canada,"Moncton, New Brunswick",Bossé Viola LeBlanc,https://jurimatch.com/firms/bosse-viola-leblanc,Personal injury; Medical negligence,,no,2026-12-02
 Canada,"Moncton, New Brunswick",Mike Murphy Law,https://jurimatch.com/firms/mike-murphy-law,Personal injury,,no,2026-11-01
-Canada,Montreal,Lex Group,https://jurimatch.com/firms/lex-group,Class action; Investment fraud; Contract dispute,"No win, no fee; Contingency fee",yes,2026-12-03
-Canada,Montreal,LPC Avocat,https://jurimatch.com/firms/lpc-avocat,Class action; Investment fraud,,no,2026-12-03
 Canada,"Montreal, QC",Consumer Law Group,https://jurimatch.com/firms/consumer-law-group,Class action,Contingency fee,yes,2026-10-06
 Canada,"Montreal, Quebec",OLS Employment Lawyers,https://jurimatch.com/firms/ols-employment-lawyers,Employment claim,,no,2026-12-02
 Canada,"Montreal, Quebec",Renno & Vathilakis,https://jurimatch.com/firms/renno-vathilakis,Class action,,no,2026-12-02
@@ -1792,7 +1787,6 @@ Canada,"Toronto, Ontario",Thomson Rogers,https://jurimatch.com/firms/thomson-rog
 Canada,"Toronto, Ontario",Whitten & Lublin,https://jurimatch.com/firms/whitten-lublin,Employment claim; Class action; Insurance claim,Contingency fee; Conditional fee agreement (CFA),yes,2026-12-02
 Canada,Vancouver,Branch MacMaster LLP,https://jurimatch.com/firms/branch-macmaster-llp,Class action; Employment claim; Contract dispute,,no,2026-12-03
 Canada,Vancouver,CGI Credit Guard,https://jurimatch.com/firms/cgi-credit-guard,Unpaid invoice,"No win, no fee",no,2026-12-03
-Canada,Vancouver,Slater Vecchio LLP,https://jurimatch.com/firms/slater-vecchio-llp,Class action; Investment fraud; Employment claim; Personal injury; Insurance claim; Contract dispute,"Contingency fee; No win, no fee",yes,2026-12-03
 Canada,"Vancouver, BC",Klein Lawyers LLP,https://jurimatch.com/firms/klein-lawyers-llp,Class action; Investment fraud,"Contingency fee; No win, no fee",yes,2026-10-06
 Canada,"Vancouver, British Columbia",Ascent Employment Law,https://jurimatch.com/firms/ascent-employment-law,Employment claim,,no,2026-12-02
 Canada,"Vancouver, British Columbia",CFM Lawyers (Camp Fiorante Matthews Mogerman),https://jurimatch.com/firms/cfm-lawyers-camp-fiorante-matthews-mogerman,Class action,Contingency fee,yes,2026-12-02
@@ -1916,6 +1910,7 @@ Chile,Santiago,Defensa Norte,https://jurimatch.com/firms/defensa-norte,Employmen
 Chile,Santiago,Defensa Trabajador,https://jurimatch.com/firms/defensa-trabajador,Employment claim; Personal injury; Contract dispute,,no,2026-12-03
 Chile,Santiago,DespidoInjusto.cl,https://jurimatch.com/firms/despidoinjusto-cl,Employment claim,,no,2026-11-01
 Chile,Santiago,DPH Abogados,https://jurimatch.com/firms/dph-abogados,Employment claim,,no,2026-11-01
+Chile,Santiago,Estudio Bravo,https://jurimatch.com/firms/estudio-bravo,Personal injury; Social security benefits; Consumer claim; Class action; Unpaid invoice; Contract dispute,Contingency fee,yes,2026-12-03
 Chile,Santiago,Estudio Jurídico Machado,https://jurimatch.com/firms/estudio-juridico-machado,Employment claim; Personal injury; Social security benefits; Unpaid invoice,,no,2026-12-03
 Chile,Santiago,Estudio Jurídico Nacional,https://jurimatch.com/firms/estudio-juridico-nacional,Employment claim; Personal injury; Social security benefits; Unpaid invoice; Real estate dispute,Contingency fee,yes,2026-12-03
 Chile,Santiago,Estudio Legal SM,https://jurimatch.com/firms/estudio-legal-sm,Employment claim; Personal injury; Social security benefits; Contract dispute; Real estate dispute,,no,2026-12-03
@@ -3293,7 +3288,6 @@ Hong Kong,Hong Kong,Debt Hunter (United Credit Management Ltd),https://jurimatch
 Hong Kong,Hong Kong,Gall,https://jurimatch.com/firms/gall,Contract dispute; Employment claim; Unpaid invoice; Personal injury; Real estate dispute; Fraud,Litigation funding; Conditional fee agreement (CFA); Hybrid (fixed fee plus success fee),yes,2026-12-03
 Hong Kong,Hong Kong,MinterEllison,https://jurimatch.com/firms/minterellison,Real estate dispute; Fraud,Contingency fee; Litigation funding,yes,2026-12-03
 Hong Kong,Hong Kong,Patrick Mak & Tse Solicitors,https://jurimatch.com/firms/patrick-mak-tse-solicitors,Contract dispute; Employment claim; Unpaid invoice; Insurance claim; Personal injury; Real estate dispute,,no,2026-12-03
-Hong Kong,Hong Kong,RMS Hong Kong,https://jurimatch.com/firms/rms-hong-kong,,Commission on recovery,no,2026-12-03
 Hong Kong,Hong Kong,Stephenson Harwood,https://jurimatch.com/firms/stephenson-harwood,Contract dispute; Employment claim,Conditional fee agreement (CFA); Success fee,yes,2026-12-03
 Hong Kong,Hong Kong,Timothy Loh LLP,https://jurimatch.com/firms/timothy-loh-llp,Contract dispute; Employment claim; Fraud,,no,2026-12-03
 Hong Kong,Hong Kong,Whole King Company Limited (灝景實業有限公司),https://jurimatch.com/firms/whole-king-company-limited,Unpaid invoice; Real estate dispute,"No win, no fee",yes,2026-11-01
@@ -3611,7 +3605,6 @@ India,Noida,APO Legal,https://jurimatch.com/firms/apo-legal,Unpaid invoice; Empl
 India,Noida,Azad Legal Consultancy,https://jurimatch.com/firms/azad-legal-consultancy,Unpaid invoice; Consumer claim; Contract dispute,,no,2026-12-03
 India,Noida,Judicio Works,https://jurimatch.com/firms/judicio-works,Consumer claim; Contract dispute; Employment claim; Real estate dispute,,no,2026-12-03
 India,Noida,Lawcitor Legal,https://jurimatch.com/firms/lawcitor-legal,Contract dispute; Consumer claim; Real estate dispute; Unpaid invoice,,no,2026-12-03
-India,Noida,Legalist,https://jurimatch.com/firms/legalist,Employment claim; Contract dispute; Consumer claim; Real estate dispute,"Contingency fee; No win, no fee",yes,2026-12-03
 India,Noida,P&P Advocates,https://jurimatch.com/firms/p-p-advocates,Employment claim; Real estate dispute; Contract dispute,,no,2026-12-03
 India,Noida,S&S Co. Advocates & Solicitors,https://jurimatch.com/firms/s-s-co-advocates-solicitors,Contract dispute; Real estate dispute; Unpaid invoice; Employment claim,,no,2026-12-03
 India,Patna,Anjaneya Pramana Legal Associates,https://jurimatch.com/firms/anjaneya-pramana-legal-associates,Unpaid invoice; Real estate dispute; Employment claim; Contract dispute,,no,2026-12-03
@@ -3725,7 +3718,6 @@ Ireland,Dublin,FVH Solicitors,https://jurimatch.com/firms/fvh-solicitors,Persona
 Ireland,Dublin,FX Rowan & Co,https://jurimatch.com/firms/fx-rowan-co,Personal injury,,no,2026-12-02
 Ireland,Dublin,Gartlan Furey,https://jurimatch.com/firms/gartlan-furey,Personal injury; Employment claim; Contract dispute; Real estate dispute; Partnership dispute,Litigation funding; Conditional fee agreement (CFA),yes,2026-12-02
 Ireland,Dublin,Gary Matthews Solicitors,https://jurimatch.com/firms/gary-matthews-solicitors,Personal injury,"No win, no fee",yes,2026-11-01
-Ireland,Dublin,Gibson & Associates,https://jurimatch.com/firms/gibson-associates,Personal injury; Medical negligence; Employment claim; Contract dispute; Unpaid invoice; Professional negligence; Real estate dispute,"No win, no fee; Contingency fee",yes,2026-12-02
 Ireland,Dublin,Gore & Grimes,https://jurimatch.com/firms/gore-grimes,Personal injury; Medical negligence; Employment claim; Contract dispute; Professional negligence; Real estate dispute; Partnership dispute,,no,2026-12-02
 Ireland,Dublin,Hayes Solicitors,https://jurimatch.com/firms/hayes-solicitors,Employment claim; Contract dispute; Unpaid invoice; Professional negligence; Insurance claim; Real estate dispute; Partnership dispute,Conditional fee agreement (CFA); Success fee,yes,2026-12-02
 Ireland,Dublin,Healy Law,https://jurimatch.com/firms/healy-law,Personal injury; Medical negligence,,no,2026-12-02
@@ -3764,7 +3756,6 @@ Ireland,Dublin,Nathaniel Lacy,https://jurimatch.com/firms/nathaniel-lacy,Persona
 Ireland,Dublin,O'Cochlain & Co (OC Law),https://jurimatch.com/firms/o-cochlain-co-oc-law,Personal injury; Medical negligence; Employment claim,,no,2026-12-02
 Ireland,Dublin,O'Connor Solicitors,https://jurimatch.com/firms/o-connor-solicitors,Medical negligence; Employment claim; Contract dispute; Unpaid invoice; Insurance claim; Real estate dispute,Conditional fee agreement (CFA),yes,2026-12-02
 Ireland,Dublin,O'Mara Geraghty McCourt,https://jurimatch.com/firms/o-mara-geraghty-mccourt,Personal injury; Employment claim; Contract dispute; Unpaid invoice; Professional negligence; Real estate dispute,,no,2026-12-02
-Ireland,Dublin,Orpen Franks,https://jurimatch.com/firms/orpen-franks,Personal injury; Medical negligence; Employment claim; Contract dispute; Unpaid invoice; Professional negligence; Real estate dispute; Partnership dispute,Conditional fee agreement (CFA); Litigation funding,yes,2026-12-02
 Ireland,Dublin,Padraig O'Donovan & Company,https://jurimatch.com/firms/padraig-o-donovan-company,Personal injury; Medical negligence; Unpaid invoice,,no,2026-12-02
 Ireland,Dublin,Philip Lee,https://jurimatch.com/firms/philip-lee,Contract dispute,Conditional fee agreement (CFA); Litigation funding,yes,2026-12-02
 Ireland,Dublin,Reddy Charlton,https://jurimatch.com/firms/reddy-charlton,Personal injury; Employment claim; Contract dispute,,no,2026-12-02
@@ -3790,7 +3781,6 @@ Ireland,Galway,O'Donnell Waters Solicitors,https://jurimatch.com/firms/o-donnell
 Ireland,Galway,Sheehan & Co Solicitors,https://jurimatch.com/firms/sheehan-co-solicitors,Personal injury; Employment claim; Contract dispute; Unpaid invoice; Professional negligence,,no,2026-12-02
 Ireland,Kildare,Coonan Cawley,https://jurimatch.com/firms/coonan-cawley,Personal injury; Medical negligence; Employment claim,,no,2026-12-02
 Ireland,Kildare,Wilkinson & Price,https://jurimatch.com/firms/wilkinson-price,Personal injury; Employment claim,,no,2026-12-02
-Ireland,Kilkenny,Poe Kiely Hogan Lanigan,https://jurimatch.com/firms/poe-kiely-hogan-lanigan,Personal injury; Medical negligence; Contract dispute,"No win, no fee",yes,2026-12-02
 Ireland,Limerick,Dermot G. O'Donovan,https://jurimatch.com/firms/dermot-g-o-donovan,Personal injury; Employment claim; Unpaid invoice,,no,2026-12-02
 Ireland,Limerick,Dundon Callanan,https://jurimatch.com/firms/dundon-callanan,Employment claim,,no,2026-12-02
 Ireland,Limerick,Frances Twomey & Co,https://jurimatch.com/firms/frances-twomey-co,Personal injury; Medical negligence; Employment claim,,no,2026-12-02
@@ -4262,7 +4252,6 @@ Italy,Rome,Del Monte Studio Legale,https://jurimatch.com/firms/del-monte-studio-
 Italy,Rome,Germani Studio Legale,https://jurimatch.com/firms/germani-studio-legale,Contract dispute; Insurance claim,,no,2026-12-03
 Italy,Rome,Irec,https://jurimatch.com/firms/irec,Unpaid invoice,,no,2026-12-03
 Italy,Rome,Recupero Crediti Facile,https://jurimatch.com/firms/recupero-crediti-facile,Unpaid invoice,,no,2026-12-03
-Italy,Rome,RESCOS Credit Management,https://jurimatch.com/firms/rescos-credit-management,Unpaid invoice,"No win, no fee; Success fee",yes,2026-12-03
 Italy,Rome,Studio Avvocati Gambardella,https://jurimatch.com/firms/studio-avvocati-gambardella,Medical negligence; Personal injury,,no,2026-12-03
 Italy,Rome,Studio Legale Ametrano,https://jurimatch.com/firms/studio-legale-ametrano,Employment claim,,no,2026-12-03
 Italy,Rome,Studio Legale Avv. Giuseppe Lodia,https://jurimatch.com/firms/studio-legale-avv-giuseppe-lodia,Personal injury; Insurance claim,Su web: «nessun anticipo»,no,2026-12-03
@@ -4478,7 +4467,6 @@ Malta,Balzan,Debt Recovery Services (Malta) Ltd,https://jurimatch.com/firms/debt
 Malta,Birkirkara,InariLaw,https://jurimatch.com/firms/inarilaw,Contract dispute; Employment claim; Insurance claim; Unpaid invoice; Real estate dispute,,no,2026-12-03
 Malta,Valletta,Camilleri Preziosi,https://jurimatch.com/firms/camilleri-preziosi,Contract dispute,Contingency fee; Success fee,yes,2026-12-02
 Malta,Valletta,Chetcuti Cauchi Advocates,https://jurimatch.com/firms/chetcuti-cauchi-advocates,Contract dispute; Employment claim; Insurance claim; Unpaid invoice; Real estate dispute; Fraud; IP dispute,Contingency fee,yes,2026-12-03
-Malta,Valletta,EMD Advocates,https://jurimatch.com/firms/emd-advocates,Contract dispute; Employment claim; Insurance claim; Unpaid invoice; Real estate dispute,Success fee,yes,2026-12-03
 Malta,Valletta,Fenech & Fenech Advocates,https://jurimatch.com/firms/fenech-fenech-advocates,Contract dispute; Employment claim; Insurance claim; Real estate dispute; Consumer claim; IP dispute,Conditional fee agreement (CFA); Contingency fee,yes,2026-12-03
 Malta,Valletta,Ganado Advocates,https://jurimatch.com/firms/ganado-advocates,Contract dispute,Contingency fee,yes,2026-12-02
 Malta,Valletta,GTG Legal,https://jurimatch.com/firms/gtg-legal,Contract dispute; Employment claim; Insurance claim; Real estate dispute; Consumer claim; IP dispute,Contingency fee; Success fee,yes,2026-12-03
@@ -4570,7 +4558,7 @@ Mexico,León,Abogados Valadez,https://jurimatch.com/firms/abogados-valadez,Emplo
 Mexico,León,Asesoría Laboral León,https://jurimatch.com/firms/asesoria-laboral-leon,Employment claim; Personal injury,,yes,2026-12-03
 Mexico,León,Bespoke Consultoría Legal,https://jurimatch.com/firms/bespoke-consultoria-legal,Employment claim; Personal injury; Unpaid invoice; Contract dispute; Real estate dispute,,no,2026-12-03
 Mexico,León,Ramírez-López & Abogados Asociados,https://jurimatch.com/firms/ramirez-lopez-abogados-asociados,Employment claim; Unpaid invoice; Contract dispute; Real estate dispute,,no,2026-12-03
-Mexico,Los Cabos,Abogados en Los Cabos,https://jurimatch.com/firms/abogados-en-los-cabos,Employment claim; Personal injury; Contract dispute; Real estate dispute; Social security benefits,,no,2026-12-03
+Mexico,Los Cabos,Abogados en Los Cabos,https://jurimatch.com/firms/abogados-en-los-cabos,Employment claim; Personal injury; Unpaid invoice; Contract dispute; Real estate dispute; Social security benefits,,no,2026-12-03
 Mexico,Los Cabos,Pacheco y Asociados,https://jurimatch.com/firms/pacheco-y-asociados,Contract dispute; Real estate dispute; Social security benefits,,no,2026-12-03
 Mexico,Mazatlán,Abogados en Mazatlán,https://jurimatch.com/firms/abogados-en-mazatlan,Employment claim; Social security benefits,,no,2026-12-03
 Mexico,Mazatlán,Solis Favela & Asociados,https://jurimatch.com/firms/solis-favela-asociados,Employment claim; Unpaid invoice; Contract dispute; Real estate dispute,,no,2026-12-03
@@ -4789,7 +4777,6 @@ Netherlands,Arnhem,Du Plessis Letselschade,https://jurimatch.com/firms/du-plessi
 Netherlands,Arnhem,Nysingh,https://jurimatch.com/firms/nysingh,Contract dispute; Insurance claim; Employment claim,,no,2026-12-03
 Netherlands,Bergen op Zoom,Bill Incasso,https://jurimatch.com/firms/bill-incasso,Unpaid invoice,"No win, no fee",yes,2026-12-03
 Netherlands,Breda,De Letselschade Raetsman,https://jurimatch.com/firms/de-letselschade-raetsman,Personal injury,,no,2026-12-03
-Netherlands,Breda,Liesker Procesfinanciering,https://jurimatch.com/firms/liesker-procesfinanciering,Contract dispute,"Litigation funding; No win, no fee",yes,2026-12-03
 Netherlands,Breda,MCJ Advocatuur,https://jurimatch.com/firms/mcj-advocatuur,Personal injury; Medical negligence,,no,2026-12-03
 Netherlands,Breda,Voorvaart Advocatuur,https://jurimatch.com/firms/voorvaart-advocatuur,Personal injury; Contract dispute; Medical negligence,,no,2026-12-03
 Netherlands,Den Bosch,Banning,https://jurimatch.com/firms/banning,Employment claim; Contract dispute,"No win, no fee; Contingency fee",yes,2026-12-03
@@ -5145,6 +5132,7 @@ Panama,Ciudad de Panamá,Fábrega Molino,https://jurimatch.com/firms/fabrega-mol
 Panama,Ciudad de Panamá,FT International Law Firm,https://jurimatch.com/firms/ft-international-law-firm,Employment claim; Contract dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Garzón & Durán,https://jurimatch.com/firms/garzon-duran,Employment claim; Consumer claim; Contract dispute,,no,2026-12-03
 Panama,Ciudad de Panamá,Gavrilidis Abogados,https://jurimatch.com/firms/gavrilidis-abogados,Employment claim; Medical negligence; Contract dispute; Real estate dispute,,no,2026-12-03
+Panama,Ciudad de Panamá,Grupo Legal,https://jurimatch.com/firms/grupo-legal,Unpaid invoice,,no,2026-12-03
 Panama,Ciudad de Panamá,GZ Asociados,https://jurimatch.com/firms/gz-asociados,Employment claim,,no,2026-12-03
 Panama,Ciudad de Panamá,"Icaza, González-Ruiz & Alemán",https://jurimatch.com/firms/icaza-gonzalez-ruiz-aleman,Employment claim; Social security benefits; Insurance claim; Consumer claim; Contract dispute; Real estate dispute,Conditional fee agreement (CFA); Contingency fee,yes,2026-12-03
 Panama,Ciudad de Panamá,JSF & Asociados,https://jurimatch.com/firms/jsf-asociados,Social security benefits; Insurance claim; Real estate dispute,,no,2026-12-03
@@ -5176,7 +5164,6 @@ Panama,Ciudad de Panamá,"Tapia, Linares y Alfaro",https://jurimatch.com/firms/t
 Panama,Ciudad de Panamá,Tejada Abogados,https://jurimatch.com/firms/tejada-abogados,Employment claim; Personal injury; Insurance claim; Real estate dispute; Fraud,,no,2026-12-03
 Panama,Ciudad de Panamá,Valles & Asociados,https://jurimatch.com/firms/valles-asociados,Unpaid invoice,,no,2026-12-03
 Panama,Ciudad de Panamá,Wasserman & Wasserman,https://jurimatch.com/firms/wasserman-wasserman,,,no,2026-12-03
-Panama,Ciudad de Panamá,Williams & Associates,https://jurimatch.com/firms/williams-associates,Contract dispute; Real estate dispute,Contingency fee,yes,2026-12-03
 Panama,Colón,Bufete Jordán,https://jurimatch.com/firms/bufete-jordan,Personal injury; Contract dispute,,no,2026-12-03
 Panama,Colón,Coronell y Lam,https://jurimatch.com/firms/coronell-y-lam,Employment claim; Real estate dispute,,no,2026-12-03
 Panama,David,Candanedo Correa Abogados,https://jurimatch.com/firms/candanedo-correa-abogados,Employment claim; Insurance claim; Contract dispute; Real estate dispute,Contingency fee,yes,2026-12-03
@@ -5537,6 +5524,7 @@ Poland,Łowicz,Haczykowska Legal,https://jurimatch.com/firms/haczykowska-legal,P
 Poland,Lublin,Adwokat dr Aneta Sośnicka,https://jurimatch.com/firms/adwokat-dr-aneta-sosnicka,Personal injury; Medical negligence; Employment claim; Insurance claim; Contract dispute; Unpaid invoice,,no,2026-12-03
 Poland,Lublin,Adwokat Janiga,https://jurimatch.com/firms/adwokat-janiga,Personal injury; Employment claim; Real estate dispute,,no,2026-12-03
 Poland,Lublin,Adwokat Karolina Pańszczyk,https://jurimatch.com/firms/adwokat-karolina-panszczyk,Personal injury; Medical negligence; Employment claim; Insurance claim; Contract dispute; Unpaid invoice,,no,2026-12-03
+Poland,Lublin,Adwokat Mazurek,https://jurimatch.com/firms/adwokat-mazurek,Personal injury; Medical negligence; Consumer claim; Employment claim; Insurance claim; Contract dispute,,no,2026-12-03
 Poland,Lublin,Adwokat Patrycja Kosman,https://jurimatch.com/firms/adwokat-patrycja-kosman,Personal injury; Consumer claim; Contract dispute; Unpaid invoice; Real estate dispute,,no,2026-12-03
 Poland,Lublin,Adwokat Szymanek,https://jurimatch.com/firms/adwokat-szymanek,Personal injury; Contract dispute; Real estate dispute,,no,2026-12-03
 Poland,Lublin,Adwokat Żarnowski,https://jurimatch.com/firms/adwokat-zarnowski,Personal injury; Medical negligence; Consumer claim; Employment claim; Insurance claim; Contract dispute,,no,2026-12-03
@@ -5691,7 +5679,6 @@ Poland,Rybnik,Adwokat Agata Tytko,https://jurimatch.com/firms/adwokat-agata-tytk
 Poland,Rybnik,Adwokat Agnieszka Grzybek-Hamala,https://jurimatch.com/firms/adwokat-agnieszka-grzybek-hamala,Personal injury; Employment claim,,no,2026-12-03
 Poland,Rybnik,Adwokat Bartosz Jakubowski,https://jurimatch.com/firms/adwokat-bartosz-jakubowski,Personal injury; Contract dispute; Real estate dispute,,no,2026-12-03
 Poland,Rybnik,Adwokat Florczyk,https://jurimatch.com/firms/adwokat-florczyk,Personal injury; Medical negligence; Insurance claim; Contract dispute; Unpaid invoice,,no,2026-12-03
-Poland,Rybnik,Adwokat Mazurek,https://jurimatch.com/firms/adwokat-mazurek,Personal injury; Medical negligence; Employment claim; Real estate dispute,,no,2026-12-03
 Poland,Rybnik,Adwokat Piotr Rykowski,https://jurimatch.com/firms/adwokat-piotr-rykowski,Personal injury; Consumer claim; Employment claim; Contract dispute; Unpaid invoice,,no,2026-12-03
 Poland,Rybnik,Kancelaria Adwokacka Adwokat Przemysław Stęchły,https://jurimatch.com/firms/kancelaria-adwokacka-adwokat-przemys-aw-stech-y,Personal injury; Medical negligence; Consumer claim; Employment claim; Contract dispute,,no,2026-12-03
 Poland,Rybnik,Kancelaria Adwokacka Klaudia Garbocz,https://jurimatch.com/firms/kancelaria-adwokacka-klaudia-garbocz,Personal injury; Medical negligence; Consumer claim; Employment claim; Insurance claim; Contract dispute,,no,2026-12-03
@@ -6252,7 +6239,6 @@ Singapore,Singapore,Eldan Law LLP,https://jurimatch.com/firms/eldan-law-llp,Cont
 Singapore,Singapore,ELF Partners,https://jurimatch.com/firms/elf-partners,Contract dispute,Litigation funding,yes,2026-10-06
 Singapore,Singapore,Emerald Law LLC,https://jurimatch.com/firms/emerald-law-llc,Contract dispute; Employment claim; Unpaid invoice; Personal injury; Real estate dispute; Medical negligence; Fraud,,no,2026-12-03
 Singapore,Singapore,Engelin Teh Practice LLC,https://jurimatch.com/firms/engelin-teh-practice-llc,Employment claim; Fraud,,no,2026-12-03
-Singapore,Singapore,FDR Services,https://jurimatch.com/firms/fdr-services,Unpaid invoice,"No win, no fee",yes,2026-12-03
 Singapore,Singapore,Fernandez LLC,https://jurimatch.com/firms/fernandez-llc,Contract dispute; Unpaid invoice; Personal injury; Real estate dispute,"No win, no fee; Contingency fee",yes,2026-12-03
 Singapore,Singapore,Fervent Chambers LLC,https://jurimatch.com/firms/fervent-chambers-llc,Contract dispute,,no,2026-12-03
 Singapore,Singapore,Focus Law Asia LLC,https://jurimatch.com/firms/focus-law-asia-llc,Contract dispute; Employment claim; Insurance claim,,no,2026-12-03
@@ -6306,7 +6292,6 @@ Singapore,Singapore,Pathway Law Practice LLC,https://jurimatch.com/firms/pathway
 Singapore,Singapore,PDLegal LLC,https://jurimatch.com/firms/pdlegal-llc,Employment claim; Unpaid invoice; Fraud,"No win, no fee; Hybrid (fixed fee plus success fee); Fixed fees",yes,2026-12-03
 Singapore,Singapore,Peter Ong Law Corporation,https://jurimatch.com/firms/peter-ong-law-corporation,,,no,2026-12-03
 Singapore,Singapore,PK Wong LLC,https://jurimatch.com/firms/pk-wong-llc,Employment claim; Real estate dispute; Fraud,,no,2026-12-03
-Singapore,Singapore,PKWA Law Practice LLC,https://jurimatch.com/firms/pkwa-law-practice-llc,Contract dispute; Employment claim; Unpaid invoice; Insurance claim; Personal injury,Conditional fee agreement (CFA); Fixed fee,yes,2026-12-03
 Singapore,Singapore,Prestige Legal LLP,https://jurimatch.com/firms/prestige-legal-llp,Contract dispute; Employment claim; Unpaid invoice; Insurance claim; Real estate dispute,"Conditional fee agreement (CFA); No win, no fee",yes,2026-12-03
 Singapore,Singapore,PY Legal LLC,https://jurimatch.com/firms/py-legal-llc,Contract dispute; Employment claim; Unpaid invoice; Fraud,,no,2026-12-03
 Singapore,Singapore,Quahe Woo & Palmer LLC,https://jurimatch.com/firms/quahe-woo-palmer-llc,Contract dispute; Employment claim; Unpaid invoice; Real estate dispute,Conditional fee agreement (CFA); Hourly rates,yes,2026-12-03
@@ -6444,6 +6429,7 @@ South Africa,Cape Town,Visagie Vos Attorneys,https://jurimatch.com/firms/visagie
 South Africa,Cape Town,Walkers Inc,https://jurimatch.com/firms/walkers-inc,Contract dispute; Consumer claim; Insurance claim; Employment claim; Unpaid invoice,,no,2026-12-03
 South Africa,Cape Town,Ward Brink,https://jurimatch.com/firms/ward-brink,Contract dispute; Employment claim; Unpaid invoice,,no,2026-12-03
 South Africa,Cape Town,Weslaw Africa,https://jurimatch.com/firms/weslaw-africa,Contract dispute; Employment claim,,no,2026-12-03
+South Africa,Cape Town,Williams & Associates,https://jurimatch.com/firms/williams-associates,Employment claim; Insurance claim; Unpaid invoice; Personal injury; Contract dispute,"No win, no fee; Contingency fee",yes,2026-12-03
 South Africa,Centurion,Cavanagh & Richards Inc,https://jurimatch.com/firms/cavanagh-richards-inc,Employment claim; Contract dispute; Insurance claim; Medical negligence; Unpaid invoice; Personal injury,,no,2026-12-03
 South Africa,Centurion,Le Roux & Du Plessis Attorneys,https://jurimatch.com/firms/le-roux-du-plessis-attorneys,Contract dispute,,no,2026-12-03
 South Africa,Centurion,PM Attorneys,https://jurimatch.com/firms/pm-attorneys,Personal injury; Contract dispute; Unpaid invoice,,no,2026-12-03
@@ -7021,7 +7007,6 @@ Spain,"Salamanca, Castilla y León",M&G Abogados,https://jurimatch.com/firms/m-g
 Spain,Sant Feliu de Guíxols,IMrecobros,https://jurimatch.com/firms/imrecobros,Unpaid invoice,,no,2026-12-03
 Spain,"Santa Cruz de Tenerife, Canarias",eJuris Abogados,https://jurimatch.com/firms/ejuris-abogados,Personal injury; Employment claim; Contract dispute,,no,2026-12-02
 Spain,"Santa Cruz de Tenerife, Canarias",Exígelo Abogados,https://jurimatch.com/firms/exigelo-abogados,Personal injury; Medical negligence; Employment claim; Insurance claim,Success fee,yes,2026-12-02
-Spain,"Santa Cruz de Tenerife, Canarias",FM Abogados,https://jurimatch.com/firms/fm-abogados,Personal injury; Employment claim,,no,2026-12-02
 Spain,"Santa Cruz de Tenerife, Canarias",Manuel Corral Abogado,https://jurimatch.com/firms/manuel-corral-abogado,Personal injury; Employment claim,,no,2026-12-02
 Spain,"Santa Cruz de Tenerife, Canarias",Villaquirán Abogados,https://jurimatch.com/firms/villaquiran-abogados,Personal injury; Employment claim; Contract dispute,,no,2026-12-02
 Spain,Santander,Grupo Alega Abogados,https://jurimatch.com/firms/grupo-alega-abogados,Personal injury,,no,2026-11-01
@@ -7138,7 +7123,6 @@ Sweden,Gothenburg,Lowell Sverige,https://jurimatch.com/firms/lowell-sverige,Unpa
 Sweden,Gothenburg,MAQS,https://jurimatch.com/firms/maqs,Employment claim; Contract dispute,Contingency fee; Success fee,yes,2026-12-03
 Sweden,Gothenburg,MundeAhlberg Advokatbyrå,https://jurimatch.com/firms/mundeahlberg-advokatbyra,Contract dispute; Employment claim; Real estate dispute,,no,2026-12-03
 Sweden,Gothenburg,Myntro Group,https://jurimatch.com/firms/myntro-group,Unpaid invoice,,no,2026-12-03
-Sweden,Gothenburg,Oddcoll,https://jurimatch.com/firms/oddcoll,Unpaid invoice,"No win, no fee",no,2026-12-03
 Sweden,Halmstad,Hallgren & Partners,https://jurimatch.com/firms/hallgren-partners,Employment claim; Contract dispute; Real estate dispute,,no,2026-12-03
 Sweden,Halmstad,Powers Advokatbyrå,https://jurimatch.com/firms/powers-advokatbyra,Contract dispute,,no,2026-12-03
 Sweden,Hässleholm,LBL Advokatbyrå,https://jurimatch.com/firms/lbl-advokatbyra,Contract dispute; Insurance claim; Personal injury; Real estate dispute,,no,2026-12-03
@@ -7345,7 +7329,6 @@ Switzerland,Zurich,Gehri Legal,https://jurimatch.com/firms/gehri-legal,Contract 
 Switzerland,Zurich,Grieder Baumann Lerch Meienberg,https://jurimatch.com/firms/grieder-baumann-lerch-meienberg,Personal injury; Insurance claim,,no,2026-12-02
 Switzerland,Zurich,Hofstetter Law,https://jurimatch.com/firms/hofstetter-law,Employment claim,,no,2026-12-02
 Switzerland,Zurich,Homburger,https://jurimatch.com/firms/homburger,Contract dispute,Contingency fee; Success fee,yes,2026-12-02
-Switzerland,Zurich,inqasso,https://jurimatch.com/firms/inqasso,Unpaid invoice,Commission on recovery,no,2026-12-03
 Switzerland,Zurich,JUEST + OPRECHT Rechtsanwälte,https://jurimatch.com/firms/juest-oprecht-rechtsanwalte,Insurance claim; Consumer claim; Employment claim; Investment fraud,,no,2026-12-02
 Switzerland,Zurich,Killias & Legler,https://jurimatch.com/firms/killias-legler,Contract dispute,,no,2026-12-02
 Switzerland,Zurich,Lenz & Staehelin,https://jurimatch.com/firms/lenz-staehelin,Contract dispute,Contingency fee,yes,2026-12-02
@@ -7362,7 +7345,6 @@ Switzerland,Zurich,swissanwalt,https://jurimatch.com/firms/swissanwalt,Employmen
 Switzerland,Zurich,SwissLegal,https://jurimatch.com/firms/swisslegal,Contract dispute; Insurance claim; Employment claim,Conditional fee agreement (CFA); Success fee,yes,2026-12-02
 Switzerland,Zurich,Walder Wyss,https://jurimatch.com/firms/walder-wyss,Contract dispute,Litigation funding,yes,2026-12-02
 Switzerland,Zurich,Wartmann Merker,https://jurimatch.com/firms/wartmann-merker,Contract dispute; Personal injury; Insurance claim; Employment claim,,no,2026-12-02
-Switzerland,Zurich,Wenger Vieli,https://jurimatch.com/firms/wenger-vieli,Contract dispute; Employment claim,Alternative fee arrangements (afa); Hybrid (fixed fee plus success fee),yes,2026-12-02
 Turkey,Adana,Alper Özkan Hukuk Bürosu,https://jurimatch.com/firms/alper-ozkan-hukuk-burosu,Medical negligence; Employment claim; Insurance claim; Contract dispute; Unpaid invoice,,no,2026-12-03
 Turkey,Adana,Batuhan Sancak Hukuk Bürosu,https://jurimatch.com/firms/batuhan-sancak-hukuk-burosu,Medical negligence; Employment claim; Insurance claim; Contract dispute,,no,2026-12-03
 Turkey,Adana,Ceren Sümer Cilli Hukuk Bürosu,https://jurimatch.com/firms/ceren-sumer-cilli-hukuk-burosu,Personal injury; Employment claim; Contract dispute; Unpaid invoice,,no,2026-12-03
@@ -7806,7 +7788,6 @@ United Arab Emirates,Dubai,Caveat Capital,https://jurimatch.com/firms/caveat-cap
 United Arab Emirates,Dubai,Charter Legal Consultancy,https://jurimatch.com/firms/charter-legal-consultancy,Contract dispute; Real estate dispute; Employment claim,Success fee,yes,2026-12-03
 United Arab Emirates,Dubai,Davidson & Co,https://jurimatch.com/firms/davidson-co,Contract dispute; Employment claim; Unpaid invoice; Fraud,Litigation funding; Contingency fee,yes,2026-12-03
 United Arab Emirates,Dubai,Dr. Jamal Al Nuaimi Advocates & Legal Consultants,https://jurimatch.com/firms/dr-jamal-al-nuaimi-advocates-legal-consultants,Contract dispute; Employment claim; Unpaid invoice,,no,2026-12-03
-United Arab Emirates,Dubai,Dubai Debt Recovery,https://jurimatch.com/firms/dubai-debt-recovery,Unpaid invoice,"No win, no fee",yes,2026-12-03
 United Arab Emirates,Dubai,DY Lawyers & Legal Consultants,https://jurimatch.com/firms/dy-lawyers-legal-consultants,Contract dispute; Real estate dispute; Medical negligence,,no,2026-12-03
 United Arab Emirates,Dubai,Elite Advocacy,https://jurimatch.com/firms/elite-advocacy,Employment claim; Contract dispute; Fraud; Real estate dispute,,no,2026-12-03
 United Arab Emirates,Dubai,Emirates Advocates,https://jurimatch.com/firms/emirates-advocates,Contract dispute; Medical negligence; Employment claim; Unpaid invoice; Personal injury,,no,2026-12-03
@@ -7816,7 +7797,6 @@ United Arab Emirates,Dubai,Fatma Al Mutawa Advocates & Legal Consultants,https:/
 United Arab Emirates,Dubai,Fichte & Co,https://jurimatch.com/firms/fichte-co,Contract dispute; Employment claim; Insurance claim,Conditional fee agreement (CFA); Success fee,yes,2026-12-03
 United Arab Emirates,Dubai,FranGulf Advocates & Legal Consultants,https://jurimatch.com/firms/frangulf-advocates-legal-consultants,Unpaid invoice; Personal injury; Contract dispute; Fraud; Employment claim,,no,2026-12-03
 United Arab Emirates,Dubai,Galadari Advocates & Legal Consultants,https://jurimatch.com/firms/galadari-advocates-legal-consultants,Contract dispute,Success fee; Hybrid (fixed fee plus success fee),yes,2026-12-03
-United Arab Emirates,Dubai,Global Debt Collector,https://jurimatch.com/firms/global-debt-collector,Unpaid invoice,"No win, no fee",yes,2026-12-03
 United Arab Emirates,Dubai,GS Advocates & Legal Consultants,https://jurimatch.com/firms/gs-advocates-legal-consultants,Contract dispute; Medical negligence; Employment claim; Real estate dispute,,no,2026-12-03
 United Arab Emirates,Dubai,Habib Al Mulla & Partners,https://jurimatch.com/firms/habib-al-mulla-partners,Contract dispute; Real estate dispute,,no,2026-12-03
 United Arab Emirates,Dubai,Hadef & Partners,https://jurimatch.com/firms/hadef-partners,Contract dispute; Personal injury,Success fee; Conditional fee agreement (CFA),yes,2026-12-03
@@ -8008,7 +7988,6 @@ United Kingdom,Hull,Williamsons Solicitors,https://jurimatch.com/firms/williamso
 United Kingdom,Ipswich,Prettys,https://jurimatch.com/firms/prettys,Personal injury; Employment claim; Professional negligence; Contract dispute; Real estate dispute; Partnership dispute,"Conditional fee agreement (CFA); No win, no fee",yes,2026-12-02
 United Kingdom,Kettering,Wilson Browne Solicitors,https://jurimatch.com/firms/wilson-browne-solicitors,Contract dispute; Professional negligence,"No win, no fee; Contingency fee; Hybrid (fixed fee plus success fee)",yes,2026-10-06
 United Kingdom,Kidderminster,mfg Solicitors,https://jurimatch.com/firms/mfg-solicitors,Personal injury; Medical negligence; Employment claim; Contract dispute; Real estate dispute; Unpaid invoice,"Contingency fee; No win, no fee",yes,2026-12-02
-United Kingdom,Knutsford,Asertis,https://jurimatch.com/firms/asertis,Contract dispute; Class action,Litigation funding,no,2026-12-03
 United Kingdom,Leeds,Emsleys Solicitors,https://jurimatch.com/firms/emsleys-solicitors,Personal injury; Employment claim; Professional negligence; Contract dispute; Real estate dispute; Partnership dispute,,no,2026-12-02
 United Kingdom,Leeds,Harris & Green Solicitors,https://jurimatch.com/firms/harris-green-solicitors,Personal injury,"No win, no fee",yes,2026-11-01
 United Kingdom,Leeds,Ison Harrison,https://jurimatch.com/firms/ison-harrison,Personal injury; Medical negligence; Employment claim; Professional negligence; Contract dispute; Real estate dispute; Unpaid invoice,"No win, no fee",yes,2026-12-02
@@ -8054,7 +8033,6 @@ United Kingdom,London,Browan Solicitors,https://jurimatch.com/firms/browan-solic
 United Kingdom,London,Byrne and Partners LLP,https://jurimatch.com/firms/byrne-and-partners-llp,Contract dispute; Fraud; Professional negligence; Insurance claim,,no,2026-12-02
 United Kingdom,London,Carter-Ruck,https://jurimatch.com/firms/carter-ruck,Contract dispute; Professional negligence; Fraud,Conditional fee agreement (CFA); Damages-based agreement (DBA); Litigation funding,yes,2026-10-06
 United Kingdom,London,Cavendish Employment Law,https://jurimatch.com/firms/cavendish-employment-law,Employment claim,"No win, no fee",yes,2026-12-02
-United Kingdom,London,Charles Lyndon,https://jurimatch.com/firms/charles-lyndon,Class action; Contract dispute,"No win, no fee; Damages-based agreement (DBA)",yes,2026-12-03
 United Kingdom,London,Chaseside Solicitors,https://jurimatch.com/firms/chaseside-solicitors,Unpaid invoice; Personal injury; Real estate dispute,"No win, no fee",yes,2026-12-02
 United Kingdom,London,Chris & Co Solicitors,https://jurimatch.com/firms/chris-co-solicitors,Real estate dispute,"No win, no fee",yes,2026-11-01
 United Kingdom,London,ClaimLion Law,https://jurimatch.com/firms/claimlion-law,Consumer claim,"No win, no fee",yes,2026-12-02

@@ -1,15 +1,15 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-12-07T11:46:01.789Z",
- "listingCountsAt": "2026-12-07T11:45:54.819Z",
+ "firmIndexAt": "2026-12-13T17:53:25.079Z",
+ "listingCountsAt": "2026-12-13T17:53:13.355Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {
    "slug": "united-states",
    "name": "United States",
    "region": "North America",
-   "handVerifiedFirms": 1214,
+   "handVerifiedFirms": 1213,
    "handVerifiedOnNoWinNoFeeListings": 577,
    "citiesWithPages": [
     "Atlanta",
@@ -70,14 +70,14 @@
     "partnership-dispute": 62,
     "employment": 152,
     "real-estate": 22,
-    "personal-injury": 472,
-    "medical-negligence": 217,
+    "personal-injury": 471,
+    "medical-negligence": 216,
     "consumer": 71,
     "intellectual-property": 44,
     "professional-negligence": 6,
-    "insurance-claims": 109,
+    "insurance-claims": 108,
     "class-actions": 192,
-    "social-security": 12
+    "social-security": 11
    },
    "contractLimitation": "3–6 years"
   },
@@ -85,8 +85,8 @@
    "slug": "united-kingdom",
    "name": "United Kingdom",
    "region": "Europe",
-   "handVerifiedFirms": 361,
-   "handVerifiedOnNoWinNoFeeListings": 252,
+   "handVerifiedFirms": 359,
+   "handVerifiedOnNoWinNoFeeListings": 251,
    "citiesWithPages": [
     "London",
     "Edinburgh",
@@ -104,26 +104,26 @@
     "Blackburn"
    ],
    "feeModels": {
-    "contingency-fee": 62,
-    "no-win-no-fee": 211,
+    "contingency-fee": 61,
+    "no-win-no-fee": 210,
     "litigation-funding": 36
    },
    "listedFirms": {
-    "contract-dispute": 153,
+    "contract-dispute": 151,
     "fraud": 40,
     "investment-fraud": 39,
     "crypto-fraud": 30,
     "unpaid-invoice": 64,
     "partnership-dispute": 53,
-    "employment": 90,
-    "real-estate": 78,
-    "personal-injury": 156,
+    "employment": 89,
+    "real-estate": 77,
+    "personal-injury": 153,
     "medical-negligence": 84,
-    "consumer": 12,
+    "consumer": 10,
     "intellectual-property": 10,
     "professional-negligence": 79,
-    "insurance-claims": 15,
-    "class-actions": 27
+    "insurance-claims": 14,
+    "class-actions": 25
    },
    "contractLimitation": "6 years"
   },
@@ -131,7 +131,7 @@
    "slug": "spain",
    "name": "Spain",
    "region": "Europe",
-   "handVerifiedFirms": 422,
+   "handVerifiedFirms": 420,
    "handVerifiedOnNoWinNoFeeListings": 72,
    "citiesWithPages": [
     "Madrid",
@@ -150,15 +150,15 @@
     "crypto-fraud": 3,
     "unpaid-invoice": 10,
     "partnership-dispute": 3,
-    "employment": 37,
+    "employment": 34,
     "real-estate": 6,
-    "personal-injury": 46,
-    "medical-negligence": 17,
-    "consumer": 33,
+    "personal-injury": 43,
+    "medical-negligence": 16,
+    "consumer": 32,
     "intellectual-property": 2,
     "insurance-claims": 29,
     "class-actions": 13,
-    "social-security": 5
+    "social-security": 4
    },
    "contractLimitation": "5 years"
   },
@@ -166,7 +166,7 @@
    "slug": "germany",
    "name": "Germany",
    "region": "Europe",
-   "handVerifiedFirms": 299,
+   "handVerifiedFirms": 298,
    "handVerifiedOnNoWinNoFeeListings": 61,
    "citiesWithPages": [
     "Berlin",
@@ -202,7 +202,7 @@
    "slug": "france",
    "name": "France",
    "region": "Europe",
-   "handVerifiedFirms": 456,
+   "handVerifiedFirms": 455,
    "handVerifiedOnNoWinNoFeeListings": 39,
    "citiesWithPages": [
     "Paris"
@@ -233,14 +233,14 @@
    "slug": "italy",
    "name": "Italy",
    "region": "Europe",
-   "handVerifiedFirms": 263,
-   "handVerifiedOnNoWinNoFeeListings": 28,
+   "handVerifiedFirms": 262,
+   "handVerifiedOnNoWinNoFeeListings": 27,
    "citiesWithPages": [
     "Milan"
    ],
    "feeModels": {
-    "contingency-fee": 15,
-    "no-win-no-fee": 8,
+    "contingency-fee": 14,
+    "no-win-no-fee": 7,
     "litigation-funding": 10
    },
    "listedFirms": {
@@ -248,12 +248,12 @@
     "fraud": 5,
     "investment-fraud": 14,
     "crypto-fraud": 4,
-    "unpaid-invoice": 13,
+    "unpaid-invoice": 12,
     "partnership-dispute": 2,
-    "employment": 15,
+    "employment": 13,
     "real-estate": 1,
-    "personal-injury": 13,
-    "medical-negligence": 12,
+    "personal-injury": 11,
+    "medical-negligence": 11,
     "consumer": 2,
     "intellectual-property": 3,
     "professional-negligence": 1,
@@ -299,8 +299,8 @@
    "slug": "netherlands",
    "name": "Netherlands",
    "region": "Europe",
-   "handVerifiedFirms": 159,
-   "handVerifiedOnNoWinNoFeeListings": 50,
+   "handVerifiedFirms": 157,
+   "handVerifiedOnNoWinNoFeeListings": 49,
    "citiesWithPages": [
     "Amsterdam",
     "Rotterdam",
@@ -308,11 +308,11 @@
    ],
    "feeModels": {
     "contingency-fee": 23,
-    "no-win-no-fee": 25,
-    "litigation-funding": 19
+    "no-win-no-fee": 24,
+    "litigation-funding": 18
    },
    "listedFirms": {
-    "contract-dispute": 47,
+    "contract-dispute": 46,
     "fraud": 9,
     "investment-fraud": 5,
     "crypto-fraud": 5,
@@ -334,29 +334,29 @@
    "slug": "ireland",
    "name": "Ireland",
    "region": "Europe",
-   "handVerifiedFirms": 164,
-   "handVerifiedOnNoWinNoFeeListings": 48,
+   "handVerifiedFirms": 161,
+   "handVerifiedOnNoWinNoFeeListings": 45,
    "citiesWithPages": [
     "Cork",
     "Dublin"
    ],
    "feeModels": {
-    "contingency-fee": 28,
-    "no-win-no-fee": 25,
-    "litigation-funding": 16
+    "contingency-fee": 26,
+    "no-win-no-fee": 23,
+    "litigation-funding": 15
    },
    "listedFirms": {
-    "contract-dispute": 40,
+    "contract-dispute": 38,
     "investment-fraud": 4,
-    "unpaid-invoice": 16,
-    "partnership-dispute": 9,
-    "employment": 30,
-    "real-estate": 15,
-    "personal-injury": 30,
-    "medical-negligence": 28,
+    "unpaid-invoice": 15,
+    "partnership-dispute": 8,
+    "employment": 28,
+    "real-estate": 14,
+    "personal-injury": 27,
+    "medical-negligence": 25,
     "consumer": 1,
     "intellectual-property": 1,
-    "professional-negligence": 18,
+    "professional-negligence": 17,
     "insurance-claims": 9,
     "class-actions": 1
    },
@@ -366,25 +366,25 @@
    "slug": "switzerland",
    "name": "Switzerland",
    "region": "Europe",
-   "handVerifiedFirms": 135,
-   "handVerifiedOnNoWinNoFeeListings": 21,
+   "handVerifiedFirms": 133,
+   "handVerifiedOnNoWinNoFeeListings": 20,
    "citiesWithPages": [
     "Geneva",
     "Zurich"
    ],
    "feeModels": {
-    "contingency-fee": 11,
+    "contingency-fee": 10,
     "no-win-no-fee": 1,
     "litigation-funding": 11
    },
    "listedFirms": {
-    "contract-dispute": 28,
+    "contract-dispute": 27,
     "fraud": 8,
     "investment-fraud": 10,
     "crypto-fraud": 8,
     "unpaid-invoice": 5,
     "partnership-dispute": 7,
-    "employment": 5,
+    "employment": 4,
     "real-estate": 2,
     "personal-injury": 1,
     "medical-negligence": 1,
@@ -399,14 +399,14 @@
    "slug": "belgium",
    "name": "Belgium",
    "region": "Europe",
-   "handVerifiedFirms": 269,
-   "handVerifiedOnNoWinNoFeeListings": 32,
+   "handVerifiedFirms": 267,
+   "handVerifiedOnNoWinNoFeeListings": 31,
    "citiesWithPages": [
     "Brussels"
    ],
    "feeModels": {
-    "contingency-fee": 17,
-    "no-win-no-fee": 16,
+    "contingency-fee": 16,
+    "no-win-no-fee": 15,
     "litigation-funding": 5
    },
    "listedFirms": {
@@ -414,7 +414,7 @@
     "fraud": 3,
     "investment-fraud": 6,
     "crypto-fraud": 1,
-    "unpaid-invoice": 19,
+    "unpaid-invoice": 18,
     "partnership-dispute": 5,
     "employment": 11,
     "real-estate": 7,
@@ -431,7 +431,7 @@
    "slug": "austria",
    "name": "Austria",
    "region": "Europe",
-   "handVerifiedFirms": 160,
+   "handVerifiedFirms": 161,
    "handVerifiedOnNoWinNoFeeListings": 26,
    "citiesWithPages": [
     "Vienna"
@@ -442,7 +442,7 @@
     "litigation-funding": 21
    },
    "listedFirms": {
-    "contract-dispute": 22,
+    "contract-dispute": 21,
     "fraud": 5,
     "investment-fraud": 10,
     "crypto-fraud": 5,
@@ -451,11 +451,11 @@
     "employment": 11,
     "real-estate": 5,
     "personal-injury": 1,
-    "medical-negligence": 3,
-    "consumer": 17,
+    "medical-negligence": 2,
+    "consumer": 16,
     "intellectual-property": 4,
     "insurance-claims": 5,
-    "class-actions": 10
+    "class-actions": 9
    },
    "contractLimitation": "3–30 years"
   },
@@ -521,7 +521,7 @@
    "slug": "sweden",
    "name": "Sweden",
    "region": "Europe",
-   "handVerifiedFirms": 117,
+   "handVerifiedFirms": 116,
    "handVerifiedOnNoWinNoFeeListings": 21,
    "citiesWithPages": [
     "Stockholm"
@@ -594,7 +594,7 @@
     "litigation-funding": 4
    },
    "listedFirms": {
-    "contract-dispute": 21,
+    "contract-dispute": 20,
     "fraud": 2,
     "investment-fraud": 4,
     "crypto-fraud": 2,
@@ -605,7 +605,7 @@
     "personal-injury": 1,
     "consumer": 7,
     "intellectual-property": 3,
-    "insurance-claims": 3,
+    "insurance-claims": 2,
     "class-actions": 1
    },
    "contractLimitation": "3 years"
@@ -661,7 +661,7 @@
     "partnership-dispute": 3,
     "personal-injury": 5,
     "medical-negligence": 2,
-    "intellectual-property": 2
+    "intellectual-property": 1
    },
    "contractLimitation": "5–20 years"
   },
@@ -700,28 +700,28 @@
    "slug": "malta",
    "name": "Malta",
    "region": "Europe",
-   "handVerifiedFirms": 11,
-   "handVerifiedOnNoWinNoFeeListings": 8,
+   "handVerifiedFirms": 10,
+   "handVerifiedOnNoWinNoFeeListings": 7,
    "citiesWithPages": [
     "Valletta"
    ],
    "feeModels": {
-    "contingency-fee": 8,
+    "contingency-fee": 7,
     "no-win-no-fee": 1,
     "litigation-funding": 0
    },
    "listedFirms": {
-    "contract-dispute": 13,
+    "contract-dispute": 12,
     "fraud": 6,
     "investment-fraud": 9,
     "crypto-fraud": 4,
-    "unpaid-invoice": 5,
+    "unpaid-invoice": 4,
     "partnership-dispute": 3,
-    "employment": 6,
-    "real-estate": 5,
+    "employment": 5,
+    "real-estate": 4,
     "consumer": 4,
     "intellectual-property": 5,
-    "insurance-claims": 4
+    "insurance-claims": 3
    },
    "contractLimitation": null
   },
@@ -762,10 +762,9 @@
    "slug": "canada",
    "name": "Canada",
    "region": "North America",
-   "handVerifiedFirms": 222,
-   "handVerifiedOnNoWinNoFeeListings": 115,
+   "handVerifiedFirms": 218,
+   "handVerifiedOnNoWinNoFeeListings": 113,
    "citiesWithPages": [
-    "Montreal",
     "Toronto",
     "Vancouver",
     "Ottawa",
@@ -775,26 +774,26 @@
     "London"
    ],
    "feeModels": {
-    "contingency-fee": 91,
-    "no-win-no-fee": 28,
+    "contingency-fee": 89,
+    "no-win-no-fee": 26,
     "litigation-funding": 2
    },
    "listedFirms": {
-    "contract-dispute": 17,
+    "contract-dispute": 16,
     "fraud": 1,
-    "investment-fraud": 18,
+    "investment-fraud": 17,
     "crypto-fraud": 1,
     "unpaid-invoice": 6,
     "partnership-dispute": 8,
-    "employment": 18,
+    "employment": 17,
     "real-estate": 4,
-    "personal-injury": 87,
+    "personal-injury": 86,
     "medical-negligence": 18,
     "consumer": 3,
     "intellectual-property": 5,
     "professional-negligence": 2,
-    "insurance-claims": 41,
-    "class-actions": 31
+    "insurance-claims": 40,
+    "class-actions": 30
    },
    "contractLimitation": "2–3 years (from knowledge)"
   },
@@ -802,7 +801,7 @@
    "slug": "mexico",
    "name": "Mexico",
    "region": "Latin America",
-   "handVerifiedFirms": 259,
+   "handVerifiedFirms": 258,
    "handVerifiedOnNoWinNoFeeListings": 26,
    "citiesWithPages": [
     "Mexico City"
@@ -819,7 +818,7 @@
     "crypto-fraud": 9,
     "unpaid-invoice": 12,
     "partnership-dispute": 3,
-    "employment": 20,
+    "employment": 19,
     "real-estate": 14,
     "personal-injury": 8,
     "medical-negligence": 2,
@@ -835,7 +834,7 @@
    "slug": "brazil",
    "name": "Brazil",
    "region": "Latin America",
-   "handVerifiedFirms": 827,
+   "handVerifiedFirms": 826,
    "handVerifiedOnNoWinNoFeeListings": 25,
    "citiesWithPages": [
     "São Paulo"
@@ -852,14 +851,14 @@
     "crypto-fraud": 3,
     "unpaid-invoice": 11,
     "partnership-dispute": 3,
-    "employment": 18,
+    "employment": 17,
     "real-estate": 4,
     "personal-injury": 7,
-    "consumer": 8,
+    "consumer": 7,
     "intellectual-property": 5,
-    "insurance-claims": 4,
+    "insurance-claims": 5,
     "class-actions": 2,
-    "social-security": 12
+    "social-security": 11
    },
    "contractLimitation": "10 years"
   },
@@ -867,14 +866,13 @@
    "slug": "argentina",
    "name": "Argentina",
    "region": "Latin America",
-   "handVerifiedFirms": 227,
-   "handVerifiedOnNoWinNoFeeListings": 29,
+   "handVerifiedFirms": 226,
+   "handVerifiedOnNoWinNoFeeListings": 27,
    "citiesWithPages": [
-    "Buenos Aires",
-    "Córdoba"
+    "Buenos Aires"
    ],
    "feeModels": {
-    "contingency-fee": 20,
+    "contingency-fee": 18,
     "no-win-no-fee": 4,
     "litigation-funding": 2
    },
@@ -935,23 +933,23 @@
    "slug": "chile",
    "name": "Chile",
    "region": "Latin America",
-   "handVerifiedFirms": 164,
-   "handVerifiedOnNoWinNoFeeListings": 25,
+   "handVerifiedFirms": 165,
+   "handVerifiedOnNoWinNoFeeListings": 26,
    "citiesWithPages": [
     "Santiago"
    ],
    "feeModels": {
-    "contingency-fee": 20,
+    "contingency-fee": 21,
     "no-win-no-fee": 4,
     "litigation-funding": 2
    },
    "listedFirms": {
-    "contract-dispute": 19,
+    "contract-dispute": 18,
     "fraud": 3,
     "investment-fraud": 3,
     "crypto-fraud": 3,
     "unpaid-invoice": 14,
-    "partnership-dispute": 4,
+    "partnership-dispute": 3,
     "employment": 25,
     "real-estate": 10,
     "personal-injury": 10,
@@ -969,13 +967,13 @@
    "name": "Panama",
    "region": "Latin America",
    "handVerifiedFirms": 70,
-   "handVerifiedOnNoWinNoFeeListings": 13,
+   "handVerifiedOnNoWinNoFeeListings": 12,
    "citiesWithPages": [
     "Ciudad de Panamá",
     "Panama City"
    ],
    "feeModels": {
-    "contingency-fee": 12,
+    "contingency-fee": 11,
     "no-win-no-fee": 2,
     "litigation-funding": 2
    },
@@ -999,14 +997,14 @@
    "slug": "united-arab-emirates",
    "name": "United Arab Emirates",
    "region": "Middle East",
-   "handVerifiedFirms": 215,
-   "handVerifiedOnNoWinNoFeeListings": 38,
+   "handVerifiedFirms": 212,
+   "handVerifiedOnNoWinNoFeeListings": 36,
    "citiesWithPages": [
     "Abu Dhabi"
    ],
    "feeModels": {
     "contingency-fee": 23,
-    "no-win-no-fee": 8,
+    "no-win-no-fee": 6,
     "litigation-funding": 8
    },
    "listedFirms": {
@@ -1014,7 +1012,7 @@
     "fraud": 13,
     "investment-fraud": 4,
     "crypto-fraud": 7,
-    "unpaid-invoice": 16,
+    "unpaid-invoice": 14,
     "partnership-dispute": 1,
     "employment": 20,
     "real-estate": 12,
@@ -1031,7 +1029,7 @@
    "slug": "saudi-arabia",
    "name": "Saudi Arabia",
    "region": "Middle East",
-   "handVerifiedFirms": 133,
+   "handVerifiedFirms": 132,
    "handVerifiedOnNoWinNoFeeListings": 20,
    "citiesWithPages": [
     "Jeddah",
@@ -1095,8 +1093,8 @@
    "slug": "australia",
    "name": "Australia",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 165,
-   "handVerifiedOnNoWinNoFeeListings": 123,
+   "handVerifiedFirms": 163,
+   "handVerifiedOnNoWinNoFeeListings": 122,
    "citiesWithPages": [
     "Melbourne",
     "Sydney",
@@ -1108,11 +1106,11 @@
    ],
    "feeModels": {
     "contingency-fee": 13,
-    "no-win-no-fee": 111,
-    "litigation-funding": 15
+    "no-win-no-fee": 110,
+    "litigation-funding": 14
    },
    "listedFirms": {
-    "contract-dispute": 31,
+    "contract-dispute": 30,
     "fraud": 12,
     "investment-fraud": 12,
     "crypto-fraud": 12,
@@ -1125,7 +1123,7 @@
     "consumer": 3,
     "intellectual-property": 2,
     "insurance-claims": 63,
-    "class-actions": 29
+    "class-actions": 28
    },
    "contractLimitation": "3–6 years"
   },
@@ -1133,19 +1131,19 @@
    "slug": "new-zealand",
    "name": "New Zealand",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 56,
-   "handVerifiedOnNoWinNoFeeListings": 25,
+   "handVerifiedFirms": 54,
+   "handVerifiedOnNoWinNoFeeListings": 24,
    "citiesWithPages": [
     "Auckland",
     "Christchurch"
    ],
    "feeModels": {
     "contingency-fee": 16,
-    "no-win-no-fee": 8,
-    "litigation-funding": 9
+    "no-win-no-fee": 7,
+    "litigation-funding": 8
    },
    "listedFirms": {
-    "contract-dispute": 27,
+    "contract-dispute": 26,
     "fraud": 12,
     "investment-fraud": 9,
     "crypto-fraud": 8,
@@ -1157,7 +1155,7 @@
     "consumer": 4,
     "intellectual-property": 3,
     "insurance-claims": 12,
-    "class-actions": 12
+    "class-actions": 11
    },
    "contractLimitation": "6 years"
   },
@@ -1165,27 +1163,27 @@
    "slug": "singapore",
    "name": "Singapore",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 152,
-   "handVerifiedOnNoWinNoFeeListings": 49,
+   "handVerifiedFirms": 150,
+   "handVerifiedOnNoWinNoFeeListings": 47,
    "citiesWithPages": [],
    "feeModels": {
-    "contingency-fee": 37,
-    "no-win-no-fee": 12,
+    "contingency-fee": 36,
+    "no-win-no-fee": 11,
     "litigation-funding": 17
    },
    "listedFirms": {
-    "contract-dispute": 32,
+    "contract-dispute": 31,
     "fraud": 20,
     "investment-fraud": 7,
     "crypto-fraud": 5,
-    "unpaid-invoice": 19,
+    "unpaid-invoice": 17,
     "partnership-dispute": 2,
-    "employment": 25,
+    "employment": 24,
     "real-estate": 14,
-    "personal-injury": 9,
+    "personal-injury": 8,
     "medical-negligence": 3,
     "consumer": 2,
-    "insurance-claims": 12,
+    "insurance-claims": 11,
     "class-actions": 2
    },
    "contractLimitation": "6 years"
@@ -1194,7 +1192,7 @@
    "slug": "hong-kong",
    "name": "Hong Kong",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 100,
+   "handVerifiedFirms": 99,
    "handVerifiedOnNoWinNoFeeListings": 28,
    "citiesWithPages": [
     "Central",
@@ -1227,15 +1225,15 @@
    "slug": "india",
    "name": "India",
    "region": "Asia-Pacific",
-   "handVerifiedFirms": 326,
-   "handVerifiedOnNoWinNoFeeListings": 59,
+   "handVerifiedFirms": 325,
+   "handVerifiedOnNoWinNoFeeListings": 58,
    "citiesWithPages": [
     "New Delhi",
     "Mumbai"
    ],
    "feeModels": {
-    "contingency-fee": 44,
-    "no-win-no-fee": 15,
+    "contingency-fee": 43,
+    "no-win-no-fee": 14,
     "litigation-funding": 18
    },
    "listedFirms": {
@@ -1289,8 +1287,8 @@
    "slug": "south-africa",
    "name": "South Africa",
    "region": "Africa",
-   "handVerifiedFirms": 378,
-   "handVerifiedOnNoWinNoFeeListings": 89,
+   "handVerifiedFirms": 379,
+   "handVerifiedOnNoWinNoFeeListings": 90,
    "citiesWithPages": [
     "Johannesburg",
     "Bloemfontein",
@@ -1299,8 +1297,8 @@
     "Pretoria"
    ],
    "feeModels": {
-    "contingency-fee": 55,
-    "no-win-no-fee": 45,
+    "contingency-fee": 56,
+    "no-win-no-fee": 46,
     "litigation-funding": 6
    },
    "listedFirms": {
