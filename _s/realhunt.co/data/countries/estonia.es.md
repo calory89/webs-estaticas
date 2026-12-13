@@ -1,23 +1,23 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 12 de diciembre de 2026, RealHunt publica 11 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 11 casas es de 79.000 € (460 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 35.000 € y la más cara, 229.000 €.
+A 13 de diciembre de 2026, RealHunt publica 12 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 12 casas es de 79.000 € (460 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 12 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 11 |
+| Casas en RealHunt | 12 |
 | Precio de salida mediano | 79.000 € |
-| Precio mediano por m² | 460 € (11 casas de superficie conocida) |
-| Superficie mediana | 134 m² |
-| La más barata y la más cara | 35.000 € · 229.000 € |
+| Precio mediano por m² | 460 € (12 casas de superficie conocida) |
+| Superficie mediana | 135 m² |
+| La más barata y la más cara | 29.000 € · 229.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
-| Fecha de estas cifras | 12 de diciembre de 2026 |
+| Fecha de estas cifras | 13 de diciembre de 2026 |
 
-## Las 11 casas, de mejor a peor nota
+## Las 12 casas, de mejor a peor nota
 
 ### Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa
 
@@ -58,6 +58,14 @@ https://realhunt.co/es/deal/ee-nina-house-49k-kq6p
 Una casa familiar de dos plantas 550 m del centro de Suure-Jaani, una pequeña ciudad con una playa pública en el lago, un centro de spa con piscinas y saunas, escuelas y tiendas; Viljandi está a 24 km. Aproximadamente 197 m² en tres niveles: 2 habitaciones, cocina, WC, cuarto de ducha y garaje en la planta baja, 3 habitaciones arriba y sótano. Agua y alcantarillado de red, tejado reemplazado hace aproximadamente 6 años, y un jardín vallado de 1.020 m² con pozo propio. Pidiendo €79.000, aproximadamente €401/m².
 
 https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75
+
+### Granja estonia de 1909 en 0,6 ha en la aldea de Aidu
+
+29.000 € · Aidu, Põltsamaa, Jõgeva County · 135 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
+
+Una granja tipo rehielamu de 1909 de 135 m² en la aldea de Aidu, parroquia de Põltsamaa, en aproximadamente 5.900 m² de terreno junto a la carretera de Jõgeva, con 3 habitaciones, cocina, despensa, estufas de leña y un muro de acumulación térmica, pozo perforado y 3×25 A de potencia. Habitable ahora, pero necesita modernización completa: no hay alcantarillado, solo un inodoro seco. Pidiendo aproximadamente €29.000, aproximadamente €215/m².
+
+https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa
 
 ### Casa con carácter con jardín de 2.200 m² cerca del lago en Puka
 

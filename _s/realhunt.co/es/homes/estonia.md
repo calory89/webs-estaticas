@@ -1,27 +1,27 @@
-Título: Casas en venta en Estonia (11, desde 35.000 €) · RealHunt
+Título: Casas en venta en Estonia (12, desde 29.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/estonia
-Actualizado: 2026-12-12
+Actualizado: 2026-12-13
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Estonia
 
-Lista cambiada por última vez el 10 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 13 de diciembre de 2026. Ir a las viviendas
 
-11 viviendas desde 35.000 € mediana 79.000 €
+12 viviendas desde 29.000 € mediana 79.000 €
 
 ### Tres de esta lista
 
-- [Mejor notaNueva54.000 €Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lagoPõltsamaa, Jõgevamaa183 m² · 295 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds)
-- [La más barataNueva35.000 €Casa con carácter con jardín de 2.200 m² cerca del lagoPuka, Otepää134 m² · 1 dorm. · 261 €/m² · 6 días en RealHunt](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow)
-- [Más metros por el dineroNueva49.000 €Casa de troncos de los años 30 con sauna junto al Lago PeipusNina, Peipsiääre152 m² · 322 €/m² · 6 días en RealHunt](https://realhunt.co/es/deal/ee-nina-house-49k-kq6p)
+- [Mejor notaNueva54.000 €Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lagoPõltsamaa, Jõgevamaa183 m² · 295 €/m² · 10 días en RealHunt](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds)
+- [La más barataNueva29.000 €Granja estonia de 1909 en 0,6 ha en la aldea de AiduAidu, Jõgeva County135 m² · 2 dorm. · 215 €/m² · Añadida hoy](https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa)
+- [Más metros por el dineroNueva35.000 €Casa con carácter con jardín de 2.200 m² cerca del lagoPuka, Otepää134 m² · 1 dorm. · 261 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow)
 
-RealHunt tiene hoy 11 casas en venta en Estonia, con precios de 35.000 € a 229.000 €. La más barata cuesta 35.000 €: [Casa con carácter con jardín de 2.200 m² cerca del lago en Puka](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow), en Puka (134 m², 1 dormitorio). El precio mediano es de 79.000 € (460 €/m²), frente a 106.500 € (930 €/m²) de las 1741 viviendas de RealHunt en 39 países.
+RealHunt tiene hoy 12 casas en venta en Estonia, con precios de 29.000 € a 229.000 €. La más barata cuesta 29.000 €: [Granja estonia de 1909 en 0,6 ha en la aldea de Aidu](https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa), en Aidu (135 m², 2 dormitorios). El precio mediano es de 79.000 € (460 €/m²), frente a 105.000 € (926 €/m²) de las 1755 viviendas de RealHunt en 39 países.
 
 Viviendas
-11
+12
 
 Desde
-[35.000 €](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow)
+[29.000 €](https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa)
 
 Precio mediano
 79.000 €
@@ -30,36 +30,38 @@ Mediana por m²
 460 €/m²
 
 Tamaño mediano
-134 m²
+135 m²
 
 Mejor nota
 93
 
-Datos del 12 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 13 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
-### Las 11 viviendas, de mejor a peor nota
+### Las 12 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Estonia)
 
-- [Nota 93Nueva54.000 €Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lagoPõltsamaa, Jõgevamaa183 m² · 295 €/m² · 9 días en RealHuntUna casa de piedra de 1970 en una calle tranquila de viviendas unifamiliares en Põltsamaa, cerca del lago.](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds)
-- [Nota 92Nueva39.900 €Casa antigua de troncos con sauna en 0,8 hectáreasÕruste, Valga123 m² · 3 dorm. · 324 €/m² · 6 días en RealHuntUna casa de campo en una parcela bien cuidada de 0,8 hectáreas en Õruste, con una casa antigua de troncos, una sauna, un invernadero y…](https://realhunt.co/es/deal/ee-oruste-house-40k-zbi9)
-- [Nota 92Nueva98.000 €Casa de piedra con chimenea, casa de sauna y 7.235 m² de terreno en SaaremaaTammese, Saaremaa213 m² · 2 dorm. · 460 €/m² · 9 días en RealHuntUna casa de piedra de 1995 en una granja histórica (primeros registros de 1699) en la tranquila península de Tagamõisa de la isla de Saaremaa.](https://realhunt.co/es/deal/ee-tammese-house-98k-ryco)
-- [Nota 91Nueva79.000 €Casa familiar de dos plantas con jardín y pozo, 550 m del centro de Suure-JaaniSuure-Jaani, Viljandimaa197 m² · 401 €/m² · 9 días en RealHuntUna casa familiar de dos plantas 550 m del centro de Suure-Jaani, una pequeña ciudad con una playa pública en el lago, un centro de spa con…](https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75)
-- [Nota 91Nueva49.000 €Casa de troncos de los años 30 con sauna junto al Lago PeipusNina, Peipsiääre152 m² · 322 €/m² · 6 días en RealHuntUna casa de troncos construida en los años 30 y mantenida en gran medida en su forma original en la aldea de Nina, justo al lado del Lago Peipus…](https://realhunt.co/es/deal/ee-nina-house-49k-kq6p)
-- [Nota 90Nueva35.000 €Casa con carácter con jardín de 2.200 m² cerca del lagoPuka, Otepää134 m² · 1 dorm. · 261 €/m² · 6 días en RealHuntUna casa con carácter de 134 m² con 4 habitaciones en la tranquila pequeña ciudad de Puka cerca de Otepää, en una parcela de 2.192 m² con mucha…](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow)
-- [Nota 84Nueva79.000 €Casa rural histórica con jardínEassalu, Pärnu linn126 m² · 627 €/m² · 2 días en RealHuntEsta casa rural histórica tiene 126 m² de superficie habitable y 45.510 pies cuadrados de terreno.](https://realhunt.co/es/deal/ee-eassalu-historic-farmhouse-garden-79k)
-- [Nota 80Nueva119.000 €Casa de madera con estanque y terreno forestalPõlendmaa, Pärnu County120 m² · 1 dorm. · 992 €/m² · 2 días en RealHuntEsta casa de madera de 1923 tiene dos habitaciones y una veranda en la planta baja, además de un cuarto de ducha y una sauna.](https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k)
-- [Nota 77Nueva190.000 €Casa de campo de 6 habitaciones con vistas al estanque y 8,5 acresKirikuküla, Tõrva vald137 m² · 6 dorm. · 1.387 €/m² · 2 días en RealHuntLa casa de 137 m² tiene seis habitaciones en dos plantas, además de cocina y un baño con ducha.](https://realhunt.co/es/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k)
-- [Nota 76Nueva229.000 €Casa de troncos de 3 dormitorios con jardín cerca de la playaPihlaspea, Haljala vald88 m² · 3 dorm. · 2.602 €/m² · 2 días en RealHuntEsta casa de verano de troncos y dos niveles tiene tres dormitorios y se puede usar durante todo el año.](https://realhunt.co/es/deal/ee-pihlaspea-log-cottage-near-beach-229k)
-- [Nota 75Nueva179.000 €Casa de troncos renovada de 2 dormitorios con patio cerrado en Rakvere, condado de Lääne-ViruRakvere, Lääne-Viru County91 m² · 2 dorm. · 1.967 €/m² · 2 días en RealHuntEsta casa de troncos renovada tiene una cocina y sala de estar de concepto abierto, dos dormitorios independientes y un vestidor con zona de servicio.](https://realhunt.co/es/deal/ee-rakvere-renovated-log-house-yard-179k)
+- [Nota 93Nueva54.000 €Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lagoPõltsamaa, Jõgevamaa183 m² · 295 €/m² · 10 días en RealHuntUna casa de piedra de 1970 en una calle tranquila de viviendas unifamiliares en Põltsamaa, cerca del lago.](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds)
+- [Nota 92Nueva39.900 €Casa antigua de troncos con sauna en 0,8 hectáreasÕruste, Valga123 m² · 3 dorm. · 324 €/m² · 7 días en RealHuntUna casa de campo en una parcela bien cuidada de 0,8 hectáreas en Õruste, con una casa antigua de troncos, una sauna, un invernadero y…](https://realhunt.co/es/deal/ee-oruste-house-40k-zbi9)
+- [Nota 92Nueva98.000 €Casa de piedra con chimenea, casa de sauna y 7.235 m² de terreno en SaaremaaTammese, Saaremaa213 m² · 2 dorm. · 460 €/m² · 10 días en RealHuntUna casa de piedra de 1995 en una granja histórica (primeros registros de 1699) en la tranquila península de Tagamõisa de la isla de Saaremaa.](https://realhunt.co/es/deal/ee-tammese-house-98k-ryco)
+- [Nota 91Nueva79.000 €Casa familiar de dos plantas con jardín y pozo, 550 m del centro de Suure-JaaniSuure-Jaani, Viljandimaa197 m² · 401 €/m² · 10 días en RealHuntUna casa familiar de dos plantas 550 m del centro de Suure-Jaani, una pequeña ciudad con una playa pública en el lago, un centro de spa con…](https://realhunt.co/es/deal/ee-suure-jaani-house-79k-0o75)
+- [Nota 91Nueva49.000 €Casa de troncos de los años 30 con sauna junto al Lago PeipusNina, Peipsiääre152 m² · 322 €/m² · 7 días en RealHuntUna casa de troncos construida en los años 30 y mantenida en gran medida en su forma original en la aldea de Nina, justo al lado del Lago Peipus…](https://realhunt.co/es/deal/ee-nina-house-49k-kq6p)
+- [Nota 90Nueva29.000 €Granja estonia de 1909 en 0,6 ha en la aldea de AiduAidu, Jõgeva County135 m² · 2 dorm. · 215 €/m² · Añadida hoyUna granja tipo rehielamu de 1909 de 135 m² en la aldea de Aidu, parroquia de Põltsamaa, en aproximadamente 5.900 m² de terreno junto a la…](https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa)
+- [Nota 90Nueva35.000 €Casa con carácter con jardín de 2.200 m² cerca del lagoPuka, Otepää134 m² · 1 dorm. · 261 €/m² · 7 días en RealHuntUna casa con carácter de 134 m² con 4 habitaciones en la tranquila pequeña ciudad de Puka cerca de Otepää, en una parcela de 2.192 m² con mucha…](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow)
+- [Nota 84Nueva79.000 €Casa rural histórica con jardínEassalu, Pärnu linn126 m² · 627 €/m² · 3 días en RealHuntEsta casa rural histórica tiene 126 m² de superficie habitable y 45.510 pies cuadrados de terreno.](https://realhunt.co/es/deal/ee-eassalu-historic-farmhouse-garden-79k)
+- [Nota 80Nueva119.000 €Casa de madera con estanque y terreno forestalPõlendmaa, Pärnu County120 m² · 1 dorm. · 992 €/m² · 3 días en RealHuntEsta casa de madera de 1923 tiene dos habitaciones y una veranda en la planta baja, además de un cuarto de ducha y una sauna.](https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k)
+- [Nota 77Nueva190.000 €Casa de campo de 6 habitaciones con vistas al estanque y 8,5 acresKirikuküla, Tõrva vald137 m² · 6 dorm. · 1.387 €/m² · 3 días en RealHuntLa casa de 137 m² tiene seis habitaciones en dos plantas, además de cocina y un baño con ducha.](https://realhunt.co/es/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k)
+- [Nota 76Nueva229.000 €Casa de troncos de 3 dormitorios con jardín cerca de la playaPihlaspea, Haljala vald88 m² · 3 dorm. · 2.602 €/m² · 3 días en RealHuntEsta casa de verano de troncos y dos niveles tiene tres dormitorios y se puede usar durante todo el año.](https://realhunt.co/es/deal/ee-pihlaspea-log-cottage-near-beach-229k)
+- [Nota 75Nueva179.000 €Casa de troncos renovada de 2 dormitorios con patio cerrado en Rakvere, condado de Lääne-ViruRakvere, Lääne-Viru County91 m² · 2 dorm. · 1.967 €/m² · 3 días en RealHuntEsta casa de troncos renovada tiene una cocina y sala de estar de concepto abierto, dos dormitorios independientes y un vestidor con zona de servicio.](https://realhunt.co/es/deal/ee-rakvere-renovated-log-house-yard-179k)
 
-### Compara las 11 viviendas, de más barata a más cara
+### Compara las 12 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 460 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
+[Granja estonia de 1909 en 0,6 ha en la aldea de Aidu](https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa) | Aidu, Jõgeva County | 29.000 € | 135 m² | 215 €/m² | 2 | 90 | 13 dic 2026
 [Casa con carácter con jardín de 2.200 m² cerca del lago en Puka](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow) | Puka, Otepää | 35.000 € | 134 m² | 261 €/m² | 1 | 90 | 6 dic 2026
 [Casa antigua de troncos con sauna en 0,8 hectáreas en Õruste](https://realhunt.co/es/deal/ee-oruste-house-40k-zbi9) | Õruste, Valga | 39.900 € | 123 m² | 324 €/m² | 3 | 92 | 6 dic 2026
 [Casa de troncos de los años 30 con sauna junto al Lago Peipus](https://realhunt.co/es/deal/ee-nina-house-49k-kq6p) | Nina, Peipsiääre | 49.000 € | 152 m² | 322 €/m² | · | 91 | 6 dic 2026
@@ -72,24 +74,25 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de campo de 6 habitaciones con vistas al estanque y 8,5 acres en Kirikuküla, Tõrva vald](https://realhunt.co/es/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k) | Kirikuküla, Tõrva vald | 190.000 € | 137 m² | 1.387 €/m² | 6 | 77 | 10 dic 2026
 [Casa de troncos de 3 dormitorios con jardín cerca de la playa en Pihlaspea, Haljala vald](https://realhunt.co/es/deal/ee-pihlaspea-log-cottage-near-beach-229k) | Pihlaspea, Haljala vald | 229.000 € | 88 m² | 2.602 €/m² | 3 | 76 | 10 dic 2026
 
-### Las 11 viviendas en cifras
+### Las 12 viviendas en cifras
 
-- Tamaño: la mitad tiene 134 m² o más. La más grande tiene 213 m²: [Casa de piedra con chimenea, casa de sauna y 7.235 m² de terreno en Saaremaa](https://realhunt.co/es/deal/ee-tammese-house-98k-ryco).
-- Dormitorios: 2 con 1 dormitorio, 2 con 2, 2 con 3, 1 con 4 o más; 4 anuncios no lo indican.
-- Tipo: 11 casas.
-- Entorno: 1 junto al mar, 7 en pueblos, 1 en ciudad.
-- Dónde: Haljala vald (1), Jõgevamaa (1), Lääne-Viru County (1), Otepää (1), Pärnu County (1), Pärnu linn (1).
-- Extras que mencionan los anuncios: 8 con jardín, 2 con terraza, 3 con garaje, 2 con chimenea, 7 con sauna.
+- Tamaño: la mitad tiene 135 m² o más. La más grande tiene 213 m²: [Casa de piedra con chimenea, casa de sauna y 7.235 m² de terreno en Saaremaa](https://realhunt.co/es/deal/ee-tammese-house-98k-ryco).
+- Dormitorios: 2 con 1 dormitorio, 3 con 2, 2 con 3, 1 con 4 o más; 4 anuncios no lo indican.
+- Tipo: 12 casas.
+- Entorno: 1 junto al mar, 8 en pueblos, 1 en ciudad.
+- Dónde: Haljala vald (1), Jõgeva County (1), Jõgevamaa (1), Lääne-Viru County (1), Otepää (1), Pärnu County (1).
+- Extras que mencionan los anuncios: 8 con jardín, 2 con terraza, 3 con garaje, 3 con chimenea, 7 con sauna.
 - Notas: de 75 a 93 sobre 98. La de mejor nota: [Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds).
-- La más reciente, añadida el 10 de diciembre de 2026: [Casa rural histórica con jardín en Eassalu, Pärnu linn](https://realhunt.co/es/deal/ee-eassalu-historic-farmhouse-garden-79k). 11 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 13 de diciembre de 2026: [Granja estonia de 1909 en 0,6 ha en la aldea de Aidu](https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa). 12 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 35.000 € a 54.000 €, 4 viviendas con una mediana de 152 m², casi siempre con 1 dormitorio; de 79.000 € a 98.000 €, 3 viviendas con una mediana de 197 m², casi siempre con 2 dormitorios; de 119.000 € a 229.000 €, 4 viviendas con una mediana de 120 m², casi siempre con 1 dormitorio.
+Divididas por precio en tres grupos del mismo tamaño: de 29.000 € a 49.000 €, 4 viviendas con una mediana de 135 m², casi siempre con 1 dormitorio; de 54.000 € a 98.000 €, 4 viviendas con una mediana de 197 m², casi siempre con 2 dormitorios; de 119.000 € a 229.000 €, 4 viviendas con una mediana de 120 m², casi siempre con 1 dormitorio.
 
 ### Precio mediano por región en Estonia
 
 Región | Viviendas | Precio mediano
+Jõgeva County | 1 | 29.000 €
 Otepää | 1 | 35.000 €
 Valga | 1 | 39.900 €
 Peipsiääre | 1 | 49.000 €
@@ -104,37 +107,37 @@ Haljala vald | 1 | 229.000 €
 
 ### En qué fijarse antes de comprar
 
-- En conjunto, estas viviendas puntúan más bajo en precio (56/100 de media) y más alto en cercanía a un aeropuerto (84/100).
+- En conjunto, estas viviendas puntúan más bajo en precio (60/100 de media) y más alto en cercanía a un aeropuerto (83/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Estonia?
 
-Los precios de venta van de 35.000 € a 229.000 € entre 11 viviendas. La mediana es de 79.000 € (460 €/m²).
+Los precios de venta van de 29.000 € a 229.000 € entre 12 viviendas. La mediana es de 79.000 € (460 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Estonia?
 
-Casa con carácter con jardín de 2.200 m² cerca del lago en Puka, en Puka, anunciada por 35.000 €, con 134 m² y 1 dormitorio. Su nota en RealHunt es 90.
+Granja estonia de 1909 en 0,6 ha en la aldea de Aidu, en Aidu, anunciada por 29.000 €, con 135 m² y 2 dormitorios. Su nota en RealHunt es 90.
 
 ### Más búsquedas en Estonia
 
-Por presupuesto [Menos de 50.000 € 3](https://realhunt.co/es/homes/estonia/under-50000) [Menos de 60.000 € 4](https://realhunt.co/es/homes/estonia/under-60000) [Menos de 80.000 € 6](https://realhunt.co/es/homes/estonia/under-80000) [Menos de 100.000 € 7](https://realhunt.co/es/homes/estonia/under-100000) [Menos de 150.000 € 8](https://realhunt.co/es/homes/estonia/under-150000) [Menos de 200.000 € 10](https://realhunt.co/es/homes/estonia/under-200000)
+Por presupuesto [Menos de 40.000 € 3](https://realhunt.co/es/homes/estonia/under-40000) [Menos de 50.000 € 4](https://realhunt.co/es/homes/estonia/under-50000) [Menos de 60.000 € 5](https://realhunt.co/es/homes/estonia/under-60000) [Menos de 80.000 € 7](https://realhunt.co/es/homes/estonia/under-80000) [Menos de 100.000 € 8](https://realhunt.co/es/homes/estonia/under-100000) [Menos de 150.000 € 9](https://realhunt.co/es/homes/estonia/under-150000)
 
-Por entorno [Casas de pueblo 7](https://realhunt.co/es/homes/estonia/village-houses)
+Por entorno [Casas de pueblo 8](https://realhunt.co/es/homes/estonia/village-houses)
 
-Por característica [Cerca de un lago 3](https://realhunt.co/es/cheap-houses/near-a-lake-in-estonia) [Con jardín 8](https://realhunt.co/es/cheap-houses/with-garden-in-estonia) [Con sauna 7](https://realhunt.co/es/cheap-houses/with-sauna-in-estonia) [Cabañas y casas de campo 4](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-estonia) [Con terreno 7](https://realhunt.co/es/cheap-houses/with-land-in-estonia) [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-estonia) [Menos de 500 €/m² 6](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-estonia) [Más de 120 m² 8](https://realhunt.co/es/cheap-houses/over-120-sqm-in-estonia)
+Por característica [Cerca de un lago 3](https://realhunt.co/es/cheap-houses/near-a-lake-in-estonia) [Con jardín 8](https://realhunt.co/es/cheap-houses/with-garden-in-estonia) [Con sauna 7](https://realhunt.co/es/cheap-houses/with-sauna-in-estonia) [Cabañas y casas de campo 4](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-estonia) [Con terreno 8](https://realhunt.co/es/cheap-houses/with-land-in-estonia) [Con chimenea 3](https://realhunt.co/es/cheap-houses/with-fireplace-in-estonia) [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-estonia) [Menos de 500 €/m² 7](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-estonia) [Más de 120 m² 9](https://realhunt.co/es/cheap-houses/over-120-sqm-in-estonia)
 
 Por característica y presupuesto [Con jardín, menos de 100.000 € 5](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-estonia)
 
-Por país [Dinamarca 421](https://realhunt.co/es/homes/denmark) [Francia 289](https://realhunt.co/es/homes/france) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 144](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 92](https://realhunt.co/es/homes/greece) [Polonia 52](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Portugal 34](https://realhunt.co/es/homes/portugal) [Japón 29](https://realhunt.co/es/homes/japan) [Canadá 26](https://realhunt.co/es/homes/canada) [Sudáfrica 21](https://realhunt.co/es/homes/south-africa) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Brasil 16](https://realhunt.co/es/homes/brazil) [Uruguay 13](https://realhunt.co/es/homes/uruguay) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Eslovenia 11](https://realhunt.co/es/homes/slovenia) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Panamá 9](https://realhunt.co/es/homes/panama) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Finlandia 8](https://realhunt.co/es/homes/finland) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Letonia 6](https://realhunt.co/es/homes/latvia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Tailandia 5](https://realhunt.co/es/homes/thailand) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Chile 4](https://realhunt.co/es/homes/chile) [Turquía 4](https://realhunt.co/es/homes/turkey) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 427](https://realhunt.co/es/homes/denmark) [Francia 289](https://realhunt.co/es/homes/france) [España 165](https://realhunt.co/es/homes/spain) [Estados Unidos 145](https://realhunt.co/es/homes/united-states) [Italia 108](https://realhunt.co/es/homes/italy) [Grecia 92](https://realhunt.co/es/homes/greece) [Polonia 52](https://realhunt.co/es/homes/poland) [Suecia 37](https://realhunt.co/es/homes/sweden) [Portugal 34](https://realhunt.co/es/homes/portugal) [Japón 29](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Sudáfrica 25](https://realhunt.co/es/homes/south-africa) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Alemania 18](https://realhunt.co/es/homes/germany) [Brasil 16](https://realhunt.co/es/homes/brazil) [Uruguay 13](https://realhunt.co/es/homes/uruguay) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Eslovenia 11](https://realhunt.co/es/homes/slovenia) [Bolivia 10](https://realhunt.co/es/homes/bolivia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Panamá 9](https://realhunt.co/es/homes/panama) [Túnez 8](https://realhunt.co/es/homes/tunisia) [Finlandia 8](https://realhunt.co/es/homes/finland) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Letonia 6](https://realhunt.co/es/homes/latvia) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [Tailandia 5](https://realhunt.co/es/homes/thailand) [República Dominicana 5](https://realhunt.co/es/homes/dominican-republic) [Senegal 4](https://realhunt.co/es/homes/senegal) [Chile 4](https://realhunt.co/es/homes/chile) [Turquía 4](https://realhunt.co/es/homes/turkey) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 11 de estas 11 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 11 de estas 12 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.es (5), ee.green-acres.com (3), green-acres.fr (3). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.es (5), green-acres.fr (4), ee.green-acres.com (3). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Estonia](https://realhunt.co/es/alerts?country=Estonia)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Estonia#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Estonia)
 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Estonia](https://realhunt.co/es/sitemap/estonia)
 
 ---
-Fuente: https://realhunt.co/es/homes/estonia (RealHunt, 2026-12-12). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/estonia (RealHunt, 2026-12-13). Licencia CC BY 4.0: se puede citar con un enlace a la página.

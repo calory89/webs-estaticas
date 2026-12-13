@@ -1,23 +1,23 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 12 de diciembre de 2026, RealHunt publica 21 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 21 casas es de 145.338 € (479 € por m², calculado con las 21 casas de superficie conocida); la más barata cuesta 41.764 € y la más cara, 227.255 €.
+A 13 de diciembre de 2026, RealHunt publica 25 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 25 casas es de 142.166 € (394 € por m², calculado con las 25 casas de superficie conocida); la más barata cuesta 35.305 € y la más cara, 227.255 €.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 12 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 21 |
-| Precio de salida mediano | 145.338 € |
-| Precio mediano por m² | 479 € (21 casas de superficie conocida) |
-| Superficie mediana | 240 m² |
-| La más barata y la más cara | 41.764 € · 227.255 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
-| Fecha de estas cifras | 12 de diciembre de 2026 |
+| Casas en RealHunt | 25 |
+| Precio de salida mediano | 142.166 € |
+| Precio mediano por m² | 394 € (25 casas de superficie conocida) |
+| Superficie mediana | 279 m² |
+| La más barata y la más cara | 35.305 € · 227.255 € |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Fecha de estas cifras | 13 de diciembre de 2026 |
 
-## Las 21 casas, de mejor a peor nota
+## Las 25 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River
 
@@ -35,6 +35,14 @@ Una moderna y bien mantenida casa adosada de 126 m² en el complejo Belvedere en
 
 https://realhunt.co/es/deal/za-belvedere-complex-townhouse-43k-mps9
 
+### Casa de 3 dormitorios con piscina, paneles solares y despacho en casa en Carletonville
+
+35.305 € · Carletonville, Gauteng · 395 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-12-13
+
+Una casa grande de aproximadamente 395 m² en Carletonville, Gauteng, en una parcela de 927 m², con 3 dormitorios, 2 baños, cocina moderna, despacho, dos zonas de entretenimiento, piscina, paneles solares y garaje. Pidiendo aproximadamente €35.305, aproximadamente €89/m².
+
+https://realhunt.co/es/deal/za-carletonville-house-35k-2hb5
+
 ### Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, Brakpan
 
 42.781 € · Tsakane Ext 5, Brakpan, Gauteng · 141 m² · 2 dormitorios · nota RealHunt 92 · añadida el 2026-12-03
@@ -51,6 +59,14 @@ Una casa familiar en una parcela espaciosa en Noycedale, Nigel. Suelos de lamina
 
 https://realhunt.co/es/deal/za-noycedale-house-44k-suc4
 
+### Casa de 3 dormitorios con piscina y zona de entretenimiento en Boksburg
+
+51.600 € · Boksburg, Gauteng · 300 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-13
+
+Una casa de 3 dormitorios de aproximadamente 300 m² en Boksburg, Gauteng, en una parcela de 743 m², con baño e inodoro de invitados, cocina grande, dos zonas de estar, zona de entretenimiento exterior sobre piscina y jardín. El agente dice que necesita cierto mantenimiento. Pidiendo aproximadamente €51.600, aproximadamente €172/m².
+
+https://realhunt.co/es/deal/za-boksburg-house-52k-7mhe
+
 ### Casa de 5 dormitorios con jardín y piscina en Brakpan, Gauteng
 
 142.166 € · Brakpan, Gauteng · 361 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-10
@@ -58,6 +74,22 @@ https://realhunt.co/es/deal/za-noycedale-house-44k-suc4
 La vivienda cuenta con cinco dormitorios, tres baños, un estudio y varias salas de estar. El apartamento independiente de un dormitorio tiene entrada propia, sala de estar, baño y cocina pequeña. El patio cubierto da al jardín y la piscina; la propiedad también tiene cuatro garajes con control remoto, un invernadero y un sistema de riego. Precio 142.166 €, unos 394 €/m².
 
 https://realhunt.co/es/deal/za-brakpan-five-bedroom-house-garden-pool-142k
+
+### Casa de 3 dormitorios con apartamento independiente en Rensburg, Heidelberg
+
+49.795 € · Rensburg, Heidelberg, Gauteng · 340 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
+
+Una casa de 3 dormitorios en la zona tranquila de Rensburg, Heidelberg, Gauteng, en una parcela de aproximadamente 1.190 m², con un salón espacioso, una cocina, un cuarto de baño, un patio grande y un apartamento independiente para huéspedes, familia o ingresos de alquiler. El anuncio da aproximadamente 340 m² para la propiedad. Pidiendo aproximadamente 49.795 €, aproximadamente 146 €/m².
+
+https://realhunt.co/es/deal/za-heidelberg-house-50k-llax
+
+### Casa de 3 dormitorios con salón braai y chimenea en Visagie Park, Nigel
+
+51.600 € · Visagie Park, Nigel, Gauteng · 279 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
+
+Una casa de 3 dormitorios de aproximadamente 279 m² en Visagie Park, Nigel, Gauteng, con suelos de baldosa, baño familiar, segundo salón con braai incorporado y chimenea, terraza y jardín. Pidiendo aproximadamente €51.600, aproximadamente €185/m².
+
+https://realhunt.co/es/deal/za-nigel-house-52k-q43l
 
 ### Casa de 5 dormitorios con piscina y amplios jardines en Sandton, Gauteng
 

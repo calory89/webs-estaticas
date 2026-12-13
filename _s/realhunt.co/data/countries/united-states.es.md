@@ -1,24 +1,24 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 12 de diciembre de 2026, RealHunt publica 151 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 151 casas es de 220.575 € (1.594 € por m², calculado con las 151 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 13 de diciembre de 2026, RealHunt publica 152 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 152 casas es de 220.575 € (1.594 € por m², calculado con las 152 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 12 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 151 |
+| Casas en RealHunt | 152 |
 | Precio de salida mediano | 220.575 € |
-| Precio mediano por m² | 1.594 € (151 casas de superficie conocida) |
-| Superficie mediana | 148 m² |
+| Precio mediano por m² | 1.594 € (152 casas de superficie conocida) |
+| Superficie mediana | 149 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay una prohibición federal sobre que extranjeros compren viviendas, pero unos 30 estados han añadido algunos límites, y Texas y Florida restringen a compradores de ciertos países como China. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad se fija localmente y en 2024 fue de media alrededor del 1,22% del valor en la mayor ciudad de cada estado, desde el 0,30% en Honolulu hasta el 3,02% en Detroit. |
-| Fecha de estas cifras | 12 de diciembre de 2026 |
+| Fecha de estas cifras | 13 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 151 casas, de mejor a peor nota
+## Las 152 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -361,6 +361,14 @@ https://realhunt.co/es/deal/us-pittsburgh-house-46k-payn
 Casa adosada de ladrillo al final de la hilera de estilo Federal de 1920 de 1.500 pies cuadrados (aproximadamente 139 m²) en Penn North, Baltimore, con 4 dormitorios, 4 baños completos, una cocina comedor con encimeras de granito, armarios de madera y electrodomésticos de acero inoxidable, un dormitorio en el nivel de entrada y un sótano sin acabar. Las fotos muestran suelos nuevos oscuros, un jardín en la parte trasera y una fachada de calle de ladrillo. Precio solicitado US$49.900 (aproximadamente €46.199), aproximadamente €332/m².
 
 https://realhunt.co/es/deal/us-baltimore-townhouse-46k-or1a
+
+### Casa de 3 dormitorios con porche cerrado de envolvente en 0,28 acres en Bradford
+
+78.466 € · Bradford, Pennsylvania · 185 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
+
+Una casa de dos plantas de 1.988 pies cuadrados (aproximadamente 185 m²) en Bradford, Pensilvania, con 3 dormitorios, una habitación de ático terminada y 2 baños en un lote de 0,28 acres. Tiene un porche cerrado de envolvente, un patio cubierto trasero, una chimenea de gas (a prueba antes de usar), una estufa de leña exterior conectada a la caldera, revestimiento de vinilo, ventanas de reemplazo y un sótano completo. Impuesto predial aproximadamente US$2.889 por año. Pidiendo US$84.900 (aproximadamente €78.466), aproximadamente €424/m².
+
+https://realhunt.co/es/deal/us-bradford-house-78k-ltjv
 
 ### Casa de 2 dormitorios lista para entrar con suelos de madera y garaje en Evansville, Indiana
 

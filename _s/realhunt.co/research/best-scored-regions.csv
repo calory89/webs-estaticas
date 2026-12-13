@@ -1,24 +1,25 @@
 ﻿region,country,homes,median_score,best_score,median_price_eur,median_eur_per_sqm,page
 Santa Cruz de la Sierra,Bolivia,6,93,94,78298,418,https://realhunt.co/homes/bolivia/santa-cruz-de-la-sierra
 Løkken,Denmark,5,93,94,46917,279,https://realhunt.co/homes/denmark/lokken
-Pennsylvania,United States,15,92,94,62957,335,https://realhunt.co/homes/united-states/pennsylvania
+Pennsylvania,United States,16,92,94,65428,424,https://realhunt.co/homes/united-states/pennsylvania
 Louisiana,United States,9,92,94,45366,234,https://realhunt.co/homes/united-states/louisiana
 Fjerritslev,Denmark,7,92,95,36863,210,https://realhunt.co/homes/denmark/fjerritslev
 Roslev,Denmark,6,92,94,50268,314,https://realhunt.co/homes/denmark/roslev
 Spøttrup,Denmark,5,91,96,52949,303,https://realhunt.co/homes/denmark/spottrup
 South Jutland,Denmark,19,90,95,106500,697,https://realhunt.co/homes/denmark/south-jutland
-North Jutland,Denmark,80,89,98,100400,692,https://realhunt.co/homes/denmark/north-jutland
+North Jutland,Denmark,81,89,98,99900,681,https://realhunt.co/homes/denmark/north-jutland
 West Jutland,Denmark,61,89,96,105200,723,https://realhunt.co/homes/denmark/west-jutland
-Funen,Denmark,15,89,94,93200,766,https://realhunt.co/homes/denmark/funen
+Funen,Denmark,17,89,94,93100,737,https://realhunt.co/homes/denmark/funen
+Gauteng,South Africa,16,89,92,145311,394,https://realhunt.co/homes/south-africa/gauteng
 Amsterdam,Netherlands,18,88,94,325000,4286,https://realhunt.co/homes/netherlands/amsterdam
 Almería,Spain,14,88,95,89000,1144,https://realhunt.co/homes/spain/almeria
 Nova Scotia,Canada,6,88,94,127100,930,https://realhunt.co/homes/canada/nova-scotia
 Crete,Greece,25,87,93,135000,1381,https://realhunt.co/homes/greece/crete
 East Jutland,Denmark,19,87,94,119900,729,https://realhunt.co/homes/denmark/east-jutland
-Gauteng,South Africa,12,87,92,153212,479,https://realhunt.co/homes/south-africa/gauteng
 West and South Zealand,Denmark,10,87,91,113200,810,https://realhunt.co/homes/denmark/west-and-south-zealand
 Calabria,Italy,7,87,93,30000,700,https://realhunt.co/homes/italy/calabria
 Haute-Vienne,France,7,87,92,98975,750,https://realhunt.co/homes/france/haute-vienne
+Quebec,Canada,7,87,93,127654,783,https://realhunt.co/homes/canada/quebec
 Valencia,Spain,6,87,90,145000,1225,https://realhunt.co/homes/spain/valencia
 Guarda,Portugal,5,87,93,135000,841,https://realhunt.co/homes/portugal/guarda
 Podlaskie,Poland,5,87,88,71971,1087,https://realhunt.co/homes/poland/podlaskie
@@ -44,7 +45,6 @@ Alentejo,Portugal,8,83,84,155000,1274,https://realhunt.co/homes/portugal/alentej
 Magnesia,Greece,7,83,86,195000,1731,https://realhunt.co/homes/greece/magnesia
 Fuerteventura,Spain,6,83,85,185000,3051,https://realhunt.co/homes/spain/fuerteventura
 Limousin,France,6,83,91,99000,1125,https://realhunt.co/homes/france/limousin
-Quebec,Canada,5,83,93,179330,1241,https://realhunt.co/homes/canada/quebec
 Charente,France,31,82,89,123735,1050,https://realhunt.co/homes/france/charente
 Languedoc,France,20,82,87,117000,1083,https://realhunt.co/homes/france/languedoc
 Lot-et-Garonne,France,13,82,91,128400,1006,https://realhunt.co/homes/france/lot-et-garonne

@@ -1,24 +1,24 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 12 December 2026, RealHunt lists 151 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 151 homes is €220,575 (€1,594 per m², from the 151 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 13 December 2026, RealHunt lists 152 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 152 homes is €220,575 (€1,594 per m², from the 152 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/united-states · Updated 12 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/united-states · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 151 |
+| Homes on RealHunt | 152 |
 | Median asking price | €220,575 |
-| Median price per m² | €1,594 (151 homes with a known size) |
-| Median size | 148 m² |
+| Median price per m² | €1,594 (152 homes with a known size) |
+| Median size | 149 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There is no federal ban on foreigners buying homes, but about 30 states have added some limits, and Texas and Florida restrict buyers from certain countries such as China. |
 | Yearly property tax | Property tax is set locally and in 2024 averaged about 1.22% of value across the largest city in each state, from 0.30% in Honolulu to 3.02% in Detroit. |
-| Date of these figures | 12 December 2026 |
+| Date of these figures | 13 December 2026 |
 
 ## Costs and taxes
 
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 151 homes, best score first
+## The 152 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -361,6 +361,14 @@ https://realhunt.co/deal/us-pittsburgh-house-46k-payn
 A 1920 Federal-style end-of-row brick townhouse of 1,500 sq ft (about 139 m²) in Penn North, Baltimore, with 4 bedrooms, 4 full bathrooms, an eat-in kitchen with granite counters, wood cabinets and stainless-steel appliances, a bedroom on the entry level and an unfinished basement. Photos show new dark floors, a garden at the back and a brick street front. Asking US$49,900 (about €46,199), about €332/m².
 
 https://realhunt.co/deal/us-baltimore-townhouse-46k-or1a
+
+### 3-bedroom house with a wrap-around enclosed porch on 0.28 acres in Bradford
+
+€78,466 · Bradford, Pennsylvania · 185 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-13
+
+A two-storey house of 1,988 sq ft (about 185 m²) in Bradford, Pennsylvania, with 3 bedrooms, a finished attic room and 2 bathrooms on a 0.28-acre lot. It has a wrap-around enclosed porch, a rear covered patio, a gas fireplace (to be tested before use), an outdoor wood stove linked to the boiler, vinyl siding, replacement windows and a full basement. Property tax about US$2,889 a year. Asking US$84,900 (about €78,466), about €424/m².
+
+https://realhunt.co/deal/us-bradford-house-78k-ltjv
 
 ### Move-in-ready 2-bedroom house with hardwood floors and garage in Evansville, Indiana
 

@@ -2,7 +2,7 @@
 
 This is a directory of 179 property portals in 54 countries: the national portals, the large classified sites and the portals made for foreign buyers, each with its web address. They are in the order RealHunt checks them when it looks for homes in that country. Being listed here is not a recommendation or a rating.
 
-Updated 12 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
+Updated 13 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
 
 ## Spain
 
@@ -114,7 +114,7 @@ RealHunt: 10 checked homes, https://realhunt.co/homes/switzerland
 3. [home](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 421 checked homes, https://realhunt.co/homes/denmark
+RealHunt: 427 checked homes, https://realhunt.co/homes/denmark
 
 ## Sweden
 
@@ -225,7 +225,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 151 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 152 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 
@@ -234,7 +234,7 @@ RealHunt: 151 checked homes, https://realhunt.co/homes/united-states
 3. [RE/MAX CA](https://www.remax.ca/)
 4. [Point2](https://www.point2homes.com/)
 
-RealHunt: 26 checked homes, https://realhunt.co/homes/canada
+RealHunt: 28 checked homes, https://realhunt.co/homes/canada
 
 ## Mexico
 
@@ -330,7 +330,7 @@ RealHunt: 5 checked homes, https://realhunt.co/homes/dominican-republic
 1. [Property24](https://www.property24.com/)
 2. [Private Property](https://www.privateproperty.co.za/)
 
-RealHunt: 21 checked homes, https://realhunt.co/homes/south-africa
+RealHunt: 25 checked homes, https://realhunt.co/homes/south-africa
 
 ## Morocco
 

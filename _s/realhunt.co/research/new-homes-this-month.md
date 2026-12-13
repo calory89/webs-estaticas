@@ -1,26 +1,26 @@
 # New homes on RealHunt in December 2026, by country
 
-481 homes were added to RealHunt in December 2026 up to 12 December 2026, in 33 countries. Most are in Denmark (194), the United States (85), Greece (29). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul (€15,322) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
+495 homes were added to RealHunt in December 2026 up to 13 December 2026, in 33 countries. Most are in Denmark (200), the United States (86), Greece (29). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul (€15,322) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
 
 Counted on the day each home went up on RealHunt. Homes that have already left the site are not counted. The page is rebuilt with every update.
 
-Updated 12 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
+Updated 13 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
 
 ## The table
 
 | Country | Homes added | From | Median price |
 | --- | --- | --- | --- |
-| Denmark | 194 | €17,158 | €66,354 |
-| United States | 85 | €30,090 | €255,799 |
+| Denmark | 200 | €17,158 | €66,332 |
+| United States | 86 | €30,090 | €255,799 |
 | Greece | 29 | €50,000 | €190,000 |
-| South Africa | 20 | €41,764 | €153,212 |
+| South Africa | 24 | €35,305 | €145,311 |
 | Poland | 17 | €27,127 | €51,635 |
 | Brazil | 13 | €15,322 | €169,939 |
-| Estonia | 11 | €35,000 | €79,000 |
+| Estonia | 12 | €29,000 | €79,000 |
 | Bolivia | 10 | €46,181 | €69,086 |
 | France | 10 | €45,000 | €192,000 |
+| Canada | 9 | €55,501 | €185,758 |
 | Portugal | 8 | €49,500 | €155,000 |
-| Canada | 7 | €179,330 | €189,936 |
 | Uruguay | 7 | €23,489 | €71,403 |
 | Colombia | 6 | €37,421 | €72,291 |
 | Italy | 6 | €100,000 | €175,000 |
@@ -46,14 +46,14 @@ Updated 12 December 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 
 | Month | Homes added | Countries | Median price |
 | --- | --- | --- | --- |
-| December 2026 | 481 | 33 | €78,418 |
+| December 2026 | 495 | 33 | €76,011 |
 | November 2026 | 856 | 44 | €125,000 |
 | October 2026 | 294 | 17 | €87,100 |
 | September 2026 | 110 | 10 | €59,000 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,741 chosen listings (48% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,755 chosen listings (48% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A home counts in the month it went up on RealHunt. A home that has since left the site is not counted, so the months before can only go down when homes leave.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).

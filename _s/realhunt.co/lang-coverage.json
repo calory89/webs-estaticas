@@ -5,59 +5,203 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 18,
-    "feature": 194,
-    "band": 76,
-    "ccyBand": 21,
-    "setting": 19,
-    "gfeature": 13,
-    "beds": 22,
-    "gband": 3,
-    "area": 18,
-    "combo": 51,
-    "near": 12,
-    "regionBand": 94,
-    "region": 75,
+    "country": 17,
+    "gfeature": 10,
+    "band": 72,
+    "beds": 21,
+    "feature": 187,
+    "ccyBand": 15,
+    "combo": 47,
+    "near": 10,
+    "region": 89,
+    "setting": 22,
     "ptype": 9,
-    "town": 15
+    "regionBand": 101,
+    "area": 17,
+    "gband": 1,
+    "town": 22
    },
    "by_country": {
-    "denmark": 84,
-    "sweden": 34,
+    "sweden": 35,
     "japan": 38,
-    "germany": 13,
+    "germany": 14,
     "netherlands": 7,
-    "bulgaria": 18,
-    "switzerland": 11,
-    "colombia": 9,
-    "finland": 12,
+    "bulgaria": 19,
+    "switzerland": 12,
+    "colombia": 12,
+    "finland": 13,
     "mexico": 7,
     "romania": 9,
     "united-kingdom": 8,
-    "dominican-republic": 5,
-    "thailand": 3,
-    "cyprus": 1,
-    "ireland": 4,
-    "turkey": 4,
-    "czech-republic": 1,
-    "all countries": 32,
-    "france": 74,
+    "dominican-republic": 6,
+    "thailand": 4,
+    "cyprus": 3,
+    "ireland": 5,
+    "turkey": 5,
+    "czech-republic": 2,
+    "all countries": 23,
+    "france": 89,
+    "denmark": 60,
     "spain": 76,
-    "italy": 67,
-    "united-states": 35,
-    "poland": 17,
-    "greece": 21,
+    "italy": 70,
+    "united-states": 30,
+    "poland": 18,
+    "greece": 24,
     "portugal": 13,
-    "canada": 14,
-    "brazil": 5,
-    "slovenia": 5,
+    "canada": 12,
+    "brazil": 6,
+    "slovenia": 7,
     "panama": 5,
     "uruguay": 8
    },
-   "homes": 1667,
+   "homes": 1681,
    "homes_with_title": 1567,
-   "not_published": 450,
+   "not_published": 459,
    "not_published_sample": [
+    {
+     "path": "/homes/denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-50000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-40000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-60000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/to-renovate-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-50000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/poland",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -153,150 +297,6 @@
     {
      "path": "/homes/greece/lasithi",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/apartments",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/1-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/on-an-island-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/in-the-mountains-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/by-the-sea",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/alicante",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/murcia",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/malaga",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-spain",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -304,55 +304,139 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 18,
-    "band": 69,
-    "ccyBand": 21,
-    "setting": 15,
-    "beds": 22,
-    "gband": 3,
-    "area": 13,
-    "regionBand": 85,
-    "region": 71,
+    "country": 17,
+    "band": 68,
+    "beds": 21,
+    "ccyBand": 15,
+    "region": 73,
+    "setting": 18,
     "ptype": 9,
-    "town": 14
+    "regionBand": 86,
+    "area": 17,
+    "gband": 1,
+    "town": 15
    },
    "by_country": {
-    "denmark": 55,
-    "sweden": 15,
-    "japan": 16,
+    "sweden": 16,
+    "japan": 18,
     "germany": 8,
     "netherlands": 4,
-    "bulgaria": 8,
-    "switzerland": 7,
+    "bulgaria": 9,
+    "switzerland": 8,
     "colombia": 5,
     "finland": 3,
-    "mexico": 5,
-    "romania": 3,
-    "united-kingdom": 3,
+    "mexico": 6,
+    "romania": 4,
+    "united-kingdom": 4,
     "dominican-republic": 2,
-    "thailand": 1,
+    "thailand": 2,
     "cyprus": 1,
     "ireland": 2,
-    "turkey": 1,
+    "turkey": 2,
     "czech-republic": 1,
-    "all countries": 5,
     "france": 52,
-    "spain": 45,
-    "italy": 38,
-    "united-states": 17,
-    "poland": 7,
+    "denmark": 34,
+    "spain": 49,
+    "italy": 44,
+    "united-states": 20,
+    "poland": 8,
     "greece": 9,
-    "portugal": 7,
-    "canada": 10,
-    "slovenia": 2,
-    "brazil": 3,
-    "panama": 2,
+    "portugal": 8,
+    "all countries": 1,
+    "canada": 6,
+    "slovenia": 3,
+    "brazil": 4,
+    "panama": 4,
     "uruguay": 3
    },
-   "homes": 1667,
+   "homes": 1681,
    "homes_with_title": 1567,
-   "not_published": 278,
+   "not_published": 285,
    "not_published_sample": [
+    {
+     "path": "/homes/denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-50000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-40000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-60000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-50000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/poland",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -508,90 +592,6 @@
     {
      "path": "/homes/south-africa",
      "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/western-cape",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/slovenia",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/slovenia/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-100000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/under-300000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/united-states/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -599,59 +599,203 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 18,
-    "feature": 194,
-    "band": 76,
-    "ccyBand": 21,
-    "setting": 19,
-    "gfeature": 13,
-    "beds": 22,
-    "gband": 3,
-    "area": 18,
-    "combo": 51,
-    "near": 12,
-    "regionBand": 94,
-    "region": 75,
+    "country": 17,
+    "gfeature": 10,
+    "band": 72,
+    "beds": 21,
+    "feature": 187,
+    "ccyBand": 15,
+    "combo": 47,
+    "near": 10,
+    "region": 89,
+    "setting": 22,
     "ptype": 9,
-    "town": 15
+    "regionBand": 101,
+    "area": 17,
+    "gband": 1,
+    "town": 22
    },
    "by_country": {
-    "denmark": 84,
-    "sweden": 34,
+    "sweden": 35,
     "japan": 38,
-    "germany": 13,
+    "germany": 14,
     "netherlands": 7,
-    "bulgaria": 18,
-    "switzerland": 11,
-    "colombia": 9,
-    "finland": 12,
+    "bulgaria": 19,
+    "switzerland": 12,
+    "colombia": 12,
+    "finland": 13,
     "mexico": 7,
     "romania": 9,
     "united-kingdom": 8,
-    "dominican-republic": 5,
-    "thailand": 3,
-    "cyprus": 1,
-    "ireland": 4,
-    "turkey": 4,
-    "czech-republic": 1,
-    "all countries": 32,
-    "france": 74,
+    "dominican-republic": 6,
+    "thailand": 4,
+    "cyprus": 3,
+    "ireland": 5,
+    "turkey": 5,
+    "czech-republic": 2,
+    "all countries": 23,
+    "france": 89,
+    "denmark": 60,
     "spain": 76,
-    "italy": 67,
-    "united-states": 35,
-    "poland": 17,
-    "greece": 21,
+    "italy": 70,
+    "united-states": 30,
+    "poland": 18,
+    "greece": 24,
     "portugal": 13,
-    "canada": 14,
-    "brazil": 5,
-    "slovenia": 5,
+    "canada": 12,
+    "brazil": 6,
+    "slovenia": 7,
     "panama": 5,
     "uruguay": 8
    },
-   "homes": 1667,
+   "homes": 1681,
    "homes_with_title": 1567,
-   "not_published": 450,
+   "not_published": 459,
    "not_published_sample": [
+    {
+     "path": "/homes/denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-50000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-40000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-60000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/to-renovate-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-50000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/poland",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -746,150 +890,6 @@
     },
     {
      "path": "/homes/greece/lasithi",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/apartments",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/1-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/on-an-island-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/in-the-mountains-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/by-the-sea",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/alicante",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/murcia",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/malaga",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-spain",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -898,59 +898,203 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 18,
-    "feature": 174,
-    "band": 76,
-    "ccyBand": 21,
-    "setting": 19,
-    "gfeature": 13,
-    "beds": 22,
-    "gband": 3,
-    "area": 18,
-    "combo": 51,
-    "near": 12,
-    "regionBand": 94,
-    "region": 75,
+    "country": 17,
+    "gfeature": 10,
+    "band": 72,
+    "beds": 21,
+    "feature": 187,
+    "ccyBand": 15,
+    "combo": 47,
+    "near": 10,
+    "region": 81,
+    "setting": 20,
     "ptype": 9,
-    "town": 15
+    "regionBand": 94,
+    "area": 17,
+    "gband": 1,
+    "town": 19
    },
    "by_country": {
-    "denmark": 84,
-    "sweden": 33,
-    "japan": 37,
-    "germany": 12,
+    "sweden": 35,
+    "japan": 38,
+    "germany": 14,
     "netherlands": 7,
-    "bulgaria": 17,
-    "switzerland": 11,
-    "colombia": 9,
-    "finland": 10,
+    "bulgaria": 19,
+    "switzerland": 12,
+    "colombia": 12,
+    "finland": 13,
     "mexico": 7,
     "romania": 9,
-    "united-kingdom": 7,
-    "dominican-republic": 5,
-    "thailand": 3,
-    "cyprus": 1,
-    "ireland": 2,
-    "turkey": 2,
-    "czech-republic": 1,
-    "all countries": 32,
-    "france": 71,
-    "spain": 75,
-    "italy": 65,
-    "united-states": 35,
-    "poland": 16,
+    "united-kingdom": 8,
+    "dominican-republic": 6,
+    "thailand": 4,
+    "cyprus": 3,
+    "ireland": 4,
+    "turkey": 5,
+    "czech-republic": 2,
+    "all countries": 23,
+    "france": 76,
+    "denmark": 60,
+    "spain": 76,
+    "italy": 67,
+    "united-states": 30,
+    "poland": 18,
     "greece": 21,
     "portugal": 13,
-    "canada": 14,
-    "brazil": 5,
-    "slovenia": 5,
+    "canada": 12,
+    "brazil": 6,
+    "slovenia": 7,
     "panama": 5,
-    "uruguay": 6
+    "uruguay": 8
    },
-   "homes": 1667,
+   "homes": 1681,
    "homes_with_title": 1567,
-   "not_published": 470,
+   "not_published": 479,
    "not_published_sample": [
+    {
+     "path": "/homes/denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-50000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-40000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-60000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/to-renovate-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-50000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/poland",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -1045,150 +1189,6 @@
     },
     {
      "path": "/homes/greece/lasithi",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/apartments",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/1-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/on-an-island-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/in-the-mountains-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/by-the-sea",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/alicante",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/murcia",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/malaga",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-spain",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -1197,59 +1197,203 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 18,
-    "feature": 174,
-    "band": 76,
-    "ccyBand": 21,
-    "setting": 19,
-    "gfeature": 13,
-    "beds": 22,
-    "gband": 3,
-    "area": 18,
-    "combo": 51,
-    "near": 12,
-    "regionBand": 94,
-    "region": 75,
+    "country": 17,
+    "gfeature": 10,
+    "band": 72,
+    "beds": 21,
+    "feature": 187,
+    "ccyBand": 15,
+    "combo": 47,
+    "near": 10,
+    "region": 81,
+    "setting": 20,
     "ptype": 9,
-    "town": 15
+    "regionBand": 94,
+    "area": 17,
+    "gband": 1,
+    "town": 19
    },
    "by_country": {
-    "denmark": 84,
-    "sweden": 33,
-    "japan": 37,
-    "germany": 12,
+    "sweden": 35,
+    "japan": 38,
+    "germany": 14,
     "netherlands": 7,
-    "bulgaria": 17,
-    "switzerland": 11,
-    "colombia": 9,
-    "finland": 10,
+    "bulgaria": 19,
+    "switzerland": 12,
+    "colombia": 12,
+    "finland": 13,
     "mexico": 7,
     "romania": 9,
-    "united-kingdom": 7,
-    "dominican-republic": 5,
-    "thailand": 3,
-    "cyprus": 1,
-    "ireland": 2,
-    "turkey": 2,
-    "czech-republic": 1,
-    "all countries": 32,
-    "france": 71,
-    "spain": 75,
-    "italy": 65,
-    "united-states": 35,
-    "poland": 16,
+    "united-kingdom": 8,
+    "dominican-republic": 6,
+    "thailand": 4,
+    "cyprus": 3,
+    "ireland": 4,
+    "turkey": 5,
+    "czech-republic": 2,
+    "all countries": 23,
+    "france": 76,
+    "denmark": 60,
+    "spain": 76,
+    "italy": 67,
+    "united-states": 30,
+    "poland": 18,
     "greece": 21,
     "portugal": 13,
-    "canada": 14,
-    "brazil": 5,
-    "slovenia": 5,
+    "canada": 12,
+    "brazil": 6,
+    "slovenia": 7,
     "panama": 5,
-    "uruguay": 6
+    "uruguay": 8
    },
-   "homes": 1667,
+   "homes": 1681,
    "homes_with_title": 1567,
-   "not_published": 470,
+   "not_published": 479,
    "not_published_sample": [
+    {
+     "path": "/homes/denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-50000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-40000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/under-60000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/village-houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/north-jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/funen/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-80000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/jutland/under-100000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/to-renovate-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-olive-trees-or-vines-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-50000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/poland",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -1344,150 +1488,6 @@
     },
     {
      "path": "/homes/greece/lasithi",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/apartments",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/1-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/stone-houses-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/greece/peloponnese/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/on-an-island-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/in-the-mountains-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-olive-trees-or-vines-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-month-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-80-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-greece",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/by-the-sea",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/village-houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/alicante",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/murcia",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/malaga",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/houses",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/2-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/spain/4-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-spain",
      "why": "a home without a title in this language, or a place without a vetted name"
     }
    ],
@@ -1498,6 +1498,6 @@
   "english_pages_linked": 641,
   "spanish_pages_linked": 641
  },
- "home_pages_linked": 1216,
+ "home_pages_linked": 374,
  "failures": []
 }

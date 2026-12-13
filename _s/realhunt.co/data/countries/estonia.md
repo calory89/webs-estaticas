@@ -1,23 +1,23 @@
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 12 December 2026, RealHunt lists 11 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 11 homes is €79,000 (€460 per m², from the 11 homes with a known size); the cheapest costs €35,000 and the most expensive €229,000.
+On 13 December 2026, RealHunt lists 12 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 12 homes is €79,000 (€460 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
-Source: RealHunt, https://realhunt.co/homes/estonia · Updated 12 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/estonia · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 11 |
+| Homes on RealHunt | 12 |
 | Median asking price | €79,000 |
-| Median price per m² | €460 (11 homes with a known size) |
-| Median size | 134 m² |
-| Cheapest and most expensive | €35,000 · €229,000 |
+| Median price per m² | €460 (12 homes with a known size) |
+| Median size | 135 m² |
+| Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 90 |
-| Date of these figures | 12 December 2026 |
+| Date of these figures | 13 December 2026 |
 
-## The 11 homes, best score first
+## The 12 homes, best score first
 
 ### 3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa
 
@@ -58,6 +58,14 @@ https://realhunt.co/deal/ee-nina-house-49k-kq6p
 A two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools and shops; Viljandi is 24 km away. About 197 m² over three levels: 2 rooms, kitchen, WC, shower room and garage on the ground floor, 3 rooms upstairs and a cellar. Mains water and sewerage, a roof replaced about 6 years ago, and a fenced 1,020 m² garden with its own well. Asking €79,000, about €401/m².
 
 https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75
+
+### 1909 Estonian farmhouse on 0.6 ha in Aidu village
+
+€29,000 · Aidu, Põltsamaa, Jõgeva County · 135 m² · 2 bedrooms · RealHunt score 90 · added 2026-12-13
+
+A 1909 rehielamu-type farmhouse of 135 m² in Aidu village, Põltsamaa parish, on about 5,900 m² of land by the Jõgeva road, with 3 rooms, a kitchen, a pantry, wood stoves and a heat-storing wall, a drilled well and 3×25 A power. Habitable now, but it needs full modernising: there is no sewer, only a dry toilet. Asking about €29,000, about €215/m².
+
+https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa
 
 ### Characterful house with a 2,200 m² garden near the lake in Puka
 

@@ -2,9 +2,9 @@
 
 RealHunt lists 90 homes by the sea at or under €100,000, in 15 countries. Most are in Denmark (17), Spain (16), Japan (14). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul, at €15,322.
 
-Homes checked by a person, at their asking price on 12 December 2026. Countries with fewer than 3 such homes are counted but not charted.
+Homes checked by a person, at their asking price on 13 December 2026. Countries with fewer than 3 such homes are counted but not charted.
 
-Updated 12 December 2026. Source: RealHunt, https://realhunt.co/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.csv
+Updated 13 December 2026. Source: RealHunt, https://realhunt.co/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.csv
 
 ## The table
 
@@ -28,7 +28,7 @@ Updated 12 December 2026. Source: RealHunt, https://realhunt.co/research/sea-hom
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,741 chosen listings (48% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,755 chosen listings (48% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - By the sea: within 5 km of the coast when the distance is known, otherwise homes filed by a person under beach and coast.
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.

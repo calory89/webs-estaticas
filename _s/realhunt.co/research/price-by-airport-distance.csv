@@ -1,22 +1,22 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,588,125000,1049,571,87,,
-band,30 to 60 km,30,60,666,99800,866,643,86,,
-band,60 to 100 km,60,100,403,105455,937,392,84,,
+band,under 30 km,0,30,592,123000,1047,575,87,,
+band,30 to 60 km,30,60,673,99323,864,650,86,,
+band,60 to 100 km,60,100,406,105000,930,395,84,,
 band,100 km or more,100,,72,129950,954,69,83,,
 country,Ecuador,,,6,,,,,4,100
 country,Bolivia,,,10,,,,,7,100
 country,Netherlands,,,18,,,,,14,100
 country,Thailand,,,6,,,,,14,83
-country,United States,,,151,,,,,15,88
+country,United States,,,152,,,,,15,88
 country,Colombia,,,9,,,,,16,100
-country,South Africa,,,21,,,,,19,81
 country,Mexico,,,12,,,,,20,100
 country,Dominican Republic,,,5,,,,,25,100
 country,Romania,,,8,,,,,26,88
+country,South Africa,,,25,,,,,27,80
 country,Slovenia,,,11,,,,,30,100
 country,Panama,,,8,,,,,31,63
 country,Greece,,,95,,,,,34,86
-country,Denmark,,,421,,,,,35,86
+country,Denmark,,,427,,,,,35,85
 country,Cyprus,,,5,,,,,36,100
 country,Uruguay,,,13,,,,,37,62
 country,Spain,,,173,,,,,38,76
@@ -24,10 +24,10 @@ country,Italy,,,109,,,,,44,71
 country,Japan,,,29,,,,,44,83
 country,Bulgaria,,,11,,,,,47,55
 country,Sweden,,,33,,,,,48,73
-country,Estonia,,,11,,,,,53,82
+country,Estonia,,,12,,,,,55,83
 country,United Kingdom,,,8,,,,,55,63
 country,France,,,317,,,,,58,53
-country,Canada,,,26,,,,,61,42
+country,Canada,,,28,,,,,60,46
 country,Poland,,,52,,,,,61,48
 country,Portugal,,,45,,,,,64,44
 country,Germany,,,18,,,,,66,28

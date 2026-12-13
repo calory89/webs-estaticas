@@ -1,23 +1,23 @@
 # Cheap homes in South Africa: key facts and every home on RealHunt
 
-On 12 December 2026, RealHunt lists 21 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 21 homes is €145,338 (€479 per m², from the 21 homes with a known size); the cheapest costs €41,764 and the most expensive €227,255.
+On 13 December 2026, RealHunt lists 25 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 25 homes is €142,166 (€394 per m², from the 25 homes with a known size); the cheapest costs €35,305 and the most expensive €227,255.
 
-Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 12 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 21 |
-| Median asking price | €145,338 |
-| Median price per m² | €479 (21 homes with a known size) |
-| Median size | 240 m² |
-| Cheapest and most expensive | €41,764 · €227,255 |
-| Median RealHunt score (70 to 98) | 86 |
-| Date of these figures | 12 December 2026 |
+| Homes on RealHunt | 25 |
+| Median asking price | €142,166 |
+| Median price per m² | €394 (25 homes with a known size) |
+| Median size | 279 m² |
+| Cheapest and most expensive | €35,305 · €227,255 |
+| Median RealHunt score (70 to 98) | 87 |
+| Date of these figures | 13 December 2026 |
 
-## The 21 homes, best score first
+## The 25 homes, best score first
 
 ### 3-bedroom house with fruit garden and views over Rocky Drift in White River
 
@@ -35,6 +35,14 @@ A modern, well-maintained 126 m² townhouse in the Belvedere complex in Radiokop
 
 https://realhunt.co/deal/za-belvedere-complex-townhouse-43k-mps9
 
+### 3-bedroom house with a pool, solar panels and a home office in Carletonville
+
+€35,305 · Carletonville, Gauteng · 395 m² · 3 bedrooms · RealHunt score 92 · added 2026-12-13
+
+A large house of about 395 m² in Carletonville, Gauteng, on a 927 m² plot, with 3 bedrooms, 2 bathrooms, a modern kitchen, a home office, two entertainment areas, a swimming pool, solar panels and a garage. Asking about €35,305, about €89/m².
+
+https://realhunt.co/deal/za-carletonville-house-35k-2hb5
+
 ### 2-bedroom house with fireplace, double garage and outside rooms in Tsakane, Brakpan
 
 €42,781 · Tsakane Ext 5, Brakpan, Gauteng · 141 m² · 2 bedrooms · RealHunt score 92 · added 2026-12-03
@@ -51,6 +59,14 @@ A family house on a spacious stand in Noycedale, Nigel. Laminate floors in the l
 
 https://realhunt.co/deal/za-noycedale-house-44k-suc4
 
+### 3-bedroom house with a pool and entertainment area in Boksburg
+
+€51,600 · Boksburg, Gauteng · 300 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-13
+
+A 3-bedroom house of about 300 m² in Boksburg, Gauteng, on a 743 m² plot, with a bathroom and guest toilet, a big kitchen, two living areas, an outdoor entertainment area over a swimming pool and a garden. The agent says it needs some care. Asking about €51,600, about €172/m².
+
+https://realhunt.co/deal/za-boksburg-house-52k-7mhe
+
 ### 5-bedroom house with garden and pool in Brakpan, Gauteng
 
 €142,166 · Brakpan, Gauteng · 361 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-10
@@ -58,6 +74,22 @@ https://realhunt.co/deal/za-noycedale-house-44k-suc4
 The home has five bedrooms, three bathrooms, a study and several reception rooms. A separate one-bedroom flatlet has its own entrance, lounge, bathroom and kitchenette. The covered patio overlooks the garden and pool, and the property also has four remote-control garages, a greenhouse and an irrigation system. Asking €142,166, about €394/m².
 
 https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k
+
+### 3-bedroom house with a separate flatlet in Rensburg, Heidelberg
+
+€49,795 · Rensburg, Heidelberg, Gauteng · 340 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-13
+
+A 3-bedroom house in the quiet area of Rensburg, Heidelberg, Gauteng, on a plot of about 1,190 m², with a spacious lounge, a kitchen, a bathroom, a large yard and a separate flatlet for guests, family or rental income. The listing gives about 340 m² for the property. Asking about €49,795, about €146/m².
+
+https://realhunt.co/deal/za-heidelberg-house-50k-llax
+
+### 3-bedroom house with a braai lounge and fireplace in Visagie Park, Nigel
+
+€51,600 · Visagie Park, Nigel, Gauteng · 279 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-13
+
+A 3-bedroom house of about 279 m² in Visagie Park, Nigel, Gauteng, with tiled floors, a family bathroom, a second lounge with a built-in braai and fireplace, a terrace and a garden. Asking about €51,600, about €185/m².
+
+https://realhunt.co/deal/za-nigel-house-52k-q43l
 
 ### 5-bedroom house with pool and extensive gardens in Sandton, Gauteng
 

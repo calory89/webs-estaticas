@@ -1,24 +1,24 @@
 # Casas baratas en Canadá: datos clave y todas las casas de RealHunt
 
-A 12 de diciembre de 2026, RealHunt publica 26 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 26 casas es de 127.100 € (991 € por m², calculado con las 26 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
+A 13 de diciembre de 2026, RealHunt publica 28 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 28 casas es de 124.000 € (963 € por m², calculado con las 28 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 12 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 26 |
-| Precio de salida mediano | 127.100 € |
-| Precio mediano por m² | 991 € (26 casas de superficie conocida) |
-| Superficie mediana | 132 m² |
+| Casas en RealHunt | 28 |
+| Precio de salida mediano | 124.000 € |
+| Precio mediano por m² | 963 € (28 casas de superficie conocida) |
+| Superficie mediana | 134 m² |
 | La más barata y la más cara | 54.029 € · 224.324 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Mayormente no por ahora: una prohibición federal impide que no canadienses compren viviendas en ciudades y pueblos grandes hasta el 1 de enero de 2027, con excepciones como titulares de permiso de trabajo y cónyuges de ciudadanos o residentes permanentes. La prohibición no cubre áreas rurales y pueblos pequeños, y el gobierno ha dicho que no tiene previsto simplemente extenderla, pero se está estudiando un sustituto. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad lo fija cada ciudad como un porcentaje del valor tasado, desde alrededor del 0,3% en Vancouver hasta el 2,12% en Saint John en 2026. |
-| Fecha de estas cifras | 12 de diciembre de 2026 |
+| Fecha de estas cifras | 13 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/canada
 
-## Las 26 casas, de mejor a peor nota
+## Las 28 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia
 
@@ -76,6 +76,22 @@ https://realhunt.co/es/deal/ca-belleterre-move-in-ready-house-garage-54k
 Casa de 1949 bien cuidada en Mulgrave, Nueva Escocia, con tres dormitorios, baño y medio y vistas preciosas al estrecho de Canso. Cocina reformada, electricidad de 200 A y fontanería nueva; unos 215 m² en total. Precio: 144.500 CAD. Unos 90.400 €. La prohibición de Canadá a compradores extranjeros se aplica en ciudades y pueblos de más de 10.000 habitantes hasta el 1 de enero de 2027; pregunta a la agencia si afecta a esta zona.
 
 https://realhunt.co/es/deal/ca-mulgrave-90k-623450
+
+### Casa actualizada de 3 dormitorios con cuatro cobertizos en un rincón tranquilo de Témiscaming
+
+55.501 € · Témiscaming, Quebec · 148 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-13
+
+Una casa de 3 dormitorios de aproximadamente 148 m² en un rincón muy tranquilo de Témiscaming, Quebec, en un lote de 729 m² con dos espacios de aparcamiento y cuatro cobertizos. Desde junio de 2025 se reemplazaron todos los suelos de la planta baja, se repintaron las habitaciones, se reemplazaron los muebles inferiores de la cocina y se renovaron los accesorios del baño y el tocador. El contenido de la casa está incluido. Pidiendo aproximadamente €55.501, aproximadamente €375/m².
+
+https://realhunt.co/es/deal/ca-temiscaming-house-56k-f2ai
+
+### Casa de 3 dormitorios con garaje adosado cerca del lago Schryer, Montpellier
+
+76.721 € · Montpellier, Quebec · 214 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-13
+
+Una casa de 2.300 pies cuadrados (aproximadamente 214 m²) con 3 dormitorios y un garaje adosado de 16 × 32 pies en Montpellier, en la zona de Petite-Nation de Quebec, en un lote de 789 m² con acceso notariado al lago Schryer a pocos pasos. El techo se rehizo en 2019 y el sistema séptico se reemplazó en 2017; el agente dice que quedan algunas mejoras por terminar. Gatineau, Ottawa y Tremblant están a aproximadamente 50 minutos. Pidiendo aproximadamente €76.721, aproximadamente €359/m².
+
+https://realhunt.co/es/deal/ca-montpellier-house-77k-e76s
 
 ### Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean
 

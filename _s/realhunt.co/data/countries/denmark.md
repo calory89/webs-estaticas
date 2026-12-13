@@ -1,24 +1,24 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 12 December 2026, RealHunt lists 421 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 421 homes is €93,100 (€583 per m², from the 419 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 13 December 2026, RealHunt lists 427 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 427 homes is €93,100 (€578 per m², from the 425 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/denmark · Updated 12 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/denmark · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 421 |
+| Homes on RealHunt | 427 |
 | Median asking price | €93,100 |
-| Median price per m² | €583 (419 homes with a known size) |
+| Median price per m² | €578 (425 homes with a known size) |
 | Median size | 152 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
 | Median RealHunt score (70 to 98) | 90 |
 | Taxes and fees to buy | 1.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there. |
 | Yearly property tax | Owners pay property value tax (ejendomsværdiskat) of 0.51% on 80% of the official valuation (1.4% above DKK 9.2 million) plus municipal land tax (grundskyld) at a rate set by each municipality, capped at 30 per mille of the land value. |
-| Date of these figures | 12 December 2026 |
+| Date of these figures | 13 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 421 homes, best score first
+## The 427 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -773,6 +773,14 @@ A roomy villa of 186 m² in the quiet village of Thorshøj, a few kilometres fro
 
 https://realhunt.co/deal/dk-thorshoj-house-53k-4fcb
 
+### Red-brick house with a double garage and field views near Varde
+
+€53,333 · Horne, Varde · 132 m² · RealHunt score 92 · added 2026-12-13
+
+A bright, well-kept red-brick house of 132 m² from 1936 in Horne near Varde, with open fields all around, a sunny garden, a greenhouse with a vine, a double garage with a workshop, a newer wood stove, a newer terrace and easy-care floors. The ground floor has a dining room, a kitchen-family room and a bathroom. Asking 398,000 kr (about €53,333), about €404/m².
+
+https://realhunt.co/deal/dk-horne-house-53k-0464
+
 ### Move-in ready 161 m² house in Børglum, a short drive from Løkken
 
 €56,971 · Børglum, Vrå · 161 m² · 6 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -1069,6 +1077,14 @@ A roomy villa of 157 m² on two floors on the quiet Syrenbakken street in Helstr
 
 https://realhunt.co/deal/dk-helstrup-house-44k-bcab
 
+### 1911 red-brick house with high ceilings and a garden in Jordløse, Funen
+
+€46,231 · Jordløse, Haarby, Funen · 164 m² · RealHunt score 91 · added 2026-12-13
+
+A red-brick house from 1911 in Jordløse near Haarby on Funen, with 164 m² of living space, a 12 m² cellar and a garden. It has a bright kitchen next to a utility room, a large living room with big windows and the original details and high ceilings of the period; part of the attic is still unfinished. Asking 345,000 kr (about €46,231), about €282/m².
+
+https://realhunt.co/deal/dk-jordlose-house-46k-0769
+
 ### 1911 red-brick villa with high ceilings in Jordløse
 
 €46,247 · Jordløse, Haarby · 164 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
@@ -1156,6 +1172,14 @@ https://realhunt.co/deal/dk-andst-house-53k-0deb
 A house on a private plot with an enclosed garden in Saltum, between Blokhus and Løkken, within walking distance of shops, school and buses to Aalborg and Hjørring, and about 4 km from the beach. It has been modernised step by step, with a new kitchen in 2016, bathroom in 2020 and guest toilet in 2023. It has 145 m² on a 1,029 m² plot. Photos show a red-brick house with a garage and a modern black kitchen. Asking DKK 425,000 (about €56,971), about €393/m².
 
 https://realhunt.co/deal/dk-saltum-house-57k-f3f0
+
+### 256 m² house split into two flats on 5,900 m² near Vesterø Havn, Læsø
+
+€59,631 · Vesterø Havn, Læsø · 256 m² · RealHunt score 91 · added 2026-12-13
+
+A house from 1900 of 256 m² near Vesterø Havn on the island of Læsø, on about 5,900 m² of land with a garden facing fields to the north, a sheltered garden to the south and old fruit trees. It is laid out as two flats that can be used as they are, but the agent says a buyer should budget for renovation. The harbour, beach, ferry, shops and buses are close by. Asking 445,000 kr (about €59,631), about €233/m².
+
+https://realhunt.co/deal/dk-vestero-havn-house-60k-0020
 
 ### Yellow village house with a courtyard garden on Funen for €60k
 
@@ -1477,6 +1501,14 @@ A half-timbered house of 150 m² from the mid-1800s in the small village of Nør
 
 https://realhunt.co/deal/dk-norreby-house-37k-fd63
 
+### Bright 1931 house with plank floors at the edge of the forest in Jerslev
+
+€39,531 · Jerslev, North Jutland · 161 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-13
+
+A light and airy 161 m² house from 1931 at the edge of the forest in Jerslev, North Jutland, with two bright living rooms with plank floors, a kitchen-diner opening to an older garden room, a large bedroom with its own toilet and two more rooms upstairs, and a cellar with a laundry. The agent says the garden room and one bedroom need some work. Asking 295,000 kr (about €39,531), about €246/m².
+
+https://realhunt.co/deal/dk-jerslev-house-40k-0326
+
 ### Older farm on 1.6 hectares with room for horses near Lunde
 
 €39,544 · Lunde, Nørre Nebel · 163 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
@@ -1556,6 +1588,14 @@ https://realhunt.co/deal/dk-nr-vinge-house-50k-d951
 A charming house on a quiet road in Harre near Roslev, close to the beach, school and shops, with four bedrooms and a living room with a wood stove, on an easy 666 m² plot. It is a solid base with room to modernise. Photos show a brick house with a balcony gable, a wooden kitchen and a bright living room. Asking DKK 375,000 (about €50,268), about €387/m².
 
 https://realhunt.co/deal/dk-harre-house-50k-8678
+
+### 193 m² single-storey house at the end of a gravel lane near Thisted
+
+€52,931 · Sperring, Thisted · 193 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-13
+
+A large single-storey house of 193 m² in Sperring near Thisted, at the end of a gravel lane in quiet countryside. It has a big entrance hall, a utility room with its own door, a kitchen with field views, 3 bedrooms and two large living rooms, one opening onto a terrace, and a closed south-west garden with a greenhouse. Photos show solar panels on the roof. Asking 395,000 kr (about €52,931), about €274/m².
+
+https://realhunt.co/deal/dk-sperring-house-53k-0466
 
 ### Four-winged country property on 4,100 m² near Løgstør
 
@@ -1652,6 +1692,14 @@ https://realhunt.co/deal/dk-sdr-vilstrup-house-64k-450a
 A family villa of 216 m² on two floors in Vester Hvidbjerg on Mors, with five bedrooms and a layout for both shared time and privacy, surrounded by a large garden and quiet nature, on a 1,883 m² plot. Photos show a courtyard garden and a living room with sloping wooden ceilings. Asking DKK 475,000 (about €63,673), about €295/m².
 
 https://realhunt.co/deal/dk-v-hvidbjerg-house-64k-e517
+
+### Characterful house with French doors and a garden room in Husby, Funen
+
+€66,332 · Husby, Ejby, Funen · 183 m² · RealHunt score 90 · added 2026-12-13
+
+A characterful house of 183 m² in the village of Husby near Ejby on Funen, close to beach and forest. It has high ceilings, two connected living rooms divided by French glass doors, a bright garden room, a kitchen-diner and a fireplace room with stairs to a workshop room upstairs. Asking 495,000 kr (about €66,332), about €362/m².
+
+https://realhunt.co/deal/dk-husby-house-66k-0279
 
 ### 195 m² house with a big kitchen-diner and two bathrooms in Junget
 

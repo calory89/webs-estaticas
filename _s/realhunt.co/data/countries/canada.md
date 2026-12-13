@@ -1,24 +1,24 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 12 December 2026, RealHunt lists 26 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 26 homes is €127,100 (€991 per m², from the 26 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 13 December 2026, RealHunt lists 28 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 28 homes is €124,000 (€963 per m², from the 28 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/canada · Updated 12 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/canada · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 26 |
-| Median asking price | €127,100 |
-| Median price per m² | €991 (26 homes with a known size) |
-| Median size | 132 m² |
+| Homes on RealHunt | 28 |
+| Median asking price | €124,000 |
+| Median price per m² | €963 (28 homes with a known size) |
+| Median size | 134 m² |
 | Cheapest and most expensive | €54,029 · €224,324 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied. |
 | Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026. |
-| Date of these figures | 12 December 2026 |
+| Date of these figures | 13 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 26 homes, best score first
+## The 28 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -76,6 +76,22 @@ https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k
 A well-kept 1949 house in Mulgrave, Nova Scotia, with three bedrooms, 1.5 baths and beautiful views over the Strait of Canso. Updated kitchen, 200-amp electrics and new plumbing; about 215 m² in total. Asking price CAD 144,500. Canada's ban on foreign buyers applies in cities and towns of 10,000+ people until 1 January 2027; ask the agent whether it applies here.
 
 https://realhunt.co/deal/ca-mulgrave-90k-623450
+
+### Updated 3-bedroom house with four sheds in a quiet corner of Témiscaming
+
+€55,501 · Témiscaming, Quebec · 148 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-13
+
+A 3-bedroom house of about 148 m² in a very quiet corner of Témiscaming, Quebec, on a 729 m² lot with two parking spaces and four sheds. Since June 2025 all ground-floor floors were replaced, rooms repainted, the lower kitchen cabinets replaced and the bathroom and powder-room fittings renewed. The house contents are included. Asking about €55,501, about €375/m².
+
+https://realhunt.co/deal/ca-temiscaming-house-56k-f2ai
+
+### 3-bedroom house with an attached garage near Lake Schryer, Montpellier
+
+€76,721 · Montpellier, Quebec · 214 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-13
+
+A 2,300 sq ft (about 214 m²) house with 3 bedrooms and an attached 16 × 32 ft garage in Montpellier, in the Petite-Nation area of Quebec, on a 789 m² lot with notarised access to Lake Schryer a few steps away. The roof was redone in 2019 and the septic system replaced in 2017; the agent says some improvements remain to be finished. Gatineau, Ottawa and Tremblant are about 50 minutes away. Asking about €76,721, about €359/m².
+
+https://realhunt.co/deal/ca-montpellier-house-77k-e76s
 
 ### 4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean
 

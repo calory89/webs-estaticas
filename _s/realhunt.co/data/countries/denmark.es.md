@@ -1,24 +1,24 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 12 de diciembre de 2026, RealHunt publica 421 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 421 casas es de 93.100 € (583 € por m², calculado con las 419 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 13 de diciembre de 2026, RealHunt publica 427 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 427 casas es de 93.100 € (578 € por m², calculado con las 425 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 12 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 421 |
+| Casas en RealHunt | 427 |
 | Precio de salida mediano | 93.100 € |
-| Precio mediano por m² | 583 € (419 casas de superficie conocida) |
+| Precio mediano por m² | 578 € (425 casas de superficie conocida) |
 | Superficie mediana | 152 m² |
 | La más barata y la más cara | 17.158 € · 2.742.952 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 1,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Departamento de Asuntos Civiles (Civilstyrelsen); los ciudadanos de la UE/EEE que viven y están registrados en Dinamarca pueden comprar una vivienda permanente sin permiso firmando una declaración ante el Tribunal de Registro de Tierras. Las casas de vacaciones (sommerhuse) necesitan permiso, que solo se concede a personas con vínculos particularmente fuertes con Dinamarca, como muchos años de vacaciones allí. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan el impuesto sobre el valor de la vivienda (ejendomsværdiskat) del 0,51% sobre el 80% de la valoración oficial (1,4% por encima de 9,2 millones de DKK) más el impuesto municipal sobre el suelo (grundskyld) al tipo que fija cada municipio, con un máximo del 30 por mil del valor del suelo. |
-| Fecha de estas cifras | 12 de diciembre de 2026 |
+| Fecha de estas cifras | 13 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 421 casas, de mejor a peor nota
+## Las 427 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -773,6 +773,14 @@ Una villa espaciosa de 186 m² en la tranquila aldea de Thorshøj, a pocos kiló
 
 https://realhunt.co/es/deal/dk-thorshoj-house-53k-4fcb
 
+### Casa de ladrillo rojo con garaje doble y vistas al campo cerca de Varde
+
+53.333 € · Horne, Varde · 132 m² · nota RealHunt 92 · añadida el 2026-12-13
+
+Una casa de ladrillo rojo luminosa y bien mantenida de 132 m² de 1936 en Horne cerca de Varde, con campos abiertos alrededor, un jardín soleado, un invernadero con una viña, un garaje doble con taller, una estufa de leña nueva, una terraza nueva y suelos de fácil mantenimiento. La planta baja tiene un comedor, una cocina comedor y un cuarto de baño. Pidiendo 398.000 kr (aproximadamente 53.333 €), aproximadamente 404 €/m².
+
+https://realhunt.co/es/deal/dk-horne-house-53k-0464
+
 ### Casa de 161 m² lista para entrar a vivir en Børglum, a corta distancia en coche de Løkken
 
 56.971 € · Børglum, Vrå · 161 m² · 6 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
@@ -1069,6 +1077,14 @@ Una villa espaciosa de 157 m² en dos plantas en la tranquila calle Syrenbakken 
 
 https://realhunt.co/es/deal/dk-helstrup-house-44k-bcab
 
+### Casa de ladrillo rojo de 1911 con techos altos y jardín en Jordløse, Funen
+
+46.231 € · Jordløse, Haarby, Funen · 164 m² · nota RealHunt 91 · añadida el 2026-12-13
+
+Una casa de ladrillo rojo de 1911 en Jordløse cerca de Haarby en Funen, con 164 m² de espacio habitable, un sótano de 12 m² y un jardín. Tiene una cocina luminosa junto a una sala de servicios, un gran salón con grandes ventanas y los detalles originales y techos altos del período; parte del ático aún está sin terminar. Pidiendo 345.000 kr (aproximadamente €46.231), aproximadamente €282/m².
+
+https://realhunt.co/es/deal/dk-jordlose-house-46k-0769
+
 ### Villa de ladrillo rojo de 1911 con techos altos en Jordløse
 
 46.247 € · Jordløse, Haarby · 164 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -1156,6 +1172,14 @@ https://realhunt.co/es/deal/dk-andst-house-53k-0deb
 Una casa en una parcela privada con un jardín cerrado en Saltum, entre Blokhus y Løkken, a distancia de paseo de tiendas, escuela y autobuses a Aalborg e Hjørring, y a unos 4 km de la playa. Ha sido modernizada paso a paso, con una cocina nueva en 2016, baño en 2020 y aseo de invitados en 2023. Tiene 145 m² en una parcela de 1.029 m². Las fotos muestran una casa de ladrillo rojo con un garaje y una cocina negra moderna. Precio: 425.000 coronas danesas (unos 56.971 €), unos 393 €/m².
 
 https://realhunt.co/es/deal/dk-saltum-house-57k-f3f0
+
+### Casa de 256 m² dividida en dos apartamentos en 5.900 m² cerca de Vesterø Havn, Læsø
+
+59.631 € · Vesterø Havn, Læsø · 256 m² · nota RealHunt 91 · añadida el 2026-12-13
+
+Una casa de 1900 de 256 m² cerca de Vesterø Havn en la isla de Læsø, en aproximadamente 5.900 m² de terreno con un jardín orientado hacia campos al norte, un jardín protegido al sur y árboles frutales antiguos. Está distribuida como dos apartamentos que pueden usarse tal como están, pero el agente dice que el comprador debe presupuestar renovación. El puerto, playa, ferri, tiendas y autobuses están cerca. Pidiendo 445.000 kr (aproximadamente €59.631), aproximadamente €233/m².
+
+https://realhunt.co/es/deal/dk-vestero-havn-house-60k-0020
 
 ### Casa amarilla de pueblo con patio-jardín en Fionia por 60.000 €
 
@@ -1477,6 +1501,14 @@ Una casa con entramado de madera de 150 m² de mediados de 1800 en el pequeño p
 
 https://realhunt.co/es/deal/dk-norreby-house-37k-fd63
 
+### Casa luminosa de 1931 con suelos de tablones al borde del bosque en Jerslev
+
+39.531 € · Jerslev, North Jutland · 161 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
+
+Una casa luminosa y aireada de 161 m² de 1931 al borde del bosque en Jerslev, Jutlandia del Norte, con dos salones luminosos con suelos de tablones, una cocina-comedor que da a una sala de jardín antigua, un dormitorio grande con su propio aseo y dos habitaciones más en la planta superior, y un sótano con lavandería. El agente dice que la sala de jardín y un dormitorio necesitan algunas reparaciones. Pidiendo 295.000 kr (aproximadamente €39.531), aproximadamente €246/m².
+
+https://realhunt.co/es/deal/dk-jerslev-house-40k-0326
+
 ### Granja antigua en 1,6 hectáreas con espacio para caballos cerca de Lunde
 
 39.544 € · Lunde, Nørre Nebel · 163 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -1556,6 +1588,14 @@ https://realhunt.co/es/deal/dk-nr-vinge-house-50k-d951
 Una encantadora casa en una carretera tranquila en Harre cerca de Roslev, cerca de la playa, escuela y tiendas, con cuatro dormitorios y un salón con estufa de leña, en una fácil parcela de 666 m². Es una base sólida con espacio para modernizar. Las fotos muestran una casa de ladrillo con un frontón de balcón, una cocina de madera y un salón luminoso. Precio: 375.000 coronas danesas (unos 50.268 €), unos 387 €/m².
 
 https://realhunt.co/es/deal/dk-harre-house-50k-8678
+
+### Casa de una sola planta de 193 m² al final de un camino de grava cerca de Thisted
+
+52.931 € · Sperring, Thisted · 193 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
+
+Una gran casa de una sola planta de 193 m² en Sperring cerca de Thisted, al final de un camino de grava en zona rural tranquila. Tiene un gran vestíbulo de entrada, una sala de servicios con puerta propia, una cocina con vistas al campo, 3 dormitorios y dos grandes salones, uno que da a una terraza, y un jardín cerrado orientado al suroeste con invernadero. Las fotos muestran paneles solares en el techo. Pidiendo 395.000 kr (aproximadamente €52.931), aproximadamente €274/m².
+
+https://realhunt.co/es/deal/dk-sperring-house-53k-0466
 
 ### Propiedad de campo de cuatro alas en 4.100 m² cerca de Løgstør
 
@@ -1652,6 +1692,14 @@ https://realhunt.co/es/deal/dk-sdr-vilstrup-house-64k-450a
 Una villa familiar de 216 m² en dos plantas en Vester Hvidbjerg en Mors, con cinco dormitorios y un diseño para tanto tiempo compartido como privacidad, rodeada de un gran jardín y naturaleza tranquila, en una parcela de 1.883 m². Las fotos muestran un jardín con patio y una sala de estar con techos de madera inclinados. Precio: 475.000 coronas danesas (unos 63.673 €), unos 295 €/m².
 
 https://realhunt.co/es/deal/dk-v-hvidbjerg-house-64k-e517
+
+### Casa con carácter, puertas francesas y sala de jardín en Husby, Funen
+
+66.332 € · Husby, Ejby, Funen · 183 m² · nota RealHunt 90 · añadida el 2026-12-13
+
+Una casa con carácter de 183 m² en el pueblo de Husby cerca de Ejby en Funen, próxima a playa y bosque. Tiene techos altos, dos salones conectados divididos por puertas francesas de cristal, una sala de jardín luminosa, una cocina-comedor y una sala con chimenea con escaleras a una sala de taller en la planta superior. Pidiendo 495.000 kr (aproximadamente €66.332), aproximadamente €362/m².
+
+https://realhunt.co/es/deal/dk-husby-house-66k-0279
 
 ### Casa de 195 m² con cocina comedor grande y dos baños en Junget
 
