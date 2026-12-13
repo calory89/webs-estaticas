@@ -1,8 +1,8 @@
 {
  "license": "CC BY 4.0",
  "source": "https://jurimatch.com/open-data",
- "firmIndexAt": "2026-12-13T17:53:25.079Z",
- "listingCountsAt": "2026-12-13T17:53:13.355Z",
+ "firmIndexAt": "2026-12-13T18:16:43.226Z",
+ "listingCountsAt": "2026-12-13T18:16:33.083Z",
  "note": "handVerifiedFirms: firms whose fee terms our team read on their own website, by country listed. listedFirms: firms on each case type listing (hand-verified and indexed), from the build snapshot.",
  "countries": [
   {
@@ -176,7 +176,7 @@
     "Stuttgart"
    ],
    "feeModels": {
-    "contingency-fee": 34,
+    "contingency-fee": 35,
     "no-win-no-fee": 11,
     "litigation-funding": 31
    },
@@ -307,7 +307,7 @@
     "The Hague"
    ],
    "feeModels": {
-    "contingency-fee": 23,
+    "contingency-fee": 24,
     "no-win-no-fee": 24,
     "litigation-funding": 18
    },
@@ -589,7 +589,7 @@
     "Helsinki"
    ],
    "feeModels": {
-    "contingency-fee": 15,
+    "contingency-fee": 16,
     "no-win-no-fee": 2,
     "litigation-funding": 4
    },
@@ -736,7 +736,7 @@
     "Ankara"
    ],
    "feeModels": {
-    "contingency-fee": 46,
+    "contingency-fee": 47,
     "no-win-no-fee": 11,
     "litigation-funding": 2
    },
@@ -1003,7 +1003,7 @@
     "Abu Dhabi"
    ],
    "feeModels": {
-    "contingency-fee": 23,
+    "contingency-fee": 24,
     "no-win-no-fee": 6,
     "litigation-funding": 8
    },
@@ -1068,7 +1068,7 @@
     "Haifa"
    ],
    "feeModels": {
-    "contingency-fee": 29,
+    "contingency-fee": 30,
     "no-win-no-fee": 7,
     "litigation-funding": 5
    },

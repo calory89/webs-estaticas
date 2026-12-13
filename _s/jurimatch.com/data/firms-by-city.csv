@@ -2256,7 +2256,7 @@ Finland,Helsinki,Kalliolaw,https://jurimatch.com/firms/kalliolaw,Contract disput
 Finland,Helsinki,Krogerus,https://jurimatch.com/firms/krogerus,Contract dispute; Partnership dispute,Conditional fee agreement (CFA),yes,2026-12-02
 Finland,Helsinki,Lexia Asianajotoimisto,https://jurimatch.com/firms/lexia-asianajotoimisto,Employment claim; Contract dispute; Consumer claim; Real estate dispute,Success fee,yes,2026-12-03
 Finland,Helsinki,Merilampi,https://jurimatch.com/firms/merilampi,Employment claim; Contract dispute; Real estate dispute,"Contingency fee; No win, no fee",yes,2026-12-03
-Finland,Helsinki,Procopé & Hornborg,https://jurimatch.com/firms/procope-hornborg,Contract dispute; Real estate dispute,Success-based fee; Litigation funding,yes,2026-12-03
+Finland,Helsinki,Procopé & Hornborg,https://jurimatch.com/firms/procope-hornborg,Contract dispute; Real estate dispute,Success fee; Litigation funding,yes,2026-12-03
 Finland,Helsinki,Rulex,https://jurimatch.com/firms/rulex,Contract dispute,,no,2026-12-03
 Finland,Helsinki,Smartius,https://jurimatch.com/firms/smartius,Employment claim; Contract dispute,,no,2026-12-03
 Finland,Helsinki,Uuva,https://jurimatch.com/firms/uuva,Unpaid invoice,,no,2026-12-03
@@ -3000,7 +3000,7 @@ Germany,Munich,ADVANT Beiten,https://jurimatch.com/firms/advant-beiten,Contract 
 Germany,Munich,Becker Eisele Petersen,https://jurimatch.com/firms/becker-eisele-petersen,Employment claim,,no,2026-12-02
 Germany,Munich,Bronhofer & Partner,https://jurimatch.com/firms/bronhofer-partner,Employment claim,,no,2026-12-02
 Germany,Munich,BUSE Rechtsanwälte,https://jurimatch.com/firms/buse-rechtsanwalte,Contract dispute; Employment claim,"No win, no fee",yes,2026-12-02
-Germany,Munich,CLLB Rechtsanwälte,https://jurimatch.com/firms/cllb-rechtsanwalte,Consumer claim; Investment fraud; Insurance claim,Litigation funding,yes,2026-12-02
+Germany,Munich,CLLB Rechtsanwälte,https://jurimatch.com/firms/cllb-rechtsanwalte,Consumer claim; Investment fraud; Insurance claim,Litigation funding; Success fee,yes,2026-12-02
 Germany,Munich,COMMEO Rechtsanwälte,https://jurimatch.com/firms/commeo-rechtsanwalte,,,no,2026-12-02
 Germany,Munich,Dr. Sertkol Fachanwalt für Arbeitsrecht,https://jurimatch.com/firms/dr-sertkol-fachanwalt-fur-arbeitsrecht,Employment claim; Consumer claim,,no,2026-12-02
 Germany,Munich,Dr. Thorn Rechtsanwälte,https://jurimatch.com/firms/dr-thorn-rechtsanwalte,Employment claim,,no,2026-12-02
@@ -3377,7 +3377,7 @@ India,Chennai,Aran Law,https://jurimatch.com/firms/aran-law,Unpaid invoice; Empl
 India,Chennai,Ask Advocates,https://jurimatch.com/firms/ask-advocates,Real estate dispute; Unpaid invoice; Consumer claim,,no,2026-12-03
 India,Chennai,AVS Legal Associates,https://jurimatch.com/firms/avs-legal-associates,Real estate dispute; Unpaid invoice; Personal injury,,no,2026-12-03
 India,Chennai,Guru Law Firm,https://jurimatch.com/firms/guru-law-firm,Consumer claim; Employment claim,,no,2026-12-03
-India,Chennai,IndiaLaw LLP,https://jurimatch.com/firms/indialaw-llp,Unpaid invoice; Contract dispute; Real estate dispute; Consumer claim,Success-based fees; Contingency fee,yes,2026-12-03
+India,Chennai,IndiaLaw LLP,https://jurimatch.com/firms/indialaw-llp,Unpaid invoice; Contract dispute; Real estate dispute; Consumer claim,Success fee; Contingency fee,yes,2026-12-03
 India,Chennai,LawyerChennai.com,https://jurimatch.com/firms/lawyerchennai-com,Employment claim; Unpaid invoice; Real estate dispute; Contract dispute,,no,2026-12-03
 India,Chennai,Pravda Law Associates,https://jurimatch.com/firms/pravda-law-associates,Real estate dispute; Employment claim; Contract dispute,,no,2026-12-03
 India,Chennai,"R. Venkatesan, Advocate & Arbitrator",https://jurimatch.com/firms/r-venkatesan-advocate-arbitrator,Unpaid invoice; Contract dispute,,no,2026-12-03
@@ -3984,7 +3984,7 @@ Israel,Rehovot,Maor Baron Law,https://jurimatch.com/firms/maor-baron-law,Persona
 Israel,Rishon LeZion,Adar Law,https://jurimatch.com/firms/adar-law,Personal injury; Insurance claim; Social security benefits,,no,2026-12-03
 Israel,Rishon LeZion,AHA Law,https://jurimatch.com/firms/aha-law,Real estate dispute,,no,2026-12-03
 Israel,Rishon LeZion,Blitshtein Law,https://jurimatch.com/firms/blitshtein-law,Insurance claim; Class action; Contract dispute; Consumer claim; Fraud,,no,2026-12-03
-Israel,Rishon LeZion,Elad Gueta Law Office,https://jurimatch.com/firms/elad-gueta-law-office,Personal injury; Employment claim,,yes,2026-11-01
+Israel,Rishon LeZion,Elad Gueta Law Office,https://jurimatch.com/firms/elad-gueta-law-office,Personal injury; Employment claim,Success fee,yes,2026-11-01
 Israel,Rishon LeZion,Eliav Law,https://jurimatch.com/firms/eliav-law,Employment claim; Contract dispute; Real estate dispute,,no,2026-12-03
 Israel,Rishon LeZion,Erez Cohen Law,https://jurimatch.com/firms/erez-cohen-law,Personal injury; Medical negligence; Insurance claim; Social security benefits,,no,2026-12-03
 Israel,Rishon LeZion,Gaon Law,https://jurimatch.com/firms/gaon-law,Employment claim; Insurance claim; Unpaid invoice; Real estate dispute,,no,2026-12-03
@@ -4842,7 +4842,7 @@ Netherlands,Rotterdam,Sociaal Advocaten Rotterdam,https://jurimatch.com/firms/so
 Netherlands,Rotterdam,Trias Legal,https://jurimatch.com/firms/trias-legal,Personal injury; Medical negligence,"No win, no fee",yes,2026-11-01
 Netherlands,Rotterdam,Van Traa Advocaten,https://jurimatch.com/firms/van-traa-advocaten,Employment claim; Insurance claim; Contract dispute; Professional negligence,,no,2026-12-03
 Netherlands,Rotterdam,Windt Le Grand Leeuwenburgh,https://jurimatch.com/firms/windt-le-grand-leeuwenburgh,Contract dispute; Employment claim,,no,2026-12-03
-Netherlands,The Hague,BarentsKrans,https://jurimatch.com/firms/barentskrans,Contract dispute; Employment claim; Real estate dispute,Litigation funding,yes,2026-12-03
+Netherlands,The Hague,BarentsKrans,https://jurimatch.com/firms/barentskrans,Contract dispute; Employment claim; Real estate dispute,Litigation funding; Success fee,yes,2026-12-03
 Netherlands,The Hague,BLD Ekelmans,https://jurimatch.com/firms/bld-ekelmans,Contract dispute; Employment claim; Insurance claim; Fraud,,no,2026-12-03
 Netherlands,The Hague,Consumentenbond Claimservice,https://jurimatch.com/firms/consumentenbond-claimservice,Class action; Consumer claim,"No win, no fee; Success fee",yes,2026-10-06
 Netherlands,The Hague,DVDW Advocaten,https://jurimatch.com/firms/dvdw-advocaten,Contract dispute; Employment claim; Professional negligence,,no,2026-12-03
@@ -7660,7 +7660,7 @@ Turkey,Muğla,L.E. Avukatlık ve Danışmanlık,https://jurimatch.com/firms/l-e-
 Turkey,Sakarya,Altun Hukuk Danışmanlık,https://jurimatch.com/firms/altun-hukuk-dan-smanl-k,Personal injury; Employment claim; Insurance claim; Unpaid invoice,,no,2026-12-03
 Turkey,Sakarya,Analiz Hukuk Bürosu,https://jurimatch.com/firms/analiz-hukuk-burosu,Employment claim; Insurance claim; Contract dispute; Unpaid invoice,,no,2026-12-03
 Turkey,Sakarya,Gökalp Hukuk Bürosu,https://jurimatch.com/firms/gokalp-hukuk-burosu,Employment claim; Insurance claim; Contract dispute; Unpaid invoice; Consumer claim,Success fee,yes,2026-12-03
-Turkey,Sakarya,Ozbag & Senturk Law,https://jurimatch.com/firms/ozbag-senturk-law,Personal injury,,yes,2026-11-01
+Turkey,Sakarya,Ozbag & Senturk Law,https://jurimatch.com/firms/ozbag-senturk-law,Personal injury,Success fee,yes,2026-11-01
 Turkey,Sakarya,Sakarya Law,https://jurimatch.com/firms/sakarya-law,Employment claim; Contract dispute; Unpaid invoice; Real estate dispute,,no,2026-12-03
 Turkey,Sakarya,Şirin Hukuk,https://jurimatch.com/firms/sirin-hukuk,Employment claim; Insurance claim; Contract dispute; Unpaid invoice,,no,2026-12-03
 Turkey,Sakarya,Turan & Karakoç Avukatlık Ofisi,https://jurimatch.com/firms/turan-karakoc-avukatl-k-ofisi,Employment claim; Contract dispute; Unpaid invoice,,no,2026-12-03
@@ -7730,10 +7730,10 @@ United Arab Emirates,Dubai,Abdalla Alowais Advocates & Legal Consultants,https:/
 United Arab Emirates,Dubai,Abdelaziz Al Zaabi Advocates & Legal Consultants,https://jurimatch.com/firms/abdelaziz-al-zaabi-advocates-legal-consultants,Real estate dispute; Insurance claim,,no,2026-12-03
 United Arab Emirates,Dubai,Abdelaziz Alhanaee Advocates & Legal Consultancy,https://jurimatch.com/firms/abdelaziz-alhanaee-advocates-legal-consultancy,Contract dispute; Employment claim; Unpaid invoice,,no,2026-12-03
 United Arab Emirates,Dubai,Abdelrahman Almaazmi Advocates & Legal Consultants,https://jurimatch.com/firms/abdelrahman-almaazmi-advocates-legal-consultants,Employment claim; Contract dispute; Personal injury; Fraud,,no,2026-12-03
-United Arab Emirates,Dubai,Abdulla Al Awadi Advocates & Legal Consultants,https://jurimatch.com/firms/abdulla-al-awadi-advocates-legal-consultants,Contract dispute; Employment claim; Real estate dispute,Success-based fees,yes,2026-12-03
+United Arab Emirates,Dubai,Abdulla Al Awadi Advocates & Legal Consultants,https://jurimatch.com/firms/abdulla-al-awadi-advocates-legal-consultants,Contract dispute; Employment claim; Real estate dispute,Success fee,yes,2026-12-03
 United Arab Emirates,Dubai,Abdulla Al Nuaimi Advocates & Legal Consultants,https://jurimatch.com/firms/abdulla-al-nuaimi-advocates-legal-consultants,Employment claim; Contract dispute; Real estate dispute,,no,2026-12-03
 United Arab Emirates,Dubai,Abdullah Alateibi Advocates & Legal Consultancy,https://jurimatch.com/firms/abdullah-alateibi-advocates-legal-consultancy,Contract dispute; Real estate dispute,,no,2026-12-03
-United Arab Emirates,Dubai,Abdullatif Al Hammadi Advocates & Legal Consultants,https://jurimatch.com/firms/abdullatif-al-hammadi-advocates-legal-consultants,Contract dispute; Unpaid invoice; Personal injury,Conditional fee agreement (CFA); Success-based fees,yes,2026-12-03
+United Arab Emirates,Dubai,Abdullatif Al Hammadi Advocates & Legal Consultants,https://jurimatch.com/firms/abdullatif-al-hammadi-advocates-legal-consultants,Contract dispute; Unpaid invoice; Personal injury,Conditional fee agreement (CFA); Success fee,yes,2026-12-03
 United Arab Emirates,Dubai,ADG Legal,https://jurimatch.com/firms/adg-legal,Contract dispute; Employment claim,Contingency fee,yes,2026-12-03
 United Arab Emirates,Dubai,Adv. Aji Kuriakose Law Firm,https://jurimatch.com/firms/adv-aji-kuriakose-law-firm,Employment claim; Real estate dispute; Personal injury,,no,2026-12-03
 United Arab Emirates,Dubai,Advocate Suhail Rana,https://jurimatch.com/firms/advocate-suhail-rana,Employment claim; Contract dispute; Real estate dispute; Unpaid invoice,,no,2026-12-03
@@ -7809,7 +7809,7 @@ United Arab Emirates,Dubai,Hassan Al Reyami & Muhyealdeen International Legal Co
 United Arab Emirates,Dubai,Hessa Al Hammadi Advocates & Legal Consultants,https://jurimatch.com/firms/hessa-al-hammadi-advocates-legal-consultants,Contract dispute; Real estate dispute; Employment claim; Unpaid invoice,,no,2026-12-03
 United Arab Emirates,Dubai,HHS Lawyers & Legal Consultants,https://jurimatch.com/firms/hhs-lawyers-legal-consultants,Real estate dispute; Contract dispute; Insurance claim; Employment claim,"No win, no fee",yes,2026-12-03
 United Arab Emirates,Dubai,HK Advocates,https://jurimatch.com/firms/hk-advocates,Contract dispute; Real estate dispute; Unpaid invoice; Employment claim,,no,2026-12-03
-United Arab Emirates,Dubai,Horizons & Co Law Firm,https://jurimatch.com/firms/horizons-co-law-firm,Contract dispute; Employment claim,Success-based fees; Hybrid (fixed fee plus success fee); Fixed fees,yes,2026-12-03
+United Arab Emirates,Dubai,Horizons & Co Law Firm,https://jurimatch.com/firms/horizons-co-law-firm,Contract dispute; Employment claim,Success fee; Hybrid (fixed fee plus success fee); Fixed fees,yes,2026-12-03
 United Arab Emirates,Dubai,HT Lawyers,https://jurimatch.com/firms/ht-lawyers,Employment claim; Contract dispute; Fraud; Unpaid invoice,,no,2026-12-03
 United Arab Emirates,Dubai,Husain Al Ali Advocates & Legal Consultants,https://jurimatch.com/firms/husain-al-ali-advocates-legal-consultants,Employment claim; Medical negligence; Contract dispute,,no,2026-12-03
 United Arab Emirates,Dubai,Ibrahim Al Banna Advocates & Legal Consultants,https://jurimatch.com/firms/ibrahim-al-banna-advocates-legal-consultants,Unpaid invoice; Employment claim; Insurance claim; Contract dispute; Real estate dispute,,no,2026-12-03
