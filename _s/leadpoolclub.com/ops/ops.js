@@ -5,11 +5,11 @@ import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
+  ? { by: 'quién', action: 'acción', target: 'sobre', detail: 'detalle', month: 'mes', currency: 'moneda', network_sales: 'ventas de la red', volume: 'volumen', commission: 'comisión', shared_2pct: '2 % a quien compartió', health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
   : { card: 'card', companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
 
 const S = { tab: 'today' };
-const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')]];
+const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')], ['audit', t('Activity log', 'Registro')]];
 const body = $('#body');
 
 function tabs() {
@@ -22,6 +22,7 @@ async function guard(fn) {
   body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
   try { await fn(); } catch (e) { body.innerHTML = `<div class="card"><p class="errmsg">${esc(e.message)}</p><p class="mut">${t('This console is only for LeadPool admins.', 'Esta consola es solo para administradores de LeadPool.')}</p></div>`; }
 }
+const audit = (action, target, detail) => rpc('lp_admin_log', { p_action: action, p_target: String(target || ''), p_detail: detail || null }).catch(() => null);
 const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
 const cap = (z) => String(z).charAt(0).toUpperCase() + String(z).slice(1);
 
@@ -74,6 +75,7 @@ async function companies() {
     try {
       const n = Number($('#n').value) || null;
       const r = await rpc('lp_release_batch', { p_org: $('#org').value, p_n: n, p_force: $('#force').checked });
+      audit('release_batch', $('#org').selectedOptions[0] ? $('#org').selectedOptions[0].textContent : $('#org').value, { asked: n, force: $('#force').checked, released: r.released || 0, reason: r.reason || null });
       $('#relmsg').innerHTML = r.released ? `<span class="okmsg">${nf(r.released)} ${t('leads released (zones', 'leads soltados (zonas')} ${esc((r.zones || []).join(', '))}).</span> <button class="btn sm" data-exp="${r.batch_id}">${t('Download CSV', 'Descargar CSV')}</button>` : `<span class="errmsg">${t('Nothing released', 'No se soltó nada')}: ${esc(r.reason || t('no matching leads', 'no hay leads que encajen'))}</span>`;
     } catch (e) { $('#relmsg').innerHTML = `<span class="errmsg">${esc(e.message)}</span>`; }
     $('#rel').disabled = false;
@@ -118,7 +120,7 @@ function orgCard(i) {
   d.querySelector('[data-x]').onclick = () => d.close(); d.addEventListener('close', () => d.remove()); d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
   d.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault(); const note = d.querySelector('[name=n]').value.trim(), tags = d.querySelector('[name=g]').value.split(',').map((x) => x.trim()).filter(Boolean).slice(0, 10);
-    try { await rpc('lp_admin_set_org_note', { p_org: o.id, p_note: note, p_tags: tags.length ? tags : null }); S.notes[o.id] = { note, tags, at: new Date().toISOString() }; d.close(); show(); }
+    try { await rpc('lp_admin_set_org_note', { p_org: o.id, p_note: note, p_tags: tags.length ? tags : null }); audit('company_note', o.name, { tags }); S.notes[o.id] = { note, tags, at: new Date().toISOString() }; d.close(); show(); }
     catch (err) { alert(err.message); }
   });
   d.showModal ? d.showModal() : d.setAttribute('open', '');
@@ -130,7 +132,7 @@ body.addEventListener('click', async (e) => {
   const x = e.target.closest('[data-exp]');
   if (x) {
     x.disabled = true;
-    try { const rows = await rpc('lp_admin_batch_export', { p_batch: x.dataset.exp }); csv(rows.map((r) => ({ ...r, interests: JSON.stringify(r.interests) })), 'leadpool-batch-' + x.dataset.exp.slice(0, 8) + '.csv'); }
+    try { const rows = await rpc('lp_admin_batch_export', { p_batch: x.dataset.exp }); audit('export_batch', x.dataset.exp, { rows: rows.length }); csv(rows.map((r) => ({ ...r, interests: JSON.stringify(r.interests) })), 'leadpool-batch-' + x.dataset.exp.slice(0, 8) + '.csv'); }
     catch (err) { alert(err.message); }
     x.disabled = false;
   }
@@ -142,12 +144,12 @@ async function leads() {
     const v = $('#q').value.trim(); if (v.length < 3) return;
     $('#res').innerHTML = `<p class="mut">${t('Searching…', 'Buscando…')}</p>`;
     try {
-      const r = await rpc('lp_admin_lead_search', { p_q: v });
+      const r = await rpc('lp_admin_lead_search', { p_q: v }); audit('lead_search', v.includes('@') ? v.replace(/^(.).*(@.*)$/, '$1***$2') : v.slice(0, 2) + '***', { results: r.length });
       $('#res').innerHTML = r.length ? r.map((p) => `<div class="card"><h2>${esc(p.full_name || p.email)}</h2>
         <p>${esc(p.email)} · ${esc(p.country || '-')} · ${esc(p.language || '-')} · ${t('source', 'origen')} ${esc(p.source)} ${p.opted_out ? `<span class="pill r">${t('opted out', 'baja')}</span>` : ''} ${p.archived_reason ? '<span class="pill o">' + esc(p.archived_reason) + '</span>' : ''}</p>
         <p>${t('Score', 'Nota')} <b>${p.intent_score}</b> · ${t('ready to buy', 'a punto de comprar')} <b>${p.ready_score}</b> · ${t('zones', 'zonas')} ${Object.entries(p.interests || {}).map(([zn, s]) => `<span class="pill">${esc(zn)} ${s}</span>`).join(' ')}</p>
-        <h2 style="margin-top:12px">${t('Delivered to', 'Entregado a')}</h2>${table(p.deliveries || [])}
-        <h2 style="margin-top:12px">${t('Signals', 'Señales')}</h2>${table(p.signals || [])}</div>`).join('') : `<p class="mut">${t('No lead found.', 'No se encontró ningún lead.')}</p>`;
+        ${hist(p)}        <details><summary>${t('Tables', 'Tablas')}</summary><h2 style="margin-top:12px">${t('Delivered to', 'Entregado a')}</h2>${table(p.deliveries || [])}
+        <h2 style="margin-top:12px">${t('Signals', 'Señales')}</h2>${table(p.signals || [])}</details></div>`).join('') : `<p class="mut">${t('No lead found.', 'No se encontró ningún lead.')}</p>`;
     } catch (e) { $('#res').innerHTML = `<p class="errmsg">${esc(e.message)}</p>`; }
   };
   $('#go').onclick = go; $('#q').onkeydown = (e) => { if (e.key === 'Enter') go(); };
@@ -158,7 +160,25 @@ async function money() {
   const arr = (x) => (Array.isArray(x) ? x : x ? [x] : []);
   body.innerHTML = `<div class="card"><h2>${t('Revenue', 'Ingresos')}</h2>${rev ? table(Array.isArray(rev) ? rev : Object.entries(rev).map(([k, v]) => ({ item: cap(String(k).replace(/_/g, ' ')), value: v }))) : '<p class="mut">-</p>'}</div>
     <div class="card"><h2>${t('Commissions to collect', 'Comisiones por cobrar')}</h2>${table(arr(q))}<p class="mut">${t('Reminders go out automatically (lp-billing, every hour).', 'Los recordatorios salen solos (lp-billing, cada hora).')}</p></div>
+    <div class="card"><h2>${t('Commissions by month', 'Comisiones por mes')}</h2>${table(byMonth(arr(sales)))}<p class="row"><button class="btn" id="mcsv" type="button">${t('Download for the accountant (CSV)', 'Descargar para el contable (CSV)')}</button></p><p class="mut">${t('Network sales only pay commission. Rate from each sale, 5 % if empty. Cancelled sales are left out.', 'Solo las ventas de la red pagan comisión. Tasa de cada venta, 5 % si está vacía. Las ventas canceladas quedan fuera.')}</p></div>
     <div class="card"><h2>${t('Sales', 'Ventas')}</h2>${table(arr(sales))}</div>`;
+  $('#mcsv').onclick = () => { const m = byMonth(arr(sales)); if (!m.length) return; csv(m, 'leadpool-commissions-by-month-' + new Date().toISOString().slice(0, 10) + '.csv'); audit('export_commissions', 'by_month', { months: m.length }); };
+}
+function byMonth(sales) {
+  const g = {};
+  sales.filter((x) => !/cancel/i.test(x.status || '')).forEach((x) => { const mo = String(x.sold_at || x.created_at || '').slice(0, 7) || '-', cur = x.currency || 'EUR', k = mo + ' ' + cur;
+    const r = g[k] || (g[k] = { month: mo, currency: cur, sales: 0, network_sales: 0, volume: 0, commission: 0, shared_2pct: 0 });
+    const price = Number(x.price || 0), rate = x.commission_rate == null ? 0.05 : Number(x.commission_rate) > 1 ? Number(x.commission_rate) / 100 : Number(x.commission_rate);
+    r.sales++; r.volume += price; if (x.from_network) { r.network_sales++; r.commission += Math.round(price * rate); if (x.shared_by_org) r.shared_2pct += Math.round(price * 0.02); } });
+  return Object.values(g).sort((a, b) => b.month.localeCompare(a.month));
+}
+function hist(p) {
+  const ev = [];
+  (p.deliveries || []).forEach((d) => ev.push([d.at, t('Delivered to ', 'Entregado a ') + (d.org || '-'), d.status ? t('status: ', 'estado: ') + d.status : '', 0]));
+  (p.signals || []).forEach((x) => ev.push([x.at, x.kind, (x.zone || '') + (x.w != null ? ' · ' + t('weight ', 'peso ') + x.w : ''), 1]));
+  if (!ev.length) return `<p class="mut">${t('No history yet.', 'Aún sin historial.')}</p>`;
+  ev.sort((a, b) => String(b[0]).localeCompare(String(a[0])));
+  return `<h2 style="margin-top:12px">${t('History', 'Historial')}</h2><ul class="lpx-tln">${ev.slice(0, 40).map((e) => `<li class="${e[3] ? '' : 'h'}">${esc(e[1])}${e[2] ? ' <span class="mut">' + esc(e[2]) + '</span>' : ''}<small>${e[0] ? esc(new Date(e[0]).toLocaleString()) : '-'}</small></li>`).join('')}</ul>`;
 }
 
 async function signals() {
@@ -188,7 +208,7 @@ async function settings() {
   body.onclick = async (e) => {
     const s = e.target.closest('[data-save]'); if (!s) return;
     const k = s.dataset.save, v = body.querySelector(`input[data-k="${k}"]`).value.trim();
-    try { await rpc('lp_admin_set_setting', { p_key: k, p_value: v }); $('#sm').innerHTML = `<span class="okmsg">${t('Saved', 'Guardado')}: ${esc((LAB[k] || [k])[0])} = ${esc(v)}</span>`; }
+    try { await rpc('lp_admin_set_setting', { p_key: k, p_value: v }); audit('set_setting', k, { value: v }); $('#sm').innerHTML = `<span class="okmsg">${t('Saved', 'Guardado')}: ${esc((LAB[k] || [k])[0])} = ${esc(v)}</span>`; }
     catch (err) { $('#sm').innerHTML = `<span class="errmsg">${esc(err.message)}</span>`; }
   };
 }
@@ -237,7 +257,11 @@ document.addEventListener('keydown', (e) => {
 });
 function pres(on) { document.body.classList.toggle('ops-pres', on); try { localStorage.setItem('ops-pres', on ? '1' : '0'); } catch (x) { /* */ } const b = $('#pres'); if (b) { b.textContent = on ? t('Presentation on', 'Presentación activada') : t('Presentation mode', 'Modo presentación'); b.setAttribute('aria-pressed', on ? 'true' : 'false'); } }
 
-const VIEWS = { today, network, companies, leads, money, signals, alerts, settings };
+async function auditView() {
+  const r = await rpc('lp_admin_audit_list', { p_limit: 300 });
+  body.innerHTML = `<div class="card"><h2>${t('What admins did', 'Qué hicieron los admins')}</h2><p class="mut">${t('Batches released, settings changed, exports and searches, with who and when. Nothing here can be edited or deleted from the console.', 'Tandas soltadas, ajustes cambiados, exportaciones y búsquedas, con quién y cuándo. Desde la consola no se puede editar ni borrar nada de aquí.')}</p>${table((r || []).map((x) => ({ at: x.at, by: x.by_email, action: x.action, target: x.target, detail: x.detail ? JSON.stringify(x.detail) : '' })), ['at', 'by', 'action', 'target', 'detail'], { at: (v) => new Date(v).toLocaleString() })}</div>`;
+}
+const VIEWS = { audit: auditView, today, network, companies, leads, money, signals, alerts, settings };
 function show() { body.onclick = null; guard(VIEWS[S.tab]); }
 
 (async () => {
@@ -252,6 +276,6 @@ function show() { body.onclick = null; guard(VIEWS[S.tab]); }
   const row = $('#who') && $('#who').parentNode;
   if (row && !$('#pres')) { const pb = document.createElement('button'); pb.className = 'btn sm'; pb.id = 'pres'; pb.type = 'button'; pb.title = t('Hides names, emails and phones (key P)', 'Oculta nombres, emails y teléfonos (tecla P)'); pb.onclick = () => pres(!document.body.classList.contains('ops-pres')); row.insertBefore(pb, row.firstChild.nextSibling); }
   let pr = false; try { pr = localStorage.getItem('ops-pres') === '1'; } catch (x) { /* */ } pres(pr);
-  if (!$('#ops-css')) { const c = document.createElement('style'); c.id = 'ops-css'; c.textContent = '.ops-fn{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.ops-fn div{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.ops-fn b{display:block;font:700 20px/1.1 "Inter Tight",Inter,sans-serif}.ops-fn span{font-size:12.5px;color:var(--mut)}.ops-fn em{display:block;font-style:normal;font-size:12px;color:#0b6bd3;font-weight:600}.ops-u{list-style:none;margin:0;padding:0}.ops-u li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.ops-u li b{font:700 22px/1 "Inter Tight",Inter,sans-serif;min-width:44px}.ops-u li .btn{margin-left:auto}.ops-d{display:block;font-size:12.5px;margin-top:4px;color:var(--mut)}.ops-d.up{color:#13805a}.ops-d.dn{color:#b42318}body.ops-pres td[data-key="email"],body.ops-pres td[data-key="phone"],body.ops-pres td[data-key="full name"],body.ops-pres td[data-key="name"],body.ops-pres #who,body.ops-pres .ops-today .mut{filter:blur(6px);user-select:none}body.ops-pres .tab[data-k=leads]{display:none}'; document.head.appendChild(c); }
+  if (!$('#ops-css')) { const c = document.createElement('style'); c.id = 'ops-css'; c.textContent = '.lpx-tln{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--line)}.lpx-tln li{position:relative;margin:0 0 12px;font-size:14px}.lpx-tln li:before{content:"";position:absolute;left:-22px;top:5px;width:10px;height:10px;border-radius:50%;background:#0ea5e9}.lpx-tln li.h:before{background:#f2661b}.lpx-tln small{display:block;color:var(--mut);font-size:12.5px}.ops-fn{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.ops-fn div{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.ops-fn b{display:block;font:700 20px/1.1 "Inter Tight",Inter,sans-serif}.ops-fn span{font-size:12.5px;color:var(--mut)}.ops-fn em{display:block;font-style:normal;font-size:12px;color:#0b6bd3;font-weight:600}.ops-u{list-style:none;margin:0;padding:0}.ops-u li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.ops-u li b{font:700 22px/1 "Inter Tight",Inter,sans-serif;min-width:44px}.ops-u li .btn{margin-left:auto}.ops-d{display:block;font-size:12.5px;margin-top:4px;color:var(--mut)}.ops-d.up{color:#13805a}.ops-d.dn{color:#b42318}body.ops-pres td[data-key="email"],body.ops-pres td[data-key="phone"],body.ops-pres td[data-key="full name"],body.ops-pres td[data-key="name"],body.ops-pres #who,body.ops-pres .ops-today .mut{filter:blur(6px);user-select:none}body.ops-pres .tab[data-k=leads]{display:none}'; document.head.appendChild(c); }
   tabs(); show();
 })();
