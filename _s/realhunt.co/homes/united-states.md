@@ -1,36 +1,36 @@
-Title: Houses for sale in the United States (148, from €30,090)
+Title: Houses for sale in the United States (150, from €30,090)
 URL: https://realhunt.co/homes/united-states
 Updated: 2026-12-14
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in the United States
 
-List last changed 13 December 2026. Jump to the homes
+List last changed 14 December 2026. Jump to the homes
 
-148 homes from €30,090 median €218,100
+150 homes from €30,090 median €215,980
 
 ### Three picks from this list
 
-- [Best score€150,535Move-in ready remodeled house with fireplace and wraparound porchCleveland, Ohio255 m² · 3 bed · €590/m² · 15 days on RealHunt](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k)
-- [CheapestNew€30,090Move-in-ready 3-bedroom house with a private backyard in Johnstown11th Ward, Pennsylvania134 m² · 3 bed · €225/m² · 7 days on RealHunt](https://realhunt.co/deal/us-johnstown-house-30k-dnjt)
-- [Most space for the moneyNew€41,6634,630 sq ft three-level house near downtown GoldsboroGoldsboro, North Carolina430 m² · 4 bed · €97/m² · 7 days on RealHunt](https://realhunt.co/deal/us-goldsboro-house-42k-oh1q)
+- [Best score€150,535Move-in ready remodeled house with fireplace and wraparound porchCleveland, Ohio255 m² · 3 bed · €590/m² · 16 days on RealHunt](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k)
+- [CheapestNew€30,090Move-in-ready 3-bedroom house with a private backyard in Johnstown11th Ward, Pennsylvania134 m² · 3 bed · €225/m² · 8 days on RealHunt](https://realhunt.co/deal/us-johnstown-house-30k-dnjt)
+- [Most space for the moneyNew€41,6634,630 sq ft three-level house near downtown GoldsboroGoldsboro, North Carolina430 m² · 4 bed · €97/m² · 8 days on RealHunt](https://realhunt.co/deal/us-goldsboro-house-42k-oh1q)
 
-RealHunt lists 148 houses for sale in the United States today, priced from €30,090 to €1,007,610. The cheapest costs €30,090: [Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt), in 11th Ward (134 m², 3 bedrooms). The median price is €218,100 (€1,568/m²), against €105,000 (€923/m²) for the 1764 homes on RealHunt in 39 countries.
+RealHunt lists 150 houses for sale in the United States today, priced from €30,090 to €1,007,610. The cheapest costs €30,090: [Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt), in 11th Ward (134 m², 3 bedrooms). The median price is €215,980 (€1,560/m²), against €105,000 (€918/m²) for the 1773 homes on RealHunt in 39 countries.
 
 Homes
-148
+150
 
 From
 [€30,090](https://realhunt.co/deal/us-johnstown-house-30k-dnjt)
 
 Median price
-€218,100
+€215,980
 
 Median per m²
-€1,568/m²
+€1,560/m²
 
 Median size
-149 m²
+150 m²
 
 Top score
 95
@@ -41,50 +41,50 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of 13 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 14 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
-### The 30 best of 148, by score
+### The 30 best of 150, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/united-states/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=United+States)
 
-- [Score 95€150,535Move-in ready remodeled house with fireplace and wraparound porchCleveland, Ohio255 m² · 3 bed · €590/m² · 15 days on RealHuntThis move-in ready house has been remodeled and updated throughout.](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k)
-- [Score 94New€46,2923-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in ShreveportSunset Acres, Louisiana198 m² · 3 bed · €234/m² · 7 days on RealHuntA spacious 1940 house of 2,135 sq ft (about 198 m²) with 3 bedrooms and 2 bathrooms on nearly 1.5 acres in Sunset Acres, Shreveport, with a living…](https://realhunt.co/deal/us-shreveport-house-46k-f4n0)
-- [Score 94New€62,957Well-kept 4-bedroom house with a granite kitchen, mountain views and 3-car garageEbensburg Road, Pennsylvania188 m² · 4 bed · €335/m² · 7 days on RealHuntA meticulously maintained house of 2,026 sq ft (about 188 m²) with 4 bedrooms and 2 bathrooms on Ebensburg Road, Johnstown, with an updated eat-in…](https://realhunt.co/deal/us-johnstown-house-63k-pfez)
-- [Score 93New€55,5491941 brick house with 5 bedrooms and stained-glass windows in JohnstownMaple Avenue, Pennsylvania242 m² · 5 bed · €230/m² · 7 days on RealHuntA spacious 1941 brick house of 2,600 sq ft (about 242 m²) with 5 bedrooms and 3 bathrooms on Maple Avenue, Johnstown, with stained-glass windows…](https://realhunt.co/deal/us-johnstown-house-56k-cpjt)
-- [Score 93New€46,1994-bedroom house with a fireplace in Oak Forest, JacksonOak Forest, Mississippi167 m² · 4 bed · €277/m² · 7 days on RealHuntA 1960 house of 1,794 sq ft (about 167 m²) with 4 bedrooms and 2 bathrooms in Oak Forest, Jackson, with a living room, a kitchen with white…](https://realhunt.co/deal/us-jackson-house-46k-13hg)
-- [Score 93New€50,9214-bedroom ranch house with a fireplace on half an acre in JacksonOakwood, Mississippi175 m² · 4 bed · €291/m² · 7 days on RealHuntA 1972 single-storey house of 1,885 sq ft (about 175 m²) with 4 bedrooms and 3.5 bathrooms on 0.55 acres in Oakwood, Jackson, with a living room…](https://realhunt.co/deal/us-jackson-house-51k-6nh0)
-- [Score 93New€41,2001940 Craftsman bungalow with a garage apartment in ShreveportHighland Stoner Hill, Louisiana189 m² · 3 bed · €218/m² · 7 days on RealHuntA 1940 Craftsman bungalow of 2,032 sq ft (about 189 m²) including a garage apartment, with 3 bedrooms and 2 bathrooms in the Highland Stoner Hill…](https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd)
-- [Score 93New€46,292Spacious 4-bedroom house with two offices and a porch in ShreveportSwanyea, Louisiana211 m² · 4 bed · €219/m² · 7 days on RealHuntA 1953 single-family house of 2,272 sq ft (about 211 m²) with 4 bedrooms, 2.5 bathrooms and two extra office rooms in Swanyea, Shreveport, with a…](https://realhunt.co/deal/us-shreveport-house-46k-wney)
-- [Score 93New€30,090Move-in-ready 3-bedroom house with a private backyard in Johnstown11th Ward, Pennsylvania134 m² · 3 bed · €225/m² · 7 days on RealHuntA move-in-ready 3-bedroom, 1-bathroom house of 1,440 sq ft (about 134 m²) in the 11th Ward of Johnstown, with a spacious living room, a separate…](https://realhunt.co/deal/us-johnstown-house-30k-dnjt)
-- [Score 93New€50,9214-bedroom house with a new roof and fenced yardJohnstown, Pennsylvania209 m² · 4 bed · €244/m² · 7 days on RealHuntA spacious 4-bedroom, 2-bathroom house of 2,254 sq ft (about 209 m²) in Johnstown with a kitchen, dining room, living room, full bathroom and 2…](https://realhunt.co/deal/us-johnstown-house-51k-zrnh)
-- [Score 93New€60,0875-bedroom house with updated finishes and a basementDecatur, Illinois253 m² · 5 bed · €237/m² · 7 days on RealHuntA 1944 house of 2,725 sq ft (about 253 m²) with 5 bedrooms and 3 bathrooms on N Church Street in Decatur, zoned for both residential and…](https://realhunt.co/deal/us-decatur-house-60k-ghdu)
-- [Score 93€118,824Move-in ready 3-bedroom house with fireplace, terrace and garageDayton, Ohio128 m² · 3 bed · €928/m² · 15 days on RealHuntThis move-in ready house has three bedrooms and one bathroom across 128 m2 of living space.](https://realhunt.co/deal/us-dayton-ready-house-fireplace-garage-119k)
-- [Score 93€68,751House with large yard, stained glass and workshopConneautville, Pennsylvania140 m² · 3 bed · €491/m² · 15 days on RealHuntThis 3-bedroom house with 1 bathroom has 140 m2 of living space on 20,042 sq ft of land in Conneautville.](https://realhunt.co/deal/us-conneautville-stained-glass-woodwork-yard-house-69k)
-- [Score 93€223,300Renovated 1889 Victorian with a deep front porchLynchburg, Virginia289 m² · 3 bed · €773/m² · 23 days on RealHuntAsking US$245,000 (about €223,300) for a renovated 1889 Victorian of about 289 m² in Lynchburg, a historic city on the James River at the foot of…](https://realhunt.co/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k)
-- [Score 92New€60,1801915 row house with an updated kitchen, deck and basement in BaltimoreGilmor Street, Maryland167 m² · 2 bed · €360/m² · 7 days on RealHuntA 1915 Baltimore row house of 1,800 sq ft (about 167 m²) with 2 large bedrooms with high ceilings and 2 full bathrooms on S Gilmor Street, with a…](https://realhunt.co/deal/us-baltimore-townhouse-60k-vxmt)
-- [Score 92New€45,3663-bedroom house with a fenced yard and detached garageAltoona, Pennsylvania181 m² · 3 bed · €251/m² · 7 days on RealHuntA 1920 house of 1,950 sq ft (about 181 m²) with 3 bedrooms, a full bathroom and a half bathroom in the basement on 14th Street in Altoona, with a…](https://realhunt.co/deal/us-altoona-house-45k-surc)
-- [Score 92New€48,6074-bedroom house with hardwood floors and a fenced yard in JacksonNelson Place, Mississippi156 m² · 4 bed · €312/m² · 7 days on RealHuntA 1955 house of 1,680 sq ft (about 156 m²) with 4 bedrooms and 2 bathrooms in Nelson Place, Jackson, with natural hardwood floors, new laminate in…](https://realhunt.co/deal/us-jackson-house-49k-3jt8)
-- [Score 92New€36,9414-bedroom house with a large backyardLake Charles, Louisiana158 m² · 4 bed · €234/m² · 7 days on RealHuntA 1965 house of 1,700 sq ft (about 158 m²) with 4 bedrooms and 2 bathrooms on 14th Street in Lake Charles, with a spacious interior and a large…](https://realhunt.co/deal/us-lake-charles-house-37k-n5ch)
-- [Score 92New€64,809Brick 3-bedroom house with a courtyard and two-car garage on nearly an acrePayne Street, Louisiana191 m² · 3 bed · €339/m² · 7 days on RealHuntA spacious 1960 brick house of 2,055 sq ft (about 191 m²) with 3 bedrooms, 2 bathrooms, an office, a formal living room and a large den on a…](https://realhunt.co/deal/us-alexandria-house-65k-fw5w)
-- [Score 92New€45,3661920 4-bedroom house with original hardwood floors in Alexandria's Garden DistrictGarden District, Louisiana185 m² · 4 bed · €245/m² · 7 days on RealHuntA 1920 house of about 1,995 sq ft (about 185 m²) with 4 bedrooms and 2 bathrooms in Alexandria's historic Garden District, with beautiful original…](https://realhunt.co/deal/us-alexandria-house-45k-j961)
-- [Score 92New€36,9411923 Colonial with 4 bedrooms, a fireplace and a balcony in DetroitMidwest, Michigan151 m² · 4 bed · €245/m² · 7 days on RealHuntA 1923 Colonial-style house of 1,620 sq ft (about 151 m²) with 4 bedrooms, 2 full bathrooms and a half bathroom in Detroit's Midwest…](https://realhunt.co/deal/us-detroit-house-37k-zip0)
-- [Score 92New€40,7371920 house with bay windows, a balcony and attic spaceAltoona, Pennsylvania188 m² · 3 bed · €217/m² · 7 days on RealHuntA 1920 house of 2,020 sq ft (about 188 m²) with 3 bedrooms and a bathroom on 5th Avenue in Altoona, with bay windows on the first and second…](https://realhunt.co/deal/us-altoona-house-41k-kcnj)
-- [Score 92New€32,404Two-storey 3-bedroom house with a covered balcony near downtown ShreveportBeverly Hills, Louisiana143 m² · 3 bed · €227/m² · 7 days on RealHuntA charming two-storey 1935 house of 1,540 sq ft (about 143 m²) in Shreveport's Beverly Hills neighbourhood, with a covered balcony, a spacious…](https://realhunt.co/deal/us-shreveport-house-32k-mu5y)
-- [Score 91€153,900The historic Savage House: a white Victorian with a gingerbread porchScotland Neck, North Carolina199 m² · 3 bed · €773/m² · 58 days on RealHuntStep into the charm of the historic Savage House, a beautiful 1900 Victorian in Scotland Neck, North Carolina: 2,143 sq ft (199 m²) with three…](https://realhunt.co/deal/us-north-carolina-victorian-170k)
-- [Score 91New€69,4383-bedroom house with a newer roof, HVAC and wiring in Lake Charles2nd Street, Louisiana201 m² · 3 bed · €345/m² · 7 days on RealHuntA 1951 house of 2,165 sq ft (about 201 m²) with 3 bedrooms and 2 bathrooms on 2nd Street in Lake Charles, with large rooms, a spacious main suite…](https://realhunt.co/deal/us-lake-charles-house-69k-h6r4)
-- [Score 91New€42,5891890 two-storey house with a porch to update in ElmiraStandish Street, New York189 m² · 3 bed · €225/m² · 7 days on RealHuntAn 1890 two-storey house of 2,032 sq ft (about 189 m²) with 3 bedrooms and a bathroom on Standish Street, Elmira, a project for a buyer who wants…](https://realhunt.co/deal/us-elmira-house-43k-lz8y)
-- [Score 91New€120,0554-bedroom house with a sunroom, fireplace, covered patio and garageBinghamton, New York243 m² · 4 bed · €494/m² · Added todayA 4-bedroom, 2-bathroom house of 2,621 sq ft (about 244 m²) built in 1935 in Binghamton, New York.](https://realhunt.co/deal/us-binghamton-house-120k-lxnk)
-- [Score 91New€59,624Updated, move-in-ready 3-bedroom house with a garage in Evansville3rd Avenue, Indiana176 m² · 3 bed · €339/m² · 7 days on RealHuntAn updated, move-in-ready house of 1,896 sq ft (about 176 m²) with 3 bedrooms and a bathroom on N 3rd Avenue, Evansville, with a main-floor…](https://realhunt.co/deal/us-evansville-house-60k-whcl)
-- [Score 91New€41,6634-bedroom house with a gated, fenced lot and covered parking in ShreveportHillcrest, Louisiana171 m² · 4 bed · €244/m² · 7 days on RealHuntA 1968 house of 1,843 sq ft (about 171 m²) with 4 bedrooms and 2 bathrooms in Hillcrest, Shreveport, with several living areas, a large kitchen…](https://realhunt.co/deal/us-shreveport-house-42k-cwia)
-- [Score 91New€115,527All-brick 1939 house with two fireplaces, a three-season room and two garages on 0.64 acresSaginaw, Michigan221 m² · 4 bed · €523/m² · Added todayA charming all-brick house built in 1939 in Saginaw, Michigan, with 2,375 sq ft (about 221 m²), 4 bedrooms and 3 bathrooms on a 0.64-acre lot.](https://realhunt.co/deal/us-saginaw-house-116k-joex)
+- [Score 95€150,535Move-in ready remodeled house with fireplace and wraparound porchCleveland, Ohio255 m² · 3 bed · €590/m² · 16 days on RealHuntThis move-in ready house has been remodeled and updated throughout.](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k)
+- [Score 94New€46,2923-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in ShreveportSunset Acres, Louisiana198 m² · 3 bed · €234/m² · 8 days on RealHuntA spacious 1940 house of 2,135 sq ft (about 198 m²) with 3 bedrooms and 2 bathrooms on nearly 1.5 acres in Sunset Acres, Shreveport, with a living…](https://realhunt.co/deal/us-shreveport-house-46k-f4n0)
+- [Score 94New€62,957Well-kept 4-bedroom house with a granite kitchen, mountain views and 3-car garageEbensburg Road, Pennsylvania188 m² · 4 bed · €335/m² · 8 days on RealHuntA meticulously maintained house of 2,026 sq ft (about 188 m²) with 4 bedrooms and 2 bathrooms on Ebensburg Road, Johnstown, with an updated eat-in…](https://realhunt.co/deal/us-johnstown-house-63k-pfez)
+- [Score 93New€55,5491941 brick house with 5 bedrooms and stained-glass windows in JohnstownMaple Avenue, Pennsylvania242 m² · 5 bed · €230/m² · 8 days on RealHuntA spacious 1941 brick house of 2,600 sq ft (about 242 m²) with 5 bedrooms and 3 bathrooms on Maple Avenue, Johnstown, with stained-glass windows…](https://realhunt.co/deal/us-johnstown-house-56k-cpjt)
+- [Score 93New€46,1994-bedroom house with a fireplace in Oak Forest, JacksonOak Forest, Mississippi167 m² · 4 bed · €277/m² · 8 days on RealHuntA 1960 house of 1,794 sq ft (about 167 m²) with 4 bedrooms and 2 bathrooms in Oak Forest, Jackson, with a living room, a kitchen with white…](https://realhunt.co/deal/us-jackson-house-46k-13hg)
+- [Score 93New€50,9214-bedroom ranch house with a fireplace on half an acre in JacksonOakwood, Mississippi175 m² · 4 bed · €291/m² · 8 days on RealHuntA 1972 single-storey house of 1,885 sq ft (about 175 m²) with 4 bedrooms and 3.5 bathrooms on 0.55 acres in Oakwood, Jackson, with a living room…](https://realhunt.co/deal/us-jackson-house-51k-6nh0)
+- [Score 93New€41,2001940 Craftsman bungalow with a garage apartment in ShreveportHighland Stoner Hill, Louisiana189 m² · 3 bed · €218/m² · 8 days on RealHuntA 1940 Craftsman bungalow of 2,032 sq ft (about 189 m²) including a garage apartment, with 3 bedrooms and 2 bathrooms in the Highland Stoner Hill…](https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd)
+- [Score 93New€124,6773-bedroom house with two sunrooms, a pond and a heated garageAlpena, Michigan249 m² · 3 bed · €501/m² · Added todayA well-loved 3-bedroom, 2-bathroom house in Alpena, Michigan, kept by the same family for 25 years: about 1,698 sq ft on the main floors plus a…](https://realhunt.co/deal/us-alpena-house-125k-iqyv)
+- [Score 93New€46,292Spacious 4-bedroom house with two offices and a porch in ShreveportSwanyea, Louisiana211 m² · 4 bed · €219/m² · 8 days on RealHuntA 1953 single-family house of 2,272 sq ft (about 211 m²) with 4 bedrooms, 2.5 bathrooms and two extra office rooms in Swanyea, Shreveport, with a…](https://realhunt.co/deal/us-shreveport-house-46k-wney)
+- [Score 93New€30,090Move-in-ready 3-bedroom house with a private backyard in Johnstown11th Ward, Pennsylvania134 m² · 3 bed · €225/m² · 8 days on RealHuntA move-in-ready 3-bedroom, 1-bathroom house of 1,440 sq ft (about 134 m²) in the 11th Ward of Johnstown, with a spacious living room, a separate…](https://realhunt.co/deal/us-johnstown-house-30k-dnjt)
+- [Score 93New€50,9214-bedroom house with a new roof and fenced yardJohnstown, Pennsylvania209 m² · 4 bed · €244/m² · 8 days on RealHuntA spacious 4-bedroom, 2-bathroom house of 2,254 sq ft (about 209 m²) in Johnstown with a kitchen, dining room, living room, full bathroom and 2…](https://realhunt.co/deal/us-johnstown-house-51k-zrnh)
+- [Score 93New€60,0875-bedroom house with updated finishes and a basementDecatur, Illinois253 m² · 5 bed · €237/m² · 8 days on RealHuntA 1944 house of 2,725 sq ft (about 253 m²) with 5 bedrooms and 3 bathrooms on N Church Street in Decatur, zoned for both residential and…](https://realhunt.co/deal/us-decatur-house-60k-ghdu)
+- [Score 93€118,824Move-in ready 3-bedroom house with fireplace, terrace and garageDayton, Ohio128 m² · 3 bed · €928/m² · 16 days on RealHuntThis move-in ready house has three bedrooms and one bathroom across 128 m2 of living space.](https://realhunt.co/deal/us-dayton-ready-house-fireplace-garage-119k)
+- [Score 93€68,751House with large yard, stained glass and workshopConneautville, Pennsylvania140 m² · 3 bed · €491/m² · 16 days on RealHuntThis 3-bedroom house with 1 bathroom has 140 m2 of living space on 20,042 sq ft of land in Conneautville.](https://realhunt.co/deal/us-conneautville-stained-glass-woodwork-yard-house-69k)
+- [Score 93€223,300Renovated 1889 Victorian with a deep front porchLynchburg, Virginia289 m² · 3 bed · €773/m² · 24 days on RealHuntAsking US$245,000 (about €223,300) for a renovated 1889 Victorian of about 289 m² in Lynchburg, a historic city on the James River at the foot of…](https://realhunt.co/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k)
+- [Score 92New€60,1801915 row house with an updated kitchen, deck and basement in BaltimoreGilmor Street, Maryland167 m² · 2 bed · €360/m² · 8 days on RealHuntA 1915 Baltimore row house of 1,800 sq ft (about 167 m²) with 2 large bedrooms with high ceilings and 2 full bathrooms on S Gilmor Street, with a…](https://realhunt.co/deal/us-baltimore-townhouse-60k-vxmt)
+- [Score 92New€45,3663-bedroom house with a fenced yard and detached garageAltoona, Pennsylvania181 m² · 3 bed · €251/m² · 8 days on RealHuntA 1920 house of 1,950 sq ft (about 181 m²) with 3 bedrooms, a full bathroom and a half bathroom in the basement on 14th Street in Altoona, with a…](https://realhunt.co/deal/us-altoona-house-45k-surc)
+- [Score 92New€48,6074-bedroom house with hardwood floors and a fenced yard in JacksonNelson Place, Mississippi156 m² · 4 bed · €312/m² · 8 days on RealHuntA 1955 house of 1,680 sq ft (about 156 m²) with 4 bedrooms and 2 bathrooms in Nelson Place, Jackson, with natural hardwood floors, new laminate in…](https://realhunt.co/deal/us-jackson-house-49k-3jt8)
+- [Score 92New€36,9414-bedroom house with a large backyardLake Charles, Louisiana158 m² · 4 bed · €234/m² · 8 days on RealHuntA 1965 house of 1,700 sq ft (about 158 m²) with 4 bedrooms and 2 bathrooms on 14th Street in Lake Charles, with a spacious interior and a large…](https://realhunt.co/deal/us-lake-charles-house-37k-n5ch)
+- [Score 92New€64,809Brick 3-bedroom house with a courtyard and two-car garage on nearly an acrePayne Street, Louisiana191 m² · 3 bed · €339/m² · 8 days on RealHuntA spacious 1960 brick house of 2,055 sq ft (about 191 m²) with 3 bedrooms, 2 bathrooms, an office, a formal living room and a large den on a…](https://realhunt.co/deal/us-alexandria-house-65k-fw5w)
+- [Score 92New€45,3661920 4-bedroom house with original hardwood floors in Alexandria's Garden DistrictGarden District, Louisiana185 m² · 4 bed · €245/m² · 8 days on RealHuntA 1920 house of about 1,995 sq ft (about 185 m²) with 4 bedrooms and 2 bathrooms in Alexandria's historic Garden District, with beautiful original…](https://realhunt.co/deal/us-alexandria-house-45k-j961)
+- [Score 92New€36,9411923 Colonial with 4 bedrooms, a fireplace and a balcony in DetroitMidwest, Michigan151 m² · 4 bed · €245/m² · 8 days on RealHuntA 1923 Colonial-style house of 1,620 sq ft (about 151 m²) with 4 bedrooms, 2 full bathrooms and a half bathroom in Detroit's Midwest…](https://realhunt.co/deal/us-detroit-house-37k-zip0)
+- [Score 92New€40,7371920 house with bay windows, a balcony and attic spaceAltoona, Pennsylvania188 m² · 3 bed · €217/m² · 8 days on RealHuntA 1920 house of 2,020 sq ft (about 188 m²) with 3 bedrooms and a bathroom on 5th Avenue in Altoona, with bay windows on the first and second…](https://realhunt.co/deal/us-altoona-house-41k-kcnj)
+- [Score 92New€32,404Two-storey 3-bedroom house with a covered balcony near downtown ShreveportBeverly Hills, Louisiana143 m² · 3 bed · €227/m² · 8 days on RealHuntA charming two-storey 1935 house of 1,540 sq ft (about 143 m²) in Shreveport's Beverly Hills neighbourhood, with a covered balcony, a spacious…](https://realhunt.co/deal/us-shreveport-house-32k-mu5y)
+- [Score 91€153,900The historic Savage House: a white Victorian with a gingerbread porchScotland Neck, North Carolina199 m² · 3 bed · €773/m² · 59 days on RealHuntStep into the charm of the historic Savage House, a beautiful 1900 Victorian in Scotland Neck, North Carolina: 2,143 sq ft (199 m²) with three…](https://realhunt.co/deal/us-north-carolina-victorian-170k)
+- [Score 91New€69,4383-bedroom house with a newer roof, HVAC and wiring in Lake Charles2nd Street, Louisiana201 m² · 3 bed · €345/m² · 8 days on RealHuntA 1951 house of 2,165 sq ft (about 201 m²) with 3 bedrooms and 2 bathrooms on 2nd Street in Lake Charles, with large rooms, a spacious main suite…](https://realhunt.co/deal/us-lake-charles-house-69k-h6r4)
+- [Score 91New€42,5891890 two-storey house with a porch to update in ElmiraStandish Street, New York189 m² · 3 bed · €225/m² · 8 days on RealHuntAn 1890 two-storey house of 2,032 sq ft (about 189 m²) with 3 bedrooms and a bathroom on Standish Street, Elmira, a project for a buyer who wants…](https://realhunt.co/deal/us-elmira-house-43k-lz8y)
+- [Score 91New€120,0554-bedroom house with a sunroom, fireplace, covered patio and garageBinghamton, New York243 m² · 4 bed · €494/m² · 1 day on RealHuntA 4-bedroom, 2-bathroom house of 2,621 sq ft (about 244 m²) built in 1935 in Binghamton, New York.](https://realhunt.co/deal/us-binghamton-house-120k-lxnk)
+- [Score 91New€59,624Updated, move-in-ready 3-bedroom house with a garage in Evansville3rd Avenue, Indiana176 m² · 3 bed · €339/m² · 8 days on RealHuntAn updated, move-in-ready house of 1,896 sq ft (about 176 m²) with 3 bedrooms and a bathroom on N 3rd Avenue, Evansville, with a main-floor…](https://realhunt.co/deal/us-evansville-house-60k-whcl)
+- [Score 91New€41,6634-bedroom house with a gated, fenced lot and covered parking in ShreveportHillcrest, Louisiana171 m² · 4 bed · €244/m² · 8 days on RealHuntA 1968 house of 1,843 sq ft (about 171 m²) with 4 bedrooms and 2 bathrooms in Hillcrest, Shreveport, with several living areas, a large kitchen…](https://realhunt.co/deal/us-shreveport-house-42k-cwia)
 
-Showing the 30 best-scored of 148 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 150 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 148
+### Compare the 30 cheapest of 150
 
-Median price per m² of this list: €1,568/m².
+Median price per m² of this list: €1,560/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt) | 11th Ward, Pennsylvania | €30,090 | 134 m² | €225/m² | 3 | 93 | 6 Dec 2026
@@ -118,21 +118,21 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [4-bedroom brick house with two backyard apartments in Selma](https://realhunt.co/deal/us-selma-house-65k-yiwd) | Church Street, Alabama | €64,809 | 282 m² | €230/m² | 4 | 91 | 6 Dec 2026
 [Updated 3-bed townhouse in McKees Rocks, Pennsylvania](https://realhunt.co/deal/mckees-rocks-65428) | McKees Rocks, Pennsylvania | €65,428 | 106 m² | €617/m² | 3 | 93 | 23 Sep 2026
 
-### The 148 homes in numbers
+### The 150 homes in numbers
 
-- Size: half of them have 149 m² or more. The largest has 430 m²: [4,630 sq ft three-level house near downtown Goldsboro](https://realhunt.co/deal/us-goldsboro-house-42k-oh1q).
-- Bedrooms: 8 with 1 bedroom, 42 with 2, 55 with 3, 42 with 4 or more; 1 listing does not say.
-- Type: 40 apartments and 104 houses.
-- Setting: 3 by the sea, 24 in villages, 120 in towns.
-- Where: Illinois (48), Florida (23), Pennsylvania (17), Louisiana (9), Indiana (4), Maine (4).
-- Lowest median price: Louisiana, €45,366 across 9 homes. Highest: Illinois, €504,263 across 48.
-- Extras named in the listings: 53 with a garden, 79 with a terrace, 57 with a garage, 15 with a pool, 37 with a fireplace, 2 with a sauna.
+- Size: half of them have 150 m² or more. The largest has 430 m²: [4,630 sq ft three-level house near downtown Goldsboro](https://realhunt.co/deal/us-goldsboro-house-42k-oh1q).
+- Bedrooms: 8 with 1 bedroom, 42 with 2, 57 with 3, 42 with 4 or more; 1 listing does not say.
+- Type: 40 apartments and 106 houses.
+- Setting: 3 by the sea, 24 in villages, 122 in towns.
+- Where: Illinois (49), Florida (23), Pennsylvania (17), Louisiana (9), Michigan (5), Indiana (4).
+- Lowest median price: Louisiana, €45,366 across 9 homes. Highest: Illinois, €492,344 across 49.
+- Extras named in the listings: 55 with a garden, 81 with a terrace, 59 with a garage, 15 with a pool, 37 with a fireplace, 2 with a sauna.
 - Scores: 78 to 95 out of 98. The best rated: [Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k).
-- Newest, added 13 December 2026: [4-bedroom house with a sunroom, fireplace, covered patio and garage in Binghamton](https://realhunt.co/deal/us-binghamton-house-120k-lxnk). 102 of these homes were added in the last 30 days.
+- Newest, added 14 December 2026: [3-bedroom house with two sunrooms, a pond and a heated garage in Alpena](https://realhunt.co/deal/us-alpena-house-125k-iqyv). 104 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €30,090 to €95,874, 49 homes with a median of 167 m², most often 3 bedrooms; from €115,527 to €264,300, 50 homes with a median of 125 m², most often 2 bedrooms; from €266,600 to €1,007,610, 49 homes with a median of 209 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €30,090 to €109,889, 50 homes with a median of 167 m², most often 3 bedrooms; from €115,527 to €263,042, 50 homes with a median of 127 m², most often 3 bedrooms; from €264,300 to €1,007,610, 50 homes with a median of 209 m², most often 3 bedrooms.
 
 ### Median price by region in the United States
 
@@ -150,12 +150,12 @@ South Carolina | 1 | €88,800
 [Arkansas](https://realhunt.co/homes/united-states/arkansas) | 3 | €91,599
 Texas | 1 | €95,089
 [Indiana](https://realhunt.co/homes/united-states/indiana) | 4 | €95,874
+[Michigan](https://realhunt.co/homes/united-states/michigan) | 5 | €124,677
 North Carolina | 2 | €153,900
 Kentucky | 1 | €155,500
 [Maine](https://realhunt.co/homes/united-states/maine) | 4 | €159,400
 Marion | 1 | €160,836
 [New York](https://realhunt.co/homes/united-states/new-york) | 4 | €163,100
-[Michigan](https://realhunt.co/homes/united-states/michigan) | 4 | €173,100
 Prentiss | 1 | €182,434
 Harrison | 1 | €192,911
 [Ohio](https://realhunt.co/homes/united-states/ohio) | 4 | €200,000
@@ -165,7 +165,7 @@ Sibley | 1 | €220,575
 Virginia | 2 | €227,700
 Minnesota | 1 | €232,400
 [Florida](https://realhunt.co/homes/united-states/florida) | 23 | €255,400
-[Illinois](https://realhunt.co/homes/united-states/illinois) | 48 | €504,263
+[Illinois](https://realhunt.co/homes/united-states/illinois) | 49 | €492,344
 
 ### Buying costs and rules for foreigners in the United States
 
@@ -177,7 +177,7 @@ Can buy freely
 
 Can foreigners buy? Yes. There is no federal ban on foreigners buying homes, but about 30 states have added some limits, and Texas and Florida restrict buyers from certain countries such as China.
 
-Taxes and fees add about 2 to 5% to the price: Closing costs vary by state and typically run 2-5% of the loan amount, covering title search and title insurance, recording fees, attorney fees, appraisal and lender fees; since August 2024 the seller no longer has to pay the buyer's agent, so the buyer may pay it unless the seller agrees to; FIRPTA does not apply when you buy but does when a foreigner later sells, with the buyer generally withholding 15% of the sale price. On the median home on this page (€218,100) that is €4,362 to €10,905, so €222,462 to €229,005 in all.
+Taxes and fees add about 2 to 5% to the price: Closing costs vary by state and typically run 2-5% of the loan amount, covering title search and title insurance, recording fees, attorney fees, appraisal and lender fees; since August 2024 the seller no longer has to pay the buyer's agent, so the buyer may pay it unless the seller agrees to; FIRPTA does not apply when you buy but does when a foreigner later sells, with the buyer generally withholding 15% of the sale price. On the median home on this page (€215,980) that is €4,320 to €10,799, so €220,300 to €226,779 in all.
 
 At the same percentages: on €40,000, €800 to €2,000; on €80,000, €1,600 to €4,000; on €150,000, €3,000 to €7,500.
 
@@ -198,16 +198,16 @@ Source: [Internal Revenue Service, FIRPTA withholding](https://www.irs.gov/indiv
 - A low price has a reason. [Spacious two-story four-bedroom house with split floor plan in Buffalo Estates, Tampa](https://realhunt.co/deal/us-tampa-8105-325k): 1964 home in suburban Tampa location.
 - 36 listings state a monthly community fee, of 11 EUR. Add it to your yearly costs.
 - 15 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 17 of 148 sit where our rough flood check reads medium or high. Each home page links the official flood map.
-- 2 of 148 are close to a motorway, a railway or an airport (high on our noise check).
-- 15 of 148 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 17 of 150 sit where our rough flood check reads medium or high. Each home page links the official flood map.
+- 2 of 150 are close to a motorway, a railway or an airport (high on our noise check).
+- 15 of 150 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
 - As a group these homes score lowest on price (45/100 on average) and highest on distance to an airport (95/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in the United States cost?
 
-Asking prices run from €30,090 to €1,007,610 across 148 homes. The median is €218,100, or €1,568/m².
+Asking prices run from €30,090 to €1,007,610 across 150 homes. The median is €215,980, or €1,560/m².
 
 #### What is the cheapest house for sale in the United States?
 
@@ -219,27 +219,27 @@ Yes. There is no federal ban on foreigners buying homes, but about 30 states hav
 
 #### What are the buying costs in the United States?
 
-About 2 to 5% on top of the price: Closing costs vary by state and typically run 2-5% of the loan amount, covering title search and title insurance, recording fees, attorney fees, appraisal and lender fees; since August 2024 the seller no longer has to pay the buyer's agent, so the buyer may pay it unless the seller agrees to; FIRPTA does not apply when you buy but does when a foreigner later sells, with the buyer generally withholding 15% of the sale price. On the median home on this page (€218,100) that is €4,362 to €10,905. General information, not tax advice.
+About 2 to 5% on top of the price: Closing costs vary by state and typically run 2-5% of the loan amount, covering title search and title insurance, recording fees, attorney fees, appraisal and lender fees; since August 2024 the seller no longer has to pay the buyer's agent, so the buyer may pay it unless the seller agrees to; FIRPTA does not apply when you buy but does when a foreigner later sells, with the buyer generally withholding 15% of the sale price. On the median home on this page (€215,980) that is €4,320 to €10,799. General information, not tax advice.
 
 #### Which region is cheapest in the United States?
 
-Among regions with at least 3 homes on RealHunt, Louisiana has the lowest median price, €45,366 across 9 homes, and Illinois the highest, €504,263.
+Among regions with at least 3 homes on RealHunt, Louisiana has the lowest median price, €45,366 across 9 homes, and Illinois the highest, €492,344.
 
 ### More searches in the United States
 
-By budget [Under €40,000 4](https://realhunt.co/homes/united-states/under-40000) [Under €50,000 19](https://realhunt.co/homes/united-states/under-50000) [Under €60,000 24](https://realhunt.co/homes/united-states/under-60000) [Under €80,000 40](https://realhunt.co/homes/united-states/under-80000) [Under €100,000 49](https://realhunt.co/homes/united-states/under-100000) [Under €150,000 55](https://realhunt.co/homes/united-states/under-150000) [Under €200,000 69](https://realhunt.co/homes/united-states/under-200000) [Under €300,000 109](https://realhunt.co/homes/united-states/under-300000)
+By budget [Under €40,000 4](https://realhunt.co/homes/united-states/under-40000) [Under €50,000 19](https://realhunt.co/homes/united-states/under-50000) [Under €60,000 24](https://realhunt.co/homes/united-states/under-60000) [Under €80,000 40](https://realhunt.co/homes/united-states/under-80000) [Under €100,000 49](https://realhunt.co/homes/united-states/under-100000) [Under €150,000 57](https://realhunt.co/homes/united-states/under-150000) [Under €200,000 71](https://realhunt.co/homes/united-states/under-200000) [Under €300,000 111](https://realhunt.co/homes/united-states/under-300000)
 
-By setting [By the sea 3](https://realhunt.co/homes/united-states/by-the-sea) [Village houses 24](https://realhunt.co/homes/united-states/village-houses) [In town 120](https://realhunt.co/homes/united-states/in-town)
+By setting [By the sea 3](https://realhunt.co/homes/united-states/by-the-sea) [Village houses 24](https://realhunt.co/homes/united-states/village-houses) [In town 122](https://realhunt.co/homes/united-states/in-town)
 
-By type [Apartments 40](https://realhunt.co/homes/united-states/apartments) [Houses 104](https://realhunt.co/homes/united-states/houses)
+By type [Apartments 40](https://realhunt.co/homes/united-states/apartments) [Houses 106](https://realhunt.co/homes/united-states/houses)
 
-By bedrooms [1 bedroom 8](https://realhunt.co/homes/united-states/1-bedroom) [2 bedrooms 42](https://realhunt.co/homes/united-states/2-bedroom) [3 bedrooms 55](https://realhunt.co/homes/united-states/3-bedroom) [4+ bedrooms 42](https://realhunt.co/homes/united-states/4-bedroom)
+By bedrooms [1 bedroom 8](https://realhunt.co/homes/united-states/1-bedroom) [2 bedrooms 42](https://realhunt.co/homes/united-states/2-bedroom) [3 bedrooms 57](https://realhunt.co/homes/united-states/3-bedroom) [4+ bedrooms 42](https://realhunt.co/homes/united-states/4-bedroom)
 
-By region [Illinois 48](https://realhunt.co/homes/united-states/illinois) [Florida 23](https://realhunt.co/homes/united-states/florida) [Pennsylvania 17](https://realhunt.co/homes/united-states/pennsylvania) [Louisiana 9](https://realhunt.co/homes/united-states/louisiana) [Indiana 4](https://realhunt.co/homes/united-states/indiana) [Maine 4](https://realhunt.co/homes/united-states/maine) [Michigan 4](https://realhunt.co/homes/united-states/michigan) [New York 4](https://realhunt.co/homes/united-states/new-york) [Ohio 4](https://realhunt.co/homes/united-states/ohio) [Wisconsin 4](https://realhunt.co/homes/united-states/wisconsin) [Arkansas 3](https://realhunt.co/homes/united-states/arkansas) [Mississippi 3](https://realhunt.co/homes/united-states/mississippi)
+By region [Illinois 49](https://realhunt.co/homes/united-states/illinois) [Florida 23](https://realhunt.co/homes/united-states/florida) [Pennsylvania 17](https://realhunt.co/homes/united-states/pennsylvania) [Louisiana 9](https://realhunt.co/homes/united-states/louisiana) [Michigan 5](https://realhunt.co/homes/united-states/michigan) [Indiana 4](https://realhunt.co/homes/united-states/indiana) [Maine 4](https://realhunt.co/homes/united-states/maine) [New York 4](https://realhunt.co/homes/united-states/new-york) [Ohio 4](https://realhunt.co/homes/united-states/ohio) [Wisconsin 4](https://realhunt.co/homes/united-states/wisconsin) [Arkansas 3](https://realhunt.co/homes/united-states/arkansas) [Mississippi 3](https://realhunt.co/homes/united-states/mississippi)
 
 By area [Boca Raton 4](https://realhunt.co/homes/united-states/boca-raton)
 
-By feature [Near a lake 17](https://realhunt.co/cheap-houses/near-a-lake-in-united-states) [With a garden 53](https://realhunt.co/cheap-houses/with-garden-in-united-states) [With a pool 15](https://realhunt.co/cheap-houses/with-pool-in-united-states) [Stone houses 4](https://realhunt.co/cheap-houses/stone-houses-in-united-states) [Cabins and cottages 9](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [With a terrace 79](https://realhunt.co/cheap-houses/with-a-terrace-in-united-states) [Move-in ready 21](https://realhunt.co/cheap-houses/turnkey-in-united-states) [To renovate 6](https://realhunt.co/cheap-houses/to-renovate-in-united-states) [With land 14](https://realhunt.co/cheap-houses/with-land-in-united-states) [With a fireplace 37](https://realhunt.co/cheap-houses/with-fireplace-in-united-states) [With a garage 57](https://realhunt.co/cheap-houses/with-garage-in-united-states) [Near an airport 116](https://realhunt.co/cheap-houses/near-an-airport-in-united-states) [Under €500/m² 35](https://realhunt.co/cheap-houses/under-500-per-sqm-in-united-states) [Score 90+ 47](https://realhunt.co/cheap-houses/score-90-plus-in-united-states) [New this month 102](https://realhunt.co/cheap-houses/new-this-month-in-united-states) [New this week 41](https://realhunt.co/cheap-houses/new-this-week-in-united-states) [Single-storey 7](https://realhunt.co/cheap-houses/single-storey-in-united-states) [Period features 9](https://realhunt.co/cheap-houses/with-period-features-in-united-states) [Quiet location 14](https://realhunt.co/cheap-houses/quiet-location-in-united-states) [Low community fee 13](https://realhunt.co/cheap-houses/low-community-fee-in-united-states) [Over 120 m² 103](https://realhunt.co/cheap-houses/over-120-sqm-in-united-states)
+By feature [Near a lake 17](https://realhunt.co/cheap-houses/near-a-lake-in-united-states) [With a garden 55](https://realhunt.co/cheap-houses/with-garden-in-united-states) [With a pool 15](https://realhunt.co/cheap-houses/with-pool-in-united-states) [Stone houses 4](https://realhunt.co/cheap-houses/stone-houses-in-united-states) [Cabins and cottages 9](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [With a terrace 81](https://realhunt.co/cheap-houses/with-a-terrace-in-united-states) [Move-in ready 22](https://realhunt.co/cheap-houses/turnkey-in-united-states) [To renovate 6](https://realhunt.co/cheap-houses/to-renovate-in-united-states) [With land 14](https://realhunt.co/cheap-houses/with-land-in-united-states) [With a fireplace 37](https://realhunt.co/cheap-houses/with-fireplace-in-united-states) [With a garage 59](https://realhunt.co/cheap-houses/with-garage-in-united-states) [Near an airport 117](https://realhunt.co/cheap-houses/near-an-airport-in-united-states) [Under €500/m² 36](https://realhunt.co/cheap-houses/under-500-per-sqm-in-united-states) [Score 90+ 49](https://realhunt.co/cheap-houses/score-90-plus-in-united-states) [New this month 104](https://realhunt.co/cheap-houses/new-this-month-in-united-states) [New this week 13](https://realhunt.co/cheap-houses/new-this-week-in-united-states) [Single-storey 7](https://realhunt.co/cheap-houses/single-storey-in-united-states) [Period features 9](https://realhunt.co/cheap-houses/with-period-features-in-united-states) [Quiet location 14](https://realhunt.co/cheap-houses/quiet-location-in-united-states) [Low community fee 13](https://realhunt.co/cheap-houses/low-community-fee-in-united-states) [Over 120 m² 105](https://realhunt.co/cheap-houses/over-120-sqm-in-united-states)
 
 Rankings [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-united-states) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-united-states)
 
@@ -251,11 +251,11 @@ Near a city [Near Miami 20](https://realhunt.co/cheap-houses/near-miami)
 
 Neighbouring countries [Canada 28](https://realhunt.co/homes/canada) [Mexico 7](https://realhunt.co/homes/mexico)
 
-By country [Denmark 427](https://realhunt.co/homes/denmark) [France 282](https://realhunt.co/homes/france) [Spain 163](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 37](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [South Africa 31](https://realhunt.co/homes/south-africa) [Japan 28](https://realhunt.co/homes/japan) [Canada 28](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Estonia 12](https://realhunt.co/homes/estonia) [Slovenia 11](https://realhunt.co/homes/slovenia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Panama 9](https://realhunt.co/homes/panama) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Thailand 5](https://realhunt.co/homes/thailand) [Finland 5](https://realhunt.co/homes/finland) [Dominican Republic 5](https://realhunt.co/homes/dominican-republic) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Turkey 3](https://realhunt.co/homes/turkey) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 427](https://realhunt.co/homes/denmark) [France 282](https://realhunt.co/homes/france) [Spain 163](https://realhunt.co/homes/spain) [Italy 108](https://realhunt.co/homes/italy) [Greece 92](https://realhunt.co/homes/greece) [Poland 52](https://realhunt.co/homes/poland) [Sweden 43](https://realhunt.co/homes/sweden) [Portugal 34](https://realhunt.co/homes/portugal) [South Africa 31](https://realhunt.co/homes/south-africa) [Japan 28](https://realhunt.co/homes/japan) [Canada 28](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 18](https://realhunt.co/homes/germany) [Brazil 16](https://realhunt.co/homes/brazil) [Uruguay 13](https://realhunt.co/homes/uruguay) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Estonia 12](https://realhunt.co/homes/estonia) [Slovenia 11](https://realhunt.co/homes/slovenia) [Bolivia 10](https://realhunt.co/homes/bolivia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Panama 9](https://realhunt.co/homes/panama) [Tunisia 8](https://realhunt.co/homes/tunisia) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Latvia 6](https://realhunt.co/homes/latvia) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Finland 5](https://realhunt.co/homes/finland) [Senegal 4](https://realhunt.co/homes/senegal) [Chile 4](https://realhunt.co/homes/chile) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Turkey 3](https://realhunt.co/homes/turkey) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 133 of these 148 homes were checked against the original listing in the last 30 days. 5 homes in the United States left RealHunt or were marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 137 of these 150 homes were checked against the original listing in the last 30 days. 5 homes in the United States left RealHunt or were marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
 
-These listings come from coldwellbanker.com (114), redfin.com (15), estately.com (8), green-acres.es (7), green-acres.fr (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from coldwellbanker.com (116), redfin.com (15), estately.com (8), green-acres.es (7), green-acres.fr (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in the United States](https://realhunt.co/alerts?country=United%20States)[Filter and sort these homes](https://realhunt.co/?country=United+States#filters)[See these homes on the map](https://realhunt.co/map?country=United+States)
 

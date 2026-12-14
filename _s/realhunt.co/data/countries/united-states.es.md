@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 155 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 155 casas es de 218.100 € (1.570 € por m², calculado con las 155 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 157 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 157 casas es de 215.980 € (1.568 € por m², calculado con las 157 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 155 |
-| Precio de salida mediano | 218.100 € |
-| Precio mediano por m² | 1.570 € (155 casas de superficie conocida) |
+| Casas en RealHunt | 157 |
+| Precio de salida mediano | 215.980 € |
+| Precio mediano por m² | 1.568 € (157 casas de superficie conocida) |
 | Superficie mediana | 149 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 155 casas, de mejor a peor nota
+## Las 157 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -177,6 +177,14 @@ https://realhunt.co/es/deal/us-conneautville-stained-glass-woodwork-yard-house-6
 Esta casa lista para entrar a vivir tiene tres dormitorios y un baño en 128 m2 de superficie habitable. El luminoso salón tiene chimenea de ladrillo, la cocina tiene muebles blancos y los tres dormitorios tienen moqueta nueva. En el exterior hay un porche cubierto, una terraza, un jardín vallado, un patio de hormigón y 4123 pies cuadrados de terreno. Un garaje independiente para un coche, con plaza extra para un segundo vehículo, y un sótano completo con ventanas de bloques de vidrio aportan almacenamiento y aparcamiento. La casa tiene calefacción y aire acondicionado central actualizados. Precio 118.824 €, unos 928 €/m².
 
 https://realhunt.co/es/deal/us-dayton-ready-house-fireplace-garage-119k
+
+### Casa de 3 dormitorios con dos terrazas acristaladas, estanque y garaje climatizado en Alpena
+
+124.677 € · Alpena, Michigan · 249 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-12-14
+
+Una casa de 3 dormitorios y 2 cuartos de baño muy cuidada en Alpena, Michigan, mantenida por la misma familia durante 25 años: aproximadamente 1.698 pies cuadrados en las plantas principales más un sótano completo parcialmente terminado, aproximadamente 2.680 pies cuadrados (249 m²) en total, en una parcela de 0,13 acres. Cocina y comedor actualizados con suelos, iluminación y pintura nuevos, despensa tipo puerta de granero y estantes para vino, cuarto de baño en la planta alta alicatado con bañera profunda extra larga y ducha separada, cuarto de baño en la planta principal con características de accesibilidad, puertas francesas nuevas en la sala de estar y suelo de parqué bajo la alfombra del dormitorio. Dos terrazas acristaladas, terraza, patio cercado con estanque y garaje separado clim
+
+https://realhunt.co/es/deal/us-alpena-house-125k-iqyv
 
 ### Casa victoriana de 1889 renovada con porche delantero profundo en Lynchburg, Virginia
 
@@ -337,6 +345,14 @@ https://realhunt.co/es/deal/cleveland-68917
 Una casa de 1951 de 2.165 pies cuadrados (aproximadamente 201 m²) con 3 dormitorios y 2 baños en 2nd Street en Lake Charles, con habitaciones amplias, una suite principal espaciosa, armarios grandes y un área de sala de estar y comedor abierta; la instalación eléctrica está actualizada y el HVAC, calentador de agua y techo son más nuevos. Las fotos muestran una casa blanca, pisos de madera oscura, columnas y una cocina equipada. Se piden US$75.000 (aproximadamente €69.438), aproximadamente €345/m².
 
 https://realhunt.co/es/deal/us-lake-charles-house-69k-h6r4
+
+### Casa recién pintada con ventanas nuevas, suelos de madera y garaje doble en Freeport
+
+109.889 € · Freeport, Illinois · 223 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-14
+
+Una casa de 2.403 pies cuadrados (aproximadamente 223 m²) con 3 dormitorios y 2 cuartos de baño en Freeport, Illinois, recién pintada y lista para entrar. Suelos de madera relucientes, terraza frontal, entrada, gran sala de estar que se abre a gran comedor, cocina moderna con barra de servicio, sala en planta principal para dormitorio, sala familiar u oficina, ventanas completamente nuevas, sótano completo, patio de buen tamaño y garaje doble. Precio solicitado US$118.900 (aproximadamente 109.889 €), aproximadamente 493 €/m².
+
+https://realhunt.co/es/deal/us-freeport-house-110k-84qz
 
 ### Casa de ladrillo de 1939 con dos chimeneas, sala de tres temporadas y dos garajes en 0,64 acres en Saginaw
 

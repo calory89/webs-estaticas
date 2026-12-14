@@ -1,6 +1,6 @@
 # Casas baratas en Suecia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 37 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 37 casas es de 72.000 € (701 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 22.000 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 43 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 43 casas es de 68.000 € (631 € por m², calculado con las 25 casas de superficie conocida); la más barata cuesta 22.000 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 37 |
-| Precio de salida mediano | 72.000 € |
-| Precio mediano por m² | 701 € (19 casas de superficie conocida) |
-| Superficie mediana | 110 m² |
+| Casas en RealHunt | 43 |
+| Precio de salida mediano | 68.000 € |
+| Precio mediano por m² | 631 € (25 casas de superficie conocida) |
+| Superficie mediana | 117 m² |
 | La más barata y la más cara | 22.000 € · 178.900 € |
-| Nota RealHunt mediana (de 70 a 98) | 84 |
+| Nota RealHunt mediana (de 70 a 98) | 85 |
 | Impuestos y gastos de compra | 1,5–3,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay normas de ciudadanía o residencia para comprar una vivienda en Suecia, pero necesitas un número de identidad personal sueco o número de coordinación (samordningsnummer) para registrar la propiedad. |
 | Impuesto anual sobre la vivienda | Las casas pagan una tasa municipal sobre la propiedad (kommunal fastighetsavgift) de 10.425 SEK en 2026, o el 0,75% del valor fiscal si es menor. |
@@ -47,7 +47,15 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/sweden
 
-## Las 37 casas, de mejor a peor nota
+## Las 43 casas, de mejor a peor nota
+
+### Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela
+
+36.890 € · Hassela, Nordanstig, Gävleborg, Sweden · 250 m² · 3 dormitorios · nota RealHunt 95 · añadida el 2026-12-14
+
+Una casa de 1909 de 250 m² más un sótano de 100 m², en lo alto de una parcela de 1.938 m² con vistas sobre el lago Hasselasjön. Fue una vez la tienda del pueblo y ahora está dividida en dos viviendas sobre un sótano compartido: arriba un gran piso con cocina con vistas al lago, sala de estar y comedor, dormitorio y balcón; abajo la antigua sala de la tienda con siete grandes ventanas, un cuarto de ducha recientemente renovado y lavandería, más un segundo piso con su propio dormitorio y cuarto de ducha cuya cocina no está terminada. Calefacción por pellets, aparcamiento en la parcela, cerca de la estación de esquí de Hassela y piscina. El vendedor da unos costes de funcionamiento de aproximadamente 100.000 kr al año, principalmente pellets. Precio solicitado 425.000 kr (aproximadamente 36.8
+
+https://realhunt.co/es/deal/se-hassela-house-37k-5261
 
 ### Villa acogedora con sauna, a 100 m del río
 
@@ -73,6 +81,14 @@ Adosado de ladrillo de 102 m² de los años 50 en una calle tranquila y arbolada
 
 https://realhunt.co/es/deal/se-skivarp-62k-1795989
 
+### Casa adosada con chimenea, sauna y garaje doble en Malgovik
+
+34.286 € · Malgovik, Vilhelmina, Västerbotten, Sweden · 108 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-12-14
+
+Una gran casa adosada de 1953 de 108 m² más 51 m² de sótano en Malgovik, Vilhelmina, con un camino que baja al lago justo abajo. Cocina grande con una tradicional cocina de leña, una sala de estar con chimenea abierta de ladrillo, tres dormitorios grandes y un cuarto de baño luminoso recientemente renovado con bañera y calefacción por suelo radiante; el sótano tiene una lavandería, ducha, sauna y cuarto de calderas. Parcela cercada de 962 m² con césped y arbustos de bayas, garaje doble aislado con dos puertas y espacio para un remolque. Buena zona para pesca y motonieve. Precio solicitado 395.000 kr (aproximadamente 34.286 €), aproximadamente 317 €/m².
+
+https://realhunt.co/es/deal/se-vilhelmina-house-34k-0272
+
 ### Casa con dos viviendas, pozas en el río para bañarse y calefacción geotérmica
 
 59.000 € · Tegsnäset, Västerbotten, Sweden · 156 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-09-23
@@ -81,6 +97,14 @@ Una casa flexible de 156 m² que puede ser una sola vivienda amplia o mantener s
 
 https://realhunt.co/es/deal/Dc-RMNwIPpv
 
+### Villa de 1930 con piso de alquiler independiente y garaje doble en Vittangi
+
+47.740 € · Vittangi, Kiruna, Norrbotten, Sweden · 210 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-14
+
+Una villa adosada de 1930 de 210 m² más 50 m² de espacio adicional en el pueblo de Vittangi, cerca del lago, escuela, estación de autobús y tienda de alimentación. Casa principal con sala de estar y cocina abiertas alrededor de una estufa de leña, tres dormitorios y una sala familiar en la planta alta, dos balcones, y sótano con sala de juegos, bodega y bomba de calor geotérmica. Un piso independiente de una habitación con entrada propia, cocina y cuarto de baño podría alquilarse o usarse por la familia. Parcela de propiedad absoluta de 880 m² con edificio de almacenamiento y garaje doble con puertas más nuevas. Tejado principal nuevo en 2018/2019; en el interior está anticuado y parcialmente desgastado, y el cuarto de baño de la planta alta no se ha usado desde una fuga. Kiruna está a apr
+
+https://realhunt.co/es/deal/se-vittangi-villa-48k-3167
+
 ### Casa de madera con encanto en el bosque cerca de un lago
 
 22.000 € · Central Sweden · nota RealHunt 90 · añadida el 2026-09-23
@@ -88,6 +112,30 @@ https://realhunt.co/es/deal/Dc-RMNwIPpv
 Casa con encanto con suelos de madera y estufas, en pleno bosque a 200 m del río y a 550 m del lago.
 
 https://realhunt.co/es/deal/Dc6j54PF6hV
+
+### Casa de troncos de 1959 con estufa de pellets en una parcela de 2.310 m² en Pauträsk
+
+34.286 € · Pauträsk, Storuman, Västerbotten, Sweden · 142 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-14
+
+Una casa de troncos de 1959 de 142 m² más un sótano de 80 m² en Pauträsk, un pequeño pueblo junto al lago en el municipio de Storuman rodeado de bosques y lagos. Dos grandes salas de estar, tres dormitorios, una cocina espaciosa con horno empotrado, lavavajillas y vistas al lago, un cuarto de baño completamente alicatado y un aseo, y un sótano con lavandería, almacenamiento y bodega. Instalación eléctrica nueva con control remoto, calefacción eléctrica, bomba de calor aire-aire y estufa de pellets, conectada a fibra. Parcela de 2.310 m². Queda algo de trabajo de acabado para el comprador. Precio solicitado 395.000 kr (aproximadamente 34.286 €), aproximadamente 241 €/m².
+
+https://realhunt.co/es/deal/se-pautrask-house-34k-9230
+
+### Villa de 1974 con cinco dormitorios, cochera y jardín protegido en Säffle
+
+42.098 € · Värmlandsbro, Säffle, Värmland, Sweden · 140 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-14
+
+Una villa de 1974 de 140 m² en una parcela de 503 m² en una zona familiar de Säffle junto a una zona de paseos por la naturaleza. Cocina con lavavajillas y puerta a la terraza, sala de estar con parqué, dos dormitorios, aseo y lavandería en la planta baja; tres dormitorios, cuarto de ducha y armario empotrado en la planta alta. Jardín protegido que da a zona verde, cochera y cobertizo de almacenamiento. Calefacción con electricidad y bomba de calor aire-aire. Precio solicitado 485.000 kr (aproximadamente 42.098 €), aproximadamente 301 €/m².
+
+https://realhunt.co/es/deal/se-saffle-villa-42k-7318
+
+### Villa de 1948 con seis dormitorios y bomba de calor geotérmica en Virserum
+
+45.570 € · Virserum, Hultsfred, Kalmar, Sweden · 154 m² · 6 dormitorios · nota RealHunt 90 · añadida el 2026-12-14
+
+Una villa de 1948 de 154 m² más 100 m² de sótano en las afueras de Virserum, en una parcela de 842 m². Cocina, comedor y sala de estar en fila, un dormitorio con armario empotrado y cuarto de ducha en la planta baja; cuatro dormitorios y aseo de invitados en la planta alta; un sótano con otro dormitorio, cuarto de baño con bañera, lavandería y salas de aficiones que podrían convertirse en un pequeño piso. Tejado más nuevo, bomba de calor geotérmica Nibe más caldera de leña, porche acristalado e interior luminoso recientemente pintado con suelos claros. Precio solicitado 525.000 kr (aproximadamente 45.570 €), aproximadamente 296 €/m².
+
+https://realhunt.co/es/deal/se-virserum-villa-46k-4221
 
 ### Piso pasante de tres dormitorios con balcón soleado en Malmö
 

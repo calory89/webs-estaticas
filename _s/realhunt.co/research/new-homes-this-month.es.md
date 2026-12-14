@@ -1,6 +1,6 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 14 de diciembre de 2026, se añadieron 504 casas a RealHunt, en 33 países. La mayoría están en Dinamarca (200), Estados Unidos (89) y Sudáfrica (30). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul (15.322 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 14 de diciembre de 2026, se añadieron 513 casas a RealHunt, en 35 países. La mayoría están en Dinamarca (200), Estados Unidos (91) y Sudáfrica (30). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul (15.322 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
@@ -11,7 +11,7 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Casas añadidas | Desde | Precio mediano |
 | --- | --- | --- | --- |
 | Dinamarca | 200 | 17.158 € | 66.332 € |
-| Estados Unidos | 89 | 30.090 € | 237.004 € |
+| Estados Unidos | 91 | 30.090 € | 233.703 € |
 | Sudáfrica | 30 | 35.305 € | 114.949 € |
 | Grecia | 29 | 50.000 € | 190.000 € |
 | Polonia | 17 | 27.127 € | 51.635 € |
@@ -27,6 +27,7 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Letonia | 6 | 30.000 € | 140.000 € |
 | Panamá | 6 | 64.968 € | 75.648 € |
 | Eslovenia | 6 | 29.000 € | 59.000 € |
+| Suecia | 6 | 34.286 € | 42.098 € |
 | Túnez | 6 | 25.159 € | 85.830 € |
 | Ecuador | 5 | 41.052 € | 61.426 € |
 | Serbia | 5 | 64.000 € | 86.000 € |
@@ -41,19 +42,20 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Bélgica | 1 | 99.000 € | 99.000 € |
 | Bulgaria | 1 | 20.450 € | 20.450 € |
 | Croacia | 1 | 25.000 € | 25.000 € |
+| República Dominicana | 1 | 470.400 € | 470.400 € |
 | Georgia | 1 | 40.290 € | 40.290 € |
 | Perú | 1 | 52.511 € | 52.511 € |
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| diciembre de 2026 | 504 | 33 | 75.000 € |
+| diciembre de 2026 | 513 | 35 | 73.056 € |
 | noviembre de 2026 | 856 | 44 | 125.000 € |
 | octubre de 2026 | 294 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.764 anuncios escogidos (el 49% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.773 anuncios escogidos (el 49% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

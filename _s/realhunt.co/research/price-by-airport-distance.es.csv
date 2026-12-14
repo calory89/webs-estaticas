@@ -1,13 +1,13 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
-tramo,menos de 30 km,0,30,601,119900,1037,584,87,,
-tramo,de 30 a 60 km,30,60,673,99323,864,650,86,,
-tramo,de 60 a 100 km,60,100,406,105000,930,395,84,,
+tramo,menos de 30 km,0,30,603,119900,1032,586,87,,
+tramo,de 30 a 60 km,30,60,677,99090,859,654,86,,
+tramo,de 60 a 100 km,60,100,408,105000,926,397,84,,
 tramo,100 km o más,100,,72,129950,954,69,83,,
 pais,Ecuador,,,6,,,,,4,100
 pais,Bolivia,,,10,,,,,7,100
 pais,Países Bajos,,,18,,,,,14,100
 pais,Tailandia,,,6,,,,,14,83
-pais,Estados Unidos,,,155,,,,,15,88
+pais,Estados Unidos,,,157,,,,,15,89
 pais,Colombia,,,9,,,,,16,100
 pais,México,,,12,,,,,20,100
 pais,Sudáfrica,,,31,,,,,21,84
@@ -23,7 +23,7 @@ pais,España,,,173,,,,,38,76
 pais,Italia,,,109,,,,,44,71
 pais,Japón,,,29,,,,,44,83
 pais,Bulgaria,,,11,,,,,47,55
-pais,Suecia,,,33,,,,,48,73
+pais,Suecia,,,39,,,,,48,72
 pais,Estonia,,,12,,,,,55,83
 pais,Reino Unido,,,8,,,,,55,63
 pais,Francia,,,317,,,,,58,53

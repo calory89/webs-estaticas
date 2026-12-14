@@ -2,7 +2,7 @@
 
 La casa mediana de RealHunt cuesta 1,5 años de sueldo neto medio en Alemania y 8 en los Países Bajos, entre los 11 países con al menos 10 casas y datos de salarios de Eurostat. En Alemania es un precio de salida mediano de 55.000 € frente a un sueldo neto de 36.535 € al año.
 
-Precios: 1.313 casas de RealHunt, a 14 de diciembre de 2026. Sueldos: Eurostat, ganancia neta anual de una persona sola sin hijos con el salario medio, 2025. Son casas baratas elegidas por una persona, no la vivienda media de cada país.
+Precios: 1.319 casas de RealHunt, a 14 de diciembre de 2026. Sueldos: Eurostat, ganancia neta anual de una persona sola sin hijos con el salario medio, 2025. Son casas baratas elegidas por una persona, no la vivienda media de cada país.
 
 Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/years-of-salary (CC BY 4.0). CSV: https://realhunt.co/research/years-of-salary.es.csv
 
@@ -11,7 +11,7 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Años de sueldo neto | Precio de salida mediano | Sueldo neto anual (2025) | Casas |
 | --- | --- | --- | --- | --- |
 | Alemania | 1,5 | 55.000 € | 36.535 € | 18 |
-| Suecia | 1,8 | 72.000 € | 38.950 € | 37 |
+| Suecia | 1,7 | 68.000 € | 38.950 € | 43 |
 | Dinamarca | 2 | 93.100 € | 45.430 € | 427 |
 | Italia | 3,6 | 100.000 € | 27.788 € | 114 |
 | Francia | 3,8 | 123.735 € | 32.346 € | 317 |
@@ -25,7 +25,7 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.764 anuncios escogidos (el 49% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.773 anuncios escogidos (el 49% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Años = precio de salida mediano ÷ sueldo neto anual. No tiene en cuenta los impuestos y gastos de la compra, los intereses ni el coste de vida: es una vara para comparar países, no el tiempo que hace falta para ahorrar una casa.
 - Los sueldos son medias nacionales de 2025; las casas están donde RealHunt las ha encontrado, a menudo en regiones más baratas que la media del país. No aparecen los países que Eurostat no publica para ese año (Noruega, Suiza, Reino Unido, Estados Unidos, Japón y otros).

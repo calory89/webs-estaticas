@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 8408,
-  "indexable": 7539,
+  "pages": 8448,
+  "indexable": 7579,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 7520,
+  "pages_with_hreflang": 7560,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 7256,
-  "redirects": 3144,
-  "moved_stubs": 500
+  "with_lastmod": 7354,
+  "redirects": 3158,
+  "moved_stubs": 502
  },
  "failures": [],
  "groups": {
@@ -31,7 +31,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 808,
+   "median_words": 814,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -130,14 +130,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 3543,
+   "median_words": 3553,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 514,
-   "indexable": 514,
+   "pages": 515,
+   "indexable": 515,
    "noindex": 0,
    "median_words": 1934,
    "title_over_60": 2,
@@ -175,7 +175,7 @@
    "pages": 29,
    "indexable": 29,
    "noindex": 0,
-   "median_words": 461,
+   "median_words": 465,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -199,8 +199,8 @@
    "inlinks_under_3": 0
   },
   "/deal/*": {
-   "pages": 1764,
-   "indexable": 1764,
+   "pages": 1773,
+   "indexable": 1773,
    "noindex": 0,
    "median_words": 1578,
    "title_over_60": 2,
@@ -265,7 +265,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 872,
+   "median_words": 880,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -292,7 +292,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 835,
+   "median_words": 836,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,16 +355,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4322,
+   "median_words": 4342,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 514,
-   "indexable": 514,
+   "pages": 515,
+   "indexable": 515,
    "noindex": 0,
-   "median_words": 2232,
+   "median_words": 2239,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -424,8 +424,8 @@
    "inlinks_under_3": 0
   },
   "/es/deal/*": {
-   "pages": 1764,
-   "indexable": 1764,
+   "pages": 1773,
+   "indexable": 1773,
    "noindex": 0,
    "median_words": 1541,
    "title_over_60": 2,
@@ -508,16 +508,16 @@
    "pages": 54,
    "indexable": 39,
    "noindex": 15,
-   "median_words": 2173,
+   "median_words": 2172,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 638,
-   "indexable": 638,
+   "pages": 648,
+   "indexable": 648,
    "noindex": 0,
-   "median_words": 1834,
+   "median_words": 1831,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1359,
+   "median_words": 1369,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -589,7 +589,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1434,
+   "median_words": 1448,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -697,7 +697,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 945,
+   "median_words": 941,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,10 +820,10 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 638,
-   "indexable": 638,
+   "pages": 648,
+   "indexable": 648,
    "noindex": 0,
-   "median_words": 1598,
+   "median_words": 1595,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -913,7 +913,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1176,
+   "median_words": 1200,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -958,7 +958,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1181,
+   "median_words": 1191,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1039,7 +1039,7 @@
    "pages": 43,
    "indexable": 43,
    "noindex": 0,
-   "median_words": 411,
+   "median_words": 416,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1111,7 +1111,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 775,
+   "median_words": 771,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 7537,
+   "pages with JSON-LD changed": 7577,
    "RealEstateListing: availability left out (advert not confirmed)": 842,
    "Article: image added from the share card": 52
   },
@@ -1208,35 +1208,35 @@
   ]
  },
  "spanish": {
-  "twins": 1834,
+  "twins": 1845,
   "groups": {
    "homes": {
-    "pages": 1764,
-    "twins": 1764,
+    "pages": 1773,
+    "twins": 1773,
     "words": 0,
     "english": 0,
-    "by_hand": 1764,
+    "by_hand": 1773,
     "spanish_pct": 0
    },
    "places": {
-    "pages": 1194,
-    "twins": 1194,
-    "words": 1056422,
+    "pages": 1205,
+    "twins": 1205,
+    "words": 1064946,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3566,
+    "words": 3569,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.03
+    "spanish_pct": 85.04
    },
    "content": {
     "pages": 682,
     "twins": 680,
-    "words": 559193,
+    "words": 559792,
     "english": 88,
     "by_hand": 46,
     "spanish_pct": 99.98
@@ -1252,17 +1252,18 @@
  },
  "tech": {
   "summary": {
-   "checked": 8408,
-   "indexable": 7539,
+   "checked": 8448,
+   "indexable": 7579,
    "max_depth": 3,
-   "titles_changed_since_last_build": 5,
+   "titles_changed_since_last_build": 186,
    "external_link_hosts": 340,
-   "click_handler_instead_of_link": 2338,
+   "click_handler_instead_of_link": 2360,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 22,
    "year_in_title": 2,
    "html_over_300kb": 1,
-   "near_identical_pages": 637,
+   "near_identical_pages": 627,
+   "title_changed_twice_in_28_days": 115,
    "fixed_here": 12,
    "links_pointed_past_a_redirect": 12
   },
@@ -1309,7 +1310,7 @@
     "/cheap-houses/cabins-and-cottages-in-united-states: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-united-states.csv\" onclick=\"var t=this.closest('[data-ls]').querySe",
     "/cheap-houses/cabins-and-cottages-in-uruguay: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-uruguay.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector",
     "/cheap-houses/cave-houses-in-spain: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cave-houses-in-spain.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
-    "... 2298 more"
+    "... 2320 more"
    ],
    "no_text_without_javascript": [
     "/ecobeachcity (39 words)"
@@ -1343,7 +1344,7 @@
     "/tools/portugal-imt: Portugal IMT calculator 2026: property transfer tax"
    ],
    "html_over_300kb": [
-    "/es/sitemap/homes (294 KB)"
+    "/es/sitemap/homes (295 KB)"
    ],
    "near_identical_pages": [
     "/can-i-buy/british-in-canada ~ /can-i-buy/dutch-in-canada (95%)",
@@ -1360,7 +1361,6 @@
     "/can-i-buy/british-in-united-states ~ /can-i-buy/irish-in-united-states (95%)",
     "/can-i-buy/canadian-in-dominican-republic ~ /can-i-buy/danish-in-dominican-republic (92%)",
     "/can-i-buy/canadian-in-dominican-republic ~ /can-i-buy/dutch-in-dominican-republic (92%)",
-    "/can-i-buy/canadian-in-mexico ~ /can-i-buy/irish-in-mexico (92%)",
     "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/danish-in-united-kingdom (92%)",
     "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/dutch-in-united-kingdom (94%)",
     "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/french-in-united-kingdom (94%)",
@@ -1386,14 +1386,58 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/dutch-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/french-in-dominican-republic (94%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
-    "... 597 more"
+    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
+    "... 587 more"
+   ],
+   "title_changed_twice_in_28_days": [
+    "/cheap-houses/cabins-and-cottages: Cheap cabins and cottages (72, from €10,240) · RealHunt",
+    "/cheap-houses/in-the-mountains: Houses in the mountains (74, from €10,240) · RealHunt",
+    "/cheap-houses/near-a-lake: Cheap houses near a lake (67, from €12,000) · RealHunt",
+    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (605, from €10,240)",
+    "/cheap-houses/near-an-airport-in-united-states: Homes within 30 km of an airport in the United States (117)",
+    "/cheap-houses/new-this-month: Houses added in the last 30 days (1248, from €15,322)",
+    "/cheap-houses/new-this-month-in-united-states: Homes added in the last 30 days in the United States (104)",
+    "/cheap-houses/new-this-week: Houses added in the last 7 days (133, from €29,000)",
+    "/cheap-houses/new-this-week-in-denmark: Cheap houses added in the last 7 days in Denmark (6)",
+    "/cheap-houses/new-this-week-in-france: Houses added in the last 7 days in France (5, from €192,000)",
+    "/cheap-houses/new-this-week-in-greece: Homes added in the last 7 days in Greece (21, from €128,000)",
+    "/cheap-houses/new-this-week-in-poland: Houses added in the last 7 days in Poland (6, from €175,395)",
+    "/cheap-houses/new-this-week-in-portugal: Houses added in the last 7 days in Portugal (4) · RealHunt",
+    "/cheap-houses/new-this-week-in-united-states: Houses added in the last 7 days in the United States (13)",
+    "/cheap-houses/over-100-sqm-under-50000: Cheap houses over 100 m² under €50,000 (135, from €15,322)",
+    "/cheap-houses/over-120-sqm: Houses over 120 m² (879, from €15,322) · RealHunt",
+    "/cheap-houses/over-120-sqm-in-united-states: Homes over 120 m² in the United States (105, from €30,090)",
+    "/cheap-houses/over-80-sqm: Houses over 80 m² (1319, from €15,322) · RealHunt",
+    "/cheap-houses/score-90-plus: Cheap houses scoring 90 or more (528, from €10,240)",
+    "/cheap-houses/score-90-plus-in-united-states: Cheap houses scoring 90 or more in the United States (49)",
+    "/cheap-houses/turnkey: Move-in ready homes (435, from €15,930) · RealHunt",
+    "/cheap-houses/turnkey-in-united-states: Move-in ready homes in the United States (22, from €30,090)",
+    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (842, from €10,240)",
+    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (698, from €10,240)",
+    "/cheap-houses/under-100000-pounds: Cheap houses for sale under £100,000 (978, from €10,240)",
+    "/cheap-houses/under-500-per-sqm: Cheap houses under €500 per m² (401, from €10,240)",
+    "/cheap-houses/under-500-per-sqm-in-united-states: Cheap houses under €500 per m² in the United States (36)",
+    "/cheap-houses/under-50000: Cheap houses for sale under €50,000 (200, from €10,240)",
+    "/cheap-houses/under-50000-dollars: Cheap houses for sale under $50,000 (154, from €10,240)",
+    "/cheap-houses/under-50000-pounds: Cheap houses for sale under £50,000 (323, from €10,240)",
+    "/cheap-houses/under-75000: Cheap houses for sale under €75,000 (500, from €10,240)",
+    "/cheap-houses/village-houses: Cheap village houses (970, from €10,240) · RealHunt",
+    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (830, from €10,240)",
+    "/cheap-houses/with-a-terrace-in-united-states: Houses with a terrace or balcony in the United States (81)",
+    "/cheap-houses/with-fibre-internet: Cheap houses with fibre internet (23, from €34,286)",
+    "/cheap-houses/with-fireplace: Houses with a fireplace (385, from €13,000) · RealHunt",
+    "/cheap-houses/with-garage: Houses with a garage (616, from €17,158) · RealHunt",
+    "/cheap-houses/with-garage-in-united-states: Homes with a garage in the United States (59, from €32,404)",
+    "/cheap-houses/with-garden: Houses with a garden (847, from €17,158) · RealHunt",
+    "/cheap-houses/with-garden-in-united-states: Houses with a garden in the United States (55, from €30,090)",
+    "... 75 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 190,
-   "2": 5524,
-   "3": 1823
+   "2": 5556,
+   "3": 1831
   },
   "noindex": {
    "set by its template": 419,
@@ -1417,7 +1461,7 @@
     "home": {
      "path": "/",
      "html_kb": 10.4,
-     "html_raw_kb": 40.9,
+     "html_raw_kb": 41.1,
      "jsonld_kb": 5.8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
@@ -1459,7 +1503,7 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 19.4,
-     "html_raw_kb": 83.3,
+     "html_raw_kb": 83.2,
      "jsonld_kb": 4.7,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
@@ -1493,11 +1537,11 @@
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 301.7
+       "kb": 303
       },
       {
        "path": "/sitemap/homes",
-       "kb": 278.6
+       "kb": 279.8
       },
       {
        "path": "/es/research/country-facts",
@@ -1515,16 +1559,16 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 2916,
-     "over": 712,
+     "pages": 2940,
+     "over": 711,
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 155.3
+       "kb": 155.6
       },
       {
        "path": "/es/homes/denmark",
-       "kb": 153
+       "kb": 153.1
       },
       {
        "path": "/es/homes/greece",
@@ -1532,7 +1576,7 @@
       },
       {
        "path": "/es/cheap-houses/under-100000-dollars-in-france",
-       "kb": 151
+       "kb": 150.9
       },
       {
        "path": "/es/homes/france/under-100000",
@@ -1543,15 +1587,15 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 666,
+     "over": 658,
      "biggest": [
       {
        "path": "/ru/homes/denmark",
-       "kb": 131.4
+       "kb": 131.3
       },
       {
        "path": "/ru/homes/france",
-       "kb": 131.4
+       "kb": 131.3
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
@@ -1559,17 +1603,17 @@
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 125.9
+       "kb": 126.2
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 125.7
+       "kb": 125.6
       }
      ]
     },
     "deal": {
      "limit_kb": 120,
-     "pages": 3528,
+     "pages": 3546,
      "over": 0,
      "biggest": [
       {
@@ -1600,9 +1644,9 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 548,
-  "sitemap-prices.xml": 130,
-  "sitemap-cheap-houses.xml": 515,
+  "sitemap-countries.xml": 556,
+  "sitemap-prices.xml": 132,
+  "sitemap-cheap-houses.xml": 516,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 49,
@@ -1621,7 +1665,7 @@
   "sitemap-homes-cyprus.xml": 5,
   "sitemap-homes-czech-republic.xml": 3,
   "sitemap-homes-denmark.xml": 427,
-  "sitemap-homes-dominican-republic.xml": 5,
+  "sitemap-homes-dominican-republic.xml": 6,
   "sitemap-homes-ecuador.xml": 6,
   "sitemap-homes-egypt.xml": 2,
   "sitemap-homes-estonia.xml": 12,
@@ -1654,20 +1698,20 @@
   "sitemap-homes-slovenia.xml": 11,
   "sitemap-homes-south-africa.xml": 31,
   "sitemap-homes-spain.xml": 173,
-  "sitemap-homes-sweden.xml": 37,
+  "sitemap-homes-sweden.xml": 43,
   "sitemap-homes-switzerland.xml": 10,
   "sitemap-homes-thailand.xml": 6,
   "sitemap-homes-tunisia.xml": 8,
   "sitemap-homes-turkey.xml": 4,
   "sitemap-homes-united-kingdom.xml": 8,
-  "sitemap-homes-united-states.xml": 155,
+  "sitemap-homes-united-states.xml": 157,
   "sitemap-homes-uruguay.xml": 13,
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 110,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 548,
-  "sitemap-es-prices.xml": 130,
-  "sitemap-es-cheap-houses.xml": 515,
+  "sitemap-es-countries.xml": 556,
+  "sitemap-es-prices.xml": 132,
+  "sitemap-es-cheap-houses.xml": 516,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 47,
@@ -1686,7 +1730,7 @@
   "sitemap-es-homes-cyprus.xml": 5,
   "sitemap-es-homes-czech-republic.xml": 3,
   "sitemap-es-homes-denmark.xml": 427,
-  "sitemap-es-homes-dominican-republic.xml": 5,
+  "sitemap-es-homes-dominican-republic.xml": 6,
   "sitemap-es-homes-ecuador.xml": 6,
   "sitemap-es-homes-egypt.xml": 2,
   "sitemap-es-homes-estonia.xml": 12,
@@ -1719,27 +1763,27 @@
   "sitemap-es-homes-slovenia.xml": 11,
   "sitemap-es-homes-south-africa.xml": 31,
   "sitemap-es-homes-spain.xml": 173,
-  "sitemap-es-homes-sweden.xml": 37,
+  "sitemap-es-homes-sweden.xml": 43,
   "sitemap-es-homes-switzerland.xml": 10,
   "sitemap-es-homes-thailand.xml": 6,
   "sitemap-es-homes-tunisia.xml": 8,
   "sitemap-es-homes-turkey.xml": 4,
   "sitemap-es-homes-united-kingdom.xml": 8,
-  "sitemap-es-homes-united-states.xml": 155,
+  "sitemap-es-homes-united-states.xml": 157,
   "sitemap-es-homes-uruguay.xml": 13,
   "sitemap-es-more.xml": 104
  },
  "pack": {
   "bundles": 256,
   "in_bundles": {
-   "en": 1764,
-   "es": 1764
+   "en": 1773,
+   "es": 1773
   },
   "single_files": {
    "en": 0,
    "es": 0
   },
-  "in_sitemaps": 3528,
+  "in_sitemaps": 3546,
   "in_sitemaps_not_served": []
  }
 }

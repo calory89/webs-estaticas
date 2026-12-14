@@ -5,16 +5,16 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 32,
-    "gfeature": 38,
+    "country": 31,
+    "gfeature": 36,
     "ccyBand": 23,
     "gband": 5,
-    "feature": 214,
-    "band": 76,
+    "feature": 213,
+    "band": 77,
     "setting": 25,
     "beds": 36,
     "area": 14,
-    "combo": 50,
+    "combo": 53,
     "near": 12,
     "ptype": 13,
     "regionBand": 55,
@@ -22,17 +22,17 @@
     "town": 3
    },
    "by_country": {
-    "denmark": 61,
-    "france": 61,
+    "denmark": 60,
+    "france": 60,
     "spain": 76,
     "united-states": 50,
-    "italy": 67,
+    "italy": 68,
     "greece": 45,
-    "poland": 26,
-    "sweden": 22,
-    "portugal": 19,
+    "poland": 25,
+    "sweden": 27,
+    "portugal": 18,
     "south-africa": 25,
-    "canada": 24,
+    "canada": 25,
     "japan": 23,
     "germany": 6,
     "netherlands": 4,
@@ -47,18 +47,17 @@
     "mexico": 2,
     "romania": 1,
     "united-kingdom": 2,
-    "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 60
    },
-   "homes": 1676,
-   "homes_with_title": 1676,
-   "not_published": 449,
+   "homes": 1685,
+   "homes_with_title": 1684,
+   "not_published": 460,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -261,19 +260,27 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/cheap-houses/by-the-sea-under-100000-in-canada",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/by-the-sea-under-50000-in-italy",
-     "why": "over the page budget of the language (640)"
+     "path": "/cheap-houses/over-80-sqm-in-dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/cheap-houses/in-the-mountains-in-italy",
      "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/near-a-lake-in-sweden",
+     "path": "/cheap-houses/near-an-airport-in-sweden",
      "why": "over the page budget of the language (640)"
     },
     {
@@ -291,14 +298,6 @@
     {
      "path": "/cheap-houses/near-seville",
      "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-italy",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-romania",
-     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -306,10 +305,10 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 32,
+    "country": 31,
     "ccyBand": 24,
     "gband": 5,
-    "band": 79,
+    "band": 80,
     "setting": 27,
     "beds": 36,
     "area": 14,
@@ -326,7 +325,7 @@
     "italy": 35,
     "greece": 18,
     "poland": 10,
-    "sweden": 12,
+    "sweden": 13,
     "portugal": 8,
     "south-africa": 13,
     "canada": 17,
@@ -344,7 +343,6 @@
     "mexico": 2,
     "romania": 1,
     "united-kingdom": 2,
-    "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
     "cyprus": 1,
@@ -353,9 +351,9 @@
     "turkey": 1,
     "all countries": 9
    },
-   "homes": 1676,
-   "homes_with_title": 1676,
-   "not_published": 283,
+   "homes": 1685,
+   "homes_with_title": 1684,
+   "not_published": 293,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -500,6 +498,10 @@
     {
      "path": "/homes/chile/under-150000",
      "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/france/burgundy/under-100000",
@@ -592,10 +594,6 @@
     {
      "path": "/homes/romania/under-150000",
      "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/spain/almeria/under-80000",
-     "why": "over the page budget of the language (340)"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -603,16 +601,16 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 32,
-    "gfeature": 38,
+    "country": 31,
+    "gfeature": 36,
     "ccyBand": 23,
     "gband": 5,
-    "feature": 214,
-    "band": 76,
+    "feature": 213,
+    "band": 77,
     "setting": 25,
     "beds": 36,
     "area": 14,
-    "combo": 50,
+    "combo": 53,
     "near": 12,
     "ptype": 13,
     "regionBand": 55,
@@ -620,17 +618,17 @@
     "town": 3
    },
    "by_country": {
-    "denmark": 61,
-    "france": 61,
+    "denmark": 60,
+    "france": 60,
     "spain": 76,
     "united-states": 50,
-    "italy": 67,
+    "italy": 68,
     "greece": 45,
-    "poland": 26,
-    "sweden": 22,
-    "portugal": 19,
+    "poland": 25,
+    "sweden": 27,
+    "portugal": 18,
     "south-africa": 25,
-    "canada": 24,
+    "canada": 25,
     "japan": 23,
     "germany": 6,
     "netherlands": 4,
@@ -645,18 +643,17 @@
     "mexico": 2,
     "romania": 1,
     "united-kingdom": 2,
-    "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 60
    },
-   "homes": 1676,
-   "homes_with_title": 1676,
-   "not_published": 449,
+   "homes": 1685,
+   "homes_with_title": 1684,
+   "not_published": 460,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -859,19 +856,27 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/cheap-houses/by-the-sea-under-100000-in-canada",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
-     "path": "/cheap-houses/by-the-sea-under-50000-in-italy",
-     "why": "over the page budget of the language (640)"
+     "path": "/cheap-houses/over-80-sqm-in-dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/cheap-houses/in-the-mountains-in-italy",
      "why": "over the page budget of the language (640)"
     },
     {
-     "path": "/cheap-houses/near-a-lake-in-sweden",
+     "path": "/cheap-houses/near-an-airport-in-sweden",
      "why": "over the page budget of the language (640)"
     },
     {
@@ -889,14 +894,6 @@
     {
      "path": "/cheap-houses/near-seville",
      "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-italy",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/over-120-sqm-in-romania",
-     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -904,32 +901,32 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 32,
-    "gfeature": 38,
+    "country": 31,
+    "gfeature": 36,
     "ccyBand": 23,
     "gband": 5,
-    "feature": 214,
-    "band": 69,
+    "feature": 213,
+    "band": 70,
     "setting": 24,
-    "beds": 34,
+    "beds": 35,
     "area": 14,
-    "combo": 50,
+    "combo": 51,
     "near": 12,
     "ptype": 13,
-    "regionBand": 50,
+    "regionBand": 51,
     "region": 40,
     "town": 2
    },
    "by_country": {
-    "denmark": 61,
+    "denmark": 60,
     "france": 59,
     "spain": 76,
     "united-states": 48,
     "italy": 63,
     "greece": 44,
-    "poland": 26,
-    "sweden": 21,
-    "portugal": 19,
+    "poland": 25,
+    "sweden": 27,
+    "portugal": 18,
     "south-africa": 24,
     "canada": 24,
     "japan": 23,
@@ -946,18 +943,17 @@
     "mexico": 1,
     "romania": 1,
     "united-kingdom": 1,
-    "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 60
    },
-   "homes": 1676,
-   "homes_with_title": 1676,
-   "not_published": 469,
+   "homes": 1685,
+   "homes_with_title": 1684,
+   "not_published": 480,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1160,8 +1156,20 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/france/deux-sevres/under-150000",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/france/poitou-charentes/under-150000",
@@ -1185,18 +1193,6 @@
     },
     {
      "path": "/homes/italy/piedmont",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/southern-italy/under-30000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/mexico/under-100000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/panama/under-150000",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1205,32 +1201,32 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 32,
-    "gfeature": 38,
+    "country": 31,
+    "gfeature": 36,
     "ccyBand": 23,
     "gband": 5,
-    "feature": 214,
-    "band": 69,
+    "feature": 213,
+    "band": 70,
     "setting": 24,
-    "beds": 34,
+    "beds": 35,
     "area": 14,
-    "combo": 50,
+    "combo": 51,
     "near": 12,
     "ptype": 13,
-    "regionBand": 50,
+    "regionBand": 51,
     "region": 40,
     "town": 2
    },
    "by_country": {
-    "denmark": 61,
+    "denmark": 60,
     "france": 59,
     "spain": 76,
     "united-states": 48,
     "italy": 63,
     "greece": 44,
-    "poland": 26,
-    "sweden": 21,
-    "portugal": 19,
+    "poland": 25,
+    "sweden": 27,
+    "portugal": 18,
     "south-africa": 24,
     "canada": 24,
     "japan": 23,
@@ -1247,18 +1243,17 @@
     "mexico": 1,
     "romania": 1,
     "united-kingdom": 1,
-    "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 60
    },
-   "homes": 1676,
-   "homes_with_title": 1676,
-   "not_published": 469,
+   "homes": 1685,
+   "homes_with_title": 1684,
+   "not_published": 480,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1461,8 +1456,20 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/france/deux-sevres/under-150000",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-dominican-republic",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week",
+     "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
      "path": "/homes/france/poitou-charentes/under-150000",
@@ -1486,18 +1493,6 @@
     },
     {
      "path": "/homes/italy/piedmont",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/southern-italy/under-30000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/mexico/under-100000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/panama/under-150000",
      "why": "over the page budget of the language (620)"
     }
    ],
@@ -1508,6 +1503,6 @@
   "english_pages_linked": 655,
   "spanish_pages_linked": 655
  },
- "home_pages_linked": 3216,
+ "home_pages_linked": 3222,
  "failures": []
 }

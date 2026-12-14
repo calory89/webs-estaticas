@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 155 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 155 homes is €218,100 (€1,570 per m², from the 155 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 14 December 2026, RealHunt lists 157 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 157 homes is €215,980 (€1,568 per m², from the 157 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 155 |
-| Median asking price | €218,100 |
-| Median price per m² | €1,570 (155 homes with a known size) |
+| Homes on RealHunt | 157 |
+| Median asking price | €215,980 |
+| Median price per m² | €1,568 (157 homes with a known size) |
 | Median size | 149 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
 | Median RealHunt score (70 to 98) | 86 |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 155 homes, best score first
+## The 157 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -177,6 +177,14 @@ https://realhunt.co/deal/us-conneautville-stained-glass-woodwork-yard-house-69k
 This move-in ready house has three bedrooms and one bathroom across 128 m2 of living space. The bright living room has a brick fireplace, the kitchen has white cabinetry, and the three bedrooms have fresh carpet. Outside you will find a covered front porch, a terrace, a fenced yard, a concrete patio and 4,123 sq ft of land. A detached one-car garage with an extra pad for a second vehicle, plus a full cellar with glass block windows, adds storage and parking. The home has updated HVAC with central air conditioning. Asking €118,824, about €928/m².
 
 https://realhunt.co/deal/us-dayton-ready-house-fireplace-garage-119k
+
+### 3-bedroom house with two sunrooms, a pond and a heated garage in Alpena
+
+€124,677 · Alpena, Michigan · 249 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-14
+
+A well-loved 3-bedroom, 2-bathroom house in Alpena, Michigan, kept by the same family for 25 years: about 1,698 sq ft on the main floors plus a full, partly finished basement, about 2,680 sq ft (249 m²) in all, on a 0.13-acre lot. Updated kitchen and dining room with new flooring, lighting, paint, a barn-door pantry and wine shelving, an upstairs tiled bathroom with a deep extra-long tub and separate shower, a main-floor bathroom with accessibility features, new French doors in the living room and hardwood under the bedroom carpet. Two sunrooms, a deck, a fenced yard with a pond and a heated detached garage. Asking US$134,900 (about €124,677), about €501/m².
+
+https://realhunt.co/deal/us-alpena-house-125k-iqyv
 
 ### Renovated 1889 Victorian with a deep front porch in Lynchburg, Virginia
 
@@ -337,6 +345,14 @@ https://realhunt.co/deal/cleveland-68917
 A 1951 house of 2,165 sq ft (about 201 m²) with 3 bedrooms and 2 bathrooms on 2nd Street in Lake Charles, with large rooms, a spacious main suite, walk-in closets and an open living and dining area; the electrics are updated and the HVAC, water heater and roof are newer. Photos show a white house, dark wood floors, columns and a fitted kitchen. Asking US$75,000 (about €69,438), about €345/m².
 
 https://realhunt.co/deal/us-lake-charles-house-69k-h6r4
+
+### Freshly painted house with new windows, wood floors and a double garage in Freeport
+
+€109,889 · Freeport, Illinois · 223 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-14
+
+A house of 2,403 sq ft (about 223 m²) with 3 bedrooms and 2 bathrooms in Freeport, Illinois, freshly painted and ready to move in. Gleaming wood floors, a front deck, an entry foyer, a large living room opening to a large dining room, a modern kitchen with a serving bar, a main-floor room for a bedroom, family room or office, brand-new windows, a full basement, a good-sized yard and a double garage. Asking US$118,900 (about €109,889), about €493/m².
+
+https://realhunt.co/deal/us-freeport-house-110k-84qz
 
 ### All-brick 1939 house with two fireplaces, a three-season room and two garages on 0.64 acres in Saginaw
 

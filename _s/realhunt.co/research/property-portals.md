@@ -121,7 +121,7 @@ RealHunt: 427 checked homes, https://realhunt.co/homes/denmark
 1. [Hemnet](https://www.hemnet.se/)
 2. [Booli](https://www.booli.se/)
 
-RealHunt: 37 checked homes, https://realhunt.co/homes/sweden
+RealHunt: 43 checked homes, https://realhunt.co/homes/sweden
 
 ## Norway
 
@@ -225,7 +225,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 155 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 157 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 
@@ -317,7 +317,7 @@ RealHunt: 9 checked homes, https://realhunt.co/homes/panama
 2. [Corotos](https://www.corotos.com.do/)
 3. [RE/MAX RD](https://www.remaxrd.com/)
 
-RealHunt: 5 checked homes, https://realhunt.co/homes/dominican-republic
+RealHunt: 6 checked homes, https://realhunt.co/homes/dominican-republic
 
 ## United Arab Emirates
 

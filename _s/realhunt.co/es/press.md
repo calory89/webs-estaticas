@@ -8,13 +8,13 @@ Cifras actualizadas el 14 de diciembre de 2026 · Contacto de prensa: carlos@equ
 
 ### RealHunt en cifras
 
-- 1.764casas en venta en la web
+- 1.773casas en venta en la web
 - 39países con al menos 3 casas
 - 105.000 €precio de salida mediano
 - 7.400 €la casa más barata hoy
 - 49%de las casas cuesta 100.000 € o menos
 - 70–98rango de notas hoy (escala de 70 a 98)
-- 1.318casas añadidas en los últimos 30 días
+- 1.327casas añadidas en los últimos 30 días
 - 77portales y agencias de los que salen las casas
 - 308respuestas a «¿puedo comprar allí?» (14 nacionalidades, 22 países)
 
@@ -27,14 +27,14 @@ Calculadas con las casas de la web cada vez que se actualiza. Precios de salida 
 - [Gastos de compra de una vivienda por país: impuestos y gastos además del precio (2026)](https://realhunt.co/es/research/buying-costs-by-country). Del 0,6–1,1% en Georgia al 12–22% en el norte de Chipre.
 - [Dónde puede y dónde no puede comprar casa un extranjero: las normas de 22 países (2026)](https://realhunt.co/es/research/where-foreigners-can-buy). Libre para cualquier nacionalidad en 14 de 22 países; restringido en Canadá, Dinamarca y Suiza.
 - [Las regiones con mejor nota para comprar una casa barata (2026)](https://realhunt.co/es/research/best-scored-regions). Nota mediana más alta: Santa Cruz de la Sierra, Bolivia (93).
-- [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 198 casas de 50.000 € o menos; la mayoría en Dinamarca (60).
+- [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 204 casas de 50.000 € o menos; la mayoría en Dinamarca (60).
 - [Cuántos años de sueldo neto medio cuesta una casa barata, país por país (2026)](https://realhunt.co/es/research/years-of-salary). 1,5 años de sueldo neto en Alemania, 8 en los Países Bajos.
 - [Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026)](https://realhunt.co/es/research/flood-indicator). El 9 % de 583 casas está marcado como medio o alto; 13, como alto.
-- [Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)](https://realhunt.co/es/research/price-by-airport-distance). 1.037 €/m² a menos de 30 km de un aeropuerto, 864 €/m² entre 30 y 60 km.
+- [Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)](https://realhunt.co/es/research/price-by-airport-distance). 1.032 €/m² a menos de 30 km de un aeropuerto, 859 €/m² entre 30 y 60 km.
 - [Precio por m² de la obra nueva en Bali, Phuket, Koh Samui, Tulum y Batumi (2026)](https://realhunt.co/es/research/new-build-prices). De 1.366 €/m² en Batumi a 3.661 €/m² en Phuket.
 - [Las casas más baratas por metro cuadrado de Europa (2026)](https://realhunt.co/es/research/cheapest-per-sqm-europe). La más baja de Europa: 89 €/m² en Uglen, Lovech; mediana más baja: Serbia, 446 €/m².
 - [Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026)](https://realhunt.co/es/research/sea-homes-under-100000). 90 casas junto al mar de 100.000 € o menos; la mayoría en Dinamarca (17).
-- [Casas nuevas en RealHunt en diciembre de 2026, por país](https://realhunt.co/es/research/new-homes-this-month). 504 casas añadidas en diciembre de 2026; la mayoría en Dinamarca (200).
+- [Casas nuevas en RealHunt en diciembre de 2026, por país](https://realhunt.co/es/research/new-homes-this-month). 513 casas añadidas en diciembre de 2026; la mayoría en Dinamarca (200).
 
 Cada página tiene su gráfico, tabla, CSV, método y una cita lista para copiar. ¿Necesitas otro corte (un país, un tramo de precio, un mes)? Pídelo en carlos@equinoxinvestmentgroup.com.
 

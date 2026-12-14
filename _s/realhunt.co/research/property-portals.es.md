@@ -121,7 +121,7 @@ RealHunt: 427 casas revisadas, https://realhunt.co/es/homes/denmark
 1. [Hemnet](https://www.hemnet.se/)
 2. [Booli](https://www.booli.se/)
 
-RealHunt: 37 casas revisadas, https://realhunt.co/es/homes/sweden
+RealHunt: 43 casas revisadas, https://realhunt.co/es/homes/sweden
 
 ## Noruega
 
@@ -225,7 +225,7 @@ RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 155 casas revisadas, https://realhunt.co/es/homes/united-states
+RealHunt: 157 casas revisadas, https://realhunt.co/es/homes/united-states
 
 ## Canadá
 
@@ -317,7 +317,7 @@ RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/panama
 2. [Corotos](https://www.corotos.com.do/)
 3. [RE/MAX RD](https://www.remaxrd.com/)
 
-RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/dominican-republic
+RealHunt: 6 casas revisadas, https://realhunt.co/es/homes/dominican-republic
 
 ## Emiratos Árabes Unidos
 

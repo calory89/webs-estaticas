@@ -1,6 +1,6 @@
 # Casas baratas en la República Dominicana: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 5 casas en venta en la República Dominicana, revisadas una a una por una persona. En la República Dominicana, el precio de salida mediano de esas 5 casas es de 201.200 € (2.282 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 150.000 € y la más cara, 223.600 €. Los impuestos y gastos de compra suman alrededor del 4,25–7% del precio de una casa en la República Dominicana (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de la República Dominicana es solo orientativa.
+A 14 de diciembre de 2026, RealHunt publica 6 casas en venta en la República Dominicana, revisadas una a una por una persona. En la República Dominicana, el precio de salida mediano de esas 6 casas es de 223.600 € (2.130 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 150.000 € y la más cara, 470.400 €. Los impuestos y gastos de compra suman alrededor del 4,25–7% del precio de una casa en la República Dominicana (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de la República Dominicana es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/dominican-republic · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/dominican-republic.json · PDF: https://realhunt.co/data/countries/dominican-republic.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/dominican-republic.json · 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
-| Precio de salida mediano | 201.200 € |
-| Precio mediano por m² | 2.282 € (4 casas de superficie conocida) |
+| Casas en RealHunt | 6 (muestra pequeña) |
+| Precio de salida mediano | 223.600 € |
+| Precio mediano por m² | 2.130 € (5 casas de superficie conocida) |
 | Superficie mediana | 103 m² |
-| La más barata y la más cara | 150.000 € · 223.600 € |
+| La más barata y la más cara | 150.000 € · 470.400 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 4,25–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros tienen los mismos derechos que los ciudadanos dominicanos para comprar tierra y viviendas, sin restricciones. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/dominican-republic
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al Caribe
 
@@ -87,3 +87,11 @@ https://realhunt.co/es/deal/dr-las-terrenas-201k-439030
 Se pide 165.000 dólares estadounidenses (alrededor de 150.000 €) por un piso de segunda mano de 103 m² en Puerto Plata, en la costa norte, que el anuncio sitúa muy cerca de la playa de Playa Dorada. Tiene dos dormitorios, dos baños, salón y comedor, cocina con isla y balcón. El edificio tiene una piscina, una plaza de aparcamiento asignada y aparcamiento para visitantes. El precio incluye lavadora-secadora, frigorífico, cocina y campana extractora, así que está casi listo para vivir en él. Cuota de mantenimiento 127 dólares estadounidenses, indicada sin punto, probablemente mensual.
 
 https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k
+
+### Casa colonial de cinco dormitorios con jardines cuidados en Casilda, Santiago
+
+470.400 € · Casilda, Santiago · 507 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
+
+Vivienda espaciosa de 507 m² con cinco dormitorios, cinco baños y medio y aparcamiento para cuatro vehículos. La propiedad cuenta con un pavimento geométrico, palmeras maduras y un jardín trasero bien mantenido. Arquitectura colonial española clásica con cochera cubierta y acabados decorativos.
+
+https://realhunt.co/es/deal/live-supercasas-um525l

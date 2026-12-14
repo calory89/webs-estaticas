@@ -1,6 +1,6 @@
 # Cheap homes in the Dominican Republic: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 5 homes for sale in the Dominican Republic, each one checked by a person. In the Dominican Republic, the median asking price of those 5 homes is €201,200 (€2,282 per m², from the 4 homes with a known size); the cheapest costs €150,000 and the most expensive €223,600. Taxes and fees add about 4.25–7% to the price of a home in the Dominican Republic (figures as of 2026). With 5 homes this is a small sample, so the median for the Dominican Republic is a rough guide.
+On 14 December 2026, RealHunt lists 6 homes for sale in the Dominican Republic, each one checked by a person. In the Dominican Republic, the median asking price of those 6 homes is €223,600 (€2,130 per m², from the 5 homes with a known size); the cheapest costs €150,000 and the most expensive €470,400. Taxes and fees add about 4.25–7% to the price of a home in the Dominican Republic (figures as of 2026). With 6 homes this is a small sample, so the median for the Dominican Republic is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/dominican-republic · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/dominican-republic.json · PDF: https://realhunt.co/data/countries/dominican-republic.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/dominican-republic.json · PDF:
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
-| Median asking price | €201,200 |
-| Median price per m² | €2,282 (4 homes with a known size) |
+| Homes on RealHunt | 6 (small sample) |
+| Median asking price | €223,600 |
+| Median price per m² | €2,130 (5 homes with a known size) |
 | Median size | 103 m² |
-| Cheapest and most expensive | €150,000 · €223,600 |
+| Cheapest and most expensive | €150,000 · €470,400 |
 | Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 4.25–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners have the same rights as Dominican citizens to buy land and homes, with no restrictions. |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/dominican-republic
 
-## The 5 homes, best score first
+## The 6 homes, best score first
 
 ### Oceanfront 3-bed flat in Juan Dolio with wide Caribbean views
 
@@ -87,3 +87,11 @@ https://realhunt.co/deal/dr-las-terrenas-201k-439030
 Asking US$165,000 (about €150,000) for a resale flat of 103 m² in Puerto Plata, on the north coast, which the advert places very close to Playa Dorada beach. It has two bedrooms, two bathrooms, a living and dining room, a kitchen with an island and a balcony. The building has a swimming pool, one assigned parking space and visitor parking. The price includes the washer-dryer, fridge, cooker and extractor hood, so it is close to ready to live in. Maintenance fee US$127, stated without a period, probably monthly.
 
 https://realhunt.co/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k
+
+### Five-bedroom colonial house with manicured grounds in Casilda, Santiago
+
+€470,400 · Casilda, Santiago · 507 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-14
+
+Spacious 507 m² home with five bedrooms, five-and-a-half bathrooms and parking for four vehicles. The property features a geometric-patterned driveway, mature palm trees, and a well-maintained rear garden with lawn. Classic Spanish colonial architecture with covered carport and decorative tilework throughout.
+
+https://realhunt.co/deal/live-supercasas-um525l

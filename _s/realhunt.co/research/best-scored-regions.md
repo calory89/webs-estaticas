@@ -1,6 +1,6 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 68 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Løkken, Denmark (93, median price €46,917); Louisiana, United States (92, median price €45,366).
+Among the 69 regions with at least 5 homes on RealHunt, the highest median score is in Santa Cruz de la Sierra, Bolivia (93, median price €78,298); Løkken, Denmark (93, median price €46,917); Louisiana, United States (92, median price €45,366).
 
 The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 14 December 2026.
 
@@ -16,6 +16,7 @@ Updated 14 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Fjerritslev | Denmark | 7 | 92 | 95 | €36,863 | €210 |
 | Roslev | Denmark | 6 | 92 | 94 | €50,268 | €314 |
 | Pennsylvania | United States | 17 | 91 | 94 | €65,428 | €424 |
+| Michigan | United States | 5 | 91 | 93 | €124,677 | €523 |
 | Spøttrup | Denmark | 5 | 91 | 96 | €52,949 | €303 |
 | Gauteng | South Africa | 21 | 90 | 92 | €69,607 | €303 |
 | South Jutland | Denmark | 19 | 90 | 95 | €106,500 | €697 |
@@ -46,8 +47,9 @@ Updated 14 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Creuse | France | 7 | 84 | 89 | €110,000 | €1,222 |
 | Gers | France | 6 | 84 | 86 | €144,000 | €993 |
 | Piedmont | Italy | 6 | 84 | 88 | €140,000 | €1,167 |
+| Värmland | Sweden | 6 | 84 | 90 | €83,000 | n/a |
 | Sinaloa | Mexico | 5 | 84 | 86 | €97,100 | €1,391 |
-| Illinois | United States | 51 | 83 | 93 | €504,172 | €2,603 |
+| Illinois | United States | 52 | 83 | 93 | €504,172 | €2,603 |
 | Alicante | Spain | 34 | 83 | 91 | €150,000 | €1,865 |
 | Dordogne | France | 16 | 83 | 86 | €139,000 | €1,018 |
 | Deux-Sèvres | France | 10 | 83 | 88 | €130,800 | €988 |
@@ -63,7 +65,6 @@ Updated 14 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Aude | France | 6 | 82 | 84 | €127,000 | €1,238 |
 | Indre-et-Loire | France | 6 | 82 | 86 | €148,400 | €1,150 |
 | Charente-Maritime | France | 5 | 82 | 86 | €137,000 | €1,028 |
-| Värmland | Sweden | 5 | 82 | 85 | €83,000 | n/a |
 | Burgundy | France | 24 | 81 | 86 | €123,000 | €914 |
 | Tuscany | Italy | 23 | 81 | 89 | €140,000 | €1,252 |
 | Brittany | France | 14 | 81 | 88 | €129,000 | €1,200 |
@@ -84,7 +85,7 @@ Updated 14 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,764 chosen listings (49% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,773 chosen listings (49% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite
