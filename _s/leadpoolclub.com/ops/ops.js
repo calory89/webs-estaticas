@@ -5,11 +5,11 @@ import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
-  : { org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
+  ? { companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
+  : { companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
 
-const S = { tab: 'network' };
-const TABS = [['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')]];
+const S = { tab: 'today' };
+const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')]];
 const body = $('#body');
 
 function tabs() {
@@ -147,7 +147,51 @@ async function settings() {
   };
 }
 
-const VIEWS = { network, companies, leads, money, signals, alerts, settings };
+// tanda 20 (14-dic-2026): Today view with what is urgent, week against week, saturation per lead and a batch simulator (read only).
+async function today() {
+  const [b, f7, f14, z, sat, q, al] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
+    rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
+  const orgs = b.orgs || [], st = b.settings || {}, zones = (z && z.zones) || {};
+  const pend = orgs.filter((o) => /^(pending|review|new|waiting)$/i.test(o.status || ''));
+  const idle = orgs.filter((o) => o.perf && o.perf.delivered > 0 && o.perf.used / o.perf.delivered < 0.1);
+  const urgent = [
+    [pend.length, t('companies waiting for approval', 'empresas esperando aprobación'), 'companies'],
+    [(q || []).length, t('sales waiting to be invoiced', 'ventas pendientes de facturar'), 'money'],
+    [(al || []).length, t('companies with unsubscribes, bounces or complaints', 'empresas con bajas, rebotes o quejas'), 'alerts'],
+    [idle.length, t('companies that worked less than 10 % of their leads', 'empresas que trabajaron menos del 10 % de sus leads'), 'companies'],
+  ];
+  const ww = (k) => { const a = f7 ? Number(f7[k] || 0) : null, all = f14 ? Number(f14[k] || 0) : null; if (a === null || all === null) return ''; const prev = Math.max(0, all - a), d = a - prev;
+    return `<div class="kpi"><b>${nf(a)}</b><span>${esc(WL[k] || k)}</span><span class="ops-d ${d > 0 ? 'up' : d < 0 ? 'dn' : ''}">${d > 0 ? '+' : ''}${nf(d)} ${t('vs previous 7 days', 'frente a los 7 días anteriores')} (${nf(prev)})</span></div>`; };
+  const sb2 = sat && sat.buckets ? sat.buckets : null;
+  body.innerHTML = `<div class="card ops-today"><h2>${t('What needs you today', 'Lo que te necesita hoy')}</h2>${urgent.filter((u) => u[0] > 0).length ? '<ul class="ops-u">' + urgent.filter((u) => u[0] > 0).map(([n, l, k]) => `<li><b>${nf(n)}</b> ${esc(l)} <button class="btn sm" data-go="${k}">${t('Open', 'Abrir')}</button></li>`).join('') + '</ul>' : `<p class="okmsg">${t('Nothing urgent. All clear.', 'Nada urgente. Todo en orden.')}</p>`}
+     ${pend.length ? `<p class="mut">${t('Waiting', 'Esperando')}: ${pend.slice(0, 8).map((o) => esc(o.name || '-')).join(', ')}</p>` : ''}</div>
+   <div class="card"><h2>${t('Last 7 days against the 7 before', 'Últimos 7 días frente a los 7 anteriores')}</h2><div class="kpis">${['registered', 'project', 'approved', 'intro', 'sale'].map(ww).join('') || `<p class="mut">-</p>`}</div></div>
+   <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
+   <div class="card"><h2>${t('Batch simulator', 'Simulador de tanda')}</h2><p class="mut">${t('Estimate only. Nothing is released from here.', 'Solo una estimación. Desde aquí no se suelta nada.')}</p>
+     <label class="f">${t('Company', 'Empresa')}<select id="sim-o">${orgs.map((o, i) => `<option value="${i}">${esc(o.name || '-')} (${esc((o.zones || []).join(', ') || '-')})</option>`).join('')}</select></label>
+     <label class="f">${t('Batch size', 'Tamaño de la tanda')}<input id="sim-n" type="number" min="50" step="50" value="${Number(st.initial_batch) || 1000}"></label><div id="sim-r"></div></div>
+   <div class="card"><h2>${t('Saturation per lead (30 days)', 'Saturación por lead (30 días)')}</h2>${sb2 ? `<p class="mut">${t('How many companies received the same lead. The rule allows', 'Cuántas empresas recibieron el mismo lead. La regla permite')} ${nf(st.max_sends_per_lead_30d || 2)} ${t('sends per lead in 30 days.', 'envíos por lead en 30 días.')}</p>
+     <div class="kpis">${kpi(t('Leads delivered', 'Leads entregados'), nf(sat.leads))}${kpi(t('To 1 company', 'A 1 empresa'), nf(sb2['1']))}${kpi(t('To 2 companies', 'A 2 empresas'), nf(sb2['2']))}${kpi(t('To 3 or more', 'A 3 o más'), nf(sb2['3+']))}</div>
+     ${sat.top && sat.top.length && sat.top[0].orgs > 1 ? table(sat.top.map((x) => ({ lead: x.id + '…', companies: x.orgs, sends: x.sends, at: x.last_at })), ['lead', 'companies', 'sends', 'at'], { at: (v) => dt(v) }) : `<p class="okmsg">${sat.leads ? t('No lead went to more than one company.', 'Ningún lead fue a más de una empresa.') : t('No leads delivered in the last 30 days.', 'No se entregaron leads en los últimos 30 días.')}</p>`}` : `<p class="mut">-</p>`}</div></div>`;
+  const sim = () => { const o = orgs[+$('#sim-o').value] || {}, n = Math.max(1, Number($('#sim-n').value) || 0), zs = (o.zones || []);
+    const av = zs.map((k) => [k, Number(zones[k] || 0)]), tot = av.reduce((a, x) => a + x[1], 0);
+    $('#sim-r').innerHTML = !zs.length ? `<p class="errmsg">${t('This company has no zones yet.', 'Esta empresa aún no tiene zonas.')}</p>`
+      : `<table><tbody>${av.map(([k, v]) => `<tr><td>${esc(cap(k))}</td><td style="text-align:right"><b>${nf(v)}</b> ${t('buyers with score 30+', 'compradores con nota 30+')}</td></tr>`).join('')}</tbody></table>
+       <p>${t('Up to', 'Hasta')} <b>${nf(Math.min(n, tot))}</b> ${t('leads could go in this batch', 'leads podrían ir en esta tanda')} (${t('asked', 'pedidos')} ${nf(n)}, ${t('available in its zones', 'disponibles en sus zonas')} ${nf(tot)}).</p>
+       <p class="mut">${t('The real release also skips leads that already got', 'La tanda real además salta los leads que ya recibieron')} ${nf(st.max_sends_per_lead_30d || 2)} ${t('sends in 30 days, unsubscribes, duplicates of the company\'s own leads and Eco Beach City investors.', 'envíos en 30 días, las bajas, los duplicados de los leads propios de la empresa y los inversores de Eco Beach City.')}</p>`; };
+  if (orgs.length) { $('#sim-o').onchange = sim; $('#sim-n').oninput = sim; sim(); } else $('#sim-r').innerHTML = `<p class="mut">${t('No companies yet.', 'Aún no hay empresas.')}</p>`;
+  body.onclick = (e) => { const g = e.target.closest('[data-go]'); if (g) { S.tab = g.dataset.go; tabs(); show(); } };
+}
+const WL = { registered: t('Companies registered', 'Empresas registradas'), project: t('With project', 'Con proyecto'), approved: t('Approved', 'Aprobadas'), intro: t('With introductions', 'Con presentaciones'), sale: t('With a sale', 'Con una venta') };
+// keyboard: 1-8 switch tabs; P toggles presentation mode (hides names, emails and phones)
+document.addEventListener('keydown', (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '') || document.querySelector('dialog[open]')) return;
+  if (/^[1-8]$/.test(e.key) && TABS[+e.key - 1] && !document.querySelector('tr.lpx-cur')) { e.preventDefault(); S.tab = TABS[+e.key - 1][0]; tabs(); show(); }
+  if (e.key === 'p' || e.key === 'P') { e.preventDefault(); pres(!document.body.classList.contains('ops-pres')); }
+});
+function pres(on) { document.body.classList.toggle('ops-pres', on); try { localStorage.setItem('ops-pres', on ? '1' : '0'); } catch (x) { /* */ } const b = $('#pres'); if (b) { b.textContent = on ? t('Presentation on', 'Presentación activada') : t('Presentation mode', 'Modo presentación'); b.setAttribute('aria-pressed', on ? 'true' : 'false'); } }
+
+const VIEWS = { today, network, companies, leads, money, signals, alerts, settings };
 function show() { body.onclick = null; guard(VIEWS[S.tab]); }
 
 (async () => {
@@ -159,5 +203,9 @@ function show() { body.onclick = null; guard(VIEWS[S.tab]); }
   document.title = t('Admin console', 'Consola de admin') + ' · LeadPool Club';
   const s = await needLogin('/ops/'); if (!s) return;
   $('#who').textContent = s.user.email;
+  const row = $('#who') && $('#who').parentNode;
+  if (row && !$('#pres')) { const pb = document.createElement('button'); pb.className = 'btn sm'; pb.id = 'pres'; pb.type = 'button'; pb.title = t('Hides names, emails and phones (key P)', 'Oculta nombres, emails y teléfonos (tecla P)'); pb.onclick = () => pres(!document.body.classList.contains('ops-pres')); row.insertBefore(pb, row.firstChild.nextSibling); }
+  let pr = false; try { pr = localStorage.getItem('ops-pres') === '1'; } catch (x) { /* */ } pres(pr);
+  if (!$('#ops-css')) { const c = document.createElement('style'); c.id = 'ops-css'; c.textContent = '.ops-u{list-style:none;margin:0;padding:0}.ops-u li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.ops-u li b{font:700 22px/1 "Inter Tight",Inter,sans-serif;min-width:44px}.ops-u li .btn{margin-left:auto}.ops-d{display:block;font-size:12.5px;margin-top:4px;color:var(--mut)}.ops-d.up{color:#13805a}.ops-d.dn{color:#b42318}body.ops-pres td[data-key="email"],body.ops-pres td[data-key="phone"],body.ops-pres td[data-key="full name"],body.ops-pres td[data-key="name"],body.ops-pres #who,body.ops-pres .ops-today .mut{filter:blur(6px);user-select:none}body.ops-pres .tab[data-k=leads]{display:none}'; document.head.appendChild(c); }
   tabs(); show();
 })();
