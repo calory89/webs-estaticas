@@ -78,7 +78,7 @@
 
   // ---------- admin side navigation, grouped by job
   var GROUPS = [['Today', ['today', 'ov', 'inbox', 'requests', 'crm']], ['Sales', ['pipe', 'cust', 'leads', 'xrays']], ['Delivery', ['board', 'clients', 'ops', 'agents']], ['Money', ['pay']], ['Insight', ['traffic', 'growth', 'reports', 'audits', 'graph', 'tools']], ['System', ['tests']]];
-  var KEYS = { h: 'today', o: 'ov', i: 'inbox', c: 'crm', p: 'pipe', u: 'cust', l: 'leads', x: 'xrays', b: 'board', k: 'clients', e: 'ops', a: 'agents', m: 'pay', g: 'growth', r: 'reports', t: 'tests', y: 'tools' };
+  var KEYS = { h: 'today', o: 'ov', i: 'inbox', q: 'requests', c: 'crm', p: 'pipe', u: 'cust', l: 'leads', x: 'xrays', b: 'board', k: 'clients', e: 'ops', a: 'agents', m: 'pay', g: 'growth', r: 'reports', t: 'tests', y: 'tools' };
   var grouped = '';
   function groupNav() {
     var nav = D.querySelector('nav.tabs'); if (!nav) return;
@@ -102,7 +102,7 @@
   // ---------- keyboard: g + letter jumps (admin), / search, ? help, d density, r refresh
   var pending = 0;
   function help() {
-    var rows = ADMIN ? [['/', 'Search in this section'], ['Ctrl K', 'Search everything and run commands'], ['g then h', 'Today'], ['g then o', 'Overview'], ['g then i', 'Inbox'], ['g then c', 'CRM'], ['g then p', 'Pipeline'], ['g then u', 'Customers'], ['g then l', 'Leads and emails'], ['g then x', 'X-rays'], ['g then b', 'Cases board'], ['g then k', 'Clients'], ['g then e', 'Operations'], ['g then a', 'Agents'], ['g then m', 'Payments'], ['g then t', 'Tests and health'], ['r', 'Refresh the data'], ['d', 'Compact or comfortable rows'], ['j / k', 'Next or previous item in Today'], ['Ctrl Z', 'Undo the last inline change (CRM)'], ['Esc', 'Close a customer record or this sheet'], ['?', 'Show this sheet']]
+    var rows = ADMIN ? [['/', 'Search in this section'], ['Ctrl K', 'Search everything and run commands'], ['g then h', 'Today'], ['g then o', 'Overview'], ['g then i', 'Inbox'], ['g then q', 'Requests'], ['g then c', 'CRM'], ['g then p', 'Pipeline'], ['g then u', 'Customers'], ['g then l', 'Leads and emails'], ['g then x', 'X-rays'], ['g then b', 'Cases board'], ['g then k', 'Clients'], ['g then e', 'Operations'], ['g then a', 'Agents'], ['g then m', 'Payments'], ['g then t', 'Tests and health'], ['r', 'Refresh the data'], ['d', 'Compact or comfortable rows'], ['j / k', 'Next or previous item in Today and in Requests'], ['e', 'Requests: write the email for the open request'], ['n', 'Requests: add a note'], ['Ctrl Z', 'Undo the last inline change (CRM)'], ['Esc', 'Close a customer record or this sheet'], ['?', 'Show this sheet']]
       : [['n', 'Open a new case'], ['m', 'Go to messages'], ['d', 'Compact or comfortable layout'], ['Ctrl Enter', 'Send a message'], ['?', 'Show this sheet']];
     modal('Keyboard shortcuts', '<dl class="kc-keys">' + rows.map(function (r) { return '<dt>' + r[0].split(' ').map(function (k) { return k === 'then' ? '<span>then</span>' : '<kbd>' + k + '</kbd>'; }).join(' ') + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl>');
   }

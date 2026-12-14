@@ -4,6 +4,15 @@
   {
    "date": "2026-12-14",
    "kind": "shipped",
+   "url": "/portal/demo/",
+   "text": "Buyer portal: your next step at the top of each case, a section bar, messages kept while you write them and four quick questions. The request form now shows what happens after you send it, in 8 languages",
+   "tl": {
+    "es": "Portal del comprador: tu siguiente paso arriba en cada caso, una barra de secciones, los mensajes se guardan mientras los escribes y cuatro preguntas rápidas. El formulario de solicitud ahora explica qué pasa después de enviarlo, en 8 idiomas"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "shipped",
    "url": "/projects/new-york-buildings-permit-times/",
    "text": "New register lists: Florida condominiums turning 30 each year from 2026 to 2030 (milestone inspection), how long New York took to approve 23,793 new residential buildings (median 126 days), and 6,310 NSW strata plans registered since 2018. Every register page now has a pre-purchase check request and alerts for its market",
    "tl": {

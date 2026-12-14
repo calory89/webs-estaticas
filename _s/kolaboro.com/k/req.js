@@ -31,7 +31,7 @@
     '.kq-b{margin-top:14px;min-height:48px;min-width:200px}.kq-b[disabled]{opacity:.65;cursor:progress}' +
     '.kq-sum{background:#FDE2D6;color:#7A1D0B;border-radius:12px;padding:10px 12px;margin:0 0 12px}.kq-sum:empty{display:none}' +
     '.kq-ok h2{display:flex;gap:10px;align-items:center}.kq-ok h2::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--ok,#1E9E6A);flex:none}' +
-    '.kq-ref{display:inline-block;font:700 1.25rem/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;background:var(--paper,#F6F5F0);border:1px dashed var(--line,#C9CDD2);border-radius:10px;padding:8px 12px;margin:6px 0 10px;user-select:all}' +
+    '.kq-ref{display:inline-block;font:700 1.25rem/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;background:var(--paper,#F6F5F0);border:1px dashed var(--line,#C9CDD2);border-radius:10px;padding:8px 12px;margin:6px 0 10px;user-select:all}.kq-refrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.kq-copy{border:1px solid var(--line,#C9CDD2);background:transparent;color:inherit;border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer;min-height:40px;margin:0 0 4px}.kq-copy:hover{border-color:currentColor}.kq-nt{margin:8px 0 0;font-size:1rem}.kq-next{margin:6px 0 12px;padding-inline-start:20px}.kq-next li{margin:4px 0}' +
     '@media (max-width:640px){.kq-g,.kq-sv{grid-template-columns:1fr}.kq-b{width:100%}}';
   document.head.appendChild(css);
   function fallback() { box.innerHTML = '<div class="kq"><p>' + esc('Write to us at') + ' <a href="mailto:carlos@kolaboro.com">carlos@kolaboro.com</a></p></div>'; }
@@ -42,7 +42,7 @@
     e.preventDefault(); box.scrollIntoView({ behavior: 'smooth', block: 'start' });
     var n = document.getElementById('kq-name'); if (n) setTimeout(function () { n.focus({ preventScroll: true }); }, 400);
   });
-  fetch('/data/req-i18n.json?v=n36e-1').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { ALL = d; T = d[lang] || d.en; render(); }).catch(fallback);
+  fetch('/data/req-i18n.json?v=p63a').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { ALL = d; T = d[lang] || d.en; render(); }).catch(fallback);
 
   function field(id, label, type, extra, opt, help) {
     return '<div class="kq-f' + (extra && extra.wide ? ' kq-w' : '') + '"><label for="kq-' + id + '">' + esc(label) + (opt ? ' <small>(' + esc(T.opt) + ')</small>' : '') + '</label>' +
@@ -103,7 +103,13 @@
   }
   function done(ref, p) {
     try { if (window.gtag) gtag('event', 'request_submit', { service: p.service, lang: p.lang }); } catch (e) {}
-    box.innerHTML = '<div class="kq kq-ok" role="status"><h2 id="kq-done" tabindex="-1">' + esc(T.done_title) + '</h2><p>' + esc(p.service === 'add' ? T.done_add : T.done) + '</p><p style="margin:0">' + esc(T.ref) + ':</p><div class="kq-ref">' + esc(ref) + '</div><p class="kq-h">' + esc(T.done_mail) + '</p></div>';
+    // p63 (14 Dec 2026): a button to copy the reference and, for paid services, the four steps that follow
+    var steps = p.service !== 'add' && T.next_title ? '<h3 class="kq-nt">' + esc(T.next_title) + '</h3><ol class="kq-next">' + [T.next_1, T.next_2, T.next_3, T.next_4].filter(Boolean).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' : '';
+    box.innerHTML = '<div class="kq kq-ok" role="status"><h2 id="kq-done" tabindex="-1">' + esc(T.done_title) + '</h2><p>' + esc(p.service === 'add' ? T.done_add : T.done) + '</p><p style="margin:0">' + esc(T.ref) + ':</p><div class="kq-refrow"><div class="kq-ref">' + esc(ref) + '</div>' + (T.copy ? '<button type="button" class="kq-copy" id="kq-copy">' + esc(T.copy) + '</button>' : '') + '</div>' + steps + '<p class="kq-h">' + esc(T.done_mail) + '</p></div>';
+    var cb = document.getElementById('kq-copy');
+    if (cb) cb.onclick = function () { var ok = function () { cb.textContent = T.copied || T.copy; setTimeout(function () { cb.textContent = T.copy; }, 2500); };
+      try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(ref).then(ok, function () {}); return; } } catch (e) {}
+      try { var r = document.createRange(); r.selectNodeContents(box.querySelector('.kq-ref')); var g = getSelection(); g.removeAllRanges(); g.addRange(r); if (document.execCommand('copy')) ok(); } catch (e) {} };
     var h = document.getElementById('kq-done'); if (h) h.focus();
   }
 })();

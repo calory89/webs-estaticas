@@ -5,6 +5,8 @@
      X-rays, per-domain conversion (checkout, PayPal, leads, cases, paid), daily counts. Anonymous runs: domain and query only.
    - Saved views: name and keep the current filters of the CRM, Customers and Leads tabs (this device only, localStorage).
    - Palette providers: saved views, X-ray domains and Today items in Ctrl/Cmd+K.
+   - p63 (14 Dec 2026): Today opens with "Service requests" (window.KBREQ from /k/reqadm.js): first replies due against the
+     24-hour promise, follow-ups due and stages with no movement.
    Everything uses the existing admin RPCs (kolaboro_admin, kolaboro_ops) plus kolaboro_xray_admin; nothing runs before sign-in. */
 (function(){
   var A = window.KBADM; if (!A || window.__kbcrm3) return; window.__kbcrm3 = 1;
@@ -56,7 +58,10 @@
     var stOf = window.KBCRM ? KBCRM.stOf : function(l){ return ({ paid: 'won', no: 'lost' })[l.status] || l.status || 'new'; };
     var byLead = {}; L.forEach(function(l){ byLead[l.id] = l; });
     var noted = {}; N.forEach(function(n){ if (n.lead_id) noted[n.lead_id] = 1; });
-    var M = { reply: [], call: [], cases: [], pay: [] };
+    var M = { reply: [], call: [], cases: [], pay: [], req: [] };
+    // p63: service requests from the request form (Requests tab, /k/reqadm.js) that need something today: the first reply the form
+    // promises within 24 hours, follow-ups due, and stages with no movement
+    if (window.KBREQ) try { KBREQ.needs().forEach(function(r){ var u = KBREQ.urg(r); M.req.push({ k: 'req', id: 'q' + r.id, r: r, late: u.lvl > 1, t: (r.project || r.project_slug || r.country || r.ref) + ' · ' + (r.name || r.email || ''), s: r.ref + ' · ' + KBREQ.service(r.service) + ' · ' + KBREQ.label(r.status) + ' · ' + u.text }); }); } catch (e) {}
     // reply: last client messages with no answer after them
     U.forEach(function(u){ (u.cases || []).forEach(function(c){ var ms = c.messages || [], w = null; for (var i = ms.length - 1; i >= 0; i--) { if (ms[i].admin) break; w = ms[i].at; }
       if (w) M.reply.push({ k: 'reply', id: 'r' + c.id, at: w, late: hrs(w) > 24, u: u, c: c, t: (u.name || u.email) + ' is waiting ' + ago(w), s: (c.project_name || c.code) + ': "' + String(ms[ms.length - 1].body || '').slice(0, 90) + '"' }); }); });
@@ -89,6 +94,8 @@
   var LAST = [];
   function acts(x){
     var l = x.l, b = function(a, label, extra){ return '<button type="button" class="btn2 kt-a" data-a="' + a + '" data-id="' + esc(x.id) + '"' + (extra || '') + '>' + label + '</button>'; };
+    if (x.k === 'req') { var rw = String(x.r.phone || '').replace(/[^\d]/g, '');
+      return b('rqwrite', x.r.status === 'new' && x.r.service !== 'add' ? 'Write the reply' : 'Open request', ' data-primary') + (rw.length > 6 ? '<a class="btn2 kt-a" href="https://wa.me/' + rw + '" target="_blank" rel="noopener">WhatsApp</a>' : '') + (x.r.status === 'new' ? b('rqdone', 'Contacted') : '') + (x.r.status === 'new' && x.r.service !== 'add' ? b('rqopen', 'Open') : ''); }
     if (x.k === 'reply') return b('reply', 'Reply', ' data-primary');
     if (x.k === 'next' || x.k === 'fresh' || (x.k === 'task' && l)) {
       var wa = String(l.phone || '').replace(/[^\d]/g, ''), h = '<a class="btn2 kt-a" data-primary href="mailto:' + esc(l.email) + '">Email</a>' + (wa ? '<a class="btn2 kt-a" href="https://wa.me/' + wa + '" target="_blank" rel="noopener">WhatsApp</a>' : '');
@@ -108,16 +115,17 @@
         : '<p class="kt-none">' + empty + '</p>') + '</div>';
   }
   function renderToday(){
-    if (!D) return; var M = model(), n = M.reply.length + M.call.length + M.cases.length + M.pay.filter(function(x){ return x.k !== 'due'; }).length;
+    if (!D) return; var M = model(), n = M.req.length + M.reply.length + M.call.length + M.cases.length + M.pay.filter(function(x){ return x.k !== 'due'; }).length;
     var badge = $('kt-n'); badge.style.display = n ? 'inline-block' : 'none'; badge.textContent = n;
     if (sec.classList.contains('hide')) return;
-    LAST = [].concat(M.reply, M.call, M.cases, M.pay);
+    LAST = [].concat(M.req, M.reply, M.call, M.cases, M.pay);
     var xr = XR[7], tx = '';
     if (xr && xr.totals) { var d0 = utc(0), tdn = (xr.daily || []).filter(function(x){ return x.d === d0; })[0];
       tx = '<p class="kt-x">X-rays: <b>' + (tdn ? tdn.n : 0) + '</b> sealed today, <b>' + xr.totals.xrays + '</b> in 7 days, ' + xr.totals.checkout + ' opened the checkout, ' + xr.totals.paid + ' became paid cases. <button type="button" class="btn2 kt-a" data-a="xrays">X-ray log</button></p>'; }
     var a = document.activeElement, keep = a && a.closest && a.closest('#t-today .kt-item'); keep = keep && keep.dataset.k;
     sec.innerHTML = '<div class="kt-head"><div><h2 class="kt-h">' + new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' }) + '</h2><p class="muted" style="margin:2px 0 0">' + (n ? n + ' thing' + (n > 1 ? 's' : '') + ' to do. Late items first.' : 'Nothing waiting. Good moment for outreach.') + ' <span class="kt-keys"><kbd>j</kbd> <kbd>k</kbd> move, <kbd>Enter</kbd> first action</span></p></div></div>' + tx +
       '<div class="kt-grid">' +
+      (window.KBREQ ? list('Service requests', 'Requests from the form on /book/ and the pricing pages. The form promises a first email within 24 hours. Also follow-ups due and requests with no movement.', M.req, KBREQ.loaded() ? 'No request is waiting.' : 'Loading the requests…') : '') +
       list('Reply to clients', 'Client messages with no answer yet. The portal promises a reply within one working day.', M.reply, 'Nobody is waiting for a reply.') +
       list('Call or email', 'Next actions due, tasks due and fresh leads nobody has contacted (last 72 h, with a phone, a project link or a check request).', M.call, 'No calls or emails due.') +
       list('Cases due', 'Paid cases without a report: overdue, due in 3 days, or ' + STALL + '+ days in the same stage. Site visits the agent submitted.', M.cases, 'No case is due or stuck.') +
@@ -129,6 +137,9 @@
   sec.addEventListener('click', function(e){
     var b = e.target.closest('[data-a]'); if (!b) return; var a = b.dataset.a, x = byId(b.dataset.id) || {};
     if (a === 'xrays') { goTab('xrays'); return; }
+    if (a === 'rqopen' && x.r && window.KBREQ) { KBREQ.open(x.r.id); return; }
+    if (a === 'rqwrite' && x.r && window.KBREQ) { if (x.r.status === 'new' && x.r.service !== 'add') KBREQ.write(x.r.id); else KBREQ.open(x.r.id); return; }
+    if (a === 'rqdone' && x.r && window.KBREQ) { b.disabled = true; KBREQ.contacted(x.r.id).then(function(){ renderToday(); }); return; }
     if (a === 'reply' || a === 'inbox') { goTab('inbox'); setTimeout(function(){ var t = document.querySelector('[data-ib="' + x.c.id + '"]'); if (t) { t.click(); setTimeout(function(){ var ta = document.querySelector('#ib-f textarea'); if (ta) ta.focus(); }, 30); } }, 30); return; }
     if (a === 'open' && x.l && window.KBCRM) { KBCRM.open(x.l.id); return; }
     if (a === 'contacted' && x.l && window.KBCRM) { KBCRM.edit([x.l.id], KBCRM.has() ? { status: 'contacted', next_action: '' } : { status: 'contacted' }, 'inline').then(renderToday); return; }
@@ -236,6 +247,7 @@
 
   // ---------- wiring
   document.addEventListener('kbadm', function(e){ D = e.detail; renderToday(); if (!sec.classList.contains('hide')) extra(); if ($('t-xrays') && !$('t-xrays').classList.contains('hide')) xload(); vsync(); });
+  document.addEventListener('kbreq', function(){ renderToday(); });   // p63: the requests arrive from their own RPC a moment after the main payload
   if (A.D) { D = A.D; renderToday(); }
   // open Today first unless another tab was remembered
   setTimeout(function(){ var t = null; try { t = localStorage.getItem('kb-adm-tab'); } catch (e) {} if (!t || t === 'today') { tb.click(); } }, 30);

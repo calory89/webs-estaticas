@@ -59,7 +59,14 @@
   "title_add": "Ask us to add and check a project",
   "intro_add": "Free. Tell us the project (a name or its website). We look it up in the official registers and public sources we read, publish its page if the sources allow, and email you the link.",
   "done_add": "We received your request to add this project. We will look it up in the official registers and public sources we read, and email you when its page is live, or tell you if we could not find enough public sources to publish it. It is free.",
-  "pay_add": "Nothing to pay: adding a project and its free check cost nothing."
+  "pay_add": "Nothing to pay: adding a project and its free check cost nothing.",
+  "copy": "Copy the reference",
+  "copied": "Copied",
+  "next_title": "What happens next",
+  "next_1": "Within 24 hours we email you to confirm a local agent for your location.",
+  "next_2": "Once the agent is confirmed, we send the price and a payment link. You pay nothing before that.",
+  "next_3": "After payment the work starts, and we tell you when the site visit has a date.",
+  "next_4": "You receive the results by email, with the source of each fact."
  },
  "es": {
   "title": "Solicitar un servicio",
@@ -110,7 +117,14 @@
   "title_add": "Pídenos añadir y revisar un proyecto",
   "intro_add": "Gratis. Dinos el proyecto (un nombre o su web). Lo buscamos en los registros oficiales y las fuentes públicas que leemos, publicamos su página si las fuentes lo permiten y te enviamos el enlace.",
   "done_add": "Hemos recibido tu solicitud para añadir este proyecto. Lo buscaremos en los registros oficiales y las fuentes públicas que leemos, y te escribiremos cuando su página esté publicada, o te diremos si no encontramos fuentes públicas suficientes para publicarla. Es gratis.",
-  "pay_add": "No hay nada que pagar: añadir un proyecto y su revisión gratuita no cuestan nada."
+  "pay_add": "No hay nada que pagar: añadir un proyecto y su revisión gratuita no cuestan nada.",
+  "copy": "Copiar la referencia",
+  "copied": "Copiada",
+  "next_title": "Qué pasa ahora",
+  "next_1": "En 24 horas te escribimos por email para confirmar un agente local en tu zona.",
+  "next_2": "Con el agente confirmado, te enviamos el precio y un enlace de pago. Antes de eso no pagas nada.",
+  "next_3": "Tras el pago empieza el trabajo y te avisamos cuando la visita a la obra tenga fecha.",
+  "next_4": "Recibes los resultados por email, con la fuente de cada dato."
  },
  "fr": {
   "title": "Demander un service",
@@ -161,7 +175,14 @@
   "title_add": "Demandez-nous d’ajouter et de vérifier un projet",
   "intro_add": "Gratuit. Indiquez le projet (un nom ou son site). Nous le cherchons dans les registres officiels et les sources publiques que nous lisons, publions sa page si les sources le permettent et vous envoyons le lien.",
   "done_add": "Nous avons bien reçu votre demande d’ajout de ce projet. Nous le rechercherons dans les registres officiels et les sources publiques que nous lisons, et vous écrirons quand sa page sera en ligne, ou vous dirons si nous n’avons pas trouvé assez de sources publiques pour la publier. C’est gratuit.",
-  "pay_add": "Rien à payer : l’ajout d’un projet et sa vérification gratuite ne coûtent rien."
+  "pay_add": "Rien à payer : l’ajout d’un projet et sa vérification gratuite ne coûtent rien.",
+  "copy": "Copier la référence",
+  "copied": "Copiée",
+  "next_title": "La suite",
+  "next_1": "Sous 24 heures, nous vous écrivons par e-mail pour confirmer un agent local dans votre zone.",
+  "next_2": "Une fois l'agent confirmé, nous vous envoyons le prix et un lien de paiement. Vous ne payez rien avant.",
+  "next_3": "Après le paiement, le travail commence et nous vous prévenons quand la visite du site a une date.",
+  "next_4": "Vous recevez les résultats par e-mail, avec la source de chaque fait."
  },
  "de": {
   "title": "Leistung anfragen",
@@ -212,7 +233,14 @@
   "title_add": "Bitten Sie uns, ein Projekt aufzunehmen und zu prüfen",
   "intro_add": "Kostenlos. Nennen Sie uns das Projekt (Name oder Website). Wir suchen es in den amtlichen Registern und öffentlichen Quellen, die wir lesen, veröffentlichen seine Seite, wenn die Quellen es erlauben, und senden Ihnen den Link.",
   "done_add": "Wir haben Ihre Anfrage erhalten, dieses Projekt aufzunehmen. Wir suchen es in den amtlichen Registern und öffentlichen Quellen, die wir lesen, und schreiben Ihnen, sobald seine Seite online ist, oder sagen Ihnen, wenn wir nicht genug öffentliche Quellen für eine Veröffentlichung gefunden haben. Es ist kostenlos.",
-  "pay_add": "Nichts zu bezahlen: Die Aufnahme eines Projekts und seine kostenlose Prüfung kosten nichts."
+  "pay_add": "Nichts zu bezahlen: Die Aufnahme eines Projekts und seine kostenlose Prüfung kosten nichts.",
+  "copy": "Referenz kopieren",
+  "copied": "Kopiert",
+  "next_title": "So geht es weiter",
+  "next_1": "Innerhalb von 24 Stunden schreiben wir Ihnen per E-Mail, um einen Agenten vor Ort zu bestätigen.",
+  "next_2": "Sobald der Agent bestätigt ist, senden wir Ihnen den Preis und einen Zahlungslink. Vorher zahlen Sie nichts.",
+  "next_3": "Nach der Zahlung beginnt die Arbeit, und wir melden uns, sobald der Besuch vor Ort einen Termin hat.",
+  "next_4": "Sie erhalten die Ergebnisse per E-Mail, mit der Quelle zu jeder Angabe."
  },
  "nl": {
   "title": "Een dienst aanvragen",
@@ -263,7 +291,14 @@
   "title_add": "Vraag ons een project toe te voegen en te controleren",
   "intro_add": "Gratis. Noem het project (een naam of de website). We zoeken het op in de officiële registers en openbare bronnen die we lezen, publiceren de pagina als de bronnen dat toelaten en mailen je de link.",
   "done_add": "We hebben je verzoek ontvangen om dit project toe te voegen. We zoeken het op in de officiële registers en openbare bronnen die we lezen, en mailen je zodra de pagina online staat, of laten je weten als we niet genoeg openbare bronnen vonden om haar te publiceren. Het is gratis.",
-  "pay_add": "Niets te betalen: een project toevoegen en de gratis controle kosten niets."
+  "pay_add": "Niets te betalen: een project toevoegen en de gratis controle kosten niets.",
+  "copy": "Referentie kopiëren",
+  "copied": "Gekopieerd",
+  "next_title": "Hoe het verdergaat",
+  "next_1": "Binnen 24 uur mailen wij u om een lokale agent voor uw locatie te bevestigen.",
+  "next_2": "Zodra de agent is bevestigd, sturen wij u de prijs en een betaallink. Tot die tijd betaalt u niets.",
+  "next_3": "Na de betaling begint het werk en laten wij u weten wanneer het bezoek ter plaatse een datum heeft.",
+  "next_4": "U ontvangt de resultaten per e-mail, met de bron van elk feit."
  },
  "ru": {
   "title": "Заказать услугу",
@@ -314,7 +349,14 @@
   "title_add": "Попросите нас добавить и проверить проект",
   "intro_add": "Бесплатно. Назовите проект (название или сайт). Мы проверим его по официальным реестрам и открытым источникам, которые читаем, опубликуем его страницу, если источники это позволяют, и пришлём вам ссылку.",
   "done_add": "Мы получили вашу просьбу добавить этот проект. Мы проверим его по официальным реестрам и открытым источникам, которые читаем, и напишем вам, когда его страница будет опубликована, или сообщим, если не нашли достаточно открытых источников для публикации. Это бесплатно.",
-  "pay_add": "Платить ничего не нужно: добавление проекта и его бесплатная проверка ничего не стоят."
+  "pay_add": "Платить ничего не нужно: добавление проекта и его бесплатная проверка ничего не стоят.",
+  "copy": "Скопировать номер",
+  "copied": "Скопировано",
+  "next_title": "Что будет дальше",
+  "next_1": "В течение 24 часов мы напишем вам по электронной почте, чтобы подтвердить местного агента.",
+  "next_2": "Когда агент подтверждён, мы отправим цену и ссылку на оплату. До этого вы ничего не платите.",
+  "next_3": "После оплаты начинается работа, и мы сообщим, когда будет назначена дата выезда на объект.",
+  "next_4": "Результаты вы получите по электронной почте, с источником по каждому факту."
  },
  "zh": {
   "title": "申请服务",
@@ -365,7 +407,14 @@
   "title_add": "请我们添加并核查一个项目",
   "intro_add": "免费。告诉我们项目名称或网站。我们会在所查阅的官方登记册和公开来源中查找，如来源允许即发布其页面，并把链接发给您。",
   "done_add": "我们已收到您添加此项目的请求。我们会在所查阅的官方登记册和公开来源中查找该项目，页面上线后给您发邮件；如果找不到足够的公开来源来发布，也会告诉您。此服务免费。",
-  "pay_add": "无需付费：添加项目及其免费核查不收取任何费用。"
+  "pay_add": "无需付费：添加项目及其免费核查不收取任何费用。",
+  "copy": "复制编号",
+  "copied": "已复制",
+  "next_title": "接下来的步骤",
+  "next_1": "我们会在 24 小时内通过邮件联系您，确认您所在地点的当地代理。",
+  "next_2": "代理确认后，我们会把价格和付款链接发给您。在此之前您无需付款。",
+  "next_3": "付款后工作开始，现场查看的日期确定后我们会通知您。",
+  "next_4": "您将通过邮件收到结果，每项事实都附有来源。"
  },
  "ar": {
   "title": "طلب خدمة",
@@ -416,6 +465,13 @@
   "title_add": "اطلب منا إضافة مشروع وفحصه",
   "intro_add": "مجانًا. أخبرنا بالمشروع (اسمه أو موقعه). نبحث عنه في السجلات الرسمية والمصادر العامة التي نقرؤها، وننشر صفحته إذا سمحت المصادر بذلك، ونرسل إليك الرابط.",
   "done_add": "لقد استلمنا طلبك لإضافة هذا المشروع. سنبحث عنه في السجلات الرسمية والمصادر العامة التي نقرؤها، وسنراسلك عندما تُنشر صفحته، أو نخبرك إذا لم نجد مصادر عامة كافية لنشرها. الخدمة مجانية.",
-  "pay_add": "لا شيء للدفع: إضافة مشروع وفحصه المجاني لا يكلفان شيئًا."
+  "pay_add": "لا شيء للدفع: إضافة مشروع وفحصه المجاني لا يكلفان شيئًا.",
+  "copy": "نسخ الرقم المرجعي",
+  "copied": "تم النسخ",
+  "next_title": "ماذا يحدث بعد ذلك",
+  "next_1": "خلال 24 ساعة نراسلك بالبريد الإلكتروني لتأكيد وكيل محلي في موقعك.",
+  "next_2": "بعد تأكيد الوكيل نرسل لك السعر ورابط الدفع. لا تدفع أي شيء قبل ذلك.",
+  "next_3": "بعد الدفع يبدأ العمل، ونخبرك عند تحديد موعد زيارة الموقع.",
+  "next_4": "تصلك النتائج بالبريد الإلكتروني مع مصدر كل معلومة."
  }
 }
