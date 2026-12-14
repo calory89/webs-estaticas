@@ -1,0 +1,112 @@
+// LeadPool Club, "How to send" tab: template studio (tanda 19, 14-dic-2026).
+// Templates per buyer language with variables and a preview filled with a real lead of the batch,
+// spam and tone checks (no promised returns, no false scarcity), saved quick replies.
+// Everything is saved in this browser. Nothing is sent from here: "Open in my email" opens the company's own mail app.
+import { $, esc, rpc, links } from '/lp-sb.js?v=2';
+
+const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
+const t = (en, es) => (ES ? es : en);
+const LANGS = [['en', 'English'], ['es', 'Español'], ['pt', 'Português'], ['fr', 'Français'], ['de', 'Deutsch'], ['it', 'Italiano'], ['nl', 'Nederlands']];
+const DEF = {
+  en: ['{name}, still looking in {zone}?', 'Hi {name},\n\nYou asked about buying a home in Indonesia, so this may interest you: {project}, in {zone}, from {price}.\n\n- {point1}\n- {point2}\n\nBook a 15-minute call: {call_link}\nOr visit us: {visit_link}\n\nIs it to live in or to rent out? Just reply to this email.\n\nNot interested? One click: {unsubscribe_url}\n\n{your_name}'],
+  es: ['{name}, ¿sigues buscando en {zone}?', 'Hola {name}:\n\nPreguntaste por comprar una casa en Indonesia, así que esto te puede interesar: {project}, en {zone}, desde {price}.\n\n- {point1}\n- {point2}\n\nReserva una llamada de 15 minutos: {call_link}\nO ven a verlo: {visit_link}\n\n¿Lo buscas para vivir o para alquilar? Responde a este email.\n\n¿No te interesa? Un clic: {unsubscribe_url}\n\n{your_name}'],
+  pt: ['{name}, ainda procura em {zone}?', 'Olá {name},\n\nPerguntou por comprar uma casa na Indonésia, por isso isto pode interessar-lhe: {project}, em {zone}, a partir de {price}.\n\n- {point1}\n- {point2}\n\nMarque uma chamada de 15 minutos: {call_link}\nOu venha visitar: {visit_link}\n\nProcura para viver ou para arrendar? Basta responder a este email.\n\nNão tem interesse? Um clique: {unsubscribe_url}\n\n{your_name}'],
+  fr: ['{name}, vous cherchez toujours à {zone} ?', 'Bonjour {name},\n\nVous vous êtes renseigné sur l\'achat d\'une maison en Indonésie, ceci peut donc vous intéresser : {project}, à {zone}, à partir de {price}.\n\n- {point1}\n- {point2}\n\nRéservez un appel de 15 minutes : {call_link}\nOu venez le voir : {visit_link}\n\nC\'est pour y vivre ou pour louer ? Répondez simplement à cet email.\n\nPas intéressé ? Un clic : {unsubscribe_url}\n\n{your_name}'],
+  de: ['{name}, suchen Sie noch in {zone}?', 'Hallo {name},\n\nSie haben sich nach einem Haus in Indonesien erkundigt, daher könnte Sie das interessieren: {project} in {zone}, ab {price}.\n\n- {point1}\n- {point2}\n\nBuchen Sie ein 15-minütiges Gespräch: {call_link}\nOder besuchen Sie uns: {visit_link}\n\nSuchen Sie zum Wohnen oder zum Vermieten? Antworten Sie einfach auf diese E-Mail.\n\nKein Interesse? Ein Klick: {unsubscribe_url}\n\n{your_name}'],
+  it: ['{name}, cerchi ancora a {zone}?', 'Ciao {name},\n\nHai chiesto informazioni per comprare una casa in Indonesia, quindi questo potrebbe interessarti: {project}, a {zone}, da {price}.\n\n- {point1}\n- {point2}\n\nPrenota una chiamata di 15 minuti: {call_link}\nOppure vieni a vederlo: {visit_link}\n\nLo cerchi per viverci o per affittarlo? Rispondi a questa email.\n\nNon ti interessa? Un clic: {unsubscribe_url}\n\n{your_name}'],
+  nl: ['{name}, zoek je nog in {zone}?', 'Hallo {name},\n\nJe vroeg naar een huis kopen in Indonesië, dus dit kan je interesseren: {project}, in {zone}, vanaf {price}.\n\n- {point1}\n- {point2}\n\nPlan een gesprek van 15 minuten: {call_link}\nOf kom kijken: {visit_link}\n\nZoek je om er te wonen of om te verhuren? Beantwoord gewoon deze e-mail.\n\nGeen interesse? Eén klik: {unsubscribe_url}\n\n{your_name}'],
+};
+const PF = [['project', t('Project name', 'Nombre del proyecto')], ['price', t('Price from', 'Precio desde')], ['point1', t('Difference 1', 'Diferencia 1')], ['point2', t('Difference 2', 'Diferencia 2')],
+  ['call_link', t('Link to book a call', 'Enlace para reservar llamada')], ['visit_link', t('Link to book a visit', 'Enlace para reservar visita')], ['your_name', t('Your name', 'Tu nombre')]];
+const QR0 = [
+  [t('What is leasehold?', '¿Qué es el leasehold?'), t('Foreigners usually buy on leasehold: a long lease (often 25 to 30 years, extendable) registered with a notary. We send you the draft contract and you can review it with your own lawyer before paying anything.', 'Los extranjeros suelen comprar en leasehold: un arrendamiento largo (a menudo de 25 a 30 años, ampliable) registrado ante notario. Te enviamos el borrador del contrato y puedes revisarlo con tu propio abogado antes de pagar nada.')],
+  [t('Price list and plans', 'Lista de precios y planos'), t('Here is the price list and the plans of the units that are still available. Tell me which one you like and I will send you the payment schedule.', 'Aquí tienes la lista de precios y los planos de las unidades que siguen disponibles. Dime cuál te gusta y te envío el calendario de pagos.')],
+  [t('Visit', 'Visita'), t('You are welcome to visit. Tell me two dates that suit you and we will pick you up at the airport or meet you at the project.', 'Puedes venir a verlo cuando quieras. Dime dos fechas que te vengan bien y te recogemos en el aeropuerto o quedamos en el proyecto.')],
+];
+const SPAM = ['free', 'gratis', '100%', 'act now', 'click here', 'haz clic aquí', 'winner', 'cash', '$$$', '€€€', 'risk-free', 'sin riesgo', 'no cost', 'cheap', 'barato', 'urgent', 'urgente'];
+const TONE = [/guarante\w*\s+(return|yield|income|rent)/i, /garantiz\w*\s+(rentab|retorno|ingres|alquiler)/i, /\b\d{1,2}\s?%\s*(roi|yield|return|rentabilidad|retorno|anual)/i, /\broi\b/i, /rentabilidad (asegurada|garantizada)/i, /only \d+ (left|remaining)/i, /(solo|sólo) quedan? \d+/i, /last (units?|chance)/i, /(últimas|ultimas) unidades/i, /limited time|hurry|don.t miss|no te lo pierdas|date prisa|por tiempo limitado/i, /rendement garanti|garantierte rendite|rendimento garantito|rentabilidade garantida/i];
+
+const ls = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || 'null') ?? d; } catch (e) { return d; } };
+const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* full */ } };
+const tplOf = (l) => (ls('lp-tpl', {})[l] || DEF[l] || DEF.en);
+
+function fill(txt, lead, proj) {
+  const z = lead ? (Object.entries(lead.interests || {}).sort((a, b) => b[1] - a[1])[0] || [])[0] : '';
+  const L = lead ? links(lead.token, z || '') : {};
+  const v = { name: lead ? String(lead.full_name || '').split(/\s+/)[0] : t('Anna', 'Ana'), zone: proj.zone || (z ? z.charAt(0).toUpperCase() + z.slice(1) : '') || 'Sumba', ...proj, ...L };
+  return txt.replace(/\{(\w+)\}/g, (m, k) => (v[k] != null && v[k] !== '' ? v[k] : m));
+}
+function check(subject, body) {
+  const out = [], all = subject + '\n' + body, low = all.toLowerCase();
+  if (!/\{unsubscribe_url\}/.test(body)) out.push(['r', t('Add the unsubscribe link {unsubscribe_url}. Without it the email must not be sent.', 'Añade el enlace de baja {unsubscribe_url}. Sin él no se puede enviar.')]);
+  TONE.forEach((re) => { const m = all.match(re); if (m) out.push(['r', t('Remove "', 'Quita "') + m[0] + t('": no promised returns and no false scarcity in the network.', '": en la red no se prometen rentabilidades ni se usa escasez falsa.')]); });
+  SPAM.forEach((w) => { if (low.includes(w)) out.push(['o', t('Word that often lands in spam: ', 'Palabra que suele ir a spam: ') + w]); });
+  if ((all.match(/!/g) || []).length > 2) out.push(['o', t('Too many exclamation marks.', 'Demasiados signos de exclamación.')]);
+  if (/\b[A-Z]{5,}\b/.test(subject)) out.push(['o', t('Avoid capital letters in the subject.', 'Evita mayúsculas en el asunto.')]);
+  if (subject.length > 60) out.push(['o', t('Subject longer than 60 characters: it gets cut on phones.', 'Asunto de más de 60 caracteres: se corta en el móvil.')]);
+  const nl = (body.match(/https?:\/\/|\{(call_link|visit_link|interested_url|survey_url)\}/g) || []).length;
+  if (nl > 4) out.push(['o', t('More than 4 links: keep one or two.', 'Más de 4 enlaces: deja uno o dos.')]);
+  const words = body.split(/\s+/).filter(Boolean).length;
+  if (words > 180) out.push(['o', t('Long email (', 'Email largo (') + words + t(' words). Under 120 gets more replies.', ' palabras). Por debajo de 120 recibe más respuestas.')]);
+  if (!/\?/.test(body)) out.push(['o', t('Ask one easy question: replies raise the score and your next batch.', 'Haz una pregunta fácil: las respuestas suben la nota y tu próxima tanda.')]);
+  return out;
+}
+
+export async function studio(el, batchId) {
+  const proj = ls('lp-proj', {});
+  let leads = [];
+  if (batchId) { try { leads = (await rpc('lp_my_batch_rows', { p_batch: batchId })).filter((r) => !r.opted_out).slice(0, 300); } catch (e) { leads = []; } }
+  let lang = ES ? 'es' : 'en';
+  el.innerHTML = `<div class="card lps"><h2>${t('Template studio', 'Estudio de plantillas')}</h2>
+    <p class="mut">${t('One template per buyer language. The preview uses a real lead of your last batch, with their own unsubscribe and tracking links. Saved in this browser.', 'Una plantilla por idioma del comprador. La vista previa usa un lead real de tu última tanda, con sus propios enlaces de baja y seguimiento. Se guarda en este navegador.')}</p>
+    <details class="lps-p"><summary>${t('Your project details (used in every language)', 'Datos de tu proyecto (se usan en todos los idiomas)')}</summary><div class="lps-g">${PF.map(([k, l]) => `<label class="f">${l}<input data-p="${k}" value="${esc(proj[k] || '')}"></label>`).join('')}</div></details>
+    <div class="lps-cols"><div>
+      <label class="f">${t('Language of the template', 'Idioma de la plantilla')}<select id="lps-l">${LANGS.map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></label>
+      <label class="f">${t('Subject', 'Asunto')}<input id="lps-s"></label>
+      <label class="f">${t('Email', 'Email')}<textarea id="lps-b" rows="14"></textarea></label>
+      <p class="mut lps-v">${t('Variables', 'Variables')}: ${['name', 'zone', 'project', 'price', 'point1', 'point2', 'call_link', 'visit_link', 'your_name', 'unsubscribe_url', 'interested_url', 'survey_url'].map((v) => `<button type="button" class="lps-var" data-v="${v}">{${v}}</button>`).join(' ')}</p>
+      <p class="row"><button class="btn blue" id="lps-save" type="button">${t('Save template', 'Guardar plantilla')}</button><button class="btn" id="lps-reset" type="button">${t('Back to the default', 'Volver a la de serie')}</button></p>
+      <div id="lps-chk" aria-live="polite"></div>
+    </div><div>
+      <label class="f">${t('Preview with lead', 'Vista previa con el lead')}<select id="lps-lead">${leads.length ? leads.map((r, i) => `<option value="${i}">${esc(r.full_name || '-')} · ${esc((r.language || '').toUpperCase())} · ${esc(r.country || '')}</option>`).join('') : `<option value="-1">${t('Example lead', 'Lead de ejemplo')}</option>`}</select></label>
+      <p class="mut" id="lps-auto"></p>
+      <div class="lps-pv"><p class="lps-ps"></p><pre class="lps-pb"></pre></div>
+      <p class="row"><button class="btn" id="lps-cs" type="button">${t('Copy subject', 'Copiar asunto')}</button><button class="btn" id="lps-cb" type="button">${t('Copy email', 'Copiar email')}</button><a class="btn blue" id="lps-mail" href="#">${t('Open in my email', 'Abrir en mi correo')}</a></p>
+      <p class="mut">${t('Nothing is sent from LeadPool: your own email app opens with the text ready.', 'LeadPool no envía nada: se abre tu propia aplicación de correo con el texto listo.')}</p>
+    </div></div></div>
+    <div class="card"><h2>${t('Quick replies', 'Respuestas rápidas')}</h2><p class="mut">${t('Answers you give often. Copy and paste them into your replies.', 'Respuestas que das a menudo. Cópialas y pégalas en tus respuestas.')}</p><div id="lps-qr"></div>
+      <p class="row"><button class="btn" id="lps-qa" type="button">${t('Add a quick reply', 'Añadir respuesta rápida')}</button></p></div>`;
+  if (!$('#lps-css')) { const s = document.createElement('style'); s.id = 'lps-css'; s.textContent = '.lps-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}@media(max-width:900px){.lps-cols{grid-template-columns:1fr}}.lps-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 16px;margin-top:8px}.lps-p summary{cursor:pointer;font-weight:600;margin:6px 0 4px}.lps-var{border:1px solid var(--line);background:var(--paper,#fff);border-radius:6px;padding:1px 6px;font:12.5px ui-monospace,Menlo,monospace;cursor:pointer;color:var(--ink);margin:2px 0}.lps-pv{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg,#f6f9fc)}.lps-ps{font-weight:700;margin:0 0 10px}.lps-pb{white-space:pre-wrap;font:14px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-wrap:anywhere}#lps-chk ul{margin:8px 0 0;padding-left:18px}#lps-chk li.r{color:#b42318;font-weight:600}#lps-chk li.o{color:#9a5b00}#lps-chk .ok{color:#13805a;font-weight:600}.lps-q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px}.lps-q h3{margin:0 0 6px;font-size:15px}.lps-q p{margin:0 0 8px;white-space:pre-wrap}html.lpx-d .lps-pv{background:#0f1b30}'; document.head.appendChild(s); }
+  const S = $('#lps-s'), B = $('#lps-b'), L = $('#lps-l'), sel = $('#lps-lead');
+  const lead = () => leads[+sel.value] || null;
+  const load = () => { const [s, b] = tplOf(lang); L.value = lang; S.value = s; B.value = b; draw(); };
+  const draw = () => {
+    const p = ls('lp-proj', {}), ld = lead();
+    $('.lps-ps').textContent = fill(S.value, ld, p); $('.lps-pb').textContent = fill(B.value, ld, p);
+    const ch = check(S.value, B.value);
+    $('#lps-chk').innerHTML = ch.length ? '<ul>' + ch.map(([k, m]) => `<li class="${k}">${esc(m)}</li>`).join('') + '</ul>' : `<p class="ok">${t('Looks good: clear, with an unsubscribe link and no risky words.', 'Bien: claro, con enlace de baja y sin palabras de riesgo.')}</p>`;
+    $('#lps-mail').href = 'mailto:' + encodeURIComponent(ld && ld.email ? ld.email : '') + '?subject=' + encodeURIComponent($('.lps-ps').textContent) + '&body=' + encodeURIComponent($('.lps-pb').textContent);
+  };
+  const auto = () => { const ld = lead(); const l = ld && DEF[(ld.language || '').slice(0, 2)] ? (ld.language || '').slice(0, 2) : null; $('#lps-auto').textContent = l ? t('Template chosen by the lead\'s language: ', 'Plantilla elegida por el idioma del lead: ') + LANGS.find((x) => x[0] === l)[1] : ''; if (l && l !== lang) { lang = l; load(); } else draw(); };
+  L.onchange = () => { lang = L.value; load(); };
+  S.oninput = draw; B.oninput = draw; sel.onchange = auto;
+  el.querySelectorAll('[data-p]').forEach((i) => { i.oninput = () => { const p = ls('lp-proj', {}); p[i.dataset.p] = i.value.trim(); put('lp-proj', p); draw(); }; });
+  el.querySelectorAll('.lps-var').forEach((b) => { b.onclick = () => { const v = '{' + b.dataset.v + '}', a = B.selectionStart ?? B.value.length; B.value = B.value.slice(0, a) + v + B.value.slice(B.selectionEnd ?? a); B.focus(); B.selectionStart = B.selectionEnd = a + v.length; draw(); }; });
+  $('#lps-save').onclick = () => { const all = ls('lp-tpl', {}); all[lang] = [S.value, B.value]; put('lp-tpl', all); $('#lps-save').textContent = t('Saved', 'Guardada'); setTimeout(() => { $('#lps-save').textContent = t('Save template', 'Guardar plantilla'); }, 1200); };
+  $('#lps-reset').onclick = () => { if (!confirm(t('Replace this template with the default one?', '¿Cambiar esta plantilla por la de serie?'))) return; const all = ls('lp-tpl', {}); delete all[lang]; put('lp-tpl', all); load(); };
+  const copy = (txt, b) => { navigator.clipboard && navigator.clipboard.writeText(txt).then(() => { const o = b.textContent; b.textContent = t('Copied', 'Copiado'); setTimeout(() => { b.textContent = o; }, 1100); }); };
+  $('#lps-cs').onclick = (e) => copy($('.lps-ps').textContent, e.target);
+  $('#lps-cb').onclick = (e) => copy($('.lps-pb').textContent, e.target);
+  const qr = () => {
+    const list = ls('lp-qr', null) || QR0;
+    $('#lps-qr').innerHTML = list.map(([h, b], i) => `<div class="lps-q"><h3>${esc(h)}</h3><p>${esc(b)}</p><span class="row"><button class="btn sm" data-qc="${i}" type="button">${t('Copy', 'Copiar')}</button><button class="btn sm" data-qe="${i}" type="button">${t('Edit', 'Editar')}</button><button class="btn sm" data-qd="${i}" type="button">${t('Delete', 'Borrar')}</button></span></div>`).join('') || `<p class="mut">${t('No quick replies yet.', 'Aún no hay respuestas rápidas.')}</p>`;
+    $('#lps-qr').onclick = (e) => {
+      const c = e.target.closest('[data-qc]'), ed = e.target.closest('[data-qe]'), d = e.target.closest('[data-qd]');
+      if (c) copy(list[+c.dataset.qc][1], c);
+      if (ed) { const i = +ed.dataset.qe; const h = prompt(t('Title', 'Título'), list[i][0]); if (h === null) return; const b = prompt(t('Text', 'Texto'), list[i][1]); if (b === null) return; list[i] = [h.trim() || list[i][0], b]; put('lp-qr', list); qr(); }
+      if (d && confirm(t('Delete this quick reply?', '¿Borrar esta respuesta rápida?'))) { list.splice(+d.dataset.qd, 1); put('lp-qr', list); qr(); }
+    };
+  };
+  $('#lps-qa').onclick = () => { const h = prompt(t('Title of the quick reply', 'Título de la respuesta rápida')); if (!h) return; const b = prompt(t('Text', 'Texto')); if (!b) return; const list = ls('lp-qr', null) || QR0.slice(); list.push([h.trim(), b]); put('lp-qr', list); qr(); };
+  qr(); load(); auto();
+}

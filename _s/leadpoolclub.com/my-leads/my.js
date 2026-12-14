@@ -1,6 +1,7 @@
 // LeadPool Club company panel (/my-leads/): batches received, status per lead, alerts, earnings, templates,
 // Brevo webhook, suppression list and CSV with tracking links. 5-dec-2026. EN / ES.
 import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=2';
+import { studio } from '/my-leads/studio.js?v=1';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
@@ -125,7 +126,6 @@ const TPL = {
 async function send() {
   const b = await rpc('lp_my_batches');
   const hook = await rpc('lp_my_hook').catch(() => null);
-  const tp = TPL[ES ? 'es' : 'en'];
   body.innerHTML = `<div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
      <li>${t('Email first, never a cold WhatsApp. Offer WhatsApp or a call inside the email.', 'Primero email, nunca un WhatsApp en frío. Ofrece WhatsApp o llamada dentro del email.')}</li>
      <li>${t('Two differences of your project and two ways to act: book a call or visit in person.', 'Dos diferencias de tu proyecto y dos formas de actuar: reservar llamada o visitar en persona.')}</li>
@@ -136,9 +136,8 @@ async function send() {
      <p>${t('In Brevo go to Settings, Webhooks, Add a webhook. Paste this URL and tick: opened, clicked, unsubscribed, hard bounce, spam. Your opens and clicks then improve each buyer\'s score and your batches.', 'En Brevo ve a Ajustes, Webhooks, Añadir webhook. Pega esta URL y marca: abierto, clic, baja, rebote duro, spam. Así tus aperturas y clics mejoran la nota de cada comprador y tus tandas.')}</p>
      ${hook ? `<p><code>${esc(hook)}</code></p><button class="btn sm" data-copy="${esc(hook)}">${t('Copy URL', 'Copiar URL')}</button>` : `<p class="mut">${t('Only the company owner or admin sees this URL.', 'Solo el dueño o admin de la empresa ve esta URL.')}</p>`}
      <p class="mut" style="margin-top:10px">${t('Without Brevo: in the CSV each lead has its own links (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + your URL). Use them as merge fields in any tool.', 'Sin Brevo: en el CSV cada lead lleva sus enlaces (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + tu URL). Úsalos como campos en cualquier herramienta.')}</p></div>
-   <div class="card"><h2>${t('Three templates (change them, never send the same one to everyone)', 'Tres plantillas (cámbialas, nunca envíes la misma a todos)')}</h2>
-     ${tp.map(([n, s, bd]) => `<h2 style="margin-top:14px">${esc(n)}</h2><p><b>${t('Subject', 'Asunto')}:</b> ${esc(s)}</p><textarea rows="12">${esc(bd)}</textarea>`).join('')}
-     <p class="mut">${t('Your zones', 'Tus zonas')}: ${esc((b.zones || []).join(', '))}</p></div>`;
+   <div id="studio"></div>`;
+  await studio($('#studio'), (b.batches[0] || {}).batch_id);
 }
 
 async function data() {
