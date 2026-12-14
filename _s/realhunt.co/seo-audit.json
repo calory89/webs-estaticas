@@ -21,7 +21,7 @@
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 7342,
+  "with_lastmod": 6925,
   "redirects": 3158,
   "moved_stubs": 502
  },
@@ -1255,7 +1255,7 @@
    "checked": 8448,
    "indexable": 7579,
    "max_depth": 3,
-   "titles_changed_since_last_build": 191,
+   "titles_changed_since_last_build": 0,
    "external_link_hosts": 340,
    "click_handler_instead_of_link": 2360,
    "no_text_without_javascript": 1,
@@ -1263,7 +1263,6 @@
    "year_in_title": 2,
    "html_over_300kb": 1,
    "near_identical_pages": 627,
-   "title_changed_twice_in_28_days": 115,
    "fixed_here": 12,
    "links_pointed_past_a_redirect": 12
   },
@@ -1388,49 +1387,6 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
     "... 587 more"
-   ],
-   "title_changed_twice_in_28_days": [
-    "/cheap-houses/cabins-and-cottages: Cheap cabins and cottages (72, from €10,240) · RealHunt",
-    "/cheap-houses/in-the-mountains: Houses in the mountains (74, from €10,240) · RealHunt",
-    "/cheap-houses/near-a-lake: Cheap houses near a lake (67, from €12,000) · RealHunt",
-    "/cheap-houses/near-an-airport: Homes within 30 km of an airport (605, from €10,240)",
-    "/cheap-houses/near-an-airport-in-united-states: Homes within 30 km of an airport in the United States (117)",
-    "/cheap-houses/new-this-month: Houses added in the last 30 days (1248, from €15,322)",
-    "/cheap-houses/new-this-month-in-united-states: Homes added in the last 30 days in the United States (104)",
-    "/cheap-houses/new-this-week: Houses added in the last 7 days (133, from €29,000)",
-    "/cheap-houses/new-this-week-in-denmark: Cheap houses added in the last 7 days in Denmark (6)",
-    "/cheap-houses/new-this-week-in-france: Houses added in the last 7 days in France (5, from €192,000)",
-    "/cheap-houses/new-this-week-in-greece: Homes added in the last 7 days in Greece (21, from €128,000)",
-    "/cheap-houses/new-this-week-in-poland: Houses added in the last 7 days in Poland (6, from €175,395)",
-    "/cheap-houses/new-this-week-in-portugal: Houses added in the last 7 days in Portugal (4) · RealHunt",
-    "/cheap-houses/new-this-week-in-united-states: Houses added in the last 7 days in the United States (13)",
-    "/cheap-houses/over-100-sqm-under-50000: Cheap houses over 100 m² under €50,000 (135, from €15,322)",
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (879, from €15,322) · RealHunt",
-    "/cheap-houses/over-120-sqm-in-united-states: Homes over 120 m² in the United States (105, from €30,090)",
-    "/cheap-houses/over-80-sqm: Houses over 80 m² (1319, from €15,322) · RealHunt",
-    "/cheap-houses/score-90-plus: Cheap houses scoring 90 or more (528, from €10,240)",
-    "/cheap-houses/score-90-plus-in-united-states: Cheap houses scoring 90 or more in the United States (49)",
-    "/cheap-houses/turnkey: Move-in ready homes (435, from €15,930) · RealHunt",
-    "/cheap-houses/turnkey-in-united-states: Move-in ready homes in the United States (22, from €30,090)",
-    "/cheap-houses/under-100000: Cheap houses for sale under €100,000 (842, from €10,240)",
-    "/cheap-houses/under-100000-dollars: Cheap homes for sale under $100,000 (698, from €10,240)",
-    "/cheap-houses/under-100000-pounds: Cheap houses for sale under £100,000 (978, from €10,240)",
-    "/cheap-houses/under-500-per-sqm: Cheap houses under €500 per m² (401, from €10,240)",
-    "/cheap-houses/under-500-per-sqm-in-united-states: Cheap houses under €500 per m² in the United States (36)",
-    "/cheap-houses/under-50000: Cheap houses for sale under €50,000 (200, from €10,240)",
-    "/cheap-houses/under-50000-dollars: Cheap houses for sale under $50,000 (154, from €10,240)",
-    "/cheap-houses/under-50000-pounds: Cheap houses for sale under £50,000 (323, from €10,240)",
-    "/cheap-houses/under-75000: Cheap houses for sale under €75,000 (500, from €10,240)",
-    "/cheap-houses/village-houses: Cheap village houses (970, from €10,240) · RealHunt",
-    "/cheap-houses/with-a-terrace: Houses with a terrace or balcony (830, from €10,240)",
-    "/cheap-houses/with-a-terrace-in-united-states: Houses with a terrace or balcony in the United States (81)",
-    "/cheap-houses/with-fibre-internet: Cheap houses with fibre internet (23, from €34,286)",
-    "/cheap-houses/with-fireplace: Houses with a fireplace (385, from €13,000) · RealHunt",
-    "/cheap-houses/with-garage: Houses with a garage (616, from €17,158) · RealHunt",
-    "/cheap-houses/with-garage-in-united-states: Homes with a garage in the United States (59, from €32,404)",
-    "/cheap-houses/with-garden: Houses with a garden (847, from €17,158) · RealHunt",
-    "/cheap-houses/with-garden-in-united-states: Houses with a garden in the United States (55, from €30,090)",
-    "... 75 more"
    ]
   },
   "depth": {
@@ -1516,9 +1472,9 @@
     },
     "map": {
      "path": "/map",
-     "html_kb": 7.1,
-     "html_raw_kb": 22.2,
-     "jsonld_kb": 1.4,
+     "html_kb": 7,
+     "html_raw_kb": 21.7,
+     "jsonld_kb": 1,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
      "route_js_kb": 459.4,
@@ -1537,11 +1493,11 @@
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 303
+       "kb": 302.5
       },
       {
        "path": "/sitemap/homes",
-       "kb": 279.8
+       "kb": 279.3
       },
       {
        "path": "/es/research/country-facts",
@@ -1564,7 +1520,7 @@
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 155.6
+       "kb": 155
       },
       {
        "path": "/es/homes/denmark",
