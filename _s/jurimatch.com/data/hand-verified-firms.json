@@ -2,8 +2,8 @@
  "license": "CC BY 4.0",
  "attribution": "JuriMatch, jurimatch.com",
  "source": "https://jurimatch.com/open-data",
- "generatedAt": "2026-12-13T18:17:17.172Z",
- "count": 14157,
+ "generatedAt": "2026-12-14T04:49:24.686Z",
+ "count": 14156,
  "firms": [
   {
    "name": "+Ultra",
@@ -1762,7 +1762,7 @@
     "Mexico"
    ],
    "feeModel": null,
-   "website": "https://abogadoscabo.com/",
+   "website": "https://abogadosloscabos.com/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -1773,7 +1773,7 @@
     "Mexico"
    ],
    "feeModel": null,
-   "website": "https://abogadosloscabos.com/",
+   "website": "https://abogadoscabo.com/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -9744,23 +9744,23 @@
   {
    "name": "Advox",
    "category": "litigation_firm",
-   "homeCountry": "lithuania",
-   "countriesServed": [
-    "Lithuania"
-   ],
-   "feeModel": null,
-   "website": "https://advox.lt/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Advox",
-   "category": "litigation_firm",
    "homeCountry": "belgium",
    "countriesServed": [
     "Belgium"
    ],
    "feeModel": null,
    "website": "https://advox.be/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Advox",
+   "category": "litigation_firm",
+   "homeCountry": "lithuania",
+   "countriesServed": [
+    "Lithuania"
+   ],
+   "feeModel": null,
+   "website": "https://advox.lt/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -11410,7 +11410,7 @@
     "Poland"
    ],
    "feeModel": null,
-   "website": "https://mazurek-adwokat.pl/",
+   "website": "https://adwokatmazurek.pl/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -11421,7 +11421,7 @@
     "Poland"
    ],
    "feeModel": null,
-   "website": "https://adwokatmazurek.pl/",
+   "website": "https://mazurek-adwokat.pl/",
    "lastChecked": "2026-12-03"
   },
   {
@@ -12704,13 +12704,13 @@
   {
    "name": "AG Abogados",
    "category": "litigation_firm",
-   "homeCountry": "paraguay",
+   "homeCountry": "spain",
    "countriesServed": [
-    "Paraguay"
+    "Spain"
    ],
    "feeModel": null,
-   "website": "https://agabogados.com.py/",
-   "lastChecked": "2026-12-03"
+   "website": "https://www.agabogados.com/",
+   "lastChecked": "2026-12-02"
   },
   {
    "name": "AG Abogados",
@@ -12726,13 +12726,13 @@
   {
    "name": "AG Abogados",
    "category": "litigation_firm",
-   "homeCountry": "spain",
+   "homeCountry": "paraguay",
    "countriesServed": [
-    "Spain"
+    "Paraguay"
    ],
    "feeModel": null,
-   "website": "https://www.agabogados.com/",
-   "lastChecked": "2026-12-02"
+   "website": "https://agabogados.com.py/",
+   "lastChecked": "2026-12-03"
   },
   {
    "name": "AG Avocat",
@@ -41706,9 +41706,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Non-recourse funding, file viable claims at no cost",
-   "website": "https://claimbnb.es/",
-   "lastChecked": "2026-10-06"
+   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
+   "website": "https://claimbnb.com",
+   "lastChecked": "2026-11-01"
   },
   {
    "name": "Claimbnb",
@@ -41717,9 +41717,9 @@
    "countriesServed": [
     "Spain"
    ],
-   "feeModel": "Litigation and arbitration finance, monetisation, adverse claims cover and portfolio funding",
-   "website": "https://claimbnb.com",
-   "lastChecked": "2026-11-01"
+   "feeModel": "Non-recourse funding, file viable claims at no cost",
+   "website": "https://claimbnb.es/",
+   "lastChecked": "2026-10-06"
   },
   {
    "name": "ClaimLion Law",
@@ -52459,17 +52459,6 @@
   },
   {
    "name": "Drobiš & Novotný, advokáti",
-   "category": "litigation_firm",
-   "homeCountry": "czech republic",
-   "countriesServed": [
-    "Czech Republic"
-   ],
-   "feeModel": null,
-   "website": "https://dnadvokati.cz/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Drobiš & Novotný, advokáti",
    "category": "boutique",
    "homeCountry": "czech republic",
    "countriesServed": [
@@ -52478,6 +52467,17 @@
    "feeModel": "No fees if compensation is not obtained; share of 5% to 10% of out-of-court recovery",
    "website": "https://www.odskodneninehody.cz/",
    "lastChecked": "2026-11-01"
+  },
+  {
+   "name": "Drobiš & Novotný, advokáti",
+   "category": "litigation_firm",
+   "homeCountry": "czech republic",
+   "countriesServed": [
+    "Czech Republic"
+   ],
+   "feeModel": null,
+   "website": "https://dnadvokati.cz/",
+   "lastChecked": "2026-12-03"
   },
   {
    "name": "Droit Social Bruxelles",
@@ -90259,17 +90259,6 @@
    "lastChecked": "2026-12-03"
   },
   {
-   "name": "Kosugi Law Office",
-   "category": "boutique",
-   "homeCountry": "japan",
-   "countriesServed": [
-    "Japan"
-   ],
-   "feeModel": "Consultation, retainer and fees 0 yen paid directly by client; fees settled from compensation",
-   "website": "https://personal-injury.jp/",
-   "lastChecked": "2026-11-01"
-  },
-  {
    "name": "Kotak Personal Injury Law",
    "category": "litigation_firm",
    "homeCountry": "canada",
@@ -108780,17 +108769,6 @@
   },
   {
    "name": "Morgan & Morgan",
-   "category": "full_service",
-   "homeCountry": "panama",
-   "countriesServed": [
-    "Panama"
-   ],
-   "feeModel": null,
-   "website": "https://morimor.com/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Morgan & Morgan",
    "category": "litigation_firm",
    "homeCountry": "united states",
    "countriesServed": [
@@ -108799,6 +108777,17 @@
    "feeModel": null,
    "website": "https://www.forthepeople.com/",
    "lastChecked": "2026-12-02"
+  },
+  {
+   "name": "Morgan & Morgan",
+   "category": "full_service",
+   "homeCountry": "panama",
+   "countriesServed": [
+    "Panama"
+   ],
+   "feeModel": null,
+   "website": "https://morimor.com/",
+   "lastChecked": "2026-12-03"
   },
   {
    "name": "Morgan Coakle",
@@ -134505,23 +134494,23 @@
   {
    "name": "Signum Legal",
    "category": "litigation_firm",
-   "homeCountry": "slovakia",
-   "countriesServed": [
-    "Slovakia"
-   ],
-   "feeModel": null,
-   "website": "https://www.signum.legal/",
-   "lastChecked": "2026-12-03"
-  },
-  {
-   "name": "Signum Legal",
-   "category": "litigation_firm",
    "homeCountry": "venezuela",
    "countriesServed": [
     "Venezuela"
    ],
    "feeModel": null,
    "website": "https://www.signumlegal.com/",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Signum Legal",
+   "category": "litigation_firm",
+   "homeCountry": "slovakia",
+   "countriesServed": [
+    "Slovakia"
+   ],
+   "feeModel": null,
+   "website": "https://www.signum.legal/",
    "lastChecked": "2026-12-03"
   },
   {
