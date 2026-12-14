@@ -78,7 +78,9 @@
   function audits(){
     var s = $('t-audits');
     Promise.all([ops2('audits'), KBADM.rpc('kolaboro_ops', { p_key: KBADM.pw(), p_action: 'overview', p_payload: {} })]).then(function(r){
-      var A = r[0] || [], ag = (r[1] && r[1].agents) || [];
+      // p63c: an error answer (for example no connection) used to throw here and leave the tab on its loading bars
+      if (!Array.isArray(r[0])) { s.innerHTML = '<div class="card"><h2>Random audits</h2><div class="kc-empty"><b>Could not load the audits</b><span>' + esc(r[0] && r[0].error ? (KBADM.err ? KBADM.err(r[0]) : r[0].error) : 'Unexpected answer from the server.') + ' Open the tab again to retry.</span></div></div>'; return; }
+      var A = r[0], ag = (r[1] && r[1].agents) || [];
       var h = '<div class="card"><h2>Random audits</h2><p class="muted" style="font-size:.85rem;margin-top:0">One visit in ten is picked at random when the agent sends it. Another agent repeats it without knowing it is a check. If the two don\'t match, the first agent loses 30 points of quality score per failed audit, and agents with higher scores get visits first.</p>' +
         '<div class="kpis">' + [['Audits', A.length], ['Waiting for a second agent', A.filter(function(a){ return a.status === 'open'; }).length], ['Consistent', A.filter(function(a){ return a.result === 'consistent'; }).length], ['Inconsistent', A.filter(function(a){ return a.result === 'inconsistent'; }).length]].map(function(k){ return '<div class="kpi"><span>' + k[0] + '</span><b>' + k[1] + '</b></div>'; }).join('') + '</div>' +
         (A.length ? '<table class="ops-t"><tr><th>Picked</th><th>Case</th><th>Visit by</th><th>Second check</th><th>Result</th><th></th></tr>' + A.map(function(a){
