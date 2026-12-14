@@ -27,6 +27,7 @@
   var T = window.KBRQT || null;
   var R = [], AG = [], SEL = null, loaded = false, busy = false, VIEW = 'list', CHIP = 'open', SEEN = null, DRAFT = {}, SENT = {};
   var DEEP = /^#requests(?:\/(.+))?$/.exec(location.hash);   // a link to #requests or #requests/<ref>, read before other modules open their own tab
+  var T0 = Date.now();
   function $(i) { return document.getElementById(i); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function when(t) { if (!t) return ''; var d = new Date(t); return isNaN(d) ? '' : d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) + ' ' + d.toTimeString().slice(0, 5); }
@@ -113,7 +114,8 @@
     '<select id="rqv" aria-label="Service"><option value="">All services</option>' + Object.keys(SV).map(function (k) { return '<option value="' + k + '">' + SV[k] + '</option>'; }).join('') + '</select>' +
     '<label><input type="checkbox" id="rqt"> Show tests</label><span class="rq-vw" role="group" aria-label="View"><button type="button" data-vw="list" aria-pressed="true">List</button><button type="button" data-vw="board" aria-pressed="false">Board</button></span><button class="btn2" id="rqcsv" type="button">Export CSV</button><button class="btn2" id="rqr" type="button">Refresh</button></div>' +
     '<div class="rq-chips" id="rqc" role="group" aria-label="Quick filters"></div>' +
-    '<p class="muted" style="margin:10px 0 0;font-size:.85rem">Every request also arrives by email at <b id="rqto">carlos@kolaboro.com</b>. Payment is manual: send the payment link by email once an agent is confirmed, then record it under "Mark payment received". "Needs action" means: a new request, a follow-up that is due, 3 days with no movement after the first contact or after the payment link, a paid request with no agent marked, 5 days with no movement after an agent was assigned, or 10 days in progress (30 for monitoring). A note counts as movement.</p>' +
+    '<p class="muted" style="margin:10px 0 0;font-size:.85rem">Every request also arrives by email at <b id="rqto">carlos@kolaboro.com</b>. Payment is manual: send the payment link by email once an agent is confirmed, then record it under "Mark payment received".</p>' +
+    '<details class="rq-set"><summary>What "Needs action" means</summary><p class="muted" style="margin:6px 0 0">A new request (the form promises a first email within 24 hours), a follow-up that is due, 3 days with no movement after the first contact or after the payment link, a paid request with no agent marked, 5 days with no movement after an agent was assigned, or 10 days in progress (30 for monitoring). A note counts as movement. Late means: the first reply is past 24 hours, or the wait has reached 7 days after contact, 10 after the payment link, 3 after payment, 10 after assigning, 21 in progress (45 for monitoring).</p></details>' +
     '<details class="rq-set"><summary>Reply draft settings (kept on this device)</summary><form id="rqset"><label>Signature<textarea name="sig" rows="2" maxlength="200"></textarea></label><label>Payment link for the pre-purchase check<input name="pay_check" type="url" maxlength="300"></label><label>Payment link for monitoring (optional)<input name="pay_monitoring" type="url" maxlength="300"></label><div class="row" style="margin-top:8px"><button class="btn2">Save settings</button></div></form></details></div>' +
     '<div class="rq-wrap" id="rqw"><div class="card rq-lc" style="margin-top:14px"><h2 id="rqlh">Service requests</h2><div id="rql"><p class="muted">Loading…</p></div></div>' +
     '<div class="card" style="margin-top:14px" id="rqd"><div class="kc-empty"><b>No request selected</b><span>Pick a request on the left.</span></div></div></div>' +
@@ -353,6 +355,7 @@
   };
   if (window.KBPAL) KBPAL.add(function (q) { if (!q) return []; return R.filter(function (r) { return !r.is_test; }).slice(0, 200).map(function (r) { return { t: (r.project || r.country || r.ref) + ' · ' + (r.name || ''), s: 'Request ' + r.ref + ' · ' + (SL[r.status] || r.status) + ' · ' + (SV[r.service] || r.service), k: 'request ' + [r.ref, r.email, r.country, r.agent].join(' '), go: function () { open(r.id); } }; }); });
   // a link to #requests or #requests/<ref> opens the tab once, on the first load only
-  document.addEventListener('kbadm', function () { load(true).then(function () { if (DEEP) { var r = SEL && byId(SEL); DEEP = null; if (!visible()) b.click(); if (r) hash(r.ref); } }); });
+  // (other modules open Today or the remembered tab up to 30 ms after they load, so the link waits until that has happened)
+  document.addEventListener('kbadm', function () { load(true).then(function () { if (!DEEP) return; DEEP = null; setTimeout(function () { var r = SEL && byId(SEL); if (!visible()) b.click(); if (r) hash(r.ref); }, Math.max(0, 150 - (Date.now() - T0))); }); });
   if (A.D && A.pw()) load(true);
 })();
