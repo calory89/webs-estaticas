@@ -36,20 +36,20 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [52.949 € · Villa bien mantenida de 244 m² con tres salones en el centro de Balling](https://realhunt.co/es/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · nota 96 · 244 m² · 7 dorm.
 - [66.300 € · Casa de 3 dormitorios bien conservada con terraza y chimenea en Håsum, Jutlandia Occidental](https://realhunt.co/es/deal/dk-haasum-modernised-house-garden-66k) · Håsum, Jutlandia Occidental · nota 96 · 155 m² · 3 dorm.
 
-[Las 427 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
+[Las 485 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
 
 [Gastos, impuestos y fuentes de Dinamarca](https://realhunt.co/es/costs/denmark) · [Calculadora de gastos de compra para Dinamarca](https://realhunt.co/es/buying-costs/denmark) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
 ### Compara Dinamarca
 
 - [Dinamarca vs Francia](https://realhunt.co/es/countries/denmark-vs-france)
-- [Dinamarca vs España](https://realhunt.co/es/countries/denmark-vs-spain)
 - [Dinamarca vs Estados Unidos](https://realhunt.co/es/countries/denmark-vs-united-states)
+- [Dinamarca vs España](https://realhunt.co/es/countries/denmark-vs-spain)
 - [Dinamarca vs Italia](https://realhunt.co/es/countries/denmark-vs-italy)
 - [Dinamarca vs Grecia](https://realhunt.co/es/countries/denmark-vs-greece)
 - [Dinamarca vs Polonia](https://realhunt.co/es/countries/denmark-vs-poland)
-- [Dinamarca vs Portugal](https://realhunt.co/es/countries/denmark-vs-portugal)
 - [Dinamarca vs Suecia](https://realhunt.co/es/countries/denmark-vs-sweden)
+- [Dinamarca vs Portugal](https://realhunt.co/es/countries/denmark-vs-portugal)
 
 ### Fuentes
 

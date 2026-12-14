@@ -1,6 +1,6 @@
 # Casas baratas en Túnez: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 8 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 8 casas es de 85.838 € (483 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €. Con 8 casas la muestra es pequeña, así que la mediana de Túnez es solo orientativa.
+A 14 de diciembre de 2026, RealHunt publica 12 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 12 casas es de 102.734 € (483 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/tunisia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 8 (muestra pequeña) |
-| Precio de salida mediano | 85.838 € |
-| Precio mediano por m² | 483 € (8 casas de superficie conocida) |
-| Superficie mediana | 220 m² |
+| Casas en RealHunt | 12 |
+| Precio de salida mediano | 102.734 € |
+| Precio mediano por m² | 483 € (11 casas de superficie conocida) |
+| Superficie mediana | 240 m² |
 | La más barata y la más cara | 25.159 € · 205.486 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| Nota RealHunt mediana (de 70 a 98) | 91 |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
 
-## Las 8 casas, de mejor a peor nota
+## Las 12 casas, de mejor a peor nota
 
 ### Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria
 
@@ -82,3 +82,35 @@ https://realhunt.co/es/deal/tn-midoun-house-86k-yynm
 Este dúplex de 245 m² en una parcela de 161 m² se encuentra en la segunda línea de mar, en Béni Khiar Plage. La planta baja tiene un luminoso salón con salida al jardín y a la piscina, además de un dormitorio de invitados y un baño con ducha. La primera planta tiene dos suites principales con salida a una terraza con vistas al mar. Dispone de aire acondicionado tipo split preinstalado, calefacción central disponible y garaje para un coche. Precio 176.874 €, unos 722 €/m².
 
 https://realhunt.co/es/deal/tn-beni-khiar-duplex-pool-terrace-sea-views-177k
+
+### Villa recién construida con piscina a 150 m de la playa en Kerkouane
+
+150.487 € · Kerkouane, Kélibia · 240 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Una villa dúplex recién construida con piscina en una parcela de 240 m², a tan solo 150 metros de la playa de Kerkouane, con 175 m² cubiertos y 3 dormitorios. Las fotos muestran una fachada moderna, una terraza de piscina, una azotea con vistas al mar y una cocina elegante. Se pide 150.487 €, unos 627 €/m².
+
+https://realhunt.co/es/deal/tn-kerkouane-villa-150k-hqtt
+
+### Villa con frente al agua y vistas al mar en Houmt Souk, Djerba
+
+195.627 € · Flouka, Houmt Souk, Djerba · 450 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Una villa con 170 m² construidos en una parcela de 450 m² en Flouka, Houmt Souk, con acceso directo al frente del agua y vista al mar, a 3 minutos del centro de la ciudad. Dos suites principales en la planta superior, un jardín con césped, un estudio, y acabados que las fotos muestran como modernos y de alta gama. Se pide 195.627 €, unos 435 €/m².
+
+https://realhunt.co/es/deal/tn-flouka-villa-196k-e26o
+
+### Houch djerbi con piscina en Houmt Souk
+
+135.438 € · Houmt Souk, Djerba · 250 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+
+Un encantador houch djerbi independiente con piscina en Houmt Souk, cerca de todos los servicios, con 3 dormitorios y aproximadamente 250 m². Las fotos muestran un patio encalado alrededor de la piscina, puertas azules, arcos y suelos de azulejos tradicionales. Precio solicitado €135.438, aproximadamente €542/m².
+
+https://realhunt.co/es/deal/tn-houmt-souk-house-135k-96nv
+
+### Villa de 3 dormitorios renovada con piscina cerca de Midoun, Djerba
+
+96.460 € · Midoun, Djerba · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-03
+
+Una pequeña villa renovada cerca del centro de Midoun en la isla de Djerba. Tres dormitorios, cada uno con su propio cuarto de baño con ducha, una cocina, un salón espacioso, una piscina, una zona exterior y un porche. Se pide 96.460 €.
+
+https://realhunt.co/es/deal/tn-midoun-villa-96k-s2xu

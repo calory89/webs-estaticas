@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 11 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 11 homes is €118,000 (€915 per m², from the 11 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 14 December 2026, RealHunt lists 12 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 12 homes is €118,000 (€915 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 11 |
+| Homes on RealHunt | 12 |
 | Median asking price | €118,000 |
-| Median price per m² | €915 (11 homes with a known size) |
-| Median size | 143 m² |
+| Median price per m² | €915 (12 homes with a known size) |
+| Median size | 153 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 90 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 11 homes, best score first
+## The 12 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -97,6 +97,14 @@ https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k
 A house of 204 m² on 6,117 m² of land, a five-minute drive from the centre of Gornja Radgona, split into two separate four-room flats with their own entrances, each with a kitchen, living room, three bedrooms and a bathroom. It has been renovated over the years with new wiring and plumbing, quality windows, a new tiled roof, an insulated facade, a heat pump, heat recovery ventilation, air conditioning and fibre internet; energy class B1. Below is a vaulted wine cellar with climate control, and outside a 73.5 m² outbuilding with a garage, an orchard, raised beds and about 200 white vines. Sold fully furnished, with building and use permits.
 
 https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k
+
+### Wooden holiday house with a barn in the hills of Hotavlje
+
+€112,000 · Hotavlje, Gorenja Vas · 206 m² · RealHunt score 85 · added 2026-12-06
+
+A weekend house of 206 m² on a 430 m² plot in Hotavlje near Gorenja Vas, with a separate wooden barn. Photos show a pretty timber-clad house on a sunny green hillside surrounded by forest, with a furnished kitchen and bedrooms. Asking €112,000, about €544/m².
+
+https://realhunt.co/deal/si-hotavlje-house-112k-12e8
 
 ### Restored Prekmurje farmhouse with antique furniture in Ivanjševci, Goričko
 

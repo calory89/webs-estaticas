@@ -1,5 +1,6 @@
 ﻿url,title,country,region,place,price_eur,size_sqm,score
 https://realhunt.co/deal/br-pipa-house-15k-wtbw,3-bedroom house with a long veranda near Pipa Beach,Brazil,Tibau do Sul,"Pipa, Tibau do Sul",15322,324,93
+https://realhunt.co/deal/br-cabeceiras-house-23k-ngwy,2-bedroom house with lagoon sunset views in Tibau do Sul,Brazil,Tibau do Sul,"Cabeceiras, Tibau do Sul",22989,100,86
 https://realhunt.co/deal/bg-byala-58k-fbw62u,Sea-view apartment with pool on Bulgaria's Black Sea coast,Bulgaria,Varna,"Byala, Varna",58900,53,92
 https://realhunt.co/deal/bg-kavarna-66k-89698,Furnished two-bedroom flat with a sea view in a gated complex in Kavarna,Bulgaria,Kavarna (Black Sea),"Kavarna Paradise, Kavarna (Black Sea)",66000,90,94
 https://realhunt.co/deal/bg-kavarna-66k-89682,Ready-to-move-in two-bedroom flat with a sea-view terrace in Kavarna,Bulgaria,Kavarna (Black Sea),"Kavarna Paradise, Kavarna (Black Sea)",66000,87,92
@@ -21,6 +22,7 @@ https://realhunt.co/deal/dk-skelund-80k-e23be1,Villa among rolling hills near th
 https://realhunt.co/deal/dk-norre-alslev-84k-6c843d,"Renovated, freshly painted house near the train and motorway",Denmark,Falster,"Nørre Alslev, Falster",83800,120,92
 https://realhunt.co/deal/dk-sjaellands-odde-87k-f42724,Red-brick villa a short walk from Odden harbour and the Kattegat,Denmark,Sjællands Odde,"Havnebyen, Sjællands Odde",87100,106,90
 https://realhunt.co/deal/dk-hygum-90k-715977,"Villa with fjord views and solar panels on 1,700 m² in Hygum",Denmark,West Jutland,"Hygum, West Jutland",90500,157,93
+https://realhunt.co/deal/dk-bojden-house-93k-6c2d,166 m² house near the beach and the protected Bøjden Nor on Funen,Denmark,Faaborg,"Bøjden, Faaborg",93164,166,86
 https://realhunt.co/deal/dk-frederikshavn-93k-b8e556,Red-brick house near the harbour in Frederikshavn,Denmark,North Jutland,"Frederikshavn, North Jutland",93200,75,85
 https://realhunt.co/deal/dk-lyderslev-93k-15b047,Move-in-ready villa with views of fields and Lyderslev Church,Denmark,Stevns,"Lyderslev, Stevns",93200,87,87
 https://realhunt.co/deal/dk-klarskov-93k-29261e,"Solid red-brick villa with wide field views, 78 min from Copenhagen",Denmark,near Vordingborg,"Klarskov, near Vordingborg",93200,98,87
@@ -59,10 +61,12 @@ https://realhunt.co/deal/Dc56aI-icMP,Nine-room 1960s farmhouse with an earthen k
 https://realhunt.co/deal/jp-miura-misaki-four-bed-house-2004-80k,"Four-bedroom house from 2004 in Misaki on the Miura peninsula, Kanagawa",Japan,Kanagawa,"Misaki-machi Moroiso, Miura, Kanagawa",79500,83,78
 https://realhunt.co/deal/jp-shima-2018-house-large-plot-85k-596606,"House built in 2018 on a 1,181 m² plot near the sea in Shima, Mie",Japan,Mie,"Ago-cho Tategami, Shima, Mie",84500,106,79
 https://realhunt.co/deal/DbA4_hKEThx,Japanese-style home with an engawa and garden in a hot spring town,Japan,Kanagawa,"Yugawara, Kanagawa, Japan",91080,,81
+https://realhunt.co/deal/lv-naudisi-house-62k-bxvr,Brick holiday lodge with a sauna and its own beach on the Daugava,Latvia,Krāslava,"Naudiši, Krāslava",62000,540,87
 https://realhunt.co/deal/mazatlan-83298,"2-bed apartment in Mazatlán, Sinaloa",Mexico,Sinaloa,"Mazatlán, Sinaloa",83298,60,86
 https://realhunt.co/deal/mazatlan-83448,"2-bed apartment in Mazatlán, Sinaloa",Mexico,Sinaloa,"Mazatlán, Sinaloa",83448,60,84
 https://realhunt.co/deal/mx-mazatlan-97k-889034,"2-bed, 2-bath apartment with pool in a gated Mazatlán complex",Mexico,Sinaloa,"Mazatlán, Sinaloa",97100,65,84
 https://realhunt.co/deal/mazatlan-98621,"2-bed apartment in Mazatlán, Sinaloa",Mexico,Sinaloa,"Mazatlán, Sinaloa",98621,89,86
+https://realhunt.co/deal/pa-playa-dorada-house-80k-q33g,"3-bedroom house in Villa Marina, Playa Dorada",Panama,Arraiján,"Playa Dorada, Arraiján",80098,168,85
 https://realhunt.co/deal/za-gansbaai-move-ready-cottage-beach-access-85k,"Move-in ready 2-bedroom cottage with garage and beach access in Gansbaai, Western Cape",South Africa,Western Cape,"Gansbaai, Western Cape",85423,91,86
 https://realhunt.co/deal/es-murtas-49k-185398398,Fully renovated Alpujarra village house with a sea-view terrace in Murtas,Spain,Alpujarra (Granada),"Murtas, Alpujarra (Granada)",49000,86,91
 https://realhunt.co/deal/es-rossell-55k-187471380,"Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón",Spain,Baix Maestrat (Castellón),"Rossell, Baix Maestrat (Castellón)",55000,120,94
@@ -88,4 +92,5 @@ https://realhunt.co/deal/tn-midoun-house-86k-yynm,Bright 3-bedroom single-storey
 https://realhunt.co/deal/little-river-92471,"Renovated condo in Little River, South Carolina",United States,South Carolina,"Little River, South Carolina",88800,63,81
 https://realhunt.co/deal/beeville-95089,"Renovated 2-bed house in Beeville, Texas",United States,Texas,"Beeville, Texas",95089,74,81
 https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481,"5-bedroom house on 1,225 m², a block from the sea in Pajas Blancas",Uruguay,Montevideo,"Pajas Blancas, Montevideo",71660,250,90
+https://realhunt.co/deal/uy-cuchilla-alta-house-72k-3414,"3-bedroom house on two plots of 1,152 m² near Cuchilla Alta",Uruguay,Canelones,"Cuchilla Alta, Canelones",71660,210,87
 https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k,"2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones",Uruguay,Canelones,"Piedras de Afilar, Canelones",93425,173,92

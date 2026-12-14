@@ -1,6 +1,6 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 9 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 9 homes is €90,139 (€469 per m², from the 9 homes with a known size); the cheapest costs €64,968 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026). With 9 homes this is a small sample, so the median for Panama is a rough guide.
+On 14 December 2026, RealHunt lists 13 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 13 homes is €80,098 (€353 per m², from the 13 homes with a known size); the cheapest costs €64,968 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/panama · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €90,139 |
-| Median price per m² | €469 (9 homes with a known size) |
-| Median size | 210 m² |
+| Homes on RealHunt | 13 |
+| Median asking price | €80,098 |
+| Median price per m² | €353 (13 homes with a known size) |
+| Median size | 225 m² |
 | Cheapest and most expensive | €64,968 · €155,322 |
 | Median RealHunt score (70 to 98) | 90 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
@@ -33,7 +33,7 @@ Sources:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## The 9 homes, best score first
+## The 13 homes, best score first
 
 ### Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí
 
@@ -91,6 +91,14 @@ The furnished main house has 2 bedrooms and 1 bathroom, with a living area openi
 
 https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k
 
+### 3-bedroom house in Brisas del Golf, Arraiján
+
+€80,098 · Brisas del Golf, Arraiján · 263 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-06
+
+A 3-bedroom house with 2 bathrooms in Brisas del Golf, Arraiján, near shopping centres, supermarkets, schools and parks. Photos show two tall trees at the front, a covered terrace, a modern kitchen and a large living room. Asking €80,098, about €305/m².
+
+https://realhunt.co/deal/pa-brisas-del-golf-house-80k-8r4z
+
 ### Renovated 3-bedroom house with terrace and garden in San Carlos, Panama
 
 €145,680 · San Carlos, Panama · 265 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-29
@@ -98,6 +106,30 @@ https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k
 This detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023. It offers 265 m2 of living area over 3 bedrooms and 3 bathrooms, with large showers, one bathroom with a bathtub, and hot water throughout, and it is designed for ease of access, including for people with reduced mobility. A separate independent apartment of about 60 m2 has its own private entrance, kitchen and garden area. Two large covered terraces include one with two grills, and the house is partially furnished. The fully fenced plot of 7,291 m2 has a park with mature trees and fruit trees on one half, while the rest stays in its natural state with steps and pathways, and a separate tool shed offers room to expand. A 750-liter water tank and a pumping station provide a constant water supply, and the house is located in El Espino. Asking €145,680, about €550/m².
 
 https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k
+
+### 3-bedroom corner duplex in a gated community in Vista Alegre
+
+€75,648 · Vista Alegre, Arraiján · 225 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-06
+
+A 223 m² corner duplex in Residencial Aragón, a gated community surrounded by nature in Vista Alegre, Arraiján, with 3 bedrooms. Photos show a garden in front, a tiled living room and modern bathrooms. Asking €75,648, about €336/m².
+
+https://realhunt.co/deal/pa-vista-alegre-house-76k-jsn2
+
+### Single-storey 3-bedroom house with a gazebo in La Chorrera
+
+€80,098 · Alto de Limón, La Chorrera · 240 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-06
+
+A fully fenced single-storey house with three bedrooms, two bathrooms, living and dining room, kitchen, terrace and gazebo in Alto de Limón, La Chorrera, near Costa Verde and its shops. Photos show a garden with palm trees and a wide covered porch. Asking €80,098, about €334/m².
+
+https://realhunt.co/deal/pa-alto-de-limon-house-80k-nq2m
+
+### 3-bedroom house in Villa Marina, Playa Dorada
+
+€80,098 · Playa Dorada, Arraiján · 168 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-06
+
+A house in Villa Marina, Playa Dorada (Arraiján), with 3 spacious bedrooms, 2 full bathrooms, a covered terrace and a private patio, in one of the fastest-growing residential areas west of Panama City. Photos show a modern furnished interior. Asking €80,098, about €477/m².
+
+https://realhunt.co/deal/pa-playa-dorada-house-80k-q33g
 
 ### 2-bedroom townhouse with plunge pool and garden in Pedasí, Azuero Peninsula
 

@@ -1,19 +1,26 @@
 ﻿region,country,homes,median_score,best_score,median_price_eur,median_eur_per_sqm,page
+Hjørring,Denmark,5,94,95,33499,256,https://realhunt.co/homes/denmark/hjorring
 Santa Cruz de la Sierra,Bolivia,6,93,94,78298,418,https://realhunt.co/homes/bolivia/santa-cruz-de-la-sierra
 Løkken,Denmark,5,93,94,46917,279,https://realhunt.co/homes/denmark/lokken
 Louisiana,United States,9,92,94,45366,234,https://realhunt.co/homes/united-states/louisiana
 Fjerritslev,Denmark,7,92,95,36863,210,https://realhunt.co/homes/denmark/fjerritslev
-Roslev,Denmark,6,92,94,50268,314,https://realhunt.co/homes/denmark/roslev
-Pennsylvania,United States,17,91,94,65428,424,https://realhunt.co/homes/united-states/pennsylvania
-Michigan,United States,5,91,93,124677,523,https://realhunt.co/homes/united-states/michigan
+Tjele,Denmark,5,92,93,50268,270,https://realhunt.co/homes/denmark/tjele
+Michigan,United States,6,91,93,124677,523,https://realhunt.co/homes/united-states/michigan
 Spøttrup,Denmark,5,91,96,52949,303,https://realhunt.co/homes/denmark/spottrup
-Gauteng,South Africa,21,90,92,69607,303,https://realhunt.co/homes/south-africa/gauteng
+Pennsylvania,United States,24,90,94,73845,429,https://realhunt.co/homes/united-states/pennsylvania
 South Jutland,Denmark,19,90,95,106500,697,https://realhunt.co/homes/denmark/south-jutland
-North Jutland,Denmark,81,89,98,99900,681,https://realhunt.co/homes/denmark/north-jutland
+Roslev,Denmark,8,90,94,60322,314,https://realhunt.co/homes/denmark/roslev
+Djerba,Tunisia,6,90,93,135438,542,https://realhunt.co/homes/tunisia/djerba
+Västerbotten,Sweden,5,90,92,34720,317,https://realhunt.co/homes/sweden/vasterbotten
+North Jutland,Denmark,82,89,98,99900,681,https://realhunt.co/homes/denmark/north-jutland
 West Jutland,Denmark,61,89,96,105200,723,https://realhunt.co/homes/denmark/west-jutland
-Funen,Denmark,17,89,94,93100,737,https://realhunt.co/homes/denmark/funen
+Gauteng,South Africa,25,89,92,59049,293,https://realhunt.co/homes/south-africa/gauteng
+Funen,Denmark,19,89,94,93100,717,https://realhunt.co/homes/denmark/funen
 Amsterdam,Netherlands,18,88,94,325000,4286,https://realhunt.co/homes/netherlands/amsterdam
 Almería,Spain,14,88,95,89000,1144,https://realhunt.co/homes/spain/almeria
+New York,United States,9,88,91,83087,513,https://realhunt.co/homes/united-states/new-york
+Santa Cruz,Bolivia,8,88,91,59717,292,https://realhunt.co/homes/bolivia/santa-cruz
+Indiana,United States,7,88,91,79482,450,https://realhunt.co/homes/united-states/indiana
 Nova Scotia,Canada,6,88,94,127100,930,https://realhunt.co/homes/canada/nova-scotia
 Crete,Greece,25,87,93,135000,1381,https://realhunt.co/homes/greece/crete
 East Jutland,Denmark,19,87,94,119900,729,https://realhunt.co/homes/denmark/east-jutland
@@ -34,11 +41,11 @@ Florida,United States,25,84,88,255400,2196,https://realhunt.co/homes/united-stat
 Murcia,Spain,19,84,88,99900,1427,https://realhunt.co/homes/spain/murcia
 Poitou-Charentes,France,10,84,86,123050,979,https://realhunt.co/homes/france/poitou-charentes
 Creuse,France,7,84,89,110000,1222,https://realhunt.co/homes/france/creuse
+Värmland,Sweden,7,84,90,60000,399,https://realhunt.co/homes/sweden/varmland
 Gers,France,6,84,86,144000,993,https://realhunt.co/homes/france/gers
 Piedmont,Italy,6,84,88,140000,1167,https://realhunt.co/homes/italy/piedmont
-Värmland,Sweden,6,84,90,83000,,https://realhunt.co/homes/sweden/varmland
 Sinaloa,Mexico,5,84,86,97100,1391,https://realhunt.co/homes/mexico/sinaloa
-Illinois,United States,52,83,93,504172,2603,https://realhunt.co/homes/united-states/illinois
+Illinois,United States,55,83,93,490511,2566,https://realhunt.co/homes/united-states/illinois
 Alicante,Spain,34,83,91,150000,1865,https://realhunt.co/homes/spain/alicante
 Dordogne,France,16,83,86,139000,1018,https://realhunt.co/homes/france/dordogne
 Deux-Sèvres,France,10,83,88,130800,988,https://realhunt.co/homes/france/deux-sevres

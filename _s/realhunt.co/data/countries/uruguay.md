@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 13 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 13 homes is €129,016 (€547 per m², from the 13 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 14 December 2026, RealHunt lists 15 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 15 homes is €93,425 (€540 per m², from the 15 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 13 |
-| Median asking price | €129,016 |
-| Median price per m² | €547 (13 homes with a known size) |
-| Median size | 173 m² |
+| Homes on RealHunt | 15 |
+| Median asking price | €93,425 |
+| Median price per m² | €540 (15 homes with a known size) |
+| Median size | 175 m² |
 | Cheapest and most expensive | €23,489 · €186,300 |
 | Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 13 homes, best score first
+## The 15 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -79,6 +79,14 @@ A corner property on two plots with 1,225 m² of land just one block from the be
 
 https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481
 
+### Large house with a wood stove on 867 m² in Rosario
+
+€54,939 · Rosario, Colonia · 213 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-06
+
+A large house of 213 m² on an 867 m² plot with trees in Rosario, with a big living room with a wood stove, 2 bedrooms, 2 bathrooms, a large garage, storage and a barbecue at the back. Some finishes and the wiring are still to do. Photos show a modern grey house and a big lawn. Asking US$59,340 (about €54,939), about €258/m².
+
+https://realhunt.co/deal/uy-rosario-house-55k-3384
+
 ### House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha
 
 €164,607 · Cerros de los Rochas, Rocha · 301 m² · 8 bedrooms · RealHunt score 88 · added 2026-11-28
@@ -86,6 +94,14 @@ https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481
 This property is in good condition and comprises two houses and a cabin on one 510 m² plot. Each front house has a wood-burning stove in the living-dining room, three bedrooms (one on the ground floor), a bathroom and a separate kitchen. The cabin has a living-dining room with an integrated kitchen, a bathroom and two upstairs bedrooms, and sleeps four. The plot has 17 m of frontage on the main road, the beach is a few blocks away, and there is a bus stop at the door. Asking €164,607, about €547/m².
 
 https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k
+
+### 3-bedroom house on two plots of 1,152 m² near Cuchilla Alta
+
+€71,660 · Cuchilla Alta, Canelones · 210 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-06
+
+A rural property of almost 1,200 m² on two independent adjoining plots near Cuchilla Alta, Los Titanes and La Tuna, with a 210 m² traditionally built main house on one and a large garage on the other. Photos show flowering bushes, a shady garden and a cosy lounge. Asking US$77,400 (about €71,660), about €341/m².
+
+https://realhunt.co/deal/uy-cuchilla-alta-house-72k-3414
 
 ### Brick chalet with three bedrooms one block from the beach in La Aguada, La Paloma
 

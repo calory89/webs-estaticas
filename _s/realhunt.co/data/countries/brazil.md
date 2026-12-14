@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 16 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 16 homes is €138,349 (€854 per m², from the 16 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 14 December 2026, RealHunt lists 18 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 18 homes is €120,858 (€432 per m², from the 18 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 16 |
-| Median asking price | €138,349 |
-| Median price per m² | €854 (16 homes with a known size) |
+| Homes on RealHunt | 18 |
+| Median asking price | €120,858 |
+| Median price per m² | €432 (18 homes with a known size) |
 | Median size | 180 m² |
 | Cheapest and most expensive | €15,322 · €226,586 |
-| Median RealHunt score (70 to 98) | 88 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 16 homes, best score first
+## The 18 homes, best score first
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
@@ -98,6 +98,22 @@ https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
 This house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land. It has 4 bedrooms, including 1 en-suite, and 2 bathrooms. The layout includes 2 living rooms, a dining area, a kitchen and a utility room. The home is on the upper level, with access via the garage, which has 1 parking space, and it has a front balcony. Asking €62,683, about €392/m².
 
 https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k
+
+### 2-bedroom house with lagoon sunset views in Tibau do Sul
+
+€22,989 · Cabeceiras, Tibau do Sul · 100 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-06
+
+A house built just over a year ago in Cabeceiras, Tibau do Sul, with views of the sunset over the lagoon, 2 bedrooms, 2 bathrooms, a kitchen with built-in cabinets and a balcony, on a fully walled 203 m² plot with fruit trees. Asking €22,989, about €230/m².
+
+https://realhunt.co/deal/br-cabeceiras-house-23k-ngwy
+
+### Country estate with two houses and fruit trees near Nova Serrana
+
+€30,917 · Nova Serrana, Minas Gerais · 350 m² · RealHunt score 86 · added 2026-12-13
+
+A fenced corner estate of 1,500 m² on the BR-262 near Nova Serrana, Minas Gerais, with two houses totalling about 350 m², fruit trees, fibre internet and a registered deed, 10 minutes from the town centre and 30 from Divinópolis. Asking about €30,917, about €88/m².
+
+https://realhunt.co/deal/br-nova-serrana-house-31k-qqub
 
 ### 4-bedroom house with pool and sea views in Porto Seguro, Bahia
 

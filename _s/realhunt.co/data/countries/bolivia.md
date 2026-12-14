@@ -1,6 +1,6 @@
 # Cheap homes in Bolivia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 10 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 10 homes is €69,086 (€345 per m², from the 10 homes with a known size); the cheapest costs €46,181 and the most expensive €92,115.
+On 14 December 2026, RealHunt lists 18 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 18 homes is €63,698 (€314 per m², from the 16 homes with a known size); the cheapest costs €39,811 and the most expensive €92,115.
 
 Source: RealHunt, https://realhunt.co/homes/bolivia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 10 |
-| Median asking price | €69,086 |
-| Median price per m² | €345 (10 homes with a known size) |
+| Homes on RealHunt | 18 |
+| Median asking price | €63,698 |
+| Median price per m² | €314 (16 homes with a known size) |
 | Median size | 205 m² |
-| Cheapest and most expensive | €46,181 · €92,115 |
-| Median RealHunt score (70 to 98) | 92 |
+| Cheapest and most expensive | €39,811 · €92,115 |
+| Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 14 December 2026 |
 
-## The 10 homes, best score first
+## The 18 homes, best score first
 
 ### New 3-bedroom house with suite, walk-in closet and balcony in Urb. Andalucía, east Santa Cruz
 
@@ -98,3 +98,67 @@ https://realhunt.co/deal/bo-akualand-guapay-house-60k-7167
 A new house, never lived in, of 160 m² on a 210 m² plot on Av. Santos Dumont. Downstairs: hall, living and dining room, a large kitchen with granite worktops, a storeroom, a bedroom or study, a guest bathroom, a gallery with stainless-steel barbecue, a large back garden with lawn and a garage for 2 cars. Upstairs: a main suite with bathroom, walk-in closet and balcony, 2 more bedrooms with built-in wardrobes, a shared bathroom and a TV room. Asking US$100,000 (about €92,115, €576/m²).
 
 https://realhunt.co/deal/bo-av-santos-dumont-house-92k-9898
+
+### Casa quinta with 500 m² built on 600 m² in La Guardia
+
+€63,698 · Las Palmas, La Guardia · 500 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-06
+
+A casa quinta in Barrio Las Palmas on the road to the mirador in La Guardia, with 500 m² built on 600 m² of land: 2 bedrooms, a large kitchen, living-dining room, barbecue, a 224 m² covered garage and wide galleries. The agent says the price is 15% below the valuation. Asking US$68,800 (about €63,698), about €127/m².
+
+https://realhunt.co/deal/bo-las-palmas-house-64k-8851
+
+### 3-bedroom house with a master suite on a 450 m² plot in Akualand
+
+€46,181 · Akualand Guapay, Santa Cruz · 158 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-06
+
+A house with 158 m² built on a 450 m² plot (10 × 45 m) in Urbanización Akualand Guapay, north Santa Cruz, with 3 bedrooms including a master suite with dressing room, a living-dining room, a TV room, 2 bathrooms, a gallery and a garage. Photos show a garden with fruit trees. Asking US$49,880 (about €46,181), about €292/m².
+
+https://realhunt.co/deal/bo-akualand-guapay-house-46k-4145
+
+### House plus apartment on a 360 m² plot at km 14, La Guardia
+
+€59,717 · La Guardia, Santa Cruz · 5 bedrooms · RealHunt score 87 · added 2026-12-06
+
+Two independent buildings on a 360 m² plot (12 × 30 m) in the Balcón I development at km 14 of the La Guardia highway: a main house at the front and an apartment at the back, with a wide front garden, parking for 3 cars and a patio. Photos show a covered gallery and a green garden. Asking US$64,500 (about €59,717).
+
+https://realhunt.co/deal/bo-la-guardia-house-60k-2315
+
+### New 3-bedroom house with a garden in Urbanización Norte Verde
+
+€58,124 · Norte Verde, Santa Cruz · 180 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-06
+
+A brand-new 3-bedroom house with 180 m² built on a 300 m² plot in Urbanización Norte Verde at km 9 of Radial 26, with a living-dining room, guest bathroom, kitchen, back garden, laundry and a garage for 2 cars, plus walking trails and sports courts in the development. Asking US$62,780 (about €58,124), about €323/m².
+
+https://realhunt.co/deal/bo-norte-verde-house-58k-0369
+
+### 2-bedroom house in Condominio Patujú, Satélite Norte
+
+€39,811 · Satélite Norte, Santa Cruz · 2 bedrooms · RealHunt score 85 · added 2026-12-06
+
+An independent house in Condominio Patujú, Satélite Norte, on the new G77 road with bus lines passing the condominium, on a 250 m² plot, with 2 bedrooms with air conditioning, an American-style kitchen, living-dining room and open garage. Photos show a front lawn with a red path. Asking US$43,000 (about €39,811).
+
+https://realhunt.co/deal/bo-satelite-norte-house-40k-2621
+
+### New 3-bedroom house with a garden in La Tranquera, Cotoca
+
+€45,385 · La Tranquera, Cotoca · 123 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-06
+
+A brand-new house in the La Tranquera development on the road to Cotoca, km 7, with 123 m² built on a 288 m² plot: an en-suite bedroom, two more bedrooms, living-dining room, integrated kitchen, an inner garden, a gallery with barbecue, a large back patio and a garage. Asking US$49,020 (about €45,385), about €369/m².
+
+https://realhunt.co/deal/bo-la-tranquera-house-45k-6971
+
+### New two-storey 4-bedroom house in the south of Santa Cruz
+
+€66,086 · Zona Sur, Santa Cruz · 211 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-06
+
+A brand-new two-storey house in the south of Santa Cruz with 211 m² built on a 300 m² plot (10 × 30 m): parking for 2 cars, kitchen, living-dining room, guest bathroom, a study or bedroom and a covered gallery downstairs, and the bedrooms upstairs. Photos show a balcony and new tiled floors. Asking US$71,380 (about €66,086), about €313/m².
+
+https://realhunt.co/deal/bo-zona-sur-house-66k-9755
+
+### Two-storey 3-bedroom house in a condominium with a club in Warnes
+
+€71,660 · Mirador de Aqualand, Warnes · 250 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-06
+
+A two-storey house in Condominio Mirador de Aqualand at km 14 in the north, with 250 m² built on a 240 m² plot, 3 bedrooms (1 en suite), a study, a kitchen, living-dining room and a gallery with barbecue, and access to the condominium club. Photos show a lawned back garden. Asking US$77,400 (about €71,660), about €287/m².
+
+https://realhunt.co/deal/bo-mirador-de-aqualand-house-72k-7395

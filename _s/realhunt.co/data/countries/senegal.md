@@ -1,6 +1,6 @@
 # Cheap homes in Senegal: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 4 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 4 homes is €199,500 (€741 per m², from the 4 homes with a known size); the cheapest costs €152,000 and the most expensive €205,200. With 4 homes this is a small sample, so the median for Senegal is a rough guide.
+On 14 December 2026, RealHunt lists 6 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 6 homes is €199,500 (€803 per m², from the 6 homes with a known size); the cheapest costs €149,000 and the most expensive €241,000. With 6 homes this is a small sample, so the median for Senegal is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/senegal · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 4 (small sample) |
+| Homes on RealHunt | 6 (small sample) |
 | Median asking price | €199,500 |
-| Median price per m² | €741 (4 homes with a known size) |
+| Median price per m² | €803 (6 homes with a known size) |
 | Median size | 250 m² |
-| Cheapest and most expensive | €152,000 · €205,200 |
-| Median RealHunt score (70 to 98) | 91 |
+| Cheapest and most expensive | €149,000 · €241,000 |
+| Median RealHunt score (70 to 98) | 88 |
 | Date of these figures | 14 December 2026 |
 
-## The 4 homes, best score first
+## The 6 homes, best score first
 
 ### 4-bedroom villa that can be two homes, in Somone
 
@@ -43,6 +43,14 @@ This 248.5 m² villa stands on the second line of properties on the heights of P
 
 https://realhunt.co/deal/sn-popenguine-sea-view-villa-terraces-beach-200k
 
+### Two-storey 3-bedroom villa on 600 m² in Somone
+
+€149,000 · Somone, Mbour · 150 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-06
+
+A charming two-storey villa of about 150 m² on a 600 m² plot in Somone, with 3 bedrooms, 2 shower rooms, a living and dining room, an open-plan kitchen and a pantry. Photos show a covered terrace with arches, tiled floors and a tropical garden. Asking €149,000, about €993/m².
+
+https://realhunt.co/deal/sn-somone-villa-149k-g08n
+
 ### 3-bedroom villa with private pool, garden and terrace in Warang, Petite Côte, Thiès
 
 €205,200 · Warang, Petite Côte, Thiès · 277 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-28
@@ -50,3 +58,11 @@ https://realhunt.co/deal/sn-popenguine-sea-view-villa-terraces-beach-200k
 This single-level villa in a quiet, residential area of Warang offers 277 m² of living space. It has three bedrooms with en-suite bathrooms, an independent bedroom, a vast living room, a bright living area, a closed kitchen and a staff room. Outdoor features include a private pool, a large landscaped garden, a shaded terrace and several storage areas, on a plot of 1,911 m². The spacious plot allows for further development. Asking €205,200, about €741/m².
 
 https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k
+
+### 4-bedroom sea-view villa in a secured estate in Ngaparou
+
+€241,000 · Ngaparou, Mbour · 300 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-06
+
+One of four two-storey villas in the second row from the sea in a 24-hour secured private residence in Ngaparou, with unobstructed ocean views, 300 m² and 4 bedrooms. Photos show flowering bougainvillea, a modern open kitchen and a bright living room. Asking €241,000, about €803/m².
+
+https://realhunt.co/deal/sn-ngaparou-villa-241k-1co7

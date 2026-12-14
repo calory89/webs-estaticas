@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 45 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 45 casas es de 142.900 € (1.250 € por m², calculado con las 45 casas de superficie conocida); la más barata cuesta 48.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 47 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 47 casas es de 140.000 € (1.221 € por m², calculado con las 47 casas de superficie conocida); la más barata cuesta 45.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 45 |
-| Precio de salida mediano | 142.900 € |
-| Precio mediano por m² | 1.250 € (45 casas de superficie conocida) |
-| Superficie mediana | 120 m² |
-| La más barata y la más cara | 48.000 € · 230.000 € |
+| Casas en RealHunt | 47 |
+| Precio de salida mediano | 140.000 € |
+| Precio mediano por m² | 1.221 € (47 casas de superficie conocida) |
+| Superficie mediana | 123 m² |
+| La más barata y la más cara | 45.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025). |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 45 casas, de mejor a peor nota
+## Las 47 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda
 
@@ -109,6 +109,22 @@ https://realhunt.co/es/deal/pt-nogueira-do-cravo-house-78k-hzue
 Casa independiente con cuatro fachadas en la tranquila aldea de Brunhoso. En planta baja, un buen garaje, lavadero, baño con ducha y la caldera de la calefacción central, además de jardín con zona de barbacoa y pozo de sondeo. En la primera planta, cocina equipada con chimenea abierta y balcón, salón y comedor. Precio 125.000 €, unos 735 €/m².
 
 https://realhunt.co/es/deal/pt-brunhoso-125k-258088
+
+### Dos casas de piedra con patio en un pueblo de montaña cerca de Miranda do Corvo
+
+45.000 € · Vila Nova, Miranda do Corvo · 250 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Dos casas de piedra de 250 m² en total con patio, para renovación completa, en el pueblo de montaña de Vila Nova, a 10 minutos de Miranda do Corvo, con 9 habitaciones incluidos 2 dormitorios. Las fotos muestran techos de madera, un balcón cubierto y viejos muros de piedra. Pidiendo 45.000 €, aproximadamente 180 €/m².
+
+https://realhunt.co/es/deal/pt-vila-nova-house-45k-ybn1
+
+### Casa de piedra para renovar con vistas a la presa de Vilar en Sernancelhe
+
+80.000 € · Penso, Sernancelhe · 450 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Una gran casa de piedra para renovar en las parroquias de Penso y Freixinho, Sernancelhe, con 2 dormitorios, 450 m² y una parcela de 495 m², en una zona tranquila con vistas a la presa de Vilar. Las fotos muestran una casa de granito con ventanas tradicionales en una calle empedrada del pueblo. Precio solicitado 80.000 EUR, aproximadamente 178 EUR/m².
+
+https://realhunt.co/es/deal/pt-penso-house-80k-q58u
 
 ### Casa de 2 dormitorios lista para entrar a vivir con chimenea y terreno en Aldeias, Guarda
 

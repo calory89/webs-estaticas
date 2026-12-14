@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 157 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 157 homes is €215,980 (€1,568 per m², from the 157 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 14 December 2026, RealHunt lists 178 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 178 homes is €182,434 (€1,379 per m², from the 178 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 157 |
-| Median asking price | €215,980 |
-| Median price per m² | €1,568 (157 homes with a known size) |
-| Median size | 149 m² |
+| Homes on RealHunt | 178 |
+| Median asking price | €182,434 |
+| Median price per m² | €1,379 (178 homes with a known size) |
+| Median size | 151 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
-| Median RealHunt score (70 to 98) | 86 |
+| Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There is no federal ban on foreigners buying homes, but about 30 states have added some limits, and Texas and Florida restrict buyers from certain countries such as China. |
 | Yearly property tax | Property tax is set locally and in 2024 averaged about 1.22% of value across the largest city in each state, from 0.30% in Honolulu to 3.02% in Detroit. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 157 homes, best score first
+## The 178 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -442,6 +442,38 @@ Asking US$250,000 (about €227,700). A 2006 raised ranch of 172 m² on nearly h
 
 https://realhunt.co/deal/us-alpena-mi-cedar-ceiling-house-across-from-lake-huron-250k
 
+### 4-bedroom 1899 house with a fireplace and two parlors in Bay City
+
+€64,603 · Bay City, Michigan · 188 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-13
+
+A historic house of 2,025 sq ft (about 188 m²) built in 1899 in Bay City, Michigan, kept by the same family for 71 years. It has 4 bedrooms, 1.5 bathrooms, a full basement, first-floor laundry, a grand staircase, two adjoining parlors and a detailed fireplace, with hardwood under many of the carpets. The listing says it is ready for updates. Property tax about US$1,556 a year. Asking US$69,900 (about €64,603), about €344/m².
+
+https://realhunt.co/deal/us-bay-city-house-65k-0zep
+
+### Updated 3-bedroom house with an office room and big garage in Freeport
+
+€69,224 · Freeport, Illinois · 159 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-13
+
+A 1,709 sq ft (about 159 m²) updated house in Freeport, Illinois, with 3 bedrooms, 1 bathroom, an enclosed front porch, a dining area with a breakfast bar, a large living room, a small extra room for an office and an oversized 16 × 22 ft detached garage. Asking US$74,900 (about €69,224), about €435/m².
+
+https://realhunt.co/deal/us-freeport-house-69k-weik
+
+### 6-bedroom 1924 Victorian house with high ceilings in Salina
+
+€73,475 · Salina, Kansas · 245 m² · 6 bedrooms · RealHunt score 89 · added 2026-12-13
+
+A classic Victorian house built in 1924 in Salina, Kansas, with 2,638 sq ft (about 245 m²), 6 bedrooms and 2.5 bathrooms. The listing points to high ceilings, many of the original trims and finishes, and a separate laundry room on the main floor. Property tax about US$1,445 a year. Asking US$79,500 (about €73,475), about €300/m².
+
+https://realhunt.co/deal/us-salina-house-73k-6xds
+
+### 2,600 sq ft 5-bedroom house with hardwood floors in southside Elmira
+
+€78,466 · Elmira, New York · 242 m² · 5 bedrooms · RealHunt score 89 · added 2026-12-13
+
+A 2,600 sq ft (about 242 m²) house built in 1890 in southside Elmira, New York, with 5 bedrooms, 2 bathrooms, hardwood floors throughout, tall ceilings, a large front porch, vinyl siding and a newer roof. The agent notes it could also work as two units with separate entrances. Property tax about US$3,181 a year. Asking US$84,900 (about €78,466), about €324/m².
+
+https://realhunt.co/deal/us-elmira-house-78k-iibl
+
 ### Blue 1907 cottage with 9-foot ceilings and a new kitchen
 
 €79,200 · Freeport, Illinois · 83 m² · 2 bedrooms · RealHunt score 89 · added 2026-10-05
@@ -490,6 +522,14 @@ A single-family house on a 32-foot lot on a street of houses: hardwood floors th
 
 https://realhunt.co/deal/us-chicago-portage-park-4850-500k
 
+### 5-bedroom 1860 house on the National Register in downtown Elmira
+
+€55,360 · Elmira, New York · 158 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-13
+
+A 5-bedroom, 2-bathroom house of 1,705 sq ft (about 158 m²) built in 1860 in Elmira, New York, listed on the National Register of Historic Places. It has a double staircase and a fenced back yard, and sits less than half a block from the arena at the edge of downtown. The agent says it needs some love. Property tax about US$3,241 a year. Asking US$59,900 (about €55,360), about €350/m².
+
+https://realhunt.co/deal/us-elmira-house-55k-avwc
+
 ### 2-bedroom remodeled house with lake views in North Fort Myers, Lee
 
 €66,616 · North Fort Myers, Lee · 107 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-10
@@ -498,6 +538,38 @@ This remodeled 1985 home has 2 bedrooms and lake views from a spacious corner lo
 
 https://realhunt.co/deal/us-north-fort-myers-remodeled-house-lake-views-69k
 
+### 3-bedroom house with a renovated kitchen in Altoona
+
+€73,845 · Altoona, Pennsylvania · 172 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-13
+
+A 1,853 sq ft (about 172 m²) house in Altoona, Pennsylvania, with 3 bedrooms and 1.5 bathrooms. Photos show a large kitchen with new dark cabinets and stainless appliances. Property tax about US$1,289 a year. Asking US$79,900 (about €73,845), about €429/m².
+
+https://realhunt.co/deal/us-altoona-house-74k-pg0e
+
+### 4-bedroom house with a wrap-around porch and fine woodwork in Meadville
+
+€76,248 · Meadville, Pennsylvania · 195 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-13
+
+A two-storey house of 2,096 sq ft (about 195 m²) in Meadville, Pennsylvania, with 4 bedrooms, 1.5 bathrooms, a large partial wrap-around front porch, high-quality woodwork in the living areas, a detached garage and a large third-floor bonus area. Property tax about US$1,584 a year. Asking US$82,500 (about €76,248), about €391/m².
+
+https://realhunt.co/deal/us-meadville-house-76k-qohl
+
+### 3-bedroom house with a fenced yard and two-car garage in Freeport
+
+€78,558 · Freeport, Illinois · 169 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-13
+
+A 1,820 sq ft (about 169 m²) house in Freeport, Illinois, with 3 bedrooms, 2 bathrooms, a large living room with a picture window, a formal dining room, an office area, a back addition, a fenced yard and a two-stall detached garage on a 0.21-acre lot. Asking US$85,000 (about €78,558), about €465/m².
+
+https://realhunt.co/deal/us-freeport-house-79k-j7r3
+
+### 3-bedroom house with a new roof, deck and screened porch in Richmond
+
+€79,482 · Richmond, Indiana · 156 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-13
+
+A 1,680 sq ft (about 156 m²) house built in 1950 in the southeast of Richmond, Indiana, with 3 bedrooms and 1 bathroom on a 0.24-acre lot. The listing names a brand-new roof, a newer furnace and water heater, a dry basement, a deck, a covered porch and a screened-in porch. Property tax about US$427 a year. Asking US$86,000 (about €79,482), about €510/m².
+
+https://realhunt.co/deal/us-richmond-house-79k-xyv7
+
 ### Move-in ready 3-bed house in McKeesport, Pennsylvania
 
 €82,875 · McKeesport, Pennsylvania · 95 m² · 3 bedrooms · RealHunt score 88 · added 2026-09-23
@@ -505,6 +577,14 @@ https://realhunt.co/deal/us-north-fort-myers-remodeled-house-lake-views-69k
 95 m² (1,022 sq ft), 3 bed, 1 bath, built 1901. Asking $95,000. The listing mentions: unique layout, double lot, covered front porch, open loft area.
 
 https://realhunt.co/deal/mckeesport-82875
+
+### 4-bedroom house with a new kitchen and two porches in Elmira
+
+€83,087 · Elmira, New York · 158 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-13
+
+A 1,702 sq ft (about 158 m²) house in Elmira, New York, with 4 bedrooms (room for a fifth or an office), 1.5 bathrooms, an updated kitchen with new cabinets and counters, covered front and back porches and off-street parking. Property tax about US$3,388 a year. Asking US$89,900 (about €83,087), about €526/m².
+
+https://realhunt.co/deal/us-elmira-house-83k-pcjr
 
 ### Modern rustic Ozarks cabin minutes from the river
 
@@ -546,6 +626,22 @@ Recently updated with new roof (Jan 2022), fresh exterior and interior paint (Ma
 
 https://realhunt.co/deal/us-tampa-8105-325k
 
+### 5-bedroom 1909 house on a 0.17-acre lot in New Castle
+
+€69,224 · New Castle, Pennsylvania · 170 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-13
+
+A 1,826 sq ft (about 170 m²) house built in 1909 in New Castle, Pennsylvania, with 5 bedrooms and 1 bathroom on a 0.17-acre lot. The listing photos show only the outside: a tidy two-storey house with a lawn. Property tax about US$3,300 a year. Asking US$74,900 (about €69,224), about €407/m².
+
+https://realhunt.co/deal/us-new-castle-house-69k-1ufh
+
+### 2-bedroom house with a full-width porch in Massena
+
+€69,316 · Massena, New York · 135 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-13
+
+A 1,448 sq ft (about 135 m²) house built in 1910 in Massena, New York, with 2 bedrooms, 1.5 bathrooms, a covered porch across the whole front, hardwood floors in the living and dining rooms and two back rooms. The new maple kitchen is not finished; the remaining cabinets come with the house. Property tax about US$3,018 a year. Asking US$75,000 (about €69,316), about €513/m².
+
+https://realhunt.co/deal/us-massena-house-69k-jumv
+
 ### Gambrel-roof farmhouse with metal roof and heat pump in Maine
 
 €72,800 · Ashland, Maine · 96 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-05
@@ -561,6 +657,22 @@ https://realhunt.co/deal/us-ashland-89k-672054
 A 1943 house with three bedrooms and 1.5 baths in about 124 m². Recent updates: new flooring, new furnace and water heater, new stainless kitchen appliances. Pretty garden with an arbor and a detached garage, near the school and sports fields in Madawaska, Maine, across the river from Canada.
 
 https://realhunt.co/deal/us-madawaska-79k-677888
+
+### 4-bedroom house with a new furnace and garage in Clinton, Iowa
+
+€82,255 · Clinton, Iowa · 198 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-13
+
+A 2,136 sq ft (about 198 m²) house in Clinton, Iowa, with 4 bedrooms, 1 bathroom, a front porch, an enclosed back porch and main-floor laundry. The listing names a furnace from 2024, a water heater from 2022, replacement windows and a detached garage built in 2015. Property tax about US$2,340 a year. Asking US$89,000 (about €82,255), about €415/m².
+
+https://realhunt.co/deal/us-clinton-house-82k-nulh
+
+### 3-bedroom house with a cathedral-ceiling addition and gas fireplace in Massena
+
+€87,800 · Massena, New York · 151 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-13
+
+A well-kept two-storey house of 1,626 sq ft (about 151 m²) built in 1934 in Massena, New York, with 3 bedrooms, 2 full bathrooms and a large back addition with cathedral ceilings and a gas fireplace. The kitchen has an island, all appliances including the washer and dryer stay, and the windows were updated. Property tax about US$3,755 a year. Asking US$95,000 (about €87,800), about €581/m².
+
+https://realhunt.co/deal/us-massena-house-88k-ap46
 
 ### Riverfront house on French Island with views of the Penobscot
 
@@ -674,6 +786,38 @@ A brick house that is much bigger than it looks from the street: about 4,048 sq 
 
 https://realhunt.co/deal/us-chicago-norwood-park-4945-575k
 
+### 3-bedroom two-storey house with a two-car garage in Richmond
+
+€64,695 · Richmond, Indiana · 150 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-13
+
+A two-storey house of 1,620 sq ft (about 150 m²) in Richmond, Indiana, with 3 bedrooms, a full bathroom and a detached two-car garage. Photos show painted rooms with wood floors. Built before 1978, so the listing warns that lead paint may be present. Asking US$70,000 (about €64,695), about €431/m².
+
+https://realhunt.co/deal/us-richmond-house-65k-ncsl
+
+### 4-bedroom house with a metal roof and garage in Upper Yoder, Johnstown
+
+€73,013 · Johnstown, Pennsylvania · 132 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-13
+
+A 1,416 sq ft (about 132 m²) house built in 1945 in Upper Yoder Township, Johnstown, Pennsylvania, with 4 bedrooms, 1.5 bathrooms, an open kitchen and dining area with an island, large picture windows over a private back yard, a one-car garage through a covered breezeway and a newer metal roof. Property tax about US$2,147 a year. Asking US$79,000 (about €73,013), about €553/m².
+
+https://realhunt.co/deal/us-johnstown-house-73k-yvse
+
+### Large 3-bedroom 1920s house on a quiet street in Sharon
+
+€73,845 · Sharon, Pennsylvania · 204 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-13
+
+A 2,200 sq ft (about 204 m²) house built in 1920 in Sharon, Pennsylvania, with 3 large bedrooms and 1 bathroom on a 0.12-acre lot. Photos show hardwood floors. Property tax about US$2,361 a year. Asking US$79,900 (about €73,845), about €362/m².
+
+https://realhunt.co/deal/us-sharon-house-74k-mq0n
+
+### All-brick 1911 house with hardwood floors and a garage in Richmond
+
+€87,338 · Richmond, Indiana · 194 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-13
+
+An all-brick house built in 1911 in Richmond, Indiana, with 2,092 sq ft (about 194 m²), 3 bedrooms and 2 bathrooms. The listing names hardwood floors throughout, a detached garage and a new large storage shed. Asking US$94,500 (about €87,338), about €450/m².
+
+https://realhunt.co/deal/us-richmond-house-87k-ccv8
+
 ### Updated first-floor two-bedroom condo near the beach in Maybury Mansions, Fort Lauderdale
 
 €134,400 · Maybury Mansions, Fort Lauderdale, Florida · 81 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-08
@@ -745,6 +889,30 @@ https://realhunt.co/deal/us-chicago-dunning-6137-535k
 A fully renovated brick raised ranch with attached garage on an oversized corner lot in Forest Glen: new contemporary kitchen, new bathrooms, two fireplaces and a large basement for entertaining. No HOA.
 
 https://realhunt.co/deal/us-chicago-forest-glen-5369-589k
+
+### Spacious 4-bedroom house with a den and bonus level in New Castle
+
+€73,845 · New Castle, Pennsylvania · 158 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-13
+
+A 1,700 sq ft (about 158 m²) house in New Castle, Pennsylvania, with 4 bedrooms and 2 full bathrooms. The listing describes a staircase entry, an oversized living room, an open dining room, a kitchen with an adjoining den and three large bedrooms upstairs plus an extra level. Property tax about US$1,310 a year. Asking US$79,900 (about €73,845), about €467/m².
+
+https://realhunt.co/deal/us-new-castle-house-74k-ls1z
+
+### 4-bedroom house with a three-car garage in Oil City
+
+€74,769 · Oil City, Pennsylvania · 139 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-13
+
+A 1,500 sq ft (about 139 m²) house in Oil City, Pennsylvania, with 4 bedrooms, 1 bathroom and a detached three-car garage, described by the agent as in move-in condition. Property tax about US$976 a year. Asking US$80,900 (about €74,769), about €538/m².
+
+https://realhunt.co/deal/us-oil-city-house-75k-0ukl
+
+### 4-bedroom two-storey house in Freeport
+
+€83,087 · Freeport, Illinois · 148 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-13
+
+A 1,594 sq ft (about 148 m²) two-storey house in Freeport, Illinois, with 4 bedrooms and 2 bathrooms on a tree-lined street. Photos show a white house with a front lawn and a wood kitchen. Asking US$89,900 (about €83,087), about €561/m².
+
+https://realhunt.co/deal/us-freeport-house-83k-pvne
 
 ### Gambrel-roof cabin with a wrap porch and fire pit in the Allegheny forest
 

@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 16 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 16 casas es de 138.349 € (854 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 18 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 18 casas es de 120.858 € (432 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 16 |
-| Precio de salida mediano | 138.349 € |
-| Precio mediano por m² | 854 € (16 casas de superficie conocida) |
+| Casas en RealHunt | 18 |
+| Precio de salida mediano | 120.858 € |
+| Precio mediano por m² | 432 € (18 casas de superficie conocida) |
 | Superficie mediana | 180 m² |
 | La más barata y la más cara | 15.322 € · 226.586 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 16 casas, de mejor a peor nota
+## Las 18 casas, de mejor a peor nota
 
 ### Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo
 
@@ -98,6 +98,22 @@ https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo
 Esta casa en Cabo Frio, Río de Janeiro ofrece 160 m2 de superficie habitable sobre 1.722 sq ft de terreno. Tiene 4 dormitorios, uno de ellos con baño en suite, y 2 baños. La distribución incluye 2 salones, una zona de comedor, cocina y lavadero. La vivienda está en la planta superior, con acceso desde el garaje, que dispone de 1 plaza de aparcamiento, y tiene un balcón delantero. Precio 62.683 €, unos 392 €/m².
 
 https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k
+
+### Casa de 2 dormitorios con vistas al atardecer de la laguna en Tibau do Sul
+
+22.989 € · Cabeceiras, Tibau do Sul · 100 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+
+Una casa construida hace poco más de un año en Cabeceiras, Tibau do Sul, con vistas al atardecer sobre la laguna, 2 dormitorios, 2 baños, una cocina con armarios empotrados y un balcón, en una parcela completamente amurallada de 203 m² con árboles frutales. Se pide €22.989, aproximadamente €230/m².
+
+https://realhunt.co/es/deal/br-cabeceiras-house-23k-ngwy
+
+### Finca de campo con dos casas y árboles frutales cerca de Nova Serrana
+
+30.917 € · Nova Serrana, Minas Gerais · 350 m² · nota RealHunt 86 · añadida el 2026-12-13
+
+Una finca de esquina vallada de 1.500 m² en la BR-262 cerca de Nova Serrana, Minas Gerais, con dos casas totalizando aproximadamente 350 m², árboles frutales, internet de fibra y una escritura registrada, 10 minutos del centro de la ciudad y 30 de Divinópolis. Pidiendo aproximadamente €30,917, aproximadamente €88/m².
+
+https://realhunt.co/es/deal/br-nova-serrana-house-31k-qqub
 
 ### Casa de 4 dormitorios con piscina y vistas al mar en Porto Seguro, Bahia
 

@@ -1,6 +1,6 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 31 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 31 casas es de 85.423 € (329 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 35.305 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 43 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 43 casas es de 56.756 € (245 € por m², calculado con las 42 casas de superficie conocida); la más barata cuesta 32.318 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: h
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 31 |
-| Precio de salida mediano | 85.423 € |
-| Precio mediano por m² | 329 € (31 casas de superficie conocida) |
-| Superficie mediana | 280 m² |
-| La más barata y la más cara | 35.305 € · 227.255 € |
-| Nota RealHunt mediana (de 70 a 98) | 89 |
+| Casas en RealHunt | 43 |
+| Precio de salida mediano | 56.756 € |
+| Precio mediano por m² | 245 € (42 casas de superficie conocida) |
+| Superficie mediana | 272 m² |
+| La más barata y la más cara | 32.318 € · 227.255 € |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros, también los no residentes, pueden comprar y tener viviendas en plena propiedad en Sudáfrica en las mismas condiciones que los ciudadanos. Tener una casa no da derecho a vivir allí, y un no residente suele conseguir como mucho el 50% del precio en préstamo de un banco sudafricano, así que al menos la mitad tiene que venir de dinero traído del extranjero. |
 | Impuesto anual sobre la vivienda | Impuesto municipal sobre la propiedad (property rates), que cada municipio fija cada año como un tipo sobre la valoración municipal de la casa. Por ley, los primeros R15.000 del valor de mercado de una vivienda no tributan, y muchos municipios eximen más. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/south-africa
 
-## Las 31 casas, de mejor a peor nota
+## Las 43 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River
 
@@ -176,6 +176,54 @@ La casa tiene cinco dormitorios, dos baños en la vivienda principal y un baño 
 
 https://realhunt.co/es/deal/za-sandton-five-bedroom-house-pool-gardens-145k
 
+### Vivienda de 4 dormitorios renovada con garaje doble en 1.428 m² en Brandvlei
+
+32.318 € · Brandvlei, Northern Cape · 280 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Una casa familiar espaciosa y cuidadosamente renovada en una parcela de 1.428 m² en Brandvlei, con 4 dormitorios, 2 baños, una cocina elegante con mucho almacenamiento, un garaje doble y un jardín grande. Las fotos muestran una casa moderna y ordenada, un patio con baldosas y habitaciones luminosas. Pidiendo €32.318, aproximadamente €115/m².
+
+https://realhunt.co/es/deal/za-brandvlei-house-32k-xump
+
+### Casa de 3 dormitorios con chimenea en una esquina en Stilfontein
+
+35.848 € · Stilfontein, North West · 236 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+
+Una vivienda espaciosa de tres dormitorios en una parcela de esquina de 594 m² en Stilfontein, con suelos de madera originales, sala de estar con chimenea, comedor independiente, cocina con armarios empotrados, calentador solar, puerta automatizada y garaje. Las fotos muestran un jardín verde y suelos de parqué. Pidiendo €35.848, aproximadamente €152/m².
+
+https://realhunt.co/es/deal/za-stilfontein-house-36k-c1lq
+
+### Casa familiar de 4 dormitorios con dos baños en suite en Riebeeckstad
+
+38.755 € · Riebeeckstad, Welkom · 234 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+
+Una casa de 4 dormitorios con 2.5 baños en Riebeeckstad, Welkom, que incluye un dormitorio principal recién renovado con baño en suite y una habitación recién construida con su propio baño en suite. Tres dormitorios tienen armarios empotrados. Las fotos muestran una casa de tejado rojo en un jardín verde grande. Pidiendo €38.755, aproximadamente €166/m².
+
+https://realhunt.co/es/deal/za-riebeeckstad-house-39k-26xt
+
+### Casa Karoo renovada de 3 dormitorios con suelos de madera y garaje en Touws River
+
+44.886 € · Schoemansville, Touws River, Western Cape · 260 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-13
+
+Una casa Karoo renovada de aproximadamente 260 m² en Schoemansville, Touws River, Cabo Occidental, en un lote de 932 m², con 3 dormitorios grandes con suelos de madera, un salón, un comedor abierto a la cocina, un jardín y un garaje. Pidiendo aproximadamente €44,886, aproximadamente €173/m².
+
+https://realhunt.co/es/deal/za-touws-river-house-45k-9m72
+
+### Casa de 3 dormitorios con suelos de madera en una parcela de 1.123 m² en Selection Park, Springs
+
+46.168 € · Selection Park, Springs, Gauteng · 231 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-13
+
+Una casa de 3 dormitorios de aproximadamente 231 m² en Selection Park, Springs, Gauteng, en una parcela de 1.123 m², con suelos de madera en la mayoría de habitaciones, un dormitorio principal con aire acondicionado, sala de estar, comedor, cocina moderna y un pequeño apartamento parcialmente construido. Pidiendo aproximadamente €46.168, aproximadamente €200/m².
+
+https://realhunt.co/es/deal/za-springs-house-46k-ak7t
+
+### Casa de esquina de 3 dormitorios renovada con pequeño apartamento independiente de 2 dormitorios en Brakpan
+
+53.382 € · Brakpan, Gauteng · 269 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-13
+
+Una casa de esquina recién renovada de aproximadamente 269 m² en Brakpan, Gauteng, en una parcela de 991 m², con 3 dormitorios, un estudio que puede ser una cuarta habitación, una cocina completamente nueva, pintura fresca interior y exterior, y un pequeño apartamento independiente de 2 dormitorios con su propia entrada. Pidiendo aproximadamente €53.382, aproximadamente €198/m².
+
+https://realhunt.co/es/deal/za-brakpan-house-53k-5hds
+
 ### Casa familiar de 5 dormitorios con piscina y jardín en Klerksdorp, North West
 
 79.011 € · Klerksdorp, North West · 272 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
@@ -231,6 +279,54 @@ https://realhunt.co/es/deal/za-nelspruit-house-pool-lowveld-views-126k
 Esta casa de dos plantas tiene 3 dormitorios, 2 baños, un aseo para invitados y un distribuidor en la planta superior utilizado como zona de estudio. Las zonas diáfanas de salón y comedor conectan con una cocina con encimeras de mármol y una zona de lavandería independiente. El exterior cuenta con un patio cubierto, una barbacoa integrada, un jardín y una piscina. La propiedad también incluye un garaje doble automatizado y se describe como impecable. Precio 169.067 €, unos 483 €/m².
 
 https://realhunt.co/es/deal/za-boksburg-contemporary-house-patio-pool-169k
+
+### Casa de 2 dormitorios en 1.5 hectáreas cerca de la presa Weltevreden Dam
+
+39.019 € · Weltevreden Dam, Koppies · 190 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una parcela de 1.54 hectáreas cerca de Weltevreden Dam con una casa de 2 dormitorios y 2 baños con sala de estar, comedor, cocina y oficina, un pozo de agua, cercas, electricidad prepagada y 2 garajes, adecuada para agricultura a pequeña escala. Las fotos muestran un arroyo con árboles altos. Pidiendo €39.019, aproximadamente €205/m².
+
+https://realhunt.co/es/deal/za-weltevreden-dam-house-39k-f7ty
+
+### Casa familiar de 3 dormitorios con garaje y jardín grande en Bosmont, Johannesburgo
+
+45.512 € · Bosmont, Randburg, Johannesburg · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-03
+
+Una casa familiar de 3 dormitorios en Bosmont, cerca de escuelas y transporte público. Tiene suelos de baldosa en toda la casa, una cocina espaciosa, un garaje individual que podría convertirse en taller y dependencias de personal separadas que podrían transformarse en una cabaña. La parcela es aproximadamente de 496 m². Pidiendo €45,512.
+
+https://realhunt.co/es/deal/za-bosmont-house-46k-htno
+
+### Vivienda de 3 dormitorios con apartamento de 1 dormitorio y garaje triple en Meiringspark
+
+46.164 € · Meiringspark, Klerksdorp · 339 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una vivienda espaciosa de 3 dormitorios con un apartamento de 1 dormitorio en Meiringspark, Klerksdorp, a un corto paseo de la escuela primaria, en una parcela de 1.614 m². El agente la llama una propiedad para reformar. Las fotos muestran un jardín con palmeras, un garaje triple y un patio cubierto. Se pide €46.164, aproximadamente €136/m².
+
+https://realhunt.co/es/deal/za-meiringspark-house-46k-muco
+
+### Casa de 3 dormitorios con jardín cuidado en Visagie Park, Nigel
+
+47.732 € · Visagie Park, Nigel, Gauteng · 162 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-13
+
+Una casa de 3 dormitorios de aproximadamente 162 m² en Visagie Park, Nigel, Gauteng, en una parcela de 935 m², con dormitorios con moqueta, ventiladores de techo, una cocina moderna, lavandería exterior y un jardín bien cuidado. Pidiendo aproximadamente €47.732, aproximadamente €295/m².
+
+https://realhunt.co/es/deal/za-nigel-house-48k-88r7
+
+### Casa de 4 dormitorios con garaje doble en Jameson Park, Nigel
+
+53.008 € · Jameson Park, Nigel, Gauteng · 250 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-13
+
+Una casa de 4 dormitorios y 2 baños de aproximadamente 250 m² en Jameson Park, Nigel, Gauteng, con sala de estar, comedor independiente, cocina, garaje doble y sistema de alarma. Pidiendo aproximadamente €53.008, aproximadamente €212/m².
+
+https://realhunt.co/es/deal/za-nigel-house-53k-mos5
+
+### Casa de 3 dormitorios autónoma con cinco garajes y jardín ajardinado en Vrede
+
+56.756 € · Vrede, Free State · 438 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-13
+
+Una gran casa de 3 dormitorios de unos 438 m² en una zona tranquila de Vrede, Free State, en una parcela de unos 2.970 m², totalmente autónoma con sistema solar. Tiene un baño moderno, una cocina con una gran despensa, un salón comedor de concepto abierto, cinco garajes (uno alicatado con una parrilla empotrada), un gran trastero, dos baños exteriores, dos entradas y un jardín ajardinado. El agente dice que está en perfecto estado y lista para entrar a vivir. Se pide unos 56.756 €, unos 130 €/m².
+
+https://realhunt.co/es/deal/za-vrede-house-57k-gipi
 
 ### Casa de diseño arquitectónico de 3 dormitorios con piscina y vistas al cinturón verde en Randburg, Gauteng
 

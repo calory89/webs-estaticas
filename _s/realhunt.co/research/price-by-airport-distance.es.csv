@@ -1,39 +1,41 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
-tramo,menos de 30 km,0,30,603,119900,1032,586,87,,
-tramo,de 30 a 60 km,30,60,677,99090,859,654,86,,
-tramo,de 60 a 100 km,60,100,408,105000,926,397,84,,
-tramo,100 km o más,100,,72,129950,954,69,83,,
+tramo,menos de 30 km,0,30,657,113000,922,636,87,,
+tramo,de 30 a 60 km,30,60,732,95995,798,709,86,,
+tramo,de 60 a 100 km,60,100,434,99000,885,423,85,,
+tramo,100 km o más,100,,86,123000,854,83,83,,
 pais,Ecuador,,,6,,,,,4,100
-pais,Bolivia,,,10,,,,,7,100
+pais,Bolivia,,,18,,,,,6,100
+pais,Tailandia,,,7,,,,,10,86
 pais,Países Bajos,,,18,,,,,14,100
-pais,Tailandia,,,6,,,,,14,83
-pais,Estados Unidos,,,157,,,,,15,89
+pais,Estados Unidos,,,178,,,,,15,89
 pais,Colombia,,,9,,,,,16,100
 pais,México,,,12,,,,,20,100
-pais,Sudáfrica,,,31,,,,,21,84
+pais,Túnez,,,12,,,,,21,67
+pais,Senegal,,,6,,,,,23,100
 pais,República Dominicana,,,5,,,,,25,100
+pais,Panamá,,,12,,,,,26,67
 pais,Rumanía,,,8,,,,,26,88
-pais,Eslovenia,,,11,,,,,30,100
-pais,Panamá,,,8,,,,,31,63
-pais,Grecia,,,95,,,,,34,86
-pais,Dinamarca,,,427,,,,,35,85
+pais,Sudáfrica,,,42,,,,,27,74
+pais,Eslovenia,,,12,,,,,30,100
+pais,Grecia,,,96,,,,,34,86
+pais,Dinamarca,,,482,,,,,35,85
 pais,Chipre,,,5,,,,,36,100
-pais,Uruguay,,,13,,,,,37,62
 pais,España,,,173,,,,,38,76
+pais,Uruguay,,,15,,,,,41,60
 pais,Italia,,,109,,,,,44,71
 pais,Japón,,,29,,,,,44,83
 pais,Bulgaria,,,11,,,,,47,55
-pais,Suecia,,,39,,,,,48,72
-pais,Estonia,,,12,,,,,55,83
+pais,Suecia,,,45,,,,,48,71
+pais,Estonia,,,15,,,,,55,73
 pais,Reino Unido,,,8,,,,,55,63
-pais,Francia,,,317,,,,,58,53
+pais,Francia,,,323,,,,,58,53
 pais,Canadá,,,28,,,,,60,46
-pais,Polonia,,,52,,,,,61,48
-pais,Portugal,,,45,,,,,64,44
+pais,Chile,,,5,,,,,61,40
+pais,Portugal,,,47,,,,,64,45
 pais,Alemania,,,18,,,,,66,28
+pais,Letonia,,,9,,,,,67,33
+pais,Polonia,,,62,,,,,68,42
 pais,Serbia,,,6,,,,,68,50
 pais,Suiza,,,10,,,,,71,30
 pais,Finlandia,,,9,,,,,75,33
-pais,Letonia,,,6,,,,,75,33
-pais,Túnez,,,8,,,,,76,50
-pais,Brasil,,,16,,,,,80,44
+pais,Brasil,,,18,,,,,80,44

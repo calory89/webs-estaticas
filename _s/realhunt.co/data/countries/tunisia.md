@@ -1,6 +1,6 @@
 # Cheap homes in Tunisia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 8 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 8 homes is €85,838 (€483 per m², from the 8 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486. With 8 homes this is a small sample, so the median for Tunisia is a rough guide.
+On 14 December 2026, RealHunt lists 12 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 12 homes is €102,734 (€483 per m², from the 11 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
 
 Source: RealHunt, https://realhunt.co/homes/tunisia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 8 (small sample) |
-| Median asking price | €85,838 |
-| Median price per m² | €483 (8 homes with a known size) |
-| Median size | 220 m² |
+| Homes on RealHunt | 12 |
+| Median asking price | €102,734 |
+| Median price per m² | €483 (11 homes with a known size) |
+| Median size | 240 m² |
 | Cheapest and most expensive | €25,159 · €205,486 |
-| Median RealHunt score (70 to 98) | 92 |
+| Median RealHunt score (70 to 98) | 91 |
 | Date of these figures | 14 December 2026 |
 
-## The 8 homes, best score first
+## The 12 homes, best score first
 
 ### Arab-style villa with arched courtyard, roof terrace and sea views in El Haouaria
 
@@ -82,3 +82,35 @@ https://realhunt.co/deal/tn-midoun-house-86k-yynm
 This 245 m2 duplex on a 161 m2 plot sits in the second row from the sea in Béni Khiar Plage. The ground floor has a bright living room opening onto the garden and pool, plus a guest bedroom and shower room. The first floor has two master suites opening onto a terrace with sea views. Split-system air conditioning is pre-installed, central heating is available, and a garage for one car is included. Asking €176,874, about €722/m².
 
 https://realhunt.co/deal/tn-beni-khiar-duplex-pool-terrace-sea-views-177k
+
+### Recently built villa with a pool 150 m from the beach in Kerkouane
+
+€150,487 · Kerkouane, Kélibia · 240 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-06
+
+A recently built duplex villa with a pool on a 240 m² plot, just 150 metres from the beach at Kerkouane, with 175 m² covered and 3 bedrooms. Photos show a modern façade, a pool terrace, a rooftop with sea views and a sleek kitchen. Asking €150,487, about €627/m².
+
+https://realhunt.co/deal/tn-kerkouane-villa-150k-hqtt
+
+### Waterfront villa with sea views in Houmt Souk, Djerba
+
+€195,627 · Flouka, Houmt Souk, Djerba · 450 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-06
+
+A villa with 170 m² built on a 450 m² plot in Flouka, Houmt Souk, with direct waterfront access and a sea view, 3 minutes from the town centre. Two master suites upstairs, a lawned garden, a studio, and finishes the photos show as modern and high-end. Asking €195,627, about €435/m².
+
+https://realhunt.co/deal/tn-flouka-villa-196k-e26o
+
+### Djerbian houch with a pool in Houmt Souk
+
+€135,438 · Houmt Souk, Djerba · 250 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-06
+
+A charming detached Djerbian houch with a swimming pool in Houmt Souk, close to all amenities, with 3 bedrooms and about 250 m². Photos show a whitewashed courtyard around the pool, blue doors, arches and traditional tiled floors. Asking €135,438, about €542/m².
+
+https://realhunt.co/deal/tn-houmt-souk-house-135k-96nv
+
+### Renovated 3-bedroom villa with swimming pool near Midoun, Djerba
+
+€96,460 · Midoun, Djerba · 3 bedrooms · RealHunt score 85 · added 2026-12-03
+
+A renovated small villa close to the centre of Midoun on Djerba island. Three bedrooms, each with its own shower room, a kitchen, a spacious living room, a swimming pool, an outdoor area and a carport. Asking €96,460.
+
+https://realhunt.co/deal/tn-midoun-villa-96k-s2xu

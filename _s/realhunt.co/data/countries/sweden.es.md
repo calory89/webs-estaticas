@@ -1,6 +1,6 @@
 # Casas baratas en Suecia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 43 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 43 casas es de 68.000 € (631 € por m², calculado con las 25 casas de superficie conocida); la más barata cuesta 22.000 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 49 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 49 casas es de 64.000 € (464 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 22.000 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 43 |
-| Precio de salida mediano | 68.000 € |
-| Precio mediano por m² | 631 € (25 casas de superficie conocida) |
+| Casas en RealHunt | 49 |
+| Precio de salida mediano | 64.000 € |
+| Precio mediano por m² | 464 € (31 casas de superficie conocida) |
 | Superficie mediana | 117 m² |
 | La más barata y la más cara | 22.000 € · 178.900 € |
-| Nota RealHunt mediana (de 70 a 98) | 85 |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 1,5–3,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay normas de ciudadanía o residencia para comprar una vivienda en Suecia, pero necesitas un número de identidad personal sueco o número de coordinación (samordningsnummer) para registrar la propiedad. |
 | Impuesto anual sobre la vivienda | Las casas pagan una tasa municipal sobre la propiedad (kommunal fastighetsavgift) de 10.425 SEK en 2026, o el 0,75% del valor fiscal si es menor. |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/sweden
 
-## Las 43 casas, de mejor a peor nota
+## Las 49 casas, de mejor a peor nota
 
 ### Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela
 
@@ -161,6 +161,22 @@ Una villa de seis habitaciones bien mantenida con cuatro dormitorios, un porche 
 
 https://realhunt.co/es/deal/se-gnarp-villa-glazed-porch-82k
 
+### Villa de 1944 para renovar con garaje en una parcela de 1.059 m² en Bureå
+
+34.720 € · Bureå, Skellefteå, Västerbotten, Sweden · 108 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
+
+Una villa de 1944 de 108 m² más 52 m² de sótano en una parcela bien ubicada de 1.059 m² en una zona familiar de Bureå, aproximadamente 20 km al sur de Skellefteå junto al río Bureälven. La casa necesita renovación extensiva: calefacción, cocina, baño y fachada necesitan trabajo. Un garaje, un pequeño cobertizo de jardín y una terraza. Bureå tiene escuelas, una piscina cubierta, una pista de hielo, tiendas y una biblioteca. Se pide 400.000 kr (aproximadamente €34.720), aproximadamente €321/m².
+
+https://realhunt.co/es/deal/se-burea-villa-35k-6229
+
+### Villa de 1909 bien conservada con baño renovado y garaje en Berga
+
+43.400 € · Berga, Högsby, Kalmar, Sweden · 115 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
+
+Una villa bien conservada de 1909 de 115 m² más 64 m² de sótano en una calle tranquila de Berga, a pie de la tienda de alimentación y de las estaciones de tren y autobús, a cuatro minutos en coche del lago Gösjön. Tres dormitorios (dos grandes), un comedor con estufa de leña, un salón con bomba de calor aerotérmica, una cocina, un balcón, un baño renovado en 2025 y una lavandería con lavadora y secadora en el sótano. Fachada enfoscada, tuberías nuevas, un garaje, una bodega, manzanos y un pozo propio además del agua de la red. Lista para entrar a vivir. Se pide 500.000 kr (unos 43.400 €), unos 377 €/m².
+
+https://realhunt.co/es/deal/se-berga-villa-43k-4373
+
 ### Granja histórica junto al lago en 1,1 hectáreas
 
 54.000 € · Northern Sweden · nota RealHunt 88 · añadida el 2026-09-23
@@ -168,6 +184,22 @@ https://realhunt.co/es/deal/se-gnarp-villa-glazed-porch-82k
 Casa de campo grande y con encanto, con suelos de madera y estufas, en 1,1 hectáreas junto a un lago, a 4 km del centro del pueblo.
 
 https://realhunt.co/es/deal/DclLv7qjKAR
+
+### Villa de madera de 1920 con detalles tallados y una construcción anexa en Glava
+
+39.060 € · Glava, Arvika, Värmland, Sweden · 98 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
+
+Una villa de madera antigua de 1920 de 98 m² con detalles tallados de pan de jengibre y un pórtico de entrada, en una parcela de jardín de 1.290 m² en Glava. Una sala familiar y comedor con parqué, una cocina con caldera de leña y un baño en la planta baja; una segunda sala familiar y dos dormitorios en la planta superior, más dos grandes espacios de desván con ventanas que podrían convertirse en más habitaciones. Bomba de calor geotérmica de 2015, un techo de pizarra, un pozo perforado, y una construcción anexa con garaje, almacenamiento y cobertizo de leña más otro almacén. Se pide 450.000 kr (aproximadamente €39.060), aproximadamente €399/m².
+
+https://realhunt.co/es/deal/se-glava-villa-39k-3489
+
+### Villa de 1940 con dos garajes y parcela de 3.511 m² cerca del río Råneälven
+
+51.646 € · Södra Orrbyn, Råneå, Norrbotten, Sweden · 117 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
+
+Una villa de 1940 de 117 m² más 41 m² de sótano en Södra Orrbyn cerca del río Råneälven, en dos parcelas de 3.511 m² en conjunto. Cocina con espacio para mesa de comedor, dos habitaciones conectadas y un baño en la planta baja; dos dormitorios grandes, tres nichos para dormir y un balcón en la planta alta; un sótano con sala de calderas, almacenamiento, bodega y una sauna simple. Bomba de calor aire, estufa de leña y fibra. Un garaje climatizado, un garaje sin climatizar, un gran cobertizo y una casa de almacenamiento. Inspeccionado por Anticimex; el informe señala mantenimiento parcialmente diferido. Pidiendo 595.000 kr (aproximadamente €51.646), aproximadamente €441/m².
+
+https://realhunt.co/es/deal/se-ranea-villa-52k-0212
 
 ### Casa de 1948 cerca de los lagos Kornsjön
 
@@ -192,6 +224,22 @@ https://realhunt.co/es/deal/se-vansbro-1920s-villa-geothermal-850k-sek
 Adosado de 117 m² en dos plantas en una comunidad cuidada y sin coches en Eslöv: salón con salida al jardín, cocina con isla, lavadero, baño con ducha y un dormitorio abajo; otros dos dormitorios, distribuidor y segundo baño arriba. Terraza de madera al sur delante y jardín con seto, otra terraza y una galería acristalada detrás. De 1988 y bien cuidado. Cooperativa sueca (bostadsrätt) con cuota mensual de 9.303 SEK (unos 830 €). Precio 1.050.000 SEK (unos 94.100 €), unos 804 €/m².
 
 https://realhunt.co/es/deal/se-eslov-townhouse-94k-1789899
+
+### Villa de cuatro dormitorios con estufa de leña y balcón orientado al sur en Åmål
+
+49.910 € · Åmål, Västra Götaland, Sweden · 125 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
+
+Una villa de unos 125 m² más 65 m² de sótano en Åmål en una parcela de jardín de 599 m². Cocina con armarios blancos, salón con estufa de leña y puerta al jardín, comedor, un dormitorio y un aseo en la planta baja; tres dormitorios y un cuarto de baño con ducha arriba; sótano con lavandería, sala de calderas y almacenamiento. Calefacción por agua con una bomba de calor aire-agua, patio orientado al sur y balcón, tejado alicatado. Se pide 575.000 kr (unos 49.910 €), unos 399 €/m².
+
+https://realhunt.co/es/deal/se-amal-villa-50k-2731
+
+### Villa bien conservada de 1958 con verandas, chimenea y bomba de calor en Mörlunda
+
+60.326 € · Mörlunda, Hultsfred, Kalmar, Sweden · 130 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
+
+Una villa bien conservada de finales de los años 50 de 130 m² más 85 m² de sótano con muchos detalles originales, en una parcela de jardín de 980 m² que da al bosque en Mörlunda. Una veranda sur soleada, un vestíbulo con parquet y una escalera de roble, una cocina con armarios de roble, una sala de estar y comedor abiertos con chimenea abierta y una terraza este cubierta, tres dormitorios y un cuarto de baño de los años 50 preservado en la planta baja, una sala familiar, un aseo y un cuarto dormitorio arriba, un sótano con una habitación de invitados, sala de ocio, lavandería, bodega y bomba de calor de fuente terrestre. Jardín maduro con árboles frutales, una casita de juegos y un garaje. Vendido por una herencia. Se pide 695.000 kr (unos €60.326), unos €464/m².
+
+https://realhunt.co/es/deal/se-morlunda-villa-60k-7882
 
 ### Piso luminoso de 1929 con tres dormitorios junto al centro de Landskrona
 

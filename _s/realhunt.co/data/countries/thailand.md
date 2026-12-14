@@ -1,6 +1,6 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 6 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 6 homes is €65,664 (€469 per m², from the 6 homes with a known size); the cheapest costs €24,089 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 6 homes this is a small sample, so the median for Thailand is a rough guide.
+On 14 December 2026, RealHunt lists 7 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 7 homes is €60,392 (€431 per m², from the 7 homes with a known size); the cheapest costs €24,089 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026). With 7 homes this is a small sample, so the median for Thailand is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/thailand · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €65,664 |
-| Median price per m² | €469 (6 homes with a known size) |
+| Homes on RealHunt | 7 (small sample) |
+| Median asking price | €60,392 |
+| Median price per m² | €431 (7 homes with a known size) |
 | Median size | 140 m² |
 | Cheapest and most expensive | €24,089 · €139,500 |
-| Median RealHunt score (70 to 98) | 94 |
+| Median RealHunt score (70 to 98) | 92 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right. |
 | Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%. |
@@ -33,7 +33,7 @@ Sources:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## The 6 homes, best score first
+## The 7 homes, best score first
 
 ### Single-storey house with 300 m² of living space in Saraphi, Chiang Mai
 
@@ -66,6 +66,14 @@ https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k
 This is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres. It has 3 bedrooms and 2 bathrooms, plus 1 parking space. The home includes furniture, a sofa, dining table set, bed and wardrobe, and electrical appliances. Air conditioning is installed, and the project has a swimming pool and a public park nearby. It is near MRT Pink Line Talad Min Buri Station, and it faces north with an extended rear roof. Asking €60,392, about €431/m².
 
 https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k
+
+### Freshly renovated 2-bedroom townhouse in Lam Luk Ka, Pathum Thani
+
+€28,720 · Lam Luk Ka, Pathum Thani · 100 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-06
+
+A 100 m² two-storey townhouse with 2 bedrooms in the Master Home project along Khlong 7, Lam Luk Ka, Pathum Thani. Photos show freshly painted white walls, new glossy tiles and a rebuilt kitchen. Asking €28,720, about €287/m².
+
+https://realhunt.co/deal/th-lam-luk-ka-townhouse-29k-1hfe
 
 ### Renovated two-bedroom condo with pool and gym near Chiang Mai Night Bazaar
 

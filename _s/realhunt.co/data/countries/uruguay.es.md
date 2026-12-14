@@ -1,6 +1,6 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 13 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 13 casas es de 129.016 € (547 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 15 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 15 casas es de 93.425 € (540 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 13 |
-| Precio de salida mediano | 129.016 € |
-| Precio mediano por m² | 547 € (13 casas de superficie conocida) |
-| Superficie mediana | 173 m² |
+| Casas en RealHunt | 15 |
+| Precio de salida mediano | 93.425 € |
+| Precio mediano por m² | 540 € (15 casas de superficie conocida) |
+| Superficie mediana | 175 m² |
 | La más barata y la más cara | 23.489 € · 186.300 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 5–8% del precio (cifras de 2026) |
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 13 casas, de mejor a peor nota
+## Las 15 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -79,6 +79,14 @@ Una propiedad de esquina en dos parcelas con 1.225 m² de terreno a solo una man
 
 https://realhunt.co/es/deal/uy-pajas-blancas-house-72k-6481
 
+### Casa grande con estufa de leña en 867 m² en Rosario
+
+54.939 € · Rosario, Colonia · 213 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Una casa grande de 213 m² en una parcela de 867 m² con árboles en Rosario, con una gran sala de estar con estufa de leña, 2 dormitorios, 2 baños, un garaje grande, almacenamiento y una barbacoa en la parte trasera. Algunos acabados y el cableado aún están por hacer. Las fotos muestran una casa gris moderna y un jardín grande. Pidiendo US$59.340 (aproximadamente €54.939), aproximadamente €258/m².
+
+https://realhunt.co/es/deal/uy-rosario-house-55k-3384
+
 ### Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha
 
 164.607 € · Cerros de los Rochas, Rocha · 301 m² · 8 dormitorios · nota RealHunt 88 · añadida el 2026-11-28
@@ -86,6 +94,14 @@ https://realhunt.co/es/deal/uy-pajas-blancas-house-72k-6481
 La propiedad está en buen estado y comprende dos casas y una cabaña en una parcela de 510 m². Cada casa delantera tiene una estufa de leña en el salón comedor, tres dormitorios (uno en planta baja), un baño y cocina independiente. La cabaña tiene salón comedor con cocina integrada, un baño y dos dormitorios en la planta superior, y puede alojar a cuatro personas. La parcela tiene 17 m de frente a la calle principal, la playa está a pocas manzanas y hay una parada de autobús en la puerta. Precio 164.607 €, unos 547 €/m².
 
 https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k
+
+### Casa de 3 dormitorios en dos parcelas de 1.152 m² cerca de Cuchilla Alta
+
+71.660 € · Cuchilla Alta, Canelones · 210 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+
+Una propiedad rural de casi 1.200 m² en dos parcelas independientes adyacentes cerca de Cuchilla Alta, Los Titanes y La Tuna, con una casa principal de construcción tradicional de 210 m² en una y un garaje grande en la otra. Las fotos muestran arbustos con flores, un jardín sombreado y una sala de estar acogedora. Pidiendo US$77.400 (aproximadamente €71.660), aproximadamente €341/m².
+
+https://realhunt.co/es/deal/uy-cuchilla-alta-house-72k-3414
 
 ### Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La Paloma
 

@@ -1,6 +1,6 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 6 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 6 casas es de 65.664 € (469 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 24.089 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
+A 14 de diciembre de 2026, RealHunt publica 7 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 7 casas es de 60.392 € (431 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 24.089 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Tailandia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 65.664 € |
-| Precio mediano por m² | 469 € (6 casas de superficie conocida) |
+| Casas en RealHunt | 7 (muestra pequeña) |
+| Precio de salida mediano | 60.392 € |
+| Precio mediano por m² | 431 € (7 casas de superficie conocida) |
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 24.089 € · 139.500 € |
-| Nota RealHunt mediana (de 70 a 98) | 94 |
+| Nota RealHunt mediana (de 70 a 98) | 92 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito. |
 | Impuesto anual sobre la vivienda | Impuesto sobre terrenos y edificios sobre el valor oficial de tasación, con tipos según el uso: una vivienda que no es la residencia principal registrada del dueño paga desde el 0,02%, y el suelo comercial o sin uso paga más, hasta el 1,2%. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## Las 6 casas, de mejor a peor nota
+## Las 7 casas, de mejor a peor nota
 
 ### Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai
 
@@ -66,6 +66,14 @@ https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k
 Esta casa adosada de 2 plantas en esquina se encuentra en Min Buri, Bangkok, con una superficie útil de 140 metros cuadrados. Tiene 3 dormitorios y 2 baños, además de 1 plaza de aparcamiento. La vivienda incluye muebles, un sofá, mesa de comedor, cama, armario y electrodomésticos. Dispone de aire acondicionado, y el proyecto cuenta con una piscina y un parque público cercano. Está cerca de la estación Talad Min Buri de la línea rosa MRT, y tiene orientación norte con un tejado trasero ampliado. Precio 60.392 €, unos 431 €/m².
 
 https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k
+
+### Casa de pueblo de 2 dormitorios recién renovada en Lam Luk Ka, Pathum Thani
+
+28.720 € · Lam Luk Ka, Pathum Thani · 100 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+
+Una casa de pueblo de 100 m² de dos plantas con 2 dormitorios en el proyecto Master Home junto al Khlong 7, Lam Luk Ka, Pathum Thani. Las fotos muestran paredes blancas recién pintadas, azulejos brillantes nuevos y una cocina reconstruida. Se pide 28.720 €, unos 287 €/m².
+
+https://realhunt.co/es/deal/th-lam-luk-ka-townhouse-29k-1hfe
 
 ### Apartamento de dos dormitorios renovado con piscina y gimnasio cerca del Night Bazaar de Chiang Mai
 

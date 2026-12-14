@@ -1,6 +1,6 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 9 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 9 casas es de 90.139 € (469 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 64.968 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de Panamá es solo orientativa.
+A 14 de diciembre de 2026, RealHunt publica 13 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 13 casas es de 80.098 € (353 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 64.968 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 9 (muestra pequeña) |
-| Precio de salida mediano | 90.139 € |
-| Precio mediano por m² | 469 € (9 casas de superficie conocida) |
-| Superficie mediana | 210 m² |
+| Casas en RealHunt | 13 |
+| Precio de salida mediano | 80.098 € |
+| Precio mediano por m² | 353 € (13 casas de superficie conocida) |
+| Superficie mediana | 225 m² |
 | La más barata y la más cara | 64.968 € · 155.322 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
@@ -33,7 +33,7 @@ Fuentes:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## Las 9 casas, de mejor a peor nota
+## Las 13 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí
 
@@ -91,6 +91,14 @@ La casa principal amueblada tiene 2 dormitorios y 1 baño, y una sala de estar q
 
 https://realhunt.co/es/deal/pa-las-tablas-beach-house-pacific-views-152k
 
+### Casa de 3 dormitorios en Brisas del Golf, Arraiján
+
+80.098 € · Brisas del Golf, Arraiján · 263 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-06
+
+Una casa de 3 dormitorios con 2 cuartos de baño en Brisas del Golf, Arraiján, cerca de centros comerciales, supermercados, escuelas y parques. Las fotos muestran dos árboles altos al frente, una terraza cubierta, una cocina moderna y un gran salón. Precio solicitado €80.098, aproximadamente €305/m².
+
+https://realhunt.co/es/deal/pa-brisas-del-golf-house-80k-8r4z
+
 ### Casa renovada de 3 dormitorios con terraza y jardín en San Carlos, Panamá
 
 145.680 € · San Carlos, Panama · 265 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
@@ -98,6 +106,30 @@ https://realhunt.co/es/deal/pa-las-tablas-beach-house-pacific-views-152k
 Esta casa independiente de estilo colonial fue construida hace unos 14 años y renovada y ampliada en 2022-2023. Ofrece 265 m2 de área habitable con 3 dormitorios y 3 baños, con duchas amplias, uno de ellos con bañera, y agua caliente en toda la casa, y está diseñada para facilitar el acceso, incluso para personas con movilidad reducida. Un apartamento independiente de unos 60 m2 cuenta con entrada privada, cocina y un área de jardín. Dos amplias terrazas cubiertas incluyen una con dos parrillas, y la casa se ofrece parcialmente amueblada. La parcela de 7.291 m2, totalmente cercada, tiene en una mitad un parque con árboles maduros y frutales, mientras que el resto se mantiene en estado natural con escalones y senderos, y un cobertizo independiente ofrece espacio para ampliar. Un tanque de agua de 750 litros y una estación de bombeo garantizan un suministro constante de agua, y la casa se encuentra en El Espino. Precio €145.680, unos €550/m².
 
 https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k
+
+### Dúplex de esquina de 3 dormitorios en una comunidad cerrada en Vista Alegre
+
+75.648 € · Vista Alegre, Arraiján · 225 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Un dúplex de esquina de 223 m² en Residencial Aragón, una comunidad cerrada rodeada de naturaleza en Vista Alegre, Arraiján, con 3 dormitorios. Las fotos muestran un jardín al frente, un salón con azulejos y cuartos de baño modernos. Precio solicitado €75.648, aproximadamente €336/m².
+
+https://realhunt.co/es/deal/pa-vista-alegre-house-76k-jsn2
+
+### Casa de un piso con 3 dormitorios y glorieta en La Chorrera
+
+80.098 € · Alto de Limón, La Chorrera · 240 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+
+Una casa de un piso completamente cercada con tres dormitorios, dos cuartos de baño, salón y comedor, cocina, terraza y glorieta en Alto de Limón, La Chorrera, cerca de Costa Verde y sus tiendas. Las fotos muestran un jardín con palmeras y un porche cubierto amplio. Precio solicitado €80.098, aproximadamente €334/m².
+
+https://realhunt.co/es/deal/pa-alto-de-limon-house-80k-nq2m
+
+### Casa de 3 dormitorios en Villa Marina, Playa Dorada
+
+80.098 € · Playa Dorada, Arraiján · 168 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una casa en Villa Marina, Playa Dorada (Arraiján), con 3 dormitorios espaciosos, 2 baños completos, una terraza cubierta y un patio privado, en una de las áreas residenciales de más rápido crecimiento al oeste de la Ciudad de Panamá. Las fotos muestran un interior moderno amueblado. Se pide €80.098, aproximadamente €477/m².
+
+https://realhunt.co/es/deal/pa-playa-dorada-house-80k-q33g
 
 ### Casa adosada de 2 dormitorios con piscina de inmersión y jardín en Pedasí, península de Azuero
 

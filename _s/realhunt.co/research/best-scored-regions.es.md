@@ -1,6 +1,6 @@
 # Las regiones con mejor nota para comprar una casa barata (2026)
 
-Entre las 69 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Santa Cruz de la Sierra, Bolivia (93, precio mediano de 78.298 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Louisiana, Estados Unidos (92, precio mediano de 45.366 €).
+Entre las 76 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Santa Cruz de la Sierra, Bolivia (93, precio mediano de 78.298 €); Løkken, Dinamarca (93, precio mediano de 46.917 €).
 
 La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 14 de diciembre de 2026.
 
@@ -10,21 +10,28 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Región | País | Casas | Nota mediana | Mejor nota | Precio mediano | Mediana €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
+| Hjørring | Dinamarca | 5 | 94 | 95 | 33.499 € | 256 € |
 | Santa Cruz de la Sierra | Bolivia | 6 | 93 | 94 | 78.298 € | 418 € |
 | Løkken | Dinamarca | 5 | 93 | 94 | 46.917 € | 279 € |
 | Louisiana | Estados Unidos | 9 | 92 | 94 | 45.366 € | 234 € |
 | Fjerritslev | Dinamarca | 7 | 92 | 95 | 36.863 € | 210 € |
-| Roslev | Dinamarca | 6 | 92 | 94 | 50.268 € | 314 € |
-| Pennsylvania | Estados Unidos | 17 | 91 | 94 | 65.428 € | 424 € |
-| Michigan | Estados Unidos | 5 | 91 | 93 | 124.677 € | 523 € |
+| Tjele | Dinamarca | 5 | 92 | 93 | 50.268 € | 270 € |
+| Michigan | Estados Unidos | 6 | 91 | 93 | 124.677 € | 523 € |
 | Spøttrup | Dinamarca | 5 | 91 | 96 | 52.949 € | 303 € |
-| Gauteng | Sudáfrica | 21 | 90 | 92 | 69.607 € | 303 € |
+| Pennsylvania | Estados Unidos | 24 | 90 | 94 | 73.845 € | 429 € |
 | South Jutland | Dinamarca | 19 | 90 | 95 | 106.500 € | 697 € |
-| North Jutland | Dinamarca | 81 | 89 | 98 | 99.900 € | 681 € |
+| Roslev | Dinamarca | 8 | 90 | 94 | 60.322 € | 314 € |
+| Djerba | Túnez | 6 | 90 | 93 | 135.438 € | 542 € |
+| Västerbotten | Suecia | 5 | 90 | 92 | 34.720 € | 317 € |
+| North Jutland | Dinamarca | 82 | 89 | 98 | 99.900 € | 681 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
-| Funen | Dinamarca | 17 | 89 | 94 | 93.100 € | 737 € |
+| Gauteng | Sudáfrica | 25 | 89 | 92 | 59.049 € | 293 € |
+| Funen | Dinamarca | 19 | 89 | 94 | 93.100 € | 717 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
 | Almería | España | 14 | 88 | 95 | 89.000 € | 1.144 € |
+| New York | Estados Unidos | 9 | 88 | 91 | 83.087 € | 513 € |
+| Santa Cruz | Bolivia | 8 | 88 | 91 | 59.717 € | 292 € |
+| Indiana | Estados Unidos | 7 | 88 | 91 | 79.482 € | 450 € |
 | Nova Scotia | Canadá | 6 | 88 | 94 | 127.100 € | 930 € |
 | Crete | Grecia | 25 | 87 | 93 | 135.000 € | 1.381 € |
 | East Jutland | Dinamarca | 19 | 87 | 94 | 119.900 € | 729 € |
@@ -45,11 +52,11 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Murcia | España | 19 | 84 | 88 | 99.900 € | 1.427 € |
 | Poitou-Charentes | Francia | 10 | 84 | 86 | 123.050 € | 979 € |
 | Creuse | Francia | 7 | 84 | 89 | 110.000 € | 1.222 € |
+| Värmland | Suecia | 7 | 84 | 90 | 60.000 € | 399 € |
 | Gers | Francia | 6 | 84 | 86 | 144.000 € | 993 € |
 | Piedmont | Italia | 6 | 84 | 88 | 140.000 € | 1.167 € |
-| Värmland | Suecia | 6 | 84 | 90 | 83.000 € | s. d. |
 | Sinaloa | México | 5 | 84 | 86 | 97.100 € | 1.391 € |
-| Illinois | Estados Unidos | 52 | 83 | 93 | 504.172 € | 2.603 € |
+| Illinois | Estados Unidos | 55 | 83 | 93 | 490.511 € | 2.566 € |
 | Alicante | España | 34 | 83 | 91 | 150.000 € | 1.865 € |
 | Dordogne | Francia | 16 | 83 | 86 | 139.000 € | 1.018 € |
 | Deux-Sèvres | Francia | 10 | 83 | 88 | 130.800 € | 988 € |
@@ -85,7 +92,7 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.773 anuncios escogidos (el 49% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.926 anuncios escogidos (el 52% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

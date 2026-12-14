@@ -1,6 +1,6 @@
 # Cheap homes in Sweden: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 43 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 43 homes is €68,000 (€631 per m², from the 25 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 14 December 2026, RealHunt lists 49 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 49 homes is €64,000 (€464 per m², from the 31 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/sweden · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 43 |
-| Median asking price | €68,000 |
-| Median price per m² | €631 (25 homes with a known size) |
+| Homes on RealHunt | 49 |
+| Median asking price | €64,000 |
+| Median price per m² | €464 (31 homes with a known size) |
 | Median size | 117 m² |
 | Cheapest and most expensive | €22,000 · €178,900 |
-| Median RealHunt score (70 to 98) | 85 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 1.5–3.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no citizenship or residence rules for buying a home in Sweden, but you need a Swedish personal identity number or coordination number (samordningsnummer) to register ownership. |
 | Yearly property tax | Houses pay a municipal property fee (kommunal fastighetsavgift) of SEK 10,425 in 2026, or 0.75% of the tax value if that is lower. |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/sweden
 
-## The 43 homes, best score first
+## The 49 homes, best score first
 
 ### Former village shop turned 250 m² house with lake views in Hassela
 
@@ -161,6 +161,22 @@ A well-kept six-room villa with four bedrooms, a glazed porch, a living-room sto
 
 https://realhunt.co/deal/se-gnarp-villa-glazed-porch-82k
 
+### 1944 villa to renovate with a garage on a 1,059 m² plot in Bureå
+
+€34,720 · Bureå, Skellefteå, Västerbotten, Sweden · 108 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-14
+
+A 1944 villa of 108 m² plus 52 m² of basement on a well-placed 1,059 m² plot in a family area of Bureå, about 20 km south of Skellefteå by the Bureälven river. The house needs extensive renovation: heating, kitchen, bathroom and facade all need work. A garage, a small garden shed and a terrace. Bureå has schools, a swimming hall, an ice rink, shops and a library. Asking 400,000 kr (about €34,720), about €321/m².
+
+https://realhunt.co/deal/se-burea-villa-35k-6229
+
+### Well-kept 1909 villa with a renovated bathroom and a garage in Berga
+
+€43,400 · Berga, Högsby, Kalmar, Sweden · 115 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A well-kept 1909 villa of 115 m² plus 64 m² of basement on a quiet street in Berga, walking distance to the food shop and the train and bus station, four minutes by car from Gösjön lake. Three bedrooms (two large), a dining room with a wood stove, a living room with an air heat pump, a kitchen, a balcony, a bathroom renovated in 2025 and a laundry with a washer and dryer in the basement. Rendered facade, new pipes, a garage, a root cellar, apple trees and its own well besides mains water. Move-in ready. Asking 500,000 kr (about €43,400), about €377/m².
+
+https://realhunt.co/deal/se-berga-villa-43k-4373
+
 ### Historic lakeside farm on 1.1 hectares
 
 €54,000 · Northern Sweden · RealHunt score 88 · added 2026-09-23
@@ -168,6 +184,22 @@ https://realhunt.co/deal/se-gnarp-villa-glazed-porch-82k
 Large, charming country house with wooden floors and stoves on 1.1 hectares by a lake, 4 km from the village centre.
 
 https://realhunt.co/deal/DclLv7qjKAR
+
+### 1920 wooden villa with carved details and an outbuilding in Glava
+
+€39,060 · Glava, Arvika, Värmland, Sweden · 98 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-14
+
+An older 1920 wooden villa of 98 m² with carved gingerbread details and an entrance porch, on a 1,290 m² garden plot in Glava. A family room and dining room with parquet, a kitchen with a wood boiler and a bathroom on the ground floor; a second family room and two bedrooms upstairs, plus two large attic spaces with windows that could become more rooms. Ground-source heat pump from 2015, a slate roof, a drilled well, and an outbuilding with a garage, storage and woodshed plus another storehouse. Asking 450,000 kr (about €39,060), about €399/m².
+
+https://realhunt.co/deal/se-glava-villa-39k-3489
+
+### 1940 villa with two garages and a 3,511 m² plot near the Råneälven river
+
+€51,646 · Södra Orrbyn, Råneå, Norrbotten, Sweden · 117 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A 1940 villa of 117 m² plus 41 m² of basement in Södra Orrbyn near the Råneälven river, on two plots of 3,511 m² together. Kitchen with room for a dining table, two connecting rooms and a bathroom downstairs; two large bedrooms, three sleeping alcoves and a balcony upstairs; a basement with a boiler room, storage, root cellar and a simple sauna. Air heat pump, wood stove and fibre. A heated garage, an unheated garage, a large carport and a storehouse. Inspected by Anticimex; the report notes partly deferred maintenance. Asking 595,000 kr (about €51,646), about €441/m².
+
+https://realhunt.co/deal/se-ranea-villa-52k-0212
 
 ### 1948 home near the Kornsjön lakes
 
@@ -192,6 +224,22 @@ https://realhunt.co/deal/se-vansbro-1920s-villa-geothermal-850k-sek
 A 117 m² townhouse on two floors in a well-run, car-free association in Eslöv: a living room opening onto the garden, a kitchen with an island, a utility room, a shower room and a bedroom downstairs; two more bedrooms, a landing and a second bathroom upstairs. A south-facing deck at the front, a hedged garden with another deck and a glass room at the back. Built in 1988 and well kept. Swedish co-op (bostadsrätt) with a monthly fee of 9,303 SEK (about €830). Asking 1,050,000 SEK (about €94,100), about €804/m².
 
 https://realhunt.co/deal/se-eslov-townhouse-94k-1789899
+
+### Four-bedroom villa with a wood stove and a south-facing balcony in Åmål
+
+€49,910 · Åmål, Västra Götaland, Sweden · 125 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A villa of about 125 m² plus 65 m² of basement in Åmål on a 599 m² garden plot. Kitchen with white cabinets, a living room with a wood stove and a door to the garden, a dining room, a bedroom and a toilet on the ground floor; three bedrooms and a shower room upstairs; a basement with a laundry, boiler room and storage. Water-borne heating from an air-to-water heat pump, a south-facing patio and balcony, tiled roof. Asking 575,000 kr (about €49,910), about €399/m².
+
+https://realhunt.co/deal/se-amal-villa-50k-2731
+
+### Well-kept 1958 villa with verandas, fireplace and heat pump in Mörlunda
+
+€60,326 · Mörlunda, Hultsfred, Kalmar, Sweden · 130 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A well-kept late-1950s villa of 130 m² plus 85 m² of basement with many original details, on a 980 m² garden plot backing onto woodland in Mörlunda. A sunny south veranda, a hall with parquet and an oak staircase, a kitchen with oak cabinets, an open living and dining room with an open fireplace and a covered east terrace; three bedrooms and a preserved 1950s bathroom on the ground floor, a family room, a toilet and a fourth bedroom upstairs; a basement with a guest room, hobby room, laundry, root cellar and ground-source heat pump. Mature garden with fruit trees, a playhouse and a garage. Sold by an estate. Asking 695,000 kr (about €60,326), about €464/m².
+
+https://realhunt.co/deal/se-morlunda-villa-60k-7882
 
 ### Bright 1929 flat with three bedrooms near the centre of Landskrona
 

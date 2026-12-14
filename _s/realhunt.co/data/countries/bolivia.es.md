@@ -1,6 +1,6 @@
 # Casas baratas en Bolivia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 10 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 10 casas es de 69.086 € (345 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 46.181 € y la más cara, 92.115 €.
+A 14 de diciembre de 2026, RealHunt publica 18 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 18 casas es de 63.698 € (314 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 39.811 € y la más cara, 92.115 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bolivia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 10 |
-| Precio de salida mediano | 69.086 € |
-| Precio mediano por m² | 345 € (10 casas de superficie conocida) |
+| Casas en RealHunt | 18 |
+| Precio de salida mediano | 63.698 € |
+| Precio mediano por m² | 314 € (16 casas de superficie conocida) |
 | Superficie mediana | 205 m² |
-| La más barata y la más cara | 46.181 € · 92.115 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| La más barata y la más cara | 39.811 € · 92.115 € |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
 
-## Las 10 casas, de mejor a peor nota
+## Las 18 casas, de mejor a peor nota
 
 ### Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz
 
@@ -98,3 +98,67 @@ https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167
 Una casa nueva, nunca habitada, de 160 m² en una parcela de 210 m² en Av. Santos Dumont. Planta baja: hall, sala de estar y comedor, una cocina grande con encimera de granito, un trastero, un dormitorio o estudio, un baño de cortesía, una galería con barbacoa de acero inoxidable, un amplio jardín trasero con césped y un garaje para 2 coches. Planta alta: una suite principal con baño, vestidor y balcón, 2 dormitorios más con armarios empotrados, un baño compartido y una sala de televisión. Se pide US$100.000 (aproximadamente €92.115, €576/m²).
 
 https://realhunt.co/es/deal/bo-av-santos-dumont-house-92k-9898
+
+### Casa quinta con 500 m² construidos en 600 m² en La Guardia
+
+63.698 € · Las Palmas, La Guardia · 500 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-12-06
+
+Una casa quinta en Barrio Las Palmas en el camino al mirador en La Guardia, con 500 m² construidos en 600 m² de terreno: 2 dormitorios, una cocina grande, sala-comedor, asador, un garaje cubierto de 224 m² y galerías amplias. El agente dice que el precio es un 15% inferior a la tasación. Pidiendo US$68,800 (aproximadamente €63,698), aproximadamente €127/m².
+
+https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851
+
+### Casa de 3 dormitorios con suite principal en parcela de 450 m² en Akualand
+
+46.181 € · Akualand Guapay, Santa Cruz · 158 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+
+Una casa con 158 m² construidos en una parcela de 450 m² (10 × 45 m) en Urbanización Akualand Guapay, norte Santa Cruz, con 3 dormitorios incluida una suite principal con vestidor, una sala-comedor, una sala de televisión, 2 baños, una galería y un garaje. Las fotos muestran un jardín con árboles frutales. Pidiendo 49.880 dólares estadounidenses (aproximadamente 46.181 €), aproximadamente 292 €/m².
+
+https://realhunt.co/es/deal/bo-akualand-guapay-house-46k-4145
+
+### Casa más apartamento en parcela de 360 m² en km 14, La Guardia
+
+59.717 € · La Guardia, Santa Cruz · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+
+Dos edificios independientes en una parcela de 360 m² (12 × 30 m) en el desarrollo Balcón I en km 14 de la carretera La Guardia: una casa principal al frente y un apartamento atrás, con un amplio jardín delantero, aparcamiento para 3 coches y un patio. Las fotos muestran una galería cubierta y un jardín verde. Pidiendo 64.500 dólares estadounidenses (aproximadamente 59.717 €).
+
+https://realhunt.co/es/deal/bo-la-guardia-house-60k-2315
+
+### Casa nueva de 3 dormitorios con jardín en Urbanización Norte Verde
+
+58.124 € · Norte Verde, Santa Cruz · 180 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+
+Una casa completamente nueva de 3 dormitorios con 180 m² construidos en una parcela de 300 m² en Urbanización Norte Verde en km 9 de Radial 26, con sala-comedor, baño de visitas, cocina, jardín trasero, lavadero y un garaje para 2 coches, además de senderos para caminar y pistas deportivas en la urbanización. Se pide US$ 62.780 (aproximadamente €58.124), aproximadamente €323/m².
+
+https://realhunt.co/es/deal/bo-norte-verde-house-58k-0369
+
+### Casa de 2 dormitorios en Condominio Patujú, Satélite Norte
+
+39.811 € · Satélite Norte, Santa Cruz · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una casa independiente en Condominio Patujú, Satélite Norte, en la nueva carretera G77 con líneas de autobús pasando por el condominio, en una parcela de 250 m², con 2 dormitorios con aire acondicionado, una cocina de estilo americano, sala de estar-comedor y garaje abierto. Las fotos muestran un jardín delantero con un camino rojo. Pidiendo 43.000 dólares estadounidenses (aproximadamente 39.811 €).
+
+https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621
+
+### Casa nueva de 3 dormitorios con jardín en La Tranquera, Cotoca
+
+45.385 € · La Tranquera, Cotoca · 123 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una casa completamente nueva en la urbanización La Tranquera en la carretera a Cotoca, km 7, con 123 m² construidos en una parcela de 288 m²: un dormitorio con baño en suite, dos dormitorios más, sala-comedor, cocina integrada, un jardín interior, una galería con barbacoa, un gran patio trasero y un garaje. Se pide US$ 49.020 (aproximadamente €45.385), aproximadamente €369/m².
+
+https://realhunt.co/es/deal/bo-la-tranquera-house-45k-6971
+
+### Casa nueva de dos plantas con 4 dormitorios en el sur de Santa Cruz
+
+66.086 € · Zona Sur, Santa Cruz · 211 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una casa completamente nueva de dos plantas en el sur de Santa Cruz con 211 m² construidos en una parcela de 300 m² (10 × 30 m): aparcamiento para 2 coches, cocina, sala-comedor, baño de visitas, un estudio o dormitorio y una galería cubierta en la planta baja, y los dormitorios en la planta superior. Las fotos muestran un balcón y suelos de azulejos nuevos. Se pide US$ 71.380 (aproximadamente €66.086), aproximadamente €313/m².
+
+https://realhunt.co/es/deal/bo-zona-sur-house-66k-9755
+
+### Casa de dos plantas con 3 dormitorios en un condominio con club en Warnes
+
+71.660 € · Mirador de Aqualand, Warnes · 250 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una casa de dos plantas en Condominio Mirador de Aqualand en km 14 al norte, con 250 m² construidos en un terreno de 240 m², 3 dormitorios (1 en suite), un estudio, una cocina, sala-comedor y una galería con asador, y acceso al club del condominio. Las fotos muestran un jardín trasero con césped. Pidiendo US$77,400 (aproximadamente €71,660), aproximadamente €287/m².
+
+https://realhunt.co/es/deal/bo-mirador-de-aqualand-house-72k-7395

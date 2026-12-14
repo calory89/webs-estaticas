@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 317 homes for sale in France, each one checked by a person. In France, the median asking price of those 317 homes is €123,735 (€1,048 per m², from the 314 homes with a known size); the cheapest costs €39,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 14 December 2026, RealHunt lists 323 homes for sale in France, each one checked by a person. In France, the median asking price of those 323 homes is €123,000 (€1,045 per m², from the 320 homes with a known size); the cheapest costs €39,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 317 |
-| Median asking price | €123,735 |
-| Median price per m² | €1,048 (314 homes with a known size) |
+| Homes on RealHunt | 323 |
+| Median asking price | €123,000 |
+| Median price per m² | €1,045 (320 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €227,000 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 317 homes, best score first
+## The 323 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -152,6 +152,14 @@ https://realhunt.co/deal/fr-virlet-house-78k-uzca
 In a quiet hamlet 5 km from Thiers and the Saint-Rémy-sur-Durolle lake: a bright veranda, an open kitchen onto a living room with a fireplace insert; two bedrooms, a study, a bathroom and a WC on the first floor; a spacious third bedroom and an attic on the second. Electric heating; energy rating G (about €2,400–3,300 a year). Seller pays the agency fee. Asking €49,900, about €416/m².
 
 https://realhunt.co/deal/fr-thiers-49k-mo1869
+
+### 9-bedroom stone village house with a balcony and garage near Noirétable
+
+€56,000 · Saint-Julien-la-Vêtre, Loire · 217 m² · 9 bedrooms · RealHunt score 89 · added 2026-12-06
+
+A 217 m² stone house with 9 bedrooms and 3 kitchens in a village of the Haut Forez at 700 m, 5 minutes from the A89, 45 minutes from Clermont-Ferrand and an hour from Lyon, with a balcony, garage and 180 m² of outbuildings. Photos show high-ceilinged rooms with large windows. Asking €56,000, about €258/m².
+
+https://realhunt.co/deal/fr-saint-julien-la-vetre-house-56k-egl6
 
 ### Move-in ready 4-bedroom house with garden and garage in Manot, Charente
 
@@ -304,6 +312,14 @@ https://realhunt.co/deal/fr-bussiere-poitevine-cottage-barn-fireplace-garden-60k
 This is a four-bedroom house in a sought-after area of Montluçon, with 115 m2 of living space. The house includes a spacious entrance hall, a utility room, a fitted kitchen, a living room with an inset fireplace and access to the terrace, and a toilet. The upper floor has four bedrooms, a bathroom, a toilet and a large terrace. Outdoor features include a garden, a front courtyard, a garage and 1,722 sq ft of land. Asking €76,500, about €665/m².
 
 https://realhunt.co/deal/fr-montlucon-house-fireplace-terrace-garage-garden-76k
+
+### 5-bedroom house with a garden near the Meuse in Revin
+
+€78,000 · Revin, Ardennes · 147 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-06
+
+A house in Revin with spacious rooms, four minutes' walk from the Meuse, with a kitchen opening onto the terrace and garden, a dining room, a living room and 5 bedrooms over three floors. Photos show a renovated kitchen and a modern bathroom. Asking €78,000, about €531/m².
+
+https://realhunt.co/deal/fr-revin-townhouse-78k-8y18
 
 ### Renovated 3-bedroom house with garden and countryside views in Sanxay, Vienne
 
@@ -529,6 +545,14 @@ This fully renovated village house is move-in ready. It has 3 bedrooms, 2 bathro
 
 https://realhunt.co/deal/fr-cruzy-renovated-village-house-terrace-views-159k
 
+### Burgundy village house with gardens near Nolay
+
+€49,000 · Molinot, Côte-d'Or · 110 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-06
+
+A charming terraced village house with 110 m² over 3 floors to develop, in the heart of Burgundy between Autun and Beaune, with two small gardens and a separate plot, 500 m² in total, a few minutes from medieval Nolay. Photos show a stone house with tall windows. Asking €49,000, about €445/m².
+
+https://realhunt.co/deal/fr-molinot-house-49k-5k59
+
 ### 66 m² flat with open views and a lift in Dijon
 
 €57,000 · Fontaine d'Ouche, Dijon · 66 m² · 1 bedrooms · RealHunt score 85 · added 2026-10-13
@@ -561,6 +585,22 @@ This house in Onlay offers 102 m2 of living space across three bedrooms and two 
 
 https://realhunt.co/deal/fr-onlay-house-garden-terrace-cellar-garage-60k
 
+### Stone farmhouse to renovate on 1,500 m² above Beaujeu
+
+€63,500 · Saint-Didier-sur-Beaujeu, Rhône · 200 m² · RealHunt score 85 · added 2026-12-06
+
+A former stone building of about 200 m² on the ground floor, with room to add an upper floor, in a quiet secluded spot 6 km from Saint-Didier-sur-Beaujeu, sold with a 1,500 m² plot. It needs complete renovation. Photos show green Beaujolais hills all around. Asking €63,500, about €318/m².
+
+https://realhunt.co/deal/fr-saint-didier-sur-beaujeu-house-64k-uqp2
+
+### 5-bedroom country house with 190 m² in Voncq
+
+€68,500 · Voncq, Ardennes · 191 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-06
+
+A charming country house with 190 m² of living space and 5 bedrooms in Voncq, Ardennes, on a 1,488 m² plot, with a large dining room, a living room, a kitchen and two large bedrooms on the ground floor. Photos show a stone house and bright, colourful rooms. Asking €68,500, about €359/m².
+
+https://realhunt.co/deal/fr-voncq-house-68k-w2rj
+
 ### Renovated family house with garden and cellar in Clamecy, Nièvre, Burgundy
 
 €79,000 · Clamecy, Nièvre, Burgundy · 116 m² · 4 bedrooms · RealHunt score 85 · added 2026-11-28
@@ -576,6 +616,14 @@ https://realhunt.co/deal/fr-clamecy-renovated-house-garden-attic-cellar-79k
 Townhouse on Ruffec's main square with a ground-floor commercial space of about 24 sqm, a shop window, WC and kitchen. Upstairs are three independent suites, including a 41 sqm suite with shower room, WC and private terrace. Features include a cellar, 549 sq ft of land and views of the town. Double glazing, electric heating and mains drainage with shops and the covered market steps away and Poitiers and Limoges airports under 45 minutes. Asking €99,900, about €787/m².
 
 https://realhunt.co/deal/fr-ruffec-townhouse-commercial-suites-terrace-100k
+
+### 1903 former brickworks house on 2,300 m² at the forest edge
+
+€79,935 · Montauban-de-Bretagne, Ille-et-Vilaine · 151 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-06
+
+A characterful 1903 property, a former brickworks, on the edge of the forest in Montauban-de-Bretagne, with 151 m² of living space, 5 bedrooms and a 2,318 m² plot, to renovate. Photos show a red-brick house, a fireplace and beamed ceilings. Asking €79,935, about €529/m².
+
+https://realhunt.co/deal/fr-montauban-de-bretagne-house-80k-zpqs
 
 ### 2-bedroom house with garden, fireplace and garages in Saint-Éloy-les-Mines, Auvergne
 

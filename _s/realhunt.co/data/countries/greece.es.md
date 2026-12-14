@@ -1,6 +1,6 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 95 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 95 casas es de 145.000 € (1.400 € por m², calculado con las 94 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 96 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 96 casas es de 145.000 € (1.400 € por m², calculado con las 95 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 95 |
+| Casas en RealHunt | 96 |
 | Precio de salida mediano | 145.000 € |
-| Precio mediano por m² | 1.400 € (94 casas de superficie conocida) |
+| Precio mediano por m² | 1.400 € (95 casas de superficie conocida) |
 | Superficie mediana | 100 m² |
 | La más barata y la más cara | 50.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/greece
 
-## Las 95 casas, de mejor a peor nota
+## Las 96 casas, de mejor a peor nota
 
 ### Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia
 
@@ -215,6 +215,14 @@ https://realhunt.co/es/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k
 Se trata de una casa tradicional de piedra en Achladia, con unos 95 m2 de superficie habitable. Tiene tres dormitorios, uno con entrada independiente, y un baño. El salón cuenta con chimenea, y un patio conduce a una terraza en la azotea con vistas al mar y a las montañas. La parcela tiene 114 m2. Dispone de paneles solares y calefacción central, el mar está a 8 km y todos los servicios están conectados. Precio 86.000 €, unos 905 €/m².
 
 https://realhunt.co/es/deal/gr-achladia-traditional-stone-house-sea-views-86k
+
+### Casa adosada tradicional de piedra con 4 dormitorios en Agros, norte de Corfú
+
+73.000 € · Agios Athanasios, Agros, Corfu · 160 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-06
+
+Una casa adosada tradicional de piedra de 160 m² en Agios Athanasios, Agros, en el norte de Corfú, en una parcela de 150 m², con una sala de estar, una cocina, un cuarto de baño y 4 dormitorios. Las fotos muestran una casa de piedra en una plaza de pueblo, techos de madera, suelos de madera y dormitorios simplemente amueblados. Se pide €73.000, unos €456/m².
+
+https://realhunt.co/es/deal/gr-agios-athanasios-house-73k-0clx
 
 ### Casa tradicional de 3 dormitorios de dos plantas con vistas al mar en Tourloti, Creta
 

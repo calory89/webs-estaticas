@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 52 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 52 casas es de 73.114 € (1.077 € por m², calculado con las 52 casas de superficie conocida); la más barata cuesta 27.127 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 62 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 62 casas es de 68.316 € (943 € por m², calculado con las 62 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 52 |
-| Precio de salida mediano | 73.114 € |
-| Precio mediano por m² | 1.077 € (52 casas de superficie conocida) |
-| Superficie mediana | 77 m² |
-| La más barata y la más cara | 27.127 € · 226.337 € |
+| Casas en RealHunt | 62 |
+| Precio de salida mediano | 68.316 € |
+| Precio mediano por m² | 943 € (62 casas de superficie conocida) |
+| Superficie mediana | 100 m² |
+| La más barata y la más cara | 26.722 € · 226.337 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 52 casas, de mejor a peor nota
+## Las 62 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -223,6 +223,14 @@ https://realhunt.co/es/deal/pl-majdan-borowski-home-business-workshop-226k
 
 https://realhunt.co/es/deal/pl-bielsk-podlaski-56k-483418
 
+### Parte de un palacio de preguerra con 2 hectáreas de terreno en Bronowo
+
+57.004 € · Bronowo, Kępice · 348 m² · nota RealHunt 88 · añadida el 2026-12-06
+
+Una parte sustancial de un palacio de preguerra, 348,44 m² con 7 habitaciones, en la pintoresca aldea de Bronowo cerca de Kępice, Pomerania, con aproximadamente 2 hectáreas de terreno; el anuncio dice que ha sido revisado en cuanto a asuntos legales y formales. Las fotos muestran una antigua puerta de entrada tallada, ventanas altas y campos verdes y huertos alrededor. Precio solicitado €57.004, aproximadamente €164/m².
+
+https://realhunt.co/es/deal/pl-bronowo-house-57k-8ujr
+
 ### Casa renovada de 4 dormitorios con jardín y chimenea en Stary Sącz, Nowy Sącz County
 
 147.509 € · Stary Sącz, Nowy Sącz County · 148 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-11-29
@@ -230,6 +238,46 @@ https://realhunt.co/es/deal/pl-bielsk-podlaski-56k-483418
 Esta casa independiente de dos plantas se construyó en 1975 y se renovó ampliamente en 1997-2000, con ventanas de PVC, puertas exteriores nuevas, tejado sustituido y baños renovados. Ofrece 148 m² de superficie útil con cuatro dormitorios totalmente amueblados en la planta superior, uno de ellos con vestidor, y dos baños. La planta baja incluye un salón con una elegante chimenea, una cocina equipada con electrodomésticos y un comedor con acceso a la galería. El sótano completo alberga un garaje, una cocina de verano, cuartos de servicio y una sala de calderas, y la vivienda cuenta con calefacción central de gas, agua, alcantarillado, electricidad e internet por fibra óptica. La parcela vallada de 1.564 m² tiene un jardín ajardinado, un acceso pavimentado y dos parcelas catastrales. La propiedad está a unos 3,5 km de Nowy Sącz, a 40 km de Szczawnica y a unos 100 metros del río y de zonas verdes. Precio €147.509, unos €997/m².
 
 https://realhunt.co/es/deal/pl-stary-sacz-renovated-house-garden-148k
+
+### Casa de ladrillo y madera en una parcela de 2.061 m² en Chwaszczewo
+
+26.722 € · Chwaszczewo, Sidra · 179 m² · nota RealHunt 87 · añadida el 2026-12-06
+
+Una casa de aproximadamente 179 m² con 8 habitaciones en el tranquilo pueblo de Chwaszczewo, Sidra, en una parcela de 2.061 m²; la parte inferior es de ladrillo y la zona de estar es de entramado de madera, y el interior está sin terminar. Las fotos muestran una casa de madera alta en un gran campo verde con paisaje abierto. Se pide €26.722, aproximadamente €149/m².
+
+https://realhunt.co/es/deal/pl-chwaszczewo-house-27k-trvj
+
+### Casa antigua de entramado de madera en una parcela verde en Radłówka
+
+27.727 € · Radłówka, Lwówek Śląski · 170 m² · nota RealHunt 87 · añadida el 2026-12-06
+
+Una casa de aproximadamente 170 m² en una parcela de 745 m² en el tranquilo pueblo de Radłówka cerca de Lwówek Śląski, Silesia Inferior, rodeada de árboles y prados, un lugar para un proyecto de renovación lejos de la ciudad. Las fotos muestran una casa de ladrillo y entramado de madera en un jardín con árboles altos. Se pide €27.727, aproximadamente €163/m².
+
+https://realhunt.co/es/deal/pl-radowka-house-28k-v06t
+
+### Granja con una casa y tres edificios anexos en 3.800 m² en Prusy
+
+35.555 € · Prusy, Ożarów · 135 m² · nota RealHunt 87 · añadida el 2026-12-06
+
+Una parcela de granja pintoresca de 3.829 m² en Prusy cerca de Ożarów, con una casa independiente y tres edificios anexos, rodeada de campos, en una carretera de asfalto municipal. Las fotos aéreas muestran amplios campos de cultivo. Pidiendo 35.555 €, aproximadamente 263 €/m².
+
+https://realhunt.co/es/deal/pl-prusy-house-36k-8eh8
+
+### Casa en la cima de una colina con 3.100 m² en las estribaciones de Izera
+
+47.482 € · Gryfów Śląski, Lower Silesia · 350 m² · nota RealHunt 87 · añadida el 2026-12-06
+
+Una casa de 350 m² con 7 habitaciones en una colina pintoresca en las estribaciones de Izera cerca de Gryfów Śląski, en una parcela de 3.100 m² con espacio y privacidad. Necesita trabajo. Las fotos tomadas desde el aire muestran colinas verdes ondulantes y bosques alrededor. Se pide €47.482, aproximadamente €136/m².
+
+https://realhunt.co/es/deal/pl-gryfow-slaski-house-47k-eu9g
+
+### Casa de dos plantas con 6 habitaciones en 1.600 m² entre Żary e Iłowa
+
+56.583 € · Lutynka, Żagań · 200 m² · nota RealHunt 87 · añadida el 2026-12-06
+
+Una casa independiente de dos plantas de aproximadamente 200 m² en el pueblo de Lutynka, entre Żary e Iłowa, en una parcela de 1.600 m², con 6 habitaciones, cocina y baño; se pueden comprar 6.700 m² adicionales de terreno. Las fotos muestran una casa blanca en un jardín verde. Pidiendo 56.583 €, aproximadamente 283 €/m².
+
+https://realhunt.co/es/deal/pl-lutynka-house-57k-vplf
 
 ### Piso de cuatro estancias con balcón en un bloque aislado de Bielsk Podlaski
 
@@ -263,6 +311,30 @@ https://realhunt.co/es/deal/pl-gniezno-75k-933649
 
 https://realhunt.co/es/deal/pl-hajnowka-75k-883552
 
+### Casa de madera en 1.200 m² en el centro de Pacanów
+
+45.211 € · Pacanów, Busko-Zdrój · 119 m² · nota RealHunt 86 · añadida el 2026-12-06
+
+Una casa independiente de unos 119 m² en una parcela de 0,12 hectáreas en una ubicación muy buena en el centro de Pacanów, cerca de tiendas, escuelas y servicios. Las fotos muestran una casa de madera tradicional con un porche cubierto, un gran jardín e interior amueblado. Se pide €45.211, unos €380/m².
+
+https://realhunt.co/es/deal/pl-pacanow-house-45k-n31l
+
+### Casa de 220 m² con 7 habitaciones en una parcela de 1.500 m² en Bzowo
+
+56.419 € · Bzowo, Kobylnica · 220 m² · nota RealHunt 86 · añadida el 2026-12-06
+
+Una casa de 220 m² con 7 habitaciones en una parcela de 1.500 m² en el pueblo de Bzowo cerca de Słupsk, con todos los servicios disponibles y mucho margen para renovación; el anuncio dice que ha sido comprobado en cuanto a conformidad legal. Las fotos muestran una gran casa antigua de dos plantas, una escalera de madera y habitaciones amplias. Se pide €56.419, aproximadamente €256/m².
+
+https://realhunt.co/es/deal/pl-bzowo-house-56k-7m38
+
+### Vivienda de 160 m² con dos entradas cerca de Łowicz
+
+59.978 € · Domaniewice, Łowicz · 160 m² · nota RealHunt 86 · añadida el 2026-12-06
+
+Una casa de 160 m² con dos entradas independientes en una hacienda de 1.350 m² cerca de Łowicz y Głowno, adecuada para dos generaciones. Necesita una renovación completa. Las fotos muestran una casa blanca de dos pisos con balcones y habitaciones amuebladas. Precio solicitado €59.978, aproximadamente €375/m².
+
+https://realhunt.co/es/deal/pl-domaniewice-house-60k-ausu
+
 ### Piso de cuatro estancias con balcón y aire acondicionado en Radomsko
 
 68.316 € · Radomsko, Łódź · 58 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-10-13
@@ -294,6 +366,14 @@ https://realhunt.co/es/deal/pl-debica-80k-628111
 Esta casa amueblada y totalmente equipada tiene 240 m² de superficie habitable distribuidos en tres niveles, con cinco dormitorios y dos baños. La parcela ajardinada y vallada cuenta con dos entradas y abundante vegetación. La vivienda dispone de calefacción de gas, aire acondicionado y sistema de alarma. Olkusz está a 10 minutos, Cracovia a 45 minutos y el área metropolitana de Silesia a unos 35 minutos. Precio 179.667 €, unos 749 €/m².
 
 https://realhunt.co/es/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k
+
+### Casa del siglo XIX con dependencias en 400 m² en Nowogrodziec
+
+49.023 € · Nowogrodziec, Bolesławiec · 150 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una casa independiente construida a finales del siglo XIX en Nowogrodziec, con aproximadamente 150 m² en total (95 m² útiles), en una parcela de 400 m² con dependencias. Las fotos muestran un interior amueblado y habitado con cocina equipada y ducha moderna. Se pide €49.023, aproximadamente €327/m².
+
+https://realhunt.co/es/deal/pl-nowogrodziec-house-49k-bdkx
 
 ### Casa de 4 dormitorios con vistas a la montaña y terraza en Cisownica, voivodato de Silesia
 

@@ -1,6 +1,6 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 95 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 95 homes is €145,000 (€1,400 per m², from the 94 homes with a known size); the cheapest costs €50,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 14 December 2026, RealHunt lists 96 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 96 homes is €145,000 (€1,400 per m², from the 95 homes with a known size); the cheapest costs €50,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/greece · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 95 |
+| Homes on RealHunt | 96 |
 | Median asking price | €145,000 |
-| Median price per m² | €1,400 (94 homes with a known size) |
+| Median price per m² | €1,400 (95 homes with a known size) |
 | Median size | 100 m² |
 | Cheapest and most expensive | €50,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 86 |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/greece
 
-## The 95 homes, best score first
+## The 96 homes, best score first
 
 ### House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia
 
@@ -215,6 +215,14 @@ https://realhunt.co/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k
 This is a traditional stone house in Achladia, with a living area of about 95 m2. It has three bedrooms, one of which has a separate entrance, and one bathroom. The living area has a fireplace, and a courtyard leads to a roof terrace with views of the sea and mountains. The house stands on a plot of 114 m2. Solar panels and central heating are fitted, the sea is 8 km away, and all services are connected. Asking €86,000, about €905/m².
 
 https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
+
+### Traditional stone maisonette with 4 bedrooms in Agros, North Corfu
+
+€73,000 · Agios Athanasios, Agros, Corfu · 160 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-06
+
+A traditional stone maisonette of 160 m² in Agios Athanasios, Agros, in northern Corfu, on a 150 m² plot, with a living room, a kitchen, a bathroom and 4 bedrooms. Photos show a stone house in a village square, wooden ceilings, wooden floors and simply furnished bedrooms. Asking €73,000, about €456/m².
+
+https://realhunt.co/deal/gr-agios-athanasios-house-73k-0clx
 
 ### Traditional 3-bedroom two-storey house with sea views in Tourloti, Crete
 

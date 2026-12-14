@@ -35,7 +35,7 @@ Impuesto sobre los ingresos por alquiler: Los ingresos por alquiler tributan al 
 - [49.000 € · Casa de troncos de los años 30 con sauna junto al Lago Peipus](https://realhunt.co/es/deal/ee-nina-house-49k-kq6p) · Nina, Peipsiääre · nota 91 · 152 m²
 - [35.000 € · Casa con carácter con jardín de 2.200 m² cerca del lago en Puka](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow) · Puka, Otepää · nota 90 · 134 m² · 1 dorm.
 
-[Las 12 casas en Estonia](https://realhunt.co/es/homes/estonia)
+[Las 15 casas en Estonia](https://realhunt.co/es/homes/estonia)
 
 [Gastos, impuestos y fuentes de Estonia](https://realhunt.co/es/costs/estonia) · [Calculadora de gastos de compra para Estonia](https://realhunt.co/es/buying-costs/estonia) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -43,12 +43,12 @@ Impuesto sobre los ingresos por alquiler: Los ingresos por alquiler tributan al 
 
 - [Estonia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-estonia)
 - [Estonia vs Francia](https://realhunt.co/es/countries/estonia-vs-france)
-- [Estonia vs España](https://realhunt.co/es/countries/estonia-vs-spain)
 - [Estonia vs Estados Unidos](https://realhunt.co/es/countries/estonia-vs-united-states)
+- [Estonia vs España](https://realhunt.co/es/countries/estonia-vs-spain)
 - [Estonia vs Italia](https://realhunt.co/es/countries/estonia-vs-italy)
 - [Estonia vs Grecia](https://realhunt.co/es/countries/estonia-vs-greece)
 - [Estonia vs Polonia](https://realhunt.co/es/countries/estonia-vs-poland)
-- [Estonia vs Portugal](https://realhunt.co/es/countries/estonia-vs-portugal)
+- [Estonia vs Suecia](https://realhunt.co/es/countries/estonia-vs-sweden)
 
 ### Fuentes
 

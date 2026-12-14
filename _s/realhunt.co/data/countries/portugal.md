@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 45 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 45 homes is €142,900 (€1,250 per m², from the 45 homes with a known size); the cheapest costs €48,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 14 December 2026, RealHunt lists 47 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 47 homes is €140,000 (€1,221 per m², from the 47 homes with a known size); the cheapest costs €45,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 45 |
-| Median asking price | €142,900 |
-| Median price per m² | €1,250 (45 homes with a known size) |
-| Median size | 120 m² |
-| Cheapest and most expensive | €48,000 · €230,000 |
+| Homes on RealHunt | 47 |
+| Median asking price | €140,000 |
+| Median price per m² | €1,221 (47 homes with a known size) |
+| Median size | 123 m² |
+| Cheapest and most expensive | €45,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 45 homes, best score first
+## The 47 homes, best score first
 
 ### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
 
@@ -109,6 +109,22 @@ https://realhunt.co/deal/pt-nogueira-do-cravo-house-78k-hzue
 A detached house open on all four sides in the quiet village of Brunhoso. The ground floor has a good garage, a laundry, a shower room and the boiler for the central heating, plus a garden with a barbecue area and a borehole. The first floor has a fitted kitchen with an open fireplace and a balcony, a living room and a dining room. Asking €125,000, about €735/m².
 
 https://realhunt.co/deal/pt-brunhoso-125k-258088
+
+### Two stone houses with a courtyard in a mountain village near Miranda do Corvo
+
+€45,000 · Vila Nova, Miranda do Corvo · 250 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-06
+
+Two stone houses of 250 m² in all with a courtyard, for total renovation, in the mountain village of Vila Nova, 10 minutes from Miranda do Corvo, with 9 rooms including 2 bedrooms. Photos show wooden ceilings, a covered balcony and old stone walls. Asking €45,000, about €180/m².
+
+https://realhunt.co/deal/pt-vila-nova-house-45k-ybn1
+
+### Stone house to renovate with views of the Vilar dam in Sernancelhe
+
+€80,000 · Penso, Sernancelhe · 450 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-06
+
+A large stone house to renovate in the parishes of Penso and Freixinho, Sernancelhe, with 2 bedrooms, 450 m² and a 495 m² plot, in a quiet area with views of the Vilar dam. Photos show a granite house with traditional windows on a cobbled village street. Asking €80,000, about €178/m².
+
+https://realhunt.co/deal/pt-penso-house-80k-q58u
 
 ### Move-in ready 2-bedroom house with fireplace and land in Aldeias, Guarda
 

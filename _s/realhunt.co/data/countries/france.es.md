@@ -1,6 +1,6 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 317 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 317 casas es de 123.735 € (1.048 € por m², calculado con las 314 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 323 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 323 casas es de 123.000 € (1.045 € por m², calculado con las 320 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 317 |
-| Precio de salida mediano | 123.735 € |
-| Precio mediano por m² | 1.048 € (314 casas de superficie conocida) |
+| Casas en RealHunt | 323 |
+| Precio de salida mediano | 123.000 € |
+| Precio mediano por m² | 1.045 € (320 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 39.000 € · 227.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 317 casas, de mejor a peor nota
+## Las 323 casas, de mejor a peor nota
 
 ### Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine
 
@@ -152,6 +152,14 @@ https://realhunt.co/es/deal/fr-virlet-house-78k-uzca
 En una aldea tranquila a 5 km de Thiers y del lago de Saint-Rémy-sur-Durolle: veranda luminosa, cocina abierta al salón con chimenea con insert; dos dormitorios, despacho, baño y aseo en la primera planta; un tercer dormitorio amplio y desván en la segunda. Calefacción eléctrica; certificado G (unos 2.400–3.300 € al año). Los honorarios los paga el vendedor. Precio 49.900 €, unos 416 €/m².
 
 https://realhunt.co/es/deal/fr-thiers-49k-mo1869
+
+### Casa de piedra de pueblo de 9 dormitorios con balcón y garaje cerca de Noirétable
+
+56.000 € · Saint-Julien-la-Vêtre, Loire · 217 m² · 9 dormitorios · nota RealHunt 89 · añadida el 2026-12-06
+
+Una casa de piedra de 217 m² con 9 dormitorios y 3 cocinas en un pueblo del Haut Forez a 700 m, 5 minutos de la A89, 45 minutos de Clermont-Ferrand y una hora de Lyon, con balcón, garaje y 180 m² de dependencias. Las fotos muestran habitaciones con techos altos y grandes ventanas. Se pide €56.000, aproximadamente €258/m².
+
+https://realhunt.co/es/deal/fr-saint-julien-la-vetre-house-56k-egl6
 
 ### Casa lista para entrar a vivir de 4 dormitorios con jardín y garaje en Manot, Charente
 
@@ -304,6 +312,14 @@ https://realhunt.co/es/deal/fr-bussiere-poitevine-cottage-barn-fireplace-garden-
 Es una casa de cuatro dormitorios en una zona muy demandada de Montluçon, con 115 m2 de superficie habitable. La casa incluye un amplio vestíbulo, una zona de lavado, una cocina equipada, un salón con chimenea empotrada y acceso a la terraza, y un aseo. La planta superior tiene cuatro dormitorios, un baño, un aseo y una amplia terraza. Entre los exteriores hay un jardín, un patio delantero, un garaje y 1.722 sq ft de terreno. Precio 76.500 €, unos 665 €/m².
 
 https://realhunt.co/es/deal/fr-montlucon-house-fireplace-terrace-garage-garden-76k
+
+### Casa de 5 dormitorios con jardín cerca del Mosa en Revin
+
+78.000 € · Revin, Ardennes · 147 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+
+Una casa en Revin con habitaciones amplias, a cuatro minutos a pie del Mosa, con una cocina que se abre a la terraza y el jardín, un comedor, una sala de estar y 5 dormitorios en tres plantas. Las fotos muestran una cocina renovada y un baño moderno. Se pide €78.000, aproximadamente €531/m².
+
+https://realhunt.co/es/deal/fr-revin-townhouse-78k-8y18
 
 ### Casa renovada de 3 dormitorios con jardín y vistas al campo en Sanxay, Vienne
 
@@ -529,6 +545,14 @@ Esta casa de pueblo totalmente reformada está lista para entrar a vivir. Tiene 
 
 https://realhunt.co/es/deal/fr-cruzy-renovated-village-house-terrace-views-159k
 
+### Casa de pueblo de Borgoña con jardines cerca de Nolay
+
+49.000 € · Molinot, Côte-d'Or · 110 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una encantadora casa adosada de pueblo con 110 m² en 3 plantas para desarrollar, en el corazón de Borgoña entre Autun y Beaune, con dos pequeños jardines y una parcela separada, 500 m² en total, a pocos minutos de la medieval Nolay. Las fotos muestran una casa de piedra con ventanales altos. Se pide €49.000, unos €445/m².
+
+https://realhunt.co/es/deal/fr-molinot-house-49k-5k59
+
 ### Piso de 66 m² con vistas abiertas y ascensor en Dijon
 
 57.000 € · Fontaine d'Ouche, Dijon · 66 m² · 1 dormitorios · nota RealHunt 85 · añadida el 2026-10-13
@@ -561,6 +585,22 @@ Esta casa en Onlay ofrece 102 m2 de superficie habitable en tres dormitorios y d
 
 https://realhunt.co/es/deal/fr-onlay-house-garden-terrace-cellar-garage-60k
 
+### Granja de piedra para renovar en 1.500 m² sobre Beaujeu
+
+63.500 € · Saint-Didier-sur-Beaujeu, Rhône · 200 m² · nota RealHunt 85 · añadida el 2026-12-06
+
+Un antiguo edificio de piedra de aproximadamente 200 m² en la planta baja, con espacio para agregar un piso superior, en un lugar tranquilo y apartado a 6 km de Saint-Didier-sur-Beaujeu, vendido con una parcela de 1.500 m². Necesita renovación completa. Las fotos muestran colinas de Beaujolais verdes alrededor. Se pide €63.500, aproximadamente €318/m².
+
+https://realhunt.co/es/deal/fr-saint-didier-sur-beaujeu-house-64k-uqp2
+
+### Casa de campo con 5 dormitorios y 190 m² en Voncq
+
+68.500 € · Voncq, Ardennes · 191 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una acogedora casa de campo con 190 m² de espacio habitable y 5 dormitorios en Voncq, Ardenas, en una parcela de 1.488 m², con un comedor grande, una sala de estar, una cocina y dos dormitorios grandes en la planta baja. Las fotos muestran una casa de piedra y habitaciones luminosas y coloridas. Pidiendo 68.500 €, aproximadamente 359 €/m².
+
+https://realhunt.co/es/deal/fr-voncq-house-68k-w2rj
+
 ### Casa familiar reformada con jardín y sótano en Clamecy, Nièvre, Borgoña
 
 79.000 € · Clamecy, Nièvre, Burgundy · 116 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
@@ -576,6 +616,14 @@ https://realhunt.co/es/deal/fr-clamecy-renovated-house-garden-attic-cellar-79k
 Casa adosada en la plaza principal de Ruffec con un local comercial en planta baja de unos 24 m², escaparate, aseo y cocina. En la planta superior hay tres apartamentos independientes, entre ellos uno de unos 41 m² con ducha, aseo y terraza privada. Incluye un sótano, 549 sq ft de terreno y vistas a la localidad. Doble acristalamiento, calefacción eléctrica y saneamiento conectado a la red, con tiendas y el mercado cubierto a pocos pasos, y los aeropuertos de Poitiers y Limoges a menos de 45 minutos. Precio 99.900 €, unos 787 €/m².
 
 https://realhunt.co/es/deal/fr-ruffec-townhouse-commercial-suites-terrace-100k
+
+### Casa antigua de fábrica de ladrillos de 1903 en 2.300 m² al borde del bosque
+
+79.935 € · Montauban-de-Bretagne, Ille-et-Vilaine · 151 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+
+Una propiedad con carácter de 1903, antigua fábrica de ladrillos, al borde del bosque en Montauban-de-Bretagne, con 151 m² de superficie habitable, 5 dormitorios y una parcela de 2.318 m², para renovar. Las fotos muestran una casa de ladrillo rojo, una chimenea y techos con vigas. Se pide €79.935, unos €529/m².
+
+https://realhunt.co/es/deal/fr-montauban-de-bretagne-house-80k-zpqs
 
 ### Casa de 2 dormitorios con jardín, chimenea y garajes en Saint-Éloy-les-Mines, Auvernia
 

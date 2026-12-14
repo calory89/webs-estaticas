@@ -36,7 +36,7 @@ Tax on rental income: Rental profit is added to your other South African income 
 - [€42,781 · 2-bedroom house with fireplace, double garage and outside rooms in Tsakane, Brakpan](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr) · Tsakane Ext 5, Brakpan, Gauteng · score 92 · 141 m² · 2 bed
 - [€51,600 · 3-bedroom house with a pool and entertainment area in Boksburg](https://realhunt.co/deal/za-boksburg-house-52k-7mhe) · Boksburg, Gauteng · score 91 · 300 m² · 3 bed
 
-[All 31 homes in South Africa](https://realhunt.co/homes/south-africa)
+[All 43 homes in South Africa](https://realhunt.co/homes/south-africa)
 
 [Costs, taxes and sources for South Africa](https://realhunt.co/costs/south-africa) · [Buying-cost calculator for South Africa](https://realhunt.co/buying-costs/south-africa) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,12 +44,12 @@ Tax on rental income: Rental profit is added to your other South African income 
 
 - [South Africa vs Denmark](https://realhunt.co/countries/denmark-vs-south-africa)
 - [South Africa vs France](https://realhunt.co/countries/france-vs-south-africa)
-- [South Africa vs Spain](https://realhunt.co/countries/south-africa-vs-spain)
 - [South Africa vs United States](https://realhunt.co/countries/south-africa-vs-united-states)
+- [South Africa vs Spain](https://realhunt.co/countries/south-africa-vs-spain)
 - [South Africa vs Italy](https://realhunt.co/countries/italy-vs-south-africa)
 - [South Africa vs Greece](https://realhunt.co/countries/greece-vs-south-africa)
 - [South Africa vs Poland](https://realhunt.co/countries/poland-vs-south-africa)
-- [South Africa vs Portugal](https://realhunt.co/countries/portugal-vs-south-africa)
+- [South Africa vs Sweden](https://realhunt.co/countries/south-africa-vs-sweden)
 
 ### Sources
 

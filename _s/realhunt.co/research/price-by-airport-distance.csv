@@ -1,39 +1,41 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,603,119900,1032,586,87,,
-band,30 to 60 km,30,60,677,99090,859,654,86,,
-band,60 to 100 km,60,100,408,105000,926,397,84,,
-band,100 km or more,100,,72,129950,954,69,83,,
+band,under 30 km,0,30,657,113000,922,636,87,,
+band,30 to 60 km,30,60,732,95995,798,709,86,,
+band,60 to 100 km,60,100,434,99000,885,423,85,,
+band,100 km or more,100,,86,123000,854,83,83,,
 country,Ecuador,,,6,,,,,4,100
-country,Bolivia,,,10,,,,,7,100
+country,Bolivia,,,18,,,,,6,100
+country,Thailand,,,7,,,,,10,86
 country,Netherlands,,,18,,,,,14,100
-country,Thailand,,,6,,,,,14,83
-country,United States,,,157,,,,,15,89
+country,United States,,,178,,,,,15,89
 country,Colombia,,,9,,,,,16,100
 country,Mexico,,,12,,,,,20,100
-country,South Africa,,,31,,,,,21,84
+country,Tunisia,,,12,,,,,21,67
+country,Senegal,,,6,,,,,23,100
 country,Dominican Republic,,,5,,,,,25,100
+country,Panama,,,12,,,,,26,67
 country,Romania,,,8,,,,,26,88
-country,Slovenia,,,11,,,,,30,100
-country,Panama,,,8,,,,,31,63
-country,Greece,,,95,,,,,34,86
-country,Denmark,,,427,,,,,35,85
+country,South Africa,,,42,,,,,27,74
+country,Slovenia,,,12,,,,,30,100
+country,Greece,,,96,,,,,34,86
+country,Denmark,,,482,,,,,35,85
 country,Cyprus,,,5,,,,,36,100
-country,Uruguay,,,13,,,,,37,62
 country,Spain,,,173,,,,,38,76
+country,Uruguay,,,15,,,,,41,60
 country,Italy,,,109,,,,,44,71
 country,Japan,,,29,,,,,44,83
 country,Bulgaria,,,11,,,,,47,55
-country,Sweden,,,39,,,,,48,72
-country,Estonia,,,12,,,,,55,83
+country,Sweden,,,45,,,,,48,71
+country,Estonia,,,15,,,,,55,73
 country,United Kingdom,,,8,,,,,55,63
-country,France,,,317,,,,,58,53
+country,France,,,323,,,,,58,53
 country,Canada,,,28,,,,,60,46
-country,Poland,,,52,,,,,61,48
-country,Portugal,,,45,,,,,64,44
+country,Chile,,,5,,,,,61,40
+country,Portugal,,,47,,,,,64,45
 country,Germany,,,18,,,,,66,28
+country,Latvia,,,9,,,,,67,33
+country,Poland,,,62,,,,,68,42
 country,Serbia,,,6,,,,,68,50
 country,Switzerland,,,10,,,,,71,30
 country,Finland,,,9,,,,,75,33
-country,Latvia,,,6,,,,,75,33
-country,Tunisia,,,8,,,,,76,50
-country,Brazil,,,16,,,,,80,44
+country,Brazil,,,18,,,,,80,44

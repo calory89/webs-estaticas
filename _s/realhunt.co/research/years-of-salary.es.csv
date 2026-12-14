@@ -1,13 +1,13 @@
 ﻿pais,anos_de_sueldo_neto,precio_mediano_eur,sueldo_neto_anual_eur,ano_del_sueldo,casas,muestra_pequena
 Alemania,1.5,55000,36535,2025,18,no
-Suecia,1.7,68000,38950,2025,43,no
-Dinamarca,2,93100,45430,2025,427,no
+Suecia,1.6,64000,38950,2025,49,no
+Dinamarca,1.9,86400,45430,2025,485,no
 Italia,3.6,100000,27788,2025,114,no
-Francia,3.8,123735,32346,2025,317,no
-Polonia,3.8,73114,19086,2025,52,no
+Polonia,3.6,68316,19086,2025,62,no
+Francia,3.8,123000,32346,2025,323,no
 Bulgaria,4.6,66000,14450,2025,12,no
 España,4.6,125000,27041,2025,173,no
+Portugal,6.5,140000,21449,2025,47,no
 Chipre,6.6,187000,28340,2025,5,si
-Grecia,6.7,145000,21498,2025,95,no
-Portugal,6.7,142900,21449,2025,45,no
+Grecia,6.7,145000,21498,2025,96,no
 Países Bajos,8,325000,40793,2025,18,no

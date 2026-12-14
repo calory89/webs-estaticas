@@ -7,46 +7,46 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 23,
+    "ccyBand": 24,
     "gband": 5,
-    "feature": 213,
-    "band": 76,
-    "setting": 25,
-    "beds": 36,
-    "area": 14,
-    "combo": 51,
-    "near": 12,
+    "band": 74,
+    "feature": 221,
+    "setting": 26,
+    "beds": 34,
+    "area": 15,
+    "combo": 57,
+    "near": 14,
     "ptype": 13,
-    "regionBand": 55,
-    "region": 44,
-    "town": 3
+    "regionBand": 47,
+    "region": 39,
+    "town": 1
    },
    "by_country": {
-    "denmark": 60,
-    "france": 60,
-    "spain": 76,
-    "united-states": 50,
-    "italy": 67,
-    "greece": 45,
-    "poland": 25,
-    "sweden": 27,
-    "portugal": 18,
-    "south-africa": 25,
-    "canada": 24,
+    "denmark": 61,
+    "france": 56,
+    "united-states": 48,
+    "spain": 75,
+    "italy": 62,
+    "greece": 44,
+    "poland": 27,
+    "sweden": 31,
+    "south-africa": 27,
+    "portugal": 20,
+    "canada": 21,
     "japan": 23,
-    "germany": 6,
+    "brazil": 14,
+    "germany": 5,
     "netherlands": 4,
-    "brazil": 13,
-    "uruguay": 6,
-    "bulgaria": 7,
-    "estonia": 10,
-    "slovenia": 7,
-    "switzerland": 5,
+    "estonia": 11,
+    "uruguay": 9,
+    "panama": 8,
+    "bulgaria": 6,
+    "slovenia": 8,
+    "switzerland": 2,
     "colombia": 4,
-    "panama": 4,
-    "mexico": 2,
+    "mexico": 1,
     "romania": 1,
-    "united-kingdom": 2,
+    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -54,11 +54,11 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 64
    },
-   "homes": 1685,
-   "homes_with_title": 1685,
-   "not_published": 460,
+   "homes": 1825,
+   "homes_with_title": 1825,
+   "not_published": 529,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -70,10 +70,6 @@
     },
     {
      "path": "/homes/latvia/under-150000",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/under-300000",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -93,7 +89,19 @@
      "why": "buying rules of latvia not translated"
     },
     {
+     "path": "/cheap-houses/under-500-per-sqm-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
      "path": "/homes/bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-50000",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -109,15 +117,19 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
      "path": "/homes/bolivia/santa-cruz",
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/3-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/4-bedroom",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -129,11 +141,27 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz/under-50000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
      "why": "buying rules of bolivia not translated"
     },
     {
      "path": "/cheap-houses/with-garage-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/over-100-sqm-under-50000-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -165,11 +193,11 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/nabeul",
+     "path": "/homes/tunisia/djerba",
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/djerba",
+     "path": "/homes/tunisia/nabeul",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -181,7 +209,27 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-garden-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/midoun",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-150000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-200000",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -193,11 +241,31 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-garage-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/near-an-airport-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -209,96 +277,28 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/by-the-sea",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/mbour",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/uruguay/under-150000",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/by-the-sea-under-100000-in-canada",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/by-the-sea-under-50000-in-italy",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/in-the-mountains-in-italy",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-sweden",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-uruguay",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-gothenburg",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-lyon",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-seville",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-denmark",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/senegal/mbour/under-200000",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -309,41 +309,41 @@
     "country": 32,
     "ccyBand": 24,
     "gband": 5,
-    "band": 80,
-    "setting": 27,
-    "beds": 36,
-    "area": 14,
-    "ptype": 14,
-    "regionBand": 57,
+    "band": 81,
+    "setting": 28,
+    "beds": 38,
+    "area": 15,
+    "ptype": 13,
+    "regionBand": 56,
     "region": 46,
-    "town": 5
+    "town": 2
    },
    "by_country": {
     "denmark": 40,
     "france": 34,
+    "united-states": 26,
     "spain": 47,
-    "united-states": 27,
     "italy": 35,
     "greece": 18,
-    "poland": 10,
-    "sweden": 13,
-    "portugal": 8,
-    "south-africa": 13,
-    "canada": 17,
+    "poland": 12,
+    "sweden": 16,
+    "south-africa": 12,
+    "portugal": 9,
+    "canada": 14,
     "japan": 12,
+    "brazil": 9,
     "germany": 5,
     "netherlands": 3,
-    "brazil": 9,
-    "uruguay": 4,
-    "bulgaria": 5,
     "estonia": 5,
+    "uruguay": 5,
+    "panama": 5,
+    "bulgaria": 3,
     "slovenia": 4,
-    "switzerland": 5,
-    "colombia": 3,
-    "panama": 2,
+    "switzerland": 4,
+    "colombia": 2,
     "mexico": 2,
     "romania": 1,
-    "united-kingdom": 2,
+    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -353,9 +353,9 @@
     "turkey": 1,
     "all countries": 9
    },
-   "homes": 1685,
-   "homes_with_title": 1685,
-   "not_published": 293,
+   "homes": 1825,
+   "homes_with_title": 1825,
+   "not_published": 341,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -370,15 +370,15 @@
      "why": "buying rules of latvia not translated"
     },
     {
-     "path": "/homes/latvia/under-300000",
-     "why": "buying rules of latvia not translated"
-    },
-    {
      "path": "/homes/latvia/village-houses",
      "why": "buying rules of latvia not translated"
     },
     {
      "path": "/homes/bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-50000",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -394,15 +394,23 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
      "path": "/homes/bolivia/santa-cruz",
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/3-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/4-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/santa-cruz/under-50000",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -438,11 +446,11 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/nabeul",
+     "path": "/homes/tunisia/djerba",
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/djerba",
+     "path": "/homes/tunisia/nabeul",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -454,7 +462,27 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/homes/tunisia/djerba/midoun",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-150000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-200000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/homes/tunisia/nabeul/under-100000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -464,6 +492,30 @@
     {
      "path": "/homes/senegal/under-200000",
      "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/by-the-sea",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/mbour",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/mbour/under-200000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/paraguay",
+     "why": "buying rules of paraguay not translated"
+    },
+    {
+     "path": "/homes/paraguay/under-100000",
+     "why": "buying rules of paraguay not translated"
     },
     {
      "path": "/homes/ecuador",
@@ -502,99 +554,47 @@
      "why": "buying rules of chile not translated"
     },
     {
-     "path": "/homes/france/aude",
+     "path": "/homes/belgium",
+     "why": "buying rules of belgium not translated"
+    },
+    {
+     "path": "/homes/belgium/under-300000",
+     "why": "buying rules of belgium not translated"
+    },
+    {
+     "path": "/homes/croatia",
+     "why": "buying rules of croatia not translated"
+    },
+    {
+     "path": "/homes/croatia/under-150000",
+     "why": "buying rules of croatia not translated"
+    },
+    {
+     "path": "/homes/switzerland/valais",
      "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/france/burgundy/under-100000",
+     "path": "/homes/united-kingdom/under-200000",
      "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/france/correze",
+     "path": "/homes/united-states/florida/aventura",
      "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/france/gers",
+     "path": "/homes/united-states/illinois/under-150000",
      "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/france/indre-et-loire",
+     "path": "/homes/united-states/indiana",
      "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/france/limousin/under-80000",
+     "path": "/homes/united-states/louisiana/under-50000",
      "why": "over the page budget of the language (340)"
     },
     {
-     "path": "/homes/france/lorraine",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/france/under-50000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/france/vienne/under-100000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/germany/chemnitz/under-50000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/greece/crete/under-100000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/greece/peloponnese/under-150000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/apulia/under-150000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/lazio/under-80000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/piedmont/under-150000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/sicily",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/italy/umbria/under-100000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/japan/3-bedroom",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/mexico/2-bedroom",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/mexico/apartments",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/netherlands/3-bedroom",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/panama/2-bedroom",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/portugal/under-80000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/romania/under-150000",
+     "path": "/homes/united-states/new-york/under-150000",
      "why": "over the page budget of the language (340)"
     }
    ],
@@ -605,46 +605,46 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 23,
+    "ccyBand": 24,
     "gband": 5,
-    "feature": 213,
-    "band": 76,
-    "setting": 25,
-    "beds": 36,
-    "area": 14,
-    "combo": 51,
-    "near": 12,
+    "band": 74,
+    "feature": 221,
+    "setting": 26,
+    "beds": 34,
+    "area": 15,
+    "combo": 57,
+    "near": 14,
     "ptype": 13,
-    "regionBand": 55,
-    "region": 44,
-    "town": 3
+    "regionBand": 47,
+    "region": 39,
+    "town": 1
    },
    "by_country": {
-    "denmark": 60,
-    "france": 60,
-    "spain": 76,
-    "united-states": 50,
-    "italy": 67,
-    "greece": 45,
-    "poland": 25,
-    "sweden": 27,
-    "portugal": 18,
-    "south-africa": 25,
-    "canada": 24,
+    "denmark": 61,
+    "france": 56,
+    "united-states": 48,
+    "spain": 75,
+    "italy": 62,
+    "greece": 44,
+    "poland": 27,
+    "sweden": 31,
+    "south-africa": 27,
+    "portugal": 20,
+    "canada": 21,
     "japan": 23,
-    "germany": 6,
+    "brazil": 14,
+    "germany": 5,
     "netherlands": 4,
-    "brazil": 13,
-    "uruguay": 6,
-    "bulgaria": 7,
-    "estonia": 10,
-    "slovenia": 7,
-    "switzerland": 5,
+    "estonia": 11,
+    "uruguay": 9,
+    "panama": 8,
+    "bulgaria": 6,
+    "slovenia": 8,
+    "switzerland": 2,
     "colombia": 4,
-    "panama": 4,
-    "mexico": 2,
+    "mexico": 1,
     "romania": 1,
-    "united-kingdom": 2,
+    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -652,11 +652,11 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 64
    },
-   "homes": 1685,
-   "homes_with_title": 1685,
-   "not_published": 460,
+   "homes": 1825,
+   "homes_with_title": 1825,
+   "not_published": 529,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -668,10 +668,6 @@
     },
     {
      "path": "/homes/latvia/under-150000",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/under-300000",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -691,7 +687,19 @@
      "why": "buying rules of latvia not translated"
     },
     {
+     "path": "/cheap-houses/under-500-per-sqm-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
      "path": "/homes/bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-50000",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -707,15 +715,19 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
      "path": "/homes/bolivia/santa-cruz",
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/3-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/4-bedroom",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -727,11 +739,27 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz/under-50000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
      "why": "buying rules of bolivia not translated"
     },
     {
      "path": "/cheap-houses/with-garage-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/over-100-sqm-under-50000-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -763,11 +791,11 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/nabeul",
+     "path": "/homes/tunisia/djerba",
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/djerba",
+     "path": "/homes/tunisia/nabeul",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -779,7 +807,27 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-garden-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/midoun",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-150000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-200000",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -791,11 +839,31 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-garage-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/near-an-airport-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -807,96 +875,28 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/by-the-sea",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/mbour",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/uruguay/under-150000",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/by-the-sea-under-100000-in-canada",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/by-the-sea-under-50000-in-italy",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/in-the-mountains-in-italy",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-sweden",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-uruguay",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-gothenburg",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-lyon",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/near-seville",
-     "why": "over the page budget of the language (640)"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-denmark",
-     "why": "over the page budget of the language (640)"
+     "path": "/homes/senegal/mbour/under-200000",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -906,43 +906,43 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 23,
+    "ccyBand": 22,
     "gband": 5,
-    "feature": 213,
-    "band": 69,
-    "setting": 24,
-    "beds": 35,
-    "area": 14,
+    "band": 73,
+    "feature": 212,
+    "setting": 26,
+    "beds": 33,
+    "area": 15,
     "combo": 51,
-    "near": 12,
+    "near": 14,
     "ptype": 13,
-    "regionBand": 49,
-    "region": 40,
-    "town": 2
+    "regionBand": 47,
+    "region": 38,
+    "town": 1
    },
    "by_country": {
-    "denmark": 60,
-    "france": 57,
-    "spain": 76,
-    "united-states": 48,
-    "italy": 63,
-    "greece": 44,
-    "poland": 25,
-    "sweden": 27,
-    "portugal": 18,
-    "south-africa": 24,
-    "canada": 24,
-    "japan": 23,
+    "denmark": 61,
+    "france": 56,
+    "united-states": 47,
+    "spain": 72,
+    "italy": 59,
+    "greece": 43,
+    "poland": 26,
+    "sweden": 31,
+    "south-africa": 26,
+    "portugal": 20,
+    "canada": 21,
+    "japan": 22,
+    "brazil": 11,
     "germany": 5,
     "netherlands": 4,
-    "brazil": 13,
-    "uruguay": 5,
-    "bulgaria": 7,
-    "estonia": 9,
-    "slovenia": 7,
+    "estonia": 10,
+    "uruguay": 7,
+    "panama": 8,
+    "bulgaria": 6,
+    "slovenia": 6,
     "switzerland": 2,
-    "colombia": 4,
-    "panama": 3,
+    "colombia": 3,
     "mexico": 1,
     "romania": 1,
     "united-kingdom": 1,
@@ -953,11 +953,11 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 64
    },
-   "homes": 1685,
-   "homes_with_title": 1685,
-   "not_published": 480,
+   "homes": 1825,
+   "homes_with_title": 1825,
+   "not_published": 549,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -969,10 +969,6 @@
     },
     {
      "path": "/homes/latvia/under-150000",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/under-300000",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -992,7 +988,19 @@
      "why": "buying rules of latvia not translated"
     },
     {
+     "path": "/cheap-houses/under-500-per-sqm-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
      "path": "/homes/bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-50000",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1008,15 +1016,19 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
      "path": "/homes/bolivia/santa-cruz",
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/3-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/4-bedroom",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1028,11 +1040,27 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz/under-50000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
      "why": "buying rules of bolivia not translated"
     },
     {
      "path": "/cheap-houses/with-garage-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/over-100-sqm-under-50000-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1064,11 +1092,11 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/nabeul",
+     "path": "/homes/tunisia/djerba",
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/djerba",
+     "path": "/homes/tunisia/nabeul",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -1080,7 +1108,27 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-garden-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/midoun",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-150000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-200000",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -1092,11 +1140,31 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-garage-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/near-an-airport-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -1108,96 +1176,28 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/by-the-sea",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/mbour",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/estonia/under-80000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/france/allier/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/france/deux-sevres/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/france/poitou-charentes/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/germany/under-50000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/greece/magnesia",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/calabria",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/lazio/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/piedmont",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/southern-italy/under-30000",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/senegal/mbour/under-200000",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-nl.xml"
@@ -1207,43 +1207,43 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 23,
+    "ccyBand": 22,
     "gband": 5,
-    "feature": 213,
-    "band": 69,
-    "setting": 24,
-    "beds": 35,
-    "area": 14,
+    "band": 73,
+    "feature": 212,
+    "setting": 26,
+    "beds": 33,
+    "area": 15,
     "combo": 51,
-    "near": 12,
+    "near": 14,
     "ptype": 13,
-    "regionBand": 49,
-    "region": 40,
-    "town": 2
+    "regionBand": 47,
+    "region": 38,
+    "town": 1
    },
    "by_country": {
-    "denmark": 60,
-    "france": 57,
-    "spain": 76,
-    "united-states": 48,
-    "italy": 63,
-    "greece": 44,
-    "poland": 25,
-    "sweden": 27,
-    "portugal": 18,
-    "south-africa": 24,
-    "canada": 24,
-    "japan": 23,
+    "denmark": 61,
+    "france": 56,
+    "united-states": 47,
+    "spain": 72,
+    "italy": 59,
+    "greece": 43,
+    "poland": 26,
+    "sweden": 31,
+    "south-africa": 26,
+    "portugal": 20,
+    "canada": 21,
+    "japan": 22,
+    "brazil": 11,
     "germany": 5,
     "netherlands": 4,
-    "brazil": 13,
-    "uruguay": 5,
-    "bulgaria": 7,
-    "estonia": 9,
-    "slovenia": 7,
+    "estonia": 10,
+    "uruguay": 7,
+    "panama": 8,
+    "bulgaria": 6,
+    "slovenia": 6,
     "switzerland": 2,
-    "colombia": 4,
-    "panama": 3,
+    "colombia": 3,
     "mexico": 1,
     "romania": 1,
     "united-kingdom": 1,
@@ -1254,11 +1254,11 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 62
+    "all countries": 64
    },
-   "homes": 1685,
-   "homes_with_title": 1685,
-   "not_published": 480,
+   "homes": 1825,
+   "homes_with_title": 1825,
+   "not_published": 549,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1270,10 +1270,6 @@
     },
     {
      "path": "/homes/latvia/under-150000",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/under-300000",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -1293,7 +1289,19 @@
      "why": "buying rules of latvia not translated"
     },
     {
+     "path": "/cheap-houses/under-500-per-sqm-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
      "path": "/homes/bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-50000",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1309,15 +1317,19 @@
      "why": "buying rules of bolivia not translated"
     },
     {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
      "path": "/homes/bolivia/santa-cruz",
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/3-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/4-bedroom",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1329,11 +1341,27 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/bolivia/santa-cruz/under-50000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
      "why": "buying rules of bolivia not translated"
     },
     {
      "path": "/cheap-houses/with-garage-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/over-100-sqm-under-50000-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1365,11 +1393,11 @@
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/nabeul",
+     "path": "/homes/tunisia/djerba",
      "why": "buying rules of tunisia not translated"
     },
     {
-     "path": "/homes/tunisia/djerba",
+     "path": "/homes/tunisia/nabeul",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -1381,7 +1409,27 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-garden-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-a-terrace-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/midoun",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-150000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-200000",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -1393,11 +1441,31 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/with-garage-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/near-an-airport-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
     {
@@ -1409,105 +1477,37 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-80000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/by-the-sea",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/ecuador/under-100000",
-     "why": "buying rules of ecuador not translated"
+     "path": "/homes/senegal/mbour",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-garage-in-ecuador",
-     "why": "buying rules of ecuador not translated"
+     "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia",
-     "why": "buying rules of serbia not translated"
+     "path": "/cheap-houses/with-a-terrace-in-senegal",
+     "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/serbia/under-80000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-100000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/estonia/under-80000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/france/allier/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/france/deux-sevres/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/france/poitou-charentes/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/germany/under-50000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/greece/magnesia",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/calabria",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/lazio/under-150000",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/piedmont",
-     "why": "over the page budget of the language (620)"
-    },
-    {
-     "path": "/homes/italy/southern-italy/under-30000",
-     "why": "over the page budget of the language (620)"
+     "path": "/homes/senegal/mbour/under-200000",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 655,
-  "spanish_pages_linked": 655
+  "english_pages_linked": 671,
+  "spanish_pages_linked": 671
  },
- "home_pages_linked": 3234,
+ "home_pages_linked": 3468,
  "failures": []
 }

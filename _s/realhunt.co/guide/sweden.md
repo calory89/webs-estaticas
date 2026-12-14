@@ -36,7 +36,7 @@ Tax on rental income: Non-resident individuals pay 30% tax on net rental income 
 - [€59,000 · Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Sweden · score 92 · 156 m² · 4 bed
 - [€34,286 · Semi-detached house with a fireplace, sauna and double garage in Malgovik](https://realhunt.co/deal/se-vilhelmina-house-34k-0272) · Malgovik, Vilhelmina, Västerbotten, Sweden · score 92 · 108 m² · 3 bed
 
-[All 43 homes in Sweden](https://realhunt.co/homes/sweden)
+[All 49 homes in Sweden](https://realhunt.co/homes/sweden)
 
 [Costs, taxes and sources for Sweden](https://realhunt.co/costs/sweden) · [Buying-cost calculator for Sweden](https://realhunt.co/buying-costs/sweden) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,8 +44,8 @@ Tax on rental income: Non-resident individuals pay 30% tax on net rental income 
 
 - [Sweden vs Denmark](https://realhunt.co/countries/denmark-vs-sweden)
 - [Sweden vs France](https://realhunt.co/countries/france-vs-sweden)
-- [Sweden vs Spain](https://realhunt.co/countries/spain-vs-sweden)
 - [Sweden vs United States](https://realhunt.co/countries/sweden-vs-united-states)
+- [Sweden vs Spain](https://realhunt.co/countries/spain-vs-sweden)
 - [Sweden vs Italy](https://realhunt.co/countries/italy-vs-sweden)
 - [Sweden vs Greece](https://realhunt.co/countries/greece-vs-sweden)
 - [Sweden vs Poland](https://realhunt.co/countries/poland-vs-sweden)

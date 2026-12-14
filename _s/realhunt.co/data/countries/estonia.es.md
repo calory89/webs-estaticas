@@ -1,6 +1,6 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 12 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 12 casas es de 79.000 € (460 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 15 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 15 casas es de 75.000 € (324 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 12 |
-| Precio de salida mediano | 79.000 € |
-| Precio mediano por m² | 460 € (12 casas de superficie conocida) |
-| Superficie mediana | 135 m² |
+| Casas en RealHunt | 15 |
+| Precio de salida mediano | 75.000 € |
+| Precio mediano por m² | 324 € (15 casas de superficie conocida) |
+| Superficie mediana | 134 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 90 |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 0,5–1,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los ciudadanos de la UE, del EEE y de los países de la OCDE compran como los estonios. Los compradores de otros países pueden comprar pisos y casas, pero necesitan permiso para comprar terrenos con 10 hectáreas o más de tierra agrícola o bosque, y los terrenos en islas pequeñas y en algunas zonas de la frontera oriental tienen restricciones. |
 | Impuesto anual sobre la vivienda | Solo impuesto sobre el terreno, nunca sobre los edificios. Cada municipio fija el tipo dentro de unos límites: en 2026, del 0,1% al 1,0% al año del valor fiscal del suelo residencial y del 0,1% al 0,5% para tierras agrícolas y bosque, y la subida anual tiene un tope. Un municipio puede dar una rebaja de hasta 1.000 € por el terreno bajo la vivienda del propietario. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/estonia
 
-## Las 12 casas, de mejor a peor nota
+## Las 15 casas, de mejor a peor nota
 
 ### Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa
 
@@ -103,6 +103,30 @@ https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa
 Una casa con carácter de 134 m² con 4 habitaciones en la tranquila pequeña ciudad de Puka cerca de Otepää, en una parcela de 2.192 m² con mucha privacidad y vegetación y un lago cercano. Las fotos muestran una casa de madera amarilla y un gran jardín verde. Se pide €35.000, aproximadamente €261/m².
 
 https://realhunt.co/es/deal/ee-puka-house-35k-a8ow
+
+### Casa de verano de troncos en una parcela de 2.900 m² en Kuura, Lääne-Virumaa
+
+29.900 € · Kuura, Viru-Nigula · 125 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+
+Una auténtica casa de troncos de 125 m² con 3 dormitorios, construida alrededor de los años 1940 y 1950, en una parcela de 2.910 m² en el pueblo de Kuura. Las fotos muestran céspedes abiertos, árboles frutales antiguos y amplias vistas sobre campos. Pidiendo 29.900 €, aproximadamente 239 €/m².
+
+https://realhunt.co/es/deal/ee-kuura-house-30k-u0pd
+
+### Parte de una casa con dos apartamentos y un gran jardín en Vändra
+
+40.000 € · Vändra, Pärnumaa · 130 m² · nota RealHunt 86 · añadida el 2026-12-06
+
+Una parte de 130 m² de una casa con dos apartamentos separados, cada uno con su propia entrada, en una parcela de 2.170 m² en la verde Vändra. Con invernadero, huerto, arbustos de bayas, garaje, tres cobertizos y sótano. Las fotos muestran casas de madera de colores y un interior luminoso. Pidiendo 40.000 €, aproximadamente 308 €/m².
+
+https://realhunt.co/es/deal/ee-vandra-house-40k-3pdp
+
+### Antigua casa de verano tipo granja con plan de renovación en 7.800 m²
+
+75.000 € · Ridaküla, Kadrina · 270 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+
+Una antigua granja estonia (rehielamu) de aproximadamente 270 m² en Ridaküla, parroquia de Kadrina, en 7.800 m² de terreno, utilizada ahora como casa de verano, con 3 habitaciones y 2 dormitorios. Se ha elaborado un proyecto de renovación para vivir todo el año. Las fotos muestran una casa de troncos con tejado rojo en un jardín verde con árboles altos, habitaciones revestidas de madera y suelos pintados de rojo. Pidiendo 75.000 €, aproximadamente 278 €/m².
+
+https://realhunt.co/es/deal/ee-ridakula-farmhouse-75k-dpfe
 
 ### Casa rural histórica con jardín en Eassalu, Pärnu linn
 

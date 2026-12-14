@@ -1,6 +1,6 @@
 # Cheap homes in Latvia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 6 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 6 homes is €140,000 (€714 per m², from the 6 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 6 homes this is a small sample, so the median for Latvia is a rough guide.
+On 14 December 2026, RealHunt lists 9 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 9 homes is €80,000 (€301 per m², from the 9 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 9 homes this is a small sample, so the median for Latvia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/latvia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://realhunt.co/data/countries/latvia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €140,000 |
-| Median price per m² | €714 (6 homes with a known size) |
-| Median size | 196 m² |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €80,000 |
+| Median price per m² | €301 (9 homes with a known size) |
+| Median size | 239 m² |
 | Cheapest and most expensive | €30,000 · €225,000 |
-| Median RealHunt score (70 to 98) | 90 |
+| Median RealHunt score (70 to 98) | 87 |
 | Date of these figures | 14 December 2026 |
 
-## The 6 homes, best score first
+## The 9 homes, best score first
 
 ### 10-room brick house with 6,400 m² of land by the forest in Staicele
 
@@ -42,6 +42,30 @@ https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj
 A 151 m² house in Gauja village near Carnikava: a 1990 house with a new part added in 2007, a garage and a sauna. The Gauja river and the sea are close, and the railway station gives easy access to Riga. A quiet place in nature. Asking €80,000, about €530/m².
 
 https://realhunt.co/deal/lv-gauja-house-80k-35jh
+
+### Brick holiday lodge with a sauna and its own beach on the Daugava
+
+€62,000 · Naudiši, Krāslava · 540 m² · RealHunt score 87 · added 2026-12-06
+
+A former holiday base of 540 m² by the bends of the Daugava river in Naudiši, Krāslava, on 0.8 hectares of land that borders the river with its own beach, used in recent years as a summer house. The main two-storey brick building has 6 rooms and a sauna. Photos show pine forest, a large hall and bright rooms. Asking €62,000, about €115/m².
+
+https://realhunt.co/deal/lv-naudisi-house-62k-bxvr
+
+### Two-storey house on a 2,116 m² plot in a quiet part of Sigulda
+
+€74,000 · Nākotnes iela, Sigulda · 246 m² · RealHunt score 87 · added 2026-12-06
+
+A two-storey house with a total area of 246.6 m² and 9 rooms on a large 2,116 m² plot in a quiet area of private houses in Sigulda. It needs full renovation inside. Photos show a big field around the house, high ceilings, large windows and old tiled stoves. Asking €74,000, about €301/m².
+
+https://realhunt.co/deal/lv-nakotnes-iela-house-74k-a009
+
+### Log house with a reed roof on 3,000 m² in Ropaži, near Riga
+
+€120,000 · Ropaži, Riga · 401 m² · RealHunt score 86 · added 2026-12-06
+
+An architect-designed home built from quality logs, with a reed roof and natural fieldstone foundations, in Ropaži near Riga. 401 m² in all (353 m² inside) on a 3,000 m² plot, with ground-source heat pump heating. The interior still needs finishing work, which the photos show. Asking €120,000, about €299/m².
+
+https://realhunt.co/deal/lv-ropazi-house-120k-bakz
 
 ### Renovated two-storey house with garden in Salaspils, Riga
 

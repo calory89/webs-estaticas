@@ -1,6 +1,6 @@
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 12 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 12 homes is €79,000 (€460 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
+On 14 December 2026, RealHunt lists 15 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 15 homes is €75,000 (€324 per m², from the 15 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/estonia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 12 |
-| Median asking price | €79,000 |
-| Median price per m² | €460 (12 homes with a known size) |
-| Median size | 135 m² |
+| Homes on RealHunt | 15 |
+| Median asking price | €75,000 |
+| Median price per m² | €324 (15 homes with a known size) |
+| Median size | 134 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
-| Median RealHunt score (70 to 98) | 90 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 0.5–1.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted. |
 | Yearly property tax | Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home. |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/estonia
 
-## The 12 homes, best score first
+## The 15 homes, best score first
 
 ### 3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa
 
@@ -103,6 +103,30 @@ https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa
 A characterful 134 m² house with 4 rooms in the quiet small town of Puka near Otepää, on a 2,192 m² plot with plenty of privacy and greenery and a lake nearby. Photos show a yellow wooden house and a large green yard. Asking €35,000, about €261/m².
 
 https://realhunt.co/deal/ee-puka-house-35k-a8ow
+
+### Log summer house on a 2,900 m² plot in Kuura, Lääne-Virumaa
+
+€29,900 · Kuura, Viru-Nigula · 125 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-06
+
+An authentic log house of 125 m² with 3 bedrooms, built around the 1940s and 1950s, on a 2,910 m² plot in the village of Kuura. Photos show open lawns, old fruit trees and wide views over fields. Asking €29,900, about €239/m².
+
+https://realhunt.co/deal/ee-kuura-house-30k-u0pd
+
+### Part of a house with two flats and a big garden in Vändra
+
+€40,000 · Vändra, Pärnumaa · 130 m² · RealHunt score 86 · added 2026-12-06
+
+A 130 m² part of a house with two separate flats, each with its own entrance, on a 2,170 m² plot in green Vändra. With a greenhouse, vegetable garden, berry bushes, a garage, three sheds and a cellar. Photos show colourful wooden houses and a bright interior. Asking €40,000, about €308/m².
+
+https://realhunt.co/deal/ee-vandra-house-40k-3pdp
+
+### Old barn-dwelling summer house with a renovation plan on 7,800 m²
+
+€75,000 · Ridaküla, Kadrina · 270 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-06
+
+An old Estonian barn-dwelling (rehielamu) of about 270 m² in Ridaküla, Kadrina parish, on 7,800 m² of land, used now as a summer house, with 3 rooms and 2 bedrooms. A renovation project for year-round living has been drawn up. Photos show a red-roofed log house on a green lawn with tall trees, wood-panelled rooms and red-painted floors. Asking €75,000, about €278/m².
+
+https://realhunt.co/deal/ee-ridakula-farmhouse-75k-dpfe
 
 ### Historic farmhouse with garden in Eassalu, Pärnu linn
 

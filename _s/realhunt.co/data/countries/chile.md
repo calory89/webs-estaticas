@@ -1,6 +1,6 @@
 # Cheap homes in Chile: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 4 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 4 homes is €105,455 (€837 per m², from the 4 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 4 homes this is a small sample, so the median for Chile is a rough guide.
+On 14 December 2026, RealHunt lists 5 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 5 homes is €105,455 (€553 per m², from the 5 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 5 homes this is a small sample, so the median for Chile is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/chile · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 4 (small sample) |
+| Homes on RealHunt | 5 (small sample) |
 | Median asking price | €105,455 |
-| Median price per m² | €837 (4 homes with a known size) |
+| Median price per m² | €553 (5 homes with a known size) |
 | Median size | 160 m² |
 | Cheapest and most expensive | €63,980 · €210,220 |
-| Median RealHunt score (70 to 98) | 91 |
+| Median RealHunt score (70 to 98) | 89 |
 | Date of these figures | 14 December 2026 |
 
-## The 4 homes, best score first
+## The 5 homes, best score first
 
 ### Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho
 
@@ -42,6 +42,14 @@ https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6
 Move-in ready house of 126 m2 with 3 bedrooms and 2 bathrooms, including an en-suite main bedroom. It has a living room, separate dining room, kitchen, utility room and storage room, plus a cellar. Outside, the 5,000 m2 plot offers a swimming pool, a quincho with a clay oven and valley views. Covered parking for 2 vehicles and extra space for more. Electricity is connected and there is a wood stove, with Viña del Mar 30 minutes away. Asking €105,455, about €837/m².
 
 https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k
+
+### 6-bedroom country house on 4 hectares near Frutillar
+
+€109,680 · Collihuinco, Purranque, Los Lagos · 200 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-06
+
+A two-storey 200 m² house with 6 bedrooms on a fully fenced, gently rolling 4-hectare property in Collihuinco, Purranque, about 45 km from Frutillar and 18 km from Fresia. Photos show green pasture, a large wooden barn and wide views of the southern Chilean countryside. Asking €109,680, about €548/m².
+
+https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd
 
 ### 3-bedroom house with garden and volcano views in Pucón, Cautín
 
