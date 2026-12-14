@@ -1,6 +1,6 @@
 Título: Casas en venta en Chile (4, desde 63.980 €) · RealHunt
 URL: https://realhunt.co/es/homes/chile
-Actualizado: 2026-12-13
+Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Chile
@@ -104,4 +104,4 @@ Estos anuncios proceden de green-acres.fr (2), cl.green-acres.com (1), green-acr
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chile](https://realhunt.co/es/sitemap/chile)
 
 ---
-Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-13). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.

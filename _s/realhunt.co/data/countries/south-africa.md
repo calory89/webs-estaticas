@@ -1,8 +1,8 @@
 # Cheap homes in South Africa: key facts and every home on RealHunt
 
-On 13 December 2026, RealHunt lists 31 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 31 homes is €85,423 (€329 per m², from the 31 homes with a known size); the cheapest costs €35,305 and the most expensive €227,255.
+On 14 December 2026, RealHunt lists 31 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 31 homes is €85,423 (€329 per m², from the 31 homes with a known size); the cheapest costs €35,305 and the most expensive €227,255. Taxes and fees add about 3–9% to the price of a home in South Africa (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.pdf
 
 ## Key facts
@@ -15,7 +15,36 @@ Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https
 | Median size | 280 m² |
 | Cheapest and most expensive | €35,305 · €227,255 |
 | Median RealHunt score (70 to 98) | 89 |
-| Date of these figures | 13 December 2026 |
+| Taxes and fees to buy | 3–9% of the price (as of 2026) |
+| Can foreigners buy? | Yes. Foreigners, including non-residents, can buy and own freehold homes in South Africa on the same terms as citizens. Owning a home gives no right to live there, and a non-resident usually borrows at most 50% of the price from a South African bank, so at least half has to come from money brought in from abroad. |
+| Yearly property tax | Municipal property rates, set every year by each municipality as a rate in the rand on the municipal valuation of the home. By law the first R15,000 of the market value of a home is not rated, and many municipalities exempt more. |
+| Date of these figures | 14 December 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: Transfer duty paid to SARS by the buyer on a sliding scale: 0% up to R1,210,000, 3% of the value above R1,210,000 up to R1,663,800, then rising in steps to 13% of the value above R13,310,000; fees of the conveyancing attorney plus VAT; Deeds Office registration fees; bond registration costs if you borrow. Below R1,210,000 there is no transfer duty, so the cost is mostly legal fees.
+- Every year: Owners pay municipal property rates and usually water, electricity and refuse charges to the municipality, plus levies if the home is in a complex or estate. Rental profit has to be declared to SARS.
+- Tax on rental income: Rental profit is added to your other South African income and taxed at the normal income tax rates, 18% to 45%, also for non-residents, after the costs you can deduct. A non-resident who later sells for more than R2 million has 7.5% of the price withheld as an advance on capital gains tax.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://www.sars.gov.za/tax-rates/transfer-duty/
+- https://www.sars.gov.za/guide-to-amounts-to-be-withheld-when-a-non-resident-sells-immovable-property-in-south-africa-sa/
+- https://www.privateproperty.co.za/advice/property/articles/tips-for-agents-dealing-with-foreign-buyers-and-sellers/7961
+- https://iol.co.za/personal-finance/financial-planning/2026-01-19-understanding-the-50-borrowing-rule-for-foreign-buyers-in-south-africa/
+- https://www.expatfocus.com/south-africa/guide/south-africa-buying-property
+
+## How to buy in South Africa, step by step
+
+1. **Plan your money and finance.** A non-resident usually borrows at most 50% of the price from a South African bank, so bring the rest in from abroad through a bank, which keeps the record you need to take the money out again later.
+2. **Make a written offer.** In South Africa the offer to purchase becomes the binding sale agreement once both sides sign it, so put conditions such as finance or an inspection in it before you sign.
+3. **Pay the deposit into trust.** The deposit usually goes into the trust account of the conveyancing attorney who handles the transfer, normally chosen by the seller.
+4. **Pass the FICA checks.** The attorney must check your identity, your address and where the money comes from before the transfer can go ahead.
+5. **Pay transfer duty and costs.** The attorney collects transfer duty (none below R1,210,000), legal fees and Deeds Office costs from you before lodging the transfer.
+6. **Registration at the Deeds Office.** You own the home once the transfer is registered at the Deeds Office, usually two to three months after signing; if you live abroad, ask for the title deed to be endorsed non-resident.
+
+Full guide: https://realhunt.co/guide/south-africa
 
 ## The 31 homes, best score first
 

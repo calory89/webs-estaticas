@@ -2,8 +2,8 @@
  "name": "realhunt-research",
  "title": "RealHunt data: cheap homes, buying costs and rules for foreign buyers",
  "homepage": "https://realhunt.co/research",
- "version": "2026-12-13",
- "created": "2026-12-13",
+ "version": "2026-12-14",
+ "created": "2026-12-14",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -130,7 +130,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "What you pay on top of the price when you buy a home in 35 countries, ranked from 0.6–1.1% to 12–22%, with yearly property tax and sources. Chart, table and CSV.",
+   "description": "What you pay on top of the price when you buy a home in 37 countries, ranked from 0.6–1.1% to 12–22%, with yearly property tax and sources. Chart, table and CSV.",
    "schema": {
     "fields": [
      {
@@ -174,12 +174,12 @@
   },
   {
    "name": "where-foreigners-can-buy",
-   "title": "Where foreigners can and cannot buy a home: the rules in 20 countries (2026)",
+   "title": "Where foreigners can and cannot buy a home: the rules in 22 countries (2026)",
    "path": "https://realhunt.co/research/where-foreigners-can-buy.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Which of 20 countries let foreigners buy a home freely, which set conditions and which restrict it, for EU citizens, non-EU buyers and 14 nationalities.",
+   "description": "Which of 22 countries let foreigners buy a home freely, which set conditions and which restrict it, for EU citizens, non-EU buyers and 14 nationalities.",
    "schema": {
     "fields": [
      {

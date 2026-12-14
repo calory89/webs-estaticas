@@ -1,6 +1,6 @@
 Título: Casas en venta en Estonia (12, desde 29.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/estonia
-Actualizado: 2026-12-13
+Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Estonia
@@ -16,6 +16,10 @@ Lista cambiada por última vez el 13 de diciembre de 2026. Ir a las viviendas
 - [Más metros por el dineroNueva35.000 €Casa con carácter con jardín de 2.200 m² cerca del lagoPuka, Otepää134 m² · 1 dorm. · 261 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/ee-puka-house-35k-a8ow)
 
 RealHunt tiene hoy 12 casas en venta en Estonia, con precios de 29.000 € a 229.000 €. La más barata cuesta 29.000 €: [Granja estonia de 1909 en 0,6 ha en la aldea de Aidu](https://realhunt.co/es/deal/ee-poltsamaa-farmhouse-29k-l7pa), en Aidu (135 m², 2 dormitorios). El precio mediano es de 79.000 € (460 €/m²), frente a 105.000 € (923 €/m²) de las 1764 viviendas de RealHunt en 39 países.
+¿Puedes comprar aquí? Lee esto primero
+Sí. Los ciudadanos de la UE, del EEE y de los países de la OCDE compran como los estonios. Los compradores de otros países pueden comprar pisos y casas, pero necesitan permiso para comprar terrenos con 10 hectáreas o más de tierra agrícola o bosque, y los terrenos en islas pequeñas y en algunas zonas de la frontera oriental tienen restricciones.
+
+[Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Estonia
 
 Viviendas
 12
@@ -34,6 +38,12 @@ Tamaño mediano
 
 Mejor nota
 93
+
+Gastos de compra
+0.5–1.5%
+
+Compradores extranjeros
+Con límites
 
 Datos del 13 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
@@ -105,6 +115,24 @@ Lääne-Viru County | 1 | 179.000 €
 Tõrva vald | 1 | 190.000 €
 Haljala vald | 1 | 229.000 €
 
+### Gastos de compra y normas para extranjeros en Estonia
+
+Gastos de compra
+0.5–1.5%
+
+Compradores extranjeros
+Con límites
+
+Los impuestos y gastos añaden alrededor de un 0,5 a 1,5 % al precio: No hay impuesto de transmisión ni de actos jurídicos. El comprador paga los honorarios del notario por el contrato de compraventa, fijados por ley por tramos de precio, más IVA, y la tasa estatal por inscribir la propiedad en el Registro de la Propiedad; la ayuda legal es opcional, y la agencia normalmente la paga el vendedor. En la vivienda mediana de esta página (79.000 €) son de 395 € a 1.185 €, es decir, de 79.395 € a 80.185 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 200 € a 600 €; sobre 80.000 €, de 400 € a 1.200 €; sobre 150.000 €, de 750 € a 2.250 €.
+
+Impuesto anual sobre la propiedad: Solo impuesto sobre el terreno, nunca sobre los edificios. Cada municipio fija el tipo dentro de unos límites: en 2026, del 0,1% al 1,0% al año del valor fiscal del suelo residencial y del 0,1% al 0,5% para tierras agrícolas y bosque, y la subida anual tiene un tope. Un municipio puede dar una rebaja de hasta 1.000 € por el terreno bajo la vivienda del propietario.
+
+[Calculadora de gastos de compra en Estonia](https://realhunt.co/es/buying-costs/estonia) · [Todos los gastos e impuestos](https://realhunt.co/es/costs/estonia) · [Cómo comprar, paso a paso](https://realhunt.co/es/guide/estonia) · [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - En conjunto, estas viviendas puntúan más bajo en precio (60/100 de media) y más alto en cercanía a un aeropuerto (83/100).
@@ -118,6 +146,14 @@ Los precios de venta van de 29.000 € a 229.000 € entre 12 viviendas. La me
 #### ¿Cuál es la casa más barata en venta en Estonia?
 
 Granja estonia de 1909 en 0,6 ha en la aldea de Aidu, en Aidu, anunciada por 29.000 €, con 135 m² y 2 dormitorios. Su nota en RealHunt es 90.
+
+#### ¿Pueden los extranjeros comprar una casa en Estonia?
+
+Sí. Los ciudadanos de la UE, del EEE y de los países de la OCDE compran como los estonios. Los compradores de otros países pueden comprar pisos y casas, pero necesitan permiso para comprar terrenos con 10 hectáreas o más de tierra agrícola o bosque, y los terrenos en islas pequeñas y en algunas zonas de la frontera oriental tienen restricciones.
+
+#### ¿Cuáles son los gastos de compra en Estonia?
+
+Alrededor de un 0,5 a 1,5 % además del precio: No hay impuesto de transmisión ni de actos jurídicos. El comprador paga los honorarios del notario por el contrato de compraventa, fijados por ley por tramos de precio, más IVA, y la tasa estatal por inscribir la propiedad en el Registro de la Propiedad; la ayuda legal es opcional, y la agencia normalmente la paga el vendedor. En la vivienda mediana de esta página (79.000 €) son de 395 € a 1.185 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Estonia
 
@@ -138,4 +174,4 @@ Estos anuncios proceden de green-acres.es (5), green-acres.fr (4), ee.green-acre
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Estonia](https://realhunt.co/es/sitemap/estonia)
 
 ---
-Fuente: https://realhunt.co/es/homes/estonia (RealHunt, 2026-12-13). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/estonia (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.

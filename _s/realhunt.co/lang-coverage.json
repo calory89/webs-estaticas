@@ -5,46 +5,48 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "gfeature": 37,
+    "country": 32,
+    "gfeature": 38,
     "ccyBand": 23,
     "gband": 5,
-    "feature": 226,
-    "band": 69,
-    "setting": 24,
-    "beds": 34,
+    "feature": 214,
+    "band": 76,
+    "setting": 25,
+    "beds": 36,
     "area": 14,
     "combo": 50,
-    "near": 15,
+    "near": 12,
     "ptype": 13,
-    "regionBand": 54,
-    "region": 43,
+    "regionBand": 55,
+    "region": 44,
     "town": 3
    },
    "by_country": {
-    "denmark": 62,
-    "france": 62,
-    "spain": 78,
-    "united-states": 51,
-    "italy": 70,
+    "denmark": 61,
+    "france": 61,
+    "spain": 76,
+    "united-states": 50,
+    "italy": 67,
     "greece": 45,
     "poland": 26,
-    "sweden": 24,
-    "portugal": 22,
-    "canada": 26,
-    "japan": 26,
+    "sweden": 22,
+    "portugal": 19,
+    "south-africa": 25,
+    "canada": 24,
+    "japan": 23,
     "germany": 6,
     "netherlands": 4,
-    "brazil": 16,
-    "uruguay": 8,
-    "bulgaria": 9,
-    "slovenia": 10,
+    "brazil": 13,
+    "uruguay": 7,
+    "bulgaria": 7,
+    "estonia": 10,
+    "slovenia": 7,
     "switzerland": 5,
-    "colombia": 5,
-    "panama": 7,
+    "colombia": 4,
+    "panama": 4,
     "mexico": 2,
-    "romania": 3,
-    "united-kingdom": 3,
+    "romania": 1,
+    "united-kingdom": 2,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -52,120 +54,12 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 63
+    "all countries": 62
    },
    "homes": 1676,
    "homes_with_title": 1676,
    "not_published": 449,
    "not_published_sample": [
-    {
-     "path": "/homes/south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-60000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/western-cape",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/4-bedroom",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/boksburg",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-dollars-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -297,6 +191,114 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/under-200000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-80000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-100000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-80000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-100000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-150000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/chile",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/chile/under-150000",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/cheap-houses/by-the-sea-under-100000-in-canada",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/by-the-sea-under-50000-in-italy",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-italy",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-a-lake-in-sweden",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-uruguay",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-gothenburg",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-lyon",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-seville",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-italy",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-romania",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -304,40 +306,42 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 23,
+    "country": 32,
+    "ccyBand": 24,
     "gband": 5,
-    "band": 72,
-    "setting": 25,
+    "band": 79,
+    "setting": 27,
     "beds": 36,
     "area": 14,
     "ptype": 14,
-    "regionBand": 65,
-    "region": 51,
+    "regionBand": 57,
+    "region": 47,
     "town": 5
    },
    "by_country": {
     "denmark": 40,
-    "france": 43,
+    "france": 35,
     "spain": 47,
     "united-states": 27,
-    "italy": 40,
-    "greece": 20,
+    "italy": 35,
+    "greece": 18,
     "poland": 10,
     "sweden": 12,
     "portugal": 8,
+    "south-africa": 13,
     "canada": 17,
-    "japan": 13,
-    "germany": 6,
+    "japan": 12,
+    "germany": 5,
     "netherlands": 3,
     "brazil": 9,
     "uruguay": 4,
     "bulgaria": 5,
+    "estonia": 5,
     "slovenia": 4,
     "switzerland": 5,
     "colombia": 3,
     "panama": 2,
-    "mexico": 3,
+    "mexico": 2,
     "romania": 1,
     "united-kingdom": 2,
     "dominican-republic": 1,
@@ -353,74 +357,6 @@
    "homes_with_title": 1676,
    "not_published": 283,
    "not_published_sample": [
-    {
-     "path": "/homes/south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-60000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/western-cape",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/4-bedroom",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/boksburg",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-dollars-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -530,38 +466,6 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/estonia",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-50000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-80000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-100000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-150000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-40000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/under-60000",
-     "why": "buying rules of estonia not translated"
-    },
-    {
-     "path": "/homes/estonia/village-houses",
-     "why": "buying rules of estonia not translated"
-    },
-    {
      "path": "/homes/ecuador",
      "why": "buying rules of ecuador not translated"
     },
@@ -592,6 +496,106 @@
     {
      "path": "/homes/chile",
      "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/chile/under-150000",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/france/burgundy/under-100000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/correze",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/gers",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/indre-et-loire",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/limousin/under-80000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/lorraine",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/under-50000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/france/vienne/under-100000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/germany/chemnitz/under-50000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/greece/crete/under-100000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/greece/peloponnese/under-150000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/italy/apulia/under-150000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/italy/lazio/under-80000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/italy/piedmont/under-150000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/italy/sicily",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/italy/umbria/under-100000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/japan/3-bedroom",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/mexico/2-bedroom",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/mexico/apartments",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/netherlands/3-bedroom",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/panama/2-bedroom",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/portugal/under-80000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/romania/under-150000",
+     "why": "over the page budget of the language (340)"
+    },
+    {
+     "path": "/homes/spain/almeria/under-80000",
+     "why": "over the page budget of the language (340)"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -599,46 +603,48 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "gfeature": 37,
+    "country": 32,
+    "gfeature": 38,
     "ccyBand": 23,
     "gband": 5,
-    "feature": 226,
-    "band": 69,
-    "setting": 24,
-    "beds": 34,
+    "feature": 214,
+    "band": 76,
+    "setting": 25,
+    "beds": 36,
     "area": 14,
     "combo": 50,
-    "near": 15,
+    "near": 12,
     "ptype": 13,
-    "regionBand": 54,
-    "region": 43,
+    "regionBand": 55,
+    "region": 44,
     "town": 3
    },
    "by_country": {
-    "denmark": 62,
-    "france": 62,
-    "spain": 78,
-    "united-states": 51,
-    "italy": 70,
+    "denmark": 61,
+    "france": 61,
+    "spain": 76,
+    "united-states": 50,
+    "italy": 67,
     "greece": 45,
     "poland": 26,
-    "sweden": 24,
-    "portugal": 22,
-    "canada": 26,
-    "japan": 26,
+    "sweden": 22,
+    "portugal": 19,
+    "south-africa": 25,
+    "canada": 24,
+    "japan": 23,
     "germany": 6,
     "netherlands": 4,
-    "brazil": 16,
-    "uruguay": 8,
-    "bulgaria": 9,
-    "slovenia": 10,
+    "brazil": 13,
+    "uruguay": 7,
+    "bulgaria": 7,
+    "estonia": 10,
+    "slovenia": 7,
     "switzerland": 5,
-    "colombia": 5,
-    "panama": 7,
+    "colombia": 4,
+    "panama": 4,
     "mexico": 2,
-    "romania": 3,
-    "united-kingdom": 3,
+    "romania": 1,
+    "united-kingdom": 2,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -646,120 +652,12 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 63
+    "all countries": 62
    },
    "homes": 1676,
    "homes_with_title": 1676,
    "not_published": 449,
    "not_published_sample": [
-    {
-     "path": "/homes/south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-60000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/western-cape",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/4-bedroom",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/boksburg",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-dollars-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -891,6 +789,114 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/under-200000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-80000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-100000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-80000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-100000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-150000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/chile",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/chile/under-150000",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/cheap-houses/by-the-sea-under-100000-in-canada",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/by-the-sea-under-50000-in-italy",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-italy",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-a-lake-in-sweden",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-uruguay",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-gothenburg",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-lyon",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/near-seville",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-italy",
+     "why": "over the page budget of the language (640)"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-romania",
+     "why": "over the page budget of the language (640)"
     }
    ],
    "sitemap": "sitemap-fr.xml"
@@ -898,46 +904,48 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "gfeature": 37,
-    "ccyBand": 22,
+    "country": 32,
+    "gfeature": 38,
+    "ccyBand": 23,
     "gband": 5,
-    "feature": 211,
-    "band": 68,
-    "setting": 23,
+    "feature": 214,
+    "band": 69,
+    "setting": 24,
     "beds": 34,
     "area": 14,
-    "combo": 49,
-    "near": 15,
+    "combo": 50,
+    "near": 12,
     "ptype": 13,
-    "regionBand": 53,
-    "region": 43,
-    "town": 3
+    "regionBand": 50,
+    "region": 40,
+    "town": 2
    },
    "by_country": {
     "denmark": 61,
-    "france": 61,
-    "spain": 77,
-    "united-states": 50,
-    "italy": 70,
-    "greece": 45,
+    "france": 59,
+    "spain": 76,
+    "united-states": 48,
+    "italy": 63,
+    "greece": 44,
     "poland": 26,
-    "sweden": 24,
-    "portugal": 22,
-    "canada": 25,
-    "japan": 24,
-    "germany": 6,
+    "sweden": 21,
+    "portugal": 19,
+    "south-africa": 24,
+    "canada": 24,
+    "japan": 23,
+    "germany": 5,
     "netherlands": 4,
     "brazil": 13,
-    "uruguay": 8,
+    "uruguay": 5,
     "bulgaria": 7,
-    "slovenia": 8,
-    "switzerland": 5,
+    "estonia": 10,
+    "slovenia": 7,
+    "switzerland": 2,
     "colombia": 4,
-    "panama": 4,
-    "mexico": 2,
-    "romania": 2,
-    "united-kingdom": 2,
+    "panama": 3,
+    "mexico": 1,
+    "romania": 1,
+    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -945,120 +953,12 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 63
+    "all countries": 62
    },
    "homes": 1676,
    "homes_with_title": 1676,
    "not_published": 469,
    "not_published_sample": [
-    {
-     "path": "/homes/south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-60000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/western-cape",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/4-bedroom",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/boksburg",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-dollars-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -1190,6 +1090,114 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/under-200000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-80000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-100000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-80000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-100000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-150000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/chile",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/chile/under-150000",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/france/deux-sevres/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/france/poitou-charentes/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/germany/under-50000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/greece/magnesia",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/calabria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/lazio/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/piedmont",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/southern-italy/under-30000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/mexico/under-100000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/panama/under-150000",
+     "why": "over the page budget of the language (620)"
     }
    ],
    "sitemap": "sitemap-nl.xml"
@@ -1197,46 +1205,48 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "gfeature": 37,
-    "ccyBand": 22,
+    "country": 32,
+    "gfeature": 38,
+    "ccyBand": 23,
     "gband": 5,
-    "feature": 211,
-    "band": 68,
-    "setting": 23,
+    "feature": 214,
+    "band": 69,
+    "setting": 24,
     "beds": 34,
     "area": 14,
-    "combo": 49,
-    "near": 15,
+    "combo": 50,
+    "near": 12,
     "ptype": 13,
-    "regionBand": 53,
-    "region": 43,
-    "town": 3
+    "regionBand": 50,
+    "region": 40,
+    "town": 2
    },
    "by_country": {
     "denmark": 61,
-    "france": 61,
-    "spain": 77,
-    "united-states": 50,
-    "italy": 70,
-    "greece": 45,
+    "france": 59,
+    "spain": 76,
+    "united-states": 48,
+    "italy": 63,
+    "greece": 44,
     "poland": 26,
-    "sweden": 24,
-    "portugal": 22,
-    "canada": 25,
-    "japan": 24,
-    "germany": 6,
+    "sweden": 21,
+    "portugal": 19,
+    "south-africa": 24,
+    "canada": 24,
+    "japan": 23,
+    "germany": 5,
     "netherlands": 4,
     "brazil": 13,
-    "uruguay": 8,
+    "uruguay": 5,
     "bulgaria": 7,
-    "slovenia": 8,
-    "switzerland": 5,
+    "estonia": 10,
+    "slovenia": 7,
+    "switzerland": 2,
     "colombia": 4,
-    "panama": 4,
-    "mexico": 2,
-    "romania": 2,
-    "united-kingdom": 2,
+    "panama": 3,
+    "mexico": 1,
+    "romania": 1,
+    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -1244,120 +1254,12 @@
     "ireland": 1,
     "czech-republic": 1,
     "turkey": 1,
-    "all countries": 63
+    "all countries": 62
    },
    "homes": 1676,
    "homes_with_title": 1676,
    "not_published": 469,
    "not_published_sample": [
-    {
-     "path": "/homes/south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-200000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/under-60000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/in-town",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/western-cape",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/3-bedroom",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/4-bedroom",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/boksburg",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-50000",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-80000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/homes/south-africa/gauteng/under-150000",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/with-fireplace-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/new-this-week-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-south-africa",
-     "why": "a home without a title in this language, or a place without a vetted name"
-    },
-    {
-     "path": "/cheap-houses/under-50000-dollars-in-south-africa",
-     "why": "buying rules of south-africa not translated"
-    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -1489,15 +1391,123 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/under-200000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-80000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/under-100000",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-ecuador",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-80000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-100000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/under-150000",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/chile",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/chile/under-150000",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/france/deux-sevres/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/france/poitou-charentes/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/germany/under-50000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/greece/magnesia",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/calabria",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/lazio/under-150000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/piedmont",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/italy/southern-italy/under-30000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/mexico/under-100000",
+     "why": "over the page budget of the language (620)"
+    },
+    {
+     "path": "/homes/panama/under-150000",
+     "why": "over the page budget of the language (620)"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 669,
-  "spanish_pages_linked": 669
+  "english_pages_linked": 655,
+  "spanish_pages_linked": 655
  },
- "home_pages_linked": 3130,
+ "home_pages_linked": 3216,
  "failures": []
 }

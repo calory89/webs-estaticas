@@ -1,6 +1,6 @@
 Título: Viviendas en venta en Polonia (52, desde 27.127 €)
 URL: https://realhunt.co/es/homes/poland
-Actualizado: 2026-12-13
+Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Viviendas en venta en Polonia
@@ -281,4 +281,4 @@ Estos anuncios proceden de morizon.pl (31), green-acres.fr (15), green-acres.es 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Polonia](https://realhunt.co/es/sitemap/poland)
 
 ---
-Fuente: https://realhunt.co/es/homes/poland (RealHunt, 2026-12-13). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/poland (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.

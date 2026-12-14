@@ -1,6 +1,6 @@
 Título: Casas en venta en Turquía (3, desde 160.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/turkey
-Actualizado: 2026-12-13
+Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Turquía
@@ -115,4 +115,4 @@ Estos anuncios proceden de green-acres.fr (3). RealHunt no es una inmobiliaria y
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Turquía](https://realhunt.co/es/sitemap/turkey)
 
 ---
-Fuente: https://realhunt.co/es/homes/turkey (RealHunt, 2026-12-13). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/turkey (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.

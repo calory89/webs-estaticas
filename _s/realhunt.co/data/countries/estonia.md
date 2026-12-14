@@ -1,8 +1,8 @@
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 13 December 2026, RealHunt lists 12 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 12 homes is €79,000 (€460 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 14 December 2026, RealHunt lists 12 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 12 homes is €79,000 (€460 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/estonia · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/estonia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
 
 ## Key facts
@@ -15,7 +15,36 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 | Median size | 135 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 90 |
-| Date of these figures | 13 December 2026 |
+| Taxes and fees to buy | 0.5–1.5% of the price (as of 2026) |
+| Can foreigners buy? | Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted. |
+| Yearly property tax | Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home. |
+| Date of these figures | 14 December 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent.
+- Every year: Owners pay land tax to the municipality in two instalments, by 1 April and 1 October, plus utilities and upkeep; a flat in a building also pays the monthly fees of the apartment association.
+- Tax on rental income: Rental income is taxed at the flat income tax rate of 22% in 2026, for residents and non-residents alike.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://www.emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax
+- https://www.emta.ee/en/news/2026-land-tax-forecast-available-e-services-environment
+- https://www.riigiteataja.ee/en/eli/ee/523102017002/consolide
+- https://www.globalpropertyguide.com/europe/estonia/taxes-and-costs
+- https://globaltaxnews.ey.com/news/2025-2446
+- https://www.elra.eu/?p=6697
+
+## How to buy in Estonia, step by step
+
+1. **Check that you can buy.** EU, EEA and OECD citizens buy freely; buyers from other countries need permission for land with 10 hectares or more of farmland or forest.
+2. **Check the Land Register.** The Land Register is online, so check the owner, mortgages and any restrictions on the property before you agree a price.
+3. **Book a notary.** A property sale in Estonia is only valid when signed before a notary, who drafts the contract, checks the register and explains it; ask for an interpreter if you do not speak Estonian.
+4. **Sign and pay.** Buyer and seller sign at the notary, and the money is often paid through the notary's deposit account so it is released once your ownership is secured.
+5. **Ownership is registered.** The notary sends the contract to the Land Register, and you become the owner when the entry is made.
+
+Full guide: https://realhunt.co/guide/estonia
 
 ## The 12 homes, best score first
 

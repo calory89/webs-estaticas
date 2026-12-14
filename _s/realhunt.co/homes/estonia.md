@@ -1,6 +1,6 @@
 Title: Houses for sale in Estonia (12, from €29,000) · RealHunt
 URL: https://realhunt.co/homes/estonia
-Updated: 2026-12-13
+Updated: 2026-12-14
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Estonia
@@ -16,6 +16,10 @@ List last changed 13 December 2026. Jump to the homes
 - [Most space for the moneyNew€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 7 days on RealHunt](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
 
 RealHunt lists 12 houses for sale in Estonia today, priced from €29,000 to €229,000. The cheapest costs €29,000: [1909 Estonian farmhouse on 0.6 ha in Aidu village](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa), in Aidu (135 m², 2 bedrooms). The median price is €79,000 (€460/m²), against €105,000 (€923/m²) for the 1764 homes on RealHunt in 39 countries.
+Can you buy here? Read this first
+Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Estonia
 
 Homes
 12
@@ -34,6 +38,12 @@ Median size
 
 Top score
 93
+
+Buying costs
+0.5–1.5%
+
+Foreign buyers
+Some limits
 
 Data of 13 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
@@ -105,6 +115,24 @@ Lääne-Viru County | 1 | €179,000
 Tõrva vald | 1 | €190,000
 Haljala vald | 1 | €229,000
 
+### Buying costs and rules for foreigners in Estonia
+
+Buying costs
+0.5–1.5%
+
+Foreign buyers
+Some limits
+
+Taxes and fees add about 0.5 to 1.5% to the price: There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent. On the median home on this page (€79,000) that is €395 to €1,185, so €79,395 to €80,185 in all.
+
+At the same percentages: on €40,000, €200 to €600; on €80,000, €400 to €1,200; on €150,000, €750 to €2,250.
+
+Yearly property tax: Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home.
+
+[Buying-cost calculator for a home in Estonia](https://realhunt.co/buying-costs/estonia) · [All costs and taxes](https://realhunt.co/costs/estonia) · [How to buy, step by step](https://realhunt.co/guide/estonia) · [Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on price (60/100 on average) and highest on distance to an airport (83/100).
@@ -118,6 +146,14 @@ Asking prices run from €29,000 to €229,000 across 12 homes. The median is �
 #### What is the cheapest house for sale in Estonia?
 
 1909 Estonian farmhouse on 0.6 ha in Aidu village in Aidu, listed at €29,000, 135 m², 2 bedrooms. Its RealHunt score is 90.
+
+#### Can foreigners buy a house in Estonia?
+
+Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted.
+
+#### What are the buying costs in Estonia?
+
+About 0.5 to 1.5% on top of the price: There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent. On the median home on this page (€79,000) that is €395 to €1,185. General information, not tax advice.
 
 ### More searches in Estonia
 
@@ -138,4 +174,4 @@ These listings come from green-acres.es (5), green-acres.fr (4), ee.green-acres.
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Estonia](https://realhunt.co/sitemap/estonia)
 
 ---
-Source: https://realhunt.co/homes/estonia (RealHunt, 2026-12-13). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/estonia (RealHunt, 2026-12-14). Licence CC BY 4.0: quote it with a link to the page.

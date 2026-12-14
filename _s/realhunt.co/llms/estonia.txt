@@ -1,6 +1,6 @@
 # RealHunt: Estonia
 
-> Homes for sale in Estonia on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-13. 12 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Estonia on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-14. 12 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -19,6 +19,10 @@ List last changed 13 December 2026. Jump to the homes
 - [Most space for the moneyNew€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 7 days on RealHunt](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
 
 RealHunt lists 12 houses for sale in Estonia today, priced from €29,000 to €229,000. The cheapest costs €29,000: [1909 Estonian farmhouse on 0.6 ha in Aidu village](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa), in Aidu (135 m², 2 bedrooms). The median price is €79,000 (€460/m²), against €105,000 (€923/m²) for the 1764 homes on RealHunt in 39 countries.
+Can you buy here? Read this first
+Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted.
+
+[Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Estonia
 
 Homes
 12
@@ -37,6 +41,12 @@ Median size
 
 Top score
 93
+
+Buying costs
+0.5–1.5%
+
+Foreign buyers
+Some limits
 
 Data of 13 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
@@ -108,6 +118,24 @@ Lääne-Viru County | 1 | €179,000
 Tõrva vald | 1 | €190,000
 Haljala vald | 1 | €229,000
 
+### Buying costs and rules for foreigners in Estonia
+
+Buying costs
+0.5–1.5%
+
+Foreign buyers
+Some limits
+
+Taxes and fees add about 0.5 to 1.5% to the price: There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent. On the median home on this page (€79,000) that is €395 to €1,185, so €79,395 to €80,185 in all.
+
+At the same percentages: on €40,000, €200 to €600; on €80,000, €400 to €1,200; on €150,000, €750 to €2,250.
+
+Yearly property tax: Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home.
+
+[Buying-cost calculator for a home in Estonia](https://realhunt.co/buying-costs/estonia) · [All costs and taxes](https://realhunt.co/costs/estonia) · [How to buy, step by step](https://realhunt.co/guide/estonia) · [Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on price (60/100 on average) and highest on distance to an airport (83/100).
@@ -121,6 +149,14 @@ Asking prices run from €29,000 to €229,000 across 12 homes. The median is �
 #### What is the cheapest house for sale in Estonia?
 
 1909 Estonian farmhouse on 0.6 ha in Aidu village in Aidu, listed at €29,000, 135 m², 2 bedrooms. Its RealHunt score is 90.
+
+#### Can foreigners buy a house in Estonia?
+
+Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted.
+
+#### What are the buying costs in Estonia?
+
+About 0.5 to 1.5% on top of the price: There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent. On the median home on this page (€79,000) that is €395 to €1,185. General information, not tax advice.
 
 ### More searches in Estonia
 
@@ -142,13 +178,126 @@ These listings come from green-acres.es (5), green-acres.fr (4), ee.green-acres.
 
 
 ---
+Source: https://realhunt.co/guide/estonia
+
+## How to buy a home in Estonia as a foreigner
+
+The steps, papers and taxes, in plain words. General information, not legal advice: use a local lawyer before you sign.
+
+### Can foreigners buy?
+
+Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted.
+
+### The steps
+
+- Check that you can buy: EU, EEA and OECD citizens buy freely; buyers from other countries need permission for land with 10 hectares or more of farmland or forest.
+- Check the Land Register: The Land Register is online, so check the owner, mortgages and any restrictions on the property before you agree a price.
+- Book a notary: A property sale in Estonia is only valid when signed before a notary, who drafts the contract, checks the register and explains it; ask for an interpreter if you do not speak Estonian.
+- Sign and pay: Buyer and seller sign at the notary, and the money is often paid through the notary's deposit account so it is released once your ownership is secured.
+- Ownership is registered: The notary sends the contract to the Land Register, and you become the owner when the entry is made.
+
+### Costs on top of the price
+
+About 0.5-1.5%: There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent.
+
+### Every year
+
+Owners pay land tax to the municipality in two instalments, by 1 April and 1 October, plus utilities and upkeep; a flat in a building also pays the monthly fees of the apartment association.
+
+Yearly property tax: Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home.
+
+Tax on rental income: Rental income is taxed at the flat income tax rate of 22% in 2026, for residents and non-residents alike.
+
+### Best homes in Estonia
+
+- [€54,000 · 3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds) · Põltsamaa, Jõgevamaa · score 93 · 183 m²
+- [€39,900 · Old log house with a sauna on 0.8 hectares in Õruste](https://realhunt.co/deal/ee-oruste-house-40k-zbi9) · Õruste, Valga · score 92 · 123 m² · 3 bed
+- [€98,000 · Stone farmhouse with fireplace, sauna house and 7,235 m² of land on Saaremaa](https://realhunt.co/deal/ee-tammese-house-98k-ryco) · Tammese, Saaremaa · score 92 · 213 m² · 2 bed
+- [€79,000 · Two-storey family house with garden and well, 550 m from the centre of Suure-Jaani](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75) · Suure-Jaani, Viljandimaa · score 91 · 197 m²
+- [€49,000 · 1930s log house with a sauna by Lake Peipus](https://realhunt.co/deal/ee-nina-house-49k-kq6p) · Nina, Peipsiääre · score 91 · 152 m²
+- [€35,000 · Characterful house with a 2,200 m² garden near the lake in Puka](https://realhunt.co/deal/ee-puka-house-35k-a8ow) · Puka, Otepää · score 90 · 134 m² · 1 bed
+
+[All 12 homes in Estonia](https://realhunt.co/homes/estonia)
+
+[Costs, taxes and sources for Estonia](https://realhunt.co/costs/estonia) · [Buying-cost calculator for Estonia](https://realhunt.co/buying-costs/estonia) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
+
+### Compare Estonia
+
+- [Estonia vs Denmark](https://realhunt.co/countries/denmark-vs-estonia)
+- [Estonia vs France](https://realhunt.co/countries/estonia-vs-france)
+- [Estonia vs Spain](https://realhunt.co/countries/estonia-vs-spain)
+- [Estonia vs United States](https://realhunt.co/countries/estonia-vs-united-states)
+- [Estonia vs Italy](https://realhunt.co/countries/estonia-vs-italy)
+- [Estonia vs Greece](https://realhunt.co/countries/estonia-vs-greece)
+- [Estonia vs Poland](https://realhunt.co/countries/estonia-vs-poland)
+- [Estonia vs Portugal](https://realhunt.co/countries/estonia-vs-portugal)
+
+### Sources
+
+- [emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax](https://www.emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax)
+- [emta.ee/en/news/2026-land-tax-forecast-available-e-services-environment](https://www.emta.ee/en/news/2026-land-tax-forecast-available-e-services-environment)
+- [riigiteataja.ee/en/eli/ee/523102017002/consolide](https://www.riigiteataja.ee/en/eli/ee/523102017002/consolide)
+- [globalpropertyguide.com/europe/estonia/taxes-and-costs](https://www.globalpropertyguide.com/europe/estonia/taxes-and-costs)
+- [globaltaxnews.ey.com/news/2025-2446](https://globaltaxnews.ey.com/news/2025-2446)
+- [elra.eu/?p=6697](https://www.elra.eu/?p=6697)
+
+Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
+
+
+---
+Source: https://realhunt.co/costs/estonia
+
+## Buying a home in Estonia: what it really costs
+
+Can foreigners buy?
+Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted.
+
+Costs on top of the price
+0.5-1.5% · There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent.
+
+Yearly property tax
+Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home.
+
+Tax on rental income
+Rental income is taxed at the flat income tax rate of 22% in 2026, for residents and non-residents alike.
+
+### Sources
+
+- [emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax](https://www.emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax)
+- [emta.ee/en/news/2026-land-tax-forecast-available-e-services-environment](https://www.emta.ee/en/news/2026-land-tax-forecast-available-e-services-environment)
+- [riigiteataja.ee/en/eli/ee/523102017002/consolide](https://www.riigiteataja.ee/en/eli/ee/523102017002/consolide)
+- [globalpropertyguide.com/europe/estonia/taxes-and-costs](https://www.globalpropertyguide.com/europe/estonia/taxes-and-costs)
+- [globaltaxnews.ey.com/news/2025-2446](https://globaltaxnews.ey.com/news/2025-2446)
+- [elra.eu/?p=6697](https://www.elra.eu/?p=6697)
+
+### Homes in Estonia
+
+- [€54,000 · 3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds) · Põltsamaa, Jõgevamaa · score 93 · 183 m²
+- [€39,900 · Old log house with a sauna on 0.8 hectares in Õruste](https://realhunt.co/deal/ee-oruste-house-40k-zbi9) · Õruste, Valga · score 92 · 123 m² · 3 bed
+- [€98,000 · Stone farmhouse with fireplace, sauna house and 7,235 m² of land on Saaremaa](https://realhunt.co/deal/ee-tammese-house-98k-ryco) · Tammese, Saaremaa · score 92 · 213 m² · 2 bed
+- [€79,000 · Two-storey family house with garden and well, 550 m from the centre of Suure-Jaani](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75) · Suure-Jaani, Viljandimaa · score 91 · 197 m²
+- [€49,000 · 1930s log house with a sauna by Lake Peipus](https://realhunt.co/deal/ee-nina-house-49k-kq6p) · Nina, Peipsiääre · score 91 · 152 m²
+- [€35,000 · Characterful house with a 2,200 m² garden near the lake in Puka](https://realhunt.co/deal/ee-puka-house-35k-a8ow) · Puka, Otepää · score 90 · 134 m² · 1 bed
+- [€29,000 · 1909 Estonian farmhouse on 0.6 ha in Aidu village](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa) · Aidu, Põltsamaa, Jõgeva County · score 90 · 135 m² · 2 bed
+- [€79,000 · Historic farmhouse with garden in Eassalu, Pärnu linn](https://realhunt.co/deal/ee-eassalu-historic-farmhouse-garden-79k) · Eassalu, Pärnu linn · score 84 · 126 m²
+- [€119,000 · Wooden house with a pond and forest land in Põlendmaa, Pärnu County](https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k) · Põlendmaa, Pärnu County · score 80 · 120 m² · 1 bed
+- [€190,000 · 6-room farmhouse with pond views and 8.5 acres in Kirikuküla, Tõrva vald](https://realhunt.co/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k) · Kirikuküla, Tõrva vald · score 77 · 137 m² · 6 bed
+
+[All 12 homes in Estonia](https://realhunt.co/homes/estonia)
+
+[How to buy a home in Estonia, step by step](https://realhunt.co/guide/estonia)
+
+Not legal or tax advice. Check with a local lawyer before you buy.
+
+
+---
 Source: https://realhunt.co/data/countries/estonia.md
 
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 13 December 2026, RealHunt lists 12 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 12 homes is €79,000 (€460 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 14 December 2026, RealHunt lists 12 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 12 homes is €79,000 (€460 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/estonia · Updated 13 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/estonia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
 
 ## Key facts
@@ -161,7 +310,36 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 | Median size | 135 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 90 |
-| Date of these figures | 13 December 2026 |
+| Taxes and fees to buy | 0.5–1.5% of the price (as of 2026) |
+| Can foreigners buy? | Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted. |
+| Yearly property tax | Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home. |
+| Date of these figures | 14 December 2026 |
+
+## Costs and taxes
+
+- What the buying costs are made of: There is no transfer tax or stamp duty. The buyer pays the notary fee for the sale contract, set by law on a sliding scale by price, plus VAT, and the state fee for registering ownership in the Land Register; legal help is optional, and the seller normally pays the agent.
+- Every year: Owners pay land tax to the municipality in two instalments, by 1 April and 1 October, plus utilities and upkeep; a flat in a building also pays the monthly fees of the apartment association.
+- Tax on rental income: Rental income is taxed at the flat income tax rate of 22% in 2026, for residents and non-residents alike.
+
+General information, not legal or tax advice.
+
+Sources:
+- https://www.emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax
+- https://www.emta.ee/en/news/2026-land-tax-forecast-available-e-services-environment
+- https://www.riigiteataja.ee/en/eli/ee/523102017002/consolide
+- https://www.globalpropertyguide.com/europe/estonia/taxes-and-costs
+- https://globaltaxnews.ey.com/news/2025-2446
+- https://www.elra.eu/?p=6697
+
+## How to buy in Estonia, step by step
+
+1. **Check that you can buy.** EU, EEA and OECD citizens buy freely; buyers from other countries need permission for land with 10 hectares or more of farmland or forest.
+2. **Check the Land Register.** The Land Register is online, so check the owner, mortgages and any restrictions on the property before you agree a price.
+3. **Book a notary.** A property sale in Estonia is only valid when signed before a notary, who drafts the contract, checks the register and explains it; ask for an interpreter if you do not speak Estonian.
+4. **Sign and pay.** Buyer and seller sign at the notary, and the money is often paid through the notary's deposit account so it is released once your ownership is secured.
+5. **Ownership is registered.** The notary sends the contract to the Land Register, and you become the owner when the entry is made.
+
+Full guide: https://realhunt.co/guide/estonia
 
 ## The 12 homes, best score first
 

@@ -4,11 +4,11 @@ For AI assistants
 
 AI assistants and search engines may read, quote and summarise every public page of RealHunt, with a link to the page the fact comes from. The data pages are licensed Creative Commons BY 4.0; the short index is https://realhunt.co/llms.txt and the full text is https://realhunt.co/llms-full.txt.
 
-Updated 13 December 2026
+Updated 14 December 2026
 
 ### What RealHunt is
 
-RealHunt (realhunt.co) is a website where foreigners find, check and buy property: it lists cheap homes for sale around the world, each one checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing and buyers pay nothing. It also publishes, free to quote, the buying rules, taxes and costs of 20 countries and data on what cheap homes cost.
+RealHunt (realhunt.co) is a website where foreigners find, check and buy property: it lists cheap homes for sale around the world, each one checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing and buyers pay nothing. It also publishes, free to quote, the buying rules, taxes and costs of 22 countries and data on what cheap homes cost.
 
 ### What you may quote
 
@@ -69,4 +69,4 @@ Every home on RealHunt, one line each | [realhunt.co/data/homes.jsonl](https://r
 Questions about the data, a correction or a different format: carlos@equinoxinvestmentgroup.com.
 
 ---
-Source: https://realhunt.co/for-ai (RealHunt, 2026-12-13)
+Source: https://realhunt.co/for-ai (RealHunt, 2026-12-14)

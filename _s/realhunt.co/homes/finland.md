@@ -1,6 +1,6 @@
 Title: Houses for sale in Finland (5, from €49,000) · RealHunt
 URL: https://realhunt.co/homes/finland
-Updated: 2026-12-13
+Updated: 2026-12-14
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Finland
@@ -138,4 +138,4 @@ These listings come from green-acres.fr (5). RealHunt is not an estate agent and
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Finland](https://realhunt.co/sitemap/finland)
 
 ---
-Source: https://realhunt.co/homes/finland (RealHunt, 2026-12-13). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/finland (RealHunt, 2026-12-14). Licence CC BY 4.0: quote it with a link to the page.

@@ -1,6 +1,6 @@
 Title: Homes for sale in Poland (52, from €27,127) · RealHunt
 URL: https://realhunt.co/homes/poland
-Updated: 2026-12-13
+Updated: 2026-12-14
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Homes for sale in Poland
@@ -281,4 +281,4 @@ These listings come from morizon.pl (31), green-acres.fr (15), green-acres.es (6
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Poland](https://realhunt.co/sitemap/poland)
 
 ---
-Source: https://realhunt.co/homes/poland (RealHunt, 2026-12-13). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/poland (RealHunt, 2026-12-14). Licence CC BY 4.0: quote it with a link to the page.

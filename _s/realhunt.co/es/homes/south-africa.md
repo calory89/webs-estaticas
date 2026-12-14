@@ -1,6 +1,6 @@
 Título: Casas en venta en Sudáfrica (31, desde 35.305 €) · RealHunt
 URL: https://realhunt.co/es/homes/south-africa
-Actualizado: 2026-12-13
+Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Sudáfrica
@@ -34,6 +34,12 @@ Tamaño mediano
 
 Mejor nota
 95
+
+Gastos de compra
+3–9%
+
+Compradores extranjeros
+Compra libre
 
 Datos del 13 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
@@ -139,6 +145,26 @@ North West | 2 | 158.497 €
 [Western Cape](https://realhunt.co/es/homes/south-africa/western-cape) | 3 | 158.550 €
 Eastern Cape | 2 | 227.255 €
 
+### Gastos de compra y normas para extranjeros en Sudáfrica
+
+Gastos de compra
+3–9%
+
+Compradores extranjeros
+Compra libre
+
+¿Pueden comprar los extranjeros? Sí. Los extranjeros, también los no residentes, pueden comprar y tener viviendas en plena propiedad en Sudáfrica en las mismas condiciones que los ciudadanos. Tener una casa no da derecho a vivir allí, y un no residente suele conseguir como mucho el 50% del precio en préstamo de un banco sudafricano, así que al menos la mitad tiene que venir de dinero traído del extranjero.
+
+Los impuestos y gastos añaden alrededor de un 3 a 9 % al precio: Impuesto de transmisión (transfer duty) que el comprador paga a SARS por tramos: 0% hasta R1.210.000, el 3% del valor por encima de R1.210.000 hasta R1.663.800, y luego sube por tramos hasta el 13% del valor por encima de R13.310.000; honorarios del abogado de traspaso (conveyancer) más IVA; tasas de inscripción en el Registro de la Propiedad (Deeds Office); gastos de la hipoteca si pides préstamo. Por debajo de R1.210.000 no hay impuesto de transmisión, así que el coste es sobre todo de abogados. En la vivienda mediana de esta página (85.423 €) son de 2.563 € a 7.688 €, es decir, de 87.986 € a 93.111 € en total.
+
+Con los mismos porcentajes: sobre 40.000 €, de 1.200 € a 3.600 €; sobre 80.000 €, de 2.400 € a 7.200 €; sobre 150.000 €, de 4.500 € a 13.500 €.
+
+Impuesto anual sobre la propiedad: Impuesto municipal sobre la propiedad (property rates), que cada municipio fija cada año como un tipo sobre la valoración municipal de la casa. Por ley, los primeros R15.000 del valor de mercado de una vivienda no tributan, y muchos municipios eximen más.
+
+[Calculadora de gastos de compra en Sudáfrica](https://realhunt.co/es/buying-costs/south-africa) · [Todos los gastos e impuestos](https://realhunt.co/es/costs/south-africa) · [Cómo comprar, paso a paso](https://realhunt.co/es/guide/south-africa) · [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · [Gastos anuales de mantener una casa](https://realhunt.co/es/tools/home-running-costs)
+
+Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
+
 ### En qué fijarse antes de comprar
 
 - En conjunto, estas viviendas puntúan más bajo en precio (54/100 de media) y más alto en cercanía a un aeropuerto (87/100).
@@ -152,6 +178,14 @@ Los precios de venta van de 35.305 € a 227.255 € entre 31 viviendas. La me
 #### ¿Cuál es la casa más barata en venta en Sudáfrica?
 
 Casa de 3 dormitorios con piscina, paneles solares y despacho en casa en Carletonville, en Carletonville, anunciada por 35.305 €, con 395 m² y 3 dormitorios. Su nota en RealHunt es 92.
+
+#### ¿Pueden los extranjeros comprar una casa en Sudáfrica?
+
+Sí. Los extranjeros, también los no residentes, pueden comprar y tener viviendas en plena propiedad en Sudáfrica en las mismas condiciones que los ciudadanos. Tener una casa no da derecho a vivir allí, y un no residente suele conseguir como mucho el 50% del precio en préstamo de un banco sudafricano, así que al menos la mitad tiene que venir de dinero traído del extranjero.
+
+#### ¿Cuáles son los gastos de compra en Sudáfrica?
+
+Alrededor de un 3 a 9 % además del precio: Impuesto de transmisión (transfer duty) que el comprador paga a SARS por tramos: 0% hasta R1.210.000, el 3% del valor por encima de R1.210.000 hasta R1.663.800, y luego sube por tramos hasta el 13% del valor por encima de R13.310.000; honorarios del abogado de traspaso (conveyancer) más IVA; tasas de inscripción en el Registro de la Propiedad (Deeds Office); gastos de la hipoteca si pides préstamo. Por debajo de R1.210.000 no hay impuesto de transmisión, así que el coste es sobre todo de abogados. En la vivienda mediana de esta página (85.423 €) son de 2.563 € a 7.688 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Sudáfrica?
 
@@ -186,4 +220,4 @@ Estos anuncios proceden de green-acres.es (16), green-acres.fr (11), za.green-ac
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Sudáfrica](https://realhunt.co/es/sitemap/south-africa)
 
 ---
-Fuente: https://realhunt.co/es/homes/south-africa (RealHunt, 2026-12-13). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/south-africa (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.

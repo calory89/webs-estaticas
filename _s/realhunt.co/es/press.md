@@ -2,9 +2,9 @@ Prensa
 
 ## RealHunt para periodistas: datos, cifras, logotipos y contacto
 
-RealHunt (realhunt.co) es una web donde los extranjeros encuentran, comprueban y compran vivienda: reúne casas baratas en venta en todo el mundo, cada una revisada por una persona y puntuada de 70 a 98 frente a todas las demás de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original y los compradores no pagan nada. También publica, con permiso para citarlos, las normas de compra, los impuestos y los gastos de 20 países y datos sobre lo que cuestan las casas baratas.
+RealHunt (realhunt.co) es una web donde los extranjeros encuentran, comprueban y compran vivienda: reúne casas baratas en venta en todo el mundo, cada una revisada por una persona y puntuada de 70 a 98 frente a todas las demás de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original y los compradores no pagan nada. También publica, con permiso para citarlos, las normas de compra, los impuestos y los gastos de 22 países y datos sobre lo que cuestan las casas baratas.
 
-Cifras actualizadas el 13 de diciembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
+Cifras actualizadas el 14 de diciembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt en cifras
 
@@ -16,7 +16,7 @@ Cifras actualizadas el 13 de diciembre de 2026 · Contacto de prensa: carlos@equ
 - 70–98rango de notas hoy (escala de 70 a 98)
 - 1.318casas añadidas en los últimos 30 días
 - 77portales y agencias de los que salen las casas
-- 280respuestas a «¿puedo comprar allí?» (14 nacionalidades, 20 países)
+- 308respuestas a «¿puedo comprar allí?» (14 nacionalidades, 22 países)
 
 Calculadas con las casas de la web cada vez que se actualiza. Precios de salida en euros.
 
@@ -25,7 +25,7 @@ Calculadas con las casas de la web cada vez que se actualiza. Precios de salida 
 - [Precio de salida mediano de una casa barata, por país (2026)](https://realhunt.co/es/research/prices). Precio mediano por m² más bajo: Sudáfrica, 329 €.
 - [Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)](https://realhunt.co/es/research/what-your-budget-buys). Con 50.001 a 100.000 € se compra una mediana de 280 m² en Sudáfrica y de 34 m² en Suiza.
 - [Gastos de compra de una vivienda por país: impuestos y gastos además del precio (2026)](https://realhunt.co/es/research/buying-costs-by-country). Del 0,6–1,1% en Georgia al 12–22% en el norte de Chipre.
-- [Dónde puede y dónde no puede comprar casa un extranjero: las normas de 20 países (2026)](https://realhunt.co/es/research/where-foreigners-can-buy). Libre para cualquier nacionalidad en 12 de 20 países; restringido en Canadá, Dinamarca y Suiza.
+- [Dónde puede y dónde no puede comprar casa un extranjero: las normas de 22 países (2026)](https://realhunt.co/es/research/where-foreigners-can-buy). Libre para cualquier nacionalidad en 14 de 22 países; restringido en Canadá, Dinamarca y Suiza.
 - [Las regiones con mejor nota para comprar una casa barata (2026)](https://realhunt.co/es/research/best-scored-regions). Nota mediana más alta: Santa Cruz de la Sierra, Bolivia (93).
 - [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 198 casas de 50.000 € o menos; la mayoría en Dinamarca (60).
 - [Cuántos años de sueldo neto medio cuesta una casa barata, país por país (2026)](https://realhunt.co/es/research/years-of-salary). 1,5 años de sueldo neto en Alemania, 8 en los Países Bajos.
@@ -69,4 +69,4 @@ Prensa, peticiones de datos y entrevistas: carlos@equinoxinvestmentgroup.com. Re
 Escribir al contacto de prensa[Todos los datos](https://realhunt.co/es/research)[Insignias y widgets](https://realhunt.co/es/embed)
 
 ---
-Fuente: https://realhunt.co/es/press (RealHunt, 2026-12-13)
+Fuente: https://realhunt.co/es/press (RealHunt, 2026-12-14)

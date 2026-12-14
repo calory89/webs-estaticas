@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 8262,
-  "indexable": 7393,
+  "pages": 8408,
+  "indexable": 7539,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,11 +17,11 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 7374,
+  "pages_with_hreflang": 7520,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 7179,
+  "with_lastmod": 7256,
   "redirects": 3144,
   "moved_stubs": 500
  },
@@ -94,16 +94,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 876,
+   "median_words": 900,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/buying-costs/*": {
-   "pages": 27,
-   "indexable": 27,
+   "pages": 29,
+   "indexable": 29,
    "noindex": 0,
-   "median_words": 826,
+   "median_words": 835,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -112,16 +112,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 2555,
+   "median_words": 2809,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/can-i-buy/*": {
-   "pages": 268,
-   "indexable": 268,
+   "pages": 296,
+   "indexable": 296,
    "noindex": 0,
-   "median_words": 838,
+   "median_words": 850,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -166,16 +166,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 252,
+   "median_words": 269,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/costs/*": {
-   "pages": 27,
-   "indexable": 27,
+   "pages": 29,
+   "indexable": 29,
    "noindex": 0,
-   "median_words": 457,
+   "median_words": 461,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -184,16 +184,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1188,
+   "median_words": 1477,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/countries/*": {
-   "pages": 171,
-   "indexable": 171,
+   "pages": 210,
+   "indexable": 210,
    "noindex": 0,
-   "median_words": 492,
+   "median_words": 502,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -202,7 +202,7 @@
    "pages": 1764,
    "indexable": 1764,
    "noindex": 0,
-   "median_words": 1575,
+   "median_words": 1578,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -319,16 +319,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 993,
+   "median_words": 1021,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/buying-costs/*": {
-   "pages": 27,
-   "indexable": 27,
+   "pages": 29,
+   "indexable": 29,
    "noindex": 0,
-   "median_words": 896,
+   "median_words": 903,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -337,16 +337,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 2672,
+   "median_words": 2924,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/can-i-buy/*": {
-   "pages": 268,
-   "indexable": 268,
+   "pages": 296,
+   "indexable": 296,
    "noindex": 0,
-   "median_words": 940,
+   "median_words": 955,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -391,16 +391,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 204,
+   "median_words": 216,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/costs/*": {
-   "pages": 27,
-   "indexable": 27,
+   "pages": 29,
+   "indexable": 29,
    "noindex": 0,
-   "median_words": 513,
+   "median_words": 523,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -409,16 +409,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1227,
+   "median_words": 1479,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/countries/*": {
-   "pages": 171,
-   "indexable": 171,
+   "pages": 210,
+   "indexable": 210,
    "noindex": 0,
-   "median_words": 564,
+   "median_words": 575,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -427,7 +427,7 @@
    "pages": 1764,
    "indexable": 1764,
    "noindex": 0,
-   "median_words": 1537,
+   "median_words": 1541,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -472,14 +472,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 255,
+   "median_words": 273,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/guide/*": {
-   "pages": 23,
-   "indexable": 23,
+   "pages": 25,
+   "indexable": 25,
    "noindex": 0,
    "median_words": 816,
    "title_over_60": 0,
@@ -517,7 +517,7 @@
    "pages": 638,
    "indexable": 638,
    "noindex": 0,
-   "median_words": 1829,
+   "median_words": 1834,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -652,7 +652,7 @@
    "pages": 49,
    "indexable": 45,
    "noindex": 4,
-   "median_words": 633,
+   "median_words": 647,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -769,14 +769,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 247,
+   "median_words": 266,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/guide/*": {
-   "pages": 23,
-   "indexable": 23,
+   "pages": 25,
+   "indexable": 25,
    "noindex": 0,
    "median_words": 743,
    "title_over_60": 0,
@@ -796,7 +796,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 185,
+   "median_words": 188,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -814,7 +814,7 @@
    "pages": 54,
    "indexable": 39,
    "noindex": 15,
-   "median_words": 1903,
+   "median_words": 1909,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -823,7 +823,7 @@
    "pages": 638,
    "indexable": 638,
    "noindex": 0,
-   "median_words": 1592,
+   "median_words": 1598,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 7391,
+   "pages with JSON-LD changed": 7537,
    "RealEstateListing: availability left out (advert not confirmed)": 842,
    "Article: image added from the share card": 52
   },
@@ -1208,7 +1208,7 @@
   ]
  },
  "spanish": {
-  "twins": 1763,
+  "twins": 1834,
   "groups": {
    "homes": {
     "pages": 1764,
@@ -1221,24 +1221,24 @@
    "places": {
     "pages": 1194,
     "twins": 1194,
-    "words": 1053771,
+    "words": 1056422,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3564,
+    "words": 3566,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.02
+    "spanish_pct": 85.03
    },
    "content": {
-    "pages": 609,
-    "twins": 607,
-    "words": 499350,
+    "pages": 682,
+    "twins": 680,
+    "words": 559193,
     "english": 88,
-    "by_hand": 44,
+    "by_hand": 46,
     "spanish_pct": 99.98
    },
    "top": {
@@ -1252,17 +1252,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 8262,
-   "indexable": 7393,
+   "checked": 8408,
+   "indexable": 7539,
    "max_depth": 3,
-   "titles_changed_since_last_build": 0,
-   "external_link_hosts": 334,
+   "titles_changed_since_last_build": 5,
+   "external_link_hosts": 340,
    "click_handler_instead_of_link": 2338,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 21,
+   "keyword_stuffing": 22,
    "year_in_title": 2,
    "html_over_300kb": 1,
-   "near_identical_pages": 580,
+   "near_identical_pages": 637,
    "fixed_here": 12,
    "links_pointed_past_a_redirect": 12
   },
@@ -1322,7 +1322,7 @@
     "/es/homes/france/page/8: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/greece/page/3: \"dormitorios con jardín\" 13 times, 9% of the words",
     "/es/research/property-portals: \"green acres\" 44 times, 6% of the words",
-    "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 19 times, 9% of the words",
+    "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 21 times, 9% of the words",
     "/homes/denmark/page/12: \"bedroom house\" 30 times, 16% of the words",
     "/homes/denmark/page/13: \"bedroom house\" 26 times, 14% of the words",
     "/homes/denmark/page/14: \"bedroom house\" 26 times, 15% of the words",
@@ -1335,7 +1335,8 @@
     "/homes/france/page/8: \"house with garden\" 11 times, 9% of the words",
     "/homes/greece/page/2: \"house with garden\" 13 times, 10% of the words",
     "/homes/greece/page/3: \"house with garden\" 10 times, 8% of the words",
-    "/research/property-portals: \"green acres\" 44 times, 7% of the words"
+    "/research/property-portals: \"green acres\" 44 times, 7% of the words",
+    "/tools/residency-by-buying-a-home: \"home gives\" 19 times, 6% of the words"
    ],
    "year_in_title": [
     "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
@@ -1350,6 +1351,7 @@
     "/can-i-buy/british-in-canada ~ /can-i-buy/irish-in-canada (95%)",
     "/can-i-buy/british-in-canada ~ /can-i-buy/swedish-in-canada (92%)",
     "/can-i-buy/british-in-greece ~ /can-i-buy/canadian-in-greece (92%)",
+    "/can-i-buy/british-in-south-africa ~ /can-i-buy/french-in-south-africa (92%)",
     "/can-i-buy/british-in-sweden ~ /can-i-buy/canadian-in-sweden (92%)",
     "/can-i-buy/british-in-switzerland ~ /can-i-buy/canadian-in-switzerland (94%)",
     "/can-i-buy/british-in-united-states ~ /can-i-buy/dutch-in-united-states (92%)",
@@ -1384,14 +1386,13 @@
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/dutch-in-dominican-republic (97%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/french-in-dominican-republic (94%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
-    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (97%)",
-    "... 540 more"
+    "... 597 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 190,
-   "2": 5378,
+   "2": 5524,
    "3": 1823
   },
   "noindex": {
@@ -1408,7 +1409,7 @@
     "realhunt.co"
    ],
    "frames": [],
-   "link_hosts": 334
+   "link_hosts": 340
   },
   "perf": {
    "goal": "The main photo (or the first text of a list) is on screen in under 2.5 seconds on a phone with a 4G connection, on home pages and on listing pages. Layout shift under 0.1. Measured with seo/tech/measure.cjs (Chrome, 1.6 Mbit/s, 150 ms latency, 4x slower processor).",
@@ -1420,7 +1421,7 @@
      "jsonld_kb": 5.8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
-     "route_js_kb": 403.8,
+     "route_js_kb": 405.8,
      "requests_in_html": 16,
      "high_priority_images": 2,
      "eager_images": 2,
@@ -1434,7 +1435,7 @@
      "jsonld_kb": 4.5,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
-     "route_js_kb": 403.8,
+     "route_js_kb": 405.8,
      "requests_in_html": 15,
      "high_priority_images": 1,
      "eager_images": 1,
@@ -1448,7 +1449,7 @@
      "jsonld_kb": 8,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
-     "route_js_kb": 403.8,
+     "route_js_kb": 405.8,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1458,11 +1459,11 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 19.4,
-     "html_raw_kb": 83.2,
+     "html_raw_kb": 83.3,
      "jsonld_kb": 4.7,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
-     "route_js_kb": 403.8,
+     "route_js_kb": 405.8,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
@@ -1476,7 +1477,7 @@
      "jsonld_kb": 1.4,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
-     "route_js_kb": 457.4,
+     "route_js_kb": 459.4,
      "requests_in_html": 17,
      "high_priority_images": 0,
      "eager_images": 0,
@@ -1487,8 +1488,8 @@
    "sizes": {
     "other": {
      "limit_kb": 100,
-     "pages": 2319,
-     "over": 7,
+     "pages": 2465,
+     "over": 9,
      "biggest": [
       {
        "path": "/es/sitemap/homes",
@@ -1499,23 +1500,23 @@
        "kb": 278.6
       },
       {
+       "path": "/es/research/country-facts",
+       "kb": 129.4
+      },
+      {
        "path": "/es/rentals/copenhagen",
        "kb": 129.1
       },
       {
        "path": "/rentals/copenhagen",
        "kb": 128.2
-      },
-      {
-       "path": "/es/research/country-facts",
-       "kb": 127.1
       }
      ]
     },
     "listing": {
      "limit_kb": 100,
      "pages": 2916,
-     "over": 709,
+     "over": 712,
      "biggest": [
       {
        "path": "/es/cheap-houses",
@@ -1523,7 +1524,7 @@
       },
       {
        "path": "/es/homes/denmark",
-       "kb": 153.1
+       "kb": 153
       },
       {
        "path": "/es/homes/greece",
@@ -1535,33 +1536,33 @@
       },
       {
        "path": "/es/homes/france/under-100000",
-       "kb": 150.4
+       "kb": 150.3
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 661,
+     "over": 666,
      "biggest": [
       {
-       "path": "/ru/homes/france",
-       "kb": 131.9
+       "path": "/ru/homes/denmark",
+       "kb": 131.4
       },
       {
-       "path": "/ru/homes/denmark",
-       "kb": 131.3
+       "path": "/ru/homes/france",
+       "kb": 131.4
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 126.7
+       "kb": 126.3
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 125.8
+       "kb": 125.9
       },
       {
-       "path": "/ru/cheap-houses/under-100000-dollars-in-france",
+       "path": "/ru/homes/greece",
        "kb": 125.7
       }
      ]
@@ -1602,11 +1603,11 @@
   "sitemap-countries.xml": 548,
   "sitemap-prices.xml": 130,
   "sitemap-cheap-houses.xml": 515,
-  "sitemap-guides.xml": 61,
-  "sitemap-costs.xml": 56,
+  "sitemap-guides.xml": 63,
+  "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 49,
-  "sitemap-can-i-buy.xml": 269,
-  "sitemap-compare.xml": 172,
+  "sitemap-can-i-buy.xml": 297,
+  "sitemap-compare.xml": 211,
   "sitemap-homes-argentina.xml": 2,
   "sitemap-homes-austria.xml": 2,
   "sitemap-homes-belgium.xml": 2,
@@ -1667,11 +1668,11 @@
   "sitemap-es-countries.xml": 548,
   "sitemap-es-prices.xml": 130,
   "sitemap-es-cheap-houses.xml": 515,
-  "sitemap-es-guides.xml": 61,
-  "sitemap-es-costs.xml": 56,
+  "sitemap-es-guides.xml": 63,
+  "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 47,
-  "sitemap-es-can-i-buy.xml": 269,
-  "sitemap-es-compare.xml": 172,
+  "sitemap-es-can-i-buy.xml": 297,
+  "sitemap-es-compare.xml": 211,
   "sitemap-es-homes-argentina.xml": 2,
   "sitemap-es-homes-austria.xml": 2,
   "sitemap-es-homes-belgium.xml": 2,

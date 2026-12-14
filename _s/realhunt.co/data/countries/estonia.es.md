@@ -1,8 +1,8 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 13 de diciembre de 2026, RealHunt publica 12 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 12 casas es de 79.000 € (460 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
+A 14 de diciembre de 2026, RealHunt publica 12 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 12 casas es de 79.000 € (460 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
 
 ## Datos clave
@@ -15,7 +15,36 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 | Superficie mediana | 135 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
-| Fecha de estas cifras | 13 de diciembre de 2026 |
+| Impuestos y gastos de compra | 0,5–1,5% del precio (cifras de 2026) |
+| ¿Puede comprar un extranjero? | Sí. Los ciudadanos de la UE, del EEE y de los países de la OCDE compran como los estonios. Los compradores de otros países pueden comprar pisos y casas, pero necesitan permiso para comprar terrenos con 10 hectáreas o más de tierra agrícola o bosque, y los terrenos en islas pequeñas y en algunas zonas de la frontera oriental tienen restricciones. |
+| Impuesto anual sobre la vivienda | Solo impuesto sobre el terreno, nunca sobre los edificios. Cada municipio fija el tipo dentro de unos límites: en 2026, del 0,1% al 1,0% al año del valor fiscal del suelo residencial y del 0,1% al 0,5% para tierras agrícolas y bosque, y la subida anual tiene un tope. Un municipio puede dar una rebaja de hasta 1.000 € por el terreno bajo la vivienda del propietario. |
+| Fecha de estas cifras | 14 de diciembre de 2026 |
+
+## Gastos e impuestos
+
+- De qué se componen los gastos de compra: No hay impuesto de transmisión ni de actos jurídicos. El comprador paga los honorarios del notario por el contrato de compraventa, fijados por ley por tramos de precio, más IVA, y la tasa estatal por inscribir la propiedad en el Registro de la Propiedad; la ayuda legal es opcional, y la agencia normalmente la paga el vendedor.
+- Cada año: Los propietarios pagan al municipio el impuesto sobre el terreno en dos plazos, antes del 1 de abril y del 1 de octubre, más suministros y mantenimiento; un piso en un edificio paga además las cuotas mensuales de la asociación de vecinos.
+- Impuesto sobre los alquileres: Los ingresos por alquiler tributan al tipo único del impuesto sobre la renta, el 22% en 2026, igual para residentes y no residentes.
+
+Información general, no asesoramiento jurídico ni fiscal.
+
+Fuentes:
+- https://www.emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax
+- https://www.emta.ee/en/news/2026-land-tax-forecast-available-e-services-environment
+- https://www.riigiteataja.ee/en/eli/ee/523102017002/consolide
+- https://www.globalpropertyguide.com/europe/estonia/taxes-and-costs
+- https://globaltaxnews.ey.com/news/2025-2446
+- https://www.elra.eu/?p=6697
+
+## Cómo se compra en Estonia, paso a paso
+
+1. **Comprueba que puedes comprar.** Los ciudadanos de la UE, del EEE y de la OCDE compran libremente; los compradores de otros países necesitan permiso para terrenos con 10 hectáreas o más de tierra agrícola o bosque.
+2. **Revisa el Registro de la Propiedad.** El Registro de la Propiedad está en internet, así que comprueba el propietario, las hipotecas y cualquier restricción del inmueble antes de cerrar el precio.
+3. **Reserva un notario.** En Estonia una compraventa solo es válida si se firma ante notario, que redacta el contrato, revisa el registro y te lo explica; pide un intérprete si no hablas estonio.
+4. **Firma y paga.** Comprador y vendedor firman ante el notario, y el dinero se paga a menudo a través de la cuenta de depósito del notario, que lo libera cuando tu propiedad está asegurada.
+5. **Se inscribe la propiedad.** El notario envía el contrato al Registro de la Propiedad, y eres el propietario cuando se hace la inscripción.
+
+Guía completa: https://realhunt.co/es/guide/estonia
 
 ## Las 12 casas, de mejor a peor nota
 

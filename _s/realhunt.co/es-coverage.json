@@ -1,8 +1,8 @@
 {
  "noindex_copies": 15,
  "written_by_hand": {
-  "pages": 1878,
-  "words": 3256373,
+  "pages": 1880,
+  "words": 3282752,
   "english": 33,
   "failed": [
    {
@@ -259,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1763,
+ "twins": 1834,
  "groups": {
   "homes": {
    "pages": 1764,
@@ -272,24 +272,24 @@
   "places": {
    "pages": 1194,
    "twins": 1194,
-   "words": 1053771,
+   "words": 1056422,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3564,
+   "words": 3566,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.02
+   "spanish_pct": 85.03
   },
   "content": {
-   "pages": 609,
-   "twins": 607,
-   "words": 499350,
+   "pages": 682,
+   "twins": 680,
+   "words": 559193,
    "english": 88,
-   "by_hand": 44,
+   "by_hand": 46,
    "spanish_pct": 99.98
   },
   "top": {
@@ -460,7 +460,7 @@
   {
    "url": "https://realhunt.co/help-buying",
    "english": 7,
-   "words": 210,
+   "words": 212,
    "hits": [
     "and",
     "tax",

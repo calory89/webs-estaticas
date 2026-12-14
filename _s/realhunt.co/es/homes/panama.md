@@ -1,6 +1,6 @@
 Título: Casas en venta en Panamá (9, desde 64.968 €) · RealHunt
 URL: https://realhunt.co/es/homes/panama
-Actualizado: 2026-12-13
+Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Panamá
@@ -157,4 +157,4 @@ Estos anuncios proceden de green-acres.fr (5), green-acres.es (2), pa.green-acre
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Panamá](https://realhunt.co/es/sitemap/panama)
 
 ---
-Fuente: https://realhunt.co/es/homes/panama (RealHunt, 2026-12-13). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/panama (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.

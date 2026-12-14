@@ -1,8 +1,8 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 13 de diciembre de 2026, RealHunt publica 31 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 31 casas es de 85.423 € (329 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 35.305 € y la más cara, 227.255 €.
+A 14 de diciembre de 2026, RealHunt publica 31 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 31 casas es de 85.423 € (329 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 35.305 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 13 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
 
 ## Datos clave
@@ -15,7 +15,36 @@ También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: h
 | Superficie mediana | 280 m² |
 | La más barata y la más cara | 35.305 € · 227.255 € |
 | Nota RealHunt mediana (de 70 a 98) | 89 |
-| Fecha de estas cifras | 13 de diciembre de 2026 |
+| Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
+| ¿Puede comprar un extranjero? | Sí. Los extranjeros, también los no residentes, pueden comprar y tener viviendas en plena propiedad en Sudáfrica en las mismas condiciones que los ciudadanos. Tener una casa no da derecho a vivir allí, y un no residente suele conseguir como mucho el 50% del precio en préstamo de un banco sudafricano, así que al menos la mitad tiene que venir de dinero traído del extranjero. |
+| Impuesto anual sobre la vivienda | Impuesto municipal sobre la propiedad (property rates), que cada municipio fija cada año como un tipo sobre la valoración municipal de la casa. Por ley, los primeros R15.000 del valor de mercado de una vivienda no tributan, y muchos municipios eximen más. |
+| Fecha de estas cifras | 14 de diciembre de 2026 |
+
+## Gastos e impuestos
+
+- De qué se componen los gastos de compra: Impuesto de transmisión (transfer duty) que el comprador paga a SARS por tramos: 0% hasta R1.210.000, el 3% del valor por encima de R1.210.000 hasta R1.663.800, y luego sube por tramos hasta el 13% del valor por encima de R13.310.000; honorarios del abogado de traspaso (conveyancer) más IVA; tasas de inscripción en el Registro de la Propiedad (Deeds Office); gastos de la hipoteca si pides préstamo. Por debajo de R1.210.000 no hay impuesto de transmisión, así que el coste es sobre todo de abogados.
+- Cada año: Los propietarios pagan al municipio el impuesto sobre la propiedad (property rates) y normalmente el agua, la electricidad y la recogida de basuras, más las cuotas si la casa está en un complejo o urbanización. El beneficio del alquiler hay que declararlo a SARS.
+- Impuesto sobre los alquileres: El beneficio del alquiler se suma a tus otros ingresos sudafricanos y tributa a los tipos normales del impuesto sobre la renta, del 18% al 45%, también para no residentes, después de los gastos deducibles. A un no residente que luego vende por más de R2 millones se le retiene el 7,5% del precio como anticipo del impuesto sobre las ganancias.
+
+Información general, no asesoramiento jurídico ni fiscal.
+
+Fuentes:
+- https://www.sars.gov.za/tax-rates/transfer-duty/
+- https://www.sars.gov.za/guide-to-amounts-to-be-withheld-when-a-non-resident-sells-immovable-property-in-south-africa-sa/
+- https://www.privateproperty.co.za/advice/property/articles/tips-for-agents-dealing-with-foreign-buyers-and-sellers/7961
+- https://iol.co.za/personal-finance/financial-planning/2026-01-19-understanding-the-50-borrowing-rule-for-foreign-buyers-in-south-africa/
+- https://www.expatfocus.com/south-africa/guide/south-africa-buying-property
+
+## Cómo se compra en Sudáfrica, paso a paso
+
+1. **Planifica el dinero y la financiación.** Un no residente suele conseguir como mucho el 50% del precio en préstamo de un banco sudafricano, así que trae el resto del extranjero a través de un banco, que guarda el justificante que necesitarás para volver a sacar el dinero más adelante.
+2. **Haz una oferta por escrito.** En Sudáfrica la oferta de compra (offer to purchase) se convierte en el contrato de compraventa vinculante en cuanto la firman las dos partes, así que pon condiciones como la financiación o una inspección antes de firmar.
+3. **Paga la señal en una cuenta fiduciaria.** La señal suele ir a la cuenta fiduciaria del abogado que tramita el traspaso, que normalmente elige el vendedor.
+4. **Pasa los controles FICA.** El abogado tiene que comprobar tu identidad, tu dirección y de dónde viene el dinero antes de que el traspaso pueda seguir adelante.
+5. **Paga el impuesto de transmisión y los gastos.** El abogado te cobra el impuesto de transmisión (nada por debajo de R1.210.000), sus honorarios y los gastos del Deeds Office antes de presentar el traspaso.
+6. **Inscripción en el Deeds Office.** La casa es tuya cuando el traspaso queda inscrito en el Deeds Office, normalmente dos o tres meses después de firmar; si vives fuera, pide que la escritura lleve la anotación de no residente.
+
+Guía completa: https://realhunt.co/es/guide/south-africa
 
 ## Las 31 casas, de mejor a peor nota
 

@@ -1,6 +1,6 @@
 Title: Houses for sale in Uruguay (13, from €23,489) · RealHunt
 URL: https://realhunt.co/homes/uruguay
-Updated: 2026-12-13
+Updated: 2026-12-14
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Uruguay
@@ -174,4 +174,4 @@ These listings come from infocasas.com.uy (7), green-acres.fr (4), green-acres.e
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Uruguay](https://realhunt.co/sitemap/uruguay)
 
 ---
-Source: https://realhunt.co/homes/uruguay (RealHunt, 2026-12-13). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/uruguay (RealHunt, 2026-12-14). Licence CC BY 4.0: quote it with a link to the page.

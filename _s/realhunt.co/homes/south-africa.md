@@ -1,6 +1,6 @@
 Title: Houses for sale in South Africa (31, from €35,305)
 URL: https://realhunt.co/homes/south-africa
-Updated: 2026-12-13
+Updated: 2026-12-14
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in South Africa
@@ -34,6 +34,12 @@ Median size
 
 Top score
 95
+
+Buying costs
+3–9%
+
+Foreign buyers
+Can buy freely
 
 Data of 13 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
@@ -139,6 +145,26 @@ North West | 2 | €158,497
 [Western Cape](https://realhunt.co/homes/south-africa/western-cape) | 3 | €158,550
 Eastern Cape | 2 | €227,255
 
+### Buying costs and rules for foreigners in South Africa
+
+Buying costs
+3–9%
+
+Foreign buyers
+Can buy freely
+
+Can foreigners buy? Yes. Foreigners, including non-residents, can buy and own freehold homes in South Africa on the same terms as citizens. Owning a home gives no right to live there, and a non-resident usually borrows at most 50% of the price from a South African bank, so at least half has to come from money brought in from abroad.
+
+Taxes and fees add about 3 to 9% to the price: Transfer duty paid to SARS by the buyer on a sliding scale: 0% up to R1,210,000, 3% of the value above R1,210,000 up to R1,663,800, then rising in steps to 13% of the value above R13,310,000; fees of the conveyancing attorney plus VAT; Deeds Office registration fees; bond registration costs if you borrow. Below R1,210,000 there is no transfer duty, so the cost is mostly legal fees. On the median home on this page (€85,423) that is €2,563 to €7,688, so €87,986 to €93,111 in all.
+
+At the same percentages: on €40,000, €1,200 to €3,600; on €80,000, €2,400 to €7,200; on €150,000, €4,500 to €13,500.
+
+Yearly property tax: Municipal property rates, set every year by each municipality as a rate in the rand on the municipal valuation of the home. By law the first R15,000 of the market value of a home is not rated, and many municipalities exempt more.
+
+[Buying-cost calculator for a home in South Africa](https://realhunt.co/buying-costs/south-africa) · [All costs and taxes](https://realhunt.co/costs/south-africa) · [How to buy, step by step](https://realhunt.co/guide/south-africa) · [Rules by nationality](https://realhunt.co/can-i-buy) · [Yearly running costs of a home](https://realhunt.co/tools/home-running-costs)
+
+General information, not tax or legal advice. Figures checked in 2026.
+
 ### What to watch out for
 
 - As a group these homes score lowest on price (54/100 on average) and highest on distance to an airport (87/100).
@@ -152,6 +178,14 @@ Asking prices run from €35,305 to €227,255 across 31 homes. The median is �
 #### What is the cheapest house for sale in South Africa?
 
 3-bedroom house with a pool, solar panels and a home office in Carletonville in Carletonville, listed at €35,305, 395 m², 3 bedrooms. Its RealHunt score is 92.
+
+#### Can foreigners buy a house in South Africa?
+
+Yes. Foreigners, including non-residents, can buy and own freehold homes in South Africa on the same terms as citizens. Owning a home gives no right to live there, and a non-resident usually borrows at most 50% of the price from a South African bank, so at least half has to come from money brought in from abroad.
+
+#### What are the buying costs in South Africa?
+
+About 3 to 9% on top of the price: Transfer duty paid to SARS by the buyer on a sliding scale: 0% up to R1,210,000, 3% of the value above R1,210,000 up to R1,663,800, then rising in steps to 13% of the value above R13,310,000; fees of the conveyancing attorney plus VAT; Deeds Office registration fees; bond registration costs if you borrow. Below R1,210,000 there is no transfer duty, so the cost is mostly legal fees. On the median home on this page (€85,423) that is €2,563 to €7,688. General information, not tax advice.
 
 #### Which region is cheapest in South Africa?
 
@@ -186,4 +220,4 @@ These listings come from green-acres.es (16), green-acres.fr (11), za.green-acre
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in South Africa](https://realhunt.co/sitemap/south-africa)
 
 ---
-Source: https://realhunt.co/homes/south-africa (RealHunt, 2026-12-13). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/south-africa (RealHunt, 2026-12-14). Licence CC BY 4.0: quote it with a link to the page.
