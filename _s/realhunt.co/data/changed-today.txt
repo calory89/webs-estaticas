@@ -70,8 +70,10 @@ https://realhunt.co/de/cheap-houses/near-a-lake
 https://realhunt.co/de/cheap-houses/near-a-lake-in-sweden
 https://realhunt.co/de/cheap-houses/near-an-airport
 https://realhunt.co/de/cheap-houses/near-an-airport-in-united-states
+https://realhunt.co/de/cheap-houses/new-this-month
 https://realhunt.co/de/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/de/cheap-houses/new-this-month-in-united-states
+https://realhunt.co/de/cheap-houses/new-this-week
 https://realhunt.co/de/cheap-houses/new-this-week-in-united-states
 https://realhunt.co/de/cheap-houses/over-100-sqm-under-50000
 https://realhunt.co/de/cheap-houses/over-120-sqm
@@ -112,6 +114,7 @@ https://realhunt.co/de/cheap-houses/with-garden-in-united-states
 https://realhunt.co/de/cheap-houses/with-land
 https://realhunt.co/de/cheap-houses/with-land-in-sweden
 https://realhunt.co/de/cheap-houses/with-sauna
+https://realhunt.co/de/homes/dominican-republic
 https://realhunt.co/de/homes/sweden
 https://realhunt.co/de/homes/sweden/3-bedroom
 https://realhunt.co/de/homes/sweden/4-bedroom
@@ -303,8 +306,10 @@ https://realhunt.co/fr/cheap-houses/near-a-lake
 https://realhunt.co/fr/cheap-houses/near-a-lake-in-sweden
 https://realhunt.co/fr/cheap-houses/near-an-airport
 https://realhunt.co/fr/cheap-houses/near-an-airport-in-united-states
+https://realhunt.co/fr/cheap-houses/new-this-month
 https://realhunt.co/fr/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/fr/cheap-houses/new-this-month-in-united-states
+https://realhunt.co/fr/cheap-houses/new-this-week
 https://realhunt.co/fr/cheap-houses/new-this-week-in-united-states
 https://realhunt.co/fr/cheap-houses/over-100-sqm-under-50000
 https://realhunt.co/fr/cheap-houses/over-120-sqm
@@ -345,6 +350,7 @@ https://realhunt.co/fr/cheap-houses/with-garden-in-united-states
 https://realhunt.co/fr/cheap-houses/with-land
 https://realhunt.co/fr/cheap-houses/with-land-in-sweden
 https://realhunt.co/fr/cheap-houses/with-sauna
+https://realhunt.co/fr/homes/dominican-republic
 https://realhunt.co/fr/homes/sweden
 https://realhunt.co/fr/homes/sweden/3-bedroom
 https://realhunt.co/fr/homes/sweden/4-bedroom
@@ -423,8 +429,10 @@ https://realhunt.co/nl/cheap-houses/near-a-lake
 https://realhunt.co/nl/cheap-houses/near-a-lake-in-sweden
 https://realhunt.co/nl/cheap-houses/near-an-airport
 https://realhunt.co/nl/cheap-houses/near-an-airport-in-united-states
+https://realhunt.co/nl/cheap-houses/new-this-month
 https://realhunt.co/nl/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/nl/cheap-houses/new-this-month-in-united-states
+https://realhunt.co/nl/cheap-houses/new-this-week
 https://realhunt.co/nl/cheap-houses/new-this-week-in-united-states
 https://realhunt.co/nl/cheap-houses/over-100-sqm-under-50000
 https://realhunt.co/nl/cheap-houses/over-120-sqm
@@ -465,6 +473,7 @@ https://realhunt.co/nl/cheap-houses/with-garden-in-united-states
 https://realhunt.co/nl/cheap-houses/with-land
 https://realhunt.co/nl/cheap-houses/with-land-in-sweden
 https://realhunt.co/nl/cheap-houses/with-sauna
+https://realhunt.co/nl/homes/dominican-republic
 https://realhunt.co/nl/homes/sweden
 https://realhunt.co/nl/homes/sweden/3-bedroom
 https://realhunt.co/nl/homes/sweden/4-bedroom
@@ -495,8 +504,10 @@ https://realhunt.co/pl/cheap-houses/near-a-lake
 https://realhunt.co/pl/cheap-houses/near-a-lake-in-sweden
 https://realhunt.co/pl/cheap-houses/near-an-airport
 https://realhunt.co/pl/cheap-houses/near-an-airport-in-united-states
+https://realhunt.co/pl/cheap-houses/new-this-month
 https://realhunt.co/pl/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/pl/cheap-houses/new-this-month-in-united-states
+https://realhunt.co/pl/cheap-houses/new-this-week
 https://realhunt.co/pl/cheap-houses/new-this-week-in-united-states
 https://realhunt.co/pl/cheap-houses/over-100-sqm-under-50000
 https://realhunt.co/pl/cheap-houses/over-120-sqm
@@ -537,6 +548,7 @@ https://realhunt.co/pl/cheap-houses/with-garden-in-united-states
 https://realhunt.co/pl/cheap-houses/with-land
 https://realhunt.co/pl/cheap-houses/with-land-in-sweden
 https://realhunt.co/pl/cheap-houses/with-sauna
+https://realhunt.co/pl/homes/dominican-republic
 https://realhunt.co/pl/homes/sweden
 https://realhunt.co/pl/homes/sweden/3-bedroom
 https://realhunt.co/pl/homes/sweden/4-bedroom
@@ -588,6 +600,7 @@ https://realhunt.co/ru/cheap-houses/under-50000-dollars
 https://realhunt.co/ru/cheap-houses/under-50000-dollars-in-sweden
 https://realhunt.co/ru/cheap-houses/under-50000-pounds
 https://realhunt.co/ru/cheap-houses/under-75000
+https://realhunt.co/ru/homes/dominican-republic
 https://realhunt.co/ru/homes/sweden
 https://realhunt.co/ru/homes/sweden/3-bedroom
 https://realhunt.co/ru/homes/sweden/4-bedroom

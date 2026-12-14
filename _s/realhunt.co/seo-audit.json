@@ -1543,11 +1543,11 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 658,
+     "over": 666,
      "biggest": [
       {
        "path": "/ru/homes/denmark",
-       "kb": 131.3
+       "kb": 131.4
       },
       {
        "path": "/ru/homes/france",
@@ -1555,15 +1555,15 @@
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 126.6
+       "kb": 126.7
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 126.3
+       "kb": 126.2
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 125.6
+       "kb": 125.7
       }
      ]
     },
