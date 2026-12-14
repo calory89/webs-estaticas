@@ -24,7 +24,7 @@ export async function flGet(env, slug) {
   return b && b.d ? b.d[slug] || null : null;
 }
 const SRC = 'https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/public-records/';
-const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/florida-condos/">Florida condos home</a><a href="/m/miami/">Miami market</a><a href="/check/">Check a project before you pay</a><a href="/compare/registers/">Compare buildings</a></nav>';
+const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/florida-condos/">Florida condos home</a><a href="/m/miami/">Miami market</a><a href="/check/">Check a project before you pay</a><a href="/projects/florida-condos-milestone/">Turning 30 by year</a><a href="/compare/registers/">Compare buildings</a></nav>';
 const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
 
 export async function flPage(env, x, slug) {

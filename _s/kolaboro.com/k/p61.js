@@ -82,6 +82,36 @@
     });
   });
 
+  /* 14 (p62) register pages: a "buying here?" box with the check request and alerts for the market */
+  safe(function () {
+    var art = main.querySelector('article.kprj-rg'); if (!art || D.querySelector('.kbuy')) return;
+    var m = /\/projects\/([a-z0-9-]{1,90})\/$/.exec(location.pathname); if (!m) return; var slug = m[1];
+    var ms = lang === 'ms', reg = /-fl$/.test(slug) ? 'fl' : /-ny$/.test(slug) ? 'ny' : /-nsw$/.test(slug) ? 'au' : 'rg';
+    var MK = { rg: ['Malaysia', ['Malaysia']], fl: ['Florida', ['Miami', 'Fort Lauderdale', 'Orlando', 'Jacksonville']], ny: ['New York', ['New York']], au: ['Sydney', ['Sydney']] }[reg];
+    var S = ms ? { h: 'Mahu membeli di sini?', p: 'Sebelum membayar deposit, minta seseorang di pihak anda menyemak dokumen dengan daftar rasmi: ejen tempatan, perjanjian jual beli dibaca dengan rekod daftar, dan laporan bertulis sebelum anda membayar.', b: 'Minta semakan sebelum membeli', s: 'Lihat contoh laporan', fh: 'Projek baharu di {m}', fp: 'E-mel apabila Kolaboro menambah projek baharu di {m}. Paling banyak satu e-mel sehari, setiap satu dengan pautan berhenti.', fe: 'E-mel anda', fb: 'Hantar kepada saya', ok: 'Hampir siap: kami menghantar pautan pengesahan ke {e}.', bad: 'Masukkan alamat e-mel yang sah.', err: 'Tidak dapat disimpan sekarang. Cuba lagi sebentar lagi.' }
+      : { h: 'Thinking of buying here?', p: 'Before you pay a deposit, have someone on your side check the documents against the register: a local agent, the contract read against what the register holds, and a written report before you pay.', b: 'Request a pre-purchase check', s: 'See a sample report', fh: 'New projects in {m}', fp: 'Get an email when Kolaboro adds a new project in {m}. At most one email a day, each with a link to stop.', fe: 'Your email', fb: 'Email me', ok: 'Almost done: we sent a confirmation link to {e}.', bad: 'Add a valid email address.', err: 'Could not save right now. Try again in a minute.' };
+    var box = el('aside', { cls: 'kbuy', 'aria-labelledby': 'kbuy-h' });
+    box.appendChild(el('h2', { id: 'kbuy-h' }, S.h)); box.appendChild(el('p', null, S.p));
+    var row = el('p', { cls: 'kbuy-r' }), a1 = el('a', { cls: 'btn btn-hi', href: '/book/?p=' + slug + '&s=check#kreq', 'data-ev': 'reg_buy_check' }, S.b), a2 = el('a', { cls: 'btn btn-line', href: '/report/sample/' }, S.s);
+    row.appendChild(a1); row.appendChild(D.createTextNode(' ')); row.appendChild(a2); box.appendChild(row);
+    a1.addEventListener('click', function () { try { if (W.kbEvent) W.kbEvent('reg_buy_check', slug); } catch (e) { } });
+    var f = el('form', { cls: 'kbuy-f', novalidate: '' }), fl = el('p', { cls: 'kbuy-fh' }); fl.appendChild(el('strong', null, S.fh.replace('{m}', MK[0]))); fl.appendChild(D.createTextNode(' ' + S.fp.replace('{m}', MK[0])));
+    var lab = el('label', { cls: 'k-vh', 'for': 'kbuy-e' }, S.fe), inp = el('input', { id: 'kbuy-e', type: 'email', autocomplete: 'email', placeholder: S.fe, required: '' }), sb = el('button', { type: 'submit', cls: 'btn btn-line' }, S.fb), out = el('p', { cls: 'kf-out', role: 'status', 'aria-live': 'polite' });
+    var wr = el('div', { cls: 'kbuy-in' }); wr.appendChild(lab); wr.appendChild(inp); wr.appendChild(sb);
+    f.appendChild(fl); f.appendChild(wr); box.appendChild(f); box.appendChild(out);
+    f.addEventListener('submit', function (e) { e.preventDefault(); var em = inp.value.trim();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(em)) { out.textContent = S.bad; out.className = 'kf-out bad'; inp.focus(); return; }
+      sb.disabled = true; sb.setAttribute('aria-busy', 'true');
+      fetch('/api/x/y/alerts/save', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: em, text: 'New projects in ' + MK[0], filter: { places: MK[1] } }) })
+        .then(function (r) { return r.json().catch(function () { return {}; }); })
+        .then(function (j) { if (j && j.ok) { out.textContent = S.ok.replace('{e}', em); out.className = 'kf-out ok'; f.hidden = true; try { if (W.kbEvent) W.kbEvent('reg_follow', reg); } catch (e2) { } } else { out.textContent = j && j.error === 'email' ? S.bad : S.err; out.className = 'kf-out bad'; } })
+        .catch(function () { out.textContent = S.err; out.className = 'kf-out bad'; }).then(function () { sb.disabled = false; sb.removeAttribute('aria-busy'); });
+    });
+    var hs = [].slice.call(art.querySelectorAll('h2')), at = hs.filter(function (h) { return /reviews|ulasan/i.test(h.textContent); })[0] || hs[hs.length - 1];
+    var anchor = at ? (at.closest('section') && art.contains(at.closest('section')) && at.closest('section') !== art ? at.closest('section') : at) : null;
+    if (anchor) anchor.parentNode.insertBefore(box, anchor); else art.appendChild(box);
+  });
+
   /* 13 the map page loads its register layer only there */
   safe(function () { if (!D.querySelector('.kmp .kmp-m')) return; var s = el('script', { src: '/k/p61-map.js?v=1' }); s.defer = true; D.head.appendChild(s); });
 

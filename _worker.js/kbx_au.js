@@ -22,7 +22,7 @@ export async function auGet(env, slug) {
   return b && b.d ? b.d[slug] || null : null;
 }
 const SRC = 'https://portal.spatial.nsw.gov.au/server/rest/services/StrataHub/MapServer/0';
-const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/sydney-strata/">NSW strata home</a><a href="/check/">Check a project before you pay</a><a href="/compare/registers/">Compare buildings</a></nav>';
+const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/sydney-strata/">NSW strata home</a><a href="/check/">Check a project before you pay</a><a href="/projects/sydney-strata-since-2018/">Registered since 2018</a><a href="/compare/registers/">Compare buildings</a></nav>';
 const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
 export function auPage(x, slug) {
   const url = ORIGIN + '/projects/' + slug + '/', nm = esc(x.n), recent = (x.reg || '') >= '2018';

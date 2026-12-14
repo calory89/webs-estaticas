@@ -25,7 +25,7 @@ export async function nyGet(env, slug) {
 const SRC = 'https://data.cityofnewyork.us/Housing-Development/DOB-Job-Application-Filings/ic3t-wcy2';
 const BCODE = { Manhattan: 1, Bronx: 2, Brooklyn: 3, Queens: 4, 'Staten Island': 5 };
 export const STAT = s => ({ 'SIGNED OFF': 'signed off (work completed and signed off by the Department of Buildings)', 'PERMIT ISSUED - ENTIRE JOB/WORK': 'permit issued for the whole job', 'PERMIT ISSUED - PARTIAL JOB': 'permit issued for part of the job', 'PLAN EXAM - APPROVED': 'plans approved, permit not yet issued', 'PLAN EXAM - DISAPPROVED': 'plans disapproved at the last review', 'APPLICATION PROCESSED - ENTIRE': 'application processed', 'PRE-FILING': 'pre-filed', 'CO ISSUED': 'certificate of occupancy issued', 'IN REVIEW': 'in review at the Department of Buildings' }[s] || String(s || '').toLowerCase());
-const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/new-york-buildings/">New York buildings home</a><a href="/check/">Check a project before you pay</a><a href="/compare/registers/">Compare buildings</a></nav>';
+const nav = '<nav class="kchips" aria-label="Related pages"><a href="/projects/new-york-buildings/">New York buildings home</a><a href="/check/">Check a project before you pay</a><a href="/projects/new-york-buildings-permit-times/">Permit times</a><a href="/compare/registers/">Compare buildings</a></nav>';
 const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it[0], item: ORIGIN + it[1] })) });
 
 export function nyPage(x, slug) {

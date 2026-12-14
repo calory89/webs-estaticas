@@ -1285,3 +1285,10 @@ nav.pager details.pg-all p{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;ma
 html.kp59 .totop{display:none!important}
 @media (min-width:761px){html:has(.mcta.kn31c.show) .kp-top{bottom:112px}}
 @media (pointer:coarse){button.k31w{min-width:36px;min-height:36px}ul.lk>li>a,ul.lk.k6>li>a{padding-block:8px}.kg27-l>li>a,.kfa-l>li>a{display:inline-block;padding-block:6px}}
+/* p62: buying-here box on register pages, list-page call to action */
+.kbuy,.kp62-cta{margin:28px 0;padding:clamp(16px,3vw,24px);border:1px solid var(--k-line);border-radius:16px;background:var(--k-surface);max-width:760px}
+.kbuy h2,.kp62-cta h2{margin:0 0 6px;font-size:clamp(1.2rem,2.2vw,1.45rem)}
+.kbuy p,.kp62-cta p{margin:0 0 12px}.kbuy-r{display:flex;flex-wrap:wrap;gap:10px}
+.kbuy-f{margin-top:14px;padding-top:14px;border-top:1px solid var(--k-line)}.kbuy-fh{font-size:.95rem}
+.kbuy-in{display:flex;flex-wrap:wrap;gap:8px}.kbuy-in input{flex:1 1 220px;min-height:46px;padding:10px 12px;border:1px solid var(--k-line-2);border-radius:10px;font:inherit;background:var(--k-bg,#fff);color:var(--k-ink)}
+@media print{.kbuy,.kp62-cta{display:none!important}}
