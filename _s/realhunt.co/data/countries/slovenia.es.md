@@ -100,7 +100,7 @@ https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-
 
 ### Casa de madera para vacaciones con granero en las colinas de Hotavlje
 
-112.000 € · Hotavlje, Gorenja Vas · 206 m² · nota RealHunt 85 · añadida el 2026-12-06
+112.000 € · Hotavlje, Gorenja Vas · 206 m² · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa de fin de semana de 206 m² en una parcela de 430 m² en Hotavlje cerca de Gorenja Vas, con un granero de madera independiente. Las fotos muestran una bonita casa revestida de madera en una ladera soleada y verde rodeada de bosque, con cocina y dormitorios amueblados. Pidiendo €112.000, aproximadamente €544/m².
 

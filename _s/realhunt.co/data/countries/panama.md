@@ -93,7 +93,7 @@ https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k
 
 ### 3-bedroom house in Brisas del Golf, Arraiján
 
-€80,098 · Brisas del Golf, Arraiján · 263 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-06
+€80,098 · Brisas del Golf, Arraiján · 263 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-14
 
 A 3-bedroom house with 2 bathrooms in Brisas del Golf, Arraiján, near shopping centres, supermarkets, schools and parks. Photos show two tall trees at the front, a covered terrace, a modern kitchen and a large living room. Asking €80,098, about €305/m².
 
@@ -109,7 +109,7 @@ https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k
 
 ### 3-bedroom corner duplex in a gated community in Vista Alegre
 
-€75,648 · Vista Alegre, Arraiján · 225 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-06
+€75,648 · Vista Alegre, Arraiján · 225 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
 
 A 223 m² corner duplex in Residencial Aragón, a gated community surrounded by nature in Vista Alegre, Arraiján, with 3 bedrooms. Photos show a garden in front, a tiled living room and modern bathrooms. Asking €75,648, about €336/m².
 
@@ -117,7 +117,7 @@ https://realhunt.co/deal/pa-vista-alegre-house-76k-jsn2
 
 ### Single-storey 3-bedroom house with a gazebo in La Chorrera
 
-€80,098 · Alto de Limón, La Chorrera · 240 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-06
+€80,098 · Alto de Limón, La Chorrera · 240 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
 
 A fully fenced single-storey house with three bedrooms, two bathrooms, living and dining room, kitchen, terrace and gazebo in Alto de Limón, La Chorrera, near Costa Verde and its shops. Photos show a garden with palm trees and a wide covered porch. Asking €80,098, about €334/m².
 
@@ -125,7 +125,7 @@ https://realhunt.co/deal/pa-alto-de-limon-house-80k-nq2m
 
 ### 3-bedroom house in Villa Marina, Playa Dorada
 
-€80,098 · Playa Dorada, Arraiján · 168 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-06
+€80,098 · Playa Dorada, Arraiján · 168 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A house in Villa Marina, Playa Dorada (Arraiján), with 3 spacious bedrooms, 2 full bathrooms, a covered terrace and a private patio, in one of the fastest-growing residential areas west of Panama City. Photos show a modern furnished interior. Asking €80,098, about €477/m².
 

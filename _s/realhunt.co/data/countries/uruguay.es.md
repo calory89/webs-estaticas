@@ -81,7 +81,7 @@ https://realhunt.co/es/deal/uy-pajas-blancas-house-72k-6481
 
 ### Casa grande con estufa de leña en 867 m² en Rosario
 
-54.939 € · Rosario, Colonia · 213 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+54.939 € · Rosario, Colonia · 213 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una casa grande de 213 m² en una parcela de 867 m² con árboles en Rosario, con una gran sala de estar con estufa de leña, 2 dormitorios, 2 baños, un garaje grande, almacenamiento y una barbacoa en la parte trasera. Algunos acabados y el cableado aún están por hacer. Las fotos muestran una casa gris moderna y un jardín grande. Pidiendo US$59.340 (aproximadamente €54.939), aproximadamente €258/m².
 
@@ -97,7 +97,7 @@ https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-
 
 ### Casa de 3 dormitorios en dos parcelas de 1.152 m² cerca de Cuchilla Alta
 
-71.660 € · Cuchilla Alta, Canelones · 210 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+71.660 € · Cuchilla Alta, Canelones · 210 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una propiedad rural de casi 1.200 m² en dos parcelas independientes adyacentes cerca de Cuchilla Alta, Los Titanes y La Tuna, con una casa principal de construcción tradicional de 210 m² en una y un garaje grande en la otra. Las fotos muestran arbustos con flores, un jardín sombreado y una sala de estar acogedora. Pidiendo US$77.400 (aproximadamente €71.660), aproximadamente €341/m².
 

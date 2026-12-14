@@ -45,7 +45,7 @@ https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k
 
 ### 6-bedroom country house on 4 hectares near Frutillar
 
-€109,680 · Collihuinco, Purranque, Los Lagos · 200 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-06
+€109,680 · Collihuinco, Purranque, Los Lagos · 200 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-14
 
 A two-storey 200 m² house with 6 bedrooms on a fully fenced, gently rolling 4-hectare property in Collihuinco, Purranque, about 45 km from Frutillar and 18 km from Fresia. Photos show green pasture, a large wooden barn and wide views of the southern Chilean countryside. Asking €109,680, about €548/m².
 

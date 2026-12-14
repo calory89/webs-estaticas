@@ -225,7 +225,7 @@ https://realhunt.co/es/deal/pl-bielsk-podlaski-56k-483418
 
 ### Parte de un palacio de preguerra con 2 hectáreas de terreno en Bronowo
 
-57.004 € · Bronowo, Kępice · 348 m² · nota RealHunt 88 · añadida el 2026-12-06
+57.004 € · Bronowo, Kępice · 348 m² · nota RealHunt 88 · añadida el 2026-12-14
 
 Una parte sustancial de un palacio de preguerra, 348,44 m² con 7 habitaciones, en la pintoresca aldea de Bronowo cerca de Kępice, Pomerania, con aproximadamente 2 hectáreas de terreno; el anuncio dice que ha sido revisado en cuanto a asuntos legales y formales. Las fotos muestran una antigua puerta de entrada tallada, ventanas altas y campos verdes y huertos alrededor. Precio solicitado €57.004, aproximadamente €164/m².
 
@@ -241,7 +241,7 @@ https://realhunt.co/es/deal/pl-stary-sacz-renovated-house-garden-148k
 
 ### Casa de ladrillo y madera en una parcela de 2.061 m² en Chwaszczewo
 
-26.722 € · Chwaszczewo, Sidra · 179 m² · nota RealHunt 87 · añadida el 2026-12-06
+26.722 € · Chwaszczewo, Sidra · 179 m² · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de aproximadamente 179 m² con 8 habitaciones en el tranquilo pueblo de Chwaszczewo, Sidra, en una parcela de 2.061 m²; la parte inferior es de ladrillo y la zona de estar es de entramado de madera, y el interior está sin terminar. Las fotos muestran una casa de madera alta en un gran campo verde con paisaje abierto. Se pide €26.722, aproximadamente €149/m².
 
@@ -249,7 +249,7 @@ https://realhunt.co/es/deal/pl-chwaszczewo-house-27k-trvj
 
 ### Casa antigua de entramado de madera en una parcela verde en Radłówka
 
-27.727 € · Radłówka, Lwówek Śląski · 170 m² · nota RealHunt 87 · añadida el 2026-12-06
+27.727 € · Radłówka, Lwówek Śląski · 170 m² · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de aproximadamente 170 m² en una parcela de 745 m² en el tranquilo pueblo de Radłówka cerca de Lwówek Śląski, Silesia Inferior, rodeada de árboles y prados, un lugar para un proyecto de renovación lejos de la ciudad. Las fotos muestran una casa de ladrillo y entramado de madera en un jardín con árboles altos. Se pide €27.727, aproximadamente €163/m².
 
@@ -257,7 +257,7 @@ https://realhunt.co/es/deal/pl-radowka-house-28k-v06t
 
 ### Granja con una casa y tres edificios anexos en 3.800 m² en Prusy
 
-35.555 € · Prusy, Ożarów · 135 m² · nota RealHunt 87 · añadida el 2026-12-06
+35.555 € · Prusy, Ożarów · 135 m² · nota RealHunt 87 · añadida el 2026-12-14
 
 Una parcela de granja pintoresca de 3.829 m² en Prusy cerca de Ożarów, con una casa independiente y tres edificios anexos, rodeada de campos, en una carretera de asfalto municipal. Las fotos aéreas muestran amplios campos de cultivo. Pidiendo 35.555 €, aproximadamente 263 €/m².
 
@@ -265,7 +265,7 @@ https://realhunt.co/es/deal/pl-prusy-house-36k-8eh8
 
 ### Casa en la cima de una colina con 3.100 m² en las estribaciones de Izera
 
-47.482 € · Gryfów Śląski, Lower Silesia · 350 m² · nota RealHunt 87 · añadida el 2026-12-06
+47.482 € · Gryfów Śląski, Lower Silesia · 350 m² · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de 350 m² con 7 habitaciones en una colina pintoresca en las estribaciones de Izera cerca de Gryfów Śląski, en una parcela de 3.100 m² con espacio y privacidad. Necesita trabajo. Las fotos tomadas desde el aire muestran colinas verdes ondulantes y bosques alrededor. Se pide €47.482, aproximadamente €136/m².
 
@@ -273,7 +273,7 @@ https://realhunt.co/es/deal/pl-gryfow-slaski-house-47k-eu9g
 
 ### Casa de dos plantas con 6 habitaciones en 1.600 m² entre Żary e Iłowa
 
-56.583 € · Lutynka, Żagań · 200 m² · nota RealHunt 87 · añadida el 2026-12-06
+56.583 € · Lutynka, Żagań · 200 m² · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa independiente de dos plantas de aproximadamente 200 m² en el pueblo de Lutynka, entre Żary e Iłowa, en una parcela de 1.600 m², con 6 habitaciones, cocina y baño; se pueden comprar 6.700 m² adicionales de terreno. Las fotos muestran una casa blanca en un jardín verde. Pidiendo 56.583 €, aproximadamente 283 €/m².
 
@@ -313,7 +313,7 @@ https://realhunt.co/es/deal/pl-hajnowka-75k-883552
 
 ### Casa de madera en 1.200 m² en el centro de Pacanów
 
-45.211 € · Pacanów, Busko-Zdrój · 119 m² · nota RealHunt 86 · añadida el 2026-12-06
+45.211 € · Pacanów, Busko-Zdrój · 119 m² · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa independiente de unos 119 m² en una parcela de 0,12 hectáreas en una ubicación muy buena en el centro de Pacanów, cerca de tiendas, escuelas y servicios. Las fotos muestran una casa de madera tradicional con un porche cubierto, un gran jardín e interior amueblado. Se pide €45.211, unos €380/m².
 
@@ -321,7 +321,7 @@ https://realhunt.co/es/deal/pl-pacanow-house-45k-n31l
 
 ### Casa de 220 m² con 7 habitaciones en una parcela de 1.500 m² en Bzowo
 
-56.419 € · Bzowo, Kobylnica · 220 m² · nota RealHunt 86 · añadida el 2026-12-06
+56.419 € · Bzowo, Kobylnica · 220 m² · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de 220 m² con 7 habitaciones en una parcela de 1.500 m² en el pueblo de Bzowo cerca de Słupsk, con todos los servicios disponibles y mucho margen para renovación; el anuncio dice que ha sido comprobado en cuanto a conformidad legal. Las fotos muestran una gran casa antigua de dos plantas, una escalera de madera y habitaciones amplias. Se pide €56.419, aproximadamente €256/m².
 
@@ -329,7 +329,7 @@ https://realhunt.co/es/deal/pl-bzowo-house-56k-7m38
 
 ### Vivienda de 160 m² con dos entradas cerca de Łowicz
 
-59.978 € · Domaniewice, Łowicz · 160 m² · nota RealHunt 86 · añadida el 2026-12-06
+59.978 € · Domaniewice, Łowicz · 160 m² · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de 160 m² con dos entradas independientes en una hacienda de 1.350 m² cerca de Łowicz y Głowno, adecuada para dos generaciones. Necesita una renovación completa. Las fotos muestran una casa blanca de dos pisos con balcones y habitaciones amuebladas. Precio solicitado €59.978, aproximadamente €375/m².
 
@@ -369,7 +369,7 @@ https://realhunt.co/es/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k
 
 ### Casa del siglo XIX con dependencias en 400 m² en Nowogrodziec
 
-49.023 € · Nowogrodziec, Bolesławiec · 150 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+49.023 € · Nowogrodziec, Bolesławiec · 150 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa independiente construida a finales del siglo XIX en Nowogrodziec, con aproximadamente 150 m² en total (95 m² útiles), en una parcela de 400 m² con dependencias. Las fotos muestran un interior amueblado y habitado con cocina equipada y ducha moderna. Se pide €49.023, aproximadamente €327/m².
 

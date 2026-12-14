@@ -93,7 +93,7 @@ https://realhunt.co/es/deal/pa-las-tablas-beach-house-pacific-views-152k
 
 ### Casa de 3 dormitorios en Brisas del Golf, Arraiján
 
-80.098 € · Brisas del Golf, Arraiján · 263 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-06
+80.098 € · Brisas del Golf, Arraiján · 263 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
 
 Una casa de 3 dormitorios con 2 cuartos de baño en Brisas del Golf, Arraiján, cerca de centros comerciales, supermercados, escuelas y parques. Las fotos muestran dos árboles altos al frente, una terraza cubierta, una cocina moderna y un gran salón. Precio solicitado €80.098, aproximadamente €305/m².
 
@@ -109,7 +109,7 @@ https://realhunt.co/es/deal/pa-san-carlos-renovated-colonial-house-garden-146k
 
 ### Dúplex de esquina de 3 dormitorios en una comunidad cerrada en Vista Alegre
 
-75.648 € · Vista Alegre, Arraiján · 225 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+75.648 € · Vista Alegre, Arraiján · 225 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Un dúplex de esquina de 223 m² en Residencial Aragón, una comunidad cerrada rodeada de naturaleza en Vista Alegre, Arraiján, con 3 dormitorios. Las fotos muestran un jardín al frente, un salón con azulejos y cuartos de baño modernos. Precio solicitado €75.648, aproximadamente €336/m².
 
@@ -117,7 +117,7 @@ https://realhunt.co/es/deal/pa-vista-alegre-house-76k-jsn2
 
 ### Casa de un piso con 3 dormitorios y glorieta en La Chorrera
 
-80.098 € · Alto de Limón, La Chorrera · 240 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+80.098 € · Alto de Limón, La Chorrera · 240 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de un piso completamente cercada con tres dormitorios, dos cuartos de baño, salón y comedor, cocina, terraza y glorieta en Alto de Limón, La Chorrera, cerca de Costa Verde y sus tiendas. Las fotos muestran un jardín con palmeras y un porche cubierto amplio. Precio solicitado €80.098, aproximadamente €334/m².
 
@@ -125,7 +125,7 @@ https://realhunt.co/es/deal/pa-alto-de-limon-house-80k-nq2m
 
 ### Casa de 3 dormitorios en Villa Marina, Playa Dorada
 
-80.098 € · Playa Dorada, Arraiján · 168 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+80.098 € · Playa Dorada, Arraiján · 168 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa en Villa Marina, Playa Dorada (Arraiján), con 3 dormitorios espaciosos, 2 baños completos, una terraza cubierta y un patio privado, en una de las áreas residenciales de más rápido crecimiento al oeste de la Ciudad de Panamá. Las fotos muestran un interior moderno amueblado. Se pide €80.098, aproximadamente €477/m².
 

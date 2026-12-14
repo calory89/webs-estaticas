@@ -106,7 +106,7 @@ https://realhunt.co/es/deal/ee-puka-house-35k-a8ow
 
 ### Casa de verano de troncos en una parcela de 2.900 m² en Kuura, Lääne-Virumaa
 
-29.900 € · Kuura, Viru-Nigula · 125 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+29.900 € · Kuura, Viru-Nigula · 125 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una auténtica casa de troncos de 125 m² con 3 dormitorios, construida alrededor de los años 1940 y 1950, en una parcela de 2.910 m² en el pueblo de Kuura. Las fotos muestran céspedes abiertos, árboles frutales antiguos y amplias vistas sobre campos. Pidiendo 29.900 €, aproximadamente 239 €/m².
 
@@ -114,7 +114,7 @@ https://realhunt.co/es/deal/ee-kuura-house-30k-u0pd
 
 ### Parte de una casa con dos apartamentos y un gran jardín en Vändra
 
-40.000 € · Vändra, Pärnumaa · 130 m² · nota RealHunt 86 · añadida el 2026-12-06
+40.000 € · Vändra, Pärnumaa · 130 m² · nota RealHunt 86 · añadida el 2026-12-14
 
 Una parte de 130 m² de una casa con dos apartamentos separados, cada uno con su propia entrada, en una parcela de 2.170 m² en la verde Vändra. Con invernadero, huerto, arbustos de bayas, garaje, tres cobertizos y sótano. Las fotos muestran casas de madera de colores y un interior luminoso. Pidiendo 40.000 €, aproximadamente 308 €/m².
 
@@ -122,7 +122,7 @@ https://realhunt.co/es/deal/ee-vandra-house-40k-3pdp
 
 ### Antigua casa de verano tipo granja con plan de renovación en 7.800 m²
 
-75.000 € · Ridaküla, Kadrina · 270 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+75.000 € · Ridaküla, Kadrina · 270 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una antigua granja estonia (rehielamu) de aproximadamente 270 m² en Ridaküla, parroquia de Kadrina, en 7.800 m² de terreno, utilizada ahora como casa de verano, con 3 habitaciones y 2 dormitorios. Se ha elaborado un proyecto de renovación para vivir todo el año. Las fotos muestran una casa de troncos con tejado rojo en un jardín verde con árboles altos, habitaciones revestidas de madera y suelos pintados de rojo. Pidiendo 75.000 €, aproximadamente 278 €/m².
 

@@ -178,7 +178,7 @@ https://realhunt.co/deal/za-sandton-five-bedroom-house-pool-gardens-145k
 
 ### Renovated 4-bedroom home with a double garage on 1,428 m² in Brandvlei
 
-€32,318 · Brandvlei, Northern Cape · 280 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-06
+€32,318 · Brandvlei, Northern Cape · 280 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-14
 
 A spacious, carefully renovated family home on a 1,428 m² erf in Brandvlei, with 4 bedrooms, 2 bathrooms, a stylish kitchen with plenty of storage, a double garage and a large garden. Photos show a neat modern house, a tiled patio and bright rooms. Asking €32,318, about €115/m².
 
@@ -186,7 +186,7 @@ https://realhunt.co/deal/za-brandvlei-house-32k-xump
 
 ### 3-bedroom house with fireplace on a corner stand in Stilfontein
 
-€35,848 · Stilfontein, North West · 236 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-06
+€35,848 · Stilfontein, North West · 236 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A spacious three-bedroom home on a 594 m² corner stand in Stilfontein, with original wooden floors, a lounge with fireplace, separate dining area, a kitchen with built-in cupboards, a solar geyser, automated gate and a garage. Photos show a green lawn and parquet floors. Asking €35,848, about €152/m².
 
@@ -194,7 +194,7 @@ https://realhunt.co/deal/za-stilfontein-house-36k-c1lq
 
 ### 4-bedroom family house with two en-suites in Riebeeckstad
 
-€38,755 · Riebeeckstad, Welkom · 234 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-06
+€38,755 · Riebeeckstad, Welkom · 234 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A 4-bedroom house with 2.5 bathrooms in Riebeeckstad, Welkom, including a newly renovated main bedroom with en-suite and a newly built room with its own en-suite. Three bedrooms have built-in cupboards. Photos show a red-roofed house on a big green lawn. Asking €38,755, about €166/m².
 
@@ -202,7 +202,7 @@ https://realhunt.co/deal/za-riebeeckstad-house-39k-26xt
 
 ### Renovated 3-bedroom Karoo house with wooden floors and a garage in Touws River
 
-€44,886 · Schoemansville, Touws River, Western Cape · 260 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-13
+€44,886 · Schoemansville, Touws River, Western Cape · 260 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A renovated Karoo house of about 260 m² in Schoemansville, Touws River, Western Cape, on a 932 m² erf, with 3 large bedrooms with wooden floors, a lounge, a dining room open to the kitchen, a garden and a garage. Asking about €44,886, about €173/m².
 
@@ -210,7 +210,7 @@ https://realhunt.co/deal/za-touws-river-house-45k-9m72
 
 ### 3-bedroom house with wooden floors on a 1,123 m² plot in Selection Park, Springs
 
-€46,168 · Selection Park, Springs, Gauteng · 231 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-13
+€46,168 · Selection Park, Springs, Gauteng · 231 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A 3-bedroom house of about 231 m² in Selection Park, Springs, Gauteng, on a 1,123 m² plot, with wooden floors in most rooms, an air-conditioned main bedroom, a lounge, a dining room, a modern kitchen and a partly built flatlet. Asking about €46,168, about €200/m².
 
@@ -218,7 +218,7 @@ https://realhunt.co/deal/za-springs-house-46k-ak7t
 
 ### Renovated 3-bedroom corner house with a separate 2-bedroom flatlet in Brakpan
 
-€53,382 · Brakpan, Gauteng · 269 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-13
+€53,382 · Brakpan, Gauteng · 269 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A newly renovated corner house of about 269 m² in Brakpan, Gauteng, on a 991 m² stand, with 3 bedrooms, a study that can be a fourth, a brand-new kitchen, fresh paint inside and out, and a separate 2-bedroom flatlet with its own entrance. Asking about €53,382, about €198/m².
 
@@ -282,7 +282,7 @@ https://realhunt.co/deal/za-boksburg-contemporary-house-patio-pool-169k
 
 ### 2-bedroom house on 1.5 hectares near Weltevreden Dam
 
-€39,019 · Weltevreden Dam, Koppies · 190 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-06
+€39,019 · Weltevreden Dam, Koppies · 190 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A 1.54-hectare plot near Weltevreden Dam with a 2-bedroom, 2-bathroom house with lounge, dining room, kitchen and office, a borehole, fencing, prepaid electricity and 2 garages, suited to small-scale farming. Photos show a stream with tall trees. Asking €39,019, about €205/m².
 
@@ -290,7 +290,7 @@ https://realhunt.co/deal/za-weltevreden-dam-house-39k-f7ty
 
 ### 3-bedroom family house with garage and a large yard in Bosmont, Johannesburg
 
-€45,512 · Bosmont, Randburg, Johannesburg · 3 bedrooms · RealHunt score 85 · added 2026-12-03
+€45,512 · Bosmont, Randburg, Johannesburg · 3 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A 3-bedroom family house in Bosmont, close to schools and public transport. It has tiled floors throughout, a spacious kitchen, a single garage that could become a workshop and separate staff quarters that could be turned into a cottage. The plot is about 496 m². Asking €45,512.
 
@@ -298,7 +298,7 @@ https://realhunt.co/deal/za-bosmont-house-46k-htno
 
 ### 3-bedroom home with a flatlet and a triple garage in Meiringspark
 
-€46,164 · Meiringspark, Klerksdorp · 339 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-06
+€46,164 · Meiringspark, Klerksdorp · 339 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A spacious 3-bedroom home with a 1-bedroom flatlet in Meiringspark, Klerksdorp, a short walk from the primary school, on a 1,614 m² plot. The agent calls it a fixer-upper. Photos show a garden with palm trees, a triple garage and a covered patio. Asking €46,164, about €136/m².
 
@@ -306,7 +306,7 @@ https://realhunt.co/deal/za-meiringspark-house-46k-muco
 
 ### 3-bedroom house with a kept garden in Visagie Park, Nigel
 
-€47,732 · Visagie Park, Nigel, Gauteng · 162 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-13
+€47,732 · Visagie Park, Nigel, Gauteng · 162 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A 3-bedroom house of about 162 m² in Visagie Park, Nigel, Gauteng, on a 935 m² plot, with carpeted bedrooms, ceiling fans, a modern kitchen, an outside laundry and a well-kept garden. Asking about €47,732, about €295/m².
 
@@ -314,7 +314,7 @@ https://realhunt.co/deal/za-nigel-house-48k-88r7
 
 ### 4-bedroom house with a double garage in Jameson Park, Nigel
 
-€53,008 · Jameson Park, Nigel, Gauteng · 250 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-13
+€53,008 · Jameson Park, Nigel, Gauteng · 250 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A 4-bedroom, 2-bathroom house of about 250 m² in Jameson Park, Nigel, Gauteng, with a lounge, a separate dining room, a kitchen, a double garage and an alarm system. Asking about €53,008, about €212/m².
 
@@ -322,7 +322,7 @@ https://realhunt.co/deal/za-nigel-house-53k-mos5
 
 ### Off-grid 3-bedroom house with five garages and a landscaped garden in Vrede
 
-€56,756 · Vrede, Free State · 438 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-13
+€56,756 · Vrede, Free State · 438 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A large 3-bedroom house of about 438 m² in a quiet part of Vrede, Free State, on a plot of about 2,970 m², fully off-grid with a solar system. It has a modern bathroom, a kitchen with a big scullery, an open-plan lounge and dining room, five garages (one tiled with a built-in braai), a large storeroom, two outside bathrooms, two entrances and a landscaped garden. The agent says it is in immaculate condition and ready to move into. Asking about €56,756, about €130/m².
 

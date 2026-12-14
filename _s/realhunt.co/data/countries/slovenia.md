@@ -100,7 +100,7 @@ https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229
 
 ### Wooden holiday house with a barn in the hills of Hotavlje
 
-€112,000 · Hotavlje, Gorenja Vas · 206 m² · RealHunt score 85 · added 2026-12-06
+€112,000 · Hotavlje, Gorenja Vas · 206 m² · RealHunt score 85 · added 2026-12-14
 
 A weekend house of 206 m² on a 430 m² plot in Hotavlje near Gorenja Vas, with a separate wooden barn. Photos show a pretty timber-clad house on a sunny green hillside surrounded by forest, with a furnished kitchen and bedrooms. Asking €112,000, about €544/m².
 

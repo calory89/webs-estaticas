@@ -106,7 +106,7 @@ https://realhunt.co/deal/ee-puka-house-35k-a8ow
 
 ### Log summer house on a 2,900 m² plot in Kuura, Lääne-Virumaa
 
-€29,900 · Kuura, Viru-Nigula · 125 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-06
+€29,900 · Kuura, Viru-Nigula · 125 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
 
 An authentic log house of 125 m² with 3 bedrooms, built around the 1940s and 1950s, on a 2,910 m² plot in the village of Kuura. Photos show open lawns, old fruit trees and wide views over fields. Asking €29,900, about €239/m².
 
@@ -114,7 +114,7 @@ https://realhunt.co/deal/ee-kuura-house-30k-u0pd
 
 ### Part of a house with two flats and a big garden in Vändra
 
-€40,000 · Vändra, Pärnumaa · 130 m² · RealHunt score 86 · added 2026-12-06
+€40,000 · Vändra, Pärnumaa · 130 m² · RealHunt score 86 · added 2026-12-14
 
 A 130 m² part of a house with two separate flats, each with its own entrance, on a 2,170 m² plot in green Vändra. With a greenhouse, vegetable garden, berry bushes, a garage, three sheds and a cellar. Photos show colourful wooden houses and a bright interior. Asking €40,000, about €308/m².
 
@@ -122,7 +122,7 @@ https://realhunt.co/deal/ee-vandra-house-40k-3pdp
 
 ### Old barn-dwelling summer house with a renovation plan on 7,800 m²
 
-€75,000 · Ridaküla, Kadrina · 270 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-06
+€75,000 · Ridaküla, Kadrina · 270 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
 
 An old Estonian barn-dwelling (rehielamu) of about 270 m² in Ridaküla, Kadrina parish, on 7,800 m² of land, used now as a summer house, with 3 rooms and 2 bedrooms. A renovation project for year-round living has been drawn up. Photos show a red-roofed log house on a green lawn with tall trees, wood-panelled rooms and red-painted floors. Asking €75,000, about €278/m².
 

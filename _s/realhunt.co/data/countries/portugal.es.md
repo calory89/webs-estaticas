@@ -112,7 +112,7 @@ https://realhunt.co/es/deal/pt-brunhoso-125k-258088
 
 ### Dos casas de piedra con patio en un pueblo de montaña cerca de Miranda do Corvo
 
-45.000 € · Vila Nova, Miranda do Corvo · 250 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+45.000 € · Vila Nova, Miranda do Corvo · 250 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Dos casas de piedra de 250 m² en total con patio, para renovación completa, en el pueblo de montaña de Vila Nova, a 10 minutos de Miranda do Corvo, con 9 habitaciones incluidos 2 dormitorios. Las fotos muestran techos de madera, un balcón cubierto y viejos muros de piedra. Pidiendo 45.000 €, aproximadamente 180 €/m².
 
@@ -120,7 +120,7 @@ https://realhunt.co/es/deal/pt-vila-nova-house-45k-ybn1
 
 ### Casa de piedra para renovar con vistas a la presa de Vilar en Sernancelhe
 
-80.000 € · Penso, Sernancelhe · 450 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+80.000 € · Penso, Sernancelhe · 450 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una gran casa de piedra para renovar en las parroquias de Penso y Freixinho, Sernancelhe, con 2 dormitorios, 450 m² y una parcela de 495 m², en una zona tranquila con vistas a la presa de Vilar. Las fotos muestran una casa de granito con ventanas tradicionales en una calle empedrada del pueblo. Precio solicitado 80.000 EUR, aproximadamente 178 EUR/m².
 

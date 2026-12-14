@@ -37,7 +37,7 @@ https://realhunt.co/es/deal/hr-vuksici-family-house-konoba-outbuildings-95k
 
 ### Casa familiar de 10 habitaciones con 1.400 m² de jardín en Novi Marof
 
-110.000 € · Novi Marof, Varaždin · 275 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+110.000 € · Novi Marof, Varaždin · 275 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa familiar grande de 275 m² con 10 habitaciones y 3 dormitorios en una parcela de 1.439 m² en Novi Marof, Condado de Varaždin. Las fotos muestran una casa sólida de dos plantas con balcones, una escalera de madera y habitaciones luminosas. Pidiendo €110,000, aproximadamente €400/m².
 
@@ -45,7 +45,7 @@ https://realhunt.co/es/deal/hr-novi-marof-house-110k-6sys
 
 ### Casa bien cuidada de 2 dormitorios con jardín en Lepoglava
 
-125.000 € · Lepoglava, Varaždin · 153 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+125.000 € · Lepoglava, Varaždin · 153 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa ordenada de 153 m² con 2 dormitorios en una parcela de 1.360 m² en Lepoglava, en las verdes colinas del Condado de Varaždin. Las fotos muestran una casa blanca pulcra con un césped, un salón amueblado, comedor y cocina. Pidiendo €125,000, aproximadamente €817/m².
 

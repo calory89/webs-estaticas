@@ -155,7 +155,7 @@ https://realhunt.co/es/deal/fr-thiers-49k-mo1869
 
 ### Casa de piedra de pueblo de 9 dormitorios con balcón y garaje cerca de Noirétable
 
-56.000 € · Saint-Julien-la-Vêtre, Loire · 217 m² · 9 dormitorios · nota RealHunt 89 · añadida el 2026-12-06
+56.000 € · Saint-Julien-la-Vêtre, Loire · 217 m² · 9 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
 
 Una casa de piedra de 217 m² con 9 dormitorios y 3 cocinas en un pueblo del Haut Forez a 700 m, 5 minutos de la A89, 45 minutos de Clermont-Ferrand y una hora de Lyon, con balcón, garaje y 180 m² de dependencias. Las fotos muestran habitaciones con techos altos y grandes ventanas. Se pide €56.000, aproximadamente €258/m².
 
@@ -315,7 +315,7 @@ https://realhunt.co/es/deal/fr-montlucon-house-fireplace-terrace-garage-garden-7
 
 ### Casa de 5 dormitorios con jardín cerca del Mosa en Revin
 
-78.000 € · Revin, Ardennes · 147 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+78.000 € · Revin, Ardennes · 147 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa en Revin con habitaciones amplias, a cuatro minutos a pie del Mosa, con una cocina que se abre a la terraza y el jardín, un comedor, una sala de estar y 5 dormitorios en tres plantas. Las fotos muestran una cocina renovada y un baño moderno. Se pide €78.000, aproximadamente €531/m².
 
@@ -547,7 +547,7 @@ https://realhunt.co/es/deal/fr-cruzy-renovated-village-house-terrace-views-159k
 
 ### Casa de pueblo de Borgoña con jardines cerca de Nolay
 
-49.000 € · Molinot, Côte-d'Or · 110 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+49.000 € · Molinot, Côte-d'Or · 110 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una encantadora casa adosada de pueblo con 110 m² en 3 plantas para desarrollar, en el corazón de Borgoña entre Autun y Beaune, con dos pequeños jardines y una parcela separada, 500 m² en total, a pocos minutos de la medieval Nolay. Las fotos muestran una casa de piedra con ventanales altos. Se pide €49.000, unos €445/m².
 
@@ -587,7 +587,7 @@ https://realhunt.co/es/deal/fr-onlay-house-garden-terrace-cellar-garage-60k
 
 ### Granja de piedra para renovar en 1.500 m² sobre Beaujeu
 
-63.500 € · Saint-Didier-sur-Beaujeu, Rhône · 200 m² · nota RealHunt 85 · añadida el 2026-12-06
+63.500 € · Saint-Didier-sur-Beaujeu, Rhône · 200 m² · nota RealHunt 85 · añadida el 2026-12-14
 
 Un antiguo edificio de piedra de aproximadamente 200 m² en la planta baja, con espacio para agregar un piso superior, en un lugar tranquilo y apartado a 6 km de Saint-Didier-sur-Beaujeu, vendido con una parcela de 1.500 m². Necesita renovación completa. Las fotos muestran colinas de Beaujolais verdes alrededor. Se pide €63.500, aproximadamente €318/m².
 
@@ -595,7 +595,7 @@ https://realhunt.co/es/deal/fr-saint-didier-sur-beaujeu-house-64k-uqp2
 
 ### Casa de campo con 5 dormitorios y 190 m² en Voncq
 
-68.500 € · Voncq, Ardennes · 191 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+68.500 € · Voncq, Ardennes · 191 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una acogedora casa de campo con 190 m² de espacio habitable y 5 dormitorios en Voncq, Ardenas, en una parcela de 1.488 m², con un comedor grande, una sala de estar, una cocina y dos dormitorios grandes en la planta baja. Las fotos muestran una casa de piedra y habitaciones luminosas y coloridas. Pidiendo 68.500 €, aproximadamente 359 €/m².
 
@@ -619,7 +619,7 @@ https://realhunt.co/es/deal/fr-ruffec-townhouse-commercial-suites-terrace-100k
 
 ### Casa antigua de fábrica de ladrillos de 1903 en 2.300 m² al borde del bosque
 
-79.935 € · Montauban-de-Bretagne, Ille-et-Vilaine · 151 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+79.935 € · Montauban-de-Bretagne, Ille-et-Vilaine · 151 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una propiedad con carácter de 1903, antigua fábrica de ladrillos, al borde del bosque en Montauban-de-Bretagne, con 151 m² de superficie habitable, 5 dormitorios y una parcela de 2.318 m², para renovar. Las fotos muestran una casa de ladrillo rojo, una chimenea y techos con vigas. Se pide €79.935, unos €529/m².
 

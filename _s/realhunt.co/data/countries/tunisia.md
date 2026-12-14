@@ -85,7 +85,7 @@ https://realhunt.co/deal/tn-beni-khiar-duplex-pool-terrace-sea-views-177k
 
 ### Recently built villa with a pool 150 m from the beach in Kerkouane
 
-€150,487 · Kerkouane, Kélibia · 240 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-06
+€150,487 · Kerkouane, Kélibia · 240 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
 
 A recently built duplex villa with a pool on a 240 m² plot, just 150 metres from the beach at Kerkouane, with 175 m² covered and 3 bedrooms. Photos show a modern façade, a pool terrace, a rooftop with sea views and a sleek kitchen. Asking €150,487, about €627/m².
 
@@ -93,7 +93,7 @@ https://realhunt.co/deal/tn-kerkouane-villa-150k-hqtt
 
 ### Waterfront villa with sea views in Houmt Souk, Djerba
 
-€195,627 · Flouka, Houmt Souk, Djerba · 450 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-06
+€195,627 · Flouka, Houmt Souk, Djerba · 450 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
 
 A villa with 170 m² built on a 450 m² plot in Flouka, Houmt Souk, with direct waterfront access and a sea view, 3 minutes from the town centre. Two master suites upstairs, a lawned garden, a studio, and finishes the photos show as modern and high-end. Asking €195,627, about €435/m².
 
@@ -101,7 +101,7 @@ https://realhunt.co/deal/tn-flouka-villa-196k-e26o
 
 ### Djerbian houch with a pool in Houmt Souk
 
-€135,438 · Houmt Souk, Djerba · 250 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-06
+€135,438 · Houmt Souk, Djerba · 250 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A charming detached Djerbian houch with a swimming pool in Houmt Souk, close to all amenities, with 3 bedrooms and about 250 m². Photos show a whitewashed courtyard around the pool, blue doors, arches and traditional tiled floors. Asking €135,438, about €542/m².
 
@@ -109,7 +109,7 @@ https://realhunt.co/deal/tn-houmt-souk-house-135k-96nv
 
 ### Renovated 3-bedroom villa with swimming pool near Midoun, Djerba
 
-€96,460 · Midoun, Djerba · 3 bedrooms · RealHunt score 85 · added 2026-12-03
+€96,460 · Midoun, Djerba · 3 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A renovated small villa close to the centre of Midoun on Djerba island. Three bedrooms, each with its own shower room, a kitchen, a spacious living room, a swimming pool, an outdoor area and a carport. Asking €96,460.
 

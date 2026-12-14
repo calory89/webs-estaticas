@@ -45,7 +45,7 @@ https://realhunt.co/deal/sn-popenguine-sea-view-villa-terraces-beach-200k
 
 ### Two-storey 3-bedroom villa on 600 m² in Somone
 
-€149,000 · Somone, Mbour · 150 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-06
+€149,000 · Somone, Mbour · 150 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A charming two-storey villa of about 150 m² on a 600 m² plot in Somone, with 3 bedrooms, 2 shower rooms, a living and dining room, an open-plan kitchen and a pantry. Photos show a covered terrace with arches, tiled floors and a tropical garden. Asking €149,000, about €993/m².
 
@@ -61,7 +61,7 @@ https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k
 
 ### 4-bedroom sea-view villa in a secured estate in Ngaparou
 
-€241,000 · Ngaparou, Mbour · 300 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-06
+€241,000 · Ngaparou, Mbour · 300 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
 
 One of four two-storey villas in the second row from the sea in a 24-hour secured private residence in Ngaparou, with unobstructed ocean views, 300 m² and 4 bedrooms. Photos show flowering bougainvillea, a modern open kitchen and a bright living room. Asking €241,000, about €803/m².
 

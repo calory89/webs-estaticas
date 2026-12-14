@@ -81,7 +81,7 @@ https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481
 
 ### Large house with a wood stove on 867 m² in Rosario
 
-€54,939 · Rosario, Colonia · 213 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-06
+€54,939 · Rosario, Colonia · 213 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-14
 
 A large house of 213 m² on an 867 m² plot with trees in Rosario, with a big living room with a wood stove, 2 bedrooms, 2 bathrooms, a large garage, storage and a barbecue at the back. Some finishes and the wiring are still to do. Photos show a modern grey house and a big lawn. Asking US$59,340 (about €54,939), about €258/m².
 
@@ -97,7 +97,7 @@ https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cab
 
 ### 3-bedroom house on two plots of 1,152 m² near Cuchilla Alta
 
-€71,660 · Cuchilla Alta, Canelones · 210 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-06
+€71,660 · Cuchilla Alta, Canelones · 210 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A rural property of almost 1,200 m² on two independent adjoining plots near Cuchilla Alta, Los Titanes and La Tuna, with a 210 m² traditionally built main house on one and a large garage on the other. Photos show flowering bushes, a shady garden and a cosy lounge. Asking US$77,400 (about €71,660), about €341/m².
 

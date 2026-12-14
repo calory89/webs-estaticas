@@ -5,15 +5,15 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Bolivia
 
-Lista cambiada por última vez el 6 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 
 18 viviendas desde 39.811 € mediana 63.698 €
 
 ### Tres de esta lista
 
 - [Mejor notaNueva78.298 €Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa CruzCondominio Amaranto, Santa Cruz de la Sierra208 m² · 3 dorm. · 376 €/m² · 11 días en RealHunt](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884)
-- [La más barataNueva39.811 €Casa de 2 dormitorios en Condominio Patujú, Satélite NorteSatélite Norte, Santa Cruz2 dorm. · 8 días en RealHunt](https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621)
-- [Más metros por el dineroNueva63.698 €Casa quinta con 500 m² construidos en 600 m² en La GuardiaLas Palmas, La Guardia500 m² · 2 dorm. · 127 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851)
+- [La más barataNueva39.811 €Casa de 2 dormitorios en Condominio Patujú, Satélite NorteSatélite Norte, Santa Cruz2 dorm. · Añadida hoy](https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621)
+- [Más metros por el dineroNueva63.698 €Casa quinta con 500 m² construidos en 600 m² en La GuardiaLas Palmas, La Guardia500 m² · 2 dorm. · 127 €/m² · Añadida hoy](https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851)
 
 RealHunt tiene hoy 18 casas en venta en Bolivia, con precios de 39.811 € a 92.115 €. La más barata cuesta 39.811 €: [Casa de 2 dormitorios en Condominio Patujú, Satélite Norte](https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621), en Satélite Norte (2 dormitorios). El precio mediano es de 63.698 € (314 €/m²), frente a 99.090 € (854 €/m²) de las 1926 viviendas de RealHunt en 42 países.
 
@@ -53,35 +53,35 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 91Nueva59.717 €Casa familiar de dos plantas con unidad de alquilerLuján, Santa Cruz292 m² · 5 dorm. · 205 €/m² · 8 días en RealHuntUna casa familiar en una calle doble próxima a ser asfaltada en Luján, este de Santa Cruz, con 292 m² construidos en una parcela de 393 m² en dos…](https://realhunt.co/es/deal/bo-lujan-house-60k-0255)
 - [Nota 90Nueva92.115 €Casa nueva de 4 dormitorios con jardín y barbacoa cerca del 6.º anillo, sur Santa CruzAv. Santos Dumont, Santa Cruz de la Sierra160 m² · 4 dorm. · 576 €/m² · 11 días en RealHuntUna casa nueva, nunca habitada, de 160 m² en una parcela de 210 m² en Av.](https://realhunt.co/es/deal/bo-av-santos-dumont-house-92k-9898)
 - [Nota 90Nueva59.717 €Casa de 3 dormitorios en 450 m² en Condominio AkualandAkualand Guapay, Santa Cruz220 m² · 3 dorm. · 271 €/m² · 8 días en RealHuntUna casa con 220 m² construidos en una parcela de 450 m² en Condominio Akualand Guapay, norte de Santa Cruz, con 3 dormitorios (1 en suite)…](https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167)
-- [Nota 89Nueva63.698 €Casa quinta con 500 m² construidos en 600 m² en La GuardiaLas Palmas, La Guardia500 m² · 2 dorm. · 127 €/m² · 8 días en RealHuntUna casa quinta en Barrio Las Palmas en el camino al mirador en La Guardia, con 500 m² construidos en 600 m² de terreno: 2 dormitorios, una cocina…](https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851)
-- [Nota 88Nueva46.181 €Casa de 3 dormitorios con suite principal en parcela de 450 m² en AkualandAkualand Guapay, Santa Cruz158 m² · 3 dorm. · 292 €/m² · 8 días en RealHuntUna casa con 158 m² construidos en una parcela de 450 m² (10 × 45 m) en Urbanización Akualand Guapay, norte Santa Cruz, con 3 dormitorios incluida…](https://realhunt.co/es/deal/bo-akualand-guapay-house-46k-4145)
-- [Nota 87Nueva59.717 €Casa más apartamento en parcela de 360 m² en km 14, La GuardiaLa Guardia, Santa Cruz5 dorm. · 8 días en RealHuntDos edificios independientes en una parcela de 360 m² (12 × 30 m) en el desarrollo Balcón I en km 14 de la carretera La Guardia: una casa…](https://realhunt.co/es/deal/bo-la-guardia-house-60k-2315)
-- [Nota 86Nueva58.124 €Casa nueva de 3 dormitorios con jardín en Urbanización Norte VerdeNorte Verde, Santa Cruz180 m² · 3 dorm. · 323 €/m² · 8 días en RealHuntUna casa completamente nueva de 3 dormitorios con 180 m² construidos en una parcela de 300 m² en Urbanización Norte Verde en km 9 de Radial 26…](https://realhunt.co/es/deal/bo-norte-verde-house-58k-0369)
-- [Nota 85Nueva66.086 €Casa nueva de dos plantas con 4 dormitorios en el sur de Santa CruzZona Sur, Santa Cruz211 m² · 4 dorm. · 313 €/m² · 8 días en RealHuntUna casa completamente nueva de dos plantas en el sur de Santa Cruz con 211 m² construidos en una parcela de 300 m² (10 × 30 m): aparcamiento para…](https://realhunt.co/es/deal/bo-zona-sur-house-66k-9755)
-- [Nota 85Nueva71.660 €Casa de dos plantas con 3 dormitorios en un condominio con club en WarnesMirador de Aqualand, Warnes250 m² · 3 dorm. · 287 €/m² · 8 días en RealHuntUna casa de dos plantas en Condominio Mirador de Aqualand en km 14 al norte, con 250 m² construidos en un terreno de 240 m², 3 dormitorios (1 en…](https://realhunt.co/es/deal/bo-mirador-de-aqualand-house-72k-7395)
-- [Nota 85Nueva45.385 €Casa nueva de 3 dormitorios con jardínLa Tranquera, Cotoca123 m² · 3 dorm. · 369 €/m² · 8 días en RealHuntUna casa completamente nueva en la urbanización La Tranquera en la carretera a Cotoca, km 7, con 123 m² construidos en una parcela de 288 m²: un…](https://realhunt.co/es/deal/bo-la-tranquera-house-45k-6971)
-- [Nota 85Nueva39.811 €Casa de 2 dormitorios en Condominio Patujú, Satélite NorteSatélite Norte, Santa Cruz2 dorm. · 8 días en RealHuntUna casa independiente en Condominio Patujú, Satélite Norte, en la nueva carretera G77 con líneas de autobús pasando por el condominio, en una…](https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621)
+- [Nota 89Nueva63.698 €Casa quinta con 500 m² construidos en 600 m² en La GuardiaLas Palmas, La Guardia500 m² · 2 dorm. · 127 €/m² · Añadida hoyUna casa quinta en Barrio Las Palmas en el camino al mirador en La Guardia, con 500 m² construidos en 600 m² de terreno: 2 dormitorios, una cocina…](https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851)
+- [Nota 88Nueva46.181 €Casa de 3 dormitorios con suite principal en parcela de 450 m² en AkualandAkualand Guapay, Santa Cruz158 m² · 3 dorm. · 292 €/m² · Añadida hoyUna casa con 158 m² construidos en una parcela de 450 m² (10 × 45 m) en Urbanización Akualand Guapay, norte Santa Cruz, con 3 dormitorios incluida…](https://realhunt.co/es/deal/bo-akualand-guapay-house-46k-4145)
+- [Nota 87Nueva59.717 €Casa más apartamento en parcela de 360 m² en km 14, La GuardiaLa Guardia, Santa Cruz5 dorm. · Añadida hoyDos edificios independientes en una parcela de 360 m² (12 × 30 m) en el desarrollo Balcón I en km 14 de la carretera La Guardia: una casa…](https://realhunt.co/es/deal/bo-la-guardia-house-60k-2315)
+- [Nota 86Nueva58.124 €Casa nueva de 3 dormitorios con jardín en Urbanización Norte VerdeNorte Verde, Santa Cruz180 m² · 3 dorm. · 323 €/m² · Añadida hoyUna casa completamente nueva de 3 dormitorios con 180 m² construidos en una parcela de 300 m² en Urbanización Norte Verde en km 9 de Radial 26…](https://realhunt.co/es/deal/bo-norte-verde-house-58k-0369)
+- [Nota 85Nueva66.086 €Casa nueva de dos plantas con 4 dormitorios en el sur de Santa CruzZona Sur, Santa Cruz211 m² · 4 dorm. · 313 €/m² · Añadida hoyUna casa completamente nueva de dos plantas en el sur de Santa Cruz con 211 m² construidos en una parcela de 300 m² (10 × 30 m): aparcamiento para…](https://realhunt.co/es/deal/bo-zona-sur-house-66k-9755)
+- [Nota 85Nueva71.660 €Casa de dos plantas con 3 dormitorios en un condominio con club en WarnesMirador de Aqualand, Warnes250 m² · 3 dorm. · 287 €/m² · Añadida hoyUna casa de dos plantas en Condominio Mirador de Aqualand en km 14 al norte, con 250 m² construidos en un terreno de 240 m², 3 dormitorios (1 en…](https://realhunt.co/es/deal/bo-mirador-de-aqualand-house-72k-7395)
+- [Nota 85Nueva45.385 €Casa nueva de 3 dormitorios con jardínLa Tranquera, Cotoca123 m² · 3 dorm. · 369 €/m² · Añadida hoyUna casa completamente nueva en la urbanización La Tranquera en la carretera a Cotoca, km 7, con 123 m² construidos en una parcela de 288 m²: un…](https://realhunt.co/es/deal/bo-la-tranquera-house-45k-6971)
+- [Nota 85Nueva39.811 €Casa de 2 dormitorios en Condominio Patujú, Satélite NorteSatélite Norte, Santa Cruz2 dorm. · Añadida hoyUna casa independiente en Condominio Patujú, Satélite Norte, en la nueva carretera G77 con líneas de autobús pasando por el condominio, en una…](https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621)
 
 ### Compara las 18 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 314 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
-[Casa de 2 dormitorios en Condominio Patujú, Satélite Norte](https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621) | Satélite Norte, Santa Cruz | 39.811 € | · | · | 2 | 85 | 6 dic 2026
-[Casa nueva de 3 dormitorios con jardín en La Tranquera, Cotoca](https://realhunt.co/es/deal/bo-la-tranquera-house-45k-6971) | La Tranquera, Cotoca | 45.385 € | 123 m² | 369 €/m² | 3 | 85 | 6 dic 2026
-[Casa de 3 dormitorios con suite principal en parcela de 450 m² en Akualand](https://realhunt.co/es/deal/bo-akualand-guapay-house-46k-4145) | Akualand Guapay, Santa Cruz | 46.181 € | 158 m² | 292 €/m² | 3 | 88 | 6 dic 2026
+[Casa de 2 dormitorios en Condominio Patujú, Satélite Norte](https://realhunt.co/es/deal/bo-satelite-norte-house-40k-2621) | Satélite Norte, Santa Cruz | 39.811 € | · | · | 2 | 85 | 14 dic 2026
+[Casa nueva de 3 dormitorios con jardín en La Tranquera, Cotoca](https://realhunt.co/es/deal/bo-la-tranquera-house-45k-6971) | La Tranquera, Cotoca | 45.385 € | 123 m² | 369 €/m² | 3 | 85 | 14 dic 2026
+[Casa de 3 dormitorios con suite principal en parcela de 450 m² en Akualand](https://realhunt.co/es/deal/bo-akualand-guapay-house-46k-4145) | Akualand Guapay, Santa Cruz | 46.181 € | 158 m² | 292 €/m² | 3 | 88 | 14 dic 2026
 [Casa de 3 dormitorios con gran jardín en Urbanización San Francisco](https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669) | Valle Sánchez, Santa Cruz | 46.181 € | 180 m² | 257 €/m² | 3 | 91 | 6 dic 2026
 [Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz](https://realhunt.co/es/deal/bo-urb-andalucia-house-48k-0118) | Urb. Andalucía, Santa Cruz de la Sierra | 48.360 € | 160 m² | 302 €/m² | 3 | 94 | 3 dic 2026
-[Casa nueva de 3 dormitorios con jardín en Urbanización Norte Verde](https://realhunt.co/es/deal/bo-norte-verde-house-58k-0369) | Norte Verde, Santa Cruz | 58.124 € | 180 m² | 323 €/m² | 3 | 86 | 6 dic 2026
+[Casa nueva de 3 dormitorios con jardín en Urbanización Norte Verde](https://realhunt.co/es/deal/bo-norte-verde-house-58k-0369) | Norte Verde, Santa Cruz | 58.124 € | 180 m² | 323 €/m² | 3 | 86 | 14 dic 2026
 [Casa de 3 dormitorios en 450 m² en Condominio Akualand](https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167) | Akualand Guapay, Santa Cruz | 59.717 € | 220 m² | 271 €/m² | 3 | 90 | 6 dic 2026
-[Casa más apartamento en parcela de 360 m² en km 14, La Guardia](https://realhunt.co/es/deal/bo-la-guardia-house-60k-2315) | La Guardia, Santa Cruz | 59.717 € | · | · | 5 | 87 | 6 dic 2026
+[Casa más apartamento en parcela de 360 m² en km 14, La Guardia](https://realhunt.co/es/deal/bo-la-guardia-house-60k-2315) | La Guardia, Santa Cruz | 59.717 € | · | · | 5 | 87 | 14 dic 2026
 [Casa familiar de dos plantas con unidad de alquiler en Luján, Santa Cruz](https://realhunt.co/es/deal/bo-lujan-house-60k-0255) | Luján, Santa Cruz | 59.717 € | 292 m² | 205 €/m² | 5 | 91 | 6 dic 2026
-[Casa quinta con 500 m² construidos en 600 m² en La Guardia](https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851) | Las Palmas, La Guardia | 63.698 € | 500 m² | 127 €/m² | 2 | 89 | 6 dic 2026
-[Casa nueva de dos plantas con 4 dormitorios en el sur de Santa Cruz](https://realhunt.co/es/deal/bo-zona-sur-house-66k-9755) | Zona Sur, Santa Cruz | 66.086 € | 211 m² | 313 €/m² | 4 | 85 | 6 dic 2026
+[Casa quinta con 500 m² construidos en 600 m² en La Guardia](https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851) | Las Palmas, La Guardia | 63.698 € | 500 m² | 127 €/m² | 2 | 89 | 14 dic 2026
+[Casa nueva de dos plantas con 4 dormitorios en el sur de Santa Cruz](https://realhunt.co/es/deal/bo-zona-sur-house-66k-9755) | Zona Sur, Santa Cruz | 66.086 € | 211 m² | 313 €/m² | 4 | 85 | 14 dic 2026
 [Casa de 3 dormitorios en buen estado con aire acondicionado y garaje en Condominio Akualand](https://realhunt.co/es/deal/bo-condominio-akualand-house-69k-9239) | Condominio Akualand, north Santa Cruz de la Sierra | 69.086 € | 220 m² | 314 €/m² | 3 | 94 | 3 dic 2026
 [Casa de dos plantas con 3 dormitorios, garaje para 2 coches, norte Santa Cruz](https://realhunt.co/es/deal/bo-integracion-del-norte-house-69k-8548) | Integración del Norte, Santa Cruz de la Sierra | 69.086 € | 200 m² | 345 €/m² | 3 | 92 | 3 dic 2026
 [Casa nueva de 2 pisos con 3 dormitorios y jardín en Urb. Juan Pablo II, norte Santa Cruz](https://realhunt.co/es/deal/bo-urb-juan-pablo-ii-house-69k-1210) | Urb. Juan Pablo II, Santa Cruz de la Sierra | 69.086 € | 160 m² | 432 €/m² | 3 | 92 | 3 dic 2026
-[Casa de dos plantas con 3 dormitorios en un condominio con club en Warnes](https://realhunt.co/es/deal/bo-mirador-de-aqualand-house-72k-7395) | Mirador de Aqualand, Warnes | 71.660 € | 250 m² | 287 €/m² | 3 | 85 | 6 dic 2026
+[Casa de dos plantas con 3 dormitorios en un condominio con club en Warnes](https://realhunt.co/es/deal/bo-mirador-de-aqualand-house-72k-7395) | Mirador de Aqualand, Warnes | 71.660 € | 250 m² | 287 €/m² | 3 | 85 | 14 dic 2026
 [Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa Cruz](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884) | Condominio Amaranto, Santa Cruz de la Sierra | 78.298 € | 208 m² | 376 €/m² | 3 | 94 | 3 dic 2026
 [Casa nueva de 4 dormitorios con jardín grande en Condominio Santa Fe, este Santa Cruz](https://realhunt.co/es/deal/bo-condominio-santa-fe-house-86k-0015) | Condominio Santa Fe, Santa Cruz de la Sierra | 85.667 € | 205 m² | 418 €/m² | 4 | 93 | 3 dic 2026
 [Casa nueva de 4 dormitorios con jardín y barbacoa cerca del 6.º anillo, sur Santa Cruz](https://realhunt.co/es/deal/bo-av-santos-dumont-house-92k-9898) | Av. Santos Dumont, Santa Cruz de la Sierra | 92.115 € | 160 m² | 576 €/m² | 4 | 90 | 3 dic 2026
@@ -96,7 +96,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Precio mediano más bajo: Santa Cruz, 59.717 € entre 8 viviendas. El más alto: Santa Cruz de la Sierra, 78.298 € entre 6.
 - Extras que mencionan los anuncios: 11 con jardín, 11 con terraza, 14 con garaje, 2 con piscina.
 - Notas: de 85 a 94 sobre 98. La de mejor nota: [Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa Cruz](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884).
-- La más reciente, añadida el 6 de diciembre de 2026: [Casa de 3 dormitorios con gran jardín en Urbanización San Francisco](https://realhunt.co/es/deal/bo-valle-sanchez-house-46k-3669). 18 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 14 de diciembre de 2026: [Casa quinta con 500 m² construidos en 600 m² en La Guardia](https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851). 18 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 

@@ -225,7 +225,7 @@ https://realhunt.co/deal/pl-bielsk-podlaski-56k-483418
 
 ### Part of a pre-war palace with 2 hectares of land in Bronowo
 
-€57,004 · Bronowo, Kępice · 348 m² · RealHunt score 88 · added 2026-12-06
+€57,004 · Bronowo, Kępice · 348 m² · RealHunt score 88 · added 2026-12-14
 
 A substantial part of a pre-war palace, 348.44 m² with 7 rooms, in the picturesque village of Bronowo near Kępice, Pomerania, with about 2 hectares of land; the listing says it has been checked for legal and formal matters. Photos show an old carved front door, tall windows and green fields and orchards around it. Asking €57,004, about €164/m².
 
@@ -241,7 +241,7 @@ https://realhunt.co/deal/pl-stary-sacz-renovated-house-garden-148k
 
 ### Brick and timber house on a 2,061 m² plot in Chwaszczewo
 
-€26,722 · Chwaszczewo, Sidra · 179 m² · RealHunt score 87 · added 2026-12-06
+€26,722 · Chwaszczewo, Sidra · 179 m² · RealHunt score 87 · added 2026-12-14
 
 A house of about 179 m² with 8 rooms in the peaceful village of Chwaszczewo, Sidra, on a 2,061 m² plot; the lower part is brick and the living area is timber-framed, and the inside is unfinished. Photos show a tall wooden house on a large green field with open countryside. Asking €26,722, about €149/m².
 
@@ -249,7 +249,7 @@ https://realhunt.co/deal/pl-chwaszczewo-house-27k-trvj
 
 ### Old half-timbered house in a green plot in Radłówka
 
-€27,727 · Radłówka, Lwówek Śląski · 170 m² · RealHunt score 87 · added 2026-12-06
+€27,727 · Radłówka, Lwówek Śląski · 170 m² · RealHunt score 87 · added 2026-12-14
 
 A house of about 170 m² on a 745 m² plot in the quiet village of Radłówka near Lwówek Śląski, Lower Silesia, surrounded by trees and meadows, a place for a renovation project away from the city. Photos show a brick and half-timbered house in a garden with tall trees. Asking €27,727, about €163/m².
 
@@ -257,7 +257,7 @@ https://realhunt.co/deal/pl-radowka-house-28k-v06t
 
 ### Farmstead with a house and three outbuildings on 3,800 m² in Prusy
 
-€35,555 · Prusy, Ożarów · 135 m² · RealHunt score 87 · added 2026-12-06
+€35,555 · Prusy, Ożarów · 135 m² · RealHunt score 87 · added 2026-12-14
 
 A scenic farmstead plot of 3,829 m² in Prusy near Ożarów, with a detached house and three outbuildings, surrounded by fields, on a municipal asphalt road. Photos from the air show wide open farmland. Asking €35,555, about €263/m².
 
@@ -265,7 +265,7 @@ https://realhunt.co/deal/pl-prusy-house-36k-8eh8
 
 ### Hilltop house with 3,100 m² in the Izera foothills
 
-€47,482 · Gryfów Śląski, Lower Silesia · 350 m² · RealHunt score 87 · added 2026-12-06
+€47,482 · Gryfów Śląski, Lower Silesia · 350 m² · RealHunt score 87 · added 2026-12-14
 
 A 350 m² house with 7 rooms on a picturesque hill in the Izera foothills near Gryfów Śląski, on a 3,100 m² plot with space and privacy. It needs work. Photos taken from the air show green rolling hills and woodland all around. Asking €47,482, about €136/m².
 
@@ -273,7 +273,7 @@ https://realhunt.co/deal/pl-gryfow-slaski-house-47k-eu9g
 
 ### Two-storey house with 6 rooms on 1,600 m² between Żary and Iłowa
 
-€56,583 · Lutynka, Żagań · 200 m² · RealHunt score 87 · added 2026-12-06
+€56,583 · Lutynka, Żagań · 200 m² · RealHunt score 87 · added 2026-12-14
 
 A detached two-storey house of about 200 m² in the village of Lutynka, between Żary and Iłowa, on a 1,600 m² plot, with 6 rooms, a kitchen and bathroom; an extra 6,700 m² of land can be bought. Photos show a white house in a green garden. Asking €56,583, about €283/m².
 
@@ -313,7 +313,7 @@ https://realhunt.co/deal/pl-hajnowka-75k-883552
 
 ### Wooden house on 1,200 m² in the centre of Pacanów
 
-€45,211 · Pacanów, Busko-Zdrój · 119 m² · RealHunt score 86 · added 2026-12-06
+€45,211 · Pacanów, Busko-Zdrój · 119 m² · RealHunt score 86 · added 2026-12-14
 
 A detached house of about 119 m² on a 0.12-hectare plot in a very good location in the centre of Pacanów, close to shops, schools and services. Photos show a traditional wooden house with a covered porch, a big garden and a furnished interior. Asking €45,211, about €380/m².
 
@@ -321,7 +321,7 @@ https://realhunt.co/deal/pl-pacanow-house-45k-n31l
 
 ### 220 m² house with 7 rooms on a 1,500 m² plot in Bzowo
 
-€56,419 · Bzowo, Kobylnica · 220 m² · RealHunt score 86 · added 2026-12-06
+€56,419 · Bzowo, Kobylnica · 220 m² · RealHunt score 86 · added 2026-12-14
 
 A 220 m² house with 7 rooms on a 1,500 m² plot in the village of Bzowo near Słupsk, with all utilities available and plenty of scope for renovation; the listing says it has been checked for legal compliance. Photos show a large old two-storey house, a wooden staircase and wide rooms. Asking €56,419, about €256/m².
 
@@ -329,7 +329,7 @@ https://realhunt.co/deal/pl-bzowo-house-56k-7m38
 
 ### 160 m² homestead with two entrances near Łowicz
 
-€59,978 · Domaniewice, Łowicz · 160 m² · RealHunt score 86 · added 2026-12-06
+€59,978 · Domaniewice, Łowicz · 160 m² · RealHunt score 86 · added 2026-12-14
 
 A 160 m² house with two independent entrances on a 1,350 m² homestead near Łowicz and Głowno, suited to two generations. It needs a complete renovation. Photos show a white two-storey house with balconies and furnished rooms. Asking €59,978, about €375/m².
 
@@ -369,7 +369,7 @@ https://realhunt.co/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k
 
 ### 19th-century house with outbuildings on 400 m² in Nowogrodziec
 
-€49,023 · Nowogrodziec, Bolesławiec · 150 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-06
+€49,023 · Nowogrodziec, Bolesławiec · 150 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A detached house built in the late 19th century in Nowogrodziec, with about 150 m² in all (95 m² usable), on a 400 m² plot with outbuildings. Photos show a furnished, lived-in interior with a fitted kitchen and a modern shower. Asking €49,023, about €327/m².
 

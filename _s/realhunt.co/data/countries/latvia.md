@@ -45,7 +45,7 @@ https://realhunt.co/deal/lv-gauja-house-80k-35jh
 
 ### Brick holiday lodge with a sauna and its own beach on the Daugava
 
-€62,000 · Naudiši, Krāslava · 540 m² · RealHunt score 87 · added 2026-12-06
+€62,000 · Naudiši, Krāslava · 540 m² · RealHunt score 87 · added 2026-12-14
 
 A former holiday base of 540 m² by the bends of the Daugava river in Naudiši, Krāslava, on 0.8 hectares of land that borders the river with its own beach, used in recent years as a summer house. The main two-storey brick building has 6 rooms and a sauna. Photos show pine forest, a large hall and bright rooms. Asking €62,000, about €115/m².
 
@@ -53,7 +53,7 @@ https://realhunt.co/deal/lv-naudisi-house-62k-bxvr
 
 ### Two-storey house on a 2,116 m² plot in a quiet part of Sigulda
 
-€74,000 · Nākotnes iela, Sigulda · 246 m² · RealHunt score 87 · added 2026-12-06
+€74,000 · Nākotnes iela, Sigulda · 246 m² · RealHunt score 87 · added 2026-12-14
 
 A two-storey house with a total area of 246.6 m² and 9 rooms on a large 2,116 m² plot in a quiet area of private houses in Sigulda. It needs full renovation inside. Photos show a big field around the house, high ceilings, large windows and old tiled stoves. Asking €74,000, about €301/m².
 
@@ -61,7 +61,7 @@ https://realhunt.co/deal/lv-nakotnes-iela-house-74k-a009
 
 ### Log house with a reed roof on 3,000 m² in Ropaži, near Riga
 
-€120,000 · Ropaži, Riga · 401 m² · RealHunt score 86 · added 2026-12-06
+€120,000 · Ropaži, Riga · 401 m² · RealHunt score 86 · added 2026-12-14
 
 An architect-designed home built from quality logs, with a reed roof and natural fieldstone foundations, in Ropaži near Riga. 401 m² in all (353 m² inside) on a 3,000 m² plot, with ground-source heat pump heating. The interior still needs finishing work, which the photos show. Asking €120,000, about €299/m².
 

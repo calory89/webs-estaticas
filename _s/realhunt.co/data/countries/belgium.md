@@ -29,7 +29,7 @@ https://realhunt.co/deal/be-herstal-house-99k-wi6v
 
 ### 5-bedroom detached house on 1,836 m² in Blaton
 
-€249,000 · Blaton, Hainaut · 327 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-06
+€249,000 · Blaton, Hainaut · 327 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A spacious three-sided house with 230 m² of living space, 5 bedrooms, 130 m² of outbuildings and a terrace on a 1,836 m² plot in Blaton, partly renovated. Photos show beamed ceilings, a large living room with a fireplace, a fitted kitchen and a conservatory. Asking €249,000, about €761/m².
 

@@ -69,7 +69,7 @@ https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k
 
 ### Freshly renovated 2-bedroom townhouse in Lam Luk Ka, Pathum Thani
 
-€28,720 · Lam Luk Ka, Pathum Thani · 100 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-06
+€28,720 · Lam Luk Ka, Pathum Thani · 100 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A 100 m² two-storey townhouse with 2 bedrooms in the Master Home project along Khlong 7, Lam Luk Ka, Pathum Thani. Photos show freshly painted white walls, new glossy tiles and a rebuilt kitchen. Asking €28,720, about €287/m².
 

@@ -218,7 +218,7 @@ https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
 
 ### Traditional stone maisonette with 4 bedrooms in Agros, North Corfu
 
-€73,000 · Agios Athanasios, Agros, Corfu · 160 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-06
+€73,000 · Agios Athanasios, Agros, Corfu · 160 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-14
 
 A traditional stone maisonette of 160 m² in Agios Athanasios, Agros, in northern Corfu, on a 150 m² plot, with a living room, a kitchen, a bathroom and 4 bedrooms. Photos show a stone house in a village square, wooden ceilings, wooden floors and simply furnished bedrooms. Asking €73,000, about €456/m².
 

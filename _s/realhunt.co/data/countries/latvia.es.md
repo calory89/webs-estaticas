@@ -45,7 +45,7 @@ https://realhunt.co/es/deal/lv-gauja-house-80k-35jh
 
 ### Albergue de vacaciones de ladrillo con sauna y playa propia en el Daugava
 
-62.000 € · Naudiši, Krāslava · 540 m² · nota RealHunt 87 · añadida el 2026-12-06
+62.000 € · Naudiši, Krāslava · 540 m² · nota RealHunt 87 · añadida el 2026-12-14
 
 Una antigua base de vacaciones de 540 m² en las curvas del río Daugava en Naudiši, Krāslava, en 0,8 hectáreas de terreno que linda con el río y tiene su propia playa, utilizada en los últimos años como casa de verano. El edificio principal de dos pisos de ladrillo tiene 6 habitaciones y una sauna. Las fotos muestran bosque de pinos, un gran salón y habitaciones luminosas. Precio solicitado €62.000, aproximadamente €115/m².
 
@@ -53,7 +53,7 @@ https://realhunt.co/es/deal/lv-naudisi-house-62k-bxvr
 
 ### Casa de dos plantas en una parcela de 2.116 m² en una zona tranquila de Sigulda
 
-74.000 € · Nākotnes iela, Sigulda · 246 m² · nota RealHunt 87 · añadida el 2026-12-06
+74.000 € · Nākotnes iela, Sigulda · 246 m² · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de dos plantas con una superficie total de 246,6 m² y 9 habitaciones en una gran parcela de 2.116 m² en una zona tranquila de casas particulares en Sigulda. Necesita una renovación completa interior. Las fotos muestran un gran campo alrededor de la casa, techos altos, ventanas grandes y viejas estufas de azulejos. Se pide €74.000, unos €301/m².
 
@@ -61,7 +61,7 @@ https://realhunt.co/es/deal/lv-nakotnes-iela-house-74k-a009
 
 ### Casa de troncos con tejado de caña en 3.000 m² en Ropaži, cerca de Riga
 
-120.000 € · Ropaži, Riga · 401 m² · nota RealHunt 86 · añadida el 2026-12-06
+120.000 € · Ropaži, Riga · 401 m² · nota RealHunt 86 · añadida el 2026-12-14
 
 Una vivienda diseñada por un arquitecto construida con troncos de calidad, con tejado de caña y cimientos naturales de piedra de campo, en Ropaži cerca de Riga. 401 m² en total (353 m² interior) en una parcela de 3.000 m², con calefacción por bomba de calor de fuente terrestre. El interior aún necesita trabajos de acabado, que las fotos muestran. Se pide €120.000, unos €299/m².
 

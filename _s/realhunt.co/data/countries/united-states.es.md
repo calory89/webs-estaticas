@@ -444,7 +444,7 @@ https://realhunt.co/es/deal/us-alpena-mi-cedar-ceiling-house-across-from-lake-hu
 
 ### Casa de 1899 de 4 dormitorios con chimenea y dos salones en Bay City
 
-64.603 € · Bay City, Michigan · 188 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-13
+64.603 € · Bay City, Michigan · 188 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
 
 Una casa histórica de 2.025 pies cuadrados (unos 188 m²) construida en 1899 en Bay City, Míchigan, conservada por la misma familia durante 71 años. Tiene 4 dormitorios, 1,5 baños, un sótano completo, lavandería en la planta baja, una escalera monumental, dos salones adyacentes y una chimenea detallada, con suelo de madera bajo muchas de las moquetas. El anuncio dice que está lista para reformas. Impuesto sobre la propiedad unos 1.556 $ estadounidenses al año. Se pide 69.900 $ estadounidenses (unos 64.603 €), unos 344 €/m².
 
@@ -452,7 +452,7 @@ https://realhunt.co/es/deal/us-bay-city-house-65k-0zep
 
 ### Casa actualizada de 3 dormitorios con habitación de oficina y garaje grande en Freeport
 
-69.224 € · Freeport, Illinois · 159 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-13
+69.224 € · Freeport, Illinois · 159 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
 
 Una casa actualizada de 1.709 pies cuadrados (aproximadamente 159 m²) en Freeport, Illinois, con 3 dormitorios, 1 cuarto de baño, un porche delantero cerrado, un área de comedor con barra de desayuno, un gran salón, una pequeña habitación adicional para oficina y un garaje separado extragrande de 16 × 22 pies. Precio solicitado US$74.900 (aproximadamente €69.224), aproximadamente €435/m².
 
@@ -460,7 +460,7 @@ https://realhunt.co/es/deal/us-freeport-house-69k-weik
 
 ### Casa victoriana de 1924 de 6 dormitorios con techos altos en Salina
 
-73.475 € · Salina, Kansas · 245 m² · 6 dormitorios · nota RealHunt 89 · añadida el 2026-12-13
+73.475 € · Salina, Kansas · 245 m² · 6 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
 
 Una casa victoriana clásica construida en 1924 en Salina, Kansas, con 2.638 sq ft (aproximadamente 245 m²), 6 dormitorios y 2,5 baños. El anuncio señala techos altos, muchos de los adornos y acabados originales, y una sala de lavandería separada en la planta principal. Impuesto de propiedad aproximadamente US$1.445 al año. Se pide US$79.500 (aproximadamente €73.475), aproximadamente €300/m².
 
@@ -468,7 +468,7 @@ https://realhunt.co/es/deal/us-salina-house-73k-6xds
 
 ### Casa de 2.600 sq ft con 5 dormitorios y suelos de parqué en el sur de Elmira
 
-78.466 € · Elmira, New York · 242 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-13
+78.466 € · Elmira, New York · 242 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
 
 Una casa de 2.600 sq ft (aproximadamente 242 m²) construida en 1890 en el sur de Elmira, Nueva York, con 5 dormitorios, 2 baños, suelos de parqué en toda la casa, techos altos, un porche delantero grande, revestimiento de vinilo y un tejado más nuevo. El agente señala que también podría funcionar como dos unidades con entradas separadas. Impuesto sobre la propiedad aproximadamente US$3,181 al año. Pidiendo US$84,900 (aproximadamente €78,466), aproximadamente €324/m².
 
@@ -524,7 +524,7 @@ https://realhunt.co/es/deal/us-chicago-portage-park-4850-500k
 
 ### Casa de 1860 de 5 dormitorios en el Registro Nacional en el centro de Elmira
 
-55.360 € · Elmira, New York · 158 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-13
+55.360 € · Elmira, New York · 158 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una casa de 5 dormitorios y 2 baños de 1.705 pies cuadrados (unos 158 m²) construida en 1860 en Elmira, Nueva York, incluida en el Registro Nacional de Lugares Históricos. Tiene una escalera doble y un patio trasero vallado, y está a menos de media manzana del pabellón al borde del centro. El agente dice que necesita algo de trabajo. Impuesto sobre la propiedad unos 3.241 $ estadounidenses al año. Se pide 59.900 $ estadounidenses (unos 55.360 €), unos 350 €/m².
 
@@ -540,7 +540,7 @@ https://realhunt.co/es/deal/us-north-fort-myers-remodeled-house-lake-views-69k
 
 ### Casa de 3 dormitorios con cocina renovada en Altoona
 
-73.845 € · Altoona, Pennsylvania · 172 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-13
+73.845 € · Altoona, Pennsylvania · 172 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una casa de 1.853 sq ft (aproximadamente 172 m²) en Altoona, Pennsylvania, con 3 dormitorios y 1,5 baños. Las fotos muestran una cocina grande con armarios oscuros nuevos y electrodomésticos de acero inoxidable. Impuesto de propiedad aproximadamente US$1.289 al año. Se pide US$79.900 (aproximadamente €73.845), aproximadamente €429/m².
 
@@ -548,7 +548,7 @@ https://realhunt.co/es/deal/us-altoona-house-74k-pg0e
 
 ### Casa de 4 dormitorios con porche envolvente y trabajos en madera finos en Meadville
 
-76.248 € · Meadville, Pennsylvania · 195 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-13
+76.248 € · Meadville, Pennsylvania · 195 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una casa de dos pisos de 2.096 sq ft (aproximadamente 195 m²) en Meadville, Pennsylvania, con 4 dormitorios, 1,5 baños, un gran porche frontal parcialmente envolvente, trabajos en madera de alta calidad en las áreas de estar, un garaje independiente y un gran área adicional en la tercera planta. Impuesto de propiedad aproximadamente US$1.584 al año. Se pide US$82.500 (aproximadamente €76.248), aproximadamente €391/m².
 
@@ -556,7 +556,7 @@ https://realhunt.co/es/deal/us-meadville-house-76k-qohl
 
 ### Casa de 3 dormitorios con patio vallado y garaje para dos coches en Freeport
 
-78.558 € · Freeport, Illinois · 169 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-13
+78.558 € · Freeport, Illinois · 169 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una casa de 1.820 sq ft (aproximadamente 169 m²) en Freeport, Illinois, con 3 dormitorios, 2 baños, una gran sala de estar con ventana panorámica, un comedor formal, un área de oficina, una ampliación trasera, un patio vallado y un garaje independiente de dos plazas en una parcela de 0,21 acres. Se pide US$85.000 (aproximadamente €78.558), aproximadamente €465/m².
 
@@ -564,7 +564,7 @@ https://realhunt.co/es/deal/us-freeport-house-79k-j7r3
 
 ### Casa de 3 dormitorios con tejado nuevo, terraza y porche cerrado en Richmond
 
-79.482 € · Richmond, Indiana · 156 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-13
+79.482 € · Richmond, Indiana · 156 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una casa de 1.680 pies cuadrados (aproximadamente 156 m²) construida en 1950 en el sudeste de Richmond, Indiana, con 3 dormitorios y 1 baño en una parcela de 0,24 acres. El anuncio menciona un tejado completamente nuevo, una caldera y un calentador de agua más nuevos, un sótano seco, una terraza, un porche cubierto y un porche cerrado. Impuesto sobre la propiedad aproximadamente US$427 al año. Precio solicitado US$86.000 (aproximadamente 79.482 EUR), aproximadamente 510 EUR/m².
 
@@ -580,7 +580,7 @@ https://realhunt.co/es/deal/mckeesport-82875
 
 ### Casa de 4 dormitorios con cocina nueva y dos porches en Elmira
 
-83.087 € · Elmira, New York · 158 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-13
+83.087 € · Elmira, New York · 158 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una casa de 1.702 pies cuadrados (aproximadamente 158 m²) en Elmira, Nueva York, con 4 dormitorios (espacio para un quinto o una oficina), 1,5 baños, una cocina actualizada con armarios y encimeras nuevos, porches delantero y trasero cubiertos y aparcamiento fuera de la calle. Impuesto de propiedad aproximadamente US$3.388 al año. Pidiendo US$89.900 (aproximadamente €83.087), aproximadamente €526/m².
 
@@ -628,7 +628,7 @@ https://realhunt.co/es/deal/us-tampa-8105-325k
 
 ### Casa de 5 dormitorios de 1909 en un lote de 0,17 acres en New Castle
 
-69.224 € · New Castle, Pennsylvania · 170 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-13
+69.224 € · New Castle, Pennsylvania · 170 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de 1.826 pies cuadrados (aproximadamente 170 m²) construida en 1909 en New Castle, Pennsylvania, con 5 dormitorios y 1 cuarto de baño en un lote de 0,17 acres. Las fotos del anuncio muestran solo el exterior: una casa ordenada de dos pisos con un césped. Impuesto sobre la propiedad aproximadamente US$3.300 al año. Precio solicitado US$74.900 (aproximadamente €69.224), aproximadamente €407/m².
 
@@ -636,7 +636,7 @@ https://realhunt.co/es/deal/us-new-castle-house-69k-1ufh
 
 ### Casa de 2 dormitorios con porche de ancho completo en Massena
 
-69.316 € · Massena, New York · 135 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-13
+69.316 € · Massena, New York · 135 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de 1.448 pies cuadrados (aproximadamente 135 m²) construida en 1910 en Massena, Nueva York, con 2 dormitorios, 1,5 baños, un porche cubierto en todo el frente, pisos de madera en las salas de estar y comedor y dos habitaciones traseras. La nueva cocina de arce no está terminada; los armarios restantes vienen con la casa. Impuesto sobre la propiedad aproximadamente US$3.018 al año. Precio solicitado US$75.000 (aproximadamente 69.316 EUR), aproximadamente 513 EUR/m².
 
@@ -660,7 +660,7 @@ https://realhunt.co/es/deal/us-madawaska-79k-677888
 
 ### Casa de 4 dormitorios con calefacción nueva y garaje en Clinton, Iowa
 
-82.255 € · Clinton, Iowa · 198 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-13
+82.255 € · Clinton, Iowa · 198 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de 2.136 pies cuadrados (aproximadamente 198 m²) en Clinton, Iowa, con 4 dormitorios, 1 baño, porche delantero, porche trasero cerrado y lavadero en planta principal. El anuncio menciona una calefacción de 2024, un calentador de agua de 2022, ventanas de reemplazo y un garaje independiente construido en 2015. Impuesto sobre la propiedad aproximadamente US$2.340 al año. Pidiendo US$89.000 (aproximadamente €82.255), aproximadamente €415/m².
 
@@ -668,7 +668,7 @@ https://realhunt.co/es/deal/us-clinton-house-82k-nulh
 
 ### Casa de 3 dormitorios con ampliación de techo abovedado y chimenea de gas en Massena
 
-87.800 € · Massena, New York · 151 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-13
+87.800 € · Massena, New York · 151 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de dos plantas bien mantenida de 1.626 pies cuadrados (aproximadamente 151 m²) construida en 1934 en Massena, Nueva York, con 3 dormitorios, 2 baños completos y una gran ampliación trasera con techos abovedados y una chimenea de gas. La cocina tiene una isla, todos los electrodomésticos incluyendo lavadora y secadora se quedan, y las ventanas fueron actualizadas. Impuesto de propiedad aproximadamente US$3.755 al año. Pidiendo US$95.000 (aproximadamente €87.800), aproximadamente €581/m².
 
@@ -788,7 +788,7 @@ https://realhunt.co/es/deal/us-chicago-norwood-park-4945-575k
 
 ### Casa de dos plantas con 3 dormitorios y garaje para dos coches en Richmond
 
-64.695 € · Richmond, Indiana · 150 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-13
+64.695 € · Richmond, Indiana · 150 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de dos plantas de 1.620 sq ft (unos 150 m²) en Richmond, Indiana, con 3 dormitorios, un cuarto de baño completo y un garaje independiente para dos coches. Las fotos muestran habitaciones pintadas con suelos de madera. Construida antes de 1978, por lo que el anuncio advierte que puede haber pintura con plomo. Se pide US$70.000 (unos €64.695), unos €431/m².
 
@@ -796,7 +796,7 @@ https://realhunt.co/es/deal/us-richmond-house-65k-ncsl
 
 ### Casa de 4 dormitorios con tejado de metal y garaje en Upper Yoder, Johnstown
 
-73.013 € · Johnstown, Pennsylvania · 132 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-13
+73.013 € · Johnstown, Pennsylvania · 132 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de 1.416 pies cuadrados (aproximadamente 132 m²) construida en 1945 en Upper Yoder Township, Johnstown, Pensilvania, con 4 dormitorios, 1,5 baños, una cocina abierta y comedor con isla, grandes ventanas de imagen sobre un patio privado, un garaje de un coche a través de un pasillo cubierto y un tejado de metal nuevo. Impuesto sobre la propiedad aproximadamente US$2.147 al año. Precio solicitado US$79.000 (aproximadamente 73.013 EUR), aproximadamente 553 EUR/m².
 
@@ -804,7 +804,7 @@ https://realhunt.co/es/deal/us-johnstown-house-73k-yvse
 
 ### Casa grande de los años 20 de 3 dormitorios en una calle tranquila en Sharon
 
-73.845 € · Sharon, Pennsylvania · 204 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-13
+73.845 € · Sharon, Pennsylvania · 204 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de 2.200 pies cuadrados (aproximadamente 204 m²) construida en 1920 en Sharon, Pennsylvania, con 3 dormitorios grandes y 1 baño en una parcela de 0,12 acres. Las fotos muestran suelos de madera maciza. Impuesto sobre la propiedad aproximadamente US$2.361 al año. Precio solicitado US$79.900 (aproximadamente €73.845), aproximadamente €362/m².
 
@@ -812,7 +812,7 @@ https://realhunt.co/es/deal/us-sharon-house-74k-mq0n
 
 ### Casa de ladrillo macizo de 1911 con pisos de madera y garaje en Richmond
 
-87.338 € · Richmond, Indiana · 194 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-13
+87.338 € · Richmond, Indiana · 194 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de ladrillo macizo construida en 1911 en Richmond, Indiana, con 2.092 pies cuadrados (aproximadamente 194 m²), 3 dormitorios y 2 baños. El anuncio menciona pisos de madera en toda la casa, un garaje independiente y un cobertizo de almacenamiento grande nuevo. Precio solicitado US$94.500 (aproximadamente 87.338 EUR), aproximadamente 450 EUR/m².
 
@@ -892,7 +892,7 @@ https://realhunt.co/es/deal/us-chicago-forest-glen-5369-589k
 
 ### Amplia casa de 4 dormitorios con despacho y nivel adicional en New Castle
 
-73.845 € · New Castle, Pennsylvania · 158 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-13
+73.845 € · New Castle, Pennsylvania · 158 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa de 1.700 pies cuadrados (aproximadamente 158 m²) en New Castle, Pensilvania, con 4 dormitorios y 2 baños completos. El anuncio describe una entrada de escaleras, un salón de tamaño extra grande, un comedor abierto, una cocina con despacho contiguo y tres dormitorios grandes en el piso superior más un nivel adicional. Impuesto sobre la propiedad aproximadamente US$1.310 al año. Precio solicitado US$79.900 (aproximadamente 73.845 EUR), aproximadamente 467 EUR/m².
 
@@ -900,7 +900,7 @@ https://realhunt.co/es/deal/us-new-castle-house-74k-ls1z
 
 ### Casa de 4 dormitorios con garaje para tres coches en Oil City
 
-74.769 € · Oil City, Pennsylvania · 139 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-13
+74.769 € · Oil City, Pennsylvania · 139 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa de 1.500 pies cuadrados (aproximadamente 139 m²) en Oil City, Pensilvania, con 4 dormitorios, 1 baño y un garaje independiente para tres coches, descrito por el agente como en condición de ocupación inmediata. Impuesto sobre la propiedad aproximadamente 976 dólares estadounidenses al año. Pidiendo 80.900 dólares estadounidenses (aproximadamente 74.769 €), aproximadamente 538 €/m².
 
@@ -908,7 +908,7 @@ https://realhunt.co/es/deal/us-oil-city-house-75k-0ukl
 
 ### Casa de dos plantas con 4 dormitorios en Freeport
 
-83.087 € · Freeport, Illinois · 148 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-13
+83.087 € · Freeport, Illinois · 148 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa de dos plantas de 1.594 pies cuadrados (aproximadamente 148 m²) en Freeport, Illinois, con 4 dormitorios y 2 baños en una calle arbolada. Las fotos muestran una casa blanca con jardín delantero y una cocina de madera. Pidiendo US$89.900 (aproximadamente €83.087), aproximadamente €561/m².
 

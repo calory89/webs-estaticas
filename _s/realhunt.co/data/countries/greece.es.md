@@ -218,7 +218,7 @@ https://realhunt.co/es/deal/gr-achladia-traditional-stone-house-sea-views-86k
 
 ### Casa adosada tradicional de piedra con 4 dormitorios en Agros, norte de Corfú
 
-73.000 € · Agios Athanasios, Agros, Corfu · 160 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-06
+73.000 € · Agios Athanasios, Agros, Corfu · 160 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
 
 Una casa adosada tradicional de piedra de 160 m² en Agios Athanasios, Agros, en el norte de Corfú, en una parcela de 150 m², con una sala de estar, una cocina, un cuarto de baño y 4 dormitorios. Las fotos muestran una casa de piedra en una plaza de pueblo, techos de madera, suelos de madera y dormitorios simplemente amueblados. Se pide €73.000, unos €456/m².
 

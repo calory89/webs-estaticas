@@ -45,7 +45,7 @@ https://realhunt.co/es/deal/sn-popenguine-sea-view-villa-terraces-beach-200k
 
 ### Villa de 2 plantas con 3 dormitorios en 600 m² en Somone
 
-149.000 € · Somone, Mbour · 150 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+149.000 € · Somone, Mbour · 150 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una encantadora villa de 2 plantas de aproximadamente 150 m² en una parcela de 600 m² en Somone, con 3 dormitorios, 2 baños, un salón y comedor, una cocina de planta abierta y una despensa. Las fotos muestran una terraza cubierta con arcos, suelos de azulejos y un jardín tropical. Precio solicitado 149.000 EUR, aproximadamente 993 EUR/m².
 
@@ -61,7 +61,7 @@ https://realhunt.co/es/deal/sn-warang-villa-private-pool-garden-205k
 
 ### Villa de 4 dormitorios con vistas al mar en una urbanización cerrada en Ngaparou
 
-241.000 € · Ngaparou, Mbour · 300 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+241.000 € · Ngaparou, Mbour · 300 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una de cuatro villas de dos pisos en la segunda fila desde el mar en una residencia privada cerrada 24 horas en Ngaparou, con vistas al océano sin obstrucciones, 300 m² y 4 dormitorios. Las fotos muestran buganvillas en flor, una cocina moderna abierta y una sala de estar luminosa. Pidiendo €241.000, aproximadamente €803/m².
 

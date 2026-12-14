@@ -29,7 +29,7 @@ https://realhunt.co/es/deal/be-herstal-house-99k-wi6v
 
 ### Casa independiente de 5 dormitorios en 1.836 m² en Blaton
 
-249.000 € · Blaton, Hainaut · 327 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-06
+249.000 € · Blaton, Hainaut · 327 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una casa espaciosa de tres lados con 230 m² de espacio habitable, 5 dormitorios, 130 m² de edificios anexos y una terraza en una parcela de 1.836 m² en Blaton, parcialmente renovada. Las fotos muestran techos con vigas, una gran sala de estar con chimenea, una cocina equipada y una galería de cristal. Pidiendo 249.000 €, aproximadamente 761 €/m².
 

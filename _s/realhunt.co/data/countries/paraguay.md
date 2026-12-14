@@ -37,7 +37,7 @@ https://realhunt.co/deal/py-barrio-cristobal-colon-house-88k-5213
 
 ### New 2-bedroom house with large lawned garden on 447 m² in Itauguá
 
-€49,618 · Barrio Cañadita, Itauguá, Central · 107 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-03
+€49,618 · Barrio Cañadita, Itauguá, Central · 107 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
 
 A new model home of 107 m² on a fully walled 447 m² plot in Barrio Cañadita, Itauguá. 2 bedrooms, a living room with integrated kitchen and dining area, fitted kitchen with granite double sink, a full bathroom, space for 3 cars, a front garden and a large lawned back garden. Water and electricity meters connected. Asking US$53,865 (about €49,618, €464/m²).
 

@@ -45,7 +45,7 @@ https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k
 
 ### Casa de campo de 6 dormitorios en 4 hectáreas cerca de Frutillar
 
-109.680 € · Collihuinco, Purranque, Los Lagos · 200 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-06
+109.680 € · Collihuinco, Purranque, Los Lagos · 200 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa de dos plantas de 200 m² con 6 dormitorios en una propiedad completamente cercada y suavemente ondulada de 4 hectáreas en Collihuinco, Purranque, aproximadamente a 45 km de Frutillar y a 18 km de Fresia. Las fotos muestran pastos verdes, un gran granero de madera y amplias vistas del campo sureño chileno. Pidiendo 109.680 €, aproximadamente 548 €/m².
 

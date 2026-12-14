@@ -112,7 +112,7 @@ https://realhunt.co/deal/pt-brunhoso-125k-258088
 
 ### Two stone houses with a courtyard in a mountain village near Miranda do Corvo
 
-€45,000 · Vila Nova, Miranda do Corvo · 250 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-06
+€45,000 · Vila Nova, Miranda do Corvo · 250 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-14
 
 Two stone houses of 250 m² in all with a courtyard, for total renovation, in the mountain village of Vila Nova, 10 minutes from Miranda do Corvo, with 9 rooms including 2 bedrooms. Photos show wooden ceilings, a covered balcony and old stone walls. Asking €45,000, about €180/m².
 
@@ -120,7 +120,7 @@ https://realhunt.co/deal/pt-vila-nova-house-45k-ybn1
 
 ### Stone house to renovate with views of the Vilar dam in Sernancelhe
 
-€80,000 · Penso, Sernancelhe · 450 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-06
+€80,000 · Penso, Sernancelhe · 450 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-14
 
 A large stone house to renovate in the parishes of Penso and Freixinho, Sernancelhe, with 2 bedrooms, 450 m² and a 495 m² plot, in a quiet area with views of the Vilar dam. Photos show a granite house with traditional windows on a cobbled village street. Asking €80,000, about €178/m².
 

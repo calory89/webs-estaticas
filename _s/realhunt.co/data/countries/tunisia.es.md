@@ -85,7 +85,7 @@ https://realhunt.co/es/deal/tn-beni-khiar-duplex-pool-terrace-sea-views-177k
 
 ### Villa recién construida con piscina a 150 m de la playa en Kerkouane
 
-150.487 € · Kerkouane, Kélibia · 240 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+150.487 € · Kerkouane, Kélibia · 240 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una villa dúplex recién construida con piscina en una parcela de 240 m², a tan solo 150 metros de la playa de Kerkouane, con 175 m² cubiertos y 3 dormitorios. Las fotos muestran una fachada moderna, una terraza de piscina, una azotea con vistas al mar y una cocina elegante. Se pide 150.487 €, unos 627 €/m².
 
@@ -93,7 +93,7 @@ https://realhunt.co/es/deal/tn-kerkouane-villa-150k-hqtt
 
 ### Villa con frente al agua y vistas al mar en Houmt Souk, Djerba
 
-195.627 € · Flouka, Houmt Souk, Djerba · 450 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-06
+195.627 € · Flouka, Houmt Souk, Djerba · 450 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-14
 
 Una villa con 170 m² construidos en una parcela de 450 m² en Flouka, Houmt Souk, con acceso directo al frente del agua y vista al mar, a 3 minutos del centro de la ciudad. Dos suites principales en la planta superior, un jardín con césped, un estudio, y acabados que las fotos muestran como modernos y de alta gama. Se pide 195.627 €, unos 435 €/m².
 
@@ -101,7 +101,7 @@ https://realhunt.co/es/deal/tn-flouka-villa-196k-e26o
 
 ### Houch djerbi con piscina en Houmt Souk
 
-135.438 € · Houmt Souk, Djerba · 250 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+135.438 € · Houmt Souk, Djerba · 250 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Un encantador houch djerbi independiente con piscina en Houmt Souk, cerca de todos los servicios, con 3 dormitorios y aproximadamente 250 m². Las fotos muestran un patio encalado alrededor de la piscina, puertas azules, arcos y suelos de azulejos tradicionales. Precio solicitado €135.438, aproximadamente €542/m².
 
@@ -109,7 +109,7 @@ https://realhunt.co/es/deal/tn-houmt-souk-house-135k-96nv
 
 ### Villa de 3 dormitorios renovada con piscina cerca de Midoun, Djerba
 
-96.460 € · Midoun, Djerba · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-03
+96.460 € · Midoun, Djerba · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
 
 Una pequeña villa renovada cerca del centro de Midoun en la isla de Djerba. Tres dormitorios, cada uno con su propio cuarto de baño con ducha, una cocina, un salón espacioso, una piscina, una zona exterior y un porche. Se pide 96.460 €.
 

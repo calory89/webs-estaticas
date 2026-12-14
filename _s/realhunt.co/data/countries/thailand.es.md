@@ -69,7 +69,7 @@ https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k
 
 ### Casa de pueblo de 2 dormitorios recién renovada en Lam Luk Ka, Pathum Thani
 
-28.720 € · Lam Luk Ka, Pathum Thani · 100 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-06
+28.720 € · Lam Luk Ka, Pathum Thani · 100 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
 
 Una casa de pueblo de 100 m² de dos plantas con 2 dormitorios en el proyecto Master Home junto al Khlong 7, Lam Luk Ka, Pathum Thani. Las fotos muestran paredes blancas recién pintadas, azulejos brillantes nuevos y una cocina reconstruida. Se pide 28.720 €, unos 287 €/m².
 

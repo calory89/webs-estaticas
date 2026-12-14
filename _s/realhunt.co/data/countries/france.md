@@ -155,7 +155,7 @@ https://realhunt.co/deal/fr-thiers-49k-mo1869
 
 ### 9-bedroom stone village house with a balcony and garage near Noirétable
 
-€56,000 · Saint-Julien-la-Vêtre, Loire · 217 m² · 9 bedrooms · RealHunt score 89 · added 2026-12-06
+€56,000 · Saint-Julien-la-Vêtre, Loire · 217 m² · 9 bedrooms · RealHunt score 89 · added 2026-12-14
 
 A 217 m² stone house with 9 bedrooms and 3 kitchens in a village of the Haut Forez at 700 m, 5 minutes from the A89, 45 minutes from Clermont-Ferrand and an hour from Lyon, with a balcony, garage and 180 m² of outbuildings. Photos show high-ceilinged rooms with large windows. Asking €56,000, about €258/m².
 
@@ -315,7 +315,7 @@ https://realhunt.co/deal/fr-montlucon-house-fireplace-terrace-garage-garden-76k
 
 ### 5-bedroom house with a garden near the Meuse in Revin
 
-€78,000 · Revin, Ardennes · 147 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-06
+€78,000 · Revin, Ardennes · 147 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-14
 
 A house in Revin with spacious rooms, four minutes' walk from the Meuse, with a kitchen opening onto the terrace and garden, a dining room, a living room and 5 bedrooms over three floors. Photos show a renovated kitchen and a modern bathroom. Asking €78,000, about €531/m².
 
@@ -547,7 +547,7 @@ https://realhunt.co/deal/fr-cruzy-renovated-village-house-terrace-views-159k
 
 ### Burgundy village house with gardens near Nolay
 
-€49,000 · Molinot, Côte-d'Or · 110 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-06
+€49,000 · Molinot, Côte-d'Or · 110 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A charming terraced village house with 110 m² over 3 floors to develop, in the heart of Burgundy between Autun and Beaune, with two small gardens and a separate plot, 500 m² in total, a few minutes from medieval Nolay. Photos show a stone house with tall windows. Asking €49,000, about €445/m².
 
@@ -587,7 +587,7 @@ https://realhunt.co/deal/fr-onlay-house-garden-terrace-cellar-garage-60k
 
 ### Stone farmhouse to renovate on 1,500 m² above Beaujeu
 
-€63,500 · Saint-Didier-sur-Beaujeu, Rhône · 200 m² · RealHunt score 85 · added 2026-12-06
+€63,500 · Saint-Didier-sur-Beaujeu, Rhône · 200 m² · RealHunt score 85 · added 2026-12-14
 
 A former stone building of about 200 m² on the ground floor, with room to add an upper floor, in a quiet secluded spot 6 km from Saint-Didier-sur-Beaujeu, sold with a 1,500 m² plot. It needs complete renovation. Photos show green Beaujolais hills all around. Asking €63,500, about €318/m².
 
@@ -595,7 +595,7 @@ https://realhunt.co/deal/fr-saint-didier-sur-beaujeu-house-64k-uqp2
 
 ### 5-bedroom country house with 190 m² in Voncq
 
-€68,500 · Voncq, Ardennes · 191 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-06
+€68,500 · Voncq, Ardennes · 191 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A charming country house with 190 m² of living space and 5 bedrooms in Voncq, Ardennes, on a 1,488 m² plot, with a large dining room, a living room, a kitchen and two large bedrooms on the ground floor. Photos show a stone house and bright, colourful rooms. Asking €68,500, about €359/m².
 
@@ -619,7 +619,7 @@ https://realhunt.co/deal/fr-ruffec-townhouse-commercial-suites-terrace-100k
 
 ### 1903 former brickworks house on 2,300 m² at the forest edge
 
-€79,935 · Montauban-de-Bretagne, Ille-et-Vilaine · 151 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-06
+€79,935 · Montauban-de-Bretagne, Ille-et-Vilaine · 151 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-14
 
 A characterful 1903 property, a former brickworks, on the edge of the forest in Montauban-de-Bretagne, with 151 m² of living space, 5 bedrooms and a 2,318 m² plot, to renovate. Photos show a red-brick house, a fireplace and beamed ceilings. Asking €79,935, about €529/m².
 

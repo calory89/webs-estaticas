@@ -101,7 +101,7 @@ https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k
 
 ### 2-bedroom house with lagoon sunset views in Tibau do Sul
 
-€22,989 · Cabeceiras, Tibau do Sul · 100 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-06
+€22,989 · Cabeceiras, Tibau do Sul · 100 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
 
 A house built just over a year ago in Cabeceiras, Tibau do Sul, with views of the sunset over the lagoon, 2 bedrooms, 2 bathrooms, a kitchen with built-in cabinets and a balcony, on a fully walled 203 m² plot with fruit trees. Asking €22,989, about €230/m².
 
@@ -109,7 +109,7 @@ https://realhunt.co/deal/br-cabeceiras-house-23k-ngwy
 
 ### Country estate with two houses and fruit trees near Nova Serrana
 
-€30,917 · Nova Serrana, Minas Gerais · 350 m² · RealHunt score 86 · added 2026-12-13
+€30,917 · Nova Serrana, Minas Gerais · 350 m² · RealHunt score 86 · added 2026-12-14
 
 A fenced corner estate of 1,500 m² on the BR-262 near Nova Serrana, Minas Gerais, with two houses totalling about 350 m², fruit trees, fibre internet and a registered deed, 10 minutes from the town centre and 30 from Divinópolis. Asking about €30,917, about €88/m².
 
