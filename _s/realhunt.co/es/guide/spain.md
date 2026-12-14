@@ -44,12 +44,12 @@ Impuesto sobre los ingresos por alquiler: No residentes: UE/EEE 19% sobre el ren
 
 - [España vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-spain)
 - [España vs Francia](https://realhunt.co/es/countries/france-vs-spain)
+- [España vs Suecia](https://realhunt.co/es/countries/spain-vs-sweden)
 - [España vs Estados Unidos](https://realhunt.co/es/countries/spain-vs-united-states)
 - [España vs Italia](https://realhunt.co/es/countries/italy-vs-spain)
 - [España vs Grecia](https://realhunt.co/es/countries/greece-vs-spain)
 - [España vs Polonia](https://realhunt.co/es/countries/poland-vs-spain)
-- [España vs Suecia](https://realhunt.co/es/countries/spain-vs-sweden)
-- [España vs Portugal](https://realhunt.co/es/countries/portugal-vs-spain)
+- [España vs Sudáfrica](https://realhunt.co/es/countries/south-africa-vs-spain)
 
 ### Fuentes
 

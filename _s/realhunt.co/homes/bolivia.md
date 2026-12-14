@@ -1,4 +1,4 @@
-Title: Houses for sale in Bolivia (18, from €39,811) · RealHunt
+Title: Houses for sale in Bolivia (20, from €39,811) · RealHunt
 URL: https://realhunt.co/homes/bolivia
 Updated: 2026-12-14
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 14 December 2026. Jump to the homes
 
-18 homes from €39,811 median €63,698
+20 homes from €39,811 median €61,309
 
 ### Three picks from this list
 
@@ -15,16 +15,16 @@ List last changed 14 December 2026. Jump to the homes
 - [CheapestNew€39,8112-bedroom house in Condominio Patujú, Satélite NorteSatélite Norte, Santa Cruz2 bed · Added today](https://realhunt.co/deal/bo-satelite-norte-house-40k-2621)
 - [Most space for the moneyNew€63,698Casa quinta with 500 m² built on 600 m² in La GuardiaLas Palmas, La Guardia500 m² · 2 bed · €127/m² · Added today](https://realhunt.co/deal/bo-las-palmas-house-64k-8851)
 
-RealHunt lists 18 houses for sale in Bolivia today, priced from €39,811 to €92,115. The cheapest costs €39,811: [2-bedroom house in Condominio Patujú, Satélite Norte](https://realhunt.co/deal/bo-satelite-norte-house-40k-2621), in Satélite Norte (2 bedrooms). The median price is €63,698 (€314/m²), against €99,090 (€854/m²) for the 1926 homes on RealHunt in 42 countries.
+RealHunt lists 20 houses for sale in Bolivia today, priced from €39,811 to €92,115. The cheapest costs €39,811: [2-bedroom house in Condominio Patujú, Satélite Norte](https://realhunt.co/deal/bo-satelite-norte-house-40k-2621), in Satélite Norte (2 bedrooms). The median price is €61,309 (€314/m²), against €95,000 (€800/m²) for the 2125 homes on RealHunt in 43 countries.
 
 Homes
-18
+20
 
 From
 [€39,811](https://realhunt.co/deal/bo-satelite-norte-house-40k-2621)
 
 Median price
-€63,698
+€61,309
 
 Median per m²
 €314/m²
@@ -39,7 +39,7 @@ Data of 14 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 18 homes, best score first
+### The 20 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Bolivia)
 
@@ -61,8 +61,10 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 85New€71,660Two-storey 3-bedroom house in a condominium with a club in WarnesMirador de Aqualand, Warnes250 m² · 3 bed · €287/m² · Added todayA two-storey house in Condominio Mirador de Aqualand at km 14 in the north, with 250 m² built on a 240 m² plot, 3 bedrooms (1 en suite), a study…](https://realhunt.co/deal/bo-mirador-de-aqualand-house-72k-7395)
 - [Score 85New€45,385New 3-bedroom house with a gardenLa Tranquera, Cotoca123 m² · 3 bed · €369/m² · Added todayA brand-new house in the La Tranquera development on the road to Cotoca, km 7, with 123 m² built on a 288 m² plot: an en-suite bedroom, two more…](https://realhunt.co/deal/bo-la-tranquera-house-45k-6971)
 - [Score 85New€39,8112-bedroom house in Condominio Patujú, Satélite NorteSatélite Norte, Santa Cruz2 bed · Added todayAn independent house in Condominio Patujú, Satélite Norte, on the new G77 road with bus lines passing the condominium, on a 250 m² plot, with 2…](https://realhunt.co/deal/bo-satelite-norte-house-40k-2621)
+- [Score 84New€61,309Two-storey 4-bedroom house with a covered terrace on the Cotoca roadCotoca road km 9, Santa Cruz220 m² · 4 bed · €279/m² · Added todayA two-storey house with 4 bedrooms and access from 2 streets at km 9 of the road to Cotoca, 220 m² built on a 214 m² plot, with a covered terrace…](https://realhunt.co/deal/bo-cotoca-road-km-9-house-61k-6751)
+- [Score 80New€50,6633-bedroom house with en-suite and big back patio in Pampa de la Isla, Santa CruzAv. Montecristo, Santa Cruz de la Sierra93 m² · 3 bed · €545/m² · Added todayA single-storey house of about 93 m² on a 320 m² plot on Av.](https://realhunt.co/deal/bo-av-montecristo-house-51k-7499)
 
-### Compare the 18 homes, cheapest first
+### Compare the 20 homes, cheapest first
 
 Median price per m² of this list: €314/m².
 
@@ -72,10 +74,12 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [3-bedroom house with a master suite on a 450 m² plot in Akualand](https://realhunt.co/deal/bo-akualand-guapay-house-46k-4145) | Akualand Guapay, Santa Cruz | €46,181 | 158 m² | €292/m² | 3 | 88 | 14 Dec 2026
 [3-bedroom house with a big garden in Urbanización San Francisco](https://realhunt.co/deal/bo-valle-sanchez-house-46k-3669) | Valle Sánchez, Santa Cruz | €46,181 | 180 m² | €257/m² | 3 | 91 | 6 Dec 2026
 [New 3-bedroom house with suite, walk-in closet and balcony in Urb. Andalucía, east Santa Cruz](https://realhunt.co/deal/bo-urb-andalucia-house-48k-0118) | Urb. Andalucía, Santa Cruz de la Sierra | €48,360 | 160 m² | €302/m² | 3 | 94 | 3 Dec 2026
+[3-bedroom house with en-suite and big back patio in Pampa de la Isla, Santa Cruz](https://realhunt.co/deal/bo-av-montecristo-house-51k-7499) | Av. Montecristo, Santa Cruz de la Sierra | €50,663 | 93 m² | €545/m² | 3 | 80 | 14 Dec 2026
 [New 3-bedroom house with a garden in Urbanización Norte Verde](https://realhunt.co/deal/bo-norte-verde-house-58k-0369) | Norte Verde, Santa Cruz | €58,124 | 180 m² | €323/m² | 3 | 86 | 14 Dec 2026
 [3-bedroom house on 450 m² in Condominio Akualand](https://realhunt.co/deal/bo-akualand-guapay-house-60k-7167) | Akualand Guapay, Santa Cruz | €59,717 | 220 m² | €271/m² | 3 | 90 | 6 Dec 2026
 [House plus apartment on a 360 m² plot at km 14, La Guardia](https://realhunt.co/deal/bo-la-guardia-house-60k-2315) | La Guardia, Santa Cruz | €59,717 | · | · | 5 | 87 | 14 Dec 2026
 [Two-storey family house with a rental unit in Luján, Santa Cruz](https://realhunt.co/deal/bo-lujan-house-60k-0255) | Luján, Santa Cruz | €59,717 | 292 m² | €205/m² | 5 | 91 | 6 Dec 2026
+[Two-storey 4-bedroom house with a covered terrace on the Cotoca road](https://realhunt.co/deal/bo-cotoca-road-km-9-house-61k-6751) | Cotoca road km 9, Santa Cruz | €61,309 | 220 m² | €279/m² | 4 | 84 | 14 Dec 2026
 [Casa quinta with 500 m² built on 600 m² in La Guardia](https://realhunt.co/deal/bo-las-palmas-house-64k-8851) | Las Palmas, La Guardia | €63,698 | 500 m² | €127/m² | 2 | 89 | 14 Dec 2026
 [New two-storey 4-bedroom house in the south of Santa Cruz](https://realhunt.co/deal/bo-zona-sur-house-66k-9755) | Zona Sur, Santa Cruz | €66,086 | 211 m² | €313/m² | 4 | 85 | 14 Dec 2026
 [3-bedroom house in good condition with air conditioning and garage in Condominio Akualand](https://realhunt.co/deal/bo-condominio-akualand-house-69k-9239) | Condominio Akualand, north Santa Cruz de la Sierra | €69,086 | 220 m² | €314/m² | 3 | 94 | 3 Dec 2026
@@ -86,42 +90,42 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [New 4-bedroom house with large garden in Condominio Santa Fe, east Santa Cruz](https://realhunt.co/deal/bo-condominio-santa-fe-house-86k-0015) | Condominio Santa Fe, Santa Cruz de la Sierra | €85,667 | 205 m² | €418/m² | 4 | 93 | 3 Dec 2026
 [New 4-bedroom house with garden and barbecue near the 6th ring, south Santa Cruz](https://realhunt.co/deal/bo-av-santos-dumont-house-92k-9898) | Av. Santos Dumont, Santa Cruz de la Sierra | €92,115 | 160 m² | €576/m² | 4 | 90 | 3 Dec 2026
 
-### The 18 homes in numbers
+### The 20 homes in numbers
 
 - Size: half of them have 205 m² or more. The largest has 500 m²: [Casa quinta with 500 m² built on 600 m² in La Guardia](https://realhunt.co/deal/bo-las-palmas-house-64k-8851).
-- Bedrooms: 2 with 2 bedrooms, 11 with 3, 5 with 4 or more.
-- Type: 17 houses.
-- Setting: 14 in towns.
-- Where: Santa Cruz (8), Santa Cruz de la Sierra (6), Cotoca (1), La Guardia (1), north Santa Cruz de la Sierra (1), Warnes (1).
-- Lowest median price: Santa Cruz, €59,717 across 8 homes. Highest: Santa Cruz de la Sierra, €78,298 across 6.
-- Extras named in the listings: 11 with a garden, 11 with a terrace, 14 with a garage, 2 with a pool.
-- Scores: 85 to 94 out of 98. The best rated: [3-bedroom house with garden, barbecue and air conditioning in Condominio Amaranto, Santa Cruz](https://realhunt.co/deal/bo-condominio-amaranto-house-78k-8884).
-- Newest, added 14 December 2026: [Casa quinta with 500 m² built on 600 m² in La Guardia](https://realhunt.co/deal/bo-las-palmas-house-64k-8851). 18 of these homes were added in the last 30 days.
+- Bedrooms: 2 with 2 bedrooms, 12 with 3, 6 with 4 or more.
+- Type: 19 houses.
+- Setting: 16 in towns.
+- Where: Santa Cruz (9), Santa Cruz de la Sierra (7), Cotoca (1), La Guardia (1), north Santa Cruz de la Sierra (1), Warnes (1).
+- Lowest median price: Santa Cruz, €59,717 across 9 homes. Highest: Santa Cruz de la Sierra, €69,086 across 7.
+- Extras named in the listings: 11 with a garden, 13 with a terrace, 15 with a garage, 2 with a pool.
+- Scores: 80 to 94 out of 98. The best rated: [3-bedroom house with garden, barbecue and air conditioning in Condominio Amaranto, Santa Cruz](https://realhunt.co/deal/bo-condominio-amaranto-house-78k-8884).
+- Newest, added 14 December 2026: [Casa quinta with 500 m² built on 600 m² in La Guardia](https://realhunt.co/deal/bo-las-palmas-house-64k-8851). 20 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €39,811 to €58,124, 6 homes with a median of 160 m², most often 3 bedrooms; from €59,717 to €69,086, 6 homes with a median of 220 m², most often 3 bedrooms; from €69,086 to €92,115, 6 homes with a median of 205 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €39,811 to €58,124, 7 homes with a median of 160 m², most often 3 bedrooms; from €59,717 to €66,086, 6 homes with a median of 220 m², most often 4 or more bedrooms; from €69,086 to €92,115, 7 homes with a median of 205 m², most often 3 bedrooms.
 
 ### Median price by region in Bolivia
 
 Region | Homes | Median price
 Cotoca | 1 | €45,385
-[Santa Cruz](https://realhunt.co/homes/bolivia/santa-cruz) | 8 | €59,717
+[Santa Cruz](https://realhunt.co/homes/bolivia/santa-cruz) | 9 | €59,717
 La Guardia | 1 | €63,698
+[Santa Cruz de la Sierra](https://realhunt.co/homes/bolivia/santa-cruz-de-la-sierra) | 7 | €69,086
 north Santa Cruz de la Sierra | 1 | €69,086
 Warnes | 1 | €71,660
-[Santa Cruz de la Sierra](https://realhunt.co/homes/bolivia/santa-cruz-de-la-sierra) | 6 | €78,298
 
 ### What to watch out for
 
-- 2 of the 18 listings give no floor area, so their price per m² cannot be compared.
-- As a group these homes score lowest on extras (63/100 on average) and highest on distance to an airport (100/100).
+- 2 of the 20 listings give no floor area, so their price per m² cannot be compared.
+- As a group these homes score lowest on extras (62/100 on average) and highest on distance to an airport (97/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Bolivia cost?
 
-Asking prices run from €39,811 to €92,115 across 18 homes. The median is €63,698, or €314/m².
+Asking prices run from €39,811 to €92,115 across 20 homes. The median is €61,309, or €314/m².
 
 #### What is the cheapest house for sale in Bolivia?
 
@@ -129,25 +133,25 @@ Asking prices run from €39,811 to €92,115 across 18 homes. The median is €
 
 #### Which region is cheapest in Bolivia?
 
-Among regions with at least 3 homes on RealHunt, Santa Cruz has the lowest median price, €59,717 across 8 homes, and Santa Cruz de la Sierra the highest, €78,298.
+Among regions with at least 3 homes on RealHunt, Santa Cruz has the lowest median price, €59,717 across 9 homes, and Santa Cruz de la Sierra the highest, €69,086.
 
 ### More searches in Bolivia
 
-By budget [Under €50,000 5](https://realhunt.co/homes/bolivia/under-50000) [Under €60,000 9](https://realhunt.co/homes/bolivia/under-60000) [Under €80,000 16](https://realhunt.co/homes/bolivia/under-80000)
+By budget [Under €50,000 5](https://realhunt.co/homes/bolivia/under-50000) [Under €60,000 10](https://realhunt.co/homes/bolivia/under-60000) [Under €80,000 18](https://realhunt.co/homes/bolivia/under-80000)
 
-By setting [In town 14](https://realhunt.co/homes/bolivia/in-town)
+By setting [In town 16](https://realhunt.co/homes/bolivia/in-town)
 
-By bedrooms [3 bedrooms 11](https://realhunt.co/homes/bolivia/3-bedroom) [4+ bedrooms 5](https://realhunt.co/homes/bolivia/4-bedroom)
+By bedrooms [3 bedrooms 12](https://realhunt.co/homes/bolivia/3-bedroom) [4+ bedrooms 6](https://realhunt.co/homes/bolivia/4-bedroom)
 
-By region [Santa Cruz 8](https://realhunt.co/homes/bolivia/santa-cruz) [Santa Cruz de la Sierra 6](https://realhunt.co/homes/bolivia/santa-cruz-de-la-sierra)
+By region [Santa Cruz 9](https://realhunt.co/homes/bolivia/santa-cruz) [Santa Cruz de la Sierra 7](https://realhunt.co/homes/bolivia/santa-cruz-de-la-sierra)
 
-By feature [With a garden 11](https://realhunt.co/cheap-houses/with-garden-in-bolivia) [With a terrace 11](https://realhunt.co/cheap-houses/with-a-terrace-in-bolivia) [With a garage 14](https://realhunt.co/cheap-houses/with-garage-in-bolivia) [Under €500/m² 15](https://realhunt.co/cheap-houses/under-500-per-sqm-in-bolivia) [Over 100 m² under €50,000 4](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-bolivia) [Score 90+ 10](https://realhunt.co/cheap-houses/score-90-plus-in-bolivia)
+By feature [With a garden 11](https://realhunt.co/cheap-houses/with-garden-in-bolivia) [With a terrace 13](https://realhunt.co/cheap-houses/with-a-terrace-in-bolivia) [With a garage 15](https://realhunt.co/cheap-houses/with-garage-in-bolivia) [Under €500/m² 16](https://realhunt.co/cheap-houses/under-500-per-sqm-in-bolivia) [Over 100 m² under €50,000 4](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-bolivia) [Score 90+ 10](https://realhunt.co/cheap-houses/score-90-plus-in-bolivia)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 286](https://realhunt.co/homes/france) [United States 167](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 107](https://realhunt.co/homes/italy) [Greece 91](https://realhunt.co/homes/greece) [Poland 62](https://realhunt.co/homes/poland) [Sweden 49](https://realhunt.co/homes/sweden) [South Africa 43](https://realhunt.co/homes/south-africa) [Portugal 36](https://realhunt.co/homes/portugal) [Japan 28](https://realhunt.co/homes/japan) [Canada 28](https://realhunt.co/homes/canada) [Netherlands 18](https://realhunt.co/homes/netherlands) [Brazil 18](https://realhunt.co/homes/brazil) [Germany 18](https://realhunt.co/homes/germany) [Estonia 15](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Panama 13](https://realhunt.co/homes/panama) [Slovenia 12](https://realhunt.co/homes/slovenia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Tunisia 12](https://realhunt.co/homes/tunisia) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Romania 7](https://realhunt.co/homes/romania) [United Kingdom 7](https://realhunt.co/homes/united-kingdom) [Mexico 7](https://realhunt.co/homes/mexico) [Senegal 6](https://realhunt.co/homes/senegal) [Ecuador 6](https://realhunt.co/homes/ecuador) [Serbia 6](https://realhunt.co/homes/serbia) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Finland 5](https://realhunt.co/homes/finland) [Chile 5](https://realhunt.co/homes/chile) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 168](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 107](https://realhunt.co/homes/italy) [Greece 91](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Japan 28](https://realhunt.co/homes/japan) [Canada 28](https://realhunt.co/homes/canada) [Brazil 20](https://realhunt.co/homes/brazil) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Finland 5](https://realhunt.co/homes/finland) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 10 of these 18 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 10 of these 20 homes were checked against the original listing in the last 30 days.
 
-These listings come from infocasas.com.bo (18). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from infocasas.com.bo (20). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Bolivia](https://realhunt.co/alerts?country=Bolivia)[Filter and sort these homes](https://realhunt.co/?country=Bolivia#filters)[See these homes on the map](https://realhunt.co/map?country=Bolivia)
 

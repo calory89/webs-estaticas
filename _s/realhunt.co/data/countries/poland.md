@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 62 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 62 homes is €68,316 (€943 per m², from the 62 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 14 December 2026, RealHunt lists 63 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 63 homes is €68,316 (€923 per m², from the 63 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 62 |
+| Homes on RealHunt | 63 |
 | Median asking price | €68,316 |
-| Median price per m² | €943 (62 homes with a known size) |
-| Median size | 100 m² |
+| Median price per m² | €923 (63 homes with a known size) |
+| Median size | 93 m² |
 | Cheapest and most expensive | €26,722 · €226,337 |
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 62 homes, best score first
+## The 63 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -414,6 +414,14 @@ https://realhunt.co/deal/pl-lodz-77k-629717
 72.5 m² on the second floor: a 24 m² living room, three bedrooms, a kitchen renovated about five years ago, bathroom and WC, plus a balcony and a 12 m² cellar. Sold with the furniture, so you can move in straight away. Olecko is a lake town in Masuria. Asking 340,000 zł (about €77,683). At about €1,071/m² it is roughly 46% below the median asking price for flats in Olecko (8,668 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-olecko-78k-864749
+
+### Homestead a few steps from Lake Hołny, near Sejny
+
+€36,356 · Lake Hołny, Sejny · 90 m² · RealHunt score 83 · added 2026-12-14
+
+A homestead in a quiet corner of the Sejny region by the Polish-Lithuanian border, a few steps from the shore of Lake Hołny (158 hectares, class II water quality), with a 90 m² house on a 2,766 m² plot. Photos from the air show the lake right beside the land. Asking €36,356, about €404/m².
+
+https://realhunt.co/deal/pl-lake-hony-house-36k-30eg
 
 ### Sunny four-room flat in central Suwałki
 

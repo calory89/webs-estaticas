@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los propietarios no residentes tributa
 - [50.000 € · Piso de tres habitaciones listo para entrar, con logia sobre el parque, en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-50k-950618) · Helbersdorf, Chemnitz · nota 82 · 56 m² · 2 dorm.
 - [50.000 € · Piso de tres habitaciones con balcón a zona verde, sin comisión](https://realhunt.co/es/deal/de-chemnitz-50k-484380) · Markersdorf, Chemnitz · nota 82 · 57 m² · 2 dorm.
 
-[Las 18 casas en Alemania](https://realhunt.co/es/homes/germany)
+[Las 20 casas en Alemania](https://realhunt.co/es/homes/germany)
 
 [Gastos, impuestos y fuentes de Alemania](https://realhunt.co/es/costs/germany) · [Calculadora de gastos de compra para Alemania](https://realhunt.co/es/buying-costs/germany) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,12 +44,12 @@ Impuesto sobre los ingresos por alquiler: Los propietarios no residentes tributa
 
 - [Alemania vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-germany)
 - [Alemania vs Francia](https://realhunt.co/es/countries/france-vs-germany)
+- [Alemania vs Suecia](https://realhunt.co/es/countries/germany-vs-sweden)
 - [Alemania vs Estados Unidos](https://realhunt.co/es/countries/germany-vs-united-states)
 - [Alemania vs España](https://realhunt.co/es/countries/germany-vs-spain)
 - [Alemania vs Italia](https://realhunt.co/es/countries/germany-vs-italy)
 - [Alemania vs Grecia](https://realhunt.co/es/countries/germany-vs-greece)
 - [Alemania vs Polonia](https://realhunt.co/es/countries/germany-vs-poland)
-- [Alemania vs Suecia](https://realhunt.co/es/countries/germany-vs-sweden)
 
 ### Fuentes
 

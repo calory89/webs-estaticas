@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler se suma a tu
 - [42.781 € · Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, Brakpan](https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr) · Tsakane Ext 5, Brakpan, Gauteng · nota 92 · 141 m² · 2 dorm.
 - [51.600 € · Casa de 3 dormitorios con piscina y zona de entretenimiento en Boksburg](https://realhunt.co/es/deal/za-boksburg-house-52k-7mhe) · Boksburg, Gauteng · nota 91 · 300 m² · 3 dorm.
 
-[Las 43 casas en Sudáfrica](https://realhunt.co/es/homes/south-africa)
+[Las 61 casas en Sudáfrica](https://realhunt.co/es/homes/south-africa)
 
 [Gastos, impuestos y fuentes de Sudáfrica](https://realhunt.co/es/costs/south-africa) · [Calculadora de gastos de compra para Sudáfrica](https://realhunt.co/es/buying-costs/south-africa) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,12 +44,12 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler se suma a tu
 
 - [Sudáfrica vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-south-africa)
 - [Sudáfrica vs Francia](https://realhunt.co/es/countries/france-vs-south-africa)
+- [Sudáfrica vs Suecia](https://realhunt.co/es/countries/south-africa-vs-sweden)
 - [Sudáfrica vs Estados Unidos](https://realhunt.co/es/countries/south-africa-vs-united-states)
 - [Sudáfrica vs España](https://realhunt.co/es/countries/south-africa-vs-spain)
 - [Sudáfrica vs Italia](https://realhunt.co/es/countries/italy-vs-south-africa)
 - [Sudáfrica vs Grecia](https://realhunt.co/es/countries/greece-vs-south-africa)
 - [Sudáfrica vs Polonia](https://realhunt.co/es/countries/poland-vs-south-africa)
-- [Sudáfrica vs Suecia](https://realhunt.co/es/countries/south-africa-vs-sweden)
 
 ### Fuentes
 

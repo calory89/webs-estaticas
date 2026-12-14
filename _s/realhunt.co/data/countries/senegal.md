@@ -1,6 +1,6 @@
 # Cheap homes in Senegal: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 6 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 6 homes is €199,500 (€803 per m², from the 6 homes with a known size); the cheapest costs €149,000 and the most expensive €241,000. With 6 homes this is a small sample, so the median for Senegal is a rough guide.
+On 14 December 2026, RealHunt lists 10 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 10 homes is €230,200 (€891 per m², from the 10 homes with a known size); the cheapest costs €149,000 and the most expensive €245,000.
 
 Source: RealHunt, https://realhunt.co/homes/senegal · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €199,500 |
-| Median price per m² | €803 (6 homes with a known size) |
-| Median size | 250 m² |
-| Cheapest and most expensive | €149,000 · €241,000 |
-| Median RealHunt score (70 to 98) | 88 |
+| Homes on RealHunt | 10 |
+| Median asking price | €230,200 |
+| Median price per m² | €891 (10 homes with a known size) |
+| Median size | 248 m² |
+| Cheapest and most expensive | €149,000 · €245,000 |
+| Median RealHunt score (70 to 98) | 87 |
 | Date of these figures | 14 December 2026 |
 
-## The 6 homes, best score first
+## The 10 homes, best score first
 
 ### 4-bedroom villa that can be two homes, in Somone
 
@@ -66,3 +66,35 @@ https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k
 One of four two-storey villas in the second row from the sea in a 24-hour secured private residence in Ngaparou, with unobstructed ocean views, 300 m² and 4 bedrooms. Photos show flowering bougainvillea, a modern open kitchen and a bright living room. Asking €241,000, about €803/m².
 
 https://realhunt.co/deal/sn-ngaparou-villa-241k-1co7
+
+### Furnished 3-suite villa with a solar-powered pool in Saly
+
+€245,000 · Saly, Mbour · 275 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A 275 m² villa on a 630 m² plot in a sought-after part of Saly, close to shops and restaurants, with 3 bedrooms each with their own bathroom, sold furnished, around a pool heated by solar power. Photos show palm trees, sun loungers and a stylish lounge. Asking €245,000, about €891/m².
+
+https://realhunt.co/deal/sn-saly-villa-245k-feu1
+
+### 3-bedroom villa with a pool in a gated community in Saly
+
+€230,200 · Saly Portudal, Mbour · 210 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A two-storey 210 m² villa with a pool in a gated community in Saly, within walking distance of the Jacques Prévert French school. Photos show a tiled terrace around the pool, marble-look floors and large fitted wardrobes. Asking €230,200, about €1,096/m².
+
+https://realhunt.co/deal/sn-saly-portudal-villa-230k-m1td
+
+### 4-bedroom single-storey villa with a pool on 1,672 m² in Ngaring Bambara
+
+€237,700 · Ngaring Bambara, Mbour · 220 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-14
+
+An elegant 220 m² villa on a 1,672 m² plot near Saly, with 4 bedrooms that each have their own shower room, a bright living room and a large covered lounge outside. Photos show a pool set in a lawn and clean contemporary finishes. Asking €237,700, about €1,080/m².
+
+https://realhunt.co/deal/sn-ngaring-bambara-villa-238k-272k
+
+### 3-bedroom villa with a pool in Saly Vélingara
+
+€243,900 · Saly Vélingara, Mbour · 200 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+An R+1 villa with a pool on a 515 m² plot in Saly Vélingara, with 3 bedrooms and about 200 m² of living space, easily connected to Saly's amenities. Photos show a large pool, furnished living rooms and bedrooms with canopy beds. Asking €243,900, about €1,220/m².
+
+https://realhunt.co/deal/sn-saly-velingara-villa-244k-jjzm

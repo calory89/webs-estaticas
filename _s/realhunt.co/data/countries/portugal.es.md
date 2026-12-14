@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 47 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 47 casas es de 140.000 € (1.221 € por m², calculado con las 47 casas de superficie conocida); la más barata cuesta 45.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 48 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 48 casas es de 140.000 € (1.221 € por m², calculado con las 48 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 47 |
+| Casas en RealHunt | 48 |
 | Precio de salida mediano | 140.000 € |
-| Precio mediano por m² | 1.221 € (47 casas de superficie conocida) |
+| Precio mediano por m² | 1.221 € (48 casas de superficie conocida) |
 | Superficie mediana | 123 m² |
-| La más barata y la más cara | 45.000 € · 230.000 € |
+| La más barata y la más cara | 41.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025). |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 47 casas, de mejor a peor nota
+## Las 48 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda
 
@@ -221,6 +221,14 @@ https://realhunt.co/es/deal/pt-sao-miguel-do-pinheiro-traditional-house-annexes-
 La vivienda ha sido reformada con acabados de calidad. Tiene dos plantas, dos dormitorios con armarios empotrados y dos baños, uno de ellos de servicio en la planta baja. Cuenta con balcón, cocina totalmente equipada, aire acondicionado, estufa de leña y paneles solares para el agua caliente y el termo. Arouca está a 18 km y São Pedro do Sul a 23,5 km, con acceso a carreteras nacionales y a la ruta de senderismo PR3 Rota da Cárcoda. Precio 160.000 €, unos 1.221 €/m².
 
 https://realhunt.co/es/deal/pt-candal-renovated-storey-house-wood-stove-160k
+
+### Casa de pueblo de dos plantas con terreno extra en Montes da Senhora
+
+41.000 € · Montes da Senhora, Proença-a-Nova · 94 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
+
+Una casa de dos plantas con un espacioso desván y 3 dormitorios en un pueblo tranquilo y pintoresco en Proença-a-Nova, con 1.194 m² de terreno. Las fotos muestran un pueblo en ladera con tejados de barro, una terraza soleada y vistas sobre el valle. Precio solicitado 41.000 €, aproximadamente 436 €/m².
+
+https://realhunt.co/es/deal/pt-montes-da-senhora-house-41k-xljc
 
 ### Casa lista para entrar a vivir de 3 dormitorios con jardín y vistas en Sousel, Portalegre, Alentejo
 

@@ -1,8 +1,8 @@
 # Las casas más baratas por metro cuadrado de Europa (2026)
 
-La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen, en Uglen, Lovech: 20.450 € por 230 m², 89 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Estonia (324 €/m²) y Serbia (446 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
+La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen, en Uglen, Lovech: 20.450 € por 230 m², 89 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Estonia (401 €/m²) y Dinamarca (512 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 1.452 casas de 24 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 14 de diciembre de 2026.
+A partir de 1.610 casas de 24 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 14 de diciembre de 2026.
 
 Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
@@ -39,25 +39,25 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Casas con superficie | Mediana €/m² | La más barata por m² |
 | --- | --- | --- | --- |
 | Letonia | 9 | 301 € | 115 € |
-| Estonia | 15 | 324 € | 215 € |
-| Serbia | 6 | 446 € | 287 € |
-| Suecia | 31 | 464 € | 146 € |
+| Estonia | 17 | 401 € | 215 € |
 | Dinamarca | 483 | 512 € | 123 € |
 | Finlandia | 9 | 516 € | 343 € |
+| Serbia | 8 | 527 € | 287 € |
 | Rumanía | 8 | 539 € | 215 € |
+| Suecia | 176 | 624 € | 146 € |
 | Bulgaria | 12 | 690 € | 89 € |
 | Bélgica | 3 | 761 € | 497 € |
 | Croacia | 4 | 792 € | 263 € |
-| Eslovenia | 12 | 915 € | 148 € |
-| Polonia | 62 | 943 € | 130 € |
-| Francia | 320 | 1.045 € | 191 € |
-| Alemania | 18 | 1.078 € | 741 € |
+| Eslovenia | 14 | 915 € | 148 € |
+| Polonia | 63 | 923 € | 130 € |
+| Francia | 321 | 1.045 € | 191 € |
+| Alemania | 20 | 1.053 € | 458 € |
 | Italia | 96 | 1.150 € | 204 € |
-| Portugal | 47 | 1.221 € | 146 € |
+| Portugal | 48 | 1.221 € | 146 € |
 | España | 170 | 1.232 € | 246 € |
 | Grecia | 95 | 1.400 € | 294 € |
 | República Checa | 3 | 1.464 € | 1.091 € |
-| Reino Unido | 8 | 1.806 € | 1.049 € |
+| Reino Unido | 9 | 1.505 € | 814 € |
 | Irlanda | 4 | 2.255 € | 1.789 € |
 | Suiza | 10 | 2.337 € | 461 € |
 | Chipre | 5 | 2.527 € | 798 € |
@@ -65,7 +65,7 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.926 anuncios escogidos (el 52% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.125 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - El precio por m² es el precio de salida dividido por la superficie que da el anuncio. Se dejan fuera las casas de menos de 20 m² y las que no indican superficie. Las superficies son las del anuncio y pueden medirse de forma distinta según el país.
 - Europa son aquí los países de Europa, Chipre incluido. Los países con menos de 3 casas con superficie no aparecen en la tabla por país.

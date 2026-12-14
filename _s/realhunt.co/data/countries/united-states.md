@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 178 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 178 homes is €182,434 (€1,379 per m², from the 178 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 14 December 2026, RealHunt lists 179 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 179 homes is €182,100 (€1,364 per m², from the 179 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 178 |
-| Median asking price | €182,434 |
-| Median price per m² | €1,379 (178 homes with a known size) |
-| Median size | 151 m² |
+| Homes on RealHunt | 179 |
+| Median asking price | €182,100 |
+| Median price per m² | €1,364 (179 homes with a known size) |
+| Median size | 150 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 178 homes, best score first
+## The 179 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -1017,6 +1017,14 @@ https://realhunt.co/deal/us-chicago-norwood-park-6040-525k
 About 2,400 sq ft on two levels with city and lake views: high ceilings, large windows, hardwood floors, a fireplace and a primary suite with a private balcony. HOA about $869 a month.
 
 https://realhunt.co/deal/us-chicago-south-loop-2001-624k
+
+### 3-bedroom house with a brick-wall kitchen near downtown Hornell
+
+€73,845 · Hornell, New York · 137 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A 1,472 sq ft (about 137 m²) house in Hornell, New York, with 3 bedrooms, 1.5 bathrooms, a kitchen with a brick accent wall, a large living room, a dining room, first-floor laundry and a new retaining wall and front steps, within walking distance of downtown. Property tax about US$2,632 a year. Asking US$79,900 (about €73,845), about €539/m².
+
+https://realhunt.co/deal/us-hornell-house-74k-wfqd
 
 ### Porch cottage on a big lot next to the park in the Ozarks
 

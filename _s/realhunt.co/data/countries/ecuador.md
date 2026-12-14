@@ -1,6 +1,6 @@
 # Cheap homes in Ecuador: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 6 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 6 homes is €66,040 (€385 per m², from the 6 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023. With 6 homes this is a small sample, so the median for Ecuador is a rough guide.
+On 14 December 2026, RealHunt lists 9 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 9 homes is €66,040 (€405 per m², from the 9 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023. With 9 homes this is a small sample, so the median for Ecuador is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/ecuador · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
+| Homes on RealHunt | 9 (small sample) |
 | Median asking price | €66,040 |
-| Median price per m² | €385 (6 homes with a known size) |
-| Median size | 202 m² |
+| Median price per m² | €405 (9 homes with a known size) |
+| Median size | 160 m² |
 | Cheapest and most expensive | €41,052 · €132,023 |
-| Median RealHunt score (70 to 98) | 92 |
+| Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 14 December 2026 |
 
-## The 6 homes, best score first
+## The 9 homes, best score first
 
 ### Spacious 5-bedroom house over several levels in La Prosperina
 
@@ -66,3 +66,27 @@ https://realhunt.co/deal/ec-pomasqui-house-53k-zuo1
 This move-in ready villa is a modern home in a gated community. It has 3 bedrooms, each with its own closet and en-suite bathroom, 4 bathrooms in total, spacious living and dining rooms, a functional kitchen and a separate space for an office or study. Outdoor features include a private swimming pool and a private outdoor entertaining area, on 1,722 sq ft of land. The complex has 24/7 security and a gated entrance for a peaceful environment. Asking €132,023, about €825/m².
 
 https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k
+
+### New 3-bedroom townhouse with 3.5 bathrooms in Salitre
+
+€68,380 · Salitre, Guayas · 106 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A 106 m² house with 3 bedrooms and 3.5 bathrooms on a 100 m² plot in the Málaga II development in Salitre, with a water cistern and a garage for 2 cars. Photos show a clean, newly finished interior with a fitted kitchen. Asking €68,380, about €645/m².
+
+https://realhunt.co/deal/ec-salitre-house-68k-k7ji
+
+### Two-storey 3-bedroom house in excellent condition in a gated community in Pomasqui, Quito
+
+€77,428 · Sirahi I, La Herlinda, Pomasqui, Quito · 111 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A two-storey house in the gated Sirahi I community in Pomasqui, in excellent condition and ready to move into. 111 m² with 3 bedrooms and 3 full bathrooms, laminate floors, a 12 m² terrace, a 33 m² garden, a back patio, a storage room and a covered parking space. 24-hour security, football and volleyball courts, a dog area and a play area. Asking €77,428, about €698/m².
+
+https://realhunt.co/deal/ec-sirahi-i-house-77k-flw1
+
+### 3-bedroom house on a big plot minutes from the beach in Playas
+
+€60,685 · General Villamil, Playas · 81 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A cosy 81 m² house with 3 bedrooms on a 387 m² plot in Barrio Ecuador, General Villamil Playas, a few minutes from the beach and the Paseo shopping centre. Two living areas, a walled yard and a covered side terrace. Asking €60,685, about €749/m².
+
+https://realhunt.co/deal/ec-general-villamil-house-61k-37i7

@@ -1,27 +1,27 @@
-Título: Casas en venta en el Reino Unido (7, desde 95.449 €)
+Título: Casas en venta en el Reino Unido (8, desde 71.664 €)
 URL: https://realhunt.co/es/homes/united-kingdom
 Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en el Reino Unido
 
-Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 
-7 viviendas desde 95.449 € mediana 121.000 €
+8 viviendas desde 71.664 € mediana 121.000 €
 
 ### Tres de esta lista
 
 - [Mejor nota95.509 €Casa adosada de 2 dormitorios con patio cubiertoBishop Auckland, County Durham90 m² · 2 dorm. · 1.061 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
-- [La más barata95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
-- [Más metros por el dinero95.509 €Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County DurhamHunwick, North East England80 m² · 2 dorm. · 1.194 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
+- [La más barataNueva71.664 €Casa adosada de 2 dormitorios con altilloPeterlee, Durham88 m² · 2 dorm. · 814 €/m² · Añadida hoy](https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb)
+- [Más metros por el dinero95.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
 
-RealHunt tiene hoy 7 casas en venta en el Reino Unido, con precios de 95.449 € a 198.400 €. La más barata cuesta 95.449 €: [Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k), en Wingate (91 m², 2 dormitorios). El precio mediano es de 121.000 € (1.505 €/m²), frente a 99.090 € (854 €/m²) de las 1926 viviendas de RealHunt en 42 países.
+RealHunt tiene hoy 8 casas en venta en el Reino Unido, con precios de 71.664 € a 198.400 €. La más barata cuesta 71.664 €: [Casa adosada de 2 dormitorios con altillo en Peterlee](https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb), en Peterlee (88 m², 2 dormitorios). El precio mediano es de 121.000 € (1.505 €/m²), frente a 95.000 € (800 €/m²) de las 2125 viviendas de RealHunt en 43 países.
 
 Viviendas
-7
+8
 
 Desde
-[95.449 €](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+[71.664 €](https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb)
 
 Precio mediano
 121.000 €
@@ -45,7 +45,7 @@ Datos del 14 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 7 viviendas, de mejor a peor nota
+### Las 8 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=United+Kingdom)
 
@@ -54,14 +54,16 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 8695.449 €Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de DurhamWingate, County Durham91 m² · 2 dorm. · 1.049 €/m² · 16 días en RealHuntSe trata de una casa adosada de dos dormitorios en Wingate, Condado de Durham.](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
 - [Nota 83198.400 €Casa adosada de época renovada con garaje doble en el pueblo de Lack, County FermanaghLack, Irlanda del Norte107 m² · 3 dorm. · 1.854 €/m² · 24 días en RealHuntSe piden £172,500 (aproximadamente €198,400) por una casa adosada de época de 107 m² que ha sido completamente y cuidadosamente renovada…](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k)
 - [Nota 83126.500 €Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de MacduffMacduff, Aberdeenshire70 m² · 2 dorm. · 1.807 €/m² · 26 días en RealHuntUna casa adosada bien presentada en el centro de Macduff, una ciudad costera en el fiordo de Moray en el nordeste de Escocia, vendida…](https://realhunt.co/es/deal/uk-macduff-furnished-house-sea-views-110k)
+- [Nota 83Nueva71.664 €Casa adosada de 2 dormitorios con altilloPeterlee, Durham88 m² · 2 dorm. · 814 €/m² · Añadida hoyUna casa adosada de dos dormitorios en Peterlee, County Durham, dentro del alcance del centro de la ciudad, tiendas y escuelas, con una superficie…](https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb)
 - [Nota 83161.000 €Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, FermanaghEnniskillen, Irlanda del Norte107 m² · 3 dorm. · 1.505 €/m² · 24 días en RealHuntSe pide £140.000 (unos €161.000).](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k)
 - [Nota 81121.000 €Cottage tradicional de dos dormitorios con estufa de leña y jardín grande en Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 dorm. · 1.806 €/m² · 26 días en RealHuntUna cottage terraced tradicional en el centro de Whithorn, en el extremo más al suroeste de Escocia.](https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k)
 
-### Compara las 7 viviendas, de más barata a más cara
+### Compara las 8 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 1.505 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
+[Casa adosada de 2 dormitorios con altillo en Peterlee](https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb) | Peterlee, Durham | 71.664 € | 88 m² | 814 €/m² | 2 | 83 | 14 dic 2026
 [Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham](https://realhunt.co/es/deal/gb-wingate-two-bedroom-house-garden-parking-95k) | Wingate, County Durham | 95.449 € | 91 m² | 1.049 €/m² | 2 | 86 | 28 nov 2026
 [Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k) | Bishop Auckland, County Durham | 95.509 € | 90 m² | 1.061 €/m² | 2 | 86 | 28 nov 2026
 [Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County Durham](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k) | Hunwick, North East England | 95.509 € | 80 m² | 1.194 €/m² | 2 | 86 | 28 nov 2026
@@ -70,20 +72,21 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa adosada de tres dormitorios bien mantenida con paneles solares en Enniskillen, Fermanagh](https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k) | Enniskillen, Irlanda del Norte | 161.000 € | 107 m² | 1.505 €/m² | 3 | 83 | 20 nov 2026
 [Casa adosada de época renovada con garaje doble en el pueblo de Lack, County Fermanagh](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k) | Lack, Irlanda del Norte | 198.400 € | 107 m² | 1.854 €/m² | 3 | 83 | 20 nov 2026
 
-### Las 7 viviendas en cifras
+### Las 8 viviendas en cifras
 
 - Tamaño: la mitad tiene 90 m² o más. La más grande tiene 107 m²: [Casa adosada de época renovada con garaje doble en el pueblo de Lack, County Fermanagh](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k).
-- Dormitorios: 5 con 2 dormitorios, 2 con 3.
-- Tipo: 7 casas.
-- Entorno: 1 junto al mar, 4 en pueblos, 2 en ciudad.
-- Dónde: County Durham (2), Irlanda del Norte (2), Aberdeenshire (1), Dumfries and Galloway (1), North East England (1).
-- Extras que mencionan los anuncios: 6 con jardín, 6 con terraza, 4 con garaje.
+- Dormitorios: 6 con 2 dormitorios, 2 con 3.
+- Tipo: 8 casas.
+- Entorno: 1 junto al mar, 4 en pueblos, 3 en ciudad.
+- Dónde: County Durham (2), Irlanda del Norte (2), Aberdeenshire (1), Dumfries and Galloway (1), Durham (1), North East England (1).
+- Extras que mencionan los anuncios: 6 con jardín, 7 con terraza, 4 con garaje.
 - Notas: de 81 a 86 sobre 98. La de mejor nota: [Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k).
-- La más reciente, añadida el 28 de noviembre de 2026: [Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k). 7 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 14 de diciembre de 2026: [Casa adosada de 2 dormitorios con altillo en Peterlee](https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb). 8 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en el Reino Unido
 
 Región | Viviendas | Precio mediano
+Durham | 1 | 71.664 €
 County Durham | 2 | 95.509 €
 North East England | 1 | 95.509 €
 Dumfries and Galloway | 1 | 121.000 €
@@ -118,17 +121,17 @@ Fuente: [GOV.UK, tipos del Stamp Duty Land Tax para no residentes en el Reino Un
 
 ### En qué fijarse antes de comprar
 
-- En conjunto, estas viviendas puntúan más bajo en precio por m² (35/100 de media) y más alto en gastos de compra (92/100).
+- En conjunto, estas viviendas puntúan más bajo en precio por m² (37/100 de media) y más alto en gastos de compra (92/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en el Reino Unido?
 
-Los precios de venta van de 95.449 € a 198.400 € entre 7 viviendas. La mediana es de 121.000 € (1.505 €/m²).
+Los precios de venta van de 71.664 € a 198.400 € entre 8 viviendas. La mediana es de 121.000 € (1.505 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en el Reino Unido?
 
-Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham, en Wingate, anunciada por 95.449 €, con 91 m² y 2 dormitorios. Su nota en RealHunt es 86.
+Casa adosada de 2 dormitorios con altillo en Peterlee, en Peterlee, anunciada por 71.664 €, con 88 m² y 2 dormitorios. Su nota en RealHunt es 83.
 
 #### ¿Pueden los extranjeros comprar una casa en el Reino Unido?
 
@@ -140,19 +143,19 @@ Alrededor de un 3 a 9 % además del precio: En Inglaterra e Irlanda del Norte, 
 
 ### Más búsquedas en el Reino Unido
 
-Por presupuesto [Menos de 100.000 € 3](https://realhunt.co/es/homes/united-kingdom/under-100000) [Menos de 150.000 € 5](https://realhunt.co/es/homes/united-kingdom/under-150000) [Menos de 200.000 € 7](https://realhunt.co/es/homes/united-kingdom/under-200000)
+Por presupuesto [Menos de 100.000 € 4](https://realhunt.co/es/homes/united-kingdom/under-100000) [Menos de 150.000 € 6](https://realhunt.co/es/homes/united-kingdom/under-150000)
 
-Por entorno [Casas de pueblo 4](https://realhunt.co/es/homes/united-kingdom/village-houses)
+Por entorno [Casas de pueblo 4](https://realhunt.co/es/homes/united-kingdom/village-houses) [En ciudad 3](https://realhunt.co/es/homes/united-kingdom/in-town)
 
-Por característica [Con jardín 6](https://realhunt.co/es/cheap-houses/with-garden-in-united-kingdom) [Con garaje 4](https://realhunt.co/es/cheap-houses/with-garage-in-united-kingdom) [Zona tranquila 3](https://realhunt.co/es/cheap-houses/quiet-location-in-united-kingdom) [Más de 80 m² 4](https://realhunt.co/es/cheap-houses/over-80-sqm-in-united-kingdom)
+Por característica [Con jardín 6](https://realhunt.co/es/cheap-houses/with-garden-in-united-kingdom) [Con terraza 7](https://realhunt.co/es/cheap-houses/with-a-terrace-in-united-kingdom) [Con garaje 4](https://realhunt.co/es/cheap-houses/with-garage-in-united-kingdom) [Zona tranquila 3](https://realhunt.co/es/cheap-houses/quiet-location-in-united-kingdom) [Más de 80 m² 5](https://realhunt.co/es/cheap-houses/over-80-sqm-in-united-kingdom)
 
-Países vecinos [Irlanda 4](https://realhunt.co/es/homes/ireland) [Francia 286](https://realhunt.co/es/homes/france)
+Países vecinos [Irlanda 4](https://realhunt.co/es/homes/ireland) [Francia 287](https://realhunt.co/es/homes/france)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 286](https://realhunt.co/es/homes/france) [Estados Unidos 167](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 62](https://realhunt.co/es/homes/poland) [Suecia 49](https://realhunt.co/es/homes/sweden) [Sudáfrica 43](https://realhunt.co/es/homes/south-africa) [Portugal 36](https://realhunt.co/es/homes/portugal) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Brasil 18](https://realhunt.co/es/homes/brazil) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Alemania 18](https://realhunt.co/es/homes/germany) [Estonia 15](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Panamá 13](https://realhunt.co/es/homes/panama) [Eslovenia 12](https://realhunt.co/es/homes/slovenia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Túnez 12](https://realhunt.co/es/homes/tunisia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Senegal 6](https://realhunt.co/es/homes/senegal) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chile 5](https://realhunt.co/es/homes/chile) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 287](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [Estados Unidos 168](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 61](https://realhunt.co/es/homes/south-africa) [Portugal 37](https://realhunt.co/es/homes/portugal) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Chile 6](https://realhunt.co/es/homes/chile) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 7 de estas 7 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 8 de estas 8 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.fr (3), onthemarket.com (2), propertypal.com (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (4), onthemarket.com (2), propertypal.com (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en el Reino Unido](https://realhunt.co/es/alerts?country=United%20Kingdom)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=United+Kingdom#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=United+Kingdom)
 

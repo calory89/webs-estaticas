@@ -1,6 +1,6 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 13 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 13 homes is €80,098 (€353 per m², from the 13 homes with a known size); the cheapest costs €64,968 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
+On 14 December 2026, RealHunt lists 17 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 17 homes is €80,098 (€469 per m², from the 14 homes with a known size); the cheapest costs €64,968 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/panama · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 13 |
+| Homes on RealHunt | 17 |
 | Median asking price | €80,098 |
-| Median price per m² | €353 (13 homes with a known size) |
+| Median price per m² | €469 (14 homes with a known size) |
 | Median size | 225 m² |
 | Cheapest and most expensive | €64,968 · €155,322 |
-| Median RealHunt score (70 to 98) | 90 |
+| Median RealHunt score (70 to 98) | 89 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
 | Yearly property tax | Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%. |
@@ -33,7 +33,7 @@ Sources:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## The 13 homes, best score first
+## The 17 homes, best score first
 
 ### Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí
 
@@ -131,6 +131,30 @@ A house in Villa Marina, Playa Dorada (Arraiján), with 3 spacious bedrooms, 2 f
 
 https://realhunt.co/deal/pa-playa-dorada-house-80k-q33g
 
+### 2-bedroom house steps from the pool in Río Hato
+
+€66,767 · Río Hato, Coclé · 118 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A welcoming 70 m² house with 2 bedrooms and 2 bathrooms in Ibiza at the Pool, Río Hato, with a swimming pool a few steps away, ideal as a holiday or permanent home. Photos show a modern white house by the pool and a stylish interior. Asking €66,767, about €566/m².
+
+https://realhunt.co/deal/pa-rio-hato-house-67k-1p1h
+
+### 3-bedroom house among trees on a 563 m² lot in El Carate, Las Tablas
+
+€79,208 · Vía El Carate, Las Tablas, Los Santos · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A cosy house on the road to El Carate, 4 minutes from the centre of Las Tablas, in a peaceful, safe area surrounded by trees. 3 bright bedrooms, 2 bathrooms, a terrace, a living-dining room, a laundry area and a reserve water tank, on a 563 m² lot. Asking €79,208.
+
+https://realhunt.co/deal/pa-via-el-carate-house-79k-q3x5
+
+### 2-bedroom house with gazebo, BBQ area and terrace in Marimar, Chitré
+
+€80,121 · Marimar, Chitré, Herrera · 2 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A spacious house of about 352 m² in Marimar, a quiet family neighbourhood a few minutes from Paseo Central mall in Chitré and 20 minutes from the beaches. 2 bedrooms, 1 bathroom, living room, laundry, a backyard, a terrace, a gazebo, a BBQ area and parking for 3 cars, near schools and a tennis club. Asking €80,121.
+
+https://realhunt.co/deal/pa-marimar-house-80k-fudn
+
 ### 2-bedroom townhouse with plunge pool and garden in Pedasí, Azuero Peninsula
 
 €155,322 · Pedasí, Azuero Peninsula · 105 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-10
@@ -138,3 +162,11 @@ https://realhunt.co/deal/pa-playa-dorada-house-80k-q33g
 This move-in-ready townhouse has 2 bedrooms and 2 bathrooms. Its open-concept living area connects to a private outdoor space with a shaded terrace, tropical landscaping and a plunge pool. The home is minutes from Pedasí town center and nearby beaches. Asking €155,322, about €1,479/m².
 
 https://realhunt.co/deal/pa-pedasi-townhouse-plunge-pool-garden-155k
+
+### 2-bedroom house with terrace on 1,361 m² of green land in Altos de Cerro Azul
+
+€80,098 · Altos de Cerro Azul, Panamá · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A house in the cool hills of Altos de Cerro Azul, on 1,361 m² of green land. 2 bedrooms with closets, 2 bathrooms, a living and dining area, kitchen, a terrace and outdoor areas surrounded by nature. Asking price B/. 90,000. Asking €80,098.
+
+https://realhunt.co/deal/pa-altos-de-cerro-azul-house-80k-2rh7

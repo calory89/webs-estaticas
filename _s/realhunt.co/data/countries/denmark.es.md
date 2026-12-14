@@ -805,6 +805,14 @@ Una villa de ladrillo de 1913 en Ellebjergvej en Ålsø, cerca de Grenaa en Djur
 
 https://realhunt.co/es/deal/dk-aalso-house-64k-2879
 
+### Casa familiar de 182 m² en una parcela de 6.005 m² con vistas al campo en todas direcciones en Veggerby
+
+66.354 € · Veggerby, Nibe · 182 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una gran villa de campo en Veggerbyvej cerca de Nibe, con una casa principal grande, un taller, terrazas cubiertas y un garaje en una parcela de 6.005 m². El jardín es privado y cerrado, con vistas abiertas sobre los campos circundantes. Tiene 182 m² y dos cuartos de baño. Las fotos muestran una casa blanca rodeada de campos verdes, un salón soleado y un comedor con techos de madera. Precio: 495.000 coronas danesas (unos 66.354 €), unos 365 €/m².
+
+https://realhunt.co/es/deal/dk-veggerby-house-66k-ccce
+
 ### Casa de 1890 con dos pisos y gran jardín en Gasse
 
 66.354 € · Øster Gasse, Skærbæk · 238 m² · 7 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
@@ -820,14 +828,6 @@ https://realhunt.co/es/deal/dk-oster-gasse-house-66k-2c6e
 Una villa en forma de L de 262 m² en dos pisos en Sillerslev en la isla de Mors, construida con buenos materiales, con carácter retro, espacio para una familia, invitados y hobbies, en una parcela de 1.385 m². Las fotos muestran una casa de ladrillo rojo con un gran césped, una sala de estar luminosa y una gran habitación en la buhardilla. Precio: 495.000 coronas danesas (unos 66.354 €), unos 253 €/m².
 
 https://realhunt.co/es/deal/dk-sillerslev-house-66k-7d56
-
-### Casa familiar de 182 m² en una parcela de 6.005 m² con vistas al campo en todas direcciones en Veggerby
-
-66.354 € · Veggerby, Nibe · 182 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
-
-Una gran villa de campo en Veggerbyvej cerca de Nibe, con una casa principal grande, un taller, terrazas cubiertas y un garaje en una parcela de 6.005 m². El jardín es privado y cerrado, con vistas abiertas sobre los campos circundantes. Tiene 182 m² y dos cuartos de baño. Las fotos muestran una casa blanca rodeada de campos verdes, un salón soleado y un comedor con techos de madera. Precio: 495.000 coronas danesas (unos 66.354 €), unos 365 €/m².
-
-https://realhunt.co/es/deal/dk-veggerby-house-66k-ccce
 
 ### Casa de 190 m² con taller grande y vistas desde el balcón en Tvede cerca de Randers
 

@@ -1,0 +1,52 @@
+# Cheap homes in Argentina: key facts and every home on RealHunt
+
+On 14 December 2026, RealHunt lists 4 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 4 homes is €151,645 (€842 per m², from the 4 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 4 homes this is a small sample, so the median for Argentina is a rough guide.
+
+Source: RealHunt, https://realhunt.co/homes/argentina · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.pdf
+
+## Key facts
+
+| Fact | Value |
+| --- | --- |
+| Homes on RealHunt | 4 (small sample) |
+| Median asking price | €151,645 |
+| Median price per m² | €842 (4 homes with a known size) |
+| Median size | 180 m² |
+| Cheapest and most expensive | €71,063 · €186,896 |
+| Median RealHunt score (70 to 98) | 84 |
+| Date of these figures | 14 December 2026 |
+
+## The 4 homes, best score first
+
+### Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province
+
+€106,798 · Burzaco, Buenos Aires Province · 106 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-28
+
+Fully renovated house in Burzaco with 3 bedrooms and 106 m2 of living area. The home has a living room, a wooden mezzanine and a spacious kitchen-diner. Two bedrooms, a full bathroom and an enclosed winter garden with its own full bathroom complete the layout. Outside there is a front garden, a patio and an open rear garden with a built-in swimming pool. There is also a driveway with a sliding gate and 3,821 sq ft of land. Asking €106,798, about €1,008/m².
+
+https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k
+
+### 4-bedroom house on two plots with a garden and barbecue in Avellaneda
+
+€186,896 · Avellaneda, Buenos Aires · 246 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A 5-room house in Avellaneda occupying two plots: one with a 3-car garage, a barbecue area and a garden, the other with a front garden, living and dining room, 3 bedrooms, kitchen and 2 bathrooms. Photos show leafy gardens and a classic interior. Asking €186,896, about €760/m².
+
+https://realhunt.co/deal/ar-avellaneda-house-187k-cwqa
+
+### 2-bedroom house plus apartment on 697 m² in Carlos Paz
+
+€71,063 · Villa Carlos Paz, Córdoba · 100 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A two-bedroom main house plus an attachable apartment at the quiet rear of a block in the Miguel Muñoz neighbourhood of Villa Carlos Paz, on a 697 m² plot with natural gas installed. Photos show a garden, a covered parking area and bright tiled rooms. Asking €71,063, about €711/m².
+
+https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00
+
+### 3-bedroom house with mountain views and a deck in Epuyén, Cushamen
+
+€151,645 · Epuyén, Cushamen · 180 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-10
+
+This single-storey house has 3 bedrooms and 2 full bathrooms, including an en-suite. The main bedroom opens onto a deck, and the home has a spacious living and dining area with an open-plan kitchen and barbecue. It sits on a 600 m² plot near the centre of Epuyén, with mountain views. Asking €151,645, about €842/m².
+
+https://realhunt.co/deal/ar-epuyen-house-mountain-views-deck-152k

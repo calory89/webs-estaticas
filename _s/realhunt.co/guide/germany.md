@@ -36,7 +36,7 @@ Tax on rental income: Non-resident owners are taxed in Germany on net rental inc
 - [€50,000 · Move-in-ready three-room flat with a loggia over the city park in Chemnitz](https://realhunt.co/deal/de-chemnitz-50k-950618) · Helbersdorf, Chemnitz · score 82 · 56 m² · 2 bed
 - [€50,000 · Three-room flat with a balcony over the green, no buyer's commission](https://realhunt.co/deal/de-chemnitz-50k-484380) · Markersdorf, Chemnitz · score 82 · 57 m² · 2 bed
 
-[All 18 homes in Germany](https://realhunt.co/homes/germany)
+[All 20 homes in Germany](https://realhunt.co/homes/germany)
 
 [Costs, taxes and sources for Germany](https://realhunt.co/costs/germany) · [Buying-cost calculator for Germany](https://realhunt.co/buying-costs/germany) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,12 +44,12 @@ Tax on rental income: Non-resident owners are taxed in Germany on net rental inc
 
 - [Germany vs Denmark](https://realhunt.co/countries/denmark-vs-germany)
 - [Germany vs France](https://realhunt.co/countries/france-vs-germany)
+- [Germany vs Sweden](https://realhunt.co/countries/germany-vs-sweden)
 - [Germany vs United States](https://realhunt.co/countries/germany-vs-united-states)
 - [Germany vs Spain](https://realhunt.co/countries/germany-vs-spain)
 - [Germany vs Italy](https://realhunt.co/countries/germany-vs-italy)
 - [Germany vs Greece](https://realhunt.co/countries/germany-vs-greece)
 - [Germany vs Poland](https://realhunt.co/countries/germany-vs-poland)
-- [Germany vs Sweden](https://realhunt.co/countries/germany-vs-sweden)
 
 ### Sources
 

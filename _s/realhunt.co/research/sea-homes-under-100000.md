@@ -1,6 +1,6 @@
 # Homes by the sea under €100,000: where they are, country by country (2026)
 
-RealHunt lists 95 homes by the sea at or under €100,000, in 17 countries. Most are in Denmark (18), Spain (16), Japan (14). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul, at €15,322.
+RealHunt lists 98 homes by the sea at or under €100,000, in 18 countries. Most are in Denmark (18), Spain (16), Japan (14). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul, at €15,322.
 
 Homes checked by a person, at their asking price on 14 December 2026. Countries with fewer than 3 such homes are counted but not charted.
 
@@ -21,16 +21,17 @@ Updated 14 December 2026. Source: RealHunt, https://realhunt.co/research/sea-hom
 | Mexico | 4 | €83,298 | €97,100 | 65 m² | Sinaloa (4) |
 | Uruguay | 3 | €71,660 | €71,660 | 210 m² | Canelones (2), Montevideo (1) |
 | Brazil | 2 | €15,322 | €22,989 | n/a | Tibau do Sul (2) |
+| Panama | 2 | €66,767 | €80,098 | n/a | Arraiján (1), Coclé (1) |
+| South Africa | 2 | €57,738 | €85,423 | n/a | Colchester (1), Western Cape (1) |
 | United States | 2 | €88,800 | €95,089 | n/a | South Carolina (1), Texas (1) |
+| Ecuador | 1 | €60,685 | €60,685 | n/a | Playas (1) |
 | Latvia | 1 | €62,000 | €62,000 | n/a | Krāslava (1) |
-| Panama | 1 | €80,098 | €80,098 | n/a | Arraiján (1) |
 | Guatemala | 1 | €84,781 | €84,781 | n/a | Escuintla (1) |
-| South Africa | 1 | €85,423 | €85,423 | n/a | Western Cape (1) |
 | Tunisia | 1 | €85,830 | €85,830 | n/a | Djerba (1) |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 1,926 chosen listings (52% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,125 chosen listings (55% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - By the sea: within 5 km of the coast when the distance is known, otherwise homes filed by a person under beach and coast.
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.

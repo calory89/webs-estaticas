@@ -1,6 +1,6 @@
 # Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026)
 
-RealHunt publica 95 casas junto al mar de 100.000 € o menos, en 17 países. La mayoría están en Dinamarca (18), España (16) y Japón (14). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul, por 15.322 €.
+RealHunt publica 98 casas junto al mar de 100.000 € o menos, en 18 países. La mayoría están en Dinamarca (18), España (16) y Japón (14). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul, por 15.322 €.
 
 Casas revisadas por una persona, a su precio de salida a 14 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
 
@@ -21,16 +21,17 @@ Actualizado el 14 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | México | 4 | 83.298 € | 97.100 € | 65 m² | Sinaloa (4) |
 | Uruguay | 3 | 71.660 € | 71.660 € | 210 m² | Canelones (2), Montevideo (1) |
 | Brasil | 2 | 15.322 € | 22.989 € | s. d. | Tibau do Sul (2) |
+| Panamá | 2 | 66.767 € | 80.098 € | s. d. | Arraiján (1), Coclé (1) |
+| Sudáfrica | 2 | 57.738 € | 85.423 € | s. d. | Colchester (1), Western Cape (1) |
 | Estados Unidos | 2 | 88.800 € | 95.089 € | s. d. | South Carolina (1), Texas (1) |
+| Ecuador | 1 | 60.685 € | 60.685 € | s. d. | Playas (1) |
 | Letonia | 1 | 62.000 € | 62.000 € | s. d. | Krāslava (1) |
-| Panamá | 1 | 80.098 € | 80.098 € | s. d. | Arraiján (1) |
 | Guatemala | 1 | 84.781 € | 84.781 € | s. d. | Escuintla (1) |
-| Sudáfrica | 1 | 85.423 € | 85.423 € | s. d. | Western Cape (1) |
 | Túnez | 1 | 85.830 € | 85.830 € | s. d. | Djerba (1) |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 1.926 anuncios escogidos (el 52% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.125 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Junto al mar: a 5 km o menos de la costa cuando se conoce la distancia; si no, casas que una persona clasificó como playa y costa.
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

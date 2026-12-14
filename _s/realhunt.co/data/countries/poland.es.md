@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 62 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 62 casas es de 68.316 € (943 € por m², calculado con las 62 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 63 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 63 casas es de 68.316 € (923 € por m², calculado con las 63 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 62 |
+| Casas en RealHunt | 63 |
 | Precio de salida mediano | 68.316 € |
-| Precio mediano por m² | 943 € (62 casas de superficie conocida) |
-| Superficie mediana | 100 m² |
+| Precio mediano por m² | 923 € (63 casas de superficie conocida) |
+| Superficie mediana | 93 m² |
 | La más barata y la más cara | 26.722 € · 226.337 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 62 casas, de mejor a peor nota
+## Las 63 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -414,6 +414,14 @@ https://realhunt.co/es/deal/pl-lodz-77k-629717
 72,5 m² en segunda planta: salón de 24 m², tres dormitorios, cocina reformada hace unos cinco años, baño y aseo, balcón y trastero de 12 m². Se vende con los muebles, así que se puede entrar ya. Olecko es un pueblo de lagos en Masuria. Precio 340.000 zł (unos 77.683 €). A unos 1.071 €/m² está aproximadamente un 46% por debajo de la mediana de pisos en venta en Olecko (8.668 zł/m², muestra de Morizon, octubre de 2026).
 
 https://realhunt.co/es/deal/pl-olecko-78k-864749
+
+### Granja a pocos pasos del lago Hołny, cerca de Sejny
+
+36.356 € · Lake Hołny, Sejny · 90 m² · nota RealHunt 83 · añadida el 2026-12-14
+
+Una granja en una zona tranquila de la región de Sejny cerca de la frontera polaco-lituana, a pocos pasos de la orilla del lago Hołny (158 hectáreas, calidad de agua clase II), con una casa de 90 m² en una parcela de 2.766 m². Las fotos aéreas muestran el lago justo al lado del terreno. Precio solicitado €36.356, aproximadamente €404/m².
+
+https://realhunt.co/es/deal/pl-lake-hony-house-36k-30eg
 
 ### Piso soleado de cuatro estancias en el centro de Suwałki
 

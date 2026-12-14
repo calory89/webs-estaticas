@@ -8,17 +8,17 @@ Rules, taxes and costs are general information, not legal or tax advice. Descrip
 
 | File | Size | What it is |
 |---|---|---|
-| https://realhunt.co/data/homes.jsonl | 1.5 MB | Every home, one JSON object per line (the first line describes the file) |
-| https://realhunt.co/data/homes.csv | 523 KB | Every home, one row each, for spreadsheets |
+| https://realhunt.co/data/homes.jsonl | 1.7 MB | Every home, one JSON object per line (the first line describes the file) |
+| https://realhunt.co/data/homes.csv | 572 KB | Every home, one row each, for spreadsheets |
 | https://realhunt.co/data/countries.json | 46 KB | Every country: homes, median, cheapest, buying costs, rule for foreigners |
-| https://realhunt.co/data/countries/index.json | 16 KB | Countries and the address of each country file |
+| https://realhunt.co/data/countries/index.json | 17 KB | Countries and the address of each country file |
 | https://realhunt.co/data/costs.json | 56 KB | Buying costs and yearly taxes by country, with sources |
 | https://realhunt.co/data/can-i-buy.json | 14 KB | Who can buy where, by nationality group |
 | https://realhunt.co/data/glossary.json | 37 KB | Words of a home purchase by country (schema.org DefinedTermSet) |
-| https://realhunt.co/data/realhunt-homes.geojson | 589 KB | Every home with coordinates, as GeoJSON points |
-| https://realhunt.co/data/realhunt-best-homes.kml | 110 KB | The ten best-scored homes of each country (KML) |
-| https://realhunt.co/data/changed-today.txt | 150 KB | Pages added or changed in today's build, one address per line |
-| https://realhunt.co/research/homes.csv | 216 KB | Every home with airport distance and flood indicator |
+| https://realhunt.co/data/realhunt-homes.geojson | 645 KB | Every home with coordinates, as GeoJSON points |
+| https://realhunt.co/data/realhunt-best-homes.kml | 114 KB | The ten best-scored homes of each country (KML) |
+| https://realhunt.co/data/changed-today.txt | 195 KB | Pages added or changed in today's build, one address per line |
+| https://realhunt.co/research/homes.csv | 236 KB | Every home with airport distance and flood indicator |
 | https://realhunt.co/research/removed-homes.json | 51 KB | Homes taken off the site and price changes, with dates |
 | https://realhunt.co/research/removed-by-month.json | 1 KB | How many homes left the site or changed price, month by month |
 | https://realhunt.co/research/monthly-series.json | 2 KB | One reading per month: homes, countries, median price |

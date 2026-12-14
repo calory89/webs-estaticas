@@ -1,6 +1,6 @@
 # Cheap homes in South Africa: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 43 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 43 homes is €56,756 (€245 per m², from the 42 homes with a known size); the cheapest costs €32,318 and the most expensive €227,255. Taxes and fees add about 3–9% to the price of a home in South Africa (figures as of 2026).
+On 14 December 2026, RealHunt lists 61 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 61 homes is €53,008 (€262 per m², from the 60 homes with a known size); the cheapest costs €21,997 and the most expensive €227,255. Taxes and fees add about 3–9% to the price of a home in South Africa (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 43 |
-| Median asking price | €56,756 |
-| Median price per m² | €245 (42 homes with a known size) |
-| Median size | 272 m² |
-| Cheapest and most expensive | €32,318 · €227,255 |
-| Median RealHunt score (70 to 98) | 87 |
+| Homes on RealHunt | 61 |
+| Median asking price | €53,008 |
+| Median price per m² | €262 (60 homes with a known size) |
+| Median size | 236 m² |
+| Cheapest and most expensive | €21,997 · €227,255 |
+| Median RealHunt score (70 to 98) | 85 |
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners, including non-residents, can buy and own freehold homes in South Africa on the same terms as citizens. Owning a home gives no right to live there, and a non-resident usually borrows at most 50% of the price from a South African bank, so at least half has to come from money brought in from abroad. |
 | Yearly property tax | Municipal property rates, set every year by each municipality as a rate in the rand on the municipal valuation of the home. By law the first R15,000 of the market value of a home is not rated, and many municipalities exempt more. |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/south-africa
 
-## The 43 homes, best score first
+## The 61 homes, best score first
 
 ### 3-bedroom house with fruit garden and views over Rocky Drift in White River
 
@@ -344,6 +344,54 @@ The 647 m² house has four bedrooms, three bathrooms, two living areas and two d
 
 https://realhunt.co/deal/za-klerksdorp-rustic-house-pool-gardens-158k
 
+### 3-bedroom home with a garden on a corner stand in Stilfontein
+
+€33,947 · Stilfontein, North West · 179 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A spacious three-bedroom home on a 594 m² corner stand in Stilfontein Extension 4, with ceiling fans, a guest toilet and a wheelchair-friendly bathroom. Photos show a lawn with a palm tree, a bright kitchen and colourful bedrooms. Asking €33,947, about €190/m².
+
+https://realhunt.co/deal/za-stilfontein-house-34k-o7tm
+
+### 3-bedroom house with a veranda and extra room in Springs
+
+€48,341 · Springs, Gauteng · 181 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A neat 3-bedroom house of about 181 m² in an established part of Springs, Gauteng, with 1.5 bathrooms, a spacious lounge, a kept kitchen, a veranda and an extra room for a study or fourth bedroom. Asking about €48,341, about €267/m².
+
+https://realhunt.co/deal/za-springs-house-48k-45a6
+
+### 3-bedroom home with a garage and braai area in Uitenhage
+
+€51,600 · Uitenhage, Eastern Cape · 183 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A well-appointed home in Uitenhage with three bedrooms, a lounge, separate dining room and kitchen, a bathroom with bath and freestanding shower, a single garage and an undercover braai area. Photos show a green lawn, stone walls and a two-level house. Asking €51,600, about €282/m².
+
+https://realhunt.co/deal/za-uitenhage-house-52k-96ur
+
+### Beautifully renovated 1896 house with a fireplace and rose garden in Vrede
+
+€68,981 · Vrede, Free State · 440 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A historic house from 1896 of about 440 m² in Vrede, Free State, beautifully renovated, on a 1,332 m² plot. It has 3 bedrooms and 3 bathrooms (two en-suite), a large lounge with a fireplace, pressed ceilings, a kitchen with a skylight, a scullery and pantry, a dining room, a TV room, a sunroom, a covered veranda with columns, a landscaped garden with roses and a garage. Asking about €68,981, about €157/m².
+
+https://realhunt.co/deal/za-vrede-house-69k-dsr3
+
+### 3-bedroom house with an en-suite and a self-contained flatlet in Klerksdorp
+
+€29,984 · Klerksdorp, North West · 160 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A 3-bedroom house of about 160 m² in a quiet area of Klerksdorp, North West, with an en-suite main bedroom, a second bathroom, a guest toilet, two living rooms, a large kitchen with a scullery and laundry, a self-contained flatlet, a garage and a covered parking space. Asking about €29,984, about €187/m².
+
+https://realhunt.co/deal/za-klerksdorp-house-30k-vr5w
+
+### Pet-friendly 3-bedroom townhouse with a garden and double garage in Potchefstroom
+
+€59,328 · The Bult, Potchefstroom · 305 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A practical face-brick townhouse in the sought-after Bult area of Potchefstroom, with 3 bedrooms, 2 bathrooms, a well-equipped kitchen, a spacious living area, separate laundry, a private garden and a double garage. Photos show a lush lawn and a bright lounge. Asking €59,328, about €195/m².
+
+https://realhunt.co/deal/za-the-bult-townhouse-59k-wfve
+
 ### 3-bedroom house with garden and indoor patio in Centurion, Gauteng
 
 €188,146 · Centurion, Gauteng · 214 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-10
@@ -351,6 +399,46 @@ https://realhunt.co/deal/za-klerksdorp-rustic-house-pool-gardens-158k
 This single-level home has three bedrooms, an en-suite bathroom and a separate bathroom shared by bedrooms 2 and 3. Its open-plan lounge and dining area connect to an indoor patio, and the kitchen has a gas stove and separate scullery. There is also an outdoor entertainment area, a garden and a double garage. Asking €188,146, about €879/m².
 
 https://realhunt.co/deal/za-centurion-house-garden-indoor-patio-188k
+
+### 3-bedroom family house on a 981 m² plot in Collerville, Klerksdorp
+
+€42,567 · Collerville, Klerksdorp, North West · 199 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A 3-bedroom, 1-bathroom house of about 199 m² in Collerville, Klerksdorp, North West, on a plot of about 981 m², with a garage and generous outdoor space, close to Schoonspruit High School. Asking about €42,567, about €214/m².
+
+https://realhunt.co/deal/za-klerksdorp-house-43k-b36u
+
+### 3-bedroom face-brick townhouse with a garden in Parys
+
+€47,192 · Parys, Free State · 150 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A neat and inviting townhouse in the heart of Parys, in a quiet, well-maintained complex, with a sun-filled open-plan lounge and dining area. Photos show a lush garden with palms and plants, a paved patio, a single garage and a cosy interior. Asking €47,192, about €315/m².
+
+https://realhunt.co/deal/za-parys-townhouse-47k-ya6b
+
+### Modern 3-bedroom family home near schools in Lichtenburg
+
+€52,414 · Lichtenburg, North West · 190 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A modern 190 m² family home on a 485 m² stand in Lichtenburg, with three bedrooms (the main with a walk-in closet and en-suite), two bathrooms and contemporary finishes. Photos show a paved yard, a wood-and-granite kitchen and bright tiled rooms. Asking €52,414, about €276/m².
+
+https://realhunt.co/deal/za-lichtenburg-house-52k-clis
+
+### Wooden dual-apartment home 500 m from the Sundays River
+
+€57,738 · Riverside Park, Colchester · 156 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A rustic wooden home 500 m from the Sundays River in Riverside Park, Colchester, laid out as two apartments: one with 1 bedroom en-suite, the other with 2 bedrooms and a bathroom, each with open-plan living and kitchen. Photos show a covered wooden deck and the river. Asking €57,738, about €370/m².
+
+https://realhunt.co/deal/za-riverside-park-house-58k-puje
+
+### 4-bedroom house with two entrances in Tlhabane West
+
+€59,328 · Tlhabane West, Rustenburg · 220 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A spacious 4-bedroom home with 2 bathrooms on a 420 m² stand in the quiet neighbourhood of Tlhabane West, Rustenburg, with two entrances and easy road access. Photos show a yellow house with a long covered carport and a paved yard. Asking €59,328, about €270/m².
+
+https://realhunt.co/deal/za-tlhabane-west-house-59k-w9dm
 
 ### 4-bedroom house with pool and two granny flats in Boksburg, Gauteng
 
@@ -368,6 +456,22 @@ The house has four bedrooms, a lounge with a fireplace, a sunroom, a TV room, a 
 
 https://realhunt.co/deal/za-gqeberha-character-house-pool-flatlet-227k
 
+### Modern 3-bedroom home with 200 m² under roof in Modimolle
+
+€43,181 · Modimolle, Limpopo · 200 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A modern family home with about 200 m² under roof on a private panhandle erf of about 816 m² in Modimolle. Photos show a covered veranda with columns, a marble-look kitchen, a large dining room and a comfortable lounge. Asking €43,181, about €216/m².
+
+https://realhunt.co/deal/za-modimolle-house-43k-s0ya
+
+### Two-storey 5-bedroom home with a double garage in Motherwell
+
+€46,114 · Motherwell NU5, Nelson Mandela Bay · 166 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A spacious two-storey family home on a quiet street in Motherwell NU5, Nelson Mandela Bay, with five bedrooms and three bathrooms, a kitchen and a lounge. Photos show a double garage and a modern kitchen. Asking €46,114, about €278/m².
+
+https://realhunt.co/deal/za-motherwell-nu5-house-46k-5awt
+
 ### 3-bedroom house with pool and courtyard in Centurion, Gauteng
 
 €192,902 · Centurion, Gauteng · 200 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-10
@@ -375,6 +479,46 @@ https://realhunt.co/deal/za-gqeberha-character-house-pool-flatlet-227k
 This single-level home has three bedrooms, each with an en-suite bathroom, plus a flexible fourth bedroom or staff suite with its own bathroom. The open-plan living area has exposed roof trusses, a fireplace and a kitchen with a large SMEG oven. Doors open onto a central courtyard with a pool and built-in braai, while the property also has a garden, a separate boma and a double garage. Solar panels, battery backup and a 5 kW inverter are included. Asking €192,902, about €965/m².
 
 https://realhunt.co/deal/za-centurion-house-pool-central-courtyard-193k
+
+### 2-bedroom house with a big lawn in Klerksdorp
+
+€21,997 · Klerksdorp, North West · 84 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A 2-bedroom, 1-bathroom house with a TV room, a kitchen with gas stove and oven, a front patio and an outbuilding on a 587 m² plot in Klerksdorp, pet-friendly, with safety gates and a low-maintenance garden. Photos show a large green lawn and trees. Asking €21,997, about €262/m².
+
+https://realhunt.co/deal/za-klerksdorp-house-22k-10bl
+
+### Neat gated 3-bedroom house in Paardekraal, Rustenburg
+
+€36,934 · Paardekraal, Rustenburg · 98 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A neatly gated 3-bedroom house in Paardekraal, Rustenburg, with a rear storage room that could bring in rent. Photos show a brick house with a paved yard, planted borders, a covered carport and a fitted kitchen. Asking €36,934, about €377/m².
+
+https://realhunt.co/deal/za-paardekraal-house-37k-z92z
+
+### 4-bedroom 270 m² family house with a fireplace in Volksrust
+
+€53,008 · Volksrust, Mpumalanga · 270 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A solid 270 m² family house in an established part of Volksrust, Mpumalanga, on a stand of about 1,270 m², with 4 bedrooms with built-in cupboards, an en-suite main bedroom, an open-plan lounge and dining room with a fireplace, and a garage. Asking about €53,008, about €196/m².
+
+https://realhunt.co/deal/za-volksrust-house-53k-15c3
+
+### Freestanding 3-bedroom home with a patio and garage in Rustenburg
+
+€53,382 · Rustenburg, North West · 145 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A freestanding 3-bedroom home in Rustenburg with separate living and dining areas and an outdoor patio, on a 776 m² plot. Photos show a face-brick house with a paved courtyard, a garage, a comfortable lounge and a fitted kitchen. Asking €53,382, about €368/m².
+
+https://realhunt.co/deal/za-rustenburg-house-53k-6lq9
+
+### 3-bedroom home with three flatlets and a 4-car carport in Welkom
+
+€59,747 · Welkom, Free State · 236 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A 3-bedroom home in Welkom with 3 flatlets and 2 extra rooms, a carport for 4 cars and a JoJo water tank. Photos show a long single-storey house on a green lawn and tidy bedrooms. Asking €59,747, about €253/m².
+
+https://realhunt.co/deal/za-welkom-house-60k-9ae4
 
 ### 3-bedroom contemporary house with garden and plunge pool in Milnerton, Western Cape
 

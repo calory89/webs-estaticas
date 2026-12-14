@@ -1,6 +1,6 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 15 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 15 casas es de 75.000 € (324 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 17 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 17 casas es de 75.000 € (401 € por m², calculado con las 17 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 15 |
+| Casas en RealHunt | 17 |
 | Precio de salida mediano | 75.000 € |
-| Precio mediano por m² | 324 € (15 casas de superficie conocida) |
-| Superficie mediana | 134 m² |
+| Precio mediano por m² | 401 € (17 casas de superficie conocida) |
+| Superficie mediana | 130 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 0,5–1,5% del precio (cifras de 2026) |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/estonia
 
-## Las 15 casas, de mejor a peor nota
+## Las 17 casas, de mejor a peor nota
 
 ### Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa
 
@@ -135,6 +135,22 @@ https://realhunt.co/es/deal/ee-ridakula-farmhouse-75k-dpfe
 Esta casa rural histórica tiene 126 m² de superficie habitable y 45.510 pies cuadrados de terreno. La vivienda se describe en buen estado y lista para disfrutar. En el patio crecen flores tradicionales y la propiedad cuenta con un pozo perforado propio. Linda con una carretera asfaltada. Precio 79.000 €, unos 627 €/m².
 
 https://realhunt.co/es/deal/ee-eassalu-historic-farmhouse-garden-79k
+
+### Casa de troncos con una terraza soleada en 2.300 m² cerca de Kuressaare
+
+58.000 € · Tõlluste, Saaremaa · 103 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa de troncos con una veranda y 103 m² de espacio habitable, a 18 km de Kuressaare en Saaremaa, en un lugar privado en una parcela vallada de 2.330 m² con árboles altos y una gran terraza soleada. Necesita renovación completa; recientemente se construyeron una pared final nueva y una terraza. Se pide €58.000, aproximadamente €563/m².
+
+https://realhunt.co/es/deal/ee-tolluste-house-58k-jwrj
+
+### Casa en una parcela de 2.260 m² cerca del Lago Tamula en Võru
+
+85.900 € · Võru, Võrumaa · 114 m² · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa de 114 m² con 5 habitaciones en la calle Kreutzwaldi en Võru, en una parcela de 2.260 m² cerca del Lago Tamula, a 10 minutos a pie del centro, lista para renovación. Las fotos muestran una casa blanca ordenada con techo de metal rodeada de césped y abetos altos. Se pide €85.900, aproximadamente €754/m².
+
+https://realhunt.co/es/deal/ee-voru-house-86k-iz7c
 
 ### Casa de madera con estanque y terreno forestal en Põlendmaa, Pärnu County
 

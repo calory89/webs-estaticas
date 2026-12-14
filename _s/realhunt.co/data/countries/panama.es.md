@@ -1,6 +1,6 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 13 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 13 casas es de 80.098 € (353 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 64.968 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 17 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 17 casas es de 80.098 € (469 € por m², calculado con las 14 casas de superficie conocida); la más barata cuesta 64.968 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 13 |
+| Casas en RealHunt | 17 |
 | Precio de salida mediano | 80.098 € |
-| Precio mediano por m² | 353 € (13 casas de superficie conocida) |
+| Precio mediano por m² | 469 € (14 casas de superficie conocida) |
 | Superficie mediana | 225 m² |
 | La más barata y la más cara | 64.968 € · 155.322 € |
-| Nota RealHunt mediana (de 70 a 98) | 90 |
+| Nota RealHunt mediana (de 70 a 98) | 89 |
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
 | Impuesto anual sobre la vivienda | Impuesto progresivo sobre el valor registrado. Una vivienda principal registrada no paga nada por los primeros 120.000 US$, un 0,5% desde ahí hasta 700.000 US$ y un 0,7% por encima; los demás inmuebles pagan tipos más altos, hasta un 1% aproximadamente. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## Las 13 casas, de mejor a peor nota
+## Las 17 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí
 
@@ -131,6 +131,30 @@ Una casa en Villa Marina, Playa Dorada (Arraiján), con 3 dormitorios espaciosos
 
 https://realhunt.co/es/deal/pa-playa-dorada-house-80k-q33g
 
+### Casa de 2 dormitorios a pasos de la piscina en Río Hato
+
+66.767 € · Río Hato, Coclé · 118 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
+
+Una acogedora casa de 70 m² con 2 dormitorios y 2 baños en el complejo residencial Ibiza, en Río Hato, con una piscina a pocos pasos de distancia, ideal como casa de vacaciones o residencia permanente. Las fotos muestran una casa blanca moderna junto a la piscina e interior elegante. Se pide €66.767, aproximadamente €566/m².
+
+https://realhunt.co/es/deal/pa-rio-hato-house-67k-1p1h
+
+### Casa de 3 dormitorios entre árboles en parcela de 563 m² en El Carate, Las Tablas
+
+79.208 € · Vía El Carate, Las Tablas, Los Santos · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa acogedora en la carretera a El Carate, a 4 minutos del centro de Las Tablas, en una zona tranquila y segura rodeada de árboles. 3 dormitorios luminosos, 2 baños, una terraza, una sala de estar comedor, una zona de lavandería y un tanque de agua de reserva, en una parcela de 563 m². Precio solicitado 79.208 €.
+
+https://realhunt.co/es/deal/pa-via-el-carate-house-79k-q3x5
+
+### Casa de 2 dormitorios con cenador, zona de barbacoa y terraza en Marimar, Chitré
+
+80.121 € · Marimar, Chitré, Herrera · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa espaciosa de aproximadamente 352 m² en Marimar, un barrio familiar tranquilo a pocos minutos del centro comercial Paseo Central en Chitré y a 20 minutos de las playas. 2 dormitorios, 1 baño, sala de estar, lavadería, patio trasero, terraza, cenador, zona de barbacoa y aparcamiento para 3 coches, cerca de escuelas y un club de tenis. Precio solicitado €80.121.
+
+https://realhunt.co/es/deal/pa-marimar-house-80k-fudn
+
 ### Casa adosada de 2 dormitorios con piscina de inmersión y jardín en Pedasí, península de Azuero
 
 155.322 € · Pedasí, Azuero Peninsula · 105 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
@@ -138,3 +162,11 @@ https://realhunt.co/es/deal/pa-playa-dorada-house-80k-q33g
 Esta casa adosada lista para entrar a vivir tiene 2 dormitorios y 2 baños. La zona de estar diáfana conecta con un espacio exterior privado con terraza cubierta, jardines tropicales y piscina de inmersión. La vivienda está a pocos minutos del centro de Pedasí y de playas cercanas. Precio 155.322 €, unos 1.479 €/m².
 
 https://realhunt.co/es/deal/pa-pedasi-townhouse-plunge-pool-garden-155k
+
+### Casa de 2 dormitorios con terraza en 1.361 m² de terreno verde en Altos de Cerro Azul
+
+80.098 € · Altos de Cerro Azul, Panamá · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
+
+Una casa en las colinas frescas de Altos de Cerro Azul, en 1.361 m² de terreno verde. 2 dormitorios con armarios, 2 baños, una sala de estar y comedor, cocina, una terraza y áreas exteriores rodeadas de naturaleza. Precio solicitado B/. 90.000. 80.098 €.
+
+https://realhunt.co/es/deal/pa-altos-de-cerro-azul-house-80k-2rh7

@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 18 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 18 homes is €120,858 (€432 per m², from the 18 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 14 December 2026, RealHunt lists 20 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 20 homes is €120,858 (€432 per m², from the 19 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 18 |
+| Homes on RealHunt | 20 |
 | Median asking price | €120,858 |
-| Median price per m² | €432 (18 homes with a known size) |
-| Median size | 180 m² |
+| Median price per m² | €432 (19 homes with a known size) |
+| Median size | 175 m² |
 | Cheapest and most expensive | €15,322 · €226,586 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 18 homes, best score first
+## The 20 homes, best score first
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
@@ -131,6 +131,14 @@ The house has four suites, two living rooms and a functional kitchen. The living
 
 https://realhunt.co/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k
 
+### 2-bedroom house with swimming pool, veranda and garden in Araruama
+
+€27,394 · Boa Perna, Araruama, Rio de Janeiro · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A house with a private swimming pool and a big outdoor area in Boa Perna, Araruama, Rio de Janeiro state. Living room, 2 bedrooms, kitchen, a full bathroom and an outdoor bathroom, a veranda, a garden and open parking for 3 cars. Bank financing accepted. Asking €27,394.
+
+https://realhunt.co/deal/br-boa-perna-house-27k-crae
+
 ### 3-bedroom house with a private deck in Armação dos Búzios, Rio de Janeiro
 
 €225,026 · Armação dos Búzios, Rio de Janeiro · 175 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-10
@@ -138,6 +146,14 @@ https://realhunt.co/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k
 This well-maintained house has 3 bedrooms, including 2 en-suite, and a living room with two distinct areas. Its outdoor space includes a private gourmet area, a balcony and a wooden deck. It is in a residential condominium with a pool, sauna, football pitch and visitor parking, close to shops and beaches. Asking €218,493, about €1,249/m².
 
 https://realhunt.co/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k
+
+### Stylish 4-bedroom house in a gated community in Contagem
+
+€148,988 · Cabral, Contagem · 166 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A beautifully decorated 4-bedroom house in a gated community in the Cabral neighbourhood of Contagem, near Contagem Shopping. Photos show a bright living room, a marble-look bathroom, a dining room with a chandelier and fitted wardrobes. Asking €148,988, about €898/m².
+
+https://realhunt.co/deal/br-cabral-house-149k-cwf6
 
 ### 3-bedroom furnished villa with a deck and green views in Tibau do Sul, Rio Grande do Norte
 

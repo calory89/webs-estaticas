@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 18 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 18 casas es de 120.858 € (432 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 20 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 20 casas es de 120.858 € (432 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 15.322 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 18 |
+| Casas en RealHunt | 20 |
 | Precio de salida mediano | 120.858 € |
-| Precio mediano por m² | 432 € (18 casas de superficie conocida) |
-| Superficie mediana | 180 m² |
+| Precio mediano por m² | 432 € (19 casas de superficie conocida) |
+| Superficie mediana | 175 m² |
 | La más barata y la más cara | 15.322 € · 226.586 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 18 casas, de mejor a peor nota
+## Las 20 casas, de mejor a peor nota
 
 ### Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo
 
@@ -131,6 +131,14 @@ La casa cuenta con cuatro suites, dos salones y una cocina funcional. Los salone
 
 https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k
 
+### Casa de 2 dormitorios con piscina, veranda y jardín en Araruama
+
+27.394 € · Boa Perna, Araruama, Rio de Janeiro · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
+
+Una casa con piscina privada y una gran zona exterior en Boa Perna, Araruama, estado de Rio de Janeiro. Sala, 2 dormitorios, cocina, un baño completo y un baño exterior, una veranda, un jardín y estacionamiento abierto para 3 coches. Se acepta financiación bancaria. Se pide €27.394.
+
+https://realhunt.co/es/deal/br-boa-perna-house-27k-crae
+
 ### Casa de 3 dormitorios con terraza privada en Armação dos Búzios, Rio de Janeiro
 
 225.026 € · Armação dos Búzios, Rio de Janeiro · 175 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
@@ -138,6 +146,14 @@ https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-17
 Esta casa bien mantenida tiene 3 dormitorios, 2 de ellos en suite, y un salón con dos ambientes diferenciados. Su espacio exterior incluye una zona gourmet privada, un balcón y una terraza de madera. Está en un condominio residencial con piscina, sauna, campo de fútbol y aparcamiento para visitantes, cerca de tiendas y playas. Precio 218.493 €, unos 1.249 €/m².
 
 https://realhunt.co/es/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k
+
+### Casa elegante de 4 dormitorios en una comunidad privada en Contagem
+
+148.988 € · Cabral, Contagem · 166 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa de 4 dormitorios bellamente decorada en una comunidad privada en el barrio Cabral de Contagem, cerca de Contagem Shopping. Las fotos muestran una sala luminosa, un baño de aspecto mármol, un comedor con araña y armarios empotrados. Se pide €148.988, aproximadamente €898/m².
+
+https://realhunt.co/es/deal/br-cabral-house-149k-cwf6
 
 ### Villa amueblada de 3 dormitorios con terraza y vistas al verde en Tibau do Sul, Rio Grande do Norte
 

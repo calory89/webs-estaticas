@@ -1,6 +1,6 @@
 # Cheap homes in Bolivia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 18 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 18 homes is €63,698 (€314 per m², from the 16 homes with a known size); the cheapest costs €39,811 and the most expensive €92,115.
+On 14 December 2026, RealHunt lists 20 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 20 homes is €61,309 (€314 per m², from the 18 homes with a known size); the cheapest costs €39,811 and the most expensive €92,115.
 
 Source: RealHunt, https://realhunt.co/homes/bolivia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 18 |
-| Median asking price | €63,698 |
-| Median price per m² | €314 (16 homes with a known size) |
+| Homes on RealHunt | 20 |
+| Median asking price | €61,309 |
+| Median price per m² | €314 (18 homes with a known size) |
 | Median size | 205 m² |
 | Cheapest and most expensive | €39,811 · €92,115 |
 | Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 14 December 2026 |
 
-## The 18 homes, best score first
+## The 20 homes, best score first
 
 ### New 3-bedroom house with suite, walk-in closet and balcony in Urb. Andalucía, east Santa Cruz
 
@@ -162,3 +162,19 @@ https://realhunt.co/deal/bo-zona-sur-house-66k-9755
 A two-storey house in Condominio Mirador de Aqualand at km 14 in the north, with 250 m² built on a 240 m² plot, 3 bedrooms (1 en suite), a study, a kitchen, living-dining room and a gallery with barbecue, and access to the condominium club. Photos show a lawned back garden. Asking US$77,400 (about €71,660), about €287/m².
 
 https://realhunt.co/deal/bo-mirador-de-aqualand-house-72k-7395
+
+### Two-storey 4-bedroom house with a covered terrace on the Cotoca road
+
+€61,309 · Cotoca road km 9, Santa Cruz · 220 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A two-storey house with 4 bedrooms and access from 2 streets at km 9 of the road to Cotoca, 220 m² built on a 214 m² plot, with a covered terrace, an en-suite bedroom, a bedroom with a balcony, a large living-dining room and a study. Photos show warm, well-kept rooms. Asking US$66,220 (about €61,309), about €279/m².
+
+https://realhunt.co/deal/bo-cotoca-road-km-9-house-61k-6751
+
+### 3-bedroom house with en-suite and big back patio in Pampa de la Isla, Santa Cruz
+
+€50,663 · Av. Montecristo, Pampa de la Isla, Santa Cruz de la Sierra · 93 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A single-storey house of about 93 m² on a 320 m² plot on Av. Montecristo. 3 bedrooms (one en-suite), 2 full bathrooms, living and dining room, kitchen, a gallery, a laundry area, parking and a large back patio. Asking US$55,000 (about €50,663, €545/m²).
+
+https://realhunt.co/deal/bo-av-montecristo-house-51k-7499

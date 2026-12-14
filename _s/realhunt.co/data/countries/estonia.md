@@ -1,6 +1,6 @@
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 15 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 15 homes is €75,000 (€324 per m², from the 15 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
+On 14 December 2026, RealHunt lists 17 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 17 homes is €75,000 (€401 per m², from the 17 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/estonia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 15 |
+| Homes on RealHunt | 17 |
 | Median asking price | €75,000 |
-| Median price per m² | €324 (15 homes with a known size) |
-| Median size | 134 m² |
+| Median price per m² | €401 (17 homes with a known size) |
+| Median size | 130 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 0.5–1.5% of the price (as of 2026) |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/estonia
 
-## The 15 homes, best score first
+## The 17 homes, best score first
 
 ### 3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa
 
@@ -135,6 +135,22 @@ https://realhunt.co/deal/ee-ridakula-farmhouse-75k-dpfe
 This historic farmhouse has 126 m² of living area and 45,510 sq ft of land. The home is described as being in good condition and ready to enjoy. Traditional flowers grow in the yard, and the property has its own bore well. It borders a paved road. Asking €79,000, about €627/m².
 
 https://realhunt.co/deal/ee-eassalu-historic-farmhouse-garden-79k
+
+### Log house with a sunny terrace on 2,300 m² near Kuressaare
+
+€58,000 · Tõlluste, Saaremaa · 103 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A log house with a veranda and 103 m² of living space, 18 km from Kuressaare on Saaremaa, in a private spot on a 2,330 m² fenced plot with tall trees and a large sunny terrace. It needs full renovation; a new end wall and terrace were recently built. Asking €58,000, about €563/m².
+
+https://realhunt.co/deal/ee-tolluste-house-58k-jwrj
+
+### House on a 2,260 m² plot near Lake Tamula in Võru
+
+€85,900 · Võru, Võrumaa · 114 m² · RealHunt score 80 · added 2026-12-14
+
+A 114 m² house with 5 rooms on Kreutzwaldi street in Võru, on a 2,260 m² plot near Lake Tamula, 10 minutes' walk from the centre, ready for renovation. Photos show a neat white house with a metal roof surrounded by lawn and tall spruces. Asking €85,900, about €754/m².
+
+https://realhunt.co/deal/ee-voru-house-86k-iz7c
 
 ### Wooden house with a pond and forest land in Põlendmaa, Pärnu County
 

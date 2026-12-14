@@ -1,24 +1,24 @@
-Título: Pisos en venta en Alemania (18, desde 40.000 €) · RealHunt
+Título: Pisos en venta en Alemania (20, desde 40.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/germany
 Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en Alemania
 
-Lista cambiada por última vez el 20 de noviembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 
-18 viviendas desde 40.000 € mediana 55.000 €
+20 viviendas desde 40.000 € mediana 55.000 €
 
 ### Tres de esta lista
 
 - [Mejor nota40.000 €Ático soleado con balcón por 40.000 € en ChemnitzEbersdorf, Chemnitz54 m² · 1 dorm. · 741 €/m² · 62 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-chemnitz-40k-931045)
 - [La más barata40.000 €Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisiónSonnenberg, Chemnitz41 m² · 976 €/m² · 62 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
-- [Más metros por el dinero55.000 €Piso de tres habitaciones y 71 m² con suelos nuevos, a 10 km de SaarbrückenFischbach, Quierschied71 m² · 2 dorm. · 775 €/m² · 62 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-quierschied-55k-581809)
+- [Más metros por el dineroNueva87.000 €Casa de entramado de madera de 1880 con 190 m² en la RhönMehmels, Rhön190 m² · 458 €/m² · Añadida hoy](https://realhunt.co/es/deal/de-mehmels-house-87k-q0si)
 
-RealHunt tiene hoy 18 pisos en venta en Alemania, con precios de 40.000 € a 199.000 €. La más barata cuesta 40.000 €: [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336), en Sonnenberg (41 m²). El precio mediano es de 55.000 € (1.078 €/m²), frente a 99.090 € (854 €/m²) de las 1926 viviendas de RealHunt en 42 países.
+RealHunt tiene hoy 20 pisos en venta en Alemania, con precios de 40.000 € a 219.000 €. La más barata cuesta 40.000 €: [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336), en Sonnenberg (41 m²). El precio mediano es de 55.000 € (1.053 €/m²), frente a 95.000 € (800 €/m²) de las 2125 viviendas de RealHunt en 43 países.
 
 Viviendas
-18
+20
 
 Desde
 [40.000 €](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
@@ -27,10 +27,10 @@ Precio mediano
 55.000 €
 
 Mediana por m²
-1.078 €/m²
+1.053 €/m²
 
 Tamaño mediano
-54 m²
+56 m²
 
 Mejor nota
 87
@@ -45,7 +45,7 @@ Datos del 14 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 18 viviendas, de mejor a peor nota
+### Las 20 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Germany)
 
@@ -67,10 +67,12 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 7260.000 €Estudio amueblado con reforma de diseño en Magdeburgo, sin comisiónSudenburg, Magdeburg39 m² · 1.538 €/m² · 62 días en RealHuntCuota de comunidad no indicada39 m² en planta baja de un edificio interior tranquilo, con reforma de diseño en 2021 y todavía como nuevo: cocina equipada de gama alta (nevera…](https://realhunt.co/es/deal/de-magdeburg-60k-478460)
 - [Nota 7260.000 €Estudio con balcón a los árboles en Bremen-Kattenesch, vacíoKattenesch, Bremen34 m² · 1.765 €/m² · 62 días en RealHuntCuota de comunidad no indicada34 m² en la 1ª planta en Kattenesch, al sur de Bremen: estancia luminosa con balcón a zona verde, cocina pequeña, baño y recibidor.](https://realhunt.co/es/deal/de-bremen-60k-206993)
 - [Nota 7160.000 €Estudio modernizado con cocina nueva junto al centro de GelsenkirchenAltstadt, Gelsenkirchen30 m² · 2.000 €/m² · 62 días en RealHuntCuota de comunidad no indicada30 m² en planta baja, a pocos minutos a pie del centro: cocina equipada de hace pocos años (placa, horno, nevera y lavadora), suelos renovados…](https://realhunt.co/es/deal/de-gelsenkirchen-60k-424740)
+- [Nota 81Nueva219.000 €Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado SuperiorWaidhaus, Upper Palatinate315 m² · 695 €/m² · Añadida hoyUna casa de 315 m² con 10 habitaciones en una parcela de 906 m² en la histórica villa de mercado de Waidhaus, en las colinas onduladas del Bosque…](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k)
+- [Nota 80Nueva87.000 €Casa de entramado de madera de 1880 con 190 m² en la RhönMehmels, Rhön190 m² · 458 €/m² · Añadida hoyUna casa de entramado de madera en pie desde 1880 en Mehmels, en la Vorderrhön, con aproximadamente 190 m² de espacio habitable en dos plantas…](https://realhunt.co/es/deal/de-mehmels-house-87k-q0si)
 
-### Compara las 18 viviendas, de más barata a más cara
+### Compara las 20 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 1.078 €/m².
+Precio mediano por m² de esta lista: 1.053 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336) | Sonnenberg, Chemnitz | 40.000 € | 41 m² | 976 €/m² | · | 80 | 13 oct 2026
@@ -90,22 +92,20 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Piso de dos habitaciones con balcón y plaza de garaje en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-60k-885916) | Ebersdorf, Chemnitz | 60.000 € | 57 m² | 1.053 €/m² | 1 | 76 | 13 oct 2026
 [Estudio modernizado con cocina nueva junto al centro de Gelsenkirchen](https://realhunt.co/es/deal/de-gelsenkirchen-60k-424740) | Altstadt, Gelsenkirchen | 60.000 € | 30 m² | 2.000 €/m² | · | 71 | 13 oct 2026
 [Estudio amueblado con reforma de diseño en Magdeburgo, sin comisión](https://realhunt.co/es/deal/de-magdeburg-60k-478460) | Sudenburg, Magdeburg | 60.000 € | 39 m² | 1.538 €/m² | · | 72 | 13 oct 2026
+[Casa de entramado de madera de 1880 con 190 m² en la Rhön](https://realhunt.co/es/deal/de-mehmels-house-87k-q0si) | Mehmels, Rhön | 87.000 € | 190 m² | 458 €/m² | · | 80 | 14 dic 2026
 [Apartamento a nivel del jardín con terraza sur a pasos de la playa en el fiordo de Flensburg](https://realhunt.co/es/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k) | Wassersleben, Schleswig-Holstein | 199.000 € | 60 m² | 3.317 €/m² | 2 | 77 | 20 nov 2026
+[Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado Superior](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k) | Waidhaus, Upper Palatinate | 219.000 € | 315 m² | 695 €/m² | · | 81 | 14 dic 2026
 
-### Las 18 viviendas en cifras
+### Las 20 viviendas en cifras
 
-- Tamaño: la mitad tiene 54 m² o más. La más grande tiene 71 m²: [Piso de tres habitaciones y 71 m² con suelos nuevos, a 10 km de Saarbrücken](https://realhunt.co/es/deal/de-quierschied-55k-581809).
-- Dormitorios: 5 con 1 dormitorio, 5 con 2; 8 anuncios no lo indican.
-- Tipo: 18 pisos.
-- Entorno: 1 junto al mar, 17 en ciudad.
+- Tamaño: la mitad tiene 56 m² o más. La más grande tiene 315 m²: [Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado Superior](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k).
+- Dormitorios: 5 con 1 dormitorio, 5 con 2; 10 anuncios no lo indican.
+- Tipo: 18 pisos y 2 casas.
+- Entorno: 1 junto al mar, 2 en pueblos, 17 en ciudad.
 - Dónde: Chemnitz (12), Bremen (1), Gelsenkirchen (1), Krefeld (1), Magdeburg (1), Quierschied (1).
-- Extras que mencionan los anuncios: 5 con jardín, 9 con terraza, 3 con garaje.
+- Extras que mencionan los anuncios: 6 con jardín, 9 con terraza, 3 con garaje.
 - Notas: de 71 a 87 sobre 98. La de mejor nota: [Ático soleado con balcón por 40.000 € en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-40k-931045).
-- La más reciente, añadida el 20 de noviembre de 2026: [Apartamento a nivel del jardín con terraza sur a pasos de la playa en el fiordo de Flensburg](https://realhunt.co/es/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k). 1 de estas viviendas se añadió en los últimos 30 días.
-
-### Qué compra tu dinero aquí
-
-Divididas por precio en tres grupos del mismo tamaño: de 40.000 € a 50.000 €, 6 viviendas con una mediana de 54 m², casi siempre con 2 dormitorios; de 50.000 € a 55.000 €, 6 viviendas con una mediana de 57 m², casi siempre con 1 dormitorio; de 55.000 € a 199.000 €, 6 viviendas con una mediana de 57 m², casi siempre con 2 dormitorios.
+- La más reciente, añadida el 14 de diciembre de 2026: [Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado Superior](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k). 3 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Alemania
 
@@ -116,7 +116,9 @@ Quierschied | 1 | 55.000 €
 Bremen | 1 | 60.000 €
 Gelsenkirchen | 1 | 60.000 €
 Magdeburg | 1 | 60.000 €
+Rhön | 1 | 87.000 €
 Schleswig-Holstein | 1 | 199.000 €
+Upper Palatinate | 1 | 219.000 €
 
 ### Gastos de compra y normas para extranjeros en Alemania
 
@@ -141,15 +143,15 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 ### En qué fijarse antes de comprar
 
 - 18 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 2 de 18 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 17 de 18 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
-- En conjunto, estas viviendas puntúan más bajo en espacio (15/100 de media) y más alto en estado para entrar a vivir (84/100).
+- 2 de 20 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 17 de 20 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- En conjunto, estas viviendas puntúan más bajo en gastos de compra (20/100 de media) y más alto en estado para entrar a vivir (82/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta un piso en venta en Alemania?
 
-Los precios de venta van de 40.000 € a 199.000 € entre 18 viviendas. La mediana es de 55.000 € (1.078 €/m²).
+Los precios de venta van de 40.000 € a 219.000 € entre 20 viviendas. La mediana es de 55.000 € (1.053 €/m²).
 
 #### ¿Cuál es el piso más barato en venta en Alemania?
 
@@ -171,19 +173,19 @@ Por dormitorios [1 dormitorio 5](https://realhunt.co/es/homes/germany/1-bedroom)
 
 Por región [Chemnitz 12](https://realhunt.co/es/homes/germany/chemnitz)
 
-Por característica [Con jardín 5](https://realhunt.co/es/cheap-houses/with-garden-in-germany) [Con terraza 9](https://realhunt.co/es/cheap-houses/with-a-terrace-in-germany) [Para entrar a vivir 3](https://realhunt.co/es/cheap-houses/turnkey-in-germany) [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-germany) [Cerca de un aeropuerto 4](https://realhunt.co/es/cheap-houses/near-an-airport-in-germany) [Elementos de época 4](https://realhunt.co/es/cheap-houses/with-period-features-in-germany)
+Por característica [Con jardín 6](https://realhunt.co/es/cheap-houses/with-garden-in-germany) [Con terraza 9](https://realhunt.co/es/cheap-houses/with-a-terrace-in-germany) [Para entrar a vivir 3](https://realhunt.co/es/cheap-houses/turnkey-in-germany) [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-germany) [Cerca de un aeropuerto 4](https://realhunt.co/es/cheap-houses/near-an-airport-in-germany) [Nuevas este mes 3](https://realhunt.co/es/cheap-houses/new-this-month-in-germany) [Elementos de época 5](https://realhunt.co/es/cheap-houses/with-period-features-in-germany)
 
 Clasificaciones [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-germany)
 
 En libras y en dólares [Menos de 50.000 libras 13](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-germany)
 
-Países vecinos [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Francia 286](https://realhunt.co/es/homes/france) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Polonia 62](https://realhunt.co/es/homes/poland) [Dinamarca 485](https://realhunt.co/es/homes/denmark)
+Países vecinos [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Francia 287](https://realhunt.co/es/homes/france) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Polonia 63](https://realhunt.co/es/homes/poland) [Dinamarca 485](https://realhunt.co/es/homes/denmark)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 286](https://realhunt.co/es/homes/france) [Estados Unidos 167](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 62](https://realhunt.co/es/homes/poland) [Suecia 49](https://realhunt.co/es/homes/sweden) [Sudáfrica 43](https://realhunt.co/es/homes/south-africa) [Portugal 36](https://realhunt.co/es/homes/portugal) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Brasil 18](https://realhunt.co/es/homes/brazil) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Estonia 15](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Panamá 13](https://realhunt.co/es/homes/panama) [Eslovenia 12](https://realhunt.co/es/homes/slovenia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Túnez 12](https://realhunt.co/es/homes/tunisia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Senegal 6](https://realhunt.co/es/homes/senegal) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chile 5](https://realhunt.co/es/homes/chile) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 287](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [Estados Unidos 168](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 61](https://realhunt.co/es/homes/south-africa) [Portugal 37](https://realhunt.co/es/homes/portugal) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Chile 6](https://realhunt.co/es/homes/chile) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 18 de estas 18 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 18 de estas 20 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de kleinanzeigen.de (17), green-acres.fr (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de kleinanzeigen.de (17), green-acres.fr (3). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Alemania](https://realhunt.co/es/alerts?country=Germany)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Germany#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Germany)
 

@@ -35,7 +35,7 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 - [€70,000 · Village house with Douro vineyard views near Peso da Régua](https://realhunt.co/deal/pt-sanhoane-house-70k-0c6g) · Sanhoane, Santa Marta de Penaguião · score 91 · 280 m² · 2 bed
 - [€125,000 · Detached five-bedroom house with garden, garage and central heating in Brunhoso, Mogadouro](https://realhunt.co/deal/pt-brunhoso-125k-258088) · Brunhoso, Mogadouro, Bragança · score 90 · 170 m² · 5 bed
 
-[All 47 homes in Portugal](https://realhunt.co/homes/portugal)
+[All 48 homes in Portugal](https://realhunt.co/homes/portugal)
 
 [Costs, taxes and sources for Portugal](https://realhunt.co/costs/portugal) · [Buying-cost calculator for Portugal](https://realhunt.co/buying-costs/portugal) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -43,12 +43,12 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 
 - [Portugal vs Denmark](https://realhunt.co/countries/denmark-vs-portugal)
 - [Portugal vs France](https://realhunt.co/countries/france-vs-portugal)
+- [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)
 - [Portugal vs United States](https://realhunt.co/countries/portugal-vs-united-states)
 - [Portugal vs Spain](https://realhunt.co/countries/portugal-vs-spain)
 - [Portugal vs Italy](https://realhunt.co/countries/italy-vs-portugal)
 - [Portugal vs Greece](https://realhunt.co/countries/greece-vs-portugal)
 - [Portugal vs Poland](https://realhunt.co/countries/poland-vs-portugal)
-- [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)
 
 ### Sources
 

@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 178 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 178 casas es de 182.434 € (1.379 € por m², calculado con las 178 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 179 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 179 casas es de 182.100 € (1.364 € por m², calculado con las 179 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 178 |
-| Precio de salida mediano | 182.434 € |
-| Precio mediano por m² | 1.379 € (178 casas de superficie conocida) |
-| Superficie mediana | 151 m² |
+| Casas en RealHunt | 179 |
+| Precio de salida mediano | 182.100 € |
+| Precio mediano por m² | 1.364 € (179 casas de superficie conocida) |
+| Superficie mediana | 150 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 178 casas, de mejor a peor nota
+## Las 179 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -1017,6 +1017,14 @@ https://realhunt.co/es/deal/us-chicago-norwood-park-6040-525k
 Aproximadamente 2.400 pies cuadrados en dos niveles con vistas a la ciudad y al lago: techos altos, grandes ventanas, suelos de madera, una chimenea y una suite principal con balcón privado. HOA aproximadamente 869 dólares al mes.
 
 https://realhunt.co/es/deal/us-chicago-south-loop-2001-624k
+
+### Casa de 3 dormitorios con cocina de pared de ladrillo cerca del centro de Hornell
+
+73.845 € · Hornell, New York · 137 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una casa de 1.472 pies cuadrados (aproximadamente 137 m²) en Hornell, Nueva York, con 3 dormitorios, 1,5 cuartos de baño, una cocina con pared de acento de ladrillo, una amplia sala de estar, un comedor, lavadería en planta baja y un nuevo muro de contención y escalones de entrada, a distancia de paseo del centro. Impuesto sobre la propiedad aproximadamente US$2.632 al año. Precio solicitado US$79.900 (aproximadamente €73.845), aproximadamente €539/m².
+
+https://realhunt.co/es/deal/us-hornell-house-74k-wfqd
 
 ### Casita con porche y parcela grande junto al parque, en los Ozarks
 

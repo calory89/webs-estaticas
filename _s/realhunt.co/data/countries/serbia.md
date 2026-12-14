@@ -1,6 +1,6 @@
 # Cheap homes in Serbia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 6 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 6 homes is €86,000 (€446 per m², from the 6 homes with a known size); the cheapest costs €50,000 and the most expensive €189,000. With 6 homes this is a small sample, so the median for Serbia is a rough guide.
+On 14 December 2026, RealHunt lists 8 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 8 homes is €86,000 (€527 per m², from the 8 homes with a known size); the cheapest costs €50,000 and the most expensive €189,000. With 8 homes this is a small sample, so the median for Serbia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/serbia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
+| Homes on RealHunt | 8 (small sample) |
 | Median asking price | €86,000 |
-| Median price per m² | €446 (6 homes with a known size) |
-| Median size | 223 m² |
+| Median price per m² | €527 (8 homes with a known size) |
+| Median size | 193 m² |
 | Cheapest and most expensive | €50,000 · €189,000 |
 | Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 14 December 2026 |
 
-## The 6 homes, best score first
+## The 8 homes, best score first
 
 ### Move-in ready 6-bedroom weekend house near the lake and forest in Vlasina
 
@@ -66,3 +66,19 @@ https://realhunt.co/deal/rs-sremcica-house-189k-ja2k
 This move-in ready home is a single-storey house with 73 m² of living space. It has a living room, two bedrooms, one bathroom, a hallway and an entrance hall, and the rooms are functional. The house is sold partially furnished. The property includes a garden and a plot of 3.64 acres, giving plenty of space for outdoor time and gardening. It is in order and ready to move into immediately. Asking €50,000, about €685/m².
 
 https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k
+
+### Insulated 3-bedroom house with a covered terrace in central Vranje
+
+€68,000 · Vranje, Pčinja · 129 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A solidly built 129 m² family house with insulation and a façade at 64 Nemanjina Street in central Vranje, with a spacious living room, a separate kitchen and dining room on the half-floor and a large covered terrace reached from the living room. Asking €68,000, about €527/m².
+
+https://realhunt.co/deal/rs-vranje-house-68k-bvqb
+
+### Yellow single-storey house on a 600 m² plot in Belgrade
+
+€96,000 · Čenta, Belgrade · 90 m² · RealHunt score 80 · added 2026-12-14
+
+A 90 m² single-storey house in the Čenta area of Belgrade on a 600 m² plot, with sole ownership and registered in the land registry. Photos show a bright yellow house, a lawn with a garden path and simple, clean rooms. Asking €96,000, about €1,067/m².
+
+https://realhunt.co/deal/rs-centa-house-96k-ebrh

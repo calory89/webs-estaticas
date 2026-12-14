@@ -1,6 +1,6 @@
 # Cheap homes in Tunisia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 12 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 12 homes is €102,734 (€483 per m², from the 11 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
+On 14 December 2026, RealHunt lists 13 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 13 homes is €102,734 (€542 per m², from the 12 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
 
 Source: RealHunt, https://realhunt.co/homes/tunisia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 12 |
+| Homes on RealHunt | 13 |
 | Median asking price | €102,734 |
-| Median price per m² | €483 (11 homes with a known size) |
-| Median size | 240 m² |
+| Median price per m² | €542 (12 homes with a known size) |
+| Median size | 245 m² |
 | Cheapest and most expensive | €25,159 · €205,486 |
-| Median RealHunt score (70 to 98) | 91 |
+| Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 14 December 2026 |
 
-## The 12 homes, best score first
+## The 13 homes, best score first
 
 ### Arab-style villa with arched courtyard, roof terrace and sea views in El Haouaria
 
@@ -114,3 +114,11 @@ https://realhunt.co/deal/tn-houmt-souk-house-135k-96nv
 A renovated small villa close to the centre of Midoun on Djerba island. Three bedrooms, each with its own shower room, a kitchen, a spacious living room, a swimming pool, an outdoor area and a carport. Asking €96,460.
 
 https://realhunt.co/deal/tn-midoun-villa-96k-s2xu
+
+### Villa with two independent floors and a garden in Borj Louzir
+
+€186,603 · Borj Louzir, Ariana · 319 m² · 6 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A 350 m² villa on a 319 m² plot in Borj Louzir, Ariana, with two fully independent floors of 3 bedrooms each, central heating, split air conditioning, a garden and a garage. Photos show a green planted garden and a bright marble-floored interior. Asking €186,603, about €585/m².
+
+https://realhunt.co/deal/tn-borj-louzir-villa-187k-z80b

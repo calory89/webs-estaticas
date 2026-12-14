@@ -7,46 +7,46 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 24,
+    "ccyBand": 21,
     "gband": 5,
-    "band": 73,
-    "feature": 223,
-    "setting": 26,
-    "beds": 34,
+    "band": 78,
+    "feature": 214,
+    "setting": 24,
+    "beds": 35,
     "area": 15,
-    "combo": 57,
+    "combo": 47,
     "near": 14,
-    "ptype": 13,
-    "regionBand": 47,
-    "region": 38,
-    "town": 1
+    "ptype": 14,
+    "regionBand": 53,
+    "region": 48,
+    "town": 2
    },
    "by_country": {
     "denmark": 61,
-    "france": 57,
-    "united-states": 48,
-    "spain": 75,
-    "italy": 62,
-    "greece": 44,
+    "france": 58,
+    "sweden": 51,
+    "united-states": 45,
+    "spain": 70,
+    "italy": 58,
+    "greece": 42,
     "poland": 28,
-    "sweden": 31,
-    "south-africa": 27,
+    "south-africa": 28,
     "portugal": 20,
-    "canada": 21,
-    "japan": 23,
+    "canada": 18,
+    "japan": 21,
     "brazil": 12,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 11,
-    "uruguay": 9,
-    "panama": 8,
-    "bulgaria": 6,
-    "slovenia": 8,
+    "estonia": 10,
+    "panama": 11,
+    "uruguay": 5,
+    "slovenia": 9,
+    "bulgaria": 5,
     "switzerland": 2,
-    "colombia": 4,
+    "colombia": 3,
+    "united-kingdom": 1,
     "mexico": 1,
     "romania": 1,
-    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -56,9 +56,9 @@
     "turkey": 1,
     "all countries": 64
    },
-   "homes": 1825,
-   "homes_with_title": 1825,
-   "not_published": 529,
+   "homes": 2024,
+   "homes_with_title": 2024,
+   "not_published": 615,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -261,6 +261,10 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-100000-pounds-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -281,11 +285,11 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
+     "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/mbour",
+     "path": "/homes/senegal/3-bedroom",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -293,11 +297,7 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour/under-200000",
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -307,43 +307,43 @@
    "pages": 341,
    "by_kind": {
     "country": 32,
-    "ccyBand": 24,
+    "ccyBand": 22,
     "gband": 5,
-    "band": 81,
-    "setting": 28,
-    "beds": 38,
+    "band": 79,
+    "setting": 25,
+    "beds": 37,
     "area": 15,
-    "ptype": 13,
-    "regionBand": 56,
-    "region": 46,
+    "ptype": 14,
+    "regionBand": 60,
+    "region": 49,
     "town": 2
    },
    "by_country": {
-    "denmark": 40,
-    "france": 34,
+    "denmark": 37,
+    "france": 32,
+    "sweden": 32,
     "united-states": 26,
-    "spain": 47,
-    "italy": 35,
-    "greece": 18,
+    "spain": 46,
+    "italy": 30,
+    "greece": 17,
     "poland": 12,
-    "sweden": 16,
-    "south-africa": 12,
+    "south-africa": 15,
     "portugal": 9,
-    "canada": 14,
+    "canada": 11,
     "japan": 12,
     "brazil": 9,
-    "germany": 5,
+    "germany": 4,
     "netherlands": 3,
     "estonia": 5,
-    "uruguay": 5,
     "panama": 5,
-    "bulgaria": 3,
-    "slovenia": 4,
-    "switzerland": 4,
+    "uruguay": 5,
+    "slovenia": 5,
+    "bulgaria": 2,
+    "switzerland": 2,
     "colombia": 2,
-    "mexico": 2,
-    "romania": 1,
     "united-kingdom": 1,
+    "mexico": 1,
+    "romania": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -353,9 +353,9 @@
     "turkey": 1,
     "all countries": 9
    },
-   "homes": 1825,
-   "homes_with_title": 1825,
-   "not_published": 341,
+   "homes": 2024,
+   "homes_with_title": 2024,
+   "not_published": 401,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -498,11 +498,11 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
+     "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/mbour",
+     "path": "/homes/senegal/3-bedroom",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -530,6 +530,18 @@
      "why": "buying rules of ecuador not translated"
     },
     {
+     "path": "/homes/ecuador/in-town",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/guayas",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
+     "path": "/homes/ecuador/3-bedroom",
+     "why": "buying rules of ecuador not translated"
+    },
+    {
      "path": "/homes/serbia",
      "why": "buying rules of serbia not translated"
     },
@@ -546,7 +558,23 @@
      "why": "buying rules of serbia not translated"
     },
     {
+     "path": "/homes/serbia/village-houses",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/homes/serbia/in-town",
+     "why": "buying rules of serbia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-100000-dollars-in-serbia",
+     "why": "buying rules of serbia not translated"
+    },
+    {
      "path": "/homes/chile",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/chile/under-100000",
      "why": "buying rules of chile not translated"
     },
     {
@@ -562,40 +590,12 @@
      "why": "buying rules of belgium not translated"
     },
     {
-     "path": "/homes/croatia",
-     "why": "buying rules of croatia not translated"
+     "path": "/homes/argentina",
+     "why": "buying rules of argentina not translated"
     },
     {
-     "path": "/homes/croatia/under-150000",
-     "why": "buying rules of croatia not translated"
-    },
-    {
-     "path": "/homes/switzerland/valais",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/united-kingdom/under-200000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/united-states/florida/aventura",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/united-states/illinois/under-150000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/united-states/indiana",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/united-states/louisiana/under-50000",
-     "why": "over the page budget of the language (340)"
-    },
-    {
-     "path": "/homes/united-states/new-york/under-150000",
-     "why": "over the page budget of the language (340)"
+     "path": "/homes/argentina/under-200000",
+     "why": "buying rules of argentina not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -605,46 +605,46 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 24,
+    "ccyBand": 21,
     "gband": 5,
-    "band": 73,
-    "feature": 223,
-    "setting": 26,
-    "beds": 34,
+    "band": 78,
+    "feature": 214,
+    "setting": 24,
+    "beds": 35,
     "area": 15,
-    "combo": 57,
+    "combo": 47,
     "near": 14,
-    "ptype": 13,
-    "regionBand": 47,
-    "region": 38,
-    "town": 1
+    "ptype": 14,
+    "regionBand": 53,
+    "region": 48,
+    "town": 2
    },
    "by_country": {
     "denmark": 61,
-    "france": 57,
-    "united-states": 48,
-    "spain": 75,
-    "italy": 62,
-    "greece": 44,
+    "france": 58,
+    "sweden": 51,
+    "united-states": 45,
+    "spain": 70,
+    "italy": 58,
+    "greece": 42,
     "poland": 28,
-    "sweden": 31,
-    "south-africa": 27,
+    "south-africa": 28,
     "portugal": 20,
-    "canada": 21,
-    "japan": 23,
+    "canada": 18,
+    "japan": 21,
     "brazil": 12,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 11,
-    "uruguay": 9,
-    "panama": 8,
-    "bulgaria": 6,
-    "slovenia": 8,
+    "estonia": 10,
+    "panama": 11,
+    "uruguay": 5,
+    "slovenia": 9,
+    "bulgaria": 5,
     "switzerland": 2,
-    "colombia": 4,
+    "colombia": 3,
+    "united-kingdom": 1,
     "mexico": 1,
     "romania": 1,
-    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -654,9 +654,9 @@
     "turkey": 1,
     "all countries": 64
    },
-   "homes": 1825,
-   "homes_with_title": 1825,
-   "not_published": 529,
+   "homes": 2024,
+   "homes_with_title": 2024,
+   "not_published": 615,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -859,6 +859,10 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-100000-pounds-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -879,11 +883,11 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
+     "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/mbour",
+     "path": "/homes/senegal/3-bedroom",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -891,11 +895,7 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour/under-200000",
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -906,46 +906,46 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 22,
+    "ccyBand": 21,
     "gband": 5,
     "band": 73,
-    "feature": 212,
-    "setting": 26,
-    "beds": 33,
-    "area": 15,
-    "combo": 51,
+    "feature": 214,
+    "setting": 23,
+    "beds": 32,
+    "area": 13,
+    "combo": 47,
     "near": 14,
-    "ptype": 13,
-    "regionBand": 47,
-    "region": 38,
-    "town": 1
+    "ptype": 14,
+    "regionBand": 49,
+    "region": 43,
+    "town": 2
    },
    "by_country": {
-    "denmark": 61,
-    "france": 57,
-    "united-states": 47,
-    "spain": 72,
-    "italy": 59,
-    "greece": 43,
-    "poland": 27,
-    "sweden": 31,
-    "south-africa": 26,
-    "portugal": 20,
-    "canada": 21,
-    "japan": 21,
-    "brazil": 11,
+    "denmark": 58,
+    "france": 54,
+    "sweden": 51,
+    "united-states": 45,
+    "spain": 70,
+    "italy": 55,
+    "greece": 42,
+    "poland": 26,
+    "south-africa": 28,
+    "portugal": 19,
+    "canada": 16,
+    "japan": 19,
+    "brazil": 12,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 10,
-    "uruguay": 7,
-    "panama": 7,
-    "bulgaria": 6,
-    "slovenia": 6,
+    "estonia": 9,
+    "panama": 10,
+    "uruguay": 5,
+    "slovenia": 9,
+    "bulgaria": 5,
     "switzerland": 2,
-    "colombia": 3,
+    "colombia": 2,
+    "united-kingdom": 1,
     "mexico": 1,
     "romania": 1,
-    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -955,9 +955,9 @@
     "turkey": 1,
     "all countries": 64
    },
-   "homes": 1825,
-   "homes_with_title": 1825,
-   "not_published": 549,
+   "homes": 2024,
+   "homes_with_title": 2024,
+   "not_published": 635,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1160,6 +1160,10 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-100000-pounds-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -1180,11 +1184,11 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
+     "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/mbour",
+     "path": "/homes/senegal/3-bedroom",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -1192,11 +1196,7 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour/under-200000",
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -1207,46 +1207,46 @@
    "by_kind": {
     "country": 32,
     "gfeature": 38,
-    "ccyBand": 22,
+    "ccyBand": 21,
     "gband": 5,
     "band": 73,
-    "feature": 212,
-    "setting": 26,
-    "beds": 33,
-    "area": 15,
-    "combo": 51,
+    "feature": 214,
+    "setting": 23,
+    "beds": 32,
+    "area": 13,
+    "combo": 47,
     "near": 14,
-    "ptype": 13,
-    "regionBand": 47,
-    "region": 38,
-    "town": 1
+    "ptype": 14,
+    "regionBand": 49,
+    "region": 43,
+    "town": 2
    },
    "by_country": {
-    "denmark": 61,
-    "france": 57,
-    "united-states": 47,
-    "spain": 72,
-    "italy": 59,
-    "greece": 43,
-    "poland": 27,
-    "sweden": 31,
-    "south-africa": 26,
-    "portugal": 20,
-    "canada": 21,
-    "japan": 21,
-    "brazil": 11,
+    "denmark": 58,
+    "france": 54,
+    "sweden": 51,
+    "united-states": 45,
+    "spain": 70,
+    "italy": 55,
+    "greece": 42,
+    "poland": 26,
+    "south-africa": 28,
+    "portugal": 19,
+    "canada": 16,
+    "japan": 19,
+    "brazil": 12,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 10,
-    "uruguay": 7,
-    "panama": 7,
-    "bulgaria": 6,
-    "slovenia": 6,
+    "estonia": 9,
+    "panama": 10,
+    "uruguay": 5,
+    "slovenia": 9,
+    "bulgaria": 5,
     "switzerland": 2,
-    "colombia": 3,
+    "colombia": 2,
+    "united-kingdom": 1,
     "mexico": 1,
     "romania": 1,
-    "united-kingdom": 1,
     "dominican-republic": 1,
     "finland": 1,
     "thailand": 1,
@@ -1256,9 +1256,9 @@
     "turkey": 1,
     "all countries": 64
    },
-   "homes": 1825,
-   "homes_with_title": 1825,
-   "not_published": 549,
+   "homes": 2024,
+   "homes_with_title": 2024,
+   "not_published": 635,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1461,6 +1461,10 @@
      "why": "buying rules of tunisia not translated"
     },
     {
+     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
      "path": "/cheap-houses/under-100000-pounds-in-tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -1481,11 +1485,11 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
+     "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/mbour",
+     "path": "/homes/senegal/3-bedroom",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -1493,11 +1497,7 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/cheap-houses/with-a-terrace-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour/under-200000",
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -1505,9 +1505,9 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 673,
-  "spanish_pages_linked": 673
+  "english_pages_linked": 654,
+  "spanish_pages_linked": 654
  },
- "home_pages_linked": 3468,
+ "home_pages_linked": 3828,
  "failures": []
 }

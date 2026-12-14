@@ -1,4 +1,4 @@
-Título: Casas en venta en Portugal (36, desde 45.000 €) · RealHunt
+Título: Casas en venta en Portugal (37, desde 41.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/portugal
 Actualizado: 2026-12-14
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,30 +7,30 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 
-36 viviendas desde 45.000 € mediana 140.000 €
+37 viviendas desde 41.000 € mediana 139.000 €
 
 ### Tres de esta lista
 
 - [Mejor nota112.500 €Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertasFreineda, Guarda418 m² · 4 dorm. · 269 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k)
-- [La más barataNueva45.000 €Dos casas de piedra con patio en un pueblo de montaña cerca de Miranda do CorvoVila Nova, Miranda do Corvo250 m² · 2 dorm. · 180 €/m² · Añadida hoy](https://realhunt.co/es/deal/pt-vila-nova-house-45k-ybn1)
+- [La más barataNueva41.000 €Casa de pueblo de dos plantas con terreno extraMontes da Senhora, Proença-a-Nova94 m² · 3 dorm. · 436 €/m² · Añadida hoy](https://realhunt.co/es/deal/pt-montes-da-senhora-house-41k-xljc)
 - [Más metros por el dineroNueva49.500 €Casa adosada de pueblo de tres plantas con tienda y 5 dormitoriosVale de Azares, Celorico da Beira340 m² · 5 dorm. · 146 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/pt-vale-de-azares-townhouse-50k-ddmk)
 
-RealHunt tiene hoy 36 casas en venta en Portugal, con precios de 45.000 € a 230.000 €. La más barata cuesta 45.000 €: [Dos casas de piedra con patio en un pueblo de montaña cerca de Miranda do Corvo](https://realhunt.co/es/deal/pt-vila-nova-house-45k-ybn1), en Vila Nova (250 m², 2 dormitorios). El precio mediano es de 140.000 € (1.190 €/m²), frente a 99.090 € (854 €/m²) de las 1926 viviendas de RealHunt en 42 países.
+RealHunt tiene hoy 37 casas en venta en Portugal, con precios de 41.000 € a 230.000 €. La más barata cuesta 41.000 €: [Casa de pueblo de dos plantas con terreno extra en Montes da Senhora](https://realhunt.co/es/deal/pt-montes-da-senhora-house-41k-xljc), en Montes da Senhora (94 m², 3 dormitorios). El precio mediano es de 139.000 € (1.162 €/m²), frente a 95.000 € (800 €/m²) de las 2125 viviendas de RealHunt en 43 países.
 
 Viviendas
-36
+37
 
 Desde
-[45.000 €](https://realhunt.co/es/deal/pt-vila-nova-house-45k-ybn1)
+[41.000 €](https://realhunt.co/es/deal/pt-montes-da-senhora-house-41k-xljc)
 
 Precio mediano
-140.000 €
+139.000 €
 
 Mediana por m²
-1.190 €/m²
+1.162 €/m²
 
 Tamaño mediano
-131 m²
+123 m²
 
 Mejor nota
 93
@@ -45,7 +45,7 @@ Datos del 14 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 36, por nota
+### Las 30 mejores de 37, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Portugal)
 
@@ -80,13 +80,14 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 78179.000 €Casa de campo renovada y amueblada en 860 m² de terreno en Lajes do Pico, AzoresSilveira, Azores84 m² · 1 dorm. · 2.131 €/m² · 24 días en RealHuntUna casa de piedra completamente renovada en Silveira, 3 km del antiguo pueblo ballenero de Lajes en la isla de Pico, vendida amueblada y equipada.](https://realhunt.co/es/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-179k)
 - [Nota 77Nueva155.000 €Casa de campo de 3 dormitorios con olivos en Rego Da Murta, Portugal CentralRego Da Murta, Central Portugal104 m² · 3 dorm. · 1.490 €/m² · 4 días en RealHuntEsta casa de campo de una sola planta tiene tres dormitorios, dos salas de estar y un baño funcional y bien mantenido.](https://realhunt.co/es/deal/pt-rego-da-murta-country-cottage-olive-trees-155k)
 
-Se muestran las 30 con mejor nota de 36 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 37 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 36 viviendas, de más barata a más cara
+### Compara las 37 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 1.190 €/m².
+Precio mediano por m² de esta lista: 1.162 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
+[Casa de pueblo de dos plantas con terreno extra en Montes da Senhora](https://realhunt.co/es/deal/pt-montes-da-senhora-house-41k-xljc) | Montes da Senhora, Proença-a-Nova | 41.000 € | 94 m² | 436 €/m² | 3 | 83 | 14 dic 2026
 [Dos casas de piedra con patio en un pueblo de montaña cerca de Miranda do Corvo](https://realhunt.co/es/deal/pt-vila-nova-house-45k-ybn1) | Vila Nova, Miranda do Corvo | 45.000 € | 250 m² | 180 €/m² | 2 | 88 | 14 dic 2026
 [Casa de pueblo recién pintada de tres dormitorios junto a los lagos del Sabor](https://realhunt.co/es/deal/pt-mogadouro-48k-19109522) | Brunhoso, Bragança | 48.000 € | 100 m² | 480 €/m² | 3 | 84 | 14 oct 2026
 [Casa adosada de pueblo de tres plantas con tienda y 5 dormitorios en Vale de Azares](https://realhunt.co/es/deal/pt-vale-de-azares-townhouse-50k-ddmk) | Vale de Azares, Celorico da Beira | 49.500 € | 340 m² | 146 €/m² | 5 | 90 | 6 dic 2026
@@ -124,25 +125,26 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de piedra de 2 dormitorios con jardín y bodega en Figueira, Pedrógão Grande](https://realhunt.co/es/deal/pt-figueira-stone-house-wine-cellar-garden-204k) | Figueira, Pedrógão Grande | 204.500 € | 157 m² | 1.303 €/m² | 2 | 78 | 10 dic 2026
 [Casa reconstruida de 3 dormitorios con terraza panorámica en Martianas, Fundão](https://realhunt.co/es/deal/pt-martianas-rebuilt-house-panoramic-terrace-230k) | Martianas, Fundão | 230.000 € | 214 m² | 1.075 €/m² | 3 | 82 | 10 dic 2026
 
-### Las 36 viviendas en cifras
+### Las 37 viviendas en cifras
 
-- Tamaño: la mitad tiene 131 m² o más. La más grande tiene 450 m²: [Casa de piedra para renovar con vistas a la presa de Vilar en Sernancelhe](https://realhunt.co/es/deal/pt-penso-house-80k-q58u).
-- Dormitorios: 2 con 1 dormitorio, 14 con 2, 15 con 3, 5 con 4 o más.
-- Tipo: 36 casas.
-- Entorno: 33 en pueblos, 1 en ciudad.
+- Tamaño: la mitad tiene 123 m² o más. La más grande tiene 450 m²: [Casa de piedra para renovar con vistas a la presa de Vilar en Sernancelhe](https://realhunt.co/es/deal/pt-penso-house-80k-q58u).
+- Dormitorios: 2 con 1 dormitorio, 14 con 2, 16 con 3, 5 con 4 o más.
+- Tipo: 37 casas.
+- Entorno: 34 en pueblos, 1 en ciudad.
 - Dónde: Alentejo (8), Guarda (5), Viseu (3), Coimbra (2), Algarve (1), Azores (1).
 - Precio mediano más bajo: Guarda, 135.000 € entre 5 viviendas. El más alto: Alentejo, 155.000 € entre 8.
-- Extras que mencionan los anuncios: 15 con jardín, 21 con terraza, 13 con garaje, 2 con piscina, 19 con chimenea.
+- Extras que mencionan los anuncios: 15 con jardín, 22 con terraza, 13 con garaje, 2 con piscina, 19 con chimenea.
 - Notas: de 76 a 93 sobre 98. La de mejor nota: [Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k).
-- La más reciente, añadida el 14 de diciembre de 2026: [Casa de piedra para renovar con vistas a la presa de Vilar en Sernancelhe](https://realhunt.co/es/deal/pt-penso-house-80k-q58u). 34 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 14 de diciembre de 2026: [Casa de piedra para renovar con vistas a la presa de Vilar en Sernancelhe](https://realhunt.co/es/deal/pt-penso-house-80k-q58u). 35 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 45.000 € a 100.000 €, 12 viviendas con una mediana de 250 m², casi siempre con 2 dormitorios; de 112.500 € a 155.000 €, 12 viviendas con una mediana de 110 m², casi siempre con 3 dormitorios; de 160.000 € a 230.000 €, 12 viviendas con una mediana de 157 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 41.000 € a 95.000 €, 12 viviendas con una mediana de 250 m², casi siempre con 2 dormitorios; de 100.000 € a 155.000 €, 13 viviendas con una mediana de 109 m², casi siempre con 3 dormitorios; de 160.000 € a 230.000 €, 12 viviendas con una mediana de 157 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Portugal
 
 Región | Viviendas | Precio mediano
+Proença-a-Nova | 1 | 41.000 €
 Miranda do Corvo | 1 | 45.000 €
 Bragança | 1 | 48.000 €
 Celorico da Beira | 1 | 49.500 €
@@ -176,7 +178,7 @@ Compra libre
 
 ¿Pueden comprar los extranjeros? Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025).
 
-Los impuestos y gastos añaden alrededor de un 3 a 12 % al precio: Impuesto de transmisión IMT 0-8% (progresivo) + impuesto del sello 0,8% + notario y registro 0,9-1,2% + abogado 1,25-2%. En la vivienda mediana de esta página (140.000 €) son de 4.200 € a 16.800 €, es decir, de 144.200 € a 156.800 € en total.
+Los impuestos y gastos añaden alrededor de un 3 a 12 % al precio: Impuesto de transmisión IMT 0-8% (progresivo) + impuesto del sello 0,8% + notario y registro 0,9-1,2% + abogado 1,25-2%. En la vivienda mediana de esta página (139.000 €) son de 4.170 € a 16.680 €, es decir, de 143.170 € a 155.680 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 1.200 € a 4.800 €; sobre 80.000 €, de 2.400 € a 9.600 €; sobre 150.000 €, de 4.500 € a 18.000 €.
 
@@ -188,7 +190,7 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- 2 de 36 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- 2 de 37 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
 - En conjunto, estas viviendas puntúan más bajo en gastos de compra (44/100 de media) y más alto en estado para entrar a vivir (77/100).
 - ¿Piensas alquilarla? El registro de Alojamiento Local (AL) es obligatorio; desde noviembre de 2024 los municipios pueden congelar nuevas licencias de AL en zonas de contención (Lisboa y Oporto utilizan esto); los condominios pueden objetar con más del 50% de los propietarios.
 
@@ -196,11 +198,11 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 #### ¿Cuánto cuesta una casa en venta en Portugal?
 
-Los precios de venta van de 45.000 € a 230.000 € entre 36 viviendas. La mediana es de 140.000 € (1.190 €/m²).
+Los precios de venta van de 41.000 € a 230.000 € entre 37 viviendas. La mediana es de 139.000 € (1.162 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Portugal?
 
-Dos casas de piedra con patio en un pueblo de montaña cerca de Miranda do Corvo, en Vila Nova, anunciada por 45.000 €, con 250 m² y 2 dormitorios. Su nota en RealHunt es 88.
+Casa de pueblo de dos plantas con terreno extra en Montes da Senhora, en Montes da Senhora, anunciada por 41.000 €, con 94 m² y 3 dormitorios. Su nota en RealHunt es 83.
 
 #### ¿Pueden los extranjeros comprar una casa en Portugal?
 
@@ -208,7 +210,7 @@ Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para com
 
 #### ¿Cuáles son los gastos de compra en Portugal?
 
-Alrededor de un 3 a 12 % además del precio: Impuesto de transmisión IMT 0-8% (progresivo) + impuesto del sello 0,8% + notario y registro 0,9-1,2% + abogado 1,25-2%. En la vivienda mediana de esta página (140.000 €) son de 4.200 € a 16.800 €. Información general, no asesoramiento fiscal.
+Alrededor de un 3 a 12 % además del precio: Impuesto de transmisión IMT 0-8% (progresivo) + impuesto del sello 0,8% + notario y registro 0,9-1,2% + abogado 1,25-2%. En la vivienda mediana de esta página (139.000 €) son de 4.170 € a 16.680 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Portugal?
 
@@ -216,27 +218,27 @@ Entre las regiones con al menos 3 viviendas en RealHunt, Guarda tiene el precio 
 
 ### Más búsquedas en Portugal
 
-Por presupuesto [Menos de 50.000 € 3](https://realhunt.co/es/homes/portugal/under-50000) [Menos de 80.000 € 8](https://realhunt.co/es/homes/portugal/under-80000) [Menos de 100.000 € 12](https://realhunt.co/es/homes/portugal/under-100000) [Menos de 150.000 € 21](https://realhunt.co/es/homes/portugal/under-150000) [Menos de 200.000 € 34](https://realhunt.co/es/homes/portugal/under-200000)
+Por presupuesto [Menos de 50.000 € 4](https://realhunt.co/es/homes/portugal/under-50000) [Menos de 80.000 € 9](https://realhunt.co/es/homes/portugal/under-80000) [Menos de 100.000 € 13](https://realhunt.co/es/homes/portugal/under-100000) [Menos de 150.000 € 22](https://realhunt.co/es/homes/portugal/under-150000) [Menos de 200.000 € 35](https://realhunt.co/es/homes/portugal/under-200000)
 
-Por dormitorios [2 dormitorios 14](https://realhunt.co/es/homes/portugal/2-bedroom) [3 dormitorios 15](https://realhunt.co/es/homes/portugal/3-bedroom) [4 o más dormitorios 5](https://realhunt.co/es/homes/portugal/4-bedroom)
+Por dormitorios [2 dormitorios 14](https://realhunt.co/es/homes/portugal/2-bedroom) [3 dormitorios 16](https://realhunt.co/es/homes/portugal/3-bedroom) [4 o más dormitorios 5](https://realhunt.co/es/homes/portugal/4-bedroom)
 
 Por región [Alentejo 8](https://realhunt.co/es/homes/portugal/alentejo) [Guarda 5](https://realhunt.co/es/homes/portugal/guarda) [Viseu 3](https://realhunt.co/es/homes/portugal/viseu)
 
-Por característica [Con jardín 15](https://realhunt.co/es/cheap-houses/with-garden-in-portugal) [Casas de piedra 8](https://realhunt.co/es/cheap-houses/stone-houses-in-portugal) [Cabañas y casas de campo 3](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-portugal) [Con terraza 21](https://realhunt.co/es/cheap-houses/with-a-terrace-in-portugal) [Para entrar a vivir 12](https://realhunt.co/es/cheap-houses/turnkey-in-portugal) [Para reformar 3](https://realhunt.co/es/cheap-houses/to-renovate-in-portugal) [Con chimenea 19](https://realhunt.co/es/cheap-houses/with-fireplace-in-portugal) [Con garaje 13](https://realhunt.co/es/cheap-houses/with-garage-in-portugal) [De montaña 5](https://realhunt.co/es/cheap-houses/in-the-mountains-in-portugal) [Olivos o viñas 10](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-portugal) [Cerca de un aeropuerto 5](https://realhunt.co/es/cheap-houses/near-an-airport-in-portugal) [Menos de 500 €/m² 9](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-portugal) [Nota 90 o más 6](https://realhunt.co/es/cheap-houses/score-90-plus-in-portugal) [Nuevas esta semana 6](https://realhunt.co/es/cheap-houses/new-this-week-in-portugal) [De una planta 5](https://realhunt.co/es/cheap-houses/single-storey-in-portugal) [Zona tranquila 6](https://realhunt.co/es/cheap-houses/quiet-location-in-portugal) [Más de 80 m² 31](https://realhunt.co/es/cheap-houses/over-80-sqm-in-portugal) [Más de 120 m² 19](https://realhunt.co/es/cheap-houses/over-120-sqm-in-portugal)
+Por característica [Con jardín 15](https://realhunt.co/es/cheap-houses/with-garden-in-portugal) [Casas de piedra 8](https://realhunt.co/es/cheap-houses/stone-houses-in-portugal) [Cabañas y casas de campo 3](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-portugal) [Con terraza 22](https://realhunt.co/es/cheap-houses/with-a-terrace-in-portugal) [Para entrar a vivir 12](https://realhunt.co/es/cheap-houses/turnkey-in-portugal) [Para reformar 3](https://realhunt.co/es/cheap-houses/to-renovate-in-portugal) [Con terreno 3](https://realhunt.co/es/cheap-houses/with-land-in-portugal) [Con chimenea 19](https://realhunt.co/es/cheap-houses/with-fireplace-in-portugal) [Con garaje 13](https://realhunt.co/es/cheap-houses/with-garage-in-portugal) [De montaña 5](https://realhunt.co/es/cheap-houses/in-the-mountains-in-portugal) [Olivos o viñas 10](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-portugal) [Cerca de un aeropuerto 5](https://realhunt.co/es/cheap-houses/near-an-airport-in-portugal) [Menos de 500 €/m² 10](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-portugal) [Más de 100 m² por menos de 50.000 € 3](https://realhunt.co/es/cheap-houses/over-100-sqm-under-50000-in-portugal) [Nota 90 o más 6](https://realhunt.co/es/cheap-houses/score-90-plus-in-portugal) [Nuevas esta semana 7](https://realhunt.co/es/cheap-houses/new-this-week-in-portugal) [De una planta 5](https://realhunt.co/es/cheap-houses/single-storey-in-portugal) [Zona tranquila 6](https://realhunt.co/es/cheap-houses/quiet-location-in-portugal) [Más de 80 m² 32](https://realhunt.co/es/cheap-houses/over-80-sqm-in-portugal) [Más de 120 m² 19](https://realhunt.co/es/cheap-houses/over-120-sqm-in-portugal)
 
 Clasificaciones [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-portugal) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-portugal)
 
-En libras y en dólares [Menos de 100.000 libras 14](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-portugal)
+En libras y en dólares [Menos de 100.000 libras 15](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-portugal)
 
 Cerca de una ciudad [Cerca de Oporto 6](https://realhunt.co/es/cheap-houses/near-porto)
 
 Países vecinos [España 161](https://realhunt.co/es/homes/spain)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 286](https://realhunt.co/es/homes/france) [Estados Unidos 167](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 62](https://realhunt.co/es/homes/poland) [Suecia 49](https://realhunt.co/es/homes/sweden) [Sudáfrica 43](https://realhunt.co/es/homes/south-africa) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Brasil 18](https://realhunt.co/es/homes/brazil) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Alemania 18](https://realhunt.co/es/homes/germany) [Estonia 15](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Panamá 13](https://realhunt.co/es/homes/panama) [Eslovenia 12](https://realhunt.co/es/homes/slovenia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Túnez 12](https://realhunt.co/es/homes/tunisia) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Rumanía 7](https://realhunt.co/es/homes/romania) [Reino Unido 7](https://realhunt.co/es/homes/united-kingdom) [México 7](https://realhunt.co/es/homes/mexico) [Senegal 6](https://realhunt.co/es/homes/senegal) [Ecuador 6](https://realhunt.co/es/homes/ecuador) [Serbia 6](https://realhunt.co/es/homes/serbia) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chile 5](https://realhunt.co/es/homes/chile) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 287](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [Estados Unidos 168](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 61](https://realhunt.co/es/homes/south-africa) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Chile 6](https://realhunt.co/es/homes/chile) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 34 de estas 36 viviendas se comprobaron con su anuncio original en los últimos 30 días. 10 viviendas en Portugal salieron de RealHunt o se marcaron como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 34 de estas 37 viviendas se comprobaron con su anuncio original en los últimos 30 días. 10 viviendas en Portugal salieron de RealHunt o se marcaron como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
 
-Estos anuncios proceden de green-acres.pt (24), green-acres.fr (7), green-acres.es (4), imovirtual.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.pt (24), green-acres.fr (8), green-acres.es (4), imovirtual.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Portugal](https://realhunt.co/es/alerts?country=Portugal)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Portugal#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Portugal)
 

@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 47 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 47 homes is €140,000 (€1,221 per m², from the 47 homes with a known size); the cheapest costs €45,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 14 December 2026, RealHunt lists 48 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 48 homes is €140,000 (€1,221 per m², from the 48 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 47 |
+| Homes on RealHunt | 48 |
 | Median asking price | €140,000 |
-| Median price per m² | €1,221 (47 homes with a known size) |
+| Median price per m² | €1,221 (48 homes with a known size) |
 | Median size | 123 m² |
-| Cheapest and most expensive | €45,000 · €230,000 |
+| Cheapest and most expensive | €41,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 47 homes, best score first
+## The 48 homes, best score first
 
 ### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
 
@@ -221,6 +221,14 @@ https://realhunt.co/deal/pt-sao-miguel-do-pinheiro-traditional-house-annexes-fir
 The house has been renovated with quality finishes. It has two storeys, two bedrooms with built-in wardrobes, and two bathrooms, one of them a service bathroom on the ground floor. Features include a balcony, a fully equipped kitchen, air conditioning, a wood-burning stove, and solar panels for hot water and a water heater. Arouca is 18 km away and São Pedro do Sul is 23.5 km away, with access to national roads and the PR3 Rota da Cárcoda walking path. Asking €160,000, about €1,221/m².
 
 https://realhunt.co/deal/pt-candal-renovated-storey-house-wood-stove-160k
+
+### Two-storey village house with extra land in Montes da Senhora
+
+€41,000 · Montes da Senhora, Proença-a-Nova · 94 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A two-storey house with a spacious attic and 3 bedrooms in a quiet, picturesque village in Proença-a-Nova, with 1,194 m² of land. Photos show a hillside village with terracotta roofs, a sunny terrace and views over the valley. Asking €41,000, about €436/m².
+
+https://realhunt.co/deal/pt-montes-da-senhora-house-41k-xljc
 
 ### Move-in ready 3-bedroom house with garden and views in Sousel, Portalegre, Alentejo
 

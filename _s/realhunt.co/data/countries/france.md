@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 323 homes for sale in France, each one checked by a person. In France, the median asking price of those 323 homes is €123,000 (€1,045 per m², from the 320 homes with a known size); the cheapest costs €39,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 14 December 2026, RealHunt lists 324 homes for sale in France, each one checked by a person. In France, the median asking price of those 324 homes is €123,000 (€1,045 per m², from the 321 homes with a known size); the cheapest costs €39,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 323 |
+| Homes on RealHunt | 324 |
 | Median asking price | €123,000 |
-| Median price per m² | €1,045 (320 homes with a known size) |
+| Median price per m² | €1,045 (321 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €227,000 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 323 homes, best score first
+## The 324 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -1296,6 +1296,14 @@ https://realhunt.co/deal/fr-champallement-character-house-terrace-views-165k
 Stone house of 172 m² with 4 bedrooms over two floors, a bathroom and a water room. The ground floor has a 42 m² living-dining room with a wood stove and an 18 m² fitted kitchen. The fully enclosed west-facing garden has 3 levels, and an east-facing courtyard has a terrace. Wood heating can be easily extended with a heat pump, and the house is connected to mains sewer. Asking €168,800, about €981/m².
 
 https://realhunt.co/deal/fr-chize-stone-house-enclosed-garden-terrace-168k
+
+### 5-bedroom stone village house 12 km from Montbard
+
+€49,000 · Montbard, Côte-d'Or · 140 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A charming stone house to renovate 12 km from Montbard (TGV station, 1h06 from Paris Gare de Lyon), with an open living space, dining room and kitchen downstairs and three large bedrooms upstairs, on a 535 m² plot. Photos show exposed beams and wood floors. Asking €49,000, about €350/m².
+
+https://realhunt.co/deal/fr-montbard-house-49k-cmao
 
 ### 50 m² flat with city views on the tram line in Le Mans
 

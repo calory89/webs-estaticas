@@ -1,6 +1,6 @@
 # Casas baratas en Senegal: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 6 casas en venta en Senegal, revisadas una a una por una persona. En Senegal, el precio de salida mediano de esas 6 casas es de 199.500 € (803 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 149.000 € y la más cara, 241.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Senegal es solo orientativa.
+A 14 de diciembre de 2026, RealHunt publica 10 casas en venta en Senegal, revisadas una a una por una persona. En Senegal, el precio de salida mediano de esas 10 casas es de 230.200 € (891 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 149.000 € y la más cara, 245.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/senegal · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/senegal.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 199.500 € |
-| Precio mediano por m² | 803 € (6 casas de superficie conocida) |
-| Superficie mediana | 250 m² |
-| La más barata y la más cara | 149.000 € · 241.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Casas en RealHunt | 10 |
+| Precio de salida mediano | 230.200 € |
+| Precio mediano por m² | 891 € (10 casas de superficie conocida) |
+| Superficie mediana | 248 m² |
+| La más barata y la más cara | 149.000 € · 245.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
 
-## Las 6 casas, de mejor a peor nota
+## Las 10 casas, de mejor a peor nota
 
 ### Villa de 4 dormitorios que puede ser dos viviendas, en Somone
 
@@ -66,3 +66,35 @@ https://realhunt.co/es/deal/sn-warang-villa-private-pool-garden-205k
 Una de cuatro villas de dos pisos en la segunda fila desde el mar en una residencia privada cerrada 24 horas en Ngaparou, con vistas al océano sin obstrucciones, 300 m² y 4 dormitorios. Las fotos muestran buganvillas en flor, una cocina moderna abierta y una sala de estar luminosa. Pidiendo €241.000, aproximadamente €803/m².
 
 https://realhunt.co/es/deal/sn-ngaparou-villa-241k-1co7
+
+### Villa amueblada de 3 suites con piscina con energía solar en Saly
+
+245.000 € · Saly, Mbour · 275 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una villa de 275 m² en una parcela de 630 m² en una zona muy solicitada de Saly, cerca de tiendas y restaurantes, con 3 dormitorios cada uno con su propio baño, vendida amueblada, alrededor de una piscina climatizada con energía solar. Las fotos muestran palmeras, tumbonas y un salón de estilo. Precio solicitado 245.000 €, aproximadamente 891 €/m².
+
+https://realhunt.co/es/deal/sn-saly-villa-245k-feu1
+
+### Villa de 3 dormitorios con piscina en una urbanización cerrada en Saly
+
+230.200 € · Saly Portudal, Mbour · 210 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
+
+Una villa de dos plantas de 210 m² con piscina en una urbanización cerrada en Saly, a distancia a pie de la escuela francesa Jacques Prévert. Las fotos muestran una terraza alicatada alrededor de la piscina, suelos efecto mármol y grandes armarios empotrados. Precio solicitado €230.200, aproximadamente €1.096/m².
+
+https://realhunt.co/es/deal/sn-saly-portudal-villa-230k-m1td
+
+### Villa de 4 dormitorios de una planta con piscina en 1.672 m² en Ngaring Bambara
+
+237.700 € · Ngaring Bambara, Mbour · 220 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una elegante villa de 220 m² en una parcela de 1.672 m² cerca de Saly, con 4 dormitorios que cuentan cada uno con su propio cuarto de baño, una sala de estar luminosa y un amplio salón cubierto en el exterior. Las fotos muestran una piscina en un jardín y acabados contemporáneos limpios. Precio solicitado €237.700, aproximadamente €1.080/m².
+
+https://realhunt.co/es/deal/sn-ngaring-bambara-villa-238k-272k
+
+### Villa de 3 dormitorios con piscina en Saly Vélingara
+
+243.900 € · Saly Vélingara, Mbour · 200 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
+
+Una villa R+1 con piscina en una parcela de 515 m² en Saly Vélingara, con 3 dormitorios y aproximadamente 200 m² de espacio habitable, fácilmente conectada con las amenidades de Saly. Las fotos muestran una gran piscina, salones amueblados y dormitorios con camas con dosel. Precio solicitado €243.900, aproximadamente €1.220/m².
+
+https://realhunt.co/es/deal/sn-saly-velingara-villa-244k-jjzm

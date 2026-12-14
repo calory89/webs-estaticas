@@ -1,36 +1,41 @@
 ﻿tipo,pais,region,casas_hasta_50000,parte_del_pais_pct,casas_hasta_30000,mas_barata_eur,precio_mediano_eur,pagina
 pais,Dinamarca,,71,15,12,17158,,https://realhunt.co/homes/denmark/under-50000
+pais,Suecia,,33,17,6,22000,,https://realhunt.co/homes/sweden/under-50000
 pais,Italia,,32,28,13,12000,,https://realhunt.co/homes/italy/under-50000
+pais,Sudáfrica,,25,41,2,21997,,https://realhunt.co/homes/south-africa/under-50000
 pais,Estados Unidos,,19,11,0,30090,,https://realhunt.co/homes/united-states/under-50000
 pais,Japón,,16,53,11,7400,,https://realhunt.co/homes/japan/under-50000
-pais,Sudáfrica,,16,37,0,32318,,https://realhunt.co/homes/south-africa/under-50000
-pais,Polonia,,14,23,3,26722,,https://realhunt.co/homes/poland/under-50000
-pais,Suecia,,12,24,2,22000,,https://realhunt.co/homes/sweden/under-50000
-pais,Brasil,,7,39,4,15322,,https://realhunt.co/homes/brazil/under-50000
-pais,Francia,,7,2,0,39000,,https://realhunt.co/homes/france/under-50000
-pais,Alemania,,7,39,0,40000,,https://realhunt.co/homes/germany/under-50000
-pais,Estonia,,6,40,2,29000,,https://realhunt.co/homes/estonia/under-50000
-pais,Bolivia,,5,28,0,39811,,https://realhunt.co/homes/bolivia/under-50000
+pais,Polonia,,15,24,3,26722,,https://realhunt.co/homes/poland/under-50000
+pais,Brasil,,8,40,5,15322,,https://realhunt.co/homes/brazil/under-50000
+pais,Francia,,8,2,0,39000,,https://realhunt.co/homes/france/under-50000
+pais,Alemania,,7,35,0,40000,,https://realhunt.co/homes/germany/under-50000
+pais,Estonia,,6,35,2,29000,,https://realhunt.co/homes/estonia/under-50000
+pais,Bolivia,,5,25,0,39811,,https://realhunt.co/homes/bolivia/under-50000
 pais,Finlandia,,4,44,0,44900,,https://realhunt.co/homes/finland/under-50000
-pais,Portugal,,3,6,0,45000,,https://realhunt.co/homes/portugal/under-50000
+pais,Portugal,,4,8,0,41000,,https://realhunt.co/homes/portugal/under-50000
 pais,Rumanía,,3,38,0,46000,,https://realhunt.co/homes/romania/under-50000
 pais,Tailandia,,3,43,3,24089,,https://realhunt.co/homes/thailand/under-50000
+region,Sudáfrica,Gauteng,8,,,,47732,https://realhunt.co/homes/south-africa/gauteng
 region,Estados Unidos,Louisiana,7,,,,41663,https://realhunt.co/homes/united-states/louisiana
-region,Sudáfrica,Gauteng,7,,,,46168,https://realhunt.co/homes/south-africa/gauteng
 region,Italia,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
+region,Suecia,Dalarna,6,,,,34720,https://realhunt.co/homes/sweden/dalarna
+region,Suecia,Värmland,6,,,,42098,https://realhunt.co/homes/sweden/varmland
 region,Alemania,Chemnitz,6,,,,50000,https://realhunt.co/homes/germany/chemnitz
 region,Dinamarca,Fjerritslev,5,,,,26676,https://realhunt.co/homes/denmark/fjerritslev
+region,Sudáfrica,North West,5,,,,33947,https://realhunt.co/homes/south-africa/north-west
 region,Italia,Lazio,4,,,,16000,https://realhunt.co/homes/italy/lazio
 region,Dinamarca,Hjørring,4,,,,33499,https://realhunt.co/homes/denmark/hjorring
+region,Suecia,Västerbotten,4,,,,34286,https://realhunt.co/homes/sweden/vasterbotten
 region,Japón,Wakayama,4,,,,34960,https://realhunt.co/homes/japan/wakayama
 region,Estados Unidos,Pennsylvania,4,,,,45366,https://realhunt.co/homes/united-states/pennsylvania
+region,Suecia,Västra Götaland,4,,,,45570,https://realhunt.co/homes/sweden/vastra-gotaland
 region,Japón,Gifu,3,,,,11380,https://realhunt.co/homes/japan/gifu
 region,Italia,Tuscany,3,,,,24000,https://realhunt.co/homes/italy/tuscany
 region,Dinamarca,Roslev,3,,,,26139,https://realhunt.co/homes/denmark/roslev
 region,Italia,Sicily,3,,,,30000,https://realhunt.co/homes/italy/sicily
 region,Dinamarca,Aars,3,,,,30161,https://realhunt.co/homes/denmark/aars
-region,Suecia,Västerbotten,3,,,,34286,https://realhunt.co/homes/sweden/vasterbotten
 region,Dinamarca,Løkken,3,,,,36863,https://realhunt.co/homes/denmark/lokken
 region,Dinamarca,Lolland,3,,,,39531,https://realhunt.co/homes/denmark/lolland
+region,Suecia,Gävleborg,3,,,,41230,https://realhunt.co/homes/sweden/gavleborg
 region,Italia,Umbria,3,,,,43500,https://realhunt.co/homes/italy/umbria
 region,Bolivia,Santa Cruz,3,,,,46181,https://realhunt.co/homes/bolivia/santa-cruz

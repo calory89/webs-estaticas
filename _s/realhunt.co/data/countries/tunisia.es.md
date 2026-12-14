@@ -1,6 +1,6 @@
 # Casas baratas en Túnez: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 12 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 12 casas es de 102.734 € (483 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €.
+A 14 de diciembre de 2026, RealHunt publica 13 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 13 casas es de 102.734 € (542 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/tunisia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 12 |
+| Casas en RealHunt | 13 |
 | Precio de salida mediano | 102.734 € |
-| Precio mediano por m² | 483 € (11 casas de superficie conocida) |
-| Superficie mediana | 240 m² |
+| Precio mediano por m² | 542 € (12 casas de superficie conocida) |
+| Superficie mediana | 245 m² |
 | La más barata y la más cara | 25.159 € · 205.486 € |
-| Nota RealHunt mediana (de 70 a 98) | 91 |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
 
-## Las 12 casas, de mejor a peor nota
+## Las 13 casas, de mejor a peor nota
 
 ### Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria
 
@@ -114,3 +114,11 @@ https://realhunt.co/es/deal/tn-houmt-souk-house-135k-96nv
 Una pequeña villa renovada cerca del centro de Midoun en la isla de Djerba. Tres dormitorios, cada uno con su propio cuarto de baño con ducha, una cocina, un salón espacioso, una piscina, una zona exterior y un porche. Se pide 96.460 €.
 
 https://realhunt.co/es/deal/tn-midoun-villa-96k-s2xu
+
+### Villa con dos plantas independientes y jardín en Borj Louzir
+
+186.603 € · Borj Louzir, Ariana · 319 m² · 6 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una villa de 350 m² en una parcela de 319 m² en Borj Louzir, Ariana, con dos plantas completamente independientes de 3 dormitorios cada una, calefacción central, aire acondicionado tipo split, un jardín y un garaje. Las fotos muestran un jardín verde plantado y un interior luminoso con suelos de mármol. Precio solicitado €186.603, aproximadamente €585/m².
+
+https://realhunt.co/es/deal/tn-borj-louzir-villa-187k-z80b

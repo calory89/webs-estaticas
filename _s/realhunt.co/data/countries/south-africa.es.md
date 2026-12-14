@@ -1,6 +1,6 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 43 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 43 casas es de 56.756 € (245 € por m², calculado con las 42 casas de superficie conocida); la más barata cuesta 32.318 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 61 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 61 casas es de 53.008 € (262 € por m², calculado con las 60 casas de superficie conocida); la más barata cuesta 21.997 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: h
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 43 |
-| Precio de salida mediano | 56.756 € |
-| Precio mediano por m² | 245 € (42 casas de superficie conocida) |
-| Superficie mediana | 272 m² |
-| La más barata y la más cara | 32.318 € · 227.255 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Casas en RealHunt | 61 |
+| Precio de salida mediano | 53.008 € |
+| Precio mediano por m² | 262 € (60 casas de superficie conocida) |
+| Superficie mediana | 236 m² |
+| La más barata y la más cara | 21.997 € · 227.255 € |
+| Nota RealHunt mediana (de 70 a 98) | 85 |
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros, también los no residentes, pueden comprar y tener viviendas en plena propiedad en Sudáfrica en las mismas condiciones que los ciudadanos. Tener una casa no da derecho a vivir allí, y un no residente suele conseguir como mucho el 50% del precio en préstamo de un banco sudafricano, así que al menos la mitad tiene que venir de dinero traído del extranjero. |
 | Impuesto anual sobre la vivienda | Impuesto municipal sobre la propiedad (property rates), que cada municipio fija cada año como un tipo sobre la valoración municipal de la casa. Por ley, los primeros R15.000 del valor de mercado de una vivienda no tributan, y muchos municipios eximen más. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/south-africa
 
-## Las 43 casas, de mejor a peor nota
+## Las 61 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River
 
@@ -344,6 +344,54 @@ La casa de 647 m² tiene cuatro dormitorios, tres baños, dos salas de estar y d
 
 https://realhunt.co/es/deal/za-klerksdorp-rustic-house-pool-gardens-158k
 
+### Casa de 3 dormitorios con jardín en una parcela esquinera en Stilfontein
+
+33.947 € · Stilfontein, North West · 179 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una casa de tres dormitorios espaciosa en una parcela esquinera de 594 m² en Stilfontein Extension 4, con ventiladores de techo, aseo de invitados y baño accesible para sillas de ruedas. Las fotos muestran un jardín con palmera, una cocina luminosa y dormitorios coloridos. Se pide €33,947, alrededor de €190/m².
+
+https://realhunt.co/es/deal/za-stilfontein-house-34k-o7tm
+
+### Casa de 3 dormitorios con veranda y cuarto adicional en Springs
+
+48.341 € · Springs, Gauteng · 181 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una casa de 3 dormitorios limpia de aproximadamente 181 m² en una zona establecida de Springs, Gauteng, con 1,5 baños, un salón espacioso, una cocina cuidada, una veranda y un cuarto adicional para un estudio o cuarto dormitorio. Se pide aproximadamente €48,341, alrededor de €267/m².
+
+https://realhunt.co/es/deal/za-springs-house-48k-45a6
+
+### Casa de 3 dormitorios con garaje y zona de braai en Uitenhage
+
+51.600 € · Uitenhage, Eastern Cape · 183 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una casa bien equipada en Uitenhage con tres dormitorios, salón, comedor y cocina separados, un baño con bañera y ducha independiente, un garaje simple y una zona de braai cubierta. Las fotos muestran un jardín verde, muros de piedra y una casa de dos niveles. Se pide €51,600, alrededor de €282/m².
+
+https://realhunt.co/es/deal/za-uitenhage-house-52k-96ur
+
+### Casa de 1896 bellamente renovada con chimenea y jardín de rosas en Vrede
+
+68.981 € · Vrede, Free State · 440 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una casa histórica de 1896 de aproximadamente 440 m² en Vrede, Free State, bellamente renovada, en una parcela de 1.332 m². Tiene 3 dormitorios y 3 cuartos de baño (dos en suite), una gran sala con chimenea, techos estampados, una cocina con tragaluz, una cocina de servicio y despensa, un comedor, una sala de televisión, una sala acristalada, una veranda cubierta con columnas, un jardín paisajístico con rosas y un garaje. Precio solicitado aproximadamente €68.981, aproximadamente €157/m².
+
+https://realhunt.co/es/deal/za-vrede-house-69k-dsr3
+
+### Casa de 3 dormitorios con baño en suite y apartamento independiente en Klerksdorp
+
+29.984 € · Klerksdorp, North West · 160 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
+
+Una casa de 3 dormitorios de aproximadamente 160 m² en una zona tranquila de Klerksdorp, North West, con dormitorio principal en suite, segundo baño, aseo de invitados, dos salones, una cocina grande con office y lavadero, un apartamento independiente, un garaje y una plaza de aparcamiento cubierta. Se pide aproximadamente €29,984, alrededor de €187/m².
+
+https://realhunt.co/es/deal/za-klerksdorp-house-30k-vr5w
+
+### Casa adosada de 3 dormitorios apta para mascotas con jardín y garaje doble en Potchefstroom
+
+59.328 € · The Bult, Potchefstroom · 305 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
+
+Una casa adosada práctica de mampostería de ladrillo en la cotizada zona de Bult en Potchefstroom, con 3 dormitorios, 2 cuartos de baño, una cocina bien equipada, una amplia sala de estar, lavadero independiente, un jardín privado y un garaje doble. Las fotos muestran un césped exuberante y una sala luminosa. Precio solicitado €59.328, aproximadamente €195/m².
+
+https://realhunt.co/es/deal/za-the-bult-townhouse-59k-wfve
+
 ### Casa de 3 dormitorios con jardín y patio interior en Centurion, Gauteng
 
 188.146 € · Centurion, Gauteng · 214 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
@@ -351,6 +399,46 @@ https://realhunt.co/es/deal/za-klerksdorp-rustic-house-pool-gardens-158k
 Esta casa de una sola planta tiene tres dormitorios, un baño en suite y otro baño compartido por los dormitorios 2 y 3. El salón y el comedor de planta abierta conectan con un patio interior, y la cocina cuenta con cocina de gas y lavadero independiente. También dispone de una zona exterior de entretenimiento, jardín y garaje doble. Precio 188.146 €, unos 879 €/m².
 
 https://realhunt.co/es/deal/za-centurion-house-garden-indoor-patio-188k
+
+### Casa familiar de 3 dormitorios en una parcela de 981 m² en Collerville, Klerksdorp
+
+42.567 € · Collerville, Klerksdorp, North West · 199 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa de 3 dormitorios y 1 baño de aproximadamente 199 m² en Collerville, Klerksdorp, North West, en una parcela de aproximadamente 981 m², con garaje y amplio espacio exterior, cerca de Schoonspruit High School. Se pide aproximadamente €42,567, alrededor de €214/m².
+
+https://realhunt.co/es/deal/za-klerksdorp-house-43k-b36u
+
+### Adosado de 3 dormitorios de ladrillo vista con jardín en Parys
+
+47.192 € · Parys, Free State · 150 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Un adosado limpio e invitador en el corazón de Parys, en un complejo tranquilo y bien mantenido, con una zona de salón y comedor de planta abierta llena de luz. Las fotos muestran un jardín exuberante con palmeras y plantas, un patio pavimentado, un garaje simple y un interior acogedor. Se pide €47,192, alrededor de €315/m².
+
+https://realhunt.co/es/deal/za-parys-townhouse-47k-ya6b
+
+### Casa familiar moderna de 3 dormitorios cerca de escuelas en Lichtenburg
+
+52.414 € · Lichtenburg, North West · 190 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa familiar moderna de 190 m² en una parcela de 485 m² en Lichtenburg, con tres dormitorios (el principal con vestidor y baño en suite), dos baños y acabados contemporáneos. Las fotos muestran un patio pavimentado, una cocina de madera y granito y cuartos con azulejos luminosos. Se pide €52,414, alrededor de €276/m².
+
+https://realhunt.co/es/deal/za-lichtenburg-house-52k-clis
+
+### Casa de madera con dos apartamentos a 500 m del río Sundays
+
+57.738 € · Riverside Park, Colchester · 156 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa de madera rústica a 500 m del río Sundays en Riverside Park, Colchester, distribuida como dos apartamentos: uno con 1 dormitorio en suite, el otro con 2 dormitorios y un cuarto de baño, cada uno con sala de estar y cocina de planta abierta. Las fotos muestran una terraza de madera cubierta y el río. Precio solicitado €57.738, aproximadamente €370/m².
+
+https://realhunt.co/es/deal/za-riverside-park-house-58k-puje
+
+### Casa de 4 dormitorios con dos entradas en Tlhabane West
+
+59.328 € · Tlhabane West, Rustenburg · 220 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa espaciosa de 4 dormitorios con 2 cuartos de baño en una parcela de 420 m² en el barrio tranquilo de Tlhabane West, Rustenburg, con dos entradas y fácil acceso por carretera. Las fotos muestran una casa amarilla con un largo garaje cubierto y un patio pavimentado. Precio solicitado €59.328, aproximadamente €270/m².
+
+https://realhunt.co/es/deal/za-tlhabane-west-house-59k-w9dm
 
 ### Casa de 4 dormitorios con piscina y dos apartamentos para familiares en Boksburg, Gauteng
 
@@ -368,6 +456,22 @@ La casa cuenta con cuatro dormitorios, un salón con chimenea, un solárium, una
 
 https://realhunt.co/es/deal/za-gqeberha-character-house-pool-flatlet-227k
 
+### Casa moderna de 3 dormitorios con 200 m² bajo cubierta en Modimolle
+
+43.181 € · Modimolle, Limpopo · 200 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
+
+Una casa familiar moderna con aproximadamente 200 m² bajo cubierta en una parcela privada de aproximadamente 816 m² en Modimolle. Las fotos muestran un porche cubierto con columnas, una cocina con aspecto de mármol, un comedor grande y un salón confortable. Se pide €43,181, alrededor de €216/m².
+
+https://realhunt.co/es/deal/za-modimolle-house-43k-s0ya
+
+### Casa de dos pisos con 5 dormitorios y garaje doble en Motherwell
+
+46.114 € · Motherwell NU5, Nelson Mandela Bay · 166 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
+
+Una casa familiar espaciosa de dos pisos en una calle tranquila en Motherwell NU5, Nelson Mandela Bay, con cinco dormitorios y tres baños, una cocina y un salón. Las fotos muestran un garaje doble y una cocina moderna. Se pide €46,114, alrededor de €278/m².
+
+https://realhunt.co/es/deal/za-motherwell-nu5-house-46k-5awt
+
 ### Casa de 3 dormitorios con piscina y patio en Centurion, Gauteng
 
 192.902 € · Centurion, Gauteng · 200 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
@@ -375,6 +479,46 @@ https://realhunt.co/es/deal/za-gqeberha-character-house-pool-flatlet-227k
 Esta casa de una sola planta tiene tres dormitorios, cada uno con baño en suite, además de un cuarto dormitorio flexible o una suite para el personal con baño propio. La zona de estar de planta abierta cuenta con vigas de techo expuestas, chimenea y cocina con un horno SMEG grande. Las puertas dan a un patio central con piscina y braai integrado; también hay jardín, un boma independiente y garaje doble. Incluye paneles solares, batería de respaldo y un inversor de 5 kW. Precio 192.902 €, unos 965 €/m².
 
 https://realhunt.co/es/deal/za-centurion-house-pool-central-courtyard-193k
+
+### Casa de 2 dormitorios con un gran jardín en Klerksdorp
+
+21.997 € · Klerksdorp, North West · 84 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa de 2 dormitorios, 1 baño con sala de televisión, cocina con estufa de gas y horno, patio delantero y construcción auxiliar en una parcela de 587 m² en Klerksdorp, que admite mascotas, con puertas de seguridad y jardín de bajo mantenimiento. Las fotos muestran un gran jardín verde y árboles. Precio solicitado €21.997, aproximadamente €262/m².
+
+https://realhunt.co/es/deal/za-klerksdorp-house-22k-10bl
+
+### Casa cercada ordenada de 3 dormitorios en Paardekraal, Rustenburg
+
+36.934 € · Paardekraal, Rustenburg · 98 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa cercada ordenada de 3 dormitorios en Paardekraal, Rustenburg, con una sala de almacenamiento trasera que podría generar renta. Las fotos muestran una casa de ladrillo con patio pavimentado, bordes plantados, una cochera cubierta y una cocina equipada. Precio solicitado 36.934 €, aproximadamente 377 €/m².
+
+https://realhunt.co/es/deal/za-paardekraal-house-37k-z92z
+
+### Casa familiar de 4 dormitorios de 270 m² con chimenea en Volksrust
+
+53.008 € · Volksrust, Mpumalanga · 270 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa familiar sólida de 270 m² en una zona establecida de Volksrust, Mpumalanga, en una parcela de aproximadamente 1.270 m², con 4 dormitorios con armarios empotrados, dormitorio principal en suite, salón y comedor de planta abierta con chimenea y garaje. Se pide aproximadamente €53,008, alrededor de €196/m².
+
+https://realhunt.co/es/deal/za-volksrust-house-53k-15c3
+
+### Casa independiente de 3 dormitorios con patio y garaje en Rustenburg
+
+53.382 € · Rustenburg, North West · 145 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa independiente de 3 dormitorios en Rustenburg con áreas separadas de salón y comedor y un patio exterior, en una parcela de 776 m². Las fotos muestran una casa de ladrillo vista con patio pavimentado, un garaje, un salón confortable y una cocina equipada. Se pide €53,382, alrededor de €368/m².
+
+https://realhunt.co/es/deal/za-rustenburg-house-53k-6lq9
+
+### Casa de 3 dormitorios con tres apartamentos y garaje para 4 coches en Welkom
+
+59.747 € · Welkom, Free State · 236 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa de 3 dormitorios en Welkom con 3 apartamentos y 2 habitaciones adicionales, un garaje para 4 coches y un depósito de agua JoJo. Las fotos muestran una casa de planta única larga sobre un césped verde y dormitorios ordenados. Precio solicitado €59.747, aproximadamente €253/m².
+
+https://realhunt.co/es/deal/za-welkom-house-60k-9ae4
 
 ### Casa contemporánea de 3 dormitorios con jardín y piscina de inmersión en Milnerton, Western Cape
 

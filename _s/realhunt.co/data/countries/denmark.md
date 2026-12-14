@@ -805,6 +805,14 @@ A brick villa from 1913 on Ellebjergvej in Ålsø, near Grenaa on Djursland, wit
 
 https://realhunt.co/deal/dk-aalso-house-64k-2879
 
+### 182 m² family house on a 6,005 m² plot with field views all round in Veggerby
+
+€66,354 · Veggerby, Nibe · 182 m² · 5 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A large country villa on Veggerbyvej near Nibe, with a big main house, a workshop, covered terraces and a garage on a 6,005 m² plot. The garden is private and enclosed, with open views over the surrounding fields. It has 182 m² and two bathrooms. Photos show a white house set in green fields, a sunny living room and a dining area with wooden ceilings. Asking DKK 495,000 (about €66,354), about €365/m².
+
+https://realhunt.co/deal/dk-veggerby-house-66k-ccce
+
 ### 1890 house with two flats and a large garden in Gasse
 
 €66,354 · Øster Gasse, Skærbæk · 238 m² · 7 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -820,14 +828,6 @@ https://realhunt.co/deal/dk-oster-gasse-house-66k-2c6e
 An L-shaped villa of 262 m² on two floors in Sillerslev on the island of Mors, built from good materials, with retro character, room for a family, guests and hobbies, on a 1,385 m² plot. Photos show a red-brick house with a big lawn, a bright living room and a large attic room. Asking DKK 495,000 (about €66,354), about €253/m².
 
 https://realhunt.co/deal/dk-sillerslev-house-66k-7d56
-
-### 182 m² family house on a 6,005 m² plot with field views all round in Veggerby
-
-€66,354 · Veggerby, Nibe · 182 m² · 5 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A large country villa on Veggerbyvej near Nibe, with a big main house, a workshop, covered terraces and a garage on a 6,005 m² plot. The garden is private and enclosed, with open views over the surrounding fields. It has 182 m² and two bathrooms. Photos show a white house set in green fields, a sunny living room and a dining area with wooden ceilings. Asking DKK 495,000 (about €66,354), about €365/m².
-
-https://realhunt.co/deal/dk-veggerby-house-66k-ccce
 
 ### 190 m² house with a big workshop and balcony views in Tvede near Randers
 

@@ -1,6 +1,6 @@
 # Cheap homes in the United Kingdom: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 8 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 8 homes is €126,500 (€1,806 per m², from the 8 homes with a known size); the cheapest costs €95,449 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026). With 8 homes this is a small sample, so the median for the United Kingdom is a rough guide.
+On 14 December 2026, RealHunt lists 9 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 9 homes is €121,000 (€1,505 per m², from the 9 homes with a known size); the cheapest costs €71,664 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026). With 9 homes this is a small sample, so the median for the United Kingdom is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/united-kingdom · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: htt
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 8 (small sample) |
-| Median asking price | €126,500 |
-| Median price per m² | €1,806 (8 homes with a known size) |
-| Median size | 90 m² |
-| Cheapest and most expensive | €95,449 · €198,400 |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €121,000 |
+| Median price per m² | €1,505 (9 homes with a known size) |
+| Median size | 88 m² |
+| Cheapest and most expensive | €71,664 · €198,400 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-kingdom
 
-## The 8 homes, best score first
+## The 9 homes, best score first
 
 ### Two-bedroom house with garden and off-street parking in Wingate, County Durham
 
@@ -73,6 +73,14 @@ https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96
 This modern terraced house is in good condition and offered with no onward chain. The ground floor has an entrance hall leading into an open plan living room, dining room and kitchen, and the first floor has two double bedrooms and a family bathroom. Outside there is on-street parking to the front and an enclosed rear yard with gated access to the back lane. The village has a primary school, village hall, church, pub, tea room and a local shop, with frequent buses to Durham, Darlington and Newcastle. Asking €95,509, about €1,194/m².
 
 https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
+
+### 2-bedroom terraced house with a loft in Peterlee
+
+€71,664 · Peterlee, Durham · 88 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A two-bedroom terrace house in Peterlee, County Durham, within reach of the town centre, shops and schools, with a larger than average living space, two double bedrooms and a loft. Photos show freshly decorated rooms with new flooring. Asking €71,664, about €814/m².
+
+https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb
 
 ### Furnished two-bedroom house with Moray Firth sea views in the harbour town of Macduff
 

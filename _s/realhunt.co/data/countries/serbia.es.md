@@ -1,6 +1,6 @@
 # Casas baratas en Serbia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 6 casas en venta en Serbia, revisadas una a una por una persona. En Serbia, el precio de salida mediano de esas 6 casas es de 86.000 € (446 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 189.000 €. Con 6 casas la muestra es pequeña, así que la mediana de Serbia es solo orientativa.
+A 14 de diciembre de 2026, RealHunt publica 8 casas en venta en Serbia, revisadas una a una por una persona. En Serbia, el precio de salida mediano de esas 8 casas es de 86.000 € (527 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 189.000 €. Con 8 casas la muestra es pequeña, así que la mediana de Serbia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/serbia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/serbia.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
+| Casas en RealHunt | 8 (muestra pequeña) |
 | Precio de salida mediano | 86.000 € |
-| Precio mediano por m² | 446 € (6 casas de superficie conocida) |
-| Superficie mediana | 223 m² |
+| Precio mediano por m² | 527 € (8 casas de superficie conocida) |
+| Superficie mediana | 193 m² |
 | La más barata y la más cara | 50.000 € · 189.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
 
-## Las 6 casas, de mejor a peor nota
+## Las 8 casas, de mejor a peor nota
 
 ### Casa de fin de semana lista para ocupar con 6 dormitorios cerca del lago y del bosque en Vlasina
 
@@ -66,3 +66,19 @@ https://realhunt.co/es/deal/rs-sremcica-house-189k-ja2k
 Esta casa de una planta lista para entrar a vivir tiene 73 m² de superficie habitable. Cuenta con salón, dos dormitorios, un baño, pasillo y recibidor, y las habitaciones son funcionales. La vivienda se vende parcialmente amueblada. La propiedad incluye un jardín y una parcela de 3,64 acres, con mucho espacio para disfrutar al aire libre y para la jardinería. Está en buen estado y lista para entrar a vivir de inmediato. Precio 50.000 €, unos 685 €/m².
 
 https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k
+
+### Casa aislada de 3 dormitorios con terraza cubierta en el centro de Vranje
+
+68.000 € · Vranje, Pčinja · 129 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una casa familiar solidamente construida de 129 m² con aislamiento y fachada en la calle Nemanjina 64 en el centro de Vranje, con una sala de estar espaciosa, una cocina separada y comedor en el semipiso y una gran terraza cubierta accesible desde la sala de estar. Precio solicitado €68.000, aproximadamente €527/m².
+
+https://realhunt.co/es/deal/rs-vranje-house-68k-bvqb
+
+### Casa amarilla de una planta en una parcela de 600 m² en Belgrado
+
+96.000 € · Čenta, Belgrade · 90 m² · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa de una planta de 90 m² en el área de Čenta en Belgrado en una parcela de 600 m², con propiedad exclusiva e inscrita en el registro de la propiedad. Las fotos muestran una casa amarillo brillante, un jardín con camino y habitaciones simples y limpias. Precio solicitado €96.000, aproximadamente €1.067/m².
+
+https://realhunt.co/es/deal/rs-centa-house-96k-ebrh

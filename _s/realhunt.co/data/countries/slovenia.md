@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 12 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 12 homes is €118,000 (€915 per m², from the 12 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 14 December 2026, RealHunt lists 14 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 14 homes is €112,000 (€915 per m², from the 14 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 12 |
-| Median asking price | €118,000 |
-| Median price per m² | €915 (12 homes with a known size) |
-| Median size | 153 m² |
+| Homes on RealHunt | 14 |
+| Median asking price | €112,000 |
+| Median price per m² | €915 (14 homes with a known size) |
+| Median size | 144 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
-| Median RealHunt score (70 to 98) | 90 |
+| Median RealHunt score (70 to 98) | 89 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
 | Date of these figures | 14 December 2026 |
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 12 homes, best score first
+## The 14 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -105,6 +105,22 @@ https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229
 A weekend house of 206 m² on a 430 m² plot in Hotavlje near Gorenja Vas, with a separate wooden barn. Photos show a pretty timber-clad house on a sunny green hillside surrounded by forest, with a furnished kitchen and bedrooms. Asking €112,000, about €544/m².
 
 https://realhunt.co/deal/si-hotavlje-house-112k-12e8
+
+### Family house with a garden in Jagršče, near Cerkno
+
+€81,000 · Jagršče, Cerkno · 144 m² · RealHunt score 83 · added 2026-12-14
+
+A 144 m² house on a 422 m² plot in Jagršče near Cerkno, with a kitchen, living room and extra room downstairs and three rooms plus an open space upstairs, a front garden and a small store behind. It needs renovation. Photos show a classic house on a quiet hillside lane. Asking €81,000, about €562/m².
+
+https://realhunt.co/deal/si-jagrsce-house-81k-p0zc
+
+### 101 m² home with a covered courtyard in Koritnica, near Tolmin
+
+€105,000 · Koritnica, Tolmin · 101 m² · RealHunt score 82 · added 2026-12-14
+
+A 101 m² home set up as a separate property in a duplex house in a quiet spot in Koritnica near Tolmin, with a covered courtyard and garden shed on a well-kept 187 m² plot. Photos show a yellow house under green mountains. Asking €105,000, about €1,040/m².
+
+https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo
 
 ### Restored Prekmurje farmhouse with antique furniture in Ivanjševci, Goričko
 

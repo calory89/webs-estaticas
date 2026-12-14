@@ -1,6 +1,6 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 323 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 323 casas es de 123.000 € (1.045 € por m², calculado con las 320 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 324 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 324 casas es de 123.000 € (1.045 € por m², calculado con las 321 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 323 |
+| Casas en RealHunt | 324 |
 | Precio de salida mediano | 123.000 € |
-| Precio mediano por m² | 1.045 € (320 casas de superficie conocida) |
+| Precio mediano por m² | 1.045 € (321 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 39.000 € · 227.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 323 casas, de mejor a peor nota
+## Las 324 casas, de mejor a peor nota
 
 ### Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine
 
@@ -1296,6 +1296,14 @@ https://realhunt.co/es/deal/fr-champallement-character-house-terrace-views-165k
 Casa de piedra de 172 m² con 4 dormitorios repartidos en dos plantas, un baño y un aseo. La planta baja tiene un salón-comedor de 42 m² con estufa de leña y una cocina equipada de 18 m². El jardín cerrado orientado al oeste tiene 3 niveles, y un patio orientado al este cuenta con una terraza. La calefacción es de leña, fácilmente ampliable con una bomba de calor, y la casa está conectada a la red de saneamiento. Precio 168.800 €, unos 981 €/m².
 
 https://realhunt.co/es/deal/fr-chize-stone-house-enclosed-garden-terrace-168k
+
+### Casa de pueblo de piedra de 5 dormitorios a 12 km de Montbard
+
+49.000 € · Montbard, Côte-d'Or · 140 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una encantadora casa de piedra para reformar a 12 km de Montbard (estación TGV, 1h06 desde París Gare de Lyon), con una sala de estar abierta, comedor y cocina en la planta baja y tres dormitorios grandes en la planta superior, en una parcela de 535 m². Las fotos muestran vigas vistas y suelos de madera. Precio solicitado 49.000 €, aproximadamente 350 €/m².
+
+https://realhunt.co/es/deal/fr-montbard-house-49k-cmao
 
 ### Piso de 50 m² con vistas a la ciudad junto al tranvía en Le Mans
 

@@ -1,6 +1,6 @@
 # Cheap homes in Sweden: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 49 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 49 homes is €64,000 (€464 per m², from the 31 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 14 December 2026, RealHunt lists 194 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 194 homes is €72,912 (€624 per m², from the 176 homes with a known size); the cheapest costs €22,000 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/sweden · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 49 |
-| Median asking price | €64,000 |
-| Median price per m² | €464 (31 homes with a known size) |
-| Median size | 117 m² |
+| Homes on RealHunt | 194 |
+| Median asking price | €72,912 |
+| Median price per m² | €624 (176 homes with a known size) |
+| Median size | 114 m² |
 | Cheapest and most expensive | €22,000 · €178,900 |
-| Median RealHunt score (70 to 98) | 86 |
+| Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 1.5–3.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no citizenship or residence rules for buying a home in Sweden, but you need a Swedish personal identity number or coordination number (samordningsnummer) to register ownership. |
 | Yearly property tax | Houses pay a municipal property fee (kommunal fastighetsavgift) of SEK 10,425 in 2026, or 0.75% of the tax value if that is lower. |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/sweden
 
-## The 49 homes, best score first
+## The 194 homes, best score first
 
 ### Former village shop turned 250 m² house with lake views in Hassela
 
@@ -169,6 +169,46 @@ A 1944 villa of 108 m² plus 52 m² of basement on a well-placed 1,059 m² plot 
 
 https://realhunt.co/deal/se-burea-villa-35k-6229
 
+### 1939 villa with a sauna and a garage in Bjästa
+
+€77,686 · Bjästa, Västernorrland, Sweden · 181 m² · RealHunt score 89 · added 2026-12-14
+
+A detached villa built in 1939 with 181 m² of living space plus 62 m² of secondary space on a 1,275 m² plot in Bjästa, Västernorrland. 10 rooms. The listing mentions a sauna, a garage, a guest cottage, a deck, a balcony and a basement. Heating: pellets. Nearby: a school and a swimming spot. Running costs about 66,277 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €429/m².
+
+https://realhunt.co/deal/se-bjasta-villa-78k-0124
+
+### 1936 villa with a pool and a glazed veranda in Sikfors
+
+€95,046 · Sikfors, Norrbotten, Sweden · 218 m² · RealHunt score 89 · added 2026-12-14
+
+A detached villa built in 1936 with 218 m² of living space on a 849 m² plot in Sikfors, Norrbotten. 6 rooms. The listing mentions a pool, a glazed veranda, a double garage, a deck, a balcony and a basement. Heating: pellets. Renovated bathroom and roof according to the agent. Nearby: a school and a bus stop. Running costs about 65,053 kr a year according to the seller. Asking 1,095,000 kr (about €95,046), about €436/m².
+
+https://realhunt.co/deal/se-sikfors-villa-95k-5638
+
+### 1960 villa with a balcony and a veranda in Torsby
+
+€25,606 · Torsby, Värmland, Sweden · 60 m² · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1960 with 60 m² of living space on a 2,616 m² plot in Torsby, Värmland. 1 rooms. The listing mentions a deck, a balcony and a veranda. Heating: electric heaters. Renovated roof according to the agent. Running costs about 14,000 kr a year according to the seller. Asking 295,000 kr (about €25,606), about €427/m².
+
+https://realhunt.co/deal/se-torsby-villa-26k-4866
+
+### 1927 villa with a garage and a guest cottage in Grängesberg
+
+€25,953 · Grängesberg, Dalarna, Sweden · 75 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1927 with 75 m² of living space plus 48 m² of secondary space on a 1,812 m² plot in Grängesberg, Dalarna. 3 rooms, 2 of them bedrooms. The listing mentions a garage, a guest cottage, a balcony, a basement and fibre broadband. Nearby: a school, a swimming spot and a bus stop. Asking 299,000 kr (about €25,953), about €346/m².
+
+https://realhunt.co/deal/se-grangesberg-villa-26k-6005
+
+### 1959 villa with a double garage and a guest cottage in Los
+
+€41,230 · Los, Gävleborg, Sweden · 132 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1959 with 132 m² of living space on a 1,108 m² plot in Los, Gävleborg. 5 rooms, 4 of them bedrooms. The listing mentions a double garage, a guest cottage, a deck, a balcony, a veranda and a basement. Heating: an air heat pump. Running costs about 47,032 kr a year according to the seller. Asking 475,000 kr (about €41,230), about €312/m².
+
+https://realhunt.co/deal/se-los-villa-41k-5149
+
 ### Well-kept 1909 villa with a renovated bathroom and a garage in Berga
 
 €43,400 · Berga, Högsby, Kalmar, Sweden · 115 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
@@ -176,6 +216,14 @@ https://realhunt.co/deal/se-burea-villa-35k-6229
 A well-kept 1909 villa of 115 m² plus 64 m² of basement on a quiet street in Berga, walking distance to the food shop and the train and bus station, four minutes by car from Gösjön lake. Three bedrooms (two large), a dining room with a wood stove, a living room with an air heat pump, a kitchen, a balcony, a bathroom renovated in 2025 and a laundry with a washer and dryer in the basement. Rendered facade, new pipes, a garage, a root cellar, apple trees and its own well besides mains water. Move-in ready. Asking 500,000 kr (about €43,400), about €377/m².
 
 https://realhunt.co/deal/se-berga-villa-43k-4373
+
+### 1938 villa with a balcony and ground-source heating in Malung
+
+€47,740 · Malung, Dalarna, Sweden · 127 m² · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1938 with 127 m² of living space plus 52 m² of secondary space on a 795 m² plot in Malung, Dalarna. The listing mentions a balcony. Heating: a ground-source heat pump. Running costs about 8,915 kr a year according to the seller. Asking 550,000 kr (about €47,740), about €376/m².
+
+https://realhunt.co/deal/se-malung-villa-48k-1350
 
 ### Historic lakeside farm on 1.1 hectares
 
@@ -185,6 +233,62 @@ Large, charming country house with wooden floors and stoves on 1.1 hectares by a
 
 https://realhunt.co/deal/DclLv7qjKAR
 
+### 1968 villa with a sauna and a garage in Alstermo
+
+€56,420 · Alstermo, Kronoberg, Sweden · 101 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1968 with 101 m² of living space plus 101 m² of secondary space on a 852 m² plot in Alstermo, Kronoberg. 4 rooms, 3 of them bedrooms. The listing mentions a sauna, a garage, a deck, a balcony and a basement. Heating: pellets. Renovated bathroom according to the agent. Running costs about 58,500 kr a year according to the seller. Asking 650,000 kr (about €56,420), about €559/m².
+
+https://realhunt.co/deal/se-alstermo-villa-56k-0753
+
+### 1972 villa with a garage and a balcony in Degerfors
+
+€56,420 · Degerfors, Örebro County, Sweden · 115 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1972 with 115 m² of living space plus 34 m² of secondary space on a 876 m² plot in Degerfors, Örebro County. 5 rooms, 3 of them bedrooms. The listing mentions a garage, a deck, a balcony and fibre broadband. Heating: an air-to-water heat pump. Renovated roof according to the agent. The agent notes that parts of the house need renovation. Nearby: a swimming spot and a bus stop. Running costs about 41,871 kr a year according to the seller. Asking 650,000 kr (about €56,420), about €491/m².
+
+https://realhunt.co/deal/se-degerfors-villa-56k-7672
+
+### 1937 villa with a basement in Glimåkra
+
+€60,326 · Glimåkra, Skåne, Sweden · 140 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1937 with 140 m² of living space plus 65 m² of secondary space on a 1,016 m² plot in Glimåkra, Skåne. 8 rooms, 4 of them bedrooms. The listing mentions a basement. Heating: pellets. Renovated bathroom according to the agent. Running costs about 77,672 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €431/m².
+
+https://realhunt.co/deal/se-glimakra-villa-60k-2897
+
+### 1978 villa with a wood stove and a garage in Edsbruk
+
+€71,610 · Edsbruk, Kalmar County, Sweden · 136 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1978 with 136 m² of living space plus 55 m² of secondary space on a 894 m² plot in Edsbruk, Kalmar County. 7 rooms, 5 of them bedrooms. The listing mentions a wood stove, a garage, a deck, a balcony, a basement and a hot tub. Heating: an air heat pump and oil. Renovated kitchen and bathroom according to the agent. The agent notes that parts of the house need renovation. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 74,029 kr a year according to the seller. Asking 825,000 kr (about €71,610), about €527/m².
+
+https://realhunt.co/deal/se-edsbruk-villa-72k-6066
+
+### 1976 villa with a carport and ground-source heating in Indal
+
+€86,366 · Indal, Västernorrland, Sweden · 162 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-14
+
+A detached villa built in 1976 with 162 m² of living space plus 14 m² of secondary space on a 1,139 m² plot in Indal, Västernorrland. 7 rooms, 5 of them bedrooms. The listing mentions a carport, a deck and fibre broadband. Heating: a ground-source heat pump and an air heat pump. Renovated kitchen and roof according to the agent. Nearby: a school and a bus stop. Running costs about 45,202 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €533/m².
+
+https://realhunt.co/deal/se-indal-villa-86k-9138
+
+### Holiday house of 100 m² in Sälen
+
+€25,172 · Sälen, Dalarna, Sweden · 100 m² · RealHunt score 87 · added 2026-12-14
+
+A holiday house with 100 m² of living space in Sälen, Dalarna. Asking 290,000 kr (about €25,172), about €252/m².
+
+https://realhunt.co/deal/se-salen-house-25k-7849
+
+### 1907 holiday house with a sauna and an open fireplace in Burträsk
+
+€34,286 · Burträsk, Västerbotten, Sweden · 72 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A holiday house built in 1907 with 72 m² of living space plus 2 m² of secondary space on a 4,999 m² plot in Burträsk, Västerbotten. 4 rooms, 2 of them bedrooms. The listing mentions a sauna, an open fireplace, a deck, a balcony and fibre broadband. Heating: electric heaters. Nearby: a food shop, a school and a swimming spot. Running costs about 7,426 kr a year according to the seller. Asking 395,000 kr (about €34,286), about €476/m².
+
+https://realhunt.co/deal/se-burtrask-house-34k-2234
+
 ### 1920 wooden villa with carved details and an outbuilding in Glava
 
 €39,060 · Glava, Arvika, Värmland, Sweden · 98 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-14
@@ -192,6 +296,22 @@ https://realhunt.co/deal/DclLv7qjKAR
 An older 1920 wooden villa of 98 m² with carved gingerbread details and an entrance porch, on a 1,290 m² garden plot in Glava. A family room and dining room with parquet, a kitchen with a wood boiler and a bathroom on the ground floor; a second family room and two bedrooms upstairs, plus two large attic spaces with windows that could become more rooms. Ground-source heat pump from 2015, a slate roof, a drilled well, and an outbuilding with a garage, storage and woodshed plus another storehouse. Asking 450,000 kr (about €39,060), about €399/m².
 
 https://realhunt.co/deal/se-glava-villa-39k-3489
+
+### 1978 row house with a garage in Gusum
+
+€42,966 · Gusum, Östergötland, Sweden · 96 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A terraced house built in 1978 with 96 m² of living space on a 159 m² plot in Gusum, Östergötland. 4 rooms, 3 of them bedrooms. The listing mentions a garage. Heating: electric heaters. Running costs about 23,700 kr a year according to the seller. Asking 495,000 kr (about €42,966), about €448/m².
+
+https://realhunt.co/deal/se-gusum-townhouse-43k-3584
+
+### 1957 villa with a garage and a balcony in Torsby
+
+€51,646 · Torsby, Värmland, Sweden · 95 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A detached villa built in 1957 with 95 m² of living space plus 58 m² of secondary space on a 1,070 m² plot in Torsby, Värmland. 5 rooms, 3 of them bedrooms. The listing mentions a garage, a balcony, a veranda, a basement and fibre broadband. Heating: a ground-source heat pump and a wood boiler. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 46,700 kr a year according to the seller. Asking 595,000 kr (about €51,646), about €544/m².
+
+https://realhunt.co/deal/se-torsby-villa-52k-8112
 
 ### 1940 villa with two garages and a 3,511 m² plot near the Råneälven river
 
@@ -201,6 +321,22 @@ A 1940 villa of 117 m² plus 41 m² of basement in Södra Orrbyn near the Råne�
 
 https://realhunt.co/deal/se-ranea-villa-52k-0212
 
+### 1967 villa with a glazed veranda and a garage in Klavreström
+
+€59,892 · Klavreström, Kronoberg, Sweden · 114 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A detached villa built in 1967 with 114 m² of living space plus 40 m² of secondary space on a 942 m² plot in Klavreström, Kronoberg. 5 rooms, 2 of them bedrooms. The listing mentions a glazed veranda, a garage, a deck, a balcony, a basement and fibre broadband. Heating: an air-to-water heat pump. Nearby: a food shop and a bus stop. Asking 690,000 kr (about €59,892), about €525/m².
+
+https://realhunt.co/deal/se-klavrestrom-villa-60k-8122
+
+### 1937 villa with a garage and a greenhouse in Överum
+
+€60,326 · Överum, Kalmar County, Sweden · 114 m² · 1 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A detached villa built in 1937 with 114 m² of living space plus 69 m² of secondary space on a 4,063 m² plot in Överum, Kalmar County. 3 rooms, 1 of them bedrooms. The listing mentions a garage, a greenhouse, a deck, a balcony and a basement. Heating: an air-to-water heat pump. Renovated kitchen according to the agent. Nearby: a bus stop. Running costs about 25,543 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €529/m².
+
+https://realhunt.co/deal/se-overum-villa-60k-2982
+
 ### 1948 home near the Kornsjön lakes
 
 €64,000 · Loviseholm, Dalsland, Sweden · RealHunt score 87 · added 2026-09-23
@@ -208,6 +344,22 @@ https://realhunt.co/deal/se-ranea-villa-52k-0212
 Lake views, forest on the doorstep and a house that already comes with some surprisingly practical upgrades. This 1948 home sits close to the Kornsjön lake system, making it an interesting option for anyone dreaming of swimming, fishing and a quieter everyday life surrounded by nature.
 
 https://realhunt.co/deal/DcIDShNij6M
+
+### 4-bedroom villa with a sauna and a double garage in Södra Vi
+
+€73,780 · Södra Vi, Kalmar County, Sweden · 154 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A detached villa with 154 m² of living space plus 77 m² of secondary space on a 1,162 m² plot in Södra Vi, Kalmar County. 6 rooms, 4 of them bedrooms. The listing mentions a sauna, a double garage, a balcony and a basement. Heating: district heating. Running costs about 60,740 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €479/m².
+
+https://realhunt.co/deal/se-sodra-vi-villa-74k-3900
+
+### 1950 villa with a garage and a carport in Hova
+
+€73,780 · Hova, Västra Götaland, Sweden · 149 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A detached villa built in 1950 with 149 m² of living space plus 112 m² of secondary space on a 3,219 m² plot in Hova, Västra Götaland. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a carport, a balcony, a basement and fibre broadband. Heating: a wood boiler. Renovated kitchen according to the agent. Running costs about 56,200 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €495/m².
+
+https://realhunt.co/deal/se-hova-villa-74k-3330
 
 ### 1920s villa with geothermal heating and a private garden in central Vansbro, Dalarna
 
@@ -217,6 +369,14 @@ A 1920s house in the middle of Vansbro, on the Västerdal river in Dalarna, with
 
 https://realhunt.co/deal/se-vansbro-1920s-villa-geothermal-850k-sek
 
+### 1929 villa with a sauna and a garage in Grimslöv
+
+€78,120 · Grimslöv, Kronoberg, Sweden · 150 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A detached villa built in 1929 with 150 m² of living space plus 110 m² of secondary space on a 875 m² plot in Grimslöv, Kronoberg. 4 rooms, 3 of them bedrooms. The listing mentions a sauna, a garage, a balcony, a veranda and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a food shop, a school and a swimming spot. Running costs about 36,255 kr a year according to the seller. Asking 900,000 kr (about €78,120), about €521/m².
+
+https://realhunt.co/deal/se-grimslov-villa-78k-4030
+
 ### Family townhouse with a garden and a glass room in Eslöv
 
 €94,100 · Eslöv, Skåne (about 55 min from Copenhagen) · 117 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-14
@@ -224,6 +384,70 @@ https://realhunt.co/deal/se-vansbro-1920s-villa-geothermal-850k-sek
 A 117 m² townhouse on two floors in a well-run, car-free association in Eslöv: a living room opening onto the garden, a kitchen with an island, a utility room, a shower room and a bedroom downstairs; two more bedrooms, a landing and a second bathroom upstairs. A south-facing deck at the front, a hedged garden with another deck and a glass room at the back. Built in 1988 and well kept. Swedish co-op (bostadsrätt) with a monthly fee of 9,303 SEK (about €830). Asking 1,050,000 SEK (about €94,100), about €804/m².
 
 https://realhunt.co/deal/se-eslov-townhouse-94k-1789899
+
+### 3-bedroom holiday house with a sauna in Sälen
+
+€29,512 · Sälen, Dalarna, Sweden · 64 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A holiday house with 64 m² of living space plus 12 m² of secondary space in Sälen, Dalarna. 4 rooms, 3 of them bedrooms. The listing mentions a sauna. Nearby: a food shop and a bus stop. Asking 340,000 kr (about €29,512), about €461/m².
+
+https://realhunt.co/deal/se-salen-house-30k-9399
+
+### 1960 row house with a balcony in Svanskog
+
+€32,116 · Svanskog, Värmland, Sweden · 72 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A terraced house built in 1960 with 72 m² of living space on a 111 m² plot in Svanskog, Värmland. 3 rooms, 2 of them bedrooms. The listing mentions a deck, a balcony and a basement. Nearby: a swimming spot and a bus stop. Running costs about 33,100 kr a year according to the seller. Asking 370,000 kr (about €32,116), about €446/m².
+
+https://realhunt.co/deal/se-svanskog-townhouse-32k-1045
+
+### 1970 villa with a wood stove in Horndal
+
+€34,720 · Horndal, Dalarna, Sweden · 72 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1970 with 72 m² of living space on a 829 m² plot in Horndal, Dalarna. 4 rooms, 3 of them bedrooms. The listing mentions a wood stove, a deck and fibre broadband. Heating: electric heaters. Nearby: a food shop, a school and a swimming spot. Asking 400,000 kr (about €34,720), about €482/m².
+
+https://realhunt.co/deal/se-horndal-villa-35k-6396
+
+### 1940 villa with solar panels in Hammarstrand
+
+€41,230 · Hammarstrand, Jämtland, Sweden · 94 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1940 with 94 m² of living space on a 1,637 m² plot in Hammarstrand, Jämtland. 7 rooms, 3 of them bedrooms. The listing mentions solar panels. Heating: an air heat pump. Renovated kitchen and bathroom according to the agent. Nearby: a food shop, a swimming spot and a bus stop. Asking 475,000 kr (about €41,230), about €439/m².
+
+https://realhunt.co/deal/se-hammarstrand-villa-41k-7080
+
+### 1944 villa with a glazed veranda and a garage in Rosenfors
+
+€42,966 · Rosenfors, Kalmar County, Sweden · 83 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1944 with 83 m² of living space plus 62 m² of secondary space on a 1,084 m² plot in Rosenfors, Kalmar County. 5 rooms, 3 of them bedrooms. The listing mentions a glazed veranda, a garage, an outbuilding, a deck, a balcony and a basement. Heating: an air-to-water heat pump. Running costs about 24,945 kr a year according to the seller. Asking 495,000 kr (about €42,966), about €518/m².
+
+https://realhunt.co/deal/se-rosenfors-villa-43k-4234
+
+### 1954 villa with a basement in Svanskog
+
+€42,966 · Svanskog, Värmland, Sweden · 101 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1954 with 101 m² of living space plus 58 m² of secondary space on a 1,195 m² plot in Svanskog, Värmland. 4 rooms, 2 of them bedrooms. The listing mentions a basement. Heating: an air heat pump. Nearby: a swimming spot and a bus stop. Running costs about 38,000 kr a year according to the seller. Asking 495,000 kr (about €42,966), about €425/m².
+
+https://realhunt.co/deal/se-svanskog-villa-43k-4003
+
+### 1948 villa with a garage and a balcony in Bengtsfors
+
+€42,966 · Bengtsfors, Västra Götaland, Sweden · 100 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1948 with 100 m² of living space plus 63 m² of secondary space on a 1,121 m² plot in Bengtsfors, Västra Götaland. 5 rooms, 2 of them bedrooms. The listing mentions a garage, a deck, a balcony and a basement. Heating: an air heat pump. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 26,094 kr a year according to the seller. Asking 495,000 kr (about €42,966), about €430/m².
+
+https://realhunt.co/deal/se-bengtsfors-villa-43k-8668
+
+### 1972 villa with a wood stove and a carport in Virserum
+
+€47,740 · Virserum, Kalmar County, Sweden · 97 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1972 with 97 m² of living space plus 12 m² of secondary space on a 809 m² plot in Virserum, Kalmar County. 4 rooms, 3 of them bedrooms. The listing mentions a wood stove, a carport, a deck and a balcony. Heating: oil. Running costs about 42,375 kr a year according to the seller. Asking 550,000 kr (about €47,740), about €492/m².
+
+https://realhunt.co/deal/se-virserum-villa-48k-8311
 
 ### Four-bedroom villa with a wood stove and a south-facing balcony in Åmål
 
@@ -233,6 +457,38 @@ A villa of about 125 m² plus 65 m² of basement in Åmål on a 599 m² garden p
 
 https://realhunt.co/deal/se-amal-villa-50k-2731
 
+### 1942 villa with a garage and a barn in Boden
+
+€51,646 · Boden, Norrbotten, Sweden · 96 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1942 with 96 m² of living space on a 12,800 m² plot in Boden, Norrbotten. 4 rooms, 2 of them bedrooms. The listing mentions a garage, a barn, a balcony and fibre broadband. Running costs about 14,220 kr a year according to the seller. Asking 595,000 kr (about €51,646), about €538/m².
+
+https://realhunt.co/deal/se-boden-villa-52k-5317
+
+### 1909 holiday house with a tiled stove and a wood-fired range in Voxnabruk
+
+€55,986 · Voxnabruk, Gävleborg, Sweden · 104 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A holiday house built in 1909 with 104 m² of living space plus 23 m² of secondary space on a 3,120 m² plot in Voxnabruk, Gävleborg. 5 rooms, 4 of them bedrooms. The listing mentions a tiled stove, a wood-fired kitchen range, a glazed veranda, an outbuilding, a deck and a balcony. Heating: an air heat pump and electric heaters. Renovated kitchen according to the agent. The agent notes that parts of the house need renovation. Nearby: a swimming spot. Running costs about 9,793 kr a year according to the seller. Asking 645,000 kr (about €55,986), about €538/m².
+
+https://realhunt.co/deal/se-voxnabruk-house-56k-4526
+
+### 1970 villa with a sauna and an open fireplace in Skinnskatteberg
+
+€58,590 · Skinnskatteberg, Västmanland, Sweden · 107 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1970 with 107 m² of living space plus 132 m² of secondary space on a 884 m² plot in Skinnskatteberg, Västmanland. 4 rooms, 3 of them bedrooms. The listing mentions a sauna, an open fireplace, a glazed veranda, a garage, a carport and a deck. Heating: an air heat pump. Nearby: a school and a bus stop. Running costs about 57,782 kr a year according to the seller. Asking 675,000 kr (about €58,590), about €548/m².
+
+https://realhunt.co/deal/se-skinnskatteberg-villa-59k-3891
+
+### 1932 villa with a garage and a greenhouse in Rydaholm
+
+€60,326 · Rydaholm, Jönköping County, Sweden · 110 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1932 with 110 m² of living space plus 84 m² of secondary space on a 1,230 m² plot in Rydaholm, Jönköping County. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a greenhouse and a basement. Heating: district heating. Running costs about 59,500 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €548/m².
+
+https://realhunt.co/deal/se-rydaholm-villa-60k-6158
+
 ### Well-kept 1958 villa with verandas, fireplace and heat pump in Mörlunda
 
 €60,326 · Mörlunda, Hultsfred, Kalmar, Sweden · 130 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
@@ -240,6 +496,62 @@ https://realhunt.co/deal/se-amal-villa-50k-2731
 A well-kept late-1950s villa of 130 m² plus 85 m² of basement with many original details, on a 980 m² garden plot backing onto woodland in Mörlunda. A sunny south veranda, a hall with parquet and an oak staircase, a kitchen with oak cabinets, an open living and dining room with an open fireplace and a covered east terrace; three bedrooms and a preserved 1950s bathroom on the ground floor, a family room, a toilet and a fourth bedroom upstairs; a basement with a guest room, hobby room, laundry, root cellar and ground-source heat pump. Mature garden with fruit trees, a playhouse and a garage. Sold by an estate. Asking 695,000 kr (about €60,326), about €464/m².
 
 https://realhunt.co/deal/se-morlunda-villa-60k-7882
+
+### 1980 villa with a garage and a balcony in Karlskoga
+
+€65,100 · Karlskoga, Värmland, Sweden · 121 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1980 with 121 m² of living space plus 24 m² of secondary space on a 945 m² plot in Karlskoga, Värmland. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a deck, a balcony and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a school, a swimming spot and a bus stop. Running costs about 33,544 kr a year according to the seller. Asking 750,000 kr (about €65,100), about €538/m².
+
+https://realhunt.co/deal/se-karlskoga-villa-65k-8558
+
+### 1950 villa with a wood stove and a garage in Garpenberg
+
+€67,270 · Garpenberg, Dalarna, Sweden · 111 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1950 with 111 m² of living space plus 60 m² of secondary space on a 1,215 m² plot in Garpenberg, Dalarna. 5 rooms, 4 of them bedrooms. The listing mentions a wood stove, a garage, a basement and fruit trees. Renovated kitchen according to the agent. Nearby: a swimming spot and a bus stop. Running costs about 75,610 kr a year according to the seller. Asking 775,000 kr (about €67,270), about €606/m².
+
+https://realhunt.co/deal/se-garpenberg-villa-67k-6830
+
+### 1974 villa with a sauna and a wood stove in Storfors
+
+€77,686 · Storfors, Värmland, Sweden · 136 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1974 with 136 m² of living space plus 84 m² of secondary space on a 1,451 m² plot in Storfors, Värmland. 6 rooms, 4 of them bedrooms. The listing mentions a sauna, a wood stove, a garage, a greenhouse, a deck and a balcony. Heating: an air heat pump and electric heaters. Running costs about 63,710 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €571/m².
+
+https://realhunt.co/deal/se-storfors-villa-78k-8013
+
+### 1928 villa with a tiled stove and a wood-fired range in Dalskog
+
+€77,686 · Dalskog, Västra Götaland, Sweden · 144 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1928 with 144 m² of living space on a 2,379 m² plot in Dalskog, Västra Götaland. 6 rooms, 3 of them bedrooms. The listing mentions a tiled stove, a wood-fired kitchen range, a garage, an outbuilding, a balcony and fruit trees. Heating: an air-to-water heat pump and an air heat pump. Nearby: a bus stop. Running costs about 59,170 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €539/m².
+
+https://realhunt.co/deal/se-dalskog-villa-78k-0341
+
+### 1937 villa with an open fireplace and a garage in Älghult
+
+€86,366 · Älghult, Kronoberg, Sweden · 150 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1937 with 150 m² of living space plus 50 m² of secondary space on a 2,403 m² plot in Älghult, Kronoberg. 5 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a garage, a balcony, a veranda, a basement and fibre broadband. Heating: a ground-source heat pump. Renovated kitchen according to the agent. The agent notes that parts of the house need renovation. Running costs about 18,432 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €576/m².
+
+https://realhunt.co/deal/se-alghult-villa-86k-4198
+
+### 1800 villa with an open fireplace and a wood-fired range in Vimmerby
+
+€91,140 · Vimmerby, Kalmar County, Sweden · 195 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1800 with 195 m² of living space plus 36 m² of secondary space on a 2,382 m² plot in Vimmerby, Kalmar County. 6 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a wood-fired kitchen range, a glazed veranda, a garage, an outbuilding and a deck. Heating: a ground-source heat pump. Running costs about 40,646 kr a year according to the seller. Asking 1,050,000 kr (about €91,140), about €467/m².
+
+https://realhunt.co/deal/se-vimmerby-villa-91k-5945
+
+### 1972 villa with a sauna and an open fireplace in Bengtsfors
+
+€93,310 · Bengtsfors, Västra Götaland, Sweden · 168 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1972 with 168 m² of living space plus 88 m² of secondary space on a 801 m² plot in Bengtsfors, Västra Götaland. 5 rooms, 3 of them bedrooms. The listing mentions a sauna, an open fireplace, a wood stove, a glazed veranda, a garage and a deck. Heating: a ground-source heat pump. Renovated roof according to the agent. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 29,298 kr a year according to the seller. Asking 1,075,000 kr (about €93,310), about €555/m².
+
+https://realhunt.co/deal/se-bengtsfors-villa-93k-7304
 
 ### Bright 1929 flat with three bedrooms near the centre of Landskrona
 
@@ -249,6 +561,38 @@ A 110 m² second-floor flat from 1929 a stone's throw from the centre of Landskr
 
 https://realhunt.co/deal/se-landskrona-98k-1673127
 
+### 1965 villa with an open fireplace and a double garage in Mörlunda
+
+€103,726 · Mörlunda, Kalmar County, Sweden · 245 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1965 with 245 m² of living space plus 100 m² of secondary space on a 3,103 m² plot in Mörlunda, Kalmar County. 9 rooms, 4 of them bedrooms. The listing mentions an open fireplace, a double garage, a balcony and fibre broadband. Heating: a ground-source heat pump. Running costs about 81,746 kr a year according to the seller. Asking 1,195,000 kr (about €103,726), about €423/m².
+
+https://realhunt.co/deal/se-morlunda-villa-104k-3653
+
+### 1900 villa with a deck in Åmål
+
+€42,966 · Åmål, Västra Götaland, Sweden · 98 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1900 with 98 m² of living space on a 1,335 m² plot in Åmål, Västra Götaland. 3 rooms, 2 of them bedrooms. The listing mentions a deck. The agent notes that parts of the house need renovation. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 40,000 kr a year according to the seller. Asking 495,000 kr (about €42,966), about €438/m².
+
+https://realhunt.co/deal/se-amal-villa-43k-6270
+
+### 1954 villa with lake views and a wood-fired range in Skåpafors
+
+€51,212 · Skåpafors, Västra Götaland, Sweden · 80 m² · 1 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1954 with 80 m² of living space plus 80 m² of secondary space on a 1,140 m² plot in Skåpafors, Västra Götaland. 4 rooms, 1 of them bedrooms. The listing mentions views over the lake, a wood-fired kitchen range, a deck, a balcony, a basement and fruit trees. Heating: an air heat pump. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 18,702 kr a year according to the seller. Asking 590,000 kr (about €51,212), about €640/m².
+
+https://realhunt.co/deal/se-skapafors-villa-51k-4718
+
+### 1977 villa with an open fireplace and a glazed veranda in Ånge
+
+€52,080 · Ånge, Västernorrland, Sweden · 99 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1977 with 99 m² of living space plus 39 m² of secondary space on a 1,170 m² plot in Ånge, Västernorrland. 3 rooms, 2 of them bedrooms. The listing mentions an open fireplace, a glazed veranda, a garage, a carport and a deck. Heating: an air heat pump and electric heaters. Nearby: a bus stop. Running costs about 49,891 kr a year according to the seller. Asking 600,000 kr (about €52,080), about €526/m².
+
+https://realhunt.co/deal/se-ange-villa-52k-5061
+
 ### Classic 1914 red house with four bedrooms across three levels
 
 €56,120 · Ställdalen, Ljusnarsberg · 4 bedrooms · RealHunt score 85 · added 2026-09-23
@@ -256,6 +600,14 @@ https://realhunt.co/deal/se-landskrona-98k-1673127
 Dating back to 1914, this charming red house offers four bedrooms, bright interiors and plenty of space for family life across three levels. A generous garden provides room for growing, playing and long summer days outdoors, while modern upgrades make the home comfortable year-round.
 
 https://realhunt.co/deal/DdTIMhiioFc
+
+### 1936 villa with a wood-fired range and a garage in Söderbärke
+
+€56,420 · Söderbärke, Dalarna, Sweden · 97 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1936 with 97 m² of living space plus 56 m² of secondary space on a 1,375 m² plot in Söderbärke, Dalarna. 4 rooms, 2 of them bedrooms. The listing mentions a wood-fired kitchen range, a garage, a carport, a balcony, a basement and fibre broadband. Nearby: a swimming spot and a bus stop. Running costs about 38,647 kr a year according to the seller. Asking 650,000 kr (about €56,420), about €582/m².
+
+https://realhunt.co/deal/se-soderbarke-villa-56k-3273
 
 ### Traditional timber cottage with sauna on 2,547 m² of nature
 
@@ -265,6 +617,62 @@ Surrounded by nature on a generous plot, this is the kind of place where morning
 
 https://realhunt.co/deal/DckAJqaChuR
 
+### 1938 villa with a sauna and a garage in Sandöverken
+
+€60,326 · Sandöverken, Västernorrland, Sweden · 82 m² · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1938 with 82 m² of living space plus 83 m² of secondary space on a 1,220 m² plot in Sandöverken, Västernorrland. The listing mentions a sauna, a garage, a greenhouse and a basement. Renovated bathroom according to the agent. Nearby: a swimming spot. Running costs about 47,399 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €736/m².
+
+https://realhunt.co/deal/se-sandoverken-villa-60k-4005
+
+### 1966 villa with a garage and a carport in Vikmanshyttan
+
+€64,666 · Vikmanshyttan, Dalarna, Sweden · 96 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1966 with 96 m² of living space on a 1,288 m² plot in Vikmanshyttan, Dalarna. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a carport and a balcony. Renovated kitchen according to the agent. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 44,400 kr a year according to the seller. Asking 745,000 kr (about €64,666), about €674/m².
+
+https://realhunt.co/deal/se-vikmanshyttan-villa-65k-0523
+
+### 1975 villa with a glazed veranda and a garage in Lenhovda
+
+€65,100 · Lenhovda, Kronoberg, Sweden · 117 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1975 with 117 m² of living space plus 17 m² of secondary space on a 1,062 m² plot in Lenhovda, Kronoberg. 6 rooms, 3 of them bedrooms. The listing mentions a glazed veranda, a garage, a deck and a balcony. Heating: district heating. Nearby: a school and a swimming spot. Running costs about 42,611 kr a year according to the seller. Asking 750,000 kr (about €65,100), about €556/m².
+
+https://realhunt.co/deal/se-lenhovda-villa-65k-2134
+
+### 1939 villa with a garage and a balcony in Orrefors
+
+€69,006 · Orrefors, Kalmar County, Sweden · 107 m² · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1939 with 107 m² of living space plus 54 m² of secondary space on a 1,682 m² plot in Orrefors, Kalmar County. 4 rooms. The listing mentions a garage, a balcony, a basement and fibre broadband. Heating: an air-to-water heat pump. Renovated kitchen according to the agent. The agent notes that parts of the house need renovation. Nearby: a school. Running costs about 33,800 kr a year according to the seller. Asking 795,000 kr (about €69,006), about €645/m².
+
+https://realhunt.co/deal/se-orrefors-villa-69k-7464
+
+### 1970 villa with an open fireplace and a garage in Gullspång
+
+€72,912 · Gullspång, Västra Götaland, Sweden · 126 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1970 with 126 m² of living space plus 126 m² of secondary space on a 811 m² plot in Gullspång, Västra Götaland. 5 rooms, 4 of them bedrooms. The listing mentions an open fireplace, a garage, a carport, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Nearby: a bus stop. Running costs about 48,072 kr a year according to the seller. Asking 840,000 kr (about €72,912), about €579/m².
+
+https://realhunt.co/deal/se-gullspang-villa-73k-3686
+
+### 1960 villa with a sauna and a glazed veranda in Järnforsen
+
+€73,780 · Järnforsen, Kalmar County, Sweden · 116 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1960 with 116 m² of living space plus 105 m² of secondary space on a 1,498 m² plot in Järnforsen, Kalmar County. 6 rooms, 3 of them bedrooms. The listing mentions a sauna, a glazed veranda, a garage, a deck, a balcony and a basement. Heating: a ground-source heat pump and a wood boiler. Renovated bathroom and roof according to the agent. Running costs about 33,475 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €636/m².
+
+https://realhunt.co/deal/se-jarnforsen-villa-74k-0121
+
+### 1935 villa with a garage and a carport in Tärnaby
+
+€73,780 · Tärnaby, Västerbotten, Sweden · 169 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1935 with 169 m² of living space plus 78 m² of secondary space on a 887 m² plot in Tärnaby, Västerbotten. 7 rooms, 3 of them bedrooms. The listing mentions a garage, a carport, a balcony and fibre broadband. Heating: pellets and electric heaters. The agent notes that parts of the house need renovation. Running costs about 45,776 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €437/m².
+
+https://realhunt.co/deal/se-tarnaby-villa-74k-5453
+
 ### 1917 Forest Cottage with a swimming lake five minutes away
 
 €75,440 · Linneryd, Småland, Sweden · RealHunt score 85 · added 2026-09-23
@@ -272,6 +680,22 @@ https://realhunt.co/deal/DckAJqaChuR
 A 1917 Swedish cottage in Småland called Skogshyttan, the Forest Cottage, with a forest literally at the back door and a swimming lake five minutes away. Växjövägen 8 sits in Linneryd, Tingsryds kommun, on a generous 16,000 sq ft lot with the road out front and old-growth forest behind.
 
 https://realhunt.co/deal/DbQ_FfViI4l
+
+### 1909 villa with a wood-fired range and a carport in Björbo
+
+€82,460 · Björbo, Dalarna, Sweden · 130 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1909 with 130 m² of living space plus 27 m² of secondary space on a 2,250 m² plot in Björbo, Dalarna. 6 rooms, 3 of them bedrooms. The listing mentions a wood-fired kitchen range, a carport, an outbuilding, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Renovated bathroom according to the agent. Running costs about 56,997 kr a year according to the seller. Asking 950,000 kr (about €82,460), about €634/m².
+
+https://realhunt.co/deal/se-bjorbo-villa-82k-2729
+
+### 1978 row house with a sauna and a garage in Grangärde
+
+€86,366 · Grangärde, Dalarna, Sweden · 144 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
+
+A terraced house built in 1978 with 144 m² of living space plus 16 m² of secondary space on a 650 m² plot in Grangärde, Dalarna. 5 rooms, 3 of them bedrooms. The listing mentions a sauna, a garage, a deck, a balcony and fibre broadband. Heating: an air-to-water heat pump. Nearby: a food shop, a school and a swimming spot. Running costs about 40,833 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €600/m².
+
+https://realhunt.co/deal/se-grangarde-townhouse-86k-0483
 
 ### Stylish three-bedroom flat with a 2023 kitchen in central Eslöv
 
@@ -289,6 +713,38 @@ Built in 1926, this house has kept plenty of older Swedish character, with tall 
 
 https://realhunt.co/deal/DdAqg70oDDj
 
+### 1909 villa with a wood stove and a tiled stove in Örbyhus
+
+€121,086 · Örbyhus, Uppsala County, Sweden · 260 m² · RealHunt score 85 · added 2026-12-14
+
+A detached villa built in 1909 with 260 m² of living space on a 1,864 m² plot in Örbyhus, Uppsala County. 9 rooms. The listing mentions a wood stove, a tiled stove, a barn, an outbuilding, a deck and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a food shop, a train station and a bus stop. Running costs about 113,700 kr a year according to the seller. Asking 1,395,000 kr (about €121,086), about €466/m².
+
+https://realhunt.co/deal/se-orbyhus-villa-121k-1391
+
+### 1962 villa with an open fireplace and a garage in Arbrå
+
+€47,740 · Arbrå, Gävleborg, Sweden · 89 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1962 with 89 m² of living space plus 85 m² of secondary space on a 1,004 m² plot in Arbrå, Gävleborg. 3 rooms, 2 of them bedrooms. The listing mentions an open fireplace, a garage, a guest cottage, a deck, a balcony and a basement. Heating: district heating. Nearby: a food shop, a school and a bus stop. Running costs about 39,304 kr a year according to the seller. Asking 550,000 kr (about €47,740), about €536/m².
+
+https://realhunt.co/deal/se-arbra-villa-48k-9647
+
+### 1930 villa with a wood-fired range and a garage in Järnforsen
+
+€51,646 · Järnforsen, Kalmar County, Sweden · 85 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1930 with 85 m² of living space on a 1,226 m² plot in Järnforsen, Kalmar County. 4 rooms, 2 of them bedrooms. The listing mentions a wood-fired kitchen range, a garage, an outbuilding, a deck, a balcony and a basement. Heating: electric heaters. Running costs about 51,060 kr a year according to the seller. Asking 595,000 kr (about €51,646), about €608/m².
+
+https://realhunt.co/deal/se-jarnforsen-villa-52k-4837
+
+### House of 114 m² in Billingsfors
+
+€52,080 · Billingsfors, Västra Götaland, Sweden · 114 m² · RealHunt score 84 · added 2026-12-14
+
+A house with 114 m² of living space in Billingsfors, Västra Götaland. Asking 600,000 kr (about €52,080), about €457/m².
+
+https://realhunt.co/deal/se-billingsfors-house-52k-6447
+
 ### House on 7,600 m² with a new guest cabin
 
 €53,000 · Värmlandsnäs, Värmland, Sweden · RealHunt score 84 · added 2026-09-23
@@ -296,6 +752,22 @@ https://realhunt.co/deal/DdAqg70oDDj
 Set on nearly 7,600 m² of private land, this house offers peaceful surroundings, a spacious terrace, and a newly built guest cabin that’s perfect for visitors, hobbies, or a creative workspace.
 
 https://realhunt.co/deal/DbC0D4RoLzc
+
+### 1928 semi-detached house with a garage and a balcony in Åmål
+
+€56,420 · Åmål, Västra Götaland, Sweden · 93 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A semi-detached house built in 1928 with 93 m² of living space on a 729 m² plot in Åmål, Västra Götaland. 3 rooms, 2 of them bedrooms. The listing mentions a garage, a balcony and a basement. Heating: electric heaters. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 40,300 kr a year according to the seller. Asking 650,000 kr (about €56,420), about €607/m².
+
+https://realhunt.co/deal/se-amal-house-56k-8141
+
+### 1968 villa with a sauna and an open fireplace in Järnforsen
+
+€60,760 · Järnforsen, Kalmar County, Sweden · 102 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1968 with 102 m² of living space plus 102 m² of secondary space on a 1,145 m² plot in Järnforsen, Kalmar County. 6 rooms, 4 of them bedrooms. The listing mentions a sauna, an open fireplace, a garage, a carport, a deck and a balcony. Heating: a ground-source heat pump. Running costs about 29,475 kr a year according to the seller. Asking 700,000 kr (about €60,760), about €596/m².
+
+https://realhunt.co/deal/se-jarnforsen-villa-61k-5387
 
 ### Simple lakeside holiday cottage with extra sleeping cabins
 
@@ -305,6 +777,46 @@ Set near the lake Mellansjön and surrounded by forest, the property has a simpl
 
 https://realhunt.co/deal/DczrZZlCl9L
 
+### 1946 villa with a deck and fibre broadband in Hammarstrand
+
+€65,100 · Hammarstrand, Jämtland, Sweden · 105 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1946 with 105 m² of living space plus 60 m² of secondary space on a 1,085 m² plot in Hammarstrand, Jämtland. 6 rooms, 3 of them bedrooms. The listing mentions a deck and fibre broadband. Renovated roof according to the agent. Nearby: a school and a bus stop. Running costs about 51,756 kr a year according to the seller. Asking 750,000 kr (about €65,100), about €620/m².
+
+https://realhunt.co/deal/se-hammarstrand-villa-65k-8001
+
+### 1956 villa with an open fireplace and a garage in Skeppshult
+
+€67,270 · Skeppshult, Jönköping County, Sweden · 108 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1956 with 108 m² of living space plus 61 m² of secondary space on a 1,192 m² plot in Skeppshult, Jönköping County. 5 rooms, 4 of them bedrooms. The listing mentions an open fireplace, a garage, an outbuilding, a deck, a balcony and a basement. Heating: a ground-source heat pump. Nearby: a food shop and a bus stop. Running costs about 30,800 kr a year according to the seller. Asking 775,000 kr (about €67,270), about €623/m².
+
+https://realhunt.co/deal/se-skeppshult-villa-67k-3305
+
+### 1945 villa with an open fireplace and a garage in Stockamöllan
+
+€69,006 · Stockamöllan, Skåne, Sweden · 120 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1945 with 120 m² of living space plus 30 m² of secondary space on a 1,210 m² plot in Stockamöllan, Skåne. 5 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a garage, a carport, a balcony and a basement. The agent notes that parts of the house need renovation. Nearby: a bus stop. Running costs about 75,512 kr a year according to the seller. Asking 795,000 kr (about €69,006), about €575/m².
+
+https://realhunt.co/deal/se-stockamollan-villa-69k-0875
+
+### 1962 villa with a garage and a veranda in Forsheda
+
+€69,006 · Forsheda, Jönköping County, Sweden · 124 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1962 with 124 m² of living space plus 55 m² of secondary space on a 1,103 m² plot in Forsheda, Jönköping County. 5 rooms, 4 of them bedrooms. The listing mentions a garage and a veranda. Nearby: a food shop, a school and a bus stop. Running costs about 42,300 kr a year according to the seller. Asking 795,000 kr (about €69,006), about €556/m².
+
+https://realhunt.co/deal/se-forsheda-villa-69k-7470
+
+### 1932 villa with a wood-fired range and an outbuilding in Bollnäs
+
+€69,006 · Bollnäs, Gävleborg, Sweden · 113 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1932 with 113 m² of living space plus 45 m² of secondary space on a 2,350 m² plot in Bollnäs, Gävleborg. 4 rooms, 3 of them bedrooms. The listing mentions a wood-fired kitchen range, an outbuilding, a greenhouse, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Renovated bathroom according to the agent. The agent notes that parts of the house need renovation. Nearby: a school. Asking 795,000 kr (about €69,006), about €611/m².
+
+https://realhunt.co/deal/se-bollnas-villa-69k-4239
+
 ### Red wooden three-bedroom house with conservatory and greenhouse in Arbrå, Hälsingland
 
 €72,000 · Arbrå, Gävleborg · 108 m² · 3 bedrooms · RealHunt score 84 · added 2026-11-18
@@ -313,6 +825,54 @@ A classic red wooden house with white corners in a central, child-friendly part 
 
 https://realhunt.co/deal/se-arbra-red-wooden-house-conservatory-795k-sek
 
+### 1976 villa with an open fireplace and a glazed veranda in Björbo
+
+€73,780 · Björbo, Dalarna, Sweden · 102 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1976 with 102 m² of living space plus 167 m² of secondary space on a 804 m² plot in Björbo, Dalarna. 4 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a glazed veranda, a garage, a deck, a balcony and a basement. Heating: an air heat pump and electric heaters. Renovated kitchen according to the agent. Nearby: a food shop, a school and a swimming spot. Running costs about 57,600 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €723/m².
+
+https://realhunt.co/deal/se-bjorbo-villa-74k-3627
+
+### 1946 villa with a glazed veranda and a garage in Deje
+
+€73,780 · Deje, Värmland, Sweden · 100 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1946 with 100 m² of living space plus 100 m² of secondary space on a 1,552 m² plot in Deje, Värmland. 3 rooms, 2 of them bedrooms. The listing mentions a glazed veranda, a garage, a deck, a balcony, a basement and fruit trees. Heating: an air heat pump and electric heaters. Renovated kitchen according to the agent. Nearby: a swimming spot and a bus stop. Running costs about 43,500 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €738/m².
+
+https://realhunt.co/deal/se-deje-villa-74k-7726
+
+### 1972 villa with a sauna and an open fireplace in Dals Rostock
+
+€78,120 · Dals Rostock, Västra Götaland, Sweden · 115 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1972 with 115 m² of living space plus 115 m² of secondary space on a 1,035 m² plot in Dals Rostock, Västra Götaland. 5 rooms, 4 of them bedrooms. The listing mentions a sauna, an open fireplace, a wood stove, a garage, a balcony and a basement. Heating: pellets. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 56,422 kr a year according to the seller. Asking 900,000 kr (about €78,120), about €679/m².
+
+https://realhunt.co/deal/se-dals-rostock-villa-78k-7912
+
+### 1944 villa with an open fireplace and a double garage in Åmål
+
+€99,820 · Åmål, Västra Götaland, Sweden · 164 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1944 with 164 m² of living space plus 98 m² of secondary space on a 561 m² plot in Åmål, Västra Götaland. 6 rooms, 4 of them bedrooms. The listing mentions an open fireplace, a double garage, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 42,300 kr a year according to the seller. Asking 1,150,000 kr (about €99,820), about €609/m².
+
+https://realhunt.co/deal/se-amal-villa-100k-7584
+
+### 1909 villa with an open fireplace and a garage in Malung
+
+€104,160 · Malung, Dalarna, Sweden · 180 m² · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1909 with 180 m² of living space on a 1,935 m² plot in Malung, Dalarna. 6 rooms. The listing mentions an open fireplace, a garage and a deck. Heating: a ground-source heat pump. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 41,983 kr a year according to the seller. Asking 1,200,000 kr (about €104,160), about €579/m².
+
+https://realhunt.co/deal/se-malung-villa-104k-0425
+
+### 1930 villa with a wood-fired range and a balcony in Gustavsfors
+
+€104,160 · Gustavsfors, Västra Götaland, Sweden · 240 m² · 6 bedrooms · RealHunt score 84 · added 2026-12-14
+
+A detached villa built in 1930 with 240 m² of living space on a 3,723 m² plot in Gustavsfors, Västra Götaland. 9 rooms, 6 of them bedrooms. The listing mentions a wood-fired kitchen range and a balcony. Heating: an air heat pump. Nearby: a food shop and a school. Running costs about 27,600 kr a year according to the seller. Asking 1,200,000 kr (about €104,160), about €434/m².
+
+https://realhunt.co/deal/se-gustavsfors-villa-104k-8330
+
 ### Renovated 1920s villa with a glazed veranda and double garage in Lenhovda, Småland
 
 €178,900 · Lenhovda, Uppvidinge (Kronoberg) · 138 m² · 4 bedrooms · RealHunt score 84 · added 2026-11-21
@@ -320,6 +880,86 @@ https://realhunt.co/deal/se-arbra-red-wooden-house-conservatory-795k-sek
 Asking 2,000,000 SEK (about €178,900) for a 138 m² wooden villa from 1920 with a mansard roof, about €1,300 per m². The advert calls it renovated and ready to move into: in 2026 it got new insulation, part of a new floor structure and underfloor heating with new floors in the hall, kitchen and dining area. It has a ground-source heat pump from 2018, triple glazing, four bedrooms, two renovated shower rooms, a white kitchen, an open fireplace and a tiled stove. The 1,257 m² hedged garden has fruit trees, a deck, a large glazed veranda and an insulated 80 m² double garage. Running costs 39,344 SEK a year.
 
 https://realhunt.co/deal/se-lenhovda-renovated-1920s-villa-glazed-veranda-179k
+
+### 1850 villa with a sauna and an open fireplace in Hammarstrand
+
+€42,532 · Hammarstrand, Jämtland, Sweden · 61 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1850 with 61 m² of living space plus 20 m² of secondary space on a 4,361 m² plot in Hammarstrand, Jämtland. 3 rooms, 2 of them bedrooms. The listing mentions a sauna, an open fireplace, a wood-fired kitchen range, a garage, a balcony and a veranda. Heating: electric heaters. Nearby: a bus stop. Running costs about 9,455 kr a year according to the seller. Asking 490,000 kr (about €42,532), about €697/m².
+
+https://realhunt.co/deal/se-hammarstrand-villa-43k-9415
+
+### 1930 holiday house of 80 m² in 463879
+
+€47,740 · 463879, Dalarna, Sweden · 80 m² · RealHunt score 83 · added 2026-12-14
+
+A holiday house built in 1930 with 80 m² of living space on a 2,538 m² plot in 463879, Dalarna. Nearby: a swimming spot and a bus stop. Asking 550,000 kr (about €47,740), about €597/m².
+
+https://realhunt.co/deal/se-463879-house-48k-3879
+
+### 1950 villa with an open fireplace and a wood-fired range in Ambjörby
+
+€47,740 · Ambjörby, Värmland, Sweden · 63 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1950 with 63 m² of living space plus 49 m² of secondary space on a 4,920 m² plot in Ambjörby, Värmland. 5 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a wood-fired kitchen range, a glazed veranda, a garage, an outbuilding and a balcony. Heating: a ground-source heat pump. Running costs about 31,044 kr a year according to the seller. Asking 550,000 kr (about €47,740), about €758/m².
+
+https://realhunt.co/deal/se-ambjorby-villa-48k-1770
+
+### 1909 villa with a veranda in Fagersanna
+
+€51,646 · Fagersanna, Västra Götaland, Sweden · 90 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1909 with 90 m² of living space plus 10 m² of secondary space on a 4,701 m² plot in Fagersanna, Västra Götaland. 5 rooms, 3 of them bedrooms. The listing mentions a veranda. Heating: an air heat pump and electric heaters. Nearby: a bus stop. Running costs about 5,970 kr a year according to the seller. Asking 595,000 kr (about €51,646), about €574/m².
+
+https://realhunt.co/deal/se-fagersanna-villa-52k-1573
+
+### 1909 villa with an outbuilding in Venjan
+
+€56,420 · Venjan, Dalarna, Sweden · 89 m² · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1909 with 89 m² of living space on a 335 m² plot in Venjan, Dalarna. 4 rooms. The listing mentions an outbuilding. Heating: an air heat pump and electric heaters. Nearby: a swimming spot and a bus stop. Running costs about 22,594 kr a year according to the seller. Asking 650,000 kr (about €56,420), about €634/m².
+
+https://realhunt.co/deal/se-venjan-villa-56k-2112
+
+### 1929 villa with a garage and a balcony in Dals Långed
+
+€56,854 · Dals Långed, Västra Götaland, Sweden · 100 m² · 1 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1929 with 100 m² of living space plus 20 m² of secondary space on a 2,573 m² plot in Dals Långed, Västra Götaland. 3 rooms, 1 of them bedrooms. The listing mentions a garage, a deck, a balcony, a basement, fruit trees and fibre broadband. Heating: a wood boiler. The agent notes that parts of the house need renovation. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 36,800 kr a year according to the seller. Asking 655,000 kr (about €56,854), about €569/m².
+
+https://realhunt.co/deal/se-dals-langed-villa-57k-1097
+
+### 1969 villa with an open fireplace and a garage in Mörlunda
+
+€57,288 · Mörlunda, Kalmar County, Sweden · 90 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1969 with 90 m² of living space plus 85 m² of secondary space on a 910 m² plot in Mörlunda, Kalmar County. 5 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a garage, a deck, a balcony and a basement. Heating: pellets. Running costs about 52,435 kr a year according to the seller. Asking 660,000 kr (about €57,288), about €637/m².
+
+https://realhunt.co/deal/se-morlunda-villa-57k-7072
+
+### 1982 villa with a wood stove and a garage in Resele
+
+€60,326 · Resele, Västernorrland, Sweden · 104 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1982 with 104 m² of living space on a 1,869 m² plot in Resele, Västernorrland. 6 rooms, 4 of them bedrooms. The listing mentions a wood stove, a garage and solar panels. Heating: an air heat pump and electric heaters. The agent notes that parts of the house need renovation. Running costs about 39,422 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €580/m².
+
+https://realhunt.co/deal/se-resele-villa-60k-1388
+
+### 1942 villa with a garage in Kallinge
+
+€60,326 · Kallinge, Blekinge, Sweden · 89 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1942 with 89 m² of living space plus 45 m² of secondary space on a 1,333 m² plot in Kallinge, Blekinge. 3 rooms, 2 of them bedrooms. The listing mentions a garage, a basement and fibre broadband. Heating: an air heat pump. Nearby: a bus stop. Running costs about 36,350 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €678/m².
+
+https://realhunt.co/deal/se-kallinge-villa-60k-6092
+
+### 1948 villa with a glazed veranda and a garage in Silverdalen
+
+€60,760 · Silverdalen, Kalmar County, Sweden · 92 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1948 with 92 m² of living space plus 50 m² of secondary space on a 1,195 m² plot in Silverdalen, Kalmar County. 4 rooms, 2 of them bedrooms. The listing mentions a glazed veranda, a garage, a greenhouse, a deck, a balcony and a basement. Heating: pellets. Renovated bathroom according to the agent. Running costs about 55,975 kr a year according to the seller. Asking 700,000 kr (about €60,760), about €660/m².
+
+https://realhunt.co/deal/se-silverdalen-villa-61k-5464
 
 ### Sea-view cabin with swimming access and boat mooring
 
@@ -345,6 +985,110 @@ This 1927 country home sits among forest and open fields, with a sunny garden, a
 
 https://realhunt.co/deal/DdFnbsHiEFB
 
+### 1976 villa with a sauna and a garage in Gislaved
+
+€69,440 · Gislaved, Jönköping County, Sweden · 105 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1976 with 105 m² of living space plus 21 m² of secondary space on a 256 m² plot in Gislaved, Jönköping County. 4 rooms, 3 of them bedrooms. The listing mentions a sauna, a garage, a balcony and fibre broadband. Heating: an air heat pump. Nearby: a school and a bus stop. Running costs about 39,000 kr a year according to the seller. Asking 800,000 kr (about €69,440), about €661/m².
+
+https://realhunt.co/deal/se-gislaved-villa-69k-3295
+
+### 1971 villa with an open fireplace and a garage in Burseryd
+
+€73,780 · Burseryd, Jönköping County, Sweden · 102 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1971 with 102 m² of living space plus 112 m² of secondary space on a 1,338 m² plot in Burseryd, Jönköping County. 5 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a garage, a balcony and a basement. Heating: a ground-source heat pump. Renovated bathroom and roof according to the agent. The agent notes that parts of the house need renovation. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 34,800 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €723/m².
+
+https://realhunt.co/deal/se-burseryd-villa-74k-5888
+
+### 1970 villa with a sauna and a garage in Ljungsarp
+
+€77,686 · Ljungsarp, Västra Götaland, Sweden · 114 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1970 with 114 m² of living space plus 114 m² of secondary space on a 1,016 m² plot in Ljungsarp, Västra Götaland. 4 rooms, 2 of them bedrooms. The listing mentions a sauna, a garage, a deck, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Running costs about 45,972 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €681/m².
+
+https://realhunt.co/deal/se-ljungsarp-villa-78k-2160
+
+### 1880 villa with a basement in Billinge
+
+€77,686 · Billinge, Skåne, Sweden · 140 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1880 with 140 m² of living space plus 65 m² of secondary space on a 17,835 m² plot in Billinge, Skåne. 8 rooms, 4 of them bedrooms. The listing mentions a basement. The agent notes that parts of the house need renovation. Nearby: a bus stop. Running costs about 9,781 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €555/m².
+
+https://realhunt.co/deal/se-billinge-villa-78k-4603
+
+### 1945 villa with a garage and a balcony in Ambjörnarp
+
+€82,460 · Ambjörnarp, Västra Götaland, Sweden · 135 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1945 with 135 m² of living space plus 71 m² of secondary space on a 1,962 m² plot in Ambjörnarp, Västra Götaland. 5 rooms, 3 of them bedrooms. The listing mentions a garage, a deck, a balcony, a basement and fibre broadband. Heating: pellets. Nearby: a school. Running costs about 76,464 kr a year according to the seller. Asking 950,000 kr (about €82,460), about €611/m².
+
+https://realhunt.co/deal/se-ambjornarp-villa-82k-3453
+
+### 1962 villa with a pool and a sauna in Järnforsen
+
+€91,140 · Järnforsen, Kalmar County, Sweden · 147 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1962 with 147 m² of living space plus 160 m² of secondary space on a 1,330 m² plot in Järnforsen, Kalmar County. 6 rooms, 4 of them bedrooms. The listing mentions a pool, a sauna, an open fireplace, a glazed veranda, a double garage and a greenhouse. Heating: a ground-source heat pump. Running costs about 46,475 kr a year according to the seller. Asking 1,050,000 kr (about €91,140), about €620/m².
+
+https://realhunt.co/deal/se-jarnforsen-villa-91k-3891
+
+### 1956 villa with a garage and a balcony in Åmål
+
+€103,292 · Åmål, Västra Götaland, Sweden · 166 m² · 6 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1956 with 166 m² of living space plus 91 m² of secondary space on a 524 m² plot in Åmål, Västra Götaland. 8 rooms, 6 of them bedrooms. The listing mentions a garage, a balcony and a basement. Heating: a ground-source heat pump and pellets. Nearby: a food shop, a school and a swimming spot. Running costs about 36,000 kr a year according to the seller. Asking 1,190,000 kr (about €103,292), about €622/m².
+
+https://realhunt.co/deal/se-amal-villa-103k-8279
+
+### 1978 row house with a sauna and a balcony in Boxholm
+
+€112,406 · Boxholm, Östergötland, Sweden · 155 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A terraced house built in 1978 with 155 m² of living space plus 10 m² of secondary space on a 185 m² plot in Boxholm, Östergötland. 5 rooms, 3 of them bedrooms. The listing mentions a sauna, a deck, a balcony and fibre broadband. Heating: district heating. Renovated roof according to the agent. Nearby: a school, a swimming spot and a bus stop. Running costs about 46,419 kr a year according to the seller. Asking 1,295,000 kr (about €112,406), about €725/m².
+
+https://realhunt.co/deal/se-boxholm-townhouse-112k-2469
+
+### 1974 villa with a sauna and an open fireplace in Mörlunda
+
+€125,860 · Mörlunda, Kalmar County, Sweden · 172 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-14
+
+A detached villa built in 1974 with 172 m² of living space plus 109 m² of secondary space on a 1,579 m² plot in Mörlunda, Kalmar County. 7 rooms, 5 of them bedrooms. The listing mentions a sauna, an open fireplace, a glazed veranda, a garage, a deck and a balcony. Heating: a ground-source heat pump. Renovated kitchen according to the agent. Nearby: a school. Running costs about 50,175 kr a year according to the seller. Asking 1,450,000 kr (about €125,860), about €732/m².
+
+https://realhunt.co/deal/se-morlunda-villa-126k-5576
+
+### 1955 villa with a sauna and an open fireplace in Degerfors
+
+€60,326 · Degerfors, Örebro County, Sweden · 74 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A detached villa built in 1955 with 74 m² of living space plus 74 m² of secondary space on a 874 m² plot in Degerfors, Örebro County. 3 rooms, 2 of them bedrooms. The listing mentions a sauna, an open fireplace, a glazed veranda, a garage, a balcony and solar panels. Heating: a ground-source heat pump. Running costs about 43,935 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €815/m².
+
+https://realhunt.co/deal/se-degerfors-villa-60k-3389
+
+### 1958 row house with a sauna and a garage in Njutånger
+
+€64,666 · Njutånger, Gävleborg, Sweden · 103 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A terraced house built in 1958 with 103 m² of living space plus 50 m² of secondary space on a 273 m² plot in Njutånger, Gävleborg. 5 rooms, 4 of them bedrooms. The listing mentions a sauna, a garage, a balcony and fibre broadband. Heating: an air heat pump. Nearby: a bus stop. Running costs about 33,516 kr a year according to the seller. Asking 745,000 kr (about €64,666), about €628/m².
+
+https://realhunt.co/deal/se-njutanger-townhouse-65k-2923
+
+### 1958 villa with a garage and a balcony in Fengersfors
+
+€69,006 · Fengersfors, Västra Götaland, Sweden · 105 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A detached villa built in 1958 with 105 m² of living space plus 60 m² of secondary space on a 1,015 m² plot in Fengersfors, Västra Götaland. 5 rooms, 3 of them bedrooms. The listing mentions a garage, a deck, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Nearby: a swimming spot and a bus stop. Running costs about 35,400 kr a year according to the seller. Asking 795,000 kr (about €69,006), about €657/m².
+
+https://realhunt.co/deal/se-fengersfors-villa-69k-0549
+
+### 1965 villa with an open fireplace and a garage in Grängesberg
+
+€82,460 · Grängesberg, Dalarna, Sweden · 100 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A detached villa built in 1965 with 100 m² of living space plus 101 m² of secondary space on a 875 m² plot in Grängesberg, Dalarna. 4 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a garage, a balcony and a basement. Heating: an air heat pump and pellets. Renovated kitchen and roof according to the agent. Nearby: a food shop, a school and a bus stop. Running costs about 40,143 kr a year according to the seller. Asking 950,000 kr (about €82,460), about €825/m².
+
+https://realhunt.co/deal/se-grangesberg-villa-82k-9499
+
 ### Well-kept family home on a big plot
 
 €83,000 · Gunnarskog, Värmland, Sweden · RealHunt score 82 · added 2026-09-23
@@ -352,6 +1096,86 @@ https://realhunt.co/deal/DdFnbsHiEFB
 Sometimes it’s the practical homes that offer the biggest opportunity. Set on a spacious plot surrounded by the beautiful nature of Gunnarskog, this well-maintained home gives you room to settle into Swedish country life without taking on a long renovation project.
 
 https://realhunt.co/deal/Db91qMLIG7D
+
+### 1980 row house with a garage and a balcony in Valla
+
+€84,630 · Valla, Södermanland, Sweden · 122 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A terraced house built in 1980 with 122 m² of living space plus 15 m² of secondary space on a 160 m² plot in Valla, Södermanland. 4 rooms, 2 of them bedrooms. The listing mentions a garage, a balcony and fibre broadband. Heating: electric heaters. Nearby: a bus stop. Running costs about 39,260 kr a year according to the seller. Asking 975,000 kr (about €84,630), about €694/m².
+
+https://realhunt.co/deal/se-valla-townhouse-85k-4082
+
+### 1963 villa with an open fireplace and a garage in Mariannelund
+
+€86,366 · Mariannelund, Jönköping County, Sweden · 124 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A detached villa built in 1963 with 124 m² of living space plus 85 m² of secondary space on a 1,294 m² plot in Mariannelund, Jönköping County. 5 rooms, 4 of them bedrooms. The listing mentions an open fireplace, a garage, a greenhouse, a balcony, solar panels and a basement. Heating: pellets. Renovated bathroom according to the agent. Nearby: a swimming spot and a bus stop. Running costs about 57,830 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €696/m².
+
+https://realhunt.co/deal/se-mariannelund-villa-86k-1957
+
+### 1939 villa with a garage and a balcony in Anderstorp
+
+€95,480 · Anderstorp, Jönköping County, Sweden · 150 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A detached villa built in 1939 with 150 m² of living space plus 63 m² of secondary space on a 2,487 m² plot in Anderstorp, Jönköping County. 7 rooms, 4 of them bedrooms. The listing mentions a garage, a balcony, a basement and fibre broadband. Heating: district heating. Nearby: a bus stop. Running costs about 51,300 kr a year according to the seller. Asking 1,100,000 kr (about €95,480), about €637/m².
+
+https://realhunt.co/deal/se-anderstorp-villa-95k-3547
+
+### 1934 villa with a balcony in Vittsjö
+
+€99,820 · Vittsjö, Skåne, Sweden · 160 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A detached villa built in 1934 with 160 m² of living space plus 115 m² of secondary space on a 1,094 m² plot in Vittsjö, Skåne. 5 rooms, 3 of them bedrooms. The listing mentions a balcony and a basement. Heating: an air-to-water heat pump. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 47,500 kr a year according to the seller. Asking 1,150,000 kr (about €99,820), about €624/m².
+
+https://realhunt.co/deal/se-vittsjo-villa-100k-4389
+
+### 1944 villa with a sauna and an outbuilding in Smålandsstenar
+
+€121,086 · Smålandsstenar, Jönköping County, Sweden · 172 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A detached villa built in 1944 with 172 m² of living space plus 79 m² of secondary space on a 1,470 m² plot in Smålandsstenar, Jönköping County. 6 rooms, 4 of them bedrooms. The listing mentions a sauna, an outbuilding, a deck, a balcony, a basement and fibre broadband. Heating: pellets. Nearby: a food shop and a bus stop. Running costs about 53,800 kr a year according to the seller. Asking 1,395,000 kr (about €121,086), about €704/m².
+
+https://realhunt.co/deal/se-smalandsstenar-villa-121k-2235
+
+### 1926 villa with a garage in Åmål
+
+€45,570 · Åmål, Västra Götaland, Sweden · 60 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1926 with 60 m² of living space plus 33 m² of secondary space on a 660 m² plot in Åmål, Västra Götaland. 3 rooms, 2 of them bedrooms. The listing mentions a garage and a basement. Heating: an air heat pump. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 31,500 kr a year according to the seller. Asking 525,000 kr (about €45,570), about €760/m².
+
+https://realhunt.co/deal/se-amal-villa-46k-5907
+
+### 1945 villa with an outbuilding in Storuman
+
+€56,420 · Storuman, Västerbotten, Sweden · 75 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1945 with 75 m² of living space plus 50 m² of secondary space on a 2,974 m² plot in Storuman, Västerbotten. 3 rooms, 2 of them bedrooms. The listing mentions an outbuilding, a basement and fibre broadband. Heating: a wood boiler. Renovated bathroom according to the agent. Running costs about 50,800 kr a year according to the seller. Asking 650,000 kr (about €56,420), about €752/m².
+
+https://realhunt.co/deal/se-storuman-villa-56k-1119
+
+### 1947 villa with a carport and a balcony in Åmål
+
+€75,950 · Åmål, Västra Götaland, Sweden · 103 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1947 with 103 m² of living space plus 65 m² of secondary space on a 738 m² plot in Åmål, Västra Götaland. 5 rooms, 2 of them bedrooms. The listing mentions a carport, a deck, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Nearby: a food shop, a swimming spot and a train station. Running costs about 39,200 kr a year according to the seller. Asking 875,000 kr (about €75,950), about €737/m².
+
+https://realhunt.co/deal/se-amal-villa-76k-7581
+
+### 1964 villa with a garage and a balcony in Åseda
+
+€77,686 · Åseda, Kronoberg, Sweden · 114 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1964 with 114 m² of living space plus 114 m² of secondary space on a 1,312 m² plot in Åseda, Kronoberg. 6 rooms, 4 of them bedrooms. The listing mentions a garage, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. The agent notes that parts of the house need renovation. Nearby: a food shop, a school and a swimming spot. Running costs about 35,527 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €681/m².
+
+https://realhunt.co/deal/se-aseda-villa-78k-8456
+
+### 1936 villa with a garage and a balcony in Smedjebacken
+
+€78,120 · Smedjebacken, Dalarna, Sweden · 99 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1936 with 99 m² of living space plus 63 m² of secondary space on a 1,914 m² plot in Smedjebacken, Dalarna. 4 rooms, 2 of them bedrooms. The listing mentions a garage, a balcony, a basement, fruit trees and fibre broadband. Heating: an air heat pump and a wood boiler. Nearby: a swimming spot and a bus stop. Running costs about 28,764 kr a year according to the seller. Asking 900,000 kr (about €78,120), about €789/m².
+
+https://realhunt.co/deal/se-smedjebacken-villa-78k-1131
 
 ### House renovated since 2017, with big garages
 
@@ -361,6 +1185,198 @@ For anyone who needs serious space for cars, tools, or hands-on projects, this o
 
 https://realhunt.co/deal/Dbt-d51AaH3
 
+### 1936 villa with a garage and an outbuilding in Malung
+
+€82,460 · Malung, Dalarna, Sweden · 119 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1936 with 119 m² of living space on a 2,922 m² plot in Malung, Dalarna. 5 rooms, 3 of them bedrooms. The listing mentions a garage, an outbuilding and fibre broadband. Heating: a ground-source heat pump. Nearby: a food shop, a school and a bus stop. Asking 950,000 kr (about €82,460), about €693/m².
+
+https://realhunt.co/deal/se-malung-villa-82k-3393
+
+### 1956 villa with a double garage and an outbuilding in Alfta
+
+€86,366 · Alfta, Gävleborg, Sweden · 130 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1956 with 130 m² of living space on a 2,394 m² plot in Alfta, Gävleborg. 3 rooms, 2 of them bedrooms. The listing mentions a double garage, an outbuilding, a deck, a balcony and fibre broadband. Heating: a ground-source heat pump. Running costs about 36,174 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €664/m².
+
+https://realhunt.co/deal/se-alfta-villa-86k-6464
+
+### 1936 villa with a garage and a balcony in Gusum
+
+€86,366 · Gusum, Östergötland, Sweden · 116 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1936 with 116 m² of living space plus 27 m² of secondary space on a 892 m² plot in Gusum, Östergötland. 5 rooms, 3 of them bedrooms. The listing mentions a garage, a balcony, a veranda and a basement. Heating: an air-to-water heat pump and a wood boiler. Nearby: a school. Running costs about 31,965 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €745/m².
+
+https://realhunt.co/deal/se-gusum-villa-86k-0274
+
+### 1936 villa with a basement and fibre broadband in Lessebo
+
+€86,366 · Lessebo, Kronoberg, Sweden · 127 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1936 with 127 m² of living space plus 62 m² of secondary space on a 1,547 m² plot in Lessebo, Kronoberg. 5 rooms, 4 of them bedrooms. The listing mentions a basement and fibre broadband. Heating: a wood boiler. Nearby: a swimming spot and a bus stop. Running costs about 49,404 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €680/m².
+
+https://realhunt.co/deal/se-lessebo-villa-86k-7574
+
+### 1971 row house with a wood stove and a glazed veranda in Byske
+
+€86,366 · Byske, Västerbotten, Sweden · 102 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A terraced house built in 1971 with 102 m² of living space plus 35 m² of secondary space on a 453 m² plot in Byske, Västerbotten. 5 rooms, 3 of them bedrooms. The listing mentions a wood stove, a glazed veranda, a garage, a deck and a balcony. Heating: electric heaters. Renovated bathroom according to the agent. Nearby: a school. Running costs about 32,727 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €847/m².
+
+https://realhunt.co/deal/se-byske-townhouse-86k-0872
+
+### 1981 villa with a glazed veranda and a balcony in Grangärde
+
+€86,366 · Grangärde, Dalarna, Sweden · 117 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1981 with 117 m² of living space plus 50 m² of secondary space on a 1,121 m² plot in Grangärde, Dalarna. 5 rooms, 4 of them bedrooms. The listing mentions a glazed veranda, a deck, a balcony and fibre broadband. Heating: an air heat pump. Nearby: a food shop, a school and a swimming spot. Running costs about 42,409 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €738/m².
+
+https://realhunt.co/deal/se-grangarde-villa-86k-0053
+
+### 1909 villa with a carport and a balcony in Åmål
+
+€86,800 · Åmål, Västra Götaland, Sweden · 137 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1909 with 137 m² of living space plus 4 m² of secondary space on a 1,123 m² plot in Åmål, Västra Götaland. 4 rooms, 3 of them bedrooms. The listing mentions a carport, a deck, a balcony and a basement. Heating: an air heat pump and electric heaters. The agent notes that parts of the house need renovation. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 45,800 kr a year according to the seller. Asking 1,000,000 kr (about €86,800), about €634/m².
+
+https://realhunt.co/deal/se-amal-villa-87k-8319
+
+### 1967 villa with an open fireplace and a garage in Brålanda
+
+€91,140 · Brålanda, Västra Götaland, Sweden · 95 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1967 with 95 m² of living space plus 90 m² of secondary space on a 707 m² plot in Brålanda, Västra Götaland. 4 rooms, 5 of them bedrooms. The listing mentions an open fireplace, a garage, a deck, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Renovated bathroom according to the agent. Nearby: a food shop, a school and a bus stop. Running costs about 41,384 kr a year according to the seller. Asking 1,050,000 kr (about €91,140), about €959/m².
+
+https://realhunt.co/deal/se-bralanda-villa-91k-1115
+
+### 1975 villa with a glazed veranda and a garage in Björbo
+
+€91,140 · Björbo, Dalarna, Sweden · 115 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1975 with 115 m² of living space plus 5 m² of secondary space on a 1,250 m² plot in Björbo, Dalarna. 5 rooms, 3 of them bedrooms. The listing mentions a glazed veranda, a garage, a guest cottage and a balcony. Heating: an air heat pump. Renovated kitchen, bathroom and roof according to the agent. Nearby: a school. Running costs about 34,600 kr a year according to the seller. Asking 1,050,000 kr (about €91,140), about €793/m².
+
+https://realhunt.co/deal/se-bjorbo-villa-91k-9576
+
+### 1949 villa with a balcony in Kristinehamn
+
+€95,046 · Kristinehamn, Värmland, Sweden · 132 m² · 6 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1949 with 132 m² of living space plus 60 m² of secondary space on a 708 m² plot in Kristinehamn, Värmland. 7 rooms, 6 of them bedrooms. The listing mentions a deck, a balcony, a basement and fibre broadband. Heating: district heating and an air heat pump. Running costs about 57,815 kr a year according to the seller. Asking 1,095,000 kr (about €95,046), about €720/m².
+
+https://realhunt.co/deal/se-kristinehamn-villa-95k-6185
+
+### 1929 villa with a basement and fibre broadband in Vänersborg
+
+€99,820 · Vänersborg, Västra Götaland, Sweden · 140 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1929 with 140 m² of living space on a 1,648 m² plot in Vänersborg, Västra Götaland. 4 rooms, 2 of them bedrooms. The listing mentions a basement and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a food shop and a bus stop. Running costs about 34,480 kr a year according to the seller. Asking 1,150,000 kr (about €99,820), about €713/m².
+
+https://realhunt.co/deal/se-vanersborg-villa-100k-0722
+
+### 1977 villa with a garage in Valdemarsvik
+
+€103,726 · Valdemarsvik, Östergötland, Sweden · 151 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1977 with 151 m² of living space plus 27 m² of secondary space on a 964 m² plot in Valdemarsvik, Östergötland. 6 rooms, 4 of them bedrooms. The listing mentions a garage and fibre broadband. Heating: an air heat pump and electric heaters. Running costs about 30,500 kr a year according to the seller. Asking 1,195,000 kr (about €103,726), about €687/m².
+
+https://realhunt.co/deal/se-valdemarsvik-villa-104k-4188
+
+### 1937 villa with a balcony in Skelleftehamn
+
+€104,160 · Skelleftehamn, Västerbotten, Sweden · 130 m² · 6 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1937 with 130 m² of living space on a 1,246 m² plot in Skelleftehamn, Västerbotten. 7 rooms, 6 of them bedrooms. The listing mentions a deck, a balcony, a basement and fibre broadband. Renovated roof according to the agent. Nearby: a food shop. Running costs about 48,395 kr a year according to the seller. Asking 1,200,000 kr (about €104,160), about €801/m².
+
+https://realhunt.co/deal/se-skelleftehamn-villa-104k-4052
+
+### 1972 villa with a sauna and an open fireplace in Hova
+
+€104,160 · Hova, Västra Götaland, Sweden · 148 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1972 with 148 m² of living space plus 160 m² of secondary space on a 712 m² plot in Hova, Västra Götaland. 5 rooms, 4 of them bedrooms. The listing mentions a sauna, an open fireplace, a garage, a basement and fibre broadband. Heating: a ground-source heat pump. Nearby: a food shop and a bus stop. Asking 1,200,000 kr (about €104,160), about €704/m².
+
+https://realhunt.co/deal/se-hova-villa-104k-2792
+
+### 1931 villa with a pool and a garage in Flen
+
+€108,500 · Flen, Södermanland, Sweden · 121 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1931 with 121 m² of living space plus 29 m² of secondary space on a 1,200 m² plot in Flen, Södermanland. 5 rooms, 3 of them bedrooms. The listing mentions a pool, a garage, a deck, a balcony, a basement and fibre broadband. Heating: an air heat pump. Renovated bathroom according to the agent. Nearby: a school, a swimming spot and a bus stop. Running costs about 40,697 kr a year according to the seller. Asking 1,250,000 kr (about €108,500), about €897/m².
+
+https://realhunt.co/deal/se-flen-villa-108k-2666
+
+### 1947 villa with a garage and a carport in Dala-Floda
+
+€108,500 · Dala-Floda, Dalarna, Sweden · 140 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1947 with 140 m² of living space plus 75 m² of secondary space on a 3,480 m² plot in Dala-Floda, Dalarna. 4 rooms, 2 of them bedrooms. The listing mentions a garage, a carport and a basement. Heating: an air heat pump and pellets. Renovated bathroom and roof according to the agent. The agent notes that parts of the house need renovation. Nearby: a school. Running costs about 67,771 kr a year according to the seller. Asking 1,250,000 kr (about €108,500), about €775/m².
+
+https://realhunt.co/deal/se-dala-floda-villa-108k-4539
+
+### 1910 villa with lake views and a balcony in Sparreholm
+
+€112,406 · Sparreholm, Södermanland, Sweden · 120 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1910 with 120 m² of living space plus 141 m² of secondary space on a 2,175 m² plot in Sparreholm, Södermanland. 11 rooms, 2 of them bedrooms. The listing mentions views over the lake, a balcony and a basement. Heating: pellets. Nearby: a swimming spot and a bus stop. Running costs about 106,208 kr a year according to the seller. Asking 1,295,000 kr (about €112,406), about €937/m².
+
+https://realhunt.co/deal/se-sparreholm-villa-112k-6890
+
+### 1925 villa with a sauna and a carport in Charlottenberg
+
+€112,840 · Charlottenberg, Värmland, Sweden · 150 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1925 with 150 m² of living space on a 1,290 m² plot in Charlottenberg, Värmland. 5 rooms, 4 of them bedrooms. The listing mentions a sauna, a carport, a balcony, a basement and fibre broadband. Heating: an air heat pump. Nearby: a food shop and a bus stop. Asking 1,300,000 kr (about €112,840), about €752/m².
+
+https://realhunt.co/deal/se-charlottenberg-villa-113k-4507
+
+### 1890 villa with a tiled stove and a wood-fired range in Gnarp
+
+€118,482 · Gnarp, Gävleborg, Sweden · 170 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1890 with 170 m² of living space on a 1,442 m² plot in Gnarp, Gävleborg. 5 rooms, 4 of them bedrooms. The listing mentions a tiled stove, a wood-fired kitchen range, a deck, a balcony, a veranda and a basement. Heating: an air heat pump and pellets. Running costs about 56,370 kr a year according to the seller. Asking 1,365,000 kr (about €118,482), about €697/m².
+
+https://realhunt.co/deal/se-gnarp-villa-118k-4763
+
+### 1978 villa with lake views and a sauna in Åmål
+
+€119,350 · Åmål, Västra Götaland, Sweden · 127 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1978 with 127 m² of living space plus 168 m² of secondary space on a 1,088 m² plot in Åmål, Västra Götaland. 5 rooms, 3 of them bedrooms. The listing mentions views over the lake, a sauna, an open fireplace, a garage, a deck and a balcony. Heating: pellets. Nearby: a bus stop. Running costs about 43,000 kr a year according to the seller. Asking 1,375,000 kr (about €119,350), about €940/m².
+
+https://realhunt.co/deal/se-amal-villa-119k-1587
+
+### 1950 villa with a double garage and a balcony in Vallsta
+
+€121,086 · Vallsta, Gävleborg, Sweden · 200 m² · 6 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A detached villa built in 1950 with 200 m² of living space plus 113 m² of secondary space on a 1,120 m² plot in Vallsta, Gävleborg. 8 rooms, 6 of them bedrooms. The listing mentions a double garage, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Nearby: a swimming spot and a bus stop. Asking 1,395,000 kr (about €121,086), about €605/m².
+
+https://realhunt.co/deal/se-vallsta-villa-121k-5773
+
+### 1981 holiday house with a sauna in Kopparberg
+
+€51,212 · Kopparberg, Örebro County, Sweden · 61 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A holiday house built in 1981 with 61 m² of living space on a 1,930 m² plot in Kopparberg, Örebro County. 4 rooms, 3 of them bedrooms. The listing mentions a sauna and fibre broadband. Heating: oil. Nearby: a swimming spot and a bus stop. Running costs about 26,721 kr a year according to the seller. Asking 590,000 kr (about €51,212), about €840/m².
+
+https://realhunt.co/deal/se-kopparberg-house-51k-2815
+
+### 1974 villa with a garage and a balcony in Bengtsfors
+
+€60,326 · Bengtsfors, Västra Götaland, Sweden · 81 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1974 with 81 m² of living space on a 958 m² plot in Bengtsfors, Västra Götaland. 4 rooms, 2 of them bedrooms. The listing mentions a garage, a deck, a balcony and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 40,370 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €745/m².
+
+https://realhunt.co/deal/se-bengtsfors-villa-60k-9246
+
+### 1952 villa with a balcony and ground-source heating in Ydre
+
+€65,100 · Ydre, Östergötland, Sweden · 69 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1952 with 69 m² of living space plus 67 m² of secondary space on a 1,597 m² plot in Ydre, Östergötland. 3 rooms, 2 of them bedrooms. The listing mentions a deck, a balcony and a basement. Heating: a ground-source heat pump. Renovated kitchen according to the agent. Nearby: a bus stop. Asking 750,000 kr (about €65,100), about €943/m².
+
+https://realhunt.co/deal/se-ydre-villa-65k-2015
+
 ### Woodland summer cabin with guesthouse and swimming lakes nearby
 
 €71,000 · Vivljunga, Kronoberg, Sweden · 2 bedrooms · RealHunt score 80 · added 2026-09-23
@@ -368,6 +1384,46 @@ https://realhunt.co/deal/Dbt-d51AaH3
 A summer cabin in the woods at Vivljunga, Kronoberg, Sweden, with a separate guesthouse, two bedrooms and lakes for swimming nearby. Asking about €71,000.
 
 https://realhunt.co/deal/DdSVb-ainBZ
+
+### 1909 villa with a carport and a guest cottage in Åmål
+
+€71,610 · Åmål, Västra Götaland, Sweden · 96 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1909 with 96 m² of living space in Åmål, Västra Götaland. 5 rooms, 4 of them bedrooms. The listing mentions a carport, a guest cottage, a deck, a balcony and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a food shop, a swimming spot and a train station. Running costs about 42,100 kr a year according to the seller. Asking 825,000 kr (about €71,610), about €746/m².
+
+https://realhunt.co/deal/se-amal-villa-72k-6676
+
+### 1958 villa with a double garage and ground-source heating in Karlskoga
+
+€73,780 · Karlskoga, Örebro County, Sweden · 88 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1958 with 88 m² of living space plus 97 m² of secondary space on a 735 m² plot in Karlskoga, Örebro County. 3 rooms, 2 of them bedrooms. The listing mentions a double garage and a basement. Heating: a ground-source heat pump. Running costs about 46,551 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €838/m².
+
+https://realhunt.co/deal/se-karlskoga-villa-74k-6461
+
+### 1992 row house with a balcony in Blidsberg
+
+€73,780 · Blidsberg, Västra Götaland, Sweden · 97 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A terraced house built in 1992 with 97 m² of living space plus 8 m² of secondary space on a 357 m² plot in Blidsberg, Västra Götaland. 4 rooms, 3 of them bedrooms. The listing mentions a deck, a balcony and fibre broadband. Nearby: a swimming spot and a bus stop. Running costs about 37,409 kr a year according to the seller. Asking 850,000 kr (about €73,780), about €761/m².
+
+https://realhunt.co/deal/se-blidsberg-townhouse-74k-8203
+
+### 1981 villa with a garage in Hova
+
+€77,686 · Hova, Västra Götaland, Sweden · 105 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1981 with 105 m² of living space plus 1 m² of secondary space on a 881 m² plot in Hova, Västra Götaland. 4 rooms, 3 of them bedrooms. The listing mentions a garage and fibre broadband. Nearby: a school and a bus stop. Running costs about 40,592 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €740/m².
+
+https://realhunt.co/deal/se-hova-villa-78k-6542
+
+### 2024 house with a garage and a balcony in Höganäs
+
+€78,120 · Höganäs, Skåne, Sweden · 97 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A house built in 2024 with 97 m² of living space on a 1,197 m² plot in Höganäs, Skåne. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a deck, a balcony and fibre broadband. Running costs about 2,780 kr a year according to the seller. Asking 900,000 kr (about €78,120), about €805/m².
+
+https://realhunt.co/deal/se-hoganas-house-78k-7453
 
 ### Three-bedroom home with sauna, guest cabin, two heated garages and a 2025 sunroom
 
@@ -377,6 +1433,22 @@ A single-storey home with a practical layout: three bedrooms, two terraces and a
 
 https://realhunt.co/deal/DdC7bBTgSg1
 
+### 1934 villa with a garage and a balcony in Götene
+
+€82,460 · Götene, Västra Götaland, Sweden · 109 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1934 with 109 m² of living space plus 64 m² of secondary space on a 1,275 m² plot in Götene, Västra Götaland. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a deck, a balcony, a basement and fibre broadband. Heating: district heating. Nearby: a school. Running costs about 64,500 kr a year according to the seller. Asking 950,000 kr (about €82,460), about €757/m².
+
+https://realhunt.co/deal/se-gotene-villa-82k-7348
+
+### 1960 villa with ground-source heating in Edsvalla
+
+€82,460 · Edsvalla, Värmland, Sweden · 87 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1960 with 87 m² of living space plus 87 m² of secondary space on a 1,120 m² plot in Edsvalla, Värmland. 4 rooms, 3 of them bedrooms. The listing mentions a deck and a basement. Heating: a ground-source heat pump. Renovated kitchen and bathroom according to the agent. Nearby: a food shop and a bus stop. Running costs about 33,066 kr a year according to the seller. Asking 950,000 kr (about €82,460), about €948/m².
+
+https://realhunt.co/deal/se-edsvalla-villa-82k-6115
+
 ### Country home with fruit trees, a barn and a stable
 
 €85,000 · Dalskog, Dalsland, Sweden · RealHunt score 80 · added 2026-09-23
@@ -385,6 +1457,46 @@ If you’ve been looking for a Swedish country home with room to dream, this one
 
 https://realhunt.co/deal/Da4VmKMoP1y
 
+### 1939 villa with a wood stove and a double garage in Hjo
+
+€86,366 · Hjo, Västra Götaland, Sweden · 85 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1939 with 85 m² of living space plus 50 m² of secondary space on a 736 m² plot in Hjo, Västra Götaland. 4 rooms, 2 of them bedrooms. The listing mentions a wood stove, a double garage, a balcony, a basement, fruit trees and fibre broadband. Heating: an air-to-water heat pump and an air heat pump. Renovated bathroom according to the agent. Running costs about 31,220 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €1,016/m².
+
+https://realhunt.co/deal/se-hjo-villa-86k-5963
+
+### 1963 villa with an open fireplace and a garage in Storuman
+
+€86,366 · Storuman, Västerbotten, Sweden · 86 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1963 with 86 m² of living space plus 84 m² of secondary space on a 1,628 m² plot in Storuman, Västerbotten. 3 rooms, 2 of them bedrooms. The listing mentions an open fireplace, a garage, a carport, an outbuilding, a balcony and a veranda. Heating: a ground-source heat pump and an air heat pump. Renovated bathroom according to the agent. Running costs about 34,888 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €1,004/m².
+
+https://realhunt.co/deal/se-storuman-villa-86k-0336
+
+### 1963 villa with an open fireplace and a garage in Grängesberg
+
+€86,366 · Grängesberg, Dalarna, Sweden · 83 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1963 with 83 m² of living space plus 83 m² of secondary space on a 809 m² plot in Grängesberg, Dalarna. 4 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a garage, a deck, a balcony, a basement and fibre broadband. Heating: a ground-source heat pump. Renovated kitchen, bathroom and roof according to the agent. Nearby: a school and a bus stop. Running costs about 36,243 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €1,041/m².
+
+https://realhunt.co/deal/se-grangesberg-villa-86k-5897
+
+### 1938 villa with lake views and a garage in Ludvika
+
+€86,366 · Ludvika, Dalarna, Sweden · 70 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1938 with 70 m² of living space plus 68 m² of secondary space on a 750 m² plot in Ludvika, Dalarna. 3 rooms, 2 of them bedrooms. The listing mentions views over the lake, a garage, a balcony, a basement and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a school, a swimming spot and a bus stop. Running costs about 37,273 kr a year according to the seller. Asking 995,000 kr (about €86,366), about €1,234/m².
+
+https://realhunt.co/deal/se-ludvika-villa-86k-9149
+
+### 1981 villa with an open fireplace and a garage in Hudiksvall
+
+€86,800 · Hudiksvall, Gävleborg, Sweden · 129 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1981 with 129 m² of living space plus 12 m² of secondary space on a 1,863 m² plot in Hudiksvall, Gävleborg. 4 rooms, 3 of them bedrooms. The listing mentions an open fireplace, a garage and fibre broadband. Heating: a ground-source heat pump and a wood boiler. Nearby: a bus stop. Running costs about 30,995 kr a year according to the seller. Asking 1,000,000 kr (about €86,800), about €673/m².
+
+https://realhunt.co/deal/se-hudiksvall-villa-87k-5758
+
 ### 5-bed 1929 house a short walk from Lake Lelång
 
 €90,000 · Gunnarbyn, Värmland, Sweden · 5 bedrooms · RealHunt score 80 · added 2026-09-23
@@ -392,6 +1504,54 @@ https://realhunt.co/deal/Da4VmKMoP1y
 If you want space, this one has plenty of it. Built in 1929, the house has five bedrooms and sits on a private 4,631 m² plot surrounded by nature, with Lake Lelång just a short walk away for swimming and fishing.
 
 https://realhunt.co/deal/DdXqydSo-Hu
+
+### 1976 villa with a sauna and a double garage in Kåbdalis
+
+€94,612 · Kåbdalis, Norrbotten, Sweden · 117 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1976 with 117 m² of living space on a 964 m² plot in Kåbdalis, Norrbotten. 5 rooms, 3 of them bedrooms. The listing mentions a sauna and a double garage. Heating: an air heat pump. Renovated kitchen according to the agent. Nearby: a bus stop. Running costs about 63,243 kr a year according to the seller. Asking 1,090,000 kr (about €94,612), about €809/m².
+
+https://realhunt.co/deal/se-kabdalis-villa-95k-4700
+
+### 1977 villa with a garage and a balcony in Billingsfors
+
+€95,046 · Billingsfors, Västra Götaland, Sweden · 131 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1977 with 131 m² of living space plus 5 m² of secondary space on a 998 m² plot in Billingsfors, Västra Götaland. 6 rooms, 4 of them bedrooms. The listing mentions a garage, a deck, a balcony, a veranda, fruit trees and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 23,857 kr a year according to the seller. Asking 1,095,000 kr (about €95,046), about €726/m².
+
+https://realhunt.co/deal/se-billingsfors-villa-95k-1967
+
+### 1909 holiday house with a garage and an outbuilding in Norberg
+
+€101,990 · Norberg, Västmanland, Sweden · 130 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A holiday house built in 1909 with 130 m² of living space plus 9 m² of secondary space on a 1,044 m² plot in Norberg, Västmanland. 5 rooms, 3 of them bedrooms. The listing mentions a garage, an outbuilding, a deck, a balcony and a basement. Nearby: a food shop and a bus stop. Running costs about 53,040 kr a year according to the seller. Asking 1,175,000 kr (about €101,990), about €785/m².
+
+https://realhunt.co/deal/se-norberg-house-102k-2257
+
+### 1974 villa with a garage in Pålsboda
+
+€103,726 · Pålsboda, Örebro County, Sweden · 138 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1974 with 138 m² of living space on a 840 m² plot in Pålsboda, Örebro County. 4 rooms, 3 of them bedrooms. The listing mentions a garage and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a school. Running costs about 41,598 kr a year according to the seller. Asking 1,195,000 kr (about €103,726), about €752/m².
+
+https://realhunt.co/deal/se-palsboda-villa-104k-4473
+
+### 1961 villa with an open fireplace and a garage in Hillerstorp
+
+€121,520 · Hillerstorp, Jönköping County, Sweden · 150 m² · 5 bedrooms · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1961 with 150 m² of living space plus 10 m² of secondary space on a 857 m² plot in Hillerstorp, Jönköping County. 8 rooms, 5 of them bedrooms. The listing mentions an open fireplace, a garage and a balcony. Running costs about 69,500 kr a year according to the seller. Asking 1,400,000 kr (about €121,520), about €810/m².
+
+https://realhunt.co/deal/se-hillerstorp-villa-122k-4682
+
+### 1990 villa with a garage in Lessebo
+
+€121,520 · Lessebo, Kronoberg, Sweden · 159 m² · RealHunt score 80 · added 2026-12-14
+
+A detached villa built in 1990 with 159 m² of living space on a 672 m² plot in Lessebo, Kronoberg. The listing mentions a garage. Nearby: a swimming spot and a bus stop. Asking 1,400,000 kr (about €121,520), about €764/m².
+
+https://realhunt.co/deal/se-lessebo-villa-122k-2673
 
 ### Family house on a green riverside plot
 

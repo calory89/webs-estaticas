@@ -1,6 +1,6 @@
 # Casas baratas en Alemania: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 18 casas en venta en Alemania, revisadas una a una por una persona. En Alemania, el precio de salida mediano de esas 18 casas es de 55.000 € (1.078 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 40.000 € y la más cara, 199.000 €. Los impuestos y gastos de compra suman alrededor del 5–8,5% del precio de una casa en Alemania (cifras de 2026).
+A 14 de diciembre de 2026, RealHunt publica 20 casas en venta en Alemania, revisadas una a una por una persona. En Alemania, el precio de salida mediano de esas 20 casas es de 55.000 € (1.053 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 40.000 € y la más cara, 219.000 €. Los impuestos y gastos de compra suman alrededor del 5–8,5% del precio de una casa en Alemania (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/germany · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/germany.json · PDF: https://realhunt.co/data/countries/germany.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/germany.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 18 |
+| Casas en RealHunt | 20 |
 | Precio de salida mediano | 55.000 € |
-| Precio mediano por m² | 1.078 € (18 casas de superficie conocida) |
-| Superficie mediana | 54 m² |
-| La más barata y la más cara | 40.000 € · 199.000 € |
+| Precio mediano por m² | 1.053 € (20 casas de superficie conocida) |
+| Superficie mediana | 56 m² |
+| La más barata y la más cara | 40.000 € · 219.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 80 |
 | Impuestos y gastos de compra | 5–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones para que los extranjeros compren propiedades en Alemania, aunque los compradores no comunitarios normalmente necesitan un depósito mayor para obtener un préstamo. |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/germany
 
-## Las 18 casas, de mejor a peor nota
+## Las 20 casas, de mejor a peor nota
 
 ### Ático soleado con balcón por 40.000 € en Chemnitz
 
@@ -113,6 +113,14 @@ https://realhunt.co/es/deal/de-chemnitz-45k-168857
 
 https://realhunt.co/es/deal/de-chemnitz-55k-650355
 
+### Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado Superior
+
+219.000 € · Waidhaus, Upper Palatinate · 315 m² · nota RealHunt 81 · añadida el 2026-12-14
+
+Una casa de 315 m² con 10 habitaciones en una parcela de 906 m² en la histórica villa de mercado de Waidhaus, en las colinas onduladas del Bosque Palatino Superior en la frontera checa. Las fotos muestran un techo cubierto con paneles solares, un gran jardín y una casa de jardín. Se pide €219.000, aproximadamente €695/m².
+
+https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k
+
 ### Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión
 
 40.000 € · Sonnenberg, Chemnitz · 41 m² · nota RealHunt 80 · añadida el 2026-10-13
@@ -120,6 +128,14 @@ https://realhunt.co/es/deal/de-chemnitz-55k-650355
 40,8 m² en la 2ª planta de un edificio de 1998 en Sonnenberg, de particular y sin comisión: estancia luminosa con tres ventanas en distintas orientaciones, cocina, baño alicatado, tarima y calefacción central de gas. Tiendas y colegios al lado. Precio 40.000 €. unos 980 €/m².
 
 https://realhunt.co/es/deal/de-chemnitz-40k-587336
+
+### Casa de entramado de madera de 1880 con 190 m² en la Rhön
+
+87.000 € · Mehmels, Rhön · 190 m² · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa de entramado de madera en pie desde 1880 en Mehmels, en la Vorderrhön, con aproximadamente 190 m² de espacio habitable en dos plantas, seis habitaciones y una parcela de 605 m². Necesita renovación, con calefacción de fuel en funcionamiento. Las fotos muestran un pueblo bonito y campos abiertos. Se pide €87.000, aproximadamente €458/m².
+
+https://realhunt.co/es/deal/de-mehmels-house-87k-q0si
 
 ### Estudio reformado con balcón grande y ascensor en Krefeld
 

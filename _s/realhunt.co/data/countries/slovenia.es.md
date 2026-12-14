@@ -1,6 +1,6 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 12 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 12 casas es de 118.000 € (915 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
+A 14 de diciembre de 2026, RealHunt publica 14 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 14 casas es de 112.000 € (915 € por m², calculado con las 14 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 12 |
-| Precio de salida mediano | 118.000 € |
-| Precio mediano por m² | 915 € (12 casas de superficie conocida) |
-| Superficie mediana | 153 m² |
+| Casas en RealHunt | 14 |
+| Precio de salida mediano | 112.000 € |
+| Precio mediano por m² | 915 € (14 casas de superficie conocida) |
+| Superficie mediana | 144 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 90 |
+| Nota RealHunt mediana (de 70 a 98) | 89 |
 | ¿Puede comprar un extranjero? | Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados Unidos, el Reino Unido y Canadá), que compran como los eslovenos. Los ciudadanos de los países candidatos a la UE (Macedonia del Norte, Serbia, Montenegro, Albania, Ucrania, Moldavia, Bosnia y Herzegovina y Georgia) necesitan antes una resolución que confirme la reciprocidad, y los de los demás países, como China y Rusia, no pueden comprar, solo heredar cuando hay reciprocidad. |
 | Impuesto anual sobre la vivienda | Quien usa directamente la vivienda, normalmente el propietario, paga una tasa anual por el uso del suelo urbano (nadomestilo za uporabo stavbnega zemljišča, NUSZ), que fija la ordenanza de cada municipio y que la administración tributaria (FURS) liquida una vez al año; los propietarios de casas de vacaciones pagan además el impuesto sobre el patrimonio (davek od premoženja). |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
@@ -32,7 +32,7 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 12 casas, de mejor a peor nota
+## Las 14 casas, de mejor a peor nota
 
 ### Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč
 
@@ -105,6 +105,22 @@ https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-
 Una casa de fin de semana de 206 m² en una parcela de 430 m² en Hotavlje cerca de Gorenja Vas, con un granero de madera independiente. Las fotos muestran una bonita casa revestida de madera en una ladera soleada y verde rodeada de bosque, con cocina y dormitorios amueblados. Pidiendo €112.000, aproximadamente €544/m².
 
 https://realhunt.co/es/deal/si-hotavlje-house-112k-12e8
+
+### Casa familiar con jardín en Jagršče, cerca de Cerkno
+
+81.000 € · Jagršče, Cerkno · 144 m² · nota RealHunt 83 · añadida el 2026-12-14
+
+Una casa de 144 m² en una parcela de 422 m² en Jagršče cerca de Cerkno, con cocina, sala de estar y cuarto extra en la planta baja y tres habitaciones más un espacio abierto en la planta alta, jardín delantero y pequeño almacén detrás. Necesita renovación. Las fotos muestran una casa clásica en una tranquila calle de montaña. Precio solicitado €81.000, aproximadamente €562/m².
+
+https://realhunt.co/es/deal/si-jagrsce-house-81k-p0zc
+
+### Vivienda de 101 m² con patio cubierto en Koritnica, cerca de Tolmin
+
+105.000 € · Koritnica, Tolmin · 101 m² · nota RealHunt 82 · añadida el 2026-12-14
+
+Una vivienda de 101 m² establecida como propiedad independiente en una casa adosada en un lugar tranquilo en Koritnica cerca de Tolmin, con patio cubierto y cobertizo de jardín en una parcela bien mantenida de 187 m². Las fotos muestran una casa amarilla bajo montañas verdes. Precio solicitado €105.000, aproximadamente €1.040/m².
+
+https://realhunt.co/es/deal/si-koritnica-apartment-105k-ymvo
 
 ### Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, Goričko
 

@@ -34,9 +34,9 @@ Tax on rental income: Non-resident landlords pay UK income tax on rent at 20%, 4
 - [€95,449 · Two-bedroom house with garden and off-street parking in Wingate, County Durham](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k) · Wingate, County Durham · score 86 · 91 m² · 2 bed
 - [€198,400 · Refurbished period townhouse with a double garage in Lack village, County Fermanagh](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k) · Lack, County Fermanagh, Northern Ireland · score 83 · 107 m² · 3 bed
 - [€126,500 · Furnished two-bedroom house with Moray Firth sea views in the harbour town of Macduff](https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k) · Macduff, Aberdeenshire · score 83 · 70 m² · 2 bed
-- [€161,000 · Well-kept three-bed semi-detached house with solar panels in Enniskillen, Fermanagh](https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k) · Enniskillen, County Fermanagh (Northern Ireland) · score 83 · 107 m² · 3 bed
+- [€71,664 · 2-bedroom terraced house with a loft in Peterlee](https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb) · Peterlee, Durham · score 83 · 88 m² · 2 bed
 
-[All 8 homes in the United Kingdom](https://realhunt.co/homes/united-kingdom)
+[All 9 homes in the United Kingdom](https://realhunt.co/homes/united-kingdom)
 
 [Costs, taxes and sources for United Kingdom](https://realhunt.co/costs/united-kingdom) · [Buying-cost calculator for United Kingdom](https://realhunt.co/buying-costs/united-kingdom) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,12 +44,12 @@ Tax on rental income: Non-resident landlords pay UK income tax on rent at 20%, 4
 
 - [United Kingdom vs Denmark](https://realhunt.co/countries/denmark-vs-united-kingdom)
 - [United Kingdom vs France](https://realhunt.co/countries/france-vs-united-kingdom)
+- [United Kingdom vs Sweden](https://realhunt.co/countries/sweden-vs-united-kingdom)
 - [United Kingdom vs United States](https://realhunt.co/countries/united-kingdom-vs-united-states)
 - [United Kingdom vs Spain](https://realhunt.co/countries/spain-vs-united-kingdom)
 - [United Kingdom vs Italy](https://realhunt.co/countries/italy-vs-united-kingdom)
 - [United Kingdom vs Greece](https://realhunt.co/countries/greece-vs-united-kingdom)
 - [United Kingdom vs Poland](https://realhunt.co/countries/poland-vs-united-kingdom)
-- [United Kingdom vs Sweden](https://realhunt.co/countries/sweden-vs-united-kingdom)
 
 ### Sources
 

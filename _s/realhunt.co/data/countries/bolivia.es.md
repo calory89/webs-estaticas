@@ -1,6 +1,6 @@
 # Casas baratas en Bolivia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 18 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 18 casas es de 63.698 € (314 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 39.811 € y la más cara, 92.115 €.
+A 14 de diciembre de 2026, RealHunt publica 20 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 20 casas es de 61.309 € (314 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 39.811 € y la más cara, 92.115 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bolivia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 18 |
-| Precio de salida mediano | 63.698 € |
-| Precio mediano por m² | 314 € (16 casas de superficie conocida) |
+| Casas en RealHunt | 20 |
+| Precio de salida mediano | 61.309 € |
+| Precio mediano por m² | 314 € (18 casas de superficie conocida) |
 | Superficie mediana | 205 m² |
 | La más barata y la más cara | 39.811 € · 92.115 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
 
-## Las 18 casas, de mejor a peor nota
+## Las 20 casas, de mejor a peor nota
 
 ### Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz
 
@@ -162,3 +162,19 @@ https://realhunt.co/es/deal/bo-zona-sur-house-66k-9755
 Una casa de dos plantas en Condominio Mirador de Aqualand en km 14 al norte, con 250 m² construidos en un terreno de 240 m², 3 dormitorios (1 en suite), un estudio, una cocina, sala-comedor y una galería con asador, y acceso al club del condominio. Las fotos muestran un jardín trasero con césped. Pidiendo US$77,400 (aproximadamente €71,660), aproximadamente €287/m².
 
 https://realhunt.co/es/deal/bo-mirador-de-aqualand-house-72k-7395
+
+### Casa de dos plantas con 4 dormitorios y terraza cubierta en la carretera a Cotoca
+
+61.309 € · Cotoca road km 9, Santa Cruz · 220 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una casa de dos plantas con 4 dormitorios y acceso desde 2 calles en el km 9 de la carretera a Cotoca, 220 m² construidos en una parcela de 214 m², con terraza cubierta, un dormitorio en suite, un dormitorio con balcón, una gran sala de estar-comedor y un estudio. Las fotos muestran habitaciones cálidas y bien mantenidas. Precio solicitado US$66.220 (aproximadamente €61.309), aproximadamente €279/m².
+
+https://realhunt.co/es/deal/bo-cotoca-road-km-9-house-61k-6751
+
+### Casa de 3 dormitorios con baño en suite y gran patio trasero en Pampa de la Isla, Santa Cruz
+
+50.663 € · Av. Montecristo, Pampa de la Isla, Santa Cruz de la Sierra · 93 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-14
+
+Una casa de una sola planta de aproximadamente 93 m² en una parcela de 320 m² en Av. Montecristo. 3 dormitorios (uno en suite), 2 baños completos, sala y comedor, cocina, una galería, zona de lavandería, estacionamiento y un gran patio trasero. Se pide US$55.000 (aproximadamente €50.663, €545/m²).
+
+https://realhunt.co/es/deal/bo-av-montecristo-house-51k-7499

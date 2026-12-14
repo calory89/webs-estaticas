@@ -36,7 +36,7 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [€27,127 · Red-brick village house on a 3,900 m² plot near Namysłów](https://realhunt.co/deal/pl-wilkow-house-27k-asfc) · Wilków, Namysłów · score 93 · 200 m²
 - [€36,351 · 280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte) · Koziegłowy, Silesia · score 93 · 280 m²
 
-[All 62 homes in Poland](https://realhunt.co/homes/poland)
+[All 63 homes in Poland](https://realhunt.co/homes/poland)
 
 [Costs, taxes and sources for Poland](https://realhunt.co/costs/poland) · [Buying-cost calculator for Poland](https://realhunt.co/buying-costs/poland) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,12 +44,12 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 
 - [Poland vs Denmark](https://realhunt.co/countries/denmark-vs-poland)
 - [Poland vs France](https://realhunt.co/countries/france-vs-poland)
+- [Poland vs Sweden](https://realhunt.co/countries/poland-vs-sweden)
 - [Poland vs United States](https://realhunt.co/countries/poland-vs-united-states)
 - [Poland vs Spain](https://realhunt.co/countries/poland-vs-spain)
 - [Poland vs Italy](https://realhunt.co/countries/italy-vs-poland)
 - [Poland vs Greece](https://realhunt.co/countries/greece-vs-poland)
-- [Poland vs Sweden](https://realhunt.co/countries/poland-vs-sweden)
-- [Poland vs Portugal](https://realhunt.co/countries/poland-vs-portugal)
+- [Poland vs South Africa](https://realhunt.co/countries/poland-vs-south-africa)
 
 ### Sources
 

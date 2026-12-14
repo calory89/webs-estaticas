@@ -1,6 +1,6 @@
 # Casas baratas en Chile: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 5 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 5 casas es de 105.455 € (553 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 210.220 €. Con 5 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
+A 14 de diciembre de 2026, RealHunt publica 6 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 6 casas es de 105.455 € (615 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 210.220 €. Con 6 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
+| Casas en RealHunt | 6 (muestra pequeña) |
 | Precio de salida mediano | 105.455 € |
-| Precio mediano por m² | 553 € (5 casas de superficie conocida) |
+| Precio mediano por m² | 615 € (6 casas de superficie conocida) |
 | Superficie mediana | 160 m² |
 | La más barata y la más cara | 63.980 € · 210.220 € |
 | Nota RealHunt mediana (de 70 a 98) | 89 |
 | Fecha de estas cifras | 14 de diciembre de 2026 |
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Casa de madera en el campo con terraza de piscina en 5.000 m² en Valle Quepilcho
 
@@ -50,6 +50,14 @@ https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k
 Una casa de dos plantas de 200 m² con 6 dormitorios en una propiedad completamente cercada y suavemente ondulada de 4 hectáreas en Collihuinco, Purranque, aproximadamente a 45 km de Frutillar y a 18 km de Fresia. Las fotos muestran pastos verdes, un gran granero de madera y amplias vistas del campo sureño chileno. Pidiendo 109.680 €, aproximadamente 548 €/m².
 
 https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd
+
+### Casa de 4 dormitorios renovada en La Calera
+
+71.292 € · Artificio, La Calera · 116 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+
+Una casa espaciosa de dos plantas de aproximadamente 116 m² en una parcela de 136 m² en la zona establecida de Artificio en La Calera, con acceso rápido a Route 5 North. Las fotos muestran un interior totalmente renovado con techos de madera, suelos nuevos y una cocina moderna con barra de desayuno. Se pide €71.292, aproximadamente €615/m².
+
+https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8
 
 ### Casa de 3 dormitorios con jardín y vistas al volcán en Pucón, Cautín
 
