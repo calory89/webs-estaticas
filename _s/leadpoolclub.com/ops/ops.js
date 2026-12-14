@@ -55,8 +55,8 @@ async function network() {
 }
 
 async function companies() {
-  const [b, NOTES, AL] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => [])]);
-  S.b = b; S.notes = NOTES || {}; S.al = AL || [];
+  const [b, NOTES, AL, ACTV] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => []), rpc('lp_admin_org_activity', { p_days: 30 }).catch(() => ({}))]);
+  S.b = b; S.notes = NOTES || {}; S.al = AL || []; S.act = ACTV || {};
   const hookBase = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/lp-signal?hook=';
   const st = b.settings || {};
   body.innerHTML = `<div class="card"><h2>${t('Release a batch', 'Soltar una tanda')}</h2>
@@ -110,6 +110,7 @@ function orgCard(i) {
   d.innerHTML = `<form method="dialog"><h3>${esc(o.name)}</h3><p class="mut" style="margin:0 0 10px">${esc(o.status)} · ${esc((o.zones || []).join(', ') || '-')}</p>
     <p><span class="pill ${h.k}">${esc(h.l)}</span> ${h.why.length ? esc(h.why.join('. ')) + '.' : ''}</p>
     <div class="ops-fn">${steps.map(([l, v], j) => `<div><b>${nf(v || 0)}</b><span>${l}</span>${j && steps[j - 1][1] ? `<em>${Math.round((v || 0) / steps[j - 1][1] * 1000) / 10} %</em>` : ''}</div>`).join('')}</div>
+    ${(() => { const a = (S.act || {})[o.id]; return `<p>${t('Logged by the company in 30 days', 'Registrado por la empresa en 30 días')}: <b>${nf((a && a.call) || 0)}</b> ${t('calls', 'llamadas')}, <b>${nf((a && a.visit) || 0)}</b> ${t('visits', 'visitas')}, <b>${nf((a && a.meeting) || 0)}</b> ${t('video calls', 'videollamadas')}${a && a.last ? ' · ' + t('last', 'última') + ' ' + dt(a.last) : ''}</p>`; })()}
     <p><b>${t('Suggested next batch', 'Próxima tanda sugerida')}: ${sz ? nf(sz) + ' leads' : t('none for now', 'ninguna por ahora')}</b><br><span class="mut">${esc(szw)} ${t('Only a suggestion: you release batches in Companies & batches.', 'Solo es una sugerencia: las tandas se sueltan en Empresas y tandas.')}</span></p>
     ${bt.length ? `<p class="mut" style="margin:0">${t('Batches', 'Tandas')}: ${bt.slice(0, 6).map((x) => `${dt(x.at)} (${nf(x.n)}, ${nf(x.used)} ${t('worked', 'trabajados')})`).join(' · ')}</p>` : ''}
     <label class="f">${t('Internal note (only admins see it)', 'Nota interna (solo la ven los admins)')}<textarea name="n" rows="4" maxlength="4000"></textarea></label>
@@ -217,6 +218,7 @@ async function settings() {
 async function today() {
   const [b, f7, f14, z, sat, q, al] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
     rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
+  const fr = await rpc('lp_admin_freshness').catch(() => null);
   const orgs = b.orgs || [], st = b.settings || {}, zones = (z && z.zones) || {};
   const pend = orgs.filter((o) => /^(pending|review|new|waiting)$/i.test(o.status || ''));
   const idle = orgs.filter((o) => o.perf && o.perf.delivered > 0 && o.perf.used / o.perf.delivered < 0.1);
@@ -232,6 +234,7 @@ async function today() {
   body.innerHTML = `<div class="card ops-today"><h2>${t('What needs you today', 'Lo que te necesita hoy')}</h2>${urgent.filter((u) => u[0] > 0).length ? '<ul class="ops-u">' + urgent.filter((u) => u[0] > 0).map(([n, l, k]) => `<li><b>${nf(n)}</b> ${esc(l)} <button class="btn sm" data-go="${k}">${t('Open', 'Abrir')}</button></li>`).join('') + '</ul>' : `<p class="okmsg">${t('Nothing urgent. All clear.', 'Nada urgente. Todo en orden.')}</p>`}
      ${pend.length ? `<p class="mut">${t('Waiting', 'Esperando')}: ${pend.slice(0, 8).map((o) => esc(o.name || '-')).join(', ')}</p>` : ''}</div>
    <div class="card"><h2>${t('Last 7 days against the 7 before', 'Últimos 7 días frente a los 7 anteriores')}</h2><div class="kpis">${['registered', 'project', 'approved', 'intro', 'sale'].map(ww).join('') || `<p class="mut">-</p>`}</div></div>
+   ${fresh(fr)}
    <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
    <div class="card"><h2>${t('Batch simulator', 'Simulador de tanda')}</h2><p class="mut">${t('Estimate only. Nothing is released from here.', 'Solo una estimación. Desde aquí no se suelta nada.')}</p>
      <label class="f">${t('Company', 'Empresa')}<select id="sim-o">${orgs.map((o, i) => `<option value="${i}">${esc(o.name || '-')} (${esc((o.zones || []).join(', ') || '-')})</option>`).join('')}</select></label>
@@ -247,6 +250,13 @@ async function today() {
        <p class="mut">${t('The real release also skips leads that already got', 'La tanda real además salta los leads que ya recibieron')} ${nf(st.max_sends_per_lead_30d || 2)} ${t('sends in 30 days, unsubscribes, duplicates of the company\'s own leads and Eco Beach City investors.', 'envíos en 30 días, las bajas, los duplicados de los leads propios de la empresa y los inversores de Eco Beach City.')}</p>`; };
   if (orgs.length) { $('#sim-o').onchange = sim; $('#sim-n').oninput = sim; sim(); } else $('#sim-r').innerHTML = `<p class="mut">${t('No companies yet.', 'Aún no hay empresas.')}</p>`;
   body.onclick = (e) => { const g = e.target.closest('[data-go]'); if (g) { S.tab = g.dataset.go; tabs(); show(); } };
+}
+const FRL = { lp_pool: t('Buyers in the pool', 'Compradores en la red'), lp_signals: t('Signals (opens, clicks, replies)', 'Señales (aperturas, clics, respuestas)'), lp_deliveries: t('Leads delivered', 'Leads entregados'), lp_optouts: t('Unsubscribes', 'Bajas'), lp_orgs: t('Companies', 'Empresas'), lp_sales: t('Sales', 'Ventas'), lp_activity: t('Calls and visits logged', 'Llamadas y visitas registradas'), lp_stats_cache: t('Public figures (cache)', 'Cifras públicas (caché)') };
+function fresh(fr) {
+  if (!Array.isArray(fr)) return '';
+  const age = (d) => (d ? (Date.now() - Date.parse(d)) / 864e5 : null);
+  const cls = (x) => { const a = age(x.last); return a === null ? '' : x.t === 'lp_stats_cache' ? (a > 2 ? 'o' : 'g') : x.t === 'lp_signals' ? (a > 7 ? 'o' : 'g') : 'g'; };
+  return `<div class="card"><h2>${t('How fresh the data is', 'Frescura de los datos')}</h2><div class="tw"><table><thead><tr><th>${t('Data', 'Dato')}</th><th>${t('Rows', 'Filas')}</th><th>${t('Last new row', 'Última fila nueva')}</th></tr></thead><tbody>${fr.map((x) => `<tr><td>${esc(FRL[x.t] || x.t)}</td><td>${nf(x.n)}</td><td>${x.last ? `<span class="pill ${cls(x)}">${dt(x.last)}</span>` : '<span class="mut">-</span>'}${x.scored ? ` <span class="mut">${t('scored', 'puntuado')} ${dt(x.scored)}</span>` : ''}</td></tr>`).join('')}</tbody></table></div><p class="mut">${t('Orange: public figures older than 2 days or no new signals in 7 days.', 'Naranja: cifras públicas de más de 2 días o sin señales nuevas en 7 días.')}</p></div>`;
 }
 const WL = { registered: t('Companies registered', 'Empresas registradas'), project: t('With project', 'Con proyecto'), approved: t('Approved', 'Aprobadas'), intro: t('With introductions', 'Con presentaciones'), sale: t('With a sale', 'Con una venta') };
 // keyboard: 1-8 switch tabs; P toggles presentation mode (hides names, emails and phones)
