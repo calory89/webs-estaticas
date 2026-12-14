@@ -78,6 +78,7 @@ export async function handle(req, u, env, ctx, shell) {
   const m = /^\/projects\/florida-condos-milestone(?:-(\d{4}))?\/$/.exec(p);
   const pg = m ? await flPage(env, m[1] || '') : p === '/projects/new-york-buildings-permit-times/' ? await nyPage(env) : await auPage(env);
   if (!pg) return null;
+  pg.alt = () => pg.canon; pg.enOnly = true;
   const N = await import('./kbx_named.js');
   const html = await N.assemble(pg, 'en', await shell('/how-we-score/'));
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=900', 'content-language': 'en', 'last-modified': new Date(pg.lastmod + 'T00:00:00Z').toUTCString() } });
