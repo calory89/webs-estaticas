@@ -5,8 +5,8 @@ import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
-  : { companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
+  ? { health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
+  : { card: 'card', companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
 
 const S = { tab: 'today' };
 const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')]];
@@ -54,7 +54,8 @@ async function network() {
 }
 
 async function companies() {
-  const b = await rpc('lp_admin_batches');
+  const [b, NOTES, AL] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => [])]);
+  S.b = b; S.notes = NOTES || {}; S.al = AL || [];
   const hookBase = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/lp-signal?hook=';
   const st = b.settings || {};
   body.innerHTML = `<div class="card"><h2>${t('Release a batch', 'Soltar una tanda')}</h2>
@@ -64,8 +65,8 @@ async function companies() {
     <input id="n" type="number" min="1" max="5000" placeholder="${t('Auto size', 'Tamaño automático')}" style="max-width:170px" aria-label="${t('Batch size', 'Tamaño de la tanda')}">
     <label class="row mut" style="gap:6px"><input type="checkbox" id="force" style="width:auto"> ${t('Force (skip the "last batch used" rule)', 'Forzar (saltar la regla de "última tanda trabajada")')}</label>
     <button class="btn acc" id="rel">${t('Release', 'Soltar tanda')}</button></div><p id="relmsg" style="margin-top:10px"></p></div>
-    <div class="card"><h2>${t('Companies', 'Empresas')}</h2>${table(b.orgs.map((o) => ({ name: o.name, status: o.status, zones: (o.zones || []).join(', '), delivered: o.perf.delivered, used: o.perf.used, positive: o.perf.positive, sales: o.perf.sales, reply_rate: o.perf.reply_rate, webhook: o.hook })), null,
-      { webhook: (h) => h ? `<button class="btn sm" data-copy="${esc(hookBase + h)}">${t('Copy webhook URL', 'Copiar URL del webhook')}</button>` : '-' })}
+    <div class="card"><h2>${t('Companies', 'Empresas')}</h2>${table(b.orgs.map((o, i) => ({ name: o.name, status: o.status, zones: (o.zones || []).join(', '), delivered: o.perf.delivered, used: o.perf.used, positive: o.perf.positive, sales: o.perf.sales, reply_rate: o.perf.reply_rate, health: i, tags: ((S.notes[o.id] || {}).tags || []).join(', '), webhook: o.hook, card: i })), null,
+      { health: (i) => { const h = health(b.orgs[i]); return `<span class="pill ${h.k}" title="${esc(h.why.join('. '))}">${esc(h.l)}</span>`; }, tags: (v) => v ? esc(v) : '<span class="mut">-</span>', card: (i) => `<button class="btn sm blue" data-card="${i}">${t('Open', 'Abrir')}</button>`, webhook: (h) => h ? `<button class="btn sm" data-copy="${esc(hookBase + h)}">${t('Copy webhook URL', 'Copiar URL del webhook')}</button>` : '-' })}
       <p class="mut">${t('Webhook: the company pastes it in Brevo (Transactional + Marketing webhooks: opened, click, unsubscribed, hard bounce, spam). Opens, clicks and unsubscribes then feed the score.', 'Webhook: la empresa lo pega en Brevo (webhooks de transaccional y marketing: abierto, clic, baja, rebote duro, spam). Así las aperturas, clics y bajas alimentan la nota.')}</p></div>
     <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches, ['org', 'at', 'n', 'used', 'batch_id'], { batch_id: (id) => `<button class="btn sm" data-exp="${id}">${t('Download CSV', 'Descargar CSV')}</button>` })}</div>`;
   $('#rel').onclick = async () => {
@@ -78,6 +79,51 @@ async function companies() {
     $('#rel').disabled = false;
   };
 }
+// tanda 21 (14-dic-2026): company card with health, suggested next batch, funnel, batches, internal notes and tags (lp_org_notes, admins only)
+function health(o) {
+  const p = o.perf || {}, why = []; let r = 0;
+  const wr = p.delivered ? p.used / p.delivered : null;
+  if (wr !== null && wr < 0.1) { r += 40; why.push(t('Worked less than 10 % of its leads', 'Trabajó menos del 10 % de sus leads')); }
+  if (p.used > 50 && Number(p.reply_rate || 0) < 1) { r += 25; why.push(t('Under 1 % replies', 'Menos de un 1 % de respuestas')); }
+  if (!o.hook) { r += 15; why.push(t('Brevo webhook not connected', 'Webhook de Brevo sin conectar')); }
+  if ((S.al || []).some((a) => (a.org || a.name) === o.name)) { r += 20; why.push(t('Unsubscribes, bounces or complaints in 14 days', 'Bajas, rebotes o quejas en 14 días')); }
+  if (!p.delivered) why.push(t('No leads delivered yet', 'Aún sin leads entregados'));
+  if (p.sales > 0) why.push(t('Has sales from the network', 'Tiene ventas de la red'));
+  const k = r >= 50 ? 'r' : r >= 20 ? 'o' : 'g';
+  return { r, k, why, l: r >= 50 ? t('At risk', 'En riesgo') : r >= 20 ? t('Watch', 'Vigilar') : t('Healthy', 'Bien') };
+}
+function suggest(o, st) {
+  const p = o.perf || {}, base = Number(st.initial_batch) || 1000, last = (S.b.batches || []).find((x) => x.org === o.name);
+  if (!p.delivered) return [base, t('First batch: the default size.', 'Primera tanda: el tamaño por defecto.')];
+  const wr = p.used / p.delivered;
+  if (wr < 0.1) return [0, t('Wait: it has worked less than 10 % of its leads.', 'Esperar: ha trabajado menos del 10 % de sus leads.')];
+  if (wr >= 0.3 && Number(p.reply_rate || 0) >= 2) return [Math.round(((last && last.n) || base) * 1.2 / 50) * 50, t('20 % more than the last batch: it works its leads and gets replies.', 'Un 20 % más que la última tanda: trabaja sus leads y recibe respuestas.')];
+  return [(last && last.n) || base, t('Same size as the last batch.', 'El mismo tamaño que la última tanda.')];
+}
+function orgCard(i) {
+  const o = S.b.orgs[i], p = o.perf || {}, h = health(o), [sz, szw] = suggest(o, S.b.settings || {}), n = S.notes[o.id] || {};
+  const steps = [[t('Delivered', 'Entregados'), p.delivered], [t('Worked', 'Trabajados'), p.used], [t('Positive', 'Positivos'), p.positive], [t('Sales', 'Ventas'), p.sales]];
+  const bt = (S.b.batches || []).filter((x) => x.org === o.name);
+  const d = document.createElement('dialog'); d.className = 'lpx-dlg ops-card';
+  d.innerHTML = `<form method="dialog"><h3>${esc(o.name)}</h3><p class="mut" style="margin:0 0 10px">${esc(o.status)} · ${esc((o.zones || []).join(', ') || '-')}</p>
+    <p><span class="pill ${h.k}">${esc(h.l)}</span> ${h.why.length ? esc(h.why.join('. ')) + '.' : ''}</p>
+    <div class="ops-fn">${steps.map(([l, v], j) => `<div><b>${nf(v || 0)}</b><span>${l}</span>${j && steps[j - 1][1] ? `<em>${Math.round((v || 0) / steps[j - 1][1] * 1000) / 10} %</em>` : ''}</div>`).join('')}</div>
+    <p><b>${t('Suggested next batch', 'Próxima tanda sugerida')}: ${sz ? nf(sz) + ' leads' : t('none for now', 'ninguna por ahora')}</b><br><span class="mut">${esc(szw)} ${t('Only a suggestion: you release batches in Companies & batches.', 'Solo es una sugerencia: las tandas se sueltan en Empresas y tandas.')}</span></p>
+    ${bt.length ? `<p class="mut" style="margin:0">${t('Batches', 'Tandas')}: ${bt.slice(0, 6).map((x) => `${dt(x.at)} (${nf(x.n)}, ${nf(x.used)} ${t('worked', 'trabajados')})`).join(' · ')}</p>` : ''}
+    <label class="f">${t('Internal note (only admins see it)', 'Nota interna (solo la ven los admins)')}<textarea name="n" rows="4" maxlength="4000"></textarea></label>
+    <label class="f">${t('Tags, separated by commas (pilot, large, at risk...)', 'Etiquetas separadas por comas (piloto, grande, en riesgo...)')}<input name="g" maxlength="200"></label>
+    ${n.at ? `<p class="mut" style="margin:6px 0 0">${t('Last edit', 'Última edición')}: ${dt(n.at)} ${esc(n.by || '')}</p>` : ''}
+    <div class="lpx-df"><button type="button" class="btn" data-x="1">${t('Close', 'Cerrar')}</button><button type="submit" class="btn blue">${t('Save note', 'Guardar nota')}</button></div></form>`;
+  document.body.appendChild(d); d.querySelector('[name=n]').value = n.note || ''; d.querySelector('[name=g]').value = (n.tags || []).join(', ');
+  d.querySelector('[data-x]').onclick = () => d.close(); d.addEventListener('close', () => d.remove()); d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  d.querySelector('form').addEventListener('submit', async (e) => {
+    e.preventDefault(); const note = d.querySelector('[name=n]').value.trim(), tags = d.querySelector('[name=g]').value.split(',').map((x) => x.trim()).filter(Boolean).slice(0, 10);
+    try { await rpc('lp_admin_set_org_note', { p_org: o.id, p_note: note, p_tags: tags.length ? tags : null }); S.notes[o.id] = { note, tags, at: new Date().toISOString() }; d.close(); show(); }
+    catch (err) { alert(err.message); }
+  });
+  d.showModal ? d.showModal() : d.setAttribute('open', '');
+}
+body.addEventListener('click', (e) => { const c = e.target.closest('[data-card]'); if (c && S.b) orgCard(+c.dataset.card); });
 body.addEventListener('click', async (e) => {
   const c = e.target.closest('[data-copy]');
   if (c) { navigator.clipboard.writeText(c.dataset.copy); c.textContent = t('Copied', 'Copiado'); return; }
@@ -206,6 +252,6 @@ function show() { body.onclick = null; guard(VIEWS[S.tab]); }
   const row = $('#who') && $('#who').parentNode;
   if (row && !$('#pres')) { const pb = document.createElement('button'); pb.className = 'btn sm'; pb.id = 'pres'; pb.type = 'button'; pb.title = t('Hides names, emails and phones (key P)', 'Oculta nombres, emails y teléfonos (tecla P)'); pb.onclick = () => pres(!document.body.classList.contains('ops-pres')); row.insertBefore(pb, row.firstChild.nextSibling); }
   let pr = false; try { pr = localStorage.getItem('ops-pres') === '1'; } catch (x) { /* */ } pres(pr);
-  if (!$('#ops-css')) { const c = document.createElement('style'); c.id = 'ops-css'; c.textContent = '.ops-u{list-style:none;margin:0;padding:0}.ops-u li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.ops-u li b{font:700 22px/1 "Inter Tight",Inter,sans-serif;min-width:44px}.ops-u li .btn{margin-left:auto}.ops-d{display:block;font-size:12.5px;margin-top:4px;color:var(--mut)}.ops-d.up{color:#13805a}.ops-d.dn{color:#b42318}body.ops-pres td[data-key="email"],body.ops-pres td[data-key="phone"],body.ops-pres td[data-key="full name"],body.ops-pres td[data-key="name"],body.ops-pres #who,body.ops-pres .ops-today .mut{filter:blur(6px);user-select:none}body.ops-pres .tab[data-k=leads]{display:none}'; document.head.appendChild(c); }
+  if (!$('#ops-css')) { const c = document.createElement('style'); c.id = 'ops-css'; c.textContent = '.ops-fn{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.ops-fn div{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.ops-fn b{display:block;font:700 20px/1.1 "Inter Tight",Inter,sans-serif}.ops-fn span{font-size:12.5px;color:var(--mut)}.ops-fn em{display:block;font-style:normal;font-size:12px;color:#0b6bd3;font-weight:600}.ops-u{list-style:none;margin:0;padding:0}.ops-u li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.ops-u li b{font:700 22px/1 "Inter Tight",Inter,sans-serif;min-width:44px}.ops-u li .btn{margin-left:auto}.ops-d{display:block;font-size:12.5px;margin-top:4px;color:var(--mut)}.ops-d.up{color:#13805a}.ops-d.dn{color:#b42318}body.ops-pres td[data-key="email"],body.ops-pres td[data-key="phone"],body.ops-pres td[data-key="full name"],body.ops-pres td[data-key="name"],body.ops-pres #who,body.ops-pres .ops-today .mut{filter:blur(6px);user-select:none}body.ops-pres .tab[data-k=leads]{display:none}'; document.head.appendChild(c); }
   tabs(); show();
 })();

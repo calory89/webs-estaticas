@@ -58,7 +58,7 @@ async function openBatch(id) {
     const f = ($('#flt').value || '').toLowerCase();
     const rows = S.rows.filter((r) => !f || [r.full_name, r.email, r.country, r.status, r.language].join(' ').toLowerCase().includes(f));
     $('#tbl').innerHTML = table(rows.slice(0, 500), ['full_name', 'email', 'phone', 'country', 'language', 'score', 'ready', 'zone', 'status'], {
-      full_name: (v, r) => esc(v || '-') + (r.opted_out ? ' <span class="pill r">' + t('opted out', 'baja') + '</span>' : ''),
+      full_name: (v, r) => esc(v || '-') + prio(r) + (r.opted_out ? ' <span class="pill r">' + t('opted out', 'baja') + '</span>' : ''),
       email: (v) => v ? `<a href="mailto:${esc(v)}">${esc(v)}</a>` : '-',
       phone: (v) => esc(v || '-'),
       score: (v) => `<span class="pill${v >= 70 ? ' g' : ''}">${v}</span>`,
@@ -68,6 +68,38 @@ async function openBatch(id) {
     }) + (rows.length > 500 ? `<p class="mut">${t('Showing 500. Download the CSV for all.', 'Se muestran 500. Descarga el CSV para verlos todos.')}</p>` : '');
   };
   $('#flt').oninput = draw; draw();
+  insights(S.rows);
+}
+// tanda 21 (14-dic-2026): priority of each lead (with the reason), quality of the batch, and leads by zone and country
+function prio(r) {
+  const why = [];
+  if (r.ready >= 60) why.push(t('ready to buy ', 'a punto de comprar ') + r.ready);
+  if (r.score >= 85) why.push(t('score ', 'nota ') + r.score);
+  const k = why.length ? 'hot' : r.score >= 65 ? 'warm' : '';
+  if (!k) return '';
+  return ` <span class="lpp-pr" data-pr="${k}" data-l="${k === 'hot' ? t('hot', 'caliente') : t('warm', 'templado')}" title="${esc(k === 'hot' ? t('Contact first: ', 'Contacta primero: ') + why.join(', ') : t('Good score: ', 'Buena nota: ') + r.score)}"></span>`;
+}
+const ROLE = /^(info|admin|sales|contact|office|hello|support|noreply|no-reply|webmaster|marketing)@/i;
+const DISP = /@(mailinator|guerrillamail|10minutemail|tempmail|yopmail|trashmail|sharklasers|getnada|dispostable)\./i;
+function insights(rows) {
+  if (!rows || !rows.length) return;
+  const seen = {}, dup = [], bad = [], role = [], disp = [];
+  rows.forEach((r) => { const e = String(r.email || '').trim().toLowerCase(); if (!e) return; if (seen[e]) dup.push(r); seen[e] = 1;
+    if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(e)) bad.push(r); else if (ROLE.test(e)) role.push(r); else if (DISP.test(e)) disp.push(r); });
+  const out = rows.filter((r) => r.opted_out).length, wrong = rows.filter((r) => r.status === 'wrong_contact').length, noph = rows.filter((r) => !r.phone).length;
+  const ok = rows.length - out - bad.length - disp.length - dup.length;
+  const pos = (r) => ['replied', 'call', 'visit', 'reserved', 'bought'].includes(r.status);
+  const by = (f) => { const m = {}; rows.forEach((r) => { const k = f(r) || '-'; (m[k] = m[k] || [0, 0, 0]); m[k][0]++; if (r.status !== 'new') m[k][1]++; if (pos(r)) m[k][2]++; }); return Object.entries(m).sort((a, b) => b[1][0] - a[1][0]).slice(0, 8); };
+  const zone = by((r) => { const z = Object.entries(r.interests || {}).sort((a, b) => b[1] - a[1])[0]; return z ? z[0].charAt(0).toUpperCase() + z[0].slice(1) : ''; });
+  const ctry = by((r) => r.country);
+  const mx = (l) => Math.max(1, ...l.map((x) => x[1][0]));
+  const bars = (l, title) => `<div><h3 style="font-size:15px;margin:0 0 8px">${title}</h3>${l.map(([k, v]) => `<div class="lpi-r"><span>${esc(k)}</span><span class="lpi-b"><i style="--w:${(v[0] / mx(l)) * 100}%"></i></span><b>${nf(v[0])}</b><small>${nf(v[1])} ${t('worked', 'trabajados')} · ${nf(v[2])} ${t('positive', 'positivos')}</small></div>`).join('')}</div>`;
+  const el = document.createElement('div');
+  el.innerHTML = `<div class="card"><h2>${t('Quality of this batch', 'Calidad de esta tanda')}</h2><div class="kpis">${kpi(t('Ready to email', 'Listos para escribir'), nf(Math.max(0, ok)))}${kpi(t('Opted out', 'Dados de baja'), nf(out))}${kpi(t('Repeated email in the batch', 'Email repetido en la tanda'), nf(dup.length))}${kpi(t('Email with a typo', 'Email mal escrito'), nf(bad.length))}${kpi(t('Generic address (info@...)', 'Dirección genérica (info@...)'), nf(role.length))}${kpi(t('Marked wrong contact', 'Marcados como contacto erróneo'), nf(wrong))}${kpi(t('Without phone', 'Sin teléfono'), nf(noph))}</div>
+    <p class="mut">${t('Never email opted-out leads. Generic addresses often reach a team, not the buyer: write more personally. Repeated or broken emails are counted once and skipped in your CSV tool.', 'Nunca escribas a los leads dados de baja. Las direcciones genéricas suelen llegar a un equipo y no al comprador: escribe de forma más personal. Los emails repetidos o rotos se cuentan una vez y se saltan en tu herramienta de envío.')}</p></div>
+    <div class="card"><h2>${t('Where your leads are from and what they want', 'De dónde son tus leads y qué buscan')}</h2><div class="lpi-2">${bars(zone, t('By zone of interest', 'Por zona de interés'))}${bars(ctry, t('By country', 'Por país'))}</div></div>`;
+  $('#rows').appendChild(el);
+  if (!$('#lpi-css')) { const c = document.createElement('style'); c.id = 'lpi-css'; c.textContent = '.lpp-pr{display:inline-block;margin-left:6px;vertical-align:middle}.lpp-pr::after{content:attr(data-l);font:700 11px/1 Inter,system-ui,sans-serif;padding:3px 7px;border-radius:99px;background:#fde7da;color:#a3410f}.lpp-pr[data-pr=warm]::after{background:#e0f0fb;color:#0b5a99}.lpi-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.lpi-r{display:grid;grid-template-columns:110px 1fr 54px;gap:4px 10px;align-items:center;font-size:14px;margin:0 0 10px}.lpi-r small{grid-column:2/4;color:var(--mut);font-size:12px;margin-top:-4px}.lpi-b{height:9px;border-radius:9px;background:#e3ebf5;overflow:hidden}.lpi-b i{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,#0ea5e9,#0b6bd3)}.lpi-r b{text-align:right}'; document.head.appendChild(c); }
 }
 body.addEventListener('change', async (e) => {
   const s = e.target.closest('select[data-tok]'); if (!s) return;
