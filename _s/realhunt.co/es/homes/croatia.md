@@ -1,6 +1,6 @@
 Título: Casas en venta en Croacia (3, desde 95.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/croatia
-Actualizado: 2026-12-14
+Actualizado: 2026-12-15
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Croacia
@@ -32,15 +32,15 @@ Mejor nota
 Compradores extranjeros
 Con límites
 
-Datos del 14 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 15 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Croatia)
 
-- [Nota 8895.000 €Casa familiar con konoba, dependencias y jardín en Vukšići, condado de Zadar, DalmaciaVukšići, Dalmatia120 m² · 2 dorm. · 792 €/m² · 16 días en RealHuntSe trata de una casa familiar con dependencias auxiliares en una zona tranquila de Vukšići, cerca de Benkovac.](https://realhunt.co/es/deal/hr-vuksici-family-house-konoba-outbuildings-95k)
-- [Nota 87Nueva110.000 €Casa familiar de 10 habitaciones con 1.400 m² de jardínNovi Marof, Varaždin275 m² · 3 dorm. · 400 €/m² · Añadida hoyUna casa familiar grande de 275 m² con 10 habitaciones y 3 dormitorios en una parcela de 1.439 m² en Novi Marof, Condado de Varaždin.](https://realhunt.co/es/deal/hr-novi-marof-house-110k-6sys)
-- [Nota 85Nueva125.000 €Casa bien cuidada de 2 dormitorios con jardínLepoglava, Varaždin153 m² · 2 dorm. · 817 €/m² · Añadida hoyUna casa ordenada de 153 m² con 2 dormitorios en una parcela de 1.360 m² en Lepoglava, en las verdes colinas del Condado de Varaždin.](https://realhunt.co/es/deal/hr-lepoglava-house-125k-mjcn)
+- [Nota 8895.000 €Casa familiar con konoba, dependencias y jardín en Vukšići, condado de Zadar, DalmaciaVukšići, Dalmatia120 m² · 2 dorm. · 792 €/m² · 17 días en RealHuntSe trata de una casa familiar con dependencias auxiliares en una zona tranquila de Vukšići, cerca de Benkovac.](https://realhunt.co/es/deal/hr-vuksici-family-house-konoba-outbuildings-95k)
+- [Nota 87Nueva110.000 €Casa familiar de 10 habitaciones con 1.400 m² de jardínNovi Marof, Varaždin275 m² · 3 dorm. · 400 €/m² · 1 día en RealHuntUna casa familiar grande de 275 m² con 10 habitaciones y 3 dormitorios en una parcela de 1.439 m² en Novi Marof, Condado de Varaždin.](https://realhunt.co/es/deal/hr-novi-marof-house-110k-6sys)
+- [Nota 85Nueva125.000 €Casa bien cuidada de 2 dormitorios con jardínLepoglava, Varaždin153 m² · 2 dorm. · 817 €/m² · 1 día en RealHuntUna casa ordenada de 153 m² con 2 dormitorios en una parcela de 1.360 m² en Lepoglava, en las verdes colinas del Condado de Varaždin.](https://realhunt.co/es/deal/hr-lepoglava-house-125k-mjcn)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -88,7 +88,7 @@ Por presupuesto [Menos de 150.000 € 3](https://realhunt.co/es/homes/croatia/u
 
 Países vecinos [Eslovenia 14](https://realhunt.co/es/homes/slovenia)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 287](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [Estados Unidos 168](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 61](https://realhunt.co/es/homes/south-africa) [Portugal 37](https://realhunt.co/es/homes/portugal) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Chile 6](https://realhunt.co/es/homes/chile) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 287](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [Estados Unidos 167](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 105](https://realhunt.co/es/homes/italy) [Grecia 90](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 61](https://realhunt.co/es/homes/south-africa) [Portugal 37](https://realhunt.co/es/homes/portugal) [Canadá 28](https://realhunt.co/es/homes/canada) [Japón 27](https://realhunt.co/es/homes/japan) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Chile 6](https://realhunt.co/es/homes/chile) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 1 de estas 3 viviendas se comprobó con su anuncio original en los últimos 30 días.
 
@@ -99,4 +99,4 @@ Estos anuncios proceden de green-acres.fr (3). RealHunt no es una inmobiliaria y
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Croacia](https://realhunt.co/es/sitemap/croatia)
 
 ---
-Fuente: https://realhunt.co/es/homes/croatia (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/croatia (RealHunt, 2026-12-15). Licencia CC BY 4.0: se puede citar con un enlace a la página.

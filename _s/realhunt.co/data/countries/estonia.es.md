@@ -1,8 +1,8 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 17 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 17 casas es de 75.000 € (401 € por m², calculado con las 17 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
+A 15 de diciembre de 2026, RealHunt publica 17 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 17 casas es de 75.000 € (401 € por m², calculado con las 17 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 15 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 | Impuestos y gastos de compra | 0,5–1,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los ciudadanos de la UE, del EEE y de los países de la OCDE compran como los estonios. Los compradores de otros países pueden comprar pisos y casas, pero necesitan permiso para comprar terrenos con 10 hectáreas o más de tierra agrícola o bosque, y los terrenos en islas pequeñas y en algunas zonas de la frontera oriental tienen restricciones. |
 | Impuesto anual sobre la vivienda | Solo impuesto sobre el terreno, nunca sobre los edificios. Cada municipio fija el tipo dentro de unos límites: en 2026, del 0,1% al 1,0% al año del valor fiscal del suelo residencial y del 0,1% al 0,5% para tierras agrícolas y bosque, y la subida anual tiene un tope. Un municipio puede dar una rebaja de hasta 1.000 € por el terreno bajo la vivienda del propietario. |
-| Fecha de estas cifras | 14 de diciembre de 2026 |
+| Fecha de estas cifras | 15 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

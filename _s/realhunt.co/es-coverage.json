@@ -1,8 +1,8 @@
 {
- "noindex_copies": 14,
+ "noindex_copies": 15,
  "written_by_hand": {
   "pages": 2241,
-  "words": 3887283,
+  "words": 3887559,
   "english": 33,
   "failed": [
    {
@@ -48,7 +48,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430",
     "english": 1,
-    "words": 1822,
+    "words": 1892,
     "hits": [
      "map"
     ]
@@ -259,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2012,
+ "twins": 1997,
  "groups": {
   "homes": {
    "pages": 2125,
@@ -270,9 +270,9 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1370,
-   "twins": 1370,
-   "words": 1239058,
+   "pages": 1355,
+   "twins": 1355,
+   "words": 1228347,
    "english": 0,
    "spanish_pct": 100
   },

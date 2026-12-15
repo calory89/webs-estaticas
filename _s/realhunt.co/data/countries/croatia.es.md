@@ -1,8 +1,8 @@
 # Casas baratas en Croacia: datos clave y todas las casas de RealHunt
 
-A 14 de diciembre de 2026, RealHunt publica 4 casas en venta en Croacia, revisadas una a una por una persona. En Croacia, el precio de salida mediano de esas 4 casas es de 110.000 € (792 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 25.000 € y la más cara, 125.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Croacia es solo orientativa.
+A 15 de diciembre de 2026, RealHunt publica 4 casas en venta en Croacia, revisadas una a una por una persona. En Croacia, el precio de salida mediano de esas 4 casas es de 110.000 € (792 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 25.000 € y la más cara, 125.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Croacia es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/croatia · Actualizado el 14 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/croatia · Actualizado el 15 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/croatia.json · PDF: https://realhunt.co/data/countries/croatia.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/croatia.json · PDF: https:
 | Superficie mediana | 153 m² |
 | La más barata y la más cara | 25.000 € · 125.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
-| Fecha de estas cifras | 14 de diciembre de 2026 |
+| Fecha de estas cifras | 15 de diciembre de 2026 |
 
 ## Las 4 casas, de mejor a peor nota
 

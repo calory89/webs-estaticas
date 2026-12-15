@@ -1,6 +1,6 @@
 Título: Casas en venta en Chile (6, desde 63.980 €) · RealHunt
 URL: https://realhunt.co/es/homes/chile
-Actualizado: 2026-12-14
+Actualizado: 2026-12-15
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Chile
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 8 días en RealHunt](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
-- [La más barataNueva71.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · Añadida hoy](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
-- [Más metros por el dineroNueva109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · Añadida hoy](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
+- [Mejor notaNueva63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
+- [La más barataNueva71.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
+- [Más metros por el dineroNueva109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
 
 RealHunt tiene hoy 6 casas en venta en Chile, con precios de 63.980 € a 210.220 €. La más barata cuesta 63.980 €: [Casa de madera en el campo con terraza de piscina en 5.000 m² en Valle Quepilcho](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61), en Valle Quepilcho (265 m², 1 dormitorio). El precio mediano es de 105.455 € (615 €/m²), frente a 95.000 € (800 €/m²) de las 2125 viviendas de RealHunt en 43 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 92
 
-Datos del 14 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 15 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,12 +43,12 @@ Datos del 14 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Chile)
 
-- [Nota 92Nueva63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 8 días en RealHuntUna casa de madera de aproximadamente 265 m² con terreno de aproximadamente 5.000 m² en Valle Quepilcho cerca de Melosilla, región de Valparaíso…](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
-- [Nota 91Nueva88.463 €Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 dorm. · 553 €/m² · 11 días en RealHuntUna casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores.](https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6)
-- [Nota 89105.455 €Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, ValparaísoLimache, Valparaíso Region126 m² · 3 dorm. · 837 €/m² · 16 días en RealHuntCasa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio.](https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k)
-- [Nota 86Nueva109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · Añadida hoyUna casa de dos plantas de 200 m² con 6 dormitorios en una propiedad completamente cercada y suavemente ondulada de 4 hectáreas en Collihuinco…](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
-- [Nota 80Nueva210.220 €Casa de 3 dormitorios con jardín y vistas al volcánPucón, Cautín160 m² · 3 dorm. · 1.314 €/m² · 4 días en RealHuntLa casa tiene tres dormitorios, dos baños y un espacio diáfano que combina comedor, cocina y sala de estar.](https://realhunt.co/es/deal/cl-pucon-house-garden-volcano-views-207k)
-- [Nota 84Nueva71.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · Añadida hoyUna casa espaciosa de dos plantas de aproximadamente 116 m² en una parcela de 136 m² en la zona establecida de Artificio en La Calera, con acceso…](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
+- [Nota 92Nueva63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 9 días en RealHuntUna casa de madera de aproximadamente 265 m² con terreno de aproximadamente 5.000 m² en Valle Quepilcho cerca de Melosilla, región de Valparaíso…](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
+- [Nota 91Nueva88.463 €Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 dorm. · 553 €/m² · 12 días en RealHuntUna casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores.](https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6)
+- [Nota 89105.455 €Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, ValparaísoLimache, Valparaíso Region126 m² · 3 dorm. · 837 €/m² · 17 días en RealHuntCasa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio.](https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k)
+- [Nota 86Nueva109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · 1 día en RealHuntUna casa de dos plantas de 200 m² con 6 dormitorios en una propiedad completamente cercada y suavemente ondulada de 4 hectáreas en Collihuinco…](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
+- [Nota 84Nueva71.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · 1 día en RealHuntUna casa espaciosa de dos plantas de aproximadamente 116 m² en una parcela de 136 m² en la zona establecida de Artificio en La Calera, con acceso…](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
+- [Nota 80Nueva210.220 €Casa de 3 dormitorios con jardín y vistas al volcánPucón, Cautín160 m² · 3 dorm. · 1.314 €/m² · 5 días en RealHuntLa casa tiene tres dormitorios, dos baños y un espacio diáfano que combina comedor, cocina y sala de estar.](https://realhunt.co/es/deal/cl-pucon-house-garden-volcano-views-207k)
 
 ### Compara las 6 viviendas, de más barata a más cara
 
@@ -103,9 +103,9 @@ Por presupuesto [Menos de 100.000 € 3](https://realhunt.co/es/homes/chile/und
 
 Por característica [Para entrar a vivir 3](https://realhunt.co/es/cheap-houses/turnkey-in-chile) [Más de 120 m² 5](https://realhunt.co/es/cheap-houses/over-120-sqm-in-chile)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 287](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [Estados Unidos 168](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 107](https://realhunt.co/es/homes/italy) [Grecia 91](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 61](https://realhunt.co/es/homes/south-africa) [Portugal 37](https://realhunt.co/es/homes/portugal) [Japón 28](https://realhunt.co/es/homes/japan) [Canadá 28](https://realhunt.co/es/homes/canada) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Finlandia 5](https://realhunt.co/es/homes/finland) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 287](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [Estados Unidos 167](https://realhunt.co/es/homes/united-states) [España 161](https://realhunt.co/es/homes/spain) [Italia 105](https://realhunt.co/es/homes/italy) [Grecia 90](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 61](https://realhunt.co/es/homes/south-africa) [Portugal 37](https://realhunt.co/es/homes/portugal) [Canadá 28](https://realhunt.co/es/homes/canada) [Japón 27](https://realhunt.co/es/homes/japan) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Turquía 3](https://realhunt.co/es/homes/turkey) [Croacia 3](https://realhunt.co/es/homes/croatia) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 5 de estas 6 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 6 de estas 6 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
 Estos anuncios proceden de green-acres.fr (4), cl.green-acres.com (1), green-acres.es (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
@@ -114,4 +114,4 @@ Estos anuncios proceden de green-acres.fr (4), cl.green-acres.com (1), green-acr
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chile](https://realhunt.co/es/sitemap/chile)
 
 ---
-Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-14). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-15). Licencia CC BY 4.0: se puede citar con un enlace a la página.

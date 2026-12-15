@@ -1,8 +1,8 @@
 # Cheap homes in Chile: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 6 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 6 homes is €105,455 (€615 per m², from the 6 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 6 homes this is a small sample, so the median for Chile is a rough guide.
+On 15 December 2026, RealHunt lists 6 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 6 homes is €105,455 (€615 per m², from the 6 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 6 homes this is a small sample, so the median for Chile is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/chile · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/chile · Updated 15 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://real
 | Median size | 160 m² |
 | Cheapest and most expensive | €63,980 · €210,220 |
 | Median RealHunt score (70 to 98) | 89 |
-| Date of these figures | 14 December 2026 |
+| Date of these figures | 15 December 2026 |
 
 ## The 6 homes, best score first
 

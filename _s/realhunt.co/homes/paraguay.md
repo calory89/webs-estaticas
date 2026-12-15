@@ -1,6 +1,6 @@
 Title: Houses for sale in Paraguay (3, from €49,618) · RealHunt
 URL: https://realhunt.co/homes/paraguay
-Updated: 2026-12-14
+Updated: 2026-12-15
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Paraguay
@@ -29,15 +29,15 @@ Median size
 Top score
 93
 
-Data of 14 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 15 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Paraguay)
 
-- [Score 93New€80,264Quinta with swimming pool, quincho and 2 air-conditioned bedroomsAreguá, Departamento Central250 m² · 2 bed · €321/m² · 11 days on RealHuntA weekend quinta on a 15 x 25 m plot in Areguá, the lakeside town near Asunción, ready to enjoy or to rent out.](https://realhunt.co/deal/py-aregua-house-80k-0978)
-- [Score 90New€87,562New 3-bedroom house with swimming pool and quincho in San BernardinoBarrio Cristóbal Colón, Cordillera140 m² · 3 bed · €625/m² · 11 days on RealHuntA brand-new house of 140 m² on a 366 m² plot in Barrio Cristóbal Colón, four blocks from Av.](https://realhunt.co/deal/py-barrio-cristobal-colon-house-88k-5213)
-- [Score 86New€49,618New 2-bedroom house with large lawned garden on 447 m² in ItauguáBarrio Cañadita, Central107 m² · 2 bed · €464/m² · Added todayA new model home of 107 m² on a fully walled 447 m² plot in Barrio Cañadita, Itauguá.](https://realhunt.co/deal/py-barrio-canadita-house-50k-4817)
+- [Score 93New€80,264Quinta with swimming pool, quincho and 2 air-conditioned bedroomsAreguá, Departamento Central250 m² · 2 bed · €321/m² · 12 days on RealHuntA weekend quinta on a 15 x 25 m plot in Areguá, the lakeside town near Asunción, ready to enjoy or to rent out.](https://realhunt.co/deal/py-aregua-house-80k-0978)
+- [Score 90New€87,562New 3-bedroom house with swimming pool and quincho in San BernardinoBarrio Cristóbal Colón, Cordillera140 m² · 3 bed · €625/m² · 12 days on RealHuntA brand-new house of 140 m² on a 366 m² plot in Barrio Cristóbal Colón, four blocks from Av.](https://realhunt.co/deal/py-barrio-cristobal-colon-house-88k-5213)
+- [Score 86New€49,618New 2-bedroom house with large lawned garden on 447 m² in ItauguáBarrio Cañadita, Central107 m² · 2 bed · €464/m² · 1 day on RealHuntA new model home of 107 m² on a fully walled 447 m² plot in Barrio Cañadita, Itauguá.](https://realhunt.co/deal/py-barrio-canadita-house-50k-4817)
 
 ### Compare the 3 homes, cheapest first
 
@@ -84,9 +84,9 @@ New 2-bedroom house with large lawned garden on 447 m² in Itauguá in Barrio Ca
 
 By budget [Under €100,000 3](https://realhunt.co/homes/paraguay/under-100000)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 168](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 107](https://realhunt.co/homes/italy) [Greece 91](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Japan 28](https://realhunt.co/homes/japan) [Canada 28](https://realhunt.co/homes/canada) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Finland 5](https://realhunt.co/homes/finland) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 167](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 105](https://realhunt.co/homes/italy) [Greece 90](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 2 of these 3 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 
 These listings come from infocasas.com.py (3). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
@@ -95,4 +95,4 @@ These listings come from infocasas.com.py (3). RealHunt is not an estate agent a
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Paraguay](https://realhunt.co/sitemap/paraguay)
 
 ---
-Source: https://realhunt.co/homes/paraguay (RealHunt, 2026-12-14). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/paraguay (RealHunt, 2026-12-15). Licence CC BY 4.0: quote it with a link to the page.

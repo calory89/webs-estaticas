@@ -1,6 +1,6 @@
 Title: Houses for sale in Chile (6, from €63,980) · RealHunt
 URL: https://realhunt.co/homes/chile
-Updated: 2026-12-14
+Updated: 2026-12-15
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Chile
@@ -11,9 +11,9 @@ List last changed 14 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best scoreNew€63,980Wooden country house with a pool deck on 5,000 m²Valle Quepilcho, Valparaíso265 m² · 1 bed · €241/m² · 8 days on RealHunt](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61)
-- [CheapestNew€71,292Renovated 4-bedroom house in La CaleraArtificio, La Calera116 m² · 4 bed · €615/m² · Added today](https://realhunt.co/deal/cl-artificio-house-71k-gpl8)
-- [Most space for the moneyNew€109,6806-bedroom country house on 4 hectares near FrutillarCollihuinco, Los Lagos200 m² · 6 bed · €548/m² · Added today](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd)
+- [Best scoreNew€63,980Wooden country house with a pool deck on 5,000 m²Valle Quepilcho, Valparaíso265 m² · 1 bed · €241/m² · 9 days on RealHunt](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61)
+- [CheapestNew€71,292Renovated 4-bedroom house in La CaleraArtificio, La Calera116 m² · 4 bed · €615/m² · 1 day on RealHunt](https://realhunt.co/deal/cl-artificio-house-71k-gpl8)
+- [Most space for the moneyNew€109,6806-bedroom country house on 4 hectares near FrutillarCollihuinco, Los Lagos200 m² · 6 bed · €548/m² · 1 day on RealHunt](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd)
 
 RealHunt lists 6 houses for sale in Chile today, priced from €63,980 to €210,220. The cheapest costs €63,980: [Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61), in Valle Quepilcho (265 m², 1 bedroom). The median price is €105,455 (€615/m²), against €95,000 (€800/m²) for the 2125 homes on RealHunt in 43 countries.
 
@@ -35,7 +35,7 @@ Median size
 Top score
 92
 
-Data of 14 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 15 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,12 +43,12 @@ Data of 14 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Chile)
 
-- [Score 92New€63,980Wooden country house with a pool deck on 5,000 m²Valle Quepilcho, Valparaíso265 m² · 1 bed · €241/m² · 8 days on RealHuntA wooden country house of about 265 m² with land of about 5,000 m² in Valle Quepilcho near Melosilla, Valparaíso region, in a quiet, nature-filled…](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61)
-- [Score 91New€88,4635-bedroom house with two terraces and garden on a 480 m² plot in Colina, north of SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 bed · €553/m² · 11 days on RealHuntA 160 m² house on a large 480 m² plot in Villa El Olivar, Colina, 200 m from the Los Libertadores road.](https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6)
-- [Score 89€105,455Move-in ready 3-bedroom house with pool and valley viewsLimache, Valparaíso Region126 m² · 3 bed · €837/m² · 16 days on RealHuntMove-in ready house of 126 m2 with 3 bedrooms and 2 bathrooms, including an en-suite main bedroom.](https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k)
-- [Score 86New€109,6806-bedroom country house on 4 hectares near FrutillarCollihuinco, Los Lagos200 m² · 6 bed · €548/m² · Added todayA two-storey 200 m² house with 6 bedrooms on a fully fenced, gently rolling 4-hectare property in Collihuinco, Purranque, about 45 km from…](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd)
-- [Score 80New€210,2203-bedroom house with garden and volcano viewsPucón, Cautín160 m² · 3 bed · €1,314/m² · 4 days on RealHuntThe house has three bedrooms, two bathrooms and an open-plan dining room, kitchen and living room.](https://realhunt.co/deal/cl-pucon-house-garden-volcano-views-207k)
-- [Score 84New€71,292Renovated 4-bedroom house in La CaleraArtificio, La Calera116 m² · 4 bed · €615/m² · Added todayA spacious two-storey house of about 116 m² on a 136 m² plot in the established Artificio area of La Calera, with quick access to Route 5 North.](https://realhunt.co/deal/cl-artificio-house-71k-gpl8)
+- [Score 92New€63,980Wooden country house with a pool deck on 5,000 m²Valle Quepilcho, Valparaíso265 m² · 1 bed · €241/m² · 9 days on RealHuntA wooden country house of about 265 m² with land of about 5,000 m² in Valle Quepilcho near Melosilla, Valparaíso region, in a quiet, nature-filled…](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61)
+- [Score 91New€88,4635-bedroom house with two terraces and garden on a 480 m² plot in Colina, north of SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 bed · €553/m² · 12 days on RealHuntA 160 m² house on a large 480 m² plot in Villa El Olivar, Colina, 200 m from the Los Libertadores road.](https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6)
+- [Score 89€105,455Move-in ready 3-bedroom house with pool and valley viewsLimache, Valparaíso Region126 m² · 3 bed · €837/m² · 17 days on RealHuntMove-in ready house of 126 m2 with 3 bedrooms and 2 bathrooms, including an en-suite main bedroom.](https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k)
+- [Score 86New€109,6806-bedroom country house on 4 hectares near FrutillarCollihuinco, Los Lagos200 m² · 6 bed · €548/m² · 1 day on RealHuntA two-storey 200 m² house with 6 bedrooms on a fully fenced, gently rolling 4-hectare property in Collihuinco, Purranque, about 45 km from…](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd)
+- [Score 84New€71,292Renovated 4-bedroom house in La CaleraArtificio, La Calera116 m² · 4 bed · €615/m² · 1 day on RealHuntA spacious two-storey house of about 116 m² on a 136 m² plot in the established Artificio area of La Calera, with quick access to Route 5 North.](https://realhunt.co/deal/cl-artificio-house-71k-gpl8)
+- [Score 80New€210,2203-bedroom house with garden and volcano viewsPucón, Cautín160 m² · 3 bed · €1,314/m² · 5 days on RealHuntThe house has three bedrooms, two bathrooms and an open-plan dining room, kitchen and living room.](https://realhunt.co/deal/cl-pucon-house-garden-volcano-views-207k)
 
 ### Compare the 6 homes, cheapest first
 
@@ -103,9 +103,9 @@ By budget [Under €100,000 3](https://realhunt.co/homes/chile/under-100000) [Un
 
 By feature [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-chile) [Over 120 m² 5](https://realhunt.co/cheap-houses/over-120-sqm-in-chile)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 168](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 107](https://realhunt.co/homes/italy) [Greece 91](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Japan 28](https://realhunt.co/homes/japan) [Canada 28](https://realhunt.co/homes/canada) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Finland 5](https://realhunt.co/homes/finland) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 167](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 105](https://realhunt.co/homes/italy) [Greece 90](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 5 of these 6 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 6 of these 6 homes were checked against the original listing in the last 30 days.
 
 These listings come from green-acres.fr (4), cl.green-acres.com (1), green-acres.es (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
@@ -114,4 +114,4 @@ These listings come from green-acres.fr (4), cl.green-acres.com (1), green-acres
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Chile](https://realhunt.co/sitemap/chile)
 
 ---
-Source: https://realhunt.co/homes/chile (RealHunt, 2026-12-14). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/chile (RealHunt, 2026-12-15). Licence CC BY 4.0: quote it with a link to the page.
