@@ -71520,14 +71520,16 @@
    "docs_url": "https://www.aterraestate.com/opportunity-list/jimbaran-cliffside-reserve",
    "permit_number": null,
    "docs_listed": [
-    "7 villas (text also says one 3BR and five 1BR), 1BR about 63 m2 on 124-170 m2 plots",
+    "7 one-bedroom villas, each with a private pool: 4 Studio villas (47 m2) and 3 Villa XL (63 m2)",
+    "indoor area about 47-63 m2, plot about 119-173 m2 per villa (depending on unit type)",
+    "about 270 m from Jimbaran Beach",
     "from USD 249,000 taxes included",
-    "29-year Hak Sewa leasehold with extension rights, registered lease agreement; Pink Zone",
+    "29-year Hak Sewa leasehold with extension rights, registered land lease agreement; Pink Zone (tourism land)",
     "handover Q2 2027; 30% down, instalments by construction progress",
-    "estimated ROI 13-15%, rental yield 8-12%, payback 7-9 years",
+    "estimated ROI 13-15%, rental yield about 8-12%, payback about 7-9 years (not stated as guaranteed)",
     "floor plan tab in gallery"
    ],
-   "note": "Seven-villa off-plan collection in Jimbaran sold through Aterra Estate from USD 249,000 on a 29-year leasehold with Q2 2027 handover; the developer is not named, unit count and distance to the beach differ within the same page, and no permit or construction information is published (checked 31 Oct 2026)",
+   "note": "Seven one-bedroom private-pool villas off-plan in Jimbaran (four 47 m2 Studio villas and three 63 m2 Villa XL, plots of about 119-173 m2, about 270 m from Jimbaran Beach), sold through Aterra Estate from USD 249,000 on a 29-year leasehold with Q2 2027 handover. The listing was corrected on 4 Dec 2026 and the unit mix and beach distance are now consistent; the developer is still not named and no permit number or construction progress is published (checked 15 Dec 2026)",
    "added": "2026-10-31",
    "seed": {
     "price": 249000,
@@ -71546,7 +71548,7 @@
     "developer_delivered": null,
     "units": 7,
     "payment_plan": "30% down payment, staged instalments by construction progress",
-    "price_per_m2": 3952,
+    "price_per_m2": null,
     "progress_updates": false
    },
    "disclosure": {
@@ -71577,14 +71579,14 @@
    },
    "claims": [
     {
-     "claim": "Number of villas (7 vs one 3BR plus five 1BR)",
-     "status": "contradicted",
+     "claim": "7 one-bedroom villas: 4 Studio (47 m2) and 3 Villa XL (63 m2)",
+     "status": "unverified",
      "by": "none",
      "source": "https://www.aterraestate.com/opportunity-list/jimbaran-cliffside-reserve"
     },
     {
-     "claim": "Distance to Jimbaran Beach (270 m vs 10-15 minutes)",
-     "status": "contradicted",
+     "claim": "About 270 m to Jimbaran Beach",
+     "status": "unverified",
      "by": "none",
      "source": "https://www.aterraestate.com/opportunity-list/jimbaran-cliffside-reserve"
     },
@@ -71637,11 +71639,11 @@
     "original_handover": null,
     "delay_months": null,
     "unit_types": [
-     "1BR villa",
-     "3BR villa"
+     "1BR Studio villa (47 m2)",
+     "1BR Villa XL (63 m2)"
     ],
-    "size_min_m2": 63.0,
-    "size_max_m2": null,
+    "size_min_m2": 47.0,
+    "size_max_m2": 63.0,
     "price_min": 249000.0,
     "price_max": null,
     "currency": "USD",
@@ -71652,7 +71654,7 @@
     "service_charge": null,
     "brand": null,
     "amenities": [
-     "private pools",
+     "private pool in every villa",
      "furnished",
      "gated access with 24/7 security",
      "parking"
@@ -71664,7 +71666,8 @@
    },
    "positives": [
     "Price stated as including taxes",
-    "Floor plan and lease term published"
+    "Floor plan and lease term published",
+    "Unit mix, sizes and plot sizes published per villa type (listing corrected 4 Dec 2026)"
    ],
    "flags": [],
    "sources": [
