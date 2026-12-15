@@ -18,6 +18,7 @@ const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span
 function tabs() {
   $('#tabs').innerHTML = TABS.map(([k, l]) => `<span class="tab${S.tab === k ? ' on' : ''}" data-k="${k}">${l}</span>`).join('');
   $('#tabs').onclick = (e) => { const x = e.target.closest('.tab'); if (!x) return; S.tab = x.dataset.k; tabs(); show(); };
+  $('#tabs').onkeydown = (e) => { if (e.key !== 'Enter' && e.key !== ' ') return; const x = e.target.closest('.tab'); if (!x) return; e.preventDefault(); S.tab = x.dataset.k; tabs(); show(); };
 }
 async function guard(fn) {
   body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
