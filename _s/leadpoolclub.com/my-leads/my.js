@@ -1,7 +1,7 @@
 // LeadPool Club company panel (/my-leads/): batches received, status per lead, alerts, earnings, templates,
 // Brevo webhook, suppression list and CSV with tracking links. 5-dec-2026. EN / ES.
 import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=2';
-import { studio } from '/my-leads/studio.js?v=1';
+import { studio } from '/my-leads/studio.js?v=2';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);

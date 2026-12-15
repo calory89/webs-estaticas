@@ -250,6 +250,7 @@ async function today() {
      ${pend.length ? `<p class="mut">${t('Waiting', 'Esperando')}: ${pend.slice(0, 8).map((o) => esc(o.name || '-')).join(', ')}</p>` : ''}</div>
    <div class="card"><h2>${t('Last 7 days against the 7 before', 'Últimos 7 días frente a los 7 anteriores')}</h2><div class="kpis">${['registered', 'project', 'approved', 'intro', 'sale'].map(ww).join('') || `<p class="mut">-</p>`}</div></div>
    ${goalsCard(b, fm)}
+   <div class="card"><h2>${t('Notice in the panels', 'Aviso en los paneles')}</h2><p class="mut">${t('A short line shown on top of My leads and this console, for maintenance or news. Leave it empty to hide it.', 'Una línea corta que sale arriba en Mis leads y en esta consola, para mantenimiento o novedades. Déjala vacía para quitarla.')}</p><div class="row"><input id="pn" maxlength="240" value="${esc((b.settings || {}).panel_notice || '')}" style="max-width:560px"><button class="btn blue" id="pns" type="button">${t('Save', 'Guardar')}</button></div><p id="pnm"></p></div>
    ${growthCard(gw)}${surveyCard(sv)}
    ${fresh(fr)}
    <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
@@ -266,6 +267,7 @@ async function today() {
        <p>${t('Up to', 'Hasta')} <b>${nf(Math.min(n, tot))}</b> ${t('leads could go in this batch', 'leads podrían ir en esta tanda')} (${t('asked', 'pedidos')} ${nf(n)}, ${t('available in its zones', 'disponibles en sus zonas')} ${nf(tot)}).</p>
        <p class="mut">${t('The real release also skips leads that already got', 'La tanda real además salta los leads que ya recibieron')} ${nf(st.max_sends_per_lead_30d || 2)} ${t('sends in 30 days, unsubscribes, duplicates of the company\'s own leads and Eco Beach City investors.', 'envíos en 30 días, las bajas, los duplicados de los leads propios de la empresa y los inversores de Eco Beach City.')}</p>`; };
   const gb = $('#goal-edit'); if (gb) gb.onclick = () => editGoals(b.settings || {});
+  const pns = $('#pns'); if (pns) pns.onclick = async () => { const v = $('#pn').value.trim(); try { await rpc('lp_admin_set_setting', { p_key: 'panel_notice', p_value: v }); audit('set_setting', 'panel_notice', { value: v }); $('#pnm').innerHTML = `<span class="okmsg">${v ? t('Shown in the panels.', 'Se ve en los paneles.') : t('Notice removed.', 'Aviso quitado.')}</span>`; } catch (e) { $('#pnm').innerHTML = `<span class="errmsg">${esc(e.message)}</span>`; } };
   const mr = $('#mrep'); if (mr) mr.onclick = () => monthReport({ b, fm, gw, sv, sat, fr });
   if (orgs.length) { $('#sim-o').onchange = sim; $('#sim-n').oninput = sim; sim(); } else $('#sim-r').innerHTML = `<p class="mut">${t('No companies yet.', 'Aún no hay empresas.')}</p>`;
   body.onclick = (e) => { const g = e.target.closest('[data-go]'); if (g) { S.tab = g.dataset.go; tabs(); show(); } };

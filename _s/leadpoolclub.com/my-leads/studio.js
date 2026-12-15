@@ -16,8 +16,19 @@ const DEF = {
   it: ['{name}, cerchi ancora a {zone}?', 'Ciao {name},\n\nHai chiesto informazioni per comprare una casa in Indonesia, quindi questo potrebbe interessarti: {project}, a {zone}, da {price}.\n\n- {point1}\n- {point2}\n\nPrenota una chiamata di 15 minuti: {call_link}\nOppure vieni a vederlo: {visit_link}\n\nLo cerchi per viverci o per affittarlo? Rispondi a questa email.\n\nNon ti interessa? Un clic: {unsubscribe_url}\n\n{your_name}'],
   nl: ['{name}, zoek je nog in {zone}?', 'Hallo {name},\n\nJe vroeg naar een huis kopen in Indonesië, dus dit kan je interesseren: {project}, in {zone}, vanaf {price}.\n\n- {point1}\n- {point2}\n\nPlan een gesprek van 15 minuten: {call_link}\nOf kom kijken: {visit_link}\n\nZoek je om er te wonen of om te verhuren? Beantwoord gewoon deze e-mail.\n\nGeen interesse? Eén klik: {unsubscribe_url}\n\n{your_name}'],
 };
+const KINDS = [['first', t('First email', 'Primer email')], ['visit', t('After a visit or call', 'Tras una visita o llamada')], ['later', t('Not now: write again in 3 months', 'Ahora no: volver a escribir en 3 meses')]];
+const DEF2 = {
+  visit: {
+    en: ['{name}, thank you for your time', 'Hi {name},\n\nThank you for your time today. As promised, here are the plans and the price list of {project}: {interested_url}\n\nIs there anything you would like me to check for you (payment plan, rental figures we can document, legal steps)?\n\nIf you prefer to stop these emails: {unsubscribe_url}\n\n{your_name}'],
+    es: ['{name}, gracias por tu tiempo', 'Hola {name}:\n\nGracias por tu tiempo hoy. Como te dije, aquí tienes los planos y la lista de precios de {project}: {interested_url}\n\n¿Quieres que te revise algo más (calendario de pagos, cifras de alquiler que podamos documentar, pasos legales)?\n\nSi prefieres no recibir más emails: {unsubscribe_url}\n\n{your_name}'],
+  },
+  later: {
+    en: ['{name}, a quick hello from {zone}', 'Hi {name},\n\nA few months ago you told us it was not the right time. No pressure at all: is it still on your mind to buy in {zone}?\n\nIf it is, just reply and I will send you what is available now. If not, one click and we will not write again: {unsubscribe_url}\n\n{your_name}'],
+    es: ['{name}, un saludo desde {zone}', 'Hola {name}:\n\nHace unos meses nos dijiste que no era el momento. Sin ninguna prisa: ¿sigues pensando en comprar en {zone}?\n\nSi es así, responde y te envío lo que hay disponible ahora. Si no, un clic y no volvemos a escribirte: {unsubscribe_url}\n\n{your_name}'],
+  },
+};
 const PF = [['project', t('Project name', 'Nombre del proyecto')], ['price', t('Price from', 'Precio desde')], ['point1', t('Difference 1', 'Diferencia 1')], ['point2', t('Difference 2', 'Diferencia 2')],
-  ['call_link', t('Link to book a call', 'Enlace para reservar llamada')], ['visit_link', t('Link to book a visit', 'Enlace para reservar visita')], ['your_name', t('Your name', 'Tu nombre')]];
+  ['call_link', t('Link to book a call', 'Enlace para reservar llamada')], ['visit_link', t('Link to book a visit', 'Enlace para reservar visita')], ['your_name', t('Your name', 'Tu nombre')], ['desc', t('Short description for the project page', 'Descripción corta para la ficha del proyecto')], ['photo', t('Link to a photo (https://...)', 'Enlace a una foto (https://...)')], ['contact', t('Contact email for buyers', 'Email de contacto para compradores')]];
 const QR0 = [
   [t('What is leasehold?', '¿Qué es el leasehold?'), t('Foreigners usually buy on leasehold: a long lease (often 25 to 30 years, extendable) registered with a notary. We send you the draft contract and you can review it with your own lawyer before paying anything.', 'Los extranjeros suelen comprar en leasehold: un arrendamiento largo (a menudo de 25 a 30 años, ampliable) registrado ante notario. Te enviamos el borrador del contrato y puedes revisarlo con tu propio abogado antes de pagar nada.')],
   [t('Price list and plans', 'Lista de precios y planos'), t('Here is the price list and the plans of the units that are still available. Tell me which one you like and I will send you the payment schedule.', 'Aquí tienes la lista de precios y los planos de las unidades que siguen disponibles. Dime cuál te gusta y te envío el calendario de pagos.')],
@@ -28,7 +39,7 @@ const TONE = [/guarante\w*\s+(return|yield|income|rent)/i, /garantiz\w*\s+(renta
 
 const ls = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || 'null') ?? d; } catch (e) { return d; } };
 const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* full */ } };
-const tplOf = (l) => (ls('lp-tpl', {})[l] || DEF[l] || DEF.en);
+const tplOf = (l, k) => { k = k || 'first'; const key = k === 'first' ? l : k + ':' + l; const sv = ls('lp-tpl', {})[key]; if (sv) return sv; if (k === 'first') return DEF[l] || DEF.en; return (DEF2[k] || {})[l] || (DEF2[k] || {}).en; };
 
 function fill(txt, lead, proj) {
   const z = lead ? (Object.entries(lead.interests || {}).sort((a, b) => b[1] - a[1])[0] || [])[0] : '';
@@ -52,15 +63,25 @@ function check(subject, body) {
   return out;
 }
 
+function projectPage(p) {
+  const H = (v) => esc(String(v || '')), ph = /^https:\/\//.test(p.photo || '') ? p.photo : '';
+  return `<!doctype html><html lang="${ES ? 'es' : 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${H(p.project)}</title><style>body{font:16px/1.6 Inter,Arial,sans-serif;color:#0b1b33;margin:0;background:#f3f6fa}.w{max-width:760px;margin:0 auto;padding:28px 20px}.c{background:#fff;border-radius:16px;padding:26px;box-shadow:0 10px 30px rgba(11,27,51,.08)}h1{font-size:30px;line-height:1.15;margin:0 0 6px}.m{color:#5b6b82}img{width:100%;border-radius:12px;margin:0 0 18px}ul{padding-left:20px}a.b{display:inline-block;background:#c2521a;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;margin:6px 8px 0 0}a.s{background:#0b1b33}</style></head><body><div class="w"><div class="c">
+${ph ? `<img src="${H(ph)}" alt="${H(p.project)}">` : ''}<h1>${H(p.project) || t('Your project', 'Tu proyecto')}</h1><p class="m">${H(p.zone || '')}${p.price ? ' · ' + t('from', 'desde') + ' ' + H(p.price) : ''}</p>
+${p.desc ? `<p>${H(p.desc)}</p>` : ''}${p.point1 || p.point2 ? `<ul>${p.point1 ? `<li>${H(p.point1)}</li>` : ''}${p.point2 ? `<li>${H(p.point2)}</li>` : ''}</ul>` : ''}
+<p>${/^https?:\/\//.test(p.call_link || '') ? `<a class="b" href="${H(p.call_link)}">${t('Book a 15-minute call', 'Reserva una llamada de 15 minutos')}</a>` : ''}${/^https?:\/\//.test(p.visit_link || '') ? `<a class="b s" href="${H(p.visit_link)}">${t('Book a visit', 'Reserva una visita')}</a>` : ''}</p>
+${p.contact ? `<p class="m">${t('Questions', 'Preguntas')}: <a href="mailto:${H(p.contact)}">${H(p.contact)}</a></p>` : ''}${p.your_name ? `<p class="m">${H(p.your_name)}</p>` : ''}
+<p class="m" style="font-size:13px;margin-top:22px">${t('Prices and availability to be confirmed in writing by the developer. This sheet is not an offer of returns.', 'Precios y disponibilidad a confirmar por escrito por el promotor. Esta ficha no es una oferta de rentabilidad.')}</p></div></div></body></html>`;
+}
 export async function studio(el, batchId) {
   const proj = ls('lp-proj', {});
   let leads = [];
   if (batchId) { try { leads = (await rpc('lp_my_batch_rows', { p_batch: batchId })).filter((r) => !r.opted_out).slice(0, 300); } catch (e) { leads = []; } }
-  let lang = ES ? 'es' : 'en';
+  let lang = ES ? 'es' : 'en', kind = 'first';
   el.innerHTML = `<div class="card lps"><h2>${t('Template studio', 'Estudio de plantillas')}</h2>
     <p class="mut">${t('One template per buyer language. The preview uses a real lead of your last batch, with their own unsubscribe and tracking links. Saved in this browser.', 'Una plantilla por idioma del comprador. La vista previa usa un lead real de tu última tanda, con sus propios enlaces de baja y seguimiento. Se guarda en este navegador.')}</p>
     <details class="lps-p"><summary>${t('Your project details (used in every language)', 'Datos de tu proyecto (se usan en todos los idiomas)')}</summary><div class="lps-g">${PF.map(([k, l]) => `<label class="f">${l}<input data-p="${k}" value="${esc(proj[k] || '')}"></label>`).join('')}</div></details>
     <div class="lps-cols"><div>
+      <label class="f">${t('Which email', 'Qué email')}<select id="lps-k">${KINDS.map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></label>
       <label class="f">${t('Language of the template', 'Idioma de la plantilla')}<select id="lps-l">${LANGS.map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></label>
       <label class="f">${t('Subject', 'Asunto')}<input id="lps-s"></label>
       <label class="f">${t('Email', 'Email')}<textarea id="lps-b" rows="14"></textarea></label>
@@ -74,12 +95,13 @@ export async function studio(el, batchId) {
       <p class="row"><button class="btn" id="lps-cs" type="button">${t('Copy subject', 'Copiar asunto')}</button><button class="btn" id="lps-cb" type="button">${t('Copy email', 'Copiar email')}</button><a class="btn blue" id="lps-mail" href="#">${t('Open in my email', 'Abrir en mi correo')}</a></p>
       <p class="mut">${t('Nothing is sent from LeadPool: your own email app opens with the text ready.', 'LeadPool no envía nada: se abre tu propia aplicación de correo con el texto listo.')}</p>
     </div></div></div>
+    <div class="card"><h2>${t('Project page for buyers', 'Ficha del proyecto para compradores')}</h2><p class="mut">${t('A one-page sheet made from your project details, to attach or host on your own site. It never contains data of your leads.', 'Una ficha de una página hecha con los datos de tu proyecto, para adjuntarla o subirla a tu propia web. Nunca lleva datos de tus leads.')}</p><button class="btn blue" id="lps-page" type="button">${t('Download project page', 'Descargar ficha del proyecto')}</button> <span id="lps-pm" class="mut"></span></div>
     <div class="card"><h2>${t('Quick replies', 'Respuestas rápidas')}</h2><p class="mut">${t('Answers you give often. Copy and paste them into your replies.', 'Respuestas que das a menudo. Cópialas y pégalas en tus respuestas.')}</p><div id="lps-qr"></div>
       <p class="row"><button class="btn" id="lps-qa" type="button">${t('Add a quick reply', 'Añadir respuesta rápida')}</button></p></div>`;
   if (!$('#lps-css')) { const s = document.createElement('style'); s.id = 'lps-css'; s.textContent = '.lps-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}@media(max-width:900px){.lps-cols{grid-template-columns:1fr}}.lps-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 16px;margin-top:8px}.lps-p summary{cursor:pointer;font-weight:600;margin:6px 0 4px}.lps-var{border:1px solid var(--line);background:var(--paper,#fff);border-radius:6px;padding:1px 6px;font:12.5px ui-monospace,Menlo,monospace;cursor:pointer;color:var(--ink);margin:2px 0}.lps-pv{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg,#f6f9fc)}.lps-ps{font-weight:700;margin:0 0 10px}.lps-pb{white-space:pre-wrap;font:14px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-wrap:anywhere}#lps-chk ul{margin:8px 0 0;padding-left:18px}#lps-chk li.r{color:#b42318;font-weight:600}#lps-chk li.o{color:#9a5b00}#lps-chk .ok{color:#13805a;font-weight:600}.lps-q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px}.lps-q h3{margin:0 0 6px;font-size:15px}.lps-q p{margin:0 0 8px;white-space:pre-wrap}html.lpx-d .lps-pv{background:#0f1b30}'; document.head.appendChild(s); }
   const S = $('#lps-s'), B = $('#lps-b'), L = $('#lps-l'), sel = $('#lps-lead');
   const lead = () => leads[+sel.value] || null;
-  const load = () => { const [s, b] = tplOf(lang); L.value = lang; S.value = s; B.value = b; draw(); };
+  const load = () => { const [s, b] = tplOf(lang, kind); L.value = lang; S.value = s; B.value = b; draw(); };
   const draw = () => {
     const p = ls('lp-proj', {}), ld = lead();
     $('.lps-ps').textContent = fill(S.value, ld, p); $('.lps-pb').textContent = fill(B.value, ld, p);
@@ -89,11 +111,12 @@ export async function studio(el, batchId) {
   };
   const auto = () => { const ld = lead(); const l = ld && DEF[(ld.language || '').slice(0, 2)] ? (ld.language || '').slice(0, 2) : null; $('#lps-auto').textContent = l ? t('Template chosen by the lead\'s language: ', 'Plantilla elegida por el idioma del lead: ') + LANGS.find((x) => x[0] === l)[1] : ''; if (l && l !== lang) { lang = l; load(); } else draw(); };
   L.onchange = () => { lang = L.value; load(); };
+  $('#lps-k').onchange = () => { kind = $('#lps-k').value; load(); };
   S.oninput = draw; B.oninput = draw; sel.onchange = auto;
   el.querySelectorAll('[data-p]').forEach((i) => { i.oninput = () => { const p = ls('lp-proj', {}); p[i.dataset.p] = i.value.trim(); put('lp-proj', p); draw(); }; });
   el.querySelectorAll('.lps-var').forEach((b) => { b.onclick = () => { const v = '{' + b.dataset.v + '}', a = B.selectionStart ?? B.value.length; B.value = B.value.slice(0, a) + v + B.value.slice(B.selectionEnd ?? a); B.focus(); B.selectionStart = B.selectionEnd = a + v.length; draw(); }; });
-  $('#lps-save').onclick = () => { const all = ls('lp-tpl', {}); all[lang] = [S.value, B.value]; put('lp-tpl', all); $('#lps-save').textContent = t('Saved', 'Guardada'); setTimeout(() => { $('#lps-save').textContent = t('Save template', 'Guardar plantilla'); }, 1200); };
-  $('#lps-reset').onclick = () => { if (!confirm(t('Replace this template with the default one?', '¿Cambiar esta plantilla por la de serie?'))) return; const all = ls('lp-tpl', {}); delete all[lang]; put('lp-tpl', all); load(); };
+  $('#lps-save').onclick = () => { const all = ls('lp-tpl', {}); all[kind === 'first' ? lang : kind + ':' + lang] = [S.value, B.value]; put('lp-tpl', all); $('#lps-save').textContent = t('Saved', 'Guardada'); setTimeout(() => { $('#lps-save').textContent = t('Save template', 'Guardar plantilla'); }, 1200); };
+  $('#lps-reset').onclick = () => { if (!confirm(t('Replace this template with the default one?', '¿Cambiar esta plantilla por la de serie?'))) return; const all = ls('lp-tpl', {}); delete all[kind === 'first' ? lang : kind + ':' + lang]; put('lp-tpl', all); load(); };
   const copy = (txt, b) => { navigator.clipboard && navigator.clipboard.writeText(txt).then(() => { const o = b.textContent; b.textContent = t('Copied', 'Copiado'); setTimeout(() => { b.textContent = o; }, 1100); }); };
   $('#lps-cs').onclick = (e) => copy($('.lps-ps').textContent, e.target);
   $('#lps-cb').onclick = (e) => copy($('.lps-pb').textContent, e.target);
@@ -108,5 +131,6 @@ export async function studio(el, batchId) {
     };
   };
   $('#lps-qa').onclick = () => { const h = prompt(t('Title of the quick reply', 'Título de la respuesta rápida')); if (!h) return; const b = prompt(t('Text', 'Texto')); if (!b) return; const list = ls('lp-qr', null) || QR0.slice(); list.push([h.trim(), b]); put('lp-qr', list); qr(); };
+  $('#lps-page').onclick = () => { const p = ls('lp-proj', {}); if (!p.project) { $('#lps-pm').textContent = t('First fill in the project name in Your project details.', 'Primero rellena el nombre del proyecto en Datos de tu proyecto.'); return; } const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([projectPage(p)], { type: 'text/html;charset=utf-8' })); a.download = (p.project || 'project').toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.html'; a.click(); $('#lps-pm').textContent = ''; };
   qr(); load(); auto();
 }
