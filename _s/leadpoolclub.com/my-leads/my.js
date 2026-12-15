@@ -11,7 +11,7 @@ window.LP_LABELS = ES
 const STATUS = [['new', t('New', 'Nuevo')], ['contacted', t('Contacted', 'Contactado')], ['replied', t('Replied', 'Respondió')], ['call', t('Call', 'Llamada')], ['visit', t('Visit', 'Visita')],
   ['reserved', t('Reserved', 'Reservó')], ['bought', t('Bought', 'Compró')], ['not_interested', t('Not interested', 'No le interesa')], ['wrong_contact', t('Wrong contact', 'Contacto erróneo')]];
 const S = { tab: 'batches', batch: null, rows: [] };
-const TABS = [['batches', t('My batches', 'Mis tandas')], ['alerts', t('Hot now', 'Calientes ahora')], ['money', t('Earnings', 'Ganancias')], ['send', t('How to send', 'Cómo enviar')], ['data', t('Unsubscribes & duplicates', 'Bajas y duplicados')]];
+const TABS = [['batches', t('My batches', 'Mis tandas')], ['alerts', t('Hot now', 'Calientes ahora')], ['money', t('Earnings', 'Ganancias')], ['send', t('How to send', 'Cómo enviar')], ['data', t('Unsubscribes & duplicates', 'Bajas y duplicados')], ['help', t('Help', 'Ayuda')]];
 const body = $('#body');
 const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
 
@@ -42,9 +42,11 @@ async function batches() {
    <div class="card lpx-next"><p class="lpx-nt">${esc(nextTxt)}</p>${b.batches.length && nx.or_when_used ? `<div class="lpx-tide"><i style="--w:${Math.min(100, Math.round((b.batches[0].used / nx.or_when_used) * 100))}%"></i></div><p class="lpx-tl">${nf(b.batches[0].used)} / ${nf(nx.or_when_used)} ${t('leads worked from your last batch', 'leads trabajados de tu última tanda')}</p>` : ''}${tip}<p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>
    <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
       at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button>` })}</div>
+   <div id="srv"></div>
    <div class="card"><h2>${t('Search all your leads', 'Buscar en todos tus leads')}</h2><div class="row"><input id="gq" type="search" placeholder="${t('Name, email, country or status, in every batch', 'Nombre, email, país o estado, en todas las tandas')}" aria-label="${t('Search all your leads', 'Buscar en todos tus leads')}" style="max-width:420px"><button class="btn blue" id="gqb" type="button">${t('Search', 'Buscar')}</button><button class="btn" id="gqa" type="button">${t('See all', 'Ver todos')}</button></div></div>
    <div id="rows"></div>`;
   const gs = () => openBatch('all', $('#gq').value.trim()); $('#gqb').onclick = gs; $('#gqa').onclick = () => { $('#gq').value = ''; gs(); }; $('#gq').onkeydown = (e) => { if (e.key === 'Enter') gs(); };
+  survey(b);
   if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
 }
 async function openBatch(id, q) {
@@ -188,7 +190,39 @@ async function data() {
   $('#dl').onclick = () => csv(sup, 'leadpool-do-not-email.csv');
 }
 
-const VIEWS = { batches, alerts, money, send, data };
+// tanda 26: one-question survey per worked batch, and the help tab
+async function survey(b) {
+  const done = await rpc('lp_my_surveys').catch(() => ({}));
+  const x = (b.batches || []).find((y) => y.n && y.used / y.n >= 0.3 && !(done || {})[y.batch_id]);
+  if (!x || !$('#srv')) return;
+  $('#srv').innerHTML = `<div class="card"><h2>${t('One question about your batch of', 'Una pregunta sobre tu tanda del')} ${dt(x.at)}</h2><p class="mut">${t('How useful were these leads for your sales team? It helps us choose your next batch.', '¿Lo útiles que fueron estos leads para tu equipo comercial? Nos ayuda a elegir tu próxima tanda.')}</p>
+    <div class="row" role="group" aria-label="${t('From 1, not useful, to 5, very useful', 'De 1, nada útil, a 5, muy útil')}">${[1, 2, 3, 4, 5].map((n) => `<button class="btn" type="button" data-sv="${n}">${n}</button>`).join('')}<span class="mut">${t('1 not useful · 5 very useful', '1 nada útil · 5 muy útil')}</span></div>
+    <input id="svc" maxlength="1000" placeholder="${t('Anything to tell us? (optional)', '¿Algo que contarnos? (opcional)')}" style="margin-top:10px"></div>`;
+  $('#srv').onclick = async (e) => { const v = e.target.closest('[data-sv]'); if (!v) return;
+    try { await rpc('lp_batch_survey_add', { p_batch: x.batch_id, p_score: Number(v.dataset.sv), p_comment: $('#svc').value.trim() || null }); $('#srv').innerHTML = `<div class="card"><p class="okmsg">${t('Thank you. We use it to choose your next batch.', 'Gracias. Lo usamos para elegir tu próxima tanda.')}</p></div>`; }
+    catch (err) { alert(err.message); } };
+}
+const HELP = [
+  [t('How do batches work?', '¿Cómo funcionan las tandas?'), t('You get a first batch of buyers for your zones. The next one opens when you have worked about 30 % of the last batch (changed the status of the leads you contacted) or after 7 days.', 'Recibes una primera tanda de compradores para tus zonas. La siguiente se abre cuando has trabajado alrededor del 30 % de la última (cambiado el estado de los leads contactados) o pasados 7 días.')],
+  [t('What do the score and "ready to buy" mean?', '¿Qué significan la nota y "a punto de comprar"?'), t('The score (0-100) says how interested a buyer is in your zone, from what they opened, clicked, searched and answered. "Ready to buy" uses only the last 30-60 days of activity.', 'La nota (0-100) dice cuánto le interesa tu zona a un comprador, según lo que abrió, pulsó, buscó y respondió. "A punto de comprar" usa solo la actividad de los últimos 30-60 días.')],
+  [t('How do I change a status?', '¿Cómo cambio un estado?'), t('Use the status menu in the table, drag the card in the Board view, press 1 to 9 on a selected lead, or swipe the card on a phone. You can undo with the Undo button or Ctrl+Z.', 'Usa el menú de estado de la tabla, arrastra la tarjeta en la vista Tablero, pulsa del 1 al 9 sobre un lead seleccionado o desliza la tarjeta en el móvil. Puedes deshacer con el botón Deshacer o Ctrl+Z.')],
+  [t('Who sees my notes?', '¿Quién ve mis notas?'), t('Notes, reminders, tags, calls and visits are shared with your whole company. Other companies never see them.', 'Las notas, recordatorios, etiquetas, llamadas y visitas se comparten con toda tu empresa. Otras empresas nunca las ven.')],
+  [t('How do I send emails?', '¿Cómo envío los emails?'), t('From your own email tool. Download the CSV or Excel: each lead has its own unsubscribe and tracking links. The template studio in How to send prepares the text in the buyer\'s language.', 'Desde tu propia herramienta de email. Descarga el CSV o Excel: cada lead lleva sus enlaces de baja y seguimiento. El estudio de plantillas de Cómo enviar prepara el texto en el idioma del comprador.')],
+  [t('What happens when someone unsubscribes?', '¿Qué pasa cuando alguien se da de baja?'), t('They leave the whole network at once. Download the list in Unsubscribes & duplicates and block them in your email tool.', 'Sale de toda la red al momento. Descarga la lista en Bajas y duplicados y bloquéalos en tu herramienta de email.')],
+  [t('How much does it cost?', '¿Cuánto cuesta?'), t('Nothing to join and nothing per lead. You pay 5 % of the price only when a buyer from the network buys from you. Buyers that were already yours pay nothing.', 'Nada por entrar y nada por lead. Pagas el 5 % del precio solo cuando un comprador de la red te compra. Los compradores que ya eran tuyos no pagan nada.')],
+  [t('How do I declare a sale?', '¿Cómo declaro una venta?'), t('Mark the buyer as Bought and declare the sale with its price in your dashboard (Sales). We then send the invoice.', 'Marca al comprador como Compró y declara la venta con su precio en tu panel (Ventas). Después enviamos la factura.')],
+  [t('How do I protect my own leads?', '¿Cómo protejo mis propios leads?'), t('Upload them to the private vault before your first batch. They are encrypted on your computer and we never see them; any match is excluded from commission.', 'Súbelos a la caja fuerte privada antes de tu primera tanda. Se cifran en tu ordenador y nunca los vemos; cualquier coincidencia queda fuera de la comisión.')],
+  [t('Can I share a lead with a colleague?', '¿Puedo pasar un lead a un compañero?'), t('Yes. Open the lead and use "Copy link for my team", or assign it to a seller of your team.', 'Sí. Abre el lead y usa "Copiar enlace para mi equipo", o asígnalo a un vendedor de tu equipo.')],
+  [t('Keyboard shortcuts', 'Atajos de teclado'), t('Press ? to see them all: / to search, J and K to move, 1 to 9 for status, N for a note, E to copy the email, Enter to open the lead.', 'Pulsa ? para verlos todos: / para buscar, J y K para moverte, 1 a 9 para el estado, N para una nota, E para copiar el email, Intro para abrir el lead.')],
+  [t('I need help', 'Necesito ayuda'), t('Write to partners@leadpoolclub.com and we answer within one working day.', 'Escribe a partners@leadpoolclub.com y respondemos en un día laborable.')],
+];
+async function help() {
+  body.innerHTML = `<div class="card"><h2>${t('Help', 'Ayuda')}</h2><input id="hq" type="search" placeholder="${t('Search the help', 'Buscar en la ayuda')}" aria-label="${t('Search the help', 'Buscar en la ayuda')}" style="max-width:420px"><div id="hl" style="margin-top:14px"></div></div>`;
+  const draw = () => { const q = ($('#hq').value || '').toLowerCase().trim(), L = HELP.filter(([a, b]) => !q || (a + ' ' + b).toLowerCase().includes(q));
+    $('#hl').innerHTML = L.length ? L.map(([a, b]) => `<details class="lpx-scr"${q ? ' open' : ''}><summary>${esc(a)}</summary><p style="margin:8px 0 0">${esc(b)}</p></details>`).join('') : `<p class="mut">${t('Nothing found. Write to partners@leadpoolclub.com.', 'No se encontró nada. Escribe a partners@leadpoolclub.com.')}</p>`; };
+  $('#hq').oninput = draw; draw(); $('#hq').focus();
+}
+const VIEWS = { batches, alerts, money, send, data, help };
 function show() { guard(VIEWS[S.tab]); }
 (async () => {
   const s = await needLogin('/my-leads/'); if (!s) return;
