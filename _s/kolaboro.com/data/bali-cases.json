@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-15",
  "markets": 213,
  "countries": 94,
  "note": "Each project has a named page with sourced facts, except projects in Sumba (conflict of interest). Advertised claims, not verified facts.",
@@ -3955,13 +3955,13 @@
    "vscore": 0,
    "claims": {
     "verified": 0,
-    "unverified": 6,
-    "contradicted": 2
+    "unverified": 8,
+    "contradicted": 0
    },
    "stage": "off-plan",
    "delay": null,
    "overdue": null,
-   "profile": 10,
+   "profile": 11,
    "fp": {
     "sha256": "792619cde159b1502930947da4a1de59fe7d6c11f51bca8b3bcf11891d144392",
     "date": "2026-11-05"
@@ -558227,7 +558227,7 @@
   }
  ],
  "db": {
-  "updated": "2026-12-02",
+  "updated": "2026-12-15",
   "projects": 8701,
   "markets": 213,
   "countries": 94,
@@ -558235,8 +558235,8 @@
   "data_points": 211267,
   "claims": {
    "verified": 24401,
-   "unverified": 15070,
-   "contradicted": 1432
+   "unverified": 15072,
+   "contradicted": 1430
   },
   "claims_total": 40903,
   "deep_profiles": 8701,
@@ -558264,7 +558264,7 @@
   "register_watched": 1890
  },
  "seal": {
-  "date": "2026-12-02",
+  "date": "2026-12-15",
   "count": 1121,
   "root": "dfdd852fbbea964e8ddc591c33eefd5ec5cceb9425630c9862ed54ee3e955e92",
   "method": "root = sha256 of the lines \"ID SHA256\" (one per project with a fingerprint, sorted by id, each ending with a newline); each SHA256 is the hash of the developer page text as read by the agent; the root is timestamped in Bitcoin through OpenTimestamps"
