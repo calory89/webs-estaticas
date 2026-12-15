@@ -76,7 +76,7 @@ async function openBatch(id, q) {
     }) + (rows.length > 500 ? `<p class="mut">${t('Showing 500. Download the CSV for all.', 'Se muestran 500. Descarga el CSV para verlos todos.')}</p>` : '');
   };
   if (q) $('#flt').value = q;
-  $('#flt').oninput = draw; draw();
+  let ft = null; $('#flt').oninput = () => { clearTimeout(ft); ft = setTimeout(draw, 160); }; draw();
   insights(S.rows);
   if (ALL) $('#rows').scrollIntoView({ block: 'start' });
 }
@@ -142,17 +142,20 @@ body.addEventListener('click', async (e) => {
 });
 
 async function alerts() {
-  const r = await rpc('lp_my_alerts', { p_days: 14 });
+  const r = (await rpc('lp_my_alerts', { p_days: 14 })) || [];
   const K = { open: t('opened your email', 'abrió tu email'), click: t('clicked a link', 'hizo clic'), interest: t('said "I am interested"', 'dijo "me interesa"'), search: t('told us what they look for', 'nos dijo qué busca'),
     reply: t('replied', 'respondió'), call_booked: t('booked a call', 'reservó llamada'), visit: t('visited', 'visitó'), view: t('looked at projects', 'miró proyectos') };
-  body.innerHTML = `<div class="card"><h2>${t('Your leads that showed interest (14 days)', 'Tus leads que mostraron interés (14 días)')}</h2>
-    <p class="mut">${t('Call or write to these first: they are warm now.', 'Llama o escribe primero a estos: ahora están calientes.')}</p>
-    ${table(r.map((x) => ({ ...x, what: K[x.kind] || x.kind })), ['at', 'full_name', 'what', 'zone', 'score'], { at: (v) => dt(v) })}</div>`;
+  const W = { interest: 5, reply: 5, call_booked: 5, visit: 5, search: 4, click: 3, view: 2, open: 1 };
+  const by = {}; r.forEach((x) => { const k = x.full_name || '-'; const c = by[k] || (by[k] = { full_name: k, at: x.at, zone: x.zone, score: x.score, n: 0, w: 0, kinds: [] }); c.n++; c.w += W[x.kind] || 1; if (String(x.at) > String(c.at)) c.at = x.at; if (!c.kinds.includes(x.kind)) c.kinds.push(x.kind); });
+  const L = Object.values(by).sort((a, b2) => String(b2.at).localeCompare(String(a.at)) || b2.w - a.w);
+  body.innerHTML = `<p class="lpx-sum">${t('Leads that opened, clicked, searched or answered in the last 14 days, newest first. Call or write to them today: interest fades within days.', 'Leads que abrieron, hicieron clic, buscaron o respondieron en los últimos 14 días, el más reciente primero. Llámales o escríbeles hoy: el interés se enfría en pocos días.')}</p>
+   <div class="card"><h2>${t('Hot now', 'Calientes ahora')} (${nf(L.length)})</h2>${L.length ? `<div class="tw"><table><thead><tr><th data-k="at">${t('Last signal', 'Última señal')}</th><th data-k="full_name">${t('Name', 'Nombre')}</th><th data-k="what">${t('What they did', 'Qué hizo')}</th><th data-k="zone">${t('Zone', 'Zona')}</th><th data-k="score">${t('Score', 'Nota')}</th><th data-k="go">${t('Action', 'Acción')}</th></tr></thead><tbody>${L.map((c) => `<tr><td>${dt(c.at)}</td><td>${esc(c.full_name)}</td><td>${esc(c.kinds.map((k) => K[k] || k).join(', '))}${c.n > 1 ? ` <span class="mut">(${c.n})</span>` : ''}</td><td>${esc(c.zone || '-')}</td><td>${esc(c.score ?? '-')}</td><td><button class="btn sm blue" type="button" data-find="${esc(c.full_name)}">${t('Open and call', 'Abrir y llamar')}</button></td></tr>`).join('')}</tbody></table></div>` : `<p class="mut">${t('Nobody showed interest in the last 14 days yet. Connect Brevo or use the tracking links so opens and clicks show up here.', 'Nadie ha mostrado interés en los últimos 14 días todavía. Conecta Brevo o usa los enlaces de seguimiento para que aperturas y clics salgan aquí.')}</p>`}</div>`;
+  body.onclick = (e) => { const f = e.target.closest('[data-find]'); if (!f) return; S.tab = 'batches'; tabs(); show(); setTimeout(() => { const n = f.dataset.find; openBatch('all', n).then(() => setTimeout(() => { const td = [...document.querySelectorAll('#rows td[data-key="full name"]')].find((x) => x.textContent.trim().startsWith(n)); if (td) td.click(); }, 700)); }, 1500); };
 }
 
 async function money() {
   const m = await rpc('lp_my_earnings');
-  body.innerHTML = `<div class="kpis">${kpi(t('Commission to pay', 'Comisión por pagar'), nf(m.owe) + ' €')}${kpi(t('Commission paid', 'Comisión pagada'), nf(m.paid) + ' €')}${kpi(t('Earned from your shared leads (2 %)', 'Ganado con tus leads compartidos (2 %)'), nf(Math.round(m.earned_from_shared)) + ' €')}</div>
+  body.innerHTML = `<p class="lpx-sum">${t('What you owe for network sales and what you earned from leads you shared. You only pay 5 % when a buyer from the network buys.', 'Lo que debes por ventas de la red y lo que ganaste con los leads que compartiste. Solo pagas un 5 % cuando un comprador de la red compra.')}</p><div class="kpis">${kpi(t('Commission to pay', 'Comisión por pagar'), nf(m.owe) + ' €')}${kpi(t('Commission paid', 'Comisión pagada'), nf(m.paid) + ' €')}${kpi(t('Earned from your shared leads (2 %)', 'Ganado con tus leads compartidos (2 %)'), nf(Math.round(m.earned_from_shared)) + ' €')}</div>
     <div class="card"><h2>${t('Your sales', 'Tus ventas')}</h2>${table(m.sales || [])}
     <p class="mut">${t('When a network lead buys, mark it as "Bought" in My batches and declare the sale in your dashboard (Sales). You pay 5 % only on network buyers; leads that were already yours are excluded by the private duplicate check.', 'Cuando un lead de la red compre, márcalo como "Compró" en Mis tandas y declara la venta en tu panel (Ventas). Pagas un 5 % solo por compradores de la red; los leads que ya eran tuyos se excluyen con la comprobación privada de duplicados.')}</p>
     <a class="btn" href="/dashboard/sales">${t('Declare a sale', 'Declarar una venta')}</a></div>`;
@@ -173,7 +176,7 @@ const TPL = {
 async function send() {
   const b = await rpc('lp_my_batches');
   const hook = await rpc('lp_my_hook').catch(() => null);
-  body.innerHTML = `<div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
+  body.innerHTML = `<p class="lpx-sum">${t('How to write to your leads: what works, how to connect Brevo, and templates in each buyer\'s language with their own unsubscribe link.', 'Cómo escribir a tus leads: lo que funciona, cómo conectar Brevo y plantillas en el idioma de cada comprador con su propio enlace de baja.')}</p><div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
      <li>${t('Email first, never a cold WhatsApp. Offer WhatsApp or a call inside the email.', 'Primero email, nunca un WhatsApp en frío. Ofrece WhatsApp o llamada dentro del email.')}</li>
      <li>${t('Two differences of your project and two ways to act: book a call or visit in person.', 'Dos diferencias de tu proyecto y dos formas de actuar: reservar llamada o visitar en persona.')}</li>
      <li>${t('Test 2 subject lines on 100 + 100 leads before sending to the rest.', 'Prueba 2 asuntos con 100 + 100 leads antes de enviar al resto.')}</li>
@@ -189,7 +192,7 @@ async function send() {
 
 async function data() {
   const sup = await rpc('lp_my_suppressions');
-  body.innerHTML = `<div class="card"><h2>${t('People you must not email', 'Personas a las que no debes escribir')} (${nf(sup.length)})</h2>
+  body.innerHTML = `<p class="lpx-sum">${t('People you must never email, and how to keep your own leads out of the network commission.', 'Personas a las que nunca debes escribir y cómo dejar tus propios leads fuera de la comisión de la red.')}</p><div class="card"><h2>${t('People you must not email', 'Personas a las que no debes escribir')} (${nf(sup.length)})</h2>
     <p class="mut">${t('Unsubscribed or bounced leads of your batches, from any company in the network. Import this list into your Brevo / Mailchimp as blocked contacts.', 'Leads de tus tandas que se dieron de baja o rebotaron, en cualquier empresa de la red. Importa esta lista en tu Brevo / Mailchimp como contactos bloqueados.')}</p>
     <button class="btn" id="dl">${t('Download list (CSV)', 'Descargar lista (CSV)')}</button></div>
    <div class="card"><h2>${t('Your own leads stay yours', 'Tus propios leads siguen siendo tuyos')}</h2>
