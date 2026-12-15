@@ -9,7 +9,7 @@ window.LP_LABELS = ES
   : { card: 'card', companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
 
 const S = { tab: 'today' };
-const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')], ['support', t('Support replies', 'Respuestas de soporte')], ['audit', t('Activity log', 'Registro')]];
+const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')], ['tasks', t('Team tasks', 'Tareas del equipo')], ['support', t('Support replies', 'Respuestas de soporte')], ['audit', t('Activity log', 'Registro')]];
 const body = $('#body');
 
 function tabs() {
@@ -66,7 +66,7 @@ async function companies() {
     <input id="n" type="number" min="1" max="5000" placeholder="${t('Auto size', 'Tamaño automático')}" style="max-width:170px" aria-label="${t('Batch size', 'Tamaño de la tanda')}">
     <label class="row mut" style="gap:6px"><input type="checkbox" id="force" style="width:auto"> ${t('Force (skip the "last batch used" rule)', 'Forzar (saltar la regla de "última tanda trabajada")')}</label>
     <button class="btn acc" id="rel">${t('Release', 'Soltar tanda')}</button></div><p id="relmsg" style="margin-top:10px"></p></div>
-    <div class="card"><h2>${t('Companies', 'Empresas')}</h2>${table(b.orgs.map((o, i) => ({ name: o.name, status: o.status, zones: (o.zones || []).join(', '), delivered: o.perf.delivered, used: o.perf.used, positive: o.perf.positive, sales: o.perf.sales, reply_rate: o.perf.reply_rate, health: i, tags: ((S.notes[o.id] || {}).tags || []).join(', '), webhook: o.hook, card: i })), null,
+    <div class="card"><h2 style="display:flex;justify-content:space-between;gap:10px;align-items:center">${t('Companies', 'Empresas')}${b.orgs.length > 1 ? `<button class="btn sm" type="button" id="cmpo">${t('Compare two', 'Comparar dos')}</button>` : ''}</h2>${table(b.orgs.map((o, i) => ({ name: o.name, status: o.status, zones: (o.zones || []).join(', '), delivered: o.perf.delivered, used: o.perf.used, positive: o.perf.positive, sales: o.perf.sales, reply_rate: o.perf.reply_rate, health: i, tags: ((S.notes[o.id] || {}).tags || []).join(', '), webhook: o.hook, card: i })), null,
       { health: (i) => { const h = health(b.orgs[i]); return `<span class="pill ${h.k}" title="${esc(h.why.join('. '))}">${esc(h.l)}</span>`; }, tags: (v) => v ? esc(v) : '<span class="mut">-</span>', card: (i) => `<button class="btn sm blue" data-card="${i}">${t('Open', 'Abrir')}</button>`, webhook: (h) => h ? `<button class="btn sm" data-copy="${esc(hookBase + h)}">${t('Copy webhook URL', 'Copiar URL del webhook')}</button>` : '-' })}
       <p class="mut">${t('Webhook: the company pastes it in Brevo (Transactional + Marketing webhooks: opened, click, unsubscribed, hard bounce, spam). Opens, clicks and unsubscribes then feed the score.', 'Webhook: la empresa lo pega en Brevo (webhooks de transaccional y marketing: abierto, clic, baja, rebote duro, spam). Así las aperturas, clics y bajas alimentan la nota.')}</p></div>
     <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches, ['org', 'at', 'n', 'used', 'batch_id'], { batch_id: (id) => `<button class="btn sm" data-exp="${id}">${t('Download CSV', 'Descargar CSV')}</button>` })}</div>`;
@@ -126,7 +126,7 @@ function orgCard(i) {
   });
   d.showModal ? d.showModal() : d.setAttribute('open', '');
 }
-body.addEventListener('click', (e) => { const c = e.target.closest('[data-card]'); if (c && S.b) orgCard(+c.dataset.card); });
+body.addEventListener('click', (e) => { const c = e.target.closest('[data-card]'); if (c && S.b) orgCard(+c.dataset.card); if (e.target.closest('#cmpo')) compareOrgs(); });
 body.addEventListener('click', async (e) => {
   const c = e.target.closest('[data-copy]');
   if (c) { navigator.clipboard.writeText(c.dataset.copy); c.textContent = t('Copied', 'Copiado'); return; }
@@ -220,6 +220,7 @@ async function today() {
   const [b, f7, f14, z, sat, q, al] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
     rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
   const fr = await rpc('lp_admin_freshness').catch(() => null);
+  const dom = new Date().getUTCDate(), fm = await rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
   const orgs = b.orgs || [], st = b.settings || {}, zones = (z && z.zones) || {};
   const pend = orgs.filter((o) => /^(pending|review|new|waiting)$/i.test(o.status || ''));
   const idle = orgs.filter((o) => o.perf && o.perf.delivered > 0 && o.perf.used / o.perf.delivered < 0.1);
@@ -235,6 +236,7 @@ async function today() {
   body.innerHTML = `<div class="card ops-today"><h2>${t('What needs you today', 'Lo que te necesita hoy')}</h2>${urgent.filter((u) => u[0] > 0).length ? '<ul class="ops-u">' + urgent.filter((u) => u[0] > 0).map(([n, l, k]) => `<li><b>${nf(n)}</b> ${esc(l)} <button class="btn sm" data-go="${k}">${t('Open', 'Abrir')}</button></li>`).join('') + '</ul>' : `<p class="okmsg">${t('Nothing urgent. All clear.', 'Nada urgente. Todo en orden.')}</p>`}
      ${pend.length ? `<p class="mut">${t('Waiting', 'Esperando')}: ${pend.slice(0, 8).map((o) => esc(o.name || '-')).join(', ')}</p>` : ''}</div>
    <div class="card"><h2>${t('Last 7 days against the 7 before', 'Últimos 7 días frente a los 7 anteriores')}</h2><div class="kpis">${['registered', 'project', 'approved', 'intro', 'sale'].map(ww).join('') || `<p class="mut">-</p>`}</div></div>
+   ${goalsCard(b, fm)}
    ${fresh(fr)}
    <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
    <div class="card"><h2>${t('Batch simulator', 'Simulador de tanda')}</h2><p class="mut">${t('Estimate only. Nothing is released from here.', 'Solo una estimación. Desde aquí no se suelta nada.')}</p>
@@ -249,6 +251,7 @@ async function today() {
       : `<table><tbody>${av.map(([k, v]) => `<tr><td>${esc(cap(k))}</td><td style="text-align:right"><b>${nf(v)}</b> ${t('buyers with score 30+', 'compradores con nota 30+')}</td></tr>`).join('')}</tbody></table>
        <p>${t('Up to', 'Hasta')} <b>${nf(Math.min(n, tot))}</b> ${t('leads could go in this batch', 'leads podrían ir en esta tanda')} (${t('asked', 'pedidos')} ${nf(n)}, ${t('available in its zones', 'disponibles en sus zonas')} ${nf(tot)}).</p>
        <p class="mut">${t('The real release also skips leads that already got', 'La tanda real además salta los leads que ya recibieron')} ${nf(st.max_sends_per_lead_30d || 2)} ${t('sends in 30 days, unsubscribes, duplicates of the company\'s own leads and Eco Beach City investors.', 'envíos en 30 días, las bajas, los duplicados de los leads propios de la empresa y los inversores de Eco Beach City.')}</p>`; };
+  const gb = $('#goal-edit'); if (gb) gb.onclick = () => editGoals(b.settings || {});
   if (orgs.length) { $('#sim-o').onchange = sim; $('#sim-n').oninput = sim; sim(); } else $('#sim-r').innerHTML = `<p class="mut">${t('No companies yet.', 'Aún no hay empresas.')}</p>`;
   body.onclick = (e) => { const g = e.target.closest('[data-go]'); if (g) { S.tab = g.dataset.go; tabs(); show(); } };
 }
@@ -290,11 +293,56 @@ async function support() {
     if (ed) { const i = +ed.dataset.se, h = prompt(t('Title', 'Título'), L[i][0]); if (h === null) return; const b = prompt(t('Text', 'Texto'), L[i][1]); if (b === null) return; L[i] = [h.trim() || L[i][0], b]; put(L); draw(); }
     if (d && confirm(t('Delete this reply?', '¿Borrar esta respuesta?'))) { L.splice(+d.dataset.sd, 1); put(L); draw(); } };
 }
+const GK = [['approved', t('Companies approved', 'Empresas aprobadas')], ['batches', t('Batches released', 'Tandas soltadas')], ['delivered', t('Leads delivered', 'Leads entregados')], ['sale', t('Companies with a sale', 'Empresas con una venta')]];
+function goalsCard(b, fm) {
+  let g = {}; try { g = JSON.parse((b.settings || {}).goals_month || '{}'); } catch (e) { g = {}; }
+  const mo = new Date().toISOString().slice(0, 7), bt = (b.batches || []).filter((x) => String(x.at || '').slice(0, 7) === mo);
+  const have = { approved: fm ? Number(fm.approved || 0) : 0, sale: fm ? Number(fm.sale || 0) : 0, batches: bt.length, delivered: bt.reduce((a, x) => a + Number(x.n || 0), 0) };
+  const set = GK.filter(([k]) => Number(g[k]) > 0);
+  return `<div class="card"><h2>${t('Goals this month', 'Objetivos de este mes')}</h2>${set.length ? set.map(([k, l]) => { const v = have[k], G = Number(g[k]), w = Math.min(100, Math.round((v / G) * 100));
+    return `<div class="lpi-r" style="grid-template-columns:200px 1fr 90px"><span>${esc(l)}</span><span class="lpi-b"><i style="--w:${w}%;width:${w}%"></i></span><b>${nf(v)} / ${nf(G)}</b></div>`; }).join('') : `<p class="mut">${t('No goals set for this month yet.', 'Aún no hay objetivos para este mes.')}</p>`}
+    <p class="mut">${t('Companies approved and with a sale count those registered this month.', 'Empresas aprobadas y con venta cuentan las registradas este mes.')}</p><button class="btn sm" id="goal-edit" type="button">${t('Set goals', 'Poner objetivos')}</button></div>`;
+}
+function editGoals(st) {
+  let g = {}; try { g = JSON.parse(st.goals_month || '{}'); } catch (e) { g = {}; }
+  const d = document.createElement('dialog'); d.className = 'lpx-dlg';
+  d.innerHTML = `<form method="dialog"><h3>${t('Goals this month', 'Objetivos de este mes')}</h3>${GK.map(([k, l]) => `<label class="f">${esc(l)}<input type="number" min="0" name="${k}" value="${Number(g[k]) || ''}"></label>`).join('')}<div class="lpx-df"><button type="button" class="btn" data-x="1">${t('Cancel', 'Cancelar')}</button><button type="submit" class="btn blue">${t('Save', 'Guardar')}</button></div></form>`;
+  document.body.appendChild(d); d.querySelector('[data-x]').onclick = () => d.close(); d.addEventListener('close', () => d.remove());
+  d.querySelector('form').addEventListener('submit', async (e) => { e.preventDefault(); const v = {}; GK.forEach(([k]) => { const n = Number(d.querySelector(`[name=${k}]`).value); if (n > 0) v[k] = n; });
+    try { await rpc('lp_admin_set_setting', { p_key: 'goals_month', p_value: JSON.stringify(v) }); audit('set_goals', 'goals_month', v); d.close(); show(); } catch (err) { alert(err.message); } });
+  d.showModal ? d.showModal() : d.setAttribute('open', '');
+}
+async function tasks() {
+  const [L, b] = await Promise.all([rpc('lp_admin_tasks_list'), rpc('lp_admin_batches').catch(() => ({ orgs: [] }))]);
+  const today = new Date().toISOString().slice(0, 10), open = (L || []).filter((x) => !x.done), done = (L || []).filter((x) => x.done);
+  const row = (x) => `<li class="ops-tk${x.done ? ' dn' : ''}"><label><input type="checkbox" data-tk="${x.id}"${x.done ? ' checked' : ''}> <span>${esc(x.title)}</span></label><small>${[x.owner ? esc(x.owner) : '', x.org ? esc(x.org) : '', x.due ? `<span class="${!x.done && x.due < today ? 'errmsg' : ''}">${dt(x.due)}</span>` : ''].filter(Boolean).join(' · ')}</small></li>`;
+  body.innerHTML = `<div class="card"><h2>${t('Team tasks', 'Tareas del equipo')}</h2>
+    <form id="tkf" class="row" style="align-items:flex-end;flex-wrap:wrap;gap:8px"><label class="f" style="flex:2;min-width:220px">${t('Task', 'Tarea')}<input name="ti" required maxlength="300"></label><label class="f" style="flex:1;min-width:140px">${t('Who', 'Quién')}<input name="ow" maxlength="120"></label><label class="f">${t('Due', 'Para')}<input name="du" type="date"></label><label class="f">${t('Company', 'Empresa')}<select name="or"><option value="">-</option>${(b.orgs || []).map((o) => `<option value="${o.id}">${esc(o.name)}</option>`).join('')}</select></label><button class="btn blue" type="submit">${t('Add', 'Añadir')}</button></form>
+    <ul class="ops-tks">${open.map(row).join('') || `<li class="mut">${t('Nothing pending.', 'Nada pendiente.')}</li>`}</ul>
+    ${done.length ? `<details><summary class="mut">${t('Done in the last 30 days', 'Hechas en los últimos 30 días')} (${done.length})</summary><ul class="ops-tks">${done.map(row).join('')}</ul></details>` : ''}
+    <p class="mut">${t('Tasks are closed, never deleted.', 'Las tareas se cierran, nunca se borran.')}</p></div>`;
+  $('#tkf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_admin_task_add', { p_title: f.ti.value.trim(), p_owner: f.ow.value.trim() || null, p_due: f.du.value || null, p_org: f.or.value || null }); audit('task_add', f.ti.value.trim().slice(0, 80)); show(); } catch (err) { alert(err.message); } };
+  body.onchange = async (e) => { const c = e.target.closest('[data-tk]'); if (!c) return; try { await rpc('lp_admin_task_done', { p_id: Number(c.dataset.tk), p_done: c.checked }); audit(c.checked ? 'task_done' : 'task_reopen', c.dataset.tk); show(); } catch (err) { alert(err.message); } };
+}
+function compareOrgs() {
+  const O = (S.b && S.b.orgs) || []; if (O.length < 2) return;
+  const d = document.createElement('dialog'); d.className = 'lpx-dlg'; d.style.maxWidth = '760px';
+  const opt = (sel) => O.map((o, i) => `<option value="${i}"${i === sel ? ' selected' : ''}>${esc(o.name)}</option>`).join('');
+  d.innerHTML = `<form method="dialog"><h3>${t('Compare companies', 'Comparar empresas')}</h3><div class="row"><select id="ca">${opt(0)}</select><select id="cb">${opt(1)}</select></div><div id="cc" style="margin-top:12px"></div><div class="lpx-df"><button type="button" class="btn" data-x="1">${t('Close', 'Cerrar')}</button></div></form>`;
+  document.body.appendChild(d); d.querySelector('[data-x]').onclick = () => d.close(); d.addEventListener('close', () => d.remove());
+  const M = [[t('Status', 'Estado'), (o) => o.status], [t('Zones', 'Zonas'), (o) => (o.zones || []).join(', ')], [t('Delivered', 'Entregados'), (o) => nf(o.perf.delivered)], [t('% worked', '% trabajados'), (o) => o.perf.delivered ? Math.round(o.perf.used / o.perf.delivered * 100) + ' %' : '-'],
+    [t('Positive', 'Positivos'), (o) => nf(o.perf.positive)], [t('% positive of worked', '% positivos de trabajados'), (o) => o.perf.used ? Math.round(o.perf.positive / o.perf.used * 1000) / 10 + ' %' : '-'], [t('Reply rate', 'Tasa de respuesta'), (o) => (o.perf.reply_rate ?? '-') + ' %'], [t('Sales', 'Ventas'), (o) => nf(o.perf.sales)],
+    [t('Health', 'Salud'), (o) => health(o).l], [t('Calls and visits (30 days)', 'Llamadas y visitas (30 días)'), (o) => { const a = (S.act || {})[o.id]; return a ? nf((a.call || 0) + (a.visit || 0)) : '0'; }], [t('Brevo connected', 'Brevo conectado'), (o) => (o.hook ? t('yes', 'sí') : t('no', 'no'))]];
+  const draw = () => { const a = O[+d.querySelector('#ca').value], c = O[+d.querySelector('#cb').value];
+    d.querySelector('#cc').innerHTML = `<table><thead><tr><th></th><th>${esc(a.name)}</th><th>${esc(c.name)}</th></tr></thead><tbody>${M.map(([l, f]) => `<tr><td class="mut">${esc(l)}</td><td>${esc(String(f(a)))}</td><td>${esc(String(f(c)))}</td></tr>`).join('')}</tbody></table>`; };
+  d.querySelector('#ca').onchange = draw; d.querySelector('#cb').onchange = draw; draw();
+  d.showModal ? d.showModal() : d.setAttribute('open', '');
+}
 async function auditView() {
   const r = await rpc('lp_admin_audit_list', { p_limit: 300 });
   body.innerHTML = `<div class="card"><h2>${t('What admins did', 'Qué hicieron los admins')}</h2><p class="mut">${t('Batches released, settings changed, exports and searches, with who and when. Nothing here can be edited or deleted from the console.', 'Tandas soltadas, ajustes cambiados, exportaciones y búsquedas, con quién y cuándo. Desde la consola no se puede editar ni borrar nada de aquí.')}</p>${table((r || []).map((x) => ({ at: x.at, by: x.by_email, action: x.action, target: x.target, detail: x.detail ? JSON.stringify(x.detail) : '' })), ['at', 'by', 'action', 'target', 'detail'], { at: (v) => new Date(v).toLocaleString() })}</div>`;
 }
-const VIEWS = { support, audit: auditView, today, network, companies, leads, money, signals, alerts, settings };
+const VIEWS = { tasks, support, audit: auditView, today, network, companies, leads, money, signals, alerts, settings };
 function show() { body.onclick = null; guard(VIEWS[S.tab]); }
 
 (async () => {
@@ -309,6 +357,6 @@ function show() { body.onclick = null; guard(VIEWS[S.tab]); }
   const row = $('#who') && $('#who').parentNode;
   if (row && !$('#pres')) { const pb = document.createElement('button'); pb.className = 'btn sm'; pb.id = 'pres'; pb.type = 'button'; pb.title = t('Hides names, emails and phones (key P)', 'Oculta nombres, emails y teléfonos (tecla P)'); pb.onclick = () => pres(!document.body.classList.contains('ops-pres')); row.insertBefore(pb, row.firstChild.nextSibling); }
   let pr = false; try { pr = localStorage.getItem('ops-pres') === '1'; } catch (x) { /* */ } pres(pr);
-  if (!$('#ops-css')) { const c = document.createElement('style'); c.id = 'ops-css'; c.textContent = '.lpx-tln{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--line)}.lpx-tln li{position:relative;margin:0 0 12px;font-size:14px}.lpx-tln li:before{content:"";position:absolute;left:-22px;top:5px;width:10px;height:10px;border-radius:50%;background:#0ea5e9}.lpx-tln li.h:before{background:#f2661b}.lpx-tln small{display:block;color:var(--mut);font-size:12.5px}.ops-fn{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.ops-fn div{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.ops-fn b{display:block;font:700 20px/1.1 "Inter Tight",Inter,sans-serif}.ops-fn span{font-size:12.5px;color:var(--mut)}.ops-fn em{display:block;font-style:normal;font-size:12px;color:#0b6bd3;font-weight:600}.ops-u{list-style:none;margin:0;padding:0}.ops-u li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.ops-u li b{font:700 22px/1 "Inter Tight",Inter,sans-serif;min-width:44px}.ops-u li .btn{margin-left:auto}.ops-d{display:block;font-size:12.5px;margin-top:4px;color:var(--mut)}.ops-d.up{color:#13805a}.ops-d.dn{color:#b42318}body.ops-pres td[data-key="email"],body.ops-pres td[data-key="phone"],body.ops-pres td[data-key="full name"],body.ops-pres td[data-key="name"],body.ops-pres #who,body.ops-pres .ops-today .mut{filter:blur(6px);user-select:none}body.ops-pres .tab[data-k=leads]{display:none}'; document.head.appendChild(c); }
+  if (!$('#ops-css')) { const c = document.createElement('style'); c.id = 'ops-css'; c.textContent = '.lpx-tln{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--line)}.lpx-tln li{position:relative;margin:0 0 12px;font-size:14px}.lpx-tln li:before{content:"";position:absolute;left:-22px;top:5px;width:10px;height:10px;border-radius:50%;background:#0ea5e9}.lpx-tln li.h:before{background:#f2661b}.lpx-tln small{display:block;color:var(--mut);font-size:12.5px}.ops-fn{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.ops-fn div{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.ops-fn b{display:block;font:700 20px/1.1 "Inter Tight",Inter,sans-serif}.ops-fn span{font-size:12.5px;color:var(--mut)}.ops-fn em{display:block;font-style:normal;font-size:12px;color:#0b6bd3;font-weight:600}.ops-tks{list-style:none;margin:12px 0 0;padding:0}.ops-tk{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.ops-tk label{display:flex;gap:8px;align-items:center;font-weight:500}.ops-tk input{width:auto;margin:0}.ops-tk small{color:var(--mut);font-size:12.5px;white-space:nowrap}.ops-tk.dn span{text-decoration:line-through;color:var(--mut)}.lpi-r{display:grid;gap:4px 10px;align-items:center;font-size:14px;margin:0 0 10px}.lpi-b{height:9px;border-radius:9px;background:#e3ebf5;overflow:hidden;display:block}.lpi-b i{display:block;height:100%;background:linear-gradient(90deg,#f2661b,#c2521a)}.ops-u{list-style:none;margin:0;padding:0}.ops-u li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.ops-u li b{font:700 22px/1 "Inter Tight",Inter,sans-serif;min-width:44px}.ops-u li .btn{margin-left:auto}.ops-d{display:block;font-size:12.5px;margin-top:4px;color:var(--mut)}.ops-d.up{color:#13805a}.ops-d.dn{color:#b42318}body.ops-pres td[data-key="email"],body.ops-pres td[data-key="phone"],body.ops-pres td[data-key="full name"],body.ops-pres td[data-key="name"],body.ops-pres #who,body.ops-pres .ops-today .mut{filter:blur(6px);user-select:none}body.ops-pres .tab[data-k=leads]{display:none}'; document.head.appendChild(c); }
   tabs(); show();
 })();
