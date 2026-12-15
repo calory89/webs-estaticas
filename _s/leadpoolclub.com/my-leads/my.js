@@ -42,15 +42,18 @@ async function batches() {
    <div class="card lpx-next"><p class="lpx-nt">${esc(nextTxt)}</p>${b.batches.length && nx.or_when_used ? `<div class="lpx-tide"><i style="--w:${Math.min(100, Math.round((b.batches[0].used / nx.or_when_used) * 100))}%"></i></div><p class="lpx-tl">${nf(b.batches[0].used)} / ${nf(nx.or_when_used)} ${t('leads worked from your last batch', 'leads trabajados de tu última tanda')}</p>` : ''}${tip}<p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>
    <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
       at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button>` })}</div>
+   <div class="card"><h2>${t('Search all your leads', 'Buscar en todos tus leads')}</h2><div class="row"><input id="gq" type="search" placeholder="${t('Name, email, country or status, in every batch', 'Nombre, email, país o estado, en todas las tandas')}" aria-label="${t('Search all your leads', 'Buscar en todos tus leads')}" style="max-width:420px"><button class="btn blue" id="gqb" type="button">${t('Search', 'Buscar')}</button><button class="btn" id="gqa" type="button">${t('See all', 'Ver todos')}</button></div></div>
    <div id="rows"></div>`;
+  const gs = () => openBatch('all', $('#gq').value.trim()); $('#gqb').onclick = gs; $('#gqa').onclick = () => { $('#gq').value = ''; gs(); }; $('#gq').onkeydown = (e) => { if (e.key === 'Enter') gs(); };
   if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
 }
-async function openBatch(id) {
+async function openBatch(id, q) {
   S.batch = id;
+  const ALL = id === 'all';
   $('#rows').innerHTML = `<p class="mut">${t('Loading leads…', 'Cargando leads…')}</p>`;
-  S.rows = await rpc('lp_my_batch_rows', { p_batch: id });
+  S.rows = await rpc('lp_my_batch_rows', { p_batch: ALL ? null : id });
   const zoneOf = (r) => Object.entries(r.interests || {}).sort((a, b) => b[1] - a[1])[0];
-  $('#rows').innerHTML = `<div class="card"><div class="top"><h2 style="margin:0">${t('Leads in this batch', 'Leads de esta tanda')} (${nf(S.rows.length)})</h2>
+  $('#rows').innerHTML = `<div class="card"><div class="top"><h2 style="margin:0">${ALL ? t('All your leads, every batch', 'Todos tus leads, de todas las tandas') : t('Leads in this batch', 'Leads de esta tanda')} (${nf(S.rows.length)})</h2>
     <input id="flt" placeholder="${t('Filter by name, country, status…', 'Filtrar por nombre, país, estado…')}" style="max-width:300px"></div>
     <p class="mut">${t('Change the status as you work each lead: it improves the score of every buyer and gets you bigger batches.', 'Cambia el estado según trabajas cada lead: mejora la nota de cada comprador y te da tandas más grandes.')}</p>
     <div id="tbl"></div></div>`;
@@ -67,8 +70,10 @@ async function openBatch(id) {
       status: (v, r) => `<select data-tok="${r.token}" style="min-width:140px">${STATUS.map(([k, l]) => `<option value="${k}"${k === v ? ' selected' : ''}>${l}</option>`).join('')}</select>`,
     }) + (rows.length > 500 ? `<p class="mut">${t('Showing 500. Download the CSV for all.', 'Se muestran 500. Descarga el CSV para verlos todos.')}</p>` : '');
   };
+  if (q) $('#flt').value = q;
   $('#flt').oninput = draw; draw();
   insights(S.rows);
+  if (ALL) $('#rows').scrollIntoView({ block: 'start' });
 }
 // tanda 21 (14-dic-2026): priority of each lead (with the reason), quality of the batch, and leads by zone and country
 function prio(r) {

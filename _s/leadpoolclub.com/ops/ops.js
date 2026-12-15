@@ -9,7 +9,7 @@ window.LP_LABELS = ES
   : { card: 'card', companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
 
 const S = { tab: 'today' };
-const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')], ['audit', t('Activity log', 'Registro')]];
+const TABS = [['today', t('Today', 'Hoy')], ['network', t('Network', 'La red')], ['companies', t('Companies & batches', 'Empresas y tandas')], ['leads', t('Lead search', 'Buscar un lead')], ['money', t('Sales & commissions', 'Ventas y comisiones')], ['signals', t('Score & signals', 'Nota y señales')], ['alerts', t('Alerts', 'Avisos')], ['settings', t('Settings', 'Ajustes')], ['support', t('Support replies', 'Respuestas de soporte')], ['audit', t('Activity log', 'Registro')]];
 const body = $('#body');
 
 function tabs() {
@@ -183,12 +183,13 @@ function hist(p) {
 }
 
 async function signals() {
-  const r = await rpc('lp_admin_signal_report');
+  const [r, rec] = await Promise.all([rpc('lp_admin_signal_report'), rpc('lp_admin_recent_signals', { p_limit: 150 }).catch(() => [])]);
   body.innerHTML = `<div class="card"><h2>${t('How the score learns', 'Cómo aprende la nota')}</h2>
     <p class="mut">${t('Each lead has a 0-100 score per zone. Every signal adds or subtracts points (weight below); old signals weigh less but never below 25 %. "Ready to buy" uses only activity of the last 30-60 days. Scores are recalculated every night and right after each signal.', 'Cada lead tiene una nota de 0 a 100 por zona. Cada señal suma o resta puntos (peso abajo); las señales viejas pesan menos, pero nunca por debajo del 25 %. "A punto de comprar" usa solo la actividad de los últimos 30 a 60 días. Las notas se recalculan cada noche y justo después de cada señal.')}</p>
     ${table(r, ['kind', 'weight', 'n', 'leads', 'pct_replied_after', 'pct_bought_after'])}
     ${bars((r || []).map((x) => [x.kind, x.n]), t('Signals by kind', 'Señales por tipo'))}
-    <p class="mut">${t('Monthly check: if a signal with a low weight is often followed by replies or purchases, raise its weight and tell Claude.', 'Revisión mensual: si a una señal con poco peso le siguen a menudo respuestas o compras, sube su peso y díselo a Claude.')}</p></div>`;
+    <p class="mut">${t('Monthly check: if a signal with a low weight is often followed by replies or purchases, raise its weight and tell Claude.', 'Revisión mensual: si a una señal con poco peso le siguen a menudo respuestas o compras, sube su peso y díselo a Claude.')}</p></div>
+    <div class="card"><h2>${t('Latest signals', 'Últimas señales')}</h2><p class="mut">${t('The last 150, newest first. The lead shows only the start of its internal id: no personal data.', 'Las últimas 150, la más reciente primero. Del lead solo se ve el inicio de su id interno: sin datos personales.')}</p>${(rec || []).length ? table(rec.map((x) => ({ at: x.at, kind: x.kind, zone: x.zone, weight: x.weight, org: x.org || '-', lead: x.lead + '…' })), ['at', 'kind', 'zone', 'weight', 'org', 'lead'], { at: (v) => new Date(v).toLocaleString() }) : `<p class="mut">${t('No signals yet.', 'Aún no hay señales.')}</p>`}</div>`;
 }
 
 async function alerts() {
@@ -267,11 +268,33 @@ document.addEventListener('keydown', (e) => {
 });
 function pres(on) { document.body.classList.toggle('ops-pres', on); try { localStorage.setItem('ops-pres', on ? '1' : '0'); } catch (x) { /* */ } const b = $('#pres'); if (b) { b.textContent = on ? t('Presentation on', 'Presentación activada') : t('Presentation mode', 'Modo presentación'); b.setAttribute('aria-pressed', on ? 'true' : 'false'); } }
 
+const SUP0 = [
+  [t('Welcome and first batch', 'Bienvenida y primera tanda'), t('Welcome to LeadPool Club. Your company is approved. Your first batch of buyers for your zones is ready in My leads (leadpoolclub.com/my-leads/). Before writing to them, upload your own leads to the private vault so they stay yours with no commission. Any question, just reply to this email.', 'Bienvenidos a LeadPool Club. Vuestra empresa está aprobada. La primera tanda de compradores para vuestras zonas está lista en Mis leads (leadpoolclub.com/my-leads/). Antes de escribirles, subid vuestros leads propios a la caja fuerte privada para que sigan siendo vuestros sin comisión. Cualquier duda, responded a este email.')],
+  [t('How to connect Brevo', 'Cómo conectar Brevo'), t('In My leads, open How to send and copy your webhook URL. In Brevo go to Settings, Webhooks, Add a webhook, paste the URL and tick opened, clicked, unsubscribed, hard bounce and spam. From then on your opens and clicks improve your batches.', 'En Mis leads, abrid Cómo enviar y copiad vuestra URL de webhook. En Brevo id a Ajustes, Webhooks, Añadir webhook, pegad la URL y marcad abierto, clic, baja, rebote duro y spam. A partir de ahí vuestras aperturas y clics mejoran vuestras tandas.')],
+  [t('Why the next batch has not opened', 'Por qué no se abre la siguiente tanda'), t('The next batch opens when you have worked about 30 % of the last one (changed the status of each lead you contacted) or after 7 days. Marking statuses also improves the score of every buyer you receive.', 'La siguiente tanda se abre cuando habéis trabajado alrededor del 30 % de la última (cambiado el estado de cada lead contactado) o pasados 7 días. Marcar estados también mejora la nota de cada comprador que recibís.')],
+  [t('Declaring a sale', 'Declarar una venta'), t('Thank you for letting us know. Please mark the buyer as Bought in My leads and declare the sale in your dashboard (Sales) with the price. We then send the 5 % invoice. Buyers that were already yours are excluded by the private vault check.', 'Gracias por avisar. Marcad al comprador como Compró en Mis leads y declarad la venta en vuestro panel (Ventas) con el precio. Después enviamos la factura del 5 %. Los compradores que ya eran vuestros quedan fuera gracias a la comprobación de la caja fuerte privada.')],
+];
+async function support() {
+  const get = () => { try { return JSON.parse(localStorage.getItem('ops-sup') || 'null') || SUP0; } catch (e) { return SUP0; } };
+  const put = (v) => { try { localStorage.setItem('ops-sup', JSON.stringify(v)); } catch (e) { /* */ } };
+  const draw = () => { const L = get();
+    body.innerHTML = `<div class="card"><h2>${t('Support replies', 'Respuestas de soporte')}</h2><p class="mut">${t('Answers to the questions companies ask most. Copy, adapt and send from your own email. Saved in this browser; nothing is sent from here.', 'Respuestas a las preguntas que más hacen las empresas. Copia, adapta y envía desde tu propio correo. Se guardan en este navegador; desde aquí no se envía nada.')}</p>
+      ${L.map(([h, b], i) => `<div class="card" style="box-shadow:none"><h3 style="margin:0 0 6px;font-size:16px">${esc(h)}</h3><p style="white-space:pre-wrap;margin:0 0 10px">${esc(b)}</p><span class="row"><button class="btn sm blue" data-sc="${i}">${t('Copy', 'Copiar')}</button><button class="btn sm" data-se="${i}">${t('Edit', 'Editar')}</button><button class="btn sm" data-sd="${i}">${t('Delete', 'Borrar')}</button></span></div>`).join('')}
+      <p class="row"><button class="btn" id="sadd">${t('Add a reply', 'Añadir respuesta')}</button><button class="btn" id="sres">${t('Back to the default replies', 'Volver a las respuestas de serie')}</button></p></div>`;
+    $('#sadd').onclick = () => { const h = prompt(t('Title', 'Título')); if (!h) return; const b = prompt(t('Text', 'Texto')); if (!b) return; const L2 = get().slice(); L2.push([h.trim(), b]); put(L2); draw(); };
+    $('#sres').onclick = () => { if (confirm(t('Replace your replies with the default ones?', '¿Cambiar tus respuestas por las de serie?'))) { localStorage.removeItem('ops-sup'); draw(); } };
+  };
+  draw();
+  body.onclick = (e) => { const L = get().slice(), c = e.target.closest('[data-sc]'), ed = e.target.closest('[data-se]'), d = e.target.closest('[data-sd]');
+    if (c) { navigator.clipboard && navigator.clipboard.writeText(L[+c.dataset.sc][1]); c.textContent = t('Copied', 'Copiado'); }
+    if (ed) { const i = +ed.dataset.se, h = prompt(t('Title', 'Título'), L[i][0]); if (h === null) return; const b = prompt(t('Text', 'Texto'), L[i][1]); if (b === null) return; L[i] = [h.trim() || L[i][0], b]; put(L); draw(); }
+    if (d && confirm(t('Delete this reply?', '¿Borrar esta respuesta?'))) { L.splice(+d.dataset.sd, 1); put(L); draw(); } };
+}
 async function auditView() {
   const r = await rpc('lp_admin_audit_list', { p_limit: 300 });
   body.innerHTML = `<div class="card"><h2>${t('What admins did', 'Qué hicieron los admins')}</h2><p class="mut">${t('Batches released, settings changed, exports and searches, with who and when. Nothing here can be edited or deleted from the console.', 'Tandas soltadas, ajustes cambiados, exportaciones y búsquedas, con quién y cuándo. Desde la consola no se puede editar ni borrar nada de aquí.')}</p>${table((r || []).map((x) => ({ at: x.at, by: x.by_email, action: x.action, target: x.target, detail: x.detail ? JSON.stringify(x.detail) : '' })), ['at', 'by', 'action', 'target', 'detail'], { at: (v) => new Date(v).toLocaleString() })}</div>`;
 }
-const VIEWS = { audit: auditView, today, network, companies, leads, money, signals, alerts, settings };
+const VIEWS = { support, audit: auditView, today, network, companies, leads, money, signals, alerts, settings };
 function show() { body.onclick = null; guard(VIEWS[S.tab]); }
 
 (async () => {
