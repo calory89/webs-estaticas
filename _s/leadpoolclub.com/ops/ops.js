@@ -232,6 +232,7 @@ async function today() {
   const [b, f7, f14, z, sat, q, al] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
     rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
   const fr = await rpc('lp_admin_freshness').catch(() => null);
+  const dq = await rpc('lp_admin_data_quality').catch(() => null);
   const dom = new Date().getUTCDate(), fm = await rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
   const [gw, sv] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null)]);
   const orgs = b.orgs || [], st = b.settings || {}, zones = (z && z.zones) || {};
@@ -252,6 +253,7 @@ async function today() {
    ${goalsCard(b, fm)}
    <div class="card"><h2>${t('Notice in the panels', 'Aviso en los paneles')}</h2><p class="mut">${t('A short line shown on top of My leads and this console, for maintenance or news. Leave it empty to hide it.', 'Una línea corta que sale arriba en Mis leads y en esta consola, para mantenimiento o novedades. Déjala vacía para quitarla.')}</p><div class="row"><input id="pn" maxlength="240" aria-label="${t('Notice in the panels', 'Aviso en los paneles')}" value="${esc((b.settings || {}).panel_notice || '')}" style="max-width:560px"><button class="btn blue" id="pns" type="button">${t('Save', 'Guardar')}</button></div><p id="pnm"></p></div>
    ${growthCard(gw)}${surveyCard(sv)}
+   ${dqCard(dq)}
    ${fresh(fr)}
    <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
    <div class="card"><h2>${t('Batch simulator', 'Simulador de tanda')}</h2><p class="mut">${t('Estimate only. Nothing is released from here.', 'Solo una estimación. Desde aquí no se suelta nada.')}</p>
@@ -332,6 +334,14 @@ ${Array.isArray(d.gw) ? `<h2>${t('Last 12 weeks', 'Últimas 12 semanas')}</h2><t
 ${d.sat && d.sat.buckets ? `<h2>${t('Saturation (30 days)', 'Saturación (30 días)')}</h2><p>${t('Leads delivered', 'Leads entregados')}: ${nf(d.sat.leads)} · ${t('to 2 companies', 'a 2 empresas')}: ${nf(d.sat.buckets['2'])} · ${t('to 3 or more', 'a 3 o más')}: ${nf(d.sat.buckets['3+'])}</p>` : ''}
 <p class="m" style="margin-top:30px">${t('Figures from the LeadPool database at the time of download. Commission is 5 % of network sales unless the sale has its own rate.', 'Cifras de la base de LeadPool en el momento de la descarga. La comisión es el 5 % de las ventas de la red salvo que la venta tenga su propia tasa.')}</p></body></html>`;
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' })); a.download = 'leadpool-summary-' + mo + '.html'; a.click(); audit('export_month_summary', mo);
+}
+function dqCard(q) {
+  if (!q) return '';
+  const inv = Number(q.investors_active || 0), ec = q.email_check || {};
+  return `<div class="card"><h2>${t('Data quality', 'Calidad de los datos')}</h2>
+    <p class="${inv ? 'errmsg' : 'okmsg'}" style="font-weight:700">${inv ? t('Warning: ', 'Atención: ') + nf(inv) + t(' Eco Beach City investors are active in the network. Review now.', ' inversores de Eco Beach City están activos en la red. Revisar ya.') : t('Eco Beach City investors in the network: 0. Checked ', 'Inversores de Eco Beach City en la red: 0. Comprobado ') + dt(q.checked_at) + '.'}</p>
+    <div class="kpis">${kpi(t('Active buyers', 'Compradores activos'), nf(q.active))}${kpi(t('Email verified (MX)', 'Email verificado (MX)'), nf(ec.ok || 0))}${kpi(t('Email domain without MX', 'Dominio sin MX'), nf(ec.no_mx || 0))}${kpi(t('Repeated emails', 'Emails repetidos'), nf(q.dup_emails))}${kpi(t('Without country', 'Sin país'), nf(q.no_country))}${kpi(t('Without phone', 'Sin teléfono'), nf(q.no_phone))}${kpi(t('Opted out (all time)', 'Bajas (total)'), nf(q.opted_out))}${kpi(t('Archived (bounces and others)', 'Archivados (rebotes y otros)'), nf(q.archived))}</div>
+    <p class="mut">${t('Read only: nothing is changed or deleted from here.', 'Solo lectura: desde aquí no se cambia ni se borra nada.')}</p></div>`;
 }
 const GK = [['approved', t('Companies approved', 'Empresas aprobadas')], ['batches', t('Batches released', 'Tandas soltadas')], ['delivered', t('Leads delivered', 'Leads entregados')], ['sale', t('Companies with a sale', 'Empresas con una venta')]];
 function goalsCard(b, fm) {
