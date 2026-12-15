@@ -43,10 +43,12 @@ async function batches() {
    <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
       at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button>` })}</div>
    <div id="srv"></div>
+   <div id="prg"></div>
    <div class="card"><h2>${t('Search all your leads', 'Buscar en todos tus leads')}</h2><div class="row"><input id="gq" type="search" placeholder="${t('Name, email, country or status, in every batch', 'Nombre, email, país o estado, en todas las tandas')}" aria-label="${t('Search all your leads', 'Buscar en todos tus leads')}" style="max-width:420px"><button class="btn blue" id="gqb" type="button">${t('Search', 'Buscar')}</button><button class="btn" id="gqa" type="button">${t('See all', 'Ver todos')}</button></div></div>
    <div id="rows"></div>`;
   const gs = () => openBatch('all', $('#gq').value.trim()); $('#gqb').onclick = gs; $('#gqa').onclick = () => { $('#gq').value = ''; gs(); }; $('#gq').onkeydown = (e) => { if (e.key === 'Enter') gs(); };
   survey(b);
+  progress(b);
   if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
 }
 async function openBatch(id, q) {
@@ -190,6 +192,24 @@ async function data() {
   $('#dl').onclick = () => csv(sup, 'leadpool-do-not-email.csv');
 }
 
+// tanda 27: badges, the company against the network average (no names), and the first-week checklist
+async function progress(b) {
+  const el = $('#prg'); if (!el) return;
+  const [bm, rows] = await Promise.all([rpc('lp_my_benchmark').catch(() => null), b.batches.length ? rpc('lp_my_batch_rows', { p_batch: null }).catch(() => []) : Promise.resolve([])]);
+  const st = (k) => rows.some((r) => r.status === k), p = b.perf || {};
+  const BADGES = [[p.used >= 1, t('First lead worked', 'Primer lead trabajado')], [st('replied') || st('call') || st('visit'), t('First reply', 'Primera respuesta')], [st('call'), t('First call', 'Primera llamada')], [st('visit'), t('First visit', 'Primera visita')], [st('reserved') || st('bought'), t('First reservation', 'Primera reserva')], [st('bought') || p.sales > 0, t('First sale', 'Primera venta')], [p.delivered && p.used / p.delivered >= 0.3, t('30 % of a batch worked', '30 % de una tanda trabajado')]];
+  let tplSaved = false, proj = false; try { tplSaved = Object.keys(JSON.parse(localStorage.getItem('lp-tpl') || '{}')).length > 0; proj = !!(JSON.parse(localStorage.getItem('lp-proj') || '{}').project); } catch (e) { /* */ }
+  const first = b.batches.length ? b.batches[b.batches.length - 1] : null, d7 = first ? (Date.now() - Date.parse(first.at)) / 864e5 : 0;
+  const CHK = [[proj, t('Fill in your project details in How to send', 'Rellena los datos de tu proyecto en Cómo enviar'), 'send'], [tplSaved, t('Save a template in your buyers\' language', 'Guarda una plantilla en el idioma de tus compradores'), 'send'], [p.used >= 50, t('Mark the status of your first 50 leads', 'Marca el estado de tus primeros 50 leads'), ''], [st('replied') || st('call'), t('Get a first reply or call', 'Consigue una primera respuesta o llamada'), ''], [p.delivered && p.used / p.delivered >= 0.3, t('Work 30 % of the batch to open the next one', 'Trabaja el 30 % de la tanda para abrir la siguiente'), '']];
+  const okN = CHK.filter((c) => c[0]).length;
+  const cmp = (me, net, l) => (me == null || net == null) ? '' : `<div class="lpb-c"><span>${l}</span><b>${me} %</b><span class="mut">${t('network average', 'media de la red')} ${net} %</span><span class="lpb-bar"><i style="width:${Math.min(100, me)}%"></i><u style="left:${Math.min(100, net)}%"></u></span></div>`;
+  el.innerHTML = `<div class="lpb-2">
+    <div class="card"><h2>${t('Your progress', 'Tu progreso')}</h2><div class="lpb-g">${BADGES.map(([ok, l]) => `<span class="lpb${ok ? ' on' : ''}" title="${ok ? t('Done', 'Conseguido') : t('Not yet', 'Todavía no')}">${ok ? '✓' : '○'} ${esc(l)}</span>`).join('')}</div>
+      ${bm && bm.companies >= 3 && bm.me_worked != null ? `<h3 style="font-size:15px;margin:16px 0 8px">${t('You and the network', 'Tú y la red')}</h3>${cmp(bm.me_worked, bm.net_worked, t('Leads worked', 'Leads trabajados'))}${cmp(bm.me_positive, bm.net_positive, t('Positive of worked', 'Positivos de trabajados'))}<p class="mut">${t('Position by leads worked', 'Puesto por leads trabajados')}: ${bm.rank_worked} ${t('of', 'de')} ${bm.companies}. ${t('Other companies are never named.', 'Nunca se nombra a otras empresas.')}</p>` : `<p class="mut" style="margin-top:12px">${t('The comparison with the network appears when at least 3 companies have worked 50 leads or more.', 'La comparación con la red aparece cuando al menos 3 empresas han trabajado 50 leads o más.')}</p>`}</div>
+    ${first && d7 <= 21 && okN < CHK.length ? `<div class="card"><h2>${t('Your first week', 'Tu primera semana')} (${okN}/${CHK.length})</h2><ul class="lpb-l">${CHK.map(([ok, l, tab]) => `<li class="${ok ? 'on' : ''}">${ok ? '✓' : '○'} ${tab && !ok ? `<a href="#" data-tabgo="${tab}">${esc(l)}</a>` : esc(l)}</li>`).join('')}</ul></div>` : ''}</div>`;
+  el.onclick = (e) => { const a = e.target.closest('[data-tabgo]'); if (!a) return; e.preventDefault(); S.tab = a.dataset.tabgo; tabs(); show(); };
+  if (!$('#lpb-css')) { const c = document.createElement('style'); c.id = 'lpb-css'; c.textContent = '.lpb-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}.lpb-2>.card{margin:0 0 18px}.lpb-g{display:flex;flex-wrap:wrap;gap:6px}.lpb{border:1px dashed var(--line);border-radius:99px;padding:5px 11px;font-size:13px;color:var(--mut)}.lpb.on{border:1px solid #13805a;background:#e7f6ef;color:#0d6b49;font-weight:600}.lpb-c{display:grid;grid-template-columns:150px 60px 1fr;gap:4px 10px;align-items:center;font-size:14px;margin:0 0 12px}.lpb-bar{grid-column:1/-1;height:9px;border-radius:9px;background:#e3ebf5;position:relative}.lpb-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#0ea5e9,#0b6bd3)}.lpb-bar u{position:absolute;top:-3px;width:2px;height:15px;background:#c2521a}.lpb-l{list-style:none;margin:0;padding:0}.lpb-l li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}.lpb-l li.on{color:#0d6b49}html.lpx-d .lpb.on{background:#0f2a21}'; document.head.appendChild(c); }
+}
 // tanda 26: one-question survey per worked batch, and the help tab
 async function survey(b) {
   const done = await rpc('lp_my_surveys').catch(() => ({}));
