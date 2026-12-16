@@ -42,7 +42,7 @@ async function batches() {
   body.innerHTML = `<div class="kpis">${kpi(t('Leads received', 'Leads recibidos'), nf(p.delivered))}${kpi(t('Worked', 'Trabajados'), nf(p.used))}${kpi(t('Positive (reply, call, visit)', 'Positivos (respuesta, llamada, visita)'), nf(p.positive))}${kpi(t('Sales from the network', 'Ventas de la red'), nf(p.sales))}${p.used ? kpi(t('Positive rate', 'Tasa de positivos'), (Math.round((p.positive / p.used) * 1000) / 10).toLocaleString(ES ? 'es-ES' : 'en-US') + ' %') : ''}</div>
    <div class="card lpx-next"><p class="lpx-nt">${esc(nextTxt)}</p>${b.batches.length && nx.or_when_used ? `<div class="lpx-tide"><i style="--w:${Math.min(100, Math.round((b.batches[0].used / nx.or_when_used) * 100))}%"></i></div><p class="lpx-tl">${nf(b.batches[0].used)} / ${nf(nx.or_when_used)} ${t('leads worked from your last batch', 'leads trabajados de tu última tanda')}</p>` : ''}${tip}<p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>
    <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
-      at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button>` })}</div>
+      at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button> <button class="btn sm" data-crm="hubspot" data-b="${id}" title="${t('CSV ready to import into HubSpot', 'CSV listo para importar en HubSpot')}">HubSpot</button> <button class="btn sm" data-crm="pipedrive" data-b="${id}" title="${t('CSV ready to import into Pipedrive', 'CSV listo para importar en Pipedrive')}">Pipedrive</button>` })}</div>
    <div id="srv"></div>
    <div id="twc"></div><div id="wk"></div>
    <div id="prg"></div>
@@ -140,6 +140,21 @@ body.addEventListener('click', async (e) => {
       }), 'leadpool-' + c.dataset.csv.slice(0, 8) + '.csv'); if (window.lpLogExport) window.lpLogExport('batch ' + c.dataset.csv.slice(0, 8), rows.length, 'csv');
     } catch (err) { alert(err.message); }
     c.disabled = false; return;
+  }
+  const cr = e.target.closest('[data-crm]');
+  if (cr) {
+    cr.disabled = true;
+    try {
+      const rows = (await rpc('lp_my_batch_rows', { p_batch: cr.dataset.b })).filter((r) => !r.opted_out);
+      const HS = cr.dataset.crm === 'hubspot';
+      const out = rows.map((r) => { const z = Object.entries(r.interests || {}).sort((a, b2) => b2[1] - a[1])[0]; const L = links(r.token, z ? z[0] : ''); const nm = String(r.full_name || '').trim().split(/\s+/);
+        const common = { 'LeadPool score': r.score, 'LeadPool ready to buy': r.ready, 'LeadPool zone': z ? z[0] : '', 'LeadPool status': r.status, 'LeadPool language': r.language, 'Unsubscribe link': L.unsubscribe_url, 'Interested link': L.interested_url };
+        return HS ? { 'First Name': nm[0] || '', 'Last Name': nm.slice(1).join(' '), 'Email': r.email || '', 'Phone Number': r.phone || '', 'Country/Region': r.country || '', 'Lead Status': r.status === 'new' ? 'NEW' : r.status === 'contacted' ? 'ATTEMPTED_TO_CONTACT' : /replied|call|visit|reserved/.test(r.status) ? 'IN_PROGRESS' : r.status === 'bought' ? 'CONNECTED' : 'UNQUALIFIED', 'Lifecycle Stage': 'lead', ...common }
+          : { 'Name': r.full_name || '', 'Email': r.email || '', 'Phone': r.phone || '', 'Country': r.country || '', 'Label': r.score >= 80 ? 'Hot' : r.score >= 65 ? 'Warm' : 'Cold', ...common }; });
+      csv(out, 'leadpool-' + cr.dataset.crm + '-' + cr.dataset.b.slice(0, 8) + '.csv');
+      if (window.lpLogExport) window.lpLogExport(cr.dataset.crm + ' ' + cr.dataset.b.slice(0, 8), out.length, 'csv');
+    } catch (err) { alert(err.message); }
+    cr.disabled = false; return;
   }
   const cp = e.target.closest('[data-copy]'); if (cp) { navigator.clipboard.writeText(cp.dataset.copy); cp.textContent = t('Copied', 'Copiado'); }
 });
