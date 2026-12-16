@@ -44,12 +44,15 @@ async function batches() {
    <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
       at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button>` })}</div>
    <div id="srv"></div>
+   <div id="twc"></div><div id="wk"></div>
    <div id="prg"></div>
    <div class="card"><h2>${t('Search all your leads', 'Buscar en todos tus leads')}</h2><div class="row"><input id="gq" type="search" placeholder="${t('Name, email, country or status, in every batch', 'Nombre, email, país o estado, en todas las tandas')}" aria-label="${t('Search all your leads', 'Buscar en todos tus leads')}" style="max-width:420px"><button class="btn blue" id="gqb" type="button">${t('Search', 'Buscar')}</button><button class="btn" id="gqa" type="button">${t('See all', 'Ver todos')}</button></div></div>
    <div id="rows"></div>`;
   const gs = () => openBatch('all', $('#gq').value.trim()); $('#gqb').onclick = gs; $('#gqa').onclick = () => { $('#gq').value = ''; gs(); }; $('#gq').onkeydown = (e) => { if (e.key === 'Enter') gs(); };
   survey(b);
   progress(b);
+  week();
+  twice();
   if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
 }
 async function openBatch(id, q) {
@@ -201,6 +204,21 @@ async function data() {
   $('#dl').onclick = () => csv(sup, 'leadpool-do-not-email.csv');
 }
 
+// tanda 33: my week against last week, and leads that clicked twice in 24 hours
+async function week() {
+  const w = await rpc('lp_my_week').catch(() => null); const el = $('#wk'); if (!w || !el) return;
+  const R = [['leads', t('Leads worked', 'Leads trabajados')], ['statuses', t('Status changes', 'Cambios de estado')], ['replied', t('Replies marked', 'Respuestas marcadas')], ['calls', t('Calls and video calls', 'Llamadas y videollamadas')], ['visits', t('Visits', 'Visitas')]];
+  if (!R.some(([k]) => (w.this[k] || 0) + (w.last[k] || 0))) return;
+  el.innerHTML = `<div class="card"><h2>${t('My week', 'Mi semana')}</h2><div class="kpis">${R.map(([k, l]) => { const a = Number(w.this[k] || 0), b2 = Number(w.last[k] || 0), d = a - b2;
+    return `<div class="kpi"><b>${nf(a)}</b><span>${esc(l)}</span><span class="mut" style="display:block;font-size:12.5px;margin-top:4px">${d > 0 ? '+' : ''}${nf(d)} ${t('vs last week', 'frente a la semana pasada')}</span></div>`; }).join('')}</div></div>`;
+}
+async function twice() {
+  const r = await rpc('lp_my_alerts', { p_days: 2 }).catch(() => []); const el = $('#twc'); if (!el || !r || !r.length) return;
+  const now = Date.now(), by = {};
+  r.filter((x) => x.kind === 'click' && now - Date.parse(x.at) < 864e5).forEach((x) => { by[x.full_name] = (by[x.full_name] || 0) + 1; });
+  const L = Object.keys(by).filter((k) => by[k] >= 2); if (!L.length) return;
+  el.innerHTML = `<div class="card" style="border-color:#f2661b"><h2>${t('Clicked twice in 24 hours', 'Hicieron clic dos veces en 24 horas')}</h2><p>${t('These leads are reading your emails right now. Call or write to them today:', 'Estos leads están leyendo tus emails ahora mismo. Llámales o escríbeles hoy:')} ${L.slice(0, 10).map((n) => `<b>${esc(n)}</b>`).join(', ')}${L.length > 10 ? ' …' : ''}</p></div>`;
+}
 // tanda 27: badges, the company against the network average (no names), and the first-week checklist
 async function progress(b) {
   const el = $('#prg'); if (!el) return;
