@@ -65,6 +65,7 @@ async function openBatch(id, q) {
   let OFF = null;
   try { S.rows = await rpc('lp_my_batch_rows', { p_batch: ALL ? null : id }); if (!ALL) offPut(id, S.rows); }
   catch (err) { const off = offGet(); if (off && off.id === id) { S.rows = off.rows; OFF = off; } else throw err; }
+  window.LP_BUDGET = {}; (S.rows || []).forEach((r) => { if (Number(r.budget_min) > 0) window.LP_BUDGET[r.token] = Number(r.budget_min); });
   const zoneOf = (r) => Object.entries(r.interests || {}).sort((a, b) => b[1] - a[1])[0];
   $('#rows').innerHTML = `<div class="card"><div class="top"><h2 style="margin:0">${ALL ? t('All your leads, every batch', 'Todos tus leads, de todas las tandas') : t('Leads in this batch', 'Leads de esta tanda')} (${nf(S.rows.length)})</h2>
     <input id="flt" placeholder="${t('Filter by name, country, status…', 'Filtrar por nombre, país, estado…')}" style="max-width:300px"></div>
