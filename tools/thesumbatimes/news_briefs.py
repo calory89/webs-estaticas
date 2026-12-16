@@ -4,6 +4,199 @@
 WA = "https://www.waingapu.com/"
 BRIEFS = [
 {'section': 'living',
+ 'slug': 'pertamina-nataru-2026-four-peak-travel-periods-fuel-lpg-stocks-nusa-tenggara',
+ 'slugs': {'es': 'pertamina-navidad-2026-cuatro-picos-viaje-combustible-glp-nusa-tenggara',
+           'id': 'pertamina-nataru-2026-empat-puncak-mobilitas-stok-bbm-lpg-nusa-tenggara'},
+ 'date': '2026-12-17',
+ 'time': '06:00',
+ 'dateline': 'SURABAYA',
+ 'kind': 'brief',
+ 'top': True,
+ 'image': {'ai': False,
+           'credit': 'Supomo Hanasti',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Pantai_Walakiri,_Sumba_Timur,_Nusa_Tenggara_Timur_20170610.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: dawn light over the sea and mangroves at Walakiri Beach, East Sumba, 2017. It does not show a '
+                             'fuel station or the events in this story. Photo: Supomo Hanasti, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: luz del amanecer sobre el mar y los manglares de la playa de Walakiri, Sumba Oriental, '
+                             '2017. No muestra una gasolinera ni los hechos de esta noticia. Foto: Supomo Hanasti, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: cahaya senja di laut dan hutan bakau Pantai Walakiri, Sumba Timur, 2017. Foto ini tidak '
+                             'menunjukkan SPBU atau peristiwa dalam berita ini. Foto: Supomo Hanasti, CC BY-SA 4.0.'}},
+ 'keywords': {'en': ['Sumba fuel Christmas 2026',
+                     'Pertamina Nataru 2026',
+                     'Nusa Tenggara fuel stock',
+                     'LPG Sumba holidays',
+                     'Pertamina contact center 135'],
+              'es': ['combustible Sumba Navidad 2026',
+                     'Pertamina Navidad 2026',
+                     'existencias combustible Nusa Tenggara',
+                     'GLP Sumba fiestas'],
+              'id': ['BBM Sumba Nataru 2026',
+                     'Pertamina Nataru 2026',
+                     'stok BBM Nusa Tenggara',
+                     'LPG Sumba libur Natal',
+                     'Pertamina Contact Center 135']},
+ 'en': {'title': 'Pertamina sees four Christmas travel peaks, says fuel stocks hold',
+        'dek': 'The distributor expects gasoline use up 3.8% and LPG up 2% a day across Nusa Tenggara and neighbours; it says stocks last '
+               'up to 47 days.',
+        'answer': 'Pertamina Patra Niaga expects four peak travel periods (23-24, 27-28 and 30-31 December 2026, and 3-4 January 2027) '
+                  'across East Java, Bali and Nusa Tenggara, the region that includes Sumba, per Waingapu.Com on 16 December. It projects '
+                  'gasoline use up 3.8% and household LPG up 2% a day, and says stocks were maintained on 15 December, with endurance of '
+                  'up to 47 days.',
+        'keys': ['Peak travel is expected on 23-24, 27-28 and 30-31 December 2026, with the return on 3-4 January 2027.',
+                 'A Pertamina holiday task force has run since 15 November 2026 and is scheduled to end on 9 January 2027.',
+                 'Projected daily demand: gasoline up 3.8% to 21.1 million litres, household LPG up 2% to 6,351 tonnes, diesel down 2.5%.',
+                 'Stocks were described as maintained on 15 December, with up to 47 days of endurance; these are regional figures, not '
+                 'Sumba-only.',
+                 'Pertamina asks the public to buy as needed at official outlets; the Contact Center number is 135.'],
+        'visitors': 'Fill up before 23, 27 and 30 December rather than waiting for a low tank, buy only what you need, and keep 135 handy. '
+                    'The report gives no Sumba-specific figures.',
+        'body': '<p>Pertamina Patra Niaga, the state fuel distributor, expects four peak travel periods over Christmas 2026 and New Year '
+                '2027 across East Java, Bali and Nusa Tenggara, the region that includes Sumba, according to Waingapu.Com on 16 December. '
+                'The company says its fuel and LPG stocks held on 15 December. All times in our reports are WITA (UTC+8).</p><h2>The four '
+                "peaks and the task force</h2><p>Pertamina's regional arm for East Java, Bali and Nusa Tenggara (Jatimbalinus) projects "
+                'peak movement on 23 and 24 December 2026, 27 and 28 December, 30 and 31 December, and the return flow on 3 and 4 January '
+                '2027. A Christmas and New Year task force (Satgas) has been active since 15 November 2026 and is scheduled to run until 9 '
+                'January 2027. Its job is to coordinate operations and watch the flow of fuel and LPG across the whole region.</p><h2>What '
+                'demand is expected to do</h2><p>Pertamina projects gasoline use rising 3.8%, from a normal average of 20.4 million litres '
+                'a day to 21.1 million. Household LPG is expected to rise 2%, from 6,227 to 6,351 metric tonnes a day. Kerosene demand is '
+                'projected up 13.2%, while diesel (gasoil) is expected to fall 2.5% because of less industrial activity. These are '
+                'regional totals: the report gives no separate figures for Sumba or any other island.</p><p>Executive General Manager '
+                'Isfahani said the company keeps checking supply and coordination during the task force period, and asked the public to '
+                'buy fuel and LPG only as needed and from official Pertamina outlets. As of 15 December, stocks were described as '
+                '"maintained", with endurance of up to 47 days across the region. For service information or complaints, the public can '
+                'call the Pertamina Contact Center on 135. Separately, RMOL reported on 14 December that Pertamina has readied 121 fuel '
+                'terminals, 42 LPG terminals and 78 aviation fuel depots nationwide for the holidays.</p><h2>Why Sumba readers may '
+                'care</h2><p>Sumba has seen fuel queues this season. On 28 October we reported that Pertamina was <a '
+                'href="/en/living/pertamina-fuel-shipment-sumba-queues/">shipping 2,500 kilolitres to Sumba</a> to ease them. This new '
+                'report does not mention Sumba, queues or purchase limits, and it is a company statement carried by one outlet, so it is '
+                'not a guarantee for any single station in <a href="/en/places/waingapu-town/">Waingapu</a> or Waikabubak.</p><h2>What it '
+                'means for visitors, residents and investors</h2><p>Visitors and residents driving or riding around the island over the '
+                'holidays should fill up before the peak dates of 23, 27 and 30 December rather than waiting for a low tank, and buy only '
+                'what they need, as Pertamina asks. Keep the 135 number handy. Holiday LPG demand is expected to rise too, so households '
+                'and guesthouses that cook with gas should not leave a refill to the last day. For investors, the report shows how energy '
+                'supply in Nusa Tenggara is planned as one regional system with a fixed holiday calendar, which matters for any '
+                'hospitality or transport operation on the island. Our <a href="/en/plan/">trip planning page</a> lists current practical '
+                'guides.</p>',
+        'faq': [['Will there be enough fuel in Sumba over Christmas 2026?',
+                 'Pertamina says stocks across East Java, Bali and Nusa Tenggara were maintained on 15 December, with up to 47 days of '
+                 'endurance. The report has no Sumba-only figures and does not mention queues.'],
+                ['When are the fuel demand peaks?',
+                 '23-24, 27-28 and 30-31 December 2026, and the return on 3-4 January 2027, per Pertamina Jatimbalinus.'],
+                ['Who do I call about fuel or LPG problems?', 'The report gives the Pertamina Contact Center number 135.']]},
+ 'es': {'title': 'Pertamina prevé cuatro picos de viaje en Navidad y asegura existencias',
+        'dek': 'La distribuidora espera un 3,8 % más de gasolina y un 2 % más de GLP al día en Nusa Tenggara y regiones vecinas; dice que '
+               'hay existencias para 47 días.',
+        'answer': 'Pertamina Patra Niaga prevé cuatro picos de desplazamientos (23-24, 27-28 y 30-31 de diciembre de 2026, y 3-4 de enero '
+                  'de 2027) en Java Oriental, Bali y Nusa Tenggara, región que incluye Sumba, según Waingapu.Com del 16 de diciembre. '
+                  'Proyecta un 3,8 % más de gasolina y un 2 % más de GLP doméstico al día, y dice que las existencias estaban garantizadas '
+                  'el 15 de diciembre, con autonomía de hasta 47 días.',
+        'keys': ['Se esperan picos de viaje el 23-24, 27-28 y 30-31 de diciembre de 2026, y el regreso el 3-4 de enero de 2027.',
+                 'Un grupo de trabajo de Pertamina para las fiestas está activo desde el 15 de noviembre de 2026 y debe terminar el 9 de '
+                 'enero de 2027.',
+                 'Demanda diaria proyectada: gasolina un 3,8 % más, hasta 21,1 millones de litros; GLP doméstico un 2 % más, hasta 6.351 '
+                 'toneladas; diésel un 2,5 % menos.',
+                 'Las existencias estaban garantizadas el 15 de diciembre, con hasta 47 días de autonomía; son cifras regionales, no solo '
+                 'de Sumba.',
+                 'Pertamina pide comprar según la necesidad en puntos oficiales; el número del centro de contacto es 135.'],
+        'visitors': 'Reposte antes del 23, el 27 y el 30 de diciembre en lugar de esperar a tener el depósito casi vacío, compre solo lo '
+                    'necesario y tenga a mano el 135. El reportaje no da cifras específicas de Sumba.',
+        'body': '<p>Pertamina Patra Niaga, la distribuidora estatal de combustibles, prevé cuatro picos de desplazamientos en Navidad de '
+                '2026 y Año Nuevo de 2027 en Java Oriental, Bali y Nusa Tenggara, región que incluye Sumba, según Waingapu.Com del 16 de '
+                'diciembre. La empresa asegura que sus existencias de combustible y GLP estaban garantizadas el 15 de diciembre. Todas las '
+                'horas de nuestros reportajes son WITA (UTC+8).</p><h2>Los cuatro picos y el grupo de trabajo</h2><p>La filial regional de '
+                'Pertamina para Java Oriental, Bali y Nusa Tenggara (Jatimbalinus) proyecta el mayor movimiento el 23 y 24 de diciembre de '
+                '2026, el 27 y 28 de diciembre, el 30 y 31 de diciembre, y el regreso el 3 y 4 de enero de 2027. Un grupo de trabajo para '
+                'Navidad y Año Nuevo (Satgas) está activo desde el 15 de noviembre de 2026 y debe funcionar hasta el 9 de enero de 2027. '
+                'Su tarea es coordinar las operaciones y vigilar el flujo de combustible y GLP en toda la región.</p><h2>Qué demanda se '
+                'espera</h2><p>Pertamina proyecta que el consumo de gasolina suba un 3,8 %, de un promedio normal de 20,4 millones de '
+                'litros diarios a 21,1 millones. Se prevé que el GLP doméstico aumente un 2 %, de 6.227 a 6.351 toneladas métricas al día. '
+                'La demanda de queroseno subiría un 13,2 %, mientras que el diésel (gasoil) bajaría un 2,5 % por menor actividad '
+                'industrial. Son cifras de toda la región: el reportaje no da datos separados para Sumba ni para otra isla.</p><p>El '
+                'director general ejecutivo, Isfahani, dijo que la empresa sigue revisando el suministro y la coordinación durante el '
+                'periodo del grupo de trabajo, y pidió a la población comprar combustible y GLP solo según su necesidad y en puntos '
+                'oficiales de Pertamina. Según el control del 15 de diciembre, las existencias estaban "garantizadas", con una autonomía '
+                'de hasta 47 días en la región. Para información o quejas, el público puede llamar al centro de contacto de Pertamina, '
+                '135. Por separado, RMOL informó el 14 de diciembre de que Pertamina ha dispuesto 121 terminales de combustible, 42 '
+                'terminales de GLP y 78 depósitos de combustible de aviación en todo el país para las fiestas.</p><h2>Por qué interesa en '
+                'Sumba</h2><p>Sumba ha vivido colas de combustible en esta temporada. El 28 de octubre informamos de que Pertamina <a '
+                'href="/es/living/pertamina-fuel-shipment-sumba-queues/">enviaba 2.500 kilolitros a Sumba</a> para aliviarlas. Este nuevo '
+                'reportaje no menciona Sumba, colas ni límites de compra, y es una declaración de la empresa recogida por un solo medio, '
+                'por lo que no garantiza el suministro de una gasolinera concreta de <a href="/es/places/waingapu-town/">Waingapu</a> o '
+                'Waikabubak.</p><h2>Qué significa para visitantes, residentes e inversores</h2><p>Quien conduzca o viaje en moto por la '
+                'isla en fiestas haría bien en repostar antes de las fechas pico del 23, el 27 y el 30 de diciembre, en lugar de esperar a '
+                'tener el depósito casi vacío, y comprar solo lo necesario, como pide Pertamina. Conviene tener a mano el número 135. '
+                'También se espera más demanda de GLP, así que hogares y casas de huéspedes que cocinan con gas no deberían dejar la '
+                'recarga para el último día. Para los inversores, el reportaje muestra que el suministro de energía en Nusa Tenggara se '
+                'planifica como un sistema regional con un calendario fijo de fiestas, algo relevante para cualquier negocio hotelero o de '
+                'transporte en la isla. Nuestra <a href="/es/plan/">página de planificación del viaje</a> reúne guías prácticas '
+                'actualizadas.</p>',
+        'faq': [['¿Habrá suficiente combustible en Sumba en Navidad de 2026?',
+                 'Pertamina dice que las existencias en Java Oriental, Bali y Nusa Tenggara estaban garantizadas el 15 de diciembre, con '
+                 'hasta 47 días de autonomía. El reportaje no da cifras solo de Sumba ni menciona colas.'],
+                ['¿Cuándo están los picos de demanda de combustible?',
+                 'El 23-24, 27-28 y 30-31 de diciembre de 2026, y el regreso el 3-4 de enero de 2027, según Pertamina Jatimbalinus.'],
+                ['¿A quién llamo por problemas de combustible o GLP?',
+                 'El reportaje cita el centro de contacto de Pertamina, número 135.']]},
+ 'id': {'title': 'Pertamina petakan empat puncak mobilitas Nataru, stok BBM terjaga',
+        'dek': 'Distributor memperkirakan konsumsi gasoline naik 3,8 persen dan LPG 2 persen per hari di Nusa Tenggara dan sekitarnya; '
+               'stok bertahan hingga 47 hari.',
+        'answer': 'Pertamina Patra Niaga memperkirakan empat periode puncak mobilitas (23-24, 27-28, dan 30-31 Desember 2026, serta 3-4 '
+                  'Januari 2027) di Jawa Timur, Bali, dan Nusa Tenggara, wilayah yang mencakup Sumba, menurut Waingapu.Com pada 16 '
+                  'Desember. Konsumsi gasoline diproyeksikan naik 3,8 persen dan LPG rumah tangga 2 persen per hari, dengan stok terjaga '
+                  'per 15 Desember dan ketahanan hingga 47 hari.',
+        'keys': ['Puncak mobilitas diperkirakan pada 23-24, 27-28, dan 30-31 Desember 2026, dengan arus balik 3-4 Januari 2027.',
+                 'Satgas Natal dan Tahun Baru Pertamina aktif sejak 15 November 2026 dan dijadwalkan berakhir 9 Januari 2027.',
+                 'Proyeksi kebutuhan harian: gasoline naik 3,8 persen menjadi 21,1 juta liter, LPG rumah tangga naik 2 persen menjadi '
+                 '6.351 ton, gasoil turun 2,5 persen.',
+                 'Stok disebut terjaga per 15 Desember dengan ketahanan hingga 47 hari; angka ini regional, bukan khusus Sumba.',
+                 'Pertamina mengimbau pembelian sesuai kebutuhan di penyalur resmi; nomor Contact Center adalah 135.'],
+        'visitors': 'Isi bensin sebelum 23, 27, dan 30 Desember, jangan menunggu tangki hampir kosong, beli seperlunya, dan simpan nomor '
+                    '135. Laporan tidak memberi angka khusus Sumba.',
+        'body': '<p>Pertamina Patra Niaga, distributor BBM milik negara, mengantisipasi empat periode puncak mobilitas selama Natal 2026 '
+                'dan Tahun Baru 2027 di Jawa Timur, Bali, dan Nusa Tenggara, wilayah yang mencakup Sumba, menurut Waingapu.Com pada 16 '
+                'Desember. Perusahaan menyatakan stok BBM dan LPG berada dalam kondisi terjaga per 15 Desember. Semua jam dalam laporan '
+                'kami memakai WITA (UTC+8).</p><h2>Empat puncak dan satuan tugas</h2><p>Pertamina Patra Niaga Regional Jawa Timur, Bali, '
+                'dan Nusa Tenggara (Jatimbalinus) memproyeksikan pergerakan puncak pada 23-24 Desember 2026, 27-28 Desember, 30-31 '
+                'Desember, serta arus balik pada 3-4 Januari 2027. Satuan Tugas (Satgas) Natal dan Tahun Baru aktif sejak 15 November 2026 '
+                'dan dijadwalkan bertugas hingga 9 Januari 2027. Tugasnya mengoordinasikan operasional dan memantau kelancaran penyaluran '
+                'BBM dan LPG di seluruh wilayah.</p><h2>Perkiraan kebutuhan</h2><p>Pertamina memproyeksikan konsumsi gasoline naik 3,8 '
+                'persen, dari rata-rata normal 20,4 juta liter menjadi 21,1 juta liter per hari. LPG rumah tangga diperkirakan naik 2 '
+                'persen, dari 6.227 menjadi 6.351 metrik ton per hari. Kebutuhan minyak tanah diproyeksikan naik 13,2 persen, sedangkan '
+                'gasoil diperkirakan turun 2,5 persen karena aktivitas industri berkurang. Angka ini adalah total regional: laporan tidak '
+                'memberi angka terpisah untuk Sumba atau pulau lain.</p><p>Executive General Manager Isfahani menyatakan perusahaan terus '
+                'memastikan kesiapan pasokan dan koordinasi selama masa Satgas, serta mengimbau masyarakat membeli BBM dan LPG sesuai '
+                'kebutuhan di lembaga penyalur resmi Pertamina. Per 15 Desember, stok disebut terjaga dengan ketahanan hingga 47 hari di '
+                'wilayah regional. Untuk informasi layanan atau pengaduan, masyarakat dapat menghubungi Pertamina Contact Center 135. '
+                'Secara terpisah, RMOL melaporkan pada 14 Desember bahwa Pertamina menyiagakan 121 terminal BBM, 42 terminal LPG, dan 78 '
+                'depot pengisian pesawat udara (DPPU) di seluruh Indonesia untuk libur akhir tahun.</p><h2>Mengapa penting bagi pembaca '
+                'Sumba</h2><p>Sumba mengalami antrean BBM pada musim ini. Pada 28 Oktober kami melaporkan bahwa Pertamina <a '
+                'href="/id/living/pertamina-fuel-shipment-sumba-queues/">mengirim 2.500 kiloliter ke Sumba</a> untuk meredakannya. Laporan '
+                'baru ini tidak menyebut Sumba, antrean, atau pembatasan pembelian, dan merupakan pernyataan perusahaan yang dimuat satu '
+                'media, sehingga bukan jaminan untuk satu SPBU tertentu di <a href="/id/places/waingapu-town/">Waingapu</a> atau '
+                'Waikabubak.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Warga dan pengunjung yang berkendara keliling '
+                'pulau saat libur sebaiknya mengisi bensin sebelum tanggal puncak 23, 27, dan 30 Desember, bukan menunggu tangki hampir '
+                'kosong, dan membeli seperlunya seperti imbauan Pertamina. Simpan nomor 135. Kebutuhan LPG libur juga diperkirakan naik, '
+                'jadi rumah tangga dan penginapan yang memasak dengan gas sebaiknya tidak menunda isi ulang hingga hari terakhir. Bagi '
+                'investor, laporan ini menunjukkan pasokan energi di Nusa Tenggara direncanakan sebagai satu sistem regional dengan '
+                'kalender libur yang tetap, hal yang relevan bagi usaha perhotelan atau transportasi di pulau ini. <a '
+                'href="/id/plan/">Halaman perencanaan perjalanan</a> kami memuat panduan praktis terbaru.</p>',
+        'faq': [['Apakah BBM di Sumba cukup saat Natal 2026?',
+                 'Pertamina menyatakan stok di Jawa Timur, Bali, dan Nusa Tenggara terjaga per 15 Desember dengan ketahanan hingga 47 '
+                 'hari. Laporan tidak memberi angka khusus Sumba dan tidak menyebut antrean.'],
+                ['Kapan puncak kebutuhan BBM?',
+                 '23-24, 27-28, dan 30-31 Desember 2026, serta arus balik 3-4 Januari 2027, menurut Pertamina Jatimbalinus.'],
+                ['Ke mana menghubungi jika ada masalah BBM atau LPG?', 'Laporan menyebut Pertamina Contact Center di nomor 135.']]},
+ 'sources': [['Waingapu.Com: Empat Periode Puncak Mobilitas Nataru 2026 Jadi Perhatian Pertamina, Satgas Disiagakan hingga Januari (16 Dec '
+              '2026)',
+              'https://www.waingapu.com/empat-periode-puncak-mobilitas-nataru-2026-jadi-perhatian-pertamina-satgas-disiagakan-hingga-januari/'],
+             ['RMOL: Tenang! Pasokan Energi Jelang Nataru hingga Idulfitri Aman (14 Dec 2026)',
+              'https://rmol.id/read/2026/12/14/731811/tenang-pasokan-energi-jelang-nataru-hingga-idulfitri-aman']]},
+
+{'section': 'living',
  'slug': 'bri-waingapu-christmas-new-year-cash-atm-east-sumba-2026',
  'slugs': {'es': 'bri-waingapu-efectivo-cajeros-navidad-ano-nuevo-sumba-oriental-2026',
            'id': 'bri-waingapu-uang-tunai-atm-natal-tahun-baru-sumba-timur-2026'},
@@ -11,7 +204,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'image': {'ai': False,
            'credit': '06Ivonne',
            'license': 'CC BY-SA 4.0',
