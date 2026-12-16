@@ -5,7 +5,7 @@ import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { signals_14d: 'señales 14 días', last_signal: 'última señal', sent_30d: 'enviado 30 días', since: 'desde', missing: 'le falta', fmt: 'formato', rows: 'filas', vs_prev_month: 'frente al mes anterior', sold: 'vendida', days: 'días', age: 'antigüedad', company: 'empresa', suggested: 'sugerida', why: 'por qué', bounces: 'rebotes', complaints: 'quejas', unsubs: 'bajas', state: 'situación', comment: 'comentario', by: 'quién', action: 'acción', target: 'sobre', detail: 'detalle', month: 'mes', currency: 'moneda', network_sales: 'ventas de la red', volume: 'volumen', commission: 'comisión', shared_2pct: '2 % a quien compartió', health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
+  ? { wanted: 'pedidos', signals_14d: 'señales 14 días', last_signal: 'última señal', sent_30d: 'enviado 30 días', since: 'desde', missing: 'le falta', fmt: 'formato', rows: 'filas', vs_prev_month: 'frente al mes anterior', sold: 'vendida', days: 'días', age: 'antigüedad', company: 'empresa', suggested: 'sugerida', why: 'por qué', bounces: 'rebotes', complaints: 'quejas', unsubs: 'bajas', state: 'situación', comment: 'comentario', by: 'quién', action: 'acción', target: 'sobre', detail: 'detalle', month: 'mes', currency: 'moneda', network_sales: 'ventas de la red', volume: 'volumen', commission: 'comisión', shared_2pct: '2 % a quien compartió', health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
   : { card: 'card', companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
 
 const S = { tab: 'today' };
@@ -55,12 +55,14 @@ async function network() {
 }
 
 async function companies() {
-  const [b, NOTES, AL, ACTV, PEND] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => []), rpc('lp_admin_org_activity', { p_days: 30 }).catch(() => ({})), rpc('lp_admin_pending_orgs').catch(() => [])]);
+  const [b, NOTES, AL, ACTV, PEND, ZR] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => []), rpc('lp_admin_org_activity', { p_days: 30 }).catch(() => ({})), rpc('lp_admin_pending_orgs').catch(() => []), rpc('lp_admin_zone_requests').catch(() => [])]);
   S.b = b; S.notes = NOTES || {}; S.al = AL || []; S.act = ACTV || {};
   const hookBase = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/lp-signal?hook=';
   const st = b.settings || {};
   const pend = (PEND || []).map((o2) => { const miss = []; if (!o2.website) miss.push(t('website', 'web')); if (!o2.project_url) miss.push(t('project page', 'página del proyecto')); if (!o2.project_location) miss.push(t('project location', 'ubicación')); if (!o2.has_phone) miss.push(t('phone', 'teléfono')); if (!o2.has_profile) miss.push(t('buyer profile', 'perfil de comprador')); if (!o2.agreements) miss.push(t('signed agreement', 'acuerdo firmado')); return { name: o2.name, status: o2.status, since: o2.created_at, missing: miss.length ? miss.join(', ') : t('nothing: ready to approve', 'nada: lista para aprobar') }; });
-  body.innerHTML = `${pend.length ? `<div class="card"><h2>${t('Companies waiting', 'Empresas en espera')} (${pend.length})</h2>${table(pend, ['name', 'status', 'since', 'missing'], { since: (v) => dt(v) })}<p class="mut">${t('Approve them in the old admin when nothing is missing.', 'Apruébalas en el admin antiguo cuando no les falte nada.')}</p></div>` : ''}<div class="card"><h2>${t('Release a batch', 'Soltar una tanda')}</h2>
+  const ZST = [['new', t('New', 'Nueva')], ['seen', t('Seen', 'Vista')], ['planned', t('Planned', 'Prevista')], ['done', t('Done', 'Hecha')]];
+  const zrq = (ZR || []).length ? `<div class="card"><h2>${t('Zone requests from companies', 'Peticiones de zonas de las empresas')}</h2>${table(ZR.map((r) => ({ at: r.created_at, org: r.org, zone: r.zone, wanted: r.wanted, note: r.note || '', status: r.id + '|' + r.status })), ['at', 'org', 'zone', 'wanted', 'note', 'status'], { at: (v) => dt(v), status: (v) => { const [id, st] = String(v).split('|'); return `<select data-zr="${id}" aria-label="${t('Status', 'Estado')}">${ZST.map(([k, l]) => `<option value="${k}"${k === st ? ' selected' : ''}>${l}</option>`).join('')}</select>`; } })}</div>` : '';
+  body.innerHTML = `${zrq}${pend.length ? `<div class="card"><h2>${t('Companies waiting', 'Empresas en espera')} (${pend.length})</h2>${table(pend, ['name', 'status', 'since', 'missing'], { since: (v) => dt(v) })}<p class="mut">${t('Approve them in the old admin when nothing is missing.', 'Apruébalas en el admin antiguo cuando no les falte nada.')}</p></div>` : ''}<div class="card"><h2>${t('Release a batch', 'Soltar una tanda')}</h2>
     <p class="mut">${t(`Never all at once: by default ${esc(st.initial_batch || 1000)} leads, more for companies that perform. A lead goes to at most ${esc(st.max_sends_per_lead_30d || 2)} companies in 30 days, never twice to the same zone in a week, and rests ${esc(st.rest_days_no_response || 60)} days after two deliveries with no reaction. EBC investors are never in the pool.`,
       `Nunca todos a la vez: por defecto ${esc(st.initial_batch || 1000)} leads, más para las empresas que rinden. Un lead va como mucho a ${esc(st.max_sends_per_lead_30d || 2)} empresas en 30 días, nunca dos veces a la misma zona en una semana, y descansa ${esc(st.rest_days_no_response || 60)} días tras dos entregas sin reacción. Los inversores de EBC nunca están en la red.`)}</p>
     <div class="row"><select id="org" style="max-width:320px" aria-label="${t('Company', 'Empresa')}">${b.orgs.map((o) => `<option value="${o.id}">${esc(o.name)} (${esc(o.status)})</option>`).join('')}</select>
@@ -130,6 +132,7 @@ function orgCard(i) {
   });
   d.showModal ? d.showModal() : d.setAttribute('open', '');
 }
+body.addEventListener('change', async (e) => { const z = e.target.closest('[data-zr]'); if (!z) return; try { await rpc('lp_admin_zone_request_status', { p_id: Number(z.dataset.zr), p_status: z.value }); audit('zone_request_status', z.dataset.zr, { status: z.value }); z.style.outline = '2px solid #13805a'; } catch (err) { alert(err.message); } });
 body.addEventListener('click', (e) => { const c = e.target.closest('[data-card]'); if (c && S.b) orgCard(+c.dataset.card); if (e.target.closest('#cmpo')) compareOrgs(); });
 body.addEventListener('click', async (e) => {
   const c = e.target.closest('[data-copy]');
@@ -239,6 +242,7 @@ async function today() {
     rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
   const fr = await rpc('lp_admin_freshness').catch(() => null);
   const exh = await rpc('lp_admin_exports', { p_days: 2 }).catch(() => null);
+  const zrn = ((await rpc('lp_admin_zone_requests').catch(() => [])) || []).filter((r) => r.status === 'new').length;
   const dq = await rpc('lp_admin_data_quality').catch(() => null);
   const dom = new Date().getUTCDate(), fm = await rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
   const [gw, sv] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null)]);
@@ -249,6 +253,7 @@ async function today() {
     [pend.length, t('companies waiting for approval', 'empresas esperando aprobación'), 'companies'],
     [(q || []).length, t('sales waiting to be invoiced', 'ventas pendientes de facturar'), 'money'],
     [(al || []).filter((x) => overLimit(x, thresholds(st))).length, t('companies over the limits for bounces, complaints or unsubscribes', 'empresas por encima de los límites de rebotes, quejas o bajas'), 'alerts'],
+    [zrn, t('new zone requests from companies', 'peticiones de zona nuevas de empresas'), 'companies'],
     [(exh && exh.heavy ? exh.heavy.length : 0), t('companies with more than 3 downloads in one day', 'empresas con más de 3 descargas en un día'), 'alerts'],
     [idle.length, t('companies that worked less than 10 % of their leads', 'empresas que trabajaron menos del 10 % de sus leads'), 'companies'],
   ];

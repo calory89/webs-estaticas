@@ -6,7 +6,7 @@ import { studio } from '/my-leads/studio.js?v=2';
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { sent_on: 'fecha', channel: 'canal', subject: 'asunto', by: 'quién', rows: 'filas', fmt: 'formato', full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
+  ? { wanted: 'pedidos', sent_on: 'fecha', channel: 'canal', subject: 'asunto', by: 'quién', rows: 'filas', fmt: 'formato', full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
   : { full_name: 'name', ready: 'ready to buy', at: 'date', n: 'leads', what: 'what they did' };
 const STATUS = [['new', t('New', 'Nuevo')], ['contacted', t('Contacted', 'Contactado')], ['replied', t('Replied', 'Respondió')], ['call', t('Call', 'Llamada')], ['visit', t('Visit', 'Visita')],
   ['reserved', t('Reserved', 'Reservó')], ['bought', t('Bought', 'Compró')], ['not_interested', t('Not interested', 'No le interesa')], ['wrong_contact', t('Wrong contact', 'Contacto erróneo')]];
@@ -45,6 +45,7 @@ async function batches() {
       at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button> <button class="btn sm" data-crm="hubspot" data-b="${id}" title="${t('CSV ready to import into HubSpot', 'CSV listo para importar en HubSpot')}">HubSpot</button> <button class="btn sm" data-crm="pipedrive" data-b="${id}" title="${t('CSV ready to import into Pipedrive', 'CSV listo para importar en Pipedrive')}">Pipedrive</button>` })}</div>
    <div id="srv"></div>
    <div id="twc"></div><div id="wk"></div>
+   <div id="zrq"></div>
    <div id="prg"></div>
    <div class="card"><h2>${t('Search all your leads', 'Buscar en todos tus leads')}</h2><div class="row"><input id="gq" type="search" placeholder="${t('Name, email, country or status, in every batch', 'Nombre, email, país o estado, en todas las tandas')}" aria-label="${t('Search all your leads', 'Buscar en todos tus leads')}" style="max-width:420px"><button class="btn blue" id="gqb" type="button">${t('Search', 'Buscar')}</button><button class="btn" id="gqa" type="button">${t('See all', 'Ver todos')}</button></div></div>
    <div id="rows"></div>`;
@@ -53,6 +54,7 @@ async function batches() {
   progress(b);
   week();
   twice();
+  zoneReq(b);
   if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
 }
 async function openBatch(id, q) {
@@ -222,6 +224,18 @@ async function data() {
   if (ex && ex.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Downloads by your team', 'Descargas de tu equipo')}</h2><p class="mut">${t('Who downloaded leads and when. Lists stay inside your company.', 'Quién descargó leads y cuándo. Las listas se quedan dentro de tu empresa.')}</p>${table(ex.map((x) => ({ at: x.at, by: x.by || '-', what: x.what, rows: x.rows, fmt: x.fmt })), ['at', 'by', 'what', 'rows', 'fmt'], { at: (v) => new Date(v).toLocaleString() })}`; body.appendChild(c); }
 }
 
+// tanda 39: ask LeadPool for more leads in a zone
+async function zoneReq(b) {
+  const el = $('#zrq'); if (!el) return;
+  const [zs, mine] = await Promise.all([sb.rpc('lp_zone_stats').then((r) => (r.data && r.data.zones) || {}).catch(() => ({})), rpc('lp_my_zone_requests').catch(() => [])]);
+  const Z = Array.from(new Set(['bali', 'lombok', 'sumba', 'flores', 'java', 'komodo'].concat(Object.keys(zs || {})).concat(b.zones || []))).filter((z) => z !== 'indonesia').sort();
+  const ST = { new: t('sent', 'enviada'), seen: t('seen by LeadPool', 'vista por LeadPool'), planned: t('planned', 'prevista'), done: t('done', 'hecha') };
+  el.innerHTML = `<details class="card"><summary style="cursor:pointer;font-weight:700;font-size:17px">${t('Ask for more leads in a zone', 'Pedir más leads de una zona')}</summary>
+    <p class="mut">${t('Tell us where you need more buyers. We look at it and tell you when there are more leads for that zone. It never adds commission.', 'Dinos dónde necesitas más compradores. Lo revisamos y te avisamos cuando haya más leads para esa zona. Nunca añade comisión.')}</p>
+    <form id="zrf" class="row" style="flex-wrap:wrap;align-items:flex-end;gap:8px"><label class="f">${t('Zone', 'Zona')}<select name="z">${Z.map((z) => `<option value="${esc(z)}">${esc(z.charAt(0).toUpperCase() + z.slice(1))}${zs[z] ? ' · ' + nf(zs[z]) : ''}</option>`).join('')}</select></label><label class="f">${t('How many leads', 'Cuántos leads')}<input name="n" type="number" min="0" step="100" value="1000"></label><label class="f" style="flex:1;min-width:220px">${t('Note (optional)', 'Nota (opcional)')}<input name="t" maxlength="600" placeholder="${t('Type of buyer, budget, language…', 'Tipo de comprador, presupuesto, idioma…')}"></label><button class="btn blue" type="submit">${t('Send request', 'Enviar petición')}</button></form><p id="zrm"></p>
+    ${(mine || []).length ? table(mine.map((r) => ({ at: r.at, zone: r.zone, wanted: r.wanted, status: ST[r.status] || r.status })), ['at', 'zone', 'wanted', 'status'], { at: (v) => dt(v) }) : ''}</details>`;
+  $('#zrf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_request_zone', { p_zone: f.z.value, p_wanted: Number(f.n.value) || 0, p_note: f.t.value.trim() || null }); zoneReq(b); setTimeout(() => { const m = $('#zrm'); if (m) m.innerHTML = `<span class="okmsg">${t('Request sent. You will see its status here.', 'Petición enviada. Verás aquí su estado.')}</span>`; const d = $('#zrq details'); if (d) d.open = true; }, 300); } catch (err) { $('#zrm').innerHTML = `<span class="errmsg">${esc(/too many/.test(err.message) ? t('You already sent 5 requests today.', 'Ya enviaste 5 peticiones hoy.') : err.message)}</span>`; } };
+}
 // tanda 36: what was sent to each batch (campaign notes)
 async function campaigns(batchId) {
   const L = await rpc('lp_my_campaigns', { p_batch: batchId }).catch(() => null); if (L === null || !$('#rows')) return;
