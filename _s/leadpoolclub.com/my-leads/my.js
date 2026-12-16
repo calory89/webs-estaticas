@@ -6,7 +6,7 @@ import { studio } from '/my-leads/studio.js?v=2';
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
+  ? { by: 'quién', rows: 'filas', fmt: 'formato', full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
   : { full_name: 'name', ready: 'ready to buy', at: 'date', n: 'leads', what: 'what they did' };
 const STATUS = [['new', t('New', 'Nuevo')], ['contacted', t('Contacted', 'Contactado')], ['replied', t('Replied', 'Respondió')], ['call', t('Call', 'Llamada')], ['visit', t('Visit', 'Visita')],
   ['reserved', t('Reserved', 'Reservó')], ['bought', t('Bought', 'Compró')], ['not_interested', t('Not interested', 'No le interesa')], ['wrong_contact', t('Wrong contact', 'Contacto erróneo')]];
@@ -137,7 +137,7 @@ body.addEventListener('click', async (e) => {
         const z = Object.entries(r.interests || {}).sort((a, b) => b[1] - a[1])[0];
         return { name: r.full_name, email: r.email, phone: r.phone, country: r.country, language: r.language, score: r.score, ready_to_buy: r.ready,
           top_zone: z ? z[0] : '', budget_min: r.budget_min, status: r.status, ...links(r.token, z ? z[0] : '') };
-      }), 'leadpool-' + c.dataset.csv.slice(0, 8) + '.csv');
+      }), 'leadpool-' + c.dataset.csv.slice(0, 8) + '.csv'); if (window.lpLogExport) window.lpLogExport('batch ' + c.dataset.csv.slice(0, 8), rows.length, 'csv');
     } catch (err) { alert(err.message); }
     c.disabled = false; return;
   }
@@ -201,7 +201,9 @@ async function data() {
    <div class="card"><h2>${t('Your own leads stay yours', 'Tus propios leads siguen siendo tuyos')}</h2>
     <p>${t('Before your first batch, upload your existing leads to the private vault. They are encrypted on your computer; we never see them. Any lead that was already yours is excluded from commission.', 'Antes de tu primera tanda, sube tus leads actuales a la caja fuerte privada. Se cifran en tu ordenador; nunca los vemos. Cualquier lead que ya fuera tuyo queda fuera de la comisión.')}</p>
     <a class="btn blue" href="/vault/">${t('Open the private vault', 'Abrir la caja fuerte privada')}</a></div>`;
-  $('#dl').onclick = () => csv(sup, 'leadpool-do-not-email.csv');
+  $('#dl').onclick = () => { csv(sup, 'leadpool-do-not-email.csv'); if (window.lpLogExport) window.lpLogExport('do-not-email', sup.length, 'csv'); };
+  const ex = await rpc('lp_my_exports').catch(() => []);
+  if (ex && ex.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Downloads by your team', 'Descargas de tu equipo')}</h2><p class="mut">${t('Who downloaded leads and when. Lists stay inside your company.', 'Quién descargó leads y cuándo. Las listas se quedan dentro de tu empresa.')}</p>${table(ex.map((x) => ({ at: x.at, by: x.by || '-', what: x.what, rows: x.rows, fmt: x.fmt })), ['at', 'by', 'what', 'rows', 'fmt'], { at: (v) => new Date(v).toLocaleString() })}`; body.appendChild(c); }
 }
 
 // tanda 33: my week against last week, and leads that clicked twice in 24 hours

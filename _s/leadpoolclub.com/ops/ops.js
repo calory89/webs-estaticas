@@ -5,7 +5,7 @@ import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { vs_prev_month: 'frente al mes anterior', sold: 'vendida', days: 'días', age: 'antigüedad', company: 'empresa', suggested: 'sugerida', why: 'por qué', bounces: 'rebotes', complaints: 'quejas', unsubs: 'bajas', state: 'situación', comment: 'comentario', by: 'quién', action: 'acción', target: 'sobre', detail: 'detalle', month: 'mes', currency: 'moneda', network_sales: 'ventas de la red', volume: 'volumen', commission: 'comisión', shared_2pct: '2 % a quien compartió', health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
+  ? { fmt: 'formato', rows: 'filas', vs_prev_month: 'frente al mes anterior', sold: 'vendida', days: 'días', age: 'antigüedad', company: 'empresa', suggested: 'sugerida', why: 'por qué', bounces: 'rebotes', complaints: 'quejas', unsubs: 'bajas', state: 'situación', comment: 'comentario', by: 'quién', action: 'acción', target: 'sobre', detail: 'detalle', month: 'mes', currency: 'moneda', network_sales: 'ventas de la red', volume: 'volumen', commission: 'comisión', shared_2pct: '2 % a quien compartió', health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
   : { card: 'card', companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
 
 const S = { tab: 'today' };
@@ -198,13 +198,14 @@ async function signals() {
 }
 
 async function alerts() {
-  const [r, bb] = await Promise.all([rpc('lp_admin_alerts'), rpc('lp_admin_batches').catch(() => ({ settings: {} }))]);
+  const [r, bb, EX] = await Promise.all([rpc('lp_admin_alerts'), rpc('lp_admin_batches').catch(() => ({ settings: {} })), rpc('lp_admin_exports', { p_days: 14 }).catch(() => null)]);
   const th = thresholds(bb.settings || {});
   const rows = (r || []).map((x) => { const d = Number(x.delivered_14d || 0), pct = (v) => (d ? Math.round((Number(v || 0) / d) * 1000) / 10 : null);
     const bp = pct(x.bounces), cp = pct(x.complaints), up = pct(x.unsubs), over = (bp != null && bp > th.b) || (cp != null && cp > th.c) || (up != null && up > th.u);
     return { org: x.org, delivered: d, bounces: x.bounces + (bp != null ? ` (${bp} %)` : ''), complaints: x.complaints + (cp != null ? ` (${cp} %)` : ''), unsubs: x.unsubs + (up != null ? ` (${up} %)` : ''), state: over ? 'over' : 'ok' }; });
   body.innerHTML = `<div class="card"><h2>${t('Companies with unsubscribes, bounces or complaints (14 days)', 'Empresas con bajas, rebotes o quejas (14 días)')}</h2>${table(rows, ['org', 'delivered', 'bounces', 'complaints', 'unsubs', 'state'], { state: (v) => v === 'over' ? `<span class="pill r">${t('Over the limit', 'Por encima del límite')}</span>` : `<span class="pill g">${t('Within limits', 'Dentro del límite')}</span>` })}
    <p class="mut">${t('If a company goes over a limit, pause its batches and review its emails. Complaints opt the lead out of the whole network automatically.', 'Si una empresa supera un límite, pausa sus tandas y revisa sus emails. Una queja saca al lead de toda la red automáticamente.')}</p></div>
+   <div class="card"><h2>${t('Downloads by companies (14 days)', 'Descargas de las empresas (14 días)')}</h2>${EX && EX.heavy && EX.heavy.length ? `<p class="errmsg">${t('More than 3 downloads in one day', 'Más de 3 descargas en un día')}: ${EX.heavy.map((h) => esc(h.org) + ' (' + dt(h.day) + ', ' + h.n + ')').join(', ')}</p>` : ''}${EX && EX.rows && EX.rows.length ? table(EX.rows, ['at', 'org', 'by', 'what', 'rows', 'fmt'], { at: (v) => new Date(v).toLocaleString() }) : `<p class="mut">${t('No downloads yet.', 'Aún no hay descargas.')}</p>`}</div>
    <div class="card"><h2>${t('Limits for alerts', 'Límites de los avisos')}</h2><p class="mut">${t('Percent of the leads delivered in 14 days.', 'Porcentaje de los leads entregados en 14 días.')}</p><div class="row" style="flex-wrap:wrap;align-items:flex-end">
      <label class="f">${t('Bounces above', 'Rebotes por encima de')} (%)<input id="thb" type="number" step="0.1" min="0" value="${th.b}"></label><label class="f">${t('Complaints above', 'Quejas por encima de')} (%)<input id="thc" type="number" step="0.01" min="0" value="${th.c}"></label><label class="f">${t('Unsubscribes above', 'Bajas por encima de')} (%)<input id="thu" type="number" step="0.1" min="0" value="${th.u}"></label><button class="btn blue" id="ths" type="button">${t('Save limits', 'Guardar límites')}</button></div><p id="thm"></p></div>`;
   $('#ths').onclick = async () => { const v = { b: Number($('#thb').value), c: Number($('#thc').value), u: Number($('#thu').value) };
@@ -235,6 +236,7 @@ async function today() {
   const [b, f7, f14, z, sat, q, al] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
     rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
   const fr = await rpc('lp_admin_freshness').catch(() => null);
+  const exh = await rpc('lp_admin_exports', { p_days: 2 }).catch(() => null);
   const dq = await rpc('lp_admin_data_quality').catch(() => null);
   const dom = new Date().getUTCDate(), fm = await rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
   const [gw, sv] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null)]);
@@ -245,6 +247,7 @@ async function today() {
     [pend.length, t('companies waiting for approval', 'empresas esperando aprobación'), 'companies'],
     [(q || []).length, t('sales waiting to be invoiced', 'ventas pendientes de facturar'), 'money'],
     [(al || []).filter((x) => overLimit(x, thresholds(st))).length, t('companies over the limits for bounces, complaints or unsubscribes', 'empresas por encima de los límites de rebotes, quejas o bajas'), 'alerts'],
+    [(exh && exh.heavy ? exh.heavy.length : 0), t('companies with more than 3 downloads in one day', 'empresas con más de 3 descargas en un día'), 'alerts'],
     [idle.length, t('companies that worked less than 10 % of their leads', 'empresas que trabajaron menos del 10 % de sus leads'), 'companies'],
   ];
   const ww = (k) => { const a = f7 ? Number(f7[k] || 0) : null, all = f14 ? Number(f14[k] || 0) : null; if (a === null || all === null) return ''; const prev = Math.max(0, all - a), d = a - prev;
