@@ -6,7 +6,7 @@ import { studio } from '/my-leads/studio.js?v=2';
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
 window.LP_LABELS = ES
-  ? { by: 'quién', rows: 'filas', fmt: 'formato', full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
+  ? { sent_on: 'fecha', channel: 'canal', subject: 'asunto', by: 'quién', rows: 'filas', fmt: 'formato', full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
   : { full_name: 'name', ready: 'ready to buy', at: 'date', n: 'leads', what: 'what they did' };
 const STATUS = [['new', t('New', 'Nuevo')], ['contacted', t('Contacted', 'Contactado')], ['replied', t('Replied', 'Respondió')], ['call', t('Call', 'Llamada')], ['visit', t('Visit', 'Visita')],
   ['reserved', t('Reserved', 'Reservó')], ['bought', t('Bought', 'Compró')], ['not_interested', t('Not interested', 'No le interesa')], ['wrong_contact', t('Wrong contact', 'Contacto erróneo')]];
@@ -81,6 +81,7 @@ async function openBatch(id, q) {
   if (q) $('#flt').value = q;
   let ft = null; $('#flt').oninput = () => { clearTimeout(ft); ft = setTimeout(draw, 160); }; draw();
   insights(S.rows);
+  if (!ALL) campaigns(id);
   if (ALL) $('#rows').scrollIntoView({ block: 'start' });
 }
 // tanda 21 (14-dic-2026): priority of each lead (with the reason), quality of the batch, and leads by zone and country
@@ -221,6 +222,17 @@ async function data() {
   if (ex && ex.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Downloads by your team', 'Descargas de tu equipo')}</h2><p class="mut">${t('Who downloaded leads and when. Lists stay inside your company.', 'Quién descargó leads y cuándo. Las listas se quedan dentro de tu empresa.')}</p>${table(ex.map((x) => ({ at: x.at, by: x.by || '-', what: x.what, rows: x.rows, fmt: x.fmt })), ['at', 'by', 'what', 'rows', 'fmt'], { at: (v) => new Date(v).toLocaleString() })}`; body.appendChild(c); }
 }
 
+// tanda 36: what was sent to each batch (campaign notes)
+async function campaigns(batchId) {
+  const L = await rpc('lp_my_campaigns', { p_batch: batchId }).catch(() => null); if (L === null || !$('#rows')) return;
+  const el = document.createElement('div'); el.className = 'card'; el.id = 'camp';
+  const CH = [['email', 'Email'], ['whatsapp', 'WhatsApp'], ['call', t('Calls', 'Llamadas')], ['other', t('Other', 'Otro')]];
+  el.innerHTML = `<h2>${t('What you sent to this batch', 'Qué enviaste a esta tanda')}</h2><p class="mut">${t('Write down each send: date, channel and subject. Your team sees it and you can compare which subjects worked.', 'Apunta cada envío: fecha, canal y asunto. Lo ve tu equipo y puedes comparar qué asuntos funcionaron.')}</p>
+    ${L.length ? table(L.map((c) => ({ sent_on: c.sent_on, channel: (CH.find((x) => x[0] === c.channel) || [0, c.channel || '-'])[1], subject: c.subject || '-', note: c.note || '' })), ['sent_on', 'channel', 'subject', 'note']) : ''}
+    <form id="cpf" class="row" style="flex-wrap:wrap;align-items:flex-end;gap:8px;margin-top:10px"><label class="f">${t('Date', 'Fecha')}<input type="date" name="d" value="${new Date().toISOString().slice(0, 10)}"></label><label class="f">${t('Channel', 'Canal')}<select name="c">${CH.map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select></label><label class="f" style="flex:2;min-width:220px">${t('Subject or message', 'Asunto o mensaje')}<input name="s" maxlength="200" required></label><label class="f" style="flex:1;min-width:160px">${t('Note (optional)', 'Nota (opcional)')}<input name="n" maxlength="300"></label><button class="btn blue" type="submit">${t('Save send', 'Guardar envío')}</button></form>`;
+  $('#rows').insertBefore(el, $('#rows').firstChild.nextSibling);
+  el.querySelector('#cpf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_add_campaign', { p_batch: batchId, p_sent: f.d.value || null, p_subject: f.s.value.trim(), p_channel: f.c.value, p_note: f.n.value.trim() || null }); el.remove(); campaigns(batchId); } catch (err) { alert(err.message); } };
+}
 // tanda 33: my week against last week, and leads that clicked twice in 24 hours
 async function week() {
   const w = await rpc('lp_my_week').catch(() => null); const el = $('#wk'); if (!w || !el) return;
