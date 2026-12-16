@@ -1,8 +1,8 @@
 # Cheap homes in Senegal: key facts and every home on RealHunt
 
-On 15 December 2026, RealHunt lists 10 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 10 homes is €230,200 (€891 per m², from the 10 homes with a known size); the cheapest costs €149,000 and the most expensive €245,000.
+On 16 December 2026, RealHunt lists 10 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 10 homes is €230,200 (€891 per m², from the 10 homes with a known size); the cheapest costs €149,000 and the most expensive €245,000.
 
-Source: RealHunt, https://realhunt.co/homes/senegal · Updated 15 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/senegal · Updated 16 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://re
 | Median size | 248 m² |
 | Cheapest and most expensive | €149,000 · €245,000 |
 | Median RealHunt score (70 to 98) | 87 |
-| Date of these figures | 15 December 2026 |
+| Date of these figures | 16 December 2026 |
 
 ## The 10 homes, best score first
 

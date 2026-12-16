@@ -1,6 +1,6 @@
 Title: Houses for sale in the Czech Republic (3, from €130,900)
 URL: https://realhunt.co/homes/czech-republic
-Updated: 2026-12-15
+Updated: 2026-12-16
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in the Czech Republic
@@ -29,15 +29,15 @@ Median size
 Top score
 85
 
-Data of 15 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 16 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Czech+Republic)
 
-- [Score 85€130,900Maintained brick house with a heat pump and garden in Lomnička near Plesná, ChebLomnička, Karlovy Vary region120 m² · 1 bed · €1,091/m² · 25 days on RealHuntAsking 3,182,000 CZK (about €130,900).](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k)
-- [Score 84€159,600Renovated single-storey house with a 50 m² terrace and big gardenČastohostice, Vysočina region109 m² · 3 bed · €1,464/m² · 24 days on RealHuntAsking 3,900,000 CZK (about €159,600), a private sale with no agency.](https://realhunt.co/deal/cz-castohostice-renovated-four-room-house-big-garden-160k)
-- [Score 77€179,700Bright flat with two long balconies and a view over the old town of LitoměřiceLitoměřice, Ústí nad Labem region61 m² · 1 bed · €2,946/m² · 24 days on RealHuntCommunity fee not statedAsking 4,390,000 CZK (about €179,700).](https://realhunt.co/deal/cz-litomerice-two-balcony-flat-old-town-view-180k)
+- [Score 85€130,900Maintained brick house with a heat pump and garden in Lomnička near Plesná, ChebLomnička, Karlovy Vary region120 m² · 1 bed · €1,091/m² · 26 days on RealHuntAsking 3,182,000 CZK (about €130,900).](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k)
+- [Score 84€159,600Renovated single-storey house with a 50 m² terrace and big gardenČastohostice, Vysočina region109 m² · 3 bed · €1,464/m² · 25 days on RealHuntAsking 3,900,000 CZK (about €159,600), a private sale with no agency.](https://realhunt.co/deal/cz-castohostice-renovated-four-room-house-big-garden-160k)
+- [Score 77€179,700Bright flat with two long balconies and a view over the old town of LitoměřiceLitoměřice, Ústí nad Labem region61 m² · 1 bed · €2,946/m² · 25 days on RealHuntCommunity fee not statedAsking 4,390,000 CZK (about €179,700).](https://realhunt.co/deal/cz-litomerice-two-balcony-flat-old-town-view-180k)
 
 ### Compare the 3 homes, cheapest first
 
@@ -99,7 +99,7 @@ Yes. Foreigners can buy homes and land in the Czech Republic on the same terms a
 
 By budget [Under €200,000 3](https://realhunt.co/homes/czech-republic/under-200000)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 167](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 105](https://realhunt.co/homes/italy) [Greece 90](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 167](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 103](https://realhunt.co/homes/italy) [Greece 87](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 44](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 
@@ -110,4 +110,4 @@ These listings come from bezrealitky.cz (3). RealHunt is not an estate agent and
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in the Czech Republic](https://realhunt.co/sitemap/czech-republic)
 
 ---
-Source: https://realhunt.co/homes/czech-republic (RealHunt, 2026-12-15). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/czech-republic (RealHunt, 2026-12-16). Licence CC BY 4.0: quote it with a link to the page.

@@ -5,7 +5,7 @@
   "noindex": 881,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
-  "title_over_60": 11,
+  "title_over_60": 12,
   "desc_over_155": 0,
   "desc_under_120": 2,
   "desc_out_of_range": 2,
@@ -22,7 +22,7 @@
   "mixed_content": 0,
   "no_lang": 0,
   "with_lastmod": 7933,
-  "redirects": 3488,
+  "redirects": 3490,
   "moved_stubs": 591
  },
  "failures": [],
@@ -130,16 +130,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 3787,
+   "median_words": 3786,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 556,
-   "indexable": 556,
+   "pages": 557,
+   "indexable": 557,
    "noindex": 0,
-   "median_words": 1944,
+   "median_words": 1940,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,14 +355,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4612,
+   "median_words": 4609,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 556,
-   "indexable": 556,
+   "pages": 557,
+   "indexable": 557,
    "noindex": 0,
    "median_words": 2229,
    "title_over_60": 1,
@@ -428,7 +428,7 @@
    "indexable": 2125,
    "noindex": 0,
    "median_words": 1528,
-   "title_over_60": 2,
+   "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -514,8 +514,8 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 754,
-   "indexable": 754,
+   "pages": 753,
+   "indexable": 753,
    "noindex": 0,
    "median_words": 1817,
    "title_over_60": 0,
@@ -589,7 +589,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1739,
+   "median_words": 1732,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,8 +820,8 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 754,
-   "indexable": 754,
+   "pages": 753,
+   "indexable": 753,
    "noindex": 0,
    "median_words": 1606,
    "title_over_60": 0,
@@ -958,7 +958,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1422,
+   "median_words": 1417,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1161,7 +1161,7 @@
  "json_ld": {
   "notes": {
    "pages with JSON-LD changed": 8587,
-   "RealEstateListing: availability left out (advert not confirmed)": 940,
+   "RealEstateListing: availability left out (advert not confirmed)": 954,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1204,7 +1204,8 @@
    "/es/blog/stone-and-village-houses-southern-europe-2026",
    "/es/cheap-houses/unusual-buildings-in-denmark",
    "/es/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
-   "/es/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k"
+   "/es/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k",
+   "/es/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-100k"
   ]
  },
  "spanish": {
@@ -1221,7 +1222,7 @@
    "places": {
     "pages": 1355,
     "twins": 1355,
-    "words": 1228347,
+    "words": 1226147,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1236,7 +1237,7 @@
    "content": {
     "pages": 684,
     "twins": 682,
-    "words": 562823,
+    "words": 562828,
     "english": 88,
     "by_hand": 46,
     "spanish_pct": 99.98
@@ -1259,7 +1260,7 @@
    "external_link_hosts": 340,
    "click_handler_instead_of_link": 2636,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 26,
+   "keyword_stuffing": 25,
    "year_in_title": 2,
    "html_over_300kb": 2,
    "near_identical_pages": 644,
@@ -1319,7 +1320,7 @@
     "/es/homes/france/page/3: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/7: \"dormitorios con jardín\" 14 times, 10% of the words",
-    "/es/homes/greece/page/3: \"dormitorios con jardín\" 13 times, 9% of the words",
+    "/es/homes/greece/page/3: \"dormitorios con jardín\" 12 times, 9% of the words",
     "/es/homes/poland/page/2: \"cuatro estancias\" 13 times, 6% of the words",
     "/es/regions: \"todas las viviendas\" 23 times, 28% of the words",
     "/es/research/property-portals: \"green acres\" 49 times, 7% of the words",
@@ -1336,7 +1337,6 @@
     "/homes/france/page/7: \"house with garden\" 14 times, 11% of the words",
     "/homes/france/page/9: \"house with garden\" 10 times, 8% of the words",
     "/homes/greece/page/2: \"house with garden\" 12 times, 9% of the words",
-    "/homes/greece/page/3: \"house with garden\" 10 times, 8% of the words",
     "/homes/poland/page/2: \"four room flat\" 12 times, 9% of the words",
     "/homes/south-africa/page/2: \"bedroom house\" 12 times, 6% of the words",
     "/research/property-portals: \"green acres\" 49 times, 7% of the words",
@@ -1397,8 +1397,8 @@
   "depth": {
    "0": 2,
    "1": 196,
-   "2": 6158,
-   "3": 2233
+   "2": 6171,
+   "3": 2220
   },
   "noindex": {
    "set by its template": 431,
@@ -1436,7 +1436,7 @@
     "deal": {
      "path": "/deal/DZ-9LczExWp",
      "html_kb": 14.2,
-     "html_raw_kb": 46.3,
+     "html_raw_kb": 46.2,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 82.9,
@@ -1521,7 +1521,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 3329,
-     "over": 795,
+     "over": 797,
      "biggest": [
       {
        "path": "/es/cheap-houses",
@@ -1537,10 +1537,10 @@
       },
       {
        "path": "/es/homes/greece",
-       "kb": 152.1
+       "kb": 151.8
       },
       {
-       "path": "/es/cheap-houses/under-100000-dollars-in-france",
+       "path": "/homes/denmark",
        "kb": 150.9
       }
      ]
@@ -1548,7 +1548,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 703,
+     "over": 715,
      "biggest": [
       {
        "path": "/ru/homes/denmark",
@@ -1564,11 +1564,11 @@
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 125.7
+       "kb": 125.6
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 125.3
+       "kb": 125.4
       }
      ]
     },
@@ -1605,9 +1605,9 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 659,
+  "sitemap-countries.xml": 658,
   "sitemap-prices.xml": 138,
-  "sitemap-cheap-houses.xml": 557,
+  "sitemap-cheap-houses.xml": 558,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 49,
@@ -1673,9 +1673,9 @@
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 113,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 659,
+  "sitemap-es-countries.xml": 658,
   "sitemap-es-prices.xml": 138,
-  "sitemap-es-cheap-houses.xml": 557,
+  "sitemap-es-cheap-houses.xml": 558,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 47,

@@ -1,6 +1,6 @@
 Title: Houses for sale in Croatia (3, from €95,000) · RealHunt
 URL: https://realhunt.co/homes/croatia
-Updated: 2026-12-15
+Updated: 2026-12-16
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Croatia
@@ -32,15 +32,15 @@ Top score
 Foreign buyers
 Some limits
 
-Data of 15 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 16 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Croatia)
 
-- [Score 88€95,000Family house with konoba, outbuildings and garden in Vukšići, Zadar County, DalmatiaVukšići, Dalmatia120 m² · 2 bed · €792/m² · 17 days on RealHuntThis is a family house with auxiliary buildings in a quiet part of Vukšići, near Benkovac.](https://realhunt.co/deal/hr-vuksici-family-house-konoba-outbuildings-95k)
-- [Score 87New€110,00010-room family house with 1,400 m² of gardenNovi Marof, Varaždin275 m² · 3 bed · €400/m² · 1 day on RealHuntA large 275 m² family house with 10 rooms and 3 bedrooms on a 1,439 m² plot in Novi Marof, Varaždin County.](https://realhunt.co/deal/hr-novi-marof-house-110k-6sys)
-- [Score 85New€125,000Well-kept 2-bedroom house with gardenLepoglava, Varaždin153 m² · 2 bed · €817/m² · 1 day on RealHuntA tidy 153 m² house with 2 bedrooms on a 1,360 m² plot in Lepoglava, in the green hills of Varaždin County.](https://realhunt.co/deal/hr-lepoglava-house-125k-mjcn)
+- [Score 88€95,000Family house with konoba, outbuildings and garden in Vukšići, Zadar County, DalmatiaVukšići, Dalmatia120 m² · 2 bed · €792/m² · 18 days on RealHuntThis is a family house with auxiliary buildings in a quiet part of Vukšići, near Benkovac.](https://realhunt.co/deal/hr-vuksici-family-house-konoba-outbuildings-95k)
+- [Score 87New€110,00010-room family house with 1,400 m² of gardenNovi Marof, Varaždin275 m² · 3 bed · €400/m² · 2 days on RealHuntA large 275 m² family house with 10 rooms and 3 bedrooms on a 1,439 m² plot in Novi Marof, Varaždin County.](https://realhunt.co/deal/hr-novi-marof-house-110k-6sys)
+- [Score 85New€125,000Well-kept 2-bedroom house with gardenLepoglava, Varaždin153 m² · 2 bed · €817/m² · 2 days on RealHuntA tidy 153 m² house with 2 bedrooms on a 1,360 m² plot in Lepoglava, in the green hills of Varaždin County.](https://realhunt.co/deal/hr-lepoglava-house-125k-mjcn)
 
 ### Compare the 3 homes, cheapest first
 
@@ -88,7 +88,7 @@ By budget [Under €150,000 3](https://realhunt.co/homes/croatia/under-150000)
 
 Neighbouring countries [Slovenia 14](https://realhunt.co/homes/slovenia)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 167](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 105](https://realhunt.co/homes/italy) [Greece 90](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 167](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 103](https://realhunt.co/homes/italy) [Greece 87](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 44](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 1 of these 3 homes were checked against the original listing in the last 30 days.
 
@@ -99,4 +99,4 @@ These listings come from green-acres.fr (3). RealHunt is not an estate agent and
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Croatia](https://realhunt.co/sitemap/croatia)
 
 ---
-Source: https://realhunt.co/homes/croatia (RealHunt, 2026-12-15). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/croatia (RealHunt, 2026-12-16). Licence CC BY 4.0: quote it with a link to the page.
