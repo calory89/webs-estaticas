@@ -28,7 +28,8 @@ async function guard(fn) {
 }
 
 async function batches() {
-  const b = await rpc('lp_my_batches');
+  let b;
+  try { b = await rpc('lp_my_batches'); } catch (err) { const off = offGet(); if (off && !navigator.onLine) { body.innerHTML = `<div id="rows"></div>`; return openBatch(off.id); } throw err; }
   const p = b.perf || {}, nx = b.next || {};
   const nextTxt = !b.batches.length ? t('Your first batch is being prepared after approval.', 'Tu primera tanda se prepara tras la aprobación.')
     : t(`Next batch: about ${nf(nx.size)} leads, from ${dt(nx.after)} or as soon as you have worked ${nf(nx.or_when_used)} leads of the last one.`,
@@ -61,7 +62,9 @@ async function openBatch(id, q) {
   S.batch = id;
   const ALL = id === 'all';
   $('#rows').innerHTML = `<p class="mut">${t('Loading leads…', 'Cargando leads…')}</p>`;
-  S.rows = await rpc('lp_my_batch_rows', { p_batch: ALL ? null : id });
+  let OFF = null;
+  try { S.rows = await rpc('lp_my_batch_rows', { p_batch: ALL ? null : id }); if (!ALL) offPut(id, S.rows); }
+  catch (err) { const off = offGet(); if (off && off.id === id) { S.rows = off.rows; OFF = off; } else throw err; }
   const zoneOf = (r) => Object.entries(r.interests || {}).sort((a, b) => b[1] - a[1])[0];
   $('#rows').innerHTML = `<div class="card"><div class="top"><h2 style="margin:0">${ALL ? t('All your leads, every batch', 'Todos tus leads, de todas las tandas') : t('Leads in this batch', 'Leads de esta tanda')} (${nf(S.rows.length)})</h2>
     <input id="flt" placeholder="${t('Filter by name, country, status…', 'Filtrar por nombre, país, estado…')}" style="max-width:300px"></div>
@@ -80,6 +83,7 @@ async function openBatch(id, q) {
       status: (v, r) => `<select data-tok="${r.token}" style="min-width:140px">${STATUS.map(([k, l]) => `<option value="${k}"${k === v ? ' selected' : ''}>${l}</option>`).join('')}</select>`,
     }) + (rows.length > 500 ? `<p class="mut">${t('Showing 500. Download the CSV for all.', 'Se muestran 500. Descarga el CSV para verlos todos.')}</p>` : '');
   };
+  if (OFF) { const w = document.createElement('div'); w.className = 'card'; w.style.borderColor = '#d98a1c'; w.innerHTML = `<p style="margin:0"><b>${t('No connection: read-only copy saved on', 'Sin conexión: copia de solo lectura guardada el')} ${new Date(OFF.at).toLocaleString()}.</b> ${t('Changes are disabled until you are back online.', 'Los cambios están desactivados hasta que vuelvas a tener conexión.')}</p>`; $('#rows').insertBefore(w, $('#rows').firstChild); setInterval(() => document.querySelectorAll('#rows select[data-tok], #rows .lpx-nb').forEach((x) => { x.disabled = true; }), 1000); }
   if (q) $('#flt').value = q;
   let ft = null; $('#flt').oninput = () => { clearTimeout(ft); ft = setTimeout(draw, 160); }; draw();
   insights(S.rows);
@@ -262,6 +266,13 @@ async function twice() {
   const L = Object.keys(by).filter((k) => by[k] >= 2); if (!L.length) return;
   el.innerHTML = `<div class="card" style="border-color:#f2661b"><h2>${t('Clicked twice in 24 hours', 'Hicieron clic dos veces en 24 horas')}</h2><p>${t('These leads are reading your emails right now. Call or write to them today:', 'Estos leads están leyendo tus emails ahora mismo. Llámales o escríbeles hoy:')} ${L.slice(0, 10).map((n) => `<b>${esc(n)}</b>`).join(', ')}${L.length > 10 ? ' …' : ''}</p></div>`;
 }
+// tanda 41: optional read-only copy of the last batch for when there is no connection (only on this device, off by default)
+const OFFK = 'lp-off';
+function offOn() { try { return localStorage.getItem('lp-off-on') === '1'; } catch (e) { return false; } }
+function offGet() { try { return JSON.parse(localStorage.getItem(OFFK) || 'null'); } catch (e) { return null; } }
+function offPut(id, rows) { if (!offOn()) return; try { localStorage.setItem(OFFK, JSON.stringify({ id, at: Date.now(), rows: (rows || []).slice(0, 2000).map((r) => ({ token: r.token, full_name: r.full_name, email: r.email, phone: r.phone, country: r.country, language: r.language, score: r.score, ready: r.ready, interests: r.interests, status: r.status, opted_out: r.opted_out })) })); } catch (e) { /* full */ } }
+function offToggle() { const on = !offOn(); try { localStorage.setItem('lp-off-on', on ? '1' : '0'); if (!on) localStorage.removeItem(OFFK); } catch (e) { /* */ } return on; }
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/my-leads/sw.js', { scope: '/my-leads/' }).catch(() => {});
 // tanda 27: badges, the company against the network average (no names), and the first-week checklist
 async function progress(b) {
   const el = $('#prg'); if (!el) return;
@@ -317,6 +328,7 @@ async function help() {
   const draw = () => { const q = ($('#hq').value || '').toLowerCase().trim(), L = HELP.filter(([a, b]) => !q || (a + ' ' + b).toLowerCase().includes(q));
     $('#hl').innerHTML = L.length ? L.map(([a, b]) => `<details class="lpx-scr"${q ? ' open' : ''}><summary>${esc(a)}</summary><p style="margin:8px 0 0">${esc(b)}</p></details>`).join('') : `<p class="mut">${t('Nothing found. Write to partners@leadpoolclub.com.', 'No se encontró nada. Escribe a partners@leadpoolclub.com.')}</p>`; };
   $('#hq').oninput = draw; draw(); $('#hq').focus();
+  const oc = document.createElement('div'); oc.className = 'card'; const paintOff = () => { oc.innerHTML = `<h2>${t('Read without connection', 'Leer sin conexión')}</h2><p>${t('Keep a read-only copy of the last batch you opened on this device, for trips or bad coverage. It is stored only in this browser. Do not turn it on in a shared computer.', 'Guarda en este dispositivo una copia de solo lectura de la última tanda que abriste, para viajes o mala cobertura. Solo se guarda en este navegador. No lo actives en un ordenador compartido.')}</p><button class="btn" type="button" id="offb">${offOn() ? t('Turn off and remove the copy', 'Desactivar y quitar la copia') : t('Turn on', 'Activar')}</button>`; oc.querySelector('#offb').onclick = () => { offToggle(); paintOff(); }; }; paintOff(); body.appendChild(oc);
   const team = await rpc('lp_my_team').catch(() => []); const reg = 'https://leadpoolclub.com/auth?mode=register&next=%2Fmy-leads%2F';
   const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Your team', 'Tu equipo')}</h2>${(team || []).length ? `<ul style="margin:0 0 10px;padding-left:20px">${team.map((m) => `<li>${esc(m.name)}${m.me ? ' (' + t('you', 'tú') + ')' : ''}</li>`).join('')}</ul>` : ''}
     <ol style="margin:0;padding-left:20px"><li>${t('Send this link to your colleague so they create an account:', 'Manda este enlace a tu compañero para que cree su cuenta:')} <button class="btn sm" type="button" id="cpreg">${t('Copy link', 'Copiar enlace')}</button></li><li>${t('Write to partners@leadpoolclub.com with their email and we add them to your company, usually within one working day.', 'Escribe a partners@leadpoolclub.com con su email y lo añadimos a tu empresa, normalmente en un día laborable.')}</li><li>${t('They will see the same leads, notes and reminders as you.', 'Verá los mismos leads, notas y recordatorios que tú.')}</li></ol>`;
