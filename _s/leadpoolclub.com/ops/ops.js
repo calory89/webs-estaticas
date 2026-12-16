@@ -265,7 +265,7 @@ async function today() {
   const zrn = ((await rpc('lp_admin_zone_requests').catch(() => [])) || []).filter((r) => r.status === 'new').length;
   const dq = await rpc('lp_admin_data_quality').catch(() => null);
   const dom = new Date().getUTCDate(), fm = await rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
-  const [gw, sv, wd] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null), rpc('lp_admin_weekly_deliveries', { p_weeks: 12 }).catch(() => [])]);
+  const [gw, sv, wd, stl] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null), rpc('lp_admin_weekly_deliveries', { p_weeks: 12 }).catch(() => []), rpc('lp_admin_stale_by_org', { p_days: 14 }).catch(() => null)]);
   const orgs = b.orgs || [], st = b.settings || {}, zones = (z && z.zones) || {};
   const pend = orgs.filter((o) => /^(pending|review|new|waiting)$/i.test(o.status || ''));
   const idle = orgs.filter((o) => o.perf && o.perf.delivered > 0 && o.perf.used / o.perf.delivered < 0.1);
@@ -291,7 +291,7 @@ async function today() {
    <div class="card"><h2>${t('Last 7 days against the 7 before', 'Últimos 7 días frente a los 7 anteriores')}</h2><div class="kpis">${['registered', 'project', 'approved', 'intro', 'sale'].map(ww).join('') || `<p class="mut">-</p>`}</div></div>
    ${goalsCard(b, fm)}
    <div class="card"><h2>${t('Notice in the panels', 'Aviso en los paneles')}</h2><p class="mut">${t('A short line shown on top of My leads and this console, for maintenance or news. Leave it empty to hide it.', 'Una línea corta que sale arriba en Mis leads y en esta consola, para mantenimiento o novedades. Déjala vacía para quitarla.')}</p><div class="row"><input id="pn" maxlength="240" aria-label="${t('Notice in the panels', 'Aviso en los paneles')}" value="${esc((b.settings || {}).panel_notice || '')}" style="max-width:560px"><button class="btn blue" id="pns" type="button">${t('Save', 'Guardar')}</button></div><p id="pnm"></p></div>
-   ${growthCard(gw)}${weeklyCard(wd)}${surveyCard(sv)}
+   ${staleCard(stl)}${growthCard(gw)}${weeklyCard(wd)}${surveyCard(sv)}
    ${dqCard(dq)}
    ${fresh(fr)}
    <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
@@ -363,6 +363,12 @@ function growthCard(gw) {
   const K = [['companies', t('Companies registered', 'Empresas registradas'), '#0b6bd3'], ['approved', t('Approved', 'Aprobadas'), '#13805a'], ['signup_tries', t('Sign-up attempts', 'Intentos de registro'), '#a16207'], ['delivered', t('Leads delivered', 'Leads entregados'), '#c2521a']];
   const col = (k, c) => { const mx = Math.max(1, ...gw.map((w) => Number(w[k] || 0))); return `<div class="ops-gw"><div class="ops-gb">${gw.map((w) => `<span title="${esc(w.week)}: ${nf(w[k] || 0)}" style="height:${Math.max(2, (Number(w[k] || 0) / mx) * 100)}%;background:${c}"></span>`).join('')}</div></div>`; };
   return `<div class="card"><h2>${t('Growth, last 12 weeks', 'Crecimiento, últimas 12 semanas')}</h2><div class="ops-g4">${K.map(([k, l, c]) => `<div><p style="margin:0 0 6px"><b>${nf(gw[gw.length - 1][k] || 0)}</b> <span class="mut">${esc(l)} ${t('this week', 'esta semana')}</span></p>${col(k, c)}</div>`).join('')}</div><p class="mut">${t('Each bar is a week, oldest on the left.', 'Cada barra es una semana, la más antigua a la izquierda.')}</p></div>`;
+}
+function staleCard(x) {
+  if (x == null) return '';
+  const h = `<h2>${t('Companies with leads untouched for more than 14 days', 'Empresas con leads sin tocar más de 14 días')}</h2>`;
+  if (!x.length) return `<div class="card">${h}<p class="mut">${t('None right now. Every company has touched the leads it got more than 14 days ago.', 'Ninguna ahora mismo. Todas las empresas han tocado los leads que recibieron hace más de 14 días.')}</p></div>`;
+  return `<div class="card">${h}${table(x.map((r) => ({ org: r.org, [t('Untouched', 'Sin tocar')]: r.stale, [t('Delivered 14+ days ago', 'Entregados hace 14+ días')]: r.total, '%': Math.round(r.stale / Math.max(r.total, 1) * 100) + ' %', [t('Oldest delivery', 'Entrega más antigua')]: r.oldest ? new Date(r.oldest).toLocaleDateString() : '-' })))}<p class="mut">${t('Untouched means still "New" and no call or visit logged. Use it to talk to the company before its next batch.', 'Sin tocar quiere decir que sigue en "Nuevo" y sin llamada ni visita registrada. Sirve para hablar con la empresa antes de su próxima tanda.')}</p></div>`;
 }
 function surveyCard(sv) {
   if (!sv || !sv.n) return '';
