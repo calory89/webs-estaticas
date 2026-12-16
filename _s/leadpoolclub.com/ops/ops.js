@@ -56,6 +56,7 @@ async function network() {
 
 async function companies() {
   const [b, NOTES, AL, ACTV, PEND, ZR] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => []), rpc('lp_admin_org_activity', { p_days: 30 }).catch(() => ({})), rpc('lp_admin_pending_orgs').catch(() => []), rpc('lp_admin_zone_requests').catch(() => [])]);
+  rpc('lp_admin_avoid_counts').then((x) => { S.avoid = x || {}; }).catch(() => { S.avoid = {}; });
   S.b = b; S.notes = NOTES || {}; S.al = AL || []; S.act = ACTV || {};
   const hookBase = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/lp-signal?hook=';
   const st = b.settings || {};
@@ -112,7 +113,7 @@ function orgCard(i) {
   const bt = (S.b.batches || []).filter((x) => x.org === o.name);
   const d = document.createElement('dialog'); d.className = 'lpx-dlg ops-card';
   d.innerHTML = `<form method="dialog"><h3>${esc(o.name)}</h3><p class="mut" style="margin:0 0 10px">${esc(o.status)} · ${esc((o.zones || []).join(', ') || '-')}</p>
-    <p><span class="pill ${h.k}">${esc(h.l)}</span> ${h.why.length ? esc(h.why.join('. ')) + '.' : ''}</p>
+    <p><span class="pill ${h.k}">${esc(h.l)}</span> ${h.why.length ? esc(h.why.join('. ')) + '.' : ''}</p>${(S.avoid || {})[o.id] ? `<p class="mut">${t('Leads marked "do not send to this company": ', 'Leads con marca "no enviar a esta empresa": ')}<b>${nf(S.avoid[o.id])}</b> (${t('suggestion only', 'solo sugerencia')})</p>` : ''}
     <div class="ops-fn">${steps.map(([l, v], j) => `<div><b>${nf(v || 0)}</b><span>${l}</span>${j && steps[j - 1][1] ? `<em>${Math.round((v || 0) / steps[j - 1][1] * 1000) / 10} %</em>` : ''}</div>`).join('')}</div>
     ${(() => { const a = (S.act || {})[o.id]; return `<p>${t('Logged by the company in 30 days', 'Registrado por la empresa en 30 días')}: <b>${nf((a && a.call) || 0)}</b> ${t('calls', 'llamadas')}, <b>${nf((a && a.visit) || 0)}</b> ${t('visits', 'visitas')}, <b>${nf((a && a.meeting) || 0)}</b> ${t('video calls', 'videollamadas')}${a && a.last ? ' · ' + t('last', 'última') + ' ' + dt(a.last) : ''}</p>`; })()}
     <p><b>${t('Suggested next batch', 'Próxima tanda sugerida')}: ${sz ? nf(sz) + ' leads' : t('none for now', 'ninguna por ahora')}</b><br><span class="mut">${esc(szw)} ${t('Only a suggestion: you release batches in Companies & batches.', 'Solo es una sugerencia: las tandas se sueltan en Empresas y tandas.')}</span></p>
@@ -147,7 +148,8 @@ body.addEventListener('click', async (e) => {
 });
 
 async function leads() {
-  body.innerHTML = `<div class="card"><h2>${t('Find a lead', 'Buscar un lead')}</h2><div class="row"><input id="q" placeholder="${t('Email or name', 'Email o nombre')}" aria-label="${t('Email or name', 'Email o nombre')}" style="max-width:420px"><button class="btn blue" id="go">${t('Search', 'Buscar')}</button></div><div id="res" style="margin-top:14px"></div></div>`;
+  body.innerHTML = `<div class="card"><h2>${t('Find a lead', 'Buscar un lead')}</h2><div class="row"><input id="q" placeholder="${t('Email or name', 'Email o nombre')}" aria-label="${t('Email or name', 'Email o nombre')}" style="max-width:420px"><button class="btn blue" id="go">${t('Search', 'Buscar')}</button></div><div id="res" style="margin-top:14px"></div></div><div class="card" id="lnl"><h2>${t('Leads with an internal note or a do-not-send mark', 'Leads con nota interna o marca de no enviar')}</h2><p class="mut">${t('Loading…', 'Cargando…')}</p></div>`;
+  rpc('lp_admin_lead_notes_list', { p_limit: 200 }).then((L) => { const el = $('#lnl'); if (!el) return; L = L || []; el.innerHTML = `<h2>${t('Leads with an internal note or a do-not-send mark', 'Leads con nota interna o marca de no enviar')} (${nf(L.length)})</h2>` + (L.length ? table(L.map((x) => ({ [t('Lead', 'Lead')]: x.full_name || '-', email: x.email || '-', country: x.country || '-', [t('Internal note', 'Nota interna')]: x.note || '', [t('Do not send to', 'No enviar a')]: (x.avoid || []).join(', '), [t('Updated', 'Actualizada')]: x.updated_at ? new Date(x.updated_at).toLocaleString() : '-', [t('By', 'Por')]: x.updated_by || '' }))) + `<p class="mut">${t('Only admins see this list. The marks are suggestions and do not change the delivery.', 'Solo los admins ven esta lista. Las marcas son sugerencias y no cambian el reparto.')}</p>` : `<p class="mut">${t('No notes yet. Search a lead above to add one.', 'Aún no hay notas. Busca un lead arriba para añadir una.')}</p>`); }).catch(() => { const el = $('#lnl'); if (el) el.remove(); });
   const go = async () => {
     const v = $('#q').value.trim(); if (v.length < 3) return;
     $('#res').innerHTML = `<p class="mut">${t('Searching…', 'Buscando…')}</p>`;
