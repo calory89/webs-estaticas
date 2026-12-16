@@ -249,7 +249,7 @@ async function campaigns(batchId) {
 }
 // tanda 33: my week against last week, and leads that clicked twice in 24 hours
 async function week() {
-  const w = await rpc('lp_my_week').catch(() => null); const el = $('#wk'); if (!w || !el) return;
+  const w = await rpc('lp_my_week').catch(() => null); const el = $('#wk'); if (!w || !w.this || !w.last || !el) return;
   const R = [['leads', t('Leads worked', 'Leads trabajados')], ['statuses', t('Status changes', 'Cambios de estado')], ['replied', t('Replies marked', 'Respuestas marcadas')], ['calls', t('Calls and video calls', 'Llamadas y videollamadas')], ['visits', t('Visits', 'Visitas')]];
   if (!R.some(([k]) => (w.this[k] || 0) + (w.last[k] || 0))) return;
   el.innerHTML = `<div class="card"><h2>${t('My week', 'Mi semana')}</h2><div class="kpis">${R.map(([k, l]) => { const a = Number(w.this[k] || 0), b2 = Number(w.last[k] || 0), d = a - b2;
@@ -292,6 +292,12 @@ async function survey(b) {
     try { await rpc('lp_batch_survey_add', { p_batch: x.batch_id, p_score: Number(v.dataset.sv), p_comment: $('#svc').value.trim() || null }); $('#srv').innerHTML = `<div class="card"><p class="okmsg">${t('Thank you. We use it to choose your next batch.', 'Gracias. Lo usamos para elegir tu próxima tanda.')}</p></div>`; }
     catch (err) { alert(err.message); } };
 }
+const GUIDE30 = [
+  [t('Minutes 0-5', 'Minutos 0-5'), t('Open the envelope in the top bar: reminders due, leads waiting for your answer and forgotten leads. Answer those first.', 'Abre el sobre de la barra de arriba: recordatorios del día, leads que esperan tu respuesta y olvidados. Atiende eso primero.')],
+  [t('Minutes 5-15', 'Minutos 5-15'), t('Go to Hot now and call or write to the leads that showed interest. Log each call with its result.', 'Ve a Calientes ahora y llama o escribe a los leads que mostraron interés. Registra cada llamada con su resultado.')],
+  [t('Minutes 15-25', 'Minutos 15-25'), t('Filter by next step "Send the first email", select 20 to 50 leads and send your template from your own email tool. Mark them as Contacted.', 'Filtra por siguiente paso "Envía el primer email", selecciona de 20 a 50 leads y envía tu plantilla desde tu herramienta de email. Márcalos como Contactado.')],
+  [t('Minutes 25-30', 'Minutos 25-30'), t('Write down what you sent in "What you sent to this batch" and set reminders for tomorrow. Your next batch opens sooner.', 'Apunta lo que enviaste en "Qué enviaste a esta tanda" y pon recordatorios para mañana. Tu próxima tanda se abre antes.')],
+];
 const HELP = [
   [t('How do batches work?', '¿Cómo funcionan las tandas?'), t('You get a first batch of buyers for your zones. The next one opens when you have worked about 30 % of the last batch (changed the status of the leads you contacted) or after 7 days.', 'Recibes una primera tanda de compradores para tus zonas. La siguiente se abre cuando has trabajado alrededor del 30 % de la última (cambiado el estado de los leads contactados) o pasados 7 días.')],
   [t('What do the score and "ready to buy" mean?', '¿Qué significan la nota y "a punto de comprar"?'), t('The score (0-100) says how interested a buyer is in your zone, from what they opened, clicked, searched and answered. "Ready to buy" uses only the last 30-60 days of activity.', 'La nota (0-100) dice cuánto le interesa tu zona a un comprador, según lo que abrió, pulsó, buscó y respondió. "A punto de comprar" usa solo la actividad de los últimos 30-60 días.')],
@@ -307,7 +313,7 @@ const HELP = [
   [t('I need help', 'Necesito ayuda'), t('Write to partners@leadpoolclub.com and we answer within one working day.', 'Escribe a partners@leadpoolclub.com y respondemos en un día laborable.')],
 ];
 async function help() {
-  body.innerHTML = `<div class="card"><h2>${t('Help', 'Ayuda')}</h2><input id="hq" type="search" placeholder="${t('Search the help', 'Buscar en la ayuda')}" aria-label="${t('Search the help', 'Buscar en la ayuda')}" style="max-width:420px"><div id="hl" style="margin-top:14px"></div></div>`;
+  body.innerHTML = `<div class="card"><h2>${t('Work a batch in 30 minutes a day', 'Trabaja una tanda en 30 minutos al día')}</h2><ol class="lpg">${GUIDE30.map(([a, b2]) => `<li><b>${esc(a)}</b> ${esc(b2)}</li>`).join('')}</ol></div><div class="card"><h2>${t('Help', 'Ayuda')}</h2><input id="hq" type="search" placeholder="${t('Search the help', 'Buscar en la ayuda')}" aria-label="${t('Search the help', 'Buscar en la ayuda')}" style="max-width:420px"><div id="hl" style="margin-top:14px"></div></div>`;
   const draw = () => { const q = ($('#hq').value || '').toLowerCase().trim(), L = HELP.filter(([a, b]) => !q || (a + ' ' + b).toLowerCase().includes(q));
     $('#hl').innerHTML = L.length ? L.map(([a, b]) => `<details class="lpx-scr"${q ? ' open' : ''}><summary>${esc(a)}</summary><p style="margin:8px 0 0">${esc(b)}</p></details>`).join('') : `<p class="mut">${t('Nothing found. Write to partners@leadpoolclub.com.', 'No se encontró nada. Escribe a partners@leadpoolclub.com.')}</p>`; };
   $('#hq').oninput = draw; draw(); $('#hq').focus();
