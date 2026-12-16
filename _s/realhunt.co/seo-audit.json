@@ -23,7 +23,7 @@
   "no_lang": 0,
   "with_lastmod": 7933,
   "redirects": 3490,
-  "moved_stubs": 591
+  "moved_stubs": 593
  },
  "failures": [],
  "groups": {
@@ -136,8 +136,8 @@
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 557,
-   "indexable": 557,
+   "pages": 558,
+   "indexable": 558,
    "noindex": 0,
    "median_words": 1940,
    "title_over_60": 2,
@@ -361,8 +361,8 @@
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 557,
-   "indexable": 557,
+   "pages": 558,
+   "indexable": 558,
    "noindex": 0,
    "median_words": 2229,
    "title_over_60": 1,
@@ -514,8 +514,8 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 753,
-   "indexable": 753,
+   "pages": 752,
+   "indexable": 752,
    "noindex": 0,
    "median_words": 1817,
    "title_over_60": 0,
@@ -820,8 +820,8 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 753,
-   "indexable": 753,
+   "pages": 752,
+   "indexable": 752,
    "noindex": 0,
    "median_words": 1606,
    "title_over_60": 0,
@@ -1222,7 +1222,7 @@
    "places": {
     "pages": 1355,
     "twins": 1355,
-    "words": 1226147,
+    "words": 1226046,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1520,8 +1520,8 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 3329,
-     "over": 797,
+     "pages": 3331,
+     "over": 795,
      "biggest": [
       {
        "path": "/es/cheap-houses",
@@ -1533,7 +1533,7 @@
       },
       {
        "path": "/es/homes/denmark",
-       "kb": 156.6
+       "kb": 156.4
       },
       {
        "path": "/es/homes/greece",
@@ -1541,18 +1541,18 @@
       },
       {
        "path": "/homes/denmark",
-       "kb": 150.9
+       "kb": 150.7
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 715,
+     "over": 709,
      "biggest": [
       {
        "path": "/ru/homes/denmark",
-       "kb": 133
+       "kb": 132.9
       },
       {
        "path": "/ru/homes/france",
@@ -1605,9 +1605,9 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 658,
+  "sitemap-countries.xml": 657,
   "sitemap-prices.xml": 138,
-  "sitemap-cheap-houses.xml": 558,
+  "sitemap-cheap-houses.xml": 559,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 49,
@@ -1673,9 +1673,9 @@
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 113,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 658,
+  "sitemap-es-countries.xml": 657,
   "sitemap-es-prices.xml": 138,
-  "sitemap-es-cheap-houses.xml": 558,
+  "sitemap-es-cheap-houses.xml": 559,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 47,

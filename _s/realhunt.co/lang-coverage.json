@@ -22,7 +22,7 @@
     "town": 2
    },
    "by_country": {
-    "denmark": 60,
+    "denmark": 59,
     "france": 58,
     "sweden": 53,
     "united-states": 44,
@@ -30,7 +30,7 @@
     "italy": 56,
     "greece": 42,
     "poland": 28,
-    "south-africa": 30,
+    "south-africa": 31,
     "portugal": 22,
     "canada": 18,
     "japan": 18,
@@ -57,7 +57,7 @@
    },
    "homes": 2016,
    "homes_with_title": 2016,
-   "not_published": 601,
+   "not_published": 602,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -161,6 +161,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -294,10 +298,6 @@
     {
      "path": "/cheap-houses/with-garden-in-senegal",
      "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
-     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -318,7 +318,7 @@
     "town": 2
    },
    "by_country": {
-    "denmark": 39,
+    "denmark": 38,
     "france": 32,
     "sweden": 32,
     "united-states": 25,
@@ -326,7 +326,7 @@
     "italy": 28,
     "greece": 17,
     "poland": 12,
-    "south-africa": 15,
+    "south-africa": 16,
     "portugal": 8,
     "canada": 14,
     "japan": 11,
@@ -353,7 +353,7 @@
    },
    "homes": 2016,
    "homes_with_title": 2016,
-   "not_published": 388,
+   "not_published": 389,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -413,6 +413,10 @@
     },
     {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -590,10 +594,6 @@
     {
      "path": "/homes/argentina",
      "why": "buying rules of argentina not translated"
-    },
-    {
-     "path": "/homes/argentina/under-200000",
-     "why": "buying rules of argentina not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -618,7 +618,7 @@
     "town": 2
    },
    "by_country": {
-    "denmark": 60,
+    "denmark": 59,
     "france": 58,
     "sweden": 53,
     "united-states": 44,
@@ -626,7 +626,7 @@
     "italy": 56,
     "greece": 42,
     "poland": 28,
-    "south-africa": 30,
+    "south-africa": 31,
     "portugal": 22,
     "canada": 18,
     "japan": 18,
@@ -653,7 +653,7 @@
    },
    "homes": 2016,
    "homes_with_title": 2016,
-   "not_published": 601,
+   "not_published": 602,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -757,6 +757,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -889,10 +893,6 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -918,7 +918,7 @@
     "town": 2
    },
    "by_country": {
-    "denmark": 59,
+    "denmark": 58,
     "france": 54,
     "sweden": 51,
     "united-states": 44,
@@ -926,7 +926,7 @@
     "italy": 53,
     "greece": 42,
     "poland": 26,
-    "south-africa": 28,
+    "south-africa": 29,
     "portugal": 21,
     "canada": 18,
     "japan": 17,
@@ -953,7 +953,7 @@
    },
    "homes": 2016,
    "homes_with_title": 2016,
-   "not_published": 621,
+   "not_published": 622,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1057,6 +1057,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1189,10 +1193,6 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -1218,7 +1218,7 @@
     "town": 2
    },
    "by_country": {
-    "denmark": 59,
+    "denmark": 58,
     "france": 54,
     "sweden": 51,
     "united-states": 44,
@@ -1226,7 +1226,7 @@
     "italy": 53,
     "greece": 42,
     "poland": 26,
-    "south-africa": 28,
+    "south-africa": 29,
     "portugal": 21,
     "canada": 18,
     "japan": 17,
@@ -1253,7 +1253,7 @@
    },
    "homes": 2016,
    "homes_with_title": 2016,
-   "not_published": 621,
+   "not_published": 622,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1357,6 +1357,10 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1489,10 +1493,6 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],

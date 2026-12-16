@@ -347,7 +347,7 @@ Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-denmark)
 
 By feature and budget [With a garden under €100,000 187](https://realhunt.co/cheap-houses/with-garden-under-100000-in-denmark) [Move-in ready under €100,000 60](https://realhunt.co/cheap-houses/turnkey-under-100000-in-denmark) [Village houses under €50,000 59](https://realhunt.co/cheap-houses/village-houses-under-50000-in-denmark) [With a garden under €50,000 41](https://realhunt.co/cheap-houses/with-garden-under-50000-in-denmark) [Village houses under €30,000 9](https://realhunt.co/cheap-houses/village-houses-under-30000-in-denmark)
 
-In pounds and dollars [Under £100,000 382](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark) [Under $100,000 279](https://realhunt.co/cheap-houses/under-100000-dollars-in-denmark)
+In pounds and dollars [Under £100,000 382](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark)
 
 Near a city [Near Copenhagen 72](https://realhunt.co/cheap-houses/near-copenhagen) [Near Aarhus 168](https://realhunt.co/cheap-houses/near-aarhus) [Near Gothenburg 13](https://realhunt.co/cheap-houses/near-gothenburg)
 
@@ -3363,6 +3363,8 @@ https://realhunt.co/deal/dk-faaborg-renovated-house-garden-102k
 ### Well-maintained 4-bedroom house with terrace and views in Klinkby, West Jutland
 
 €102,500 · Klinkby, West Jutland · 147 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This single-storey house was built in 1979 and has 147 m² of living space on one level. It has been renovated over time, with a roof from 2013, windows from 1999, maintenance-free eaves, and a replaced kitchen with good storage and work surface. The house has four rooms that can serve as children's bedrooms, an office or a hobby room, plus two bathrooms, one of which has been renovated. The bright living room has room for both a sofa area and a dining table and opens onto the terrace, and the layout connects the shared rooms well with the private ones. The 848 m² corner plot has a manageable garden, good terrace areas, a carport and a small outbuilding, with views over open fields. Lemvig, with shopping, culture and leisure options, is a short distance away, and Alt-I-Et Friskolen is in the village. Asking DKK 765,000 (about €102,500), about €697/m².
 
 
 (cut here: the full list is in the data file above)
