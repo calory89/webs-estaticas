@@ -297,6 +297,10 @@ async function help() {
   const draw = () => { const q = ($('#hq').value || '').toLowerCase().trim(), L = HELP.filter(([a, b]) => !q || (a + ' ' + b).toLowerCase().includes(q));
     $('#hl').innerHTML = L.length ? L.map(([a, b]) => `<details class="lpx-scr"${q ? ' open' : ''}><summary>${esc(a)}</summary><p style="margin:8px 0 0">${esc(b)}</p></details>`).join('') : `<p class="mut">${t('Nothing found. Write to partners@leadpoolclub.com.', 'No se encontró nada. Escribe a partners@leadpoolclub.com.')}</p>`; };
   $('#hq').oninput = draw; draw(); $('#hq').focus();
+  const team = await rpc('lp_my_team').catch(() => []); const reg = 'https://leadpoolclub.com/auth?mode=register&next=%2Fmy-leads%2F';
+  const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Your team', 'Tu equipo')}</h2>${(team || []).length ? `<ul style="margin:0 0 10px;padding-left:20px">${team.map((m) => `<li>${esc(m.name)}${m.me ? ' (' + t('you', 'tú') + ')' : ''}</li>`).join('')}</ul>` : ''}
+    <ol style="margin:0;padding-left:20px"><li>${t('Send this link to your colleague so they create an account:', 'Manda este enlace a tu compañero para que cree su cuenta:')} <button class="btn sm" type="button" id="cpreg">${t('Copy link', 'Copiar enlace')}</button></li><li>${t('Write to partners@leadpoolclub.com with their email and we add them to your company, usually within one working day.', 'Escribe a partners@leadpoolclub.com con su email y lo añadimos a tu empresa, normalmente en un día laborable.')}</li><li>${t('They will see the same leads, notes and reminders as you.', 'Verá los mismos leads, notas y recordatorios que tú.')}</li></ol>`;
+  body.appendChild(c); $('#cpreg').onclick = (e) => { navigator.clipboard && navigator.clipboard.writeText(reg); e.target.textContent = t('Copied', 'Copiado'); };
 }
 const VIEWS = { batches, alerts, money, send, data, help };
 function show() { guard(VIEWS[S.tab]); }
