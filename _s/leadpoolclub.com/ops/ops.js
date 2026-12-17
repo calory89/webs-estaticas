@@ -166,11 +166,12 @@ async function leads() {
       $('#res').innerHTML = r.length ? r.map((p) => `<div class="card"><h2>${esc(p.full_name || p.email)}</h2>
         <p>${esc(p.email)} · ${esc(p.country || '-')} · ${esc(p.language || '-')} · ${t('source', 'origen')} ${esc(p.source)} ${p.opted_out ? `<span class="pill r">${t('opted out', 'baja')}</span>` : ''} ${p.archived_reason ? '<span class="pill o">' + esc(p.archived_reason) + '</span>' : ''}</p>
         <p>${t('Score', 'Nota')} <b>${p.intent_score}</b> · ${t('ready to buy', 'a punto de comprar')} <b>${p.ready_score}</b> · ${t('zones', 'zonas')} ${Object.entries(p.interests || {}).map(([zn, s]) => `<span class="pill">${esc(zn)} ${s}</span>`).join(' ')}</p>
-        <div class="ops-ln" data-id="${esc(p.id)}"></div><div class="ops-la" data-id="${esc(p.id)}"></div>${hist(p)}        <details><summary>${t('Tables', 'Tablas')}</summary><h2 style="margin-top:12px">${t('Delivered to', 'Entregado a')}</h2>${table(p.deliveries || [])}
+        <div class="ops-ln" data-id="${esc(p.id)}"></div><div class="ops-la" data-id="${esc(p.id)}"></div>${(() => { const os = [...new Set((p.deliveries || []).map((d) => d.org).filter(Boolean))]; return os.length ? `<p class="row" style="margin-top:10px"><span class="mut">${t('Delivered to', 'Entregado a')}:</span> ${os.map((n) => `<button type="button" class="btn sm" data-goorg="${esc(n)}">${t('Open', 'Abrir')} ${esc(n)}</button>`).join(' ')}</p>` : ''; })()}${hist(p)}        <details><summary>${t('Tables', 'Tablas')}</summary><h2 style="margin-top:12px">${t('Delivered to', 'Entregado a')}</h2>${table(p.deliveries || [])}
         <h2 style="margin-top:12px">${t('Signals', 'Señales')}</h2>${table(p.signals || [])}</details></div>`).join('') : `<p class="mut">${t('No lead found.', 'No se encontró ningún lead.')}</p>`;
       if (r.length) { leadNotes(r); rpc('lp_admin_lead_activity', { p_ids: r.map((p) => p.id) }).then((A) => { document.querySelectorAll('.ops-la').forEach((el) => { const L = (A || {})[el.dataset.id] || []; el.innerHTML = `<h2 style="margin-top:12px">${t('Activity logged by companies', 'Actividad registrada por las empresas')}</h2>` + (L.length ? table(L.slice(0, 50).map((a) => ({ org: a.org || '-', [t('What', 'Qué')]: ({ call: t('Call', 'Llamada'), visit: t('Visit', 'Visita'), meeting: t('Video call', 'Videollamada'), whatsapp: 'WhatsApp', email: 'Email' })[a.kind] || a.kind, [t('Result', 'Resultado')]: ({ answered: t('Answered', 'Contestó'), no_answer: t('No answer', 'No contestó'), voicemail: t('Voicemail', 'Buzón de voz'), call_back: t('Call back later', 'Volver a llamar'), interested: t('Interested', 'Interesado'), not_interested: t('Not interested', 'No le interesa'), booked: t('Booked', 'Reservada'), done: t('Done', 'Hecha'), no_show: t('Did not come', 'No vino'), offer: t('Offer sent', 'Oferta enviada'), next_step: t('Next step agreed', 'Siguiente paso acordado'), sent: t('Sent', 'Enviado'), replied: t('Replied', 'Respondió') })[a.outcome] || a.outcome || '-', at: a.at }))) : `<p class="mut">${t('No calls, visits or messages logged for this lead.', 'Ninguna llamada, visita ni mensaje registrado para este lead.')}</p>`); }); }).catch(() => {}); }
     } catch (e) { $('#res').innerHTML = `<p class="errmsg">${esc(e.message)}</p>`; }
   };
+  $('#res').addEventListener('click', (e) => { const b = e.target.closest('[data-goorg]'); if (b) openOrgByName(b.dataset.goorg); });
   $('#go').onclick = go; $('#q').onkeydown = (e) => { if (e.key === 'Enter') go(); };
 }
 
@@ -200,6 +201,10 @@ async function leadNotes(r) {
       catch (e) { el.querySelector('.mut').textContent = e.message; }
     };
   });
+}
+function openOrgByName(name) {
+  S.tab = 'companies'; tabs(); show(); let n = 0;
+  const w = setInterval(() => { n++; const i = S.b && S.b.orgs ? S.b.orgs.findIndex((o) => o.name === name) : -1; if (i >= 0 && body.querySelector('[data-card]')) { clearInterval(w); orgCard(i); } else if (n > 40) { clearInterval(w); } }, 200);
 }
 function withDelta(m) { return m.map((r, i) => { const prev = m.find((x, j) => j > i && x.currency === r.currency); return { ...r, vs_prev_month: prev ? (r.commission - prev.commission >= 0 ? '+' : '') + nf(r.commission - prev.commission) : '-' }; }); }
 function byMonth(sales) {

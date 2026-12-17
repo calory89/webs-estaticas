@@ -72,6 +72,7 @@ ${p.desc ? `<p>${H(p.desc)}</p>` : ''}${p.point1 || p.point2 ? `<ul>${p.point1 ?
 ${p.contact ? `<p class="m">${t('Questions', 'Preguntas')}: <a href="mailto:${H(p.contact)}">${H(p.contact)}</a></p>` : ''}${p.your_name ? `<p class="m">${H(p.your_name)}</p>` : ''}
 <p class="m" style="font-size:13px;margin-top:22px">${t('Prices and availability to be confirmed in writing by the developer. This sheet is not an offer of returns.', 'Precios y disponibilidad a confirmar por escrito por el promotor. Esta ficha no es una oferta de rentabilidad.')}</p></div></div></body></html>`;
 }
+try { window.LP_TPL = { langs: Object.keys(DEF), get: (l, k) => tplOf(l, k), fill: (txt, lead) => fill(txt, lead, ls('lp-proj', {})) }; } catch (e) { /* no window */ }
 export async function studio(el, batchId) {
   const proj = ls('lp-proj', {});
   let leads = [];
