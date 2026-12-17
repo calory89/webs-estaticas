@@ -3,6 +3,215 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'business',
+ 'slug': 'east-sumba-digital-development-expo-umkm-festival-taman-sandalwood-2026',
+ 'slugs': {'es': 'expo-digital-festival-pymes-taman-sandalwood-waingapu-sumba-oriental-2026',
+           'id': 'pameran-digital-pembangunan-festival-umkm-taman-sandalwood-waingapu-2026'},
+ 'date': '2026-12-18',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'image': {'ai': False,
+           'credit': '06Ivonne',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Padadita_Beach,_Waingapu_02.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: Padadita Beach near Waingapu, East Sumba. It does not '
+                             'show the festival or the events in this story. Photo: 06Ivonne, CC '
+                             'BY-SA 4.0.',
+                       'es': 'Foto de archivo: la playa de Padadita, cerca de Waingapu, Sumba '
+                             'Oriental. No muestra el festival ni los hechos de esta noticia. '
+                             'Foto: 06Ivonne, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: Pantai Padadita dekat Waingapu, Sumba Timur. Foto ini '
+                             'tidak menunjukkan festival atau peristiwa dalam berita ini. Foto: '
+                             '06Ivonne, CC BY-SA 4.0.'}},
+ 'keywords': {'en': ['Waingapu UMKM festival 2026',
+                     'East Sumba digital expo',
+                     'Taman Sandalwood Waingapu',
+                     'NTT 68th anniversary',
+                     'Sumba small business'],
+              'es': ['festival pymes Waingapu 2026',
+                     'expo digital Sumba Oriental',
+                     'Taman Sandalwood Waingapu',
+                     'aniversario NTT'],
+              'id': ['festival UMKM Waingapu 2026',
+                     'pameran digital Sumba Timur',
+                     'Taman Sandalwood Waingapu',
+                     'HUT NTT ke-68',
+                     'UMKM Sumba']},
+ 'en': {'title': 'Waingapu opens a digital expo and small-business festival',
+        'dek': 'The Digital Development Expo and UMKM festival at Taman Sandalwood opened on 16 '
+               "December as part of NTT province's 68th anniversary.",
+        'answer': 'East Sumba Deputy Regent Yonathan Hani opened the Digital Development Expo and '
+                  'UMKM festival at Taman Sandalwood in Waingapu on the evening of 16 December '
+                  "2026, part of NTT province's 68th anniversary, per Waingapu.Com and TIMES "
+                  'Indonesia. The theme is digital transformation and small-business empowerment. '
+                  'Closing date, hours and fees were not reported.',
+        'keys': ['Opened on the evening of 16 December 2026 at Taman Sandalwood, Waingapu, by '
+                 'Deputy Regent Yonathan Hani.',
+                 'Part of the 68th anniversary celebrations of NTT province; TIMES Indonesia names '
+                 'the provincial government, via East Sumba Diskominfo, as organiser.',
+                 'Theme: digital transformation and empowering small businesses (UMKM).',
+                 'Hani stressed learning, networking, packaging, promotion and digital marketing, '
+                 'not only selling.',
+                 'Closing date, opening hours, fees and number of stalls were not reported.'],
+        'visitors': 'Look for the festival at Taman Sandalwood in Waingapu, but confirm hours '
+                    'first: the reports give no closing date, opening times or fees.',
+        'body': '<p>East Sumba opened a Digital Development Expo and a small-business (UMKM) '
+                'festival at Taman Sandalwood in <a href="/en/places/waingapu-town/">Waingapu</a> '
+                'on the evening of Wednesday 16 December 2026, according to Waingapu.Com and TIMES '
+                'Indonesia on 17 December. Deputy Regent Yonathan Hani opened it. The event is '
+                'part of the celebrations for the 68th anniversary of East Nusa Tenggara (NTT) '
+                'province. All times in our reports are WITA (UTC+8).</p><h2>What was '
+                'opened</h2><p>The programme is called Pameran Digital Pembangunan and Festival '
+                'UMKM. TIMES Indonesia names the NTT provincial government, working through the '
+                'East Sumba communications office (Diskominfo), as organiser. The stated theme is '
+                'digital transformation and the empowerment of small and medium businesses as a '
+                'driver of the regional economy.</p><h2>The message from the deputy '
+                'regent</h2><p>Hani told the audience that the festival is not only about selling. '
+                'He framed it as a place to learn and to build business networks, and he pointed '
+                'to packaging, promotion and digital marketing as the areas where local producers '
+                'can grow. Waingapu.Com carries the same angle in its headline: a space for '
+                'learning and for building links between businesses.</p><h2>What the reports do '
+                'not say</h2><p>Neither report gives the closing date, daily opening hours, any '
+                'entry fee, or how many stalls and participants are taking part. We have not seen '
+                'a programme, so please treat the dates beyond the opening evening as unconfirmed '
+                'and check with the East Sumba communications office or on site.</p><h2>What it '
+                'means for visitors, residents and investors</h2><p>Visitors in Waingapu in the days after the opening '
+                'can look for the festival at Taman Sandalwood; it is a practical chance to meet '
+                'local makers and see regional products, but confirm hours before you go. '
+                'Residents who run or buy from small businesses may find contacts and ideas on '
+                'packaging and online selling. For investors, the event shows that the province '
+                'and the regency are pushing digital marketing for small producers, which points '
+                'to demand for training, logistics and online sales services. It is an official '
+                'message, not a market study. Our <a href="/en/plan/">trip planning page</a> lists '
+                'current practical guides.</p>',
+        'faq': [['Where is the festival in Waingapu?',
+                 'At Taman Sandalwood in Waingapu, East Sumba, according to Waingapu.Com and TIMES '
+                 'Indonesia on 17 December 2026.'],
+                ['How long does the expo run?',
+                 'The reports do not say. They confirm only the opening on the evening of 16 '
+                 'December 2026, so check with the East Sumba communications office.']]},
+ 'es': {'title': 'Waingapu abre una expo digital y un festival de pymes',
+        'dek': 'La Expo Digital del Desarrollo y el festival UMKM de Taman Sandalwood abrieron el '
+               '16 de diciembre, dentro del 68 aniversario de la provincia de NTT.',
+        'answer': 'El vicerregente de Sumba Oriental, Yonathan Hani, inauguró la Expo Digital del '
+                  'Desarrollo y el festival UMKM en Taman Sandalwood, Waingapu, la tarde del 16 de '
+                  'diciembre de 2026, dentro del 68 aniversario de la provincia de NTT, según '
+                  'Waingapu.Com y TIMES Indonesia. El lema es la transformación digital y el '
+                  'impulso de las pequeñas empresas. No se informó de fecha de cierre, horario ni '
+                  'precios.',
+        'keys': ['Inaugurada la tarde del 16 de diciembre de 2026 en Taman Sandalwood, Waingapu, '
+                 'por el vicerregente Yonathan Hani.',
+                 'Forma parte del 68 aniversario de la provincia de NTT; TIMES Indonesia nombra '
+                 'como organizador al gobierno provincial, a través de Diskominfo de Sumba '
+                 'Oriental.',
+                 'Lema: transformación digital e impulso de las pequeñas empresas (UMKM).',
+                 'Hani destacó aprender, crear redes, empaquetado, promoción y marketing digital, '
+                 'no solo vender.',
+                 'No se informó de fecha de cierre, horario, precios ni número de puestos.'],
+        'visitors': 'Busque el festival en Taman Sandalwood, en Waingapu, pero confirme antes el '
+                    'horario: los reportajes no dan fecha de cierre, horas ni precios.',
+        'body': '<p>Sumba Oriental abrió una Expo Digital del Desarrollo y un festival de pequeñas '
+                'empresas (UMKM) en Taman Sandalwood, en <a '
+                'href="/es/places/waingapu-town/">Waingapu</a>, la tarde del miércoles 16 de '
+                'diciembre de 2026, según Waingapu.Com y TIMES Indonesia el 17 de diciembre. El '
+                'vicerregente Yonathan Hani lo inauguró. El acto forma parte de los festejos por '
+                'el 68 aniversario de la provincia de Nusa Tenggara Oriental (NTT). Todas las '
+                'horas de nuestros reportajes son WITA (UTC+8).</p><h2>Qué se inauguró</h2><p>El '
+                'programa se llama Pameran Digital Pembangunan y Festival UMKM. TIMES Indonesia '
+                'señala como organizador al gobierno provincial de NTT, a través de la oficina de '
+                'comunicación de Sumba Oriental (Diskominfo). El lema es la transformación digital '
+                'y el impulso de las pequeñas y medianas empresas como motor de la economía '
+                'regional.</p><h2>El mensaje del vicerregente</h2><p>Hani dijo al público que el '
+                'festival no es solo para vender. Lo presentó como un lugar para aprender y crear '
+                'redes de negocio, y señaló el empaquetado, la promoción y el marketing digital '
+                'como las áreas donde los productores locales pueden crecer. Waingapu.Com recoge '
+                'el mismo enfoque en su titular: un espacio para aprender y tejer vínculos entre '
+                'negocios.</p><h2>Lo que los reportajes no dicen</h2><p>Ninguno de los dos da la '
+                'fecha de cierre, el horario diario, si hay entrada de pago ni cuántos puestos y '
+                'participantes hay. No hemos visto un programa, así que conviene tomar como no '
+                'confirmadas las fechas posteriores a la tarde de apertura y consultar a la '
+                'oficina de comunicación de Sumba Oriental o en el propio lugar.</p><h2>Qué '
+                'significa para visitantes, residentes e inversores</h2><p>Quienes estén en '
+                'Waingapu tras la apertura pueden buscar el festival en Taman Sandalwood: es una '
+                'ocasión práctica para conocer a artesanos y productores locales, pero confirme el '
+                'horario antes de ir. Los residentes que tienen o compran a pequeños negocios '
+                'pueden encontrar contactos e ideas sobre empaquetado y venta en línea. Para los '
+                'inversores, el acto muestra que la provincia y el distrito impulsan el marketing '
+                'digital para pequeños productores, lo que apunta a demanda de formación, '
+                'logística y servicios de venta en línea. Es un mensaje oficial, no un estudio de '
+                'mercado. Nuestra <a href="/es/plan/">página de planificación del viaje</a> reúne '
+                'guías prácticas actualizadas.</p>',
+        'faq': [['¿Dónde está el festival en Waingapu?',
+                 'En Taman Sandalwood, en Waingapu, Sumba Oriental, según Waingapu.Com y TIMES '
+                 'Indonesia el 17 de diciembre de 2026.'],
+                ['¿Cuánto dura la expo?',
+                 'Los reportajes no lo dicen. Solo confirman la apertura la tarde del 16 de '
+                 'diciembre de 2026, así que consulte a la oficina de comunicación de Sumba '
+                 'Oriental.']]},
+ 'id': {'title': 'Waingapu buka pameran digital dan festival UMKM',
+        'dek': 'Pameran Digital Pembangunan dan Festival UMKM di Taman Sandalwood dibuka 16 '
+               'Desember, bagian dari HUT ke-68 Provinsi NTT.',
+        'answer': 'Wakil Bupati Sumba Timur Yonathan Hani membuka Pameran Digital Pembangunan dan '
+                  'Festival UMKM di Taman Sandalwood, Waingapu, pada malam 16 Desember 2026, '
+                  'bagian dari HUT ke-68 Provinsi NTT, menurut Waingapu.Com dan TIMES Indonesia. '
+                  'Temanya transformasi digital dan pemberdayaan UMKM. Tanggal penutupan, jam '
+                  'buka, dan tiket belum dilaporkan.',
+        'keys': ['Dibuka pada malam 16 Desember 2026 di Taman Sandalwood, Waingapu, oleh Wakil '
+                 'Bupati Yonathan Hani.',
+                 'Bagian dari peringatan HUT ke-68 Provinsi NTT; TIMES Indonesia menyebut Pemprov '
+                 'NTT, lewat Dinas Kominfo Sumba Timur, sebagai penyelenggara.',
+                 'Tema: transformasi digital dan pemberdayaan UMKM.',
+                 'Hani menekankan belajar, jaringan usaha, kemasan, promosi, dan pemasaran '
+                 'digital, bukan sekadar jualan.',
+                 'Tanggal penutupan, jam buka, tiket, dan jumlah stan belum dilaporkan.'],
+        'visitors': 'Cari festival di Taman Sandalwood, Waingapu, tetapi pastikan jam buka lebih '
+                    'dulu: laporan tidak menyebut tanggal penutupan, jam, atau tiket.',
+        'body': '<p>Sumba Timur membuka Pameran Digital Pembangunan dan Festival UMKM di Taman '
+                'Sandalwood, <a href="/id/places/waingapu-town/">Waingapu</a>, pada malam Rabu 16 '
+                'Desember 2026, menurut Waingapu.Com dan TIMES Indonesia pada 17 Desember. Wakil '
+                'Bupati Yonathan Hani membuka acara tersebut. Kegiatan ini bagian dari peringatan '
+                'HUT ke-68 Provinsi Nusa Tenggara Timur (NTT). Semua jam dalam laporan kami '
+                'memakai WITA (UTC+8).</p><h2>Apa yang dibuka</h2><p>Programnya bernama Pameran '
+                'Digital Pembangunan dan Festival UMKM. TIMES Indonesia menyebut Pemerintah '
+                'Provinsi NTT, lewat Dinas Kominfo Sumba Timur, sebagai penyelenggara. Temanya '
+                'transformasi digital dan pemberdayaan usaha mikro, kecil, dan menengah sebagai '
+                'penggerak ekonomi daerah.</p><h2>Pesan wakil bupati</h2><p>Hani menyampaikan '
+                'bahwa festival ini bukan sekadar jualan. Ia menyebutnya ruang belajar dan '
+                'membangun jaringan usaha, dengan penekanan pada kemasan, promosi, dan pemasaran '
+                'digital sebagai bidang yang bisa dikembangkan pelaku usaha lokal. Waingapu.Com '
+                'mengangkat sudut yang sama dalam judulnya.</p><h2>Yang belum '
+                'dilaporkan</h2><p>Kedua laporan tidak menyebut tanggal penutupan, jam buka '
+                'harian, tiket masuk, maupun jumlah stan dan peserta. Kami belum melihat rundown '
+                'acara, jadi tanggal setelah malam pembukaan belum terkonfirmasi. Silakan tanyakan '
+                'ke Dinas Kominfo Sumba Timur atau datang langsung.</p><h2>Apa artinya bagi '
+                'pengunjung, warga, dan investor</h2><p>Pengunjung yang berada di Waingapu pekan '
+                'ini bisa mencari festival di Taman Sandalwood. Ini kesempatan praktis untuk '
+                'bertemu pelaku usaha lokal dan melihat produk daerah, tetapi pastikan jam buka '
+                'sebelum datang. Warga yang menjalankan atau membeli dari usaha kecil bisa '
+                'menemukan kontak dan gagasan soal kemasan dan penjualan daring. Bagi investor, '
+                'acara ini menunjukkan provinsi dan kabupaten mendorong pemasaran digital untuk '
+                'produsen kecil, yang mengarah pada kebutuhan pelatihan, logistik, dan layanan '
+                'penjualan daring. Ini pesan resmi, bukan kajian pasar. <a '
+                'href="/id/plan/">Halaman perencanaan perjalanan</a> kami memuat panduan praktis '
+                'terbaru.</p>',
+        'faq': [['Di mana festival di Waingapu?',
+                 'Di Taman Sandalwood, Waingapu, Sumba Timur, menurut Waingapu.Com dan TIMES '
+                 'Indonesia pada 17 Desember 2026.'],
+                ['Berapa lama pameran berlangsung?',
+                 'Laporan tidak menyebutnya. Hanya pembukaan malam 16 Desember 2026 yang '
+                 'dikonfirmasi, jadi tanyakan ke Dinas Kominfo Sumba Timur.']]},
+ 'sources': [['Waingapu.Com: Bukan Sekadar Jualan, Festival UMKM di Waingapu Jadi Ruang Belajar '
+              'dan Bangun Jaringan Usaha (17 Dec 2026)',
+              'https://www.waingapu.com/bukan-sekadar-jualan-festival-umkm-di-waingapu-jadi-ruang-belajar-dan-bangun-jaringan-usaha/'],
+             ['TIMES Indonesia: Wabup Sumba Timur: Transformasi Digital dan UMKM Diharapkan Jadi '
+              'Penggerak Ekonomi Daerah (17 Dec 2026)',
+              'https://timesindonesia.co.id/peristiwa-daerah/622842/wabup-sumba-timur-transformasi-digital-dan-umkm-diharapkan-jadi-penggerak-ekonomi-daerah']]},
+
 {'section': 'living',
  'slug': 'pertamina-nataru-2026-four-peak-travel-periods-fuel-lpg-stocks-nusa-tenggara',
  'slugs': {'es': 'pertamina-navidad-2026-cuatro-picos-viaje-combustible-glp-nusa-tenggara',
@@ -11,8 +220,7 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'SURABAYA',
  'kind': 'brief',
- 'top': True,
- 'image': {'ai': False,
+  'image': {'ai': False,
            'credit': 'Supomo Hanasti',
            'license': 'CC BY-SA 4.0',
            'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
