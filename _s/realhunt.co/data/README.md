@@ -17,14 +17,14 @@ Rules, taxes and costs are general information, not legal or tax advice. Descrip
 | https://realhunt.co/data/glossary.json | 37 KB | Words of a home purchase by country (schema.org DefinedTermSet) |
 | https://realhunt.co/data/realhunt-homes.geojson | 645 KB | Every home with coordinates, as GeoJSON points |
 | https://realhunt.co/data/realhunt-best-homes.kml | 114 KB | The ten best-scored homes of each country (KML) |
-| https://realhunt.co/data/changed-today.txt | 3 KB | Pages added or changed in today's build, one address per line |
+| https://realhunt.co/data/changed-today.txt | 2 KB | Pages added or changed in today's build, one address per line |
 | https://realhunt.co/research/homes.csv | 236 KB | Every home with airport distance and flood indicator |
-| https://realhunt.co/research/removed-homes.json | 57 KB | Homes taken off the site and price changes, with dates |
+| https://realhunt.co/research/removed-homes.json | 51 KB | Homes taken off the site and price changes, with dates |
 | https://realhunt.co/research/removed-by-month.json | 1 KB | How many homes left the site or changed price, month by month |
 | https://realhunt.co/research/monthly-series.json | 2 KB | One reading per month: homes, countries, median price |
 | https://realhunt.co/research/property-portals.csv | 12 KB | Property portals by country |
 | https://realhunt.co/feeds/price-drops.json | 4 KB | Price drops, newest first (JSON Feed) |
-| https://realhunt.co/feeds/removed.json | 47 KB | Homes taken off the site, newest first (JSON Feed) |
+| https://realhunt.co/feeds/removed.json | 46 KB | Homes taken off the site, newest first (JSON Feed) |
 | https://realhunt.co/press/realhunt-in-figures.pdf | 4 KB | RealHunt in figures: one page for the press, this month (the same file is kept as realhunt-in-figures-YYYY-MM.pdf) |
 | https://realhunt.co/llms.txt | 36 KB | Short index for AI assistants |
 | https://realhunt.co/llms-full.txt | 1.8 MB | The reference text of the site in one file |
