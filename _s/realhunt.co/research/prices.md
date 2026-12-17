@@ -2,9 +2,9 @@
 
 Among the 25 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€262/m²), Bolivia (€314/m²), Japan (€340/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Japan (€49,680) and South Africa (€53,008).
 
-Medians of 2,125 listings in 43 countries, each checked by a person, on 16 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 2,125 listings in 43 countries, each checked by a person, on 17 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
-Updated 16 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
+Updated 17 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
 ## The table
 
@@ -18,7 +18,7 @@ Updated 16 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | Estonia | 17 | €75,000 | €401 | 17 | 130 m² | €29,000 | €229,000 | 16 | 86 |
 | Ecuador (small sample) | 9 | €66,040 | €405 | 9 | 160 m² | €41,052 | €132,023 | 5 | 90 |
 | Thailand (small sample) | 7 | €60,392 | €431 | 7 | 140 m² | €24,089 | €139,500 | 6 | 92 |
-| Brazil | 20 | €120,858 | €432 | 19 | 175 m² | €15,322 | €226,586 | 11 | 86 |
+| Brazil | 20 | €120,858 | €432 | 19 | 175 m² | €16,139 | €226,586 | 11 | 86 |
 | Paraguay (small sample) | 3 | €80,264 | €464 | 3 | 140 m² | €49,618 | €87,562 | 3 | 90 |
 | Panama | 17 | €80,098 | €469 | 14 | 225 m² | €64,968 | €155,322 | 11 | 89 |
 | Denmark | 485 | €86,400 | €512 | 483 | 154 m² | €17,158 | €2,742,952 | 134 | 90 |

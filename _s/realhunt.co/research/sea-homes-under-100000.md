@@ -1,10 +1,10 @@
 # Homes by the sea under €100,000: where they are, country by country (2026)
 
-RealHunt lists 98 homes by the sea at or under €100,000, in 18 countries. Most are in Denmark (18), Spain (16), Japan (14). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul, at €15,322.
+RealHunt lists 98 homes by the sea at or under €100,000, in 18 countries. Most are in Denmark (18), Spain (16), Japan (14). The cheapest is 3-bedroom house with a long veranda near Pipa Beach in Pipa, Tibau do Sul, at €16,139.
 
-Homes checked by a person, at their asking price on 16 December 2026. Countries with fewer than 3 such homes are counted but not charted.
+Homes checked by a person, at their asking price on 17 December 2026. Countries with fewer than 3 such homes are counted but not charted.
 
-Updated 16 December 2026. Source: RealHunt, https://realhunt.co/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.csv
+Updated 17 December 2026. Source: RealHunt, https://realhunt.co/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.csv
 
 ## The table
 
@@ -20,7 +20,7 @@ Updated 16 December 2026. Source: RealHunt, https://realhunt.co/research/sea-hom
 | Sweden | 4 | €59,000 | €64,000 | 50 m² | Medelpad (1), Norrbotten (1), Västerbotten (1), Västernorrland (1) |
 | Mexico | 4 | €83,298 | €97,100 | 65 m² | Sinaloa (4) |
 | Uruguay | 3 | €71,660 | €71,660 | 210 m² | Canelones (2), Montevideo (1) |
-| Brazil | 2 | €15,322 | €22,989 | n/a | Tibau do Sul (2) |
+| Brazil | 2 | €16,139 | €22,989 | n/a | Tibau do Sul (2) |
 | Panama | 2 | €66,767 | €80,098 | n/a | Arraiján (1), Coclé (1) |
 | South Africa | 2 | €57,738 | €85,423 | n/a | Colchester (1), Western Cape (1) |
 | United States | 2 | €88,800 | €95,089 | n/a | South Carolina (1), Texas (1) |

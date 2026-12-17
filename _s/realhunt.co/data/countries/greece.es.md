@@ -1,8 +1,8 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 16 de diciembre de 2026, RealHunt publica 96 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 96 casas es de 145.000 € (1.400 € por m², calculado con las 95 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 17 de diciembre de 2026, RealHunt publica 96 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 96 casas es de 145.000 € (1.400 € por m², calculado con las 95 casas de superficie conocida); la más barata cuesta 50.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 16 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 17 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 | Impuestos y gastos de compra | 5,5–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los compradores de fuera de la UE y EFTA necesitan un permiso para comprar en zonas fronterizas designadas (partes del norte de Grecia e islas del Egeo oriental como el Dodecaneso y Rodas). El gobierno ha anunciado un impuesto de transferencia del 15% para compradores no comunitarios de viviendas a partir del 1 de enero de 2027, aún no definitivo en septiembre de 2026. |
 | Impuesto anual sobre la vivienda | Quienes son propietarios a 1 de enero pagan el impuesto unificado sobre la propiedad (ENFIA), calculado por inmueble según su ubicación, superficie, antigüedad y valor oficial de la zona, con un recargo si el total de inmuebles en Grecia supera 500.000 €. |
-| Fecha de estas cifras | 16 de diciembre de 2026 |
+| Fecha de estas cifras | 17 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -176,14 +176,6 @@ Casa de piedra cuidada de 80 m² en la parte alta de Marathokampos, zona de Agia
 
 https://realhunt.co/es/deal/gr-samos-agia-triada-68k-20601330
 
-### Casa de pueblo independiente de dos niveles con patio en Limnes, Creta
-
-70.000 € · Limnes, Agios Nikolaos · 163 m² · 1 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
-
-Una casa independiente de 163 m² en dos niveles en Limnes cerca de Agios Nikolaos, Creta Oriental, en una parcela de 186 m², con un dormitorio, una cocina y una sala de estar, marcos de ventana de madera y un patio. Las fotos muestran un callejón de pueblo de piedra, una chimenea de piedra antigua y un pozo. Precio solicitado 70.000 €, aproximadamente 429 €/m².
-
-https://realhunt.co/es/deal/gr-limnes-house-70k-c4k5
-
 ### Casa de dos plantas a 7 km del mar en Stavrochori, Creta
 
 70.000 € · Stavrochori, Makry Gialos · 140 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -191,6 +183,14 @@ https://realhunt.co/es/deal/gr-limnes-house-70k-c4k5
 Una casa de dos plantas de 140 m² en Stavrochori, Makry Gialos, Creta Oriental, a 7 km del mar, en una parcela de aproximadamente 100 m², con 4 habitaciones en la planta baja y 4 dormitorios arriba. Necesita renovación. Las fotos muestran un patio bajo viñas, escaleras azules, una antigua cocina de piedra con chimenea y vistas al mar desde arriba. Se pide €70.000, aproximadamente €500/m².
 
 https://realhunt.co/es/deal/gr-stavrochori-house-70k-x0lv
+
+### Casa de pueblo independiente de dos niveles con patio en Limnes, Creta
+
+70.000 € · Limnes, Agios Nikolaos · 163 m² · 1 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa independiente de 163 m² en dos niveles en Limnes cerca de Agios Nikolaos, Creta Oriental, en una parcela de 186 m², con un dormitorio, una cocina y una sala de estar, marcos de ventana de madera y un patio. Las fotos muestran un callejón de pueblo de piedra, una chimenea de piedra antigua y un pozo. Precio solicitado 70.000 €, aproximadamente 429 €/m².
+
+https://realhunt.co/es/deal/gr-limnes-house-70k-c4k5
 
 ### Casa antigua de piedra de grandes dimensiones con entrada privada en Limnes, Creta
 
@@ -648,14 +648,6 @@ Casa tradicional reformada en dos niveles con 73 m² de superficie habitable, 2 
 
 https://realhunt.co/es/deal/gr-pitsidia-renovated-traditional-house-village-views-189k
 
-### Casa independiente reformada con jardín y terraza en Volos, Magnesia
-
-195.000 € · Volos, Magnesia · 77 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-11-27
-
-Casa independiente totalmente reformada de 77 m² sobre una parcela de 121 m² en Agios Konstantinos. Cuenta con recibidor, cocina independiente, comedor, salón, un dormitorio y un baño, además de un sótano de 20 m². Un patio privado rodea la propiedad, y la vivienda dispone de caldera individual de gas natural, aire acondicionado con inverter y sistema de alarma de seguridad. Está cerca del centro de la ciudad y del paseo marítimo. Precio 195.000 €, unos 2.532 €/m².
-
-https://realhunt.co/es/deal/gr-volos-renovated-detached-house-courtyard-195k
-
 ### Casa de patio de piedra restaurada con terraza con vistas al mar en Gytheio
 
 195.000 € · Gytheio, Laconia · 85 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
@@ -663,6 +655,14 @@ https://realhunt.co/es/deal/gr-volos-renovated-detached-house-courtyard-195k
 Una casa de piedra tradicional de 85 m² en un callejón tranquilo sin coches en el casco antiguo de Gytheio, a corta distancia del paseo portuario, en una parcela vallada de 127 m². Restaurada con pavimento de piedra original, suelos de madera y puertas antiguas conservadas. Un salón con suelo de piedra se abre al patio, donde una cocina recientemente renovada y una ducha exterior se encuentran bajo un limonero. En la planta superior hay un dormitorio doble y uno individual y un baño moderno, y una terraza elevada mira sobre los tejados al mar. Se vende llave en mano; la playa de Mavrovouni está a 5 minutos en coche.
 
 https://realhunt.co/es/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
+
+### Casa independiente reformada con jardín y terraza en Volos, Magnesia
+
+195.000 € · Volos, Magnesia · 77 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-11-27
+
+Casa independiente totalmente reformada de 77 m² sobre una parcela de 121 m² en Agios Konstantinos. Cuenta con recibidor, cocina independiente, comedor, salón, un dormitorio y un baño, además de un sótano de 20 m². Un patio privado rodea la propiedad, y la vivienda dispone de caldera individual de gas natural, aire acondicionado con inverter y sistema de alarma de seguridad. Está cerca del centro de la ciudad y del paseo marítimo. Precio 195.000 €, unos 2.532 €/m².
+
+https://realhunt.co/es/deal/gr-volos-renovated-detached-house-courtyard-195k
 
 ### Casa de 3 dormitorios con jardín y vistas al mar en Kaminarata, Kefalonia
 

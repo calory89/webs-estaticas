@@ -1,8 +1,8 @@
 # Casas baratas en Bélgica: datos clave y todas las casas de RealHunt
 
-A 16 de diciembre de 2026, RealHunt publica 3 casas en venta en Bélgica, revisadas una a una por una persona. En Bélgica, el precio de salida mediano de esas 3 casas es de 249.000 € (761 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 99.000 € y la más cara, 249.900 €. Con 3 casas la muestra es pequeña, así que la mediana de Bélgica es solo orientativa.
+A 17 de diciembre de 2026, RealHunt publica 3 casas en venta en Bélgica, revisadas una a una por una persona. En Bélgica, el precio de salida mediano de esas 3 casas es de 249.000 € (761 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 99.000 € y la más cara, 249.900 €. Con 3 casas la muestra es pequeña, así que la mediana de Bélgica es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/belgium · Actualizado el 16 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/belgium · Actualizado el 17 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://realhunt.co/data/countries/belgium.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/belgium.json · PDF: https:
 | Superficie mediana | 199 m² |
 | La más barata y la más cara | 99.000 € · 249.900 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
-| Fecha de estas cifras | 16 de diciembre de 2026 |
+| Fecha de estas cifras | 17 de diciembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 

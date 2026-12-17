@@ -1,8 +1,8 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 16 December 2026, RealHunt lists 96 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 96 homes is €145,000 (€1,400 per m², from the 95 homes with a known size); the cheapest costs €50,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 17 December 2026, RealHunt lists 96 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 96 homes is €145,000 (€1,400 per m², from the 95 homes with a known size); the cheapest costs €50,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/greece · Updated 16 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/greece · Updated 17 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://rea
 | Taxes and fees to buy | 5.5–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Buyers from outside the EU and EFTA need a permit to buy in designated border areas (parts of northern Greece and eastern Aegean islands such as the Dodecanese and Rhodes). The government has announced a 15% transfer tax for non-EU buyers of homes from 1 January 2027, not yet final in September 2026. |
 | Yearly property tax | Owners on 1 January pay the unified property tax (ENFIA), calculated per property from its location, size, age and official zone value, with an extra charge if total Greek property exceeds €500,000. |
-| Date of these figures | 16 December 2026 |
+| Date of these figures | 17 December 2026 |
 
 ## Costs and taxes
 
@@ -176,14 +176,6 @@ A well-kept 80 m² stone house in the upper part of Marathokampos, in the Agia T
 
 https://realhunt.co/deal/gr-samos-agia-triada-68k-20601330
 
-### Detached two-level village house with a courtyard in Limnes, Crete
-
-€70,000 · Limnes, Agios Nikolaos · 163 m² · 1 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A detached house of 163 sq m on two levels in Limnes near Agios Nikolaos, East Crete, on a 186 m² plot, with a bedroom, a kitchen and a living room, wooden window frames and a courtyard. Photos show a stone village lane, an old stone fireplace and a well. Asking €70,000, about €429/m².
-
-https://realhunt.co/deal/gr-limnes-house-70k-c4k5
-
 ### Two-storey house 7 km from the sea in Stavrochori, Crete
 
 €70,000 · Stavrochori, Makry Gialos · 140 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
@@ -191,6 +183,14 @@ https://realhunt.co/deal/gr-limnes-house-70k-c4k5
 A two-storey house of 140 m² in Stavrochori, Makry Gialos, East Crete, 7 km from the sea, on a plot of about 100 m², with 4 rooms downstairs and 4 bedrooms upstairs. It needs renovation. Photos show a courtyard under vines, blue stairs, an old stone kitchen with a fireplace and sea views from the top. Asking €70,000, about €500/m².
 
 https://realhunt.co/deal/gr-stavrochori-house-70k-x0lv
+
+### Detached two-level village house with a courtyard in Limnes, Crete
+
+€70,000 · Limnes, Agios Nikolaos · 163 m² · 1 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A detached house of 163 sq m on two levels in Limnes near Agios Nikolaos, East Crete, on a 186 m² plot, with a bedroom, a kitchen and a living room, wooden window frames and a courtyard. Photos show a stone village lane, an old stone fireplace and a well. Asking €70,000, about €429/m².
+
+https://realhunt.co/deal/gr-limnes-house-70k-c4k5
 
 ### Large old stone house with a private entrance in Limnes, Crete
 
@@ -648,14 +648,6 @@ Renovated traditional house on two levels with 73 m2 of living space, 2 bedrooms
 
 https://realhunt.co/deal/gr-pitsidia-renovated-traditional-house-village-views-189k
 
-### Renovated 1-bedroom detached house with garden and terrace in Volos, Magnesia
-
-€195,000 · Volos, Magnesia · 77 m² · 1 bedrooms · RealHunt score 82 · added 2026-11-27
-
-Fully renovated detached house of 77 sq m on a 121 sq m plot in Agios Konstantinos. It has an entrance hall, separate kitchen, dining room, living room, one bedroom and one bathroom, plus a 20 sq m basement. A private courtyard surrounds the property, and the home has an individual natural gas boiler, inverter air conditioning and a security alarm system. It is close to the city centre and the seafront. Asking €195,000, about €2,532/m².
-
-https://realhunt.co/deal/gr-volos-renovated-detached-house-courtyard-195k
-
 ### Restored stone courtyard house with a sea-view roof terrace in Gytheio
 
 €195,000 · Gytheio, Laconia · 85 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
@@ -663,6 +655,14 @@ https://realhunt.co/deal/gr-volos-renovated-detached-house-courtyard-195k
 A traditional stone house of 85 m2 on a quiet car-free lane in the old town of Gytheio, a short walk from the harbour front, on a 127 m2 walled plot. Restored with original stone paving, wooden floors and old doors kept. A stone-floored living room opens to the courtyard, where a newly renovated kitchen and an outdoor shower sit under a lemon tree. Upstairs are a double and a single bedroom and a modern shower room, and a raised terrace looks over the rooftops to the sea. Sold turnkey; Mavrovouni beach is 5 minutes by car.
 
 https://realhunt.co/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
+
+### Renovated 1-bedroom detached house with garden and terrace in Volos, Magnesia
+
+€195,000 · Volos, Magnesia · 77 m² · 1 bedrooms · RealHunt score 82 · added 2026-11-27
+
+Fully renovated detached house of 77 sq m on a 121 sq m plot in Agios Konstantinos. It has an entrance hall, separate kitchen, dining room, living room, one bedroom and one bathroom, plus a 20 sq m basement. A private courtyard surrounds the property, and the home has an individual natural gas boiler, inverter air conditioning and a security alarm system. It is close to the city centre and the seafront. Asking €195,000, about €2,532/m².
+
+https://realhunt.co/deal/gr-volos-renovated-detached-house-courtyard-195k
 
 ### 3-bedroom house with garden and sea views in Kaminarata, Kefalonia
 

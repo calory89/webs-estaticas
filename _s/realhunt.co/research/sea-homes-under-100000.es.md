@@ -1,10 +1,10 @@
 # Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026)
 
-RealHunt publica 98 casas junto al mar de 100.000 € o menos, en 18 países. La mayoría están en Dinamarca (18), España (16) y Japón (14). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul, por 15.322 €.
+RealHunt publica 98 casas junto al mar de 100.000 € o menos, en 18 países. La mayoría están en Dinamarca (18), España (16) y Japón (14). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul, por 16.139 €.
 
-Casas revisadas por una persona, a su precio de salida a 16 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
+Casas revisadas por una persona, a su precio de salida a 17 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
 
-Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
+Actualizado el 17 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
 
 ## La tabla
 
@@ -20,7 +20,7 @@ Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Suecia | 4 | 59.000 € | 64.000 € | 50 m² | Medelpad (1), Norrbotten (1), Västerbotten (1), Västernorrland (1) |
 | México | 4 | 83.298 € | 97.100 € | 65 m² | Sinaloa (4) |
 | Uruguay | 3 | 71.660 € | 71.660 € | 210 m² | Canelones (2), Montevideo (1) |
-| Brasil | 2 | 15.322 € | 22.989 € | s. d. | Tibau do Sul (2) |
+| Brasil | 2 | 16.139 € | 22.989 € | s. d. | Tibau do Sul (2) |
 | Panamá | 2 | 66.767 € | 80.098 € | s. d. | Arraiján (1), Coclé (1) |
 | Sudáfrica | 2 | 57.738 € | 85.423 € | s. d. | Colchester (1), Western Cape (1) |
 | Estados Unidos | 2 | 88.800 € | 95.089 € | s. d. | South Carolina (1), Texas (1) |

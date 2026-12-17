@@ -2,9 +2,9 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 270 m²), Uruguay (mediana de 213 m²) y Bolivia (mediana de 211 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 16 países, sobre todo en Dinamarca (71), Suecia (33) e Italia (32).
 
-A partir de 2.125 anuncios revisados por una persona, a 16 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 2.125 anuncios revisados por una persona, a 17 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 17 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 
@@ -21,7 +21,7 @@ Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Japón | 16 | 70 m² | 272 € | 2 | [Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano](https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899), 15.930 €, nota 94 |
 | Polonia | 15 | 179 m² | 226 € | 3 | [Casa de pueblo de ladrillo rojo en una parcela de 3.900 m² cerca de Namysłów](https://realhunt.co/es/deal/pl-wilkow-house-27k-asfc), 27.127 €, nota 93 |
 | Francia | 8 | 120 m² | 416 € | 3 | [Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775), 39.950 €, nota 92 |
-| Brasil | 8 | 220 m² | 174 € | 3 | [Casa de 3 dormitorios con veranda larga cerca de Pipa Beach](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw), 15.322 €, nota 93 |
+| Brasil | 8 | 220 m² | 174 € | 3 | [Casa de 3 dormitorios con veranda larga cerca de Pipa Beach](https://realhunt.co/es/deal/br-pipa-house-15k-wtbw), 16.139 €, nota 94 |
 | Alemania | 7 | 41 m² | 976 € | 2 | [Ático soleado con balcón por 40.000 € en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-40k-931045), 40.000 €, nota 87 |
 | Estonia | 6 | 134 m² | 308 € | 3 | [Casa antigua de troncos con sauna en 0,8 hectáreas en Õruste](https://realhunt.co/es/deal/ee-oruste-house-40k-zbi9), 39.900 €, nota 92 |
 | Bolivia | 5 | 160 m² | 302 € | 3 | [Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz](https://realhunt.co/es/deal/bo-urb-andalucia-house-48k-0118), 48.360 €, nota 94 |
@@ -59,7 +59,7 @@ Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Bolivia | 15 | 211 m² | 323 € | 3 | [Casa de 3 dormitorios con jardín, barbacoa y aire acondicionado en Condominio Amaranto, Santa Cruz](https://realhunt.co/es/deal/bo-condominio-amaranto-house-78k-8884), 78.298 €, nota 94 |
 | Canadá | 13 | 94 m² | 887 € | 2 | [Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia](https://realhunt.co/es/deal/glace-bay-86962), 86.962 €, nota 94 |
 | Panamá | 13 | 210 m² | 353 € | 2 | [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k), 90.139 €, nota 95 |
-| Japón | 12 | 106 m² | 597 € | 3 | [Casa de cinco dormitorios recién reformada con vistas al mar](https://realhunt.co/es/deal/DcTSbXtj9qu), 56.120 €, nota 86 |
+| Japón | 12 | 106 m² | 597 € | 3 | [Casa reformada en lo alto de una colina con vistas panorámicas al mar](https://realhunt.co/es/deal/Dc07Tz9DoUf), 57.040 €, nota 86 |
 | Alemania | 11 | 57 m² | 1.053 € | 1 | [Ático de 65 m² con ventanas de tejado y balcón en Chemnitz-Gablenz](https://realhunt.co/es/deal/de-chemnitz-55k-462680), 55.000 €, nota 84 |
 | Portugal | 10 | 134 m² | 841 € | 2 | [Casa de granito con un segundo edificio, patio amurallado y huerta en Póvoa de Midões](https://realhunt.co/es/deal/pt-povoa-de-midoes-house-67k-gjbu), 67.000 €, nota 91 |
 | Bulgaria | 9 | 99 m² | 707 € | 2 | [Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89698), 66.000 €, nota 94 |
@@ -104,8 +104,8 @@ Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Túnez | 6 | 250 m² | 604 € | 3 | [Villa nueva de una planta con 3 dormitorios, jardín y garaje en Djerba](https://realhunt.co/es/deal/tn-djerba-villa-103k-hz2p), 102.734 €, nota 92 |
 | Reino Unido | 5 | 80 m² | 1.807 € | 2 | [Casa adosada de época renovada con garaje doble en el pueblo de Lack, County Fermanagh](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k), 198.400 €, nota 83 |
 | México | 4 | 146 m² | 1.704 € | 3 | [Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago Chapala en El Tepehuaje](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m), 195.300 €, nota 88 |
-| Turquía | 4 | 210 m² | 881 € | 3 | [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), 160.000 €, nota 90 |
 | Panamá | 4 | 307 m² | 550 € | 3 | [Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá Oeste](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k), 143.859 €, nota 91 |
+| Turquía | 4 | 210 m² | 881 € | 3 | [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), 160.000 €, nota 90 |
 | Senegal | 4 | 248 m² | 804 € | 4 | [Villa de 4 dormitorios que puede ser dos viviendas, en Somone](https://realhunt.co/es/deal/sn-somone-villa-152k-eoaz), 152.000 €, nota 93 |
 | Estonia | 3 | 120 m² | 1.387 € | 2 | [Casa de madera con estanque y terreno forestal en Põlendmaa, Pärnu County](https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k), 119.000 €, nota 80 |
 | Chipre | 3 | 74 m² | 1.857 € | 2 | [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), 130.000 €, nota 90 |

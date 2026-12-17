@@ -1,5 +1,7 @@
+https://realhunt.co/corrections
 https://realhunt.co/editorial-policy
 https://realhunt.co/embed
+https://realhunt.co/es/corrections
 https://realhunt.co/es/editorial-policy
 https://realhunt.co/es/embed
 https://realhunt.co/es/for-ai
@@ -23,6 +25,7 @@ https://realhunt.co/es/research/open-data
 https://realhunt.co/es/research/price-by-airport-distance
 https://realhunt.co/es/research/prices
 https://realhunt.co/es/research/property-portals
+https://realhunt.co/es/research/removed-homes
 https://realhunt.co/es/research/sea-homes-under-100000
 https://realhunt.co/es/research/what-your-budget-buys
 https://realhunt.co/es/research/where-foreigners-can-buy
@@ -50,6 +53,7 @@ https://realhunt.co/research/open-data
 https://realhunt.co/research/price-by-airport-distance
 https://realhunt.co/research/prices
 https://realhunt.co/research/property-portals
+https://realhunt.co/research/removed-homes
 https://realhunt.co/research/sea-homes-under-100000
 https://realhunt.co/research/what-your-budget-buys
 https://realhunt.co/research/where-foreigners-can-buy

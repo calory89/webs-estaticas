@@ -1,8 +1,8 @@
 {
- "noindex_copies": 15,
+ "noindex_copies": 17,
  "written_by_hand": {
   "pages": 2241,
-  "words": 3887512,
+  "words": 3888154,
   "english": 33,
   "failed": [
    {
@@ -70,6 +70,15 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
+    "english": 2,
+    "words": 1934,
+    "hits": [
+     "in",
+     "in"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/DdWPFmBkdhr",
     "english": 1,
     "words": 1638,
@@ -81,6 +90,14 @@
     "url": "https://realhunt.co/es/deal/DdL76VHCMsm",
     "english": 1,
     "words": 1742,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/Dc07Tz9DoUf",
+    "english": 1,
+    "words": 1786,
     "hits": [
      "map"
     ]
@@ -124,15 +141,6 @@
     "hits": [
      "up",
      "up"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
-    "english": 2,
-    "words": 1934,
-    "hits": [
-     "in",
-     "in"
     ]
    },
    {
@@ -232,14 +240,6 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/Dc07Tz9DoUf",
-    "english": 1,
-    "words": 1786,
-    "hits": [
-     "map"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/Dbk8HHgCAHX",
     "english": 1,
     "words": 1807,
@@ -259,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1997,
+ "twins": 1985,
  "groups": {
   "homes": {
    "pages": 2125,
@@ -270,24 +270,24 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1355,
-   "twins": 1355,
-   "words": 1226046,
+   "pages": 1343,
+   "twins": 1343,
+   "words": 1215044,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3501,
+   "words": 3497,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 84.75
+   "spanish_pct": 84.73
   },
   "content": {
    "pages": 684,
    "twins": 682,
-   "words": 562828,
+   "words": 562788,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.98

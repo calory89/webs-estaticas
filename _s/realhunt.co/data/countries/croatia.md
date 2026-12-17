@@ -1,8 +1,8 @@
 # Cheap homes in Croatia: key facts and every home on RealHunt
 
-On 16 December 2026, RealHunt lists 4 homes for sale in Croatia, each one checked by a person. In Croatia, the median asking price of those 4 homes is €110,000 (€792 per m², from the 4 homes with a known size); the cheapest costs €25,000 and the most expensive €125,000. With 4 homes this is a small sample, so the median for Croatia is a rough guide.
+On 17 December 2026, RealHunt lists 4 homes for sale in Croatia, each one checked by a person. In Croatia, the median asking price of those 4 homes is €110,000 (€792 per m², from the 4 homes with a known size); the cheapest costs €25,000 and the most expensive €125,000. With 4 homes this is a small sample, so the median for Croatia is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/croatia · Updated 16 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/croatia · Updated 17 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/croatia.json · PDF: https://realhunt.co/data/countries/croatia.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/croatia.json · PDF: https://re
 | Median size | 153 m² |
 | Cheapest and most expensive | €25,000 · €125,000 |
 | Median RealHunt score (70 to 98) | 88 |
-| Date of these figures | 16 December 2026 |
+| Date of these figures | 17 December 2026 |
 
 ## The 4 homes, best score first
 

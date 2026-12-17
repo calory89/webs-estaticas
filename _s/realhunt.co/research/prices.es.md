@@ -2,9 +2,9 @@
 
 Entre los 25 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Sudáfrica (262 €/m²), Bolivia (314 €/m²) y Japón (340 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Japón (49.680 €) y Sudáfrica (53.008 €).
 
-Medianas de 2.125 anuncios en 43 países, revisados uno a uno por una persona, a 16 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 2.125 anuncios en 43 países, revisados uno a uno por una persona, a 17 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
-Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
+Actualizado el 17 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
 ## La tabla
 
@@ -18,7 +18,7 @@ Actualizado el 16 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Estonia | 17 | 75.000 € | 401 € | 17 | 130 m² | 29.000 € | 229.000 € | 16 | 86 |
 | Ecuador (muestra pequeña) | 9 | 66.040 € | 405 € | 9 | 160 m² | 41.052 € | 132.023 € | 5 | 90 |
 | Tailandia (muestra pequeña) | 7 | 60.392 € | 431 € | 7 | 140 m² | 24.089 € | 139.500 € | 6 | 92 |
-| Brasil | 20 | 120.858 € | 432 € | 19 | 175 m² | 15.322 € | 226.586 € | 11 | 86 |
+| Brasil | 20 | 120.858 € | 432 € | 19 | 175 m² | 16.139 € | 226.586 € | 11 | 86 |
 | Paraguay (muestra pequeña) | 3 | 80.264 € | 464 € | 3 | 140 m² | 49.618 € | 87.562 € | 3 | 90 |
 | Panamá | 17 | 80.098 € | 469 € | 14 | 225 m² | 64.968 € | 155.322 € | 11 | 89 |
 | Dinamarca | 485 | 86.400 € | 512 € | 483 | 154 m² | 17.158 € | 2.742.952 € | 134 | 90 |

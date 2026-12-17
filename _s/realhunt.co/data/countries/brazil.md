@@ -1,8 +1,8 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 16 December 2026, RealHunt lists 20 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 20 homes is €120,858 (€432 per m², from the 19 homes with a known size); the cheapest costs €15,322 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 17 December 2026, RealHunt lists 20 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 20 homes is €120,858 (€432 per m², from the 19 homes with a known size); the cheapest costs €16,139 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/brazil · Updated 16 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/brazil · Updated 17 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
 
 ## Key facts
@@ -13,12 +13,12 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 | Median asking price | €120,858 |
 | Median price per m² | €432 (19 homes with a known size) |
 | Median size | 175 m² |
-| Cheapest and most expensive | €15,322 · €226,586 |
+| Cheapest and most expensive | €16,139 · €226,586 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
-| Date of these figures | 16 December 2026 |
+| Date of these figures | 17 December 2026 |
 
 ## Costs and taxes
 
@@ -35,6 +35,14 @@ Sources:
 
 ## The 20 homes, best score first
 
+### 3-bedroom house with a long veranda near Pipa Beach
+
+€16,139 · Pipa, Tibau do Sul · 324 m² · 3 bedrooms · RealHunt score 94 · added 2026-12-06
+
+A 3-bedroom house (two en-suite) with a living and dining room, kitchen and a long tiled veranda, on an 18 × 30 m plot (540 m²) in Tibau do Sul, the town of Pipa Beach. Photos show a green-painted house among palm trees. Asking €15,322, about €47/m².
+
+https://realhunt.co/deal/br-pipa-house-15k-wtbw
+
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
 €100,733 · Itatiba, São Paulo State · 290 m² · 2 bedrooms · RealHunt score 94 · added 2026-11-28
@@ -42,14 +50,6 @@ Sources:
 Single-storey country house in Itatiba, São Paulo State. It has 2 bedrooms, a living room with a mezzanine, a kitchen, 2 bathrooms, a laundry room, a gourmet area with a barbecue and wood-burning stove, and a storage room. Outdoors there is a swimming pool with deck, a veranda, a vegetable garden, an orchard, a garage for 6 cars with 1 covered, an automatic gate, an annex, and 12,917 sq ft of land with panoramic views. The neighbourhood has paved roads, a variety of shops and a health centre. Asking €100,733, about €347/m².
 
 https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k
-
-### 3-bedroom house with a long veranda near Pipa Beach
-
-€15,322 · Pipa, Tibau do Sul · 324 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-06
-
-A 3-bedroom house (two en-suite) with a living and dining room, kitchen and a long tiled veranda, on an 18 × 30 m plot (540 m²) in Tibau do Sul, the town of Pipa Beach. Photos show a green-painted house among palm trees. Asking €15,322, about €47/m².
-
-https://realhunt.co/deal/br-pipa-house-15k-wtbw
 
 ### 3-bedroom sobrado townhouse in Guarulhos
 
