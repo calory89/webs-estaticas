@@ -216,8 +216,24 @@ async function send() {
   await studio($('#studio'), (b.batches[0] || {}).batch_id);
 }
 
+async function myWeek() {
+  const anchor = body.querySelector('.card'); if (!anchor || $('#mywk')) return;
+  const c = document.createElement('div'); c.className = 'card'; c.id = 'mywk'; c.innerHTML = `<h2>${t('My week', 'Mi semana')}</h2><p class="mut">${t('Loading…', 'Cargando…')}</p>`; anchor.parentNode.insertBefore(c, anchor);
+  let A = []; try { A = (await rpc('lp_my_activity', { p_token: null })) || []; } catch (e) { A = []; }
+  const key = (d) => { const x = new Date(d); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
+  const days = []; for (let i = 6; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); days.push(key(d)); }
+  const by = {}; A.forEach((a) => { const k = key(a.at); (by[k] = by[k] || { call: 0, visit: 0, other: 0 }); by[k][a.kind === 'call' ? 'call' : a.kind === 'visit' ? 'visit' : 'other']++; });
+  const cnt = (from, to) => A.filter((a) => { const x = Date.now() - Date.parse(a.at); return x >= from * 864e5 && x < to * 864e5; }).length;
+  const now = cnt(0, 7), prev = cnt(7, 14), mx = Math.max(1, ...days.map((k) => { const v = by[k] || {}; return (v.call || 0) + (v.visit || 0) + (v.other || 0); }));
+  const C = [['call', '#0b6bd3', t('Calls', 'Llamadas')], ['visit', '#c2521a', t('Visits', 'Visitas')], ['other', '#8a9bb3', t('Messages and other', 'Mensajes y otras')]];
+  const wd = (k) => new Date(k + 'T12:00:00').toLocaleDateString(ES ? 'es-ES' : 'en-GB', { weekday: 'short' });
+  c.innerHTML = `<h2>${t('My week', 'Mi semana')}</h2><p><b style="font-size:22px">${nf(now)}</b> ${t('activities logged in 7 days', 'actividades registradas en 7 días')} <span class="mut">· ${t('previous 7 days', '7 días anteriores')}: ${nf(prev)}${prev ? ' (' + (now - prev >= 0 ? '+' : '') + Math.round((now - prev) / prev * 100) + ' %)' : ''}</span></p>
+    <div class="ops-st" role="img" aria-label="${t('Activity per day, last 7 days', 'Actividad por día, últimos 7 días')}" style="display:flex;align-items:flex-end;gap:6px;height:130px;border-bottom:1px solid var(--line)">${days.map((k) => { const v = by[k] || {}, tot = (v.call || 0) + (v.visit || 0) + (v.other || 0); return `<div title="${esc(k)}: ${tot}" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%"><div style="width:100%;display:flex;flex-direction:column-reverse;height:${Math.round(tot / mx * 100)}%;min-height:2px;border-radius:4px 4px 0 0;overflow:hidden">${C.map(([kk, col]) => v[kk] ? `<span style="flex:${v[kk]};background:${col}"></span>` : '').join('')}</div><small style="font-size:11px;color:var(--mut);margin-top:4px">${esc(wd(k))}</small></div>`; }).join('')}</div>
+    <p style="display:flex;gap:12px;flex-wrap:wrap;font-size:13px;margin:10px 0 0">${C.map(([, col, l]) => `<span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${col};margin-right:5px"></i>${l}</span>`).join('')}</p>
+    ${A.length ? '' : `<p class="mut">${t('Nothing logged yet. Log calls and visits from the lead card.', 'Aún no hay nada registrado. Registra llamadas y visitas desde la ficha del lead.')}</p>`}`;
+}
 async function data() {
-  const sup = await rpc('lp_my_suppressions');
+  const sup = await rpc('lp_my_suppressions'); setTimeout(myWeek, 0);
   body.innerHTML = `<p class="lpx-sum">${t('People you must never email, and how to keep your own leads out of the network commission.', 'Personas a las que nunca debes escribir y cómo dejar tus propios leads fuera de la comisión de la red.')}</p><div class="card"><h2>${t('People you must not email', 'Personas a las que no debes escribir')} (${nf(sup.length)})</h2>
     <p class="mut">${t('Unsubscribed or bounced leads of your batches, from any company in the network. Import this list into your Brevo / Mailchimp as blocked contacts.', 'Leads de tus tandas que se dieron de baja o rebotaron, en cualquier empresa de la red. Importa esta lista en tu Brevo / Mailchimp como contactos bloqueados.')}</p>
     <button class="btn" id="dl">${t('Download list (CSV)', 'Descargar lista (CSV)')}</button></div>

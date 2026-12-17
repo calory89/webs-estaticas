@@ -312,7 +312,7 @@ async function today() {
    <div class="card"><h2>${t('Last 7 days against the 7 before', 'Últimos 7 días frente a los 7 anteriores')}</h2><div class="kpis">${['registered', 'project', 'approved', 'intro', 'sale'].map(ww).join('') || `<p class="mut">-</p>`}</div></div>
    ${goalsCard(b, fm)}
    <div class="card"><h2>${t('Notice in the panels', 'Aviso en los paneles')}</h2><p class="mut">${t('A short line shown on top of My leads and this console, for maintenance or news. Leave it empty to hide it.', 'Una línea corta que sale arriba en Mis leads y en esta consola, para mantenimiento o novedades. Déjala vacía para quitarla.')}</p><div class="row"><input id="pn" maxlength="240" aria-label="${t('Notice in the panels', 'Aviso en los paneles')}" value="${esc((b.settings || {}).panel_notice || '')}" style="max-width:560px"><button class="btn blue" id="pns" type="button">${t('Save', 'Guardar')}</button></div><p id="pnm"></p></div>
-   ${staleCard(stl)}${actCard(ad)}${outCard(co)}${msgCard(mc)}${rankCard(rk)}${growthCard(gw)}${weeklyCard(wd)}${surveyCard(sv)}
+   ${staleCard(stl)}${actCard(ad)}${outCard(co)}${msgCard(mc)}${rankCard(rk)}<div class="card"><h2>${t('Download the activity cards', 'Descargar las tarjetas de actividad')}</h2><p class="mut">${t('Calls per day, call results, messages and the company ranking in one CSV. The download is written to the activity log.', 'Llamadas por día, resultados de llamadas, mensajes y ranking de empresas en un CSV. La descarga queda en el registro de actividad.')}</p><p><button type="button" class="btn" id="actcsv">${t('Download CSV', 'Descargar CSV')}</button></p></div>${growthCard(gw)}${weeklyCard(wd)}${surveyCard(sv)}
    ${dqCard(dq)}
    ${fresh(fr)}
    <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
@@ -329,6 +329,14 @@ async function today() {
        <p>${t('Up to', 'Hasta')} <b>${nf(Math.min(n, tot))}</b> ${t('leads could go in this batch', 'leads podrían ir en esta tanda')} (${t('asked', 'pedidos')} ${nf(n)}, ${t('available in its zones', 'disponibles en sus zonas')} ${nf(tot)}).</p>
        <p class="mut">${t('The real release also skips leads that already got', 'La tanda real además salta los leads que ya recibieron')} ${nf(st.max_sends_per_lead_30d || 2)} ${t('sends in 30 days, unsubscribes, duplicates of the company\'s own leads and Eco Beach City investors.', 'envíos en 30 días, las bajas, los duplicados de los leads propios de la empresa y los inversores de Eco Beach City.')}</p>`; };
   const gb = $('#goal-edit'); if (gb) gb.onclick = () => editGoals(b.settings || {});
+  const acb = $('#actcsv'); if (acb) acb.onclick = () => {
+    const rows = [];
+    (ad || []).forEach((r) => rows.push({ section: 'activity_per_day', key: r.day, calls: r.call, visits: r.visit, other: r.other, answered: '', value: '' }));
+    Object.entries(co || {}).forEach(([k, v]) => rows.push({ section: 'call_results_14d', key: k, calls: '', visits: '', other: '', answered: '', value: v }));
+    if (mc) [['email_sent', mc.email_sent], ['email_replied', mc.email_replied], ['whatsapp_sent', mc.wa_sent], ['whatsapp_replied', mc.wa_replied]].forEach(([k, v]) => rows.push({ section: 'messages_14d', key: k, calls: '', visits: '', other: '', answered: '', value: v }));
+    (rk || []).forEach((r) => rows.push({ section: 'calls_rank_7d', key: r.org, calls: r.calls, visits: r.visits, other: '', answered: r.answered, value: '' }));
+    if (!rows.length) return; csv(rows, 'leadpool-activity-' + new Date().toISOString().slice(0, 10) + '.csv'); audit('export_activity', 'today', { rows: rows.length });
+  };
   const pns = $('#pns'); if (pns) pns.onclick = async () => { const v = $('#pn').value.trim(); try { await rpc('lp_admin_set_setting', { p_key: 'panel_notice', p_value: v }); audit('set_setting', 'panel_notice', { value: v }); $('#pnm').innerHTML = `<span class="okmsg">${v ? t('Shown in the panels.', 'Se ve en los paneles.') : t('Notice removed.', 'Aviso quitado.')}</span>`; } catch (e) { $('#pnm').innerHTML = `<span class="errmsg">${esc(e.message)}</span>`; } };
   const mr = $('#mrep'); if (mr) mr.onclick = () => monthReport({ b, fm, gw, sv, sat, fr });
   if (orgs.length) { $('#sim-o').onchange = sim; $('#sim-n').oninput = sim; sim(); } else $('#sim-r').innerHTML = `<p class="mut">${t('No companies yet.', 'Aún no hay empresas.')}</p>`;
