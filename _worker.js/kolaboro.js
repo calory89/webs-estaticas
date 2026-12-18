@@ -1074,11 +1074,17 @@ const sig = new Uint8Array(await crypto.subtle.sign(k._alg || { name: $q.dV }, k
 let b = ''; sig.forEach(x => { b += String.fromCharCode(x); }); return btoa(b);
 }
 let OPEN_MEMO = { t: 0, v: null }, OPEN_P = null;
+// p64 (18 Dec 2026): the dataset is one of this deployment's own files. It is read from the assets (no request over the network, no
+// 480 KB download) and the parsed copy is kept for the life of the isolate, because a deployment's files never change. Before, it was
+// fetched from the public address and parsed again every 60 seconds (12.5 MB of JSON plus its SHA-256), and the home page waited for
+// that on every cold start. The public address stays as the fallback, with the old 60 seconds. Same text, so same SHA-256 and length.
 async function openLoad() {
-if (OPEN_MEMO.v && Date.now() - OPEN_MEMO.t < 60000) return OPEN_MEMO.v;
-OPEN_P = OPEN_P || (async () => { let r; for (let i = 0; i < 2; i++) { r = await fetch($t.k26, { cf: { cacheTtl: 600, cacheEverything: true } }); if (r.ok) break; } if (!r.ok) throw new Error('open ' + r.status);
+if (OPEN_MEMO.v && (OPEN_MEMO.a || Date.now() - OPEN_MEMO.t < 60000)) return OPEN_MEMO.v;
+OPEN_P = OPEN_P || (async () => { let r = null, a = false; const E = globalThis.__kbEnv;
+if (E && E.ASSETS) { try { const x = await E.ASSETS.fetch(new Request('https://kolaboro.com/_s/kolaboro.com/data/bali-cases.json')); if (x.ok && !/html/i.test(x.headers.get('content-type') || '')) { r = x; a = true; } else { try { x.body && x.body.cancel(); } catch (e) {} } } catch (e) { r = null; } }
+if (!r) for (let i = 0; i < 2; i++) { r = await fetch($t.k26, { cf: { cacheTtl: 600, cacheEverything: true } }); if (r.ok) break; } if (!r.ok) throw new Error('open ' + r.status);
 const txt = await r.text(), v = { d: JSON.parse(txt), sha: await sha(txt), bytes: txt.length };
-OPEN_MEMO = { t: Date.now(), v }; return v; })().finally(() => { OPEN_P = null; });
+OPEN_MEMO = { t: Date.now(), v, a }; return v; })().finally(() => { OPEN_P = null; });
 try { return await OPEN_P; } catch (e) { if (OPEN_MEMO.v) return OPEN_MEMO.v; throw e; }
 }
 async function openData() { return (await openLoad()).d; }
@@ -1149,6 +1155,8 @@ const xesc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace
 export async function open(req, u, env) {
 const path = u.pathname.replace(/\/+$/, '');
 if (req.method === $q.cM) return cors(new Response(null, { status: 204 }));
+// p64: the open API is read-only. Any other method gets 405 with Allow (before: POST, PUT and DELETE answered 200 with the GET body)
+if (req.method !== 'GET' && req.method !== 'HEAD') return cors(new Response(JSON.stringify({ error: 'method_not_allowed', allow: 'GET, HEAD, OPTIONS' }), { status: 405, headers: { 'content-type': 'application/json; charset=utf-8', allow: 'GET, HEAD, OPTIONS', 'cache-control': 'no-store' } }));
 if (path === $q.fk || path === $q.fl) return openResp(OPEN_DOC);
 if (path === $q.fm) return openResp(openapiSpec());
 let L; try { L = await openLoad(); } catch (e) { return openResp({ error: $q.fn }, null, 30); }

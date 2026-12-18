@@ -49,6 +49,12 @@ fi
 if [ -f "$top/_s/kolaboro.com/open/alternates-check.py" ]; then
   (cd "$top" && timeout 300 python3 _s/kolaboro.com/open/alternates-check.py . --live | tail -n 12) || echo "kolaboro push check: FAILED canonical/hreflang check (see above): fix it before the next push"
 fi
+# 7. market slices (p64, 18 Dec 2026): /m/<market>/ reads /data/m/<market>.json (1 to 105 KB). When bali-cases.json is changed by hand and
+#    the slices are not rebuilt, every market page falls back to the whole dataset (12.5 MB) in the visitor's browser: that went
+#    unnoticed from 4 to 18 Dec 2026. Reports only; the fix is one command.
+if [ -f "$top/_s/kolaboro.com/open/market-slices.py" ] && [ -f "$top/_s/kolaboro.com/data/bali-cases.json" ]; then
+  (cd "$top" && timeout 120 python3 _s/kolaboro.com/open/market-slices.py --check >/dev/null 2>&1) || echo "kolaboro push check: WARNING market slices are behind bali-cases.json. Run: python3 _s/kolaboro.com/open/market-slices.py  and commit data/m/"
+fi
 if [ "$code" = 0 ]; then echo "kolaboro push check: bundle OK (exit=0). After the deploy see https://kolaboro.com/status/#keypages"
 else echo "kolaboro push check: BUNDLE FAILED (exit=$code). The push goes ahead (report only); fix it now: a broken bundle breaks every site on this branch."; fi
 log="$(git rev-parse --git-common-dir)/kolaboro-push-checks.log"

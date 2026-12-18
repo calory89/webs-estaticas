@@ -1270,3 +1270,15 @@ html.kp59 .totop{display:none!important}
 .kbuy-f{margin-top:14px;padding-top:14px;border-top:1px solid var(--k-line)}.kbuy-fh{font-size:.95rem}
 .kbuy-in{display:flex;flex-wrap:wrap;gap:8px}.kbuy-in input{flex:1 1 220px;min-height:46px;padding:10px 12px;border:1px solid var(--k-line-2);border-radius:10px;font:inherit;background:var(--k-bg,#fff);color:var(--k-ink)}
 @media print{.kbuy,.kp62-cta{display:none!important}}
+
+/* p64 (18 Dec 2026): the header is laid out once. site.js adds the search button after the first paint and used to add these two layout
+   rules with it, so the menu and the buttons moved 20 to 54 px on every page. On small screens the button's place is kept until it is there
+   (on wide screens the search field replaces it). */
+@media (min-width:901px){.nav-in>.nav-right{order:3}.nav-in>.links{margin-left:auto}}
+@media (min-width:901px) and (max-width:1020px){.nav-in{gap:14px}.links{gap:14px}}
+@media (max-width:900px){.nav-in>.nav-right::before{content:"";flex:none;width:44px;height:44px;visibility:hidden}.nav-in>.nav-right:has(.kx-sb)::before{display:none}}
+
+/* p64: the link of a heading that sits in a <summary> lives next to the summary (see p59.js), at the end of the title row */
+.kp-has-anc{position:relative}
+.kp-anc-d{position:absolute;top:10px;inset-inline-end:44px;width:32px;line-height:32px;text-align:center;margin:0;opacity:.45;border-radius:8px}
+.kp-anc-d:hover,.kp-anc-d:focus-visible{opacity:1}

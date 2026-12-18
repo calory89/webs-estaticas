@@ -151,4 +151,7 @@ if __name__ == '__main__':
            'stats': stats, 'top_developers': {'cols': ['developer', 'projects_with_both_dates', 'certificate_after_possession_date', 'median_gap_months'], 'rows': devs}, 'sha256': sha, 'count': len(out), 'source': 'Malaysia KPKT TEDUH (teduh.kpkt.gov.my)', 'by_market': {k: len(v) for k, v in M.items()},
            'by_status': dict(collections.Counter(r['st'] for r in out.values())), 's': sorted([[s, r['lm']] for s, r in out.items()])}
     json.dump(idx, open(os.path.join(SITE, 'data/rg/index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    # p64 (18 Dec 2026): what a market page needs from the index (which markets have a register list), in a file of a few bytes;
+    # /m/m-rg.js read the whole index (0.9 MB) on every market page for these two numbers
+    json.dump({'v': 1, 'updated': idx['updated'], 'source': idx.get('source'), 'count': idx.get('count'), 'by_market': idx['by_market']}, open(os.path.join(SITE, 'data/rg/markets.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     print('registry projects', len(out), idx['by_market'], idx['by_status'])

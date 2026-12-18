@@ -114,13 +114,17 @@
       '<p class="kph-m" id="' + u + 's" aria-live="polite">' + esc(t('idle')) + '</p><div class="kph" id="' + u + 'o"></div></div>';
     var F = el.querySelector('#' + u + 'f'), P = el.querySelector('#' + u + 'p'), DL = el.querySelector('#' + u + 'l'), C = el.querySelector('#' + u + 'c'), D = el.querySelector('#' + u + 'd'), S = el.querySelector('#' + u + 's'), O = el.querySelector('#' + u + 'o');
     var files = [], urls = [];
-    getPts().then(function (j) {
+    // p64 (18 Dec 2026): the list of projects and markets (about 125 KB over the wire, 7,200 <option> nodes) is asked for when the visitor
+    // goes to the project field or picks a photo, or at once when the address names a project. Before: on every load of /check/.
+    var fillP = null, fill = function () { return fillP || (fillP = getPts().then(function (j) {
       var h = '';
       Object.keys(j.markets).sort().forEach(function (m) { h += '<option value="' + esc(m + MKS) + '"></option>'; });
       j.projects.forEach(function (p) { h += '<option value="' + esc(p[1]) + ' · ' + esc(p[2]) + '"></option>'; });
       DL.innerHTML = h;
-      try { var qp = new URLSearchParams(location.search).get('project'); if (qp) { var pr = j.projects.filter(function (p) { return p[0] === qp; })[0]; if (pr) P.value = pr[1] + ' · ' + pr[2]; } } catch (e) {}
-    }).catch(function () {});
+      try { var qp = new URLSearchParams(location.search).get('project'); if (qp && !P.value) { var pr = j.projects.filter(function (p) { return p[0] === qp; })[0]; if (pr) P.value = pr[1] + ' · ' + pr[2]; } } catch (e) {}
+    }).catch(function () { fillP = null; })); };
+    var qp0 = null; try { qp0 = new URLSearchParams(location.search).get('project'); } catch (e) {}
+    if (qp0) fill(); else { ['focus', 'pointerdown', 'input'].forEach(function (ev) { P.addEventListener(ev, fill, { once: true }); }); F.addEventListener('change', fill, { once: true }); el.addEventListener('pointerenter', fill, { once: true }); }
     function target() {
       var m = String(C.value).match(/(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)/);
       if (m && Math.abs(+m[1]) <= 90 && Math.abs(+m[2]) <= 180) return Promise.resolve({ lat: +m[1], lng: +m[2], label: t('typed'), exact: true });

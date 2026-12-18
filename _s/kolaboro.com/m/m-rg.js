@@ -5,7 +5,8 @@
   function run() {
     if (done) return; var h = document.getElementById('mk-h1'), b = document.getElementById('mk-body'); if (!h || !b || !b.firstChild) return;
     var m = /^Off-plan in (.+)$/.exec((h.textContent || '').trim()); if (!m) return; done = true;
-    fetch('/data/rg/index.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (I) {
+    // p64: /data/rg/markets.json holds the counts by market and the source (a few bytes); the whole index (0.9 MB) only if it is missing
+    fetch('/data/rg/markets.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (I) { return I && I.by_market ? I : fetch('/data/rg/index.json').then(function (r) { return r.ok ? r.json() : null; }); }).then(function (I) {
       if (!I || !I.by_market) return; var mk = null;
       Object.keys(I.by_market).forEach(function (k) { if (slug(k) === slug(m[1])) mk = k; }); if (!mk) return;
       var s = document.createElement('section'); s.className = 'mk-sec';

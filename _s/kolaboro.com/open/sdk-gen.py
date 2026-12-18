@@ -15,7 +15,7 @@ now = lambda: datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0
 S = lambda d: {'type': 'string', 'description': d}
 # operationId, path, summary, parameters [(name, in, schema, required, description)], example arguments
 OPS = [
- ('listProjects', '/api/v1/projects', 'Every named project with its key facts (stable slug and id).', [], {}),
+ ('listProjects', '/api/v1/projects', 'Every named project with its key facts (stable slug and id). Optional: market, country, limit, offset.', [('market', 'query', S('Only projects of this market, as written in the list (not case-sensitive), e.g. Bali'), False), ('country', 'query', S('Only projects of this country, e.g. Indonesia'), False), ('limit', 'query', {'type': 'integer', 'minimum': 1, 'maximum': 1000, 'description': 'Page size. With market, country, limit or offset the answer also carries total, offset, limit and next'}, False), ('offset', 'query', {'type': 'integer', 'minimum': 0, 'description': 'Projects to skip (use the next address of the previous page)'}, False)], {'market': 'Bali', 'limit': '50'}),   # p64 (18 Dec 2026): the clients in /sdk/v1 still take no arguments here until the next `sdk-gen.py gen`
  ('getProject', '/api/v1/projects/{slug}', 'One named project: facts, sources, checks, dates.', [('slug', 'path', S('Page slug, e.g. amani-melasti'), True)], {'slug': 'amani-melasti'}),
  ('getCertificate', '/api/v1/projects/{slug}/certificate', 'Verification certificate: canonical facts, their SHA-256 and the Ed25519 signature.', [('slug', 'path', S('Page slug'), True)], {'slug': 'amani-melasti'}),
  ('listDevelopers', '/api/v1/developers', 'Every developer with its projects.', [], {}),

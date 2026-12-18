@@ -229,7 +229,7 @@ function kbHeaders(r, u) {
     .on('style[id]', { element(e) { const id = e.getAttribute('id'); if (styleIds.has(id)) e.remove(); else styleIds.add(id); } })   // n19f: a style block repeated with the same id (36 static pages, sections that each carry their CSS) is kept once
     .on('link[rel="stylesheet"]', { element(e) { const hf = e.getAttribute('href') || ''; if (/^\/k\/site\.css/.test(hf)) { const sp = e.hasAttribute('data-kp') && KB_SITEP_FROM === KB_SITE_CSS_V; e.removeAttribute('data-kp'); e.setAttribute('href', sp ? '/k/site-p.css?v=' + KB_SITEP_V : '/k/site.css?v=' + KB_SITE_CSS_V); }   // n21e: one version for the 235 pages that hard-code an older ?v=
       if (!ds && /^\/k\/(site|app)\.css/.test(hf)) { e.after(/^\/k\/site\.css/.test(hf) ? DSLS : DSL, { html: true }); ds = true; } } })
-    .on('body', { element(e) { if (!priv && !embed && r.status === 200) e.append('<script nonce="' + nonce + '" src="/k/p59.js?v=3" defer></script><script nonce="' + nonce + '" src="/k/p60.js?v=3" defer></script><script nonce="' + nonce + '" src="/k/p61.js?v=2" defer></script>', { html: true });   /* p59: site-wide features */ if (KB_CITE29.test(u.pathname)) e.append('<script nonce="' + nonce + '" src="/k/cite29.js?v=3" defer></script>', { html: true }); } })   // n29e: "Cite" buttons on report figures (item 74)
+    .on('body', { element(e) { if (!priv && !embed && r.status === 200) e.append('<script nonce="' + nonce + '" src="/k/p59.js?v=4" defer></script><script nonce="' + nonce + '" src="/k/p60.js?v=3" defer></script><script nonce="' + nonce + '" src="/k/p61.js?v=2" defer></script>', { html: true });   /* p59: site-wide features */ if (KB_CITE29.test(u.pathname)) e.append('<script nonce="' + nonce + '" src="/k/cite29.js?v=3" defer></script>', { html: true }); } })   // n29e: "Cite" buttons on report figures (item 74)
     .on('head', { element(e) { e.prepend('<script nonce="' + nonce + '">' + KB_LATE + '</script>', { html: true }); e.onEndTag(t => { if (ogT && !ogL) { t.before('<meta property="og:locale" content="' + OGL + '">', { html: true }); ogL = true; } if (!ds) { t.before(DSL, { html: true }); ds = true; } if (!ga) { t.before('<script nonce="' + nonce + '">' + KB_GA_JS + '</script>', { html: true }); ga = true; } if (KB_SPEC_OK(u.pathname)) t.before(KB_SPEC.replace('{N}', nonce), { html: true }); if (n33F && !(fJ && fA)) t.before(n33.feedLinks(u.pathname, fJ, fA), { html: true }); if (n33) { const dl = n33.dataLd(u.pathname); if (dl) t.before(dl, { html: true }); } }); } }).transform(out);
 }
 // n21e (11 Nov 2026): Russian number agreement. Templates in about 20 modules say "{k} проектов"; after 2, 3, 4 (22, 33...) Russian
@@ -268,8 +268,8 @@ let KB_CSP_SCRIPTS = true;   // n21e: strict script policy enforced site-wide; f
 const KB_GA = 'G-FJKJE77K4V';
 const KB_GA_JS = '(window.kbLate||function(f){addEventListener("load",function(){setTimeout(f,1500)})})(function(){var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id=' + KB_GA + '";document.head.appendChild(s)});' +
   "window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','" + KB_GA + "');";
-const KB_DS_V = 'p62a1';   // bump with ds.css (scratchpad d12a/dsv.sh does it)
-const KB_DSS_V = 'p62a1';   // the ds.css version /k/ds-site.css was generated from; when it differs from KB_DS_V every page gets plain ds.css
+const KB_DS_V = 'p64a';   // bump with ds.css (scratchpad d12a/dsv.sh does it)
+const KB_DSS_V = 'p64a';   // the ds.css version /k/ds-site.css was generated from; when it differs from KB_DS_V every page gets plain ds.css
 // kolaboro.com mobile speed (b9c, 6 Nov 2026): third-party tags wait for the first interaction (tap, key, scroll, mouse move)
 // or 8 s after load, whichever comes first. window.kbLate(fn) queues work for that moment (the static pages load gtag through it);
 // Cloudflare Zaraz (Clarity) is held the same way by deferring its zaraz.init call. Events queued before that are kept.
@@ -443,7 +443,9 @@ async function rhMedia(req, u) {
 // n26i (batch 26): home page and hubs carry links to the project pages the fewest other project pages link to (kbx_named.js)
 async function llInject(req, u, env, ctx, r) {
   if (req.method !== 'GET' || !r || r.status !== 200 || u.search || !LLP.test(u.pathname) || !/text\/html/.test(r.headers.get('content-type') || '')) return r;
-  try { if (!knm) knm = await import('./kbx_named.js'); const lg = LLP.exec(u.pathname)[1] || 'en'; let lb = knm.leastReady(env, ctx, lg);
+  try { if (!knm) knm = await import('./kbx_named.js'); const lg = LLP.exec(u.pathname)[1] || 'en';
+    if (req.headers.get('x-kb-ot') === kbOt()) { try { await Promise.race([knm.data(env), new Promise(r => setTimeout(r, 8000))]); } catch (e) {} }   // p64: a background rebuild waits for the project index, so the kept copy carries the block
+    let lb = knm.leastReady(env, ctx, lg);
     try { if (!kg27) kg27 = await import('./kbx_g27.js'); lb = kg27.topReady(env, ctx, lg, u.pathname) + lb; } catch (e) {}   // n27g (batch 27): links to the 300 most searched projects
     if (lb) return new HTMLRewriter().on('main', { element(e) { e.append(lb, { html: true }); } }).transform(r); } catch (e) {}
   return r;
@@ -479,7 +481,10 @@ async function kbSafe(req, u, r) {
   return new Response(t, { status: 200, headers: h });
 }
 // n40 d10: finished-page edge copies (see _notes): served at once, rebuilt in the background when stale (x-kb-ot)
-const KB_FIN = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:m\/[^/.]{2,60}|projects\/[a-z0-9-]{1,90}|developers\/[a-z0-9-]{2,90})\/$/; let KB_OT = null; const kbOt = () => KB_OT || (KB_OT = crypto.randomUUID());
+// p64 (18 Dec 2026): + the home pages (1.7-4 s of worker time on every request until today), the hubs, the place landing pages, the guides,
+// the fixed pages below and the register pages in Bahasa Melayu. Each was rendered for two very different visitors and with tracking
+// parameters and came out the same. /book/ (the request form) and /check/ (its page changes with utm_source) stay out on purpose.
+const KB_FIN = /^\/(?:(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:(?:m\/[^/.]{2,60}|projects\/[a-z0-9-]{1,90}|developers\/[a-z0-9-]{2,90}|countries\/[a-z0-9-]{2,60}|guides\/[a-z0-9-]{2,60}|areas(?:\/[a-z0-9-]{2,60}\/[a-z0-9-]{2,80})?|rankings(?:\/transparency)?|compare\/registers|projects|developers|m|map|changelog|numbers|data|registers|handover|new|pricing|bali|dubai|phuket|tulum|algarve|lombok|how-we-score|database|about|faq|security|glossary|tools)\/)?|ms\/projects\/[a-z0-9-]{1,90}\/)$/; let KB_OT = null; const kbOt = () => KB_OT || (KB_OT = crypto.randomUUID());
 const KB_DVF = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?developers\/[a-z0-9-]{2,90}\/$/, KB_UAB = /bot|crawl|spider|GPT|Claude|anthropic|Perplexity|Bytespider|meta-extern|cohere|Mistral|Diffbot/i;
 const kbFinKey = u => new Request('https://kolaboro.com/__edge/fin1' + u.pathname);
 // n40 k56: a kept copy carries the head script of the deployment that built it; the current one replaces it when served, so a change to it (the consent gate) reaches every copy at once
@@ -487,10 +492,15 @@ const kbLateFix = t => { const a = t.indexOf('(function(w,d){var q=[]'); if (a <
 let ksl = null; const KB_SLZ = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?projects\/[a-z0-9-]{1,90}\/(space\/)?$/;   // n40 k51 (kbx_satlz.js)
 const kbSlz = async (req, u, env, r) => { if (!r || r.status !== 200 || req.method !== 'GET' || !KB_SLZ.test(u.pathname) || req.headers.get('x-kb-sat') === kbOt()) return r; try { if (!ksl) ksl = await import('./kbx_satlz.js'); return await ksl.strip(r, u, kbNonce(r), env); } catch (e) { return r; } };
 async function kbFinGet(req, u, env, ctx, self) {
-  if (req.method !== 'GET' || !kbClean(u) || typeof caches === 'undefined' || !KB_FIN.test(u.pathname) || KB_BOT_UA.test(req.headers.get('user-agent') || '') || req.headers.get('x-kb-ot') === kbOt()) return null;
-  const hit = await caches.default.match(kbFinKey(u)); if (!hit) return null;
+  if (req.method !== 'GET' || !kbClean(u) || typeof caches === 'undefined' || !KB_FIN.test(u.pathname) || KB_BOT_UA.test(req.headers.get('user-agent') || '') || req.headers.get('x-kb-ot') === kbOt() || req.headers.get('x-kb-fresh')) return null;
+  // p64: (a) rebuilds ask for the address without tracking parameters (a page asked with ?utm_... is never kept, so a copy that only
+  // such visits reach stayed stale until it expired); (b) a miss on an address with tracking parameters builds the clean page in the
+  // background, so the next visit from an ad or a newsletter gets the copy; (c) a rebuild that answers 301, 404 or 410 removes the copy
+  // (a page that was taken away kept being served for up to a day)
+  const hit = await caches.default.match(kbFinKey(u)), build = () => { KB_EDGE_BUSY.add('fin' + u.pathname); const h0 = new Headers(req.headers); h0.set('x-kb-ot', kbOt()); h0.delete('if-none-match'); h0.delete('if-modified-since'); ctx.waitUntil(kbLater().then(() => self.fetch(new Request(u.origin + u.pathname, { headers: h0 }), env, ctx)).then(async r => { if (r && r.status !== 200 && r.status !== 304 && r.status < 500) { try { await caches.default.delete(kbFinKey(u)); } catch (e) {} } return r && r.body && r.body.cancel && r.body.cancel(); }).catch(() => {}).then(() => { KB_EDGE_BUSY.delete('fin' + u.pathname); })); };
+  if (!hit) { if (u.search && ctx && ctx.waitUntil && !KB_EDGE_BUSY.has('fin' + u.pathname)) build(); return null; }
   const sha = String((env && env.CF_PAGES_COMMIT_SHA) || ''), age = Date.now() - (+hit.headers.get('x-built') || 0), stale = age > 900e3 || (!!sha && hit.headers.get('x-sha') !== sha);
-  const bg = () => { if (stale && ctx && ctx.waitUntil && !KB_EDGE_BUSY.has('fin' + u.pathname)) { KB_EDGE_BUSY.add('fin' + u.pathname); const h0 = new Headers(req.headers); h0.set('x-kb-ot', kbOt()); ctx.waitUntil(kbLater().then(() => self.fetch(new Request(req.url, { headers: h0 }), env, ctx)).then(r => r && r.body && r.body.cancel && r.body.cancel()).catch(() => {}).then(() => { KB_EDGE_BUSY.delete('fin' + u.pathname); })); } };
+  const bg = () => { if (stale && ctx && ctx.waitUntil && !KB_EDGE_BUSY.has('fin' + u.pathname)) build(); };
   const h = new Headers(hit.headers), old = ((h.get('content-security-policy') || '') + ' ' + (h.get('content-security-policy-report-only') || '')).match(/'nonce-([A-Za-z0-9+/=]{8,})'/);
   let t = kbLateFix(await hit.text());
   if (old) { const nw = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16)))); t = t.split(old[1]).join(nw); for (const k of ['content-security-policy', 'content-security-policy-report-only']) if (h.has(k)) h.set(k, h.get(k).split(old[1]).join(nw)); }
@@ -500,7 +510,8 @@ async function kbFinGet(req, u, env, ctx, self) {
 async function kbFinPut(req, u, env, ctx, r) {
   if (req.method !== 'GET' || !r || r.status !== 200 || !kbClean(u) || u.search || typeof caches === 'undefined' || !KB_FIN.test(u.pathname) || KB_BOT_UA.test(req.headers.get('user-agent') || '') || r.headers.has('set-cookie') || r.headers.get('x-edge-cache') === 'stale' || !/text\/html/.test(r.headers.get('content-type') || '') || kbStrBad()) return r;
   const t = await r.text(), h = new Headers(r.headers); h.delete('content-length'); if (KB_UNDEF.test(t)) return new Response(t, { status: 200, headers: h });
-  const hc = new Headers(h); hc.set('x-built', String(Date.now())); hc.set('x-sha', String((env && env.CF_PAGES_COMMIT_SHA) || '')); hc.set('x-cc', h.get('cache-control') || 'no-cache'); hc.set('cache-control', 'public, max-age=86400'); hc.delete('server-timing');
+  const part = LLP.test(u.pathname) && t.indexOf('kll-l') < 0;   // p64: built before the project index was in memory (no least-linked block): kept, and rebuilt at the next visit
+  const hc = new Headers(h); hc.set('x-built', String(Date.now() - (part ? 880e3 : 0))); hc.set('x-sha', String((env && env.CF_PAGES_COMMIT_SHA) || '')); hc.set('x-cc', h.get('cache-control') || 'no-cache'); hc.set('cache-control', 'public, max-age=86400'); hc.delete('server-timing');
   const put = caches.default.put(kbFinKey(u), new Response(t, { headers: hc })).catch(() => {}); if (ctx && ctx.waitUntil) ctx.waitUntil(put); else await put;
   return new Response(t, { status: 200, headers: h });
 }
@@ -530,7 +541,8 @@ async function kbEdge(req, u, env, ctx, make) {
   } catch (e) {}
   return keep(await make());
 }
-let kTick = null, kbots = null, kg27 = null;
+const KB_NOSTR = /^\/(?:k\/[A-Za-z0-9._\/-]+\.(?:css|woff2|png|jpe?g|webp|avif|gif|svg|ico)|favicon\.(?:ico|svg)|apple-touch-icon(?:-precomposed)?\.png)$/;   // p64: files that never need the string tables
+let kTick = null, kbots = null, kg27 = null, kp64 = null; const KB_SMR = new Map();   // p64: last refresh request per sitemap (time, status)
 // n40 k63: a kolaboro.com page whose build throws anywhere in the handler gets the last edge copy of the page (x-kb-cache: stale-error)
 // or the short 503 retry notice (Retry-After, no-store), never the platform error page (1101). Other sites go straight to fetch1.
 const KBG_PG = /^\/(api|mcp|__)|\.(?!html$)[a-z0-9]+$/;
@@ -570,7 +582,9 @@ export default {
     // 4-dic-2026 (Carlos): Eco Beach City is the only brand. Every luxurybeachresidence.com URL -> ecobeachcity.com (301).
     { let h = ''; try { h = new URL(req.url).hostname; } catch (e) {}
       if (/(^|\.)luxurybeachresidence\.com$/.test(h)) { const u = new URL(req.url); return new Response(null, { status: 301, headers: { location: /^\/dossier/i.test(u.pathname) ? 'https://ecobeachcity.com/dossier/EcoBeachCity-Phase2-Dossier.pdf?v=16' : 'https://ecobeachcity.com/' + u.search, 'cache-control': 'public, max-age=3600' } }); } }
-    return harden(await this._fetch(req, env, ctx), new URL(req.url).pathname); },
+    const r0 = harden(await this._fetch(req, env, ctx), new URL(req.url).pathname);
+    try { if (kp64 && new URL(req.url).hostname === 'kolaboro.com') return kp64.gz(req, r0); } catch (e) {}   // p64: gzip for CSV, Atom and iCalendar, the last step on purpose (see kbx_p64.js)
+    return r0; },
   async _fetch(req, env, ctx) {
     let u = null; try { u = new URL(req.url); } catch (e) {}
     // kb-fx-raw (18 Dec 2026): the fixed test pages of the AI evaluation (/open/evals/fixtures/<name>) are served exactly as the files
@@ -581,11 +595,19 @@ export default {
         if (a.status === 200 && /text\/html/.test(a.headers.get('content-type') || '')) return new Response(req.method === 'HEAD' ? null : a.body, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache', 'x-robots-tag': 'noindex, follow' } });
       } catch (e) {}
     }
-    if (!u || req.method !== 'GET' || !/^(www\.)?kolaboro\.com$/.test(u.hostname) || KBG_PG.test(u.pathname)) return this.fetch1(req, env, ctx);
-    try { return await this.fetch1(req, env, ctx); } catch (e) { return kbgBusy(u, env, 'error', e); }
+    // p64 (18 Dec 2026): kept public answers (open API, llms files, feeds, map data) are served before anything is loaded; after the page
+    // is built the answer is kept, a missing asset gets a short 404 and Server-Timing gets the isolate age (kbx_p64.js)
+    const kbh = !!u && u.hostname === 'kolaboro.com';
+    if (kbh) { try { if (!kp64) kp64 = await import('./kbx_p64.js'); const e = await kp64.early(req, u, env, ctx, this, kbOt()); if (e) return e; } catch (e) {} }
+    let r;
+    if (!u || req.method !== 'GET' || !/^(www\.)?kolaboro\.com$/.test(u.hostname) || KBG_PG.test(u.pathname)) r = await this.fetch1(req, env, ctx);
+    else { try { r = await this.fetch1(req, env, ctx); } catch (e) { r = await kbgBusy(u, env, 'error', e); } }
+    if (kbh && kp64) { try { r = await kp64.late(req, u, env, ctx, r, kbOt()); } catch (e) {} }
+    return r;
   },
   async fetch1(req, env, ctx) {
     const t0 = Date.now();   // n31t (batch 31, item 258)
+    if (env && env.ASSETS) globalThis.__kbEnv = env;   // p64: the open data loader (kolaboro.js openLoad) reads the dataset from the assets
     if (env && env.ASSETS && !env.__kbA) { const A = env.ASSETS; try { env.ASSETS = { async fetch(q, i) { if (!(q instanceof Request)) q = new Request(q, i); if (q.method !== 'GET' && q.method !== 'HEAD') return A.fetch(q); let x; for (let n = 0; n < 3; n++) { try { x = await A.fetch(q.clone()); if (x.status < 500) return x; } catch (e) { if (n > 1) throw e; } await new Promise(s => setTimeout(s, 40 * n + 40)); } return x; } }; env.__kbA = 1; } catch (e) {} }   // n40 k21: a static file read that fails under load (5xx or throw) is tried twice more: worker time to response headers, sent as Server-Timing on kolaboro.com HTML
     if (KB_CSSBR_ON && /^\/k\/(?:site|site-p|ds-site|ds)\.css$/.test(new URL(req.url).pathname) && /^(www\.)?kolaboro\.com$/.test(new URL(req.url).hostname) && (KB_CSSBR_ON === 2 || req.headers.get('x-kolaboro-br-test') === '1')) { try { if (!kcbr) kcbr = await import('./kbx_cssbr.js'); const r = await kcbr.serve(req, new URL(req.url), env); if (r) return r; } catch (e) {} }   // n40 d12: KB_CSSBR_ON 2 on, 1 test header, 0 off
     // n31t (batch 31, item 273): maintenance mode. Off unless the environment setting KB_MAINT is "1": then every kolaboro.com page
@@ -593,7 +615,13 @@ export default {
     if (env && env.KB_MAINT === '1' && (req.method === 'GET' || req.method === 'HEAD') && /^(www\.)?kolaboro\.com$/.test(new URL(req.url).hostname)) {
       try { if (!kn31t) kn31t = await import('./kbx_n31t.js'); const u0 = new URL(req.url); if (!kn31t.MAINT_SKIP.test(u0.pathname)) return await kn31t.maintPage(u0, env); } catch (e) {}
     }
-    { const u0 = new URL(req.url); if (req.method === 'GET' && KB_DVF.test(u0.pathname) && /^(www\.)?kolaboro\.com$/.test(u0.hostname) && req.headers.get('x-kb-ot') !== kbOt() && !KB_UAB.test(req.headers.get('user-agent') || '')) { try { const fh = await kbFinGet(req, u0, env, ctx, this); if (fh) { if (ctx && ctx.waitUntil) ctx.waitUntil(kbStrings(env).then(async () => { if (!k27a) k27a = await import('./kbx_n27a.js'); k27a.count(req, u0, ctx); }).catch(() => {})); fh.headers.set('server-timing', 'fin;dur=' + (Date.now() - t0) + ';desc="finished copy"'); return fh; } } catch (e) {} } }   // n40 k53: a developer page's finished copy is served before the string tables load (a cold isolate spent 0.25 to 2 s on them first); the view is counted after
+    // p64 (18 Dec 2026): the same for every family with a finished copy (home pages, hubs, project, market and place pages), and for HEAD
+    { const u0 = new URL(req.url), hd = req.method === 'HEAD'; if ((req.method === 'GET' || hd) && KB_FIN.test(u0.pathname) && u0.hostname === 'kolaboro.com' && req.headers.get('x-kb-ot') !== kbOt() && req.headers.get('user-agent') && !req.headers.get('x-kb-fresh') && !KB_UAB.test(req.headers.get('user-agent') || '') && !kbAslug(req)) { try { const fh = await kbFinGet(hd ? new Request(req.url, { headers: req.headers }) : req, u0, env, ctx, this); if (fh) { if (!hd && ctx && ctx.waitUntil) ctx.waitUntil(new Promise(r => setTimeout(r, kStr && kStr.isReady() ? 0 : 1500)).then(() => kbStrings(env)).then(async () => { if (!k27a) k27a = await import('./kbx_n27a.js'); k27a.count(req, u0, ctx); }).catch(() => {}));   /* p64: on a cold worker the tables (5.5 MB to parse) load 1.5 s later, after the page's style sheets and fonts were served */ fh.headers.set('server-timing', 'fin;dur=' + (Date.now() - t0) + ';desc="finished copy"'); if (hd) { try { fh.body && fh.body.cancel(); } catch (e) {} return new Response(null, { status: 200, headers: fh.headers }); } return fh; } } catch (e) {} } }   // n40 k53: a developer page's finished copy is served before the string tables load (a cold isolate spent 0.25 to 2 s on them first); the view is counted after
+    // p64 (18 Dec 2026): a style sheet, font or image that is a file of the deployment does not wait for the string tables. On a cold
+    // worker /k/site.css took 1.8 s and held the first paint, while the page itself now comes from its finished copy. The file is
+    // looked up first (HEAD); anything else, a missing file included, waits for the tables as before.
+    let kbNoStr = false; if (req.method === 'GET' && new URL(req.url).hostname === 'kolaboro.com' && KB_NOSTR.test(new URL(req.url).pathname) && !(kStr && kStr.isReady()) && env && env.ASSETS) { try { const a0 = await env.ASSETS.fetch(new Request(new URL('/_s/kolaboro.com' + new URL(req.url).pathname, req.url), { method: 'HEAD' })); kbNoStr = a0.status === 200 && !/text\/html/.test(a0.headers.get('content-type') || ''); try { a0.body && a0.body.cancel(); } catch (e) {} } catch (e) { kbNoStr = false; } }
+    if (kbNoStr) { globalThis.__kbNs = (globalThis.__kbNs || 0) + 1; if (ctx && ctx.waitUntil) ctx.waitUntil(new Promise(r => setTimeout(r, 1500)).then(() => kbStrings(env)).catch(() => {})); } else
     if (/^(www\.)?kolaboro\.com$/.test(new URL(req.url).hostname)) await kbStrings(env);   // n32w: string tables first (see kbStrings)
     if (kn33a && /^(www\.)?kolaboro\.com$/.test(new URL(req.url).hostname)) { try { await kn33a.prep(env, new URL(req.url)); } catch (e) {} }   // n33a (item 79): data card for the /data/ Dataset node
     { const u0 = new URL(req.url); if (/^(www\.)?kolaboro\.com$/.test(u0.hostname) && (KB_SLZ.exec(u0.pathname) || [])[1]) { try { if (!ksl) ksl = await import('./kbx_satlz.js'); const p = await ksl.part(req, u0, env, ctx, this, kbOt(), kbFinKey); if (p) return p; } catch (e) {} } }
@@ -1118,9 +1146,14 @@ export default {
       // n38 d5: the rankings hubs and lists (most-delayed Dubai 5.3 s cold) and /new/ (4.7 s) use the same edge copy
       const kck = kbClean(u) && typeof caches !== 'undefined' && /^\/(?:countries\/(?:[a-z0-9-]{2,60}\/(?:[a-z-]{3,30}\/)?)?|rankings\/(?:(?:most-delayed|changed-promises)\/(?:[a-z0-9-]{2,60}\/)?)?|new\/|sitemap_index\.xml|sitemaps\/[a-z0-9-]{2,30}\.xml)$/.test(u.pathname) ? new Request('https://kolaboro.com/__seoc/v1' + u.pathname) : null;
       const ksha = String((env && env.CF_PAGES_COMMIT_SHA) || '');   // n39 t3: a copy built by an older deployment is rebuilt at once in the background
-      const keep = async (r0) => { if (!r0 || r0.status !== 200 || !/text\/html|xml/.test(r0.headers.get('content-type') || '')) return r0; const t = await r0.text(), h = new Headers(r0.headers); h.delete('content-length'); h.set('x-built', String(Date.now())); h.set('x-sha', ksha); h.set('cache-control', 'public, max-age=86400'); try { if (!kbStrBad() && !KB_UNDEF.test(t)) await caches.default.put(kck, new Response(t, { headers: h })); } catch (e) {} const h2 = new Headers(r0.headers); h2.delete('content-length'); return new Response(t, { status: 200, headers: h2 }); };
+      // p64 (18 Dec 2026): sitemaps. Measured: /sitemap_index.xml 6-12 s on most requests, because a copy older than 2 hours was rebuilt
+      // inside the request (k14) and every push to the branch (about 60 sites share it) made the copies old. A sitemap changes when the
+      // data does, not with a deployment: its copy is fresh for 1 hour, then served at once for up to 7 days while a separate request
+      // rebuilds it (a request of its own gets its own time and memory; the old background task in the same worker never finished).
+      const ksm = /^\/(?:sitemap_index\.xml|sitemaps\/)/.test(u.pathname);
+      const keep = async (r0) => { if (!r0 || r0.status !== 200 || !/text\/html|xml/.test(r0.headers.get('content-type') || '')) return r0; const t = await r0.text(), h = new Headers(r0.headers); h.delete('content-length'); h.set('x-built', String(Date.now())); h.set('x-sha', ksha); h.set('cache-control', ksm ? 'public, max-age=604800' : 'public, max-age=86400'); try { if (!kbStrBad() && !KB_UNDEF.test(t)) await caches.default.put(kck, new Response(t, { headers: h })); } catch (e) {} const h2 = new Headers(r0.headers); h2.delete('content-length'); return new Response(t, { status: 200, headers: h2 }); };
       let r = null, sbg = null;
-      if (kck) { try { const hit = await caches.default.match(kck); if (hit) { const age = Date.now() - (+hit.headers.get('x-built') || 0), old = age > 900e3 || (!!ksha && hit.headers.get('x-sha') !== ksha); if (age > 7200e3 || (old && req.headers.get('x-kb-fresh'))) throw 0;   /* n40 k39: the translated country builder never reads an English copy of an older deployment */   /* n40 k14: background rebuilds of the sitemaps never landed (copies hours old): past 2 hours the copy is rebuilt in the request */ if (old && ctx && ctx.waitUntil && !KB_EDGE_BUSY.has('s' + u.pathname)) sbg = () => { KB_EDGE_BUSY.add('s' + u.pathname); ctx.waitUntil(kbLater().then(make).then(keep).catch(() => {}).then(() => { KB_EDGE_BUSY.delete('s' + u.pathname); })); }; const h = new Headers(hit.headers); h.delete('x-built'); h.delete('x-sha'); h.set('x-seo-cache', old ? 'stale' : 'hit'); h.set('cache-control', old ? 'public, max-age=300' : 'public, max-age=3600');   /* n40 k14: the stored copy's 1-day max-age reached the CDN, so a stale sitemap stayed a day */ r = new Response(hit.body, { status: 200, headers: h }); } } catch (e) { r = null; } }
+      if (kck) { try { const hit = await caches.default.match(kck); if (hit) { const age = Date.now() - (+hit.headers.get('x-built') || 0), old = ksm ? age > 3600e3 : age > 900e3 || (!!ksha && hit.headers.get('x-sha') !== ksha); if (age > (ksm ? 604800e3 : 7200e3) || (old && req.headers.get('x-kb-fresh'))) throw 0;   /* n40 k39: the translated country builder never reads an English copy of an older deployment */   /* n40 k14: background rebuilds of the sitemaps never landed (copies hours old): past 2 hours the copy is rebuilt in the request */ if (old && ctx && ctx.waitUntil && !KB_EDGE_BUSY.has('s' + u.pathname) && !(ksm && KB_SMR.has(u.pathname) && Date.now() - KB_SMR.get(u.pathname).t < 600e3)) sbg = () => { KB_EDGE_BUSY.add('s' + u.pathname); if (ksm) KB_SMR.set(u.pathname, { t: Date.now(), s: 0 }); ctx.waitUntil(kbLater().then(() => !ksm ? make().then(keep) : fetch(u.origin + u.pathname, { headers: { 'x-kb-fresh': '1', 'user-agent': 'KolaboroSitemapRefresh/1.0 (+https://kolaboro.com/engineering/seo/)' } }).then(x => { KB_SMR.set(u.pathname, { t: Date.now(), s: x.status }); try { x.body && x.body.cancel(); } catch (e) {} if (x.status !== 200) return make().then(keep); })).catch(() => {}).then(() => { KB_EDGE_BUSY.delete('s' + u.pathname); })); }; const h = new Headers(hit.headers); h.delete('x-built'); h.delete('x-sha'); h.set('x-seo-cache', old ? 'stale' : 'hit'); if (ksm) { h.set('age', String(Math.round(age / 1000))); const sr = KB_SMR.get(u.pathname); if (sr && sr.s) h.set('x-seo-refresh', String(sr.s)); } h.set('cache-control', old ? 'public, max-age=300' : 'public, max-age=3600');   /* n40 k14: the stored copy's 1-day max-age reached the CDN, so a stale sitemap stayed a day */ r = new Response(hit.body, { status: 200, headers: h }); } } catch (e) { r = null; } }
       if (!r) r = kck ? await keep(await make()) : await make();
       if (sbg) { const o = /text\/html/.test(r.headers.get('content-type') || '') ? kbHeaders(r, u) : r, ot = await o.text(), oh = new Headers(o.headers); oh.delete('content-length'); sbg(); return new Response(ot, { status: o.status, headers: oh }); }   // n40 k41: a stale copy is sent in full before its rebuild starts (the rebuild's CPU stalled the stream: /new/ 1.5 s to the last byte)
       return /text\/html/.test(r.headers.get('content-type') || '') ? kbHeaders(r, u) : r;

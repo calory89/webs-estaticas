@@ -508,7 +508,7 @@ async function ogOf(env, p) {
   const k = '__og' + p, m = MEMO[k]; if (m && Date.now() - m.t < 21600000) return m.v;
   let v = null;
   if (p.endsWith('/')) try { const r = await env.ASSETS.fetch(new Request(SITE + $q.g + p + $q.mc)); if (r.ok) { const t = (await r.text()).slice(0, 12000), g = /<meta property="og:image" content="(https:\/\/kolaboro\.com\/[^"?#]+\.(?:png|jpe?g|webp))"/.exec(t); v = g ? g[1] : null; }
-    if (v) { const i = await env.ASSETS.fetch(new Request(SITE + $q.g + v.replace(SITE, ''))); if (!i.ok) v = null; }   // only images that exist
+    if (v) { let i = await env.ASSETS.fetch(new Request(SITE + $q.g + v.replace(SITE, ''), { method: 'HEAD' })); if (i.status === 405 || i.status === 501) { i = await env.ASSETS.fetch(new Request(SITE + $q.g + v.replace(SITE, ''))); try { i.body && i.body.cancel(); } catch (e) {} } if (!i.ok) v = null; }   // only images that exist; p64: asked with HEAD (before: each image, 40-70 KB, was downloaded and never read)
   } catch (e) { v = null; }
   MEMO[k] = { t: Date.now(), v }; return v;
 }
@@ -547,7 +547,54 @@ function namedUrls(B, type) {   // seoP's named pages, grouped by base URL with 
   return out;
 }
 const EXT_MAPS = ['/stories/sitemap.xml', '/rankings/transparency/sitemap.xml', '/progress/sitemap.xml', '/handover/sitemap.xml', '/weekly/sitemap.xml', '/guides/buying-off-plan/sitemap.xml', '/reports/sitemap.xml', '/m/sitemap.xml'];
+// p64 (18 Dec 2026): the register families of the sitemap (Malaysia, Florida, New York, New South Wales, the pages in Bahasa Melayu, the
+// register lists and the business pages) need nothing of the project database. Asked for one of them, the sitemap is built from its own
+// index files alone, not with the full build that every /sitemaps/<name>.xml ran before (measured on a cold worker: 631 files and 65 MB
+// read, 194 MB of memory; the worker's limit is 128 MB). `only` builds that one family, with the same gates as the full build.
+const REG_MAPS = /^(?:registry-records|florida-condos|new-york-buildings|nsw-strata-[12]|projects-registry|registry-ms|register-lists|business)$/;
+const CORE_MAPS = /^(?:pages-(?:en|es|de|fr|ru|nl|ar|zh)|countries|guides|rankings|compare|markets|(?:projects|developers)-(?:en|es|de|fr|ru|nl|ar|zh)|images|recrawl|index)$/;
+async function regMaps(env, S, only) {
+  const want = k => !only || only === k || (k === 'nsw-strata' && /^nsw-strata-[12]$/.test(only));
+  try { const RI = (await jget(env, 'rg/index.json', SITE + '/_s/kolaboro.com/data/rg/index.json', SITE + '/data/rg/index.json', 300)).v; if (RI && RI.v === 1 && Array.isArray(RI.s)) { const ms = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), ix = [{ loc: SITE + '/projects/registry/', lastmod: RI.updated }]; for (const [m, n] of Object.entries(RI.by_market || {})) for (let i = 1; i <= Math.ceil(n / 200); i++) ix.push({ loc: SITE + '/projects/registry-' + ms(m) + (i > 1 ? '-' + i : '') + '/', lastmod: RI.updated }); if (want('registry-records')) try { const g = async n => (await jget(env, 'rg/' + n, SITE + '/_s/kolaboro.com/data/rg/' + n, SITE + '/data/rg/' + n, 600)).v; const [DV, AR] = await Promise.all([g('devs.json'), g('areas.json')]); const lm = RI.updated, L = ['registry-developers', 'registry-areas', 'registry-abandoned', 'registry-risk', 'registry-search', 'registry-flags', 'registry-compare', 'registry-lad'].map(k => ({ loc: SITE + '/projects/' + k + '/', lastmod: lm }));   // p51
+  if (AR && AR.d) for (const k of Object.keys(AR.d)) L.push({ loc: SITE + '/projects/registry-area-' + k + '/', lastmod: lm });
+  if (DV && DV.d) for (const k of Object.keys(DV.d)) L.push({ loc: SITE + '/projects/registry-dev-' + k + '/', lastmod: lm });
+  S['registry-records'] = L.slice(0, 49000); } catch (e) {}
+if (want('florida-condos')) try { const FI = (await jget(env, 'fl/index.json', SITE + '/_s/kolaboro.com/data/fl/index.json', SITE + '/data/fl/index.json', 600)).v;   // p55: Florida condos
+  if (FI && FI.v === 1) { const F = [{ loc: SITE + '/projects/florida-condos/', lastmod: FI.updated }]; for (const c of FI.counties) for (let i = 1; i <= Math.ceil(c.n / 200); i++) F.push({ loc: SITE + '/projects/florida-condos-' + c.slug + (i > 1 ? '-' + i : '') + '/', lastmod: FI.updated });
+    S['florida-condos'] = F.concat(FI.s.slice(0, 49000 - F.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: FI.updated }))); } } catch (e) {}
+if (want('new-york-buildings')) try { const NI = (await jget(env, 'ny/index.json', SITE + '/_s/kolaboro.com/data/ny/index.json', SITE + '/data/ny/index.json', 600)).v;   // p55: NYC new buildings
+  if (NI && NI.v === 1) { const F = [{ loc: SITE + '/projects/new-york-buildings/', lastmod: NI.updated }]; for (const b of NI.boroughs) for (let i = 1; i <= Math.ceil(b.n / 200); i++) F.push({ loc: SITE + '/projects/new-york-buildings-' + b.slug + (i > 1 ? '-' + i : '') + '/', lastmod: NI.updated });
+    S['new-york-buildings'] = F.concat(NI.s.slice(0, 49000 - F.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: NI.updated }))); } } catch (e) {}
+if (want('nsw-strata')) try { const AI = (await jget(env, 'au/index.json', SITE + '/_s/kolaboro.com/data/au/index.json', SITE + '/data/au/index.json', 600)).v;   // p56: NSW strata, two sitemaps (50,000-URL limit)
+  if (AI && AI.v === 1) { const F = [{ loc: SITE + '/projects/sydney-strata/', lastmod: AI.updated }]; for (const g of AI.lgas) for (let i = 1; i <= Math.ceil(g.n / 200); i++) F.push({ loc: SITE + '/projects/sydney-strata-' + g.slug + (i > 1 ? '-' + i : '') + '/', lastmod: AI.updated });
+    const all = F.concat(AI.s.map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: AI.updated }))); S['nsw-strata-1'] = all.slice(0, 40000); S['nsw-strata-2'] = all.slice(40000, 80000); } } catch (e) {}
+if (want('projects-registry')) S['projects-registry'] = ix.concat(RI.s.slice(0, 49000 - ix.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: r[1] }))); } } catch (e) {}   // p50: registry project pages (kbx_rg.js)
+  if (want('registry-ms')) try { S['registry-ms'] = await (await import('./kbx_p61.js')).msSitemap(env); } catch (e) {}
+  if (want('register-lists')) try { S['register-lists'] = (await import('./kbx_p62.js')).allUrls(); } catch (e) {}   // p62: Florida milestone years, NYC permit times, NSW since 2018   // p61: the Malaysian register pages in Bahasa Melayu
+  if (want('business')) try { const P = await import('./kbx_p57.js'); S['business'] = (await P.allUrls(env)).map(loc => ({ loc, lastmod: '2026-12-07' })); } catch (e) {}   // p57: business pages and the Transparency Index Q4 2026
+}
+// one sitemap alone, finished the way the full build finishes each list: one URL once, then the recrawl priority order
+async function oneMap(env, L) {
+  const seen = new Set(); L = L.filter(i => i && i.loc && !seen.has(i.loc) && seen.add(i.loc));
+  try {
+    const pr = await file(env, $q.mm), rk = new Map(), base = x => x.replace(SITE, '').replace(/^\/(es|de|fr|ru|nl|ar|zh)\//, '/');
+    ((pr && pr.recrawl) || []).forEach((r, i) => { if (r && r.path && !rk.has(r.path)) rk.set(r.path, i); });
+    let top = []; try { const T = (await import('./kbx_g27.js')).TOP_IDS; top = Array.isArray(T) ? T : String(T).split(/\s+/); } catch (e) {}
+    const tk = new Map(top.map((id, i) => [id, i])), big = 1e6;
+    const score = i => { const p = i.loc.replace(SITE, ''); if (rk.has(p)) return rk.get(p); const b = base(i.loc); if (b !== p && rk.has(b)) return 1000 + rk.get(b); return i.id && tk.has(i.id) ? 10000 + tk.get(i.id) : big; };
+    if (L.length > 1) L = L.map((i, n) => [score(i), n, i]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(x => x[2]);
+  } catch (e) {}
+  return L;
+}
 async function sitemaps(env, B, name) {
+  if (REG_MAPS.test(name)) {   // p64: a register family alone (see regMaps)
+    const S = {}; await regMaps(env, S, name); const L = await oneMap(env, S[name] || []);
+    if (!L.length) return new Response($q.mz, { status: 404 });
+    return new Response(urlset(L, L.some(i => i.alt), L.some(i => i.img)), { headers: XHDR });
+  }
+  // p64: one sitemap of the project database needs neither the register lists (about 220,000 URLs, used only by the index, the counts and
+  // the recrawl list) nor the share images (530 files read); the index, the counts and the recrawl list build everything, as before
+  const full = name === 'index' || name === 'stats' || name === 'recrawl', wantImg = full || name === 'images';
   const audit = await file(env, $q.mk);
   const pages = await staticPages(env, audit), hubs = await hubUrls(B), up = B.d.updated;
   const byM = new Map(); for (const c of B.all) { if (!byM.has(c.market)) byM.set(c.market, []); byM.get(c.market).push(c); }
@@ -559,24 +606,8 @@ async function sitemaps(env, B, name) {
   try { const pr0 = await file(env, $q.mm); B.prio = new Set(((pr0 && pr0.recrawl) || []).map(r => String(r.path || '').replace(/^\/(es|de|fr|ru|nl|ar|zh)\//, '/'))); } catch (e) { B.prio = null; }
   const NP = namedUrls(B, 'index').concat(namedUrls(B, $q.k)), ND = namedUrls(B, $q.j), lg = i => (/^https:\/\/kolaboro\.com\/(es|de|fr|ru|nl|ar|zh)\//.exec(i.loc) || [0, 'en'])[1];
   for (const l of LANGS) { S[$q.mn + l] = NP.filter(i => lg(i) === l); S[$q.mo + l] = ND.filter(i => lg(i) === l); }
-  try { const RI = (await jget(env, 'rg/index.json', SITE + '/_s/kolaboro.com/data/rg/index.json', SITE + '/data/rg/index.json', 300)).v; if (RI && RI.v === 1 && Array.isArray(RI.s)) { const ms = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), ix = [{ loc: SITE + '/projects/registry/', lastmod: RI.updated }]; for (const [m, n] of Object.entries(RI.by_market || {})) for (let i = 1; i <= Math.ceil(n / 200); i++) ix.push({ loc: SITE + '/projects/registry-' + ms(m) + (i > 1 ? '-' + i : '') + '/', lastmod: RI.updated }); try { const g = async n => (await jget(env, 'rg/' + n, SITE + '/_s/kolaboro.com/data/rg/' + n, SITE + '/data/rg/' + n, 600)).v; const [DV, AR] = await Promise.all([g('devs.json'), g('areas.json')]); const lm = RI.updated, L = ['registry-developers', 'registry-areas', 'registry-abandoned', 'registry-risk', 'registry-search', 'registry-flags', 'registry-compare', 'registry-lad'].map(k => ({ loc: SITE + '/projects/' + k + '/', lastmod: lm }));   // p51
-  if (AR && AR.d) for (const k of Object.keys(AR.d)) L.push({ loc: SITE + '/projects/registry-area-' + k + '/', lastmod: lm });
-  if (DV && DV.d) for (const k of Object.keys(DV.d)) L.push({ loc: SITE + '/projects/registry-dev-' + k + '/', lastmod: lm });
-  S['registry-records'] = L.slice(0, 49000); } catch (e) {}
-try { const FI = (await jget(env, 'fl/index.json', SITE + '/_s/kolaboro.com/data/fl/index.json', SITE + '/data/fl/index.json', 600)).v;   // p55: Florida condos
-  if (FI && FI.v === 1) { const F = [{ loc: SITE + '/projects/florida-condos/', lastmod: FI.updated }]; for (const c of FI.counties) for (let i = 1; i <= Math.ceil(c.n / 200); i++) F.push({ loc: SITE + '/projects/florida-condos-' + c.slug + (i > 1 ? '-' + i : '') + '/', lastmod: FI.updated });
-    S['florida-condos'] = F.concat(FI.s.slice(0, 49000 - F.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: FI.updated }))); } } catch (e) {}
-try { const NI = (await jget(env, 'ny/index.json', SITE + '/_s/kolaboro.com/data/ny/index.json', SITE + '/data/ny/index.json', 600)).v;   // p55: NYC new buildings
-  if (NI && NI.v === 1) { const F = [{ loc: SITE + '/projects/new-york-buildings/', lastmod: NI.updated }]; for (const b of NI.boroughs) for (let i = 1; i <= Math.ceil(b.n / 200); i++) F.push({ loc: SITE + '/projects/new-york-buildings-' + b.slug + (i > 1 ? '-' + i : '') + '/', lastmod: NI.updated });
-    S['new-york-buildings'] = F.concat(NI.s.slice(0, 49000 - F.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: NI.updated }))); } } catch (e) {}
-try { const AI = (await jget(env, 'au/index.json', SITE + '/_s/kolaboro.com/data/au/index.json', SITE + '/data/au/index.json', 600)).v;   // p56: NSW strata, two sitemaps (50,000-URL limit)
-  if (AI && AI.v === 1) { const F = [{ loc: SITE + '/projects/sydney-strata/', lastmod: AI.updated }]; for (const g of AI.lgas) for (let i = 1; i <= Math.ceil(g.n / 200); i++) F.push({ loc: SITE + '/projects/sydney-strata-' + g.slug + (i > 1 ? '-' + i : '') + '/', lastmod: AI.updated });
-    const all = F.concat(AI.s.map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: AI.updated }))); S['nsw-strata-1'] = all.slice(0, 40000); S['nsw-strata-2'] = all.slice(40000, 80000); } } catch (e) {}
-S['projects-registry'] = ix.concat(RI.s.slice(0, 49000 - ix.length).map(r => ({ loc: SITE + '/projects/' + r[0] + '/', lastmod: r[1] }))); } } catch (e) {}   // p50: registry project pages (kbx_rg.js)
-  try { S['registry-ms'] = await (await import('./kbx_p61.js')).msSitemap(env); } catch (e) {}
-  try { S['register-lists'] = (await import('./kbx_p62.js')).allUrls(); } catch (e) {}   // p62: Florida milestone years, NYC permit times, NSW since 2018   // p61: the Malaysian register pages in Bahasa Melayu
-  try { const P = await import('./kbx_p57.js'); S['business'] = (await P.allUrls(env)).map(loc => ({ loc, lastmod: '2026-12-07' })); } catch (e) {}   // p57: business pages and the Transparency Index Q4 2026
-  S.images = (await imageUrls(env, B, NP, ND, pages)).concat(mk.map(i => ({ loc: i.loc, lastmod: i.lastmod, img: [SITE + $q.mp] })));   // n40 R03-05: market pages with the share card they carry
+  if (full) await regMaps(env, S, null);   // p64: moved to regMaps, unchanged
+  S.images = !wantImg ? [] : (await imageUrls(env, B, NP, ND, pages)).concat(mk.map(i => ({ loc: i.loc, lastmod: i.lastmod, img: [SITE + $q.mp] })));   // n40 R03-05: market pages with the share card they carry
   try { const MP = ((await file(env, $q.mq)) || {}).pages || {}, GL = MP.guides || [], LL = MP.law || [];   // n40 L1: the guides and delay rankings in 7 more languages (kbx_n32t.js), with hreflang
     for (const h of hubs) { const p = h.loc.replace(SITE, ''), di = /^\/press\/delivery-index\/\d{4}-\d{2}\/$/.test(p), G = di ? MP[p.slice(1, -1)] || [] : /^\/countries\/[^/]+\/(?:buyer-protection-law|delayed-handover)\/$/.test(p) ? LL : GL; if (!G.length || !(di || /^\/(?:countries\/[^/]+\/(?:how-to-check|is-it-safe|buyer-protection-law|delayed-handover)|rankings\/most-delayed(?:\/[^/]+)?)\/$/.test(p))) continue; h.alt = [['en', h.loc]].concat(G.map(l => [l, SITE + '/' + l + p]), [[$q.mg, h.loc]]); for (const l of G) S[$q.ml + l].push({ loc: SITE + '/' + l + p, lastmod: h.lastmod, alt: h.alt }); } } catch (e) {}
   for (const k of Object.keys(S)) if (k !== $q.mr) { const seen = new Set(); S[k] = S[k].filter(i => i && i.loc && !seen.has(i.loc) && seen.add(i.loc)); }   // n20f: one URL once per sitemap (/report/sample/ was listed twice)
@@ -587,8 +618,8 @@ S['projects-registry'] = ix.concat(RI.s.slice(0, 49000 - ix.length).map(r => ({ 
     const tk = new Map(top.map((id, i) => [id, i])), big = 1e6;
     const score = i => { const p = i.loc.replace(SITE, ''); if (rk.has(p)) return rk.get(p); const b = base(i.loc); if (b !== p && rk.has(b)) return 1000 + rk.get(b); return i.id && tk.has(i.id) ? 10000 + tk.get(i.id) : big; };
     for (const k of Object.keys(S)) if (k !== $q.mr && S[k].length > 1) S[k] = S[k].map((i, n) => [score(i), n, i]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(x => x[2]);
-    const ix = new Map(); for (const k of Object.keys(S)) if (k !== $q.mr) for (const i of S[k]) if (!ix.has(i.loc)) ix.set(i.loc, i);
-    S.recrawl = [...rk.keys()].map(p => ix.get(SITE + p)).filter(Boolean);
+    if (full) { const ix = new Map(); for (const k of Object.keys(S)) if (k !== $q.mr) for (const i of S[k]) if (!ix.has(i.loc)) ix.set(i.loc, i);
+    S.recrawl = [...rk.keys()].map(p => ix.get(SITE + p)).filter(Boolean); } else S.recrawl = [];
   } catch (e) { S.recrawl = []; }
   if (name === 'index' || name === 'stats') {
     const keys = Object.keys(S).filter(k => S[k].length);
@@ -744,6 +775,7 @@ export async function handle(req, u, env, ctx, shell, inner) {
   if (/^\/(countries|rankings|vs|new|embed\/(delay|project|widgets)|engineering\/seo|press\/delivery-index)(\/[^?#.]*)?$/.test(p) && !p.endsWith('/')) return new Response(null, { status: 301, headers: { location: p + '/' + u.search } });
   const ckey = req.method === 'GET' && (!u.search || [...u.searchParams.keys()].every(k => /^(utm_[a-z_]+|gclid|gbraid|wbraid|fbclid|msclkid|mc_[a-z]+|igshid|ref|_ga)$/i.test(k) || (k === 'p' && /^\d{1,3}$/.test(u.searchParams.get('p'))))) && env && env.CF_PAGES_COMMIT_SHA && /^\/(countries|rankings|vs|new|press\/delivery-index|embed\/widgets|engineering\/seo)\//.test(p) && typeof caches !== $q.tK ? new Request(SITE + $q.tL + env.CF_PAGES_COMMIT_SHA + p + (u.searchParams.get('p') ? '?p=' + u.searchParams.get('p') : '')) : null;
   if (ckey) { try { const hit = await caches.default.match(ckey); if (hit) { const h = new Headers(hit.headers); h.set($q.tM, 'hit'); h.set($q.aJ, $q.tN); return new Response(hit.body, { status: hit.status, headers: h }); } } catch (e) {} }
+  { const m0 = /^\/sitemaps\/([a-z0-9-]+)\.xml$/.exec(p); if (m0 && REG_MAPS.test(m0[1])) return sitemaps(env, null, m0[1]); if (m0 && !CORE_MAPS.test(m0[1])) return new Response($q.mz, { status: 404 }); }   // p64: a register family is built alone; a name that is no sitemap answers 404 at once (before: 8 s, after the full build)
   let B; try { B = await base(env, inner); } catch (e) { return new Response($q.tO, { status: 503, headers: { 'retry-after': '60', 'content-type': $q.tP } }); }
   if (p === $q.pT) { B.inner = inner; B.ctx = ctx; return sitemaps(env, B, 'index'); }
   let m = /^\/sitemaps\/([a-z0-9-]+)\.xml$/.exec(p); if (m) return sitemaps(env, B, m[1]);

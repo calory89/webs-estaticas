@@ -1,6 +1,7 @@
 {
  "about": "Lines for the 'Shipping daily' bar at the top of every kolaboro.com page, newest first. Added in the same commit as each change. Rendered by _worker.js/kbx_ticker.js. Optional 'tl' holds the line in other page languages; translated pages show only lines that have one (or fixed agent templates).",
  "items": [
+  {"date": "2026-12-18", "kind": "shipped", "url": "/changelog/", "text": "Faster site: the home page, the project list, the map and 30 more kinds of page now come from a finished copy, the open data answers, llms.txt and the feeds are kept at the edge, CSV downloads are sent compressed, and the map and the booking page no longer jump while they load. /api/v1/projects takes market, country, limit and offset", "tl": {"es": "Web más rápida: la portada, la lista de proyectos, el mapa y 30 tipos de página más salen ya de una copia terminada, las respuestas de datos abiertos, llms.txt y los feeds se guardan en el borde, las descargas CSV se envían comprimidas, y el mapa y la página de reserva ya no dan saltos al cargar. /api/v1/projects acepta market, country, limit y offset"}},
   {
    "date": "2026-12-14",
    "kind": "shipped",

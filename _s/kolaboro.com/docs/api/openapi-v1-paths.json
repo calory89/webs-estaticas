@@ -6,8 +6,48 @@
   "/api/v1/projects": {
    "get": {
     "operationId": "listProjects",
-    "summary": "Every named project with its key facts (stable slug and id).",
-    "parameters": [],
+    "summary": "Every named project with its key facts (stable slug and id). Optional: market, country, limit, offset.",
+    "parameters": [
+     {
+      "name": "market",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "description": "Only projects of this market, as written in the list (not case-sensitive), e.g. Bali"
+      }
+     },
+     {
+      "name": "country",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "description": "Only projects of this country, e.g. Indonesia"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 1000,
+       "description": "Page size. With market, country, limit or offset the answer also carries total, offset, limit and next"
+      }
+     },
+     {
+      "name": "offset",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 0,
+       "description": "Projects to skip (use the next address of the previous page)"
+      }
+     }
+    ],
     "responses": {
      "200": {
       "description": "OK. Signed: x-kolaboro-signature (Ed25519 over \"kolaboro-sig-v1\\n\" + SHA-256 hex of the body).",
@@ -20,7 +60,10 @@
       }
      }
     },
-    "x-example": {}
+    "x-example": {
+     "market": "Bali",
+     "limit": "50"
+    }
    }
   },
   "/api/v1/projects/{slug}": {

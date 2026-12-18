@@ -141,7 +141,7 @@ if (!rl.ok) return jerr({ error: $q.ab, limit_per_minute: 120, retry_after_s: rl
 if (p === $q.ac && u.searchParams.get('f') === 'ids') { const ids = {}; for (const [id, x] of ix.byId) if (x && x.s) ids[id] = x.s; return out(req, JSON.stringify({ version: $q.ad, ids }), JT, rh, 3600); }
 if (p === $q.ac) return out(req, JSON.stringify(searchIndex(N, ix)), JT, rh, 900);
 const m = p.match(/^\/api\/v1\/(projects|developers)(?:\/([a-z0-9-]{1,90}))?\/?$/);
-if (!m[2]) return out(req, JSON.stringify(m[1] === $q.ae ? listProjects(N, ix) : listDevelopers(N, ix)), JT, rh, 900);
+if (!m[2]) return out(req, JSON.stringify(m[1] === $q.ae ? listProjects(N, ix, u.searchParams) : listDevelopers(N, ix)), JT, rh, 900);
 if (m[1] === $q.ae) { const x = ix.bySlug.get(m[2]); if (!x) return jerr({ error: $q.af, note: $q.ag + ORIGIN + $q.ah }, 404, rh); return out(req, JSON.stringify(projectJson(N, ix, x)), JT, rh); }
 const dv = ix.devs.get(m[2]); if (!dv) return jerr({ error: $q.af, note: $q.ai + ORIGIN + $q.aj }, 404, rh);
 return out(req, JSON.stringify(developerJson(N, ix, dv)), JT, rh);
@@ -190,7 +190,17 @@ slug: dv.s, id: dv.s, aliases: aliasesFor(dv.s), names_as_published: [...new Set
 projects: L.map(x => { const c = ix.caseBy.get(x.id) || {}, ho = N.handoverOf(ix, x); return { id: x.id, slug: x.s, name: x.n, market: x.mk, country: x.co, stage: c.stage || x.st || null, handover: ho ? ho.d : null, permit_number_published: !!x.pn, reviewed: N.reviewed(c), api: ORIGIN + $q.aH + x.s, page: ORIGIN + $q.t + x.s + '/' }; }),
 urls: { page: ORIGIN + $q.av + dv.s + '/', pages: LANG_URL($q.aI, dv.s), feed_atom: ORIGIN + $q.av + dv.s + $q.aB, feed_json: ORIGIN + $q.av + dv.s + $q.aC } };
 }
-function listProjects(N, ix) { return { api: $q.au, updated: ix.updated, count: ix.P.length, projects: ix.P.map(x => ({ slug: x.s, id: x.id, name: x.n, market: x.mk, api: ORIGIN + $q.aH + x.s })) }; }
+// p64 (18 Dec 2026): /api/v1/projects takes market, country, limit (1 to 1000) and offset. With none of them the answer is the full list,
+// byte for byte as before (8,696 projects, about 1.5 MB); with any of them it also says total, offset, limit and the next page.
+function listProjects(N, ix, q) {
+  const g = k => (q && q.get(k) ? String(q.get(k)).trim().slice(0, 80) : ''), mk = g('market').toLowerCase(), co = g('country').toLowerCase();
+  const lim = q && q.has('limit') ? Math.max(1, Math.min(1000, parseInt(q.get('limit'), 10) || 100)) : 0, off = q && q.has('offset') ? Math.max(0, parseInt(q.get('offset'), 10) || 0) : 0, paged = !!(mk || co || lim || off);
+  let L = ix.P; if (mk) L = L.filter(x => String(x.mk || '').toLowerCase() === mk); if (co) L = L.filter(x => String(x.co || '').toLowerCase() === co);
+  const total = L.length, page = paged ? L.slice(off, lim ? off + lim : undefined) : L;
+  const o = { api: $q.au, updated: ix.updated, count: page.length, projects: page.map(x => ({ slug: x.s, id: x.id, name: x.n, market: x.mk, api: ORIGIN + $q.aH + x.s })) };
+  if (paged) { const nx = lim && off + lim < total ? off + lim : null; o.total = total; o.offset = off; o.limit = lim || null; o.next = nx == null ? null : ORIGIN + '/api/v1/projects?' + [mk && 'market=' + encodeURIComponent(g('market')), co && 'country=' + encodeURIComponent(g('country')), 'limit=' + lim, 'offset=' + nx].filter(Boolean).join('&'); }
+  return o;
+}
 function listDevelopers(N, ix) { return { api: $q.au, updated: ix.updated, count: ix.devs.size, developers: [...ix.devs.values()].map(v => ({ slug: v.s, name: v.n, aliases: aliasesFor(v.s), projects: v.ids.length, api: ORIGIN + $q.aw + v.s })) }; }
 export function events(N, ix, x) {
 const c = ix.caseBy.get(x.id) || {}, page = N.okHttp(x.url) ? N.fixU(x.url) : null, E = [], base = ORIGIN + $q.t + x.s + '/';
