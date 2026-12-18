@@ -1,41 +1,42 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,689,106500,892,666,87,,
-band,30 to 60 km,30,60,817,93090,758,793,86,,
-band,60 to 100 km,60,100,495,93600,814,483,84,,
-band,100 km or more,100,,105,90400,750,102,83,,
+band,under 30 km,0,30,731,102500,857,708,87,,
+band,30 to 60 km,30,60,848,91080,746,824,86,,
+band,60 to 100 km,60,100,519,91800,769,507,84,,
+band,100 km or more,100,,110,90400,745,107,83,,
 country,Bolivia,,,20,,,,,7,95
 country,Thailand,,,7,,,,,10,86
+country,Argentina,,,6,,,,,14,83
 country,Netherlands,,,18,,,,,14,100
 country,Ecuador,,,9,,,,,15,89
-country,United States,,,179,,,,,15,88
+country,United States,,,186,,,,,15,89
 country,Colombia,,,9,,,,,16,100
 country,Mexico,,,12,,,,,20,100
 country,Tunisia,,,13,,,,,20,69
+country,United Kingdom,,,19,,,,,24,84
 country,Dominican Republic,,,5,,,,,25,100
 country,Panama,,,16,,,,,26,75
-country,Romania,,,8,,,,,26,88
-country,Senegal,,,9,,,,,26,100
-country,United Kingdom,,,9,,,,,29,67
+country,Romania,,,9,,,,,26,89
+country,Senegal,,,10,,,,,26,100
 country,Slovenia,,,14,,,,,30,100
 country,Greece,,,96,,,,,34,86
+country,Japan,,,51,,,,,34,90
 country,Denmark,,,482,,,,,35,85
 country,Cyprus,,,5,,,,,36,100
-country,Spain,,,173,,,,,38,76
+country,Spain,,,177,,,,,37,77
 country,South Africa,,,59,,,,,39,58
 country,Uruguay,,,15,,,,,41,60
-country,Italy,,,109,,,,,44,71
-country,Japan,,,29,,,,,44,83
-country,Bulgaria,,,11,,,,,47,55
-country,Sweden,,,190,,,,,53,64
+country,Italy,,,112,,,,,44,71
+country,Sweden,,,206,,,,,53,62
 country,Estonia,,,17,,,,,55,76
-country,France,,,324,,,,,58,53
-country,Canada,,,28,,,,,60,46
+country,France,,,328,,,,,58,53
+country,Canada,,,47,,,,,61,43
 country,Portugal,,,48,,,,,64,44
 country,Germany,,,20,,,,,66,30
 country,Latvia,,,9,,,,,67,33
 country,Poland,,,63,,,,,68,41
 country,Serbia,,,8,,,,,68,50
-country,Chile,,,6,,,,,69,33
+country,Chile,,,7,,,,,69,29
 country,Switzerland,,,10,,,,,71,30
-country,Finland,,,9,,,,,75,33
+country,Finland,,,18,,,,,75,44
 country,Brazil,,,20,,,,,80,45
+country,Bulgaria,,,12,,,,,81,50

@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 324 homes for sale in France, each one checked by a person. In France, the median asking price of those 324 homes is €123,000 (€1,045 per m², from the 321 homes with a known size); the cheapest costs €39,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 18 December 2026, RealHunt lists 328 homes for sale in France, each one checked by a person. In France, the median asking price of those 328 homes is €123,000 (€1,039 per m², from the 325 homes with a known size); the cheapest costs €39,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 324 |
+| Homes on RealHunt | 328 |
 | Median asking price | €123,000 |
-| Median price per m² | €1,045 (321 homes with a known size) |
+| Median price per m² | €1,039 (325 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €39,000 · €227,000 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 324 homes, best score first
+## The 328 homes, best score first
 
 ### 171 m² house with a former shop in the centre of Bussière-Poitevine
 
@@ -177,6 +177,14 @@ Move-in ready townhouse with original wooden flooring and staircase, arranged ov
 
 https://realhunt.co/deal/fr-chabanais-riverside-townhouse-river-views-fireplace-64k
 
+### Stone village house with a fireplace, garage and garden in Val-d'Oire-et-Gartempe
+
+€81,700 · Val-d'Oire-et-Gartempe, Haute-Vienne · 262 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-18
+
+A detached stone village house of about 262 m² in Val-d'Oire-et-Gartempe (Haute-Vienne), with beams and a wooden staircase. Ground floor: an entrance hall, a kitchen, a living room with a fireplace, a second lounge, a laundry room and a toilet; upstairs a large bedroom, two more connecting bedrooms, a shower room and a toilet, and above them the attic made into one big room. Oil central heating, a garden, and a garage with its own attic opposite the house. Asking €81,700, about €312/m².
+
+https://realhunt.co/deal/fr-val-d-oire-et-gartempe-house-82k-sqvw
+
 ### Restored 4-bedroom timber-framed house with garden and terrace in Le Neufour, Meuse, Lorraine
 
 €95,000 · Le Neufour, Meuse, Lorraine · 150 m² · 4 bedrooms · RealHunt score 89 · added 2026-11-28
@@ -233,6 +241,14 @@ This brick house offers 142 m2 of living space across 6 rooms, with 4 bedrooms a
 
 https://realhunt.co/deal/fr-orbec-brick-house-garage-cellars-88k
 
+### Renovated former farmhouse sold furnished on 2,370 m² near La Châtre
+
+€95,000 · Saint-Denis-de-Jouhet, Indre · 154 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-18
+
+A former farmhouse on the edge of a small hamlet in Saint-Denis-de-Jouhet (Indre), with no close neighbours, renovated into a three- to four-bedroom house and sold fully furnished. 154 m²: an open-plan kitchen, living and dining room opening to the garden, a bedroom, a shower room and a WC downstairs; two bedrooms, a second shower room and a large open room upstairs. 2,370 m² of grounds with a terrace over the fields, fruit trees, a well, a barbecue area in old ruins, a slab for an above-ground pool, a pool house, a large open shed for two cars and a small outbuilding that was once a guest room. Fibre internet, electric heating and a wood stove; the property tax is about €242 a year. La Châtre is 15 minutes away. Asking €95,000, about €617/m².
+
+https://realhunt.co/deal/fr-saint-denis-de-jouhet-farmhouse-95k-oylt
+
 ### Move-in-ready 2-bedroom country house with garden and outbuilding in Nouzerines, Creuse
 
 €98,000 · Nouzerines, Creuse · 80 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-27
@@ -240,6 +256,14 @@ https://realhunt.co/deal/fr-orbec-brick-house-garage-cellars-88k
 The house is ready to move into and needs no special work. It offers 80 m² with a 20 m² living room and wood-burning stove, a 20 m² fully equipped kitchen, a bathroom with shower and toilet, and two bedrooms upstairs. Outside there is a plot of land, an easy-to-maintain garden, an outbuilding and a cellar. The house sits in a small, peaceful hamlet near Nouzerines, Boussac and La Châtre. It suits a second home or weekends away. Asking €109,900, about €1,374/m².
 
 https://realhunt.co/deal/fr-nouzerines-ready-country-house-outbuilding-109k
+
+### 1960s townhouse with five bedrooms and a 612 m² garden in Villeneuve-sur-Lot
+
+€99,900 · Villeneuve-sur-Lot, Lot-et-Garonne · 240 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-18
+
+A 1960s town house of about 240 m² a few minutes on foot from the centre of Villeneuve-sur-Lot (Lot-et-Garonne), on about 612 m² of land. A large entrance hall, a living room with a handsome staircase opening onto a terrace and the garden, a separate kitchen, a toilet and a bedroom downstairs; four more bedrooms, two shower rooms and a WC upstairs, plus an attic and a cellar. Heating from an oil boiler and single-glazed wooden windows: the agent says renovation work is to be expected. Asking €99,900, about €416/m².
+
+https://realhunt.co/deal/fr-villeneuve-sur-lot-townhouse-100k-pr8e
 
 ### Spacious 3-bedroom house with garden and garage in Collorec, Finistère, Brittany
 
@@ -408,6 +432,14 @@ https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 This characterful house of about 101 m2 has period features such as terracotta tiles, solid wood flooring and stone walls. It has three bedrooms, two bathrooms and a separate toilet, plus an attic room usable as an office, workshop or guest bedroom. Two terraces include a rooftop terrace with unobstructed views over the rooftops. Heating is electric and aerothermal, and shops and restaurants are within walking distance. Asking €85,000, about €842/m².
 
 https://realhunt.co/deal/fr-caunes-minervois-period-house-rooftop-terrace-views-85k
+
+### Village house with six bedrooms, fireplaces and a south-facing courtyard in Daumazan-sur-Arize
+
+€90,000 · Daumazan-sur-Arize, Ariège · 198 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A large village house of 198 m² in the centre of Daumazan-sur-Arize (Ariège), close to the shops. Downstairs an entrance hall, a kitchen, a dining room opening onto a south-facing courtyard, a bedroom with its own shower room and a separate WC; upstairs five more bedrooms, each with a fireplace, four of them 25 to 28 m². A 23 m² garage, a wine cellar, a high attic that could be converted, electric heating and mains drainage. The decor is dated and it will need updating. Asking €90,000, about €455/m².
+
+https://realhunt.co/deal/fr-daumazan-sur-arize-house-90k-zopc
 
 ### House with garden, barn and fireplace in Jaulnay, Indre-et-Loire
 

@@ -1,13 +1,13 @@
-Title: Houses for sale in Chile (6, from €63,980) · RealHunt
+Title: Houses for sale in Chile (7, from €63,980) · RealHunt
 URL: https://realhunt.co/homes/chile
 Updated: 2026-12-18
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Chile
 
-List last changed 14 December 2026. Jump to the homes
+List last changed 18 December 2026. Jump to the homes
 
-6 homes from €63,980 median €105,455
+7 homes from €63,980 median €88,463
 
 ### Three picks from this list
 
@@ -15,16 +15,16 @@ List last changed 14 December 2026. Jump to the homes
 - [CheapestNew€71,292Renovated 4-bedroom house in La CaleraArtificio, La Calera116 m² · 4 bed · €615/m² · 4 days on RealHunt](https://realhunt.co/deal/cl-artificio-house-71k-gpl8)
 - [Most space for the moneyNew€109,6806-bedroom country house on 4 hectares near FrutillarCollihuinco, Los Lagos200 m² · 6 bed · €548/m² · 4 days on RealHunt](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd)
 
-RealHunt lists 6 houses for sale in Chile today, priced from €63,980 to €210,220. The cheapest costs €63,980: [Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61), in Valle Quepilcho (265 m², 1 bedroom). The median price is €105,455 (€615/m²), against €95,000 (€800/m²) for the 2125 homes on RealHunt in 43 countries.
+RealHunt lists 7 houses for sale in Chile today, priced from €63,980 to €210,220. The cheapest costs €63,980: [Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61), in Valle Quepilcho (265 m², 1 bedroom). The median price is €88,463 (€615/m²), against €93,200 (€773/m²) for the 2227 homes on RealHunt in 45 countries.
 
 Homes
-6
+7
 
 From
 [€63,980](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61)
 
 Median price
-€105,455
+€88,463
 
 Median per m²
 €615/m²
@@ -39,7 +39,7 @@ Data of 18 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 6 homes, best score first
+### The 7 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Chile)
 
@@ -47,37 +47,39 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 91€88,4635-bedroom house with two terraces and garden on a 480 m² plot in Colina, north of SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 bed · €553/m² · 15 days on RealHuntA 160 m² house on a large 480 m² plot in Villa El Olivar, Colina, 200 m from the Los Libertadores road.](https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6)
 - [Score 89€105,455Move-in ready 3-bedroom house with pool and valley viewsLimache, Valparaíso Region126 m² · 3 bed · €837/m² · 20 days on RealHuntMove-in ready house of 126 m2 with 3 bedrooms and 2 bathrooms, including an en-suite main bedroom.](https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k)
 - [Score 86New€109,6806-bedroom country house on 4 hectares near FrutillarCollihuinco, Los Lagos200 m² · 6 bed · €548/m² · 4 days on RealHuntA two-storey 200 m² house with 6 bedrooms on a fully fenced, gently rolling 4-hectare property in Collihuinco, Purranque, about 45 km from…](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd)
+- [Score 84New€74,118Renovated two-storey masonry house with two bathroomsQuillota, Valparaíso102 m² · 2 bed · €727/m² · Added todayA two-storey house of solid masonry, 102 m² built on a 112 m² plot in the established Corvi neighbourhood of Quillota (Valparaíso region)…](https://realhunt.co/deal/cl-quillota-house-74k-89wm)
 - [Score 84New€71,292Renovated 4-bedroom house in La CaleraArtificio, La Calera116 m² · 4 bed · €615/m² · 4 days on RealHuntA spacious two-storey house of about 116 m² on a 136 m² plot in the established Artificio area of La Calera, with quick access to Route 5 North.](https://realhunt.co/deal/cl-artificio-house-71k-gpl8)
 - [Score 80New€210,2203-bedroom house with garden and volcano viewsPucón, Cautín160 m² · 3 bed · €1,314/m² · 8 days on RealHuntThe house has three bedrooms, two bathrooms and an open-plan dining room, kitchen and living room.](https://realhunt.co/deal/cl-pucon-house-garden-volcano-views-207k)
 
-### Compare the 6 homes, cheapest first
+### Compare the 7 homes, cheapest first
 
 Median price per m² of this list: €615/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61) | Valle Quepilcho, Valparaíso | €63,980 | 265 m² | €241/m² | 1 | 92 | 6 Dec 2026
 [Renovated 4-bedroom house in La Calera](https://realhunt.co/deal/cl-artificio-house-71k-gpl8) | Artificio, La Calera | €71,292 | 116 m² | €615/m² | 4 | 84 | 14 Dec 2026
+[Renovated two-storey masonry house with two bathrooms in Quillota](https://realhunt.co/deal/cl-quillota-house-74k-89wm) | Quillota, Valparaíso | €74,118 | 102 m² | €727/m² | 2 | 84 | 18 Dec 2026
 [5-bedroom house with two terraces and garden on a 480 m² plot in Colina, north of Santiago](https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6) | Villa El Olivar, Santiago Metropolitan Region | €88,463 | 160 m² | €553/m² | 5 | 91 | 3 Dec 2026
 [Move-in ready 3-bedroom house with pool and valley views in Limache, Valparaíso Region](https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k) | Limache, Valparaíso Region | €105,455 | 126 m² | €837/m² | 3 | 89 | 28 Nov 2026
 [6-bedroom country house on 4 hectares near Frutillar](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd) | Collihuinco, Los Lagos | €109,680 | 200 m² | €548/m² | 6 | 86 | 14 Dec 2026
 [3-bedroom house with garden and volcano views in Pucón, Cautín](https://realhunt.co/deal/cl-pucon-house-garden-volcano-views-207k) | Pucón, Cautín | €210,220 | 160 m² | €1,314/m² | 3 | 80 | 10 Dec 2026
 
-### The 6 homes in numbers
+### The 7 homes in numbers
 
 - Size: half of them have 160 m² or more. The largest has 265 m²: [Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61).
-- Bedrooms: 1 with 1 bedroom, 2 with 3, 3 with 4 or more.
-- Type: 6 houses.
-- Setting: 1 in villages, 1 in towns.
-- Where: Cautín (1), La Calera (1), Los Lagos (1), Santiago Metropolitan Region (1), Valparaíso (1), Valparaíso Region (1).
-- Extras named in the listings: 2 with a garden, 2 with a terrace, 2 with a garage, 2 with a pool, 1 with a fireplace.
+- Bedrooms: 1 with 1 bedroom, 1 with 2, 2 with 3, 3 with 4 or more.
+- Type: 7 houses.
+- Setting: 1 in villages, 2 in towns.
+- Where: Valparaíso (2), Cautín (1), La Calera (1), Los Lagos (1), Santiago Metropolitan Region (1), Valparaíso Region (1).
+- Extras named in the listings: 3 with a garden, 3 with a terrace, 3 with a garage, 2 with a pool, 1 with a fireplace.
 - Scores: 80 to 92 out of 98. The best rated: [Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho](https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61).
-- Newest, added 14 December 2026: [6-bedroom country house on 4 hectares near Frutillar](https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd). 6 of these homes were added in the last 30 days.
+- Newest, added 18 December 2026: [Renovated two-storey masonry house with two bathrooms in Quillota](https://realhunt.co/deal/cl-quillota-house-74k-89wm). 7 of these homes were added in the last 30 days.
 
 ### Median price by region in Chile
 
 Region | Homes | Median price
-Valparaíso | 1 | €63,980
 La Calera | 1 | €71,292
+Valparaíso | 2 | €74,118
 Santiago Metropolitan Region | 1 | €88,463
 Valparaíso Region | 1 | €105,455
 Los Lagos | 1 | €109,680
@@ -85,13 +87,13 @@ Cautín | 1 | €210,220
 
 ### What to watch out for
 
-- As a group these homes score lowest on price (56/100 on average) and highest on distance to an airport (81/100).
+- As a group these homes score lowest on price (57/100 on average) and highest on distance to an airport (79/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Chile cost?
 
-Asking prices run from €63,980 to €210,220 across 6 homes. The median is €105,455, or €615/m².
+Asking prices run from €63,980 to €210,220 across 7 homes. The median is €88,463, or €615/m².
 
 #### What is the cheapest house for sale in Chile?
 
@@ -99,15 +101,15 @@ Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho in Valle Q
 
 ### More searches in Chile
 
-By budget [Under €100,000 3](https://realhunt.co/homes/chile/under-100000) [Under €150,000 5](https://realhunt.co/homes/chile/under-150000)
+By budget [Under €80,000 3](https://realhunt.co/homes/chile/under-80000) [Under €100,000 4](https://realhunt.co/homes/chile/under-100000) [Under €150,000 6](https://realhunt.co/homes/chile/under-150000)
 
-By feature [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-chile) [Over 120 m² 5](https://realhunt.co/cheap-houses/over-120-sqm-in-chile)
+By feature [With a garden 3](https://realhunt.co/cheap-houses/with-garden-in-chile) [With a terrace 3](https://realhunt.co/cheap-houses/with-a-terrace-in-chile) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-chile) [With a garage 3](https://realhunt.co/cheap-houses/with-garage-in-chile) [Over 120 m² 5](https://realhunt.co/cheap-houses/over-120-sqm-in-chile)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 280](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 166](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 103](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 56](https://realhunt.co/homes/south-africa) [Portugal 43](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Senegal 9](https://realhunt.co/homes/senegal) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 210](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 165](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 56](https://realhunt.co/homes/south-africa) [Japan 49](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Finland 10](https://realhunt.co/homes/finland) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Romania 8](https://realhunt.co/homes/romania) [Serbia 8](https://realhunt.co/homes/serbia) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 6 of these 6 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 6 of these 7 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (4), cl.green-acres.com (1), green-acres.es (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (5), cl.green-acres.com (1), green-acres.es (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Chile](https://realhunt.co/alerts?country=Chile)[Filter and sort these homes](https://realhunt.co/?country=Chile#filters)[See these homes on the map](https://realhunt.co/map?country=Chile)
 

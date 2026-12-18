@@ -1,6 +1,6 @@
 # Cheap homes in Senegal: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 10 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 10 homes is €230,200 (€891 per m², from the 10 homes with a known size); the cheapest costs €149,000 and the most expensive €245,000.
+On 18 December 2026, RealHunt lists 11 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 11 homes is €205,200 (€804 per m², from the 11 homes with a known size); the cheapest costs €115,000 and the most expensive €245,000.
 
 Source: RealHunt, https://realhunt.co/homes/senegal · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 10 |
-| Median asking price | €230,200 |
-| Median price per m² | €891 (10 homes with a known size) |
-| Median size | 248 m² |
-| Cheapest and most expensive | €149,000 · €245,000 |
+| Homes on RealHunt | 11 |
+| Median asking price | €205,200 |
+| Median price per m² | €804 (11 homes with a known size) |
+| Median size | 240 m² |
+| Cheapest and most expensive | €115,000 · €245,000 |
 | Median RealHunt score (70 to 98) | 87 |
 | Date of these figures | 18 December 2026 |
 
-## The 10 homes, best score first
+## The 11 homes, best score first
 
 ### 4-bedroom villa that can be two homes, in Somone
 
@@ -34,6 +34,14 @@ https://realhunt.co/deal/sn-somone-villa-152k-eoaz
 A 250 m² villa in Saly behind the Diambar Institute, with 3 bedrooms (the master with a dressing room and shower room), an 80 m² living room and a large open-plan kitchen, around a private swimming pool. Photos show a modern, spotless interior. Asking €176,067, about €704/m².
 
 https://realhunt.co/deal/sn-saly-villa-176k-bcb0
+
+### Four-bedroom villa on a 350 m² plot one row back from the main road in Somone
+
+€115,000 · Somone, Mbour, Thiès · 150 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-18
+
+A villa of about 150 m² on a 350 m² plot in Somone, on Senegal's Petite Côte, set one row back from the main road and close to restaurants, beaches and shops. Four bedrooms, two shower rooms, a living area and a simple kitchen, with air conditioning; the plot has room for a swimming pool. The rooms are empty and clean, but the agent says renovation work is to be expected. Asking €115,000, about €767/m².
+
+https://realhunt.co/deal/sn-somone-villa-115k-c315
 
 ### Villa with sea views, terraces and garage 30 m from the beach in Popenguine, Thiès Region
 

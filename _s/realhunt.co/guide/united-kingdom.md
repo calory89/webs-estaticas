@@ -29,14 +29,14 @@ Tax on rental income: Non-resident landlords pay UK income tax on rent at 20%, 4
 
 ### Best homes in the United Kingdom
 
+- [€60,910 · Three-bedroom terraced house with an attic room in Shildon](https://realhunt.co/deal/gb-shildon-house-61k-5beg) · Shildon, County Durham · score 91 · 128 m² · 3 bed
+- [€65,752 · Two-bedroom terraced house with an enclosed yard at Dean Cottages, Eldon Lane](https://realhunt.co/deal/gb-bishop-auckland-house-66k-w030) · Eldon Lane, Bishop Auckland, County Durham · score 88 · 86 m² · 2 bed
+- [€71,729 · Two-bedroom terraced house with a large rear yard on Auckland Terrace, Shildon](https://realhunt.co/deal/gb-shildon-house-72k-jhkn) · Shildon, County Durham · score 87 · 84 m² · 2 bed
+- [€71,729 · Two-bedroom end-of-terrace house with a fireplace and rear yard in Spennymoor](https://realhunt.co/deal/gb-spennymoor-house-72k-fsb6) · Spennymoor, County Durham · score 87 · 82 m² · 2 bed
 - [€95,509 · Terraced 2-bedroom family house with covered yard in Bishop Auckland, County Durham](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k) · Bishop Auckland, County Durham · score 86 · 90 m² · 2 bed
 - [€95,509 · 2-bedroom terraced house in good condition with rear yard in Hunwick, County Durham](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k) · Hunwick, County Durham, North East England · score 86 · 80 m² · 2 bed
-- [€95,449 · Two-bedroom house with garden and off-street parking in Wingate, County Durham](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k) · Wingate, County Durham · score 86 · 91 m² · 2 bed
-- [€198,400 · Refurbished period townhouse with a double garage in Lack village, County Fermanagh](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k) · Lack, County Fermanagh, Northern Ireland · score 83 · 107 m² · 3 bed
-- [€126,500 · Furnished two-bedroom house with Moray Firth sea views in the harbour town of Macduff](https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k) · Macduff, Aberdeenshire · score 83 · 70 m² · 2 bed
-- [€71,664 · 2-bedroom terraced house with a loft in Peterlee](https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb) · Peterlee, Durham · score 83 · 88 m² · 2 bed
 
-[All 9 homes in the United Kingdom](https://realhunt.co/homes/united-kingdom)
+[All 19 homes in the United Kingdom](https://realhunt.co/homes/united-kingdom)
 
 [Costs, taxes and sources for United Kingdom](https://realhunt.co/costs/united-kingdom) · [Buying-cost calculator for United Kingdom](https://realhunt.co/buying-costs/united-kingdom) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

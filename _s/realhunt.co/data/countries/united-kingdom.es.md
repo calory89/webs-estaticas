@@ -1,6 +1,6 @@
 # Casas baratas en el Reino Unido: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 9 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 9 casas es de 121.000 € (1.505 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 71.664 € y la más cara, 198.400 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de el Reino Unido es solo orientativa.
+A 18 de diciembre de 2026, RealHunt publica 19 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 19 casas es de 95.449 € (1.150 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 60.910 € y la más cara, 198.400 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-kingdom · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 9 (muestra pequeña) |
-| Precio de salida mediano | 121.000 € |
-| Precio mediano por m² | 1.505 € (9 casas de superficie conocida) |
-| Superficie mediana | 88 m² |
-| La más barata y la más cara | 71.664 € · 198.400 € |
-| Nota RealHunt mediana (de 70 a 98) | 83 |
+| Casas en RealHunt | 19 |
+| Precio de salida mediano | 95.449 € |
+| Precio mediano por m² | 1.150 € (19 casas de superficie conocida) |
+| Superficie mediana | 85 m² |
+| La más barata y la más cara | 60.910 € · 198.400 € |
+| Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna parte del Reino Unido ni se necesita visado, pero la compra no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Los propietarios u ocupantes pagan el council tax al ayuntamiento, y muchos ayuntamientos de Inglaterra cobran a las segundas viviendas un recargo de hasta el 100% desde abril de 2025. |
@@ -48,7 +48,55 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-kingdom
 
-## Las 9 casas, de mejor a peor nota
+## Las 19 casas, de mejor a peor nota
+
+### Casa adosada de tres dormitorios con habitación abuhardillada en Shildon
+
+60.910 € · Shildon, County Durham · 128 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-18
+
+Una casa adosada de unos 128 m² en Albert Street en Shildon, Condado de Durham, a un corto paseo del centro de la ciudad y vendida sin cadena de ventas. Un vestíbulo de entrada, un salón, un comedor y una cocina en la planta baja; un dormitorio principal, dos dormitorios más y un baño en la planta alta, y escaleras a una habitación abuhardillada para almacenamiento. Un pequeño patio delantero y un patio cerrado trasero con puerta al callejón. Conexiones de autobús a Darlington, Durham y Newcastle; la A689 conduce a la A1(M). Precio solicitado £50.950 (unos €60.910), unos €476/m².
+
+https://realhunt.co/es/deal/gb-shildon-house-61k-5beg
+
+### Casa adosada de dos dormitorios con patio cerrado en Dean Cottages, Eldon Lane
+
+65.752 € · Eldon Lane, Bishop Auckland, County Durham · 86 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-18
+
+Una casa adosada central de aproximadamente 86 m² en Dean Cottages en Eldon Lane, aproximadamente 2,4 km del centro de Bishop Auckland, vendida sin cadena de ventas posterior. Un porche de entrada, una sala de estar, un comedor, una cocina y un cuarto de baño en la planta baja y dos dormitorios dobles en la planta superior, con pintura fresca y suelos laminados en las fotos. Un patio cerrado en la parte trasera con puerta al callejón; autobuses a Darlington, Durham y Newcastle. Precio solicitado 55.000 £ (aproximadamente 65.752 €), aproximadamente 765 €/m².
+
+https://realhunt.co/es/deal/gb-bishop-auckland-house-66k-w030
+
+### Casa adosada de dos dormitorios con gran patio trasero en Auckland Terrace, Shildon
+
+71.729 € · Shildon, County Durham · 84 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-18
+
+Una casa adosada de aproximadamente 84 m² en Auckland Terrace en Shildon, Condado de Durham, a un corto paseo de las tiendas de la ciudad y vendida sin cadena de compraventa pendiente. Un vestíbulo de entrada, un salón y una cocina en la planta baja; un dormitorio principal, un segundo dormitorio y un baño familiar en la planta superior; calefacción central de gas. Un gran patio bajo mantenimiento en la parte trasera; conexiones de autobús y ferrocarril a Darlington y Durham. Se pide 60.000 £ (aproximadamente 71.729 €), aproximadamente 854 €/m².
+
+https://realhunt.co/es/deal/gb-shildon-house-72k-jhkn
+
+### Casa adosada de dos dormitorios con chimenea y patio trasero en Spennymoor
+
+71.729 € · Spennymoor, County Durham · 82 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-18
+
+Una casa adosada de aproximadamente 82 m² en Edward Street en Spennymoor, Condado de Durham, cerca de supermercados, tiendas, cafés y escuelas y vendida sin cadena de ventas posterior. Un recibidor de entrada, una sala de estar con chimenea, un comedor y una cocina en la planta baja; un dormitorio principal, un segundo dormitorio y un cuarto de baño en la planta superior; calefacción central de gas. Aparcamiento en la calle al frente y un patio cerrado en la parte trasera con puerta al callejón; la carretera A689 lleva a la A1(M). Precio solicitado 60.000 £ (aproximadamente 71.729 €), aproximadamente 875 €/m².
+
+https://realhunt.co/es/deal/gb-spennymoor-house-72k-fsb6
+
+### Piso de dos dormitorios en planta baja reformado con cocina moderna en Greenock
+
+73.522 € · Greenock, Inverclyde · 71 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
+
+Un piso en planta baja de unos 71 m² en Murdieston Street en Greenock, completamente reformado con acabados contemporáneos y presentado recientemente. Un vestíbulo de entrada, un salón luminoso con chimenea, una cocina equipada mejorada, dos dormitorios dobles y un baño moderno, con calefacción central de gas y jardín. Algunas habitaciones tienen vistas a espacios verdes y colinas. Cerca de servicios locales y conexiones de transporte en el Clyde. Precio solicitado £61.500 (unos €73.522), unos €1.036/m².
+
+https://realhunt.co/es/deal/gb-greenock-flat-74k-09w5
+
+### Dúplex maisonette de tres dormitorios con vistas hacia la bahía de Rothesay en la Isla de Bute
+
+89.661 € · Rothesay, Isle of Bute, Argyll and Bute · 87 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
+
+Una maisonette de aproximadamente 87 m² en el primer piso y piso abuhardillado de un edificio en Castle Street en Rothesay, la ciudad principal de la Isla de Bute, cerca del centro de la ciudad y la terminal de transbordadores. Una sala de estar, una cocina, tres dormitorios y un cuarto de baño, con un jardín compartido; el agente señala vistas a través de los tejados hacia la bahía de Rothesay. Precio solicitado 75.000 £ (aproximadamente 89.661 €), aproximadamente 1.031 €/m².
+
+https://realhunt.co/es/deal/gb-rothesay-duplex-90k-tnl1
 
 ### Casa de dos dormitorios con jardín y aparcamiento propio en Wingate, Condado de Durham
 
@@ -74,6 +122,14 @@ Esta casa adosada moderna está en buen estado y se ofrece sin cadena de compra.
 
 https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 
+### Casa adosada de piedra de dos dormitorios en el pueblo de Cockfield
+
+83.684 € · Cockfield, County Durham · 72 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
+
+Una casa adosada tradicional de piedra de aproximadamente 72 m² en Model Terrace en Cockfield, un pueblo tranquilo semirrural en el Condado de Durham con una escuela primaria y una tienda, a corta distancia en coche de Barnard Castle y Bishop Auckland, vendida sin cadena de ventas posterior. Un porche de entrada, una sala de estar con chimenea, una cocina y un cuarto de baño en la planta baja, dos dormitorios dobles en la planta superior, calefacción eléctrica. Un patio amurallado al frente y un patio cerrado con un cobertizo de ladrillo en la parte trasera. Precio solicitado 70.000 £ (aproximadamente 83.684 €), aproximadamente 1.162 €/m².
+
+https://realhunt.co/es/deal/gb-cockfield-house-84k-qkum
+
 ### Casa adosada de 2 dormitorios con altillo en Peterlee
 
 71.664 € · Peterlee, Durham · 88 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
@@ -81,6 +137,14 @@ https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 Una casa adosada de dos dormitorios en Peterlee, County Durham, dentro del alcance del centro de la ciudad, tiendas y escuelas, con una superficie más grande de lo habitual, dos dormitorios dobles y un altillo. Las fotos muestran habitaciones recién decoradas con suelos nuevos. Precio solicitado 71.664 €, aproximadamente 814 €/m².
 
 https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb
+
+### Casa adosada central de dos dormitorios con patio trasero cerca del centro de Bishop Auckland
+
+89.661 € · Bishop Auckland, County Durham · 78 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-18
+
+Una casa adosada central de dos dormitorios de aproximadamente 78 m² en Queens Road en Bishop Auckland, Condado de Durham, a corta distancia a pie del centro de la ciudad y vendida sin cadena de ventas posterior. Un recibidor de entrada, una sala de estar, un comedor y una cocina en la planta baja; un dormitorio principal, un segundo dormitorio y un cuarto de baño familiar en la planta superior; calefacción central de gas. Aparcamiento en la calle al frente y un patio bajo mantenimiento en la parte trasera con puerta al callejón. La carretera A688 lleva a la A1(M), con autobuses y trenes a Darlington, Durham y Newcastle. Precio solicitado 75.000 £ (aproximadamente 89.661 €), aproximadamente 1.150 €/m².
+
+https://realhunt.co/es/deal/gb-bishop-auckland-house-90k-pf54
 
 ### Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de Macduff
 
@@ -106,6 +170,14 @@ Se piden £172,500 (aproximadamente €198,400) por una casa adosada de época d
 
 https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k
 
+### Piso en planta baja de tres dormitorios con sus propios jardines frontal y lateral en Rothesay
+
+101.616 € · Rothesay, Isle of Bute, Argyll and Bute · 88 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
+
+Un espacioso piso en planta baja de tres dormitorios de aproximadamente 88 m² en 25 Roslin Crescent en Rothesay en la Isla de Bute, en una zona residencial con vistas elevadas y buen almacenamiento, ofrecido a precio fijo. Una sala de estar, una cocina, tres dormitorios dobles y un cuarto de ducha, más jardines frontal y lateral solo para este piso. El centro de la ciudad, la terminal de transbordadores y las escuelas están a aproximadamente diez minutos a pie, y un parque a cinco. Precio solicitado 85.000 £, precio fijo (aproximadamente 101.616 €), aproximadamente 1.155 €/m².
+
+https://realhunt.co/es/deal/gb-rothesay-flat-102k-hkaa
+
 ### Casa adosada de dos dormitorios renovada con garaje en el histórico Greyabbey, Irlanda del Norte
 
 195.400 € · Greyabbey, Northern Ireland · 80 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
@@ -113,6 +185,14 @@ https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garag
 Se pide £169,950 (aproximadamente €195,400) por una casa adosada de 80 m² en el corazón del histórico Greyabbey, completamente renovada en los últimos cinco años. En la planta baja hay un salón comedor de planta abierta luminoso, una cocina moderna con electrodomésticos integrados y un WC. En la planta superior hay dos dormitorios dobles, el principal con baño en suite, más un cuarto de baño familiar. Un garaje y taller sustancial se sitúan detrás de la casa, con aparcamiento en la calle al frente. Es llave en mano y se vende como vivienda o base de vacaciones; actualmente se gestiona como alquiler vacacional. Contribuciones £1,299 al año.
 
 https://realhunt.co/es/deal/uk-greyabbey-renovated-end-terrace-garage-170k
+
+### Cottage de dos dormitorios con garaje y entrada doble en la aldea de Cockfield
+
+119.549 € · Cockfield, County Durham · 85 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-18
+
+Un cottage espacioso de dos dormitorios de aproximadamente 85 m² en Comer Terrace en Cockfield, una aldea tranquila en County Durham con una tienda y una escuela primaria, a corta distancia en coche de Barnard Castle y Bishop Auckland. Un hall de entrada, una sala de estar, un comedor, una cocina y un área de servicios en la planta baja; un dormitorio principal, un segundo dormitorio doble y un baño familiar en la planta superior. Una entrada doble y un garaje en la parte trasera para aparcamiento y almacenamiento, y un jardín bajo mantenimiento. Precio solicitado £100,000 (aproximadamente €119,549), aproximadamente €1,406/m².
+
+https://realhunt.co/es/deal/gb-cockfield-cottage-120k-0urb
 
 ### Cottage tradicional de dos dormitorios con estufa de leña y jardín grande en Whithorn, Galloway
 

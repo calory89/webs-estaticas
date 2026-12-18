@@ -1,6 +1,6 @@
 # Cheap homes in Argentina: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 4 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 4 homes is €151,645 (€842 per m², from the 4 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 4 homes this is a small sample, so the median for Argentina is a rough guide.
+On 18 December 2026, RealHunt lists 6 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 6 homes is €106,798 (€760 per m², from the 6 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 6 homes this is a small sample, so the median for Argentina is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/argentina · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 4 (small sample) |
-| Median asking price | €151,645 |
-| Median price per m² | €842 (4 homes with a known size) |
-| Median size | 180 m² |
+| Homes on RealHunt | 6 (small sample) |
+| Median asking price | €106,798 |
+| Median price per m² | €760 (6 homes with a known size) |
+| Median size | 120 m² |
 | Cheapest and most expensive | €71,063 · €186,896 |
 | Median RealHunt score (70 to 98) | 84 |
 | Date of these figures | 18 December 2026 |
 
-## The 4 homes, best score first
+## The 6 homes, best score first
 
 ### Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province
 
@@ -26,6 +26,22 @@ Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://
 Fully renovated house in Burzaco with 3 bedrooms and 106 m2 of living area. The home has a living room, a wooden mezzanine and a spacious kitchen-diner. Two bedrooms, a full bathroom and an enclosed winter garden with its own full bathroom complete the layout. Outside there is a front garden, a patio and an open rear garden with a built-in swimming pool. There is also a driveway with a sliding gate and 3,821 sq ft of land. Asking €106,798, about €1,008/m².
 
 https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k
+
+### Three-bedroom chalet with a garden, barbecue patio and garage in Almirante Brown
+
+€79,208 · Almirante Brown, Buenos Aires · 120 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-18
+
+A brick chalet-style house of about 120 m² in Almirante Brown, in the southern suburbs of Greater Buenos Aires, behind a gated front garden and driveway. A living room, a kitchen-diner, three bedrooms, two bathrooms and a laundry room, plus a covered garage, a patio with a barbecue (parrilla) and a sink, a lawn and a storage shed. Asking about €79,208, about €660/m².
+
+https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu
+
+### Three-bedroom house with a swimming pool and barbecue patio in Longchamps
+
+€84,548 · Longchamps, Almirante Brown, Buenos Aires · 120 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A single-storey house of about 120 m² in Longchamps (Almirante Brown), in the southern suburbs of Greater Buenos Aires, with a front driveway for a car. A large living and dining room with a gas fireplace, three bedrooms, a bathroom and a kitchen, and at the back a patio with a swimming pool, a barbecue (parrilla) and a storage shed. Asking about €84,548, about €705/m².
+
+https://realhunt.co/deal/ar-longchamps-house-85k-c8u9
 
 ### 4-bedroom house on two plots with a garden and barbecue in Avellaneda
 

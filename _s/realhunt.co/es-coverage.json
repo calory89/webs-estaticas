@@ -1,8 +1,8 @@
 {
- "noindex_copies": 16,
+ "noindex_copies": 13,
  "written_by_hand": {
-  "pages": 2241,
-  "words": 3886836,
+  "pages": 2343,
+  "words": 4086558,
   "english": 33,
   "failed": [
    {
@@ -56,7 +56,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-agano-forest-cabin-23k-775004",
     "english": 1,
-    "words": 1800,
+    "words": 1916,
     "hits": [
      "map"
     ]
@@ -81,7 +81,7 @@
    {
     "url": "https://realhunt.co/es/deal/DdWPFmBkdhr",
     "english": 1,
-    "words": 1638,
+    "words": 1675,
     "hits": [
      "map"
     ]
@@ -89,7 +89,7 @@
    {
     "url": "https://realhunt.co/es/deal/DdL76VHCMsm",
     "english": 1,
-    "words": 1742,
+    "words": 1738,
     "hits": [
      "map"
     ]
@@ -97,7 +97,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dc07Tz9DoUf",
     "english": 1,
-    "words": 1786,
+    "words": 1803,
     "hits": [
      "map"
     ]
@@ -113,7 +113,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcTSbXtj9qu",
     "english": 1,
-    "words": 1761,
+    "words": 1887,
     "hits": [
      "map"
     ]
@@ -121,7 +121,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcjKIfMDIaB",
     "english": 1,
-    "words": 1717,
+    "words": 1763,
     "hits": [
      "map"
     ]
@@ -146,7 +146,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k",
     "english": 1,
-    "words": 1772,
+    "words": 1990,
     "hits": [
      "map"
     ]
@@ -154,7 +154,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-miura-misaki-four-bed-house-2004-80k",
     "english": 1,
-    "words": 1887,
+    "words": 1968,
     "hits": [
      "map"
     ]
@@ -162,7 +162,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-nasushiobara-refreshed-2009-house-105k",
     "english": 1,
-    "words": 1891,
+    "words": 1978,
     "hits": [
      "map"
     ]
@@ -170,7 +170,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-shima-2018-house-large-plot-85k-596606",
     "english": 1,
-    "words": 1872,
+    "words": 1965,
     "hits": [
      "map"
     ]
@@ -178,7 +178,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-awaji-misawa-house-54k-788413",
     "english": 1,
-    "words": 1909,
+    "words": 1921,
     "hits": [
      "map"
     ]
@@ -186,7 +186,7 @@
    {
     "url": "https://realhunt.co/es/deal/Da7vZIFDIuo",
     "english": 1,
-    "words": 1737,
+    "words": 1749,
     "hits": [
      "map"
     ]
@@ -194,7 +194,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcjCuYlkrFY",
     "english": 1,
-    "words": 1606,
+    "words": 1605,
     "hits": [
      "map"
     ]
@@ -202,7 +202,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcbA4gjAVct",
     "english": 1,
-    "words": 1742,
+    "words": 1825,
     "hits": [
      "map"
     ]
@@ -210,7 +210,7 @@
    {
     "url": "https://realhunt.co/es/deal/DbA4_hKEThx",
     "english": 1,
-    "words": 1688,
+    "words": 1768,
     "hits": [
      "map"
     ]
@@ -218,7 +218,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcEQh3AjBbN",
     "english": 1,
-    "words": 1688,
+    "words": 1687,
     "hits": [
      "map"
     ]
@@ -226,7 +226,7 @@
    {
     "url": "https://realhunt.co/es/deal/DdJ6Zs_DcnX",
     "english": 1,
-    "words": 1618,
+    "words": 1621,
     "hits": [
      "map"
     ]
@@ -234,7 +234,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dc56aI-icMP",
     "english": 1,
-    "words": 1740,
+    "words": 1797,
     "hits": [
      "map"
     ]
@@ -242,7 +242,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dbk8HHgCAHX",
     "english": 1,
-    "words": 1807,
+    "words": 1819,
     "hits": [
      "map"
     ]
@@ -250,7 +250,7 @@
    {
     "url": "https://realhunt.co/es/deal/Db59YYrjN5h",
     "english": 1,
-    "words": 1697,
+    "words": 1714,
     "hits": [
      "map"
     ]
@@ -259,35 +259,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 1986,
+ "twins": 2059,
  "groups": {
   "homes": {
-   "pages": 2125,
-   "twins": 2125,
+   "pages": 2227,
+   "twins": 2227,
    "words": 0,
    "english": 0,
-   "by_hand": 2125,
+   "by_hand": 2227,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1340,
-   "twins": 1340,
-   "words": 1213201,
+   "pages": 1413,
+   "twins": 1413,
+   "words": 1286565,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3497,
+   "words": 3776,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 84.73
+   "spanish_pct": 85.86
   },
   "content": {
    "pages": 688,
    "twins": 686,
-   "words": 573892,
+   "words": 573915,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.98

@@ -1,8 +1,11 @@
 ﻿url,country,region,price_eur,size_sqm,bedrooms,score,added,airport_km,flood_indicator
 https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00,Argentina,Córdoba,71063,100,2,83,2026-12-14,30,
+https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu,Argentina,Buenos Aires,79208,120,3,85,2026-12-18,14,
+https://realhunt.co/deal/ar-longchamps-house-85k-c8u9,Argentina,Buenos Aires,84548,120,3,84,2026-12-18,14,
 https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k,Argentina,Buenos Aires Province,106798,106,3,88,2026-11-28,14,
 https://realhunt.co/deal/ar-epuyen-house-mountain-views-deck-152k,Argentina,Cushamen,151645,180,3,82,2026-12-10,77,
 https://realhunt.co/deal/ar-avellaneda-house-187k-cwqa,Argentina,Buenos Aires,186896,246,4,84,2026-12-14,13,
+https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5,Austria,Styria,139000,378,,84,2026-12-18,87,
 https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k,Austria,Styria,149000,150,2,85,2026-11-18,54,low
 https://realhunt.co/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k,Austria,Mistelbach (Lower Austria),197000,81,2,79,2026-11-21,52,
 https://realhunt.co/deal/be-herstal-house-99k-wi6v,Belgium,Liège,99000,199,4,91,2026-12-03,13,
@@ -49,6 +52,7 @@ https://realhunt.co/deal/br-tibau-do-sul-furnished-villa-green-views-224k,Brazil
 https://realhunt.co/deal/br-armacao-dos-buzios-house-private-deck-buzios-218k,Brazil,Rio de Janeiro,225026,175,3,81,2026-12-10,131,
 https://realhunt.co/deal/br-porto-seguro-house-pool-sea-views-227k,Brazil,Bahia,226586,250,4,85,2026-12-10,2,
 https://realhunt.co/deal/bg-uglen-house-20k-h3qe,Bulgaria,Lovech,20450,230,,93,2026-12-06,,
+https://realhunt.co/deal/bg-kula-house-32k-s9ax,Bulgaria,Vidin,32000,168,5,91,2026-12-18,81,
 https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k,Bulgaria,Vidin,45000,94,2,90,2026-11-29,90,
 https://realhunt.co/deal/bg-novo-selo-renovated-house-garden-52k,Bulgaria,Vidin,52000,99,2,88,2026-11-29,90,
 https://realhunt.co/deal/bg-byala-58k-fbw62u,Bulgaria,Varna,58900,53,1,92,2026-10-05,40,low
@@ -64,15 +68,34 @@ https://realhunt.co/deal/ca-belleterre-move-in-ready-house-garage-54k,Canada,Que
 https://realhunt.co/deal/ca-temiscaming-house-56k-f2ai,Canada,Quebec,55501,148,3,91,2026-12-13,47,
 https://realhunt.co/deal/bulyea-55842,Canada,Saskatchewan,55842,62,2,88,2026-09-23,63,low
 https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k,Canada,Minganie-Basse-Côte-Nord,62901,85,3,88,2026-11-29,60,
+https://realhunt.co/deal/ca-riviere-au-tonnerre-house-65k-cb9b,Canada,Quebec,64712,130,3,86,2026-12-18,60,
+https://realhunt.co/deal/ca-l-ascension-de-patapedia-house-68k-j6li,Canada,Quebec,67948,140,3,86,2026-12-18,105,
 https://realhunt.co/deal/avonlea-68327,Canada,Saskatchewan,68327,77,2,88,2026-09-23,54,low
+https://realhunt.co/deal/ca-ripon-house-71k-c3uu,Canada,Quebec,71184,98,4,88,2026-12-18,40,
+https://realhunt.co/deal/ca-laforce-house-71k-1flf,Canada,Quebec,71184,81,3,83,2026-12-18,75,
 https://realhunt.co/deal/ca-montpellier-house-77k-e76s,Canada,Quebec,76721,214,3,91,2026-12-13,48,
+https://realhunt.co/deal/ca-notre-dame-du-nord-house-83k-cu0p,Canada,Quebec,83479,83,2,80,2026-12-18,84,
+https://realhunt.co/deal/ca-port-mouton-farmhouse-83k-jena,Canada,Nova Scotia,83479,136,4,84,2026-12-18,153,
+https://realhunt.co/deal/ca-tusket-house-84k-8pwb,Canada,Nova Scotia,84061,109,4,81,2026-12-18,161,
 https://realhunt.co/deal/glace-bay-86962,Canada,Nova Scotia,86962,124,2,94,2026-09-23,8,low
+https://realhunt.co/deal/ca-port-cartier-house-90k-g3bn,Canada,Quebec,89950,85,2,81,2026-12-18,89,
 https://realhunt.co/deal/ca-mulgrave-90k-623450,Canada,Nova Scotia,90400,215,3,92,2026-10-05,121,low
+https://realhunt.co/deal/ca-saint-come-liniere-house-91k-kf24,Canada,Quebec,90533,117,3,83,2026-12-18,105,
+https://realhunt.co/deal/ca-saint-louis-de-blandford-house-91k-vyqs,Canada,Quebec,90597,123,1,83,2026-12-18,78,
 https://realhunt.co/deal/hughes-brook-92552,Canada,Newfoundland,92552,62,2,81,2026-09-23,49,low
 https://realhunt.co/deal/astle-93111,Canada,New Brunswick,93111,94,2,86,2026-09-23,61,low
+https://realhunt.co/deal/ca-temiscaming-cottage-95k-l6as,Canada,Quebec,95451,113,2,82,2026-12-18,54,
+https://realhunt.co/deal/ca-new-richmond-house-96k-bkns,Canada,Quebec,96421,143,3,84,2026-12-18,31,
 https://realhunt.co/deal/shearstown-99323,Canada,Newfoundland,99323,79,2,85,2026-09-23,40,low
 https://realhunt.co/deal/minto-99323,Canada,New Brunswick,99323,83,2,85,2026-09-23,43,low
 https://realhunt.co/deal/ca-grande-anse-99k-148091,Canada,New Brunswick,99500,107,4,86,2026-10-05,35,low
+https://realhunt.co/deal/ca-chandler-house-103k-kmgo,Canada,Quebec,103216,104,2,82,2026-12-18,49,
+https://realhunt.co/deal/ca-les-mechins-house-109k-usi8,Canada,Quebec,109364,194,4,86,2026-12-18,90,
+https://realhunt.co/deal/ca-paspebiac-house-109k-d1vj,Canada,Quebec,109364,124,3,84,2026-12-18,14,
+https://realhunt.co/deal/ca-mont-joli-bungalow-113k-d5ii,Canada,Quebec,113247,106,4,82,2026-12-18,3,
+https://realhunt.co/deal/ca-l-ascension-house-113k-e1ix,Canada,Quebec,113247,214,2,85,2026-12-18,115,
+https://realhunt.co/deal/ca-causapscal-house-116k-nnh7,Canada,Quebec,115835,173,5,84,2026-12-18,77,
+https://realhunt.co/deal/ca-winnipeg-house-116k-kj78,Canada,Manitoba,116418,106,3,82,2026-12-18,6,
 https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k,Canada,Newfoundland,123400,203,5,90,2026-11-20,77,low
 https://realhunt.co/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k,Canada,Nova Scotia,124000,106,3,88,2026-11-20,63,low
 https://realhunt.co/deal/ca-pictou-ns-cottage-new-kitchen-200k,Canada,Nova Scotia,127100,132,3,86,2026-11-18,75,low
@@ -92,6 +115,7 @@ https://realhunt.co/deal/cv-povoacao-velha-house-220k-ncw0,Cape Verde,Boa Vista,
 https://realhunt.co/deal/cv-sal-rei-apartment-223k-vhv1,Cape Verde,Boa Vista,223000,220,1,84,2026-12-14,5,
 https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61,Chile,Valparaíso,63980,265,1,92,2026-12-06,69,
 https://realhunt.co/deal/cl-artificio-house-71k-gpl8,Chile,La Calera,71292,116,4,84,2026-12-14,71,
+https://realhunt.co/deal/cl-quillota-house-74k-89wm,Chile,Valparaíso,74118,102,2,84,2026-12-18,70,
 https://realhunt.co/deal/cl-villa-el-olivar-house-88k-z6a6,Chile,Santiago Metropolitan Region,88463,160,5,91,2026-12-03,24,
 https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k,Chile,Valparaíso Region,105455,126,3,89,2026-11-28,61,
 https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd,Chile,Los Lagos,109680,200,6,86,2026-12-14,35,
@@ -638,13 +662,22 @@ https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k,Estonia,Pär
 https://realhunt.co/deal/ee-rakvere-renovated-log-house-yard-179k,Estonia,Lääne-Viru County,179000,91,2,75,2026-12-10,87,
 https://realhunt.co/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k,Estonia,Tõrva vald,190000,137,6,77,2026-12-10,57,
 https://realhunt.co/deal/ee-pihlaspea-log-cottage-near-beach-229k,Estonia,Haljala vald,229000,88,3,76,2026-12-10,73,
+https://realhunt.co/deal/fi-tornio-house-25k-qi45,Finland,Lapland,25000,80,3,90,2026-12-18,13,
+https://realhunt.co/deal/fi-meltosjarvi-house-29k-ezgd,Finland,Lapland,29000,106,3,89,2026-12-18,53,
+https://realhunt.co/deal/fi-mantyharju-house-39k-l2hh,Finland,South Savo,39000,94,3,86,2026-12-18,79,
+https://realhunt.co/deal/fi-ylitornio-house-42k-sg5p,Finland,Lapland,42000,70,1,83,2026-12-18,71,
 https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k,Finland,Valkeakoski,44900,80,2,90,2026-11-29,29,
+https://realhunt.co/deal/fi-tornio-house-46k-cmgh,Finland,Lapland,46000,93,2,86,2026-12-18,19,
+https://realhunt.co/deal/fi-mantyharju-house-48k-bau1,Finland,South Savo,48000,116,3,84,2026-12-18,79,
 https://realhunt.co/deal/fi-juoksenki-bungalow-garden-terrace-river-48k,Finland,Lapland,48000,120,3,91,2026-11-28,87,
 https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k,Finland,Pello,49000,95,2,90,2026-11-29,75,
 https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k,Finland,Lapland,49000,143,4,92,2026-11-28,75,
+https://realhunt.co/deal/fi-hirvensalmi-house-49k-9q6a,Finland,South Savo,49000,119,3,84,2026-12-18,97,
 https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k,Finland,Pello,59000,120,3,91,2026-11-29,85,
 https://realhunt.co/deal/fi-kauliranta-well-maintained-house-garden-59k,Finland,Kauliranta,59000,116,2,91,2026-11-29,86,
+https://realhunt.co/deal/fi-karunki-house-59k-daos,Finland,Lapland,59000,100,2,82,2026-12-18,38,
 https://realhunt.co/deal/fi-aavasaksa-well-kept-house-barn-garage-59k,Finland,Aavasaksa,59000,86,3,89,2026-11-29,76,
+https://realhunt.co/deal/fi-keminmaa-townhouse-89k-h66o,Finland,Lapland,89418,133,3,84,2026-12-18,3,
 https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k,Finland,Keminmaa,128000,215,5,93,2026-11-29,3,
 https://realhunt.co/deal/fi-valkeakoski-renovated-wooden-house-terrace-garden-134k,Finland,Pirkanmaa,134000,150,4,90,2026-11-28,29,
 https://realhunt.co/deal/fr-saint-etienne-39k-705662,France,Saint-Étienne,39000,45,1,84,2026-10-13,63,low
@@ -704,6 +737,7 @@ https://realhunt.co/deal/fr-ruffec-townhouse-commercial-suites-terrace-100k,Fran
 https://realhunt.co/deal/fr-availles-limouzine-house-fireplaces-barn-land-80k,France,Vienne,79900,122,6,88,2026-11-28,51,
 https://realhunt.co/deal/fr-montauban-de-bretagne-house-80k-zpqs,France,Ille-et-Vilaine,79935,151,5,85,2026-12-14,27,
 https://realhunt.co/deal/fr-jouac-village-house-garden-garage-80k,France,Limousin,80000,77,2,83,2026-11-28,55,
+https://realhunt.co/deal/fr-val-d-oire-et-gartempe-house-82k-sqvw,France,Haute-Vienne,81700,262,3,89,2026-12-18,46,
 https://realhunt.co/deal/fr-chalvraines-stone-house-garden-terrace-cellar-82k,France,Haute-Marne,81700,82,3,83,2026-11-28,100,
 https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k,France,Vienne,82000,83,2,86,2026-11-28,48,
 https://realhunt.co/deal/fr-l-absie-renovated-stone-village-house-garden-84k,France,Deux-Sèvres,84000,85,2,83,2026-11-28,68,
@@ -720,9 +754,11 @@ https://realhunt.co/deal/fr-tournus-historic-townhouse-covered-outdoor-area-89k,
 https://realhunt.co/deal/fr-saint-severin-stone-townhouse-shared-garden-character-89k,France,Charente,89250,79,3,81,2026-11-28,58,
 https://realhunt.co/deal/fr-colondannes-stone-house-terrace-barn-garden-90k,France,Limousin,89500,82,3,82,2026-11-28,58,
 https://realhunt.co/deal/fr-marmande-stone-country-house-garden-outbuildings-90k,France,Lot-et-Garonne,89500,105,2,85,2026-11-28,47,
+https://realhunt.co/deal/fr-daumazan-sur-arize-house-90k-zopc,France,Ariège,90000,198,6,86,2026-12-18,54,
 https://realhunt.co/deal/fr-ploerdut-good-condition-house-conservatory-garden-91k,France,Brittany,91120,103,2,85,2026-11-28,93,
 https://realhunt.co/deal/fr-jaulnay-village-house-fireplace-barn-garden-93k,France,Indre-et-Loire,93090,125,3,86,2026-11-28,41,
 https://realhunt.co/deal/fr-boubers-sur-canche-terraced-village-house-garden-94k,France,Pas-de-Calais,94000,86,2,82,2026-11-28,69,
+https://realhunt.co/deal/fr-saint-denis-de-jouhet-farmhouse-95k-oylt,France,Indre,95000,154,3,88,2026-12-18,91,
 https://realhunt.co/deal/fr-quistinic-stone-house-fireplace-outbuilding-95k,France,Brittany,95000,78,3,77,2026-11-28,106,
 https://realhunt.co/deal/fr-jousse-stone-house-courtyard-garden-95k,France,Poitou-Charentes,95000,83,3,84,2026-11-28,42,
 https://realhunt.co/deal/fr-le-neufour-restored-timber-house-garden-terrace-95k,France,Lorraine,95000,150,4,89,2026-11-28,69,
@@ -747,6 +783,7 @@ https://realhunt.co/deal/fr-davejean-renovated-village-house-garden-views-99k,Fr
 https://realhunt.co/deal/fr-chailley-farmhouse-pool-garden-timber-beams-99k,France,Burgundy,99000,107,2,83,2026-11-28,85,
 https://realhunt.co/deal/fr-la-bastide-de-besplas-renovated-village-house-fireplace-100k,France,Ariège,99510,102,2,84,2026-11-28,52,
 https://realhunt.co/deal/fr-argenton-sur-creuse-connected-houses-garden-views-100k,France,Indre,99510,130,3,86,2026-11-28,85,
+https://realhunt.co/deal/fr-villeneuve-sur-lot-townhouse-100k-pr8e,France,Lot-et-Garonne,99900,240,5,88,2026-12-18,49,
 https://realhunt.co/deal/fr-pressac-village-house-river-views-outbuilding-100k,France,Vienne,99950,103,3,84,2026-11-28,55,
 https://realhunt.co/deal/fr-couiza-renovated-character-house-cellar-100k,France,Languedoc,99950,133,2,86,2026-11-28,31,
 https://realhunt.co/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k,France,Haute-Vienne,99999,180,4,91,2026-11-28,40,
@@ -1136,8 +1173,11 @@ https://realhunt.co/deal/it-alanno-ready-townhouse-balconies-cellar-village-59k,
 https://realhunt.co/deal/Dc26pZMj0VD,Italy,Lazio,64000,,,81,2026-09-23,88,low
 https://realhunt.co/deal/it-cisternino-65k-4hcrku,Italy,Apulia,65000,45,1,75,2026-10-05,45,low
 https://realhunt.co/deal/it-loazzolo-village-cottage-garden-hill-view-68k,Italy,Asti (Piedmont),68000,87,2,82,2026-11-21,52,
+https://realhunt.co/deal/it-vico-pancellorum-house-69k-gs5o,Italy,Lucca,69000,254,4,86,2026-12-18,40,
+https://realhunt.co/deal/it-castel-di-ieri-house-70k-ne83,Italy,L'Aquila,70000,193,4,87,2026-12-18,51,
 https://realhunt.co/deal/it-locorotondo-75k-3me3r0,Italy,Apulia,75000,45,1,75,2026-10-05,54,low
 https://realhunt.co/deal/Dc8Edq5j8H_,Italy,Tuscany,75000,,,80,2026-09-23,60,low
+https://realhunt.co/deal/it-murazzano-house-80k-o9au,Italy,Cuneo,80000,226,7,85,2026-12-18,32,
 https://realhunt.co/deal/DcdKWJrleVQ,Italy,Tuscany,80000,,,77,2026-09-23,,low
 https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k,Italy,Umbria,82000,76,2,82,2026-11-27,30,
 https://realhunt.co/deal/DdDyY8OgGIP,Italy,Tuscany,83000,,,80,2026-09-23,67,low
@@ -1226,19 +1266,41 @@ https://realhunt.co/deal/DcjCuYlkrFY,Japan,Wakayama,39560,,,85,2026-09-23,42,low
 https://realhunt.co/deal/DdWPFmBkdhr,Japan,Kagawa,43240,,,86,2026-09-23,27,low
 https://realhunt.co/deal/DdL76VHCMsm,Japan,Yamanashi,44160,,,75,2026-09-23,93,low
 https://realhunt.co/deal/DcjKIfMDIaB,Japan,Kyoto,49680,,,86,2026-09-23,39,low
+https://realhunt.co/deal/jp-agano-house-53k-2zlo,Japan,Niigata,53204,235,,88,2026-12-18,19,
 https://realhunt.co/deal/Da7vZIFDIuo,Japan,Kyoto,54280,,,86,2026-09-23,54,low
 https://realhunt.co/deal/Dbk8HHgCAHX,Japan,Hyogo,54280,,,86,2026-09-23,53,low
 https://realhunt.co/deal/jp-awaji-misawa-house-54k-788413,Japan,Hyogo,54300,91,3,82,2026-11-18,35,low
+https://realhunt.co/deal/jp-niigata-house-55k-6o8c,Japan,Niigata,55082,232,,88,2026-12-18,16,
 https://realhunt.co/deal/DcTSbXtj9qu,Japan,Niigata,56120,120,5,86,2026-09-23,75,low
 https://realhunt.co/deal/DcEQh3AjBbN,Japan,Wakayama,56120,,,84,2026-09-23,44,low
 https://realhunt.co/deal/Dc07Tz9DoUf,Japan,Okayama,57040,,,86,2026-09-23,26,low
 https://realhunt.co/deal/Db59YYrjN5h,Japan,Okayama,57040,,2,86,2026-09-23,13,low
+https://realhunt.co/deal/jp-tagami-house-59k-xw9x,Japan,Niigata,59464,207,7,85,2026-12-18,29,
 https://realhunt.co/deal/Dc56aI-icMP,Japan,Shiga,62560,,,81,2026-09-23,74,low
+https://realhunt.co/deal/jp-nagaoka-house-69k-q1vv,Japan,Niigata,68853,220,,84,2026-12-18,45,
+https://realhunt.co/deal/jp-niigata-house-69k-uo3j,Japan,Niigata,68853,214,5,84,2026-12-18,34,
+https://realhunt.co/deal/jp-nagaoka-house-69k-bd59,Japan,Niigata,68853,162,,83,2026-12-18,45,
+https://realhunt.co/deal/jp-niigata-house-69k-0jpe,Japan,Niigata,68853,193,,84,2026-12-18,12,
+https://realhunt.co/deal/jp-yahiko-house-74k-r0db,Japan,Niigata,73860,195,,80,2026-12-18,38,
+https://realhunt.co/deal/jp-nagaoka-farmhouse-74k-ouiy,Japan,Niigata,73860,274,,86,2026-12-18,45,
+https://realhunt.co/deal/jp-niigata-house-75k-i9yq,Japan,Niigata,75112,248,,85,2026-12-18,25,
 https://realhunt.co/deal/DcbA4gjAVct,Japan,Fukui,78200,230,,85,2026-09-23,59,low
+https://realhunt.co/deal/jp-tsubame-house-78k-sedp,Japan,Niigata,78242,210,,81,2026-12-18,37,
 https://realhunt.co/deal/jp-miura-misaki-four-bed-house-2004-80k,Japan,Kanagawa,79500,83,4,78,2026-11-20,47,low
+https://realhunt.co/deal/jp-shibata-house-80k-zgw3,Japan,Niigata,80120,173,,82,2026-12-18,19,
+https://realhunt.co/deal/jp-niigata-house-80k-vzz7,Japan,Niigata,80120,246,,84,2026-12-18,21,
+https://realhunt.co/deal/jp-niigata-house-80k-seuc,Japan,Niigata,80120,181,,81,2026-12-18,12,
+https://realhunt.co/deal/jp-yahiko-house-81k-52vv,Japan,Niigata,81371,272,,85,2026-12-18,37,
+https://realhunt.co/deal/jp-niigata-house-81k-bhqo,Japan,Niigata,81371,281,,84,2026-12-18,12,
 https://realhunt.co/deal/jp-shima-2018-house-large-plot-85k-596606,Japan,Mie,84500,106,2,79,2026-11-18,62,medium
+https://realhunt.co/deal/jp-niigata-house-86k-bywl,Japan,Niigata,86379,211,,81,2026-12-18,14,
 https://realhunt.co/deal/DbA4_hKEThx,Japan,Kanagawa,91080,,,81,2026-09-23,47,low
+https://realhunt.co/deal/jp-niigata-house-93k-5yip,Japan,Niigata,92638,275,,82,2026-12-18,24,
+https://realhunt.co/deal/jp-niigata-house-100k-uxt1,Japan,Niigata,100149,257,,81,2026-12-18,29,
 https://realhunt.co/deal/jp-nasushiobara-refreshed-2009-house-105k,Japan,Tochigi,104600,98,3,75,2026-11-20,54,low
+https://realhunt.co/deal/jp-agano-house-124k-ioen,Japan,Niigata,123935,337,,82,2026-12-18,20,
+https://realhunt.co/deal/jp-tainai-farmhouse-125k-6h0v,Japan,Niigata,125187,333,,81,2026-12-18,27,
+https://realhunt.co/deal/jp-niigata-house-125k-zgy1,Japan,Niigata,125187,346,,82,2026-12-18,17,
 https://realhunt.co/deal/jp-matsue-yakumo-modern-2015-house-garden-125k,Japan,Shimane,125400,96,3,77,2026-11-20,16,low
 https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj,Latvia,Sabile,30000,162,,92,2026-12-06,86,
 https://realhunt.co/deal/lv-staicele-house-49k-idhj,Latvia,Limbaži,49000,249,,94,2026-12-06,67,
@@ -1286,6 +1348,7 @@ https://realhunt.co/deal/nl-amsterdam-335k-535568,Netherlands,Amsterdam,335000,7
 https://realhunt.co/deal/nl-amsterdam-340k-564864,Netherlands,Amsterdam,339500,82,4,85,2026-10-13,14,low
 https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb,Nicaragua,Managua,71063,170,3,92,2026-12-03,10,
 https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6,Nicaragua,Managua,76011,190,2,91,2026-12-03,44,
+https://realhunt.co/deal/ni-managua-house-131k-uem4,Nicaragua,Managua,130699,156,4,82,2026-12-18,9,
 https://realhunt.co/deal/DaYkWXMiFX4,Norway,Telemark,65431,,,81,2026-09-23,142,low
 https://realhunt.co/deal/pa-el-carate-house-65k-giy8,Panama,Los Santos,64968,130,2,90,2026-12-03,31,
 https://realhunt.co/deal/pa-rio-hato-house-67k-1p1h,Panama,Coclé,66767,118,2,83,2026-12-14,53,
@@ -1419,6 +1482,7 @@ https://realhunt.co/deal/pt-candal-e-carvalhais-renovated-house-solar-panels-bal
 https://realhunt.co/deal/pt-crato-fireplace-patio-garage-countryside-200k,Portugal,Alentejo,200000,157,2,80,2026-11-27,84,
 https://realhunt.co/deal/pt-figueira-stone-house-wine-cellar-garden-204k,Portugal,Pedrógão Grande,204500,157,2,78,2026-12-10,96,
 https://realhunt.co/deal/pt-martianas-rebuilt-house-panoramic-terrace-230k,Portugal,Fundão,230000,214,3,82,2026-12-10,87,
+https://realhunt.co/deal/ro-teleac-house-44k-fxgv,Romania,Mureș,43500,112,3,88,2026-12-18,37,
 https://realhunt.co/deal/ro-terebesti-house-46k-im5s,Romania,Satu Mare,46000,214,,95,2026-12-06,13,
 https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k,Romania,Satu Mare County,48000,112,2,94,2026-11-29,29,
 https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k,Romania,Bihor,50000,198,3,91,2026-12-06,39,
@@ -1427,6 +1491,7 @@ https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k,Romania,Mure�
 https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k,Romania,Timiș,89000,165,3,93,2026-11-28,23,
 https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k,Romania,Giurgiu,133000,175,3,89,2026-11-29,18,
 https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k,Romania,Timiș,164900,192,5,88,2026-11-29,26,
+https://realhunt.co/deal/sn-somone-villa-115k-c315,Senegal,Thiès,115000,150,4,90,2026-12-18,21,
 https://realhunt.co/deal/sn-somone-villa-149k-g08n,Senegal,Mbour,149000,150,3,87,2026-12-14,21,
 https://realhunt.co/deal/sn-somone-villa-152k-eoaz,Senegal,Mbour,152000,240,4,93,2026-12-06,21,
 https://realhunt.co/deal/sn-saly-villa-176k-bcb0,Senegal,Mbour,176067,250,3,91,2026-12-06,26,
@@ -1491,8 +1556,8 @@ https://realhunt.co/deal/za-uitenhage-house-52k-96ur,South Africa,Eastern Cape,5
 https://realhunt.co/deal/za-lichtenburg-house-52k-clis,South Africa,North West,52414,190,3,82,2026-12-14,73,
 https://realhunt.co/deal/za-volksrust-house-53k-15c3,South Africa,Mpumalanga,53008,270,4,80,2026-12-14,212,
 https://realhunt.co/deal/za-nigel-house-53k-mos5,South Africa,Gauteng,53008,250,4,85,2026-12-14,39,
-https://realhunt.co/deal/za-brakpan-house-53k-5hds,South Africa,Gauteng,53382,269,3,87,2026-12-14,16,
 https://realhunt.co/deal/za-rustenburg-house-53k-6lq9,South Africa,North West,53382,145,3,80,2026-12-14,75,
+https://realhunt.co/deal/za-brakpan-house-53k-5hds,South Africa,Gauteng,53382,269,3,87,2026-12-14,16,
 https://realhunt.co/deal/za-vrede-house-57k-gipi,South Africa,Free State,56756,438,3,85,2026-12-14,170,
 https://realhunt.co/deal/za-riverside-park-house-58k-puje,South Africa,Colchester,57738,156,3,82,2026-12-14,36,
 https://realhunt.co/deal/za-brakpan-house-58k-hqb2,South Africa,Gauteng,58148,331,3,92,2026-12-13,16,
@@ -1542,6 +1607,7 @@ https://realhunt.co/deal/es-calanas-69k-50943,Spain,Huelva,69000,65,1,81,2026-10
 https://realhunt.co/deal/es-oria-house-70k-d07q,Spain,Almería,69500,283,4,90,2026-12-06,72,
 https://realhunt.co/deal/es-galdar-70k-15615,Spain,Las Palmas,70000,54,3,88,2026-10-01,27,low
 https://realhunt.co/deal/es-colomera-70k-21488,Spain,Granada,70000,133,3,87,2026-10-01,21,low
+https://realhunt.co/deal/es-seison-de-la-vega-house-75k-prhl,Spain,León,74900,120,5,85,2026-12-18,30,
 https://realhunt.co/deal/es-archez-75k-ni4va0,Spain,Málaga,75000,56,2,85,2026-10-05,43,low
 https://realhunt.co/deal/caniles-rooftop-mountains-75000,Spain,Granada,75000,150,4,91,2026-10-02,73,low
 https://realhunt.co/deal/es-puerto-serrano-75k-12088,Spain,Cádiz,75000,110,3,85,2026-10-01,50,low
@@ -1557,6 +1623,7 @@ https://realhunt.co/deal/es-murcia-80k-47450,Spain,Murcia,80000,45,1,84,2026-10-
 https://realhunt.co/deal/es-polaciones-80k-72000,Spain,Cantabria,80000,86,2,85,2026-10-01,59,low
 https://realhunt.co/deal/es-vicar-82k-27426,Spain,Almería,82900,47,1,84,2026-10-01,22,low
 https://realhunt.co/deal/galera-hillside-cave-84000,Spain,Granada,84000,,2,84,2026-10-02,101,low
+https://realhunt.co/deal/es-villace-house-85k-1ckw,Spain,León,85000,350,3,90,2026-12-18,26,
 https://realhunt.co/deal/es-castalla-85k-41639,Spain,Alicante,85000,90,3,88,2026-10-01,36,low
 https://realhunt.co/deal/es-reinosa-85k-84223,Spain,Cantabria,85000,80,3,81,2026-10-01,54,low
 https://realhunt.co/deal/es-biar-85k-66151,Spain,Alicante,85000,63,1,78,2026-10-01,43,low
@@ -1565,6 +1632,8 @@ https://realhunt.co/deal/es-murcia-85k-23435,Spain,Murcia,85000,46,1,82,2026-10-
 https://realhunt.co/deal/es-mazaricos-88k-64288,Spain,A Coruña,88000,109,2,87,2026-10-01,44,low
 https://realhunt.co/deal/es-cartagena-88k-38250,Spain,Murcia,88000,60,2,85,2026-10-01,34,low
 https://realhunt.co/deal/es-velez-blanco-89k-797484,Spain,Almería,89000,150,4,90,2026-11-14,86,low
+https://realhunt.co/deal/es-salares-house-89k-wfkd,Spain,Málaga,89000,314,3,90,2026-12-18,43,
+https://realhunt.co/deal/es-archena-townhouse-89k-68fj,Spain,Murcia,89000,229,5,88,2026-12-18,37,
 https://realhunt.co/deal/es-bicorp-90k-04086,Spain,Valencia,90000,173,3,87,2026-10-01,48,low
 https://realhunt.co/deal/es-parres-90k-15042,Spain,Asturias,90000,355,5,90,2026-10-01,69,low
 https://realhunt.co/deal/es-l-orxa-lorcha-90k-79857,Spain,Alicante,90000,177,2,91,2026-10-01,66,low
@@ -1693,13 +1762,16 @@ https://realhunt.co/deal/es-majanicho-245k-645378,Spain,Fuerteventura,245000,76,
 https://realhunt.co/deal/es-denia-249k-235125,Spain,Els Poblets (Dénia),249000,80,2,82,2026-10-11,82,medium
 https://realhunt.co/deal/es-golf-del-sur-250k-061726,Spain,Tenerife,250000,91,1,84,2026-10-11,4,low
 https://realhunt.co/deal/live-pisos-402uzp,Spain,Madrid,348000,71,2,72,2026-11-08,15,low
+https://realhunt.co/deal/se-gargnas-house-17k-9921,Sweden,Västerbotten,17283,91,4,87,2026-12-18,68,
 https://realhunt.co/deal/Dc6j54PF6hV,Sweden,Central Sweden,22000,,,90,2026-09-23,,
 https://realhunt.co/deal/se-salen-house-25k-7849,Sweden,Dalarna,25172,100,,87,2026-12-14,17,
 https://realhunt.co/deal/se-torsby-villa-26k-4866,Sweden,Värmland,25606,60,,88,2026-12-14,18,
 https://realhunt.co/deal/se-grangesberg-villa-26k-6005,Sweden,Dalarna,25953,75,2,88,2026-12-14,45,
 https://realhunt.co/deal/DdPBLT2CLlb,Sweden,Norrbotten,25960,,,93,2026-09-23,37,
 https://realhunt.co/deal/se-salen-house-30k-9399,Sweden,Dalarna,29512,64,3,86,2026-12-14,17,
+https://realhunt.co/deal/se-fredriksberg-house-31k-1571,Sweden,Dalarna,31020,90,1,86,2026-12-18,71,
 https://realhunt.co/deal/se-svanskog-townhouse-32k-1045,Sweden,Värmland,32116,72,2,86,2026-12-14,53,
+https://realhunt.co/deal/se-malung-farmhouse-33k-0377,Sweden,Dalarna,33236,118,,89,2026-12-18,56,
 https://realhunt.co/deal/se-vilhelmina-house-34k-0272,Sweden,Västerbotten,34286,108,3,92,2026-12-14,23,
 https://realhunt.co/deal/se-burtrask-house-34k-2234,Sweden,Västerbotten,34286,72,2,87,2026-12-14,27,
 https://realhunt.co/deal/se-pautrask-house-34k-9230,Sweden,Västerbotten,34286,142,3,90,2026-12-14,41,
@@ -1707,6 +1779,7 @@ https://realhunt.co/deal/se-horndal-villa-35k-6396,Sweden,Dalarna,34720,72,3,86,
 https://realhunt.co/deal/se-burea-villa-35k-6229,Sweden,Västerbotten,34720,108,3,89,2026-12-14,5,
 https://realhunt.co/deal/se-hassela-house-37k-5261,Sweden,Gävleborg,36890,250,3,95,2026-12-14,60,
 https://realhunt.co/deal/se-glava-villa-39k-3489,Sweden,Värmland,39060,98,2,87,2026-12-14,36,
+https://realhunt.co/deal/se-gunnarskog-house-40k-4766,Sweden,Värmland,39883,102,2,85,2026-12-18,44,
 https://realhunt.co/deal/se-hammarstrand-villa-41k-7080,Sweden,Jämtland,41230,94,3,86,2026-12-14,77,
 https://realhunt.co/deal/se-los-villa-41k-5149,Sweden,Gävleborg,41230,132,4,88,2026-12-14,94,
 https://realhunt.co/deal/se-saffle-villa-42k-7318,Sweden,Värmland,42098,140,5,90,2026-12-14,33,
@@ -1726,6 +1799,7 @@ https://realhunt.co/deal/se-malung-villa-48k-1350,Sweden,Dalarna,47740,127,,88,2
 https://realhunt.co/deal/se-ambjorby-villa-48k-1770,Sweden,Värmland,47740,63,3,83,2026-12-14,39,
 https://realhunt.co/deal/se-vittangi-villa-48k-3167,Sweden,Norrbotten,47740,210,3,91,2026-12-14,58,
 https://realhunt.co/deal/se-amal-villa-50k-2731,Sweden,Västra Götaland,49910,125,4,86,2026-12-14,57,
+https://realhunt.co/deal/se-jarnforsen-house-51k-0195,Sweden,Kalmar,50962,123,2,87,2026-12-18,76,
 https://realhunt.co/deal/se-kopparberg-house-51k-2815,Sweden,Örebro County,51212,61,3,80,2026-12-14,55,
 https://realhunt.co/deal/se-skapafors-villa-51k-4718,Sweden,Västra Götaland,51212,80,1,85,2026-12-14,76,
 https://realhunt.co/deal/se-jarnforsen-villa-52k-4837,Sweden,Kalmar County,51646,85,2,84,2026-12-14,75,
@@ -1735,6 +1809,8 @@ https://realhunt.co/deal/se-torsby-villa-52k-8112,Sweden,Värmland,51646,95,3,87
 https://realhunt.co/deal/se-ranea-villa-52k-0212,Sweden,Norrbotten,51646,117,2,87,2026-12-14,44,
 https://realhunt.co/deal/se-ange-villa-52k-5061,Sweden,Västernorrland,52080,99,2,85,2026-12-14,87,
 https://realhunt.co/deal/se-billingsfors-house-52k-6447,Sweden,Västra Götaland,52080,114,,84,2026-12-14,75,
+https://realhunt.co/deal/se-lonneberga-house-53k-5480,Sweden,Kalmar,52734,77,3,82,2026-12-18,91,
+https://realhunt.co/deal/se-bracke-house-53k-1426,Sweden,Jämtland,52734,115,3,87,2026-12-18,68,
 https://realhunt.co/deal/DbC0D4RoLzc,Sweden,Värmland,53000,,,84,2026-09-23,48,low
 https://realhunt.co/deal/DclLv7qjKAR,Sweden,Northern Sweden,54000,,,88,2026-09-23,,
 https://realhunt.co/deal/DcNI1r5oM57,Sweden,Blekinge,54000,148,3,93,2026-09-23,20,low
@@ -1764,6 +1840,7 @@ https://realhunt.co/deal/se-degerfors-villa-60k-3389,Sweden,Örebro County,60326
 https://realhunt.co/deal/se-morlunda-villa-60k-7882,Sweden,Kalmar,60326,130,4,86,2026-12-14,75,
 https://realhunt.co/deal/se-jarnforsen-villa-61k-5387,Sweden,Kalmar County,60760,102,4,84,2026-12-14,76,
 https://realhunt.co/deal/se-silverdalen-villa-61k-5464,Sweden,Kalmar County,60760,92,2,83,2026-12-14,92,
+https://realhunt.co/deal/se-lammhult-house-62k-3318,Sweden,Kronoberg,61597,145,4,88,2026-12-18,28,
 https://realhunt.co/deal/se-skivarp-62k-1795989,Sweden,Skåne (about 60 min from Copenhagen),62300,102,3,93,2026-10-14,17,low
 https://realhunt.co/deal/DdP0Csyilzz,Sweden,Västernorrland,64000,36,,83,2026-09-23,17,low
 https://realhunt.co/deal/DcPcCXHgXCK,Sweden,Småland,64000,155,,83,2026-09-23,64,low
@@ -1775,6 +1852,8 @@ https://realhunt.co/deal/se-karlskoga-villa-65k-8558,Sweden,Värmland,65100,121,
 https://realhunt.co/deal/se-lenhovda-villa-65k-2134,Sweden,Kronoberg,65100,117,3,85,2026-12-14,35,
 https://realhunt.co/deal/se-ydre-villa-65k-2015,Sweden,Östergötland,65100,69,2,80,2026-12-14,68,
 https://realhunt.co/deal/se-hammarstrand-villa-65k-8001,Sweden,Jämtland,65100,105,3,84,2026-12-14,72,
+https://realhunt.co/deal/se-storebro-house-66k-5589,Sweden,Kalmar,66472,180,4,87,2026-12-18,91,
+https://realhunt.co/deal/se-totebo-house-66k-1681,Sweden,Kalmar,66472,121,3,84,2026-12-18,91,
 https://realhunt.co/deal/se-malmo-rosengard-67k-1678590,Sweden,Malmö (about 40 min from Copenhagen),67200,84,3,90,2026-10-14,21,low
 https://realhunt.co/deal/se-skeppshult-villa-67k-3305,Sweden,Jönköping County,67270,108,4,84,2026-12-14,58,
 https://realhunt.co/deal/se-garpenberg-villa-67k-6830,Sweden,Dalarna,67270,111,4,86,2026-12-14,39,
@@ -1816,6 +1895,7 @@ https://realhunt.co/deal/se-grimslov-villa-78k-4030,Sweden,Kronoberg,78120,150,3
 https://realhunt.co/deal/se-hoganas-house-78k-7453,Sweden,Skåne,78120,97,3,80,2026-12-14,19,
 https://realhunt.co/deal/se-smedjebacken-villa-78k-1131,Sweden,Dalarna,78120,99,2,81,2026-12-14,33,
 https://realhunt.co/deal/se-dals-rostock-villa-78k-7912,Sweden,Västra Götaland,78120,115,4,84,2026-12-14,44,
+https://realhunt.co/deal/se-eneryda-house-79k-1502,Sweden,Kronoberg,79323,130,3,84,2026-12-18,34,
 https://realhunt.co/deal/DdC7bBTgSg1,Sweden,Norrbotten,81000,,3,80,2026-09-23,59,low
 https://realhunt.co/deal/se-gnarp-villa-glazed-porch-82k,Sweden,Gävleborg,82000,117,4,90,2026-10-30,54,low
 https://realhunt.co/deal/Dbt-d51AaH3,Sweden,Skåne,82000,,,81,2026-09-23,63,low
@@ -1826,6 +1906,7 @@ https://realhunt.co/deal/se-grangesberg-villa-82k-9499,Sweden,Dalarna,82460,100,
 https://realhunt.co/deal/se-malung-villa-82k-3393,Sweden,Dalarna,82460,119,3,81,2026-12-14,54,
 https://realhunt.co/deal/se-bjorbo-villa-82k-2729,Sweden,Dalarna,82460,130,3,85,2026-12-14,46,
 https://realhunt.co/deal/Db91qMLIG7D,Sweden,Värmland,83000,,,82,2026-09-23,45,low
+https://realhunt.co/deal/se-gullringen-house-84k-0940,Sweden,Kalmar,84197,162,4,84,2026-12-18,68,
 https://realhunt.co/deal/se-valla-townhouse-85k-4082,Sweden,Södermanland,84630,122,2,82,2026-12-14,40,
 https://realhunt.co/deal/Da4VmKMoP1y,Sweden,Dalsland,85000,,,80,2026-09-23,,low
 https://realhunt.co/deal/se-alfta-villa-86k-6464,Sweden,Gävleborg,86366,130,2,81,2026-12-14,98,
@@ -1844,6 +1925,7 @@ https://realhunt.co/deal/se-grangarde-villa-86k-0053,Sweden,Dalarna,86366,117,4,
 https://realhunt.co/deal/se-amal-villa-87k-8319,Sweden,Västra Götaland,86800,137,3,81,2026-12-14,56,
 https://realhunt.co/deal/se-hudiksvall-villa-87k-5758,Sweden,Gävleborg,86800,129,3,80,2026-12-14,80,
 https://realhunt.co/deal/DcdESzWAY7v,Sweden,Västra Götaland,87400,,,76,2026-09-23,41,low
+https://realhunt.co/deal/se-ange-house-88k-7092,Sweden,Västernorrland,88186,154,3,83,2026-12-18,92,
 https://realhunt.co/deal/DdXqydSo-Hu,Sweden,Värmland,90000,,5,80,2026-09-23,84,low
 https://realhunt.co/deal/DdVLmcvoz1P,Sweden,Värmland,91000,,4,77,2026-09-23,8,low
 https://realhunt.co/deal/se-vimmerby-villa-91k-5945,Sweden,Kalmar County,91140,195,3,86,2026-12-14,74,
@@ -1886,6 +1968,9 @@ https://realhunt.co/deal/se-orbyhus-villa-121k-1391,Sweden,Uppsala County,121086
 https://realhunt.co/deal/se-hillerstorp-villa-122k-4682,Sweden,Jönköping County,121520,150,5,80,2026-12-14,51,
 https://realhunt.co/deal/se-lessebo-villa-122k-2673,Sweden,Kronoberg,121520,159,,80,2026-12-14,38,
 https://realhunt.co/deal/se-morlunda-villa-126k-5576,Sweden,Kalmar County,125860,172,5,83,2026-12-14,75,
+https://realhunt.co/deal/se-svenstavik-house-133k-8426,Sweden,Jämtland,132943,222,4,86,2026-12-18,48,
+https://realhunt.co/deal/se-vanersborg-house-173k-4269,Sweden,Västra Götaland,172826,218,5,82,2026-12-18,7,
+https://realhunt.co/deal/se-billinge-house-177k-0278,Sweden,Skåne,176815,215,4,83,2026-12-18,48,
 https://realhunt.co/deal/se-lenhovda-renovated-1920s-villa-glazed-veranda-179k,Sweden,Uppvidinge (Kronoberg),178900,138,4,84,2026-11-21,35,
 https://realhunt.co/deal/ch-lengnau-30k-26130,Switzerland,Bern,32300,70,1,92,2026-10-04,31,low
 https://realhunt.co/deal/ch-raron-40k-76568,Switzerland,Valais,42600,45,2,84,2026-10-04,71,low
@@ -1921,10 +2006,20 @@ https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k,Turkey,Ant
 https://realhunt.co/deal/tr-alanya-furnished-villa-private-pool-garden-162k,Turkey,Antalya,161533,250,2,90,2026-11-28,23,
 https://realhunt.co/deal/tr-alanya-furnished-villa-pool-views-179k,Turkey,Antalya,179000,150,3,87,2026-11-28,40,
 https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k,Turkey,Antalya,185000,210,3,89,2026-11-28,25,
+https://realhunt.co/deal/gb-shildon-house-61k-5beg,United Kingdom,County Durham,60910,128,3,91,2026-12-18,19,
+https://realhunt.co/deal/gb-bishop-auckland-house-66k-w030,United Kingdom,County Durham,65752,86,2,88,2026-12-18,23,
 https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb,United Kingdom,Durham,71664,88,2,83,2026-12-14,29,
+https://realhunt.co/deal/gb-shildon-house-72k-jhkn,United Kingdom,County Durham,71729,84,2,87,2026-12-18,20,
+https://realhunt.co/deal/gb-spennymoor-house-72k-fsb6,United Kingdom,County Durham,71729,82,2,87,2026-12-18,24,
+https://realhunt.co/deal/gb-greenock-flat-74k-09w5,United Kingdom,Inverclyde,73522,71,2,86,2026-12-18,22,
+https://realhunt.co/deal/gb-cockfield-house-84k-qkum,United Kingdom,County Durham,83684,72,2,84,2026-12-18,23,
+https://realhunt.co/deal/gb-rothesay-duplex-90k-tnl1,United Kingdom,Argyll and Bute,89661,87,3,86,2026-12-18,39,
+https://realhunt.co/deal/gb-bishop-auckland-house-90k-pf54,United Kingdom,County Durham,89661,78,2,83,2026-12-18,23,
 https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k,United Kingdom,County Durham,95449,91,2,86,2026-11-28,25,
 https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k,United Kingdom,County Durham,95509,90,2,86,2026-11-28,23,
 https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k,United Kingdom,North East England,95509,80,2,86,2026-11-28,27,
+https://realhunt.co/deal/gb-rothesay-flat-102k-hkaa,United Kingdom,Argyll and Bute,101616,88,3,82,2026-12-18,39,
+https://realhunt.co/deal/gb-cockfield-cottage-120k-0urb,United Kingdom,County Durham,119549,85,2,81,2026-12-18,23,
 https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k,United Kingdom,Dumfries and Galloway,121000,67,2,81,2026-11-18,73,low
 https://realhunt.co/deal/uk-macduff-furnished-house-sea-views-110k,United Kingdom,Aberdeenshire,126500,70,2,83,2026-11-18,55,low
 https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k,United Kingdom,County Fermanagh (Northern Ireland),161000,107,3,83,2026-11-20,81,low
@@ -1934,6 +2029,7 @@ https://realhunt.co/deal/us-johnstown-house-30k-dnjt,United States,Pennsylvania,
 https://realhunt.co/deal/us-shreveport-house-32k-mu5y,United States,Louisiana,32404,143,3,92,2026-12-06,11,
 https://realhunt.co/deal/us-lake-charles-house-37k-n5ch,United States,Louisiana,36941,158,4,92,2026-12-06,10,
 https://realhunt.co/deal/us-detroit-house-37k-zip0,United States,Michigan,36941,151,4,92,2026-12-06,17,
+https://realhunt.co/deal/us-decatur-house-37k-e2vg,United States,Illinois,37276,130,3,91,2026-12-18,9,
 https://realhunt.co/deal/us-altoona-house-41k-kcnj,United States,Pennsylvania,40737,188,3,92,2026-12-06,26,
 https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd,United States,Louisiana,41200,189,3,93,2026-12-06,9,
 https://realhunt.co/deal/us-shreveport-house-42k-cwia,United States,Louisiana,41663,171,4,91,2026-12-06,6,
@@ -1949,11 +2045,13 @@ https://realhunt.co/deal/us-shreveport-house-46k-f4n0,United States,Louisiana,46
 https://realhunt.co/deal/us-shreveport-house-46k-wney,United States,Louisiana,46292,211,4,93,2026-12-06,3,
 https://realhunt.co/deal/us-kankakee-house-46k-h9qf,United States,Illinois,46292,175,4,91,2026-12-06,67,
 https://realhunt.co/deal/us-jackson-house-49k-3jt8,United States,Mississippi,48607,156,4,92,2026-12-06,18,
+https://realhunt.co/deal/us-hibbing-house-50k-xedm,United States,Minnesota,49514,195,3,92,2026-12-18,9,
 https://realhunt.co/deal/us-pittsburgh-house-51k-p0xd,United States,Pennsylvania,50829,201,6,91,2026-12-06,22,
 https://realhunt.co/deal/us-jackson-house-51k-6nh0,United States,Mississippi,50921,175,4,93,2026-12-06,21,
 https://realhunt.co/deal/us-johnstown-house-51k-zrnh,United States,Pennsylvania,50921,209,4,93,2026-12-06,7,
 https://realhunt.co/deal/us-elmira-house-55k-avwc,United States,New York,55360,158,5,88,2026-12-14,10,
 https://realhunt.co/deal/us-johnstown-house-56k-cpjt,United States,Pennsylvania,55549,242,5,93,2026-12-06,6,
+https://realhunt.co/deal/us-new-castle-house-56k-n2lc,United States,Pennsylvania,55960,192,4,90,2026-12-18,57,
 https://realhunt.co/deal/us-evansville-house-60k-whcl,United States,Indiana,59624,176,3,91,2026-12-06,7,
 https://realhunt.co/deal/us-decatur-house-60k-ghdu,United States,Illinois,60087,253,5,93,2026-12-06,8,
 https://realhunt.co/deal/us-baltimore-townhouse-60k-vxmt,United States,Maryland,60180,167,2,92,2026-12-06,12,
@@ -1962,6 +2060,7 @@ https://realhunt.co/deal/us-bay-city-house-65k-0zep,United States,Michigan,64603
 https://realhunt.co/deal/us-richmond-house-65k-ncsl,United States,Indiana,64695,150,3,86,2026-12-14,57,
 https://realhunt.co/deal/us-alexandria-house-65k-fw5w,United States,Louisiana,64809,191,3,92,2026-12-06,13,
 https://realhunt.co/deal/us-selma-house-65k-yiwd,United States,Alabama,64809,282,4,91,2026-12-06,61,
+https://realhunt.co/deal/us-pittsburgh-house-65k-rgre,United States,Pennsylvania,65303,148,3,89,2026-12-18,18,
 https://realhunt.co/deal/mckees-rocks-65428,United States,Pennsylvania,65428,106,3,93,2026-09-23,13,low
 https://realhunt.co/deal/us-north-fort-myers-remodeled-house-lake-views-69k,United States,Lee,66616,107,2,88,2026-12-10,20,
 https://realhunt.co/deal/us-conneautville-stained-glass-woodwork-yard-house-69k,United States,Pennsylvania,68751,140,3,93,2026-11-28,40,
@@ -1970,6 +2069,7 @@ https://realhunt.co/deal/us-freeport-house-69k-weik,United States,Illinois,69224
 https://realhunt.co/deal/us-new-castle-house-69k-1ufh,United States,Pennsylvania,69224,170,5,87,2026-12-14,59,
 https://realhunt.co/deal/us-massena-house-69k-jumv,United States,New York,69316,135,2,87,2026-12-14,3,
 https://realhunt.co/deal/us-lake-charles-house-69k-h6r4,United States,Louisiana,69438,201,3,91,2026-12-06,12,
+https://realhunt.co/deal/us-williamsport-house-73k-kjve,United States,Pennsylvania,72683,204,4,90,2026-12-18,9,
 https://realhunt.co/deal/us-ashland-89k-672054,United States,Maine,72800,96,3,87,2026-10-05,28,low
 https://realhunt.co/deal/us-johnstown-house-73k-yvse,United States,Pennsylvania,73013,132,4,86,2026-12-14,10,
 https://realhunt.co/deal/us-salina-house-73k-6xds,United States,Kansas,73475,245,6,89,2026-12-14,6,
@@ -1994,6 +2094,7 @@ https://realhunt.co/deal/us-elmira-house-83k-pcjr,United States,New York,83087,1
 https://realhunt.co/deal/us-freeport-house-83k-pvne,United States,Illinois,83087,148,4,85,2026-12-14,45,
 https://realhunt.co/deal/clairton-85929,United States,Pennsylvania,85929,116,3,89,2026-09-23,36,low
 https://realhunt.co/deal/us-dora-84k-329130,United States,Missouri,86500,104,2,88,2026-10-05,95,low
+https://realhunt.co/deal/us-hibbing-house-87k-plm6,United States,Minnesota,86883,154,2,89,2026-12-18,9,
 https://realhunt.co/deal/us-richmond-house-87k-ccv8,United States,Indiana,87338,194,3,86,2026-12-14,58,
 https://realhunt.co/deal/us-massena-house-88k-ap46,United States,New York,87800,151,3,87,2026-12-14,4,
 https://realhunt.co/deal/us-oxford-88k-030224,United States,Arkansas,88600,81,2,84,2026-10-05,110,low
@@ -2006,6 +2107,7 @@ https://realhunt.co/deal/us-saginaw-house-116k-joex,United States,Michigan,11552
 https://realhunt.co/deal/us-dayton-ready-house-fireplace-garage-119k,United States,Ohio,118824,128,3,93,2026-11-28,18,
 https://realhunt.co/deal/us-binghamton-house-120k-lxnk,United States,New York,120055,243,4,91,2026-12-13,15,
 https://realhunt.co/deal/us-alpena-house-125k-iqyv,United States,Michigan,124677,249,3,93,2026-12-14,10,
+https://realhunt.co/deal/us-decatur-house-131k-dg4f,United States,Illinois,130792,264,4,88,2026-12-18,10,
 https://realhunt.co/deal/us-fort-lauderdale-2455-e102-150k,United States,Florida,134400,81,2,86,2026-11-08,14,high
 https://realhunt.co/deal/us-oelwein-updated-split-level-house-138k,United States,Iowa,137503,109,3,89,2026-11-29,42,
 https://realhunt.co/deal/us-pennsylvania-barn-cabin-155k,United States,Pennsylvania,137700,94,2,85,2026-10-16,53,low

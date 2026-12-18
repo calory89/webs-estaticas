@@ -1,6 +1,6 @@
 # Casas baratas en Argentina: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 4 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 4 casas es de 151.645 € (842 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 4 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
+A 18 de diciembre de 2026, RealHunt publica 6 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 6 casas es de 106.798 € (760 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 6 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: http
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 4 (muestra pequeña) |
-| Precio de salida mediano | 151.645 € |
-| Precio mediano por m² | 842 € (4 casas de superficie conocida) |
-| Superficie mediana | 180 m² |
+| Casas en RealHunt | 6 (muestra pequeña) |
+| Precio de salida mediano | 106.798 € |
+| Precio mediano por m² | 760 € (6 casas de superficie conocida) |
+| Superficie mediana | 120 m² |
 | La más barata y la más cara | 71.063 € · 186.896 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Fecha de estas cifras | 18 de diciembre de 2026 |
 
-## Las 4 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos Aires
 
@@ -26,6 +26,22 @@ También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: http
 Casa totalmente reformada en Burzaco con 3 dormitorios y 106 m2 de superficie habitable. La vivienda cuenta con salón, un altillo de madera y una cocina-comedor amplia. Dos dormitorios, un baño completo y un jardín de invierno cerrado con baño completo completan la distribución. En el exterior hay jardín delantero, patio y un jardín trasero abierto con piscina integrada. Incluye entrada para vehículos con portón corredizo y 3.821 sq ft de terreno. Precio 106.798 €, unos 1.008 €/m².
 
 https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k
+
+### Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garaje en Almirante Brown
+
+79.208 € · Almirante Brown, Buenos Aires · 120 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-18
+
+Una casa tipo chalet de ladrillo de aproximadamente 120 m² en Almirante Brown, en los suburbios del sur del Gran Buenos Aires, detrás de un jardín delantero vallado y entrada. Un salón, una cocina comedor, tres dormitorios, dos baños y un cuarto de lavado, además de un garaje cubierto, un patio con barbacoa (parrilla) y un fregadero, un césped y un cobertizo de almacenamiento. Se pide aproximadamente 79.208 €, alrededor de 660 €/m².
+
+https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu
+
+### Casa de tres dormitorios con piscina y patio de barbacoa en Longchamps
+
+84.548 € · Longchamps, Almirante Brown, Buenos Aires · 120 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
+
+Una casa de una sola planta de aproximadamente 120 m² en Longchamps (Almirante Brown), en los suburbios del sur del Gran Buenos Aires, con una entrada frontal para un automóvil. Un salón y comedor amplios con chimenea de gas, tres dormitorios, un baño y una cocina, y en la parte trasera un patio con piscina, una barbacoa (parrilla) y un cobertizo de almacenamiento. Se pide aproximadamente 84.548 €, alrededor de 705 €/m².
+
+https://realhunt.co/es/deal/ar-longchamps-house-85k-c8u9
 
 ### Casa de 4 dormitorios en dos parcelas con jardín y barbacoa en Avellaneda
 

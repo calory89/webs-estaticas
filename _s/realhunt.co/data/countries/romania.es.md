@@ -1,6 +1,6 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 8 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 8 casas es de 73.500 € (539 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 46.000 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026). Con 8 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
+A 18 de diciembre de 2026, RealHunt publica 9 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 9 casas es de 72.000 € (480 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 43.500 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de Rumanía es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 8 (muestra pequeña) |
-| Precio de salida mediano | 73.500 € |
-| Precio mediano por m² | 539 € (8 casas de superficie conocida) |
-| Superficie mediana | 175 m² |
-| La más barata y la más cara | 46.000 € · 164.900 € |
-| Nota RealHunt mediana (de 70 a 98) | 93 |
+| Casas en RealHunt | 9 (muestra pequeña) |
+| Precio de salida mediano | 72.000 € |
+| Precio mediano por m² | 480 € (9 casas de superficie conocida) |
+| Superficie mediana | 165 m² |
+| La más barata y la más cara | 43.500 € · 164.900 € |
+| Nota RealHunt mediana (de 70 a 98) | 91 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana. |
 | Impuesto anual sobre la vivienda | Impuesto sobre edificios que fija el ayuntamiento, del 0,08% al 0,2% del valor fiscal para una vivienda, más un impuesto aparte sobre el terreno; desde 2026 el valor fiscal sale de una tabla nacional (Ley 239/2025), que da a la mayoría de las viviendas un valor fiscal más alto que antes. |
@@ -34,7 +34,7 @@ Fuentes:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## Las 8 casas, de mejor a peor nota
+## Las 9 casas, de mejor a peor nota
 
 ### Casa en buen estado con parcela de 2.000 m² en Terebești
 
@@ -91,6 +91,14 @@ https://realhunt.co/es/deal/ro-lechinta-classic-house-lake-garage-74k
 La casa se construyó en 2009 y se renovó en 2023, y está totalmente terminada, con suelos y paredes de azulejo, tarima de parquet, puertas interiores y ventanas de doble acristalamiento. La planta baja cuenta con salón, cocina, dormitorio, baño, vestidor y caja de escalera, mientras que la planta superior tiene 2 dormitorios, un despacho, un baño y un balcón, lo que suma 175 m2 de superficie habitable con habitaciones amplias y luminosas. La cocina está amueblada y/o equipada. La calefacción es por radiadores con un sistema central de gas, y la estructura es de hormigón armado con muros de bloques AAC, enlucidos, con aislamiento térmico y cubierta de teja. Cuenta además con un garaje de 24 m2 y una terraza cubierta de 13 m2. El acceso es fácil por Chitila o Dragomirești, por la A0 y/o la A1. Precio €137.000, unos €783/m².
 
 https://realhunt.co/es/deal/ro-sabareni-renovated-house-garage-terrace-137k
+
+### Casa de pueblo con sótano, dependencias y una parcela de 2.200 m² en Teleac
+
+43.500 € · Teleac, Mureș · 112 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-18
+
+Una casa independiente de aproximadamente 112 m² en el pueblo de Teleac en el condado de Mureș, Transylvania, 29 km de Târgu Mureș y 9 km de la carretera nacional. Tres habitaciones, dos pasillos, una cocina, un baño, una despensa y una terraza, además de dos habitaciones más en el sótano. La parcela de 2.200 m² tiene varias dependencias y vistas sobre colinas verdes; las habitaciones están ordenadas, con suelos de parqué. Se pide 43.500 €, alrededor de 388 €/m².
+
+https://realhunt.co/es/deal/ro-teleac-house-44k-fxgv
 
 ### Casa espaciosa de 5 dormitorios con terrazas y jardín en Pădureni, Timiș
 

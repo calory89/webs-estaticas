@@ -1,6 +1,6 @@
 # Casas baratas en Senegal: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 10 casas en venta en Senegal, revisadas una a una por una persona. En Senegal, el precio de salida mediano de esas 10 casas es de 230.200 € (891 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 149.000 € y la más cara, 245.000 €.
+A 18 de diciembre de 2026, RealHunt publica 11 casas en venta en Senegal, revisadas una a una por una persona. En Senegal, el precio de salida mediano de esas 11 casas es de 205.200 € (804 € por m², calculado con las 11 casas de superficie conocida); la más barata cuesta 115.000 € y la más cara, 245.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/senegal · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/senegal.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 10 |
-| Precio de salida mediano | 230.200 € |
-| Precio mediano por m² | 891 € (10 casas de superficie conocida) |
-| Superficie mediana | 248 m² |
-| La más barata y la más cara | 149.000 € · 245.000 € |
+| Casas en RealHunt | 11 |
+| Precio de salida mediano | 205.200 € |
+| Precio mediano por m² | 804 € (11 casas de superficie conocida) |
+| Superficie mediana | 240 m² |
+| La más barata y la más cara | 115.000 € · 245.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Fecha de estas cifras | 18 de diciembre de 2026 |
 
-## Las 10 casas, de mejor a peor nota
+## Las 11 casas, de mejor a peor nota
 
 ### Villa de 4 dormitorios que puede ser dos viviendas, en Somone
 
@@ -34,6 +34,14 @@ https://realhunt.co/es/deal/sn-somone-villa-152k-eoaz
 Una villa de 250 m² en Saly detrás del Instituto Diambar, con 3 dormitorios (el principal con vestidor y cuarto de baño), un salón de 80 m² y una amplia cocina de planta abierta, alrededor de una piscina privada. Las fotos muestran un interior moderno e impecable. Se piden 176.067 €, aproximadamente 704 €/m².
 
 https://realhunt.co/es/deal/sn-saly-villa-176k-bcb0
+
+### Villa de cuatro dormitorios en una parcela de 350 m² una fila atrás de la carretera principal en Somone
+
+115.000 € · Somone, Mbour, Thiès · 150 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-18
+
+Una villa de aproximadamente 150 m² en una parcela de 350 m² en Somone, en la Petite Côte de Senegal, situada una fila atrás de la carretera principal y cerca de restaurantes, playas y tiendas. Cuatro dormitorios, dos cuartos de ducha, una zona de estar y una cocina sencilla, con aire acondicionado; la parcela tiene espacio para una piscina. Las habitaciones están vacías y limpias, pero el agente dice que se espera trabajo de renovación. Se pide 115.000 €, alrededor de 767 €/m².
+
+https://realhunt.co/es/deal/sn-somone-villa-115k-c315
 
 ### Villa con vistas al mar, terrazas y garaje a 30 m de la playa en Popenguine, región de Thiès
 

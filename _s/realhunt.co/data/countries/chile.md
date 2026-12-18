@@ -1,6 +1,6 @@
 # Cheap homes in Chile: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 6 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 6 homes is €105,455 (€615 per m², from the 6 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 6 homes this is a small sample, so the median for Chile is a rough guide.
+On 18 December 2026, RealHunt lists 7 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 7 homes is €88,463 (€615 per m², from the 7 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 7 homes this is a small sample, so the median for Chile is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/chile · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €105,455 |
-| Median price per m² | €615 (6 homes with a known size) |
+| Homes on RealHunt | 7 (small sample) |
+| Median asking price | €88,463 |
+| Median price per m² | €615 (7 homes with a known size) |
 | Median size | 160 m² |
 | Cheapest and most expensive | €63,980 · €210,220 |
-| Median RealHunt score (70 to 98) | 89 |
+| Median RealHunt score (70 to 98) | 86 |
 | Date of these figures | 18 December 2026 |
 
-## The 6 homes, best score first
+## The 7 homes, best score first
 
 ### Wooden country house with a pool deck on 5,000 m² in Valle Quepilcho
 
@@ -58,6 +58,14 @@ https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd
 A spacious two-storey house of about 116 m² on a 136 m² plot in the established Artificio area of La Calera, with quick access to Route 5 North. Photos show a fully renovated interior with wood ceilings, new flooring and a modern kitchen with a breakfast bar. Asking €71,292, about €615/m².
 
 https://realhunt.co/deal/cl-artificio-house-71k-gpl8
+
+### Renovated two-storey masonry house with two bathrooms in Quillota
+
+€74,118 · Quillota, Valparaíso · 102 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A two-storey house of solid masonry, 102 m² built on a 112 m² plot in the established Corvi neighbourhood of Quillota (Valparaíso region), renovated by the owner. Two bedrooms, two bathrooms, a traditional kitchen and a large living and dining room, with parking, a fully enclosed patio and a front garden. Quillota Mall, a cinema, supermarkets, schools and the provincial hospital are a few minutes away. The agent notes that the sizes come from the owner and will be checked in the bank appraisal. Asking 81,990,000 Chilean pesos (about €74,118), about €727/m².
+
+https://realhunt.co/deal/cl-quillota-house-74k-89wm
 
 ### 3-bedroom house with garden and volcano views in Pucón, Cautín
 

@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: El alquiler pagado a un no residente t
 - [18.770 € · Casa de 3 dormitorios completamente renovada en Gifu con cocina nueva de fábrica](https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953) · Akutami, Gifu · nota 89 · 69 m² · 3 dorm.
 - [19.910 € · Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama](https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · nota 89 · 70 m² · 2 dorm.
 
-[Las 30 casas en Japón](https://realhunt.co/es/homes/japan)
+[Las 52 casas en Japón](https://realhunt.co/es/homes/japan)
 
 [Gastos, impuestos y fuentes de Japón](https://realhunt.co/es/costs/japan) · [Calculadora de gastos de compra para Japón](https://realhunt.co/es/buying-costs/japan) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

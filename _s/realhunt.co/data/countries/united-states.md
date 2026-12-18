@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 179 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 179 homes is €182,100 (€1,364 per m², from the 179 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 18 December 2026, RealHunt lists 186 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 186 homes is €163,100 (€1,324 per m², from the 186 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 179 |
-| Median asking price | €182,100 |
-| Median price per m² | €1,364 (179 homes with a known size) |
-| Median size | 150 m² |
+| Homes on RealHunt | 186 |
+| Median asking price | €163,100 |
+| Median price per m² | €1,324 (186 homes with a known size) |
+| Median size | 151 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 179 homes, best score first
+## The 186 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -250,6 +250,14 @@ A 1955 house of 1,680 sq ft (about 156 m²) with 4 bedrooms and 2 bathrooms in N
 
 https://realhunt.co/deal/us-jackson-house-49k-3jt8
 
+### 1957 house with a wood-burning fireplace and a two-car garage in Hibbing
+
+€49,514 · Hibbing, Minnesota · 195 m² · 3 bedrooms · RealHunt score 92 · added 2026-12-18
+
+A 1.5-storey house built in 1957 in Hibbing, on Minnesota's Iron Range, with about 2,094 sq ft (195 m²) including a partly finished basement, on a 0.14-acre lot. A main-floor living room around a wood-burning fireplace, a formal dining room, a kitchen with a breakfast area, a bedroom and a full bathroom with a separate tub and shower; upstairs two large bedrooms, one with a walk-in closet and one opening onto a terrace; a half bathroom in the basement. A detached two-car garage. Dated inside, it suits a buyer happy to update over time. Property tax about US$2,352 a year. Asking US$53,000 (about €49,514), about €254/m².
+
+https://realhunt.co/deal/us-hibbing-house-50k-xedm
+
 ### 1915 row house with an updated kitchen, deck and basement in Baltimore
 
 €60,180 · Gilmor Street, Baltimore, Maryland · 167 m² · 2 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -265,6 +273,14 @@ https://realhunt.co/deal/us-baltimore-townhouse-60k-vxmt
 A spacious 1960 brick house of 2,055 sq ft (about 191 m²) with 3 bedrooms, 2 bathrooms, an office, a formal living room and a large den on a 0.99-acre lot in Alexandria, with updated kitchen cabinets, a laundry room, a bricked-in courtyard, a two-car garage, a side carport and storage. It is ready for restoration. Photos show a long brick house on a wide lawn. Asking US$70,000 (about €64,809), about €339/m².
 
 https://realhunt.co/deal/us-alexandria-house-65k-fw5w
+
+### Move-in-ready three-bedroom house with a screened porch and fenced yard in Decatur
+
+€37,276 · Decatur, Illinois · 130 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-18
+
+A large, well-maintained house of about 1,401 sq ft (130 m²) built around 1910 on West Grand Avenue in Decatur, Illinois, which the agent describes as move-in ready and in very good condition. Three large bedrooms (one on the main floor), a 6 by 8 foot dressing room or office upstairs, a full bathroom with a cast-iron tub upstairs and a half bath with a separate shower downstairs; high-efficiency heating and cooling. A screened front porch and a large, fully fenced back yard with drive-in gates. The stove and washer and dryer stay; sold as is. Asking US$39,900 (about €37,276), about €287/m².
+
+https://realhunt.co/deal/us-decatur-house-37k-e2vg
 
 ### 4-bedroom house with a gated, fenced lot and covered parking in Shreveport
 
@@ -394,6 +410,22 @@ A 1920 Federal-style end-of-row brick townhouse of 1,500 sq ft (about 139 m²) i
 
 https://realhunt.co/deal/us-baltimore-townhouse-46k-or1a
 
+### Updated four-bedroom house, a former duplex, with two full bathrooms in New Castle
+
+€55,960 · New Castle, Pennsylvania · 192 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-18
+
+A former duplex of over 2,000 sq ft (192 m²) built around 1920 in New Castle, Pennsylvania, now used as one large home with four bedrooms and two full bathrooms. The agent lists new siding, new flooring, fresh paint, updated plumbing, new ductwork and updated wiring, and calls it move-in ready; an unfinished basement gives storage. Property tax about US$548 a year. Asking US$59,900 (about €55,960), about €291/m².
+
+https://realhunt.co/deal/us-new-castle-house-56k-n2lc
+
+### Four-bedroom 1917 brick house with hardwood floors and a fenced yard in Williamsport
+
+€72,683 · Williamsport, Pennsylvania · 204 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-18
+
+A two-storey brick house built in 1917 in Williamsport, Pennsylvania, with over 2,200 sq ft (about 204 m²) of living space. Four bedrooms, a bathroom, hardwood floors through much of the house and a full unfinished basement for storage. A covered front porch and a fenced back yard. The agent says it is livable now, with room for cosmetic updates. Property tax about US$1,957 a year. Asking US$77,800 (about €72,683), about €356/m².
+
+https://realhunt.co/deal/us-williamsport-house-73k-kjve
+
 ### 3-bedroom house with central air and a fenced yard in Erie
 
 €73,845 · Erie, Pennsylvania · 153 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-13
@@ -450,6 +482,14 @@ A historic house of 2,025 sq ft (about 188 m²) built in 1899 in Bay City, Michi
 
 https://realhunt.co/deal/us-bay-city-house-65k-0zep
 
+### 1886 three-bedroom house with long porches and a fenced yard in Pittsburgh
+
+€65,303 · Marshall-Shadeland, Pittsburgh, Pennsylvania · 148 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-18
+
+A two-storey house built in 1886 on Brighton Road in Pittsburgh's Marshall-Shadeland neighbourhood, with about 1,590 sq ft (148 m²). Three bedrooms, a full bathroom, hardwood floors, original trim and doors, a spacious living room and a large eat-in kitchen. A long covered front porch, a covered back porch over a fenced yard and an unfinished basement with walk-up access for laundry and storage. The agent markets it to investors, so expect to update it. Property tax about US$580 a year. Asking US$69,900 (about €65,303), about €441/m².
+
+https://realhunt.co/deal/us-pittsburgh-house-65k-rgre
+
 ### Updated 3-bedroom house with an office room and big garage in Freeport
 
 €69,224 · Freeport, Illinois · 159 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-14
@@ -489,6 +529,14 @@ https://realhunt.co/deal/us-freeport-83k-605154
 116 m² (1,248 sq ft), 3 bed, 2 bath, built 1938. Asking $98,500. The listing mentions: large deck, spacious updated kitchen, ample closet space, full common bath.
 
 https://realhunt.co/deal/clairton-85929
+
+### Updated 1920 two-bedroom house with wood floors, a deck and a garage in Hibbing
+
+€86,883 · Hibbing, Minnesota · 154 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-18
+
+A move-in-ready house built in 1920 in Hibbing, Minnesota, with about 1,656 sq ft (154 m²), refreshed over the past year. Wood floors throughout the main-floor living room, dining room and kitchen, an updated bathroom and a back entry; upstairs two bedrooms with new carpet and fresh paint. A deck over the back yard and a one-stall garage on a 25 by 125 foot lot. The roof is about seven years old and the water heater is newer. Property tax about US$972 a year. Asking US$93,000 (about €86,883), about €564/m².
+
+https://realhunt.co/deal/us-hibbing-house-87k-plm6
 
 ### Updated 3-bedroom house with garage and deck in Oelwein, Iowa
 
@@ -593,6 +641,14 @@ https://realhunt.co/deal/us-elmira-house-83k-pcjr
 Built in 2008: a two-bedroom cabin of about 104 m² with knotty-pine walls, an open living and dining room and a fitted kitchen, on open land minutes from the North Fork of the White River, Bryant Creek and the Mark Twain National Forest. Full-time home or weekend retreat.
 
 https://realhunt.co/deal/us-dora-84k-329130
+
+### Four-bedroom 1913 house with original woodwork, a balcony and a big porch near Millikin University
+
+€130,792 · Decatur, Illinois · 264 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-18
+
+A house of about 2,845 sq ft (264 m²) built in 1913 a short walk from Millikin University in Decatur, Illinois. Tall ceilings, original woodwork, a double staircase, a large living and dining room with a bay window, a decorative fireplace and built-in cabinets, an eat-in kitchen, a laundry, a full bathroom and a room that could be a fifth bedroom on the main floor; upstairs four bedrooms with hardwood floors, a second bathroom and a balcony off the main bedroom. Newer siding and replacement windows and a large covered front porch. Property tax about US$3,369 a year. Asking US$140,000 (about €130,792), about €495/m².
+
+https://realhunt.co/deal/us-decatur-house-131k-dg4f
 
 ### Updated four-bedroom house with a new kitchen in La Crosse, Wisconsin
 

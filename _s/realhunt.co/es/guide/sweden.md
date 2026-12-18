@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 - [59.000 € · Casa con dos viviendas, pozas en el río para bañarse y calefacción geotérmica](https://realhunt.co/es/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Suecia · nota 92 · 156 m² · 4 dorm.
 - [34.286 € · Casa adosada con chimenea, sauna y garaje doble en Malgovik](https://realhunt.co/es/deal/se-vilhelmina-house-34k-0272) · Malgovik, Vilhelmina, Västerbotten, Suecia · nota 92 · 108 m² · 3 dorm.
 
-[Las 194 casas en Suecia](https://realhunt.co/es/homes/sweden)
+[Las 210 casas en Suecia](https://realhunt.co/es/homes/sweden)
 
 [Gastos, impuestos y fuentes de Suecia](https://realhunt.co/es/costs/sweden) · [Calculadora de gastos de compra para Suecia](https://realhunt.co/es/buying-costs/sweden) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

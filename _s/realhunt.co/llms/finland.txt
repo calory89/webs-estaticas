@@ -1,6 +1,6 @@
 # RealHunt: Finland
 
-> Homes for sale in Finland on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-14. 9 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Finland on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-18. 18 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -8,32 +8,32 @@ Source: https://realhunt.co/homes/finland
 
 ## Houses for sale in Finland
 
-List last changed 29 November 2026. Jump to the homes
+List last changed 18 December 2026. Jump to the homes
 
-5 homes from €49,000 median €59,000
+10 homes from €25,000 median €48,000
 
 ### Three picks from this list
 
-- [Best score€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 15 days on RealHunt](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
-- [Cheapest€49,000Well-maintained 2-bedroom house with sauna and fireplacePello95 m² · 2 bed · €516/m² · 15 days on RealHunt](https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k)
-- [Most space for the money€59,000Renovated 3-bedroom house with river views and saunaPello120 m² · 3 bed · €492/m² · 15 days on RealHunt](https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k)
+- [Best score€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 19 days on RealHunt](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
+- [CheapestNew€25,000Well-kept 1940s red wooden house with a guest shed and garage on 1.4 ha near TornioKyläjoki, Lapland80 m² · 3 bed · €313/m² · Added today](https://realhunt.co/deal/fi-tornio-house-25k-qi45)
+- [Most space for the moneyNew€29,0001958 two-storey house with a sauna and fireplace room above the wetlands of MeltosjärviMeltosjärvi, Lapland106 m² · 3 bed · €274/m² · Added today](https://realhunt.co/deal/fi-meltosjarvi-house-29k-ezgd)
 
-RealHunt lists 5 houses for sale in Finland today, priced from €49,000 to €128,000. The cheapest costs €49,000: [Well-maintained 2-bedroom house with sauna and fireplace in Pello](https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k), in Pello (95 m², 2 bedrooms). The median price is €59,000 (€516/m²), against €95,000 (€800/m²) for the 2125 homes on RealHunt in 43 countries.
+RealHunt lists 10 houses for sale in Finland today, priced from €25,000 to €128,000. The cheapest costs €25,000: [Well-kept 1940s red wooden house with a guest shed and garage on 1.4 ha near Tornio](https://realhunt.co/deal/fi-tornio-house-25k-qi45), in Kyläjoki (80 m², 3 bedrooms). The median price is €48,000 (€495/m²), against €93,200 (€773/m²) for the 2227 homes on RealHunt in 45 countries.
 
 Homes
-5
+10
 
 From
-[€49,000](https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k)
+[€25,000](https://realhunt.co/deal/fi-tornio-house-25k-qi45)
 
 Median price
-€59,000
+€48,000
 
 Median per m²
-€516/m²
+€495/m²
 
 Median size
-116 m²
+106 m²
 
 Top score
 93
@@ -41,46 +41,62 @@ Top score
 Buying costs
 1.5–4%
 
-Data of 14 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 18 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
-### The 5 homes, best score first
+### By budget
+
+### The 10 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Finland)
 
-- [Score 93€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 15 days on RealHuntThis detached house was built in 1969 and has been extensively renovated over the years, including geothermal heating installed in 2012 and a…](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
-- [Score 91€59,000Renovated 3-bedroom house with river views and saunaPello120 m² · 3 bed · €492/m² · 15 days on RealHuntThis spacious house offers 120 m2 of living space with 3 bedrooms and 1 bathroom.](https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k)
-- [Score 91€59,000Well maintained 2-bedroom house with garage and garden in Kauliranta, FinlandKauliranta116 m² · 2 bed · €509/m² · 15 days on RealHuntThis well maintained single-family house has 2 bedrooms, 1 bathroom and 116 m2 of living space.](https://realhunt.co/deal/fi-kauliranta-well-maintained-house-garden-59k)
-- [Score 90€49,000Well-maintained 2-bedroom house with sauna and fireplacePello95 m² · 2 bed · €516/m² · 15 days on RealHuntThis well-maintained detached house has a functional floor plan and large windows that make it bright.](https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k)
-- [Score 89€59,000Well-kept 3-bedroom house with barn and garage in Aavasaksa, FinlandAavasaksa86 m² · 3 bed · €686/m² · 15 days on RealHuntThis well-kept detached house was built in 1969 and offers 86 m² of living space with 3 bedrooms and 1 bathroom.](https://realhunt.co/deal/fi-aavasaksa-well-kept-house-barn-garage-59k)
+- [Score 93€128,000Renovated 5-bedroom house with terrace and garageKeminmaa215 m² · 5 bed · €595/m² · 19 days on RealHuntThis detached house was built in 1969 and has been extensively renovated over the years, including geothermal heating installed in 2012 and a…](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k)
+- [Score 90New€25,000Well-kept 1940s red wooden house with a guest shed and garage on 1.4 ha near TornioKyläjoki, Lapland80 m² · 3 bed · €313/m² · Added todayA well-maintained 1940s wooden house of about 80 m² in Kyläjoki, Tornio, in Finnish Lapland, on about 1.4 ha (3.41 acres) of land among fields and…](https://realhunt.co/deal/fi-tornio-house-25k-qi45)
+- [Score 89New€29,0001958 two-storey house with a sauna and fireplace room above the wetlands of MeltosjärviMeltosjärvi, Lapland106 m² · 3 bed · €274/m² · Added todayA two-storey detached house built in 1958 in Meltosjärvi, Ylitornio, in Finnish Lapland, on a private 3,185 m² plot with open views over the…](https://realhunt.co/deal/fi-meltosjarvi-house-29k-ezgd)
+- [Score 86New€46,0001975 house with a sauna, bread oven, garage and two sheds on a 7,052 m² plotLiakka, Lapland93 m² · 2 bed · €495/m² · Added todayA single-storey house built in 1975, about 93 m², in a peaceful spot in Liakka near Tornio in Finnish Lapland, on its own 7,052 m² plot.](https://realhunt.co/deal/fi-tornio-house-46k-cmgh)
+- [Score 86New€39,000Partly renovated 1960 house with a sauna and glazed veranda near the centre of MäntyharjuMäntyharju, South Savo94 m² · 3 bed · €415/m² · Added todayA 1960 house with 94 m² of living space (195 m² in all) close to the services of Mäntyharju in South Savo, available right away.](https://realhunt.co/deal/fi-mantyharju-house-39k-l2hh)
+- [Score 84New€89,418Spacious 1965 brick row house with a sauna, fireplace and Kemijoki river viewsKeminmaa, Lapland133 m² · 3 bed · €672/m² · Added todayCommunity fee not statedA 133 m² home in a solid brick row house built in 1965 in a well-maintained housing company in Keminmaa, near Kemi in Finnish Lapland, with a 42…](https://realhunt.co/deal/fi-keminmaa-townhouse-89k-h66o)
+- [Score 84New€48,000Move-in-ready 1974 country house with a sauna and old barn on 6,000 m²Halmeniemi, South Savo116 m² · 3 bed · €414/m² · Added todayA single-storey house of about 116 m² built in 1974 in Halmeniemi, in the countryside of Mäntyharju (South Savo), on a parcel of about 6,000 m² to…](https://realhunt.co/deal/fi-mantyharju-house-48k-bau1)
+- [Score 84New€49,000Single-storey house with a sauna and fireplace room on a 2,556 m² garden plotHirvensalmi, South Savo119 m² · 3 bed · €412/m² · Added todayA single-storey house of about 119 m² built in 1977 in the village centre of Hirvensalmi, in Finland's South Savo lake district, on its own 2,556…](https://realhunt.co/deal/fi-hirvensalmi-house-49k-9q6a)
+- [Score 83New€42,0001970 lakeside house with its own shore, a sauna and a fireplace on 5,018 m²Kenttämaa, Lapland70 m² · 1 bed · €600/m² · Added todayA 1.5-storey house of about 70 m² built in 1970 at Ainolantie 258 in Kenttämaa, Ylitornio, in Finnish Lapland, on a 5,018 m² plot with its own…](https://realhunt.co/deal/fi-ylitornio-house-42k-sg5p)
+- [Score 82New€59,0001951 house with a sauna, garage and unfinished attic floor on 2,670 m²Karunki, Lapland100 m² · 2 bed · €590/m² · Added todayA detached house built in 1951 and extended in the 1960s, in a peaceful spot in Karunki, Tornio, in Finnish Lapland, on a 2,670 m² plot.](https://realhunt.co/deal/fi-karunki-house-59k-daos)
 
-### Compare the 5 homes, cheapest first
+### Compare the 10 homes, cheapest first
 
-Median price per m² of this list: €516/m².
+Median price per m² of this list: €495/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[Well-maintained 2-bedroom house with sauna and fireplace in Pello](https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k) | Pello | €49,000 | 95 m² | €516/m² | 2 | 90 | 29 Nov 2026
-[Well-kept 3-bedroom house with barn and garage in Aavasaksa, Finland](https://realhunt.co/deal/fi-aavasaksa-well-kept-house-barn-garage-59k) | Aavasaksa | €59,000 | 86 m² | €686/m² | 3 | 89 | 29 Nov 2026
-[Well maintained 2-bedroom house with garage and garden in Kauliranta, Finland](https://realhunt.co/deal/fi-kauliranta-well-maintained-house-garden-59k) | Kauliranta | €59,000 | 116 m² | €509/m² | 2 | 91 | 29 Nov 2026
-[Renovated 3-bedroom house with river views and sauna in Pello](https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k) | Pello | €59,000 | 120 m² | €492/m² | 3 | 91 | 29 Nov 2026
+[Well-kept 1940s red wooden house with a guest shed and garage on 1.4 ha near Tornio](https://realhunt.co/deal/fi-tornio-house-25k-qi45) | Kyläjoki, Lapland | €25,000 | 80 m² | €313/m² | 3 | 90 | 18 Dec 2026
+[1958 two-storey house with a sauna and fireplace room above the wetlands of Meltosjärvi](https://realhunt.co/deal/fi-meltosjarvi-house-29k-ezgd) | Meltosjärvi, Lapland | €29,000 | 106 m² | €274/m² | 3 | 89 | 18 Dec 2026
+[Partly renovated 1960 house with a sauna and glazed veranda near the centre of Mäntyharju](https://realhunt.co/deal/fi-mantyharju-house-39k-l2hh) | Mäntyharju, South Savo | €39,000 | 94 m² | €415/m² | 3 | 86 | 18 Dec 2026
+[1970 lakeside house with its own shore, a sauna and a fireplace on 5,018 m² in Kenttämaa](https://realhunt.co/deal/fi-ylitornio-house-42k-sg5p) | Kenttämaa, Lapland | €42,000 | 70 m² | €600/m² | 1 | 83 | 18 Dec 2026
+[1975 house with a sauna, bread oven, garage and two sheds on a 7,052 m² plot in Liakka](https://realhunt.co/deal/fi-tornio-house-46k-cmgh) | Liakka, Lapland | €46,000 | 93 m² | €495/m² | 2 | 86 | 18 Dec 2026
+[Move-in-ready 1974 country house with a sauna and old barn on 6,000 m² in Halmeniemi](https://realhunt.co/deal/fi-mantyharju-house-48k-bau1) | Halmeniemi, South Savo | €48,000 | 116 m² | €414/m² | 3 | 84 | 18 Dec 2026
+[Single-storey house with a sauna and fireplace room on a 2,556 m² garden plot in Hirvensalmi](https://realhunt.co/deal/fi-hirvensalmi-house-49k-9q6a) | Hirvensalmi, South Savo | €49,000 | 119 m² | €412/m² | 3 | 84 | 18 Dec 2026
+[1951 house with a sauna, garage and unfinished attic floor on 2,670 m² in Karunki](https://realhunt.co/deal/fi-karunki-house-59k-daos) | Karunki, Lapland | €59,000 | 100 m² | €590/m² | 2 | 82 | 18 Dec 2026
+[Spacious 1965 brick row house with a sauna, fireplace and Kemijoki river views in Keminmaa](https://realhunt.co/deal/fi-keminmaa-townhouse-89k-h66o) | Keminmaa, Lapland | €89,418 | 133 m² | €672/m² | 3 | 84 | 18 Dec 2026
 [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k) | Keminmaa | €128,000 | 215 m² | €595/m² | 5 | 93 | 29 Nov 2026
 
-### The 5 homes in numbers
+### The 10 homes in numbers
 
-- Size: half of them have 116 m² or more. The largest has 215 m²: [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k).
-- Bedrooms: 2 with 2 bedrooms, 2 with 3, 1 with 4 or more.
-- Type: 5 houses.
-- Setting: 4 in villages.
-- Where: Pello (2), Aavasaksa (1), Kauliranta (1), Keminmaa (1).
-- Extras named in the listings: 4 with a garden, 1 with a terrace, 3 with a garage, 2 with a fireplace, 3 with a sauna.
-- Scores: 89 to 93 out of 98. The best rated: [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k).
-- Newest, added 29 November 2026: [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k). 5 of these homes were added in the last 30 days.
+- Size: half of them have 106 m² or more. The largest has 215 m²: [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k).
+- Bedrooms: 1 with 1 bedroom, 2 with 2, 6 with 3, 1 with 4 or more.
+- Type: 10 houses.
+- Setting: 9 in villages.
+- Where: Lapland (6), South Savo (3), Keminmaa (1).
+- Lowest median price: Lapland, €46,000 across 6 homes. Highest: South Savo, €48,000 across 3.
+- Extras named in the listings: 7 with a garden, 2 with a terrace, 7 with a garage, 5 with a fireplace, 9 with a sauna.
+- Scores: 82 to 93 out of 98. The best rated: [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k).
+- Newest, added 18 December 2026: [Well-kept 1940s red wooden house with a guest shed and garage on 1.4 ha near Tornio](https://realhunt.co/deal/fi-tornio-house-25k-qi45). 10 of these homes were added in the last 30 days.
+
+### What your money buys here
+
+Split into three groups of the same size by asking price: from €25,000 to €39,000, 3 homes with a median of 94 m², most often 3 bedrooms; from €42,000 to €49,000, 4 homes with a median of 116 m², most often 3 bedrooms; from €59,000 to €128,000, 3 homes with a median of 133 m², most often 2 bedrooms.
 
 ### Median price by region in Finland
 
 Region | Homes | Median price
-Pello | 2 | €59,000
-Aavasaksa | 1 | €59,000
-Kauliranta | 1 | €59,000
+[Lapland](https://realhunt.co/homes/finland/lapland) | 6 | €46,000
+[South Savo](https://realhunt.co/homes/finland/south-savo) | 3 | €48,000
 Keminmaa | 1 | €128,000
 
 ### Buying costs and rules for foreigners in Finland
@@ -90,7 +106,7 @@ Buying costs
 
 Can foreigners buy? Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA.
 
-Taxes and fees add about 1.5 to 4% to the price: Transfer tax (varainsiirtovero) paid by the buyer: 1.5% of the debt-free price for a flat in a housing company, or 3% for real estate (a house with its own land); a title registration fee for real estate; the Ministry of Defence permit fee for buyers who need one; legal help is optional, and the seller normally pays the agent. On the median home on this page (€59,000) that is €885 to €2,360, so €59,885 to €61,360 in all.
+Taxes and fees add about 1.5 to 4% to the price: Transfer tax (varainsiirtovero) paid by the buyer: 1.5% of the debt-free price for a flat in a housing company, or 3% for real estate (a house with its own land); a title registration fee for real estate; the Ministry of Defence permit fee for buyers who need one; legal help is optional, and the seller normally pays the agent. On the median home on this page (€48,000) that is €720 to €1,920, so €48,720 to €49,920 in all.
 
 At the same percentages: on €40,000, €600 to €1,600; on €80,000, €1,200 to €3,200; on €150,000, €2,250 to €6,000.
 
@@ -102,17 +118,18 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- As a group these homes score lowest on space (59/100 on average) and highest on move-in condition (90/100).
+- 1 is in a shared building or complex but the listing does not state the community fee: ask for it in writing.
+- As a group these homes score lowest on space (36/100 on average) and highest on distance to an airport (84/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Finland cost?
 
-Asking prices run from €49,000 to €128,000 across 5 homes. The median is €59,000, or €516/m².
+Asking prices run from €25,000 to €128,000 across 10 homes. The median is €48,000, or €495/m².
 
 #### What is the cheapest house for sale in Finland?
 
-Well-maintained 2-bedroom house with sauna and fireplace in Pello in Pello, listed at €49,000, 95 m², 2 bedrooms. Its RealHunt score is 90.
+Well-kept 1940s red wooden house with a guest shed and garage on 1.4 ha near Tornio in Kyläjoki, listed at €25,000, 80 m², 3 bedrooms. Its RealHunt score is 90.
 
 #### Can foreigners buy a house in Finland?
 
@@ -120,21 +137,29 @@ Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers f
 
 #### What are the buying costs in Finland?
 
-About 1.5 to 4% on top of the price: Transfer tax (varainsiirtovero) paid by the buyer: 1.5% of the debt-free price for a flat in a housing company, or 3% for real estate (a house with its own land); a title registration fee for real estate; the Ministry of Defence permit fee for buyers who need one; legal help is optional, and the seller normally pays the agent. On the median home on this page (€59,000) that is €885 to €2,360. General information, not tax advice.
+About 1.5 to 4% on top of the price: Transfer tax (varainsiirtovero) paid by the buyer: 1.5% of the debt-free price for a flat in a housing company, or 3% for real estate (a house with its own land); a title registration fee for real estate; the Ministry of Defence permit fee for buyers who need one; legal help is optional, and the seller normally pays the agent. On the median home on this page (€48,000) that is €720 to €1,920. General information, not tax advice.
+
+#### Which region is cheapest in Finland?
+
+Among regions with at least 3 homes on RealHunt, Lapland has the lowest median price, €46,000 across 6 homes, and South Savo the highest, €48,000.
 
 ### More searches in Finland
 
-By budget [Under €80,000 4](https://realhunt.co/homes/finland/under-80000)
+By budget [Under €40,000 3](https://realhunt.co/homes/finland/under-40000) [Under €50,000 7](https://realhunt.co/homes/finland/under-50000) [Under €80,000 8](https://realhunt.co/homes/finland/under-80000)
 
-By setting [Village houses 4](https://realhunt.co/homes/finland/village-houses)
+By bedrooms [3 bedrooms 6](https://realhunt.co/homes/finland/3-bedroom)
 
-By feature [With a garden 4](https://realhunt.co/cheap-houses/with-garden-in-finland) [With a sauna 3](https://realhunt.co/cheap-houses/with-sauna-in-finland) [With a garage 3](https://realhunt.co/cheap-houses/with-garage-in-finland) [Score 90+ 4](https://realhunt.co/cheap-houses/score-90-plus-in-finland)
+By region [Lapland 6](https://realhunt.co/homes/finland/lapland) [South Savo 3](https://realhunt.co/homes/finland/south-savo)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 287](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 168](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Italy 107](https://realhunt.co/homes/italy) [Greece 91](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 61](https://realhunt.co/homes/south-africa) [Portugal 37](https://realhunt.co/homes/portugal) [Japan 28](https://realhunt.co/homes/japan) [Canada 28](https://realhunt.co/homes/canada) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Turkey 3](https://realhunt.co/homes/turkey) [Croatia 3](https://realhunt.co/homes/croatia) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By feature [With a garden 7](https://realhunt.co/cheap-houses/with-garden-in-finland) [With a terrace 3](https://realhunt.co/cheap-houses/with-a-terrace-in-finland) [With land 7](https://realhunt.co/cheap-houses/with-land-in-finland) [With a fireplace 5](https://realhunt.co/cheap-houses/with-fireplace-in-finland) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-finland) [Near an airport 4](https://realhunt.co/cheap-houses/near-an-airport-in-finland) [Under €500/m² 6](https://realhunt.co/cheap-houses/under-500-per-sqm-in-finland) [Over 100 m² under €50,000 3](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-finland) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-finland) [Over 80 m² 8](https://realhunt.co/cheap-houses/over-80-sqm-in-finland)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 5 of these 5 homes were checked against the original listing in the last 30 days.
+In pounds and dollars [Under $50,000 5](https://realhunt.co/cheap-houses/under-50000-dollars-in-finland)
 
-These listings come from green-acres.fr (5). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 210](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 165](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 56](https://realhunt.co/homes/south-africa) [Japan 49](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Romania 8](https://realhunt.co/homes/romania) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 1 of these 10 homes were checked against the original listing in the last 30 days.
+
+These listings come from green-acres.fr (10). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Finland](https://realhunt.co/alerts?country=Finland)[Filter and sort these homes](https://realhunt.co/?country=Finland#filters)[See these homes on the map](https://realhunt.co/map?country=Finland)
 
@@ -146,25 +171,25 @@ Source: https://realhunt.co/data/countries/finland.md
 
 # Cheap homes in Finland: key facts and every home on RealHunt
 
-On 14 December 2026, RealHunt lists 9 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 9 homes is €59,000 (€516 per m², from the 9 homes with a known size); the cheapest costs €44,900 and the most expensive €134,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026). With 9 homes this is a small sample, so the median for Finland is a rough guide.
+On 18 December 2026, RealHunt lists 18 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 18 homes is €49,000 (€509 per m², from the 18 homes with a known size); the cheapest costs €25,000 and the most expensive €134,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/finland · Updated 14 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/finland · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €59,000 |
-| Median price per m² | €516 (9 homes with a known size) |
-| Median size | 120 m² |
-| Cheapest and most expensive | €44,900 · €134,000 |
-| Median RealHunt score (70 to 98) | 91 |
+| Homes on RealHunt | 18 |
+| Median asking price | €49,000 |
+| Median price per m² | €509 (18 homes with a known size) |
+| Median size | 116 m² |
+| Cheapest and most expensive | €25,000 · €134,000 |
+| Median RealHunt score (70 to 98) | 90 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA. |
 | Yearly property tax | Real estate tax (kiinteistövero) set every year by the municipality: in 2026, 0.41% to 1.00% of the taxable value for buildings used as a permanent home, 0.93% to 2.00% for other residential buildings such as holiday homes, and 1.30% to 2.00% for the land. |
-| Date of these figures | 14 December 2026 |
+| Date of these figures | 18 December 2026 |
 
 ## Costs and taxes
 
@@ -181,7 +206,7 @@ Sources:
 - https://www.globalpropertyguide.com/europe/finland/buying-guide
 - https://valtioneuvosto.fi/en/-/236553176/six-negative-decisions-on-real-estate-transactions-1
 
-## The 9 homes, best score first
+## The 18 homes, best score first
 
 ### Renovated 5-bedroom house with terrace and garage in Keminmaa
 
@@ -223,6 +248,14 @@ This well maintained single-family house has 2 bedrooms, 1 bathroom and 116 m2 o
 
 https://realhunt.co/deal/fi-kauliranta-well-maintained-house-garden-59k
 
+### Well-kept 1940s red wooden house with a guest shed and garage on 1.4 ha near Tornio
+
+€25,000 · Kyläjoki, Tornio, Lapland · 80 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-18
+
+A well-maintained 1940s wooden house of about 80 m² in Kyläjoki, Tornio, in Finnish Lapland, on about 1.4 ha (3.41 acres) of land among fields and forest. A hall, a kitchen, a living room, three bedrooms and a WC, kept in the spirit of its era. In the yard a shed that would make a guest house or hobby room, and a garage. Tornio and the Swedish border town of Haparanda are a short drive away. Asking €25,000, about €312/m².
+
+https://realhunt.co/deal/fi-tornio-house-25k-qi45
+
 ### Renovated 2-bedroom house with garden in Valkeakoski
 
 €44,900 · Valkeakoski · 80 m² · 2 bedrooms · RealHunt score 90 · added 2026-11-29
@@ -247,6 +280,14 @@ This renovated wooden house, completed in 1948, sits in the Laiska residential a
 
 https://realhunt.co/deal/fi-valkeakoski-renovated-wooden-house-terrace-garden-134k
 
+### 1958 two-storey house with a sauna and fireplace room above the wetlands of Meltosjärvi
+
+€29,000 · Meltosjärvi, Ylitornio, Lapland · 106 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-18
+
+A two-storey detached house built in 1958 in Meltosjärvi, Ylitornio, in Finnish Lapland, on a private 3,185 m² plot with open views over the village fields and wetlands. 106 m²: a living room, a kitchen, three bedrooms, a fireplace room, a bathroom, a sauna and a separate WC, plus a separate storage building. It has been used only in summer since 1993, so plan on updating it for year-round living. Blackcurrant, redcurrant and raspberry bushes in the garden, which was once used for potatoes and vegetables. Asking €29,000, about €274/m².
+
+https://realhunt.co/deal/fi-meltosjarvi-house-29k-ezgd
+
 ### Well-kept 3-bedroom house with barn and garage in Aavasaksa, Finland
 
 €59,000 · Aavasaksa, Finland · 86 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-29
@@ -254,3 +295,59 @@ https://realhunt.co/deal/fi-valkeakoski-renovated-wooden-house-terrace-garden-13
 This well-kept detached house was built in 1969 and offers 86 m² of living space with 3 bedrooms and 1 bathroom. It sits on its own spacious plot with a carefully built courtyard for outdoor use all year round. The plot includes a barbecue hut and a traditional barn, and the property has a garage and a warm space for ski maintenance. The home suits both permanent living and use as a leisure base, and the Aavasaksa ski slope and extensive ski trails are in the immediate vicinity. Asking €59,000, about €686/m².
 
 https://realhunt.co/deal/fi-aavasaksa-well-kept-house-barn-garage-59k
+
+### Partly renovated 1960 house with a sauna and glazed veranda near the centre of Mäntyharju
+
+€39,000 · Mäntyharju, South Savo · 94 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A 1960 house with 94 m² of living space (195 m² in all) close to the services of Mäntyharju in South Savo, available right away. A living room, three bedrooms, a kitchen with a dining area, two WCs, a shower room, a sauna and a glazed veranda, on a 1,430 m² plot with a fenced lawn, a storage building and perennial plantings. The main updates were made between 2007 and 2018 (kitchen, windows, WCs and washrooms, metal roof, wiring and water pipes); heating is electric and wood with an air heat pump. The basement needs repair; the agent rates the living floors as satisfactory, and a 2025 condition report is available. Asking €39,000, about €415/m².
+
+https://realhunt.co/deal/fi-mantyharju-house-39k-l2hh
+
+### 1975 house with a sauna, bread oven, garage and two sheds on a 7,052 m² plot in Liakka
+
+€46,000 · Liakka, Tornio, Lapland · 93 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A single-storey house built in 1975, about 93 m², in a peaceful spot in Liakka near Tornio in Finnish Lapland, on its own 7,052 m² plot. Two bedrooms, a living room, a kitchen, a bathroom, a sauna, a separate WC and a walk-in closet, with a bread oven built in 2000. A garage with storage and two separate storage buildings. Updates: new roof and bread oven in 2000, bathroom and sauna renovated and new exterior cladding in 2002, new floors in 2005 and a renovated WC in 2010. Asking €46,000, about €495/m².
+
+https://realhunt.co/deal/fi-tornio-house-46k-cmgh
+
+### Move-in-ready 1974 country house with a sauna and old barn on 6,000 m² in Halmeniemi
+
+€48,000 · Halmeniemi, Mäntyharju, South Savo · 116 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A single-storey house of about 116 m² built in 1974 in Halmeniemi, in the countryside of Mäntyharju (South Savo), on a parcel of about 6,000 m² to be split off from a larger property. Three bedrooms, a living room, a kitchen with a wood range and baking oven, a bathroom, a sauna and a WC. The agent says it is habitable and ready to move into, with some updates to do over time; an old cowshed and stable building gives room for hobbies and storage. A slightly larger area could be negotiated. The centre of Mäntyharju is about 30 km away. Asking €48,000, about €414/m².
+
+https://realhunt.co/deal/fi-mantyharju-house-48k-bau1
+
+### Single-storey house with a sauna and fireplace room on a 2,556 m² garden plot in Hirvensalmi
+
+€49,000 · Hirvensalmi, South Savo · 119 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A single-storey house of about 119 m² built in 1977 in the village centre of Hirvensalmi, in Finland's South Savo lake district, on its own 2,556 m² plot with a lawn framed by trees, fruit trees and berry bushes. Three bedrooms, a living room, a kitchen, a bathroom, a sauna, a fireplace room and a WC, plus a garage and storage; municipal water and sewage. The agent rates its condition as poor and says it needs renovation; the flat roof was replaced with a pitched metal roof in 2008. The grocery shop is about 1.5 km away and the lakes around it are good for boating, fishing and swimming. Asking €49,000, about €412/m².
+
+https://realhunt.co/deal/fi-hirvensalmi-house-49k-9q6a
+
+### Spacious 1965 brick row house with a sauna, fireplace and Kemijoki river views in Keminmaa
+
+€89,418 · Keminmaa, Lapland · 133 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A 133 m² home in a solid brick row house built in 1965 in a well-maintained housing company in Keminmaa, near Kemi in Finnish Lapland, with a 42 m² garage and storage. Three bedrooms, a bright living room with a fireplace, a kitchen, a bathroom, a sauna and a separate WC. Large front and back yards, a small sheltered terrace and a wide view of the Kemijoki river from the back yard; a beach is less than 300 m away. Asking €89,418, about €672/m².
+
+https://realhunt.co/deal/fi-keminmaa-townhouse-89k-h66o
+
+### 1970 lakeside house with its own shore, a sauna and a fireplace on 5,018 m² in Kenttämaa
+
+€42,000 · Kenttämaa, Ylitornio, Lapland · 70 m² · 1 bedrooms · RealHunt score 83 · added 2026-12-18
+
+A 1.5-storey house of about 70 m² built in 1970 at Ainolantie 258 in Kenttämaa, Ylitornio, in Finnish Lapland, on a 5,018 m² plot with its own shoreline. A bedroom, a living room with a fireplace, a kitchen, a bathroom, a sauna and a separate toilet; the attic has one finished room and open space for more. A storage shed and a small garage stand in the yard. The seller pitches it for living, holidays or a renovation. Asking €42,000, about €600/m².
+
+https://realhunt.co/deal/fi-ylitornio-house-42k-sg5p
+
+### 1951 house with a sauna, garage and unfinished attic floor on 2,670 m² in Karunki
+
+€59,000 · Karunki, Tornio, Lapland · 100 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-18
+
+A detached house built in 1951 and extended in the 1960s, in a peaceful spot in Karunki, Tornio, in Finnish Lapland, on a 2,670 m² plot. About 100 m² of living space: on the main floor a living room, a kitchen renovated in 2006, two bedrooms, a bathroom and a walk-in closet; in the basement a second bathroom, a sauna and storage rooms. The top floor is an unfinished open space for more rooms. A separate storage building and a garage; the oil boiler was replaced in 2004. Asking €59,000, about €590/m².
+
+https://realhunt.co/deal/fi-karunki-house-59k-daos

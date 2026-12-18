@@ -1,6 +1,6 @@
 # Casas baratas en Finlandia: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 9 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 9 casas es de 59.000 € (516 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 44.900 € y la más cara, 134.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Finlandia (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de Finlandia es solo orientativa.
+A 18 de diciembre de 2026, RealHunt publica 18 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 18 casas es de 49.000 € (509 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 25.000 € y la más cara, 134.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Finlandia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 9 (muestra pequeña) |
-| Precio de salida mediano | 59.000 € |
-| Precio mediano por m² | 516 € (9 casas de superficie conocida) |
-| Superficie mediana | 120 m² |
-| La más barata y la más cara | 44.900 € · 134.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 91 |
+| Casas en RealHunt | 18 |
+| Precio de salida mediano | 49.000 € |
+| Precio mediano por m² | 509 € (18 casas de superficie conocida) |
+| Superficie mediana | 116 m² |
+| La más barata y la más cara | 25.000 € · 134.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, pero algunos compradores necesitan un permiso. Los ciudadanos de la UE y del EEE compran como los finlandeses. Quien viene de fuera de la UE y del EEE suele necesitar un permiso del Ministerio de Defensa para comprar un inmueble (una casa con su propio terreno), y el ministerio ha denegado algunos por motivos de seguridad; no hace falta permiso para un piso en una sociedad de vivienda (acciones de vivienda) ni si compras junto con tu cónyuge de la UE o del EEE. |
 | Impuesto anual sobre la vivienda | Impuesto sobre bienes inmuebles (kiinteistövero) que fija cada año el municipio: en 2026, del 0,41% al 1,00% del valor fiscal para edificios de vivienda habitual, del 0,93% al 2,00% para otras viviendas como las de vacaciones, y del 1,30% al 2,00% para el terreno. |
@@ -35,7 +35,7 @@ Fuentes:
 - https://www.globalpropertyguide.com/europe/finland/buying-guide
 - https://valtioneuvosto.fi/en/-/236553176/six-negative-decisions-on-real-estate-transactions-1
 
-## Las 9 casas, de mejor a peor nota
+## Las 18 casas, de mejor a peor nota
 
 ### Casa renovada de 5 dormitorios con terraza y garaje en Keminmaa
 
@@ -77,6 +77,14 @@ Esta casa unifamiliar bien mantenida tiene 2 dormitorios, 1 baño y 116 m2 de su
 
 https://realhunt.co/es/deal/fi-kauliranta-well-maintained-house-garden-59k
 
+### Casa de madera roja bien cuidada de los años 40 con caseta de invitados y garaje en 1,4 ha cerca de Tornio
+
+25.000 € · Kyläjoki, Tornio, Lapland · 80 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-18
+
+Una casa de madera bien mantenida de los años 40 de aproximadamente 80 m² en Kyläjoki, Tornio, en la Laponia finlandesa, en aproximadamente 1,4 ha (3,41 acres) de terreno entre campos y bosque. Un recibidor, una cocina, una sala de estar, tres dormitorios y un WC, conservados en el espíritu de su época. En el patio una caseta que sería una casita de invitados o sala de aficiones, y un garaje. Tornio y la ciudad sueca de Haparanda están a un corto viaje en coche. Precio solicitado 25.000 €, aproximadamente 312 €/m².
+
+https://realhunt.co/es/deal/fi-tornio-house-25k-qi45
+
 ### Casa renovada de 2 dormitorios con jardín en Valkeakoski
 
 44.900 € · Valkeakoski · 80 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-11-29
@@ -101,6 +109,14 @@ Esta casa de madera renovada, terminada en 1948, se encuentra en la zona residen
 
 https://realhunt.co/es/deal/fi-valkeakoski-renovated-wooden-house-terrace-garden-134k
 
+### Casa de dos plantas de 1958 con sauna y sala de chimenea sobre los humedales de Meltosjärvi
+
+29.000 € · Meltosjärvi, Ylitornio, Lapland · 106 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-18
+
+Una casa independiente de dos plantas construida en 1958 en Meltosjärvi, Ylitornio, en la Laponia finlandesa, en una parcela privada de 3.185 m² con vistas abiertas sobre los campos y humedales del pueblo. 106 m²: una sala de estar, una cocina, tres dormitorios, una sala de chimenea, un cuarto de baño, una sauna y un WC separado, más un edificio de almacenamiento separado. Se ha utilizado solo en verano desde 1993, así que hay que contar con actualizarlo para vivir todo el año. Arbustos de grosella negra, grosella roja y frambuesa en el jardín, que alguna vez se utilizó para patatas y verduras. Precio solicitado 29.000 €, aproximadamente 274 €/m².
+
+https://realhunt.co/es/deal/fi-meltosjarvi-house-29k-ezgd
+
 ### Casa bien cuidada de 3 dormitorios con granero y garaje en Aavasaksa, Finlandia
 
 59.000 € · Aavasaksa, Finland · 86 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-29
@@ -108,3 +124,59 @@ https://realhunt.co/es/deal/fi-valkeakoski-renovated-wooden-house-terrace-garden
 Esta casa independiente bien cuidada fue construida en 1969 y ofrece 86 m² de superficie habitable con 3 dormitorios y 1 baño. Se encuentra en una parcela propia y espaciosa, con un patio cuidadosamente construido para disfrutar del exterior durante todo el año. La parcela incluye una cabaña para barbacoas y un granero tradicional, y la propiedad dispone de un garaje y de un espacio cálido para el mantenimiento de esquís. La vivienda es adecuada tanto para vivir de forma permanente como para usarla como base de ocio, y la pista de esquí de Aavasaksa y las amplias rutas de esquí están en las inmediaciones. Precio €59.000, unos €686/m².
 
 https://realhunt.co/es/deal/fi-aavasaksa-well-kept-house-barn-garage-59k
+
+### Casa de 1960 parcialmente renovada con sauna y veranda acristalada cerca del centro de Mäntyharju
+
+39.000 € · Mäntyharju, South Savo · 94 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
+
+Una casa de 1960 con 94 m² de espacio habitable (195 m² en total) cerca de los servicios de Mäntyharju en South Savo, disponible inmediatamente. Una sala de estar, tres dormitorios, una cocina con comedor, dos WCs, un cuarto de ducha, una sauna y una veranda acristalada, en una parcela de 1.430 m² con un césped vallado, un edificio de almacenamiento y plantaciones perennes. Las principales actualizaciones se realizaron entre 2007 y 2018 (cocina, ventanas, WCs y cuartos de aseo, tejado de metal, cableado y tuberías de agua); la calefacción es eléctrica y de madera con una bomba de calor aerotérmica. El sótano necesita reparación; el agente clasifica los pisos de vivienda como satisfactorios, y está disponible un informe de condiciones de 2025. Precio solicitado 39.000 €, aproximadamente 415
+
+https://realhunt.co/es/deal/fi-mantyharju-house-39k-l2hh
+
+### Casa de 1975 con sauna, horno de pan, garaje y dos cobertizos en una parcela de 7.052 m² en Liakka
+
+46.000 € · Liakka, Tornio, Lapland · 93 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
+
+Una casa de una sola planta construida en 1975, aproximadamente 93 m², en un lugar tranquilo en Liakka cerca de Tornio en la Laponia finlandesa, en su propia parcela de 7.052 m². Dos dormitorios, una sala de estar, una cocina, un cuarto de baño, una sauna, un WC separado y un armario de acceso total, con un horno de pan construido en 2000. Un garaje con almacenamiento y dos edificios de almacenamiento separados. Actualizaciones: tejado nuevo y horno de pan en 2000, cuarto de baño y sauna renovados y nuevo revestimiento exterior en 2002, nuevos suelos en 2005 y WC renovado en 2010. Precio solicitado 46.000 €, aproximadamente 495 €/m².
+
+https://realhunt.co/es/deal/fi-tornio-house-46k-cmgh
+
+### Casa de campo lista para mudarse de 1974 con sauna y granero antiguo en 6.000 m² en Halmeniemi
+
+48.000 € · Halmeniemi, Mäntyharju, South Savo · 116 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
+
+Una casa de una sola planta de aproximadamente 116 m² construida en 1974 en Halmeniemi, en el campo de Mäntyharju (South Savo), en una parcela de aproximadamente 6.000 m² que se desgajará de una propiedad más grande. Tres dormitorios, una sala de estar, una cocina con un rango de leña y horno de horneado, un cuarto de baño, una sauna y un WC. El agente dice que es habitable y está listo para mudarse, con algunas actualizaciones que hacer con el tiempo; un antiguo edificio de establo y establo ofrece espacio para aficiones y almacenamiento. Se podría negociar un área ligeramente más grande. El centro de Mäntyharju está a unos 30 km de distancia. Precio solicitado 48.000 €, aproximadamente 414 €/m².
+
+https://realhunt.co/es/deal/fi-mantyharju-house-48k-bau1
+
+### Casa de una planta con sauna y sala de chimenea en una parcela de jardín de 2.556 m² en Hirvensalmi
+
+49.000 € · Hirvensalmi, South Savo · 119 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
+
+Una casa de una sola planta de aproximadamente 119 m² construida en 1977 en el centro del pueblo de Hirvensalmi, en el distrito de lagos de South Savo en Finlandia, en su propia parcela de 2.556 m² con un céped enmarcado por árboles, árboles frutales y arbustos de bayas. Tres dormitorios, una sala de estar, una cocina, un cuarto de baño, una sauna, una sala de chimenea y un WC, más un garaje y almacenamiento; agua y alcantarillado municipal. El agente clasifica su condición como deficiente y dice que necesita renovación; el tejado plano fue reemplazado con un tejado de metal inclinado en 2008. La tienda de comestibles está a unos 1,5 km de distancia y los lagos alrededor son buenos para navegación, pesca y natación. Precio solicitado 49.000 €, aproximadamente 412 €/m².
+
+https://realhunt.co/es/deal/fi-hirvensalmi-house-49k-9q6a
+
+### Amplia casa adosada de ladrillo de 1965 con sauna, chimenea y vistas al río Kemijoki en Keminmaa
+
+89.418 € · Keminmaa, Lapland · 133 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
+
+Un hogar de 133 m² en una sólida casa adosada de ladrillo construida en 1965 en una sociedad de vivienda bien mantenida en Keminmaa, cerca de Kemi en la Laponia finlandesa, con un garaje y almacenamiento de 42 m². Tres dormitorios, una sala de estar luminosa con chimenea, una cocina, un cuarto de baño, una sauna y un WC separado. Grandes patios delantero y trasero, una pequeña terraza protegida y una amplia vista del río Kemijoki desde el patio trasero; una playa está a menos de 300 m de distancia. Precio solicitado 89.418 €, aproximadamente 672 €/m².
+
+https://realhunt.co/es/deal/fi-keminmaa-townhouse-89k-h66o
+
+### Casa de orilla de lago de 1970 con su propia costa, sauna y chimenea en 5.018 m² en Kenttämaa
+
+42.000 € · Kenttämaa, Ylitornio, Lapland · 70 m² · 1 dormitorios · nota RealHunt 83 · añadida el 2026-12-18
+
+Una casa de 1,5 plantas de aproximadamente 70 m² construida en 1970 en Ainolantie 258 en Kenttämaa, Ylitornio, en la Laponia finlandesa, en una parcela de 5.018 m² con su propia línea de costa. Un dormitorio, una sala de estar con chimenea, una cocina, un cuarto de baño, una sauna y un inodoro separado; el ático tiene una habitación acabada y espacio abierto para más. Un cobertizo de almacenamiento y un pequeño garaje se encuentran en el patio. El vendedor lo propone para vivir, vacaciones o una renovación. Precio solicitado 42.000 €, aproximadamente 600 €/m².
+
+https://realhunt.co/es/deal/fi-ylitornio-house-42k-sg5p
+
+### Casa de 1951 con sauna, garaje y piso ático sin terminar en 2.670 m² en Karunki
+
+59.000 € · Karunki, Tornio, Lapland · 100 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
+
+Una casa independiente construida en 1951 y ampliada en los años 60, en un lugar tranquilo en Karunki, Tornio, en la Laponia finlandesa, en una parcela de 2.670 m². Aproximadamente 100 m² de espacio habitable: en la planta principal una sala de estar, una cocina renovada en 2006, dos dormitorios, un cuarto de baño y un armario de acceso total; en el sótano un segundo cuarto de baño, una sauna y cuartos de almacenamiento. La planta superior es un espacio abierto sin terminar para más habitaciones. Un edificio de almacenamiento separado y un garaje; la caldera de fuel fue reemplazada en 2004. Precio solicitado 59.000 €, aproximadamente 590 €/m².
+
+https://realhunt.co/es/deal/fi-karunki-house-59k-daos

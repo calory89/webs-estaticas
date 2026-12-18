@@ -1,6 +1,6 @@
 # Cheap homes in Bulgaria: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 12 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 12 homes is €66,000 (€690 per m², from the 12 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
+On 18 December 2026, RealHunt lists 13 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 13 homes is €66,000 (€664 per m², from the 13 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 12 |
+| Homes on RealHunt | 13 |
 | Median asking price | €66,000 |
-| Median price per m² | €690 (12 homes with a known size) |
+| Median price per m² | €664 (13 homes with a known size) |
 | Median size | 99 m² |
 | Cheapest and most expensive | €20,450 · €160,000 |
-| Median RealHunt score (70 to 98) | 92 |
+| Median RealHunt score (70 to 98) | 91 |
 | Taxes and fees to buy | 3.2–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route. |
 | Yearly property tax | 0.01-0.45% of the property's tax value plus a municipal garbage fee. |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/bulgaria
 
-## The 12 homes, best score first
+## The 13 homes, best score first
 
 ### Furnished two-bedroom flat with a sea view in a gated complex in Kavarna
 
@@ -93,6 +93,14 @@ https://realhunt.co/deal/bg-byala-58k-fbw62u
 An 86.5 m² flat on the ground floor of a well-maintained 2007 complex, a 3-minute walk from the beach: an entrance hall, a living room with a fully fitted kitchen and dining area, two furnished bedrooms, a bathroom and a terrace with sea views. South-west exposure brings light all day. Sold fully furnished and equipped, in very good condition with no renovation needed; suits holidays or year-round living. Asking €66,000, about €759/m².
 
 https://realhunt.co/deal/bg-kavarna-66k-89682
+
+### Five-bedroom two-storey house with a terrace and fruit garden in Kula
+
+€32,000 · Kula, Vidin · 168 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-18
+
+A solid two-storey house with a built-up area of 168 m² in a quiet neighbourhood of Kula in north-west Bulgaria, close to the town centre's shops, cafés, banks and market. Ground floor: a kitchen with a living room, two bedrooms, a bathroom with a toilet and a basement; upstairs a second living room, three bedrooms and a large terrace with views. The agent describes it as in very good condition, with natural parquet floors and wooden windows; the decor is dated. A 599 m² garden with fruit trees and an outbuilding. Vidin is 32 km away and the Serbian border about 11 km. Asking €32,000, about €190/m².
+
+https://realhunt.co/deal/bg-kula-house-32k-s9ax
 
 ### Fully renovated 2-bedroom house with terrace and garden in Kula, Vidin
 

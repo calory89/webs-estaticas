@@ -1,6 +1,6 @@
 # Casas baratas en Bulgaria: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 12 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 12 casas es de 66.000 € (690 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 20.450 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
+A 18 de diciembre de 2026, RealHunt publica 13 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 13 casas es de 66.000 € (664 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 20.450 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bulgaria · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 12 |
+| Casas en RealHunt | 13 |
 | Precio de salida mediano | 66.000 € |
-| Precio mediano por m² | 690 € (12 casas de superficie conocida) |
+| Precio mediano por m² | 664 € (13 casas de superficie conocida) |
 | Superficie mediana | 99 m² |
 | La más barata y la más cara | 20.450 € · 160.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 92 |
+| Nota RealHunt mediana (de 70 a 98) | 91 |
 | Impuestos y gastos de compra | 3,2–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, edificios y apartamentos, con derechos similares a los locales; según GPG, los extranjeros no pueden ser propietarios de tierra directamente, por lo que una empresa búlgara es la ruta habitual. |
 | Impuesto anual sobre la vivienda | 0,01-0,45% del valor fiscal del inmueble más una tasa municipal de basuras. |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/bulgaria
 
-## Las 12 casas, de mejor a peor nota
+## Las 13 casas, de mejor a peor nota
 
 ### Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna
 
@@ -93,6 +93,14 @@ https://realhunt.co/es/deal/bg-byala-58k-fbw62u
 Piso de 86,5 m² en planta baja de un complejo cuidado de 2007, a 3 minutos andando de la playa: recibidor, salón con cocina equipada y comedor, dos dormitorios amueblados, baño y terraza con vistas al mar. La orientación suroeste da luz todo el día. Se vende totalmente amueblado y equipado, en muy buen estado y sin necesidad de reforma; sirve para vacaciones o para vivir todo el año. Precio 66.000 €, unos 759 €/m².
 
 https://realhunt.co/es/deal/bg-kavarna-66k-89682
+
+### Casa de dos plantas con cinco dormitorios, terraza y huerto de frutales en Kula
+
+32.000 € · Kula, Vidin · 168 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-18
+
+Una casa sólida de dos plantas con una superficie construida de 168 m² en un barrio tranquilo de Kula en el noroeste de Bulgaria, cerca de las tiendas, cafés, bancos y mercado del centro de la ciudad. Planta baja: una cocina con sala de estar, dos dormitorios, un baño con aseo y un sótano; en la planta alta una segunda sala de estar, tres dormitorios y una amplia terraza con vistas. El agente la describe en muy buen estado, con suelos de parqué natural y ventanas de madera; la decoración está anticuada. Un jardín de 599 m² con árboles frutales y una construcción anexa. Vidin está a 32 km y la frontera serbia a unos 11 km. Precio solicitado €32.000, unos €190/m².
+
+https://realhunt.co/es/deal/bg-kula-house-32k-s9ax
 
 ### Casa totalmente renovada de 2 dormitorios con terraza y jardín en Kula, Vidin
 

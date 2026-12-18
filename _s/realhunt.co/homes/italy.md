@@ -1,13 +1,13 @@
-Title: Houses for sale in Italy (103, from €12,000) · RealHunt
+Title: Houses for sale in Italy (106, from €12,000) · RealHunt
 URL: https://realhunt.co/homes/italy
 Updated: 2026-12-18
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Italy
 
-List last changed 10 December 2026. Jump to the homes
+List last changed 18 December 2026. Jump to the homes
 
-103 homes from €12,000 median €95,000
+106 homes from €12,000 median €95,000
 
 ### Three picks from this list
 
@@ -15,14 +15,14 @@ List last changed 10 December 2026. Jump to the homes
 - [Cheapest€13,000Stone-village home near Viterbo, 1h30 from RomeGrotte Santo Stefano, Lazio25 m² · 1 bed · €520/m² · 87 days on RealHunt](https://realhunt.co/deal/grotte-santo-stefano-13000)
 - [Most space for the money€22,000Four-level village house with sea and mountain viewsSangineto, Calabria108 m² · 2 bed · €204/m² · 46 days on RealHunt](https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976)
 
-RealHunt lists 103 houses for sale in Italy today, priced from €12,000 to €220,000. The cheapest costs €12,000: [Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF), in Lazio (1 bedroom). The median price is €95,000 (€1,167/m²), against €95,000 (€800/m²) for the 2125 homes on RealHunt in 43 countries.
+RealHunt lists 106 houses for sale in Italy today, priced from €12,000 to €220,000. The cheapest costs €12,000: [Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF), in Lazio (1 bedroom). The median price is €95,000 (€1,150/m²), against €93,200 (€773/m²) for the 2227 homes on RealHunt in 45 countries.
 Can you buy here? Read this first
 Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify).
 
 [Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Italy
 
 Homes
-103
+106
 
 From
 [€12,000](https://realhunt.co/deal/DcoUnwBDDxF)
@@ -31,7 +31,7 @@ Median price
 €95,000
 
 Median per m²
-€1,167/m²
+€1,150/m²
 
 Median size
 85 m²
@@ -49,7 +49,7 @@ Data of 18 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 103, by score
+### The 30 best of 106, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/italy/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Italy)
 
@@ -59,8 +59,10 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 88€145,000House in good condition with garden and viewsSan Benedetto Belbo, Piedmont265 m² · 4 bed · €547/m² · 20 days on RealHuntThis house is in good condition and contains two self-contained three-room apartments.](https://realhunt.co/deal/it-san-benedetto-belbo-village-house-garden-views-145k)
 - [Score 87€89,000Detached house with private garden and countryside viewsTorrita di Siena, Tuscany188 m² · 3 bed · €473/m² · 20 days on RealHuntThis detached house in Torrita di Siena offers 188 square metres of living space over two levels.](https://realhunt.co/deal/it-torrita-di-siena-detached-house-garden-views-89k)
 - [Score 87€155,000Modern 3-bedroom villa with panoramic terraces and gardenCivitaquana, Abruzzo198 m² · 3 bed · €783/m² · 21 days on RealHuntThe villa has a panoramic terrace, an attic for storage, 8 rooms, 3 bedrooms and 2 bathrooms across 198 m2 of living space.](https://realhunt.co/deal/it-civitaquana-modern-villa-panoramic-views-garden-155k)
+- [Score 87New€70,000Four-bedroom village house with a 570 m² gardenCastel di Ieri, L'Aquila193 m² · 4 bed · €363/m² · Added todayPart of a house on two floors in Castel di Ieri, a small mountain village in Abruzzo (L'Aquila), about 100 m from the grocery shop, a restaurant…](https://realhunt.co/deal/it-castel-di-ieri-house-70k-ne83)
 - [Score 86€89,0003-bedroom stone house with Lake Como viewsPlesio, Lake Como160 m² · 3 bed · €556/m² · 85 days on RealHunt€556/m² on Lake Como, where homes usually sell for several times that.](https://realhunt.co/deal/lake-como-plesio-89000)
 - [Score 86€55,000Village house with a fruit garden and a countryside viewGiano dell'Umbria, Umbria97 m² · 2 bed · €567/m² · 27 days on RealHuntA two-storey end house of about 97 m² just below the hilltop medieval village of Giano dell'Umbria, between Spoleto, Todi and Montefalco.](https://realhunt.co/deal/it-giano-dell-umbria-village-house-garden-view-55k)
+- [Score 86New€69,0001930 stone house with a panoramic terrace over the ApenninesVico Pancellorum, Lucca254 m² · 4 bed · €272/m² · Added todayA semi-detached 1930 house in Vico Pancellorum, a hamlet above Bagni di Lucca reached on foot through the village lanes, sold furnished by its owner.](https://realhunt.co/deal/it-vico-pancellorum-house-69k-gs5o)
 - [Score 86€115,000Renovated hillside house with big terraces near Castellino Tanaro, PiedmontViorno, Piedmont180 m² · 2 bed · €639/m² · 28 days on RealHuntA former barn turned into a home in the small hamlet of Viorno, about 2 km from Castellino Tanaro in the hills of Cuneo province.](https://realhunt.co/deal/it-piedmont-castellino-tanaro-renovated-hill-house-115k)
 - [Score 85€115,000Furnished lake-view house in the old centre of San Siro, Lake ComoSan Siro, Lombardy85 m² · 2 bed · €1,353/m² · 39 days on RealHuntAn 85 m² restored, habitable semi-detached house in the car-free historic centre of San Siro, on the west shore of Lake Como.](https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633)
 - [Score 85€158,000Stone-and-beam Tuscan home with a 70 m² terrace and high-end finishesRoccastrada, Tuscany220 m² · 2 bed · €718/m² · 63 days on RealHuntA single-family home free on three sides in Roccastrada, in the Grosseto hills, finished with high-quality materials: exposed stone walls, wooden…](https://realhunt.co/deal/it-tuscany-roccastrada-stone-loft-158k)
@@ -68,6 +70,7 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 85€34,0005-bed house with a terrace and courtyardComo area, Lake Como5 bed · 86 days on RealHuntA surprisingly large independent Italian home in one of Northern Italy’s most desirable regions, for just €34,000.](https://realhunt.co/deal/Dc8TyIDkexU)
 - [Score 85€120,000Three-level stone house with lake views and fireplace in Vicalvi, Frosinone, LazioVicalvi, Lazio210 m² · 2 bed · €571/m² · 20 days on RealHuntThis three-level stone house stands in the historic centre of Vicalvi, a few steps from the castle.](https://realhunt.co/deal/it-vicalvi-stone-house-views-fireplace-120k)
 - [Score 85€120,000Detached house with a 350 m2 garden and garage in San Lorenzo in Campo, MarcheSan Lorenzo in Campo, Le Marche130 m² · 2 bed · €923/m² · 28 days on RealHuntAn early 1900s detached house in the centre of San Lorenzo in Campo, a hill village in Pesaro and Urbino province, about 25 km from the Marotta…](https://realhunt.co/deal/it-marche-san-lorenzo-in-campo-house-garden-garage-120k)
+- [Score 85New€80,000Three-storey village house with a terrace, balconies and a large garageMurazzano, Cuneo226 m² · 7 bed · €354/m² · Added todayA semi-detached house over three floors a few steps from the main square of Murazzano, a hilltop village in the Alta Langa (Cuneo).](https://realhunt.co/deal/it-murazzano-house-80k-o9au)
 - [Score 85€89,000Renovated detached house with large land and gardenCarpasio, Imperia82 m² · 1 bed · €1,085/m² · 21 days on RealHuntCompletely renovated and furnished, with all-new systems and finishes, ready to live in immediately.](https://realhunt.co/deal/it-carpasio-renovated-detached-house-large-garden-89k)
 - [Score 84€35,000Furnished historic tower houseSardinia75 m² · 2 bed · €467/m² · 86 days on RealHuntHistoric tower house for €35,000 in Sardinia 75 m² · 2 beds · 1 bath · balcony · furnished Set across four levels in the colorful historic…](https://realhunt.co/deal/Dcmar6QDXXm)
 - [Score 84€180,000Renovated country house with garden and vineyard viewsAcqui Terme, Piedmont200 m² · 3 bed · €900/m² · 28 days on RealHuntA large house about 2 km from the spa town of Acqui Terme, free on three sides and largely renovated according to the advert.](https://realhunt.co/deal/it-piedmont-acqui-terme-country-house-garden-180k)
@@ -80,15 +83,12 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 82€140,000Renovated period flat with vaulted ceilings in central Acqui Terme, PiedmontAcqui Terme, Piedmont120 m² · 2 bed · €1,167/m² · 28 days on RealHuntCommunity fee not statedA second-floor flat of about 120 m2 in a period building in the centre of Acqui Terme, the Piedmont spa town known for its hot springs and wine…](https://realhunt.co/deal/it-piedmont-acqui-terme-vaulted-period-flat-140k)
 - [Score 82€210,000Move-in-ready 3-bedroom apartment with garden and panoramic viewsCascio, Tuscany145 m² · 3 bed · €1,448/m² · 21 days on RealHuntRenovated in the 1980s and in excellent condition, this first-floor apartment in a two-unit building has three bedrooms, ceramic flooring and…](https://realhunt.co/deal/it-cascio-medieval-walls-garden-panoramic-views-210k)
 - [Score 82€82,000Renovated house with private courtyard and fireplaceCollebaldo, Umbria76 m² · 2 bed · €1,079/m² · 21 days on RealHuntThe house was renovated in 2008, with a new roof and replaced window frames.](https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k)
-- [Score 82Price cut 6%€118,000Renovated stone house inside the walls of Gaglietole Castle, UmbriaGaglietole, Umbria125 m² · 2 bed · €944/m² · 28 days on RealHuntA stone house within the walls of the small medieval castle of Gaglietole, near Collazzone in the hills between Perugia and Todi, recently…](https://realhunt.co/deal/it-umbria-collazzone-castle-stone-house-125k)
-- [Score 81€43,500'La Casa Felice': a 2-bed home in an Umbrian hill village for €48kSan Venanzo, Umbria77 m² · 2 bed · €565/m² · 74 days on RealHuntA two-level terraced home of about 77 m² in the heart of San Venanzo, a hilltop village in Umbria, with two bedrooms, a living room with a wood…](https://realhunt.co/deal/it-san-venanzo-48k-knitz9)
-- [Score 81€160,000Sea-view villa with two covered verandas 1 km from Vignola beachBaia Vignola, Sardinia86 m² · 2 bed · €1,860/m² · 63 days on RealHuntAn end-of-terrace villa in the Baia Vignola residential complex in north Sardinia, with a splendid sea view: a bright living room with a…](https://realhunt.co/deal/it-sardinia-vignola-sea-view-160k)
 
-Showing the 30 best-scored of 103 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 106 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 103
+### Compare the 30 cheapest of 106
 
-Median price per m² of this list: €1,167/m².
+Median price per m² of this list: €1,150/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF) | Lazio | €12,000 | · | · | 1 | 89 | 23 Sep 2026
@@ -122,21 +122,21 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Little stone farmhouse with terrace in an Umbrian village](https://realhunt.co/deal/DcndWlcGwtG) | Sellano, Umbria | €46,000 | 40 m² | €1,150/m² | 1 | 73 | 23 Sep 2026
 [Duplex in Acquedolci, Messina](https://realhunt.co/deal/acquedolci-49000) | Acquedolci, Sicily | €49,000 | 81 m² | €605/m² | · | 83 | 22 Sep 2026
 
-### The 103 homes in numbers
+### The 106 homes in numbers
 
 - Size: half of them have 85 m² or more. The largest has 265 m²: [House in good condition with garden and views in San Benedetto Belbo, Piedmont](https://realhunt.co/deal/it-san-benedetto-belbo-village-house-garden-views-145k).
-- Bedrooms: 26 with 1 bedroom, 44 with 2, 18 with 3, 4 with 4 or more; 11 listings do not say.
-- Type: 18 apartments and 72 houses.
-- Setting: 14 by the sea, 74 in villages, 3 in towns.
+- Bedrooms: 26 with 1 bedroom, 44 with 2, 18 with 3, 7 with 4 or more; 11 listings do not say.
+- Type: 18 apartments and 75 houses.
+- Setting: 14 by the sea, 77 in villages, 3 in towns.
 - Where: Tuscany (22), Umbria (13), Lazio (8), Sardinia (8), Apulia (7), Calabria (7).
 - Lowest median price: Calabria, €30,000 across 7 homes. Highest: Liguria, €170,000 across 5.
-- Extras named in the listings: 41 with a garden, 58 with a terrace, 23 with a garage, 3 with a pool, 40 with a fireplace.
+- Extras named in the listings: 42 with a garden, 61 with a terrace, 24 with a garage, 3 with a pool, 43 with a fireplace.
 - Scores: 73 to 93 out of 98. The best rated: [Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF).
-- Newest, added 10 December 2026: [3-bedroom country house with enclosed garden in Città di Castello, Perugia](https://realhunt.co/deal/it-citta-di-castello-country-house-enclosed-garden-130k). 49 of these homes were added in the last 30 days.
+- Newest, added 18 December 2026: [Four-bedroom village house with a 570 m² garden in Castel di Ieri](https://realhunt.co/deal/it-castel-di-ieri-house-70k-ne83). 52 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €12,000 to €55,000, 34 homes with a median of 55 m², most often 1 bedroom; from €59,000 to €140,000, 35 homes with a median of 85 m², most often 2 bedrooms; from €140,000 to €220,000, 34 homes with a median of 110 m², most often 2 bedrooms.
+Split into three groups of the same size by asking price: from €12,000 to €59,000, 35 homes with a median of 55 m², most often 1 bedroom; from €59,000 to €140,000, 36 homes with a median of 85 m², most often 2 bedrooms; from €140,000 to €220,000, 35 homes with a median of 110 m², most often 2 bedrooms.
 
 ### Median price by region in Italy
 
@@ -145,7 +145,9 @@ Region | Homes | Median price
 [Sicily](https://realhunt.co/homes/italy/sicily) | 5 | €35,000
 [Lazio](https://realhunt.co/homes/italy/lazio) | 8 | €49,000
 Marche | 1 | €55,000
+L'Aquila | 1 | €70,000
 [Apulia](https://realhunt.co/homes/italy/apulia) | 7 | €75,000
+Cuneo | 1 | €80,000
 [Lake Como](https://realhunt.co/homes/italy/lake-como) | 5 | €85,000
 Imperia | 1 | €89,000
 [Abruzzo](https://realhunt.co/homes/italy/abruzzo) | 4 | €95,000
@@ -158,7 +160,7 @@ Perugia | 1 | €130,000
 [Sardinia](https://realhunt.co/homes/italy/sardinia) | 8 | €155,000
 [Tuscany](https://realhunt.co/homes/italy/tuscany) | 22 | €158,000
 [Liguria](https://realhunt.co/homes/italy/liguria) | 5 | €170,000
-Lucca | 1 | €190,000
+Lucca | 2 | €190,000
 
 ### Buying costs and rules for foreigners in Italy
 
@@ -181,18 +183,18 @@ General information, not tax or legal advice. Figures checked in 2026.
 ### What to watch out for
 
 - A low price has a reason. [Furnished lake-view house in the old centre of San Siro, Lake Como](https://realhunt.co/deal/it-san-siro-como-lake-view-115k-805633): The boiler needs replacing (radiators and pipes are in place), and the house is reached on foot: public parking is about 200 m away, with no private parking.
-- 18 of the 103 listings give no floor area, so their price per m² cannot be compared.
+- 18 of the 106 listings give no floor area, so their price per m² cannot be compared.
 - 1 listing states a monthly community fee, of 58 EUR. Add it to your yearly costs.
 - 15 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 2 of 103 are close to a motorway, a railway or an airport (high on our noise check).
-- 47 of 103 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- 18 of 103 show an approximate map position: the listing names the town, not the street.
+- 2 of 106 are close to a motorway, a railway or an airport (high on our noise check).
+- 47 of 106 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 18 of 106 show an approximate map position: the listing names the town, not the street.
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Italy cost?
 
-Asking prices run from €12,000 to €220,000 across 103 homes. The median is €95,000, or €1,167/m².
+Asking prices run from €12,000 to €220,000 across 106 homes. The median is €95,000, or €1,150/m².
 
 #### What is the cheapest house for sale in Italy?
 
@@ -212,31 +214,31 @@ Among regions with at least 3 homes on RealHunt, Calabria has the lowest median 
 
 ### More searches in Italy
 
-By budget [Under €20,000 5](https://realhunt.co/homes/italy/under-20000) [Under €30,000 13](https://realhunt.co/homes/italy/under-30000) [Under €40,000 22](https://realhunt.co/homes/italy/under-40000) [Under €50,000 32](https://realhunt.co/homes/italy/under-50000) [Under €60,000 36](https://realhunt.co/homes/italy/under-60000) [Under €80,000 42](https://realhunt.co/homes/italy/under-80000) [Under €100,000 55](https://realhunt.co/homes/italy/under-100000) [Under €150,000 74](https://realhunt.co/homes/italy/under-150000) [Under €200,000 99](https://realhunt.co/homes/italy/under-200000)
+By budget [Under €20,000 5](https://realhunt.co/homes/italy/under-20000) [Under €30,000 13](https://realhunt.co/homes/italy/under-30000) [Under €40,000 22](https://realhunt.co/homes/italy/under-40000) [Under €50,000 32](https://realhunt.co/homes/italy/under-50000) [Under €60,000 36](https://realhunt.co/homes/italy/under-60000) [Under €80,000 45](https://realhunt.co/homes/italy/under-80000) [Under €100,000 58](https://realhunt.co/homes/italy/under-100000) [Under €150,000 77](https://realhunt.co/homes/italy/under-150000) [Under €200,000 102](https://realhunt.co/homes/italy/under-200000)
 
-By setting [By the sea 14](https://realhunt.co/homes/italy/by-the-sea) [Village houses 74](https://realhunt.co/homes/italy/village-houses) [In town 3](https://realhunt.co/homes/italy/in-town)
+By setting [By the sea 14](https://realhunt.co/homes/italy/by-the-sea) [Village houses 77](https://realhunt.co/homes/italy/village-houses) [In town 3](https://realhunt.co/homes/italy/in-town)
 
-By type [Apartments 18](https://realhunt.co/homes/italy/apartments) [Houses 72](https://realhunt.co/homes/italy/houses)
+By type [Apartments 18](https://realhunt.co/homes/italy/apartments) [Houses 75](https://realhunt.co/homes/italy/houses)
 
-By bedrooms [1 bedroom 26](https://realhunt.co/homes/italy/1-bedroom) [2 bedrooms 44](https://realhunt.co/homes/italy/2-bedroom) [3 bedrooms 18](https://realhunt.co/homes/italy/3-bedroom)
+By bedrooms [1 bedroom 26](https://realhunt.co/homes/italy/1-bedroom) [2 bedrooms 44](https://realhunt.co/homes/italy/2-bedroom) [3 bedrooms 18](https://realhunt.co/homes/italy/3-bedroom) [4+ bedrooms 7](https://realhunt.co/homes/italy/4-bedroom)
 
 By region [Tuscany 22](https://realhunt.co/homes/italy/tuscany) [Umbria 13](https://realhunt.co/homes/italy/umbria) [Lazio 8](https://realhunt.co/homes/italy/lazio) [Sardinia 8](https://realhunt.co/homes/italy/sardinia) [Apulia 7](https://realhunt.co/homes/italy/apulia) [Calabria 7](https://realhunt.co/homes/italy/calabria) [Piedmont 7](https://realhunt.co/homes/italy/piedmont) [Lake Como 5](https://realhunt.co/homes/italy/lake-como) [Liguria 5](https://realhunt.co/homes/italy/liguria) [Sicily 5](https://realhunt.co/homes/italy/sicily) [Abruzzo 4](https://realhunt.co/homes/italy/abruzzo) [Lombardy 4](https://realhunt.co/homes/italy/lombardy)
 
 By area [Southern Italy 31](https://realhunt.co/homes/italy/southern-italy) [Abruzzo and Marche 5](https://realhunt.co/homes/italy/abruzzo-and-marche)
 
-By feature [Near a lake 14](https://realhunt.co/cheap-houses/near-a-lake-in-italy) [With a garden 41](https://realhunt.co/cheap-houses/with-garden-in-italy) [Stone houses 30](https://realhunt.co/cheap-houses/stone-houses-in-italy) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [With a terrace 58](https://realhunt.co/cheap-houses/with-a-terrace-in-italy) [Move-in ready 28](https://realhunt.co/cheap-houses/turnkey-in-italy) [Sea view 15](https://realhunt.co/cheap-houses/with-sea-view-in-italy) [With land 7](https://realhunt.co/cheap-houses/with-land-in-italy) [With a fireplace 40](https://realhunt.co/cheap-houses/with-fireplace-in-italy) [With a garage 23](https://realhunt.co/cheap-houses/with-garage-in-italy) [On an island 13](https://realhunt.co/cheap-houses/on-an-island-in-italy) [In the mountains 6](https://realhunt.co/cheap-houses/in-the-mountains-in-italy) [Olive trees or vines 10](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-italy) [Near an airport 24](https://realhunt.co/cheap-houses/near-an-airport-in-italy) [Under €500/m² 9](https://realhunt.co/cheap-houses/under-500-per-sqm-in-italy) [Score 90+ 3](https://realhunt.co/cheap-houses/score-90-plus-in-italy) [Hand-picked 10](https://realhunt.co/cheap-houses/editors-picks-in-italy) [New this month 49](https://realhunt.co/cheap-houses/new-this-month-in-italy) [New this week 4](https://realhunt.co/cheap-houses/new-this-week-in-italy) [Period features 21](https://realhunt.co/cheap-houses/with-period-features-in-italy) [Good weather 3](https://realhunt.co/cheap-houses/good-weather-in-italy) [Quiet location 42](https://realhunt.co/cheap-houses/quiet-location-in-italy) [Unusual buildings 4](https://realhunt.co/cheap-houses/unusual-buildings-in-italy) [Over 80 m² 48](https://realhunt.co/cheap-houses/over-80-sqm-in-italy) [Over 120 m² 21](https://realhunt.co/cheap-houses/over-120-sqm-in-italy)
+By feature [Near a lake 14](https://realhunt.co/cheap-houses/near-a-lake-in-italy) [With a garden 42](https://realhunt.co/cheap-houses/with-garden-in-italy) [Stone houses 31](https://realhunt.co/cheap-houses/stone-houses-in-italy) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-italy) [With a terrace 61](https://realhunt.co/cheap-houses/with-a-terrace-in-italy) [Move-in ready 28](https://realhunt.co/cheap-houses/turnkey-in-italy) [To renovate 4](https://realhunt.co/cheap-houses/to-renovate-in-italy) [Sea view 15](https://realhunt.co/cheap-houses/with-sea-view-in-italy) [With land 7](https://realhunt.co/cheap-houses/with-land-in-italy) [With a fireplace 43](https://realhunt.co/cheap-houses/with-fireplace-in-italy) [With a garage 24](https://realhunt.co/cheap-houses/with-garage-in-italy) [On an island 13](https://realhunt.co/cheap-houses/on-an-island-in-italy) [In the mountains 7](https://realhunt.co/cheap-houses/in-the-mountains-in-italy) [Olive trees or vines 10](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-italy) [Near an airport 24](https://realhunt.co/cheap-houses/near-an-airport-in-italy) [Under €500/m² 12](https://realhunt.co/cheap-houses/under-500-per-sqm-in-italy) [Score 90+ 3](https://realhunt.co/cheap-houses/score-90-plus-in-italy) [Hand-picked 10](https://realhunt.co/cheap-houses/editors-picks-in-italy) [New this month 52](https://realhunt.co/cheap-houses/new-this-month-in-italy) [New this week 3](https://realhunt.co/cheap-houses/new-this-week-in-italy) [Period features 22](https://realhunt.co/cheap-houses/with-period-features-in-italy) [Good weather 3](https://realhunt.co/cheap-houses/good-weather-in-italy) [Quiet location 42](https://realhunt.co/cheap-houses/quiet-location-in-italy) [Unusual buildings 4](https://realhunt.co/cheap-houses/unusual-buildings-in-italy) [Over 80 m² 51](https://realhunt.co/cheap-houses/over-80-sqm-in-italy) [Over 120 m² 24](https://realhunt.co/cheap-houses/over-120-sqm-in-italy)
 
 Rankings [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-italy) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-italy)
 
-By feature and budget [Houses under €100,000 34](https://realhunt.co/cheap-houses/houses-under-100000-in-italy) [Village houses under €50,000 21](https://realhunt.co/cheap-houses/village-houses-under-50000-in-italy) [Stone houses under €100,000 19](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-italy) [Houses under €50,000 19](https://realhunt.co/cheap-houses/houses-under-50000-in-italy) [With a garden under €100,000 13](https://realhunt.co/cheap-houses/with-garden-under-100000-in-italy) [Apartments under €100,000 11](https://realhunt.co/cheap-houses/apartments-under-100000-in-italy) [Move-in ready under €100,000 10](https://realhunt.co/cheap-houses/turnkey-under-100000-in-italy) [Apartments under €50,000 9](https://realhunt.co/cheap-houses/apartments-under-50000-in-italy) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-italy) [Sea view under €100,000 7](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-italy) [By the sea under €100,000 7](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-italy) [Village houses under €30,000 7](https://realhunt.co/cheap-houses/village-houses-under-30000-in-italy)
+By feature and budget [Houses under €100,000 37](https://realhunt.co/cheap-houses/houses-under-100000-in-italy) [Village houses under €50,000 21](https://realhunt.co/cheap-houses/village-houses-under-50000-in-italy) [Stone houses under €100,000 20](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-italy) [Houses under €50,000 19](https://realhunt.co/cheap-houses/houses-under-50000-in-italy) [With a garden under €100,000 14](https://realhunt.co/cheap-houses/with-garden-under-100000-in-italy) [Apartments under €100,000 11](https://realhunt.co/cheap-houses/apartments-under-100000-in-italy) [Move-in ready under €100,000 10](https://realhunt.co/cheap-houses/turnkey-under-100000-in-italy) [Apartments under €50,000 9](https://realhunt.co/cheap-houses/apartments-under-50000-in-italy) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-italy) [Sea view under €100,000 7](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-italy) [By the sea under €100,000 7](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-italy) [Village houses under €30,000 7](https://realhunt.co/cheap-houses/village-houses-under-30000-in-italy)
 
-Near a city [Near Milan 9](https://realhunt.co/cheap-houses/near-milan) [Near Rome 8](https://realhunt.co/cheap-houses/near-rome) [Near Florence 23](https://realhunt.co/cheap-houses/near-florence)
+Near a city [Near Milan 9](https://realhunt.co/cheap-houses/near-milan) [Near Rome 8](https://realhunt.co/cheap-houses/near-rome) [Near Florence 24](https://realhunt.co/cheap-houses/near-florence)
 
-Neighbouring countries [France 280](https://realhunt.co/homes/france) [Switzerland 10](https://realhunt.co/homes/switzerland) [Slovenia 13](https://realhunt.co/homes/slovenia)
+Neighbouring countries [France 284](https://realhunt.co/homes/france) [Switzerland 10](https://realhunt.co/homes/switzerland) [Austria 3](https://realhunt.co/homes/austria) [Slovenia 13](https://realhunt.co/homes/slovenia)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 280](https://realhunt.co/homes/france) [Sweden 194](https://realhunt.co/homes/sweden) [United States 166](https://realhunt.co/homes/united-states) [Spain 161](https://realhunt.co/homes/spain) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 56](https://realhunt.co/homes/south-africa) [Portugal 43](https://realhunt.co/homes/portugal) [Canada 28](https://realhunt.co/homes/canada) [Japan 27](https://realhunt.co/homes/japan) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Tunisia 13](https://realhunt.co/homes/tunisia) [Bulgaria 12](https://realhunt.co/homes/bulgaria) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Senegal 9](https://realhunt.co/homes/senegal) [Ecuador 9](https://realhunt.co/homes/ecuador) [Serbia 8](https://realhunt.co/homes/serbia) [United Kingdom 8](https://realhunt.co/homes/united-kingdom) [Romania 7](https://realhunt.co/homes/romania) [Mexico 7](https://realhunt.co/homes/mexico) [Chile 6](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Argentina 4](https://realhunt.co/homes/argentina) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Belgium 3](https://realhunt.co/homes/belgium) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 210](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 165](https://realhunt.co/homes/spain) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 56](https://realhunt.co/homes/south-africa) [Japan 49](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Finland 10](https://realhunt.co/homes/finland) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Romania 8](https://realhunt.co/homes/romania) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 72 of these 103 homes were checked against the original listing in the last 30 days. 1 home in Italy left RealHunt or was marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 72 of these 106 homes were checked against the original listing in the last 30 days. 1 home in Italy left RealHunt or was marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
 
 These listings come from green-acres.it (54), idealista.it (16), instagram.com (13), immobiliare.it (10), green-acres.es (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 

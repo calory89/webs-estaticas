@@ -1,8 +1,8 @@
 # The cheapest homes per square metre in Europe (2026)
 
-The home with the lowest asking price per square metre in Europe on RealHunt is Large three-level house with a second building on a 1,200 m² plot in Uglen in Uglen, Lovech: €20,450 for 230 m², €89/m². By country, the lowest median price per m² is in Latvia (€301/m²), Estonia (€401/m²), Denmark (€512/m²), and the highest in the Netherlands (€4,286/m²).
+The home with the lowest asking price per square metre in Europe on RealHunt is Large three-level house with a second building on a 1,200 m² plot in Uglen in Uglen, Lovech: €20,450 for 230 m², €89/m². By country, the lowest median price per m² is in Latvia (€301/m²), Estonia (€401/m²), Romania (€480/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 1,610 homes in 24 European countries whose listing gives a size of at least 20 m², each checked by a person, 18 December 2026.
+From 1,659 homes in 25 European countries whose listing gives a size of at least 20 m², each checked by a person, 18 December 2026.
 
 Updated 18 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.csv
 
@@ -40,24 +40,25 @@ Updated 18 December 2026. Source: RealHunt, https://realhunt.co/research/cheapes
 | --- | --- | --- | --- |
 | Latvia | 9 | €301 | €115 |
 | Estonia | 17 | €401 | €215 |
+| Romania | 9 | €480 | €215 |
+| Finland | 18 | €509 | €274 |
 | Denmark | 483 | €512 | €123 |
-| Finland | 9 | €516 | €343 |
 | Serbia | 8 | €527 | €287 |
-| Romania | 8 | €539 | €215 |
-| Sweden | 176 | €624 | €146 |
-| Bulgaria | 12 | €690 | €89 |
+| Sweden | 192 | €611 | €146 |
+| Bulgaria | 13 | €664 | €89 |
 | Belgium | 3 | €761 | €497 |
 | Croatia | 4 | €792 | €263 |
 | Slovenia | 14 | €915 | €148 |
 | Poland | 63 | €923 | €130 |
-| France | 321 | €1,045 | €191 |
+| Austria | 3 | €993 | €368 |
+| France | 325 | €1,039 | €191 |
 | Germany | 20 | €1,053 | €458 |
-| Italy | 96 | €1,150 | €204 |
+| Italy | 99 | €1,138 | €204 |
+| United Kingdom | 19 | €1,150 | €476 |
 | Portugal | 48 | €1,221 | €146 |
-| Spain | 170 | €1,232 | €246 |
+| Spain | 174 | €1,225 | €243 |
 | Greece | 95 | €1,400 | €294 |
 | Czech Republic | 3 | €1,464 | €1,091 |
-| United Kingdom | 9 | €1,505 | €814 |
 | Ireland | 4 | €2,255 | €1,789 |
 | Switzerland | 10 | €2,337 | €461 |
 | Cyprus | 5 | €2,527 | €798 |
@@ -65,7 +66,7 @@ Updated 18 December 2026. Source: RealHunt, https://realhunt.co/research/cheapes
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,125 chosen listings (55% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,227 chosen listings (56% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price per m² is the asking price divided by the size the listing gives. Homes under 20 m² and homes without a size are left out. Sizes are those of the listing and can be measured in different ways from one country to another.
 - Europe here means the countries of Europe, Cyprus included. Countries with fewer than 3 homes with a size are left out of the country table.

@@ -1,13 +1,13 @@
-Título: Casas en venta en Estados Unidos (166, desde 30.090 €)
+Título: Casas en venta en Estados Unidos (173, desde 30.090 €)
 URL: https://realhunt.co/es/homes/united-states
 Actualizado: 2026-12-18
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Estados Unidos
 
-Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 18 de diciembre de 2026. Ir a las viviendas
 
-166 viviendas desde 30.090 € mediana 159.400 €
+173 viviendas desde 30.090 € mediana 150.535 €
 
 ### Tres de esta lista
 
@@ -15,22 +15,22 @@ Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva30.090 €Casa lista para entrar de 3 dormitorios con patio privado en Johnstown11th Ward, Pensilvania134 m² · 3 dorm. · 225 €/m² · 12 días en RealHunt](https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt)
 - [Más metros por el dineroNueva41.663 €Casa de tres niveles de 4.630 pies cuadrados cerca del centro de GoldsboroGoldsboro, North Carolina430 m² · 4 dorm. · 97 €/m² · 12 días en RealHunt](https://realhunt.co/es/deal/us-goldsboro-house-42k-oh1q)
 
-RealHunt tiene hoy 166 casas en venta en Estados Unidos, con precios de 30.090 € a 880.077 €. La más barata cuesta 30.090 €: [Casa lista para entrar de 3 dormitorios con patio privado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt), en 11th Ward (134 m², 3 dormitorios). El precio mediano es de 159.400 € (1.287 €/m²), frente a 95.000 € (800 €/m²) de las 2125 viviendas de RealHunt en 43 países.
+RealHunt tiene hoy 173 casas en venta en Estados Unidos, con precios de 30.090 € a 880.077 €. La más barata cuesta 30.090 €: [Casa lista para entrar de 3 dormitorios con patio privado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt), en 11th Ward (134 m², 3 dormitorios). El precio mediano es de 150.535 € (1.221 €/m²), frente a 93.200 € (773 €/m²) de las 2227 viviendas de RealHunt en 45 países.
 
 Viviendas
-166
+173
 
 Desde
 [30.090 €](https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt)
 
 Precio mediano
-159.400 €
+150.535 €
 
 Mediana por m²
-1.287 €/m²
+1.221 €/m²
 
 Tamaño mediano
-151 m²
+153 m²
 
 Mejor nota
 95
@@ -45,7 +45,7 @@ Datos del 18 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 166, por nota
+### Las 30 mejores de 173, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/united-states/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=United+States)
 
@@ -66,6 +66,7 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 93223.300 €Casa victoriana de 1889 renovada con porche delantero profundoLynchburg, Virginia289 m² · 3 dorm. · 773 €/m² · 28 días en RealHuntSe pide US$245.000 (aproximadamente €223.300) por una casa victoriana de 1889 renovada de aproximadamente 289 m² en Lynchburg, una ciudad…](https://realhunt.co/es/deal/us-lynchburg-va-renovated-victorian-carriage-house-245k)
 - [Nota 92Nueva60.180 €Casa adosada de 1915 con cocina actualizada, terraza y sótano en BaltimoreGilmor Street, Maryland167 m² · 2 dorm. · 360 €/m² · 12 días en RealHuntUna casa adosada de Baltimore de 1915 de 1.800 pies cuadrados (aproximadamente 167 m²) con 2 dormitorios grandes con techos altos y 2 baños…](https://realhunt.co/es/deal/us-baltimore-townhouse-60k-vxmt)
 - [Nota 92Nueva45.366 €Casa de 3 dormitorios con patio vallado y garaje separadoAltoona, Pensilvania181 m² · 3 dorm. · 251 €/m² · 12 días en RealHuntUna casa de 1920 de 1.950 pies cuadrados (aproximadamente 181 m²) con 3 dormitorios, un cuarto de baño completo y medio cuarto de baño en el…](https://realhunt.co/es/deal/us-altoona-house-45k-surc)
+- [Nota 92Nueva49.514 €Casa de 1957 con chimenea de leña y garaje para dos cochesHibbing, Minnesota195 m² · 3 dorm. · 254 €/m² · Añadida hoyUna casa de 1,5 pisos construida en 1957 en Hibbing, en la gama de hierro de Minnesota, con aproximadamente 2,094 sq ft (195 m²) incluyendo un…](https://realhunt.co/es/deal/us-hibbing-house-50k-xedm)
 - [Nota 92Nueva48.607 €Casa de 4 dormitorios con suelos de madera noble y patio vallado en JacksonNelson Place, Mississippi156 m² · 4 dorm. · 312 €/m² · 12 días en RealHuntUna casa de 1955 de 1.680 pies cuadrados (aproximadamente 156 m²) con 4 dormitorios y 2 baños en Nelson Place, Jackson, con suelos de madera noble…](https://realhunt.co/es/deal/us-jackson-house-49k-3jt8)
 - [Nota 92Nueva36.941 €Casa de 4 dormitorios con gran patio traseroLake Charles, Louisiana158 m² · 4 dorm. · 234 €/m² · 12 días en RealHuntUna casa de 1965 de 1.700 pies cuadrados (aproximadamente 158 m²) con 4 dormitorios y 2 baños en 14th Street en Lake Charles, con un interior…](https://realhunt.co/es/deal/us-lake-charles-house-37k-n5ch)
 - [Nota 92Nueva64.809 €Casa de ladrillo de 3 dormitorios con patio y garaje para dos coches en casi un acrePayne Street, Louisiana191 m² · 3 dorm. · 339 €/m² · 12 días en RealHuntCasa de ladrillo espaciosa de 1960 de 2.055 pies cuadrados (aproximadamente 191 m²) con 3 dormitorios, 2 baños, una oficina, una sala de estar…](https://realhunt.co/es/deal/us-alexandria-house-65k-fw5w)
@@ -78,19 +79,19 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 91Nueva42.589 €Casa de dos plantas de 1890 con porche para actualizar en ElmiraStandish Street, New York189 m² · 3 dorm. · 225 €/m² · 12 días en RealHuntUna casa de dos plantas de 1890 de 2.032 pies cuadrados (aproximadamente 189 m²) con 3 dormitorios y un cuarto de baño en la calle Standish…](https://realhunt.co/es/deal/us-elmira-house-43k-lz8y)
 - [Nota 91Nueva120.055 €Casa de 4 dormitorios con sala de sol, chimenea, patio cubierto y garajeBinghamton, New York243 m² · 4 dorm. · 494 €/m² · 5 días en RealHuntUna casa de 4 dormitorios y 2 baños de 2.621 sq ft (aproximadamente 244 m²) construida en 1935 en Binghamton, Nueva York.](https://realhunt.co/es/deal/us-binghamton-house-120k-lxnk)
 - [Nota 91Nueva59.624 €Casa de 3 dormitorios actualizada y lista para entrar a vivir con garaje en Evansville3rd Avenue, Indiana176 m² · 3 dorm. · 339 €/m² · 12 días en RealHuntUna casa actualizada y lista para entrar a vivir de 1.896 pies cuadrados (aproximadamente 176 m²) con 3 dormitorios y un baño en N 3rd Avenue…](https://realhunt.co/es/deal/us-evansville-house-60k-whcl)
-- [Nota 91Nueva41.663 €Casa de 4 dormitorios con lote vallado y cerrado y aparcamiento cubierto en ShreveportHillcrest, Louisiana171 m² · 4 dorm. · 244 €/m² · 12 días en RealHuntUna casa de 1968 de 1.843 pies cuadrados (aproximadamente 171 m²) con 4 dormitorios y 2 cuartos de baño en Hillcrest, Shreveport, con varias áreas…](https://realhunt.co/es/deal/us-shreveport-house-42k-cwia)
 
-Se muestran las 30 con mejor nota de 166 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 173 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 30 más baratas de 166
+### Compara las 30 más baratas de 173
 
-Precio mediano por m² de esta lista: 1.287 €/m².
+Precio mediano por m² de esta lista: 1.221 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa lista para entrar de 3 dormitorios con patio privado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt) | 11th Ward, Pensilvania | 30.090 € | 134 m² | 225 €/m² | 3 | 93 | 6 dic 2026
 [Casa de dos plantas de 3 dormitorios con balcón cubierto cerca del centro de Shreveport](https://realhunt.co/es/deal/us-shreveport-house-32k-mu5y) | Beverly Hills, Louisiana | 32.404 € | 143 m² | 227 €/m² | 3 | 92 | 6 dic 2026
 [Casa Colonial de 1923 con 4 dormitorios, chimenea y balcón en Detroit](https://realhunt.co/es/deal/us-detroit-house-37k-zip0) | Midwest, Michigan | 36.941 € | 151 m² | 245 €/m² | 4 | 92 | 6 dic 2026
 [Casa de 4 dormitorios con gran patio trasero en Lake Charles](https://realhunt.co/es/deal/us-lake-charles-house-37k-n5ch) | Lake Charles, Louisiana | 36.941 € | 158 m² | 234 €/m² | 4 | 92 | 6 dic 2026
+[Casa de tres dormitorios lista para entrar a vivir con porche cerrado y jardín vallado en Decatur](https://realhunt.co/es/deal/us-decatur-house-37k-e2vg) | [Decatur, Illinois](https://realhunt.co/es/homes/united-states/illinois/decatur) | 37.276 € | 130 m² | 287 €/m² | 3 | 91 | 18 dic 2026
 [Casa de 1920 con ventanales, balcón y espacio en buhardilla en Altoona](https://realhunt.co/es/deal/us-altoona-house-41k-kcnj) | [Altoona, Pensilvania](https://realhunt.co/es/homes/united-states/pennsylvania/altoona) | 40.737 € | 188 m² | 217 €/m² | 3 | 92 | 6 dic 2026
 [Bungaló Craftsman de 1940 con apartamento en garaje en Shreveport](https://realhunt.co/es/deal/us-shreveport-bungalow-41k-ijqd) | Highland Stoner Hill, Louisiana | 41.200 € | 189 m² | 218 €/m² | 3 | 93 | 6 dic 2026
 [Casa de tres niveles de 4.630 pies cuadrados cerca del centro de Goldsboro](https://realhunt.co/es/deal/us-goldsboro-house-42k-oh1q) | Goldsboro, North Carolina | 41.663 € | 430 m² | 97 €/m² | 4 | 91 | 6 dic 2026
@@ -106,33 +107,32 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios en casi 1,5 acres con invernadero y garaje para dos coches en Shreveport](https://realhunt.co/es/deal/us-shreveport-house-46k-f4n0) | Sunset Acres, Louisiana | 46.292 € | 198 m² | 234 €/m² | 3 | 94 | 6 dic 2026
 [Amplia casa de 4 dormitorios con dos oficinas y porche en Shreveport](https://realhunt.co/es/deal/us-shreveport-house-46k-wney) | Swanyea, Louisiana | 46.292 € | 211 m² | 219 €/m² | 4 | 93 | 6 dic 2026
 [Casa de 4 dormitorios con suelos de madera noble y patio vallado en Jackson](https://realhunt.co/es/deal/us-jackson-house-49k-3jt8) | Nelson Place, Mississippi | 48.607 € | 156 m² | 312 €/m² | 4 | 92 | 6 dic 2026
+[Casa de 1957 con chimenea de leña y garaje para dos coches en Hibbing](https://realhunt.co/es/deal/us-hibbing-house-50k-xedm) | Hibbing, Minnesota | 49.514 € | 195 m² | 254 €/m² | 3 | 92 | 18 dic 2026
 [Casa de ladrillo de 1907 con 6 dormitorios y techo más nuevo en Pittsburgh](https://realhunt.co/es/deal/us-pittsburgh-house-51k-p0xd) | Suncrest Street, Pensilvania | 50.829 € | 201 m² | 253 €/m² | 6 | 91 | 6 dic 2026
 [Casa de rancho de 4 dormitorios con chimenea en media acre en Jackson](https://realhunt.co/es/deal/us-jackson-house-51k-6nh0) | Oakwood, Mississippi | 50.921 € | 175 m² | 291 €/m² | 4 | 93 | 6 dic 2026
 [Casa de 4 dormitorios con techo nuevo y patio vallado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-51k-zrnh) | Johnstown, Pensilvania | 50.921 € | 209 m² | 244 €/m² | 4 | 93 | 6 dic 2026
 [Casa de 1860 de 5 dormitorios en el Registro Nacional en el centro de Elmira](https://realhunt.co/es/deal/us-elmira-house-55k-avwc) | [Elmira, New York](https://realhunt.co/es/homes/united-states/new-york/elmira) | 55.360 € | 158 m² | 350 €/m² | 5 | 88 | 14 dic 2026
 [Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) | Maple Avenue, Pensilvania | 55.549 € | 242 m² | 230 €/m² | 5 | 93 | 6 dic 2026
+[Casa actualizada de cuatro dormitorios, antiguo dúplex, con dos baños completos en New Castle](https://realhunt.co/es/deal/us-new-castle-house-56k-n2lc) | [New Castle, Pensilvania](https://realhunt.co/es/homes/united-states/pennsylvania/new-castle) | 55.960 € | 192 m² | 291 €/m² | 4 | 90 | 18 dic 2026
 [Casa de 3 dormitorios actualizada y lista para entrar a vivir con garaje en Evansville](https://realhunt.co/es/deal/us-evansville-house-60k-whcl) | 3rd Avenue, Indiana | 59.624 € | 176 m² | 339 €/m² | 3 | 91 | 6 dic 2026
-[Casa de 5 dormitorios con acabados actualizados y sótano en Decatur](https://realhunt.co/es/deal/us-decatur-house-60k-ghdu) | Decatur, Illinois | 60.087 € | 253 m² | 237 €/m² | 5 | 93 | 6 dic 2026
+[Casa de 5 dormitorios con acabados actualizados y sótano en Decatur](https://realhunt.co/es/deal/us-decatur-house-60k-ghdu) | [Decatur, Illinois](https://realhunt.co/es/homes/united-states/illinois/decatur) | 60.087 € | 253 m² | 237 €/m² | 5 | 93 | 6 dic 2026
 [Casa adosada de 1915 con cocina actualizada, terraza y sótano en Baltimore](https://realhunt.co/es/deal/us-baltimore-townhouse-60k-vxmt) | Gilmor Street, Maryland | 60.180 € | 167 m² | 360 €/m² | 2 | 92 | 6 dic 2026
-[Casa de 4 dormitorios bien cuidada con cocina de granito, vistas a la montaña y garaje para 3 autos](https://realhunt.co/es/deal/us-johnstown-house-63k-pfez) | Ebensburg Road, Pensilvania | 62.957 € | 188 m² | 335 €/m² | 4 | 94 | 6 dic 2026
-[Casa de 1899 de 4 dormitorios con chimenea y dos salones en Bay City](https://realhunt.co/es/deal/us-bay-city-house-65k-0zep) | Bay City, Michigan | 64.603 € | 188 m² | 344 €/m² | 4 | 89 | 14 dic 2026
-[Casa de dos plantas con 3 dormitorios y garaje para dos coches en Richmond](https://realhunt.co/es/deal/us-richmond-house-65k-ncsl) | [Richmond, Indiana](https://realhunt.co/es/homes/united-states/indiana/richmond) | 64.695 € | 150 m² | 431 €/m² | 3 | 86 | 14 dic 2026
 
-### Las 166 viviendas en cifras
+### Las 173 viviendas en cifras
 
-- Tamaño: la mitad tiene 151 m² o más. La más grande tiene 430 m²: [Casa de tres niveles de 4.630 pies cuadrados cerca del centro de Goldsboro](https://realhunt.co/es/deal/us-goldsboro-house-42k-oh1q).
-- Dormitorios: 8 con 1 dormitorio, 43 con 2, 64 con 3, 50 con 4 o más; 1 anuncio no lo indica.
-- Tipo: 39 pisos y 124 casas.
-- Entorno: 3 junto al mar, 24 en pueblos, 138 en ciudad.
-- Dónde: Illinois (47), Pensilvania (24), Florida (22), New York (10), Louisiana (9), Indiana (7).
-- Precio mediano más bajo: Louisiana, 45.366 € entre 9 viviendas. El más alto: Illinois, 457.504 € entre 47.
-- Extras que mencionan los anuncios: 60 con jardín, 86 con terraza, 66 con garaje, 15 con piscina, 34 con chimenea, 2 con sauna.
+- Tamaño: la mitad tiene 153 m² o más. La más grande tiene 430 m²: [Casa de tres niveles de 4.630 pies cuadrados cerca del centro de Goldsboro](https://realhunt.co/es/deal/us-goldsboro-house-42k-oh1q).
+- Dormitorios: 8 con 1 dormitorio, 44 con 2, 67 con 3, 53 con 4 o más; 1 anuncio no lo indica.
+- Tipo: 39 pisos y 131 casas.
+- Entorno: 3 junto al mar, 24 en pueblos, 145 en ciudad.
+- Dónde: Illinois (49), Pensilvania (27), Florida (22), New York (10), Louisiana (9), Indiana (7).
+- Precio mediano más bajo: Louisiana, 45.366 € entre 9 viviendas. El más alto: Illinois, 439.993 € entre 49.
+- Extras que mencionan los anuncios: 64 con jardín, 92 con terraza, 68 con garaje, 15 con piscina, 36 con chimenea, 2 con sauna.
 - Notas: de 78 a 95 sobre 98. La de mejor nota: [Casa lista para entrar a vivir reformada con chimenea y porche envolvente en Cleveland, Ohio](https://realhunt.co/es/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k).
-- La más reciente, añadida el 14 de diciembre de 2026: [Casa de 3 dormitorios con dos terrazas acristaladas, estanque y garaje climatizado en Alpena](https://realhunt.co/es/deal/us-alpena-house-125k-iqyv). 121 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 18 de diciembre de 2026: [Casa de 1957 con chimenea de leña y garaje para dos coches en Hibbing](https://realhunt.co/es/deal/us-hibbing-house-50k-xedm). 128 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 30.090 € a 78.558 €, 55 viviendas con una mediana de 171 m², casi siempre con 3 dormitorios; de 79.200 € a 233.703 €, 56 viviendas con una mediana de 128 m², casi siempre con 3 dormitorios; de 237.004 € a 880.077 €, 55 viviendas con una mediana de 149 m², casi siempre con 2 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 30.090 € a 78.466 €, 58 viviendas con una mediana de 172 m², casi siempre con 3 dormitorios; de 78.466 € a 232.100 €, 57 viviendas con una mediana de 128 m², casi siempre con 3 dormitorios; de 232.400 € a 880.077 €, 58 viviendas con una mediana de 149 m², casi siempre con 2 dormitorios.
 
 ### Precio mediano por región en Estados Unidos
 
@@ -143,13 +143,14 @@ Maryland | 2 | 60.180 €
 Alabama | 1 | 64.809 €
 Lee | 1 | 66.616 €
 Oklahoma | 1 | 68.917 €
+[Pensilvania](https://realhunt.co/es/homes/united-states/pennsylvania) | 27 | 72.683 €
 Kansas | 1 | 73.475 €
-[Pensilvania](https://realhunt.co/es/homes/united-states/pennsylvania) | 24 | 73.845 €
 [Indiana](https://realhunt.co/es/homes/united-states/indiana) | 7 | 79.482 €
 Iowa | 1 | 82.255 €
 West Virginia | 2 | 82.875 €
 [New York](https://realhunt.co/es/homes/united-states/new-york) | 10 | 83.087 €
 Missouri | 1 | 86.500 €
+[Minnesota](https://realhunt.co/es/homes/united-states/minnesota) | 3 | 86.883 €
 South Carolina | 1 | 88.800 €
 [Arkansas](https://realhunt.co/es/homes/united-states/arkansas) | 3 | 91.599 €
 Texas | 1 | 95.089 €
@@ -165,9 +166,8 @@ Harrison | 1 | 192.911 €
 Somerset | 1 | 215.980 €
 Sibley | 1 | 220.575 €
 Virginia | 2 | 227.700 €
-Minnesota | 1 | 232.400 €
 [Florida](https://realhunt.co/es/homes/united-states/florida) | 22 | 264.300 €
-[Illinois](https://realhunt.co/es/homes/united-states/illinois) | 47 | 457.504 €
+[Illinois](https://realhunt.co/es/homes/united-states/illinois) | 49 | 439.993 €
 
 ### Gastos de compra y normas para extranjeros en Estados Unidos
 
@@ -179,7 +179,7 @@ Compra libre
 
 ¿Pueden comprar los extranjeros? Sí. No hay una prohibición federal sobre que extranjeros compren viviendas, pero unos 30 estados han añadido algunos límites, y Texas y Florida restringen a compradores de ciertos países como China.
 
-Los impuestos y gastos añaden alrededor de un 2 a 5 % al precio: Los gastos de cierre (closing costs) varían según el estado y suelen ser del 2-5% del importe del préstamo; cubren la búsqueda y el seguro de título, las tasas de inscripción, los honorarios del abogado, la tasación y las comisiones del banco; desde agosto de 2024 el vendedor ya no tiene que pagar al agente del comprador, así que puede pagarlo el comprador salvo que el vendedor acepte hacerlo; FIRPTA no se aplica al comprar, pero sí cuando un extranjero vende más adelante, y entonces el comprador suele retener el 15% del precio de venta. En la vivienda mediana de esta página (159.400 €) son de 3.188 € a 7.970 €, es decir, de 162.588 € a 167.370 € en total.
+Los impuestos y gastos añaden alrededor de un 2 a 5 % al precio: Los gastos de cierre (closing costs) varían según el estado y suelen ser del 2-5% del importe del préstamo; cubren la búsqueda y el seguro de título, las tasas de inscripción, los honorarios del abogado, la tasación y las comisiones del banco; desde agosto de 2024 el vendedor ya no tiene que pagar al agente del comprador, así que puede pagarlo el comprador salvo que el vendedor acepte hacerlo; FIRPTA no se aplica al comprar, pero sí cuando un extranjero vende más adelante, y entonces el comprador suele retener el 15% del precio de venta. En la vivienda mediana de esta página (150.535 €) son de 3.011 € a 7.527 €, es decir, de 153.546 € a 158.062 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 800 € a 2.000 €; sobre 80.000 €, de 1.600 € a 4.000 €; sobre 150.000 €, de 3.000 € a 7.500 €.
 
@@ -200,16 +200,16 @@ Fuente: [Internal Revenue Service (IRS), retención FIRPTA](https://www.irs.gov/
 - Un precio bajo tiene un motivo. [Espaciosa casa de dos pisos con cuatro dormitorios y planta flexible en Buffalo Estates, Tampa](https://realhunt.co/es/deal/us-tampa-8105-325k): Casa de 1964 en ubicación suburbana de Tampa.
 - 34 anuncios indican la cuota mensual de comunidad, de 11 EUR. Súmala a tus gastos anuales.
 - 15 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 16 de 166 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
-- 2 de 166 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 23 de 166 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
-- En conjunto, estas viviendas puntúan más bajo en precio (50/100 de media) y más alto en cercanía a un aeropuerto (93/100).
+- 16 de 173 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
+- 2 de 173 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 23 de 173 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- En conjunto, estas viviendas puntúan más bajo en precio (51/100 de media) y más alto en cercanía a un aeropuerto (94/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Estados Unidos?
 
-Los precios de venta van de 30.090 € a 880.077 € entre 166 viviendas. La mediana es de 159.400 € (1.287 €/m²).
+Los precios de venta van de 30.090 € a 880.077 € entre 173 viviendas. La mediana es de 150.535 € (1.221 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Estados Unidos?
 
@@ -221,41 +221,41 @@ Sí. No hay una prohibición federal sobre que extranjeros compren viviendas, pe
 
 #### ¿Cuáles son los gastos de compra en Estados Unidos?
 
-Alrededor de un 2 a 5 % además del precio: Los gastos de cierre (closing costs) varían según el estado y suelen ser del 2-5% del importe del préstamo; cubren la búsqueda y el seguro de título, las tasas de inscripción, los honorarios del abogado, la tasación y las comisiones del banco; desde agosto de 2024 el vendedor ya no tiene que pagar al agente del comprador, así que puede pagarlo el comprador salvo que el vendedor acepte hacerlo; FIRPTA no se aplica al comprar, pero sí cuando un extranjero vende más adelante, y entonces el comprador suele retener el 15% del precio de venta. En la vivienda mediana de esta página (159.400 €) son de 3.188 € a 7.970 €. Información general, no asesoramiento fiscal.
+Alrededor de un 2 a 5 % además del precio: Los gastos de cierre (closing costs) varían según el estado y suelen ser del 2-5% del importe del préstamo; cubren la búsqueda y el seguro de título, las tasas de inscripción, los honorarios del abogado, la tasación y las comisiones del banco; desde agosto de 2024 el vendedor ya no tiene que pagar al agente del comprador, así que puede pagarlo el comprador salvo que el vendedor acepte hacerlo; FIRPTA no se aplica al comprar, pero sí cuando un extranjero vende más adelante, y entonces el comprador suele retener el 15% del precio de venta. En la vivienda mediana de esta página (150.535 €) son de 3.011 € a 7.527 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Estados Unidos?
 
-Entre las regiones con al menos 3 viviendas en RealHunt, Louisiana tiene el precio mediano más bajo, 45.366 € entre 9 viviendas, y Illinois el más alto, 457.504 €.
+Entre las regiones con al menos 3 viviendas en RealHunt, Louisiana tiene el precio mediano más bajo, 45.366 € entre 9 viviendas, y Illinois el más alto, 439.993 €.
 
 ### Más búsquedas en Estados Unidos
 
-Por presupuesto [Menos de 40.000 € 4](https://realhunt.co/es/homes/united-states/under-40000) [Menos de 50.000 € 19](https://realhunt.co/es/homes/united-states/under-50000) [Menos de 60.000 € 25](https://realhunt.co/es/homes/united-states/under-60000) [Menos de 80.000 € 57](https://realhunt.co/es/homes/united-states/under-80000) [Menos de 100.000 € 71](https://realhunt.co/es/homes/united-states/under-100000) [Menos de 150.000 € 79](https://realhunt.co/es/homes/united-states/under-150000) [Menos de 200.000 € 93](https://realhunt.co/es/homes/united-states/under-200000) [Menos de 300.000 € 132](https://realhunt.co/es/homes/united-states/under-300000)
+Por presupuesto [Menos de 40.000 € 5](https://realhunt.co/es/homes/united-states/under-40000) [Menos de 50.000 € 21](https://realhunt.co/es/homes/united-states/under-50000) [Menos de 60.000 € 28](https://realhunt.co/es/homes/united-states/under-60000) [Menos de 80.000 € 62](https://realhunt.co/es/homes/united-states/under-80000) [Menos de 100.000 € 77](https://realhunt.co/es/homes/united-states/under-100000) [Menos de 150.000 € 86](https://realhunt.co/es/homes/united-states/under-150000) [Menos de 200.000 € 100](https://realhunt.co/es/homes/united-states/under-200000) [Menos de 300.000 € 139](https://realhunt.co/es/homes/united-states/under-300000)
 
-Por entorno [Junto al mar 3](https://realhunt.co/es/homes/united-states/by-the-sea) [Casas de pueblo 24](https://realhunt.co/es/homes/united-states/village-houses) [En ciudad 138](https://realhunt.co/es/homes/united-states/in-town)
+Por entorno [Junto al mar 3](https://realhunt.co/es/homes/united-states/by-the-sea) [Casas de pueblo 24](https://realhunt.co/es/homes/united-states/village-houses) [En ciudad 145](https://realhunt.co/es/homes/united-states/in-town)
 
-Por tipo [Pisos 39](https://realhunt.co/es/homes/united-states/apartments) [Casas 124](https://realhunt.co/es/homes/united-states/houses)
+Por tipo [Pisos 39](https://realhunt.co/es/homes/united-states/apartments) [Casas 131](https://realhunt.co/es/homes/united-states/houses)
 
-Por dormitorios [1 dormitorio 8](https://realhunt.co/es/homes/united-states/1-bedroom) [2 dormitorios 43](https://realhunt.co/es/homes/united-states/2-bedroom) [3 dormitorios 64](https://realhunt.co/es/homes/united-states/3-bedroom) [4 o más dormitorios 50](https://realhunt.co/es/homes/united-states/4-bedroom)
+Por dormitorios [1 dormitorio 8](https://realhunt.co/es/homes/united-states/1-bedroom) [2 dormitorios 44](https://realhunt.co/es/homes/united-states/2-bedroom) [3 dormitorios 67](https://realhunt.co/es/homes/united-states/3-bedroom) [4 o más dormitorios 53](https://realhunt.co/es/homes/united-states/4-bedroom)
 
-Por región [Illinois 47](https://realhunt.co/es/homes/united-states/illinois) [Pensilvania 24](https://realhunt.co/es/homes/united-states/pennsylvania) [Florida 22](https://realhunt.co/es/homes/united-states/florida) [New York 10](https://realhunt.co/es/homes/united-states/new-york) [Louisiana 9](https://realhunt.co/es/homes/united-states/louisiana) [Indiana 7](https://realhunt.co/es/homes/united-states/indiana) [Michigan 6](https://realhunt.co/es/homes/united-states/michigan) [Maine 4](https://realhunt.co/es/homes/united-states/maine) [Ohio 4](https://realhunt.co/es/homes/united-states/ohio) [Wisconsin 4](https://realhunt.co/es/homes/united-states/wisconsin) [Arkansas 3](https://realhunt.co/es/homes/united-states/arkansas) [Mississippi 3](https://realhunt.co/es/homes/united-states/mississippi)
+Por región [Illinois 49](https://realhunt.co/es/homes/united-states/illinois) [Pensilvania 27](https://realhunt.co/es/homes/united-states/pennsylvania) [Florida 22](https://realhunt.co/es/homes/united-states/florida) [New York 10](https://realhunt.co/es/homes/united-states/new-york) [Louisiana 9](https://realhunt.co/es/homes/united-states/louisiana) [Indiana 7](https://realhunt.co/es/homes/united-states/indiana) [Michigan 6](https://realhunt.co/es/homes/united-states/michigan) [Maine 4](https://realhunt.co/es/homes/united-states/maine) [Ohio 4](https://realhunt.co/es/homes/united-states/ohio) [Wisconsin 4](https://realhunt.co/es/homes/united-states/wisconsin) [Arkansas 3](https://realhunt.co/es/homes/united-states/arkansas) [Minnesota 3](https://realhunt.co/es/homes/united-states/minnesota) [Mississippi 3](https://realhunt.co/es/homes/united-states/mississippi)
 
 Por zona [Boca Raton 4](https://realhunt.co/es/homes/united-states/boca-raton)
 
-Por característica [Cerca de un lago 16](https://realhunt.co/es/cheap-houses/near-a-lake-in-united-states) [Con jardín 60](https://realhunt.co/es/cheap-houses/with-garden-in-united-states) [Con piscina 15](https://realhunt.co/es/cheap-houses/with-pool-in-united-states) [Casas de piedra 4](https://realhunt.co/es/cheap-houses/stone-houses-in-united-states) [Cabañas y casas de campo 9](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-united-states) [Con terraza 86](https://realhunt.co/es/cheap-houses/with-a-terrace-in-united-states) [Para entrar a vivir 21](https://realhunt.co/es/cheap-houses/turnkey-in-united-states) [Para reformar 6](https://realhunt.co/es/cheap-houses/to-renovate-in-united-states) [Con terreno 14](https://realhunt.co/es/cheap-houses/with-land-in-united-states) [Con chimenea 34](https://realhunt.co/es/cheap-houses/with-fireplace-in-united-states) [Con garaje 66](https://realhunt.co/es/cheap-houses/with-garage-in-united-states) [Cerca de un aeropuerto 120](https://realhunt.co/es/cheap-houses/near-an-airport-in-united-states) [Menos de 500 €/m² 50](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-united-states) [Nota 90 o más 49](https://realhunt.co/es/cheap-houses/score-90-plus-in-united-states) [Nuevas este mes 121](https://realhunt.co/es/cheap-houses/new-this-month-in-united-states) [Nuevas esta semana 35](https://realhunt.co/es/cheap-houses/new-this-week-in-united-states) [De una planta 7](https://realhunt.co/es/cheap-houses/single-storey-in-united-states) [Elementos de época 12](https://realhunt.co/es/cheap-houses/with-period-features-in-united-states) [Zona tranquila 14](https://realhunt.co/es/cheap-houses/quiet-location-in-united-states) [Comunidad baja 11](https://realhunt.co/es/cheap-houses/low-community-fee-in-united-states) [Más de 120 m² 122](https://realhunt.co/es/cheap-houses/over-120-sqm-in-united-states)
+Por característica [Cerca de un lago 16](https://realhunt.co/es/cheap-houses/near-a-lake-in-united-states) [Con jardín 64](https://realhunt.co/es/cheap-houses/with-garden-in-united-states) [Con piscina 15](https://realhunt.co/es/cheap-houses/with-pool-in-united-states) [Casas de piedra 4](https://realhunt.co/es/cheap-houses/stone-houses-in-united-states) [Cabañas y casas de campo 9](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-united-states) [Con terraza 92](https://realhunt.co/es/cheap-houses/with-a-terrace-in-united-states) [Para entrar a vivir 23](https://realhunt.co/es/cheap-houses/turnkey-in-united-states) [Para reformar 9](https://realhunt.co/es/cheap-houses/to-renovate-in-united-states) [Con terreno 14](https://realhunt.co/es/cheap-houses/with-land-in-united-states) [Con chimenea 36](https://realhunt.co/es/cheap-houses/with-fireplace-in-united-states) [Con garaje 68](https://realhunt.co/es/cheap-houses/with-garage-in-united-states) [Cerca de un aeropuerto 126](https://realhunt.co/es/cheap-houses/near-an-airport-in-united-states) [Menos de 500 €/m² 56](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-united-states) [Nota 90 o más 53](https://realhunt.co/es/cheap-houses/score-90-plus-in-united-states) [Nuevas este mes 128](https://realhunt.co/es/cheap-houses/new-this-month-in-united-states) [Nuevas esta semana 35](https://realhunt.co/es/cheap-houses/new-this-week-in-united-states) [De una planta 7](https://realhunt.co/es/cheap-houses/single-storey-in-united-states) [Elementos de época 14](https://realhunt.co/es/cheap-houses/with-period-features-in-united-states) [Zona tranquila 14](https://realhunt.co/es/cheap-houses/quiet-location-in-united-states) [Comunidad baja 11](https://realhunt.co/es/cheap-houses/low-community-fee-in-united-states) [Más de 120 m² 129](https://realhunt.co/es/cheap-houses/over-120-sqm-in-united-states)
 
 Clasificaciones [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-united-states) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-united-states)
 
-Por característica y presupuesto [Con jardín, menos de 100.000 € 28](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-united-states) [Con jardín, menos de 50.000 € 12](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-united-states) [Para entrar a vivir, menos de 100.000 € 7](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-united-states)
+Por característica y presupuesto [Con jardín, menos de 100.000 € 32](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-united-states) [Con jardín, menos de 50.000 € 13](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-united-states) [Para entrar a vivir, menos de 100.000 € 9](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-united-states)
 
 Cerca de una ciudad [Cerca de Miami 19](https://realhunt.co/es/cheap-houses/near-miami)
 
-Países vecinos [Canadá 28](https://realhunt.co/es/homes/canada) [México 7](https://realhunt.co/es/homes/mexico)
+Países vecinos [Canadá 47](https://realhunt.co/es/homes/canada) [México 7](https://realhunt.co/es/homes/mexico)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 280](https://realhunt.co/es/homes/france) [Suecia 194](https://realhunt.co/es/homes/sweden) [España 161](https://realhunt.co/es/homes/spain) [Italia 103](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 56](https://realhunt.co/es/homes/south-africa) [Portugal 43](https://realhunt.co/es/homes/portugal) [Canadá 28](https://realhunt.co/es/homes/canada) [Japón 27](https://realhunt.co/es/homes/japan) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Bulgaria 12](https://realhunt.co/es/homes/bulgaria) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Senegal 9](https://realhunt.co/es/homes/senegal) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Serbia 8](https://realhunt.co/es/homes/serbia) [Reino Unido 8](https://realhunt.co/es/homes/united-kingdom) [Rumanía 7](https://realhunt.co/es/homes/romania) [México 7](https://realhunt.co/es/homes/mexico) [Chile 6](https://realhunt.co/es/homes/chile) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Argentina 4](https://realhunt.co/es/homes/argentina) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Bélgica 3](https://realhunt.co/es/homes/belgium) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 210](https://realhunt.co/es/homes/sweden) [España 165](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 56](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Finlandia 10](https://realhunt.co/es/homes/finland) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Rumanía 8](https://realhunt.co/es/homes/romania) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 155 de estas 166 viviendas se comprobaron con su anuncio original en los últimos 30 días. 5 viviendas en Estados Unidos salieron de RealHunt o se marcaron como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 155 de estas 173 viviendas se comprobaron con su anuncio original en los últimos 30 días. 5 viviendas en Estados Unidos salieron de RealHunt o se marcaron como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
 
-Estos anuncios proceden de coldwellbanker.com (132), redfin.com (15), estately.com (8), green-acres.es (7), green-acres.fr (4). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de coldwellbanker.com (139), redfin.com (15), estately.com (8), green-acres.es (7), green-acres.fr (4). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Estados Unidos](https://realhunt.co/es/alerts?country=United%20States)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=United+States#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=United+States)
 

@@ -1,6 +1,6 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 28 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 28 homes is €124,000 (€963 per m², from the 28 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 18 December 2026, RealHunt lists 47 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 47 homes is €99,323 (€887 per m², from the 47 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/canada · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 28 |
-| Median asking price | €124,000 |
-| Median price per m² | €963 (28 homes with a known size) |
-| Median size | 134 m² |
+| Homes on RealHunt | 47 |
+| Median asking price | €99,323 |
+| Median price per m² | €887 (47 homes with a known size) |
+| Median size | 124 m² |
 | Cheapest and most expensive | €54,029 · €224,324 |
-| Median RealHunt score (70 to 98) | 86 |
+| Median RealHunt score (70 to 98) | 85 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied. |
 | Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026. |
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 28 homes, best score first
+## The 47 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -133,6 +133,14 @@ https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k
 
 https://realhunt.co/deal/avonlea-68327
 
+### Four-bedroom single-storey house on a flat 2,350 m² lot by the Saint-Sixte river
+
+€71,184 · Ripon, Outaouais, Quebec · 98 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-18
+
+A single-storey house of about 98 m² with four bedrooms and a bathroom near Ripon in Quebec's Outaouais region, on a mostly flat lot of about 2,350 m² bordered by the Saint-Sixte river and woodland. Inside there is a renovated open kitchen with an island, laminate floors and an unfinished basement. Highway 50 is about 15 minutes away, with services and major roads close by. Asking C$110,000 (about €71,184), about €726/m².
+
+https://realhunt.co/deal/ca-ripon-house-71k-c3uu
+
 ### Freshly painted three-bedroom house with ocean views in Hillsburn, Nova Scotia
 
 €124,000 · Hillsburn, Nova Scotia · 106 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-20
@@ -157,6 +165,22 @@ Asking C$249,900 (about €159,000) for a white wooden house of about 171 m², b
 
 https://realhunt.co/deal/ca-pictou-ns-1888-house-harbour-views-koi-pond-250k
 
+### 1930s three-bedroom house in the centre of Rivière-au-Tonnerre on the Côte-Nord
+
+€64,712 · Rivière-au-Tonnerre, Côte-Nord, Quebec · 130 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A 1930s house of about 130 m² in the centre of Rivière-au-Tonnerre, a village on the north shore of the Gulf of St. Lawrence midway between Sept-Îles and Havre-Saint-Pierre (Côte-Nord, Quebec), close to the village services. Eight rooms including three bedrooms, a bathroom, a wood-panelled living room and kitchen, on a lot of about 1,031 m². Some updating is needed; the built-in oven and cooktop, light fixtures and window coverings are included, and furniture and appliances may be available. It is sold without the legal warranty of quality, at the buyer's own risk. Asking C$100,000 (about €64,712), about €498/m².
+
+https://realhunt.co/deal/ca-riviere-au-tonnerre-house-65k-cb9b
+
+### Three-bedroom house with wood ceilings and a garage on 2,130 m² in L'Ascension-de-Patapédia
+
+€67,948 · L'Ascension-de-Patapédia, Gaspésie, Quebec · 140 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A house of about 140 m² in L'Ascension-de-Patapédia, a small village in the Matapédia valley of the Gaspé region, on a lot of about 2,130 m². Three bedrooms, two bathrooms, an open kitchen and dining area with wood ceilings, and a garage. The broker sells it on the quiet and the outdoors: hunting, fishing, ATV, snowmobile and hiking trails are close by. Asking C$105,000 (about €67,948), about €485/m².
+
+https://realhunt.co/deal/ca-l-ascension-de-patapedia-house-68k-j6li
+
 ### Renovated 2-bed house in Astle, New Brunswick
 
 €93,111 · Astle, New Brunswick · 94 m² · 2 bedrooms · RealHunt score 86 · added 2026-09-23
@@ -172,6 +196,14 @@ https://realhunt.co/deal/astle-93111
 A 1.5-storey house of about 107 m² in Grande-Anse on New Brunswick's Acadian coast, by the Bay of Chaleur. The main floor has been updated, with a bright living room, a big kitchen and a fully renovated bathroom; two of the four bedrooms keep their original character upstairs. Asking price CAD 159,000. Canada's ban on foreign buyers applies in cities and towns of 10,000+ people until 1 January 2027; ask the agent whether it applies here.
 
 https://realhunt.co/deal/ca-grande-anse-99k-148091
+
+### Four-bedroom village house with an office, attached garage and rooftop terrace in Les Méchins
+
+€109,364 · Les Méchins, Bas-Saint-Laurent, Quebec · 194 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A house of about 194 m² in the heart of Les Méchins, a village on the south shore of the St. Lawrence in Quebec, set back from its neighbours on a lot of about 1,525 m² with mature trees. Four bedrooms (one on the ground floor), two bathrooms, a bright home office, a light-filled dining room overlooking the lot and a rooftop terrace. The attached garage works as a workshop or storage. Light fixtures, a safe and curtains are included. Asking C$169,000 (about €109,364), about €564/m².
+
+https://realhunt.co/deal/ca-les-mechins-house-109k-usi8
 
 ### Cottage-style house with a new kitchen near the waterfront in Pictou, Nova Scotia
 
@@ -197,6 +229,14 @@ https://realhunt.co/deal/shearstown-99323
 
 https://realhunt.co/deal/minto-99323
 
+### Two-storey village house 800 m from the Rouge River beaches in L'Ascension
+
+€113,247 · L'Ascension, Laurentides, Quebec · 214 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-18
+
+A two-storey house at 44 Rue de l'Hôtel-de-Ville in the heart of L'Ascension in the Laurentians, about 214 m² according to the listing, on a lot of about 906 m². Two bedrooms, a bathroom and a shower room, with fresh, light rooms in the photos. The school, childcare centre, grocery store and park are close, and the Rouge River and its sandy beaches are about 800 m away through Parc des Canotiers. The exterior siding and part of the shingle roof need to be replaced. Asking C$175,000 (about €113,247), about €529/m².
+
+https://realhunt.co/deal/ca-l-ascension-house-113k-e1ix
+
 ### Updated character house with a wood stove and workshop in Liverpool, Nova Scotia
 
 €140,000 · Liverpool, Nova Scotia · 155 m² · 3 bedrooms · RealHunt score 85 · added 2026-11-20
@@ -204,6 +244,62 @@ https://realhunt.co/deal/minto-99323
 Asking C$220,000 (about €140,000) for a 1935 house of about 155 m², a few minutes from downtown Liverpool, a harbour town on Nova Scotia's South Shore about 90 minutes from Halifax. Much of the work is done: refinished original wood floors, a renovated kitchen with custom cabinets, wooden worktops and a cast-iron farmhouse sink, replastered and painted walls, updated wiring and plumbing, new gutters and a certified wood stove in the newly insulated living room. There is a bathroom with shower downstairs, a new half bath upstairs and a flexible two-plus-one bedroom layout. Outside are a large workshop and a stocked woodshed.
 
 https://realhunt.co/deal/ca-liverpool-ns-updated-character-house-workshop-220k
+
+### Farmhouse on 1.38 acres with deeded lake access near Carter's Beach in Port Mouton
+
+€83,479 · Central Port Mouton, Queens County, Nova Scotia · 136 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A farmhouse of about 136 m² on 1.38 acres (about 5,600 m²) in Central Port Mouton on Nova Scotia's South Shore, with deeded access to the lake. Carter's Beach, a provincial park with white sand, is a 2-minute drive or a 20-minute walk away. Ground floor: a kitchen, a dining room, a living room, a bedroom, a bathroom, a laundry and a family room; upstairs one large and two smaller bedrooms. A heat pump for heating and cooling, many replaced windows and fibre internet; the agent says it needs improvements. Liverpool is 20 minutes away. HST is charged on top of the price, according to the listing. Asking C$129,000 (about €83,479), about €614/m².
+
+https://realhunt.co/deal/ca-port-mouton-farmhouse-83k-jena
+
+### Nearly century-old house with a sunroom and a deep lot in central New Richmond
+
+€96,421 · New Richmond, Gaspésie, Quebec · 143 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A house close to 100 years old in the centre of New Richmond on Quebec's Gaspé Peninsula, a short walk from the school and the shopping centre. About 143 m²: living rooms and a sunroom on the ground floor, three bedrooms and a bathroom upstairs, on a deep lot of about 1,367 m² with a large rear deck and storage underneath. The broker says it needs work to bring it up to date. Asking C$149,000 (about €96,421), about €674/m².
+
+https://realhunt.co/deal/ca-new-richmond-house-96k-bkns
+
+### Three-bedroom house with water views, garages and a shed in Paspébiac
+
+€109,364 · Paspébiac, Gaspésie, Quebec · 124 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A house of about 124 m² in Paspébiac on the Baie des Chaleurs side of the Gaspé, with a view of the water, on a lot of about 930 m². A large, bright living room with a bay window and hardwood floors, three bedrooms upstairs, a bathroom and a roomy entrance hall with laundry and storage; outside there are garages and a shed. The broker says a few renovations will make it your own; the stove, fridge, freezer and an old dishwasher are included. Asking C$169,000 (about €109,364), about €882/m².
+
+https://realhunt.co/deal/ca-paspebiac-house-109k-d1vj
+
+### Five-bedroom country house with an outbuilding on 3,600 m² near Causapscal
+
+€115,835 · Causapscal, La Matapédia, Quebec · 173 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A house of about 173 m² with 11 rooms, five bedrooms and a bathroom on Rang Ferdinand-Heppell South near Causapscal, in Quebec's Matapédia valley, on a lot of about 3,600 m². The photos show a white house with a red roof set back from the road among open fields, a long outbuilding, a laundry room and a kitchen and dining room with wood floors. The broker's description is short and sells it on the large lot and the spacious bedrooms. Asking C$179,000 (about €115,835), about €670/m².
+
+https://realhunt.co/deal/ca-causapscal-house-116k-nnh7
+
+### Three-bedroom house with a 26 by 40 foot garage and a greenhouse on 3,160 m² in Laforce
+
+€71,184 · Laforce, Témiscamingue, Quebec · 81 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-18
+
+A three-bedroom house of about 81 m² in Laforce, Témiscamingue, on a lot of about 3,160 m². A large 26 by 40 foot garage with a 12 by 10 foot door, a 12 by 24 foot shed with covered storage along the sides and a greenhouse of treated wood; the 5-foot crawl space is heated. The house is heated by a wood stove. Be aware that the roof needs to be redone and the ground-floor convectors replaced; the water heater will be replaced and the window frames finished before the sale. Much of the furniture stays. Asking C$110,000 (about €71,184), about €879/m².
+
+https://realhunt.co/deal/ca-laforce-house-71k-1flf
+
+### Move-in-ready house with a huge garage, new roof and two heat pumps in Saint-Côme-Linière
+
+€90,533 · Saint-Côme-Linière, Beauce, Quebec · 117 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-18
+
+A carefully maintained house of about 117 m² in the heart of Saint-Côme-Linière in the Beauce region of Quebec, close to the village amenities and described by the agent as move-in ready. An open-plan living area, three bedrooms, a bathroom and a shower room, and a huge 25 by 30 foot garage. The roof was redone in 2022, two heat pumps were added in 2025, and the fireplace, wood stove and chimney are about three years old. Blinds, curtains, the dishwasher and both heat pumps are included. Asking C$139,900 (about €90,533), about €774/m².
+
+https://realhunt.co/deal/ca-saint-come-liniere-house-91k-kf24
+
+### Single-storey house with 78 feet of frontage on the Bécancour River
+
+€90,597 · Saint-Louis-de-Blandford, Centre-du-Québec, Quebec · 123 m² · 1 bedrooms · RealHunt score 83 · added 2026-12-18
+
+A single-storey house of about 123 m² with eight rooms, a bedroom and a bathroom in Saint-Louis-de-Blandford (Centre-du-Québec), on a lot of about 1,130 m² with nearly 78 feet of frontage on the Bécancour River for kayaking and canoeing. Highway 20 is less than 10 minutes away by car and the Bélier recreation centre five. Asking C$140,000 (about €90,597), about €737/m².
+
+https://realhunt.co/deal/ca-saint-louis-de-blandford-house-91k-vyqs
 
 ### 3-bedroom single-storey house with mountain-backed yard in Port-Cartier, Quebec
 
@@ -220,6 +316,38 @@ https://realhunt.co/deal/ca-port-cartier-mountain-backed-yard-house-190k
 This carefully maintained century-old home has four bedrooms and one bathroom with a separate shower. The open-plan living and dining area connects to a functional kitchen, and a wood-burning stove adds warmth. Outside, green grounds and a covered veranda sit close to the St. Lawrence River, with coastal views. Asking €217,896, about €1,129/m².
 
 https://realhunt.co/deal/ca-cloridorme-ouest-century-old-house-river-views-218k
+
+### Two-bedroom lakeside cottage on Lac des Baies, five minutes from Témiscaming
+
+€95,451 · Lac des Baies, Témiscaming, Quebec · 113 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-18
+
+A two-bedroom cottage of about 113 m² on the shore of Lac des Baies, five minutes from Témiscaming in western Quebec, on a wooded lot of about 2,260 m². The photos show a white kitchen with an island and large windows towards the lake. The broker says work is required and sells it as a cottage, a renovation project or an investment; it is available right away, and the contents of the house and sheds are included (the dock is not). Asking C$147,500 (about €95,451), about €845/m².
+
+https://realhunt.co/deal/ca-temiscaming-cottage-95k-l6as
+
+### Single-storey house with a wood stove and a big basement near the beach in Chandler
+
+€103,216 · Chandler, Gaspésie, Quebec · 104 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-18
+
+A single-storey house of about 104 m² at 318 Avenue René-Hubert in a quiet part of Chandler, in the Gaspé, close to services and a beach, on a lot of about 1,020 m². Two bedrooms, a living room with generous windows, a separate laundry room and a wood-burning stove; the large basement holds a family room and has space for another bedroom. An outdoor shed completes it. Asking C$159,500 (about €103,216), about €992/m².
+
+https://realhunt.co/deal/ca-chandler-house-103k-kmgo
+
+### Four-bedroom bungalow with a big family kitchen and a new shed in Mont-Joli
+
+€113,247 · Mont-Joli, Bas-Saint-Laurent, Quebec · 106 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-18
+
+A four-bedroom bungalow of about 106 m² in Mont-Joli, Bas-Saint-Laurent, on a lot of about 446 m². A large kitchen with room for family meals, a living room, a bathroom and a recent 12 by 20 foot shed built in June 2026. Several windows have been replaced and the foundation drain and municipal water inlet redone. The broker says it needs cosmetic work such as painting and updating, but is exceptionally clean and well maintained. Asking C$175,000 (about €113,247), about €1,068/m².
+
+https://realhunt.co/deal/ca-mont-joli-bungalow-113k-d5ii
+
+### Updated three-bedroom house with a covered porch and 9-foot ceilings in Winnipeg's North End
+
+€116,418 · North End, Winnipeg, Manitoba · 106 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-18
+
+A family house of about 106 m² at 902 Alfred Avenue in Winnipeg's North End. A covered front porch with a white railing, an open-plan ground floor with 9-foot ceilings and vinyl plank floors, a kitchen with maple cabinets behind a half wall, two bedrooms with ceiling fans and a four-piece bathroom; upstairs one open room for a main bedroom with a sitting area, and a back foyer for laundry. Recent updates include new countertops, sink and faucet, attic insulation, parging and paint; the water heater dates from 2019 and the shingles from 2015. Asking C$179,900 (about €116,418), about €1,098/m².
+
+https://realhunt.co/deal/ca-winnipeg-house-116k-kj78
 
 ### 3-bedroom house with lake views in Saint-Ambroise, Quebec
 
@@ -245,6 +373,22 @@ Asking C$299,900 (about €190,700) for a white house of about 150 m² on roughl
 
 https://realhunt.co/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k
 
+### Four-bedroom country house with a wood stove on 10.2 acres near Tusket
+
+€84,061 · Tusket, Yarmouth County, Nova Scotia · 109 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-18
+
+A four-bedroom, one-bathroom country house of about 109 m² at 688 Belleville Road, on 10.2 acres (about 4.1 ha) of land in Yarmouth County, Nova Scotia. A pine-panelled kitchen with a wood stove, bright living rooms and bedrooms under the eaves; the agent says it needs some care, so it suits buyers ready to put in work. The grounds leave room for gardening and privacy; Tusket is 10 minutes away and the town of Yarmouth about 20. Asking C$129,900 (about €84,061), about €771/m².
+
+https://realhunt.co/deal/ca-tusket-house-84k-8pwb
+
+### Two-bedroom house with a wood stove two minutes from the shore in Pointe-aux-Anglais
+
+€89,950 · Pointe-aux-Anglais, Port-Cartier, Côte-Nord, Quebec · 85 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-18
+
+A modest single-storey house of about 85 m² in Pointe-aux-Anglais, part of Port-Cartier on Quebec's North Shore, two minutes from the seashore, on a lot of about 1,110 m² with no neighbours behind. Two bedrooms, a bathroom and wood-panelled ceilings; the wood-burning stove and cooker, the garage workbenches and cabinets, and the sheds and shelters are included. Asking C$139,000 (about €89,950), about €1,058/m².
+
+https://realhunt.co/deal/ca-port-cartier-house-90k-g3bn
+
 ### Updated 2-bed house in Hughes Brook, Newfoundland
 
 €92,552 · Hughes Brook, Newfoundland · 62 m² · 2 bedrooms · RealHunt score 81 · added 2026-09-23
@@ -252,6 +396,14 @@ https://realhunt.co/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k
 62 m² (672 sq ft), 2 bed, 1 bath, built 1962. Asking C$149,000. The listing mentions: quartz countertop, dark cabinetry, stainless steel appliances, large island.
 
 https://realhunt.co/deal/hughes-brook-92552
+
+### Step-free semi-detached house with a home-office space in Notre-Dame-du-Nord
+
+€83,479 · Notre-Dame-du-Nord, Témiscamingue, Quebec · 83 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-18
+
+A semi-detached house of about 83 m² in the heart of Notre-Dame-du-Nord, Témiscamingue, all on one level with no steps. Two bedrooms, a bathroom and a versatile room with its own outside entrance that the broker suggests for a home office, on a small lot of about 410 m² with a yard and a shed. The dishwasher, dehumidifier, blinds, a gazebo and a raised garden bed stay; the stove, fridge, washer and dryer can be bought separately. Asking C$129,000 (about €83,479), about €1,006/m².
+
+https://realhunt.co/deal/ca-notre-dame-du-nord-house-83k-cu0p
 
 ### 2-bedroom house with lake views in Rimouski, Le Haut-Saint-Laurent
 

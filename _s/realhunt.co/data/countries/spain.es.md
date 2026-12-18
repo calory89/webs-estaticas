@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 173 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 173 casas es de 125.000 € (1.232 € por m², calculado con las 170 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 18 de diciembre de 2026, RealHunt publica 177 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 177 casas es de 125.000 € (1.225 € por m², calculado con las 174 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 173 |
+| Casas en RealHunt | 177 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.232 € (170 casas de superficie conocida) |
+| Precio mediano por m² | 1.225 € (174 casas de superficie conocida) |
 | Superficie mediana | 100 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 173 casas, de mejor a peor nota
+## Las 177 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -168,6 +168,14 @@ Una casa de campo espaciosa de 283 m² con 4 a 5 dormitorios encaramada en la la
 
 https://realhunt.co/es/deal/es-oria-house-70k-d07q
 
+### Casa de pueblo de 350 m² en muy buen estado con garaje en Villacé
+
+85.000 € · Villacé, Villamañán, León · 350 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-18
+
+Una casa de pueblo de dos plantas construida en 1968, aproximadamente a 50 m de la iglesia en Villacé (Villamañán, León), que el agente describe como en muy buen estado. Aproximadamente 350 m² de superficie habitable con un salón luminoso, un comedor independiente, una amplia cocina, tres dormitorios, un baño completo y una galería acristalada, más un desván abierto, un sótano y un garaje, en una parcela de 369 m². Calefacción por gasóleo con radiadores en todas las habitaciones; un bar y la iglesia están a menos de 200 m y una cancha de pádel a aproximadamente 450 m. Se pide 85.000 €, aproximadamente 243 €/m².
+
+https://realhunt.co/es/deal/es-villace-house-85k-1ckw
+
 ### Casa de pueblo renovada en 2024 con azotea y vistas a la sierra en Vélez-Blanco
 
 89.000 € · Vélez-Blanco, Almería · 150 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-11-14
@@ -175,6 +183,14 @@ https://realhunt.co/es/deal/es-oria-house-70k-d07q
 Casa de pueblo en Vélez-Blanco renovada en 2024 y lista para entrar a vivir, con acceso en coche casi hasta la puerta. Cuatro dormitorios dobles, uno en planta baja, cocina independiente, salón, baño y aseo. El tejado es totalmente nuevo y la azotea mira a la Sierra de la Muela. Precio 89.000 €, unos 593 €/m².
 
 https://realhunt.co/es/deal/es-velez-blanco-89k-797484
+
+### Casa de pueblo andaluza sin modernizar con terraza en la azotea y bodega antigua en Salares
+
+89.000 € · Salares, Málaga · 314 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-18
+
+Una casa de pueblo tradicional sin modernizar en el pueblo morisco blanco de Salares en las montañas de Málaga, vendida para restaurar. Aproximadamente 314 m² construidos en varios niveles: una sala de estar grande, cinco habitaciones más, un baño y una cocina que da a una pequeña terraza en la azotea, una habitación abuhardillada con vigas expuestas y techo de caña, y en el nivel inferior establos antiguos y bodegas de vino con entrada propia que podrían convertirse en habitaciones de invitados o estudio. Se conservan vigas originales, suelos de baldosa, postigos de madera y una chimenea ornamentada, y el agente dice que la mayoría de las características están en buen estado. Aparcamiento gratuito en la entrada del pueblo; Cómpeta está a 15 minutos en coche y la playa a unos 45 minutos. S
+
+https://realhunt.co/es/deal/es-salares-house-89k-wfkd
 
 ### Casa de 5 dormitorios con vistas a la montaña en Parres
 
@@ -271,6 +287,14 @@ https://realhunt.co/es/deal/es-terque-79k-93348
 85.000 € por 90 m² y 3 dormitorios en Castalla (Alicante), unos 944 €/m². A unos 32 km de la costa (en línea recta). Con terraza. Para entrar a vivir: anunciado como casi nuevo y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-castalla-85k-41639
+
+### Casa adosada de cinco dormitorios con anexo de invitados independiente en Archena
+
+89.000 € · Archena, Murcia · 229 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-18
+
+Una casa de 229 m² en una parcela de 191 m² en Archena, la ciudad balnearia en el río Segura a unos 20 km de Murcia, con fachadas frontal y trasera para luz a través de la casa. Cinco dormitorios, dos baños completos, una sala de estar con chimenea, una terraza exterior y, en el fondo de la parcela, una pequeña vivienda separada para familia, invitados o alquiler. Las habitaciones están vacías y anticuadas, así que prepárese para actualizarla a su gusto. Se pide 89,000 €, aproximadamente 389 €/m².
+
+https://realhunt.co/es/deal/es-archena-townhouse-89k-68fj
 
 ### Casa de 2 dormitorios con piscina en Alhama de Granada
 
@@ -503,6 +527,14 @@ https://realhunt.co/es/deal/es-tabernas-hunting-estate-country-house-pool-200k
 60.000 € por 96 m² y 2 dormitorios en Cieza (Murcia), unos 625 €/m². Con terraza. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-cieza-60k-59837
+
+### Casa de pueblo de cinco dormitorios con patio, bodega y grandes construcciones auxiliares cerca del río Órbigo
+
+74.900 € · Seisón de la Vega, León · 120 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-18
+
+Una casa de una planta construida en 1964 en Seisón de la Vega, un pueblo junto al río Órbigo entre La Bañeza y Hospital de Órbigo (León). De los 499 m² registrados como construidos, 120 m² es la casa (una cocina tradicional, una sala de estar y comedor, cinco dormitorios, dos de ellos dobles, y un cuarto de baño con ducha) y 379 m² son construcciones de almacenamiento en dos plantas alrededor de un patio interior con acceso para vehículos, utilizable como garaje, taller o almacén. Calefacción por gasóleo, una bodega bajo la casa, un pozo artesiano y una fosa séptica en una parcela de 520 m². Necesita algo de renovación; el agente dice que el tejado está en excelente estado. San Cristóbal de la Polantera, con farmacia y escuela, está a tres minutos de distancia y Astorga a veinte. Se pide
+
+https://realhunt.co/es/deal/es-seison-de-la-vega-house-75k-prhl
 
 ### Casa de pueblo totalmente reformada en Árchez, el pueblo mudéjar de Málaga
 

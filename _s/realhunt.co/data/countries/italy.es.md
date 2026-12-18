@@ -1,6 +1,6 @@
 # Casas baratas en Italia: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 114 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 114 casas es de 100.000 € (1.150 € por m², calculado con las 96 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 220.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
+A 18 de diciembre de 2026, RealHunt publica 117 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 117 casas es de 99.000 € (1.138 € por m², calculado con las 99 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 220.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/italy · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 114 |
-| Precio de salida mediano | 100.000 € |
-| Precio mediano por m² | 1.150 € (96 casas de superficie conocida) |
-| Superficie mediana | 86 m² |
+| Casas en RealHunt | 117 |
+| Precio de salida mediano | 99.000 € |
+| Precio mediano por m² | 1.138 € (99 casas de superficie conocida) |
+| Superficie mediana | 87 m² |
 | La más barata y la más cara | 12.000 € · 220.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 4–15% del precio (cifras de 2026) |
@@ -43,7 +43,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/italy
 
-## Las 114 casas, de mejor a peor nota
+## Las 117 casas, de mejor a peor nota
 
 ### Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria
 
@@ -157,6 +157,14 @@ Esta casa adosada lista para entrar a vivir se encuentra en buen estado y puede 
 
 https://realhunt.co/es/deal/it-alanno-ready-townhouse-balconies-cellar-village-59k
 
+### Casa de pueblo con cuatro dormitorios y jardín de 570 m² en Castel di Ieri
+
+70.000 € · Castel di Ieri, L'Aquila · 193 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-18
+
+Parte de una casa en dos plantas en Castel di Ieri, un pequeño pueblo de montaña en Abruzzo (L'Aquila), a aproximadamente 100 m de la tienda de comestibles, un restaurante y los dos cafés del pueblo. Planta baja: una cocina con chimenea, un salón, un dormitorio y un WC; primer piso: tres dormitorios, un baño y dos balcones. Catalogada en buen estado, con calefacción central de gasóleo y elementos originales en una disposición tradicional, además de un jardín privado de aproximadamente 570 m². Se pide 70.000 €, aproximadamente 363 €/m².
+
+https://realhunt.co/es/deal/it-castel-di-ieri-house-70k-ne83
+
 ### Casa independiente con jardín privado y vistas al campo en Torrita di Siena, Toscana
 
 89.000 € · Torrita di Siena, Tuscany · 188 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-28
@@ -213,6 +221,14 @@ Una casa pareada de dos plantas de unos 97 m² justo debajo del pueblo medieval 
 
 https://realhunt.co/es/deal/it-giano-dell-umbria-village-house-garden-view-55k
 
+### Casa de piedra de 1930 con terraza panorámica sobre los Apeninos en Vico Pancellorum
+
+69.000 € · Vico Pancellorum, Bagni di Lucca, Lucca · 254 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
+
+Una casa pareada de 1930 en Vico Pancellorum, una aldea sobre Bagni di Lucca a la que se accede a pie a través de los callejones del pueblo, vendida amueblada por su propietario. Aproximadamente 254 m² orientados al suroeste: cuatro dormitorios, dos baños, una sala multiusos, una bodega, una sala de calderas y un desván, además de una terraza de 18 m² con vistas sobre los Apeninos toscanos. Se mantienen suelos de época, paredes de piedra, escaleras originales, una chimenea antigua y un lavadero de terracota; calefacción central de gasóleo. El propietario dice que necesita algunas reformas pero se puede habitar de inmediato. El pueblo tiene un restaurante; Lucca está a aproximadamente 45 minutos en coche. Se pide 69.000 €, aproximadamente 272 €/m².
+
+https://realhunt.co/es/deal/it-vico-pancellorum-house-69k-gs5o
+
 ### Casa de piedra de 3 dormitorios con vistas al lago de Como
 
 89.000 € · Plesio, Menaggio, Lake Como, Italy · 160 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-09-24
@@ -252,6 +268,14 @@ https://realhunt.co/es/deal/Dc8TyIDkexU
 Casa de piedra restaurada en Bomba, provincia de Chieti (Abruzos), con dos terrazas panorámicas y un lago cerca. Precio 59.000 €.
 
 https://realhunt.co/es/deal/DdOGB56ABXI
+
+### Casa de pueblo de tres pisos con terraza, balcones y garaje grande en Murazzano
+
+80.000 € · Murazzano, Cuneo · 226 m² · 7 dormitorios · nota RealHunt 85 · añadida el 2026-12-18
+
+Una casa adosada de tres pisos a pocos pasos de la plaza principal de Murazzano, una aldea en la cima de una colina en Alta Langa (Cuneo). Planta baja: una sala de estar, una cocina y una despensa que da acceso a un garaje grande en la parte trasera; primer piso: una segunda cocina, un baño, tres dormitorios (uno con balcón) y una terraza; planta superior: cuatro habitaciones más y un balcón sobre los tejados del pueblo. Calefacción central de gas y chimenea. El agente dice que es estructuralmente sólida pero necesita algunas actualizaciones; su tamaño sería adecuado para un pequeño bed and breakfast. Precio solicitado €80.000, aproximadamente €354/m².
+
+https://realhunt.co/es/deal/it-murazzano-house-80k-o9au
 
 ### Casa independiente reformada con gran terreno y jardín en Carpasio, Imperia
 

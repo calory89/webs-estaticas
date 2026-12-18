@@ -5,58 +5,59 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
+    "country": 31,
     "gfeature": 38,
-    "ccyBand": 16,
+    "ccyBand": 15,
     "gband": 5,
-    "band": 77,
-    "feature": 215,
+    "band": 74,
+    "feature": 223,
     "setting": 25,
-    "beds": 36,
-    "area": 15,
-    "combo": 48,
-    "near": 13,
+    "beds": 35,
+    "area": 14,
+    "combo": 49,
+    "near": 11,
     "ptype": 14,
     "regionBand": 58,
-    "region": 48,
+    "region": 46,
     "town": 2
    },
    "by_country": {
-    "denmark": 59,
-    "france": 57,
-    "sweden": 53,
-    "united-states": 46,
-    "spain": 72,
-    "italy": 57,
-    "greece": 43,
-    "poland": 28,
+    "denmark": 56,
+    "france": 53,
+    "sweden": 51,
+    "united-states": 47,
+    "spain": 71,
+    "italy": 52,
+    "greece": 40,
+    "poland": 26,
     "south-africa": 29,
+    "japan": 29,
+    "canada": 28,
     "portugal": 21,
-    "canada": 18,
-    "japan": 18,
-    "brazil": 12,
+    "brazil": 10,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 10,
-    "panama": 11,
-    "uruguay": 7,
-    "slovenia": 9,
+    "united-kingdom": 11,
+    "estonia": 9,
+    "panama": 10,
+    "uruguay": 5,
     "bulgaria": 5,
+    "slovenia": 7,
+    "finland": 1,
     "switzerland": 2,
-    "colombia": 3,
-    "united-kingdom": 1,
-    "mexico": 1,
+    "colombia": 1,
     "romania": 1,
+    "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 60
    },
-   "homes": 1991,
-   "homes_with_title": 1991,
-   "not_published": 590,
+   "homes": 2093,
+   "homes_with_title": 2093,
+   "not_published": 663,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -283,10 +284,6 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
-     "why": "buying rules of senegal not translated"
-    },
-    {
      "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
@@ -297,6 +294,10 @@
     {
      "path": "/cheap-houses/with-garden-in-senegal",
      "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -304,54 +305,55 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 17,
+    "country": 31,
+    "ccyBand": 16,
     "gband": 5,
-    "band": 78,
+    "band": 80,
     "setting": 25,
-    "beds": 39,
+    "beds": 37,
     "area": 15,
     "ptype": 14,
-    "regionBand": 65,
-    "region": 50,
+    "regionBand": 63,
+    "region": 52,
     "town": 2
    },
    "by_country": {
-    "denmark": 38,
-    "france": 35,
-    "sweden": 32,
-    "united-states": 25,
-    "spain": 46,
+    "denmark": 35,
+    "france": 32,
+    "sweden": 31,
+    "united-states": 24,
+    "spain": 44,
     "italy": 28,
     "greece": 17,
     "poland": 12,
     "south-africa": 14,
+    "japan": 16,
+    "canada": 18,
     "portugal": 7,
-    "canada": 14,
-    "japan": 11,
-    "brazil": 9,
-    "germany": 5,
+    "brazil": 7,
+    "germany": 4,
     "netherlands": 3,
+    "united-kingdom": 7,
     "estonia": 5,
     "panama": 5,
-    "uruguay": 5,
+    "uruguay": 3,
+    "bulgaria": 2,
     "slovenia": 5,
-    "bulgaria": 3,
+    "finland": 2,
     "switzerland": 2,
     "colombia": 2,
-    "united-kingdom": 1,
-    "mexico": 1,
     "romania": 1,
+    "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 9
+    "all countries": 8
    },
-   "homes": 1991,
-   "homes_with_title": 1991,
-   "not_published": 379,
+   "homes": 2093,
+   "homes_with_title": 2093,
+   "not_published": 424,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -491,10 +493,6 @@
     },
     {
      "path": "/homes/senegal/under-300000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/by-the-sea",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -570,7 +568,19 @@
      "why": "buying rules of serbia not translated"
     },
     {
+     "path": "/homes/nicaragua",
+     "why": "buying rules of nicaragua not translated"
+    },
+    {
+     "path": "/homes/nicaragua/under-150000",
+     "why": "buying rules of nicaragua not translated"
+    },
+    {
      "path": "/homes/chile",
+     "why": "buying rules of chile not translated"
+    },
+    {
+     "path": "/homes/chile/under-80000",
      "why": "buying rules of chile not translated"
     },
     {
@@ -584,14 +594,6 @@
     {
      "path": "/homes/belgium",
      "why": "buying rules of belgium not translated"
-    },
-    {
-     "path": "/homes/belgium/under-300000",
-     "why": "buying rules of belgium not translated"
-    },
-    {
-     "path": "/homes/argentina",
-     "why": "buying rules of argentina not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -599,58 +601,59 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
+    "country": 31,
     "gfeature": 38,
-    "ccyBand": 16,
+    "ccyBand": 15,
     "gband": 5,
-    "band": 77,
-    "feature": 215,
+    "band": 74,
+    "feature": 223,
     "setting": 25,
-    "beds": 36,
-    "area": 15,
-    "combo": 48,
-    "near": 13,
+    "beds": 35,
+    "area": 14,
+    "combo": 49,
+    "near": 11,
     "ptype": 14,
     "regionBand": 58,
-    "region": 48,
+    "region": 46,
     "town": 2
    },
    "by_country": {
-    "denmark": 59,
-    "france": 57,
-    "sweden": 53,
-    "united-states": 46,
-    "spain": 72,
-    "italy": 57,
-    "greece": 43,
-    "poland": 28,
+    "denmark": 56,
+    "france": 53,
+    "sweden": 51,
+    "united-states": 47,
+    "spain": 71,
+    "italy": 52,
+    "greece": 40,
+    "poland": 26,
     "south-africa": 29,
+    "japan": 29,
+    "canada": 28,
     "portugal": 21,
-    "canada": 18,
-    "japan": 18,
-    "brazil": 12,
+    "brazil": 10,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 10,
-    "panama": 11,
-    "uruguay": 7,
-    "slovenia": 9,
+    "united-kingdom": 11,
+    "estonia": 9,
+    "panama": 10,
+    "uruguay": 5,
     "bulgaria": 5,
+    "slovenia": 7,
+    "finland": 1,
     "switzerland": 2,
-    "colombia": 3,
-    "united-kingdom": 1,
-    "mexico": 1,
+    "colombia": 1,
     "romania": 1,
+    "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 60
    },
-   "homes": 1991,
-   "homes_with_title": 1991,
-   "not_published": 590,
+   "homes": 2093,
+   "homes_with_title": 2093,
+   "not_published": 663,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -877,10 +880,6 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
-     "why": "buying rules of senegal not translated"
-    },
-    {
      "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
@@ -890,6 +889,10 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -898,58 +901,59 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
+    "country": 31,
     "gfeature": 38,
-    "ccyBand": 16,
+    "ccyBand": 15,
     "gband": 5,
-    "band": 74,
-    "feature": 215,
+    "band": 72,
+    "feature": 221,
     "setting": 24,
     "beds": 33,
     "area": 14,
-    "combo": 46,
-    "near": 13,
-    "ptype": 14,
-    "regionBand": 51,
-    "region": 45,
+    "combo": 48,
+    "near": 10,
+    "ptype": 13,
+    "regionBand": 55,
+    "region": 39,
     "town": 2
    },
    "by_country": {
-    "denmark": 59,
-    "france": 55,
-    "sweden": 51,
-    "united-states": 44,
-    "spain": 70,
-    "italy": 53,
-    "greece": 42,
+    "denmark": 56,
+    "france": 52,
+    "sweden": 50,
+    "united-states": 45,
+    "spain": 67,
+    "italy": 51,
+    "greece": 38,
     "poland": 26,
     "south-africa": 28,
+    "japan": 28,
+    "canada": 27,
     "portugal": 21,
-    "canada": 18,
-    "japan": 17,
-    "brazil": 12,
+    "brazil": 10,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 10,
-    "panama": 10,
-    "uruguay": 5,
-    "slovenia": 9,
+    "united-kingdom": 10,
+    "estonia": 8,
+    "panama": 9,
+    "uruguay": 4,
     "bulgaria": 5,
+    "slovenia": 6,
+    "finland": 1,
     "switzerland": 2,
-    "colombia": 3,
-    "united-kingdom": 1,
-    "mexico": 1,
+    "colombia": 1,
     "romania": 1,
+    "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 59
    },
-   "homes": 1991,
-   "homes_with_title": 1991,
-   "not_published": 610,
+   "homes": 2093,
+   "homes_with_title": 2093,
+   "not_published": 683,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1176,10 +1180,6 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
-     "why": "buying rules of senegal not translated"
-    },
-    {
      "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
@@ -1189,6 +1189,10 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -1197,58 +1201,59 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
+    "country": 31,
     "gfeature": 38,
-    "ccyBand": 16,
+    "ccyBand": 15,
     "gband": 5,
-    "band": 74,
-    "feature": 215,
+    "band": 72,
+    "feature": 221,
     "setting": 24,
     "beds": 33,
     "area": 14,
-    "combo": 46,
-    "near": 13,
-    "ptype": 14,
-    "regionBand": 51,
-    "region": 45,
+    "combo": 48,
+    "near": 10,
+    "ptype": 13,
+    "regionBand": 55,
+    "region": 39,
     "town": 2
    },
    "by_country": {
-    "denmark": 59,
-    "france": 55,
-    "sweden": 51,
-    "united-states": 44,
-    "spain": 70,
-    "italy": 53,
-    "greece": 42,
+    "denmark": 56,
+    "france": 52,
+    "sweden": 50,
+    "united-states": 45,
+    "spain": 67,
+    "italy": 51,
+    "greece": 38,
     "poland": 26,
     "south-africa": 28,
+    "japan": 28,
+    "canada": 27,
     "portugal": 21,
-    "canada": 18,
-    "japan": 17,
-    "brazil": 12,
+    "brazil": 10,
     "germany": 5,
     "netherlands": 4,
-    "estonia": 10,
-    "panama": 10,
-    "uruguay": 5,
-    "slovenia": 9,
+    "united-kingdom": 10,
+    "estonia": 8,
+    "panama": 9,
+    "uruguay": 4,
     "bulgaria": 5,
+    "slovenia": 6,
+    "finland": 1,
     "switzerland": 2,
-    "colombia": 3,
-    "united-kingdom": 1,
-    "mexico": 1,
+    "colombia": 1,
     "romania": 1,
+    "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 63
+    "all countries": 59
    },
-   "homes": 1991,
-   "homes_with_title": 1991,
-   "not_published": 610,
+   "homes": 2093,
+   "homes_with_title": 2093,
+   "not_published": 683,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1475,10 +1480,6 @@
      "why": "buying rules of senegal not translated"
     },
     {
-     "path": "/homes/senegal/by-the-sea",
-     "why": "buying rules of senegal not translated"
-    },
-    {
      "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
@@ -1489,15 +1490,19 @@
     {
      "path": "/cheap-houses/with-garden-in-senegal",
      "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 655,
-  "spanish_pages_linked": 655
+  "english_pages_linked": 662,
+  "spanish_pages_linked": 662
  },
- "home_pages_linked": 3768,
+ "home_pages_linked": 3962,
  "failures": []
 }

@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 173 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 173 homes is €125,000 (€1,232 per m², from the 170 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 18 December 2026, RealHunt lists 177 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 177 homes is €125,000 (€1,225 per m², from the 174 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 173 |
+| Homes on RealHunt | 177 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,232 (170 homes with a known size) |
+| Median price per m² | €1,225 (174 homes with a known size) |
 | Median size | 100 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 173 homes, best score first
+## The 177 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -168,6 +168,14 @@ A spacious country house of 283 m² with 4 to 5 bedrooms perched high on the sid
 
 https://realhunt.co/deal/es-oria-house-70k-d07q
 
+### 350 m² village house in very good condition with a garage in Villacé
+
+€85,000 · Villacé, Villamañán, León · 350 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-18
+
+A two-storey village house built in 1968, about 50 m from the church in Villacé (Villamañán, León), which the agent describes as in very good condition. About 350 m² of living space with a bright living room, a separate dining room, a large kitchen, three bedrooms, a full bathroom and a glazed gallery, plus an open attic, a basement and a garage, on a 369 m² plot. Oil-fired heating with radiators in every room; a bar and the church are within 200 m and a paddle tennis court about 450 m away. Asking €85,000, about €243/m².
+
+https://realhunt.co/deal/es-villace-house-85k-1ckw
+
 ### Village house renovated in 2024 with a roof terrace and sierra views in Vélez-Blanco
 
 €89,000 · Vélez-Blanco, Almería · 150 m² · 4 bedrooms · RealHunt score 90 · added 2026-11-14
@@ -175,6 +183,14 @@ https://realhunt.co/deal/es-oria-house-70k-d07q
 A village house in Vélez-Blanco renovated in 2024 and ready to move into, with car access almost to the door. Four double bedrooms, one on the ground floor, a separate kitchen, a living room, a bathroom and a WC. The roof is completely new and the roof terrace looks at the Sierra de la Muela. Asking €89,000, about €593/m².
 
 https://realhunt.co/deal/es-velez-blanco-89k-797484
+
+### Un-modernised Andalusian village house with a roof terrace and old bodega in Salares
+
+€89,000 · Salares, Málaga · 314 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-18
+
+A traditional, un-modernised village house in the white Moorish village of Salares in the mountains of Málaga, sold for restoring. About 314 m² built over several levels: a large living room, five further rooms, a bathroom and a kitchen opening onto a small roof terrace, an attic room with exposed beams and a cane ceiling, and at the lower level old stables and wine cellars with their own entrance that could become guest rooms or a studio. Original beams, tiled floors, wooden shutters and an ornate fireplace are kept, and the agent says most features are in good shape. Free parking by the village entrance; Cómpeta is 15 minutes away by car and the beach about 45 minutes. Asking €89,000, about €283/m².
+
+https://realhunt.co/deal/es-salares-house-89k-wfkd
 
 ### 5-bedroom house with mountain views in Parres
 
@@ -271,6 +287,14 @@ https://realhunt.co/deal/es-terque-79k-93348
 €85,000 for 90 m² and 3 bedrooms in Castalla (Alicante), about €944/m². About 32 km from the coast (straight line). With terrace. Ready to move in: listed as almost new, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-castalla-85k-41639
+
+### Five-bedroom townhouse with a separate guest annex in Archena
+
+€89,000 · Archena, Murcia · 229 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-18
+
+A 229 m² house on a 191 m² plot in Archena, the spa town on the Segura river about 20 km from Murcia, with front and rear façades for light through the house. Five bedrooms, two full bathrooms, a living room with a fireplace, an outdoor terrace and, at the back of the plot, a separate small dwelling for family, guests or letting. The rooms are empty and dated, so plan on updating it to your taste. Asking €89,000, about €389/m².
+
+https://realhunt.co/deal/es-archena-townhouse-89k-68fj
 
 ### 2-bedroom house with pool in Alhama de Granada
 
@@ -503,6 +527,14 @@ https://realhunt.co/deal/es-tabernas-hunting-estate-country-house-pool-200k
 €60,000 for 96 m² and 2 bedrooms in Cieza (Murcia), about €625/m². With terrace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-cieza-60k-59837
+
+### Five-bedroom village house with a courtyard, wine cellar and large outbuildings near the Órbigo river
+
+€74,900 · Seisón de la Vega, León · 120 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-18
+
+A single-storey house built in 1964 in Seisón de la Vega, a village by the Órbigo river between La Bañeza and Hospital de Órbigo (León). Of the 499 m² registered as built, 120 m² is the home (a traditional kitchen, a living and dining room, five bedrooms, two of them doubles, and a shower room) and 379 m² are storage buildings on two floors around an interior courtyard with vehicle access, usable as a garage, workshop or stores. Oil heating, a wine cellar under the house, an artesian well and a septic tank on a 520 m² plot. It needs some renovation; the agent says the roof is in excellent condition. San Cristóbal de la Polantera, with a pharmacy and a school, is three minutes away and Astorga twenty. Asking €74,900, about €624/m².
+
+https://realhunt.co/deal/es-seison-de-la-vega-house-75k-prhl
 
 ### Fully renovated village house in Árchez, Málaga's Moorish village
 

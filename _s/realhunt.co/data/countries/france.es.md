@@ -1,6 +1,6 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 324 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 324 casas es de 123.000 € (1.045 € por m², calculado con las 321 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 18 de diciembre de 2026, RealHunt publica 328 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 328 casas es de 123.000 € (1.039 € por m², calculado con las 325 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 324 |
+| Casas en RealHunt | 328 |
 | Precio de salida mediano | 123.000 € |
-| Precio mediano por m² | 1.045 € (321 casas de superficie conocida) |
+| Precio mediano por m² | 1.039 € (325 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 39.000 € · 227.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 324 casas, de mejor a peor nota
+## Las 328 casas, de mejor a peor nota
 
 ### Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine
 
@@ -177,6 +177,14 @@ Casa adosada lista para entrar a vivir, con suelos de madera originales y escale
 
 https://realhunt.co/es/deal/fr-chabanais-riverside-townhouse-river-views-fireplace-64k
 
+### Casa de pueblo de piedra con chimenea, garaje y jardín en Val-d'Oire-et-Gartempe
+
+81.700 € · Val-d'Oire-et-Gartempe, Haute-Vienne · 262 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-18
+
+Una casa de pueblo independiente de piedra de aproximadamente 262 m² en Val-d'Oire-et-Gartempe (Haute-Vienne), con vigas y una escalera de madera. Planta baja: un recibidor, una cocina, una sala de estar con chimenea, un segundo salón, una cuarto de lavandería y un inodoro; arriba un dormitorio grande, dos dormitorios más comunicados, un cuarto de ducha y un inodoro, y encima el ático convertido en una habitación grande. Calefacción central de fuel, un jardín, y un garaje con su propio ático enfrente de la casa. Precio solicitado 81.700 €, aproximadamente 312 €/m².
+
+https://realhunt.co/es/deal/fr-val-d-oire-et-gartempe-house-82k-sqvw
+
 ### Casa restaurada de 4 dormitorios con jardín y terraza en Le Neufour, Meuse, Lorraine
 
 95.000 € · Le Neufour, Meuse, Lorraine · 150 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-11-28
@@ -233,6 +241,14 @@ Esta casa de ladrillo ofrece 142 m2 de superficie habitable repartidos en 6 habi
 
 https://realhunt.co/es/deal/fr-orbec-brick-house-garage-cellars-88k
 
+### Antigua granja renovada vendida amueblada en 2.370 m² cerca de La Châtre
+
+95.000 € · Saint-Denis-de-Jouhet, Indre · 154 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-18
+
+Una antigua granja al borde de un pequeño caserío en Saint-Denis-de-Jouhet (Indre), sin vecinos cercanos, renovada en una casa de tres a cuatro dormitorios y vendida completamente amueblada. 154 m²: una cocina de planta abierta, salón y comedor que se abren al jardín, un dormitorio, un cuarto de ducha y un WC en la planta baja; dos dormitorios, un segundo cuarto de ducha y una gran sala abierta en la planta superior. 2.370 m² de terreno con una terraza sobre los campos, árboles frutales, un pozo, una zona de barbacoa en ruinas antiguas, una losa para piscina elevada, una caseta de piscina, un gran cobertizo abierto para dos coches y un pequeño edificio que fue una vez cuarto de huéspedes. Internet de fibra, calefacción eléctrica y estufa de leña; el impuesto sobre la propiedad es de aproxi
+
+https://realhunt.co/es/deal/fr-saint-denis-de-jouhet-farmhouse-95k-oylt
+
 ### Casa de campo lista para entrar a vivir con jardín y dependencia en Nouzerines, Creuse
 
 98.000 € · Nouzerines, Creuse · 80 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-27
@@ -240,6 +256,14 @@ https://realhunt.co/es/deal/fr-orbec-brick-house-garage-cellars-88k
 Está lista para entrar a vivir y no necesita obras especiales. Ofrece 80 m² con una sala de estar de 20 m² con estufa de leña, una cocina de 20 m² totalmente equipada, un baño con ducha y aseo, y dos dormitorios en la planta superior. En el exterior hay una parcela, un jardín fácil de mantener, una dependencia y una bodega. La casa está en una pequeña aldea tranquila cerca de Nouzerines, Boussac y La Châtre. Es ideal como segunda residencia o para escapadas de fin de semana. Precio 109.900 €, unos 1.374 €/m².
 
 https://realhunt.co/es/deal/fr-nouzerines-ready-country-house-outbuilding-109k
+
+### Casa adosada de los años 60 con cinco dormitorios y jardín de 612 m² en Villeneuve-sur-Lot
+
+99.900 € · Villeneuve-sur-Lot, Lot-et-Garonne · 240 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-18
+
+Una casa adosada de los años 60 de unos 240 m² a pocos minutos a pie del centro de Villeneuve-sur-Lot (Lot-et-Garonne), en unos 612 m² de terreno. Un amplio vestíbulo de entrada, un salón con una escalera de estilo abierta a una terraza y al jardín, una cocina independiente, un aseo y un dormitorio en la planta baja; cuatro dormitorios más, dos cuartos de baño y un aseo en la planta alta, además de un desván y una bodega. Calefacción por caldera de fuel y ventanas de madera simple acristalamiento: el agente dice que se esperan trabajos de renovación. Precio solicitado €99.900, unos €416/m².
+
+https://realhunt.co/es/deal/fr-villeneuve-sur-lot-townhouse-100k-pr8e
 
 ### Casa espaciosa de 3 dormitorios con jardín y garaje en Collorec, Finisterre, Bretaña
 
@@ -408,6 +432,14 @@ https://realhunt.co/es/deal/fr-le-vigeant-good-condition-house-fireplace-land-82
 Esta casa con encanto de unos 101 m2 tiene elementos de época como baldosas de terracota, suelos de madera maciza y muros de piedra. Dispone de tres dormitorios, dos baños y un aseo independiente, además de una buhardilla que puede usarse como despacho, taller o habitación de invitados. Tiene dos terrazas, entre ellas una terraza en la azotea con vistas despejadas sobre los tejados. La calefacción es eléctrica y aerotérmica, y las tiendas y restaurantes están a poca distancia a pie. Precio 85.000 €, unos 842 €/m².
 
 https://realhunt.co/es/deal/fr-caunes-minervois-period-house-rooftop-terrace-views-85k
+
+### Casa de pueblo con seis dormitorios, chimeneas y patio orientado al sur en Daumazan-sur-Arize
+
+90.000 € · Daumazan-sur-Arize, Ariège · 198 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
+
+Una gran casa de pueblo de 198 m² en el centro de Daumazan-sur-Arize (Ariège), cerca de los comercios. En la planta baja un vestíbulo, una cocina, un comedor que se abre a un patio orientado al sur, un dormitorio con su propio cuarto de ducha y un WC independiente; en la planta superior cinco dormitorios más, cada uno con una chimenea, cuatro de ellos de 25 a 28 m². Un garaje de 23 m², una bodega, un desván alto que podría reformarse, calefacción eléctrica y saneamiento en red. La decoración está anticuada y necesitará actualización. Se pide 90.000 €, aproximadamente 455 €/m².
+
+https://realhunt.co/es/deal/fr-daumazan-sur-arize-house-90k-zopc
 
 ### Casa con jardín, granero y chimenea en Jaulnay, Indre-et-Loire
 

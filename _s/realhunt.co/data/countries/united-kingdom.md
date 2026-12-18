@@ -1,6 +1,6 @@
 # Cheap homes in the United Kingdom: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 9 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 9 homes is €121,000 (€1,505 per m², from the 9 homes with a known size); the cheapest costs €71,664 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026). With 9 homes this is a small sample, so the median for the United Kingdom is a rough guide.
+On 18 December 2026, RealHunt lists 19 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 19 homes is €95,449 (€1,150 per m², from the 19 homes with a known size); the cheapest costs €60,910 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-kingdom · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: htt
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €121,000 |
-| Median price per m² | €1,505 (9 homes with a known size) |
-| Median size | 88 m² |
-| Cheapest and most expensive | €71,664 · €198,400 |
-| Median RealHunt score (70 to 98) | 83 |
+| Homes on RealHunt | 19 |
+| Median asking price | €95,449 |
+| Median price per m² | €1,150 (19 homes with a known size) |
+| Median size | 85 m² |
+| Cheapest and most expensive | €60,910 · €198,400 |
+| Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there. |
 | Yearly property tax | Owners or occupiers pay council tax to the local council, and many councils in England charge second homes a premium of up to 100% from April 2025. |
@@ -48,7 +48,55 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-kingdom
 
-## The 9 homes, best score first
+## The 19 homes, best score first
+
+### Three-bedroom terraced house with an attic room in Shildon
+
+€60,910 · Shildon, County Durham · 128 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-18
+
+A terraced house of about 128 m² on Albert Street in Shildon, County Durham, a short walk from the town centre and sold with no onward chain. An entrance hall, a living room, a dining room and a kitchen on the ground floor; a main bedroom, two more bedrooms and a bathroom upstairs, and stairs to an attic room for storage. A small courtyard at the front and an enclosed yard at the back with a gate to the lane. Bus links to Darlington, Durham and Newcastle; the A689 leads to the A1(M). Asking £50,950 (about €60,910), about €476/m².
+
+https://realhunt.co/deal/gb-shildon-house-61k-5beg
+
+### Two-bedroom terraced house with an enclosed yard at Dean Cottages, Eldon Lane
+
+€65,752 · Eldon Lane, Bishop Auckland, County Durham · 86 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-18
+
+A mid-terrace house of about 86 m² at Dean Cottages in Eldon Lane, about 1.5 miles from Bishop Auckland's town centre, sold with no onward chain. An entrance porch, a living room, a dining room, a kitchen and a bathroom on the ground floor and two double bedrooms upstairs, with fresh paint and laminate floors in the photos. An enclosed yard at the back with a gate to the lane; buses to Darlington, Durham and Newcastle. Asking £55,000 (about €65,752), about €765/m².
+
+https://realhunt.co/deal/gb-bishop-auckland-house-66k-w030
+
+### Two-bedroom terraced house with a large rear yard on Auckland Terrace, Shildon
+
+€71,729 · Shildon, County Durham · 84 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-18
+
+A terraced house of about 84 m² on Auckland Terrace in Shildon, County Durham, a short walk from the town's shops and sold with no onward chain. An entrance hall, a living room and a kitchen on the ground floor; a main bedroom, a second bedroom and a family bathroom upstairs; gas central heating. A large, low-maintenance yard at the back; bus and rail links to Darlington and Durham. Asking £60,000 (about €71,729), about €854/m².
+
+https://realhunt.co/deal/gb-shildon-house-72k-jhkn
+
+### Two-bedroom end-of-terrace house with a fireplace and rear yard in Spennymoor
+
+€71,729 · Spennymoor, County Durham · 82 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-18
+
+An end-of-terrace house of about 82 m² on Edward Street in Spennymoor, County Durham, close to supermarkets, shops, cafés and schools and sold with no onward chain. An entrance hall, a living room with a fireplace, a dining room and a kitchen on the ground floor; a main bedroom, a second bedroom and a bathroom upstairs; gas central heating. Street parking at the front and an enclosed yard at the back with a gate to the lane; the A689 leads to the A1(M). Asking £60,000 (about €71,729), about €875/m².
+
+https://realhunt.co/deal/gb-spennymoor-house-72k-fsb6
+
+### Renovated two-bedroom first-floor flat with a modern kitchen in Greenock
+
+€73,522 · Greenock, Inverclyde · 71 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A first-floor flat of about 71 m² on Murdieston Street in Greenock, comprehensively renovated with contemporary finishes and freshly presented throughout. An entrance hallway, a bright lounge with a fireplace, an upgraded fitted kitchen, two double bedrooms and a modern bathroom, with gas central heating and a garden. Some rooms look out over green space and the hills. Close to local amenities and transport links on the Clyde. Asking £61,500 (about €73,522), about €1,036/m².
+
+https://realhunt.co/deal/gb-greenock-flat-74k-09w5
+
+### Three-bedroom duplex maisonette with views towards Rothesay Bay on the Isle of Bute
+
+€89,661 · Rothesay, Isle of Bute, Argyll and Bute · 87 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A maisonette of about 87 m² over the first and attic floors of a building on Castle Street in Rothesay, the main town of the Isle of Bute, close to the town centre and the ferry terminal. A lounge, a kitchen, three bedrooms and a bathroom, with a shared garden; the agent notes views across the rooftops towards Rothesay Bay. Asking £75,000 (about €89,661), about €1,031/m².
+
+https://realhunt.co/deal/gb-rothesay-duplex-90k-tnl1
 
 ### Two-bedroom house with garden and off-street parking in Wingate, County Durham
 
@@ -74,6 +122,14 @@ This modern terraced house is in good condition and offered with no onward chain
 
 https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 
+### Stone-built two-bedroom terraced house in the village of Cockfield
+
+€83,684 · Cockfield, County Durham · 72 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-18
+
+A traditional stone-built terraced house of about 72 m² on Model Terrace in Cockfield, a quiet semi-rural village in County Durham with a primary school and a shop, a short drive from Barnard Castle and Bishop Auckland, sold with no onward chain. An entrance porch, a living room with a fireplace, a kitchen and a bathroom on the ground floor, two double bedrooms upstairs, electric heating. A walled forecourt at the front and an enclosed yard with a brick-built shed at the back. Asking £70,000 (about €83,684), about €1,162/m².
+
+https://realhunt.co/deal/gb-cockfield-house-84k-qkum
+
 ### 2-bedroom terraced house with a loft in Peterlee
 
 €71,664 · Peterlee, Durham · 88 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
@@ -81,6 +137,14 @@ https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 A two-bedroom terrace house in Peterlee, County Durham, within reach of the town centre, shops and schools, with a larger than average living space, two double bedrooms and a loft. Photos show freshly decorated rooms with new flooring. Asking €71,664, about €814/m².
 
 https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb
+
+### Two-bedroom mid-terrace house with a rear yard close to the centre of Bishop Auckland
+
+€89,661 · Bishop Auckland, County Durham · 78 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-18
+
+A two-bedroom mid-terrace house of about 78 m² on Queens Road in Bishop Auckland, County Durham, a short walk from the town centre and sold with no onward chain. An entrance hall, a living room, a dining room and a kitchen on the ground floor; a main bedroom, a second bedroom and a family bathroom upstairs; gas central heating. Street parking at the front and a low-maintenance yard at the back with a gate to the lane. The A688 leads to the A1(M), with buses and trains to Darlington, Durham and Newcastle. Asking £75,000 (about €89,661), about €1,150/m².
+
+https://realhunt.co/deal/gb-bishop-auckland-house-90k-pf54
 
 ### Furnished two-bedroom house with Moray Firth sea views in the harbour town of Macduff
 
@@ -106,6 +170,14 @@ Asking £172,500 (about €198,400) for a 107 m² traditional end-terrace townho
 
 https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k
 
+### Three-bedroom ground-floor flat with its own front and side gardens in Rothesay
+
+€101,616 · Rothesay, Isle of Bute, Argyll and Bute · 88 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-18
+
+A spacious three-bedroom ground-floor flat of about 88 m² at 25 Roslin Crescent in Rothesay on the Isle of Bute, in a residential area with raised views and good storage, offered at a fixed price. A lounge, a kitchen, three double bedrooms and a shower room, plus front and side gardens for this flat alone. The town centre, the ferry terminal and schools are about ten minutes away on foot, and a park five. Asking £85,000, fixed price (about €101,616), about €1,155/m².
+
+https://realhunt.co/deal/gb-rothesay-flat-102k-hkaa
+
 ### Renovated two-bedroom end terrace with garage in historic Greyabbey, Northern Ireland
 
 €195,400 · Greyabbey, Northern Ireland · 80 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
@@ -113,6 +185,14 @@ https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-1
 Asking £169,950 (about €195,400) for an 80 m² end-terrace house in the heart of historic Greyabbey, comprehensively renovated within the last five years. Downstairs there is a bright open-plan living and dining room, a modern kitchen with integrated appliances and a WC. Upstairs are two double bedrooms, the main one with an en suite, plus a family shower room. A substantial garage and workshop sits behind the house, with street parking in front. It is turnkey and sold as a home or holiday base; it is run as a holiday let at present. Rates £1,299 a year.
 
 https://realhunt.co/deal/uk-greyabbey-renovated-end-terrace-garage-170k
+
+### Two-bedroom cottage with a garage and double driveway in the village of Cockfield
+
+€119,549 · Cockfield, County Durham · 85 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-18
+
+A spacious two-bedroom cottage of about 85 m² on Comer Terrace in Cockfield, a quiet village in County Durham with a shop and a primary school, a short drive from Barnard Castle and Bishop Auckland. An entrance hall, a living room, a dining room, a kitchen and a utility area downstairs; a main bedroom, a second double bedroom and a family bathroom upstairs. A double driveway and a garage at the back for parking and storage, and a low-maintenance yard. Asking £100,000 (about €119,549), about €1,406/m².
+
+https://realhunt.co/deal/gb-cockfield-cottage-120k-0urb
 
 ### Traditional two-bedroom cottage with wood burner and large garden in Whithorn, Galloway
 

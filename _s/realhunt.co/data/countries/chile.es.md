@@ -1,6 +1,6 @@
 # Casas baratas en Chile: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 6 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 6 casas es de 105.455 € (615 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 210.220 €. Con 6 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
+A 18 de diciembre de 2026, RealHunt publica 7 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 7 casas es de 88.463 € (615 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 210.220 €. Con 7 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 105.455 € |
-| Precio mediano por m² | 615 € (6 casas de superficie conocida) |
+| Casas en RealHunt | 7 (muestra pequeña) |
+| Precio de salida mediano | 88.463 € |
+| Precio mediano por m² | 615 € (7 casas de superficie conocida) |
 | Superficie mediana | 160 m² |
 | La más barata y la más cara | 63.980 € · 210.220 € |
-| Nota RealHunt mediana (de 70 a 98) | 89 |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Fecha de estas cifras | 18 de diciembre de 2026 |
 
-## Las 6 casas, de mejor a peor nota
+## Las 7 casas, de mejor a peor nota
 
 ### Casa de madera en el campo con terraza de piscina en 5.000 m² en Valle Quepilcho
 
@@ -58,6 +58,14 @@ https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd
 Una casa espaciosa de dos plantas de aproximadamente 116 m² en una parcela de 136 m² en la zona establecida de Artificio en La Calera, con acceso rápido a Route 5 North. Las fotos muestran un interior totalmente renovado con techos de madera, suelos nuevos y una cocina moderna con barra de desayuno. Se pide €71.292, aproximadamente €615/m².
 
 https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8
+
+### Casa de mampostería de dos plantas renovada con dos baños en Quillota
+
+74.118 € · Quillota, Valparaíso · 102 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
+
+Una casa de dos plantas de mampostería sólida, 102 m² construidos en una parcela de 112 m² en el consolidado barrio Corvi de Quillota (región de Valparaíso), renovada por el propietario. Dos dormitorios, dos baños, una cocina tradicional y un amplio salón comedor, con estacionamiento, un patio completamente cerrado y un jardín delantero. Quillota Mall, un cine, supermercados, escuelas y el hospital provincial están a pocos minutos. El agente señala que las medidas provienen del propietario y serán verificadas en la tasación bancaria. Se pide 81.990.000 pesos chilenos (aproximadamente 74.118 €), aproximadamente 727 €/m².
+
+https://realhunt.co/es/deal/cl-quillota-house-74k-89wm
 
 ### Casa de 3 dormitorios con jardín y vistas al volcán en Pucón, Cautín
 

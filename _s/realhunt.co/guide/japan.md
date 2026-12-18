@@ -36,7 +36,7 @@ Tax on rental income: Rent paid to a non-resident is subject to 20.42% withholdi
 - [€18,770 · Fully renovated 3-bedroom house in Gifu with a brand-new kitchen](https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953) · Akutami, Gifu · score 89 · 69 m² · 3 bed
 - [€19,910 · Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama](https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430) · Inami, Wakayama · score 89 · 70 m² · 2 bed
 
-[All 30 homes in Japan](https://realhunt.co/homes/japan)
+[All 52 homes in Japan](https://realhunt.co/homes/japan)
 
 [Costs, taxes and sources for Japan](https://realhunt.co/costs/japan) · [Buying-cost calculator for Japan](https://realhunt.co/buying-costs/japan) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

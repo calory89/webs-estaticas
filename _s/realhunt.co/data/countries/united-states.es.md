@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 18 de diciembre de 2026, RealHunt publica 179 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 179 casas es de 182.100 € (1.364 € por m², calculado con las 179 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 18 de diciembre de 2026, RealHunt publica 186 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 186 casas es de 163.100 € (1.324 € por m², calculado con las 186 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 179 |
-| Precio de salida mediano | 182.100 € |
-| Precio mediano por m² | 1.364 € (179 casas de superficie conocida) |
-| Superficie mediana | 150 m² |
+| Casas en RealHunt | 186 |
+| Precio de salida mediano | 163.100 € |
+| Precio mediano por m² | 1.324 € (186 casas de superficie conocida) |
+| Superficie mediana | 151 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 179 casas, de mejor a peor nota
+## Las 186 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -250,6 +250,14 @@ Una casa de 1955 de 1.680 pies cuadrados (aproximadamente 156 m²) con 4 dormito
 
 https://realhunt.co/es/deal/us-jackson-house-49k-3jt8
 
+### Casa de 1957 con chimenea de leña y garaje para dos coches en Hibbing
+
+49.514 € · Hibbing, Minnesota · 195 m² · 3 dormitorios · nota RealHunt 92 · añadida el 2026-12-18
+
+Una casa de 1,5 pisos construida en 1957 en Hibbing, en la gama de hierro de Minnesota, con aproximadamente 2,094 sq ft (195 m²) incluyendo un sótano parcialmente terminado, en un lote de 0,14 acres. Una sala de estar de planta principal alrededor de una chimenea de leña, un comedor formal, una cocina con área de desayuno, un dormitorio y un baño completo con bañera y ducha separadas; en la planta superior dos dormitorios grandes, uno con vestidor y otro que se abre a una terraza; un medio baño en el sótano. Un garaje para dos coches independiente. Anticuado en el interior, se adapta a un comprador dispuesto a actualizar con el tiempo. Impuesto sobre la propiedad aproximadamente US$2,352 anuales. Precio solicitado US$53,000 (aproximadamente €49,514), aproximadamente €254/m².
+
+https://realhunt.co/es/deal/us-hibbing-house-50k-xedm
+
 ### Casa adosada de 1915 con cocina actualizada, terraza y sótano en Baltimore
 
 60.180 € · Gilmor Street, Baltimore, Maryland · 167 m² · 2 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
@@ -265,6 +273,14 @@ https://realhunt.co/es/deal/us-baltimore-townhouse-60k-vxmt
 Casa de ladrillo espaciosa de 1960 de 2.055 pies cuadrados (aproximadamente 191 m²) con 3 dormitorios, 2 baños, una oficina, una sala de estar formal y una gran sala de estar en un lote de 0,99 acres en Alexandria, con armarios de cocina actualizados, cuarto de lavandería, un patio con revestimiento de ladrillo, un garaje para dos coches, un cobertizo lateral y almacenamiento. Está lista para restauración. Las fotos muestran una casa de ladrillo larga en un patio amplio. Precio solicitado US$70.000 (aproximadamente €64.809), aproximadamente €339/m².
 
 https://realhunt.co/es/deal/us-alexandria-house-65k-fw5w
+
+### Casa de tres dormitorios lista para entrar a vivir con porche cerrado y jardín vallado en Decatur
+
+37.276 € · Decatur, Illinois · 130 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-18
+
+Una casa grande y bien mantenida de aproximadamente 1,401 sq ft (130 m²) construida alrededor de 1910 en West Grand Avenue en Decatur, Illinois, que el agente describe como lista para entrar a vivir y en muy buen estado. Tres dormitorios grandes (uno en la planta principal), un vestidor u oficina de 6 por 8 pies en la planta superior, un baño completo con bañera de hierro fundido en la planta superior y un medio baño con ducha separada en la planta baja; calefacción y refrigeración de alta eficiencia. Un porche frontal cerrado y un gran jardín trasero completamente vallado con puertas de entrada. La estufa, la lavadora y la secadora se quedan; se vende tal cual. Precio solicitado US$39,900 (aproximadamente €37,276), aproximadamente €287/m².
+
+https://realhunt.co/es/deal/us-decatur-house-37k-e2vg
 
 ### Casa de 4 dormitorios con lote vallado y cerrado y aparcamiento cubierto en Shreveport
 
@@ -394,6 +410,22 @@ Casa adosada de ladrillo al final de la hilera de estilo Federal de 1920 de 1.50
 
 https://realhunt.co/es/deal/us-baltimore-townhouse-46k-or1a
 
+### Casa actualizada de cuatro dormitorios, antiguo dúplex, con dos baños completos en New Castle
+
+55.960 € · New Castle, Pennsylvania · 192 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-18
+
+Un antiguo dúplex de más de 2.000 pies cuadrados (192 m²) construido alrededor de 1920 en New Castle, Pensilvania, ahora utilizado como una gran casa con cuatro dormitorios y dos baños completos. El agente lista revestimiento nuevo, suelos nuevos, pintura fresca, fontanería actualizada, conductos nuevos y cableado actualizado, y lo llama listo para ocupar; un sótano sin acabar proporciona almacenamiento. Impuesto sobre la propiedad aproximadamente US$548 al año. Precio solicitado US$59.900 (aproximadamente €55.960), aproximadamente €291/m².
+
+https://realhunt.co/es/deal/us-new-castle-house-56k-n2lc
+
+### Casa de ladrillo de 1917 de cuatro dormitorios con suelos de madera noble y patio vallado en Williamsport
+
+72.683 € · Williamsport, Pennsylvania · 204 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-18
+
+Una casa de ladrillo de dos pisos construida en 1917 en Williamsport, Pensilvania, con más de 2.200 pies cuadrados (aproximadamente 204 m²) de espacio habitable. Cuatro dormitorios, un baño, suelos de madera noble en gran parte de la casa y un sótano sin acabar completo para almacenamiento. Un porche delantero cubierto y un patio trasero vallado. El agente dice que es habitable ahora, con espacio para actualizaciones cosméticas. Impuesto sobre la propiedad aproximadamente US$1.957 al año. Precio solicitado US$77.800 (aproximadamente €72.683), aproximadamente €356/m².
+
+https://realhunt.co/es/deal/us-williamsport-house-73k-kjve
+
 ### Casa de 3 dormitorios con aire central y patio vallado en Erie
 
 73.845 € · Erie, Pennsylvania · 153 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-13
@@ -450,6 +482,14 @@ Una casa histórica de 2.025 pies cuadrados (unos 188 m²) construida en 1899 en
 
 https://realhunt.co/es/deal/us-bay-city-house-65k-0zep
 
+### Casa de tres dormitorios de 1886 con porches largos y jardín vallado en Pittsburgh
+
+65.303 € · Marshall-Shadeland, Pittsburgh, Pennsylvania · 148 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-18
+
+Una casa de dos pisos construida en 1886 en Brighton Road en el barrio de Marshall-Shadeland de Pittsburgh, con aproximadamente 1,590 sq ft (148 m²). Tres dormitorios, un baño completo, suelos de madera, molduras y puertas originales, una sala de estar espaciosa y una gran cocina comedor. Un porche frontal cubierto largo, un porche trasero cubierto sobre un jardín vallado y un sótano sin terminar con acceso elevado para lavandería y almacenamiento. El agente lo comercializa para inversores, así que espere actualizarlo. Impuesto sobre la propiedad aproximadamente US$580 anuales. Precio solicitado US$69,900 (aproximadamente €65,303), aproximadamente €441/m².
+
+https://realhunt.co/es/deal/us-pittsburgh-house-65k-rgre
+
 ### Casa actualizada de 3 dormitorios con habitación de oficina y garaje grande en Freeport
 
 69.224 € · Freeport, Illinois · 159 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
@@ -489,6 +529,14 @@ https://realhunt.co/es/deal/us-freeport-83k-605154
 116 m² (1.248 pies cuadrados), 3 dormitorios, 2 baños, construida en 1938. Precio: 98.500 $. El anuncio menciona: terraza de madera grande, cocina amplia actualizada, armarios de sobra, baño completo compartido.
 
 https://realhunt.co/es/deal/clairton-85929
+
+### Casa de dos dormitorios de 1920 actualizada con suelos de madera, terraza y garaje en Hibbing
+
+86.883 € · Hibbing, Minnesota · 154 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-12-18
+
+Una casa lista para entrar a vivir construida en 1920 en Hibbing, Minnesota, con aproximadamente 1,656 sq ft (154 m²), renovada durante el año pasado. Suelos de madera en toda la sala de estar, comedor y cocina de la planta principal, un baño actualizado y una entrada trasera; en la planta superior dos dormitorios con moqueta nueva y pintura fresca. Una terraza sobre el jardín trasero y un garaje de un solo espacio en un lote de 25 por 125 pies. El tejado tiene aproximadamente siete años y el calentador de agua es más nuevo. Impuesto sobre la propiedad aproximadamente US$972 anuales. Precio solicitado US$93,000 (aproximadamente €86,883), aproximadamente €564/m².
+
+https://realhunt.co/es/deal/us-hibbing-house-87k-plm6
 
 ### Casa de 3 dormitorios actualizada con garaje y terraza en Oelwein, Iowa
 
@@ -593,6 +641,14 @@ https://realhunt.co/es/deal/us-elmira-house-83k-pcjr
 Construida en 2008: cabaña de dos dormitorios y unos 104 m² con paredes de pino, salón-comedor abierto y cocina equipada, en terreno abierto a minutos del río North Fork, Bryant Creek y el bosque nacional Mark Twain. Para vivir todo el año o para escapadas. Unos 84.500 €.
 
 https://realhunt.co/es/deal/us-dora-84k-329130
+
+### Casa de 1913 de cuatro dormitorios con carpintería original, balcón y gran porche cerca de Millikin University
+
+130.792 € · Decatur, Illinois · 264 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-18
+
+Una casa de aproximadamente 2,845 sq ft (264 m²) construida en 1913 a corta distancia a pie de Millikin University en Decatur, Illinois. Techos altos, carpintería original, una escalera doble, una gran sala de estar y comedor con ventana saliente, una chimenea decorativa y armarios empotrados, una cocina comedor, una lavandería, un baño completo y una habitación que podría ser un quinto dormitorio en la planta principal; en la planta superior cuatro dormitorios con suelos de madera, un segundo baño y un balcón que sale del dormitorio principal. Revestimiento más nuevo y ventanas de reemplazo y un gran porche frontal cubierto. Impuesto sobre la propiedad aproximadamente US$3,369 anuales. Precio solicitado US$140,000 (aproximadamente €130,792), aproximadamente €495/m².
+
+https://realhunt.co/es/deal/us-decatur-house-131k-dg4f
 
 ### Casa actualizada de cuatro dormitorios con cocina nueva en La Crosse, Wisconsin
 

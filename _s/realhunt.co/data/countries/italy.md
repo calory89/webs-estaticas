@@ -1,6 +1,6 @@
 # Cheap homes in Italy: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 114 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 114 homes is €100,000 (€1,150 per m², from the 96 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 18 December 2026, RealHunt lists 117 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 117 homes is €99,000 (€1,138 per m², from the 99 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/italy · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 114 |
-| Median asking price | €100,000 |
-| Median price per m² | €1,150 (96 homes with a known size) |
-| Median size | 86 m² |
+| Homes on RealHunt | 117 |
+| Median asking price | €99,000 |
+| Median price per m² | €1,138 (99 homes with a known size) |
+| Median size | 87 m² |
 | Cheapest and most expensive | €12,000 · €220,000 |
 | Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 4–15% of the price (as of 2026) |
@@ -43,7 +43,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/italy
 
-## The 114 homes, best score first
+## The 117 homes, best score first
 
 ### Four-level village house with sea and mountain views in Sangineto, Calabria
 
@@ -157,6 +157,14 @@ This move-in ready townhouse is in good condition and can be lived in immediatel
 
 https://realhunt.co/deal/it-alanno-ready-townhouse-balconies-cellar-village-59k
 
+### Four-bedroom village house with a 570 m² garden in Castel di Ieri
+
+€70,000 · Castel di Ieri, L'Aquila · 193 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-18
+
+Part of a house on two floors in Castel di Ieri, a small mountain village in Abruzzo (L'Aquila), about 100 m from the grocery shop, a restaurant and the village's two cafés. Ground floor: a kitchen with a fireplace, a living room, a bedroom and a toilet; first floor: three bedrooms, a bathroom and two balconies. Listed in good condition, with oil central heating and original features in a traditional layout, plus a private garden of about 570 m². Asking €70,000, about €363/m².
+
+https://realhunt.co/deal/it-castel-di-ieri-house-70k-ne83
+
 ### Detached house with private garden and countryside views in Torrita di Siena, Tuscany
 
 €89,000 · Torrita di Siena, Tuscany · 188 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-28
@@ -213,6 +221,14 @@ A two-storey end house of about 97 m² just below the hilltop medieval village o
 
 https://realhunt.co/deal/it-giano-dell-umbria-village-house-garden-view-55k
 
+### 1930 stone house with a panoramic terrace over the Apennines in Vico Pancellorum
+
+€69,000 · Vico Pancellorum, Bagni di Lucca, Lucca · 254 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-18
+
+A semi-detached 1930 house in Vico Pancellorum, a hamlet above Bagni di Lucca reached on foot through the village lanes, sold furnished by its owner. About 254 m² facing south-west: four bedrooms, two bathrooms, a multi-purpose room, a cellar, a boiler room and an attic, plus an 18 m² terrace with views over the Tuscan Apennines. Period floors, stone walls, original staircases, an old fireplace and a terracotta laundry basin are kept; oil central heating. The owner says it needs some renovation but can be lived in straight away. The village has a restaurant; Lucca is about 45 minutes away by car. Asking €69,000, about €272/m².
+
+https://realhunt.co/deal/it-vico-pancellorum-house-69k-gs5o
+
 ### 3-bedroom stone house with Lake Como views
 
 €89,000 · Plesio, Menaggio, Lake Como, Italy · 160 m² · 3 bedrooms · RealHunt score 86 · added 2026-09-24
@@ -252,6 +268,14 @@ https://realhunt.co/deal/Dc8TyIDkexU
 A restored stone home in Bomba, in the province of Chieti, Abruzzo, with two panoramic terraces and a lake nearby. Asking €59,000.
 
 https://realhunt.co/deal/DdOGB56ABXI
+
+### Three-storey village house with a terrace, balconies and a large garage in Murazzano
+
+€80,000 · Murazzano, Cuneo · 226 m² · 7 bedrooms · RealHunt score 85 · added 2026-12-18
+
+A semi-detached house over three floors a few steps from the main square of Murazzano, a hilltop village in the Alta Langa (Cuneo). Ground floor: a living room, a kitchen and a pantry leading to a large garage at the back; first floor: a second kitchen, a bathroom, three bedrooms (one with a balcony) and a terrace; top floor: four more rooms and a balcony over the village roofs. Gas central heating and a fireplace. The agent says it is structurally sound but needs some updating; its size would suit a small B&B. Asking €80,000, about €354/m².
+
+https://realhunt.co/deal/it-murazzano-house-80k-o9au
 
 ### Renovated detached house with large land and garden in Carpasio, Imperia
 

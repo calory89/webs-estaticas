@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 8 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 8 homes is €73,500 (€539 per m², from the 8 homes with a known size); the cheapest costs €46,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 8 homes this is a small sample, so the median for Romania is a rough guide.
+On 18 December 2026, RealHunt lists 9 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 9 homes is €72,000 (€480 per m², from the 9 homes with a known size); the cheapest costs €43,500 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 9 homes this is a small sample, so the median for Romania is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 8 (small sample) |
-| Median asking price | €73,500 |
-| Median price per m² | €539 (8 homes with a known size) |
-| Median size | 175 m² |
-| Cheapest and most expensive | €46,000 · €164,900 |
-| Median RealHunt score (70 to 98) | 93 |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €72,000 |
+| Median price per m² | €480 (9 homes with a known size) |
+| Median size | 165 m² |
+| Cheapest and most expensive | €43,500 · €164,900 |
+| Median RealHunt score (70 to 98) | 91 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
 | Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before. |
@@ -34,7 +34,7 @@ Sources:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## The 8 homes, best score first
+## The 9 homes, best score first
 
 ### House in good condition with a 2,000 m² plot in Terebești
 
@@ -91,6 +91,14 @@ https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k
 The house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and double-glazed windows. The ground floor has a living room, kitchen, bedroom, bathroom, dressing room and stairwell, while the upper floor has 2 bedrooms, an office, a bathroom and a balcony, giving 175 m2 of living space with large, bright rooms. The kitchen is furnished and/or equipped. Heating comes from radiators on a gas-fired central heating system, and the structure is reinforced concrete with AAC block walls, plastered, thermally insulated and roofed with tiles. Extras include a 24 m2 garage and a 13 m2 covered terrace. Access is easy via Chitila or Dragomirești using the A0 and/or A1. Asking €137,000, about €783/m².
 
 https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k
+
+### Village house with a basement, outbuildings and a 2,200 m² plot in Teleac
+
+€43,500 · Teleac, Mureș · 112 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-18
+
+A detached house of about 112 m² in the village of Teleac in Mureș County, Transylvania, 29 km from Târgu Mureș and 9 km from the national road. Three rooms, two hallways, a kitchen, a bathroom, a pantry and a terrace, plus two more rooms in the basement. The 2,200 m² plot has several outbuildings and views over green hills; the rooms are tidy, with parquet floors. Asking €43,500, about €388/m².
+
+https://realhunt.co/deal/ro-teleac-house-44k-fxgv
 
 ### Spacious 5-bedroom house with terraces and garden in Pădureni, Timiș
 
