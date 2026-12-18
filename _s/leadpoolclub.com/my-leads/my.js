@@ -1,7 +1,6 @@
 // LeadPool Club company panel (/my-leads/): batches received, status per lead, alerts, earnings, templates,
 // Brevo webhook, suppression list and CSV with tracking links. 5-dec-2026. EN / ES.
-import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=2';
-import { studio } from '/my-leads/studio.js?v=3';
+import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=3';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
@@ -26,7 +25,11 @@ function tabs() {
 async function guard(fn) {
   body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
   try { await fn(); } catch (e) {
-    body.innerHTML = `<div class="card"><p class="errmsg">${esc(/not allowed/.test(e.message) ? t('Your account is not linked to an approved company yet.', 'Tu cuenta aún no está vinculada a una empresa aprobada.') : e.message)}</p><a class="btn" href="/dashboard">${t('Go to my dashboard', 'Ir a mi panel')}</a></div>`;
+    const netErr = /fetch|network|abort|load failed/i.test(e.message || '');
+    if (window.LPT) window.LPT.log('view', (S && S.tab ? S.tab + ': ' : '') + (e.message || e));
+    body.innerHTML = `<div class="card"><p class="errmsg">${esc(/not allowed/.test(e.message) ? t('Your account is not linked to an approved company yet.', 'Tu cuenta aún no está vinculada a una empresa aprobada.') : netErr ? t('Could not reach the server. Check your connection and try again.', 'No se pudo conectar con el servidor. Revisa la conexión y vuelve a intentarlo.') : e.message)}</p><p class="row"><button class="btn" type="button" id="gretry">${t('Try again', 'Reintentar')}</button><a class="btn" href="/dashboard">${t('Go to my dashboard', 'Ir a mi panel')}</a><button class="btn" type="button" id="gdiag">${t('Diagnostics', 'Diagnóstico')}</button></p></div>`;
+    const gr = $('#gretry'); if (gr) gr.onclick = () => guard(fn);
+    const gd = $('#gdiag'); if (gd) gd.onclick = () => window.LPT && window.LPT.open();
   }
 }
 
@@ -222,6 +225,7 @@ async function send() {
      ${hook ? `<p><code>${esc(hook)}</code></p><button class="btn sm" data-copy="${esc(hook)}">${t('Copy URL', 'Copiar URL')}</button>` : `<p class="mut">${t('Only the company owner or admin sees this URL.', 'Solo el dueño o admin de la empresa ve esta URL.')}</p>`}
      <p class="mut" style="margin-top:10px">${t('Without Brevo: in the CSV each lead has its own links (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + your URL). Use them as merge fields in any tool.', 'Sin Brevo: en el CSV cada lead lleva sus enlaces (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + tu URL). Úsalos como campos en cualquier herramienta.')}</p></div>
    <div id="studio"></div>`;
+  const { studio } = await import('/my-leads/studio.js?v=4');
   await studio($('#studio'), (b.batches[0] || {}).batch_id);
 }
 
@@ -390,6 +394,8 @@ async function help() {
   const draw = () => { const q = ($('#hq').value || '').toLowerCase().trim(), L = HELP.filter(([a, b]) => !q || (a + ' ' + b).toLowerCase().includes(q));
     $('#hl').innerHTML = L.length ? L.map(([a, b]) => `<details class="lpx-scr"${q ? ' open' : ''}><summary>${esc(a)}</summary><p style="margin:8px 0 0">${esc(b)}</p></details>`).join('') : `<p class="mut">${t('Nothing found. Write to partners@leadpoolclub.com.', 'No se encontró nada. Escribe a partners@leadpoolclub.com.')}</p>`; };
   $('#hq').oninput = draw; draw(); $('#hq').focus();
+  body.insertAdjacentHTML('beforeend', `<div class="card"><h2>${t('Diagnostics and backup', 'Diagnóstico y copia')}</h2><p class="mut">${t('If something looks slow or broken, open the diagnostics panel: it runs a self-test and lets you copy a report with no personal data. You can also back up your filters, quick notes and reminders to move them to another computer. Shortcut: Ctrl+Shift+D.', 'Si algo va lento o falla, abre el panel de diagnóstico: hace una autoprueba y te deja copiar un informe sin datos personales. También puedes hacer una copia de tus filtros, notas rápidas y recordatorios para pasarlos a otro ordenador. Atajo: Ctrl+Shift+D.')}</p><p class="row"><button class="btn" type="button" id="hdiag">${t('Open diagnostics', 'Abrir diagnóstico')}</button></p></div>`);
+  const hd = $('#hdiag'); if (hd) hd.onclick = () => window.LPT && window.LPT.open();
   const oc = document.createElement('div'); oc.className = 'card'; const paintOff = () => { oc.innerHTML = `<h2>${t('Read without connection', 'Leer sin conexión')}</h2><p>${t('Keep a read-only copy of the last batch you opened on this device, for trips or bad coverage. It is stored only in this browser. Do not turn it on in a shared computer.', 'Guarda en este dispositivo una copia de solo lectura de la última tanda que abriste, para viajes o mala cobertura. Solo se guarda en este navegador. No lo actives en un ordenador compartido.')}</p><button class="btn" type="button" id="offb">${offOn() ? t('Turn off and remove the copy', 'Desactivar y quitar la copia') : t('Turn on', 'Activar')}</button>`; oc.querySelector('#offb').onclick = () => { offToggle(); paintOff(); }; }; paintOff(); body.appendChild(oc);
   const team = await rpc('lp_my_team').catch(() => []); const reg = 'https://leadpoolclub.com/auth?mode=register&next=%2Fmy-leads%2F';
   const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Your team', 'Tu equipo')}</h2>${(team || []).length ? `<ul style="margin:0 0 10px;padding-left:20px">${team.map((m) => `<li>${esc(m.name)}${m.me ? ' (' + t('you', 'tú') + ')' : ''}</li>`).join('')}</ul>` : ''}

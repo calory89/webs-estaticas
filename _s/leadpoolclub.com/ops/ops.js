@@ -1,6 +1,6 @@
 // LeadPool Club admin console (/ops/). 5-dec-2026. Only admin emails (lp_is_admin) get data; everything else errors.
 // 7-dec-2026: English and Spanish (button in the top bar, saved in localStorage lp-lang, shared with /my-leads/).
-import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=2';
+import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=3';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
@@ -20,7 +20,13 @@ function tabs() {
 }
 async function guard(fn) {
   body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
-  try { await fn(); } catch (e) { body.innerHTML = `<div class="card"><p class="errmsg">${esc(e.message)}</p><p class="mut">${t('This console is only for LeadPool admins.', 'Esta consola es solo para administradores de LeadPool.')}</p></div>`; }
+  try { await fn(); } catch (e) {
+    const netErr = /fetch|network|abort|load failed/i.test(e.message || '');
+    if (window.LPT) window.LPT.log('view', S.tab + ': ' + (e.message || e));
+    body.innerHTML = `<div class="card"><p class="errmsg">${esc(netErr ? t('Could not reach the server. Check your connection and try again.', 'No se pudo conectar con el servidor. Revisa la conexión y vuelve a intentarlo.') : e.message)}</p>${netErr ? '' : `<p class="mut">${t('This console is only for LeadPool admins.', 'Esta consola es solo para administradores de LeadPool.')}</p>`}<p class="row"><button class="btn" type="button" id="gretry">${t('Try again', 'Reintentar')}</button><button class="btn" type="button" id="gdiag">${t('Diagnostics', 'Diagnóstico')}</button></p></div>`;
+    const gr = $('#gretry'); if (gr) gr.onclick = () => guard(fn);
+    const gd = $('#gdiag'); if (gd) gd.onclick = () => window.LPT && window.LPT.open();
+  }
 }
 const audit = (action, target, detail) => rpc('lp_admin_log', { p_action: action, p_target: String(target || ''), p_detail: detail || null }).catch(() => null);
 const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
@@ -301,6 +307,8 @@ async function settings() {
     for (const [f, a] of L) { const t0 = performance.now(); try { const r = await rpc(f, a); out.push({ [t('Function', 'Función')]: f, [t('Result', 'Resultado')]: r == null ? t('answers, but not as admin', 'responde, pero no como admin') : 'OK', ms: Math.round(performance.now() - t0) }); } catch (e) { out.push({ [t('Function', 'Función')]: f, [t('Result', 'Resultado')]: t('Error: ', 'Error: ') + e.message, ms: Math.round(performance.now() - t0) }); } }
     $('#rpcr').innerHTML = table(out); audit('rpc_check', 'settings', { ok: out.filter((x) => x[t('Result', 'Resultado')] === 'OK').length, total: out.length });
   };
+  body.insertAdjacentHTML('beforeend', `<div class="card"><h2>${t('System health', 'Estado del sistema')}</h2><p class="mut">${t('Self-test of the API, request times, errors on this device, table sizes and settings backup. Shortcut: Ctrl+Shift+D.', 'Autoprueba de la API, tiempos de respuesta, errores en este dispositivo, tamaño de las tablas y copia de ajustes. Atajo: Ctrl+Shift+D.')}</p><p class="row"><button class="btn" type="button" id="sdiag">${t('Open diagnostics', 'Abrir diagnóstico')}</button></p></div>`);
+  const sd = $('#sdiag'); if (sd) sd.onclick = () => window.LPT && window.LPT.open();
 }
 
 // tanda 20 (14-dic-2026): Today view with what is urgent, week against week, saturation per lead and a batch simulator (read only).

@@ -2,7 +2,7 @@
 // Templates per buyer language with variables and a preview filled with a real lead of the batch,
 // spam and tone checks (no promised returns, no false scarcity), saved quick replies.
 // Everything is saved in this browser. Nothing is sent from here: "Open in my email" opens the company's own mail app.
-import { $, esc, rpc, links } from '/lp-sb.js?v=2';
+import { $, esc, rpc, links } from '/lp-sb.js?v=3';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
