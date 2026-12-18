@@ -1,6 +1,6 @@
 # RealHunt open data
 
-Updated 2026-12-17. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Photos belong to the original listings and are not part of these files.
+Updated 2026-12-18. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Photos belong to the original listings and are not part of these files.
 Suggested credit: "Source: RealHunt (realhunt.co), CC BY 4.0", with a link to the page or file you used.
 Rules, taxes and costs are general information, not legal or tax advice. Description of every file for programs: https://realhunt.co/openapi.json
 

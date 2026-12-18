@@ -1,6 +1,6 @@
 Title: Houses for sale in Tunisia (13, from €25,159) · RealHunt
 URL: https://realhunt.co/homes/tunisia
-Updated: 2026-12-17
+Updated: 2026-12-18
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Tunisia
@@ -149,4 +149,4 @@ These listings come from green-acres.fr (7), tn.green-acres.com (6). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Tunisia](https://realhunt.co/sitemap/tunisia)
 
 ---
-Source: https://realhunt.co/homes/tunisia (RealHunt, 2026-12-17). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/tunisia (RealHunt, 2026-12-18). Licence CC BY 4.0: quote it with a link to the page.

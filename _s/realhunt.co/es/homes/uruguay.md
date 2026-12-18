@@ -1,6 +1,6 @@
 Título: Casas en venta en Uruguay (15, desde 23.489 €) · RealHunt
 URL: https://realhunt.co/es/homes/uruguay
-Actualizado: 2026-12-17
+Actualizado: 2026-12-18
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Uruguay
@@ -178,4 +178,4 @@ Estos anuncios proceden de infocasas.com.uy (9), green-acres.fr (4), green-acres
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Uruguay](https://realhunt.co/es/sitemap/uruguay)
 
 ---
-Fuente: https://realhunt.co/es/homes/uruguay (RealHunt, 2026-12-17). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/uruguay (RealHunt, 2026-12-18). Licencia CC BY 4.0: se puede citar con un enlace a la página.

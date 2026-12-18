@@ -1161,7 +1161,7 @@
  "json_ld": {
   "notes": {
    "pages with JSON-LD changed": 8563,
-   "RealEstateListing: availability left out (advert not confirmed)": 900,
+   "RealEstateListing: availability left out (advert not confirmed)": 906,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1222,7 +1222,7 @@
    "places": {
     "pages": 1343,
     "twins": 1343,
-    "words": 1215044,
+    "words": 1215063,
     "english": 0,
     "spanish_pct": 100
    },

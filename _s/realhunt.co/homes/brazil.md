@@ -1,6 +1,6 @@
 Title: Houses for sale in Brazil (20, from €16,139) · RealHunt
 URL: https://realhunt.co/homes/brazil
-Updated: 2026-12-17
+Updated: 2026-12-18
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Brazil
@@ -186,4 +186,4 @@ These listings come from green-acres.fr (10), green-acres.es (8), br.green-acres
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Brazil](https://realhunt.co/sitemap/brazil)
 
 ---
-Source: https://realhunt.co/homes/brazil (RealHunt, 2026-12-17). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/brazil (RealHunt, 2026-12-18). Licence CC BY 4.0: quote it with a link to the page.

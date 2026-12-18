@@ -3,12 +3,10 @@ https://realhunt.co/embed
 https://realhunt.co/es/editorial-policy
 https://realhunt.co/es/embed
 https://realhunt.co/es/for-ai
-https://realhunt.co/es/homes
 https://realhunt.co/es/how-we-check-homes
 https://realhunt.co/es/how-we-make-money
 https://realhunt.co/es/method
 https://realhunt.co/es/press
-https://realhunt.co/es/regions
 https://realhunt.co/es/research
 https://realhunt.co/es/research/best-scored-regions
 https://realhunt.co/es/research/buying-costs-by-country
@@ -30,12 +28,10 @@ https://realhunt.co/es/research/years-of-salary
 https://realhunt.co/es/what-we-never-do
 https://realhunt.co/es/what-we-reject
 https://realhunt.co/for-ai
-https://realhunt.co/homes
 https://realhunt.co/how-we-check-homes
 https://realhunt.co/how-we-make-money
 https://realhunt.co/method
 https://realhunt.co/press
-https://realhunt.co/regions
 https://realhunt.co/research
 https://realhunt.co/research/best-scored-regions
 https://realhunt.co/research/buying-costs-by-country

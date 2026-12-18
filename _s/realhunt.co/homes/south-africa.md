@@ -1,6 +1,6 @@
 Title: Houses for sale in South Africa (60, from €21,997)
 URL: https://realhunt.co/homes/south-africa
-Updated: 2026-12-17
+Updated: 2026-12-18
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in South Africa
@@ -263,4 +263,4 @@ These listings come from green-acres.fr (39), green-acres.es (16), za.green-acre
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in South Africa](https://realhunt.co/sitemap/south-africa)
 
 ---
-Source: https://realhunt.co/homes/south-africa (RealHunt, 2026-12-17). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/south-africa (RealHunt, 2026-12-18). Licence CC BY 4.0: quote it with a link to the page.

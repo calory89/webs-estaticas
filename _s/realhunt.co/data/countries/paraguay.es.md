@@ -1,8 +1,8 @@
 # Casas baratas en Paraguay: datos clave y todas las casas de RealHunt
 
-A 17 de diciembre de 2026, RealHunt publica 3 casas en venta en Paraguay, revisadas una a una por una persona. En Paraguay, el precio de salida mediano de esas 3 casas es de 80.264 € (464 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 49.618 € y la más cara, 87.562 €. Con 3 casas la muestra es pequeña, así que la mediana de Paraguay es solo orientativa.
+A 18 de diciembre de 2026, RealHunt publica 3 casas en venta en Paraguay, revisadas una a una por una persona. En Paraguay, el precio de salida mediano de esas 3 casas es de 80.264 € (464 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 49.618 € y la más cara, 87.562 €. Con 3 casas la muestra es pequeña, así que la mediana de Paraguay es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/paraguay · Actualizado el 17 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/paraguay · Actualizado el 18 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/paraguay.json · PDF: https://realhunt.co/data/countries/paraguay.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/paraguay.json · PDF: https
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 49.618 € · 87.562 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
-| Fecha de estas cifras | 17 de diciembre de 2026 |
+| Fecha de estas cifras | 18 de diciembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 

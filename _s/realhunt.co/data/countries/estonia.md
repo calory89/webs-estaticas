@@ -1,8 +1,8 @@
 # Cheap homes in Estonia: key facts and every home on RealHunt
 
-On 17 December 2026, RealHunt lists 17 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 17 homes is €75,000 (€401 per m², from the 17 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
+On 18 December 2026, RealHunt lists 17 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 17 homes is €75,000 (€401 per m², from the 17 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/estonia · Updated 17 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/estonia · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://re
 | Taxes and fees to buy | 0.5–1.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted. |
 | Yearly property tax | Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home. |
-| Date of these figures | 17 December 2026 |
+| Date of these figures | 18 December 2026 |
 
 ## Costs and taxes
 
