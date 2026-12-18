@@ -986,11 +986,13 @@ export function staticFile(u, res) {
   // Mejora 310 (19-dic): the data files the programmatic pages fetch (/data/pseo/*.json) are read by the app,
   // and by crawlers that render the page, but are not pages themselves: they stay out of search results.
   const data = u.pathname.startsWith('/data/');
-  if (res.status !== 200 || (!data && !DAY_FILES.test(u.pathname))) return res;
+  // A "304, not changed" answer carries the same headers: Cloudflare's own copy of an icon is refreshed with a
+  // 304 for as long as the file does not change, and without this it kept the old "max-age=0" for ever.
+  if ((res.status !== 200 && res.status !== 304) || (!data && !DAY_FILES.test(u.pathname))) return res;
   const h = new Headers(res.headers);
   if (data) h.set('x-robots-tag', 'noindex');
   else h.set('cache-control', 'public, max-age=86400, stale-while-revalidate=604800');
-  return new Response(res.body, { status: 200, headers: h });
+  return new Response(res.status === 304 ? null : res.body, { status: res.status, headers: h });
 }
 
 // Mejora 302 (19-dic): a short fingerprint of what a page is made of, sent as its ETag.
@@ -1144,6 +1146,9 @@ export async function render(req, res, u, env, ctx) {
   // had accepted analytics got no enforced policy at all): no plugins (<object>, <embed>), no <base> tag
   // pointing links and scripts at another site, and no framing by other sites (the modern form of
   // X-Frame-Options; the embeddable widgets under /embed/ stay frameable).
+  // Checked live on 19-dic: the analytics layer in front of this site replaces this header with a policy of its
+  // own, for every visitor. The first two rules are therefore also written in the page (a meta tag in
+  // index.html), and X-Frame-Options, which does arrive, covers the third.
   const always = "object-src 'none'; base-uri 'self'" + (u.pathname.startsWith('/embed/') ? '' : "; frame-ancestors 'self'");
   if (!/(?:^|;\s*)jm_consent=all(?:;|$)/.test(req.headers.get('cookie') || '')) {
     h.set('content-security-policy', "script-src 'unsafe-inline' " + ORIGIN + '/assets/ ' + ORIGIN + '/sw.js ' + ORIGIN + '/cdn-cgi/scripts/ ' + ORIGIN + "/cdn-cgi/challenge-platform/ https://static.cloudflareinsights.com https://js.stripe.com; worker-src 'self' blob:; " + always);
@@ -1158,6 +1163,9 @@ export async function render(req, res, u, env, ctx) {
   // file's own ETag no longer described it; every visit and every crawl then downloaded the whole page even
   // when nothing had changed. The fingerprint covers everything this function writes into the page, so a
   // browser or a crawler that already has this exact page gets "304 Not Modified" and no body.
+  // Checked live on 19-dic: the analytics layer in front of this site (it adds Google Analytics to every Equinox
+  // site and sets x-eq-analytics; it is not in this repository) rewrites every page and removes the ETag, so no
+  // visitor receives it yet. It starts working by itself the day that layer keeps the header.
   if (status === 200) {
     const tag = 'W/"' + await fingerprint([HTML_V, html, headExtra, preHtml || body, page.t, page.d, url, robots, ogType, image, lang, deferApp ? '1' : '0']) + '"';
     h.set('etag', tag);
