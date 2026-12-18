@@ -484,7 +484,7 @@ https://realhunt.co/es/deal/us-bay-city-house-65k-0zep
 
 ### Casa de tres dormitorios de 1886 con porches largos y jardín vallado en Pittsburgh
 
-65.303 € · Marshall-Shadeland, Pittsburgh, Pennsylvania · 148 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-18
+65.303 € · Pittsburgh, Pennsylvania · 148 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-18
 
 Una casa de dos pisos construida en 1886 en Brighton Road en el barrio de Marshall-Shadeland de Pittsburgh, con aproximadamente 1,590 sq ft (148 m²). Tres dormitorios, un baño completo, suelos de madera, molduras y puertas originales, una sala de estar espaciosa y una gran cocina comedor. Un porche frontal cubierto largo, un porche trasero cubierto sobre un jardín vallado y un sótano sin terminar con acceso elevado para lavandería y almacenamiento. El agente lo comercializa para inversores, así que espere actualizarlo. Impuesto sobre la propiedad aproximadamente US$580 anuales. Precio solicitado US$69,900 (aproximadamente €65,303), aproximadamente €441/m².
 

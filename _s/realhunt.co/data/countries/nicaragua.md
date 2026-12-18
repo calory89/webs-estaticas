@@ -37,7 +37,7 @@ https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6
 
 ### Four-bedroom house with a covered terrace and garden in a gated community off the Masaya Highway
 
-€130,699 · Carretera a Masaya, Managua · 156 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-18
+€130,699 · Managua · 156 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-18
 
 A single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua. Four bedrooms, two family bathrooms, two living and dining areas, an entrance porch and a separate kitchen, plus a staff bedroom with its own bathroom and a separate laundry and drying area. A front garden, a big back patio with a covered terrace, and private parking. Asking US$139,900 (about €130,699), about €838/m².
 

@@ -319,7 +319,7 @@ https://realhunt.co/deal/ca-cloridorme-ouest-century-old-house-river-views-218k
 
 ### Two-bedroom lakeside cottage on Lac des Baies, five minutes from Témiscaming
 
-€95,451 · Lac des Baies, Témiscaming, Quebec · 113 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-18
+€95,451 · Témiscaming, Quebec · 113 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-18
 
 A two-bedroom cottage of about 113 m² on the shore of Lac des Baies, five minutes from Témiscaming in western Quebec, on a wooded lot of about 2,260 m². The photos show a white kitchen with an island and large windows towards the lake. The broker says work is required and sells it as a cottage, a renovation project or an investment; it is available right away, and the contents of the house and sheds are included (the dock is not). Asking C$147,500 (about €95,451), about €845/m².
 
@@ -343,7 +343,7 @@ https://realhunt.co/deal/ca-mont-joli-bungalow-113k-d5ii
 
 ### Updated three-bedroom house with a covered porch and 9-foot ceilings in Winnipeg's North End
 
-€116,418 · North End, Winnipeg, Manitoba · 106 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-18
+€116,418 · Winnipeg, Manitoba · 106 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-18
 
 A family house of about 106 m² at 902 Alfred Avenue in Winnipeg's North End. A covered front porch with a white railing, an open-plan ground floor with 9-foot ceilings and vinyl plank floors, a kitchen with maple cabinets behind a half wall, two bedrooms with ceiling fans and a four-piece bathroom; upstairs one open room for a main bedroom with a sitting area, and a back foyer for laundry. Recent updates include new countertops, sink and faucet, attic insulation, parging and paint; the water heater dates from 2019 and the shingles from 2015. Asking C$179,900 (about €116,418), about €1,098/m².
 

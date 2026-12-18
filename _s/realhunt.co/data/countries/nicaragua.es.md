@@ -37,7 +37,7 @@ https://realhunt.co/es/deal/ni-san-rafael-del-sur-house-76k-sjr6
 
 ### Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera Masaya
 
-130.699 € · Carretera a Masaya, Managua · 156 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
+130.699 € · Managua · 156 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
 
 Una casa de una planta de 156 m² en un lote de 300 m² en una comunidad residencial privada en el kilómetro 17 de la Carretera Masaya fuera de Managua. Cuatro dormitorios, dos baños familiares, dos zonas de sala de estar y comedor, un porche de entrada y una cocina separada, más un dormitorio de personal con su propio baño y una zona separada de lavandería y secado. Un jardín delantero, un gran patio trasero con terraza cubierta y aparcamiento privado. Se pide US$139,900 (aproximadamente 130,699 €), aproximadamente 838 €/m².
 

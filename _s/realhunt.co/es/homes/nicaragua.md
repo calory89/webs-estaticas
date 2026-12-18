@@ -37,7 +37,7 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 
 - [Nota 9271.063 €Casa de esquina con 3 dormitorios, porche y dos apartamentos extra cerca de UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 dorm. · 418 €/m² · 15 días en RealHuntUna casa de esquina de 170 m² en aproximadamente 169 m² de terreno, a 3 minutos de la universidad UPOLI en Managua.](https://realhunt.co/es/deal/ni-laureano-mairena-house-71k-32cb)
 - [Nota 9176.011 €Casa de 2 dormitorios con terrazas delanteras y traseras y garajeSan Rafael del Sur, Managua190 m² · 2 dorm. · 400 €/m² · 15 días en RealHuntUna casa independiente en aproximadamente 497 m² de terreno en San Rafael del Sur, departamento de Managua.](https://realhunt.co/es/deal/ni-san-rafael-del-sur-house-76k-sjr6)
-- [Nota 82Nueva130.699 €Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera MasayaCarretera a Masaya, Managua156 m² · 4 dorm. · 838 €/m² · Añadida hoyUna casa de una planta de 156 m² en un lote de 300 m² en una comunidad residencial privada en el kilómetro 17 de la Carretera Masaya fuera de Managua.](https://realhunt.co/es/deal/ni-managua-house-131k-uem4)
+- [Nota 82Nueva130.699 €Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera MasayaManagua156 m² · 4 dorm. · 838 €/m² · Añadida hoyUna casa de una planta de 156 m² en un lote de 300 m² en una comunidad residencial privada en el kilómetro 17 de la Carretera Masaya fuera de Managua.](https://realhunt.co/es/deal/ni-managua-house-131k-uem4)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -46,7 +46,7 @@ Precio mediano por m² de esta lista: 418 €/m².
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de esquina con 3 dormitorios, porche y dos apartamentos extra cerca de UPOLI, Managua](https://realhunt.co/es/deal/ni-laureano-mairena-house-71k-32cb) | Laureano Mairena, Managua | 71.063 € | 170 m² | 418 €/m² | 3 | 92 | 3 dic 2026
 [Casa de 2 dormitorios con terrazas delanteras y traseras y garaje en San Rafael del Sur](https://realhunt.co/es/deal/ni-san-rafael-del-sur-house-76k-sjr6) | San Rafael del Sur, Managua | 76.011 € | 190 m² | 400 €/m² | 2 | 91 | 3 dic 2026
-[Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera Masaya](https://realhunt.co/es/deal/ni-managua-house-131k-uem4) | Carretera a Masaya, Managua | 130.699 € | 156 m² | 838 €/m² | 4 | 82 | 18 dic 2026
+[Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera Masaya](https://realhunt.co/es/deal/ni-managua-house-131k-uem4) | Managua | 130.699 € | 156 m² | 838 €/m² | 4 | 82 | 18 dic 2026
 
 ### Las 3 viviendas en cifras
 

@@ -139,7 +139,7 @@
    "pages": 585,
    "indexable": 585,
    "noindex": 0,
-   "median_words": 1969,
+   "median_words": 1968,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1425,
+   "median_words": 1422,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -913,7 +913,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1250,
+   "median_words": 1247,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1226,22 +1226,22 @@
    "places": {
     "pages": 1413,
     "twins": 1413,
-    "words": 1286565,
+    "words": 1286531,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3776,
+    "words": 3773,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.86
+    "spanish_pct": 85.85
    },
    "content": {
     "pages": 688,
     "twins": 686,
-    "words": 573915,
+    "words": 573913,
     "english": 88,
     "by_hand": 46,
     "spanish_pct": 99.98
@@ -1449,8 +1449,8 @@
     },
     "country": {
      "path": "/homes/spain",
-     "html_kb": 28,
-     "html_raw_kb": 133.6,
+     "html_kb": 28.1,
+     "html_raw_kb": 135,
      "jsonld_kb": 8.1,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1464,7 +1464,7 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 19.6,
-     "html_raw_kb": 84.5,
+     "html_raw_kb": 85.1,
      "jsonld_kb": 4.9,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1521,7 +1521,7 @@
     "listing": {
      "limit_kb": 100,
      "pages": 3469,
-     "over": 828,
+     "over": 840,
      "biggest": [
       {
        "path": "/es/cheap-houses",
@@ -1548,7 +1548,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 694,
+     "over": 737,
      "biggest": [
       {
        "path": "/ru/homes/denmark",
@@ -1556,19 +1556,19 @@
       },
       {
        "path": "/ru/homes/france",
-       "kb": 131.2
+       "kb": 132.3
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 126.2
+       "kb": 126.5
+      },
+      {
+       "path": "/ru/cheap-houses/under-100000-pounds-in-france",
+       "kb": 126.4
       },
       {
        "path": "/ru/homes/greece",
        "kb": 125.3
-      },
-      {
-       "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 125.2
       }
      ]
     },

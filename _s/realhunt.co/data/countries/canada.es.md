@@ -319,7 +319,7 @@ https://realhunt.co/es/deal/ca-cloridorme-ouest-century-old-house-river-views-21
 
 ### Cabaña de dos dormitorios junto al lago en Lac des Baies, a cinco minutos de Témiscaming
 
-95.451 € · Lac des Baies, Témiscaming, Quebec · 113 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
+95.451 € · Témiscaming, Quebec · 113 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
 
 Una cabaña de dos dormitorios de aproximadamente 113 m² en la orilla de Lac des Baies, a cinco minutos de Témiscaming en el oeste de Quebec, en una parcela arbolada de aproximadamente 2.260 m². Las fotos muestran una cocina blanca con una isla y grandes ventanales hacia el lago. El agente dice que se requiere trabajo y la vende como cabaña, proyecto de renovación o inversión; está disponible inmediatamente, y el contenido de la casa y cobertizos está incluido (el embarcadero no). Se pide C$147.500 (aproximadamente 95.451 €), alrededor de 845 €/m².
 
@@ -343,7 +343,7 @@ https://realhunt.co/es/deal/ca-mont-joli-bungalow-113k-d5ii
 
 ### Casa actualizada de tres dormitorios con porche cubierto y techos de 9 pies en el North End de Winnipeg
 
-116.418 € · North End, Winnipeg, Manitoba · 106 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
+116.418 € · Winnipeg, Manitoba · 106 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
 
 Una casa familiar de aproximadamente 106 m² en 902 Alfred Avenue en el North End de Winnipeg. Un porche delantero cubierto con una barandilla blanca, una planta baja de plano abierto con techos de 9 pies y suelos de vinilo laminado, una cocina con armarios de arce detrás de una pared media, dos dormitorios con ventiladores de techo y un cuarto de baño de cuatro piezas; arriba una habitación abierta para un dormitorio principal con zona de descanso, y un recibidor trasero para lavandería. Las actualizaciones recientes incluyen nuevas encimeras, fregadero y grifo, aislamiento del ático, revoco y pintura; el calentador de agua es de 2019 y las tejas de 2015. Precio solicitado C$179,900 (aproximadamente 116.418 €), aproximadamente 1.098 €/m².
 

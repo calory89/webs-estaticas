@@ -37,7 +37,7 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 
 - [Score 92€71,063Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 bed · €418/m² · 15 days on RealHuntA corner house of 170 m² on about 169 m² of land, 3 minutes from UPOLI university in Managua.](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb)
 - [Score 91€76,0112-bedroom house with front and rear terraces and a garageSan Rafael del Sur, Managua190 m² · 2 bed · €400/m² · 15 days on RealHuntA detached house on about 497 m² of land in San Rafael del Sur, Managua department.](https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6)
-- [Score 82New€130,699Four-bedroom house with a covered terrace and garden in a gated community off the Masaya HighwayCarretera a Masaya, Managua156 m² · 4 bed · €838/m² · Added todayA single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua.](https://realhunt.co/deal/ni-managua-house-131k-uem4)
+- [Score 82New€130,699Four-bedroom house with a covered terrace and garden in a gated community off the Masaya HighwayManagua156 m² · 4 bed · €838/m² · Added todayA single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua.](https://realhunt.co/deal/ni-managua-house-131k-uem4)
 
 ### Compare the 3 homes, cheapest first
 
@@ -46,7 +46,7 @@ Median price per m² of this list: €418/m².
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, Managua](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb) | Laureano Mairena, Managua | €71,063 | 170 m² | €418/m² | 3 | 92 | 3 Dec 2026
 [2-bedroom house with front and rear terraces and a garage in San Rafael del Sur](https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6) | San Rafael del Sur, Managua | €76,011 | 190 m² | €400/m² | 2 | 91 | 3 Dec 2026
-[Four-bedroom house with a covered terrace and garden in a gated community off the Masaya Highway](https://realhunt.co/deal/ni-managua-house-131k-uem4) | Carretera a Masaya, Managua | €130,699 | 156 m² | €838/m² | 4 | 82 | 18 Dec 2026
+[Four-bedroom house with a covered terrace and garden in a gated community off the Masaya Highway](https://realhunt.co/deal/ni-managua-house-131k-uem4) | Managua | €130,699 | 156 m² | €838/m² | 4 | 82 | 18 Dec 2026
 
 ### The 3 homes in numbers
 
