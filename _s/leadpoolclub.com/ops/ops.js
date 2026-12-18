@@ -21,7 +21,7 @@ function tabs() {
 async function guard(fn) {
   body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
   const t0 = performance.now();
-  try { await fn(); if (window.LPT) window.LPT.view(S.tab, performance.now() - t0); } catch (e) {
+  try { await fn(); if (window.LPT) window.LPT.view(S.tab, performance.now() - t0); warm(); } catch (e) {
     const netErr = /fetch|network|abort|load failed/i.test(e.message || '');
     if (window.LPT) window.LPT.log('view', S.tab + ': ' + (e.message || e));
     body.innerHTML = `<div class="card"><p class="errmsg">${esc(netErr ? t('Could not reach the server. Check your connection and try again.', 'No se pudo conectar con el servidor. Revisa la conexión y vuelve a intentarlo.') : e.message)}</p>${netErr ? '' : `<p class="mut">${t('This console is only for LeadPool admins.', 'Esta consola es solo para administradores de LeadPool.')}</p>`}<p class="row"><button class="btn" type="button" id="gretry">${t('Try again', 'Reintentar')}</button><button class="btn" type="button" id="gdiag">${t('Diagnostics', 'Diagnóstico')}</button></p></div>`;
@@ -601,6 +601,18 @@ async function silentRefresh(force) {
 }
 window.addEventListener('lp:wake', (e) => { if (e.detail && e.detail.ms > 5 * 60000) silentRefresh(true); });
 window.addEventListener('lp:online', () => silentRefresh(true));
+// tanda 93: after the first view, warm the 60 s copy of Today and Companies in idle time (reads only)
+const WARM = {
+  today: [['lp_admin_batches'], ['lp_admin_funnel', { p_days: 7 }], ['lp_admin_funnel', { p_days: 14 }], ['lp_zone_stats'], ['lp_admin_saturation', { p_days: 30 }], ['lp_billing_queue'], ['lp_admin_alerts'], ['lp_admin_freshness'], ['lp_admin_exports', { p_days: 2 }], ['lp_admin_zone_requests'], ['lp_admin_data_quality'], ['lp_admin_growth', { p_weeks: 12 }], ['lp_admin_surveys'], ['lp_admin_weekly_deliveries', { p_weeks: 12 }], ['lp_admin_stale_by_org', { p_days: 14 }], ['lp_admin_activity_daily', { p_days: 14 }], ['lp_admin_call_outcomes', { p_days: 14 }], ['lp_admin_calls_rank', { p_days: 7 }], ['lp_admin_msg_counts', { p_days: 14 }], ['lp_admin_reaction_all', { p_days: 7 }], ['lp_admin_audit_list', { p_limit: 10 }], ['lp_admin_teams_all'], ['lp_admin_member_activity', { p_days: 7 }], ['lp_admin_member_daily', { p_days: 14 }]],
+  companies: [['lp_admin_batches'], ['lp_admin_org_notes'], ['lp_admin_alerts'], ['lp_admin_org_activity', { p_days: 30 }], ['lp_admin_pending_orgs'], ['lp_admin_zone_requests'], ['lp_admin_avoid_counts'], ['lp_admin_stuck_all', { p_days: 14 }], ['lp_admin_reaction_all', { p_days: 7 }], ['lp_admin_teams_all'], ['lp_admin_stale_by_org', { p_days: 14 }]],
+};
+let warmed = false;
+function warm() {
+  if (warmed || !window.lpIdle || navigator.onLine === false || (navigator.connection && navigator.connection.saveData)) return; warmed = true;
+  const list = []; Object.keys(WARM).forEach((k) => { if (k !== S.tab) WARM[k].forEach((x) => list.push(x)); });
+  const step = () => { const x = list.shift(); if (!x) return; rpc(x[0], x[1]).catch(() => null).finally(() => window.lpIdle(step)); };
+  setTimeout(() => window.lpIdle(step), 2500);
+}
 function show() { body.onclick = null; guard(VIEWS[S.tab]); }
 
 (async () => {
