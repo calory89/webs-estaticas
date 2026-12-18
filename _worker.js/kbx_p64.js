@@ -17,7 +17,7 @@ const FAM = /^\/(?:api\/open\/(?:stats|summary|markets(?:\.csv)?|projects(?:\.cs
 const TRACK = /^(utm_[a-z_]+|gclid|gbraid|wbraid|fbclid|msclkid|mc_[a-z]+|igshid|ref|_ga|i|_|t)$/i;
 const ASSET = /\.(?:m?js|css|json|map|png|jpe?g|webp|avif|gif|svg|ico|woff2?|ttf|otf|wasm|webmanifest|mp4|webm)$/i;
 const GZ = /^(?:text\/csv|application\/atom\+xml|text\/calendar)/i;
-const T0 = Date.now(), BUSY = new Map(); let N = 0;
+const BUSY = new Map(); let N = 0, T0 = 0;   // T0 is set at the first request: outside a request the clock of a worker stands at 0
 const busy = k => BUSY.has(k) && Date.now() - BUSY.get(k) < 60000;
 export const famTest = p => FAM.test(p);
 export function key(u) {
@@ -26,12 +26,12 @@ export function key(u) {
   return new Request('https://kolaboro.com/__edge/p64' + u.pathname + (qs ? '?' + qs : ''));
 }
 const keyed = req => req.headers.has('authorization') || req.headers.has('x-api-key') || req.headers.has('range');
-const iso = () => 'iso;dur=' + (Date.now() - T0) + ';desc="isolate age, request ' + N + (globalThis.__kbNs ? ', ' + globalThis.__kbNs + ' files before the tables' : '') + '"';
+const iso = () => 'iso;dur=' + (T0 ? Date.now() - T0 : 0) + ';desc="isolate age, request ' + N + (globalThis.__kbNs ? ', ' + globalThis.__kbNs + ' files before the tables' : '') + '"';
 const timing = (h, more) => { const st = h.get('server-timing'); h.set('server-timing', (st ? st + ', ' : '') + (more ? more + ', ' : '') + iso()); };
 const tags = s => String(s || '').split(',').map(x => x.trim().replace(/^W\//, ''));
 
 export async function early(req, u, env, ctx, self, ot) {
-  N++;
+  N++; if (!T0) T0 = Date.now();
   if ((req.method !== 'GET' && req.method !== 'HEAD') || !FAM.test(u.pathname) || req.headers.get('x-kb-ot') === ot || keyed(req) || typeof caches === 'undefined') return null;
   const k = key(u); if (!k) return null;
   const t0 = Date.now(), hit = await caches.default.match(k); if (!hit) return null;

@@ -111,7 +111,9 @@ const form = $q.aK + sel('co', 'mp_co', '') + sel('yr', 'mp_yr', $q.aL + esc(t27
 sel('pm', 'mp_pm', $q.aN + esc(t27(lang, $q.aO)) + $q.aP + esc(t27(lang, $q.aQ)) + $q.aE) + sel('sc', 'mp_sc', [25, 50, 75].map(n => $q.aR + n + '">' + esc(t27(lang, $q.aS, { n })) + $q.aE).join('')) +
 $q.aT + esc(N30.t30(lang, 'mh_dl')) + $t.k8 + esc(N30.t30(lang, $q.aU)) + $q.aH + esc(N30.t30(lang, $q.aV)) + $q.aW + esc(N30.t30(lang, $q.aX)) + $q.aY + esc(N30.t30(lang, $q.aZ)) + $q.aJ + rgSel +
 $t.k9 + esc(N30.t30(lang, 'mh_hm')) + $q.ba;
-const body = $t.k10 + P + $q.bb + P + $q.bc + esc(N.tr(lang, 'h1_i')) + $q.bd + esc(t27(lang, 'mp_h1')) + $q.be + esc(t27(lang, $q.bf)) + $q.bg +
+// p64 (18 Dec 2026): the map's style sheet is asked for before the content it styles. It used to sit at the end of the page, so on a first
+// visit the form and the map were painted without it and then jumped (CLS 0.27 at 1366 px, measured live after the other fixes)
+const body = '<link rel="stylesheet" href="/k/n35b/map.css?v=p64a">' + $t.k10 + P + $q.bb + P + $q.bc + esc(N.tr(lang, 'h1_i')) + $q.bd + esc(t27(lang, 'mp_h1')) + $q.be + esc(t27(lang, $q.bf)) + $q.bg +
 $t.k11 + esc(JSON.stringify(Object.assign({ s: Object.assign({}, N30.mapStrings(lang), RT ? { rg_b: RT('rg_b') } : {}) }, MAPV))) + '">' + form +
 $s.k2 + esc(N30.t30(lang, 'mh_k1')) + $t.k12 + esc(N30.t30(lang, 'mh_k6')) + $t.k13 + esc(N30.t30(lang, $q.bh)) + $t.k14 + $t.k15 + esc(t27(lang, $q.bi)) + $t.k16 + esc(t27(lang, 'mp_h1')) + '">' + esc(t27(lang, $q.bi)) + $q.ai +
 $q.bj + esc(t27(lang, $q.bk)) + $q.bl + esc(t27(lang, $q.bm)) + $q.bn + pre47 + $t.k17 + esc(W_MORE[lang] || W_MORE.en) + $q.ad +
