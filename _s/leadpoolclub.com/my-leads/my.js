@@ -15,7 +15,7 @@ const TABS = [['batches', t('My batches', 'Mis tandas')], ['alerts', t('Hot now'
 const body = $('#body');
 const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
 
-const NEWS_V = '2026-12-17';
+const NEWS_V = '2026-12-18';
 const newsSeen = () => { try { return localStorage.getItem('lp-news-seen') === NEWS_V; } catch (e) { return true; } };
 function tabs() {
   if (S.tab === 'help') { try { localStorage.setItem('lp-news-seen', NEWS_V); } catch (e) { /* private mode */ } }
@@ -366,6 +366,11 @@ const HELP = [
   [t('I need help', 'Necesito ayuda'), t('Write to partners@leadpoolclub.com and we answer within one working day.', 'Escribe a partners@leadpoolclub.com y respondemos en un día laborable.')],
 ];
 const NEWS = [
+  [t('Teams', 'Equipos'), t('Assign selected leads to a teammate, split the unassigned evenly with a preview, filter by unassigned or "mine, untouched", and see My team in My week.', 'Asigna los seleccionados a un compañero, reparte los sin asignar a partes iguales con vista previa, filtra por sin asignar o "míos sin tocar" y mira Mi equipo en Mi semana.')],
+  [t('Bulk actions', 'Acciones con seleccionados'), t('Add a quick note, set Not now in 30, 60 or 90 days, log a call with no answer or copy a team summary for many leads at once. Every bulk action asks first.', 'Añade una nota rápida, pon Ahora no a 30, 60 o 90 días, registra una llamada sin respuesta o copia un resumen para el equipo de muchos leads a la vez. Cada acción pregunta antes.')],
+  [t('Quick notes', 'Notas rápidas'), t('One click to mark "to live in", "to rent out", "budget confirmed", "wants a visit", "asks for plans" or "not now". They show next to the name and can be filtered.', 'Un clic para marcar "para vivir", "para alquilar", "presupuesto confirmado", "quiere visita", "pide planos" o "no ahora". Se ven junto al nombre y se pueden filtrar.')],
+  [t('Reminders', 'Recordatorios'), t('The calendar shows this week, lets you click a day, postpone 7 days, mark done, and move all overdue at once.', 'El calendario muestra esta semana, deja pulsar un día, posponer 7 días, marcar hecho y mover todos los atrasados a la vez.')],
+  [t('Stuck leads', 'Leads parados'), t('A filter for leads stuck 14 days in Replied, Call or Visit, with a suggestion of what to do next on the lead card.', 'Un filtro de leads parados 14 días en Respondió, Llamada o Visita, con una sugerencia del siguiente paso en la ficha.')],
   [t('Your day and My week', 'Tu día y Mi semana'), t('A short summary of today, a streak of days with activity, a weekly call goal you can change, and a chart of your week.', 'Un resumen corto de hoy, una racha de días con actividad, un objetivo semanal de llamadas que puedes cambiar y un gráfico de tu semana.')],
   [t('Quick call log', 'Llamada rápida'), t('Log a call as answered, no answer or voicemail in one click from the lead card. After 3 calls with no answer, the card suggests another channel.', 'Registra una llamada como contestó, no contestó o buzón con un clic desde la ficha. Tras 3 llamadas sin respuesta, la ficha sugiere otro canal.')],
   [t('Suggested template', 'Plantilla sugerida'), t('The lead card proposes a template for the lead status and language, with a WhatsApp version and a character count. Nothing is sent for you.', 'La ficha propone una plantilla según el estado y el idioma del lead, con versión para WhatsApp y contador de caracteres. No se envía nada por ti.')],
