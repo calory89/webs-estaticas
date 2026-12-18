@@ -682,13 +682,15 @@ def xmas_blocks(rows, meses, en_slug):
                 blk = (f'<section class="sec" style="padding-top:0"><div class="wrap" style="max-width:760px"><h2>Christmas 2026 flights from the UK and Ireland</h2>'
                        f'<p>Cheapest return fare we found for a December 2026 departure from London, Manchester, Dublin and other UK and Irish airports, one line per destination. From our price calendar (Kiwi.com); fares change.</p>'
                        f'<div class="pm-scroll"><table class="pm-t"><thead><tr><th scope="col">Route</th><th scope="col">December from</th></tr></thead><tbody>{trs}</tbody></table></div>'
-                       f'<p><a class="hlc-btn o" href="/en/flights/month/december-2026/">All cheap flights in December 2026</a></p></div></section>')
+                       + ('<p><a class="hlc-btn o" href="/en/flights/month/december-2026/">All cheap flights in December 2026</a></p>' if os.path.isdir('en/flights/month/december-2026') else '')
+                       + '</div></section>')
             else:
                 trs = ''.join(f'<tr><th scope="row"><a href="/vuelos/{r["slug"]}/">{e(r["origin"])} → {e(r["dest"])}</a></th><td class="pm-p">{p_} €</td></tr>' for r, p_ in top[:15])
                 blk = (f'<section class="sec" style="padding-top:0"><div class="wrap" style="max-width:760px"><h2>Vuelos para Navidad 2026 desde España</h2>'
                        f'<p>El vuelo de ida y vuelta más barato que encontramos con salida en diciembre de 2026 desde aeropuertos españoles, una línea por destino. Sale de nuestro calendario de precios (Kiwi.com); puede cambiar.</p>'
                        f'<div class="pm-scroll"><table class="pm-t"><thead><tr><th scope="col">Ruta</th><th scope="col">Diciembre desde</th></tr></thead><tbody>{trs}</tbody></table></div>'
-                       f'<p><a class="hlc-btn o" href="/vuelos/mes/diciembre-2026/">Todos los vuelos baratos en diciembre de 2026</a></p></div></section>')
+                       + ('<p><a class="hlc-btn o" href="/vuelos/mes/diciembre-2026/">Todos los vuelos baratos en diciembre de 2026</a></p>' if os.path.isdir('vuelos/mes/diciembre-2026') else '')
+                       + '</div></section>')
         t0 = open(path, encoding='utf-8', errors='surrogateescape').read()
         t = _strip(t0, '<!--hlc-xmasr-->', '<!--/hlc-xmasr-->')
         if blk:
@@ -1031,8 +1033,11 @@ def build(rows, en_slug):
                                 for y_, m_ in [(_today.year + (_today.month - 1 + k) // 12, (_today.month - 1 + k) % 12 + 1) for k in range(1, 4)])
                       + '</div></div></section>')
     home_blocks(by_orig, by_dest, en_slug)
-    xmas_blocks(rows, meses, en_slug)
+    # 18-dic-2026: data_pages antes que xmas_blocks. Las paginas /vuelos/mes/<mes>/ solo existen para los tres meses siguientes y
+    # data_pages borra las demas; el bloque de Navidad enlazaba siempre a /vuelos/mes/diciembre-2026/ y, al empezar diciembre, ese
+    # enlace roto paro la publicacion automatica 18 dias (check.py). Ahora el boton solo sale si la pagina del mes existe.
     du_es, du_en = data_pages(rows, meses, en_slug)
+    xmas_blocks(rows, meses, en_slug)
     urls_es += du_es
     urls_en += du_en
     print('precios', {'destinos': sum(1 for u in urls_es if '/a/' in u[0]), 'origenes': sum(1 for u in urls_es if '/desde/' in u[0]), 'meses_nuevos': w, 'meses_total': len(meses)})
