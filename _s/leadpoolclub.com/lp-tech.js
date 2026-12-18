@@ -43,8 +43,9 @@ function bar(id,cls,html,ms){var b=BARS[id];if(!document.body){setTimeout(functi
  clearTimeout(b._t);if(ms)b._t=setTimeout(function(){unbar(id)},ms)}
 function unbar(id){var b=BARS[id];if(b&&b.parentNode)b.remove();var top=10;Object.keys(BARS).forEach(function(k){var x=BARS[k];if(x.parentNode){x.style.top=top+'px';top+=46}})}
 /* network layer */
-var WRITE=/(set|log|add|save|mark|assign|del|remove|upd|write|create|insert|toggle|move|split|done|snooze|claim|approve|reject|send|invite|accept|track|signal|export|note)/i;
-var INF={},lastSlow=0,authBad=false;
+var WTOK={};'set,log,add,save,mark,assign,unassign,del,delete,remove,update,upd,write,create,insert,toggle,move,split,done,snooze,claim,approve,reject,send,invite,accept,track,import,pin,unpin,undo,submit,request,ack,dismiss,answer,reply,rate,vote,link,unlink,join,leave,start,stop,pause,resume,reset,clear,bump,push,post,put,patch,edit,rename,archive,restore,tag,untag,release,grant,revoke'.split(',').forEach(function(k){WTOK[k]=1});
+function isWrite(n){return String(n).toLowerCase().split('_').some(function(t){return WTOK[t]})}
+var INF={},lastSlow=0,authBad=false,CACHE={},VIEWT={},CACHEON=location.pathname.indexOf('/ops')===0,CTTL=60000;
 var ofetch=window.fetch.bind(window);
 function nameOf(u){var m=/\/rest\/v1\/rpc\/([\w]+)/.exec(u);if(m)return m[1];m=/\/rest\/v1\/([\w]+)/.exec(u);if(m)return 'table:'+m[1];m=/\/(auth|functions|storage)\/v1\/([\w-]+)/.exec(u);return m?m[1]+':'+m[2]:u.slice(0,60)}
 function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
@@ -53,9 +54,12 @@ window.fetch=function(input,init){
  if(url.indexOf(SB)<0)return ofetch(input,init);
  init=init||{};var method=(init.method||(input&&input.method)||'GET').toUpperCase();
  var name=nameOf(url),isRpc=url.indexOf('/rest/v1/rpc/')>=0,isAuth=url.indexOf('/auth/v1/')>=0;
- var read=!isAuth&&(method==='GET'||(isRpc&&!WRITE.test(name.replace(/^lp_(my|admin)_/,''))));
+ var read=!isAuth&&(method==='GET'||(isRpc&&!isWrite(name)));
  var key=null;
- if(read&&typeof init.body!=='object'){key=method+' '+url+' '+(init.body||'');if(INF[key])return INF[key].then(function(r){return r.clone()})}
+ if(!read&&!isAuth)CACHE={};
+ if(read&&typeof init.body!=='object'){key=method+' '+url+' '+(init.body||'');
+  var c=CACHEON&&CACHE[key];if(c&&Date.now()-c.t<CTTL){NET.push({t:Date.now(),n:name,m:method,s:c.s,ms:0,r:0,e:'',c:1});if(NET.length>80)NET.shift();return Promise.resolve(new Response(c.b,{status:c.s,headers:c.h}))}
+  if(INF[key])return INF[key].then(function(r){return r.clone()})}
  var t0=performance.now(),tries=0;
  function once(){var ctl=null,tm=null,i2=init;
   if(!init.signal&&typeof AbortController!=='undefined'&&!isAuth){ctl=new AbortController();i2=Object.assign({},init,{signal:ctl.signal});tm=setTimeout(function(){ctl.abort()},read?25000:40000)}
@@ -64,6 +68,7 @@ window.fetch=function(input,init){
    throw e})}
  var p=once().then(function(r){rec(name,method,r.status,performance.now()-t0,tries,read);
    if(r.status===401&&!isAuth){r.clone().text().then(function(tx){if(/jwt|expired|token/i.test(tx))sessionGone()}).catch(function(){})}
+   if(CACHEON&&key&&r.ok){var hh={};['content-type','content-range'].forEach(function(k){var v=r.headers.get(k);if(v)hh[k]=v});var k2=key;r.clone().text().then(function(b){if(b.length<400000)CACHE[k2]={t:Date.now(),s:r.status,h:hh,b:b}}).catch(function(){})}
    return r},function(e){rec(name,method,0,performance.now()-t0,tries,read,e&&e.name==='AbortError'?'timeout':'network');throw e});
  if(key){INF[key]=p;p.then(function(){delete INF[key]},function(){delete INF[key]})}
  return key?p.then(function(r){return r.clone()}):p};
@@ -81,14 +86,14 @@ else{try{if(!navigator.clipboard)navigator.clipboard={};navigator.clipboard.writ
 /* online / offline */
 function offBar(){bar('net','warn',T('You are offline. You can keep reading; changes will fail until you are back online.','Est\u00e1s sin conexi\u00f3n. Puedes seguir leyendo; los cambios fallar\u00e1n hasta que vuelva la conexi\u00f3n.'))}
 window.addEventListener('offline',offBar);
-window.addEventListener('online',function(){unbar('net');bar('net','ok',T('Back online.','Conexi\u00f3n recuperada.')+' <button type="button" id="lpt-rl">'+T('Refresh data','Actualizar datos')+'</button>',8000);
+window.addEventListener('online',function(){unbar('net');bar('net','ok',T('Back online.','Conexi\u00f3n recuperada.')+(window.LP_AUTOREF?'':' <button type="button" id="lpt-rl">'+T('Refresh data','Actualizar datos')+'</button>'),window.LP_AUTOREF?3000:8000);
  var b=document.getElementById('lpt-rl');if(b)b.onclick=function(){location.reload()};try{window.dispatchEvent(new CustomEvent('lp:online'))}catch(e){}});
 if(navigator.onLine===false)setTimeout(offBar,500);
 /* stale data after long hidden */
 var hidAt=0;
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){hidAt=Date.now();return}
  var gone=hidAt?Date.now()-hidAt:0;hidAt=0;
- if(gone>15*60000){var mins=Math.round(gone/60000);bar('stale','',T('This page has been open for '+mins+' min in the background. The data may be out of date.','Esta p\u00e1gina lleva '+mins+' min en segundo plano. Los datos pueden estar desactualizados.')+' <button type="button" id="lpt-st">'+T('Refresh','Actualizar')+'</button>',20000);
+if(gone>15*60000&&!window.LP_AUTOREF){var mins=Math.round(gone/60000);bar('stale','',T('This page has been open for '+mins+' min in the background. The data may be out of date.','Esta p\u00e1gina lleva '+mins+' min en segundo plano. Los datos pueden estar desactualizados.')+' <button type="button" id="lpt-st">'+T('Refresh','Actualizar')+'</button>',20000);
   var b=document.getElementById('lpt-st');if(b)b.onclick=function(){location.reload()}}
  if(gone>5*60000)checkVer();try{window.dispatchEvent(new CustomEvent('lp:wake',{detail:{ms:gone}}))}catch(e){}});
 /* signed out in another tab */
@@ -123,7 +128,7 @@ function info(){var v=LOADED||vers(document),st=stats(),nt=navT(),u=lsUse(),mem=
 function txt(){var i=info();return['LeadPool diagnostics '+new Date().toISOString(),'page '+i.page,'files '+Object.keys(i.files).map(function(k){return k+'@'+i.files[k]}).join(' '),
  'net calls '+i.net.n+' fail '+i.net.fail+' retries '+i.net.retries+' p50 '+i.net.p50+'ms p95 '+i.net.p95+'ms','nav ttfb '+i.nav.ttfb+' dom '+i.nav.dom+' load '+i.nav.load,
  'vitals lcp '+i.vit.lcp+' cls '+i.vit.cls+' inp '+i.vit.inp+' longtasks '+i.vit.long+' ('+i.vit.longMs+'ms)','memory '+i.mem+' storage '+kb(i.ls.tot)+' sw '+i.sw+' online '+i.online,'tz '+i.tz+' lang '+i.lang+' '+i.ua,
- 'errors:'].concat(ERR.slice(-10).map(function(e){return new Date(e.t).toISOString().slice(5,19)+' '+e.k+' '+e.m+(e.n>1?' x'+e.n:'')})).join('\n')}
+ 'views '+Object.keys(VIEWT).map(function(k){return k+' '+VIEWT[k].last+'ms/'+VIEWT[k].n}).join(' '),'errors:'].concat(ERR.slice(-10).map(function(e){return new Date(e.t).toISOString().slice(5,19)+' '+e.k+' '+e.m+(e.n>1?' x'+e.n:'')})).join('\n')}
 function isOps(){return location.pathname.indexOf('/ops')===0}
 function tokn(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k));return o&&(o.access_token||(o.currentSession&&o.currentSession.access_token))}}}catch(e){}return null}
 function call(fn,body){var t=tokn(),h={apikey:'sb_publishable_Eh-sCyaGiw6AVE910v_mqA_WsW63Bdz','content-type':'application/json'};if(t)h.authorization='Bearer '+t;
@@ -154,7 +159,7 @@ function openDiag(){addCss();if(DLG&&DLG.open){DLG.close();return}
  g(i.vit.lcp==null?'-':(i.vit.lcp/1000).toFixed(1)+' s',T('Main content shown (LCP)','Contenido principal (LCP)'))+g(i.vit.cls,T('Layout shift (CLS)','Saltos de dise\u00f1o (CLS)'))+g(i.vit.inp+' ms',T('Slowest click response','Clic m\u00e1s lento'))+g(i.vit.long+' / '+i.vit.longMs+' ms',T('Long tasks','Tareas largas'))+
  g(i.nav.dom==null?'-':(i.nav.dom/1000).toFixed(1)+' s',T('Page ready','P\u00e1gina lista'))+g(i.mem,T('Memory in use','Memoria en uso'))+g(kb(u.tot),T('Saved in this browser','Guardado en este navegador'))+g(i.sw==='on'?T('Active','Activo'):T('Off','No'),T('Offline copy','Copia sin conexi\u00f3n'))+'</div></section>'+
  '<section><h4>'+T('Self-test','Autoprueba')+'</h4><div class="row"><button type="button" data-t>'+T('Run checks','Hacer pruebas')+'</button><button type="button" data-c>'+T('Copy report','Copiar informe')+'</button></div><div data-o style="margin-top:8px"></div></section>'+
- '<section><h4>'+T('Last requests','\u00daltimas peticiones')+'</h4>'+(net.length?'<table><thead><tr><th>'+T('Time','Hora')+'</th><th>'+T('Call','Llamada')+'</th><th>'+T('Status','Estado')+'</th><th>ms</th></tr></thead><tbody>'+net.map(function(x){return'<tr><td>'+new Date(x.t).toLocaleTimeString()+'</td><td>'+hx(x.n)+(x.r?' <small>('+x.r+'x)</small>':'')+'</td><td class="'+(x.s&&x.s<400?'good':'bad')+'">'+(x.s||hx(x.e))+'</td><td>'+x.ms+'</td></tr>'}).join('')+'</tbody></table>':'<p>-</p>')+'</section>'+
+ (Object.keys(VIEWT).length?'<section><h4>'+T('Time per view','Tiempo por vista')+'</h4><table><thead><tr><th>'+T('View','Vista')+'</th><th>'+T('Last','\u00daltima')+'</th><th>'+T('Average','Media')+'</th><th>'+T('Times opened','Veces abierta')+'</th></tr></thead><tbody>'+Object.keys(VIEWT).map(function(k){var v=VIEWT[k];return'<tr><td>'+hx(k)+'</td><td>'+v.last+' ms</td><td>'+Math.round(v.sum/v.n)+' ms</td><td>'+v.n+'</td></tr>'}).join('')+'</tbody></table></section>':'')+'<section><h4>'+T('Last requests','\u00daltimas peticiones')+'</h4>'+(net.length?'<table><thead><tr><th>'+T('Time','Hora')+'</th><th>'+T('Call','Llamada')+'</th><th>'+T('Status','Estado')+'</th><th>ms</th></tr></thead><tbody>'+net.map(function(x){return'<tr><td>'+new Date(x.t).toLocaleTimeString()+'</td><td>'+hx(x.n)+(x.r?' <small>('+x.r+'x)</small>':'')+(x.c?' <small>('+T('saved copy','copia guardada')+')</small>':'')+'</td><td class="'+(x.s&&x.s<400?'good':'bad')+'">'+(x.s||hx(x.e))+'</td><td>'+x.ms+'</td></tr>'}).join('')+'</tbody></table>':'<p>-</p>')+'</section>'+
  '<section><h4>'+T('Errors on this device','Errores en este dispositivo')+' ('+ERR.length+')</h4>'+(ERR.length?'<table><tbody>'+ERR.slice(-12).reverse().map(function(e){return'<tr><td>'+new Date(e.t).toLocaleString()+'</td><td>'+hx(e.k)+'</td><td>'+hx(e.m)+(e.n>1?' (x'+e.n+')':'')+'</td></tr>'}).join('')+'</tbody></table><div class="row" style="margin-top:6px"><button type="button" data-ce>'+T('Clear error list','Vaciar lista de errores')+'</button></div>':'<p class="good">'+T('No errors recorded.','Sin errores registrados.')+'</p>')+'</section>'+
  '<section><h4>'+T('Your settings in this browser','Tus ajustes en este navegador')+'</h4><p style="font-size:12.5px;margin:0 0 8px">'+T('Filters, quick notes, reminders and views are saved here. Back them up to move them to another computer.','Filtros, notas r\u00e1pidas, recordatorios y vistas se guardan aqu\u00ed. Haz una copia para pasarlos a otro ordenador.')+'</p>'+
  '<div class="row"><button type="button" data-b>'+T('Download backup','Descargar copia')+'</button><label><button type="button" data-ri>'+T('Restore backup','Restaurar copia')+'</button><input type="file" accept="application/json,.json" data-r hidden></label><button type="button" data-cl>'+T('Reset local settings','Borrar ajustes locales')+'</button>'+(navigator.serviceWorker?'<button type="button" data-sw>'+T('Refresh offline copy','Renovar copia sin conexi\u00f3n')+'</button>':'')+'</div><p data-m style="font-size:12.5px;margin:6px 0 0"></p></section>'+
@@ -177,5 +182,6 @@ function badge(){if(!document.body){setTimeout(badge,300);return}var recent=ERR.
  FAB.classList.toggle('on',recent>0);FAB.title=T(recent+' errors in the last hour. Open diagnostics','Errores en la \u00faltima hora: '+recent+'. Abrir diagn\u00f3stico');FAB.setAttribute('aria-label',FAB.title)}
 if(location.search.indexOf('diag=1')>=0)window.addEventListener('load',function(){setTimeout(openDiag,600)});
 window.addEventListener('load',function(){LOADED=vers(document);badge()});
-window.LPT={open:openDiag,log:logErr,net:function(){return NET.slice()},errors:function(){return ERR.slice()},info:info,report:txt,bar:bar,unbar:unbar,stats:stats};
+function view(k,ms){var v=VIEWT[k]||(VIEWT[k]={n:0,sum:0,last:0});v.n++;v.sum+=ms;v.last=Math.round(ms)}
+window.LPT={fresh:function(){CACHE={}},view:view,open:openDiag,log:logErr,net:function(){return NET.slice()},errors:function(){return ERR.slice()},info:info,report:txt,bar:bar,unbar:unbar,stats:stats};
 })();

@@ -24,7 +24,8 @@ function tabs() {
 }
 async function guard(fn) {
   body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
-  try { await fn(); } catch (e) {
+  const t0 = performance.now();
+  try { await fn(); if (window.LPT) window.LPT.view(S.tab, performance.now() - t0); } catch (e) {
     const netErr = /fetch|network|abort|load failed/i.test(e.message || '');
     if (window.LPT) window.LPT.log('view', (S && S.tab ? S.tab + ': ' : '') + (e.message || e));
     body.innerHTML = `<div class="card"><p class="errmsg">${esc(/not allowed/.test(e.message) ? t('Your account is not linked to an approved company yet.', 'Tu cuenta aún no está vinculada a una empresa aprobada.') : netErr ? t('Could not reach the server. Check your connection and try again.', 'No se pudo conectar con el servidor. Revisa la conexión y vuelve a intentarlo.') : e.message)}</p><p class="row"><button class="btn" type="button" id="gretry">${t('Try again', 'Reintentar')}</button><a class="btn" href="/dashboard">${t('Go to my dashboard', 'Ir a mi panel')}</a><button class="btn" type="button" id="gdiag">${t('Diagnostics', 'Diagnóstico')}</button></p></div>`;
@@ -403,6 +404,22 @@ async function help() {
   body.appendChild(c); $('#cpreg').onclick = (e) => { navigator.clipboard && navigator.clipboard.writeText(reg); e.target.textContent = t('Copied', 'Copiado'); };
 }
 const VIEWS = { batches, alerts, money, send, data, help };
+const SKIPREF = () => S.tab === 'batches' && !!document.querySelector('#rows table');
+// tanda 91: silent refresh of the current view after a long time away or when the connection comes back
+window.LP_AUTOREF = true;
+let lastRef = Date.now();
+async function silentRefresh(force) {
+  if (!force && Date.now() - lastRef < 60000) return;
+  const ae = document.activeElement;
+  if (document.querySelector('dialog[open]') || /lead=/.test(location.hash) || (ae && body.contains(ae) && /INPUT|TEXTAREA|SELECT/.test(ae.tagName))) return;
+  if (SKIPREF()) return;
+  lastRef = Date.now(); const y = window.scrollY; const t0 = performance.now();
+  if (window.LPT) window.LPT.fresh();
+  try { await VIEWS[S.tab](); window.scrollTo(0, y); if (window.LPT) { window.LPT.view(S.tab + ' (auto)', performance.now() - t0); window.LPT.unbar('stale'); window.LPT.bar('ref', 'ok', t('Data updated.', 'Datos actualizados.'), 2500); } }
+  catch (e) { if (window.LPT) window.LPT.log('refresh', S.tab + ': ' + (e.message || e)); }
+}
+window.addEventListener('lp:wake', (e) => { if (e.detail && e.detail.ms > 5 * 60000) silentRefresh(true); });
+window.addEventListener('lp:online', () => silentRefresh(true));
 function show() { guard(VIEWS[S.tab]); }
 (async () => {
   const s = await needLogin('/my-leads/'); if (!s) return;

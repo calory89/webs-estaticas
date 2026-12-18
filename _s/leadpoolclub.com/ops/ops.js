@@ -20,7 +20,8 @@ function tabs() {
 }
 async function guard(fn) {
   body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
-  try { await fn(); } catch (e) {
+  const t0 = performance.now();
+  try { await fn(); if (window.LPT) window.LPT.view(S.tab, performance.now() - t0); } catch (e) {
     const netErr = /fetch|network|abort|load failed/i.test(e.message || '');
     if (window.LPT) window.LPT.log('view', S.tab + ': ' + (e.message || e));
     body.innerHTML = `<div class="card"><p class="errmsg">${esc(netErr ? t('Could not reach the server. Check your connection and try again.', 'No se pudo conectar con el servidor. Revisa la conexión y vuelve a intentarlo.') : e.message)}</p>${netErr ? '' : `<p class="mut">${t('This console is only for LeadPool admins.', 'Esta consola es solo para administradores de LeadPool.')}</p>`}<p class="row"><button class="btn" type="button" id="gretry">${t('Try again', 'Reintentar')}</button><button class="btn" type="button" id="gdiag">${t('Diagnostics', 'Diagnóstico')}</button></p></div>`;
@@ -584,6 +585,22 @@ async function auditView() {
   $('#auC').onclick = () => { const a = $('#auA').value, b2 = $('#auB').value, L = (r || []).filter((x) => (!a || x.action === a) && (!b2 || x.by_email === b2)).map((x) => ({ at: x.at, by: x.by_email, action: x.action, target: x.target, detail: x.detail ? JSON.stringify(x.detail) : '' })); if (!L.length) return; csv(L, 'leadpool-activity-log-' + new Date().toISOString().slice(0, 10) + '.csv'); audit('export_audit', (a || 'all') + '/' + (b2 ? 'one_admin' : 'all'), { rows: L.length }); };
 }
 const VIEWS = { tasks, support, audit: auditView, today, network, companies, leads, money, signals, alerts, settings };
+const SKIPREF = () => false;
+// tanda 91: silent refresh of the current view after a long time away or when the connection comes back
+window.LP_AUTOREF = true;
+let lastRef = Date.now();
+async function silentRefresh(force) {
+  if (!force && Date.now() - lastRef < 60000) return;
+  const ae = document.activeElement;
+  if (document.querySelector('dialog[open]') || /lead=/.test(location.hash) || (ae && body.contains(ae) && /INPUT|TEXTAREA|SELECT/.test(ae.tagName))) return;
+  if (SKIPREF()) return;
+  lastRef = Date.now(); const y = window.scrollY; const t0 = performance.now();
+  if (window.LPT) window.LPT.fresh();
+  try { await VIEWS[S.tab](); window.scrollTo(0, y); if (window.LPT) { window.LPT.view(S.tab + ' (auto)', performance.now() - t0); window.LPT.unbar('stale'); window.LPT.bar('ref', 'ok', t('Data updated.', 'Datos actualizados.'), 2500); } }
+  catch (e) { if (window.LPT) window.LPT.log('refresh', S.tab + ': ' + (e.message || e)); }
+}
+window.addEventListener('lp:wake', (e) => { if (e.detail && e.detail.ms > 5 * 60000) silentRefresh(true); });
+window.addEventListener('lp:online', () => silentRefresh(true));
 function show() { body.onclick = null; guard(VIEWS[S.tab]); }
 
 (async () => {
