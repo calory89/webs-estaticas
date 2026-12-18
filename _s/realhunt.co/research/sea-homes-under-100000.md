@@ -20,7 +20,7 @@ Updated 18 December 2026. Source: RealHunt, https://realhunt.co/research/sea-hom
 | Sweden | 4 | €59,000 | €64,000 | 50 m² | Medelpad (1), Norrbotten (1), Västerbotten (1), Västernorrland (1) |
 | Mexico | 4 | €83,298 | €97,100 | 65 m² | Sinaloa (4) |
 | Uruguay | 3 | €71,660 | €71,660 | 210 m² | Canelones (2), Montevideo (1) |
-| Brazil | 2 | €16,139 | €22,989 | n/a | Tibau do Sul (2) |
+| Brazil | 2 | €16,139 | €24,216 | n/a | Tibau do Sul (2) |
 | Panama | 2 | €66,767 | €80,098 | n/a | Arraiján (1), Coclé (1) |
 | South Africa | 2 | €57,738 | €85,423 | n/a | Colchester (1), Western Cape (1) |
 | United States | 2 | €88,800 | €95,089 | n/a | South Carolina (1), Texas (1) |

@@ -9,12 +9,12 @@
     "gfeature": 38,
     "ccyBand": 16,
     "gband": 5,
-    "band": 78,
+    "band": 77,
     "feature": 215,
     "setting": 25,
     "beds": 36,
     "area": 15,
-    "combo": 47,
+    "combo": 48,
     "near": 13,
     "ptype": 14,
     "regionBand": 58,
@@ -27,10 +27,10 @@
     "sweden": 53,
     "united-states": 46,
     "spain": 72,
-    "italy": 56,
+    "italy": 57,
     "greece": 43,
     "poland": 28,
-    "south-africa": 30,
+    "south-africa": 29,
     "portugal": 21,
     "canada": 18,
     "japan": 18,
@@ -54,9 +54,9 @@
     "czech-republic": 1,
     "all countries": 63
    },
-   "homes": 2002,
-   "homes_with_title": 2002,
-   "not_published": 594,
+   "homes": 1991,
+   "homes_with_title": 1991,
+   "not_published": 590,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -160,10 +160,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -287,6 +283,10 @@
      "why": "buying rules of senegal not translated"
     },
     {
+     "path": "/homes/senegal/by-the-sea",
+     "why": "buying rules of senegal not translated"
+    },
+    {
      "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
@@ -325,12 +325,12 @@
     "italy": 28,
     "greece": 17,
     "poland": 12,
-    "south-africa": 15,
+    "south-africa": 14,
     "portugal": 7,
     "canada": 14,
     "japan": 11,
     "brazil": 9,
-    "germany": 4,
+    "germany": 5,
     "netherlands": 3,
     "estonia": 5,
     "panama": 5,
@@ -349,9 +349,9 @@
     "czech-republic": 1,
     "all countries": 9
    },
-   "homes": 2002,
-   "homes_with_title": 2002,
-   "not_published": 381,
+   "homes": 1991,
+   "homes_with_title": 1991,
+   "not_published": 379,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -411,10 +411,6 @@
     },
     {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -495,6 +491,10 @@
     },
     {
      "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/by-the-sea",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -603,12 +603,12 @@
     "gfeature": 38,
     "ccyBand": 16,
     "gband": 5,
-    "band": 78,
+    "band": 77,
     "feature": 215,
     "setting": 25,
     "beds": 36,
     "area": 15,
-    "combo": 47,
+    "combo": 48,
     "near": 13,
     "ptype": 14,
     "regionBand": 58,
@@ -621,10 +621,10 @@
     "sweden": 53,
     "united-states": 46,
     "spain": 72,
-    "italy": 56,
+    "italy": 57,
     "greece": 43,
     "poland": 28,
-    "south-africa": 30,
+    "south-africa": 29,
     "portugal": 21,
     "canada": 18,
     "japan": 18,
@@ -648,9 +648,9 @@
     "czech-republic": 1,
     "all countries": 63
    },
-   "homes": 2002,
-   "homes_with_title": 2002,
-   "not_published": 594,
+   "homes": 1991,
+   "homes_with_title": 1991,
+   "not_published": 590,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -754,10 +754,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -878,6 +874,10 @@
     },
     {
      "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/by-the-sea",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -947,9 +947,9 @@
     "czech-republic": 1,
     "all countries": 63
    },
-   "homes": 2002,
-   "homes_with_title": 2002,
-   "not_published": 614,
+   "homes": 1991,
+   "homes_with_title": 1991,
+   "not_published": 610,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1053,10 +1053,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1177,6 +1173,10 @@
     },
     {
      "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/by-the-sea",
      "why": "buying rules of senegal not translated"
     },
     {
@@ -1246,9 +1246,9 @@
     "czech-republic": 1,
     "all countries": 63
    },
-   "homes": 2002,
-   "homes_with_title": 2002,
-   "not_published": 614,
+   "homes": 1991,
+   "homes_with_title": 1991,
+   "not_published": 610,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1352,10 +1352,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1479,6 +1475,10 @@
      "why": "buying rules of senegal not translated"
     },
     {
+     "path": "/homes/senegal/by-the-sea",
+     "why": "buying rules of senegal not translated"
+    },
+    {
      "path": "/homes/senegal/mbour",
      "why": "buying rules of senegal not translated"
     },
@@ -1495,9 +1495,9 @@
   }
  },
  "hreflang": {
-  "english_pages_linked": 654,
-  "spanish_pages_linked": 654
+  "english_pages_linked": 655,
+  "spanish_pages_linked": 655
  },
- "home_pages_linked": 3782,
+ "home_pages_linked": 3768,
  "failures": []
 }

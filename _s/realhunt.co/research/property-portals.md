@@ -188,8 +188,6 @@ RealHunt: 96 checked homes, https://realhunt.co/homes/greece
 2. [Index oglasi](https://www.index.hr/)
 3. [Crozilla](https://www.crozilla.com/)
 
-RealHunt: 4 checked homes, https://realhunt.co/homes/croatia
-
 ## Slovenia
 
 1. [Nepremičnine.net](https://www.nepremicnine.net/)

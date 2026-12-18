@@ -101,7 +101,7 @@ https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k
 
 ### 2-bedroom house with lagoon sunset views in Tibau do Sul
 
-€22,989 · Cabeceiras, Tibau do Sul · 100 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
+€24,216 · Cabeceiras, Tibau do Sul · 100 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
 
 A house built just over a year ago in Cabeceiras, Tibau do Sul, with views of the sunset over the lagoon, 2 bedrooms, 2 bathrooms, a kitchen with built-in cabinets and a balcony, on a fully walled 203 m² plot with fruit trees. Asking €22,989, about €230/m².
 

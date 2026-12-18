@@ -20,7 +20,7 @@ Actualizado el 18 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Suecia | 4 | 59.000 € | 64.000 € | 50 m² | Medelpad (1), Norrbotten (1), Västerbotten (1), Västernorrland (1) |
 | México | 4 | 83.298 € | 97.100 € | 65 m² | Sinaloa (4) |
 | Uruguay | 3 | 71.660 € | 71.660 € | 210 m² | Canelones (2), Montevideo (1) |
-| Brasil | 2 | 16.139 € | 22.989 € | s. d. | Tibau do Sul (2) |
+| Brasil | 2 | 16.139 € | 24.216 € | s. d. | Tibau do Sul (2) |
 | Panamá | 2 | 66.767 € | 80.098 € | s. d. | Arraiján (1), Coclé (1) |
 | Sudáfrica | 2 | 57.738 € | 85.423 € | s. d. | Colchester (1), Western Cape (1) |
 | Estados Unidos | 2 | 88.800 € | 95.089 € | s. d. | South Carolina (1), Texas (1) |

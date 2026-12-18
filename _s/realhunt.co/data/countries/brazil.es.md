@@ -101,7 +101,7 @@ https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k
 
 ### Casa de 2 dormitorios con vistas al atardecer de la laguna en Tibau do Sul
 
-22.989 € · Cabeceiras, Tibau do Sul · 100 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
+24.216 € · Cabeceiras, Tibau do Sul · 100 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
 
 Una casa construida hace poco más de un año en Cabeceiras, Tibau do Sul, con vistas al atardecer sobre la laguna, 2 dormitorios, 2 baños, una cocina con armarios empotrados y un balcón, en una parcela completamente amurallada de 203 m² con árboles frutales. Se pide €22.989, aproximadamente €230/m².
 

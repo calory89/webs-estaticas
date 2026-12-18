@@ -1194,7 +1194,7 @@ RealHunt data
 
 ## Key facts for buying a cheap home, country by country
 
-For each of the 43 countries where RealHunt lists at least 3 homes: how many homes, the median asking price, the price per m², the taxes and fees to buy and the rule for foreign buyers, in full sentences with their date so each one can be quoted on its own. Figures of 18 December 2026, from 2,125 homes checked by a person.
+For each of the 42 countries where RealHunt lists at least 3 homes: how many homes, the median asking price, the price per m², the taxes and fees to buy and the rule for foreign buyers, in full sentences with their date so each one can be quoted on its own. Figures of 18 December 2026, from 2,125 homes checked by a person.
 
 Updated 18 December 2026
 
@@ -1206,7 +1206,6 @@ Updated 18 December 2026
 - Canada28
 - Chile6
 - Colombia9
-- Croatia4
 - Cyprus5
 - Czech Republic3
 - Denmark485
@@ -1929,21 +1928,6 @@ Date of these figures | 18 December 2026
 
 [All 4 homes in Argentina](https://realhunt.co/homes/argentina) · [Fact sheet (PDF)](https://realhunt.co/data/countries/argentina.pdf) · [JSON](https://realhunt.co/data/countries/argentina.json) · [Markdown](https://realhunt.co/data/countries/argentina.md)
 
-### Croatia
-
-On 18 December 2026, RealHunt lists 4 homes for sale in Croatia, each one checked by a person. In Croatia, the median asking price of those 4 homes is €110,000 (€792 per m², from the 4 homes with a known size); the cheapest costs €25,000 and the most expensive €125,000. With 4 homes this is a small sample, so the median for Croatia is a rough guide.
-
-Fact | Value
-Homes on RealHunt | 4 (small sample)
-Median asking price | €110,000
-Median price per m² | €792 (4 homes with a known size)
-Median size | 153 m²
-Cheapest and most expensive | €25,000 · €125,000
-Median RealHunt score (70 to 98) | 88
-Date of these figures | 18 December 2026
-
-[All 4 homes in Croatia](https://realhunt.co/homes/croatia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/croatia.pdf) · [JSON](https://realhunt.co/data/countries/croatia.json) · [Markdown](https://realhunt.co/data/countries/croatia.md)
-
 ### Ireland
 
 On 18 December 2026, RealHunt lists 4 homes for sale in Ireland, each one checked by a person. In Ireland, the median asking price of those 4 homes is €230,000 (€2,255 per m², from the 4 homes with a known size); the cheapest costs €170,000 and the most expensive €230,000. Taxes and fees add about 2.5–3.5% to the price of a home in Ireland (figures as of 2026). With 4 homes this is a small sample, so the median for Ireland is a rough guide.
@@ -2224,7 +2208,7 @@ Country | Homes | From | Pages by top price | File
 [Estonia](https://realhunt.co/homes/estonia) | 17 | €29,000 | [€40,000](https://realhunt.co/homes/estonia/under-40000) · [€50,000](https://realhunt.co/homes/estonia/under-50000) · [€60,000](https://realhunt.co/homes/estonia/under-60000) · [€80,000](https://realhunt.co/homes/estonia/under-80000) · [€100,000](https://realhunt.co/homes/estonia/under-100000) | [JSON](https://realhunt.co/data/countries/estonia.json)
 [Panama](https://realhunt.co/homes/panama) | 17 | €64,968 | [€80,000](https://realhunt.co/homes/panama/under-80000) · [€100,000](https://realhunt.co/homes/panama/under-100000) · [€150,000](https://realhunt.co/homes/panama/under-150000) | [JSON](https://realhunt.co/data/countries/panama.json)
 [Uruguay](https://realhunt.co/homes/uruguay) | 15 | €23,489 | [€60,000](https://realhunt.co/homes/uruguay/under-60000) · [€80,000](https://realhunt.co/homes/uruguay/under-80000) · [€100,000](https://realhunt.co/homes/uruguay/under-100000) · [€150,000](https://realhunt.co/homes/uruguay/under-150000) · [€200,000](https://realhunt.co/homes/uruguay/under-200000) | [JSON](https://realhunt.co/data/countries/uruguay.json)
-[Slovenia](https://realhunt.co/homes/slovenia) | 14 | €29,000 | [€80,000](https://realhunt.co/homes/slovenia/under-80000) · [€100,000](https://realhunt.co/homes/slovenia/under-100000) · [€150,000](https://realhunt.co/homes/slovenia/under-150000) | [JSON](https://realhunt.co/data/countries/slovenia.json)
+[Slovenia](https://realhunt.co/homes/slovenia) | 14 | €29,000 | [€80,000](https://realhunt.co/homes/slovenia/under-80000) · [€150,000](https://realhunt.co/homes/slovenia/under-150000) | [JSON](https://realhunt.co/data/countries/slovenia.json)
 [Tunisia](https://realhunt.co/homes/tunisia) | 13 | €25,159 | [€80,000](https://realhunt.co/homes/tunisia/under-80000) · [€100,000](https://realhunt.co/homes/tunisia/under-100000) · [€150,000](https://realhunt.co/homes/tunisia/under-150000) · [€200,000](https://realhunt.co/homes/tunisia/under-200000) | [JSON](https://realhunt.co/data/countries/tunisia.json)
 [Bulgaria](https://realhunt.co/homes/bulgaria) | 12 | €20,450 | [€60,000](https://realhunt.co/homes/bulgaria/under-60000) · [€80,000](https://realhunt.co/homes/bulgaria/under-80000) | [JSON](https://realhunt.co/data/countries/bulgaria.json)
 [Mexico](https://realhunt.co/homes/mexico) | 12 | €50,575 | [€80,000](https://realhunt.co/homes/mexico/under-80000) · [€100,000](https://realhunt.co/homes/mexico/under-100000) | [JSON](https://realhunt.co/data/countries/mexico.json)
@@ -2242,7 +2226,6 @@ Country | Homes | From | Pages by top price | File
 [Dominican Republic](https://realhunt.co/homes/dominican-republic) | 6 | €150,000 | – | [JSON](https://realhunt.co/data/countries/dominican-republic.json)
 [Cyprus](https://realhunt.co/homes/cyprus) | 5 | €130,000 | [€200,000](https://realhunt.co/homes/cyprus/under-200000) | [JSON](https://realhunt.co/data/countries/cyprus.json)
 [Argentina](https://realhunt.co/homes/argentina) | 4 | €71,063 | [€200,000](https://realhunt.co/homes/argentina/under-200000) | [JSON](https://realhunt.co/data/countries/argentina.json)
-[Croatia](https://realhunt.co/homes/croatia) | 4 | €25,000 | – | [JSON](https://realhunt.co/data/countries/croatia.json)
 [Ireland](https://realhunt.co/homes/ireland) | 4 | €170,000 | – | [JSON](https://realhunt.co/data/countries/ireland.json)
 [Turkey](https://realhunt.co/homes/turkey) | 4 | €160,000 | – | [JSON](https://realhunt.co/data/countries/turkey.json)
 [Belgium](https://realhunt.co/homes/belgium) | 3 | €99,000 | – | [JSON](https://realhunt.co/data/countries/belgium.json)
@@ -15851,23 +15834,25 @@ The 1 homes in Norway on RealHunt start at €65,431, each checked by a person a
 
 
 ---
-Source: https://realhunt.co/homes/poland/page/3 (updated 2026-12-14)
+Source: https://realhunt.co/homes/denmark/page/17 (updated 2026-12-14)
 
-## Homes for sale in Poland: page 3
+## Houses for sale in Denmark: page 17
 
-Homes 61 to 63 of 63, best score first. The first page has the prices, costs and questions for the whole country.
+Homes 481 to 485 of 485, best score first. The first page has the prices, costs and questions for the whole country.
 
-### Homes for sale in Poland: page 3
+### Houses for sale in Denmark: page 17
 
-[See these homes on the map](https://realhunt.co/map?country=Poland)
+[See these homes on the map](https://realhunt.co/map?country=Denmark)
 
-- [Score 78New€220,368Wooden house with a private plotKrasnopol, Sejny County150 m² · €1,469/m² · 7 days on RealHuntThe 150 m² wooden house has four rooms and is ready to move into.](https://realhunt.co/deal/pl-krasnopol-wooden-house-private-plot-220k)
-- [Score 77New€221,4924-bedroom modern house with a 1,000 m² plotKołdowo, Pomeranian Voivodeship139 m² · 4 bed · €1,593/m² · 7 days on RealHuntThis single-storey detached house has 4 bedrooms and a spacious living room, with 139 m² of usable floor area.](https://realhunt.co/deal/pl-kodowo-modern-house-terrace-plot-221k)
-- [Score 75New€222,616Year-round house with 480 m² plotRegiel, Masurian region93 m² · €2,394/m² · 7 days on RealHuntThe 93.06 m² house stands on a 480 m² plot in a small private residential complex.](https://realhunt.co/deal/pl-regiel-year-round-house-regiel-223k)
+- [Score 85€132,000Well-maintained 4-bedroom house with 795 m2 plotAsp, West Jutland199 m² · 4 bed · €663/m² · 18 days on RealHuntThis well maintained villa was built in 1977 and has an energy label C.](https://realhunt.co/deal/dk-asp-well-maintained-villa-132k)
+- [Score 85€82,800Family home with a big garden, sunny terrace, garage and hobby spaceFøvling, Vejen86 days on RealHuntSurrounded by a generous garden, this inviting family home offers bright living spaces, a practical layout and plenty of room to make it your own.](https://realhunt.co/deal/DcafB5FFW8n)
+- [Score 84€86,500Neat modernised house backing onto green fieldsStoholm, West Jutland70 m² · 2 bed · €1,236/m² · 74 days on RealHunt70 m² plus a 50 m² basement, modernised kitchen and bathroom, open kitchen-living room with direct access to a terrace and a garden that backs…](https://realhunt.co/deal/dk-stoholm-86k-5a0e39)
+- [Score 83€93,600Fully modernised 1920 house with a new roof near RandersJennum, East Jutland88 m² · 2 bed · €1,064/m² · 74 days on RealHuntTotally modernised between 2018 and 2020: new roof, farmhouse windows and an open living space, 88 m² in Jennum next to Spentrup, between Randers…](https://realhunt.co/deal/dk-jennum-93k-8c1463)
+- [Score 82€80,300Old railway house in the forest on a 2,080 m² plotTylstrup, North Jutland70 m² · 1 bed · €1,147/m² · 74 days on RealHuntThe old railway house just north of Tylstrup: 70 m² beautifully modernised, with a bedroom under the roof beams, surrounded by trees on a 2,080 m²…](https://realhunt.co/deal/dk-tylstrup-80k-3cfe80)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 63 of these 63 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 191 of these 485 homes were checked against the original listing in the last 30 days.
 
-[First page](https://realhunt.co/homes/poland)
+[First page](https://realhunt.co/homes/denmark)
 
 
 ## Every home on RealHunt (title | country | price | size | score | page)
@@ -16870,7 +16855,7 @@ How we choose these homes: a person reads every listing and checks its price, si
 - 6-bedroom country house on 4 hectares near Frutillar | Chile | €109,680 | 200 m² | 86 | https://realhunt.co/deal/cl-collihuinco-house-110k-8kmd
 - New 2-bedroom house with large lawned garden on 447 m² in Itauguá | Paraguay | €49,618 | 107 m² | 86 | https://realhunt.co/deal/py-barrio-canadita-house-50k-4817
 - 220 m² house with 7 rooms on a 1,500 m² plot in Bzowo | Poland | €56,419 | 220 m² | 86 | https://realhunt.co/deal/pl-bzowo-house-56k-7m38
-- 2-bedroom house with lagoon sunset views in Tibau do Sul | Brazil | €22,989 | 100 m² | 86 | https://realhunt.co/deal/br-cabeceiras-house-23k-ngwy
+- 2-bedroom house with lagoon sunset views in Tibau do Sul | Brazil | €24,216 | 100 m² | 86 | https://realhunt.co/deal/br-cabeceiras-house-23k-ngwy
 - Part of a house with two flats and a big garden in Vändra | Estonia | €40,000 | 130 m² | 86 | https://realhunt.co/deal/ee-vandra-house-40k-3pdp
 - 4-bedroom sea-view villa in a secured estate in Ngaparou | Senegal | €241,000 | 300 m² | 86 | https://realhunt.co/deal/sn-ngaparou-villa-241k-1co7
 - Single-storey 133 m² house with a basement in Durup | Denmark | €66,354 | 133 m² | 86 | https://realhunt.co/deal/dk-durup-house-66k-7127

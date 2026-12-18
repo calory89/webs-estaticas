@@ -188,8 +188,6 @@ RealHunt: 96 casas revisadas, https://realhunt.co/es/homes/greece
 2. [Index oglasi](https://www.index.hr/)
 3. [Crozilla](https://www.crozilla.com/)
 
-RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/croatia
-
 ## Eslovenia
 
 1. [Nepremičnine.net](https://www.nepremicnine.net/)
