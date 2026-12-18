@@ -26,7 +26,7 @@ Rules, taxes and costs are general information, not legal or tax advice. Descrip
 | https://realhunt.co/feeds/price-drops.json | 4 KB | Price drops, newest first (JSON Feed) |
 | https://realhunt.co/feeds/removed.json | 46 KB | Homes taken off the site, newest first (JSON Feed) |
 | https://realhunt.co/press/realhunt-in-figures.pdf | 4 KB | RealHunt in figures: one page for the press, this month (the same file is kept as realhunt-in-figures-YYYY-MM.pdf) |
-| https://realhunt.co/llms.txt | 36 KB | Short index for AI assistants |
+| https://realhunt.co/llms.txt | 37 KB | Short index for AI assistants |
 | https://realhunt.co/llms-full.txt | 1.8 MB | The reference text of the site in one file |
 
 ## Fields of a home (homes.jsonl, homes.csv)

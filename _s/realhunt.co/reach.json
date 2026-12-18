@@ -1,6 +1,6 @@
 {
  "built": "2026-12-18",
- "indexable": 11430,
+ "indexable": 11438,
  "pages_given_a_date": 10501,
  "video_pages": 0,
  "listing_markdown": 80,
@@ -40,8 +40,8 @@
  ],
  "data_readme": 20,
  "llms_check": {
-  "urls": 371,
-  "pages": 140,
+  "urls": 375,
+  "pages": 144,
   "files": 226,
   "missing": [],
   "families": {
@@ -55,7 +55,7 @@
    "tools": 16,
    "compare": 1,
    "new-builds": 1,
-   "blog": 28,
+   "blog": 32,
    "country": 40,
    "knowledge": 3,
    "app": 5
@@ -66,8 +66,8 @@
   ]
  },
  "llms_check_es": {
-  "urls": 164,
-  "pages": 114,
+  "urls": 168,
+  "pages": 118,
   "files": 49,
   "missing": [],
   "families": {
@@ -80,7 +80,7 @@
    "can-i-buy": 1,
    "tools": 2,
    "compare": 1,
-   "blog": 27,
+   "blog": 31,
    "app": 5,
    "country": 40,
    "knowledge": 3
@@ -92,8 +92,8 @@
   ]
  },
  "llms_full": {
-  "bytes": 1799524,
-  "gz": 356629,
+  "bytes": 1799685,
+  "gz": 351049,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 164,
+ "releases": 165,
  "data_files": {
   "data/homes.jsonl": 1675254,
   "data/homes.csv": 574399,
@@ -121,8 +121,8 @@
   "feeds/price-drops.json": 4124,
   "feeds/removed.json": 45826,
   "press/realhunt-in-figures.pdf": 3982,
-  "llms.txt": 35840,
-  "llms-full.txt": 1799524
+  "llms.txt": 37081,
+  "llms-full.txt": 1799685
  },
  "files": [
   "openapi.json",

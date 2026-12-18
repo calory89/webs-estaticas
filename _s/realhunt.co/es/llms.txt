@@ -2,7 +2,7 @@
 
 > RealHunt publica casas baratas en venta en todo el mundo (la mayoría por menos de 100.000 €), revisadas una a una por una persona y calificadas de 70 a 98 frente a todas las demás casas de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original.
 
-Hoy: 2125 casas en 43 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-18 13:35 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
+Hoy: 2125 casas en 43 países (un país cuenta a partir de 3 casas). Actualizado el 2026-12-18 17:03 UTC. Índice en inglés, con todas las páginas: https://realhunt.co/llms.txt. Los textos y las cifras se pueden citar con un enlace a la página de origen (CC BY 4.0); las normas, los impuestos y los gastos son información general, no asesoramiento jurídico ni fiscal.
 
 ## Páginas principales
 
@@ -89,6 +89,7 @@ Hoy: 2125 casas en 43 países (un país cuenta a partir de 3 casas). Actualizado
 
 Cada artículo usa solo casas y cifras de RealHunt, con la fecha de los datos.
 
+- [Las 10 mejores casas de la semana: del 8 al 15 de diciembre de 2026](https://realhunt.co/es/blog/best-home-deals-this-week-2026-w51) (2026-12-15): Las 10 viviendas con mejor nota que pasaron nuestra revisión del 8 al 15 de diciembre de 2026, en Suecia, Estados Unidos, South Africa y Dinamarca, de 34.286 € a 124.677 €.
 - [Las 100 mejores casas nuevas de RealHunt: diciembre de 2026](https://realhunt.co/es/blog/the-100-best-new-homes-december-2026) (2026-12-10): 100 casas revisadas a mano y listas para entrar a vivir en 17 países, añadidas el 10 de diciembre de 2026: de 68.838 € a 230.000 €, mediana 191.000 €.
 - [30 casas con piscina listas para entrar por menos de 230.000 €](https://realhunt.co/es/blog/houses-with-a-pool-under-230000-euros) (2026-12-10): Compara 30 viviendas listas para entrar a vivir y con piscina, de 79.011 € a 227.255 €. El precio mediano es 169.970 € y hay casas en 8 países.
 - [34 casas junto al mar o a un lago por menos de 230.000 €](https://realhunt.co/es/blog/houses-by-the-sea-or-a-lake-under-230000) (2026-12-10): Compara 34 casas junto al mar, lagos o ríos, desde 68.838 € hasta 230.000 €. El precio de venta mediano es de 190.000 €.
@@ -99,6 +100,9 @@ Cada artículo usa solo casas y cifras de RealHunt, con la fecha de los datos.
 - [44 casas a menos de 40 km de un aeropuerto: las 20 más cerca](https://realhunt.co/es/blog/houses-near-an-airport-under-230000) (2026-12-10): Las 20 casas más cercanas de una selección de 44 cuestan desde 68.838 € y están a entre 2 y 22 km del aeropuerto más cercano.
 - [14 casas en Estonia, Letonia y Polonia: madera, lagos y sauna](https://realhunt.co/es/blog/cheap-houses-baltics-and-poland-2026) (2026-12-10): Compara 14 casas en Estonia, Letonia y Polonia: desde una casa rural de 79.000 € hasta casas de madera junto a lagos y con sauna.
 - [14 casas listas para entrar en EE. UU. y Canadá desde 68.838 €](https://realhunt.co/es/blog/move-in-ready-houses-usa-canada-december-2026) (2026-12-10): Compara 14 viviendas de la selección de diciembre de 2026: 7 en Canadá y 7 en Estados Unidos, con precios de 68.838 € a 225.170 €.
+- [Las 10 mejores casas de la semana: del 30 de noviembre al 7 de diciembre de 2026](https://realhunt.co/es/blog/best-home-deals-this-week-2026-w50) (2026-12-07): Las 10 viviendas con mejor nota que pasaron nuestra revisión del 30 de noviembre al 7 de diciembre de 2026, en Dinamarca, South Africa, Colombia, Georgia, Slovenia, Romania y Thailand, de 26.431 € a 52.949 €.
+- [Las 10 mejores casas de la semana: del 23 al 30 de noviembre de 2026](https://realhunt.co/es/blog/best-home-deals-this-week-2026-w49) (2026-11-30): Las 10 viviendas con mejor nota que pasaron nuestra revisión del 23 al 30 de noviembre de 2026, en Dinamarca, Grecia, Estados Unidos y Panama, de 52.900 € a 150.535 €.
+- [Las 10 mejores casas de la semana: del 16 al 23 de noviembre de 2026](https://realhunt.co/es/blog/best-home-deals-this-week-2026-w48) (2026-11-23): Las 10 viviendas con mejor nota que pasaron nuestra revisión del 16 al 23 de noviembre de 2026, en Estados Unidos, Canadá, Suecia y Grecia, de 68.000 € a 227.700 €.
 - [Las 10 mejores casas de la semana: del 31 de octubre al 7 de noviembre de 2026](https://realhunt.co/es/blog/best-home-deals-this-week-2026-w45) (2026-11-07): Las 10 viviendas con mejor nota que pasaron nuestra revisión del 31 de octubre al 7 de noviembre de 2026, en España, Italia y Japón, de 7.400 € a 178.000 €.
 - [Las 10 mejores casas cerca de Miami por menos de 300.000 $ en buenos barrios](https://realhunt.co/es/blog/top-10-deals-near-miami-under-300000) (2026-11-07): Revisamos 8.300 anuncios alrededor de Miami y elegimos las 10 mejores viviendas de 2 y 3 dormitorios por menos de 300.000 $ en Doral, Hollywood, Pembroke Pines, Plantation, Miramar y Kendall, con lo que cuestan de verdad cada mes.
 - [Cómo detectar una estafa inmobiliaria al comprar una casa en el extranjero](https://realhunt.co/es/blog/property-scams-buying-abroad) (2026-10-23): Las señales de alarma que vemos en anuncios de casas baratas y seis comprobaciones que paran casi todas las estafas antes de enviar dinero.
