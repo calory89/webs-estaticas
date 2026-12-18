@@ -3,6 +3,475 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'living',
+ 'slug': 'waingapu-christmas-market-check-prices-food-stocks-matawai-2026',
+ 'slugs': {'es': 'waingapu-revisa-precios-existencias-navidad-mercado-matawai-2026',
+           'id': 'wabup-sumba-timur-cek-harga-stok-pangan-natal-pasar-inpres-matawai-2026'},
+ 'date': '2026-12-19',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Waingapu market prices Christmas 2026',
+                     'Pasar Inpres Matawai',
+                     'East Sumba food prices',
+                     'Sumba inflation control TPID',
+                     'Sumba Christmas food stocks'],
+              'es': ['precios mercado Waingapu Navidad 2026',
+                     'Pasar Inpres Matawai',
+                     'precios alimentos Sumba Oriental',
+                     'Sumba Navidad existencias'],
+              'id': ['harga pangan Waingapu Natal 2026',
+                     'Pasar Inpres Matawai',
+                     'sidak pasar Sumba Timur',
+                     'TPID Sumba Timur',
+                     'stok pangan Nataru Sumba']},
+ 'en': {'title': 'Waingapu checks Christmas prices and stocks at its main market',
+        'dek': "East Sumba's deputy regent inspected Pasar Inpres Matawai on 18 December. Reports "
+               'say stocks are safe, with small price rises on some items.',
+        'answer': 'East Sumba Deputy Regent Yonathan Hani and the regional inflation control team '
+                  '(TPID) inspected Pasar Inpres Matawai in Waingapu on Friday 18 December 2026. '
+                  'Pos Kupang reported that food stocks and prices were safe and stable, with '
+                  'small rises on some items such as eggs. Hani asked the team to keep checking '
+                  'prices regularly, without waiting for a spike.',
+        'keys': ['Inspection on Friday 18 December 2026 at Pasar Inpres Matawai, Waingapu, led by '
+                 'Deputy Regent Yonathan Hani with the TPID.',
+                 'Items checked included rice, cooking oil, sugar, eggs, meat, chilli, shallots '
+                 'and garlic.',
+                 'Pos Kupang: stocks and prices safe and stable, with small rises on some goods.',
+                 'A separate check by the Sumba Timur military district (Kodim 1601) and local '
+                 'leaders looked at subsidised rice, fish, vegetables and chicken.',
+                 'Traders quoted higher prices for flour, cassava starch, eggs, brenebon beans and '
+                 'tomatoes since early December.'],
+        'visitors': "Waingapu's main market is busiest from 05:00 to 08:00 and again in the "
+                    'afternoon, so go early for fresh produce. Expect small price rises on some '
+                    'goods before Christmas, but officials report enough stock.',
+        'body': "<p>East Sumba's deputy regent checked prices and food stocks at Pasar Inpres "
+                'Matawai, the main public market in <a '
+                'href="/en/places/waingapu-town/">Waingapu</a>, on Friday 18 December 2026, a week '
+                'before Christmas. Waingapu.Com and Pos Kupang reported that Yonathan Hani went '
+                'with the regional inflation control team, known as TPID. Pos Kupang said stocks '
+                'and prices were safe and stable, with small rises on some goods. All times in our '
+                'reports are WITA (UTC+8).</p><h2>What the inspection covered</h2><p>According to '
+                'Waingapu.Com, the team looked at rice, cooking oil, sugar, eggs, meat, chilli, '
+                'shallots and garlic. Hani asked the TPID to monitor food prices regularly and not '
+                'to wait for a sudden jump before acting. He also warned traders against hoarding '
+                'goods. The TPID brings together local officials whose job is to keep regional '
+                'inflation under control.</p><h2>Soldiers and local leaders checked '
+                'too</h2><p>SERGAP reported that the Sumba Timur military district commander, Lt '
+                'Col Arm Adwi Prasetya, toured the market with local leaders on the same day. They '
+                'looked at subsidised stabilisation rice (SPHP), cooking oil, beef, sea fish, '
+                'vegetables, curly chilli, dried corn, sugar, tomatoes and chicken.</p><h2>What '
+                "traders say about prices</h2><p>Pos Kupang's 17 December market report quoted "
+                'traders on rises since early December. The figures below are trader quotes, not '
+                'an official survey, and units follow local trading '
+                'practice.</p><table><thead><tr><th>Item (unit)</th><th>Earlier '
+                'price</th><th>Quoted 17 December</th></tr></thead><tbody><tr><td>Cassava starch '
+                '(per bale)</td><td>Rp120,000</td><td>Rp180,000</td></tr><tr><td>Wheat flour (per '
+                'sack)</td><td>Rp215,000</td><td>Rp250,000</td></tr><tr><td>Eggs (per ikat, a '
+                'local bundle)</td><td>Rp280,000</td><td>Rp320,000</td></tr><tr><td>Brenebon beans '
+                '(per kg)</td><td>Rp50,000</td><td>Rp70,000</td></tr><tr><td>Tomatoes (per '
+                'kg)</td><td>Rp11,000 in November</td><td>Rp16,000</td></tr></tbody></table><p>Pos '
+                "Kupang's 18 December report adds that this year's egg rise is smaller than last "
+                "year's: about Rp60,000 per tray against Rp75,000. The two reports use different "
+                'units, so do not compare them line by line.</p><h2>What it means for visitors, '
+                'residents and investors</h2><p>Visitors and residents in Waingapu should find '
+                'enough food on the shelves over Christmas and New Year, with small price rises on '
+                'some goods; the market is busiest from 05:00 to 08:00 and in the afternoon. For '
+                'investors and traders, the inspection shows that local government is watching '
+                'supply chains and hoarding, a sign of how it responds when demand peaks. These '
+                'are official and trader statements, not price statistics. Our <a '
+                'href="/en/plan/">trip planning page</a> lists current practical guides.</p>',
+        'faq': [['Are food stocks safe in Waingapu for Christmas?',
+                 'Pos Kupang reported on 18 December 2026 that stocks and prices at Pasar Inpres '
+                 'Matawai were safe and stable, with small rises on some items.'],
+                ['Which prices have risen?',
+                 'Traders quoted by Pos Kupang on 17 December 2026 named cassava starch, wheat '
+                 'flour, eggs, brenebon beans and tomatoes.']]},
+ 'es': {'title': 'Waingapu revisa precios y existencias de Navidad en su mercado principal',
+        'dek': 'El vicerregente de Sumba Oriental inspeccionó el mercado Pasar Inpres Matawai el '
+               '18 de diciembre. Las existencias son suficientes y algunos precios suben poco.',
+        'answer': 'El vicerregente de Sumba Oriental, Yonathan Hani, y el equipo regional de '
+                  'control de la inflación (TPID) inspeccionaron el viernes 18 de diciembre de '
+                  '2026 el mercado Pasar Inpres Matawai, en Waingapu. Según Pos Kupang, las '
+                  'existencias y los precios son seguros y estables, con pequeñas subidas en '
+                  'algunos productos, como los huevos. Hani pidió vigilar los precios con '
+                  'regularidad, sin esperar a que se disparen.',
+        'keys': ['Inspección el viernes 18 de diciembre de 2026 en el mercado Pasar Inpres Matawai '
+                 'de Waingapu, dirigida por el vicerregente Yonathan Hani junto al TPID.',
+                 'Se revisaron arroz, aceite de cocina, azúcar, huevos, carne, chile, chalotas y '
+                 'ajo.',
+                 'Pos Kupang: existencias y precios seguros y estables, con subidas leves en '
+                 'algunos productos.',
+                 'El distrito militar de Sumba Oriental (Kodim 1601) y otras autoridades revisaron '
+                 'por separado arroz subsidiado, pescado, verduras y pollo.',
+                 'Según los comerciantes, la harina, el almidón de yuca, los huevos, las alubias '
+                 'brenebon y los tomates han subido desde principios de diciembre.'],
+        'visitors': 'El mercado principal de Waingapu está más concurrido de 05:00 a 08:00 y por '
+                    'la tarde; para la fruta y la verdura frescas conviene ir temprano. Cabe '
+                    'esperar pequeñas subidas antes de Navidad, aunque las autoridades hablan de '
+                    'existencias suficientes.',
+        'body': '<p>El vicerregente de Sumba Oriental revisó los precios y las existencias de '
+                'alimentos en el mercado Pasar Inpres Matawai, el principal de <a '
+                'href="/es/places/waingapu-town/">Waingapu</a>, el viernes 18 de diciembre de '
+                '2026, una semana antes de Navidad. Según Waingapu.Com y Pos Kupang, Yonathan Hani '
+                'acudió con el equipo regional de control de la inflación, conocido como TPID. Pos '
+                'Kupang informó de que las existencias y los precios eran seguros y estables, con '
+                'subidas leves en algunos productos. Todas las horas son WITA (UTC+8).</p><h2>Qué '
+                'se revisó en el mercado</h2><p>Según Waingapu.Com, el equipo miró el arroz, el '
+                'aceite de cocina, el azúcar, los huevos, la carne, el chile, las chalotas y el '
+                'ajo. Hani pidió al TPID que vigile los precios con regularidad y que no espere a '
+                'un salto repentino para actuar. También advirtió a los comerciantes contra el '
+                'acaparamiento. El TPID reúne a funcionarios locales encargados de contener la '
+                'inflación regional.</p><h2>También inspeccionaron militares y '
+                'autoridades</h2><p>SERGAP informó de que el jefe del distrito militar de Sumba '
+                'Oriental, el teniente coronel Arm Adwi Prasetya, recorrió el mercado ese mismo '
+                'día con autoridades locales. Revisaron el arroz subsidiado de estabilización '
+                '(SPHP), el aceite, la carne de vaca, el pescado de mar, las verduras, el chile '
+                'rizado, el maíz seco, el azúcar, los tomates y el pollo.</p><h2>Qué dicen los '
+                'comerciantes sobre los precios</h2><p>El reportaje de Pos Kupang del 17 de '
+                'diciembre recogió testimonios de comerciantes sobre las subidas desde principios '
+                'de mes. Las cifras son declaraciones de vendedores, no una encuesta oficial, y '
+                'las unidades siguen la costumbre local.</p><table><thead><tr><th>Producto '
+                '(unidad)</th><th>Precio anterior</th><th>Citado el 17 de '
+                'diciembre</th></tr></thead><tbody><tr><td>Almidón de yuca (por '
+                'fardo)</td><td>120.000 rupias</td><td>180.000 rupias</td></tr><tr><td>Harina de '
+                'trigo (por saco)</td><td>215.000 rupias</td><td>250.000 '
+                'rupias</td></tr><tr><td>Huevos (por ikat, un lote local)</td><td>280.000 '
+                'rupias</td><td>320.000 rupias</td></tr><tr><td>Alubias brenebon (por '
+                'kg)</td><td>50.000 rupias</td><td>70.000 rupias</td></tr><tr><td>Tomates (por '
+                'kg)</td><td>11.000 rupias en noviembre</td><td>16.000 '
+                'rupias</td></tr></tbody></table><p>El reportaje de Pos Kupang del 18 de diciembre '
+                'añade que la subida de los huevos es menor que la del año pasado: unas 60.000 '
+                'rupias por bandeja, frente a 75.000. Como las unidades de ambos reportajes '
+                'difieren, no conviene compararlas línea por línea.</p><h2>Qué significa para '
+                'visitantes, residentes e inversores</h2><p>Quien esté en Waingapu en Navidad y '
+                'Año Nuevo debería encontrar comida suficiente, con subidas pequeñas en algunos '
+                'productos; el mercado se llena de 05:00 a 08:00 y por la tarde. Para inversores y '
+                'comerciantes, la inspección muestra que el gobierno local vigila el '
+                'abastecimiento y el acaparamiento cuando la demanda se dispara. Son declaraciones '
+                'oficiales y de vendedores, no estadísticas de precios. Nuestra <a '
+                'href="/es/plan/">página para planificar el viaje</a> reúne guías prácticas '
+                'actualizadas.</p>',
+        'faq': [['¿Hay suficientes alimentos en Waingapu para Navidad?',
+                 'Pos Kupang informó el 18 de diciembre de 2026 de que las existencias y los '
+                 'precios en Pasar Inpres Matawai eran seguros y estables, con subidas leves en '
+                 'algunos productos.'],
+                ['¿Qué precios han subido?',
+                 'Los comerciantes citados por Pos Kupang el 17 de diciembre de 2026 mencionaron '
+                 'el almidón de yuca, la harina, los huevos, las alubias brenebon y los '
+                 'tomates.']]},
+ 'id': {'title': 'Wabup Sumba Timur cek harga dan stok pangan Natal di Pasar Inpres Matawai',
+        'dek': 'Wakil Bupati Sumba Timur meninjau Pasar Inpres Matawai, Waingapu, pada 18 '
+               'Desember. Stok dilaporkan aman, harga sebagian barang naik tipis.',
+        'answer': 'Wakil Bupati Sumba Timur Yonathan Hani bersama Tim Pengendalian Inflasi Daerah '
+                  '(TPID) meninjau Pasar Inpres Matawai di Waingapu pada Jumat 18 Desember 2026. '
+                  'Pos Kupang melaporkan stok dan harga pangan aman dan stabil, dengan kenaikan '
+                  'tipis pada sebagian barang seperti telur. Hani meminta harga dipantau secara '
+                  'berkala tanpa menunggu lonjakan.',
+        'keys': ['Peninjauan Jumat 18 Desember 2026 di Pasar Inpres Matawai, Waingapu, dipimpin '
+                 'Wakil Bupati Yonathan Hani bersama TPID.',
+                 'Komoditas yang dicek antara lain beras, minyak goreng, gula, telur, daging, '
+                 'cabai, bawang merah, dan bawang putih.',
+                 'Pos Kupang: stok dan harga aman dan stabil, sebagian barang naik tipis.',
+                 'Dandim 1601/Sumba Timur dan Forkopimda mengecek terpisah beras SPHP, ikan, '
+                 'sayur, dan ayam.',
+                 'Pedagang menyebut harga tepung, tepung kanji, telur, kacang brenebon, dan tomat '
+                 'naik sejak awal Desember.'],
+        'visitors': 'Pasar utama Waingapu paling ramai pukul 05.00 sampai 08.00 dan lagi pada sore '
+                    'hari, jadi datanglah pagi untuk sayur dan buah segar. Harga sebagian barang '
+                    'naik tipis menjelang Natal, tetapi pemerintah menyebut stok cukup.',
+        'body': '<p>Wakil Bupati Sumba Timur memeriksa harga dan stok pangan di Pasar Inpres '
+                'Matawai, pasar utama di <a href="/id/places/waingapu-town/">Waingapu</a>, pada '
+                'Jumat 18 Desember 2026, sepekan sebelum Natal. Menurut Waingapu.Com dan Pos '
+                'Kupang, Yonathan Hani datang bersama Tim Pengendalian Inflasi Daerah (TPID). Pos '
+                'Kupang melaporkan stok dan harga aman dan stabil, dengan kenaikan tipis pada '
+                'sebagian barang. Semua jam dalam laporan kami memakai WITA (UTC+8).</p><h2>Apa '
+                'saja yang dicek</h2><p>Menurut Waingapu.Com, tim memeriksa beras, minyak goreng, '
+                'gula, telur, daging, cabai, bawang merah, dan bawang putih. Hani meminta TPID '
+                'memantau harga pangan secara berkala dan tidak menunggu sampai ada lonjakan. Ia '
+                'juga mengingatkan pedagang agar tidak menimbun barang. TPID adalah tim pejabat '
+                'daerah yang bertugas menjaga inflasi tetap terkendali.</p><h2>TNI dan Forkopimda '
+                'ikut mengecek</h2><p>SERGAP melaporkan Dandim 1601/Sumba Timur, Letkol Arm Adwi '
+                'Prasetya, bersama Forkopimda berkeliling pasar pada hari yang sama. Mereka '
+                'memantau beras SPHP, minyak goreng, daging sapi, ikan laut, sayuran, cabai '
+                'keriting, jagung kering, gula, tomat, dan ayam.</p><h2>Harga menurut '
+                'pedagang</h2><p>Laporan pasar Pos Kupang pada 17 Desember mengutip pedagang soal '
+                'kenaikan sejak awal Desember. Angka di bawah adalah keterangan pedagang, bukan '
+                'survei resmi, dan satuannya mengikuti kebiasaan '
+                'setempat.</p><table><thead><tr><th>Barang (satuan)</th><th>Harga '
+                'sebelumnya</th><th>Disebut 17 Desember</th></tr></thead><tbody><tr><td>Tepung '
+                'kanji (per bal)</td><td>Rp120.000</td><td>Rp180.000</td></tr><tr><td>Tepung '
+                'terigu (per karung)</td><td>Rp215.000</td><td>Rp250.000</td></tr><tr><td>Telur '
+                '(per ikat)</td><td>Rp280.000</td><td>Rp320.000</td></tr><tr><td>Kacang brenebon '
+                '(per kg)</td><td>Rp50.000</td><td>Rp70.000</td></tr><tr><td>Tomat (per '
+                'kg)</td><td>Rp11.000 pada '
+                'November</td><td>Rp16.000</td></tr></tbody></table><p>Laporan Pos Kupang 18 '
+                'Desember menambahkan bahwa kenaikan telur tahun ini lebih kecil dari tahun lalu: '
+                'sekitar Rp60.000 per tray dibanding Rp75.000. Satuan kedua laporan berbeda, jadi '
+                'jangan dibandingkan baris demi baris.</p><h2>Apa artinya bagi pengunjung, warga, '
+                'dan investor</h2><p>Pengunjung dan warga di Waingapu seharusnya menemukan stok '
+                'pangan yang cukup selama Natal dan Tahun Baru, dengan kenaikan tipis pada '
+                'sebagian barang; pasar paling ramai pukul 05.00 sampai 08.00 dan pada sore hari. '
+                'Bagi investor dan pedagang, peninjauan ini menunjukkan pemerintah daerah memantau '
+                'rantai pasok dan penimbunan saat permintaan memuncak. Ini pernyataan pejabat dan '
+                'pedagang, bukan data statistik harga. <a href="/id/plan/">Halaman perencanaan '
+                'perjalanan</a> kami memuat panduan praktis terbaru.</p>',
+        'faq': [['Apakah stok pangan di Waingapu aman untuk Natal?',
+                 'Pos Kupang melaporkan pada 18 Desember 2026 bahwa stok dan harga di Pasar Inpres '
+                 'Matawai aman dan stabil, dengan kenaikan tipis pada sebagian barang.'],
+                ['Harga apa yang naik?',
+                 'Pedagang yang dikutip Pos Kupang pada 17 Desember 2026 menyebut tepung kanji, '
+                 'tepung terigu, telur, kacang brenebon, dan tomat.']]},
+ 'sources': [['Waingapu.Com: Wakil Bupati minta TPID Sumba Timur pantau harga pangan secara '
+              'berkala tanpa tunggu ada lonjakan (18 Dec 2026)',
+              'https://www.waingapu.com/wakil-bupati-minta-tpid-sumba-timur-pantau-harga-pangan-secara-berkala-tanpa-tunggu-ada-lonjakan/'],
+             ['Pos Kupang: Wabup Sumba Timur sidak Pasar Inpres Waingapu, cek stok pangan (18 Dec '
+              '2026)',
+              'https://kupang.tribunnews.com/regional-ntt/990823/wabup-sumba-timur-sidak-pasar-inpres-waingapu-cek-stok-pangan'],
+             ['Pos Kupang: Jelang Natal 2026, Pasar Inpres Matawai mulai ramai dan harga barang '
+              'naik (17 Dec 2026)',
+              'https://kupang.tribunnews.com/regional-ntt/990693/jelang-natal-2026-pasar-inpres-matawai-mulai-ramai-dan-harga-barang-naik'],
+             ['SERGAP: Jelang Nataru 2026, Dandim 1601/Sumba Timur bersama Forkopimda sidak pasar '
+              'pantau harga sembako (18 Dec 2026)',
+              'https://sergap.co.id/2026/12/18/jelang-nataru-2026-dandim-1601-sumba-timur-bersama-forkopimda-sidak-pasar-pantau-harga-sembako/']],
+ 'image': {'ai': False,
+           'credit': 'Marissajov',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Dusk_at_Waingapu.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: dusk over Waingapu, East Sumba. It does not show the '
+                             'market or the inspection in this story. Photo: Marissajov, CC BY-SA '
+                             '4.0.',
+                       'es': 'Foto de archivo: atardecer en Waingapu, Sumba Oriental. No muestra '
+                             'el mercado ni la inspección de esta noticia. Foto: Marissajov, CC '
+                             'BY-SA 4.0.',
+                       'id': 'Foto arsip: senja di Waingapu, Sumba Timur. Foto ini tidak '
+                             'menunjukkan pasar atau peninjauan dalam berita ini. Foto: '
+                             'Marissajov, CC BY-SA 4.0.'}}},
+{'section': 'news',
+ 'slug': 'm6-3-earthquake-off-sabu-raijua-felt-east-sumba-no-tsunami-december-2026',
+ 'slugs': {'es': 'terremoto-6-3-sabu-raijua-sentido-sumba-oriental-sin-tsunami-diciembre-2026',
+           'id': 'gempa-m6-3-laut-sabu-raijua-terasa-sumba-timur-tak-berpotensi-tsunami-2026'},
+ 'date': '2026-12-19',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'keywords': {'en': ['earthquake Sumba December 2026',
+                     'Sabu Raijua earthquake',
+                     'BMKG earthquake NTT',
+                     'is there a tsunami risk Sumba',
+                     'earthquake felt East Sumba'],
+              'es': ['terremoto Sumba diciembre 2026',
+                     'terremoto Sabu Raijua',
+                     'sismo NTT BMKG',
+                     'tsunami Sumba'],
+              'id': ['gempa Sumba Timur 18 Desember 2026',
+                     'gempa Sabu Raijua',
+                     'gempa M6,3 NTT',
+                     'BMKG gempa tidak berpotensi tsunami']},
+ 'en': {'title': 'Magnitude 6.3 quake off Sabu Raijua felt in East Sumba, no tsunami',
+        'dek': 'BMKG says the deep offshore quake on 18 December reached intensity IV in East '
+               'Sumba. No tsunami risk and no damage reports in the first accounts.',
+        'answer': 'A deep earthquake offshore of Sabu Raijua struck at 15:06 WITA on Friday 18 '
+                  'December 2026. BMKG first reported magnitude 6.8, then revised it to 6.3; the '
+                  "US Geological Survey gives 5.9. BMKG's shaking map shows intensity IV on the "
+                  'MMI scale in East Sumba, and no tsunami potential. The first reports from BNPB '
+                  'and local media mention no damage or casualties.',
+        'keys': ['Time: 15:06 WITA (14:06 WIB) on Friday 18 December 2026, at sea about 101 km '
+                 'northwest of Sabu Raijua, at a depth of about 98 to 104 km.',
+                 'BMKG revised its magnitude from 6.8 to 6.3; USGS lists 5.9 at about 104 km '
+                 'depth.',
+                 'Shaking: intensity IV to V MMI in Sabu Raijua, IV in East Sumba and II to III in '
+                 'Southwest Sumba.',
+                 'BMKG and BNPB: no tsunami potential.',
+                 'No damage or casualties were reported in the early accounts; BNPB asked people '
+                 'to stay calm and follow official information.'],
+        'visitors': 'If you are in East Sumba, expect no tsunami warning for this event. Light '
+                    'shaking was felt, and there was no reported damage in the early accounts. '
+                    'Follow BMKG and BNPB for updates and move out of any building with new '
+                    'cracks.',
+        'body': '<p>An earthquake struck the sea off Sabu Raijua at 15:06 WITA on Friday 18 '
+                'December 2026, and people in <a href="/en/places/waingapu-town/">East Sumba</a> '
+                "felt it, according to ANTARA, Media Indonesia and Pos Kupang. Indonesia's weather "
+                'and geophysics agency, BMKG, first announced magnitude 6.8 and then revised it to '
+                '6.3. The US Geological Survey lists 5.9. Agencies often differ in the first '
+                'hours, so treat the exact number with care. All times are WITA '
+                '(UTC+8).</p><h2>Where it happened and how deep</h2><p>BMKG placed the epicentre '
+                'at sea, about 101 km northwest of Sabu Raijua, at 9.77 degrees south and 121.36 '
+                'degrees east, at a depth of about 104 km. Other reports give 98 km. This is an '
+                'intermediate-depth quake, caused by deformation of rock inside a tectonic plate, '
+                'according to BMKG. Deep quakes are usually felt over a wide area but cause less '
+                'surface damage than shallow ones of the same size.</p><h2>Shaking in Sumba and '
+                'beyond</h2><p>The BMKG shaking map, quoted by ANTARA, shows intensity IV to V on '
+                'the MMI scale in Sabu Raijua and IV in East Sumba. MMI IV means most people '
+                'indoors feel it and hanging objects swing. Pos Kupang and other reports list '
+                'lighter shaking in Southwest Sumba (II to III) and shaking felt as far as Lombok '
+                'and Bali.</p><h2>Tsunami and damage</h2><p>BMKG and BNPB both said, based on '
+                'modelling, that the quake had no tsunami potential. In the first accounts we '
+                'read, there were no reports of damage or casualties, and no aftershocks had been '
+                'recorded at that stage. A BNPB spokesperson, Berton Panjaitan, urged people to '
+                'stay calm, avoid damaged or cracked buildings and rely only on official '
+                'information. We have not seen later damage reports.</p><h2>What it means for '
+                'visitors, residents and investors</h2><p>Visitors and residents in East Sumba '
+                'felt light shaking but, in the early reports, no damage and no tsunami threat. '
+                'Check that your accommodation has no new cracks, know the exits, and follow BMKG '
+                'and BNPB for updates, including any aftershocks. For investors and property '
+                'owners, a quake like this is a reminder to check building standards and '
+                'insurance. It is not evidence of damage. Our <a href="/en/plan/">trip planning '
+                'page</a> lists current practical guides.</p>',
+        'faq': [['Was there a tsunami risk after the 18 December 2026 earthquake?',
+                 'No. BMKG and BNPB said modelling showed no tsunami potential for the offshore '
+                 'quake.'],
+                ['Was the earthquake felt in Sumba?',
+                 "Yes. BMKG's map shows intensity IV in East Sumba and II to III in Southwest "
+                 'Sumba, according to ANTARA and Pos Kupang.']]},
+ 'es': {'title': 'Un sismo de 6,3 frente a Sabu Raijua se nota en Sumba Oriental',
+        'dek': 'La agencia BMKG descarta un tsunami. El seísmo profundo del 18 de diciembre '
+               'alcanzó intensidad IV en Sumba Oriental y, en los primeros informes, sin daños.',
+        'answer': 'Un terremoto profundo frente a la costa de Sabu Raijua se produjo a las 15:06 '
+                  'WITA del viernes 18 de diciembre de 2026. La agencia indonesia BMKG anunció '
+                  'primero una magnitud de 6,8 y luego la rebajó a 6,3; el Servicio Geológico de '
+                  'EE. UU. la fija en 5,9. El mapa de sacudidas de BMKG marca intensidad IV '
+                  '(escala MMI) en Sumba Oriental y descarta un tsunami. Los primeros informes no '
+                  'mencionan daños ni víctimas.',
+        'keys': ['Hora: 15:06 WITA (14:06 WIB) del viernes 18 de diciembre de 2026, en el mar a '
+                 'unos 101 km al noroeste de Sabu Raijua y a unos 98 o 104 km de profundidad.',
+                 'BMKG rebajó la magnitud de 6,8 a 6,3; el USGS indica 5,9 a unos 104 km de '
+                 'profundidad.',
+                 'Sacudida: intensidad IV a V (MMI) en Sabu Raijua, IV en Sumba Oriental y II a '
+                 'III en Sumba Suroccidental.',
+                 'BMKG y BNPB: sin potencial de tsunami.',
+                 'Los primeros informes no mencionan daños ni víctimas; BNPB pidió calma y seguir '
+                 'la información oficial.'],
+        'visitors': 'Si está en Sumba Oriental, este seísmo no conlleva alerta de tsunami. Se notó '
+                    'una sacudida leve y, en los primeros informes, no hubo daños. Siga a BMKG y '
+                    'BNPB y salga de cualquier edificio con grietas nuevas.',
+        'body': '<p>Un terremoto sacudió el mar frente a Sabu Raijua a las 15:06 WITA del viernes '
+                '18 de diciembre de 2026, y se sintió en <a href="/es/places/waingapu-town/">Sumba '
+                'Oriental</a>, según ANTARA, Media Indonesia y Pos Kupang. La agencia '
+                'meteorológica y geofísica de Indonesia, BMKG, anunció primero una magnitud de 6,8 '
+                'y luego la corrigió a 6,3. El Servicio Geológico de EE. UU. (USGS) da 5,9. Las '
+                'agencias suelen discrepar en las primeras horas, así que conviene tomar la cifra '
+                'exacta con cautela. Todas las horas son WITA (UTC+8).</p><h2>Dónde ocurrió y a '
+                'qué profundidad</h2><p>BMKG situó el epicentro en el mar, a unos 101 km al '
+                'noroeste de Sabu Raijua, a 9,77 grados de latitud sur y 121,36 grados de longitud '
+                'este, y a unos 104 km de profundidad. Otros informes hablan de 98 km. Según BMKG, '
+                'es un seísmo de profundidad intermedia, provocado por la deformación de la roca '
+                'dentro de una placa tectónica. Los terremotos profundos suelen notarse en una '
+                'zona amplia, pero dañan menos la superficie que los superficiales de la misma '
+                'magnitud.</p><h2>Las sacudidas en Sumba y más allá</h2><p>El mapa de sacudidas de '
+                'BMKG, citado por ANTARA, marca intensidad IV a V (escala MMI) en Sabu Raijua y IV '
+                'en Sumba Oriental. La intensidad IV significa que la mayoría de la gente la nota '
+                'en interiores y que los objetos colgados oscilan. Pos Kupang y otros medios '
+                'señalan sacudidas más leves en Sumba Suroccidental (II a III) y percepción hasta '
+                'Lombok y Bali.</p><h2>Tsunami y daños</h2><p>BMKG y BNPB afirmaron, según la '
+                'modelización, que el seísmo no tenía potencial de tsunami. En los primeros '
+                'informes que hemos leído no constan daños ni víctimas, y en ese momento no se '
+                'había registrado ninguna réplica. El portavoz de BNPB, Berton Panjaitan, pidió '
+                'calma, evitar edificios dañados o agrietados y atenerse a la información oficial. '
+                'No hemos visto informes posteriores sobre daños.</p><h2>Qué significa para '
+                'visitantes, residentes e inversores</h2><p>Visitantes y residentes de Sumba '
+                'Oriental notaron una sacudida leve, pero los primeros informes no hablan de daños '
+                'ni de amenaza de tsunami. Compruebe que su alojamiento no tenga grietas nuevas, '
+                'localice las salidas y siga a BMKG y BNPB para conocer novedades, incluidas '
+                'posibles réplicas. Para inversores y propietarios, un seísmo así recuerda la '
+                'importancia de revisar las normas de construcción y los seguros; no es prueba de '
+                'daños. Nuestra <a href="/es/plan/">página para planificar el viaje</a> reúne '
+                'guías prácticas actualizadas.</p>',
+        'faq': [['¿Hubo riesgo de tsunami tras el terremoto del 18 de diciembre de 2026?',
+                 'No. BMKG y BNPB indicaron que la modelización no mostraba potencial de tsunami '
+                 'para este seísmo en alta mar.'],
+                ['¿Se sintió el terremoto en Sumba?',
+                 'Sí. El mapa de BMKG marca intensidad IV en Sumba Oriental y II a III en Sumba '
+                 'Suroccidental, según ANTARA y Pos Kupang.']]},
+ 'id': {'title': 'Gempa M6,3 Sabu Raijua terasa di Sumba Timur, tanpa potensi tsunami',
+        'dek': 'BMKG mencatat gempa menengah pada Jumat 18 Desember itu terasa IV MMI di Sumba '
+               'Timur. Tidak ada potensi tsunami dan belum ada laporan kerusakan.',
+        'answer': 'Gempa bumi menengah mengguncang laut barat laut Sabu Raijua pukul 15.06 WITA, '
+                  'Jumat 18 Desember 2026. BMKG awalnya mencatat magnitudo 6,8 lalu memperbaruinya '
+                  'menjadi 6,3; USGS mencatat 5,9. Peta guncangan BMKG menunjukkan intensitas IV '
+                  'MMI di Sumba Timur dan tidak ada potensi tsunami. Laporan awal BNPB dan media '
+                  'lokal tidak menyebut kerusakan atau korban.',
+        'keys': ['Waktu: pukul 15.06 WITA (14.06 WIB), Jumat 18 Desember 2026, di laut sekitar 101 '
+                 'km barat laut Sabu Raijua, kedalaman sekitar 98 sampai 104 km.',
+                 'BMKG memperbarui magnitudo dari 6,8 menjadi 6,3; USGS mencatat 5,9 pada '
+                 'kedalaman sekitar 104 km.',
+                 'Guncangan: IV sampai V MMI di Sabu Raijua, IV MMI di Sumba Timur, dan II sampai '
+                 'III MMI di Sumba Barat Daya.',
+                 'BMKG dan BNPB: tidak berpotensi tsunami.',
+                 'Laporan awal tidak menyebut kerusakan atau korban; BNPB mengimbau warga tetap '
+                 'tenang dan mengikuti informasi resmi.'],
+        'visitors': 'Jika Anda di Sumba Timur, gempa ini tidak disertai peringatan tsunami. '
+                    'Guncangan ringan terasa dan laporan awal tidak menyebut kerusakan. Pantau '
+                    'BMKG dan BNPB, dan keluar dari bangunan yang retak baru.',
+        'body': '<p>Gempa bumi mengguncang laut di barat laut Sabu Raijua pukul 15.06 WITA, Jumat '
+                '18 Desember 2026, dan terasa di <a href="/id/places/waingapu-town/">Sumba '
+                'Timur</a>, menurut ANTARA, Media Indonesia, dan Pos Kupang. Badan Meteorologi, '
+                'Klimatologi, dan Geofisika (BMKG) awalnya mengumumkan magnitudo 6,8 lalu '
+                'memperbaruinya menjadi 6,3. Survei Geologi Amerika Serikat (USGS) mencatat 5,9. '
+                'Angka antarlembaga sering berbeda pada jam-jam awal, jadi gunakan angka pastinya '
+                'dengan hati-hati. Semua jam memakai WITA (UTC+8).</p><h2>Lokasi dan kedalaman '
+                'gempa</h2><p>BMKG menempatkan pusat gempa di laut, sekitar 101 km barat laut Sabu '
+                'Raijua, pada 9,77 derajat Lintang Selatan dan 121,36 derajat Bujur Timur, dengan '
+                'kedalaman sekitar 104 km. Laporan lain menyebut 98 km. Menurut BMKG, ini gempa '
+                'menengah akibat deformasi batuan di dalam lempeng. Gempa dalam biasanya terasa di '
+                'wilayah luas, tetapi merusak permukaan lebih ringan daripada gempa dangkal dengan '
+                'magnitudo sama.</p><h2>Guncangan di Sumba dan sekitarnya</h2><p>Peta guncangan '
+                'BMKG, yang dikutip ANTARA, menunjukkan intensitas IV sampai V MMI di Sabu Raijua '
+                'dan IV MMI di Sumba Timur. IV MMI berarti sebagian besar orang di dalam rumah '
+                'merasakannya dan benda yang digantung bergoyang. Pos Kupang dan media lain '
+                'mencatat guncangan lebih ringan di Sumba Barat Daya (II sampai III MMI) serta '
+                'terasa hingga Lombok dan Bali.</p><h2>Tsunami dan kerusakan</h2><p>BMKG dan BNPB '
+                'menyatakan, berdasarkan pemodelan, gempa ini tidak berpotensi tsunami. Dalam '
+                'laporan awal yang kami baca tidak ada laporan kerusakan atau korban, dan belum '
+                'tercatat gempa susulan pada saat itu. Juru bicara BNPB Berton Panjaitan mengimbau '
+                'warga tetap tenang, menghindari bangunan rusak atau retak, dan hanya mengikuti '
+                'informasi resmi. Kami belum melihat laporan kerusakan yang lebih baru.</p><h2>Apa '
+                'artinya bagi pengunjung, warga, dan investor</h2><p>Pengunjung dan warga Sumba '
+                'Timur merasakan guncangan ringan, tetapi laporan awal tidak menyebut kerusakan '
+                'atau ancaman tsunami. Periksa apakah penginapan Anda memiliki retakan baru, '
+                'kenali jalur keluar, dan pantau BMKG serta BNPB untuk kabar terbaru termasuk '
+                'gempa susulan. Bagi investor dan pemilik properti, gempa seperti ini mengingatkan '
+                'pentingnya standar bangunan dan asuransi; ini bukan bukti adanya kerusakan. <a '
+                'href="/id/plan/">Halaman perencanaan perjalanan</a> kami memuat panduan praktis '
+                'terbaru.</p>',
+        'faq': [['Apakah ada risiko tsunami setelah gempa 18 Desember 2026?',
+                 'Tidak. BMKG dan BNPB menyatakan pemodelan menunjukkan gempa di laut ini tidak '
+                 'berpotensi tsunami.'],
+                ['Apakah gempa terasa di Sumba?',
+                 'Ya. Peta BMKG menunjukkan IV MMI di Sumba Timur dan II sampai III MMI di Sumba '
+                 'Barat Daya, menurut ANTARA dan Pos Kupang.']]},
+ 'sources': [['ANTARA: BNPB imbau warga ikuti arahan resmi pascagempa 6,3 Sabu Raijua (18 Dec '
+              '2026)',
+              'https://www.antaranews.com/berita/5927504/bnpb-imbau-warga-ikuti-arahan-resmi-pascagempa-63-sabu-raijua'],
+             ['Media Indonesia: Gempa M 6,3 guncang Sabu Raijua NTT, BNPB: tidak berpotensi '
+              'tsunami (18 Dec 2026)',
+              'https://mediaindonesia.com/nusantara/968975/gempa-m-63-guncang-sabu-raijua-ntt-bnpb-tidak-berpotensi-tsunami'],
+             ['Pos Kupang: Gempa 6,3 magnitudo guncang Sabu Raijua, BMKG pastikan tak berpotensi '
+              'tsunami (18 Dec 2026)',
+              'https://kupang.tribunnews.com/provinsi-ntt/990788/gempa-63-magnitudo-guncang-sabu-raijua-bmkg-pastikan-tak-berpotensi-tsunami'],
+             ['Kompas: BMKG sebut gempa M 6,8 Flores dipicu deformasi batuan dalam lempeng (18 Dec '
+              '2026)',
+              'https://regional.kompas.com/read/2026/12/18/182020278/bmkg-sebut-gempa-m-68-flores-dipicu-deformasi-batuan-dalam-lempeng'],
+             ['USGS: M 5.9 earthquake, Nusa Tenggara region, 18 Dec 2026',
+              'https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx']],
+ 'image': {'ai': False,
+           'credit': 'Zahrasrtn',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Sumba_Pulau_Seribu_Bukit.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: hills of Sumba, the island of a thousand hills. It does '
+                             'not show the earthquake or its effects. Photo: Zahrasrtn, CC BY-SA '
+                             '4.0.',
+                       'es': 'Foto de archivo: colinas de Sumba, la isla de las mil colinas. No '
+                             'muestra el terremoto ni sus efectos. Foto: Zahrasrtn, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: perbukitan Sumba, pulau seribu bukit. Foto ini tidak '
+                             'menunjukkan gempa atau dampaknya. Foto: Zahrasrtn, CC BY-SA 4.0.'}}},
 {'section': 'business',
  'slug': 'east-sumba-digital-development-expo-umkm-festival-taman-sandalwood-2026',
  'slugs': {'es': 'expo-digital-festival-pymes-taman-sandalwood-waingapu-sumba-oriental-2026',
@@ -11,7 +480,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'image': {'ai': False,
            'credit': '06Ivonne',
            'license': 'CC BY-SA 4.0',
