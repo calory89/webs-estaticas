@@ -3,7 +3,7 @@ const $q = TB.kolaboro__q, $s = TB.kolaboro__s, $t = TB.kolaboro__t;   // n40 k4
 import { placesForMarket } from './kbx_tr_places.js';
 import { TB } from './kbx_strings.js';
 const MODELS = ['claude-haiku-5-5', 'claude-sonnet-5-5'];
-const MAX_TEXT = 14000;
+const MAX_TEXT = 14000, MAX_OUT = 3000;
 const PER_IP_HOUR = 3;
 const PROMPT = `You are the research agent of Kolaboro, a company that protects people who buy property abroad, especially off-plan.
 Below is the text of a web page about a property project. Extract ONLY what the page itself says. Never guess, never accuse.
@@ -411,7 +411,7 @@ const AI_TIMEOUT = model => /opus/.test(model) ? 120000 : /sonnet/.test(model) ?
 async function anthropic(env, body, opts) {
 if (!(await aiAllowed())) { const e = new Error($q.Q); e.budget = true; throw e; }
 if (body && /sonnet|opus/.test(String(body.model || ''))) body = Object.assign({}, body, { model: $q.R });
-if (body && (body.max_tokens || 0) > 2000) body = Object.assign({}, body, { max_tokens: 2000 });
+if (body && (body.max_tokens || 0) > MAX_OUT) body = Object.assign({}, body, { max_tokens: MAX_OUT });
 const ms = (opts && opts.timeoutMs) || AI_TIMEOUT(String(body && body.model || ''));
 let r;
 try { r = await fetch($q.S, { method: 'POST', headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': $q.T, 'content-type': $q.U }, body: JSON.stringify(body), signal: AbortSignal.timeout(ms) }); }
@@ -885,7 +885,7 @@ try { await rpc($q.dl, { p_wkey: WKEY, p_items: items }); } catch (e) { return j
 return json({ ok: true, stored: items.length, run: cl.run_id });
 }
 let _evk = null;
-const evalKey = () => _evk || (_evk = sha([DESK_SYSTEM, PROMPT, INJ.map(String).join('\n'), HIDDEN_STYLE, pageParts, scanInjection, cleanReport, consensus, critNorm, deskReview, claude, MODELS.join(','), QFIELDS.join(','), qnorm, quoteSpan, verifyQuotes, evCheck].map(String).join('\n#\n')));
+const evalKey = () => _evk || (_evk = sha([DESK_SYSTEM, PROMPT, INJ.map(String).join('\n'), HIDDEN_STYLE, pageParts, scanInjection, cleanReport, consensus, critNorm, deskReview, claude, MODELS.join(','), QFIELDS.join(','), qnorm, quoteSpan, verifyQuotes, evCheck, MAX_OUT].map(String).join('\n#\n')));
 function evGet(o, path) { return String(path || '').split('.').reduce((a, k) => (a == null ? a : a[k]), o); }
 function evCheck(o, c) {
 const v = evGet(o, c.field), str = v == null ? '' : typeof v === $q.l ? v : JSON.stringify(v);
@@ -910,7 +910,7 @@ return { field: c.field, op: c.op, expected: c.value === undefined ? null : c.va
 }
 async function asset(env, p) { const r = await env.ASSETS.fetch(new Request($q.du + p)); if (!r.ok) throw new Error($q.dv + p + ' ' + r.status); return r.text(); }
 async function evalRun(req, env, ctx) {
-if (!env.ANTHROPIC_API_KEY) return json({ error: $q.am }, 503);
+if (!env.ANTHROPIC_API_KEY) return json({ error: $q.am }, 503); if (!(await aiAllowed())) return json({ skipped: 'budget' });
 const t0 = Date.now(), spec = JSON.parse(await asset(env, $q.dw)), files = {};
 let all = await asset(env, $q.dw);
 for (const c of spec.cases) { files[c.id] = await asset(env, $q.dx + c.id + '.html'); all += files[c.id]; }
@@ -932,7 +932,7 @@ results.sort((a, b) => a.id < b.id ? -1 : 1);
 const kinds = {}; results.forEach(r => { const k = kinds[r.kind] || (kinds[r.kind] = { passed: 0, total: 0 }); k.total++; if (r.pass) k.passed++; });
 const out = { run_at: new Date().toISOString(), models: [...models], prompt_sha256: await promptSha(), fixtures_sha256: await sha(all), cases_passed: results.filter(r => r.pass).length, cases_total: results.length,
 checks_passed: results.reduce((a, r) => a + r.checks.filter(k => k.ok).length, 0), checks_total: results.reduce((a, r) => a + r.checks.length, 0), by_kind: kinds, seconds: Math.round((Date.now() - t0) / 1000), consensus: totalF ? { second_model: $q.bw, fields_agreed: agreeF, fields_compared: totalF, cases_with_disagreement: disagree } : null, quotes: qcSum, results };
-out.commit = commit; out.code_key = key;
+out.commit = commit; out.code_key = key; if (results.some(r => r.error === $q.Q)) return json({ skipped: 'budget', cases_done: results.filter(r => r.error !== $q.Q).length });
 try { await rpc($q.dB, { p_wkey: WKEY, p_commit: key, p_result: out }); } catch (e) { return json({ error: $q.dC }, 500); }
 return json({ ok: true, cases_passed: out.cases_passed, cases_total: out.cases_total });
 }

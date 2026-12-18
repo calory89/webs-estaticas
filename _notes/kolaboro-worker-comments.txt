@@ -4293,6 +4293,9 @@ Comments removed from the kolaboro.com worker modules on 26 Nov 2026 (n40 k19, w
 @line 468: Haiku 5.5 prompts over 100K tokens cost 5 times more
 @line 471: Hard deadline per model call (covers connect, headers and reading the body): a hung model must not hold a request for minutes.
 @line 475: 9 Nov 2026 (owner): Kolaboro AI capped at 10 USD a week in total -> website calls run on Haiku only, at most 2000 output tokens
+@line 475: 18 Dec 2026: the output limit is now the constant MAX_OUT at the top of the file, back at 3000 (the value the desk review was built and evaluated with: 18 of 18 on 3-5 Nov with this same prompt).
+@line 475: With 2000 the JSON answer was cut off before its end ('stop max_tokens'): 9 to 11 of the 18 evaluation cases failed that way on 26 Nov. On 18 Dec only 1 of 206 public page checks ended well while the day's model calls reached 523 (daily budget used up by 17:00 UTC); whether the same cut explains those is checked with the first evaluation after this change.
+@line 475: The money limits did not change: they are in the database (kolaboro_ai_cfg: 0.80 USD a day, 5.50 USD in 7 days, see kolaboro_ai_budget).
 @line 497: e.g. the token budget ran out before the answer: try the next model
 @line 498: repair, else try the next model
 @line 506: v5: reports carry quoted claims (citations, quote_check); earlier cached reviews have none, so they are not reused
@@ -4339,6 +4342,9 @@ Comments removed from the kolaboro.com worker modules on 26 Nov 2026 (n40 k19, w
 @line 1043: ---------- Daily evaluation of the desk review (fixtures at /open/evals/, results at /api/open/evals) ----------
 @line 1056: independent re-check: every quote the report cites is in the fixture's visible text
 @line 1072: re-evaluate whenever the desk review code, its prompts or models, or the fixtures and checks change
+@line 1072: 18 Dec 2026: MAX_OUT is part of the key (the output limit changes the answers; the cut to 2000 on 9 Nov was never evaluated because it was not).
+@line 1072: An evaluation does not start while the AI budget is used up, and a run in which the budget ran out is not stored: kolaboro_eval_start2 removes the unfinished row after 20 minutes, so the same build is evaluated again when there is budget.
+@line 1072: Why: on 18 Dec at 17:00 UTC a run stored 2 of 18 with 12 cases ending in 'daily AI budget reached'. That row is a budget gap, not a measurement of the review.
 @line 1096: ---------- Errors seen in visitors' browsers and Content-Security-Policy reports (no personal data: page path, message, script origin) ----------
 @line 1111: n31t: public aggregate on /engineering/checks/
 @line 1115: ---------- Public log as a Merkle tree of daily heads: signed checkpoint (C2SP signed-note), inclusion and consistency proofs ----------
