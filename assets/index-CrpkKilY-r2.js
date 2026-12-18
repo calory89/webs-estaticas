@@ -1,0 +1,1 @@
+import{a as e,c as s}from"./vendor-query-C35o-hrq-r2.js";import{u}from"./index-ILx4ETC5-r2.js";var c=s[" useId ".trim().toString()]||(()=>{}),i=0;function f(t){const[r,a]=e.useState(c());return u(()=>{a(o=>o??String(i++))},[t]),t||(r?`radix-${r}`:"")}export{f as u};

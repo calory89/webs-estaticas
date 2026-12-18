@@ -1,0 +1,1 @@
+import{C as e}from"./claimGuideIndex-Dw9V_WpV-r2.js";import{S as t}from"./growthPages-p63Getkk-r2.js";const m=r=>[...e.filter(o=>o.caseType===r).sort((o,s)=>+!!o.sector-+!!s.sector).slice(0,4).map(o=>({to:`/claims/${o.slug}`,label:o.title,body:o.description})),...t[r]||[]].slice(0,4);export{m as g};

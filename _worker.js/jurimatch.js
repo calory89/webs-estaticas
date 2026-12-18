@@ -63,43 +63,73 @@ export function normPath(p) {
   return x || '/';
 }
 
+// What happened while one request was answered (for the Server-Timing header and for the page cache):
+// `stale` when a database read failed and an older copy was used, `page` = hit | miss for the page cache.
+const REQ_NOTES = new WeakMap();
+const note = (ctx, k, v) => { try { const n = REQ_NOTES.get(ctx) || {}; n[k] = v; REQ_NOTES.set(ctx, n); } catch (e) { /* ctx is not an object in some tests */ } };
+const notes = (ctx) => { try { return REQ_NOTES.get(ctx) || {}; } catch (e) { return {}; } };
+
 // Database reads, cached at the edge for an hour (the app always loads fresh data itself).
+// Mejora 301 (19-dic): each read is kept for a day, not an hour, with the time it was made. For the first hour
+// it is used as before. After that the database is asked again, and if it does not answer (down, slow, an
+// error) the older copy is used instead of nothing: a listing then keeps its firms and a profile its facts
+// during a database outage, where they used to lose them or answer 404.
+// Mejora 309 (19-dic): while the database is not answering (a read timed out, the connection failed or it
+// answered 5xx), reads that have an older copy use it at once for the next 30 s, instead of each request
+// waiting up to 8 s for another timeout. A read with no copy at all still tries. The pause is kept per table
+// or function, so one function that keeps failing does not hold back the reads of the others.
+const SB_FRESH_MS = 3600e3;
+const SB_KEEP_S = 86400;
+const SB_PAUSE_MS = 30e3;
+const sbDown = new Map();
+async function sbCached(kind, url, ctx, read) {
+  const resource = url.slice(SB.length).split('?')[0];
+  const cache = caches.default;
+  const key = new Request('https://jurimatch-edge-cache.internal/v2/' + kind + '/' + encodeURIComponent(url));
+  const hit = await cache.match(key).catch(() => null); // Mejora 002: a cache error falls back to the database
+  const old = hit ? await hit.json().catch(() => null) : null;
+  const usable = !!old && typeof old.at === 'number' && 'v' in old;
+  if (usable && Date.now() - old.at < SB_FRESH_MS) return old.v;
+  if (usable && Date.now() < (sbDown.get(resource) || 0)) { note(ctx, 'stale', true); return old.v; }
+  let fresh;
+  try { fresh = await read(); sbDown.delete(resource); } catch (e) { fresh = undefined; sbDown.set(resource, Date.now() + SB_PAUSE_MS); }
+  if (fresh === undefined || fresh === null) {
+    if (usable) { note(ctx, 'stale', true); return old.v; }
+    return null;
+  }
+  ctx.waitUntil(cache.put(key, new Response(JSON.stringify({ at: Date.now(), v: fresh }), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=' + SB_KEEP_S } })).catch(() => {}));
+  return fresh;
+}
+const SB_HEADERS = { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch' };
 async function sb(path, ctx) {
   const url = SB + path;
-  const cache = caches.default;
-  const key = new Request('https://jurimatch-edge-cache.internal/' + encodeURIComponent(url));
-  const hit = await cache.match(key).catch(() => null); // Mejora 002: a cache error falls back to the database
-  if (hit) return hit.json();
-  // Mejora 023: a database read that takes over 8 s gives up (the page is then served unchanged).
-  const r = await fetch(url, { headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch' }, signal: AbortSignal.timeout(8000) }).catch(() => null);
-  if (!r) return null;
-  if (!r.ok) return null;
-  const data = await r.json();
-  ctx.waitUntil(cache.put(key, new Response(JSON.stringify(data), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=3600' } })));
-  return data;
+  return sbCached('rows', url, ctx, async () => {
+    // Mejora 023: a database read that takes over 8 s gives up (the page is then served unchanged).
+    const r = await fetch(url, { headers: SB_HEADERS, signal: AbortSignal.timeout(8000) });
+    if (r.status >= 500) throw new Error('database ' + r.status);
+    if (!r.ok) return null;
+    return r.json();
+  });
 }
 
 const FIRM_COLS = 'id,firm_name,description,category,typical_model,countries_served,case_types,source,website,last_verified_at,verification_source_url';
 // T3 (27-nov): the profile page gets the same public columns the app reads (useFirmProfile.ts FIRM_PROFILE_FULL_COLS),
 // handed to the app in window.__JM_FIRM so the profile renders without waiting for its own database read.
-const PROFILE_COLS = FIRM_COLS + ',countries_norm,jurisdictions,specialties,fee_models,verified,fee_model_verified,logo_url,min_claim_size,min_claim_threshold,domain_checked_at,domain_resolves,listing_tier';
+const PROFILE_COLS = FIRM_COLS + ',countries_norm,jurisdictions,specialties,fee_models,verified,fee_model_verified,logo_url,min_claim_size,min_claim_threshold,domain_checked_at,domain_resolves,listing_tier,is_winwin';
 // Hand-verified = fee terms confirmed by our team on the firm's own site, less than 12 months ago.
 const isHand = (f) => f.source === CURATED && !!f.last_verified_at && Date.now() - Date.parse(f.last_verified_at) < 365 * 864e5;
 const pgArr = (vals) => '{' + vals.map((v) => '"' + String(v).replace(/(["\\])/g, '\\$1') + '"').join(',') + '}';
 
-// Row count for a PostgREST filter (HEAD + Prefer: count=exact), cached at the edge for an hour.
+// Row count for a PostgREST filter (HEAD + Prefer: count=exact), cached at the edge for an hour
+// (and, like the reads above, answered from the last good copy when the database does not answer).
 async function sbCount(path, ctx) {
   const url = SB + path;
-  const cache = caches.default;
-  const key = new Request('https://jurimatch-edge-cache.internal/count/' + encodeURIComponent(url));
-  const hit = await cache.match(key).catch(() => null); // Mejora 002: a cache error falls back to the database
-  if (hit) return Number(await hit.text());
-  const r = await fetch(url, { method: 'HEAD', headers: { apikey: ANON, authorization: 'Bearer ' + ANON, 'accept-profile': 'jurimatch', prefer: 'count=exact' }, signal: AbortSignal.timeout(8000) }).catch(() => null);
-  if (!r) return null;
-  const m = (r.headers.get('content-range') || '').match(/\/(\d+)$/);
-  if (!m) return null;
-  ctx.waitUntil(cache.put(key, new Response(m[1], { headers: { 'cache-control': 'public, max-age=3600' } })));
-  return Number(m[1]);
+  return sbCached('count', url, ctx, async () => {
+    const r = await fetch(url, { method: 'HEAD', headers: { ...SB_HEADERS, prefer: 'count=exact' }, signal: AbortSignal.timeout(8000) });
+    if (r.status >= 500) throw new Error('database ' + r.status);
+    const m = (r.headers.get('content-range') || '').match(/\/(\d+)$/);
+    return m ? Number(m[1]) : null;
+  });
 }
 
 async function listFirms(list, ctx) {
@@ -192,6 +222,97 @@ const bioList = (xs) => (xs.length <= 1 ? xs.join('') : xs.slice(0, -1).join(', 
 const THE = /^(United Kingdom|United States|Netherlands|United Arab Emirates|Philippines|Czech Republic|Dominican Republic|Bahamas|Gambia|Maldives)$/;
 const bioCountry = (c) => (THE.test(c) ? 'the ' + c : c);
 const hostOf = (u) => String(u || '').replace(/^https?:\/\//i, '').replace(/^www\./i, '').split('/')[0];
+// Mejora 251 (14-dic): the first view of a firm page has the header the app draws (initials on the firm's colour,
+// the name, one line, and a strip with four facts), so the page does not change shape when the app takes over.
+// Same rules as the app: src/lib/firmMonogram.ts (initials, hue), src/lib/seo/firmCity.ts (town) and FirmProfile.tsx.
+const MONO_SKIP = new Set(['the', 'and', '&', 'of', 'y', 'e', 'et', 'und', 'de', 'del', 'la', 'le', 'les', 'los', 'las', 'di', 'da', 'do', 'von', 'van', 'der', 'den', 'für', 'for']);
+const MONO_SUFFIX = /^(llp|llc|ltd|limited|plc|pllc|pc|pa|inc|gmbh|ag|sa|sl|slp|slu|srl|spa|sas|sarl|bv|nv|kg|mbb|partg|ab|as|oy|sp|zoo|s\.?l\.?p?|s\.?a\.?|s\.?r\.?l\.?)$/i;
+const MONO_HUES = [153, 172, 196, 212, 228, 252, 276, 318, 346, 14, 28, 42];
+function firmInitials(name) {
+  const words = String(name || '').replace(/[()[\]{}"'“”‘’.,]/g, ' ').split(/[\s/|-]+/).map((w) => w.trim()).filter((w) => w && /\p{L}|\p{N}/u.test(w));
+  const meaningful = words.filter((w) => !MONO_SKIP.has(w.toLowerCase()) && !MONO_SUFFIX.test(w));
+  const pick = meaningful.length ? meaningful : words;
+  if (!pick.length) return '?';
+  const first = (w) => [...w].find((ch) => /\p{L}|\p{N}/u.test(ch)) || '';
+  const raw = pick.length === 1 ? [...pick[0]].filter((ch) => /\p{L}|\p{N}/u.test(ch)).slice(0, 2).join('') : first(pick[0]) + first(pick[1]);
+  return raw.toLocaleUpperCase() || '?';
+}
+function firmHue(name) {
+  const x = String(name || '').toLowerCase().replace(/\s+/g, ' ').trim();
+  let h = 0x811c9dc5;
+  for (let i = 0; i < x.length; i++) { h ^= x.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return MONO_HUES[h % MONO_HUES.length];
+}
+const NOT_A_CITY = /(-wide\b|\bwide\b|nationwide|countrywide|multiple|several|\boffices?\b|\bonline\b|\bremote\b|\binternational\b|\bglobal\b)/i;
+function firmTown(description) {
+  const d = String(description || '');
+  const i = d.indexOf(' · ');
+  if (i <= 0) return '';
+  let pre = d.slice(0, i).trim();
+  const paren = pre.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+  if (paren) { if (/^\s*(\d+\s+)?offices?\b/i.test(paren[2])) return ''; pre = paren[1].trim(); }
+  if (!pre || pre.length > 40 || NOT_A_CITY.test(pre) || /\d/.test(pre) || !/^\p{Lu}/u.test(pre)) return '';
+  if (pre.split(',')[0].trim().split(/\s+/).length > 4) return '';
+  return pre;
+}
+const someOf = (xs, more) => (xs.length <= 2 ? xs.join(', ') : xs.slice(0, 2).join(', ') + more(xs.length - 2));
+const ES_FEE = { 'No win, no fee': 'Sin éxito no se cobra', 'Conditional fee agreement (CFA)': 'Acuerdo de honorarios condicionados (CFA)', 'Damages-based agreement (DBA)': 'Porcentaje de la indemnización (DBA)', 'Cuota litis (success fee)': 'Cuota litis', 'Quota litis (success fee)': 'Quota litis', 'Erfolgshonorar (success fee)': 'Erfolgshonorar (honorario de éxito)', 'Contingency fee': 'Honorarios contingentes', 'Hybrid (fixed fee plus success fee)': 'Mixto (fijo más éxito)', 'Success fee': 'Honorarios de éxito', 'Litigation funding': 'Financiación de litigios', 'Commission on recovery': 'Comisión sobre lo recuperado' };
+const dayEn = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.getUTCDate() + ' ' + ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][d.getUTCMonth()] + ' ' + d.getUTCFullYear(); };
+const dayEs = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.getUTCDate() + ' de ' + ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'][d.getUTCMonth()] + ' de ' + d.getUTCFullYear(); };
+/** The header of a firm page: initials, hue, the line under the name and the four facts of the strip. */
+function firmHero(f, es, hand, researched, feeOn) {
+  const name = String(f.firm_name).trim();
+  const town = hand ? firmTown(f.description) : '';
+  const uniq = (xs) => { const seen = new Set(); return xs.filter((x) => { const k = String(x || '').trim().toLowerCase(); if (!k || seen.has(k)) return false; seen.add(k); return true; }); };
+  const place = (j) => { const v = String(j).trim(); const cut = v.indexOf(' ('); const head = cut > 0 ? v.slice(0, cut) : v; return head.replace(/(^|[\s-])(\p{Ll})/gu, (_m, a, b) => a + b.toUpperCase()).replace(/(?!^)\b(And|Of|The)\b/g, (x) => x.toLowerCase()) + (cut > 0 ? v.slice(cut) : ''); };
+  const rawCountries = uniq([...(f.countries_served || []), ...(f.jurisdictions || [])]);
+  const rawTypes = uniq([...(f.specialties || []), ...(f.case_types || [])].map((x) => titleCaseLabel(x)));
+  const listed = [...new Set((f.fee_models || []).map((x) => feeLabel(x)).filter(Boolean))];
+  const fees = listed.length ? listed : [feeLabel(f.typical_model)].filter(Boolean);
+  const hasFee = fees.length > 0 || !!clean(f.typical_model).trim();
+  const checked = f.domain_checked_at ? (es ? dayEs(f.domain_checked_at) : dayEn(f.domain_checked_at)) : '';
+  if (es) {
+    const countries = uniq(rawCountries.map(esCountry).filter(Boolean));
+    const types = uniq(rawTypes.map(esType).filter(Boolean)).map((t) => t.charAt(0).toUpperCase() + t.slice(1));
+    const more = (n) => ' y ' + n + ' más';
+    const status = !hasFee ? 'Pida sus condiciones por escrito' : hand ? 'Leídos en su web por nuestro equipo' : researched ? 'Leídos en su web en noviembre de 2026' : f.fee_model_verified ? 'Hallados en su web por una comprobación automática' : 'De fuentes públicas, sin confirmar';
+    const feesEs = fees.map((x) => ES_FEE[x] || x);
+    const bio0 = firmBioEs(f, false, false)[0].replace(name + ' es una ', '').replace(name + ' es un ', '');
+    return {
+      mono: firmInitials(name), hue: firmHue(name), logo: /^https:\/\//.test(String(f.logo_url || '')) ? f.logo_url : '', lead: bio0.charAt(0).toUpperCase() + bio0.slice(1),
+      strip: [
+        ...(town ? [['Sede', town]] : []),
+        ['Trabaja en', countries.length ? someOf(countries, more) : 'No consta'],
+        ['Casos', types.length ? someOf(types, more) : 'No consta'],
+        ['Honorarios', feesEs.length ? someOf(feesEs, more) : hasFee ? 'Constan' : 'No constan', status],
+        ...(!town ? [['Web', hostOf(f.website) || 'No consta', checked ? 'Comprobada el ' + checked : '']] : []),
+      ],
+    };
+  }
+  const more = (n) => ' and ' + n + ' more';
+  const types = rawTypes.map((x) => { const t = x.toLowerCase(); return (t.charAt(0).toUpperCase() + t.slice(1)).replace(/\bchf\b/gi, 'CHF'); });
+  const status = !hasFee ? 'Ask the firm for its terms in writing' : hand ? 'Read on its website by our team' : researched ? 'Read on its website in November 2026' : f.fee_model_verified ? 'Found on its website by an automatic check' : 'From public research, not confirmed';
+  // The line under the name, as in the app (standfirstOf): the checked description without its "Town · " start,
+  // or what the firm is and where it works.
+  const desc = clean(f.description).trim();
+  const cap = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : '');
+  const lead = hand && desc ? cap(desc.includes(' · ') ? desc.slice(desc.indexOf(' · ') + 3) : desc)
+    : researched && desc ? cap(desc.replace(/^Based in [^.]+\.\s*/, ''))
+    : cap(firmBio(f, false, false)[0].replace(name + ' is an ', '').replace(name + ' is a ', ''));
+  // A long description (a firm that wrote its own): its first sentences under the name, as the app does.
+  const short = (t) => { if (t.length <= 220) return t; const cut = t.slice(0, 200); const m = cut.match(/^[\s\S]*[.!?](?=\s)/); return m && m[0].length >= 40 ? m[0] : cut.replace(/\s+\S*$/, '') + '…'; };
+  return {
+    mono: firmInitials(name), hue: firmHue(name), logo: /^https:\/\//.test(String(f.logo_url || '')) ? f.logo_url : '', lead: short(lead),
+    strip: [
+      ...(town ? [['Based in', town]] : []),
+      ['Works in', rawCountries.length ? someOf(rawCountries.map(place), more) : 'Not listed'],
+      ['Cases', types.length ? someOf(types, more) : 'Not listed'],
+      ['Fee terms', fees.length ? someOf(fees, more) : hasFee ? 'On file' : 'None on file', status],
+      ...(!town ? [['Website', f.website ? (f.domain_checked_at ? 'Online at last check' : hostOf(f.website)) : 'None on file', checked ? 'Checked ' + checked : '']] : []),
+    ],
+  };
+}
+
 function firmBio(f, researched, feesChecked) {
   const name = String(f.firm_name).trim();
   const kind = f.category === 'funder' ? 'a litigation funder' : f.category === 'asset_tracer' ? 'an asset tracing firm' : 'a law firm';
@@ -259,7 +380,13 @@ function firmBioEs(f, researched, feesChecked) {
 const ALL_FIRM_COLS = 'id,firm_name,website,source,verified,last_verified_at,domain_checked_at,countries_norm';
 async function readAllPublicFirms(ctx) {
   const pages = await Promise.all(Array.from({ length: 45 }, (_, i) => i * 1000).map((o) => sb('lawyers?select=' + ALL_FIRM_COLS + '&status=eq.active&quarantine_reason=is.null&domain_resolves=is.true&listing_tier=in.(partner,verified_listing)&order=id&limit=1000&offset=' + o, ctx)));
-  return pages.flatMap((x) => x || []);
+  // Mejora 306 (19-dic): a list with a page missing is not a list. When one of the 45 reads fails (and there is
+  // no older copy of it), the firms of that page used to vanish from the list that was then kept for six
+  // hours: their pages answered 404 and they dropped out of the sitemap. Nothing is returned instead, so the
+  // previous complete list stays in use and the next request tries again. (A page past the end is an empty
+  // list, not a failure.)
+  if (pages.some((x) => !Array.isArray(x))) return [];
+  return pages.flat();
 }
 // Mejora 020 (7-dic): the whole list is also kept as one copy for 6 h; after 1 h it is still served at once
 // and refreshed in the background, so the directory and the sitemap no longer wait ~7 s every hour.
@@ -384,9 +511,12 @@ export async function cachedDynamicPage(path, m, ctx) {
   const key = new Request('https://jurimatch-edge-cache.internal/page/' + PAGE_V + '/' + String((m && m.generatedAt) || '').slice(0, 19) + path);
   const cache = caches.default;
   const hit = await cache.match(key).catch(() => null);
-  if (hit) return hit.json();
+  if (hit) { note(ctx, 'page', 'hit'); return hit.json(); }
+  note(ctx, 'page', 'miss');
   const page = await dynamicPage(path, m, ctx);
-  if (page) ctx.waitUntil(cache.put(key, new Response(JSON.stringify(page), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=3600' } })).catch(() => {}));
+  // Mejora 301: a page built from an older copy of the data (database not answering) is served but not kept,
+  // so the page is rebuilt from the database as soon as it answers again.
+  if (page && !notes(ctx).stale) ctx.waitUntil(cache.put(key, new Response(JSON.stringify(page), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=3600' } })).catch(() => {}));
   return page;
 }
 
@@ -559,6 +689,10 @@ async function dynamicPage(path, m, ctx) {
     const nRev = rating && Number(rating.count) > 0 ? Number(rating.count) : 0;
     const avg = nRev && rating.average != null ? Math.round(Number(rating.average) * 10) / 10 : null;
     const quote = researched ? clean(f.typical_model) : '';
+    // Mejora 240 (14-dic): "no win, no fee" in a title only where success terms are on file: a success-based model
+    // among the listed ones, or the sentence read on the firm's own site (hand-verified and researched firms). Most
+    // hand-verified firms have their details checked but no fee terms on file; their title said "No-Win-No-Fee".
+    const feeOn = f.is_winwin === true || /(no.?win|contingen|conditional|\bcfa\b|success|damages.based|\bdba\b|litigation.fund|third.party|funded|no.?cure)/i.test([...(f.fee_models || []), f.typical_model || ''].join(' ')) || ((hand || researched) && !!clean(f.typical_model));
     // Item 056: per-firm link preview image, only where the build made one.
     const ogImg = hand && Array.isArray(m && m.ogFirms) && m.ogFirms.includes(slug) ? ORIGIN + '/og/firms/' + slug + '.png' : null;
     const where = (f.countries_served || []).slice(0, 3).map((c) => String(c).replace(/\b[a-z]/g, (x) => x.toUpperCase())).join(', ');
@@ -571,11 +705,11 @@ async function dynamicPage(path, m, ctx) {
     // F2: "No-Win-No-Fee" only where the fee terms were checked; "Reviews" only where there are reviews.
     const kind = f.category === 'funder' ? 'Litigation Funder Profile' : f.category === 'asset_tracer' ? 'Asset Tracing Firm Profile' : 'Law Firm Profile';
     const nonFirm = !hand && !researched && isNonFirm(f.firm_name);
-    const label = nRev ? 'Client Reviews and Profile' : (hand || (researched && quote)) ? 'No-Win-No-Fee Firm Profile' : nonFirm ? 'Profile' : kind;
+    const label = nRev ? 'Client Reviews and Profile' : ((hand && feeOn) || (researched && quote)) ? 'No-Win-No-Fee Firm Profile' : nonFirm ? 'Profile' : kind;
     if (isEs) {
       const name = String(f.firm_name).trim();
       const whereEs = [...new Set((f.countries_served || []).map(esCountry).filter(Boolean))].slice(0, 3).join(', ');
-      const statusEs = hand ? 'Verificado a mano por JuriMatch' + (f.last_verified_at ? ' el ' + String(f.last_verified_at).slice(0, 10) : '')
+      const statusEs = hand ? 'Verificado a mano por JuriMatch' + (f.last_verified_at ? ' el ' + String(f.last_verified_at).slice(0, 10) : '') + (feeOn ? '' : ': datos leídos en su propia web; honorarios sin confirmar')
         : researched ? 'Condiciones de honorarios leídas en su propia web en noviembre de 2026, sin confirmar con el despacho'
         : wiki ? 'Incluido a partir de Wikidata (datos abiertos); web comprobada por JuriMatch en diciembre de 2026; honorarios sin confirmar'
         : osm ? 'Incluido a partir de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL: openstreetmap.org/copyright); web comprobada por JuriMatch en diciembre de 2026; honorarios sin confirmar'
@@ -584,7 +718,7 @@ async function dynamicPage(path, m, ctx) {
       const bEs = firmBioEs(f, false, false);
       // Mejora 043: the Spanish summary from the record too (what it is, where, which cases), then its status.
       const dEs = bEs[0] + (bEs[1] && /^Entre/.test(bEs[1]) ? ' ' + bEs[1] : '') + (hand ? ' Verificado a mano por JuriMatch.' : researched ? ' Condiciones de honorarios leídas en su propia web, sin confirmar con el despacho.' : ' Honorarios sin confirmar por JuriMatch.') + (nRev ? ' Opiniones de ' + nRev + ' cliente' + (nRev === 1 ? ' verificado.' : 's verificados.') : ' Las opiniones solo vienen de clientes verificados.');
-      const labelEs = nRev ? 'opiniones y ficha' : (hand || (researched && quote)) ? 'ficha del despacho a éxito' : 'ficha del despacho';
+      const labelEs = nRev ? 'opiniones y ficha' : ((hand && feeOn) || (researched && quote)) ? 'ficha del despacho a éxito' : 'ficha del despacho';
       const typesEs = [...new Set((f.case_types || []).map(esType).filter(Boolean))].slice(0, 6).join(', ');
       const firstCountry = (f.countries_norm || []).find((c) => c && isCountry(c));
       return {
@@ -600,7 +734,7 @@ async function dynamicPage(path, m, ctx) {
           ['Estado', statusEs],
           ['Opiniones de clientes', revEs],
           ['Lo que dice su web sobre honorarios', quote ? '«' + quote + '»' : ''],
-          ['Condiciones leídas en', (hand || researched) && f.verification_source_url ? f.verification_source_url : ''],
+          [feeOn ? 'Condiciones leídas en' : 'Datos leídos en', (hand || researched) && f.verification_source_url ? f.verification_source_url : ''],
           ['Países', whereEs],
           ['Tipos de caso', typesEs ? typesEs.charAt(0).toUpperCase() + typesEs.slice(1) : ''],
         ].filter((x) => x[1]),
@@ -615,6 +749,7 @@ async function dynamicPage(path, m, ctx) {
         links: [{ href: '/es/despachos/' + slug + '#write-review', text: 'Escribir una opinión sobre ' + name }, { href: '/es/abogados-a-exito', text: 'Abogados a éxito por tipo de caso y país' }, ...firmLinks(f, m).map((l) => { const pg = ((m && m.pages) || {})[l.href]; const es = pg && (pg.alt || []).find((a) => a.hreflang === 'es'); const ep = es && es.href.replace(ORIGIN, ''); const ePg = ep && m.pages[ep]; return ePg && ePg.h1 ? { href: ep, text: ePg.h1 } : null; }).filter(Boolean), ...twins, ...sibLinks(true), ...(firstCountry ? [{ href: '/es/despachos-por-pais/' + slugify(esCountry(firstCountry) || countryName(firstCountry)), text: 'Todos los despachos en ' + (esCountry(firstCountry) || countryName(firstCountry)) }] : [])],
         crumbs: [['Inicio', '/es'], ['Abogados a éxito', '/es/abogados-a-exito'], [name, path]],
         boot: { slug, firm: f },
+        hero: firmHero(f, true, hand, researched, feeOn),
         extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', '@id': ORIGIN + enPath + '#firm', mainEntityOfPage: ORIGIN + path, ...(f.logo_url ? { logo: f.logo_url, image: f.logo_url } : {}), ...(hand && f.fee_model_verified ? { priceRange: 'Sin éxito no se cobra' } : {}), name, url: ORIGIN + path, inLanguage: 'es', ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), description: dEs.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
       };
     }
@@ -627,11 +762,11 @@ async function dynamicPage(path, m, ctx) {
       lead: d,
       ...(ogImg ? { image: ogImg } : {}),
       facts: [
-        ['Status', hand ? 'Hand-verified by JuriMatch' + (f.last_verified_at ? ' on ' + String(f.last_verified_at).slice(0, 10) : '') : researched ? 'Fee terms read on its own website in November 2026, not yet confirmed with the firm' : wiki ? 'Listed from Wikidata (open data); website checked by JuriMatch in December 2026; fee terms not confirmed'
+        ['Status', hand ? 'Hand-verified by JuriMatch' + (f.last_verified_at ? ' on ' + String(f.last_verified_at).slice(0, 10) : '') + (feeOn ? '' : ': details read on its own website; fee terms not confirmed') : researched ? 'Fee terms read on its own website in November 2026, not yet confirmed with the firm' : wiki ? 'Listed from Wikidata (open data); website checked by JuriMatch in December 2026; fee terms not confirmed'
           : osm ? 'Listed from OpenStreetMap (© OpenStreetMap contributors, ODbL: openstreetmap.org/copyright); website checked by JuriMatch in December 2026; fee terms not confirmed' : 'Indexed from public research, not verified by our team'],
         ['Client reviews', nRev ? (avg != null ? avg + ' out of 5 from ' : '') + nRev + ' verified client' + (nRev === 1 ? '' : 's') : 'No reviews from verified clients yet'],
         ['What its website says about fees', quote ? '"' + quote + '"' : ''],
-        ['Fee terms read on', (hand || researched) && f.verification_source_url ? f.verification_source_url : ''],
+        [feeOn ? 'Fee terms read on' : 'Details read on', (hand || researched) && f.verification_source_url ? f.verification_source_url : ''],
         ['Countries', where],
         ['Fee model', hand && f.typical_model ? feeLabel(f.typical_model) : ''],
         ['Case types', (f.case_types || []).slice(0, 6).map((x) => { const t = titleCaseLabel(x).toLowerCase(); return t.charAt(0).toUpperCase() + t.slice(1); }).join(', ').replace(/\bchf\b/gi, 'CHF')],
@@ -648,6 +783,7 @@ async function dynamicPage(path, m, ctx) {
       links: [{ href: '/firms/' + slug + '#write-review', text: 'Write a review of ' + f.firm_name }, ...firmLinks(f, m), ...twins, ...sibLinks(false), ...[...new Set((f.countries_norm || []).map((c) => String(c).trim().toLowerCase()).filter((c) => c && isCountry(c)))].slice(0, 2).map((c) => ({ href: '/firms/in/' + slugify(c), text: 'Law firms in ' + bioCountry(countryName(c)) }))],
       crumbs: (() => { const c = (f.countries_norm || []).map((x) => String(x).trim()).find((x) => x && isCountry(x)); return c ? [['Home', '/'], ['Firms', '/firms'], ['Law firms in ' + bioCountry(countryName(c)), '/firms/in/' + slugify(c.toLowerCase())], [f.firm_name, path]] : [['Home', '/'], ['Firms', '/firms'], [f.firm_name, path]]; })(),
       boot: { slug, firm: f },
+      hero: firmHero(f, false, hand, researched, feeOn),
       // Mejoras 064-066: same @id and page link as the app, the logo when there is one, and "No win, no fee" only
       // where our team checked the fee terms.
       extraLd: [{ '@context': 'https://schema.org', '@type': 'LegalService', '@id': ORIGIN + enPath + '#firm', mainEntityOfPage: ORIGIN + path, ...(f.logo_url ? { logo: f.logo_url, image: f.logo_url } : {}), ...(hand && f.fee_model_verified ? { priceRange: 'No win, no fee' } : {}), name: f.firm_name, url: ORIGIN + path, ...(f.website ? { sameAs: [f.website] } : {}), ...(where ? { areaServed: (f.countries_served || []).slice(0, 5) } : {}), ...((f.case_types || []).length ? { knowsAbout: (f.case_types || []).slice(0, 8).map((x) => titleCaseLabel(x).toLowerCase()) } : {}), description: d.slice(0, 300), ...(nRev && avg != null ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: avg, reviewCount: nRev, bestRating: 5, worstRating: 1 } } : {}) }],
@@ -805,6 +941,20 @@ const SUMMARY_CSS = '<style id="jm-summary-css">'
   + '#seo-summary ul{list-style:none;padding:0;margin:12px 0 24px;columns:2 260px;column-gap:28px}'
   + '#seo-summary li{break-inside:avoid;padding:5px 0;border-bottom:1px dashed hsl(var(--border,216 23% 89%))}'
   + '#seo-summary>p:last-child{margin-top:48px;padding-top:20px;border-top:1px solid hsl(var(--border,216 23% 89%));font-size:14px;color:hsl(var(--muted-foreground,218 17% 35%))}'
+  + '.jm-hero{position:relative;overflow:hidden;margin:0 0 28px;border:1px solid hsl(var(--border,216 23% 89%));border-radius:24px;background:hsl(var(--card,0 0% 100%))}'
+  + '.jm-hero:before{content:"";position:absolute;inset:0 0 auto 0;height:128px;background:linear-gradient(hsl(var(--mh) 55% 93%),transparent);pointer-events:none}'
+  + '.dark .jm-hero:before{background:linear-gradient(hsl(var(--mh) 30% 15%),transparent)}'
+  + '.jm-hero-top{position:relative;display:flex;align-items:flex-start;gap:24px;padding:32px}'
+  + '.jm-mono{flex:none;display:grid;place-items:center;width:80px;height:80px;border-radius:16px;font:600 24px/1 "Public Sans Variable","Public Sans",system-ui,sans-serif;letter-spacing:.025em;background:hsl(var(--mh) 42% 90%);color:hsl(var(--mh) 48% 24%);box-shadow:inset 0 0 0 1px hsl(var(--mh) 35% 80%)}'
+  + '.dark .jm-mono{background:hsl(var(--mh) 28% 20%);color:hsl(var(--mh) 55% 84%);box-shadow:inset 0 0 0 1px hsl(var(--mh) 25% 30%)}'
+  + '.jm-mono.jm-mono-img,.dark .jm-mono.jm-mono-img{background:#fff;box-shadow:inset 0 0 0 1px hsl(var(--border,216 23% 89%));overflow:hidden}.jm-mono-img img{width:78%;height:78%;object-fit:contain}'
+  + '#seo-summary .jm-hero h1{font-size:clamp(26px,4.4vw,42px);margin:0 0 8px;overflow-wrap:anywhere}'
+  + '#seo-summary .jm-hero h1+p{margin:0;font-size:clamp(15px,2vw,18px);line-height:1.4}'
+  + '.jm-strip{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid hsl(var(--border,216 23% 89%));background:hsl(var(--secondary,216 33% 97%)/.4)}'
+  + '.jm-strip div{min-width:0;padding:16px 24px;overflow-wrap:anywhere}.jm-strip div+div{border-left:1px solid hsl(var(--border,216 23% 89%))}'
+  + '.jm-strip span{display:block;font-size:12px;color:hsl(var(--muted-foreground,218 17% 35%))}.jm-strip strong{display:block;margin-top:2px;font-size:15px;font-weight:600;line-height:1.35}.jm-strip small{display:block;margin-top:2px;font-size:12px;line-height:1.35;color:hsl(var(--muted-foreground,218 17% 35%))}'
+  + '@media (max-width:820px){.jm-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.jm-strip div{padding:14px 16px}.jm-strip div:nth-child(3){border-left:0}.jm-strip div:nth-child(n+3){border-top:1px solid hsl(var(--border,216 23% 89%))}}'
+  + '@media (max-width:640px){.jm-hero-top{gap:16px;padding:20px;align-items:center;flex-wrap:wrap}.jm-mono{width:64px;height:64px;font-size:20px}.jm-hero-top>div{flex:1;min-width:0}}'
   + '@media (max-width:480px){.jm-cta{padding:0 12px;font-size:14px}#seo-summary dl{grid-template-columns:1fr}#seo-summary dd{border-top:0;padding-top:0}}'
   + '</style>';
 
@@ -827,11 +977,39 @@ const CSP_REPORT_ONLY = [
   "form-action 'self' https://checkout.stripe.com",
 ].join('; ');
 
+// Mejora 304 (19-dic): the icons, the share images and the illustrations keep their name between builds, so
+// they were sent with max-age=0 and the browser asked for each of them again on every page view. They are now
+// kept for a day (and a week more while a new copy is fetched in the background). Files with a hash in their
+// name already last a year; the service worker, robots.txt and the feeds are still checked every time.
+const DAY_FILES = /^\/(?:favicon\.(?:svg|ico|png)|icon-[a-z0-9-]+\.png|og-image\.png|placeholder\.svg|manifest\.webmanifest|(?:og|illustrations|screenshots|badge)\/[A-Za-z0-9_./-]+\.(?:png|jpe?g|svg|webp))$/;
+export function staticFile(u, res) {
+  // Mejora 310 (19-dic): the data files the programmatic pages fetch (/data/pseo/*.json) are read by the app,
+  // and by crawlers that render the page, but are not pages themselves: they stay out of search results.
+  const data = u.pathname.startsWith('/data/');
+  if (res.status !== 200 || (!data && !DAY_FILES.test(u.pathname))) return res;
+  const h = new Headers(res.headers);
+  if (data) h.set('x-robots-tag', 'noindex');
+  else h.set('cache-control', 'public, max-age=86400, stale-while-revalidate=604800');
+  return new Response(res.body, { status: 200, headers: h });
+}
+
+// Mejora 302 (19-dic): a short fingerprint of what a page is made of, sent as its ETag.
+async function fingerprint(parts) {
+  const bytes = new TextEncoder().encode(parts.join('\u0001'));
+  const d = new Uint8Array(await crypto.subtle.digest('SHA-1', bytes));
+  let out = '';
+  for (let i = 0; i < 12; i++) out += d[i].toString(16).padStart(2, '0');
+  return out;
+}
+// Bump when the HTML this file writes changes for the same inputs (new attributes, new markup).
+const HTML_V = 'h1';
+
 export async function render(req, res, u, env, ctx) {
+  const started = Date.now();
   // One URL per page: "/pricing/" redirects to "/pricing" (canonical tags have no trailing slash).
   if (u.pathname.length > 1 && u.pathname.endsWith('/')) return Response.redirect(ORIGIN + u.pathname.replace(/\/+$/, '') + u.search, 301);
   const ct = res.headers.get('content-type') || '';
-  if (res.status !== 200 || !ct.includes('text/html')) return res;
+  if (res.status !== 200 || !ct.includes('text/html')) return staticFile(u, res);
   const m = await loadManifest(env, u);
   if (!m) return res;
   const path = normPath(u.pathname);
@@ -888,8 +1066,13 @@ export async function render(req, res, u, env, ctx) {
   let body = '<header class="jm-bar"><a class="jm-logo" href="' + (lang === 'es' ? '/es' : '/') + '" title="' + esc(chromeTop.home) + '"><b aria-hidden="true">j</b>JuriMatch</a><a class="jm-cta" href="/qualify">' + esc(chromeTop.cta) + '</a></header>'
     + '<main id="seo-summary" style="max-width:860px;margin:0 auto;padding:104px 20px 48px;font-family:system-ui,sans-serif">';
   if (page.crumbs) body += '<nav aria-label="Breadcrumb"><ol style="list-style:none;padding:0;display:flex;gap:8px;flex-wrap:wrap;font-size:14px">' + page.crumbs.map(([n, p]) => '<li><a href="' + esc(p) + '">' + esc(n) + '</a></li>').join('') + '</ol></nav>';
-  body += '<h1>' + esc(page.h1 || page.t) + '</h1>';
-  if (page.lead) body += '<p>' + esc(page.lead) + '</p>';
+  if (page.hero) {
+    body += '<div class="jm-hero" style="--mh:' + Number(page.hero.hue) + '"><div class="jm-hero-top">' + (page.hero.logo ? '<span class="jm-mono jm-mono-img" aria-hidden="true"><img src="' + esc(page.hero.logo) + '" alt="" width="64" height="64" referrerpolicy="no-referrer" /></span>' : '<span class="jm-mono" aria-hidden="true">' + esc(page.hero.mono) + '</span>') + '<div><h1>' + esc(page.h1 || page.t) + '</h1>' + (page.hero.lead || page.lead ? '<p>' + esc(page.hero.lead || page.lead) + '</p>' : '') + '</div></div>'
+      + '<div class="jm-strip">' + page.hero.strip.map(([k, v, sub]) => '<div><span>' + esc(k) + '</span><strong>' + esc(v) + '</strong>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</div>').join('') + '</div></div>';
+  } else {
+    body += '<h1>' + esc(page.h1 || page.t) + '</h1>';
+    if (page.lead) body += '<p>' + esc(page.lead) + '</p>';
+  }
   if (page.text) body += '<article>' + articleHtml(page.text) + '</article>';
   if (page.facts) body += '<dl>' + page.facts.map(([k, v]) => '<dt>' + esc(k) + '</dt><dd>' + esc(v) + '</dd>').join('') + '</dl>';
   if (page.list) {
@@ -957,10 +1140,30 @@ export async function render(req, res, u, env, ctx) {
   // browser may run only the site's own scripts. That keeps out Google Analytics, Microsoft Clarity
   // and Zaraz (injected at the edge for every Equinox domain), so "analytics only with your OK" holds.
   // Same mechanism as equinoxinvestmentgroup.com. Inline scripts stay allowed (route preload, stubs).
+  // Mejora 303 (19-dic): three rules now apply to every visitor, with or without the analytics OK (visitors who
+  // had accepted analytics got no enforced policy at all): no plugins (<object>, <embed>), no <base> tag
+  // pointing links and scripts at another site, and no framing by other sites (the modern form of
+  // X-Frame-Options; the embeddable widgets under /embed/ stay frameable).
+  const always = "object-src 'none'; base-uri 'self'" + (u.pathname.startsWith('/embed/') ? '' : "; frame-ancestors 'self'");
   if (!/(?:^|;\s*)jm_consent=all(?:;|$)/.test(req.headers.get('cookie') || '')) {
-    h.set('content-security-policy', "script-src 'unsafe-inline' " + ORIGIN + '/assets/ ' + ORIGIN + '/sw.js ' + ORIGIN + '/cdn-cgi/scripts/ ' + ORIGIN + "/cdn-cgi/challenge-platform/ https://static.cloudflareinsights.com https://js.stripe.com; worker-src 'self' blob:");
-  } else h.delete('content-security-policy');
+    h.set('content-security-policy', "script-src 'unsafe-inline' " + ORIGIN + '/assets/ ' + ORIGIN + '/sw.js ' + ORIGIN + '/cdn-cgi/scripts/ ' + ORIGIN + "/cdn-cgi/challenge-platform/ https://static.cloudflareinsights.com https://js.stripe.com; worker-src 'self' blob:; " + always);
+  } else h.set('content-security-policy', always);
   h.append('vary', 'Cookie');
+  // Mejora 305 (19-dic): how long the edge spent on the page and where the data came from, readable in the
+  // browser's network panel (Server-Timing): "page" is the page cache (hit or miss), "stale" means the
+  // database did not answer and an older copy of the data was used.
+  const rn = notes(ctx);
+  h.set('server-timing', 'edge;dur=' + (Date.now() - started) + (rn.page ? ', page;desc="' + rn.page + '"' : '') + (rn.stale ? ', data;desc="stale"' : '') + (preHtml ? ', pre;desc="prerendered"' : ''));
+  // Mejora 302 (19-dic): pages carry an ETag again. It was removed because the HTML is rewritten here and the
+  // file's own ETag no longer described it; every visit and every crawl then downloaded the whole page even
+  // when nothing had changed. The fingerprint covers everything this function writes into the page, so a
+  // browser or a crawler that already has this exact page gets "304 Not Modified" and no body.
+  if (status === 200) {
+    const tag = 'W/"' + await fingerprint([HTML_V, html, headExtra, preHtml || body, page.t, page.d, url, robots, ogType, image, lang, deferApp ? '1' : '0']) + '"';
+    h.set('etag', tag);
+    const inm = req.headers.get('if-none-match') || '';
+    if (inm && inm.split(',').some((x) => x.trim() === tag || x.trim() === tag.slice(2))) return new Response(null, { status: 304, headers: h });
+  }
   const set =(attr, value) => ({ element(e) { e.setAttribute(attr, value); } });
 
   return new HTMLRewriter()

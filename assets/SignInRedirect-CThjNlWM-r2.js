@@ -1,0 +1,1 @@
+import{a as t}from"./vendor-query-C35o-hrq-r2.js";import{e as s,u as r}from"./vendor-react-BK9niDAl-r2.js";const n=()=>{const e=s(),a=r();return t.useEffect(()=>{e(`/auth${a.search}${a.hash}`,{replace:!0})},[e,a.search,a.hash]),null};export{n as default};
