@@ -302,7 +302,7 @@ async function today() {
   const zrn = ((await rpc('lp_admin_zone_requests').catch(() => [])) || []).filter((r) => r.status === 'new').length;
   const dq = await rpc('lp_admin_data_quality').catch(() => null);
   const dom = new Date().getUTCDate(), fm = await rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
-  const [gw, sv, wd, stl, ad, co, rk, mc, rx] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null), rpc('lp_admin_weekly_deliveries', { p_weeks: 12 }).catch(() => []), rpc('lp_admin_stale_by_org', { p_days: 14 }).catch(() => null), rpc('lp_admin_activity_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_call_outcomes', { p_days: 14 }).catch(() => null), rpc('lp_admin_calls_rank', { p_days: 7 }).catch(() => null), rpc('lp_admin_msg_counts', { p_days: 14 }).catch(() => null), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => null)]);
+  const [gw, sv, wd, stl, ad, co, rk, mc, rx, au] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null), rpc('lp_admin_weekly_deliveries', { p_weeks: 12 }).catch(() => []), rpc('lp_admin_stale_by_org', { p_days: 14 }).catch(() => null), rpc('lp_admin_activity_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_call_outcomes', { p_days: 14 }).catch(() => null), rpc('lp_admin_calls_rank', { p_days: 7 }).catch(() => null), rpc('lp_admin_msg_counts', { p_days: 14 }).catch(() => null), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => null), rpc('lp_admin_audit_list', { p_limit: 10 }).catch(() => null)]);
   const orgs = b.orgs || [], st = b.settings || {}, zones = (z && z.zones) || {};
   const pend = orgs.filter((o) => /^(pending|review|new|waiting)$/i.test(o.status || ''));
   const idle = orgs.filter((o) => o.perf && o.perf.delivered > 0 && o.perf.used / o.perf.delivered < 0.1);
@@ -328,7 +328,7 @@ async function today() {
    <div class="card"><h2>${t('Last 7 days against the 7 before', 'Últimos 7 días frente a los 7 anteriores')}</h2><div class="kpis">${['registered', 'project', 'approved', 'intro', 'sale'].map(ww).join('') || `<p class="mut">-</p>`}</div></div>
    ${goalsCard(b, fm)}
    <div class="card"><h2>${t('Notice in the panels', 'Aviso en los paneles')}</h2><p class="mut">${t('A short line shown on top of My leads and this console, for maintenance or news. Leave it empty to hide it.', 'Una línea corta que sale arriba en Mis leads y en esta consola, para mantenimiento o novedades. Déjala vacía para quitarla.')}</p><div class="row"><input id="pn" maxlength="240" aria-label="${t('Notice in the panels', 'Aviso en los paneles')}" value="${esc((b.settings || {}).panel_notice || '')}" style="max-width:560px"><button class="btn blue" id="pns" type="button">${t('Save', 'Guardar')}</button></div><p id="pnm"></p></div>
-   ${staleCard(stl)}${actCard(ad)}${outCard(co)}${reactCard(rx)}${msgCard(mc)}${rankCard(rk)}<div class="card"><h2>${t('Download the activity cards', 'Descargar las tarjetas de actividad')}</h2><p class="mut">${t('Calls per day, call results, messages and the company ranking in one CSV. The download is written to the activity log.', 'Llamadas por día, resultados de llamadas, mensajes y ranking de empresas en un CSV. La descarga queda en el registro de actividad.')}</p><p><button type="button" class="btn" id="actcsv">${t('Download CSV', 'Descargar CSV')}</button></p></div>${growthCard(gw)}${weeklyCard(wd)}${surveyCard(sv)}
+   ${auditMini(au)}${staleCard(stl)}${actCard(ad)}${outCard(co)}${reactCard(rx)}${msgCard(mc)}${rankCard(rk)}<div class="card"><h2>${t('Download the activity cards', 'Descargar las tarjetas de actividad')}</h2><p class="mut">${t('Calls per day, call results, messages and the company ranking in one CSV. The download is written to the activity log.', 'Llamadas por día, resultados de llamadas, mensajes y ranking de empresas en un CSV. La descarga queda en el registro de actividad.')}</p><p><button type="button" class="btn" id="actcsv">${t('Download CSV', 'Descargar CSV')}</button></p></div>${growthCard(gw)}${weeklyCard(wd)}${surveyCard(sv)}
    ${dqCard(dq)}
    ${fresh(fr)}
    <div class="lpx-two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px">
@@ -441,6 +441,10 @@ function actCard(a) {
     <div class="ops-st" role="img" aria-label="${t('Daily activity bars', 'Barras de actividad diaria')}">${a.map((r) => `<div class="ops-sc" title="${esc(r.day)}: ${r.call} / ${r.visit} / ${r.other}"><div class="ops-sb" style="height:${Math.round(tot(r) / mx * 100)}%">${C.map(([k, c]) => r[k] ? `<span style="flex:${r[k]};background:${c}"></span>` : '').join('')}</div><small>${esc(String(r.day).slice(8, 10))}</small></div>`).join('')}</div>
     <div class="ops-lg">${C.map(([, c, l]) => `<span><i style="background:${c}"></i>${l}</span>`).join('')}</div>
     ${sum('call') + sum('visit') + sum('other') ? '' : `<p class="mut">${t('No activity logged yet. Companies log calls and visits from the lead card in My leads.', 'Aún no hay actividad registrada. Las empresas registran llamadas y visitas desde la ficha del lead en Mis leads.')}</p>`}</div>`;
+}
+function auditMini(r) {
+  if (!r || !r.length) return '';
+  return `<div class="card"><h2>${t('Last admin actions', 'Últimas acciones de los admins')}</h2>${table(r.slice(0, 10).map((x) => ({ at: x.at, by: x.by_email, action: x.action, target: x.target })), ['at', 'by', 'action', 'target'], { at: (v) => new Date(v).toLocaleString() })}<p class="mut">${t('Read only. The full list is in the Activity log tab.', 'Solo lectura. La lista completa está en la pestaña Registro.')}</p></div>`;
 }
 function staleCard(x) {
   if (x == null) return '';
