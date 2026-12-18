@@ -34,10 +34,20 @@ try:
     ok = urllib.request.urlopen(urllib.request.Request('https://realhunt-img.pages.dev/t/index.txt', headers={'User-Agent': 'rh-build/1.0'}), timeout=20).status == 200
 except Exception as e:
     ok = False; print('rh-assets: realhunt-img does not answer, photos stay in this deploy:', e)
+# 18 Dec 2026: realhunt-img is full. The copies listed in _rhbuild/here.txt stay in THIS deploy (img.py skips them);
+# the worker already looks here first for /t/... A listed file must be a small copy under t/, never the list itself.
+try:
+    here = {l.strip() for l in open(os.path.join('_rhbuild', 'here.txt'), encoding='utf-8') if l.strip().startswith('t/') and not l.strip().endswith('.txt')}
+except OSError:
+    here = set()
 if ok:
-    gone = 0
+    gone = 0; stay = 0
     for d in ('t', 'finds'):
         for root, dirs, files in os.walk(d):
             for f in files:
-                if f.lower().endswith(('.webp', '.jpg', '.jpeg', '.png', '.gif', '.avif', '.txt')): os.remove(os.path.join(root, f)); gone += 1
-    print('rh-assets: left', gone, 'photos and thumbnails to realhunt-img')
+                if not f.lower().endswith(('.webp', '.jpg', '.jpeg', '.png', '.gif', '.avif', '.txt')): continue
+                if os.path.join(root, f).replace(os.sep, '/') in here: stay += 1; continue
+                os.remove(os.path.join(root, f)); gone += 1
+    print('rh-assets: left', gone, 'photos and thumbnails to realhunt-img; kept', stay, 'copies here (_rhbuild/here.txt)')
+    if stay > 9000:
+        print('rh-assets: too many copies kept here, stopping'); sys.exit(1)
