@@ -573,6 +573,14 @@ export default {
     return harden(await this._fetch(req, env, ctx), new URL(req.url).pathname); },
   async _fetch(req, env, ctx) {
     let u = null; try { u = new URL(req.url); } catch (e) {}
+    // kb-fx-raw (18 Dec 2026): the fixed test pages of the AI evaluation (/open/evals/fixtures/<name>) are served exactly as the files
+    // are. The open repository mirrors them byte for byte (kolaboro-open, ci/same-as-live.py) and the site chrome added to every HTML
+    // page since November (design-system CSS, search link, breadcrumbs JSON-LD, p59-p61 scripts) changed them: that check failed daily.
+    if (u && (req.method === 'GET' || req.method === 'HEAD') && u.hostname === 'kolaboro.com' && /^\/open\/evals\/fixtures\/[a-z0-9-]+$/.test(u.pathname) && env && env.ASSETS) {
+      try { const a = await env.ASSETS.fetch(new Request(new URL('/_s/kolaboro.com' + u.pathname, u)));
+        if (a.status === 200 && /text\/html/.test(a.headers.get('content-type') || '')) return new Response(req.method === 'HEAD' ? null : a.body, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache', 'x-robots-tag': 'noindex, follow' } });
+      } catch (e) {}
+    }
     if (!u || req.method !== 'GET' || !/^(www\.)?kolaboro\.com$/.test(u.hostname) || KBG_PG.test(u.pathname)) return this.fetch1(req, env, ctx);
     try { return await this.fetch1(req, env, ctx); } catch (e) { return kbgBusy(u, env, 'error', e); }
   },
