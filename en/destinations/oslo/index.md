@@ -127,7 +127,7 @@ Take the regional train from Gardermoen to Oslo Central. It's about 25 to 30 min
 
 ### How much is a cheap flight to Oslo?
 
-Today the cheapest deal we have to Oslo is €58 return from Málaga. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Oslo is €72 return from Alicante. Fares change by the hour: check the live price on the deal page.
 
 ### What to see in Oslo in one day?
 

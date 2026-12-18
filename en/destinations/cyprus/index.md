@@ -119,10 +119,6 @@ June to October is the most reliable. September is often the best, with warm sea
 
 7 days are enough to see the essentials of Cyprus without rushing. The route in this guide is organised day by day.
 
-### How much is a cheap flight to Cyprus?
-
-Today the cheapest deal we have to Cyprus is €105 return from Madrid. Fares change by the hour: check the live price on the deal page.
-
 ### Is Cyprus worth visiting?
 
 For the traveller who wrote this guide, yes: Cyprus is a small island with a long memory. 7 days are enough for the essentials. Budget: Budget: about €60-90 per person: hostel or simple apartment, souvlaki and bakery lunches, buses and the odd taxi.

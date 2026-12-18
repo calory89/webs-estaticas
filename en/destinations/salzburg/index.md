@@ -109,6 +109,10 @@ You can, but it makes for a long day. Munich is closer, at around ninety minutes
 
 Late spring and early autumn offer mild weather and fewer crowds. December is the most atmospheric, though also the busiest and costliest.
 
+### How much is a cheap flight to Salzburg?
+
+Today the cheapest deal we have to Salzburg is €56 return from Alicante. Fares change by the hour: check the live price on the deal page.
+
 ### Where to stay in Salzburg?
 
 Slightly cheaper, still a five-to-ten-minute walk to the old town. The 3 hotels with the best real guest scores, according to top3hotels.com, are budget: Hotel Hohenstauffen (Elisabeth-Vorstadt, score 8.7, from €117 a night); best value: Design Hotel zum Hirschen Salzburg (Elisabeth-Vorstadt, score 8.9, from €158 a night); luxury: Hotel Sacher Salzburg (Altstadt, score 9.4, from €388 a night). The nightly price is indicative and changes with the dates.

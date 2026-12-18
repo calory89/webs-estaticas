@@ -207,6 +207,10 @@ En hoteles, restaurantes de categoría y gasolineras, sí. Para propinas, puesto
 
 Sí, es la forma más cómoda y barata en cuanto viajan dos personas. Evita conducir por Amán y respeta los límites, porque hay radares y controles frecuentes.
 
+### ¿Cuánto cuesta un vuelo barato a Jordania y Petra?
+
+Hoy el chollo más barato que tenemos a Jordania y Petra cuesta 191 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Jordania y Petra en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Amán. Mañana: Ciudadela y bajada a pie hasta el teatro romano.

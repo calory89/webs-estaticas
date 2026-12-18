@@ -122,7 +122,7 @@ Con 3 días ves lo esencial de Estocolmo sin prisas. La ruta de esta guía está
 
 ### ¿Cuánto cuesta un vuelo barato a Estocolmo?
 
-Hoy el chollo más barato que tenemos a Estocolmo cuesta 71 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Estocolmo cuesta 65 € ida y vuelta desde Palma de Mallorca. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Qué ver en Estocolmo en 1 día?
 

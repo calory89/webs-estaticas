@@ -142,7 +142,7 @@ Very rarely. The city has too much light, and the aurora is much more likely in 
 
 ### How much is a cheap flight to Stockholm?
 
-Today the cheapest deal we have to Stockholm is €71 return from Barcelona. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Stockholm is €65 return from Palma de Mallorca. Fares change by the hour: check the live price on the deal page.
 
 ### Is Stockholm worth visiting?
 

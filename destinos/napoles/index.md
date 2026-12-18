@@ -117,6 +117,10 @@ No. El centro es peatonal en buena parte, el tráfico es caótico y aparcar es c
 
 Abril-junio y septiembre-octubre. Hace buen tiempo, hay menos calor y menos agobio que en pleno verano.
 
+### ¿Cuánto cuesta un vuelo barato a Nápoles?
+
+Hoy el chollo más barato que tenemos a Nápoles cuesta 50 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Nápoles en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Centro histórico. Mañana en Spaccanapoli, Cappella Sansevero, Duomo y San Gregorio Armeno.

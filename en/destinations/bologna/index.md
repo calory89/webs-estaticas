@@ -139,6 +139,10 @@ Early morning, before the shops open, when the porticoes are quiet and the light
 
 3 days are enough to see the essentials of Bologna without rushing. The route in this guide is organised day by day.
 
+### How much is a cheap flight to Bologna?
+
+Today the cheapest deal we have to Bologna is €48 return from Madrid. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Bologna in one day?
 
 If you only have one day, follow day 1 of this itinerary: Piazza Maggiore, San Petronio, Neptune, the Quadrilatero for lunch, then the Archiginnasio and the Two Towers in the late afternoon.

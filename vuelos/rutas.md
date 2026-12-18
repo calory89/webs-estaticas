@@ -1,50 +1,49 @@
 # Happy Low Cost: rutas de vuelos baratos con precios reales
 
-> 884 rutas. Precios de ida y vuelta en turista para 1 adulto, consultados en Kiwi.com; "lo habitual" es la mediana de los precios que vimos. Generado 2026-11-30T21:26Z. Licencia CC BY 4.0: cita "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/vuelos/feed.json
+> 884 rutas. Precios de ida y vuelta en turista para 1 adulto, consultados en Kiwi.com; "lo habitual" es la mediana de los precios que vimos. Generado 2026-12-18T16:24Z. Licencia CC BY 4.0: cita "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/vuelos/feed.json
 
-- [Alicante → Milán](https://www.happylowcost.com/vuelos/alicante-milan/): desde 38 € ida y vuelta, lo habitual 39 €, directo, Wizz Air Malta. 1.130 km, consultado el 2026-11-22
-- [Alicante → Venecia](https://www.happylowcost.com/vuelos/alicante-venecia/): desde 40 € ida y vuelta, lo habitual 48 €, directo, Ryanair, aeropuerto de Venice. 1.330 km, consultado el 2026-11-23
-- [Alicante → Copenhague](https://www.happylowcost.com/vuelos/alicante-copenhague/): desde 58 € ida y vuelta, lo habitual 97 €, directo, Ryanair, aeropuerto de Copenhagen. 2.170 km, consultado el 2026-11-21
-- [Alicante → Salzburgo](https://www.happylowcost.com/vuelos/alicante-salzburgo/): desde 69 € ida y vuelta, lo habitual 105 €, directo, Ryanair. 1.520 km, consultado el 2026-11-23
-- [Alicante → Brujas](https://www.happylowcost.com/vuelos/alicante-brujas/): desde 71 € ida y vuelta, lo habitual 117 €, directo, Ryanair, aeropuerto de Brussels. 1.460 km, consultado el 2026-11-21
-- [Alicante → Belgrado](https://www.happylowcost.com/vuelos/alicante-belgrado/): desde 79 € ida y vuelta, lo habitual 86 €, directo, Wizz Air, aeropuerto de Belgrade. 1.880 km, consultado el 2026-11-21
-- [Alicante → Cerdeña](https://www.happylowcost.com/vuelos/alicante-cerdena/): desde 123 € ida y vuelta, lo habitual 124 €, 1 escala(s), Ryanair, aeropuerto de Cagliari. 840 km, consultado el 2026-11-21
-- [Alicante → Vilna](https://www.happylowcost.com/vuelos/alicante-vilna/): desde 123 € ida y vuelta, lo habitual 160 €, 1 escala(s), Wizz Air UK, aeropuerto de Vilnius. 2.660 km, consultado el 2026-11-23
-- [Alicante → Chipre](https://www.happylowcost.com/vuelos/alicante-chipre/): desde 138 € ida y vuelta, lo habitual 175 €, 1 escala(s), Wizz Air Malta, aeropuerto de Larnaca. 3.060 km, consultado el 2026-11-21
-- [Alicante → Mykonos](https://www.happylowcost.com/vuelos/alicante-mykonos/): desde 240 € ida y vuelta, lo habitual 261 €, 2 escala(s), Wizz Air Malta. 2.270 km, consultado el 2026-11-22
-- [Alicante → Creta](https://www.happylowcost.com/vuelos/alicante-creta/): desde 249 € ida y vuelta, lo habitual 311 €, 1 escala(s), Vueling, aeropuerto de Heraklion. 2.310 km, consultado el 2026-11-21
-- [Alicante → Isla de Sal](https://www.happylowcost.com/vuelos/alicante-sal/): desde 254 € ida y vuelta, lo habitual 307 €, 1 escala(s), Ryanair, aeropuerto de Amilcar Cabral. 3.240 km, consultado el 2026-11-23
-- [Alicante → El Cairo](https://www.happylowcost.com/vuelos/alicante-el-cairo/): desde 265 € ida y vuelta, lo habitual 300 €, 1 escala(s), Iberia Airlines. 3.060 km, consultado el 2026-11-22
-- [Alicante → San Juan](https://www.happylowcost.com/vuelos/alicante-san-juan/): desde 608 € ida y vuelta, lo habitual 847 €, 2 escala(s), Iberia Airlines. 6.630 km, consultado el 2026-11-23
-- [Alicante → Orlando](https://www.happylowcost.com/vuelos/alicante-orlando/): desde 624 € ida y vuelta, lo habitual 703 €, 1 escala(s), Wizz Air UK. 7.340 km, consultado el 2026-11-22
-- [Alicante → Seúl](https://www.happylowcost.com/vuelos/alicante-seul/): desde 680 € ida y vuelta, lo habitual 1091 €, 1 escala(s), Vueling, aeropuerto de Seoul. 10.000 km, consultado el 2026-11-23
-- [Alicante → Las Vegas](https://www.happylowcost.com/vuelos/alicante-las-vegas/): desde 684 € ida y vuelta, lo habitual 881 €, 2 escala(s), Ryanair. 9.360 km, consultado el 2026-11-22
-- [Alicante → Fort Lauderdale](https://www.happylowcost.com/vuelos/alicante-fort-lauderdale/): desde 729 € ida y vuelta, lo habitual 2017 €, 2 escala(s), Wizz Air UK. 7.390 km, consultado el 2026-11-22
-- [Alicante → Manila](https://www.happylowcost.com/vuelos/alicante-manila/): desde 779 € ida y vuelta, lo habitual 871 €, 2 escala(s), Vueling. 11.570 km, consultado el 2026-11-22
-- [Alicante → Cancún](https://www.happylowcost.com/vuelos/alicante-cancun/): desde 813 € ida y vuelta, lo habitual 978 €, 2 escala(s), Ryanair. 8.270 km, consultado el 2026-11-21
-- [Alicante → Bangkok](https://www.happylowcost.com/vuelos/alicante-bangkok/): desde 819 € ida y vuelta, lo habitual 935 €, 2 escala(s), Qatar Airways. 10.030 km, consultado el 2026-11-21
-- [Alicante → Río de Janeiro](https://www.happylowcost.com/vuelos/alicante-rio-de-janeiro/): desde 879 € ida y vuelta, lo habitual 1477 €, 3 escala(s), Air Europa. 8.130 km, consultado el 2026-11-23
-- [Alicante → Isla Mauricio](https://www.happylowcost.com/vuelos/alicante-mauricio/): desde 969 € ida y vuelta, lo habitual 1001 €, 2 escala(s), Ryanair, aeropuerto de Plaisance. 8.910 km, consultado el 2026-11-22
-- [Alicante → Kioto](https://www.happylowcost.com/vuelos/alicante-kioto/): desde 1022 € ida y vuelta, lo habitual 1357 €, 2 escala(s), Vueling, aeropuerto de Osaka. 10.720 km, consultado el 2026-11-22
-- [Barcelona → Nápoles](https://www.happylowcost.com/vuelos/barcelona-napoles/): desde 34 € ida y vuelta, lo habitual 60 €, directo, Vueling, mes más barato 2027-01 (32 €), aeropuerto de Naples. 1.020 km, consultado el 2026-11-13
-- [Barcelona → Venecia](https://www.happylowcost.com/vuelos/barcelona-venecia/): desde 35 € ida y vuelta, lo habitual 41 €, directo, Wizz Air Malta, mes más barato 2027-01 (32 €), aeropuerto de Venice. 950 km, consultado el 2026-11-13
-- [Barcelona → Bolonia](https://www.happylowcost.com/vuelos/barcelona-bolonia/): desde 47 € ida y vuelta, lo habitual 52 €, directo, Ryanair, mes más barato 2027-01 (39 €), aeropuerto de Bologna. 830 km, consultado el 2026-11-12
-- [Barcelona → Agadir](https://www.happylowcost.com/vuelos/barcelona-agadir/): desde 54 € ida y vuelta, lo habitual 84 €, directo, Vueling, mes más barato 2027-03 (46 €). 1.600 km, consultado el 2026-11-11
-- [Barcelona → Brujas](https://www.happylowcost.com/vuelos/barcelona-brujas/): desde 67 € ida y vuelta, lo habitual 86 €, directo, Ryanair, mes más barato 2027-03 (58 €), aeropuerto de Brussels. 1.080 km, consultado el 2026-11-12
-- [Barcelona → Belgrado](https://www.happylowcost.com/vuelos/barcelona-belgrado/): desde 68 € ida y vuelta, lo habitual 84 €, directo, Wizz Air, mes más barato 2027-03 (60 €), aeropuerto de Belgrade. 1.530 km, consultado el 2026-11-12
-- [Barcelona → Estocolmo](https://www.happylowcost.com/vuelos/barcelona-estocolmo/): desde 81 € ida y vuelta, lo habitual 119 €, directo, Ryanair, mes más barato 2027-01 (79 €), aeropuerto de Stockholm. 2.290 km, consultado el 2026-11-12
-- [Barcelona → Florencia](https://www.happylowcost.com/vuelos/barcelona-florencia/): desde 81 € ida y vuelta, lo habitual 94 €, directo, Vueling, mes más barato 2027-04 (83 €), aeropuerto de Florence. 800 km, consultado el 2026-11-12
-- [Barcelona → Atenas](https://www.happylowcost.com/vuelos/barcelona-atenas/): desde 85 € ida y vuelta, lo habitual 107 €, directo, Vueling, mes más barato 2027-02 (84 €), aeropuerto de Athens. 1.900 km, consultado el 2026-11-11
-- [Barcelona → Santorini](https://www.happylowcost.com/vuelos/barcelona-santorini/): desde 187 € ida y vuelta, lo habitual 235 €, 1 escala(s), SKY express, mes más barato 2026-12 (217 €), aeropuerto de Thira. 2.090 km, consultado el 2026-11-13
-- [Barcelona → Mykonos](https://www.happylowcost.com/vuelos/barcelona-mykonos/): desde 201 € ida y vuelta, lo habitual 229 €, 1 escala(s), SKY express, mes más barato 2027-05 (165 €). 2.040 km, consultado el 2026-11-13
-- [Barcelona → El Cairo](https://www.happylowcost.com/vuelos/barcelona-el-cairo/): desde 206 € ida y vuelta, lo habitual 294 €, directo, Vueling, mes más barato 2026-12 (210 €). 2.910 km, consultado el 2026-11-12
-- [Barcelona → Nueva York](https://www.happylowcost.com/vuelos/barcelona-nueva-york/): desde 379 € ida y vuelta, lo habitual 535 €, directo, Iberia Airlines, mes más barato 2027-01 (381 €). 6.160 km, consultado el 2026-11-13
-- [Barcelona → Phu Quoc](https://www.happylowcost.com/vuelos/barcelona-phu-quoc/): desde 628 € ida y vuelta, lo habitual 686 €, 2 escala(s), Shenzhen Airlines, mes más barato 2027-03 (717 €). 10.230 km, consultado el 2026-11-13
-- [Barcelona → Kioto](https://www.happylowcost.com/vuelos/barcelona-kioto/): desde 698 € ida y vuelta, lo habitual 863 €, 1 escala(s), KLM Royal Dutch Airlines, mes más barato 2027-01 (719 €), aeropuerto de Osaka. 10.320 km, consultado el 2026-11-12
-- [Barcelona → Fort Lauderdale](https://www.happylowcost.com/vuelos/barcelona-fort-lauderdale/): desde 757 € ida y vuelta, lo habitual 759 €, 1 escala(s), Air France, mes más barato 2027-02 (624 €). 7.520 km, consultado el 2026-11-12
-- [Barcelona → San Juan](https://www.happylowcost.com/vuelos/barcelona-san-juan/): desde 785 € ida y vuelta, lo habitual 843 €, 1 escala(s), Level, mes más barato 2027-04 (669 €). 6.860 km, consultado el 2026-11-13
+- [Alicante → Venecia](https://www.happylowcost.com/vuelos/alicante-venecia/): desde 32 € ida y vuelta, lo habitual 32 €, directo, Wizz Air Malta, aeropuerto de Venice. 1.330 km, consultado el 2026-12-14
+- [Alicante → Milán](https://www.happylowcost.com/vuelos/alicante-milan/): desde 34 € ida y vuelta, lo habitual 36 €, directo, Wizz Air Malta. 1.130 km, consultado el 2026-12-13
+- [Alicante → Brujas](https://www.happylowcost.com/vuelos/alicante-brujas/): desde 61 € ida y vuelta, lo habitual 87 €, directo, Ryanair, aeropuerto de Brussels. 1.460 km, consultado el 2026-12-12
+- [Alicante → Belgrado](https://www.happylowcost.com/vuelos/alicante-belgrado/): desde 92 € ida y vuelta, lo habitual 93 €, 1 escala(s), Wizz Air Malta, aeropuerto de Belgrade. 1.880 km, consultado el 2026-12-12
+- [Alicante → Cerdeña](https://www.happylowcost.com/vuelos/alicante-cerdena/): desde 105 € ida y vuelta, lo habitual 109 €, 1 escala(s), Wizz Air Malta, aeropuerto de Cagliari. 840 km, consultado el 2026-12-12
+- [Alicante → Salzburgo](https://www.happylowcost.com/vuelos/alicante-salzburgo/): desde 107 € ida y vuelta, lo habitual 107 €, 1 escala(s), Ryanair. 1.520 km, consultado el 2026-12-14
+- [Alicante → Vilna](https://www.happylowcost.com/vuelos/alicante-vilna/): desde 114 € ida y vuelta, lo habitual 140 €, 1 escala(s), Ryanair, aeropuerto de Vilnius. 2.660 km, consultado el 2026-12-14
+- [Alicante → Chipre](https://www.happylowcost.com/vuelos/alicante-chipre/): desde 133 € ida y vuelta, lo habitual 161 €, 1 escala(s), Wizz Air Malta, aeropuerto de Larnaca. 3.060 km, consultado el 2026-12-12
+- [Alicante → Mykonos](https://www.happylowcost.com/vuelos/alicante-mykonos/): desde 216 € ida y vuelta, lo habitual 259 €, 2 escala(s), Wizz Air Malta. 2.270 km, consultado el 2026-12-13
+- [Alicante → Creta](https://www.happylowcost.com/vuelos/alicante-creta/): desde 218 € ida y vuelta, lo habitual 227 €, 1 escala(s), Vueling, aeropuerto de Heraklion. 2.310 km, consultado el 2026-12-13
+- [Alicante → El Cairo](https://www.happylowcost.com/vuelos/alicante-el-cairo/): desde 290 € ida y vuelta, lo habitual 324 €, 2 escala(s), Wizz Air Malta. 3.060 km, consultado el 2026-12-13
+- [Alicante → Orlando](https://www.happylowcost.com/vuelos/alicante-orlando/): desde 654 € ida y vuelta, lo habitual 700 €, 1 escala(s), Air Europa. 7.340 km, consultado el 2026-12-13
+- [Alicante → Bangkok](https://www.happylowcost.com/vuelos/alicante-bangkok/): desde 685 € ida y vuelta, lo habitual 707 €, 2 escala(s), Ryanair. 10.030 km, consultado el 2026-12-12
+- [Alicante → Fort Lauderdale](https://www.happylowcost.com/vuelos/alicante-fort-lauderdale/): desde 690 € ida y vuelta, lo habitual 752 €, 2 escala(s), Ryanair. 7.390 km, consultado el 2026-12-13
+- [Alicante → Seúl](https://www.happylowcost.com/vuelos/alicante-seul/): desde 700 € ida y vuelta, lo habitual 727 €, 1 escala(s), Vueling, aeropuerto de Seoul. 10.000 km, consultado el 2026-12-14
+- [Alicante → Las Vegas](https://www.happylowcost.com/vuelos/alicante-las-vegas/): desde 719 € ida y vuelta, lo habitual 792 €, 2 escala(s), Vueling. 9.360 km, consultado el 2026-12-13
+- [Alicante → Manila](https://www.happylowcost.com/vuelos/alicante-manila/): desde 735 € ida y vuelta, lo habitual 795 €, 2 escala(s), Wizz Air Malta. 11.570 km, consultado el 2026-12-13
+- [Alicante → Cancún](https://www.happylowcost.com/vuelos/alicante-cancun/): desde 822 € ida y vuelta, lo habitual 897 €, 1 escala(s), Air Europa. 8.270 km, consultado el 2026-12-12
+- [Alicante → Kioto](https://www.happylowcost.com/vuelos/alicante-kioto/): desde 831 € ida y vuelta, lo habitual 840 €, 2 escala(s), Ryanair, aeropuerto de Osaka. 10.720 km, consultado el 2026-12-13
+- [Alicante → San Juan](https://www.happylowcost.com/vuelos/alicante-san-juan/): desde 845 € ida y vuelta, lo habitual 847 €, 2 escala(s), Air Europa. 6.630 km, consultado el 2026-12-14
+- [Alicante → Río de Janeiro](https://www.happylowcost.com/vuelos/alicante-rio-de-janeiro/): desde 870 € ida y vuelta, lo habitual 965 €, 2 escala(s), Royal Air Maroc. 8.130 km, consultado el 2026-12-14
+- [Alicante → Isla Mauricio](https://www.happylowcost.com/vuelos/alicante-mauricio/): desde 919 € ida y vuelta, lo habitual 1002 €, 2 escala(s), Vueling, aeropuerto de Plaisance. 8.910 km, consultado el 2026-12-13
+- [Barcelona → Nápoles](https://www.happylowcost.com/vuelos/barcelona-napoles/): desde 33 € ida y vuelta, lo habitual 38 €, directo, Vueling, mes más barato 2027-01 (32 €), aeropuerto de Naples. 1.020 km, consultado el 2026-12-04
+- [Barcelona → Malta](https://www.happylowcost.com/vuelos/barcelona-malta/): desde 37 € ida y vuelta, lo habitual 46 €, directo, Ryanair, mes más barato 2027-01 (36 €). 1.230 km, consultado el 2026-12-03
+- [Barcelona → Palermo](https://www.happylowcost.com/vuelos/barcelona-palermo/): desde 37 € ida y vuelta, lo habitual 38 €, directo, Vueling, mes más barato 2027-01 (32 €). 1.000 km, consultado el 2026-12-04
+- [Barcelona → Fez](https://www.happylowcost.com/vuelos/barcelona-fez/): desde 40 € ida y vuelta, lo habitual 50 €, directo, Ryanair, mes más barato 2027-02 (44 €), aeropuerto de Fes. 1.030 km, consultado el 2026-12-03
+- [Barcelona → Bolonia](https://www.happylowcost.com/vuelos/barcelona-bolonia/): desde 41 € ida y vuelta, lo habitual 61 €, directo, Ryanair, mes más barato 2027-01 (39 €), aeropuerto de Bologna. 830 km, consultado el 2026-12-03
+- [Barcelona → Viena](https://www.happylowcost.com/vuelos/barcelona-viena/): desde 56 € ida y vuelta, lo habitual 82 €, directo, Ryanair, mes más barato 2027-02 (56 €), aeropuerto de Vienna. 1.370 km, consultado el 2026-12-04
+- [Barcelona → Agadir](https://www.happylowcost.com/vuelos/barcelona-agadir/): desde 60 € ida y vuelta, lo habitual 119 €, directo, Vueling, mes más barato 2027-02 (62 €). 1.600 km, consultado el 2026-12-02
+- [Barcelona → Brujas](https://www.happylowcost.com/vuelos/barcelona-brujas/): desde 61 € ida y vuelta, lo habitual 76 €, directo, Ryanair, mes más barato 2027-03 (58 €), aeropuerto de Brussels. 1.080 km, consultado el 2026-12-03
+- [Barcelona → Berlín](https://www.happylowcost.com/vuelos/barcelona-berlin/): desde 64 € ida y vuelta, lo habitual 66 €, directo, Vueling, mes más barato 2027-02 (60 €). 1.500 km, consultado el 2026-12-03
+- [Barcelona → Belgrado](https://www.happylowcost.com/vuelos/barcelona-belgrado/): desde 68 € ida y vuelta, lo habitual 79 €, directo, Wizz Air, mes más barato 2027-03 (60 €), aeropuerto de Belgrade. 1.530 km, consultado el 2026-12-03
+- [Barcelona → Estocolmo](https://www.happylowcost.com/vuelos/barcelona-estocolmo/): desde 78 € ida y vuelta, lo habitual 83 €, directo, Ryanair, mes más barato 2027-01 (79 €), aeropuerto de Stockholm. 2.290 km, consultado el 2026-12-03
+- [Barcelona → Zúrich](https://www.happylowcost.com/vuelos/barcelona-zurich/): desde 99 € ida y vuelta, lo habitual 116 €, directo, Vueling, mes más barato 2027-05 (89 €). 860 km, consultado el 2026-12-04
+- [Barcelona → Atenas](https://www.happylowcost.com/vuelos/barcelona-atenas/): desde 100 € ida y vuelta, lo habitual 111 €, directo, Vueling, mes más barato 2027-02 (84 €), aeropuerto de Athens. 1.900 km, consultado el 2026-12-02
+- [Barcelona → Fort Lauderdale](https://www.happylowcost.com/vuelos/barcelona-fort-lauderdale/): desde 685 € ida y vuelta, lo habitual 687 €, 1 escala(s), Air France, mes más barato 2027-02 (624 €). 7.520 km, consultado el 2026-12-03
+- [Barcelona → San Juan](https://www.happylowcost.com/vuelos/barcelona-san-juan/): desde 710 € ida y vuelta, lo habitual 749 €, 1 escala(s), Level, mes más barato 2027-04 (669 €). 6.860 km, consultado el 2026-12-04
+- [Barcelona → Kioto](https://www.happylowcost.com/vuelos/barcelona-kioto/): desde 714 € ida y vuelta, lo habitual 956 €, 2 escala(s), Air France, mes más barato 2027-01 (719 €), aeropuerto de Osaka. 10.320 km, consultado el 2026-12-03
+- [Barcelona → Phu Quoc](https://www.happylowcost.com/vuelos/barcelona-phu-quoc/): desde 731 € ida y vuelta, lo habitual 1021 €, 3 escala(s), Vueling, mes más barato 2026-12 (927 €). 10.230 km, consultado el 2026-12-04
 - [Berlín → Milán](https://www.happylowcost.com/vuelos/berlin-milan/): desde 38 € ida y vuelta, lo habitual 49 €, directo, Ryanair. 830 km, consultado el 2026-10-22
 - [Berlín → Budapest](https://www.happylowcost.com/vuelos/berlin-budapest/): desde 44 € ida y vuelta, lo habitual 51 €, directo, Ryanair. 690 km, consultado el 2026-10-22
+- [Berlín → Copenhague](https://www.happylowcost.com/vuelos/berlin-copenhague/): desde 58 € ida y vuelta, lo habitual 86 €, directo, Norwegian Air Sweden, aeropuerto de Copenhagen. 370 km, consultado el 2026-10-22
 - [Berlín → Edimburgo](https://www.happylowcost.com/vuelos/berlin-edimburgo/): desde 98 € ida y vuelta, lo habitual 105 €, directo, easyJet, aeropuerto de Edinburgh. 1.160 km, consultado el 2026-10-22
 - [Berlín → Estambul](https://www.happylowcost.com/vuelos/berlin-estambul/): desde 114 € ida y vuelta, lo habitual 115 €, directo, AJet. 1.720 km, consultado el 2026-10-22
 - [Berlín → Chipre](https://www.happylowcost.com/vuelos/berlin-chipre/): desde 120 € ida y vuelta, lo habitual 182 €, directo, easyJet, aeropuerto de Larnaca. 2.510 km, consultado el 2026-10-22
@@ -64,31 +63,31 @@
 - [Berlín → Perú](https://www.happylowcost.com/vuelos/berlin-lima/): desde 849 € ida y vuelta, lo habitual 1117 €, 2 escala(s), Air Canada, aeropuerto de Lima. 11.100 km, consultado el 2026-10-22
 - [Berlín → Kioto](https://www.happylowcost.com/vuelos/berlin-kioto/): desde 861 € ida y vuelta, lo habitual 950 €, 1 escala(s), Finnair, aeropuerto de Osaka. 8.820 km, consultado el 2026-10-22
 - [Berlín → Buenos Aires](https://www.happylowcost.com/vuelos/berlin-buenos-aires/): desde 1107 € ida y vuelta, lo habitual 1135 €, 2 escala(s), Ryanair. 11.900 km, consultado el 2026-10-22
-- [Bilbao → Oporto](https://www.happylowcost.com/vuelos/bilbao-oporto/): desde 42 € ida y vuelta, lo habitual 43 €, directo, Vueling. 530 km, consultado el 2026-11-24
-- [Bilbao → Venecia](https://www.happylowcost.com/vuelos/bilbao-venecia/): desde 43 € ida y vuelta, lo habitual 47 €, directo, Vueling, aeropuerto de Venice. 1.230 km, consultado el 2026-11-25
-- [Bilbao → Agadir](https://www.happylowcost.com/vuelos/bilbao-agadir/): desde 82 € ida y vuelta, lo habitual 82 €, 1 escala(s), Royal Air Maroc. 1.550 km, consultado el 2026-11-23
-- [Bilbao → Cerdeña](https://www.happylowcost.com/vuelos/bilbao-cerdena/): desde 84 € ida y vuelta, lo habitual 114 €, 1 escala(s), Vueling, aeropuerto de Cagliari. 1.090 km, consultado el 2026-11-23
-- [Bilbao → Brujas](https://www.happylowcost.com/vuelos/bilbao-brujas/): desde 108 € ida y vuelta, lo habitual 139 €, directo, Brussels Airlines, aeropuerto de Brussels. 1.010 km, consultado el 2026-11-23
-- [Bilbao → Fez](https://www.happylowcost.com/vuelos/bilbao-fez/): desde 128 € ida y vuelta, lo habitual 146 €, 1 escala(s), Vueling, aeropuerto de Fes. 1.060 km, consultado el 2026-11-24
-- [Bilbao → Chipre](https://www.happylowcost.com/vuelos/bilbao-chipre/): desde 154 € ida y vuelta, lo habitual 169 €, 1 escala(s), easyJet, aeropuerto de Larnaca. 3.260 km, consultado el 2026-11-23
-- [Bilbao → Azores](https://www.happylowcost.com/vuelos/bilbao-azores/): desde 179 € ida y vuelta, lo habitual 204 €, 1 escala(s), Vueling, aeropuerto de Ponta Delgada. 2.020 km, consultado el 2026-11-23
-- [Bilbao → Creta](https://www.happylowcost.com/vuelos/bilbao-creta/): desde 205 € ida y vuelta, lo habitual 273 €, 1 escala(s), Vueling, aeropuerto de Heraklion. 2.560 km, consultado el 2026-11-23
-- [Bilbao → Isla de Sal](https://www.happylowcost.com/vuelos/bilbao-sal/): desde 240 € ida y vuelta, lo habitual 262 €, 1 escala(s), Vueling, aeropuerto de Amilcar Cabral. 3.510 km, consultado el 2026-11-24
-- [Bilbao → Mykonos](https://www.happylowcost.com/vuelos/bilbao-mykonos/): desde 243 € ida y vuelta, lo habitual 270 €, 2 escala(s), easyJet. 2.470 km, consultado el 2026-11-24
-- [Bilbao → Zanzíbar](https://www.happylowcost.com/vuelos/bilbao-zanzibar/): desde 621 € ida y vuelta, lo habitual 675 €, 2 escala(s), Wizz Air Malta. 6.950 km, consultado el 2026-11-25
-- [Bilbao → Kuala Lumpur](https://www.happylowcost.com/vuelos/bilbao-kuala-lumpur/): desde 686 € ida y vuelta, lo habitual 688 €, 2 escala(s), Wizz Air Malta. 10.970 km, consultado el 2026-11-24
-- [Bilbao → Las Vegas](https://www.happylowcost.com/vuelos/bilbao-las-vegas/): desde 716 € ida y vuelta, lo habitual 854 €, 2 escala(s), Vueling. 8.850 km, consultado el 2026-11-24
-- [Bilbao → Phu Quoc](https://www.happylowcost.com/vuelos/bilbao-phu-quoc/): desde 770 € ida y vuelta, lo habitual 801 €, 2 escala(s), Vueling. 10.560 km, consultado el 2026-11-24
-- [Bilbao → San Juan](https://www.happylowcost.com/vuelos/bilbao-san-juan/): desde 772 € ida y vuelta, lo habitual 816 €, 1 escala(s), Iberia Airlines. 6.450 km, consultado el 2026-11-25
-- [Bilbao → Ciudad del Cabo](https://www.happylowcost.com/vuelos/bilbao-ciudad-del-cabo/): desde 813 € ida y vuelta, lo habitual 1054 €, 2 escala(s), Iberia Airlines, aeropuerto de Cape Town. 8.860 km, consultado el 2026-11-23
-- [Bilbao → Buenos Aires](https://www.happylowcost.com/vuelos/bilbao-buenos-aires/): desde 1188 € ida y vuelta, lo habitual 1382 €, 1 escala(s), Iberia Airlines. 10.330 km, consultado el 2026-11-23
+- [Bilbao → Nápoles](https://www.happylowcost.com/vuelos/bilbao-napoles/): desde 41 € ida y vuelta, lo habitual 46 €, directo, Wizz Air Malta, aeropuerto de Naples. 1.440 km, consultado el 2026-12-15
+- [Bilbao → Marrakech](https://www.happylowcost.com/vuelos/bilbao-marrakech/): desde 44 € ida y vuelta, lo habitual 60 €, directo, Volotea. 1.380 km, consultado el 2026-12-15
+- [Bilbao → Venecia](https://www.happylowcost.com/vuelos/bilbao-venecia/): desde 47 € ida y vuelta, lo habitual 47 €, directo, Wizz Air Malta, aeropuerto de Venice. 1.230 km, consultado el 2026-12-16
+- [Bilbao → Florencia](https://www.happylowcost.com/vuelos/bilbao-florencia/): desde 77 € ida y vuelta, lo habitual 78 €, directo, Volotea, aeropuerto de Florence. 1.140 km, consultado el 2026-12-15
+- [Bilbao → Cerdeña](https://www.happylowcost.com/vuelos/bilbao-cerdena/): desde 85 € ida y vuelta, lo habitual 96 €, 1 escala(s), Wizz Air Malta, aeropuerto de Cagliari. 1.090 km, consultado el 2026-12-14
+- [Bilbao → Agadir](https://www.happylowcost.com/vuelos/bilbao-agadir/): desde 95 € ida y vuelta, lo habitual 95 €, 1 escala(s), Royal Air Maroc. 1.550 km, consultado el 2026-12-14
+- [Bilbao → Brujas](https://www.happylowcost.com/vuelos/bilbao-brujas/): desde 108 € ida y vuelta, lo habitual 108 €, directo, Brussels Airlines, aeropuerto de Brussels. 1.010 km, consultado el 2026-12-14
+- [Bilbao → Fez](https://www.happylowcost.com/vuelos/bilbao-fez/): desde 115 € ida y vuelta, lo habitual 129 €, 1 escala(s), Vueling, aeropuerto de Fes. 1.060 km, consultado el 2026-12-15
+- [Bilbao → Chipre](https://www.happylowcost.com/vuelos/bilbao-chipre/): desde 123 € ida y vuelta, lo habitual 134 €, 1 escala(s), easyJet, aeropuerto de Larnaca. 3.260 km, consultado el 2026-12-14
+- [Bilbao → Creta](https://www.happylowcost.com/vuelos/bilbao-creta/): desde 202 € ida y vuelta, lo habitual 208 €, 1 escala(s), Vueling, aeropuerto de Heraklion. 2.560 km, consultado el 2026-12-14
+- [Bilbao → Mykonos](https://www.happylowcost.com/vuelos/bilbao-mykonos/): desde 249 € ida y vuelta, lo habitual 293 €, 2 escala(s), Wizz Air Malta. 2.470 km, consultado el 2026-12-15
+- [Bilbao → Isla de Sal](https://www.happylowcost.com/vuelos/bilbao-sal/): desde 274 € ida y vuelta, lo habitual 299 €, 2 escala(s), Air Europa, aeropuerto de Amilcar Cabral. 3.510 km, consultado el 2026-12-16
+- [Bilbao → Kuala Lumpur](https://www.happylowcost.com/vuelos/bilbao-kuala-lumpur/): desde 600 € ida y vuelta, lo habitual 665 €, 2 escala(s), Vueling. 10.970 km, consultado el 2026-12-15
+- [Bilbao → Phu Quoc](https://www.happylowcost.com/vuelos/bilbao-phu-quoc/): desde 662 € ida y vuelta, lo habitual 808 €, 3 escala(s), Vueling. 10.560 km, consultado el 2026-12-15
+- [Bilbao → Las Vegas](https://www.happylowcost.com/vuelos/bilbao-las-vegas/): desde 710 € ida y vuelta, lo habitual 722 €, 2 escala(s), Vueling. 8.850 km, consultado el 2026-12-15
+- [Bilbao → San Juan](https://www.happylowcost.com/vuelos/bilbao-san-juan/): desde 766 € ida y vuelta, lo habitual 852 €, 1 escala(s), Iberia Airlines. 6.450 km, consultado el 2026-12-16
+- [Bilbao → Ciudad del Cabo](https://www.happylowcost.com/vuelos/bilbao-ciudad-del-cabo/): desde 790 € ida y vuelta, lo habitual 876 €, 2 escala(s), Iberia Airlines, aeropuerto de Cape Town. 8.860 km, consultado el 2026-12-14
+- [Bilbao → Zanzíbar](https://www.happylowcost.com/vuelos/bilbao-zanzibar/): desde 801 € ida y vuelta, lo habitual 878 €, 2 escala(s), Vueling. 6.950 km, consultado el 2026-12-16
+- [Bilbao → Buenos Aires](https://www.happylowcost.com/vuelos/bilbao-buenos-aires/): desde 1184 € ida y vuelta, lo habitual 1324 €, 1 escala(s), Iberia Airlines. 10.330 km, consultado el 2026-12-14
 - [Bruselas → Venecia](https://www.happylowcost.com/vuelos/bruselas-venecia/): desde 38 € ida y vuelta, lo habitual 42 €, directo, Ryanair, aeropuerto de Venice. 840 km, consultado el 2026-10-23
 - [Bruselas → Budapest](https://www.happylowcost.com/vuelos/bruselas-budapest/): desde 41 € ida y vuelta, lo habitual 49 €, directo, Ryanair. 1.140 km, consultado el 2026-10-23
 - [Bruselas → Cracovia](https://www.happylowcost.com/vuelos/bruselas-cracovia/): desde 44 € ida y vuelta, lo habitual 49 €, directo, Ryanair. 1.080 km, consultado el 2026-10-23
 - [Bruselas → Dublín](https://www.happylowcost.com/vuelos/bruselas-dublin/): desde 44 € ida y vuelta, lo habitual 48 €, directo, Ryanair. 780 km, consultado el 2026-10-23
 - [Bruselas → Sofía](https://www.happylowcost.com/vuelos/bruselas-sofia/): desde 44 € ida y vuelta, lo habitual 88 €, directo, Wizz Air. 1.700 km, consultado el 2026-10-23
 - [Bruselas → Estocolmo](https://www.happylowcost.com/vuelos/bruselas-estocolmo/): desde 46 € ida y vuelta, lo habitual 50 €, directo, Ryanair, aeropuerto de Stockholm. 1.270 km, consultado el 2026-10-23
-- [Bruselas → Viena](https://www.happylowcost.com/vuelos/bruselas-viena/): desde 58 € ida y vuelta, lo habitual 64 €, directo, Ryanair, aeropuerto de Vienna. 930 km, consultado el 2026-10-23
 - [Bruselas → Praga](https://www.happylowcost.com/vuelos/bruselas-praga/): desde 61 € ida y vuelta, lo habitual 73 €, directo, Ryanair, aeropuerto de Prague. 700 km, consultado el 2026-10-23
 - [Bruselas → Palermo](https://www.happylowcost.com/vuelos/bruselas-palermo/): desde 62 € ida y vuelta, lo habitual 72 €, directo, Ryanair. 1.570 km, consultado el 2026-10-23
 - [Bruselas → Bucarest](https://www.happylowcost.com/vuelos/bruselas-bucarest/): desde 65 € ida y vuelta, lo habitual 77 €, directo, Ryanair, aeropuerto de Bucharest. 1.760 km, consultado el 2026-10-23
@@ -127,7 +126,6 @@
 - [Copenhague → Cracovia](https://www.happylowcost.com/vuelos/copenhague-cracovia/): desde 42 € ida y vuelta, lo habitual 52 €, directo, Ryanair. 780 km, consultado el 2026-10-23
 - [Copenhague → Budapest](https://www.happylowcost.com/vuelos/copenhague-budapest/): desde 51 € ida y vuelta, lo habitual 55 €, directo, Ryanair. 1.020 km, consultado el 2026-10-23
 - [Copenhague → Edimburgo](https://www.happylowcost.com/vuelos/copenhague-edimburgo/): desde 58 € ida y vuelta, lo habitual 64 €, directo, Ryanair, aeropuerto de Edinburgh. 1.000 km, consultado el 2026-10-23
-- [Copenhague → Berlín](https://www.happylowcost.com/vuelos/copenhague-berlin/): desde 64 € ida y vuelta, lo habitual 85 €, directo, Norwegian Air Sweden. 370 km, consultado el 2026-10-23
 - [Copenhague → Oporto](https://www.happylowcost.com/vuelos/copenhague-oporto/): desde 78 € ida y vuelta, lo habitual 88 €, directo, Ryanair. 2.230 km, consultado el 2026-10-23
 - [Copenhague → Londres](https://www.happylowcost.com/vuelos/copenhague-londres/): desde 98 € ida y vuelta, lo habitual 100 €, directo, Ryanair, aeropuerto de London. 960 km, consultado el 2026-10-23
 - [Copenhague → Belgrado](https://www.happylowcost.com/vuelos/copenhague-belgrado/): desde 104 € ida y vuelta, lo habitual 104 €, directo, Air Serbia, aeropuerto de Belgrade. 1.320 km, consultado el 2026-10-23
@@ -232,61 +230,61 @@
 - [Estocolmo → Zanzíbar](https://www.happylowcost.com/vuelos/estocolmo-zanzibar/): desde 743 € ida y vuelta, lo habitual 817 €, 1 escala(s), Norwegian Air Sweden. 7.520 km, consultado el 2026-10-23
 - [Estocolmo → Buenos Aires](https://www.happylowcost.com/vuelos/estocolmo-buenos-aires/): desde 1011 € ida y vuelta, lo habitual 1093 €, 3 escala(s), Ryanair. 12.560 km, consultado el 2026-10-23
 - [Estocolmo → Bogotá](https://www.happylowcost.com/vuelos/estocolmo-bogota/): desde 1090 € ida y vuelta, lo habitual 1137 €, 2 escala(s), Icelandair. 9.680 km, consultado el 2026-10-23
-- [Gran Canaria → Marrakech](https://www.happylowcost.com/vuelos/gran-canaria-marrakech/): desde 47 € ida y vuelta, lo habitual 56 €, directo, Ryanair. 820 km, consultado el 2026-11-26
-- [Gran Canaria → Edimburgo](https://www.happylowcost.com/vuelos/gran-canaria-edimburgo/): desde 66 € ida y vuelta, lo habitual 77 €, directo, easyJet, aeropuerto de Edinburgh. 3.260 km, consultado el 2026-11-25
-- [Gran Canaria → Venecia](https://www.happylowcost.com/vuelos/gran-canaria-venecia/): desde 79 € ida y vuelta, lo habitual 122 €, directo, Ryanair, aeropuerto de Venice. 3.120 km, consultado el 2026-11-27
-- [Gran Canaria → Nápoles](https://www.happylowcost.com/vuelos/gran-canaria-napoles/): desde 124 € ida y vuelta, lo habitual 138 €, 1 escala(s), Vueling, aeropuerto de Naples. 3.060 km, consultado el 2026-11-26
-- [Gran Canaria → Bolonia](https://www.happylowcost.com/vuelos/gran-canaria-bolonia/): desde 126 € ida y vuelta, lo habitual 159 €, 1 escala(s), Vueling, aeropuerto de Bologna. 3.000 km, consultado el 2026-11-25
-- [Gran Canaria → Varsovia](https://www.happylowcost.com/vuelos/gran-canaria-varsovia/): desde 127 € ida y vuelta, lo habitual 181 €, 1 escala(s), Vueling, aeropuerto de Warsaw. 4.030 km, consultado el 2026-11-27
-- [Gran Canaria → Brujas](https://www.happylowcost.com/vuelos/gran-canaria-brujas/): desde 137 € ida y vuelta, lo habitual 153 €, 1 escala(s), Iberia Express, aeropuerto de Brussels. 3.050 km, consultado el 2026-11-25
-- [Gran Canaria → Bruselas](https://www.happylowcost.com/vuelos/gran-canaria-bruselas/): desde 137 € ida y vuelta, lo habitual 153 €, 1 escala(s), Iberia Express, aeropuerto de Brussels. 3.050 km, consultado el 2026-11-25
-- [Gran Canaria → Fez](https://www.happylowcost.com/vuelos/gran-canaria-fez/): desde 144 € ida y vuelta, lo habitual 160 €, 1 escala(s), Vueling, aeropuerto de Fes. 1.200 km, consultado el 2026-11-26
-- [Gran Canaria → Cracovia](https://www.happylowcost.com/vuelos/gran-canaria-cracovia/): desde 158 € ida y vuelta, lo habitual 190 €, 1 escala(s), easyJet. 3.850 km, consultado el 2026-11-25
-- [Gran Canaria → Copenhague](https://www.happylowcost.com/vuelos/gran-canaria-copenhague/): desde 161 € ida y vuelta, lo habitual 179 €, 1 escala(s), Ryanair, aeropuerto de Copenhagen. 3.810 km, consultado el 2026-11-25
-- [Gran Canaria → Oslo](https://www.happylowcost.com/vuelos/gran-canaria-oslo/): desde 176 € ida y vuelta, lo habitual 180 €, 1 escala(s), Ryanair. 4.100 km, consultado el 2026-11-26
-- [Gran Canaria → Sofía](https://www.happylowcost.com/vuelos/gran-canaria-sofia/): desde 176 € ida y vuelta, lo habitual 177 €, 1 escala(s), Vueling. 3.840 km, consultado el 2026-11-27
-- [Gran Canaria → Chipre](https://www.happylowcost.com/vuelos/gran-canaria-chipre/): desde 179 € ida y vuelta, lo habitual 202 €, 1 escala(s), Iberia Express, aeropuerto de Larnaca. 4.670 km, consultado el 2026-11-25
-- [Gran Canaria → Atenas](https://www.happylowcost.com/vuelos/gran-canaria-atenas/): desde 187 € ida y vuelta, lo habitual 228 €, 1 escala(s), Vueling, aeropuerto de Athens. 3.800 km, consultado el 2026-11-25
-- [Gran Canaria → Riga](https://www.happylowcost.com/vuelos/gran-canaria-riga/): desde 189 € ida y vuelta, lo habitual 216 €, 1 escala(s), Ryanair. 4.450 km, consultado el 2026-11-26
-- [Gran Canaria → Azores](https://www.happylowcost.com/vuelos/gran-canaria-azores/): desde 262 € ida y vuelta, lo habitual 272 €, 2 escala(s), Iberia Express, aeropuerto de Ponta Delgada. 1.450 km, consultado el 2026-11-25
-- [Gran Canaria → Isla de Sal](https://www.happylowcost.com/vuelos/gran-canaria-sal/): desde 265 € ida y vuelta, lo habitual 286 €, 1 escala(s), Royal Air Maroc, aeropuerto de Amilcar Cabral. 1.470 km, consultado el 2026-11-26
-- [Gran Canaria → Estambul](https://www.happylowcost.com/vuelos/gran-canaria-estambul/): desde 275 € ida y vuelta, lo habitual 398 €, 1 escala(s), Air Europa. 4.250 km, consultado el 2026-11-25
-- [Gran Canaria → Mykonos](https://www.happylowcost.com/vuelos/gran-canaria-mykonos/): desde 297 € ida y vuelta, lo habitual 383 €, 2 escala(s), Vueling. 3.920 km, consultado el 2026-11-26
-- [Gran Canaria → El Cairo](https://www.happylowcost.com/vuelos/gran-canaria-el-cairo/): desde 301 € ida y vuelta, lo habitual 391 €, 2 escala(s), Iberia Express. 4.530 km, consultado el 2026-11-25
-- [Gran Canaria → Miami](https://www.happylowcost.com/vuelos/gran-canaria-miami/): desde 593 € ida y vuelta, lo habitual 600 €, 2 escala(s), Iberia Express. 6.360 km, consultado el 2026-11-26
-- [Gran Canaria → Orlando](https://www.happylowcost.com/vuelos/gran-canaria-orlando/): desde 621 € ida y vuelta, lo habitual 757 €, 1 escala(s), Iberia Express. 6.370 km, consultado el 2026-11-26
-- [Gran Canaria → San Francisco](https://www.happylowcost.com/vuelos/gran-canaria-san-francisco/): desde 622 € ida y vuelta, lo habitual 689 €, 2 escala(s), Iberia Express. 9.490 km, consultado el 2026-11-26
-- [Gran Canaria → Las Vegas](https://www.happylowcost.com/vuelos/gran-canaria-las-vegas/): desde 658 € ida y vuelta, lo habitual 685 €, 3 escala(s), Iberia Express. 9.020 km, consultado el 2026-11-26
-- [Gran Canaria → Seúl](https://www.happylowcost.com/vuelos/gran-canaria-seul/): desde 684 € ida y vuelta, lo habitual 1099 €, 1 escala(s), Vueling, aeropuerto de Seoul. 11.730 km, consultado el 2026-11-26
-- [Gran Canaria → Zanzíbar](https://www.happylowcost.com/vuelos/gran-canaria-zanzibar/): desde 724 € ida y vuelta, lo habitual 942 €, 3 escala(s), Iberia Express. 6.980 km, consultado el 2026-11-27
-- [Gran Canaria → Hong Kong](https://www.happylowcost.com/vuelos/gran-canaria-hong-kong/): desde 730 € ida y vuelta, lo habitual 855 €, 2 escala(s), Ryanair. 12.220 km, consultado el 2026-11-26
-- [Gran Canaria → Phuket](https://www.happylowcost.com/vuelos/gran-canaria-phuket/): desde 788 € ida y vuelta, lo habitual 807 €, 2 escala(s), Vueling. 11.850 km, consultado el 2026-11-26
-- [Gran Canaria → Punta Cana](https://www.happylowcost.com/vuelos/gran-canaria-punta-cana/): desde 788 € ida y vuelta, lo habitual 794 €, 1 escala(s), Iberia Express. 5.470 km, consultado el 2026-11-26
-- [Gran Canaria → Kioto](https://www.happylowcost.com/vuelos/gran-canaria-kioto/): desde 826 € ida y vuelta, lo habitual 894 €, 2 escala(s), Iberia Express, aeropuerto de Osaka. 12.410 km, consultado el 2026-11-26
-- [Gran Canaria → Cancún](https://www.happylowcost.com/vuelos/gran-canaria-cancun/): desde 835 € ida y vuelta, lo habitual 948 €, 1 escala(s), Iberia Express. 7.180 km, consultado el 2026-11-25
-- [Gran Canaria → Sri Lanka](https://www.happylowcost.com/vuelos/gran-canaria-sri-lanka/): desde 839 € ida y vuelta, lo habitual 1348 €, 2 escala(s), Ryanair, aeropuerto de Colombo. 10.150 km, consultado el 2026-11-27
-- [Gran Canaria → Ciudad de México](https://www.happylowcost.com/vuelos/gran-canaria-ciudad-de-mexico/): desde 895 € ida y vuelta, lo habitual 1241 €, 3 escala(s), Iberia Express, aeropuerto de Mexico City. 8.410 km, consultado el 2026-11-25
-- [Gran Canaria → Maldivas](https://www.happylowcost.com/vuelos/gran-canaria-maldivas/): desde 904 € ida y vuelta, lo habitual 1045 €, 2 escala(s), Iberia Express, aeropuerto de Male. 9.680 km, consultado el 2026-11-26
-- [Gran Canaria → Bogotá](https://www.happylowcost.com/vuelos/gran-canaria-bogota/): desde 918 € ida y vuelta, lo habitual 1211 €, 1 escala(s), easyJet. 6.710 km, consultado el 2026-11-25
-- [Gran Canaria → Isla Mauricio](https://www.happylowcost.com/vuelos/gran-canaria-mauricio/): desde 986 € ida y vuelta, lo habitual 1305 €, 3 escala(s), Air Europa, aeropuerto de Plaisance. 9.510 km, consultado el 2026-11-26
-- [Gran Canaria → Manila](https://www.happylowcost.com/vuelos/gran-canaria-manila/): desde 1271 € ida y vuelta, lo habitual 1885 €, 2 escala(s), Etihad Airways. 13.360 km, consultado el 2026-11-26
+- [Gran Canaria → Marrakech](https://www.happylowcost.com/vuelos/gran-canaria-marrakech/): desde 50 € ida y vuelta, lo habitual 58 €, directo, Ryanair. 820 km, consultado el 2026-12-17
+- [Gran Canaria → Milán](https://www.happylowcost.com/vuelos/gran-canaria-milan/): desde 52 € ida y vuelta, lo habitual 70 €, directo, Ryanair. 2.910 km, consultado el 2026-12-17
+- [Gran Canaria → Brujas](https://www.happylowcost.com/vuelos/gran-canaria-brujas/): desde 97 € ida y vuelta, lo habitual 119 €, 1 escala(s), easyJet, aeropuerto de Brussels. 3.050 km, consultado el 2026-12-16
+- [Gran Canaria → Bruselas](https://www.happylowcost.com/vuelos/gran-canaria-bruselas/): desde 97 € ida y vuelta, lo habitual 119 €, 1 escala(s), easyJet, aeropuerto de Brussels. 3.050 km, consultado el 2026-12-16
+- [Gran Canaria → Venecia](https://www.happylowcost.com/vuelos/gran-canaria-venecia/): desde 103 € ida y vuelta, lo habitual 105 €, 1 escala(s), Vueling, aeropuerto de Venice. 3.120 km, consultado el 2026-12-18
+- [Gran Canaria → Nápoles](https://www.happylowcost.com/vuelos/gran-canaria-napoles/): desde 112 € ida y vuelta, lo habitual 132 €, 1 escala(s), Vueling, aeropuerto de Naples. 3.060 km, consultado el 2026-12-17
+- [Gran Canaria → Varsovia](https://www.happylowcost.com/vuelos/gran-canaria-varsovia/): desde 125 € ida y vuelta, lo habitual 153 €, 1 escala(s), Vueling, aeropuerto de Warsaw. 4.030 km, consultado el 2026-12-18
+- [Gran Canaria → Bolonia](https://www.happylowcost.com/vuelos/gran-canaria-bolonia/): desde 129 € ida y vuelta, lo habitual 133 €, directo, Ryanair, aeropuerto de Bologna. 3.000 km, consultado el 2026-12-16
+- [Gran Canaria → Cracovia](https://www.happylowcost.com/vuelos/gran-canaria-cracovia/): desde 135 € ida y vuelta, lo habitual 144 €, 1 escala(s), Vueling. 3.850 km, consultado el 2026-12-16
+- [Gran Canaria → Oslo](https://www.happylowcost.com/vuelos/gran-canaria-oslo/): desde 139 € ida y vuelta, lo habitual 155 €, 1 escala(s), Ryanair. 4.100 km, consultado el 2026-12-17
+- [Gran Canaria → Fez](https://www.happylowcost.com/vuelos/gran-canaria-fez/): desde 146 € ida y vuelta, lo habitual 153 €, 1 escala(s), Vueling, aeropuerto de Fes. 1.200 km, consultado el 2026-12-17
+- [Gran Canaria → Copenhague](https://www.happylowcost.com/vuelos/gran-canaria-copenhague/): desde 150 € ida y vuelta, lo habitual 153 €, 1 escala(s), Vueling, aeropuerto de Copenhagen. 3.810 km, consultado el 2026-12-16
+- [Gran Canaria → Sofía](https://www.happylowcost.com/vuelos/gran-canaria-sofia/): desde 152 € ida y vuelta, lo habitual 160 €, 1 escala(s), Iberia Airlines. 3.840 km, consultado el 2026-12-18
+- [Gran Canaria → Riga](https://www.happylowcost.com/vuelos/gran-canaria-riga/): desde 162 € ida y vuelta, lo habitual 170 €, 1 escala(s), Ryanair. 4.450 km, consultado el 2026-12-17
+- [Gran Canaria → Chipre](https://www.happylowcost.com/vuelos/gran-canaria-chipre/): desde 174 € ida y vuelta, lo habitual 201 €, 1 escala(s), Air Europa, aeropuerto de Larnaca. 4.670 km, consultado el 2026-12-16
+- [Gran Canaria → Atenas](https://www.happylowcost.com/vuelos/gran-canaria-atenas/): desde 182 € ida y vuelta, lo habitual 191 €, 2 escala(s), Vueling, aeropuerto de Athens. 3.800 km, consultado el 2026-12-16
+- [Gran Canaria → Isla de Sal](https://www.happylowcost.com/vuelos/gran-canaria-sal/): desde 220 € ida y vuelta, lo habitual 263 €, directo, Binter Canarias, aeropuerto de Amilcar Cabral. 1.470 km, consultado el 2026-12-17
+- [Gran Canaria → Estambul](https://www.happylowcost.com/vuelos/gran-canaria-estambul/): desde 240 € ida y vuelta, lo habitual 276 €, 1 escala(s), Wizz Air. 4.250 km, consultado el 2026-12-17
+- [Gran Canaria → Azores](https://www.happylowcost.com/vuelos/gran-canaria-azores/): desde 261 € ida y vuelta, lo habitual 295 €, 2 escala(s), Iberia Express, aeropuerto de Ponta Delgada. 1.450 km, consultado el 2026-12-16
+- [Gran Canaria → El Cairo](https://www.happylowcost.com/vuelos/gran-canaria-el-cairo/): desde 323 € ida y vuelta, lo habitual 369 €, 2 escala(s), Vueling. 4.530 km, consultado el 2026-12-16
+- [Gran Canaria → Mykonos](https://www.happylowcost.com/vuelos/gran-canaria-mykonos/): desde 323 € ida y vuelta, lo habitual 324 €, 2 escala(s), Ryanair. 3.920 km, consultado el 2026-12-17
+- [Gran Canaria → Orlando](https://www.happylowcost.com/vuelos/gran-canaria-orlando/): desde 629 € ida y vuelta, lo habitual 690 €, 1 escala(s), Ryanair. 6.370 km, consultado el 2026-12-17
+- [Gran Canaria → Zanzíbar](https://www.happylowcost.com/vuelos/gran-canaria-zanzibar/): desde 662 € ida y vuelta, lo habitual 770 €, 3 escala(s), Iberia Express. 6.980 km, consultado el 2026-12-18
+- [Gran Canaria → Miami](https://www.happylowcost.com/vuelos/gran-canaria-miami/): desde 687 € ida y vuelta, lo habitual 740 €, 1 escala(s), Iberia Express. 6.360 km, consultado el 2026-12-17
+- [Gran Canaria → San Francisco](https://www.happylowcost.com/vuelos/gran-canaria-san-francisco/): desde 701 € ida y vuelta, lo habitual 713 €, 1 escala(s), TAP Portugal. 9.490 km, consultado el 2026-12-17
+- [Gran Canaria → Hong Kong](https://www.happylowcost.com/vuelos/gran-canaria-hong-kong/): desde 704 € ida y vuelta, lo habitual 730 €, 2 escala(s), Ryanair. 12.220 km, consultado el 2026-12-17
+- [Gran Canaria → Seúl](https://www.happylowcost.com/vuelos/gran-canaria-seul/): desde 711 € ida y vuelta, lo habitual 753 €, 1 escala(s), Vueling, aeropuerto de Seoul. 11.730 km, consultado el 2026-12-18
+- [Gran Canaria → Las Vegas](https://www.happylowcost.com/vuelos/gran-canaria-las-vegas/): desde 723 € ida y vuelta, lo habitual 727 €, 2 escala(s), TAP Portugal. 9.020 km, consultado el 2026-12-17
+- [Gran Canaria → Sri Lanka](https://www.happylowcost.com/vuelos/gran-canaria-sri-lanka/): desde 771 € ida y vuelta, lo habitual 886 €, 2 escala(s), Ryanair, aeropuerto de Colombo. 10.150 km, consultado el 2026-12-18
+- [Gran Canaria → Punta Cana](https://www.happylowcost.com/vuelos/gran-canaria-punta-cana/): desde 796 € ida y vuelta, lo habitual 806 €, 1 escala(s), Air Europa. 5.470 km, consultado el 2026-12-17
+- [Gran Canaria → Phuket](https://www.happylowcost.com/vuelos/gran-canaria-phuket/): desde 801 € ida y vuelta, lo habitual 806 €, 2 escala(s), Air Europa. 11.850 km, consultado el 2026-12-17
+- [Gran Canaria → Manila](https://www.happylowcost.com/vuelos/gran-canaria-manila/): desde 815 € ida y vuelta, lo habitual 834 €, 3 escala(s), Iberia Express. 13.360 km, consultado el 2026-12-17
+- [Gran Canaria → Cancún](https://www.happylowcost.com/vuelos/gran-canaria-cancun/): desde 833 € ida y vuelta, lo habitual 856 €, 1 escala(s), Iberia Express. 7.180 km, consultado el 2026-12-16
+- [Gran Canaria → Kioto](https://www.happylowcost.com/vuelos/gran-canaria-kioto/): desde 887 € ida y vuelta, lo habitual 953 €, 3 escala(s), Iberia Express, aeropuerto de Osaka. 12.410 km, consultado el 2026-12-17
+- [Gran Canaria → Maldivas](https://www.happylowcost.com/vuelos/gran-canaria-maldivas/): desde 887 € ida y vuelta, lo habitual 921 €, 2 escala(s), Ryanair, aeropuerto de Male. 9.680 km, consultado el 2026-12-17
+- [Gran Canaria → Ciudad de México](https://www.happylowcost.com/vuelos/gran-canaria-ciudad-de-mexico/): desde 892 € ida y vuelta, lo habitual 931 €, 2 escala(s), Iberia Airlines, aeropuerto de Mexico City. 8.410 km, consultado el 2026-12-16
+- [Gran Canaria → Isla Mauricio](https://www.happylowcost.com/vuelos/gran-canaria-mauricio/): desde 1015 € ida y vuelta, lo habitual 1073 €, 2 escala(s), Binter Canarias, aeropuerto de Plaisance. 9.510 km, consultado el 2026-12-17
+- [Gran Canaria → Bogotá](https://www.happylowcost.com/vuelos/gran-canaria-bogota/): desde 1039 € ida y vuelta, lo habitual 1075 €, 2 escala(s), Iberia Express. 6.710 km, consultado el 2026-12-16
 - [Ibiza → París](https://www.happylowcost.com/vuelos/ibiza-paris/): desde 48 € ida y vuelta, lo habitual 59 €, directo, Vueling. 1.110 km, consultado el 2026-11-30
 - [Ibiza → Nápoles](https://www.happylowcost.com/vuelos/ibiza-napoles/): desde 74 € ida y vuelta, lo habitual 89 €, 1 escala(s), Vueling, aeropuerto de Naples. 1.120 km, consultado el 2026-11-30
 - [Ibiza → Oporto](https://www.happylowcost.com/vuelos/ibiza-oporto/): desde 96 € ida y vuelta, lo habitual 103 €, 1 escala(s), Vueling. 890 km, consultado el 2026-11-30
 - [Ibiza → Sofía](https://www.happylowcost.com/vuelos/ibiza-sofia/): desde 109 € ida y vuelta, lo habitual 120 €, 1 escala(s), Vueling. 1.900 km, consultado el 2026-11-30
 - [Ibiza → Varsovia](https://www.happylowcost.com/vuelos/ibiza-varsovia/): desde 111 € ida y vuelta, lo habitual 115 €, 1 escala(s), Vueling, aeropuerto de Warsaw. 2.110 km, consultado el 2026-11-30
 - [Ibiza → Budapest](https://www.happylowcost.com/vuelos/ibiza-budapest/): desde 117 € ida y vuelta, lo habitual 131 €, 1 escala(s), Iberia Express. 1.730 km, consultado el 2026-11-29
+- [Ibiza → Viena](https://www.happylowcost.com/vuelos/ibiza-viena/): desde 117 € ida y vuelta, lo habitual 142 €, 1 escala(s), Vueling, aeropuerto de Vienna. 1.590 km, consultado el 2026-11-30
+- [Ibiza → Vilna](https://www.happylowcost.com/vuelos/ibiza-vilna/): desde 119 € ida y vuelta, lo habitual 138 €, 1 escala(s), Vueling, aeropuerto de Vilnius. 2.500 km, consultado el 2026-11-30
 - [Ibiza → Bolonia](https://www.happylowcost.com/vuelos/ibiza-bolonia/): desde 120 € ida y vuelta, lo habitual 137 €, 1 escala(s), Vueling, aeropuerto de Bologna. 1.040 km, consultado el 2026-11-29
 - [Ibiza → Fez](https://www.happylowcost.com/vuelos/ibiza-fez/): desde 121 € ida y vuelta, lo habitual 124 €, 1 escala(s), Vueling, aeropuerto de Fes. 790 km, consultado el 2026-11-29
 - [Ibiza → Atenas](https://www.happylowcost.com/vuelos/ibiza-atenas/): desde 129 € ida y vuelta, lo habitual 136 €, 1 escala(s), Vueling, aeropuerto de Athens. 1.960 km, consultado el 2026-11-29
 - [Ibiza → Florencia](https://www.happylowcost.com/vuelos/ibiza-florencia/): desde 129 € ida y vuelta, lo habitual 137 €, 1 escala(s), Vueling, aeropuerto de Florence. 990 km, consultado el 2026-11-29
 - [Ibiza → Brujas](https://www.happylowcost.com/vuelos/ibiza-brujas/): desde 137 € ida y vuelta, lo habitual 149 €, 1 escala(s), Vueling, aeropuerto de Brussels. 1.360 km, consultado el 2026-11-29
-- [Ibiza → Viena](https://www.happylowcost.com/vuelos/ibiza-viena/): desde 151 € ida y vuelta, lo habitual 155 €, 1 escala(s), Vueling, aeropuerto de Vienna. 1.590 km, consultado el 2026-10-22
 - [Ibiza → Tallin](https://www.happylowcost.com/vuelos/ibiza-tallin/): desde 156 € ida y vuelta, lo habitual 157 €, 1 escala(s), Vueling. 2.820 km, consultado el 2026-11-30
 - [Ibiza → Oslo](https://www.happylowcost.com/vuelos/ibiza-oslo/): desde 160 € ida y vuelta, lo habitual 199 €, 2 escala(s), Vueling. 2.470 km, consultado el 2026-11-30
 - [Ibiza → Chipre](https://www.happylowcost.com/vuelos/ibiza-chipre/): desde 178 € ida y vuelta, lo habitual 207 €, 1 escala(s), Vueling, aeropuerto de Larnaca. 2.890 km, consultado el 2026-11-29
 - [Ibiza → Madeira](https://www.happylowcost.com/vuelos/ibiza-madeira/): desde 179 € ida y vuelta, lo habitual 238 €, 2 escala(s), Vueling, aeropuerto de Funchal. 1.770 km, consultado el 2026-11-30
-- [Ibiza → Vilna](https://www.happylowcost.com/vuelos/ibiza-vilna/): desde 184 € ida y vuelta, lo habitual 193 €, 2 escala(s), Vueling, aeropuerto de Vilnius. 2.500 km, consultado el 2026-10-22
 - [Ibiza → Creta](https://www.happylowcost.com/vuelos/ibiza-creta/): desde 190 € ida y vuelta, lo habitual 227 €, 2 escala(s), Vueling, aeropuerto de Heraklion. 2.140 km, consultado el 2026-11-29
 - [Ibiza → Helsinki](https://www.happylowcost.com/vuelos/ibiza-helsinki/): desde 192 € ida y vuelta, lo habitual 269 €, 2 escala(s), Vueling. 2.900 km, consultado el 2026-11-29
 - [Ibiza → Salzburgo](https://www.happylowcost.com/vuelos/ibiza-salzburgo/): desde 195 € ida y vuelta, lo habitual 234 €, 2 escala(s), Iberia Express. 1.360 km, consultado el 2026-11-30
@@ -300,8 +298,8 @@
 - [Ibiza → Kuala Lumpur](https://www.happylowcost.com/vuelos/ibiza-kuala-lumpur/): desde 696 € ida y vuelta, lo habitual 912 €, 2 escala(s), Iberia Express. 10.710 km, consultado el 2026-11-29
 - [Ibiza → San Juan](https://www.happylowcost.com/vuelos/ibiza-san-juan/): desde 716 € ida y vuelta, lo habitual 733 €, 1 escala(s), Iberia Express. 6.800 km, consultado el 2026-11-30
 - [Ibiza → Maldivas](https://www.happylowcost.com/vuelos/ibiza-maldivas/): desde 728 € ida y vuelta, lo habitual 1074 €, 2 escala(s), Vueling, aeropuerto de Male. 8.170 km, consultado el 2026-11-30
-- [Ibiza → Zanzíbar](https://www.happylowcost.com/vuelos/ibiza-zanzibar/): desde 756 € ida y vuelta, lo habitual 786 €, 2 escala(s), Iberia Airlines. 6.350 km, consultado el 2026-10-22
 - [Ibiza → Nassau](https://www.happylowcost.com/vuelos/ibiza-nassau/): desde 774 € ida y vuelta, lo habitual 1011 €, 3 escala(s), Vueling. 7.370 km, consultado el 2026-11-30
+- [Ibiza → Zanzíbar](https://www.happylowcost.com/vuelos/ibiza-zanzibar/): desde 782 € ida y vuelta, lo habitual 787 €, 3 escala(s), Vueling. 6.350 km, consultado el 2026-11-30
 - [Ibiza → Perú](https://www.happylowcost.com/vuelos/ibiza-lima/): desde 784 € ida y vuelta, lo habitual 1009 €, 2 escala(s), Vueling, aeropuerto de Lima. 9.870 km, consultado el 2026-11-30
 - [Ibiza → Bali](https://www.happylowcost.com/vuelos/ibiza-bali/): desde 801 € ida y vuelta, lo habitual 983 €, 3 escala(s), Vueling, aeropuerto de Denpasar. 12.670 km, consultado el 2026-11-29
 - [Ibiza → Manila](https://www.happylowcost.com/vuelos/ibiza-manila/): desde 814 € ida y vuelta, lo habitual 1372 €, 3 escala(s), Vueling. 11.390 km, consultado el 2026-11-30
@@ -347,7 +345,7 @@
 - [Londres → Edimburgo](https://www.happylowcost.com/vuelos/londres-edimburgo/): desde 45 € ida y vuelta, lo habitual 46 €, directo, Ryanair UK, mes más barato 2026-12 (42 €), aeropuerto de Edinburgh. 540 km, consultado el 2026-10-22
 - [Londres → Praga](https://www.happylowcost.com/vuelos/londres-praga/): desde 45 € ida y vuelta, lo habitual 62 €, directo, Ryanair, mes más barato 2027-05 (84 €), aeropuerto de Prague. 1.020 km, consultado el 2026-10-22
 - [Londres → Cracovia](https://www.happylowcost.com/vuelos/londres-cracovia/): desde 46 € ida y vuelta, lo habitual 65 €, directo, Ryanair, mes más barato 2027-03 (54 €). 1.400 km, consultado el 2026-10-22
-- [Londres → Roma](https://www.happylowcost.com/vuelos/londres-roma/): desde 46 € ida y vuelta, lo habitual 52 €, directo, Ryanair, mes más barato 2027-01 (48 €), aeropuerto de Rome. 1.430 km, consultado el 2026-10-22
+- [Londres → Agadir](https://www.happylowcost.com/vuelos/londres-agadir/): desde 48 € ida y vuelta, lo habitual 50 €, directo, Ryanair UK, mes más barato 2027-02 (65 €). 2.470 km, consultado el 2026-10-22
 - [Londres → Florencia](https://www.happylowcost.com/vuelos/londres-florencia/): desde 59 € ida y vuelta, lo habitual 59 €, directo, Vueling, mes más barato 2027-01 (59 €), aeropuerto de Florence. 1.200 km, consultado el 2026-10-22
 - [Londres → Salzburgo](https://www.happylowcost.com/vuelos/londres-salzburgo/): desde 59 € ida y vuelta, lo habitual 60 €, directo, Ryanair, mes más barato 2027-01 (88 €). 1.030 km, consultado el 2026-10-22
 - [Londres → Riga](https://www.happylowcost.com/vuelos/londres-riga/): desde 70 € ida y vuelta, lo habitual 73 €, directo, Ryanair, mes más barato 2027-02 (71 €). 1.670 km, consultado el 2026-10-22
@@ -363,20 +361,19 @@
 - [Londres → Punta Cana](https://www.happylowcost.com/vuelos/londres-punta-cana/): desde 672 € ida y vuelta, lo habitual 673 €, 1 escala(s), Air Transat, mes más barato 2027-04 (625 €). 6.900 km, consultado el 2026-10-22
 - [Londres → Perú](https://www.happylowcost.com/vuelos/londres-lima/): desde 701 € ida y vuelta, lo habitual 759 €, 2 escala(s), Ryanair, mes más barato 2027-02 (774 €), aeropuerto de Lima. 10.170 km, consultado el 2026-10-22
 - [Londres → Bogotá](https://www.happylowcost.com/vuelos/londres-bogota/): desde 884 € ida y vuelta, lo habitual 995 €, 1 escala(s), Air Canada, mes más barato 2027-02 (763 €). 8.500 km, consultado el 2026-10-22
-- [Madrid → Marrakech](https://www.happylowcost.com/vuelos/madrid-marrakech/): desde 41 € ida y vuelta, lo habitual 42 €, directo, Ryanair, mes más barato 2027-01 (38 €). 1.070 km, consultado el 2026-11-14
-- [Madrid → Fez](https://www.happylowcost.com/vuelos/madrid-fez/): desde 43 € ida y vuelta, lo habitual 48 €, directo, Ryanair, mes más barato 2027-01 (38 €), aeropuerto de Fes. 740 km, consultado el 2026-11-14
-- [Madrid → Agadir](https://www.happylowcost.com/vuelos/madrid-agadir/): desde 44 € ida y vuelta, lo habitual 52 €, directo, Ryanair, mes más barato 2027-01 (48 €). 1.250 km, consultado el 2026-11-13
-- [Madrid → Roma](https://www.happylowcost.com/vuelos/madrid-roma/): desde 44 € ida y vuelta, lo habitual 57 €, directo, Ryanair, mes más barato 2027-02 (42 €), aeropuerto de Rome. 1.350 km, consultado el 2026-11-15
-- [Madrid → Brujas](https://www.happylowcost.com/vuelos/madrid-brujas/): desde 75 € ida y vuelta, lo habitual 120 €, directo, Ryanair, mes más barato 2027-02 (79 €), aeropuerto de Brussels. 1.310 km, consultado el 2026-11-13
-- [Madrid → Zúrich](https://www.happylowcost.com/vuelos/madrid-zurich/): desde 126 € ida y vuelta, lo habitual 148 €, directo, Swiss International Air Lines, mes más barato 2027-01 (126 €). 1.240 km, consultado el 2026-11-15
-- [Madrid → Los Ángeles](https://www.happylowcost.com/vuelos/madrid-los-angeles/): desde 394 € ida y vuelta, lo habitual 618 €, 1 escala(s), Royal Air Maroc, mes más barato 2027-02 (385 €). 9.390 km, consultado el 2026-11-14
-- [Madrid → Isla Mauricio](https://www.happylowcost.com/vuelos/madrid-mauricio/): desde 589 € ida y vuelta, lo habitual 886 €, 1 escala(s), Saudi Arabian Airlines, mes más barato 2027-01 (658 €), aeropuerto de Plaisance. 9.270 km, consultado el 2026-11-14
-- [Madrid → Zanzíbar](https://www.happylowcost.com/vuelos/madrid-zanzibar/): desde 590 € ida y vuelta, lo habitual 591 €, 1 escala(s), Etihad Airways, mes más barato 2026-12 (595 €). 6.790 km, consultado el 2026-11-15
-- [Madrid → Phu Quoc](https://www.happylowcost.com/vuelos/madrid-phu-quoc/): desde 630 € ida y vuelta, lo habitual 658 €, 2 escala(s), Hainan Airlines, mes más barato 2027-01 (681 €). 10.710 km, consultado el 2026-11-15
-- [Madrid → Nassau](https://www.happylowcost.com/vuelos/madrid-nassau/): desde 645 € ida y vuelta, lo habitual 808 €, 1 escala(s), Air Canada, mes más barato 2027-03 (724 €). 6.920 km, consultado el 2026-11-15
-- [Madrid → Kioto](https://www.happylowcost.com/vuelos/madrid-kioto/): desde 716 € ida y vuelta, lo habitual 932 €, 1 escala(s), China Eastern Airlines, mes más barato 2027-01 (752 €), aeropuerto de Osaka. 10.660 km, consultado el 2026-11-14
-- [Madrid → Charleston](https://www.happylowcost.com/vuelos/madrid-charleston/): desde 729 € ida y vuelta, lo habitual 765 €, 2 escala(s), TAP Portugal, mes más barato 2027-01 (649 €). 6.660 km, consultado el 2026-11-14
-- [Madrid → Jacksonville](https://www.happylowcost.com/vuelos/madrid-jacksonville/): desde 763 € ida y vuelta, lo habitual 828 €, 1 escala(s), Air France, mes más barato 2027-04 (682 €). 6.930 km, consultado el 2026-11-14
+- [Madrid → Fez](https://www.happylowcost.com/vuelos/madrid-fez/): desde 40 € ida y vuelta, lo habitual 43 €, directo, Ryanair, mes más barato 2027-01 (38 €), aeropuerto de Fes. 740 km, consultado el 2026-12-05
+- [Madrid → Londres](https://www.happylowcost.com/vuelos/madrid-londres/): desde 41 € ida y vuelta, lo habitual 44 €, directo, Ryanair, mes más barato 2027-01 (39 €), aeropuerto de London. 1.250 km, consultado el 2026-12-05
+- [Madrid → Oporto](https://www.happylowcost.com/vuelos/madrid-oporto/): desde 43 € ida y vuelta, lo habitual 49 €, directo, Ryanair, mes más barato 2026-12 (42 €). 440 km, consultado el 2026-12-06
+- [Madrid → Brujas](https://www.happylowcost.com/vuelos/madrid-brujas/): desde 79 € ida y vuelta, lo habitual 80 €, directo, Ryanair, mes más barato 2027-02 (79 €), aeropuerto de Brussels. 1.310 km, consultado el 2026-12-05
+- [Madrid → Zúrich](https://www.happylowcost.com/vuelos/madrid-zurich/): desde 126 € ida y vuelta, lo habitual 126 €, directo, Swiss International Air Lines, mes más barato 2027-01 (117 €). 1.240 km, consultado el 2026-12-06
+- [Madrid → Azores](https://www.happylowcost.com/vuelos/madrid-azores/): desde 194 € ida y vuelta, lo habitual 195 €, 1 escala(s), TAP Portugal, mes más barato 2027-04 (186 €), aeropuerto de Ponta Delgada. 1.930 km, consultado el 2026-12-04
+- [Madrid → Nueva York](https://www.happylowcost.com/vuelos/madrid-nueva-york/): desde 391 € ida y vuelta, lo habitual 392 €, directo, KLM Royal Dutch Airlines, mes más barato 2027-01 (376 €). 5.780 km, consultado el 2026-12-06
+- [Madrid → Los Ángeles](https://www.happylowcost.com/vuelos/madrid-los-angeles/): desde 425 € ida y vuelta, lo habitual 441 €, 1 escala(s), Royal Air Maroc, mes más barato 2027-02 (385 €). 9.390 km, consultado el 2026-12-05
+- [Madrid → Charleston](https://www.happylowcost.com/vuelos/madrid-charleston/): desde 661 € ida y vuelta, lo habitual 746 €, 1 escala(s), Air France, mes más barato 2027-01 (649 €). 6.660 km, consultado el 2026-12-05
+- [Madrid → Phu Quoc](https://www.happylowcost.com/vuelos/madrid-phu-quoc/): desde 702 € ida y vuelta, lo habitual 740 €, 3 escala(s), Ryanair, mes más barato 2027-01 (681 €). 10.710 km, consultado el 2026-12-06
+- [Madrid → Jacksonville](https://www.happylowcost.com/vuelos/madrid-jacksonville/): desde 705 € ida y vuelta, lo habitual 836 €, 1 escala(s), KLM Royal Dutch Airlines, mes más barato 2027-04 (682 €). 6.930 km, consultado el 2026-12-05
+- [Madrid → Nassau](https://www.happylowcost.com/vuelos/madrid-nassau/): desde 709 € ida y vuelta, lo habitual 721 €, 2 escala(s), Air Canada, mes más barato 2027-03 (724 €). 6.920 km, consultado el 2026-12-06
+- [Madrid → Kioto](https://www.happylowcost.com/vuelos/madrid-kioto/): desde 753 € ida y vuelta, lo habitual 774 €, 1 escala(s), KLM Royal Dutch Airlines, mes más barato 2027-01 (752 €), aeropuerto de Osaka. 10.660 km, consultado el 2026-12-05
 - [Manchester → Brujas](https://www.happylowcost.com/vuelos/manchester-brujas/): desde 42 € ida y vuelta, lo habitual 42 €, directo, Ryanair, aeropuerto de Brussels. 530 km, consultado el 2026-10-23
 - [Manchester → Bruselas](https://www.happylowcost.com/vuelos/manchester-bruselas/): desde 42 € ida y vuelta, lo habitual 42 €, directo, Ryanair, aeropuerto de Brussels. 530 km, consultado el 2026-10-23
 - [Manchester → Copenhague](https://www.happylowcost.com/vuelos/manchester-copenhague/): desde 42 € ida y vuelta, lo habitual 49 €, directo, Ryanair UK, aeropuerto de Copenhagen. 990 km, consultado el 2026-10-23
@@ -386,6 +383,7 @@
 - [Manchester → Bolonia](https://www.happylowcost.com/vuelos/manchester-bolonia/): desde 69 € ida y vuelta, lo habitual 100 €, directo, Ryanair, aeropuerto de Bologna. 1.390 km, consultado el 2026-10-23
 - [Manchester → Budapest](https://www.happylowcost.com/vuelos/manchester-budapest/): desde 77 € ida y vuelta, lo habitual 85 €, directo, Ryanair. 1.650 km, consultado el 2026-10-23
 - [Manchester → Bucarest](https://www.happylowcost.com/vuelos/manchester-bucarest/): desde 81 € ida y vuelta, lo habitual 86 €, directo, Ryanair, aeropuerto de Bucharest. 2.270 km, consultado el 2026-10-23
+- [Manchester → Salzburgo](https://www.happylowcost.com/vuelos/manchester-salzburgo/): desde 82 € ida y vuelta, lo habitual 135 €, directo, Ryanair. 1.240 km, consultado el 2026-10-23
 - [Manchester → Islandia](https://www.happylowcost.com/vuelos/manchester-reikiavik/): desde 93 € ida y vuelta, lo habitual 98 €, directo, easyJet, aeropuerto de Keflavik. 1.650 km, consultado el 2026-10-23
 - [Manchester → Londres](https://www.happylowcost.com/vuelos/manchester-londres/): desde 110 € ida y vuelta, lo habitual 126 €, 1 escala(s), Ryanair, aeropuerto de London. 250 km, consultado el 2026-10-23
 - [Manchester → Estocolmo](https://www.happylowcost.com/vuelos/manchester-estocolmo/): desde 120 € ida y vuelta, lo habitual 135 €, 1 escala(s), Ryanair, aeropuerto de Stockholm. 1.410 km, consultado el 2026-10-23
@@ -408,7 +406,7 @@
 - [Milán → Bucarest](https://www.happylowcost.com/vuelos/milan-bucarest/): desde 39 € ida y vuelta, lo habitual 41 €, directo, Wizz Air Malta, aeropuerto de Bucharest. 1.330 km, consultado el 2026-10-23
 - [Milán → Budapest](https://www.happylowcost.com/vuelos/milan-budapest/): desde 40 € ida y vuelta, lo habitual 41 €, directo, Ryanair. 800 km, consultado el 2026-10-23
 - [Milán → Cracovia](https://www.happylowcost.com/vuelos/milan-cracovia/): desde 40 € ida y vuelta, lo habitual 43 €, directo, Ryanair. 940 km, consultado el 2026-10-23
-- [Milán → Fez](https://www.happylowcost.com/vuelos/milan-fez/): desde 40 € ida y vuelta, lo habitual 46 €, directo, Ryanair, aeropuerto de Fes. 1.760 km, consultado el 2026-10-23
+- [Milán → Marrakech](https://www.happylowcost.com/vuelos/milan-marrakech/): desde 40 € ida y vuelta, lo habitual 45 €, directo, Ryanair. 2.140 km, consultado el 2026-10-23
 - [Milán → Oporto](https://www.happylowcost.com/vuelos/milan-oporto/): desde 41 € ida y vuelta, lo habitual 42 €, directo, Ryanair. 1.510 km, consultado el 2026-10-23
 - [Milán → Oslo](https://www.happylowcost.com/vuelos/milan-oslo/): desde 41 € ida y vuelta, lo habitual 57 €, directo, Ryanair. 1.640 km, consultado el 2026-10-23
 - [Milán → Brujas](https://www.happylowcost.com/vuelos/milan-brujas/): desde 42 € ida y vuelta, lo habitual 46 €, directo, Ryanair, aeropuerto de Brussels. 700 km, consultado el 2026-10-23
@@ -434,30 +432,30 @@
 - [Milán → Miami](https://www.happylowcost.com/vuelos/milan-miami/): desde 515 € ida y vuelta, lo habitual 534 €, directo, American Airlines. 7.960 km, consultado el 2026-10-23
 - [Milán → Vietnam](https://www.happylowcost.com/vuelos/milan-hanoi/): desde 584 € ida y vuelta, lo habitual 585 €, 1 escala(s), Air China, aeropuerto de Hanoi. 8.840 km, consultado el 2026-10-23
 - [Milán → Sri Lanka](https://www.happylowcost.com/vuelos/milan-sri-lanka/): desde 594 € ida y vuelta, lo habitual 610 €, 1 escala(s), Air Arabia, aeropuerto de Colombo. 7.940 km, consultado el 2026-10-23
+- [Milán → Zanzíbar](https://www.happylowcost.com/vuelos/milan-zanzibar/): desde 616 € ida y vuelta, lo habitual 670 €, 1 escala(s), Air Cairo. 6.480 km, consultado el 2026-10-23
 - [Milán → Tokio](https://www.happylowcost.com/vuelos/milan-tokio/): desde 628 € ida y vuelta, lo habitual 630 €, 1 escala(s), China Eastern Airlines, aeropuerto de Tokyo. 9.720 km, consultado el 2026-10-23
 - [Milán → Maldivas](https://www.happylowcost.com/vuelos/milan-maldivas/): desde 651 € ida y vuelta, lo habitual 659 €, 1 escala(s), Etihad Airways, aeropuerto de Male. 7.700 km, consultado el 2026-10-23
 - [Milán → Kioto](https://www.happylowcost.com/vuelos/milan-kioto/): desde 710 € ida y vuelta, lo habitual 730 €, 1 escala(s), Korean Air, aeropuerto de Osaka. 9.600 km, consultado el 2026-10-23
 - [Milán → Perú](https://www.happylowcost.com/vuelos/milan-lima/): desde 713 € ida y vuelta, lo habitual 740 €, 1 escala(s), Air Canada, aeropuerto de Lima. 10.670 km, consultado el 2026-10-23
 - [Milán → Bali](https://www.happylowcost.com/vuelos/milan-bali/): desde 750 € ida y vuelta, lo habitual 874 €, 2 escala(s), Hainan Airlines, aeropuerto de Denpasar. 11.940 km, consultado el 2026-10-23
-- [Málaga → Fez](https://www.happylowcost.com/vuelos/malaga-fez/): desde 36 € ida y vuelta, lo habitual 50 €, directo, Ryanair, aeropuerto de Fes. 310 km, consultado el 2026-11-16
-- [Málaga → Marrakech](https://www.happylowcost.com/vuelos/malaga-marrakech/): desde 36 € ida y vuelta, lo habitual 40 €, directo, Ryanair. 650 km, consultado el 2026-11-16
-- [Málaga → Lisboa](https://www.happylowcost.com/vuelos/malaga-lisboa/): desde 38 € ida y vuelta, lo habitual 45 €, directo, Ryanair, aeropuerto de Lisbon. 470 km, consultado el 2026-11-16
-- [Málaga → Brujas](https://www.happylowcost.com/vuelos/malaga-brujas/): desde 61 € ida y vuelta, lo habitual 79 €, directo, Ryanair, aeropuerto de Brussels. 1.740 km, consultado el 2026-11-15
-- [Málaga → Bucarest](https://www.happylowcost.com/vuelos/malaga-bucarest/): desde 78 € ida y vuelta, lo habitual 105 €, directo, Ryanair, aeropuerto de Bucharest. 2.710 km, consultado el 2026-11-15
-- [Málaga → Ámsterdam](https://www.happylowcost.com/vuelos/malaga-amsterdam/): desde 91 € ida y vuelta, lo habitual 116 €, directo, Vueling. 1.880 km, consultado el 2026-11-15
-- [Málaga → Chipre](https://www.happylowcost.com/vuelos/malaga-chipre/): desde 150 € ida y vuelta, lo habitual 162 €, 1 escala(s), Wizz Air Malta, aeropuerto de Larnaca. 3.420 km, consultado el 2026-11-16
-- [Málaga → Dubái](https://www.happylowcost.com/vuelos/malaga-dubai/): desde 237 € ida y vuelta, lo habitual 382 €, 2 escala(s), Vueling. 5.760 km, consultado el 2026-11-16
-- [Málaga → Creta](https://www.happylowcost.com/vuelos/malaga-creta/): desde 262 € ida y vuelta, lo habitual 272 €, 1 escala(s), Transavia, aeropuerto de Heraklion. 2.660 km, consultado el 2026-11-16
-- [Málaga → Mykonos](https://www.happylowcost.com/vuelos/malaga-mykonos/): desde 283 € ida y vuelta, lo habitual 283 €, 2 escala(s), Wizz Air Malta. 2.640 km, consultado el 2026-11-16
-- [Málaga → San Francisco](https://www.happylowcost.com/vuelos/malaga-san-francisco/): desde 652 € ida y vuelta, lo habitual 688 €, 1 escala(s), TAP Portugal. 9.580 km, consultado el 2026-11-17
-- [Málaga → Manila](https://www.happylowcost.com/vuelos/malaga-manila/): desde 674 € ida y vuelta, lo habitual 742 €, 2 escala(s), Transavia. 11.960 km, consultado el 2026-11-16
-- [Málaga → Portland](https://www.happylowcost.com/vuelos/malaga-portland/): desde 696 € ida y vuelta, lo habitual 1580 €, 2 escala(s), Norwegian Air Sweden. 8.970 km, consultado el 2026-11-17
-- [Málaga → Sri Lanka](https://www.happylowcost.com/vuelos/malaga-sri-lanka/): desde 696 € ida y vuelta, lo habitual 1001 €, 2 escala(s), Ryanair, aeropuerto de Colombo. 9.030 km, consultado el 2026-11-17
-- [Málaga → Kioto](https://www.happylowcost.com/vuelos/malaga-kioto/): desde 702 € ida y vuelta, lo habitual 779 €, 1 escala(s), Air France, aeropuerto de Osaka. 11.070 km, consultado el 2026-11-16
-- [Málaga → Singapur](https://www.happylowcost.com/vuelos/malaga-singapur/): desde 765 € ida y vuelta, lo habitual 834 €, 1 escala(s), Turkish Airlines, aeropuerto de Singapore. 11.550 km, consultado el 2026-11-17
-- [Málaga → Maldivas](https://www.happylowcost.com/vuelos/malaga-maldivas/): desde 824 € ida y vuelta, lo habitual 831 €, 2 escala(s), Wizz Air Malta, aeropuerto de Male. 8.660 km, consultado el 2026-11-16
-- [Málaga → Isla Mauricio](https://www.happylowcost.com/vuelos/malaga-mauricio/): desde 914 € ida y vuelta, lo habitual 1196 €, 2 escala(s), Ryanair, aeropuerto de Plaisance. 9.100 km, consultado el 2026-11-16
-- [Málaga → San Juan](https://www.happylowcost.com/vuelos/malaga-san-juan/): desde 993 € ida y vuelta, lo habitual 1182 €, 1 escala(s), Iberia Airlines. 6.280 km, consultado el 2026-11-17
+- [Málaga → Fez](https://www.happylowcost.com/vuelos/malaga-fez/): desde 36 € ida y vuelta, lo habitual 42 €, directo, Ryanair, aeropuerto de Fes. 310 km, consultado el 2026-12-07
+- [Málaga → Marrakech](https://www.happylowcost.com/vuelos/malaga-marrakech/): desde 37 € ida y vuelta, lo habitual 44 €, directo, Ryanair. 650 km, consultado el 2026-12-07
+- [Málaga → Lisboa](https://www.happylowcost.com/vuelos/malaga-lisboa/): desde 39 € ida y vuelta, lo habitual 49 €, directo, Ryanair, aeropuerto de Lisbon. 470 km, consultado el 2026-12-07
+- [Málaga → Brujas](https://www.happylowcost.com/vuelos/malaga-brujas/): desde 67 € ida y vuelta, lo habitual 73 €, directo, Ryanair, aeropuerto de Brussels. 1.740 km, consultado el 2026-12-06
+- [Málaga → Bucarest](https://www.happylowcost.com/vuelos/malaga-bucarest/): desde 68 € ida y vuelta, lo habitual 117 €, directo, Ryanair, aeropuerto de Bucharest. 2.710 km, consultado el 2026-12-07
+- [Málaga → Ámsterdam](https://www.happylowcost.com/vuelos/malaga-amsterdam/): desde 100 € ida y vuelta, lo habitual 103 €, directo, Ryanair. 1.880 km, consultado el 2026-12-06
+- [Málaga → Chipre](https://www.happylowcost.com/vuelos/malaga-chipre/): desde 165 € ida y vuelta, lo habitual 166 €, 1 escala(s), Wizz Air Malta, aeropuerto de Larnaca. 3.420 km, consultado el 2026-12-07
+- [Málaga → Mykonos](https://www.happylowcost.com/vuelos/malaga-mykonos/): desde 234 € ida y vuelta, lo habitual 431 €, 2 escala(s), Wizz Air Malta. 2.640 km, consultado el 2026-12-07
+- [Málaga → Creta](https://www.happylowcost.com/vuelos/malaga-creta/): desde 236 € ida y vuelta, lo habitual 238 €, 1 escala(s), Transavia France, aeropuerto de Heraklion. 2.660 km, consultado el 2026-12-07
+- [Málaga → San Francisco](https://www.happylowcost.com/vuelos/malaga-san-francisco/): desde 608 € ida y vuelta, lo habitual 613 €, 1 escala(s), TAP Portugal. 9.580 km, consultado el 2026-12-08
+- [Málaga → Singapur](https://www.happylowcost.com/vuelos/malaga-singapur/): desde 637 € ida y vuelta, lo habitual 730 €, 2 escala(s), Wizz Air Malta, aeropuerto de Singapore. 11.550 km, consultado el 2026-12-08
+- [Málaga → Kioto](https://www.happylowcost.com/vuelos/malaga-kioto/): desde 696 € ida y vuelta, lo habitual 1440 €, 2 escala(s), Air France, aeropuerto de Osaka. 11.070 km, consultado el 2026-12-07
+- [Málaga → Manila](https://www.happylowcost.com/vuelos/malaga-manila/): desde 703 € ida y vuelta, lo habitual 724 €, 2 escala(s), Wizz Air Malta. 11.960 km, consultado el 2026-12-07
+- [Málaga → Sri Lanka](https://www.happylowcost.com/vuelos/malaga-sri-lanka/): desde 729 € ida y vuelta, lo habitual 732 €, 2 escala(s), Ryanair, aeropuerto de Colombo. 9.030 km, consultado el 2026-12-08
+- [Málaga → San Juan](https://www.happylowcost.com/vuelos/malaga-san-juan/): desde 767 € ida y vuelta, lo habitual 817 €, 1 escala(s), Iberia Airlines. 6.280 km, consultado el 2026-12-08
+- [Málaga → Portland](https://www.happylowcost.com/vuelos/malaga-portland/): desde 839 € ida y vuelta, lo habitual 1096 €, 2 escala(s), Air France. 8.970 km, consultado el 2026-12-08
+- [Málaga → Maldivas](https://www.happylowcost.com/vuelos/malaga-maldivas/): desde 898 € ida y vuelta, lo habitual 1007 €, 1 escala(s), Turkish Airlines, aeropuerto de Male. 8.660 km, consultado el 2026-12-07
+- [Málaga → Isla Mauricio](https://www.happylowcost.com/vuelos/malaga-mauricio/): desde 960 € ida y vuelta, lo habitual 1074 €, 2 escala(s), Ryanair, aeropuerto de Plaisance. 9.100 km, consultado el 2026-12-07
 - [Múnich → Londres](https://www.happylowcost.com/vuelos/munich-londres/): desde 97 € ida y vuelta, lo habitual 142 €, directo, easyJet, aeropuerto de London. 920 km, consultado el 2026-10-23
 - [Múnich → Dublín](https://www.happylowcost.com/vuelos/munich-dublin/): desde 105 € ida y vuelta, lo habitual 107 €, directo, Aer Lingus. 1.380 km, consultado el 2026-10-23
 - [Múnich → Viena](https://www.happylowcost.com/vuelos/munich-viena/): desde 162 € ida y vuelta, lo habitual 162 €, directo, Austrian Airlines, aeropuerto de Vienna. 360 km, consultado el 2026-10-23
@@ -536,12 +534,12 @@
 - [Palma → Venecia](https://www.happylowcost.com/vuelos/palma-venecia/): desde 42 € ida y vuelta, lo habitual 74 €, directo, Ryanair, aeropuerto de Venice. 1.030 km, consultado el 2026-11-29
 - [Palma → París](https://www.happylowcost.com/vuelos/palma-paris/): desde 43 € ida y vuelta, lo habitual 51 €, directo, Vueling. 1.040 km, consultado el 2026-11-28
 - [Palma → Hamburgo](https://www.happylowcost.com/vuelos/palma-hamburgo/): desde 55 € ida y vuelta, lo habitual 104 €, directo, Ryanair. 1.660 km, consultado el 2026-11-27
-- [Palma → Bruselas](https://www.happylowcost.com/vuelos/palma-bruselas/): desde 68 € ida y vuelta, lo habitual 71 €, directo, Ryanair, aeropuerto de Brussels. 1.270 km, consultado el 2026-11-27
 - [Palma → Nápoles](https://www.happylowcost.com/vuelos/palma-napoles/): desde 77 € ida y vuelta, lo habitual 84 €, 1 escala(s), Vueling, aeropuerto de Naples. 990 km, consultado el 2026-11-28
 - [Palma → Varsovia](https://www.happylowcost.com/vuelos/palma-varsovia/): desde 78 € ida y vuelta, lo habitual 80 €, directo, Ryanair, aeropuerto de Warsaw. 1.980 km, consultado el 2026-11-29
+- [Palma → Bruselas](https://www.happylowcost.com/vuelos/palma-bruselas/): desde 82 € ida y vuelta, lo habitual 90 €, 1 escala(s), Ryanair, aeropuerto de Brussels. 1.270 km, consultado el 2026-12-18
 - [Palma → Cracovia](https://www.happylowcost.com/vuelos/palma-cracovia/): desde 92 € ida y vuelta, lo habitual 109 €, 1 escala(s), Vueling. 1.780 km, consultado el 2026-11-27
-- [Palma → Belgrado](https://www.happylowcost.com/vuelos/palma-belgrado/): desde 112 € ida y vuelta, lo habitual 123 €, 1 escala(s), Vueling, aeropuerto de Belgrade. 1.560 km, consultado el 2026-11-27
-- [Palma → Agadir](https://www.happylowcost.com/vuelos/palma-agadir/): desde 115 € ida y vuelta, lo habitual 116 €, 1 escala(s), Iberia Express. 1.510 km, consultado el 2026-11-27
+- [Palma → Agadir](https://www.happylowcost.com/vuelos/palma-agadir/): desde 93 € ida y vuelta, lo habitual 103 €, 1 escala(s), Vueling. 1.510 km, consultado el 2026-12-18
+- [Palma → Belgrado](https://www.happylowcost.com/vuelos/palma-belgrado/): desde 116 € ida y vuelta, lo habitual 124 €, 1 escala(s), Vueling, aeropuerto de Belgrade. 1.560 km, consultado el 2026-12-18
 - [Palma → Fez](https://www.happylowcost.com/vuelos/palma-fez/): desde 116 € ida y vuelta, lo habitual 124 €, 1 escala(s), Vueling, aeropuerto de Fes. 930 km, consultado el 2026-11-27
 - [Palma → Praga](https://www.happylowcost.com/vuelos/palma-praga/): desde 134 € ida y vuelta, lo habitual 152 €, directo, Smartwings, aeropuerto de Prague. 1.480 km, consultado el 2026-11-28
 - [Palma → Dubrovnik](https://www.happylowcost.com/vuelos/palma-dubrovnik/): desde 137 € ida y vuelta, lo habitual 163 €, 1 escala(s), Vueling. 1.340 km, consultado el 2026-11-27
@@ -553,10 +551,10 @@
 - [Palma → Orlando](https://www.happylowcost.com/vuelos/palma-orlando/): desde 592 € ida y vuelta, lo habitual 597 €, 1 escala(s), Iberia Express. 7.570 km, consultado el 2026-11-28
 - [Palma → Los Ángeles](https://www.happylowcost.com/vuelos/palma-los-angeles/): desde 610 € ida y vuelta, lo habitual 623 €, 2 escala(s), Wizz Air Malta. 9.850 km, consultado el 2026-11-28
 - [Palma → Maldivas](https://www.happylowcost.com/vuelos/palma-maldivas/): desde 708 € ida y vuelta, lo habitual 801 €, 2 escala(s), Etihad Airways, aeropuerto de Male. 8.070 km, consultado el 2026-11-28
-- [Palma → Bali](https://www.happylowcost.com/vuelos/palma-bali/): desde 734 € ida y vuelta, lo habitual 1135 €, 3 escala(s), Iberia Express, aeropuerto de Denpasar. 12.540 km, consultado el 2026-11-27
+- [Palma → Bali](https://www.happylowcost.com/vuelos/palma-bali/): desde 748 € ida y vuelta, lo habitual 810 €, 3 escala(s), Ryanair, aeropuerto de Denpasar. 12.540 km, consultado el 2026-12-18
 - [Palma → Nassau](https://www.happylowcost.com/vuelos/palma-nassau/): desde 757 € ida y vuelta, lo habitual 804 €, 3 escala(s), Vueling. 7.470 km, consultado el 2026-11-28
 - [Palma → Sri Lanka](https://www.happylowcost.com/vuelos/palma-sri-lanka/): desde 826 € ida y vuelta, lo habitual 887 €, 1 escala(s), Vueling, aeropuerto de Colombo. 8.400 km, consultado el 2026-11-28
-- [Palma → Bogotá](https://www.happylowcost.com/vuelos/palma-bogota/): desde 892 € ida y vuelta, lo habitual 981 €, 1 escala(s), Wizz Air Malta. 8.550 km, consultado el 2026-11-27
+- [Palma → Bogotá](https://www.happylowcost.com/vuelos/palma-bogota/): desde 1006 € ida y vuelta, lo habitual 1035 €, 1 escala(s), Air Europa. 8.550 km, consultado el 2026-12-18
 - [Palma → Ciudad del Cabo](https://www.happylowcost.com/vuelos/palma-ciudad-del-cabo/): desde 1041 € ida y vuelta, lo habitual 1139 €, 2 escala(s), Vueling, aeropuerto de Cape Town. 8.340 km, consultado el 2026-11-27
 - [París → Dublín](https://www.happylowcost.com/vuelos/paris-dublin/): desde 38 € ida y vuelta, lo habitual 41 €, directo, Ryanair. 790 km, consultado el 2026-10-22
 - [París → Milán](https://www.happylowcost.com/vuelos/paris-milan/): desde 42 € ida y vuelta, lo habitual 44 €, directo, Ryanair, mes más barato 2027-01 (40 €). 640 km, consultado el 2026-10-22
@@ -573,7 +571,9 @@
 - [París → Creta](https://www.happylowcost.com/vuelos/paris-creta/): desde 129 € ida y vuelta, lo habitual 131 €, directo, Transavia France, aeropuerto de Heraklion. 2.390 km, consultado el 2026-10-22
 - [París → Estambul](https://www.happylowcost.com/vuelos/paris-estambul/): desde 144 € ida y vuelta, lo habitual 161 €, directo, Transavia France. 2.250 km, consultado el 2026-10-22
 - [París → Tallin](https://www.happylowcost.com/vuelos/paris-tallin/): desde 188 € ida y vuelta, lo habitual 200 €, 1 escala(s), Ryanair. 1.860 km, consultado el 2026-10-22
+- [París → El Cairo](https://www.happylowcost.com/vuelos/paris-el-cairo/): desde 216 € ida y vuelta, lo habitual 237 €, directo, Vueling. 3.220 km, consultado el 2026-10-22
 - [París → Azores](https://www.happylowcost.com/vuelos/paris-azores/): desde 226 € ida y vuelta, lo habitual 244 €, 1 escala(s), Transavia France, aeropuerto de Ponta Delgada. 2.560 km, consultado el 2026-10-22
+- [París → Dubái](https://www.happylowcost.com/vuelos/paris-dubai/): desde 282 € ida y vuelta, lo habitual 285 €, 1 escala(s), Pegasus. 5.250 km, consultado el 2026-10-22
 - [París → Los Ángeles](https://www.happylowcost.com/vuelos/paris-los-angeles/): desde 491 € ida y vuelta, lo habitual 677 €, 1 escala(s), TAP Portugal. 9.100 km, consultado el 2026-10-22
 - [París → Hong Kong](https://www.happylowcost.com/vuelos/paris-hong-kong/): desde 516 € ida y vuelta, lo habitual 525 €, 1 escala(s), Air China. 9.610 km, consultado el 2026-10-22
 - [París → Seúl](https://www.happylowcost.com/vuelos/paris-seul/): desde 531 € ida y vuelta, lo habitual 556 €, 1 escala(s), China Eastern Airlines, aeropuerto de Seoul. 8.950 km, consultado el 2026-10-22
@@ -603,6 +603,7 @@
 - [Roma → Agadir](https://www.happylowcost.com/vuelos/roma-agadir/): desde 131 € ida y vuelta, lo habitual 134 €, 1 escala(s), Wizz Air Malta. 2.350 km, consultado el 2026-10-23
 - [Roma → Bolonia](https://www.happylowcost.com/vuelos/roma-bolonia/): desde 145 € ida y vuelta, lo habitual 145 €, directo, ITA Airways, aeropuerto de Bologna. 310 km, consultado el 2026-10-23
 - [Roma → Ámsterdam](https://www.happylowcost.com/vuelos/roma-amsterdam/): desde 190 € ida y vuelta, lo habitual 205 €, directo, KLM Royal Dutch Airlines. 1.300 km, consultado el 2026-10-23
+- [Roma → Santorini](https://www.happylowcost.com/vuelos/roma-santorini/): desde 208 € ida y vuelta, lo habitual 209 €, 1 escala(s), SKY express, aeropuerto de Thira. 1.270 km, consultado el 2026-10-23
 - [Roma → Mykonos](https://www.happylowcost.com/vuelos/roma-mykonos/): desde 214 € ida y vuelta, lo habitual 221 €, 1 escala(s), Ryanair. 1.200 km, consultado el 2026-10-23
 - [Roma → Isla de Sal](https://www.happylowcost.com/vuelos/roma-sal/): desde 242 € ida y vuelta, lo habitual 257 €, 1 escala(s), TAP Portugal, aeropuerto de Amilcar Cabral. 4.380 km, consultado el 2026-10-23
 - [Roma → Bangkok](https://www.happylowcost.com/vuelos/roma-bangkok/): desde 511 € ida y vuelta, lo habitual 526 €, 1 escala(s), Royal Jordanian. 8.850 km, consultado el 2026-10-23
@@ -620,68 +621,68 @@
 - [Roma → Buenos Aires](https://www.happylowcost.com/vuelos/roma-buenos-aires/): desde 929 € ida y vuelta, lo habitual 1072 €, 1 escala(s), Ethiopian Airlines. 11.150 km, consultado el 2026-10-23
 - [Roma → Ciudad de México](https://www.happylowcost.com/vuelos/roma-ciudad-de-mexico/): desde 962 € ida y vuelta, lo habitual 1085 €, 1 escala(s), Air France, aeropuerto de Mexico City. 10.240 km, consultado el 2026-10-23
 - [Roma → Perú](https://www.happylowcost.com/vuelos/roma-lima/): desde 1056 € ida y vuelta, lo habitual 1109 €, 2 escala(s), Ryanair, aeropuerto de Lima. 10.860 km, consultado el 2026-10-23
-- [Santiago de Compostela → Londres](https://www.happylowcost.com/vuelos/santiago-de-compostela-londres/): desde 83 € ida y vuelta, lo habitual 104 €, directo, Ryanair, aeropuerto de London. 1.140 km, consultado el 2026-10-22
-- [Santiago de Compostela → Roma](https://www.happylowcost.com/vuelos/santiago-de-compostela-roma/): desde 85 € ida y vuelta, lo habitual 108 €, directo, Wizz Air Malta, aeropuerto de Rome. 1.720 km, consultado el 2026-10-22
-- [Santiago de Compostela → Zúrich](https://www.happylowcost.com/vuelos/santiago-de-compostela-zurich/): desde 93 € ida y vuelta, lo habitual 170 €, directo, Vueling. 1.420 km, consultado el 2026-10-22
-- [Santiago de Compostela → Nápoles](https://www.happylowcost.com/vuelos/santiago-de-compostela-napoles/): desde 109 € ida y vuelta, lo habitual 136 €, 1 escala(s), Wizz Air Malta, aeropuerto de Naples. 1.890 km, consultado el 2026-10-22
-- [Santiago de Compostela → Venecia](https://www.happylowcost.com/vuelos/santiago-de-compostela-venecia/): desde 123 € ida y vuelta, lo habitual 130 €, 1 escala(s), Wizz Air Malta, aeropuerto de Venice. 1.680 km, consultado el 2026-10-22
-- [Santiago de Compostela → Brujas](https://www.happylowcost.com/vuelos/santiago-de-compostela-brujas/): desde 132 € ida y vuelta, lo habitual 177 €, 1 escala(s), Iberia Airlines, aeropuerto de Brussels. 1.320 km, consultado el 2026-10-22
-- [Santiago de Compostela → Cracovia](https://www.happylowcost.com/vuelos/santiago-de-compostela-cracovia/): desde 141 € ida y vuelta, lo habitual 154 €, 1 escala(s), Wizz Air. 2.290 km, consultado el 2026-10-22
-- [Santiago de Compostela → Luxemburgo](https://www.happylowcost.com/vuelos/santiago-de-compostela-luxemburgo/): desde 143 € ida y vuelta, lo habitual 180 €, 1 escala(s), Iberia Airlines. 1.350 km, consultado el 2026-10-22
-- [Santiago de Compostela → Sofía](https://www.happylowcost.com/vuelos/santiago-de-compostela-sofia/): desde 151 € ida y vuelta, lo habitual 164 €, 1 escala(s), Iberia Airlines. 2.580 km, consultado el 2026-10-22
-- [Santiago de Compostela → Chipre](https://www.happylowcost.com/vuelos/santiago-de-compostela-chipre/): desde 186 € ida y vuelta, lo habitual 234 €, 1 escala(s), Wizz Air Malta, aeropuerto de Larnaca. 3.710 km, consultado el 2026-10-22
-- [Santiago de Compostela → Atenas](https://www.happylowcost.com/vuelos/santiago-de-compostela-atenas/): desde 190 € ida y vuelta, lo habitual 207 €, 1 escala(s), Wizz Air Malta, aeropuerto de Athens. 2.780 km, consultado el 2026-10-22
-- [Santiago de Compostela → Salzburgo](https://www.happylowcost.com/vuelos/santiago-de-compostela-salzburgo/): desde 190 € ida y vuelta, lo habitual 225 €, 1 escala(s), Ryanair. 1.750 km, consultado el 2026-10-22
-- [Santiago de Compostela → Belgrado](https://www.happylowcost.com/vuelos/santiago-de-compostela-belgrado/): desde 199 € ida y vuelta, lo habitual 203 €, 1 escala(s), Vueling, aeropuerto de Belgrade. 2.300 km, consultado el 2026-10-22
-- [Santiago de Compostela → Múnich](https://www.happylowcost.com/vuelos/santiago-de-compostela-munich/): desde 207 € ida y vuelta, lo habitual 211 €, 1 escala(s), Vueling. 1.680 km, consultado el 2026-10-22
-- [Santiago de Compostela → Isla de Sal](https://www.happylowcost.com/vuelos/santiago-de-compostela-sal/): desde 254 € ida y vuelta, lo habitual 280 €, 2 escala(s), Iberia Airlines, aeropuerto de Amilcar Cabral. 3.220 km, consultado el 2026-10-22
-- [Santiago de Compostela → Azores](https://www.happylowcost.com/vuelos/santiago-de-compostela-azores/): desde 269 € ida y vuelta, lo habitual 288 €, 2 escala(s), Wizz Air Malta, aeropuerto de Ponta Delgada. 1.570 km, consultado el 2026-10-22
-- [Santiago de Compostela → Dubái](https://www.happylowcost.com/vuelos/santiago-de-compostela-dubai/): desde 402 € ida y vuelta, lo habitual 421 €, 2 escala(s), Iberia Airlines. 6.040 km, consultado el 2026-10-22
-- [Santiago de Compostela → Kuala Lumpur](https://www.happylowcost.com/vuelos/santiago-de-compostela-kuala-lumpur/): desde 611 € ida y vuelta, lo habitual 761 €, 2 escala(s), Iberia Airlines. 11.420 km, consultado el 2026-10-22
-- [Santiago de Compostela → Punta Cana](https://www.happylowcost.com/vuelos/santiago-de-compostela-punta-cana/): desde 681 € ida y vuelta, lo habitual 792 €, 1 escala(s), Wizz Air Malta. 6.190 km, consultado el 2026-10-22
-- [Santiago de Compostela → Isla Mauricio](https://www.happylowcost.com/vuelos/santiago-de-compostela-mauricio/): desde 725 € ida y vuelta, lo habitual 820 €, 2 escala(s), Vueling, aeropuerto de Plaisance. 9.750 km, consultado el 2026-10-22
-- [Santiago de Compostela → Ciudad del Cabo](https://www.happylowcost.com/vuelos/santiago-de-compostela-ciudad-del-cabo/): desde 742 € ida y vuelta, lo habitual 771 €, 2 escala(s), Vueling, aeropuerto de Cape Town. 8.980 km, consultado el 2026-10-22
-- [Santiago de Compostela → Manila](https://www.happylowcost.com/vuelos/santiago-de-compostela-manila/): desde 754 € ida y vuelta, lo habitual 808 €, 2 escala(s), Vueling. 11.820 km, consultado el 2026-10-22
-- [Santiago de Compostela → Cancún](https://www.happylowcost.com/vuelos/santiago-de-compostela-cancun/): desde 779 € ida y vuelta, lo habitual 912 €, 1 escala(s), Iberia Airlines. 7.520 km, consultado el 2026-10-22
-- [Santiago de Compostela → San Juan](https://www.happylowcost.com/vuelos/santiago-de-compostela-san-juan/): desde 787 € ida y vuelta, lo habitual 806 €, 3 escala(s), Iberia Airlines. 6.000 km, consultado el 2026-10-22
-- [Santiago de Compostela → Sri Lanka](https://www.happylowcost.com/vuelos/santiago-de-compostela-sri-lanka/): desde 787 € ida y vuelta, lo habitual 795 €, 3 escala(s), Iberia Airlines, aeropuerto de Colombo. 9.330 km, consultado el 2026-10-22
-- [Santiago de Compostela → Maldivas](https://www.happylowcost.com/vuelos/santiago-de-compostela-maldivas/): desde 861 € ida y vuelta, lo habitual 894 €, 2 escala(s), Iberia Airlines, aeropuerto de Male. 9.040 km, consultado el 2026-10-22
-- [Santiago de Compostela → Portland](https://www.happylowcost.com/vuelos/santiago-de-compostela-portland/): desde 871 € ida y vuelta, lo habitual 876 €, 3 escala(s), Iberia Airlines. 8.220 km, consultado el 2026-10-22
-- [Santiago de Compostela → Las Vegas](https://www.happylowcost.com/vuelos/santiago-de-compostela-las-vegas/): desde 903 € ida y vuelta, lo habitual 906 €, 3 escala(s), Vueling. 8.530 km, consultado el 2026-10-22
-- [Santiago de Compostela → Buenos Aires](https://www.happylowcost.com/vuelos/santiago-de-compostela-buenos-aires/): desde 1080 € ida y vuelta, lo habitual 1185 €, 2 escala(s), Iberia Airlines. 10.000 km, consultado el 2026-10-22
-- [Sevilla → Lisboa](https://www.happylowcost.com/vuelos/sevilla-lisboa/): desde 39 € ida y vuelta, lo habitual 42 €, directo, Ryanair, aeropuerto de Lisbon. 320 km, consultado el 2026-11-18
-- [Sevilla → Milán](https://www.happylowcost.com/vuelos/sevilla-milan/): desde 39 € ida y vuelta, lo habitual 40 €, directo, Wizz Air Malta. 1.540 km, consultado el 2026-11-18
-- [Sevilla → Bruselas](https://www.happylowcost.com/vuelos/sevilla-bruselas/): desde 97 € ida y vuelta, lo habitual 105 €, directo, Ryanair, aeropuerto de Brussels. 1.710 km, consultado el 2026-11-17
-- [Sevilla → Madeira](https://www.happylowcost.com/vuelos/sevilla-madeira/): desde 125 € ida y vuelta, lo habitual 151 €, 1 escala(s), Ryanair, aeropuerto de Funchal. 1.120 km, consultado el 2026-11-18
-- [Sevilla → Hamburgo](https://www.happylowcost.com/vuelos/sevilla-hamburgo/): desde 139 € ida y vuelta, lo habitual 182 €, 1 escala(s), Ryanair. 2.180 km, consultado el 2026-11-18
-- [Sevilla → Helsinki](https://www.happylowcost.com/vuelos/sevilla-helsinki/): desde 152 € ida y vuelta, lo habitual 196 €, 1 escala(s), Ryanair. 3.340 km, consultado el 2026-11-18
-- [Sevilla → Múnich](https://www.happylowcost.com/vuelos/sevilla-munich/): desde 168 € ida y vuelta, lo habitual 176 €, 1 escala(s), Vueling. 1.880 km, consultado el 2026-11-18
-- [Sevilla → Salzburgo](https://www.happylowcost.com/vuelos/sevilla-salzburgo/): desde 168 € ida y vuelta, lo habitual 178 €, 1 escala(s), Wizz Air UK. 1.920 km, consultado el 2026-11-19
-- [Sevilla → Vilna](https://www.happylowcost.com/vuelos/sevilla-vilna/): desde 170 € ida y vuelta, lo habitual 177 €, 1 escala(s), Ryanair, aeropuerto de Vilnius. 3.030 km, consultado el 2026-11-19
-- [Sevilla → Riga](https://www.happylowcost.com/vuelos/sevilla-riga/): desde 173 € ida y vuelta, lo habitual 189 €, 1 escala(s), Wizz Air Malta. 3.080 km, consultado el 2026-11-19
-- [Sevilla → Islandia](https://www.happylowcost.com/vuelos/sevilla-reikiavik/): desde 200 € ida y vuelta, lo habitual 207 €, 1 escala(s), Ryanair, aeropuerto de Keflavik. 3.160 km, consultado el 2026-11-19
-- [Sevilla → Azores](https://www.happylowcost.com/vuelos/sevilla-azores/): desde 216 € ida y vuelta, lo habitual 218 €, 1 escala(s), Ryanair, aeropuerto de Ponta Delgada. 1.740 km, consultado el 2026-11-17
-- [Sevilla → Isla de Sal](https://www.happylowcost.com/vuelos/sevilla-sal/): desde 260 € ida y vuelta, lo habitual 261 €, 1 escala(s), Ryanair, aeropuerto de Amilcar Cabral. 2.840 km, consultado el 2026-11-19
-- [Sevilla → Mykonos](https://www.happylowcost.com/vuelos/sevilla-mykonos/): desde 299 € ida y vuelta, lo habitual 300 €, 2 escala(s), Wizz Air Malta. 2.750 km, consultado el 2026-11-18
-- [Sevilla → San Francisco](https://www.happylowcost.com/vuelos/sevilla-san-francisco/): desde 410 € ida y vuelta, lo habitual 1003 €, 2 escala(s), Iberia Airlines. 9.430 km, consultado el 2026-11-19
-- [Sevilla → San Juan](https://www.happylowcost.com/vuelos/sevilla-san-juan/): desde 606 € ida y vuelta, lo habitual 904 €, 2 escala(s), Iberia Airlines. 6.160 km, consultado el 2026-11-19
-- [Sevilla → Sri Lanka](https://www.happylowcost.com/vuelos/sevilla-sri-lanka/): desde 607 € ida y vuelta, lo habitual 745 €, 2 escala(s), Pegasus, aeropuerto de Colombo. 9.150 km, consultado el 2026-11-19
-- [Sevilla → Bangkok](https://www.happylowcost.com/vuelos/sevilla-bangkok/): desde 634 € ida y vuelta, lo habitual 704 €, 3 escala(s), Pegasus. 10.500 km, consultado el 2026-11-17
-- [Sevilla → Ciudad del Cabo](https://www.happylowcost.com/vuelos/sevilla-ciudad-del-cabo/): desde 715 € ida y vuelta, lo habitual 1614 €, 1 escala(s), Vueling, aeropuerto de Cape Town. 8.330 km, consultado el 2026-11-18
-- [Sevilla → Zanzíbar](https://www.happylowcost.com/vuelos/sevilla-zanzibar/): desde 725 € ida y vuelta, lo habitual 815 €, 2 escala(s), Pegasus. 6.740 km, consultado el 2026-11-19
-- [Sevilla → Hong Kong](https://www.happylowcost.com/vuelos/sevilla-hong-kong/): desde 730 € ida y vuelta, lo habitual 1176 €, 2 escala(s), Wizz Air Malta. 10.870 km, consultado el 2026-11-18
-- [Sevilla → Portland](https://www.happylowcost.com/vuelos/sevilla-portland/): desde 763 € ida y vuelta, lo habitual 862 €, 2 escala(s), TAP Portugal. 8.830 km, consultado el 2026-11-19
-- [Sevilla → Manila](https://www.happylowcost.com/vuelos/sevilla-manila/): desde 768 € ida y vuelta, lo habitual 792 €, 2 escala(s), easyJet. 12.010 km, consultado el 2026-11-18
-- [Sevilla → Phu Quoc](https://www.happylowcost.com/vuelos/sevilla-phu-quoc/): desde 774 € ida y vuelta, lo habitual 774 €, 3 escala(s), Vueling. 11.020 km, consultado el 2026-11-19
-- [Sevilla → Bali](https://www.happylowcost.com/vuelos/sevilla-bali/): desde 778 € ida y vuelta, lo habitual 1534 €, 3 escala(s), Ryanair, aeropuerto de Denpasar. 13.320 km, consultado el 2026-11-17
-- [Sevilla → Kioto](https://www.happylowcost.com/vuelos/sevilla-kioto/): desde 787 € ida y vuelta, lo habitual 849 €, 2 escala(s), KLM Royal Dutch Airlines, aeropuerto de Osaka. 11.060 km, consultado el 2026-11-18
-- [Sevilla → Cancún](https://www.happylowcost.com/vuelos/sevilla-cancun/): desde 814 € ida y vuelta, lo habitual 1011 €, 1 escala(s), Air Europa. 7.840 km, consultado el 2026-11-17
-- [Sevilla → Punta Cana](https://www.happylowcost.com/vuelos/sevilla-punta-cana/): desde 822 € ida y vuelta, lo habitual 833 €, 1 escala(s), Vueling. 6.360 km, consultado el 2026-11-19
-- [Sevilla → Maldivas](https://www.happylowcost.com/vuelos/sevilla-maldivas/): desde 867 € ida y vuelta, lo habitual 955 €, 1 escala(s), Turkish Airlines, aeropuerto de Male. 8.790 km, consultado el 2026-11-18
-- [Sevilla → Las Vegas](https://www.happylowcost.com/vuelos/sevilla-las-vegas/): desde 929 € ida y vuelta, lo habitual 973 €, 2 escala(s), Wizz Air UK. 9.070 km, consultado el 2026-11-18
-- [Sevilla → Isla Mauricio](https://www.happylowcost.com/vuelos/sevilla-mauricio/): desde 959 € ida y vuelta, lo habitual 1008 €, 2 escala(s), Ryanair, aeropuerto de Plaisance. 9.250 km, consultado el 2026-11-18
-- [Sevilla → Río de Janeiro](https://www.happylowcost.com/vuelos/sevilla-rio-de-janeiro/): desde 1079 € ida y vuelta, lo habitual 1343 €, 2 escala(s), TAP Portugal. 7.760 km, consultado el 2026-11-19
-- [Sevilla → Nassau](https://www.happylowcost.com/vuelos/sevilla-nassau/): desde 1142 € ida y vuelta, lo habitual 1142 €, 2 escala(s), Transavia France. 6.780 km, consultado el 2026-11-18
+- [Santiago de Compostela → Londres](https://www.happylowcost.com/vuelos/santiago-de-compostela-londres/): desde 53 € ida y vuelta, lo habitual 61 €, directo, Ryanair, aeropuerto de London. 1.140 km, consultado el 2026-12-01
+- [Santiago de Compostela → París](https://www.happylowcost.com/vuelos/santiago-de-compostela-paris/): desde 68 € ida y vuelta, lo habitual 75 €, directo, Vueling. 1.060 km, consultado el 2026-12-02
+- [Santiago de Compostela → Nápoles](https://www.happylowcost.com/vuelos/santiago-de-compostela-napoles/): desde 101 € ida y vuelta, lo habitual 138 €, 1 escala(s), Vueling, aeropuerto de Naples. 1.890 km, consultado el 2026-12-02
+- [Santiago de Compostela → Venecia](https://www.happylowcost.com/vuelos/santiago-de-compostela-venecia/): desde 125 € ida y vuelta, lo habitual 127 €, 1 escala(s), Vueling, aeropuerto de Venice. 1.680 km, consultado el 2026-12-02
+- [Santiago de Compostela → Brujas](https://www.happylowcost.com/vuelos/santiago-de-compostela-brujas/): desde 143 € ida y vuelta, lo habitual 145 €, 1 escala(s), Vueling, aeropuerto de Brussels. 1.320 km, consultado el 2026-12-01
+- [Santiago de Compostela → Cracovia](https://www.happylowcost.com/vuelos/santiago-de-compostela-cracovia/): desde 151 € ida y vuelta, lo habitual 160 €, 1 escala(s), easyJet. 2.290 km, consultado el 2026-12-01
+- [Santiago de Compostela → Sofía](https://www.happylowcost.com/vuelos/santiago-de-compostela-sofia/): desde 153 € ida y vuelta, lo habitual 164 €, 1 escala(s), Vueling. 2.580 km, consultado el 2026-12-02
+- [Santiago de Compostela → Luxemburgo](https://www.happylowcost.com/vuelos/santiago-de-compostela-luxemburgo/): desde 154 € ida y vuelta, lo habitual 157 €, 1 escala(s), Vueling. 1.350 km, consultado el 2026-12-01
+- [Santiago de Compostela → Atenas](https://www.happylowcost.com/vuelos/santiago-de-compostela-atenas/): desde 174 € ida y vuelta, lo habitual 185 €, 1 escala(s), Vueling, aeropuerto de Athens. 2.780 km, consultado el 2026-12-01
+- [Santiago de Compostela → Chipre](https://www.happylowcost.com/vuelos/santiago-de-compostela-chipre/): desde 175 € ida y vuelta, lo habitual 190 €, 1 escala(s), Wizz Air Malta, aeropuerto de Larnaca. 3.710 km, consultado el 2026-12-01
+- [Santiago de Compostela → Belgrado](https://www.happylowcost.com/vuelos/santiago-de-compostela-belgrado/): desde 176 € ida y vuelta, lo habitual 197 €, 1 escala(s), Vueling, aeropuerto de Belgrade. 2.300 km, consultado el 2026-12-01
+- [Santiago de Compostela → Salzburgo](https://www.happylowcost.com/vuelos/santiago-de-compostela-salzburgo/): desde 183 € ida y vuelta, lo habitual 226 €, 1 escala(s), Ryanair. 1.750 km, consultado el 2026-12-02
+- [Santiago de Compostela → Múnich](https://www.happylowcost.com/vuelos/santiago-de-compostela-munich/): desde 210 € ida y vuelta, lo habitual 210 €, 1 escala(s), Vueling. 1.680 km, consultado el 2026-12-02
+- [Santiago de Compostela → Azores](https://www.happylowcost.com/vuelos/santiago-de-compostela-azores/): desde 265 € ida y vuelta, lo habitual 265 €, 2 escala(s), Iberia Airlines, aeropuerto de Ponta Delgada. 1.570 km, consultado el 2026-12-01
+- [Santiago de Compostela → Isla de Sal](https://www.happylowcost.com/vuelos/santiago-de-compostela-sal/): desde 330 € ida y vuelta, lo habitual 352 €, 2 escala(s), Wizz Air Malta, aeropuerto de Amilcar Cabral. 3.220 km, consultado el 2026-12-02
+- [Santiago de Compostela → Dubái](https://www.happylowcost.com/vuelos/santiago-de-compostela-dubai/): desde 425 € ida y vuelta, lo habitual 526 €, 2 escala(s), Iberia Airlines. 6.040 km, consultado el 2026-12-01
+- [Santiago de Compostela → Kuala Lumpur](https://www.happylowcost.com/vuelos/santiago-de-compostela-kuala-lumpur/): desde 676 € ida y vuelta, lo habitual 1234 €, 3 escala(s), Vueling. 11.420 km, consultado el 2026-12-01
+- [Santiago de Compostela → Portland](https://www.happylowcost.com/vuelos/santiago-de-compostela-portland/): desde 689 € ida y vuelta, lo habitual 689 €, 3 escala(s), Iberia Airlines. 8.220 km, consultado el 2026-12-02
+- [Santiago de Compostela → Manila](https://www.happylowcost.com/vuelos/santiago-de-compostela-manila/): desde 725 € ida y vuelta, lo habitual 2088 €, 3 escala(s), Wizz Air Malta. 11.820 km, consultado el 2026-12-02
+- [Santiago de Compostela → San Juan](https://www.happylowcost.com/vuelos/santiago-de-compostela-san-juan/): desde 749 € ida y vuelta, lo habitual 767 €, 1 escala(s), Wizz Air Malta. 6.000 km, consultado el 2026-12-02
+- [Santiago de Compostela → Cancún](https://www.happylowcost.com/vuelos/santiago-de-compostela-cancun/): desde 751 € ida y vuelta, lo habitual 872 €, 2 escala(s), Iberia Airlines. 7.520 km, consultado el 2026-12-01
+- [Santiago de Compostela → Punta Cana](https://www.happylowcost.com/vuelos/santiago-de-compostela-punta-cana/): desde 787 € ida y vuelta, lo habitual 885 €, 2 escala(s), Wizz Air Malta. 6.190 km, consultado el 2026-12-02
+- [Santiago de Compostela → Ciudad del Cabo](https://www.happylowcost.com/vuelos/santiago-de-compostela-ciudad-del-cabo/): desde 788 € ida y vuelta, lo habitual 794 €, 2 escala(s), Wizz Air Malta, aeropuerto de Cape Town. 8.980 km, consultado el 2026-12-01
+- [Santiago de Compostela → Sri Lanka](https://www.happylowcost.com/vuelos/santiago-de-compostela-sri-lanka/): desde 822 € ida y vuelta, lo habitual 982 €, 3 escala(s), Wizz Air Malta, aeropuerto de Colombo. 9.330 km, consultado el 2026-12-02
+- [Santiago de Compostela → Maldivas](https://www.happylowcost.com/vuelos/santiago-de-compostela-maldivas/): desde 832 € ida y vuelta, lo habitual 1142 €, 2 escala(s), Iberia Airlines, aeropuerto de Male. 9.040 km, consultado el 2026-12-02
+- [Santiago de Compostela → Isla Mauricio](https://www.happylowcost.com/vuelos/santiago-de-compostela-mauricio/): desde 982 € ida y vuelta, lo habitual 1038 €, 3 escala(s), Wizz Air Malta, aeropuerto de Plaisance. 9.750 km, consultado el 2026-12-02
+- [Santiago de Compostela → Las Vegas](https://www.happylowcost.com/vuelos/santiago-de-compostela-las-vegas/): desde 993 € ida y vuelta, lo habitual 1047 €, 3 escala(s), Wizz Air Malta. 8.530 km, consultado el 2026-12-01
+- [Santiago de Compostela → Buenos Aires](https://www.happylowcost.com/vuelos/santiago-de-compostela-buenos-aires/): desde 1099 € ida y vuelta, lo habitual 1703 €, 2 escala(s), Iberia Airlines. 10.000 km, consultado el 2026-12-01
+- [Sevilla → Venecia](https://www.happylowcost.com/vuelos/sevilla-venecia/): desde 36 € ida y vuelta, lo habitual 36 €, directo, Wizz Air Malta, aeropuerto de Venice. 1.760 km, consultado el 2026-12-10
+- [Sevilla → Lisboa](https://www.happylowcost.com/vuelos/sevilla-lisboa/): desde 38 € ida y vuelta, lo habitual 38 €, directo, Ryanair, aeropuerto de Lisbon. 320 km, consultado el 2026-12-09
+- [Sevilla → Roma](https://www.happylowcost.com/vuelos/sevilla-roma/): desde 44 € ida y vuelta, lo habitual 50 €, directo, Wizz Air Malta, aeropuerto de Rome. 1.650 km, consultado el 2026-12-10
+- [Sevilla → Bruselas](https://www.happylowcost.com/vuelos/sevilla-bruselas/): desde 72 € ida y vuelta, lo habitual 106 €, directo, Ryanair, aeropuerto de Brussels. 1.710 km, consultado el 2026-12-08
+- [Sevilla → Vilna](https://www.happylowcost.com/vuelos/sevilla-vilna/): desde 127 € ida y vuelta, lo habitual 167 €, 1 escala(s), Vueling, aeropuerto de Vilnius. 3.030 km, consultado el 2026-12-10
+- [Sevilla → Madeira](https://www.happylowcost.com/vuelos/sevilla-madeira/): desde 133 € ida y vuelta, lo habitual 204 €, 1 escala(s), Ryanair, aeropuerto de Funchal. 1.120 km, consultado el 2026-12-09
+- [Sevilla → Hamburgo](https://www.happylowcost.com/vuelos/sevilla-hamburgo/): desde 140 € ida y vuelta, lo habitual 140 €, directo, easyJet. 2.180 km, consultado el 2026-12-09
+- [Sevilla → Riga](https://www.happylowcost.com/vuelos/sevilla-riga/): desde 163 € ida y vuelta, lo habitual 169 €, 1 escala(s), Vueling. 3.080 km, consultado el 2026-12-10
+- [Sevilla → Salzburgo](https://www.happylowcost.com/vuelos/sevilla-salzburgo/): desde 173 € ida y vuelta, lo habitual 175 €, 1 escala(s), easyJet. 1.920 km, consultado el 2026-12-10
+- [Sevilla → Múnich](https://www.happylowcost.com/vuelos/sevilla-munich/): desde 176 € ida y vuelta, lo habitual 178 €, 1 escala(s), Wizz Air Malta. 1.880 km, consultado el 2026-12-09
+- [Sevilla → Helsinki](https://www.happylowcost.com/vuelos/sevilla-helsinki/): desde 192 € ida y vuelta, lo habitual 196 €, 1 escala(s), Ryanair. 3.340 km, consultado el 2026-12-09
+- [Sevilla → Azores](https://www.happylowcost.com/vuelos/sevilla-azores/): desde 199 € ida y vuelta, lo habitual 210 €, 1 escala(s), Ryanair, aeropuerto de Ponta Delgada. 1.740 km, consultado el 2026-12-08
+- [Sevilla → Islandia](https://www.happylowcost.com/vuelos/sevilla-reikiavik/): desde 199 € ida y vuelta, lo habitual 243 €, 1 escala(s), Vueling, aeropuerto de Keflavik. 3.160 km, consultado el 2026-12-10
+- [Sevilla → Mykonos](https://www.happylowcost.com/vuelos/sevilla-mykonos/): desde 261 € ida y vuelta, lo habitual 324 €, 2 escala(s), Ryanair. 2.750 km, consultado el 2026-12-09
+- [Sevilla → Isla de Sal](https://www.happylowcost.com/vuelos/sevilla-sal/): desde 316 € ida y vuelta, lo habitual 334 €, 2 escala(s), Ryanair, aeropuerto de Amilcar Cabral. 2.840 km, consultado el 2026-12-10
+- [Sevilla → San Francisco](https://www.happylowcost.com/vuelos/sevilla-san-francisco/): desde 579 € ida y vuelta, lo habitual 669 €, 1 escala(s), TAP Portugal. 9.430 km, consultado el 2026-12-10
+- [Sevilla → Bangkok](https://www.happylowcost.com/vuelos/sevilla-bangkok/): desde 705 € ida y vuelta, lo habitual 722 €, 2 escala(s), Ryanair. 10.500 km, consultado el 2026-12-08
+- [Sevilla → Manila](https://www.happylowcost.com/vuelos/sevilla-manila/): desde 718 € ida y vuelta, lo habitual 732 €, 2 escala(s), Wizz Air Malta. 12.010 km, consultado el 2026-12-09
+- [Sevilla → Phu Quoc](https://www.happylowcost.com/vuelos/sevilla-phu-quoc/): desde 723 € ida y vuelta, lo habitual 829 €, 3 escala(s), Ryanair. 11.020 km, consultado el 2026-12-10
+- [Sevilla → Sri Lanka](https://www.happylowcost.com/vuelos/sevilla-sri-lanka/): desde 725 € ida y vuelta, lo habitual 743 €, 2 escala(s), Pegasus, aeropuerto de Colombo. 9.150 km, consultado el 2026-12-10
+- [Sevilla → Las Vegas](https://www.happylowcost.com/vuelos/sevilla-las-vegas/): desde 727 € ida y vuelta, lo habitual 736 €, 2 escala(s), TAP Portugal. 9.070 km, consultado el 2026-12-09
+- [Sevilla → Hong Kong](https://www.happylowcost.com/vuelos/sevilla-hong-kong/): desde 735 € ida y vuelta, lo habitual 780 €, 2 escala(s), Wizz Air Malta. 10.870 km, consultado el 2026-12-09
+- [Sevilla → Portland](https://www.happylowcost.com/vuelos/sevilla-portland/): desde 739 € ida y vuelta, lo habitual 768 €, 2 escala(s), TAP Portugal. 8.830 km, consultado el 2026-12-10
+- [Sevilla → Zanzíbar](https://www.happylowcost.com/vuelos/sevilla-zanzibar/): desde 763 € ida y vuelta, lo habitual 825 €, 2 escala(s), Wizz Air Malta. 6.740 km, consultado el 2026-12-10
+- [Sevilla → Bali](https://www.happylowcost.com/vuelos/sevilla-bali/): desde 792 € ida y vuelta, lo habitual 798 €, 3 escala(s), Ryanair, aeropuerto de Denpasar. 13.320 km, consultado el 2026-12-08
+- [Sevilla → Ciudad del Cabo](https://www.happylowcost.com/vuelos/sevilla-ciudad-del-cabo/): desde 812 € ida y vuelta, lo habitual 918 €, 1 escala(s), Turkish Airlines, aeropuerto de Cape Town. 8.330 km, consultado el 2026-12-09
+- [Sevilla → San Juan](https://www.happylowcost.com/vuelos/sevilla-san-juan/): desde 832 € ida y vuelta, lo habitual 859 €, 1 escala(s), Iberia Airlines. 6.160 km, consultado el 2026-12-10
+- [Sevilla → Punta Cana](https://www.happylowcost.com/vuelos/sevilla-punta-cana/): desde 847 € ida y vuelta, lo habitual 876 €, 1 escala(s), Wizz Air Malta. 6.360 km, consultado el 2026-12-10
+- [Sevilla → Maldivas](https://www.happylowcost.com/vuelos/sevilla-maldivas/): desde 853 € ida y vuelta, lo habitual 923 €, 2 escala(s), Iberia Airlines, aeropuerto de Male. 8.790 km, consultado el 2026-12-09
+- [Sevilla → Nassau](https://www.happylowcost.com/vuelos/sevilla-nassau/): desde 871 € ida y vuelta, lo habitual 901 €, 2 escala(s), Air Europa. 6.780 km, consultado el 2026-12-09
+- [Sevilla → Río de Janeiro](https://www.happylowcost.com/vuelos/sevilla-rio-de-janeiro/): desde 884 € ida y vuelta, lo habitual 1023 €, 2 escala(s), Air Europa. 7.760 km, consultado el 2026-12-10
+- [Sevilla → Cancún](https://www.happylowcost.com/vuelos/sevilla-cancun/): desde 898 € ida y vuelta, lo habitual 931 €, 1 escala(s), Wizz Air Malta. 7.840 km, consultado el 2026-12-09
+- [Sevilla → Isla Mauricio](https://www.happylowcost.com/vuelos/sevilla-mauricio/): desde 901 € ida y vuelta, lo habitual 959 €, 2 escala(s), Air Europa, aeropuerto de Plaisance. 9.250 km, consultado el 2026-12-09
+- [Sevilla → Kioto](https://www.happylowcost.com/vuelos/sevilla-kioto/): desde 921 € ida y vuelta, lo habitual 1111 €, 2 escala(s), Vueling, aeropuerto de Osaka. 11.060 km, consultado el 2026-12-09
 - [Singapur → Kuala Lumpur](https://www.happylowcost.com/vuelos/singapur-kuala-lumpur/): desde 86 € ida y vuelta, lo habitual 86 €, directo, AirAsia. 300 km, consultado el 2026-10-23
 - [Singapur → Bali](https://www.happylowcost.com/vuelos/singapur-bali/): desde 125 € ida y vuelta, lo habitual 139 €, directo, Scoot, aeropuerto de Denpasar. 1.670 km, consultado el 2026-10-23
 - [Singapur → Phuket](https://www.happylowcost.com/vuelos/singapur-phuket/): desde 147 € ida y vuelta, lo habitual 187 €, directo, Singapore Airlines. 980 km, consultado el 2026-10-23
@@ -696,6 +697,7 @@
 - [Singapur → Maldivas](https://www.happylowcost.com/vuelos/singapur-maldivas/): desde 392 € ida y vuelta, lo habitual 451 €, 1 escala(s), AirAsia, aeropuerto de Male. 3.400 km, consultado el 2026-10-23
 - [Singapur → Tokio](https://www.happylowcost.com/vuelos/singapur-tokio/): desde 401 € ida y vuelta, lo habitual 408 €, directo, Scoot, aeropuerto de Tokyo. 5.300 km, consultado el 2026-10-23
 - [Singapur → Dubái](https://www.happylowcost.com/vuelos/singapur-dubai/): desde 513 € ida y vuelta, lo habitual 521 €, directo, Emirates. 5.850 km, consultado el 2026-10-23
+- [Singapur → Isla Mauricio](https://www.happylowcost.com/vuelos/singapur-mauricio/): desde 595 € ida y vuelta, lo habitual 609 €, 1 escala(s), Air India Limited, aeropuerto de Plaisance. 5.590 km, consultado el 2026-10-23
 - [Singapur → Malta](https://www.happylowcost.com/vuelos/singapur-malta/): desde 623 € ida y vuelta, lo habitual 637 €, 2 escala(s), Oman Air. 9.880 km, consultado el 2026-10-23
 - [Singapur → Creta](https://www.happylowcost.com/vuelos/singapur-creta/): desde 629 € ida y vuelta, lo habitual 630 €, 1 escala(s), Scoot, aeropuerto de Heraklion. 8.910 km, consultado el 2026-10-23
 - [Singapur → Belgrado](https://www.happylowcost.com/vuelos/singapur-belgrado/): desde 674 € ida y vuelta, lo habitual 738 €, 1 escala(s), China Southern Airlines, aeropuerto de Belgrade. 9.400 km, consultado el 2026-10-23
@@ -757,25 +759,23 @@
 - [Toronto → Manila](https://www.happylowcost.com/vuelos/toronto-manila/): desde 975 € ida y vuelta, lo habitual 1066 €, 2 escala(s), Porter Airlines. 13.220 km, consultado el 2026-10-23
 - [Toronto → Vietnam](https://www.happylowcost.com/vuelos/toronto-hanoi/): desde 1076 € ida y vuelta, lo habitual 1118 €, 2 escala(s), Porter Airlines, aeropuerto de Hanoi. 12.780 km, consultado el 2026-10-23
 - [Toronto → Bali](https://www.happylowcost.com/vuelos/toronto-bali/): desde 1125 € ida y vuelta, lo habitual 1145 €, 2 escala(s), Korean Air, aeropuerto de Denpasar. 15.890 km, consultado el 2026-10-23
-- [Valencia → Milán](https://www.happylowcost.com/vuelos/valencia-milan/): desde 36 € ida y vuelta, lo habitual 38 €, directo, Ryanair. 1.030 km, consultado el 2026-11-20
-- [Valencia → Venecia](https://www.happylowcost.com/vuelos/valencia-venecia/): desde 36 € ida y vuelta, lo habitual 53 €, directo, Ryanair, aeropuerto de Venice. 1.240 km, consultado el 2026-11-21
-- [Valencia → Marrakech](https://www.happylowcost.com/vuelos/valencia-marrakech/): desde 39 € ida y vuelta, lo habitual 52 €, directo, Ryanair. 1.110 km, consultado el 2026-11-20
-- [Valencia → Oporto](https://www.happylowcost.com/vuelos/valencia-oporto/): desde 41 € ida y vuelta, lo habitual 48 €, directo, Ryanair. 720 km, consultado el 2026-11-20
-- [Valencia → Brujas](https://www.happylowcost.com/vuelos/valencia-brujas/): desde 69 € ida y vuelta, lo habitual 100 €, directo, Ryanair, aeropuerto de Brussels. 1.330 km, consultado el 2026-11-19
-- [Valencia → Riga](https://www.happylowcost.com/vuelos/valencia-riga/): desde 164 € ida y vuelta, lo habitual 213 €, 1 escala(s), Wizz Air UK. 2.630 km, consultado el 2026-11-21
-- [Valencia → Salzburgo](https://www.happylowcost.com/vuelos/valencia-salzburgo/): desde 175 € ida y vuelta, lo habitual 214 €, 1 escala(s), Ryanair. 1.420 km, consultado el 2026-11-21
-- [Valencia → Azores](https://www.happylowcost.com/vuelos/valencia-azores/): desde 213 € ida y vuelta, lo habitual 238 €, 1 escala(s), Ryanair, aeropuerto de Ponta Delgada. 2.190 km, consultado el 2026-11-19
-- [Valencia → Hong Kong](https://www.happylowcost.com/vuelos/valencia-hong-kong/): desde 627 € ida y vuelta, lo habitual 873 €, 2 escala(s), Wizz Air Malta. 10.350 km, consultado el 2026-11-20
-- [Valencia → Phu Quoc](https://www.happylowcost.com/vuelos/valencia-phu-quoc/): desde 696 € ida y vuelta, lo habitual 707 €, 3 escala(s), Wizz Air Malta. 10.500 km, consultado el 2026-11-20
-- [Valencia → Sri Lanka](https://www.happylowcost.com/vuelos/valencia-sri-lanka/): desde 740 € ida y vuelta, lo habitual 824 €, 2 escala(s), Ryanair, aeropuerto de Colombo. 8.670 km, consultado el 2026-11-21
-- [Valencia → San Juan](https://www.happylowcost.com/vuelos/valencia-san-juan/): desde 747 € ida y vuelta, lo habitual 823 €, 1 escala(s), Iberia Airlines. 6.640 km, consultado el 2026-11-21
-- [Valencia → Cancún](https://www.happylowcost.com/vuelos/valencia-cancun/): desde 807 € ida y vuelta, lo habitual 851 €, 1 escala(s), Air Europa. 8.240 km, consultado el 2026-11-19
-- [Valencia → Seúl](https://www.happylowcost.com/vuelos/valencia-seul/): desde 843 € ida y vuelta, lo habitual 856 €, 1 escala(s), Turkish Airlines, aeropuerto de Seoul. 9.890 km, consultado el 2026-11-21
-- [Valencia → Nassau](https://www.happylowcost.com/vuelos/valencia-nassau/): desde 853 € ida y vuelta, lo habitual 952 €, 2 escala(s), Iberia Airlines. 7.200 km, consultado el 2026-11-20
-- [Valencia → Las Vegas](https://www.happylowcost.com/vuelos/valencia-las-vegas/): desde 860 € ida y vuelta, lo habitual 949 €, 3 escala(s), Ryanair. 9.280 km, consultado el 2026-11-20
-- [Valencia → Río de Janeiro](https://www.happylowcost.com/vuelos/valencia-rio-de-janeiro/): desde 869 € ida y vuelta, lo habitual 1382 €, 3 escala(s), Air Europa. 8.230 km, consultado el 2026-11-21
-- [Valencia → Maldivas](https://www.happylowcost.com/vuelos/valencia-maldivas/): desde 890 € ida y vuelta, lo habitual 1101 €, 2 escala(s), Wizz Air Malta, aeropuerto de Male. 8.340 km, consultado el 2026-11-20
-- [Valencia → Manila](https://www.happylowcost.com/vuelos/valencia-manila/): desde 977 € ida y vuelta, lo habitual 1051 €, 2 escala(s), Etihad Airways. 11.490 km, consultado el 2026-11-20
+- [Valencia → Roma](https://www.happylowcost.com/vuelos/valencia-roma/): desde 37 € ida y vuelta, lo habitual 39 €, directo, Ryanair, aeropuerto de Rome. 1.130 km, consultado el 2026-12-12
+- [Valencia → Palermo](https://www.happylowcost.com/vuelos/valencia-palermo/): desde 39 € ida y vuelta, lo habitual 49 €, directo, Ryanair. 1.180 km, consultado el 2026-12-11
+- [Valencia → Brujas](https://www.happylowcost.com/vuelos/valencia-brujas/): desde 67 € ida y vuelta, lo habitual 93 €, directo, Ryanair, aeropuerto de Brussels. 1.330 km, consultado el 2026-12-10
+- [Valencia → Riga](https://www.happylowcost.com/vuelos/valencia-riga/): desde 150 € ida y vuelta, lo habitual 175 €, 1 escala(s), Ryanair. 2.630 km, consultado el 2026-12-12
+- [Valencia → Salzburgo](https://www.happylowcost.com/vuelos/valencia-salzburgo/): desde 164 € ida y vuelta, lo habitual 184 €, 1 escala(s), Ryanair. 1.420 km, consultado el 2026-12-12
+- [Valencia → Azores](https://www.happylowcost.com/vuelos/valencia-azores/): desde 210 € ida y vuelta, lo habitual 214 €, 1 escala(s), Ryanair, aeropuerto de Ponta Delgada. 2.190 km, consultado el 2026-12-10
+- [Valencia → San Juan](https://www.happylowcost.com/vuelos/valencia-san-juan/): desde 647 € ida y vuelta, lo habitual 750 €, 2 escala(s), Iberia Airlines. 6.640 km, consultado el 2026-12-12
+- [Valencia → Manila](https://www.happylowcost.com/vuelos/valencia-manila/): desde 664 € ida y vuelta, lo habitual 687 €, 2 escala(s), Wizz Air Malta. 11.490 km, consultado el 2026-12-11
+- [Valencia → Las Vegas](https://www.happylowcost.com/vuelos/valencia-las-vegas/): desde 690 € ida y vuelta, lo habitual 769 €, 2 escala(s), TAP Portugal. 9.280 km, consultado el 2026-12-11
+- [Valencia → Seúl](https://www.happylowcost.com/vuelos/valencia-seul/): desde 708 € ida y vuelta, lo habitual 732 €, 3 escala(s), Wizz Air, aeropuerto de Seoul. 9.890 km, consultado el 2026-12-12
+- [Valencia → Hong Kong](https://www.happylowcost.com/vuelos/valencia-hong-kong/): desde 727 € ida y vuelta, lo habitual 755 €, 2 escala(s), Wizz Air Malta. 10.350 km, consultado el 2026-12-11
+- [Valencia → Sri Lanka](https://www.happylowcost.com/vuelos/valencia-sri-lanka/): desde 740 € ida y vuelta, lo habitual 755 €, 2 escala(s), Ryanair, aeropuerto de Colombo. 8.670 km, consultado el 2026-12-12
+- [Valencia → Phu Quoc](https://www.happylowcost.com/vuelos/valencia-phu-quoc/): desde 755 € ida y vuelta, lo habitual 774 €, 3 escala(s), Wizz Air Malta. 10.500 km, consultado el 2026-12-12
+- [Valencia → Maldivas](https://www.happylowcost.com/vuelos/valencia-maldivas/): desde 833 € ida y vuelta, lo habitual 844 €, 2 escala(s), Ryanair, aeropuerto de Male. 8.340 km, consultado el 2026-12-11
+- [Valencia → Cancún](https://www.happylowcost.com/vuelos/valencia-cancun/): desde 856 € ida y vuelta, lo habitual 911 €, 1 escala(s), Air Europa. 8.240 km, consultado el 2026-12-10
+- [Valencia → Nassau](https://www.happylowcost.com/vuelos/valencia-nassau/): desde 858 € ida y vuelta, lo habitual 871 €, 2 escala(s), Lufthansa. 7.200 km, consultado el 2026-12-11
+- [Valencia → Río de Janeiro](https://www.happylowcost.com/vuelos/valencia-rio-de-janeiro/): desde 876 € ida y vuelta, lo habitual 958 €, 3 escala(s), Ryanair. 8.230 km, consultado el 2026-12-12
 - [Viena → Venecia](https://www.happylowcost.com/vuelos/viena-venecia/): desde 43 € ida y vuelta, lo habitual 45 €, directo, Ryanair, aeropuerto de Venice. 430 km, consultado el 2026-10-23
 - [Viena → Milán](https://www.happylowcost.com/vuelos/viena-milan/): desde 48 € ida y vuelta, lo habitual 68 €, directo, Ryanair. 630 km, consultado el 2026-10-23
 - [Viena → Cracovia](https://www.happylowcost.com/vuelos/viena-cracovia/): desde 50 € ida y vuelta, lo habitual 61 €, directo, Ryanair. 320 km, consultado el 2026-10-23
@@ -792,18 +792,19 @@
 - [Viena → San Francisco](https://www.happylowcost.com/vuelos/viena-san-francisco/): desde 578 € ida y vuelta, lo habitual 671 €, 1 escala(s), Air Canada. 9.650 km, consultado el 2026-10-23
 - [Zaragoza → Milán](https://www.happylowcost.com/vuelos/zaragoza-milan/): desde 38 € ida y vuelta, lo habitual 51 €, directo, Ryanair. 920 km, consultado el 2026-10-22
 - [Zaragoza → Londres](https://www.happylowcost.com/vuelos/zaragoza-londres/): desde 45 € ida y vuelta, lo habitual 84 €, directo, Ryanair, aeropuerto de London. 1.100 km, consultado el 2026-10-22
-- [Zaragoza → Brujas](https://www.happylowcost.com/vuelos/zaragoza-brujas/): desde 87 € ida y vuelta, lo habitual 111 €, directo, Ryanair, aeropuerto de Brussels. 1.110 km, consultado el 2026-10-22
+- [Zaragoza → Brujas](https://www.happylowcost.com/vuelos/zaragoza-brujas/): desde 84 € ida y vuelta, lo habitual 87 €, directo, Ryanair, aeropuerto de Brussels. 1.110 km, consultado el 2026-12-15
+- [Zaragoza → Cerdeña](https://www.happylowcost.com/vuelos/zaragoza-cerdena/): desde 98 € ida y vuelta, lo habitual 107 €, 1 escala(s), Wizz Air Malta, aeropuerto de Cagliari. 890 km, consultado el 2026-12-18
 - [Zaragoza → Palermo](https://www.happylowcost.com/vuelos/zaragoza-palermo/): desde 104 € ida y vuelta, lo habitual 118 €, 1 escala(s), Wizz Air Malta. 1.260 km, consultado el 2026-10-22
 - [Zaragoza → Cracovia](https://www.happylowcost.com/vuelos/zaragoza-cracovia/): desde 112 € ida y vuelta, lo habitual 134 €, 1 escala(s), Ryanair. 1.850 km, consultado el 2026-10-22
-- [Zaragoza → Cerdeña](https://www.happylowcost.com/vuelos/zaragoza-cerdena/): desde 114 € ida y vuelta, lo habitual 134 €, 1 escala(s), Ryanair, aeropuerto de Cagliari. 890 km, consultado el 2026-10-22
 - [Zaragoza → Estocolmo](https://www.happylowcost.com/vuelos/zaragoza-estocolmo/): desde 118 € ida y vuelta, lo habitual 184 €, 1 escala(s), Ryanair, aeropuerto de Stockholm. 2.360 km, consultado el 2026-10-22
 - [Zaragoza → Fez](https://www.happylowcost.com/vuelos/zaragoza-fez/): desde 120 € ida y vuelta, lo habitual 130 €, 1 escala(s), Ryanair, aeropuerto de Fes. 930 km, consultado el 2026-10-22
+- [Zaragoza → Belgrado](https://www.happylowcost.com/vuelos/zaragoza-belgrado/): desde 132 € ida y vuelta, lo habitual 205 €, 1 escala(s), Wizz Air Malta, aeropuerto de Belgrade. 1.760 km, consultado el 2026-12-13
 - [Zaragoza → Sofía](https://www.happylowcost.com/vuelos/zaragoza-sofia/): desde 133 € ida y vuelta, lo habitual 142 €, 1 escala(s), Wizz Air Malta. 2.010 km, consultado el 2026-10-22
 - [Zaragoza → Varsovia](https://www.happylowcost.com/vuelos/zaragoza-varsovia/): desde 133 € ida y vuelta, lo habitual 135 €, 1 escala(s), Wizz Air Malta, aeropuerto de Warsaw. 2.030 km, consultado el 2026-10-22
 - [Zaragoza → Copenhague](https://www.happylowcost.com/vuelos/zaragoza-copenhague/): desde 135 € ida y vuelta, lo habitual 148 €, 1 escala(s), Ryanair, aeropuerto de Copenhagen. 1.840 km, consultado el 2026-10-22
 - [Zaragoza → Edimburgo](https://www.happylowcost.com/vuelos/zaragoza-edimburgo/): desde 137 € ida y vuelta, lo habitual 146 €, 1 escala(s), Ryanair, aeropuerto de Edinburgh. 1.600 km, consultado el 2026-10-22
 - [Zaragoza → Oslo](https://www.happylowcost.com/vuelos/zaragoza-oslo/): desde 141 € ida y vuelta, lo habitual 173 €, 1 escala(s), Ryanair. 2.220 km, consultado el 2026-10-22
-- [Zaragoza → Belgrado](https://www.happylowcost.com/vuelos/zaragoza-belgrado/): desde 143 € ida y vuelta, lo habitual 176 €, 1 escala(s), Wizz Air Malta, aeropuerto de Belgrade. 1.760 km, consultado el 2026-10-22
+- [Zaragoza → Atenas](https://www.happylowcost.com/vuelos/zaragoza-atenas/): desde 144 € ida y vuelta, lo habitual 188 €, 1 escala(s), Wizz Air Malta, aeropuerto de Athens. 2.170 km, consultado el 2026-12-05
 - [Zaragoza → Praga](https://www.happylowcost.com/vuelos/zaragoza-praga/): desde 156 € ida y vuelta, lo habitual 171 €, 1 escala(s), Ryanair, aeropuerto de Prague. 1.510 km, consultado el 2026-10-22
 - [Zaragoza → Riga](https://www.happylowcost.com/vuelos/zaragoza-riga/): desde 159 € ida y vuelta, lo habitual 170 €, 1 escala(s), Ryanair. 2.460 km, consultado el 2026-10-22
 - [Zaragoza → Dubrovnik](https://www.happylowcost.com/vuelos/zaragoza-dubrovnik/): desde 161 € ida y vuelta, lo habitual 182 €, 1 escala(s), Ryanair. 1.590 km, consultado el 2026-10-22
@@ -811,7 +812,6 @@
 - [Zaragoza → Chipre](https://www.happylowcost.com/vuelos/zaragoza-chipre/): desde 174 € ida y vuelta, lo habitual 176 €, 1 escala(s), Wizz Air Malta, aeropuerto de Larnaca. 3.100 km, consultado el 2026-10-22
 - [Zaragoza → Madeira](https://www.happylowcost.com/vuelos/zaragoza-madeira/): desde 174 € ida y vuelta, lo habitual 185 €, 1 escala(s), Wizz Air Malta, aeropuerto de Funchal. 1.710 km, consultado el 2026-10-22
 - [Zaragoza → Islandia](https://www.happylowcost.com/vuelos/zaragoza-reikiavik/): desde 176 € ida y vuelta, lo habitual 210 €, 1 escala(s), Wizz Air Malta, aeropuerto de Keflavik. 2.840 km, consultado el 2026-10-22
-- [Zaragoza → Atenas](https://www.happylowcost.com/vuelos/zaragoza-atenas/): desde 181 € ida y vuelta, lo habitual 203 €, 1 escala(s), Wizz Air Malta, aeropuerto de Athens. 2.170 km, consultado el 2026-10-22
 - [Zaragoza → Florencia](https://www.happylowcost.com/vuelos/zaragoza-florencia/): desde 190 € ida y vuelta, lo habitual 203 €, 1 escala(s), Ryanair, aeropuerto de Florence. 1.030 km, consultado el 2026-10-22
 - [Zaragoza → Múnich](https://www.happylowcost.com/vuelos/zaragoza-munich/): desde 203 € ida y vuelta, lo habitual 233 €, 1 escala(s), Ryanair. 1.250 km, consultado el 2026-10-22
 - [Zaragoza → Creta](https://www.happylowcost.com/vuelos/zaragoza-creta/): desde 247 € ida y vuelta, lo habitual 268 €, 2 escala(s), Wizz Air Malta, aeropuerto de Heraklion. 2.380 km, consultado el 2026-10-22
@@ -826,22 +826,22 @@
 - [Zaragoza → Miami](https://www.happylowcost.com/vuelos/zaragoza-miami/): desde 648 € ida y vuelta, lo habitual 701 €, 2 escala(s), Ryanair. 7.280 km, consultado el 2026-10-22
 - [Zaragoza → Singapur](https://www.happylowcost.com/vuelos/zaragoza-singapur/): desde 679 € ida y vuelta, lo habitual 700 €, 3 escala(s), Wizz Air Malta, aeropuerto de Singapore. 11.150 km, consultado el 2026-10-22
 - [Zaragoza → Phu Quoc](https://www.happylowcost.com/vuelos/zaragoza-phu-quoc/): desde 694 € ida y vuelta, lo habitual 705 €, 3 escala(s), Ryanair. 10.470 km, consultado el 2026-10-22
-- [Zaragoza → Bali](https://www.happylowcost.com/vuelos/zaragoza-bali/): desde 710 € ida y vuelta, lo habitual 790 €, 3 escala(s), Wizz Air Malta, aeropuerto de Denpasar. 12.820 km, consultado el 2026-10-22
 - [Zaragoza → Ciudad del Cabo](https://www.happylowcost.com/vuelos/zaragoza-ciudad-del-cabo/): desde 714 € ida y vuelta, lo habitual 787 €, 1 escala(s), Ryanair, aeropuerto de Cape Town. 8.650 km, consultado el 2026-10-22
 - [Zaragoza → Nairobi](https://www.happylowcost.com/vuelos/zaragoza-nairobi/): desde 723 € ida y vuelta, lo habitual 792 €, 2 escala(s), Wizz Air Malta. 6.120 km, consultado el 2026-10-22
 - [Zaragoza → Los Ángeles](https://www.happylowcost.com/vuelos/zaragoza-los-angeles/): desde 727 € ida y vuelta, lo habitual 746 €, 3 escala(s), Ryanair. 9.460 km, consultado el 2026-10-22
 - [Zaragoza → Zanzíbar](https://www.happylowcost.com/vuelos/zaragoza-zanzibar/): desde 732 € ida y vuelta, lo habitual 812 €, 3 escala(s), Wizz Air Malta. 6.710 km, consultado el 2026-10-22
 - [Zaragoza → Sri Lanka](https://www.happylowcost.com/vuelos/zaragoza-sri-lanka/): desde 740 € ida y vuelta, lo habitual 778 €, 3 escala(s), Ryanair, aeropuerto de Colombo. 8.720 km, consultado el 2026-10-22
 - [Zaragoza → Punta Cana](https://www.happylowcost.com/vuelos/zaragoza-punta-cana/): desde 743 € ida y vuelta, lo habitual 841 €, 2 escala(s), Ryanair. 6.780 km, consultado el 2026-10-22
+- [Zaragoza → Bali](https://www.happylowcost.com/vuelos/zaragoza-bali/): desde 759 € ida y vuelta, lo habitual 855 €, 3 escala(s), Wizz Air Malta, aeropuerto de Denpasar. 12.820 km, consultado el 2026-12-09
 - [Zaragoza → San Francisco](https://www.happylowcost.com/vuelos/zaragoza-san-francisco/): desde 772 € ida y vuelta, lo habitual 823 €, 3 escala(s), Ryanair. 9.380 km, consultado el 2026-10-22
+- [Zaragoza → Cancún](https://www.happylowcost.com/vuelos/zaragoza-cancun/): desde 774 € ida y vuelta, lo habitual 876 €, 2 escala(s), Wizz Air Malta. 8.140 km, consultado el 2026-12-17
 - [Zaragoza → Las Vegas](https://www.happylowcost.com/vuelos/zaragoza-las-vegas/): desde 792 € ida y vuelta, lo habitual 811 €, 2 escala(s), Ryanair. 9.080 km, consultado el 2026-10-22
-- [Zaragoza → Cancún](https://www.happylowcost.com/vuelos/zaragoza-cancun/): desde 825 € ida y vuelta, lo habitual 914 €, 3 escala(s), Ryanair. 8.140 km, consultado el 2026-10-22
 - [Zaragoza → Tokio](https://www.happylowcost.com/vuelos/zaragoza-tokio/): desde 830 € ida y vuelta, lo habitual 831 €, 3 escala(s), Ryanair, aeropuerto de Tokyo. 10.530 km, consultado el 2026-10-22
 - [Zaragoza → Río de Janeiro](https://www.happylowcost.com/vuelos/zaragoza-rio-de-janeiro/): desde 837 € ida y vuelta, lo habitual 858 €, 2 escala(s), Ryanair. 8.390 km, consultado el 2026-10-22
 - [Zaragoza → Nassau](https://www.happylowcost.com/vuelos/zaragoza-nassau/): desde 909 € ida y vuelta, lo habitual 1017 €, 3 escala(s), Vueling. 7.100 km, consultado el 2026-10-22
+- [Zaragoza → Bogotá](https://www.happylowcost.com/vuelos/zaragoza-bogota/): desde 985 € ida y vuelta, lo habitual 1058 €, 2 escala(s), Wizz Air Malta. 8.260 km, consultado el 2026-12-15
 - [Zaragoza → Perú](https://www.happylowcost.com/vuelos/zaragoza-lima/): desde 1024 € ida y vuelta, lo habitual 1185 €, 2 escala(s), Vueling, aeropuerto de Lima. 9.770 km, consultado el 2026-10-22
-- [Zaragoza → Bogotá](https://www.happylowcost.com/vuelos/zaragoza-bogota/): desde 1080 € ida y vuelta, lo habitual 1234 €, 3 escala(s), Ryanair. 8.260 km, consultado el 2026-10-22
-- [Zaragoza → Buenos Aires](https://www.happylowcost.com/vuelos/zaragoza-buenos-aires/): desde 1080 € ida y vuelta, lo habitual 1181 €, 2 escala(s), Wizz Air Malta. 10.300 km, consultado el 2026-10-22
+- [Zaragoza → Buenos Aires](https://www.happylowcost.com/vuelos/zaragoza-buenos-aires/): desde 1258 € ida y vuelta, lo habitual 1275 €, 3 escala(s), Wizz Air Malta. 10.300 km, consultado el 2026-12-17
 - [Zúrich → Roma](https://www.happylowcost.com/vuelos/zurich-roma/): desde 85 € ida y vuelta, lo habitual 86 €, directo, easyJet, aeropuerto de Rome. 690 km, consultado el 2026-10-23
 - [Zúrich → Marrakech](https://www.happylowcost.com/vuelos/zurich-marrakech/): desde 92 € ida y vuelta, lo habitual 112 €, directo, easyJet. 2.260 km, consultado el 2026-10-23
 - [Zúrich → Estambul](https://www.happylowcost.com/vuelos/zurich-estambul/): desde 104 € ida y vuelta, lo habitual 107 €, directo, AJet. 1.760 km, consultado el 2026-10-23

@@ -139,6 +139,10 @@ Sí, Mondello es la más cercana y está a unos 20-30 minutos en autobús. Se di
 
 Tres es lo ideal. Con dos ves lo básico, y con cuatro o cinco puedes sumar Cefalù y otras excursiones.
 
+### ¿Cuánto cuesta un vuelo barato a Palermo?
+
+Hoy el chollo más barato que tenemos a Palermo cuesta 38 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Palermo?
 
 Para quien escribió esta guía, sí: Palermo no intenta caerte bien, y por eso engancha. Con 3 días ves lo esencial. Presupuesto: Como referencia, un albergue ronda los 20-30 euros por noche en cama compartida, y una habitación doble sencilla suele moverse entre 60 y 90 euros, con más variación en temporada alta.

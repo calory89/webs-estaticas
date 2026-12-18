@@ -246,7 +246,7 @@ Very. Just use normal caution around Gare at night.
 
 ### How much is a cheap flight to Luxembourg?
 
-Today the cheapest deal we have to Luxembourg is €94 return from Valencia. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Luxembourg is €46 return from Barcelona. Fares change by the hour: check the live price on the deal page.
 
 ### What to see in Luxembourg in one day?
 

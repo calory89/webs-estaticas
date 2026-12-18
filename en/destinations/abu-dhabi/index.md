@@ -221,6 +221,10 @@ June to August has the lowest hotel prices, but temperatures regularly exceed 40
 
 Very safe, including for solo women. The main risks are the heat and the traffic.
 
+### How much is a cheap flight to Abu Dhabi?
+
+Today the cheapest deal we have to Abu Dhabi is €147 return from Madrid. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Abu Dhabi in one day?
 
 If you only have one day, follow day 1 of this itinerary: The old city and the Corniche. Morning: Start at Al Mina Fish Market and the Iranian Souk, then go to Qasr Al Hosn while it is still cool.

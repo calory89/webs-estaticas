@@ -132,10 +132,6 @@ En general sí, aunque en algunas zonas el sabor es duro. Muchos viajeros compra
 
 Con 7 días ves lo esencial de Cerdeña sin prisas. La ruta de esta guía está organizada día a día.
 
-### ¿Cuánto cuesta un vuelo barato a Cerdeña?
-
-Hoy el chollo más barato que tenemos a Cerdeña cuesta 43 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Merece la pena visitar Cerdeña?
 
 Para quien escribió esta guía, sí: Cerdeña no es una isla pequeña ni una playa con extras. Con 7 días ves lo esencial. Presupuesto: Como orientación, una habitación doble sencilla puede rondar los 60-90 euros fuera de temporada y subir mucho por encima de los 130 en agosto.

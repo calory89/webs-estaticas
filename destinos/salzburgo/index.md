@@ -135,6 +135,10 @@ Es muy bonita, pero está saturada. Si tienes poco tiempo, mejor una zona más t
 
 Sí, si te centras en fortaleza, casco viejo y Mirabell. Sales con una buena idea, pero con prisa y sin tiempo para sentarte en un café.
 
+### ¿Cuánto cuesta un vuelo barato a Salzburgo?
+
+Hoy el chollo más barato que tenemos a Salzburgo cuesta 56 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Salzburgo en 2 días?
 
 Con dos días, sigue los días 1 y 2 de esta ruta. Día 1: Casco viejo. Catedral, Residenzplatz, San Pedro, subida a la fortaleza y paseo por Getreidegasse al final del día. Día 2: Mirabell por la mañana, cruzas el río hacia la orilla derecha, comes por Linzer Gasse y subes al Mönchsberg o al Kapuzinerberg al atardecer.

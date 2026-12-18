@@ -123,10 +123,6 @@ Yes, it's safe, though many visitors prefer bottled water for the taste.
 
 Cards are widely accepted, but carry some euros for bakeries, small tavernas, kiosks and taxis.
 
-### How much is a cheap flight to Athens?
-
-Today the cheapest deal we have to Athens is €133 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
-
 ### Is Athens worth visiting?
 
 For the traveller who wrote this guide, yes: Athens is loud, a bit scruffy, and wonderful. 3 days are enough for the essentials. Budget: Budget: about €60 to €80, with a hostel, street food and walking.

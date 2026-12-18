@@ -155,7 +155,7 @@ Ferry line 62 from Landungsbrücken. It uses your normal transport ticket and gi
 
 ### How much is a cheap flight to Hamburg?
 
-Today the cheapest deal we have to Hamburg is €101 return from Gran Canaria. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Hamburg is €103 return from Gran Canaria. Fares change by the hour: check the live price on the deal page.
 
 ### What to see in Hamburg in one day?
 

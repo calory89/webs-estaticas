@@ -137,7 +137,7 @@ No. En hoteles, restaurantes y transporte se maneja bien el inglés, aunque un �
 
 ### ¿Cuánto cuesta un vuelo barato a Hamburgo?
 
-Hoy el chollo más barato que tenemos a Hamburgo cuesta 101 € ida y vuelta desde Gran Canaria. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Hamburgo cuesta 103 € ida y vuelta desde Gran Canaria. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Hamburgo?
 

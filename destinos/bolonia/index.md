@@ -119,6 +119,10 @@ Sí, y tiene su gracia: menos turistas, precios más bajos y los platos típicos
 
 Con 3 días ves lo esencial de Bolonia sin prisas. La ruta de esta guía está organizada día a día.
 
+### ¿Cuánto cuesta un vuelo barato a Bolonia?
+
+Hoy el chollo más barato que tenemos a Bolonia cuesta 48 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Bolonia?
 
 Para quien escribió esta guía, sí: Bolonia es la ciudad italiana que menos presume y mejor vive. Con 3 días ves lo esencial. Presupuesto: Como referencia general, una cama en albergue ronda los 30-40 euros, una habitación doble sencilla suele moverse entre 80 y 130 euros y los hoteles de gama media-alta superan con facilidad los 150.
