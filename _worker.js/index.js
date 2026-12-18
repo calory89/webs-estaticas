@@ -485,6 +485,11 @@ async function kbSafe(req, u, r) {
 // the fixed pages below and the register pages in Bahasa Melayu. Each was rendered for two very different visitors and with tracking
 // parameters and came out the same. /book/ (the request form) and /check/ (its page changes with utm_source) stay out on purpose.
 const KB_FIN = /^\/(?:(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:(?:m\/[^/.]{2,60}|projects\/[a-z0-9-]{1,90}|developers\/[a-z0-9-]{2,90}|countries\/[a-z0-9-]{2,60}|guides\/[a-z0-9-]{2,60}|areas(?:\/[a-z0-9-]{2,60}\/[a-z0-9-]{2,80})?|rankings(?:\/transparency)?|compare\/registers|projects|developers|m|map|changelog|numbers|data|registers|handover|new|pricing|bali|dubai|phuket|tulum|algarve|lombok|how-we-score|database|about|faq|security|glossary|tools)\/)?|ms\/projects\/[a-z0-9-]{1,90}\/)$/; let KB_OT = null; const kbOt = () => KB_OT || (KB_OT = crypto.randomUUID());
+// p64b (18 Dec 2026): a finished copy is kept, and read, only when the page is whole. Three pages have a plain fallback that answers 200 when
+// their builder fails: /map/ falls back to the old static map page (seen live an hour after p64: the fallback had been kept), /m/ to the
+// shell that loads its data in the browser, /projects/ to a page without its lists. Backstop for every family: a new copy under 60% of
+// the size of the one it replaces is not kept while that one is less than 6 hours old.
+const KB_FIN_WHOLE = (p, t) => { const q = p.replace(/^\/(?:es|de|fr|nl|ru|zh|ar)\//, '/'); return q === '/map/' ? t.indexOf('class="kmp-f"') > 0 : q === '/m/' ? t.indexOf('mk-load') < 0 : q === '/projects/' ? t.indexOf('class="lk cols"') > 0 : true; };
 const KB_DVF = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?developers\/[a-z0-9-]{2,90}\/$/, KB_UAB = /bot|crawl|spider|GPT|Claude|anthropic|Perplexity|Bytespider|meta-extern|cohere|Mistral|Diffbot/i;
 const kbFinKey = u => new Request('https://kolaboro.com/__edge/fin1' + u.pathname);
 // n40 k56: a kept copy carries the head script of the deployment that built it; the current one replaces it when served, so a change to it (the consent gate) reaches every copy at once
@@ -503,15 +508,18 @@ async function kbFinGet(req, u, env, ctx, self) {
   const bg = () => { if (stale && ctx && ctx.waitUntil && !KB_EDGE_BUSY.has('fin' + u.pathname)) build(); };
   const h = new Headers(hit.headers), old = ((h.get('content-security-policy') || '') + ' ' + (h.get('content-security-policy-report-only') || '')).match(/'nonce-([A-Za-z0-9+/=]{8,})'/);
   let t = kbLateFix(await hit.text());
+  if (!KB_FIN_WHOLE(u.pathname, t)) return null;   // p64b: not a whole page (see KB_FIN_WHOLE): built again, and replaced by kbFinPut
   if (old) { const nw = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16)))); t = t.split(old[1]).join(nw); for (const k of ['content-security-policy', 'content-security-policy-report-only']) if (h.has(k)) h.set(k, h.get(k).split(old[1]).join(nw)); }
-  h.set('cache-control', h.get('x-cc') || 'no-cache'); ['x-built', 'x-sha', 'x-cc'].forEach(k => h.delete(k)); h.set('x-fin-cache', stale ? 'stale' : 'hit'); bg();
+  h.set('cache-control', h.get('x-cc') || 'no-cache'); ['x-built', 'x-sha', 'x-cc', 'x-len'].forEach(k => h.delete(k)); h.set('x-fin-cache', stale ? 'stale' : 'hit'); bg();
   return kbSlz(req, u, env, new Response(t, { status: 200, headers: h }));
 }
 async function kbFinPut(req, u, env, ctx, r) {
   if (req.method !== 'GET' || !r || r.status !== 200 || !kbClean(u) || u.search || typeof caches === 'undefined' || !KB_FIN.test(u.pathname) || KB_BOT_UA.test(req.headers.get('user-agent') || '') || r.headers.has('set-cookie') || r.headers.get('x-edge-cache') === 'stale' || !/text\/html/.test(r.headers.get('content-type') || '') || kbStrBad()) return r;
   const t = await r.text(), h = new Headers(r.headers); h.delete('content-length'); if (KB_UNDEF.test(t)) return new Response(t, { status: 200, headers: h });
+  if (!KB_FIN_WHOLE(u.pathname, t)) return new Response(t, { status: 200, headers: h });   // p64b: the fallback of a builder that failed is sent, never kept
+  try { const pv = await caches.default.match(kbFinKey(u)); if (pv) { const pl = +pv.headers.get('x-len') || 0, pb = +pv.headers.get('x-built') || 0; try { pv.body && pv.body.cancel(); } catch (e) {} if (pl && t.length < 0.6 * pl && Date.now() - pb < 21600e3) return new Response(t, { status: 200, headers: h }); } } catch (e) {}
   const part = LLP.test(u.pathname) && t.indexOf('kll-l') < 0;   // p64: built before the project index was in memory (no least-linked block): kept, and rebuilt at the next visit
-  const hc = new Headers(h); hc.set('x-built', String(Date.now() - (part ? 880e3 : 0))); hc.set('x-sha', String((env && env.CF_PAGES_COMMIT_SHA) || '')); hc.set('x-cc', h.get('cache-control') || 'no-cache'); hc.set('cache-control', 'public, max-age=86400'); hc.delete('server-timing');
+  const hc = new Headers(h); hc.set('x-built', String(Date.now() - (part ? 880e3 : 0))); hc.set('x-sha', String((env && env.CF_PAGES_COMMIT_SHA) || '')); hc.set('x-cc', h.get('cache-control') || 'no-cache'); hc.set('cache-control', 'public, max-age=86400'); hc.set('x-len', String(t.length)); hc.delete('server-timing');
   const put = caches.default.put(kbFinKey(u), new Response(t, { headers: hc })).catch(() => {}); if (ctx && ctx.waitUntil) ctx.waitUntil(put); else await put;
   return new Response(t, { status: 200, headers: h });
 }
@@ -552,7 +560,7 @@ async function kbgStale(u, env, why) {
   if (!hit || hit.status !== 200 || !why) return hit && hit.status === 200 ? true : null;
   const h = new Headers(hit.headers), old = ((h.get('content-security-policy') || '') + ' ' + (h.get('content-security-policy-report-only') || '')).match(/'nonce-([A-Za-z0-9+/=]{8,})'/); let t = kbLateFix(await hit.text());
   if (old) { const nw = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16)))); t = t.split(old[1]).join(nw); for (const k of ['content-security-policy', 'content-security-policy-report-only']) if (h.has(k)) h.set(k, h.get(k).split(old[1]).join(nw)); }
-  ['x-built', 'x-sha', 'x-cc', 'x-edge-cache', 'x-fin-cache'].forEach(k => h.delete(k)); h.set('cache-control', 'no-cache'); h.set('x-kb-cache', why);
+  ['x-built', 'x-sha', 'x-cc', 'x-len', 'x-edge-cache', 'x-fin-cache'].forEach(k => h.delete(k)); h.set('cache-control', 'no-cache'); h.set('x-kb-cache', why);
   return new Response(t, { status: 200, headers: h });
 }
 async function kbgBusy(u, env, why, e) {
