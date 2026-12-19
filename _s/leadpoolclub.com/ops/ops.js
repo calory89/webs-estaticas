@@ -42,6 +42,7 @@ function bars(rows, title) {
 }
 async function network() {
   const pPool = sb.rpc('lp_pool_stats').then((x) => x); // tanda 97b: in parallel with the rest
+  const pEq = rpc('lp_admin_score_equity').catch(() => null), pSq = rpc('lp_admin_source_quality').catch(() => null); // tanda 107
   const [b, z, funnel, stats, sgc, sgd, sgz] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_zone_stats'), rpc('lp_admin_funnel', { p_days: 30 }).catch(() => null), rpc('lp_admin_stats').catch(() => null), rpc('lp_admin_signal_counts').catch(() => null), rpc('lp_admin_signal_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_signal_zones', { p_days: 7 }).catch(() => null)]);
   const pool = await pPool;
   const delivered = b.batches.reduce((s, x) => s + x.n, 0), used = b.batches.reduce((s, x) => s + x.used, 0);
@@ -60,6 +61,8 @@ async function network() {
    ${funnelHtml}
    <div class="card"><h2>${t('Network figures', 'Cifras de la red')}</h2>${stats ? table(Array.isArray(stats) ? stats : Object.entries(stats).map(([k, v]) => ({ metric: cap(String(k).replace(/_/g, ' ')), value: v }))) : '<p class="mut">-</p>'}</div>`;
   if (window.lpChartDraw) window.lpChartDraw((z && z.zones) || {});
+  const [eq, sq] = await Promise.all([pEq, pSq]);
+  body.insertAdjacentHTML('beforeend', equityCard(eq) + sourceCard(sq));
 }
 
 async function companies() {
@@ -281,9 +284,36 @@ function trendCard(tr) {
   return `<div class="card"><h2>${t('Interest by zone this week', 'Interés por zona esta semana')}</h2><p class="mut">${t('Signals in the last 7 days against the weekly average of the 4 weeks before. Changes of 50 % or more with at least 5 signals are flagged.', 'Señales de los últimos 7 días frente a la media semanal de las 4 semanas anteriores. Se marcan los cambios del 50 % o más con al menos 5 señales.')}</p>${up.length || down.length ? `<p>${up.map((x) => `<b>${esc(cap(x.zone))}</b> ${t('is rising', 'sube')} ${pill(x)}`).concat(down.map((x) => `<b>${esc(cap(x.zone))}</b> ${t('is falling', 'baja')} ${pill(x)}`)).join(' · ')}</p>` : `<p class="mut">${t('No sharp changes this week.', 'Sin cambios bruscos esta semana.')}</p>`}${table(tr.map((x) => ({ [t('Zone', 'Zona')]: cap(x.zone), [t('This week', 'Esta semana')]: x.week, [t('Weekly average, 4 weeks before', 'Media semanal, 4 semanas antes')]: x.avg4, [t('Change', 'Cambio')]: x.change == null ? '-' : (x.change > 0 ? '+' : '') + x.change + ' %' })))}</div>`;
 }
 
+// tanda 107: fairness of the score by country of origin, quality by source, demand by month, zone x country (plan 1215, 1221, 1220, 1230, 1159). Aggregates only.
+function equityCard(eq) {
+  if (!eq || !eq.length) return '';
+  const all = eq.reduce((a, x) => a + x.leads, 0), avg = eq.reduce((a, x) => a + x.avg_score * x.leads, 0) / Math.max(1, all);
+  const off = eq.filter((x) => x.leads >= 50 && Math.abs(x.avg_score - avg) >= 15);
+  return `<div class="card"><h2>${t('Score by country of origin', 'Nota por país de origen')}</h2><p class="mut">${t('Checks that the score does not depend on where a buyer comes from. Countries with 20 or more leads. A gap of 15 points or more against the network average, in a country with 50 or more leads, is flagged for review.', 'Comprueba que la nota no dependa de dónde viene el comprador. Países con 20 leads o más. Una diferencia de 15 puntos o más con la media de la red, en un país con 50 leads o más, se marca para revisar.')}</p><p>${off.length ? off.map((x) => `<span class="pill o">${esc(x.country)} ${x.avg_score} ${t('vs', 'frente a')} ${Math.round(avg)}</span>`).join(' ') : `<span class="pill g">${t('No country is far from the network average', 'Ningún país se aleja de la media de la red')} (${Math.round(avg)})</span>`}</p>${table(eq.map((x) => ({ [t('Country', 'País')]: x.country, [t('Leads', 'Leads')]: x.leads, [t('Average score', 'Nota media')]: x.avg_score, [t('Average ready to buy', 'Media a punto de comprar')]: x.avg_ready, [t('Score 80 or more', 'Nota 80 o más')]: x.share_80 + ' %' })))}</div>`;
+}
+function sourceCard(sq) {
+  if (!sq || !sq.length) return '';
+  const pc = (a, b) => (b ? Math.round((a / b) * 1000) / 10 + ' %' : '-');
+  return `<div class="card"><h2>${t('Quality by source', 'Calidad por fuente')}</h2><p class="mut">${t('Which sources bring buyers who reply, and how many have a consent record. Positive means replied, call, visit, reserved or bought.', 'Qué fuentes traen compradores que responden, y cuántos tienen registro de consentimiento. Positivo es respondió, llamada, visita, reserva o compra.')}</p>${table(sq.map((x) => ({ [t('Source', 'Fuente')]: x.source, [t('Leads', 'Leads')]: x.leads, [t('With consent record', 'Con registro de consentimiento')]: pc(x.with_consent_log, x.leads), [t('Opted out', 'De baja')]: pc(x.opted_out, x.leads), [t('Deliveries', 'Entregas')]: x.delivered, [t('Worked', 'Trabajadas')]: pc(x.worked, x.delivered), [t('Positive', 'Positivas')]: pc(x.positive, x.delivered) })))}</div>`;
+}
+function demandCard(dm) {
+  if (!dm || !dm.length) return '';
+  const months = [...new Set(dm.map((x) => x.month))].sort(), zones = [...new Set(dm.map((x) => x.zone))];
+  const rows = zones.map((zn) => { const o = { [t('Zone', 'Zona')]: cap(zn) }; months.forEach((m) => { const c = dm.find((x) => x.zone === zn && x.month === m); o[m] = c ? c.signals : 0; }); return o; });
+  setTimeout(() => { const b = $('#dmcsv'); if (b) b.onclick = () => { csv(dm.map((x) => ({ zone: x.zone, month: x.month, signals: x.signals, buyers: x.buyers })), 'leadpool-demand-by-zone-' + months[0] + '-' + months[months.length - 1] + '.csv'); audit('export', 'demand_months', { rows: dm.length }); }; }, 0);
+  return `<div class="card"><h2>${t('Demand by zone, last 3 months', 'Demanda por zona, últimos 3 meses')}</h2><p class="mut">${t('Signals per month (clicks, visits, replies). The download also has how many different buyers. No personal data.', 'Señales por mes (clics, visitas, respuestas). La descarga incluye también cuántos compradores distintos. Sin datos personales.')}</p>${table(rows)}<p class="row"><button type="button" class="btn sm" id="dmcsv">${t('Download the report (CSV)', 'Descargar el informe (CSV)')}</button></p></div>`;
+}
+function heatCard(zc) {
+  if (!zc || !zc.length) return '';
+  const zones = [...new Set(zc.map((x) => x.zone))].slice(0, 8), cs = {}; zc.forEach((x) => { cs[x.country] = (cs[x.country] || 0) + x.signals; });
+  const ctry = Object.keys(cs).sort((a, b) => cs[b] - cs[a]).slice(0, 10), mx = Math.max(1, ...zc.map((x) => x.signals));
+  const cell = (zn, c) => { const v = (zc.find((x) => x.zone === zn && x.country === c) || {}).signals || 0, a = v ? 0.12 + 0.88 * (v / mx) : 0; return `<td style="text-align:center;background:rgba(194,82,26,${a.toFixed(2)});color:${a > 0.55 ? '#fff' : 'inherit'}" title="${esc(cap(zn))} · ${esc(c)}: ${v}">${v || ''}</td>`; };
+  return `<div class="card"><h2>${t('Where interest comes from, 30 days', 'De dónde viene el interés, 30 días')}</h2><p class="mut">${t('Signals by zone and the buyer\'s country of origin. Darker means more.', 'Señales por zona y país de origen del comprador. Más oscuro es más.')}</p><div class="tw"><table><thead><tr><th>${t('Zone', 'Zona')}</th>${ctry.map((c) => `<th style="text-align:center">${esc(c)}</th>`).join('')}</tr></thead><tbody>${zones.map((zn) => `<tr><th scope="row" style="text-align:left">${esc(cap(zn))}</th>${ctry.map((c) => cell(zn, c)).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+}
+
 async function signals() {
-  const [r, rec, hot, trend] = await Promise.all([rpc('lp_admin_signal_report'), rpc('lp_admin_recent_signals', { p_limit: 150 }).catch(() => []), rpc('lp_admin_hot_leads', { p_limit: 50 }).catch(() => []), rpc('lp_admin_zone_trend').catch(() => null)]);
-  body.innerHTML = `${trendCard(trend)}<div class="card"><h2>${t('How the score learns', 'Cómo aprende la nota')}</h2>
+  const [r, rec, hot, trend, dm, zc] = await Promise.all([rpc('lp_admin_signal_report'), rpc('lp_admin_recent_signals', { p_limit: 150 }).catch(() => []), rpc('lp_admin_hot_leads', { p_limit: 50 }).catch(() => []), rpc('lp_admin_zone_trend').catch(() => null), rpc('lp_admin_demand_months', { p_months: 3 }).catch(() => null), rpc('lp_admin_zone_country', { p_days: 30 }).catch(() => null)]);
+  body.innerHTML = `${trendCard(trend)}${heatCard(zc)}${demandCard(dm)}<div class="card"><h2>${t('How the score learns', 'Cómo aprende la nota')}</h2>
     <p class="mut">${t('Each lead has a 0-100 score per zone. Every signal adds or subtracts points (weight below); old signals weigh less but never below 25 %. "Ready to buy" uses only activity of the last 30-60 days. Scores are recalculated every night and right after each signal.', 'Cada lead tiene una nota de 0 a 100 por zona. Cada señal suma o resta puntos (peso abajo); las señales viejas pesan menos, pero nunca por debajo del 25 %. "A punto de comprar" usa solo la actividad de los últimos 30 a 60 días. Las notas se recalculan cada noche y justo después de cada señal.')}</p>
     ${table(r, ['kind', 'weight', 'n', 'leads', 'pct_replied_after', 'pct_bought_after'])}
     ${bars((r || []).map((x) => [x.kind, x.n]), t('Signals by kind', 'Señales por tipo'))}
