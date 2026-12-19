@@ -547,9 +547,10 @@ var tm=null;new MutationObserver(function(){if(tm)return;tm=setTimeout(function(
 
 /* tanda 92: time the table paints and show them in diagnostics; non-visible work goes to idle time */
 function lpM(name,f,idle){var busy=false;return function(){var a=arguments,self=this;
- var run=function(){var t0=performance.now();try{return f.apply(self,a)}finally{var ms=performance.now()-t0;try{performance.measure('lp:'+name,{start:t0,duration:ms})}catch(e){}if(window.LPT&&window.LPT.view)window.LPT.view('paint '+name,ms)}};
+ var run=function(){var t0=performance.now();try{return f.apply(self,a)}finally{var ms=performance.now()-t0;if(ms>=4){try{performance.clearMeasures('lp:'+name);performance.measure('lp:'+name,{start:t0,duration:ms})}catch(e){}}if(window.LPT&&window.LPT.view)window.LPT.view('paint '+name,ms)}};
  if(idle&&window.lpIdle&&document.readyState==='complete'){if(busy)return;busy=true;window.lpIdle(function(){busy=false;run()});return}
  return run()}}
 paintIdle=lpM('paintIdle',paintIdle);paintAssign=lpM('paintAssign',paintAssign);reboard=lpM('reboard',reboard);
-paintSig=lpM('paintSig',paintSig,true);countPend=lpM('countPend',countPend,true);
+paintSig=lpM('paintSig',paintSig,true);
+var odr=openDr;openDr=function(r){var first=r!==drRow||!drw,t0=performance.now();var x=odr.apply(this,arguments);if(first&&window.LPT&&window.LPT.view){var ms=performance.now()-t0;try{performance.clearMeasures('lp:ficha');performance.measure('lp:ficha',{start:t0,duration:ms})}catch(e){}window.LPT.view(T('lead card','ficha'),ms)}return x};countPend=lpM('countPend',countPend,true);
 })();

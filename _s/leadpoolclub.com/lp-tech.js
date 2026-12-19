@@ -45,7 +45,7 @@ function unbar(id){var b=BARS[id];if(b&&b.parentNode)b.remove();var top=10;Objec
 /* network layer */
 var WTOK={};'set,log,add,save,mark,assign,unassign,del,delete,remove,update,upd,write,create,insert,toggle,move,split,done,snooze,claim,approve,reject,send,invite,accept,track,import,pin,unpin,undo,submit,request,ack,dismiss,answer,reply,rate,vote,link,unlink,join,leave,start,stop,pause,resume,reset,clear,bump,push,post,put,patch,edit,rename,archive,restore,tag,untag,release,grant,revoke'.split(',').forEach(function(k){WTOK[k]=1});
 function isWrite(n){return String(n).toLowerCase().split('_').some(function(t){return WTOK[t]})}
-var INF={},lastSlow=0,authBad=false,CACHE={},VIEWT={},CACHEON=location.pathname.indexOf('/ops')===0,CTTL=60000;
+var INF={},lastSlow=0,authBad=false,CACHE={},VIEWT={},CACHEON=location.pathname.indexOf('/ops')===0||location.pathname.indexOf('/my-leads')===0,CALL=location.pathname.indexOf('/ops')===0,CMY={lp_my_batches:1,lp_my_batch_rows:1},CTTL=60000;
 var ofetch=window.fetch.bind(window);
 function nameOf(u){var m=/\/rest\/v1\/rpc\/([\w]+)/.exec(u);if(m)return m[1];m=/\/rest\/v1\/([\w]+)/.exec(u);if(m)return 'table:'+m[1];m=/\/(auth|functions|storage)\/v1\/([\w-]+)/.exec(u);return m?m[1]+':'+m[2]:u.slice(0,60)}
 function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
@@ -58,7 +58,7 @@ window.fetch=function(input,init){
  var key=null;
  if(!read&&!isAuth)CACHE={};
  if(read&&typeof init.body!=='object'){key=method+' '+url+' '+(init.body||'');
-  var c=CACHEON&&CACHE[key];if(c&&Date.now()-c.t<CTTL){NET.push({t:Date.now(),n:name,m:method,s:c.s,ms:0,r:0,e:'',c:1});if(NET.length>80)NET.shift();return Promise.resolve(new Response(c.b,{status:c.s,headers:c.h}))}
+  var cok=CACHEON&&(CALL||CMY[name]);var c=cok&&CACHE[key];if(c&&Date.now()-c.t<CTTL){NET.push({t:Date.now(),n:name,m:method,s:c.s,ms:0,r:0,e:'',c:1});if(NET.length>80)NET.shift();return Promise.resolve(new Response(c.b,{status:c.s,headers:c.h}))}
   if(INF[key])return INF[key].then(function(r){return r.clone()})}
  var t0=performance.now(),tries=0;
  function once(){var ctl=null,tm=null,i2=init;
@@ -68,7 +68,7 @@ window.fetch=function(input,init){
    throw e})}
  var p=once().then(function(r){rec(name,method,r.status,performance.now()-t0,tries,read);
    if(r.status===401&&!isAuth){r.clone().text().then(function(tx){if(/jwt|expired|token/i.test(tx))sessionGone()}).catch(function(){})}
-   if(CACHEON&&key&&r.ok){var hh={};['content-type','content-range'].forEach(function(k){var v=r.headers.get(k);if(v)hh[k]=v});var k2=key;r.clone().text().then(function(b){if(b.length<400000)CACHE[k2]={t:Date.now(),s:r.status,h:hh,b:b}}).catch(function(){})}
+   if(CACHEON&&(CALL||CMY[name])&&key&&r.ok){var hh={};['content-type','content-range'].forEach(function(k){var v=r.headers.get(k);if(v)hh[k]=v});var k2=key;r.clone().text().then(function(b){if(b.length<(CALL?400000:3000000))CACHE[k2]={t:Date.now(),s:r.status,h:hh,b:b}}).catch(function(){})}
    return r},function(e){rec(name,method,0,performance.now()-t0,tries,read,e&&e.name==='AbortError'?'timeout':'network');throw e});
  if(key){INF[key]=p;p.then(function(){delete INF[key]},function(){delete INF[key]})}
  return key?p.then(function(r){return r.clone()}):p};

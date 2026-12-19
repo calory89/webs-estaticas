@@ -64,6 +64,8 @@ async function batches() {
   twice();
   zoneReq(b);
   if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
+  // tanda 94: warm the previous batch in idle time so switching to it opens from the 60 s copy
+  if (b.batches.length > 1 && window.lpIdle && navigator.onLine !== false && !(navigator.connection && navigator.connection.saveData)) { const nx = b.batches.find((x) => x.batch_id !== (S.batch || b.batches[0].batch_id)); if (nx) setTimeout(() => window.lpIdle(() => rpc('lp_my_batch_rows', { p_batch: nx.batch_id }).catch(() => null)), 3000); }
 }
 async function openBatch(id, q) {
   S.batch = id;
