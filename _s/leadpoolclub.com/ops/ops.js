@@ -41,8 +41,9 @@ function bars(rows, title) {
   return `<div class="card"><h2>${title}</h2>` + rows.map(([k, v]) => `<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>${String(k).replace(/[<>&]/g, '')}</span><b>${nf(v)}</b></div><div style="background:#eef3fa;border-radius:6px;height:8px"><div style="background:#2f6fd6;height:8px;border-radius:6px;width:${Math.max(1.5, (Number(v) / mx) * 100)}%"></div></div></div>`).join('') + '</div>';
 }
 async function network() {
+  const pPool = sb.rpc('lp_pool_stats').then((x) => x); // tanda 97b: in parallel with the rest
   const [b, z, funnel, stats, sgc, sgd, sgz] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_zone_stats'), rpc('lp_admin_funnel', { p_days: 30 }).catch(() => null), rpc('lp_admin_stats').catch(() => null), rpc('lp_admin_signal_counts').catch(() => null), rpc('lp_admin_signal_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_signal_zones', { p_days: 7 }).catch(() => null)]);
-  const pool = await sb.rpc('lp_pool_stats');
+  const pool = await pPool;
   const delivered = b.batches.reduce((s, x) => s + x.n, 0), used = b.batches.reduce((s, x) => s + x.used, 0);
   const zones = Object.entries((z && z.zones) || {}).sort((a, b) => b[1] - a[1]);
   const CN = ES

@@ -220,6 +220,8 @@ const TPL = {
   ],
 };
 async function send() {
+  // tanda 98: start the template studio and its leads together with the batch list
+  const pStudio = import('/my-leads/studio.js?v=4'); try { const fb = localStorage.getItem('lpx-firstb'); if (fb) rpc('lp_my_batch_rows', { p_batch: fb }).catch(() => null); } catch (e) { /* ignore */ }
   const [b, hook] = await Promise.all([rpc('lp_my_batches'), rpc('lp_my_hook').catch(() => null)]);
   body.innerHTML = `<p class="lpx-sum">${t('How to write to your leads: what works, how to connect Brevo, and templates in each buyer\'s language with their own unsubscribe link.', 'Cómo escribir a tus leads: lo que funciona, cómo conectar Brevo y plantillas en el idioma de cada comprador con su propio enlace de baja.')}</p><div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
      <li>${t('Email first, never a cold WhatsApp. Offer WhatsApp or a call inside the email.', 'Primero email, nunca un WhatsApp en frío. Ofrece WhatsApp o llamada dentro del email.')}</li>
@@ -232,7 +234,7 @@ async function send() {
      ${hook ? `<p><code>${esc(hook)}</code></p><button class="btn sm" data-copy="${esc(hook)}">${t('Copy URL', 'Copiar URL')}</button>` : `<p class="mut">${t('Only the company owner or admin sees this URL.', 'Solo el dueño o admin de la empresa ve esta URL.')}</p>`}
      <p class="mut" style="margin-top:10px">${t('Without Brevo: in the CSV each lead has its own links (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + your URL). Use them as merge fields in any tool.', 'Sin Brevo: en el CSV cada lead lleva sus enlaces (unsubscribe_url, interested_url, survey_url, open_pixel, click_prefix + tu URL). Úsalos como campos en cualquier herramienta.')}</p></div>
    <div id="studio"></div>`;
-  const { studio } = await import('/my-leads/studio.js?v=4');
+  const { studio } = await pStudio;
   await studio($('#studio'), (b.batches[0] || {}).batch_id);
 }
 
