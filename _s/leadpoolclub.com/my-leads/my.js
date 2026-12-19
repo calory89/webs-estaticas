@@ -454,7 +454,7 @@ window.addEventListener('lp:wake', (e) => { if (e.detail && e.detail.ms > 5 * 60
 window.addEventListener('lp:online', () => silentRefresh(true));
 // tanda 101: the template studio also feeds the suggested template in the lead card, so load it in idle time after the first view
 let STP = null;
-window.lpLoadTpl = () => (STP = STP || import('/my-leads/studio.js?v=4').catch((e) => { STP = null; throw e; }));
+window.lpLoadTpl = () => (STP = STP || import('/my-leads/studio.js?v=5').catch((e) => { STP = null; throw e; }));
 setTimeout(() => (window.lpIdle || setTimeout)(() => window.lpLoadTpl().catch(() => null)), 2500);
 function show() { guard(VIEWS[S.tab]); }
 (async () => {
