@@ -290,6 +290,7 @@ function thresholds(st) { let v = {}; try { v = JSON.parse(st.alert_limits || '{
 function overLimit(x, th) { const d = Number(x.delivered_14d || 0); if (!d) return false; return x.bounces / d * 100 > th.b || x.complaints / d * 100 > th.c || x.unsubs / d * 100 > th.u; }
 
 async function settings() {
+  const pAu = rpc('lp_admin_audit_list', { p_limit: 300 }).catch(() => null); // tanda 102: history of setting changes
   const b = await rpc('lp_admin_batches');
   const keys = ['initial_batch', 'max_sends_per_lead_30d', 'rest_days_no_response', 'zone_week_cap', 'min_usage_before_next_batch', 'min_days_between_batches', 'top_reserved_score'];
   const LAB = ES ? {
@@ -313,6 +314,8 @@ async function settings() {
   };
   body.insertAdjacentHTML('beforeend', `<div class="card"><h2>${t('System health', 'Estado del sistema')}</h2><p class="mut">${t('Self-test of the API, request times, errors on this device, table sizes and settings backup. Shortcut: Ctrl+Shift+D.', 'Autoprueba de la API, tiempos de respuesta, errores en este dispositivo, tamaño de las tablas y copia de ajustes. Atajo: Ctrl+Shift+D.')}</p><p class="row"><button class="btn" type="button" id="sdiag">${t('Open diagnostics', 'Abrir diagnóstico')}</button></p></div>`);
   const sd = $('#sdiag'); if (sd) sd.onclick = () => window.LPT && window.LPT.open();
+  const au = ((await pAu) || []).filter((x) => /setting/i.test(x.action || '')).slice(0, 30);
+  body.insertAdjacentHTML('beforeend', `<div class="card"><h2>${t('Recent setting changes', 'Últimos cambios de ajustes')}</h2><p class="mut">${t('Every change made from this page, with who and when. Taken from the admin log, which cannot be edited.', 'Cada cambio hecho desde esta página, con quién y cuándo. Sale del registro de admins, que no se puede editar.')}</p>${au.length ? table(au.map((x) => ({ [t('When', 'Cuándo')]: x.at, [t('Admin', 'Admin')]: x.by_email || '-', [t('Setting', 'Ajuste')]: x.target || '-', [t('New value', 'Valor nuevo')]: x.detail && typeof x.detail === 'object' ? (x.detail.value !== undefined ? x.detail.value : JSON.stringify(x.detail)) : (x.detail || '-') }))) : `<p class="mut">${t('No setting changes logged yet.', 'Aún no hay cambios de ajustes registrados.')}</p>`}</div>`);
 }
 
 // tanda 20 (14-dic-2026): Today view with what is urgent, week against week, saturation per lead and a batch simulator (read only).
