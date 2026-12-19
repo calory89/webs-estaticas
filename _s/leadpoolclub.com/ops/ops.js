@@ -62,10 +62,12 @@ async function network() {
 }
 
 async function companies() {
+  // tanda 97: start the later reads together with the first ones
+  const pSR = Promise.all([rpc('lp_admin_stuck_all', { p_days: 14 }).catch(() => []), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => [])]), pTM = rpc('lp_admin_teams_all').catch(() => []);
   const [b, NOTES, AL, ACTV, PEND, ZR] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => []), rpc('lp_admin_org_activity', { p_days: 30 }).catch(() => ({})), rpc('lp_admin_pending_orgs').catch(() => []), rpc('lp_admin_zone_requests').catch(() => [])]);
   rpc('lp_admin_avoid_counts').then((x) => { S.avoid = x || {}; }).catch(() => { S.avoid = {}; });
-  const [STK, RXA] = await Promise.all([rpc('lp_admin_stuck_all', { p_days: 14 }).catch(() => []), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => [])]);
-  const TMS = await rpc('lp_admin_teams_all').catch(() => []); const tmn = {}; (TMS || []).forEach((x) => { tmn[x.org] = x.members; });
+  const [STK, RXA] = await pSR;
+  const TMS = await pTM; const tmn = {}; (TMS || []).forEach((x) => { tmn[x.org] = x.members; });
   const stk = {}, wait = {}; (STK || []).forEach((x) => { stk[x.org] = x.stuck; }); (RXA || []).forEach((x) => { wait[x.org] = x.hot - x.reacted; });
   rpc('lp_admin_stale_by_org', { p_days: 14 }).then((x) => { S.stale = {}; (x || []).forEach((r) => { S.stale[r.org_id] = r; }); }).catch(() => { S.stale = {}; });
   S.b = b; S.notes = NOTES || {}; S.al = AL || []; S.act = ACTV || {};
@@ -314,14 +316,19 @@ async function settings() {
 
 // tanda 20 (14-dic-2026): Today view with what is urgent, week against week, saturation per lead and a batch simulator (read only).
 async function today() {
-  const [b, f7, f14, z, sat, q, al] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
+  // tanda 97: every read starts at once (was 7 round trips in a row)
+  const dom = new Date().getUTCDate();
+  const P1 = Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
     rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
-  const fr = await rpc('lp_admin_freshness').catch(() => null);
-  const exh = await rpc('lp_admin_exports', { p_days: 2 }).catch(() => null);
-  const zrn = ((await rpc('lp_admin_zone_requests').catch(() => [])) || []).filter((r) => r.status === 'new').length;
-  const dq = await rpc('lp_admin_data_quality').catch(() => null);
-  const dom = new Date().getUTCDate(), fm = await rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
-  const [gw, sv, wd, stl, ad, co, rk, mc, rx, au, tms, mac, mdl] = await Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null), rpc('lp_admin_weekly_deliveries', { p_weeks: 12 }).catch(() => []), rpc('lp_admin_stale_by_org', { p_days: 14 }).catch(() => null), rpc('lp_admin_activity_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_call_outcomes', { p_days: 14 }).catch(() => null), rpc('lp_admin_calls_rank', { p_days: 7 }).catch(() => null), rpc('lp_admin_msg_counts', { p_days: 14 }).catch(() => null), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => null), rpc('lp_admin_audit_list', { p_limit: 10 }).catch(() => null), rpc('lp_admin_teams_all').catch(() => null), rpc('lp_admin_member_activity', { p_days: 7 }).catch(() => null), rpc('lp_admin_member_daily', { p_days: 14 }).catch(() => null)]);
+  const pFr = rpc('lp_admin_freshness').catch(() => null), pEx = rpc('lp_admin_exports', { p_days: 2 }).catch(() => null), pZr = rpc('lp_admin_zone_requests').catch(() => []), pDq = rpc('lp_admin_data_quality').catch(() => null), pFm = rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
+  const P2 = Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null), rpc('lp_admin_weekly_deliveries', { p_weeks: 12 }).catch(() => []), rpc('lp_admin_stale_by_org', { p_days: 14 }).catch(() => null), rpc('lp_admin_activity_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_call_outcomes', { p_days: 14 }).catch(() => null), rpc('lp_admin_calls_rank', { p_days: 7 }).catch(() => null), rpc('lp_admin_msg_counts', { p_days: 14 }).catch(() => null), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => null), rpc('lp_admin_audit_list', { p_limit: 10 }).catch(() => null), rpc('lp_admin_teams_all').catch(() => null), rpc('lp_admin_member_activity', { p_days: 7 }).catch(() => null), rpc('lp_admin_member_daily', { p_days: 14 }).catch(() => null)]);
+  const [b, f7, f14, z, sat, q, al] = await P1;
+  const fr = await pFr;
+  const exh = await pEx;
+  const zrn = ((await pZr) || []).filter((r) => r.status === 'new').length;
+  const dq = await pDq;
+  const fm = await pFm;
+  const [gw, sv, wd, stl, ad, co, rk, mc, rx, au, tms, mac, mdl] = await P2;
   const orgs = b.orgs || [], st = b.settings || {}, zones = (z && z.zones) || {};
   const pend = orgs.filter((o) => /^(pending|review|new|waiting)$/i.test(o.status || ''));
   const idle = orgs.filter((o) => o.perf && o.perf.delivered > 0 && o.perf.used / o.perf.delivered < 0.1);

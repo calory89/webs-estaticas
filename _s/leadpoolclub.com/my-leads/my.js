@@ -36,6 +36,8 @@ async function guard(fn) {
 
 async function batches() {
   let b;
+  // tanda 97: ask for the rows of the batch that will open (same request as openBatch, so it is shared)
+  try { const lb = S.batch || localStorage.getItem('lpx-firstb'); if (lb && lb !== 'all') rpc('lp_my_batch_rows', { p_batch: lb }).catch(() => null); } catch (e) { /* ignore */ }
   try { b = await rpc('lp_my_batches'); } catch (err) { const off = offGet(); if (off && !navigator.onLine) { body.innerHTML = `<div id="rows"></div>`; return openBatch(off.id); } throw err; }
   const p = b.perf || {}, nx = b.next || {};
   const nextTxt = !b.batches.length ? t('Your first batch is being prepared after approval.', 'Tu primera tanda se prepara tras la aprobación.')
@@ -65,6 +67,7 @@ async function batches() {
   week();
   twice();
   zoneReq(b);
+  try { if (b.batches.length) localStorage.setItem('lpx-firstb', String(b.batches[0].batch_id)); } catch (e) { /* ignore */ }
   if (b.batches.length) openBatch(S.batch || b.batches[0].batch_id);
   // tanda 94: warm the previous batch in idle time so switching to it opens from the 60 s copy
   if (b.batches.length > 1 && window.lpIdle && navigator.onLine !== false && !(navigator.connection && navigator.connection.saveData)) { const nx = b.batches.find((x) => x.batch_id !== (S.batch || b.batches[0].batch_id)); if (nx) setTimeout(() => window.lpIdle(() => rpc('lp_my_batch_rows', { p_batch: nx.batch_id }).catch(() => null)), 3000); }
@@ -217,8 +220,7 @@ const TPL = {
   ],
 };
 async function send() {
-  const b = await rpc('lp_my_batches');
-  const hook = await rpc('lp_my_hook').catch(() => null);
+  const [b, hook] = await Promise.all([rpc('lp_my_batches'), rpc('lp_my_hook').catch(() => null)]);
   body.innerHTML = `<p class="lpx-sum">${t('How to write to your leads: what works, how to connect Brevo, and templates in each buyer\'s language with their own unsubscribe link.', 'Cómo escribir a tus leads: lo que funciona, cómo conectar Brevo y plantillas en el idioma de cada comprador con su propio enlace de baja.')}</p><div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
      <li>${t('Email first, never a cold WhatsApp. Offer WhatsApp or a call inside the email.', 'Primero email, nunca un WhatsApp en frío. Ofrece WhatsApp o llamada dentro del email.')}</li>
      <li>${t('Two differences of your project and two ways to act: book a call or visit in person.', 'Dos diferencias de tu proyecto y dos formas de actuar: reservar llamada o visitar en persona.')}</li>
@@ -266,6 +268,7 @@ async function myWeek() {
     $('#mwt').onclick = (e) => { const a = e.target.closest('[data-ol]'); if (!a) return; e.preventDefault(); if (window.lpOpenLead) window.lpOpenLead(a.dataset.ol); }; }
 }
 async function data() {
+  const pEx = rpc('lp_my_exports').catch(() => []); // tanda 97: in parallel with the list
   const sup = await rpc('lp_my_suppressions'); setTimeout(myWeek, 0);
   body.innerHTML = `<p class="lpx-sum">${t('People you must never email, and how to keep your own leads out of the network commission.', 'Personas a las que nunca debes escribir y cómo dejar tus propios leads fuera de la comisión de la red.')}</p><div class="card"><h2>${t('People you must not email', 'Personas a las que no debes escribir')} (${nf(sup.length)})</h2>
     <p class="mut">${t('Unsubscribed or bounced leads of your batches, from any company in the network. Import this list into your Brevo / Mailchimp as blocked contacts.', 'Leads de tus tandas que se dieron de baja o rebotaron, en cualquier empresa de la red. Importa esta lista en tu Brevo / Mailchimp como contactos bloqueados.')}</p>
@@ -274,7 +277,7 @@ async function data() {
     <p>${t('Before your first batch, upload your existing leads to the private vault. They are encrypted on your computer; we never see them. Any lead that was already yours is excluded from commission.', 'Antes de tu primera tanda, sube tus leads actuales a la caja fuerte privada. Se cifran en tu ordenador; nunca los vemos. Cualquier lead que ya fuera tuyo queda fuera de la comisión.')}</p>
     <a class="btn blue" href="/vault/">${t('Open the private vault', 'Abrir la caja fuerte privada')}</a></div>`;
   $('#dl').onclick = () => { csv(sup, 'leadpool-do-not-email.csv'); if (window.lpLogExport) window.lpLogExport('do-not-email', sup.length, 'csv'); };
-  const ex = await rpc('lp_my_exports').catch(() => []);
+  const ex = await pEx;
   if (ex && ex.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Downloads by your team', 'Descargas de tu equipo')}</h2><p class="mut">${t('Who downloaded leads and when. Lists stay inside your company.', 'Quién descargó leads y cuándo. Las listas se quedan dentro de tu empresa.')}</p>${table(ex.map((x) => ({ at: x.at, by: x.by || '-', what: x.what, rows: x.rows, fmt: x.fmt })), ['at', 'by', 'what', 'rows', 'fmt'], { at: (v) => new Date(v).toLocaleString() })}`; body.appendChild(c); }
 }
 
