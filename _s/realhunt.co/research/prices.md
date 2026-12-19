@@ -2,7 +2,7 @@
 
 Among the 27 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€262/m²), Bolivia (€314/m²), Japan (€340/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Finland (€49,000) and South Africa (€53,008).
 
-Medians of 2,227 listings in 45 countries, each checked by a person, on 19 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 2,228 listings in 45 countries, each checked by a person, on 19 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
 Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
@@ -46,7 +46,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | United Kingdom | 19 | €95,449 | €1,150 | 19 | 85 m² | €60,910 | €198,400 | 9 | 84 |
 | Portugal | 48 | €140,000 | €1,221 | 48 | 123 m² | €41,000 | €230,000 | 29 | 83 |
 | Spain | 177 | €125,000 | €1,225 | 174 | 100 m² | €39,000 | €348,000 | 45 | 84 |
-| United States | 186 | €163,100 | €1,324 | 186 | 151 m² | €30,090 | €1,007,610 | 32 | 87 |
+| United States | 187 | €160,836 | €1,309 | 187 | 151 m² | €30,090 | €1,007,610 | 32 | 87 |
 | Mexico | 12 | €98,621 | €1,354 | 12 | 78 m² | €50,575 | €216,600 | 5 | 86 |
 | Greece | 96 | €145,000 | €1,400 | 95 | 100 m² | €50,000 | €230,000 | 38 | 86 |
 | Czech Republic (small sample) | 3 | €159,600 | €1,464 | 3 | 109 m² | €130,900 | €179,700 | 3 | 84 |
@@ -58,7 +58,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,227 chosen listings (56% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,228 chosen listings (56% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

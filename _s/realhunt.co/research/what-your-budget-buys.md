@@ -2,7 +2,7 @@
 
 Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 270 m²), Uruguay (median 213 m²), Japan (median 211 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 17 countries, most of them in Denmark (71), Sweden (37), Italy (32).
 
-From 2,227 listings checked by a person, 19 December 2026. A home counts in one price band only.
+From 2,228 listings checked by a person, 19 December 2026. A home counts in one price band only.
 
 Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
@@ -96,7 +96,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Italy | 51 | 104 m² | €1,353 | 2 | [Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany](https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k), €105,000, score 89 |
 | Portugal | 32 | 120 m² | €1,286 | 3 | [In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k), €112,500, score 93 |
 | Sweden | 26 | 159 m² | €752 | 4 | [1904 two-apartment house on 15,700 m² with the Svenstaån river running through, in Svenstavik](https://realhunt.co/deal/se-svenstavik-house-133k-8426), €132,943, score 86 |
-| United States | 24 | 133 m² | €1,261 | 3 | [Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), €150,535, score 95 |
+| United States | 25 | 133 m² | €1,196 | 3 | [Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), €150,535, score 95 |
 | Canada | 20 | 153 m² | €992 | 3 | [4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k), €185,115, score 91 |
 | South Africa | 12 | 288 m² | €483 | 3 | [5-bedroom house with garden and pool in Brakpan, Gauteng](https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k), €142,166, score 91 |
 | Brazil | 8 | 166 m² | €1,504 | 3 | [Country house with panoramic views and pool in Itatiba, São Paulo State](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k), €100,733, score 94 |
@@ -132,7 +132,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,227 chosen listings (56% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,228 chosen listings (56% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

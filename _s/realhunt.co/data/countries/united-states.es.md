@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 19 de diciembre de 2026, RealHunt publica 186 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 186 casas es de 163.100 € (1.324 € por m², calculado con las 186 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 19 de diciembre de 2026, RealHunt publica 187 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 187 casas es de 160.836 € (1.309 € por m², calculado con las 187 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 19 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 186 |
-| Precio de salida mediano | 163.100 € |
-| Precio mediano por m² | 1.324 € (186 casas de superficie conocida) |
+| Casas en RealHunt | 187 |
+| Precio de salida mediano | 160.836 € |
+| Precio mediano por m² | 1.309 € (187 casas de superficie conocida) |
 | Superficie mediana | 151 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
 | Nota RealHunt mediana (de 70 a 98) | 87 |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 186 casas, de mejor a peor nota
+## Las 187 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -641,6 +641,14 @@ https://realhunt.co/es/deal/us-elmira-house-83k-pcjr
 Construida en 2008: cabaña de dos dormitorios y unos 104 m² con paredes de pino, salón-comedor abierto y cocina equipada, en terreno abierto a minutos del río North Fork, Bryant Creek y el bosque nacional Mark Twain. Para vivir todo el año o para escapadas. Unos 84.500 €.
 
 https://realhunt.co/es/deal/us-dora-84k-329130
+
+### Casa de campo recién reformada de tres dormitorios con porche y terraza trasera en Alexandria
+
+125.653 € · Alexandria, Louisiana · 185 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-19
+
+Una casa de campo encantadora de aproximadamente 185 m² en Myrtle Street en el centro de Alexandria, Luisiana, en una parcela de aproximadamente 770 m². Paredes blancas recién pintadas, suelos de madera pulida, comedor independiente y cocina luminosa con armarios blancos, barra desayunadora y estufa de gas; el baño tiene una bañera con patas. Un porche frontal cubierto bajo un gran roble y una terraza trasera sobre un amplio jardín. Se pide aproximadamente 125.650 €, aproximadamente 680 €/m².
+
+https://realhunt.co/es/deal/us-alexandria-cottage-126k-s9iz
 
 ### Casa de 1913 de cuatro dormitorios con carpintería original, balcón y gran porche cerca de Millikin University
 

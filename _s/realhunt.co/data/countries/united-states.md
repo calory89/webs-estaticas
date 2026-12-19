@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 19 December 2026, RealHunt lists 186 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 186 homes is €163,100 (€1,324 per m², from the 186 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 19 December 2026, RealHunt lists 187 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 187 homes is €160,836 (€1,309 per m², from the 187 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 19 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 186 |
-| Median asking price | €163,100 |
-| Median price per m² | €1,324 (186 homes with a known size) |
+| Homes on RealHunt | 187 |
+| Median asking price | €160,836 |
+| Median price per m² | €1,309 (187 homes with a known size) |
 | Median size | 151 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
 | Median RealHunt score (70 to 98) | 87 |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 186 homes, best score first
+## The 187 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -641,6 +641,14 @@ https://realhunt.co/deal/us-elmira-house-83k-pcjr
 Built in 2008: a two-bedroom cabin of about 104 m² with knotty-pine walls, an open living and dining room and a fitted kitchen, on open land minutes from the North Fork of the White River, Bryant Creek and the Mark Twain National Forest. Full-time home or weekend retreat.
 
 https://realhunt.co/deal/us-dora-84k-329130
+
+### Freshly styled three-bedroom cottage with porch and back deck in Alexandria
+
+€125,653 · Alexandria, Louisiana · 185 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-19
+
+A charming three-bedroom cottage of about 185 m² on Myrtle Street in central Alexandria, Louisiana, on a plot of about 770 m². Fresh white walls, polished wood floors, a separate dining room and a bright kitchen with white cabinets, a breakfast bar and a gas stove; the bathroom has a clawfoot tub. A covered front porch under a big oak and a back deck over a large lawn. Asking about €125,650, about €680/m².
+
+https://realhunt.co/deal/us-alexandria-cottage-126k-s9iz
 
 ### Four-bedroom 1913 house with original woodwork, a balcony and a big porch near Millikin University
 

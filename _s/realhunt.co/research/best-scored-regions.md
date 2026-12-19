@@ -1,6 +1,6 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 95 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Louisiana, United States (92, median price €45,366).
+Among the 95 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Louisiana, United States (92, median price €46,292).
 
 The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 19 December 2026.
 
@@ -12,7 +12,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | --- | --- | --- | --- | --- | --- | --- |
 | Hjørring | Denmark | 5 | 94 | 95 | €33,499 | €256 |
 | Løkken | Denmark | 5 | 93 | 94 | €46,917 | €279 |
-| Louisiana | United States | 9 | 92 | 94 | €45,366 | €234 |
+| Louisiana | United States | 10 | 92 | 94 | €46,292 | €244 |
 | Fjerritslev | Denmark | 7 | 92 | 95 | €36,863 | €210 |
 | Santa Cruz de la Sierra | Bolivia | 7 | 92 | 94 | €69,086 | €418 |
 | Tjele | Denmark | 5 | 92 | 93 | €50,268 | €270 |
@@ -111,7 +111,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,227 chosen listings (56% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,228 chosen listings (56% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

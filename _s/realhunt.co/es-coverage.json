@@ -1,8 +1,8 @@
 {
  "noindex_copies": 13,
  "written_by_hand": {
-  "pages": 2343,
-  "words": 4086391,
+  "pages": 2344,
+  "words": 4089368,
   "english": 33,
   "failed": [
    {
@@ -259,35 +259,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2059,
+ "twins": 2062,
  "groups": {
   "homes": {
-   "pages": 2227,
-   "twins": 2227,
+   "pages": 2228,
+   "twins": 2228,
    "words": 0,
    "english": 0,
-   "by_hand": 2227,
+   "by_hand": 2228,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1413,
-   "twins": 1413,
-   "words": 1286531,
+   "pages": 1416,
+   "twins": 1416,
+   "words": 1288996,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3773,
+   "words": 3770,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.85
+   "spanish_pct": 85.84
   },
   "content": {
    "pages": 688,
    "twins": 686,
-   "words": 573913,
+   "words": 573907,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.98

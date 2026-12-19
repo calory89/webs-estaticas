@@ -2,7 +2,7 @@
 
 Entre los 27 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Sudáfrica (262 €/m²), Bolivia (314 €/m²) y Japón (340 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Finlandia (49.000 €) y Sudáfrica (53.008 €).
 
-Medianas de 2.227 anuncios en 45 países, revisados uno a uno por una persona, a 19 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 2.228 anuncios en 45 países, revisados uno a uno por una persona, a 19 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
 Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
@@ -46,7 +46,7 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Reino Unido | 19 | 95.449 € | 1.150 € | 19 | 85 m² | 60.910 € | 198.400 € | 9 | 84 |
 | Portugal | 48 | 140.000 € | 1.221 € | 48 | 123 m² | 41.000 € | 230.000 € | 29 | 83 |
 | España | 177 | 125.000 € | 1.225 € | 174 | 100 m² | 39.000 € | 348.000 € | 45 | 84 |
-| Estados Unidos | 186 | 163.100 € | 1.324 € | 186 | 151 m² | 30.090 € | 1.007.610 € | 32 | 87 |
+| Estados Unidos | 187 | 160.836 € | 1.309 € | 187 | 151 m² | 30.090 € | 1.007.610 € | 32 | 87 |
 | México | 12 | 98.621 € | 1.354 € | 12 | 78 m² | 50.575 € | 216.600 € | 5 | 86 |
 | Grecia | 96 | 145.000 € | 1.400 € | 95 | 100 m² | 50.000 € | 230.000 € | 38 | 86 |
 | República Checa (muestra pequeña) | 3 | 159.600 € | 1.464 € | 3 | 109 m² | 130.900 € | 179.700 € | 3 | 84 |
@@ -58,7 +58,7 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.227 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.228 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 - Los países con menos de 10 casas aparecen marcados como muestra pequeña; con menos de 3 no se publican.

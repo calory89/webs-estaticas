@@ -8,13 +8,13 @@ Cifras actualizadas el 19 de diciembre de 2026 · Contacto de prensa: carlos@equ
 
 ### RealHunt en cifras
 
-- 2.227casas en venta en la web
+- 2.228casas en venta en la web
 - 45países con al menos 3 casas
 - 93.200 €precio de salida mediano
 - 7.400 €la casa más barata hoy
 - 56%de las casas cuesta 100.000 € o menos
 - 70–98rango de notas hoy (escala de 70 a 98)
-- 1.711casas añadidas en los últimos 30 días
+- 1.712casas añadidas en los últimos 30 días
 - 77portales y agencias de los que salen las casas
 - 308respuestas a «¿puedo comprar allí?» (14 nacionalidades, 22 países)
 
@@ -30,11 +30,11 @@ Calculadas con las casas de la web cada vez que se actualiza. Precios de salida 
 - [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 294 casas de 50.000 € o menos; la mayoría en Dinamarca (71).
 - [Cuántos años de sueldo neto medio cuesta una casa barata, país por país (2026)](https://realhunt.co/es/research/years-of-salary). 1,5 años de sueldo neto en Alemania, 8 en los Países Bajos.
 - [Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026)](https://realhunt.co/es/research/flood-indicator). El 9 % de 583 casas está marcado como medio o alto; 13, como alto.
-- [Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)](https://realhunt.co/es/research/price-by-airport-distance). 857 €/m² a menos de 30 km de un aeropuerto, 746 €/m² entre 30 y 60 km.
+- [Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)](https://realhunt.co/es/research/price-by-airport-distance). 854 €/m² a menos de 30 km de un aeropuerto, 746 €/m² entre 30 y 60 km.
 - [Precio por m² de la obra nueva en Bali, Phuket, Koh Samui, Tulum y Batumi (2026)](https://realhunt.co/es/research/new-build-prices). De 1.366 €/m² en Batumi a 3.661 €/m² en Phuket.
 - [Las casas más baratas por metro cuadrado de Europa (2026)](https://realhunt.co/es/research/cheapest-per-sqm-europe). La más baja de Europa: 89 €/m² en Uglen, Lovech; mediana más baja: Letonia, 301 €/m².
 - [Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026)](https://realhunt.co/es/research/sea-homes-under-100000). 102 casas junto al mar de 100.000 € o menos; la mayoría en Dinamarca (18).
-- [Casas nuevas en RealHunt en diciembre de 2026, por país](https://realhunt.co/es/research/new-homes-this-month). 967 casas añadidas en diciembre de 2026; la mayoría en Dinamarca (258).
+- [Casas nuevas en RealHunt en diciembre de 2026, por país](https://realhunt.co/es/research/new-homes-this-month). 968 casas añadidas en diciembre de 2026; la mayoría en Dinamarca (258).
 
 Cada página tiene su gráfico, tabla, CSV, método y una cita lista para copiar. ¿Necesitas otro corte (un país, un tramo de precio, un mes)? Pídelo en carlos@equinoxinvestmentgroup.com.
 

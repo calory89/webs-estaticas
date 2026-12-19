@@ -5,47 +5,46 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 31,
-    "gfeature": 38,
-    "ccyBand": 15,
+    "country": 30,
+    "ccyBand": 16,
+    "gfeature": 30,
     "gband": 5,
-    "band": 74,
-    "feature": 223,
-    "setting": 25,
-    "beds": 35,
-    "area": 14,
-    "combo": 49,
-    "near": 11,
-    "ptype": 14,
-    "regionBand": 58,
-    "region": 46,
+    "band": 73,
+    "feature": 227,
+    "setting": 24,
+    "beds": 34,
+    "area": 15,
+    "combo": 51,
+    "near": 13,
+    "ptype": 13,
+    "regionBand": 59,
+    "region": 48,
     "town": 2
    },
    "by_country": {
-    "denmark": 56,
-    "france": 53,
+    "denmark": 59,
+    "france": 55,
     "sweden": 51,
-    "united-states": 47,
     "spain": 71,
-    "italy": 52,
-    "greece": 40,
+    "italy": 53,
+    "greece": 41,
     "poland": 26,
     "south-africa": 29,
-    "japan": 29,
-    "canada": 28,
-    "portugal": 21,
-    "brazil": 10,
+    "japan": 31,
+    "canada": 31,
+    "portugal": 22,
+    "brazil": 12,
     "germany": 5,
     "netherlands": 4,
-    "united-kingdom": 11,
+    "united-kingdom": 12,
     "estonia": 9,
     "panama": 10,
     "uruguay": 5,
     "bulgaria": 5,
-    "slovenia": 7,
-    "finland": 1,
+    "slovenia": 9,
+    "finland": 2,
     "switzerland": 2,
-    "colombia": 1,
+    "colombia": 3,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
@@ -53,12 +52,73 @@
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 60
+    "all countries": 54,
+    "united-states": 32
    },
-   "homes": 2093,
+   "homes": 2094,
    "homes_with_title": 2093,
-   "not_published": 663,
+   "not_published": 665,
    "not_published_sample": [
+    {
+     "path": "/homes/united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-300000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/louisiana",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/cabins-and-cottages-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -238,66 +298,6 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-300000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/3-bedroom",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
-     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -305,24 +305,23 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 31,
+    "country": 30,
     "ccyBand": 16,
     "gband": 5,
-    "band": 80,
-    "setting": 25,
-    "beds": 37,
+    "band": 77,
+    "setting": 24,
+    "beds": 36,
     "area": 15,
-    "ptype": 14,
-    "regionBand": 63,
-    "region": 52,
+    "ptype": 13,
+    "regionBand": 69,
+    "region": 53,
     "town": 2
    },
    "by_country": {
     "denmark": 35,
     "france": 32,
-    "sweden": 31,
-    "united-states": 24,
-    "spain": 44,
+    "sweden": 37,
+    "spain": 45,
     "italy": 28,
     "greece": 17,
     "poland": 12,
@@ -333,7 +332,7 @@
     "brazil": 7,
     "germany": 4,
     "netherlands": 3,
-    "united-kingdom": 7,
+    "united-kingdom": 8,
     "estonia": 5,
     "panama": 5,
     "uruguay": 3,
@@ -349,12 +348,45 @@
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 8
+    "all countries": 8,
+    "united-states": 16
    },
-   "homes": 2093,
+   "homes": 2094,
    "homes_with_title": 2093,
    "not_published": 424,
    "not_published_sample": [
+    {
+     "path": "/homes/united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-300000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/louisiana",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -562,38 +594,6 @@
     {
      "path": "/homes/serbia/in-town",
      "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-serbia",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/nicaragua",
-     "why": "buying rules of nicaragua not translated"
-    },
-    {
-     "path": "/homes/nicaragua/under-150000",
-     "why": "buying rules of nicaragua not translated"
-    },
-    {
-     "path": "/homes/chile",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-80000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-100000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/chile/under-150000",
-     "why": "buying rules of chile not translated"
-    },
-    {
-     "path": "/homes/belgium",
-     "why": "buying rules of belgium not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -601,39 +601,338 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 31,
-    "gfeature": 38,
-    "ccyBand": 15,
+    "country": 30,
+    "ccyBand": 16,
+    "gfeature": 30,
     "gband": 5,
-    "band": 74,
-    "feature": 223,
-    "setting": 25,
-    "beds": 35,
+    "band": 73,
+    "feature": 227,
+    "setting": 24,
+    "beds": 34,
+    "area": 15,
+    "combo": 51,
+    "near": 13,
+    "ptype": 13,
+    "regionBand": 59,
+    "region": 48,
+    "town": 2
+   },
+   "by_country": {
+    "denmark": 59,
+    "france": 55,
+    "sweden": 51,
+    "spain": 71,
+    "italy": 53,
+    "greece": 41,
+    "poland": 26,
+    "south-africa": 29,
+    "japan": 31,
+    "canada": 31,
+    "portugal": 22,
+    "brazil": 12,
+    "germany": 5,
+    "netherlands": 4,
+    "united-kingdom": 12,
+    "estonia": 9,
+    "panama": 10,
+    "uruguay": 5,
+    "bulgaria": 5,
+    "slovenia": 9,
+    "finland": 2,
+    "switzerland": 2,
+    "colombia": 3,
+    "romania": 1,
+    "mexico": 1,
+    "dominican-republic": 1,
+    "thailand": 1,
+    "cyprus": 1,
+    "ireland": 1,
+    "czech-republic": 1,
+    "all countries": 54,
+    "united-states": 32
+   },
+   "homes": 2094,
+   "homes_with_title": 2093,
+   "not_published": 665,
+   "not_published_sample": [
+    {
+     "path": "/homes/united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-300000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/louisiana",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/cabins-and-cottages-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/homes/latvia/under-80000",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/homes/latvia/under-150000",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/homes/latvia/village-houses",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-sauna-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-land-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-latvia",
+     "why": "buying rules of latvia not translated"
+    },
+    {
+     "path": "/homes/bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-50000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-80000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/under-60000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/in-town",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/santa-cruz",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/3-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/4-bedroom",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/santa-cruz/under-50000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garage-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-500-per-sqm-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/over-100-sqm-under-50000-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/score-90-plus-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/homes/tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/under-80000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/under-100000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/under-150000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/under-200000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/by-the-sea",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/village-houses",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/nabeul",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/houses",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/3-bedroom",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/midoun",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-150000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/djerba/under-200000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/homes/tunisia/nabeul/under-100000",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/turnkey-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    }
+   ],
+   "sitemap": "sitemap-fr.xml"
+  },
+  "nl": {
+   "pages": 621,
+   "by_kind": {
+    "country": 30,
+    "ccyBand": 15,
+    "gfeature": 30,
+    "gband": 5,
+    "band": 71,
+    "feature": 219,
+    "setting": 24,
+    "beds": 34,
     "area": 14,
     "combo": 49,
     "near": 11,
-    "ptype": 14,
+    "ptype": 13,
     "regionBand": 58,
-    "region": 46,
+    "region": 45,
     "town": 2
    },
    "by_country": {
     "denmark": 56,
-    "france": 53,
+    "france": 54,
     "sweden": 51,
-    "united-states": 47,
     "spain": 71,
     "italy": 52,
     "greece": 40,
     "poland": 26,
     "south-africa": 29,
-    "japan": 29,
+    "japan": 30,
     "canada": 28,
     "portugal": 21,
     "brazil": 10,
     "germany": 5,
     "netherlands": 4,
-    "united-kingdom": 11,
+    "united-kingdom": 12,
     "estonia": 9,
     "panama": 10,
     "uruguay": 5,
@@ -649,12 +948,73 @@
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 60
+    "all countries": 52,
+    "united-states": 32
    },
-   "homes": 2093,
+   "homes": 2094,
    "homes_with_title": 2093,
-   "not_published": 663,
+   "not_published": 685,
    "not_published_sample": [
+    {
+     "path": "/homes/united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-300000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/louisiana",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/cabins-and-cottages-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -834,366 +1194,6 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-300000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/3-bedroom",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
-     "why": "buying rules of senegal not translated"
-    }
-   ],
-   "sitemap": "sitemap-fr.xml"
-  },
-  "nl": {
-   "pages": 621,
-   "by_kind": {
-    "country": 31,
-    "gfeature": 38,
-    "ccyBand": 15,
-    "gband": 5,
-    "band": 72,
-    "feature": 221,
-    "setting": 24,
-    "beds": 33,
-    "area": 14,
-    "combo": 48,
-    "near": 10,
-    "ptype": 13,
-    "regionBand": 55,
-    "region": 39,
-    "town": 2
-   },
-   "by_country": {
-    "denmark": 56,
-    "france": 52,
-    "sweden": 50,
-    "united-states": 45,
-    "spain": 67,
-    "italy": 51,
-    "greece": 38,
-    "poland": 26,
-    "south-africa": 28,
-    "japan": 28,
-    "canada": 27,
-    "portugal": 21,
-    "brazil": 10,
-    "germany": 5,
-    "netherlands": 4,
-    "united-kingdom": 10,
-    "estonia": 8,
-    "panama": 9,
-    "uruguay": 4,
-    "bulgaria": 5,
-    "slovenia": 6,
-    "finland": 1,
-    "switzerland": 2,
-    "colombia": 1,
-    "romania": 1,
-    "mexico": 1,
-    "dominican-republic": 1,
-    "thailand": 1,
-    "cyprus": 1,
-    "ireland": 1,
-    "czech-republic": 1,
-    "all countries": 59
-   },
-   "homes": 2093,
-   "homes_with_title": 2093,
-   "not_published": 683,
-   "not_published_sample": [
-    {
-     "path": "/homes/latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/under-80000",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/under-150000",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/village-houses",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sauna-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-land-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/under-50000",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/under-80000",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/under-60000",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/in-town",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/santa-cruz",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/3-bedroom",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/4-bedroom",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/santa-cruz/under-50000",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/over-100-sqm-under-50000-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/homes/tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/under-80000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/under-150000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/under-200000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/by-the-sea",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/midoun",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-150000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-200000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-300000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/3-bedroom",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
-     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-nl.xml"
@@ -1201,44 +1201,43 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 31,
-    "gfeature": 38,
+    "country": 30,
     "ccyBand": 15,
+    "gfeature": 30,
     "gband": 5,
-    "band": 72,
-    "feature": 221,
+    "band": 71,
+    "feature": 219,
     "setting": 24,
-    "beds": 33,
+    "beds": 34,
     "area": 14,
-    "combo": 48,
-    "near": 10,
+    "combo": 49,
+    "near": 11,
     "ptype": 13,
-    "regionBand": 55,
-    "region": 39,
+    "regionBand": 58,
+    "region": 45,
     "town": 2
    },
    "by_country": {
     "denmark": 56,
-    "france": 52,
-    "sweden": 50,
-    "united-states": 45,
-    "spain": 67,
-    "italy": 51,
-    "greece": 38,
+    "france": 54,
+    "sweden": 51,
+    "spain": 71,
+    "italy": 52,
+    "greece": 40,
     "poland": 26,
-    "south-africa": 28,
-    "japan": 28,
-    "canada": 27,
+    "south-africa": 29,
+    "japan": 30,
+    "canada": 28,
     "portugal": 21,
     "brazil": 10,
     "germany": 5,
     "netherlands": 4,
-    "united-kingdom": 10,
-    "estonia": 8,
-    "panama": 9,
-    "uruguay": 4,
+    "united-kingdom": 12,
+    "estonia": 9,
+    "panama": 10,
+    "uruguay": 5,
     "bulgaria": 5,
-    "slovenia": 6,
+    "slovenia": 7,
     "finland": 1,
     "switzerland": 2,
     "colombia": 1,
@@ -1249,12 +1248,73 @@
     "cyprus": 1,
     "ireland": 1,
     "czech-republic": 1,
-    "all countries": 59
+    "all countries": 52,
+    "united-states": 32
    },
-   "homes": 2093,
+   "homes": 2094,
    "homes_with_title": 2093,
-   "not_published": 683,
+   "not_published": 685,
    "not_published_sample": [
+    {
+     "path": "/homes/united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-200000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/under-300000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/in-town",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/louisiana",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/houses",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/united-states/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-garden-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/cabins-and-cottages-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/near-an-airport-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-week-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-united-states",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/latvia",
      "why": "buying rules of latvia not translated"
@@ -1434,66 +1494,6 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garage-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/near-an-airport-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-500-per-sqm-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/most-space-for-the-money-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-dollars-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-200000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/under-300000",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/mbour",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/senegal/3-bedroom",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-senegal",
-     "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-senegal",
-     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
@@ -1503,6 +1503,6 @@
   "english_pages_linked": 662,
   "spanish_pages_linked": 662
  },
- "home_pages_linked": 3962,
+ "home_pages_linked": 3616,
  "failures": []
 }

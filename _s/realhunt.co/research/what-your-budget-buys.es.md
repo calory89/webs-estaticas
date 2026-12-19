@@ -2,7 +2,7 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 270 m²), Uruguay (mediana de 213 m²) y Japón (mediana de 211 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 17 países, sobre todo en Dinamarca (71), Suecia (37) e Italia (32).
 
-A partir de 2.227 anuncios revisados por una persona, a 19 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 2.228 anuncios revisados por una persona, a 19 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
 Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
@@ -96,7 +96,7 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Italia | 51 | 104 m² | 1.353 € | 2 | [Casa de campo de 6 dormitorios en buen estado con jardín, terraza y chimenea en Piteglio, Toscana](https://realhunt.co/es/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k), 105.000 €, nota 89 |
 | Portugal | 32 | 120 m² | 1.286 € | 3 | [Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k), 112.500 €, nota 93 |
 | Suecia | 26 | 159 m² | 752 € | 4 | [Casa de dos apartamentos de 1904 en 15,700 m² con el río Svenstaån atravesándola, en Svenstavik](https://realhunt.co/es/deal/se-svenstavik-house-133k-8426), 132.943 €, nota 86 |
-| Estados Unidos | 24 | 133 m² | 1.261 € | 3 | [Casa lista para entrar a vivir reformada con chimenea y porche envolvente en Cleveland, Ohio](https://realhunt.co/es/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), 150.535 €, nota 95 |
+| Estados Unidos | 25 | 133 m² | 1.196 € | 3 | [Casa lista para entrar a vivir reformada con chimenea y porche envolvente en Cleveland, Ohio](https://realhunt.co/es/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), 150.535 €, nota 95 |
 | Canadá | 20 | 153 m² | 992 € | 3 | [Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k), 185.115 €, nota 91 |
 | Sudáfrica | 12 | 288 m² | 483 € | 3 | [Casa de 5 dormitorios con jardín y piscina en Brakpan, Gauteng](https://realhunt.co/es/deal/za-brakpan-five-bedroom-house-garden-pool-142k), 142.166 €, nota 91 |
 | Brasil | 8 | 166 m² | 1.504 € | 3 | [Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo](https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k), 100.733 €, nota 94 |
@@ -132,7 +132,7 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.227 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.228 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

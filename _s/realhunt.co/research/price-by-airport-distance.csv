@@ -1,5 +1,5 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,731,102500,857,708,87,,
+band,under 30 km,0,30,732,102734,854,709,87,,
 band,30 to 60 km,30,60,848,91080,746,824,86,,
 band,60 to 100 km,60,100,519,91800,769,507,84,,
 band,100 km or more,100,,110,90400,745,107,83,,
@@ -8,7 +8,7 @@ country,Thailand,,,7,,,,,10,86
 country,Argentina,,,6,,,,,14,83
 country,Netherlands,,,18,,,,,14,100
 country,Ecuador,,,9,,,,,15,89
-country,United States,,,186,,,,,15,89
+country,United States,,,187,,,,,15,89
 country,Colombia,,,9,,,,,16,100
 country,Mexico,,,12,,,,,20,100
 country,Tunisia,,,13,,,,,20,69
