@@ -39,8 +39,8 @@ if (!u.pathname.endsWith('/')) return new Response(null, { status: 301, headers:
 const lang = m[1] || 'en', L = T[lang], path = pre(lang) + $q.z, canon = ORIGIN + path;
 const ck = shell !== 'test' && typeof caches !== $q.A && !u.search ? new Request(ORIGIN + $q.B + lang) : null;
 if (ck) { try { const hit = await caches.default.match(ck); if (hit) { const age = Date.now() - (+hit.headers.get($q.C) || 0);
-if (age > 900e3 && ctx && ctx.waitUntil) ctx.waitUntil(build().catch(() => {}));
-return new Response(hit.body, { headers: { 'content-type': $q.D, 'cache-control': $q.E, 'content-language': lang, 'x-numbers-cache': age > 900e3 ? 'stale' : 'hit' } }); } } catch (e) {} }
+if (age > 86400e3 && ctx && ctx.waitUntil) ctx.waitUntil(build().catch(() => {}));
+return new Response(hit.body, { headers: { 'content-type': $q.D, 'cache-control': $q.E, 'content-language': lang, 'x-numbers-cache': age > 86400e3 ? 'stale' : 'hit' } }); } } catch (e) {} }
 if (shell === 'test') return build();
 const html = await build();
 return new Response(html, { headers: { 'content-type': $q.D, 'cache-control': $q.E, 'content-language': lang } });

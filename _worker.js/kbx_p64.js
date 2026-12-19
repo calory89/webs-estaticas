@@ -36,7 +36,7 @@ export async function early(req, u, env, ctx, self, ot) {
   const k = key(u); if (!k) return null;
   const t0 = Date.now(), hit = await caches.default.match(k); if (!hit) return null;
   const h = new Headers(hit.headers), sha = String((env && env.CF_PAGES_COMMIT_SHA) || ''), age = Date.now() - (+h.get('x-built') || 0), ttl = (+h.get('x-ttl') || 600) * 1000;
-  const stale = age > ttl || (!!sha && h.get('x-sha') !== sha), bk = k.url;
+  const stale = age > ttl, bk = k.url;   // 19-dic-2026: once a day, deploys do not throw the copy away
   if (stale && ctx && ctx.waitUntil && !busy(bk)) {
     BUSY.set(bk, Date.now()); const h0 = new Headers(req.headers); h0.set('x-kb-ot', ot); h0.delete('if-none-match'); h0.delete('if-modified-since');
     ctx.waitUntil(new Promise(r => setTimeout(r, 40)).then(() => self.fetch(new Request(req.url, { headers: h0 }), env, ctx)).then(r => r && r.body && r.body.cancel && r.body.cancel()).catch(() => {}).then(() => { BUSY.delete(bk); }));
@@ -80,7 +80,7 @@ export async function late(req, u, env, ctx, r, ot) {
     if (k) {
       try {
         const [a, b] = r.body.tee(), hc = new Headers(r.headers);
-        hc.set('x-built', String(Date.now())); hc.set('x-sha', String((env && env.CF_PAGES_COMMIT_SHA) || '')); hc.set('x-cc', cc); hc.set('x-ttl', String(Math.min(3600, Math.max(60, ma)))); hc.set('cache-control', 'public, max-age=86400');
+        hc.set('x-built', String(Date.now())); hc.set('x-sha', String((env && env.CF_PAGES_COMMIT_SHA) || '')); hc.set('x-cc', cc); hc.set('x-ttl', '86400'); hc.set('cache-control', 'public, max-age=172800');
         hc.delete('server-timing'); hc.delete('content-length'); hc.delete('age');
         // an answer that carries no ETag (llms files, map data, lookup points, the Atom feed, u27.js) gets one from its bytes when it is kept,
         // so the next visit can ask with If-None-Match and get a 304
