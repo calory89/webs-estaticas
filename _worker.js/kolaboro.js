@@ -432,7 +432,7 @@ const d = await r.json();
 const t = (d.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
 const m = t.match(/\{[\s\S]*\}/);
 if (!m) { last = model + $q.Z + d.stop_reason + '): ' + t.slice(0, 120); if (only) break; continue; }
-let o; try { o = parseJson(m[0]); } catch (e) { last = model + $q.aa + d.stop_reason + ', ' + ((d.usage || {}).output_tokens || '?') + $q.ab + e.message; if (only) break; continue; }
+let o; try { o = parseJson(m[0]); } catch (e) { last = model + $q.aa + d.stop_reason + ', ' + ((d.usage || {}).output_tokens || '?') + $q.ab + e.message + (d.stop_reason === 'max_tokens' ? ' | the answer ends with ' + JSON.stringify(t.slice(-260)) : ''); if (only) break; continue; }
 if (!only) { claude.lastModel = d.model || model; claude.lastFallback = last ? last.slice(0, 260) : null; }
 return o;
 }
