@@ -3,6 +3,220 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'business',
+ 'slug': 'adhi-karya-hutama-karya-300-food-packages-shrimp-farm-east-sumba-2026',
+ 'slugs': {'es': 'adhi-karya-hutama-karya-300-paquetes-alimentos-granja-camarones-sumba-oriental-2026',
+           'id': 'kso-adhi-hutama-minarta-bagikan-300-paket-sembako-warga-tambak-udang-sumba-timur-2026'},
+ 'date': '2026-12-20',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['East Sumba shrimp farm',
+                     'Pandawai shrimp farm community aid',
+                     'Adhi Karya Hutama Karya Minarta Sumba',
+                     'Sumba food packages residents',
+                     'Sumba integrated shrimp farm 2026'],
+              'es': ['granja de camarones Sumba Oriental',
+                     'Pandawai granja camarones ayuda vecinos',
+                     'Adhi Karya Hutama Karya Minarta Sumba',
+                     'paquetes de alimentos Sumba'],
+              'id': ['tambak udang Sumba Timur',
+                     'paket sembako warga tambak udang Pandawai',
+                     'KSO Adhi Karya Hutama Karya Minarta',
+                     'CSR tambak udang Sumba Timur']},
+ 'en': {'title': 'Shrimp farm builders hand out 300 food packages to East Sumba neighbours',
+        'dek': 'The joint venture building the integrated shrimp farm in Pandawai gave rice, eggs, '
+               'oil and noodles to residents on 19 December and plans to widen the aid.',
+        'answer': 'On Saturday 19 December 2026 the KSO Adhi Karya, Hutama Karya and Minarta joint '
+                  'venture gave 300 food packages to residents around the integrated shrimp farm '
+                  'in Pandawai district, East Sumba, Waingapu.Com reported. The packages held '
+                  'rice, eggs, cooking oil and instant noodles. Company managers said they plan to '
+                  'extend aid to villages along the truck route and other affected areas.',
+        'keys': ['300 packages of rice, eggs, cooking oil and instant noodles given on 19 December '
+                 '2026.',
+                 'Recipients live around the shrimp farm site in Palakahembi village, Pandawai '
+                 'district.',
+                 'Managers Anang Fadoli and Abdul Kadir say earlier aid was smaller and will be '
+                 'widened.',
+                 'Social issues are handled through open talks with village and sub-district '
+                 'governments.',
+                 'Single-outlet report (Waingapu.Com); no budget figure given.'],
+        'visitors': 'Nothing changes for travel, but expect some construction traffic on roads in '
+                    'Pandawai district.',
+        'body': '<p>The contractor group building the integrated shrimp farm in <a '
+                'href="/en/places/waingapu-town/">East Sumba</a> handed out 300 food packages to '
+                'nearby residents on Saturday 19 December 2026. Waingapu.Com reported that the KSO '
+                'Adhi Karya, Hutama Karya and Minarta joint venture gave out rice, eggs, cooking '
+                'oil and instant noodles to people living around the site in Pandawai district. '
+                'All times in our reports are WITA (UTC+8).</p><h2>What was handed out</h2><p>The '
+                'packages went to residents near the farm, which Waingapu.Com places in '
+                'Palakahembi village. Two residents, Oktavina and Dominggas Lena, thanked the '
+                'company for the help. The report does not give a budget or say whether more '
+                'rounds are planned on a fixed date.</p><h2>What the company said</h2><p>Deputy '
+                'Project Director 2 Anang Fadoli and Project Construction Manager Abdul Kadir said '
+                "earlier aid under the company's social responsibility programme had been smaller. "
+                'They said they plan to widen it to villages along the route used by construction '
+                'trucks and to other affected areas. Social issues, they added, are handled '
+                'through open talks with village and sub-district governments. Fadoli said he had '
+                'worried about the local mood before arriving but found residents open, orderly '
+                'and friendly.</p><h2>Why it matters</h2><p>Large coastal projects bring trucks, '
+                'noise and temporary jobs to rural communities, and how builders treat their '
+                'neighbours often decides whether a project runs smoothly. This is a single-outlet '
+                'report from Waingapu.Com, and we have not seen a statement from the regency '
+                'government. The shrimp farm itself has been covered in earlier Sumba Times '
+                'stories.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p><strong>Visitors:</strong> nothing changes for travel, but '
+                'expect more construction traffic on roads in Pandawai district. '
+                '<strong>Residents:</strong> aid in kind is likely to continue in villages along '
+                'the haulage route, so neighbours can ask village offices how to be included. '
+                '<strong>Investors:</strong> watch how the builders handle community relations. A '
+                'project that keeps local support is less likely to meet protests or road '
+                'blockages, which matters for anyone planning aquaculture, logistics or land deals '
+                'nearby.</p>',
+        'faq': [['Who gave the food packages?',
+                 'The KSO Adhi Karya, Hutama Karya and Minarta joint venture, which is building '
+                 'the integrated shrimp farm in East Sumba, according to Waingapu.Com on 19 '
+                 'December 2026.'],
+                ['Will there be more aid?',
+                 'Managers said they plan to widen aid to villages along the haulage route and '
+                 'other affected areas. No dates or budget were given.']]},
+ 'es': {'title': 'Reparten 300 paquetes de alimentos junto a la granja de camarones',
+        'dek': 'El consorcio que levanta la granja integrada de Pandawai entregó arroz, huevos, '
+               'aceite y fideos a los vecinos el 19 de diciembre y planea ampliar la ayuda.',
+        'answer': 'El sábado 19 de diciembre de 2026 la asociación KSO Adhi Karya, Hutama Karya y '
+                  'Minarta entregó 300 paquetes de alimentos a vecinos de la granja integrada de '
+                  'camarones del distrito de Pandawai, en Sumba Oriental, según Waingapu.Com. Los '
+                  'paquetes incluían arroz, huevos, aceite de cocina y fideos instantáneos. Los '
+                  'responsables dijeron que piensan extender la ayuda a las aldeas de la ruta de '
+                  'los camiones y a otras zonas afectadas.',
+        'keys': ['300 paquetes de arroz, huevos, aceite de cocina y fideos instantáneos entregados '
+                 'el 19 de diciembre de 2026.',
+                 'Los beneficiarios viven alrededor de la granja, en la aldea de Palakahembi, '
+                 'distrito de Pandawai.',
+                 'Los gerentes Anang Fadoli y Abdul Kadir dicen que la ayuda anterior fue menor y '
+                 'que se ampliará.',
+                 'Los problemas sociales se tratan con diálogo abierto con los gobiernos de aldea '
+                 'y subdistrito.',
+                 'Información de un solo medio (Waingapu.Com); no se da ninguna cifra de '
+                 'presupuesto.'],
+        'visitors': 'No cambia nada para viajar, aunque puede haber algo más de tráfico de obra en '
+                    'las carreteras del distrito de Pandawai.',
+        'body': '<p>El consorcio que construye la granja integrada de camarones en <a '
+                'href="/es/places/waingapu-town/">Sumba Oriental</a> repartió 300 paquetes de '
+                'alimentos entre los vecinos el sábado 19 de diciembre de 2026. Waingapu.Com '
+                'informó de que la asociación KSO Adhi Karya, Hutama Karya y Minarta entregó '
+                'arroz, huevos, aceite de cocina y fideos instantáneos a las personas que viven '
+                'alrededor de la obra, en el distrito de Pandawai. Todas las horas de nuestras '
+                'crónicas son WITA (UTC+8).</p><h2>Qué se entregó</h2><p>Los paquetes fueron a los '
+                'residentes cercanos a la granja, que Waingapu.Com sitúa en la aldea de '
+                'Palakahembi. Dos vecinas, Oktavina y Dominggas Lena, agradecieron la ayuda a la '
+                'empresa. La crónica no da cifras de presupuesto ni dice si habrá nuevas entregas '
+                'en una fecha concreta.</p><h2>Qué dijo la empresa</h2><p>El subdirector de '
+                'proyecto 2, Anang Fadoli, y el gerente de construcción, Abdul Kadir, explicaron '
+                'que la ayuda anterior, dentro del programa de responsabilidad social de la '
+                'empresa, había sido menor. Dijeron que piensan ampliarla a las aldeas por las que '
+                'pasan los camiones de obra y a otras zonas afectadas. Los problemas sociales, '
+                'añadieron, se tratan mediante diálogo abierto con los gobiernos de aldea y de '
+                'subdistrito. Fadoli contó que antes de llegar le preocupaba el ambiente local, '
+                'pero encontró a los vecinos abiertos, ordenados y amables.</p><h2>Por qué '
+                'importa</h2><p>Los grandes proyectos costeros llevan camiones, ruido y empleo '
+                'temporal a comunidades rurales, y el trato de los constructores a sus vecinos '
+                'suele decidir si la obra avanza sin sobresaltos. Es una información de un solo '
+                'medio, Waingapu.Com, y no hemos visto ningún comunicado del gobierno de la '
+                'regencia. La granja de camarones ya apareció en noticias anteriores de The Sumba '
+                'Times.</p><h2>Qué significa para visitantes, residentes e '
+                'inversores</h2><p><strong>Visitantes:</strong> no cambia nada para viajar, aunque '
+                'puede haber más tráfico de obra en las carreteras del distrito de Pandawai. '
+                '<strong>Residentes:</strong> es probable que la ayuda en especie continúe en las '
+                'aldeas de la ruta de transporte; conviene preguntar en la oficina de la aldea '
+                'cómo apuntarse. <strong>Inversores:</strong> conviene observar cómo gestionan los '
+                'constructores la relación con la comunidad. Un proyecto que conserva el apoyo '
+                'local tiene menos riesgo de protestas o cortes de carretera, algo clave para '
+                'quien planee acuicultura, logística o compras de terreno cerca.</p>',
+        'faq': [['¿Quién entregó los paquetes de alimentos?',
+                 'La asociación KSO Adhi Karya, Hutama Karya y Minarta, que construye la granja '
+                 'integrada de camarones en Sumba Oriental, según Waingapu.Com el 19 de diciembre '
+                 'de 2026.'],
+                ['¿Habrá más ayuda?',
+                 'Los responsables dijeron que piensan ampliarla a las aldeas de la ruta de '
+                 'transporte y a otras zonas afectadas. No se dieron fechas ni presupuesto.']]},
+ 'id': {'title': 'Kontraktor tambak udang bagikan 300 paket sembako untuk warga Sumba Timur',
+        'dek': 'KSO yang membangun tambak udang terintegrasi di Pandawai menyalurkan beras, telur, '
+               'minyak, dan mi pada 19 Desember dan berencana memperluas bantuan.',
+        'answer': 'Pada Sabtu 19 Desember 2026, KSO Adhi Karya, Hutama Karya, dan Minarta '
+                  'membagikan 300 paket sembako kepada warga di sekitar tambak udang terintegrasi '
+                  'di Kecamatan Pandawai, Sumba Timur, lapor Waingapu.Com. Isinya beras, telur, '
+                  'minyak goreng, dan mi instan. Manajer proyek berencana memperluas bantuan ke '
+                  'desa-desa di jalur truk dan wilayah terdampak lain.',
+        'keys': ['300 paket beras, telur, minyak goreng, dan mi instan dibagikan pada 19 Desember '
+                 '2026.',
+                 'Penerima tinggal di sekitar lokasi tambak di Desa Palakahembi, Kecamatan '
+                 'Pandawai.',
+                 'Anang Fadoli dan Abdul Kadir menyebut bantuan sebelumnya lebih kecil dan akan '
+                 'diperluas.',
+                 'Persoalan sosial diselesaikan lewat musyawarah terbuka dengan pemerintah desa '
+                 'dan kecamatan.',
+                 'Laporan satu media (Waingapu.Com); tidak ada angka anggaran.'],
+        'visitors': 'Tidak ada perubahan untuk perjalanan, tetapi lalu lintas kendaraan proyek di '
+                    'Kecamatan Pandawai bisa lebih ramai.',
+        'body': '<p>Konsorsium yang membangun tambak udang terintegrasi di <a '
+                'href="/id/places/waingapu-town/">Sumba Timur</a> membagikan 300 paket sembako '
+                'kepada warga sekitar pada Sabtu 19 Desember 2026. Waingapu.Com melaporkan bahwa '
+                'KSO Adhi Karya, Hutama Karya, dan Minarta menyalurkan beras, telur, minyak '
+                'goreng, dan mi instan kepada warga di sekitar lokasi proyek di Kecamatan '
+                'Pandawai. Semua jam dalam laporan kami memakai WITA (UTC+8).</p><h2>Apa yang '
+                'dibagikan</h2><p>Paket diberikan kepada warga di sekitar tambak, yang menurut '
+                'Waingapu.Com berada di Desa Palakahembi. Dua warga, Oktavina dan Dominggas Lena, '
+                'berterima kasih kepada perusahaan. Laporan itu tidak menyebut anggaran dan tidak '
+                'menyebut apakah ada penyaluran berikutnya pada tanggal tertentu.</p><h2>Kata '
+                'perusahaan</h2><p>Deputy Project Director 2 Anang Fadoli dan Project Construction '
+                'Manager Abdul Kadir mengatakan bantuan CSR sebelumnya lebih kecil. Mereka '
+                'berencana memperluasnya ke desa-desa di jalur lalu lintas kendaraan proyek dan '
+                'wilayah terdampak lain. Persoalan sosial, kata mereka, diselesaikan lewat '
+                'musyawarah terbuka dengan pemerintah desa dan kecamatan. Fadoli mengaku sebelum '
+                'datang sempat khawatir soal situasi sosial, tetapi menemukan warga yang terbuka, '
+                'tertib, dan ramah.</p><h2>Mengapa penting</h2><p>Proyek pesisir besar membawa '
+                'truk, kebisingan, dan pekerjaan sementara ke desa, dan cara pembangun '
+                'memperlakukan tetangga sering menentukan kelancaran proyek. Ini laporan dari satu '
+                'media, Waingapu.Com, dan kami belum melihat pernyataan dari pemerintah kabupaten. '
+                'Tambak udangnya sendiri sudah kami bahas dalam berita The Sumba Times '
+                'sebelumnya.</p><h2>Apa artinya bagi wisatawan, warga, dan '
+                'investor</h2><p><strong>Wisatawan:</strong> tidak ada perubahan untuk perjalanan, '
+                'tetapi lalu lintas kendaraan proyek di Kecamatan Pandawai bisa lebih padat. '
+                '<strong>Warga:</strong> bantuan serupa kemungkinan berlanjut di desa jalur '
+                'angkut; tanyakan ke kantor desa cara masuk daftar penerima. '
+                '<strong>Investor:</strong> perhatikan cara kontraktor menjaga hubungan dengan '
+                'masyarakat. Proyek yang didukung warga lebih kecil kemungkinan menghadapi protes '
+                'atau pemblokiran jalan, penting bagi siapa pun yang berencana di bidang budidaya '
+                'perairan, logistik, atau tanah di sekitarnya.</p>',
+        'faq': [['Siapa yang membagikan paket sembako?',
+                 'KSO Adhi Karya, Hutama Karya, dan Minarta, kontraktor tambak udang terintegrasi '
+                 'di Sumba Timur, menurut Waingapu.Com pada 19 Desember 2026.'],
+                ['Apakah akan ada bantuan lagi?',
+                 'Manajer proyek berencana memperluas bantuan ke desa jalur angkut dan wilayah '
+                 'terdampak lain. Tanggal dan anggaran tidak disebutkan.']]},
+ 'sources': [['Waingapu.Com: KSO Adhi Karya-Hutama Karya-Minarta salurkan 300 paket sembako untuk '
+              'warga sekitar tambak udang terintegrasi di Sumba Timur (19 Dec 2026)',
+              'https://www.waingapu.com/kso-adhi-karya-hutama-karya-minarta-salurkan-300-paket-sembako-untuk-warga-sekitar-tambak-udang-terintegrasi-di-sumba-timur/'],
+             ['KKP: KKP Mulai Pembangunan Tambak Udang Terintegrasi di Waingapu (background, press release, 11 Feb 2026)',
+              'https://kkp.go.id/news/news-detail/kkp-mulai-pembangunan-tambak-udang-terintegrasi-di-waingapu-gnx3.html']],
+ 'image': {'ai': False,
+           'credit': '06Ivonne',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Padadita_Beach,_Waingapu_09.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: the coast at Padadita Beach near Waingapu, East Sumba. '
+                             'It does not show the shrimp farm or the aid handout. Photo: '
+                             '06Ivonne, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: la costa de la playa de Padadita, cerca de '
+                             'Waingapu, Sumba Oriental. No muestra la granja de camarones ni la '
+                             'entrega de ayuda. Foto: 06Ivonne, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: pesisir Pantai Padadita dekat Waingapu, Sumba Timur. '
+                             'Foto ini tidak menunjukkan tambak udang atau penyaluran bantuan. '
+                             'Foto: 06Ivonne, CC BY-SA 4.0.'}}},
 {'section': 'living',
  'slug': 'waingapu-christmas-market-check-prices-food-stocks-matawai-2026',
  'slugs': {'es': 'waingapu-revisa-precios-existencias-navidad-mercado-matawai-2026',
@@ -11,7 +225,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'keywords': {'en': ['Waingapu market prices Christmas 2026',
                      'Pasar Inpres Matawai',
                      'East Sumba food prices',
