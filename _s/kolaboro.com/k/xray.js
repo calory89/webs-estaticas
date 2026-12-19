@@ -233,7 +233,25 @@
     var f = $('az-f1'), inp = $('az-url'); if (!f || !inp) return;
     f.addEventListener('submit', function(){ start(inp.value); });
     var qs = new URLSearchParams(location.search), v = qs.get('url') || qs.get('q');
-    if (v) start(v.slice(0, 500));
+    if (!v) return;
+    v = v.slice(0, 500);
+    // 19 Dec 2026: every project page links here with its source address already filled in (/check/?url=...), and
+    // programs that open links and run scripts started a check each time: 2,136 in the first 7 hours of the day,
+    // which used up the day's AI budget by 08:00 UTC and left the tool off for people. A check that comes from the
+    // address now waits for the first sign of a person (a move of the pointer, a touch, a key, the wheel). A person
+    // who arrived by clicking a link on this site starts at once where the browser says so (userActivation).
+    var act = navigator.userActivation;
+    if (act && act.hasBeenActive) { start(v); return; }
+    inp.value = v;
+    var EV = ['pointermove', 'touchstart', 'wheel', 'keydown'];
+    var off = function(){ EV.forEach(function(n){ removeEventListener(n, on, true); }); };
+    function on(e){
+      off();
+      var t = e && e.target;
+      if (e.type !== 'pointermove' && t && f.contains(t)) return;   // the visitor is using the form: sending it starts the check
+      if (!inp.value || inp.value.trim() === v.trim()) start(v);
+    }
+    EV.forEach(function(n){ addEventListener(n, on, { capture: true, passive: true }); });
   }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', boot); else boot();
   window.KBX.start = start;

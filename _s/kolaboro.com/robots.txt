@@ -5,6 +5,8 @@
 # Reviewed 20 Nov 2026 (n33i; before: 14 Nov, n29t): public pages, /data/, /api/open/, /llms.txt and the sitemaps are open; only private, POST-only and Cloudflare paths are closed.
 # n33i: /api/kb/ (our own pages' endpoints) and the asset folder /k/ are closed too, except the scripts, styles, fonts, images and JSON
 # that pages need to render (Allow lines are longer, so they win).
+# 19 Dec 2026: /check/?url=... and /check/?q=... are closed (every project page links there with its source address filled in;
+# opening one starts a check, which is for people). The page /check/ itself stays open.
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -28,6 +30,10 @@ Disallow: /shared/
 Disallow: /agents/me
 Disallow: /login
 Disallow: /thanks
+Disallow: /check/?
+Disallow: /check?
+Disallow: /*/check/?
+Disallow: /*/check?
 Disallow: /watchlist/
 Disallow: /saved/
 Disallow: /old/
@@ -69,6 +75,10 @@ Disallow: /shared/
 Disallow: /agents/me
 Disallow: /login
 Disallow: /thanks
+Disallow: /check/?
+Disallow: /check?
+Disallow: /*/check/?
+Disallow: /*/check?
 Disallow: /watchlist/
 Disallow: /saved/
 Disallow: /old/
