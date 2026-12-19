@@ -493,6 +493,45 @@ const KB_FIN = /^\/(?:(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:(?:m\/[^/.]{2,60}|projec
 const KB_FIN_WHOLE = (p, t) => { const q = p.replace(/^\/(?:es|de|fr|nl|ru|zh|ar)\//, '/'); return q === '/map/' ? t.indexOf('class="kmp-f"') > 0 : q === '/m/' ? t.indexOf('mk-load') < 0 : q === '/projects/' ? t.indexOf('class="lk cols"') > 0 : true; };
 const KB_DVF = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?developers\/[a-z0-9-]{2,90}\/$/, KB_UAB = /bot|crawl|spider|GPT|Claude|anthropic|Perplexity|Bytespider|meta-extern|cohere|Mistral|Diffbot/i;
 const kbFinKey = u => new Request('https://kolaboro.com/__edge/fin1' + u.pathname);
+// 19-dic-2026 (Carlos, coste de Workers): "copia del dia" de TODA pagina HTML de kolaboro.com (herramientas, compare, pricing, todos los
+// idiomas, 404 incluidos). Una visita a una pagina ya guardada no construye nada; la copia se rehace en segundo plano una vez al dia.
+// Clave: ruta + query limpia + consentimiento de cookies (cambia la CSP) + bot o no (los bots reciben la version recortada de kbSlz).
+const KBD_SKIP = /^\/(?:api|mcp|__|admin|cdn-cgi|\.well-known)(?:\/|$)|\.(?!html$)[a-z0-9]{1,8}$/i, KBD_TRACK = /^(utm_[a-z_]+|gclid|gbraid|wbraid|fbclid|msclkid|mc_[a-z]+|igshid|ref|_ga|_)$/i, KBD_BUSY = new Map();
+function kbdKey(req, u) {
+  const q = []; for (const [k, v] of u.searchParams) if (!KBD_TRACK.test(k)) q.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
+  const qs = q.sort().join('&'); if (qs.length > 200) return null;
+  const c = /(?:^|;\s*)eq_consent=all(?:;|$)/.test(req.headers.get('cookie') || '') ? 1 : 0, b = KB_BOT_UA.test(req.headers.get('user-agent') || '') ? 1 : 0;
+  return new Request('https://kolaboro.com/__edge/day1/c' + c + 'b' + b + u.pathname + (qs ? '?' + qs : ''));
+}
+const kbdBase = (req, u) => u.hostname === 'kolaboro.com' && typeof caches !== 'undefined' && !KBD_SKIP.test(u.pathname) && !req.headers.has('authorization') && !req.headers.has('range');
+async function kbDayGet(req, u, env, ctx, self) {
+  if ((req.method !== 'GET' && req.method !== 'HEAD') || !kbdBase(req, u) || req.headers.get('x-kb-day') === kbOt() || req.headers.get('x-kb-fresh')) return null;
+  const k = kbdKey(req, u); if (!k) return null;
+  let hit = null; try { hit = await caches.default.match(k); } catch (e) { return null; } if (!hit) return null;
+  const age = Date.now() - (+hit.headers.get('x-built') || 0), stale = age > KB_DAY;
+  if (stale && ctx && ctx.waitUntil && !(KBD_BUSY.has(k.url) && Date.now() - KBD_BUSY.get(k.url) < 60000)) {
+    KBD_BUSY.set(k.url, Date.now()); const h0 = new Headers(req.headers); h0.set('x-kb-day', kbOt()); h0.delete('if-none-match'); h0.delete('if-modified-since');
+    ctx.waitUntil(kbLater().then(() => self.fetch(new Request(req.url, { headers: h0 }), env, ctx)).then(r => r && r.body && r.body.cancel && r.body.cancel()).catch(() => {}).then(() => { KBD_BUSY.delete(k.url); }));
+  }
+  const h = new Headers(hit.headers), st = hit.status;
+  h.set('cache-control', h.get('x-cc') || 'no-cache'); ['x-built', 'x-cc'].forEach(x => h.delete(x)); h.set('x-day-cache', stale ? 'stale' : 'hit');
+  if (req.method === 'HEAD') { try { hit.body && hit.body.cancel(); } catch (e) {} return new Response(null, { status: st, headers: h }); }
+  let t = await hit.text(); const old = ((h.get('content-security-policy') || '') + ' ' + (h.get('content-security-policy-report-only') || '')).match(/'nonce-([A-Za-z0-9+/=]{8,})'/);
+  if (old) { const nw = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16)))); t = t.split(old[1]).join(nw); for (const x of ['content-security-policy', 'content-security-policy-report-only']) if (h.has(x)) h.set(x, h.get(x).split(old[1]).join(nw)); }
+  return new Response(t, { status: st, headers: h });
+}
+async function kbDayPut(req, u, env, ctx, r) {
+  try {
+    if (!r || req.method !== 'GET' || !kbdBase(req, u) || r.webSocket || !(r.status === 200 || r.status === 404 || r.status === 410)) return r;
+    if (!/text\/html/.test(r.headers.get('content-type') || '') || r.headers.has('set-cookie') || r.headers.has('x-kb-err') || r.headers.has('x-kb-fallback') || r.headers.has('x-kb-cache') || r.headers.has('content-encoding') || /no-store|private/i.test(r.headers.get('cache-control') || '')) return r;
+    const k = kbdKey(req, u); if (!k) return r;
+    const t = await r.text(), h = new Headers(r.headers); h.delete('content-length');
+    if (t.length > 3e6 || KB_UNDEF.test(t) || kbStrBad() || (r.status === 200 && !KB_FIN_WHOLE(u.pathname, t))) return new Response(t, { status: r.status, statusText: r.statusText, headers: h });
+    const hc = new Headers(h); hc.set('x-built', String(Date.now())); hc.set('x-cc', h.get('cache-control') || 'no-cache'); hc.set('cache-control', 'public, max-age=172800'); hc.delete('server-timing'); hc.delete('age'); hc.delete('x-day-cache');
+    const put = caches.default.put(k, new Response(t, { status: r.status, headers: hc })).catch(() => {}); if (ctx && ctx.waitUntil) ctx.waitUntil(put);
+    return new Response(t, { status: r.status, statusText: r.statusText, headers: h });
+  } catch (e) { return r; }
+}
 // n40 k56: a kept copy carries the head script of the deployment that built it; the current one replaces it when served, so a change to it (the consent gate) reaches every copy at once
 const kbLateFix = t => { const a = t.indexOf('(function(w,d){var q=[]'); if (a < 0 || a > 4000) return t; const b = t.indexOf('})(window,document);</script>', a); return b < 0 || t.slice(a, b + 20) === KB_LATE ? t : t.slice(0, a) + KB_LATE + t.slice(b + 20); };
 let ksl = null; const KB_SLZ = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?projects\/[a-z0-9-]{1,90}\/(space\/)?$/;   // n40 k51 (kbx_satlz.js)
@@ -608,10 +647,12 @@ export default {
     // is built the answer is kept, a missing asset gets a short 404 and Server-Timing gets the isolate age (kbx_p64.js)
     const kbh = !!u && u.hostname === 'kolaboro.com';
     if (kbh) { try { if (!kp64) kp64 = await import('./kbx_p64.js'); const e = await kp64.early(req, u, env, ctx, this, kbOt()); if (e) return e; } catch (e) {} }
+    if (kbh) { try { const dc = await kbDayGet(req, u, env, ctx, this); if (dc) return dc; } catch (e) {} }   // 19-dic-2026: copia del dia (kbDayGet)
     let r;
     if (!u || req.method !== 'GET' || !/^(www\.)?kolaboro\.com$/.test(u.hostname) || KBG_PG.test(u.pathname)) r = await this.fetch1(req, env, ctx);
     else { try { r = await this.fetch1(req, env, ctx); } catch (e) { r = await kbgBusy(u, env, 'error', e); } }
     if (kbh && kp64) { try { r = await kp64.late(req, u, env, ctx, r, kbOt()); } catch (e) {} }
+    if (kbh) r = await kbDayPut(req, u, env, ctx, r);   // 19-dic-2026: guarda la copia del dia
     return r;
   },
   async fetch1(req, env, ctx) {
