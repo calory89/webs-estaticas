@@ -34,6 +34,28 @@ async function guard(fn) {
   }
 }
 
+// tanda 101: how the next batch is decided, with the company's own numbers, and tips from its funnel (plan 1083, 1084)
+function howNext(b) {
+  const p = b.perf || {}, nx = b.next || {}, last = (b.batches || [])[0];
+  if (!last) return '';
+  const pct = (a, c) => (c ? Math.round((a / c) * 100) : 0);
+  const usedLast = last.used || 0, need = nx.or_when_used || 0, left = Math.max(0, need - usedLast);
+  const workRate = pct(p.used || 0, p.delivered || 0), posRate = p.used ? Math.round(((p.positive || 0) / p.used) * 1000) / 10 : 0;
+  const when = nx.after ? new Date(nx.after) : null, now = Date.now();
+  const rows = [
+    [t('Worked from your last batch', 'Trabajado de tu última tanda'), `${nf(usedLast)} / ${nf(last.n)} (${pct(usedLast, last.n)} %)`, need ? (left ? t(`${nf(left)} more to open the next one early`, `Te faltan ${nf(left)} para abrir la siguiente antes`) : t('Enough to open the next one early', 'Suficiente para abrir la siguiente antes')) : ''],
+    [t('Earliest date', 'Fecha más temprana'), when ? when.toLocaleDateString(ES ? 'es-ES' : 'en-GB', { day: 'numeric', month: 'short' }) : '-', when ? (when.getTime() <= now ? t('Date reached', 'Fecha cumplida') : t(`In ${Math.ceil((when.getTime() - now) / 864e5)} days, or sooner if you reach the worked leads above`, `En ${Math.ceil((when.getTime() - now) / 864e5)} días, o antes si llegas a los trabajados de arriba`)) : ''],
+    [t('Size of the next batch', 'Tamaño de la próxima tanda'), nx.size ? nf(nx.size) : '-', t('It grows when you work more of each batch and get positive replies', 'Crece cuando trabajas más de cada tanda y consigues respuestas positivas')],
+    [t('Your positive replies', 'Tus respuestas positivas'), `${nf(p.positive || 0)} (${String(posRate).replace('.', ES ? ',' : '.')} % ${t('of worked', 'de los trabajados')})`, ''],
+  ];
+  const tips = [];
+  if (workRate < 30) tips.push(t('You have worked less than a third of your leads. Start with the ones marked hot or with the best score: they unlock the next batch fastest.', 'Has trabajado menos de un tercio de tus leads. Empieza por los calientes o los de mejor nota: son los que antes abren la siguiente tanda.'));
+  if (p.used >= 20 && posRate < 3) tips.push(t('Few positive replies so far. Try a shorter first message with one question, and write in the buyer\'s language.', 'Pocas respuestas positivas por ahora. Prueba un primer mensaje más corto con una sola pregunta, y escribe en el idioma del comprador.'));
+  if ((p.positive || 0) >= 5 && !(p.sales || 0)) tips.push(t('You have interested buyers but no sale yet. Offer a video call or a visit date to the ones who replied.', 'Tienes compradores interesados pero aún ninguna venta. Ofrece una videollamada o una fecha de visita a los que respondieron.'));
+  if (!tips.length) tips.push(t('Good balance between worked leads and replies. Keep logging calls and statuses so your next batch grows.', 'Buen equilibrio entre leads trabajados y respuestas. Sigue registrando llamadas y estados para que tu próxima tanda crezca.'));
+  return `<details class="card lpx-how"><summary><b>${t('How your next batch is decided', 'Cómo se decide tu próxima tanda')}</b></summary><table class="lpx-howt"><tbody>${rows.map(([a, v, n]) => `<tr><th scope="row">${esc(a)}</th><td><b>${esc(v)}</b>${n ? `<br><span class="mut">${esc(n)}</span>` : ''}</td></tr>`).join('')}</tbody></table><h3 style="font-size:15px;margin:12px 0 6px">${t('Tips for your numbers', 'Consejos para tus números')}</h3><ul style="margin:0;padding-left:18px">${tips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+}
+
 async function batches() {
   let b;
   // tanda 97: ask for the rows of the batch that will open (same request as openBatch, so it is shared)
@@ -52,7 +74,7 @@ async function batches() {
   // tanda 96: reserve the space of the Your day card (filled by lp-panel.js) so the page does not jump
   let dayH = 0; try { dayH = Math.min(600, Number(localStorage.getItem('lpx-dayh-' + (innerWidth < 700 ? 'm' : 'd'))) || 0); } catch (e) { /* ignore */ }
   body.innerHTML = `<div class="card lpx-dayc" id="lpx-dayc" data-slot style="min-height:${dayH || (innerWidth < 700 ? 300 : 190)}px"></div><div class="kpis">${kpi(t('Leads received', 'Leads recibidos'), nf(p.delivered))}${kpi(t('Worked', 'Trabajados'), nf(p.used))}${kpi(t('Positive (reply, call, visit)', 'Positivos (respuesta, llamada, visita)'), nf(p.positive))}${kpi(t('Sales from the network', 'Ventas de la red'), nf(p.sales))}${p.used ? kpi(t('Positive rate', 'Tasa de positivos'), (Math.round((p.positive / p.used) * 1000) / 10).toLocaleString(ES ? 'es-ES' : 'en-US') + ' %') : ''}</div>
-   <div class="card lpx-next"><p class="lpx-nt">${esc(nextTxt)}</p>${b.batches.length && nx.or_when_used ? `<div class="lpx-tide"><i style="--w:${Math.min(100, Math.round((b.batches[0].used / nx.or_when_used) * 100))}%"></i></div><p class="lpx-tl">${nf(b.batches[0].used)} / ${nf(nx.or_when_used)} ${t('leads worked from your last batch', 'leads trabajados de tu última tanda')}</p>` : ''}${tip}<p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>
+   <div class="card lpx-next"><p class="lpx-nt">${esc(nextTxt)}</p>${b.batches.length && nx.or_when_used ? `<div class="lpx-tide"><i style="--w:${Math.min(100, Math.round((b.batches[0].used / nx.or_when_used) * 100))}%"></i></div><p class="lpx-tl">${nf(b.batches[0].used)} / ${nf(nx.or_when_used)} ${t('leads worked from your last batch', 'leads trabajados de tu última tanda')}</p>` : ''}${tip}<p class="mut">${t('We never send all leads at once: each buyer gets few projects, only in the zones they like (yours: ', 'Nunca enviamos todos los leads de golpe: cada comprador recibe pocos proyectos, solo de las zonas que le gustan (las tuyas: ')}${esc((b.zones || []).join(', '))}). ${t('Companies that work their leads get bigger batches.', 'Las empresas que trabajan sus leads reciben tandas más grandes.')}</p></div>${howNext(b)}
    <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches.map((x) => ({ ...x, open: x.batch_id })), ['at', 'n', 'used', 'positive', 'open'], {
       at: (v) => dt(v), open: (id) => `<button class="btn sm blue" data-batch="${id}">${t('Open', 'Abrir')}</button> <button class="btn sm" data-csv="${id}">CSV</button> <button class="btn sm" data-crm="hubspot" data-b="${id}" title="${t('CSV ready to import into HubSpot', 'CSV listo para importar en HubSpot')}">HubSpot</button> <button class="btn sm" data-crm="pipedrive" data-b="${id}" title="${t('CSV ready to import into Pipedrive', 'CSV listo para importar en Pipedrive')}">Pipedrive</button>` })}</div>
    <div id="srv"></div>
@@ -221,7 +243,7 @@ const TPL = {
 };
 async function send() {
   // tanda 98: start the template studio and its leads together with the batch list
-  const pStudio = import('/my-leads/studio.js?v=4'); try { const fb = localStorage.getItem('lpx-firstb'); if (fb) rpc('lp_my_batch_rows', { p_batch: fb }).catch(() => null); } catch (e) { /* ignore */ }
+  const pStudio = window.lpLoadTpl(); try { const fb = localStorage.getItem('lpx-firstb'); if (fb) rpc('lp_my_batch_rows', { p_batch: fb }).catch(() => null); } catch (e) { /* ignore */ }
   const [b, hook] = await Promise.all([rpc('lp_my_batches'), rpc('lp_my_hook').catch(() => null)]);
   body.innerHTML = `<p class="lpx-sum">${t('How to write to your leads: what works, how to connect Brevo, and templates in each buyer\'s language with their own unsubscribe link.', 'Cómo escribir a tus leads: lo que funciona, cómo conectar Brevo y plantillas en el idioma de cada comprador con su propio enlace de baja.')}</p><div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
      <li>${t('Email first, never a cold WhatsApp. Offer WhatsApp or a call inside the email.', 'Primero email, nunca un WhatsApp en frío. Ofrece WhatsApp o llamada dentro del email.')}</li>
@@ -430,6 +452,10 @@ async function silentRefresh(force) {
 }
 window.addEventListener('lp:wake', (e) => { if (e.detail && e.detail.ms > 5 * 60000) silentRefresh(true); });
 window.addEventListener('lp:online', () => silentRefresh(true));
+// tanda 101: the template studio also feeds the suggested template in the lead card, so load it in idle time after the first view
+let STP = null;
+window.lpLoadTpl = () => (STP = STP || import('/my-leads/studio.js?v=4').catch((e) => { STP = null; throw e; }));
+setTimeout(() => (window.lpIdle || setTimeout)(() => window.lpLoadTpl().catch(() => null)), 2500);
 function show() { guard(VIEWS[S.tab]); }
 (async () => {
   const s = await needLogin('/my-leads/'); if (!s) return;
