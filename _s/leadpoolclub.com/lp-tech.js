@@ -58,7 +58,7 @@ window.fetch=function(input,init){
  var key=null;
  if(!read&&!isAuth)CACHE={};
  if(read&&typeof init.body!=='object'){key=method+' '+url+' '+(init.body||'');
-  var cok=CACHEON&&(CALL||CMY[name]);var c=cok&&CACHE[key];if(c&&Date.now()-c.t<CTTL){NET.push({t:Date.now(),n:name,m:method,s:c.s,ms:0,r:0,e:'',c:1});if(NET.length>80)NET.shift();return Promise.resolve(new Response(c.b,{status:c.s,headers:c.h}))}
+  var cok=CACHEON&&(CALL||CMY[name]);var c=cok&&CACHE[key];if(c&&Date.now()-c.t>=CTTL){delete CACHE[key];c=null}if(c&&Date.now()-c.t<CTTL){NET.push({t:Date.now(),n:name,m:method,s:c.s,ms:0,r:0,e:'',c:1});if(NET.length>80)NET.shift();return Promise.resolve(new Response(c.b,{status:c.s,headers:c.h}))}
   if(INF[key])return INF[key].then(function(r){return r.clone()})}
  var t0=performance.now(),tries=0;
  function once(){var ctl=null,tm=null,i2=init;
@@ -68,7 +68,7 @@ window.fetch=function(input,init){
    throw e})}
  var p=once().then(function(r){rec(name,method,r.status,performance.now()-t0,tries,read);
    if(r.status===401&&!isAuth){r.clone().text().then(function(tx){if(/jwt|expired|token/i.test(tx))sessionGone()}).catch(function(){})}
-   if(CACHEON&&(CALL||CMY[name])&&key&&r.ok){var hh={};['content-type','content-range'].forEach(function(k){var v=r.headers.get(k);if(v)hh[k]=v});var k2=key;r.clone().text().then(function(b){if(b.length<(CALL?400000:3000000))CACHE[k2]={t:Date.now(),s:r.status,h:hh,b:b}}).catch(function(){})}
+   if(CACHEON&&(CALL||CMY[name])&&key&&r.ok){var hh={};['content-type','content-range'].forEach(function(k){var v=r.headers.get(k);if(v)hh[k]=v});var k2=key;r.clone().text().then(function(b){if(b.length<(CALL?400000:3000000)){CACHE[k2]={t:Date.now(),s:r.status,h:hh,b:b};var ks=Object.keys(CACHE),now=Date.now();ks.forEach(function(k){if(now-CACHE[k].t>CTTL)delete CACHE[k]});ks=Object.keys(CACHE);if(ks.length>60){ks.sort(function(a,b){return CACHE[a].t-CACHE[b].t});ks.slice(0,ks.length-60).forEach(function(k){delete CACHE[k]})}}}).catch(function(){})}
    return r},function(e){rec(name,method,0,performance.now()-t0,tries,read,e&&e.name==='AbortError'?'timeout':'network');throw e});
  if(key){INF[key]=p;p.then(function(){delete INF[key]},function(){delete INF[key]})}
  return key?p.then(function(r){return r.clone()}):p};
@@ -187,5 +187,5 @@ function view(k,ms){var v=VIEWT[k]||(VIEWT[k]={n:0,sum:0,last:0,max:0});v.n++;v.
 function vtab(paint){var ks=Object.keys(VIEWT).filter(function(k){return /^paint /.test(k)===paint});if(!ks.length)return'';
  return'<section><h4>'+(paint?T('Time to draw the lead table','Tiempo de pintado de la tabla de leads'):T('Time per view','Tiempo por vista'))+'</h4><table><thead><tr><th>'+(paint?T('Part','Parte'):T('View','Vista'))+'</th><th>'+T('Last','\u00daltima')+'</th><th>'+T('Average','Media')+'</th><th>'+T('Slowest','M\u00e1s lenta')+'</th><th>'+T('Times','Veces')+'</th></tr></thead><tbody>'+
  ks.map(function(k){var v=VIEWT[k];return'<tr><td>'+hx(paint?k.slice(6):k)+'</td><td>'+v.last+' ms</td><td>'+Math.round(v.sum/v.n)+' ms</td><td class="'+(v.max>(paint?100:3000)?'bad':'')+'">'+v.max+' ms</td><td>'+v.n+'</td></tr>'}).join('')+'</tbody></table></section>'}
-window.LPT={fresh:function(){CACHE={}},view:view,open:openDiag,log:logErr,net:function(){return NET.slice()},errors:function(){return ERR.slice()},info:info,report:txt,bar:bar,unbar:unbar,stats:stats};
+window.LPT={csize:function(){return Object.keys(CACHE).length},fresh:function(){CACHE={}},view:view,open:openDiag,log:logErr,net:function(){return NET.slice()},errors:function(){return ERR.slice()},info:info,report:txt,bar:bar,unbar:unbar,stats:stats};
 })();
