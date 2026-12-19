@@ -1,7 +1,7 @@
 {
  "built": "2026-12-19",
- "indexable": 11794,
- "pages_given_a_date": 10853,
+ "indexable": 11784,
+ "pages_given_a_date": 10843,
  "video_pages": 0,
  "listing_markdown": 86,
  "answers": {
@@ -93,7 +93,7 @@
  },
  "llms_full": {
   "bytes": 1799853,
-  "gz": 354255,
+  "gz": 354268,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,10 +101,10 @@
   "es": 0,
   "sample": []
  },
- "releases": 174,
+ "releases": 175,
  "data_files": {
-  "data/homes.jsonl": 1757979,
-  "data/homes.csv": 603085,
+  "data/homes.jsonl": 1758043,
+  "data/homes.csv": 603149,
   "data/countries.json": 46743,
   "data/countries/index.json": 17178,
   "data/costs.json": 55856,

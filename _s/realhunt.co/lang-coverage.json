@@ -6,18 +6,18 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "ccyBand": 16,
+    "ccyBand": 17,
     "gfeature": 30,
     "gband": 5,
-    "band": 73,
-    "feature": 227,
-    "setting": 24,
+    "band": 74,
+    "feature": 226,
+    "setting": 25,
     "beds": 34,
     "area": 15,
-    "combo": 51,
+    "combo": 50,
     "near": 13,
     "ptype": 13,
-    "regionBand": 59,
+    "regionBand": 58,
     "region": 48,
     "town": 2
    },
@@ -25,39 +25,39 @@
     "denmark": 59,
     "france": 55,
     "sweden": 51,
-    "spain": 71,
+    "spain": 70,
     "italy": 53,
     "greece": 41,
     "poland": 26,
-    "south-africa": 29,
-    "japan": 31,
+    "south-africa": 30,
+    "japan": 28,
     "canada": 31,
     "portugal": 22,
     "brazil": 12,
     "germany": 5,
     "netherlands": 4,
     "united-kingdom": 12,
-    "estonia": 9,
+    "estonia": 10,
     "panama": 10,
     "uruguay": 5,
     "bulgaria": 5,
     "slovenia": 9,
-    "finland": 2,
     "switzerland": 2,
     "colombia": 3,
+    "finland": 4,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
-    "cyprus": 1,
     "ireland": 1,
+    "cyprus": 1,
     "czech-republic": 1,
     "all countries": 54,
     "united-states": 32
    },
-   "homes": 2094,
-   "homes_with_title": 2093,
-   "not_published": 665,
+   "homes": 2086,
+   "homes_with_title": 2085,
+   "not_published": 660,
    "not_published_sample": [
     {
      "path": "/homes/united-states",
@@ -149,10 +149,6 @@
     },
     {
      "path": "/cheap-houses/under-500-per-sqm-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-latvia",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -298,6 +294,10 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
+     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -306,54 +306,54 @@
    "pages": 341,
    "by_kind": {
     "country": 30,
-    "ccyBand": 16,
+    "ccyBand": 17,
     "gband": 5,
     "band": 77,
-    "setting": 24,
+    "setting": 25,
     "beds": 36,
     "area": 15,
     "ptype": 13,
-    "regionBand": 69,
-    "region": 53,
+    "regionBand": 68,
+    "region": 52,
     "town": 2
    },
    "by_country": {
     "denmark": 35,
     "france": 32,
-    "sweden": 37,
+    "sweden": 36,
     "spain": 45,
     "italy": 28,
     "greece": 17,
     "poland": 12,
-    "south-africa": 14,
+    "south-africa": 15,
     "japan": 16,
     "canada": 18,
     "portugal": 7,
     "brazil": 7,
     "germany": 4,
     "netherlands": 3,
-    "united-kingdom": 8,
+    "united-kingdom": 7,
     "estonia": 5,
     "panama": 5,
     "uruguay": 3,
     "bulgaria": 2,
     "slovenia": 5,
-    "finland": 2,
     "switzerland": 2,
     "colombia": 2,
+    "finland": 3,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
-    "cyprus": 1,
     "ireland": 1,
+    "cyprus": 1,
     "czech-republic": 1,
     "all countries": 8,
     "united-states": 16
    },
-   "homes": 2094,
-   "homes_with_title": 2093,
-   "not_published": 424,
+   "homes": 2086,
+   "homes_with_title": 2085,
+   "not_published": 422,
    "not_published_sample": [
     {
      "path": "/homes/united-states",
@@ -602,18 +602,18 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "ccyBand": 16,
+    "ccyBand": 17,
     "gfeature": 30,
     "gband": 5,
-    "band": 73,
-    "feature": 227,
-    "setting": 24,
+    "band": 74,
+    "feature": 226,
+    "setting": 25,
     "beds": 34,
     "area": 15,
-    "combo": 51,
+    "combo": 50,
     "near": 13,
     "ptype": 13,
-    "regionBand": 59,
+    "regionBand": 58,
     "region": 48,
     "town": 2
    },
@@ -621,39 +621,39 @@
     "denmark": 59,
     "france": 55,
     "sweden": 51,
-    "spain": 71,
+    "spain": 70,
     "italy": 53,
     "greece": 41,
     "poland": 26,
-    "south-africa": 29,
-    "japan": 31,
+    "south-africa": 30,
+    "japan": 28,
     "canada": 31,
     "portugal": 22,
     "brazil": 12,
     "germany": 5,
     "netherlands": 4,
     "united-kingdom": 12,
-    "estonia": 9,
+    "estonia": 10,
     "panama": 10,
     "uruguay": 5,
     "bulgaria": 5,
     "slovenia": 9,
-    "finland": 2,
     "switzerland": 2,
     "colombia": 3,
+    "finland": 4,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
-    "cyprus": 1,
     "ireland": 1,
+    "cyprus": 1,
     "czech-republic": 1,
     "all countries": 54,
     "united-states": 32
    },
-   "homes": 2094,
-   "homes_with_title": 2093,
-   "not_published": 665,
+   "homes": 2086,
+   "homes_with_title": 2085,
+   "not_published": 660,
    "not_published_sample": [
     {
      "path": "/homes/united-states",
@@ -745,10 +745,6 @@
     },
     {
      "path": "/cheap-houses/under-500-per-sqm-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-latvia",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -893,6 +889,10 @@
     },
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -902,18 +902,18 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "ccyBand": 15,
+    "ccyBand": 16,
     "gfeature": 30,
     "gband": 5,
-    "band": 71,
-    "feature": 219,
+    "band": 70,
+    "feature": 218,
     "setting": 24,
     "beds": 34,
     "area": 14,
     "combo": 49,
-    "near": 11,
+    "near": 13,
     "ptype": 13,
-    "regionBand": 58,
+    "regionBand": 57,
     "region": 45,
     "town": 2
    },
@@ -921,12 +921,12 @@
     "denmark": 56,
     "france": 54,
     "sweden": 51,
-    "spain": 71,
+    "spain": 70,
     "italy": 52,
     "greece": 40,
     "poland": 26,
-    "south-africa": 29,
-    "japan": 30,
+    "south-africa": 30,
+    "japan": 27,
     "canada": 28,
     "portugal": 21,
     "brazil": 10,
@@ -938,22 +938,22 @@
     "uruguay": 5,
     "bulgaria": 5,
     "slovenia": 7,
-    "finland": 1,
     "switzerland": 2,
-    "colombia": 1,
+    "colombia": 2,
+    "finland": 1,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
-    "cyprus": 1,
     "ireland": 1,
+    "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 52,
+    "all countries": 54,
     "united-states": 32
    },
-   "homes": 2094,
-   "homes_with_title": 2093,
-   "not_published": 685,
+   "homes": 2086,
+   "homes_with_title": 2085,
+   "not_published": 680,
    "not_published_sample": [
     {
      "path": "/homes/united-states",
@@ -1045,10 +1045,6 @@
     },
     {
      "path": "/cheap-houses/under-500-per-sqm-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-latvia",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -1193,6 +1189,10 @@
     },
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
+     "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -1202,18 +1202,18 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "ccyBand": 15,
+    "ccyBand": 16,
     "gfeature": 30,
     "gband": 5,
-    "band": 71,
-    "feature": 219,
+    "band": 70,
+    "feature": 218,
     "setting": 24,
     "beds": 34,
     "area": 14,
     "combo": 49,
-    "near": 11,
+    "near": 13,
     "ptype": 13,
-    "regionBand": 58,
+    "regionBand": 57,
     "region": 45,
     "town": 2
    },
@@ -1221,12 +1221,12 @@
     "denmark": 56,
     "france": 54,
     "sweden": 51,
-    "spain": 71,
+    "spain": 70,
     "italy": 52,
     "greece": 40,
     "poland": 26,
-    "south-africa": 29,
-    "japan": 30,
+    "south-africa": 30,
+    "japan": 27,
     "canada": 28,
     "portugal": 21,
     "brazil": 10,
@@ -1238,22 +1238,22 @@
     "uruguay": 5,
     "bulgaria": 5,
     "slovenia": 7,
-    "finland": 1,
     "switzerland": 2,
-    "colombia": 1,
+    "colombia": 2,
+    "finland": 1,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
     "thailand": 1,
-    "cyprus": 1,
     "ireland": 1,
+    "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 52,
+    "all countries": 54,
     "united-states": 32
    },
-   "homes": 2094,
-   "homes_with_title": 2093,
-   "not_published": 685,
+   "homes": 2086,
+   "homes_with_title": 2085,
+   "not_published": 680,
    "not_published_sample": [
     {
      "path": "/homes/united-states",
@@ -1345,10 +1345,6 @@
     },
     {
      "path": "/cheap-houses/under-500-per-sqm-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/score-90-plus-in-latvia",
      "why": "buying rules of latvia not translated"
     },
     {
@@ -1494,15 +1490,19 @@
     {
      "path": "/cheap-houses/turnkey-in-tunisia",
      "why": "buying rules of tunisia not translated"
+    },
+    {
+     "path": "/cheap-houses/with-sea-view-in-tunisia",
+     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 662,
-  "spanish_pages_linked": 662
+  "english_pages_linked": 660,
+  "spanish_pages_linked": 660
  },
- "home_pages_linked": 3616,
+ "home_pages_linked": 3604,
  "failures": []
 }

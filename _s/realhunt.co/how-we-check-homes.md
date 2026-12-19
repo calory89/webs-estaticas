@@ -16,7 +16,7 @@ Last reading: advert removed | 177
 Last reading: the portal blocked the program | 441
 Last reading: no answer | 7
 Not read by the program yet, or not readable (social posts) | 36
-Marked as no longer for sale | 134
+Marked as no longer for sale | 142
 With the notice "we could not confirm this home is still for sale" | 410
 With a dated check by a person on their page | 3
 

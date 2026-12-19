@@ -1,4 +1,4 @@
-Title: Houses for sale in the United States (174, from €30,090)
+Title: Houses for sale in the United States (173, from €30,090)
 URL: https://realhunt.co/homes/united-states
 Updated: 2026-12-19
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 19 December 2026. Jump to the homes
 
-174 homes from €30,090 median €150,535
+173 homes from €30,090 median €150,535
 
 ### Three picks from this list
 
@@ -15,10 +15,10 @@ List last changed 19 December 2026. Jump to the homes
 - [CheapestNew€30,090Move-in-ready 3-bedroom house with a private backyard in Johnstown11th Ward, Pennsylvania134 m² · 3 bed · €225/m² · 13 days on RealHunt](https://realhunt.co/deal/us-johnstown-house-30k-dnjt)
 - [Most space for the moneyNew€41,6634,630 sq ft three-level house near downtown GoldsboroGoldsboro, North Carolina430 m² · 4 bed · €97/m² · 13 days on RealHunt](https://realhunt.co/deal/us-goldsboro-house-42k-oh1q)
 
-RealHunt lists 174 houses for sale in the United States today, priced from €30,090 to €880,077. The cheapest costs €30,090: [Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt), in 11th Ward (134 m², 3 bedrooms). The median price is €150,535 (€1,221/m²), against €93,200 (€773/m²) for the 2228 homes on RealHunt in 45 countries.
+RealHunt lists 173 houses for sale in the United States today, priced from €30,090 to €880,077. The cheapest costs €30,090: [Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt), in 11th Ward (134 m², 3 bedrooms). The median price is €150,535 (€1,196/m²), against €93,200 (€773/m²) for the 2228 homes on RealHunt in 45 countries.
 
 Homes
-174
+173
 
 From
 [€30,090](https://realhunt.co/deal/us-johnstown-house-30k-dnjt)
@@ -27,7 +27,7 @@ Median price
 €150,535
 
 Median per m²
-€1,221/m²
+€1,196/m²
 
 Median size
 154 m²
@@ -45,7 +45,7 @@ Data of 19 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 174, by score
+### The 30 best of 173, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/united-states/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=United+States)
 
@@ -80,11 +80,11 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 91New€120,0554-bedroom house with a sunroom, fireplace, covered patio and garageBinghamton, New York243 m² · 4 bed · €494/m² · 6 days on RealHuntA 4-bedroom, 2-bathroom house of 2,621 sq ft (about 244 m²) built in 1935 in Binghamton, New York.](https://realhunt.co/deal/us-binghamton-house-120k-lxnk)
 - [Score 91New€59,624Updated, move-in-ready 3-bedroom house with a garage in Evansville3rd Avenue, Indiana176 m² · 3 bed · €339/m² · 13 days on RealHuntAn updated, move-in-ready house of 1,896 sq ft (about 176 m²) with 3 bedrooms and a bathroom on N 3rd Avenue, Evansville, with a main-floor…](https://realhunt.co/deal/us-evansville-house-60k-whcl)
 
-Showing the 30 best-scored of 174 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 173 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 174
+### Compare the 30 cheapest of 173
 
-Median price per m² of this list: €1,221/m².
+Median price per m² of this list: €1,196/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt) | 11th Ward, Pennsylvania | €30,090 | 134 m² | €225/m² | 3 | 93 | 6 Dec 2026
@@ -118,21 +118,21 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [5-bedroom house with updated finishes and a basement in Decatur](https://realhunt.co/deal/us-decatur-house-60k-ghdu) | [Decatur, Illinois](https://realhunt.co/homes/united-states/illinois/decatur) | €60,087 | 253 m² | €237/m² | 5 | 93 | 6 Dec 2026
 [1915 row house with an updated kitchen, deck and basement in Baltimore](https://realhunt.co/deal/us-baltimore-townhouse-60k-vxmt) | Gilmor Street, Maryland | €60,180 | 167 m² | €360/m² | 2 | 92 | 6 Dec 2026
 
-### The 174 homes in numbers
+### The 173 homes in numbers
 
 - Size: half of them have 154 m² or more. The largest has 430 m²: [4,630 sq ft three-level house near downtown Goldsboro](https://realhunt.co/deal/us-goldsboro-house-42k-oh1q).
-- Bedrooms: 8 with 1 bedroom, 44 with 2, 68 with 3, 53 with 4 or more; 1 listing does not say.
-- Type: 39 apartments and 132 houses.
-- Setting: 3 by the sea, 24 in villages, 146 in towns.
-- Where: Illinois (49), Pennsylvania (27), Florida (22), Louisiana (10), New York (10), Indiana (7).
+- Bedrooms: 8 with 1 bedroom, 43 with 2, 68 with 3, 53 with 4 or more; 1 listing does not say.
+- Type: 39 apartments and 131 houses.
+- Setting: 3 by the sea, 24 in villages, 145 in towns.
+- Where: Illinois (49), Pennsylvania (27), Florida (22), Louisiana (10), New York (10), Indiana (6).
 - Lowest median price: Louisiana, €46,292 across 10 homes. Highest: Illinois, €439,993 across 49.
-- Extras named in the listings: 65 with a garden, 93 with a terrace, 68 with a garage, 15 with a pool, 36 with a fireplace, 2 with a sauna.
+- Extras named in the listings: 64 with a garden, 92 with a terrace, 67 with a garage, 15 with a pool, 36 with a fireplace, 2 with a sauna.
 - Scores: 78 to 95 out of 98. The best rated: [Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k).
-- Newest, added 19 December 2026: [Freshly styled three-bedroom cottage with porch and back deck in Alexandria](https://realhunt.co/deal/us-alexandria-cottage-126k-s9iz). 126 of these homes were added in the last 30 days.
+- Newest, added 19 December 2026: [Freshly styled three-bedroom cottage with porch and back deck in Alexandria](https://realhunt.co/deal/us-alexandria-cottage-126k-s9iz). 125 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €30,090 to €78,466, 58 homes with a median of 172 m², most often 3 bedrooms; from €78,466 to €232,100, 58 homes with a median of 133 m², most often 3 bedrooms; from €232,400 to €880,077, 58 homes with a median of 149 m², most often 2 bedrooms.
+Split into three groups of the same size by asking price: from €30,090 to €78,466, 58 homes with a median of 172 m², most often 3 bedrooms; from €78,466 to €232,100, 57 homes with a median of 133 m², most often 3 bedrooms; from €232,400 to €880,077, 58 homes with a median of 149 m², most often 2 bedrooms.
 
 ### Median price by region in the United States
 
@@ -145,7 +145,7 @@ Lee | 1 | €66,616
 Oklahoma | 1 | €68,917
 [Pennsylvania](https://realhunt.co/homes/united-states/pennsylvania) | 27 | €72,683
 Kansas | 1 | €73,475
-[Indiana](https://realhunt.co/homes/united-states/indiana) | 7 | €79,482
+[Indiana](https://realhunt.co/homes/united-states/indiana) | 6 | €79,482
 Iowa | 1 | €82,255
 West Virginia | 2 | €82,875
 [New York](https://realhunt.co/homes/united-states/new-york) | 10 | €83,087
@@ -200,16 +200,16 @@ Source: [Internal Revenue Service, FIRPTA withholding](https://www.irs.gov/indiv
 - A low price has a reason. [Spacious two-story four-bedroom house with split floor plan in Buffalo Estates, Tampa](https://realhunt.co/deal/us-tampa-8105-325k): 1964 home in suburban Tampa location.
 - 34 listings state a monthly community fee, of 11 EUR. Add it to your yearly costs.
 - 15 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 16 of 174 sit where our rough flood check reads medium or high. Each home page links the official flood map.
-- 2 of 174 are close to a motorway, a railway or an airport (high on our noise check).
-- 23 of 174 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 16 of 173 sit where our rough flood check reads medium or high. Each home page links the official flood map.
+- 2 of 173 are close to a motorway, a railway or an airport (high on our noise check).
+- 23 of 173 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
 - As a group these homes score lowest on price (51/100 on average) and highest on distance to an airport (94/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in the United States cost?
 
-Asking prices run from €30,090 to €880,077 across 174 homes. The median is €150,535, or €1,221/m².
+Asking prices run from €30,090 to €880,077 across 173 homes. The median is €150,535, or €1,196/m².
 
 #### What is the cheapest house for sale in the United States?
 
@@ -229,19 +229,19 @@ Among regions with at least 3 homes on RealHunt, Louisiana has the lowest median
 
 ### More searches in the United States
 
-By budget [Under €40,000 5](https://realhunt.co/homes/united-states/under-40000) [Under €50,000 21](https://realhunt.co/homes/united-states/under-50000) [Under €60,000 28](https://realhunt.co/homes/united-states/under-60000) [Under €80,000 62](https://realhunt.co/homes/united-states/under-80000) [Under €100,000 77](https://realhunt.co/homes/united-states/under-100000) [Under €150,000 87](https://realhunt.co/homes/united-states/under-150000) [Under €200,000 101](https://realhunt.co/homes/united-states/under-200000) [Under €300,000 140](https://realhunt.co/homes/united-states/under-300000)
+By budget [Under €40,000 5](https://realhunt.co/homes/united-states/under-40000) [Under €50,000 21](https://realhunt.co/homes/united-states/under-50000) [Under €60,000 28](https://realhunt.co/homes/united-states/under-60000) [Under €80,000 62](https://realhunt.co/homes/united-states/under-80000) [Under €100,000 77](https://realhunt.co/homes/united-states/under-100000) [Under €150,000 86](https://realhunt.co/homes/united-states/under-150000) [Under €200,000 100](https://realhunt.co/homes/united-states/under-200000) [Under €300,000 139](https://realhunt.co/homes/united-states/under-300000)
 
-By setting [By the sea 3](https://realhunt.co/homes/united-states/by-the-sea) [Village houses 24](https://realhunt.co/homes/united-states/village-houses) [In town 146](https://realhunt.co/homes/united-states/in-town)
+By setting [By the sea 3](https://realhunt.co/homes/united-states/by-the-sea) [Village houses 24](https://realhunt.co/homes/united-states/village-houses) [In town 145](https://realhunt.co/homes/united-states/in-town)
 
-By type [Apartments 39](https://realhunt.co/homes/united-states/apartments) [Houses 132](https://realhunt.co/homes/united-states/houses)
+By type [Apartments 39](https://realhunt.co/homes/united-states/apartments) [Houses 131](https://realhunt.co/homes/united-states/houses)
 
-By bedrooms [1 bedroom 8](https://realhunt.co/homes/united-states/1-bedroom) [2 bedrooms 44](https://realhunt.co/homes/united-states/2-bedroom) [3 bedrooms 68](https://realhunt.co/homes/united-states/3-bedroom) [4+ bedrooms 53](https://realhunt.co/homes/united-states/4-bedroom)
+By bedrooms [1 bedroom 8](https://realhunt.co/homes/united-states/1-bedroom) [2 bedrooms 43](https://realhunt.co/homes/united-states/2-bedroom) [3 bedrooms 68](https://realhunt.co/homes/united-states/3-bedroom) [4+ bedrooms 53](https://realhunt.co/homes/united-states/4-bedroom)
 
-By region [Illinois 49](https://realhunt.co/homes/united-states/illinois) [Pennsylvania 27](https://realhunt.co/homes/united-states/pennsylvania) [Florida 22](https://realhunt.co/homes/united-states/florida) [Louisiana 10](https://realhunt.co/homes/united-states/louisiana) [New York 10](https://realhunt.co/homes/united-states/new-york) [Indiana 7](https://realhunt.co/homes/united-states/indiana) [Michigan 6](https://realhunt.co/homes/united-states/michigan) [Maine 4](https://realhunt.co/homes/united-states/maine) [Ohio 4](https://realhunt.co/homes/united-states/ohio) [Wisconsin 4](https://realhunt.co/homes/united-states/wisconsin) [Arkansas 3](https://realhunt.co/homes/united-states/arkansas) [Minnesota 3](https://realhunt.co/homes/united-states/minnesota) [Mississippi 3](https://realhunt.co/homes/united-states/mississippi)
+By region [Illinois 49](https://realhunt.co/homes/united-states/illinois) [Pennsylvania 27](https://realhunt.co/homes/united-states/pennsylvania) [Florida 22](https://realhunt.co/homes/united-states/florida) [Louisiana 10](https://realhunt.co/homes/united-states/louisiana) [New York 10](https://realhunt.co/homes/united-states/new-york) [Indiana 6](https://realhunt.co/homes/united-states/indiana) [Michigan 6](https://realhunt.co/homes/united-states/michigan) [Maine 4](https://realhunt.co/homes/united-states/maine) [Ohio 4](https://realhunt.co/homes/united-states/ohio) [Wisconsin 4](https://realhunt.co/homes/united-states/wisconsin) [Arkansas 3](https://realhunt.co/homes/united-states/arkansas) [Minnesota 3](https://realhunt.co/homes/united-states/minnesota) [Mississippi 3](https://realhunt.co/homes/united-states/mississippi)
 
 By area [Boca Raton 4](https://realhunt.co/homes/united-states/boca-raton)
 
-By feature [Near a lake 16](https://realhunt.co/cheap-houses/near-a-lake-in-united-states) [With a garden 65](https://realhunt.co/cheap-houses/with-garden-in-united-states) [With a pool 15](https://realhunt.co/cheap-houses/with-pool-in-united-states) [Stone houses 4](https://realhunt.co/cheap-houses/stone-houses-in-united-states) [Cabins and cottages 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [With a terrace 93](https://realhunt.co/cheap-houses/with-a-terrace-in-united-states) [Move-in ready 23](https://realhunt.co/cheap-houses/turnkey-in-united-states) [To renovate 9](https://realhunt.co/cheap-houses/to-renovate-in-united-states) [With land 14](https://realhunt.co/cheap-houses/with-land-in-united-states) [With a fireplace 36](https://realhunt.co/cheap-houses/with-fireplace-in-united-states) [With a garage 68](https://realhunt.co/cheap-houses/with-garage-in-united-states) [Near an airport 127](https://realhunt.co/cheap-houses/near-an-airport-in-united-states) [Under €500/m² 56](https://realhunt.co/cheap-houses/under-500-per-sqm-in-united-states) [Score 90+ 53](https://realhunt.co/cheap-houses/score-90-plus-in-united-states) [New this month 126](https://realhunt.co/cheap-houses/new-this-month-in-united-states) [New this week 36](https://realhunt.co/cheap-houses/new-this-week-in-united-states) [Single-storey 7](https://realhunt.co/cheap-houses/single-storey-in-united-states) [Period features 14](https://realhunt.co/cheap-houses/with-period-features-in-united-states) [Quiet location 14](https://realhunt.co/cheap-houses/quiet-location-in-united-states) [Low community fee 11](https://realhunt.co/cheap-houses/low-community-fee-in-united-states) [Over 120 m² 130](https://realhunt.co/cheap-houses/over-120-sqm-in-united-states)
+By feature [Near a lake 16](https://realhunt.co/cheap-houses/near-a-lake-in-united-states) [With a garden 64](https://realhunt.co/cheap-houses/with-garden-in-united-states) [With a pool 15](https://realhunt.co/cheap-houses/with-pool-in-united-states) [Stone houses 4](https://realhunt.co/cheap-houses/stone-houses-in-united-states) [Cabins and cottages 10](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-states) [With a terrace 92](https://realhunt.co/cheap-houses/with-a-terrace-in-united-states) [Move-in ready 22](https://realhunt.co/cheap-houses/turnkey-in-united-states) [To renovate 9](https://realhunt.co/cheap-houses/to-renovate-in-united-states) [With land 14](https://realhunt.co/cheap-houses/with-land-in-united-states) [With a fireplace 36](https://realhunt.co/cheap-houses/with-fireplace-in-united-states) [With a garage 67](https://realhunt.co/cheap-houses/with-garage-in-united-states) [Near an airport 126](https://realhunt.co/cheap-houses/near-an-airport-in-united-states) [Under €500/m² 56](https://realhunt.co/cheap-houses/under-500-per-sqm-in-united-states) [Score 90+ 52](https://realhunt.co/cheap-houses/score-90-plus-in-united-states) [New this month 125](https://realhunt.co/cheap-houses/new-this-month-in-united-states) [New this week 36](https://realhunt.co/cheap-houses/new-this-week-in-united-states) [Single-storey 7](https://realhunt.co/cheap-houses/single-storey-in-united-states) [Period features 14](https://realhunt.co/cheap-houses/with-period-features-in-united-states) [Quiet location 14](https://realhunt.co/cheap-houses/quiet-location-in-united-states) [Low community fee 11](https://realhunt.co/cheap-houses/low-community-fee-in-united-states) [Over 120 m² 130](https://realhunt.co/cheap-houses/over-120-sqm-in-united-states)
 
 Rankings [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-united-states) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-united-states)
 
@@ -251,11 +251,11 @@ Near a city [Near Miami 19](https://realhunt.co/cheap-houses/near-miami)
 
 Neighbouring countries [Canada 47](https://realhunt.co/homes/canada) [Mexico 7](https://realhunt.co/homes/mexico)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 210](https://realhunt.co/homes/sweden) [Spain 165](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 56](https://realhunt.co/homes/south-africa) [Japan 49](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Finland 10](https://realhunt.co/homes/finland) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Romania 8](https://realhunt.co/homes/romania) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 210](https://realhunt.co/homes/sweden) [Spain 163](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 55](https://realhunt.co/homes/south-africa) [Japan 48](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Finland 9](https://realhunt.co/homes/finland) [Romania 8](https://realhunt.co/homes/romania) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 162 of these 174 homes were checked against the original listing in the last 30 days. 5 homes in the United States left RealHunt or were marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 161 of these 173 homes were checked against the original listing in the last 30 days. 5 homes in the United States left RealHunt or were marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
 
-These listings come from coldwellbanker.com (139), redfin.com (15), estately.com (8), green-acres.es (7), green-acres.fr (5). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from coldwellbanker.com (139), redfin.com (15), estately.com (8), green-acres.es (7), green-acres.fr (4). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in the United States](https://realhunt.co/alerts?country=United%20States)[Filter and sort these homes](https://realhunt.co/?country=United+States#filters)[See these homes on the map](https://realhunt.co/map?country=United+States)
 

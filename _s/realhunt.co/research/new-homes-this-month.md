@@ -35,7 +35,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 | Uruguay | 9 | €23,489 | €71,403 |
 | Ecuador | 8 | €41,052 | €66,040 |
 | Serbia | 7 | €64,000 | €86,000 |
-| Chile | 6 | €63,980 | €88,463 |
+| Chile | 6 | €63,980 | €94,292 |
 | Colombia | 6 | €37,421 | €72,291 |
 | Argentina | 5 | €71,063 | €84,548 |
 | Croatia | 3 | €25,000 | €110,000 |

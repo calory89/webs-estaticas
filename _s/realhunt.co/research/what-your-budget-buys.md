@@ -33,8 +33,8 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Spain | 2 | n/a | n/a | 3 | [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), €39,000, score 92 |
 | Switzerland | 2 | n/a | n/a | 2 | [70 m² modular house with heat pump, to move to your own plot](https://realhunt.co/deal/ch-lengnau-30k-26130), €32,300, score 92 |
 | Slovenia | 2 | n/a | n/a | 2 | [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y), €29,000, score 95 |
-| Uruguay | 2 | n/a | n/a | 3 | [3-bedroom house with a wood stove on a 302 m² plot in Rivera](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l), €40,039, score 91 |
 | Latvia | 2 | n/a | n/a | n/a | [10-room brick house with 6,400 m² of land by the forest in Staicele](https://realhunt.co/deal/lv-staicele-house-49k-idhj), €49,000, score 94 |
+| Uruguay | 2 | n/a | n/a | 3 | [3-bedroom house with a wood stove on a 302 m² plot in Rivera](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l), €40,039, score 91 |
 | Greece | 1 | n/a | n/a | n/a | [Two-level 1955 house near the sea in Charakopio, Koroni](https://realhunt.co/deal/gr-charakopio-house-50k-zgpe), €50,000, score 91 |
 | Colombia | 1 | n/a | n/a | 6 | [Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625), €37,421, score 93 |
 | Serbia | 1 | n/a | n/a | 2 | [Move-in ready 2-bedroom house with garden and land in Debeljaca, South Banat](https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k), €50,000, score 89 |

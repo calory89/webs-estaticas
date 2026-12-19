@@ -33,8 +33,8 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 - [109.000 € · Casa de pueblo de tres dormitorios con terraza de parra y vistas al mar en Mesenia](https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k) · Vasilitsi, Mesenia · nota 93 · 116 m² · 3 dorm.
 - [69.000 € · Antigua almazara convertida en casa con vistas al mar en Spartilas, Corfú](https://realhunt.co/es/deal/gr-spartilas-house-69k-zfaa) · Spartilas, Corfu · nota 93 · 173 m²
 - [85.000 € · Casa reformada de 3 dormitorios con vistas a la montaña y azotea en Katsidoni, Creta](https://realhunt.co/es/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Creta · nota 93 · 96 m² · 3 dorm.
-- [80.000 € · Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama](https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k) · Mikropoli, Drama · nota 92 · 148 m² · 3 dorm.
 - [72.000 € · Casa de pueblo en dos plantas con terraza en azotea en Mesa Mouliana, Creta](https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3) · Mesa Mouliana, Sitia · nota 92 · 160 m² · 2 dorm.
+- [80.000 € · Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama](https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k) · Mikropoli, Drama · nota 92 · 148 m² · 3 dorm.
 
 [Las 96 casas en Grecia](https://realhunt.co/es/homes/greece)
 

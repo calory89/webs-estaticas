@@ -1,6 +1,6 @@
 # Cheap homes in Chile: key facts and every home on RealHunt
 
-On 19 December 2026, RealHunt lists 7 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 7 homes is €88,463 (€615 per m², from the 7 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 7 homes this is a small sample, so the median for Chile is a rough guide.
+On 19 December 2026, RealHunt lists 7 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 7 homes is €94,292 (€615 per m², from the 7 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 7 homes this is a small sample, so the median for Chile is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/chile · Updated 19 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.pdf
@@ -10,7 +10,7 @@ Also as JSON: https://realhunt.co/data/countries/chile.json · PDF: https://real
 | Fact | Value |
 | --- | --- |
 | Homes on RealHunt | 7 (small sample) |
-| Median asking price | €88,463 |
+| Median asking price | €94,292 |
 | Median price per m² | €615 (7 homes with a known size) |
 | Median size | 160 m² |
 | Cheapest and most expensive | €63,980 · €210,220 |
@@ -29,7 +29,7 @@ https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61
 
 ### 5-bedroom house with two terraces and garden on a 480 m² plot in Colina, north of Santiago
 
-€88,463 · Villa El Olivar, Colina, Santiago Metropolitan Region · 160 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-03
+€94,292 · Villa El Olivar, Colina, Santiago Metropolitan Region · 160 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-03
 
 A 160 m² house on a large 480 m² plot in Villa El Olivar, Colina, 200 m from the Los Libertadores road. 5 bedrooms, 2 bathrooms, a utility room, 2 terraces, a front garden, a back patio and parking for 3 cars. Asking €88,463, about €553/m².
 

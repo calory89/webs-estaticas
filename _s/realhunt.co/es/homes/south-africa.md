@@ -1,4 +1,4 @@
-Título: Casas en venta en Sudáfrica (56, desde 21.997 €) · RealHunt
+Título: Casas en venta en Sudáfrica (55, desde 21.997 €) · RealHunt
 URL: https://realhunt.co/es/homes/south-africa
 Actualizado: 2026-12-19
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 
-56 viviendas desde 21.997 € mediana 53.382 €
+55 viviendas desde 21.997 € mediana 53.382 €
 
 ### Tres de esta lista
 
@@ -15,10 +15,10 @@ Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva21.997 €Casa de 2 dormitorios con un gran jardínKlerksdorp, North West84 m² · 2 dorm. · 262 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/za-klerksdorp-house-22k-10bl)
 - [Más metros por el dineroNueva56.756 €Casa de 3 dormitorios autónoma con cinco garajes y jardín ajardinadoVrede, Free State438 m² · 3 dorm. · 130 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/za-vrede-house-57k-gipi)
 
-RealHunt tiene hoy 56 casas en venta en Sudáfrica, con precios de 21.997 € a 227.255 €. La más barata cuesta 21.997 €: [Casa de 2 dormitorios con un gran jardín en Klerksdorp](https://realhunt.co/es/deal/za-klerksdorp-house-22k-10bl), en Klerksdorp (84 m², 2 dormitorios). El precio mediano es de 53.382 € (267 €/m²), frente a 93.200 € (773 €/m²) de las 2228 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 55 casas en venta en Sudáfrica, con precios de 21.997 € a 227.255 €. La más barata cuesta 21.997 €: [Casa de 2 dormitorios con un gran jardín en Klerksdorp](https://realhunt.co/es/deal/za-klerksdorp-house-22k-10bl), en Klerksdorp (84 m², 2 dormitorios). El precio mediano es de 53.382 € (267 €/m²), frente a 93.200 € (773 €/m²) de las 2228 viviendas de RealHunt en 45 países.
 
 Viviendas
-56
+55
 
 Desde
 [21.997 €](https://realhunt.co/es/deal/za-klerksdorp-house-22k-10bl)
@@ -30,7 +30,7 @@ Mediana por m²
 267 €/m²
 
 Tamaño mediano
-236 m²
+240 m²
 
 Mejor nota
 95
@@ -45,7 +45,7 @@ Datos del 19 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 56, por nota
+### Las 30 mejores de 55, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/south-africa/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=South+Africa)
 
@@ -57,7 +57,6 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 91Nueva59.847 €Casa de 4 dormitorios bien mantenida con patio cubierto y cuatro garajes en Struisbult, SpringsStruisbult, Gauteng303 m² · 4 dorm. · 198 €/m² · 6 días en RealHuntUna casa familiar pulcra y bien mantenida de aproximadamente 303 m² en Struisbult, Springs, Gauteng, en una parcela de 1.077 m² con jardines cuidados.](https://realhunt.co/es/deal/za-springs-house-60k-cco0)
 - [Nota 91Nueva50.331 €Casa de 3 dormitorios con apartamento, árboles frutales y piscina en una parcela de 1.790 m²Despatch, Eastern Cape240 m² · 3 dorm. · 210 €/m² · 6 días en RealHuntUna casa consolidada de 3 dormitorios y 2 baños de aproximadamente 240 m² cerca de la entrada occidental a Despatch, Cabo Oriental, en una parcela…](https://realhunt.co/es/deal/za-despatch-house-50k-iebx)
 - [Nota 91Nueva69.607 €Casa de 3 dormitorios con piscina, apartamento y garaje doble en 1.348 m²Johannesburg South, Gauteng325 m² · 3 dorm. · 214 €/m² · 6 días en RealHuntUna casa de 3 dormitorios bien cuidada de aproximadamente 325 m² en Johannesburg South en una parcela de 1.348 m², con tres áreas de estar, cocina…](https://realhunt.co/es/deal/za-johannesburg-south-house-70k-agte)
-- [Nota 9143.906 €Casa de 3 dormitorios con mirador, garaje y amplio patio en Noycedale, NigelNoycedale, Gauteng150 m² · 3 dorm. · 293 €/m² · 16 días en RealHuntUna casa familiar en una parcela espaciosa en Noycedale, Nigel.](https://realhunt.co/es/deal/za-noycedale-house-44k-suc4)
 - [Nota 91Nueva142.166 €Casa de 5 dormitorios con jardín y piscinaBrakpan, Gauteng361 m² · 5 dorm. · 394 €/m² · 9 días en RealHuntLa vivienda cuenta con cinco dormitorios, tres baños, un estudio y varias salas de estar.](https://realhunt.co/es/deal/za-brakpan-five-bedroom-house-garden-pool-142k)
 - [Nota 90Nueva49.795 €Casa de 3 dormitorios con apartamento independiente en Rensburg, HeidelbergRensburg, Gauteng340 m² · 3 dorm. · 146 €/m² · 6 días en RealHuntUna casa de 3 dormitorios en la zona tranquila de Rensburg, Heidelberg, Gauteng, en una parcela de aproximadamente 1.190 m², con un salón…](https://realhunt.co/es/deal/za-heidelberg-house-50k-llax)
 - [Nota 90Nueva48.271 €Casa de 3 dormitorios con apartamento y jardín grande en el centro de BrakpanBrakpan, Gauteng200 m² · 3 dorm. · 241 €/m² · 6 días en RealHuntUna casa de 3 dormitorios de aproximadamente 200 m² en el centro de Brakpan, Gauteng, en una parcela de 991 m², con cocina equipada y zona de…](https://realhunt.co/es/deal/za-brakpan-house-48k-fjmf)
@@ -79,10 +78,11 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 85Nueva47.732 €Casa de 3 dormitorios con jardín cuidado en Visagie Park, NigelVisagie Park, Gauteng162 m² · 3 dorm. · 295 €/m² · 5 días en RealHuntUna casa de 3 dormitorios de aproximadamente 162 m² en Visagie Park, Nigel, Gauteng, en una parcela de 935 m², con dormitorios con moqueta…](https://realhunt.co/es/deal/za-nigel-house-48k-88r7)
 - [Nota 85Nueva45.512 €Casa familiar de 3 dormitorios con garaje y jardín grande en Bosmont, JohannesburgoBosmont, Johannesburg3 dorm. · 5 días en RealHuntUna casa familiar de 3 dormitorios en Bosmont, cerca de escuelas y transporte público.](https://realhunt.co/es/deal/za-bosmont-house-46k-htno)
 - [Nota 85Nueva39.019 €Casa de 2 dormitorios en 1.5 hectáreas cerca de la presa Weltevreden DamWeltevreden Dam, Koppies190 m² · 2 dorm. · 205 €/m² · 5 días en RealHuntUna parcela de 1.54 hectáreas cerca de Weltevreden Dam con una casa de 2 dormitorios y 2 baños con sala de estar, comedor, cocina y oficina, un…](https://realhunt.co/es/deal/za-weltevreden-dam-house-39k-f7ty)
+- [Nota 85Nueva56.756 €Casa de 3 dormitorios autónoma con cinco garajes y jardín ajardinadoVrede, Free State438 m² · 3 dorm. · 130 €/m² · 5 días en RealHuntUna gran casa de 3 dormitorios de unos 438 m² en una zona tranquila de Vrede, Free State, en una parcela de unos 2.970 m², totalmente autónoma con…](https://realhunt.co/es/deal/za-vrede-house-57k-gipi)
 
-Se muestran las 30 con mejor nota de 56 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 55 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 56 viviendas, de más barata a más cara
+### Compara las 55 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 267 €/m².
 
@@ -97,7 +97,6 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa familiar de 3 dormitorios en una parcela de 981 m² en Collerville, Klerksdorp](https://realhunt.co/es/deal/za-klerksdorp-house-43k-b36u) | Collerville, North West | 42.567 € | 199 m² | 214 €/m² | 3 | 82 | 14 dic 2026
 [Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, Brakpan](https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr) | Tsakane Ext 5, Gauteng | 42.781 € | 141 m² | 303 €/m² | 2 | 92 | 3 dic 2026
 [Moderna casa adosada de 2 dormitorios con patio y piscina comunitaria en Radiokop, Roodepoort](https://realhunt.co/es/deal/za-belvedere-complex-townhouse-43k-mps9) | Belvedere complex, Roodepoort | 42.947 € | 126 m² | 341 €/m² | 2 | 94 | 3 dic 2026
-[Casa de 3 dormitorios con mirador, garaje y amplio patio en Noycedale, Nigel](https://realhunt.co/es/deal/za-noycedale-house-44k-suc4) | Noycedale, Gauteng | 43.906 € | 150 m² | 293 €/m² | 3 | 91 | 3 dic 2026
 [Casa Karoo renovada de 3 dormitorios con suelos de madera y garaje en Touws River](https://realhunt.co/es/deal/za-touws-river-house-45k-9m72) | Schoemansville, Western Cape | 44.886 € | 260 m² | 173 €/m² | 3 | 87 | 14 dic 2026
 [Casa familiar de 3 dormitorios con garaje y jardín grande en Bosmont, Johannesburgo](https://realhunt.co/es/deal/za-bosmont-house-46k-htno) | Bosmont, Johannesburg | 45.512 € | · | · | 3 | 85 | 14 dic 2026
 [Casa de dos pisos con 5 dormitorios y garaje doble en Motherwell](https://realhunt.co/es/deal/za-motherwell-nu5-house-46k-5awt) | Motherwell NU5, Nelson Mandela Bay | 46.114 € | 166 m² | 278 €/m² | 5 | 81 | 14 dic 2026
@@ -144,21 +143,21 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa familiar de 4 dormitorios con jardín y sala de braai en Kempton Park, Gauteng](https://realhunt.co/es/deal/za-kempton-park-family-house-garden-braai-room-211k) | Kempton Park, Gauteng | 211.136 € | 641 m² | 329 €/m² | 4 | 87 | 10 dic 2026
 [Casa con carácter de 4 dormitorios, piscina y apartamento independiente en Gqeberha, Eastern Cape](https://realhunt.co/es/deal/za-gqeberha-character-house-pool-flatlet-227k) | Gqeberha, Eastern Cape | 227.255 € | 412 m² | 552 €/m² | 4 | 82 | 10 dic 2026
 
-### Las 56 viviendas en cifras
+### Las 55 viviendas en cifras
 
-- Tamaño: la mitad tiene 236 m² o más. La más grande tiene 647 m²: [Casa rústica de 4 dormitorios con piscina y jardines en Klerksdorp, North West](https://realhunt.co/es/deal/za-klerksdorp-rustic-house-pool-gardens-158k).
-- Dormitorios: 5 con 2 dormitorios, 38 con 3, 13 con 4 o más.
-- Tipo: 1 piso y 49 casas.
+- Tamaño: la mitad tiene 240 m² o más. La más grande tiene 647 m²: [Casa rústica de 4 dormitorios con piscina y jardines en Klerksdorp, North West](https://realhunt.co/es/deal/za-klerksdorp-rustic-house-pool-gardens-158k).
+- Dormitorios: 5 con 2 dormitorios, 37 con 3, 13 con 4 o más.
+- Tipo: 1 piso y 48 casas.
 - Entorno: 3 junto al mar, 5 en pueblos, 43 en ciudad.
-- Dónde: Gauteng (25), North West (9), Free State (4), Western Cape (4), Mpumalanga (3), Eastern Cape (2).
+- Dónde: Gauteng (24), North West (9), Free State (4), Western Cape (4), Mpumalanga (3), Eastern Cape (2).
 - Precio mediano más bajo: North West, 42.567 € entre 9 viviendas. El más alto: Western Cape, 158.550 € entre 4.
-- Extras que mencionan los anuncios: 40 con jardín, 20 con terraza, 39 con garaje, 20 con piscina, 10 con chimenea, 1 con sauna.
+- Extras que mencionan los anuncios: 39 con jardín, 20 con terraza, 38 con garaje, 20 con piscina, 10 con chimenea, 1 con sauna.
 - Notas: de 78 a 95 sobre 98. La de mejor nota: [Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg).
-- La más reciente, añadida el 14 de diciembre de 2026: [Casa de 3 dormitorios con suelos de madera en una parcela de 1.123 m² en Selection Park, Springs](https://realhunt.co/es/deal/za-springs-house-46k-ak7t). 56 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 14 de diciembre de 2026: [Casa de 3 dormitorios con suelos de madera en una parcela de 1.123 m² en Selection Park, Springs](https://realhunt.co/es/deal/za-springs-house-46k-ak7t). 55 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 21.997 € a 48.271 €, 19 viviendas con una mediana de 175 m², casi siempre con 3 dormitorios; de 48.341 € a 59.847 €, 18 viviendas con una mediana de 270 m², casi siempre con 3 dormitorios; de 68.981 € a 227.255 €, 19 viviendas con una mediana de 320 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 21.997 € a 48.271 €, 18 viviendas con una mediana de 175 m², casi siempre con 3 dormitorios; de 48.341 € a 68.981 €, 19 viviendas con una mediana de 270 m², casi siempre con 3 dormitorios; de 69.607 € a 227.255 €, 18 viviendas con una mediana de 320 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Sudáfrica
 
@@ -171,10 +170,10 @@ Nelson Mandela Bay | 1 | 46.114 €
 Klerksdorp | 1 | 46.164 €
 [Mpumalanga](https://realhunt.co/es/homes/south-africa/mpumalanga) | 3 | 53.008 €
 Colchester | 1 | 57.738 €
-[Gauteng](https://realhunt.co/es/homes/south-africa/gauteng) | 25 | 59.049 €
 Rustenburg | 2 | 59.328 €
 Potchefstroom | 1 | 59.328 €
 [Free State](https://realhunt.co/es/homes/south-africa/free-state) | 4 | 59.747 €
+[Gauteng](https://realhunt.co/es/homes/south-africa/gauteng) | 24 | 59.847 €
 [Western Cape](https://realhunt.co/es/homes/south-africa/western-cape) | 4 | 158.550 €
 Eastern Cape | 2 | 227.255 €
 
@@ -200,14 +199,14 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- 1 de los 56 anuncios no indica la superficie, así que su precio por m² no se puede comparar.
+- 1 de los 55 anuncios no indica la superficie, así que su precio por m² no se puede comparar.
 - En conjunto, estas viviendas puntúan más bajo en precio (57/100 de media) y más alto en espacio (82/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Sudáfrica?
 
-Los precios de venta van de 21.997 € a 227.255 € entre 56 viviendas. La mediana es de 53.382 € (267 €/m²).
+Los precios de venta van de 21.997 € a 227.255 € entre 55 viviendas. La mediana es de 53.382 € (267 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Sudáfrica?
 
@@ -227,29 +226,29 @@ Entre las regiones con al menos 3 viviendas en RealHunt, North West tiene el pre
 
 ### Más búsquedas en Sudáfrica
 
-Por presupuesto [Menos de 40.000 € 6](https://realhunt.co/es/homes/south-africa/under-40000) [Menos de 50.000 € 21](https://realhunt.co/es/homes/south-africa/under-50000) [Menos de 80.000 € 40](https://realhunt.co/es/homes/south-africa/under-80000) [Menos de 150.000 € 46](https://realhunt.co/es/homes/south-africa/under-150000)
+Por presupuesto [Menos de 40.000 € 6](https://realhunt.co/es/homes/south-africa/under-40000) [Menos de 50.000 € 20](https://realhunt.co/es/homes/south-africa/under-50000) [Menos de 80.000 € 39](https://realhunt.co/es/homes/south-africa/under-80000) [Menos de 150.000 € 45](https://realhunt.co/es/homes/south-africa/under-150000)
 
 Por entorno [Junto al mar 3](https://realhunt.co/es/homes/south-africa/by-the-sea) [Casas de pueblo 5](https://realhunt.co/es/homes/south-africa/village-houses) [En ciudad 43](https://realhunt.co/es/homes/south-africa/in-town)
 
-Por tipo [Casas 49](https://realhunt.co/es/homes/south-africa/houses)
+Por tipo [Casas 48](https://realhunt.co/es/homes/south-africa/houses)
 
-Por dormitorios [2 dormitorios 5](https://realhunt.co/es/homes/south-africa/2-bedroom) [3 dormitorios 38](https://realhunt.co/es/homes/south-africa/3-bedroom) [4 o más dormitorios 13](https://realhunt.co/es/homes/south-africa/4-bedroom)
+Por dormitorios [2 dormitorios 5](https://realhunt.co/es/homes/south-africa/2-bedroom) [3 dormitorios 37](https://realhunt.co/es/homes/south-africa/3-bedroom) [4 o más dormitorios 13](https://realhunt.co/es/homes/south-africa/4-bedroom)
 
-Por región [Gauteng 25](https://realhunt.co/es/homes/south-africa/gauteng) [North West 9](https://realhunt.co/es/homes/south-africa/north-west) [Free State 4](https://realhunt.co/es/homes/south-africa/free-state) [Western Cape 4](https://realhunt.co/es/homes/south-africa/western-cape) [Mpumalanga 3](https://realhunt.co/es/homes/south-africa/mpumalanga)
+Por región [Gauteng 24](https://realhunt.co/es/homes/south-africa/gauteng) [North West 9](https://realhunt.co/es/homes/south-africa/north-west) [Free State 4](https://realhunt.co/es/homes/south-africa/free-state) [Western Cape 4](https://realhunt.co/es/homes/south-africa/western-cape) [Mpumalanga 3](https://realhunt.co/es/homes/south-africa/mpumalanga)
 
-Por característica [Con jardín 40](https://realhunt.co/es/cheap-houses/with-garden-in-south-africa) [Con piscina 20](https://realhunt.co/es/cheap-houses/with-pool-in-south-africa) [Con terraza 21](https://realhunt.co/es/cheap-houses/with-a-terrace-in-south-africa) [Para entrar a vivir 4](https://realhunt.co/es/cheap-houses/turnkey-in-south-africa) [Con terreno 4](https://realhunt.co/es/cheap-houses/with-land-in-south-africa) [Con chimenea 10](https://realhunt.co/es/cheap-houses/with-fireplace-in-south-africa) [Con garaje 39](https://realhunt.co/es/cheap-houses/with-garage-in-south-africa) [Cerca de un aeropuerto 25](https://realhunt.co/es/cheap-houses/near-an-airport-in-south-africa) [Menos de 500 €/m² 47](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-south-africa) [Más de 100 m² por menos de 50.000 € 18](https://realhunt.co/es/cheap-houses/over-100-sqm-under-50000-in-south-africa) [Nota 90 o más 14](https://realhunt.co/es/cheap-houses/score-90-plus-in-south-africa) [Nuevas esta semana 35](https://realhunt.co/es/cheap-houses/new-this-week-in-south-africa) [De una planta 3](https://realhunt.co/es/cheap-houses/single-storey-in-south-africa) [Más de 120 m² 50](https://realhunt.co/es/cheap-houses/over-120-sqm-in-south-africa)
+Por característica [Con jardín 39](https://realhunt.co/es/cheap-houses/with-garden-in-south-africa) [Con piscina 20](https://realhunt.co/es/cheap-houses/with-pool-in-south-africa) [Con terraza 21](https://realhunt.co/es/cheap-houses/with-a-terrace-in-south-africa) [Para entrar a vivir 4](https://realhunt.co/es/cheap-houses/turnkey-in-south-africa) [Con terreno 4](https://realhunt.co/es/cheap-houses/with-land-in-south-africa) [Con chimenea 10](https://realhunt.co/es/cheap-houses/with-fireplace-in-south-africa) [Con garaje 38](https://realhunt.co/es/cheap-houses/with-garage-in-south-africa) [Cerca de un aeropuerto 25](https://realhunt.co/es/cheap-houses/near-an-airport-in-south-africa) [Menos de 500 €/m² 46](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-south-africa) [Más de 100 m² por menos de 50.000 € 17](https://realhunt.co/es/cheap-houses/over-100-sqm-under-50000-in-south-africa) [Nota 90 o más 13](https://realhunt.co/es/cheap-houses/score-90-plus-in-south-africa) [Nuevas esta semana 35](https://realhunt.co/es/cheap-houses/new-this-week-in-south-africa) [De una planta 3](https://realhunt.co/es/cheap-houses/single-storey-in-south-africa) [Más de 120 m² 49](https://realhunt.co/es/cheap-houses/over-120-sqm-in-south-africa)
 
 Clasificaciones [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-south-africa) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-south-africa)
 
-Por característica y presupuesto [Casas, menos de 100.000 € 34](https://realhunt.co/es/cheap-houses/houses-under-100000-in-south-africa) [Con jardín, menos de 100.000 € 30](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-south-africa) [Casas, menos de 50.000 € 18](https://realhunt.co/es/cheap-houses/houses-under-50000-in-south-africa) [Con jardín, menos de 50.000 € 14](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-south-africa)
+Por característica y presupuesto [Casas, menos de 100.000 € 33](https://realhunt.co/es/cheap-houses/houses-under-100000-in-south-africa) [Con jardín, menos de 100.000 € 29](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-south-africa) [Casas, menos de 50.000 € 17](https://realhunt.co/es/cheap-houses/houses-under-50000-in-south-africa) [Con jardín, menos de 50.000 € 13](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-south-africa)
 
-En libras y en dólares [Menos de 50.000 dólares 16](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-south-africa)
+En libras y en dólares [Menos de 50.000 libras 35](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-south-africa) [Menos de 50.000 dólares 15](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-south-africa)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 210](https://realhunt.co/es/homes/sweden) [Estados Unidos 174](https://realhunt.co/es/homes/united-states) [España 165](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Japón 49](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Finlandia 10](https://realhunt.co/es/homes/finland) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Rumanía 8](https://realhunt.co/es/homes/romania) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 210](https://realhunt.co/es/homes/sweden) [Estados Unidos 173](https://realhunt.co/es/homes/united-states) [España 163](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Japón 48](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 8](https://realhunt.co/es/homes/romania) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 56 de estas 56 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 55 de estas 55 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.fr (35), green-acres.es (16), za.green-acres.com (5). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (35), green-acres.es (16), za.green-acres.com (4). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Sudáfrica](https://realhunt.co/es/alerts?country=South%20Africa)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=South+Africa#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=South+Africa)
 

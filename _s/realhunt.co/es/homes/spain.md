@@ -1,4 +1,4 @@
-Título: Casas en venta en España (165, desde 39.000 €) · RealHunt
+Título: Casas en venta en España (163, desde 39.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/spain
 Actualizado: 2026-12-19
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 18 de diciembre de 2026. Ir a las viviendas
 
-165 viviendas desde 39.000 € mediana 119.500 €
+163 viviendas desde 39.000 € mediana 120.000 €
 
 ### Tres de esta lista
 
@@ -15,22 +15,22 @@ Lista cambiada por última vez el 18 de diciembre de 2026. Ir a las viviendas
 - [La más barata39.000 €Casa de 3 dormitorios con terrazaNacimiento, Almería100 m² · 3 dorm. · 390 €/m² · 79 días en RealHunt](https://realhunt.co/es/deal/es-nacimiento-39k-60637)
 - [Más metros por el dineroNueva85.000 €Casa de pueblo de 350 m² en muy buen estado con garajeVillacé, León350 m² · 3 dorm. · 243 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/es-villace-house-85k-1ckw)
 
-RealHunt tiene hoy 165 casas en venta en España, con precios de 39.000 € a 348.000 €. La más barata cuesta 39.000 €: [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), en Nacimiento (100 m², 3 dormitorios). El precio mediano es de 119.500 € (1.225 €/m²), frente a 93.200 € (773 €/m²) de las 2228 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 163 casas en venta en España, con precios de 39.000 € a 348.000 €. La más barata cuesta 39.000 €: [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), en Nacimiento (100 m², 3 dormitorios). El precio mediano es de 120.000 € (1.213 €/m²), frente a 93.200 € (773 €/m²) de las 2228 viviendas de RealHunt en 45 países.
 
 Viviendas
-165
+163
 
 Desde
 [39.000 €](https://realhunt.co/es/deal/es-nacimiento-39k-60637)
 
 Precio mediano
-119.500 €
+120.000 €
 
 Mediana por m²
-1.225 €/m²
+1.213 €/m²
 
 Tamaño mediano
-100 m²
+101 m²
 
 Mejor nota
 95
@@ -45,7 +45,7 @@ Datos del 19 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 165, por nota
+### Las 30 mejores de 163, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/spain/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Spain)
 
@@ -80,11 +80,11 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 8870.000 €Casa de 3 dormitorios con jardínGáldar, Las Palmas54 m² · 3 dorm. · 1.296 €/m² · 79 días en RealHunt70.000 € por 54 m² y 3 dormitorios en Gáldar (Las Palmas), unos 1.296 €/m².](https://realhunt.co/es/deal/es-galdar-70k-15615)
 - [Nota 8859.900 €Casa de 5 dormitorios con terrazaCehegín, Murcia200 m² · 5 dorm. · 300 €/m² · 79 días en RealHunt59.900 € por 200 m² y 5 dormitorios en Cehegín (Murcia), unos 300 €/m².](https://realhunt.co/es/deal/es-cehegin-59k-77832)
 
-Se muestran las 30 con mejor nota de 165 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 163 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 30 más baratas de 165
+### Compara las 30 más baratas de 163
 
-Precio mediano por m² de esta lista: 1.225 €/m².
+Precio mediano por m² de esta lista: 1.213 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637) | Nacimiento, Almería | 39.000 € | 100 m² | 390 €/m² | 3 | 92 | 1 oct 2026
@@ -118,21 +118,21 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 4 dormitorios en Flix](https://realhunt.co/es/deal/es-flix-80k-33800) | Flix, Tarragona | 80.000 € | 152 m² | 526 €/m² | 4 | 85 | 1 oct 2026
 [Casa reformada de 2 dormitorios con jardín, terraza y garaje en Morla de la Valdería, León](https://realhunt.co/es/deal/es-morla-de-la-valderia-renovated-house-garden-terrace-garage-80k) | Morla de la Valdería, León | 80.000 € | 111 m² | 721 €/m² | 2 | 87 | 28 nov 2026
 
-### Las 165 viviendas en cifras
+### Las 163 viviendas en cifras
 
-- Tamaño: la mitad tiene 100 m² o más. La más grande tiene 355 m²: [Casa de 5 dormitorios con vistas a la montaña en Parres](https://realhunt.co/es/deal/es-parres-90k-15042).
-- Dormitorios: 30 con 1 dormitorio, 51 con 2, 45 con 3, 35 con 4 o más; 4 anuncios no lo indican.
-- Tipo: 51 pisos y 111 casas.
-- Entorno: 39 junto al mar, 104 en pueblos, 16 en ciudad.
-- Dónde: Alicante (34), Granada (20), Murcia (19), Almería (16), Madrid (9), Málaga (9).
+- Tamaño: la mitad tiene 101 m² o más. La más grande tiene 355 m²: [Casa de 5 dormitorios con vistas a la montaña en Parres](https://realhunt.co/es/deal/es-parres-90k-15042).
+- Dormitorios: 28 con 1 dormitorio, 51 con 2, 45 con 3, 35 con 4 o más; 4 anuncios no lo indican.
+- Tipo: 50 pisos y 110 casas.
+- Entorno: 39 junto al mar, 103 en pueblos, 15 en ciudad.
+- Dónde: Alicante (32), Granada (20), Murcia (19), Almería (16), Madrid (9), Málaga (9).
 - Precio mediano más bajo: Castellón, 65.000 € entre 3 viviendas. El más alto: Tenerife, 196.000 € entre 9.
-- Extras que mencionan los anuncios: 44 con jardín, 125 con terraza, 44 con garaje, 42 con piscina, 49 con chimenea.
+- Extras que mencionan los anuncios: 44 con jardín, 123 con terraza, 44 con garaje, 41 con piscina, 49 con chimenea.
 - Notas: de 72 a 95 sobre 98. La de mejor nota: [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718).
 - La más reciente, añadida el 18 de diciembre de 2026: [Casa de pueblo de 350 m² en muy buen estado con garaje en Villacé](https://realhunt.co/es/deal/es-villace-house-85k-1ckw). 54 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 39.000 € a 93.000 €, 55 viviendas con una mediana de 100 m², casi siempre con 2 dormitorios; de 94.900 € a 155.000 €, 55 viviendas con una mediana de 104 m², casi siempre con 3 dormitorios; de 158.000 € a 348.000 €, 55 viviendas con una mediana de 91 m², casi siempre con 2 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 39.000 € a 93.000 €, 54 viviendas con una mediana de 100 m², casi siempre con 2 dormitorios; de 93.000 € a 158.000 €, 55 viviendas con una mediana de 111 m², casi siempre con 3 dormitorios; de 159.000 € a 348.000 €, 54 viviendas con una mediana de 95 m², casi siempre con 2 dormitorios.
 
 ### Precio mediano por región en España
 
@@ -157,7 +157,7 @@ Valladolid | 1 | 138.000 €
 Albacete | 1 | 139.000 €
 Toledo | 1 | 139.900 €
 [Valencia](https://realhunt.co/es/homes/spain/valencia) | 6 | 145.000 €
-[Alicante](https://realhunt.co/es/homes/spain/alicante) | 34 | 149.000 €
+[Alicante](https://realhunt.co/es/homes/spain/alicante) | 32 | 149.950 €
 [Madrid](https://realhunt.co/es/homes/spain/madrid) | 9 | 169.000 €
 Teruel | 2 | 177.000 €
 La Palma | 1 | 178.000 €
@@ -176,7 +176,7 @@ Compra libre
 
 ¿Pueden comprar los extranjeros? Sí, sin restricciones en la actualidad; el gobierno ha propuesto un impuesto del 100% sobre (o prohibición de) compradores no residentes no comunitarios, no promulgado.
 
-Los impuestos y gastos añaden alrededor de un 7,5 a 14 % al precio: Obra nueva: 10% de IVA + 0,5-1,5% de AJD (Actos Jurídicos Documentados) + notario 0,5-1% + abogado 1-2%; segunda mano: Impuesto sobre Transmisiones Patrimoniales (ITP) del 6-11% en lugar de IVA y AJD. En la vivienda mediana de esta página (119.500 €) son de 8.963 € a 16.730 €, es decir, de 128.463 € a 136.230 € en total.
+Los impuestos y gastos añaden alrededor de un 7,5 a 14 % al precio: Obra nueva: 10% de IVA + 0,5-1,5% de AJD (Actos Jurídicos Documentados) + notario 0,5-1% + abogado 1-2%; segunda mano: Impuesto sobre Transmisiones Patrimoniales (ITP) del 6-11% en lugar de IVA y AJD. En la vivienda mediana de esta página (120.000 €) son de 9.000 € a 16.800 €, es decir, de 129.000 € a 136.800 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 3.000 € a 5.600 €; sobre 80.000 €, de 6.000 € a 11.200 €; sobre 150.000 €, de 11.250 € a 21.000 €.
 
@@ -196,19 +196,19 @@ Fuente: [Ministerio de Asuntos Exteriores, Número de Identidad de Extranjero (N
 
 ### En qué fijarse antes de comprar
 
-- 3 de los 165 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
-- 52 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 9 de 165 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
-- 4 de 165 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 94 de 165 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
-- 1 de 165 muestra una posición aproximada en el mapa: el anuncio da la localidad, no la calle.
+- 3 de los 163 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
+- 51 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
+- 9 de 163 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
+- 4 de 163 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 92 de 163 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- 1 de 163 muestra una posición aproximada en el mapa: el anuncio da la localidad, no la calle.
 - En conjunto, estas viviendas puntúan más bajo en gastos de compra (28/100 de media) y más alto en cercanía a un aeropuerto (86/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en España?
 
-Los precios de venta van de 39.000 € a 348.000 € entre 165 viviendas. La mediana es de 119.500 € (1.225 €/m²).
+Los precios de venta van de 39.000 € a 348.000 € entre 163 viviendas. La mediana es de 120.000 € (1.213 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en España?
 
@@ -220,7 +220,7 @@ Sí, sin restricciones en la actualidad; el gobierno ha propuesto un impuesto de
 
 #### ¿Cuáles son los gastos de compra en España?
 
-Alrededor de un 7,5 a 14 % además del precio: Obra nueva: 10% de IVA + 0,5-1,5% de AJD (Actos Jurídicos Documentados) + notario 0,5-1% + abogado 1-2%; segunda mano: Impuesto sobre Transmisiones Patrimoniales (ITP) del 6-11% en lugar de IVA y AJD. En la vivienda mediana de esta página (119.500 €) son de 8.963 € a 16.730 €. Información general, no asesoramiento fiscal.
+Alrededor de un 7,5 a 14 % además del precio: Obra nueva: 10% de IVA + 0,5-1,5% de AJD (Actos Jurídicos Documentados) + notario 0,5-1% + abogado 1-2%; segunda mano: Impuesto sobre Transmisiones Patrimoniales (ITP) del 6-11% en lugar de IVA y AJD. En la vivienda mediana de esta página (120.000 €) son de 9.000 € a 16.800 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en España?
 
@@ -228,35 +228,35 @@ Entre las regiones con al menos 3 viviendas en RealHunt, Castellón tiene el pre
 
 ### Más búsquedas en España
 
-Por presupuesto [Menos de 60.000 € 11](https://realhunt.co/es/homes/spain/under-60000) [Menos de 80.000 € 33](https://realhunt.co/es/homes/spain/under-80000) [Menos de 100.000 € 77](https://realhunt.co/es/homes/spain/under-100000) [Menos de 150.000 € 108](https://realhunt.co/es/homes/spain/under-150000) [Menos de 200.000 € 154](https://realhunt.co/es/homes/spain/under-200000)
+Por presupuesto [Menos de 60.000 € 11](https://realhunt.co/es/homes/spain/under-60000) [Menos de 80.000 € 33](https://realhunt.co/es/homes/spain/under-80000) [Menos de 100.000 € 75](https://realhunt.co/es/homes/spain/under-100000) [Menos de 150.000 € 106](https://realhunt.co/es/homes/spain/under-150000) [Menos de 200.000 € 152](https://realhunt.co/es/homes/spain/under-200000)
 
-Por entorno [Junto al mar 39](https://realhunt.co/es/homes/spain/by-the-sea) [Casas de pueblo 104](https://realhunt.co/es/homes/spain/village-houses) [En ciudad 16](https://realhunt.co/es/homes/spain/in-town)
+Por entorno [Junto al mar 39](https://realhunt.co/es/homes/spain/by-the-sea) [Casas de pueblo 103](https://realhunt.co/es/homes/spain/village-houses) [En ciudad 15](https://realhunt.co/es/homes/spain/in-town)
 
-Por tipo [Pisos 51](https://realhunt.co/es/homes/spain/apartments) [Casas 111](https://realhunt.co/es/homes/spain/houses)
+Por tipo [Pisos 50](https://realhunt.co/es/homes/spain/apartments) [Casas 110](https://realhunt.co/es/homes/spain/houses)
 
-Por dormitorios [1 dormitorio 30](https://realhunt.co/es/homes/spain/1-bedroom) [2 dormitorios 51](https://realhunt.co/es/homes/spain/2-bedroom) [3 dormitorios 45](https://realhunt.co/es/homes/spain/3-bedroom) [4 o más dormitorios 35](https://realhunt.co/es/homes/spain/4-bedroom)
+Por dormitorios [1 dormitorio 28](https://realhunt.co/es/homes/spain/1-bedroom) [2 dormitorios 51](https://realhunt.co/es/homes/spain/2-bedroom) [3 dormitorios 45](https://realhunt.co/es/homes/spain/3-bedroom) [4 o más dormitorios 35](https://realhunt.co/es/homes/spain/4-bedroom)
 
-Por región [Alicante 34](https://realhunt.co/es/homes/spain/alicante) [Granada 20](https://realhunt.co/es/homes/spain/granada) [Murcia 19](https://realhunt.co/es/homes/spain/murcia) [Almería 16](https://realhunt.co/es/homes/spain/almeria) [Madrid 9](https://realhunt.co/es/homes/spain/madrid) [Málaga 9](https://realhunt.co/es/homes/spain/malaga) [Tenerife 9](https://realhunt.co/es/homes/spain/tenerife) [Fuerteventura 6](https://realhunt.co/es/homes/spain/fuerteventura) [Valencia 6](https://realhunt.co/es/homes/spain/valencia) [León 4](https://realhunt.co/es/homes/spain/leon) [A Coruña 3](https://realhunt.co/es/homes/spain/a-coruna) [Asturias 3](https://realhunt.co/es/homes/spain/asturias) [Cantabria 3](https://realhunt.co/es/homes/spain/cantabria) [Castellón 3](https://realhunt.co/es/homes/spain/castellon) [Tarragona 3](https://realhunt.co/es/homes/spain/tarragona)
+Por región [Alicante 32](https://realhunt.co/es/homes/spain/alicante) [Granada 20](https://realhunt.co/es/homes/spain/granada) [Murcia 19](https://realhunt.co/es/homes/spain/murcia) [Almería 16](https://realhunt.co/es/homes/spain/almeria) [Madrid 9](https://realhunt.co/es/homes/spain/madrid) [Málaga 9](https://realhunt.co/es/homes/spain/malaga) [Tenerife 9](https://realhunt.co/es/homes/spain/tenerife) [Fuerteventura 6](https://realhunt.co/es/homes/spain/fuerteventura) [Valencia 6](https://realhunt.co/es/homes/spain/valencia) [León 4](https://realhunt.co/es/homes/spain/leon) [A Coruña 3](https://realhunt.co/es/homes/spain/a-coruna) [Asturias 3](https://realhunt.co/es/homes/spain/asturias) [Cantabria 3](https://realhunt.co/es/homes/spain/cantabria) [Castellón 3](https://realhunt.co/es/homes/spain/castellon) [Tarragona 3](https://realhunt.co/es/homes/spain/tarragona)
 
-Por zona [Costa Blanca 11](https://realhunt.co/es/homes/spain/costa-blanca) [Costa Cálida 4](https://realhunt.co/es/homes/spain/costa-calida) [Canarias 17](https://realhunt.co/es/homes/spain/canary-islands) [España Verde 10](https://realhunt.co/es/homes/spain/green-spain) [Andalucía 51](https://realhunt.co/es/homes/spain/andalusia) [Comunidad Valenciana 43](https://realhunt.co/es/homes/spain/valencian-community) [Cataluña 6](https://realhunt.co/es/homes/spain/catalonia) [Galicia 4](https://realhunt.co/es/homes/spain/galicia) [Castilla y León 6](https://realhunt.co/es/homes/spain/castile-and-leon)
+Por zona [Costa Blanca 11](https://realhunt.co/es/homes/spain/costa-blanca) [Costa Cálida 4](https://realhunt.co/es/homes/spain/costa-calida) [Canarias 17](https://realhunt.co/es/homes/spain/canary-islands) [España Verde 10](https://realhunt.co/es/homes/spain/green-spain) [Andalucía 51](https://realhunt.co/es/homes/spain/andalusia) [Comunidad Valenciana 41](https://realhunt.co/es/homes/spain/valencian-community) [Cataluña 6](https://realhunt.co/es/homes/spain/catalonia) [Galicia 4](https://realhunt.co/es/homes/spain/galicia) [Castilla y León 6](https://realhunt.co/es/homes/spain/castile-and-leon)
 
-Por característica [Con jardín 44](https://realhunt.co/es/cheap-houses/with-garden-in-spain) [Con piscina 42](https://realhunt.co/es/cheap-houses/with-pool-in-spain) [Casas de piedra 6](https://realhunt.co/es/cheap-houses/stone-houses-in-spain) [Con terraza 125](https://realhunt.co/es/cheap-houses/with-a-terrace-in-spain) [Para entrar a vivir 96](https://realhunt.co/es/cheap-houses/turnkey-in-spain) [Vistas al mar 15](https://realhunt.co/es/cheap-houses/with-sea-view-in-spain) [A 500 m del mar 4](https://realhunt.co/es/cheap-houses/near-the-beach-in-spain) [Con terreno 6](https://realhunt.co/es/cheap-houses/with-land-in-spain) [Con chimenea 49](https://realhunt.co/es/cheap-houses/with-fireplace-in-spain) [Con garaje 44](https://realhunt.co/es/cheap-houses/with-garage-in-spain) [De montaña 27](https://realhunt.co/es/cheap-houses/in-the-mountains-in-spain) [Olivos o viñas 4](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-spain) [Cerca de un aeropuerto 45](https://realhunt.co/es/cheap-houses/near-an-airport-in-spain) [Menos de 500 €/m² 13](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-spain) [Nota 90 o más 20](https://realhunt.co/es/cheap-houses/score-90-plus-in-spain) [Elegidas a mano 12](https://realhunt.co/es/cheap-houses/editors-picks-in-spain) [Nuevas este mes 54](https://realhunt.co/es/cheap-houses/new-this-month-in-spain) [Nuevas esta semana 4](https://realhunt.co/es/cheap-houses/new-this-week-in-spain) [De una planta 9](https://realhunt.co/es/cheap-houses/single-storey-in-spain) [Elementos de época 10](https://realhunt.co/es/cheap-houses/with-period-features-in-spain) [Buen tiempo 43](https://realhunt.co/es/cheap-houses/good-weather-in-spain) [Zona tranquila 73](https://realhunt.co/es/cheap-houses/quiet-location-in-spain) [Casas cueva 4](https://realhunt.co/es/cheap-houses/cave-houses-in-spain) [Fibra óptica 3](https://realhunt.co/es/cheap-houses/with-fibre-internet-in-spain) [Más de 80 m² 103](https://realhunt.co/es/cheap-houses/over-80-sqm-in-spain) [Más de 120 m² 55](https://realhunt.co/es/cheap-houses/over-120-sqm-in-spain)
+Por característica [Con jardín 44](https://realhunt.co/es/cheap-houses/with-garden-in-spain) [Con piscina 41](https://realhunt.co/es/cheap-houses/with-pool-in-spain) [Casas de piedra 6](https://realhunt.co/es/cheap-houses/stone-houses-in-spain) [Con terraza 123](https://realhunt.co/es/cheap-houses/with-a-terrace-in-spain) [Para entrar a vivir 94](https://realhunt.co/es/cheap-houses/turnkey-in-spain) [Vistas al mar 15](https://realhunt.co/es/cheap-houses/with-sea-view-in-spain) [A 500 m del mar 4](https://realhunt.co/es/cheap-houses/near-the-beach-in-spain) [Con terreno 6](https://realhunt.co/es/cheap-houses/with-land-in-spain) [Con chimenea 49](https://realhunt.co/es/cheap-houses/with-fireplace-in-spain) [Con garaje 44](https://realhunt.co/es/cheap-houses/with-garage-in-spain) [De montaña 27](https://realhunt.co/es/cheap-houses/in-the-mountains-in-spain) [Olivos o viñas 4](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-spain) [Cerca de un aeropuerto 44](https://realhunt.co/es/cheap-houses/near-an-airport-in-spain) [Menos de 500 €/m² 13](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-spain) [Nota 90 o más 20](https://realhunt.co/es/cheap-houses/score-90-plus-in-spain) [Elegidas a mano 12](https://realhunt.co/es/cheap-houses/editors-picks-in-spain) [Nuevas este mes 54](https://realhunt.co/es/cheap-houses/new-this-month-in-spain) [Nuevas esta semana 4](https://realhunt.co/es/cheap-houses/new-this-week-in-spain) [De una planta 9](https://realhunt.co/es/cheap-houses/single-storey-in-spain) [Elementos de época 10](https://realhunt.co/es/cheap-houses/with-period-features-in-spain) [Buen tiempo 41](https://realhunt.co/es/cheap-houses/good-weather-in-spain) [Zona tranquila 73](https://realhunt.co/es/cheap-houses/quiet-location-in-spain) [Casas cueva 4](https://realhunt.co/es/cheap-houses/cave-houses-in-spain) [Fibra óptica 3](https://realhunt.co/es/cheap-houses/with-fibre-internet-in-spain) [Más de 80 m² 103](https://realhunt.co/es/cheap-houses/over-80-sqm-in-spain) [Más de 120 m² 55](https://realhunt.co/es/cheap-houses/over-120-sqm-in-spain)
 
 Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-spain) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-spain) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-spain)
 
-Por característica y presupuesto [Para entrar a vivir, menos de 100.000 € 60](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-spain) [Casas, menos de 100.000 € 50](https://realhunt.co/es/cheap-houses/houses-under-100000-in-spain) [Pisos, menos de 100.000 € 24](https://realhunt.co/es/cheap-houses/apartments-under-100000-in-spain) [Junto al mar, menos de 100.000 € 15](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-spain) [Vistas al mar, menos de 200.000 € 11](https://realhunt.co/es/cheap-houses/with-sea-view-under-200000-in-spain) [Con jardín, menos de 100.000 € 9](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-spain) [Con piscina, menos de 100.000 € 7](https://realhunt.co/es/cheap-houses/with-pool-under-100000-in-spain) [Vistas al mar, menos de 150.000 € 7](https://realhunt.co/es/cheap-houses/with-sea-view-under-150000-in-spain) [Vistas al mar, menos de 100.000 € 5](https://realhunt.co/es/cheap-houses/with-sea-view-under-100000-in-spain)
+Por característica y presupuesto [Para entrar a vivir, menos de 100.000 € 58](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-spain) [Casas, menos de 100.000 € 49](https://realhunt.co/es/cheap-houses/houses-under-100000-in-spain) [Pisos, menos de 100.000 € 23](https://realhunt.co/es/cheap-houses/apartments-under-100000-in-spain) [Junto al mar, menos de 100.000 € 15](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-spain) [Vistas al mar, menos de 200.000 € 11](https://realhunt.co/es/cheap-houses/with-sea-view-under-200000-in-spain) [Con jardín, menos de 100.000 € 9](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-spain) [Vistas al mar, menos de 150.000 € 7](https://realhunt.co/es/cheap-houses/with-sea-view-under-150000-in-spain) [Vistas al mar, menos de 100.000 € 5](https://realhunt.co/es/cheap-houses/with-sea-view-under-100000-in-spain)
 
 En libras y en dólares [Menos de 50.000 libras 7](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-spain) [Menos de 100.000 dólares 55](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-spain)
 
-Cerca de una ciudad [Cerca de Valencia 11](https://realhunt.co/es/cheap-houses/near-valencia) [Cerca de Alicante 55](https://realhunt.co/es/cheap-houses/near-alicante) [Cerca de Málaga 16](https://realhunt.co/es/cheap-houses/near-malaga) [Cerca de Sevilla 6](https://realhunt.co/es/cheap-houses/near-seville)
+Cerca de una ciudad [Cerca de Valencia 11](https://realhunt.co/es/cheap-houses/near-valencia) [Cerca de Alicante 53](https://realhunt.co/es/cheap-houses/near-alicante) [Cerca de Málaga 16](https://realhunt.co/es/cheap-houses/near-malaga) [Cerca de Sevilla 6](https://realhunt.co/es/cheap-houses/near-seville)
 
 Países vecinos [Portugal 43](https://realhunt.co/es/homes/portugal) [Francia 284](https://realhunt.co/es/homes/france)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 210](https://realhunt.co/es/homes/sweden) [Estados Unidos 174](https://realhunt.co/es/homes/united-states) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 56](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Finlandia 10](https://realhunt.co/es/homes/finland) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 9](https://realhunt.co/es/homes/latvia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Rumanía 8](https://realhunt.co/es/homes/romania) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Chipre 4](https://realhunt.co/es/homes/cyprus) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 210](https://realhunt.co/es/homes/sweden) [Estados Unidos 173](https://realhunt.co/es/homes/united-states) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 55](https://realhunt.co/es/homes/south-africa) [Japón 48](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 8](https://realhunt.co/es/homes/romania) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 163 de estas 165 viviendas se comprobaron con su anuncio original en los últimos 30 días. 3 viviendas en España salieron de RealHunt o se marcaron como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 161 de estas 163 viviendas se comprobaron con su anuncio original en los últimos 30 días. 3 viviendas en España salieron de RealHunt o se marcaron como ya no a la venta en los últimos 30 días. [Ver el registro de casas retiradas](https://realhunt.co/es/research/removed-homes)
 
-Estos anuncios proceden de fotocasa.es (88), green-acres.es (52), pisos.com (10), green-acres.fr (6), idealista.com (4). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de fotocasa.es (86), green-acres.es (52), pisos.com (10), green-acres.fr (6), idealista.com (4). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en España](https://realhunt.co/es/alerts?country=Spain)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Spain#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Spain)
 

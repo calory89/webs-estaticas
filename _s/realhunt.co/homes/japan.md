@@ -1,4 +1,4 @@
-Title: Houses for sale in Japan (49, from €10,240) · RealHunt
+Title: Houses for sale in Japan (48, from €11,380) · RealHunt
 URL: https://realhunt.co/homes/japan
 Updated: 2026-12-19
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,21 +7,21 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 18 December 2026. Jump to the homes
 
-49 homes from €10,240 median €68,853
+48 homes from €11,380 median €68,853
 
 ### Three picks from this list
 
 - [Best score€15,930Ready-to-live forest villa with two balconies near Lake Misasa, NaganoMisasa, Nagano106 m² · 3 bed · €150/m² · 47 days on RealHunt](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899)
-- [Cheapest€10,240Mountain cabin with hot-spring water on tap, a big deck and a far sea view in IzuAmagi Kogen, Shizuoka66 m² · 2 bed · €155/m² · 47 days on RealHunt](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694)
-- [Most space for the money€11,380Furnished log cabin on stilts with a deck in the Hida forestShokawa, Gifu53 m² · 1 bed · €215/m² · 47 days on RealHunt](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
+- [Cheapest€11,380Furnished log cabin on stilts with a deck in the Hida forestShokawa, Gifu53 m² · 1 bed · €215/m² · 47 days on RealHunt](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
+- [Most space for the moneyNew€53,204Renovated eight-room country house on a 760 m² plot in Kamiebata, AganoKamiebata, Niigata235 m² · €226/m² · 1 day on RealHunt](https://realhunt.co/deal/jp-agano-house-53k-2zlo)
 
-RealHunt lists 49 houses for sale in Japan today, priced from €10,240 to €125,400. The cheapest costs €10,240: [Mountain cabin with hot-spring water on tap, a big deck and a far sea view in Izu](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694), in Amagi Kogen (66 m², 2 bedrooms). The median price is €68,853 (€357/m²), against €93,200 (€773/m²) for the 2228 homes on RealHunt in 45 countries.
+RealHunt lists 48 houses for sale in Japan today, priced from €11,380 to €125,400. The cheapest costs €11,380: [Furnished log cabin on stilts with a deck in the Hida forest](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929), in Shokawa (53 m², 1 bedroom). The median price is €68,853 (€357/m²), against €93,200 (€773/m²) for the 2228 homes on RealHunt in 45 countries.
 
 Homes
-49
+48
 
 From
-[€10,240](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694)
+[€11,380](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
 
 Median price
 €68,853
@@ -30,7 +30,7 @@ Median per m²
 €357/m²
 
 Median size
-207 m²
+210 m²
 
 Top score
 94
@@ -45,12 +45,11 @@ Data of 19 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 49, by score
+### The 30 best of 48, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/japan/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Japan)
 
 - [Score 94€15,930Ready-to-live forest villa with two balconies near Lake Misasa, NaganoMisasa, Nagano106 m² · 3 bed · €150/m² · 47 days on RealHuntA 1991 villa of 106 m² with 3 rooms on a 897 m² freehold plot in the Misasa holiday estate, 330 m from Lake Misasa and 25 minutes by car from…](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899)
-- [Score 91€10,240Mountain cabin with hot-spring water on tap, a big deck and a far sea view in IzuAmagi Kogen, Shizuoka66 m² · 2 bed · €155/m² · 47 days on RealHuntA single-storey 1982 cabin of 66 m² on a 1,587 m² freehold plot at 880 m in the Amagi Kogen woods above Ito, on the Izu peninsula.](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694)
 - [Score 90€22,750Cedar-lined forest cabin renovated in 2023, with a deck and a big loft roomShinkoji Village, Niigata75 m² · 3 bed · €303/m² · 47 days on RealHuntA 2004 cabin of 75 m² on a 165 m² freehold plot in a forest holiday village in Agano, Niigata.](https://realhunt.co/deal/jp-agano-forest-cabin-23k-775004)
 - [Score 89€18,770Fully renovated 3-bedroom house in Gifu with a brand-new kitchenAkutami, Gifu69 m² · 3 bed · €272/m² · 47 days on RealHuntA 69 m² house with 3 bedrooms and a 20 m² living-dining room on a 127 m² freehold plot in Akutami, Gifu city.](https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953)
 - [Score 88€11,380Furnished log cabin on stilts with a deck in the Hida forestShokawa, Gifu53 m² · 1 bed · €215/m² · 47 days on RealHuntA 1999 log cabin of 53 m² on a 332 m² freehold plot in a managed forest estate in Shokawa, Takayama.](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929)
@@ -79,15 +78,15 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 81New€100,149Two houses on one plot with a seasonal garden, renovated in 2026, in MakiMakiotsu, Niigata257 m² · €390/m² · 1 day on RealHuntTwo homes on one 231 m² plot at 1817-1 Makiotsu in Nishikan Ward, Niigata City, mixing Japanese and Western styles: a main house with a 6LDK…](https://realhunt.co/deal/jp-niigata-house-100k-uxt1)
 - [Score 81New€78,242Two-storey wooden house fully renovated in May 2026 on a corner plot in TsubameYonaizu, Niigata210 m² · €373/m² · 1 day on RealHuntA two-storey wooden house of about 210 m² with an 8DK layout at 3040 Yonaizu in Tsubame, Niigata Prefecture, fully renovated in May 2026 with more…](https://realhunt.co/deal/jp-tsubame-house-78k-sedp)
 - [Score 81New€80,120Renovated single-storey house over 110 years old with a gardenKokuchi, Niigata181 m² · €443/m² · 1 day on RealHuntA renovated single-storey traditional house of about 181 m², more than 110 years old, at 1071 Kokuchi in Niigata City, surrounded by nature on a…](https://realhunt.co/deal/jp-niigata-house-80k-seuc)
+- [Score 81New€125,187158-year-old farmhouse estate with two storehouses and 3,605 m² of land in TainaiHigashikawauchi, Niigata333 m² · €376/m² · 1 day on RealHuntA 158-year-old traditional farmhouse estate of about 333 m² at 172 Higashikawauchi in Tainai, Niigata Prefecture, renovated in March 2026.](https://realhunt.co/deal/jp-tainai-farmhouse-125k-6h0v)
 
-Showing the 30 best-scored of 49 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 48 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 49 homes, cheapest first
+### Compare the 48 homes, cheapest first
 
 Median price per m² of this list: €357/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[Mountain cabin with hot-spring water on tap, a big deck and a far sea view in Izu](https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694) | Amagi Kogen, Shizuoka | €10,240 | 66 m² | €155/m² | 2 | 91 | 2 Nov 2026
 [Furnished log cabin on stilts with a deck in the Hida forest](https://realhunt.co/deal/jp-takayama-log-cabin-11k-225929) | Shokawa, Gifu | €11,380 | 53 m² | €215/m² | 1 | 88 | 2 Nov 2026
 [Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899) | Misasa, Nagano | €15,930 | 106 m² | €150/m² | 3 | 94 | 2 Nov 2026
 [Tiny hillside house above the sea, two minutes from the beach](https://realhunt.co/deal/Dc_EC5LDMeg) | Yura, Wakayama | €18,400 | · | · | · | 88 | 23 Sep 2026
@@ -137,26 +136,25 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [158-year-old farmhouse estate with two storehouses and 3,605 m² of land in Tainai](https://realhunt.co/deal/jp-tainai-farmhouse-125k-6h0v) | Higashikawauchi, Niigata | €125,187 | 333 m² | €376/m² | · | 81 | 18 Dec 2026
 [Modern three-bedroom house from 2015 with a double-height living room in Yakumo, Matsue](https://realhunt.co/deal/jp-matsue-yakumo-modern-2015-house-garden-125k) | Yakumo-cho Hiyoshi, Shimane | €125,400 | 96 m² | €1,306/m² | 3 | 77 | 20 Nov 2026
 
-### The 49 homes in numbers
+### The 48 homes in numbers
 
-- Size: half of them have 207 m² or more. The largest has 346 m²: [Traditional twelve-room house with a barn and a farm field in Kitatanaka](https://realhunt.co/deal/jp-niigata-house-125k-zgy1).
-- Bedrooms: 1 with 1 bedroom, 4 with 2, 6 with 3, 4 with 4 or more; 34 listings do not say.
-- Type: 46 houses.
-- Setting: 14 by the sea, 38 in villages.
+- Size: half of them have 210 m² or more. The largest has 346 m²: [Traditional twelve-room house with a barn and a farm field in Kitatanaka](https://realhunt.co/deal/jp-niigata-house-125k-zgy1).
+- Bedrooms: 1 with 1 bedroom, 3 with 2, 6 with 3, 4 with 4 or more; 34 listings do not say.
+- Type: 45 houses.
+- Setting: 14 by the sea, 37 in villages.
 - Where: Niigata (24), Wakayama (4), Gifu (2), Hyogo (2), Kanagawa (2), Kyoto (2).
 - Lowest median price: Wakayama, €39,560 across 4 homes. Highest: Niigata, €78,242 across 24.
-- Extras named in the listings: 12 with a garden, 11 with a terrace, 28 with a garage, 1 with a sauna.
+- Extras named in the listings: 12 with a garden, 10 with a terrace, 28 with a garage, 1 with a sauna.
 - Scores: 75 to 94 out of 98. The best rated: [Ready-to-live forest villa with two balconies near Lake Misasa, Nagano](https://realhunt.co/deal/jp-saku-forest-villa-16k-837899).
 - Newest, added 18 December 2026: [Renovated eight-room country house on a 760 m² plot in Kamiebata, Agano](https://realhunt.co/deal/jp-agano-house-53k-2zlo). 25 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €10,240 to €54,280, 16 homes with a median of 70 m², most often 3 bedrooms; from €54,280 to €78,242, 17 homes with a median of 210 m², most often 5 bedrooms; from €79,500 to €125,400, 16 homes with a median of 246 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €11,380 to €54,280, 16 homes with a median of 75 m², most often 3 bedrooms; from €54,300 to €78,242, 16 homes with a median of 210 m², most often 5 bedrooms; from €79,500 to €125,400, 16 homes with a median of 246 m², most often 3 bedrooms.
 
 ### Median price by region in Japan
 
 Region | Homes | Median price
-Shizuoka | 1 | €10,240
 Nagano | 1 | €15,930
 Gifu | 2 | €18,770
 Oita | 1 | €19,320
@@ -197,22 +195,22 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 14 of the 49 listings give no floor area, so their price per m² cannot be compared.
-- 2 of 49 sit where our rough flood check reads medium or high. Each home page links the official flood map.
-- 4 of 49 are close to a motorway, a railway or an airport (high on our noise check).
-- 16 of 49 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- 10 of 49 show an approximate map position: the listing names the town, not the street.
-- As a group these homes score lowest on buying costs (36/100 on average) and highest on distance to an airport (90/100).
+- 14 of the 48 listings give no floor area, so their price per m² cannot be compared.
+- 2 of 48 sit where our rough flood check reads medium or high. Each home page links the official flood map.
+- 4 of 48 are close to a motorway, a railway or an airport (high on our noise check).
+- 16 of 48 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 10 of 48 show an approximate map position: the listing names the town, not the street.
+- As a group these homes score lowest on buying costs (36/100 on average) and highest on distance to an airport (89/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Japan cost?
 
-Asking prices run from €10,240 to €125,400 across 49 homes. The median is €68,853, or €357/m².
+Asking prices run from €11,380 to €125,400 across 48 homes. The median is €68,853, or €357/m².
 
 #### What is the cheapest house for sale in Japan?
 
-Mountain cabin with hot-spring water on tap, a big deck and a far sea view in Izu in Amagi Kogen, listed at €10,240, 66 m², 2 bedrooms. Its RealHunt score is 91.
+Furnished log cabin on stilts with a deck in the Hida forest in Shokawa, listed at €11,380, 53 m², 1 bedroom. Its RealHunt score is 88.
 
 #### Can foreigners buy a house in Japan?
 
@@ -228,29 +226,29 @@ Among regions with at least 3 homes on RealHunt, Wakayama has the lowest median 
 
 ### More searches in Japan
 
-By budget [Under €20,000 7](https://realhunt.co/homes/japan/under-20000) [Under €30,000 9](https://realhunt.co/homes/japan/under-30000) [Under €40,000 11](https://realhunt.co/homes/japan/under-40000) [Under €50,000 14](https://realhunt.co/homes/japan/under-50000) [Under €60,000 23](https://realhunt.co/homes/japan/under-60000) [Under €80,000 34](https://realhunt.co/homes/japan/under-80000) [Under €100,000 43](https://realhunt.co/homes/japan/under-100000)
+By budget [Under €20,000 6](https://realhunt.co/homes/japan/under-20000) [Under €30,000 8](https://realhunt.co/homes/japan/under-30000) [Under €40,000 10](https://realhunt.co/homes/japan/under-40000) [Under €50,000 13](https://realhunt.co/homes/japan/under-50000) [Under €60,000 22](https://realhunt.co/homes/japan/under-60000) [Under €80,000 33](https://realhunt.co/homes/japan/under-80000) [Under €100,000 42](https://realhunt.co/homes/japan/under-100000)
 
-By setting [By the sea 14](https://realhunt.co/homes/japan/by-the-sea) [Village houses 38](https://realhunt.co/homes/japan/village-houses)
+By setting [By the sea 14](https://realhunt.co/homes/japan/by-the-sea) [Village houses 37](https://realhunt.co/homes/japan/village-houses)
 
 By bedrooms [3 bedrooms 6](https://realhunt.co/homes/japan/3-bedroom)
 
 By region [Niigata 24](https://realhunt.co/homes/japan/niigata) [Wakayama 4](https://realhunt.co/homes/japan/wakayama)
 
-By area [Kanto 4](https://realhunt.co/homes/japan/kanto) [Chubu 30](https://realhunt.co/homes/japan/chubu) [Kansai 10](https://realhunt.co/homes/japan/kansai)
+By area [Kanto 4](https://realhunt.co/homes/japan/kanto) [Chubu 29](https://realhunt.co/homes/japan/chubu) [Kansai 10](https://realhunt.co/homes/japan/kansai)
 
-By feature [Near a lake 4](https://realhunt.co/cheap-houses/near-a-lake-in-japan) [With a garden 12](https://realhunt.co/cheap-houses/with-garden-in-japan) [Cabins and cottages 5](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [With a terrace 11](https://realhunt.co/cheap-houses/with-a-terrace-in-japan) [Move-in ready 14](https://realhunt.co/cheap-houses/turnkey-in-japan) [Sea view 7](https://realhunt.co/cheap-houses/with-sea-view-in-japan) [With land 3](https://realhunt.co/cheap-houses/with-land-in-japan) [With a garage 28](https://realhunt.co/cheap-houses/with-garage-in-japan) [Near an airport 23](https://realhunt.co/cheap-houses/near-an-airport-in-japan) [Score 90+ 3](https://realhunt.co/cheap-houses/score-90-plus-in-japan) [New this month 25](https://realhunt.co/cheap-houses/new-this-month-in-japan) [Single-storey 9](https://realhunt.co/cheap-houses/single-storey-in-japan) [Quiet location 6](https://realhunt.co/cheap-houses/quiet-location-in-japan) [Over 80 m² 30](https://realhunt.co/cheap-houses/over-80-sqm-in-japan) [Over 120 m² 23](https://realhunt.co/cheap-houses/over-120-sqm-in-japan)
+By feature [Near a lake 4](https://realhunt.co/cheap-houses/near-a-lake-in-japan) [With a garden 12](https://realhunt.co/cheap-houses/with-garden-in-japan) [Cabins and cottages 4](https://realhunt.co/cheap-houses/cabins-and-cottages-in-japan) [With a terrace 10](https://realhunt.co/cheap-houses/with-a-terrace-in-japan) [Move-in ready 14](https://realhunt.co/cheap-houses/turnkey-in-japan) [Sea view 6](https://realhunt.co/cheap-houses/with-sea-view-in-japan) [With land 3](https://realhunt.co/cheap-houses/with-land-in-japan) [With a garage 28](https://realhunt.co/cheap-houses/with-garage-in-japan) [Near an airport 22](https://realhunt.co/cheap-houses/near-an-airport-in-japan) [New this month 25](https://realhunt.co/cheap-houses/new-this-month-in-japan) [Single-storey 8](https://realhunt.co/cheap-houses/single-storey-in-japan) [Quiet location 5](https://realhunt.co/cheap-houses/quiet-location-in-japan) [Over 80 m² 30](https://realhunt.co/cheap-houses/over-80-sqm-in-japan) [Over 120 m² 23](https://realhunt.co/cheap-houses/over-120-sqm-in-japan)
 
-Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-japan) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-japan) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-japan)
+Rankings [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-japan) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-japan)
 
-By feature and budget [Village houses under €50,000 12](https://realhunt.co/cheap-houses/village-houses-under-50000-in-japan) [Move-in ready under €100,000 12](https://realhunt.co/cheap-houses/turnkey-under-100000-in-japan) [With a garden under €100,000 9](https://realhunt.co/cheap-houses/with-garden-under-100000-in-japan) [Village houses under €30,000 8](https://realhunt.co/cheap-houses/village-houses-under-30000-in-japan)
+By feature and budget [Move-in ready under €100,000 12](https://realhunt.co/cheap-houses/turnkey-under-100000-in-japan) [Village houses under €50,000 11](https://realhunt.co/cheap-houses/village-houses-under-50000-in-japan) [With a garden under €100,000 9](https://realhunt.co/cheap-houses/with-garden-under-100000-in-japan) [Village houses under €30,000 7](https://realhunt.co/cheap-houses/village-houses-under-30000-in-japan)
 
 Near a city [Near Osaka 8](https://realhunt.co/cheap-houses/near-osaka)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 210](https://realhunt.co/homes/sweden) [United States 174](https://realhunt.co/homes/united-states) [Spain 165](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 56](https://realhunt.co/homes/south-africa) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Finland 10](https://realhunt.co/homes/finland) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 9](https://realhunt.co/homes/latvia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Romania 8](https://realhunt.co/homes/romania) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Cyprus 4](https://realhunt.co/homes/cyprus) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 210](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 163](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 55](https://realhunt.co/homes/south-africa) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Finland 9](https://realhunt.co/homes/finland) [Romania 8](https://realhunt.co/homes/romania) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 34 of these 49 homes were checked against the original listing in the last 30 days. 1 home in Japan left RealHunt or was marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 33 of these 48 homes were checked against the original listing in the last 30 days. 1 home in Japan left RealHunt or was marked as no longer for sale in the last 30 days. [See the log of homes taken off the site](https://realhunt.co/research/removed-homes)
 
-These listings come from green-acres.fr (22), instagram.com (10), athome.co.jp (6), homes.co.jp (3), suumo.jp (3). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (22), instagram.com (10), athome.co.jp (5), homes.co.jp (3), suumo.jp (3). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Japan](https://realhunt.co/alerts?country=Japan)[Filter and sort these homes](https://realhunt.co/?country=Japan#filters)[See these homes on the map](https://realhunt.co/map?country=Japan)
 

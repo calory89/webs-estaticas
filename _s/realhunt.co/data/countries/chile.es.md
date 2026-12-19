@@ -1,6 +1,6 @@
 # Casas baratas en Chile: datos clave y todas las casas de RealHunt
 
-A 19 de diciembre de 2026, RealHunt publica 7 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 7 casas es de 88.463 € (615 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 210.220 €. Con 7 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
+A 19 de diciembre de 2026, RealHunt publica 7 casas en venta en Chile, revisadas una a una por una persona. En Chile, el precio de salida mediano de esas 7 casas es de 94.292 € (615 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 63.980 € y la más cara, 210.220 €. Con 7 casas la muestra es pequeña, así que la mediana de Chile es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/chile · Actualizado el 19 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://realhunt.co/data/countries/chile.es.pdf
@@ -10,7 +10,7 @@ También en JSON: https://realhunt.co/data/countries/chile.json · PDF: https://
 | Dato | Valor |
 | --- | --- |
 | Casas en RealHunt | 7 (muestra pequeña) |
-| Precio de salida mediano | 88.463 € |
+| Precio de salida mediano | 94.292 € |
 | Precio mediano por m² | 615 € (7 casas de superficie conocida) |
 | Superficie mediana | 160 m² |
 | La más barata y la más cara | 63.980 € · 210.220 € |
@@ -29,7 +29,7 @@ https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61
 
 ### Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de Santiago
 
-88.463 € · Villa El Olivar, Colina, Santiago Metropolitan Region · 160 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-03
+94.292 € · Villa El Olivar, Colina, Santiago Metropolitan Region · 160 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-03
 
 Una casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores. 5 dormitorios, 2 baños, una sala de utilidad, 2 terrazas, un jardín delantero, un patio trasero y aparcamiento para 3 coches. Se pide €88.463, aproximadamente €553/m².
 

@@ -2,7 +2,7 @@
  "noindex_copies": 13,
  "written_by_hand": {
   "pages": 2344,
-  "words": 4089368,
+  "words": 4089657,
   "english": 33,
   "failed": [
    {
@@ -16,7 +16,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694",
     "english": 1,
-    "words": 1681,
+    "words": 1751,
     "hits": [
      "map"
     ]
@@ -259,7 +259,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2062,
+ "twins": 2057,
  "groups": {
   "homes": {
    "pages": 2228,
@@ -270,19 +270,19 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1416,
-   "twins": 1416,
-   "words": 1288996,
+   "pages": 1411,
+   "twins": 1411,
+   "words": 1286451,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3770,
+   "words": 3768,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.84
+   "spanish_pct": 85.83
   },
   "content": {
    "pages": 688,

@@ -16,7 +16,7 @@ Anuncio confirmado en los últimos 30 días | 1.796
 Última lectura: el portal bloqueó el programa | 441
 Última lectura: sin respuesta | 7
 Aún sin leer por el programa, o ilegibles (publicaciones en redes) | 36
-Marcadas como que ya no están a la venta | 134
+Marcadas como que ya no están a la venta | 142
 Con el aviso «no hemos podido confirmar que siga a la venta» | 410
 Con una revisión fechada por una persona en su página | 3
 
