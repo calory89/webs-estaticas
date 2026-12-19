@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 140 €
 - **Ahorro:** 61 %
-- **Comprobado:** 2026-12-17
+- **Comprobado:** 2026-12-18
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Zaragoza a Londres?
 
-54 € ida y vuelta con Ryanair, saliendo el 10 mar 2027 y volviendo el 17 mar 2027. Precio comprobado por última vez el 17 dic 2026.
+54 € ida y vuelta con Ryanair, saliendo el 10 mar 2027 y volviendo el 17 mar 2027. Precio comprobado por última vez el 18 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

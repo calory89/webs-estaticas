@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €280
 - **Saving:** 43 %
-- **Checked:** 2026-12-18
+- **Checked:** 2026-12-19
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Baku?
 
-€161 return with Vueling, leaving 15 Feb 2027 and coming back 26 Feb 2027. Price last checked on 18 Dec 2026.
+€161 return with Vueling, leaving 15 Feb 2027 and coming back 26 Feb 2027. Price last checked on 19 Dec 2026.
 
 ### How much do I save?
 

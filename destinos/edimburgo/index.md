@@ -121,6 +121,10 @@ Mayo, junio y septiembre dan el mejor equilibrio entre clima, horas de luz y pre
 
 Con 3 días ves lo esencial de Edimburgo sin prisas. La ruta de esta guía está organizada día a día.
 
+### ¿Cuánto cuesta un vuelo barato a Edimburgo?
+
+Hoy el chollo más barato que tenemos a Edimburgo cuesta 41 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Edimburgo en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Old Town. Castillo a primera hora, Royal Mile andando, St Giles, Victoria Street y Grassmarket.

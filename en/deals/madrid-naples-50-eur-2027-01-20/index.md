@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €90
 - **Saving:** 44 %
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-18
 
 ## FAQ
 
 ### How much is the flight from Madrid to Naples?
 
-€50 return with Ryanair, leaving 20 Jan 2027 and coming back 27 Jan 2027. Price last checked on 17 Dec 2026.
+€50 return with Ryanair, leaving 20 Jan 2027 and coming back 27 Jan 2027. Price last checked on 18 Dec 2026.
 
 ### How much do I save?
 

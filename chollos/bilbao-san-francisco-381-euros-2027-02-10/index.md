@@ -9,13 +9,13 @@
 - **Escalas:** 2
 - **Precio habitual de la ruta:** 710 €
 - **Ahorro:** 46 %
-- **Comprobado:** 2026-12-17
+- **Comprobado:** 2026-12-18
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Bilbao a San Francisco?
 
-381 € ida y vuelta con Iberia Airlines, saliendo el 10 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 17 dic 2026.
+381 € ida y vuelta con Iberia Airlines, saliendo el 10 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 18 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

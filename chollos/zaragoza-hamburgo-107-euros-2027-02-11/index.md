@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 180 €
 - **Ahorro:** 41 %
-- **Comprobado:** 2026-12-17
+- **Comprobado:** 2026-12-18
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Zaragoza a Hamburgo?
 
-107 € ida y vuelta con Wizz Air Malta, saliendo el 11 feb 2027 y volviendo el 20 feb 2027. Precio comprobado por última vez el 17 dic 2026.
+107 € ida y vuelta con Wizz Air Malta, saliendo el 11 feb 2027 y volviendo el 20 feb 2027. Precio comprobado por última vez el 18 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

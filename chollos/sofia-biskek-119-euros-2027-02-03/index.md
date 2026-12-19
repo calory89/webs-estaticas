@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 220 €
 - **Ahorro:** 46 %
-- **Comprobado:** 2026-12-18
+- **Comprobado:** 2026-12-19
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Sofía a Biskek?
 
-119 € ida y vuelta con Pegasus, saliendo el 3 feb 2027 y volviendo el 20 feb 2027. Precio comprobado por última vez el 18 dic 2026.
+119 € ida y vuelta con Pegasus, saliendo el 3 feb 2027 y volviendo el 20 feb 2027. Precio comprobado por última vez el 19 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

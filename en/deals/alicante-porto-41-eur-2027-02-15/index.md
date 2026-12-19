@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €110
 - **Saving:** 63 %
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-18
 
 ## FAQ
 
 ### How much is the flight from Alicante to Porto?
 
-€41 return with Ryanair, leaving 15 Feb 2027 and coming back 22 Feb 2027. Price last checked on 17 Dec 2026.
+€41 return with Ryanair, leaving 15 Feb 2027 and coming back 22 Feb 2027. Price last checked on 18 Dec 2026.
 
 ### How much do I save?
 

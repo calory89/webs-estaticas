@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €220
 - **Saving:** 46 %
-- **Checked:** 2026-12-18
+- **Checked:** 2026-12-19
 
 ## FAQ
 
 ### How much is the flight from Sofia to Bishkek?
 
-€119 return with Pegasus, leaving 3 Feb 2027 and coming back 20 Feb 2027. Price last checked on 18 Dec 2026.
+€119 return with Pegasus, leaving 3 Feb 2027 and coming back 20 Feb 2027. Price last checked on 19 Dec 2026.
 
 ### How much do I save?
 

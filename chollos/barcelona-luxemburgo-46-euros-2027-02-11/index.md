@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 90 €
 - **Ahorro:** 49 %
-- **Comprobado:** 2026-12-17
+- **Comprobado:** 2026-12-18
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Barcelona a Luxemburgo?
 
-46 € ida y vuelta con Ryanair, saliendo el 11 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 17 dic 2026.
+46 € ida y vuelta con Ryanair, saliendo el 11 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 18 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 110 €
 - **Ahorro:** 63 %
-- **Comprobado:** 2026-12-17
+- **Comprobado:** 2026-12-18
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Alicante a Oporto?
 
-41 € ida y vuelta con Ryanair, saliendo el 15 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 17 dic 2026.
+41 € ida y vuelta con Ryanair, saliendo el 15 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 18 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

@@ -256,10 +256,6 @@ El dírham emiratí (AED); un euro equivale aproximadamente a 4 dírhams. Se pag
 
 Sí, si tienes más de ocho horas. Te da tiempo a ir a la Gran Mezquita y pasear por la Corniche, y volver al aeropuerto con margen.
 
-### ¿Cuánto cuesta un vuelo barato a Abu Dabi?
-
-Hoy el chollo más barato que tenemos a Abu Dabi cuesta 147 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Qué ver en Abu Dabi en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Centro histórico y Corniche. Mañana: Qasr Al Hosn y la Casa de Artesanía, en pleno centro.

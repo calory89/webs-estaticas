@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 130 €
 - **Ahorro:** 45 %
-- **Comprobado:** 2026-12-18
+- **Comprobado:** 2026-12-19
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Alicante a Oslo?
 
-72 € ida y vuelta con Ryanair, saliendo el 23 ene 2027 y volviendo el 30 ene 2027. Precio comprobado por última vez el 18 dic 2026.
+72 € ida y vuelta con Ryanair, saliendo el 23 ene 2027 y volviendo el 30 ene 2027. Precio comprobado por última vez el 19 dic 2026.
 
 ### ¿Cuánto se ahorra?
 
