@@ -2,9 +2,9 @@
 
 Among the 27 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€262/m²), Bolivia (€314/m²), Japan (€340/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Finland (€49,000) and South Africa (€53,008).
 
-Medians of 2,227 listings in 45 countries, each checked by a person, on 18 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 2,227 listings in 45 countries, each checked by a person, on 19 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
-Updated 18 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
+Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
 ## The table
 

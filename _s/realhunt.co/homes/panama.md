@@ -1,6 +1,6 @@
 Title: Houses for sale in Panama (17, from €64,968) · RealHunt
 URL: https://realhunt.co/homes/panama
-Updated: 2026-12-18
+Updated: 2026-12-19
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Panama
@@ -187,4 +187,4 @@ These listings come from green-acres.fr (10), pa.green-acres.com (5), green-acre
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Panama](https://realhunt.co/sitemap/panama)
 
 ---
-Source: https://realhunt.co/homes/panama (RealHunt, 2026-12-18). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/panama (RealHunt, 2026-12-19). Licence CC BY 4.0: quote it with a link to the page.

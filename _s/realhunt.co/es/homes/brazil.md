@@ -1,6 +1,6 @@
 Título: Casas en venta en Brasil (20, desde 16.139 €) · RealHunt
 URL: https://realhunt.co/es/homes/brazil
-Actualizado: 2026-12-18
+Actualizado: 2026-12-19
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Brasil
@@ -186,4 +186,4 @@ Estos anuncios proceden de green-acres.fr (10), green-acres.es (8), br.green-acr
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Brasil](https://realhunt.co/es/sitemap/brazil)
 
 ---
-Fuente: https://realhunt.co/es/homes/brazil (RealHunt, 2026-12-18). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/brazil (RealHunt, 2026-12-19). Licencia CC BY 4.0: se puede citar con un enlace a la página.

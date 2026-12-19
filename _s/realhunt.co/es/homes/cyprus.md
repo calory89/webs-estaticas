@@ -1,6 +1,6 @@
 Título: Viviendas en venta en Chipre (4, desde 130.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/cyprus
-Actualizado: 2026-12-18
+Actualizado: 2026-12-19
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Viviendas en venta en Chipre
@@ -153,4 +153,4 @@ Estos anuncios proceden de rightmove.co.uk (2), cy.green-acres.com (1), green-ac
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chipre](https://realhunt.co/es/sitemap/cyprus)
 
 ---
-Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-18). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-19). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -1,8 +1,8 @@
 # Cheap homes in Tunisia: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 13 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 13 homes is €102,734 (€542 per m², from the 12 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
+On 19 December 2026, RealHunt lists 13 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 13 homes is €102,734 (€542 per m², from the 12 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
 
-Source: RealHunt, https://realhunt.co/homes/tunisia · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/tunisia · Updated 19 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://re
 | Median size | 245 m² |
 | Cheapest and most expensive | €25,159 · €205,486 |
 | Median RealHunt score (70 to 98) | 90 |
-| Date of these figures | 18 December 2026 |
+| Date of these figures | 19 December 2026 |
 
 ## The 13 homes, best score first
 

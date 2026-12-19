@@ -1,6 +1,6 @@
 Title: Houses for sale in Italy (106, from €12,000) · RealHunt
 URL: https://realhunt.co/homes/italy
-Updated: 2026-12-18
+Updated: 2026-12-19
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Italy
@@ -247,4 +247,4 @@ These listings come from green-acres.it (54), idealista.it (16), instagram.com (
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Italy](https://realhunt.co/sitemap/italy)
 
 ---
-Source: https://realhunt.co/homes/italy (RealHunt, 2026-12-18). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/italy (RealHunt, 2026-12-19). Licence CC BY 4.0: quote it with a link to the page.

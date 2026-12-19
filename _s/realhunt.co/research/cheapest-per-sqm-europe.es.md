@@ -2,9 +2,9 @@
 
 La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen, en Uglen, Lovech: 20.450 € por 230 m², 89 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Estonia (401 €/m²) y Rumanía (480 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 1.659 casas de 25 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 18 de diciembre de 2026.
+A partir de 1.659 casas de 25 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 19 de diciembre de 2026.
 
-Actualizado el 18 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
+Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
 ## La tabla
 

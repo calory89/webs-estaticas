@@ -1,6 +1,6 @@
 # RealHunt: Austria
 
-> Homes for sale in Austria on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-18. 3 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Austria on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-19. 3 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -104,9 +104,9 @@ Source: https://realhunt.co/data/countries/austria.md
 
 # Cheap homes in Austria: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 3 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 3 homes is €149,000 (€993 per m², from the 3 homes with a known size); the cheapest costs €139,000 and the most expensive €197,000. With 3 homes this is a small sample, so the median for Austria is a rough guide.
+On 19 December 2026, RealHunt lists 3 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 3 homes is €149,000 (€993 per m², from the 3 homes with a known size); the cheapest costs €139,000 and the most expensive €197,000. With 3 homes this is a small sample, so the median for Austria is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/austria · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/austria · Updated 19 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/austria.json · PDF: https://realhunt.co/data/countries/austria.pdf
 
 ## Key facts
@@ -119,7 +119,7 @@ Also as JSON: https://realhunt.co/data/countries/austria.json · PDF: https://re
 | Median size | 150 m² |
 | Cheapest and most expensive | €139,000 · €197,000 |
 | Median RealHunt score (70 to 98) | 84 |
-| Date of these figures | 18 December 2026 |
+| Date of these figures | 19 December 2026 |
 
 ## The 3 homes, best score first
 

@@ -2,9 +2,9 @@
 
 Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 270 m²), Uruguay (median 213 m²), Japan (median 211 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 17 countries, most of them in Denmark (71), Sweden (37), Italy (32).
 
-From 2,227 listings checked by a person, 18 December 2026. A home counts in one price band only.
+From 2,227 listings checked by a person, 19 December 2026. A home counts in one price band only.
 
-Updated 18 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
+Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
 ## The table
 

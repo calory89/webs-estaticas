@@ -1,6 +1,6 @@
 Title: Houses for sale in Argentina (6, from €71,063) · RealHunt
 URL: https://realhunt.co/homes/argentina
-Updated: 2026-12-18
+Updated: 2026-12-19
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Argentina
@@ -116,4 +116,4 @@ These listings come from green-acres.fr (5), green-acres.es (1). RealHunt is not
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Argentina](https://realhunt.co/sitemap/argentina)
 
 ---
-Source: https://realhunt.co/homes/argentina (RealHunt, 2026-12-18). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/argentina (RealHunt, 2026-12-19). Licence CC BY 4.0: quote it with a link to the page.

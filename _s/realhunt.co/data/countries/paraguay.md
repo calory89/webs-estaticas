@@ -1,8 +1,8 @@
 # Cheap homes in Paraguay: key facts and every home on RealHunt
 
-On 18 December 2026, RealHunt lists 3 homes for sale in Paraguay, each one checked by a person. In Paraguay, the median asking price of those 3 homes is €80,264 (€464 per m², from the 3 homes with a known size); the cheapest costs €49,618 and the most expensive €87,562. With 3 homes this is a small sample, so the median for Paraguay is a rough guide.
+On 19 December 2026, RealHunt lists 3 homes for sale in Paraguay, each one checked by a person. In Paraguay, the median asking price of those 3 homes is €80,264 (€464 per m², from the 3 homes with a known size); the cheapest costs €49,618 and the most expensive €87,562. With 3 homes this is a small sample, so the median for Paraguay is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/paraguay · Updated 18 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/paraguay · Updated 19 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/paraguay.json · PDF: https://realhunt.co/data/countries/paraguay.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/paraguay.json · PDF: https://r
 | Median size | 140 m² |
 | Cheapest and most expensive | €49,618 · €87,562 |
 | Median RealHunt score (70 to 98) | 90 |
-| Date of these figures | 18 December 2026 |
+| Date of these figures | 19 December 2026 |
 
 ## The 3 homes, best score first
 

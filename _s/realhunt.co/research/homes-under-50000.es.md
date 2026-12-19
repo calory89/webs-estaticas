@@ -2,9 +2,9 @@
 
 294 de las 2.227 casas de RealHunt cuestan 50.000 € o menos, y 66 cuestan 30.000 € o menos. La mayoría están en Dinamarca (71), Suecia (37) e Italia (32). La región con más es Dalarna, Suecia, con 8.
 
-Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 18 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
+Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 19 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
 
-Actualizado el 18 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.es.csv
+Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.es.csv
 
 ## La tabla
 
