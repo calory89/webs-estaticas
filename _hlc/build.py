@@ -6,6 +6,17 @@ import os, re, subprocess, json, sys
 from urllib.parse import unquote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bk as BK
+# 19-dic-2026: las fechas ya pasadas de los enlaces de hotel y actividad se quitan en cada publicación.
+# Las páginas de rutas llevan las fechas del vuelo barato y, cuando pasan, Booking da error o vacía la búsqueda;
+# check.py avisaba (34 páginas el 19-dic) y había que lanzar tools/strip_past_dates.py a mano.
+import importlib.util as _ilu
+_sp = _ilu.spec_from_file_location('strip_past_dates', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools', 'strip_past_dates.py'))
+PAST = _ilu.module_from_spec(_sp)
+_sp.loader.exec_module(PAST)
+# margen de 2 días: la siguiente publicación puede tardar más de un día (GitHub lanza el cron con horas de retraso)
+# y una entrada de mañana ya estaría pasada antes de que esta página se vuelva a escribir
+import datetime as _dt
+PAST.TODAY = (_dt.date.today() + _dt.timedelta(days=2)).isoformat()
 
 V = '53'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -506,6 +517,10 @@ for f in files:
     # excursiones y traslados -> GetYourGuide
     if '17288984' in t or '17322565' in t or 'Hoteles en Booking.com' in t:
         t = BK.fix_gyg(t)
+    # fechas ya pasadas en enlaces de hotel o actividad: fuera (sin fechas, Booking las pide)
+    if 'checkin%3D' in t or 'date_from%3D' in t:
+        t, npast = PAST.fix(t)
+        stats['past'] = stats.get('past', 0) + npast
     if t != t0:
         open(f, 'w', encoding='utf-8', errors='surrogateescape').write(t)
         stats['changed'] += 1
@@ -521,6 +536,9 @@ for f in subprocess.run(['git', 'ls-files', '-co', '--exclude-standard', '-z', '
         s1 = hero_preload(short_title(lazy_cards(s1)))
         if '—' in s1:
             s1 = dash_all(s1)
+        if 'checkin%3D' in s1 or 'date_from%3D' in s1:
+            s1, npast = PAST.fix(s1)
+            stats['past'] = stats.get('past', 0) + npast
         if s1 != s0:
                 open(f, 'w', encoding='utf-8', errors='surrogateescape').write(s1); stats['bk_en'] = stats.get('bk_en', 0) + 1
 
