@@ -1,0 +1,23 @@
+# Prácticas Remuneradas
+
+> En segundos, contacta con empresas y cobra dinero por tu trabajo desde el primer mes.
+
+Prácticas Remuneradas – Encuentra prácticas pagadas
+
+## On the home page
+
+- Encuentra prácticas remuneradas por todo el mundo
+- Política de Privacidad.
+
+## Pages
+
+- [Hola mundo](https://practicasremuneradas.com/hola-mundo/)
+- [Politica privacidad](https://practicasremuneradas.com/politica-privacidad/)
+- [Home](https://practicasremuneradas.com/)
+- [Job dashboard](https://practicasremuneradas.com/job-dashboard/)
+- [Post a job](https://practicasremuneradas.com/post-a-job/)
+
+## More
+
+- Sitemap: https://practicasremuneradas.com/wp-sitemap.xml
+- Website: https://practicasremuneradas.com/
