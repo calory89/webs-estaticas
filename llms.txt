@@ -1,0 +1,29 @@
+# Zeroimpuestos
+
+Zeroimpuestos – Zeroimpuestos
+
+## On the home page
+
+- Tax Information for your Investment
+- Country tax rate
+- Privacy Policy
+- How to start
+
+## Pages
+
+- [Home](https://zeroimpuestos.com/)
+- [Thank you](https://zeroimpuestos.com/thank-you/)
+- [Privacy policy](https://zeroimpuestos.com/privacy-policy/)
+- [Indonesia](https://zeroimpuestos.com/place/indonesia/)
+- [Australia](https://zeroimpuestos.com/place/australia/)
+- [United states](https://zeroimpuestos.com/place/united-states/)
+- [Germany](https://zeroimpuestos.com/place/germany/)
+- [France](https://zeroimpuestos.com/place/france/)
+- [Canada](https://zeroimpuestos.com/place/canada/)
+- [China](https://zeroimpuestos.com/place/china/)
+- [United kingdom](https://zeroimpuestos.com/place/united-kingdom/)
+
+## More
+
+- Sitemap: https://www.zeroimpuestos.com/wp-sitemap.xml
+- Website: https://www.zeroimpuestos.com/
