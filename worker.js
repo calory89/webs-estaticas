@@ -1,5 +1,6 @@
 // withouttaxes.com: static files are served by Cloudflare directly (free); this code only runs for paths with no file.
 const R = {"paises":"/es/countries/","comparar":"/es/compare/","herramientas":"/es/tools/","herramientas/residencia-fiscal":"/es/tools/tax-residency/","herramientas/impuesto-salida":"/es/tools/exit-tax/","herramientas/contador-dias":"/es/tools/day-counter/","metodologia":"/es/method/","glosario":"/es/glossary/","quienes-somos":"/es/about/","aviso-legal":"/es/legal/","privacidad":"/es/privacy/","pais/emiratos-arabes":"/es/country/united-arab-emirates/","pais/paraguay":"/es/country/paraguay/","pais/georgia":"/es/country/georgia/","pais/panama":"/es/country/panama/","pais/bulgaria":"/es/country/bulgaria/","pais/andorra":"/es/country/andorra/","pais/malasia":"/es/country/malaysia/","pais/chipre":"/es/country/cyprus/","pais/uruguay":"/es/country/uruguay/","pais/costa-rica":"/es/country/costa-rica/","pais/bahrein":"/es/country/bahrain/","pais/oman":"/es/country/oman/","pais/catar":"/es/country/qatar/","pais/portugal":"/es/country/portugal/","pais/hungria":"/es/country/hungary/","pais/malta":"/es/country/malta/","pais/tailandia":"/es/country/thailand/","pais/montenegro":"/es/country/montenegro/","pais/mauricio":"/es/country/mauritius/","pais/grecia":"/es/country/greece/","pais/italia":"/es/country/italy/","pais/singapur":"/es/country/singapore/","pais/monaco":"/es/country/monaco/","pais/bahamas":"/es/country/bahamas/","pais/islas-caiman":"/es/country/cayman-islands/"};
+const T = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'application/javascript; charset=utf-8', json: 'application/json; charset=utf-8', xml: 'application/xml; charset=utf-8', txt: 'text/plain; charset=utf-8', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', gif: 'image/gif', ico: 'image/x-icon', woff2: 'font/woff2', woff: 'font/woff', webmanifest: 'application/manifest+json', pdf: 'application/pdf', csv: 'text/csv; charset=utf-8' };
 export default {
   async fetch(req, env) {
     const u = new URL(req.url);
@@ -18,8 +19,17 @@ export default {
       return J({ ok: true });
     }
     const a = await env.ASSETS.fetch(req);
-    if (a.status !== 404) return a;
-    const nf = await env.ASSETS.fetch(new Request(new URL('/404.html', u)));
-    return new Response(nf.body, { status: 404, headers: { 'content-type': 'text/html; charset=utf-8' } });
+    if (a.status === 404) {
+      const nf = await env.ASSETS.fetch(new Request(new URL('/404.html', u)));
+      return new Response(nf.body, { status: 404, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=600' } });
+    }
+    if (a.status !== 200) return a;
+    // the files were uploaded without a type: set it from the extension (an address without one is a page)
+    const h = new Headers(a.headers);
+    const ext = (u.pathname.match(/\.([a-z0-9]+)$/i) || [, ''])[1].toLowerCase();
+    if (!h.get('content-type')) h.set('content-type', T[ext] || (ext ? 'application/octet-stream' : 'text/html; charset=utf-8'));
+    h.set('cache-control', !ext || ext === 'html' || ext === 'xml' || ext === 'json' || ext === 'txt' ? 'public, max-age=600' : ext === 'js' && u.pathname === '/sw.js' ? 'no-cache' : 'public, max-age=2592000');
+    h.set('x-content-type-options', 'nosniff');
+    return new Response(a.body, { status: 200, headers: h });
   }
 };
