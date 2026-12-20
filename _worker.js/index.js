@@ -520,6 +520,35 @@ async function kbDayGet(req, u, env, ctx, self) {
   if (old) { const nw = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16)))); t = t.split(old[1]).join(nw); for (const x of ['content-security-policy', 'content-security-policy-report-only']) if (h.has(x)) h.set(x, h.get(x).split(old[1]).join(nw)); }
   return new Response(t, { status: st, headers: h });
 }
+// 20-dic-2026 (Carlos): kolaboro.com, maximo 1.000 paginas construidas al dia. Las copias guardadas se siguen sirviendo sin limite;
+// cuando se acaba el presupuesto, lo que no esta guardado recibe un aviso corto 503 (Retry-After) en vez de construirse.
+// Contador global en KV (binding KB_BUDGET, clave b:AAAA-MM-DD = "total,bots"); cada isolate lo relee cada 30 s. Sin binding: sin limite.
+// Los bots verificados (Google, OpenAI...) pueden usar como mucho 800 de las 1.000; las otras 200 quedan para personas.
+const KBB_MAX = 1000, KBB_BOT = 800; let KBB = { day: '', n: 0, nb: 0, at: 0 };
+const kbbSkip = p => /\.(?!html$)[a-z0-9]{1,8}$/i.test(p) || /^\/(?:cdn-cgi|api\/geo)(?:\/|$)/.test(p);
+async function kbbState(env) {
+  const d = new Date().toISOString().slice(0, 10); if (KBB.day !== d) KBB = { day: d, n: 0, nb: 0, at: 0 };
+  if (Date.now() - KBB.at > 30000) { KBB.at = Date.now(); try { const v = await env.KB_BUDGET.get('b:' + d); if (v) { const [n, nb] = v.split(',').map(Number); if (n > KBB.n) KBB.n = n; if (nb > KBB.nb) KBB.nb = nb; } } catch (e) {} }
+  return KBB;
+}
+function kbbAdd(env, ctx, bot) {
+  KBB.n++; if (bot) KBB.nb++; const d = KBB.day;
+  const p = env.KB_BUDGET.get('b:' + d).then(v => { const [n, nb] = (v || '0,0').split(',').map(Number); const nn = Math.max(n + 1, KBB.n), nbb = Math.max(nb + (bot ? 1 : 0), KBB.nb); KBB.n = nn; KBB.nb = nbb; return env.KB_BUDGET.put('b:' + d, nn + ',' + nbb, { expirationTtl: 259200 }); }).catch(() => {});
+  if (ctx && ctx.waitUntil) ctx.waitUntil(p);
+}
+function kbbBusy(req, u) {
+  const api = /^\/(?:api|mcp)(?:\/|$)/.test(u.pathname), h = { 'retry-after': '3600', 'cache-control': 'no-store', 'x-robots-tag': 'noindex', 'x-kb-budget': 'spent' };
+  if (api) return new Response(req.method === 'HEAD' ? null : '{"error":"busy","retry_after":3600}', { status: 503, headers: { ...h, 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*' } });
+  const body = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kolaboro</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:34rem;margin:15vh auto;padding:0 1.25rem;color:#1d2433}a{color:#1f5fbf}</style></head><body><h1 style="font-size:1.4rem">This page is being updated</h1><p>Please come back in a little while. Meanwhile, <a href="/">the home page</a> and the pages people visit most are available.</p></body></html>';
+  return new Response(req.method === 'HEAD' ? null : body, { status: 503, headers: { ...h, 'content-type': 'text/html; charset=utf-8' } });
+}
+async function kbbGate(req, u, env, ctx) {
+  if (!env || !env.KB_BUDGET || kbbSkip(u.pathname)) return null;   // las reconstrucciones internas (x-kb-ot, x-kb-day) tambien cuentan
+  const ua = req.headers.get('user-agent') || '', bot = KB_BOT_UA.test(ua) || KB_UAB.test(ua);
+  const B = await kbbState(env);
+  if (B.n >= KBB_MAX || (bot && B.nb >= KBB_BOT) || (!bot && B.n - B.nb >= KBB_MAX - KBB_BOT && B.n >= KBB_MAX)) return kbbBusy(req, u);
+  kbbAdd(env, ctx, bot); return null;
+}
 async function kbDayPut(req, u, env, ctx, r) {
   try {
     if (!r || req.method !== 'GET' || !kbdBase(req, u) || r.webSocket || !(r.status === 200 || r.status === 404 || r.status === 410)) return r;
@@ -650,6 +679,7 @@ export default {
     const kbh = !!u && u.hostname === 'kolaboro.com';
     if (kbh) { try { if (!kp64) kp64 = await import('./kbx_p64.js'); const e = await kp64.early(req, u, env, ctx, this, kbOt()); if (e) return e; } catch (e) {} }
     if (kbh) { try { const dc = await kbDayGet(req, u, env, ctx, this); if (dc) return dc; } catch (e) {} }   // 19-dic-2026: copia del dia (kbDayGet)
+    if (kbh) { try { const g = await kbbGate(req, u, env, ctx); if (g) return g; } catch (e) {} }   // 20-dic-2026: maximo 1.000 paginas construidas al dia (kbbGate)
     let r;
     if (!u || req.method !== 'GET' || !/^(www\.)?kolaboro\.com$/.test(u.hostname) || KBG_PG.test(u.pathname)) r = await this.fetch1(req, env, ctx);
     else { try { r = await this.fetch1(req, env, ctx); } catch (e) { r = await kbgBusy(u, env, 'error', e); } }
