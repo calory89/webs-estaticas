@@ -244,6 +244,10 @@ You can see the old town, the Corniche and Grund in a day from Brussels or Metz.
 
 Very. Just use normal caution around Gare at night.
 
+### How much is a cheap flight to Luxembourg?
+
+Today the cheapest deal we have to Luxembourg is €48 return from Madrid. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Luxembourg in one day?
 
 If you only have one day, follow day 1 of this itinerary: Old town and fortifications. Morning: Start at Place d'Armes, then walk to Place Guillaume II and the Grand Ducal Palace.

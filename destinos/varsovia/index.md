@@ -115,10 +115,6 @@ En general sí. Aplica el sentido común habitual en estaciones y transporte, y 
 
 Mayo, junio y septiembre, por el clima agradable. Si prefieres precios más bajos y ambiente navideño, diciembre merece la pena.
 
-### ¿Cuánto cuesta un vuelo barato a Varsovia?
-
-Hoy el chollo más barato que tenemos a Varsovia cuesta 61 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Merece la pena visitar Varsovia?
 
 Para quien escribió esta guía, sí: Varsovia no te gana por el postal, te gana por la historia que lleva encima. Con 3 días ves lo esencial. Presupuesto: Orientativamente, una cama en dormitorio compartido ronda los 15-25 euros, una habitación doble en hotel sencillo entre 50 y 90, y los apartamentos funcionan bien si viajáis en grupo.

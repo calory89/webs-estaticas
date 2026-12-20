@@ -112,7 +112,7 @@ Pasaporte en vigor y la autorización electrónica ETA. Los requisitos cambian, 
 
 ### ¿Cuánto cuesta un vuelo barato a Londres?
 
-Hoy el chollo más barato que tenemos a Londres cuesta 54 € ida y vuelta desde Zaragoza. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Londres cuesta 47 € ida y vuelta desde Zaragoza. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Londres?
 

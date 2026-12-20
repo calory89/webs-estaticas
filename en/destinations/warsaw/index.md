@@ -115,10 +115,6 @@ No. Younger people and most hotel and restaurant staff speak good English. Learn
 
 Almost everywhere, including trams and milk bars. Carry a little cash in złoty for small stalls and some markets.
 
-### How much is a cheap flight to Warsaw?
-
-Today the cheapest deal we have to Warsaw is €61 return from Alicante. Fares change by the hour: check the live price on the deal page.
-
 ### What to see in Warsaw in one day?
 
 If you only have one day, follow day 1 of this itinerary: Old Town and the Royal Route. Start in the Old Town before the tour groups arrive, visit the Royal Castle, then walk down Krakowskie Předmieście and Nowy Świat.

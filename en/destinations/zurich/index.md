@@ -121,6 +121,10 @@ Excellent. Lucerne, the Rhine Falls, Winterthur and several mountain excursions 
 
 3 days are enough to see the essentials of Zurich without rushing. The route in this guide is organised day by day.
 
+### How much is a cheap flight to Zurich?
+
+Today the cheapest deal we have to Zurich is €101 return from Santiago de Compostela. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Zurich in one day?
 
 If you only have one day, follow day 1 of this itinerary: Lindenhof, the old town, Grossmünster, Fraumünster and St.

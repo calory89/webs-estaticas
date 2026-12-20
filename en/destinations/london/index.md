@@ -118,7 +118,7 @@ Only if you plan to visit many paid attractions in a short time. With free museu
 
 ### How much is a cheap flight to London?
 
-Today the cheapest deal we have to London is €54 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to London is €47 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
 
 ### Is London worth visiting?
 

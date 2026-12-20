@@ -15,7 +15,7 @@
 
 ### ¿Cuánto cuesta el vuelo de Madrid a Palermo?
 
-38 € ida y vuelta con Ryanair, saliendo el 12 feb 2027 y volviendo el 20 feb 2027. Precio comprobado por última vez el 19 dic 2026.
+38 € ida y vuelta con Ryanair, saliendo el 12 feb 2027 y volviendo el 20 feb 2027. Precio comprobado por última vez el 20 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

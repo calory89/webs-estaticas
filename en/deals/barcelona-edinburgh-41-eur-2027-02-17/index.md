@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €90
 - **Saving:** 54 %
-- **Checked:** 2026-12-19
+- **Checked:** 2026-12-20
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Edinburgh?
 
-€41 return with Ryanair, leaving 17 Feb 2027 and coming back 24 Feb 2027. Price last checked on 19 Dec 2026.
+€41 return with Ryanair, leaving 17 Feb 2027 and coming back 24 Feb 2027. Price last checked on 20 Dec 2026.
 
 ### How much do I save?
 
