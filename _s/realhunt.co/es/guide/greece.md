@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 - [72.000 € · Casa de pueblo en dos plantas con terraza en azotea en Mesa Mouliana, Creta](https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3) · Mesa Mouliana, Sitia · nota 92 · 160 m² · 2 dorm.
 - [80.000 € · Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama](https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k) · Mikropoli, Drama · nota 92 · 148 m² · 3 dorm.
 
-[Las 96 casas en Grecia](https://realhunt.co/es/homes/greece)
+[Las 137 casas en Grecia](https://realhunt.co/es/homes/greece)
 
 [Gastos, impuestos y fuentes de Grecia](https://realhunt.co/es/costs/greece) · [Calculadora de gastos de compra para Grecia](https://realhunt.co/es/buying-costs/greece) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,12 +44,12 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 
 - [Grecia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-greece)
 - [Grecia vs Francia](https://realhunt.co/es/countries/france-vs-greece)
-- [Grecia vs Suecia](https://realhunt.co/es/countries/greece-vs-sweden)
 - [Grecia vs Estados Unidos](https://realhunt.co/es/countries/greece-vs-united-states)
+- [Grecia vs Suecia](https://realhunt.co/es/countries/greece-vs-sweden)
 - [Grecia vs España](https://realhunt.co/es/countries/greece-vs-spain)
 - [Grecia vs Italia](https://realhunt.co/es/countries/greece-vs-italy)
 - [Grecia vs Polonia](https://realhunt.co/es/countries/greece-vs-poland)
-- [Grecia vs Sudáfrica](https://realhunt.co/es/countries/greece-vs-south-africa)
+- [Grecia vs Canadá](https://realhunt.co/es/countries/canada-vs-greece)
 
 ### Fuentes
 

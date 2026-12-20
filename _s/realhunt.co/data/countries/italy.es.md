@@ -1,6 +1,6 @@
 # Casas baratas en Italia: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 117 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 117 casas es de 99.000 € (1.138 € por m², calculado con las 99 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 220.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 125 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 125 casas es de 98.000 € (1.000 € por m², calculado con las 107 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 220.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/italy · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 117 |
-| Precio de salida mediano | 99.000 € |
-| Precio mediano por m² | 1.138 € (99 casas de superficie conocida) |
-| Superficie mediana | 87 m² |
+| Casas en RealHunt | 125 |
+| Precio de salida mediano | 98.000 € |
+| Precio mediano por m² | 1.000 € (107 casas de superficie conocida) |
+| Superficie mediana | 100 m² |
 | La más barata y la más cara | 12.000 € · 220.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 4–15% del precio (cifras de 2026) |
@@ -43,7 +43,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/italy
 
-## Las 117 casas, de mejor a peor nota
+## Las 125 casas, de mejor a peor nota
 
 ### Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria
 
@@ -205,6 +205,14 @@ Una casa de pueblo adosada de 50 m² con 2 habitaciones y 2 baños en Pollina, u
 
 https://realhunt.co/es/deal/it-pollina-cefalu-sea-view-30k-685163
 
+### Casa de pueblo de dos niveles con terraza cubierta con vistas al mar en el centro antiguo de Bonifati
+
+33.000 € · Bonifati, Cosenza · 125 m² · 1 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa en dos niveles con su propia entrada por una escalera de piedra exterior, en el centro histórico de Bonifati, un pueblo en una colina en la costa del Tirreno de Calabria. El nivel inferior tiene una sala de estar, dos habitaciones flexibles, un cuarto de baño y un hall; el nivel del ático tiene la cocina, una segunda sala de estar grande con una chimenea de mampostería, un trastero y una terraza cubierta de 7,6 m² con vistas sobre el pueblo al mar. Baldosas de cemento decoradas, mayólica, techos de madera inclinados, puertas de madera maciza y calefacción de leña; en buen estado. Barato porque es una pequeña casa de pueblo lejos de grandes ciudades. Pidiendo €33.000, unos €264/m².
+
+https://realhunt.co/es/deal/it-bonifati-house-33k-unhv
+
 ### Casa de 2 dormitorios a 10 minutos del lago
 
 45.000 € · Lombardy, Italy · 82 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-09-23
@@ -365,6 +373,14 @@ Una casa pareada de 101 m² en Torremezzo, la parte costera de Falconara Albanes
 
 https://realhunt.co/es/deal/it-calabria-torremezzo-three-bed-courtyard-85k
 
+### Casa libre por tres lados con terraza panorámica y garaje de 34 m² en el medieval Rigomagno
+
+100.000 € · Rigomagno, Sinalunga, Siena · 161 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa adosada final libre por tres lados en el corazón del pueblo medieval de Rigomagno (Sinalunga, Siena). 161 m² en varios niveles más un garaje privado de 34 m²: en la planta baja trasteros, tres bodegas para vino o aficiones, un baño y el garaje interno; arriba, una doble sala de estar con chimenea tradicional que se abre a una terraza con amplias vistas, una cocina equipada, dos dormitorios y un segundo baño. En buen estado. Precio de salida €100.000, aproximadamente €621/m².
+
+https://realhunt.co/es/deal/it-rigomagno-house-100k-scb5
+
 ### Casa de campo renovada con jardín y vistas a viñedos cerca de Acqui Terme
 
 180.000 € · Acqui Terme, Piedmont · 200 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-20
@@ -421,6 +437,14 @@ https://realhunt.co/es/deal/Dc_kLRrDKqS
 
 https://realhunt.co/es/deal/lake-como-peglio-85000
 
+### Casa de dos plantas con chimenea y vistas sobre los tejados en el centro antiguo de Sinalunga
+
+85.000 € · Sinalunga, Siena · 134 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa adosada independiente de aproximadamente 134 m² en el centro histórico de la Sinalunga superior (Siena). En la planta baja una entrada, una gran zona de estar con chimenea tradicional y techos altos, un comedor luminoso con vistas a los tejados toscanos, una amplia cocina y un baño; en el piso superior dos espaciosos dormitorios dobles. En buen estado, con detalles originales conservados. Precio de salida €85.000, aproximadamente €634/m².
+
+https://realhunt.co/es/deal/it-sinalunga-townhouse-85k-77od
+
 ### Casa de pueblo de cuatro dormitorios con piso de huéspedes y terraza cubierta en Secinaro, Abruzzo
 
 95.000 € · Secinaro, Abruzzo · 171 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-11-18
@@ -436,6 +460,14 @@ https://realhunt.co/es/deal/it-abruzzo-secinaro-four-bed-guest-flat-95k
 Una casa de piedra antigua con entrada propia en Selva, una pequeña aldea de Santa Fiora a unos 750 m en los bosques de castaños y hayas de Monte Amiata en el sur de Toscana. Ha sido completamente reformada, con un nuevo sistema de calefacción de pellets hidráulicos, nuevos cuartos de baño, nuevas instalaciones eléctricas y nuevas ventanas. Aproximadamente 120 m² en tres niveles: un sótano y garaje en la planta baja, luego una gran cocina bajo vigas de madera, una sala de estar con chimenea, dos dormitorios dobles y un cuarto de baño, y un tercer dormitorio abuhardillado con un pequeño cuarto de baño en la parte superior. Una parcela de aproximadamente 1.000 m² cerca puede utilizarse para aparcamiento y jardín.
 
 https://realhunt.co/es/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
+
+### Casa de pueblo de piedra reformada con chimenea y vistas al valle en la localidad serrana de Sorana
+
+109.000 € · Sorana, Pescia, Pistoia · 150 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de pueblo reformada de aproximadamente 150 m² con muros de piedra vista en el centro histórico de Sorana, una tranquila localidad serrana en la Svizzera Pesciatina a unos kilómetros de Pescia (Toscana). Dos plantas por encima de la calle y dos por debajo: un porche, una sala de estar con chimenea, una cocina comedor con una segunda entrada, tres dormitorios, dos baños, aire acondicionado, una terraza con vistas al valle arbolado y una bodega que funciona como garaje para un scooter. La casa está a un paseo de aproximadamente 250 a 300 m del aparcamiento superior de la localidad. Precio de salida €109.000, aproximadamente €727/m².
+
+https://realhunt.co/es/deal/it-sorana-townhouse-109k-kpag
 
 ### Casa adosada histórica de 3 dormitorios con chimenea y vistas en Lari, Toscana
 
@@ -476,6 +508,14 @@ https://realhunt.co/es/deal/it-loazzolo-village-cottage-garden-hill-view-68k
 La casa se reformó en 2008, con tejado nuevo y marcos de ventana sustituidos. Tiene dos dormitorios, un baño, una sala de estar con zona de cocina y un ático. Un pequeño patio privado vallado con entrada peatonal ofrece espacio exterior. La calefacción es de caldera de gas, y el suministro de agua está conectado a la red municipal. Los servicios principales están a unos 1 km, y Perugia se alcanza en unos 20 minutos en coche. Precio 82.000 €, unos 1.079 €/m².
 
 https://realhunt.co/es/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k
+
+### Casa aislada con dos pisos y vistas panorámicas del Gran Sasso en Castelli
+
+98.000 € · Castelli, Teramo · 140 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa aislada en un lugar panorámico en Castelli (Teramo, Abruzzo), el pueblo de la cerámica bajo el Gran Sasso, con vistas a la montaña y las colinas verdes. Dos pisos de aproximadamente 70 m² cada uno, que pueden unirse por una escalera interior, cada uno con salón, cocina, dos dormitorios dobles y cuarto de baño; el piso en planta baja tiene jardín y el superior balcones con la vista. Chimenea, aire acondicionado y sótano. Se pide €98.000, unos €700/m².
+
+https://realhunt.co/es/deal/it-castelli-house-98k-355d
 
 ### Casa de piedra renovada dentro de los muros del Castillo de Gaglietole, Umbría
 
@@ -549,6 +589,14 @@ Casa de piedra por 45.000 € en la Toscana, Italia 65 m² · 2 dormitorios · 1
 
 https://realhunt.co/es/deal/DclJGYkDf8l
 
+### Casa de pueblo de dos niveles con chimenea y balcón en el centro antiguo de Alanno, Abruzo
+
+49.000 € · Alanno, Pescara · 108 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa de pueblo de aproximadamente 108 m² en dos niveles en el centro histórico de Alanno (Pescara, Abruzo). Un gran salón con chimenea, una cocina con balcón y un cuarto de baño en la planta baja; dos dormitorios y un segundo cuarto de baño en la planta alta. Necesita algunas reformas, incluyendo parte del tejado, por eso es barata. Pidiendo 49.000 €, aproximadamente 454 €/m².
+
+https://realhunt.co/es/deal/it-alanno-house-49k-a7tw
+
 ### Casa rústica de piedra con patio, balcón y varias dependencias anexas
 
 64.000 € · Colfelice, Frosinone, Lazio, Italy · nota RealHunt 81 · añadida el 2026-09-23
@@ -556,6 +604,14 @@ https://realhunt.co/es/deal/DclJGYkDf8l
 Llena de encanto rústico, esta casa tradicional de piedra en Colfelice, Frosinone, tiene una acogedora chimenea, estancias amplias y un bonito balcón con vistas al paisaje de alrededor. Un patio privado y varias dependencias anexas muy prácticas suman mucho espacio y potencial, ya sea como almacén, taller o para futuros proyectos.
 
 https://realhunt.co/es/deal/Dc26pZMj0VD
+
+### Casa toscana aislada con una terraza panorámica, un jardín y un garaje de 53 m² en Lucignano
+
+85.000 € · Lucignano, Arezzo · 124 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa aislada de 124 m² en dos niveles en Lucignano, un pueblo medieval entre Arezzo y Siena, con jardín alrededor. Un sótano, un cuarto de hobby y un WC en la planta baja; una cocina, un salón luminoso con una terraza panorámica, dos dormitorios y un cuarto de baño en la primera planta; un garaje separado de 53 m² y un cobertizo. Necesita reforma, por lo que es barata para Toscana. Se pide €85.000, unos €685/m².
+
+https://realhunt.co/es/deal/it-lucignano-house-85k-0dhd
 
 ### Dúplex de piedra con vigas y jardín con vistas al lago y garaje encima del lago Iseo, Parzanica
 
@@ -572,6 +628,14 @@ https://realhunt.co/es/deal/it-lake-iseo-parzanica-beamed-duplex-100k
 Casa de piedra tradicional renovada con dos apartamentos independientes, cada uno con entrada privada propia. El apartamento de 35 m2 de la primera planta es diáfano, con muros de piedra vista, cocina pequeña, zona de dormir y baño moderno. El apartamento de 70 m2 de las plantas superiores tiene cocina equipada, salón, zona de bar, balcón y un dormitorio en la tercera planta con baño en suite. Cuenta con calefacción eléctrica y aire acondicionado, y las playas Bandera Azul están a 5 minutos. Precio 119.000 €, unos 1.190 €/m².
 
 https://realhunt.co/es/deal/it-petacciato-renovated-stone-house-independent-apartments-119k
+
+### Casa adosada de ladrillo rojo de 157 m² con tres dormitorios en Acquaviva, Montepulciano
+
+120.000 € · Acquaviva, Montepulciano · 157 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa adosada de aproximadamente 157 m² con entrada propia en el corazón de Acquaviva, una aldea de Montepulciano (Siena) entre la Valdichiana y las colinas de Vino Nobile. Un salón con zona de comedor, una cocina separada y un baño recientemente reformado en la planta baja; tres dormitorios luminosos y un segundo baño en la primera planta; una bodega abajo y espacio al aire libre delante y detrás. Una fachada original de ladrillo rojo y persianas verdes, en buen estado. Precio solicitado 120.000 €, aproximadamente 764 €/m².
+
+https://realhunt.co/es/deal/it-montepulciano-house-120k-0dl8
 
 ### Casa de campo de 3 dormitorios con jardín cerrado en Città di Castello, Perugia
 

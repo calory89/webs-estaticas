@@ -1,6 +1,6 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 15 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 15 casas es de 93.425 € (540 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 16 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 16 casas es de 107.436 € (547 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 15 |
-| Precio de salida mediano | 93.425 € |
-| Precio mediano por m² | 540 € (15 casas de superficie conocida) |
+| Casas en RealHunt | 16 |
+| Precio de salida mediano | 107.436 € |
+| Precio mediano por m² | 547 € (16 casas de superficie conocida) |
 | Superficie mediana | 175 m² |
 | La más barata y la más cara | 23.489 € · 186.300 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 15 casas, de mejor a peor nota
+## Las 16 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -118,6 +118,14 @@ https://realhunt.co/es/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k
 Se pide US$198.000 (unos €180.300). Una casa tradicional de 115 m² en Playa Grande, junto a Piriápolis, a menos de 100 m de la carretera costera y el mar. Dentro hay techos de vigas de madera y suelos de terracota, una gran sala de estar con chimenea de leña, un comedor, una cocina separada, dos dormitorios (uno en suite), dos cuartos de baño completos y una habitación buhardilla arriba. Fuera hay jardines delante y detrás, una gran zona de barbacoa cubierta y un garaje. La casa es completamente independiente pero se tiene bajo un título de propiedad horizontal en una parcela de casi 400 m² de uso exclusivo.
 
 https://realhunt.co/es/deal/uy-piriapolis-playa-grande-house-near-sea-198k
+
+### Casa y apartamento separado en la trasera con barbacoa y patio grande en Rivera Chico
+
+107.436 € · Rivera, Uruguay · 163 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa con un apartamento separado en la trasera en el barrio Rivera Chico de Rivera, la ciudad fronteriza uruguaya, en Monseñor Vera y Vitalina Modernell. La casa principal tiene un salón y comedor, dos dormitorios, una cocina grande, un baño y un patio trasero grande con barbacoa; el apartamento tiene un salón con cocina, un dormitorio, un baño y patios laterales y traseros. Se acepta financiación bancaria. Precio solicitado 115.000 $ estadounidenses (aproximadamente 107.436 €), aproximadamente 659 €/m².
+
+https://realhunt.co/es/deal/uy-rivera-house-107k-575o
 
 ### Casa de tres dormitorios recién construida a tres manzanas de la playa en La Paloma, Rocha
 

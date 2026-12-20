@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 20 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 20 casas es de 120.858 € (432 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 28 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 28 casas es de 63.182 € (347 € por m², calculado con las 27 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 20 |
-| Precio de salida mediano | 120.858 € |
-| Precio mediano por m² | 432 € (19 casas de superficie conocida) |
-| Superficie mediana | 175 m² |
+| Casas en RealHunt | 28 |
+| Precio de salida mediano | 63.182 € |
+| Precio mediano por m² | 347 € (27 casas de superficie conocida) |
+| Superficie mediana | 170 m² |
 | La más barata y la más cara | 16.139 € · 226.586 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 20 casas, de mejor a peor nota
+## Las 28 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con veranda larga cerca de Pipa Beach
 
@@ -99,6 +99,30 @@ Esta casa en Cabo Frio, Río de Janeiro ofrece 160 m2 de superficie habitable so
 
 https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k
 
+### Casa de dos plantas con tres dormitorios, zona de barbacoa y garaje para dos coches en Pindamonhangaba
+
+40.674 € · Pindamonhangaba, São Paulo · 167 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Una casa de dos plantas de 167 m² en una parcela de 175 m² en Jardim Eloyna, Pindamonhangaba (estado de São Paulo, en el valle del Paraíba). Dos dormitorios, una sala de estar, una cocina, un baño, un área de servicio, una zona de barbacoa y un garaje para dos coches en la planta baja; un dormitorio en suite con aire acondicionado y un balcón en la planta superior; un buen patio y un portón automático. Precio solicitado unos 40.674 € (conversión Green-Acres de reales), unos 244 €/m².
+
+https://realhunt.co/es/deal/br-pindamonhangaba-house-41k-a9sc
+
+### Casa de dos plantas con área de barbacoa y garaje para dos coches en Cidade Tiradentes, São Paulo
+
+48.760 € · São Paulo, São Paulo · 225 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Una casa de 225 m² con escritura registrada en Cidade Tiradentes, en el lado este de São Paulo, aproximadamente 15 minutos a pie de la terminal de autobús Tiradentes, dos cuadras de dos escuelas y 500 m de un centro de salud. Planta baja: dos dormitorios, uno con baño privado, una sala de estar, una cocina, un cuarto de baño y un garaje para dos coches; planta superior: una gran lavandería con cuarto de baño, una gran área cubierta con barbacoa y un área abierta de aproximadamente 36 m². Necesita pintura y el vendedor está abierto a ofertas. Pidiendo aproximadamente 48.760 € (conversión de Green-Acres de reales), aproximadamente 217 €/m².
+
+https://realhunt.co/es/deal/br-sao-paulo-house-49k-zoh6
+
+### Casa de cuatro dormitorios con anexo trasero, zona de barbacoa y parcela de 300 m² en São Leopoldo
+
+56.600 € · São Leopoldo, Rio Grande do Sul · 170 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Una casa de 170 m² en una parcela de 300 m² en el distrito Feitoria de São Leopoldo (Rio Grande do Sul, cerca de Porto Alegre). Cuatro dormitorios incluyendo un dormitorio principal con baño privado y una oficina, sala de estar, cuarto de baño, cocina, lavadero, patios delantero y trasero, aparcamiento en garaje para cuatro coches y zona de barbacoa, además de un anexo trasero con un dormitorio, un cuarto de baño y una chimenea. Precio solicitado de aproximadamente 56.600 € (conversión Green-Acres de reales), aproximadamente 333 €/m².
+
+https://realhunt.co/es/deal/br-sao-leopoldo-house-57k-7fye
+
 ### Casa de 2 dormitorios con vistas al atardecer de la laguna en Tibau do Sul
 
 24.216 € · Cabeceiras, Tibau do Sul · 100 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
@@ -115,6 +139,30 @@ Una finca de esquina vallada de 1.500 m² en la BR-262 cerca de Nova Serrana, Mi
 
 https://realhunt.co/es/deal/br-nova-serrana-house-31k-qqub
 
+### Dos casas en una parcela con garaje para tres coches y patio con árboles frutales en Santana de Parnaíba
+
+63.182 € · Santana de Parnaíba, São Paulo · 190 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Dos casas en una parcela de 400 m² en el barrio Germano de Santana de Parnaíba (São Paulo, Brasil). La primera tiene un garaje para tres coches, un aseo de invitados, una lavandería, una sala de estar, una cocina, un baño y dos dormitorios; la segunda tiene dos dormitorios, una sala de estar, una cocina, dos baños, una lavandería y un amplio patio con árboles de aguacate, mango, plátano, seriguela y mandarina ya fructificando. Se pide aproximadamente 63.182 euros (conversión de Green-Acres de reales), aproximadamente 333 euros/m².
+
+https://realhunt.co/es/deal/br-santana-de-parnaiba-house-63k-axve
+
+### Dos casas amuebladas en una parcela con sala de fiestas y aparcamiento para seis en Pirapora do Bom Jesus
+
+48.601 € · Pirapora do Bom Jesus, São Paulo · 140 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Dos casas en una parcela con escritura registrada en Pirapora do Bom Jesus (São Paulo, Brasil), vendidas con muebles prácticamente nuevos. Una tiene dos dormitorios, sala de estar, cocina, cuarto de baño, garaje y lavadero; la otra una suite principal grande de 5 por 6 m, cocina, sala de estar, cuarto de baño y lavadero. Un patio, zona de barbacoa, sala de fiestas y garaje para seis coches detrás de una puerta automática. Precio solicitado de aproximadamente 48.601 € (conversión Green-Acres de reales), aproximadamente 347 €/m².
+
+https://realhunt.co/es/deal/br-pirapora-do-bom-jesus-house-49k-0t6t
+
+### Casa adosada con suite principal, estudio y aparcamiento para seis en Bady Bassitt
+
+76.142 € · Bady Bassitt, São Paulo · 223 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una casa adosada de 223 m² en una parcela de 220 m² en Bady Bassitt (São Paulo, Brasil). Tres dormitorios, incluyendo una suite principal con vestidor, tres cuartos de baño, una sala de estar con dos áreas, una cocina, un comedor, un estudio, una zona de ocio con barbacoa y armarios empotrados, y aparcamiento en garaje para seis coches. Pidiendo unos 76.142 € (conversión de Green-Acres de reales), unos 341 €/m².
+
+https://realhunt.co/es/deal/br-bady-bassitt-house-76k-twyd
+
 ### Casa de 4 dormitorios con piscina y vistas al mar en Porto Seguro, Bahia
 
 226.586 € · Porto Seguro, Bahia · 250 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
@@ -122,6 +170,22 @@ https://realhunt.co/es/deal/br-nova-serrana-house-31k-qqub
 La casa tiene 250 m² construidos, con salón, cocina con armarios empotrados y cuatro dormitorios. Su zona de ocio incluye un balcón gourmet, barbacoa y piscina. El mirador del condominio tiene vistas al mar y la casa dispone de dos plazas de aparcamiento cubiertas. Precio 226.586 €, unos 906 €/m².
 
 https://realhunt.co/es/deal/br-porto-seguro-house-pool-sea-views-227k
+
+### Casa de una planta con tres dormitorios y zona de barbacoa en Jardim Primavera, Bady Bassitt
+
+51.841 € · Bady Bassitt, São Paulo · 147 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de una planta de 147 m² en una parcela de 200 m² en Jardim Primavera, Bady Bassitt, junto a São José do Rio Preto (São Paulo, Brasil), cerca de tiendas, bancos y el centro de la ciudad. Tres dormitorios (uno en suite), una sala de estar con dos áreas, una cocina, una despensa, una zona de servicios, una zona de barbacoa, un pasillo lateral y dos plazas de aparcamiento. El precio se rebajó desde R$350.000; se acepta financiación. Se pide R$320.000 (aproximadamente 51.841 euros), aproximadamente 353 euros/m².
+
+https://realhunt.co/es/deal/br-bady-bassitt-house-52k-ynfv
+
+### Casa dúplex con dos salones y garaje para dos coches en Cidade Nova, Santana do Paraíso
+
+73.140 € · Santana do Paraíso, Minas Gerais · 150 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa dúplex de aproximadamente 150 m² en la parte baja de Cidade Nova en Santana do Paraíso (Minas Gerais, Brasil), junto a Ipatinga, a 50 m de la avenida y a 200 m del mercado Garcia Atacarejo. Dos salones, dormitorios, cocina, balcón, cuarto de baño, lavandería, patio trasero y garaje para dos coches. Pidiendo 450.000 R$ (aproximadamente 73.140 EUR), aproximadamente 488 EUR/m².
+
+https://realhunt.co/es/deal/br-santana-do-paraiso-house-73k-jbvq
 
 ### Casa de 4 dormitorios con patio cerca de la playa de Manguinhos en Armação dos Búzios, Rio de Janeiro
 

@@ -1,8 +1,8 @@
 # Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)
 
-Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 854 €/m² (709 casas); entre 30 y 60 km es de 745 €/m² (825 casas), un 13 % menos, y entre 60 y 100 km, de 769 €/m² (507 casas). El precio mediano de la casa entera pasa de 102.734 € a 91.080 € y 91.800 €.
+Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 760 €/m² (882 casas); entre 30 y 60 km es de 715 €/m² (1.019 casas), un 6 % menos, y entre 60 y 100 km, de 716 €/m² (624 casas). El precio mediano de la casa entera pasa de 99.862 € a 93.200 € y 93.310 €.
 
-2.210 casas con distancia conocida, a 20 de diciembre de 2026. Distancia en línea recta al aeropuerto con vuelos de pasajeros más cercano. Los tramos mezclan países, así que parte de la diferencia se debe a que las casas lejos de un aeropuerto están en países y regiones más baratos.
+2.718 casas con distancia conocida, a 20 de diciembre de 2026. Distancia en línea recta al aeropuerto con vuelos de pasajeros más cercano. Los tramos mezclan países, así que parte de la diferencia se debe a que las casas lejos de un aeropuerto están en países y regiones más baratos.
 
 Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.es.csv
 
@@ -10,57 +10,57 @@ Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Distancia al aeropuerto | Casas | Precio mediano | Mediana €/m² | Casas con superficie | Nota mediana |
 | --- | --- | --- | --- | --- | --- |
-| menos de 30 km | 732 | 102.734 € | 854 € | 709 | 87 |
-| de 30 a 60 km | 849 | 91.080 € | 745 € | 825 | 86 |
-| de 60 a 100 km | 519 | 91.800 € | 769 € | 507 | 84 |
-| 100 km o más | 110 | 90.400 € | 745 € | 107 | 83 |
+| menos de 30 km | 905 | 99.862 € | 760 € | 882 | 86 |
+| de 30 a 60 km | 1043 | 93.200 € | 715 € | 1019 | 85 |
+| de 60 a 100 km | 636 | 93.310 € | 716 € | 624 | 84 |
+| 100 km o más | 134 | 85.423 € | 680 € | 131 | 83 |
 
 | País | Distancia mediana al aeropuerto | A menos de 60 km | Casas |
 | --- | --- | --- | --- |
 | Bolivia | 7 km | 95% | 20 |
-| Tailandia | 10 km | 86% | 7 |
-| Argentina | 14 km | 83% | 6 |
+| Ecuador | 8 km | 94% | 18 |
+| Argentina | 14 km | 86% | 7 |
 | Países Bajos | 14 km | 100% | 18 |
-| Ecuador | 15 km | 89% | 9 |
-| Estados Unidos | 15 km | 89% | 187 |
 | Colombia | 16 km | 100% | 9 |
 | México | 20 km | 100% | 12 |
-| Túnez | 20 km | 69% | 13 |
-| Reino Unido | 24 km | 84% | 19 |
+| Tailandia | 20 km | 91% | 55 |
+| Estados Unidos | 20 km | 81% | 394 |
+| Túnez | 21 km | 64% | 14 |
 | República Dominicana | 25 km | 100% | 5 |
-| Panamá | 26 km | 75% | 16 |
-| Rumanía | 26 km | 89% | 9 |
+| Reino Unido | 25 km | 85% | 20 |
+| Panamá | 26 km | 81% | 31 |
+| Rumanía | 26 km | 87% | 15 |
 | Senegal | 26 km | 100% | 10 |
-| Eslovenia | 30 km | 100% | 14 |
-| Grecia | 34 km | 86% | 96 |
+| Eslovenia | 30 km | 100% | 15 |
+| Grecia | 33 km | 90% | 137 |
 | Japón | 34 km | 90% | 51 |
 | Dinamarca | 35 km | 85% | 482 |
 | Chipre | 36 km | 100% | 5 |
-| España | 37 km | 77% | 177 |
 | Sudáfrica | 39 km | 58% | 59 |
-| Uruguay | 41 km | 60% | 15 |
-| Italia | 44 km | 71% | 112 |
+| España | 40 km | 77% | 200 |
+| Uruguay | 41 km | 63% | 16 |
+| Italia | 44 km | 70% | 120 |
+| Brasil | 53 km | 61% | 28 |
 | Suecia | 53 km | 62% | 207 |
 | Estonia | 55 km | 76% | 17 |
-| Francia | 58 km | 53% | 328 |
-| Canadá | 61 km | 43% | 47 |
-| Portugal | 64 km | 44% | 48 |
-| Alemania | 66 km | 30% | 20 |
+| Francia | 59 km | 52% | 410 |
+| Canadá | 62 km | 45% | 74 |
+| Polonia | 62 km | 47% | 75 |
+| Portugal | 64 km | 46% | 50 |
+| Alemania | 66 km | 33% | 21 |
 | Letonia | 67 km | 33% | 9 |
-| Polonia | 68 km | 41% | 63 |
 | Serbia | 68 km | 50% | 8 |
 | Chile | 69 km | 29% | 7 |
 | Suiza | 71 km | 30% | 10 |
 | Finlandia | 75 km | 44% | 18 |
-| Brasil | 80 km | 45% | 20 |
-| Bulgaria | 81 km | 50% | 12 |
+| Bulgaria | 81 km | 25% | 24 |
 
 ## Método y límites
 
 - Es una descripción de las casas publicadas, no una prueba de que la distancia cause el precio: el país, la región, el tamaño y el estado cambian a la vez.
 - La distancia se mide en línea recta, en kilómetros, hasta el aeropuerto con vuelos de pasajeros más cercano; el tiempo en coche es mayor y depende de las carreteras. Cada tramo incluye su límite inferior.
 - El precio por m² solo usa las casas que indican su superficie y se muestra a partir de 5 casas. Los tramos o países con menos de 10 casas van marcados como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.229 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.737 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 

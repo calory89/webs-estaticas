@@ -1,6 +1,6 @@
 # Cheap homes in Ecuador: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 9 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 9 homes is €66,040 (€405 per m², from the 9 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023. With 9 homes this is a small sample, so the median for Ecuador is a rough guide.
+On 20 December 2026, RealHunt lists 18 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 18 homes is €68,380 (€542 per m², from the 18 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023.
 
 Source: RealHunt, https://realhunt.co/homes/ecuador · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €66,040 |
-| Median price per m² | €405 (9 homes with a known size) |
-| Median size | 160 m² |
+| Homes on RealHunt | 18 |
+| Median asking price | €68,380 |
+| Median price per m² | €542 (18 homes with a known size) |
+| Median size | 140 m² |
 | Cheapest and most expensive | €41,052 · €132,023 |
-| Median RealHunt score (70 to 98) | 90 |
+| Median RealHunt score (70 to 98) | 85 |
 | Date of these figures | 20 December 2026 |
 
-## The 9 homes, best score first
+## The 18 homes, best score first
 
 ### Spacious 5-bedroom house over several levels in La Prosperina
 
@@ -67,6 +67,38 @@ This move-in ready villa is a modern home in a gated community. It has 3 bedroom
 
 https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k
 
+### Two-storey three-bedroom house with a study and balcony in La Fragata, Guayaquil
+
+€55,120 · Guayaquil, Ecuador · 139 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A two-storey house of 139 m² on a 78 m² plot on the main avenue of La Fragata in Guayaquil (Ecuador), opposite Esteros. Downstairs an enclosed area that could be a garage, a large living room, a dining room, a kitchen, a full bathroom and a back patio; upstairs three bedrooms, a study, a second bathroom and a balcony. Asking US$59,000 (about €55,120), about €397/m².
+
+https://realhunt.co/deal/ec-guayaquil-house-55k-41ev
+
+### Ground-floor flat of 140 m² with three bedrooms in Urdenor 2, north Guayaquil
+
+€56,223 · Guayaquil, Ecuador · 140 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A ground-floor flat of 140 m² in Urdenor 2, north Guayaquil (Ecuador), next to Ciudad Colón and close to schools, the banking district, supermarkets and restaurants. Three bedrooms, two bathrooms, a living room, a dining room and a kitchen. Asking about €56,223 (Green-Acres conversion from US dollars), about €402/m².
+
+https://realhunt.co/deal/ec-guayaquil-flat-56k-hqq6
+
+### Furnished single-storey house with a barbecue area and a small shop unit in Manta
+
+€88,752 · Manta, Ecuador · 225 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A furnished single-storey house of 225 m² in the Elegole neighbourhood of Manta, on the Pacific coast of Ecuador, near León de Judá school, with a 25 m² shop unit at the front. Three bedrooms, three bathrooms, a lounge, a study, a fitted kitchen, a barbecue area, two storerooms and two parking spaces, two air conditioners, two cistern pumps and security cameras; there is room for a 100 m² ground-floor flat. Asking US$95,000 (about €88,752), about €394/m².
+
+https://realhunt.co/deal/ec-manta-house-89k-hijn
+
+### Three-bedroom house with three parking spaces in a guarded complex with a pool in Quito
+
+€67,732 · Quito, Ecuador · 144 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A house of 144 m² in Quito with three bedrooms, three bathrooms, three parking spaces and a storeroom, in a complex with a swimming pool, a barbecue area, a sports court, security staff and cameras. Asking US$72,500 (about €67,732), about €470/m².
+
+https://realhunt.co/deal/ec-quito-house-68k-7ysx
+
 ### New 3-bedroom townhouse with 3.5 bathrooms in Salitre
 
 €68,380 · Salitre, Guayas · 106 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-14
@@ -74,6 +106,14 @@ https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k
 A 106 m² house with 3 bedrooms and 3.5 bathrooms on a 100 m² plot in the Málaga II development in Salitre, with a water cistern and a garage for 2 cars. Photos show a clean, newly finished interior with a fitted kitchen. Asking €68,380, about €645/m².
 
 https://realhunt.co/deal/ec-salitre-house-68k-k7ji
+
+### Two-storey house with a garage and walk-in closets in the Mi Lote estate, north Guayaquil
+
+€75,856 · Guayaquil, Ecuador · 140 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A two-storey house of 140 m² on a 96 m² plot (8 by 12 m) in the Mi Lote estate, north Guayaquil (Ecuador). A garage, a living room, a dining room, a kitchen, a half bath and a patio downstairs; a main bedroom with a walk-in closet and its own bathroom, a second bedroom with a walk-in closet and a bathroom with a tub, and a third bedroom upstairs. Light fittings, the cooker, the hood, built-in units and cameras are included. Asking about €75,856 (Green-Acres conversion from US dollars), about €542/m².
+
+https://realhunt.co/deal/ec-guayaquil-house-76k-iwjq
 
 ### Two-storey 3-bedroom house in excellent condition in a gated community in Pomasqui, Quito
 
@@ -83,6 +123,14 @@ A two-storey house in the gated Sirahi I community in Pomasqui, in excellent con
 
 https://realhunt.co/deal/ec-sirahi-i-house-77k-flw1
 
+### Two-storey three-bedroom house on a closed street in Mucho Lote 1, behind Mall del Norte
+
+€56,101 · Guayaquil, Ecuador · 100 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A two-storey house of 99.6 m² on a 72 m² plot on a closed pedestrian street in the sixth stage of Mucho Lote 1, north Guayaquil, behind Mall del Norte and off Avenida Francisco de Orellana. A living and dining room, a kitchen, a guest bathroom and a laundry downstairs; a main bedroom with its own bathroom and two more bedrooms upstairs. Asking about €56,101 (Green-Acres conversion from US dollars), about €561/m².
+
+https://realhunt.co/deal/ec-guayaquil-house-56k-y7jf
+
 ### 3-bedroom house on a big plot minutes from the beach in Playas
 
 €60,685 · General Villamil, Playas · 81 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-14
@@ -90,3 +138,27 @@ https://realhunt.co/deal/ec-sirahi-i-house-77k-flw1
 A cosy 81 m² house with 3 bedrooms on a 387 m² plot in Barrio Ecuador, General Villamil Playas, a few minutes from the beach and the Paseo shopping centre. Two living areas, a walled yard and a covered side terrace. Asking €60,685, about €749/m².
 
 https://realhunt.co/deal/ec-general-villamil-house-61k-37i7
+
+### Three-storey 2014 house with a terrace in a gated community with 24-hour security in Llano Grande, Quito
+
+€75,856 · Llano Grande, Quito · 130 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A well-kept three-storey house of 130 m² built in 2014 in a gated community in Llano Grande, north Quito, with 24/7 security, a community room, a sports court and a play area. Three bedrooms (the main one with a walk-in wardrobe), two full baths and a guest bath, a living and dining room, an open kitchen with granite tops, an 18 m² terrace, a patio with a retractable roof and a parking space. The community fee is US$40 a month; the outstanding mortgage of about US$59,000 is released at the sale. Asking about €75,856 (Green-Acres conversion from US dollars), about €584/m².
+
+https://realhunt.co/deal/ec-quito-house-76k-kd2r
+
+### Semi-detached four-bedroom house in the gated Brisas de Santay community, Durán
+
+€87,458 · Durán, Guayas · 161 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A semi-detached two-storey house of 160.7 m² on a 105.7 m² plot in Brisas de Santay, a private community in Durán (across the river from Guayaquil) with 24/7 security, a gatehouse and green areas. Parking, a living room, a dining room, a kitchen, a guest bath, a bedroom with its own bath and a patio downstairs; a sitting room, a bedroom with its own bath, two more bedrooms and a shared bath upstairs. The community fee is US$20 a month. Asking about €87,458 (Green-Acres conversion from US dollars), about €543/m².
+
+https://realhunt.co/deal/ec-duran-house-87k-bv23
+
+### House of 134 m² with a terrace and two parking spaces in a secure community in Calderón, Quito
+
+€75,837 · Calderón, Quito · 134 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
+
+A house of 134 m² in a community with a guard, a community room and a play area in Calderón, north of Quito. Three bedrooms, two full bathrooms and a guest bathroom, a terrace with room for a third floor and two parking spaces in front. Asking about €75,837 (Green-Acres conversion from US dollars), about €566/m².
+
+https://realhunt.co/deal/ec-quito-house-76k-wp2s

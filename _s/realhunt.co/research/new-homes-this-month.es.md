@@ -1,6 +1,6 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 20 de diciembre de 2026, se añadieron 969 casas a RealHunt, en 44 países. La mayoría están en Dinamarca (258), Suecia (174) y Estados Unidos (121). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul (16.139 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 20 de diciembre de 2026, se añadieron 1.477 casas a RealHunt, en 44 países. La mayoría están en Estados Unidos (328), Dinamarca (258) y Suecia (174). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
@@ -10,61 +10,61 @@ Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | País | Casas añadidas | Desde | Precio mediano |
 | --- | --- | --- | --- |
+| Estados Unidos | 328 | 30.090 € | 111.173 € |
 | Dinamarca | 258 | 17.158 € | 66.332 € |
 | Suecia | 174 | 17.283 € | 71.610 € |
-| Estados Unidos | 121 | 30.090 € | 87.800 € |
+| Francia | 103 | 28.000 € | 81.700 € |
+| Grecia | 71 | 38.000 € | 105.000 € |
 | Sudáfrica | 60 | 21.997 € | 53.008 € |
-| Grecia | 30 | 50.000 € | 190.000 € |
-| Canadá | 28 | 55.501 € | 103.216 € |
-| Polonia | 28 | 26.722 € | 50.166 € |
+| Canadá | 55 | 55.501 € | 135.249 € |
+| Tailandia | 51 | 15.065 € | 48.062 € |
+| Polonia | 40 | 26.722 € | 56.583 € |
+| España | 32 | 65.000 € | 129.000 € |
+| Panamá | 29 | 59.464 € | 93.423 € |
+| Brasil | 25 | 16.139 € | 56.600 € |
 | Japón | 22 | 53.204 € | 80.120 € |
-| Francia | 21 | 45.000 € | 78.000 € |
 | Bolivia | 20 | 39.811 € | 61.309 € |
-| Brasil | 17 | 16.139 € | 138.349 € |
+| Ecuador | 17 | 41.052 € | 67.732 € |
 | Estonia | 17 | 29.000 € | 75.000 € |
-| Panamá | 14 | 64.968 € | 80.098 € |
-| Portugal | 11 | 41.000 € | 78.500 € |
-| Túnez | 11 | 25.159 € | 96.460 € |
-| Reino Unido | 11 | 60.910 € | 73.522 € |
+| Italia | 17 | 33.000 € | 100.000 € |
+| Bulgaria | 14 | 20.450 € | 32.000 € |
+| Portugal | 13 | 41.000 € | 78.500 € |
+| Túnez | 12 | 25.159 € | 96.460 € |
+| Reino Unido | 12 | 53.797 € | 73.522 € |
+| Eslovenia | 10 | 29.000 € | 81.000 € |
+| Uruguay | 10 | 23.489 € | 71.660 € |
 | Finlandia | 9 | 25.000 € | 46.000 € |
-| Italia | 9 | 69.000 € | 110.000 € |
 | Letonia | 9 | 30.000 € | 80.000 € |
+| Rumanía | 9 | 32.000 € | 75.000 € |
 | Senegal | 9 | 115.000 € | 230.200 € |
-| Eslovenia | 9 | 29.000 € | 81.000 € |
-| España | 9 | 69.500 € | 89.000 € |
-| Uruguay | 9 | 23.489 € | 71.403 € |
-| Ecuador | 8 | 41.052 € | 66.040 € |
 | Serbia | 7 | 64.000 € | 86.000 € |
+| Argentina | 6 | 71.063 € | 130.792 € |
 | Chile | 6 | 63.980 € | 94.292 € |
 | Colombia | 6 | 37.421 € | 72.291 € |
-| Argentina | 5 | 71.063 € | 84.548 € |
+| Bélgica | 3 | 99.000 € | 199.000 € |
 | Croacia | 3 | 25.000 € | 110.000 € |
+| Alemania | 3 | 87.000 € | 89.000 € |
 | Nicaragua | 3 | 71.063 € | 76.011 € |
 | Paraguay | 3 | 49.618 € | 80.264 € |
-| Rumanía | 3 | 43.500 € | 46.000 € |
-| Tailandia | 3 | 24.089 € | 26.431 € |
-| Bélgica | 2 | 99.000 € | 249.000 € |
-| Bulgaria | 2 | 20.450 € | 32.000 € |
 | Cabo Verde | 2 | 220.000 € | 223.000 € |
 | Costa Rica | 2 | 167.474 € | 203.201 € |
-| Alemania | 2 | 87.000 € | 219.000 € |
+| Perú | 2 | 52.511 € | 79.410 € |
 | Austria | 1 | 139.000 € | 139.000 € |
 | República Dominicana | 1 | 470.400 € | 470.400 € |
 | Georgia | 1 | 40.290 € | 40.290 € |
 | Hungría | 1 | 220.000 € | 220.000 € |
 | Montenegro | 1 | 185.000 € | 185.000 € |
-| Perú | 1 | 52.511 € | 52.511 € |
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| diciembre de 2026 | 969 | 44 | 72.683 € |
+| diciembre de 2026 | 1477 | 44 | 79.410 € |
 | noviembre de 2026 | 856 | 44 | 125.000 € |
 | octubre de 2026 | 294 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.229 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.737 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

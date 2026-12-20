@@ -1,13 +1,13 @@
-Title: Houses for sale in Tunisia (13, from €25,159) · RealHunt
+Title: Houses for sale in Tunisia (14, from €25,159) · RealHunt
 URL: https://realhunt.co/homes/tunisia
 Updated: 2026-12-20
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Tunisia
 
-List last changed 14 December 2026. Jump to the homes
+List last changed 20 December 2026. Jump to the homes
 
-13 homes from €25,159 median €102,734
+14 homes from €25,159 median €102,734
 
 ### Three picks from this list
 
@@ -15,10 +15,10 @@ List last changed 14 December 2026. Jump to the homes
 - [CheapestNew€25,159Arab-style 3-bedroom house with an interior courtyardKélibia, Nabeul200 m² · 3 bed · €126/m² · 14 days on RealHunt](https://realhunt.co/deal/tn-kelibia-house-25k-b1qc)
 - [Most space for the money€59,580Arab-style villa with arched courtyard, roof terrace and sea viewsEl Haouaria, Nabeul308 m² · 2 bed · €193/m² · 17 days on RealHunt](https://realhunt.co/deal/tn-el-haouaria-villa-60k-kos3)
 
-RealHunt lists 13 houses for sale in Tunisia today, priced from €25,159 to €205,486. The cheapest costs €25,159: [Arab-style 3-bedroom house with an interior courtyard in Kélibia](https://realhunt.co/deal/tn-kelibia-house-25k-b1qc), in Kélibia (200 m², 3 bedrooms). The median price is €102,734 (€483/m²), against €93,200 (€773/m²) for the 2229 homes on RealHunt in 45 countries.
+RealHunt lists 14 houses for sale in Tunisia today, priced from €25,159 to €205,486. The cheapest costs €25,159: [Arab-style 3-bedroom house with an interior courtyard in Kélibia](https://realhunt.co/deal/tn-kelibia-house-25k-b1qc), in Kélibia (200 m², 3 bedrooms). The median price is €102,734 (€505/m²), against €93,425 (€723/m²) for the 2737 homes on RealHunt in 45 countries.
 
 Homes
-13
+14
 
 From
 [€25,159](https://realhunt.co/deal/tn-kelibia-house-25k-b1qc)
@@ -27,10 +27,10 @@ Median price
 €102,734
 
 Median per m²
-€483/m²
+€505/m²
 
 Median size
-245 m²
+240 m²
 
 Top score
 93
@@ -39,7 +39,7 @@ Data of 20 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 13 homes, best score first
+### The 14 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/tunisia/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Tunisia)
 
@@ -54,17 +54,19 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 88New€195,627Waterfront villa with sea views in Houmt Souk, DjerbaFlouka, Djerba450 m² · 3 bed · €435/m² · 6 days on RealHuntA villa with 170 m² built on a 450 m² plot in Flouka, Houmt Souk, with direct waterfront access and a sea view, 3 minutes from the town centre.](https://realhunt.co/deal/tn-flouka-villa-196k-e26o)
 - [Score 88New€150,487Recently built villa with a pool 150 m from the beachKerkouane, Kélibia240 m² · 3 bed · €627/m² · 6 days on RealHuntA recently built duplex villa with a pool on a 240 m² plot, just 150 metres from the beach at Kerkouane, with 175 m² covered and 3 bedrooms.](https://realhunt.co/deal/tn-kerkouane-villa-150k-hqtt)
 - [Score 87New€135,438Djerbian houch with a poolHoumt Souk, Djerba250 m² · 3 bed · €542/m² · 6 days on RealHuntA charming detached Djerbian houch with a swimming pool in Houmt Souk, close to all amenities, with 3 bedrooms and about 250 m².](https://realhunt.co/deal/tn-houmt-souk-house-135k-96nv)
+- [Score 86New€75,786Holiday house on an 850 m² plot 200 m from the seaMenzel Temime, Nabeul150 m² · 2 bed · €505/m² · Added todayA house of 150 m² on an 850 m² plot in Menzel Temime, on the Cap Bon peninsula of Tunisia, about 200 m from the sea.](https://realhunt.co/deal/tn-menzel-temime-house-76k-qbcq)
 - [Score 85New€96,460Renovated 3-bedroom villa with swimming poolMidoun, Djerba3 bed · 6 days on RealHuntA renovated small villa close to the centre of Midoun on Djerba island.](https://realhunt.co/deal/tn-midoun-villa-96k-s2xu)
 - [Score 84New€186,603Villa with two independent floors and a gardenBorj Louzir, Ariana319 m² · 6 bed · €585/m² · 6 days on RealHuntA 350 m² villa on a 319 m² plot in Borj Louzir, Ariana, with two fully independent floors of 3 bedrooms each, central heating, split air…](https://realhunt.co/deal/tn-borj-louzir-villa-187k-z80b)
 
-### Compare the 13 homes, cheapest first
+### Compare the 14 homes, cheapest first
 
-Median price per m² of this list: €483/m².
+Median price per m² of this list: €505/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Arab-style 3-bedroom house with an interior courtyard in Kélibia](https://realhunt.co/deal/tn-kelibia-house-25k-b1qc) | Kélibia, Nabeul | €25,159 | 200 m² | €126/m² | 3 | 91 | 6 Dec 2026
 [Arab-style villa with arched courtyard, roof terrace and sea views in El Haouaria](https://realhunt.co/deal/tn-el-haouaria-villa-60k-kos3) | El Haouaria, Nabeul | €59,580 | 308 m² | €193/m² | 2 | 93 | 3 Dec 2026
 [Detached 4-bedroom house with garden and terrace, ready to move into, in El Haouaria](https://realhunt.co/deal/tn-cite-sprols-house-71k-gp2p) | Cité Sprols, Cap Bon | €71,496 | 220 m² | €325/m² | 4 | 93 | 3 Dec 2026
+[Holiday house on an 850 m² plot 200 m from the sea in Menzel Temime](https://realhunt.co/deal/tn-menzel-temime-house-76k-qbcq) | Menzel Temime, Nabeul | €75,786 | 150 m² | €505/m² | 2 | 86 | 20 Dec 2026
 [Bright 3-bedroom single-storey house with garden a walk from the beach in Djerba](https://realhunt.co/deal/tn-midoun-house-86k-yynm) | [Midoun, Djerba](https://realhunt.co/homes/tunisia/djerba/midoun) | €85,830 | 125 m² | €687/m² | 3 | 90 | 3 Dec 2026
 [Renovated Arab-style house with two master suites and an inner courtyard in El Haouaria](https://realhunt.co/deal/tn-el-haouaria-house-86k-4ptu) | El Haouaria, Nabeul | €85,838 | 200 m² | €429/m² | 3 | 91 | 3 Dec 2026
 [Renovated 3-bedroom villa with swimming pool near Midoun, Djerba](https://realhunt.co/deal/tn-midoun-villa-96k-s2xu) | [Midoun, Djerba](https://realhunt.co/homes/tunisia/djerba/midoun) | €96,460 | · | · | 3 | 85 | 14 Dec 2026
@@ -76,41 +78,41 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Waterfront villa with sea views in Houmt Souk, Djerba](https://realhunt.co/deal/tn-flouka-villa-196k-e26o) | Flouka, Djerba | €195,627 | 450 m² | €435/m² | 3 | 88 | 14 Dec 2026
 [Move-in ready 3-bedroom villa with pool and garden in Midoun, Djerba](https://realhunt.co/deal/tn-midoun-furnished-villa-pool-garden-beach-205k) | [Midoun, Djerba](https://realhunt.co/homes/tunisia/djerba/midoun) | €205,486 | 425 m² | €483/m² | 3 | 93 | 28 Nov 2026
 
-### The 13 homes in numbers
+### The 14 homes in numbers
 
-- Size: half of them have 245 m² or more. The largest has 450 m²: [Waterfront villa with sea views in Houmt Souk, Djerba](https://realhunt.co/deal/tn-flouka-villa-196k-e26o).
-- Bedrooms: 1 with 2 bedrooms, 10 with 3, 2 with 4 or more.
-- Type: 1 apartment and 11 houses.
-- Setting: 6 by the sea, 4 in villages, 1 in towns.
-- Where: Djerba (6), Nabeul (4), Ariana (1), Cap Bon (1), Kélibia (1).
-- Lowest median price: Nabeul, €85,838 across 4 homes. Highest: Djerba, €135,438 across 6.
-- Extras named in the listings: 11 with a garden, 6 with a terrace, 6 with a garage, 6 with a pool.
+- Size: half of them have 240 m² or more. The largest has 450 m²: [Waterfront villa with sea views in Houmt Souk, Djerba](https://realhunt.co/deal/tn-flouka-villa-196k-e26o).
+- Bedrooms: 2 with 2 bedrooms, 10 with 3, 2 with 4 or more.
+- Type: 1 apartment and 12 houses.
+- Setting: 7 by the sea, 4 in villages, 1 in towns.
+- Where: Djerba (6), Nabeul (5), Ariana (1), Cap Bon (1), Kélibia (1).
+- Lowest median price: Nabeul, €75,786 across 5 homes. Highest: Djerba, €135,438 across 6.
+- Extras named in the listings: 12 with a garden, 6 with a terrace, 6 with a garage, 7 with a pool.
 - Scores: 84 to 93 out of 98. The best rated: [Detached 4-bedroom house with garden and terrace, ready to move into, in El Haouaria](https://realhunt.co/deal/tn-cite-sprols-house-71k-gp2p).
-- Newest, added 14 December 2026: [Waterfront villa with sea views in Houmt Souk, Djerba](https://realhunt.co/deal/tn-flouka-villa-196k-e26o). 13 of these homes were added in the last 30 days.
+- Newest, added 20 December 2026: [Holiday house on an 850 m² plot 200 m from the sea in Menzel Temime](https://realhunt.co/deal/tn-menzel-temime-house-76k-qbcq). 14 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €25,159 to €85,830, 4 homes with a median of 220 m², most often 3 bedrooms; from €85,838 to €150,487, 5 homes with a median of 240 m², most often 3 bedrooms; from €176,874 to €205,486, 4 homes with a median of 425 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €25,159 to €85,830, 5 homes with a median of 200 m², most often 2 bedrooms; from €85,838 to €135,438, 4 homes with a median of 200 m², most often 3 bedrooms; from €150,487 to €205,486, 5 homes with a median of 319 m², most often 3 bedrooms.
 
 ### Median price by region in Tunisia
 
 Region | Homes | Median price
 Cap Bon | 1 | €71,496
-[Nabeul](https://realhunt.co/homes/tunisia/nabeul) | 4 | €85,838
+[Nabeul](https://realhunt.co/homes/tunisia/nabeul) | 5 | €75,786
 [Djerba](https://realhunt.co/homes/tunisia/djerba) | 6 | €135,438
 Kélibia | 1 | €150,487
 Ariana | 1 | €186,603
 
 ### What to watch out for
 
-- 1 of the 13 listings gives no floor area, so its price per m² cannot be compared.
-- As a group these homes score lowest on price (52/100 on average) and highest on distance to an airport (89/100).
+- 1 of the 14 listings gives no floor area, so its price per m² cannot be compared.
+- As a group these homes score lowest on price (54/100 on average) and highest on distance to an airport (88/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Tunisia cost?
 
-Asking prices run from €25,159 to €205,486 across 13 homes. The median is €102,734, or €483/m².
+Asking prices run from €25,159 to €205,486 across 14 homes. The median is €102,734, or €505/m².
 
 #### What is the cheapest house for sale in Tunisia?
 
@@ -118,31 +120,31 @@ Arab-style 3-bedroom house with an interior courtyard in Kélibia in Kélibia, l
 
 #### Which region is cheapest in Tunisia?
 
-Among regions with at least 3 homes on RealHunt, Nabeul has the lowest median price, €85,838 across 4 homes, and Djerba the highest, €135,438.
+Among regions with at least 3 homes on RealHunt, Nabeul has the lowest median price, €75,786 across 5 homes, and Djerba the highest, €135,438.
 
 ### More searches in Tunisia
 
-By budget [Under €80,000 3](https://realhunt.co/homes/tunisia/under-80000) [Under €100,000 6](https://realhunt.co/homes/tunisia/under-100000) [Under €150,000 8](https://realhunt.co/homes/tunisia/under-150000) [Under €200,000 12](https://realhunt.co/homes/tunisia/under-200000)
+By budget [Under €80,000 4](https://realhunt.co/homes/tunisia/under-80000) [Under €100,000 7](https://realhunt.co/homes/tunisia/under-100000) [Under €150,000 9](https://realhunt.co/homes/tunisia/under-150000) [Under €200,000 13](https://realhunt.co/homes/tunisia/under-200000)
 
-By setting [By the sea 6](https://realhunt.co/homes/tunisia/by-the-sea) [Village houses 4](https://realhunt.co/homes/tunisia/village-houses)
+By setting [By the sea 7](https://realhunt.co/homes/tunisia/by-the-sea) [Village houses 4](https://realhunt.co/homes/tunisia/village-houses)
 
-By type [Houses 11](https://realhunt.co/homes/tunisia/houses)
+By type [Houses 12](https://realhunt.co/homes/tunisia/houses)
 
 By bedrooms [3 bedrooms 10](https://realhunt.co/homes/tunisia/3-bedroom)
 
-By region [Djerba 6](https://realhunt.co/homes/tunisia/djerba) [Nabeul 4](https://realhunt.co/homes/tunisia/nabeul)
+By region [Djerba 6](https://realhunt.co/homes/tunisia/djerba) [Nabeul 5](https://realhunt.co/homes/tunisia/nabeul)
 
-By feature [With a garden 11](https://realhunt.co/cheap-houses/with-garden-in-tunisia) [With a pool 6](https://realhunt.co/cheap-houses/with-pool-in-tunisia) [With a terrace 6](https://realhunt.co/cheap-houses/with-a-terrace-in-tunisia) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-tunisia) [Sea view 4](https://realhunt.co/cheap-houses/with-sea-view-in-tunisia) [With a garage 6](https://realhunt.co/cheap-houses/with-garage-in-tunisia) [Near an airport 8](https://realhunt.co/cheap-houses/near-an-airport-in-tunisia) [Under €500/m² 5](https://realhunt.co/cheap-houses/under-500-per-sqm-in-tunisia) [Score 90+ 7](https://realhunt.co/cheap-houses/score-90-plus-in-tunisia)
+By feature [With a garden 12](https://realhunt.co/cheap-houses/with-garden-in-tunisia) [With a pool 7](https://realhunt.co/cheap-houses/with-pool-in-tunisia) [With a terrace 6](https://realhunt.co/cheap-houses/with-a-terrace-in-tunisia) [Move-in ready 3](https://realhunt.co/cheap-houses/turnkey-in-tunisia) [Sea view 4](https://realhunt.co/cheap-houses/with-sea-view-in-tunisia) [With a garage 6](https://realhunt.co/cheap-houses/with-garage-in-tunisia) [Near an airport 8](https://realhunt.co/cheap-houses/near-an-airport-in-tunisia) [Under €500/m² 5](https://realhunt.co/cheap-houses/under-500-per-sqm-in-tunisia) [Score 90+ 7](https://realhunt.co/cheap-houses/score-90-plus-in-tunisia)
 
-Rankings [Most space for the money 9](https://realhunt.co/cheap-houses/most-space-for-the-money-in-tunisia) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-tunisia)
+Rankings [Most space for the money 10](https://realhunt.co/cheap-houses/most-space-for-the-money-in-tunisia) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-tunisia)
 
-In pounds and dollars [Under £100,000 7](https://realhunt.co/cheap-houses/under-100000-pounds-in-tunisia) [Under $100,000 5](https://realhunt.co/cheap-houses/under-100000-dollars-in-tunisia)
+In pounds and dollars [Under £100,000 8](https://realhunt.co/cheap-houses/under-100000-pounds-in-tunisia) [Under $100,000 6](https://realhunt.co/cheap-houses/under-100000-dollars-in-tunisia)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 163](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 55](https://realhunt.co/homes/south-africa) [Japan 48](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Finland 9](https://realhunt.co/homes/finland) [Romania 8](https://realhunt.co/homes/romania) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [United States 379](https://realhunt.co/homes/united-states) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 114](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [South Africa 54](https://realhunt.co/homes/south-africa) [Thailand 53](https://realhunt.co/homes/thailand) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 16](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 13 of these 13 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 13 of these 14 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (7), tn.green-acres.com (6). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (8), tn.green-acres.com (6). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Tunisia](https://realhunt.co/alerts?country=Tunisia)[Filter and sort these homes](https://realhunt.co/?country=Tunisia#filters)[See these homes on the map](https://realhunt.co/map?country=Tunisia)
 

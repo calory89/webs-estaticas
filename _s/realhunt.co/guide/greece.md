@@ -36,7 +36,7 @@ Tax on rental income: Non-residents pay Greek tax on Greek rental income at 15% 
 - [€72,000 · Village house on two floors with a roof terrace in Mesa Mouliana, Crete](https://realhunt.co/deal/gr-mesa-mouliana-house-72k-d8z3) · Mesa Mouliana, Sitia · score 92 · 160 m² · 2 bed
 - [€80,000 · Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama](https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k) · Mikropoli, Drama · score 92 · 148 m² · 3 bed
 
-[All 96 homes in Greece](https://realhunt.co/homes/greece)
+[All 137 homes in Greece](https://realhunt.co/homes/greece)
 
 [Costs, taxes and sources for Greece](https://realhunt.co/costs/greece) · [Buying-cost calculator for Greece](https://realhunt.co/buying-costs/greece) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,12 +44,12 @@ Tax on rental income: Non-residents pay Greek tax on Greek rental income at 15% 
 
 - [Greece vs Denmark](https://realhunt.co/countries/denmark-vs-greece)
 - [Greece vs France](https://realhunt.co/countries/france-vs-greece)
-- [Greece vs Sweden](https://realhunt.co/countries/greece-vs-sweden)
 - [Greece vs United States](https://realhunt.co/countries/greece-vs-united-states)
+- [Greece vs Sweden](https://realhunt.co/countries/greece-vs-sweden)
 - [Greece vs Spain](https://realhunt.co/countries/greece-vs-spain)
 - [Greece vs Italy](https://realhunt.co/countries/greece-vs-italy)
 - [Greece vs Poland](https://realhunt.co/countries/greece-vs-poland)
-- [Greece vs South Africa](https://realhunt.co/countries/greece-vs-south-africa)
+- [Greece vs Canada](https://realhunt.co/countries/canada-vs-greece)
 
 ### Sources
 

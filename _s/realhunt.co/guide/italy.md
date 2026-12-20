@@ -35,7 +35,7 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 - [€105,000 · Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany](https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Tuscany · score 89 · 260 m² · 6 bed
 - [€85,000 · In good condition 3-bedroom house with terrace and land in San Venanzo, Umbria](https://realhunt.co/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbria · score 89 · 166 m² · 3 bed
 
-[All 117 homes in Italy](https://realhunt.co/homes/italy)
+[All 125 homes in Italy](https://realhunt.co/homes/italy)
 
 [Costs, taxes and sources for Italy](https://realhunt.co/costs/italy) · [Buying-cost calculator for Italy](https://realhunt.co/buying-costs/italy) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -43,12 +43,12 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 
 - [Italy vs Denmark](https://realhunt.co/countries/denmark-vs-italy)
 - [Italy vs France](https://realhunt.co/countries/france-vs-italy)
-- [Italy vs Sweden](https://realhunt.co/countries/italy-vs-sweden)
 - [Italy vs United States](https://realhunt.co/countries/italy-vs-united-states)
+- [Italy vs Sweden](https://realhunt.co/countries/italy-vs-sweden)
 - [Italy vs Spain](https://realhunt.co/countries/italy-vs-spain)
 - [Italy vs Greece](https://realhunt.co/countries/greece-vs-italy)
 - [Italy vs Poland](https://realhunt.co/countries/italy-vs-poland)
-- [Italy vs South Africa](https://realhunt.co/countries/italy-vs-south-africa)
+- [Italy vs Canada](https://realhunt.co/countries/canada-vs-italy)
 
 ### Sources
 

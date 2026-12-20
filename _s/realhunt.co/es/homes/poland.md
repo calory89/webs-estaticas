@@ -1,13 +1,13 @@
-Título: Viviendas en venta en Polonia (63, desde 26.722 €)
+Título: Viviendas en venta en Polonia (75, desde 26.722 €)
 URL: https://realhunt.co/es/homes/poland
 Actualizado: 2026-12-20
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Viviendas en venta en Polonia
 
-Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 
-63 viviendas desde 26.722 € mediana 68.316 €
+75 viviendas desde 26.722 € mediana 71.971 €
 
 ### Tres de esta lista
 
@@ -15,26 +15,26 @@ Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva26.722 €Casa de ladrillo y madera en una parcela de 2.061 m²Chwaszczewo, Sidra179 m² · 149 €/m² · 6 días en RealHunt](https://realhunt.co/es/deal/pl-chwaszczewo-house-27k-trvj)
 - [Más metros por el dineroNueva36.351 €Casa de 280 m² con 8 habitaciones en una parcela de 905 m² en Koziegłowy centralKoziegłowy, Silesia280 m² · 130 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/pl-koziegowy-house-36k-zgte)
 
-RealHunt tiene hoy 63 viviendas en venta en Polonia, con precios de 26.722 € a 226.337 €. La más barata cuesta 26.722 €: [Casa de ladrillo y madera en una parcela de 2.061 m² en Chwaszczewo](https://realhunt.co/es/deal/pl-chwaszczewo-house-27k-trvj), en Chwaszczewo (179 m²). El precio mediano es de 68.316 € (923 €/m²), frente a 93.200 € (773 €/m²) de las 2229 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 75 viviendas en venta en Polonia, con precios de 26.722 € a 226.337 €. La más barata cuesta 26.722 €: [Casa de ladrillo y madera en una parcela de 2.061 m² en Chwaszczewo](https://realhunt.co/es/deal/pl-chwaszczewo-house-27k-trvj), en Chwaszczewo (179 m²). El precio mediano es de 71.971 € (776 €/m²), frente a 93.425 € (723 €/m²) de las 2737 viviendas de RealHunt en 45 países.
 ¿Puedes comprar aquí? Lee esto primero
 Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno.
 
 [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Polonia
 
 Viviendas
-63
+75
 
 Desde
 [26.722 €](https://realhunt.co/es/deal/pl-chwaszczewo-house-27k-trvj)
 
 Precio mediano
-68.316 €
+71.971 €
 
 Mediana por m²
-923 €/m²
+776 €/m²
 
 Tamaño mediano
-93 m²
+110 m²
 
 Mejor nota
 96
@@ -49,7 +49,7 @@ Datos del 20 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 63, por nota
+### Las 30 mejores de 75, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Poland)
 
@@ -84,19 +84,21 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 87Nueva47.482 €Casa en la cima de una colina con 3.100 m² en las estribaciones de IzeraGryfów Śląski, Baja Silesia350 m² · 136 €/m² · 6 días en RealHuntUna casa de 350 m² con 7 habitaciones en una colina pintoresca en las estribaciones de Izera cerca de Gryfów Śląski, en una parcela de 3.100 m²…](https://realhunt.co/es/deal/pl-gryfow-slaski-house-47k-eu9g)
 - [Nota 87Nueva27.727 €Casa antigua de entramado de madera en una parcela verdeRadłówka, Lwówek Śląski170 m² · 163 €/m² · 6 días en RealHuntUna casa de aproximadamente 170 m² en una parcela de 745 m² en el tranquilo pueblo de Radłówka cerca de Lwówek Śląski, Silesia Inferior, rodeada…](https://realhunt.co/es/deal/pl-radowka-house-28k-v06t)
 
-Se muestran las 30 con mejor nota de 63 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 75 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 60 más baratas de 63
+### Compara las 60 más baratas de 75
 
-Precio mediano por m² de esta lista: 923 €/m².
+Precio mediano por m² de esta lista: 776 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de ladrillo y madera en una parcela de 2.061 m² en Chwaszczewo](https://realhunt.co/es/deal/pl-chwaszczewo-house-27k-trvj) | Chwaszczewo, Sidra | 26.722 € | 179 m² | 149 €/m² | · | 87 | 14 dic 2026
 [Casa de pueblo de ladrillo rojo en una parcela de 3.900 m² cerca de Namysłów](https://realhunt.co/es/deal/pl-wilkow-house-27k-asfc) | Wilków, Namysłów | 27.127 € | 200 m² | 136 €/m² | · | 93 | 6 dic 2026
 [Casa antigua de entramado de madera en una parcela verde en Radłówka](https://realhunt.co/es/deal/pl-radowka-house-28k-v06t) | Radłówka, Lwówek Śląski | 27.727 € | 170 m² | 163 €/m² | · | 87 | 14 dic 2026
 [Casa de ladrillo en el campo en 1.900 m² junto a campos abiertos en Masuria](https://realhunt.co/es/deal/pl-kiekuty-house-32k-ox1m) | Kiełkuty, Małdyty | 31.579 € | 182 m² | 174 €/m² | · | 92 | 6 dic 2026
+[Casa de ladrillo con dos graneros de ladrillo y cocina de verano en 3.200 m² en Sawin](https://realhunt.co/es/deal/pl-sawin-house-34k-wlcm) | Sawin, Lublin | 34.078 € | 100 m² | 341 €/m² | · | 86 | 20 dic 2026
 [Granja con parcela de 1.669 m² cerca del embalse de Repczyce](https://realhunt.co/es/deal/pl-czeremcha-house-34k-ogta) | Czeremcha, Hajnówka | 34.293 € | 137 m² | 250 €/m² | · | 90 | 6 dic 2026
 [Granja con una casa y tres edificios anexos en 3.800 m² en Prusy](https://realhunt.co/es/deal/pl-prusy-house-36k-8eh8) | Prusy, Ożarów | 35.555 € | 135 m² | 263 €/m² | · | 87 | 14 dic 2026
+[Casa pequeña en parcela vallada de 1.000 m² cerca del bosque en Smolina, Turek County](https://realhunt.co/es/deal/pl-brudzew-house-36k-scxa) | Smolina, Brudzew | 36.129 € | 80 m² | 452 €/m² | 2 | 83 | 20 dic 2026
 [Casa de 280 m² con 8 habitaciones en una parcela de 905 m² en Koziegłowy central](https://realhunt.co/es/deal/pl-koziegowy-house-36k-zgte) | Koziegłowy, Silesia | 36.351 € | 280 m² | 130 €/m² | · | 93 | 6 dic 2026
 [Granja a pocos pasos del lago Hołny, cerca de Sejny](https://realhunt.co/es/deal/pl-lake-hony-house-36k-30eg) | Lake Hołny, Sejny | 36.356 € | 90 m² | 404 €/m² | · | 83 | 14 dic 2026
 [Casa independiente de ladrillo en una parcela de 2.800 m² cerca de Leżajsk](https://realhunt.co/es/deal/pl-lezajsk-house-41k-ej8k) | Leżajsk, Subcarpacia | 40.894 € | 200 m² | 204 €/m² | · | 92 | 6 dic 2026
@@ -120,6 +122,8 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Piso luminoso de 78 m² con cuatro estancias en Sosnowiec, sin comisión](https://realhunt.co/es/deal/pl-sosnowiec-61k-790712) | Sosnowiec, Silesia | 60.547 € | 78 m² | 776 €/m² | 3 | 94 | 13 oct 2026
 [Piso de cuatro estancias con balcón en un bloque aislado de Bielsk Podlaski](https://realhunt.co/es/deal/pl-bielsk-podlaski-67k-382768) | Bielsk Podlaski, Podlaskie | 67.402 € | 62 m² | 1.087 €/m² | 3 | 87 | 13 oct 2026
 [Reforma a estrenar, cuatro estancias con vistas sobre Brodnica](https://realhunt.co/es/deal/pl-brodnica-67k-064762) | Brodnica, Cuyavia y Pomerania | 67.402 € | 57 m² | 1.182 €/m² | 3 | 87 | 13 oct 2026
+[Casa de piedra y ladrillo con tejado aislante y ático para convertir en Warmątowice](https://realhunt.co/es/deal/pl-warmatowice-house-68k-x1f3) | Warmątowice, Opole | 67.673 € | 98 m² | 691 €/m² | · | 84 | 20 dic 2026
+[Casa de ladrillo de dos pisos con un piso en cada planta y una parcela de 2.250 m² con huerto en Dobra](https://realhunt.co/es/deal/pl-dobra-house-68k-62rl) | Dobra, Gran Polonia | 68.148 € | 158 m² | 431 €/m² | · | 86 | 20 dic 2026
 [Ático de diseño con vigas de madera y aire acondicionado en Bytom](https://realhunt.co/es/deal/pl-bytom-68k-687710) | Śródmieście, Bytom | 68.316 € | 74 m² | 923 €/m² | 3 | 93 | 13 oct 2026
 [Dúplex restaurado con ladrillo visto y vigas en Ostróda](https://realhunt.co/es/deal/pl-ostroda-68k-805099) | Ostróda, Varmia y Masuria | 68.316 € | 60 m² | 1.139 €/m² | 3 | 90 | 13 oct 2026
 [Piso de cuatro estancias con balcón y aire acondicionado en Radomsko](https://realhunt.co/es/deal/pl-radomsko-68k-641050) | Radomsko, Łódź | 68.316 € | 58 m² | 1.178 €/m² | 3 | 86 | 13 oct 2026
@@ -129,6 +133,8 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Piso de 77 m² con cuatro estancias y cocina moderna en Przasnysz](https://realhunt.co/es/deal/pl-przasnysz-73k-780590) | Przasnysz, Mazovia | 72.885 € | 77 m² | 947 €/m² | 3 | 86 | 13 oct 2026
 [Amplio piso de 89 m² con suelos de madera en Wałbrzych](https://realhunt.co/es/deal/pl-walbrzych-73k-831228) | Stary Zdrój, Wałbrzych | 72.885 € | 89 m² | 819 €/m² | 3 | 90 | 13 oct 2026
 [Piso soleado de cuatro estancias con balcón cerca de los lagos en Wałcz](https://realhunt.co/es/deal/pl-walcz-73k-787380) | Wałcz, Pomerania Occidental | 73.114 € | 58 m² | 1.261 €/m² | 3 | 82 | 13 oct 2026
+[Casa de los años 60 adosada con garaje y parcela cercada en la calle Traugutta en Myszków](https://realhunt.co/es/deal/pl-myszkow-house-74k-xbcd) | Myszków, Silesia | 74.098 € | 171 m² | 433 €/m² | 3 | 86 | 20 dic 2026
+[Casa de una planta con establo de ladrillo, garaje y parcela de 3,182 m² cerca de Syców](https://realhunt.co/es/deal/pl-sycow-house-74k-sve3) | Syców, Baja Silesia | 74.323 € | 120 m² | 619 €/m² | · | 83 | 20 dic 2026
 [Piso reformado entero con chimenea y tres dormitorios en Lubsko](https://realhunt.co/es/deal/pl-lubsko-75k-060638) | Lubsko, Lubusz | 75.170 € | 67 m² | 1.122 €/m² | 3 | 83 | 13 oct 2026
 [Piso luminoso de preguerra con tres dormitorios y jardín en Boguszów-Gorce](https://realhunt.co/es/deal/pl-boguszow-gorce-75k-675678) | Boguszów-Gorce, Baja Silesia | 75.398 € | 70 m² | 1.077 €/m² | 3 | 83 | 13 oct 2026
 [Piso de cuatro estancias con balcón y ascensor en Gniezno](https://realhunt.co/es/deal/pl-gniezno-75k-933649) | Winiary, Gniezno | 75.398 € | 63 m² | 1.197 €/m² | 3 | 87 | 13 oct 2026
@@ -137,36 +143,30 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Cuatro estancias reformadas con techos de 3,3 m en el centro de Łódź](https://realhunt.co/es/deal/pl-lodz-77k-629717) | Stare Polesie, Łódź | 77.455 € | 47 m² | 1.648 €/m² | 3 | 84 | 13 oct 2026
 [Piso de cuatro estancias con ascensor y doble orientación en Ostrowiec Świętokrzyski](https://realhunt.co/es/deal/pl-ostrowiec-swietokrzyski-77k-057950) | Ostrowiec Świętokrzyski, Świętokrzyskie | 77.455 € | 69 m² | 1.123 €/m² | 3 | 82 | 13 oct 2026
 [Piso familiar de 72 m² con balcón listo para vivir en Olecko](https://realhunt.co/es/deal/pl-olecko-78k-864749) | Olecko, Varmia y Masuria | 77.683 € | 72 m² | 1.079 €/m² | 3 | 84 | 13 oct 2026
+[Casa de una sola planta con sótano completo, buhardilla alta y garaje en parcela cerrada en Poręba](https://realhunt.co/es/deal/pl-poreba-house-78k-v0nb) | Poręba, Silesia | 77.701 € | 100 m² | 777 €/m² | · | 82 | 20 dic 2026
+[Casa unifamiliar de 1920 con techos altos, garaje y jardín de 3.500 m² cerca del bosque en Milanów](https://realhunt.co/es/deal/pl-milanow-house-79k-r5rv) | Milanów, Lubelskie | 78.762 € | 130 m² | 606 €/m² | 2 | 85 | 20 dic 2026
+[Casa adosada con edificio anexo en la calle Zmuliska, a 2 km de la plaza mayor de Leżajsk](https://realhunt.co/es/deal/pl-lezajsk-house-79k-diyf) | Leżajsk, Podkarpackie | 78.988 € | 120 m² | 658 €/m² | · | 84 | 20 dic 2026
+[Casa bifamiliar con grandes construcciones anexas en una parcela de 2.141 m² en Lubków](https://realhunt.co/es/deal/pl-lubkow-house-80k-151u) | Lubków, Baja Silesia | 79.618 € | 110 m² | 724 €/m² | 4 | 81 | 20 dic 2026
 [Piso amueblado de cuatro estancias con baño de 2020 en Koło](https://realhunt.co/es/deal/pl-kolo-80k-024273) | Koło, Gran Polonia | 79.740 € | 58 m² | 1.375 €/m² | 3 | 81 | 13 oct 2026
 [Piso de cuatro estancias con balcón y vistas al casco antiguo en Kwidzyn](https://realhunt.co/es/deal/pl-kwidzyn-80k-100014) | Kwidzyn, Pomerania | 79.740 € | 60 m² | 1.329 €/m² | 3 | 83 | 13 oct 2026
 [Piso de cuatro estancias totalmente amueblado con gas en Namysłów](https://realhunt.co/es/deal/pl-namyslow-80k-909104) | Namysłów, Opole | 79.740 € | 56 m² | 1.424 €/m² | 3 | 82 | 13 oct 2026
 [Piso de cuatro estancias reformado y amueblado con balcón en Suwałki](https://realhunt.co/es/deal/pl-suwalki-80k-028116) | Suwałki, Podlaskie | 79.740 € | 60 m² | 1.329 €/m² | 3 | 81 | 13 oct 2026
-[Piso de cuatro estancias con cocina abierta y vistas en Wałbrzych](https://realhunt.co/es/deal/pl-walbrzych-80k-970297) | Wałbrzych, Baja Silesia | 79.740 € | 57 m² | 1.399 €/m² | 3 | 80 | 13 oct 2026
-[Piso de 75 m² recién terminado en la plaza mayor de Dębica](https://realhunt.co/es/deal/pl-debica-80k-628111) | Dębica, Subcarpacia | 79.968 € | 75 m² | 1.066 €/m² | 3 | 86 | 13 oct 2026
-[Piso de cuatro estancias amueblado con dos logias en Łobez](https://realhunt.co/es/deal/pl-lobez-80k-191746) | Łobez, Pomerania Occidental | 79.968 € | 56 m² | 1.428 €/m² | 3 | 78 | 13 oct 2026
-[Apartamento de planta baja con jardín, terraza y garaje en Szklarska Poręba, Karkonosze](https://realhunt.co/es/deal/pl-szklarska-poreba-garden-flat-91k-543867) | Szklarska Poręba, Baja Silesia | 90.600 € | 71 m² | 1.276 €/m² | 1 | 80 | 18 nov 2026
-[Casa renovada de 4 dormitorios con jardín y chimenea en Stary Sącz, Nowy Sącz County](https://realhunt.co/es/deal/pl-stary-sacz-renovated-house-garden-148k) | Stary Sącz, Nowy Sącz County | 147.509 € | 148 m² | 997 €/m² | 4 | 88 | 29 nov 2026
-[Casa de 4 dormitorios con sauna y vistas al lago en Liski, Voivodato de Varmia y Masuria](https://realhunt.co/es/deal/pl-liski-lake-view-sauna-house-liski-175k) | Liski, Warmian-Masurian Voivodeship | 175.395 € | 122 m² | 1.438 €/m² | 4 | 82 | 10 dic 2026
-[Casa de 5 dormitorios con jardín ajardinado en Krzywopłoty, meseta de Cracovia-Częstochowa](https://realhunt.co/es/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k) | Krzywopłoty, Kraków-Częstochowa Upland | 179.667 € | 240 m² | 749 €/m² | 5 | 86 | 10 dic 2026
-[Casa de 4 dormitorios con vistas a la montaña y terraza en Cisownica, voivodato de Silesia](https://realhunt.co/es/deal/pl-cisownica-mountain-view-family-house-218k) | Cisownica, Silesian Voivodeship | 217.894 € | 200 m² | 1.089 €/m² | 4 | 85 | 10 dic 2026
-[Casa de madera con parcela privada cerca de Krasnopol, Sejny County](https://realhunt.co/es/deal/pl-krasnopol-wooden-house-private-plot-220k) | Krasnopol, Sejny County | 220.368 € | 150 m² | 1.469 €/m² | · | 78 | 10 dic 2026
-[Casa moderna de 4 dormitorios con parcela de 1.000 m² en Kołdowo, Pomeranian Voivodeship](https://realhunt.co/es/deal/pl-kodowo-modern-house-terrace-plot-221k) | Kołdowo, Pomeranian Voivodeship | 221.492 € | 139 m² | 1.593 €/m² | 4 | 77 | 10 dic 2026
 
-### Las 63 viviendas en cifras
+### Las 75 viviendas en cifras
 
-- Tamaño: la mitad tiene 93 m² o más. La más grande tiene 350 m²: [Casa en la cima de una colina con 3.100 m² en las estribaciones de Izera](https://realhunt.co/es/deal/pl-gryfow-slaski-house-47k-eu9g).
-- Dormitorios: 1 con 1 dormitorio, 1 con 2, 30 con 3, 8 con 4 o más; 23 anuncios no lo indican.
-- Tipo: 28 pisos y 32 casas.
-- Entorno: 25 en pueblos, 32 en ciudad.
-- Dónde: Podlaskie (5), Baja Silesia (4), Łódź (3), Silesia (3), Gran Polonia (2), Pomerania (2).
-- Precio mediano más bajo: Silesia, 57.120 € entre 3 viviendas. El más alto: Baja Silesia, 79.740 € entre 4.
-- Extras que mencionan los anuncios: 23 con jardín, 21 con terraza, 9 con garaje, 7 con chimenea, 1 con sauna.
+- Tamaño: la mitad tiene 110 m² o más. La más grande tiene 350 m²: [Casa en la cima de una colina con 3.100 m² en las estribaciones de Izera](https://realhunt.co/es/deal/pl-gryfow-slaski-house-47k-eu9g).
+- Dormitorios: 1 con 1 dormitorio, 3 con 2, 32 con 3, 9 con 4 o más; 30 anuncios no lo indican.
+- Tipo: 28 pisos y 44 casas.
+- Entorno: 36 en pueblos, 33 en ciudad.
+- Dónde: Baja Silesia (6), Podlaskie (5), Silesia (5), Gran Polonia (3), Łódź (3), Świętokrzyskie (3).
+- Precio mediano más bajo: Silesia, 60.547 € entre 5 viviendas. El más alto: Baja Silesia, 79.618 € entre 6.
+- Extras que mencionan los anuncios: 27 con jardín, 24 con terraza, 16 con garaje, 7 con chimenea, 1 con sauna.
 - Notas: de 75 a 96 sobre 98. La de mejor nota: [Piso de 127 m² con cuatro estancias, logia y despensa en Bytom](https://realhunt.co/es/deal/pl-bytom-57k-186977).
-- La más reciente, añadida el 14 de diciembre de 2026: [Parte de un palacio de preguerra con 2 hectáreas de terreno en Bronowo](https://realhunt.co/es/deal/pl-bronowo-house-57k-8ujr). 32 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 20 de diciembre de 2026: [Casa de los años 60 adosada con garaje y parcela cercada en la calle Traugutta en Myszków](https://realhunt.co/es/deal/pl-myszkow-house-74k-xbcd). 44 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 26.722 € a 56.419 €, 21 viviendas con una mediana de 179 m², casi siempre con 3 dormitorios; de 56.583 € a 75.398 €, 21 viviendas con una mediana de 74 m², casi siempre con 3 dormitorios; de 76.084 € a 226.337 €, 21 viviendas con una mediana de 72 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 26.722 € a 57.004 €, 25 viviendas con una mediana de 179 m², casi siempre con 3 dormitorios; de 57.120 € a 77.455 €, 25 viviendas con una mediana de 74 m², casi siempre con 3 dormitorios; de 77.455 € a 226.337 €, 25 viviendas con una mediana de 110 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Polonia
 
@@ -175,8 +175,10 @@ Sidra | 1 | 26.722 €
 Namysłów | 1 | 27.127 €
 Lwówek Śląski | 1 | 27.727 €
 Małdyty | 1 | 31.579 €
+Lublin | 1 | 34.078 €
 Hajnówka | 1 | 34.293 €
 Ożarów | 1 | 35.555 €
+Brudzew | 1 | 36.129 €
 Sejny | 1 | 36.356 €
 Busko-Zdrój | 1 | 45.211 €
 Nowy Korczyn | 1 | 45.211 €
@@ -188,26 +190,29 @@ Białobrzegi | 1 | 55.866 €
 Kobylnica | 1 | 56.419 €
 Żagań | 1 | 56.583 €
 Kępice | 1 | 57.004 €
-[Silesia](https://realhunt.co/es/homes/poland/silesia) | 3 | 57.120 €
 Sandomierz | 1 | 59.056 €
 Łowicz | 1 | 59.978 €
+[Silesia](https://realhunt.co/es/homes/poland/silesia) | 5 | 60.547 €
 Cuyavia y Pomerania | 1 | 67.402 €
 Bytom | 1 | 68.316 €
 Zabrze | 1 | 68.316 €
 [Podlaskie](https://realhunt.co/es/homes/poland/podlaskie) | 5 | 71.971 €
+[Gran Polonia](https://realhunt.co/es/homes/poland/greater-poland) | 3 | 72.885 €
 Mazovia | 1 | 72.885 €
 Wałbrzych | 1 | 72.885 €
 Lubusz | 1 | 75.170 €
 Gniezno | 1 | 75.398 €
 [Łódź](https://realhunt.co/es/homes/poland/lodz) | 3 | 76.084 €
-Świętokrzyskie | 2 | 77.455 €
+[Świętokrzyskie](https://realhunt.co/es/homes/poland/swietokrzyskie) | 3 | 77.455 €
 Varmia y Masuria | 2 | 77.683 €
-[Baja Silesia](https://realhunt.co/es/homes/poland/lower-silesia) | 4 | 79.740 €
-Gran Polonia | 2 | 79.740 €
+Lubelskie | 1 | 78.762 €
+Podkarpackie | 1 | 78.988 €
+[Baja Silesia](https://realhunt.co/es/homes/poland/lower-silesia) | 6 | 79.618 €
+Opole | 2 | 79.740 €
 Pomerania | 2 | 79.740 €
-Opole | 1 | 79.740 €
 Subcarpacia | 2 | 79.968 €
 Pomerania Occidental | 2 | 79.968 €
+Siewierz | 1 | 85.532 €
 Nowy Sącz County | 1 | 147.509 €
 Warmian-Masurian Voivodeship | 1 | 175.395 €
 Kraków-Częstochowa Upland | 1 | 179.667 €
@@ -226,7 +231,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Los impuestos y gastos añaden alrededor de un 2,5 a 4 % al precio: Impuesto sobre actos de derecho civil (PCC) del 2% del valor, que paga el comprador en los 14 días siguientes a la escritura; honorarios del notario (taksa notarialna) con un máximo de 1.010 PLN más el 0,4% del valor que supere 60.000 PLN, más un 23% de IVA; tasa judicial de 200 PLN por inscribir la propiedad en el registro (más 100 PLN si se abre un registro nuevo); abogado opcional, alrededor del 1%; la comisión del agente (alrededor del 2-3%) depende del contrato. En la vivienda mediana de esta página (68.316 €) son de 1.708 € a 2.733 €, es decir, de 70.024 € a 71.049 € en total.
+Los impuestos y gastos añaden alrededor de un 2,5 a 4 % al precio: Impuesto sobre actos de derecho civil (PCC) del 2% del valor, que paga el comprador en los 14 días siguientes a la escritura; honorarios del notario (taksa notarialna) con un máximo de 1.010 PLN más el 0,4% del valor que supere 60.000 PLN, más un 23% de IVA; tasa judicial de 200 PLN por inscribir la propiedad en el registro (más 100 PLN si se abre un registro nuevo); abogado opcional, alrededor del 1%; la comisión del agente (alrededor del 2-3%) depende del contrato. En la vivienda mediana de esta página (71.971 €) son de 1.799 € a 2.879 €, es decir, de 73.770 € a 74.850 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 1.000 € a 1.600 €; sobre 80.000 €, de 2.000 € a 3.200 €; sobre 150.000 €, de 3.750 € a 6.000 €.
 
@@ -240,15 +245,15 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 - 1 anuncio indica la cuota mensual de comunidad, de 136 EUR. Súmala a tus gastos anuales.
 - 27 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 3 de 63 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 30 de 63 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
-- En conjunto, estas viviendas puntúan más bajo en espacio (53/100 de media) y más alto en gastos de compra (84/100).
+- 3 de 75 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 30 de 75 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- En conjunto, estas viviendas puntúan más bajo en espacio (52/100 de media) y más alto en gastos de compra (84/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una vivienda en venta en Polonia?
 
-Los precios de venta van de 26.722 € a 226.337 € entre 63 viviendas. La mediana es de 68.316 € (923 €/m²).
+Los precios de venta van de 26.722 € a 226.337 € entre 75 viviendas. La mediana es de 71.971 € (776 €/m²).
 
 #### ¿Cuál es la vivienda más barata en venta en Polonia?
 
@@ -260,39 +265,39 @@ Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los 
 
 #### ¿Cuáles son los gastos de compra en Polonia?
 
-Alrededor de un 2,5 a 4 % además del precio: Impuesto sobre actos de derecho civil (PCC) del 2% del valor, que paga el comprador en los 14 días siguientes a la escritura; honorarios del notario (taksa notarialna) con un máximo de 1.010 PLN más el 0,4% del valor que supere 60.000 PLN, más un 23% de IVA; tasa judicial de 200 PLN por inscribir la propiedad en el registro (más 100 PLN si se abre un registro nuevo); abogado opcional, alrededor del 1%; la comisión del agente (alrededor del 2-3%) depende del contrato. En la vivienda mediana de esta página (68.316 €) son de 1.708 € a 2.733 €. Información general, no asesoramiento fiscal.
+Alrededor de un 2,5 a 4 % además del precio: Impuesto sobre actos de derecho civil (PCC) del 2% del valor, que paga el comprador en los 14 días siguientes a la escritura; honorarios del notario (taksa notarialna) con un máximo de 1.010 PLN más el 0,4% del valor que supere 60.000 PLN, más un 23% de IVA; tasa judicial de 200 PLN por inscribir la propiedad en el registro (más 100 PLN si se abre un registro nuevo); abogado opcional, alrededor del 1%; la comisión del agente (alrededor del 2-3%) depende del contrato. En la vivienda mediana de esta página (71.971 €) son de 1.799 € a 2.879 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Polonia?
 
-Entre las regiones con al menos 3 viviendas en RealHunt, Silesia tiene el precio mediano más bajo, 57.120 € entre 3 viviendas, y Baja Silesia el más alto, 79.740 €.
+Entre las regiones con al menos 3 viviendas en RealHunt, Silesia tiene el precio mediano más bajo, 60.547 € entre 5 viviendas, y Baja Silesia el más alto, 79.618 €.
 
 ### Más búsquedas en Polonia
 
-Por presupuesto [Menos de 30.000 € 3](https://realhunt.co/es/homes/poland/under-30000) [Menos de 40.000 € 8](https://realhunt.co/es/homes/poland/under-40000) [Menos de 50.000 € 15](https://realhunt.co/es/homes/poland/under-50000) [Menos de 60.000 € 26](https://realhunt.co/es/homes/poland/under-60000) [Menos de 80.000 € 53](https://realhunt.co/es/homes/poland/under-80000)
+Por presupuesto [Menos de 30.000 € 3](https://realhunt.co/es/homes/poland/under-30000) [Menos de 40.000 € 10](https://realhunt.co/es/homes/poland/under-40000) [Menos de 50.000 € 17](https://realhunt.co/es/homes/poland/under-50000) [Menos de 60.000 € 28](https://realhunt.co/es/homes/poland/under-60000) [Menos de 80.000 € 63](https://realhunt.co/es/homes/poland/under-80000)
 
-Por entorno [Casas de pueblo 25](https://realhunt.co/es/homes/poland/village-houses) [En ciudad 32](https://realhunt.co/es/homes/poland/in-town)
+Por entorno [Casas de pueblo 36](https://realhunt.co/es/homes/poland/village-houses) [En ciudad 33](https://realhunt.co/es/homes/poland/in-town)
 
-Por tipo [Pisos 28](https://realhunt.co/es/homes/poland/apartments) [Casas 32](https://realhunt.co/es/homes/poland/houses)
+Por tipo [Pisos 28](https://realhunt.co/es/homes/poland/apartments) [Casas 44](https://realhunt.co/es/homes/poland/houses)
 
-Por dormitorios [3 dormitorios 30](https://realhunt.co/es/homes/poland/3-bedroom) [4 o más dormitorios 8](https://realhunt.co/es/homes/poland/4-bedroom)
+Por dormitorios [3 dormitorios 32](https://realhunt.co/es/homes/poland/3-bedroom) [4 o más dormitorios 9](https://realhunt.co/es/homes/poland/4-bedroom)
 
-Por región [Podlaskie 5](https://realhunt.co/es/homes/poland/podlaskie) [Baja Silesia 4](https://realhunt.co/es/homes/poland/lower-silesia) [Łódź 3](https://realhunt.co/es/homes/poland/lodz) [Silesia 3](https://realhunt.co/es/homes/poland/silesia)
+Por región [Baja Silesia 6](https://realhunt.co/es/homes/poland/lower-silesia) [Podlaskie 5](https://realhunt.co/es/homes/poland/podlaskie) [Silesia 5](https://realhunt.co/es/homes/poland/silesia) [Gran Polonia 3](https://realhunt.co/es/homes/poland/greater-poland) [Łódź 3](https://realhunt.co/es/homes/poland/lodz) [Świętokrzyskie 3](https://realhunt.co/es/homes/poland/swietokrzyskie)
 
-Por característica [Con jardín 23](https://realhunt.co/es/cheap-houses/with-garden-in-poland) [Con terraza 21](https://realhunt.co/es/cheap-houses/with-a-terrace-in-poland) [Para entrar a vivir 19](https://realhunt.co/es/cheap-houses/turnkey-in-poland) [Para reformar 5](https://realhunt.co/es/cheap-houses/to-renovate-in-poland) [Con terreno 21](https://realhunt.co/es/cheap-houses/with-land-in-poland) [Con chimenea 7](https://realhunt.co/es/cheap-houses/with-fireplace-in-poland) [Con garaje 9](https://realhunt.co/es/cheap-houses/with-garage-in-poland) [Cerca de un aeropuerto 11](https://realhunt.co/es/cheap-houses/near-an-airport-in-poland) [Nota 90 o más 20](https://realhunt.co/es/cheap-houses/score-90-plus-in-poland) [Nuevas esta semana 11](https://realhunt.co/es/cheap-houses/new-this-week-in-poland) [Elementos de época 5](https://realhunt.co/es/cheap-houses/with-period-features-in-poland) [Zona tranquila 3](https://realhunt.co/es/cheap-houses/quiet-location-in-poland) [Más de 120 m² 29](https://realhunt.co/es/cheap-houses/over-120-sqm-in-poland)
+Por característica [Con jardín 27](https://realhunt.co/es/cheap-houses/with-garden-in-poland) [Casas de piedra 3](https://realhunt.co/es/cheap-houses/stone-houses-in-poland) [Con terraza 24](https://realhunt.co/es/cheap-houses/with-a-terrace-in-poland) [Para entrar a vivir 19](https://realhunt.co/es/cheap-houses/turnkey-in-poland) [Para reformar 11](https://realhunt.co/es/cheap-houses/to-renovate-in-poland) [Con terreno 29](https://realhunt.co/es/cheap-houses/with-land-in-poland) [Con chimenea 7](https://realhunt.co/es/cheap-houses/with-fireplace-in-poland) [Con garaje 16](https://realhunt.co/es/cheap-houses/with-garage-in-poland) [Cerca de un aeropuerto 14](https://realhunt.co/es/cheap-houses/near-an-airport-in-poland) [Menos de 500 €/m² 29](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-poland) [Más de 100 m² por menos de 50.000 € 15](https://realhunt.co/es/cheap-houses/over-100-sqm-under-50000-in-poland) [Nota 90 o más 20](https://realhunt.co/es/cheap-houses/score-90-plus-in-poland) [Nuevas esta semana 23](https://realhunt.co/es/cheap-houses/new-this-week-in-poland) [De una planta 3](https://realhunt.co/es/cheap-houses/single-storey-in-poland) [Elementos de época 5](https://realhunt.co/es/cheap-houses/with-period-features-in-poland) [Zona tranquila 3](https://realhunt.co/es/cheap-houses/quiet-location-in-poland) [Más de 120 m² 34](https://realhunt.co/es/cheap-houses/over-120-sqm-in-poland)
 
 Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-poland) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-poland) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-poland)
 
-Por característica y presupuesto [Casas, menos de 100.000 € 23](https://realhunt.co/es/cheap-houses/houses-under-100000-in-poland) [Con jardín, menos de 100.000 € 19](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-poland) [Para entrar a vivir, menos de 100.000 € 14](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-poland) [Con jardín, menos de 50.000 € 10](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-poland) [Casas de pueblo, menos de 50.000 € 9](https://realhunt.co/es/cheap-houses/village-houses-under-50000-in-poland)
+Por característica y presupuesto [Casas, menos de 100.000 € 35](https://realhunt.co/es/cheap-houses/houses-under-100000-in-poland) [Con jardín, menos de 100.000 € 23](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-poland) [Para entrar a vivir, menos de 100.000 € 14](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-poland) [Casas de pueblo, menos de 50.000 € 11](https://realhunt.co/es/cheap-houses/village-houses-under-50000-in-poland) [Con jardín, menos de 50.000 € 11](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-poland)
 
-En libras y en dólares [Menos de 50.000 dólares 12](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-poland)
+En libras y en dólares [Menos de 50.000 dólares 14](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-poland)
 
-Países vecinos [Alemania 19](https://realhunt.co/es/homes/germany)
+Países vecinos [Alemania 20](https://realhunt.co/es/homes/germany)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [Estados Unidos 173](https://realhunt.co/es/homes/united-states) [España 163](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Sudáfrica 55](https://realhunt.co/es/homes/south-africa) [Japón 48](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 8](https://realhunt.co/es/homes/romania) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Estados Unidos 379](https://realhunt.co/es/homes/united-states) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 114](https://realhunt.co/es/homes/italy) [Canadá 74](https://realhunt.co/es/homes/canada) [Sudáfrica 54](https://realhunt.co/es/homes/south-africa) [Tailandia 53](https://realhunt.co/es/homes/thailand) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 16](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Finlandia 9](https://realhunt.co/es/homes/finland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 63 de estas 63 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 63 de estas 75 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de morizon.pl (31), green-acres.fr (26), green-acres.es (6). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (38), morizon.pl (31), green-acres.es (6). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Polonia](https://realhunt.co/es/alerts?country=Poland)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Poland#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Poland)
 

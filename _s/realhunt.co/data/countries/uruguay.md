@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 15 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 15 homes is €93,425 (€540 per m², from the 15 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 20 December 2026, RealHunt lists 16 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 16 homes is €107,436 (€547 per m², from the 16 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 15 |
-| Median asking price | €93,425 |
-| Median price per m² | €540 (15 homes with a known size) |
+| Homes on RealHunt | 16 |
+| Median asking price | €107,436 |
+| Median price per m² | €547 (16 homes with a known size) |
 | Median size | 175 m² |
 | Cheapest and most expensive | €23,489 · €186,300 |
 | Median RealHunt score (70 to 98) | 88 |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 15 homes, best score first
+## The 16 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -118,6 +118,14 @@ https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k
 Asking US$198,000 (about €180,300). A traditional house of 115 m² in Playa Grande, next to Piriápolis, less than 100 m from the coast road and the sea. Inside are timber beam ceilings and terracotta floors, a large living room with a wood fire, a dining room, a separate kitchen, two bedrooms (one en suite), two full bathrooms and an attic room upstairs. Outside are front and back gardens, a large covered barbecue area and a garage. The house is fully independent but held under a horizontal property title on a plot of almost 400 m² for its exclusive use.
 
 https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k
+
+### House and separate back flat with a barbecue and a large yard in Rivera Chico
+
+€107,436 · Rivera, Uruguay · 163 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A house with a separate flat at the back in the Rivera Chico neighbourhood of Rivera, the Uruguayan border city, at Monseñor Vera and Vitalina Modernell. The main house has a living and dining room, two bedrooms, a large kitchen, a bathroom and a big back yard with a barbecue; the flat has a living room with kitchen, a bedroom, a bathroom and side and rear patios. Bank financing is accepted. Asking US$115,000 (about €107,436), about €659/m².
+
+https://realhunt.co/deal/uy-rivera-house-107k-575o
 
 ### Recently built three-bed house three blocks from the beach in La Paloma, Rocha
 

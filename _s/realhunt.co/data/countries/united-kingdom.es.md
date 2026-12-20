@@ -1,6 +1,6 @@
 # Casas baratas en el Reino Unido: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 19 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 19 casas es de 95.449 € (1.150 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 60.910 € y la más cara, 198.400 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 20 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 20 casas es de 95.449 € (1.150 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 198.400 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-kingdom · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 19 |
+| Casas en RealHunt | 20 |
 | Precio de salida mediano | 95.449 € |
-| Precio mediano por m² | 1.150 € (19 casas de superficie conocida) |
+| Precio mediano por m² | 1.150 € (20 casas de superficie conocida) |
 | Superficie mediana | 85 m² |
-| La más barata y la más cara | 60.910 € · 198.400 € |
-| Nota RealHunt mediana (de 70 a 98) | 84 |
+| La más barata y la más cara | 53.797 € · 198.400 € |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna parte del Reino Unido ni se necesita visado, pero la compra no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Los propietarios u ocupantes pagan el council tax al ayuntamiento, y muchos ayuntamientos de Inglaterra cobran a las segundas viviendas un recargo de hasta el 100% desde abril de 2025. |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-kingdom
 
-## Las 19 casas, de mejor a peor nota
+## Las 20 casas, de mejor a peor nota
 
 ### Casa adosada de tres dormitorios con habitación abuhardillada en Shildon
 
@@ -81,6 +81,14 @@ https://realhunt.co/es/deal/gb-shildon-house-72k-jhkn
 Una casa adosada de aproximadamente 82 m² en Edward Street en Spennymoor, Condado de Durham, cerca de supermercados, tiendas, cafés y escuelas y vendida sin cadena de ventas posterior. Un recibidor de entrada, una sala de estar con chimenea, un comedor y una cocina en la planta baja; un dormitorio principal, un segundo dormitorio y un cuarto de baño en la planta superior; calefacción central de gas. Aparcamiento en la calle al frente y un patio cerrado en la parte trasera con puerta al callejón; la carretera A689 lleva a la A1(M). Precio solicitado 60.000 £ (aproximadamente 71.729 €), aproximadamente 875 €/m².
 
 https://realhunt.co/es/deal/gb-spennymoor-house-72k-fsb6
+
+### Casa adosada de dos dormitorios con jardines delantero y trasero en Newark Close, Peterlee
+
+53.797 € · Peterlee, County Durham · 60 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa adosada de dos dormitorios en Newark Close, Peterlee (County Durham), al alcance del centro del pueblo, escuelas y tiendas y la A19 hacia Durham, Teesside y Sunderland. Un vestíbulo de entrada, un salón comunicado con el comedor y una cocina en la planta baja; dos dormitorios dobles y un baño en la planta superior; jardines delantero y trasero y calefacción central de gas. Sin encadenamiento y vendida tal cual, con calificación energética C. Barata porque necesita mejoras y los servicios no han sido comprobados. Se pide £45.000 (unos €53.797), unos €897/m².
+
+https://realhunt.co/es/deal/gb-peterlee-house-54k-zpnx
 
 ### Piso de dos dormitorios en planta baja reformado con cocina moderna en Greenock
 

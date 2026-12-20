@@ -1,13 +1,13 @@
-Title: Houses for sale in Uruguay (15, from €23,489) · RealHunt
+Title: Houses for sale in Uruguay (16, from €23,489) · RealHunt
 URL: https://realhunt.co/homes/uruguay
 Updated: 2026-12-20
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Uruguay
 
-List last changed 14 December 2026. Jump to the homes
+List last changed 20 December 2026. Jump to the homes
 
-15 homes from €23,489 median €93,425
+16 homes from €23,489 median €107,436
 
 ### Three picks from this list
 
@@ -15,19 +15,19 @@ List last changed 14 December 2026. Jump to the homes
 - [CheapestNew€23,489House two blocks from the bridgeCarmelo, Colonia175 m² · 1 bed · €134/m² · 14 days on RealHunt](https://realhunt.co/deal/uy-carmelo-house-23k-0776)
 - [Most space for the moneyNew€54,939Large house with a wood stove on 867 m²Rosario, Colonia213 m² · 2 bed · €258/m² · 6 days on RealHunt](https://realhunt.co/deal/uy-rosario-house-55k-3384)
 
-RealHunt lists 15 houses for sale in Uruguay today, priced from €23,489 to €186,300. The cheapest costs €23,489: [House two blocks from the bridge in Carmelo](https://realhunt.co/deal/uy-carmelo-house-23k-0776), in Carmelo (175 m², 1 bedroom). The median price is €93,425 (€540/m²), against €93,200 (€773/m²) for the 2229 homes on RealHunt in 45 countries.
+RealHunt lists 16 houses for sale in Uruguay today, priced from €23,489 to €186,300. The cheapest costs €23,489: [House two blocks from the bridge in Carmelo](https://realhunt.co/deal/uy-carmelo-house-23k-0776), in Carmelo (175 m², 1 bedroom). The median price is €107,436 (€547/m²), against €93,425 (€723/m²) for the 2737 homes on RealHunt in 45 countries.
 
 Homes
-15
+16
 
 From
 [€23,489](https://realhunt.co/deal/uy-carmelo-house-23k-0776)
 
 Median price
-€93,425
+€107,436
 
 Median per m²
-€540/m²
+€547/m²
 
 Median size
 175 m²
@@ -42,7 +42,7 @@ Data of 20 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 15 homes, best score first
+### The 16 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/uruguay/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Uruguay)
 
@@ -57,14 +57,15 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 87New€71,6603-bedroom house on two plots of 1,152 m²Cuchilla Alta, Canelones210 m² · 3 bed · €341/m² · 6 days on RealHuntA rural property of almost 1,200 m² on two independent adjoining plots near Cuchilla Alta, Los Titanes and La Tuna, with a 210 m² traditionally…](https://realhunt.co/deal/uy-cuchilla-alta-house-72k-3414)
 - [Score 85€180,300Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa GrandePlaya Grande, Maldonado115 m² · 2 bed · €1,568/m² · 30 days on RealHuntAsking US$198,000 (about €180,300).](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
 - [Score 85€150,300Brick chalet with three bedrooms one block from the beach in La Aguada, La PalomaLa Aguada, Rocha100 m² · 3 bed · €1,503/m² · 30 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k)
+- [Score 84New€107,436House and separate back flat with a barbecue and a large yard in Rivera ChicoRivera163 m² · 3 bed · €659/m² · Added todayA house with a separate flat at the back in the Rivera Chico neighbourhood of Rivera, the Uruguayan border city, at Monseñor Vera and Vitalina…](https://realhunt.co/deal/uy-rivera-house-107k-575o)
 - [Score 82€150,300Recently built three-bed house three blocks from the beachLa Paloma, Rocha90 m² · 3 bed · €1,670/m² · 30 days on RealHuntAsking US$165,000 (about €150,300).](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k)
 - [Score 82€186,300Three-bedroom house with a barbecue patio near the ramblaColonia del Sacramento, Colonia113 m² · 3 bed · €1,649/m² · 32 days on RealHuntAsking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese…](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k)
 - [Score 80Price cut 3%€169,0563-bedroom house with garden and views of Villa Serrana in LavallejaVilla Serrana, Lavalleja183 m² · 3 bed · €924/m² · 10 days on RealHuntThe house has a living and dining room with a wood-burning stove, a separate kitchen and three bedrooms.](https://realhunt.co/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k)
 - [Score 77Price cut 3%€129,0161-bedroom house with pool and spacious patio in Rivera, RiveraRivera65 m² · 1 bed · €1,985/m² · 10 days on RealHuntThe house has one bedroom, a kitchen with a barbecue grill, and a living room with a wood-burning stove.](https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k)
 
-### Compare the 15 homes, cheapest first
+### Compare the 16 homes, cheapest first
 
-Median price per m² of this list: €540/m².
+Median price per m² of this list: €547/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [House two blocks from the bridge in Carmelo](https://realhunt.co/deal/uy-carmelo-house-23k-0776) | Carmelo, Colonia | €23,489 | 175 m² | €134/m² | 1 | 91 | 6 Dec 2026
@@ -75,6 +76,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [3-bedroom house on two plots of 1,152 m² near Cuchilla Alta](https://realhunt.co/deal/uy-cuchilla-alta-house-72k-3414) | Cuchilla Alta, Canelones | €71,660 | 210 m² | €341/m² | 3 | 87 | 14 Dec 2026
 [5-bedroom house on 1,225 m², a block from the sea in Pajas Blancas](https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481) | Pajas Blancas, Montevideo | €71,660 | 250 m² | €287/m² | 5 | 90 | 6 Dec 2026
 [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k) | Piedras de Afilar, Canelones | €93,425 | 173 m² | €540/m² | 2 | 92 | 28 Nov 2026
+[House and separate back flat with a barbecue and a large yard in Rivera Chico](https://realhunt.co/deal/uy-rivera-house-107k-575o) | Rivera | €107,436 | 163 m² | €659/m² | 3 | 84 | 20 Dec 2026
 [1-bedroom house with pool and spacious patio in Rivera, Rivera](https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k) | Rivera | €129,016 | 65 m² | €1,985/m² | 1 | 77 | 10 Dec 2026
 [Brick chalet with three bedrooms one block from the beach in La Aguada, La Paloma](https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k) | La Aguada, Rocha | €150,300 | 100 m² | €1,503/m² | 3 | 85 | 20 Nov 2026
 [Recently built three-bed house three blocks from the beach in La Paloma, Rocha](https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k) | La Paloma, Rocha | €150,300 | 90 m² | €1,670/m² | 3 | 82 | 20 Nov 2026
@@ -83,29 +85,29 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa Grande](https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k) | Playa Grande, Maldonado | €180,300 | 115 m² | €1,568/m² | 2 | 85 | 20 Nov 2026
 [Three-bedroom house with a barbecue patio near the rambla in Colonia del Sacramento](https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k) | Colonia del Sacramento, Colonia | €186,300 | 113 m² | €1,649/m² | 3 | 82 | 18 Nov 2026
 
-### The 15 homes in numbers
+### The 16 homes in numbers
 
 - Size: half of them have 175 m² or more. The largest has 301 m²: [House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k).
-- Bedrooms: 3 with 1 bedroom, 3 with 2, 6 with 3, 3 with 4 or more.
-- Type: 15 houses.
-- Setting: 8 by the sea, 4 in villages, 3 in towns.
-- Where: Canelones (3), Colonia (3), Rivera (3), Rocha (3), Lavalleja (1), Maldonado (1).
+- Bedrooms: 3 with 1 bedroom, 3 with 2, 7 with 3, 3 with 4 or more.
+- Type: 16 houses.
+- Setting: 8 by the sea, 4 in villages, 4 in towns.
+- Where: Rivera (4), Canelones (3), Colonia (3), Rocha (3), Lavalleja (1), Maldonado (1).
 - Lowest median price: Colonia, €54,939 across 3 homes. Highest: Rocha, €150,300 across 3.
-- Extras named in the listings: 9 with a garden, 7 with a terrace, 7 with a garage, 1 with a pool, 6 with a fireplace.
+- Extras named in the listings: 10 with a garden, 8 with a terrace, 7 with a garage, 1 with a pool, 6 with a fireplace.
 - Scores: 77 to 92 out of 98. The best rated: [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k).
-- Newest, added 14 December 2026: [Large house with a wood stove on 867 m² in Rosario](https://realhunt.co/deal/uy-rosario-house-55k-3384). 14 of these homes were added in the last 30 days.
+- Newest, added 20 December 2026: [House and separate back flat with a barbecue and a large yard in Rivera Chico](https://realhunt.co/deal/uy-rivera-house-107k-575o). 15 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €23,489 to €71,403, 5 homes with a median of 196 m², most often 1 bedroom; from €71,660 to €150,300, 5 homes with a median of 173 m², most often 3 bedrooms; from €150,300 to €186,300, 5 homes with a median of 115 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €23,489 to €71,403, 5 homes with a median of 196 m², most often 1 bedroom; from €71,660 to €150,300, 6 homes with a median of 173 m², most often 3 bedrooms; from €150,300 to €186,300, 5 homes with a median of 115 m², most often 3 bedrooms.
 
 ### Median price by region in Uruguay
 
 Region | Homes | Median price
 [Colonia](https://realhunt.co/homes/uruguay/colonia) | 3 | €54,939
-Rivera | 3 | €71,403
 [Canelones](https://realhunt.co/homes/uruguay/canelones) | 3 | €71,660
 Montevideo | 1 | €71,660
+Rivera | 4 | €107,436
 [Rocha](https://realhunt.co/homes/uruguay/rocha) | 3 | €150,300
 Lavalleja | 1 | €169,056
 Maldonado | 1 | €180,300
@@ -117,7 +119,7 @@ Buying costs
 
 Can foreigners buy? Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens.
 
-Taxes and fees add about 5 to 8% to the price: Transfer tax (ITP) of 2% for the buyer and 2% for the seller, on the cadastral value (valor real) set by the Dirección Nacional de Catastro; notary fees of about 3%; and an agent's fee of about 3%. On the median home on this page (€93,425) that is €4,671 to €7,474, so €98,096 to €100,899 in all.
+Taxes and fees add about 5 to 8% to the price: Transfer tax (ITP) of 2% for the buyer and 2% for the seller, on the cadastral value (valor real) set by the Dirección Nacional de Catastro; notary fees of about 3%; and an agent's fee of about 3%. On the median home on this page (€107,436) that is €5,372 to €8,595, so €112,808 to €116,031 in all.
 
 At the same percentages: on €40,000, €2,000 to €3,200; on €80,000, €4,000 to €6,400; on €150,000, €7,500 to €12,000.
 
@@ -127,13 +129,13 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- As a group these homes score lowest on price (52/100 on average) and highest on distance to an airport (84/100).
+- As a group these homes score lowest on price (52/100 on average) and highest on distance to an airport (85/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Uruguay cost?
 
-Asking prices run from €23,489 to €186,300 across 15 homes. The median is €93,425, or €540/m².
+Asking prices run from €23,489 to €186,300 across 16 homes. The median is €107,436, or €547/m².
 
 #### What is the cheapest house for sale in Uruguay?
 
@@ -145,7 +147,7 @@ Yes. There are no limits on the types of property foreign buyers can purchase in
 
 #### What are the buying costs in Uruguay?
 
-About 5 to 8% on top of the price: Transfer tax (ITP) of 2% for the buyer and 2% for the seller, on the cadastral value (valor real) set by the Dirección Nacional de Catastro; notary fees of about 3%; and an agent's fee of about 3%. On the median home on this page (€93,425) that is €4,671 to €7,474. General information, not tax advice.
+About 5 to 8% on top of the price: Transfer tax (ITP) of 2% for the buyer and 2% for the seller, on the cadastral value (valor real) set by the Dirección Nacional de Catastro; notary fees of about 3%; and an agent's fee of about 3%. On the median home on this page (€107,436) that is €5,372 to €8,595. General information, not tax advice.
 
 #### Which region is cheapest in Uruguay?
 
@@ -153,25 +155,25 @@ Among regions with at least 3 homes on RealHunt, Colonia has the lowest median p
 
 ### More searches in Uruguay
 
-By budget [Under €60,000 3](https://realhunt.co/homes/uruguay/under-60000) [Under €80,000 7](https://realhunt.co/homes/uruguay/under-80000) [Under €100,000 8](https://realhunt.co/homes/uruguay/under-100000) [Under €150,000 9](https://realhunt.co/homes/uruguay/under-150000) [Under €200,000 15](https://realhunt.co/homes/uruguay/under-200000)
+By budget [Under €60,000 3](https://realhunt.co/homes/uruguay/under-60000) [Under €80,000 7](https://realhunt.co/homes/uruguay/under-80000) [Under €100,000 8](https://realhunt.co/homes/uruguay/under-100000) [Under €150,000 10](https://realhunt.co/homes/uruguay/under-150000) [Under €200,000 16](https://realhunt.co/homes/uruguay/under-200000)
 
-By setting [By the sea 8](https://realhunt.co/homes/uruguay/by-the-sea) [Village houses 4](https://realhunt.co/homes/uruguay/village-houses) [In town 3](https://realhunt.co/homes/uruguay/in-town)
+By setting [By the sea 8](https://realhunt.co/homes/uruguay/by-the-sea) [Village houses 4](https://realhunt.co/homes/uruguay/village-houses) [In town 4](https://realhunt.co/homes/uruguay/in-town)
 
-By bedrooms [3 bedrooms 6](https://realhunt.co/homes/uruguay/3-bedroom)
+By bedrooms [3 bedrooms 7](https://realhunt.co/homes/uruguay/3-bedroom)
 
 By region [Canelones 3](https://realhunt.co/homes/uruguay/canelones) [Colonia 3](https://realhunt.co/homes/uruguay/colonia) [Rocha 3](https://realhunt.co/homes/uruguay/rocha)
 
-By feature [With a garden 9](https://realhunt.co/cheap-houses/with-garden-in-uruguay) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-uruguay) [With a terrace 7](https://realhunt.co/cheap-houses/with-a-terrace-in-uruguay) [With land 3](https://realhunt.co/cheap-houses/with-land-in-uruguay) [With a fireplace 6](https://realhunt.co/cheap-houses/with-fireplace-in-uruguay) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-uruguay) [Near an airport 6](https://realhunt.co/cheap-houses/near-an-airport-in-uruguay) [Score 90+ 6](https://realhunt.co/cheap-houses/score-90-plus-in-uruguay) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-uruguay) [Quiet location 3](https://realhunt.co/cheap-houses/quiet-location-in-uruguay) [Over 120 m² 10](https://realhunt.co/cheap-houses/over-120-sqm-in-uruguay)
+By feature [With a garden 10](https://realhunt.co/cheap-houses/with-garden-in-uruguay) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-uruguay) [With a terrace 8](https://realhunt.co/cheap-houses/with-a-terrace-in-uruguay) [With land 3](https://realhunt.co/cheap-houses/with-land-in-uruguay) [With a fireplace 6](https://realhunt.co/cheap-houses/with-fireplace-in-uruguay) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-uruguay) [Near an airport 7](https://realhunt.co/cheap-houses/near-an-airport-in-uruguay) [Score 90+ 6](https://realhunt.co/cheap-houses/score-90-plus-in-uruguay) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-uruguay) [Quiet location 3](https://realhunt.co/cheap-houses/quiet-location-in-uruguay) [Over 120 m² 11](https://realhunt.co/cheap-houses/over-120-sqm-in-uruguay)
 
 Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-uruguay)
 
-Neighbouring countries [Argentina 6](https://realhunt.co/homes/argentina) [Brazil 20](https://realhunt.co/homes/brazil)
+Neighbouring countries [Argentina 7](https://realhunt.co/homes/argentina) [Brazil 28](https://realhunt.co/homes/brazil)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 163](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 55](https://realhunt.co/homes/south-africa) [Japan 48](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Finland 9](https://realhunt.co/homes/finland) [Romania 8](https://realhunt.co/homes/romania) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [United States 379](https://realhunt.co/homes/united-states) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 114](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [South Africa 54](https://realhunt.co/homes/south-africa) [Thailand 53](https://realhunt.co/homes/thailand) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 15 of these 15 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 15 of these 16 homes were checked against the original listing in the last 30 days.
 
-These listings come from infocasas.com.uy (9), green-acres.fr (4), green-acres.es (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from infocasas.com.uy (9), green-acres.fr (5), green-acres.es (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Uruguay](https://realhunt.co/alerts?country=Uruguay)[Filter and sort these homes](https://realhunt.co/?country=Uruguay#filters)[See these homes on the map](https://realhunt.co/map?country=Uruguay)
 

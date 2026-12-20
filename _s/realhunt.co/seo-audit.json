@@ -1,11 +1,11 @@
 {
  "summary": {
-  "pages": 9802,
-  "indexable": 8923,
+  "pages": 11238,
+  "indexable": 10359,
   "noindex": 879,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
-  "title_over_60": 16,
+  "title_over_60": 18,
   "desc_over_155": 0,
   "desc_under_120": 2,
   "desc_out_of_range": 2,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 8904,
+  "pages_with_hreflang": 10340,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 8263,
-  "redirects": 3570,
-  "moved_stubs": 625
+  "with_lastmod": 9699,
+  "redirects": 3826,
+  "moved_stubs": 613
  },
  "failures": [],
  "groups": {
@@ -130,17 +130,17 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 3930,
+   "median_words": 4223,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 585,
-   "indexable": 585,
+   "pages": 640,
+   "indexable": 640,
    "noindex": 0,
-   "median_words": 1955,
-   "title_over_60": 2,
+   "median_words": 2117,
+   "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -199,10 +199,10 @@
    "inlinks_under_3": 0
   },
   "/deal/*": {
-   "pages": 2229,
-   "indexable": 2229,
+   "pages": 2737,
+   "indexable": 2737,
    "noindex": 0,
-   "median_words": 1581,
+   "median_words": 1602,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,17 +355,17 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4775,
+   "median_words": 5151,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 585,
-   "indexable": 585,
+   "pages": 640,
+   "indexable": 640,
    "noindex": 0,
-   "median_words": 2267,
-   "title_over_60": 1,
+   "median_words": 2424,
+   "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -424,10 +424,10 @@
    "inlinks_under_3": 0
   },
   "/es/deal/*": {
-   "pages": 2229,
-   "indexable": 2229,
+   "pages": 2737,
+   "indexable": 2737,
    "noindex": 0,
-   "median_words": 1539,
+   "median_words": 1571,
    "title_over_60": 4,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -508,16 +508,16 @@
    "pages": 56,
    "indexable": 43,
    "noindex": 13,
-   "median_words": 2513,
+   "median_words": 2745,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 781,
-   "indexable": 781,
+   "pages": 936,
+   "indexable": 936,
    "noindex": 0,
-   "median_words": 1826,
+   "median_words": 1853,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1416,
+   "median_words": 1494,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -571,7 +571,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 971,
+   "median_words": 972,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -589,7 +589,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1827,
+   "median_words": 2153,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -625,7 +625,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 745,
+   "median_words": 746,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -634,7 +634,7 @@
    "pages": 19,
    "indexable": 19,
    "noindex": 0,
-   "median_words": 1762,
+   "median_words": 1928,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -652,7 +652,7 @@
    "pages": 53,
    "indexable": 48,
    "noindex": 5,
-   "median_words": 687,
+   "median_words": 753,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -814,16 +814,16 @@
    "pages": 56,
    "indexable": 43,
    "noindex": 13,
-   "median_words": 2217,
+   "median_words": 2445,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 781,
-   "indexable": 781,
+   "pages": 936,
+   "indexable": 936,
    "noindex": 0,
-   "median_words": 1622,
+   "median_words": 1640,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -913,7 +913,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1242,
+   "median_words": 1319,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -940,7 +940,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 876,
+   "median_words": 878,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -958,7 +958,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1504,
+   "median_words": 1758,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -994,7 +994,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 658,
+   "median_words": 660,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1003,7 +1003,7 @@
    "pages": 20,
    "indexable": 20,
    "noindex": 0,
-   "median_words": 1452,
+   "median_words": 1615,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1021,7 +1021,7 @@
    "pages": 54,
    "indexable": 49,
    "noindex": 5,
-   "median_words": 577,
+   "median_words": 641,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,8 +1160,8 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 8921,
-   "RealEstateListing: availability left out (advert not confirmed)": 878,
+   "pages with JSON-LD changed": 10357,
+   "RealEstateListing: availability left out (advert not confirmed)": 886,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1197,6 +1197,7 @@
    "/blog/stone-and-village-houses-southern-europe-2026",
    "/cheap-houses/most-space-for-the-money-in-south-africa",
    "/cheap-houses/unusual-buildings-in-denmark",
+   "/cheap-houses/unusual-buildings-in-united-states",
    "/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
    "/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k",
    "/es/blog/best-home-deals-this-week-2026-w45",
@@ -1206,6 +1207,7 @@
    "/es/blog/move-in-ready-houses-usa-canada-december-2026",
    "/es/blog/stone-and-village-houses-southern-europe-2026",
    "/es/cheap-houses/unusual-buildings-in-denmark",
+   "/es/cheap-houses/unusual-buildings-in-united-states",
    "/es/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
    "/es/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k",
    "/es/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-100k",
@@ -1213,35 +1215,35 @@
   ]
  },
  "spanish": {
-  "twins": 2058,
+  "twins": 2268,
   "groups": {
    "homes": {
-    "pages": 2229,
-    "twins": 2229,
+    "pages": 2737,
+    "twins": 2737,
     "words": 0,
     "english": 0,
-    "by_hand": 2229,
+    "by_hand": 2737,
     "spanish_pct": 0
    },
    "places": {
-    "pages": 1412,
-    "twins": 1412,
-    "words": 1283671,
+    "pages": 1622,
+    "twins": 1622,
+    "words": 1577147,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3763,
+    "words": 3816,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.81
+    "spanish_pct": 86.01
    },
    "content": {
     "pages": 688,
     "twins": 686,
-    "words": 573903,
+    "words": 573640,
     "english": 88,
     "by_hand": 46,
     "spanish_pct": 99.98
@@ -1249,7 +1251,7 @@
    "top": {
     "pages": 434,
     "twins": 0,
-    "words": 40940,
+    "words": 40935,
     "english": 4650,
     "spanish_pct": 88.64
    }
@@ -1257,19 +1259,19 @@
  },
  "tech": {
   "summary": {
-   "checked": 9802,
-   "indexable": 8923,
+   "checked": 11238,
+   "indexable": 10359,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 340,
-   "click_handler_instead_of_link": 2748,
+   "click_handler_instead_of_link": 3138,
+   "year_in_title": 3,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 22,
-   "year_in_title": 2,
+   "keyword_stuffing": 20,
    "html_over_300kb": 2,
-   "near_identical_pages": 656,
-   "fixed_here": 14,
-   "links_pointed_past_a_redirect": 14
+   "near_identical_pages": 642,
+   "fixed_here": 12,
+   "links_pointed_past_a_redirect": 12
   },
   "failures": [],
   "lists": {
@@ -1278,8 +1280,10 @@
     "/cheap-houses/apartments-under-100000-in-spain: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 11 by the sea\" onclick=\"var m=this.closest('[data-ls]');",
     "/cheap-houses/apartments-under-50000-in-italy: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 4 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/best-rated: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 3 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
+    "/cheap-houses/best-rated-in-brazil: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-brazil.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
     "/cheap-houses/best-rated-in-canada: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 4 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/best-rated-in-denmark: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-denmark.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compar",
+    "/cheap-houses/best-rated-in-ecuador: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-ecuador.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compar",
     "/cheap-houses/best-rated-in-germany: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-germany.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compar",
     "/cheap-houses/best-rated-in-greece: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-greece.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
     "/cheap-houses/best-rated-in-italy: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-italy.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare ",
@@ -1288,18 +1292,18 @@
     "/cheap-houses/best-rated-in-panama: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-panama.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
     "/cheap-houses/best-rated-in-poland: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-poland.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
     "/cheap-houses/best-rated-in-portugal: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-portugal.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compa",
+    "/cheap-houses/best-rated-in-romania: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-romania.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compar",
     "/cheap-houses/best-rated-in-slovenia: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-slovenia.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compa",
     "/cheap-houses/best-rated-in-south-africa: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-south-africa.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#c",
     "/cheap-houses/best-rated-in-spain: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-spain.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare ",
     "/cheap-houses/best-rated-in-sweden: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-sweden.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compare",
+    "/cheap-houses/best-rated-in-thailand: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-thailand.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#compa",
     "/cheap-houses/best-rated-in-tunisia: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 5 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/best-rated-in-united-kingdom: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-united-kingdom.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('",
     "/cheap-houses/best-rated-in-united-states: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-best-rated-in-united-states.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('#",
     "/cheap-houses/best-rated-in-uruguay: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 5 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/by-the-sea: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/by-the-sea-under-100000-in-canada: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-100000-in-canada.csv\" onclick=\"var t=this.closest('[data-ls]').querySelec",
-    "/cheap-houses/by-the-sea-under-100000-in-greece: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-100000-in-greece.csv\" onclick=\"var t=this.closest('[data-ls]').querySelec",
-    "/cheap-houses/by-the-sea-under-100000-in-italy: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-by-the-sea-under-100000-in-italy.csv\" onclick=\"var t=this.closest('[data-ls]').querySelect",
     "/cheap-houses/by-the-sea-under-100000-in-spain: <button type=\"button\" class=\"ls-btn ls-allbtn\" onclick=\"var m=this.closest('[data-ls]');m.setAttribute('data-ls-all','');this.remove()\">",
     "/cheap-houses/cabins-and-cottages: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 15 by the sea\" onclick=\"var m=this.closest('[data-ls]');",
     "/cheap-houses/cabins-and-cottages-in-denmark: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-denmark.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector",
@@ -1312,19 +1316,23 @@
     "/cheap-houses/cabins-and-cottages-in-sweden: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 3 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/cabins-and-cottages-in-switzerland: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-switzerland.csv\" onclick=\"var t=this.closest('[data-ls]').querySele",
     "/cheap-houses/cabins-and-cottages-in-united-kingdom: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-united-kingdom.csv\" onclick=\"var t=this.closest('[data-ls]').queryS",
-    "/cheap-houses/cabins-and-cottages-in-united-states: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-united-states.csv\" onclick=\"var t=this.closest('[data-ls]').querySe",
-    "/cheap-houses/cabins-and-cottages-in-uruguay: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-uruguay.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector",
-    "... 2708 more"
+    "... 3098 more"
+   ],
+   "year_in_title": [
+    "/cheap-houses/new-this-month: Cheap houses added in the last 30 days (2094, from €15,065)",
+    "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
+    "/tools/portugal-imt: Portugal IMT calculator 2026: property transfer tax"
    ],
    "no_text_without_javascript": [
     "/ecobeachcity (39 words)"
    ],
    "keyword_stuffing": [
     "/es/homes/denmark/page/6: \"copenhague apartamento\" 27 times, 11% of the words",
-    "/es/homes/france/page/7: \"dormitorios con jardín\" 15 times, 11% of the words",
-    "/es/homes/greece/page/3: \"dormitorios con jardín\" 11 times, 9% of the words",
-    "/es/homes/poland/page/2: \"cuatro estancias\" 13 times, 6% of the words",
-    "/es/regions: \"todas las viviendas\" 26 times, 29% of the words",
+    "/es/homes/france/page/10: \"dormitorios con jardín\" 10 times, 7% of the words",
+    "/es/homes/france/page/6: \"dormitorios con jardín\" 10 times, 7% of the words",
+    "/es/homes/france/page/9: \"dormitorios con jardín\" 10 times, 6% of the words",
+    "/es/homes/greece/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
+    "/es/regions: \"todas las viviendas\" 28 times, 29% of the words",
     "/es/research/property-portals: \"green acres\" 51 times, 7% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 21 times, 9% of the words",
     "/homes/denmark/page/12: \"bedroom house\" 23 times, 12% of the words",
@@ -1332,57 +1340,44 @@
     "/homes/denmark/page/15: \"bedroom house\" 24 times, 13% of the words",
     "/homes/denmark/page/16: \"bedroom house\" 24 times, 13% of the words",
     "/homes/denmark/page/4: \"bedroom house\" 14 times, 7% of the words",
-    "/homes/france/page/2: \"house with garden\" 10 times, 8% of the words",
-    "/homes/france/page/3: \"house with garden\" 10 times, 8% of the words",
-    "/homes/france/page/4: \"house with garden\" 11 times, 9% of the words",
-    "/homes/france/page/7: \"house with garden\" 15 times, 12% of the words",
-    "/homes/france/page/9: \"bedroom house\" 12 times, 7% of the words",
-    "/homes/greece/page/2: \"house with garden\" 11 times, 9% of the words",
-    "/homes/poland/page/2: \"four room flat\" 12 times, 9% of the words",
+    "/homes/france/page/10: \"house with garden\" 10 times, 7% of the words",
+    "/homes/france/page/11: \"house with garden\" 10 times, 8% of the words",
+    "/homes/france/page/6: \"house with garden\" 11 times, 8% of the words",
     "/homes/spain/page/2: \"bedroom house\" 14 times, 8% of the words",
+    "/regions: \"every home\" 28 times, 22% of the words",
     "/research/property-portals: \"green acres\" 51 times, 7% of the words",
     "/tools/residency-by-buying-a-home: \"home gives\" 19 times, 6% of the words"
    ],
-   "year_in_title": [
-    "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
-    "/tools/portugal-imt: Portugal IMT calculator 2026: property transfer tax"
-   ],
    "html_over_300kb": [
-    "/sitemap/homes (331 KB)",
-    "/es/sitemap/homes (357 KB)"
+    "/sitemap/homes (408 KB)",
+    "/es/sitemap/homes (441 KB)"
    ],
    "near_identical_pages": [
-    "/can-i-buy/british-in-canada ~ /can-i-buy/dutch-in-canada (95%)",
-    "/can-i-buy/british-in-canada ~ /can-i-buy/french-in-canada (95%)",
-    "/can-i-buy/british-in-canada ~ /can-i-buy/irish-in-canada (95%)",
-    "/can-i-buy/british-in-canada ~ /can-i-buy/swedish-in-canada (92%)",
-    "/can-i-buy/british-in-greece ~ /can-i-buy/canadian-in-greece (92%)",
-    "/can-i-buy/british-in-south-africa ~ /can-i-buy/french-in-south-africa (92%)",
+    "/can-i-buy/british-in-canada ~ /can-i-buy/dutch-in-canada (94%)",
+    "/can-i-buy/british-in-canada ~ /can-i-buy/french-in-canada (94%)",
+    "/can-i-buy/british-in-canada ~ /can-i-buy/irish-in-canada (94%)",
     "/can-i-buy/british-in-sweden ~ /can-i-buy/canadian-in-sweden (92%)",
-    "/can-i-buy/british-in-switzerland ~ /can-i-buy/canadian-in-switzerland (94%)",
     "/can-i-buy/british-in-united-states ~ /can-i-buy/dutch-in-united-states (92%)",
     "/can-i-buy/british-in-united-states ~ /can-i-buy/french-in-united-states (95%)",
-    "/can-i-buy/british-in-united-states ~ /can-i-buy/german-in-united-states (92%)",
     "/can-i-buy/british-in-united-states ~ /can-i-buy/irish-in-united-states (95%)",
     "/can-i-buy/canadian-in-dominican-republic ~ /can-i-buy/danish-in-dominican-republic (92%)",
     "/can-i-buy/canadian-in-dominican-republic ~ /can-i-buy/dutch-in-dominican-republic (92%)",
     "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/danish-in-united-kingdom (94%)",
     "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/dutch-in-united-kingdom (95%)",
-    "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/french-in-united-kingdom (95%)",
-    "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/german-in-united-kingdom (94%)",
+    "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/french-in-united-kingdom (94%)",
+    "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/german-in-united-kingdom (92%)",
     "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/norwegian-in-united-kingdom (94%)",
-    "/can-i-buy/canadian-in-united-kingdom ~ /can-i-buy/swedish-in-united-kingdom (94%)",
     "/can-i-buy/canadian-in-united-states ~ /can-i-buy/french-in-united-states (92%)",
     "/can-i-buy/canadian-in-united-states ~ /can-i-buy/irish-in-united-states (92%)",
     "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/dutch-in-bulgaria (92%)",
-    "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/french-in-bulgaria (97%)",
+    "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/french-in-bulgaria (98%)",
     "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/german-in-bulgaria (95%)",
     "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/irish-in-bulgaria (95%)",
-    "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/swedish-in-bulgaria (94%)",
+    "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/italian-in-bulgaria (92%)",
+    "/can-i-buy/danish-in-bulgaria ~ /can-i-buy/swedish-in-bulgaria (92%)",
     "/can-i-buy/danish-in-canada ~ /can-i-buy/dutch-in-canada (94%)",
     "/can-i-buy/danish-in-canada ~ /can-i-buy/french-in-canada (95%)",
     "/can-i-buy/danish-in-canada ~ /can-i-buy/irish-in-canada (95%)",
-    "/can-i-buy/danish-in-canada ~ /can-i-buy/swedish-in-canada (92%)",
     "/can-i-buy/danish-in-cyprus ~ /can-i-buy/dutch-in-cyprus (97%)",
     "/can-i-buy/danish-in-cyprus ~ /can-i-buy/french-in-cyprus (100%)",
     "/can-i-buy/danish-in-cyprus ~ /can-i-buy/german-in-cyprus (97%)",
@@ -1390,16 +1385,22 @@
     "/can-i-buy/danish-in-cyprus ~ /can-i-buy/italian-in-cyprus (92%)",
     "/can-i-buy/danish-in-cyprus ~ /can-i-buy/swedish-in-cyprus (95%)",
     "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/dutch-in-dominican-republic (97%)",
-    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/french-in-dominican-republic (94%)",
-    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (95%)",
-    "... 616 more"
+    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/french-in-dominican-republic (92%)",
+    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/german-in-dominican-republic (94%)",
+    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/irish-in-dominican-republic (95%)",
+    "/can-i-buy/danish-in-dominican-republic ~ /can-i-buy/italian-in-dominican-republic (92%)",
+    "/can-i-buy/danish-in-estonia ~ /can-i-buy/dutch-in-estonia (95%)",
+    "/can-i-buy/danish-in-estonia ~ /can-i-buy/french-in-estonia (98%)",
+    "/can-i-buy/danish-in-estonia ~ /can-i-buy/german-in-estonia (97%)",
+    "/can-i-buy/danish-in-estonia ~ /can-i-buy/irish-in-estonia (95%)",
+    "... 602 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 198,
-   "2": 6361,
-   "3": 2362
+   "2": 7033,
+   "3": 3126
   },
   "noindex": {
    "set by its template": 429,
@@ -1436,8 +1437,8 @@
     },
     "deal": {
      "path": "/deal/DZ-9LczExWp",
-     "html_kb": 14.1,
-     "html_raw_kb": 45.8,
+     "html_kb": 14.2,
+     "html_raw_kb": 46.2,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1450,8 +1451,8 @@
     },
     "country": {
      "path": "/homes/spain",
-     "html_kb": 28,
-     "html_raw_kb": 134.8,
+     "html_kb": 28.4,
+     "html_raw_kb": 135.9,
      "jsonld_kb": 8.1,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1464,16 +1465,16 @@
     },
     "band": {
      "path": "/homes/bulgaria/under-80000",
-     "html_kb": 19.6,
-     "html_raw_kb": 85,
-     "jsonld_kb": 4.9,
+     "html_kb": 23,
+     "html_raw_kb": 110,
+     "jsonld_kb": 7.1,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
      "route_js_kb": 406,
      "requests_in_html": 17,
      "high_priority_images": 1,
      "eager_images": 3,
-     "lazy_images": 10,
+     "lazy_images": 22,
      "problems": []
     },
     "map": {
@@ -1495,19 +1496,19 @@
     "other": {
      "limit_kb": 100,
      "pages": 2497,
-     "over": 12,
+     "over": 16,
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 366.5
+       "kb": 451.9
       },
       {
        "path": "/sitemap/homes",
-       "kb": 338.8
+       "kb": 417.4
       },
       {
        "path": "/es/research/country-facts",
-       "kb": 137.1
+       "kb": 136.9
       },
       {
        "path": "/es/rentals/copenhagen",
@@ -1521,82 +1522,82 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 3473,
-     "over": 838,
+     "pages": 3881,
+     "over": 1008,
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 167.8
+       "kb": 177.5
       },
       {
        "path": "/cheap-houses",
-       "kb": 161.7
+       "kb": 170.8
       },
       {
        "path": "/es/homes/denmark",
        "kb": 157.3
       },
       {
-       "path": "/homes/denmark",
-       "kb": 151.7
+       "path": "/es/homes/united-states/illinois/under-300000",
+       "kb": 153.5
       },
       {
        "path": "/es/homes/france",
-       "kb": 151.1
+       "kb": 152.8
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 602,
+     "over": 927,
      "biggest": [
       {
-       "path": "/ru/homes/denmark",
-       "kb": 132.9
+       "path": "/ru/homes/france",
+       "kb": 132.8
       },
       {
-       "path": "/ru/homes/france",
-       "kb": 132.1
+       "path": "/ru/homes/denmark",
+       "kb": 132.7
+      },
+      {
+       "path": "/ru/homes/united-states",
+       "kb": 128.1
+      },
+      {
+       "path": "/ru/homes/canada",
+       "kb": 127.5
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 126.3
-      },
-      {
-       "path": "/ru/homes/greece",
-       "kb": 125.1
-      },
-      {
-       "path": "/ru/cheap-houses/under-100000-dollars-in-france",
-       "kb": 124.5
+       "kb": 127.3
       }
      ]
     },
     "deal": {
      "limit_kb": 120,
-     "pages": 4458,
+     "pages": 5474,
      "over": 0,
      "biggest": [
       {
+       "path": "/es/deal/us-alpena-mi-cedar-ceiling-house-across-from-lake-huron-250k",
+       "kb": 57.7
+      },
+      {
        "path": "/es/deal/us-aventura-2750-2404-259k",
-       "kb": 56.5
+       "kb": 56.9
       },
       {
-       "path": "/es/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-33-4195k",
-       "kb": 56.2
-      },
-      {
-       "path": "/es/deal/dk-nakskov-renovated-house-garden-93k",
-       "kb": 56.2
+       "path": "/deal/us-alpena-mi-cedar-ceiling-house-across-from-lake-huron-250k",
+       "kb": 56.8
       },
       {
        "path": "/es/deal/us-aventura-18041-1201-260k",
-       "kb": 56.2
+       "kb": 56.6
       },
       {
-       "path": "/deal/dk-copenhagen-frederiksberg-radmand-steins-alle-33-4195k",
-       "kb": 56
+       "path": "/es/deal/us-aventura-18011-1904-350k",
+       "kb": 56.5
       }
      ]
     }
@@ -1606,21 +1607,21 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 681,
-  "sitemap-prices.xml": 144,
-  "sitemap-cheap-houses.xml": 586,
+  "sitemap-countries.xml": 826,
+  "sitemap-prices.xml": 154,
+  "sitemap-cheap-houses.xml": 641,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 53,
   "sitemap-can-i-buy.xml": 297,
   "sitemap-compare.xml": 211,
-  "sitemap-homes-argentina.xml": 6,
+  "sitemap-homes-argentina.xml": 7,
   "sitemap-homes-austria.xml": 3,
-  "sitemap-homes-belgium.xml": 3,
+  "sitemap-homes-belgium.xml": 4,
   "sitemap-homes-bolivia.xml": 20,
-  "sitemap-homes-brazil.xml": 20,
-  "sitemap-homes-bulgaria.xml": 13,
-  "sitemap-homes-canada.xml": 47,
+  "sitemap-homes-brazil.xml": 28,
+  "sitemap-homes-bulgaria.xml": 25,
+  "sitemap-homes-canada.xml": 74,
   "sitemap-homes-cape-verde.xml": 2,
   "sitemap-homes-chile.xml": 7,
   "sitemap-homes-colombia.xml": 9,
@@ -1630,19 +1631,19 @@
   "sitemap-homes-czech-republic.xml": 3,
   "sitemap-homes-denmark.xml": 485,
   "sitemap-homes-dominican-republic.xml": 6,
-  "sitemap-homes-ecuador.xml": 9,
+  "sitemap-homes-ecuador.xml": 18,
   "sitemap-homes-egypt.xml": 2,
   "sitemap-homes-estonia.xml": 17,
   "sitemap-homes-finland.xml": 18,
-  "sitemap-homes-france.xml": 328,
+  "sitemap-homes-france.xml": 410,
   "sitemap-homes-georgia.xml": 1,
-  "sitemap-homes-germany.xml": 20,
-  "sitemap-homes-greece.xml": 96,
+  "sitemap-homes-germany.xml": 21,
+  "sitemap-homes-greece.xml": 137,
   "sitemap-homes-guatemala.xml": 2,
   "sitemap-homes-hungary.xml": 1,
   "sitemap-homes-indonesia.xml": 1,
   "sitemap-homes-ireland.xml": 4,
-  "sitemap-homes-italy.xml": 117,
+  "sitemap-homes-italy.xml": 125,
   "sitemap-homes-japan.xml": 52,
   "sitemap-homes-latvia.xml": 9,
   "sitemap-homes-mauritius.xml": 2,
@@ -1652,43 +1653,43 @@
   "sitemap-homes-netherlands.xml": 18,
   "sitemap-homes-nicaragua.xml": 3,
   "sitemap-homes-norway.xml": 1,
-  "sitemap-homes-panama.xml": 17,
+  "sitemap-homes-panama.xml": 32,
   "sitemap-homes-paraguay.xml": 3,
-  "sitemap-homes-peru.xml": 1,
-  "sitemap-homes-poland.xml": 63,
-  "sitemap-homes-portugal.xml": 48,
-  "sitemap-homes-romania.xml": 9,
+  "sitemap-homes-peru.xml": 2,
+  "sitemap-homes-poland.xml": 75,
+  "sitemap-homes-portugal.xml": 50,
+  "sitemap-homes-romania.xml": 15,
   "sitemap-homes-senegal.xml": 11,
   "sitemap-homes-serbia.xml": 8,
-  "sitemap-homes-slovenia.xml": 14,
+  "sitemap-homes-slovenia.xml": 15,
   "sitemap-homes-south-africa.xml": 61,
-  "sitemap-homes-spain.xml": 177,
+  "sitemap-homes-spain.xml": 200,
   "sitemap-homes-sweden.xml": 211,
   "sitemap-homes-switzerland.xml": 10,
-  "sitemap-homes-thailand.xml": 7,
-  "sitemap-homes-tunisia.xml": 13,
+  "sitemap-homes-thailand.xml": 55,
+  "sitemap-homes-tunisia.xml": 14,
   "sitemap-homes-turkey.xml": 4,
-  "sitemap-homes-united-kingdom.xml": 19,
-  "sitemap-homes-united-states.xml": 187,
-  "sitemap-homes-uruguay.xml": 15,
+  "sitemap-homes-united-kingdom.xml": 20,
+  "sitemap-homes-united-states.xml": 394,
+  "sitemap-homes-uruguay.xml": 16,
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 115,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 681,
-  "sitemap-es-prices.xml": 144,
-  "sitemap-es-cheap-houses.xml": 586,
+  "sitemap-es-countries.xml": 826,
+  "sitemap-es-prices.xml": 154,
+  "sitemap-es-cheap-houses.xml": 641,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 51,
   "sitemap-es-can-i-buy.xml": 297,
   "sitemap-es-compare.xml": 211,
-  "sitemap-es-homes-argentina.xml": 6,
+  "sitemap-es-homes-argentina.xml": 7,
   "sitemap-es-homes-austria.xml": 3,
-  "sitemap-es-homes-belgium.xml": 3,
+  "sitemap-es-homes-belgium.xml": 4,
   "sitemap-es-homes-bolivia.xml": 20,
-  "sitemap-es-homes-brazil.xml": 20,
-  "sitemap-es-homes-bulgaria.xml": 13,
-  "sitemap-es-homes-canada.xml": 47,
+  "sitemap-es-homes-brazil.xml": 28,
+  "sitemap-es-homes-bulgaria.xml": 25,
+  "sitemap-es-homes-canada.xml": 74,
   "sitemap-es-homes-cape-verde.xml": 2,
   "sitemap-es-homes-chile.xml": 7,
   "sitemap-es-homes-colombia.xml": 9,
@@ -1698,19 +1699,19 @@
   "sitemap-es-homes-czech-republic.xml": 3,
   "sitemap-es-homes-denmark.xml": 485,
   "sitemap-es-homes-dominican-republic.xml": 6,
-  "sitemap-es-homes-ecuador.xml": 9,
+  "sitemap-es-homes-ecuador.xml": 18,
   "sitemap-es-homes-egypt.xml": 2,
   "sitemap-es-homes-estonia.xml": 17,
   "sitemap-es-homes-finland.xml": 18,
-  "sitemap-es-homes-france.xml": 328,
+  "sitemap-es-homes-france.xml": 410,
   "sitemap-es-homes-georgia.xml": 1,
-  "sitemap-es-homes-germany.xml": 20,
-  "sitemap-es-homes-greece.xml": 96,
+  "sitemap-es-homes-germany.xml": 21,
+  "sitemap-es-homes-greece.xml": 137,
   "sitemap-es-homes-guatemala.xml": 2,
   "sitemap-es-homes-hungary.xml": 1,
   "sitemap-es-homes-indonesia.xml": 1,
   "sitemap-es-homes-ireland.xml": 4,
-  "sitemap-es-homes-italy.xml": 117,
+  "sitemap-es-homes-italy.xml": 125,
   "sitemap-es-homes-japan.xml": 52,
   "sitemap-es-homes-latvia.xml": 9,
   "sitemap-es-homes-mauritius.xml": 2,
@@ -1720,38 +1721,38 @@
   "sitemap-es-homes-netherlands.xml": 18,
   "sitemap-es-homes-nicaragua.xml": 3,
   "sitemap-es-homes-norway.xml": 1,
-  "sitemap-es-homes-panama.xml": 17,
+  "sitemap-es-homes-panama.xml": 32,
   "sitemap-es-homes-paraguay.xml": 3,
-  "sitemap-es-homes-peru.xml": 1,
-  "sitemap-es-homes-poland.xml": 63,
-  "sitemap-es-homes-portugal.xml": 48,
-  "sitemap-es-homes-romania.xml": 9,
+  "sitemap-es-homes-peru.xml": 2,
+  "sitemap-es-homes-poland.xml": 75,
+  "sitemap-es-homes-portugal.xml": 50,
+  "sitemap-es-homes-romania.xml": 15,
   "sitemap-es-homes-senegal.xml": 11,
   "sitemap-es-homes-serbia.xml": 8,
-  "sitemap-es-homes-slovenia.xml": 14,
+  "sitemap-es-homes-slovenia.xml": 15,
   "sitemap-es-homes-south-africa.xml": 61,
-  "sitemap-es-homes-spain.xml": 177,
+  "sitemap-es-homes-spain.xml": 200,
   "sitemap-es-homes-sweden.xml": 211,
   "sitemap-es-homes-switzerland.xml": 10,
-  "sitemap-es-homes-thailand.xml": 7,
-  "sitemap-es-homes-tunisia.xml": 13,
+  "sitemap-es-homes-thailand.xml": 55,
+  "sitemap-es-homes-tunisia.xml": 14,
   "sitemap-es-homes-turkey.xml": 4,
-  "sitemap-es-homes-united-kingdom.xml": 19,
-  "sitemap-es-homes-united-states.xml": 187,
-  "sitemap-es-homes-uruguay.xml": 15,
+  "sitemap-es-homes-united-kingdom.xml": 20,
+  "sitemap-es-homes-united-states.xml": 394,
+  "sitemap-es-homes-uruguay.xml": 16,
   "sitemap-es-more.xml": 109
  },
  "pack": {
   "bundles": 256,
   "in_bundles": {
-   "en": 2229,
-   "es": 2229
+   "en": 2737,
+   "es": 2737
   },
   "single_files": {
    "en": 0,
    "es": 0
   },
-  "in_sitemaps": 4458,
+  "in_sitemaps": 5474,
   "in_sitemaps_not_served": []
  }
 }

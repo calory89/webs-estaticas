@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 14 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 14 homes is €112,000 (€915 per m², from the 14 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 20 December 2026, RealHunt lists 15 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 15 homes is €105,000 (€787 per m², from the 15 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 14 |
-| Median asking price | €112,000 |
-| Median price per m² | €915 (14 homes with a known size) |
-| Median size | 144 m² |
+| Homes on RealHunt | 15 |
+| Median asking price | €105,000 |
+| Median price per m² | €787 (15 homes with a known size) |
+| Median size | 143 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
-| Median RealHunt score (70 to 98) | 89 |
+| Median RealHunt score (70 to 98) | 87 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
 | Date of these figures | 20 December 2026 |
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 14 homes, best score first
+## The 15 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -106,6 +106,14 @@ A weekend house of 206 m² on a 430 m² plot in Hotavlje near Gorenja Vas, with 
 
 https://realhunt.co/deal/si-hotavlje-house-112k-12e8
 
+### Old wine cottage with a vineyard and a wine cellar on a hilltop beside the Vinarium tower, Lendava
+
+€51,000 · Lendavske Gorice, Lendava · 78 m² · 1 bedrooms · RealHunt score 84 · added 2026-12-20
+
+An older wooden and rammed-earth wine cottage of 78 m² on a hilltop in the Lendava Hills (north-east Slovenia), with views over Lendava and the Pannonian Plain, a few steps from the Vinarium observation tower, on a 1,754 m² plot by a paved road. An entrance, a glazed terrace, a kitchen, a living room with a fine wooden ceiling, a bathroom and a storeroom, a proper wine cellar and a tool room below, and a small vineyard in front. Asking €51,000, about €654/m².
+
+https://realhunt.co/deal/si-lendava-house-51k-3awh
+
 ### Family house with a garden in Jagršče, near Cerkno
 
 €81,000 · Jagršče, Cerkno · 144 m² · RealHunt score 83 · added 2026-12-14
@@ -114,14 +122,6 @@ A 144 m² house on a 422 m² plot in Jagršče near Cerkno, with a kitchen, livi
 
 https://realhunt.co/deal/si-jagrsce-house-81k-p0zc
 
-### 101 m² home with a covered courtyard in Koritnica, near Tolmin
-
-€105,000 · Koritnica, Tolmin · 101 m² · RealHunt score 82 · added 2026-12-14
-
-A 101 m² home set up as a separate property in a duplex house in a quiet spot in Koritnica near Tolmin, with a covered courtyard and garden shed on a well-kept 187 m² plot. Photos show a yellow house under green mountains. Asking €105,000, about €1,040/m².
-
-https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo
-
 ### Restored Prekmurje farmhouse with antique furniture in Ivanjševci, Goričko
 
 €105,000 · Ivanjševci, Moravske Toplice (Goričko) · 78 m² · 1 bedrooms · RealHunt score 82 · added 2026-11-21
@@ -129,6 +129,14 @@ https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo
 A traditional Prekmurje house from about 1900 in the quiet village of Ivanjševci in the Goričko hills, close to the Hungarian border, carefully adapted in 2010 to 2012. The roof, floors and plaster are new, with new double windows made in the old style, made-to-measure doors and a fresh facade. About 78 m²: an entrance porch, a shower room with WC, a living room, a fitted kitchen with dining area and a bedroom, heated by wood stoves. A 75 m² old farm building and a field come with it, 1,814 m² in all. Both buildings have permits and the title is clear. Energy class F.
 
 https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
+
+### 101 m² home with a covered courtyard in Koritnica, near Tolmin
+
+€105,000 · Koritnica, Tolmin · 101 m² · RealHunt score 82 · added 2026-12-14
+
+A 101 m² home set up as a separate property in a duplex house in a quiet spot in Koritnica near Tolmin, with a covered courtyard and garden shed on a well-kept 187 m² plot. Photos show a yellow house under green mountains. Asking €105,000, about €1,040/m².
+
+https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo
 
 ### Modern semi-detached house with terrace in Ranče, Rače–Fram
 

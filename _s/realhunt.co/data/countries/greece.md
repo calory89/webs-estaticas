@@ -1,6 +1,6 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 96 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 96 homes is €145,000 (€1,400 per m², from the 95 homes with a known size); the cheapest costs €50,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 20 December 2026, RealHunt lists 137 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 137 homes is €120,000 (€1,222 per m², from the 136 homes with a known size); the cheapest costs €38,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/greece · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 96 |
-| Median asking price | €145,000 |
-| Median price per m² | €1,400 (95 homes with a known size) |
-| Median size | 100 m² |
-| Cheapest and most expensive | €50,000 · €230,000 |
+| Homes on RealHunt | 137 |
+| Median asking price | €120,000 |
+| Median price per m² | €1,222 (136 homes with a known size) |
+| Median size | 104 m² |
+| Cheapest and most expensive | €38,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 5.5–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Buyers from outside the EU and EFTA need a permit to buy in designated border areas (parts of northern Greece and eastern Aegean islands such as the Dodecanese and Rhodes). The government has announced a 15% transfer tax for non-EU buyers of homes from 1 January 2027, not yet final in September 2026. |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/greece
 
-## The 96 homes, best score first
+## The 137 homes, best score first
 
 ### House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia
 
@@ -112,6 +112,14 @@ This ground-floor maisonette is in good condition. It has 3 bedrooms, a living r
 
 https://realhunt.co/deal/gr-archanes-mountain-views-maisonette-fireplace-130k
 
+### Stone village house with a courtyard and an old bread oven 10 km from the sea in Mesa Apidi
+
+€45,000 · Mesa Apidi, Sitia, Crete · 118 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-20
+
+A stone house of 118 m² on a 133 m² plot in Mesa Apidi, near Sitia in East Crete, about 10 km from the sea. An open-plan living area with a kitchen, three rooms (one with a fireplace), a storeroom with an old WC, a 15 m² courtyard and an old bread oven outside. Good access and views over the village and mountains. Very cheap because it needs modernising throughout. Asking €45,000, about €381/m².
+
+https://realhunt.co/deal/gr-mesa-apidi-house-45k-geul
+
 ### Two-level 1955 house near the sea in Charakopio, Koroni
 
 €50,000 · Charakopio, Koroni · 170 m² · RealHunt score 91 · added 2026-12-06
@@ -127,6 +135,14 @@ https://realhunt.co/deal/gr-charakopio-house-50k-zgpe
 A charming 176 m² stone village house on a 330 m² plot in the small town of Krokees, Laconia, 25 minutes' drive from the beach, with 2 bedrooms, a veranda and a garden with lemon trees. It is structurally sound but would benefit from renovation. Photos show a white stone house under fruit trees and a fireplace. Asking €55,000, about €312/m².
 
 https://realhunt.co/deal/gr-krokees-house-55k-x8jw
+
+### Old mansion house with two entrances and mountain views in the centre of Agiasos
+
+€110,000 · Agiasos, Lesbos · 237 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-20
+
+A large traditional mansion house of about 237 m² in the centre of Agiasos, the mountain village on the slopes of Mount Olympus on Lesbos, in one of its most typical corners. Five rooms with three bedrooms and two bathrooms, an open-plan kitchen, a fireplace, wood heating, parquet floors, a cellar and a terrace and balcony with views from the top floor. It has two separate entrances, which makes it easy to use as one family house or with a guest part, and the agent describes it as in good condition with a carefully kept interior. Asking €110,000, about €464/m².
+
+https://realhunt.co/deal/gr-agiasos-house-110k-fjhs
 
 ### Whitewashed Cretan village house with a roof terrace and spiral stairs
 
@@ -159,6 +175,14 @@ https://realhunt.co/deal/gr-sinarades-wooden-features-terrace-views-house-150k
 Renovated traditional former olive oil mill with 154 m² of built area, 4 bedrooms and 2 bathrooms. The building is in good structural condition and has an open plan equipped kitchen, a fireplace, wood heating and a terrace. It sits on a 172 m² plot in the village of Kalamitsi Alexandrou, with shared parking next to the house. A central wall divides it into two independent homes, which can also be combined into one. Asking €160,000, about €1,039/m².
 
 https://realhunt.co/deal/gr-kalamitsi-alexandrou-renovated-olive-mill-terrace-160k
+
+### Two-level stone house with citrus trees, a roof terrace and a second garden 7 km from the sea
+
+€38,000 · Lapithos, Makry Gialos, Crete · 95 m² · 1 bedrooms · RealHunt score 90 · added 2026-12-20
+
+A stone house of about 95 m² on a 160 m² plot in Lapithos (Makry Gialos, South East Crete), 7 km from the sea. The lower level has a small kitchen with a fireplace, a bedroom, a storeroom and an old bread oven, with steps up to a roof terrace and an outdoor WC; the upper level has an open kitchen and living area with a fireplace, three rooms and a courtyard. A garden with lemon and orange trees and a separate garden of about 170 m² with a store. Services are connected; very cheap because it needs modernising. Asking €38,000, about €400/m².
+
+https://realhunt.co/deal/gr-lapithos-house-38k-f2rt
 
 ### Traditional two-storey house 3 km from the sea in Sfaka, Crete
 
@@ -216,6 +240,30 @@ This is a traditional stone house in Achladia, with a living area of about 95 m2
 
 https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
 
+### Two-storey village house with a fireplace and a mountain-view balcony in Katsidoni, Sitia
+
+€48,500 · Katsidoni, Sitia, Crete · 85 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-20
+
+A two-storey village house of about 85 m² on a 50 m² plot in Katsidoni, near Sitia in East Crete, 12 km from the sea. A kitchen and a living area with a fireplace downstairs, plus a room with its own entrance that could become a bathroom; an outside staircase up to two large rooms and a balcony with mountain views. Good access and all services connected; cheap because it needs modernising. Asking €48,500, about €571/m².
+
+https://realhunt.co/deal/gr-katsidoni-house-48k-4vzw
+
+### Village house with central heating and a 450 m² fruit garden 15 km from the sea near Sitia
+
+€55,000 · Agios Georgios, Sitia, Crete · 94 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-20
+
+A village house of 94 m² on a 450 m² plot in Agios Georgios, near Sitia in East Crete, 15 km from the sea. A hall, a kitchen and a living area; a bathroom and a bedroom with their own entrance; a second bedroom with a fireplace and its own entrance; a roof terrace and a storeroom. A front courtyard and a back garden full of lemon, mandarin, orange, pear, fig, walnut and loquat trees and a vine. Central heating and good access; it needs modernising. Asking €55,000, about €585/m².
+
+https://realhunt.co/deal/gr-agios-georgios-house-55k-vpx4
+
+### Village house with a courtyard, bread oven and sea views 9 km from the coast in Achladia
+
+€68,000 · Achladia, Sitia, Crete · 90 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-20
+
+A village house of about 90 m² on a 230 m² plot in Achladia, near Sitia in East Crete, with a living area, a kitchen, three bedrooms, an outdoor WC, two storerooms and an old bread oven. It has a courtyard, good access and all services connected, and looks over the village and the mountains to the sea. It needs modernising; the coast is about 9 km away. Asking €68,000, about €756/m².
+
+https://realhunt.co/deal/gr-achladia-house-68k-zhae
+
 ### Traditional stone maisonette with 4 bedrooms in Agros, North Corfu
 
 €73,000 · Agios Athanasios, Agros, Corfu · 160 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-14
@@ -223,6 +271,22 @@ https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
 A traditional stone maisonette of 160 m² in Agios Athanasios, Agros, in northern Corfu, on a 150 m² plot, with a living room, a kitchen, a bathroom and 4 bedrooms. Photos show a stone house in a village square, wooden ceilings, wooden floors and simply furnished bedrooms. Asking €73,000, about €456/m².
 
 https://realhunt.co/deal/gr-agios-athanasios-house-73k-0clx
+
+### Stone house with a mountain-view courtyard 10 km from Xerokampos beach in Adravasti
+
+€75,000 · Adravasti, Sitia, Crete · 110 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-20
+
+A traditional stone-built house of 110 m² in the village of Adravasti, near Sitia in East Crete, with three bedrooms, a bathroom, a kitchen and a living area. All services are connected and a balcony and courtyard look out over the mountains. It needs modernising. Xerokampos beach is about 10 km away, Vai beach 15 km and the town of Sitia 30 km. Asking €75,000, about €682/m².
+
+https://realhunt.co/deal/gr-adravasti-house-75k-og27
+
+### Two small houses with fireplaces, a shared courtyard and a roof terrace in Lithines
+
+€85,000 · Lithines, Makry Gialos, Crete · 139 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-20
+
+Two small houses of 139 m² in total on a plot of about 170 m² in Lithines (Makry Gialos, South East Crete), 10 km from the sea. The larger one has an open kitchen and living area with a fireplace, a bedroom and a shower room; the smaller one an open living and kitchen area with a fireplace, a bedroom and an outdoor shower room. A shared courtyard and a roof terrace with village and mountain views; services connected. Part of it needs renovating. Asking €85,000, about €612/m².
+
+https://realhunt.co/deal/gr-lithines-house-85k-2v54
 
 ### Traditional 3-bedroom two-storey house with sea views in Tourloti, Crete
 
@@ -240,6 +304,14 @@ This renovated two-level house in the village of Akoumia has two separate entran
 
 https://realhunt.co/deal/gr-akoumia-renovated-two-level-house-garden-105k
 
+### Two-floor house of two apartments with a pergola roof terrace and sea views in Stavrochori
+
+€105,000 · Stavrochori, Makry Gialos, Crete · 160 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-20
+
+A house on two floors in Stavrochori (Makry Gialos, South East Crete), each floor an apartment of about 80 m², with a living room, a kitchen, two bedrooms and two bathrooms in all. A courtyard, a balcony, solar water heating, air conditioning, a parking area and a roof terrace with a pergola reached by an outside staircase, with views of the sea and the mountains. Asking €105,000, about €656/m².
+
+https://realhunt.co/deal/gr-stavrochori-house-105k-esa9
+
 ### Move-in ready furnished house with terrace and fireplace in Komnina, Phthiotis, Central Greece
 
 €120,000 · Komnina, Phthiotis, Central Greece · 106 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-28
@@ -247,6 +319,14 @@ https://realhunt.co/deal/gr-akoumia-renovated-two-level-house-garden-105k
 Move-in ready detached house, built in 1987 and sold fully furnished with all electrical appliances. It has one bathroom, an open-plan living room and kitchen, built-in wardrobes and tiled floors. Outdoor and extra features include a terrace, a parking space, an 800 sq.m. plot, a 15 sq.m. external storage room and a fireplace. Oil heating and air conditioning are fitted. Kamena Vourla beach is about 10 km away, Thermopylae hot springs about 20 km, and Athens International Airport about 205 km. Asking €120,000, about €1,132/m².
 
 https://realhunt.co/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k
+
+### Stone house with a restored guest cottage and White Mountain views in Emprosneros
+
+€140,000 · Emprosneros, Apokoronas, Chania · 162 m² · 1 bedrooms · RealHunt score 89 · added 2026-12-20
+
+A stone property of about 162 m² on a 283 m² plot in the village of Emprosneros (Apokoronas, Chania), 4 km from Vrysses and 10 to 15 minutes from the beaches of Georgioupoli. A 50 m² part has been restored with care as a guest house in marble, cypress wood and traditional tiles: one room with a kitchen, a living and sleeping area and a shower room. Across the courtyard stand a two-storey stone house and an arched stone building to restore, with plans available for a main house with two bedrooms and a terrace looking at the White Mountains. Wood heating. Asking €140,000, about €864/m².
+
+https://realhunt.co/deal/gr-emprosneros-house-140k-02x7
 
 ### Four-bedroom village house with a sea-view roof terrace in Othos, Karpathos
 
@@ -263,6 +343,14 @@ https://realhunt.co/deal/gr-karpathos-othos-four-bed-sea-view-170k
 A detached stone house of 148 m2 in the village of Andriani, freshly renovated and set on a plot of about 500 m2. The photos show new timber floors, new wooden windows and doors, a fitted white kitchen and modern tiled bathrooms. Downstairs is a large living and dining area with a bathroom, and upstairs two big bedrooms, two more bathrooms and a balcony with country views. Two entrances, one onto a paved courtyard and garden by the kitchen, the other onto private parking. The seaside village of Agios Andreas is 7 km away and Kalamata about 50 km. Agency fee is extra.
 
 https://realhunt.co/deal/gr-messinia-andriani-renovated-stone-house-180k
+
+### Village house with a basement and sea views from the roof 7 km from Ierapetra
+
+€55,000 · Episkopi, Ierapetra, Crete · 120 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-20
+
+A village house of about 120 m² with a basement in Episkopi, 7 km from Ierapetra and the sea in South East Crete. Seven rooms in all, with two bedrooms, a bathroom and a kitchen and living area; air conditioning for heating and cooling, all services connected and views of the sea and the village from the roof. It needs renovating. Asking €55,000, about €458/m².
+
+https://realhunt.co/deal/gr-episkopi-house-55k-d3ca
 
 ### Traditional corner house in Agiasos, Lesbos' mountain village
 
@@ -288,6 +376,14 @@ A renovated two-storey stone house in the Profitis Ilias quarter of Marathokampo
 
 https://realhunt.co/deal/gr-samos-marathokampos-80k-19741965
 
+### Traditional two-storey house on 2,200 m² with Taygetos views five minutes from Sparta
+
+€90,000 · Magoula, Sparti, Laconia · 160 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-20
+
+A traditional two-storey house of 160 m² on a 2,200 m² plot in Magoula, a quiet area five minutes from the town of Sparti, with open views towards Mount Taygetos. Downstairs a spacious living room and a large kitchen opening to the courtyard; a wooden staircase leads up to three bedrooms, a bathroom and a bright sitting area with large windows, and an outside staircase also reaches the first floor. A garden and a parking space, with all the shops of Sparti close by. Asking €90,000, about €562/m².
+
+https://realhunt.co/deal/gr-magoula-house-90k-vbzx
+
 ### Fairy-tale house with a gazebo and stone BBQ in the Pelion forest
 
 €95,000 · Chania, Pelion (near Portaria) · 68 m² · 2 bedrooms · RealHunt score 88 · added 2026-10-16
@@ -295,6 +391,14 @@ https://realhunt.co/deal/gr-samos-marathokampos-80k-19741965
 Surrounded by towering trees in the mountain village of Chania in Pelion, a 68 m² single-family house renovated in 2021 on a 213 m² corner plot: a wood-lined living room with a fireplace, a bedroom with its own fireplace, a modern kitchen, a bathroom and a small veranda, plus a 29 m² basement, two storerooms, a built-in stone BBQ and a large covered gazebo in a green garden. Sold with furniture and three inverter air conditioners. Asking €95,000, about €1,397/m².
 
 https://realhunt.co/deal/gr-pelion-fairytale-house-95k
+
+### Two-storey stone house with a covered veranda and a self-contained studio on Mount Taygetos
+
+€100,000 · Farida, Laconia · 180 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-20
+
+A two-storey stone house of 180 m² on a 457 m² plot in Farida, a quiet village on the slopes of Mount Taygetos in Laconia, with open views over the mountains and valleys. Upstairs a large, bright living room opening onto a covered veranda, a bedroom and a bathroom; a wooden staircase leads down to a hall, a traditional arched room, a country kitchen opening to the courtyard and a separate studio with its own small bathroom for guests. Sparta is the nearest town. Asking €100,000, about €556/m².
+
+https://realhunt.co/deal/gr-farida-house-100k-99mi
 
 ### Renovated 2-bedroom house with garden and views in Vrises, Crete
 
@@ -336,6 +440,22 @@ This is a traditional stone villa in Exo Apidi, Crete. The main villa has an ope
 
 https://realhunt.co/deal/gr-exo-apidi-stone-traditional-villa-studio-views-150k
 
+### Old manor-style stone house with a garden plot in Agia Anna, North Evia
+
+€150,000 · Agia Anna, Evia · 244 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-20
+
+An old manor-style stone house of 244 m² in total on a 597 m² plot inside the village of Agia Anna in North Evia. A bright semi-basement with doors and windows on two sides, and above it a raised ground floor with a central hall, a living room, three bedrooms and two small kitchens, all with high ceilings. The tiled roof has been repaired and the agent calls the building solid; the rest needs renovating, and the plot has room for a courtyard, a garden and a pool. Wood heating. Asking €150,000, about €615/m².
+
+https://realhunt.co/deal/gr-agia-anna-house-150k-s8g7
+
+### Traditional two-floor stone house with a big balcony and roof terrace 580 m from the sea in Sitia
+
+€150,000 · Sitia, Crete · 180 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-20
+
+A traditional stone house of 180 m² on a plot of about 200 m² in the town of Sitia (East Crete), about 580 m from the sea. The ground floor has four rooms, each with its own entrance, an outdoor WC, a storeroom and a garden; the upper floor has a living area, a kitchen, two bedrooms and a WC, with a very large balcony and a roof terrace looking over the town and mountains. All services are connected; it needs modernising. Asking €150,000, about €833/m².
+
+https://realhunt.co/deal/gr-sitia-house-150k-pwxk
+
 ### 4-bedroom furnished house with a garden near the sea in Schinos, Corinthia
 
 €160,000 · Schinos, Corinthia · 170 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-10
@@ -351,6 +471,30 @@ https://realhunt.co/deal/gr-schinos-furnished-house-garden-near-sea-160k
 Built in 2008 and renovated in 2010, this ground-floor home offers 110 m2 with 2 bedrooms, an open-plan kitchen and living room, a bathroom and a WC. The garden, a terrace and 30 sq m of balconies, along with sea views, add outdoor space. The 500 sq m plot includes a fireplace, air conditioning and a 15 sq m storage unit. The sea is 1000 metres away and the town centre 1500 metres away. The building has an A+ energy rating. Asking €178,000, about €1,618/m².
 
 https://realhunt.co/deal/gr-eretria-sea-view-renovated-house-garden-178k
+
+### Detached old house with valley views and a garden with a bread oven in Houmeriako
+
+€45,000 · Houmeriako, Neapoli, Crete · 90 m² · RealHunt score 87 · added 2026-12-20
+
+A detached old house of about 90 m², partly original stone, in the hillside village of Houmeriako near Neapoli (East Crete), with views over the Limnes valley and the mountains. Three rooms and a WC downstairs, two more rooms upstairs (one with a balcony) and two unused rooms off the flat roof, plus a private 70 m² garden with an old bread oven. Water and electricity are connected. It needs renovating, which is why it is so cheap; the price was cut from €55,000. Neapoli is five minutes away and Agios Nikolaos and the beaches about 10 km. Asking €45,000, about €500/m².
+
+https://realhunt.co/deal/gr-houmeriako-house-45k-vl4j
+
+### Two village houses around a shared courtyard 8 km from the sea in Skopi, Sitia
+
+€49,800 · Skopi, Sitia, Crete · 90 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
+
+Two houses sold together in Skopi, near Sitia in East Crete, 8 km from the sea, around a shared 30 m² courtyard. The first is a newer two-storey house of 60 m²: a kitchen area and a bedroom downstairs, and an open kitchen and living area with a long balcony upstairs. Opposite is a traditional 30 m² stone house with two rooms, one with a fireplace, and an outdoor bathroom. Both need work (the stone house a full renovation); good access and village and mountain views. Asking €49,800, about €553/m².
+
+https://realhunt.co/deal/gr-skopi-house-50k-77p8
+
+### Traditional house with hill-view terraces 8 km from Romanos beach in Platanos, Messenia
+
+€50,000 · Platanos, Messenia · 70 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A traditional single-storey house of 70 m² on a flat 252 m² plot in the green village of Platanos (Messenia, Peloponnese), 8 km from Romanos beach and 15 minutes from the Costa Navarino golf courses; Pylos is 25 minutes and Kalamata airport 40. Two bedrooms, a separate kitchen, an outside bathroom, a 30 m² storeroom, a garden, parking and terraces with hill views. A low-cost house to refresh. Asking €50,000, about €714/m².
+
+https://realhunt.co/deal/gr-platanos-house-50k-qgos
 
 ### Renovated single-storey country house among olive groves near Gytheio
 
@@ -368,6 +512,14 @@ The traditional-style house is in very good condition and sold fully furnished. 
 
 https://realhunt.co/deal/gr-drosopigi-furnished-traditional-house-garden-90k
 
+### Late 19th century house with arched rooms and a covered veranda on 980 m² near Gytheio
+
+€93,000 · Karvelas, Gytheio, Laconia · 134 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A house from the end of the 19th century, 134 m², on the edge of the quiet village of Karvelas near Gytheio, with wide views of green hills and mountains. Downstairs two traditional arched rooms and a smaller room that could become a bathroom; upstairs two rooms opening to a large covered veranda. An 18 m² storeroom, parking and a garden of about 980 m². It needs renovating; the beaches of the Laconian gulf are a short drive away. Asking €93,000, about €694/m².
+
+https://realhunt.co/deal/gr-karvelas-house-93k-rnem
+
 ### 2-bedroom house with garden, fireplace and land in Perivolakia, Crete
 
 €105,000 · Perivolakia, Crete · 75 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-28
@@ -375,6 +527,14 @@ https://realhunt.co/deal/gr-drosopigi-furnished-traditional-house-garden-90k
 This house with a garden in Perivolakia sits about 12 km from the beach. It has 2 bedrooms, 2 bathrooms, a living room with a fireplace and air conditioning, a kitchen, a laundry room and a guest WC. A covered veranda of about 15 m2 is at the entrance. The 288 m2 plot has a well maintained garden with automatic irrigation and fruit trees such as oranges, lemons, figs and olives. The home has a solar water heater and a peaceful setting within easy reach of the coast. Asking €105,000, about €1,400/m².
 
 https://realhunt.co/deal/gr-perivolakia-garden-house-fireplace-land-105k
+
+### Traditional three-bedroom village house with a balcony and fireplace in Agiasos
+
+€110,000 · Agiasos, Lesbos · 154 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A traditional 154 m² house on a 58 m² plot in the centre of Agiasos, a village at about 460 m on the green slopes of Mount Olympus on Lesbos, known for pottery and woodcarving and for its cool summers. Four rooms with three bedrooms, two bathrooms, a separate kitchen, a fireplace, parquet floors, a terrace and an east-facing balcony; it needs some refreshing. The beaches of the island are about 30 minutes away by car. Asking €110,000, about €714/m².
+
+https://realhunt.co/deal/gr-agiasos-house-110k-5q1q
 
 ### Country house in good condition with olive garden and fireplace in Dimitropoulo, Achaea
 
@@ -384,6 +544,14 @@ This two-level country house, built in 1980, is in good condition and sits on a 
 
 https://realhunt.co/deal/gr-dimitropoulo-country-house-olive-trees-terrace-120k
 
+### Two-storey village house with a garden, partial sea views and a separate studio building in Stavrochori
+
+€130,000 · Stavrochori, Lasithi, Crete · 161 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A house of 135 m² over two floors plus a separate 25 m² building, set in its own garden in the traditional village of Stavrochori in East Crete. Upstairs a hall, four good-sized rooms and a large bedroom, with a balcony over the garden and partial sea views; downstairs a kitchen, a bathroom, another bedroom and storerooms. The small building could become a guest studio. It needs refreshing. The village square and its taverna are a short walk away and the coast at Koutsouras about 7 km. Asking €130,000, about €807/m².
+
+https://realhunt.co/deal/gr-stavrochori-house-130k-1ebk
+
 ### Move-in ready stone house with garden and fireplace in Armeni, Crete
 
 €145,000 · Armeni, Crete · 105 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-28
@@ -391,6 +559,14 @@ https://realhunt.co/deal/gr-dimitropoulo-country-house-olive-trees-terrace-120k
 This move-in ready stone house is furnished and decorated to a high standard, with a modern feel and traditional touches. It has two double bedrooms, one bathroom, an open plan living and dining area with a wood burner, and a fully fitted kitchen with a large open fireplace. Outdoor features include a shaded front terrace, a well established garden, a 606 sqm plot with fruit trees, and parking at the entrance. The home has electric water heating. Armeni lies roughly 27 km southwest of Sitia town. Asking €145,000, about €1,381/m².
 
 https://realhunt.co/deal/gr-armeni-stone-house-garden-fireplace-145k
+
+### Traditional 1960 house in very good condition with a fireplace and garden in Vlachokerasia
+
+€150,000 · Vlachokerasia, Arcadia · 160 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A detached traditional house of 160 m² on a 900 m² plot in Vlachokerasia, a village in the hills of Arcadia south of Tripoli. Built in 1960 and in very good condition, on two levels with two bedrooms, a bathroom, a separate kitchen and a fireplace; wood and tile floors, aluminium double-glazed frames with insect screens, verandas and a parking space. East-facing, bright and dual-aspect, with an open view and a garden with trees. Asking €150,000, about €938/m².
+
+https://realhunt.co/deal/gr-vlachokerasia-house-150k-vsr7
 
 ### Furnished Cretan house with a shared pool for just four homes
 
@@ -408,6 +584,62 @@ This 215 m² stone-built house has 5 bedrooms across two floors and is in very g
 
 https://realhunt.co/deal/gr-mouria-stone-house-garden-lake-views-200k
 
+### Two-storey house with a pergola roof terrace and sea views 7 km from Makry Gialos
+
+€40,000 · Stavrochori, Makry Gialos, Crete · 70 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A two-storey house of about 70 m² in Stavrochori (Makry Gialos, South East Crete), 7 km from the sea. An open living area with a kitchen and a bathroom downstairs, two bedrooms upstairs, and an outside staircase to a roof terrace with a wooden pergola and sea views. It needs partial renovation. Asking €40,000, about €571/m².
+
+https://realhunt.co/deal/gr-stavrochori-house-40k-gpd8
+
+### Whitewashed village house with a courtyard and mountain views in Lithines, East Crete
+
+€42,000 · Lithines, Makry Gialos, Crete · 70 m² · 1 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A house of about 70 m² on a 100 m² plot in Lithines (Makry Gialos, South East Crete), about 10 km from the sea, with views over the village and the mountains. An open kitchen and living room, a bedroom, a utility room, a storeroom, a WC and a courtyard; all services connected. It needs renovation. Asking €42,000, about €600/m².
+
+https://realhunt.co/deal/gr-lithines-house-42k-lpce
+
+### Old two-level house with two kitchens and four bedrooms in central Aigio
+
+€73,000 · Aigio, Achaea · 145 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-20
+
+An old two-level house of 145 m² in a central part of Aigio, the coastal town on the Gulf of Corinth in Achaea; one part was built in 1929 and the rest added in 1972. The 60 m² ground floor has two bedrooms, a bathroom, a living room, a kitchen and a storeroom; the 85 m² first floor has two more bedrooms, a bathroom, a kitchen and a living room, so it can be used as two separate homes. It needs renovating. Asking €73,000, about €503/m².
+
+https://realhunt.co/deal/gr-aigio-house-73k-y9yi
+
+### Old village house with a gated courtyard garden in the centre of Limnes
+
+€78,000 · Limnes, Neapoli, Crete · 119 m² · RealHunt score 86 · added 2026-12-20
+
+A spacious old house of about 119 m² on a 214 m² plot in the centre of Limnes, a traditional village near the national road in East Crete, about 4 km from Neapoli and 10 km from Agios Nikolaos. Three rooms on one level, an old store, a stable and a WC, with a private gated entrance to an enclosed courtyard garden; water and electricity are connected and parking is on the road in front. It needs renovating. The village has a shop, tavernas and a bakery. Asking €78,000, about €655/m².
+
+https://realhunt.co/deal/gr-limnes-house-78k-wb9g
+
+### Traditional Cretan house with sea and mountain views on a 675 m² plot in Glossa
+
+€78,000 · Glossa, Kolymbari, Chania · 92 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A traditional house of 92 m² on a 675 m² plot in Glossa, a quiet village near Kolymbari west of Chania, with views of the sea and the mountains. Two bedrooms, a bathroom, an open-plan kitchen and living area and a large storage room, plus a garage and parking. It needs renovating, which is reflected in the price; Kolymbari and the coast are a short drive away. Asking €78,000, about €848/m².
+
+https://realhunt.co/deal/gr-glossa-house-78k-hwhp
+
+### Stone house with a sea-view veranda, a garden across the road and a 500 m² plot near Gytheio
+
+€97,000 · Ligereas, Gytheio, Laconia · 120 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A traditional 120 m² stone house with a big yard in Ligereas, a small village at 340 m above Gytheio in Laconia. Downstairs three good-sized rooms and a fireplace; an outside staircase leads up to a large veranda with open views and the sea in the distance, two rooms and a new bathroom. The roof is fairly new and the house needs some renovating. Included in the price: a small garden with a 12 m² storeroom across the road and a 500 m² plot with a well. Gytheio and the beaches are about 25 minutes away. Asking €97,000, about €808/m².
+
+https://realhunt.co/deal/gr-ligereas-house-97k-pry2
+
+### Single-storey house partly renovated in 2015 on a 2,500 m² plot in Kamares
+
+€100,000 · Kamares, Achaea · 104 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A detached single-storey house of 104 m² on a 2,500 m² plot in Kamares, a village near the coast west of Aigio in Achaea. Built in 1960 and partly renovated in 2015: two bedrooms, a bathroom, a living room with a fireplace and a kitchen, with oil central heating and parquet floors. A terrace, a parking space and a large garden; the plot fronts two roads and has room left to build a second house. Asking €100,000, about €962/m².
+
+https://realhunt.co/deal/gr-kamares-house-100k-rkoi
+
 ### Renovated 1-bedroom house with terrace and views in Prina, Crete
 
 €110,000 · Prina, Crete · 60 m² · 1 bedrooms · RealHunt score 86 · added 2026-11-27
@@ -415,6 +647,14 @@ https://realhunt.co/deal/gr-mouria-stone-house-garden-lake-views-200k
 Renovated old house with wooden windows, doors and ceiling beams in its original style, sold furnished. Two levels with a living room, a shower room and a separate kitchen with a corner fireplace. The double bedroom opens onto a private terrace with village and mountain views. Water and electricity are connected, and solar water heating is fitted. Kalo Horio and the Istron beaches are 5 to 10 minutes away by car, and Heraklion airport is within 90 minutes. Asking €110,000, about €1,833/m².
 
 https://realhunt.co/deal/gr-prina-renovated-beamed-house-terrace-views-110k
+
+### Stone-built 1932 house in good condition with oak floors in Dimitsana
+
+€120,000 · Dimitsana, Arcadia · 172 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A detached stone-built house of 172 m² from 1932 in Dimitsana, the hill village above the Lousios gorge in the mountains of Arcadia. Two bedrooms, a bathroom and a kitchen, oak floors, wooden window frames and its own heating; the agent describes it as in good condition, bright and facing east-southeast with a good view. Asking €120,000, about €698/m².
+
+https://realhunt.co/deal/gr-dimitsana-house-120k-0rew
 
 ### Renovated stone house with fireplace and terrace in Voulismeni, Crete
 
@@ -448,6 +688,14 @@ This detached house is in good condition and spread over two levels, ground floo
 
 https://realhunt.co/deal/gr-archaio-limani-good-condition-house-garden-views-197k
 
+### Stone-built 1930 house with a 950 m² garden and open views in Mavriki, Tegea
+
+€46,000 · Mavriki, Tegea, Arcadia · 85 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A traditional stone-built detached house of 85 m² from 1930 on a 950 m² plot in Mavriki (Tegea, Arcadia, in the Peloponnese near Tripoli). Two bedrooms, a bathroom and a kitchen, tiled floors and wooden windows, bright with dual aspect and an unobstructed view, and a garden. It needs partial renovation (energy rating H). Asking €46,000, about €541/m².
+
+https://realhunt.co/deal/gr-tegea-house-46k-kjsj
+
 ### Furnished two-bedroom flat with a sea view in Pefki, North Evia
 
 €80,000 · Pefki, Artemisio, North Evia (Greece) · 50 m² · 2 bedrooms · RealHunt score 85 · added 2026-10-14
@@ -455,6 +703,14 @@ https://realhunt.co/deal/gr-archaio-limani-good-condition-house-garden-views-197
 A 50 m² first-floor flat a few hundred metres from the beach in Pefki, on the island of Evia, with a sea view from the balcony. Two bedrooms, a fitted kitchen, a modern shower room and a dining corner, all freshly finished with light floors. Electric heating, air conditioning, a security door and parking. Sold fully furnished and equipped, ready to use. Energy rating E. Asking €80,000, about €1,600/m².
 
 https://realhunt.co/deal/gr-evia-pefki-80k-19672601
+
+### Traditional stone house with two courtyards and three bedrooms in Sykia, Sitia
+
+€112,000 · Sykia, Sitia, Crete · 112 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A traditional stone house of 112 m² on a 193 m² plot in Sykia, near Sitia in East Crete, 12 km from the sea. A kitchen, a living area, three bedrooms (one en suite), two bathrooms and a storeroom; a large courtyard at the back with jasmine and another at the front with a lemon tree. A solar water heater, good access, all services and views of the village and mountains. Asking €112,000, about €1,000/m².
+
+https://realhunt.co/deal/gr-sykia-house-112k-0nwq
 
 ### 2-bedroom stone house with garden and sea views in Chamezi, Lasithi
 
@@ -528,6 +784,30 @@ This 180 m² detached house has 3 bedrooms, a living room, a separate kitchen, 1
 
 https://realhunt.co/deal/gr-sterna-house-garden-sea-views-220k
 
+### Traditional stone house with a fireplace, a loft and village views in Armeni, Sitia
+
+€74,000 · Armeni, Sitia, Crete · 70 m² · 1 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A traditional stone house of about 70 m² in Armeni, near Sitia in East Crete, 18 km from the sea, with mountain and village views. A 28 m² open living and kitchen area with a fireplace and a shower room, an inside staircase to a 14 m² loft bedroom, and a 28 m² basement room with a 10 m² courtyard. Very good access and all services connected. Asking €74,000, about €1,057/m².
+
+https://realhunt.co/deal/gr-armeni-house-74k-irb6
+
+### Old stone house with an arch, a mountain-view terrace and a garden plot in Vrachasi
+
+€79,500 · Vrachasi, Lasithi, Crete · 80 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
+
+An old house of about 80 m² in a raised spot in the mountain village of Vrachasi (East Crete), a few minutes on foot from the square and 10 minutes by car from the sea at Milatos and Sissi. An original kitchen with a corner fireplace, a large room with a stone arch, a storeroom and an outside shower room downstairs; two rooms opening onto a terrace with mountain views upstairs; an 80 m² garden plot with a store across the lane. Water and power connected; it needs renovation. Asking €79,500, about €994/m².
+
+https://realhunt.co/deal/gr-vrachasi-house-80k-udx4
+
+### Furnished mountain house at 750 m on Taygetos with a fireplace and a wrap-around balcony
+
+€100,000 · Farida, Arna, Laconia · 78 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A well-kept, furnished detached house of 78 m² at 750 m on the edge of a village (Farida, Arna) on Mount Taygetos in Laconia, with open views and mains water and power. An open kitchen and living room with a fireplace onto the balcony and the back garden, two double bedrooms with built-in cupboards opening onto the wrap-around balcony, log storage and a semi-finished lower floor; parking. Asking €100,000, about €1,282/m².
+
+https://realhunt.co/deal/gr-arna-house-100k-6i3f
+
 ### In good condition 2-bedroom house with open-plan living room in Eretria, Euboea
 
 €108,000 · Eretria, Euboea · 88 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-28
@@ -535,6 +815,14 @@ https://realhunt.co/deal/gr-sterna-house-garden-sea-views-220k
 This house, built in 1998, is in good condition and sits on the ground floor. It has 2 bedrooms, 1 bathroom and an open-plan kitchen and living room in 88 m2 of living space. The structure and exterior are in good structural condition. Heating is oil-fired central heating, and the energy rating is B. It is located in Eretria, Euboea, Central Greece. Asking €108,000, about €1,227/m².
 
 https://realhunt.co/deal/gr-eretria-good-condition-ground-floor-house-108k
+
+### Old village house with a private garden a few minutes from the centre of Kritsa
+
+€119,000 · Kritsa, Lasithi, Crete · 150 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
+
+An old house of about 150 m² on three levels with a private garden, a few minutes on foot from the centre of Kritsa, the large traditional village about 11 km inland from Agios Nikolaos in East Crete. A kitchen, a living room, two bedrooms and a WC on the main floor, with three storerooms below and two more above. Water and electricity are connected and drainage goes to a septic tank. The price was lowered from €125,000. Asking €119,000, about €793/m².
+
+https://realhunt.co/deal/gr-kritsa-house-119k-z4p3
 
 ### House in good condition with fireplace and garden in Foniskaria, Achaea, Western Greece
 
@@ -592,6 +880,14 @@ This detached ground floor house, built in 2000, is sunny and airy and connected
 
 https://realhunt.co/deal/gr-kotronas-sunny-ground-floor-seaside-house-145k
 
+### Furnished two-storey village house with view verandas and air conditioning in Latsida, Crete
+
+€150,000 · Latsida, Lasithi, Crete · 120 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A detached house of 107 m² plus a 13 m² storeroom in a quiet part of Latsida, a village near Neapoli in East Crete, sold fully furnished. Ground floor: an open space with a living room, a sitting area and a kitchen, and a WC; upstairs two bedrooms, a large bathroom with a bathtub and big verandas with open views. A courtyard at the entrance, air conditioning in every room, aluminium frames with screens and electric shutters, and a solar water heater. In good condition. Asking €150,000, about €1,250/m².
+
+https://realhunt.co/deal/gr-latsida-house-150k-8512
+
 ### Two-storey stone house facing the Libyan Sea in Koutsounari, south Crete
 
 €195,000 · Koutsounari, Ierapetra, Crete · 88 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-20
@@ -615,6 +911,22 @@ https://realhunt.co/deal/gr-gerontas-house-garden-sea-views-210k
 This furnished 135 m² maisonette has two bedrooms, an open-plan kitchen and living room, one bathroom and a WC. It includes a garden, parking, a storage unit, a fireplace and electrical appliances. The listing states that it has an unobstructed view and is 3,000 metres from the sea. Asking €215,000, about €1,593/m².
 
 https://realhunt.co/deal/gr-agios-lavrentios-maisonette-garden-open-views-215k
+
+### House with a courtyard of orange and lemon trees and mountain views 7 km from the sea at Pervolakia
+
+€100,000 · Pervolakia, Makry Gialos, Crete · 80 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A house of about 80 m² in Pervolakia (Makry Gialos, South East Crete), 7 km from the sea, on a plot of about 300 m². Two bedrooms, a bathroom, a kitchen with a traditional fireplace and a dining area; a courtyard with an orange and a lemon tree and a storeroom, mountain views and all services connected. It needs some renovation. Asking €100,000, about €1,250/m².
+
+https://realhunt.co/deal/gr-pervolakia-house-100k-5jpc
+
+### House on the village square with mountain and sea views in Schinokapsala, East Crete
+
+€120,000 · Schinokapsala, Makry Gialos, Crete · 114 m² · 1 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A house of 114 m² on a 124 m² plot right on the square of Schinokapsala, 7 km from the sea and 8 km from the resort of Makry Gialos (East Crete), with mountain and sea views. A 67 m² part is ready to live in, with an open living area and kitchen, a bedroom and a shower room, all services connected; a further 47 m² part of two rooms needs renovation. Asking €120,000, about €1,053/m².
+
+https://realhunt.co/deal/gr-schinokapsala-house-120k-q619
 
 ### Summer cottage on a 980 m² garden plot 2 km from the beach
 
@@ -679,6 +991,22 @@ https://realhunt.co/deal/gr-kaminarata-house-garden-sea-views-230k
 The 123 m² home has two bedrooms, one bathroom and an open-plan living and kitchen area across two levels. It sits on a 14,000 m² estate with 200 olive trees, a landscaped garden and spacious terraces. The living room has sea views, and the upper bedroom has large balconies. The home has electricity and a private water cistern, though it is not connected to the communal water network and access is via a relatively difficult rural road. Asking €230,000, about €1,870/m².
 
 https://realhunt.co/deal/gr-sourpi-olive-grove-sea-views-house-230k
+
+### Renovated stone house with a fireplace, a courtyard and an old bread oven in Grigoria, Crete
+
+€110,000 · Grigoria, Heraklion, Crete · 72 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A renovated stone house of 72 m² on two floors among the old lanes of Grigoria (Heraklion, central Crete), with a garden and seating areas outside. A living room with a fireplace, a fully equipped kitchen and a bathroom downstairs; two bedrooms with a shared balcony over the courtyard upstairs. Two storerooms, a private courtyard, an old bread oven and an outdoor fireplace; air conditioning. Asking €110,000, about €1,528/m².
+
+https://realhunt.co/deal/gr-grigoria-house-110k-7a3g
+
+### House with a separate studio, a flower courtyard and a garden in Chandras, Sitia
+
+€115,000 · Chandras, Sitia, Crete · 75 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A house of 75 m² on a 210 m² plot in Chandras, on the plateau above Sitia in East Crete, about 16 km from the sea. A living area, a kitchen, a sitting area, a bedroom and a shower room, plus a separate studio of about 25 m² with its own entrance, kitchen and bathroom, and a 15 m² storeroom; a courtyard with flowers and a garden. Asking €115,000, about €1,533/m².
+
+https://realhunt.co/deal/gr-chandras-house-115k-fnb5
 
 ### Traditional Cycladic house with sea views in Lygero, Syros
 

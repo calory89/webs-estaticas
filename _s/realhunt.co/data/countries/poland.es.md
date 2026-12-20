@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 63 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 63 casas es de 68.316 € (923 € por m², calculado con las 63 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 75 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 75 casas es de 71.971 € (776 € por m², calculado con las 75 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 63 |
-| Precio de salida mediano | 68.316 € |
-| Precio mediano por m² | 923 € (63 casas de superficie conocida) |
-| Superficie mediana | 93 m² |
+| Casas en RealHunt | 75 |
+| Precio de salida mediano | 71.971 € |
+| Precio mediano por m² | 776 € (75 casas de superficie conocida) |
+| Superficie mediana | 110 m² |
 | La más barata y la más cara | 26.722 € · 226.337 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto local sobre bienes inmuebles (podatek od nieruchomości) que fija el municipio, con un máximo en 2026 de 1,25 PLN por m² de superficie útil en pisos y casas. |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 63 casas, de mejor a peor nota
+## Las 75 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -311,6 +311,14 @@ https://realhunt.co/es/deal/pl-gniezno-75k-933649
 
 https://realhunt.co/es/deal/pl-hajnowka-75k-883552
 
+### Casa de ladrillo con dos graneros de ladrillo y cocina de verano en 3.200 m² en Sawin
+
+34.078 € · Sawin, Lublin · 100 m² · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa de ladrillo de 100 m² con una cocina, tres habitaciones y un gran salón en una parcela de 3.200 m² en una carretera asfaltada en Sawin (condado de Chełm, Lublin, Polonia). Construcciones auxiliares: un granero de ladrillo de 170 m², un granero de ladrillo de 95 m² con cocina de verano y un garaje de madera; electricidad y agua municipal. Se pueden comprar por separado otros 4,41 ha de terreno agrícola. Precio solicitado unos 34.078 € (conversión Green-Acres de zloty), unos 341 €/m².
+
+https://realhunt.co/es/deal/pl-sawin-house-34k-wlcm
+
 ### Casa de madera en 1.200 m² en el centro de Pacanów
 
 45.211 € · Pacanów, Busko-Zdrój · 119 m² · nota RealHunt 86 · añadida el 2026-12-14
@@ -335,6 +343,14 @@ Una casa de 160 m² con dos entradas independientes en una hacienda de 1.350 m²
 
 https://realhunt.co/es/deal/pl-domaniewice-house-60k-ausu
 
+### Casa de ladrillo de dos pisos con un piso en cada planta y una parcela de 2.250 m² con huerto en Dobra
+
+68.148 € · Dobra, Greater Poland · 158 m² · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa de ladrillo de dos pisos con 158 m² útiles en la calle Dekerta en la pequeña ciudad de Dobra (condado de Turek, Gran Polonia), cerca del embalse de Jeziorsko. Cada piso tiene cuatro habitaciones, cocina y cuarto de baño, con medidores de electricidad y agua separados, cableado de cobre, agua y alcantarillado conectados a la red, ventanas de PVC, suelos de laminado y azulejos y calefacción central de carbón. Una parcela de 2.250 m² con seis garajes de metal y un huerto. Pidiendo aproximadamente €68.148 (conversión de Green-Acres de złoty), aproximadamente €431/m².
+
+https://realhunt.co/es/deal/pl-dobra-house-68k-62rl
+
 ### Piso de cuatro estancias con balcón y aire acondicionado en Radomsko
 
 68.316 € · Radomsko, Łódź · 58 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-10-13
@@ -350,6 +366,14 @@ https://realhunt.co/es/deal/pl-radomsko-68k-641050
 77 m² en la 4ª planta con buena distribución: salón grande, tres habitaciones más, cocina moderna equipada y baño. En buen estado, cerca de colegios, tiendas y el centro. Precio 319.000 zł (unos 72.885 €). Unos 947 €/m².
 
 https://realhunt.co/es/deal/pl-przasnysz-73k-780590
+
+### Casa de los años 60 adosada con garaje y parcela cercada en la calle Traugutta en Myszków
+
+74.098 € · Myszków, Silesia · 171 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa adosada de 171 m² útiles en una parcela cercada de 327 m² en la calle Traugutta, en una parte tranquila de Myszków (Silesia, Polonia) con buenos enlaces de transporte. Tres niveles (sótano, planta baja elevada y primer piso) con cinco habitaciones, una cocina separada, dos cuartos de baño con inodoros, un ático y un balcón, más un garaje independiente. Construida en los años 60 con ladrillo y bloque; la calefacción es una estufa de carbón, las aguas residuales van a una fosa séptica y las instalaciones de agua, electricidad y gas necesitan ser reemplazadas, con gas ya en la casa. Algunas habitaciones necesitan renovación, otras están utilizables tal como están. Pidiendo alrededor de €74.098 (conversión Green-Acres de złoty), unos €433/m².
+
+https://realhunt.co/es/deal/pl-myszkow-house-74k-xbcd
 
 ### Piso de 75 m² recién terminado en la plaza mayor de Dębica
 
@@ -375,6 +399,14 @@ Una casa independiente construida a finales del siglo XIX en Nowogrodziec, con a
 
 https://realhunt.co/es/deal/pl-nowogrodziec-house-49k-bdkx
 
+### Casa unifamiliar de 1920 con techos altos, garaje y jardín de 3.500 m² cerca del bosque en Milanów
+
+78.762 € · Milanów, Lubelskie · 130 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una casa unifamiliar de 130 m² construida en 1920 en Milanów-Kopińska (condado de Parczew, Lubelskie, Polonia), cerca del bosque. Cinco habitaciones con dos dormitorios, baño e inodoro separado, techos altos y habitaciones espaciosas; necesita modernización. Una parcela vallada de 3.519 m² con un bonito jardín, una hoguera y una terraza bajo los árboles, un garaje y su propia fuente de agua, además de electricidad de red, agua corriente y una caldera de calefacción central. Precio solicitado unos 78.762 € (conversión Green-Acres de zloty), unos 606 €/m².
+
+https://realhunt.co/es/deal/pl-milanow-house-79k-r5rv
+
 ### Casa de 4 dormitorios con vistas a la montaña y terraza en Cisownica, voivodato de Silesia
 
 217.894 € · Cisownica, Silesian Voivodeship · 200 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
@@ -382,6 +414,14 @@ https://realhunt.co/es/deal/pl-nowogrodziec-house-49k-bdkx
 Esta casa independiente cuenta con cuatro dormitorios, dos baños y un ático utilizable. Tiene una amplia terraza con vistas panorámicas a Ustroń y a los Beskides, además de dos garajes. La vivienda está lista para entrar a vivir y se encuentra a unos 2,5 km del centro de Ustroń. Precio 217.894 €, unos 807 €/m².
 
 https://realhunt.co/es/deal/pl-cisownica-mountain-view-family-house-218k
+
+### Casa de piedra y ladrillo con tejado aislante y ático para convertir en Warmątowice
+
+67.673 € · Warmątowice, Opole · 98 m² · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa unifamiliar de piedra y ladrillo con unos 98 m² utilizables en Warmątowice, en la carretera entre Strzelce Opolskie y Toszek (Opole, Polonia), en una parcela de más de 600 m² con una construcción auxiliar. Un vestíbulo de entrada, una cocina, una despensa, tres habitaciones y un baño en la planta baja y un ático sin usar para convertir. Tejado de chapa metálica aislante y alcantarillado municipal; no hay calefacción y necesita modernizarse. La autopista A4 está cerca. Precio solicitado unos 67.673 € (conversión Green-Acres de zloty), unos 691 €/m².
+
+https://realhunt.co/es/deal/pl-warmatowice-house-68k-x1f3
 
 ### Piso de cuatro estancias con trastero en una urbanización tranquila de Jarocin
 
@@ -415,6 +455,22 @@ https://realhunt.co/es/deal/pl-lodz-77k-629717
 
 https://realhunt.co/es/deal/pl-olecko-78k-864749
 
+### Casa adosada con edificio anexo en la calle Zmuliska, a 2 km de la plaza mayor de Leżajsk
+
+78.988 € · Leżajsk, Podkarpackie · 120 m² · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa familiar adosada de aproximadamente 120 m² con sótano y un edificio anexo en Zmuliska 27 en Leżajsk (Podkarpackie, Polonia), en una parcela de 763 m² accesible por una carretera pavimentada. A aproximadamente 2 km (5 minutos) de la plaza mayor, con acceso rápido a la autopista S19. Necesita modernización. Precio de salida aproximadamente €78.988 (conversión de Green-Acres de złoty), aproximadamente €658/m².
+
+https://realhunt.co/es/deal/pl-lezajsk-house-79k-diyf
+
+### Casa pequeña en parcela vallada de 1.000 m² cerca del bosque en Smolina, Turek County
+
+36.129 € · Smolina, Brudzew · 80 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de 80 m² en una parcela vallada de unos 1.000 m² en el pueblo de Smolina (Brudzew, Turek County, Gran Polonia), en un lugar tranquilo junto a una carretera asfaltada cerca de bosques. Dos habitaciones, cocina con salón, cuarto de baño, pasillo y cuarto de caldera; ventanas de PVC en tres lados, tejado metálico, calefacción central de carbón, agua de red y fosa séptica. Un gran jardín lleno de árboles. Pidiendo unos 36.129 € (conversión Green-Acres de zloty polaco), unos 452 €/m².
+
+https://realhunt.co/es/deal/pl-brudzew-house-36k-scxa
+
 ### Granja a pocos pasos del lago Hołny, cerca de Sejny
 
 36.356 € · Lake Hołny, Sejny · 90 m² · nota RealHunt 83 · añadida el 2026-12-14
@@ -430,6 +486,14 @@ https://realhunt.co/es/deal/pl-lake-hony-house-36k-30eg
 58 m² en la calle Waryńskiego: cuatro estancias, cocina independiente, baño, balcón y trastero. Doble orientación y muy soleado, se puede vivir desde el primer día; cocina y baño funcionan bien y se pueden actualizar más adelante. Precio 315.000 zł (unos 71.971 €). A unos 1.244 €/m² está aproximadamente un 17% por debajo de la mediana de pisos en venta en Suwałki (6.583 zł/m², muestra de Morizon, octubre de 2026).
 
 https://realhunt.co/es/deal/pl-suwalki-72k-050290
+
+### Casa de una planta con establo de ladrillo, garaje y parcela de 3,182 m² cerca de Syców
+
+74.323 € · Syców, Lower Silesia · 120 m² · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de una planta de aproximadamente 120 m² con sótano parcial y ático utilizable en el municipio de Syców (Baja Silesia, Polonia), en una parcela de 3,182 m² zonificada para vivienda familiar. Una cocina, un cuarto de ducha, cuatro cuartos y un vestíbulo, cuartos de utilidad en el ático y una caldera de calefacción central en el sótano; electricidad y agua están conectadas. Un garaje está adosado y hay un establo de ladrillo de 120 m² cuyo tejado es cemento amianto. Necesita una renovación completa. Precio solicitado aproximadamente €74,323 (conversión Green-Acres de złoty), aproximadamente €619/m².
+
+https://realhunt.co/es/deal/pl-sycow-house-74k-sve3
 
 ### Piso reformado entero con chimenea y tres dormitorios en Lubsko
 
@@ -455,6 +519,14 @@ https://realhunt.co/es/deal/pl-boguszow-gorce-75k-675678
 
 https://realhunt.co/es/deal/pl-kwidzyn-80k-100014
 
+### Casa adosada de tres niveles de 199 m² en parcela de 1.700 m² en la tranquila Przełaj
+
+89.810 € · Przełaj, Sędziszów, Świętokrzyskie · 199 m² · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa adosada de 199 m² en una parcela de 1.700 m² en el pueblo tranquilo de Przełaj (municipio de Sędziszów, Świętokrzyskie, Polonia), con una distribución bien planificada: una planta baja, un primer piso y una buhardilla para acabar según tu propio diseño, seis habitaciones en total. Sędziszów está a 12 km, Kraków aproximadamente 80 km y Kielce 75 km. Precio de salida aproximadamente €89.810 (conversión de Green-Acres de złoty), aproximadamente €451/m².
+
+https://realhunt.co/es/deal/pl-przelaj-house-90k-v476
+
 ### Piso soleado de cuatro estancias con balcón cerca de los lagos en Wałcz
 
 73.114 € · Wałcz, West Pomerania · 58 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-10-13
@@ -471,6 +543,14 @@ https://realhunt.co/es/deal/pl-walcz-73k-787380
 
 https://realhunt.co/es/deal/pl-ostrowiec-swietokrzyski-77k-057950
 
+### Casa de una sola planta con sótano completo, buhardilla alta y garaje en parcela cerrada en Poręba
+
+77.701 € · Poręba, Silesia · 100 m² · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa adosada de una sola planta de aproximadamente 100 m² en una calle tranquila de casas adosadas en Poręba cerca de Zawiercie (Silesia, Polonia). Tres habitaciones grandes, una cocina, un baño, un pasillo y un porche de entrada, un sótano completo y una buhardilla alta en toda la casa que podría convertirse en más habitaciones, además un garaje grande y alto. Electricidad trifásica, agua, calefacción central de gas y una fosa séptica en una parcela completamente cercada de 970 m². Necesita reformas. Precio de salida aproximadamente €77.701 (conversión de Green-Acres de złoty), aproximadamente €777/m².
+
+https://realhunt.co/es/deal/pl-poreba-house-78k-v0nb
+
 ### Piso de cuatro estancias totalmente amueblado con gas en Namysłów
 
 79.740 € · Namysłów, Opole · 56 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-10-13
@@ -479,6 +559,14 @@ https://realhunt.co/es/deal/pl-ostrowiec-swietokrzyski-77k-057950
 
 https://realhunt.co/es/deal/pl-namyslow-80k-909104
 
+### Casa de ladrillo y piedra con sótano y edificios anexos en 5.576 m² cerca de los lagos Pogoria
+
+85.532 € · Wojkowice Kościelne, Siewierz · 125 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de ladrillo y piedra de unos 125 m² con tejado de tejas en Wojkowice Kościelne (Siewierz, Silesia, Polonia), en una gran parcela de 5.576 m² con edificios anexos. Gran vestíbulo, tres habitaciones amplias, cocina, cuarto de baño, despensa, buhardilla sin usar y sótano; agua, electricidad y fosa séptica, con gas en la carretera. Los embalses Pogoria están cerca. Necesita reforma (tenía calefacción por estufas de azulejo). Precio solicitado unos 85.532 € (conversión de Green-Acres de zlotys polacos), unos 684 €/m².
+
+https://realhunt.co/es/deal/pl-siewierz-house-86k-hday
+
 ### Casa de 4 dormitorios con sauna y vistas al lago en Liski, Voivodato de Varmia y Masuria
 
 175.395 € · Liski, Warmian-Masurian Voivodeship · 122 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
@@ -486,6 +574,14 @@ https://realhunt.co/es/deal/pl-namyslow-80k-909104
 La casa cuenta con cuatro dormitorios independientes, un salón con cocina abierta, una sauna y una habitación con jacuzzi. La parcela ajardinada de 1.500 m² incluye dos garajes, una barbacoa y una zona de juegos infantil. La terraza ofrece vistas al lago y a los campos de alrededor; la casa está a unos 200 metros del lago y a 15 km de Ełk. Está en buen estado y lista para usar de inmediato. Precio 175.395 €, unos 1.026 €/m².
 
 https://realhunt.co/es/deal/pl-liski-lake-view-sauna-house-liski-175k
+
+### Casa bifamiliar con grandes construcciones anexas en una parcela de 2.141 m² en Lubków
+
+79.618 € · Lubków, Lower Silesia · 110 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa aislada de aproximadamente 110 m² útiles con sótano parcial en una parcela de 2.141 m² en el tranquilo pueblo de Lubków (condado de Bolesławiec, Baja Silesia, Polonia). Planta baja: vestíbulo al jardín, sala de estar, dormitorio, cocina, cuarto de ducha y cuarto de servicios; arriba bajo el tejado una segunda sala de estar, una cocina con estufa tradicional, dos dormitorios y un cuarto de baño, de modo que dos generaciones pueden vivir de forma independiente. Aproximadamente 150 m² de construcciones anexas, incluyendo un gran garaje y almacenes. Precio solicitado de aproximadamente 79.618 € (conversión Green-Acres de zloty), aproximadamente 724 €/m².
+
+https://realhunt.co/es/deal/pl-lubkow-house-80k-151u
 
 ### Piso de cuatro estancias reformado y amueblado con balcón en Suwałki
 

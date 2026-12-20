@@ -35,7 +35,7 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 - [105.000 € · Casa de campo de 6 dormitorios en buen estado con jardín, terraza y chimenea en Piteglio, Toscana](https://realhunt.co/es/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Toscana · nota 89 · 260 m² · 6 dorm.
 - [85.000 € · Casa de 3 dormitorios en buen estado con terraza y terreno en San Venanzo, Umbría](https://realhunt.co/es/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbría · nota 89 · 166 m² · 3 dorm.
 
-[Las 117 casas en Italia](https://realhunt.co/es/homes/italy)
+[Las 125 casas en Italia](https://realhunt.co/es/homes/italy)
 
 [Gastos, impuestos y fuentes de Italia](https://realhunt.co/es/costs/italy) · [Calculadora de gastos de compra para Italia](https://realhunt.co/es/buying-costs/italy) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -43,12 +43,12 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 
 - [Italia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-italy)
 - [Italia vs Francia](https://realhunt.co/es/countries/france-vs-italy)
-- [Italia vs Suecia](https://realhunt.co/es/countries/italy-vs-sweden)
 - [Italia vs Estados Unidos](https://realhunt.co/es/countries/italy-vs-united-states)
+- [Italia vs Suecia](https://realhunt.co/es/countries/italy-vs-sweden)
 - [Italia vs España](https://realhunt.co/es/countries/italy-vs-spain)
 - [Italia vs Grecia](https://realhunt.co/es/countries/greece-vs-italy)
 - [Italia vs Polonia](https://realhunt.co/es/countries/italy-vs-poland)
-- [Italia vs Sudáfrica](https://realhunt.co/es/countries/italy-vs-south-africa)
+- [Italia vs Canadá](https://realhunt.co/es/countries/canada-vs-italy)
 
 ### Fuentes
 

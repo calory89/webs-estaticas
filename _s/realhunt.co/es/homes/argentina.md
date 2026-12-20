@@ -1,13 +1,13 @@
-Título: Casas en venta en Argentina (6, desde 71.063 €) · RealHunt
+Título: Casas en venta en Argentina (7, desde 71.063 €) · RealHunt
 URL: https://realhunt.co/es/homes/argentina
 Actualizado: 2026-12-20
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Argentina
 
-Lista cambiada por última vez el 18 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 
-6 viviendas desde 71.063 € mediana 106.798 €
+7 viviendas desde 71.063 € mediana 106.798 €
 
 ### Tres de esta lista
 
@@ -15,10 +15,10 @@ Lista cambiada por última vez el 18 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva71.063 €Casa de 2 dormitorios más apartamento en 697 m² en Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 dorm. · 711 €/m² · 6 días en RealHunt](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00)
 - [Más metros por el dineroNueva79.208 €Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garajeAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 660 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu)
 
-RealHunt tiene hoy 6 casas en venta en Argentina, con precios de 71.063 € a 186.896 €. La más barata cuesta 71.063 €: [Casa de 2 dormitorios más apartamento en 697 m² en Carlos Paz](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00), en Villa Carlos Paz (100 m², 2 dormitorios). El precio mediano es de 106.798 € (760 €/m²), frente a 93.200 € (773 €/m²) de las 2229 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 7 casas en venta en Argentina, con precios de 71.063 € a 186.896 €. La más barata cuesta 71.063 €: [Casa de 2 dormitorios más apartamento en 697 m² en Carlos Paz](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00), en Villa Carlos Paz (100 m², 2 dormitorios). El precio mediano es de 106.798 € (760 €/m²), frente a 93.425 € (723 €/m²) de las 2737 viviendas de RealHunt en 45 países.
 
 Viviendas
-6
+7
 
 Desde
 [71.063 €](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00)
@@ -39,7 +39,7 @@ Datos del 20 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 6 viviendas, de mejor a peor nota
+### Las 7 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Argentina)
 
@@ -48,9 +48,10 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 84Nueva84.548 €Casa de tres dormitorios con piscina y patio de barbacoaLongchamps, Buenos Aires120 m² · 3 dorm. · 705 €/m² · 2 días en RealHuntUna casa de una sola planta de aproximadamente 120 m² en Longchamps (Almirante Brown), en los suburbios del sur del Gran Buenos Aires, con una…](https://realhunt.co/es/deal/ar-longchamps-house-85k-c8u9)
 - [Nota 84Nueva186.896 €Casa de 4 dormitorios en dos parcelas con jardín y barbacoaAvellaneda, Buenos Aires246 m² · 4 dorm. · 760 €/m² · 6 días en RealHuntUna casa de 5 habitaciones en Avellaneda que ocupa dos parcelas: una con garaje para 3 coches, zona de barbacoa y jardín, la otra con jardín…](https://realhunt.co/es/deal/ar-avellaneda-house-187k-cwqa)
 - [Nota 83Nueva71.063 €Casa de 2 dormitorios más apartamento en 697 m² en Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 dorm. · 711 €/m² · 6 días en RealHuntUna casa principal de dos dormitorios más un apartamento anexable en la parte trasera tranquila de una manzana en el barrio Miguel Muñoz de Villa…](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00)
+- [Nota 82Nueva130.792 €Casa en muy buen estado con piscina, jardín y zona de barbacoaAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 1.090 €/m² · Añadida hoyUna casa en muy buen estado en Almirante Brown, al sur de Buenos Aires (Argentina), en una parcela de 364 m² con entrada privada detrás de una…](https://realhunt.co/es/deal/ar-almirante-brown-house-131k-dnxx)
 - [Nota 82Nueva151.645 €Casa de 3 dormitorios con vistas a la montaña y terrazaEpuyén, Cushamen180 m² · 3 dorm. · 842 €/m² · 10 días en RealHuntEsta casa de una sola planta tiene 3 dormitorios y 2 baños completos, uno de ellos en suite.](https://realhunt.co/es/deal/ar-epuyen-house-mountain-views-deck-152k)
 
-### Compara las 6 viviendas, de más barata a más cara
+### Compara las 7 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 760 €/m².
 
@@ -59,37 +60,38 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garaje en Almirante Brown](https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu) | Almirante Brown, Buenos Aires | 79.208 € | 120 m² | 660 €/m² | 3 | 85 | 18 dic 2026
 [Casa de tres dormitorios con piscina y patio de barbacoa en Longchamps](https://realhunt.co/es/deal/ar-longchamps-house-85k-c8u9) | Longchamps, Buenos Aires | 84.548 € | 120 m² | 705 €/m² | 3 | 84 | 18 dic 2026
 [Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos Aires](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k) | Burzaco, Buenos Aires Province | 106.798 € | 106 m² | 1.008 €/m² | 3 | 88 | 28 nov 2026
+[Casa en muy buen estado con piscina, jardín y zona de barbacoa en Almirante Brown](https://realhunt.co/es/deal/ar-almirante-brown-house-131k-dnxx) | Almirante Brown, Buenos Aires | 130.792 € | 120 m² | 1.090 €/m² | 3 | 82 | 20 dic 2026
 [Casa de 3 dormitorios con vistas a la montaña y terraza en Epuyén, Cushamen](https://realhunt.co/es/deal/ar-epuyen-house-mountain-views-deck-152k) | Epuyén, Cushamen | 151.645 € | 180 m² | 842 €/m² | 3 | 82 | 10 dic 2026
 [Casa de 4 dormitorios en dos parcelas con jardín y barbacoa en Avellaneda](https://realhunt.co/es/deal/ar-avellaneda-house-187k-cwqa) | Avellaneda, Buenos Aires | 186.896 € | 246 m² | 760 €/m² | 4 | 84 | 14 dic 2026
 
-### Las 6 viviendas en cifras
+### Las 7 viviendas en cifras
 
 - Tamaño: la mitad tiene 120 m² o más. La más grande tiene 246 m²: [Casa de 4 dormitorios en dos parcelas con jardín y barbacoa en Avellaneda](https://realhunt.co/es/deal/ar-avellaneda-house-187k-cwqa).
-- Dormitorios: 1 con 2 dormitorios, 4 con 3, 1 con 4 o más.
-- Tipo: 6 casas.
-- Entorno: 1 en pueblos, 5 en ciudad.
-- Dónde: Buenos Aires (3), Buenos Aires Province (1), Córdoba (1), Cushamen (1).
-- Extras que mencionan los anuncios: 4 con jardín, 4 con terraza, 3 con garaje, 2 con piscina, 1 con chimenea.
+- Dormitorios: 1 con 2 dormitorios, 5 con 3, 1 con 4 o más.
+- Tipo: 7 casas.
+- Entorno: 1 en pueblos, 6 en ciudad.
+- Dónde: Buenos Aires (4), Buenos Aires Province (1), Córdoba (1), Cushamen (1).
+- Extras que mencionan los anuncios: 5 con jardín, 5 con terraza, 3 con garaje, 3 con piscina, 1 con chimenea.
 - Notas: de 82 a 88 sobre 98. La de mejor nota: [Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos Aires](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k).
-- La más reciente, añadida el 18 de diciembre de 2026: [Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garaje en Almirante Brown](https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu). 6 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 20 de diciembre de 2026: [Casa en muy buen estado con piscina, jardín y zona de barbacoa en Almirante Brown](https://realhunt.co/es/deal/ar-almirante-brown-house-131k-dnxx). 7 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Argentina
 
 Región | Viviendas | Precio mediano
 Córdoba | 1 | 71.063 €
-[Buenos Aires](https://realhunt.co/es/homes/argentina/buenos-aires) | 3 | 84.548 €
 Buenos Aires Province | 1 | 106.798 €
+[Buenos Aires](https://realhunt.co/es/homes/argentina/buenos-aires) | 4 | 130.792 €
 Cushamen | 1 | 151.645 €
 
 ### En qué fijarse antes de comprar
 
-- En conjunto, estas viviendas puntúan más bajo en precio (47/100 de media) y más alto en cercanía a un aeropuerto (94/100).
+- En conjunto, estas viviendas puntúan más bajo en precio (45/100 de media) y más alto en cercanía a un aeropuerto (95/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Argentina?
 
-Los precios de venta van de 71.063 € a 186.896 € entre 6 viviendas. La mediana es de 106.798 € (760 €/m²).
+Los precios de venta van de 71.063 € a 186.896 € entre 7 viviendas. La mediana es de 106.798 € (760 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Argentina?
 
@@ -97,19 +99,21 @@ Casa de 2 dormitorios más apartamento en 697 m² en Carlos Paz, en Villa Carlos
 
 ### Más búsquedas en Argentina
 
-Por presupuesto [Menos de 100.000 € 3](https://realhunt.co/es/homes/argentina/under-100000) [Menos de 150.000 € 4](https://realhunt.co/es/homes/argentina/under-150000) [Menos de 200.000 € 6](https://realhunt.co/es/homes/argentina/under-200000)
+Por presupuesto [Menos de 100.000 € 3](https://realhunt.co/es/homes/argentina/under-100000) [Menos de 150.000 € 5](https://realhunt.co/es/homes/argentina/under-150000) [Menos de 200.000 € 7](https://realhunt.co/es/homes/argentina/under-200000)
 
-Por entorno [En ciudad 5](https://realhunt.co/es/homes/argentina/in-town)
+Por entorno [En ciudad 6](https://realhunt.co/es/homes/argentina/in-town)
 
-Por región [Buenos Aires 3](https://realhunt.co/es/homes/argentina/buenos-aires)
+Por dormitorios [3 dormitorios 5](https://realhunt.co/es/homes/argentina/3-bedroom)
 
-Por característica [Con jardín 4](https://realhunt.co/es/cheap-houses/with-garden-in-argentina) [Con terraza 4](https://realhunt.co/es/cheap-houses/with-a-terrace-in-argentina) [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-argentina)
+Por región [Buenos Aires 4](https://realhunt.co/es/homes/argentina/buenos-aires)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [Estados Unidos 173](https://realhunt.co/es/homes/united-states) [España 163](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 55](https://realhunt.co/es/homes/south-africa) [Japón 48](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 8](https://realhunt.co/es/homes/romania) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por característica [Con jardín 5](https://realhunt.co/es/cheap-houses/with-garden-in-argentina) [Con garaje 3](https://realhunt.co/es/cheap-houses/with-garage-in-argentina)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 6 de estas 6 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Estados Unidos 379](https://realhunt.co/es/homes/united-states) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 114](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Canadá 74](https://realhunt.co/es/homes/canada) [Sudáfrica 54](https://realhunt.co/es/homes/south-africa) [Tailandia 53](https://realhunt.co/es/homes/thailand) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 16](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Finlandia 9](https://realhunt.co/es/homes/finland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Estos anuncios proceden de green-acres.fr (5), green-acres.es (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 6 de estas 7 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+
+Estos anuncios proceden de green-acres.fr (6), green-acres.es (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Argentina](https://realhunt.co/es/alerts?country=Argentina)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Argentina#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Argentina)
 

@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 177 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 177 homes is €125,000 (€1,225 per m², from the 174 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 20 December 2026, RealHunt lists 200 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 200 homes is €125,000 (€1,097 per m², from the 197 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 177 |
+| Homes on RealHunt | 200 |
 | Median asking price | €125,000 |
-| Median price per m² | €1,225 (174 homes with a known size) |
-| Median size | 100 m² |
+| Median price per m² | €1,097 (197 homes with a known size) |
+| Median size | 111 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 7.5–14% of the price (as of 2026) |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 177 homes, best score first
+## The 200 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -232,6 +232,14 @@ Bright and easygoing, this one-bedroom home in Alicante pairs open-plan living w
 
 https://realhunt.co/deal/DcazSjCjUUx
 
+### Furnished 200-year-old village house with seven bedrooms and a 180 m² patio in Rodriguillo
+
+€125,000 · Rodriguillo, Pinoso, Alicante · 460 m² · 7 bedrooms · RealHunt score 89 · added 2026-12-20
+
+A village house more than 200 years old in Rodriguillo, a quiet hamlet a short drive from Pinoso (Alicante), sold fully furnished. Seven bedrooms and a bathroom; the upper floor has been renovated with a new roof and new windows and is lived in, while the lower floor still needs renovating. A big garage, mains water and electricity, and two patios, one of them about 180 m² at ground level with room for a pool. Asking €125,000, about €272/m².
+
+https://realhunt.co/deal/es-rodriguillo-house-125k-i4n3
+
 ### Fully renovated 227 m² house with a 70 m² patio and barbecue
 
 €145,000 · Alzira, Valencia · 227 m² · 2 bedrooms · RealHunt score 89 · added 2026-10-07
@@ -408,6 +416,14 @@ A 113 m² house in the Alquerieta area of Alzira, fully renovated from the wirin
 
 https://realhunt.co/deal/es-alzira-renovated-91k-189401106
 
+### Large cortijo in good condition with far sea views on the edge of a hamlet near Taberno
+
+€130,000 · Taberno, Almería · 295 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A large cortijo of 295 m² in good condition on the edge of a small hamlet in the Taberno district (Almería), with long views to the sea. It is split into two floors, useful for extended family. An arched covered terrace runs the full width of the front, then a generous hall, double bedrooms, a dining room, a store room and an internal door to the garage, with parking in front. Taberno is 7 minutes away, Huércal-Overa 15 minutes and the coast at Vera Playa under 40 minutes. Asking €130,000, about €441/m².
+
+https://realhunt.co/deal/es-taberno-farmhouse-130k-2hyr
+
 ### Fully renovated stone house with beams and a fireplace near Valladolid
 
 €138,000 · Velliza, Valladolid (about 25 min from Valladolid) · 124 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-14
@@ -415,6 +431,14 @@ https://realhunt.co/deal/es-alzira-renovated-91k-189401106
 A characterful 124 m² house with thick stone walls in the village of Velliza, about 20 km from Valladolid. Completely renovated, including floors, doors, bathrooms and windows, with exposed beams and stone throughout. Downstairs, a large living-dining room with a fireplace, an office-style kitchen, a bathroom and direct access to the garage; upstairs, a spacious sitting room now used as a bedroom, two more bedrooms and a full bathroom. New pellet-stove heating plus electric radiators. No garden or patio. Valladolid is about 25 minutes by car. Asking €138,000, about €1,113/m².
 
 https://realhunt.co/deal/es-velliza-stone-house-138k-189374812
+
+### Six-bedroom country house with a vine-covered terrace in a hamlet near Huércal-Overa
+
+€145,000 · Huércal-Overa, Almería · 319 m² · 6 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A house of 319 m² on a 527 m² plot in a small hamlet near Huércal-Overa (Almería), where the baker and fishmonger call regularly and a bus runs twice a week into town. A small kitchen that works but could be updated, a bright living and dining room, a large accessible bathroom and two double bedrooms downstairs, with more bedrooms and living space upstairs. A terrace, a garden and a garage. The beaches of Almería are 20 to 30 minutes away by car. Asking €145,000, about €455/m².
+
+https://realhunt.co/deal/es-huercal-overa-house-145k-n2ms
 
 ### In good condition 1-bedroom country house with pool and garden in Fortuna, Murcia
 
@@ -439,6 +463,14 @@ https://realhunt.co/deal/es-estremera-180k-760516
 €52,000 for 45 m² and 1 bedroom in Arcos de la Frontera (Cádiz), about €1,156/m². About 40 km from the coast (straight line). With patio. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-arcos-de-la-frontera-52k-51177
+
+### 1850 village house ready to move into with five bedrooms and a terrace in El Pinell de Brai
+
+€65,000 · El Pinell de Brai, Tarragona · 138 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A village house built in 1850 in the centre of El Pinell de Brai (Tarragona), 138 m² over three floors and ready to move into, with the structure and roof in very good condition. An entrance with a cellar, a full bathroom and a storeroom; a separate rustic kitchen and a double bedroom on the first floor; two bedrooms and a toilet on the second; and two more bedrooms and the terrace at the top. A wine-growing village in the Terra Alta, near the Ebro. Asking €65,000, about €471/m².
+
+https://realhunt.co/deal/es-el-pinell-de-brai-house-65k-2ym1
 
 ### Townhouse with former bar, patio and roof solarium in Tolox, Málaga, Andalusia
 
@@ -480,6 +512,22 @@ This is a village house with history, originally built in 1850 and spread across
 
 https://realhunt.co/deal/es-jijona-village-house-wooden-beams-terrace-125k
 
+### 1920 village house with a patio, bread oven and mountain views in Casas del Señor
+
+€134,900 · Casas del Señor, Monóvar, Alicante · 296 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A character house from 1920 of about 296 m² built in the village of Casas del Señor (Monóvar, Alicante), within walking distance of the church, with views of the mountains from the upper floor. Five bedrooms, a bathroom, a patio and an old bread oven. It needs renovating. Optional extras: a large garage with a covered area across the street for €25,000 more and a rustic plot of about 3,000 m² behind the house for €17,000 more. Asking €134,900, about €456/m².
+
+https://realhunt.co/deal/es-casas-del-senor-house-135k-v3sx
+
+### Corner townhouse with five bedrooms, a patio and a garage in Pinoso
+
+€142,500 · Pinoso, Alicante · 313 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A corner townhouse of 313 m² over two floors in a central but quiet part of Pinoso (Alicante), with everyday shops nearby. Five bedrooms and two bathrooms, one en suite; a central hall large enough for a sitting area, a spacious living room, a kitchen opening onto a patio with its own street door and an extra room that could be another bedroom. A garage and a terrace. Dated inside, with room to modernise to your taste. Asking €142,500, about €455/m².
+
+https://realhunt.co/deal/es-pinoso-townhouse-142k-udnz
+
 ### Remodelled three-bedroom penthouse with a 40 m² private roof terrace in Santomera
 
 €145,000 · Central Santomera, Murcia (about 15 min from Murcia) · 145 m² · 3 bedrooms · RealHunt score 86 · added 2026-10-14
@@ -495,6 +543,14 @@ https://realhunt.co/deal/es-santomera-penthouse-145k-161987047
 A generous 150 m² flat in the heart of Bigastro, close to shops, schools and green areas: a living room opening onto a balcony, a separate dining area, a modern dark-wood kitchen with gas hob and built-in oven, three large bedrooms with fitted wardrobes and two full bathrooms, one en suite with a bathtub. Air conditioning, a laundry, a lift and a parking space. Well kept and ready to move into. Orihuela is next door and Murcia about 25 minutes away. Asking €145,000, about €967/m².
 
 https://realhunt.co/deal/es-bigastro-150m2-145k-190315743
+
+### Stately 360 m² village house with original hydraulic tiles and a grand staircase in Santa Fe de Mondújar
+
+€145,000 · Santa Fe de Mondújar, Almería · 361 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A stately house of about 360 m² in Santa Fe de Mondújar (Almería), built for local gentry and with its period features intact: original hydraulic tiled floors, fine wooden doors, high ceilings and a spectacular staircase. Six bedrooms, two bathrooms, parquet, a terrace, a balcony and a garden, with wide views; Gádor is a few minutes away by car. Asking €145,000, about €402/m².
+
+https://realhunt.co/deal/es-santa-fe-de-mondujar-house-145k-5y3b
 
 ### Country house with pool, fireplace and valley views, 30 minutes from Valencia
 
@@ -600,6 +656,14 @@ https://realhunt.co/deal/es-sant-jaume-d-enveja-91k-15282
 
 https://realhunt.co/deal/es-el-ejido-98k-28806
 
+### Renovated six-bedroom townhouse with a fireplace and three bathrooms in the heart of Arbuniel
+
+€105,000 · Arbuniel, Cambil, Jaén · 171 m² · 6 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A renovated townhouse over three floors in the heart of Arbuniel (Cambil, Jaén), in the olive-growing hills south of Jaén, keeping its original character with modern touches. Ground floor: a large kitchen, a living room with a fireplace, a dressing room and two bathrooms; first floor: a main bedroom with its own balcony, a second bedroom with an en suite bathroom, a sitting room and a patio; second floor: four more bedrooms, two of them in the attic. Parquet floors and air conditioning. Asking €105,000, about €614/m².
+
+https://realhunt.co/deal/es-arbuniel-townhouse-105k-6jqn
+
 ### Beachfront flat on the Mar Menor with a tourist licence
 
 €116,500 · Los Urrutias, Cartagena, Murcia · 70 m² · 2 bedrooms · RealHunt score 85 · added 2026-10-30
@@ -607,6 +671,22 @@ https://realhunt.co/deal/es-el-ejido-98k-28806
 A bright 70 m² two-bedroom flat just 10 m from the Mar Menor beach with no road in between, renovated in 2018. First floor with a lift, sea-view balcony, and it is sold with a tourist rental licence. Asking €116,500, about €1,664/m².
 
 https://realhunt.co/deal/es-los-urrutias-beachfront-tourist-licence-116k
+
+### Very large six-bedroom village house over the Guadiaro river in Cortes de la Frontera
+
+€125,000 · Cortes de la Frontera, Málaga · 215 m² · 6 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A very large village house of 215 m² over three floors in Cortes de la Frontera (Málaga), overlooking the Guadiaro river valley in the Serranía de Ronda. Six bedrooms and three bathrooms, an open-plan equipped kitchen, a terrace, a balcony and a small garden; the agent suggests it could be split into three separate apartments. Ronda is about 30 minutes away. Asking €125,000, about €581/m².
+
+https://realhunt.co/deal/es-cortes-de-la-frontera-house-125k-y6a4
+
+### Six-bedroom village house with a stone oven, two living rooms and a garage in Macisvenda
+
+€131,000 · Macisvenda, Abanilla, Murcia · 353 m² · 6 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A large village house of 353 m² in Macisvenda, in the municipality of Abanilla (Murcia), keeping typical Mediterranean features. Six bedrooms, a full bathroom, a main living room and a second living and dining room, and a fitted kitchen with a fireplace and a traditional stone oven. A terrace, a lower patio that brings light into the house and a garage. Asking €131,000, about €371/m².
+
+https://realhunt.co/deal/es-macisvenda-house-131k-vv86
 
 ### Townhouse with covered terrace and countryside views in El Colmenar, Málaga, Andalusia
 
@@ -616,6 +696,14 @@ Two-storey townhouse in the white village of El Colmenar, with 158 m2 of living 
 
 https://realhunt.co/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
 
+### Traditional seven-bedroom townhouse with hydraulic tiles and a garage in central Pinoso
+
+€135,000 · Pinoso, Alicante · 322 m² · 7 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A large traditional townhouse of 322 m² in the centre of Pinoso (Alicante), a short walk from the town hall, shops and cafés. Ground floor: an entrance hall, two bedrooms, a living room with a fireplace, a kitchen, a bathroom, a storeroom and the original staircase; upstairs several more bedrooms and a very large room with four balconies over the street. Original hydraulic tiled floors, old wooden doors, a wrought iron staircase and high ceilings; a terrace and a garage. It needs renovating. Asking €135,000, about €419/m².
+
+https://realhunt.co/deal/es-pinoso-townhouse-135k-vp24
+
 ### Spacious 6-bedroom house with garage and fireplace in Zurgena, Almería
 
 €139,000 · Zurgena, Almería, Andalusia · 335 m² · 6 bedrooms · RealHunt score 85 · added 2026-11-28
@@ -623,6 +711,14 @@ https://realhunt.co/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
 Spacious village house in Zurgena with 335 m2 of living space spread over several floors. It has six bedrooms and two bathrooms, including two en-suite bathrooms, one with a shower and one with a bathtub. Highlights include high ceilings, a central staircase, Andalusian-style flooring and a fireplace in a storage room. A garage is reached directly from the kitchen, and the village offers all essential services within easy reach. Asking €139,000, about €415/m².
 
 https://realhunt.co/deal/es-zurgena-spacious-village-house-garage-fireplace-139k
+
+### Off-grid cave house with solar power, its own water and 6,370 m² of land near La Romana
+
+€144,500 · La Romana, Alicante · 260 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-20
+
+An unusual cave house just outside La Romana (Alicante), in quiet countryside with mountain views, where only the white façade shows from outside. Inside, curved walls and rounded openings, a living room with an open fire, two bedrooms, a bathroom, a separate toilet and a cellar; a small covered terrace at the front. It runs fully off-grid on solar panels and its own water supply, so running costs are low, and sits on about 6,370 m² of land. Cave homes keep an even temperature all year. Asking €144,500, about €556/m².
+
+https://realhunt.co/deal/es-la-romana-house-144k-l7pt
 
 ### Renovated two-floor house with terrace in Piles, a quiet Valencian town by the sea
 
@@ -768,6 +864,22 @@ A cosy renovated house in Tocón de Quéntar, in the hills east of Granada. 72 m
 
 https://realhunt.co/deal/es-tocon-de-quentar-105k-063140
 
+### Three-bedroom townhouse with a garage, patio and terrace to renovate in central Pinoso
+
+€125,000 · Pinoso, Alicante · 268 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A townhouse of 268 m² in the centre of Pinoso (Alicante), about 200 m from the nearest shops: a living room, a dining room with a fireplace, three bedrooms and a bathroom, plus a patio, a terrace, a storeroom and a private garage. It needs a full renovation; water and electricity are disconnected but can be reconnected and it is on mains sewerage. Asking €125,000, about €466/m².
+
+https://realhunt.co/deal/es-pinoso-townhouse-125k-gh63
+
+### Detached three-bedroom house with a roof terrace and 4,300 m² of land in Vélez-Rubio
+
+€129,000 · Vélez-Rubio, Almería · 217 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A detached house of 217 m² in a raised position on the edge of Vélez-Rubio (Almería), with far views over open country and the town, yet within walking distance of shops. A covered porch, a hall, a large lounge and dining room, three double bedrooms, a shower room, a kitchen with a pantry and a second kitchen with a fireplace that leads to a large garage. A storeroom and a roof terrace upstairs, and about 4,300 m² of land. Asking €129,000, about €594/m².
+
+https://realhunt.co/deal/es-velez-rubio-house-129k-m66f
+
 ### Renovated 3-bedroom house with countryside views and land in Pinoso, Alicante
 
 €129,000 · Pinoso, Alicante · 104 m² · 3 bedrooms · RealHunt score 84 · added 2026-11-28
@@ -775,6 +887,14 @@ https://realhunt.co/deal/es-tocon-de-quentar-105k-063140
 This renovated house in the hamlet of Casas Pastor, near Pinoso, is move-in ready. It has 3 bedrooms and 2 bathrooms, a bright kitchen, a living room with a wood stove, and a conservatory overlooking the patio. The upper floor has a balcony with countryside views. The land is 1,292 sq ft, with a courtyard and an outbuilding. Heating is by oil with an electric boiler, and the home is connected to water and electricity. Asking €129,000, about €1,240/m².
 
 https://realhunt.co/deal/es-pinoso-renovated-village-house-countryside-views-129k
+
+### Cave house of three linked caves with four bedrooms on a 1,000 m² plot in Benamaurel
+
+€129,500 · Benamaurel, Granada · 500 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A cave house made of three connected caves, over 500 m² in all, on a plot of more than 1,000 m² in the cave quarter of Benamaurel (Granada). Four generous bedrooms, a large living room, a kitchen and a bathroom that both need renovating, and more than ten further rooms; at the top of the hill two large stores or garages of about 130 m². Two separate access roads, from the south and the north. Cave homes keep an even temperature all year. Asking €129,500, about €259/m².
+
+https://realhunt.co/deal/es-benamaurel-house-130k-na9t
 
 ### Renovated 3-bedroom cave house with courtyard and terrace in Castilléjar, Granada
 
@@ -792,6 +912,14 @@ This country house in Barinas has three bedrooms, one bathroom and a bright open
 
 https://realhunt.co/deal/es-barinas-country-house-mountain-views-fireplace-134k
 
+### Country house with sweeping views, a solar carport and 3,160 m² of land outside Oria
+
+€139,950 · Oria, Almería · 185 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A characterful country house of 185 m² in the hills just outside Oria (Almería), with three or four bedrooms, two bathrooms, a fireplace, a terrace and a balcony, on a plot of about 3,160 m² with wide views. Shaded parking under a carport fitted with solar panels and a storage shed. Oria is 15 minutes away and the market town of Albox under 30; the last 5 km of the drive are on a dry riverbed track. Asking €139,950, about €756/m².
+
+https://realhunt.co/deal/es-oria-house-140k-hrrf
+
 ### Move-in ready furnished cave house with mountain views in Freila, Granada
 
 €140,000 · Freila, Granada · 135 m² · 4 bedrooms · RealHunt score 84 · added 2026-11-27
@@ -799,6 +927,14 @@ https://realhunt.co/deal/es-barinas-country-house-mountain-views-fireplace-134k
 Fully furnished cave house with 135 m2 of living space, four bedrooms and one bathroom, ready for immediate occupancy. The kitchen is fully equipped and includes a characterful fireplace, traditional tilework and wooden shutters. A spacious patio with a BBQ area and parking overlooks the mountains and Andalusian countryside. The house sits on a quiet street on the edge of Freila, with Baza about 15 minutes away and Granada around 1.5 hours by car. The natural insulation keeps temperatures pleasant year-round. Asking €140,000, about €1,037/m².
 
 https://realhunt.co/deal/es-freila-furnished-cave-house-mountain-views-140k
+
+### Five-bedroom village townhouse with its own stair to each floor, a porch and land in Càlig
+
+€150,000 · Càlig, Castellón · 280 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A townhouse over several floors in Càlig (Castellón), a village inland from Vinaròs and Benicarló, with a side staircase that reaches every floor from outside, so each level can be used on its own. Ground floor: a large living room, a kitchen and a bathroom opening to a porch and an enclosed piece of land at the back; first floor: bedrooms, a full bathroom and a kitchen and dining room with a fireplace, plus a balcony; more rooms above. About 1,000 m² of land in all. Asking €150,000, about €536/m².
+
+https://realhunt.co/deal/es-calig-townhouse-150k-pnuc
 
 ### 3-bedroom house with fireplace and mountain views in Abanilla, Murcia
 
@@ -872,6 +1008,14 @@ One of the largest flats with the best sea views in the Aguamarina complex in Go
 
 https://realhunt.co/deal/es-golf-del-sur-250k-061726
 
+### Fully restored town house with a plunge pool and castle views in the old town of Sax
+
+€75,000 · Sax, Alicante · 80 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A fully restored town house of 80 m² in the old town of Sax (Alicante), close to shops, bars and restaurants and a short walk from the steps up to the castle, with views of it. New wiring and plumbing, original charm kept, two bedrooms, two bathrooms and a small pool; ready to move into. Parking is 100 m away on a quiet street. Asking €75,000, about €938/m².
+
+https://realhunt.co/deal/es-sax-house-75k-guti
+
 ### 1-bedroom country house in Polaciones
 
 €76,000 · Polaciones, Cantabria, Spain · 70 m² · 1 bedrooms · RealHunt score 83 · added 2026-10-01
@@ -919,6 +1063,14 @@ https://realhunt.co/deal/es-torrevieja-99k-86111
 €99,950 for 57 m² and 2 bedrooms in San Pedro del Pinatar (Murcia), about €1,754/m². About 1000 m from the sea. With terrace. Ready to move in: listed in good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-san-pedro-del-pinatar-99k-91782
+
+### Move-in ready village house with a big roof terrace half an hour from the beach in Arenas
+
+€116,000 · Arenas, Málaga · 120 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A traditional village house of about 120 m² in Arenas, in the Axarquía hills of Málaga, half an hour from the beach and Vélez-Málaga. A shady private patio with a utility room and WC, a very large living room, a characterful kitchen, two bedrooms in a separate wing and upstairs the main bedroom and a fitted bathroom; a door from the landing leads to a big roof terrace with mountain views. Original features kept, modern enough to move straight into, with air conditioning in the lounge, mains water and electricity and internet available. Asking €116,000, about €967/m².
+
+https://realhunt.co/deal/es-arenas-townhouse-116k-0k3w
 
 ### Fully renovated 3-bedroom house with terrace and views in Algueña, Alicante
 
@@ -1048,6 +1200,22 @@ https://realhunt.co/deal/es-roses-97k-57061
 
 https://realhunt.co/deal/es-garrucha-98k-95417
 
+### Five-bedroom village house with a fireplace, a barbecue terrace and a two-car garage in La Garapacha, Fortuna
+
+€119,000 · Fortuna, Murcia · 128 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A village house of 128 m² on two floors on a 319 m² plot in La Garapacha (Fortuna, Murcia), at the foot of the mountains. A main living room, a second sitting room with a fireplace, a games room or office, a large kitchen with a pantry, a shower room and a bathroom with a tub, five bedrooms, a big veranda, a terrace with a barbecue, a back courtyard with room for a pool and a closed garage for two cars. It needs renovation. Asking €119,000, about €930/m².
+
+https://realhunt.co/deal/es-fortuna-house-119k-idwr
+
+### Large 1960 village house with a patio and a storage basement in the centre of Colmenar
+
+€125,000 · Colmenar, Málaga · 165 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A large village house from 1960 in the centre of Colmenar, in the Axarquía hills about 35 minutes from Málaga, with 165 m² of living space (about 195 m² built) on an 80 m² plot. An open living area, two more rooms, an office or library and a kitchen onto a large patio on the ground floor; four bedrooms upstairs with room for another bathroom; a big storage area below. Close to schools, shops and a pharmacy. It needs renovation to be comfortable, which is why it is cheap. Asking €125,000, about €758/m².
+
+https://realhunt.co/deal/es-colmenar-house-125k-lr4h
+
 ### Renovated house with beams and terrace in Hondón de los Frailes, Costa Blanca, Alicante
 
 €129,950 · Hondón de los Frailes, Costa Blanca, Alicante · 100 m² · 3 bedrooms · RealHunt score 82 · added 2026-11-27
@@ -1160,6 +1328,14 @@ https://realhunt.co/deal/es-torrevieja-torresol-studio-pool-99k
 
 https://realhunt.co/deal/es-torrevieja-99k-92433
 
+### Four-bedroom mountain village house with 444 m² of barns and stables in Cabrillanes
+
+€115,000 · Cabrillanes, León · 139 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A 139 m² house on two floors in Cabrillanes, a village in the Babia mountains of León 16 km from Villablino, on a 1,501 m² property that also includes about 444 m² of storage buildings, two garages and old stables. Ground floor: a kitchen, a living room, a pantry and a toilet; upstairs four bedrooms, a full bathroom, a second pantry and a second living room. PVC windows and doors, coal and wood heating, an old smoke kitchen, a yard and a large garden. The village has a pharmacy, a doctor and a bar. Asking €115,000, about €827/m².
+
+https://realhunt.co/deal/es-cabrillanes-house-115k-brnr
+
 ### Renovated 3-bedroom house with terrace and fireplace in Jijona, Alicante, Valencian Community
 
 €119,500 · Jijona, Alicante, Valencian Community · 96 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-28
@@ -1167,6 +1343,14 @@ https://realhunt.co/deal/es-torrevieja-99k-92433
 Renovated house in the old town of Jijona, spread across several floors. It has three bedrooms, each with its own bathroom, and a separate kitchen on the main floor. Each floor has its own lockable door, and the third floor includes an independent space. The upper floor has a terrace, and the house also has a fireplace, with about 96 m² of built area. The property is close to shops, restaurants and public services. Asking €119,500, about €1,245/m².
 
 https://realhunt.co/deal/es-jijona-renovated-house-terrace-fireplace-120k
+
+### Fully renovated five-level village house with a pellet stove and a tourist licence in Ponts
+
+€120,000 · Ponts, Lleida · 131 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A village house in the centre of Ponts (Lleida), renovated in full and ready to move into, with a tourist licence in place. Five floors: an entrance and laundry room leading to the old cellar; a living and dining room with an open kitchen, a pellet stove and a shower room; a large bedroom; a bedroom and sitting room with plumbing ready for a second bathroom; and an attic room at the top. Parquet floors and wood heating. Asking €120,000, about €916/m².
+
+https://realhunt.co/deal/es-ponts-townhouse-120k-vi0r
 
 ### Turnkey furnished 1-bedroom house with garden and pool in El Ronquillo, Seville
 

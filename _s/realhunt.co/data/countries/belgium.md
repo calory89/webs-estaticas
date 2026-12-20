@@ -1,6 +1,6 @@
 # Cheap homes in Belgium: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 3 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 3 homes is €249,000 (€761 per m², from the 3 homes with a known size); the cheapest costs €99,000 and the most expensive €249,900. With 3 homes this is a small sample, so the median for Belgium is a rough guide.
+On 20 December 2026, RealHunt lists 4 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 4 homes is €249,000 (€1,131 per m², from the 4 homes with a known size); the cheapest costs €99,000 and the most expensive €249,900. With 4 homes this is a small sample, so the median for Belgium is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/belgium · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://realhunt.co/data/countries/belgium.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
+| Homes on RealHunt | 4 (small sample) |
 | Median asking price | €249,000 |
-| Median price per m² | €761 (3 homes with a known size) |
+| Median price per m² | €1,131 (4 homes with a known size) |
 | Median size | 199 m² |
 | Cheapest and most expensive | €99,000 · €249,900 |
 | Median RealHunt score (70 to 98) | 85 |
 | Date of these figures | 20 December 2026 |
 
-## The 3 homes, best score first
+## The 4 homes, best score first
 
 ### 4-bedroom house with annex in a 2,773 m² private park in Herstal, Liège
 
@@ -34,6 +34,14 @@ https://realhunt.co/deal/be-herstal-house-99k-wi6v
 A spacious three-sided house with 230 m² of living space, 5 bedrooms, 130 m² of outbuildings and a terrace on a 1,836 m² plot in Blaton, partly renovated. Photos show beamed ceilings, a large living room with a fireplace, a fitted kitchen and a conservatory. Asking €249,000, about €761/m².
 
 https://realhunt.co/deal/be-blaton-house-249k-5ri0
+
+### Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of Herstal
+
+€199,000 · Herstal, Liège · 176 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A spacious house of 176 m² on a 225 m² plot very close to the centre of Herstal, near Liège. An entrance hall, a living room, a large kitchen onto the terrace and garden and a storeroom on the ground floor; two bedrooms of 21 and 14 m² and a bathroom with a shower and a bath on the first floor; a 35 m² bedroom on the second floor that could be split in two; cellars below. Oil central heating, double glazing and a roof in good condition; the wiring needs bringing up to code and it needs renovating (energy rating F). Asking €199,000, about €1,131/m².
+
+https://realhunt.co/deal/be-herstal-house-199k-3vmd
 
 ### Renovated 112 m² town-centre flat with energy rating A in Marche-en-Famenne
 

@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 48 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 48 casas es de 140.000 € (1.221 € por m², calculado con las 48 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 50 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 50 casas es de 140.000 € (1.190 € por m², calculado con las 50 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 48 |
+| Casas en RealHunt | 50 |
 | Precio de salida mediano | 140.000 € |
-| Precio mediano por m² | 1.221 € (48 casas de superficie conocida) |
+| Precio mediano por m² | 1.190 € (50 casas de superficie conocida) |
 | Superficie mediana | 123 m² |
 | La más barata y la más cara | 41.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 48 casas, de mejor a peor nota
+## Las 50 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda
 
@@ -142,6 +142,14 @@ Casa alentejana típica de una planta en Penilhos, a unos 20 km de Mértola y 25
 
 https://realhunt.co/es/deal/pt-mertola-68k-313027
 
+### Casa de campo unifamiliar de dos plantas con chimenea y cuatro parcelas rústicas cerca de los paseos del Gresso
+
+84.900 € · Junqueira, Vale de Cambra · 154 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Una casa de campo unifamiliar de dos plantas de 154 m² en un lugar rural tranquilo de Junqueira, Vale de Cambra (Aveiro, Portugal), a diez minutos de los paseos del río Gresso. Arriba una cocina abierta con chimenea, un horno y un entresuelo, tres dormitorios y un cuarto de baño; abajo la entrada y mucho espacio de almacenamiento y lavandería. Un garaje, una tienda, dependencias para una cocina de verano y cuatro parcelas rústicas incluidas. Necesita remodelación (calificación energética F). Pidiendo 84.900 €, unos 551 €/m².
+
+https://realhunt.co/es/deal/pt-vale-de-cambra-house-85k-msqf
+
 ### Casa de pueblo alentejana totalmente reformada con techos de madera en Chança, Alter do Chão
 
 115.000 € · Chança, Alter do Chão, Portalegre · 130 m² · nota RealHunt 87 · añadida el 2026-11-14
@@ -197,6 +205,14 @@ https://realhunt.co/es/deal/pt-sao-giao-mountain-views-stone-house-land-100k
 Esta casa de piedra totalmente reformada está lista para entrar a vivir y se divide en dos unidades independientes. La unidad principal tiene cocina y salón abiertos, un dormitorio y un baño, y la unidad secundaria es una suite privada. Las zonas exteriores incluyen un patio privado, un porche cubierto, una zona de barbacoa y aparcamiento, además de 2.314 sq ft de terreno. La calefacción es una estufa de leña, y ambas unidades tienen aire acondicionado. El pueblo está cerca de Pinhel. Precio 142.900 €, unos 1.162 €/m².
 
 https://realhunt.co/es/deal/pt-cidadelhe-renovated-stone-house-courtyard-143k
+
+### Casa de pueblo con balcón, anexo y parcela de 606 m² en Trás-os-Montes
+
+47.000 € · Paradinha de Besteiros, Macedo de Cavaleiros · 93 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa de dos plantas de 93 m² en una parcela de 606 m² en Paradinha de Besteiros (parroquia de Morais, Macedo de Cavaleiros), en los paisajes de Trás-os-Montes en el nordeste de Portugal, a unos 18 km de la localidad. Dos dormitorios, una sala de estar, una cocina y un balcón en la planta superior, tres trasteros abajo y un anexo independiente, con aproximadamente 499 m² de espacio exterior para un jardín o huerta. Necesita reformas, que es la razón por la que es barata. Se pide €47.000, aproximadamente €505/m².
+
+https://realhunt.co/es/deal/pt-macedo-de-cavaleiros-house-47k-dpfx
 
 ### Casa de pueblo recién pintada de tres dormitorios junto a los lagos del Sabor
 

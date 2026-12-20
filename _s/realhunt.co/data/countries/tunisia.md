@@ -1,6 +1,6 @@
 # Cheap homes in Tunisia: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 13 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 13 homes is €102,734 (€542 per m², from the 12 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
+On 20 December 2026, RealHunt lists 14 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 14 homes is €102,734 (€505 per m², from the 13 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
 
 Source: RealHunt, https://realhunt.co/homes/tunisia · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 13 |
+| Homes on RealHunt | 14 |
 | Median asking price | €102,734 |
-| Median price per m² | €542 (12 homes with a known size) |
-| Median size | 245 m² |
+| Median price per m² | €505 (13 homes with a known size) |
+| Median size | 240 m² |
 | Cheapest and most expensive | €25,159 · €205,486 |
 | Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 20 December 2026 |
 
-## The 13 homes, best score first
+## The 14 homes, best score first
 
 ### Arab-style villa with arched courtyard, roof terrace and sea views in El Haouaria
 
@@ -106,6 +106,14 @@ https://realhunt.co/deal/tn-flouka-villa-196k-e26o
 A charming detached Djerbian houch with a swimming pool in Houmt Souk, close to all amenities, with 3 bedrooms and about 250 m². Photos show a whitewashed courtyard around the pool, blue doors, arches and traditional tiled floors. Asking €135,438, about €542/m².
 
 https://realhunt.co/deal/tn-houmt-souk-house-135k-96nv
+
+### Holiday house on an 850 m² plot 200 m from the sea in Menzel Temime
+
+€75,786 · Menzel Temime, Nabeul · 150 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A house of 150 m² on an 850 m² plot in Menzel Temime, on the Cap Bon peninsula of Tunisia, about 200 m from the sea. Two bedrooms and two bathrooms, a large garden with room for a swimming pool, and title documents in order according to the agent. Suited to a second home or family holidays by the beach. Asking about €75,786 (Green-Acres conversion from dinars), about €505/m².
+
+https://realhunt.co/deal/tn-menzel-temime-house-76k-qbcq
 
 ### Renovated 3-bedroom villa with swimming pool near Midoun, Djerba
 

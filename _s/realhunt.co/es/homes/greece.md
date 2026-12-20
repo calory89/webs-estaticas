@@ -1,40 +1,40 @@
-Título: Casas en venta en Grecia (84, desde 50.000 €) · RealHunt
+Título: Casas en venta en Grecia (123, desde 38.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/greece
 Actualizado: 2026-12-20
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Grecia
 
-Lista cambiada por última vez el 14 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 
-84 viviendas desde 50.000 € mediana 145.000 €
+123 viviendas desde 38.000 € mediana 115.000 €
 
 ### Tres de esta lista
 
 - [Mejor nota85.000 €Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, MeseniaSperchogeia, Peloponeso200 m² · 3 dorm. · 425 €/m² · 22 días en RealHunt](https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k)
-- [La más barataNueva50.000 €Casa de dos niveles de 1955 cerca del marCharakopio, Koroni170 m² · 294 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe)
-- [Más metros por el dineroNueva55.000 €Casa de pueblo de piedra en una parcela de 330 m² en Krokees, PeloponesoKrokees, Laconia176 m² · 2 dorm. · 313 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/gr-krokees-house-55k-x8jw)
+- [La más barataNueva38.000 €Casa de piedra de dos niveles con árboles de cítricos, terraza en la azotea y segundo jardín a 7 km del marLapithos, Creta95 m² · 1 dorm. · 400 €/m² · Añadida hoy](https://realhunt.co/es/deal/gr-lapithos-house-38k-f2rt)
+- [Más metros por el dineroNueva50.000 €Casa de dos niveles de 1955 cerca del marCharakopio, Koroni170 m² · 294 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe)
 
-RealHunt tiene hoy 84 casas en venta en Grecia, con precios de 50.000 € a 230.000 €. La más barata cuesta 50.000 €: [Casa de dos niveles de 1955 cerca del mar en Charakopio, Koroni](https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe), en Charakopio (170 m²). El precio mediano es de 145.000 € (1.400 €/m²), frente a 93.200 € (773 €/m²) de las 2229 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 123 casas en venta en Grecia, con precios de 38.000 € a 230.000 €. La más barata cuesta 38.000 €: [Casa de piedra de dos niveles con árboles de cítricos, terraza en la azotea y segundo jardín a 7 km del mar](https://realhunt.co/es/deal/gr-lapithos-house-38k-f2rt), en Lapithos (95 m², 1 dormitorio). El precio mediano es de 115.000 € (1.161 €/m²), frente a 93.425 € (723 €/m²) de las 2737 viviendas de RealHunt en 45 países.
 ¿Puedes comprar aquí? Lee esto primero
 Sí. Los compradores de fuera de la UE y EFTA necesitan un permiso para comprar en zonas fronterizas designadas (partes del norte de Grecia e islas del Egeo oriental como el Dodecaneso y Rodas). El gobierno ha anunciado un impuesto de transferencia del 15% para compradores no comunitarios de viviendas a partir del 1 de enero de 2027, aún no definitivo en septiembre de 2026.
 
 [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Grecia
 
 Viviendas
-84
+123
 
 Desde
-[50.000 €](https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe)
+[38.000 €](https://realhunt.co/es/deal/gr-lapithos-house-38k-f2rt)
 
 Precio mediano
-145.000 €
+115.000 €
 
 Mediana por m²
-1.400 €/m²
+1.161 €/m²
 
 Tamaño mediano
-100 m²
+105 m²
 
 Mejor nota
 96
@@ -49,7 +49,7 @@ Datos del 20 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 84, por nota
+### Las 30 mejores de 123, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/greece/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Greece)
 
@@ -65,6 +65,8 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 91Nueva50.000 €Casa de dos niveles de 1955 cerca del marCharakopio, Koroni170 m² · 294 €/m² · 14 días en RealHuntUna casa de 170 m² en dos niveles construida en 1955 en Charakopio cerca de Koroni, Mesenia, en una parcela de 125 m², con suelos de madera…](https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe)
 - [Nota 91150.000 €Casa de 2 dormitorios con terraza y vistasSinarades, Corfú125 m² · 2 dorm. · 1.200 €/m² · 23 días en RealHuntLa casa tiene tres niveles con 125 m2 de superficie habitable, dos dormitorios con armarios empotrados y un baño.](https://realhunt.co/es/deal/gr-sinarades-wooden-features-terrace-views-house-150k)
 - [Nota 91145.000 €Casa independiente de 3 dormitorios en buen estado con anexo y jardínKato Chorio, Creta150 m² · 3 dorm. · 967 €/m² · 22 días en RealHuntEsta casa independiente está en buen estado, con una casa principal y un anexo independiente en una sola planta.](https://realhunt.co/es/deal/gr-kato-chorio-detached-house-annex-garden-145k)
+- [Nota 91Nueva110.000 €Vieja casa señorial con dos entradas y vistas a la montaña en el centro de AgiasosAgiasos, Lesbos237 m² · 3 dorm. · 464 €/m² · Añadida hoyUna gran casa señorial tradicional de aproximadamente 237 m² en el centro de Agiasos, el pueblo de montaña en las laderas del monte Olimpo en…](https://realhunt.co/es/deal/gr-agiasos-house-110k-fjhs)
+- [Nota 91Nueva45.000 €Casa de piedra de pueblo con patio y un horno de pan antiguo a 10 km del marMesa Apidi, Creta118 m² · 3 dorm. · 381 €/m² · Añadida hoyUna casa de piedra de 118 m² en una parcela de 133 m² en Mesa Apidi, cerca de Sitia en el este de Creta, a unos 10 km del mar.](https://realhunt.co/es/deal/gr-mesa-apidi-house-45k-geul)
 - [Nota 9068.000 €Casa de piedra de dos plantas con vistas al mar en Marathokampos, SamosAgia Triada, Samos80 m² · 2 dorm. · 850 €/m² · 67 días en RealHuntCasa de piedra cuidada de 80 m² en la parte alta de Marathokampos, zona de Agia Triada, con una vista preciosa al mar.](https://realhunt.co/es/deal/gr-samos-agia-triada-68k-20601330)
 - [Nota 90Nueva67.000 €Casa tradicional de dos plantas a 3 km del mar en Sfaka, CretaSfaka, Sitia123 m² · 3 dorm. · 545 €/m² · 14 días en RealHuntUna casa tradicional de dos plantas de 123 m² en Sfaka, Sitia, Creta Oriental, a 3 km del mar, en una parcela de 107 m², con 7 habitaciones…](https://realhunt.co/es/deal/gr-sfaka-house-67k-213u)
 - [Nota 90Nueva70.000 €Casa de dos plantas a 7 km del mar en Stavrochori, CretaStavrochori, Makry Gialos140 m² · 4 dorm. · 500 €/m² · 14 días en RealHuntUna casa de dos plantas de 140 m² en Stavrochori, Makry Gialos, Creta Oriental, a 7 km del mar, en una parcela de aproximadamente 100 m², con 4…](https://realhunt.co/es/deal/gr-stavrochori-house-70k-x0lv)
@@ -72,28 +74,38 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 9086.000 €Casa tradicional de piedra con vistas al mar y chimeneaAchladia, Creta95 m² · 3 dorm. · 905 €/m² · 22 días en RealHuntSe trata de una casa tradicional de piedra en Achladia, con unos 95 m2 de superficie habitable.](https://realhunt.co/es/deal/gr-achladia-traditional-stone-house-sea-views-86k)
 - [Nota 90Nueva70.000 €Casa de pueblo independiente de dos niveles con patio en Limnes, CretaLimnes, Agios Nikolaos163 m² · 1 dorm. · 429 €/m² · 14 días en RealHuntUna casa independiente de 163 m² en dos niveles en Limnes cerca de Agios Nikolaos, Creta Oriental, en una parcela de 186 m², con un dormitorio…](https://realhunt.co/es/deal/gr-limnes-house-70k-c4k5)
 - [Nota 9085.000 €Casa de 2 dormitorios con jardín y patioStavrochori, Creta100 m² · 2 dorm. · 850 €/m² · 22 días en RealHuntEsta casa en Stavrochori, en el sureste de Creta, tiene una zona de día abierta con cocina.](https://realhunt.co/es/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k)
+- [Nota 90Nueva38.000 €Casa de piedra de dos niveles con árboles de cítricos, terraza en la azotea y segundo jardín a 7 km del marLapithos, Creta95 m² · 1 dorm. · 400 €/m² · Añadida hoyUna casa de piedra de aproximadamente 95 m² en una parcela de 160 m² en Lapithos (Makry Gialos, sureste de Creta), a 7 km del mar.](https://realhunt.co/es/deal/gr-lapithos-house-38k-f2rt)
 - [Nota 89120.000 €Casa amueblada lista para entrar a vivir con terraza y chimenea en Komnina, Phthiotis, Grecia CentralKomnina, Grecia Central106 m² · 3 dorm. · 1.132 €/m² · 22 días en RealHuntCasa independiente lista para entrar a vivir, construida en 1987 y vendida totalmente amueblada con todos los electrodomésticos.](https://realhunt.co/es/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k)
 - [Nota 8987.000 €Casa tradicional de 3 dormitorios de dos plantas con vistas al marTourloti, Creta89 m² · 3 dorm. · 978 €/m² · 22 días en RealHuntEsta tradicional casa de dos plantas está a unos 3 km del mar, en Tourloti, en el este de Creta.](https://realhunt.co/es/deal/gr-tourloti-traditional-storey-house-sea-views-87k)
 - [Nota 89105.000 €Casa reformada de 2 dormitorios de dos plantas con jardín y entradas independientesAkoumia, Creta117 m² · 2 dorm. · 897 €/m² · 22 días en RealHuntEsta casa de dos plantas reformada en el pueblo de Akoumia tiene dos entradas independientes, con acceso propio para cada planta.](https://realhunt.co/es/deal/gr-akoumia-renovated-two-level-house-garden-105k)
 - [Nota 89180.000 €Casa de piedra adosada renovada con patio en Andriani, MesiniaAndriani, Mesenia148 m² · 2 dorm. · 1.216 €/m² · 30 días en RealHuntUna casa de piedra adosada de 148 m² en el pueblo de Andriani, recién renovada y situada en una parcela de aproximadamente 500 m².](https://realhunt.co/es/deal/gr-messinia-andriani-renovated-stone-house-180k)
-- [Nota 89Nueva73.000 €Casa adosada tradicional de piedra con 4 dormitorios en Agros, norte de CorfúAgios Athanasios, Corfú160 m² · 4 dorm. · 456 €/m² · 6 días en RealHuntUna casa adosada tradicional de piedra de 160 m² en Agios Athanasios, Agros, en el norte de Corfú, en una parcela de 150 m², con una sala de…](https://realhunt.co/es/deal/gr-agios-athanasios-house-73k-0clx)
-- [Nota 8876.000 €Casa de piedra reformada con vistas al mar de LibiaAgios Vasileios, Creta61 m² · 2 dorm. · 1.246 €/m² · 67 días en RealHuntCasa de piedra de 61 m² en el pueblo de Agios Vasileios (Viannos), reformada en 2010, con vistas amplias sobre olivares hasta el mar de Libia…](https://realhunt.co/es/deal/gr-crete-viannos-76k-20595936)
-- [Nota 8895.000 €Casa de cuento con cenador y barbacoa de piedra en el bosque de PelionChania, Pelion68 m² · 2 dorm. · 1.397 €/m² · 65 días en RealHuntRodeada de árboles altísimos en el pueblo de montaña de Chania, en Pelion, una casa de 68 m² reformada en 2021 en una parcela esquinera de 213 m²…](https://realhunt.co/es/deal/gr-pelion-fairytale-house-95k)
-- [Nota 8880.000 €Casa de piedra reformada con vistas al marMarathokampos, Samos64 m² · 2 dorm. · 1.250 €/m² · 67 días en RealHuntCasa de piedra de dos plantas reformada en el barrio de Profitis Ilias de Marathokampos, en alto sobre la bahía, con amplias vistas al mar desde…](https://realhunt.co/es/deal/gr-samos-marathokampos-80k-19741965)
-- [Nota 8870.000 €Casa tradicional de esquina en Agiasos, el pueblo de montaña de LesbosAgiasos, Lesbos2 dorm. · 76 días en RealHuntCasa tradicional de esquina con dos dormitorios en Agiasos, a unos 460 m en las laderas verdes del monte Olimpo de Lesbos, un pueblo famoso por su…](https://realhunt.co/es/deal/gr-agiasos-70k-s5k3nl)
-- [Nota 88Nueva160.000 €Casa amueblada de 4 dormitorios con jardín cerca del marSchinos, Corinthia170 m² · 4 dorm. · 941 €/m² · 10 días en RealHuntEsta casa amueblada tiene 4 dormitorios, 1 baño, 2 aseos, una cocina independiente y 2 salones.](https://realhunt.co/es/deal/gr-schinos-furnished-house-garden-near-sea-160k)
-- [Nota 88115.000 €Casa renovada de 2 dormitorios con jardín y vistasVrises, Creta90 m² · 2 dorm. · 1.278 €/m² · 22 días en RealHuntEsta casa renovada se distribuye en dos niveles en el pueblo de montaña de Vrises.](https://realhunt.co/es/deal/gr-vrises-renovated-mountain-house-views-garden-115k)
+- [Nota 89Nueva140.000 €Casa de piedra con una cabaña de huéspedes restaurada y vistas de las Montañas BlancasEmprosneros, Chania162 m² · 1 dorm. · 864 €/m² · Añadida hoyUna propiedad de piedra de aproximadamente 162 m² en una parcela de 283 m² en el pueblo de Emprosneros (Apokoronas, Chania), a 4 km de Vrysses y a…](https://realhunt.co/es/deal/gr-emprosneros-house-140k-02x7)
+- [Nota 89Nueva68.000 €Casa de aldea con patio, horno de pan y vistas al mar a 9 km de la costaAchladia, Creta90 m² · 3 dorm. · 756 €/m² · Añadida hoyUna casa de aldea de aproximadamente 90 m² en una parcela de 230 m² en Achladia, cerca de Sitia en Creta oriental, con una zona de estar, una…](https://realhunt.co/es/deal/gr-achladia-house-68k-zhae)
+- [Nota 89Nueva55.000 €Casa de pueblo con calefacción central y huerto de 450 m² a 15 km del mar cerca de SitiaAgios Georgios, Creta94 m² · 2 dorm. · 585 €/m² · Añadida hoyUna casa de pueblo de 94 m² en una parcela de 450 m² en Agios Georgios, cerca de Sitia en el este de Creta, a 15 km del mar.](https://realhunt.co/es/deal/gr-agios-georgios-house-55k-vpx4)
+- [Nota 89Nueva105.000 €Casa de dos plantas con dos apartamentos, una azotea de terraza con pérgola y vistas al marStavrochori, Creta160 m² · 2 dorm. · 656 €/m² · Añadida hoyUna casa de dos plantas en Stavrochori (Makry Gialos, sureste de Creta), cada planta un apartamento de unos 80 m², con una sala de estar, una…](https://realhunt.co/es/deal/gr-stavrochori-house-105k-esa9)
 
-Se muestran las 30 con mejor nota de 84 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 123 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 60 más baratas de 84
+### Compara las 30 más baratas de 123
 
-Precio mediano por m² de esta lista: 1.400 €/m².
+Precio mediano por m² de esta lista: 1.161 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
+[Casa de piedra de dos niveles con árboles de cítricos, terraza en la azotea y segundo jardín a 7 km del mar](https://realhunt.co/es/deal/gr-lapithos-house-38k-f2rt) | Lapithos, Creta | 38.000 € | 95 m² | 400 €/m² | 1 | 90 | 20 dic 2026
+[Casa de dos pisos con terraza de techo de pérgola y vistas al mar a 7 km de Makry Gialos](https://realhunt.co/es/deal/gr-stavrochori-house-40k-gpd8) | [Stavrochori, Creta](https://realhunt.co/es/homes/greece/crete/stavrochori) | 40.000 € | 70 m² | 571 €/m² | 2 | 86 | 20 dic 2026
+[Casa de pueblo encalada con patio y vistas a las montañas en Lithines, Este de Creta](https://realhunt.co/es/deal/gr-lithines-house-42k-lpce) | Lithines, Creta | 42.000 € | 70 m² | 600 €/m² | 1 | 86 | 20 dic 2026
+[Casa antigua adosada con vistas al valle y jardín con horno de pan en Houmeriako](https://realhunt.co/es/deal/gr-houmeriako-house-45k-vl4j) | Houmeriako, Creta | 45.000 € | 90 m² | 500 €/m² | · | 87 | 20 dic 2026
+[Casa de piedra de pueblo con patio y un horno de pan antiguo a 10 km del mar en Mesa Apidi](https://realhunt.co/es/deal/gr-mesa-apidi-house-45k-geul) | Mesa Apidi, Creta | 45.000 € | 118 m² | 381 €/m² | 3 | 91 | 20 dic 2026
+[Casa de piedra de 1930 con jardín de 950 m² y vistas abiertas en Mavriki, Tegea](https://realhunt.co/es/deal/gr-tegea-house-46k-kjsj) | Mavriki, Arcadia | 46.000 € | 85 m² | 541 €/m² | 2 | 85 | 20 dic 2026
+[Casa de pueblo de dos plantas con chimenea y balcón con vistas a las montañas en Katsidoni, Sitia](https://realhunt.co/es/deal/gr-katsidoni-house-48k-4vzw) | Katsidoni, Creta | 48.500 € | 85 m² | 571 €/m² | 2 | 89 | 20 dic 2026
+[Dos casas de pueblo alrededor de un patio compartido a 8 km del mar en Skopi, Sitia](https://realhunt.co/es/deal/gr-skopi-house-50k-77p8) | Skopi, Creta | 49.800 € | 90 m² | 553 €/m² | 3 | 87 | 20 dic 2026
 [Casa de dos niveles de 1955 cerca del mar en Charakopio, Koroni](https://realhunt.co/es/deal/gr-charakopio-house-50k-zgpe) | Charakopio, Koroni | 50.000 € | 170 m² | 294 €/m² | · | 91 | 6 dic 2026
+[Casa tradicional con terrazas con vistas a las colinas a 8 km de la playa de Romanos en Platanos, Mesenia](https://realhunt.co/es/deal/gr-platanos-house-50k-qgos) | Platanos, Messenia | 50.000 € | 70 m² | 714 €/m² | 2 | 87 | 20 dic 2026
+[Casa de pueblo con calefacción central y huerto de 450 m² a 15 km del mar cerca de Sitia](https://realhunt.co/es/deal/gr-agios-georgios-house-55k-vpx4) | Agios Georgios, Creta | 55.000 € | 94 m² | 585 €/m² | 2 | 89 | 20 dic 2026
+[Casa de pueblo con sótano y vistas al mar desde la azotea a 7 km de Ierapetra](https://realhunt.co/es/deal/gr-episkopi-house-55k-d3ca) | Episkopi, Creta | 55.000 € | 120 m² | 458 €/m² | 2 | 88 | 20 dic 2026
 [Casa de pueblo de piedra en una parcela de 330 m² en Krokees, Peloponeso](https://realhunt.co/es/deal/gr-krokees-house-55k-x8jw) | Krokees, Laconia | 55.000 € | 176 m² | 313 €/m² | 2 | 91 | 6 dic 2026
 [Casa tradicional de dos plantas a 3 km del mar en Sfaka, Creta](https://realhunt.co/es/deal/gr-sfaka-house-67k-213u) | Sfaka, Sitia | 67.000 € | 123 m² | 545 €/m² | 3 | 90 | 6 dic 2026
+[Casa de aldea con patio, horno de pan y vistas al mar a 9 km de la costa en Achladia](https://realhunt.co/es/deal/gr-achladia-house-68k-zhae) | Achladia, Creta | 68.000 € | 90 m² | 756 €/m² | 3 | 89 | 20 dic 2026
 [Casa de piedra de dos plantas con vistas al mar en Marathokampos, Samos](https://realhunt.co/es/deal/gr-samos-agia-triada-68k-20601330) | Agia Triada, Samos | 68.000 € | 80 m² | 850 €/m² | 2 | 90 | 14 oct 2026
 [Antigua almazara convertida en casa con vistas al mar en Spartilas, Corfú](https://realhunt.co/es/deal/gr-spartilas-house-69k-zfaa) | Spartilas, Corfú | 69.000 € | 173 m² | 399 €/m² | · | 93 | 6 dic 2026
 [Casa tradicional de esquina en Agiasos, el pueblo de montaña de Lesbos](https://realhunt.co/es/deal/gr-agiasos-70k-s5k3nl) | Agiasos, Lesbos | 70.000 € | · | · | 2 | 88 | 5 oct 2026
@@ -101,103 +113,64 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de dos plantas a 7 km del mar en Stavrochori, Creta](https://realhunt.co/es/deal/gr-stavrochori-house-70k-x0lv) | Stavrochori, Makry Gialos | 70.000 € | 140 m² | 500 €/m² | 4 | 90 | 6 dic 2026
 [Casa de pueblo en dos plantas con terraza en azotea en Mesa Mouliana, Creta](https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3) | Mesa Mouliana, Sitia | 72.000 € | 160 m² | 450 €/m² | 2 | 92 | 6 dic 2026
 [Casa adosada tradicional de piedra con 4 dormitorios en Agros, norte de Corfú](https://realhunt.co/es/deal/gr-agios-athanasios-house-73k-0clx) | Agios Athanasios, Corfú | 73.000 € | 160 m² | 456 €/m² | 4 | 89 | 14 dic 2026
+[Casa antigua de dos niveles con dos cocinas y cuatro dormitorios en el centro de Aigio](https://realhunt.co/es/deal/gr-aigio-house-73k-y9yi) | Aigio, Achaea | 73.000 € | 145 m² | 503 €/m² | 4 | 86 | 20 dic 2026
+[Casa de piedra tradicional con chimenea, altillo y vistas al pueblo en Armeni, Sitia](https://realhunt.co/es/deal/gr-armeni-house-74k-irb6) | Armeni, Creta | 74.000 € | 70 m² | 1.057 €/m² | 1 | 84 | 20 dic 2026
+[Casa de piedra con patio con vistas a la montaña a 10 km de la playa de Xerokampos en Adravasti](https://realhunt.co/es/deal/gr-adravasti-house-75k-og27) | Adravasti, Creta | 75.000 € | 110 m² | 682 €/m² | 3 | 89 | 20 dic 2026
 [Casa antigua de piedra de grandes dimensiones con entrada privada en Limnes, Creta](https://realhunt.co/es/deal/gr-limnes-house-75k-he1t) | Limnes, Lasithi | 75.000 € | 166 m² | 452 €/m² | · | 90 | 6 dic 2026
 [Casa de piedra reformada con vistas al mar de Libia en Agios Vasileios, Creta](https://realhunt.co/es/deal/gr-crete-viannos-76k-20595936) | Agios Vasileios, Creta | 76.000 € | 61 m² | 1.246 €/m² | 2 | 88 | 14 oct 2026
-[Piso amueblado de dos dormitorios con vistas al mar en Pefki, norte de Eubea](https://realhunt.co/es/deal/gr-evia-pefki-80k-19672601) | Pefki, North Evia | 80.000 € | 50 m² | 1.600 €/m² | 2 | 85 | 14 oct 2026
-[Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama](https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k) | Mikropoli, Drama | 80.000 € | 148 m² | 541 €/m² | 3 | 92 | 28 nov 2026
-[Casa de piedra reformada con vistas al mar en Marathokampos, Samos](https://realhunt.co/es/deal/gr-samos-marathokampos-80k-19741965) | Marathokampos, Samos | 80.000 € | 64 m² | 1.250 €/m² | 2 | 88 | 14 oct 2026
-[Casa reformada de 3 dormitorios con vistas a la montaña y azotea en Katsidoni, Creta](https://realhunt.co/es/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) | Katsidoni, Creta | 85.000 € | 96 m² | 885 €/m² | 3 | 93 | 28 nov 2026
-[Casa de campo unifamiliar renovada entre olivos cerca de Gytheio](https://realhunt.co/es/deal/gr-laconia-gytheio-renovated-country-house-85k) | Near Gytheio, Laconia | 85.000 € | 82 m² | 1.037 €/m² | 2 | 87 | 18 nov 2026
-[Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia](https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k) | Sperchogeia, Peloponeso | 85.000 € | 200 m² | 425 €/m² | 3 | 96 | 28 nov 2026
-[Casa de 2 dormitorios con jardín y patio en Stavrochori, Creta](https://realhunt.co/es/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k) | Stavrochori, Creta | 85.000 € | 100 m² | 850 €/m² | 2 | 90 | 28 nov 2026
-[Casa tradicional de piedra con vistas al mar y chimenea en Achladia, Creta](https://realhunt.co/es/deal/gr-achladia-traditional-stone-house-sea-views-86k) | Achladia, Creta | 86.000 € | 95 m² | 905 €/m² | 3 | 90 | 28 nov 2026
-[Casa tradicional de 3 dormitorios de dos plantas con vistas al mar en Tourloti, Creta](https://realhunt.co/es/deal/gr-tourloti-traditional-storey-house-sea-views-87k) | Tourloti, Creta | 87.000 € | 89 m² | 978 €/m² | 3 | 89 | 28 nov 2026
-[Casa independiente tradicional amueblada con jardín y vistas en Drosopigi, Laconia](https://realhunt.co/es/deal/gr-drosopigi-furnished-traditional-house-garden-90k) | Drosopigi, Laconia | 90.000 € | 63 m² | 1.429 €/m² | 1 | 87 | 27 nov 2026
-[Casa de 2 dormitorios con vistas al mar y terraza en Agios Stefanos, Creta](https://realhunt.co/es/deal/gr-agios-stefanos-sea-view-terrace-fireplace-house-92k) | Agios Stefanos, Creta | 92.000 € | 130 m² | 708 €/m² | 2 | 92 | 28 nov 2026
-[Casa de cuento con cenador y barbacoa de piedra en el bosque de Pelion](https://realhunt.co/es/deal/gr-pelion-fairytale-house-95k) | Chania, Pelion | 95.000 € | 68 m² | 1.397 €/m² | 2 | 88 | 16 oct 2026
-[Casa reformada de 2 dormitorios de dos plantas con jardín y entradas independientes en Akoumia, Creta](https://realhunt.co/es/deal/gr-akoumia-renovated-two-level-house-garden-105k) | Akoumia, Creta | 105.000 € | 117 m² | 897 €/m² | 2 | 89 | 28 nov 2026
-[Casa de 2 dormitorios con jardín, chimenea y terreno en Perivolakia, Creta](https://realhunt.co/es/deal/gr-perivolakia-garden-house-fireplace-land-105k) | Perivolakia, Creta | 105.000 € | 75 m² | 1.400 €/m² | 2 | 87 | 28 nov 2026
-[Casa de pueblo de tres dormitorios con terraza de parra y vistas al mar en Mesenia](https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k) | Vasilitsi, Mesenia | 109.000 € | 116 m² | 940 €/m² | 3 | 93 | 16 oct 2026
-[Casa renovada de 1 dormitorio con terraza y vistas en Prina, Creta](https://realhunt.co/es/deal/gr-prina-renovated-beamed-house-terrace-views-110k) | Prina, Creta | 110.000 € | 60 m² | 1.833 €/m² | 1 | 86 | 27 nov 2026
-[Casa encalada en un pueblo de Creta con azotea y escalera de caracol](https://realhunt.co/es/deal/gr-crete-choumeriako-renovated-115k) | Choumeriako, Creta | 115.000 € | 93 m² | 1.237 €/m² | 2 | 91 | 16 oct 2026
-[Casa renovada de 2 dormitorios con jardín y vistas en Vrises, Creta](https://realhunt.co/es/deal/gr-vrises-renovated-mountain-house-views-garden-115k) | Vrises, Creta | 115.000 € | 90 m² | 1.278 €/m² | 2 | 88 | 28 nov 2026
-[Casa amueblada lista para entrar a vivir con terraza y chimenea en Komnina, Phthiotis, Grecia Central](https://realhunt.co/es/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k) | Komnina, Grecia Central | 120.000 € | 106 m² | 1.132 €/m² | 3 | 89 | 28 nov 2026
-[Casa de madera estilo isla con terraza y barbacoa sobre el golfo Pagasético](https://realhunt.co/es/deal/gr-trikeri-sea-terrace-120k) | Trikeri, Pelion | 120.000 € | 54 m² | 2.222 €/m² | 2 | 83 | 16 oct 2026
-[Apartamento de planta baja amueblado de un dormitorio con patio privado en Elounda, Creta](https://realhunt.co/es/deal/gr-crete-elounda-one-bed-private-yard-125k) | Elounda, Creta | 125.000 € | 35 m² | 3.571 €/m² | 1 | 79 | 18 nov 2026
-[Casa en buen estado con chimenea y jardín en Foniskaria, Acaya, Grecia Occidental](https://realhunt.co/es/deal/gr-foniskaria-good-condition-house-fireplace-garden-125k) | Foniskaria, Grecia Occidental | 125.000 € | 82 m² | 1.524 €/m² | 1 | 84 | 28 nov 2026
-[Casa de planta baja de 2 dormitorios con vistas y calefacción de leña en Milies, Pelion, Magnesia](https://realhunt.co/es/deal/gr-milies-ground-floor-detached-house-views-125k) | Milies, Magnesia | 125.000 € | 61 m² | 2.049 €/m² | 2 | 84 | 27 nov 2026
-[Casa de piedra de 2 dormitorios con jardín y vistas al mar en Chamezi, Lasithi](https://realhunt.co/es/deal/gr-chamezi-stone-house-sea-views-garden-128k) | Chamezi, Lasithi | 128.000 € | 100 m² | 1.280 €/m² | 2 | 85 | 10 dic 2026
-[Casa de piedra totalmente renovada de 1 dormitorio con jardín y vistas a la montaña en Skripero, Corfú](https://realhunt.co/es/deal/gr-skripero-renovated-stone-house-mountain-views-129k) | Skripero, Corfú | 129.000 € | 80 m² | 1.613 €/m² | 1 | 85 | 28 nov 2026
-[Casa unifamiliar renovada de 3 dormitorios con chimenea y terreno en Kainourgio, Phthiotis](https://realhunt.co/es/deal/gr-kainourgio-renovated-detached-house-fireplace-130k) | Kainourgio, Phthiotis | 130.000 € | 112 m² | 1.161 €/m² | 3 | 88 | 28 nov 2026
-[Casa de piedra reformada con chimenea y terraza en Voulismeni, Creta](https://realhunt.co/es/deal/gr-voulismeni-renovated-stone-house-fireplace-135k) | Voulismeni, Creta | 135.000 € | 75 m² | 1.800 €/m² | 1 | 86 | 27 nov 2026
-[Casita de piedra en buen estado con jardín y chimenea en Limenaria, Thasos](https://realhunt.co/es/deal/gr-limenaria-stone-cottage-garden-fireplace-140k) | Limenaria, Thasos | 140.000 € | 100 m² | 1.400 €/m² | 2 | 86 | 28 nov 2026
-[Casa de piedra de 1 dormitorio con jardín en Pilalimata, Lasithi](https://realhunt.co/es/deal/gr-pilalimata-stone-house-garden-pilalimata-140k) | Pilalimata, Lasithi | 140.000 € | 65 m² | 2.154 €/m² | 1 | 80 | 10 dic 2026
-[Casa de piedra lista para entrar a vivir con jardín y chimenea en Armeni, Creta](https://realhunt.co/es/deal/gr-armeni-stone-house-garden-fireplace-145k) | Armeni, Creta | 145.000 € | 105 m² | 1.381 €/m² | 2 | 87 | 28 nov 2026
-[Casa independiente de 3 dormitorios en buen estado con anexo y jardín en Kato Chorio, Creta](https://realhunt.co/es/deal/gr-kato-chorio-detached-house-annex-garden-145k) | Kato Chorio, Creta | 145.000 € | 150 m² | 967 €/m² | 3 | 91 | 28 nov 2026
-[Casa independiente de 2 dormitorios con jardín y porches cubiertos en Kotronas, Mani, Peloponeso](https://realhunt.co/es/deal/gr-kotronas-sunny-ground-floor-seaside-house-145k) | Kotronas, Peloponeso | 145.000 € | 90 m² | 1.611 €/m² | 2 | 83 | 28 nov 2026
-[Villa de piedra tradicional de 3 dormitorios con estudio y vistas en Exo Apidi, Creta](https://realhunt.co/es/deal/gr-exo-apidi-stone-traditional-villa-studio-views-150k) | Exo Apidi, Creta | 150.000 € | 130 m² | 1.154 €/m² | 3 | 88 | 28 nov 2026
-[Casa de 2 dormitorios con terraza y vistas en Sinarades, Corfú](https://realhunt.co/es/deal/gr-sinarades-wooden-features-terrace-views-house-150k) | Sinarades, Corfú | 150.000 € | 125 m² | 1.200 €/m² | 2 | 91 | 27 nov 2026
-[Casa moderna y amueblada de dos dormitorios cerca del mar en Rodas](https://realhunt.co/es/deal/gr-rhodes-paradeisi-modern-155k) | Paradeisi, Rodas | 155.000 € | 84 m² | 1.845 €/m² | 2 | 85 | 16 oct 2026
-[Casa amueblada en Creta con piscina compartida entre solo cuatro casas](https://realhunt.co/es/deal/gr-crete-drapanos-pool-158k) | Drapanos, Creta | 158.000 € | 76 m² | 2.079 €/m² | 2 | 87 | 16 oct 2026
-[Casita de verano en una parcela de 980 m² a 2 km de la playa](https://realhunt.co/es/deal/gr-gargaliani-garden-sea-158k) | Marathopolis, Mesenia | 158.000 € | 62 m² | 2.548 €/m² | 2 | 82 | 16 oct 2026
-[Casita nueva de 2025 con porche de pérgola a 400 m del mar en Calcídica](https://realhunt.co/es/deal/gr-halkidiki-new-house-160k) | Kallikrateia, Halkidiki | 159.990 € | 72 m² | 2.222 €/m² | 3 | 84 | 16 oct 2026
-[Casa amueblada de 4 dormitorios con jardín cerca del mar en Schinos, Corinthia](https://realhunt.co/es/deal/gr-schinos-furnished-house-garden-near-sea-160k) | Schinos, Corinthia | 160.000 € | 170 m² | 941 €/m² | 4 | 88 | 10 dic 2026
-[Casa adosada amueblada con piscinas comunitarias y vistas al mar en Makrigialos, Creta](https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k) | Makrigialos, Creta | 165.000 € | 75 m² | 2.200 €/m² | 2 | 85 | 27 nov 2026
-[Casa de piedra de tres dormitorios con vistas al golfo en Ano Volos, al pie del Pelion](https://realhunt.co/es/deal/gr-ano-volos-pelion-stone-house-gulf-view-167k) | Ano Volos, Magnesia | 167.000 € | 114 m² | 1.465 €/m² | 3 | 85 | 18 nov 2026
-[Piso de dos dormitorios amueblado con vistas al mar en Nea Fokea, Kassandra, Halkidiki](https://realhunt.co/es/deal/gr-halkidiki-nea-fokea-two-bed-flat-sea-view-170k) | Nea Fokea, Halkidiki | 170.000 € | 60 m² | 2.833 €/m² | 2 | 80 | 20 nov 2026
-[Mansión de piedra de 1881 restaurada con vistas al castillo en Volissos, Quíos](https://realhunt.co/es/deal/gr-chios-volissos-1881-stone-house-175k) | Volissos, Chios | 175.000 € | 129 m² | 1.357 €/m² | 2 | 85 | 18 nov 2026
-[Casa de dos plantas reformada, amueblada, a 50 m del mar en Afissos, Magnesia](https://realhunt.co/es/deal/gr-afissos-renovated-furnished-two-storey-house-180k) | Afissos, Magnesia | 180.000 € | 104 m² | 1.731 €/m² | 2 | 86 | 27 nov 2026
-[Piso reformado y amueblado de 2 dormitorios con aire acondicionado en Dryopida, Kea-Kythnos](https://realhunt.co/es/deal/gr-dryopida-furnished-renovated-ground-floor-flat-180k) | Dryopida, Kea-Kythnos | 180.000 € | 65 m² | 2.769 €/m² | 2 | 76 | 27 nov 2026
-[Casa de piedra adosada renovada con patio en Andriani, Mesinia](https://realhunt.co/es/deal/gr-messinia-andriani-renovated-stone-house-180k) | Andriani, Mesenia | 180.000 € | 148 m² | 1.216 €/m² | 2 | 89 | 20 nov 2026
-[Casa de 3 dormitorios con jardín y vistas al mar en Valimitika, Achaea](https://realhunt.co/es/deal/gr-valimitika-maisonette-garden-sea-views-180k) | Valimitika, Achaea | 180.000 € | 100 m² | 1.800 €/m² | 3 | 82 | 10 dic 2026
-[Villa adosada de dos plantas con piscina compartida y vistas a la montaña en Asproulianos, Creta](https://realhunt.co/es/deal/gr-asproulianos-shared-pool-villa-mountain-views-185k) | Asproulianos, Creta | 185.000 € | 66 m² | 2.803 €/m² | 2 | 81 | 27 nov 2026
+[Casa cretense tradicional con vistas al mar y la montaña en una parcela de 675 m² en Glossa](https://realhunt.co/es/deal/gr-glossa-house-78k-hwhp) | Glossa, Chania | 78.000 € | 92 m² | 848 €/m² | 2 | 86 | 20 dic 2026
+[Casa antigua de aldea con jardín patio cerrado en el centro de Limnes](https://realhunt.co/es/deal/gr-limnes-house-78k-wb9g) | Limnes, Creta | 78.000 € | 119 m² | 655 €/m² | · | 86 | 20 dic 2026
+[Casa de piedra antigua con arco, terraza con vistas a la montaña y parcela de huerto en Vrachasi](https://realhunt.co/es/deal/gr-vrachasi-house-80k-udx4) | Vrachasi, Creta | 79.500 € | 80 m² | 994 €/m² | 2 | 84 | 20 dic 2026
 
-### Las 84 viviendas en cifras
+### Las 123 viviendas en cifras
 
-- Tamaño: la mitad tiene 100 m² o más. La más grande tiene 215 m²: [Casa de piedra de 5 dormitorios con jardín y vistas al lago en Mouria, Arcadia](https://realhunt.co/es/deal/gr-mouria-stone-house-garden-lake-views-200k).
-- Dormitorios: 9 con 1 dormitorio, 43 con 2, 25 con 3, 4 con 4 o más; 3 anuncios no lo indican.
-- Tipo: 9 pisos y 75 casas.
-- Entorno: 39 junto al mar, 44 en pueblos, 1 en ciudad.
-- Dónde: Creta (23), Magnesia (7), Corfú (4), Laconia (4), Peloponeso (4), Achaea (3).
-- Precio mediano más bajo: Laconia, 90.000 € entre 4 viviendas. El más alto: Achaea, 205.000 € entre 3.
-- Extras que mencionan los anuncios: 57 con jardín, 47 con terraza, 27 con garaje, 4 con piscina, 35 con chimenea.
+- Tamaño: la mitad tiene 105 m² o más. La más grande tiene 244 m²: [Casa de piedra estilo casa señorial antigua con parcela de jardín en Agia Anna, norte de Evia](https://realhunt.co/es/deal/gr-agia-anna-house-150k-s8g7).
+- Dormitorios: 14 con 1 dormitorio, 63 con 2, 36 con 3, 5 con 4 o más; 5 anuncios no lo indican.
+- Tipo: 9 pisos y 114 casas.
+- Entorno: 37 junto al mar, 83 en pueblos, 3 en ciudad.
+- Dónde: Creta (48), Laconia (9), Magnesia (7), Achaea (5), Arcadia (4), Corfú (4).
+- Precio mediano más bajo: Laconia, 93.000 € entre 9 viviendas. El más alto: Corinthia, 195.000 € entre 3.
+- Extras que mencionan los anuncios: 88 con jardín, 65 con terraza, 35 con garaje, 5 con piscina, 50 con chimenea.
 - Notas: de 76 a 96 sobre 98. La de mejor nota: [Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia](https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k).
-- La más reciente, añadida el 14 de diciembre de 2026: [Casa adosada tradicional de piedra con 4 dormitorios en Agros, norte de Corfú](https://realhunt.co/es/deal/gr-agios-athanasios-house-73k-0clx). 67 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 20 de diciembre de 2026: [Vieja casa señorial con dos entradas y vistas a la montaña en el centro de Agiasos](https://realhunt.co/es/deal/gr-agiasos-house-110k-fjhs). 107 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 50.000 € a 110.000 €, 28 viviendas con una mediana de 116 m², casi siempre con 2 dormitorios; de 115.000 € a 180.000 €, 28 viviendas con una mediana de 90 m², casi siempre con 2 dormitorios; de 180.000 € a 230.000 €, 28 viviendas con una mediana de 108 m², casi siempre con 2 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 38.000 € a 90.000 €, 41 viviendas con una mediana de 95 m², casi siempre con 2 dormitorios; de 90.000 € a 150.000 €, 41 viviendas con una mediana de 106 m², casi siempre con 2 dormitorios; de 150.000 € a 230.000 €, 41 viviendas con una mediana de 108 m², casi siempre con 2 dormitorios.
 
 ### Precio mediano por región en Grecia
 
 Región | Viviendas | Precio mediano
 Koroni | 1 | 50.000 €
+Messenia | 1 | 50.000 €
 Agios Nikolaos | 1 | 70.000 €
-Lesbos | 1 | 70.000 €
 Makry Gialos | 1 | 70.000 €
 Sitia | 2 | 72.000 €
 Samos | 2 | 80.000 €
 Drama | 1 | 80.000 €
 North Evia | 1 | 80.000 €
-[Laconia](https://realhunt.co/es/homes/greece/laconia) | 4 | 90.000 €
-Pelion | 2 | 120.000 €
+[Laconia](https://realhunt.co/es/homes/greece/laconia) | 9 | 93.000 €
+Pelion | 1 | 95.000 €
+[Creta](https://realhunt.co/es/homes/greece/crete) | 48 | 105.000 €
+[Lesbos](https://realhunt.co/es/homes/greece/lesbos) | 3 | 110.000 €
 Grecia Central | 1 | 120.000 €
-[Creta](https://realhunt.co/es/homes/greece/crete) | 23 | 125.000 €
 Grecia Occidental | 1 | 125.000 €
 [Lasithi](https://realhunt.co/es/homes/greece/lasithi) | 3 | 128.000 €
 [Corfú](https://realhunt.co/es/homes/greece/corfu) | 4 | 129.000 €
+Phthiotis | 1 | 130.000 €
+Chania | 2 | 140.000 €
 Thasos | 1 | 140.000 €
+[Arcadia](https://realhunt.co/es/homes/greece/arcadia) | 4 | 150.000 €
+Eubea | 1 | 150.000 €
 Rodas | 1 | 155.000 €
 [Mesenia](https://realhunt.co/es/homes/greece/messinia) | 3 | 158.000 €
 Halkidiki | 2 | 170.000 €
 Chios | 1 | 175.000 €
+[Achaea](https://realhunt.co/es/homes/greece/achaea) | 5 | 180.000 €
 Kea-Kythnos | 1 | 180.000 €
-Phthiotis | 2 | 185.000 €
 Peloponeso | 4 | 190.000 €
 [Magnesia](https://realhunt.co/es/homes/greece/magnesia) | 7 | 195.000 €
 [Corinthia](https://realhunt.co/es/homes/greece/corinthia) | 3 | 195.000 €
-Arcadia | 1 | 200.000 €
-[Achaea](https://realhunt.co/es/homes/greece/achaea) | 3 | 205.000 €
 Chalkidiki | 2 | 205.000 €
 Aegina | 1 | 210.000 €
 Heraklion | 1 | 215.000 €
@@ -213,7 +186,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Los impuestos y gastos añaden alrededor de un 5,5 a 7 % al precio: Impuesto de transmisión del 3,09% del precio o del valor fiscal, el que sea mayor; notario alrededor del 0,8-1% más IVA; tasas del registro de la propiedad alrededor del 0,5-0,7%; abogado 1-2% más IVA; si hay agente, el comprador suele pagar además una comisión del 1-3% más IVA. En la vivienda mediana de esta página (145.000 €) son de 7.975 € a 10.150 €, es decir, de 152.975 € a 155.150 € en total.
+Los impuestos y gastos añaden alrededor de un 5,5 a 7 % al precio: Impuesto de transmisión del 3,09% del precio o del valor fiscal, el que sea mayor; notario alrededor del 0,8-1% más IVA; tasas del registro de la propiedad alrededor del 0,5-0,7%; abogado 1-2% más IVA; si hay agente, el comprador suele pagar además una comisión del 1-3% más IVA. En la vivienda mediana de esta página (115.000 €) son de 6.325 € a 8.050 €, es decir, de 121.325 € a 123.050 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 2.200 € a 2.800 €; sobre 80.000 €, de 4.400 € a 5.600 €; sobre 150.000 €, de 8.250 € a 10.500 €.
 
@@ -231,22 +204,22 @@ Fuente: [Autoridad Independiente de Ingresos Públicos de Grecia (AADE), impuest
 
 ### En qué fijarse antes de comprar
 
-- 1 de los 84 anuncios no indica la superficie, así que su precio por m² no se puede comparar.
+- 1 de los 123 anuncios no indica la superficie, así que su precio por m² no se puede comparar.
 - 3 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 5 de 84 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
-- 1 de 84 está cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 13 de 84 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
-- En conjunto, estas viviendas puntúan más bajo en precio (45/100 de media) y más alto en cercanía a un aeropuerto (89/100).
+- 5 de 123 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
+- 1 de 123 está cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 12 de 123 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- En conjunto, estas viviendas puntúan más bajo en espacio (47/100 de media) y más alto en cercanía a un aeropuerto (91/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Grecia?
 
-Los precios de venta van de 50.000 € a 230.000 € entre 84 viviendas. La mediana es de 145.000 € (1.400 €/m²).
+Los precios de venta van de 38.000 € a 230.000 € entre 123 viviendas. La mediana es de 115.000 € (1.161 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Grecia?
 
-Casa de dos niveles de 1955 cerca del mar en Charakopio, Koroni, en Charakopio, anunciada por 50.000 €, con 170 m². Su nota en RealHunt es 91.
+Casa de piedra de dos niveles con árboles de cítricos, terraza en la azotea y segundo jardín a 7 km del mar, en Lapithos, anunciada por 38.000 €, con 95 m² y 1 dormitorio. Su nota en RealHunt es 90.
 
 #### ¿Pueden los extranjeros comprar una casa en Grecia?
 
@@ -254,43 +227,43 @@ Sí. Los compradores de fuera de la UE y EFTA necesitan un permiso para comprar 
 
 #### ¿Cuáles son los gastos de compra en Grecia?
 
-Alrededor de un 5,5 a 7 % además del precio: Impuesto de transmisión del 3,09% del precio o del valor fiscal, el que sea mayor; notario alrededor del 0,8-1% más IVA; tasas del registro de la propiedad alrededor del 0,5-0,7%; abogado 1-2% más IVA; si hay agente, el comprador suele pagar además una comisión del 1-3% más IVA. En la vivienda mediana de esta página (145.000 €) son de 7.975 € a 10.150 €. Información general, no asesoramiento fiscal.
+Alrededor de un 5,5 a 7 % además del precio: Impuesto de transmisión del 3,09% del precio o del valor fiscal, el que sea mayor; notario alrededor del 0,8-1% más IVA; tasas del registro de la propiedad alrededor del 0,5-0,7%; abogado 1-2% más IVA; si hay agente, el comprador suele pagar además una comisión del 1-3% más IVA. En la vivienda mediana de esta página (115.000 €) son de 6.325 € a 8.050 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Grecia?
 
-Entre las regiones con al menos 3 viviendas en RealHunt, Laconia tiene el precio mediano más bajo, 90.000 € entre 4 viviendas, y Achaea el más alto, 205.000 €.
+Entre las regiones con al menos 3 viviendas en RealHunt, Laconia tiene el precio mediano más bajo, 93.000 € entre 9 viviendas, y Corinthia el más alto, 195.000 €.
 
 ### Más búsquedas en Grecia
 
-Por presupuesto [Menos de 80.000 € 15](https://realhunt.co/es/homes/greece/under-80000) [Menos de 100.000 € 24](https://realhunt.co/es/homes/greece/under-100000) [Menos de 150.000 € 46](https://realhunt.co/es/homes/greece/under-150000) [Menos de 200.000 € 72](https://realhunt.co/es/homes/greece/under-200000)
+Por presupuesto [Menos de 50.000 € 10](https://realhunt.co/es/homes/greece/under-50000) [Menos de 60.000 € 13](https://realhunt.co/es/homes/greece/under-60000) [Menos de 80.000 € 33](https://realhunt.co/es/homes/greece/under-80000) [Menos de 100.000 € 50](https://realhunt.co/es/homes/greece/under-100000) [Menos de 150.000 € 86](https://realhunt.co/es/homes/greece/under-150000) [Menos de 200.000 € 111](https://realhunt.co/es/homes/greece/under-200000)
 
-Por entorno [Junto al mar 39](https://realhunt.co/es/homes/greece/by-the-sea) [Casas de pueblo 44](https://realhunt.co/es/homes/greece/village-houses)
+Por entorno [Junto al mar 37](https://realhunt.co/es/homes/greece/by-the-sea) [Casas de pueblo 83](https://realhunt.co/es/homes/greece/village-houses) [En ciudad 3](https://realhunt.co/es/homes/greece/in-town)
 
-Por tipo [Pisos 9](https://realhunt.co/es/homes/greece/apartments) [Casas 75](https://realhunt.co/es/homes/greece/houses)
+Por tipo [Pisos 9](https://realhunt.co/es/homes/greece/apartments)
 
-Por dormitorios [1 dormitorio 9](https://realhunt.co/es/homes/greece/1-bedroom) [2 dormitorios 43](https://realhunt.co/es/homes/greece/2-bedroom) [3 dormitorios 25](https://realhunt.co/es/homes/greece/3-bedroom)
+Por dormitorios [1 dormitorio 14](https://realhunt.co/es/homes/greece/1-bedroom) [2 dormitorios 63](https://realhunt.co/es/homes/greece/2-bedroom) [3 dormitorios 36](https://realhunt.co/es/homes/greece/3-bedroom) [4 o más dormitorios 5](https://realhunt.co/es/homes/greece/4-bedroom)
 
-Por región [Creta 23](https://realhunt.co/es/homes/greece/crete) [Magnesia 7](https://realhunt.co/es/homes/greece/magnesia) [Corfú 4](https://realhunt.co/es/homes/greece/corfu) [Laconia 4](https://realhunt.co/es/homes/greece/laconia) [Achaea 3](https://realhunt.co/es/homes/greece/achaea) [Corinthia 3](https://realhunt.co/es/homes/greece/corinthia) [Lasithi 3](https://realhunt.co/es/homes/greece/lasithi) [Mesenia 3](https://realhunt.co/es/homes/greece/messinia)
+Por región [Creta 48](https://realhunt.co/es/homes/greece/crete) [Laconia 9](https://realhunt.co/es/homes/greece/laconia) [Magnesia 7](https://realhunt.co/es/homes/greece/magnesia) [Achaea 5](https://realhunt.co/es/homes/greece/achaea) [Arcadia 4](https://realhunt.co/es/homes/greece/arcadia) [Corfú 4](https://realhunt.co/es/homes/greece/corfu) [Corinthia 3](https://realhunt.co/es/homes/greece/corinthia) [Lasithi 3](https://realhunt.co/es/homes/greece/lasithi) [Lesbos 3](https://realhunt.co/es/homes/greece/lesbos) [Mesenia 3](https://realhunt.co/es/homes/greece/messinia)
 
-Por zona [Peloponeso 18](https://realhunt.co/es/homes/greece/peloponnese)
+Por zona [Peloponeso 28](https://realhunt.co/es/homes/greece/peloponnese)
 
-Por característica [Con jardín 57](https://realhunt.co/es/cheap-houses/with-garden-in-greece) [Casas de piedra 28](https://realhunt.co/es/cheap-houses/stone-houses-in-greece) [Cabañas y casas de campo 3](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-greece) [Con terraza 47](https://realhunt.co/es/cheap-houses/with-a-terrace-in-greece) [Para entrar a vivir 19](https://realhunt.co/es/cheap-houses/turnkey-in-greece) [Vistas al mar 27](https://realhunt.co/es/cheap-houses/with-sea-view-in-greece) [Con terreno 3](https://realhunt.co/es/cheap-houses/with-land-in-greece) [Con chimenea 35](https://realhunt.co/es/cheap-houses/with-fireplace-in-greece) [Con garaje 27](https://realhunt.co/es/cheap-houses/with-garage-in-greece) [En una isla 35](https://realhunt.co/es/cheap-houses/on-an-island-in-greece) [De montaña 15](https://realhunt.co/es/cheap-houses/in-the-mountains-in-greece) [Olivos o viñas 15](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-greece) [Cerca de un aeropuerto 37](https://realhunt.co/es/cheap-houses/near-an-airport-in-greece) [Menos de 500 €/m² 8](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-greece) [Nota 90 o más 19](https://realhunt.co/es/cheap-houses/score-90-plus-in-greece) [Nuevas este mes 67](https://realhunt.co/es/cheap-houses/new-this-month-in-greece) [Elementos de época 4](https://realhunt.co/es/cheap-houses/with-period-features-in-greece) [Zona tranquila 18](https://realhunt.co/es/cheap-houses/quiet-location-in-greece) [Más de 80 m² 56](https://realhunt.co/es/cheap-houses/over-80-sqm-in-greece) [Más de 120 m² 28](https://realhunt.co/es/cheap-houses/over-120-sqm-in-greece)
+Por característica [Con jardín 88](https://realhunt.co/es/cheap-houses/with-garden-in-greece) [Con piscina 5](https://realhunt.co/es/cheap-houses/with-pool-in-greece) [Casas de piedra 44](https://realhunt.co/es/cheap-houses/stone-houses-in-greece) [Cabañas y casas de campo 4](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-greece) [Con terraza 68](https://realhunt.co/es/cheap-houses/with-a-terrace-in-greece) [Para entrar a vivir 20](https://realhunt.co/es/cheap-houses/turnkey-in-greece) [Para reformar 24](https://realhunt.co/es/cheap-houses/to-renovate-in-greece) [Vistas al mar 33](https://realhunt.co/es/cheap-houses/with-sea-view-in-greece) [Con terreno 5](https://realhunt.co/es/cheap-houses/with-land-in-greece) [Con chimenea 50](https://realhunt.co/es/cheap-houses/with-fireplace-in-greece) [Con garaje 35](https://realhunt.co/es/cheap-houses/with-garage-in-greece) [En una isla 63](https://realhunt.co/es/cheap-houses/on-an-island-in-greece) [De montaña 28](https://realhunt.co/es/cheap-houses/in-the-mountains-in-greece) [Olivos o viñas 18](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-greece) [Cerca de un aeropuerto 57](https://realhunt.co/es/cheap-houses/near-an-airport-in-greece) [Menos de 500 €/m² 12](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-greece) [Nota 90 o más 22](https://realhunt.co/es/cheap-houses/score-90-plus-in-greece) [Nuevas este mes 107](https://realhunt.co/es/cheap-houses/new-this-month-in-greece) [Nuevas esta semana 42](https://realhunt.co/es/cheap-houses/new-this-week-in-greece) [De una planta 5](https://realhunt.co/es/cheap-houses/single-storey-in-greece) [Elementos de época 5](https://realhunt.co/es/cheap-houses/with-period-features-in-greece) [Zona tranquila 17](https://realhunt.co/es/cheap-houses/quiet-location-in-greece) [Más de 80 m² 87](https://realhunt.co/es/cheap-houses/over-80-sqm-in-greece) [Más de 120 m² 43](https://realhunt.co/es/cheap-houses/over-120-sqm-in-greece)
 
 Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-greece) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-greece) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-greece)
 
-Por característica y presupuesto [Vistas al mar, menos de 200.000 € 21](https://realhunt.co/es/cheap-houses/with-sea-view-under-200000-in-greece) [Con jardín, menos de 100.000 € 15](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-greece) [Vistas al mar, menos de 150.000 € 12](https://realhunt.co/es/cheap-houses/with-sea-view-under-150000-in-greece) [Casas de piedra, menos de 100.000 € 11](https://realhunt.co/es/cheap-houses/stone-houses-under-100000-in-greece) [Vistas al mar, menos de 100.000 € 9](https://realhunt.co/es/cheap-houses/with-sea-view-under-100000-in-greece) [Junto al mar, menos de 100.000 € 7](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-greece)
+Por característica y presupuesto [Con jardín, menos de 100.000 € 36](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-greece) [Vistas al mar, menos de 200.000 € 27](https://realhunt.co/es/cheap-houses/with-sea-view-under-200000-in-greece) [Casas de piedra, menos de 100.000 € 21](https://realhunt.co/es/cheap-houses/stone-houses-under-100000-in-greece) [Vistas al mar, menos de 150.000 € 19](https://realhunt.co/es/cheap-houses/with-sea-view-under-150000-in-greece) [Vistas al mar, menos de 100.000 € 14](https://realhunt.co/es/cheap-houses/with-sea-view-under-100000-in-greece) [Para entrar a vivir, menos de 100.000 € 8](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-greece)
 
-En libras y en dólares [Menos de 100.000 libras 30](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-greece)
+En libras y en dólares [Menos de 100.000 libras 63](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-greece) [Menos de 50.000 dólares 6](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-greece) [Menos de 100.000 dólares 44](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-greece)
 
 Cerca de una ciudad [Cerca de Atenas 7](https://realhunt.co/es/cheap-houses/near-athens)
 
-Países vecinos [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Chipre 3](https://realhunt.co/es/homes/cyprus)
+Países vecinos [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Chipre 3](https://realhunt.co/es/homes/cyprus)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [Estados Unidos 173](https://realhunt.co/es/homes/united-states) [España 163](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 55](https://realhunt.co/es/homes/south-africa) [Japón 48](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 8](https://realhunt.co/es/homes/romania) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Estados Unidos 379](https://realhunt.co/es/homes/united-states) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Italia 114](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Canadá 74](https://realhunt.co/es/homes/canada) [Sudáfrica 54](https://realhunt.co/es/homes/south-africa) [Tailandia 53](https://realhunt.co/es/homes/thailand) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 16](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Finlandia 9](https://realhunt.co/es/homes/finland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 84 de estas 84 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 82 de estas 123 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.gr (52), green-acres.es (18), green-acres.fr (10), spitogatos.gr (4). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (51), green-acres.gr (51), green-acres.es (17), spitogatos.gr (4). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Grecia](https://realhunt.co/es/alerts?country=Greece)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Greece#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Greece)
 

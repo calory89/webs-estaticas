@@ -1,6 +1,6 @@
 # Cheap homes in Bulgaria: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 13 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 13 homes is €66,000 (€664 per m², from the 13 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
+On 20 December 2026, RealHunt lists 25 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 25 homes is €48,500 (€475 per m², from the 25 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 13 |
-| Median asking price | €66,000 |
-| Median price per m² | €664 (13 homes with a known size) |
-| Median size | 99 m² |
+| Homes on RealHunt | 25 |
+| Median asking price | €48,500 |
+| Median price per m² | €475 (25 homes with a known size) |
+| Median size | 110 m² |
 | Cheapest and most expensive | €20,450 · €160,000 |
-| Median RealHunt score (70 to 98) | 91 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 3.2–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route. |
 | Yearly property tax | 0.01-0.45% of the property's tax value plus a municipal garbage fee. |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/bulgaria
 
-## The 13 homes, best score first
+## The 25 homes, best score first
 
 ### Furnished two-bedroom flat with a sea view in a gated complex in Kavarna
 
@@ -126,6 +126,14 @@ Move-in ready two-storey house in solid brick construction, built between 1984 a
 
 https://realhunt.co/deal/bg-stokite-solid-mountain-house-terrace-garden-85k
 
+### Two-storey brick house with a garage and an 849 m² garden in quiet Kula
+
+€26,000 · Kula, Vidin · 168 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-20
+
+A solid two-storey brick house of 168 m² with a garage in a quiet part of Kula (Vidin province, Bulgaria), 11 km from the Serbian border and about 32 km from Vidin. Downstairs a kitchen, a living room, a bedroom and a bathroom with toilet; three more bedrooms upstairs. An 849 m² garden and an outbuilding. It needs renovating and finishing work. Asking €26,000, about €155/m².
+
+https://realhunt.co/deal/bg-kula-house-26k-8q7l
+
 ### Renovated 2-bedroom house with garden and outbuildings in Novo Selo, Vidin
 
 €52,000 · Novo Selo, Vidin · 99 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-29
@@ -142,6 +150,46 @@ This renovated house is move-in ready and offers 273 m2 of living space. It has 
 
 https://realhunt.co/deal/bg-tryavna-renovated-house-terrace-fireplace-160k
 
+### Two houses on a 2,675 m² courtyard near the Danube in Slanotran
+
+€42,000 · Slanotran, Vidin · 246 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-20
+
+Two houses on a spacious 2,675 m² courtyard in the village of Slanotran, 15 km from Vidin and close to the Danube (Bulgaria). The main house of 246 m² on two floors has an entrance hall, a kitchen, a living room, a bathroom and a basement, with four bedrooms upstairs; it needs repairs. The second house, 162 m² on two floors, is a concrete-frame shell to finish. Asking €42,000, about €171/m².
+
+https://realhunt.co/deal/bg-slanotran-house-42k-v716
+
+### House with Balkan Mountain views, two garages, a summer kitchen and a well in Kula
+
+€47,000 · Kula, Vidin · 186 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A solid two-storey house of 186 m² on a main street in Kula (Vidin province, Bulgaria), 12 km from the Serbian border, in good condition but needing finishing touches. Downstairs a kitchen, a living room, two bedrooms, a bathroom and a toilet; upstairs a large living room, two bedrooms, a bathroom and a balcony looking at the Western Balkan mountains. A 1,449 m² courtyard with two garages, a summer kitchen, a two-storey outbuilding and a well. Shops, a school, a bank and buses in town. Asking €47,000, about €253/m².
+
+https://realhunt.co/deal/bg-kula-house-47k-eoq0
+
+### Two village houses with a summer kitchen, a well and a vine-covered yard in Veselinovo
+
+€48,500 · Veselinovo, Shumen · 110 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
+
+Two single-storey houses with 110 m² of living space in all, plus 129 m² of outbuildings, on a 687 m² plot in the quiet village of Veselinovo (Shumen province, Bulgaria). One has an entrance hall, three rooms and a cellar; the other a kitchen with a utility room, a living room, a summer kitchen and a bathroom. The agent says the living part is in very good condition. A well with a steady flow, a covered parking space, a gazebo with a barbecue, a vegetable garden and a south-facing yard under vines. Asking €48,500, about €441/m².
+
+https://realhunt.co/deal/bg-veselinovo-house-48k-x4l0
+
+### Two-storey house with six rooms, a garage and a 1,440 m² plot in the centre of Kamenovo
+
+€30,000 · Kamenovo, Nova Zagora · 180 m² · RealHunt score 86 · added 2026-12-20
+
+A two-storey house of 180 m² in the very centre of the village of Kamenovo (Nova Zagora municipality, Bulgaria), on a 1,440 m² plot. Three rooms and a bathroom downstairs and three rooms upstairs, with outbuildings and a garage. Asking €30,000, about €167/m².
+
+https://realhunt.co/deal/bg-kamenovo-house-30k-jdde
+
+### Two-storey village house with five rooms upstairs, a barn and an indoor bathroom in Bebrovo
+
+€27,500 · Bebrovo, Veliko Tarnovo · 150 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A two-storey house of 150 m² on a 705 m² plot in the village of Bebrovo (Veliko Tarnovo province, Bulgaria), reached all year by an asphalt road and close to shops and an intercity bus stop. Downstairs a kitchen, a bathroom with toilet and a large cellar; upstairs five rooms and a spacious hall. A barn and a wide gateway with room to park several cars. Asking €27,500, about €183/m².
+
+https://realhunt.co/deal/bg-bebrovo-house-28k-re4k
+
 ### Sea-view one-bedroom flat with pool and no maintenance fee in Sveti Vlas
 
 €89,000 · Sveti Vlas, Burgas · 64 m² · 1 bedrooms · RealHunt score 84 · added 2026-11-18
@@ -149,3 +197,51 @@ https://realhunt.co/deal/bg-tryavna-renovated-house-terrace-fireplace-160k
 A furnished 64 m² flat (57 m² net) on the 2nd floor of a small three-storey building in Sveti Vlas, about 300 m from the beach. Living room, separate kitchen, one bedroom, bathroom and two balconies, south-facing with a sea view. Owners share an outdoor pool, green areas and a barbecue corner. The building has its Act 16 permit and, unusually for this coast, the advert states there is no maintenance fee. Inverter air conditioning, energy class A. Asking €89,000, about €1,390/m².
 
 https://realhunt.co/deal/bg-sveti-vlas-sea-view-89k-92034
+
+### Mountain house with beehives, vines and a summer kitchen near the Rositsa River
+
+€26,000 · near Sevlievo, Gabrovo · 70 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A two-floor house with a built-up area of 70 m² in the Balkan Mountains near the Rositsa River (Sevlievo area, Bulgaria), on a sunny, level plot of about 800 m² with fruit trees, vines and beehives. A cellar below and a hall, a kitchen, a living room and two bedrooms above, in very good condition; a 24 m² summer kitchen with a bathroom, a garage and two farm buildings. Electricity, mains water and a septic tank, reached all year on an asphalt road. Asking €26,000, about €371/m².
+
+https://realhunt.co/deal/bg-sevlievo-house-26k-wvot
+
+### Two-storey village house with five bedrooms and a 2,700 m² fruit-tree yard near Vidin
+
+€26,600 · Peshakovo, Vidin · 140 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A sturdy two-storey house of 140 m² in the village of Peshakovo, about 12 km from Vidin (Bulgaria). Downstairs an entrance hall, a kitchen, two bedrooms, a basement and a bathroom with toilet; upstairs a hall and three bedrooms. Wooden windows and laminate floors; a fenced 2,700 m² yard with fruit trees and outbuildings. It needs updating; the village has shops and a café. Asking €26,600, about €190/m².
+
+https://realhunt.co/deal/bg-peshakovo-house-27k-vqdp
+
+### Partly renovated house with mountain views and a terraced 1,000 m² garden near Belogradchik
+
+€55,000 · Granitovo, Vidin · 100 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A house of 100 m² with mountain views in the village of Granitovo, 5 km from Belogradchik in north-west Bulgaria. A kitchen with a dining area, a living room, three bedrooms and a fitted bathroom, partly renovated with terracotta, laminate and wooden floors; a 1,000 m² terraced garden inside a stone wall with flower and vegetable beds and fruit trees, a 50 m² cellar, parking for several cars and a farm building. Magura Cave and Rabisha Lake are 17 km away. Asking €55,000, about €550/m².
+
+https://realhunt.co/deal/bg-granitovo-house-55k-rtev
+
+### Well-kept furnished brick house with a stone cellar, a well and a 1,500 m² garden in Pisarevo
+
+€26,500 · Pisarevo, Veliko Tarnovo · 90 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A well-kept, structurally sound single-storey brick house of 90 m² on a quiet street near the centre of Pisarevo (Bulgaria), 4 km from Dolna Oryahovitsa and 22 km from Veliko Tarnovo, sold with its furniture. Two bedrooms, a living room, a large kitchen with a dining area, a pantry, a hall and a large stone cellar. A level fenced 1,500 m² garden with a well and pump, a large barn and a gate wide enough for cars. Asking €26,500, about €294/m².
+
+https://realhunt.co/deal/bg-pisarevo-house-26k-og5w
+
+### Insulated village house with a covered terrace facing the Balkan Mountains near Sevlievo
+
+€42,500 · near Sevlievo, Gabrovo · 95 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A two-storey house with a built-up area of 95 m² near the centre of a quiet village 13 km from Sevlievo (Bulgaria), on a 740 m² garden with a stone wall, a well and a tap. An open living room, dining area and kitchen and a bathroom downstairs; two bedrooms, a bright hall and a covered terrace with views of the Balkan Mountains and Botev Peak upstairs. A renovated, insulated façade and new wiring and plumbing; a 66 m² two-storey outbuilding and a 26 m² shelter come with it. Asking €42,500, about €447/m².
+
+https://realhunt.co/deal/bg-sevlievo-house-42k-1ssb
+
+### Furnished two-floor house with a 2,400 m² lawn and a garage 2 km from the Danube in Kovachitsa
+
+€57,000 · Kovachitsa, Montana · 120 m² · 1 bedrooms · RealHunt score 80 · added 2026-12-20
+
+A furnished two-storey house with a built-up area of 120 m² in Kovachitsa, 7 km from Lom and 2 km from the Danube (north-west Bulgaria), ready to live in. An entrance hall, a kitchen, a living room and a bathroom downstairs; an outside staircase up to a hall, a bedroom, a study and a bathroom with a tub. A level 2,400 m² garden of lawn and thuja and a garage. Asking €57,000, about €475/m².
+
+https://realhunt.co/deal/bg-kovachitsa-house-57k-cc18

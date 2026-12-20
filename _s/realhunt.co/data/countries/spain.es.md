@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 177 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 177 casas es de 125.000 € (1.225 € por m², calculado con las 174 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 200 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 200 casas es de 125.000 € (1.097 € por m², calculado con las 197 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 177 |
+| Casas en RealHunt | 200 |
 | Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.225 € (174 casas de superficie conocida) |
-| Superficie mediana | 100 m² |
+| Precio mediano por m² | 1.097 € (197 casas de superficie conocida) |
+| Superficie mediana | 111 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 7,5–14% del precio (cifras de 2026) |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 177 casas, de mejor a peor nota
+## Las 200 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -232,6 +232,14 @@ Luminosa y sin complicaciones, esta casa de un dormitorio en Alicante combina un
 
 https://realhunt.co/es/deal/DcazSjCjUUx
 
+### Casa de pueblo amueblada de más de 200 años con siete dormitorios y patio de 180 m² en Rodriguillo
+
+125.000 € · Rodriguillo, Pinoso, Alicante · 460 m² · 7 dormitorios · nota RealHunt 89 · añadida el 2026-12-20
+
+Una casa de pueblo de más de 200 años en Rodriguillo, una pequeña aldea a corta distancia en coche de Pinoso (Alicante), vendida completamente amueblada. Siete dormitorios y un cuarto de baño; la planta superior ha sido renovada con un tejado nuevo y ventanas nuevas y está habitada, mientras que la planta inferior aún necesita renovación. Un garaje grande, agua y electricidad de la red, y dos patios, uno de ellos de unos 180 m² a nivel del suelo con espacio para una piscina. Pidiendo €125.000, unos €272/m².
+
+https://realhunt.co/es/deal/es-rodriguillo-house-125k-i4n3
+
 ### Casa totalmente reformada de 227 m² con patio de 70 m² y barbacoa
 
 145.000 € · Alzira, Valencia · 227 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-10-07
@@ -408,6 +416,14 @@ Casa de 113 m² en la zona Alquerieta de Alzira, reformada por completo: electri
 
 https://realhunt.co/es/deal/es-alzira-renovated-91k-189401106
 
+### Cortijo grande en buen estado con vistas al mar lejanas en el borde de una aldea cerca de Taberno
+
+130.000 € · Taberno, Almería · 295 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Un cortijo grande de 295 m² en buen estado en el borde de una pequeña aldea en el distrito de Taberno (Almería), con vistas lejanas al mar. Está dividido en dos plantas, útil para familia extensa. Una terraza cubierta con arco recorre todo el ancho del frente, luego un hall generoso, dormitorios dobles, un comedor, un trastero y una puerta interior al garaje, con aparcamiento delante. Taberno está a 7 minutos de distancia, Huércal-Overa a 15 minutos y la costa en Vera Playa a menos de 40 minutos. Pidiendo €130.000, unos €441/m².
+
+https://realhunt.co/es/deal/es-taberno-farmhouse-130k-2hyr
+
 ### Casa de piedra reformada con vigas y chimenea cerca de Valladolid
 
 138.000 € · Velliza, Valladolid (about 25 min from Valladolid) · 124 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-14
@@ -415,6 +431,14 @@ https://realhunt.co/es/deal/es-alzira-renovated-91k-189401106
 Casa con carácter de 124 m² con gruesos muros de piedra en el pueblo de Velliza, a unos 20 km de Valladolid. Reformada por completo, incluidos suelos, puertas, baños y ventanas, con vigas y piedra vistas. Abajo, un salón-comedor amplio con chimenea, cocina tipo office, baño y acceso directo al garaje; arriba, una sala de estar grande que hoy se usa como dormitorio, otros dos dormitorios y un baño completo. Calefacción nueva con estufa de pellets y radiadores eléctricos. No tiene jardín ni patio. Valladolid queda a unos 25 minutos en coche. Precio 138.000 €, unos 1.113 €/m².
 
 https://realhunt.co/es/deal/es-velliza-stone-house-138k-189374812
+
+### Casa de campo de seis dormitorios con terraza cubierta de enredadera en una aldea cerca de Huércal-Overa
+
+145.000 € · Huércal-Overa, Almería · 319 m² · 6 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Una casa de 319 m² en una parcela de 527 m² en una pequeña aldea cerca de Huércal-Overa (Almería), donde el panadero y el pescadero llaman regularmente y un autobús va dos veces por semana al pueblo. Una cocina pequeña que funciona pero podría actualizarse, un salón-comedor luminoso, un cuarto de baño grande y accesible y dos dormitorios dobles en la planta baja, con más dormitorios y espacio de estar en la planta superior. Una terraza, un jardín y un garaje. Las playas de Almería están a 20 o 30 minutos en coche. Precio solicitado 145.000 €, aproximadamente 455 €/m².
+
+https://realhunt.co/es/deal/es-huercal-overa-house-145k-n2ms
 
 ### Casa de campo de 1 dormitorio en buen estado con piscina privada y jardín en Fortuna, Murcia
 
@@ -439,6 +463,14 @@ https://realhunt.co/es/deal/es-estremera-180k-760516
 52.000 € por 45 m² y 1 dormitorio en Arcos de la Frontera (Cádiz), unos 1.156 €/m². A unos 40 km de la costa (en línea recta). Con patio. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-arcos-de-la-frontera-52k-51177
+
+### Casa de pueblo de 1850 lista para vivir con cinco dormitorios y terraza en El Pinell de Brai
+
+65.000 € · El Pinell de Brai, Tarragona · 138 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa de pueblo construida en 1850 en el centro de El Pinell de Brai (Tarragona), 138 m² en tres plantas y lista para vivir, con la estructura y el tejado en muy buen estado. Una entrada con un sótano, un cuarto de baño completo y un trastero; una cocina rústica separada y un dormitorio doble en la primera planta; dos dormitorios y un aseo en la segunda; y dos dormitorios más y la terraza en la parte superior. Un pueblo vitivinícola en la Terra Alta, cerca del Ebro. Pidiendo €65.000, unos €471/m².
+
+https://realhunt.co/es/deal/es-el-pinell-de-brai-house-65k-2ym1
 
 ### Casa adosada con antiguo bar, patio y solárium en la azotea en Tolox, Málaga, Andalucía
 
@@ -480,6 +512,22 @@ Es una casa de pueblo con historia, construida originalmente en 1850 y distribui
 
 https://realhunt.co/es/deal/es-jijona-village-house-wooden-beams-terrace-125k
 
+### Casa de pueblo de 1920 con patio, horno de pan y vistas a la montaña en Casas del Señor
+
+134.900 € · Casas del Señor, Monóvar, Alicante · 296 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa con carácter de 1920 de aproximadamente 296 m² construida en el pueblo de Casas del Señor (Monóvar, Alicante), a poca distancia a pie de la iglesia, con vistas a las montañas desde la planta superior. Cinco dormitorios, un cuarto de baño, un patio y un antiguo horno de pan. Necesita renovación. Extras opcionales: un garaje grande con zona cubierta al otro lado de la calle por 25.000 € más y una parcela rústica de aproximadamente 3.000 m² detrás de la casa por 17.000 € más. Pidiendo 134.900 €, aproximadamente 456 €/m².
+
+https://realhunt.co/es/deal/es-casas-del-senor-house-135k-v3sx
+
+### Casa de pueblo en esquina con cinco dormitorios, patio y garaje en Pinoso
+
+142.500 € · Pinoso, Alicante · 313 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa de pueblo en esquina de 313 m² en dos plantas en una zona central pero tranquila de Pinoso (Alicante), con tiendas de día a día cerca. Cinco dormitorios y dos baños, uno en suite; un vestíbulo central lo bastante grande para una zona de estar, una amplia sala de estar, una cocina que se abre a un patio con su propia puerta a la calle y una habitación extra que podría ser otro dormitorio. Un garaje y una terraza. Con un interior anticuado, con espacio para modernizar según tu gusto. Precio solicitado 142.500 €, unos 455 €/m².
+
+https://realhunt.co/es/deal/es-pinoso-townhouse-142k-udnz
+
 ### Ático reformado de tres dormitorios con terraza privada de 40 m² en Santomera
 
 145.000 € · Central Santomera, Murcia (about 15 min from Murcia) · 145 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-10-14
@@ -495,6 +543,14 @@ https://realhunt.co/es/deal/es-santomera-penthouse-145k-161987047
 Piso amplio de 150 m² en el corazón de Bigastro, cerca de comercios, colegios y zonas verdes: salón con salida a balcón, zona de comedor, cocina moderna en madera oscura con placa de gas y horno integrado, tres dormitorios grandes con armarios empotrados y dos baños completos, uno en suite con bañera. Aire acondicionado, lavadero, ascensor y plaza de garaje. Bien cuidado y listo para entrar a vivir. Orihuela está al lado y Murcia a unos 25 minutos. Precio 145.000 €, unos 967 €/m².
 
 https://realhunt.co/es/deal/es-bigastro-150m2-145k-190315743
+
+### Casa señorial en el pueblo de 360 m² con azulejos hidráulicos originales y gran escalera en Santa Fe de Mondújar
+
+145.000 € · Santa Fe de Mondújar, Almería · 361 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa señorial de aproximadamente 360 m² en Santa Fe de Mondújar (Almería), construida para la gentry local y con sus características de época intactas: suelos de azulejos hidráulicos originales, puertas de madera fina, techos altos y una escalera espectacular. Seis dormitorios, dos cuartos de baño, parqué, terraza, balcón y jardín, con amplias vistas; Gádor está a unos minutos en coche. Pidiendo 145.000 EUR, aproximadamente 402 EUR/m².
+
+https://realhunt.co/es/deal/es-santa-fe-de-mondujar-house-145k-5y3b
 
 ### Chalet de campo con piscina, chimenea y vistas al valle, a 30 minutos de Valencia
 
@@ -600,6 +656,14 @@ https://realhunt.co/es/deal/es-sant-jaume-d-enveja-91k-15282
 
 https://realhunt.co/es/deal/es-el-ejido-98k-28806
 
+### Casa de pueblo reformada de seis dormitorios con chimenea y tres baños en el corazón de Arbuniel
+
+105.000 € · Arbuniel, Cambil, Jaén · 171 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una casa de pueblo reformada en tres plantas en el corazón de Arbuniel (Cambil, Jaén), en las colinas olivareras al sur de Jaén, conservando su carácter original con toques modernos. Planta baja: una amplia cocina, una sala de estar con chimenea, un vestidor y dos baños; primer piso: un dormitorio principal con balcón propio, un segundo dormitorio con baño en suite, una sala de estar y un patio; segundo piso: cuatro dormitorios más, dos de ellos en la buhardilla. Suelos de parqué y aire acondicionado. Precio de salida €105.000, aproximadamente €614/m².
+
+https://realhunt.co/es/deal/es-arbuniel-townhouse-105k-6jqn
+
 ### Piso en primera línea del Mar Menor con licencia turística
 
 116.500 € · Los Urrutias, Cartagena, Murcia · 70 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-10-30
@@ -607,6 +671,22 @@ https://realhunt.co/es/deal/es-el-ejido-98k-28806
 Un piso luminoso de 70 m² con dos dormitorios a solo 10 m de la playa del Mar Menor sin carretera de por medio, renovado en 2018. Primera planta con ascensor, balcón con vistas al mar, y se vende con licencia de alquiler turístico. Precio de venta €116.500, aproximadamente €1.664/m².
 
 https://realhunt.co/es/deal/es-los-urrutias-beachfront-tourist-licence-116k
+
+### Casa de pueblo muy grande de seis dormitorios sobre el río Guadiaro en Cortes de la Frontera
+
+125.000 € · Cortes de la Frontera, Málaga · 215 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una casa de pueblo muy grande de 215 m² en tres plantas en Cortes de la Frontera (Málaga), con vistas al valle del río Guadiaro en la Serranía de Ronda. Seis dormitorios y tres cuartos de baño, una cocina de concepto abierto equipada, una terraza, un balcón y un pequeño jardín; el agente sugiere que podría dividirse en tres apartamentos separados. Ronda está a unos 30 minutos de distancia. Pidiendo €125.000, unos €581/m².
+
+https://realhunt.co/es/deal/es-cortes-de-la-frontera-house-125k-y6a4
+
+### Casa de pueblo de seis dormitorios con horno de piedra, dos salones y garaje en Macisvenda
+
+131.000 € · Macisvenda, Abanilla, Murcia · 353 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una casa de pueblo grande de 353 m² en Macisvenda, en el municipio de Abanilla (Murcia), que conserva características típicamente mediterráneas. Seis dormitorios, un baño completo, un salón principal y una segunda sala de estar y comedor, y una cocina equipada con chimenea y un horno de piedra tradicional. Una terraza, un patio inferior que ilumina la casa y un garaje. Precio solicitado 131.000 €, aproximadamente 371 €/m².
+
+https://realhunt.co/es/deal/es-macisvenda-house-131k-vv86
 
 ### Casa adosada con terraza cubierta y vistas al campo en El Colmenar, Málaga, Andalucía
 
@@ -616,6 +696,14 @@ Casa adosada de dos plantas en el pueblo blanco de El Colmenar, con 158 m2 de su
 
 https://realhunt.co/es/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
 
+### Casa de pueblo tradicional de siete dormitorios con baldosas hidráulicas y garaje en el centro de Pinoso
+
+135.000 € · Pinoso, Alicante · 322 m² · 7 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una gran casa de pueblo tradicional de 322 m² en el centro de Pinoso (Alicante), a un corto paseo del ayuntamiento, tiendas y cafés. Planta baja: un vestíbulo de entrada, dos dormitorios, un salón con chimenea, una cocina, un cuarto de baño, un trastero y la escalera original; en el piso superior varios dormitorios más y una sala muy grande con cuatro balcones a la calle. Suelos originales con baldosas hidráulicas, puertas de madera antigua, una escalera de hierro forjado y techos altos; una terraza y un garaje. Necesita reforma. Precio solicitado 135.000 €, aproximadamente 419 €/m².
+
+https://realhunt.co/es/deal/es-pinoso-townhouse-135k-vp24
+
 ### Amplia casa de pueblo de 6 dormitorios con garaje y chimenea en Zurgena, Almería
 
 139.000 € · Zurgena, Almería, Andalusia · 335 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
@@ -623,6 +711,14 @@ https://realhunt.co/es/deal/es-el-colmenar-townhouse-terrace-countryside-views-1
 Amplia casa de pueblo en Zurgena con 335 m² habitables repartidos en varias plantas. Tiene seis dormitorios y dos baños, incluidos dos baños en suite, uno con ducha y otro con bañera. Destacan los techos altos, la escalera central, el suelo de estilo andaluz y una chimenea en un cuarto trastero. Se accede al garaje directamente desde la cocina, y el pueblo ofrece todos los servicios básicos a poca distancia. Precio 139.000 €, unos 415 €/m².
 
 https://realhunt.co/es/deal/es-zurgena-spacious-village-house-garage-fireplace-139k
+
+### Casa cueva autónoma con energía solar, agua propia y 6.370 m² de terreno cerca de La Romana
+
+144.500 € · La Romana, Alicante · 260 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una inusual casa cueva justo fuera de La Romana (Alicante), en un entorno rural tranquilo con vistas a las montañas, donde solo la fachada blanca es visible desde fuera. En el interior, paredes curvas y aberturas redondeadas, un salón con chimenea de leña, dos dormitorios, un baño, un aseo separado y una bodega; una pequeña terraza cubierta en la parte delantera. Funciona completamente autónomamente con paneles solares y suministro de agua propio, por lo que los costes de funcionamiento son bajos, y se encuentra en aproximadamente 6.370 m² de terreno. Las casas cueva mantienen una temperatura uniforme durante todo el año. Precio solicitado 144.500 €, aproximadamente 556 €/m².
+
+https://realhunt.co/es/deal/es-la-romana-house-144k-l7pt
 
 ### Casa reformada de dos plantas con terraza en Piles, un pueblo valenciano tranquilo junto al mar
 
@@ -768,6 +864,22 @@ Casa acogedora y reformada en Tocón de Quéntar, en la sierra al este de Granad
 
 https://realhunt.co/es/deal/es-tocon-de-quentar-105k-063140
 
+### Casa urbana de tres dormitorios con garaje, patio y terraza para renovar en el centro de Pinoso
+
+125.000 € · Pinoso, Alicante · 268 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa urbana de 268 m² en el centro de Pinoso (Alicante), a unos 200 m de las tiendas más cercanas: una sala de estar, un comedor con chimenea, tres dormitorios y un cuarto de baño, más un patio, una terraza, un trastero y un garaje privado. Necesita una renovación completa; el agua y la electricidad están desconectadas pero pueden reconectarse y está conectada a la red de alcantarillado. Pidiendo €125.000, unos €466/m².
+
+https://realhunt.co/es/deal/es-pinoso-townhouse-125k-gh63
+
+### Casa unifamiliar de tres dormitorios con terraza en azotea y 4.300 m² de terreno en Vélez-Rubio
+
+129.000 € · Vélez-Rubio, Almería · 217 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa unifamiliar de 217 m² en posición elevada en las afueras de Vélez-Rubio (Almería), con vistas lejanas sobre campo abierto y la ciudad, pero dentro de distancia de paseo de las tiendas. Un pórtico cubierto, un vestíbulo, un gran salón y comedor, tres dormitorios dobles, un cuarto de ducha, una cocina con despensa y una segunda cocina con chimenea que da acceso a un garaje grande. Una trastería y una terraza en azotea arriba, y aproximadamente 4.300 m² de terreno. Se pide 129.000 euros, aproximadamente 594 euros/m².
+
+https://realhunt.co/es/deal/es-velez-rubio-house-129k-m66f
+
 ### Casa renovada de 3 dormitorios con vistas al campo y terreno en Pinoso, Alicante
 
 129.000 € · Pinoso, Alicante · 104 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-28
@@ -775,6 +887,14 @@ https://realhunt.co/es/deal/es-tocon-de-quentar-105k-063140
 Esta casa renovada en el pueblo de Casas Pastor, cerca de Pinoso, está lista para entrar a vivir. Tiene 3 dormitorios y 2 baños, una cocina luminosa, un salón con estufa de leña y una galería acristalada con vistas al patio. En la planta superior hay un balcón con vistas al campo. La parcela mide 1.292 sq ft, con un pequeño patio y una dependencia auxiliar. La calefacción es de gasóleo con un termo eléctrico adicional, y la vivienda cuenta con agua y electricidad. Precio 129.000 €, unos 1.240 €/m².
 
 https://realhunt.co/es/deal/es-pinoso-renovated-village-house-countryside-views-129k
+
+### Casa cueva de tres cuevas conectadas con cuatro dormitorios en una parcela de 1.000 m² en Benamaurel
+
+129.500 € · Benamaurel, Granada · 500 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa cueva hecha de tres cuevas conectadas, más de 500 m² en total, en una parcela de más de 1.000 m² en el barrio de cuevas de Benamaurel (Granada). Cuatro dormitorios generosos, un gran salón, una cocina y un baño que necesitan reformas, y más de diez habitaciones adicionales; en lo alto de la colina dos grandes almacenes o garajes de unos 130 m² cada uno. Dos accesos separados, por el sur y por el norte. Las casas cueva mantienen una temperatura uniforme durante todo el año. Se pide €129.500, unos €259/m².
+
+https://realhunt.co/es/deal/es-benamaurel-house-130k-na9t
 
 ### Casa cueva renovada de 3 dormitorios con patio y terraza en Castilléjar, Granada
 
@@ -792,6 +912,14 @@ Esta casa de campo en Barinas tiene tres dormitorios, un baño y una luminosa zo
 
 https://realhunt.co/es/deal/es-barinas-country-house-mountain-views-fireplace-134k
 
+### Casa de campo con vistas panorámicas, una cochera con placas solares y 3.160 m² de terreno fuera de Oria
+
+139.950 € · Oria, Almería · 185 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa de campo con carácter de 185 m² en las colinas justo fuera de Oria (Almería), con tres o cuatro dormitorios, dos baños, una chimenea, una terraza y un balcón, en una parcela de aproximadamente 3.160 m² con vistas amplias. Aparcamiento cubierto bajo una cochera equipada con paneles solares y un cobertizo de almacenamiento. Oria está a 15 minutos y la localidad de Albox a menos de 30; los últimos 5 km del camino están en una pista de lecho de río seco. Precio solicitado 139.950 €, aproximadamente 756 €/m².
+
+https://realhunt.co/es/deal/es-oria-house-140k-hrrf
+
 ### Casa cueva lista para entrar a vivir, amueblada, con vistas a la montaña en Freila, Granada
 
 140.000 € · Freila, Granada · 135 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
@@ -799,6 +927,14 @@ https://realhunt.co/es/deal/es-barinas-country-house-mountain-views-fireplace-13
 Casa cueva totalmente amueblada de 135 m² habitables, con cuatro dormitorios y un baño, lista para entrar a vivir de inmediato. La cocina está totalmente equipada e incluye una chimenea con carácter, azulejería tradicional y postigos de madera. Un amplio patio con zona de barbacoa y aparcamiento tiene vistas a las montañas y al campo andaluz. La casa está en una calle tranquila a las afueras de Freila, a unos 15 minutos en coche de Baza y unas 1,5 horas de Granada. El aislamiento natural mantiene temperaturas agradables durante todo el año. Precio 140.000 €, unos 1.037 €/m².
 
 https://realhunt.co/es/deal/es-freila-furnished-cave-house-mountain-views-140k
+
+### Casa de pueblo de cinco dormitorios con escalera propia a cada piso, porche y terreno en Càlig
+
+150.000 € · Càlig, Castellón · 280 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa en varios pisos en Càlig (Castellón), un pueblo en el interior de Vinaròs y Benicarló, con una escalera lateral que llega a cada piso desde fuera, por lo que cada nivel puede utilizarse de forma independiente. Planta baja: un gran salón, una cocina y un baño que abren a un porche y un terreno cerrado en la parte trasera; primer piso: dormitorios, un baño completo y una cocina y comedor con chimenea, más un balcón; más habitaciones arriba. Aproximadamente 1.000 m² de terreno en total. Precio solicitado 150.000 €, aproximadamente 536 €/m².
+
+https://realhunt.co/es/deal/es-calig-townhouse-150k-pnuc
 
 ### Casa de 3 dormitorios con chimenea y vistas a la montaña en Abanilla, Murcia
 
@@ -872,6 +1008,14 @@ Uno de los apartamentos más amplios y con mejores vistas al mar del complejo Ag
 
 https://realhunt.co/es/deal/es-golf-del-sur-250k-061726
 
+### Casa de pueblo completamente restaurada con piscina de inmersión y vistas al castillo en el casco antiguo de Sax
+
+75.000 € · Sax, Alicante · 80 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de pueblo completamente restaurada de 80 m² en el casco antiguo de Sax (Alicante), cerca de tiendas, bares y restaurantes y a un corto paseo de las escaleras que suben al castillo, con vistas al mismo. Cableado y fontanería nuevos, encanto original conservado, dos dormitorios, dos cuartos de baño y una pequeña piscina; lista para entrar a vivir. El aparcamiento está a 100 m en una calle tranquila. Pidiendo 75.000 €, unos 938 €/m².
+
+https://realhunt.co/es/deal/es-sax-house-75k-guti
+
 ### Casa de campo de 1 dormitorio en Polaciones
 
 76.000 € · Polaciones, Cantabria, Spain · 70 m² · 1 dormitorios · nota RealHunt 83 · añadida el 2026-10-01
@@ -919,6 +1063,14 @@ https://realhunt.co/es/deal/es-torrevieja-99k-86111
 99.950 € por 57 m² y 2 dormitorios en San Pedro del Pinatar (Murcia), unos 1.754 €/m². A unos 1000 m del mar. Con terraza. Para entrar a vivir: anunciado en buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-san-pedro-del-pinatar-99k-91782
+
+### Casa de pueblo lista para entrar a vivir con gran terraza en la azotea a media hora de la playa en Arenas
+
+116.000 € · Arenas, Málaga · 120 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de pueblo tradicional de aproximadamente 120 m² en Arenas, en las colinas de la Axarquía de Málaga, a media hora de la playa y de Vélez-Málaga. Un patio privado sombreado con un cuarto de utilidad y WC, una sala de estar muy amplia, una cocina con carácter, dos dormitorios en un ala separada y en el piso superior el dormitorio principal y un baño equipado; una puerta del rellano conduce a una gran terraza en la azotea con vistas a las montañas. Detalles originales conservados, moderno lo suficiente para entrar a vivir directamente, con aire acondicionado en el salón, agua y electricidad de red e internet disponible. Precio de salida €116.000, aproximadamente €967/m².
+
+https://realhunt.co/es/deal/es-arenas-townhouse-116k-0k3w
 
 ### Casa totalmente reformada de 3 dormitorios con terraza y vistas en Algueña, Alicante
 
@@ -1048,6 +1200,22 @@ https://realhunt.co/es/deal/es-roses-97k-57061
 
 https://realhunt.co/es/deal/es-garrucha-98k-95417
 
+### Casa de pueblo de cinco dormitorios con chimenea, terraza con barbacoa y garaje para dos coches en La Garapacha, Fortuna
+
+119.000 € · Fortuna, Murcia · 128 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de pueblo de 128 m² en dos plantas en una parcela de 319 m² en La Garapacha (Fortuna, Murcia), a los pies de las montañas. Un salón principal, un segundo salón con chimenea, una sala de juegos u oficina, una cocina grande con despensa, un cuarto de ducha y un cuarto de baño con bañera, cinco dormitorios, una gran veranda, una terraza con barbacoa, un patio trasero con espacio para una piscina y un garaje cerrado para dos coches. Necesita reforma. Se pide €119.000, unos €930/m².
+
+https://realhunt.co/es/deal/es-fortuna-house-119k-idwr
+
+### Casa de pueblo grande de 1960 con patio y sótano de almacenamiento en el centro de Colmenar
+
+125.000 € · Colmenar, Málaga · 165 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de pueblo grande de 1960 en el centro de Colmenar, en las colinas de la Axarquía aproximadamente 35 minutos de Málaga, con 165 m² de espacio habitable (aproximadamente 195 m² construido) en una parcela de 80 m². Un área de estar abierta, dos habitaciones más, una oficina o biblioteca y una cocina que da a un patio grande en la planta baja; cuatro dormitorios en la planta alta con espacio para otro baño; un gran área de almacenamiento abajo. Cerca de escuelas, tiendas y farmacia. Necesita renovación para ser cómoda, por eso es económica. Precio solicitado €125,000, aproximadamente €758/m².
+
+https://realhunt.co/es/deal/es-colmenar-house-125k-lr4h
+
 ### Casa reformada con vigas de madera y terraza en Hondón de los Frailes, Costa Blanca, Alicante
 
 129.950 € · Hondón de los Frailes, Costa Blanca, Alicante · 100 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-11-27
@@ -1160,6 +1328,14 @@ https://realhunt.co/es/deal/es-torrevieja-torresol-studio-pool-99k
 
 https://realhunt.co/es/deal/es-torrevieja-99k-92433
 
+### Casa de pueblo de montaña de cuatro dormitorios con 444 m² de graneros y establos en Cabrillanes
+
+115.000 € · Cabrillanes, León · 139 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa de 139 m² en dos plantas en Cabrillanes, un pueblo en las montañas de Babia de León a 16 km de Villablino, en una propiedad de 1.501 m² que también incluye unos 444 m² de edificios de almacenamiento, dos garajes y antiguos establos. Planta baja: una cocina, una sala de estar, una despensa y un aseo; arriba cuatro dormitorios, un cuarto de baño completo, una segunda despensa y una segunda sala de estar. Ventanas y puertas de PVC, calefacción de carbón y leña, una antigua cocina ahumada, un patio y un gran jardín. El pueblo tiene farmacia, médico y un bar. Pidiendo €115.000, unos €827/m².
+
+https://realhunt.co/es/deal/es-cabrillanes-house-115k-brnr
+
 ### Casa reformada de 3 dormitorios con terraza y chimenea en Jijona, Alicante, Comunidad Valenciana
 
 119.500 € · Jijona, Alicante, Valencian Community · 96 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-11-28
@@ -1167,6 +1343,14 @@ https://realhunt.co/es/deal/es-torrevieja-99k-92433
 Casa reformada en el casco antiguo de Jijona, distribuida en varias plantas. Tiene tres dormitorios, cada uno con su propio baño, y una cocina independiente en la planta principal. Cada planta cuenta con una puerta con cerradura y llave, y la tercera planta incluye un espacio independiente. La última planta tiene terraza, y la casa también dispone de chimenea, con unos 96 m² construidos. La propiedad está cerca de tiendas, restaurantes y servicios públicos. Precio 119.500 €, unos 1.245 €/m².
 
 https://realhunt.co/es/deal/es-jijona-renovated-house-terrace-fireplace-120k
+
+### Casa de pueblo completamente reformada de cinco niveles con estufa de pellets y licencia turística en Ponts
+
+120.000 € · Ponts, Lleida · 131 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa de pueblo en el centro de Ponts (Lleida), completamente reformada y lista para entrar a vivir, con licencia turística en vigor. Cinco pisos: una entrada y cuarto de lavandería que conducen a la bodega antigua; una sala de estar y comedor con cocina abierta, estufa de pellets y cuarto de ducha; un dormitorio grande; un dormitorio y sala de estar con fontanería lista para un segundo baño; y una habitación buhardilla en la parte superior. Suelos de parqué y calefacción por leña. Precio de salida €120.000, aproximadamente €916/m².
+
+https://realhunt.co/es/deal/es-ponts-townhouse-120k-vi0r
 
 ### Casa amueblada lista para entrar a vivir de 1 dormitorio con jardín y piscina en El Ronquillo, Sevilla
 

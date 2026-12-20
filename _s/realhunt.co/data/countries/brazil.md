@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 20 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 20 homes is €120,858 (€432 per m², from the 19 homes with a known size); the cheapest costs €16,139 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 20 December 2026, RealHunt lists 28 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 28 homes is €63,182 (€347 per m², from the 27 homes with a known size); the cheapest costs €16,139 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 20 |
-| Median asking price | €120,858 |
-| Median price per m² | €432 (19 homes with a known size) |
-| Median size | 175 m² |
+| Homes on RealHunt | 28 |
+| Median asking price | €63,182 |
+| Median price per m² | €347 (27 homes with a known size) |
+| Median size | 170 m² |
 | Cheapest and most expensive | €16,139 · €226,586 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 20 homes, best score first
+## The 28 homes, best score first
 
 ### 3-bedroom house with a long veranda near Pipa Beach
 
@@ -99,6 +99,30 @@ This house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 s
 
 https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k
 
+### Two-storey three-bedroom house with a barbecue area and a two-car garage in Pindamonhangaba
+
+€40,674 · Pindamonhangaba, São Paulo · 167 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A two-storey house of 167 m² on a 175 m² plot in Jardim Eloyna, Pindamonhangaba (São Paulo state, in the Paraíba valley). Two bedrooms, a living room, a kitchen, a bathroom, a utility area, a barbecue area and a garage for two cars downstairs; an en-suite bedroom with air conditioning and a balcony upstairs; a good yard and an automatic gate. Asking about €40,674 (Green-Acres conversion from reais), about €244/m².
+
+https://realhunt.co/deal/br-pindamonhangaba-house-41k-a9sc
+
+### Two-storey house with a barbecue area and a garage for two cars in Cidade Tiradentes, São Paulo
+
+€48,760 · São Paulo, São Paulo · 225 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A house of 225 m² with a registered deed in Cidade Tiradentes, on the east side of São Paulo, about 15 minutes on foot from the Tiradentes bus terminal, two blocks from two schools and 500 m from a health centre. Lower floor: two bedrooms, one en suite, a living room, a kitchen, a bathroom and a garage for two cars; upper floor: a large laundry with a bathroom, a large covered area with a barbecue and an open area of about 36 m². It needs painting, and the seller is open to offers. Asking about €48,760 (Green-Acres conversion from reais), about €217/m².
+
+https://realhunt.co/deal/br-sao-paulo-house-49k-zoh6
+
+### Four-bedroom house with a rear annex, a barbecue area and a 300 m² plot in São Leopoldo
+
+€56,600 · São Leopoldo, Rio Grande do Sul · 170 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A house of 170 m² on a 300 m² plot in the Feitoria district of São Leopoldo (Rio Grande do Sul, near Porto Alegre). Four bedrooms including an en suite and an office, a living room, a bathroom, a kitchen, a laundry, front and rear yards, garage parking for four cars and a barbecue area, plus a rear annex with a bedroom, a bathroom and a fireplace. Asking about €56,600 (Green-Acres conversion from reais), about €333/m².
+
+https://realhunt.co/deal/br-sao-leopoldo-house-57k-7fye
+
 ### 2-bedroom house with lagoon sunset views in Tibau do Sul
 
 €24,216 · Cabeceiras, Tibau do Sul · 100 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-14
@@ -115,6 +139,30 @@ A fenced corner estate of 1,500 m² on the BR-262 near Nova Serrana, Minas Gerai
 
 https://realhunt.co/deal/br-nova-serrana-house-31k-qqub
 
+### Two houses on one plot with a three-car garage and a fruit-tree yard in Santana de Parnaíba
+
+€63,182 · Santana de Parnaíba, São Paulo · 190 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-20
+
+Two houses on a 400 m² plot in the Germano neighbourhood of Santana de Parnaíba (São Paulo, Brazil). The first has a garage for three cars, a guest toilet, a laundry, a living room, a kitchen, a bathroom and two bedrooms; the second has two bedrooms, a living room, a kitchen, two bathrooms, a laundry and a large yard with avocado, mango, banana, seriguela and tangerine trees already fruiting. Asking about €63,182 (Green-Acres conversion from reais), about €333/m².
+
+https://realhunt.co/deal/br-santana-de-parnaiba-house-63k-axve
+
+### Two furnished houses on one plot with a party room and parking for six in Pirapora do Bom Jesus
+
+€48,601 · Pirapora do Bom Jesus, São Paulo · 140 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+
+Two houses on one plot with a registered deed in Pirapora do Bom Jesus (São Paulo, Brazil), sold with nearly new furniture. One has two bedrooms, a living room, a kitchen, a bathroom, a garage and a laundry; the other a large 5 by 6 m master suite, a kitchen, a living room, a bathroom and a laundry. A yard, a barbecue area, a party room and a garage for six cars behind an automatic gate. Asking about €48,601 (Green-Acres conversion from reais), about €347/m².
+
+https://realhunt.co/deal/br-pirapora-do-bom-jesus-house-49k-0t6t
+
+### Semi-detached house with a master suite, a study and parking for six in Bady Bassitt
+
+€76,142 · Bady Bassitt, São Paulo · 223 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A semi-detached house of 223 m² on a 220 m² plot in Bady Bassitt (São Paulo, Brazil). Three bedrooms, including a master suite with a walk-in closet, three bathrooms, a living room with two areas, a kitchen, a dining room, a study, a leisure area with a barbecue and built-in cupboards, and garage parking for six cars. Asking about €76,142 (Green-Acres conversion from reais), about €341/m².
+
+https://realhunt.co/deal/br-bady-bassitt-house-76k-twyd
+
 ### 4-bedroom house with pool and sea views in Porto Seguro, Bahia
 
 €226,586 · Porto Seguro, Bahia · 250 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-10
@@ -122,6 +170,22 @@ https://realhunt.co/deal/br-nova-serrana-house-31k-qqub
 The house has 250 m² of built area, with a living room, kitchen with fitted cupboards and four bedrooms. Its leisure area includes a gourmet balcony, barbecue and swimming pool. The condominium’s lookout point has sea views, and the house has two covered parking spaces. Asking €226,586, about €906/m².
 
 https://realhunt.co/deal/br-porto-seguro-house-pool-sea-views-227k
+
+### Single-storey three-bedroom house with a barbecue area in Jardim Primavera, Bady Bassitt
+
+€51,841 · Bady Bassitt, São Paulo · 147 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A single-storey house of 147 m² on a 200 m² plot in Jardim Primavera, Bady Bassitt, next to São José do Rio Preto (São Paulo, Brazil), near shops, banks and the town centre. Three bedrooms (one en suite), a living room with two areas, a kitchen, a pantry, a utility area, a barbecue area, a side corridor and two parking spaces. The price was cut from R$350,000; financing is accepted. Asking R$320,000 (about €51,841), about €353/m².
+
+https://realhunt.co/deal/br-bady-bassitt-house-52k-ynfv
+
+### Duplex house with two living rooms and a two-car garage in Cidade Nova, Santana do Paraíso
+
+€73,140 · Santana do Paraíso, Minas Gerais · 150 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A duplex house of about 150 m² in the lower part of Cidade Nova in Santana do Paraíso (Minas Gerais, Brazil), next to Ipatinga, 50 m from the avenue and 200 m from the Garcia Atacarejo market. Two living rooms, bedrooms, a kitchen, a balcony, a bathroom, a laundry, a back yard and a garage for two cars. Asking R$450,000 (about €73,140), about €488/m².
+
+https://realhunt.co/deal/br-santana-do-paraiso-house-73k-jbvq
 
 ### 4-bedroom house with backyard near Manguinhos Beach in Armação dos Búzios, Rio de Janeiro
 

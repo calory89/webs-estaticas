@@ -1,42 +1,42 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
-tramo,menos de 30 km,0,30,732,102734,854,709,87,,
-tramo,de 30 a 60 km,30,60,849,91080,745,825,86,,
-tramo,de 60 a 100 km,60,100,519,91800,769,507,84,,
-tramo,100 km o más,100,,110,90400,745,107,83,,
+tramo,menos de 30 km,0,30,905,99862,760,882,86,,
+tramo,de 30 a 60 km,30,60,1043,93200,715,1019,85,,
+tramo,de 60 a 100 km,60,100,636,93310,716,624,84,,
+tramo,100 km o más,100,,134,85423,680,131,83,,
 pais,Bolivia,,,20,,,,,7,95
-pais,Tailandia,,,7,,,,,10,86
-pais,Argentina,,,6,,,,,14,83
+pais,Ecuador,,,18,,,,,8,94
+pais,Argentina,,,7,,,,,14,86
 pais,Países Bajos,,,18,,,,,14,100
-pais,Ecuador,,,9,,,,,15,89
-pais,Estados Unidos,,,187,,,,,15,89
 pais,Colombia,,,9,,,,,16,100
 pais,México,,,12,,,,,20,100
-pais,Túnez,,,13,,,,,20,69
-pais,Reino Unido,,,19,,,,,24,84
+pais,Tailandia,,,55,,,,,20,91
+pais,Estados Unidos,,,394,,,,,20,81
+pais,Túnez,,,14,,,,,21,64
 pais,República Dominicana,,,5,,,,,25,100
-pais,Panamá,,,16,,,,,26,75
-pais,Rumanía,,,9,,,,,26,89
+pais,Reino Unido,,,20,,,,,25,85
+pais,Panamá,,,31,,,,,26,81
+pais,Rumanía,,,15,,,,,26,87
 pais,Senegal,,,10,,,,,26,100
-pais,Eslovenia,,,14,,,,,30,100
-pais,Grecia,,,96,,,,,34,86
+pais,Eslovenia,,,15,,,,,30,100
+pais,Grecia,,,137,,,,,33,90
 pais,Japón,,,51,,,,,34,90
 pais,Dinamarca,,,482,,,,,35,85
 pais,Chipre,,,5,,,,,36,100
-pais,España,,,177,,,,,37,77
 pais,Sudáfrica,,,59,,,,,39,58
-pais,Uruguay,,,15,,,,,41,60
-pais,Italia,,,112,,,,,44,71
+pais,España,,,200,,,,,40,77
+pais,Uruguay,,,16,,,,,41,63
+pais,Italia,,,120,,,,,44,70
+pais,Brasil,,,28,,,,,53,61
 pais,Suecia,,,207,,,,,53,62
 pais,Estonia,,,17,,,,,55,76
-pais,Francia,,,328,,,,,58,53
-pais,Canadá,,,47,,,,,61,43
-pais,Portugal,,,48,,,,,64,44
-pais,Alemania,,,20,,,,,66,30
+pais,Francia,,,410,,,,,59,52
+pais,Canadá,,,74,,,,,62,45
+pais,Polonia,,,75,,,,,62,47
+pais,Portugal,,,50,,,,,64,46
+pais,Alemania,,,21,,,,,66,33
 pais,Letonia,,,9,,,,,67,33
-pais,Polonia,,,63,,,,,68,41
 pais,Serbia,,,8,,,,,68,50
 pais,Chile,,,7,,,,,69,29
 pais,Suiza,,,10,,,,,71,30
 pais,Finlandia,,,18,,,,,75,44
-pais,Brasil,,,20,,,,,80,45
-pais,Bulgaria,,,12,,,,,81,50
+pais,Bulgaria,,,24,,,,,81,25

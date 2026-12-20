@@ -44,11 +44,11 @@ Tax on rental income: Rental profit is added to your other South African income 
 
 - [South Africa vs Denmark](https://realhunt.co/countries/denmark-vs-south-africa)
 - [South Africa vs France](https://realhunt.co/countries/france-vs-south-africa)
-- [South Africa vs Sweden](https://realhunt.co/countries/south-africa-vs-sweden)
 - [South Africa vs United States](https://realhunt.co/countries/south-africa-vs-united-states)
+- [South Africa vs Sweden](https://realhunt.co/countries/south-africa-vs-sweden)
 - [South Africa vs Spain](https://realhunt.co/countries/south-africa-vs-spain)
-- [South Africa vs Italy](https://realhunt.co/countries/italy-vs-south-africa)
 - [South Africa vs Greece](https://realhunt.co/countries/greece-vs-south-africa)
+- [South Africa vs Italy](https://realhunt.co/countries/italy-vs-south-africa)
 - [South Africa vs Poland](https://realhunt.co/countries/poland-vs-south-africa)
 
 ### Sources

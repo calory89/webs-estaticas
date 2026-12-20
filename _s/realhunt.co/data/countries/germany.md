@@ -1,6 +1,6 @@
 # Cheap homes in Germany: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 20 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 20 homes is €55,000 (€1,053 per m², from the 20 homes with a known size); the cheapest costs €40,000 and the most expensive €219,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
+On 20 December 2026, RealHunt lists 21 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 21 homes is €55,000 (€976 per m², from the 21 homes with a known size); the cheapest costs €40,000 and the most expensive €219,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/germany · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/germany.json · PDF: https://realhunt.co/data/countries/germany.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/germany.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 20 |
+| Homes on RealHunt | 21 |
 | Median asking price | €55,000 |
-| Median price per m² | €1,053 (20 homes with a known size) |
+| Median price per m² | €976 (21 homes with a known size) |
 | Median size | 56 m² |
 | Cheapest and most expensive | €40,000 · €219,000 |
 | Median RealHunt score (70 to 98) | 80 |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/germany
 
-## The 20 homes, best score first
+## The 21 homes, best score first
 
 ### Sunny attic flat with a balcony for €40,000 in Chemnitz
 
@@ -112,6 +112,14 @@ https://realhunt.co/deal/de-chemnitz-45k-168857
 57 m² on the 3rd floor, fully modernised in 2016: new bathroom and pipes, new wiring, wider doorways with new doors, laminate floors and a 2017 fitted kitchen. Living room with a south-east balcony over the park, two more rooms and a cellar. Vacant, so you can move straight in. Asking €55,000, about €965/m².
 
 https://realhunt.co/deal/de-chemnitz-55k-650355
+
+### Detached house of 144 m² on three levels in the Thuringian Forest at Ruhla
+
+€89,000 · Ruhla, Thuringia · 144 m² · 1 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A detached house with 144 m² of living space on a 450 m² plot in Ruhla, in the Thuringian Forest (Wartburgkreis, Germany), quiet but central. A living room, a kitchen and a bathroom on the ground floor; a 29 m² living room, a second kitchen, a storeroom and a WC on the upper floor; a bedroom and two more rooms in the attic. Gas central heating, a cellar, a storeroom, a small front garden and a parking space. Simply fitted, with low ceilings of about 1.90 to 2.20 m, and in need of renovation, which is why it is cheap. Asking €89,000, about €618/m².
+
+https://realhunt.co/deal/de-ruhla-house-89k-wi1a
 
 ### 10-room house with solar panels in Waidhaus, Upper Palatinate
 

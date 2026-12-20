@@ -9,15 +9,15 @@ Actualizado el 20 de diciembre de 2026
 ### Las cifras de hoy
 
 Qué | Casas
-Casas en RealHunt hoy | 2.229
+Casas en RealHunt hoy | 2.737
 Anuncio confirmado en los últimos 30 días | 1.768
 Última lectura: anuncio publicado | 1.559
 Última lectura: anuncio retirado | 188
 Última lectura: el portal bloqueó el programa | 440
 Última lectura: sin respuesta | 6
-Aún sin leer por el programa, o ilegibles (publicaciones en redes) | 36
-Marcadas como que ya no están a la venta | 142
-Con el aviso «no hemos podido confirmar que siga a la venta» | 439
+Aún sin leer por el programa, o ilegibles (publicaciones en redes) | 544
+Marcadas como que ya no están a la venta | 147
+Con el aviso «no hemos podido confirmar que siga a la venta» | 443
 Con una revisión fechada por una persona en su página | 3
 
 Calculado con las casas de la web a 20 de diciembre de 2026. «Última lectura» es el resultado de la última vez que el programa abrió el anuncio.

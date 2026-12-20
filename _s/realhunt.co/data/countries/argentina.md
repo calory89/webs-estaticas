@@ -1,6 +1,6 @@
 # Cheap homes in Argentina: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 6 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 6 homes is €106,798 (€760 per m², from the 6 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 6 homes this is a small sample, so the median for Argentina is a rough guide.
+On 20 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €106,798 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/argentina · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
+| Homes on RealHunt | 7 (small sample) |
 | Median asking price | €106,798 |
-| Median price per m² | €760 (6 homes with a known size) |
+| Median price per m² | €760 (7 homes with a known size) |
 | Median size | 120 m² |
 | Cheapest and most expensive | €71,063 · €186,896 |
 | Median RealHunt score (70 to 98) | 84 |
 | Date of these figures | 20 December 2026 |
 
-## The 6 homes, best score first
+## The 7 homes, best score first
 
 ### Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province
 
@@ -58,6 +58,14 @@ https://realhunt.co/deal/ar-avellaneda-house-187k-cwqa
 A two-bedroom main house plus an attachable apartment at the quiet rear of a block in the Miguel Muñoz neighbourhood of Villa Carlos Paz, on a 697 m² plot with natural gas installed. Photos show a garden, a covered parking area and bright tiled rooms. Asking €71,063, about €711/m².
 
 https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00
+
+### House in very good condition with a pool, garden and barbecue area in Almirante Brown
+
+€130,792 · Almirante Brown, Buenos Aires · 120 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A house in very good condition in Almirante Brown, south of Buenos Aires (Argentina), on a 364 m² plot with a driveway behind a sliding gate. A spacious living room, a main bedroom with a built-in wardrobe, two smaller bedrooms, a full bathroom, a kitchen-diner and a patio, and at the back an open garden with a swimming pool and a barbecue area with its own bathroom. Asking US$140,000 (about €130,792), about €1,090/m².
+
+https://realhunt.co/deal/ar-almirante-brown-house-131k-dnxx
 
 ### 3-bedroom house with mountain views and a deck in Epuyén, Cushamen
 

@@ -1,6 +1,6 @@
 # Casas baratas en Túnez: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 13 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 13 casas es de 102.734 € (542 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €.
+A 20 de diciembre de 2026, RealHunt publica 14 casas en venta en Túnez, revisadas una a una por una persona. En Túnez, el precio de salida mediano de esas 14 casas es de 102.734 € (505 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 25.159 € y la más cara, 205.486 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/tunisia · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https://realhunt.co/data/countries/tunisia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/tunisia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 13 |
+| Casas en RealHunt | 14 |
 | Precio de salida mediano | 102.734 € |
-| Precio mediano por m² | 542 € (12 casas de superficie conocida) |
-| Superficie mediana | 245 m² |
+| Precio mediano por m² | 505 € (13 casas de superficie conocida) |
+| Superficie mediana | 240 m² |
 | La más barata y la más cara | 25.159 € · 205.486 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 20 de diciembre de 2026 |
 
-## Las 13 casas, de mejor a peor nota
+## Las 14 casas, de mejor a peor nota
 
 ### Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria
 
@@ -106,6 +106,14 @@ https://realhunt.co/es/deal/tn-flouka-villa-196k-e26o
 Un encantador houch djerbi independiente con piscina en Houmt Souk, cerca de todos los servicios, con 3 dormitorios y aproximadamente 250 m². Las fotos muestran un patio encalado alrededor de la piscina, puertas azules, arcos y suelos de azulejos tradicionales. Precio solicitado €135.438, aproximadamente €542/m².
 
 https://realhunt.co/es/deal/tn-houmt-souk-house-135k-96nv
+
+### Casa de vacaciones en una parcela de 850 m² a 200 m del mar en Menzel Temime
+
+75.786 € · Menzel Temime, Nabeul · 150 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa de 150 m² en una parcela de 850 m² en Menzel Temime, en la península de Cap Bon de Túnez, a unos 200 m del mar. Dos dormitorios y dos baños, un gran jardín con espacio para una piscina, y documentos de propiedad en regla según el agente. Adecuada para una segunda residencia o vacaciones familiares junto a la playa. Precio solicitado unos 75.786 € (conversión Green-Acres de dinares), unos 505 €/m².
+
+https://realhunt.co/es/deal/tn-menzel-temime-house-76k-qbcq
 
 ### Villa de 3 dormitorios renovada con piscina cerca de Midoun, Djerba
 

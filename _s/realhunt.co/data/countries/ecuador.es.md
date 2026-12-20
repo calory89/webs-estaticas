@@ -1,6 +1,6 @@
 # Casas baratas en Ecuador: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 9 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 9 casas es de 66.040 € (405 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €. Con 9 casas la muestra es pequeña, así que la mediana de Ecuador es solo orientativa.
+A 20 de diciembre de 2026, RealHunt publica 18 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 18 casas es de 68.380 € (542 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/ecuador · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 9 (muestra pequeña) |
-| Precio de salida mediano | 66.040 € |
-| Precio mediano por m² | 405 € (9 casas de superficie conocida) |
-| Superficie mediana | 160 m² |
+| Casas en RealHunt | 18 |
+| Precio de salida mediano | 68.380 € |
+| Precio mediano por m² | 542 € (18 casas de superficie conocida) |
+| Superficie mediana | 140 m² |
 | La más barata y la más cara | 41.052 € · 132.023 € |
-| Nota RealHunt mediana (de 70 a 98) | 90 |
+| Nota RealHunt mediana (de 70 a 98) | 85 |
 | Fecha de estas cifras | 20 de diciembre de 2026 |
 
-## Las 9 casas, de mejor a peor nota
+## Las 18 casas, de mejor a peor nota
 
 ### Casa espaciosa de 5 dormitorios en varios niveles en La Prosperina
 
@@ -67,6 +67,38 @@ Esta villa lista para entrar a vivir es una casa moderna en una comunidad cerrad
 
 https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k
 
+### Casa de dos plantas con tres dormitorios, estudio y balcón en La Fragata, Guayaquil
+
+55.120 € · Guayaquil, Ecuador · 139 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una casa de dos plantas de 139 m² en una parcela de 78 m² en la avenida principal de La Fragata en Guayaquil (Ecuador), frente a Esteros. En la planta baja un área cerrada que podría ser un garaje, una amplia sala de estar, un comedor, una cocina, un baño completo y un patio trasero; en la planta alta tres dormitorios, un estudio, un segundo baño y un balcón. Se pide US$59.000 (aproximadamente 55.120 euros), aproximadamente 397 euros/m².
+
+https://realhunt.co/es/deal/ec-guayaquil-house-55k-41ev
+
+### Piso en planta baja de 140 m² con tres dormitorios en Urdenor 2, norte de Guayaquil
+
+56.223 € · Guayaquil, Ecuador · 140 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Un piso en planta baja de 140 m² en Urdenor 2, norte de Guayaquil (Ecuador), junto a Ciudad Colón y cerca de escuelas, la zona bancaria, supermercados y restaurantes. Tres dormitorios, dos cuartos de baño, salón, comedor y cocina. Se pide unos €56.223 (conversión Green-Acres de dólares), unos €402/m².
+
+https://realhunt.co/es/deal/ec-guayaquil-flat-56k-hqq6
+
+### Casa de una planta amueblada con área de barbacoa y pequeña unidad comercial en Manta
+
+88.752 € · Manta, Ecuador · 225 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una casa de una planta amueblada de 225 m² en el barrio Elegole de Manta, en la costa del Pacífico de Ecuador, cerca de la escuela León de Judá, con una unidad comercial de 25 m² al frente. Tres recámaras, tres baños, salón, estudio, cocina equipada, área de barbacoa, dos almacenes y dos espacios de estacionamiento, dos aire acondicionados, dos bombas de cisterna y cámaras de seguridad; hay espacio para un apartamento de planta baja de 100 m². Pidiendo US$95,000 (aproximadamente €88,752), aproximadamente €394/m².
+
+https://realhunt.co/es/deal/ec-manta-house-89k-hijn
+
+### Casa de tres dormitorios con tres plazas de aparcamiento en un complejo vigilado con piscina en Quito
+
+67.732 € · Quito, Ecuador · 144 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de 144 m² en Quito con tres dormitorios, tres baños, tres plazas de aparcamiento y una trastero, en un complejo con piscina, zona de barbacoa, pista deportiva, personal de seguridad y cámaras. Se pide US$72.500 (unos €67.732), unos €470/m².
+
+https://realhunt.co/es/deal/ec-quito-house-68k-7ysx
+
 ### Casa adosada nueva de 3 dormitorios con 3,5 baños en Salitre
 
 68.380 € · Salitre, Guayas · 106 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
@@ -74,6 +106,14 @@ https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k
 Una casa de 106 m² con 3 dormitorios y 3,5 baños en una parcela de 100 m² en la urbanización Málaga II en Salitre, con cisterna de agua y garaje para 2 coches. Las fotos muestran un interior limpio y recién acabado con cocina equipada. Precio solicitado 68.380 €, aproximadamente 645 €/m².
 
 https://realhunt.co/es/deal/ec-salitre-house-68k-k7ji
+
+### Casa de dos plantas con garaje y armarios empotrados en la urbanización Mi Lote, norte de Guayaquil
+
+75.856 € · Guayaquil, Ecuador · 140 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de dos plantas de 140 m² en una parcela de 96 m² (8 por 12 m) en la urbanización Mi Lote, norte de Guayaquil (Ecuador). Garaje, salón, comedor, cocina, medio baño y patio en la planta baja; dormitorio principal con armario empotrado y baño propio, segundo dormitorio con armario empotrado y cuarto de baño con bañera, y tercer dormitorio en la planta alta. Se incluyen luminarias, cocina, campana, muebles empotrados y cámaras. Se pide unos €75.856 (conversión Green-Acres de dólares), unos €542/m².
+
+https://realhunt.co/es/deal/ec-guayaquil-house-76k-iwjq
 
 ### Casa de dos plantas con 3 dormitorios en excelente estado en una comunidad privada en Pomasqui, Quito
 
@@ -83,6 +123,14 @@ Una casa de dos plantas en la comunidad privada Sirahi I en Pomasqui, en excelen
 
 https://realhunt.co/es/deal/ec-sirahi-i-house-77k-flw1
 
+### Casa de dos plantas con tres dormitorios en una calle cerrada en Mucho Lote 1, detrás de Mall del Norte
+
+56.101 € · Guayaquil, Ecuador · 100 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa de dos plantas de 99,6 m² en una parcela de 72 m² en una calle peatonal cerrada en la sexta etapa de Mucho Lote 1, norte de Guayaquil, detrás de Mall del Norte y fuera de Avenida Francisco de Orellana. Un salón comedor, cocina, baño de visitas y lavandería en la planta baja; dormitorio principal con baño propio y dos dormitorios más en la planta alta. Se pide unos €56.101 (conversión Green-Acres de dólares), unos €561/m².
+
+https://realhunt.co/es/deal/ec-guayaquil-house-56k-y7jf
+
 ### Casa de 3 dormitorios en parcela grande a minutos de la playa en Playas
 
 60.685 € · General Villamil, Playas · 81 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
@@ -90,3 +138,27 @@ https://realhunt.co/es/deal/ec-sirahi-i-house-77k-flw1
 Una casa acogedora de 81 m² con 3 dormitorios en una parcela de 387 m² en Barrio Ecuador, General Villamil Playas, a pocos minutos de la playa y del centro comercial Paseo. Dos áreas de estar, patio amurallado y terraza lateral cubierta. Precio solicitado 60.685 €, aproximadamente 749 €/m².
 
 https://realhunt.co/es/deal/ec-general-villamil-house-61k-37i7
+
+### Casa de tres pisos de 2014 con terraza en una comunidad cerrada con seguridad 24 horas en Llano Grande, Quito
+
+75.856 € · Llano Grande, Quito · 130 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa bien mantenida de tres pisos de 130 m² construida en 2014 en una comunidad cerrada en Llano Grande, norte de Quito, con seguridad 24/7, sala comunitaria, cancha de deportes y zona de juegos. Tres dormitorios (el principal con walk-in wardrobe), dos baños completos y un baño de invitados, sala y comedor, cocina abierta con encimeras de granito, terraza de 18 m², patio con techo retráctil y plaza de garaje. La cuota comunitaria es US$40 al mes; la hipoteca pendiente de aproximadamente US$59.000 se libera en la venta. Pidiendo aproximadamente €75.856 (conversión de Green-Acres de dólares estadounidenses), aproximadamente €584/m².
+
+https://realhunt.co/es/deal/ec-quito-house-76k-kd2r
+
+### Casa adosada de cuatro dormitorios en la comunidad cerrada Brisas de Santay, Durán
+
+87.458 € · Durán, Guayas · 161 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa adosada de dos plantas de 160,7 m² en una parcela de 105,7 m² en Brisas de Santay, una comunidad privada en Durán (al otro lado del río de Guayaquil) con seguridad 24/7, una caseta de vigilancia y zonas verdes. Aparcamiento, salón, comedor, cocina, baño de visitas, dormitorio con baño propio y patio en la planta baja; salón, dormitorio con baño propio, dos dormitorios más y baño compartido en la planta alta. La cuota de comunidad es de US$20 al mes. Se pide unos €87.458 (conversión Green-Acres de dólares), unos €543/m².
+
+https://realhunt.co/es/deal/ec-duran-house-87k-bv23
+
+### Casa de 134 m² con terraza y dos plazas de aparcamiento en una comunidad segura en Calderón, Quito
+
+75.837 € · Calderón, Quito · 134 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
+
+Una casa de 134 m² en una comunidad con vigilante, sala comunitaria y zona de juegos en Calderón, norte de Quito. Tres dormitorios, dos cuartos de baño completos y un baño de visitas, una terraza con espacio para una tercera planta y dos plazas de aparcamiento delante. Se pide unos €75.837 (conversión Green-Acres de dólares), unos €566/m².
+
+https://realhunt.co/es/deal/ec-quito-house-76k-wp2s

@@ -44,11 +44,11 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 
 - [Netherlands vs Denmark](https://realhunt.co/countries/denmark-vs-netherlands)
 - [Netherlands vs France](https://realhunt.co/countries/france-vs-netherlands)
-- [Netherlands vs Sweden](https://realhunt.co/countries/netherlands-vs-sweden)
 - [Netherlands vs United States](https://realhunt.co/countries/netherlands-vs-united-states)
+- [Netherlands vs Sweden](https://realhunt.co/countries/netherlands-vs-sweden)
 - [Netherlands vs Spain](https://realhunt.co/countries/netherlands-vs-spain)
-- [Netherlands vs Italy](https://realhunt.co/countries/italy-vs-netherlands)
 - [Netherlands vs Greece](https://realhunt.co/countries/greece-vs-netherlands)
+- [Netherlands vs Italy](https://realhunt.co/countries/italy-vs-netherlands)
 - [Netherlands vs Poland](https://realhunt.co/countries/netherlands-vs-poland)
 
 ### Sources

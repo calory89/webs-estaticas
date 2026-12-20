@@ -1,6 +1,6 @@
 # Dónde están las casas de menos de 50.000 €: países y regiones (2026)
 
-294 de las 2.229 casas de RealHunt cuestan 50.000 € o menos, y 66 cuestan 30.000 € o menos. La mayoría están en Dinamarca (71), Suecia (37) e Italia (32). La región con más es Dalarna, Suecia, con 8.
+365 de las 2.737 casas de RealHunt cuestan 50.000 € o menos, y 77 cuestan 30.000 € o menos. La mayoría están en Dinamarca (71), Suecia (37) e Italia (34). La región con más es Dalarna, Suecia, con 8.
 
 Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 20 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
 
@@ -12,29 +12,34 @@ Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | --- | --- | --- | --- | --- | --- |
 | Dinamarca | 71 | 15% | 12 | 17.158 € | 150 m² |
 | Suecia | 37 | 18% | 7 | 17.283 € | 98 m² |
-| Italia | 32 | 27% | 13 | 12.000 € | 51 m² |
+| Italia | 34 | 27% | 13 | 12.000 € | 55 m² |
+| Tailandia | 28 | 51% | 7 | 15.065 € | 120 m² |
+| Estados Unidos | 26 | 7% | 0 | 30.090 € | 167 m² |
 | Sudáfrica | 25 | 41% | 2 | 21.997 € | 190 m² |
-| Estados Unidos | 21 | 11% | 0 | 30.090 € | 175 m² |
+| Francia | 21 | 5% | 1 | 28.000 € | 110 m² |
+| Polonia | 17 | 23% | 3 | 26.722 € | 170 m² |
 | Japón | 16 | 31% | 11 | 7.400 € | 70 m² |
-| Polonia | 15 | 24% | 3 | 26.722 € | 179 m² |
+| Bulgaria | 13 | 52% | 7 | 20.450 € | 150 m² |
+| Brasil | 11 | 39% | 5 | 16.139 € | 220 m² |
 | Finlandia | 11 | 61% | 2 | 25.000 € | 95 m² |
-| Brasil | 8 | 40% | 5 | 16.139 € | 220 m² |
-| Francia | 8 | 2% | 0 | 39.000 € | 120 m² |
-| Alemania | 7 | 35% | 0 | 40.000 € | 41 m² |
+| Grecia | 10 | 7% | 0 | 38.000 € | 90 m² |
+| Alemania | 7 | 33% | 0 | 40.000 € | 41 m² |
 | Estonia | 6 | 35% | 2 | 29.000 € | 134 m² |
 | Bolivia | 5 | 25% | 0 | 39.811 € | 160 m² |
-| Portugal | 4 | 8% | 0 | 41.000 € | 250 m² |
-| Rumanía | 4 | 44% | 0 | 43.500 € | 198 m² |
-| Bulgaria | 3 | 23% | 1 | 20.450 € | 168 m² |
-| Tailandia | 3 | 43% | 3 | 24.089 € | 300 m² |
+| Portugal | 5 | 10% | 0 | 41.000 € | 100 m² |
+| Rumanía | 5 | 33% | 0 | 32.000 € | 112 m² |
 
 | Región | País | Casas de 50.000 € o menos | Precio mediano | Mediana €/m² |
 | --- | --- | --- | --- | --- |
 | Dalarna | Suecia | 8 | 33.236 € | 376 € |
+| Pennsylvania | Estados Unidos | 8 | 42.040 € | 255 € |
 | Gauteng | Sudáfrica | 8 | 47.732 € | 267 € |
 | Värmland | Suecia | 7 | 39.883 € | 425 € |
 | Louisiana | Estados Unidos | 7 | 41.663 € | 234 € |
+| Crete | Grecia | 7 | 45.000 € | 553 € |
 | Calabria | Italia | 6 | 30.000 € | 700 € |
+| Vidin | Bulgaria | 6 | 42.000 € | 190 € |
+| Nonthaburi | Tailandia | 6 | 43.216 € | 355 € |
 | Lapland | Finlandia | 6 | 46.000 € | 400 € |
 | Chemnitz | Alemania | 6 | 50.000 € | 976 € |
 | Fjerritslev | Dinamarca | 5 | 26.676 € | 157 € |
@@ -43,8 +48,9 @@ Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Lazio | Italia | 4 | 16.000 € | 400 € |
 | Hjørring | Dinamarca | 4 | 33.499 € | 256 € |
 | Wakayama | Japón | 4 | 34.960 € | s. d. |
-| Pennsylvania | Estados Unidos | 4 | 45.366 € | 251 € |
 | Västra Götaland | Suecia | 4 | 45.570 € | 438 € |
+| São Paulo | Brasil | 4 | 48.601 € | 244 € |
+| Côte-d'Or | Francia | 4 | 49.000 € | 400 € |
 | Gifu | Japón | 3 | 11.380 € | 215 € |
 | Tuscany | Italia | 3 | 24.000 € | 316 € |
 | Roslev | Dinamarca | 3 | 26.139 € | 217 € |
@@ -54,12 +60,14 @@ Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Lolland | Dinamarca | 3 | 39.531 € | 302 € |
 | Gävleborg | Suecia | 3 | 41.230 € | 312 € |
 | Umbria | Italia | 3 | 43.500 € | s. d. |
+| Pathum Thani | Tailandia | 3 | 43.825 € | 287 € |
+| Cher | Francia | 3 | 46.000 € | 484 € |
 | Santa Cruz | Bolivia | 3 | 46.181 € | s. d. |
 | South Savo | Finlandia | 3 | 48.000 € | 414 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.229 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.737 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

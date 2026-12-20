@@ -36,7 +36,7 @@ Tax on rental income: Non-resident landlords pay UK income tax on rent at 20%, 4
 - [€95,509 · Terraced 2-bedroom family house with covered yard in Bishop Auckland, County Durham](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k) · Bishop Auckland, County Durham · score 86 · 90 m² · 2 bed
 - [€95,509 · 2-bedroom terraced house in good condition with rear yard in Hunwick, County Durham](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k) · Hunwick, County Durham, North East England · score 86 · 80 m² · 2 bed
 
-[All 19 homes in the United Kingdom](https://realhunt.co/homes/united-kingdom)
+[All 20 homes in the United Kingdom](https://realhunt.co/homes/united-kingdom)
 
 [Costs, taxes and sources for United Kingdom](https://realhunt.co/costs/united-kingdom) · [Buying-cost calculator for United Kingdom](https://realhunt.co/buying-costs/united-kingdom) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,11 +44,11 @@ Tax on rental income: Non-resident landlords pay UK income tax on rent at 20%, 4
 
 - [United Kingdom vs Denmark](https://realhunt.co/countries/denmark-vs-united-kingdom)
 - [United Kingdom vs France](https://realhunt.co/countries/france-vs-united-kingdom)
-- [United Kingdom vs Sweden](https://realhunt.co/countries/sweden-vs-united-kingdom)
 - [United Kingdom vs United States](https://realhunt.co/countries/united-kingdom-vs-united-states)
+- [United Kingdom vs Sweden](https://realhunt.co/countries/sweden-vs-united-kingdom)
 - [United Kingdom vs Spain](https://realhunt.co/countries/spain-vs-united-kingdom)
-- [United Kingdom vs Italy](https://realhunt.co/countries/italy-vs-united-kingdom)
 - [United Kingdom vs Greece](https://realhunt.co/countries/greece-vs-united-kingdom)
+- [United Kingdom vs Italy](https://realhunt.co/countries/italy-vs-united-kingdom)
 - [United Kingdom vs Poland](https://realhunt.co/countries/poland-vs-united-kingdom)
 
 ### Sources

@@ -1,6 +1,6 @@
 # Casas baratas en Alemania: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 20 casas en venta en Alemania, revisadas una a una por una persona. En Alemania, el precio de salida mediano de esas 20 casas es de 55.000 € (1.053 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 40.000 € y la más cara, 219.000 €. Los impuestos y gastos de compra suman alrededor del 5–8,5% del precio de una casa en Alemania (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 21 casas en venta en Alemania, revisadas una a una por una persona. En Alemania, el precio de salida mediano de esas 21 casas es de 55.000 € (976 € por m², calculado con las 21 casas de superficie conocida); la más barata cuesta 40.000 € y la más cara, 219.000 €. Los impuestos y gastos de compra suman alrededor del 5–8,5% del precio de una casa en Alemania (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/germany · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/germany.json · PDF: https://realhunt.co/data/countries/germany.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/germany.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 20 |
+| Casas en RealHunt | 21 |
 | Precio de salida mediano | 55.000 € |
-| Precio mediano por m² | 1.053 € (20 casas de superficie conocida) |
+| Precio mediano por m² | 976 € (21 casas de superficie conocida) |
 | Superficie mediana | 56 m² |
 | La más barata y la más cara | 40.000 € · 219.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 80 |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/germany
 
-## Las 20 casas, de mejor a peor nota
+## Las 21 casas, de mejor a peor nota
 
 ### Ático soleado con balcón por 40.000 € en Chemnitz
 
@@ -112,6 +112,14 @@ https://realhunt.co/es/deal/de-chemnitz-45k-168857
 57 m² en 3ª planta, modernizado por completo en 2016: baño y tuberías nuevas, electricidad nueva, puertas más anchas y nuevas, tarima y cocina equipada de 2017. Salón con balcón al sureste sobre el parque, dos habitaciones más y trastero. Vacío, se puede entrar ya. Precio 55.000 €. unos 965 €/m².
 
 https://realhunt.co/es/deal/de-chemnitz-55k-650355
+
+### Casa aislada de 144 m² en tres niveles en la Selva Negra en Ruhla
+
+89.000 € · Ruhla, Thuringia · 144 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa aislada con 144 m² de espacio habitable en una parcela de 450 m² en Ruhla, en la Selva Negra (Wartburgkreis, Alemania), tranquila pero céntrica. Un salón, una cocina y un cuarto de baño en la planta baja; un salón de 29 m², una segunda cocina, un trastero y un WC en la planta superior; un dormitorio y dos habitaciones más en la buhardilla. Calefacción central de gas, sótano, trastero, un pequeño jardín delantero y una plaza de aparcamiento. Simplemente amueblada, con techos bajos de aproximadamente 1,90 a 2,20 m, y necesita reforma, por lo que es barata. Se pide €89.000, unos €618/m².
+
+https://realhunt.co/es/deal/de-ruhla-house-89k-wi1a
 
 ### Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado Superior
 

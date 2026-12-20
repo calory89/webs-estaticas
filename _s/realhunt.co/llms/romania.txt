@@ -1,6 +1,6 @@
 # RealHunt: Romania
 
-> Homes for sale in Romania on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-20. 9 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Romania on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-20. 15 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -8,26 +8,26 @@ Source: https://realhunt.co/homes/romania
 
 ## Houses for sale in Romania
 
-List last changed 18 December 2026. Jump to the homes
+List last changed 20 December 2026. Jump to the homes
 
-8 homes from €43,500 median €72,000
+14 homes from €32,000 median €76,000
 
 ### Three picks from this list
 
 - [Best scoreNew€46,000House in good condition with a 2,000 m² plotTerebești, Satu Mare214 m² · €215/m² · 14 days on RealHunt](https://realhunt.co/deal/ro-terebesti-house-46k-im5s)
-- [CheapestNew€43,500Village house with a basement, outbuildings and a 2,200 m² plotTeleac, Mureș112 m² · 3 bed · €388/m² · 2 days on RealHunt](https://realhunt.co/deal/ro-teleac-house-44k-fxgv)
+- [CheapestNew€32,000Furnished village house with an orchard and a 1,700 m² gardenSomeșeni, Satu Mare100 m² · 1 bed · €320/m² · Added today](https://realhunt.co/deal/ro-someseni-house-32k-i2pz)
 - [Most space for the moneyNew€50,0003-bedroom house on a 1,800 m² plotValea lui Mihai, Bihor198 m² · 3 bed · €253/m² · 14 days on RealHunt](https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k)
 
-RealHunt lists 8 houses for sale in Romania today, priced from €43,500 to €164,900. The cheapest costs €43,500: [Village house with a basement, outbuildings and a 2,200 m² plot in Teleac](https://realhunt.co/deal/ro-teleac-house-44k-fxgv), in Teleac (112 m², 3 bedrooms). The median price is €72,000 (€480/m²), against €93,200 (€773/m²) for the 2229 homes on RealHunt in 45 countries.
+RealHunt lists 14 houses for sale in Romania today, priced from €32,000 to €164,900. The cheapest costs €32,000: [Furnished village house with an orchard and a 1,700 m² garden in Someșeni](https://realhunt.co/deal/ro-someseni-house-32k-i2pz), in Someșeni (100 m², 1 bedroom). The median price is €76,000 (€480/m²), against €93,425 (€723/m²) for the 2737 homes on RealHunt in 45 countries.
 
 Homes
-8
+14
 
 From
-[€43,500](https://realhunt.co/deal/ro-teleac-house-44k-fxgv)
+[€32,000](https://realhunt.co/deal/ro-someseni-house-32k-i2pz)
 
 Median price
-€72,000
+€76,000
 
 Median per m²
 €480/m²
@@ -45,53 +45,72 @@ Data of 20 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 8 homes, best score first
+### The 14 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Romania)
 
 - [Score 95New€46,000House in good condition with a 2,000 m² plotTerebești, Satu Mare214 m² · €215/m² · 14 days on RealHuntA house of 214 m² in good condition with 4 rooms in Terebești, Satu Mare, on a total plot of 20 ares, with no housing association.](https://realhunt.co/deal/ro-terebesti-house-46k-im5s)
 - [Score 94€48,000Renovated 2-bedroom house with terrace and outbuildingsCăpleni, Satu Mare County112 m² · 2 bed · €429/m² · 21 days on RealHuntThis single-storey house has about 112 m² of usable area and was renovated inside in 2014.](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k)
 - [Score 94€72,000Fully renovated 5-bedroom house with garden and river accessVașcău, Bihor County150 m² · 5 bed · €480/m² · 22 days on RealHuntFully renovated house in Vașcău, with the interior renovated in 2018 and the exterior in 2024.](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k)
-- [Score 93€89,000Well maintained 3-bedroom house with garden and cellar in Mășloc, TimișMașloc, Timiș165 m² · 3 bed · €539/m² · 22 days on RealHuntThis well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space.](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k)
+- [Score 92€89,900Well maintained 3-bedroom house with garden and cellar in Mășloc, TimișMașloc, Timiș165 m² · 3 bed · €545/m² · 22 days on RealHuntThis well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space.](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k)
 - [Score 91New€50,0003-bedroom house on a 1,800 m² plotValea lui Mihai, Bihor198 m² · 3 bed · €253/m² · 14 days on RealHuntA house of 198 m² with 4 rooms including 3 bedrooms in Valea lui Mihai, Bihor, on a generous 1,802 m² plot with room for a garden, outbuildings or…](https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k)
 - [Score 89Price cut 3%€133,000Renovated 3-bedroom house with terrace and garageSăbăreni, Giurgiu175 m² · 3 bed · €760/m² · 21 days on RealHuntThe house was built in 2009 and renovated in 2023, and it is fully finished with tiled floors, wall tiles, parquet flooring, interior doors and…](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k)
 - [Score 88New€43,500Village house with a basement, outbuildings and a 2,200 m² plotTeleac, Mureș112 m² · 3 bed · €388/m² · 2 days on RealHuntA detached house of about 112 m² in the village of Teleac in Mureș County, Transylvania, 29 km from Târgu Mureș and 9 km from the national road.](https://realhunt.co/deal/ro-teleac-house-44k-fxgv)
 - [Score 88€164,900Spacious 5-bedroom house with terraces and gardenPădureni, Timiș192 m² · 5 bed · €859/m² · 21 days on RealHuntThe house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows.](https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k)
+- [Score 87New€32,000Furnished village house with an orchard and a 1,700 m² gardenSomeșeni, Satu Mare100 m² · 1 bed · €320/m² · Added todayA village house of about 100 m² on a quiet asphalted street in Someșeni (Apa commune, Satu Mare county, Romania): two separate rooms, a hall, a…](https://realhunt.co/deal/ro-someseni-house-32k-i2pz)
+- [Score 86New€76,000House with a 2005 extension, its own garden and gas heatingBreaza, Prahova221 m² · 4 bed · €344/m² · Added todayA house with 221 m² built on a level 379 m² plot on a paved street in Breaza, a hill town in the Prahova valley of Romania.](https://realhunt.co/deal/ro-breaza-house-76k-vqmh)
+- [Score 84New€79,900Single-storey house with two kitchens, a garage and a level 1,332 m² plotTârnăveni, Mureș156 m² · 3 bed · €512/m² · Added todayA single-storey house with 156 m² of living space (223 m² built with the garage and shed) on George Coșbuc Street in Târnăveni (Mureș county…](https://realhunt.co/deal/ro-tarnaveni-house-80k-jwue)
+- [Score 84New€75,0001920 brick house with a 2019 extension and a summer kitchen on 1,600 m²Mircea Vodă, Dâmbovița190 m² · 2 bed · €395/m² · Added todayA brick house built in 1920 and extended in 2019 in a quiet part of Mircea Vodă (Dâmbovița county, Romania), with 190 m² in all on a 1,600 m² plot…](https://realhunt.co/deal/ro-mircea-voda-house-75k-6vpe)
+- [Score 82New€94,900House built in 2007 with five bedrooms on a 3,646 m² plotLeontinești, Bacău180 m² · 5 bed · €527/m² · Added todayA house of 180 m² completed in 2007 in Leontinești (Ardeoani commune, Bacău county, Romania), on a ground floor, a first floor and an attic, on a…](https://realhunt.co/deal/ro-ardeoani-house-95k-nit6)
+- [Score 81New€80,000Insulated village house with a metal roof, pellet heating and a gazeboGhizdaru, Giurgiu150 m² · 3 bed · €533/m² · Added todayA house of about 150 m² usable on a 1,450 m² plot in Ghizdaru (Giurgiu county, Romania), sold furnished and equipped.](https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17)
 
-### Compare the 8 homes, cheapest first
+### Compare the 14 homes, cheapest first
 
 Median price per m² of this list: €480/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
+[Furnished village house with an orchard and a 1,700 m² garden in Someșeni](https://realhunt.co/deal/ro-someseni-house-32k-i2pz) | Someșeni, Satu Mare | €32,000 | 100 m² | €320/m² | 1 | 87 | 20 Dec 2026
 [Village house with a basement, outbuildings and a 2,200 m² plot in Teleac](https://realhunt.co/deal/ro-teleac-house-44k-fxgv) | Teleac, Mureș | €43,500 | 112 m² | €388/m² | 3 | 88 | 18 Dec 2026
 [House in good condition with a 2,000 m² plot in Terebești](https://realhunt.co/deal/ro-terebesti-house-46k-im5s) | Terebești, Satu Mare | €46,000 | 214 m² | €215/m² | · | 95 | 6 Dec 2026
 [Renovated 2-bedroom house with terrace and outbuildings in Căpleni, Satu Mare County](https://realhunt.co/deal/ro-capleni-renovated-house-outbuilding-48k) | Căpleni, Satu Mare County | €48,000 | 112 m² | €429/m² | 2 | 94 | 29 Nov 2026
 [3-bedroom house on a 1,800 m² plot in Valea lui Mihai](https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k) | Valea lui Mihai, Bihor | €50,000 | 198 m² | €253/m² | 3 | 91 | 6 Dec 2026
 [Fully renovated 5-bedroom house with garden and river access in Vașcău, Bihor County](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k) | Vașcău, Bihor County | €72,000 | 150 m² | €480/m² | 5 | 94 | 28 Nov 2026
-[Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k) | Mașloc, Timiș | €89,000 | 165 m² | €539/m² | 3 | 93 | 28 Nov 2026
+[1920 brick house with a 2019 extension and a summer kitchen on 1,600 m² in Mircea Vodă](https://realhunt.co/deal/ro-mircea-voda-house-75k-6vpe) | Mircea Vodă, Dâmbovița | €75,000 | 190 m² | €395/m² | 2 | 84 | 20 Dec 2026
+[House with a 2005 extension, its own garden and gas heating in Breaza](https://realhunt.co/deal/ro-breaza-house-76k-vqmh) | Breaza, Prahova | €76,000 | 221 m² | €344/m² | 4 | 86 | 20 Dec 2026
+[Single-storey house with two kitchens, a garage and a level 1,332 m² plot in Târnăveni](https://realhunt.co/deal/ro-tarnaveni-house-80k-jwue) | Târnăveni, Mureș | €79,900 | 156 m² | €512/m² | 3 | 84 | 20 Dec 2026
+[Insulated village house with a metal roof, pellet heating and a gazebo in Ghizdaru](https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17) | Ghizdaru, Giurgiu | €80,000 | 150 m² | €533/m² | 3 | 81 | 20 Dec 2026
+[Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș](https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k) | Mașloc, Timiș | €89,900 | 165 m² | €545/m² | 3 | 92 | 28 Nov 2026
+[House built in 2007 with five bedrooms on a 3,646 m² plot in Leontinești, Bacău](https://realhunt.co/deal/ro-ardeoani-house-95k-nit6) | Leontinești, Bacău | €94,900 | 180 m² | €527/m² | 5 | 82 | 20 Dec 2026
 [Renovated 3-bedroom house with terrace and garage in Săbăreni, Giurgiu](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k) | Săbăreni, Giurgiu | €133,000 | 175 m² | €760/m² | 3 | 89 | 29 Nov 2026
 [Spacious 5-bedroom house with terraces and garden in Pădureni, Timiș](https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k) | Pădureni, Timiș | €164,900 | 192 m² | €859/m² | 5 | 88 | 29 Nov 2026
 
-### The 8 homes in numbers
+### The 14 homes in numbers
 
-- Size: half of them have 175 m² or more. The largest has 214 m²: [House in good condition with a 2,000 m² plot in Terebești](https://realhunt.co/deal/ro-terebesti-house-46k-im5s).
-- Bedrooms: 1 with 2 bedrooms, 4 with 3, 2 with 4 or more; 1 listing does not say.
-- Type: 8 houses.
-- Setting: 8 in villages.
-- Where: Timiș (2), Bihor (1), Bihor County (1), Giurgiu (1), Mureș (1), Satu Mare (1).
-- Extras named in the listings: 5 with a garden, 7 with a terrace, 5 with a garage.
-- Scores: 88 to 95 out of 98. The best rated: [House in good condition with a 2,000 m² plot in Terebești](https://realhunt.co/deal/ro-terebesti-house-46k-im5s).
-- Newest, added 18 December 2026: [Village house with a basement, outbuildings and a 2,200 m² plot in Teleac](https://realhunt.co/deal/ro-teleac-house-44k-fxgv). 8 of these homes were added in the last 30 days.
+- Size: half of them have 175 m² or more. The largest has 221 m²: [House with a 2005 extension, its own garden and gas heating in Breaza](https://realhunt.co/deal/ro-breaza-house-76k-vqmh).
+- Bedrooms: 1 with 1 bedroom, 2 with 2, 6 with 3, 4 with 4 or more; 1 listing does not say.
+- Type: 14 houses.
+- Setting: 13 in villages, 1 in towns.
+- Where: Giurgiu (2), Mureș (2), Satu Mare (2), Timiș (2), Bacău (1), Bihor (1).
+- Extras named in the listings: 10 with a garden, 9 with a terrace, 8 with a garage.
+- Scores: 81 to 95 out of 98. The best rated: [House in good condition with a 2,000 m² plot in Terebești](https://realhunt.co/deal/ro-terebesti-house-46k-im5s).
+- Newest, added 20 December 2026: [Furnished village house with an orchard and a 1,700 m² garden in Someșeni](https://realhunt.co/deal/ro-someseni-house-32k-i2pz). 14 of these homes were added in the last 30 days.
+
+### What your money buys here
+
+Split into three groups of the same size by asking price: from €32,000 to €50,000, 5 homes with a median of 112 m², most often 3 bedrooms; from €72,000 to €79,900, 4 homes with a median of 190 m², most often 2 bedrooms; from €80,000 to €164,900, 5 homes with a median of 175 m², most often 3 bedrooms.
 
 ### Median price by region in Romania
 
 Region | Homes | Median price
-Mureș | 1 | €43,500
-Satu Mare | 1 | €46,000
+Satu Mare | 2 | €46,000
 Satu Mare County | 1 | €48,000
 Bihor | 1 | €50,000
 Bihor County | 1 | €72,000
-Giurgiu | 1 | €133,000
+Dâmbovița | 1 | €75,000
+Prahova | 1 | €76,000
+Mureș | 2 | €79,900
+Bacău | 1 | €94,900
+Giurgiu | 2 | €133,000
 Timiș | 2 | €164,900
 
 ### Buying costs and rules for foreigners in Romania
@@ -101,7 +120,7 @@ Buying costs
 
 Can foreigners buy? Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company.
 
-Taxes and fees add about 1 to 3% to the price: Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller. On the median home on this page (€72,000) that is €720 to €2,160, so €72,720 to €74,160 in all.
+Taxes and fees add about 1 to 3% to the price: Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller. On the median home on this page (€76,000) that is €760 to €2,280, so €76,760 to €78,280 in all.
 
 At the same percentages: on €40,000, €400 to €1,200; on €80,000, €800 to €2,400; on €150,000, €1,500 to €4,500.
 
@@ -113,17 +132,17 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- As a group these homes score lowest on price (72/100 on average) and highest on distance to an airport (92/100).
+- As a group these homes score lowest on price (59/100 on average) and highest on distance to an airport (91/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Romania cost?
 
-Asking prices run from €43,500 to €164,900 across 8 homes. The median is €72,000, or €480/m².
+Asking prices run from €32,000 to €164,900 across 14 homes. The median is €76,000, or €480/m².
 
 #### What is the cheapest house for sale in Romania?
 
-Village house with a basement, outbuildings and a 2,200 m² plot in Teleac in Teleac, listed at €43,500, 112 m², 3 bedrooms. Its RealHunt score is 88.
+Furnished village house with an orchard and a 1,700 m² garden in Someșeni in Someșeni, listed at €32,000, 100 m², 1 bedroom. Its RealHunt score is 87.
 
 #### Can foreigners buy a house in Romania?
 
@@ -131,19 +150,23 @@ Yes for flats and houses; land depends on nationality. EU and EEA citizens buy f
 
 #### What are the buying costs in Romania?
 
-About 1 to 3% on top of the price: Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller. On the median home on this page (€72,000) that is €720 to €2,160. General information, not tax advice.
+About 1 to 3% on top of the price: Notary fees on a national scale of about 0.44% to 2.2% of the price (a notary is compulsory); land registry (Cartea Funciară) registration of about 0.15% for individuals; no transfer tax for the buyer (the seller pays tax on the sale); legal help of about 1% is optional, and the agent is usually paid by the seller. On the median home on this page (€76,000) that is €760 to €2,280. General information, not tax advice.
 
 ### More searches in Romania
 
-By budget [Under €50,000 4](https://realhunt.co/homes/romania/under-50000) [Under €80,000 5](https://realhunt.co/homes/romania/under-80000) [Under €100,000 6](https://realhunt.co/homes/romania/under-100000) [Under €150,000 7](https://realhunt.co/homes/romania/under-150000)
+By budget [Under €50,000 5](https://realhunt.co/homes/romania/under-50000) [Under €80,000 10](https://realhunt.co/homes/romania/under-80000) [Under €100,000 12](https://realhunt.co/homes/romania/under-100000)
 
-By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-romania) [With a terrace 7](https://realhunt.co/cheap-houses/with-a-terrace-in-romania) [With a garage 5](https://realhunt.co/cheap-houses/with-garage-in-romania) [Near an airport 5](https://realhunt.co/cheap-houses/near-an-airport-in-romania) [Score 90+ 5](https://realhunt.co/cheap-houses/score-90-plus-in-romania) [Over 120 m² 6](https://realhunt.co/cheap-houses/over-120-sqm-in-romania)
+By bedrooms [3 bedrooms 6](https://realhunt.co/homes/romania/3-bedroom)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 163](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 55](https://realhunt.co/homes/south-africa) [Japan 48](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Finland 9](https://realhunt.co/homes/finland) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By feature [With a garden 10](https://realhunt.co/cheap-houses/with-garden-in-romania) [With a terrace 9](https://realhunt.co/cheap-houses/with-a-terrace-in-romania) [With land 9](https://realhunt.co/cheap-houses/with-land-in-romania) [With a garage 8](https://realhunt.co/cheap-houses/with-garage-in-romania) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-romania) [Near an airport 8](https://realhunt.co/cheap-houses/near-an-airport-in-romania) [Under €500/m² 8](https://realhunt.co/cheap-houses/under-500-per-sqm-in-romania) [Score 90+ 5](https://realhunt.co/cheap-houses/score-90-plus-in-romania) [Over 120 m² 11](https://realhunt.co/cheap-houses/over-120-sqm-in-romania)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 8 of these 8 homes were checked against the original listing in the last 30 days.
+Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-romania)
 
-These listings come from green-acres.fr (8). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+By country [Denmark 485](https://realhunt.co/homes/denmark) [United States 379](https://realhunt.co/homes/united-states) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 114](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [South Africa 54](https://realhunt.co/homes/south-africa) [Thailand 53](https://realhunt.co/homes/thailand) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 16](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Tunisia 14](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 8 of these 14 homes were checked against the original listing in the last 30 days.
+
+These listings come from green-acres.fr (14). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Romania](https://realhunt.co/alerts?country=Romania)[Filter and sort these homes](https://realhunt.co/?country=Romania#filters)[See these homes on the map](https://realhunt.co/map?country=Romania)
 
@@ -155,7 +178,7 @@ Source: https://realhunt.co/data/countries/romania.md
 
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 9 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 9 homes is €72,000 (€480 per m², from the 9 homes with a known size); the cheapest costs €43,500 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 9 homes this is a small sample, so the median for Romania is a rough guide.
+On 20 December 2026, RealHunt lists 15 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 15 homes is €75,000 (€480 per m², from the 15 homes with a known size); the cheapest costs €32,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -164,12 +187,12 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €72,000 |
-| Median price per m² | €480 (9 homes with a known size) |
+| Homes on RealHunt | 15 |
+| Median asking price | €75,000 |
+| Median price per m² | €480 (15 homes with a known size) |
 | Median size | 165 m² |
-| Cheapest and most expensive | €43,500 · €164,900 |
-| Median RealHunt score (70 to 98) | 91 |
+| Cheapest and most expensive | €32,000 · €164,900 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
 | Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before. |
@@ -189,7 +212,7 @@ Sources:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## The 9 homes, best score first
+## The 15 homes, best score first
 
 ### House in good condition with a 2,000 m² plot in Terebești
 
@@ -217,7 +240,7 @@ https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k
 
 ### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
 
-€89,000 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
+€89,900 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-28
 
 This well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space. Each room has parquet flooring and its own tiled stove, reached through a veranda-style hallway. Outside, you will find a large garden with fruit trees and grapevines, a paved courtyard, a garage, a summer kitchen with an attic and a terrace. A rustic cellar is accessed from one of the rooms. Heating is provided by a pellet boiler with radiators, and the windows are double glazed PVC. Asking €89,000, about €539/m².
 
@@ -262,3 +285,51 @@ https://realhunt.co/deal/ro-teleac-house-44k-fxgv
 The house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows. Two generous terraces, an attic, a green private courtyard with a grape arbor and a parking space in the courtyard complete the property. Heating comes from a wood-fired boiler and a gas boiler supplied by cylinders, and there are 2 air-conditioning units. The layout suits a large family or someone who works from home and needs a separate office, a guest bedroom or extra relaxation areas. Pădureni is a quieter village with fresh air, easy access to Timișoara and public transport to the city. The village has a secondary school, kindergarten, medical office and sports facility, and a natural gas distribution project is planned for the locality. Asking €164,900, about €859/m².
 
 https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k
+
+### Furnished village house with an orchard and a 1,700 m² garden in Someșeni
+
+€32,000 · Someșeni, Satu Mare · 100 m² · 1 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A village house of about 100 m² on a quiet asphalted street in Someșeni (Apa commune, Satu Mare county, Romania): two separate rooms, a hall, a pantry and a bathroom, with mains water inside and gas at the gate. Two yards with outbuildings, an orchard and a garden of 17 ares (about 1,700 m²). Sold with everything shown in the photos. Asking €32,000, about €320/m².
+
+https://realhunt.co/deal/ro-someseni-house-32k-i2pz
+
+### House with a 2005 extension, its own garden and gas heating in Breaza
+
+€76,000 · Breaza, Prahova · 221 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A house with 221 m² built on a level 379 m² plot on a paved street in Breaza, a hill town in the Prahova valley of Romania. The 1960 part has a hall, a living room, two bedrooms, a bathroom, a pantry and a kitchen with a gas boiler for the radiators; the 2005 extension has its own entrance, a kitchen, a room made from the old garage, a covered terrace and an attic floor with a bedroom and a bathroom. Concrete foundations and brick walls. Asking €76,000, about €344/m².
+
+https://realhunt.co/deal/ro-breaza-house-76k-vqmh
+
+### 1920 brick house with a 2019 extension and a summer kitchen on 1,600 m² in Mircea Vodă
+
+€75,000 · Mircea Vodă, Dâmbovița · 190 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A brick house built in 1920 and extended in 2019 in a quiet part of Mircea Vodă (Dâmbovița county, Romania), with 190 m² in all on a 1,600 m² plot reached from two streets. A large kitchen, a living room, a dining area, two bedrooms, two bathrooms and a summer kitchen for hot days. Asking €75,000, about €395/m².
+
+https://realhunt.co/deal/ro-mircea-voda-house-75k-6vpe
+
+### Single-storey house with two kitchens, a garage and a level 1,332 m² plot in Târnăveni
+
+€79,900 · Târnăveni, Mureș · 156 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A single-storey house with 156 m² of living space (223 m² built with the garage and shed) on George Coșbuc Street in Târnăveni (Mureș county, Romania), with old-world charm. Five rooms, two kitchens, a bathroom, a guest WC, two halls, a pantry and a terrace, plus a garage and a storage shed, on a level plot of 1,332 m² with a large yard and garden. It needs some restoring. Asking €79,900, about €512/m².
+
+https://realhunt.co/deal/ro-tarnaveni-house-80k-jwue
+
+### House built in 2007 with five bedrooms on a 3,646 m² plot in Leontinești, Bacău
+
+€94,900 · Leontinești, Ardeoani, Bacău · 180 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A house of 180 m² completed in 2007 in Leontinești (Ardeoani commune, Bacău county, Romania), on a ground floor, a first floor and an attic, on a 3,646 m² plot with room for a garden and an orchard. Six rooms with five bedrooms and two bathrooms, a cellar, in a quiet rural area with easy access to the main services of the county. Asking €94,900, about €527/m².
+
+https://realhunt.co/deal/ro-ardeoani-house-95k-nit6
+
+### Insulated village house with a metal roof, pellet heating and a gazebo in Ghizdaru
+
+€80,000 · Ghizdaru, Giurgiu · 150 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A house of about 150 m² usable on a 1,450 m² plot in Ghizdaru (Giurgiu county, Romania), sold furnished and equipped. Three bedrooms, a living room, a bathroom and a kitchen; a Lindab metal roof, external insulation and pellet heating. A garage, a storage shed, a gazebo, a cellar and a large yard. Asking €80,000, about €533/m².
+
+https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17

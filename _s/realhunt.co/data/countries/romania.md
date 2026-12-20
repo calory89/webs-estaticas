@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 9 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 9 homes is €72,000 (€480 per m², from the 9 homes with a known size); the cheapest costs €43,500 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026). With 9 homes this is a small sample, so the median for Romania is a rough guide.
+On 20 December 2026, RealHunt lists 15 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 15 homes is €75,000 (€480 per m², from the 15 homes with a known size); the cheapest costs €32,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €72,000 |
-| Median price per m² | €480 (9 homes with a known size) |
+| Homes on RealHunt | 15 |
+| Median asking price | €75,000 |
+| Median price per m² | €480 (15 homes with a known size) |
 | Median size | 165 m² |
-| Cheapest and most expensive | €43,500 · €164,900 |
-| Median RealHunt score (70 to 98) | 91 |
+| Cheapest and most expensive | €32,000 · €164,900 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
 | Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before. |
@@ -34,7 +34,7 @@ Sources:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## The 9 homes, best score first
+## The 15 homes, best score first
 
 ### House in good condition with a 2,000 m² plot in Terebești
 
@@ -62,7 +62,7 @@ https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k
 
 ### Well maintained 3-bedroom house with garden and cellar in Mășloc, Timiș
 
-€89,000 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-28
+€89,900 · Mașloc, Timiș · 165 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-28
 
 This well maintained house has 3 bedrooms, 1 bathroom and 4 rooms over 165 m2 of living space. Each room has parquet flooring and its own tiled stove, reached through a veranda-style hallway. Outside, you will find a large garden with fruit trees and grapevines, a paved courtyard, a garage, a summer kitchen with an attic and a terrace. A rustic cellar is accessed from one of the rooms. Heating is provided by a pellet boiler with radiators, and the windows are double glazed PVC. Asking €89,000, about €539/m².
 
@@ -107,3 +107,51 @@ https://realhunt.co/deal/ro-teleac-house-44k-fxgv
 The house offers 192 m² of usable area on a 640 m² plot, with 6 rooms including 5 bedrooms and 2 bathrooms, both with windows. Two generous terraces, an attic, a green private courtyard with a grape arbor and a parking space in the courtyard complete the property. Heating comes from a wood-fired boiler and a gas boiler supplied by cylinders, and there are 2 air-conditioning units. The layout suits a large family or someone who works from home and needs a separate office, a guest bedroom or extra relaxation areas. Pădureni is a quieter village with fresh air, easy access to Timișoara and public transport to the city. The village has a secondary school, kindergarten, medical office and sports facility, and a natural gas distribution project is planned for the locality. Asking €164,900, about €859/m².
 
 https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k
+
+### Furnished village house with an orchard and a 1,700 m² garden in Someșeni
+
+€32,000 · Someșeni, Satu Mare · 100 m² · 1 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A village house of about 100 m² on a quiet asphalted street in Someșeni (Apa commune, Satu Mare county, Romania): two separate rooms, a hall, a pantry and a bathroom, with mains water inside and gas at the gate. Two yards with outbuildings, an orchard and a garden of 17 ares (about 1,700 m²). Sold with everything shown in the photos. Asking €32,000, about €320/m².
+
+https://realhunt.co/deal/ro-someseni-house-32k-i2pz
+
+### House with a 2005 extension, its own garden and gas heating in Breaza
+
+€76,000 · Breaza, Prahova · 221 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A house with 221 m² built on a level 379 m² plot on a paved street in Breaza, a hill town in the Prahova valley of Romania. The 1960 part has a hall, a living room, two bedrooms, a bathroom, a pantry and a kitchen with a gas boiler for the radiators; the 2005 extension has its own entrance, a kitchen, a room made from the old garage, a covered terrace and an attic floor with a bedroom and a bathroom. Concrete foundations and brick walls. Asking €76,000, about €344/m².
+
+https://realhunt.co/deal/ro-breaza-house-76k-vqmh
+
+### 1920 brick house with a 2019 extension and a summer kitchen on 1,600 m² in Mircea Vodă
+
+€75,000 · Mircea Vodă, Dâmbovița · 190 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A brick house built in 1920 and extended in 2019 in a quiet part of Mircea Vodă (Dâmbovița county, Romania), with 190 m² in all on a 1,600 m² plot reached from two streets. A large kitchen, a living room, a dining area, two bedrooms, two bathrooms and a summer kitchen for hot days. Asking €75,000, about €395/m².
+
+https://realhunt.co/deal/ro-mircea-voda-house-75k-6vpe
+
+### Single-storey house with two kitchens, a garage and a level 1,332 m² plot in Târnăveni
+
+€79,900 · Târnăveni, Mureș · 156 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A single-storey house with 156 m² of living space (223 m² built with the garage and shed) on George Coșbuc Street in Târnăveni (Mureș county, Romania), with old-world charm. Five rooms, two kitchens, a bathroom, a guest WC, two halls, a pantry and a terrace, plus a garage and a storage shed, on a level plot of 1,332 m² with a large yard and garden. It needs some restoring. Asking €79,900, about €512/m².
+
+https://realhunt.co/deal/ro-tarnaveni-house-80k-jwue
+
+### House built in 2007 with five bedrooms on a 3,646 m² plot in Leontinești, Bacău
+
+€94,900 · Leontinești, Ardeoani, Bacău · 180 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A house of 180 m² completed in 2007 in Leontinești (Ardeoani commune, Bacău county, Romania), on a ground floor, a first floor and an attic, on a 3,646 m² plot with room for a garden and an orchard. Six rooms with five bedrooms and two bathrooms, a cellar, in a quiet rural area with easy access to the main services of the county. Asking €94,900, about €527/m².
+
+https://realhunt.co/deal/ro-ardeoani-house-95k-nit6
+
+### Insulated village house with a metal roof, pellet heating and a gazebo in Ghizdaru
+
+€80,000 · Ghizdaru, Giurgiu · 150 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A house of about 150 m² usable on a 1,450 m² plot in Ghizdaru (Giurgiu county, Romania), sold furnished and equipped. Three bedrooms, a living room, a bathroom and a kitchen; a Lindab metal roof, external insulation and pellet heating. A garage, a storage shed, a gazebo, a cellar and a large yard. Asking €80,000, about €533/m².
+
+https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17

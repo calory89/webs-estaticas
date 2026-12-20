@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 63 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 63 homes is €68,316 (€923 per m², from the 63 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 20 December 2026, RealHunt lists 75 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 75 homes is €71,971 (€776 per m², from the 75 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 63 |
-| Median asking price | €68,316 |
-| Median price per m² | €923 (63 homes with a known size) |
-| Median size | 93 m² |
+| Homes on RealHunt | 75 |
+| Median asking price | €71,971 |
+| Median price per m² | €776 (75 homes with a known size) |
+| Median size | 110 m² |
 | Cheapest and most expensive | €26,722 · €226,337 |
-| Median RealHunt score (70 to 98) | 87 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
 | Yearly property tax | Owners pay a local property tax (podatek od nieruchomości) set by the commune, capped in 2026 at PLN 1.25 per m² of usable floor space for flats and houses. |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 63 homes, best score first
+## The 75 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -311,6 +311,14 @@ https://realhunt.co/deal/pl-gniezno-75k-933649
 
 https://realhunt.co/deal/pl-hajnowka-75k-883552
 
+### Brick house with two brick barns and a summer kitchen on 3,200 m² in Sawin
+
+€34,078 · Sawin, Lublin · 100 m² · RealHunt score 86 · added 2026-12-20
+
+A brick house of 100 m² with a kitchen, three rooms and a large hall on a 3,200 m² plot on an asphalt road in Sawin (Chełm county, Lublin, Poland). Outbuildings: a 170 m² brick barn, a 95 m² brick barn with a summer kitchen and a wooden garage; electricity and mains water. A further 4.41 ha of farmland can be bought separately. Asking about €34,078 (Green-Acres conversion from złoty), about €341/m².
+
+https://realhunt.co/deal/pl-sawin-house-34k-wlcm
+
 ### Wooden house on 1,200 m² in the centre of Pacanów
 
 €45,211 · Pacanów, Busko-Zdrój · 119 m² · RealHunt score 86 · added 2026-12-14
@@ -335,6 +343,14 @@ A 160 m² house with two independent entrances on a 1,350 m² homestead near Ło
 
 https://realhunt.co/deal/pl-domaniewice-house-60k-ausu
 
+### Two-storey brick house with a flat on each floor and a 2,250 m² orchard plot in Dobra
+
+€68,148 · Dobra, Greater Poland · 158 m² · RealHunt score 86 · added 2026-12-20
+
+A two-storey brick house of 158 m² usable on Dekerta Street in the small town of Dobra (Turek county, Greater Poland), near the Jeziorsko reservoir. Each floor has four rooms, a kitchen and a bathroom, with separate electricity and water meters, copper wiring, mains water and sewage, PVC windows, laminate and tile floors and coal central heating. A 2,250 m² plot with six metal garages and an orchard. Asking about €68,148 (Green-Acres conversion from złoty), about €431/m².
+
+https://realhunt.co/deal/pl-dobra-house-68k-62rl
+
 ### Four-room flat with a balcony and air conditioning in Radomsko
 
 €68,316 · Radomsko, Łódź · 58 m² · 3 bedrooms · RealHunt score 86 · added 2026-10-13
@@ -350,6 +366,14 @@ https://realhunt.co/deal/pl-radomsko-68k-641050
 77 m² on the 4th floor, with a well-planned layout: a large living room, three more rooms, a modern fitted kitchen and a bathroom. Kept in good condition, close to schools, shops and the town centre. Asking 319,000 zł (about €72,885). About €947/m².
 
 https://realhunt.co/deal/pl-przasnysz-73k-780590
+
+### Semi-detached 1960s house with a garage and a fenced plot on Traugutta Street in Myszków
+
+€74,098 · Myszków, Silesia · 171 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A semi-detached house of 171 m² usable on a fenced 327 m² plot on Traugutta Street, in a quiet part of Myszków (Silesia, Poland) with good transport links. Three levels (basement, raised ground floor and first floor) with five rooms, a separate kitchen, two bathrooms with toilets, an attic and a balcony, plus a detached garage. Built in the 1960s of brick and block; heating is a coal stove, sewage goes to a septic tank and the water, power and gas installations need replacing, with gas already at the house. Some rooms need renovating, others are usable as they are. Asking about €74,098 (Green-Acres conversion from złoty), about €433/m².
+
+https://realhunt.co/deal/pl-myszkow-house-74k-xbcd
 
 ### Newly finished 75 m² flat on the main square of Dębica
 
@@ -375,6 +399,14 @@ A detached house built in the late 19th century in Nowogrodziec, with about 150 
 
 https://realhunt.co/deal/pl-nowogrodziec-house-49k-bdkx
 
+### 1920 detached house with high ceilings, a garage and a 3,500 m² garden near the forest in Milanów
+
+€78,762 · Milanów, Lubelskie · 130 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A detached house of 130 m² built in 1920 in Milanów-Kopińska (Parczew county, Lubelskie, Poland), close to the forest. Five rooms with two bedrooms, a bathroom and a separate toilet, high ceilings and spacious rooms; it needs modernising. A fenced 3,519 m² plot with a lovely garden, a fire pit and a terrace under the trees, a garage and its own water source, plus mains electricity, running water and a central heating boiler. Asking about €78,762 (Green-Acres conversion from złoty), about €606/m².
+
+https://realhunt.co/deal/pl-milanow-house-79k-r5rv
+
 ### 4-bedroom house with mountain views and a terrace in Cisownica, Silesian Voivodeship
 
 €217,894 · Cisownica, Silesian Voivodeship · 200 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-10
@@ -382,6 +414,14 @@ https://realhunt.co/deal/pl-nowogrodziec-house-49k-bdkx
 This detached house has four bedrooms, two bathrooms and a usable attic. It has a large terrace with panoramic views of Ustroń and the Beskid peaks, plus two garages. The home is ready to move into and stands about 2.5 km from Ustroń centre. Asking €217,894, about €807/m².
 
 https://realhunt.co/deal/pl-cisownica-mountain-view-family-house-218k
+
+### Stone and brick house with an insulated roof and an attic to convert in Warmątowice
+
+€67,673 · Warmątowice, Opole · 98 m² · RealHunt score 84 · added 2026-12-20
+
+A detached stone and brick house of about 98 m² usable in Warmątowice, on the road between Strzelce Opolskie and Toszek (Opole, Poland), on a plot of over 600 m² with an outbuilding. An entrance hall, a kitchen, a pantry, three rooms and a bathroom on the ground floor and an unused attic to convert. Insulated metal-tile roof and mains sewer; there is no heating and it needs modernising. The A4 motorway is close. Asking about €67,673 (Green-Acres conversion from złoty), about €691/m².
+
+https://realhunt.co/deal/pl-warmatowice-house-68k-x1f3
 
 ### Four-room flat with a cellar on a quiet estate in Jarocin
 
@@ -415,6 +455,22 @@ https://realhunt.co/deal/pl-lodz-77k-629717
 
 https://realhunt.co/deal/pl-olecko-78k-864749
 
+### Detached house with an outbuilding on Zmuliska Street, 2 km from the market square of Leżajsk
+
+€78,988 · Leżajsk, Podkarpackie · 120 m² · RealHunt score 84 · added 2026-12-20
+
+A detached family house of about 120 m² with a cellar and an outbuilding at 27 Zmuliska Street in Leżajsk (Podkarpackie, Poland), on a 763 m² plot reached by a paved road. About 2 km (5 minutes) from the market square, with quick access to the S19 expressway. It needs modernising. Asking about €78,988 (Green-Acres conversion from złoty), about €658/m².
+
+https://realhunt.co/deal/pl-lezajsk-house-79k-diyf
+
+### Small house on a fenced 1,000 m² plot near the forest in Smolina, Turek County
+
+€36,129 · Smolina, Brudzew · 80 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A house of 80 m² on a fenced plot of about 1,000 m² in the village of Smolina (Brudzew, Turek County, Greater Poland), in a quiet spot by an asphalt road close to forests. Two rooms, a kitchen with a living room, a bathroom, a hall and a boiler room; PVC windows on three sides, a metal roof, coal central heating, mains water and a septic tank. A large garden full of trees. Asking about €36,129 (Green-Acres conversion from Polish zloty), about €452/m².
+
+https://realhunt.co/deal/pl-brudzew-house-36k-scxa
+
 ### Homestead a few steps from Lake Hołny, near Sejny
 
 €36,356 · Lake Hołny, Sejny · 90 m² · RealHunt score 83 · added 2026-12-14
@@ -430,6 +486,14 @@ https://realhunt.co/deal/pl-lake-hony-house-36k-30eg
 58 m² on Waryńskiego street: four rooms, a separate kitchen, a bathroom, a balcony and a cellar. Dual-aspect and very sunny, liveable straight away; the kitchen and bathroom work fine and can be updated later to your taste. Asking 315,000 zł (about €71,971). At about €1,244/m² it is roughly 17% below the median asking price for flats in Suwałki (6,583 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-suwalki-72k-050290
+
+### Single-storey house with a brick barn, garage and 3,182 m² plot near Syców
+
+€74,323 · Syców, Lower Silesia · 120 m² · RealHunt score 83 · added 2026-12-20
+
+A single-storey house of about 120 m² with a partial basement and a usable attic in Syców municipality (Lower Silesia, Poland), on a 3,182 m² plot zoned for family housing. A kitchen, a shower room, four rooms and a hall, utility rooms in the attic and a central heating boiler in the basement; electricity and water are connected. A garage is attached and there is a 120 m² brick barn whose roof is asbestos cement. It needs a full renovation. Asking about €74,323 (Green-Acres conversion from złoty), about €619/m².
+
+https://realhunt.co/deal/pl-sycow-house-74k-sve3
 
 ### Fully renovated flat with a fireplace and three bedrooms in Lubsko
 
@@ -455,6 +519,14 @@ https://realhunt.co/deal/pl-boguszow-gorce-75k-675678
 
 https://realhunt.co/deal/pl-kwidzyn-80k-100014
 
+### Three-level detached house of 199 m² on a 1,700 m² plot in quiet Przełaj
+
+€89,810 · Przełaj, Sędziszów, Świętokrzyskie · 199 m² · RealHunt score 83 · added 2026-12-20
+
+A detached house of 199 m² on a 1,700 m² plot in the quiet village of Przełaj (Sędziszów municipality, Świętokrzyskie, Poland), with a well-planned layout: a ground floor, a first floor and an attic to finish to your own design, six rooms in all. Sędziszów is 12 km away, Kraków about 80 km and Kielce 75 km. Asking about €89,810 (Green-Acres conversion from złoty), about €451/m².
+
+https://realhunt.co/deal/pl-przelaj-house-90k-v476
+
 ### Sunny four-room flat with a balcony near the lakes in Wałcz
 
 €73,114 · Wałcz, West Pomerania · 58 m² · 3 bedrooms · RealHunt score 82 · added 2026-10-13
@@ -471,6 +543,14 @@ https://realhunt.co/deal/pl-walcz-73k-787380
 
 https://realhunt.co/deal/pl-ostrowiec-swietokrzyski-77k-057950
 
+### Single-storey house with a full basement, a high attic and a garage on a fenced plot in Poręba
+
+€77,701 · Poręba, Silesia · 100 m² · RealHunt score 82 · added 2026-12-20
+
+A detached single-storey house of about 100 m² in a quiet street of detached houses in Poręba near Zawiercie (Silesia, Poland). Three large rooms, a kitchen, a bathroom, a hall and an entrance porch, a full basement and a high attic over the whole house that could become more rooms, plus a large high garage. Three-phase electricity, water, gas central heating and a septic tank on a fully fenced 970 m² plot. It needs renovating. Asking about €77,701 (Green-Acres conversion from złoty), about €777/m².
+
+https://realhunt.co/deal/pl-poreba-house-78k-v0nb
+
 ### Fully furnished four-room flat with gas heating in Namysłów
 
 €79,740 · Namysłów, Opole · 56 m² · 3 bedrooms · RealHunt score 82 · added 2026-10-13
@@ -479,6 +559,14 @@ https://realhunt.co/deal/pl-ostrowiec-swietokrzyski-77k-057950
 
 https://realhunt.co/deal/pl-namyslow-80k-909104
 
+### Brick and stone house with a basement and outbuildings on 5,576 m² near the Pogoria lakes
+
+€85,532 · Wojkowice Kościelne, Siewierz · 125 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A brick and stone house of about 125 m² with a tiled roof in Wojkowice Kościelne (Siewierz, Silesia, Poland), on a large 5,576 m² plot with outbuildings. A large hall, three good rooms, a kitchen, a bathroom, a pantry, an unused attic and a basement; water, power and a septic tank, with gas in the road. The Pogoria reservoirs are nearby. It needs renovation (it was heated by tiled stoves). Asking about €85,532 (Green-Acres conversion from Polish zloty), about €684/m².
+
+https://realhunt.co/deal/pl-siewierz-house-86k-hday
+
 ### 4-bedroom house with sauna and lake views in Liski, Warmian-Masurian Voivodeship
 
 €175,395 · Liski, Warmian-Masurian Voivodeship · 122 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-10
@@ -486,6 +574,14 @@ https://realhunt.co/deal/pl-namyslow-80k-909104
 The house has four separate bedrooms, a living room with an open-plan kitchen, a sauna and a room with a jacuzzi. Its 1,500 m² landscaped plot includes two garages, a barbecue and a children’s play area. The terrace overlooks the lake and surrounding fields, and the house is around 200 metres from the lake and 15 km from Ełk. It is in good condition and ready for immediate use. Asking €175,395, about €1,026/m².
 
 https://realhunt.co/deal/pl-liski-lake-view-sauna-house-liski-175k
+
+### Two-generation house with large outbuildings on a 2,141 m² plot in Lubków
+
+€79,618 · Lubków, Lower Silesia · 110 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A detached house of about 110 m² usable with a partial basement on a 2,141 m² plot in the quiet village of Lubków (Bolesławiec county, Lower Silesia, Poland). Ground floor: a vestibule to the garden, a living room, a bedroom, a kitchen, a shower room and a utility room; upstairs under the roof a second living room, a kitchen with a traditional range, two bedrooms and a bathroom, so two generations can live apart. About 150 m² of outbuildings, including a large garage and stores. Asking about €79,618 (Green-Acres conversion from złoty), about €724/m².
+
+https://realhunt.co/deal/pl-lubkow-house-80k-151u
 
 ### Renovated, furnished four-room flat with a balcony in Suwałki
 

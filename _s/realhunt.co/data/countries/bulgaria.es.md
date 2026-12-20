@@ -1,6 +1,6 @@
 # Casas baratas en Bulgaria: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 13 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 13 casas es de 66.000 € (664 € por m², calculado con las 13 casas de superficie conocida); la más barata cuesta 20.450 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 25 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 25 casas es de 48.500 € (475 € por m², calculado con las 25 casas de superficie conocida); la más barata cuesta 20.450 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bulgaria · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 13 |
-| Precio de salida mediano | 66.000 € |
-| Precio mediano por m² | 664 € (13 casas de superficie conocida) |
-| Superficie mediana | 99 m² |
+| Casas en RealHunt | 25 |
+| Precio de salida mediano | 48.500 € |
+| Precio mediano por m² | 475 € (25 casas de superficie conocida) |
+| Superficie mediana | 110 m² |
 | La más barata y la más cara | 20.450 € · 160.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 91 |
+| Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 3,2–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, edificios y apartamentos, con derechos similares a los locales; según GPG, los extranjeros no pueden ser propietarios de tierra directamente, por lo que una empresa búlgara es la ruta habitual. |
 | Impuesto anual sobre la vivienda | 0,01-0,45% del valor fiscal del inmueble más una tasa municipal de basuras. |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/bulgaria
 
-## Las 13 casas, de mejor a peor nota
+## Las 25 casas, de mejor a peor nota
 
 ### Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna
 
@@ -126,6 +126,14 @@ Casa de dos plantas lista para entrar a vivir, de construcción sólida con muro
 
 https://realhunt.co/es/deal/bg-stokite-solid-mountain-house-terrace-garden-85k
 
+### Casa de ladrillo de dos plantas con garaje y jardín de 849 m² en la tranquila Kula
+
+26.000 € · Kula, Vidin · 168 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-20
+
+Una sólida casa de ladrillo de dos plantas de 168 m² con garaje en una zona tranquila de Kula (provincia de Vidin, Bulgaria), a 11 km de la frontera serbia y unos 32 km de Vidin. En la planta baja una cocina, una sala de estar, un dormitorio y un baño con inodoro; tres dormitorios más en la planta superior. Un jardín de 849 m² y una construcción auxiliar. Necesita renovación y trabajos de acabado. Precio solicitado 26.000 €, unos 155 €/m².
+
+https://realhunt.co/es/deal/bg-kula-house-26k-8q7l
+
 ### Casa renovada de 2 dormitorios con jardín y anexos en Novo Selo, Vidin
 
 52.000 € · Novo Selo, Vidin · 99 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-11-29
@@ -142,6 +150,46 @@ Esta casa renovada está lista para entrar a vivir y ofrece 273 m2 de superficie
 
 https://realhunt.co/es/deal/bg-tryavna-renovated-house-terrace-fireplace-160k
 
+### Dos casas en un patio de 2.675 m² cerca del Danubio en Slanotran
+
+42.000 € · Slanotran, Vidin · 246 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Dos casas en un espacioso patio de 2.675 m² en el pueblo de Slanotran, a 15 km de Vidin y cerca del Danubio (Bulgaria). La casa principal de 246 m² en dos plantas tiene un vestíbulo de entrada, una cocina, una sala de estar, un baño y un sótano, con cuatro dormitorios en la planta superior; necesita reparaciones. La segunda casa, de 162 m² en dos plantas, es una estructura de hormigón armado para acabar. Precio solicitado 42.000 €, unos 171 €/m².
+
+https://realhunt.co/es/deal/bg-slanotran-house-42k-v716
+
+### Casa con vistas a las montañas de los Balcanes, dos garajes, cocina de verano y pozo en Kula
+
+47.000 € · Kula, Vidin · 186 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Una casa sólida de dos plantas de 186 m² en una calle principal en Kula (provincia de Vidin, Bulgaria), a 12 km de la frontera con Serbia, en buen estado pero necesitando toques finales. En la planta baja una cocina, una sala de estar, dos dormitorios, un baño y un WC; en la planta alta una amplia sala de estar, dos dormitorios, un baño y un balcón con vistas a las montañas de los Balcanes occidentales. Un patio de 1.449 m² con dos garajes, una cocina de verano, un edificio auxiliar de dos plantas y un pozo. Tiendas, escuela, banco y autobuses en la ciudad. Se pide 47.000 euros, aproximadamente 253 euros/m².
+
+https://realhunt.co/es/deal/bg-kula-house-47k-eoq0
+
+### Dos casas de pueblo con cocina de verano, pozo y patio cubierto de enredaderas en Veselinovo
+
+48.500 € · Veselinovo, Shumen · 110 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
+
+Dos casas de una planta con 110 m² de espacio habitable en total, más 129 m² de dependencias, en una parcela de 687 m² en el tranquilo pueblo de Veselinovo (provincia de Shumen, Bulgaria). Una tiene vestíbulo de entrada, tres habitaciones y bodega; la otra cocina con cuarto de servicios, salón, cocina de verano y baño. El agente dice que la parte habitable está en muy buen estado. Un pozo con caudal constante, un espacio de aparcamiento cubierto, una glorieta con barbacoa, un huerto y un patio orientado al sur bajo enredaderas. Precio solicitado 48.500 €, unos 441 €/m².
+
+https://realhunt.co/es/deal/bg-veselinovo-house-48k-x4l0
+
+### Casa de dos plantas con seis habitaciones, garaje y parcela de 1.440 m² en el centro de Kamenovo
+
+30.000 € · Kamenovo, Nova Zagora · 180 m² · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa de dos plantas de 180 m² en el centro del pueblo de Kamenovo (municipio de Nova Zagora, Bulgaria), en una parcela de 1.440 m². Tres habitaciones y un baño en la planta baja y tres habitaciones en la planta superior, con construcciones auxiliares y garaje. Precio solicitado 30.000 €, unos 167 €/m².
+
+https://realhunt.co/es/deal/bg-kamenovo-house-30k-jdde
+
+### Casa de pueblo de dos plantas con cinco habitaciones arriba, un granero y un cuarto de baño interior en Bebrovo
+
+27.500 € · Bebrovo, Veliko Tarnovo · 150 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+
+Una casa de dos plantas de 150 m² en una parcela de 705 m² en el pueblo de Bebrovo (provincia de Veliko Tarnovo, Bulgaria), accesible todo el año por carretera de asfalto y cerca de tiendas y una parada de autobús interurbano. En la planta baja una cocina, un cuarto de baño con inodoro y una bodega grande; arriba cinco habitaciones y un hall espacioso. Un granero y una puerta de entrada ancha con espacio para aparcar varios coches. Pidiendo 27.500 €, unos 183 €/m².
+
+https://realhunt.co/es/deal/bg-bebrovo-house-28k-re4k
+
 ### Piso con vista al mar de un dormitorio con piscina y sin cuota de mantenimiento en Sveti Vlas
 
 89.000 € · Sveti Vlas, Burgas · 64 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-11-18
@@ -149,3 +197,51 @@ https://realhunt.co/es/deal/bg-tryavna-renovated-house-terrace-fireplace-160k
 Un piso amueblado de 64 m² (57 m² neto) en la 2ª planta de un pequeño edificio de tres plantas en Sveti Vlas, a unos 300 m de la playa. Salón, cocina separada, un dormitorio, baño y dos balcones, orientados al sur con vista al mar. Los propietarios comparten una piscina exterior, áreas verdes y una esquina para barbacoa. El edificio tiene permiso Act 16 y, inusualmente para esta costa, el anuncio indica que no hay cuota de mantenimiento. Aire acondicionado con inversor, clase energética A. Se pide €89,000, aproximadamente €1,390/m².
 
 https://realhunt.co/es/deal/bg-sveti-vlas-sea-view-89k-92034
+
+### Casa de montaña con colmenas, viñas y cocina de verano cerca del río Rositsa
+
+26.000 € · near Sevlievo, Gabrovo · 70 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de dos pisos con una superficie construida de 70 m² en los Montes Balcanes cerca del río Rositsa (zona de Sevlievo, Bulgaria), en una parcela soleada y llana de aproximadamente 800 m² con árboles frutales, viñas y colmenas. Una bodega abajo y un salón, una cocina, una sala de estar y dos dormitorios arriba, en muy buen estado; una cocina de verano de 24 m² con cuarto de baño, un garaje y dos edificios agrícolas. Electricidad, agua de red y fosa séptica, accesible todo el año por una carretera asfaltada. Precio solicitado 26.000 €, aproximadamente 371 €/m².
+
+https://realhunt.co/es/deal/bg-sevlievo-house-26k-wvot
+
+### Casa de pueblo de dos plantas con cinco dormitorios y patio de 2.700 m² con árboles frutales cerca de Vidin
+
+26.600 € · Peshakovo, Vidin · 140 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa sólida de dos plantas de 140 m² en el pueblo de Peshakovo, unos 12 km de Vidin (Bulgaria). En la planta baja un vestíbulo de entrada, una cocina, dos dormitorios, un sótano y un baño con inodoro; en la planta superior un salón y tres dormitorios. Ventanas de madera y suelos de laminado; un patio vallado de 2.700 m² con árboles frutales y construcciones auxiliares. Necesita actualización; el pueblo tiene tiendas y una cafetería. Precio solicitado 26.600 €, unos 190 €/m².
+
+https://realhunt.co/es/deal/bg-peshakovo-house-27k-vqdp
+
+### Casa parcialmente renovada con vistas a la montaña y jardín en terrazas de 1.000 m² cerca de Belogradchik
+
+55.000 € · Granitovo, Vidin · 100 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa de 100 m² con vistas a la montaña en la aldea de Granitovo, a 5 km de Belogradchik en el noroeste de Bulgaria. Una cocina con comedor, un salón, tres dormitorios y un cuarto de baño equipado, parcialmente renovada con suelos de barro cocido, laminado y madera; un jardín en terrazas de 1.000 m² dentro de una pared de piedra con arriates de flores y verduras y árboles frutales, una bodega de 50 m², aparcamiento para varios coches y una construcción agrícola. La Cueva de Magura y el Lago Rabisha están a 17 km. Precio solicitado 55.000€, unos 550€/m².
+
+https://realhunt.co/es/deal/bg-granitovo-house-55k-rtev
+
+### Casa de ladrillo bien mantenida amueblada con sótano de piedra, pozo y jardín de 1,500 m² en Pisarevo
+
+26.500 € · Pisarevo, Veliko Tarnovo · 90 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de ladrillo de planta única bien mantenida y estructuralmente sólida de 90 m² en una calle tranquila cerca del centro de Pisarevo (Bulgaria), 4 km de Dolna Oryahovitsa y 22 km de Veliko Tarnovo, vendida con su mobiliario. Dos dormitorios, una sala de estar, una cocina grande con área de comedor, despensa, vestíbulo y un gran sótano de piedra. Un jardín llano cercado de 1,500 m² con pozo y bomba, un gran granero y una puerta lo bastante ancha para coches. Precio solicitado €26,500, aproximadamente €294/m².
+
+https://realhunt.co/es/deal/bg-pisarevo-house-26k-og5w
+
+### Casa de aldea aislada con terraza cubierta frente a las montañas de los Balcanes cerca de Sevlievo
+
+42.500 € · near Sevlievo, Gabrovo · 95 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de dos plantas con una superficie construida de 95 m² cerca del centro de una aldea tranquila a 13 km de Sevlievo (Bulgaria), en un jardín de 740 m² con muro de piedra, pozo y grifo. Una sala de estar abierta, comedor y cocina y un baño en la planta baja; dos dormitorios, un vestíbulo luminoso y una terraza cubierta con vistas a las montañas de los Balcanes y el Pico de Botev en la planta alta. Una fachada renovada y aislada y cableado y tuberías nuevos; un edificio auxiliar de dos plantas de 66 m² y un refugio de 26 m² vienen incluidos. Se pide 42.500 euros, aproximadamente 447 euros/m².
+
+https://realhunt.co/es/deal/bg-sevlievo-house-42k-1ssb
+
+### Casa de dos plantas amueblada con jardín de césped de 2.400 m² y garaje a 2 km del Danubio en Kovachitsa
+
+57.000 € · Kovachitsa, Montana · 120 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
+
+Una casa de dos plantas amueblada con una superficie construida de 120 m² en Kovachitsa, a 7 km de Lom y 2 km del Danubio (noroeste de Bulgaria), lista para vivir. Un hall de entrada, una cocina, un salón y un cuarto de baño en la planta baja; una escalera exterior que sube a un hall, un dormitorio, un despacho y un cuarto de baño con bañera. Un jardín de césped llano de 2.400 m² con thuyas y un garaje. Precio solicitado 57.000€, unos 475€/m².
+
+https://realhunt.co/es/deal/bg-kovachitsa-house-57k-cc18

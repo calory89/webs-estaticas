@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: No residentes: UE/EEE 19% sobre el ren
 - [63.500 € · Casa de campo de 2 dormitorios con terraza en Benizalón](https://realhunt.co/es/deal/es-benizalon-63k-44767) · Benizalón, Almería, España · nota 92 · 114 m² · 2 dorm.
 - [39.000 € · Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637) · Nacimiento, Almería, España · nota 92 · 100 m² · 3 dorm.
 
-[Las 177 casas en España](https://realhunt.co/es/homes/spain)
+[Las 200 casas en España](https://realhunt.co/es/homes/spain)
 
 [Gastos, impuestos y fuentes de España](https://realhunt.co/es/costs/spain) · [Calculadora de gastos de compra para España](https://realhunt.co/es/buying-costs/spain) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,12 +44,12 @@ Impuesto sobre los ingresos por alquiler: No residentes: UE/EEE 19% sobre el ren
 
 - [España vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-spain)
 - [España vs Francia](https://realhunt.co/es/countries/france-vs-spain)
-- [España vs Suecia](https://realhunt.co/es/countries/spain-vs-sweden)
 - [España vs Estados Unidos](https://realhunt.co/es/countries/spain-vs-united-states)
-- [España vs Italia](https://realhunt.co/es/countries/italy-vs-spain)
+- [España vs Suecia](https://realhunt.co/es/countries/spain-vs-sweden)
 - [España vs Grecia](https://realhunt.co/es/countries/greece-vs-spain)
+- [España vs Italia](https://realhunt.co/es/countries/italy-vs-spain)
 - [España vs Polonia](https://realhunt.co/es/countries/poland-vs-spain)
-- [España vs Sudáfrica](https://realhunt.co/es/countries/south-africa-vs-spain)
+- [España vs Canadá](https://realhunt.co/es/countries/canada-vs-spain)
 
 ### Fuentes
 

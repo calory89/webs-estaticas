@@ -1,36 +1,36 @@
-Title: Houses for sale in the United Kingdom (18, from €60,910)
+Title: Houses for sale in the United Kingdom (19, from €53,797)
 URL: https://realhunt.co/homes/united-kingdom
 Updated: 2026-12-20
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in the United Kingdom
 
-List last changed 18 December 2026. Jump to the homes
+List last changed 20 December 2026. Jump to the homes
 
-18 homes from €60,910 median €95,449
+19 homes from €53,797 median €89,661
 
 ### Three picks from this list
 
 - [Best scoreNew€60,910Three-bedroom terraced house with an attic roomShildon, County Durham128 m² · 3 bed · €476/m² · 2 days on RealHunt](https://realhunt.co/deal/gb-shildon-house-61k-5beg)
-- [CheapestNew€65,752Two-bedroom terraced house with an enclosed yard at Dean Cottages, Eldon LaneEldon Lane, County Durham86 m² · 2 bed · €765/m² · 2 days on RealHunt](https://realhunt.co/deal/gb-bishop-auckland-house-66k-w030)
-- [Most space for the moneyNew€71,6642-bedroom terraced house with a loftPeterlee, Durham88 m² · 2 bed · €814/m² · 6 days on RealHunt](https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb)
+- [CheapestNew€53,797Two-bedroom end-terrace house with front and rear gardens in Newark Close, PeterleePeterlee, County Durham60 m² · 2 bed · €897/m² · Added today](https://realhunt.co/deal/gb-peterlee-house-54k-zpnx)
+- [Most space for the moneyNew€65,752Two-bedroom terraced house with an enclosed yard at Dean Cottages, Eldon LaneEldon Lane, County Durham86 m² · 2 bed · €765/m² · 2 days on RealHunt](https://realhunt.co/deal/gb-bishop-auckland-house-66k-w030)
 
-RealHunt lists 18 houses for sale in the United Kingdom today, priced from €60,910 to €198,400. The cheapest costs €60,910: [Three-bedroom terraced house with an attic room in Shildon](https://realhunt.co/deal/gb-shildon-house-61k-5beg), in Shildon (128 m², 3 bedrooms). The median price is €95,449 (€1,150/m²), against €93,200 (€773/m²) for the 2229 homes on RealHunt in 45 countries.
+RealHunt lists 19 houses for sale in the United Kingdom today, priced from €53,797 to €198,400. The cheapest costs €53,797: [Two-bedroom end-terrace house with front and rear gardens in Newark Close, Peterlee](https://realhunt.co/deal/gb-peterlee-house-54k-zpnx), in Peterlee (60 m², 2 bedrooms). The median price is €89,661 (€1,061/m²), against €93,425 (€723/m²) for the 2737 homes on RealHunt in 45 countries.
 
 Homes
-18
+19
 
 From
-[€60,910](https://realhunt.co/deal/gb-shildon-house-61k-5beg)
+[€53,797](https://realhunt.co/deal/gb-peterlee-house-54k-zpnx)
 
 Median price
-€95,449
+€89,661
 
 Median per m²
-€1,150/m²
+€1,061/m²
 
 Median size
-86 m²
+85 m²
 
 Top score
 91
@@ -45,7 +45,7 @@ Data of 20 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 18 homes, best score first
+### The 19 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/united-kingdom/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=United+Kingdom)
 
@@ -56,6 +56,7 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 86€95,509Terraced 2-bedroom family house with covered yardBishop Auckland, County Durham90 m² · 2 bed · €1,061/m² · 22 days on RealHuntThis terraced family home in Bishop Auckland is offered for sale with no onward chain.](https://realhunt.co/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k)
 - [Score 86€95,5092-bedroom terraced house in good condition with rear yard in Hunwick, County DurhamHunwick, North East England80 m² · 2 bed · €1,194/m² · 22 days on RealHuntThis modern terraced house is in good condition and offered with no onward chain.](https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k)
 - [Score 86€95,449Two-bedroom house with garden and off-street parkingWingate, County Durham91 m² · 2 bed · €1,049/m² · 22 days on RealHuntThis is a two-bedroom mid terrace house in Wingate, County Durham.](https://realhunt.co/deal/gb-wingate-two-bedroom-house-garden-parking-95k)
+- [Score 86New€53,797Two-bedroom end-terrace house with front and rear gardens in Newark Close, PeterleePeterlee, County Durham60 m² · 2 bed · €897/m² · Added todayA two-bedroom end-terrace house in Newark Close, Peterlee (County Durham), within reach of the town centre, schools and shops and the A19 to…](https://realhunt.co/deal/gb-peterlee-house-54k-zpnx)
 - [Score 86New€89,661Three-bedroom duplex maisonette with views towards Rothesay Bay on the Isle of ButeRothesay, Argyll and Bute87 m² · 3 bed · €1,031/m² · 2 days on RealHuntCommunity fee not statedA maisonette of about 87 m² over the first and attic floors of a building on Castle Street in Rothesay, the main town of the Isle of Bute, close…](https://realhunt.co/deal/gb-rothesay-duplex-90k-tnl1)
 - [Score 86New€73,522Renovated two-bedroom first-floor flat with a modern kitchenGreenock, Inverclyde71 m² · 2 bed · €1,036/m² · 2 days on RealHuntCommunity fee not statedA first-floor flat of about 71 m² on Murdieston Street in Greenock, comprehensively renovated with contemporary finishes and freshly presented…](https://realhunt.co/deal/gb-greenock-flat-74k-09w5)
 - [Score 84New€83,684Stone-built two-bedroom terraced house in the village of CockfieldCockfield, County Durham72 m² · 2 bed · €1,162/m² · 2 days on RealHuntA traditional stone-built terraced house of about 72 m² on Model Terrace in Cockfield, a quiet semi-rural village in County Durham with a primary…](https://realhunt.co/deal/gb-cockfield-house-84k-qkum)
@@ -68,11 +69,12 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 81New€119,549Two-bedroom cottage with a garage and double driveway in the village of CockfieldCockfield, County Durham85 m² · 2 bed · €1,406/m² · 2 days on RealHuntA spacious two-bedroom cottage of about 85 m² on Comer Terrace in Cockfield, a quiet village in County Durham with a shop and a primary school, a…](https://realhunt.co/deal/gb-cockfield-cottage-120k-0urb)
 - [Score 81€121,000Traditional two-bedroom cottage with wood burner and large garden in Whithorn, GallowayWhithorn, Dumfries and Galloway67 m² · 2 bed · €1,806/m² · 32 days on RealHuntA traditional terraced cottage in the centre of Whithorn, in the far south-west of Scotland.](https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k)
 
-### Compare the 18 homes, cheapest first
+### Compare the 19 homes, cheapest first
 
-Median price per m² of this list: €1,150/m².
+Median price per m² of this list: €1,061/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
+[Two-bedroom end-terrace house with front and rear gardens in Newark Close, Peterlee](https://realhunt.co/deal/gb-peterlee-house-54k-zpnx) | Peterlee, County Durham | €53,797 | 60 m² | €897/m² | 2 | 86 | 20 Dec 2026
 [Three-bedroom terraced house with an attic room in Shildon](https://realhunt.co/deal/gb-shildon-house-61k-5beg) | Shildon, County Durham | €60,910 | 128 m² | €476/m² | 3 | 91 | 18 Dec 2026
 [Two-bedroom terraced house with an enclosed yard at Dean Cottages, Eldon Lane](https://realhunt.co/deal/gb-bishop-auckland-house-66k-w030) | Eldon Lane, County Durham | €65,752 | 86 m² | €765/m² | 2 | 88 | 18 Dec 2026
 [2-bedroom terraced house with a loft in Peterlee](https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb) | Peterlee, Durham | €71,664 | 88 m² | €814/m² | 2 | 83 | 14 Dec 2026
@@ -92,27 +94,27 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Well-kept three-bed semi-detached house with solar panels in Enniskillen, Fermanagh](https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k) | Enniskillen, Northern Ireland | €161,000 | 107 m² | €1,505/m² | 3 | 83 | 20 Nov 2026
 [Refurbished period townhouse with a double garage in Lack village, County Fermanagh](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k) | Lack, Northern Ireland | €198,400 | 107 m² | €1,854/m² | 3 | 83 | 20 Nov 2026
 
-### The 18 homes in numbers
+### The 19 homes in numbers
 
-- Size: half of them have 86 m² or more. The largest has 128 m²: [Three-bedroom terraced house with an attic room in Shildon](https://realhunt.co/deal/gb-shildon-house-61k-5beg).
-- Bedrooms: 13 with 2 bedrooms, 5 with 3.
-- Type: 3 apartments and 15 houses.
-- Setting: 3 by the sea, 7 in villages, 8 in towns.
-- Where: County Durham (9), Argyll and Bute (2), Northern Ireland (2), Aberdeenshire (1), Dumfries and Galloway (1), Durham (1).
-- Extras named in the listings: 16 with a garden, 14 with a terrace, 7 with a garage, 3 with a fireplace.
+- Size: half of them have 85 m² or more. The largest has 128 m²: [Three-bedroom terraced house with an attic room in Shildon](https://realhunt.co/deal/gb-shildon-house-61k-5beg).
+- Bedrooms: 14 with 2 bedrooms, 5 with 3.
+- Type: 3 apartments and 16 houses.
+- Setting: 3 by the sea, 7 in villages, 9 in towns.
+- Where: County Durham (10), Argyll and Bute (2), Northern Ireland (2), Aberdeenshire (1), Dumfries and Galloway (1), Durham (1).
+- Extras named in the listings: 17 with a garden, 15 with a terrace, 7 with a garage, 3 with a fireplace.
 - Scores: 81 to 91 out of 98. The best rated: [Three-bedroom terraced house with an attic room in Shildon](https://realhunt.co/deal/gb-shildon-house-61k-5beg).
-- Newest, added 18 December 2026: [Three-bedroom terraced house with an attic room in Shildon](https://realhunt.co/deal/gb-shildon-house-61k-5beg). 16 of these homes were added in the last 30 days.
+- Newest, added 20 December 2026: [Two-bedroom end-terrace house with front and rear gardens in Newark Close, Peterlee](https://realhunt.co/deal/gb-peterlee-house-54k-zpnx). 17 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €60,910 to €73,522, 6 homes with a median of 86 m², most often 2 bedrooms; from €83,684 to €95,509, 6 homes with a median of 87 m², most often 2 bedrooms; from €101,616 to €198,400, 6 homes with a median of 88 m², most often 2 bedrooms.
+Split into three groups of the same size by asking price: from €53,797 to €71,729, 6 homes with a median of 86 m², most often 2 bedrooms; from €73,522 to €95,509, 7 homes with a median of 80 m², most often 2 bedrooms; from €101,616 to €198,400, 6 homes with a median of 88 m², most often 2 bedrooms.
 
 ### Median price by region in the United Kingdom
 
 Region | Homes | Median price
 Durham | 1 | €71,664
 Inverclyde | 1 | €73,522
-[County Durham](https://realhunt.co/homes/united-kingdom/county-durham) | 9 | €83,684
+[County Durham](https://realhunt.co/homes/united-kingdom/county-durham) | 10 | €83,684
 North East England | 1 | €95,509
 Argyll and Bute | 2 | €101,616
 Dumfries and Galloway | 1 | €121,000
@@ -129,7 +131,7 @@ Can buy freely
 
 Can foreigners buy? Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there.
 
-Taxes and fees add about 3 to 9% to the price: In England and Northern Ireland, Stamp Duty Land Tax (SDLT) is 0% up to £125,000 and 2% from £125,001 to £250,000, plus a 2% surcharge for non-UK residents and a further 5% if you already own a home anywhere, so a non-resident who owns another home pays 7% up to £125,000 and 9% to £250,000; solicitor (conveyancer) about 0.6-1% with a typical minimum of around £2,100 including VAT; Land Registry fee £20 to £230; searches extra; the seller pays the estate agent. On the median home on this page (€95,449) that is €2,863 to €8,590, so €98,312 to €104,039 in all.
+Taxes and fees add about 3 to 9% to the price: In England and Northern Ireland, Stamp Duty Land Tax (SDLT) is 0% up to £125,000 and 2% from £125,001 to £250,000, plus a 2% surcharge for non-UK residents and a further 5% if you already own a home anywhere, so a non-resident who owns another home pays 7% up to £125,000 and 9% to £250,000; solicitor (conveyancer) about 0.6-1% with a typical minimum of around £2,100 including VAT; Land Registry fee £20 to £230; searches extra; the seller pays the estate agent. On the median home on this page (€89,661) that is €2,690 to €8,069, so €92,351 to €97,730 in all.
 
 At the same percentages: on €40,000, €1,200 to €3,600; on €80,000, €2,400 to €7,200; on €150,000, €4,500 to €13,500.
 
@@ -148,17 +150,17 @@ Source: [GOV.UK, Rates of Stamp Duty Land Tax for non-UK residents](https://www.
 ### What to watch out for
 
 - 3 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- As a group these homes score lowest on space (29/100 on average) and highest on buying costs (92/100).
+- As a group these homes score lowest on space (28/100 on average) and highest on buying costs (92/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in the United Kingdom cost?
 
-Asking prices run from €60,910 to €198,400 across 18 homes. The median is €95,449, or €1,150/m².
+Asking prices run from €53,797 to €198,400 across 19 homes. The median is €89,661, or €1,061/m².
 
 #### What is the cheapest house for sale in the United Kingdom?
 
-Three-bedroom terraced house with an attic room in Shildon in Shildon, listed at €60,910, 128 m², 3 bedrooms. Its RealHunt score is 91.
+Two-bedroom end-terrace house with front and rear gardens in Newark Close, Peterlee in Peterlee, listed at €53,797, 60 m², 2 bedrooms. Its RealHunt score is 86.
 
 #### Can foreigners buy a house in the United Kingdom?
 
@@ -166,35 +168,35 @@ Yes. There are no nationality restrictions on buying homes anywhere in the UK an
 
 #### What are the buying costs in the United Kingdom?
 
-About 3 to 9% on top of the price: In England and Northern Ireland, Stamp Duty Land Tax (SDLT) is 0% up to £125,000 and 2% from £125,001 to £250,000, plus a 2% surcharge for non-UK residents and a further 5% if you already own a home anywhere, so a non-resident who owns another home pays 7% up to £125,000 and 9% to £250,000; solicitor (conveyancer) about 0.6-1% with a typical minimum of around £2,100 including VAT; Land Registry fee £20 to £230; searches extra; the seller pays the estate agent. On the median home on this page (€95,449) that is €2,863 to €8,590. General information, not tax advice.
+About 3 to 9% on top of the price: In England and Northern Ireland, Stamp Duty Land Tax (SDLT) is 0% up to £125,000 and 2% from £125,001 to £250,000, plus a 2% surcharge for non-UK residents and a further 5% if you already own a home anywhere, so a non-resident who owns another home pays 7% up to £125,000 and 9% to £250,000; solicitor (conveyancer) about 0.6-1% with a typical minimum of around £2,100 including VAT; Land Registry fee £20 to £230; searches extra; the seller pays the estate agent. On the median home on this page (€89,661) that is €2,690 to €8,069. General information, not tax advice.
 
 ### More searches in the United Kingdom
 
-By budget [Under €80,000 6](https://realhunt.co/homes/united-kingdom/under-80000) [Under €100,000 12](https://realhunt.co/homes/united-kingdom/under-100000) [Under €150,000 16](https://realhunt.co/homes/united-kingdom/under-150000)
+By budget [Under €80,000 7](https://realhunt.co/homes/united-kingdom/under-80000) [Under €100,000 13](https://realhunt.co/homes/united-kingdom/under-100000) [Under €150,000 17](https://realhunt.co/homes/united-kingdom/under-150000)
 
-By setting [By the sea 3](https://realhunt.co/homes/united-kingdom/by-the-sea) [Village houses 7](https://realhunt.co/homes/united-kingdom/village-houses) [In town 8](https://realhunt.co/homes/united-kingdom/in-town)
+By setting [By the sea 3](https://realhunt.co/homes/united-kingdom/by-the-sea) [Village houses 7](https://realhunt.co/homes/united-kingdom/village-houses) [In town 9](https://realhunt.co/homes/united-kingdom/in-town)
 
-By type [Houses 15](https://realhunt.co/homes/united-kingdom/houses)
+By type [Houses 16](https://realhunt.co/homes/united-kingdom/houses)
 
-By bedrooms [2 bedrooms 13](https://realhunt.co/homes/united-kingdom/2-bedroom) [3 bedrooms 5](https://realhunt.co/homes/united-kingdom/3-bedroom)
+By bedrooms [2 bedrooms 14](https://realhunt.co/homes/united-kingdom/2-bedroom) [3 bedrooms 5](https://realhunt.co/homes/united-kingdom/3-bedroom)
 
-By region [County Durham 9](https://realhunt.co/homes/united-kingdom/county-durham)
+By region [County Durham 10](https://realhunt.co/homes/united-kingdom/county-durham)
 
-By feature [With a garden 16](https://realhunt.co/cheap-houses/with-garden-in-united-kingdom) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-kingdom) [With a fireplace 3](https://realhunt.co/cheap-houses/with-fireplace-in-united-kingdom) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-united-kingdom) [Near an airport 12](https://realhunt.co/cheap-houses/near-an-airport-in-united-kingdom) [New this month 16](https://realhunt.co/cheap-houses/new-this-month-in-united-kingdom) [Quiet location 3](https://realhunt.co/cheap-houses/quiet-location-in-united-kingdom) [Over 80 m² 12](https://realhunt.co/cheap-houses/over-80-sqm-in-united-kingdom)
+By feature [With a garden 17](https://realhunt.co/cheap-houses/with-garden-in-united-kingdom) [Cabins and cottages 3](https://realhunt.co/cheap-houses/cabins-and-cottages-in-united-kingdom) [With a fireplace 3](https://realhunt.co/cheap-houses/with-fireplace-in-united-kingdom) [With a garage 7](https://realhunt.co/cheap-houses/with-garage-in-united-kingdom) [Near an airport 13](https://realhunt.co/cheap-houses/near-an-airport-in-united-kingdom) [New this month 17](https://realhunt.co/cheap-houses/new-this-month-in-united-kingdom) [Quiet location 3](https://realhunt.co/cheap-houses/quiet-location-in-united-kingdom) [Over 80 m² 12](https://realhunt.co/cheap-houses/over-80-sqm-in-united-kingdom)
 
 Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-united-kingdom)
 
-By feature and budget [Houses under €100,000 10](https://realhunt.co/cheap-houses/houses-under-100000-in-united-kingdom)
+By feature and budget [Houses under €100,000 11](https://realhunt.co/cheap-houses/houses-under-100000-in-united-kingdom)
 
-In pounds and dollars [Under $100,000 9](https://realhunt.co/cheap-houses/under-100000-dollars-in-united-kingdom)
+In pounds and dollars [Under $100,000 10](https://realhunt.co/cheap-houses/under-100000-dollars-in-united-kingdom)
 
-Neighbouring countries [Ireland 4](https://realhunt.co/homes/ireland) [France 284](https://realhunt.co/homes/france)
+Neighbouring countries [Ireland 4](https://realhunt.co/homes/ireland) [France 362](https://realhunt.co/homes/france)
 
-By country [Denmark 485](https://realhunt.co/homes/denmark) [France 284](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [United States 173](https://realhunt.co/homes/united-states) [Spain 163](https://realhunt.co/homes/spain) [Italy 106](https://realhunt.co/homes/italy) [Greece 84](https://realhunt.co/homes/greece) [Poland 63](https://realhunt.co/homes/poland) [South Africa 55](https://realhunt.co/homes/south-africa) [Japan 48](https://realhunt.co/homes/japan) [Canada 47](https://realhunt.co/homes/canada) [Portugal 43](https://realhunt.co/homes/portugal) [Brazil 20](https://realhunt.co/homes/brazil) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Panama 17](https://realhunt.co/homes/panama) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 15](https://realhunt.co/homes/uruguay) [Slovenia 13](https://realhunt.co/homes/slovenia) [Bulgaria 13](https://realhunt.co/homes/bulgaria) [Tunisia 13](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Ecuador 9](https://realhunt.co/homes/ecuador) [Finland 9](https://realhunt.co/homes/finland) [Romania 8](https://realhunt.co/homes/romania) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Mexico 7](https://realhunt.co/homes/mexico) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Argentina 6](https://realhunt.co/homes/argentina) [Thailand 5](https://realhunt.co/homes/thailand) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [Denmark 485](https://realhunt.co/homes/denmark) [United States 379](https://realhunt.co/homes/united-states) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 114](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [South Africa 54](https://realhunt.co/homes/south-africa) [Thailand 53](https://realhunt.co/homes/thailand) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 16](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 17 of these 18 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 17 of these 19 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (14), onthemarket.com (2), propertypal.com (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (15), onthemarket.com (2), propertypal.com (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in the United Kingdom](https://realhunt.co/alerts?country=United%20Kingdom)[Filter and sort these homes](https://realhunt.co/?country=United+Kingdom#filters)[See these homes on the map](https://realhunt.co/map?country=United+Kingdom)
 

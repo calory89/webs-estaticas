@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 48 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 48 homes is €140,000 (€1,221 per m², from the 48 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 20 December 2026, RealHunt lists 50 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 50 homes is €140,000 (€1,190 per m², from the 50 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 48 |
+| Homes on RealHunt | 50 |
 | Median asking price | €140,000 |
-| Median price per m² | €1,221 (48 homes with a known size) |
+| Median price per m² | €1,190 (50 homes with a known size) |
 | Median size | 123 m² |
 | Cheapest and most expensive | €41,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 83 |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 48 homes, best score first
+## The 50 homes, best score first
 
 ### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
 
@@ -142,6 +142,14 @@ A typical single-storey Alentejo house in Penilhos, about 20 km from Mértola an
 
 https://realhunt.co/deal/pt-mertola-68k-313027
 
+### Detached country house with a fireplace and four rustic plots near the Gresso boardwalks
+
+€84,900 · Junqueira, Vale de Cambra · 154 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
+
+A detached two-storey country house of 154 m² in a quiet rural spot of Junqueira, Vale de Cambra (Aveiro, Portugal), ten minutes from the Gresso river boardwalks. Upstairs an open-plan kitchen with a fireplace, an oven and a mezzanine, three bedrooms and a bathroom; downstairs the entrance and plenty of storage and laundry space. A garage, a store, outbuildings for a summer kitchen and four rustic plots included. It needs remodelling (energy rating F). Asking €84,900, about €551/m².
+
+https://realhunt.co/deal/pt-vale-de-cambra-house-85k-msqf
+
 ### Fully remodelled Alentejo village house with wooden ceilings in Chança, Alter do Chão
 
 €115,000 · Chança, Alter do Chão, Portalegre · 130 m² · RealHunt score 87 · added 2026-11-14
@@ -197,6 +205,14 @@ https://realhunt.co/deal/pt-sao-giao-mountain-views-stone-house-land-100k
 This fully renovated stone house is move-in ready and split into two independent units. The main unit has an open-plan kitchen and living room plus a bedroom and bathroom, and the secondary unit is a private suite. Outdoor features include a private courtyard, a covered porch, a barbecue area and parking, plus 2,314 sq ft of land. Heating comes from a wood-burning stove, and both units have air conditioning. The village is close to Pinhel. Asking €142,900, about €1,162/m².
 
 https://realhunt.co/deal/pt-cidadelhe-renovated-stone-house-courtyard-143k
+
+### Village house with a balcony, an annex and a 606 m² plot in Trás-os-Montes
+
+€47,000 · Paradinha de Besteiros, Macedo de Cavaleiros · 93 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A two-floor house of 93 m² on a 606 m² plot in Paradinha de Besteiros (parish of Morais, Macedo de Cavaleiros), in the landscapes of Trás-os-Montes in north-east Portugal, about 18 km from town. Two bedrooms, a living room, a kitchen and a balcony upstairs, three storerooms below and an independent annex, with about 499 m² of outdoor space for a garden or vegetable plot. It needs renovation, which is why it is cheap. Asking €47,000, about €505/m².
+
+https://realhunt.co/deal/pt-macedo-de-cavaleiros-house-47k-dpfx
 
 ### Freshly painted three-bedroom village house near the Sabor lakes
 

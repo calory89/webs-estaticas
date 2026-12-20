@@ -1,6 +1,6 @@
 # Cheap homes in Italy: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 117 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 117 homes is €99,000 (€1,138 per m², from the 99 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 20 December 2026, RealHunt lists 125 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 125 homes is €98,000 (€1,000 per m², from the 107 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/italy · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 117 |
-| Median asking price | €99,000 |
-| Median price per m² | €1,138 (99 homes with a known size) |
-| Median size | 87 m² |
+| Homes on RealHunt | 125 |
+| Median asking price | €98,000 |
+| Median price per m² | €1,000 (107 homes with a known size) |
+| Median size | 100 m² |
 | Cheapest and most expensive | €12,000 · €220,000 |
 | Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 4–15% of the price (as of 2026) |
@@ -43,7 +43,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/italy
 
-## The 117 homes, best score first
+## The 125 homes, best score first
 
 ### Four-level village house with sea and mountain views in Sangineto, Calabria
 
@@ -205,6 +205,14 @@ A 50 m² terraced village house with 2 rooms and 2 bathrooms in Pollina, one of 
 
 https://realhunt.co/deal/it-pollina-cefalu-sea-view-30k-685163
 
+### Two-level village house with a sea-view covered terrace in the old centre of Bonifati
+
+€33,000 · Bonifati, Cosenza · 125 m² · 1 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A house on two levels with its own entrance up an outside stone staircase, in the historic centre of Bonifati, a hilltop village on the Tyrrhenian coast of Calabria. The lower level has a living room, two flexible rooms, a bathroom and a hall; the attic level has the kitchen, a second large living area with a masonry fireplace, a storeroom and a 7.6 m² covered terrace looking over the village to the sea. Decorated cement tiles, majolica, sloping wooden ceilings, solid wood doors and wood heating; in good condition. Cheap because it is a small village house far from big towns. Asking €33,000, about €264/m².
+
+https://realhunt.co/deal/it-bonifati-house-33k-unhv
+
 ### 2-bed house 10 minutes from the lake
 
 €45,000 · Lombardy, Italy · 82 m² · 2 bedrooms · RealHunt score 86 · added 2026-09-23
@@ -365,6 +373,14 @@ A semi-detached house of 101 m² in Torremezzo, the seaside part of Falconara Al
 
 https://realhunt.co/deal/it-calabria-torremezzo-three-bed-courtyard-85k
 
+### House free on three sides with a panoramic terrace and a 34 m² garage in medieval Rigomagno
+
+€100,000 · Rigomagno, Sinalunga, Siena · 161 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
+
+An end-of-terrace house free on three sides in the heart of the medieval village of Rigomagno (Sinalunga, Siena). 161 m² over several levels plus a private 34 m² garage: on the ground floor storerooms, three cellars for wine or hobbies, a bathroom and the internal garage; above, a double living room with a traditional fireplace opening onto a terrace with wide views, a fitted kitchen, two bedrooms and a second bathroom. In good condition. Asking €100,000, about €621/m².
+
+https://realhunt.co/deal/it-rigomagno-house-100k-scb5
+
 ### Renovated country house with garden and vineyard views near Acqui Terme
 
 €180,000 · Acqui Terme, Piedmont · 200 m² · 3 bedrooms · RealHunt score 84 · added 2026-11-20
@@ -421,6 +437,14 @@ https://realhunt.co/deal/Dc_kLRrDKqS
 
 https://realhunt.co/deal/lake-como-peglio-85000
 
+### Two-storey house with a fireplace and views over the rooftops in the old centre of Sinalunga
+
+€85,000 · Sinalunga, Siena · 134 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
+
+An independent terraced house of about 134 m² in the historic centre of upper Sinalunga (Siena). On the ground floor an entrance, a large living area with a traditional fireplace and high ceilings, a bright dining room looking over Tuscan rooftops, a large kitchen and a bathroom; upstairs two spacious double bedrooms. In good condition, with original details kept. Asking €85,000, about €634/m².
+
+https://realhunt.co/deal/it-sinalunga-townhouse-85k-77od
+
 ### Four-bedroom village house with a guest flat and covered terrace in Secinaro, Abruzzo
 
 €95,000 · Secinaro, Abruzzo · 171 m² · 4 bedrooms · RealHunt score 83 · added 2026-11-18
@@ -436,6 +460,14 @@ https://realhunt.co/deal/it-abruzzo-secinaro-four-bed-guest-flat-95k
 An old stone house with its own entrance in Selva, a small hamlet of Santa Fiora at about 750 m in the chestnut and beech woods of Monte Amiata in southern Tuscany. It has been fully redone, with a new hydro-pellet heating system, new bathrooms, new wiring and new windows. About 120 m² on three levels: a cellar and garage on the ground floor, then a large kitchen under timber beams, a living room with a fireplace, two double bedrooms and a bathroom, and a third attic bedroom with a small bathroom on top. A plot of about 1,000 m² close by can be used for parking and a garden.
 
 https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
+
+### Renovated stone townhouse with a fireplace and valley views in the hill village of Sorana
+
+€109,000 · Sorana, Pescia, Pistoia · 150 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A renovated townhouse of about 150 m² with exposed stone walls in the historic centre of Sorana, a quiet hill village in the Svizzera Pesciatina a few kilometres from Pescia (Tuscany). Two floors above the street and two below: a porch, a living room with a fireplace, an eat-in kitchen with a second entrance, three bedrooms, two bathrooms, air conditioning, a terrace with views over the wooded valley and a cellar that works as a garage for a scooter. The house is a walk of about 250 to 300 m from the top car park of the village. Asking €109,000, about €727/m².
+
+https://realhunt.co/deal/it-sorana-townhouse-109k-kpag
 
 ### Historic 3-bedroom townhouse with fireplace and views in Lari, Tuscany
 
@@ -476,6 +508,14 @@ https://realhunt.co/deal/it-loazzolo-village-cottage-garden-hill-view-68k
 The house was renovated in 2008, with a new roof and replaced window frames. It has two bedrooms, a bathroom, a living room with kitchenette and an attic. A small fenced private courtyard with a pedestrian entrance gives outdoor space. Heating comes from a gas-fired boiler, and the water supply is connected to the municipal mains. The main amenities are about 1 km away, and Perugia can be reached in about 20 minutes by car. Asking €82,000, about €1,079/m².
 
 https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k
+
+### Detached house with two flats and a panoramic view of the Gran Sasso in Castelli
+
+€98,000 · Castelli, Teramo · 140 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A detached house in a panoramic spot in Castelli (Teramo, Abruzzo), the ceramics village below the Gran Sasso, with views of the mountain and the green hills. Two flats of about 70 m² each, which can be joined by an inside staircase, each with a living room, a kitchen, two double bedrooms and a bathroom; the ground-floor flat has a garden and the upper one balconies with the view. Fireplace, air conditioning and a cellar. Asking €98,000, about €700/m².
+
+https://realhunt.co/deal/it-castelli-house-98k-355d
 
 ### Renovated stone house inside the walls of Gaglietole Castle, Umbria
 
@@ -549,6 +589,14 @@ Stone house for €45,000 in Tuscany, Italy 65 m² · 2 beds · 1 bath · cellar
 
 https://realhunt.co/deal/DclJGYkDf8l
 
+### Two-level town house with a fireplace and a balcony in the old centre of Alanno, Abruzzo
+
+€49,000 · Alanno, Pescara · 108 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A town house of about 108 m² on two levels in the historic centre of Alanno (Pescara, Abruzzo). A large living room with a fireplace, a kitchen with a balcony and a bathroom downstairs; two bedrooms and a second bathroom upstairs. It needs some renovation, including part of the roof, which is why it is cheap. Asking €49,000, about €454/m².
+
+https://realhunt.co/deal/it-alanno-house-49k-a7tw
+
 ### Rustic stone house with courtyard, balcony and several outbuildings
 
 €64,000 · Colfelice, Frosinone, Lazio, Italy · RealHunt score 81 · added 2026-09-23
@@ -556,6 +604,14 @@ https://realhunt.co/deal/DclJGYkDf8l
 Full of rustic charm, this traditional stone home in Colfelice, Frosinone, features a cozy fireplace, generous rooms and a lovely balcony overlooking the surrounding landscape. A private courtyard and several useful outbuildings add plenty of space and potential, whether for storage, a workshop or future projects.
 
 https://realhunt.co/deal/Dc26pZMj0VD
+
+### Detached Tuscan house with a panoramic terrace, a garden and a 53 m² garage in Lucignano
+
+€85,000 · Lucignano, Arezzo · 124 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A detached house of 124 m² on two levels in Lucignano, a medieval village between Arezzo and Siena, with a garden all round. A cellar, a hobby room and a WC on the ground floor; a kitchen, a bright living room with a panoramic terrace, two bedrooms and a bathroom on the first floor; a separate 53 m² garage and a woodshed. It needs renovation, which is why it is cheap for Tuscany. Asking €85,000, about €685/m².
+
+https://realhunt.co/deal/it-lucignano-house-85k-0dhd
 
 ### Beamed stone duplex with a lake-view garden and garage above Lake Iseo, Parzanica
 
@@ -572,6 +628,14 @@ https://realhunt.co/deal/it-lake-iseo-parzanica-beamed-duplex-100k
 Renovated traditional stone house with two independent apartments, each with its own private entrance. The first-floor apartment of 35 m2 is an open-plan space with exposed stone walls, a kitchenette, a sleeping area and a modern bathroom. The 70 m2 upper apartment has a fully equipped kitchen, a lounge, a bar area, a balcony, and a third-floor bedroom with en-suite bathroom. The property has electric heating and air conditioning, and the Blue Flag beaches of the Adriatic coast are 5 minutes away. Asking €119,000, about €1,190/m².
 
 https://realhunt.co/deal/it-petacciato-renovated-stone-house-independent-apartments-119k
+
+### Red-brick terraced house of 157 m² with three bedrooms in Acquaviva, Montepulciano
+
+€120,000 · Acquaviva, Montepulciano · 157 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A terraced house of about 157 m² with its own entrance in the heart of Acquaviva, a hamlet of Montepulciano (Siena) between the Valdichiana and the Vino Nobile hills. A living room with a dining area, a separate kitchen and a recently renovated bathroom on the ground floor; three bright bedrooms and a second bathroom on the first floor; a cellar below and outdoor space front and back. An original red-brick façade and green shutters, in good condition. Asking €120,000, about €764/m².
+
+https://realhunt.co/deal/it-montepulciano-house-120k-0dl8
 
 ### 3-bedroom country house with enclosed garden in Città di Castello, Perugia
 
