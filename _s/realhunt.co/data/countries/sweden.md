@@ -1,24 +1,24 @@
 # Cheap homes in Sweden: key facts and every home on RealHunt
 
-On 19 December 2026, RealHunt lists 210 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 210 homes is €71,610 (€611 per m², from the 192 homes with a known size); the cheapest costs €17,283 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 20 December 2026, RealHunt lists 211 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 211 homes is €71,610 (€611 per m², from the 193 homes with a known size); the cheapest costs €17,283 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/sweden · Updated 19 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/sweden · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 210 |
+| Homes on RealHunt | 211 |
 | Median asking price | €71,610 |
-| Median price per m² | €611 (192 homes with a known size) |
+| Median price per m² | €611 (193 homes with a known size) |
 | Median size | 115 m² |
 | Cheapest and most expensive | €17,283 · €178,900 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 1.5–3.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no citizenship or residence rules for buying a home in Sweden, but you need a Swedish personal identity number or coordination number (samordningsnummer) to register ownership. |
 | Yearly property tax | Houses pay a municipal property fee (kommunal fastighetsavgift) of SEK 10,425 in 2026, or 0.75% of the tax value if that is lower. |
-| Date of these figures | 19 December 2026 |
+| Date of these figures | 20 December 2026 |
 
 ## Costs and taxes
 
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/sweden
 
-## The 210 homes, best score first
+## The 211 homes, best score first
 
 ### Former village shop turned 250 m² house with lake views in Hassela
 
@@ -784,6 +784,14 @@ https://realhunt.co/deal/se-eslov-98k-1701202
 Built in 1926, this house has kept plenty of older Swedish character, with tall windows, wooden floors, a fireplace and a large country-style kitchen, alongside practical upgrades. Downstairs there is a full home spa added in 2019 with a whirlpool bath, spacious sauna and underfloor heating.
 
 https://realhunt.co/deal/DdAqg70oDDj
+
+### Spacious Four-Bedroom Villa with Fireplace in Hovmantorp
+
+€108,386 · Hovmantorp, Kronoberg · 188 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-20
+
+In popular Hovmantorp, this 188 m² villa offers generous space for family life on an 840 m² plot. The home has seven rooms, including four bedrooms and the possibility of a fifth, plus an open renovated kitchen with an island, a living room with a fireplace, and a large upstairs family room with exposed roof beams. A tiled bathroom, laundry room and outdoor patio add to the appeal. Asking price about €108,386 and about €577/m².
+
+https://realhunt.co/deal/se-hovmantorp-villa-108k-e7tk
 
 ### 1909 villa with a wood stove and a tiled stove in Örbyhus
 

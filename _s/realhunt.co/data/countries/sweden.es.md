@@ -1,24 +1,24 @@
 # Casas baratas en Suecia: datos clave y todas las casas de RealHunt
 
-A 19 de diciembre de 2026, RealHunt publica 210 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 210 casas es de 71.610 € (611 € por m², calculado con las 192 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
+A 20 de diciembre de 2026, RealHunt publica 211 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 211 casas es de 71.610 € (611 € por m², calculado con las 193 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 19 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 210 |
+| Casas en RealHunt | 211 |
 | Precio de salida mediano | 71.610 € |
-| Precio mediano por m² | 611 € (192 casas de superficie conocida) |
+| Precio mediano por m² | 611 € (193 casas de superficie conocida) |
 | Superficie mediana | 115 m² |
 | La más barata y la más cara | 17.283 € · 178.900 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 1,5–3,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay normas de ciudadanía o residencia para comprar una vivienda en Suecia, pero necesitas un número de identidad personal sueco o número de coordinación (samordningsnummer) para registrar la propiedad. |
 | Impuesto anual sobre la vivienda | Las casas pagan una tasa municipal sobre la propiedad (kommunal fastighetsavgift) de 10.425 SEK en 2026, o el 0,75% del valor fiscal si es menor. |
-| Fecha de estas cifras | 19 de diciembre de 2026 |
+| Fecha de estas cifras | 20 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/sweden
 
-## Las 210 casas, de mejor a peor nota
+## Las 211 casas, de mejor a peor nota
 
 ### Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela
 
@@ -784,6 +784,14 @@ https://realhunt.co/es/deal/se-eslov-98k-1701202
 Construida en 1926, esta casa conserva mucho carácter sueco antiguo, con ventanales altos, suelos de madera, chimenea y una gran cocina de estilo rústico, junto con mejoras prácticas. En la planta baja hay un spa completo añadido en 2019 con bañera de hidromasaje, sauna amplia y suelo radiante.
 
 https://realhunt.co/es/deal/DdAqg70oDDj
+
+### Amplia villa de cuatro dormitorios con chimenea en Hovmantorp
+
+108.386 € · Hovmantorp, Kronoberg · 188 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+En la popular localidad de Hovmantorp, esta villa de 188 m² ofrece amplio espacio para la vida familiar en una parcela de 840 m². La vivienda cuenta con siete habitaciones, incluidos cuatro dormitorios y la posibilidad de crear un quinto, además de una cocina abierta renovada con isla, un salón con chimenea y una amplia sala de estar en la planta superior con vigas vistas. También dispone de un baño alicatado, lavadero y patio exterior. Precio solicitado: aproximadamente 108.386 € y unos 577 €/m².
+
+https://realhunt.co/es/deal/se-hovmantorp-villa-108k-e7tk
 
 ### Villa de 1909 con estufa de leña y estufa de azulejos en Örbyhus
 

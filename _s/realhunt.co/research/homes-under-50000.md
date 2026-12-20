@@ -1,10 +1,10 @@
 # Where the homes under €50,000 are: countries and regions (2026)
 
-294 of the 2,228 homes on RealHunt cost €50,000 or less, and 66 cost €30,000 or less. Most are in Denmark (71), Sweden (37), Italy (32). The region with the most is Dalarna, Sweden, with 8.
+294 of the 2,229 homes on RealHunt cost €50,000 or less, and 66 cost €30,000 or less. Most are in Denmark (71), Sweden (37), Italy (32). The region with the most is Dalarna, Sweden, with 8.
 
-Homes checked by a person and ready to live in, at their asking price on 19 December 2026. Countries and regions with fewer than 3 such homes are not listed.
+Homes checked by a person and ready to live in, at their asking price on 20 December 2026. Countries and regions with fewer than 3 such homes are not listed.
 
-Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.csv
+Updated 20 December 2026. Source: RealHunt, https://realhunt.co/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.csv
 
 ## The table
 
@@ -59,7 +59,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,228 chosen listings (56% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,229 chosen listings (56% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.

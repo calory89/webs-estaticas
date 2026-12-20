@@ -2,9 +2,9 @@
 
 Among the 95 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Louisiana, United States (92, median price €46,292).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 19 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 20 December 2026.
 
-Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 20 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -53,7 +53,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Dalarna | Sweden | 25 | 85 | 89 | €73,780 | €631 |
 | Värmland | Sweden | 19 | 85 | 90 | €60,000 | €544 |
 | Kalmar County | Sweden | 15 | 85 | 88 | €69,006 | €596 |
-| Kronoberg | Sweden | 11 | 85 | 88 | €77,686 | €576 |
+| Kronoberg | Sweden | 12 | 85 | 88 | €78,120 | €576 |
 | Västernorrland | Sweden | 8 | 85 | 90 | €68,000 | €580 |
 | Lorraine | France | 7 | 85 | 89 | €110,000 | €735 |
 | Andalusia | Spain | 6 | 85 | 88 | €135,000 | €854 |
@@ -111,7 +111,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,228 chosen listings (56% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,229 chosen listings (56% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

@@ -1,6 +1,6 @@
 Título: Casas en venta en Austria (3, desde 139.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/austria
-Actualizado: 2026-12-19
+Actualizado: 2026-12-20
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Austria
@@ -9,7 +9,7 @@ Lista cambiada por última vez el 18 de diciembre de 2026. Ir a las viviendas
 
 3 viviendas desde 139.000 € mediana 149.000 €
 
-RealHunt tiene hoy 3 casas en venta en Austria, con precios de 139.000 € a 197.000 €. La más barata cuesta 139.000 €: [Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañas en Hohentauern](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5), en Hohentauern (378 m²). El precio mediano es de 149.000 € (993 €/m²), frente a 93.200 € (773 €/m²) de las 2228 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 3 casas en venta en Austria, con precios de 139.000 € a 197.000 €. La más barata cuesta 139.000 €: [Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañas en Hohentauern](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5), en Hohentauern (378 m²). El precio mediano es de 149.000 € (993 €/m²), frente a 93.200 € (773 €/m²) de las 2229 viviendas de RealHunt en 45 países.
 
 Viviendas
 3
@@ -29,15 +29,15 @@ Tamaño mediano
 Mejor nota
 85
 
-Datos del 19 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 20 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Austria)
 
-- [Nota 85149.000 €Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirioNeudau, Styria150 m² · 2 dorm. · 993 €/m² · 31 días en RealHuntUna espaciosa mitad de casa en un lugar tranquilo y verde en la villa de mercado de Neudau, en la región de spas termales del este de Estiria, con…](https://realhunt.co/es/deal/at-neudau-renovated-semi-detached-house-149k)
-- [Nota 84Nueva139.000 €Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañasHohentauern, Styria378 m² · 368 €/m² · 1 día en RealHuntDer Scheipplhof, una granja declarada de unos 800 años de antigüedad en Hohentauern, un pequeño pueblo de esquí y senderismo en las montañas…](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5)
-- [Nota 79197.000 €Casa de tres habitaciones completamente renovada con amplia vista en Altruppersdorf, WeinviertelAltruppersdorf, Mistelbach (Lower Austria)81 m² · 2 dorm. · 2.432 €/m² · 28 días en RealHuntUna casa de alrededor de 81 m² de los años 50 en el pueblo de vinos de Altruppersdorf en el Weinviertel, que el agente describe como generalmente…](https://realhunt.co/es/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k)
+- [Nota 85149.000 €Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirioNeudau, Styria150 m² · 2 dorm. · 993 €/m² · 32 días en RealHuntUna espaciosa mitad de casa en un lugar tranquilo y verde en la villa de mercado de Neudau, en la región de spas termales del este de Estiria, con…](https://realhunt.co/es/deal/at-neudau-renovated-semi-detached-house-149k)
+- [Nota 84Nueva139.000 €Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañasHohentauern, Styria378 m² · 368 €/m² · 2 días en RealHuntDer Scheipplhof, una granja declarada de unos 800 años de antigüedad en Hohentauern, un pequeño pueblo de esquí y senderismo en las montañas…](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5)
+- [Nota 79197.000 €Casa de tres habitaciones completamente renovada con amplia vista en Altruppersdorf, WeinviertelAltruppersdorf, Mistelbach (Lower Austria)81 m² · 2 dorm. · 2.432 €/m² · 29 días en RealHuntUna casa de alrededor de 81 m² de los años 50 en el pueblo de vinos de Altruppersdorf en el Weinviertel, que el agente describe como generalmente…](https://realhunt.co/es/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -85,7 +85,7 @@ Por presupuesto [Menos de 200.000 € 3](https://realhunt.co/es/homes/austria/u
 
 Países vecinos [Alemania 19](https://realhunt.co/es/homes/germany) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Italia 106](https://realhunt.co/es/homes/italy) [Eslovenia 13](https://realhunt.co/es/homes/slovenia)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 210](https://realhunt.co/es/homes/sweden) [Estados Unidos 173](https://realhunt.co/es/homes/united-states) [España 163](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 55](https://realhunt.co/es/homes/south-africa) [Japón 48](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 8](https://realhunt.co/es/homes/romania) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Francia 284](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [Estados Unidos 173](https://realhunt.co/es/homes/united-states) [España 163](https://realhunt.co/es/homes/spain) [Italia 106](https://realhunt.co/es/homes/italy) [Grecia 84](https://realhunt.co/es/homes/greece) [Polonia 63](https://realhunt.co/es/homes/poland) [Sudáfrica 55](https://realhunt.co/es/homes/south-africa) [Japón 48](https://realhunt.co/es/homes/japan) [Canadá 47](https://realhunt.co/es/homes/canada) [Portugal 43](https://realhunt.co/es/homes/portugal) [Brasil 20](https://realhunt.co/es/homes/brazil) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Panamá 17](https://realhunt.co/es/homes/panama) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Eslovenia 13](https://realhunt.co/es/homes/slovenia) [Bulgaria 13](https://realhunt.co/es/homes/bulgaria) [Túnez 13](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Ecuador 9](https://realhunt.co/es/homes/ecuador) [Finlandia 9](https://realhunt.co/es/homes/finland) [Rumanía 8](https://realhunt.co/es/homes/romania) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [México 7](https://realhunt.co/es/homes/mexico) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Argentina 6](https://realhunt.co/es/homes/argentina) [Tailandia 5](https://realhunt.co/es/homes/thailand) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 3 de estas 3 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -96,4 +96,4 @@ Estos anuncios proceden de willhaben.at (2), green-acres.fr (1). RealHunt no es 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Austria](https://realhunt.co/es/sitemap/austria)
 
 ---
-Fuente: https://realhunt.co/es/homes/austria (RealHunt, 2026-12-19). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/austria (RealHunt, 2026-12-20). Licencia CC BY 4.0: se puede citar con un enlace a la página.

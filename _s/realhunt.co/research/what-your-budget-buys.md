@@ -2,9 +2,9 @@
 
 Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 270 m²), Uruguay (median 213 m²), Japan (median 211 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 17 countries, most of them in Denmark (71), Sweden (37), Italy (32).
 
-From 2,228 listings checked by a person, 19 December 2026. A home counts in one price band only.
+From 2,229 listings checked by a person, 20 December 2026. A home counts in one price band only.
 
-Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
+Updated 20 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
 ## The table
 
@@ -65,8 +65,8 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Portugal | 10 | 134 m² | €841 | 2 | [Granite house with a second building, walled courtyard and orchard in Póvoa de Midões](https://realhunt.co/deal/pt-povoa-de-midoes-house-67k-gjbu), €67,000, score 91 |
 | Bulgaria | 9 | 99 m² | €707 | 2 | [Furnished two-bedroom flat with a sea view in a gated complex in Kavarna](https://realhunt.co/deal/bg-kavarna-66k-89698), €66,000, score 94 |
 | Switzerland | 8 | 34 m² | €2,372 | 1 | [Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547), €52,800, score 85 |
-| Estonia | 7 | 183 m² | €460 | 2 | [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds), €54,000, score 93 |
 | Mexico | 7 | 65 m² | €1,108 | 2 | [2-bed apartment in San Pedro Tlaquepaque, Jalisco](https://realhunt.co/deal/san-pedro-tlaquepaque-50575), €50,575, score 93 |
+| Estonia | 7 | 183 m² | €460 | 2 | [3-room stone house with garage, garden and greenhouse near the lake in Põltsamaa](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds), €54,000, score 93 |
 | Ecuador | 7 | 132 m² | €405 | 3 | [Spacious 5-bedroom house over several levels in La Prosperina](https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d), €66,040, score 93 |
 | Uruguay | 6 | 213 m² | €321 | 3 | [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), €93,425, score 92 |
 | Finland | 5 | 116 m² | €590 | 3 | [Renovated 3-bedroom house with river views and sauna in Pello](https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k), €59,000, score 91 |
@@ -95,7 +95,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Greece | 58 | 97 m² | €1,611 | 2 | [Three-bedroom village house with a vine-covered terrace and sea views in Messinia](https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k), €109,000, score 93 |
 | Italy | 51 | 104 m² | €1,353 | 2 | [Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany](https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k), €105,000, score 89 |
 | Portugal | 32 | 120 m² | €1,286 | 3 | [In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda](https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k), €112,500, score 93 |
-| Sweden | 26 | 159 m² | €752 | 4 | [1904 two-apartment house on 15,700 m² with the Svenstaån river running through, in Svenstavik](https://realhunt.co/deal/se-svenstavik-house-133k-8426), €132,943, score 86 |
+| Sweden | 27 | 159 m² | €732 | 4 | [1904 two-apartment house on 15,700 m² with the Svenstaån river running through, in Svenstavik](https://realhunt.co/deal/se-svenstavik-house-133k-8426), €132,943, score 86 |
 | United States | 25 | 133 m² | €1,196 | 3 | [Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), €150,535, score 95 |
 | Canada | 20 | 153 m² | €992 | 3 | [4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k), €185,115, score 91 |
 | South Africa | 12 | 288 m² | €483 | 3 | [5-bedroom house with garden and pool in Brakpan, Gauteng](https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k), €142,166, score 91 |
@@ -109,11 +109,11 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Mexico | 4 | 146 m² | €1,704 | 3 | [Five-bed stone and brick house with a Lake Chapala view terrace in El Tepehuaje](https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m), €195,300, score 88 |
 | Panama | 4 | 307 m² | €550 | 3 | [Move-in ready furnished 3-bedroom house with terrace and land in Sorá, Panamá Oeste](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k), €143,859, score 91 |
 | Turkey | 4 | 210 m² | €881 | 3 | [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k), €160,000, score 90 |
-| Estonia | 3 | 120 m² | €1,387 | 2 | [Wooden house with a pond and forest land in Põlendmaa, Pärnu County](https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k), €119,000, score 80 |
 | Austria | 3 | 150 m² | €993 | 2 | [Fully renovated 150 m² semi-detached house with garden in Neudau, Styrian spa country](https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k), €149,000, score 85 |
 | Cyprus | 3 | 74 m² | €1,857 | 2 | [Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, Limassol](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), €130,000, score 90 |
 | Poland | 3 | 148 m² | €997 | 4 | [Renovated 4-bedroom house with garden and fireplace in Stary Sącz, Nowy Sącz County](https://realhunt.co/deal/pl-stary-sacz-renovated-house-garden-148k), €147,509, score 88 |
 | Argentina | 3 | 180 m² | €842 | 3 | [Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k), €106,798, score 88 |
+| Estonia | 3 | 120 m² | €1,387 | 2 | [Wooden house with a pond and forest land in Põlendmaa, Pärnu County](https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k), €119,000, score 80 |
 | Czech Republic | 3 | 109 m² | €1,464 | 1 | [Maintained brick house with a heat pump and garden in Lomnička near Plesná, Cheb](https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), €130,900, score 85 |
 | Finland | 2 | n/a | n/a | 5 | [Renovated 5-bedroom house with terrace and garage in Keminmaa](https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k), €128,000, score 93 |
 | Dominican Republic | 2 | n/a | n/a | 2 | [Furnished front-line flat in Juan Dolio with a sea-view balcony](https://realhunt.co/deal/dr-juan-dolio-188k-425359), €187,800, score 89 |
@@ -132,7 +132,7 @@ Updated 19 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,228 chosen listings (56% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,229 chosen listings (56% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

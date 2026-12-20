@@ -2,9 +2,9 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 270 m²), Uruguay (mediana de 213 m²) y Japón (mediana de 211 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 17 países, sobre todo en Dinamarca (71), Suecia (37) e Italia (32).
 
-A partir de 2.228 anuncios revisados por una persona, a 19 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 2.229 anuncios revisados por una persona, a 20 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 
@@ -65,8 +65,8 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Portugal | 10 | 134 m² | 841 € | 2 | [Casa de granito con un segundo edificio, patio amurallado y huerta en Póvoa de Midões](https://realhunt.co/es/deal/pt-povoa-de-midoes-house-67k-gjbu), 67.000 €, nota 91 |
 | Bulgaria | 9 | 99 m² | 707 € | 2 | [Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89698), 66.000 €, nota 94 |
 | Suiza | 8 | 34 m² | 2.372 € | 1 | [Casita de vacaciones con jardín de invierno junto a un lago de baño en Salgesch](https://realhunt.co/es/deal/ch-salgesch-49k-76547), 52.800 €, nota 85 |
-| Estonia | 7 | 183 m² | 460 € | 2 | [Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds), 54.000 €, nota 93 |
 | México | 7 | 65 m² | 1.108 € | 2 | [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), 50.575 €, nota 93 |
+| Estonia | 7 | 183 m² | 460 € | 2 | [Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa](https://realhunt.co/es/deal/ee-poltsamaa-house-54k-yzds), 54.000 €, nota 93 |
 | Ecuador | 7 | 132 m² | 405 € | 3 | [Casa espaciosa de 5 dormitorios en varios niveles en La Prosperina](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d), 66.040 €, nota 93 |
 | Uruguay | 6 | 213 m² | 321 € | 3 | [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), 93.425 €, nota 92 |
 | Finlandia | 5 | 116 m² | 590 € | 3 | [Casa renovada de 3 dormitorios con vistas al río y sauna en Pello](https://realhunt.co/es/deal/fi-pello-hillside-house-river-views-59k), 59.000 €, nota 91 |
@@ -95,7 +95,7 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Grecia | 58 | 97 m² | 1.611 € | 2 | [Casa de pueblo de tres dormitorios con terraza de parra y vistas al mar en Mesenia](https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k), 109.000 €, nota 93 |
 | Italia | 51 | 104 m² | 1.353 € | 2 | [Casa de campo de 6 dormitorios en buen estado con jardín, terraza y chimenea en Piteglio, Toscana](https://realhunt.co/es/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k), 105.000 €, nota 89 |
 | Portugal | 32 | 120 m² | 1.286 € | 3 | [Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda](https://realhunt.co/es/deal/pt-freineda-detached-house-fireplace-garden-views-112k), 112.500 €, nota 93 |
-| Suecia | 26 | 159 m² | 752 € | 4 | [Casa de dos apartamentos de 1904 en 15,700 m² con el río Svenstaån atravesándola, en Svenstavik](https://realhunt.co/es/deal/se-svenstavik-house-133k-8426), 132.943 €, nota 86 |
+| Suecia | 27 | 159 m² | 732 € | 4 | [Casa de dos apartamentos de 1904 en 15,700 m² con el río Svenstaån atravesándola, en Svenstavik](https://realhunt.co/es/deal/se-svenstavik-house-133k-8426), 132.943 €, nota 86 |
 | Estados Unidos | 25 | 133 m² | 1.196 € | 3 | [Casa lista para entrar a vivir reformada con chimenea y porche envolvente en Cleveland, Ohio](https://realhunt.co/es/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k), 150.535 €, nota 95 |
 | Canadá | 20 | 153 m² | 992 € | 3 | [Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k), 185.115 €, nota 91 |
 | Sudáfrica | 12 | 288 m² | 483 € | 3 | [Casa de 5 dormitorios con jardín y piscina en Brakpan, Gauteng](https://realhunt.co/es/deal/za-brakpan-five-bedroom-house-garden-pool-142k), 142.166 €, nota 91 |
@@ -109,11 +109,11 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | México | 4 | 146 m² | 1.704 € | 3 | [Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago Chapala en El Tepehuaje](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m), 195.300 €, nota 88 |
 | Panamá | 4 | 307 m² | 550 € | 3 | [Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá Oeste](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k), 143.859 €, nota 91 |
 | Turquía | 4 | 210 m² | 881 € | 3 | [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), 160.000 €, nota 90 |
-| Estonia | 3 | 120 m² | 1.387 € | 2 | [Casa de madera con estanque y terreno forestal en Põlendmaa, Pärnu County](https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k), 119.000 €, nota 80 |
 | Austria | 3 | 150 m² | 993 € | 2 | [Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirio](https://realhunt.co/es/deal/at-neudau-renovated-semi-detached-house-149k), 149.000 €, nota 85 |
 | Chipre | 3 | 74 m² | 1.857 € | 2 | [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), 130.000 €, nota 90 |
 | Polonia | 3 | 148 m² | 997 € | 4 | [Casa renovada de 4 dormitorios con jardín y chimenea en Stary Sącz, Nowy Sącz County](https://realhunt.co/es/deal/pl-stary-sacz-renovated-house-garden-148k), 147.509 €, nota 88 |
 | Argentina | 3 | 180 m² | 842 € | 3 | [Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos Aires](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k), 106.798 €, nota 88 |
+| Estonia | 3 | 120 m² | 1.387 € | 2 | [Casa de madera con estanque y terreno forestal en Põlendmaa, Pärnu County](https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k), 119.000 €, nota 80 |
 | República Checa | 3 | 109 m² | 1.464 € | 1 | [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), 130.900 €, nota 85 |
 | Finlandia | 2 | s. d. | s. d. | 5 | [Casa renovada de 5 dormitorios con terraza y garaje en Keminmaa](https://realhunt.co/es/deal/fi-keminmaa-renovated-house-garage-128k), 128.000 €, nota 93 |
 | República Dominicana | 2 | s. d. | s. d. | 2 | [Piso amueblado en primera línea en Juan Dolio con balcón con vistas al mar](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359), 187.800 €, nota 89 |
@@ -132,7 +132,7 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.228 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.229 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

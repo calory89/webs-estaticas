@@ -1,8 +1,8 @@
 {
  "noindex_copies": 13,
  "written_by_hand": {
-  "pages": 2344,
-  "words": 4089657,
+  "pages": 2345,
+  "words": 4092527,
   "english": 33,
   "failed": [
    {
@@ -202,7 +202,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcbA4gjAVct",
     "english": 1,
-    "words": 1825,
+    "words": 1867,
     "hits": [
      "map"
     ]
@@ -259,35 +259,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2057,
+ "twins": 2058,
  "groups": {
   "homes": {
-   "pages": 2228,
-   "twins": 2228,
+   "pages": 2229,
+   "twins": 2229,
    "words": 0,
    "english": 0,
-   "by_hand": 2228,
+   "by_hand": 2229,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1411,
-   "twins": 1411,
-   "words": 1286451,
+   "pages": 1412,
+   "twins": 1412,
+   "words": 1283671,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3768,
+   "words": 3763,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.83
+   "spanish_pct": 85.81
   },
   "content": {
    "pages": 688,
    "twins": 686,
-   "words": 573907,
+   "words": 573903,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.98

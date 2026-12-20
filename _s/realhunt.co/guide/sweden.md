@@ -36,7 +36,7 @@ Tax on rental income: Non-resident individuals pay 30% tax on net rental income 
 - [€59,000 · Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Sweden · score 92 · 156 m² · 4 bed
 - [€34,286 · Semi-detached house with a fireplace, sauna and double garage in Malgovik](https://realhunt.co/deal/se-vilhelmina-house-34k-0272) · Malgovik, Vilhelmina, Västerbotten, Sweden · score 92 · 108 m² · 3 bed
 
-[All 210 homes in Sweden](https://realhunt.co/homes/sweden)
+[All 211 homes in Sweden](https://realhunt.co/homes/sweden)
 
 [Costs, taxes and sources for Sweden](https://realhunt.co/costs/sweden) · [Buying-cost calculator for Sweden](https://realhunt.co/buying-costs/sweden) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -63,4 +63,4 @@ Tax on rental income: Non-resident individuals pay 30% tax on net rental income 
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/sweden (RealHunt, 2026-12-19)
+Source: https://realhunt.co/guide/sweden (RealHunt, 2026-12-20)

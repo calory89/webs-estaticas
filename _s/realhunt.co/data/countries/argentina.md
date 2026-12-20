@@ -1,8 +1,8 @@
 # Cheap homes in Argentina: key facts and every home on RealHunt
 
-On 19 December 2026, RealHunt lists 6 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 6 homes is €106,798 (€760 per m², from the 6 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 6 homes this is a small sample, so the median for Argentina is a rough guide.
+On 20 December 2026, RealHunt lists 6 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 6 homes is €106,798 (€760 per m², from the 6 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 6 homes this is a small sample, so the median for Argentina is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/argentina · Updated 19 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/argentina · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://
 | Median size | 120 m² |
 | Cheapest and most expensive | €71,063 · €186,896 |
 | Median RealHunt score (70 to 98) | 84 |
-| Date of these figures | 19 December 2026 |
+| Date of these figures | 20 December 2026 |
 
 ## The 6 homes, best score first
 

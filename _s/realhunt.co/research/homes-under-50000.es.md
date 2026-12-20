@@ -1,10 +1,10 @@
 # Dónde están las casas de menos de 50.000 €: países y regiones (2026)
 
-294 de las 2.228 casas de RealHunt cuestan 50.000 € o menos, y 66 cuestan 30.000 € o menos. La mayoría están en Dinamarca (71), Suecia (37) e Italia (32). La región con más es Dalarna, Suecia, con 8.
+294 de las 2.229 casas de RealHunt cuestan 50.000 € o menos, y 66 cuestan 30.000 € o menos. La mayoría están en Dinamarca (71), Suecia (37) e Italia (32). La región con más es Dalarna, Suecia, con 8.
 
-Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 19 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
+Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 20 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
 
-Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.es.csv
+Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.es.csv
 
 ## La tabla
 
@@ -59,7 +59,7 @@ Actualizado el 19 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.228 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.229 anuncios escogidos (el 56% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

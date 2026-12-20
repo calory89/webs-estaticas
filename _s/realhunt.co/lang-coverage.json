@@ -5,32 +5,31 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 17,
-    "gfeature": 30,
+    "country": 29,
     "gband": 5,
-    "band": 74,
-    "feature": 226,
+    "gfeature": 28,
+    "ccyBand": 16,
+    "band": 77,
+    "feature": 221,
     "setting": 25,
-    "beds": 34,
+    "beds": 35,
     "area": 15,
     "combo": 50,
     "near": 13,
     "ptype": 13,
-    "regionBand": 58,
-    "region": 48,
+    "regionBand": 61,
+    "region": 50,
     "town": 2
    },
    "by_country": {
     "denmark": 59,
-    "france": 55,
-    "sweden": 51,
+    "france": 59,
     "spain": 70,
-    "italy": 53,
+    "italy": 56,
     "greece": 41,
-    "poland": 26,
+    "poland": 28,
     "south-africa": 30,
-    "japan": 28,
+    "japan": 29,
     "canada": 31,
     "portugal": 22,
     "brazil": 12,
@@ -38,7 +37,7 @@
     "netherlands": 4,
     "united-kingdom": 12,
     "estonia": 10,
-    "panama": 10,
+    "panama": 11,
     "uruguay": 5,
     "bulgaria": 5,
     "slovenia": 9,
@@ -52,13 +51,46 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 54,
+    "all countries": 51,
+    "sweden": 43,
     "united-states": 32
    },
-   "homes": 2086,
+   "homes": 2087,
    "homes_with_title": 2085,
    "not_published": 660,
    "not_published_sample": [
+    {
+     "path": "/homes/sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/kronoberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/united-states",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -266,38 +298,6 @@
     {
      "path": "/cheap-houses/with-garden-in-tunisia",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/midoun",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-150000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-200000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
-     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -305,22 +305,21 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 17,
+    "country": 29,
     "gband": 5,
+    "ccyBand": 16,
     "band": 77,
-    "setting": 25,
+    "setting": 26,
     "beds": 36,
     "area": 15,
     "ptype": 13,
-    "regionBand": 68,
+    "regionBand": 69,
     "region": 52,
     "town": 2
    },
    "by_country": {
     "denmark": 35,
     "france": 32,
-    "sweden": 36,
     "spain": 45,
     "italy": 28,
     "greece": 17,
@@ -332,7 +331,7 @@
     "brazil": 7,
     "germany": 4,
     "netherlands": 3,
-    "united-kingdom": 7,
+    "united-kingdom": 9,
     "estonia": 5,
     "panama": 5,
     "uruguay": 3,
@@ -348,13 +347,26 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 8,
-    "united-states": 16
+    "all countries": 7,
+    "sweden": 34,
+    "united-states": 17
    },
-   "homes": 2086,
+   "homes": 2087,
    "homes_with_title": 2085,
    "not_published": 422,
    "not_published_sample": [
+    {
+     "path": "/homes/sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/kronoberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/united-states",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -582,18 +594,6 @@
     {
      "path": "/homes/serbia/under-100000",
      "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/under-150000",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/village-houses",
-     "why": "buying rules of serbia not translated"
-    },
-    {
-     "path": "/homes/serbia/in-town",
-     "why": "buying rules of serbia not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -601,32 +601,31 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 17,
-    "gfeature": 30,
+    "country": 29,
     "gband": 5,
-    "band": 74,
-    "feature": 226,
+    "gfeature": 28,
+    "ccyBand": 16,
+    "band": 77,
+    "feature": 221,
     "setting": 25,
-    "beds": 34,
+    "beds": 35,
     "area": 15,
     "combo": 50,
     "near": 13,
     "ptype": 13,
-    "regionBand": 58,
-    "region": 48,
+    "regionBand": 61,
+    "region": 50,
     "town": 2
    },
    "by_country": {
     "denmark": 59,
-    "france": 55,
-    "sweden": 51,
+    "france": 59,
     "spain": 70,
-    "italy": 53,
+    "italy": 56,
     "greece": 41,
-    "poland": 26,
+    "poland": 28,
     "south-africa": 30,
-    "japan": 28,
+    "japan": 29,
     "canada": 31,
     "portugal": 22,
     "brazil": 12,
@@ -634,7 +633,7 @@
     "netherlands": 4,
     "united-kingdom": 12,
     "estonia": 10,
-    "panama": 10,
+    "panama": 11,
     "uruguay": 5,
     "bulgaria": 5,
     "slovenia": 9,
@@ -648,13 +647,46 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 54,
+    "all countries": 51,
+    "sweden": 43,
     "united-states": 32
    },
-   "homes": 2086,
+   "homes": 2087,
    "homes_with_title": 2085,
    "not_published": 660,
    "not_published_sample": [
+    {
+     "path": "/homes/sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/kronoberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/united-states",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -861,38 +893,6 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/midoun",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-150000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-200000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -901,16 +901,16 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 16,
-    "gfeature": 30,
+    "country": 29,
     "gband": 5,
+    "gfeature": 28,
+    "ccyBand": 16,
     "band": 70,
-    "feature": 218,
+    "feature": 221,
     "setting": 24,
-    "beds": 34,
+    "beds": 33,
     "area": 14,
-    "combo": 49,
+    "combo": 50,
     "near": 13,
     "ptype": 13,
     "regionBand": 57,
@@ -919,17 +919,16 @@
    },
    "by_country": {
     "denmark": 56,
-    "france": 54,
-    "sweden": 51,
+    "france": 55,
     "spain": 70,
-    "italy": 52,
-    "greece": 40,
+    "italy": 53,
+    "greece": 41,
     "poland": 26,
     "south-africa": 30,
-    "japan": 27,
-    "canada": 28,
-    "portugal": 21,
-    "brazil": 10,
+    "japan": 28,
+    "canada": 30,
+    "portugal": 22,
+    "brazil": 11,
     "germany": 5,
     "netherlands": 4,
     "united-kingdom": 12,
@@ -937,10 +936,10 @@
     "panama": 10,
     "uruguay": 5,
     "bulgaria": 5,
-    "slovenia": 7,
+    "slovenia": 9,
     "switzerland": 2,
     "colombia": 2,
-    "finland": 1,
+    "finland": 2,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
@@ -948,13 +947,46 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 54,
+    "all countries": 51,
+    "sweden": 43,
     "united-states": 32
    },
-   "homes": 2086,
+   "homes": 2087,
    "homes_with_title": 2085,
    "not_published": 680,
    "not_published_sample": [
+    {
+     "path": "/homes/sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/kronoberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/united-states",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -1161,38 +1193,6 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/midoun",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-150000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-200000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -1201,16 +1201,16 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 16,
-    "gfeature": 30,
+    "country": 29,
     "gband": 5,
+    "gfeature": 28,
+    "ccyBand": 16,
     "band": 70,
-    "feature": 218,
+    "feature": 221,
     "setting": 24,
-    "beds": 34,
+    "beds": 33,
     "area": 14,
-    "combo": 49,
+    "combo": 50,
     "near": 13,
     "ptype": 13,
     "regionBand": 57,
@@ -1219,17 +1219,16 @@
    },
    "by_country": {
     "denmark": 56,
-    "france": 54,
-    "sweden": 51,
+    "france": 55,
     "spain": 70,
-    "italy": 52,
-    "greece": 40,
+    "italy": 53,
+    "greece": 41,
     "poland": 26,
     "south-africa": 30,
-    "japan": 27,
-    "canada": 28,
-    "portugal": 21,
-    "brazil": 10,
+    "japan": 28,
+    "canada": 30,
+    "portugal": 22,
+    "brazil": 11,
     "germany": 5,
     "netherlands": 4,
     "united-kingdom": 12,
@@ -1237,10 +1236,10 @@
     "panama": 10,
     "uruguay": 5,
     "bulgaria": 5,
-    "slovenia": 7,
+    "slovenia": 9,
     "switzerland": 2,
     "colombia": 2,
-    "finland": 1,
+    "finland": 2,
     "romania": 1,
     "mexico": 1,
     "dominican-republic": 1,
@@ -1248,13 +1247,46 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 54,
+    "all countries": 51,
+    "sweden": 43,
     "united-states": 32
    },
-   "homes": 2086,
+   "homes": 2087,
    "homes_with_title": 2085,
    "not_published": 680,
    "not_published_sample": [
+    {
+     "path": "/homes/sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/kronoberg",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/4-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-a-terrace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/with-fireplace-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/new-this-month-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-80-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/over-120-sqm-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
     {
      "path": "/homes/united-states",
      "why": "a home without a title in this language, or a place without a vetted name"
@@ -1462,47 +1494,15 @@
     {
      "path": "/cheap-houses/with-garden-in-tunisia",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-pool-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-a-terrace-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/midoun",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-150000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba/under-200000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/turnkey-in-tunisia",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sea-view-in-tunisia",
-     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 660,
-  "spanish_pages_linked": 660
+  "english_pages_linked": 653,
+  "spanish_pages_linked": 653
  },
- "home_pages_linked": 3604,
+ "home_pages_linked": 3184,
  "failures": []
 }
