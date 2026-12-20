@@ -277,6 +277,26 @@ function hist(p) {
 }
 
 // tanda 104: interest per zone this week against the 4 weeks before (plan 1229, 1239). Counts only.
+// tanda 117: data health of the network (plan 543, 573, 574, 575, 599). Counts only; nothing is deleted or changed.
+function healthCard(h) {
+  if (!h) return '';
+  const days = (d) => Math.floor((Date.now() - Date.parse(d)) / 864e5);
+  const last = h.last_by_kind || [], newest = last.length ? last[0].last : null, stale = newest ? days(newest) : null;
+  const od = h.optouts_daily || [], o30 = od.reduce((a, x) => a + x.n, 0), o7 = od.slice(-7).reduce((a, x) => a + x.n, 0), avg = o30 / 30, spike = o7 / 7 > Math.max(2, avg * 2);
+  const months = [...new Set((h.signals_monthly || []).map((x) => x.month))].sort(), kinds = [...new Set((h.signals_monthly || []).map((x) => x.kind))];
+  const KL = { lead: t('New lead', 'Lead nuevo'), call_booked: t('Call booked', 'Llamada reservada'), inquiry: t('Enquiry', 'Consulta'), newsletter: t('Newsletter', 'Newsletter'), dossier: t('Dossier', 'Dossier') };
+  setTimeout(() => { const b = $('#dhcsv'); if (b) b.onclick = () => { csv((h.signals_monthly || []).map((x) => ({ month: x.month, kind: x.kind, signals: x.n })), 'leadpool-signals-by-month.csv'); audit('export', 'signals_monthly', { rows: (h.signals_monthly || []).length }); }; }, 0);
+  return `<div class="card"><h2>${t('Health of the data', 'Salud de los datos')}</h2>
+   ${stale != null && stale >= 7 ? `<p class="errmsg">${t('No new signals for', 'Sin señales nuevas desde hace')} ${stale} ${t('days (last one', 'días (la última')} ${esc(dt(newest))}). ${t('Check that the forms and emails that send signals are still running.', 'Revisa que siguen funcionando los formularios y emails que envían señales.')}</p>` : stale != null ? `<p><span class="pill g">${t('Signals are coming in', 'Llegan señales')}</span> ${t('last one', 'la última')} ${esc(dt(newest))}</p>` : ''}
+   <div class="kpis">${kpi(t('Unsubscribes, 30 days', 'Bajas, 30 días'), nf(o30))}${kpi(t('Repeated signals, 90 days', 'Señales repetidas, 90 días'), nf(h.dup_signals_90d))}${kpi(t('Problem email domains', 'Dominios de email con problemas'), nf((h.problem_domains || []).length))}</div>
+   ${spike ? `<p class="errmsg">${t('Unsubscribes this week are more than twice the usual rate. Look at the last campaigns.', 'Las bajas de esta semana duplican lo normal. Revisa las últimas campañas.')}</p>` : ''}
+   <p class="mut">${t('Repeated signals are the same lead, kind and zone in the same minute; they are only counted here, never deleted.', 'Señales repetidas son el mismo lead, tipo y zona en el mismo minuto; aquí solo se cuentan, nunca se borran.')}</p>
+   <details><summary>${t('Last signal of each kind', 'Última señal de cada tipo')}</summary>${table(last.map((x) => ({ [t('Kind', 'Tipo')]: KL[x.kind] || x.kind, [t('Last one', 'La última')]: dt(x.last), [t('Last 7 days', 'Últimos 7 días')]: x.n7 })))}</details>
+   ${(h.archived || []).length ? `<details><summary>${t('Leads taken out of the network, by reason', 'Leads sacados de la red, por motivo')}</summary>${table(h.archived.map((x) => ({ [t('Reason', 'Motivo')]: x.reason, [t('Last 30 days', 'Últimos 30 días')]: x.n30, [t('Total', 'Total')]: x.total })))}</details>` : ''}
+   ${(h.problem_domains || []).length ? `<details><summary>${t('Email domains with most unsubscribes or bounces, 90 days', 'Dominios con más bajas o rebotes, 90 días')}</summary>${table(h.problem_domains.map((x) => ({ [t('Domain', 'Dominio')]: x.domain, [t('Leads', 'Leads')]: x.n })))}</details>` : ''}
+   ${months.length ? `<details><summary>${t('Signals per month, by kind', 'Señales por mes, por tipo')}</summary>${table(kinds.map((k) => { const o = { [t('Kind', 'Tipo')]: KL[k] || k }; months.forEach((m) => { o[m] = ((h.signals_monthly || []).find((x) => x.kind === k && x.month === m) || {}).n || 0; }); return o; }))}<p class="row"><button type="button" class="btn sm" id="dhcsv">${t('Download the monthly report (CSV)', 'Descargar el informe mensual (CSV)')}</button></p></details>` : ''}</div>`;
+}
+
 function trendCard(tr) {
   if (!tr || !tr.length) return '';
   const up = tr.filter((x) => x.change != null && x.change >= 50 && x.week >= 5), down = tr.filter((x) => x.change != null && x.change <= -50 && x.avg4 >= 5);
@@ -312,8 +332,8 @@ function heatCard(zc) {
 }
 
 async function signals() {
-  const [r, rec, hot, trend, dm, zc] = await Promise.all([rpc('lp_admin_signal_report'), rpc('lp_admin_recent_signals', { p_limit: 150 }).catch(() => []), rpc('lp_admin_hot_leads', { p_limit: 50 }).catch(() => []), rpc('lp_admin_zone_trend').catch(() => null), rpc('lp_admin_demand_months', { p_months: 3 }).catch(() => null), rpc('lp_admin_zone_country', { p_days: 30 }).catch(() => null)]);
-  body.innerHTML = `${trendCard(trend)}${heatCard(zc)}${demandCard(dm)}<div class="card"><h2>${t('How the score learns', 'Cómo aprende la nota')}</h2>
+  const [r, rec, hot, trend, dm, zc, dh] = await Promise.all([rpc('lp_admin_signal_report'), rpc('lp_admin_recent_signals', { p_limit: 150 }).catch(() => []), rpc('lp_admin_hot_leads', { p_limit: 50 }).catch(() => []), rpc('lp_admin_zone_trend').catch(() => null), rpc('lp_admin_demand_months', { p_months: 3 }).catch(() => null), rpc('lp_admin_zone_country', { p_days: 30 }).catch(() => null), rpc('lp_admin_data_health').catch(() => null)]);
+  body.innerHTML = `${healthCard(dh)}${trendCard(trend)}${heatCard(zc)}${demandCard(dm)}<div class="card"><h2>${t('How the score learns', 'Cómo aprende la nota')}</h2>
     <p class="mut">${t('Each lead has a 0-100 score per zone. Every signal adds or subtracts points (weight below); old signals weigh less but never below 25 %. "Ready to buy" uses only activity of the last 30-60 days. Scores are recalculated every night and right after each signal.', 'Cada lead tiene una nota de 0 a 100 por zona. Cada señal suma o resta puntos (peso abajo); las señales viejas pesan menos, pero nunca por debajo del 25 %. "A punto de comprar" usa solo la actividad de los últimos 30 a 60 días. Las notas se recalculan cada noche y justo después de cada señal.')}</p>
     ${table(r, ['kind', 'weight', 'n', 'leads', 'pct_replied_after', 'pct_bought_after'])}
     ${bars((r || []).map((x) => [x.kind, x.n]), t('Signals by kind', 'Señales por tipo'))}
