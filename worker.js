@@ -7,15 +7,27 @@ export default {
     if (u.hostname === 'www.withouttaxes.com') return Response.redirect('https://withouttaxes.com' + u.pathname + u.search, 301);
     const k = u.pathname.replace(/^\/+/, '').replace(/\/+$/, '');
     if ((req.method === 'GET' || req.method === 'HEAD') && R[k]) return new Response(null, { status: 301, headers: { location: R[k], 'cache-control': 'public, max-age=86400' } });
-    if (u.pathname === '/api/lead.php') {
-      const J = (o, st) => new Response(JSON.stringify(o), { status: st || 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
-      if (req.method !== 'POST') return J({ ok: false }, 405);
-      let b = {}; try { b = await req.json(); } catch (e) { return J({ ok: false }, 400); }
+    if (u.pathname === '/api/lead.php') {   // was a PHP file on Netcup: newsletter / contact / ranking counter
+      const J = (o, st, cc) => new Response(JSON.stringify(o), { status: st || 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': cc || 'no-store' } });
+      const day = d => 'wt:rank:' + new Date(Date.now() - d * 864e5).toISOString().slice(0, 10);
+      if (req.method === 'GET' && u.searchParams.has('stats')) {
+        let w = 0; for (let d = 0; d < 7; d++) { try { w += +(await env.KV.get(day(d))) || 0; } catch (e) {} }
+        return J({ ok: true, week: w }, 200, 'public, max-age=300');
+      }
+      if (req.method !== 'POST') return J({ ok: false, error: 'method' }, 405);
+      const o = req.headers.get('origin') || req.headers.get('referer') || '';
+      if (!/^https:\/\/(www\.)?withouttaxes\.com(\/|$)/.test(o)) return J({ ok: false, error: 'origin' }, 403);
+      let b; try { b = await req.json(); } catch (e) { return J({ ok: false, error: 'data' }, 400); }
+      if (!b || typeof b !== 'object') return J({ ok: false, error: 'data' }, 400);
       if (b.website) return J({ ok: true });
-      const em = String(b.email || '').trim().slice(0, 200);
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return J({ ok: false }, 400);
-      const rec = { t: new Date().toISOString(), email: em, source: String(b.source || '').slice(0, 60), country: (req.cf && req.cf.country) || null };
-      try { await env.KV.put('wt:lead:' + Date.now() + ':' + Math.random().toString(36).slice(2, 8), JSON.stringify(rec)); } catch (e) { return J({ ok: false }, 503); }
+      if (b.action === 'ranking') { try { const k = day(0); const n = +(await env.KV.get(k)) || 0; await env.KV.put(k, String(n + 1), { expirationTtl: 1209600 }); } catch (e) {} return J({ ok: true }); }
+      const em = String(b.email || '').trim().toLowerCase().slice(0, 200);
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return J({ ok: false, error: 'email' }, 400);
+      const keep = ['nat', 'res', 'work', 'income', 'wealth', 'family', 'days', 'prio'], profile = {};
+      if (b.profile && typeof b.profile === 'object') for (const k of keep) if (b.profile[k] != null && typeof b.profile[k] !== 'object') profile[k] = String(b.profile[k]).slice(0, 20);
+      const top = Array.isArray(b.top) ? b.top.filter(t => typeof t === 'string' && /^[a-z]{2}$/.test(t)).slice(0, 3) : [];
+      const rec = { ts: new Date().toISOString(), email: em, profile, top, source: String(b.source || '').replace(/[^a-z0-9-]/gi, '').slice(0, 30), msg: String(b.msg || '').slice(0, 600), country: (req.cf && req.cf.country) || null, consent: true };
+      try { await env.KV.put('wt:lead:' + Date.now() + ':' + Math.random().toString(36).slice(2, 8), JSON.stringify(rec)); } catch (e) { return J({ ok: false, error: 'save' }, 500); }
       return J({ ok: true });
     }
     const a = await env.ASSETS.fetch(req);
